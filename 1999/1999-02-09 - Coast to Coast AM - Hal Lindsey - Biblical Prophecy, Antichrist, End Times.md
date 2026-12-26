@@ -398,7 +398,13 @@ Do the wild thing. It's 702-727-1295.
 Remember that one?
 
 [00:33:59] Art Bell:  
-Yes, yes, I didn't air it then, and I'm not airing it now. Goodbye, goodbye, sir. You know he's probably right about the chain link fence. Well, Canadians. We don't frequently get to say that. Most, most usually Canadians end up there and shake their heads with their usual Canadian calm and say, "Americans, chain link fence, huh?" First-time caller line, you're on the air. Hello.
+Yes, yes, I didn't air it then, and I'm not airing it now. Goodbye.
+
+[00:34:06] Caller 5 (Rob):  
+Well, I-
+
+[00:34:06] Art Bell:  
+Goodbye, sir. You know he's probably right about the chain link fence. Well, Canadians. We don't frequently get to say that. Most, most usually Canadians end up there and shake their heads with their usual Canadian calm and say, "Americans, chain link fence, huh?" First-time caller line, you're on the air. Hello.
 
 [00:34:32] Caller 6:  
 Art.
@@ -2390,7 +2396,13 @@ Yes, in fact, you know what I was speaking of just a while ago about the New Age
 Okay. Well, thank you very much.
 
 [02:32:12] Art Bell:  
-Okay, thank you for calling. Thank you. It would be indeed. East of the Rockies. Good morning. You're on the air with Hal Lindsey.
+Okay.
+
+[02:32:13] Hal Lindsey:  
+Thanks for calling.
+
+[02:32:13] Art Bell:  
+Thank you. It would be indeed. East of the Rockies. Good morning. You're on the air with Hal Lindsey.
 
 [02:32:18] Caller 14:  
 Hello.
@@ -2758,8 +2770,11 @@ So I think he'll see himself on some sort of a mission, and more than a man, and
 [02:48:42] Caller 16 (Larry):  
 Very interesting. Thanks very much, fellows.
 
-[02:48:43] Art Bell:  
-Thank you. Thank you, so. So in other words, under the wrong circumstances, the Antichrist might be locked up in a mental institution somewhere.
+[02:48:43] Hal Lindsey:  
+Thank you. Thanks for calling.
+
+[02:48:44] Art Bell:  
+So, so in other words, under the wrong circumstances, the Antichrist might be locked up in a mental institution somewhere.
 
 [02:48:53] Hal Lindsey:  
 Yeah, if we could really see what was in him, but he will be extremely intelligent.

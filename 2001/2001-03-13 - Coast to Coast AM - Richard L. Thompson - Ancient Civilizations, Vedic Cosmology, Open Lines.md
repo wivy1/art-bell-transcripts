@@ -1262,8 +1262,17 @@ In the Vedic scriptures, yeah.
 [01:49:33] Richard L. Thompson:  
 Vedic cosmological system, they speak about very long time spans. Like, the day of Brahma is a bit more than 4 billion years in length. So, that's compatible with the geological timescale, although the events that occur during those time periods, as described in the Vedic literatures, would be different from the events in the geological history.
 
-[01:50:01] Art Bell:  
-Okay, all right, thank you. Thank you, Wildcard Line. You are on the air with Dr. Thompson. Good morning.
+[01:50:01] Caller 3 (Mike):  
+Hmm. Okay.
+
+[01:50:02] Art Bell:  
+All right.
+
+[01:50:03] Caller 3 (Mike):  
+Thank you.
+
+[01:50:03] Art Bell:  
+Thank you. Wildcard Line. You are on the air with Dr. Thompson. Good morning.
 
 [01:50:08] Caller 4 (Christopher):  
 Good morning, Art. Good morning, Doctor. This is Christopher calling from Honolulu, Hawaii, listening to you on KHVH, the big 830 AM.
@@ -1545,7 +1554,13 @@ The way it's going in Afghanistan right now, they probably blow them up.
 Yeah. Oh God.
 
 [02:13:47] Art Bell:  
-I appreciate your call. Thank you. Take care. First-time caller line, you're on the air. Hi.
+I appreciate your call. Thank you.
+
+[02:13:49] Caller 6:  
+Okay.
+
+[02:13:49] Art Bell:  
+Take care. First-time caller line, you're on the air. Hi.
 
 [02:13:52] Caller 7 (Roger):  
 Hey, Art, it's great to talk to you. This is Roger in Portland.

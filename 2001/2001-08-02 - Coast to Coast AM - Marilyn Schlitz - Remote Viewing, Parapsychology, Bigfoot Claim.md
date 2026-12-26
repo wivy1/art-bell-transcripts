@@ -1769,13 +1769,13 @@ Probably not. If you were the target of a remote influencer, and you suddenly fe
 Our experiments suggest that conscious guessing doesn't work in these experiments. For example, I did a couple of experiments when I was at Stanford, and also I was working at the Cognitive Sciences Laboratory at Science Applications International Corporation, which was the successor to the SRI program.
 
 [01:23:40] Art Bell:  
-Doctor, hold that story till after the top of the hour break, so you can take a break right now. All righty.
+Doctor, hold that story till after the top of the hour break, so you can take a break right now. All right?
 
 [01:23:44] Marilyn Schlitz:  
-Good.
+All righty. Good. Thank you.
 
 [01:23:44] Art Bell:  
-Thank you. Thank you. Great guest. Great subject. We'll be right back.
+Thank you. Great guest. Great subject. We'll be right back.
 
 [01:25:48] Art Bell:  
 Good morning, everybody. Here's the deal. Now, a lot of people are wanting to do it, so you're certainly welcome. Join us if you will and test your psychic ability. Now, how do you do that? You go to my website, `artbell.com`. Go to tonight's guest info. You will see there Dr. Marilyn Schlitz, and you'll see a link to her website. When you go to her website, you'll see one of the immediate possibilities: Test your psi ability now. The website's slowing down a little bit because a lot of people are headed up there because it's a lot of fun. I mean, don't you really want to know how you test out? They want to know, so have at it. Test your psi ability. Jump on my website, `artbell.com`. Find the link to the Institute of Noetic Sciences. It'll be right there. Hop across and let's see how you do. I'm Art Bell, and this, of course, is Coast to Coast AM, roaring through the nighttime. Once again, Doctor Marilyn Schlitz. Welcome back, Doctor. Where were we?
@@ -2606,7 +2606,13 @@ Need to get it pushed back so that it is no longer dislocated. It's just like a 
 Well, use your mind for me and push.
 
 [02:24:04] Caller 12 (Steve):  
-Well, you have to find yourself a good chiropractor. Show him the MRIs, show him the X-rays, and that's what you must do. Because if you don't do it, it's just like having a dislocated finger that you don't pop back into place. It's going to stay that way.
+Well, you have to find yourself a good chiropractor. Show him the MRIs, show him the X-rays, and that's what you must do. Because if you don't do it, it's just like having a dislocated finger that you don't pop back into place.
+
+[02:24:18] Art Bell:  
+All right.
+
+[02:24:18] Caller 12 (Steve):  
+It's going to stay that way.
 
 [02:24:19] Art Bell:  
 Okay, sir, I appreciate it. Thank you. But I am actively discouraging people from commenting on my back. If you would please, thank you. But he's right. I mean, it may be that remote healing of this sort of thing is possible. I don't know. Maybe some people out there would like to take your advice and give it a shot. I'm a willing subject if people want to try that. But I don't want to talk about it on the air, doctor. Hold on. We'll be right back and do another 30 minutes of calls. How's that?

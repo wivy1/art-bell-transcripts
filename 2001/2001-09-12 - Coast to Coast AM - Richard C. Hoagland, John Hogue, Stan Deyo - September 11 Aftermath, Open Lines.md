@@ -702,10 +702,28 @@ I have a large Arab American population in our area, and I have a teenage boy, a
 Well, you know, I think what you might have to do is sit down and talk to your child about hatred, about human instincts, and about hatred. And I don't know how else you do it because you're right. The images are going to absolutely provoke that in a primitive part of our brain. There's going to be a reactionary lynch mob mentality instantly, and I don't know how you. I don't know how you. You just have to sit down and talk to them about hate and morality and I don't know.
 
 [01:12:07] Caller 10 (Jeff):  
-Right, I'm having trouble dealing with these feelings myself. You know. Yes. I went to get gas in the morning and a guy pulls up in a turban and I actually started walking towards his car, and I realized it was the old guy from the quickie mart and I got a grip on myself, but it really sickens me, you know. And I think if I was an Arab American at this point, I would dress up like a Mexican or stay in hiding or something because I'm a very peaceful, passive rock and roll guitar player guy, non-violent. I hear you. I am having these feelings.
+Right, I'm having trouble dealing with these feelings myself. You know.
+
+[01:12:12] Art Bell:  
+Yes.
+
+[01:12:12] Caller 10 (Jeff):  
+I went to get gas in the morning and a guy pulls up in a turban and I actually started walking towards his car, and I realized it was the old guy from the quickie mart and I got a grip on myself, but it really sickens me, you know. And I think if I was an Arab American at this point, I would dress up like a Mexican or stay in hiding or something because I'm a very peaceful, passive rock and roll guitar player guy, non-violent.
+
+[01:12:44] Art Bell:  
+I hear you.
+
+[01:12:45] Caller 10 (Jeff):  
+I am having these feelings.
 
 [01:12:46] Art Bell:  
-I hear you, and I take your call really to heart. Thank you. Thank you. Take care. I do really take that call to heart, and you should too. It may well be that for the great masses there is no. We are not yet to the point where we can successfully deal with our own primitive feelings. Oh, I don't know. That's pretty scary to hear him talk about that. That's pretty scary in a way, isn't it? And yet it's also at a base level very understandable, but scary. First-time caller line. You're on the air.
+I hear you, and I take your call really to heart. Thank you.
+
+[01:12:51] Caller 10 (Jeff):  
+Thank you.
+
+[01:12:52] Art Bell:  
+Take care. I do really take that call to heart, and you should too. It may well be that for the great masses there is no. We are not yet to the point where we can successfully deal with our own primitive feelings. Oh, I don't know. That's pretty scary to hear him talk about that. That's pretty scary in a way, isn't it? And yet it's also at a base level very understandable, but scary. First-time caller line. You're on the air.
 
 [01:13:28] Caller 11 (Terry):  
 Hello. Hello, Art. This is Terry in Mobile, Alabama.
@@ -1607,7 +1625,13 @@ Oh, absolutely.
 Because no matter if they're bloody, if they're hurt, whatever, they will go back in there, and that's their job.
 
 [02:25:11] Art Bell:  
-There are going to be a lot of people that deserve the Medal of Honor, in my opinion. And Flight 93 definitely, obviously, the people on the ground. Lots of heroics to go around in all of this. Thank you for the call. Thank you. Take care. All right, let's go quickly to our international line. You are on the air. Where are you calling from, please?
+There are going to be a lot of people that deserve the Medal of Honor, in my opinion. And Flight 93 definitely, obviously, the people on the ground. Lots of heroics to go around in all of this. Thank you for the call.
+
+[02:25:22] Caller 22 (Sarah):  
+Thank you.
+
+[02:25:23] Art Bell:  
+Take care. All right, let's go quickly to our international line. You are on the air. Where are you calling from, please?
 
 [02:25:30] Caller 23:  
 I'm calling from Australia. Hi, how are you?
