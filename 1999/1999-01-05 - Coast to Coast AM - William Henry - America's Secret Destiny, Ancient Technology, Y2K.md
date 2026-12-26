@@ -1524,7 +1524,7 @@ Was in search of this device and dispatched people to go get it.
 Yes, you can. There's the letter that is in my book is really incredible. FDR was of course a Freemason and he and Henry A. Wallace sort of envisioned themselves as Grail knights. And in particular, Henry Wallace. I mean, he was FDR's third term vice president. Later, ran for president in '48. And this is when a lot of this material started to come out because his political enemies used it against him in the political campaign, saying, "Look, this guy's, you know, he's got this Russian guru. He's looking for Jesus in Mongolia. This guy's a nutcase." When in fact, what he was trying to pull off was the plan of the founding fathers, who were operating off of a book written by Sir Francis Bacon called The New Atlantis, in which Bacon envisioned the rise of a technologically advanced civilization in America. That book was on the nightstands of the founding fathers, probably not literally but figuratively, right next to the Bible. And in fact, it was Francis Bacon, the author of that book, that translated the King James version of the Bible, the one that most of us read in Sunday school these days. So that gives you an idea of the political motivation behind Bacon and his intention when he translated the King James version of the Bible. They knew that there was a pre-flood advanced pre-flood civilization, and that that civilization would arise in America at this time.
 
 [01:54:47] Art Bell:  
-Remarkable. Here we are. All right, first time caller line. You're on the air with William Henry. Hello.
+Remarkable. Here we are. All right, first-time caller line. You're on the air with William Henry. Hello.
 
 [01:54:52] Caller 7:  
 Hello.
@@ -1908,7 +1908,7 @@ Sure, sure.
 And this is what all myth is speaking of all of the Garden of Eden stories, the creation myths refer to the story of Atlantis, of this original homeland, which, by the way, was on Earth, but it was also in the stars as well. That's what we're beginning to learn.
 
 [02:15:59] Art Bell:  
-So, I know they do, undeniably. First time caller line, your turn with William Henry. Hello,
+So, I know they do, undeniably. First-time caller line, your turn with William Henry. Hello,
 
 [02:16:06] Caller 11 (Don):  
 Hello, this is Don in Huntington Beach.
@@ -2121,7 +2121,7 @@ I've got it.
 That's the difference between the two of us.
 
 [02:30:15] Art Bell:  
-I've got it. First time caller line. You're on the air with William Henry. Hello.
+I've got it. First-time caller line. You're on the air with William Henry. Hello.
 
 [02:30:20] Caller 12:  
 Yes. Hello, Art. Hi, William.

@@ -24,7 +24,7 @@ Remember, I said that I think people are afraid of comets because it's in our DN
 
 Now, somebody writes: "Art, being scared of things we don't quite understand or things out of the ordinary is a trait left over from evolution for survival. Our ancestors from eons ago needed things like this to stay alive. Weird looking animal with big fangs, stay away. Mountain man shooting flame, a flaming hot liquid, strange, stay away. Another one is kids being afraid of the dark." What do you mean, kids? I still don't like the dark. Anyway, what is that? Well, way back when, when things still went bump in the night, as if they don't now. If an infant was left alone in the dark, they should be so scared they remained silent.
 
-And then I really want to note this: the best book I ever read in my life was called Gravity. It was by a gal named Tess Gerritsen that I interviewed here on the air. Long time listeners, you'll remember it. A lot of you, I bet, read that book, and a lot of you probably now are thinking, "Wow, it was made into a movie." No, uh-uh, uh-uh. There is a movie coming out called Gravity, and strangely, it has a female up in a space station just like the book we read, and yet it is not Tess Gerritsen's book. Just so you know ahead of time, and you don't go running in to see it because you read Tess's book. Not the same.
+And then I really want to note this: the best book I ever read in my life was called Gravity. It was by a gal named Tess Gerritsen that I interviewed here on the air. Long-time listeners, you'll remember it. A lot of you, I bet, read that book, and a lot of you probably now are thinking, "Wow, it was made into a movie." No, uh-uh, uh-uh. There is a movie coming out called Gravity, and strangely, it has a female up in a space station just like the book we read, and yet it is not Tess Gerritsen's book. Just so you know ahead of time, and you don't go running in to see it because you read Tess's book. Not the same.
 
 Ah, the Navy Yard gunman says that it was ELF that made him do it. Extremely low frequencies. We know that low frequencies do affect humans. However, he was also, I had heard, hearing voices. So I worry more about the hearing voices part of it.
 
@@ -1887,7 +1887,7 @@ Yes, how you doing? All right?
 I'm doing okay, sir.
 
 [02:44:25] Caller 8 (Carl):  
-That's great. I'm a truck driver. My name is Carl, and I've been a long time listener of you forever. And my son, who's 22, has been listening to you since he was 10, and he's inspired by you to be a talk show host just like you. Hopefully someday. But anyways,
+That's great. I'm a truck driver. My name is Carl, and I've been a long-time listener of you forever. And my son, who's 22, has been listening to you since he was 10, and he's inspired by you to be a talk show host just like you. Hopefully someday. But anyways,
 
 [02:44:42] Art Bell:  
 Tough way to go.

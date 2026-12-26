@@ -470,7 +470,7 @@ As you have always said, Ed. Hold on, we're at the bottom of the hour. We will b
 Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
 
 [00:53:26] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [00:54:03] Art Bell:  
 As usual, I want to serve up my warning. I sort of know when I should be doing that, and that is the content of what you're going to be hearing tonight is distressing for many. Small children probably ought not listen to it. Even young adults and some adults should not listen. We're certainly going to do that. My guest is Major Ed Dames. He is a remote viewer. His colleagues have dubbed him Doctor Doom, and as for a good reason. So if you can handle it, keep listening. We've got a number of things to cover. The first, of course, is that plant pathogen, and the news is it's already here. But we'll get back to Ed shortly. All right, back now to Major Ed Dames, PSI TECH's Ed Dames, and Ed. So that tells us about plant pathogen. It is here now.
@@ -1295,7 +1295,7 @@ Well, for years I have argued with one of the reasons I formed PSI TECH and got 
 Boy, are you right, and boy, do we have the evidence, Ed? Hold on, we're at the bottom of the hour. This is astounding. You've got to see it, folks. I'm Art Bell. This is Coast to Coast
 
 [02:16:01] Ross Mitchell:  
-Coast to Coast AM with Art Bell. From east of the Rockies, caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+Coast to Coast AM with Art Bell. From east of the Rockies, caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:16:37] Art Bell:  
 Once again, here I am, and my guest is Major Ed Dames, PSI TECH's Ed Dames. You'll have a chance to ask him a question coming up in a few moments. However, I'm telling you, the new Mars photographs. I can't use the words on the air that describe my surprise when I saw them, and I saw them just a few moments ago. Here is Richard C. Hoagland. I couldn't resist. Hey, Richard, holy smokes, unbelievable. I mean, what I see here in the first three photographs, and there's so much more to see, but see it. All of a sudden, finally, I see it. I see the shapes. I see the forms. I see the buildings.
@@ -1442,7 +1442,7 @@ There was a very serious incident with regard to Hale-Bopp that I know you know 
 And no, we've never looked at the source of that. I've instructed many many of my students how easy and how easy it is to target something like that. And if Courtney would have known the right protocols, it would have been easy for him to know that he was dealing with a fake. For instance, what we do at PSI TECH is we just simply take the photograph, and if we're interested in a specific object in it, a point of light. Now remember, just a point of light. We circle that object and use it as a target, a remote viewing target. If it turns out to be a star, we're going to know that. A planet, we're going to know that. An object, we're going to know that. If it turns out to be a fabrication, we find ourselves sketching and describing the inside of a room wherein which someone is working and fabricating film and embellishing film directly. So, but Courtney didn't know that he assumed that this was an object behind Hale-Bopp and targeted that idea and ended up with a bunch of nonsense and spurious data, which he tried to pigeonhole into a preconceived notion. So it was a doomed project from the start. Prudence Calabrese went right along with it. In fact, she was the primary endorser of that. Unfortunately, his lieutenant at the time.
 
 [02:28:20] Art Bell:  
-Actually, Prudence Calabrese and Professor Courtney Brown, I understand now, are on the outs, and I don't know much more about it than that. But that's the source of many many internet messages now. A first time caller line, you're on the air with Major Ed Dames.
+Actually, Prudence Calabrese and Professor Courtney Brown, I understand now, are on the outs, and I don't know much more about it than that. But that's the source of many many internet messages now. A first-time caller line, you're on the air with Major Ed Dames.
 
 [02:28:35] Caller 3 (Bob):  
 Yes, Major Dames. This is Bob in Menlo Park, California.
@@ -1535,7 +1535,7 @@ All right, good answer. Hold on, Ed. You've got a good long break through the to
 The talk station, AM fifteen hundred KSTP. To Dreamland, Sunday nights at nine on AM fifteen hundred KSTP.
 
 [02:36:45] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:37:49] Art Bell:  
 Let me tell you something. This is going to be the weekend when a lot of people are going to go. Oh my God! The photographs on the website are, in my opinion, conclusive. And I've got a layman's opinion. I can only imagine what the experts are going to say about all of this. Before this weekend ends, you've got to get up there. `www.artbell.com`. Scroll down into the guest area. Click on the name Richard C. Hoagland and take a look at the first and the new photographs. I'm getting two reactions from my audience by fax, by email, by the people who are seeing it, who believe it, and know Richard would not fake something like this. Are going, of course, oh my God! Another reaction, typical, is one I've got here from Dave, who says, "Hey Art, the artificial stuff that you see on the website came from a Hollywood studio. It can't be real." And that's sort of in the denial category. So, it really is quite startling, even to the average eye, and that's been the problem all along. The average eye is not calibrated to look at old ruins, but beyond question, beyond question, what you see there was put there long ago, and I think most people, average people now, all of a sudden are going to agree. I guess it is quite a birthday present for Richard C. Hoagland. All right, my guest Ed Dames, a whole slew of people waiting to ask Ed questions, and so if you're there, Ed, we'll plunge back into it. But before we do, your remote viewing tapes are available. Module one and module two. Module two is the real meat. Module one is an introduction. If they would like to acquire these tapes, they can get them, of course, on your website, and we have a link to your website. If anybody can get to it right now, or there is an eight hundred number that's good 24 hours a day. And what is that?
@@ -1868,7 +1868,7 @@ And you'll need a place to be underground when the earth heats up. You'll need t
 Right. Good enough. Hold on, Major. We're at the bottom of the hour, and this seems appropriate right now. Talking about off the ground, right? I'm Art Bell. This is Coast to Coast AM.
 
 [02:59:59] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:00:53] Art Bell:  
 It is, and I'm telling you, the Martian dust is going to hit the fan this weekend. If you can get to my website, you may not be able to get there now. It's swamped, but mark it down and get there before the weekend is over. Your comments are welcome by email or however you want to get them to me. But the way you reach the new photographs is to go to `www.artbell`, that's a-r-t-b-e-l-l, dot com. Scroll down to the name Richard C. Hoagland and simply click and take a look at the new photographs. They're actually marked as new, and send me a message. Let me know what you think. All right.  All right. Home stretch is what we're on right now. Major Ed Dames is my guest, and here he is once again. Ed, is there anything that you personally really, really want to get in before the program ends? I've got a lot of people want to talk to you, but I just kind of want to ask that question.
@@ -1901,10 +1901,10 @@ That'd rock the world, okay.
 Yeah, and it'll do a lot to boost the. It's ground truth. We provide ground truth in this case, and it boosts the credibility of the tool that we use. Those kinds of things.
 
 [03:03:30] Art Bell:  
-All right, back to the lines we go. First time caller line. You're on the air with Major Ed Dames. Hi.
+All right, back to the lines we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [03:03:35] Caller 10 (Lynn):  
-Hi. This is Lynn, first time caller from Santa Monica, California.
+Hi. This is Lynn, first-time caller from Santa Monica, California.
 
 [03:03:39] Art Bell:  
 Santa Monica.
@@ -2114,7 +2114,7 @@ In fact, tonight I did state what I would be communicating with. I would be attr
 Oh, okay. Well, I must have misunderstood last time.
 
 [03:12:03] Art Bell:  
-All right, sir. Appreciate the call. Glad you got it now. First time caller line. You're on the air with Major Ed Dames.
+All right, sir. Appreciate the call. Glad you got it now. First-time caller line. You're on the air with Major Ed Dames.
 
 [03:12:09] Caller 16 (Nancy):  
 Hi. Hi. This is Nancy from Pennsylvania.

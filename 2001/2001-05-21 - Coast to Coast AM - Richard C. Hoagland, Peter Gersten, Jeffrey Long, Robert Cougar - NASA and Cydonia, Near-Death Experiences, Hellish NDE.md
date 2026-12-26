@@ -1708,7 +1708,7 @@ Was he really?
 There are a number of other coincidences that I won't get into because I know you don't have the time. But this is goes along. This is very common. The number thirteen and the number twenty-eight are all involved in this kind of thing.
 
 [02:25:00] Art Bell:  
-I appreciate that. Thank you. Wow. September 17th was that Dan Brinkley's. The one commonality that that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
+I appreciate that. Thank you. Wow. September 17th was that Dan Brinkley's. The one commonality that that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First-time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
 
 [02:25:33] Caller 3:  
 Yeah, hello. I'd like to comment on the last interview by Patch Adams. He seemed like it seemed like he was a little bit and almost sounded like he was depressed and tired and he was just so anti-psychiatry. It was just incredible.
@@ -1825,7 +1825,7 @@ Well, you said that you were exposed to the dark side.
 Yeah, I saw some. I, you know, before that time, before that, those fingers were amputated. Believe it or not, I had two encounters with at two different times with demons materializing in my house. And I and I said, "You cannot be here in the name of Jesus." One came in a form of a like smoke or whatever, like it was. And I says, "You can't be here. This is the house of God. This is His sanctuary. I've asked Him to be here. You're not allowed in." And it's very interesting because that up to that point, I had been attacked, you know, spiritually quite a bit by demons and stuff. And and after that point, I feel that my life has really dramatically changed in knowing the spiritual realm, feeling like there's different these seasons, these times, these things that are getting ready to take place, and things like that. And I just kind of feel like there's some things out there that, you know, these others who've had NDEs, I think that they're, I mean, you just can never go back. You're you're—there's a—there's like a tune—like a tuning fork.
 
 [02:36:39] Art Bell:  
-No, I, I, I... I understand, uh, completely. Thank you. I look. I've never had an NDE, so I can't. I have nothing, you know, no point of reference other than what I've listened to from so many people who have had them, and there are a lot of commonalities you've got to admit. No matter how they come, and no matter what the predisposition of the person is, it seems unfair. What do I mean by that? Well, the rest of us have no such experience. We have no such comfort regarding death. We can only listen to people like this man and Cougar and Sarah and so many more who have had these various experiences and try and gauge what it means to us, if anything. And I guess this sort of thing is really hard to put into words. But I almost feel cheated in not having had one. Not that I'm asking for one, thank you very much. But cheated in a way, because these people come away with this comfort in this lack of fear of death and all the rest of it. And you know they've had their life review and they know what lies behind. They know what lies ahead for Earth. Many in many cases, and we don't. First time caller line, you're on the air. Hello.
+No, I, I, I... I understand, uh, completely. Thank you. I look. I've never had an NDE, so I can't. I have nothing, you know, no point of reference other than what I've listened to from so many people who have had them, and there are a lot of commonalities you've got to admit. No matter how they come, and no matter what the predisposition of the person is, it seems unfair. What do I mean by that? Well, the rest of us have no such experience. We have no such comfort regarding death. We can only listen to people like this man and Cougar and Sarah and so many more who have had these various experiences and try and gauge what it means to us, if anything. And I guess this sort of thing is really hard to put into words. But I almost feel cheated in not having had one. Not that I'm asking for one, thank you very much. But cheated in a way, because these people come away with this comfort in this lack of fear of death and all the rest of it. And you know they've had their life review and they know what lies behind. They know what lies ahead for Earth. Many in many cases, and we don't. First-time caller line, you're on the air. Hello.
 
 [02:38:08] Caller 5 (Steve):  
 Yes, just a quick comment about the oil wells they want to drill up in Alaska.
@@ -1993,7 +1993,7 @@ All right.
 Thank you very much, Art.
 
 [02:44:31] Art Bell:  
-Take care. First time caller line, you're on the air. Hello.
+Take care. First-time caller line, you're on the air. Hello.
 
 [02:44:35] Caller 8 (Mary):  
 Hi, Art. This is Mary in Colorado.
@@ -2215,7 +2215,7 @@ Huh.
 And this thing was, and as it passed over, I saw it coming right at me with it, you know, the like a window kind of pointed down, and it was a triangle-shaped airplane, if that's what it was. And that's down in that area, you know, where they have a lot of sightings of UFOs and so forth down in that Gulf Breeze area.
 
 [02:58:17] Art Bell:  
-Well, that's what I would say to you. I would say that if it had any relationship to stealth, that it might have been an aerodynamic test of the physical design of the airframe. That's all I could imagine. First time caller line, you're on the air. Turn your radio off, please.
+Well, that's what I would say to you. I would say that if it had any relationship to stealth, that it might have been an aerodynamic test of the physical design of the airframe. That's all I could imagine. First-time caller line, you're on the air. Turn your radio off, please.
 
 [02:58:36] Caller 12 (Mike):  
 Hello.
@@ -2509,7 +2509,7 @@ Yeah, he's he was pretty much right on. I mean, that's as good a theory as anybo
 Right. Oh yeah, of course.
 
 [03:08:50] Art Bell:  
-Okay, thank you. Yeah, in other words, when you look at the atom, and you look at the way electrons move, and you consider the way the sun and the planets move, and everything around that moves bigger and bigger or smaller and smaller, depending on the direction you want to go, then it might all make sense. There might be a commonality there. Sure. First time caller line, you're on the air. Hello.
+Okay, thank you. Yeah, in other words, when you look at the atom, and you look at the way electrons move, and you consider the way the sun and the planets move, and everything around that moves bigger and bigger or smaller and smaller, depending on the direction you want to go, then it might all make sense. There might be a commonality there. Sure. First-time caller line, you're on the air. Hello.
 
 [03:09:16] Caller 16 (Dana):  
 Hi, how are you doing today?

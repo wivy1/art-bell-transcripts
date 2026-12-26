@@ -288,7 +288,7 @@ Bend, Oregon. Well, you wouldn't think of riots in Bend, Oregon. But I mean, if 
 I would be in favor of that.
 
 [00:35:23] Art Bell:  
-Yes. Okay. Well, then you answered your own question. Thank you. That is why FEMA has plans in place to deal with something of that magnitude. Now, I wouldn't complain about that. Now you are speculating on the misuse of a plan of that sort, and I can understand that. But I mean, things could get out of control, and if they did, it is the job, the mission of government, to provide for the safety and welfare of the people it serves. What am I saying? And to not have plans in place should something like that develop, would be to not be doing their job. That's what they're supposed to do. First time caller line, you're on the air. Hi.
+Yes. Okay. Well, then you answered your own question. Thank you. That is why FEMA has plans in place to deal with something of that magnitude. Now, I wouldn't complain about that. Now you are speculating on the misuse of a plan of that sort, and I can understand that. But I mean, things could get out of control, and if they did, it is the job, the mission of government, to provide for the safety and welfare of the people it serves. What am I saying? And to not have plans in place should something like that develop, would be to not be doing their job. That's what they're supposed to do. First-time caller line, you're on the air. Hi.
 
 [00:36:07] Caller 5:  
 Hi, Art. I am so glad I got to talk-
@@ -978,7 +978,7 @@ Yeah, I mean, here you are, right next to us, and we know so very little about y
 Yeah, we can take your culture. We'd rather you kept your seeds.
 
 [01:33:25] Art Bell:  
-All right, we've got people who would like to talk to you, so let us go to the phones. First time caller line, you're on the air with Pat Mooney. Hi.
+All right, we've got people who would like to talk to you, so let us go to the phones. First-time caller line, you're on the air with Pat Mooney. Hi.
 
 [01:33:34] Caller 7 (Bob):  
 Hello.
@@ -1266,7 +1266,7 @@ I think we're that humanity is in a suicide sequence. I'm beginning to get come 
 Yes, thank you.
 
 [01:45:47] Art Bell:  
-Yeah, take care. First time caller line, you're on the air with Pat Mooney, way up in Canada. Hello.
+Yeah, take care. First-time caller line, you're on the air with Pat Mooney, way up in Canada. Hello.
 
 [01:45:54] Caller 11:  
 Oh, is this the Art Bell show?
@@ -1320,7 +1320,7 @@ Back now to Pat Mooney in Canada. Pat, welcome back.
 Hi.
 
 [01:52:23] Art Bell:  
-Lots of people want to talk to you, so here we go. First time caller line, you are on the air with Art Bell and Pat Mooney. How are you doing?
+Lots of people want to talk to you, so here we go. First-time caller line, you are on the air with Art Bell and Pat Mooney. How are you doing?
 
 [01:52:29] Caller 12 (Saul):  
 I'm fine, Art. Well, no, I'm not. I'm just. I mean, this is Saul in the San Francisco Bay Area.
@@ -1554,7 +1554,7 @@ Really missed you, Art. This is Lady of Knik, Kenai, home of Dick Lobdell. Where
 Well, I take it that means that you are now happily ensconced back in the west of the Rockies line.
 
 [02:01:03] Caller 15 (Lady of Knik):  
-Yeah, but I signed up for long distance service today too to call you on that wild card line to see what was going on.
+Yeah, but I signed up for long-distance service today too to call you on that wild card line to see what was going on.
 
 [02:01:09] Art Bell:  
 Oh, really?
@@ -1845,7 +1845,7 @@ That's correct, yeah.
 And then, of course, what problems will that create? And that worries me even more. We've already have problems here in Canada with your guest earlier referred to cross pollination. One farmer's field next to another one, and the cross pollination going back and forth. And right there, that worries me. That you know, this thing could spread on its own. And if they're chemically resistant plants, how can we kill them other than plowing them down, and plowing the crop down with it?
 
 [02:24:03] Art Bell:  
-Well, I think that the as I told Pat, thank you, sir. The whole human race has begun a suicide sequence. Now, somebody writes to me, Art. The neon god in Simon and Garfunkel's song refers to television. The Eye, the Neon God, is that TV? First time caller line, you're on the air. Good morning. No, you're not. Wildcard line, you're on the air. Good morning.
+Well, I think that the as I told Pat, thank you, sir. The whole human race has begun a suicide sequence. Now, somebody writes to me, Art. The neon god in Simon and Garfunkel's song refers to television. The Eye, the Neon God, is that TV? First-time caller line, you're on the air. Good morning. No, you're not. Wildcard line, you're on the air. Good morning.
 
 [02:24:35] Caller 20 (Eric):  
 Hello. Let me just kill the radio.
@@ -2166,7 +2166,7 @@ South Africa.
 Oh, isn't that interesting?
 
 [02:42:48] Art Bell:  
-I yeah, it is. Thank you very much. I had to go all the way to South Africa to find a pirate flag. First time caller line, you are on the air. Hello. Hello. Yes, turn your radio off, please. Very important. She's struggling to get to it. Here, someone says, "No earth, no barley, no beer." The choice is yours. That's probably true, huh? No barley, no beer. Beer drinkers take note. All right, are you there?
+I yeah, it is. Thank you very much. I had to go all the way to South Africa to find a pirate flag. First-time caller line, you are on the air. Hello. Hello. Yes, turn your radio off, please. Very important. She's struggling to get to it. Here, someone says, "No earth, no barley, no beer." The choice is yours. That's probably true, huh? No barley, no beer. Beer drinkers take note. All right, are you there?
 
 [02:43:17] Caller 25:  
 I'm here.
@@ -2356,7 +2356,7 @@ I actually have a little story that I think I can tell you that goes along with 
 
 Anyway, I. This was. I didn't have a car yet, so I had to take a bus every day from Newark to Nutley, and I will never ever forget for as long as I live. It was a cold winter day, a very, very, very, very cold winter day, as a matter of fact. And I was in a rotten mood, and I was on my way to work, and I was in a phone booth, and I was in the phone booth because it was so damn cold outside. The snow was driving. Now, no offense, because a lot of you I know live in snow country and love it, but I hate snow. I hate it. I don't like sloshing through it. I don't like it falling. I don't like driving through it. I don't like snow, and it was cold, and here I was shivering in this phone booth, and I had a little transistor radio with me. This is a true story. And what should come on the radio? But this. And I've got to tell you, that was the exact instant I said, "Screw this," and I quit. And I went to California, and then I went back to the Far East. And that's a true story. That day, I quit, and this song inspired me to do it. I said, "I'm out of here. I can't handle it no more. That's it. I quit." And I really did that day. I never went into work. I went home. I packed, and I left for California.
 
-Now, as you know, we have 33 evil eyes on my website now, and here's a grandmother from St. Louis who writes, "Art, I thought number 10 was bad until I saw number 25. 28 is really cool." So there you are. That's from Easy Grandma in St. Louis, home of the Cardinals, Blues, and tonight the Pope. Wonder if he's listening. Wonder if he's considering the new rules that have come from the Vatican about exorcism and the reasons for exorcism, because he is, after all, going to meet with our president, right? First time caller line, you're on the air. Hello.
+Now, as you know, we have 33 evil eyes on my website now, and here's a grandmother from St. Louis who writes, "Art, I thought number 10 was bad until I saw number 25. 28 is really cool." So there you are. That's from Easy Grandma in St. Louis, home of the Cardinals, Blues, and tonight the Pope. Wonder if he's listening. Wonder if he's considering the new rules that have come from the Vatican about exorcism and the reasons for exorcism, because he is, after all, going to meet with our president, right? First-time caller line, you're on the air. Hello.
 
 [02:57:29] Unknown Speaker 2 (recording):  
 Call the wildcard lines area 702-727-1295.
@@ -3223,7 +3223,7 @@ I just called to say, Past couple nights have been a great show, real informativ
 Yeah, I think you're right. It's a shame that the stuff has to come out on your show, although if it has to come out anywhere else, hey, I'm glad it's yours.
 
 [03:33:45] Art Bell:  
-Well, it's just a shame that there has to be only one single place where this kind of information is made available. Now, yes, many, many, many times after it's here, two or three months later, then it's elsewhere. But for two or three months, people think I'm nutty as a fruitcake, and I might be. But an awful lot of it turns out that way. Two or three months later, it's in the headlines, and people are calling me and saying, "Gee whiz, you were right! How about that?" First time caller line, you're on the air. Hi.
+Well, it's just a shame that there has to be only one single place where this kind of information is made available. Now, yes, many, many, many times after it's here, two or three months later, then it's elsewhere. But for two or three months, people think I'm nutty as a fruitcake, and I might be. But an awful lot of it turns out that way. Two or three months later, it's in the headlines, and people are calling me and saying, "Gee whiz, you were right! How about that?" First-time caller line, you're on the air. Hi.
 
 [03:34:16] Caller 38:  
 Hi.

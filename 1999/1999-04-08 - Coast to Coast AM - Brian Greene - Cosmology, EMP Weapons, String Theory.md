@@ -383,7 +383,7 @@ So they had to build up their courage to report what they had seen on Easter Sun
 I understand that. All right. The National UFO Reporting Center does not operate on the well wishes of people out there. It operates on small donations, and it's an important organization. You do important work. If somebody wants to send a few bucks donation to the National UFO Reporting Center in Seattle, what is the address?
 
 [00:37:21] Peter Davenport:  
-Well, I'm terribly, terribly grateful to you for your support, Art. We have gotten a lot of contributions, and it has raised morale here tremendously. Knowing that I'm not having to dip into my savings to pay our long distance bill.
+Well, I'm terribly, terribly grateful to you for your support, Art. We have gotten a lot of contributions, and it has raised morale here tremendously. Knowing that I'm not having to dip into my savings to pay our long-distance bill.
 
 [00:37:35] Art Bell:  
 All right. Well, I say send more money this time and buy a tape machine without that damn beep in it. All right. So what's the what's the address?

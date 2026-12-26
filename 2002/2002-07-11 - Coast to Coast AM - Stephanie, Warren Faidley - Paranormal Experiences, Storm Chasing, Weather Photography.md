@@ -515,7 +515,7 @@ Thank you for the call.
 Okay.
 
 [00:21:59] Art Bell:  
-Take care. That's very nice of you. A VersaCorder is neat. You can record a whole show on a VersaCorder. A lot of people are catching on to that one. First time caller line. You're on the air. Hello.
+Take care. That's very nice of you. A VersaCorder is neat. You can record a whole show on a VersaCorder. A lot of people are catching on to that one. First-time caller line. You're on the air. Hello.
 
 [00:22:08] Caller 3:  
 Hello, Mister Bell. I have to relate the story to you very quick because this definitely is something afterlife. I was looking at the computer on Saturday because I used to live around Fort Myers, Sanibel Island, to be exact, and so I usually look at the obituaries who died in that area because I know a lot of people. They I live in Santa Clara, California now.
@@ -815,7 +815,7 @@ Yeah, I interviewed them.
 Yeah, I just I know that you had interviewed them years ago. I wondered if you had done a recent one or not.
 
 [00:31:00] Art Bell:  
-No. The story I appreciate the call, but the story hasn't changed. It was a very strange story involving a Ouija board and soldiers that went AWOL ended up in Florida, and I interviewed them years ago. And there's not been a change to that story yet. It was weird then. It's weird now. Very, very strange story. First time caller line. You're on the air. Hello.
+No. The story I appreciate the call, but the story hasn't changed. It was a very strange story involving a Ouija board and soldiers that went AWOL ended up in Florida, and I interviewed them years ago. And there's not been a change to that story yet. It was weird then. It's weird now. Very, very strange story. First-time caller line. You're on the air. Hello.
 
 [00:31:22] Caller 8:  
 Hello, Art.
@@ -2102,7 +2102,7 @@ That's a good point. So, so in other words, it's generally an old wives' tale, a
 You're much safer doing that. You're more you're much safer to be seeking shelter and thinking about yourself rather than worrying about that. Like I say, debris flying through the air is going to take out those windows. You know, no matter what you do.
 
 [01:55:40] Art Bell:  
-All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.
+All right, I appreciate that information. I'll remember it too. First-time caller line, you're on the air with Warren Faidley. Hi.
 
 [01:55:48] Caller 10:  
 Good evening, sir. Or good morning. Actually, it'd be now here in Iowa. Warren, I got a firsthand experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and it was dissipating pretty good. And we started following it, and it was heading, you know, along the river. And as we were going through it, my dad decided, you know, we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.

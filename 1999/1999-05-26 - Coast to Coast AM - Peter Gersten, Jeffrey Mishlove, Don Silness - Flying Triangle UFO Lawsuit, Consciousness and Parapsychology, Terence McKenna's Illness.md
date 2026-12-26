@@ -2169,7 +2169,7 @@ Or could it just possibly be that we are now moving into an area that we really 
 I suppose only time will tell.
 
 [02:56:53] Art Bell:  
-Yes, indeed. First time caller line, you're on the air with Dr. Mishlove. Hello.
+Yes, indeed. First-time caller line, you're on the air with Dr. Mishlove. Hello.
 
 [02:56:57] Caller 9:  
 Good morning, Art, and good morning, Dr. Mishlove. Good morning. Earlier in the program, there was a discussion of attention deficit disorder in the. right.
@@ -2283,7 +2283,7 @@ You're hanging in there, huh?
 I sure am.
 
 [03:05:11] Art Bell:  
-All right, then here they come again. First time caller line, you're on the air. Good morning.
+All right, then here they come again. First-time caller line, you're on the air. Good morning.
 
 [03:05:16] Caller 11 (Joseph):  
 Good morning, Art. This is Joseph from Seattle, Washington.
@@ -2481,7 +2481,7 @@ Well, the next opportunity we have to ask him about that, we'll have to do
 some time traveling ourselves.
 
 [03:15:42] Art Bell:  
-Yeah, that's right. First time caller line, you're on the air with Dr. Mishlove. Hello.
+Yeah, that's right. First-time caller line, you're on the air with Dr. Mishlove. Hello.
 
 [03:15:47] Caller 14 (Chris):  
 Ah, good morning. Good morning. This is Chris calling from Milwaukee.

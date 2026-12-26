@@ -1043,7 +1043,7 @@ Bye.
 All right, there you have it, Doctor Steven Greer, and that was one hell of an interview, wasn't it? I'm Art Bell, and we'll be back with one more hour of open lines. Don't touch that dial.
 
 [02:56:41] Art Bell:  
-We've got an hour. I just I want to reread something that I read to Dr. Greer, which comes from abcnews.com, an article by Fred Moody dealing with the Big Bang, as well as where any of us can deal with the Big Bang, and it's this particular part of the article is entitled "The Doomsday Machine," and it reads: This doomsday scenario dovetails creepily with a speculation put forth by the late Carl Sagan in his book Cosmos. Sagan believed that we could never find evidence of life anywhere in the universe because the pattern of evolution has been the same everywhere. Life begins and evolves through millions of years, cosmically just a blink, to the very moment when it inevitably destroys itself. The nature of consciousness is such that evolution itself is a doomsday machine. Think about that line: the nature of consciousness is such that evolution itself is a doomsday machine. Sagan considered nuclear war the likeliest cause of that destruction. However, the creation of an annihilating black hole is more plausible, and you know they're working on that right now. You know about that, right? I don't know about a black hole, but they are certainly working on a collider that will reproduce what they hope to be a mini Big Bang. And I wonder if that just might not be what civilizations have been working on when all of a sudden they simply blink out. And you've got to wonder if any of them ever get past the discovery and implementation of element 92 and experiments like the one being worked on right now. It could just sort of cause us to blink out. That's it. All over. Fascinating. Open lines. First time caller line. You're on the air. Hi.
+We've got an hour. I just I want to reread something that I read to Dr. Greer, which comes from abcnews.com, an article by Fred Moody dealing with the Big Bang, as well as where any of us can deal with the Big Bang, and it's this particular part of the article is entitled "The Doomsday Machine," and it reads: This doomsday scenario dovetails creepily with a speculation put forth by the late Carl Sagan in his book Cosmos. Sagan believed that we could never find evidence of life anywhere in the universe because the pattern of evolution has been the same everywhere. Life begins and evolves through millions of years, cosmically just a blink, to the very moment when it inevitably destroys itself. The nature of consciousness is such that evolution itself is a doomsday machine. Think about that line: the nature of consciousness is such that evolution itself is a doomsday machine. Sagan considered nuclear war the likeliest cause of that destruction. However, the creation of an annihilating black hole is more plausible, and you know they're working on that right now. You know about that, right? I don't know about a black hole, but they are certainly working on a collider that will reproduce what they hope to be a mini Big Bang. And I wonder if that just might not be what civilizations have been working on when all of a sudden they simply blink out. And you've got to wonder if any of them ever get past the discovery and implementation of element 92 and experiments like the one being worked on right now. It could just sort of cause us to blink out. That's it. All over. Fascinating. Open lines. First-time caller line. You're on the air. Hi.
 
 [02:59:08] Caller 1 (Blackie):  
 Good morning, sir.
@@ -1166,7 +1166,7 @@ Hi. I can't believe I actually finally got through to you.
 You have.
 
 [03:05:17] Caller 3 (Nicole):  
-Well, Art, a long time listener, first time caller.
+Well, Art, a long-time listener, first-time caller.
 
 [03:05:20] Art Bell:  
 Yes, ma'am.
@@ -1298,7 +1298,7 @@ If it was not for the medication, she would not be as healthy as she is now.
 You are dead flat right as I recall. She was found in a really unusual situation in a yard. There was a story about it. I hopefully she's okay now. She's right. No, I don't buy into this argument about psychiatric drugs. It's just that we perceive that more crimes of this sort are committed by people who are using these drugs. But remember, these are disturbed. This is the model is of a disturbed person, and those are the people that are getting these drugs. So naturally, there are going to be a disproportionate number of them that end up, you know, in going the wrong way. The story that is not told in these scare tactics about these drugs is how many people are helped and live healthy, viable lives as a result of proper medication and dosage. And it's very important that they find the right level for that person.
 
 [03:12:12] Art Bell:  
-Wildcard line, you're on. Oops, have been on the air. You're a dial tone. First time caller line. You're on the air.
+Wildcard line, you're on. Oops, have been on the air. You're a dial tone. First-time caller line. You're on the air.
 
 [03:12:17] Caller 4 (Marcy):  
 Oh God, thank you, Art, the voice of reason. I'm so glad you said what you said. That's great. I'm calling. I wanted to call while Dr. Greer was on the air. I'm really glad you had him. He was great.

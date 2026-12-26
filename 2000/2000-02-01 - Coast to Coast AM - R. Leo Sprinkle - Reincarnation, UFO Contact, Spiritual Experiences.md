@@ -149,7 +149,7 @@ You're welcome, call me Leo, if you wish. But yes, indeed, it seems as if the qu
 Or is it the security of their secret from us? All right, Leo, hold on. Somehow, somebody with a doctorate deserves a professor title, and he does. So I'll see what I can do. I don't know. That's pretty informal. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:19:30] Ross Mitchell (recording):  
-Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:18] Art Bell:  
 Professor Leo Sprinkle is here. He's been around a long, long time investigating kinds of things that we talk about on this program. He knew Doctor Sagan, and I am going to ask him about Doctor Sagan in a moment. Somebody who was on, I guess, boards with him. So we'll ask about Doctor Sagan because he's a pretty interesting topic. All right, back now to Professor Leo Sprinkle, and welcome back. Here we are again. You served on some committees, I guess, with Doctor Sagan, Carl Sagan.
@@ -314,7 +314,7 @@ Yes, yes.
 Doctor, hold on. We'll be right back. We're going to break here at the top of the hour. Professor Leo Sprinkle is my guest. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
 [00:39:45] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:21] Art Bell:  
 You know the movie we were talking about that I have so much respect for. That was for Carl Sagan's Contact. That's where that bumper came from. Remember that in the movie? Want to take a ride? I couldn't resist. Professor Leo Sprinkle, we'll be right back. Once again, Professor Leo Sprinkle, Doctor, did you get a chance to see the Sixth Sense?
@@ -652,7 +652,7 @@ Oh yes. That don't have our best interests in mind. Oh yeah, there are. But you 
 We're at the top of this hour. Do you want to stick around, answer a few phone questions, or okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love. It's probably the most powerful thing in the universe, I suspect. Oh, my God.
 
 [01:18:45] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:19:20] Art Bell:  
 You know there's a lot of energy in this record, and I think that's what I like about it. Doctor Leo Sprinkle, you should have been paying attention to those phone numbers because we are going to get working over the phone lines and let you ask whatever question you want. Coming up in a moment. Here's something to think about. "I kind of like this, Art. I've always wondered if the Greys are friendly, sane beings or evil, insane beings. I think you may have stumbled on the perfect litmus test for them: Ramona's cookies versus orange test. Would they choose the cookie or the orange? If they go for the cookie, we're okay. But if they go for the orange, we're in trouble, right, Art?" I don't know. By the way, man, who wrote that fax to me about the Greys being friendly sane beings or evil insane beings, he finishes up by saying, "You know, Art, I don't think I want to be in a federation of beings that can pass up a chocolate chip cookie for an orange." Welcome back, Doctor. We're about to go to the phones, but here's one other really really interesting fax. Responding to the first fax I had to the person who says that he can't remember his past lives and hence they don't exist, can he remember what he did on January 4th two years before? No, make that after he was born. The answer to that is obviously no. So does that part of his life not exist? In other words, how much can we really remember, even in this life, let alone what happened a few centuries ago? That's a really good point.
@@ -687,7 +687,7 @@ Maybe you progress straight to something else.
 I remembered another event. There's some good work by various psychoanalysts regarding earliest recollection and how we may choose something that happened when we were seven years old or five or four or three, but we choose an event that tells us something about life, whether life is threatening or comfortable, whether people are pleasant or mean, and something about the way we perceive ourselves. So the earliest recollection may not necessarily be the earliest event that we could have remembered, but we glom on to it according to this notion in order to teach ourselves a lesson about life.
 
 [01:22:44] Art Bell:  
-Fascinating. All right, let's do it. First time caller line, you're on the air with Professor Leo Sprinkle. Hi.
+Fascinating. All right, let's do it. First-time caller line, you're on the air with Professor Leo Sprinkle. Hi.
 
 [01:22:50] Caller 1:  
 Hi.
@@ -1245,7 +1245,7 @@ And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in Ind
 Good night.
 
 [01:59:58] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:34] Art Bell:  
 It is indeed. Good morning, everybody. A little while ago, we were talking about our earliest memories, and I said I remember when I was in diapers, and I do. And what I remember about them is they didn't absorb worth a damn. I mean, once you fouled yourself, you were walking with it until Mom got around to you, and that's what I remember about diapers. How about the rest of you? Remember that that early in your life? About my first memory, damn diapers. Before they had the cloth ones, which I guess needs me. Anyway, we're headed toward open lines. That's coming up next. Stay planted. Yeah, I think the following has to be recognized. This is from Peter in Milwaukee. Says, you know, "Hi Art, about Mission to Mars, the movie coming up. They have a website. I missed the commercial since I didn't watch the Super Bowl. And if you go to their website, it says you'll never see their commercial again, except on that website where you can see it as many times as you want, unless of course you have web TV, like I do. Some of these sites require Flash or other downloads. But anyway, not the reason for the fax. The reason is on their website they list links. I raced over, expecting to find Richard C. Hoagland's site and even Dr. Mark Carlotto's excellent site. And guess what? All the links, and there are quite a number of them, are to NASA's sites. What the hell is this all about? It is Richard C. Hoagland who's done the most to create interest in Cydonia, tirelessly working on it and writing the best book on it, and he is ignored. NASA, which has been poo-pooing it, gets the linkages. Is Richard going to let this sit, or do we do some faxing, emailing? They have supplied an email number on their site to get at least his site listed on the Mars sites. Related question: How much direct input did Richard have on the movie script, ideas, and so forth?" I don't know. We'll ask Richard, but he certainly called our attention to it the other night when he was on. And I think this faxer is dead right. NASA has done nothing but officially poo-poo the whole Sidonia thing. Again and again and again, they've laughed it off and joked about it and been a little cruel at times. And yet they've been the consultants and get all the links on the website from the movie, about where, Sidonia, the old trick of light and shadows plays, right? I think the faxer has got a pretty good point.
@@ -1833,7 +1833,7 @@ Yes. I guess that on the international line.
 That's right.
 
 [02:27:26] Art Bell:  
-All right. Well, I'll take that advisement. Thank you. First time caller line. You're on the air.
+All right. Well, I'll take that advisement. Thank you. First-time caller line. You're on the air.
 
 [02:27:30] Caller 19:  
 Good morning. How are you today?
@@ -1971,7 +1971,7 @@ Well, I know, but at least-
 I didn't come up with the correct data because of the case-
 
 [02:33:29] Art Bell:  
-Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First time caller line, you're on the air.
+Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First-time caller line, you're on the air.
 
 [02:33:58] Caller 21 (Stan):  
 Hello.

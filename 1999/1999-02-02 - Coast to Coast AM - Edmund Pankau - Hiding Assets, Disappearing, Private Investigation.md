@@ -293,7 +293,7 @@ Of course, I don't know how you felt about her.
 We both, but it probably would have been vaporized.
 
 [00:29:42] Art Bell:  
-Possibly. All right, sir. I appreciate the call. Yes, women don't like that. I do that all the time when we go out for a walk at night. I tell Ramona, "This is how you signal them," and I've got a very bright light, to the world's brightest spotlight. They definitely see that, so I fool around with that all the time. Tempting fate. First time caller line, you are on the air. Hi.
+Possibly. All right, sir. I appreciate the call. Yes, women don't like that. I do that all the time when we go out for a walk at night. I tell Ramona, "This is how you signal them," and I've got a very bright light, to the world's brightest spotlight. They definitely see that, so I fool around with that all the time. Tempting fate. First-time caller line, you are on the air. Hi.
 
 [00:30:07] Caller 5:  
 Hello, Art Bell. Big howdy-doody to you, sir,
@@ -608,7 +608,7 @@ Hateful and powerful.
 I will bring Armageddon to the world. I don't feel that way at all about Benjamin Netanyahu. I think he's one of the best they've ever had in Israel, frankly, and I like him a lot. But then again, I'm the one they call the devil's toe jam, right? But maybe we have some in common. We will be right back.
 
 [00:38:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:40:05] Art Bell:  
 Ah, Brandy, what a fine wife you'd make. And indeed, one day Brandy got married. She was a fine figure of a woman with a great personality. But then years later, Brandy turned into a horrible, shrieking shrew of a bitch, and you had to get away from her. Having been away from the ocean for a while, how would you do it? Well, my guest is going to come on and tell you. He's the author of Hide Your Assets and Disappear. I love that title. He's actually a PI, Edmund J. Pankau. And I may be slaughtering his name. I hope not. I'll tell you more about him in a minute. All right. I hope that Premiere executives, Jacor, Clear Channel are listening very carefully this morning. Edmund J. Pankau, have a dry sense of humor, is one of the nation's top ten private investigators. He has also become recognized as one of the most informed financial and asset recovery experts in the country. His expertise has prompted many clients in industry and government to utilize his investigative talents to document fraud, locate and recover hidden assets. Now he's a best-selling author and renowned public speaker. In his fifth book, Hide Your Assets and Disappear, he's taken an about-face approach to his search and recovery techniques that he has taught to thousands at seminars and spelled out in fine detail in his bestseller. Check It Out. In other words, I guess he has tracked people down for most of his adult life, and so he would be the ideal guy to tell you how you could not get tracked down, right? He is an associate editor for PI Magazine, private investigator and contributing writer to International Living. He writes regularly for numerous financial and investigative trade journals, authored several award-winning books on privacy and investigation, which include, of course, Check It Out: Everyone's Guide to Investigation. How to Make $100,000 a Year as a Private Investigator. That sounds like fun. Wonder if that is fun work. His experiences in numerous high-profile cases have been featured in such national publications as Time, Business Week, People, USA Today, New York Times. He's been interviewed on literally hundreds of local and syndicated radio talk shows, including ABC's 20/20, Larry King Live, BBC London, and so forth and so on. Let's see. He has investigated some of the highest-profile cases in American history, located the hidden assets of foreign dignitaries, bank embezzlers, celebrities, and politicians. Oof! Has served as an expert witness in many precedent-setting court cases and trials, resulting in the recovery of millions of dollars for his clients. He's a graduate of Florida State University's School of Criminology, the founder and director of the Pankau Consulting, an international investigative agency headquartered in Houston, Texas, which is where he is. Welcome to the show.
@@ -1914,7 +1914,7 @@ You're kidding!
 Oh, listen, this is a done deal, and they get the money back in their bank, you know, eight o'clock Monday morning, and they made themselves a tenth of a percent or something.
 
 [01:42:52] Art Bell:  
-Wow, wow! I say again, first time caller line, you're on the air with Ed Pankau. Hi.
+Wow, wow! I say again, first-time caller line, you're on the air with Ed Pankau. Hi.
 
 [01:42:59] Caller 13 (Tom):  
 Hi, Art. Got a question for Ed here.
@@ -2235,7 +2235,7 @@ I bet you have in your business. Okay, stay right where you are. We'll be right 
 Don't touch that dial.
 
 [01:55:48] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903.
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903.
 
 [01:56:25] Art Bell:  
 Good morning, Ed Pankau is my guest. He's a private investigator. He's got a brand new book out. It's called Hide Your Assets and Disappear. We'll talk more with him in a moment. You have questions? Get in line. A lot of people want to talk to Ed.
@@ -2522,7 +2522,7 @@ So in other words, you obviously put your money where your thought pattern was, 
 Listen. My daddy told me that an ounce of prevention was worth a fifth of cure, and I would recommend to everybody that they get some of the preserved foods that you're advertising, and they just have 30 days worth of stuff just in case.
 
 [02:14:37] Art Bell:  
-Just in case. All right. Well, I've got a million questions, but I've also got a million phone lines here. First time caller line, you're on the air with Ed Pankau. Hi.
+Just in case. All right. Well, I've got a million questions, but I've also got a million phone lines here. First-time caller line, you're on the air with Ed Pankau. Hi.
 
 [02:14:47] Caller 19:  
 Good morning, Art, and good morning, Ed. It's a real pleasure. I've been listening for four months, and this is the first time I got through.
@@ -2810,7 +2810,7 @@ But a good government tap, there's no way in hell. People say, "Oh, I hear click
 That's it. That's just the squirrel running down the cables. But you know, if a government agency taps a phone, they do it at the central station, and there is nothing to find. It's only the amateurs that go to Radio Shack, and get the recorder with the voice activation and the two alligator clips. Those are the only kind you'll ever find.
 
 [02:26:40] Art Bell:  
-Yeah, yeah, yeah. No, that's exactly right. First time caller line, you're on the air with Ed Pankau. Hi.
+Yeah, yeah, yeah. No, that's exactly right. First-time caller line, you're on the air with Ed Pankau. Hi.
 
 [02:26:47] Caller 23:  
 Hi, I just have a question for Ed.
@@ -3056,7 +3056,7 @@ Oh sure.
 All right, good. Hold on through the top of the hour. We will be right back with Edmund Pankau. This is really interesting. His book is really interesting. Hide Your Assets and Disappear. Get that social security card. Rolling.
 
 [02:33:44] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's
 
 [02:34:30] Art Bell:  
 Again, here I am. Ed Pankau is my guest. His book is just coming out. You can get it. It's called "Hide Your Assets and Disappear." Down Belize way. Belize really is just one place where you can go. There are others: Central America, South America. We'll ask about all of that as Ed comes back in just a moment.
@@ -3528,7 +3528,7 @@ But if you just wanted to have two without intent to defraud,
 Well, then the question is going to be why the government does not want you to have two, and they say no, you're entitled to one. That's what you're entitled to, and by the book, that's what you're entitled to.
 
 [02:55:15] Art Bell:  
-I see. All right, first time caller line, you're on the air with Ed Pankau. Where are you calling from, please?
+I see. All right, first-time caller line, you're on the air with Ed Pankau. Where are you calling from, please?
 
 [02:55:19] Caller 29 (Tim):  
 Hi, this is Tim, and I'm calling from St. Louis, Missouri.
@@ -3780,7 +3780,7 @@ All right. Thank you very much.
 Thanks a lot, right?
 
 [03:05:11] Art Bell:  
-Right. First time caller line. You're on the air with Ed Pankau. Hi.
+Right. First-time caller line. You're on the air with Ed Pankau. Hi.
 
 [03:05:14] Caller 33 (Dottie):  
 Hi, this is Dottie.
@@ -3795,7 +3795,7 @@ Salem, Oregon.
 Okay, all right.
 
 [03:05:20] Caller 33 (Dottie):  
-First time caller. I listen to you a lot. I have a question about my sister has a problem with school loan that she got several years ago, and the creditors are after her. And they said that they she has to pay it back because it's a federal government school loan, I think. The government loan.
+First-time caller. I listen to you a lot. I have a question about my sister has a problem with school loan that she got several years ago, and the creditors are after her. And they said that they she has to pay it back because it's a federal government school loan, I think. The government loan.
 
 [03:05:44] Edmund Pankau:  
 Well, the thing is, the if it's a federal government loan, that really doesn't make any difference from any other kind of loan. It's a debt, and number one, you pay those things when and if you can. The first thing you do is pay for your groceries, for you and this and take care of your kids. They can't put you in jail for this. This is not you know 16th century England. And if worst comes to worst, you know they can always restructure that debt. You can file bankruptcy and do a restructure, wipe it out if you have no other choice. Whatever. The credit bureaus, particularly in these collection agencies, use the guise of the federal government to try to collect debts and saying, well, it's the government, and it's no that kind of debt is really no different than any other kind of debt. It's just like a credit card debt.

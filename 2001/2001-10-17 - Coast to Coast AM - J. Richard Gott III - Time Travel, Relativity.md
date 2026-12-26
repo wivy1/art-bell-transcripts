@@ -143,13 +143,13 @@ And I want to know why the government is holding the 911 recordings back because
 I suppose it's all, quote, part of the investigation, right? Now the criminal investigation, end quote. But you know, who knows? I agree with you. I don't see why we can't get to hear these things. It doesn't seem like it would compromise an investigation. Listen, I got to run. Thank you. Take care. I'm Art Bell. This is Coast to Coast AM.
 
 [00:19:44] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
 It is indeed. God, it's good to be here. You may have noticed that I make music more a part of what I do than a lot of other talk show hosts do, and that's because I love music. That's really the only reason I absolutely love it. Anyway, good morning. Open lines continue in a moment. Stay right where you are.
 
 [00:21:02] Art Bell:  
-All right. One quick announcement. I should have said this earlier regarding snail mail. No more snail mail. That's one effect all of this is having on me now, for obvious reason. My wife opens my mail, and then she constructs a pile of mail for me to consider. But because of the mass amount of mail that we get, we get mail many bins at a time. You know what a bin is like-a bin of mail, thousands of letters and packages. Now, obviously, because I'm national media, there is so you know there's some risk involved. Fortunately, we were so backed up with our mail that since September 11th, we haven't opened anything. Thank God, we've got it all, and we're going to first of all, we're going to refuse any future mail TFN till further notice. Secondly, regarding the mail we have, I don't know how we're going to dispose of it now. Maybe the authorities would like to come take a look, because there could well be something in our mail. But if there is, I'm not going to allow my wife to find it, nor am I going to go searching for it myself. But we have just kept the mail; we have it all since 9/11. It wouldn't surprise me. As a matter of fact, as I said earlier, it would not surprise me, but that the attack is much wider than we know right now, with regard to the cases, we know about the high-profile cases of anthrax. I think it's been a larger attack, and it wouldn't surprise me. But my mail contains some, and I'm not going to go find it. Nor am I sure as hell not to let my wife go find it. So, we have the mail. Some authority wants to come and go through it. They're welcome to it. Otherwise, we're going to have to decide what to do with it. With regard to future mail, we're not going to accept it for obvious reasons. Mail is nice. It's not worth dying for. So that's that. And if you want to reach me, best way is email `artbell@mindspring.com`. That's artbell, A-R-T-B-E-L-L, at `mindspring.com`. First time caller line. You are on the air. Hello.
+All right. One quick announcement. I should have said this earlier regarding snail mail. No more snail mail. That's one effect all of this is having on me now, for obvious reason. My wife opens my mail, and then she constructs a pile of mail for me to consider. But because of the mass amount of mail that we get, we get mail many bins at a time. You know what a bin is like-a bin of mail, thousands of letters and packages. Now, obviously, because I'm national media, there is so you know there's some risk involved. Fortunately, we were so backed up with our mail that since September 11th, we haven't opened anything. Thank God, we've got it all, and we're going to first of all, we're going to refuse any future mail TFN till further notice. Secondly, regarding the mail we have, I don't know how we're going to dispose of it now. Maybe the authorities would like to come take a look, because there could well be something in our mail. But if there is, I'm not going to allow my wife to find it, nor am I going to go searching for it myself. But we have just kept the mail; we have it all since 9/11. It wouldn't surprise me. As a matter of fact, as I said earlier, it would not surprise me, but that the attack is much wider than we know right now, with regard to the cases, we know about the high-profile cases of anthrax. I think it's been a larger attack, and it wouldn't surprise me. But my mail contains some, and I'm not going to go find it. Nor am I sure as hell not to let my wife go find it. So, we have the mail. Some authority wants to come and go through it. They're welcome to it. Otherwise, we're going to have to decide what to do with it. With regard to future mail, we're not going to accept it for obvious reasons. Mail is nice. It's not worth dying for. So that's that. And if you want to reach me, best way is email `artbell@mindspring.com`. That's artbell, A-R-T-B-E-L-L, at `mindspring.com`. First-time caller line. You are on the air. Hello.
 
 [00:23:12] Caller 4:  
 Hello. Hello.
@@ -440,7 +440,7 @@ Okay. Okay.
 Thank you.
 
 [00:34:15] Art Bell:  
-Deal. Thank you. First time caller line, you're on the air. Good morning.
+Deal. Thank you. First-time caller line, you're on the air. Good morning.
 
 [00:34:19] Caller 8 (Jesse):  
 Hi, Art.
@@ -593,7 +593,7 @@ Thank you.
 Thank you very much for the call. Take care. From the high desert, this is Coast to Coast AM.
 
 [00:39:11] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:40:00] Art Bell:  
 All right, tonight we're going to have an anti-war show. That's right, anti-war. You know, we're not going to talk about the war. We're going to do something a little different. We're going to talk to a Harvard, Harvard. Now there was a critical, fatal mistake. A Princeton. We're going to talk to a Princeton professor about time travel, which is one of my favorite topics in all the world. You know me in time travel. I'm the guy who went to Mackinac Island to have a reunion for a movie all about time travel. That's me in time travel and so much more. I actually have a time machine, one which I've never tried. I've always been chicken to try it. But Professor J. Richard Gott from Princeton will be here talking about exactly that time travel. I'll tell you more about him in a moment. Stay right where you are. Now, J. Richard Gott is a professor of astrophysics at Princeton University, a Phi Beta Kappa, summa cum laude graduate in physics from Harvard. Oh, he was at Harvard. Okay, I didn't blow that too badly. In 1969. He received his Ph.D. in astrophysics from Princeton in 1973. All right, he was a postdoctoral fellow at the California Institute of Technology and at Cambridge University in England before returning to join the Princeton faculty. He is noted for his contributions to cosmology and general relativity. He received the Robert J. Trumpler Award from the Astronomical Society of the Pacific and was named Alfred P. Sloan Fellow. Heavyweight. In 1998, he received the Astronomical League Award and Princeton's President's Award for Distinguished Teaching. My my my! He was for many years chair of the judges for the Westinghouse and Intel Science Talent Search, the oldest and most prestigious science competition for high school students in the United States. Wow! He has also served as chair of the advisory committee for the Hayden Planetarium renovation. Contributed to the theory that the universe will continue to expand forever. Oh, we'll talk about that. He and his colleagues proposed that the clustering pattern of galaxies in the universe should be sponge-like, a prediction now confirmed by numerous surveys. He discovered exact solutions to Einstein's field equations for the gravitational field around one cosmic string in 1985, and two moving cosmic strings in 1991. The second solution has been of particular interest because, if the strings move fast enough, at nearly the speed of light, time travel to the past can occur. His paper, "Can the Universe Create Itself?" explores the idea of how the laws of physics may permit the universe to be its own mother. Its own mother. All these topics that we're going to talk about tonight in detail are discussed in his book, "Time Travel in Einstein's Universe." Here is Professor Gott. Professor, welcome to the program.
@@ -821,7 +821,7 @@ Then it's less likely that we're around because there's by the Copernican princi
 One fortieth, professor, hold it on that note. We're at the bottom bar, and we'll be right back. Stay right there.
 
 [00:58:16] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:05] Art Bell:  
 That probably has something to do with time travel, doesn't it? Good morning. Professor J. Richard Gott, Princeton professor on time travel, is my guest. That's exactly what we're talking about. Time travel. Real time travel. And yes, it is possible. In a moment, we'll discuss a little more about the future of the human race, what we think about it, and then we'll move on. Stay right there.
@@ -1084,7 +1084,7 @@ So now you're on the year 3000 and six months, and you it's four light years bac
 Professor, professor, hold on, we'll be right back. This is Coast to Coast AM, top of the hour, coming up.
 
 [01:18:27] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:19:19] Art Bell:  
 Professor J. Richard Gott is my guest from Princeton. He is a physics professor here talking about time travel, and he says it's possible. We're going to discuss all kinds of things that relate to time travel, one way or the other. He'll be right back. Stay right where you are. All right, back now to Professor Gott. So, Professor, even with all you have told me, I'm still not totally clear. You're saying that under no circumstances would time travel to a time earlier than the time machine was invented be possible. Is that an absolute or?
@@ -1588,7 +1588,7 @@ Sure.
 Stay right where you are. We will be right back. Coast to Coast AM in the nighttime.
 
 [01:59:40] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:17] Art Bell:  
 Those are the numbers, according to the professor, Professor Gott. Yesterday's gone, all right. You can't go back. You might be able to go to tomorrow, but that would have to be from the day after tomorrow. Yesterday's gone, and it's not coming back. But the professor is in a moment.
@@ -1753,7 +1753,7 @@ Yes.
 And so that means that the people on the planet that you think has done all this terrible stuff to you, actually, when they're in spirit on the other side, they're the ones that love you the most. And so I wanted to ask him if he felt that the way we could get to the next level instead of bombing everybody, if we would forgive them and send them love, if that would help us get to the next level.
 
 [02:09:37] Art Bell:  
-Well, it would probably cause our extinction if you're referring to the current situation. That would be my take on it, and I don't think it's exactly a physics question. So we'll pass that one up. Bomb them with love. First time caller line, you're on the air with Professor Gott. Hello.
+Well, it would probably cause our extinction if you're referring to the current situation. That would be my take on it, and I don't think it's exactly a physics question. So we'll pass that one up. Bomb them with love. First-time caller line, you're on the air with Professor Gott. Hello.
 
 [02:09:53] Caller 13:  
 Hi, Art. Hi, Professor.
@@ -1867,7 +1867,7 @@ Yeah, that's not my field, but you know, I would say that you know, scientists, 
 Well, so in other words, professor, a lot of physicists and hard scientists have to be literally hit in the head with a meteor before they buy it. Professor, hold on, we'll be right back. I'm Art Bell. This is Coast to Coast AM, and we're talking about time and time travel, and really the nature of everything.
 
 [02:18:42] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:19] Art Bell:  
 It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `amazon.com` where you can snatch up a copy for yourself. Professor, we'll be right back.
@@ -1911,7 +1911,7 @@ Right.
 That might be helpful. Yeah.
 
 [02:22:29] Art Bell:  
-Okay. First time caller line. You're on the air with Professor Gott. Good morning.
+Okay. First-time caller line. You're on the air with Professor Gott. Good morning.
 
 [02:22:33] Caller 14:  
 Good morning.

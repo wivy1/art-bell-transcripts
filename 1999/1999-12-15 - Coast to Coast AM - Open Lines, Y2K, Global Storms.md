@@ -1236,7 +1236,7 @@ Yeah, unfortunately, that tends to be the way it happens. But yeah, you had Jim 
 If I thought—thank you—it would go anywhere at all, I would do that. But I don't. I don't think we would conclude anything, and it would be just as mushy and smoky and hard to deal with as as ever. I really don't think we would determine anything, and I don't think we're going to know until they really tell us. And they're not going to really tell us until most of us are gone or too old to care that much.
 
 [01:48:58] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [01:49:00] Caller 16 (Mike):  
 Hey, up.
@@ -2847,7 +2847,7 @@ Right in there.
 Art, good luck in the new year.
 
 [02:54:01] Art Bell:  
-Thank you, and the very same to you, sir. First time caller line, you're on the air.
+Thank you, and the very same to you, sir. First-time caller line, you're on the air.
 
 [02:54:06] Caller 37 (Tony):  
 Hello. Hello. Hey, Art.
@@ -2910,7 +2910,7 @@ All right.
 One, what do you remember of any physical sensations that you had? And two, how did you feel when you woke up?
 
 [02:58:56] Art Bell:  
-Okay. I'll answer both. Number one, there were no physical sensations, none whatsoever. It was completely devoid of any physical sensation whatsoever. It was impossible to describe to you the feeling. It was very quick, and I was completely out of my body. I didn't have a second thought for my body, and I was in a state of extreme ecstasy. There's really no, and that's insufficient to describe what I felt. I really still have not, haven't come up with words to describe it. Secondly, I wouldn't call it waking up. I wasn't asleep. I just slammed back into my body because I was so shocked about what happened, and I was extremely excited about what had just happened. But to answer your question, no physical sensation whatsoever. It was entirely beyond the physical. I don't know if that really does justice to any of that. First time caller line. You're on the air. Hi.
+Okay. I'll answer both. Number one, there were no physical sensations, none whatsoever. It was completely devoid of any physical sensation whatsoever. It was impossible to describe to you the feeling. It was very quick, and I was completely out of my body. I didn't have a second thought for my body, and I was in a state of extreme ecstasy. There's really no, and that's insufficient to describe what I felt. I really still have not, haven't come up with words to describe it. Secondly, I wouldn't call it waking up. I wasn't asleep. I just slammed back into my body because I was so shocked about what happened, and I was extremely excited about what had just happened. But to answer your question, no physical sensation whatsoever. It was entirely beyond the physical. I don't know if that really does justice to any of that. First-time caller line. You're on the air. Hi.
 
 [03:00:10] Caller 39:  
 Hi. That Gordon Bell person.
@@ -3045,7 +3045,7 @@ How are you this morning?
 Fine.
 
 [03:03:48] Caller 41:  
-I'm phoning from Alberta, Canada. This is a first time caller.
+I'm phoning from Alberta, Canada. This is a first-time caller.
 
 [03:03:52] Art Bell:  
 Yes, sir.
@@ -3081,7 +3081,7 @@ Well, we probably will be the fuel of the future because I don't think the oil c
 Well, I don't know. That's one way to look at it. The other is, we have yet to develop economically viable alternative energy sources, and without oil, we'd be going nowhere.
 
 [03:06:01] Art Bell:  
-First time caller line, you are on the air. Hello.
+First-time caller line, you are on the air. Hello.
 
 [03:06:05] Caller 42 (Matt):  
 Hi, Art. This is Matt. How you doing?

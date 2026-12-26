@@ -2223,7 +2223,7 @@ But you made it you kind of made it sound that way because you said that it was 
 Is that the question? No, well, not from afar necessarily. More like they felt differently after the act, like as if someone else did it, even though they have the memories. Now, I'm not saying, and this is just the questions. It has nothing to do with my beliefs or what I share with them. These are just the questions that I've gotten. How they felt.
 
 [02:18:30] Art Bell:  
-All right, well, look, there's a million people who want to talk to you. Okay. I've got a line, you know, bank full of lines here, so I better do some of that. I could occupy your time all night long. First time caller line. You're on the air with Albert Taylor. Hello.
+All right, well, look, there's a million people who want to talk to you. Okay. I've got a line, you know, bank full of lines here, so I better do some of that. I could occupy your time all night long. First-time caller line. You're on the air with Albert Taylor. Hello.
 
 [02:18:43] Caller 5:  
 Hello. I just had a question and a comment. Yep. Question: If you think that out-of-body experience is so great, and that you know existence on this earth on a physical body is negative, I answer
@@ -2640,7 +2640,7 @@ Right. Okay. And you will not cease to exist. That's what the. That's what's won
 Oh wow. Okay. Well, thank you very much.
 
 [02:41:40] Art Bell:  
-All right. Thank you, ma'am. Take care. And first time caller line, you're on the air with Dr. Albert Taylor. Hi. Hello.
+All right. Thank you, ma'am. Take care. And first-time caller line, you're on the air with Dr. Albert Taylor. Hi. Hello.
 
 [02:41:47] Caller 9:  
 Hello.
@@ -2962,7 +2962,7 @@ Yeah. Well, that's reassuring. I mean, lose your keys or your wallet-that's bad 
 Yeah.
 
 [03:04:24] Art Bell:  
-Lose your body, and it's very traumatic. It's extremely. It's hard to find a new one. Yeah. You can't go down there and throw out a card and get a new one. First time, reissue. First time caller line. You're on the air with Albert Taylor.
+Lose your body, and it's very traumatic. It's extremely. It's hard to find a new one. Yeah. You can't go down there and throw out a card and get a new one. First time, reissue. First-time caller line. You're on the air with Albert Taylor.
 
 [03:04:37] Caller 14 (Andrew):  
 Hi, Art. This is Andrew from Boston.
@@ -3316,7 +3316,7 @@ All right, then don't. I mean, it's just something to think about.
 Yeah, you know, that.
 
 [03:23:59] Art Bell:  
-Don't answer it. First time caller line. You're on the air with Dr. Albert Taylor. Hello.
+Don't answer it. First-time caller line. You're on the air with Dr. Albert Taylor. Hello.
 
 [03:24:04] Caller 18:  
 Hello.

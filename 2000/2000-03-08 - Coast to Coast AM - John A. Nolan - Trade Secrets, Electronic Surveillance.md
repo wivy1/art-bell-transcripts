@@ -26,7 +26,7 @@ There never is going to be another ABBA. They were just absolutely one of the be
 Even ABBA could never be that again. Absolute perfection in music. By the way, the photograph I want you to see of Georgia Durante, who's going to be on tomorrow night, is on my website now. The way to get to it is good. Go down to her name, and just to the right of her name, this woman who was a getaway driver for the mafia has her photograph. And boy, I'm telling you, an absolute stone fox, Mrs. Soprano, off on the way, and more. It's going to be an interest should be a very interesting interview tomorrow night. John Nolan here at the top of the hour, and we'll be talking more about Echelon and other stuff like Echelon. So that should be interesting. In the meantime,
 
 [00:21:59] Art Bell:  
-I'm wondering if I should do a night of possessed people. This was a listener suggestion that I thought had great merit. Doing a whole night of people who are actually who actually believe they are possessed by an entity. You can see what kind of trouble that would invite for me. And what I would get. I'm probably going to schedule a night of the possessed. I think I'm going to do it. First time caller line, you're on the air. Hello. Hello. Going once, going twice, gone with the wind. Wildcard line, you're on the air. Good morning.
+I'm wondering if I should do a night of possessed people. This was a listener suggestion that I thought had great merit. Doing a whole night of people who are actually who actually believe they are possessed by an entity. You can see what kind of trouble that would invite for me. And what I would get. I'm probably going to schedule a night of the possessed. I think I'm going to do it. First-time caller line, you're on the air. Hello. Hello. Going once, going twice, gone with the wind. Wildcard line, you're on the air. Good morning.
 
 [00:22:48] Caller 1:  
 Yeah, hi. I was wondering if your network is going to continue. I mean, you're on three nights a week.
@@ -242,7 +242,7 @@ Well, I know, but if you took all the people that feel that way and put them tog
 Well, that's probably true, but the point is that there are solutions out there, and
 
 [00:28:59] Art Bell:  
-Well, yeah, sure. If if all of yeah, sure, that's right. There's solutions out there, but not. Let's talk about workable solutions. Is everybody going to give up, or even most of the people in America? Do you think they're going to give up their cars? either walk or heaven knows what. Get a bicycle. Yeah, right. What are the chances of that really happening? Sorry, I don't think one in well. Let's see. Saganism, billions and billions and billions. First time caller line, you're on the air.
+Well, yeah, sure. If if all of yeah, sure, that's right. There's solutions out there, but not. Let's talk about workable solutions. Is everybody going to give up, or even most of the people in America? Do you think they're going to give up their cars? either walk or heaven knows what. Get a bicycle. Yeah, right. What are the chances of that really happening? Sorry, I don't think one in well. Let's see. Saganism, billions and billions and billions. First-time caller line, you're on the air.
 
 [00:29:39] Caller 4 (TJ):  
 Hey, Art. This is TJ from Milwaukee.
@@ -317,7 +317,7 @@ Or no, no, no, no. You and I just now talked about it. How can I know when it's 
 Just that's all for tonight.
 
 [00:32:26] Art Bell:  
-Thanks a lot. All right, you're welcome. I'm not that fast. Yes, I'd like to. I think I've said that before too. I would like to interview the man who wrote that. Great book. Be a fun interview, no doubt about it. First time caller line. You're on the air.
+Thanks a lot. All right, you're welcome. I'm not that fast. Yes, I'd like to. I think I've said that before too. I would like to interview the man who wrote that. Great book. Be a fun interview, no doubt about it. First-time caller line. You're on the air.
 
 [00:32:40] Caller 6 (Bill):  
 Hi. Hi. This is Bill.
@@ -1914,7 +1914,7 @@ I'm on the production side, not on the other side.
 I understand.
 
 [01:49:00] Art Bell:  
-First time caller line, you're on the air with John Nolan.
+First-time caller line, you're on the air with John Nolan.
 
 [01:49:02] Caller 9 (JD):  
 Hi. Hey, it's JD in San Diego.
@@ -2524,7 +2524,7 @@ I mean, these are the realities that I don't think people really think all that 
 Right.
 
 [02:12:12] Art Bell:  
-All right. First time caller line, you're on the air with John Nolan.
+All right. First-time caller line, you're on the air with John Nolan.
 
 [02:12:16] Caller 13:  
 Yeah, art St. Louis calling, big 550. Yes, sir. Telephone station.

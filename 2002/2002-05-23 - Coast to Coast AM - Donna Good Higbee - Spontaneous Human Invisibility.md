@@ -602,7 +602,7 @@ Seems to be. In fact, two of the letters that I held out to read to you-one is a
 All right, we're going to do all of that and more. Hold on. It is now the bottom of the hour. I'm Art Bell. Absolutely.
 
 [01:03:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:04] Art Bell:  
 Good morning. We're talking about spontaneous human, spontaneous involuntary invisibility with Donna Good Higbee. Nothing but open air in front of us, so coming right up. The temptation for me, of course, is to rush ahead because I've been talking about this topic so much. But really, I do understand that a lot of you are sitting out there going, "Give me a break, human invisibility! Give me a break." Well, it's true, and what we probably ought to do is let Donna tell a few stories that she's gathered from her research, Donna.
@@ -812,7 +812,7 @@ Oh, I see. Well, so we've got that going, and we've got this human resonance goi
 All right, hold it right there. We're at the top of the hour, Donna. Now she is so right on in so many ways. First of all, her information is dead on the money. I'm getting a little more than I bargained for here. This one very smart lady, and I've got a couple of words about the sun and the changing emissions from the sun and emails that I've been getting that I'll bring up after the break and we will continue with Donna Good Higbee. I'm Art Bell and this is Coast.
 
 [01:25:58] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:34] Art Bell:  
 Certainly is, and I want to lay down another big one on top of what Donna Good Higbee just said. You know, it's going to be a wild night, so I'm going to lay down some wild stuff, and this is under that category. Over the past, I might even say year, I've had another series of emails that I don't think that I've ever talked to you about, but it makes sense in view of what Donna just said, which I thought, incidentally, was dead flat on the money. You know, it's the kind of thing you disregard. Even talk show hosts like myself, doing the kind of program that I do, I you tend to disregard some stuff. And but I feel obligated to mention this because I have had a large number of emails over the last two or three years from people who say the sun looks different. I know you say, "What do you mean the sun looks different?" I'm telling you, I'm getting a lot of observations from people who say the sun looks different, and inevitably they go on to explain that the sun looks whiter. That they think that a lot of the yellowish content of the color, and I'm trying to be as specific as I can, has become more white. Now this got punctuated the other day. Ramona, out of the blue, said to me, "Hey, hon, have you noticed the sun is whiter, is brighter, is more burning?" And I said, "Oh God, you know I really should say something about that on the show." And I did notice it myself when I looked. Now you're not supposed to look at the sun, everybody. Of course, everybody always gives out those warnings, right? When we have eclipses and so forth, so don't go look at the sun. But under certain conditions, I have, and yes, I have noticed it. So there's another wild one to just throw out there, and into Zulu land that's going to generate a million responses. I know it is. We'll get back to Donna Good Higbee in a moment.
@@ -1106,7 +1106,7 @@ Well, I've been trying to go in many directions and pick up bits and pieces here
 Yeah, you've already convinced me. Believe me, that you are a class A researcher, and that's really high marks. I don't grade very often. Class A, all the way. As I listen to her, she's got it nailed in every direction, nearly as I can tell. So, extremely interesting stuff regarding the resonance of the earth, regarding the magnetic changes that we all observed. Strange stories, yeah, we get them here. Only they turn out to be true. I'm Art Bell, and this is Coast.
 
 [01:46:11] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:43] Art Bell:  
 And this is one lady who's really got her act together, Donna Good Higbee. What a find! She's obviously done a lot of very deep research, so deep, and has begun to reach so many conclusions about all of this that I wonder if she's considered inviting some scientific colleagues in on the you know the whole thing here. This should probably be broadened out. This whole area of investigation with regard to invisibility should be broadened. There's something to be found here, and perhaps some top-flight scientist would like to jump on board. That's a question we'll ask in a moment.
@@ -1406,7 +1406,7 @@ That's true. All right, let's go to the phone lines and see what's out there. It
 It should be.
 
 [02:12:45] Art Bell:  
-All right, here we go. First time caller line. You're on the air with Donna Good Higbee. Hello.
+All right, here we go. First-time caller line. You're on the air with Donna Good Higbee. Hello.
 
 [02:12:50] Caller 6:  
 Hello. Hi. Donna, amazing knowledge you're speaking of, and I was wondering, and this kind of ties in with what Art was saying about the you know the mass brain consciousness and these cycles of violence that are just absolutely spinning out of control, and you know an ideology that you can actually kill them all before they will kill you all, and it's just this absolute logic loop that's just it's it seems insane to me that people would believe this. Now I'm wondering, these folks that are experiencing this, do you know if have they come to these same conclusions? Meaning, are they peaceful? Are these at times violent people? Or is this phenomenon somehow associated with like a Christ consciousness?
@@ -1628,7 +1628,7 @@ Okay, you realize the involuntary only lasts usually from 10 to 20 minutes, and 
 Caller and Donna, hold on. Very very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.
 
 [02:28:35] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:09] Art Bell:  
 Donna Good Higbee is my guest, and I understand that what you're hearing this morning is as far out on the edge as you can nearly be. However, what we're talking about is grounded in connected logic that's almost irrefutable. That's what I would say about all of this. We'll be right back. Once again, here's Donna Good Higbee, and our caller is still on the line. Caller, is there anything anywhere else you wanted to go here?
@@ -1715,7 +1715,7 @@ I bet. I wonder about that.
 Yeah.
 
 [02:33:53] Art Bell:  
-Maybe they think they're invisible. First time caller line. You're on the air with Donna. Hi.
+Maybe they think they're invisible. First-time caller line. You're on the air with Donna. Hi.
 
 [02:33:59] Caller 10:  
 Hi, Art. I emailed both of you guys a picture that I had heard your show a few weeks back when you were talking about invisibility, and I remembered this picture, and I went and had it scanned and emailed it to you. But what was happening was that I was I teach and play West African drums, and I was at a party and I was playing some drums. And what was interesting was before I started playing, they were asking me about my meditative art. I also practice a Taoist meditative art, and a week after the party, my friend called me and said, "You got to take a look at these pictures." And she showed me a picture of me as I was walking across the room. I'd taken a break and I was walking back towards my friends who were still playing.

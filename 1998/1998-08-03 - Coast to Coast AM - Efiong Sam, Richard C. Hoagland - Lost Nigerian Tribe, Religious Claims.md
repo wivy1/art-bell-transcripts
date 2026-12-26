@@ -233,7 +233,7 @@ Well, let me tell you something I've never told anybody before. This means nothi
 You know what's funny? I came back to the store, showed it to my buddy, and he has one. And not only that, you know, it's even a little weirder. I have 50 scars in my body. I can tell you every scar where it came from. That's the only one I have. Do not have a clue.
 
 [00:35:34] Art Bell:  
-Yeah, I appreciate your call, and I appreciate your triggering my saying that. And I've never said it publicly before, because people, of course, are going to jump to all kinds of conclusions. But I have a scoop mark. It's not a scar. It's just like somebody took a little scoop, and scooped out a little bit of skin, and the skin is perfectly smooth. Now, what that means, it may mean nothing. It may mean that people have scoop marks. I don't know, but I do have a scoop mark. It's a definite scoop mark. I have no memory of anything ever occurring. I'm pretty sure that I've never been abducted. Of course, my memory might be erased. What do I know? But I do have a scoop mark, and I've never said that publicly before. First time caller line, you're on the air. Hello.
+Yeah, I appreciate your call, and I appreciate your triggering my saying that. And I've never said it publicly before, because people, of course, are going to jump to all kinds of conclusions. But I have a scoop mark. It's not a scar. It's just like somebody took a little scoop, and scooped out a little bit of skin, and the skin is perfectly smooth. Now, what that means, it may mean nothing. It may mean that people have scoop marks. I don't know, but I do have a scoop mark. It's a definite scoop mark. I have no memory of anything ever occurring. I'm pretty sure that I've never been abducted. Of course, my memory might be erased. What do I know? But I do have a scoop mark, and I've never said that publicly before. First-time caller line, you're on the air. Hello.
 
 [00:36:35] Caller 4:  
 Well, good morning, Art.
@@ -1892,7 +1892,7 @@ All right. Well, keep reporting. Keep us up to date.
 Yes, sir.
 
 [02:22:10] Art Bell:  
-Thank you, my friend from Australia. You know, let me give out my international number. I never do that. You can call us. In fact, we would be thrilled if you would call us from any part of the world. We have a toll free line. That means it doesn't cost you any money to call us. And I'm about to tell you how to do it. So get a piece of paper, will you? And write this down. I don't care where you are in the world. You can call this program toll free. Toll free, just like he did from Australia. Here's how you do it: you call your local operator, and you ask for the AT&T operator. The AT&T operator, and then you ask her to call 800-893-0903. It's the easiest way to do it. I mean, you can do it with country codes, but it's more complicated. So call the AT&T operator and tell her you want to call America toll-free, and the number is 800-893-0903. On my, On my international line, you're on the air.
+Thank you, my friend from Australia. You know, let me give out my international number. I never do that. You can call us. In fact, we would be thrilled if you would call us from any part of the world. We have a toll-free line. That means it doesn't cost you any money to call us. And I'm about to tell you how to do it. So get a piece of paper, will you? And write this down. I don't care where you are in the world. You can call this program toll free. Toll free, just like he did from Australia. Here's how you do it: you call your local operator, and you ask for the AT&T operator. The AT&T operator, and then you ask her to call 800-893-0903. It's the easiest way to do it. I mean, you can do it with country codes, but it's more complicated. So call the AT&T operator and tell her you want to call America toll-free, and the number is 800-893-0903. On my, On my international line, you're on the air.
 
 [02:23:35] Art Bell:  
 Hi.
@@ -2168,7 +2168,7 @@ Ah, thank you. Take care.
 Okay.
 
 [02:36:15] Art Bell:  
-Bye. Right. Where, by the way, I think in the important demographic 25–54 and above, we are number one. As a matter of fact, I should tomorrow night. I'll try and bring another one. Is Nashville came in today, earlier today. We're number one across the board at WWTN in Nashville, and it's been a while since I've updated you, so I will get the surveys and tell you how they've come out. I have no problem with that. I've done that since I've been on the air. Just to kind of inform the audience, number one in LA, number one in Chicago, number one in New York City, a number one in San Diego, 25–54. We beat KGO, number one in San Francisco, and blah blah blah. I've got the rest of them. I've got a whole stack of them in the other room. So wherever you are, thank you all. First time caller line, you're on the air. Hi.
+Bye. Right. Where, by the way, I think in the important demographic 25–54 and above, we are number one. As a matter of fact, I should tomorrow night. I'll try and bring another one. Is Nashville came in today, earlier today. We're number one across the board at WWTN in Nashville, and it's been a while since I've updated you, so I will get the surveys and tell you how they've come out. I have no problem with that. I've done that since I've been on the air. Just to kind of inform the audience, number one in LA, number one in Chicago, number one in New York City, a number one in San Diego, 25–54. We beat KGO, number one in San Francisco, and blah blah blah. I've got the rest of them. I've got a whole stack of them in the other room. So wherever you are, thank you all. First-time caller line, you're on the air. Hi.
 
 [02:37:17] Caller 18 (Barry):  
 Hey, Art.
@@ -2756,7 +2756,7 @@ Yeah,
 You should be able to know. I think you would if it was the real thing, you know. I mean, we've all walking down the street in our local downtowns have I'm sure run across somebody who claimed to be the Messiah and looked like somebody who just downed a bottle of Ripple or whatever. So you know the difference. I think if you're in the presence of the real person or the real being, you would know. You would feel.
 
 [03:00:23] Art Bell:  
-Well, maybe, but you've got to also imagine. Thank you. That minus the bottle of Ripple, that somebody might have just downed, and there's plenty of those. And I, you know, I turn those down all the time. I get plenty of people like that. Believe, email, letters. This fellow was different. That's why I put him on the air. Of course, was not claiming to personally be the Messiah. Now, there would be some people who would have a mental disturbance, minus the ripple, and would still probably give that aura off. So that's why I wonder if you were in the presence of the real McCoy, whether you would know. And I lean toward thinking that yes, the answer is yes. So you know, if I actually thought for a second that God was in that very difficult portion of Africa, I would make the trip anyway, despite the apparent danger, and there is quite a bit of danger. And if I was sufficiently convinced, I might do it. Would you? First time caller line, you're on the air. Hi.
+Well, maybe, but you've got to also imagine. Thank you. That minus the bottle of Ripple, that somebody might have just downed, and there's plenty of those. And I, you know, I turn those down all the time. I get plenty of people like that. Believe, email, letters. This fellow was different. That's why I put him on the air. Of course, was not claiming to personally be the Messiah. Now, there would be some people who would have a mental disturbance, minus the ripple, and would still probably give that aura off. So that's why I wonder if you were in the presence of the real McCoy, whether you would know. And I lean toward thinking that yes, the answer is yes. So you know, if I actually thought for a second that God was in that very difficult portion of Africa, I would make the trip anyway, despite the apparent danger, and there is quite a bit of danger. And if I was sufficiently convinced, I might do it. Would you? First-time caller line, you're on the air. Hi.
 
 [03:01:44] Caller 26 (Felicia):  
 Hello.
@@ -2873,7 +2873,7 @@ Okay.
 Thank you. I can't make any guarantees about that. I'm sorry. As a matter of fact, once again, let me remind you. I think tomorrow night I am calling a halt to the autographed book thing. If you want an autographed copy of either *The Quickening* or *The Brand New Art of Talk*, it's about to hit the bookstores. Can't get that in the bookstores yet. Matter of fact, it's like now or never. So, if I were you, I would say get through in the next 24 hours, or hang it up. The number is 1-800-864-7991. I do this about once a year. One time a year. The number is 1-800-864-7991.
 
 [03:05:05] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [03:05:07] Caller 27:  
 Hey, Art. How you doing this morning?
@@ -3059,7 +3059,7 @@ Well, I'm going to Africa. Whether or not I go there, I'm being warned it's very
 Well, if I may say, Christ's only advice in the Bible is that whenever people say that they know where the Christ is and his place and whereabouts, don't go there and don't believe them. That's what it says in the Bible.
 
 [03:12:08] Art Bell:  
-All right. Thanks for the call. I don't know. You know, I would need to know more. But under the right circumstances, I might do that. I might. I'm. I'm. I know what curiosity did to the cat, but I might. I've been to lots of dangerous places before. Life is a big crapshoot, anyway. First time caller line, you're on the air. Hi.
+All right. Thanks for the call. I don't know. You know, I would need to know more. But under the right circumstances, I might do that. I might. I'm. I'm. I know what curiosity did to the cat, but I might. I've been to lots of dangerous places before. Life is a big crapshoot, anyway. First-time caller line, you're on the air. Hi.
 
 [03:12:38] Caller 30 (Pat):  
 Hello, Art.

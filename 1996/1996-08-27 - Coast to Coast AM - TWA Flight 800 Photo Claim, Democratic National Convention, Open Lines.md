@@ -26,7 +26,7 @@ Yeah, this is Ray. Hi, Tennessee. Yes, Ray. Is it all about?
 Yes, sir.
 
 [00:27:45] Caller 1 (Ray):  
-Ah, long time listener, long time fan. I was wondering if you heard the rumors going around that some bigwigs in the Democratic Party back in Washington are asking Bill Clinton to either step down from the nomination or resign.
+Ah, long-time listener, long-time fan. I was wondering if you heard the rumors going around that some bigwigs in the Democratic Party back in Washington are asking Bill Clinton to either step down from the nomination or resign.
 
 [00:28:06] Art Bell:  
 No. No, I haven't heard that. Why would they do that?
@@ -2657,7 +2657,7 @@ Yes. Good morning, Art. This is Carl in KOMO Province.
 How are you? Yes, I'm just fine.
 
 [02:53:45] Caller 44 (Carl):  
-Good. I'm glad to hear that, Art. I've been a long time listener. I if I fail to catch anything in the way of a Cuba connection on this flight 800. Please check me if I'm wrong, but I'm wondering since they have downed aircraft in the past, I'm wondering if there's any possible connection between Cuba and flight 800.
+Good. I'm glad to hear that, Art. I've been a long-time listener. I if I fail to catch anything in the way of a Cuba connection on this flight 800. Please check me if I'm wrong, but I'm wondering since they have downed aircraft in the past, I'm wondering if there's any possible connection between Cuba and flight 800.
 
 [02:54:07] Art Bell:  
 Well, that's one area of imagination. Sure, there could be. There could be. The Cubans have always been troublemakers, up to this kind of thing, financing it at least, training people to do it possibly, certainly with access to the kind of hardware it take to do the job. So yeah, could be.

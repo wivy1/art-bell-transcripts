@@ -1401,7 +1401,7 @@ Not really with the Meier case, per se. It doesn't have anything to say. Well, i
 And my own opinion, it's not true, and there's ample evidence that most of them are genuine. And same with the animal mutilations. So I think the Pleiadians are adding their own Christopher Mill Hill, giving reasons why skeptics can continue to reject the Meier case, just so that he won't be turned into any giant guru and start a new religion or anything like that, or that they'll be treated as gods and goddesses again. And the Pleiadians themselves, I can see this as a motivation why they would try to help discredit their own contactees.
 
 [01:43:11] Art Bell:  
-All right, on the toll free line, you're on the air with Professor Deardorff. Good evening.
+All right, on the toll-free line, you're on the air with Professor Deardorff. Good evening.
 
 [01:43:16] Caller 15:  
 Good evening. Do you totally disbelieve the teachings of the Bible, and what made you get into the studies of this document?
@@ -1541,7 +1541,7 @@ So actually, I've never even heard of this Phrack Magazine, but anyone who wants
 Huh.
 
 [01:52:11] Art Bell:  
-Toll free line. You're on the air with Professor Deardorff. Hello.
+Toll-free line. You're on the air with Professor Deardorff. Hello.
 
 [01:52:14] Caller 20:  
 Hello.

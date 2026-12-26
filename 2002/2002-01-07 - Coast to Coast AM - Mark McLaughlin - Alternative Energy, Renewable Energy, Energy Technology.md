@@ -59,7 +59,7 @@ Yes, sir.
 I well, if I was the, you know, the devil. I think that I would deceive everybody by letting them know the truth about everything, and then they'd start thinking, and then the front part of their mind would start rationalizing, and their intuitive part would be come to get lost. And after the centuries, thoughts would become darker, and less light from creation would get through, and then he'd be able to surface closer to the surface. But can I add one to something else? I believe that hell is like in a black hole. That's the only way that you can have eternity and burn forever.
 
 [00:21:36] Art Bell:  
-It would be a black hole. Well, according to cosmologists, there are plenty of black holes out there. So, so yeah, I mean it could be all right. Well, listen, I appreciate the call. I'm just, I'm sort of, you see what I'm talking about, right? I'm just sort of speculating on the sociological meaning of people responding this hard to that question. There may be a meaning there. There really may be a meaning there, an important one. First time caller line, you're on the air. Hello.
+It would be a black hole. Well, according to cosmologists, there are plenty of black holes out there. So, so yeah, I mean it could be all right. Well, listen, I appreciate the call. I'm just, I'm sort of, you see what I'm talking about, right? I'm just sort of speculating on the sociological meaning of people responding this hard to that question. There may be a meaning there. There really may be a meaning there, an important one. First-time caller line, you're on the air. Hello.
 
 [00:22:11] Caller 3 (Lindsay):  
 Hi, Art.
@@ -389,7 +389,7 @@ So, in other words, people out there, as it is, when something really goes wrong
 All right,
 
 [00:34:33] Art Bell:  
-Mister Devil would be. Thank you. There is a definite study that should be done about the fervored, and I use that word advisedly, fervored response to this question. First time caller, you're on the air. Hello.
+Mister Devil would be. Thank you. There is a definite study that should be done about the fervored, and I use that word advisedly, fervored response to this question. First-time caller, you're on the air. Hello.
 
 [00:34:55] Caller 9 (Ben):  
 Hi, Art. This is Ben from Ohio.
@@ -449,7 +449,7 @@ So you mean to tell me that my question was not the first time that you've consi
 Oh, not at all.
 
 [00:36:25] Art Bell:  
-Really? So you've thought about this before? If you were the devil, all right. I appreciate your answering the questions. Thank you. Now maybe we've stumbled onto some social phenomena here, folks. I'm not sure why everybody is reacting that. And again, I think it's probably because nobody ever asked such a question before. That man said he's thought about it before, but I've never heard anybody ask the question. Have you? Maybe that's why we're getting this kind of response. West of the Rockies, you're on the air. Hello. Well, nobody there. First time caller line. You're on the air.
+Really? So you've thought about this before? If you were the devil, all right. I appreciate your answering the questions. Thank you. Now maybe we've stumbled onto some social phenomena here, folks. I'm not sure why everybody is reacting that. And again, I think it's probably because nobody ever asked such a question before. That man said he's thought about it before, but I've never heard anybody ask the question. Have you? Maybe that's why we're getting this kind of response. West of the Rockies, you're on the air. Hello. Well, nobody there. First-time caller line. You're on the air.
 
 [00:37:07] Caller 10:  
 Hello.
@@ -1883,7 +1883,7 @@ All right. Well, listen, I am going to turn you over to the hordes, to the minio
 I think I can try.
 
 [01:52:47] Art Bell:  
-All right. Here it comes. First time caller line. You are on the air with Mark McLaughlin. Hi.
+All right. Here it comes. First-time caller line. You are on the air with Mark McLaughlin. Hi.
 
 [01:52:54] Caller 11 (D.G.):  
 Hello, Mark.
@@ -2123,7 +2123,7 @@ One way or the other, yeah. One way or the other, it always backs up to the foss
 That's right. I mean, I'm not. I don't want to be the guy who put the big kibosh on the opinion level on this hydrogen technology. I mean, it works. We know it works and everything. But everybody always seems to fall short. They look at the good news and say, you know what? I don't have to worry. I'm going to sit back. Everything's going to be taken care of. You know, it's a technological optimist. That you know, it's like never even be concerned. And I'm not saying, oh, wring your hands and lament in the night, but I think it's important to understand the whole picture and not just look at the little plugs of good news and such.
 
 [02:06:09] Art Bell:  
-Okay, first time caller line, you're on the air with Mark McLaughlin. Hi.
+Okay, first-time caller line, you're on the air with Mark McLaughlin. Hi.
 
 [02:06:13] Caller 15 (Chris):  
 Hi, I'm Chris, and I'm in Virginia. I would just like to go back to talking about biomass. First, I would like to apologize. I didn't hear the first half an hour of the show, and if you guys have covered this already, I don't want to.
@@ -2192,7 +2192,7 @@ I'm Cheri Preston.
 This is Coast to Coast with Art Bell.
 
 [02:14:12] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:01] Art Bell:  
 It sure is. We're talking with Mark McLaughlin about energy. Very, very interesting conversation. If you would like to get in on it, those were the numbers, and the phone is the way you do it. Doesn't seem to me that any conversation like this could be complete without some discussion of nuclear energy. The Russians, of course, have Chernobyl, which more or less melted down, is now in a big casket thing that they're afraid is going to explode and poison, you know, a good portion of the world. There again, we had Three Mile Island and some other interesting incidents that have occurred with nuclear power. It is sort of stalled in this country. The Europeans are abandoning nuclear power for wind power and other sources. But and then of course there's the problem of the fuel rods, which they're trying to put in my backyard in Yucca Mountain, where we're only going to have to be custodians of it for a few hundred thousand years. So we haven't really touched on nuclear power. What's your take, Mark, on nuclear power?
@@ -2213,7 +2213,7 @@ Well, when nuclear plants do emit gases, they're far worse in the more in the im
 Absolutely.
 
 [02:17:15] Art Bell:  
-All right, back to the phones. Here we go. First time caller line. You're on the air with Mark McLaughlin. Hi. Hello.
+All right, back to the phones. Here we go. First-time caller line. You're on the air with Mark McLaughlin. Hi. Hello.
 
 [02:17:22] Caller 16 (Art):  
 Hello, Art.
@@ -2441,7 +2441,7 @@ No, no, he can't. And if he could, he's still not doing something that's necessa
 Right.
 
 [02:25:16] Art Bell:  
-That's exactly right. That's honest. God, that's the key. First time caller line, you're on the air with Mark McLaughlin. Hello.
+That's exactly right. That's honest. God, that's the key. First-time caller line, you're on the air with Mark McLaughlin. Hello.
 
 [02:25:23] Caller 20:  
 Hi. Wow. I've been dialing for so long.

@@ -240,7 +240,7 @@ Very carefully. The first thing we had to do is figure out exactly where we coul
 All right, Daryl, Daryl, you're gonna have to hold on. Richard, hold on. We're at the bottom of the hour. Gee, tire wise, that's four and zero. Yikes! I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
 
 [00:17:28] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:18:07] Art Bell:  
 Well, again, here I seem to be. Good morning, everybody. We've got Richard C. Hoagland and Daryl Smith, who was on Turret Mountain the night of the 7th of December, and four tires, four and zero. Interesting, I suppose possible, but not very probable. So we'll continue with this saga in a moment. All right, back to my guest now. And Daryl, the first obvious question to me, I try to ask it, is the part I don't understand. If a tire is punctured, and particularly if four are lanced, how would you fix them on the best of ground?
@@ -1286,7 +1286,7 @@ Well, I'm going to use the same name as the person. Whether Paul Dore is the sam
 All right, hold it right there, Peter. We'll be right back. This is Coast to Coast AM.
 
 [01:19:49] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:28] Art Bell:  
 They said it could not happen in San Francisco. No massive blackout, no power outage that could take down all of San Francisco. Except, it happened. It's happening more and more lately. Whatever you want to believe about it, our weather is certainly changing. Manipulated? I don't know. Maybe. I've come to kind of lean toward that explanation, but whatever it is, weather is bad. Y2K? That could take down the power grid. Electromagnetic storms? That could take down the power grid. By the way, I really want to thank Myron McLeod and company. He came with others who installed today during most of the day, ISDN line here and networked my computers. It was quite a computer day, let me tell you. So thank you very much, Myron. And now back to Peter Gersten. And Peter, I have done as you requested. And with us once again is Richard C. Hoagland.
@@ -1791,7 +1791,7 @@ From Tom in Boise, Idaho. Please ask Peter when he thinks this whole thing will 
 You know, my best guess is before the end of the year. I would think that we would see a major event. There's certain things that have to, you see, the forces that are creating this are performing a ceremony to bring this together. And I was told that the ceremony, certain acts in the ceremony have to be performed before the end of the year. So we might see something around the winter solstice. I would think.
 
 [02:00:17] Art Bell:  
-All right. First time caller line, you're on the air with Peter Gersten. Good morning.
+All right. First-time caller line, you're on the air with Peter Gersten. Good morning.
 
 [02:00:22] Caller 1 (Kenny):  
 Yeah. Good morning, Art.
@@ -2274,7 +2274,7 @@ One of the two.
 Of course.
 
 [02:33:41] Art Bell:  
-All right, first time caller line. You're on the air with Peter Gersten. Hi.
+All right, first-time caller line. You're on the air with Peter Gersten. Hi.
 
 [02:33:45] Caller 11 (Kevin):  
 Hi, gentlemen. This is Kevin from Dallas.

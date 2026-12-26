@@ -2293,7 +2293,7 @@ Well, she's now gone.
 You know, I think what her work would be at this point might be on her own thought processes and see how you know how she can modify how she's dealing with it and eliminate the negative emotion and thoughts that she might be having or distress over the situation. And I think she can probably learn to click her own brain into a place where she's not feeling guilty or depressed over something that you know she was not responsible for.
 
 [02:04:40] Art Bell:  
-Gotcha. First time caller line. You're on the air with Neil Slade. Good morning.
+Gotcha. First-time caller line. You're on the air with Neil Slade. Good morning.
 
 [02:04:45] Caller 9:  
 Hello.

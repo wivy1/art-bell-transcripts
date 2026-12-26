@@ -1768,7 +1768,7 @@ So take a listen. Let me know what you think.
 Thank you. And incidentally, you have a great show, Art, and have a very happy birthday.
 
 [01:31:18] Art Bell:  
-Ah, thank you. Ah, yes. Ah, yes, it is my birthday. Toll free line, you're on the air. Hello.
+Ah, thank you. Ah, yes. Ah, yes, it is my birthday. Toll-free line, you're on the air. Hello.
 
 [01:31:25] Caller 21 (Mark):  
 Hi. Who's this?

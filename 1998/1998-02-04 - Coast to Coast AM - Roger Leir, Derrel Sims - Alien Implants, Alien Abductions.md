@@ -1314,7 +1314,7 @@ Sir, you're off topic. You must not be listening to my program. Are you? You're 
 I am.
 
 [01:49:46] Art Bell:  
-Well, I can't imagine you are. First time caller line. You're on the air with Doctor Roger Leir and Derrel Sims.
+Well, I can't imagine you are. First-time caller line. You're on the air with Doctor Roger Leir and Derrel Sims.
 
 [01:49:51] Caller 3 (Tom):  
 Good morning. This is Tom from Streamwood, Illinois.
@@ -1395,7 +1395,7 @@ Oh really?
 And he's not the only person we've had find that.
 
 [01:52:33] Art Bell:  
-Although that's some story, first time caller line on the air with Roger Leir, Doctor, and Derrel Sims. Hi.
+Although that's some story, first-time caller line on the air with Roger Leir, Doctor, and Derrel Sims. Hi.
 
 [01:52:39] Caller 5 (Chris):  
 Hi, this is Chris in Houston.

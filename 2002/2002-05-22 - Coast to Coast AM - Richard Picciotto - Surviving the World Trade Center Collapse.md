@@ -350,7 +350,7 @@ Yeah, but what? What I'm yes, of course. But what I'm recalling, ma'am, is that 
 Well, the only thing is, unless someone had had her there before, when they found out that they were searching, they took her body out and brought her back in again after they figured they weren't going to look in there anymore.
 
 [00:37:13] Art Bell:  
-Well, anything in the world is possible. Thank you very much. Yeah, who knows? Maybe the body was. Maybe the remains were moved. Maybe because I just I find it so hard to believe that they could have missed it. I mean, I remember watching every single day on the news, just bands and bands of people, you know, arms length from each other, searching these parks with dogs that you know are trained to find human remains. They really are, and they're very, very good at it. And there's just something wrong with this story. First time caller line, you're on the air. Good, good morning.
+Well, anything in the world is possible. Thank you very much. Yeah, who knows? Maybe the body was. Maybe the remains were moved. Maybe because I just I find it so hard to believe that they could have missed it. I mean, I remember watching every single day on the news, just bands and bands of people, you know, arms length from each other, searching these parks with dogs that you know are trained to find human remains. They really are, and they're very, very good at it. And there's just something wrong with this story. First-time caller line, you're on the air. Good, good morning.
 
 [00:37:53] Caller 7:  
 Well, good morning, Art. I'm glad to get you here.
@@ -1889,7 +1889,7 @@ Chief, hold on. Bottom of the hour. I'm Art Bell. This is Coast.
 Good morning. I doubt you've ever heard a story like this. Not a real life story, probably not ever, and certainly not in this detail. If you have any questions for the chief, that's what we're here for right now. It's all yours. Coming up. Stay right there.
 
 [02:33:07] Art Bell:  
-Right. Once again, here we go with the chief, and we'll try and lay in heavily to the telephones this last segment if we can, chief. First time caller line, you're on the air with Chief Richard Picciotto.
+Right. Once again, here we go with the chief, and we'll try and lay in heavily to the telephones this last segment if we can, chief. First-time caller line, you're on the air with Chief Richard Picciotto.
 
 [02:33:23] Caller 11:  
 First, sir, I'd like to say thanks for taking my call.
@@ -2024,7 +2024,7 @@ All right. Let's take that question, Chief. A tough one. Yeah. It's a tough one.
 Personally, I think it's spin. It's political spin is what's going on. There are warnings and there are threats coming every day, hundreds if not thousands of threats a day. There are people that have to put some kind of they have to put them in some kind of order and put some kind of validity on every threat. I mean, if some crackpot calls up and says that there's a bomb on this place, that place, or the other place, do we just close that place down? New York City yesterday, they closed down the Brooklyn Bridge for hours because there was a threat of a bomb. Now I don't know what the validity of it was, but obviously it was pretty, you know, pretty good. Yeah, it's not true. New York City gets threats daily. They must just New York City gets hundreds of threats a day. I mean, if terrorist knows that they can destroy a country just by making threats, you know, they'll make phone calls every day, and they do. You know, we have agencies. Do things get? I don't think Bush or anyone in our government, and I hope not, intentionally knew that this was happening and says, "Well, I'm just going to let it happen or I'm going to ignore it." I think it's just, you know, based on the volume of threats that we get, you know, it was, unfortunately, it was you know it wasn't you know it's easy to Monday morning quarterback to say after all you know this threat should have been taken seriously. I know. Well, every threat should be taken seriously, but when there's thousands of them a day, you have to somehow rate them. And you know, if you get a threat from an from someone who you know who's inside on you know a double agent, you take that a lot more seriously than an anonymous phone call.
 
 [02:41:43] Art Bell:  
-Yeah, absolutely. All right, first time caller line, you're on the air with the chief. Hello.
+Yeah, absolutely. All right, first-time caller line, you're on the air with the chief. Hello.
 
 [02:41:48] Caller 14:  
 Hi, chief.

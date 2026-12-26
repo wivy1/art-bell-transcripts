@@ -1334,7 +1334,7 @@ Yeah, exactly right.
 And I much prefer having the plan and not having the emergency. I'm glad it wasn't even a bump in the road.
 
 [01:45:05] Art Bell:  
-So am I. People think because I suggested, as the Red Cross and FEMA and a lot of others did, that they get prepared with at least the minimum, that it was crazy because it didn't happen. Well, those people should all stay prepared. They should not unprepare, because we're entering some pretty wild weather times, and all of these preparations are going to serve them very well indeed, and so they should not get rid of them. All right, I've got phone calls for you. People want to talk to you. Let's see what they have to say. First time caller line. You are on the air with Wayne Green.
+So am I. People think because I suggested, as the Red Cross and FEMA and a lot of others did, that they get prepared with at least the minimum, that it was crazy because it didn't happen. Well, those people should all stay prepared. They should not unprepare, because we're entering some pretty wild weather times, and all of these preparations are going to serve them very well indeed, and so they should not get rid of them. All right, I've got phone calls for you. People want to talk to you. Let's see what they have to say. First-time caller line. You are on the air with Wayne Green.
 
 [01:45:40] Caller 6 (Carla):  
 Hello, Mr. Bell. Mr. Green.
@@ -1913,7 +1913,7 @@ Not yet.
 No, that's right.
 
 [02:05:05] Art Bell:  
-First time caller line, you're on the air with Wayne Green.
+First-time caller line, you're on the air with Wayne Green.
 
 [02:05:08] Caller 10:  
 Yeah. Hi, Mr. Green.
@@ -2366,7 +2366,7 @@ Hancock, Mass. Hancock, New Hampshire. New Hampshire. New Hampshire, 03449.
 Very good.
 
 [02:25:35] Art Bell:  
-All right. Here we go. First time caller line. You're on the air with Wayne Green. Hi.
+All right. Here we go. First-time caller line. You're on the air with Wayne Green. Hi.
 
 [02:25:40] Caller 13:  
 Aloha from Hawaii out here.
@@ -2561,7 +2561,7 @@ Well, you don't do that. You go to some sort of alternative power thing first, a
 Right.
 
 [02:35:43] Art Bell:  
-You don't. You don't walk into the den of wolves. Jeez. First time caller line, you're on the air with Wayne Green and Art Bell. Good morning.
+You don't. You don't walk into the den of wolves. Jeez. First-time caller line, you're on the air with Wayne Green and Art Bell. Good morning.
 
 [02:35:52] Caller 17 (Jeff):  
 Good morning, Art. This is Jeff calling. I'm just west of Wheeling, West Virginia.
@@ -2942,7 +2942,7 @@ Get to me privately. Send me some mail or email or something. All right.
 Okay.
 
 [02:52:45] Art Bell:  
-Okay. Thank you very much. It's getting a little tough for an awful lot of the audience, and it sounds like we have a lot of talking to do about that. I'm pretty hopeful about some of the inoculation programs they're working on now, and I think the ultimate answer to cancer, as just my view, is going to be the unraveling of the human genome, and they're already making tremendous progress in that area. Not fast enough for many, but they're going as fast as they can. First time caller line, you're on the air. Hello.
+Okay. Thank you very much. It's getting a little tough for an awful lot of the audience, and it sounds like we have a lot of talking to do about that. I'm pretty hopeful about some of the inoculation programs they're working on now, and I think the ultimate answer to cancer, as just my view, is going to be the unraveling of the human genome, and they're already making tremendous progress in that area. Not fast enough for many, but they're going as fast as they can. First-time caller line, you're on the air. Hello.
 
 [02:53:21] Caller 21:  
 Hello.
@@ -3083,7 +3083,7 @@ Well, in a kind of, in a sort of a twisted way, that's. I've always been an advo
 Well, down here in Texas, we have some people that get whatever they can and put it in their vehicles.
 
 [02:58:23] Art Bell:  
-Yeah, I know. All right, sir. Thank you very much. So, a guy was driving around in an APC, huh? Firing blanks. Not a good night to do that, really. Actually, there's never a good night to do that really, and I'm sort of kidding about the atom bomb thing. On the other hand, there'd be a lot more respect in the world, and people would treat each other with great respect, knowing that each and every one of them had their own private atom bomb. It's kind of the MAD, what do they call it? Mutual assured destruction, MAD theory, right? Taken from nation states right down to your local community. I mean, are you going to go mess with somebody who's got an atom bomb? No. West of the Rockies, you're on the air. Hello. Going once, going twice. First time caller line, you're on the air. Hello.
+Yeah, I know. All right, sir. Thank you very much. So, a guy was driving around in an APC, huh? Firing blanks. Not a good night to do that, really. Actually, there's never a good night to do that really, and I'm sort of kidding about the atom bomb thing. On the other hand, there'd be a lot more respect in the world, and people would treat each other with great respect, knowing that each and every one of them had their own private atom bomb. It's kind of the MAD, what do they call it? Mutual assured destruction, MAD theory, right? Taken from nation states right down to your local community. I mean, are you going to go mess with somebody who's got an atom bomb? No. West of the Rockies, you're on the air. Hello. Going once, going twice. First-time caller line, you're on the air. Hello.
 
 [02:59:23] Caller 24:  
 Yeah. How you doing? I just wanted to ask a question about the cold fusion.
@@ -3218,7 +3218,7 @@ South America, Europe are getting clobbered. Thank you very much, sir.
 Okay, Art.
 
 [03:06:28] Art Bell:  
-And pursue that license. You'll enjoy it. Oh yes, sure. From one of the big rigs. You know, most of them have CB, and I understand that it's practical thing, so they can call each other and warn about cops and stuff like that. But you put a ham rig in there. One of the new ones are small too. Literally as small as a CB rig, and you're running 100 watts or better on HF frequencies, you put up an antenna and you're way up there in that cab. And boy, I'll tell you, you'll just you'll talk people all over the world. First time caller line, you're on the air. Hi.
+And pursue that license. You'll enjoy it. Oh yes, sure. From one of the big rigs. You know, most of them have CB, and I understand that it's practical thing, so they can call each other and warn about cops and stuff like that. But you put a ham rig in there. One of the new ones are small too. Literally as small as a CB rig, and you're running 100 watts or better on HF frequencies, you put up an antenna and you're way up there in that cab. And boy, I'll tell you, you'll just you'll talk people all over the world. First-time caller line, you're on the air. Hi.
 
 [03:07:01] Caller 26 (Ed):  
 Hi, Art. This is Ed calling from Nashville, Tennessee. Listen to you on WWTN.

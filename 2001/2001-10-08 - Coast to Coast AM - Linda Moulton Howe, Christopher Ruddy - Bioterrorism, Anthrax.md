@@ -974,7 +974,7 @@ Good night, Will. We'll have you back soon. Take care.
 Take care.
 
 [01:55:45] Art Bell:  
-That's Christopher Ruddy. When we come back, we'll go into open lines for an hour. I wanted to definitely get some open lines in. An awful lot going on in the world. Barely time to talk about it all. I'm Art Bell. This is Coast to Coast AM. All right, once again, back into the night, and here we go with open lines. Anything you want to talk about, it's absolutely fair game. First time caller line, you're on the air. Hello. Hello.
+That's Christopher Ruddy. When we come back, we'll go into open lines for an hour. I wanted to definitely get some open lines in. An awful lot going on in the world. Barely time to talk about it all. I'm Art Bell. This is Coast to Coast AM. All right, once again, back into the night, and here we go with open lines. Anything you want to talk about, it's absolutely fair game. First-time caller line, you're on the air. Hello. Hello.
 
 [01:56:29] Caller 5:  
 Hello.
@@ -1148,7 +1148,7 @@ Yeah, I know. Big riots. Big, big riots also going on in Pakistan right now, and
 That's right, but the Pakistani riots are a very small minority. It's a much larger participation in Palestine.
 
 [02:10:02] Art Bell:  
-All right. Well, listen. I really thank you for the call, and from all the way over there, you can call us internationally toll free if you wish. We've got some codes on my website at `artbell.com`, or you might mark this number down. The international toll free number from anywhere in the world is 800-893-0903. You can get hold of the AT&T operator, and she will get you through if all else fails. That's 800-893-0903, from anywhere in the world. First-time caller line, you're on the air. Hello.
+All right. Well, listen. I really thank you for the call, and from all the way over there, you can call us internationally toll free if you wish. We've got some codes on my website at `artbell.com`, or you might mark this number down. The international toll-free number from anywhere in the world is 800-893-0903. You can get hold of the AT&T operator, and she will get you through if all else fails. That's 800-893-0903, from anywhere in the world. First-time caller line, you're on the air. Hello.
 
 [02:10:38] Caller 9 (Linda):  
 Hey, Art. Hello. This is Linda from Seattle.
@@ -1238,7 +1238,7 @@ Yup. I'm sure they're selling out everywhere.
 Yeah. Thank you, Art.
 
 [02:12:30] Art Bell:  
-All right. Take care. I'm sure they're selling out everywhere. Will there be that kind of attack? There may be. You know, that's something I think we have to face up to, and I think we can face up to it, and I think that I would like our government to tell us the truth. That was a core of a lot of what we talked about with Chris Ruddy. I would like to be told the truth. I think Americans can handle it, and there might be some quick buying of gas masks, stocking up on antibiotics, and so forth and so on. But so what? That's not exactly an irrational reaction to what's happening, what's going on right now, is it? Preparation is not an irrational reaction at all. It's rational. And if I'm angry with our government for anything at all, it's for not telling us the truth, for coddling us. I just I don't like that. And I think that we're capable of understanding the truth and the threat that we face. We understand what war is. I understand what war is, and I'm sure you do too, and what the implications and possibilities are when you roll the war dice, right? So that's one thing that our government could do that I think would inspire some confidence. They could tell the people the truth about what they're facing, and if the people want to prepare for it, then allow them to prepare for it. There's nothing wrong with that. After all, it may really come to that. I'm Art Bell. Back into the night, back onto the phones. Here we go. On the first time caller line, you are on the air. Hello.
+All right. Take care. I'm sure they're selling out everywhere. Will there be that kind of attack? There may be. You know, that's something I think we have to face up to, and I think we can face up to it, and I think that I would like our government to tell us the truth. That was a core of a lot of what we talked about with Chris Ruddy. I would like to be told the truth. I think Americans can handle it, and there might be some quick buying of gas masks, stocking up on antibiotics, and so forth and so on. But so what? That's not exactly an irrational reaction to what's happening, what's going on right now, is it? Preparation is not an irrational reaction at all. It's rational. And if I'm angry with our government for anything at all, it's for not telling us the truth, for coddling us. I just I don't like that. And I think that we're capable of understanding the truth and the threat that we face. We understand what war is. I understand what war is, and I'm sure you do too, and what the implications and possibilities are when you roll the war dice, right? So that's one thing that our government could do that I think would inspire some confidence. They could tell the people the truth about what they're facing, and if the people want to prepare for it, then allow them to prepare for it. There's nothing wrong with that. After all, it may really come to that. I'm Art Bell. Back into the night, back onto the phones. Here we go. On the first-time caller line, you are on the air. Hello.
 
 [02:14:15] Caller 11:  
 Art.
@@ -1430,7 +1430,7 @@ So do I.
 So, but anyway, it's we weren't. God didn't make us the meat eaters, although we love it. But so, well, okay, and God bless you and what you're doing there, and hope the best for you.
 
 [02:21:16] Art Bell:  
-You take care. No, I don't think it has anything to do with meat. I think it has to do with a disease. You know, a rare disease, no doubt. And it's a horrible thing to imagine to lose your hearing. To have your hearing completely go. And in another 30 or 60 days, probably at the most, his will be gone. And he will attempt to continue to do what he is doing. The reason that I'm saying that I think this is a good idea in the case of Rush is because I've seen it work before, and it is particularly effective. It seems like in health issues, you know, with health issues, as you may recall, with Dannion Brinkley, particularly effective in that area when there's an ongoing health problem. Many, many minds together seem to have the power of many minds, which is more than one. And I've never been able to conclusively say in my own mind whether it is prayer, because prayer is nothing but a mass concentration, an intense concentration on trying to get something good done, or whether it's just the power of the mind and many minds. I don't know. All I know is it works. First time caller line, you're on the air. Hello.
+You take care. No, I don't think it has anything to do with meat. I think it has to do with a disease. You know, a rare disease, no doubt. And it's a horrible thing to imagine to lose your hearing. To have your hearing completely go. And in another 30 or 60 days, probably at the most, his will be gone. And he will attempt to continue to do what he is doing. The reason that I'm saying that I think this is a good idea in the case of Rush is because I've seen it work before, and it is particularly effective. It seems like in health issues, you know, with health issues, as you may recall, with Dannion Brinkley, particularly effective in that area when there's an ongoing health problem. Many, many minds together seem to have the power of many minds, which is more than one. And I've never been able to conclusively say in my own mind whether it is prayer, because prayer is nothing but a mass concentration, an intense concentration on trying to get something good done, or whether it's just the power of the mind and many minds. I don't know. All I know is it works. First-time caller line, you're on the air. Hello.
 
 [02:22:40] Caller 15 (Tim):  
 Hello, Art Bell, correct?
@@ -1442,7 +1442,7 @@ Yes, that's me.
 Okay. Wow, I would have never expected to have gotten through.
 
 [02:22:47] Art Bell:  
-Well, that's how it works. That's why we have a first time caller line. You are a first time caller.
+Well, that's how it works. That's why we have a first-time caller line. You are a first-time caller.
 
 [02:22:51] Caller 15 (Tim):  
 Oh yes, I am. Tim from Buffalo.
@@ -1628,7 +1628,7 @@ No, I don't either. And I, you know, I think we can take it. I really think we c
 I agree.
 
 [02:30:26] Art Bell:  
-Good night. Good night. First time caller line, you're on the air. Hello.
+Good night. Good night. First-time caller line, you're on the air. Hello.
 
 [02:30:30] Caller 19 (John):  
 Yeah, this is hi Art. This John in Anchorage.

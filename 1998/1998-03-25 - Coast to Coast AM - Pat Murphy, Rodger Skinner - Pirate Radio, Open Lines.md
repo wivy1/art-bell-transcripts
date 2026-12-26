@@ -5,7 +5,7 @@
 **Topics:** Pirate Radio, Open Lines
 
 [00:00:26] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:01:11] Art Bell:  
 Good morning, everybody. We're talking about pirate radio. Well, let me tell you what I've got for you tonight. It is the FX-200 mini FM broadcast station on sale one night only. Bob Crane has them. The regular price is $44.95. Now they're only $39.95, including shipping to all 50 states. What is the FX-200? Well, it plugs right into the headphone jack of a cassette player, CD player, television, or computer, and transmits the audio in the FM band to any radio.
@@ -375,7 +375,7 @@ Good night.
 All right, we're going to go back to Open Lines here. If you want to talk about pirate radio, fine. If you want to talk about something else, that's fine too. But I've wanted to do this broadcast now for a long, long time. And now we'll see how much trouble it gets me in. Good morning, everybody from the high desert, where the rain has finally ended for this day, damn El Niño. We'll be right back.
 
 [00:21:13] Art Bell:  
-All right, here we go. Open lines. Anything you want to talk about? Want to continue with this? Fine. Want to do something else? Fine. Here we go. First time caller line. You're on the air. Hello.
+All right, here we go. Open lines. Anything you want to talk about? Want to continue with this? Fine. Want to do something else? Fine. Here we go. First-time caller line. You're on the air. Hello.
 
 [00:21:22] Caller 2 (Gene):  
 Ah, how you doing there, Art?
@@ -973,7 +973,7 @@ Yes, there has.
 Well, thank you. I just wanted to make sure that you.
 
 [00:47:24] Art Bell:  
-I'm glad you mentioned it. Thank you. Yes, I was aware of it. Very sad. And it brings up a topic that I'd rather not venture into right at the moment. We're actually doing a lot of interesting research in this area. First-time callers, area 702-727-1222. Thank you. First time caller line, you're on the air. Good morning.
+I'm glad you mentioned it. Thank you. Yes, I was aware of it. Very sad. And it brings up a topic that I'd rather not venture into right at the moment. We're actually doing a lot of interesting research in this area. First-time callers, area 702-727-1222. Thank you. First-time caller line, you're on the air. Good morning.
 
 [00:47:52] Caller 8 (Ed):  
 Good morning, Art.
@@ -1117,7 +1117,7 @@ Well, look, I don't doubt that goes on for a second. Thank you. I believe firmly
 
 Now, it's almost like Planet of the Apes. Do you remember Planet of the Apes? Do you remember why the apes suppressed any contemporary knowledge of what had been? All of you who remember that, hold your hands up. It's because mankind had destroyed itself, and the apes, of course, wanted none of the knowledge that led to that destruction to affect their civilization, which was progressing in a very different way. So, is it not possible that what that caller just had to say about the suppression of archaeological information that would open up a very different paradigm would be suppressed for exactly the same reason? Possible.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 Hi.
 

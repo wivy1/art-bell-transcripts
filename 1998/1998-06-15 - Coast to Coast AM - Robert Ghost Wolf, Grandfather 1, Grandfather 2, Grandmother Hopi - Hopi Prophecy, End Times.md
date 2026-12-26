@@ -227,7 +227,7 @@ Yeah.
 Linda-Moulton Howe is my guest. What about the rest of you? As you listened to that interview, uh, you could have driven a couple of Mack trucks through the pauses with questions for that fellow. Oh, my! This is "Coast-to-Coast AM."
 
 [00:16:35] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:17:19] Art Bell:  
 It is good morning everybody. I'm Art Bell and if we get our phones hooked up right and we've just had a disconnect problem, we are going to in this half hour sometime in this half hour have two Hopi elders on the program. We've never tried this before. Unfortunately we just got a disconnect and we're getting a busy signal trying to get back through. So bear with us. We will have all this connected shortly. We do have Robert Ghost Wolf on the line from I believe one of the Dakotas, we'll find out about that in a moment, and he'll give us kind of a preamble to what's going to happen. Here we go. This has never been tried on national radio before, so anything may happen here, folks. I have no idea. First, we are going to go to Robert Ghost Wolf, who is out somewhere in the Dakota. Where are you, Robert?
@@ -359,7 +359,7 @@ It's not a matter of quick change. If you wanted to change now and to go and cha
 All right, we are going to stop for a moment now for a few minutes. So everybody relax. Thank you very much. It is a great honor indeed. We have Grandfather One and Two with us, Robert Ghost Wolf, in the Black Hills, and we're talking about Hopi prophecy. And when we come back, we'll try and press for some details as best we can. I'm Art Bell. This is Coast to Coast AM.
 
 [00:36:23] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:36:37] Art Bell:  
 Once again, here I am. Good morning, everybody. We have with us in South Dakota, the Black Hills, Robert Ghost Wolf, and from Phoenix, Arizona, we have two Hopi elders from the Hopi Sinom, Grandfather One and Grandfather Two, and we are discussing Hopi prophecy, and we'll get back to it in a moment. What you're hearing now, as far as I know, has never been done on national radio before. So listen very carefully. Let's go back to the Black Hills and see if Robert Ghost Wolf is still here. Are you there, Robert?
@@ -839,7 +839,7 @@ We'll stay.
 All right, there you have it, folks. There you have it. If you would like a copy of this program, again, they're pretty jammed up down there. So the number is 1-800-917-4278. Let me give that one more time. 1-800-917-4278. This is Coast to Coast AM.
 
 [02:20:03] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:20:52] Art Bell:  
 So, what do you think? We're going to go back to the way it was. I kind of doubt it. My guest is Robert Ghost Wolf. He will remain for the final hour. The preceding program speaks for itself. So, to Robert Ghost Wolf in the Black Hills in a moment. Now, let's go to the Black Hills of South Dakota, and we're going to take calls shortly in just a very few moments. But I would like to simply ask Robert Ghost Wolf. Well, first of all, thank you for bringing the Hopi elders to us, Robert. Number one.
@@ -1202,7 +1202,7 @@ All right, caller. Anything else?
 Okay, I'm sorry. No. Well, I just wanted to throw that name because if you're up here, maybe somebody wants to talk to.
 
 [02:45:08] Art Bell:  
-Well, maybe he will. He said he mentioned he's going to be up there, so maybe that will occur. First time caller line. You're on the air with Robert Ghost Wolf. Hi.
+Well, maybe he will. He said he mentioned he's going to be up there, so maybe that will occur. First-time caller line. You're on the air with Robert Ghost Wolf. Hi.
 
 [02:45:17] Caller 8:  
 Hi. I'm calling from San Diego. I did want to say that I definitely get a sense that we're in effect fixing a broken leg. It hurts to reset it, but we're going to be healed afterward. And I don't think we should approach this consciousness with fear. But I do have a two-part question. I was wondering, Robert, if you're noticing that the veil is thinner between the worlds, I'm sensing entities that don't want us to succeed, and also you spoke about people being awake. I've noticed a vast difference between those who are awake and those who are asleep, and I sense that only certain people are called or compelled to pay attention to the earth changes. And I was wondering if you were sensing this as well.

@@ -1549,7 +1549,7 @@ So next time you go to the doctor, show him. Okay. And ask him.
 Ask him.
 
 [01:43:06] Art Bell:  
-I'd be very interested in the response. In the meantime, if you would send along that photograph. First time caller line, you're on the air with Brad Steiger and Art Bell. Good morning.
+I'd be very interested in the response. In the meantime, if you would send along that photograph. First-time caller line, you're on the air with Brad Steiger and Art Bell. Good morning.
 
 [01:43:15] Caller 4 (Bob):  
 Good morning, Art. Good morning, Brad.
@@ -1608,7 +1608,7 @@ Well, all right, Brad. If you're ready, here they come.
 Here they come.
 
 [01:47:34] Art Bell:  
-First time caller line. You're on the air with Brad Steiger. Good morning.
+First-time caller line. You're on the air with Brad Steiger. Good morning.
 
 [01:47:39] Caller 5 (John):  
 Hello?

@@ -125,7 +125,7 @@ Yes, sir. Yes, sir. I understand that. That's normal for the desert, but 84 mile
 Well, we've had it before since I've been here, so it's not that often. But my point tonight, what I was calling about was if we want to utilize, you know, wind power? We shouldn't be doing it by simply putting a bunch of little, you know, turbines all over the land where the wind is, is up in the atmosphere, and if some of it's down here occasionally, well, that's all right. But that's not going to do us any good.
 
 [00:19:01] Art Bell:  
-What can happen is that the I appreciate the call. What can happen is that the jet stream can dip down, and if you look at the possession position, excuse me, of the jet stream a little earlier today, you'll see it was right over us. Now, did that contribute to it? I don't know. I'm not a meteorologist, and I really can't. Tonight's guest, you know, might be able to answer it for all I know. But the jet stream was over us. I know there was a giant pressure gradient difference, and obviously, when you have a clash of that kind of cold and hot air, you're going to get serious trouble, and that's what we had here today. Was very, very serious trouble. First time caller line, you're on the air. Hello.
+What can happen is that the I appreciate the call. What can happen is that the jet stream can dip down, and if you look at the possession position, excuse me, of the jet stream a little earlier today, you'll see it was right over us. Now, did that contribute to it? I don't know. I'm not a meteorologist, and I really can't. Tonight's guest, you know, might be able to answer it for all I know. But the jet stream was over us. I know there was a giant pressure gradient difference, and obviously, when you have a clash of that kind of cold and hot air, you're going to get serious trouble, and that's what we had here today. Was very, very serious trouble. First-time caller line, you're on the air. Hello.
 
 [00:19:40] Caller 3 (Denny):  
 Hi, this is Denny in Pahrump.
@@ -155,7 +155,7 @@ You made it both ways.
 Yeah.
 
 [00:20:05] Art Bell:  
-That was dangerous. We were to zero visibility, and when I say zero, I mean as you were driving, you could not see the hood of your car. People don't understand how bad it can get. Yeah. I appreciate the call, sir. There's one here. Went out to a gas station in the middle of that. My God. And when I say zero visibility, it's a in areas where we have snow, that you can certainly get to zero visibility there. We were to zero visibility with dust. It probably just took paint right off cars. First time caller line, you're on the air. Hello.
+That was dangerous. We were to zero visibility, and when I say zero, I mean as you were driving, you could not see the hood of your car. People don't understand how bad it can get. Yeah. I appreciate the call, sir. There's one here. Went out to a gas station in the middle of that. My God. And when I say zero visibility, it's a in areas where we have snow, that you can certainly get to zero visibility there. We were to zero visibility with dust. It probably just took paint right off cars. First-time caller line, you're on the air. Hello.
 
 [00:20:42] Caller 4 (Jason Crow):  
 Hi, Art. Jason Crow.
@@ -245,7 +245,7 @@ Take care. From right here, that it was that bad. You had to actually stop the c
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [00:29:04] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:29:42] Ramona Bell:  
 Well, Art, we'll be back in a few moments. Hello, I'm Ramona Bell, bringing you a short report from our friends over at the Alamo Ranch, who wanted to let us know that one of the ham operators here in town, near Charleston Park and Warren, lost half of their ham tower and also has a weather station that clocked a wind speed of 98 miles an hour. Now that is the scariest drive that I ever took leaving the house this afternoon, pretty close to noon, driving hard over to the station and having to stop twice on our way over there because the sand and dust was so bad that it literally just blacked out the road around us. And the scary part was not the stopping. The scary part is the oncoming traffic that did not stop and decided that they were going to outrace the wind. So that's my small pet peeve right now. There were loose horses out and about. There, and thank you very much, people who were out there trying to round them up for folks who might not have been home at the time or may not have been physically able to go on out and to round their animals up. So, you know, small bone to pick with you folks out there who want to out race this storm. Next time you might not be so lucky.
@@ -803,7 +803,7 @@ All right, sir. Thank you.
 You bet.
 
 [00:46:42] Art Bell:  
-Take care. It would also depend on the individual area you were in, but you can imagine when such an event occurs, that's equivalent to a category. What would it be? Three or four hurricane? Three at least, huh? First time caller line. You're on the air. Hello.
+Take care. It would also depend on the individual area you were in, but you can imagine when such an event occurs, that's equivalent to a category. What would it be? Three or four hurricane? Three at least, huh? First-time caller line. You're on the air. Hello.
 
 [00:46:58] Caller 15 (Charles):  
 Hey, Art.
@@ -1601,7 +1601,7 @@ Record high temperatures Monday in some unlikely areas for this time of the year
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:52] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:01:28] Art Bell:  
 Good morning, everybody. My guest is Warren Faidley. He's a storm chaser, one of America's actually premier storm chasers. His credits go on and on. He's been published, his pictures are just about everywhere, and I believe he's got a website. We'll catch up with all of that in a moment. Stay right there.
@@ -1859,7 +1859,7 @@ Hold on, we're at the bottom of the hour. I was just wondering, what does a full
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:28:58] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:35] Art Bell:  
 Warren Faidley, who's one of our nation's premier storm chasers, something a lot of people would consider to be an insane career path to follow, is with us this night, this morning actually, and I'm getting ready to ask him some pretty wild questions. So I hope he's ready. If you are, it's coming up.
@@ -2234,7 +2234,7 @@ On Wall Street Monday, Dow Industrials lost another 97 points for the day in act
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-55-
 
 [03:00:44] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:01:34] Art Bell:  
 Good morning, across everywhere. My guest is Warren Faidley. He's a storm chaser, which to many people seems like an insane profession, but it's actually fun. My experience with it is, it's scary, but it's fun, and it's almost like ghosts in a way. Weather is scary stuff, but in a weird way, it's fun. We didn't have a lot of fun today, though. Now that I think about it, not much fun at all. At any rate, we're going to open the lines. If you have any questions for Warren across the spectrum, it's time to get your telephone.
@@ -2366,7 +2366,7 @@ That's a good point. So, so in other words, it's generally an old wives' tale, a
 You're much safer doing that. You're more you're much safer to be seeking shelter and thinking about yourself rather than worrying about that. Like I say, debris flying through the air is going to take out those windows. You know, no matter what you do.
 
 [03:12:56] Art Bell:  
-All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.
+All right, I appreciate that information. I'll remember it too. First-time caller line, you're on the air with Warren Faidley. Hi.
 
 [03:13:04] Caller 18:  
 Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.
@@ -2723,7 +2723,7 @@ Oh, they're nuts!
 There are people that will do that, and sometimes you can't help it. Sometimes the number of storms will go up, and you can't avoid it. But I purposely don't do that. I have a very different, distinct methodology of chasing. I like to stay west. I like to stay in the clear air. I like to take the one in a million chance on the absolute you know perfect storm for me. And I do. I miss a lot of storms because I chase that way. But you know, as you saw on my website, when you get a photo out there in that clear air, it pays off.
 
 [03:40:00] Art Bell:  
-Yeah, it sure does in more ways than one. I'm sure. First time caller line, you're on the air with Warren Faidley. Hi.
+Yeah, it sure does in more ways than one. I'm sure. First-time caller line, you're on the air with Warren Faidley. Hi.
 
 [03:40:07] Caller 22:  
 Hello.
@@ -2906,7 +2906,7 @@ Because there's more to strike.
 Absolutely, the target's getting bigger.
 
 [03:47:26] Art Bell:  
-All right, first time caller line. Not a lot of time. You're on the air with Warren Faidley. Hi.
+All right, first-time caller line. Not a lot of time. You're on the air with Warren Faidley. Hi.
 
 [03:47:29] Caller 26 (Dane):  
 Hi. This is Dane from Southern Indiana.

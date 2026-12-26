@@ -5,7 +5,7 @@
 **Topics:** Alien Encounter Claims, UFO Photographs  
 
 [00:00:42] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:01:25] Art Bell:  
 Once again, here I am, and I always use this bumper music because that's how Robert Raith got my attention the first time. He said, "Want to take a ride?" And a ride indeed it has been. Robert Raith and Dr. Jonathan Reed are my guests tonight. Dr. Jonathan Reed had an encounter with an alien being and an obelisk in the woods in Washington. We have done, I think, two prior shows on this, and actually the other night Bob Kiviat said to me on the phone as we were doing the show on the alien hoax thing that ran tonight, that in his opinion this now rises to the level of the alien autopsy, and it'll probably be in his next program. So, there you are. Tonight, we're going to do. I guess we'll do a recap on the incident itself, and we'll try and keep that short. And we'll follow that up with your questions. Now, let me advise you that photographs of the story that you're about to hear are on my website. In fact, there are two brand new ones that just got on my website because the good doctor just sent them to me last week. These photographs show in great detail the side of the alien head, the unseen side, the other side, the unheard side, and they also show the doctor examining the eye of the alien. Now, in World's Greatest Hoaxes, that was pretty well panned, with the exception of one call last hour. They said you've got to know where this stuff comes from. They kept saying that in the show. In this case, we know where this stuff comes from. It comes from Doctor Reed, who's my guest. He'll be up shortly.
@@ -931,7 +931,7 @@ Okay. Okay. And finally, today, what is Dr. Reed's assessment of the public's ac
 Well, by information since we've been on your show, the response has been probably 85% positive that they do understand that these events happen that once in a while somebody is able to chronicle something and that it will stand on its own.
 
 [00:56:09] Art Bell:  
-All right. Let us begin to go to the phones. First time caller line, you're on the air with Doctor Jonathan Reed and Robert Raith. Hello.
+All right. Let us begin to go to the phones. First-time caller line, you're on the air with Doctor Jonathan Reed and Robert Raith. Hello.
 
 [00:56:17] Caller 1 (Randy):  
 Hello.
@@ -1270,7 +1270,7 @@ I became convinced, and he showed me the photographs, and he showed me some othe
 All right, that we have no doubt, even not yet seen. All right, gentlemen, hold on, we'll be right back. This is Coast to Coast AM.
 
 [01:10:39] Art Bell:  
-In the meantime, let me bring my guests back, gentlemen. You're both back on the air, Robert Raith and Dr. Jonathan Reed. This is the first time that the public has really had an opportunity to ask you questions. I have no idea what's coming, so let's get to it. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed. Hi.
+In the meantime, let me bring my guests back, gentlemen. You're both back on the air, Robert Raith and Dr. Jonathan Reed. This is the first time that the public has really had an opportunity to ask you questions. I have no idea what's coming, so let's get to it. First-time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed. Hi.
 
 [01:10:59] Caller 5 (Steve):  
 Hi, my name is Steve.
@@ -1384,7 +1384,7 @@ Oh my! Oh my!
 This is a very controversial book. This has information that some people don't want out.
 
 [01:15:54] Art Bell:  
-Well, that's obvious if you look at the actions that have been taken to keep it from getting out. With respect to the earlier portion, larger portion of the evidence, what happened to that? The people who had it, to your friend, to your house, the whole thing. All right, first time caller line. You're on the air with Dr. Jonathan Reed and Robert Raith. Hi.
+Well, that's obvious if you look at the actions that have been taken to keep it from getting out. With respect to the earlier portion, larger portion of the evidence, what happened to that? The people who had it, to your friend, to your house, the whole thing. All right, first-time caller line. You're on the air with Dr. Jonathan Reed and Robert Raith. Hi.
 
 [01:16:15] Caller 7 (John):  
 Hi. This is John from Cleveland, Ohio.
@@ -1678,7 +1678,7 @@ You'd say you'd probably say baloney, huh?
 I would, and the stuff that I've seen was like magic.
 
 [01:31:01] Art Bell:  
-All right, well, I, you know, I'm in a similar circumstance. I have also seen a craft. It changed my life. There's no way it cannot. I saw a craft up close and personal. A story I've told many times, and I won't retell here. But once you have seen something like that for yourself, you don't have a lot of choices left in life. I mean, you have seen this. You either have to believe that our government has a lot of stuff we don't know about, which is possible, but I don't know about gravity, and or you have seen something from elsewhere. One of the two. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed. Hi.
+All right, well, I, you know, I'm in a similar circumstance. I have also seen a craft. It changed my life. There's no way it cannot. I saw a craft up close and personal. A story I've told many times, and I won't retell here. But once you have seen something like that for yourself, you don't have a lot of choices left in life. I mean, you have seen this. You either have to believe that our government has a lot of stuff we don't know about, which is possible, but I don't know about gravity, and or you have seen something from elsewhere. One of the two. First-time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed. Hi.
 
 [01:31:41] Caller 10 (Dave):  
 Good afternoon, I thanks for taking my call. This is Dave in Toronto.
@@ -1876,7 +1876,7 @@ Okay, thank you very much.
 Thank you.
 
 [01:39:23] Art Bell:  
-Okay, let's keep moving on. There is one question somebody sent by email, and apparently people don't hear the whole show. Art, I need to know if the photos on the website are scans of the originals? The answer is yes. I have the originals, and I scan them myself. So I have the original 35-millimeter photographs. Somewhere There's a Studio Cam picture of my holding the 35-millimeter photographs up. I don't know where that is. Keith has it. We'll get it up again when we can. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
+Okay, let's keep moving on. There is one question somebody sent by email, and apparently people don't hear the whole show. Art, I need to know if the photos on the website are scans of the originals? The answer is yes. I have the originals, and I scan them myself. So I have the original 35-millimeter photographs. Somewhere There's a Studio Cam picture of my holding the 35-millimeter photographs up. I don't know where that is. Keith has it. We'll get it up again when we can. First-time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
 
 [01:40:01] Caller 13 (Jim):  
 Good evening, gentlemen.
@@ -2239,7 +2239,7 @@ Oh hi. Yeah, my name is Stan. I'm from Fresno, California.
 Yes, sir.
 
 [01:51:58] Caller 16 (Stan):  
-First time caller and first time on national radio, so I'm kind of excited about that.
+First-time caller and first time on national radio, so I'm kind of excited about that.
 
 [01:52:02] Art Bell:  
 All right.
@@ -2296,7 +2296,7 @@ Sign up,
 And they can also get your After Dark
 
 [01:53:40] Art Bell:  
-After Dark newsletter. That lags a little bit, but it's believe me, the photographs are going in there. I think we've already got one issue out with it. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
+After Dark newsletter. That lags a little bit, but it's believe me, the photographs are going in there. I think we've already got one issue out with it. First-time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
 
 [01:53:51] Caller 17 (Scarlett):  
 Hi, this is Scarlett from Eagle Point, Oregon.
@@ -2509,7 +2509,7 @@ Yes.
 What was that he said that was coming from the sky? King of Fear.
 
 [01:59:50] Art Bell:  
-All right. What I recommend to you is I can't take the time right now. I'm sorry. You'll have to go back and listen to the archive, which is on the web, and that'll fill in the blanks for you. It would take too much time right now. I have another guest on. First time caller line, you're on the air with Doctor Reed and Robert Raith.
+All right. What I recommend to you is I can't take the time right now. I'm sorry. You'll have to go back and listen to the archive, which is on the web, and that'll fill in the blanks for you. It would take too much time right now. I have another guest on. First-time caller line, you're on the air with Doctor Reed and Robert Raith.
 
 [02:00:06] Caller 20 (Mary):  
 Hi.
@@ -2689,7 +2689,7 @@ Yeah,
 That's why it's called obelisk.
 
 [02:05:10] Art Bell:  
-Yeah. All right. First time caller line. You're on the air with Doctor Jonathan Reed and Robert Raith.
+Yeah. All right. First-time caller line. You're on the air with Doctor Jonathan Reed and Robert Raith.
 
 [02:05:18] Caller 23 (Ken):  
 Hi. Hi. This is Ken. I'm calling from Vancouver, listening on CFUN.
@@ -2908,7 +2908,7 @@ Yeah, there's no question about that. There will inevitably be people who will a
 That's exactly right, and I have a right to earn a living too, as Bob Kiviat does, as Robert Raith does, as Art Bell does.
 
 [02:13:36] Art Bell:  
-Right, right. No, you're exactly correct. First time caller line. You're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
+Right, right. No, you're exactly correct. First-time caller line. You're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
 
 [02:13:44] Caller 27 (Ray):  
 Hello.
@@ -3103,7 +3103,7 @@ I wish he would have.
 When he was going out and talking to these people, and even those that are interested, there's still you know there's a gray area there.
 
 [02:19:08] Art Bell:  
-Sure. Sure. No, I can easily understand that. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
+Sure. Sure. No, I can easily understand that. First-time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
 
 [02:19:16] Caller 30 (Frank):  
 Yes. Good evening. This is Frank calling from New York City.

@@ -1556,7 +1556,7 @@ Okay. Thank you very much. Oh, oh, no kidding.
 Yeah, that's an antenna. First time. The first time I saw that, I went, "My God, what is that?" But a little research, and I discovered that was an antenna. I thought thought we really had something there.
 
 [02:29:32] Art Bell:  
-First time caller line. You're on the air with Don Ecker. Hi.
+First-time caller line. You're on the air with Don Ecker. Hi.
 
 [02:29:35] Caller 5:  
 Hello.
@@ -1757,7 +1757,7 @@ Literary license, huh?
 Yeah, we've been kept in the dark about the moon, Art.
 
 [02:42:30] Art Bell:  
-Okay, back to the calls. First time caller line. You're on the air with Don Ecker and Art Bell. Cheerio.
+Okay, back to the calls. First-time caller line. You're on the air with Don Ecker and Art Bell. Cheerio.
 
 [02:42:37] Caller 6 (Scott):  
 Good morning.

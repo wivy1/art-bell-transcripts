@@ -1580,7 +1580,7 @@ No, leave that to me.
 I won't speculate on anything. All I know is that they are not going to weed out the evil people of the earth. The people, the good people of the earth, are going to have an opportunity to do that themselves, so that the good people of the earth can go into space because certainly the darker elements of the species are not going to be allowed. They are not going to prevent it. It's the people of Earth who are going to have to prevent it. If they don't prevent it, then it's going to affect the whole species, the whole population.
 
 [01:51:14] Art Bell:  
-Wow. First time caller line, you're on the air with Phillip Krapf. Hi.
+Wow. First-time caller line, you're on the air with Phillip Krapf. Hi.
 
 [01:51:18] Caller 5:  
 How you doing?

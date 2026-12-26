@@ -233,7 +233,7 @@ Hold that thought for a moment because I've got to get something on the air. Dan
 The station that launched a broadcasting empire, fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis, 1500
 
 [00:17:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [00:18:45] Art Bell:  
 Once again, here I am, but the pain. All right. Usually, when Dannion is here, I hog his time, and I'm going to do that through the top of the hour. But next hour, I am going to allow you to ask Dannion questions. Now, there was a new tomb uncovered, Dannion.
@@ -598,7 +598,7 @@ I'm sure. I'm sure that if Zahi were confronted directly with pictographs of UFO
 Probably.
 
 [00:49:09] Art Bell:  
-First time caller line. You're on the air with Dannion Brinkley. Good morning.
+First-time caller line. You're on the air with Dannion Brinkley. Good morning.
 
 [00:49:13] Caller 3 (Pamela):  
 Yes, my name is Pamela from Denver, Colorado.
@@ -1033,7 +1033,7 @@ Art?
 Yes.
 
 [01:20:26] Caller 10 (Paul):  
-Well, hey, great to talk to you. Hi. That's great. First time caller. Been a listener for about a month, and I don't think I've gotten to bed before five o'clock since then. So many things I'd like to talk to you about, but the first one, I well, actually, probably the only one tonight. You were talking to your previous guest. You were talking about near-death experiences. That's right. And not too long ago, when I was about a freshman in college, I had a pretty bad car accident. In which case, I didn't have a near-death experience, but an out-of-body. And ever since then, I've had like premonitions and insights into things that would happen, and I had this really interesting premonition one night not too long after that happened, where I had this dream that I was like floating over my bed, and I saw myself sleeping in the bed, and I saw myself get out of bed and walk down the hall, and I looked out my front window, and I noticed and I saw a UFO flying over the cornfield that was out past the pond that was out in front of our house, and it was like spraying some kind of fluid over the field, and it caught it all on fire, and it started to burn the lawn up in front of our house, and you know to make a long story short, I went to get my parents, and we went down the lawn in front of the house, and it burned all the way up to the house, and then went out. Gone. Well, now three days later, I had been staying at a friend's house over the weekend, and my parents came pick me up and take me home. And as we're getting over the hill toward our house, they looked at me and said, "Oh, by the way, while you were gone, we got home, and there were fire trucks in our front lawn spraying down the house, and that front lawn had caught on fire and burned all the way up to the house."
+Well, hey, great to talk to you. Hi. That's great. First-time caller. Been a listener for about a month, and I don't think I've gotten to bed before five o'clock since then. So many things I'd like to talk to you about, but the first one, I well, actually, probably the only one tonight. You were talking to your previous guest. You were talking about near-death experiences. That's right. And not too long ago, when I was about a freshman in college, I had a pretty bad car accident. In which case, I didn't have a near-death experience, but an out-of-body. And ever since then, I've had like premonitions and insights into things that would happen, and I had this really interesting premonition one night not too long after that happened, where I had this dream that I was like floating over my bed, and I saw myself sleeping in the bed, and I saw myself get out of bed and walk down the hall, and I looked out my front window, and I noticed and I saw a UFO flying over the cornfield that was out past the pond that was out in front of our house, and it was like spraying some kind of fluid over the field, and it caught it all on fire, and it started to burn the lawn up in front of our house, and you know to make a long story short, I went to get my parents, and we went down the lawn in front of the house, and it burned all the way up to the house, and then went out. Gone. Well, now three days later, I had been staying at a friend's house over the weekend, and my parents came pick me up and take me home. And as we're getting over the hill toward our house, they looked at me and said, "Oh, by the way, while you were gone, we got home, and there were fire trucks in our front lawn spraying down the house, and that front lawn had caught on fire and burned all the way up to the house."
 
 [01:22:12] Art Bell:  
 I bet you went into a long, silent moment of "Oh my God" kind of reflection.

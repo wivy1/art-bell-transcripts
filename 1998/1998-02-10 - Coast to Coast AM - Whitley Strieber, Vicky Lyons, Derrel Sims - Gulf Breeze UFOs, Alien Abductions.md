@@ -1133,7 +1133,7 @@ I don't see what the
 Counterintelligence. I don't either. I don't either. But I would be very concerned that their mental capabilities are dealing with her mental state would be better than your ability to. My my my! I can see how you really get in trouble. All right, stay right where you are. Derrel Sims is my guest. This is Coast to Coast AM.
 
 [01:39:31] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [01:39:46] Art Bell:  
 Once again, here I am. What we are hearing right now, virtually, is a description of the Manchurian Candidate, a lady repeatedly abducted, and then finally Derrel Sims coming along, an expert hypnotherapist inducing a memory in her with a message to be delivered to them. Manchurian Candidate, all the way. Back now to Derrel Sims. Derrel, that's just like the Manchurian Candidate.
@@ -1421,7 +1421,7 @@ No, she overheard it on the craft. Is that was her interpretation? Well, she doe
 Yeah, you seem to keep an awful lot of this very close to the vest. All right, Derrel, hold on. When we get back, we are going to take phone calls from a physician in the audience. Art, I hope that all out there, including M.D.s, psychiatrists, at all and psychologists are listening very carefully, and there is more involved here than a contacts that are transformative and designed to raise our consciousness. This is serious business, and it deserves the skills and serious evaluation that Derrel Sims and others of his caliber offer. Serious business indeed. Can you imagine sending a message to them? It's something I've wondered about for years. When we get back, we are going to open the phone lines. Derrel Sims is an expert in abduction and hard evidence. If you want or have something to say to him, now's the time. This is Coast to Coast AM.
 
 [02:00:46] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:30] Art Bell:  
 It is, and here I am again. Derrel Sims is my guest, and I'll tell you the kind of responses I'm getting on the phone. I screened the first few calls, which we do when we have a guest. I said, "Do you have a question for Derrel Sims?" First response was, "I sure as hell do." So I guess we've got something coming up here. Derrel Sims, a guy off into some pretty frightening areas, with regard to ETs, very frightening areas, actually. Here he is once again. Derrel, are you there?
@@ -1583,7 +1583,7 @@ You know, except for the physical evidence that you continue to uncover, it all 
 It that seems to be the case from a number of things. I have some questions I ask people who take the opposite view, and I've never been able to get an answer from them yet. And I'll go into that in a moment because undoubtedly we'll get one on the phone here in a minute, and I'll ask them.
 
 [02:15:36] Art Bell:  
-All right, we'll work it that way. All right, first time caller line. You're on the air with Derrel Sims. Hi.
+All right, we'll work it that way. All right, first-time caller line. You're on the air with Derrel Sims. Hi.
 
 [02:15:41] Caller 3 (Todd):  
 Hi, Art. Mr. Sims.
@@ -1910,7 +1910,7 @@ That's just one.
 I tell you what, hold on. We're at the top of the hour again. Derrel Sims is my guest. You want to know about Derrel Sims? Go up to my website, click on his name, and take a look at his top secret clearance. Now converted to secret. Just so you know who you're listening to. I'm Art Bell. This is Coast to Coast AM.
 
 [02:41:33] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:42:12] Art Bell:  
 I wonder how you fight somebody who can control what you see and perceive. Derrel Sims says you can. It's hard for me to understand. Well, all right, we're going to try to reserve this hour away for you and Derrel Sims. Derrel, are you there?
@@ -1925,7 +1925,7 @@ All right, you think you can make it through the hour?
 Not a problem.
 
 [02:42:39] Art Bell:  
-All right, here they come. First time caller line. You're on the air with Derrel Sims. Hi.
+All right, here they come. First-time caller line. You're on the air with Derrel Sims. Hi.
 
 [02:42:44] Caller 6 (Rick):  
 Hello. Hello. This is Rick from Fresno, California.
@@ -2063,7 +2063,7 @@ All right, west of the Rockies, you're on the air with Derrel Sims. Good morning
 Yes.
 
 [02:49:55] Art Bell:  
-Okay, well, I guess whoever it was, we lost him. First time caller line. You're on the air with Derrel Sims. Hi.
+Okay, well, I guess whoever it was, we lost him. First-time caller line. You're on the air with Derrel Sims. Hi.
 
 [02:50:00] Caller 10 (Spike):  
 Hi, Art.
@@ -2210,7 +2210,7 @@ I guess I want to tell you what happened to me. About four years ago, I had an e
 All right, caller, you want to hold on for moment. We are at the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
 [03:01:00] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. From outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. From outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:01:44] Art Bell:  
 It is, and abduction is a very difficult topic. It's one of those things that if you have experienced it, you have no questions. Well, yes, you do. You have lots of questions, but you know that something really happened to you. And with a number of people who are reporting this now, it deserves a very, very serious investigation. And that is what Derrel Sims is doing. Derrel Sims was CIA. Derrel, just as a matter of curiosity, everybody would ask this, so I will. Why should we trust anybody who was in the CIA?
@@ -2366,7 +2366,7 @@ It'll be
 What he likes is is that it. He thinks that they're not going to be able to stand in court. It's what he thinks. So he likes the video beautifully.
 
 [03:13:07] Art Bell:  
-Well, it'll be interesting to see what they do when they re-air it. First time caller line, you're on the air with Derrel Sims. Hi.
+Well, it'll be interesting to see what they do when they re-air it. First-time caller line, you're on the air with Derrel Sims. Hi.
 
 [03:13:14] Caller 16 (Pat):  
 Yes, Art.

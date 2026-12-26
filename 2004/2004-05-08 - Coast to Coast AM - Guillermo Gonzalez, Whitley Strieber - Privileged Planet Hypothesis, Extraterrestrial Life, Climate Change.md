@@ -2025,7 +2025,7 @@ Gaithersburg, Maryland.
 Okay.
 
 [02:41:26] Caller 9 (Paul):  
-And long time listener, love your show, Art.
+And long-time listener, love your show, Art.
 
 [02:41:29] Art Bell:  
 Thank you,

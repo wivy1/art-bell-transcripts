@@ -476,7 +476,7 @@ Beats the hell out of me. You never really know the end user.
 Yeah. Well, I appreciate you, guy. Thank you there.
 
 [00:43:19] Art Bell:  
-All right. Take care. Yeah. Who knows? Lots. Actually, the U.S. is the largest. We are the largest arms dealer in the world, I presume you knew that, right? First time caller line, you are on the air. Good morning.
+All right. Take care. Yeah. Who knows? Lots. Actually, the U.S. is the largest. We are the largest arms dealer in the world, I presume you knew that, right? First-time caller line, you are on the air. Good morning.
 
 [00:43:37] Caller 6 (Richard):  
 Good morning, Art. This is Richard up here in Central California. How you doing?
@@ -2446,7 +2446,7 @@ Go right ahead.
 Number for the newsletter, for everybody that wants to call. We don't take orders over this line because we don't take credit cards, so this is just for information for where you can mail the $50 for the newsletter. It's 8- 1-800-723-6962. That's 1-800-723-6962. Delphi Associates newsletter is $50 for a one-year, 12-issue subscription. That's a $50 donation. We have a $35 donation for seniors on a fixed income. And of course, don't forget the supermodel discount that if you're a supermodel hey and you're single we'll give it to you free if you send me a picture. So send it to make checks payable to PRI. That's the Prophecy Research Institute, and we are located at 2207 Hermosa Beach, H-E-R-M-O-S-A. That's 2207 Hermosa Avenue, Hermosa Beach, California, dude. 90254. That's it. And it's 800-723-6962, or you can actually get the order form off the website, which is `www.delphiassociates.com`, all one word. There you go.
 
 [04:40:56] Art Bell:  
-All right, here we go. First time caller line. You're on the air with Sean David Morton. Hi. Hello there. Going once.
+All right, here we go. First-time caller line. You're on the air with Sean David Morton. Hi. Hello there. Going once.
 
 [04:41:09] Sean David Morton:  
 Lost them.
@@ -2563,7 +2563,7 @@ I appreciate that.
 That's also why people like yourself are important, because as this quickening and as this ascension process begins, you know, and for all of you listeners out there who are you know of the wisdom and of the grace that you have, you have to be patient with people that are going to start coming to you and getting turned on to your information, because you are going to have to be the patient teachers to some very, very slow students that are going to start coming to you in droves in just the next few months as this ascension process begins to kickstart itself in February.
 
 [04:45:19] Art Bell:  
-All right. Speaking of retrievals, here is a caller that I lost by not throwing the right switch. First time caller line, you're on the air with Sean David Morton. Hi.
+All right. Speaking of retrievals, here is a caller that I lost by not throwing the right switch. First-time caller line, you're on the air with Sean David Morton. Hi.
 
 [04:45:29] Caller 16:  
 Hey, how you doing?

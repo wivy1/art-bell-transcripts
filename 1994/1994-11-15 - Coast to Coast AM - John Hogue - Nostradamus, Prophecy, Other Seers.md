@@ -904,7 +904,7 @@ We don't screen calls, John, so anything can happen.
 I'm ready.
 
 [01:28:51] Art Bell:  
-Here we go on the wild card line. You're on the air with John Hogue. Hello? Well, see, anything can happen, as in nobody being there, or how about this one on the toll free line? You're on the air with John Hogue.
+Here we go on the wild card line. You're on the air with John Hogue. Hello? Well, see, anything can happen, as in nobody being there, or how about this one on the toll-free line? You're on the air with John Hogue.
 
 [01:29:04] Caller 1 (Brian):  
 Yes, John. This is Brian from Austin, Texas.
@@ -2288,7 +2288,7 @@ I don't suppose you would consider that to be the great final honor, that is to 
 Well, it would serve me right. It would, it would be the final honor to my prejudice, and would no doubt if that were to happen to me, and would no doubt grant the wish of a number of callers this morning as well. I always feel like I make a million friends and a million enemies in every show.
 
 [03:11:20] Art Bell:  
-I'm sure you do. On the toll free line, you're on the air with John Hogue. Hello.
+I'm sure you do. On the toll-free line, you're on the air with John Hogue. Hello.
 
 [03:11:25] Caller 23:  
 Hello, Art Bell.

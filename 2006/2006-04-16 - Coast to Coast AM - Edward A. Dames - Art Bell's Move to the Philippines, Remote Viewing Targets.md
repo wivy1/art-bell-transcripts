@@ -1016,7 +1016,7 @@ The workshop, my next workshop for beginners, if you want to learn how to remote
 Uh-huh.
 
 [01:17:49] Edward A. Dames:  
-That's for you. Can order that online, or you can call a toll free number that's manned 24 hours a day, and that number is 1-866-607-8439.
+That's for you. Can order that online, or you can call a toll-free number that's manned 24 hours a day, and that number is 1-866-607-8439.
 
 [01:18:02] Art Bell:  
 Okay, that's I think a different number than you've given out previously. Is that correct?

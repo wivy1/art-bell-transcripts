@@ -100,7 +100,7 @@ Yeah, it certainly is, and I really don't like to think how much I spend on my c
 Sort of a generic superhighway.
 
 [00:13:42] Brian Hammerstein:  
-Well, more specialized for internet access. The commercial services like to have their own identity and put their own software between you and the internet. When you go to an independent service provider, you get to use software in many cases that's been developed at universities that is specific to the internet and it allows you to do some more powerful searching and manipulation of all the information that's on there. And you can get information about the independent service providers by calling a toll free national number at a nonprofit organization, it's called InterNIC. Shall I give the number?
+Well, more specialized for internet access. The commercial services like to have their own identity and put their own software between you and the internet. When you go to an independent service provider, you get to use software in many cases that's been developed at universities that is specific to the internet and it allows you to do some more powerful searching and manipulation of all the information that's on there. And you can get information about the independent service providers by calling a toll-free national number at a nonprofit organization, it's called InterNIC. Shall I give the number?
 
 [00:14:20] Art Bell:  
 Yeah, by all means, I'm making note of it myself.
@@ -367,7 +367,7 @@ Yes,
 That is an address that goes out of America Online somewhere else, and in that traveling, that is where the security could be breached by someone who is very skillful in the ins and outs of the national internet work.
 
 [00:33:19] Art Bell:  
-All right, back to the line. First time callers, area 702-727-1222. Two on the toll free line. You're on the air with Brian Hammerstein. Hi.
+All right, back to the line. First time callers, area 702-727-1222. Two on the toll-free line. You're on the air with Brian Hammerstein. Hi.
 
 [00:33:33] Caller 3:  
 Hello. Yes, I was calling to find out the eight hundred number you'd given earlier on the independent contractors for the modems. I didn't catch that.
@@ -604,7 +604,7 @@ Exactly correct exactly correct that's a fabulous idea, ma'am. Thank thank you v
 Yes, and the ideas will come from the small companies, not the large ones.
 
 [00:43:11] Art Bell:  
-All right, on our toll free line, you're on the air with Brian Hammerstein. Hi.
+All right, on our toll-free line, you're on the air with Brian Hammerstein. Hi.
 
 [00:43:15] Caller 8 (Dan):  
 Yes, this is Dan in Denver, KNUS, R.
@@ -673,7 +673,7 @@ Well, Brian, I want to thank you for being with us, and I would like to be able 
 Certainly. Been a pleasure being on the show, and I love listening to the show.
 
 [00:45:31] Art Bell:  
-Thanks, thanks, Brian. Glad to have you as a listener. Take care, and thanks by the way for recommending us to somebody, some radio station that was online looking for a late night radio program they could carry because this is it, Indeed. So there you have it, encapsulated in our first hour. A little bit of information on computers. Won't hurt you. Probably will be very, very good for you. I hope you'll take it to heart, and maybe some of you will be motivated to go on out and get a computer as a result of it. All right, we're going to break here and come back and begin to involve ourselves, ourselves, in the news of the day, and there is a very great deal of it. So keep it parked right where it is. I'm Art Bell, and this is Coast to Coast AM.
+Thanks, thanks, Brian. Glad to have you as a listener. Take care, and thanks by the way for recommending us to somebody, some radio station that was online looking for a late-night radio program they could carry because this is it, Indeed. So there you have it, encapsulated in our first hour. A little bit of information on computers. Won't hurt you. Probably will be very, very good for you. I hope you'll take it to heart, and maybe some of you will be motivated to go on out and get a computer as a result of it. All right, we're going to break here and come back and begin to involve ourselves, ourselves, in the news of the day, and there is a very great deal of it. So keep it parked right where it is. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:46:43] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1573,7 +1573,7 @@ Well, that sounds pretty nasty.
 I mean, that's is that's an assault weapon, isn't it?
 
 [01:34:47] Art Bell:  
-Well, only if it's used in an assault, sir. Yes, assault bat. Call them assault bats. They're ugly bats. They have pictures of skull and crossbones painted on them and such. They've got to go. Toll free line, you're on the air. Good morning.
+Well, only if it's used in an assault, sir. Yes, assault bat. Call them assault bats. They're ugly bats. They have pictures of skull and crossbones painted on them and such. They've got to go. Toll-free line, you're on the air. Good morning.
 
 [01:35:05] Caller 18 (Barb):  
 Morning, Art. Barb from Bellevue.
@@ -1717,7 +1717,7 @@ But most times, ma'am, this is not. You're not calling them out to assault the A
 Well, I'm thinking in terms of Waco when there were forces used.
 
 [01:39:23] Art Bell:  
-Well, there were indeed. All right, thank you very much for the call. Have a good morning, and I appreciate the update. I knew that Mike Siegel had done a show talking about Linda Thompson earlier today. Had quite a few faxes on it, and on our toll free line, you're on the air. Hello.
+Well, there were indeed. All right, thank you very much for the call. Have a good morning, and I appreciate the update. I knew that Mike Siegel had done a show talking about Linda Thompson earlier today. Had quite a few faxes on it, and on our toll-free line, you're on the air. Hello.
 
 [01:39:39] Caller 19:  
 Yeah, the Red Granite, California.
@@ -2827,7 +2827,7 @@ And so, in celebration of that apparent obvious fact, if you're in Eugene, Orego
 
 and next hour I will do another one on one on the issue of the assault rifles. How does that sound, folks?
 
-On our toll free line, you're on the air. Good morning. Morning. Hello there.
+On our toll-free line, you're on the air. Good morning. Morning. Hello there.
 
 [02:28:11] Caller 37 (Jeff):  
 Hi, this is Art?
@@ -2887,7 +2887,7 @@ Justice Federation.
 Okay. All right. Thank you very much. Yep.
 
 [02:29:50] Art Bell:  
-From Alaska. All right. Now everybody's heard it by now. So the toll-free line is being held open for listeners of KPNW, in celebration of the fact of the extended broadcast. Hello there on the toll free line, you're on the air. No, you're not. You were a squealing, hissing, hang up on the toll free line. You're on the air. Hello. Hello.
+From Alaska. All right. Now everybody's heard it by now. So the toll-free line is being held open for listeners of KPNW, in celebration of the fact of the extended broadcast. Hello there on the toll-free line, you're on the air. No, you're not. You were a squealing, hissing, hang up on the toll-free line. You're on the air. Hello. Hello.
 
 [02:30:17] Caller 38 (Paul):  
 Hi, this is my name's Paul. Let me turn my radio off.
@@ -3058,7 +3058,7 @@ No,
 I can't say why.
 
 [02:34:06] Art Bell:  
-All right, Robert. Thank you. They're dead because they decided to prosecute the assault, Robert. That part of it's not exactly a mystery. They said they were going to wait, and then obviously they decided not to. So no, it's not fair, Robert. Hi on the toll free line, you're on the air. Hello there. Going once. Going twice, gone like the wind. Wildcard line one. You're on the air. Hello.
+All right, Robert. Thank you. They're dead because they decided to prosecute the assault, Robert. That part of it's not exactly a mystery. They said they were going to wait, and then obviously they decided not to. So no, it's not fair, Robert. Hi on the toll-free line, you're on the air. Hello there. Going once. Going twice, gone like the wind. Wildcard line one. You're on the air. Hello.
 
 [02:34:37] Caller 40 (Kevin):  
 Hello, Art. This is Kevin calling from KENI in Anchorage.
@@ -3194,7 +3194,7 @@ Yeah, that's right.
 All right. Well, thanks for thanks for taking my call.
 
 [02:41:24] Art Bell:  
-I thanks for making it, sir. I really appreciate it. So it's all pretty obvious, at least to us. But to seven out of ten Americans, those guns have got to go. And on our toll free line, you're on the air.
+I thanks for making it, sir. I really appreciate it. So it's all pretty obvious, at least to us. But to seven out of ten Americans, those guns have got to go. And on our toll-free line, you're on the air.
 
 [02:41:37] Caller 43:  
 Yes, I'm calling from Hawaii.
@@ -3302,7 +3302,7 @@ Doesn't that sound like an argument?
 It. It sounds like the next thing. I think you're right.
 
 [02:45:15] Art Bell:  
-All right, sir. Thank you very much for the call. Celebrating KPNW's extension of the program, which actually I guess began yesterday or today. I don't know. Yeah, all those mean, nasty projectiles ripping the body's flesh and organs, rendering it limb to limb. Toll free line. You're on the air. Hello.
+All right, sir. Thank you very much for the call. Celebrating KPNW's extension of the program, which actually I guess began yesterday or today. I don't know. Yeah, all those mean, nasty projectiles ripping the body's flesh and organs, rendering it limb to limb. Toll-free line. You're on the air. Hello.
 
 [02:45:41] Caller 45 (Don):  
 Yeah, Don from Richland, Washington.
@@ -3956,7 +3956,7 @@ Yeah,
 And then had you know after that and a colossal ass.
 
 [03:15:33] Art Bell:  
-No. All right, thanks, and good morning on our toll free line. You're on the air.
+No. All right, thanks, and good morning on our toll-free line. You're on the air.
 
 [03:15:40] Caller 55 (Dave):  
 Hello, Art.

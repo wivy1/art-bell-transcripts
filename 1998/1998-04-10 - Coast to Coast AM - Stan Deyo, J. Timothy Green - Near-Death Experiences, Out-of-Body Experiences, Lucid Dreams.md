@@ -1316,7 +1316,7 @@ Maybe they'll get through. Certainly, they can hear us up there in Alaska. All r
 Good morning, everybody. We are talking lucid dreams. OBEs, NDEs. If you have questions, we're going to the phone shortly with Doctor Green. So stay right where you are.
 
 [02:16:40] Art Bell:  
-All right, once again, Doctor J. Timothy Green, a clinical psychologist, and on the radio right now. And Doctor, here comes the public. Let's see what happens. First time caller line, you're on the air with Doctor Green. Good morning.
+All right, once again, Doctor J. Timothy Green, a clinical psychologist, and on the radio right now. And Doctor, here comes the public. Let's see what happens. First-time caller line, you're on the air with Doctor Green. Good morning.
 
 [02:16:58] Caller 5 (Michael):  
 Hello.
@@ -1802,7 +1802,7 @@ However, rather practical when you think about it.
 Yeah.
 
 [02:45:41] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Green. Hi.
+All right. First-time caller line. You're on the air with Dr. Green. Hi.
 
 [02:45:45] Caller 10 (Mike):  
 Good morning, Art. Good morning, Dr. Green. This is Mike calling from Austin, Texas.

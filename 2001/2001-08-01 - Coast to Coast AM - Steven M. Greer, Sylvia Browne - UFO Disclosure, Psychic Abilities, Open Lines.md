@@ -1635,7 +1635,7 @@ All right, sir.
 Have her regress you. She talks about regression, right?
 
 [02:24:00] Art Bell:  
-That's right. Okay. Well, she's already in a way. Thank you. She already put that in my mind. Now I know I was hit by a car. Hit by a car. Man, I bet that hurt. I just, I wonder what kind of car it was. Was I tossed into the air like a rag doll, or was I thumped right over? Well, think about it. See if it helps. First time caller line, you're on the air. Hello.
+That's right. Okay. Well, she's already in a way. Thank you. She already put that in my mind. Now I know I was hit by a car. Hit by a car. Man, I bet that hurt. I just, I wonder what kind of car it was. Was I tossed into the air like a rag doll, or was I thumped right over? Well, think about it. See if it helps. First-time caller line, you're on the air. Hello.
 
 [02:24:30] Caller 2:  
 How's it going?
@@ -2061,7 +2061,7 @@ Yes. Okay, go ahead.
 He had something with a mixed with chiropractor and therapy all in one.
 
 [02:43:36] Art Bell:  
-Let me tell you what my experience with chiropractors is, and it's very limited. But I've been to the chiropractor a few times. A lot of people suggest that, and they make me feel better for a little while. I get off the table, and I'm going, "Wow, man, that's great!" But it lasts a couple hours, few hours, and then it's back to where it was. Now that may not be the case. I mean, everybody's an individual. Nobody's condition is the same, and that makes advice very difficult. But that's been my experience with chiropractors. I've tried it and tried it, and it works for me for a little while, and then the same old thing comes back again. First time caller line, you're on the air. Hello. Hello. Yes, hello.
+Let me tell you what my experience with chiropractors is, and it's very limited. But I've been to the chiropractor a few times. A lot of people suggest that, and they make me feel better for a little while. I get off the table, and I'm going, "Wow, man, that's great!" But it lasts a couple hours, few hours, and then it's back to where it was. Now that may not be the case. I mean, everybody's an individual. Nobody's condition is the same, and that makes advice very difficult. But that's been my experience with chiropractors. I've tried it and tried it, and it works for me for a little while, and then the same old thing comes back again. First-time caller line, you're on the air. Hello. Hello. Yes, hello.
 
 [02:44:15] Caller 8:  
 Hello, is this?

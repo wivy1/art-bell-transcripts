@@ -2324,7 +2324,7 @@ it might be
 you know to manipulate the weather. Everybody says it gets overcast, and forget about Y2K. Right? It's like the solar activity.
 
 [03:12:20] Art Bell:  
-Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even. a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air.
+Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even. a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air.
 
 [03:13:03] Caller 22 (Mike):  
 Hi. Hi, Art. This is Mike in Seward, Alaska.

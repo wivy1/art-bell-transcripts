@@ -2380,7 +2380,7 @@ Well, it's absolutely puzzling. That's for sure. All right. Well, look, I really
 Let's go for it.
 
 [02:19:26] Art Bell:  
-All right, let's go for it. Good. First time caller line, you're on the air with Art Bell and Richard C. Hoagland. Hi.
+All right, let's go for it. Good. First-time caller line, you're on the air with Art Bell and Richard C. Hoagland. Hi.
 
 [02:19:33] Caller 1:  
 Hi.
@@ -2678,7 +2678,7 @@ And I'm sorry.
 You could have done it snappy.
 
 [02:36:20] Art Bell:  
-Yeah, I know NASA. I could have gone to the NASA channel and I guess I could have recorded it there too because they had a Hercules up taking a video of it, and I probably should have recorded it, Richard. It's one of those things. I sat there in with rapt attention with Ramona and watched it go across the world. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
+Yeah, I know NASA. I could have gone to the NASA channel and I guess I could have recorded it there too because they had a Hercules up taking a video of it, and I probably should have recorded it, Richard. It's one of those things. I sat there in with rapt attention with Ramona and watched it go across the world. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:36:43] Caller 5:  
 Yes.

@@ -1443,7 +1443,7 @@ Yes, but as a general rule, if you go to a zoo, is it a sad place from an animal
 Again, I find it the general energy when I go to many zoos to be very difficult to tolerate because many animals are unhappy. However, that's not the case with all animals. So I can find some animals that are okay being there, or have chosen that, or adapted to it, or are ambassadors to people. They regard it as their role, and actually are very compatible with people and friendly. And then you get- I've been in zoos where it's just about closing time, and the animals are going, "Yay! All the people are leaving." You know, so so you know it's a mixed bag, and definitely depends on their situation.
 
 [02:03:46] Art Bell:  
-Okay, I want to take some calls. Is that okay? All right. First time caller line, you're on the air with Penelope Smith. Hello.
+Okay, I want to take some calls. Is that okay? All right. First-time caller line, you're on the air with Penelope Smith. Hello.
 
 [02:03:53] Caller 1 (Roan):  
 Hi, Art.
@@ -1767,7 +1767,7 @@ Assuming that he staked out a non previously staked out territory, would they re
 I'd have to find out by communicating with the wolves. Again, different things happen in different situations. Animals make individual decisions. Again, if you go just by following their habits and doing instinctual things, you don't always get it. You know, we think we can act like them and follow their rules. They know you're human. They know you operate in a different way. They check you out. You don't have to act like another animal. Act like a human and communicate to them as a fellow being who happens to be a human, and they'll respect you. I mean, he didn't need to do that, but that was his experiment. That's how he was communicating. You could communicate it to the wolves in a different way, that you were there and what place you wanted as your own.
 
 [02:28:03] Art Bell:  
-Gotcha. First time caller line. You're on the air with Penelope Smith. Hello.
+Gotcha. First-time caller line. You're on the air with Penelope Smith. Hello.
 
 [02:28:08] Caller 6:  
 Hello.

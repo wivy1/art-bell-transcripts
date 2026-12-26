@@ -788,7 +788,7 @@ Ed, hold on a moment. Are you willing to take a few calls from the audience?
 I am.
 
 [00:57:58] Art Bell:  
-Ah, you are. All right, hold on. Then we're going to get to some of you in the audience for Ed Dames here in a moment. All right, here we go. Let's go back now to Ed Dames. I just want to intersperse a few calls if I can, Ed, to keep the audience as part of this. I'm sure they have a lot of questions this morning. A lot of Americans are really nervous right now, Ed, and can you blame them? No, no. First time caller line, you're on the air with Major Ed Dames and Art Bell. Good morning.
+Ah, you are. All right, hold on. Then we're going to get to some of you in the audience for Ed Dames here in a moment. All right, here we go. Let's go back now to Ed Dames. I just want to intersperse a few calls if I can, Ed, to keep the audience as part of this. I'm sure they have a lot of questions this morning. A lot of Americans are really nervous right now, Ed, and can you blame them? No, no. First-time caller line, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [00:58:28] Caller 1 (Gwen):  
 Good morning.
@@ -803,7 +803,7 @@ Hi, I'm Gwen. Gwen, calling from Atlanta.
 Atlanta, Georgia. Hi, Gwen.
 
 [00:58:35] Caller 1 (Gwen):  
-First time caller.
+First-time caller.
 
 [00:58:36] Art Bell:  
 Glad to have you.
@@ -1519,7 +1519,7 @@ Yeah, okay. And so what I said is, well, maybe we move it out to sea or stall it
 I think our minds are so fallible. I know that mine is. That I don't trust it, Art. I just don't trust it. I mean I trust my heart to some degree, but these puny minds that we have they make a whole lot of mistakes.
 
 [01:44:31] Art Bell:  
-Yeah, yeah, yeah. First time caller line. You're on the air with Major Ed Dames and Art Bell.
+Yeah, yeah, yeah. First-time caller line. You're on the air with Major Ed Dames and Art Bell.
 
 [01:44:38] Caller 9 (Paula):  
 Hello. Let me turn my radio down real quick.
@@ -2016,7 +2016,7 @@ Yes, I do.
 And they need cash not only badly, but a whole bunch of it, because this is a very big problem. In fact, it's bigger than the world has seen in the last 70 years, probably. That's why I say, watch out. You know, you folks who have saved your money because you listen to PSI TECH tell you about what's coming, don't throw it away on T-bills. Do something else with it.
 
 [02:08:00] Art Bell:  
-Okay. First time caller line, you're on the air with Major Ed Dames. Hi. Hello there.
+Okay. First-time caller line, you're on the air with Major Ed Dames. Hi. Hello there.
 
 [02:08:07] Caller 14 (Eric):  
 Hi, Art. Hi, Ed. This Eric in California.

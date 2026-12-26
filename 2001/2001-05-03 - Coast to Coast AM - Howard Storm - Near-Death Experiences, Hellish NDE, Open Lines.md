@@ -2123,7 +2123,7 @@ Okay, good.
 Take care.
 
 [02:48:06] Art Bell:  
-Take care. That's a new one. Suicide in a dream, and then seeing it as a third person, and then back awake again. First time caller line, you're on the air. Hello.
+Take care. That's a new one. Suicide in a dream, and then seeing it as a third person, and then back awake again. First-time caller line, you're on the air. Hello.
 
 [02:48:19] Caller 22:  
 Hi.

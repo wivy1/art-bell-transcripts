@@ -817,7 +817,7 @@ All right. Between now and 2063, surely long before we get to 15 degrees plus on
 Like I said before, by 2051.
 
 [00:41:40] Art Bell:  
-By 2051. All right, fine. First time caller line, you are on the air with Jonathan. Hi.
+By 2051. All right, fine. First-time caller line, you are on the air with Jonathan. Hi.
 
 [00:41:49] Caller 5 (Todd):  
 Hello.

@@ -284,7 +284,7 @@ Yeah, basically, he suggested that maybe he can arrange a meeting for us. But I 
 No, I hear that. Hold on, we'll be right back to you, Peter. Peter, Peter, Peter Gersten, indeed. Peter Davenport. My, my, my, my, my, my. This really is a kind of a tough call. Was not exactly a question that I was prepared for. You knew that, didn't you, Gersten? We'll be right back.
 
 [00:17:11] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:17:47] Art Bell:  
 Well, Gersten's here with a hell of a question. He's talking about deposing Peter Davenport and Dr. Steven Greer. Deposing them, taking their statement under sworn oath. Boy, oh boy, oh boy, oh boy. This is a hard one in a lot of ways. In the sense that, perhaps with Peter Davenport, there you're dealing with an ethical issue on Peter's side. In other words, what does he do ethically? In the case of Doctor Greer, a lot of the witnesses that I believe he says he has have taken security oaths. Now some I'll bring up with Peter here in a second, but they've taken security oaths and they will not come forward unless there is congressional action to give them some sort of immunity. Something Peter Gersten does not see coming. So, in the case of Dr. Greer, the revelation of those names, without congressional intervention, could, I guess, put somebody in jail. It makes it an awful lot harder question. So we'll get back into all of this. Very interesting question. In a moment. Okay, here's Peter Gersten once again. Peter, welcome back. Peter plans to depose Peter Davenport, of the UFO Reporting Center in Seattle, and Dr. Steven Greer of CSETI. What about, Peter, what I said just coming out of the break? Now, in the case of Dr. Greer, arguably, there are people who have come to Dr. Greer who have signed agreements with the government not to reveal anything, and so at least to some degree, those are going to be some of the names that you're going to get. And when you get them, you are then going to expose these people to prosecution from the government, right?
@@ -686,10 +686,10 @@ Good night.
 Good night. We'll be right back.
 
 [00:37:31] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [00:39:26] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. Our wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Our wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:04] Art Bell:  
 You know, various prophets have said the King of Terror comes in the seventh month. Some believe that'll be July, some September, or some point in between. But here, right at the very end of June, I've got the King of Terror, Ed Dames. I doubt he would bill himself that way. Although once they called him, they call him Doctor Doom. Ed and he is a remote viewer. You know what a remote viewer is? Maybe not. We will give you remote viewing 101, and then launch into what we're going to do tonight. And I know one of the things that he's going to be talking about. You remember the other night when we had Mr. Kelleher, who talked about what Bob Bigelow was doing? Well, Ed's taking a look at all that. And he'll have some definite words on that. I'm sure about the sun too. A lot going on in the sun. So Ed Dames will be with us shortly. Okay, here we go. He's not really the king of terror, or maybe he is. Hi, Ed.
@@ -947,7 +947,7 @@ But I'm telling you that we are- we, in cases like that as remote viewers, there
 Really, really interesting. All right, Ed, hold it right there. We're going to go to the bottom of the hour. My guest, my guest is the King of Terror. Seventh Month King of Terror, Doctor Doom. He's Ed Dames, and he'll be right back. From the high desert, I'm Art Bell and this is the Unexpected Coast to Coast AM.
 
 [00:57:38] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:58:13] Art Bell:  
 So, Ed, boy, I'm never going to get rid of that. I am never going to allow dead air to happen. So let me try it again. See, I said, oh Ed, so Ed, so Ed. The collective unconscious. I'm really fascinated by that whole concept. It has a kind of a firewall in it, then, that prevents even people like yourself from looking into extremely emotional things.
@@ -1448,7 +1448,7 @@ Some people said, "Well, I don't know what he's talking about. I just came here 
 Almost there. All right. On that note, stay right there, Ed, and we'll be right back. Major Ed Dames, PSI TECH's Major Ed Dames is my guest. He was a remote viewer for our government and now in the private sector. He's in the Hawaiian Islands, on the Hawaiian Islands actually. Maybe one day in them if things don't work out. We'll be right back.
 
 [01:37:46] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:38:21] Art Bell:  
 All bets are off in '99. That's already a given. And one good idea for you would be to store a little bit of food. And we've got the best storable food company around. They've been in business for 18 years. 18 years, long time before Y2K was even thought of publicly. People were hiding it back then. They knew it was going to happen, but nobody talked about. Actually, that's something that we're going to discuss with Ed tonight too. Not just Y2K, but these certain, you know, the switch-on of Y2K and then the switch-off of Y2K and the spotlight going elsewhere. It's really quite remarkable. All right, tomorrow night we're going to have Marcia Schafer here, by the way, and she's written a book called Confessions of Intergalactic Anthropologist, and she is a very, very, very articulate person who was, by the way, recommended by Peter Gersten to me. And then on Thursday night, Friday morning, we're going to have Roy A. Tucker here, who's going to be discussing. Well, he's got a bachelor's in physics and a master's in scientific instrumentation. Works at an observatory, and he's going to be discussing near-Earth asteroids, and our sun. And our sun, which is something that we're going to be talking with Ed about before this morning is out as well. However, let's go back now to PSI TECH's Major Ed Dames, and Ed, Debbie writes the following, very short: "Ed, I think we've always had contact, the aliens type of contact. They're simply tending their herd, and they're not going to talk to us any more than we talk to cows or lab rats. We are not their equals." Does she have it right?
@@ -1718,7 +1718,7 @@ Choose the spot.
 I've got you. Hold on. Now I wouldn't have guessed that one in a million years. And yet, as you listen to it, maybe a part of you knows that Ed's right. The bait, the understanding, the demonstration. The bait. I'm Art Bell, and this is Coast to Coast AM. We're not done. We'll go to the phone shortly. Ed Dames is my guest. Don't touch that dial.
 
 [01:58:43] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [02:00:04] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
@@ -1985,7 +1985,7 @@ When we get back, I'd like to talk about this pathogen that I mentioned. This cr
 A lot of people want to hear about that, and I've read a couple of stories that would seem to confirm what you've said about that as well. So hold it right there. My guest is Ed Dames. And if you've got the guts, we'll be right back.
 
 [02:18:44] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:25] Art Bell:  
 Gotta be one of the best shows we've ever done with Ed Dames by a country mile. We are going to shortly take calls for Ed Dames. However, he had something he wanted to get into, and so much of this has been so productive. We'll get to the phone shortly, Ed.
@@ -2270,7 +2270,7 @@ Time travel.
 Yes.
 
 [02:35:48] Art Bell:  
-First time caller line. You're on the air with Ed Dames. Hi.
+First-time caller line. You're on the air with Ed Dames. Hi.
 
 [02:35:51] Caller 4:  
 Hi, Art.
@@ -2327,10 +2327,10 @@ I haven't really given that that much thought. However, you'd have to sit down w
 Well, thank you very much. Ed, hold on. I thought it was pretty much right on the mark. Because it prompted John Alexander, who works for NIDS at a high level, to call. And so I thought, that's it. And I think that is it. And I think a lot of you out there right now know that that's it, or may well be it. And I've never heard that before, never, ever, before tonight. Always something new, and something to think really hard about. By the way, if you've never seen it, pick up a copy of The Seventh Sign, and then let me know what you think. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:38:14] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you are east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you are east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [02:39:50] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:40:24] Art Bell:  
 From Hawaii, a fascinating, thought-provoking show. I wonder if the mother relationship could also be construed to mean that we understand that the aliens are to us as a mother is to the child. Maybe a reach. Aloha from Rick. Maybe that is the key. Good morning everybody. Ed Dames is here. I'm Art Bell. We'll be right back. This is interesting. It's a relay from Stan Deyo's wife, Holly Deyo, and it reads: After finishing writing Dare to Prepare, I truly feel our world has changed permanently with regard to weather and disasters. Just released in the last couple of days by scientists at the Rutherford Appleton Laboratory in the United Kingdom, the interplanetary magnetic field has increased 40% since 1964, and has doubled since 1901. Scientists are attributing this to a more energetic sun, proving it is putting out way more energy in recent days. The sun's energy output directly affects our weather on Earth, particularly things like El Niño, increased hurricanes, tornadoes, droughts, floods, freak storms, and so forth. As the sun puts out more energy, it changes our normal weather patterns. These are things we can't do anything about. It's not a matter of just controlling greenhouse emissions, though they too play a part. The sun's output is beyond our control, and it's simply up to us to deal with the consequences. Ed?
@@ -2630,7 +2630,7 @@ It may be the- she may be referring to my teacher, my mentor, and the person who
 All right, good. We are at the bottom of the hour, folks, and again, I want to remind you to order PSI TECH's TRV training tapes. You can call 24 hours a day one of two numbers, either 1-888-878-0333, or 1-877-878-1777, and then one more thing. If you would like a copy of this program, and I can imagine you would, because you'd want others to hear it, it's 1-800-917-4278. Again, to get a copy of this program, right now 1-800-917-4278. We'll be right back.
 
 [03:02:16] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:02:52] Art Bell:  
 Good morning from the High Desert, Major Ed Dames, PSI TECH's Major Ed Dames is here, and this really has been some kind of program tonight. It'll be a long, long time before I forget this one. He'll be right back, and we're going to stick close to the phone. So stay right where you are. Good morning, everybody. Ed Dames is here, Major Ed Dames. What a program this one has been. Ed, back on the air again, and they're lined up like soldiers to talk to you. So unless you have anything that you absolutely want to get in this final segment that we have not yet touched on,
@@ -2651,7 +2651,7 @@ That's incredible. I hadn't heard about that one.
 Now we have a lot of municipalities that buy our tapes, but this is a donation. It was a result of the Columbine incident. In fact, that high school and neighboring high schools got a couple of copies each.
 
 [03:04:16] Art Bell:  
-My. All right, that's incredible. First time caller line, you're on the air with Major Ed Dames. Hi.
+My. All right, that's incredible. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [03:04:21] Caller 9 (Bill):  
 Hi, Art.
@@ -2996,7 +2996,7 @@ All right.
 Okay. Thank you very much.
 
 [03:16:34] Art Bell:  
-Thank you. First time caller line. You're on the air with Major Ed Dames. Hi.
+Thank you. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [03:16:38] Caller 13 (Jeff):  
 Morning.

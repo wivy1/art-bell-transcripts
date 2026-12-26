@@ -1550,7 +1550,7 @@ We tried. We tried. We did what we could, and it was a miracle that...
 Anyway, let's go to Kentucky and Greg. Hi, Greg. You're on the air.
 
 [02:08:51] Caller 3 (Greg):  
-Hi, Art, long time listener and truck driver. You've kept me up many nights.
+Hi, Art, long-time listener and truck driver. You've kept me up many nights.
 
 [02:08:57] Art Bell:  
 Yes, sir. I'm proud of it, too.

@@ -3146,7 +3146,7 @@ Shall we test and see how much monitoring there is? What do you think will happe
 I have no comment on.
 
 [02:38:31] Art Bell:  
-I thought perhaps not. You were able though to get through to our toll free 800 line, which is very very nice. Are you a national of what country? Are you native to Hong Kong?
+I thought perhaps not. You were able though to get through to our toll-free 800 line, which is very very nice. Are you a national of what country? Are you native to Hong Kong?
 
 [02:38:48] Caller 31:  
 No, sir. I'm from the U.S.
@@ -3683,7 +3683,7 @@ Oh, you're kidding? Is it really?
 Anyway, I'm just joking. But okay, so we can make this connection together with you know at this time. So I'm wondering that if there is time travel, maybe it's something that you don't actually realize at like right now, but you recognize as you go through.
 
 [02:58:21] Art Bell:  
-All right, let me let me give you this. I think that we've had I've had flashes of time travel. I wonder how many of you understand what I mean by that. Not long periods at all. Not even really recognizable periods of time travel, but flashes, and you're sort of in and out somewhere. Do you follow what I mean? I think that I may have experienced that, and I think that some of the rest of you might feel that you have as well. But I am in search of time travel, and those who can claim who claim they can do it, whether it be by machine or through metaphysical means, nothing interests me more. I would say than time travel. Matter of fact, first time caller line, you're on the air. Good morning.
+All right, let me let me give you this. I think that we've had I've had flashes of time travel. I wonder how many of you understand what I mean by that. Not long periods at all. Not even really recognizable periods of time travel, but flashes, and you're sort of in and out somewhere. Do you follow what I mean? I think that I may have experienced that, and I think that some of the rest of you might feel that you have as well. But I am in search of time travel, and those who can claim who claim they can do it, whether it be by machine or through metaphysical means, nothing interests me more. I would say than time travel. Matter of fact, first-time caller line, you're on the air. Good morning.
 
 [02:59:12] Caller 35 (Charles):  
 Hi, this is Charles in Las Vegas from the Kingdom of Clark.
@@ -4412,7 +4412,7 @@ Yeah, I do. I have. I have incredible radio on in the background ears. Okay, you
 One.
 
 [03:28:21] Art Bell:  
-I can also tell from the way people are talking, they start pausing because they're listening to themselves. 6 seconds. It's a kind of a time travel. First time caller line. You're on the air.
+I can also tell from the way people are talking, they start pausing because they're listening to themselves. 6 seconds. It's a kind of a time travel. First-time caller line. You're on the air.
 
 [03:28:33] Caller 42:  
 Art.

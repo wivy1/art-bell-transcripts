@@ -610,7 +610,7 @@ All right. I would like to take a few calls, if we might, and see what's on ever
 No, I'd be happy to take some calls.
 
 [01:07:26] Art Bell:  
-All right, let's see what's out there. First time caller line, you're on the air with Colm Kelleher. Hello.
+All right, let's see what's out there. First-time caller line, you're on the air with Colm Kelleher. Hello.
 
 [01:07:32] Caller 1:  
 Is that me?
@@ -837,7 +837,7 @@ Everybody, NIDS will respect your privacy. They are an agency now listed in the 
 Thank you very much.
 
 [01:26:47] Art Bell:  
-Okay, there are lots and lots of people that wish to speak with you, so here we go. First time caller line. You are on the air with Colm Kelleher. Hi.
+Okay, there are lots and lots of people that wish to speak with you, so here we go. First-time caller line. You are on the air with Colm Kelleher. Hi.
 
 [01:26:56] Caller 5 (Mark):  
 Hello, Art.
@@ -1131,7 +1131,7 @@ Good for one more little segment here?
 Oh, sure.
 
 [01:46:22] Art Bell:  
-All right. Well, then here it comes. First time caller line. You're on the air with Colm Kelleher and Art Bell. Good morning.
+All right. Well, then here it comes. First-time caller line. You're on the air with Colm Kelleher and Art Bell. Good morning.
 
 [01:46:27] Caller 9 (Don):  
 Good morning. This is Don. I'm listening to you, out of Bowling Green, Kentucky, 1510 WLAC, out of Nashville.

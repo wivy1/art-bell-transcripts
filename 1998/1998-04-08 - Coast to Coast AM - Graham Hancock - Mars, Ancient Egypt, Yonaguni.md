@@ -215,7 +215,7 @@ Sure.
 All right. When we come back, your opportunity with Graham Hancock. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning, everybody. My guest is Graham Hancock, and he's going to be back in a moment. This hour, I'm going to give you an opportunity to ask him any question you wish about his works, his investigations, his books. Just a couple: Fingerprints of the Gods. Many of you have read that. The Message of the Sphinx. The Sign and the Seal. A new book coming on Mars shortly. At any rate, it's going to be your opportunity with Graham Hancock. Just one caution: I'm going to ask you to be short and to the point, because there is, of course, a transatlantic delay. So it would be best if you ask your question and then pause and allow him to answer that question. Otherwise, it gets kind of mixed up with the delay between here and Great Britain because he's with us live from Great Britain. So coming up shortly, Graham Hancock
 
 [00:42:10] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial their access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial their access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:42:54] Art Bell:  
 It is indeed, and I'll tell you what-we are going on this incredible cruise next month, May 10th through the 17th. There's going to be a great debate on board. It will be Doctor Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, a Doctor Ed Krupp, and I will moderate all of this. And it's really going to be something. And of course, it's going to be a wonderful cruise. Now, at the bottom of the hour, I'll tell you how. I'll give you a number to call if you wish to come along, because we can still fit you in. I think. Come back.
@@ -242,7 +242,7 @@ Wow! Around the world. That's absolutely astounding.
 Yeah, it's the book has been something of a phenomenon, and this definitely annoys the entire historical establishment who basically are envious of the book sales and of the response that it's had in the public. But the book survives and continues to sell, and I think that if it was fundamentally wrong in any area, that wouldn't have happened.
 
 [00:44:17] Art Bell:  
-I quite agree with you. Let's go to the phones as promised. First time caller line, you're on the air with Graham Hancock. Where are you calling from, please?
+I quite agree with you. Let's go to the phones as promised. First-time caller line, you're on the air with Graham Hancock. Where are you calling from, please?
 
 [00:44:24] Caller 1 (Glen):  
 Good morning. This is Glen calling from Denver, Colorado.
@@ -450,7 +450,7 @@ Will the world get an opportunity to see it, or will the guards remain where the
 No, the world will not get an opportunity to see it, and the world was never meant to see the Ark of the Covenant. It's a sacred object and it's a power object, and it's an object that, from its very beginning, has been in the custodianship of a lineage of priests. And since it's been like that for several thousands of years, I think it's probably quite good if it stays that way.
 
 [01:05:59] Art Bell:  
-All right, first time caller line, you're on the air with Graham Hancock in Great Britain, where are you, please?
+All right, first-time caller line, you're on the air with Graham Hancock in Great Britain, where are you, please?
 
 [01:06:05] Caller 4:  
 I'm in Tinley Park, Illinois.

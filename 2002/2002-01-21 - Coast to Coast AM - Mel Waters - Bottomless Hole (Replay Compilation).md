@@ -392,7 +392,7 @@ I did. Well, I mean, sorta.
 Oh well, I was calling about something else.
 
 [00:15:55] Art Bell:  
-All right. Well, thank you. First time caller line. You're on the air with Mel. Hello.
+All right. Well, thank you. First-time caller line. You're on the air with Mel. Hello.
 
 [00:15:58] Caller 2:  
 Mel.
@@ -410,7 +410,7 @@ Yeah, you are.
 I'm sorry. That's the 222 line.
 
 [00:16:09] Art Bell:  
-1222 is first time caller line.
+1222 is first-time caller line.
 
 [00:16:12] Caller 2:  
 That's what I thought I was calling.
@@ -629,7 +629,7 @@ I wouldn't know about grid points other than I know they exist.
 Do you know anything about the grid?
 
 [00:20:00] Art Bell:  
-I will. Well, I know. I've yes. Thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on. All right, standby. We'll be right back to you. Well, here's somebody from Las Vegas. Mike suggests that we throw a cat down the hole. Listen to the cat scream as it goes down. It's a horrible idea. I don't know about people who do that. Throw down a cat. Oh man! And you'd hear the echoes sort of going down. I'm not for that at all. All right, Mel. Here comes more people. First time caller line. You're on the air with Mel with the hole.
+I will. Well, I know. I've yes. Thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on. All right, standby. We'll be right back to you. Well, here's somebody from Las Vegas. Mike suggests that we throw a cat down the hole. Listen to the cat scream as it goes down. It's a horrible idea. I don't know about people who do that. Throw down a cat. Oh man! And you'd hear the echoes sort of going down. I'm not for that at all. All right, Mel. Here comes more people. First-time caller line. You're on the air with Mel with the hole.
 
 [00:21:01] Caller 5:  
 Art, why don't you have somebody? I know you're connected with somebody that's got radar available. Radar would be the way to go to find out the depth.
@@ -1061,7 +1061,7 @@ All right, you will report back to us on that.
 Yeah, I can sure definitely.
 
 [00:31:33] Art Bell:  
-All right, all right. First time caller line, you're on the air with Mel. Hello.
+All right, all right. First-time caller line, you're on the air with Mel. Hello.
 
 [00:31:37] Caller 9:  
 Yes.
@@ -1181,7 +1181,7 @@ Well, Mel has not found any water. Any water at all. He lowered lifesavers in, a
 Oh yeah, they were absolutely dry. They weren't dissolved. They were just perfect.
 
 [00:35:04] Art Bell:  
-That's pretty definitive. First time caller line. You're on the air with Mel. Hi.
+That's pretty definitive. First-time caller line. You're on the air with Mel. Hi.
 
 [00:35:09] Caller 11 (Conrad):  
 Mel?
@@ -2119,7 +2119,7 @@ I bet.
 When he saw that. Now, how did the cat know?
 
 [01:20:00] Art Bell:  
-They sense these things. There's something about it. First time caller line, you're on the air with Mel. Hello.
+They sense these things. There's something about it. First-time caller line, you're on the air with Mel. Hello.
 
 [01:20:07] Caller 16 (Scott):  
 Hey, Art, this is Scott from Kirkland, Washington.
@@ -2224,7 +2224,7 @@ What do you think about the idea of you're not even going out, but sending the m
 You know, I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and what I assume that'll happen is if they did go, if they thought it was a valid story they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and I think that'll be it again this guy was real clear to me he said look I asked him I said look I suppose you don't want me to talk to anybody about this and he said hey no one's going to believe anyway you know you could tell them anything you want you know, why are they going to believe you
 
 [01:26:11] Art Bell:  
-All right. Well, you know, first time caller line, you're on the air with Mel. Hello.
+All right. Well, you know, first-time caller line, you're on the air with Mel. Hello.
 
 [01:26:17] Caller 18 (Maxine):  
 Hello there.
@@ -2572,7 +2572,7 @@ All right, here's Daryl in Rancho Mirage who says, "Kidding aside, Mel's hole, i
 That is exactly what I believe. And again, I have something on the property. I have an old Prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants they have, and you know I have solvents there, I have alcohol there, I have drying equipment out there, and you know, it would take them 30 seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean it just you know it's already my lab. I mean that's where I do my work.
 
 [01:40:51] Art Bell:  
-I hear you. All right, first time caller line, you're on the air with Mel. Hello. Hello. Hello. Where are you?
+I hear you. All right, first-time caller line, you're on the air with Mel. Hello. Hello. Hello. Where are you?
 
 [01:40:58] Caller 22:  
 Hello, I'm calling from Reno, Nevada.
@@ -2710,7 +2710,7 @@ Exactly.
 Your glue stuff, you know, was developed for surgery for smashed spleens and kidneys. It's made to glue skin better than anything else.
 
 [01:47:06] Art Bell:  
-Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First time caller line, you're on the air with Mel. Hello. Oh, I think we just missed him. Wildcard line, you're on the air with Mel. Good morning.
+Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First-time caller line, you're on the air with Mel. Hello. Oh, I think we just missed him. Wildcard line, you're on the air with Mel. Good morning.
 
 [01:47:20] Caller 26 (Aaron):  
 Hi, Art and Mel.

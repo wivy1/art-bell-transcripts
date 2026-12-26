@@ -229,7 +229,7 @@ Take care.
 Take care. And here she is one more time, the angel, the blue-eyed angel with that long hair. This is Crystal Gayle. We'll be right back.
 
 [00:20:28] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:05] Art Bell:  
 It certainly is, and there you go. Finding bumper music in the last three days of the show. I thought this one was right on the money.
@@ -277,7 +277,7 @@ And as I said, I'm not really good, folks, at goodbyes, and I know I miss saying
 Tomorrow, I would like to add, no, not tomorrow, Friday. I am going to be in Nashville, Tennessee, for a hearing at 9 a.m. Central Time. It's the Circuit Court for Davidson County at 501 Metro Courthouse, Nashville, Tennessee. Metro Courthouse is downtown on the corner of Third and James Robertson Parkway, I guess. So there you have it. That's my immediate future, and we have a show to do tonight. Dr. Michio Kaku is coming on. He'll be my final guest.
 
 [00:39:46] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:40:23] Art Bell:  
 Good morning, everybody. Well, there was Carl Sagan. May he rest in peace, and I'm sure he is. He had a unique ability to explain the inexplicable to people in language they could understand.
@@ -465,7 +465,7 @@ Well, you know, people ask me that all the time. They say, "So what? Is it going
 I'll tell you what. This is obviously going to take a second to answer. Dr. Kaku, hold on. We're at the bottom of the hour, and we'll be right back. My guest is Dr. Michio Kaku, and he is one of our nation's greatest theoretical physicists, co-founder of the string theory. And now we're talking about dark matter and the theory of everything, the unfinished Einstein theory of everything. I guess actually, if it gets finished, it wouldn't be his. It would be whoever finishes I think, I don't know. We'll ask about that too. But yeah, how would it change everything to know about everything? We'll be right back.
 
 [00:58:49] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:26] Art Bell:  
 Ah, indeed it is. Well, there is one person I forgot to mention. Dr. Kaku will be, of course, back in just a moment. But there is one person I forgot to mention. And he's Bob Crane, Bob and Sue Crane. Who Bob, as a sponsor, has been also a very best friend to me, and has meant a lot to me over the years.
@@ -671,7 +671,7 @@ Discovered using the Hubble Space Telescope, it weighs about six times the mass 
 Ooh, that's something to really think about. All right, hold it right there, and we're going to come right back to Frequency. About a ham operator who talks to his dead father and changes things. Boy, does he change things! I'm dying to see that movie, and Dr. Kaku just got to see it. Lucky, lucky, lucky. Well, I'll wait a little longer. I understand it's out. I guess at the end of this week. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [01:20:57] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:21:27] Art Bell:  
 Good morning. My guest is Dr. Michio Kaku, one of the nation's best. We're talking about things that really are kind of hard to wrap your mind around. He makes it a lot easier. Try and imagine, if you can, for a moment, the theory of everything and what'll happen. We'll talk about that if it is discovered. A little formula, one inch long, or maybe you'd like to contemplate the possibility of a wandering black hole. For example, what happens? What happens if it wanders toward us?
@@ -901,7 +901,7 @@ That's right, and hopefully in the future, as civilization becomes planetary, an
 All right, hold it right there. We're at the bottom of the hour once again. Time flies. One of our nation's greatest theoretical physicists is my guest, Dr. Michio Kaku, from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:39:57] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:40:29] Art Bell:  
 Morning, everybody. Dr. Michio Kaku is here. Remember Q in Star Trek? Q was from a fourth level civilization. A fourth level civilization. Bear in mind, we're a zero, right? He was a fourth level civilization character, and he was a immature troublemaker. So you've got to wonder if something like that couldn't happen. How could it happen? Well, suppose, for example, that we made contact. What do I mean by that? I mean somebody came to see us, or a doctor Kaku discovers a way to go see somebody else, and we make contact. And all of a sudden, we know how to do essentially what Q was able to do. How many out there raise your hands think we would survive that experience? Going to do it to me even on my last day, huh? All right.
@@ -1153,7 +1153,7 @@ Then the rest is obvious, Doctor. Hold on. Professor Michio Kaku is my guest. I 
 [01:59:59] Ross Mitchell (recording):  
 Wanna take a ride?
 
-Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:58] Art Bell:  
 When you think really hard about it, you gotta wonder how a theory.
@@ -1301,7 +1301,7 @@ A false protection, plus it frightens the enemy because if you have a bulletproo
 Well, he shoots you in the head, is what he does. We'll be right back. Stay right where you are. I'm Art Bell. Dr. Kaku is my guest. We're going to open the phone line shortly for Dr. Kaku. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [02:18:18] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222.
 
 The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
@@ -1563,7 +1563,7 @@ Right, that's right.
 All right, stay right where you are. We'll be right back. And in your market, if not, then from the high desert. Goodbye.
 
 [02:38:56] Ross Mitchell:  
-East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:39:25] Art Bell:  
 It is such sweet sorrow. Good morning, everybody. My guest is one of our nation's greatest theoretical physicists, Dr. Michio Kaku, from New York City, and we've got a link to his brand new website on ours. So I suggest you check it out for all the questions that we're not able to cover here. You just might find the answers there. And he has a wonderful, wonderful book called Visions. It's my favorite. Visions really is my favorite. It's one you've got to pick up, and it's available nationwide, Amazon.com, all the usual places. So pick it up, check it out, read it.
@@ -1983,7 +1983,7 @@ Wait. All right.
 First, send robots instead.
 
 [03:12:25] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Kaku. Hi.
+All right. First-time caller line. You're on the air with Dr. Kaku. Hi.
 
 [03:12:28] Caller 5 (Sean):  
 Hi, Art.

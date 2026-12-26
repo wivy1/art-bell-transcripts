@@ -1315,7 +1315,7 @@ Hey, Art.
 Hey.
 
 [03:10:39] Caller 12:  
-Very long time listener. I go back all the ways to the KDWN days.
+Very long-time listener. I go back all the ways to the KDWN days.
 
 [03:10:47] Art Bell:  
 Oh, that's a long way.

@@ -5,7 +5,7 @@
 **Topics:** Earth Change Predictions, Economic Predictions  
 
 [00:00:03] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [00:00:05] Art Bell:  
 Hi.
@@ -17,7 +17,7 @@ Hi, Art Bell. Yes. Hi, this is Sue, and I'm going to try to say this right, if f
 That is the exact proper way to do it. Good for you.
 
 [00:00:18] Caller 1 (Sue):  
-Okay, well I'm a tenth time listener and a first time caller.
+Okay, well I'm a tenth time listener and a first-time caller.
 
 [00:00:21] Art Bell:  
 All right.
@@ -791,7 +791,7 @@ That date is given in, and I talk a lot about the Great Pyramids of Giza. I went
 All right, hold it right there, and we'll just sort of hang them up until the bottom of the hour. I like things that hang people up. Sean David Morton, we'll be right back. This is Coast to Coast AM.
 
 [01:23:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. Now here again is Art.
 
 [01:24:14] Art Bell:  
 Oh my God, you should see what we've got on the website. I guess the crop circle season is now in full swing in Britain. Oh my, Avebury Truso- Trusloe, I believe it is. Reported on the 20th of June is up there, and when you see this one, it will blow you away. Andover, Hampshire is up there, it will blow you away as well. But this Avebury, oh my goodness! Keith just got that up on the website. Oh my, is all I can say. Oh my, and I hope if Sean is out there and listening, that he will take the time and trouble if he's able to get online while he's talking with me to go take a look. Latest crop circle in England. We've got news on what's going on in Thailand, and I'm sorry to say this virus number 71 is spreading. There's also an open letter from Pamela Stonebrook for you to read. All of this new on the website in the last hour, but these new crop circles in England, oh my word! You've got to take a look. We'll ask Sean a little bit about crop circles here in a moment. Within the last hour, we just got these new crop circle photographs from England in, and they will blow you away. On my website at `www.artbell.com`, along with so much more we've talked about tonight. Once again, here's Sean David Morton. Sean,
@@ -923,7 +923,7 @@ Interesting.
 There you go.
 
 [01:44:38] Art Bell:  
-All right, to the lines we go. First time caller line, you're on the air with Sean David Morton.
+All right, to the lines we go. First-time caller line, you're on the air with Sean David Morton.
 
 [01:44:42] Caller 2:  
 Hi.

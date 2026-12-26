@@ -170,7 +170,7 @@ You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 Just wailing. All the way.
 
 [00:18:44] Ross Mitchell (recording):  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:19:21] Art Bell:  
 Well, good day to you all. Richard C. Hoagland is here right now, trying to catch us up on what's going on, or maybe not going on, depending on your point of view. I'm led to understand now that I really screwed up. It's Lihua, no Lihue. The new radio station we have, which is KQNG five seventy on the dial, is in Lihue, Hawaii, which is actually not on the Big Island at all, but on the other side of the chain. It's on Kauai. So we missed that by many, many miles. Sending me hard names like that to pronounce. Anyway, good morning to you all there and moment, I do want to ask Richard about the Egyptair flight. I was all set. I really believed it was the thrust reverser. The Chicago Sun-Tribune did a very convincing article with regard to the thrust reverser problem, which I got up early on the fateful day.

@@ -1109,7 +1109,7 @@ Yes,
 137
 
 [01:49:37] Art Bell:  
-Thanks for the call, sir. Have a good morning. First time caller line, you're on the air with Professor Dixon.
+Thanks for the call, sir. Have a good morning. First-time caller line, you're on the air with Professor Dixon.
 
 [01:49:42] Caller 11:  
 Hello. Hello. Hey, how are you?
@@ -2054,7 +2054,7 @@ All right. You take care.
 You too.
 
 [02:37:22] Art Bell:  
-Bye. First time caller line, you're on the air. Hi.
+Bye. First-time caller line, you're on the air. Hi.
 
 [02:37:26] Caller 26:  
 Hi, Art Bell.

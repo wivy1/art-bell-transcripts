@@ -902,7 +902,7 @@ It is my contention that Vince Foster was murdered, having nothing to do with Wh
 Cool theory. You know, we should speculate a little bit when we come back about if we don't get the straight stuff, what are we getting? In other words, are they pre preparing photographs that will be downloaded that we will then see on the web, or will they download real photographs and change those photographs, modify them, so that we cannot see what we need to see? And that's what we'll ask when we get back. And you might as well go all the way out on a limb, right? How are they going to do it? What are they going to do? This is Coast to Coast AM.
 
 [01:41:12] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:41:47] Art Bell:  
 Once again, here I am. Good morning, Richard C. Hoagland is here, and he'll be right back. You know, when the IRS faces a taxpayer, the IRS wins 5% of the time. Did you know that? Their attacks are usually focused on the middle class, small biz, that sort of thing. They do it by using fear, intimidation, the option of keeping an audit open indefinitely, and the question is, who can afford to fight such a fight? Well, you can, with the assistance of Tax Resources Incorporated. You need to sign up with them before you get the audit notice. That makes sense, right? And then never fear a federal or state audit again, because when you receive an audit notice, Tax Resources takes over everything, and I mean everything-the phone calls, letters, even the personal appearances. In Tax Resources members receive their year-round tax counseling service, almost like having a tax advisor on staff. Matter of fact, every year millions of Americans pay more taxes than they need to simply because they are uninformed or misinformed. Tax Resources is a solid 10-year-old counseling service that helps eliminate overpayments. I saw a piece on TV the other day about how much Americans overpay. Just imagine the amount of money you'll save on your taxes. A membership is amazingly inexpensive and guaranteed. Plus, if you call now, you get a $100 Art Bell discount. Call toll free and get all the details. It's eight eight eight eight two That's triple-eight 82-AUDIT. Eliminate the IRS threat. Call Tax Resources now at eight eight eight eight two A U D I T, and be sure and ask for the Art Bell discount.
@@ -1505,7 +1505,7 @@ Okay, I'm up for it. Now to the phones. To the phones. I mean, there's going to 
 I would hope so.
 
 [02:34:04] Art Bell:  
-First time caller line, you're on the air with Richard C. Hoagland. Hello.
+First-time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:34:08] Caller 9 (Mark):  
 Hello, this is Mark in Houston.
@@ -1859,7 +1859,7 @@ And it would be lost in the noise.
 Exactly. I totally agree. Now, the thing that differentiates the Cydonia phenomenon and opportunity tonight from those conspiracy theories is that we have an active mission, we have an active game plan, we have a technology which can give us the truth, and all we need is to verify according to accepted procedures that we're following the protocols, which will allow us to make the decision. Is that too much to ask? I mean, I am fascinated by people who claim that this is all kind of just spin doctoring because I don't really want to know. Would I be calling for a grand jury to investigate everything, including us, if I didn't really want to know? I mean, given the extraordinary, awful example of Ken Starr, who in their right mind would loose this monster on the land unless the stakes were high, higher than who's sleeping with Monica tonight?
 
 [02:55:22] Art Bell:  
-First time caller line, you're on the air with Richard C. Hoagland.
+First-time caller line, you're on the air with Richard C. Hoagland.
 
 [02:55:26] Caller 13:  
 Yes, Richard, are you one of those dissent to pre-program our minds for the for an intentional letdown, working for the U.S. government cover-up team.
@@ -2039,7 +2039,7 @@ No, they are seeing reflections of the sun on the glass. And there is a project 
 All right, on that note, we're going to have to hold on. We're at the bottom of the hour, and we must break away. One more segment to go. I'm Art Bell from the high and rainy desert. Damn, I'm sick of the rain. This is Coast to Coast AM.
 
 [03:05:56] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art
 
 [03:07:08] Art Bell:  
 Love that song. Good morning, everybody. Richard C. Hoagland is here. We'll get right back to him. The fat endorsed by the way by Mister Hankey. All right, back to Richard C. Hoagland. Richard,
@@ -2168,7 +2168,7 @@ Yes,
 No one is conducting in public any preparation of anyone, which is my single biggest clue that this is not for real. This is a fake test. Now we can, as I laid out tonight, we can turn it into a real test because we're almost there, but it's going to require those people who give a damn, who really care, who want to know the truth, and are unafraid of it, to stand with us in a process that ultimately can wind up under the Constitution in a legal process of getting at the truth, if that comes to pass.
 
 [03:13:49] Art Bell:  
-All right. First time caller line, you're on the air with Richard C. Hoagland. Hello.
+All right. First-time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [03:13:53] Caller 18 (Hayden):  
 Yeah. Hi, Art. This is Hayden in Mendocino County, listening to you on KOH.

@@ -26,7 +26,7 @@ The chronology is absolutely correct. You mind if I tell your listeners exactly 
 No, no, go ahead.
 
 [00:07:04] Jim Forbes:  
-Prompted me to continue? You're- What your listeners can't see, Art, is where you are, and the setting in which you speak. And as I kept badgering you, I guess would be the word. I told you that you know, in the olden days, B.A.B., before Art Bell, when I hadn't heard you just yet, because my schedule, being as it is, I'm not listening to late night radio usually.
+Prompted me to continue? You're- What your listeners can't see, Art, is where you are, and the setting in which you speak. And as I kept badgering you, I guess would be the word. I told you that you know, in the olden days, B.A.B., before Art Bell, when I hadn't heard you just yet, because my schedule, being as it is, I'm not listening to late-night radio usually.
 
 [00:07:33] Art Bell:  
 Sure.

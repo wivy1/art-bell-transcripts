@@ -4,14 +4,14 @@
 **Topics:** September 11 Aftermath, Religious Extremism, Open Lines  
 
 [00:01:02] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:01:32] Art Bell:  
 I thought this would be an appropriate song to open with. Good morning, everybody. Pure open lines. This hour, I'm Art Bell. After a very, very, this is the end of innocence, and this week it's been a rough one. Wonder how it's gone for you. As if I don't know. Really have been. It's been one of the roughest weeks of my life because I've until last night when I just fell into bed and went away for about 10 hours. I had had about six hours sleep, maybe, since Tuesday morning at eight thirty, when I awoke to all this. And I imagine it was much the same for many of you out there.
 
 A couple of questions to just ponder as we begin. What have we learned from all of this so far? Anybody have any thoughts on that? What have we learned from this? Have we come away with what's happened so far, with any critical information that is going to help us to either prevent it or change history from causing something like this to happen again? I wonder. And this comes under the category of religious extremism, there, and here. I would not have even brought this to your attention tonight unless I knew for sure it was true, and I'll tell you how I know in a moment. From the well, I'm going to tell you now. The Washington Post has printed this and until I went to the Washington Post site and I read it for myself, I didn't believe. I read this and I just didn't believe it. Fortunately, there was a link there to the Washington Post site, and so I know it's true. But it's incredible. Television evangelist Jerry Falwell and Pat Robertson, two of the most prominent voices of the religious right, said liberal civil liberties groups, feminists, homosexuals, and abortion rights supporters bear partial responsibility for Tuesday's terrorist attacks because their actions have turned God's anger against America. Quote: "God continues to lift the curtain and allow the enemies of America to give us probably what we deserve," said Falwell, appearing yesterday at the Christian Broadcast Network 700 Club hosted by Robertson. Robertson responded, "Jerry, that's my feeling. I think we've just seen the antechamber to terror. We haven't even begun to see what they can do to the major population." Falwell said, "Can you imagine that they? We haven't even we have not yet begun to see what they can do to the major population." Aye aye aye, Falwell said the American Civil Liberties Union has got to take a lot of blame for this. Again, winning Robertson's agreement. Well, yes, he said, and it goes on and on. That's just the article, a little tiny bit of the article. Yes, indeed, religious extremism, there, and here. Somehow, thunder works well on the night.
 
-Oh, by the way, I did get that photograph that I wanted to get last night that had been running on CNN. Oh, and by the way, for those of you that don't believe this story, the one I just read about the televangelists, go to my website under tonight's guest info, since there is none. We've got the link to the Washington Post site with this story more than I actually read. Pretty wild stuff. On the first time caller line, you're on the air. Good evening, morning, whatever.
+Oh, by the way, I did get that photograph that I wanted to get last night that had been running on CNN. Oh, and by the way, for those of you that don't believe this story, the one I just read about the televangelists, go to my website under tonight's guest info, since there is none. We've got the link to the Washington Post site with this story more than I actually read. Pretty wild stuff. On the first-time caller line, you're on the air. Good evening, morning, whatever.
 
 [00:05:21] Caller 1:  
 Morning, Art.
@@ -257,7 +257,7 @@ Don't, sir. I don't think anything that radical needs to be done. In other words
 Yeah, it's time for next generation aircraft, considering the threat.
 
 [00:16:10] Art Bell:  
-I really think that's a completely intelligent. You know, thank you. There have been several suggestions made. A one fellow called and suggested there should be a way for the pilot essentially to cause everybody in the rear of the plane to instantly begin to saw logs. I mean, flip a switch and basically everybody goes to sleep. I think they do have agents that will accomplish that very quickly. Now you could argue that somebody could push the button on a bomb if they had one, even in the few seconds between, you know, once realizing you're being put out. But basically, it could solve an awful lot of situations. After all, you wouldn't expect too many bombs to be getting on airplanes anymore, would you? Because of the tightened security, so they're reduced down knives and box cutters and such. Under those circumstances, a switch like that with a result like that would have resulted in perhaps the twin towers still standing. And you know, if such a technology exists, I just have a feeling that it does. And solidifying the bulkhead and the door, would seem also very intelligent. Now I understand in case of loss of pressure, there could be a differential, resulting. So you'd have to. I think there aren't they pressurized separately anyway. After all, if the rear of the plane loses pressure, if you can do it, you want to ensure that the pilots don't conk out, right? I don't know. I'll have to have somebody who knows about that. First time caller line, you're on the air. Good morning.
+I really think that's a completely intelligent. You know, thank you. There have been several suggestions made. A one fellow called and suggested there should be a way for the pilot essentially to cause everybody in the rear of the plane to instantly begin to saw logs. I mean, flip a switch and basically everybody goes to sleep. I think they do have agents that will accomplish that very quickly. Now you could argue that somebody could push the button on a bomb if they had one, even in the few seconds between, you know, once realizing you're being put out. But basically, it could solve an awful lot of situations. After all, you wouldn't expect too many bombs to be getting on airplanes anymore, would you? Because of the tightened security, so they're reduced down knives and box cutters and such. Under those circumstances, a switch like that with a result like that would have resulted in perhaps the twin towers still standing. And you know, if such a technology exists, I just have a feeling that it does. And solidifying the bulkhead and the door, would seem also very intelligent. Now I understand in case of loss of pressure, there could be a differential, resulting. So you'd have to. I think there aren't they pressurized separately anyway. After all, if the rear of the plane loses pressure, if you can do it, you want to ensure that the pilots don't conk out, right? I don't know. I'll have to have somebody who knows about that. First-time caller line, you're on the air. Good morning.
 
 [00:17:49] Caller 5 (Desmond):  
 Hello, Art. This is Desmond from London, Ontario, Canada.
@@ -395,7 +395,7 @@ Come on, let's call a spade a spade, shall we?
 Okay, I won't deny that.
 
 [00:25:29] Art Bell:  
-Thank you. Goodbye. I knew exactly where you were going. Of course, he thought Israel. Yes, Israel got all these Arabs to do this. Only on talk radio. First time caller line. You're on the air. Hello.
+Thank you. Goodbye. I knew exactly where you were going. Of course, he thought Israel. Yes, Israel got all these Arabs to do this. Only on talk radio. First-time caller line. You're on the air. Hello.
 
 [00:25:52] Caller 8:  
 Hi, Art.
@@ -641,7 +641,7 @@ That's incredible. I that's just I can't comment. Very much for the call.
 No problem.
 
 [00:38:16] Art Bell:  
-Take care. I can't even comment on that. It's like this religious thing, which I'm going to read more about in a moment. This fundamentalist religious thing, there or here, a real big problem, in my opinion. First time caller line, you're on the air. Hello.
+Take care. I can't even comment on that. It's like this religious thing, which I'm going to read more about in a moment. This fundamentalist religious thing, there or here, a real big problem, in my opinion. First-time caller line, you're on the air. Hello.
 
 [00:38:36] Caller 12:  
 Hi, this Art.
@@ -744,7 +744,7 @@ Now, somebody emails me: Why doesn't anyone consider the vulnerability of the We
 
 He also suggests, as one of the networks did the other night, ABC, that pets are a consideration. Something my wife said to me too. Said, "Why don't you say something about the pets?" And she and they are right. Those who are missing in New York, almost 5,000 people. Many, of course, families are already missing them, but no doubt in some cases, no one has yet missed them. And a lot of those homes might have pets in them. So if you live somewhere where you're hearing a pet who's crying or screeching or whatever. You might check into it. Just a thought. Got to be a lot of pets alone out there. So with that, open lines on the.
 
-Oh, well, just one last thing, and that is, if you are a previous guest of mine, if you are somebody who has something really important to say, meaning you have some sort of expert information or input on all of this, you are welcome to call my network, which will be screening some special calls for me. And that would be at area code 541-664-8829. You could call that number beginning now. That's my network, and they'll sort of have a chat with you and find out what's up. And if it's really of an urgent nature, they will get it to me. Ultra important. Area code 541-664-8829. But even at that, I will put people on the air for a very limited period of time only. Now that in mind, here we go. First time caller line, you're on the air. Good evening, morning.
+Oh, well, just one last thing, and that is, if you are a previous guest of mine, if you are somebody who has something really important to say, meaning you have some sort of expert information or input on all of this, you are welcome to call my network, which will be screening some special calls for me. And that would be at area code 541-664-8829. You could call that number beginning now. That's my network, and they'll sort of have a chat with you and find out what's up. And if it's really of an urgent nature, they will get it to me. Ultra important. Area code 541-664-8829. But even at that, I will put people on the air for a very limited period of time only. Now that in mind, here we go. First-time caller line, you're on the air. Good evening, morning.
 
 [00:55:09] Caller 13 (Matt):  
 Good evening to you, Art.
@@ -996,7 +996,7 @@ I'm worried about people like you that say when you say liberal, you really mean
 Well, not a McCarthy though. It's scary.
 
 [01:08:10] Art Bell:  
-All right. Well, listen, I appreciate your call. But I know exactly where you are. First time caller line, you're on the air. Hello.
+All right. Well, listen, I appreciate your call. But I know exactly where you are. First-time caller line, you're on the air. Hello.
 
 [01:08:21] Caller 17 (Sharon):  
 Hello.
@@ -1011,7 +1011,7 @@ Oh, hey, Art. Yes. My name's Sharon. I'm calling from Orange County, California.
 Hi, Sharon.
 
 [01:08:26] Caller 17 (Sharon):  
-You are my hero. I'm telling you, I am relatively a new Art Bell listener. I started listening to Bill Handel in the morning to wake me up, and then one night I was trying to sleep, turned you on, and you validated everything I've been paranoid about, pretty much my entire life, and afraid to talk to anyone about because thinking they think you're crazy. Talk about UFOs. No, when they say you talk about UFOs, you talk about who's actually in control of the world and the government. As a matter of fact, someone who's a long time listener of yours told me that there is actually someone too controversial to be on your program. He wrote the book The Babylon Brotherhood. You heard of that?
+You are my hero. I'm telling you, I am relatively a new Art Bell listener. I started listening to Bill Handel in the morning to wake me up, and then one night I was trying to sleep, turned you on, and you validated everything I've been paranoid about, pretty much my entire life, and afraid to talk to anyone about because thinking they think you're crazy. Talk about UFOs. No, when they say you talk about UFOs, you talk about who's actually in control of the world and the government. As a matter of fact, someone who's a long-time listener of yours told me that there is actually someone too controversial to be on your program. He wrote the book The Babylon Brotherhood. You heard of that?
 
 [01:09:01] Art Bell:  
 And that would be?
@@ -1155,7 +1155,7 @@ How you doing, Arthur?
 I'm all right. Where are you?
 
 [01:17:11] Caller 20 (Dwayne):  
-Dwayne, Chicago, 890 AM, WLS. Yeah, first time caller, listener since '96. A Bella not listener since '96. But first of all, my love to you and Ramona.
+Dwayne, Chicago, 890 AM, WLS. Yeah, first-time caller, listener since '96. A Bella not listener since '96. But first of all, my love to you and Ramona.
 
 [01:17:25] Art Bell:  
 Thank you.
@@ -1466,7 +1466,7 @@ What is it you are saying?
 You know, instead of sending all the troops over there,
 
 [01:40:17] Art Bell:  
-Nuke 'em. I. Yeah. All right. Well, enough. Nuke 'em. Well, what do you mean, dropping on a city? No. Nuke 'em. Well, then you mean turn the whole country to glass? No. Nuke 'em. Nuke 'em. Shh. First time caller line. You're on the air. Hello.
+Nuke 'em. I. Yeah. All right. Well, enough. Nuke 'em. Well, what do you mean, dropping on a city? No. Nuke 'em. Well, then you mean turn the whole country to glass? No. Nuke 'em. Nuke 'em. Shh. First-time caller line. You're on the air. Hello.
 
 [01:40:36] Caller 26 (John):  
 Ah yes, is this Art?
@@ -1565,7 +1565,7 @@ Yes.
 Yeah, yeah, yes. You know, you're listen. I don't just don't have much more time here. Sorry. But wait a minute. That isn't what I wanted. That isn't what I wanted. That wasn't going to work right anyway. I've got a special piece of music I want for you. This works right. The words just fit just right. Yeah. You roll those war dice. You're rolling the dice.
 
 [01:46:47] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:22] Art Bell:  
 It is indeed. Good morning, everybody. We are talking about what else and where it's leading, and it's got lots of directions it can go. We really are opening. Well, I guess you could really say they opened the can of worms, didn't they? And I guess we're going to keep it going. There's no choice. We have to do what's coming. And any reasonable person looking at this agrees it's an act of war, a big, full, no question about it. Not going to interfere with somebody else this time. Act of war. There's no arguments to be made about interfering with some other country's business, they came and they bombed our buildings, killed our people. Clear, act of war. Got to do it. It's just a lot of you need to give more thought to what's a coming, and it could be potentially very serious. It's going to be something to see how it's handled. This is a somebody who apparently tried to volunteer, Robert. Robert, you back in New York?
@@ -2201,7 +2201,7 @@ Hi.
 Hi.
 
 [02:23:52] Caller 37 (Ryan):  
-My name is Ryan. First time caller.
+My name is Ryan. First-time caller.
 
 [02:23:54] Art Bell:  
 Hello, Ryan.
@@ -2243,7 +2243,7 @@ Okay, the other thing he was saying is that this is going to be a war that's goi
 Well, I think they do because it's already begun, hasn't it? Big time. It's already happened. It's a done deal. What's coming is a done deal. Although we don't quite know what lies directly ahead, something does.
 
 [02:28:26] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:56] Art Bell:  
 Remember, folks, that's toll free internationally. I sure wish I understood the fascination I have for this record. It's just, it's got me so hooked. It's always had, unlike anything else he's ever done. This, of course, is Elvis Presley. There was just something about this song. Can't put my finger on it. Well, all right. Let's continue. Here is a stewardess, and I guess she's been a stewardess a long, long time- a flight attendant, actually. 29 years- that's a long time.

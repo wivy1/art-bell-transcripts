@@ -227,7 +227,7 @@ So wouldn't it be- what would the right word be? I guess it would be kind of kar
 Exactly, and that's like yeah, that's the only way I think he's come about. You know, is from man and a science in a way. You know, and I don't know. We'll see what happens.
 
 [00:31:28] Art Bell:  
-We sure will. Thank you very much. Yeah, that's interesting. That the first clone could be the Antichrist, and he would have come collectively from our hands for cloning. The president has made several recent statements, really down on cloning. We definitely should not be cloning in this country, says our president. And I might tend to agree with that. I'm not. I don't think cloning is a good idea. Not right now, not at all. They're going to make monsters, is what's going to happen. Now, I don't know if this story in the Emirates is real or not. Certainly, the Italian doctor is very well known and respected. I think worldwide in this area, so one would tend to think the story has some validity. Yeah, that wouldn't that be a trick on the world, huh? First time caller line, you're on the air. Hello.
+We sure will. Thank you very much. Yeah, that's interesting. That the first clone could be the Antichrist, and he would have come collectively from our hands for cloning. The president has made several recent statements, really down on cloning. We definitely should not be cloning in this country, says our president. And I might tend to agree with that. I'm not. I don't think cloning is a good idea. Not right now, not at all. They're going to make monsters, is what's going to happen. Now, I don't know if this story in the Emirates is real or not. Certainly, the Italian doctor is very well known and respected. I think worldwide in this area, so one would tend to think the story has some validity. Yeah, that wouldn't that be a trick on the world, huh? First-time caller line, you're on the air. Hello.
 
 [00:32:21] Caller 4 (Desiree):  
 Hi, Art.
@@ -674,7 +674,7 @@ That you know that is Jerusalem is central to all.
 Yeah, I got that. I got that. I mean, everybody thinks Jerusalem is theirs. Do you notice the hesitation there when I asked him that? So that's not really the implant speaking, right? That was you, and this giant. In fact, I thought he almost hung up there. All right, you just don't know what's coming this night, nor do I. This is Coast to Coast AM Friday night, Saturday morning.
 
 [00:42:43] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:18] Art Bell:  
 Let us review quickly the suggestions coming in for tonight's discussion. Any lines, people who have microchips implanted in their ears or brains, we've already had one of those. Actually, it was difficult to separate the microchip orders from the personal comments of the implanted. And then somebody else suggests an Area 51 line, and he's absolutely right. If there are any Area 51 employees out there, now they don't talk frequently. You know, you don't get a lot of Area 51 callers because you know they have to sign these papers that say their mother will be killed if they talk or whatever it is. So you don't get a lot of them, but they're definitely welcome if you're out there. And I think this category is a very important one. Carol in Mesa, Arizona. With everything going to hell in a handbasket in the world right now, how about opening up lines to time travelers who have information, and surely you know time travel is going to be possible. I don't think there's any question about that. In fact, Mallett in Connecticut is working on it. We're working on getting Mallett, scientist in Connecticut. He's working on a time machine, a real time machine. Anyway, she wants to hear from time travelers about the outcome of what's going on in the world right now: Middle East, Afghanistan, weather changes, earthquakes, melting ice caps, and that would be a really, really, really, really good idea. So, if there's anybody out there who is a time traveler, and I know you're out there, then by all means try and get through on any one of the lines tonight and tell us what you know about what's coming. I mean, you've got to admit these really are extremely interesting times: the melting poles, both sides, all, everything that's going on in the world right now-the Middle East, heaven knows where it's all going. If there are time travelers, this would be a time they would come back to because this is an incredible time with incredible things beginning to occur on Earth. So you just-you know-they're out there. Call. All right, back to the lines. Anything you want to talk about? Headed into the weekend is totally fair game.
@@ -902,7 +902,7 @@ All right. See you later.
 Bye, Art.
 
 [00:52:12] Art Bell:  
-Take care. First time caller line. You're on the air. Hello.
+Take care. First-time caller line. You're on the air. Hello.
 
 [00:52:16] Caller 9 (Chuck):  
 Hi, Art. How are you doing?
@@ -1598,7 +1598,7 @@ Well, did they come down, as in from the sky, and then below Earth, or did they 
 First contact with alien beings was a little experience we had at a thing called Philadelphia Experiment.
 
 [01:16:07] Art Bell:  
-That would be Al Bielek's thing. All right, sir. Thank you very, very much. Well, what grade do you give that story? Man who claims he worked at Area 51 had an awful lot of details there about underground stuff. Scale of one to ten. What do you give that? With ten being unimpeachable. With one being, you've got to be kidding. First time caller line, you are on the air. Hello.
+That would be Al Bielek's thing. All right, sir. Thank you very, very much. Well, what grade do you give that story? Man who claims he worked at Area 51 had an awful lot of details there about underground stuff. Scale of one to ten. What do you give that? With ten being unimpeachable. With one being, you've got to be kidding. First-time caller line, you are on the air. Hello.
 
 [01:16:40] Caller 13 (Jeffrey):  
 Art, for whom the nocturnal bell tolls.
@@ -1760,13 +1760,13 @@ Like, well, here's an example. The Israelis don't really believe that, and anywa
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:07] Art Bell:  
-Certainly is. People calling that guy names. Guy talked about Israel and said he's a slimy anti-Semitic liar. That all citizens can own property there, even Russian Orthodox who are in the Knesset own property. So that's interesting. May or may not be true. I don't know. More people than not on my Fast Blast for saying that. If you'll stay right where you are. We're into totally open lines and anything goes territory. And now it's back into the night. And let's see where to begin. Here, I guess, first time caller line. You're on the air. Hello.
+Certainly is. People calling that guy names. Guy talked about Israel and said he's a slimy anti-Semitic liar. That all citizens can own property there, even Russian Orthodox who are in the Knesset own property. So that's interesting. May or may not be true. I don't know. More people than not on my Fast Blast for saying that. If you'll stay right where you are. We're into totally open lines and anything goes territory. And now it's back into the night. And let's see where to begin. Here, I guess, first-time caller line. You're on the air. Hello.
 
 [01:25:48] Caller 15 (Jim):  
 Ah, good morning, Mister Bell. How are you?
 
 [01:25:49] Art Bell:  
-Good morning. You really are a first time caller to the show, right?
+Good morning. You really are a first-time caller to the show, right?
 
 [01:25:52] Caller 15 (Jim):  
 Oh, indeed, I am.
@@ -2615,7 +2615,7 @@ You know that that's great, and I would like to believe it. My mother was a very
 I would be more inclined, sir, to say consider it to be a sign from your newly departed mother, and leave it at that. You know, people see all kinds of things in the skies, and you could spend the rest of your life trying to verify what you saw, and you never probably will. But millions of people have seen and received signs from just newly departed family members. You know, I know I've told the story before, but on the day morning following my father's death, same day actually. Something really odd happened. A little bat landed. A bat landed on our front porch, and there was nothing wrong with the bat. He just laid there. And you know, it was a warm day, and my wife and I felt sorry for the bat. We couldn't believe it. Just decided to sit down on the porch. You know, they usually hang from stuff, right, in dark places. Well, this bat came down, sat down on my porch, wouldn't leave. He was perfectly all right. So we took him and put him in our causeway, breezeway, where it was the sun. You know, he was out of the direct sun. And the little guy just stayed there all day long, happy as a clam. Nighttime came, and he flew away. I considered that to be a sign, a definite sign. Nothing like that ever happened before? Millions of people have had those signs. It's not unusual.
 
 [02:06:11] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:47] Art Bell:  
 You know, I notice now. Of course, a million people are trying to get through, but we haven't had any time travelers yet tonight. And it really would be, as several people indicated earlier in faxes, it sure would be an interesting time to hear from time travelers, wouldn't it? Because maybe yesterday's gone, and maybe tomorrow's not yet here. But I have this feeling that there are those traveling through time, and we're at such a critical juncture in the world right now that if there really are time travelers, it sure would be a great time to hear from them, wouldn't it? Back into the night we go, and east of the Rockies, you're on the air. Good morning.
@@ -2738,7 +2738,7 @@ Gotcha.
 He had to sell it. Okay. So anyway, the lady in the house, she had her two children living here for a good number of years. And one day, the younger of the two, he was walking down the hallway upstairs, and he saw this old man walking down, you know, down the hallway. Freaked the kid out, right? He was only about twelve then. And he told his mom, and his mom, of course, told me, and I says, "Well, doesn't this sound like the previous owner of this house?" I said, "I tell you what, I want you to do. I want you to call and see if this man had died." As it was, he had not died. Okay, he loved this house so much that what had the essence of him-yep-some of it stayed behind.
 
 [02:13:41] Art Bell:  
-Okay, what you're talking about is a living ghost, and there is increasing evidence of living ghosts of people who have become so attached to a physical place during their lifetime, even if it still is going on, that their essence remains in that house in a way that we might perceive as a ghost or an entity, even though they still live. Now, that throws kind of a big kink in a lot of, you know, what we the traditional thoughts about ghosts, and about life and death and the nature of life and consciousness itself. You know, this throws a whole lot of kinks into it. Interesting. First time caller line, you're on the air.
+Okay, what you're talking about is a living ghost, and there is increasing evidence of living ghosts of people who have become so attached to a physical place during their lifetime, even if it still is going on, that their essence remains in that house in a way that we might perceive as a ghost or an entity, even though they still live. Now, that throws kind of a big kink in a lot of, you know, what we the traditional thoughts about ghosts, and about life and death and the nature of life and consciousness itself. You know, this throws a whole lot of kinks into it. Interesting. First-time caller line, you're on the air.
 
 [02:14:31] Caller 25 (Jimmy):  
 Hello, Art.
@@ -2963,7 +2963,7 @@ Yeah, and well, a couple years ago, they had a UFO thing around here.
 Okay, well, we're gonna have to hold it to your one story. I very much appreciate it, but we're right at the bottom of the hour. Yes, balls of light, lots of them out there, and who knows what comes from them, and what they want, and or what they would like, or what they seek. This song says it well.
 
 [02:26:15] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:51] Art Bell:  
 Running with the nights, playing with the shadows-that's what we do here every night. Good morning. I'm Art Bell. This is Coast to Coast AM, deeply into open lines. Don't move. All right, let's do a little more running with the night, shall we? On the wildcard line, you're on the air. Good morning.
@@ -3313,7 +3313,7 @@ Right.
 Into like coming toward the living room. Once I saw that, like I didn't want to see it, and it just split. It just for a couple seconds it was there, and then it was gone.
 
 [02:41:58] Art Bell:  
-Well, if I were you, I would-I-I don't know if I would, but I'd be tempted to try the experiment again, since you obviously still have the mirrors. We've obviously stumbled into something, and if you would like to fire off an email to me on the subject of mirrors, I would be very interested. As I said, the subject of feedback, feedback loops, oscillations-it's all really, really interesting, and it's all intertwined with these mirror experiences that people are having. Mirrors have been a source of mystic wonderment ever since we've had them, and there's a reason for that. You know, it's just-it's not for nothing. Mirrors are producing a kind of a feedback that can have effects that I think cross time every now and then. First time caller line, you're on the air. Hello.
+Well, if I were you, I would-I-I don't know if I would, but I'd be tempted to try the experiment again, since you obviously still have the mirrors. We've obviously stumbled into something, and if you would like to fire off an email to me on the subject of mirrors, I would be very interested. As I said, the subject of feedback, feedback loops, oscillations-it's all really, really interesting, and it's all intertwined with these mirror experiences that people are having. Mirrors have been a source of mystic wonderment ever since we've had them, and there's a reason for that. You know, it's just-it's not for nothing. Mirrors are producing a kind of a feedback that can have effects that I think cross time every now and then. First-time caller line, you're on the air. Hello.
 
 [02:42:53] Caller 31 (Debbie):  
 Hi, this is Debbie from Kingston, Washington.

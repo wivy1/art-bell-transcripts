@@ -470,7 +470,7 @@ So in other words, if they don't have it immediately available, it's going to be
 Right. Should be. And also, if they're on the internet, they can order it through `amazon.com`.
 
 [00:32:03] Art Bell:  
-Ah, yes. Yeah. `amazon.com`. All right. Here we go, folks. First time caller line. You're on the air with the MacGregors. Hello.
+Ah, yes. Yeah. `amazon.com`. All right. Here we go, folks. First-time caller line. You're on the air with the MacGregors. Hello.
 
 [00:32:10] Caller 7 (Richard):  
 Hi. Hi. This is Richard from Seneca, Missouri.

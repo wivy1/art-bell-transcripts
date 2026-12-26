@@ -806,7 +806,7 @@ For you, anything.
 Hold on, Brad. That's Brad Steiger. I'm Art Bell, and we'll be right back.
 
 [01:20:14] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now, here again is Art.
+Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now, here again is Art.
 
 [01:21:00] Art Bell:  
 Morning, everybody. My guest is Brad Steiger, and we're going to phones with Brad in a moment. Tomorrow night, Gordon Michael Scallion. Tell your friends, Gordon Michael Scallion. Tomorrow night, and then Wednesday night, we're going to have Dean Morrow on, and the subject is going to be the Truster, invented by the Israelis, and I have a working model. This incredible device will tell you whether somebody you're talking to on the phone is telling you the truth or not, with an 85 percentile guaranteed success rate. It's going to change the world, and I'm not sure in a better for a better or worse way, I guess it depends on, like everything else, how it's used. Back now to Brad Steiger. Brad, before we just leave it completely, Flatliners was a really cool movie. But they, of course, it was Hollywood, and they had to have the awful thing from the attic. Right. And so they had the awful thing from the attic. But I, you know, the monsters. But I'll tell you, I really think that it would be possible to do such an experiment. And if it's not a judgmental, wrathful creator on the other side who's going to say, "Okay, fine, fellow, you're dead," but if it is whatever it is, then it should be possible to have that experience.
@@ -857,7 +857,7 @@ Can you really?
 I believe so, and we've done it many, many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law to prove something is real. Then I say yes.
 
 [01:24:34] Art Bell:  
-All right, let's go to the phones. First time caller line. You're on the air with Art Bell and Brad Steiger.
+All right, let's go to the phones. First-time caller line. You're on the air with Art Bell and Brad Steiger.
 
 [01:24:39] Caller 1:  
 Hello, hello.
@@ -1120,7 +1120,7 @@ That's a big if.
 That is a big if.
 
 [01:43:41] Art Bell:  
-All right. Well, I just thought I'd ask. It's very intriguing. First time caller line, you're on the air with Brad Steiger. Hi.
+All right. Well, I just thought I'd ask. It's very intriguing. First-time caller line, you're on the air with Brad Steiger. Hi.
 
 [01:43:47] Caller 4 (Wolf):  
 Hi, my name's Wolf, and I'm calling from the Mendocino Coast. And first, I'd like to thank you, Mr. Bell, just for doing this show.
@@ -1522,7 +1522,7 @@ And we'll take this up after the bottom of the hour break, which is now rapidly 
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:17:37] Art Bell:  
-Okay, back to Brad Steiger, and this is the stretch run. It goes so quickly. Another 20 minutes, and we're out of here, Brad. Unbelievable. I know it always happens that way. Unbelievable. Even though when I'm on a network, I have to watch the clock very carefully. When we're on the air, just it just goes. Yeah, yeah. It's amazing to me. First time caller line. You're on the air with Brad Steiger and Art Bell.
+Okay, back to Brad Steiger, and this is the stretch run. It goes so quickly. Another 20 minutes, and we're out of here, Brad. Unbelievable. I know it always happens that way. Unbelievable. Even though when I'm on a network, I have to watch the clock very carefully. When we're on the air, just it just goes. Yeah, yeah. It's amazing to me. First-time caller line. You're on the air with Brad Steiger and Art Bell.
 
 [02:18:00] Caller 11 (Nicholas):  
 Hello.

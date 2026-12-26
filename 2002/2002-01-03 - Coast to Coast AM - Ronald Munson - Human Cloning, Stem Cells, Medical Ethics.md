@@ -335,7 +335,7 @@ Use it.
 Thank you very much, Art.
 
 [00:30:36] Art Bell:  
-Take care. First time caller line, you're on the air.
+Take care. First-time caller line, you're on the air.
 
 [00:30:39] Caller 4:  
 Hello. Oh, hello. I'm calling because I heard you announce about the ghost in the parking garage.
@@ -1706,7 +1706,7 @@ Another President Kennedy, or if he's not to your taste, you know, President who
 And don't forget The Boys from Brazil.
 
 [02:20:57] Art Bell:  
-Yes, well, on the other hand, you perhaps you can put a price on all of this, and that's probably where it's going. Let's try it. First time caller line, you're on the air with Professor Ronald Munson. Hi.
+Yes, well, on the other hand, you perhaps you can put a price on all of this, and that's probably where it's going. Let's try it. First-time caller line, you're on the air with Professor Ronald Munson. Hi.
 
 [02:21:09] Caller 9:  
 Hi.
@@ -2048,7 +2048,7 @@ It's a serious reason, it obviously.
 Yes, it is.
 
 [02:46:32] Art Bell:  
-Okay, first time caller line, you're on the air with Professor Munson. Hi.
+Okay, first-time caller line, you're on the air with Professor Munson. Hi.
 
 [02:46:37] Caller 13:  
 Hey, how's it going?

@@ -1862,7 +1862,7 @@ Yes.
 So, so what Isaiah is saying is there is this internal technology that we have within us. It's non-religious. There's no outer expression. There's nothing. There are no words. It says that what we feel, not what we think. What we feel in our body is the language. Now that quantum science recognizes that speaks to those forces of creation. So we're praying peace in our world. We feel peace in our hearts, we give gratitude and thanks for the peace that already exists. If we're praying about loved ones, feel as if the prayer has already been answered. Feel as if the healing has already occurred, and as valid as every other mode of prayer is, this is a mode that is so empowering. It was actually taken from the text 1700 years ago.
 
 [02:34:50] Art Bell:  
-All right, I do have a lot of people who want to speak to you, so let's do that while we have time. First time caller line, you're on the air with Gregg Braden. Hi,
+All right, I do have a lot of people who want to speak to you, so let's do that while we have time. First-time caller line, you're on the air with Gregg Braden. Hi,
 
 [02:34:59] Caller 1 (Beryl):  
 Hi. This is Beryl, and I'm from New Haven, Connecticut.

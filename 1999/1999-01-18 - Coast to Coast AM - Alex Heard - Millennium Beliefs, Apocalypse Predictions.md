@@ -1619,7 +1619,7 @@ But Savage is an interesting guy, in based in Colorado who wrote this much more 
 Oh, you mean living in space? All right, hold on, we've got a break here at the top of the hour. We'll be right back and open phone lines.
 
 [01:21:19] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:21:56] Art Bell:  
 Once again, here I am. Alex Heard is my guest, and what a background he's got. He currently works for Wired Magazine, and he's worked for the New York Times Magazine, and he's also worked for Outside Magazine. These are discoveries I've made on the air tonight. So he's a fascinating guy, and we're talking about the Millennium and Millennial issues. I guess he's done a lot of investigation into that area, and I'm not sure how you'd classify him-a skeptic or maybe a hardened skeptic at one time, and now quite not quite so hardened. I'll ask him. Listen, I've got a ghost photograph that is as good as I've seen, and I've had two interesting faxes quickly on it. Number one from Braden, Illinois. Art, I just looked at the ghost photo. Noticed there was also a red glow beside or behind her head. What do you think that is? It's one of the best. Keep it up, and then this. Art, I lived in Michigan for about 30 years in a location not very far from Denton Road, from the Denton Road ghost photo, and I can vouch for the validity of the statements made by the gent you had on the air who sent the photo. The area has been a hotbed of sightings of strange lights, ghostly images, and so forth for at least 40 years. Yeah, that's a pretty wild photograph. You've got to see it. It's on my website at `www.artbell.com`. Also, you can see the website of Alex Heard, which is, I guess, kind of a work in progress. And you can go take a look at his book `www.apocalypseprettysoon` is his website. We've got that link, and then of course one to his book as well, if you would like that. He'll be back in a moment. If you have questions for him, this hour we are going to open the lines and do what we do best, which is anything goes, talk radio. So, if you're so inclined, pick up a phone. How would you characterize yourself, Alex? Are you a skeptic, softened somewhat?
@@ -2582,7 +2582,7 @@ Have somehow they got this rep for being some terrible secret society orchestrat
 Yeah, that goes way back. It's the same. It's the same sort of stuff you hear about the Bavarian Illuminati.
 
 [02:07:23] Art Bell:  
-Oh yes. Oh, I hear about the Illuminati. I get Illuminati calls all the time. I once opened an Illuminati line, and they all came and admitted it and said yes. Their goal is to control the world. Blah blah blah. All right, first time caller line, you're on the air with Alex Heard from Wired Magazine. Hi.
+Oh yes. Oh, I hear about the Illuminati. I get Illuminati calls all the time. I once opened an Illuminati line, and they all came and admitted it and said yes. Their goal is to control the world. Blah blah blah. All right, first-time caller line, you're on the air with Alex Heard from Wired Magazine. Hi.
 
 [02:07:42] Caller 8:  
 Hi, Art. How you doing?
@@ -2888,7 +2888,7 @@ Yes. Yes. Yes. This should be a Wired magazine kind of thing. I've been complain
 I have
 
 [02:15:30] Art Bell:  
-Exactly the same thing. I make long distance calls all the time, like I did to you earlier, whenever it was I talked to you, Alex. I get circuit. I'm sorry. All circuits are busy over now. Over half the time.
+Exactly the same thing. I make long-distance calls all the time, like I did to you earlier, whenever it was I talked to you, Alex. I get circuit. I'm sorry. All circuits are busy over now. Over half the time.
 
 [02:15:45] Caller 10 (John):  
 Or a fast busy signal,
@@ -3137,7 +3137,7 @@ It's going to be interesting.
 Oh, I don't think so. Hold on, I'll hold you through the break. Actually, have I even heard of one bank, large bank, saying it's compliant? I don't think so. I don't think I've heard of one. All of them send letters saying we are aware of the problem, we hope to have it fixed by midyear or something like that, or we're working on it. But I have never seen a blanket statement of compliance yet. I'm pretty sure that's true. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:24:04] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:24:43] Art Bell:  
 Once again, yes, I do seem to be here. Well, it's nice to know that they listen to us at `Amazon.com`. Check this out. Greetings from `Amazon.com`. I enjoy listening to your show while I work the night shift here at `Amazon.com`. Plug, plug. I'm providing you with instructions for any listeners who email you for more information on how to find the book *Apocalypse Pretty Soon: Travels in End-Time America* by Alex Heard. To find this item, I used the keyword search tool found at the top of our homepage. This tool allows you to locate an item in our catalog with just a few keywords from the item's author, title, or subject. Using the information you provided in your message, I entered Alex Heard into the search field and press the go button. Here's what I found: *Apocalypse Pretty Soon: Travels in End-Time America* by Alex Heard. List price $24.95. Our price $17.47. You save $7.48, or 30%. Availability: This title usually ships within two to three days. It says hardcover, 254 pages, January of '99. W. W. Norton and Company. ISBN number and so forth and so on. And so there you are. So we got an advertisement for the book at Amazon. `Amazon.com` and the whole thing. Well, it's good to know that you guys over there are listening. They're a busy, busy place. `Amazon.com`. All right. In a moment, Alex Heard will be right back. All right. Back now to my guest from Wired Magazine, who is still awake. I hope.
@@ -3248,7 +3248,7 @@ Yeah, I. I don't know. I just don't know. I just. I just don't know.
 We're gonna find out.
 
 [02:29:24] Art Bell:  
-We're gonna find out is right because the clock is sure ticking. First time caller line, you're on the air. Hi.
+We're gonna find out is right because the clock is sure ticking. First-time caller line, you're on the air. Hi.
 
 [02:29:29] Caller 12:  
 Hi. How are you doing tonight?
@@ -3275,7 +3275,7 @@ Sure.
 Okay. They said at the end of the all circuits are busy. Do you get something that sounds like 7023K or something like that? And I've heard that before. That comes from your long distance carrier. I said no, I don't hear anything like that. She said, well, then it's Nevada Bell.
 
 [02:30:35] Caller 12:  
-Well, see, the thing is, when your call is processed, it goes to a switching station, and different phone companies have different switches. And the problem is, it's much like a computer network system, and that there are bottlenecks, and different phone companies use different types of switches. And depending on where you are in the country, they might have one switch in one part of the country and a different switch in a different part of the country. It's not all the same thing. And what complicates that fact even more is the nowadays there's over 2,000 different long distance phone companies. And with the legislation that passed back in '96 allowing equal access, companies like AT&T and Nevada Bell and MCI and all the other companies have to allow access and sell time to a lot of these Mickey Mouse companies. So they don't they not only have their own traffic to worry about now, but they also have these prepaid calling card companies and Bob's phone company and so on and so forth. And so at certain times it really peaks out their switches, not to mention now that they're also getting the local service. It's probably until they develop some new technology going to be a continuing problem in certain parts of the country.
+Well, see, the thing is, when your call is processed, it goes to a switching station, and different phone companies have different switches. And the problem is, it's much like a computer network system, and that there are bottlenecks, and different phone companies use different types of switches. And depending on where you are in the country, they might have one switch in one part of the country and a different switch in a different part of the country. It's not all the same thing. And what complicates that fact even more is the nowadays there's over 2,000 different long-distance phone companies. And with the legislation that passed back in '96 allowing equal access, companies like AT&T and Nevada Bell and MCI and all the other companies have to allow access and sell time to a lot of these Mickey Mouse companies. So they don't they not only have their own traffic to worry about now, but they also have these prepaid calling card companies and Bob's phone company and so on and so forth. And so at certain times it really peaks out their switches, not to mention now that they're also getting the local service. It's probably until they develop some new technology going to be a continuing problem in certain parts of the country.
 
 [02:31:39] Art Bell:  
 Well, all I know is when I was a kid, it never happened.
@@ -3482,7 +3482,7 @@ But well, the telecommunications industries are terribly complicated, like the c
 Well, I hear there's going to be a vote in the House in the next couple weeks about something about local line charges per minute when you're on the internet.
 
 [02:39:25] Caller 14 (Dave):  
-I'd say the internet has a lot to do with it, because the typical I got a feeling. See, the typical talking long distance call probably only lasts maybe two to three minutes.
+I'd say the internet has a lot to do with it, because the typical I got a feeling. See, the typical talking long-distance call probably only lasts maybe two to three minutes.
 
 [02:39:35] Art Bell:  
 Seven and a half average.
@@ -3494,19 +3494,19 @@ Is that what it is? Seven and a half.
 Whereas the average internet call's about an hour and a half.
 
 [02:39:41] Caller 14 (Dave):  
-Yes. So, see, long distance circuits are designed to be used for that short duration, then freed up and used by the next caller.
+Yes. So, see, long-distance circuits are designed to be used for that short duration, then freed up and used by the next caller.
 
 [02:39:50] Art Bell:  
 Yeah, but whoa, whoa, whoa, whoa, whoa! Hold on. That's where that theory breaks down because you're only calling your local phone company, and then you're accessing some guy who's got an who's an IP in a town, and he's got like a big T1 or T3 connection, whatever.
 
 [02:40:07] Caller 14 (Dave):  
-Right, but even the internet. Once a long distance call is established, there has to be there is a two well, there's a four wire circuit seized between point A and point B for the duration of that call. All long distance calls are four wire circuits. In other words, the talking path in one direction is on a pair of wires.
+Right, but even the internet. Once a long-distance call is established, there has to be there is a two well, there's a four wire circuit seized between point A and point B for the duration of that call. All long-distance calls are four wire circuits. In other words, the talking path in one direction is on a pair of wires.
 
 [02:40:30] Art Bell:  
-No, I understand that. That's for a long distance connection. That's not what we're talking about here. We're talking about people who have massive bandwidth available.
+No, I understand that. That's for a long-distance connection. That's not what we're talking about here. We're talking about people who have massive bandwidth available.
 
 [02:40:38] Caller 14 (Dave):  
-Yeah, but that massive bandwidth is simply a whole bunch of those long distance connections. And let's talk about the call from Las Vegas to Chicago. Let's say.
+Yeah, but that massive bandwidth is simply a whole bunch of those long-distance connections. And let's talk about the call from Las Vegas to Chicago. Let's say.
 
 [02:40:53] Art Bell:  
 Okay.

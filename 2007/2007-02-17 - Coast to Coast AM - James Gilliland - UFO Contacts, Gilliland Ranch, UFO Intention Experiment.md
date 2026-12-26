@@ -1621,7 +1621,7 @@ You know moving into a nuclear war-we, we-I mean, things are messed down here, a
 All right, first-time caller line, Joe in Florida.
 
 [02:35:31] Caller 20 (Joe):  
-Hi, Art. Hi, James. Great show. Long time listener. I got a quick story. When I was nine years old, I was residing in St. Clair Shores, Michigan, and my mother called me home from my friend's house, and it was about five six in the evening. And as I was walking in the front of the house, I heard a humming noise-a deep, low hum.
+Hi, Art. Hi, James. Great show. Long-time listener. I got a quick story. When I was nine years old, I was residing in St. Clair Shores, Michigan, and my mother called me home from my friend's house, and it was about five six in the evening. And as I was walking in the front of the house, I heard a humming noise-a deep, low hum.
 
 [02:35:50] Art Bell:  
 Mm-hmm.

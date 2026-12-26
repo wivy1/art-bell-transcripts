@@ -2244,7 +2244,7 @@ Teleport. I should guess.
 I'm sorry. Is what they do.
 
 [02:32:44] Art Bell:  
-All right, sir. I appreciate the call and get that phone fixed. It's terrible. Absolutely terrible. First time caller line. You're on the air. Hello.
+All right, sir. I appreciate the call and get that phone fixed. It's terrible. Absolutely terrible. First-time caller line. You're on the air. Hello.
 
 [02:32:52] Caller 4 (Judy):  
 Hi, Art.

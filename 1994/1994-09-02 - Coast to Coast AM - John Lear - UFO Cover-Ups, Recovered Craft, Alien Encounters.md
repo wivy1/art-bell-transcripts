@@ -681,7 +681,7 @@ All right, we're at the bottom of the hour. This is where we pause. We've been d
 [unclear: From the peering] Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:03:58] Art Bell:  
-It is, and when we get the telephone lines open, that toll free line will be restricted to people east of the Great Rocky Mountains. Good morning. I'm Art Bell. My guest is John Lear, airline captain, IFO investigator in semi-retirement. And we'll get back to him in just a moment.
+It is, and when we get the telephone lines open, that toll-free line will be restricted to people east of the Great Rocky Mountains. Good morning. I'm Art Bell. My guest is John Lear, airline captain, IFO investigator in semi-retirement. And we'll get back to him in just a moment.
 
 All right, back now to John Lear. John,
 
@@ -1122,7 +1122,7 @@ That's an interesting conclusion to not rule out their existence, but state they
 Yeah. Well, they got away with it.
 
 [01:34:17] Art Bell:  
-Yeah. On the toll free line, you're on the air with John Lear. Good morning. Where are you calling from, please?
+Yeah. On the toll-free line, you're on the air with John Lear. Good morning. Where are you calling from, please?
 
 [01:34:22] Caller 3:  
 Kansas City, Missouri.
@@ -1226,7 +1226,7 @@ So you no longer have it, but that's about as close as you've come to hardware.
 That's correct.
 
 [01:40:05] Art Bell:  
-All right, on the toll free line, you're on the air with John Lear. Hello. Hello there. No, you're not. On the first-time caller line, you're on the air with John Lear. Good morning.
+All right, on the toll-free line, you're on the air with John Lear. Hello. Hello there. No, you're not. On the first-time caller line, you're on the air with John Lear. Good morning.
 
 [01:40:16] Caller 5 (Randy):  
 Hi, Art. This is Randy from Leavenworth, Washington.
@@ -1729,7 +1729,7 @@ All right, relax for a few minutes. You're listening to Coast to Coast AM on the
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:04:19] Art Bell:  
-It, it certainly is, and for the next 30 minutes, 30 minutes more, we're still going to restrict the toll free line to east of the Rockies. We're going to give it another 30 minutes because of the length of the pre-interview before we got to the phone call. So 30 more minutes east of the Rockies on the 800 line.
+It, it certainly is, and for the next 30 minutes, 30 minutes more, we're still going to restrict the toll-free line to east of the Rockies. We're going to give it another 30 minutes because of the length of the pre-interview before we got to the phone call. So 30 more minutes east of the Rockies on the 800 line.
 
 All right, John Lear is my guest, pilot, experienced pilot, many thousands and thousands of hours in the air, and believer in IFOs, identified flying objects. John's coming back right now. John, there is a way people can get the videotape that the caller mentioned about Bob Lazar's experiences and his explanation of what these crafts are and how they work. It is very educational. How do they get it?
 
@@ -1739,7 +1739,7 @@ They write to TriDot Corporation. Now write the address down because there is no
 And what you get is a 40-minute tape. It's called the Lazar Tape and excerpts of the Government Bible, which is a chronological account of government UFO activity details and Bob's experience working with recovered flying saucers for the Department of Naval Intelligence. It explains the propulsion, construction, and details of where the aliens are from, including what Doctor Keller has to say about Bob Lazar.
 
 [02:06:14] Art Bell:  
-All right, good. That's how to get it, everybody. And we'll repeat that address down line here somewhere on our toll free line. You're on the air with John Lear. Where are you calling from, please?
+All right, good. That's how to get it, everybody. And we'll repeat that address down line here somewhere on our toll-free line. You're on the air with John Lear. Where are you calling from, please?
 
 [02:06:24] Caller 16:  
 Memphis.
@@ -3260,7 +3260,7 @@ All right, very good. Yeah, I have a lot of the pictures. I also have the videot
 No, really, they're just just not interested. And as far as his work on Mars, I told him that that Bob Lazar had seen in his briefing the Cydonia region photos that weren't accessible to the public, and there was definite doors and windows and construction on those pyramids in the Cydonia region.
 
 [03:11:53] Art Bell:  
-All right, on the toll free line, you're on the air with John Lear. Good morning.
+All right, on the toll-free line, you're on the air with John Lear. Good morning.
 
 [03:11:57] Caller 43 (Bob):  
 Good morning.
@@ -3317,7 +3317,7 @@ You wouldn't try to stop him.
 No. No, because I know that the lure information of finding out things of of stuff is just too powerful. There's just no way that you could stop it.
 
 [03:14:23] Art Bell:  
-Well, that's good and realistic anyway, John. Thanks. On the toll free line, you're on the air with John Lear. Hi.
+Well, that's good and realistic anyway, John. Thanks. On the toll-free line, you're on the air with John Lear. Hi.
 
 [03:14:30] Caller 44 (Dave):  
 How you doing?
@@ -3418,7 +3418,7 @@ Oh, it's going to be. All right.
 Thank you.
 
 [03:18:07] Art Bell:  
-Thank you, sir. Bye bye. Let's see. Very quickly, we'll go to the toll free line. You're on the air with John Lear. Good morning.
+Thank you, sir. Bye bye. Let's see. Very quickly, we'll go to the toll-free line. You're on the air with John Lear. Good morning.
 
 [03:18:15] Caller 47 (Philip):  
 Yes, this is Philip calling from Champaign, Illinois.

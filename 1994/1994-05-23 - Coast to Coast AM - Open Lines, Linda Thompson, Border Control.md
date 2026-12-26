@@ -266,7 +266,7 @@ All right. Thank you very much for the call.
 Okay.
 
 [00:11:38] Art Bell:  
-Take care. Phoenix again on one of the wild card lines. Yes, we are holding open the toll free line, so there are no mistakes. Listen carefully to me. We're holding the toll free line open for people at KFYI. KFYI Phoenix at 1-800-618-8255.
+Take care. Phoenix again on one of the wild card lines. Yes, we are holding open the toll-free line, so there are no mistakes. Listen carefully to me. We're holding the toll-free line open for people at KFYI. KFYI Phoenix at 1-800-618-8255.
 
 I don't think I'd mind a card. I could live with a card. I don't think it would be the end of the world if I were identified in some manner as a citizen of the United States, and why can't they make it legal to ask? What complete idiot passed a law saying you can't even ask somebody whether they are a citizen? Even the police in California, if you're stopped for some reason, cannot ask you if you're a citizen. It's illegal. That's lunacy. On the toll-free line, you're on the air. Hello.
 
@@ -1012,7 +1012,7 @@ Hillary Clinton, a big balloon going up over the weekend. Hillary Clinton talkin
 
 Healthcare, big debate ensuing and getting underway on Capitol Hill, and they're finally getting down to the real nitty gritty and the details of healthcare. And it's simple: can we afford it? Can we afford it? And the Democrats don't talk about the cost; they talk about mandates and lots of other things. Mandates really mean taxes, but they don't say that. Mandates sounds better, but it still comes out of your pocketbook or that of your employer, and ultimately of America's job pool.
 
-On the toll free line, you're on the air. Good morning.
+On the toll-free line, you're on the air. Good morning.
 
 [00:51:21] Caller 15 (Tony):  
 Good morning. This is Tony from Sacramento.
@@ -1153,7 +1153,7 @@ Okay. Oh yeah, I was just looking at my map. Do you remember what happened in 19
 Why didn't you answer the phone when I came to you? You thought it was another line, I guess.
 
 [00:58:54] Caller 17:  
-Yeah, I thought it was your toll free line, and I'm on the wildcard line. I thought.
+Yeah, I thought it was your toll-free line, and I'm on the wildcard line. I thought.
 
 [00:58:57] Art Bell:  
 Yeah, you are.
@@ -1845,7 +1845,7 @@ Well, that's another thing.
 [01:24:01] Art Bell:  
 Yes, it is. Thank you very much for the call. Are the ocean tides coming in heavier this morning? Is there an unusual amount of pressure? Do you feel it building in you? Go out and look at the moon. Howl at the moon. It'll make you feel better. Go out and yell at the moon. Howl at the moon. It's big one up there this morning, and it's pressing on people. Can you feel it?
 
-On the toll free line, you're on the air. Good morning. Hello. No. On the wildcard line, you're on the air. Hello.
+On the toll-free line, you're on the air. Good morning. Hello. No. On the wildcard line, you're on the air. Hello.
 
 [01:24:42] Caller 25 (Mike):  
 Hello, Art.
@@ -2370,7 +2370,7 @@ No, well, the latest poll came out yesterday. I'm a news junkie like you, and it
 [01:44:23] Art Bell:  
 All right, thanks, Doc. Well, I don't know who I believe. I think it's going to be interesting to see how they handle this. The president plans to, I believe, claim some kind of immunity from this, and it is an interesting issue. That is to say, whether a president in office for whenever the deed was committed ought to be able to be sued, or whether it should wait until after he leaves office.
 
-Toll free line, you're on the air. Good morning.
+Toll-free line, you're on the air. Good morning.
 
 [01:46:49] Caller 32 (Ed):  
 Yeah, Mr. Bell.

@@ -1844,7 +1844,7 @@ Yes.
 So yeah, I mean, there is a management of this.
 
 [02:19:10] Art Bell:  
-Okay, first time caller line. You're on the air with Doctor Hawkes. Hi.
+Okay, first-time caller line. You're on the air with Doctor Hawkes. Hi.
 
 [02:19:15] Caller 3 (Corey):  
 Hi, Doctor Hawkes. My name's Corey. I'm calling from Birmingham, Alabama.
@@ -1928,7 +1928,7 @@ Yes.
 Whatever you want to call it, so that a healer develops and deepens all the time.
 
 [02:27:57] Art Bell:  
-All right, back to the lines. First time caller line. You're on the air with Doctor Hawkes. Hi.
+All right, back to the lines. First-time caller line. You're on the air with Doctor Hawkes. Hi.
 
 [02:28:03] Caller 5 (Terry):  
 Hey, Art. Hey, Joyce.
@@ -2195,7 +2195,7 @@ I'd almost bet money it comes from the Ryukyu Islands. All right, had you heard 
 Not that particular one, but the working with chi or with ki is common to many of the martial arts systems, and it is again the flow of energy and clearing of energy through the body, which I learned a different way, but yeah, it works. Certainly works.
 
 [02:41:11] Art Bell:  
-All right, first time caller line. You're on the air with Doctor Joyce Hawkes. Hi.
+All right, first-time caller line. You're on the air with Doctor Joyce Hawkes. Hi.
 
 [02:41:17] Caller 10 (Joan):  
 Hi. This is Joan from Omaha, Nebraska.

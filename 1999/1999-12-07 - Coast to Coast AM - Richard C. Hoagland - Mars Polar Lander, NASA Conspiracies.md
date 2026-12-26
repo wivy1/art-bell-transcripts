@@ -1223,7 +1223,7 @@ All right,
 Is all part of the bigger picture. Obviously, we got to do more programs on this as we get this data up and the documentation out there because this is a key thread to explore. Who has been doing what in terms of our history and manipulating a lot of honest people for their own secret hidden agenda, and for how long?
 
 [01:46:05] Art Bell:  
-All right, to the phones as promised. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
+All right, to the phones as promised. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
 
 [01:46:12] Caller 1:  
 Good morning, Art. Good morning, Richard.
@@ -1730,7 +1730,7 @@ I'm going to really introduce you to somebody, Richard. I had somebody at the ho
 Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
 
 [02:11:00] Art Bell:  
-All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
+All right. First-time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [02:11:05] Caller 7 (Ray):  
 Hi, Art. Hi, Rich.

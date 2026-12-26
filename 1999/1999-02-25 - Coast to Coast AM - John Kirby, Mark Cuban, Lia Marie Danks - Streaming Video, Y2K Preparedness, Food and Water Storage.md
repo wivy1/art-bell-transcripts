@@ -5,7 +5,7 @@
 **Topics:** Streaming Video, Y2K Preparedness, Food and Water Storage  
 
 [00:01:09] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:52] Art Bell:  
 It certainly is. In a moment, we're diving right back into Y2K. Lia Danks is here, and she's going to give you something we've never had before - a woman's perspective on what Y2K is all about. She's author of the book Building Your Ark, Your Personal Survival Guide to the Year 2000 Crisis. So, as you can imagine, you're about to go for quite a ride. That's coming up shortly. Listen, for those of you in Chicago that just joined, we are blasting off with a brand new technology tonight. And not only can you now hear me, but you can see me do the show with motion. That's right, kind of like TV, but not quite yet. This is the latest, latest, latest technology from Intel. We had John Kirby, the Internet Video Program Manager from Intel, here last hour, and we had Mark Cuban, President and Co-founder of `Broadcast.com`, and tonight, right now, we are unveiling this new technology so you can actually see me do the program. All you've got to do to get in on this is go to my website `www.artbell.com` and click on download a G2. Now it's absolutely free. It won't cost you a penny. Free, free, free. And then once you've got that in your computer, you come back again to my website, click on what does it say? Probably says something like a streaming video. Click on that, and you'll go to the page. You click on watch or whatever it is it says there, and poof, there I'm going to be. It is it's astounding, and we've been working on it for a very long time. Technically, I want to thank `Broadcast.com`, who's had a first flight engineer here. In fact, I should give his name. I really should give his name. Patrick Seaman has been here from `Broadcast.com`, patiently waiting through the miles of wires that I've got, in order to install all of this brand new technology. So if you want to see it, I'm telling you, get up there and get G2. It's free, free, no charge, and then you can even watch for free. That is, unless the government gets in our way and decides they're going to charge for the internet. All right. Anyway, we're off into the frightening world. It is a frightening world too, because it's the unknown. Of Y2K in a moment with Lia Danks. I wonder what a woman's perspective is. It's very likely going to be a little different than a man's. Anyway, we're about to find out. Well, there are thousands of you out there by now, and the numbers are going up fast. Accessing my video feed, which carries audio with it, and so you will be seeing me with this weird little cup with a straw in it. Well, you see, I wear a headset, and I drink coffee while I'm on the air. I drink coffee and I smoke cigarettes too, by the way. And so, don't write to me about smoking cigarettes. I don't want to hear it. Anyway, I have a straw in my cup because obviously one cannot put a cup to their mouth when they have a microphone sitting one inch away from it. That's why I'm doing that. In case you're wondering, visually, it's visual. Now, in a moment, Lia Danks.
@@ -259,7 +259,7 @@ Yeah. Yeah. And so you know, at least they're doing that. There, in my opinion, 
 As you know, or must know, there are many states now that are beginning to mobilize their own military at the state level, the National Guard. So that is going on. All right, Lia, hold on. This is going to be an interesting night because Lia really is here to tell you how to prepare. And we're going to address people in the city, people in the country. We're going to try and talk about as many of you as we can. So if you want to know what to do about 2,000, stay right where you are.
 
 [00:20:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:53] Art Bell:  
 Once again, here I am, and again, everybody, we have live video running, streaming on the internet right now, and you can see it. Just go to my website, download the G2 player, and take a look. What can I say? It's free. You've got a computer. It's free. Now, in the first couple of days or the first few days of this, remember we're doing something entirely new, and we may change things. We may make adjustments. So, sort of bear with us. We're this is experiment, brand new technology, and we may make changes as we go along. So, kind of bear with us. Lia Danks is in Arkansas. Lia Danks has a website that you can look at. Lia Danks has a book that you can buy, and all of it you can see on my website. She is author of the book "Building Your Ark: Your Personal Survival Guide to the Year 2000 Crisis." And here she is again. Hi, Lia.
@@ -637,7 +637,7 @@ Well, you know, I'm addicted to my electronics. I love my VCRs and my God knows 
 All right, we'll talk more about that when we come back. Lia Danks is my guest. I expect you would want to see her website. Well, we've got a link to it. Just go to my website `www.artbell.com`. Go on down the web page until you see the name Lia Danks and click on her website. Her book is Building Your Ark, Your Personal Survival Guide to the Year 2000 Crisis, and you're going to hear a lot of valuable tips tonight. By the way, to get a copy of this program, which might keep you afloat, you can call 1-800-917-4278. But most of all, when you go to my site tonight, get G2 and watch our video. We'll be right back.
 
 [00:39:35] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:19] Art Bell:  
 This is the best phasing I've ever heard done, ever by anybody anywhere anytime. Robert Sampler, thank you. You're a guy who really knows what he's doing. My guest is Lia Danks. We're talking about Y2K and what you can do to get ready for it, and I've got a pretty provocative fax that I'm going to try and answer, and I'm going to get Lia to answer when we get back in just a moment. Stay right where you are. Back to Lia Danks, who has written a book which you might well get hold of called "Building Your Ark: Your Personal Survival Guide to the Year 2000 Crisis." All right, this is actually addressed to me, Lia, but I'm going to let you tackle it too. It says, "Art, what are you going to say to your listeners when the substitute brown stuff here doesn't hit the fan on January 1st, 2000?" You know, I'm open-minded to this situation, but suppose everything's okay. You got people listening to you and might spend their last dime on MREs and such for nothing. I would think your guest book better make its million by the first of January because if everything turns out okay, the book is just wasted pulp. Dave in Houston, Texas. What do you say to that?
@@ -1393,7 +1393,7 @@ Okay.
 All right, Lia Danks is my guest. If you want to know more, there's a link on my website to Lia's. Take a look there. You can also go to `amazon.com` through my website by clicking on Lia's name and go get her book. It sounds like it's good sound advice. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:16:47] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:17:25] Art Bell:  
 My guest is Lia Danks. We're talking about Y2K. All right, here we go. Once again, here is Lia Danks. And Lia, we're going to go to the phones and let the average people out there ask you questions that I obviously have not yet asked. How's that?
@@ -1402,7 +1402,7 @@ My guest is Lia Danks. We're talking about Y2K. All right, here we go. Once agai
 Fine.
 
 [01:17:46] Art Bell:  
-Okay, here they come. First time caller line. You're on the air with Lia Danks. Good morning. Hello.
+Okay, here they come. First-time caller line. You're on the air with Lia Danks. Good morning. Hello.
 
 [01:17:53] Caller 1:  
 Hello, Lia.
@@ -1459,7 +1459,7 @@ Yeah, yeah, I'm asking you more or less like as far as you know the population n
 You're really confusing me, sir. Do you have-
 
 [01:19:12] Ross Mitchell (recording):  
-First time callers call area 702-727-1222.
+First-time callers call area 702-727-1222.
 
 [01:19:17] Lia Marie Danks:  
 In the city? Right.
@@ -1837,7 +1837,7 @@ Well, the computer chip problem, the embedded chip problem, concerns me more tha
 Me too, Lia. Stay right there. We'll be right back. Lia Danks is here, and she's giving practical advice to people who are concerned about Y2K and want to prepare for it. Want to do at least the basics. Nobody's going wild. Nobody's going out buying fatigues and boots and all the rest of it. But if you want to do a few basic things to get ready, then Lia Danks is the guest for you. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:35:27] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:36:11] Art Bell:  
 Let me tell you what I think. All right, I think you should be very thankful for people like Lia Danks, Gary North, Ed Yourdon, Dr. Yardeni, the Senate people that have been speaking up. Whether or not something happens, if it doesn't happen, then all of us can stand the catcalls. I'm sure I certainly can. If it does, then I guess I'm just thankful that we were able to reach the people that we were able to reach, because they'll reach out and help others. Hopefully, so I think people like Lia Danks and others who are speaking out on this issue are courageous and don't deserve catcalls because it might not happen. But people will be as people will be, I suppose. And you know something - the people that you've got to really watch out for the most are probably the scoffers, the ones who now get angry when they hear this, or they think people are just trying to rip them in some way when they're talking about preparation. Those are going to be the most dangerous people out there if it really happens. Otherwise, they'll just be the "I told you so" types, which, as I said, no problem. I can absorb that because I know it might not happen. All I can tell you is that with the investigation I've done privately, not based on what Gary North said, but based on the fact that he said it, I set out and did my own little investigation, my personal investigation, as best I could. And the answer I came up with is that something is going to happen. That's my personal answer. I'm not preaching to you. I'm just telling you what I found out. And I would invite you to do your own investigation. It's the best thing you can do. Go to your bank. Ask your bank. Kind of get somebody at the bank off on the side and ask them. Go to your power company and ask them. Go to your gas company and ask them. Do your own little investigation. Talk to people who probably know what they're talking about in these areas. Telecommunications. Now, there's one we haven't even covered yet. So Lia Danks will be right back. Stay right where you are. By the way, we're going to tell you how to get her book in a moment. Let me tell you.
@@ -1908,7 +1908,7 @@ Nor do I. I just I wish somebody could. It really is a problem, and it's one tha
 I hope somebody has some information on this because that's a major concern to me. You take out 20% of the country's most critical electrical systems, and how do you make it up?
 
 [01:42:27] Art Bell:  
-I don't know. First time caller line, you're on the air with Lia Danks. Hi.
+I don't know. First-time caller line, you're on the air with Lia Danks. Hi.
 
 [01:42:32] Caller 6 (Tina):  
 Hi, this is Tina from Fairbanks, Alaska.
@@ -2304,7 +2304,7 @@ You bet.
 Stay right where you are. Lia Danks is my guest. Her book is available at 1-888-240-9074. If you want a copy of this program, it's 1-800-917-4278. We'll be right back.
 
 [01:56:57] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255.
 
 [01:57:47] Art Bell:  
 Good morning, everybody. Lia Danks is here. And this, of course, is Neil Diamond. And I'll tell you something. If you were in one of those countries that he's singing about right now, you had a chance to come to America, you'd be here and you wouldn't look back. There's only one way you can know that's right. And that's to travel. I plan on it before the first of the year. God, I love this song. It is. It would be interesting to see if we can hold on to it, huh? Now, here's an interesting note from Sean and Richard in St. Petersburg, Florida. Now that we see your streaming video, my coworker and myself cannot help but wonder if you've planted your tobacco crop yet. As Y2K looms ever so close, from the looks of it, that must be your top priority. Sean and Richard, you're absolutely correct. Have I planted my- No. Tobacco does not really grow well in the desert. I will lay in a supply, and then after my supply is gone, I will simply go mad. I will go mad. I will go out and pillage until I find cigarettes. You know, while in one way I'm joking, in another way I'm not. Smokers, you know what I mean. Lia, oh, welcome back.
@@ -2394,7 +2394,7 @@ But it turns out we have 24 of them in orbit.
 Well, yes, it does. We do, but there also there are some Y2K issues with those orbiting atomic clocks.
 
 [02:03:56] Caller 9 (Guy):  
-That's the problem. Is all of the communications infrastructure in this country is based off of, you know, is based off of this timing. And if the timing starts going away in 24 hours, you don't have a long distance network. You don't have a phone system that works.
+That's the problem. Is all of the communications infrastructure in this country is based off of, you know, is based off of this timing. And if the timing starts going away in 24 hours, you don't have a long-distance network. You don't have a phone system that works.
 
 [02:04:10] Art Bell:  
 I know. I know.
@@ -2568,7 +2568,7 @@ Hi, Rob.
 I'm actually a systems engineer. I design telephone equipment and software. And one of the things which we work with is the fact that we're fairly certain there are going to be interruptions in service. One question I have is, I have relatives on the other coast or Midwest, and trying to figure out a reliable means of communication other than the telephone systems simply because there's going to be a lot of interruptions in that and a lot of incompletion of calls.
 
 [02:10:37] Art Bell:  
-Well, ham radio, ham radio, even CB, but mostly ham radio, shortwave, will be a long distance communication link.
+Well, ham radio, ham radio, even CB, but mostly ham radio, shortwave, will be a long-distance communication link.
 
 [02:10:47] Caller 11 (Rob Allen):  
 How long does that take for certification? That
@@ -2706,7 +2706,7 @@ Okay. Thank you.
 Okay. Take care, and Lia, hold on. We'll be right back.
 
 [02:18:00] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:18:47] Art Bell:  
 What I think everybody is trying to do is to walk a very fine line between instilling a little bit of fear in you and getting you to begin to prepare and recognize that that might be a good thing to do, but not panic you. And that is, in fact, the most efficient way for you to operate. Have a little bit of motivating fear, don't panic. Simply start to do the right things. If you do that and you can help a neighbor, then we might all get through it, if in fact it happens. And I just don't know what else to say. Lia Danks does. She's got quite a bit of information for you, and we'll continue in that vein in a moment. I'm Art Bell. This is Coast to Coast AM. This is interesting. This is a fax that I just received, Lia. It's from Bill in San Diego, who loves the video streaming, but goes on to say, the Fed is stockpiling cash for Y2K panic. They are now talking about an extra $200 billion in cash in anticipation of year-end bank withdrawals by Americans concerned about the year 2000 problem. But Fed Chairman Alan Greenspan says people should feel safe leaving their money in financial institutions. The most sensible thing to do is leave it where it is. He told the Senate Banking Committee on Tuesday. There's almost no conceivable way that computers will break down. Records of people's savings accounts would disappear. No conceivable way that would happen, he says.
@@ -2763,7 +2763,7 @@ That's right.
 And everybody agrees that it does. And as soon as somebody says the king has no clothes, then it all starts toppling, and that's what they're trying desperately to prevent because the other scenario is too horrible to contemplate. So if you were in that position, you'd do the same thing.
 
 [02:22:11] Art Bell:  
-You bet. First time caller line. You're on the air with Lia Danks and Art Bell. Good morning.
+You bet. First-time caller line. You're on the air with Lia Danks and Art Bell. Good morning.
 
 [02:22:15] Caller 13:  
 Good morning.
@@ -3126,7 +3126,7 @@ And another, you know, he mentioned another valuable resource, and that is the U
 There's a lot of very clever people out there, and I think if we can get, you know, via the internet especially people to exchanging and talking about these things, a lot of people can come up with some good ideas.
 
 [02:38:28] Art Bell:  
-Good point. First time caller line. I think you're going to be the last one. You're on the air with Lia Danks. Hi.
+Good point. First-time caller line. I think you're going to be the last one. You're on the air with Lia Danks. Hi.
 
 [02:38:33] Caller 18:  
 Yes, Art.

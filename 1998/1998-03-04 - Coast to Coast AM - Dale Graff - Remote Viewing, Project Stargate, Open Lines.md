@@ -527,10 +527,10 @@ But I did get a couple people show up that heard it at five o'clock in the morni
 I'm the first ever repeat. Oh yeah, the late broadcast.
 
 [00:38:39] Caller 6 (Ron):  
-That's right. All right. Well, listen, long time listener, sir, and listen while I work every night. So.
+That's right. All right. Well, listen, long-time listener, sir, and listen while I work every night. So.
 
 [00:38:44] Art Bell:  
-All right. Well, generally, I found thank you talk radio makes whatever you're doing go faster. I don't know what I'd do without talk radio. Driving at night, I-that's when I listen. When I drive, and I love driving. And I think I'm a nocturnal human being. You know, all these years of doing this shift, I don't like driving during the day. I want to drive at night. Oh, give me night any day compared to the daytime. Maybe I'm-you think I might be mutating? Geez, there's a thought. After all these years, maybe I'm mutating into some sort of nocturnal, half-feral human being. First time caller line, you're on the air. Good morning.
+All right. Well, generally, I found thank you talk radio makes whatever you're doing go faster. I don't know what I'd do without talk radio. Driving at night, I-that's when I listen. When I drive, and I love driving. And I think I'm a nocturnal human being. You know, all these years of doing this shift, I don't like driving during the day. I want to drive at night. Oh, give me night any day compared to the daytime. Maybe I'm-you think I might be mutating? Geez, there's a thought. After all these years, maybe I'm mutating into some sort of nocturnal, half-feral human being. First-time caller line, you're on the air. Good morning.
 
 [00:39:30] Caller 7 (Diogenes):  
 Good morning.
@@ -2021,7 +2021,7 @@ The Russians did many of that of those sorts of experiments. Videotaped many of 
 Yeah, and I've seen some of those. I believe some of them can be attributable to static electricity that's generated in the nearby vicinity, particularly when people get very excited. The controls are not very good in some of the video demonstrations that I've seen come out of Russia. On the other hand, I've also been aware of reports where the controls did seem to be reasonably good, where they were able to achieve results and suggested a mental interaction with a device like some kind of photographic emulsion or some object. So there there is that possibility that they were able to do that sort of thing.
 
 [02:44:48] Art Bell:  
-My God, we live in a remarkable world. We really do. First time caller line, you're on the air with Dale Graff. Hi.
+My God, we live in a remarkable world. We really do. First-time caller line, you're on the air with Dale Graff. Hi.
 
 [02:44:54] Caller 13 (Frank):  
 Hi, Art.
@@ -2207,7 +2207,7 @@ All right.
 I wouldn't say grain of salt, but you have to be a little careful with it because you can find other people that have an optimistic outlook, and you're not going to get anything like that. So I would suggest, if anything, one would pool results from people that have a track record in precognitive stuff. That would be the best approach, not to rely on any single individual, but to go to other a variety of people and see what the consensus is.
 
 [02:57:50] Art Bell:  
-All right. Grain of thought, folks. First time caller line, you're on the air with Dale Graff. Top of the morning. Where are you, please?
+All right. Grain of thought, folks. First-time caller line, you're on the air with Dale Graff. Top of the morning. Where are you, please?
 
 [02:57:56] Caller 15:  
 Concord, California.
@@ -2390,7 +2390,7 @@ Well, here would be my advice to you, Dale. See if you concur. If you were to go
 Yeah, because what's going to happen is you're going to end up being a suspect. Even if you are correct, that's happened. There was a case in Los Angeles some years ago where a woman was locked up because she perceived the details of a murder, which turned to be true. Really. Best approach, I think, is to keep a good track record and make sure you work with other people so you can verify the results, and prepare a track record. And when you get the stuff documented, then you might want to contact some other group. But it might be best initially for you to have some kind of buffer between you and the police officers until you get comfortable and have confidence in one another. So my recommendation is, yeah, proceed, but be very, very cautious, and also do other projects, not just the law enforcement type thing. Do some simple verification tasks too.
 
 [03:09:06] Art Bell:  
-All right, first time caller line. You're on the air with Dale Graff and Art Bell. Hello.
+All right, first-time caller line. You're on the air with Dale Graff and Art Bell. Hello.
 
 [03:09:11] Caller 19 (Andrea):  
 Yes. Good evening, Art.
@@ -2462,7 +2462,7 @@ Dale E. Graff has authored "Tracks in the Psychic Wilderness." That's a great ti
 All right, I'm here.
 
 [03:17:03] Art Bell:  
-Here we go. First time caller line. You're on the air with Art Bell and Dale Graff. Good morning.
+Here we go. First-time caller line. You're on the air with Art Bell and Dale Graff. Good morning.
 
 [03:17:08] Caller 20:  
 Hi. I kind of had a question. I'm a little bit late for the subject, but my grandfather was in one of the LSD experimental groups.

@@ -1526,7 +1526,7 @@ Mhm.
 That's why I want people to describe these things to me, because I know exactly. No, I don't know what I saw, but I can describe what I saw.
 
 [01:42:11] Caller 19 (Plasmon Polariton):  
-All right, it's so good to have you back. I'm a long time listener, and I've got one comment I'd like to make about how you're pioneering a new way of delivery. I mean, I know a lot of people have done online streaming, but the way you're doing it, I think, is kind of pioneering. And the one drawback that I see in this plan is that people got to pay a lot for bandwidth, and that's not your fault. That's the way bandwidth costs in the United States, and should.
+All right, it's so good to have you back. I'm a long-time listener, and I've got one comment I'd like to make about how you're pioneering a new way of delivery. I mean, I know a lot of people have done online streaming, but the way you're doing it, I think, is kind of pioneering. And the one drawback that I see in this plan is that people got to pay a lot for bandwidth, and that's not your fault. That's the way bandwidth costs in the United States, and should.
 
 [01:42:37] Art Bell:  
 Yeah, but you know what? You know what?

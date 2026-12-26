@@ -143,7 +143,7 @@ Have you been studying under Richard C. Hoagland?
 No, I haven't. So my last thought is, and then I'll hang up. Is that with a plane crashing into the Pentagon, what is the thought form that went into the grid or the dodecahedron of the planet?
 
 [00:17:06] Art Bell:  
-All right, or the collective consciousness of the planet. I don't know. It certainly was a really, really, really major event, wasn't it? So I'm not surprised that it created the spike it did in the graph on September 11th. Not surprised one bit. Okay, first time caller line, you are on the air now. Hello.
+All right, or the collective consciousness of the planet. I don't know. It certainly was a really, really, really major event, wasn't it? So I'm not surprised that it created the spike it did in the graph on September 11th. Not surprised one bit. Okay, first-time caller line, you are on the air now. Hello.
 
 [00:17:33] Caller 4 (Damian):  
 Hello. Oh yes, I got it. Hey, oh hold on, let me turn off my radio, okay?
@@ -209,7 +209,7 @@ Well, okay, I'll accept that. But again, you know, just on the basis of one pred
 Haunts me, haunts me. This is Coast to Coast AM.
 
 [00:20:18] Art Bell:  
-Right, here we go once again into the night. First time caller line, you're on the air. Hello. Hello. Yes, yes.
+Right, here we go once again into the night. First-time caller line, you're on the air. Hello. Hello. Yes, yes.
 
 [00:20:26] Caller 5:  
 I'm loving the show.
@@ -1589,7 +1589,7 @@ Okay, but the phone number which most people will use is 818-783-2995. Or `qep@m
 I'm ready.
 
 [01:37:21] Art Bell:  
-All right, let's see what's out there, and it could be anything. First time caller line, you're on the air with Evelyn Paglini. Hello.
+All right, let's see what's out there, and it could be anything. First-time caller line, you're on the air with Evelyn Paglini. Hello.
 
 [01:37:27] Caller 12:  
 Hello.
@@ -1790,7 +1790,7 @@ Well, that's that. I that's part of the reincarnation thing and our choice. I th
 My father told me I came in with a sword in my hand.
 
 [01:48:25] Art Bell:  
-Yeah, I think you did. As I listen to you, I think that's right. First time caller line, you're on the air with Doctor Paglini. Hello.
+Yeah, I think you did. As I listen to you, I think that's right. First-time caller line, you're on the air with Doctor Paglini. Hello.
 
 [01:48:31] Caller 16:  
 Yeah, I was wondering what backgrounds are your teachings from?
@@ -2189,7 +2189,7 @@ Sure.
 Then you're going to call in the elements of air, fire, earth, and water. All of those are tools to assist you in manifesting or bringing into the physical plane that which you desire. So it's an assistant.
 
 [02:06:52] Art Bell:  
-Mm-hmm. All right. That's a good square answer to the question. First time caller line. You're on the air with Doctor Paglini. Hello.
+Mm-hmm. All right. That's a good square answer to the question. First-time caller line. You're on the air with Doctor Paglini. Hello.
 
 [02:07:00] Caller 22:  
 Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very, very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
@@ -2420,7 +2420,7 @@ And it would take you probably a good 10 years in order to understand the call. 
 Okay.
 
 [02:20:38] Art Bell:  
-All right. Thank you very much. All right, thank you. First time caller line, you're on the air with Dr. Paglini. Hello.
+All right. Thank you very much. All right, thank you. First-time caller line, you're on the air with Dr. Paglini. Hello.
 
 [02:20:45] Caller 26:  
 Hello.
@@ -2552,7 +2552,7 @@ And oh, three days-about two or three days before the attack-I felt like I just 
 No, I was not. Unfortunately, wasn't me.
 
 [02:26:28] Art Bell:  
-Okay. Well, there you go. Anyway, we're running short on time. First time caller line, you're on the air with Doctor Paglini.
+Okay. Well, there you go. Anyway, we're running short on time. First-time caller line, you're on the air with Doctor Paglini.
 
 [02:26:34] Caller 30 (Ryan):  
 Hi, my name is Ryan. I'm calling from Concord, North Carolina.

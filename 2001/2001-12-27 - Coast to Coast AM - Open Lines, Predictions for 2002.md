@@ -13,7 +13,7 @@ Let us now review some more of those predictions made last year. We got up to nu
 All right, we're about to get underway with your predictions, and you know what? Of the 18 predictions that I have thus far reviewed, you think about this a little bit. These are not just 50-50 calls; these are specific predictions. And so, out of 18, how many dings do we have? One, two, three, four, five, six, seven. We have seven dings for random predictions out of eighteen. Maybe, maybe you folks are becoming somewhat more psychic. Maybe those who are out there claiming that the general populace is becoming more psychic generally are correct. Now, I admit it's an early sample, and we could go downhill quickly, but that's pretty good. Out of eighteen, that's actually astounding.
 
 [00:24:20] Art Bell:  
-Just a little more on that plane. Again, thanks to Fast Blast, I'm hearing the plane was found near Lake Berryessa. Now, the person who Fast Blasted said the guy isn't talking. Call his lawyer. The guy is Clary, and I don't know if he's talking or not. But it looks like it turned out okay. I mean, nobody's saying anybody got hurt. So, anyway, reading the story here, it says his mistake was leaving the throttle forward, and when he turned the propeller to try to start it, as the throttle was forward, it sure enough started and took off. It's my fault, he said. Clary and his son get this chased the airplane north in their minivan until, quote, "We just lost sight of it," said Paul Clary IV. They were able to keep it in sight for no longer than five or ten minutes. The younger Clary said, "It's a disaster." They think it likely reached 5,000 feet based on the amount of fuel in its tank. It could have gone for two hours. Now I don't know the distances involved here to Lake Berryessa if that's really where it is. That's absolutely amazing. Now, leave it to me to note something like this, but you know we're all worried about terrorism in this country, right? And if this guy's plane flying in the blind, truly no human being at its controls whatsoever, was an hour or two in the air, and our military and our civilian people, and nobody could find it. Well, you see where I'm going, right? If a plane, a small plane, was really wanting to do something awful, it looks to me like they could do it. I mean, this was a big yellow plane that everybody was looking for because it didn't have a pilot, and they couldn't find it. So, what would happen if a small plane was bent on doing something awful? I'm sure the FAA is thinking a lot about that one, and should be. Anyway, here we go. Prediction time. First time caller line. You are on the air. Hello.
+Just a little more on that plane. Again, thanks to Fast Blast, I'm hearing the plane was found near Lake Berryessa. Now, the person who Fast Blasted said the guy isn't talking. Call his lawyer. The guy is Clary, and I don't know if he's talking or not. But it looks like it turned out okay. I mean, nobody's saying anybody got hurt. So, anyway, reading the story here, it says his mistake was leaving the throttle forward, and when he turned the propeller to try to start it, as the throttle was forward, it sure enough started and took off. It's my fault, he said. Clary and his son get this chased the airplane north in their minivan until, quote, "We just lost sight of it," said Paul Clary IV. They were able to keep it in sight for no longer than five or ten minutes. The younger Clary said, "It's a disaster." They think it likely reached 5,000 feet based on the amount of fuel in its tank. It could have gone for two hours. Now I don't know the distances involved here to Lake Berryessa if that's really where it is. That's absolutely amazing. Now, leave it to me to note something like this, but you know we're all worried about terrorism in this country, right? And if this guy's plane flying in the blind, truly no human being at its controls whatsoever, was an hour or two in the air, and our military and our civilian people, and nobody could find it. Well, you see where I'm going, right? If a plane, a small plane, was really wanting to do something awful, it looks to me like they could do it. I mean, this was a big yellow plane that everybody was looking for because it didn't have a pilot, and they couldn't find it. So, what would happen if a small plane was bent on doing something awful? I'm sure the FAA is thinking a lot about that one, and should be. Anyway, here we go. Prediction time. First-time caller line. You are on the air. Hello.
 
 [00:26:43] Caller 1 (Broadway Bob):  
 Hey, Art.
@@ -25,7 +25,7 @@ Hey, yes.
 Hey, it's Broadway Bob from Morgantown, West Virginia. How you doing tonight?
 
 [00:26:47] Art Bell:  
-I'm all right. First time caller, huh?
+I'm all right. First-time caller, huh?
 
 [00:26:49] Caller 1 (Broadway Bob):  
 Yes, sir.
@@ -319,7 +319,7 @@ Whew. So all that would be done on a board?
 Yeah, a chip with all these diodes as needles embedded in a matrix.
 
 [00:37:20] Art Bell:  
-All right. Well, all right. I'll accept your prediction, and we'll see if it is demonstrated to me or not. That's a very, very minuscule amount of power, but it is power. Yeah, I've heard of that before. Diodes upon diodes, zillions of diodes, and it would make sense. It would make some sense. It might make more sense if it was orbiting Earth. Remember the great experiment NASA had with their tether, which, by the way, blew off the connection point because there was so much more current than expected. There's really something to be said about power in space. And the big question is how to get it back here. That's the problem. Motion is power, absolutely, and a motion and two bodies, two large bodies moving about each other, generate a very great deal of power, or are able to receive a great deal of power. It depends on how you think about it, I suppose. On the first time caller line, you are on the air. Hello.
+All right. Well, all right. I'll accept your prediction, and we'll see if it is demonstrated to me or not. That's a very, very minuscule amount of power, but it is power. Yeah, I've heard of that before. Diodes upon diodes, zillions of diodes, and it would make sense. It would make some sense. It might make more sense if it was orbiting Earth. Remember the great experiment NASA had with their tether, which, by the way, blew off the connection point because there was so much more current than expected. There's really something to be said about power in space. And the big question is how to get it back here. That's the problem. Motion is power, absolutely, and a motion and two bodies, two large bodies moving about each other, generate a very great deal of power, or are able to receive a great deal of power. It depends on how you think about it, I suppose. On the first-time caller line, you are on the air. Hello.
 
 [00:38:32] Caller 5:  
 Yeah. Hi.
@@ -427,7 +427,7 @@ You know, okay, I have registered your prediction and I would like to think that
 We are predicting, allowing you to make predictions for this coming year. It'll be here very quickly. Now it's the only opportunity you have to make numbered, recorded, saved, protected predictions that will be reviewed next year at this time. So all of that continues in a moment.
 
 [00:46:28] Art Bell:  
-All right, back now to the predictive powers of my audience. Now, I was thinking about this a little bit earlier. It may well be that my audience, all of you, because of the fact that you listen to this kind of program, you're probably more in tune with yourself, your psychic self. At least that's certainly a strong possibility. So the predictions that you all make might have a higher average hit rate. So far, that's exactly what we're seeing. Let's see what's out there. First time caller line, you're on the air. Hello.
+All right, back now to the predictive powers of my audience. Now, I was thinking about this a little bit earlier. It may well be that my audience, all of you, because of the fact that you listen to this kind of program, you're probably more in tune with yourself, your psychic self. At least that's certainly a strong possibility. So the predictions that you all make might have a higher average hit rate. So far, that's exactly what we're seeing. Let's see what's out there. First-time caller line, you're on the air. Hello.
 
 [00:47:05] Caller 7 (Mark):  
 This is Mark in Boise, Idaho.
@@ -619,7 +619,7 @@ No, no, I can't take that either. This is a prediction for this coming year.
 Oh, I don't have anything for this year.
 
 [00:56:09] Art Bell:  
-Oh, you don't? No. All right. Well, I appreciate the call. Thank you. And you also have hum on your phone. ID cards within five years. Well, I'm sorry. I'm only doing predictions for the coming year. This is the short term. So, first time caller line. You're on the air.
+Oh, you don't? No. All right. Well, I appreciate the call. Thank you. And you also have hum on your phone. ID cards within five years. Well, I'm sorry. I'm only doing predictions for the coming year. This is the short term. So, first-time caller line. You're on the air.
 
 [00:56:31] Caller 11 (Al):  
 Hi. Hello.
@@ -799,7 +799,7 @@ All right. Well, listen. Your prediction is a lot like the last one. I. That's v
 Most of the predictions we're getting are pretty dire, and the supposed good ones are really what happens when dire stuff occurs. You know, when a lot of really dire stuff happens, people rush to the churches. So a big spiritual revival is not out of the question. But think of what brings it on. I'm Art Bell. The predictions from all of you continue in a moment.
 
 [01:06:11] Art Bell:  
-Back now into the land of predictions, and actually, y'all are doing as well as some who predict for a living. But I'm not surprised at that. I mean, this audience you would expect to be you know a little bit above average when it comes to predictive ability, and so far, so good. Actually, every year a little better. First time caller line, you are on the air. Hi.
+Back now into the land of predictions, and actually, y'all are doing as well as some who predict for a living. But I'm not surprised at that. I mean, this audience you would expect to be you know a little bit above average when it comes to predictive ability, and so far, so good. Actually, every year a little better. First-time caller line, you are on the air. Hi.
 
 [01:06:38] Caller 14:  
 Hello.
@@ -1213,7 +1213,7 @@ Oh, that she doesn't sound well then, because she sounds more like a bird. A bir
 You're welcome, Art.
 
 [01:22:19] Art Bell:  
-Take care. Yeah, sorry about that. That was a dog, huh? Didn't sound too good. First time caller line on the air. Hello.
+Take care. Yeah, sorry about that. That was a dog, huh? Didn't sound too good. First-time caller line on the air. Hello.
 
 [01:22:28] Caller 19:  
 Hello.
@@ -1981,7 +1981,7 @@ You take care, sir. I'm Art Bell. Could he be right?
 You know, sometimes you're just kind of in a Layla mood. It's a whole thing, it's a Layla mood thing. This is such a great version of this, isn't it? Good morning, everybody. We're doing predictions.
 
 [02:10:41] Art Bell:  
-First time caller line, you're on the air. Hello. Hello. Hello.
+First-time caller line, you're on the air. Hello. Hello. Hello.
 
 [02:10:44] Caller 30:  
 No, I currently have one of the worst jobs in the world at this point. I'm a customer service manager for a major airline.
@@ -2413,7 +2413,7 @@ All right. I appreciate your call.
 All righty.
 
 [02:26:57] Art Bell:  
-Thank you. Who was it? Who I had on the other night? Who said that the people who flew the aircraft that participated in the 9/11 disaster flew right over a nuclear plant? And I believe that is accurate. They probably did fly right over a nuclear plant. Can you imagine? Maybe they didn't do it because they didn't know if it would work. Who knows? First time caller line. You're on the air. Hi.
+Thank you. Who was it? Who I had on the other night? Who said that the people who flew the aircraft that participated in the 9/11 disaster flew right over a nuclear plant? And I believe that is accurate. They probably did fly right over a nuclear plant. Can you imagine? Maybe they didn't do it because they didn't know if it would work. Who knows? First-time caller line. You're on the air. Hi.
 
 [02:27:28] Caller 35 (Dave):  
 Yeah. How are you doing? It's Dave. I'm somewhere's in between Terre Haute and Indianapolis. I'm a truck driver.
@@ -2626,7 +2626,7 @@ All right. Thank you.
 All right. Bye.
 
 [02:37:12] Art Bell:  
-That is prediction number officially number forty-three. Of course, he has had health problems, as you know. Wonder where he is. I suppose if you consider his health problems on the one hand, and in other words, he should probably be fairly sedentary anyway. They've probably got him hidden away, just reading books or something. He is ten times less visible than the normal vice president, and the normal vice president is barely visible. First time caller line, you're on the air.
+That is prediction number officially number forty-three. Of course, he has had health problems, as you know. Wonder where he is. I suppose if you consider his health problems on the one hand, and in other words, he should probably be fairly sedentary anyway. They've probably got him hidden away, just reading books or something. He is ten times less visible than the normal vice president, and the normal vice president is barely visible. First-time caller line, you're on the air.
 
 [02:37:51] Caller 38 (Blue Moon Rising):  
 Good morning, Art.
@@ -2890,7 +2890,7 @@ All right. Thank you.
 Thanks.
 
 [02:46:40] Art Bell:  
-Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air.
+Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air.
 
 [02:47:32] Caller 43 (Judy):  
 Hi. Let me. Hello.

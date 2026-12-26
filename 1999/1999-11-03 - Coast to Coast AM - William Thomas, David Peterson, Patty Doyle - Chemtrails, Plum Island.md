@@ -446,7 +446,7 @@ I hear you, Art, and I can only answer by saying, for myself and anyone else int
 Which I want to make everybody aware of. What is your book? Actually, you've got two. But
 
 [00:52:43] William Thomas:  
-I have two that are very germane to our discussion tonight. Scorched Earth talks about the bio-war experiments over America. Bringing the War Home talks about Gulf War illness, a very secret American program, a White House program. Make that to supply Saddam Hussein with germ weapons. It talks about the mycoplasma, which is now rampant in the population, and most importantly, gives a chapter on treatment, not only of the mycoplasma, but in these immune-defeating biowarfare agents and bringing the war home is available from my publisher through a toll free number. I urge people to pick it up and become aware. All
+I have two that are very germane to our discussion tonight. Scorched Earth talks about the bio-war experiments over America. Bringing the War Home talks about Gulf War illness, a very secret American program, a White House program. Make that to supply Saddam Hussein with germ weapons. It talks about the mycoplasma, which is now rampant in the population, and most importantly, gives a chapter on treatment, not only of the mycoplasma, but in these immune-defeating biowarfare agents and bringing the war home is available from my publisher through a toll-free number. I urge people to pick it up and become aware. All
 
 [00:53:26] Art Bell:  
 Right, I know we've got a link, `Amazon.com`. I'm sure has got them also.
@@ -819,7 +819,7 @@ All right, Will. We're gonna try. We should try to take some calls from the audi
 I'm very concerned as a journalist, and every time I go on air, Art, I say a little prayer that I speak not to frighten people, but to inform and alarm them. Yes, to the point of taking action. And I want to stress this very strongly tonight, Art. We are just about out of time. Your show talks constantly about the earth changes that are not coming, but are here now. That's right. Y2K is upon us. We are just about out of time. As someone said to me on the phone the other night, we better start taking this seriously. Get together in our families, as communities, raise hell with our elected officials, particularly at the local level, organize citizens' protests. I remind people that November 20th there will be an international protest on chemtrails, centering in New York City Times Square at the New York Times twelve noon. Go to your local media, particularly your television station. Organize chemtrail protests wherever you are located, and get together now and insist on media coverage and government accountability. Time is running out. All right.
 
 [01:26:55] Art Bell:  
-Again, I would like to say, anybody in the media, particularly in the media, obviously we want to get the word out. Part of you know, we never know whether what we're saying is completely true or some of it is not completely true. But the only way to get to it is to continue to investigate and get the mainstream media involved. So, if you're in the media and would like information from Will, you can email him at Wilco W I L C O at islandnet dot com. That's Wilco at islandnet dot com. Let's try a few calls here. First time caller line. You're on the air with William Thomas. Hello. Hello. Yes.
+Again, I would like to say, anybody in the media, particularly in the media, obviously we want to get the word out. Part of you know, we never know whether what we're saying is completely true or some of it is not completely true. But the only way to get to it is to continue to investigate and get the mainstream media involved. So, if you're in the media and would like information from Will, you can email him at Wilco W I L C O at islandnet dot com. That's Wilco at islandnet dot com. Let's try a few calls here. First-time caller line. You're on the air with William Thomas. Hello. Hello. Yes.
 
 [01:27:39] Caller 1:  
 Yes. Hello.
@@ -1175,7 +1175,7 @@ Okay, thank you.
 He's written an excellent book on Atlantis, and if I had my choice of bumper stickers, Art, it would be "It looks like Atlantis all over again."
 
 [01:55:17] Art Bell:  
-First time caller line, you're on the air with William Thomas and Art Bell.
+First-time caller line, you're on the air with William Thomas and Art Bell.
 
 [01:55:20] Art Bell:  
 Hello.
@@ -1262,7 +1262,7 @@ Yes, Dr. MacArthur said yes in 1970. Asked for $10 million, and it was given ove
 Well, it's always true. It's always true with flu or whatever comes along. It hits the young and the old the hardest. That's right. Always, right? That's right.
 
 [02:03:04] Art Bell:  
-All right. Back to the lines. First time caller line. You're on the air with Will Thomas. Hi.
+All right. Back to the lines. First-time caller line. You're on the air with Will Thomas. Hi.
 
 [02:03:09] Caller 10 (Gord):  
 Good day. Good day.

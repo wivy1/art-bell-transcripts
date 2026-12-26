@@ -766,7 +766,7 @@ All right, I am going to listen, Doctor. I'm going to get you copies of some ver
 I would I would absolutely love to see them.
 
 [01:22:37] Art Bell:  
-All right, good. On the toll free line, you're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
+All right, good. On the toll-free line, you're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
 
 [01:22:42] Caller 2:  
 I'm calling from Oregon.

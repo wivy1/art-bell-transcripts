@@ -932,7 +932,7 @@ Yes. Good evening. Is that better?
 Better.
 
 [01:53:50] Caller 2 (Sergio):  
-Yes. Good evening. Great subject. Long time listener to you. Very interesting subject tonight. I just want to ask your guest. Isn't it true that Russia, both Russia and the United States, both have the well in Russia is called the Dead Hand, which is the automatic retaliatory system. In case no one is alive, it will retaliate automatically.
+Yes. Good evening. Great subject. Long-time listener to you. Very interesting subject tonight. I just want to ask your guest. Isn't it true that Russia, both Russia and the United States, both have the well in Russia is called the Dead Hand, which is the automatic retaliatory system. In case no one is alive, it will retaliate automatically.
 
 [01:54:14] Art Bell:  
 Good question. Good, very good question.

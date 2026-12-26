@@ -761,7 +761,7 @@ Anyway, back now to Kevin Ryerson. Kevin, welcome.
 Thank you.
 
 [01:45:12] Art Bell:  
-And lots of people want to talk to you, so here we go. First time caller line, you're on the air with Kevin Ryerson. Good morning.
+And lots of people want to talk to you, so here we go. First-time caller line, you're on the air with Kevin Ryerson. Good morning.
 
 [01:45:18] Caller 5 (Dawson):  
 Ah, good morning.
@@ -1130,7 +1130,7 @@ Yes,
 Is a program that I'm doing with the organization of which I'm on the board of directors of. It's called the Intuition Network. Dr. Jeffrey Mishlove, who you had on the program, is president of that, and we are taking a group of people to Egypt in September, and that's with Power Places Tours, and that would be one of our global events. And people will have that opportunity to experience private time inside the Great Pyramid in the buried sarcophagus that we were speaking of before, and can explore what their own sensations would be. I'm personally taking a group to Scotland in the summer months, and we will be basing out of the Findhorn community, which to me is exciting, because I look at it because it's famous for its gardens, with its flowers that grew in winter. But I like to think of it as a community that its architecture was built by angels. And we're going to be going to megalithic sites very comparable to Stonehenge. As to the shop locally, I encourage people to really look for the resources in their own community. In my work with Shirley, one of the things that Shirley was most excited about of what now has become sort of like a new age icon was the Bodhi Tree in Los Angeles, which has now become a major resource community. And I encourage people to just look for what Buckminster Fuller called those trim tab in their own community. The trim tab is that little rudder that turned around the rudder that can bring around the whole ship of state. Just in Santa Rosa, California, I just made an appearance at a wonderful little store. It was called the Opened Heart, and the people there, for instance, are very, very dedicated to a lot of the principles that we're talking about in turning around. You know, some of the types of events that we're talking about, and trying to get people in touch with their inner resources.
 
 [02:07:09] Art Bell:  
-All right, and again, your email address. We should spell it for people in case they don't know how to spell your name. Your email address is Ryerson. That's R-Y-E-R-S-O-N at excite Dot com. Ryerson, R-Y-E-R-S-O-N at excite Dot com. All right, back to the phones we go. First time caller line, you're on the air with Kevin Ryerson and Art Bell. Hi.
+All right, and again, your email address. We should spell it for people in case they don't know how to spell your name. Your email address is Ryerson. That's R-Y-E-R-S-O-N at excite Dot com. Ryerson, R-Y-E-R-S-O-N at excite Dot com. All right, back to the phones we go. First-time caller line, you're on the air with Kevin Ryerson and Art Bell. Hi.
 
 [02:07:34] Caller 9:  
 Ah, good evening, Art and Kevin. Oh. First, don't hey, can you hear me?
@@ -1343,7 +1343,7 @@ That's Kevin Ryerson, folks. And the Age of Aquarius. Yep. Yes, it's on the way.
 You're listening to the Art Bell Show. Art Bell Show on Hot Talk 105.1.
 
 [02:21:40] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:22:23] Art Bell:  
 Certainly is. Good morning, everybody. Kind of a rough morning in a lot of ways. I don't know if you have the news on Richard Hoagland. He's had a massive heart attack in Miami. He's facing surgery this morning, and we'll keep you updated as best we can. But the situation is very serious. Well, I'll tell you, it's been a rough year or two. So many people that I know, so many people. We're going to do open lines for an hour. Anything you want to talk about is fair game. There's enough news, certainly. Passing of Joe, Stanley Kubrick gone. I guess nothing is sure but taxes and change and death. Or is that taxes and death? But that's all change, huh? We'll be right back. Stay right there.

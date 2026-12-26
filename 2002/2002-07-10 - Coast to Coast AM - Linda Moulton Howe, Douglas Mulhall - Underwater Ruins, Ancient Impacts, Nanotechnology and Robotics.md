@@ -1133,7 +1133,7 @@ I know, but I meant the predicted. You know what I meant.
 And I think that that day is rapidly coming, Art, and I also believe that the robots are around us everywhere. They just don't have hands, legs, and feet. They are here.
 
 [02:40:22] Art Bell:  
-Okay. All right. All right. Look, a lot of people want to talk to you, so we've got very little time. First time caller line, you're on the air with Douglas Mulhall. Hi.
+Okay. All right. All right. Look, a lot of people want to talk to you, so we've got very little time. First-time caller line, you're on the air with Douglas Mulhall. Hi.
 
 [02:40:30] Caller 2:  
 Oh, hey there, Douglas. Hello, Art. Hi. Hi. I had a couple of questions. My first one is, Douglas, I had a question. Is it true? This is what I heard. Is it true that only humans use 10% of their brain?
@@ -1274,7 +1274,7 @@ Well, here's my concern: we have a certain set of moral principles that we consi
 Yeah, and I think that's a great point, and I think that that's why it will be interesting to see if the enhanced human develops quickly enough, or if these machines will develop past our capacities and make those judgments for us.
 
 [02:49:25] Art Bell:  
-That'd be my bet. I'd be laying my money on that one. First time caller line, you're on the air with Douglas Mulhall. Hi.
+That'd be my bet. I'd be laying my money on that one. First-time caller line, you're on the air with Douglas Mulhall. Hi.
 
 [02:49:32] Caller 6:  
 Hello, Art. Hello, honored guest. I've been trying to call you for years and years, and I used to listen to you back in '92 up in Anchorage, Alaska. I'm currently in Crivitz, Wisconsin.

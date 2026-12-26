@@ -1212,7 +1212,7 @@ They don't trust us.
 But we have to trust them.
 
 [01:58:20] Art Bell:  
-Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first time caller line. You're on the air with Paul Stonehill. Where are you, please?
+Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first-time caller line. You're on the air with Paul Stonehill. Where are you, please?
 
 [01:58:33] Caller 1 (Paul):  
 Art. My name is Paul. I'm from Pomona.
@@ -1221,7 +1221,7 @@ Art. My name is Paul. I'm from Pomona.
 Hi, Paul.
 
 [01:58:37] Caller 1 (Paul):  
-First time caller. Yes, and I enjoy your show.
+First-time caller. Yes, and I enjoy your show.
 
 [01:58:41] Art Bell:  
 Thank you.
@@ -1419,7 +1419,7 @@ Yeah, it's quite a big reduction.
 Yes, thank you very much.
 
 [02:08:06] Art Bell:  
-All right, you're very welcome, and have a good morning. And I hope nothing he said was bad. First time caller line, you're on the air with Paul Stonehill. Hello.
+All right, you're very welcome, and have a good morning. And I hope nothing he said was bad. First-time caller line, you're on the air with Paul Stonehill. Hello.
 
 [02:08:16] Caller 4 (Dave):  
 Hi, Art. This is Dave from Waterbury, Connecticut.
@@ -1656,7 +1656,7 @@ Over things like gods.
 Absolutely, you're right. And as you know, as a direct result of with the so-called joint human expedition to Mars back in 1989, was you know crushed by whatever being is up there, whatever sentinel may be waiting out there.
 
 [02:25:03] Art Bell:  
-All right, first time caller line, you're on the air with Paul Stonehill. Hello.
+All right, first-time caller line, you're on the air with Paul Stonehill. Hello.
 
 [02:25:08] Caller 8 (David):  
 Hi, Art. Hi, Paul. This is David calling from Denver, Colorado.
@@ -1767,7 +1767,7 @@ All right, I've got a couple of things I really want to get on the air here. One
 
 Then I've got another article here. The looks like front page, Seattle Post-Intelligencer, and it's entitled "Nuclear Blob Grows at Hanford." That's right, nuclear blob grows at Hanford. So, in a moment, we will get to that report. How would you like to look and feel ten years younger in ten weeks? We already did that. Let's get to the report now.
 
-A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First time caller line, you're on the air. Hello.
+A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First-time caller line, you're on the air. Hello.
 
 [02:41:52] Caller 9 (Dave):  
 Yes, this is Dave from Orange Cove, California.
@@ -1971,7 +1971,7 @@ I've heard, yes, I certainly have heard that. Yes,
 No, I think that's probably the reason-the different actual centers in the brain.
 
 [02:49:03] Art Bell:  
-It's a point well made. Thank you very much, sir. And yes, if you listen to ABBA carefully, you've got to understand they're not Americans, for the most part. I don't think speak English, but they sing English flawlessly, absolutely, flawlessly. That's all there is to it. I've always been a big fan of girl harmony, and you know, a lot of girls in the ABBA group. First time caller line, you're on the air.
+It's a point well made. Thank you very much, sir. And yes, if you listen to ABBA carefully, you've got to understand they're not Americans, for the most part. I don't think speak English, but they sing English flawlessly, absolutely, flawlessly. That's all there is to it. I've always been a big fan of girl harmony, and you know, a lot of girls in the ABBA group. First-time caller line, you're on the air.
 
 [02:49:28] Caller 13 (Lance):  
 Hey, good morning, Art. How are you doing?

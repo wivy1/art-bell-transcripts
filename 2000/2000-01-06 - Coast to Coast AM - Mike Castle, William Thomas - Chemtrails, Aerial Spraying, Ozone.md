@@ -574,7 +574,7 @@ Yeah, I think I knew that, and there have been experiments, I think, even with c
 Yeah, I've heard that somewhere.
 
 [00:57:09] Art Bell:  
-Okay, first time caller line, you're on the air with Mike Castle and Art Bell. Hello.
+Okay, first-time caller line, you're on the air with Mike Castle and Art Bell. Hello.
 
 [00:57:15] Caller 2 (Mike):  
 Hi, Art. I'm Mike. Hello. I'm on. All right. Okay. Well, I live near Glacier Park, and all summer and even this week, a couple days ago, I've seen tens of contrails. Art, I sent you pictures. Anyway, maybe they. Hopefully, it's not the water supply. We have the largest freshwater lake west of the Mississippi, right here. And maybe we could. I mean, could we even track it? Maybe by the Air Force bases. There's Malmstrom Air Force Base. Maybe by the shipping, the receiving of these chemicals, they must have to buy lots of them.
@@ -1179,7 +1179,7 @@ Try to be on my show, or I have no idea.
 He said you're going to try to get you on your show.
 
 [01:52:51] Art Bell:  
-I see. Well, at the moment, other than what I've got planned, and I appreciate the invitation. I am not doing interviews. There will be a short rash of them coming up in connection with the book, The Coming Global Superstorm. It's a hell of a book. It really is a hell of a book, and so we are going to do interviews in connection with the book, but otherwise, I am not doing interviews and have been refusing them for quite some months now. That's just it. Has a lot to do with what's going on in my life and other things. But I'm not doing interviews, and so I would certainly do, Rob, if I were in a mode of doing interviews. But at the moment, we literally have been refusing all of them, all of them. First time caller line, you are on the air. Good morning.
+I see. Well, at the moment, other than what I've got planned, and I appreciate the invitation. I am not doing interviews. There will be a short rash of them coming up in connection with the book, The Coming Global Superstorm. It's a hell of a book. It really is a hell of a book, and so we are going to do interviews in connection with the book, but otherwise, I am not doing interviews and have been refusing them for quite some months now. That's just it. Has a lot to do with what's going on in my life and other things. But I'm not doing interviews, and so I would certainly do, Rob, if I were in a mode of doing interviews. But at the moment, we literally have been refusing all of them, all of them. First-time caller line, you are on the air. Good morning.
 
 [01:53:50] Caller 8:  
 Hello. Hello. Is this Art?

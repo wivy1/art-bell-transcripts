@@ -175,7 +175,7 @@ Okay. Well, I you know I always I always thought about it, and not that it was a
 Well, he was dead right. He was absolutely right. In other words, we all know you are a product of your father and your mother's genetics, right? So I suppose the little one I've got in the cooker right now also perhaps has that a genetic trait, or perhaps not. It may be that Airyn, that you know, the baby will follow Airyn's genetic line and not have that problem, but the answer to the question is sure, sure you betcha. If it's genetic and we're finding out that now that most things are genetic, then there's a possibility that will be passed on, and the probability that it was passed on to you. First-time caller line, David from Westbrook, Maine. You're on the air.
 
 [00:37:50] Caller 7 (David):  
-Hey, Art, great to talk with you. Been a long time listener. From my experience concerning when we pass, how do we? How does it work? You asked when we pass and and we come face to face or soul to soul with our our our loved our former loved ones, which in fact they're never former. They're always loved ones. The love never dies. The and and when we pass, we we don't differentiate between
+Hey, Art, great to talk with you. Been a long-time listener. From my experience concerning when we pass, how do we? How does it work? You asked when we pass and and we come face to face or soul to soul with our our our loved our former loved ones, which in fact they're never former. They're always loved ones. The love never dies. The and and when we pass, we we don't differentiate between
 
 [00:38:31] Caller 7 (David):  
 There's there's no male.

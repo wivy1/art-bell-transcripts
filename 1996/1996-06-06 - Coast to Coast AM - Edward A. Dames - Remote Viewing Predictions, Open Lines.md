@@ -1577,7 +1577,7 @@ Oh yeah, yeah. That's you know the Predator and the big movie with Arnold Schwar
 I mean, there's just something about monsters that really is appealing, and that's kind of sick, but it's true.
 
 [01:39:37] Caller 20 (Sid):  
-It's true, especially late night radio listeners.
+It's true, especially late-night radio listeners.
 
 [01:39:39] Art Bell:  
 That's right. That's right. See, I've got them when it's dark out, and believe me, once you've seen, for example, the photograph, so-called, of the chupacabra we've got.

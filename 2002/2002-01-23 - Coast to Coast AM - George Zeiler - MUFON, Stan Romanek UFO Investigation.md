@@ -85,7 +85,7 @@ All right, thank you.
 Good night.
 
 [00:24:14] Art Bell:  
-Take care. Yes, Candice, we ought to have her back, especially since 9/11. First time caller line, you're on the air. Hello.
+Take care. Yes, Candice, we ought to have her back, especially since 9/11. First-time caller line, you're on the air. Hello.
 
 [00:24:23] Caller 3 (Jonathan):  
 Good morning. This is Jonathan from Houston.
@@ -1136,7 +1136,7 @@ Well, I have not, George. Is there anything in MUFON records that would?
 It's not one that rings a bell. But that was my question. I was going to ask him if they saw any follow up, you know, military aircraft or anything like that. Because generally, my experience with something like that is those areas get sealed off very quickly, and there's no access to it.
 
 [01:48:36] Art Bell:  
-Yeah. Well, they said there was military diving there, so you know, as he pointed out, probably answers the question. It probably does. Yes. All right. First time caller line. You're on the air with George A. Zeiler of MUFON. Hello.
+Yeah. Well, they said there was military diving there, so you know, as he pointed out, probably answers the question. It probably does. Yes. All right. First-time caller line. You're on the air with George A. Zeiler of MUFON. Hello.
 
 [01:48:49] Caller 11 (Scott):  
 Hi, Art. This is Scott calling from Austin.
@@ -1429,7 +1429,7 @@ Well as bad and as hard as all of this is to contemplate and talk about. Again, 
 I'm always right, and the truth is that all of us may have a single piece. We may be looking at such traditional approaches that we haven't looked to the real issues that may solve what it is. We've come a long way in police science. We've come a long way in our space science, but you know, having trust in a few individuals, and that's what it boils down to. They have trust in a few individuals, and so they become icons, and so they're automatically right. But you know, energetic effect of combining them, Art, is really what's going to propel us into the future.
 
 [02:09:52] Art Bell:  
-Even some of the very best people that I've dealt with, who are really, really good people, have fallen into the trap of getting into these gigantic fights with other people in the field. And I understand how they fall into it, and I understand how it happens. But I also understand that it has to be stopped somehow, or a very difficult case is going to be impossible to prove. All right, let's continue. First time caller line, you're on the air with George Zeiler. Hi.
+Even some of the very best people that I've dealt with, who are really, really good people, have fallen into the trap of getting into these gigantic fights with other people in the field. And I understand how they fall into it, and I understand how it happens. But I also understand that it has to be stopped somehow, or a very difficult case is going to be impossible to prove. All right, let's continue. First-time caller line, you're on the air with George Zeiler. Hi.
 
 [02:10:24] Caller 13 (Kevin):  
 Hi, my name is Kevin, and I'm here at Fort Phantom in Abilene, Texas, on KLIF.

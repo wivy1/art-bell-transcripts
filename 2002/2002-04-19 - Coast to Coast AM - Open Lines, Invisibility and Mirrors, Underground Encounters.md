@@ -64,7 +64,7 @@ Yes, I can.
 All right, we're going into a break, so stay on the line. So, in other words, when he caught his image in the mirror, not reflecting as it should have properly, suddenly it's like there was a glitch, and it caught up. Oh, that's kind of cool. What do you think happened to Sandy? So that's our first mirror story. That and invisibility. I'm very interested. Anybody with any stories out there? We'll be right back.
 
 [00:23:59] Art Bell (recording):  
-First time caller, line, you're on the air. Hello.
+First-time caller, line, you're on the air. Hello.
 
 [00:24:01] Caller 2 (recording):  
 How are you?
@@ -245,7 +245,7 @@ Oh, that's really creepy. Oh, that's very creepy.
 And then I popped out of this like trance-like state, and I had like ghost temple. I was like, whoa.
 
 [00:33:21] Art Bell:  
-That would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine turning around? There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
+That would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine turning around? There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first-time caller line, you're on the air. Good morning.
 
 [00:34:01] Caller 5 (Eric):  
 Yeah, this is Eric from St. Paul.
@@ -841,7 +841,7 @@ All right. Thanks for the call.
 Thanks.
 
 [01:07:41] Art Bell:  
-Take care. Mirrors. A second, very live, obviously very lively topic. Pretty strange stuff, huh? What do you think it is about mirrors? First time caller line. You're on the air. Hello.
+Take care. Mirrors. A second, very live, obviously very lively topic. Pretty strange stuff, huh? What do you think it is about mirrors? First-time caller line. You're on the air. Hello.
 
 [01:07:57] Caller 9 (Mike):  
 Hi.
@@ -1326,7 +1326,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Bill in the state of Illinois says, "I agree. Your callers are playing with fire in capitals, looking into mirrors, Ouija boards and so forth. People are biblically illiterate and will follow the antichrist, thinking he is Jesus. It is written in capital letters. Fire players." This, the author Donna Higbee of this article, goes on interestingly. "How is this cloud created intentionally? It's difficult to say. There are references to and descriptions of invisibility and its creation in the writings of secret societies, but most people don't have any access to these writings. One could go to Indiana, I'm sorry, India, and become an apprentice of a student of an Indian guru or perhaps a teacher to learn these techniques, but that probably is not practical in modern life. To the everyday person, the knowledge of how invisibility works is a mystery. With that being the case, just how are people having experiences of spontaneous, involuntary invisibility? I wish I had the answers. We are still in the midst of our research. Indeed, they are forming the light-absorbing free electron cloud around themselves. They're doing it unknowingly and without knowledge of the method. Some kind of focused mental thought process must be employed to make the cloud form around oneself. Then it might be that these people are doing this unconsciously. At the start of my research, I was interested to see if there was a correlation between human invisibility and people who report having experiences with non-human entities. It is known that invisibility is one of the components making up the abduction phenomena. The first several people who came to me with invisibility experiences were abductees, and I hope to show a link between abduction and human invisibility." And it goes on.
 
 [01:34:52] Art Bell:  
-You know, I've often said we own the night. I mean, we are here in the nighttime hours, right? And as it was once said that sleep is a little slice of death, it may well be that nighttime is a little slice of invisibility. First time caller line, you're on the air. Good morning.
+You know, I've often said we own the night. I mean, we are here in the nighttime hours, right? And as it was once said that sleep is a little slice of death, it may well be that nighttime is a little slice of invisibility. First-time caller line, you're on the air. Good morning.
 
 [01:35:13] Caller 19:  
 Hi. Good morning.
@@ -1844,7 +1844,7 @@ Microsoft Chairman Bill Gates himself will take the stand next week in the gover
 With news on the U.S. military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:40] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:01:15] Art Bell:  
 Mirrors and invisibility-that seems to be where we're going this night. And to continue with what this investigator Donna Higbee has said, she says, "In our culture we have sayings like 'She looked right through me,' 'They acted like I wasn't there,' and so forth. There are several reasons why someone might use that kind of phraseology. There's been the supposition that minorities, and to some extent women, are somehow less in our society. Thankfully, this attitude has been undergoing a change in recent years. But a person who falls into that category that society has traditionally considered less and important might take on the stereotyped role and believe this to be true to the extent he or she feels so unimportant that to him they don't even notice he or she feels invisible. Another reason could be the mental health of the person involved. Severely depressed people can experience what is termed nihilism, or the feeling of such uselessness and worthlessness that they feel invisible to people about them. A person with extremely low self-esteem might feel he or she is unworthy of being noticed, therefore feels invisible. In these cases, the feeling of invisibility is a subjective one, on the part of the experiencer, not necessarily based in fact. And I think we have all had the experience of a person simply not paying attention to us, not seeing us, or what we're doing. But if we were to go up to them, stand directly in front of them, and speak to them, their attention would be drawn to us, and we'd interact. The phenomena of human spontaneous, involuntary invisibility is quite different. My research has shown the people to be well-adjusted, well-educated, and taken totally by surprise at the occurrence of invisibility. Often it takes several such occurrences before they realize they're truly invisible during certain times to other people. They attempt to interact with those around them, simply can't be seen nor heard. This produces frustration and, in many cases, a sense of fear at something which they don't understand. There's big difference between a person purposely not interacting with you because some cultural or personal reason, versus a person not interacting with you because he can neither see nor hear you." Well, all right, back we go, and you are back on the air once again.
@@ -1931,7 +1931,7 @@ Right.
 And we had taken the children to the Exploratorium, and it was a beautiful summer day out, and she and I were talking, and all of a sudden I felt that shift, and it kind of startled me because it's as if, well, it's not as if it's, I can be standing talking to you, but I can feel this feel this energy going somewhere else, and in my mind, I can-I know how I lived and died, and what my entire life was. And I finally learned. I think what bothered me the most was that I couldn't control it. I mean, it would just come on me.
 
 [02:10:02] Art Bell:  
-Well, that's what I'm hearing. Thank you very much from this article and from so many other people that it appears to be involuntary. Even that man who did his doings in Circuit City and elsewhere, he said he warned that it would come and go unexpectedly. Therefore, I guess you couldn't make a career of what he was doing, or at least he wasn't ready for that yet. But in every case, it seems to be involuntary. I suppose you could learn. There must be a way to learn to do that. First time caller line, you're on. Western Rockies, call toll free 1-800-618-8255. Oh no! Oh no! No no! You're not allowed to give your last name on the air, dear. I'm going to have to bleep that part out, and so we'll just say you're Laura. Where are you?
+Well, that's what I'm hearing. Thank you very much from this article and from so many other people that it appears to be involuntary. Even that man who did his doings in Circuit City and elsewhere, he said he warned that it would come and go unexpectedly. Therefore, I guess you couldn't make a career of what he was doing, or at least he wasn't ready for that yet. But in every case, it seems to be involuntary. I suppose you could learn. There must be a way to learn to do that. First-time caller line, you're on. Western Rockies, call toll free 1-800-618-8255. Oh no! Oh no! No no! You're not allowed to give your last name on the air, dear. I'm going to have to bleep that part out, and so we'll just say you're Laura. Where are you?
 
 [02:10:59] Caller 24 (Laura):  
 I'm in South Carolina.
@@ -2244,7 +2244,7 @@ Yes, Art.
 Hello.
 
 [02:22:12] Caller 27:  
-Yeah, I'm a long time listener, first time caller.
+Yeah, I'm a long time listener, first-time caller.
 
 [02:22:14] Art Bell:  
 Yes.
@@ -2274,7 +2274,7 @@ Great weight. And I was telling him.
 All right, that comes under the category of an entity attack, sir. heart.
 
 [02:23:59] Art Bell (recording):  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [02:24:01] Caller 2 (recording):  
 How are you?
@@ -2524,7 +2524,7 @@ Yeah, I know.
 And then all of a sudden, it's a personality speaking out to him.
 
 [02:38:32] Art Bell:  
-When it happens to you, it's a whole new world. All right, sir. Thank you very, very much. I appreciate the story as well. You know, he may have heard an EVP. We've talked a lot on this program about electronic voice phenomena, and I am convinced it is real. I'm not convinced that I know what it is. I'm convinced it's real, but I sure don't know what it is. And I can see how somebody would get compelled to have a sudden understanding that there is another reality. There's another place, and there are consciousnesses occupying this place. That that could get you pretty involved, pretty quickly, even obsessive. First time caller line, you're on the air. Hello.
+When it happens to you, it's a whole new world. All right, sir. Thank you very, very much. I appreciate the story as well. You know, he may have heard an EVP. We've talked a lot on this program about electronic voice phenomena, and I am convinced it is real. I'm not convinced that I know what it is. I'm convinced it's real, but I sure don't know what it is. And I can see how somebody would get compelled to have a sudden understanding that there is another reality. There's another place, and there are consciousnesses occupying this place. That that could get you pretty involved, pretty quickly, even obsessive. First-time caller line, you're on the air. Hello.
 
 [02:39:25] Caller 29 (Jenny):  
 Hello.
@@ -2961,7 +2961,7 @@ And I'm Pete Combs with news on the USA.
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-5505.
 
 [03:00:54] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:01:30] Art Bell:  
 Certainly is. Good morning, everybody. This is Art Bell. Let's go directly back to our caller and hold our break. Caller, you say you were about a mile and a half down, right?
@@ -3673,7 +3673,7 @@ Oh, I'll have her soon. I Evelyn always comes back.
 I look forward to hearing from you.
 
 [03:40:25] Art Bell:  
-All right, sir. Take care. First time caller line. You're on the air,
+All right, sir. Take care. First-time caller line. You're on the air,
 
 [03:40:30] Caller 35:  
 Mr. Bell.

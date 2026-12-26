@@ -1206,7 +1206,7 @@ Oh yeah, there are.
 Too many gaps. You know, I mean, my guest last night shot a lot of good holes into that. At times, there are gaps. There are things that we don't understand about how we got here.
 
 [01:03:11] Robert O. Dean:  
-You know, even Darwin himself never really applied the evolution concept to the human species, and that's something that very few people know. He said that there was not enough evidence that he could really apply that theory and philosophy to the human race, and I think that's a good point. Listen, I've got to do this one more time if you don't mind. I got to give you that toll free line, if I may, because people are interested. I think in what I've been saying, and I think they're interested in what I've tried to do.
+You know, even Darwin himself never really applied the evolution concept to the human species, and that's something that very few people know. He said that there was not enough evidence that he could really apply that theory and philosophy to the human race, and I think that's a good point. Listen, I've got to do this one more time if you don't mind. I got to give you that toll-free line, if I may, because people are interested. I think in what I've been saying, and I think they're interested in what I've tried to do.
 
 [01:03:48] Art Bell:  
 No, no, that's fine. You go right ahead.
@@ -1750,7 +1750,7 @@ Yeah, you know, these things can be arranged.
 I know. So I've concluded that apparently someone somewhere wants me to do what I'm doing. Now, there's a scientist in Connecticut that you probably have talked to, and I think you probably have interviewed, and that's Michael Wolf. Wolf. Wolf tells me that his connections tell him that they do know exactly what I'm doing, and they are supporting what I'm trying to do.
 
 [01:38:45] Art Bell:  
-I'm not exactly surprised by that. I'm really not, and that that's the only logical answer. Otherwise, we would be talking about Robert O. Dean. You know, who unfortunately had a heart attack, deceased. Yeah, that's right. So that's exactly. Just the late Robert O. Dean. That's right. All right, first time caller line. You're on the air with the current Robert O. Dean.
+I'm not exactly surprised by that. I'm really not, and that that's the only logical answer. Otherwise, we would be talking about Robert O. Dean. You know, who unfortunately had a heart attack, deceased. Yeah, that's right. So that's exactly. Just the late Robert O. Dean. That's right. All right, first-time caller line. You're on the air with the current Robert O. Dean.
 
 [01:39:10] Caller 2:  
 Hello. Yes. All right. Glad to be on the air. Yes, sir. Now, first of all, I'd like him to ask. I also was in the government, and I was wondering if he also believes that the government is just a contractor for the exclusive businessmen of the world. In other words, the richest men of the world use the government just as a contractor to get things done that they want. And does he believe that?
@@ -2213,7 +2213,7 @@ Yeah, that'd really be something to see.
 Well, you may see it one day.
 
 [02:06:47] Art Bell:  
-First time caller line. You're on the air with Robert O. Dean.
+First-time caller line. You're on the air with Robert O. Dean.
 
 [02:06:51] Caller 9:  
 Hello, I'm wondering if your guest or any listeners might be aware of or possibly had any kind of contact with spiritual beings, energies within our humanities dream life, huh? I haven't heard of any people being contacted in their dreams, perhaps initially, or just contacted. Period.
@@ -2262,7 +2262,7 @@ By the way, I talked to Keith, and he said, "Yeah, yeah, we'll put it up." There
 Well, you're going to be on my mailing list now.
 
 [02:11:21] Art Bell:  
-All right. Here they come. First time caller line. You're on the air with Robert O. Dean. Hello.
+All right. Here they come. First-time caller line. You're on the air with Robert O. Dean. Hello.
 
 [02:11:27] Caller 11 (John):  
 Hi, it's John in Peterborough, Ontario, just 85 miles northeast of Toronto.

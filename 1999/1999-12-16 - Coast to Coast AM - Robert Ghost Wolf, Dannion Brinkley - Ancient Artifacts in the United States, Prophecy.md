@@ -566,7 +566,7 @@ Zahi is one stubborn.
 All right, listen. He was trying, but watch. When would be the most appropriate time in the destiny of spirituality of this machine, built in perfect geometrical configuration, sitting in the center of a magnetic gravity or magnetic field? What makes you think at this point in time we don't need that machine?
 
 [00:32:12] Art Bell:  
-Listen, I know we need it. All right, hold on, hold on, hold on. We're at the top of the hour. Dannion Brinkley is here. Robert Ghost Wolf is here, and the pictures are beyond belief. Five five seven four six two seven. Yeah, well, we need that little sound. Where is that foul little sound? Let me get it up here. Here we go. There it is. Right now, you can see these photographs either at my website `www.artbell.com` or Wolf Lodge. That's W-O-L-F-L-O-D-G-E dot org. Wolf Lodge dot org. Org, and I've plugged enough of my stuff. Listen, I understand that you've got a couple of things you'd like to plug, and you've got a toll free number for it. So you must have a couple of things you want to plug, Robert.
+Listen, I know we need it. All right, hold on, hold on, hold on. We're at the top of the hour. Dannion Brinkley is here. Robert Ghost Wolf is here, and the pictures are beyond belief. Five five seven four six two seven. Yeah, well, we need that little sound. Where is that foul little sound? Let me get it up here. Here we go. There it is. Right now, you can see these photographs either at my website `www.artbell.com` or Wolf Lodge. That's W-O-L-F-L-O-D-G-E dot org. Wolf Lodge dot org. Org, and I've plugged enough of my stuff. Listen, I understand that you've got a couple of things you'd like to plug, and you've got a toll-free number for it. So you must have a couple of things you want to plug, Robert.
 
 [00:33:13] Dannion Brinkley:  
 Can I plug mine first, Art?
@@ -623,7 +623,7 @@ We've been through this with the Hopi. Yep, you brought me the Hopi. We talked t
 It cannot be stopped.
 
 [00:36:48] Art Bell:  
-All right. That said, listen, you don't do promos well. There's a toll free number for these new publications, so let's get that out.
+All right. That said, listen, you don't do promos well. There's a toll-free number for these new publications, so let's get that out.
 
 [00:36:54] Robert Ghost Wolf:  
 It's a the numbers 1-800. Oh God, I love it so much. 646, 646-7770, and they can order right now.
@@ -1319,7 +1319,7 @@ Dannion and I talked extensively about that. Again, we're only looking at a you 
 Well, it sounds like you guys are on your way to hitting something big there. And thanks for letting me on the program tonight, Art.
 
 [01:35:26] Art Bell:  
-All right, sir. Team success and hello, Clem. Thank you. That's right. And if all of you, I recommend get to one of the two websites: mine, `www.artbell.com`, or wolf `lodge.org`. That's wolf `lodge.org`. The sites are dragging. Yeah, they're dragging slowly, but there is a long weekend ahead, and the holidays are coming. So the photographs will remain. Don't panic if you cannot get through. Just keep trying, and you will make it eventually. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
+All right, sir. Team success and hello, Clem. Thank you. That's right. And if all of you, I recommend get to one of the two websites: mine, `www.artbell.com`, or wolf `lodge.org`. That's wolf `lodge.org`. The sites are dragging. Yeah, they're dragging slowly, but there is a long weekend ahead, and the holidays are coming. So the photographs will remain. Don't panic if you cannot get through. Just keep trying, and you will make it eventually. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [01:36:01] Caller 4 (William):  
 Hi, this is William in Great Falls, Montana.
@@ -1493,7 +1493,7 @@ Oh sure.
 I mean, this wasn't just something that they covered over in a scurry with rocks and dirt. This is a deliberate undertaking with a specific purpose. That's what we have determined so far. It's like when I was back doing the Colorado thing, and it was like it's great to find these phenomenas, but like, is there an indication of an actual intelligence of a deliberate plan? Is there mathematics? Is there something laid out here? And from everything that we have done with our testing and our sonar and infrared, we can absolutely say this is not an accident.
 
 [01:46:46] Art Bell:  
-All right. First time caller line, you're on the air with Robert Ghost Wolf and Art Bell. Good morning.
+All right. First-time caller line, you're on the air with Robert Ghost Wolf and Art Bell. Good morning.
 
 [01:46:51] Caller 7:  
 Yeah, Art, I really love the show. You do a great job, and thank you. And Robert, this is a really interesting subject tonight.
@@ -1694,7 +1694,7 @@ I know, I know. But this is going to shake like you said.
 We had to get it out.
 
 [01:53:34] Art Bell:  
-Yeah, that's right. First time caller line. You're on the air with Robert Ghost Wolf.
+Yeah, that's right. First-time caller line. You're on the air with Robert Ghost Wolf.
 
 [01:53:38] Caller 10 (John):  
 Hi. Oh, am I on?
@@ -1787,7 +1787,7 @@ Yes, yes, wonderful, wonderful man.
 Well, thank you very much.
 
 [01:57:02] Art Bell:  
-All right, take care, sir. First time caller line, you're on the air with Robert Ghost Wolf.
+All right, take care, sir. First-time caller line, you're on the air with Robert Ghost Wolf.
 
 [01:57:07] Caller 13 (Stuart):  
 Aloha, this is Stuart on Maui, listening to KHVH out of Honolulu, Hawaii's Real Radio 830. Thank you, Rob. Aloha, thank you, Robert, very much for the work that you're doing. I'm delighted in what you're discovering, but I'm not surprised. Reason being, there's a vast amount of evidence and information which has recently come to light, which offers a paradigm, including, I would say, a full explanation into which or for which this into which what you're discovering would fit. And of course, I would be very anxious and appreciative if you could make time available. I would like to share this with you, and if it's ever appropriate with the Art Bell audience,

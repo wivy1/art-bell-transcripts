@@ -925,7 +925,7 @@ Two days. Two days, and the second day we actually do sports betting. So a lot o
 Well, you never know, Ed. I just might.
 
 [01:40:31] Edward A. Dames:  
-So you can sign up. There's a toll free number to sign up for that. Okay. Or order the DVDs if you want that. I can give it to you.
+So you can sign up. There's a toll-free number to sign up for that. Okay. Or order the DVDs if you want that. I can give it to you.
 
 [01:40:40] Art Bell:  
 Fire away.

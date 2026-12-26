@@ -334,7 +334,7 @@ I'm just I'm awed by the whole thing, and I'm not sure what it means. I'm just s
 Yeah, I don't think it would be you know a bad idea to you know try that you know not knowing maybe it won't work, but I don't think it hurts to try.
 
 [00:38:56] Art Bell:  
-All right, I appreciate the call. Thank you. I you know that would obviously some refinement of this method. I'm not even sure it's in the same ballpark. It well, it probably is in the same ballpark, but far enough away right now so that I wouldn't begin to know how to pursue that information. What we did was not pursue information. We actually tried to cause something to happen. First time caller line, you're on the air. Hello.
+All right, I appreciate the call. Thank you. I you know that would obviously some refinement of this method. I'm not even sure it's in the same ballpark. It well, it probably is in the same ballpark, but far enough away right now so that I wouldn't begin to know how to pursue that information. What we did was not pursue information. We actually tried to cause something to happen. First-time caller line, you're on the air. Hello.
 
 [00:39:27] Caller 5 (Anthony):  
 Hi, Art.
@@ -577,7 +577,7 @@ Good night. One more time. Listen to the words, folks.
 I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
 
 [00:58:58] Art Bell:  
-Oh, you tell me, does that capture this show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that. Out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? All right. So much to think about. On the first time caller line, you're on the air.
+Oh, you tell me, does that capture this show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that. Out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? All right. So much to think about. On the first-time caller line, you're on the air.
 
 [01:00:30] Caller 6 (Cindy):  
 Hello. Hi, my name's Cindy. I'm calling from Glenwood Springs, Colorado.
@@ -1027,7 +1027,7 @@ All right, now that now, all right, right, very good thinking, sir. Let's think 
 Wow, what a day, what a day, what a day! All right, we're in open lines. Anything you want to talk about is fair game. That's the nature of open lines, but it is an amazing, amazing, amazing day.
 
 [01:30:19] Art Bell:  
-We're going back to open lines once again for a Friday night, Saturday morning is truly incredible. One first time caller line, you are on the air.
+We're going back to open lines once again for a Friday night, Saturday morning is truly incredible. One first-time caller line, you are on the air.
 
 [01:30:29] Caller 13 (Patty):  
 Hi, hi, my name's Patty. I'm calling from Pittsburgh, Pennsylvania.
@@ -1177,7 +1177,7 @@ Well, you know what? I think a lot of people have imagined this possibility for 
 If you read the book, it will explain it all to you, because that is what life is. Because we're, you can picture that the whole universe is an ocean of knowledge. It's already there, and we individually tap into it, into this one universe of knowledge, mind power. And everybody's life is an expression of their beliefs, whether they realize it or not. And they therefore create everything that happens to them in their lives based upon their beliefs, conscious or subconscious. And the trick is to find out what that governing creative law in your subconscious is. Get in there and clean it up if it's bringing the wrong things to you. And the prayer of healing is one of the prime basic teachings in this book. But it is our minds that do run the universe. That's where we are. Einstein teaches that mind and matter are one and the same and interchangeable. Now, that's a big step, but that's where it is.
 
 [01:38:11] Art Bell:  
-Well, I thank you. I have dealt with some big things in my time, my years on the air, my more than decade, well, in excess of a decade, on the air, I've dealt with some pretty amazing things, but nothing at this scale. Not even close. Not even close. A lot of people are going to write about. They're going to write about this. There'll be a lot more written if I repeat it. But I'm telling you, I really am leaning against that idea. Compelling as it is, I'm for some reason I'm leaning against it. You know, this happened to the men who created, imagined, and created the atomic bomb. They had the Wow signal, right, and then they proceeded. But as they proceeded, they began to have some reservations about what they were doing, for good reason, right? So I have some of those reservations. First time caller line, you're on the air. Hello.
+Well, I thank you. I have dealt with some big things in my time, my years on the air, my more than decade, well, in excess of a decade, on the air, I've dealt with some pretty amazing things, but nothing at this scale. Not even close. Not even close. A lot of people are going to write about. They're going to write about this. There'll be a lot more written if I repeat it. But I'm telling you, I really am leaning against that idea. Compelling as it is, I'm for some reason I'm leaning against it. You know, this happened to the men who created, imagined, and created the atomic bomb. They had the Wow signal, right, and then they proceeded. But as they proceeded, they began to have some reservations about what they were doing, for good reason, right? So I have some of those reservations. First-time caller line, you're on the air. Hello.
 
 [01:39:20] Caller 16 (Jonathan):  
 Hi.
@@ -1438,7 +1438,7 @@ If we have any international listeners out there, you can certainly reach us on 
 All right, one more time for those tuning in late. The Princeton graph that I got just a couple of minutes before airtime tonight, I couldn't get up as I normally would under what's new because Keith is actually himself in Las Vegas, enjoying himself, taking some much needed time off. And since Keith is not there now, now when he gets back, he'll have it in his email from me, and I've instructed him to get it up under what's new. And so I suppose as he comes in, if he checks his email, he's going to do that. If he checks his cell phone, he'll check that as well. In the meantime, in my desperation to get this Princeton graph up for you to see of the Grand Experiment last night, I went to my own webcam. Fortunately, I have that, and I took a picture of my own email through Richard from Princeton and put it up on my webcam. So that's how you get to see it. If you want to see it and understand all the excitement, that's how you do it. Go to `artbell.com`, click on Program, and then Art Bell Studio Cam, and you'll see I've taken a picture of the graph and it's quite visible. It's quite serviceable. It's going to be clearer, of course, when Keith gets it up. But in the meantime, in an emergency, I got it up this way, and you'll see the times across the bottom. You'll see the magnitude across the left-hand side of the scale, and you will see it looking through September 18th through September 19th. It is a mind blower, and it's on my webcam. That's how you get to it.
 
 [01:53:40] Art Bell:  
-All right, first time caller line, you're on the air. Hello.
+All right, first-time caller line, you're on the air. Hello.
 
 [01:53:43] Caller 19 (Marsha):  
 Hello.
@@ -1624,7 +1624,7 @@ I don't think it's anything to play with.
 No, you can hurt people, definitely. But I learned over the period of time that when if you get a band of people together and you want to cause something good, say like Bin Laden over there, if you sat down and you thought positive thoughts for him to change his mind about the way he thinks.
 
 [02:01:59] Art Bell:  
-Now see, that there is the way a good person thinks. You hear that? To change Mister Bin Laden's mind and make him think good, cheery thoughts. That's the way it ought to be. Me, I'd like to do a mass concentration on bursting one of his critical blood vessels and killing him dead. So I look up to you, sir. Which is why I hesitate from wielding this in a way. First time caller line, you're on the air. Hello.
+Now see, that there is the way a good person thinks. You hear that? To change Mister Bin Laden's mind and make him think good, cheery thoughts. That's the way it ought to be. Me, I'd like to do a mass concentration on bursting one of his critical blood vessels and killing him dead. So I look up to you, sir. Which is why I hesitate from wielding this in a way. First-time caller line, you're on the air. Hello.
 
 [02:02:33] Caller 23 (Rob):  
 Yes, sir. My name is Rob. I'm from Marion, Ohio.
@@ -1750,7 +1750,7 @@ All right, well yeah, and you could be exactly right. Again, I don't know. Sure 
 Everybody's asking me an email, new listeners. What's Kingdom of Nye? What's Kingdom of Nye? Simple, it's Nye County. That's spelled N-Y-E. A lot of people spell it N-I-G-H. It's N-Y-E. We're in Nye County, Nevada, and that obscure place not far from Death Valley. And that's how we came up with the Kingdom of Nye. Stay right where you are. More open lines directly ahead.
 
 [02:15:23] Art Bell:  
-A Friday night, Saturday morning, open lines, and here we go again. First time caller line, you're on the air. Good morning.
+A Friday night, Saturday morning, open lines, and here we go again. First-time caller line, you're on the air. Good morning.
 
 [02:15:30] Caller 26 (Ron):  
 Good morning, Art Bell. This is a great pleasure to talk to you. This is Ron. I'm calling from just outside of Tampa, listening on News Radio 970 WFLA.
@@ -1906,7 +1906,7 @@ That's correct.
 And I think that's the key to it. Is just use the positive healing energy and let the nature or the universe work out the details.
 
 [02:24:36] Art Bell:  
-Well, it's yeah, it's a good theory, and essentially, certainly, that's what we were doing. Yep, that's a good theory. But everything about this right now, I mean, all of it is theories. We have not yet proven anything, not scientifically. Even though this graph will knock your socks off, and for those of you, as I said earlier, who have been around for years and years, you're not going to need any more proof than this. You may not have needed proof before this, but this is something that will cause you to suck your breath in and go, yikes, or something equivalent. First time caller line, you're on the air. Hello.
+Well, it's yeah, it's a good theory, and essentially, certainly, that's what we were doing. Yep, that's a good theory. But everything about this right now, I mean, all of it is theories. We have not yet proven anything, not scientifically. Even though this graph will knock your socks off, and for those of you, as I said earlier, who have been around for years and years, you're not going to need any more proof than this. You may not have needed proof before this, but this is something that will cause you to suck your breath in and go, yikes, or something equivalent. First-time caller line, you're on the air. Hello.
 
 [02:25:15] Caller 29:  
 Hi, Art. Yes. I've got a question.
@@ -2098,7 +2098,7 @@ I agree, ma'am. I've got to go. We're at the bottom of the hour. Listen to the w
 You know, maybe just love. Right off the top. A lot of people, you know, say it's all about love. Oh well, it's all conjecture, but it certainly is fascinating, isn't it?
 
 [02:35:54] Art Bell:  
-Back into the night we go. First time caller in line, you're on the air. Good morning.
+Back into the night we go. First-time caller in line, you're on the air. Good morning.
 
 [02:36:00] Caller 32 (Becky):  
 Hi, good morning.
@@ -2554,7 +2554,7 @@ I appreciate the call, huh?
 Okay,
 
 [02:49:22] Art Bell:  
-Thank you very much. Take care. Important in this field. Hello there, first time caller line. You're on the air.
+Thank you very much. Take care. Important in this field. Hello there, first-time caller line. You're on the air.
 
 [02:49:29] Caller 36:  
 Well, I was just thinking about earlier. You're saying how it might be the prayer or the sub or the conscience.
@@ -2569,7 +2569,7 @@ Well, I'm saying maybe they should go to the Vatican or something where the Pope
 Or maybe when the Pope has a mass prayer of some kind, Princeton could correlate that with on a graph, and we could find out if it has the same effect, or we could do that experiment here if we decide to proceed with these experiments.
 
 [02:50:25] Caller 36:  
-Yeah, see, and I think that'd be like a great idea to try, you know. And I'm a longtime listener, you know, first time caller, but I think this subject is really because I participated last night, and I mean, this subject is just mind boggling.
+Yeah, see, and I think that'd be like a great idea to try, you know. And I'm a longtime listener, you know, first-time caller, but I think this subject is really because I participated last night, and I mean, this subject is just mind boggling.
 
 [02:50:42] Art Bell:  
 Have you seen the graph yet?

@@ -421,7 +421,7 @@ Thanks, I appreciate it.
 Take care. We'll do it again. That's Chris Carter. The X-Files, Chris Carter, Harsh Realm gone after three weeks. I'd say that's harsh. And again, this is not directed at Fox. It's directed at all of the networks. Since when does any program, any program, catch on in the first three weeks? Don't touch that dial.
 
 [00:38:14] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:39:24] Art Bell:  
 Good morning, everybody. I am Art Bell, and it's strange. All my life, I've heard about Uri Geller. Uri was actually born in Israel on December 20, 1946. So he's a little bit younger than I am, by some months, and yet I've heard of him all my adult life. That's who we're going to have on here shortly, Uri Geller. I'll tell you more about him in a moment. Right now, let's take care of biz. Uri Geller was born in Israel on December 20, 1946. His parents are of Hungarian and Austrian descent, and he is distantly related on his mother's side to Sigmund Freud. Oh, that's interesting. At the age of four, he had a mysterious encounter with a sphere of light while in a garden near his house. He first became aware of his unusual powers at age five. One day during a meal, a spoon curled up in his hand and broke. Although he had applied no physical pressure to it, his parents were somewhat, as you can imagine, taken back. And Uri did not mention the incident to anyone else at the time. He developed these powers in school by demonstrating them to fellow students. His mother thought he inherited them from Sigmund Freud. When he was 11, he went to Cyprus, where he remained till he was 17. He then returned to Israel, served as a paratrooper in the Israeli army, fought the Six Day War of 1967, during which he was wounded in action. From 1968 to 9, he worked as a model, photographed for many different ads. In '69, began to demonstrate his powers of telepathy and psychokinesis to a small select audiences by the end of '71. However, his was a household name throughout Israel thanks to numerous stage appearances. He was given a plug by the then Prime Minister Golda Meir when asked on national radio what he predicted for the future of Israel. She replied, "Don't ask me. Ask Uri Geller." And so here he is, Uri Geller. Welcome to the program.
@@ -577,7 +577,7 @@ Yeah, and you know, a few years ago, this might come as a surprise to you, but I
 All right, Uri, hold it right there. We'll be right back. We've got plenty of time, lots of ground to cover. Uri Geller is my guest. Interesting. We'll be right back. I'm Art Bell.
 
 [00:57:39] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:58:14] Art Bell:  
 Good morning, everybody. My guest is an Israeli, Uri Geller. He now lives in Great Britain, and he's here visiting the U.S. and I haven't even asked why yet, but he has much to tell us, and we haven't even really begun. So, I suggest you stay right where you are, and the saying goes, "Don't touch that dial." Ah, I've got so much respect for saxophone, I can't force myself to speak over it. Anyway, Uri Geller will be right back.
@@ -856,7 +856,7 @@ It's a fascinating book and the other book is not mine. It's an unauthorized bio
 All right, hold it right there. So an unauthorized biography that's kind of okay. Uri Geller is my guest. Get your clocks, your battery operated appliances, and spoons, and be back here. We'll be right back.
 
 [01:17:14] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:18:19] Art Bell:  
 So that you might understand who you're listening to. The following is from the UK news. Back in November of '96, thought you might find it interesting. A man seeking a long lost submarine learned the cost of ignoring the advice of Uri Geller, the psychic spoon bender they call him, when he spent more than one million pounds looking in the wrong place. Eight years ago, Uri Geller pinpointed the exact location of the submarine sunk more than a century ago. But William Scanlan Murphy, skeptical of Geller's special powers, chose to ignore advice and instead financed a fruitless search in an area 15 miles west of the actual location. Eventually, he gave up, believing the wreck had been destroyed. It was only when a fishing trawler snagged its nets on the submarine, the world's first powered submarine, that the exact accuracy of Geller's advice emerged. He's Uri Geller, and he's with us tonight, and he'll be right back. Now, take a moment to go and gather watches that don't work, appliances that have ceased to function, spoons that you'd like to see take on a new shape. Get them together. We'll be right back.
@@ -886,7 +886,7 @@ No, we'll just what we'll do is we'll begin taking random calls. But I guess in 
 Well, look, Art, I believe that all talents come from God. You're a presenter; your talent comes from God. Our taxi driver, his talent, his job comes from God. So ultimately, because I'm religious, because I believe that there is a Creator out there that created us, I would like to believe that yes, this is a gift. But having said that, many of my books, you know, I write. You know, by the way, I write both fiction and non-fiction. Actually, my second novel, Ella, is about 14-year-old girl who is abused at home and bullied in school, and she suddenly develops supernatural powers. But in my how-to books, I tell people, look, we all have this force. It is dormant in our minds. We can awaken it. We can exercise it, and we can harness it.
 
 [01:24:52] Art Bell:  
-I believe that too. All right. Well, fine. Let's take some calls. First time caller line. You're on the air with Uri Geller and Art Bell. Hi.
+I believe that too. All right. Well, fine. Let's take some calls. First-time caller line. You're on the air with Uri Geller and Art Bell. Hi.
 
 [01:24:58] Caller 1 (Robert):  
 Hello.
@@ -1183,7 +1183,7 @@ I have to be neutral. I helped England. Now I'm going to help Scotland. It's fun
 You really could get in trouble for that kind of thing, or hold it right there. The rest of the world's very sensitive about their soccer, really sensitive. I'm Art Bell. This is Coast to Coast AM.
 
 [01:36:52] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:27] Art Bell:  
 Do you believe in miracles, prayer, what we're doing right now-do you think they're the same thing? We'll ask a little bit about that. Oh, just a couple of quick questions for Uri Geller, then we're back to the phones. Uri, if you could make a watch start, can you make a watch stop?
@@ -1246,7 +1246,7 @@ I see. So dropped and forgotten.
 Yeah, of course.
 
 [01:41:37] Art Bell:  
-All right. First time caller line. You're on the air with Uri Geller and Art Bell.
+All right. First-time caller line. You're on the air with Uri Geller and Art Bell.
 
 [01:41:40] Caller 5 (Silwan):  
 Good morning, Art. Unbelievable.
@@ -1444,7 +1444,7 @@ Oh, I'll tell you what, because I've admired you, I'm going to stay with you for
 Done. Uri, stay right there. Uri Geller is my guest. I'm Art Bell from the High Desert, the Great American Southwest, where it's finally beginning to cool off a little bit. This is Coast to Coast AM.
 
 [01:56:29] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:57:03] Art Bell:  
 Hey, don't you know you are on a ride, and it's what you make of it that counts. Uri Geller is here with us this night, and he'll be right back. Oh, I almost interrupted my infamous stinger. I can't do that. Listen, I am trying at the last moment to see if I can get the attention of Jane Seymour, who of course was in Somewhere in Time, as you know. I'm going to the Somewhere in Time reunion at Mackinac Island in Michigan. It's going to be some a plane flight. You ought to check the weather forecast for the Northwest. There is the mother of all storms coming in, so I don't know what's going to happen. We'll see. But I thought it'd be a real kick to get Jane Seymour on the air and just talk to her a few minutes about Somewhere in Time. It's such a very special, special movie for me. So if you have any influence with Jane Seymour, I'm making my back channel calls already. But any of you have any influence with her, I'd sure love to have her here tomorrow night for a few minutes. All right, back to Uri Geller.
@@ -1675,7 +1675,7 @@ Okay.
 We'll be right back.
 
 [02:14:51] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:25] Art Bell:  
 That's who we are and more. Good morning, everybody. Uri Geller is my guest, and he'll be back with you. And I promise we'll lay into the phones heavily in this segment. We're just about to go directly to the phones, but one very important question for Uri Geller, and that is, I can't let you get away tonight without talking about life after death, or how, whether you believe that we continue our consciousness as we understand it continues, what happens to us when we die, Uri?
@@ -1726,7 +1726,7 @@ Yes.
 And that goes somewhere. That will continue to travel in the infinite spaces until it'll find a home.
 
 [02:18:06] Art Bell:  
-Well, I believe as you do. I just thought I would throw in that for all the people that would otherwise call and do so. First time caller line, you're on the air with Uri Geller. Hi.
+Well, I believe as you do. I just thought I would throw in that for all the people that would otherwise call and do so. First-time caller line, you're on the air with Uri Geller. Hi.
 
 [02:18:15] Caller 7:  
 Hello.

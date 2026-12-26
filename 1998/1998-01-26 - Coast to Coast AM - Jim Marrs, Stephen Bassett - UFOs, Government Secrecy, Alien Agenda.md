@@ -362,13 +362,13 @@ Well, I don't know. I've only heard the headlines. I would have to really study 
 Even their technology. All right, Jim, hold on. When we come back, we're going to open the telephone lines. My guest is Jim Marrs. His latest book is Alien Agenda, and we are talking about that and our secret government in the face of a withering news story about the president this morning.
 
 [00:41:18] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:42:13] Art Bell:  
 It is, and the news this morning is Lewinsky offers to cooperate with Kenneth Starr. The Dallas Morning News had run a story indicating a Secret Service agent ready to come forward and indicate that he had seen the president in action. That story is being withdrawn, retracted, and so apparently is untrue. Otherwise, the Clinton story remaining fairly static this morning, still very much on top of the news. The president's denial yesterday, hardly anything else is being talked about. However, here we are talking about other things. My guest is Jim Marrs. He's author of Alien Agenda. He was a one-time employee reporter, investigative reporter for the Fort Worth Star-Telegram. As a matter of fact, a competitor of the Dallas Morning News. So we'll get back to him in a moment.
 
 [00:43:13] Unknown Speaker 1 (recording):  
-After the sun goes down, after the stars come out, after dark, it's the world of Art Bell. Now, after dark is more than just the time beyond daylight. After dark is the definitive chronicle of nighttime radio, the Art Bell newsletter. Bell newsletter and a fresh, exciting copy could be delivered right to your door every month. You've listened to Art on Coast to Coast AM, and you heard him on Dreamland. Now, for those who want more, there's After Dark. Every issue is packed with interviews, news analysis, photographs, many in color, hilarious cartoons, reader contributions, and of course, Art's personal insights. That toll free subscription number is 1-800-917-4278. That's 1-800-917-4278. The night has closed in. Art Bell is here, and so is After Dark.
+After the sun goes down, after the stars come out, after dark, it's the world of Art Bell. Now, after dark is more than just the time beyond daylight. After dark is the definitive chronicle of nighttime radio, the Art Bell newsletter. Bell newsletter and a fresh, exciting copy could be delivered right to your door every month. You've listened to Art on Coast to Coast AM, and you heard him on Dreamland. Now, for those who want more, there's After Dark. Every issue is packed with interviews, news analysis, photographs, many in color, hilarious cartoons, reader contributions, and of course, Art's personal insights. That toll-free subscription number is 1-800-917-4278. That's 1-800-917-4278. The night has closed in. Art Bell is here, and so is After Dark.
 
 [00:44:12] Art Bell:  
 All right, back now to Jim Marrs. Jim, are you there? Are you there?
@@ -587,7 +587,7 @@ Well, see, there you just put your finger, I think, on what may be the real deal
 All right, Jim, hold tight. We'll be right back to you. Are we puppets? Are we players? Are our strings being yanked? This is Coast to Coast AM.
 
 [01:02:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:04:25] Art Bell:  
 Back now to Jim Marrs, and Jim, you're not going to believe who I've got on the line from Washington D.C., here is Steve Bassett. Steve,
@@ -683,7 +683,7 @@ Who is our leader? Who's running the show? It's the president and the head of th
 All right, and so we shall. It is the top of the hour again. We're going to break. What a good question! What's your answer?
 
 [01:23:14] Ross Mitchell (recording):  
-Who is running the show? Yanking the strings? Making and breaking presidents? This is Coast to Coast AM. To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+Who is running the show? Yanking the strings? Making and breaking presidents? This is Coast to Coast AM. To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:25:41] Art Bell:  
 When it comes to information on ETs, if you're like me, you can't get enough. You need to see this spine-chilling video, Area 51: The Alien Interview. Thousands of you already have ordered this 65-minute documentary, which contains the most convincing color footage of government agents interviewing a space alien inside the infamous base at Area 51. Leaked to the public by a heavily disguised and frightened guy named Victor, this unedited video will leave your heart pounding. See for yourself why Victor fears government agents might kill him in retaliation for releasing this dramatic footage, real, judge for yourself. The cost, $19.95 plus shipping and handling. You're going to want to watch it over and over. I have. To call to order, call 1-800-510-3420 right now. Allow two weeks for delivery. The video has been featured on Extra and Strange Universe. You can only get it through this offer, 1-800-510-3420. Area 51: The Alien Interview. In a moment, Jim Marrs will be right back. Once again, here is Jim Marrs. Jim, I just got a fax from Richard Hoagland, who suggested that earlier in the day he had talked with you about the David John Oates reversals.
@@ -704,7 +704,7 @@ Oh, it is. Okay. Yes. All right. Very good.
 Yeah, I thought that was kind of an interesting interpretation of it. And of course, you have to know the background, and you have to understand the threats that's been made over the years, and it's simply an interpretation. I mean, you know, who knows?
 
 [01:27:50] Art Bell:  
-Yep, that's right. First time caller line, you're on the air with Jim Marrs. Hi.
+Yep, that's right. First-time caller line, you're on the air with Jim Marrs. Hi.
 
 [01:27:53] Caller 6 (Janine):  
 Hi, this is Janine from Springfield, Illinois.
@@ -833,7 +833,7 @@ With molecular change in the crop.
 Yes, at the cellular level.
 
 [01:42:01] Art Bell:  
-That's right. First time caller line. You're on the air with Jim Marrs. Hi.
+That's right. First-time caller line. You're on the air with Jim Marrs. Hi.
 
 [01:42:05] Caller 10 (Lisa):  
 Hi, this is Lisa. I'm calling you from Glendora.
@@ -983,7 +983,7 @@ All right. Well, I appreciate that. Have you done any looking into this whole qu
 Not to any great extent, but I do know what you're talking about, and I do know that there are certain energy, certain there is an energy thing. We are again back to what I was saying about how we're just now scratching the surface of some scientific knowledge and things that seem to be just magical to us, or we will probably understand more fully in a few hundred years. But this thing about energy, you always hear. You know, I remember the hippies are always going, "Oh, it's the vibes, man, it's the vibrations." Well, you know, they really were onto something because we're finding out that the human brain and human nervous system operates at certain frequencies, and that you can manipulate it by using certain frequencies, and we should have known this all along. Because all you got to do is go in a dance club, and if the music's really pounding, I mean, it can either get you up, or if they're playing some blues, they can kind of bring you down. And we're beginning to understand this now, and so there is something to this vibratory and vibration thing. It can impact upon us, and there are certain areas. There's a there are certain areas, particularly around military installations and security installations, where the atmosphere is just kind of palpable. You can just tell that there's a lot of negative energy there, a lot of very heavy energy going on, and I think it's because so many people there are concerned with security and they're fearful and they're know borderline paranoid. They're so concerned with it that they think everybody's out to get them.
 
 [01:57:50] Art Bell:  
-First time caller line, you're on the air with Jim Marrs. Hi,
+First-time caller line, you're on the air with Jim Marrs. Hi,
 
 [01:57:53] Caller 12:  
 Hi, Art, hi, Jim. Listen, I got a story that happened to me that I'd really like to tell you what happened. I was working upstate New York and as a security guard, and hello,
@@ -1208,7 +1208,7 @@ That's 1-800-905-8367. It's everything you wanted to know under one cover.
 Correct.
 
 [02:19:30] Art Bell:  
-Okay, nine zero five eight three six seven. Gotcha. First time caller line. You're on the air with Jim Marrs.
+Okay, nine zero five eight three six seven. Gotcha. First-time caller line. You're on the air with Jim Marrs.
 
 [02:19:37] Caller 17 (Trish):  
 Hi. Hi. My name is Trish. I'm from Saskatchewan, Canada.
@@ -1325,7 +1325,7 @@ That's a good one.
 That is a good one, and that is kind of the basis of my book, Alien Agenda. What is the alien agenda? And I'll tell you briefly what I think it is. Number one, there's various races that are visiting Earth. Some, perhaps, even interdimensional, intertemporal. And although in the past the prime directive has been in effect, which is that, and this is something that's not necessarily a law the way we understand a law. It's more of an understanding. When you get advanced enough to travel through the stars, you realize that it's simply not right to interfere with the natural evolution of the species. So everybody agrees that they're not going to do anything that's going to really interfere with the natural progress of a race. But in our case, we've upset the apple cart. Starting in 1945, when we set off the first atomic bomb, we now have it within our technological means to absolutely destroy this planet. Well, now not only are we creating a problem by destroying as a whole species ourselves, but as celestial mechanics would tell you, that if the Earth is actually physically destroyed or seriously disrupted, this would cause problems all through not only our solar system but probably through the galaxy. So now they're concerned about us, but they're still caught on this Prime Directive. They don't want to directly interfere with us. So what do they do? They do what we did with the Tasaday Indians over in the Philippines back in the '70s when they were a Stone Age tribe that we discovered. You let yourself be seen slowly at first, and then you get a little closer, and then you let yourself be seen a little more frequently until the more primitive society begins to understand that they're not alone. But then they understand that you're not an enemy, and then finally you can kind of make contact. And they're what they're trying to do is in a very a non-threatening way and kind of a covert way is to kick us up along the evolutionary ladder so that maybe we won't blow ourselves up, and maybe we can get to the point to where we can take our rightful place as responsible member of the galactic community.
 
 [02:27:40] Art Bell:  
-All right, caller, that's it. Thank you. All right, thank you and take care. First time caller line, you're on the air with Jim Marrs. Hi.
+All right, caller, that's it. Thank you. All right, thank you and take care. First-time caller line, you're on the air with Jim Marrs. Hi.
 
 [02:27:48] Caller 21 (Jen):  
 Thank you. This is Jen in Monterey.

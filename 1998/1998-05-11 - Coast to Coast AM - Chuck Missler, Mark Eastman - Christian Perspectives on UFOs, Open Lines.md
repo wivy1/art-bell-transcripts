@@ -443,7 +443,7 @@ Well, that's right. They'd have to have. Well, we won't go into that. All right.
 You're welcome.
 
 [00:30:53] Art Bell:  
-You take care. Soul, huh? First time caller line. You're on the air. Hi.
+You take care. Soul, huh? First-time caller line. You're on the air. Hi.
 
 [00:31:00] Caller 6 (Morgan):  
 Hi, Art. This is Morgan from Seattle.
@@ -1990,7 +1990,7 @@ She seemed to be suggesting by her comments that one need not necessarily read a
 Well, that gets back to the Romans one thing that we can we're held accountable even with what we just just our perception of the creation itself.
 
 [02:39:30] Art Bell:  
-Okay, there you go. First time caller line. You are now on the air with Chuck Missler and Dr. Mark Eastman. Hello.
+Okay, there you go. First-time caller line. You are now on the air with Chuck Missler and Dr. Mark Eastman. Hello.
 
 [02:39:38] Caller 12:  
 Am I on the air?
@@ -2443,7 +2443,7 @@ Well, not only what is their motive, but are they do they think of themselves as
 Well, that's Jason. That's a good question because part we obviously only know what we think we know is from these encounters. They do seem to try to convey messages, and the messages are almost universally anti-biblical. Most of the messages, in either openly or subtly, attempt to undermine the biblical view. Now, the question is are they doing this? You know, are they just minions of some higher malevolent power? Or one of the questions that's implied by your, one of the aspects that's implied by your question is, are they free agents or are they really somehow, you know, part of a you know a broader system? And no one really knows because we have rather scanty and highly garbled information about them through all these encounters. But we do. It's interesting that even the secular scientists, and I'll use Jacques Vallée and J. Allen Hynek as perhaps the top examples, have come to the conclusion that they indulge in deceit. And one of the things, one of the first questions that we wrestle with, and there's a lot of controversy about, is are they good guys and bad guys? Are there some that are good and some that are bad? You know, there's a lot of people that tend to look to them as the solution for all our world problems. And tragically, there's little substantial evidence of that. Quite the contrary, we get the impression that they pose as benefactors, but in fact carry messages of deceit. So that's one of the reasons those of us that have a biblical view are so quick to tag them or recognize them as being malevolent, either overtly or covertly.
 
 [03:17:55] Art Bell:  
-All right, first time caller line. You're on the air with Chuck Missler and Dr. Mark Eastman. Hi,
+All right, first-time caller line. You're on the air with Chuck Missler and Dr. Mark Eastman. Hi,
 
 [03:18:02] Caller 18 (Bill):  
 Mr. Bell.

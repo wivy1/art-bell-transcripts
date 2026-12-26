@@ -166,7 +166,7 @@ Thank you.
 How you doing, Larry?
 
 [00:20:18] Caller 4 (Larry):  
-Good. I've been a long time listener, and this is my first time I've ever been able to get through to you. And I have a special request of a guest that I would like you to interview and have on your show.
+Good. I've been a long-time listener, and this is my first time I've ever been able to get through to you. And I have a special request of a guest that I would like you to interview and have on your show.
 
 [00:20:30] Art Bell:  
 Well, Paul Bowman, my producer, is surely listening right now. It's his job.
@@ -634,7 +634,7 @@ I certainly am.
 Melbourne. Wow, welcome.
 
 [00:48:36] Caller 14 (Andy):  
-Thank you, thank you. I've been a long time fan, but I've already said that in my Roswells.
+Thank you, thank you. I've been a long-time fan, but I've already said that in my Roswells.
 
 [00:48:40] Art Bell:  
 How's Australia?
@@ -804,7 +804,7 @@ All of the above. From the time I could go around the neighborhood and collect, 
 I was very young, you know, and statutes long past, and I would take them apart and build stuff, and so yeah, that's how it happened. And all my life, I've never done anything but radio.
 
 [00:58:38] Caller 17:  
-That's fantastic. Okay, well, thanks for that, and I just wanted to say I'm a long time listener. I heard about your return from BellGab. However, it was very gracious of George to announce your return during his own broadcast.
+That's fantastic. Okay, well, thanks for that, and I just wanted to say I'm a long-time listener. I heard about your return from BellGab. However, it was very gracious of George to announce your return during his own broadcast.
 
 [00:58:58] Art Bell:  
 Yes, that was so gracious.

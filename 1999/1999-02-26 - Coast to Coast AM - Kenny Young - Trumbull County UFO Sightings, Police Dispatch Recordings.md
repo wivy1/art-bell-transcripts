@@ -320,7 +320,7 @@ December 14, '94.
 December 14 of 1994. All right, Kenny, hold on. We'll get right back to you. Now I think we're leading up to Kenny telling us that somebody in the 911 dispatch center sent him the tapes, but you never know. So we'll finish that up, and pretty soon we're going to get to playing these tapes for you-the entire, almost totally uncensored hour and some odd minutes. We'll be right back.
 
 [00:21:20] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:21:57] Art Bell:  
 In a moment, we're going to find out if Kenny is the one who provided NBC with the tapes that you're about to hear. Somehow, Kenny got his hands on them. We are about to find out. If I was judging his story correctly, it sounds like someone in the 911 center sent him the tapes, which is in itself sort of in a, as Stan Friedman would say, in a gray basket to do such a thing. But he's got 'em, and you're going to hear 'em because I'm going to let 'em be played. Trouble we get in, huh? I get in a lot of trouble all the time, but that too is okay. Okay, here we go again, Kenny. You're back on the air, and we're warming up to how you got these tapes.
@@ -1604,7 +1604,7 @@ That's kind of a different subject, dear. We have them. The prostate product is 
 Well, I'm, but the cost of medical things. People have a lot of money, and if they don't have any, and you're advertising pills that will cure them instead of going to a doctor, they'll take your pills. Is that worth one life?
 
 [01:14:31] Art Bell:  
-I would, I wouldn't be able to tell you now. I'm sorry. Thank you. First time caller line, you're on the air with Art Bell and Kenny Young.
+I would, I wouldn't be able to tell you now. I'm sorry. Thank you. First-time caller line, you're on the air with Art Bell and Kenny Young.
 
 [01:14:42] Caller 2 (Mike):  
 Hey, good evening, gentlemen.
@@ -2819,7 +2819,7 @@ And we need to get more into the star explanation at this point too. After heari
 Very good. Stay right there, Kenny, as the unadulterated, a raw sound footage comes to you about what occurred in Trumbull County. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:00:35] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:19] Art Bell:  
 My guest is Kenny Young. What you're hearing is the real thing from Trumbull County, from several police departments in Trumbull County. Also, I should mention I have something else here in my possession that I'm afraid to read. I'll read just the introduction to it. Art. The following is an official department document. It's from a police department. Please use your discretion. Should you mention it on the air, just wanted to let you know that some people do take Y2K seriously. It looks like Y2K readiness is not a joke in blank the name of the city. If you could say a hello to officers Lou, Steve, and Doug, it'd be appreciated. Later in the show, we got to get off at 15:30 hours Eastern Standard Time. Actually, you've got that wrong. That'd be in the afternoon military time. So he must be 3:30 or something like that. Love the show. We in law enforcement are avid listeners. The document itself is instructions on what will occur around Y2K time leave restrictions. And I wish I could read it to you, but I would get people in trouble if I did. It is a very sobering document. In a moment, we'll get back to Kenny in Trumbull County. All right, no delay. Right back to Kenny Young. Kenny, welcome back.
@@ -3419,7 +3419,7 @@ All right. I guess this is one of those things, just like everything else on my 
 Right. It keeps the debate going.
 
 [02:21:51] Art Bell:  
-If it does that, let's see what people think. First time caller line, you're on the air with Kenny Young and Art Bell. Hi.
+If it does that, let's see what people think. First-time caller line, you're on the air with Kenny Young and Art Bell. Hi.
 
 [02:21:58] Caller 5 (Tim):  
 Good morning, Mr. Bell. This is Tim up in Fairbanks. I have a couple of questions here.
@@ -3707,7 +3707,7 @@ Now I agree with you absolutely. I thought that also was a very dramatic moment,
 He was shaken. He did tell me that in a phone conversation. You know, he was shaken by this. Had his car affected? Blinding light. I guess that would shake anyone.
 
 [02:31:05] Art Bell:  
-It would, and. It just isn't typical of what Venus would do. First time caller line. You're on the air with Kenny Young and Art Bell. Hi.
+It would, and. It just isn't typical of what Venus would do. First-time caller line. You're on the air with Kenny Young and Art Bell. Hi.
 
 [02:31:17] Caller 9:  
 Hi.

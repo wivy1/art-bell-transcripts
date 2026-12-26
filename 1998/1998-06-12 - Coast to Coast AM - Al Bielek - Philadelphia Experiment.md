@@ -71,7 +71,7 @@ Oh no, no, no. There will continue to be exchange made with money. But the rare 
 Right.
 
 [00:05:17] Art Bell:  
-Yeah, because immediately after they've like started getting prepared. You know, I mean, eventually things will limp back. I don't think it's going to be Armageddon for the entire human race. That may come sooner. Making Y2K academic. That's one way to think about it. The other is that you have to imagine that we could make it to that moment, and if we do, you're going to, in some way, want to be prepared. And, you know, look, if you look at the congressional testimony yesterday, you've got to imagine that, as Gary North said, the power grid could easily fail because it is, of course, all interconnected. Few things you got to do to get ready, huh? First time caller line, you're on the air. Hello. In about a half hour, we're gonna have Al Bielek here, and Al Bielek is a survivor of the Philadelphia Experiment. It's a show you're not gonna want to miss.
+Yeah, because immediately after they've like started getting prepared. You know, I mean, eventually things will limp back. I don't think it's going to be Armageddon for the entire human race. That may come sooner. Making Y2K academic. That's one way to think about it. The other is that you have to imagine that we could make it to that moment, and if we do, you're going to, in some way, want to be prepared. And, you know, look, if you look at the congressional testimony yesterday, you've got to imagine that, as Gary North said, the power grid could easily fail because it is, of course, all interconnected. Few things you got to do to get ready, huh? First-time caller line, you're on the air. Hello. In about a half hour, we're gonna have Al Bielek here, and Al Bielek is a survivor of the Philadelphia Experiment. It's a show you're not gonna want to miss.
 
 [00:06:39] Art Bell:  
 Here, ladies and gentlemen, is a man named Al Bielek. He's 71 years old. He is a survivor of the Philadelphia Experiment. Actually, he was part of the experiment itself. So he is uniquely in history qualified to comment on what this thing really was all about. From Atlanta, Georgia, here is Al Bielek. Al, welcome to the program.
@@ -1058,7 +1058,7 @@ Yeah, you're right.
 We had not met him personally. We had not had any personal conversations prior, at least in the current here. And he had been definitely on the Eldridge.
 
 [01:22:22] Art Bell:  
-All right. There are people who want to talk to you, and time slips by. So, real quickly, first time caller line, you're on the air with Al Bielek. Hello.
+All right. There are people who want to talk to you, and time slips by. So, real quickly, first-time caller line, you're on the air with Al Bielek. Hello.
 
 [01:22:30] Caller 2:  
 Thank you for taking my call.
@@ -1151,7 +1151,7 @@ Well, to me, it's obvious, and that's what caused me to do what I did. Just keep
 Exactly. There's all sorts of problems, not problem, etc. There's so many. The problem is this: we have a legitimate elected government, though in my belief structure, many of them are sold out. But that is not the problem. The problem is a secret government, and nobody has ever been able to determine precisely who constitutes the secret government, who gives the orders to whom. Does anybody really sit on top dictating the orders? My inputs and my information indicates that we have a complicated problem involving aliens who are attempting to control our earthly governments and giving various inputs, instructions, and orders. And we have a group here which was loosely called the New World Order, trying to set up a whole new regime, which is nothing new. It's as old as history and very despotic. But the question is, and I don't think there is an answer: Who is really running show? Nobody knows the answer to that, that I know of.
 
 [01:28:14] Art Bell:  
-So without the answer to that, you can't have an attitude about it, I guess. First time caller line, you're on the air with Al Bielek. Hi.
+So without the answer to that, you can't have an attitude about it, I guess. First-time caller line, you're on the air with Al Bielek. Hi.
 
 [01:28:20] Caller 6:  
 Yeah, hi. I'm calling from Biloxi. Yes, sir. I have two questions, two quick ones. Number one, how long were you held in the future in 1983. And my second question would be, when your what was his name? Duncan? No, Duncan was it? Your partner?
@@ -1391,7 +1391,7 @@ Yes, we have one. We have one coming back right now, actually.
 Oh, yeah. I was wondering if this was possible, maybe military experiments where, say, like Ebola, what happened there in Africa, if they could have been time travel experiments.
 
 [01:40:15] Art Bell:  
-Oh, anything's possible. I wouldn't be able to answer that. I, of course, have no way of answering that. But with regard to diseases in general, one might imagine there is, of course, always the danger of a little bug, a virus, something like Ebola, racing through humanity and virtually destroying it. If time travel is possible, then one might imagine the Earth, literally the population of the Earth, could be saved by manipulation of time. If manipulation of time is possible, and I can't answer that one. First time caller line, you're on the air. Hi.
+Oh, anything's possible. I wouldn't be able to answer that. I, of course, have no way of answering that. But with regard to diseases in general, one might imagine there is, of course, always the danger of a little bug, a virus, something like Ebola, racing through humanity and virtually destroying it. If time travel is possible, then one might imagine the Earth, literally the population of the Earth, could be saved by manipulation of time. If manipulation of time is possible, and I can't answer that one. First-time caller line, you're on the air. Hi.
 
 [01:41:00] Caller 11:  
 Morning, sir.
@@ -1559,7 +1559,7 @@ Well, he, that young man, when they, of course, apprehended him and searched his
 Oh no, I don't. I actually wanted to agree with you because I grew up in the country, and me and all my friends had guns. When we were 14, 15 years old, we grew up hunting with guns, and none of us ever thought of using them against anyone else. Everybody, when I grew up, had guns. It was a commonplace thing, and I'm not a very old guy, but we never ever thought of going in and blowing away our classmates. So I just wanted to agree with you on that comment.
 
 [01:48:16] Art Bell:  
-Well, thank you for doing so, and yeah, well, guns are just things, machines, mechanical devices. That's all they are, and there are far more sophisticated mechanical devices capable of far more efficient mass killing. So we should not be arguing about guns. We should be arguing about social behavior and why we have this going on, and I don't buy into the too much TV arguments, the movies, the video games. I don't buy any of that. At the expense of repeating myself, I think there is something else at work here, and that's what we're getting today. Now, I don't claim to know what it is. I really don't. But some other force is at work here, and I'll leave it at that. First time caller line, you're on the air. Hi.
+Well, thank you for doing so, and yeah, well, guns are just things, machines, mechanical devices. That's all they are, and there are far more sophisticated mechanical devices capable of far more efficient mass killing. So we should not be arguing about guns. We should be arguing about social behavior and why we have this going on, and I don't buy into the too much TV arguments, the movies, the video games. I don't buy any of that. At the expense of repeating myself, I think there is something else at work here, and that's what we're getting today. Now, I don't claim to know what it is. I really don't. But some other force is at work here, and I'll leave it at that. First-time caller line, you're on the air. Hi.
 
 [01:49:15] Caller 16 (Sterling):  
 Hi, Art.

@@ -824,7 +824,7 @@ It is possible, Gerald. What do we? We don't know a whole lot, do we? They play 
 We don't think so. But you know something interesting too is that with this whole Iraqi situation, in terms of you know the UN reports on what's happening to the people in Iraq. You know this is kind of reminiscent what happened to Germany after World War One, the Treaty of Versailles, you know, just about ruined the country, and it set the conditions for a maniac dictator. And we're concerned that this continuing going back and forth with Iraq and starving the country out may make a bad situation worse and make the and lay the groundwork for an even more volatile situation. So we, you know, we're concerned about it.
 
 [01:38:43] Art Bell:  
-All right, first time caller line, you're on the air with Gerald Celente. Hi.
+All right, first-time caller line, you're on the air with Gerald Celente. Hi.
 
 [01:38:47] Caller 3 (Margaret):  
 Hi there. My name is Margaret.
@@ -1163,7 +1163,7 @@ Sure.
 Well, there's manipulation in the gold market from the financial end and the central banks. So that kind of thing you miss on. But you know we've again you know I challenge anyone to come up with a forecast that we did in calling this currency crisis over a year before it happened.
 
 [02:11:36] Art Bell:  
-Good enough. All right, first time caller line, you're on the air with Gerald Celente. Hi.
+Good enough. All right, first-time caller line, you're on the air with Gerald Celente. Hi.
 
 [02:11:40] Caller 8 (Jackie):  
 Hi, Art. This is Jackie in Colorado.

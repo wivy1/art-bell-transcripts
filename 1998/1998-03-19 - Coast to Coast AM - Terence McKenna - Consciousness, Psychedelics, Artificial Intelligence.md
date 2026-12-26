@@ -5,7 +5,7 @@
 **Topics:** Consciousness, Psychedelics, Artificial Intelligence  
 
 [00:00:06] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:26] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones from the Tahitian and Hawaiian island chains in the west, where I hear it's kind of dry, actually El Nino dry. Eastward all the way to the Caribbean, across all the rest of us, south into South America, north all the way to the pole, and worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Hello. Well, it'll be an interesting evening. A return visit at the top of the next hour with Terence McKenna, ensconced in the middle of nowhere on the in the Hawaiian Islands. I don't want to say the island Hawaii. I can't remember. Is it the Big Island he's on? I forget where Terence is. Maybe he won't even tell us. Terence is a lot of fun. He is the heir apparent to Tim Leary, Timothy Leary, and Terence is a brilliant man who has a lot to say, not just about psychedelic pharmaceuticals. Might be a misnomer, huh? But he also is fascinated with one of my chief fascinations, and that is time. And so we will talk to Terence about that and many other things, and just sort of, I guess, have fun with him. Terence is a fun guy. He's got a new since he's out in the middle of nowhere. Being in the middle of nowhere these days is not as bad as it used to be, but it's still getting there. So he has some kind of new connection that goes from his place by radio to some certain point, and then with a one-megabyte connection to the internet, so he can be online and use a sort of a telephone at the same time. I don't know what's going to happen. We'll see. Next hour, I did talk to him earlier, and at that time it sounded pretty good, I might say.
@@ -151,7 +151,7 @@ No, actually, it's a cheap little phone I bought a few years back. How's that, A
 Horrible, but go ahead.
 
 [00:40:20] Caller 2 (Mike):  
-Oh, okay. I just wanted to say, first time caller. My name's Mike. I'm calling from Enumclaw, Washington, out near Seattle.
+Oh, okay. I just wanted to say, first-time caller. My name's Mike. I'm calling from Enumclaw, Washington, out near Seattle.
 
 [00:40:26] Art Bell:  
 Yes, sir.
@@ -442,7 +442,7 @@ I think there are definitely signs of Asia all over this report. Here we saw det
 On Wall Street Thursday, the Dow gained twenty-seven points to a record high close of 8,803. Trading once again very heavy. Jason Walker with news on the USA Radio Network.
 
 [01:00:07] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:01:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
@@ -579,7 +579,7 @@ He can tell if you've been good or bad. So be good for goodness' sake.
 And moreover, Terence, think about this. I'm on RealAudio, the AudioNet worldwide, so it's listening to me every night too. And if it's sitting out there thinking about all of this, which it might be, then the question would be: if we did get a sentient computer and it thought about us, observed us, digested us intellectually, of course. Sorry. What would it conclude? And then the next question is: what do you think it would do? We'll be right back.
 
 [01:29:48] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+This is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [01:30:02] Art Bell:  
 Terence McKenna is here this morning. You're going to enjoy him. Stay right where you are. If you would like to take her breath away, you can do it with absolutely fresh flowers. That's for darn sure. Now I understand that most of you guys, like me, I look at flowers and even beautifully arranged flowers, and I go, Yeah, they're nice. But I don't react the way a woman does. So all I can tell you is, the smart guys figure out that's true, whether they appreciate the flowers in the way women do or not. Doesn't matter. Grandmas, moms, sisters, mothers, lovers, interns-they all react the same way to flowers. In fact, you know, you never know. If Bill sent flowers at the right time, we might not be in the middle of all this right now, huh? Absolutely fresh flowers is a flower farm in Southern California. All it does is grow miniature carnations. That's all, and they package them in this large triangular box with a card from you inside, your message of love, and carrying your name at the bottom. All very personal, therefore very emotional, therefore extremely effective. Next day delivery in case you have forgotten-you know-to the last minute. And actually, that's part of the price. You can either call up and specify a date for them to be delivered, or you can have them there the next day. Call today; they're there tomorrow during the week. It's $47.95. That is all inclusive, and the number is 1-800-562-6438. That's 1-800-562-6438.
@@ -734,7 +734,7 @@ The O'Malley family has owned the Dodgers for nearly a half a century, and his t
 The Coast Guard scaling back the search for those four Cuban baseball players and a coach who set sail for the U.S. in a small boat 10 days ago. Players were stars of the Cuban national team. Meanwhile, President Clinton is set to announce later Friday that he is easing some U.S. policies toward Havana. On Wall Street Thursday, Dow Industrials gained 27 points, another record high, 8,803. Heavy trading 598 million shares, and the Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
 [02:00:04] Ross Mitchell (recording):  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -1022,7 +1022,7 @@ Under current law. Your second husband or your second wife can be forced to pay 
 On Wall Street Thursday, another record day. The Dow climbing 27 points to close at 8,803. Very heavy trading. Nasdaq up 11 points to a record 1,799. Jason Walker with news on the USA Radio Network.
 
 [02:59:59] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:00:44] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1321,7 +1321,7 @@ Yeah. In other words, are you aware that you have only been gone for X number of
 There is elongation of time, not a spectacular elongation of time, but what is interesting is the sense that you only do it once, and that no matter how many times you do it never repeats. You just go back to the same one again. It's bizarre, and so if you did it early in life, I first smoked DMT when I was about twenty. I always seem then to be twenty again going into it. The other thing about DMT that suggests a time aspect is you feel like you have fetal body proportions, that your head is very large compared to your torso. And now that you've gotten me onto this subject, I'm recalling a DMT trip years ago where I did it with two women who sat across from me, and at one point in the experience, I opened my eyes, and these were both women, probably 25 years old, and one of them was running backward in time, changing into a 15-year-old, a 12-year-old, an 8-year-old, and the other one, her hair was turning white, her gums were retracting, her skin was. Wow. Talk about amazement, and I didn't say anything at the time because I didn't know whether it was would be interpreted personally. My personal feeling was it wasn't a statement about the personalities of either of these women or how I felt about them. That I was actually seeing time run forward and backwards at the same time. It was a lesson to me out of the DMT place, but it was definitely a strong hit of a kind of time we're not accustomed to.
 
 [03:46:41] Art Bell:  
-Oh, that's a remarkable story. That really, I'm going to give that some serious thought over time in the linear world. First time caller line, you're on the air with Terence McKenna. Hello, where are you, please?
+Oh, that's a remarkable story. That really, I'm going to give that some serious thought over time in the linear world. First-time caller line, you're on the air with Terence McKenna. Hello, where are you, please?
 
 [03:46:53] Caller 9:  
 I'm from Silver City, New Mexico.
@@ -1387,7 +1387,7 @@ Well, what we see is price increases in the areas where businesses can get away 
 On Wall Street yesterday, another record day. The Dow gained 27 points, closing at 8,803. Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
 [04:00:01] Ross Mitchell (recording):  
-To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:01:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1517,7 +1517,7 @@ Who writes this stuff?
 Who writes this stuff? I mean, who thought me up? Who thought Art Bell up and put us talking like this in front of 22 million people? That doesn't happen in reality. That kind of thing happens in art of a very finely honed sort. And so I want to know what is the medium and who is the artist and who's paying for this production?
 
 [04:21:25] Art Bell:  
-First time caller line, you're on the air with Terence McKenna. Hello.
+First-time caller line, you're on the air with Terence McKenna. Hello.
 
 [04:21:29] Caller 14:  
 Hello, Terence. Hello, Art.
@@ -1553,7 +1553,7 @@ Well, certainly, energy follows attention. You don't have to be a rocket scienti
 All right, we're going to have to hold it right there. We're at the bottom of the hour, and we'll head into the final portion in a moment. Terence McKenna, my guest this morning. I'm Art Bell. From the high desert in the middle of the night. This is Coast to Coast AM.
 
 [04:29:15] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [04:30:24] Art Bell:  
 It is hello and good morning, everybody. Terence McKenna is here for about another 25 minutes or so. Here's a kind of an interesting fax, a dissenting fax, and here's what it says: Computers, as we know them, will never become self-aware. They barely work. They do what I program them to do. I design the system embedded software. And if you only knew how screwed up the software is, you wouldn't be worrying about the Y2K bug. As a matter of fact, if the internet itself actually ever did become self-aware, the first thing it would do would be to delete Windows 95.
@@ -1616,7 +1616,7 @@ That's right. And the trick is to get some handle on that. Those moments when yo
 I've been working at it.
 
 [04:38:32] Art Bell:  
-All right. Excellent. Thank you. Thank you very much. Very good question, actually. First time caller line. You're on the air with Terence McKenna. Hello.
+All right. Excellent. Thank you. Thank you very much. Very good question, actually. First-time caller line. You're on the air with Terence McKenna. Hello.
 
 [04:38:39] Caller 16:  
 Yes. Well, I eventually want to get to. I have a physical condition known as car syncope, and I when I combine that with a hatha yoga discipline known as uddiyana bandha, and I am a '60s child. Well, I'm your ages, and I've experimented with purple Owsleys. Originally, I trigger an internal biological-I could be a natural production of DMT-that allows me to enter a prolonged. I guess we call it flow consciousness now. Lucid dreamings involved, synchronicities involved.

@@ -54,7 +54,7 @@ Nah, I don't believe it for a second. Commercial pilots who are taking Prozac ar
 And well, unless it's done very carefully, but sleeping gas is dangerous. I would prefer stun guns, or you know, but I'm worried about bullets on a plane, you know.
 
 [00:16:47] Art Bell:  
-All right. Well, I'll bear that in mind. Thank you, and we'll let everybody think about that. Yeah, I you know I know, but it's a last resort, and if some of those four pilots had had guns, maybe just may. I mean, it's possible the hijackers could have taken the gun away, of course, and used it on the pilots, right? And or the passengers, and we always have to bear that in mind. But it would have given a pilot the ability to stop a hijacking cold, or at the very least, dispatch a couple of the hijackers. So it's got to be something we think about. The pilots are going to have to go through some training. Anybody who carries a gun bears a gigantic responsibility, as police officers will tell you, and they bear with the carrying of that gun the same responsibility you would, and perhaps even greater, considering their position. So they'd have to go through an awful lot of training, but it's not necessarily a bad idea. West of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. First time caller line. You're on the air. Hi.
+All right. Well, I'll bear that in mind. Thank you, and we'll let everybody think about that. Yeah, I you know I know, but it's a last resort, and if some of those four pilots had had guns, maybe just may. I mean, it's possible the hijackers could have taken the gun away, of course, and used it on the pilots, right? And or the passengers, and we always have to bear that in mind. But it would have given a pilot the ability to stop a hijacking cold, or at the very least, dispatch a couple of the hijackers. So it's got to be something we think about. The pilots are going to have to go through some training. Anybody who carries a gun bears a gigantic responsibility, as police officers will tell you, and they bear with the carrying of that gun the same responsibility you would, and perhaps even greater, considering their position. So they'd have to go through an awful lot of training, but it's not necessarily a bad idea. West of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. First-time caller line. You're on the air. Hi.
 
 [00:17:52] Caller 2 (Dave):  
 How you doing, Art?
@@ -93,7 +93,7 @@ Yeah, this hit a lot closer to home than I imagined, but I guess you should expe
 Well, all right. We did. We talked about it, and then all of a sudden, it really happened. So there you are. I wonder what we're going to do next. I'm like the last caller. I kind of wonder what's going to happen. I don't really know. I'm just speculating. Certainly, we're going to hit those terrorist camps, whether there's anybody there or not. They're not going to be used again for some time. I'm sure of it. Other than that, I don't know. You know, if you hit the infrastructure of that country, you're kind of bouncing the rubble around because it's already a disaster. You go hunt and Bin Laden, that's for sure. And I guess you fight Taliban troops. Beyond that, I'm not sure. But that's why I'm a talk host. I'm Art Bell. This is Coast to Coast AM.
 
 [00:21:24] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:08] Art Bell:  
 Well, there's one song on the infamous banned list. Anybody hear about that out there? It's all over the internet. Supposedly, Premiere Radio and Clear Channel have banned this and a whole bunch of other songs. I've got some of the other ones too. I've been checking. So, if it's true, then here you go. There's your banned music. If it's not true, and I don't think it is, because I went to a Premiere site and looked it up, Clear Channel site, and they deny there's any ban list at all. But it sure is going around the internet. So I don't ban songs, and I don't think my company does either. At least they have an official absolute denial. So it's another internet rampage out there with people just making things up. Shame, shame, shame, shame. In a moment, we will continue with open lines to the top of the hour when we'll begin to talk about biological and chemical terrorism and what it would mean, what they really could do. That's what I want to know, what they could really do and what we could expect. Nobody else is talking about it, so I thought we would. They all talk about the possibility and answer questions. Say yes, it's a worry, but then you don't hear any more about it. Except maybe a word or two about anthrax. So if you want to know what they could really do, we'll be talking about that at the top of the hour.
@@ -290,7 +290,7 @@ Yes, you. Well, actually, 5,000 would be all right, sir. You need to pressurize 
 I didn't mean to call in on the international line.
 
 [00:33:01] Art Bell:  
-Okay, well in that case, sir, I've got to. I've got to go. Thank you very much. You'll have to call on one of the regular lines. I appreciate the admission, first time caller line. You're on the air. Hello.
+Okay, well in that case, sir, I've got to. I've got to go. Thank you very much. You'll have to call on one of the regular lines. I appreciate the admission, first-time caller line. You're on the air. Hello.
 
 [00:33:08] Caller 8 (Iron Mike):  
 Hello, Art.
@@ -452,7 +452,7 @@ Why would you think? Why would you think that would stop them?
 And I don't. And that's what really makes me nervous because I have heard absolutely nothing as far as what will be done as far as security.
 
 [00:37:59] Art Bell:  
-All right. Well, I imagine you'll be hearing about it real soon. Don't worry about it. There'll be so much security there, you won't know what to do. You'll be so busy if you're really in security. First time caller line, you're on the air. Hello.
+All right. Well, I imagine you'll be hearing about it real soon. Don't worry about it. There'll be so much security there, you won't know what to do. You'll be so busy if you're really in security. First-time caller line, you're on the air. Hello.
 
 [00:38:08] Caller 11 (George):  
 Yes. All right. It's a pleasure to talk to you, George from Queens, New York.
@@ -509,7 +509,7 @@ Yes, the ones that are actually suitable for anthrax are unavailable.
 I see. Wonderful news. All right, George. Thank you. I got to scoot. Here's another one on the banned list. The alleged banned list. I'm Art Bell.
 
 [00:42:00] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:42:30] Art Bell:  
 Now, being afraid won't do you any good, but knowing the score is a good idea. That's what we're going to do this hour with Craig O. Thompson. We're going to find out what the score is. Pulling no punches, we're going to try and find out what a guy with a crop duster could really do, because right now they're grounded and/or they can't get near cities. So our federal government, obviously, you know, thinks something is going on, and there probably is. It's probably a good realization to come to. In a moment, we'll find out what it's all about. If you can't handle information like this, you might want to tune out, because that's what we're going to talk about. All right, here we go. I now have for you an expert on the subject of terrorism and nuclear, biological, chemical warfare, NBCW, if you will, and a member of the International Association of Counterterrorism and Security Professionals, author Craig O. Thompson, who researched terrorism for well over a decade. A long time to be looking into what these people do-and what we're going to try to do is with Craig is to have him pull no punches and basically tell us what a guy could do with a crop duster. Craig, welcome to the program.
@@ -713,7 +713,7 @@ Again, Art, it would depend on the amount of dispersal, whether it's 100 grams o
 Lots of duct tape. Okay, I think I've got it. Hold it right there. We'll be right back. Craig O. Thompson is my guest. I'm Art Bell.
 
 [01:02:25] Ross Mitchell (recording):  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:59] Art Bell:  
 We are discussing with Craig O. Thompson what a guy in a crop duster could do, and it is an item of terror to be sure. But I think that everybody should understand exactly what it is that, as a nation, we are really facing right now. Obviously, the government thinks it's a threat, since they've grounded planes. And I think that you should know. I certainly want to know what it is we're looking at. So that's what we're talking about. Stay right there. Just before we go back to Craig, here's Earl, who's in Hawaii. He was a crop duster for 50 years. Earl, what can a crop duster do?
@@ -923,7 +923,7 @@ Absolutely.
 Hold on, Craig. The question becomes, where is the top of the aerosol? Oh, sure. Hold on a second. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [01:23:52] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:27] Art Bell:  
 My guest is Craig O. Thompson, and we're talking about nuclear, biological, and chemical warfare. And my guest, by the way, has a book. I don't know whether you've seen it. It's a, it's about terrorism, and it's called Omar. And I suspect you can get it on `Amazon.com` and all the usual suspects. At any rate, you certainly might want to consider it. Speaking of fiction, I've got a piece of it for you, and we'll find out how much it really is fiction in a moment. Stay right there. One of my fast blast people contributed the following, and it's in the form of a link, by the way, on our website right now, under the links section. It's entitled "Diary of an Anthrax Attack."
@@ -1049,7 +1049,7 @@ This is not an easy question to answer, mainly because this comes from a man who
 All right, hold it right there, kind of like a spurned woman scenario, huh? I'm Art Bell, and this is Coast to Coast AM. We'll be right back.
 
 [01:44:10] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:44:56] Art Bell:  
 You know, it seems like as a nation we're having to grow up too fast. We should have had more time, but all of a sudden it's getting really nasty out there, and biological and chemical warfare certainly would be at the right, right, the very center of all that. I'm Art Bell. My guest is Craig O. Thompson, and he'll be right back. By the way, just as a side note, the sun has spit out a very powerful X6 class event, a gigantic solar flare which is headed directly for Earth. And I'm seeing all kinds of interesting notes here. The proton event ongoing is contaminating the equipment that measures solar wind density, speed, temperature. Values reported by SEC, according to the NOAA site, are incorrect. Contamination began 24 September 1602 UTC. UTC expected to continue into the 25th. So we've had a big, big, big solar event out there, and this time apparently it's headed right at us. We are discussing nuclear, biological, and chemical warfare. And Craig, here's another one for you. Off track a little bit, but a question: If one of those airplanes, instead of crashing into the World Trade Center, had crashed into a nuclear containment building, what would have probably occurred?
@@ -1235,7 +1235,7 @@ Sure.
 All right, stay right there. Craig O. Thompson is my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:06:07] Ross Mitchell (recording):  
-Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:42] Art Bell:  
 Well, it really is the end of innocence for us, isn't it? The end of the innocence. It's never going to be the same, is it? When we have to worry about terrorists, people with crop dusters, aerosol sprays, and who knows what? And that's the kind of war we're going to have. It really is over, and it's never going to be quite the same. I suppose we'll just adapt and change. Maybe. I'm Art things are never going to be quite the same. Debbie from Northeast Ohio writes to me, Art. When it gets right down to it, you have to take care of yourself and not count on the government. And I guess that's probably true, isn't it, Craig?
@@ -1382,7 +1382,7 @@ Yep. Yeah, I think the crop duster from Hawaii made a really, really good point,
 Well, it's so easy to fly. I mean, I lived, I grew up in California and saw crop dusters all the time. We traveled up the Central Valley and again, as I mentioned, we had relatives that grew great crops there, quite hundreds of thousands of acres of crops there. And yes, those things, these guys are expert flyers. Now the question is, as we know, those who were inquiring of the crop duster that appeared, I believe it was probably the same one on the Larry King show that we've seen on the news. As they were inquiring, they were asking some pretty silly questions. Well, you know, is this easy to fly? And you know, how much can it carry? And you know, the kinds of things that if you got into a plane like that, versus let's say being trained in a jetliner and simulators and so forth. There may be some similarities, but if you know how to control it, and if you have the same type of control and ability to do the low flying under the radar and in very long fairly long distances, those things can fly for quite some distance, as I understand it. Yes, you could carry it out without being detected.
 
 [02:18:30] Art Bell:  
-All right, first time caller line. You're on the air with Craig O. Thompson. Hi.
+All right, first-time caller line. You're on the air with Craig O. Thompson. Hi.
 
 [02:18:35] Caller 20:  
 Hi, Mr. Bell. Honored to speak to you. Thank you. Tried so many times to get in. This is my first time. I was successful. Yes, I do have a question. In my mind, because I can't quote the author that said this, but to defeat the enemy, we have to know the enemy's mind. And you know, if I were the enemy or the terrorist, and I hated America the way these people do, obviously they're basically, in my mind, they're totally insane and below the scale of evolution. In any event, what is the let me get to my question? What is the possibility that they could construct, or how difficult would it be for them to construct a nuclear device to construct a nuclear device here in the states using materials that were, you know, obviously smuggled in. I know they have to get hold of plutonium to do that. But a small nuclear device, you know, you could put that thing in a 20-gallon trash can, and you could set it in the middle. I'm in Denver. You could put it in the middle of downtown Denver, whatever. You could even get away, put it on a timer. And it seems to me that if they really wanted to hurt us, that that would be a much more. I mean, I and I don't dispute what your guys are talking about. I've listened the whole show, and all these threats are very real. And but it just seems to me that maybe we're you know we're again underestimating them.
@@ -1433,7 +1433,7 @@ With a biological event, you would probably be contained within a region, within
 All right, hold it right there. We're at the half-hour mark. Craig O. Thompson is my guest. I'm Art Bell.
 
 [02:26:14] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:26:52] Art Bell:  
 Well, at the beginning of this program, my intent was to ask somebody who knows what can a guy in crop duster do? And we certainly had an answer, or multiple answers to that question, haven't we? Bluntly, what could be done? Maybe it was better not to ask the question. Anyway, that is certainly what we're facing now, isn't it? And we'll get back to more of it in a moment. Craig O. Thompson has written a book called Omar, available, I'm sure, at `Amazon.com` and other places where you can buy books. What was the scenario in Omar, Craig?
@@ -1520,7 +1520,7 @@ I was vaccinated for smallpox, obviously. So, am I safe?
 As was I, and right, right around the same period as you were, I'm sure. I talked with an expert last week on this, and the question is, it's highly probable that we would need to be revaccinated.
 
 [02:34:24] Art Bell:  
-Uh-huh. Great. Okay, first time caller line, you're on the air with Craig O. Thompson. Hi.
+Uh-huh. Great. Okay, first-time caller line, you're on the air with Craig O. Thompson. Hi.
 
 [02:34:30] Caller 22 (Richie):  
 Hi. This is Richie in San Diego.

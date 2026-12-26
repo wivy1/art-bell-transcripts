@@ -2601,7 +2601,7 @@ Probably not. I mean, they probably did it voluntarily. I well, he didn't tell t
 Well, it was a small group or something like that from California originally, wasn't it? Would they have a branch in California?
 
 [02:39:14] Art Bell:  
-Well, I mean those who followed him. That's those are the ones you were talking about. Will he give back their money? I think. What do you think? I think he should. All right. Well, thank you very much. I doubt that he will, and I'm sure they went voluntarily. And I guess my point, driven with a bit of dry humor, was if you pick up sticks and use your money to go Texas see God on Channel 18, I wouldn't necessarily expect to get your money back. First time caller line, you're on the air.
+Well, I mean those who followed him. That's those are the ones you were talking about. Will he give back their money? I think. What do you think? I think he should. All right. Well, thank you very much. I doubt that he will, and I'm sure they went voluntarily. And I guess my point, driven with a bit of dry humor, was if you pick up sticks and use your money to go Texas see God on Channel 18, I wouldn't necessarily expect to get your money back. First-time caller line, you're on the air.
 
 [02:39:45] Caller 9 (Chuck):  
 Good morning, Art.

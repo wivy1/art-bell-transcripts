@@ -209,7 +209,7 @@ Well, see, that's right. That's exactly it. You've hit it right on the head. Tha
 And we'll be watching next year.
 
 [00:23:52] Art Bell:  
-Yes, indeed. Thank you very much. I've always thought that sort of a secret society kind of thing. I mean, not exactly like the Illuminati. We're going to do an Illuminati line next year, by the way, for members of the Illuminati. That should be fun. I'm not even sure what the Illuminati is all about. This will be my great opportunity to find out. I guess we've had Men in Black lines and Alien lines, and you name it. So, we're going to have an Illuminati. Well, I suppose it could be Illuminati slash Trilateral Commission type line for members. But I'm particularly interested in the Illuminati, so we'll do that sometime next year. Separation between the sexes, huh? I think she was holding back. First time caller line, you're on the air. Hello.
+Yes, indeed. Thank you very much. I've always thought that sort of a secret society kind of thing. I mean, not exactly like the Illuminati. We're going to do an Illuminati line next year, by the way, for members of the Illuminati. That should be fun. I'm not even sure what the Illuminati is all about. This will be my great opportunity to find out. I guess we've had Men in Black lines and Alien lines, and you name it. So, we're going to have an Illuminati. Well, I suppose it could be Illuminati slash Trilateral Commission type line for members. But I'm particularly interested in the Illuminati, so we'll do that sometime next year. Separation between the sexes, huh? I think she was holding back. First-time caller line, you're on the air. Hello.
 
 [00:24:53] Caller 4:  
 Hi, Art.
@@ -365,7 +365,7 @@ Baseball game, boy. All right. Well, we've got you. You are officially number fi
 Okay, Art. Thank you.
 
 [00:29:53] Art Bell:  
-Horrible. A Goodyear blimp blowing up, or if not blowing up, then crashing into a field. The record for the Goodyear blimps has been tremendous. As a matter of fact, I heard John Madden in one of the games this last weekend say there are three new Goodyear blimps presently under construction. I don't think one has ever come down, has it? Not that I know of. First time caller line, you're on the air. Hello.
+Horrible. A Goodyear blimp blowing up, or if not blowing up, then crashing into a field. The record for the Goodyear blimps has been tremendous. As a matter of fact, I heard John Madden in one of the games this last weekend say there are three new Goodyear blimps presently under construction. I don't think one has ever come down, has it? Not that I know of. First-time caller line, you're on the air. Hello.
 
 [00:30:21] Caller 6 (Cheryl):  
 Hi, Art. How are you doing?
@@ -1808,7 +1808,7 @@ All right,
 That was H1N1. This is now H5N1, which is basically the same flu that caused outbreaks in 1918, 1957, 1968, 1997 in the USSR, and I'm sorry, 1977 in the USSR, and 1968 was the Hong Kong flu, which so many people caught in San Francisco and killed a lot of people in the United States, and now the chicken flu in '97.
 
 [02:39:56] Art Bell:  
-All right, all right. Here we go to the phone. First time caller line. You're on the air with Sean David Morton. Hello.
+All right, all right. Here we go to the phone. First-time caller line. You're on the air with Sean David Morton. Hello.
 
 [02:40:02] Caller 9:  
 Good evening, Mr. Bell.
@@ -1946,7 +1946,7 @@ Well, yeah, I do. What I was going to say about that was he did successfully mak
 That was the whole Colorado Springs experiment. And question is now: Are they using them, and where are they using them and what I was picking up was that there were stations in Africa, Ecuador, the northern part of Canada, and Alaska that seem to all be sort of playing against each other.
 
 [02:48:56] Art Bell:  
-All right, first time caller line, you're on the air with Sean David Morton. Hello.
+All right, first-time caller line, you're on the air with Sean David Morton. Hello.
 
 [02:49:01] Caller 13:  
 Art.
@@ -2213,7 +2213,7 @@ Oh yes.
 So as long as they continue along the lines of it being a medicinal herb, but the laws against that are going to collapse as these organized structures are going to collapse. We shouldn't be speaking in terms of destruction anymore. We should be thinking in terms of de-structuring because all of this is about to become de-structured all around you.
 
 [03:02:49] Art Bell:  
-All right. First time caller line. You're on the air with Sean David Morton.
+All right. First-time caller line. You're on the air with Sean David Morton.
 
 [03:02:54] Caller 20 (Chip):  
 Hello. Thank you. This is Chip from Kansas City.

@@ -914,7 +914,7 @@ I think that it could be boiled down to when you say it, you begin to make it so
 Well, I think that's probably true of anything, because everything has to be preceded by thought. Everything that is ever created in the world must start first with thought, with the dream, to become a reality.
 
 [01:14:59] Art Bell:  
-There you are. Good answer. All right, here we go. First time caller line. You are on the air with Dolores Cannon.
+There you are. Good answer. All right, here we go. First-time caller line. You are on the air with Dolores Cannon.
 
 [01:15:05] Caller 1:  
 Hi. Hello, Mr. Bell. Hello, Miss Cannon.
@@ -1481,7 +1481,7 @@ Well, that's up to us.
 It's up to us. It's all in our hands.
 
 [01:47:00] Art Bell:  
-First time caller line. Not a lot of time left. You're on the air with Dolores Cannon.
+First-time caller line. Not a lot of time left. You're on the air with Dolores Cannon.
 
 [01:47:04] Caller 11 (Graham):  
 Dolores, how are you doing? Okay.

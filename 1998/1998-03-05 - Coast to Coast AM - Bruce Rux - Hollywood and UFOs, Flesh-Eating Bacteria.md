@@ -1096,7 +1096,7 @@ All right. All right. Stay right where you are, and we'll be back to you after t
 Sure. All right. One quick thing is a confirmation on that exploding bullet. It came from Dr. Benjamin Aaron, who was the head of the cardiothoracic surgery at George Washington University Medical Center, and was reported in The Mortal Presidency by Robert E. Gilbert.
 
 [01:09:45] Art Bell:  
-Okay, I appreciate that. I, you know, if we had our little instant thing, I'm sure your credibility rating would have just gone up two or three ticks immediately. All right, lots of people want to talk, so here we go. First time caller line, you're on the air with Bruce Rux.
+Okay, I appreciate that. I, you know, if we had our little instant thing, I'm sure your credibility rating would have just gone up two or three ticks immediately. All right, lots of people want to talk, so here we go. First-time caller line, you're on the air with Bruce Rux.
 
 [01:10:01] Caller 2:  
 Yes, hello.
@@ -1495,7 +1495,7 @@ Go ahead and quote it again. Tell him again. I mean, it has already happened. Wh
 They got him to fire the Morse Allen, who was the head of the CIA's hypnosis branch at that time in 1954. On February 19th of that year, got his secretary to fire a gun full of blanks at a woman, convinced that that woman was her rival, and she had no memory of even doing it afterwards. That's in the CIA's actual documents, as reported by John Marks. If you want to doubt a former State Department member and those documents, you were more than. I mean, you can certainly do that, but that's where it came from.
 
 [01:28:34] Art Bell:  
-All right, first time caller line, you're on the air with Bruce Rux. Hi.
+All right, first-time caller line, you're on the air with Bruce Rux. Hi.
 
 [01:28:38] Caller 6:  
 Yeah, how you doing, Art?
@@ -2131,7 +2131,7 @@ Really?
 Yeah. And William Parker was hooked up with the CIA. That's testified to by Victor Marchetti. He didn't name Parker specifically, but he did say that the major members, the highest up people in various local police departments, did come down to Camp Peary and train with the CIA.
 
 [01:55:28] Art Bell:  
-Well, I think you're starting to get to me. First time caller line, actually Hollywood line. You're on the air with Bruce Rux. Hello.
+Well, I think you're starting to get to me. First-time caller line, actually Hollywood line. You're on the air with Bruce Rux. Hello.
 
 [01:55:35] Caller 13:  
 Yeah, but I'm not going to talk to them. I'm going to talk to you real quick. All right.

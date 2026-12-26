@@ -842,7 +842,7 @@ Ya, I get some of the email and faxes, after you've done a show with me, and tha
 Shoot.
 
 [03:05:30] Art Bell:  
-Alright, here they come. First time caller line you're on the line with Major Ed Dames.
+Alright, here they come. First-time caller line you're on the line with Major Ed Dames.
 
 [03:05:42] Caller 1 (Joe):  
 Ya, this is Joe from Las Vegas, Nevada. Ya, I do some remote viewing myself and I'd like to get the Major's opinion on it. Okay, in the remote future, I was driving to work and I watched the Sun rise in the wrong degree, wrong area, and then I noticed that the most prominent people, who had money, were all gone in their shelters. That day I got home and I watched the news and they said that Solar flares are affecting the weather, causing some areas of the world to have blizzards and some areas to have over 150-degree heat. Then, the next day, I watched a tidal wave come over the Mount Charleston area and flood out the whole Las Vegas area.
@@ -1013,7 +1013,7 @@ That's my failing.
 No, it's not a failing. It's very human.
 
 [03:38:24] Art Bell:  
-Ya, maybe it is. First time caller line you're on the air with Art Bell and Major Dames. Hi.
+Ya, maybe it is. First-time caller line you're on the air with Art Bell and Major Dames. Hi.
 
 [03:38:36] Caller 5:  
 Good morning, Art. I'm in Kennewick, Washington. I'm a nuclear operator out in the Hanford area and my question is, what kind of dose rate are we looking at, this is directed at Ed? I was wondering what kind of dose rate we're looking at from this Sun flare that we're supposedly going to get?
@@ -1289,7 +1289,7 @@ I can look at myself and know I'm not the finished state, that's for sure.
 These caterpillars that we are.
 
 [04:10:25] Art Bell:  
-Okay, here we go. First time caller line you're on the air with Major Ed Dames. Where are you, please?
+Okay, here we go. First-time caller line you're on the air with Major Ed Dames. Where are you, please?
 
 [04:10:43] Caller 9 (Randy):  
 I'm in Fresno, this is Randy. Hi, Art. Hi, Ed. I have a lot of dogs and I was just wondering how are we going to be able to take care of our pets and do you see people herding animals indoors to help them survive for the future?
@@ -1601,7 +1601,7 @@ Yes, sir.
 Oh. We taught doctors and professionals that course. That was $4500.00 for nine days and that did not include lodging. This covers more than that and it's a permanent record. You can go back, replay the tape, and that's something that my students, in class, couldn't do. They had to take notes fast and furious and then do the work.
 
 [04:47:48] Art Bell:  
-Okay, caller? Take care. First time caller line you're on the air with Major Ed Dames and Art Bell. Hi.
+Okay, caller? Take care. First-time caller line you're on the air with Major Ed Dames and Art Bell. Hi.
 
 [04:48:02] Caller 17 (Charles):  
 Yes, hi, this is Charles from Las Vegas. How are you gentlemen, tonight? Ya, I had two quick questions. I'll just go ahead and ask them both and listen off the air if it's okay. The first one is in regard to May 5th, year 2000, and the planetary alignment. Are you familiar with that and any possible causes?

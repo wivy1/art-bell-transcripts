@@ -554,7 +554,7 @@ We're following the story of Billy Meier. It is one of the best documented UFO a
 
 I talked to my mom earlier. We're about to get the lines open. A little bit more information is what I want first from Randolph, and that's about these current photographs, the ones we are going to publish. But then we're going to open up these lines and allow you to ask him questions about Billy Meier, about the Billy Meier story, about the new photographs, about the Pleiadian civilization, about anything related you would like.
 
-Here are the numbers. First-time callers to this program may call at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. The toll free number for the West, if you're out West here, is 1-800-618-8255. 1-800-618-8255. East of the Rockies, anywhere back there, it's 1-800-825-5033. Anywhere east of the Rockies, 1-800-825-5033. With that, back to my guest, Randolph Winters. Randolph, are you there?
+Here are the numbers. First-time callers to this program may call at area code 702-727-1222, 702-727-1222. The wildcard direct dial lines are area code 702-727-1295, 702-727-1295. The toll-free number for the West, if you're out West here, is 1-800-618-8255. 1-800-618-8255. East of the Rockies, anywhere back there, it's 1-800-825-5033. Anywhere east of the Rockies, 1-800-825-5033. With that, back to my guest, Randolph Winters. Randolph, are you there?
 
 [00:50:08] Randolph Winters:  
 I'm still here.

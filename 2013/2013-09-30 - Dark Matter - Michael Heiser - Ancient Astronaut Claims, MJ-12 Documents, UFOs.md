@@ -1528,7 +1528,7 @@ Yep. You too.
 Bye bye.
 
 [03:26:56] Crystal Gayle (recording):  
-This is a song that we wrote for a late night talk show radio host, Art Bell, and we had a great time writing this one.
+This is a song that we wrote for a late-night talk show radio host, Art Bell, and we had a great time writing this one.
 
 [03:27:58] Art Bell:  
 Oh, good night, everybody. And remember, if you have an idea for what we can call our special show, the one on Halloween, I thought just Dark Matter Halloween. But if listen, if you've got brainstorm or a vision, be sure and email it to me. And don't forget, ghost stories, those can be emailed as well, along with your phone number. If it's a good one, we'll call you. Good night.

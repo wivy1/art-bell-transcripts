@@ -65,7 +65,7 @@ Right.
 And they were giving away a whistle.
 
 [00:24:11] John Draper:  
-Yeah, and apparently, if you glue one of the holes up and the whistle, blow the whistle, it's it the pitch is 2600 hertz, and that's the signal used by the phone company to disconnect a long distance call. Oh,
+Yeah, and apparently, if you glue one of the holes up and the whistle, blow the whistle, it's it the pitch is 2600 hertz, and that's the signal used by the phone company to disconnect a long-distance call. Oh,
 
 [00:24:27] Art Bell:  
 Disconnect it. To
@@ -113,7 +113,7 @@ No, you're just left with a silent nothingness. It's just there. And what you do
 Any number,
 
 [00:25:42] John Draper:  
-Any long distance number.
+Any long-distance number.
 
 [00:25:44] Art Bell:  
 Really?
@@ -239,7 +239,7 @@ They use two tones out of six.
 So you began to get very interested, I presume, in, I mean, the word is hacking, in in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
 
 [00:29:10] John Draper:  
-Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I-
+Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-
 
 [00:29:37] Art Bell:  
 In other words-
@@ -425,7 +425,7 @@ Well, I have voicemail because I don't have a place to live.
 Has the oh I I see. Has the phone company banned you forever?
 
 [00:35:56] John Draper:  
-No, I pay my bill just like everybody else. If you have voicemail, and I have a, I have an inexpensive long distance service that provides me with exceptionally good rates and six-second billing. It's a no surcharge for an eight hundred access number.
+No, I pay my bill just like everybody else. If you have voicemail, and I have a, I have an inexpensive long-distance service that provides me with exceptionally good rates and six-second billing. It's a no surcharge for an eight hundred access number.
 
 [00:36:12] Art Bell:  
 Wow.
@@ -5013,7 +5013,7 @@ A good side of the breakup.
 Yeah.
 
 [03:02:07] John Draper:  
-There are a lot of long distance companies now. In fact, if you get onto my website, there there is a long distance company that I'm helping promote as well. I won't go into details. You just have to go there and look at it yourself.
+There are a lot of long-distance companies now. In fact, if you get onto my website, there there is a long-distance company that I'm helping promote as well. I won't go into details. You just have to go there and look at it yourself.
 
 [03:02:23] Art Bell:  
 All right. Listen, this is probably the longest phone call you've had.

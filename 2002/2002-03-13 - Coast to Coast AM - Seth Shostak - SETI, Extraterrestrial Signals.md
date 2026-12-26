@@ -17,7 +17,7 @@ I think my wife made a crack. We, I went into the other room during the break an
 It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
 
 [00:26:28] Art Bell:  
-First time caller line. You're on the air. Good morning.
+First-time caller line. You're on the air. Good morning.
 
 [00:26:30] Caller 1 (Michelle):  
 Good morning, Art. How are you doing?
@@ -294,7 +294,7 @@ No, I haven't.
 I believe I called last week and you kind of scoffed at the idea that I'm the one that named the god.
 
 [00:35:11] Art Bell:  
-Oh, I did. I went, oh my god, like that, and you were gone, just like you are right now. So, you know, you've tried about ten different approaches, but it always goes back to my God, my God. It's my God for everything, my God for the rash, my God for whatever the subject is. You see, what you really want to do is just talk about my God. You don't want to talk about any things we bring up. We, you just use them as little wedges to talk about my God, and it's not going to work. First time caller line, you're on the air. Hello.
+Oh, I did. I went, oh my god, like that, and you were gone, just like you are right now. So, you know, you've tried about ten different approaches, but it always goes back to my God, my God. It's my God for everything, my God for the rash, my God for whatever the subject is. You see, what you really want to do is just talk about my God. You don't want to talk about any things we bring up. We, you just use them as little wedges to talk about my God, and it's not going to work. First-time caller line, you're on the air. Hello.
 
 [00:35:45] Caller 5 (Rick):  
 Hello, Art.
@@ -1692,7 +1692,7 @@ Oh, fourteen or fifteen billion years ago.
 So we're the new kids.
 
 [02:22:37] Art Bell:  
-We are the new new kids, indeed. All right, let's go to the phones and see what we get. Lots of calls out there. First time caller line. You're on the air with Dr. Seth Shostak in Puerto Rico. Hello.
+We are the new new kids, indeed. All right, let's go to the phones and see what we get. Lots of calls out there. First-time caller line. You're on the air with Dr. Seth Shostak in Puerto Rico. Hello.
 
 [02:22:50] Caller 9 (Gordon):  
 Yes, hello.
@@ -2020,7 +2020,7 @@ It would still be a good 30, 40 years out.
 Yep.
 
 [02:42:17] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Shostak. Hi.
+All right. First-time caller line. You're on the air with Dr. Shostak. Hi.
 
 [02:42:21] Caller 13 (Louis):  
 Yes, sir. Louis from Miami, Florida.

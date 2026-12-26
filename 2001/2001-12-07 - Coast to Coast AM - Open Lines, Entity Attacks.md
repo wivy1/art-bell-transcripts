@@ -2209,7 +2209,7 @@ Hello.
 Hi.
 
 [01:53:56] Caller 21 (Tina):  
-Hi, Art. I'm a first time caller. My name's Tina, and I'm calling from the San Gabriel Valley in California.
+Hi, Art. I'm a first-time caller. My name's Tina, and I'm calling from the San Gabriel Valley in California.
 
 [01:54:02] Art Bell:  
 All right, Tina.

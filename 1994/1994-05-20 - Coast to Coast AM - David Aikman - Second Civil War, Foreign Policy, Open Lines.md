@@ -330,7 +330,7 @@ It is, but the consensus seems to be that they may well already have one or two 
 Right. That's true, and of course, he has made about as unequivocal statements as you can make without looking. Let's hope he doesn't, but without looking, very very uncertain if he backs down.
 
 [00:27:47] Art Bell:  
-All right, to another call on our toll free line. You're on the air with David Aikman. Good evening.
+All right, to another call on our toll-free line. You're on the air with David Aikman. Good evening.
 
 [00:27:53] Caller 2 (Sunshine):  
 There is a guy. Oh, you have a guest here.
@@ -1586,7 +1586,7 @@ Ah, it's a well, it's a new age kind of Peruvian. I don't know what to call it, 
 I think it's wonderful. It has that marvelous sort of Andean quality to it that I find very attractive.
 
 [01:49:13] Art Bell:  
-Yes, yes, I do as well. I've been in love with it now for a couple of years. Thank you. All right, to our toll free line, you're on the air with David Aikman. Good morning.
+Yes, yes, I do as well. I've been in love with it now for a couple of years. Thank you. All right, to our toll-free line, you're on the air with David Aikman. Good morning.
 
 [01:49:23] Caller 24 (James):  
 All right, how you doing? James, up in Eugene, Oregon.
@@ -1746,7 +1746,7 @@ Well, isn't is that the way countries rot?
 Well, in many ways, it is. I mean, there's a biblical principle: you know, righteousness exalts a nation. I think if you have leadership which is ethically flawed in a major way, that flaw is going to begin to be is going to infect the system as a whole, and I think the country pays a heavy price for it.
 
 [01:56:23] Art Bell:  
-A heavy price, yes. On the toll free line, you're on the air with David Aikman. Where are you calling from, please? Hello there. No, missed another one. On the wild card line, you're on the air with David Aikman. Good evening.
+A heavy price, yes. On the toll-free line, you're on the air with David Aikman. Where are you calling from, please? Hello there. No, missed another one. On the wild card line, you're on the air with David Aikman. Good evening.
 
 [01:56:36] Caller 27:  
 Good evening. I read the book, and it's a marvelous book.
@@ -2111,7 +2111,7 @@ I don't believe that, and I hate to be classist about this, but these are not hi
 [02:22:33] Art Bell:  
 All right, I've got the message. Thank you. Thank you. I appreciate the call. Yeah, you. Yeah, that's the same way I feel about it. You know, maybe he propositioned her, but you just don't. You don't meet a woman, you know, and then just sort of drop your pants for inspection or approval or something. I mean, you know, by the time you get to be a certain age, you realize that most women wouldn't exactly respond positively to such a crude presentation. It's no way to win women.
 
-So it seems so unlikely, but I've learned over the years that the most unlikely things can happen, and sometimes do, and so I guess I'm just I'm not that surprised anymore. Maybe it did. Who knows? On our toll free line, you're on the air. Good morning.
+So it seems so unlikely, but I've learned over the years that the most unlikely things can happen, and sometimes do, and so I guess I'm just I'm not that surprised anymore. Maybe it did. Who knows? On our toll-free line, you're on the air. Good morning.
 
 [02:23:25] Caller 32 (Marcus):  
 Good morning.
@@ -2213,7 +2213,7 @@ Well, all right, thank you.
 Thank you.
 
 [02:28:19] Art Bell:  
-Bye. That was a good call. Open talk radio, cruising to the bottom of the hour now. We'll break for the local stations to do their biz, and we'll come back with more talk radio. So, grab a telephone and join us. The toll free number 1-800-618-8255.
+Bye. That was a good call. Open talk radio, cruising to the bottom of the hour now. We'll break for the local stations to do their biz, and we'll come back with more talk radio. So, grab a telephone and join us. The toll-free number 1-800-618-8255.
 
 [02:29:10] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
@@ -2261,7 +2261,7 @@ Well, all right, I'll buy off on that one.
 I mean, we all were. I mean, we're. If there was any slaves left in this country, I'd like to know. But we're all American born now.
 
 [02:31:20] Art Bell:  
-Well, I like that one. All right, I think it's a fool's game to sit here and say, well, I was much more repressed and mistreated than you were anyway. It's so it's a fool's game, and really we should all be we all are Americans. Most of us. The toll free line, you're on the air. Hello.
+Well, I like that one. All right, I think it's a fool's game to sit here and say, well, I was much more repressed and mistreated than you were anyway. It's so it's a fool's game, and really we should all be we all are Americans. Most of us. The toll-free line, you're on the air. Hello.
 
 [02:31:39] Caller 2 (Sunshine):  
 Oh, I said there was a God earlier, and isn't there?
@@ -2495,7 +2495,7 @@ But you know, I'm going to hand them a copy of Huckleberry Finn and say, "Go to 
 [02:40:45] Art Bell:  
 All right, thank you very much for the call. You see, I agree with that, and so I want to be clear about that. I don't care what adults want to watch; that's their business, and they understand fully what they're watching.
 
-But little children are like little computers, and they really are, you know. And it's basically a case of garbage in, garbage out. I believe that if you continually inject nothing but garbage, eventually you're going to get nothing but that out, and I think that's what we're getting right now. And I think, to some degree, and I don't want to put a percentage on it, to some degree, television is responsible. On the toll free line, you're on the air. Hi. Hello there.
+But little children are like little computers, and they really are, you know. And it's basically a case of garbage in, garbage out. I believe that if you continually inject nothing but garbage, eventually you're going to get nothing but that out, and I think that's what we're getting right now. And I think, to some degree, and I don't want to put a percentage on it, to some degree, television is responsible. On the toll-free line, you're on the air. Hi. Hello there.
 
 [02:41:30] Caller 36 (Leonard):  
 Hello.
@@ -3347,7 +3347,7 @@ People who have done things wrong, they should run for senator.
 He's putting himself up to the judgment of the voters, and he's got a lot of courage to do that.
 
 [03:13:53] Art Bell:  
-All right, you two, I've got to hold it there. We're out of time. Thank you both very much, and have a good morning. Well, that was a good one. We didn't get Doc back, but that was nevertheless a very, very good debate on the toll free line. You're on the air. Good morning.
+All right, you two, I've got to hold it there. We're out of time. Thank you both very much, and have a good morning. Well, that was a good one. We didn't get Doc back, but that was nevertheless a very, very good debate on the toll-free line. You're on the air. Good morning.
 
 [03:14:07] Caller 48:  
 Yes, Art.
@@ -3393,7 +3393,7 @@ Suggesting. Well, see. All right. Thank you, Larry Nichols.
 
 Here's a fax. Dear Art, Pauline, Pauline, and I sent a fax last night, but it's almost 4:00 a.m. and you didn't comment on it. Our question was, if Mrs. Kennedy was going to be buried with Jack Kennedy or with Onassis. The front page today of the Arizona Republic says she'll be buried at Arlington alongside the slain president. Also, why do you think it's so important for her comments after the assassination to be kept from the American public, only to be revealed 50 years after her children's death? Think it's possible for them to be released sooner? Her death to us is devastating. She will be missed, but we have to remember she is with and has been with Jack for over a day now. They've got a lot of catching up to do. I'm sure they're so happy now together again. That's from Curtis in Phoenix.
 
-Yes, I don't know how to comment on that. I think that Jacqueline should be buried where she wanted to be buried, and I'm sure that's what's occurring. That I guess is my comment. On the toll free line, you're on the air. Hello.
+Yes, I don't know how to comment on that. I think that Jacqueline should be buried where she wanted to be buried, and I'm sure that's what's occurring. That I guess is my comment. On the toll-free line, you're on the air. Hello.
 
 [03:16:13] Caller 49 (Walter):  
 Yeah. Hi, Art.
@@ -3477,7 +3477,7 @@ Anybody but Clinton.
 Anybody.
 
 [03:19:16] Art Bell:  
-Anybody but Clinton. All right. Thank you very much for the call. Wonder how many people are going to be like that come election day. ABC, they call it ABC. Anybody but Clinton. On the toll free line, you're on the air. Good morning.
+Anybody but Clinton. All right. Thank you very much for the call. Wonder how many people are going to be like that come election day. ABC, they call it ABC. Anybody but Clinton. On the toll-free line, you're on the air. Good morning.
 
 [03:19:29] Caller 51 (Mike):  
 Good morning, Art. This is Mike. Last time I called you was right after the election, and you had hung up on me.
@@ -3601,7 +3601,7 @@ You answered it very well. Thank you.
 Well, thank you.
 
 [03:25:18] Art Bell:  
-Take care. Yes, very well indeed. That was a good call. Yeah, I feel the same way, and I thought I would just ask so that some of you could articulate that yourself, and we could talk about why she was and is so special. Now I guess forever, huh? The fact of Jacqueline Kennedy is now turned into the no doubt growing myth about Jacqueline Kennedy, based certainly in reality. So years and years and years from now, when she's talked about, you'll know the truth, won't you? But it is the thing. It is the kind of thing that myths come from and build from this moment, and so it's really something to think about. We are not. We're really in America, pretty much anti-royalty, a lot of anti-royalty sentiment, and yet she most closely, certainly, approximates royalty for America, doesn't she? On the toll free line, you're on the air.
+Take care. Yes, very well indeed. That was a good call. Yeah, I feel the same way, and I thought I would just ask so that some of you could articulate that yourself, and we could talk about why she was and is so special. Now I guess forever, huh? The fact of Jacqueline Kennedy is now turned into the no doubt growing myth about Jacqueline Kennedy, based certainly in reality. So years and years and years from now, when she's talked about, you'll know the truth, won't you? But it is the thing. It is the kind of thing that myths come from and build from this moment, and so it's really something to think about. We are not. We're really in America, pretty much anti-royalty, a lot of anti-royalty sentiment, and yet she most closely, certainly, approximates royalty for America, doesn't she? On the toll-free line, you're on the air.
 
 [03:26:25] Caller 53:  
 Yeah, Art.

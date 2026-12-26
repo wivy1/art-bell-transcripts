@@ -1388,7 +1388,7 @@ They actually claim that now. Whether they're going to do it, whether they've tr
 Well, you know, HAARP is based on Nikola Tesla's work, and we know that in his lifetime he built a tower and devastated a huge area in Russia.
 
 [01:41:38] Art Bell:  
-All right, let's go to the phone and see what the people have to say. First time caller line, you're on the air with Ted Wright. Hi.
+All right, let's go to the phone and see what the people have to say. First-time caller line, you're on the air with Ted Wright. Hi.
 
 [01:41:43] Caller 10 (Ralph):  
 Hi, this is Ralph from Bakersfield.
@@ -1451,7 +1451,7 @@ Yeah.
 Hi. Hi.
 
 [01:43:56] Caller 11:  
-Oh, it's the first time caller line.
+Oh, it's the first-time caller line.
 
 [01:43:58] Art Bell:  
 Well, whatever. You're on the wild card line. Doesn't matter, sir. You're on the air.
@@ -2735,7 +2735,7 @@ Yeah.
 What exactly does lucid dreaming?
 
 [02:39:10] Art Bell:  
-Okay, we did an entire show on that, and I really can't go into it right now. Lucid dreaming basically is the ability to orchestrate your own dream. In other words, to, in essence, become conscious during a dream. A recognize the fact that you are conscious, and then, in effect, direct your own dream. That is a short 101 on it. First time caller line, you're on the air. Hi.
+Okay, we did an entire show on that, and I really can't go into it right now. Lucid dreaming basically is the ability to orchestrate your own dream. In other words, to, in essence, become conscious during a dream. A recognize the fact that you are conscious, and then, in effect, direct your own dream. That is a short 101 on it. First-time caller line, you're on the air. Hi.
 
 [02:39:36] Caller 26:  
 Hey, Mister Bell.
@@ -3179,7 +3179,7 @@ I mean, when you think about it, if you're God, it's one of the tools you have a
 Correct. Heard? I mean, is there any explanation on what these green meteors or whatever?
 
 [02:54:20] Art Bell:  
-Well, look. The traditional explanation is that you know certain chemicals will burn certain colors as they enter the atmosphere, and I'm sure that is true for a majority of things that enter our atmosphere. Certain mineral or chemical will burn a certain color, but we are having a very unusual amount of green fireballs. And do I have an explanation for it? No. Am I suspicious? Yes. I think it's proper to call everything that we don't understand, but that we see, a meteor. No, I'm very much against that because you don't really know until you have recovered something, and you can see it's a rock, and then you can say, "Oh yeah, it's a meteor." See, here it is. Otherwise, you don't know what it is. First time caller line, you're on the air. Hi.
+Well, look. The traditional explanation is that you know certain chemicals will burn certain colors as they enter the atmosphere, and I'm sure that is true for a majority of things that enter our atmosphere. Certain mineral or chemical will burn a certain color, but we are having a very unusual amount of green fireballs. And do I have an explanation for it? No. Am I suspicious? Yes. I think it's proper to call everything that we don't understand, but that we see, a meteor. No, I'm very much against that because you don't really know until you have recovered something, and you can see it's a rock, and then you can say, "Oh yeah, it's a meteor." See, here it is. Otherwise, you don't know what it is. First-time caller line, you're on the air. Hi.
 
 [02:55:12] Caller 33 (Louis):  
 Yes, this is Louis from Louisville.
@@ -3407,7 +3407,7 @@ Oh, I'd be dead then. If you've got to be pure of body, pure of heart, then I'd 
 Well, you don't have to be pure of heart and pure of body forever. Because I'm going to tell you something. There's some very wicked people out there with time travel.
 
 [03:01:33] Art Bell:  
-Well, that's what I've been hearing. I appreciate the call. Thank you. Time thieves. It figures, right? Now there would be something you could do. You could go to another time, and you could steal, and what a getaway! And you're gone. Wonder if that's where some things actually have gone. First time caller line, you're on the air.
+Well, that's what I've been hearing. I appreciate the call. Thank you. Time thieves. It figures, right? Now there would be something you could do. You could go to another time, and you could steal, and what a getaway! And you're gone. Wonder if that's where some things actually have gone. First-time caller line, you're on the air.
 
 [03:01:57] Caller 35:  
 Hi. Hey, Art. I was just wondering. I had a couple of questions. Do you got any pictures of that time travel machine on there?

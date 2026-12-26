@@ -1020,7 +1020,7 @@ Okay, good. I've got a lot of people that have been hanging on the line for a lo
 Sure.
 
 [01:46:18] Art Bell:  
-All right, here they come. First time caller line. You're on the air with Gordon Michael Scallion and Art Bell. Hello.
+All right, here they come. First-time caller line. You're on the air with Gordon Michael Scallion and Art Bell. Hello.
 
 [01:46:24] Caller 1 (JC):  
 Hi, Art. Is this me?

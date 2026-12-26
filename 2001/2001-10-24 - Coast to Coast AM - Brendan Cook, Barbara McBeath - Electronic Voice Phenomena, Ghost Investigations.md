@@ -281,7 +281,7 @@ They hardly have time for this, and I really believe that's why.
 And that just showed me when that it was such a spooky and effect feeling that he was in touch. And I do I've been listening to you for a while, and I think we've gotten away from the one thing that we that I've heard you speak of, and a lot of people is the shadow people.
 
 [00:14:12] Art Bell:  
-Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about the shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First time caller line, you're on the air. Hello.
+Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about the shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First-time caller line, you're on the air. Hello.
 
 [00:15:22] Caller 3 (John):  
 Hi.
@@ -419,7 +419,7 @@ All right,
 Good night, sir.
 
 [00:20:01] Art Bell:  
-All right, good night to you. First time caller line, you're on the air. Hello. Going once, going twice. Wildcard line, you're on the air.
+All right, good night to you. First-time caller line, you're on the air. Hello. Going once, going twice. Wildcard line, you're on the air.
 
 [00:20:08] Caller 7 (Scott):  
 Hi. Yeah, this is Scott. I'm driving in Nebraska right now.
@@ -515,7 +515,7 @@ Then you'll like it even better.
 Okay.
 
 [00:26:48] Art Bell:  
-All right. See you later. You know, there are still people out there, and I'm not one of them. I gave in long, long ago, and you should too. If you're, you know, sitting on the fence computer-wise, you probably ought to go ahead and get a computer. Join the world. It's safe mail for one thing, safer than mail right now. Boy, I bet the post office is having cats about that, huh? People opening less mail and everything. I mean, mail is their business, right? First time caller line. You're on the air. Hello.
+All right. See you later. You know, there are still people out there, and I'm not one of them. I gave in long, long ago, and you should too. If you're, you know, sitting on the fence computer-wise, you probably ought to go ahead and get a computer. Join the world. It's safe mail for one thing, safer than mail right now. Boy, I bet the post office is having cats about that, huh? People opening less mail and everything. I mean, mail is their business, right? First-time caller line. You're on the air. Hello.
 
 [00:27:25] Caller 9 (Justin):  
 Yes, sir.
@@ -935,7 +935,7 @@ And sometimes things have unintended reactions.
 Right.
 
 [00:41:02] Art Bell:  
-Yeah. So you know I'm thinking it over. First time caller line, you're on the air. Hello.
+Yeah. So you know I'm thinking it over. First-time caller line, you're on the air. Hello.
 
 [00:41:06] Caller 14 (Ken):  
 Okay. Hey, Art.
@@ -2699,7 +2699,7 @@ Girl Co. Girl Co. We've got some of those here in Nevada. All right, you two, we
 Okay.
 
 [02:35:55] Art Bell:  
-Okay. Here it comes. First time caller line. You are on the air with Brendan Cook and Barbara McBeath. Hello.
+Okay. Here it comes. First-time caller line. You are on the air with Brendan Cook and Barbara McBeath. Hello.
 
 [02:36:04] Caller 16:  
 Hello.
@@ -3086,7 +3086,7 @@ Yes, it's obvious that there's a completely different kind of EVP that we record
 Right, but there's probably several answers. All right. Maybe it's one of those alternative universes that they talk about.
 
 [02:48:46] Art Bell:  
-Maybe there may be a special little one for almost everybody. Thank you very much for the call. We're getting awfully short on time here. First time caller line, you're on the air with GIS. Hi.
+Maybe there may be a special little one for almost everybody. Thank you very much for the call. We're getting awfully short on time here. First-time caller line, you're on the air with GIS. Hi.
 
 [02:48:56] Caller 20:  
 Hi, Art. How you doing?

@@ -92,7 +92,7 @@ How are you?
 Fine.
 
 [00:15:41] Caller 3:  
-Good. Long time listener. I just wanted to make a comment about the program you had the other night when you had James Van Praagh.
+Good. Long-time listener. I just wanted to make a comment about the program you had the other night when you had James Van Praagh.
 
 [00:15:47] Art Bell:  
 Oh yes, that was last night.
@@ -173,7 +173,7 @@ Many have said that.
 And he said the primary weapon of the opposition to God was deception. Would it not follow that there would be opposition forces giving messages to mankind that were in direct contradiction to the messages given by the Spirit of God Himself?
 
 [00:18:27] Art Bell:  
-Sure. And only you can exercise your discernment and decide which is which, and that's what I allow you to do on this program. You see, I allow you to exercise your own discernment. I present information that's pretty much out on the edge. I know that it's what I enjoy doing. It's what I do, and then it's up to you to discern. You know, and you can sit there and say, "Ooh, what a bunch of BS," or you can embrace it as a truth that you believe. First time caller line, you are on the air.
+Sure. And only you can exercise your discernment and decide which is which, and that's what I allow you to do on this program. You see, I allow you to exercise your own discernment. I present information that's pretty much out on the edge. I know that it's what I enjoy doing. It's what I do, and then it's up to you to discern. You know, and you can sit there and say, "Ooh, what a bunch of BS," or you can embrace it as a truth that you believe. First-time caller line, you are on the air.
 
 [00:18:59] Caller 4:  
 Hello, Mr. Bell.
@@ -398,7 +398,7 @@ A week from, a week next. Is it next Monday? I think either next Monday or a wee
 Well, I'll listen and won't miss him. All right, thank you, Art.
 
 [00:24:59] Art Bell:  
-Thank you very much, and take care. As a matter of fact, I can probably tell you right now. I think it's a week from Monday. Let's see, Major Dames. Somewhere I've got the. I think it's a week from Monday. I think it might be. All right. Well, anyway, that's the best I can do. Either next Monday or a week from, I'll let you know. First time caller line, you're on the air.
+Thank you very much, and take care. As a matter of fact, I can probably tell you right now. I think it's a week from Monday. Let's see, Major Dames. Somewhere I've got the. I think it's a week from Monday. I think it might be. All right. Well, anyway, that's the best I can do. Either next Monday or a week from, I'll let you know. First-time caller line, you're on the air.
 
 [00:25:31] Caller 6:  
 Yes, hi, I'm calling from AM 1400 KMED in Medford, Oregon.
@@ -518,7 +518,7 @@ And you don't think it's playing God, then?
 No, but I do think that yes, that there would be errors and creating monsters, and because of that, I really don't think that we should, but we're probably going to anyway.
 
 [00:32:18] Art Bell:  
-Oh, we'll go ahead. There's no question about it, and I absolutely agree with you. It's going to happen as they experiment genetically on animals, and they do a lot of that. You know, like Dolly the sheep, as she pointed out, many many attempts, many horrible results before they got lucky. And that's fine if it's a sheep, but if it's humans you're talking about, could they abort them at an early stage if they detected abnormalities? Yes, I suppose so. But the right to life people are going to flip out. They're going to totally flip out because you have created life, and if that's what it is, then what you are doing is murder, even if it is a deformed fetus that is, you know, the result. It is murder. So this whole thing swims in deep, deep ethical problems. First time caller line, you are on the air. Hello. Hello.
+Oh, we'll go ahead. There's no question about it, and I absolutely agree with you. It's going to happen as they experiment genetically on animals, and they do a lot of that. You know, like Dolly the sheep, as she pointed out, many many attempts, many horrible results before they got lucky. And that's fine if it's a sheep, but if it's humans you're talking about, could they abort them at an early stage if they detected abnormalities? Yes, I suppose so. But the right to life people are going to flip out. They're going to totally flip out because you have created life, and if that's what it is, then what you are doing is murder, even if it is a deformed fetus that is, you know, the result. It is murder. So this whole thing swims in deep, deep ethical problems. First-time caller line, you are on the air. Hello. Hello.
 
 [00:33:19] Caller 9 (Melanie):  
 Hey, Art.
@@ -3294,7 +3294,7 @@ So it's a web book?
 No, I'm selling it in manuscript form. I'm just advertising it on the internet.
 
 [02:24:27] Art Bell:  
-Oh, I see. Well, unfortunately, you've hit the other thing I don't let people do, and I will explain to you why if you'll listen. I used to let people give out web addresses. You know, I used to be very free about that, and I thought, well, it's okay if people want to give a web address or something. So I'm terribly sorry, but I can't let you do it because I got burned several times. Unfortunately, until you thoroughly check out a web address, now you're welcome to supply it to me an email privately, and then I can check it out. But people gave out some URLs that went to some pretty nasty websites, you know, and it got on the air, and so I just decided, as a blanket policy, I'm not going to let people give out URLs on the air, and I hope you understand. But I don't want to lead people to some pretty terrible places on the web. First time caller line, you're on the air. Hello.
+Oh, I see. Well, unfortunately, you've hit the other thing I don't let people do, and I will explain to you why if you'll listen. I used to let people give out web addresses. You know, I used to be very free about that, and I thought, well, it's okay if people want to give a web address or something. So I'm terribly sorry, but I can't let you do it because I got burned several times. Unfortunately, until you thoroughly check out a web address, now you're welcome to supply it to me an email privately, and then I can check it out. But people gave out some URLs that went to some pretty nasty websites, you know, and it got on the air, and so I just decided, as a blanket policy, I'm not going to let people give out URLs on the air, and I hope you understand. But I don't want to lead people to some pretty terrible places on the web. First-time caller line, you're on the air. Hello.
 
 [02:25:17] Caller 14 (Matt):  
 Yes, Art. How are you?
@@ -3402,7 +3402,7 @@ Oh, I bet it's been quite a year for the lights up there.
 Yes, sir. Well, I love you, and you have a good holiday.
 
 [02:31:05] Art Bell:  
-Thank you very much, and take care. And hopefully, we'll hear from you before the holiday. Yeah, the police. You've got to understand. The average person really does not understand the police and 911 workers. The pressure and the life and death situations that you deal with on a regular daily basis really wear on you. I mean, really wear on you. They make officers cynical. It makes dispatchers cynical, and occasionally they blow off steam. You know, even if something doesn't seem funny, to the average person, it hits somebody in law enforcement in a very different way. And it's a kind of a defensive mechanism that sometimes they laugh. First time caller line, you're on the air.
+Thank you very much, and take care. And hopefully, we'll hear from you before the holiday. Yeah, the police. You've got to understand. The average person really does not understand the police and 911 workers. The pressure and the life and death situations that you deal with on a regular daily basis really wear on you. I mean, really wear on you. They make officers cynical. It makes dispatchers cynical, and occasionally they blow off steam. You know, even if something doesn't seem funny, to the average person, it hits somebody in law enforcement in a very different way. And it's a kind of a defensive mechanism that sometimes they laugh. First-time caller line, you're on the air.
 
 [02:32:01] Caller 17 (Cynthia):  
 Hi, Art. Hello. This is Cynthia from Northern California.

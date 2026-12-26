@@ -1047,7 +1047,7 @@ All right. He also broached the subject of cloning. We've got Dolly. We've got p
 That's going to it's going to start happening. What I've seen in the future, and I've published this a couple of times in the newsletter, is that you know there's like an army of clones that you know that that apparently people have to hunt down or track down. This is about 20 years in the future. The initial application for this is going to be in the cloning of human organs, and it's a technology I've already seen demonstrated by a man by the name of Dr. George Merkel in Texas, who's actually you know who can clone a kidney or clone a heart and use it as replacement. I think that's going to be the rational first application of cloning is is to be for organ transplants.
 
 [02:00:25] Art Bell:  
-All right, first time caller line, you're on with Sean David Morton. Hello, hello,
+All right, first-time caller line, you're on with Sean David Morton. Hello, hello,
 
 [02:00:30] Caller 6:  
 Hello.
@@ -1056,7 +1056,7 @@ Hello.
 Yes, yes, you're on the air, sir.
 
 [02:00:33] Caller 6:  
-Oh, yeah, yeah, I'm first caller, first time caller, and I had a question for Sean.
+Oh, yeah, yeah, I'm first caller, first-time caller, and I had a question for Sean.
 
 [02:00:40] Art Bell:  
 All right, turn your radio off. That's number one. Get that radio off and tell us where you're calling from.
@@ -1275,7 +1275,7 @@ Yeah, he's right. They give it for prophylactic reasons, preventative reasons. I
 Right.
 
 [02:16:09] Art Bell:  
-And so I understand that. I mean, a doctor does what he thinks is best for his individual patient, but that leads to an awful lot of dispensing of an awful lot of antibiotics that eventually results in the overcoming of antibiotics by all of these little things that are going to get us. A first time caller line. You're on the air with Sean David Morton. Hi.
+And so I understand that. I mean, a doctor does what he thinks is best for his individual patient, but that leads to an awful lot of dispensing of an awful lot of antibiotics that eventually results in the overcoming of antibiotics by all of these little things that are going to get us. A first-time caller line. You're on the air with Sean David Morton. Hi.
 
 [02:16:31] Caller 10 (Mel):  
 Hello, Art and Sean. This is Mel from Southern Illinois.

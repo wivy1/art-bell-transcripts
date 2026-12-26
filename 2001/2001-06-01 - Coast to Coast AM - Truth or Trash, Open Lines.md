@@ -139,7 +139,7 @@ You've got to call. That's right. You lead toward truth, huh?
 I can believe it. I don't really have any basis on it. Actually, I was trying to get through to tell you a really good story.
 
 [00:25:16] Art Bell:  
-I know. I know you were. You'll have to get back with me to do that. First time caller line, you're on the air. Truth or trash?
+I know. I know you were. You'll have to get back with me to do that. First-time caller line, you're on the air. Truth or trash?
 
 [00:25:24] Caller 4:  
 That's truth.
@@ -280,7 +280,7 @@ That's a paranormal story, sir.
 That's a paranormal.
 
 [00:29:26] Art Bell:  
-Yes, Bigfoot is. Well, I mean, it's likely the paranormal. So I'm going to disqualify it. See, this is the kind of thing people can't really judge. Did he see it? Didn't he see it? How can we judge it? First time caller line, you're on the air.
+Yes, Bigfoot is. Well, I mean, it's likely the paranormal. So I'm going to disqualify it. See, this is the kind of thing people can't really judge. Did he see it? Didn't he see it? How can we judge it? First-time caller line, you're on the air.
 
 [00:29:40] Caller 8:  
 Hello, Art.
@@ -1108,7 +1108,7 @@ Well, why are you qualifying it that way?
 Because it's about something that somebody might say is spiritual.
 
 [00:55:38] Art Bell:  
-No, can't take those either. I appreciate your call, but we're after only truth or trash stories, and only the best survive. First time caller line, you're on the air.
+No, can't take those either. I appreciate your call, but we're after only truth or trash stories, and only the best survive. First-time caller line, you're on the air.
 
 [00:55:47] Caller 21 (Linda):  
 Hi, Art.
@@ -1432,7 +1432,7 @@ Is that a yes?
 Yes.
 
 [01:10:08] Art Bell:  
-All right, hold it right there. Well, what do you think, folks? Be it truth or be it trash. First time caller line, you're on the air.
+All right, hold it right there. Well, what do you think, folks? Be it truth or be it trash. First-time caller line, you're on the air.
 
 [01:10:20] Caller 25:  
 Yes, sir.
@@ -2140,7 +2140,7 @@ What do you think?
 Trash.
 
 [01:32:28] Art Bell:  
-Trash. That one more and he's toast. What if he's? Well, west of the Rockies, you're on the air. Hello there. Eternal life on my first time caller line. What do you think? Truth or trash?
+Trash. That one more and he's toast. What if he's? Well, west of the Rockies, you're on the air. Hello there. Eternal life on my first-time caller line. What do you think? Truth or trash?
 
 [01:32:42] Caller 41:  
 Trash.
@@ -2296,7 +2296,7 @@ Well, well, he told a whole story, and you were supposed to be part of a jury. S
 Well, I think it's true, but I have a story for you. And I've been on your jury twice tonight, and I can't tell my story.
 
 [01:36:40] Art Bell:  
-No, that's true. You can't. I appreciate it though. First time caller line, you're on the air. Truth or trash?
+No, that's true. You can't. I appreciate it though. First-time caller line, you're on the air. Truth or trash?
 
 [01:36:46] Caller 45 (Warren):  
 Hello, this is Warren in Edmonton.
@@ -2338,7 +2338,7 @@ Trash. All right. Gee, even with a police radio in the background and everything
 I'd say true.
 
 [01:37:21] Art Bell:  
-You'd say true. Yeah. The next vote will get it, folks. Thank you very much. First time caller line. A name and location.
+You'd say true. Yeah. The next vote will get it, folks. Thank you very much. First-time caller line. A name and location.
 
 [01:37:30] Caller 48 (Uther):  
 My name is Uther. I'm in Las Vegas.
@@ -2365,7 +2365,7 @@ Have a nice night, Art.
 Take care. Yeah, that's what they always say after they give you a ticket. Have a nice night, Art. Have a nice day, Art. Sign here, Art. Actually, I haven't had a ticket in years. That is what an officer always says, right? Have a nice night, Art.
 
 [01:38:48] Art Bell:  
-First time caller line, you're on the air. Hello. No, you're not. Wildcard line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello. No, you're not. Wildcard line, you're on the air. Hello.
 
 [01:38:54] Caller 39 (John):  
 Hi, how you doing?
@@ -2455,7 +2455,7 @@ You don't think a face could be torn off and put back on again?
 I don't think that the nerves or and stuff would survive.
 
 [01:40:49] Art Bell:  
-All right. Well, it might in a short time. I'm just trying to give some credence to it. First time caller line, you're on the air. Truth or trash?
+All right. Well, it might in a short time. I'm just trying to give some credence to it. First-time caller line, you're on the air. Truth or trash?
 
 [01:40:57] Caller 51:  
 Truth.
@@ -3235,7 +3235,7 @@ Possibly true.
 Possibly true, but I got a great cat story.
 
 [02:05:48] Art Bell:  
-Well, unfortunately, you were just on a jury, so you'll have to get back through. First time caller line, you're on the air, on the jury. Truth or trash?
+Well, unfortunately, you were just on a jury, so you'll have to get back through. First-time caller line, you're on the air, on the jury. Truth or trash?
 
 [02:05:55] Caller 73:  
 I think the first part is true, but I think the last part is trash.
@@ -3502,7 +3502,7 @@ Oh, great.
 All right, Uther. Thank you very much. Good night. Good night. Good night. We'll be back.
 
 [02:13:29] Art Bell:  
-Everybody, we are playing Truth or Trash, and we will continue to do that. Actually, but we'll also do open lines now for the remainder of the program. So, if there's something else you want to do, that's fair game too. I just, I've got a picture of Yeti, our new cat, on the website that I want you to see-it's under what's new-and here to go with it is a cat tale, and a very good one I thought, from this very nice lady, who says, "What a wonderful picture of Yeti! He seems to be a very happy little camper in his new home, although the other residents might still not agree with me, as I seem to recall Shadow is well fairly dominant. At least he seems this way by looking at the picture on the chessboard." Actually, it's a pool table. Now, she goes on. "I have an interesting cat tale-no pun intended-for you about one of my late feline friends named Timothy. Timothy had this funny habit of thinking he was a person. When I'd eat at the dinner table, he'd nudge his food dish over to the underside of the table and eat there. When I used the shower, he'd sit at the end of the shower and bathe himself. Yes, in the shower. Although I was always careful not to let any human hygiene soap products get near him, of course he also picked up after himself. He grew into adulthood six, sex rather, rather quickly, and as a result of his rapid growth, he lost several whiskers along the way, as new ones would grow in. Well, when this happened, he'd find the lost whisker somehow. I never figured out how yet. He'd pick it up in his mouth and bring it into my dresser top, where he'd place it in an open jewelry dish I had sitting on top of my dresser. About twice a week, I'd find these thick, long, white whiskers laying in the jewelry box, so I figured this was his special place for lost cat whiskers. And I emptied out the box of my own belongings just to see if it was the glitter of the jewelry that attracted him to the spot, or if it was the spot itself. Over a period of about a month, he'd deposit his lost whiskers into the box one by one. Once the whisker deposit stopped, I noticed that he was now bringing me hair clumps from other cats. He was a gray tiger cat, and knowing felines as you both do, these are the top of the line fighters in the domesticated family feline line. At the time, however, I was not aware of this. Seems he'd been getting into neighborhood fights and picking up his trophies to go along with his whiskers. When this stopped after about two months, nothing else was being placed in the box. However, by that time, I'd gotten another jewelry box and had forgotten all about the one Timothy was using. Then, one day, about a month after the fur deposit stopped, I noticed something that was making me a little uneasy. Timothy was now placing items in his box that he had collected from around the yard-little strips of glittery things, mildly resembling the remnants of a small girl's Barbie doll headband, tiny bits of acorn tops, then several marbles and bells like tiny jingle bells. You'd find a craft store, a cat toy ball store or whatever. Why these? Well, I found out. One night while I was sleeping, Timothy had apparently snuck out of his cat door, and onto the deck. Soon I awoke to the sound of clattering in the kitchen, loud banging on the countertops, where I had a small collection of antique metal butcher bowls. All of them were on the floor. Stumbling into the kitchen, Timothy ran as fast as he could past me, carrying something large in his mouth. Then another cat did the same thing. While I was picking up the bowls in the mess, this continued between the two cats for about 10 minutes. Each time, they'd be carting large items in their mouths. Then Timothy bolted through the door, and the other cat that had joined him was still somewhere in my house. While I went on a search for the other cat, as well as the items they had been carting into my home at four in the morning, finally, here came Timothy, carting the last of the items in his mouth into my room and onto the floor of my closet, which I always had held slightly ajar so Timothy could sleep in there. It was his favorite spot at night time for sleeping. Then I heard it-the tiny cries of little kittens, six of them, all no more than two weeks old. You see, Timothy had become a father, and had brought his kittens along with what I presumed to be the mother of these kittens into the home. Why? 'Cause there were dogs that had gotten loose in the neighbor's yard, and they were coming through my back fence, trying to get at Timothy." That's quite a story, I thought, and so I thought I would share it with you. I don't often get a cat tale that good. First time caller line, you're on the air. Hello.
+Everybody, we are playing Truth or Trash, and we will continue to do that. Actually, but we'll also do open lines now for the remainder of the program. So, if there's something else you want to do, that's fair game too. I just, I've got a picture of Yeti, our new cat, on the website that I want you to see-it's under what's new-and here to go with it is a cat tale, and a very good one I thought, from this very nice lady, who says, "What a wonderful picture of Yeti! He seems to be a very happy little camper in his new home, although the other residents might still not agree with me, as I seem to recall Shadow is well fairly dominant. At least he seems this way by looking at the picture on the chessboard." Actually, it's a pool table. Now, she goes on. "I have an interesting cat tale-no pun intended-for you about one of my late feline friends named Timothy. Timothy had this funny habit of thinking he was a person. When I'd eat at the dinner table, he'd nudge his food dish over to the underside of the table and eat there. When I used the shower, he'd sit at the end of the shower and bathe himself. Yes, in the shower. Although I was always careful not to let any human hygiene soap products get near him, of course he also picked up after himself. He grew into adulthood six, sex rather, rather quickly, and as a result of his rapid growth, he lost several whiskers along the way, as new ones would grow in. Well, when this happened, he'd find the lost whisker somehow. I never figured out how yet. He'd pick it up in his mouth and bring it into my dresser top, where he'd place it in an open jewelry dish I had sitting on top of my dresser. About twice a week, I'd find these thick, long, white whiskers laying in the jewelry box, so I figured this was his special place for lost cat whiskers. And I emptied out the box of my own belongings just to see if it was the glitter of the jewelry that attracted him to the spot, or if it was the spot itself. Over a period of about a month, he'd deposit his lost whiskers into the box one by one. Once the whisker deposit stopped, I noticed that he was now bringing me hair clumps from other cats. He was a gray tiger cat, and knowing felines as you both do, these are the top of the line fighters in the domesticated family feline line. At the time, however, I was not aware of this. Seems he'd been getting into neighborhood fights and picking up his trophies to go along with his whiskers. When this stopped after about two months, nothing else was being placed in the box. However, by that time, I'd gotten another jewelry box and had forgotten all about the one Timothy was using. Then, one day, about a month after the fur deposit stopped, I noticed something that was making me a little uneasy. Timothy was now placing items in his box that he had collected from around the yard-little strips of glittery things, mildly resembling the remnants of a small girl's Barbie doll headband, tiny bits of acorn tops, then several marbles and bells like tiny jingle bells. You'd find a craft store, a cat toy ball store or whatever. Why these? Well, I found out. One night while I was sleeping, Timothy had apparently snuck out of his cat door, and onto the deck. Soon I awoke to the sound of clattering in the kitchen, loud banging on the countertops, where I had a small collection of antique metal butcher bowls. All of them were on the floor. Stumbling into the kitchen, Timothy ran as fast as he could past me, carrying something large in his mouth. Then another cat did the same thing. While I was picking up the bowls in the mess, this continued between the two cats for about 10 minutes. Each time, they'd be carting large items in their mouths. Then Timothy bolted through the door, and the other cat that had joined him was still somewhere in my house. While I went on a search for the other cat, as well as the items they had been carting into my home at four in the morning, finally, here came Timothy, carting the last of the items in his mouth into my room and onto the floor of my closet, which I always had held slightly ajar so Timothy could sleep in there. It was his favorite spot at night time for sleeping. Then I heard it-the tiny cries of little kittens, six of them, all no more than two weeks old. You see, Timothy had become a father, and had brought his kittens along with what I presumed to be the mother of these kittens into the home. Why? 'Cause there were dogs that had gotten loose in the neighbor's yard, and they were coming through my back fence, trying to get at Timothy." That's quite a story, I thought, and so I thought I would share it with you. I don't often get a cat tale that good. First-time caller line, you're on the air. Hello.
 
 [02:18:24] Caller 75 (Jeannie):  
 Hi, Art. How are you?
@@ -3712,7 +3712,7 @@ Oh my God!
 And there is the story.
 
 [02:22:38] Art Bell:  
-Just hold it right there. This one definitely deserves definitely deserves a jury. Dog breaks up marriage. I don't know if that happened, but oh my! First time caller line, you're on the air. Do you the Victoria's Secret dog story, truth or trash?
+Just hold it right there. This one definitely deserves definitely deserves a jury. Dog breaks up marriage. I don't know if that happened, but oh my! First-time caller line, you're on the air. Do you the Victoria's Secret dog story, truth or trash?
 
 [02:22:58] Caller 77:  
 Gotta be trash.
@@ -3898,7 +3898,7 @@ I believe you, and I'll tell you why I believe you. My my cat. I had a cat named
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:33:20] Art Bell:  
-Ah, top of the morning, everybody! It's great to be here. It's a Friday night, Saturday morning, closing in on the weekend-my weekend, anyway. We're doing Truth or Trash, and at the same time, we're doing open lines. So, if you have anything else you want to call about, that's allowed from this point, actually, from about a half hour ago onto the end of the show. Anything you want to talk about is fair game. That's soul music. That goes straight to the soul. Saxophone like that, Whalen saxophone, goes straight to the soul. Rick in Midland, Michigan asks, "Art, your cat story was trash, right?" No, it was true. That's absolutely a true story about Yaesu, and I think that's probably why I never let my cats out now. Yaesu was king of the outdoors, you know. He was a roamer, and he would go away for a day and always come back. Only this time he came back shot. So, I, if I had to guess, I'd say that's probably why we don't ever let our cats out now, because cats have a way of getting mushed by cars or shot by people, or eaten by coyotes. So here we don't let them out. They're inside cats only. First time caller line, you're on the air. Hi.
+Ah, top of the morning, everybody! It's great to be here. It's a Friday night, Saturday morning, closing in on the weekend-my weekend, anyway. We're doing Truth or Trash, and at the same time, we're doing open lines. So, if you have anything else you want to call about, that's allowed from this point, actually, from about a half hour ago onto the end of the show. Anything you want to talk about is fair game. That's soul music. That goes straight to the soul. Saxophone like that, Whalen saxophone, goes straight to the soul. Rick in Midland, Michigan asks, "Art, your cat story was trash, right?" No, it was true. That's absolutely a true story about Yaesu, and I think that's probably why I never let my cats out now. Yaesu was king of the outdoors, you know. He was a roamer, and he would go away for a day and always come back. Only this time he came back shot. So, I, if I had to guess, I'd say that's probably why we don't ever let our cats out now, because cats have a way of getting mushed by cars or shot by people, or eaten by coyotes. So here we don't let them out. They're inside cats only. First-time caller line, you're on the air. Hi.
 
 [02:34:43] Caller 83:  
 Hi.
@@ -4240,7 +4240,7 @@ The boy who's stuck in- So it's a true story.
 It's a true story.
 
 [02:45:26] Art Bell:  
-I thought it was. All right, thank you. I just I don't know how you could get stuck so thoroughly in. You would think no matter what you could somehow move in a trash can, wouldn't you? And somehow somehow they could move you out of there. Maybe maybe not. True story. First time caller line, you're on the air. Hello.
+I thought it was. All right, thank you. I just I don't know how you could get stuck so thoroughly in. You would think no matter what you could somehow move in a trash can, wouldn't you? And somehow somehow they could move you out of there. Maybe maybe not. True story. First-time caller line, you're on the air. Hello.
 
 [02:45:46] Caller 87:  
 Art.
@@ -4405,7 +4405,7 @@ So saved by God, the disappearing building.
 Yeah.
 
 [02:50:14] Art Bell:  
-All right, sir. I appreciate the story. Thank you. First time caller. Hello there. Hello. Hello. Turn your radio. Turn your radio off.
+All right, sir. I appreciate the story. Thank you. First-time caller. Hello there. Hello. Hello. Turn your radio. Turn your radio off.
 
 [02:50:23] Caller 89:  
 It is off.
@@ -5437,7 +5437,7 @@ Yeah, drawers. Do you believe it?
 It's a kind of a bad way to wrap things up, but reality's a cold slap in the face sometimes, I guess.
 
 [03:27:52] Art Bell:  
-Yes, it is. It's a cold slap, all right. The answer is it was true. A little slow on the uptake there. That was about an hour ago. First time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
+Yes, it is. It's a cold slap, all right. The answer is it was true. A little slow on the uptake there. That was about an hour ago. First-time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
 
 [03:28:12] Caller 102:  
 Hi there, Art.

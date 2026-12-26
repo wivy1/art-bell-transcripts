@@ -467,7 +467,7 @@ All right, you take care.
 All right, from the Tribune-Review in Pittsburgh, that's Chris Ruddy.
 
 [00:33:42] Ross Mitchell (recording):  
-Is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+Is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:33:52] Art Bell:  
 Once again here I am, and hey, this is the kickoff night, everybody, for our guest credibility poll. As suggested by a caller last week, we should have a guest credibility poll on the website. Well, we've got it. You can only vote once. It'll throw your computer a cookie. That's a little thing that ensures that you only vote once. But aside from that, you can go up to my website, and you've got this. Is going to be a great night for it too. We've got Steven Gibbs on, who makes time machines, and it's not a fly by night business by any means. He's been making them for years. I interviewed him. God, how close it must have been a year ago, more maybe. And now I've got another reason to interview him. Somebody called last week and said he got his time machine and he discussed its use. Earlier today, I heard from a fellow who has used Steven Gibbs' time machine with success. He claims, and so Steven is going to be a wonderful first use kind of guest for our credibility poll. Should be fun. Now, I ask that you not judge Steven on his vocabulary. Steven's a farm boy from Nebraska. He'll tell you that himself here in a minute. In fact, we'll ask him about his background. But rather judge him on what he says about his machine, its workings, and all the rest of it. As you know, I am fascinated beyond belief with time travel. I believe time travel is possible, and I believe that based on guests that I've had that are obviously of very high credibility rating, like Michio Kaku, theoretical professor of physics, one of the best in the country, and he certainly thinks it's going to be possible. Going to take a lot of power, though he says. A moment we enter the realm of the very unusual. Like we don't always do that anyway, huh? All right, now here is a very very unusual guy. I mean, there is no question about it. Steven Gibbs is a very unusual guy. Steven, welcome to the program.
@@ -1727,7 +1727,7 @@ The 27th of this month.
 Yeah.
 
 [01:45:22] Art Bell:  
-So that's like 17 days from now. Yep. All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first time caller line, you're on the air with Steven Gibbs.
+So that's like 17 days from now. Yep. All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first-time caller line, you're on the air with Steven Gibbs.
 
 [01:46:00] Caller 2 (Doug):  
 Aloha, Steve. Aloha, Art. Hi there, Doug in Honolulu, Hawaii.
@@ -1922,7 +1922,7 @@ Ah, very, very good question. And do you advise people to do that?
 Yeah, you could, but it might. There is a danger of meeting your counterparts in other parallel universes. The reason for that is you can easily fuse into them, which would account for the split personality traits that are present in some people.
 
 [01:56:23] Art Bell:  
-Terrible! That's nothing you would want to do. Fusing with yourself. First time caller line. You're on the air with Steven Gibbs. Hello. Hi.
+Terrible! That's nothing you would want to do. Fusing with yourself. First-time caller line. You're on the air with Steven Gibbs. Hello. Hi.
 
 [01:56:29] Caller 6 (Matt):  
 Hi. Hi. My name is Matt, and I'm calling from Omaha.

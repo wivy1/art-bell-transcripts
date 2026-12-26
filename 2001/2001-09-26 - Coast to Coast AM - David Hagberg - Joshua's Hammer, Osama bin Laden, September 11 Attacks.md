@@ -334,7 +334,7 @@ We will ask. Thank you, dear.
 Thank you, dear.
 
 [00:34:25] Art Bell:  
-Take care. Yeah, we sure will ask. I was astounded that this book was written. You know, I immediately, of course, checked. I said, "This just can't be," and I checked the date, and of course it was written in 2000, and originally came out in 2000, I guess, and then in August of 2001 hit the bookshelves, and I just couldn't believe it. So I thought I'd have him on the air. First time caller line, you're on the air. Hello.
+Take care. Yeah, we sure will ask. I was astounded that this book was written. You know, I immediately, of course, checked. I said, "This just can't be," and I checked the date, and of course it was written in 2000, and originally came out in 2000, I guess, and then in August of 2001 hit the bookshelves, and I just couldn't believe it. So I thought I'd have him on the air. First-time caller line, you're on the air. Hello.
 
 [00:34:53] Caller 4 (Denny):  
 Hi.
@@ -1403,10 +1403,10 @@ Before this event, I think it was. Yeah, it got down to about a hundred at some 
 So if you were wondering, you know, whether people were up at this hour,
 
 [02:14:19] David Hagberg:  
-You know, I meant to say this too. I don't know what's wrong with me. Maybe there isn't anything wrong with me, but I'm getting addicted to this late night radio. In fact, John Denver had a song some years ago, "Late Nite Radio," taken everywhere I go. Yes, he did. I'm lonely. He did. That telescope. I'm an amateur astronomy buff. I want that telescope, but I want that slimming product. I'm not a shill. I'm not trying to help you sell products. Although if I do find, I tell you what, I'm getting addicted. Except for the fact that I'm not half asleep anymore. I'm wide awake, and if I start to babble, just tell me to shut up.
+You know, I meant to say this too. I don't know what's wrong with me. Maybe there isn't anything wrong with me, but I'm getting addicted to this late-night radio. In fact, John Denver had a song some years ago, "Late Nite Radio," taken everywhere I go. Yes, he did. I'm lonely. He did. That telescope. I'm an amateur astronomy buff. I want that telescope, but I want that slimming product. I'm not a shill. I'm not trying to help you sell products. Although if I do find, I tell you what, I'm getting addicted. Except for the fact that I'm not half asleep anymore. I'm wide awake, and if I start to babble, just tell me to shut up.
 
 [02:14:53] Art Bell:  
-All right. Well, here come the callers. First time caller line. You're on the air with David Hagberg. Hi.
+All right. Well, here come the callers. First-time caller line. You're on the air with David Hagberg. Hi.
 
 [02:14:59] Caller 10 (Ian):  
 Hi. My name's Ian. I'm from Lexington, Kentucky.
@@ -1739,7 +1739,7 @@ Yeah, you bet.
 We got one coming, my friend.
 
 [02:38:55] Art Bell:  
-Wonderful. All right, here we go. First time caller line. You're on the air with David Hagberg. Hi.
+Wonderful. All right, here we go. First-time caller line. You're on the air with David Hagberg. Hi.
 
 [02:39:01] Caller 14:  
 Oh yes, David. I'm in Santa Barbara, California, and I remember you mentioning a few hours ago a connection to Santa Barbara, California, and also you mentioned a town. I think it was Bowling Lawn or Bowling Green on the East Coast.
@@ -1937,7 +1937,7 @@ Okay, they're kicking us out, and they're kicking the Red Cross and the UN and a
 David, we're out of time. Listen, it has been such a pleasure having you.
 
 [02:52:44] David Hagberg:  
-Despite the fact it's o'dark-thirty here, it has been a great pleasure. I could get addicted to late night radio, and you've been a wonderful, a wonderful host.
+Despite the fact it's o'dark-thirty here, it has been a great pleasure. I could get addicted to late-night radio, and you've been a wonderful, a wonderful host.
 
 [02:52:52] Art Bell:  
 Well, thank you. And the title of your new book?

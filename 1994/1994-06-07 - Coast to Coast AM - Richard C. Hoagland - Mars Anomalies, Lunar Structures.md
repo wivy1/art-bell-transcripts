@@ -2091,7 +2091,7 @@ I'm going to be looking forward to hearing the results of that, Richard. We've g
 Okay.
 
 [01:51:33] Art Bell:  
-On the toll free line, you're on the air with Richard C. Hoagland. Good morning.
+On the toll-free line, you're on the air with Richard C. Hoagland. Good morning.
 
 [01:51:37] Caller 1:  
 Hi. Good morning.
@@ -3054,7 +3054,7 @@ I understand. Does he? Has he yet reacted to the fax?
 No, nothing. It went in, nothing came out. NASA's like that these days. Things go in, they never come out.
 
 [02:31:40] Art Bell:  
-All right, phone lines, Richard. Toll free line. You're on the air with Richard C. Hoagland. Hello.
+All right, phone lines, Richard. Toll-free line. You're on the air with Richard C. Hoagland. Hello.
 
 [02:31:44] Caller 6 (Cosmic Connector):  
 Right, great show, Cosmic Connector here.

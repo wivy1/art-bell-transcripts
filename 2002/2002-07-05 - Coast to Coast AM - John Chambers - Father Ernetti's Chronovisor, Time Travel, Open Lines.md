@@ -633,7 +633,7 @@ And then that technology, all of a sudden, poof, disappears. And unless you're l
 Never.
 
 [01:07:54] Art Bell:  
-Never is right. All right. Well, listen. Thank you very, very much for the call. And isn't that interesting? Now we've got another path to look down. Oh my! Could it be that the ability to look into time past or future is something that's well established and being hidden from us all for perhaps you've got to imagine for perhaps good reason. I suppose, but I am so driven to find out about this, and I wonder myself. I am in fact so driven and so compulsive about the whole time thing that if I were to actually get the opportunity to give it a try, even knowing the possibility that it could be a one-way trip, I don't know. Boy, I'll tell you, my, you know, it's like your finger hovering over the enter button, right, when you've just put in the disk destroy command, you know, and your finger kind of hovers above the enter command, and you wonder whether you really should do this, whether you're about to blow your computer into a total new dimension from which it will never recover. One little keystroke, one little button. I probably would. First time caller line, you're on the air. Good morning.
+Never is right. All right. Well, listen. Thank you very, very much for the call. And isn't that interesting? Now we've got another path to look down. Oh my! Could it be that the ability to look into time past or future is something that's well established and being hidden from us all for perhaps you've got to imagine for perhaps good reason. I suppose, but I am so driven to find out about this, and I wonder myself. I am in fact so driven and so compulsive about the whole time thing that if I were to actually get the opportunity to give it a try, even knowing the possibility that it could be a one-way trip, I don't know. Boy, I'll tell you, my, you know, it's like your finger hovering over the enter button, right, when you've just put in the disk destroy command, you know, and your finger kind of hovers above the enter command, and you wonder whether you really should do this, whether you're about to blow your computer into a total new dimension from which it will never recover. One little keystroke, one little button. I probably would. First-time caller line, you're on the air. Good morning.
 
 [01:09:22] Caller 3:  
 Aloha, how are you?
@@ -1011,7 +1011,7 @@ Thank you, thank you, Arthur. Bye.
 All right, very welcome. Take care. No, look, I'll no, absolutely, I'll look into it, and I nor do I dismiss either path, I simply tend to concentrate when I hear the word time when I hear the words time machine I go berserk and I want technical details I want to understand the technical aspects of how this is done it may well be that this ability this ability to travel dimensionally or within time or within space or however whatever words we care to put to all this it may be that that's where the metaphysical and science collide and I believe that eventually the metaphysical and science absolutely are going to collide and so it may be that in this realm one can in some technical manner, either view or travel, and it may be that physicists back in the '50s, as we've been discussing tonight in two parallel cases, did in fact find a way to look back and or ahead in time. And it may also be that Native Americans and others who practice various aspects of altered states are able to travel themselves into the same area, into the same time, into the same new space or whatever. So down the road, that may be exactly where the scientists, the physicists, and the metaphysical folks are going to meet, and all of a sudden one is going to explain the other, or maybe it'll be that one will, in in an essence, in essence, verify the other. What a world, huh? I'm Art Bell.
 
 [01:31:35] Art Bell:  
-Into the night once again. Open lines. We are talking about mainly time travel, but it's kind of wandering all over the place. So anything you want to talk about is fair game. There is a new picture of a new crop circle that just appeared in England. We've got it up on the website right this minute. Trust me when I tell you, you want to see it. First item under what's new at `artbell.com`. First time caller line. You're on the air. Hi.
+Into the night once again. Open lines. We are talking about mainly time travel, but it's kind of wandering all over the place. So anything you want to talk about is fair game. There is a new picture of a new crop circle that just appeared in England. We've got it up on the website right this minute. Trust me when I tell you, you want to see it. First item under what's new at `artbell.com`. First-time caller line. You're on the air. Hi.
 
 [01:31:57] Caller 7 (David):  
 Hi. My name is David. I'm calling from Lafayette, Louisiana.
@@ -1113,7 +1113,7 @@ Good.
 All right, all right. Thank you very, very much for the call. Oh, now there's an interesting suggestion. It's true. My family goes way back, right to the Mayflower. You know, you hear a lot of people say that, but it's really true in my case. My mom would verify that for you, and she will. I'll have my. I should have my mom back on the air. It's been a long time. Hey, mom, how about it? It goes back to the Mayflower, and we had a cane, a family cane that got lost, as I just described. Would that be an interesting item for a remote viewer to take off after? You bet it would. So Ed, or any other remote viewers who are listening, have a go at it. That cane obviously would exist. It was held. It was always. I can remember as a child, that cane was over our fireplace. For all of my childhood, it was over our fireplace. It was held sacredly, you know, and placed wherever we moved. And we were a military family; we did a lot of moving. It was always kept over the fireplace, and it got lost. So that cane exists somewhere, and on that cane were inscribed the name of all the Arthur Bells, going back, right back to the Mayflower. And so that cane probably-I mean, nobody would destroy it. It was a beautiful thing, and it had these inscriptions in brass. The handle of the cane was brass, and it was all inscribed in brass. And my name, my father's name, was all supposed to go on there. I think my father's name did go on there. If I, you know, memories of this are kind of foggy, but I believe my father's name did go on it. My name was to go on it, and that cane exists somewhere. It's out there somewhere. I'm sure nobody would turn such a beautiful thing into firewood. So it's out there somewhere. Remote viewers, where are you?
 
 [01:37:07] Art Bell:  
-Okay, first time caller line. You're on the air. Good morning.
+Okay, first-time caller line. You're on the air. Good morning.
 
 [01:37:11] Caller 9:  
 Hi, Art. How are you?
@@ -1215,7 +1215,7 @@ Gross.
 Sometimes in the summer times, like from May to about June, you don't really shoot the cotton tails because they got them all over them.
 
 [01:41:32] Art Bell:  
-Yeah, yuck. All right, sir. Thank you very much. If that's what it is, that's what it is. I don't know. All I know is if I shoot something, I damn well don't want to see anything living, particularly with big teeth crawling out of the bullet hole. God. On the first time caller line, you are on the air.
+Yeah, yuck. All right, sir. Thank you very much. If that's what it is, that's what it is. I don't know. All I know is if I shoot something, I damn well don't want to see anything living, particularly with big teeth crawling out of the bullet hole. God. On the first-time caller line, you are on the air.
 
 [01:41:53] Caller 11 (Richie):  
 Hi.
@@ -1434,7 +1434,7 @@ Well, the word says that my sons and daughters will prophecy, and my old man wil
 All right, sir, I got to scoot. We're at the top of the hour, but I appreciate the call. So he saw the world at times as though it was in fast forward. He could tell the man was being honest. He didn't have to tell me he was born-again Christian. He was being honest. That's why he saw it like VCR running in fast forward. Anybody else out there?
 
 [01:50:46] Art Bell:  
-Once again, we go into the night sky. Open lines. First time caller line. You're on the air. Hello.
+Once again, we go into the night sky. Open lines. First-time caller line. You're on the air. Hello.
 
 [01:50:52] Caller 13 (Sue):  
 Good morning. How are you?
@@ -1879,7 +1879,7 @@ Gotcha.
 The two that I have that I brought home, I have one that's probably the white one is probably about seven inches long, and the black one is maybe five and a half. Not, it's not like down. It's not you know. These are from all over different parts of the bird. There are no, there was no blood anywhere. There were no, you know, pieces. Nothing. The only thing that came was those feathers. And three times in my life, I've been flown. I guess cruised, if you could say, by owls, just out of nowhere. Once was before. Once was when I moved back up here from Oregon. Once was just before we got evicted. Oh no, those are the only two I can think of. So then I see this, and this really kind of tripped me out. After, you know, those kind of close experiences there, I didn't know if you would have thoughts or not.
 
 [02:10:38] Art Bell:  
-I have thoughts, and I thank you. I don't know. My thoughts are that maybe we're onto something here. That, if true, obviously would be really bad. Ah, when I begin to get a lot of email and a lot of communication on something as odd as this, I pull back a little bit and I sort of wait and see if it seems real or whether there's a piling on going on out there or whether it's real phenomena we're talking about. And I'm trying. I'm at that stage with all that all the communication on this subject that I've been getting, I can't yet tell you that I understand what's going on, but I can tell you that before this call, I was closely following this story in terms of how much communication I'm getting on it. It's a worrisome amount. That I'll tell you. First time caller line, you're on the air. Good morning.
+I have thoughts, and I thank you. I don't know. My thoughts are that maybe we're onto something here. That, if true, obviously would be really bad. Ah, when I begin to get a lot of email and a lot of communication on something as odd as this, I pull back a little bit and I sort of wait and see if it seems real or whether there's a piling on going on out there or whether it's real phenomena we're talking about. And I'm trying. I'm at that stage with all that all the communication on this subject that I've been getting, I can't yet tell you that I understand what's going on, but I can tell you that before this call, I was closely following this story in terms of how much communication I'm getting on it. It's a worrisome amount. That I'll tell you. First-time caller line, you're on the air. Good morning.
 
 [02:11:33] Caller 17 (Don):  
 Yes, all right.
@@ -2086,7 +2086,7 @@ Let's see if anybody else remembers the program you were talking about.
 He was an elderly man. He's another thing. He said that you couldn't use. He had no fillings in his teeth. He said to get through this vortex, you could not have metal on you.
 
 [02:23:31] Art Bell:  
-God, I swear. All right, thank you. I, you know, I don't remember that program now. I've done a lot of programs, thousands and thousands of programs. So maybe it just, you know, flicked out of my memory. But those kind of things usually don't. Interesting. First time caller line, you're on the air. Hello.
+God, I swear. All right, thank you. I, you know, I don't remember that program now. I've done a lot of programs, thousands and thousands of programs. So maybe it just, you know, flicked out of my memory. But those kind of things usually don't. Interesting. First-time caller line, you're on the air. Hello.
 
 [02:23:55] Caller 20 (Doug):  
 Yeah. Hi. Hi there.

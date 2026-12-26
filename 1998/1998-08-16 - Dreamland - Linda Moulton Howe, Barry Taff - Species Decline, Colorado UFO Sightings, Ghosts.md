@@ -224,7 +224,7 @@ Great, Art.
 All right. Thank you and good night, Linda Moulton Howe, Philadelphia, Pennsylvania. Boy, that was some report. Coming up is Dr. Barry Taff. We're going to be talking about ghosts.
 
 [00:28:01] Ross Mitchell (recording):  
-To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
+To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [00:28:51] Art Bell:  
 Once again, here I am. Boy, do you have a treat coming up? Probably the most interesting guest that I've ever had on the subject of ghosts and things that go bump in the night, and maybe sometimes during the day as well, is Dr. Barry Taff. He is a remarkable interview, and he'll be coming right up. Don't move. Well, all right. I know that Dr. Taff was the principal investigator in what we know as the Entity case. A truly, truly frightening, a case of manifestation. I guess actually attack by some sort of manifestation would be more like it. The good doctor's book coming out is Aliens Above, Ghosts Below: Explorations of the Unknown. And there are so many of you on the web that if you go to the web, you will now find a link, Dr. Taff's name, and a link, and you can actually purchase on the net the book. You can read an excerpt from the book for free, and you can read about Dr. Taff. But this time, I think we're going to let Dr. Taff. Dr. Taff, welcome to the program.
@@ -536,7 +536,7 @@ Blount says the flight is now back on track. The Immigration and Naturalization 
 Those of you who are wanting to call, I anticipate oh at the bottom of the hour or a little past that we'll begin taking calls. So good afternoon to everybody on `broadcast.com`. I'm Art Bell.
 
 [01:00:19] Ross Mitchell (recording):  
-To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
+To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:00:48] Art Bell:  
 It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff, we'll be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
@@ -857,7 +857,7 @@ All right, here's a zinger for you, and then we're going to go to the phones. Do
 It's a real hard question to answer because one, we have more people. More people would generally assume there'd be more encounters or experiences because there's a higher probability of it. Also, it's a lot of this is an extension of the human psyche. More people under more stress, under more duress, sure. You're going to get more of it. Also, with more media in terms of TV, radio, books, magazines, internet, it's everywhere. So it's almost there's no way you couldn't run across it in today's world. So we may be more exposed to it, but there may not be more of it.
 
 [01:38:10] Art Bell:  
-Fascinating. All right, let's intersperse a few calls here. On the first time caller line, you're on the air with Doctor Barry Taff. Hi.
+Fascinating. All right, let's intersperse a few calls here. On the first-time caller line, you're on the air with Doctor Barry Taff. Hi.
 
 [01:38:16] Caller 1 (Eric):  
 How you doing, Art? My name's Eric. I'm in Milwaukee.

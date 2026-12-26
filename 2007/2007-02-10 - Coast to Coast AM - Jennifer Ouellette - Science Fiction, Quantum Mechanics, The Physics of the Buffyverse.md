@@ -92,7 +92,7 @@ Hi. This is William from Kansas City. How are you doing?
 I'm all right, William.
 
 [00:18:38] Caller 3 (William):  
-Wow, Art, I'm a long time listener. I've called you one time, other time before, and we had talked a little bit about mass consciousness, and I wanted to ask you a little bit about along those lines. Computer speeds are getting faster and faster and faster now.
+Wow, Art, I'm a long-time listener. I've called you one time, other time before, and we had talked a little bit about mass consciousness, and I wanted to ask you a little bit about along those lines. Computer speeds are getting faster and faster and faster now.
 
 [00:18:54] Art Bell:  
 That's right.

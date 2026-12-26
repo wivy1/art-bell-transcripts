@@ -953,7 +953,7 @@ Yeah.
 What's your number?
 
 [01:06:43] Kent Hovind:  
-We have a toll free number.
+We have a toll-free number.
 
 [01:06:44] Art Bell:  
 Okay, good.

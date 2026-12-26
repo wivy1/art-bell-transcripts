@@ -1506,7 +1506,7 @@ Oh, you just wouldn't believe it. I truly do, and it means a lot to me. I don't 
 Great.
 
 [02:09:30] Art Bell:  
-All right, here it comes. First time caller line. You're on the air with Laurie Jacobson and Art Bell. Hi.
+All right, here it comes. First-time caller line. You're on the air with Laurie Jacobson and Art Bell. Hi.
 
 [02:09:37] Caller 1 (Cat):  
 Hi. How you doing, Art?
@@ -1821,7 +1821,7 @@ Or an echo?
 Mm-hmm. I think it's an echo.
 
 [02:33:53] Art Bell:  
-I, you know, that's what I hope. You know, for all of our sakes, that's what I hope. First time caller line, you're on the air with Laurie Jacobson. Hello.
+I, you know, that's what I hope. You know, for all of our sakes, that's what I hope. First-time caller line, you're on the air with Laurie Jacobson. Hello.
 
 [02:34:04] Caller 5 (Amber):  
 Hi, this is Amber in Minnesota.
@@ -2511,7 +2511,7 @@ Yep. Okay.
 All right.
 
 [03:14:22] Art Bell:  
-You bet. You're very welcome. Yes, I thought and thought and thought about this. I can't let the year go without doing it. Everybody's driving me crazy about it. So yes, yes, yes, yes. Ghost to Ghost next Monday night, and it's a very strict show in a lot of ways. In other words, it's only you. We have no guests, and you get to tell your ghost story. And boy, we have heard some real winners. Woo hoo! In fact, I did an extra Ghost to Ghost earlier this year, and it was chilling. They always are, and the reason is because so many people have stories to tell. Now, why would you imagine that would be if there weren't ghosts? There are. First time caller line, you're on the air. Hi.
+You bet. You're very welcome. Yes, I thought and thought and thought about this. I can't let the year go without doing it. Everybody's driving me crazy about it. So yes, yes, yes, yes. Ghost to Ghost next Monday night, and it's a very strict show in a lot of ways. In other words, it's only you. We have no guests, and you get to tell your ghost story. And boy, we have heard some real winners. Woo hoo! In fact, I did an extra Ghost to Ghost earlier this year, and it was chilling. They always are, and the reason is because so many people have stories to tell. Now, why would you imagine that would be if there weren't ghosts? There are. First-time caller line, you're on the air. Hi.
 
 [03:15:14] Caller 16 (Nick):  
 Hey, Art Bell. How are you?
@@ -2607,7 +2607,7 @@ Well, that I would feel compelled to do it by events. Okay. I don't mean to worr
 Well, with what Betty said that we that Armageddon has already started, and the Hopis have said that.
 
 [03:18:23] Art Bell:  
-Yeah, I know, I know. I don't know if they specifically refer to it as Armageddon, but sure. The Hopi, Gordon-Michael Scallion, Dannion Brinkley, so many that I've had on the program. It's really a long, long laundry list of people who suggest we are in a process now, whatever you want to call it. That and doing something like that, I think, may well become necessary before the end of the year, or at least halfway into the new year. That's just my feeling. It's written on the wind. Listen, I don't know what happened to that poor young lady in Pahrump, and I meant to go back to her, but when I did, the line was dead. So I don't know what happened. But I was very interested to talk to people here in Pahrump. I mean, you just have no idea how serious that earthquake was here. Nobody mentioned it. It didn't get on the news, but it was absolutely, totally frightening here in Pahrump. Take a look at a map where Pahrump is versus where the earthquake occurred, and you'll see it. First time caller line, you're on the air. Hi.
+Yeah, I know, I know. I don't know if they specifically refer to it as Armageddon, but sure. The Hopi, Gordon-Michael Scallion, Dannion Brinkley, so many that I've had on the program. It's really a long, long laundry list of people who suggest we are in a process now, whatever you want to call it. That and doing something like that, I think, may well become necessary before the end of the year, or at least halfway into the new year. That's just my feeling. It's written on the wind. Listen, I don't know what happened to that poor young lady in Pahrump, and I meant to go back to her, but when I did, the line was dead. So I don't know what happened. But I was very interested to talk to people here in Pahrump. I mean, you just have no idea how serious that earthquake was here. Nobody mentioned it. It didn't get on the news, but it was absolutely, totally frightening here in Pahrump. Take a look at a map where Pahrump is versus where the earthquake occurred, and you'll see it. First-time caller line, you're on the air. Hi.
 
 [03:19:43] Caller 18 (Josh Wallace):  
 Hi. This is Josh Wallace.

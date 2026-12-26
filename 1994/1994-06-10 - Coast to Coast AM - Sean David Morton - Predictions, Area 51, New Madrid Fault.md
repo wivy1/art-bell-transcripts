@@ -725,7 +725,7 @@ All right, let's.
 And this leads into a whole list of prophecies that I have coming up for the next year. So.
 
 [01:11:40] Art Bell:  
-All right, we'll get to those. Let's get to a couple of calls. Okay. On the toll free line, you're on the air with Sean Morton. Good, good morning.
+All right, we'll get to those. Let's get to a couple of calls. Okay. On the toll-free line, you're on the air with Sean Morton. Good, good morning.
 
 [01:11:47] Caller 1 (John):  
 Good morning.
@@ -1498,7 +1498,7 @@ You don't think David Copperfield's tied in with the aliens?
 I have no idea.
 
 [02:03:10] Art Bell:  
-I think he'd probably appreciate the consideration anyway. Hello there, on the toll free line, you're on the air with Sean Morton. Hello.
+I think he'd probably appreciate the consideration anyway. Hello there, on the toll-free line, you're on the air with Sean Morton. Hello.
 
 [02:03:16] Caller 9 (Paul):  
 Yeah. Good morning. This is Paul in Fort Bragg.
@@ -2082,7 +2082,7 @@ And he told me that they're going to come to the planet. They mean us no harm, b
 Well, that will bake us well, won't it? No, I haven't heard anything about that. I haven't heard anything about anybody coming to make baked potatoes out of us.
 
 [02:43:56] Art Bell:  
-No. All right, on the toll free line, you're on the air with Sean Morton. Hi. Hello there, toll free line. Are you there? No, I guess they gave up early. On the wild card line, you're on the air with Sean Morton.
+No. All right, on the toll-free line, you're on the air with Sean Morton. Hi. Hello there, toll-free line. Are you there? No, I guess they gave up early. On the wild card line, you're on the air with Sean Morton.
 
 [02:44:07] Caller 17 (Carson):  
 Carson, California. Art.
@@ -2121,7 +2121,7 @@ So then finally we get it.
 Finally we get it. Yes,
 
 [02:47:28] Art Bell:  
-Finally. All right, on the toll free line, you're on the air with Sean Morton. Hi.
+Finally. All right, on the toll-free line, you're on the air with Sean Morton. Hi.
 
 [02:47:32] Caller 18 (Brian):  
 Hi, is this me?
@@ -2613,7 +2613,7 @@ Yes, they are. The Masons actually do a lot of good, Sean.
 And they've done a lot of good, and you know our forefathers were all masons, and I think that the masons got involved. The very top level of masonry got involved because they were basically initially fooled by Weishaupt, and then got addicted to the, I guess to the evil of it, and to the economic and social power that they wielded by saying, well, you know, I'll give you a job if you join my group, and you'll help me, and I'll help your kids, and in the long run, we'll eventually conquer the world, and you know they, and I think they're in the process of doing so through international finance, which is you know I doesn't that's not a big leap of faith to take to make that statement.
 
 [03:13:19] Art Bell:  
-All right, on the toll free line, with time evaporating, Sean Morton is all yours. Hello, you're on the air.
+All right, on the toll-free line, with time evaporating, Sean Morton is all yours. Hello, you're on the air.
 
 [03:13:26] Caller 27:  
 Yes, good morning, Sean. I would like to know if you know the Richter number of the Colombian earthquake?
@@ -2800,7 +2800,7 @@ Right.
 And that was what I. And that was what we did as citizens and basically people who were concerned about it.
 
 [03:20:51] Art Bell:  
-All right. Toll free line, you're on the air with Sean Morton.
+All right. Toll-free line, you're on the air with Sean Morton.
 
 [03:20:54] Caller 30:  
 Yeah. A couple of quick questions. Your opinion of the '96 elections and what's your opinion of Al Bielek's story?
@@ -2832,7 +2832,7 @@ Yeah, the timing would be about right.
 Would be just about right. And Laurance Rockefeller is very, very interested. That's Jay's dad. Laurance Rockefeller is very interested in taking the federal government bankrupt and re-establishing Rockefeller control over the United States and basically destroying the European banking cartels once and for all because the whole ship of state has been cast adrift ever since the death of Baron von Rothschild about four years ago.
 
 [03:22:22] Art Bell:  
-All right, all right. We don't have a lot of time. Trying to get everybody in on the toll free line. You're on the air with Sean Morton. Hello.
+All right, all right. We don't have a lot of time. Trying to get everybody in on the toll-free line. You're on the air with Sean Morton. Hello.
 
 [03:22:29] Caller 31 (Al):  
 Yes, this is Al and Eugene.

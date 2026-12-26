@@ -188,7 +188,7 @@ All right, a single sentence I can handle.
 Okay, they accelerated the metamorphic process towards an other than merely molecular type of body, a body able to function in a higher kind of objectivity, comprehending more than the kinto sensory or five sensory world and the real dream world. In other words, this is a tomb was not known in our nihilistic sense. Being called an Egyptian, the Chamber of Transformations.
 
 [00:25:37] Art Bell:  
-Well, I can buy that. Believe it or not, I know that. Thank you. It's going to sound strange to a lot of people, but I can buy that. The Chamber of Transformations. Look, I apologize for not being able to tell you adequately, and I still can't. I really can't. What I felt, I you know, I lay in the sarcophagus, and you there's there aren't words. There are not words to describe it, and I have thought about it so many times since. There's just not words. If you get a chance to do it, do it yourself. See if you can find words. It is an experience for which there are no words. You knew that you were in some sort of an altered state. That's the best way I can put it. That you knew you were in some sort of altered state. I mean, there was simply no question about it. But to put words to what the feeling was, I haven't been able to do it yet, and I should be able to do it. It's my business to put things in words. And I've actually tried off the air, you know. So I wouldn't make a fool of myself by trying to do it on the air. But I'm still not there. I really don't have words for it. It's fascinating. First time caller line, you're on the air. Hi.
+Well, I can buy that. Believe it or not, I know that. Thank you. It's going to sound strange to a lot of people, but I can buy that. The Chamber of Transformations. Look, I apologize for not being able to tell you adequately, and I still can't. I really can't. What I felt, I you know, I lay in the sarcophagus, and you there's there aren't words. There are not words to describe it, and I have thought about it so many times since. There's just not words. If you get a chance to do it, do it yourself. See if you can find words. It is an experience for which there are no words. You knew that you were in some sort of an altered state. That's the best way I can put it. That you knew you were in some sort of altered state. I mean, there was simply no question about it. But to put words to what the feeling was, I haven't been able to do it yet, and I should be able to do it. It's my business to put things in words. And I've actually tried off the air, you know. So I wouldn't make a fool of myself by trying to do it on the air. But I'm still not there. I really don't have words for it. It's fascinating. First-time caller line, you're on the air. Hi.
 
 [00:26:59] Caller 4:  
 Hey, what's up, Art?
@@ -1691,7 +1691,7 @@ No, they're not retouched,
 And I will be, by the way, going down to Arizona here in a couple of days to look at a pyramid.
 
 [02:33:42] Art Bell:  
-Oh, really? All right. Well, let's leave that one alone until you come back. Otherwise, people will beat you to it. So don't say any more about it. All right. Good deal. Here we go. First time caller line. You're on the air with Robert Ghost Wolf. Where are you, please?
+Oh, really? All right. Well, let's leave that one alone until you come back. Otherwise, people will beat you to it. So don't say any more about it. All right. Good deal. Here we go. First-time caller line. You're on the air with Robert Ghost Wolf. Where are you, please?
 
 [02:33:56] Caller 7:  
 I'm in Tennessee.
@@ -2249,7 +2249,7 @@ Wow.
 And I'll be bringing out some new information, new prophecies, and some new information on what's going on with you know the healing and whatnot. Because I've sort of taken a year off from public appearances because I'm working very hard putting these healing centers together up here. And then I'm going to be with David Oates in at the Sky Festival, July 18th to 19th, down in San Diego. We're going to pull him out of the closet. It won't burn you out.
 
 [03:00:49] Art Bell:  
-All right. First time caller line, you're on the air with Robert Ghost Wolf. Hello.
+All right. First-time caller line, you're on the air with Robert Ghost Wolf. Hello.
 
 [03:00:53] Caller 17:  
 Hello. I have a question for each of you, if I may.
@@ -2555,7 +2555,7 @@ Well, it may be. Certainly, there are strains caused by those alignments. There'
 One body affects another body, and but we don't have enough information on Earth yet to give a clear, precise diagnosis of exactly what it's causing. But these planets are shifting, and they're shifting their orbits. They're shifting their positions. The whole solar system is moving. So I would say, without a question of a doubt, it's affecting things here.
 
 [03:12:38] Art Bell:  
-I would agree. First time caller line, you're on the air with Robert Ghost Wolf. Hi. Hello. Hi. Call us toll free at 1-800-618-8255. Okay, we're going to have to start again. We don't allow last names on the air, so.
+I would agree. First-time caller line, you're on the air with Robert Ghost Wolf. Hi. Hello. Hi. Call us toll free at 1-800-618-8255. Okay, we're going to have to start again. We don't allow last names on the air, so.
 
 [03:12:53] Caller 23 (Ron):  
 Oh. I'm sorry about that.

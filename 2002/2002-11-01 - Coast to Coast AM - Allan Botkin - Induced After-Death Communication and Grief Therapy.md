@@ -176,7 +176,7 @@ Yeah, we've been known to blow some of them out.
 Yeah, I just want to, you know, tell your listeners if you don't get through right away, be patient because if we're overloaded with responses, it's going to be very difficult to respond to everybody.
 
 [00:24:26] George Noory:  
-Can you later on give out a toll free phone number or a phone number? Is that possible? And one of the reasons why not everybody has a computer.
+Can you later on give out a toll-free phone number or a phone number? Is that possible? And one of the reasons why not everybody has a computer.
 
 [00:24:35] Allan Botkin:  
 Oh yeah, that's yeah.
@@ -508,7 +508,7 @@ But all right. Well, when we come back, I'm going to ask you, Doctor Botkin, if 
 Radio Networks presents Coast to Coast AM, and now filling in for Art Bell. Here's George Noory.
 
 [01:03:50] George Noory:  
-By the way, Doctor Botkin's website is getting blasted. So if you can't get in, give yourself some time. Eventually, you'll be able to do that. Okay, you'll get in. And let me tell you about the After Dark newsletter. Eventually, you should become a member. Sooner than later, huh? All kinds of great stories in After Dark. All kinds. They should do one on Doctor Botkin. As a matter of fact, I'll call the editor Monday and tell her that. Here's the toll free number for that: 1-888-727-5505. 1-888-727-5505. And if you want tapes of your very favorite shows, I like this one, by the way. 1-800-917-4278. That's 1-800-917-4278. Welcome back to Coast to Coast with my guest, Doctor Allan Botkin. Doctor, what kind of support, if any, in this country, and what kind of support in other countries?
+By the way, Doctor Botkin's website is getting blasted. So if you can't get in, give yourself some time. Eventually, you'll be able to do that. Okay, you'll get in. And let me tell you about the After Dark newsletter. Eventually, you should become a member. Sooner than later, huh? All kinds of great stories in After Dark. All kinds. They should do one on Doctor Botkin. As a matter of fact, I'll call the editor Monday and tell her that. Here's the toll-free number for that: 1-888-727-5505. 1-888-727-5505. And if you want tapes of your very favorite shows, I like this one, by the way. 1-800-917-4278. That's 1-800-917-4278. Welcome back to Coast to Coast with my guest, Doctor Allan Botkin. Doctor, what kind of support, if any, in this country, and what kind of support in other countries?
 
 [01:04:52] Allan Botkin:  
 Well, the only support I've gotten so far is a psychologist here and there who read my article that came out in the Journal of Near-Death Studies. I'm getting-
@@ -958,7 +958,7 @@ All right, stay with us. We'll take more of your questions with my guest, Dr. Al
 With George Noory from east of the Rockies, call 1-800-825-5033. West of the Rockies, call 1-800-618-8255. And the wild card line is open at area code 541-665-0521. First-time callers may reach George at area code 541-665-0520. And now filling in for Art Bell, here's George Noory.
 
 [01:46:32] George Noory:  
-Yes, good morning. Barbara Simpson will do the Saturday Coast to Coast, and then she'll fill in for me this Sunday because I filled in for Art this week while he was getting some of those technical phone problems resolved, and he's been working and installing it all night long. So he should be ready to go Wednesday when he returns. Here is a toll free number. Write this down. Don't even ask what it is. Just trust me. Here, 1-888-727-5505. That's for After Dark. It's a newsletter. Comes out every month. That's part of Coast to Coast. Well written. An entire staff working every month on After Dark, 1-888-727-5505, and if you're interested in tape sales of your favorite Coast to Coast shows, dial 1-800-917-4278. That's 1-800-917-4278. Doctor Botkin, after years of induced ADCs with thousands of patients, you've come up though with three what you call profound conclusions. Tell me about those.
+Yes, good morning. Barbara Simpson will do the Saturday Coast to Coast, and then she'll fill in for me this Sunday because I filled in for Art this week while he was getting some of those technical phone problems resolved, and he's been working and installing it all night long. So he should be ready to go Wednesday when he returns. Here is a toll-free number. Write this down. Don't even ask what it is. Just trust me. Here, 1-888-727-5505. That's for After Dark. It's a newsletter. Comes out every month. That's part of Coast to Coast. Well written. An entire staff working every month on After Dark, 1-888-727-5505, and if you're interested in tape sales of your favorite Coast to Coast shows, dial 1-800-917-4278. That's 1-800-917-4278. Doctor Botkin, after years of induced ADCs with thousands of patients, you've come up though with three what you call profound conclusions. Tell me about those.
 
 [01:47:48] Allan Botkin:  
 Well, if I'm thinking of the same three conclusions you are, there is follows. One is that the IADC procedure is very reliable.

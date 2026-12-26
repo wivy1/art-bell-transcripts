@@ -1484,7 +1484,7 @@ It's my experience that there are government agencies of some sort involved in g
 A number of cases that I'm personally acquainted with and have investigated in some instances have had evidence and memory of, as well as other kinds of evidence of interrogations by apparently human military personnel of some sort about this subject. Normally, in an abductee type situation, normally when they are compelled to go to a certain place to meet and be taken by these personnel, and then to be questioned in an altered state of some sort before being returned. Sometimes they're threatened; sometimes they're not. But the subject of the questioning is what we are experiencing in these encounters.
 
 [01:41:30] Art Bell:  
-All right, very good. Back to the phones, and on the toll free line, you're on the air with Dr. Karla Turner. Good evening.
+All right, very good. Back to the phones, and on the toll-free line, you're on the air with Dr. Karla Turner. Good evening.
 
 [01:41:37] Caller 13:  
 Yeah, I'm calling from southern Oregon.
@@ -1571,7 +1571,7 @@ My husband, for instance, described in his initial encounter at 11 months, when 
 When he was aboard the larger craft and a different type of creature was with him, examining him closely, he even reached up and recalled touching inside the creature's mouth. This was not one of the little greys with the non-functional mouth. It had a mouth of a certain sort that has also been reported before, and had an interior material that he said felt almost spongy.
 
 [01:48:04] Art Bell:  
-Oh, how odd! All right, on the toll free line, you're on the air with Doctor Turner. Good evening.
+Oh, how odd! All right, on the toll-free line, you're on the air with Doctor Turner. Good evening.
 
 [01:48:10] Caller 16:  
 Good evening. Yeah, I had a comment based on an earlier caller's question. And-
@@ -1670,7 +1670,7 @@ See, the problem for any scientist is this whole damn thing is so random. Exactl
 And even more frustrating when we count on certain things that we take for granted in everything else we deal with is when you realize that also we may none of us have ever actually seen. I mean, this is possible. We have never actually seen what these things really look like, given their capabilities.
 
 [01:54:33] Art Bell:  
-Right, right. On the toll free line, you're on the air with Doctor Turner. Good evening.
+Right, right. On the toll-free line, you're on the air with Doctor Turner. Good evening.
 
 [01:54:38] Caller 18:  
 Hi. Hello.
@@ -1712,7 +1712,7 @@ All right, doctor. This is out of left field, but I do a lot of on-air programs,
 Yeah, this is being fostered, and I think massively. I'm not sure who's doing all the fostering, although some of the alien groups, if there are various groups, and we can theorize there may well be, are promoting this idea very heavily. Also, some of the people with military backgrounds who talk about and research in this field have pointed towards that as well, and they well have information from some sources we're not privy to.
 
 [01:57:48] Art Bell:  
-All right, on the toll free line, you're on the air with Doctor Turner. Good evening.
+All right, on the toll-free line, you're on the air with Doctor Turner. Good evening.
 
 [01:57:53] Caller 20:  
 How are you doing? I have a few questions.

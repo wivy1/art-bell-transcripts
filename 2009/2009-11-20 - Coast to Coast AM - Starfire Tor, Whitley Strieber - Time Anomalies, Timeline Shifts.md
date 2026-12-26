@@ -236,7 +236,7 @@ I don't know. I actually kind of remember that it was big news when he died. You
 So, you know, it's interesting that you bring Nelson Mandela up in particular, Art, because she's got a lot of stuff about this particular person's being alive and dead on her website, as I recall.
 
 [00:38:27] Art Bell:  
-My long time listeners, Whitley, know this is damn well true. I talked about it on the air quite a bit years ago, so they know it's true.
+My long-time listeners, Whitley, know this is damn well true. I talked about it on the air quite a bit years ago, so they know it's true.
 
 [00:38:36] Starfire Tor:  
 I would love to know if I could get a date for the first show that you ever mentioned this on. I would love to incorporate that into my research, if you wouldn't mind. If somehow there's a way,
@@ -1036,7 +1036,7 @@ Sure.
 Mm hmm. All right. Oh, we're so short on time. Tracy in South Carolina, hi. You're on with Starfire and Art Bell.
 
 [02:24:31] Caller 8 (Tracy):  
-All right, I just want to say that I've been a long time listener. It's the first time I've ever managed to get through, though. I have a comment and a question. The comment concerns what I think might be an example of what Starfire is referred to as a temporal anomaly, that happened locally in my town. We were-I drive a taxi at night, so I listen to you all the time. We were really slow, and we were listening to the scanner, and there was a shooting that occurred at a local Waffle House. There are multiple witnesses, people inside the restaurant. It happened in the parking lot. The ladies that worked there, all the cab drivers here heard it over the scanner, and we drove by and saw the police, and you know the whole thing.
+All right, I just want to say that I've been a long-time listener. It's the first time I've ever managed to get through, though. I have a comment and a question. The comment concerns what I think might be an example of what Starfire is referred to as a temporal anomaly, that happened locally in my town. We were-I drive a taxi at night, so I listen to you all the time. We were really slow, and we were listening to the scanner, and there was a shooting that occurred at a local Waffle House. There are multiple witnesses, people inside the restaurant. It happened in the parking lot. The ladies that worked there, all the cab drivers here heard it over the scanner, and we drove by and saw the police, and you know the whole thing.
 
 [02:25:20] Art Bell:  
 Right.

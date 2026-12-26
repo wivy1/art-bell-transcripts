@@ -1550,7 +1550,7 @@ Hey, listen. Somebody just wrote to me and said I'm having trouble finding the M
 It's funny to have used a former top secret military intelligence collection tool against an enemy in another dimension. I would have never predicted
 
 [03:25:52] Art Bell:  
-That. It is funny. I never would have either. You know, in all the years we've been doing interviews, I never never would have predicted you would have done this. First time caller line, you are on the air with PSI TECH's Major Ed Dames. Hi.
+That. It is funny. I never would have either. You know, in all the years we've been doing interviews, I never never would have predicted you would have done this. First-time caller line, you are on the air with PSI TECH's Major Ed Dames. Hi.
 
 [03:26:04] Caller 1:  
 Hello.
@@ -1847,7 +1847,7 @@ All right.
 It will.
 
 [03:51:21] Art Bell:  
-First time caller line. You're on the air with Major Ed Dames. Hi.
+First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [03:51:25] Caller 5:  
 Hi. Can you hear me?

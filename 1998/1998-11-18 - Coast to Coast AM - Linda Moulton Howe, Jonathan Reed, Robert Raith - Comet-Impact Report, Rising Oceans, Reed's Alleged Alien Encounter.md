@@ -209,7 +209,7 @@ I can guarantee you that the affected people, the users of the project, and the 
 Governor Gary Locke says the new bridge is needed, but motorists should have the option of a free bridge or a toll bridge. Barring any legal obstacles, construction on the new span is scheduled to begin sometime in 2000. King County prosecutors have filed a second-degree murder charge against a 20-year-old Salvadoran national accused of murdering a 13-year-old girl. Kavita Baber's body was found over the weekend in a North Seattle drainage ditch. Javier De Leon, an illegal immigrant, admits he killed the girl during an argument following a sexual encounter on September 29th. Updating the KOMO 24-hour traffic network, the only problem we have is the closure of the University Bridge here in Seattle for maintenance work until 5:00 a.m. Closed to vehicular traffic, but open to foot traffic and bicyclists. Our forecast: increasing clouds with a chance of rain overnight into Thursday, continuing into Friday and Saturday. Good evening, I'm Jeff French on KOMO News Talk 1000.
 
 [00:30:01] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:30:44] Art Bell:  
 Indeed, it is. Robert Raith and Dr. Jonathan Reed are here with one of the more incredible stories you're ever going to hear. Thing is, unlike so many others, this story we have documented with photographic evidence and videotape evidence. You're going to hear a shortened version of the rest of the story, and in a moment, you're going to hear Dr. Reed in the woods. He was running. Boy, was he running! Anyway, we'll get to that in just a moment. Listen, the other radio I want to talk to you about for Christmas and for your own good, safety, that of your family, is the Baygen Freeplay Radio with lights. There's only one place in the whole USA you can get this. It's at the C. Crane Company. Now here's what it is. It's a full seven-pound portable radio, AM, FM, and seven shortwave bands. It doesn't use batteries. Doesn't plug into the wall. Has a crank on the side. Inside a unique patented device called the Baylis Clockwork Generator. And sounds like Clockwork Orange, doesn't it? And you wind it. You turn the crank for 30 seconds, and the radio gives you 30 minutes of play on any of those bands at full room volume. In addition, it comes with a light, a magnetic light on a 12-foot cord that you plug into the back of the radio. And now, not only do you get 30 minutes of radio, but you get 30 minutes of white light produced by an LED array, light-emitting diode array. It's like a bulb, only it will last instead of 20 hours like a bulb, or less if you drop it. It will last 100,000 hours. So, it does not take a rocket scientist to understand that if the power goes out, which it's going to do, you're going to want information. You're going want to know what the hell's going on, and you're going to want light. This gives you both.
@@ -806,7 +806,7 @@ Good morning, KOMO News. Time 12:29. I'm Eric Heintz with a look this hour's top
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [01:28:29] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:29:23] Art Bell:  
 Once again, here I am. Good morning. My guests, obviously, are Doctor Jonathan Reed and Robert Raith. By now, you should know them. You're certainly getting to know them. And one thing consistent: the story last time and the story this time. No doubt there are details and questions that you have, and we're about to get to those. I guarantee we're going to open up the lines and let you ask questions. I've done enough of that, so it's just about your turn.
@@ -1400,7 +1400,7 @@ The KOMO 24-hour traffic network reports things are running pretty smoothly out 
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [02:00:11] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:00:54] Art Bell:  
 Good morning. Doctor Jonathan Reed and Robert Raith are here, and they're taking your questions. And we're going to get back to open lines in a moment. And when I do open lines, I do unscreened open lines. Here's a quick fax from Richard C. Hoagland. Art, the, in quotes, "obelisk" is six-sided, tetrahedral. A point in favor of all this. Why does he call it an obelisk? More Egyptian stuff. We'll ask about that in a moment.
@@ -1541,7 +1541,7 @@ I wouldn't. I wouldn't have done that either, Doctor. I've got so many faxes her
 I don't think it knew it was coming, and I don't think I planned it. It just happened. What actually took place, as I can remember, is he looked at me, turned its head, stopped moving for a second, turned back to look at the remains of the dog on the ground, and then I rushed forward and hit it.
 
 [02:11:48] Art Bell:  
-Wow! All right, first time caller line. You're on the air with Robert Raith and Doctor Jonathan Reed. Hi there. Well, that was intelligent. Now you see that. What you just heard-the raspberries you just heard-that's a typical reaction of somebody who is confronted with evidence they can't explain. It upsets them. It scares them. It makes them mad, and they resort to ridicule.
+Wow! All right, first-time caller line. You're on the air with Robert Raith and Doctor Jonathan Reed. Hi there. Well, that was intelligent. Now you see that. What you just heard-the raspberries you just heard-that's a typical reaction of somebody who is confronted with evidence they can't explain. It upsets them. It scares them. It makes them mad, and they resort to ridicule.
 
 [02:12:16] Jonathan Reed:  
 Art, I'll tell you the truth. I did that for about three weeks.
@@ -1598,7 +1598,7 @@ Oh, that's just like the question we just had.
 It's possible, but- and I really have no way to tell, other than I was so emotionally upset that I was just literally unable to function.
 
 [02:14:28] Art Bell:  
-I'm surprised you can remember as many details as you can. First time caller line, you're on the air with Robert Raith and Doctor Reed. Hi.
+I'm surprised you can remember as many details as you can. First-time caller line, you're on the air with Robert Raith and Doctor Reed. Hi.
 
 [02:14:36] Caller 10:  
 Hi.
@@ -1748,7 +1748,7 @@ Good morning, KOMO News. Time 1:29. I'm Eric Heintz with a look at this hour's t
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [02:28:29] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255 or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255 or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:29:12] Art Bell:  
 It is. I'm Art Bell. Doctor Reed is here. And of course Robert Raith is here as well, and we'll continue to allow you to ask them questions. This, these are unscreened calls. I mean, whatever comes in comes in, and so you're hearing it as it happens. Other shows, other programs don't do that.
@@ -1940,7 +1940,7 @@ And so you're not in touch with her at all now?
 I have been in touch with her since this event, but we are no longer together.
 
 [02:38:15] Art Bell:  
-I understand. All right, first time caller line. You're on the air with Doctor Reed and Robert Raith. Hi.
+I understand. All right, first-time caller line. You're on the air with Doctor Reed and Robert Raith. Hi.
 
 [02:38:22] Caller 16 (Dave):  
 How you doing?
@@ -2731,7 +2731,7 @@ All right.
 All right. Thank you very much.
 
 [03:29:11] Art Bell:  
-Thank you for the call and take care. East of the Rockies, you're on the air with Dr. Reed and Robert Raith. Hi. Hello. Going once, going twice, gone. First time caller line. That is when I punch the right button. First time caller line. You're on the air. Good morning. Am I punching the right buttons? Maybe not. Let me get this straight here. All right, East of the Rockies, you're on the air with Dr. Reed and Robert Raith. Hello.
+Thank you for the call and take care. East of the Rockies, you're on the air with Dr. Reed and Robert Raith. Hi. Hello. Going once, going twice, gone. First-time caller line. That is when I punch the right button. First-time caller line. You're on the air. Good morning. Am I punching the right buttons? Maybe not. Let me get this straight here. All right, East of the Rockies, you're on the air with Dr. Reed and Robert Raith. Hello.
 
 [03:29:41] Caller 25 (John):  
 Yeah, it's John in Akron, Ohio.
@@ -3178,7 +3178,7 @@ Uh-huh. That's a good question, Doctor.
 The film was developed by an independent film laboratory, like you'd see down any street in any town. And actually, the person who developed it never said a thing until I went and talked with them, because these pictures come out of a machine, and they are cut and dumped into a rack, almost into a bag, and they never saw a thing.
 
 [03:55:43] Art Bell:  
-Yeah, you know that's right. I've seen it done many times. Now that you mention it, and the back of the photographs, I can tell my audience is just standard stamp Kodak processing, a Kodak processing machine, I would assume. First time caller line, you're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
+Yeah, you know that's right. I've seen it done many times. Now that you mention it, and the back of the photographs, I can tell my audience is just standard stamp Kodak processing, a Kodak processing machine, I would assume. First-time caller line, you're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
 
 [03:56:07] Caller 31 (Alan):  
 Hi, this is Alan. I'm in Pennsylvania.

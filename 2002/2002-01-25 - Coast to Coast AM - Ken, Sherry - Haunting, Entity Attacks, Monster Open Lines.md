@@ -2227,7 +2227,7 @@ All right.
 Thanks.
 
 [01:56:01] Art Bell:  
-Take care. All right. There you go. For what it's worth, first time caller line. You're on the air. Hello.
+Take care. All right. There you go. For what it's worth, first-time caller line. You're on the air. Hello.
 
 [01:56:09] Caller 9 (Albert):  
 Hello, Art?

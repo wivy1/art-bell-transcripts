@@ -1588,7 +1588,7 @@ Yeah, it took me about a year to put together this set of DVDs, this comprehensi
 What does it take to get it?
 
 [02:13:53] Ed Dames:  
-It takes either going to `learnrv.com` or to call a toll free number, and that's all it takes.
+It takes either going to `learnrv.com` or to call a toll-free number, and that's all it takes.
 
 [02:13:58] Art Bell:  
 This is actually known as a commercial plug, but that's fine. You know, I mean, that's fine. So, what's the number?

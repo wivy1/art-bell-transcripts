@@ -247,7 +247,7 @@ No, not at all. Thank you very much.
 Okay, thank you.
 
 [00:31:57] Art Bell:  
-Take care. That's right. If the owner scratches you, you may not heal. First time caller line, you're on the air. Hi.
+Take care. That's right. If the owner scratches you, you may not heal. First-time caller line, you're on the air. Hi.
 
 [00:32:04] Caller 3:  
 Hey, Art. I just want to tell you a little bit about the CMOS in your computer.
@@ -1456,7 +1456,7 @@ Yep.
 All right, Peter, hold on. We're at the bottom of the hour. When we come back, we're going to reminisce about two years ago and what happened. It was surely non-trivial. You'll hear the voices. We'll be right back.
 
 [01:39:36] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+Talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:40:21] Art Bell:  
 Certainly is. Good morning, everybody. Peter Davenport is here, and he'll be right back. Boy, do I have one for Peter. Peter, are you there?
@@ -1782,7 +1782,7 @@ Visiting, revisiting a couple of earlier topics. Listen to this one from Joni in
 
 Or this. Art. When I was between the ages of three or four, I was in the car with my mother and sister, whom we just picked up from school. I was being my usual rambunctious self when Mom asked me to pipe down. For the next couple of minutes, I was still, but then, according to my mother, I said something that came as a total surprise to both of them. While looking out the window, I calmly said, "I wish I could go back to California to see my two sons." My mother and my sister looked at each other. Then, my sister looked back at me to see if I was just kidding around, which I was, and still am apt to do. She told me that I was still looking out the window and looking wistful and sad. And when she turned to tell my mother that she should probably check on me, that's when I started to bounce around the back seat again. When asked about what I had just said, I had no recollection of it. But I'll tell you one thing, Art. I was born in Iowa and have always longed to move to California. I guess it shouldn't be any surprise to me. These are really interesting stories to me. Do you think it true that we come back again and again and again? The evidence would seem certainly to point that direction, wouldn't it? When you hear these stories, how does it make you feel?
 
-Incidentally, later today I'm going to be interviewing for Dreamland this Sunday, Dr. Charles Emmons, author of At the Threshold: UFOs, Science, and the New Age, and what this really is all about is actually what Peter was talking about a little while ago. The incredible number of obvious sightings that we're having, and the government's reaction to them-it should be a very, very interesting program. And you can catch it on `broadcast.com` if you're here at 1 o'clock in the afternoon later today. Should be a very, very interesting program. You can even interact and call, and then of course the broadcast itself, commercial broadcast, will be on Sunday. Now next week, I'm not going to do Dreamland. Ramona is my wife. The show is going to be about the craft, something Ramona knows a bit about. With Dr. Evelyn Paglini, somebody who knows a whole lot about the craft. And so my wife, she'll probably cringe. Something of a practitioner, will interview Dr. Paglini. A professional practitioner, and I'm going to sit here and just listen. Do the spots, introduce Linda Moulton Howe, and then she will do the body of the show. First time ever, I think. That'll be the following week, a week from today, actually. So there you have it. If you're ready, we're going back to open lines. Anything you want to talk about in open lines is fair game, anything at all. Here we go, first time caller line. You're on the air. Hi.
+Incidentally, later today I'm going to be interviewing for Dreamland this Sunday, Dr. Charles Emmons, author of At the Threshold: UFOs, Science, and the New Age, and what this really is all about is actually what Peter was talking about a little while ago. The incredible number of obvious sightings that we're having, and the government's reaction to them-it should be a very, very interesting program. And you can catch it on `broadcast.com` if you're here at 1 o'clock in the afternoon later today. Should be a very, very interesting program. You can even interact and call, and then of course the broadcast itself, commercial broadcast, will be on Sunday. Now next week, I'm not going to do Dreamland. Ramona is my wife. The show is going to be about the craft, something Ramona knows a bit about. With Dr. Evelyn Paglini, somebody who knows a whole lot about the craft. And so my wife, she'll probably cringe. Something of a practitioner, will interview Dr. Paglini. A professional practitioner, and I'm going to sit here and just listen. Do the spots, introduce Linda Moulton Howe, and then she will do the body of the show. First time ever, I think. That'll be the following week, a week from today, actually. So there you have it. If you're ready, we're going back to open lines. Anything you want to talk about in open lines is fair game, anything at all. Here we go, first-time caller line. You're on the air. Hi.
 
 [02:07:36] Caller 6 (Eric):  
 Hi, Art. My name is Eric. I'm calling from San Luis Obispo, California, KGLW, 1340.
@@ -2052,7 +2052,7 @@ Well, so there's got to be a way that this can be worked out. Listen, I've got t
 Good morning.
 
 [02:19:48] Ross Mitchell (recording):  
-From the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:20:27] Art Bell:  
 Once again, here I am. Top of the morning, everybody. That was then, where all we had to worry about was our car and maybe the gal. And today we have a lot more. Mike writes, rather, he's in Amargosa Valley here in Nevada, and that's just very close by. And he writes something that's pretty sobering, dear Art. Two weeks ago, PBS Las Vegas Channel Ten aired an episode of The American Experience about the influenza epidemic of 1918. Four hundred to six hundred thousand dead. In October of 1918, 195,000 people died in America from influenza. On the show, they said the reason we don't see this in the history books is because it was so horrible that we virtually have more or less erased it from our national memory. This flu struck men in their prime, 25 to 35 years of age, more than any other group. A few facts you might not know about it. Of course, this flu struck everybody at every age. In the beginning, the government denied the problem. There was such a shortage of caskets that caskets became very valuable. Caskets had to be guarded, in order to prevent theft. More people died of this epidemic than all of the wars in America combined. I never heard of any of this until the program aired. We really have erased this from our history. Can you imagine, 195,000 people dying in one month? People wore masks that were clothed for a virus. They said that was like trying to stop dust with chicken wire. The masks did nothing. They showed, in fact, photographs of baseball teams playing baseball with the masks on. All of that happened. West of the Rockies, you're on the air. Hello.
@@ -2253,7 +2253,7 @@ Yes.
 Before it disappeared, it let out a bright flash.
 
 [02:28:47] Art Bell:  
-Well, that happens. That does happen. Yeah, it does happen, sir. In other words, when it finally encounters the thicker part of the atmosphere, there's virtually a detonation that does occur. So a meteor, I've seen meteors do that myself. Personally, I like the fireballs. First time caller line, you're on the air. Hello.
+Well, that happens. That does happen. Yeah, it does happen, sir. In other words, when it finally encounters the thicker part of the atmosphere, there's virtually a detonation that does occur. So a meteor, I've seen meteors do that myself. Personally, I like the fireballs. First-time caller line, you're on the air. Hello.
 
 [02:29:08] Caller 14 (Dan):  
 Hi, Art. This is Dan calling from Colorado.
@@ -2453,7 +2453,7 @@ I understand that.
 Yeah, I understand. Hey, you're doing a great job, Art. And let's hope Richard C. Hoagland gets quite better. And I'm glad to hear he's doing real well.
 
 [02:42:52] Art Bell:  
-He is. Thank you very much for the call. He bears watching for another 24 hours, I'd say. And then you could start to get pretty excited that he's going to be back with us. I think right now you could begin to get excited, but you know, 48 hours after something like, you know, your chest being all cut open to your heart, you about 48 hours, I would say. But he is giving us a big 19.5 glowing finger salute from his. You've got to see it to believe it. The picture. Come on, Keith, put up the picture with a halo. Put it up, Keith. It was a natural artifact of enhancement. It was not intentionally done. It came there with enhancement of that photograph. First time caller line. You're on the air.
+He is. Thank you very much for the call. He bears watching for another 24 hours, I'd say. And then you could start to get pretty excited that he's going to be back with us. I think right now you could begin to get excited, but you know, 48 hours after something like, you know, your chest being all cut open to your heart, you about 48 hours, I would say. But he is giving us a big 19.5 glowing finger salute from his. You've got to see it to believe it. The picture. Come on, Keith, put up the picture with a halo. Put it up, Keith. It was a natural artifact of enhancement. It was not intentionally done. It came there with enhancement of that photograph. First-time caller line. You're on the air.
 
 [02:43:49] Caller 18:  
 Thank you.
@@ -2639,7 +2639,7 @@ No, no, no. I understand, but it that and taxes do appear presently inevitable. 
 Well, like anything else, I'll probably pass it down and hope that they enjoy it just as much as I do.
 
 [02:49:05] Art Bell:  
-All right. Thank you very much for the call. What a traditionalist! Why the hell should they have it? They didn't earn it. Right. We did. We should have it. But no, it doesn't work that way presently. And I'm objecting. That's all. First time caller line. You're on the air.
+All right. Thank you very much for the call. What a traditionalist! Why the hell should they have it? They didn't earn it. Right. We did. We should have it. But no, it doesn't work that way presently. And I'm objecting. That's all. First-time caller line. You're on the air.
 
 [02:49:25] Caller 20 (Tim):  
 Hi. This is Tim in North Carolina.
@@ -2714,7 +2714,7 @@ I'm on the air.
 Well, it would.
 
 [02:51:24] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [02:51:30] Caller 21 (Mark):  
 From KOMO 1000.
@@ -3092,7 +3092,7 @@ Well, that's such an alien concept here on Earth that I don't know. That's for s
 You're welcome.
 
 [03:06:48] Art Bell:  
-If the truth was the order of the day, it would be our last day. You can be sure of that. Our last day. Civilization would crumble. First time caller line. You're on the air.
+If the truth was the order of the day, it would be our last day. You can be sure of that. Our last day. Civilization would crumble. First-time caller line. You're on the air.
 
 [03:07:01] Caller 24 (Greg):  
 Good morning, Art.

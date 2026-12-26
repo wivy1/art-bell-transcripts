@@ -1423,7 +1423,7 @@ Well, it's inevitable.
 There have been interesting case reports where tuberculosis was actually passed during a flight, and in fact, that occurred in a few cases. There were a few reports by the World Health Organization. The same is so for some other organisms like influenza that had been shown and documented to have been spread during a flight.
 
 [02:31:24] Art Bell:  
-All right, I want to go to the phones. I'm late doing that, so so let's do that. First time caller line, you're on the air with Dr. Tierno. Hello.
+All right, I want to go to the phones. I'm late doing that, so so let's do that. First-time caller line, you're on the air with Dr. Tierno. Hello.
 
 [02:31:32] Caller 1:  
 Hello, Art. Thank you for taking my call.

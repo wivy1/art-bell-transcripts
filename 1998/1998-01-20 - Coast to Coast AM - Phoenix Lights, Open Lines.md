@@ -4,7 +4,7 @@
 **Topics:** Phoenix Lights, Open Lines  
 
 [00:00:10] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:48] Art Bell:  
 Once again, here I am. Good morning. Trying to get my radio legs again. I'm back from the flu, which is almost like being back from the dead. I had nigh on to a week and a half worth of fever every single day. Oh, it was bad. It was bad. It was the Australian version of the flu, and I'll tell you more about that. But it's all done. Pretty much all done. Went to the doctor, got antiviral stuff and Cillin stuff, and I'm pretty much better. Anyway, coming up in a moment, David, and we'll ask him before we use his last name, who works for a regional airline that feeds America West? He's a commercial pilot, and he saw something in Phoenix. The whole thing in Phoenix seems to be coming alive again. Anyway, one of the first things that I should do here is take care of my commercial load because I blew it off last half hour. It shows you how my radio legs have gone. All right. Let us go now to actually, where is it? We're going to. I don't think Phoenix. Dave, welcome to the program.
@@ -341,7 +341,7 @@ All right. All right.
 Thank you very much.
 
 [00:23:16] Art Bell:  
-You bet. Wish I could give you some other update. I know that they did an extensive investigation. It's a long story about a guy who threw refrigerators and cows, and for years they threw things into this hole, and there was no bottom to it. No bottom. It was Mel's hole, and we interviewed Mel over I don't know two or three different interviews, and it really got to be a gigantic story, and then in the end Mel sold out, went to Australia, where he's no doubt a living happily ever after on the money he recovered from actually leasing, I believe he leased the hole to the military. It was a wild story. First time caller line, you're on the air.
+You bet. Wish I could give you some other update. I know that they did an extensive investigation. It's a long story about a guy who threw refrigerators and cows, and for years they threw things into this hole, and there was no bottom to it. No bottom. It was Mel's hole, and we interviewed Mel over I don't know two or three different interviews, and it really got to be a gigantic story, and then in the end Mel sold out, went to Australia, where he's no doubt a living happily ever after on the money he recovered from actually leasing, I believe he leased the hole to the military. It was a wild story. First-time caller line, you're on the air.
 
 [00:24:09] Caller 4:  
 Hi, Art.
@@ -575,7 +575,7 @@ Just a friend of yours, huh?
 Yeah.
 
 [00:30:25] Art Bell:  
-Okay, well, tell your friend all that they can dish out. Call me yourself. Don't be a wimp and have somebody call up just to ask a question like, "How much truth can you handle?" Well, yeah. If it's a truth, no problem. Person should have the guts to call me themselves. First time caller line, you're on the air. Hello.
+Okay, well, tell your friend all that they can dish out. Call me yourself. Don't be a wimp and have somebody call up just to ask a question like, "How much truth can you handle?" Well, yeah. If it's a truth, no problem. Person should have the guts to call me themselves. First-time caller line, you're on the air. Hello.
 
 [00:30:47] Caller 7:  
 Yes, Art. Hello.

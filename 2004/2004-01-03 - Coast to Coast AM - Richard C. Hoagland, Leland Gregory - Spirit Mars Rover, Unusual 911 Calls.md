@@ -2885,7 +2885,7 @@ Mm-hmm. I had a case for from my book, "The Stupid Crook Book." It was a a lady 
 Yeah, yeah, that is stupid.
 
 [01:54:30] Leland Gregory:  
-It's pretty amazing, yeah. But that the Python clip is if people want to hear that one again, they can go to the website at `realwacky.com`, and again, that's the only place you can get the audio CDs and the video, the books you can get in bookstores across the United States and Amazon. My new book is Hey, Idiot, but all the other fun audio and video only available at RealWacky dot com or at the toll free number 1-866-754-8273.
+It's pretty amazing, yeah. But that the Python clip is if people want to hear that one again, they can go to the website at `realwacky.com`, and again, that's the only place you can get the audio CDs and the video, the books you can get in bookstores across the United States and Amazon. My new book is Hey, Idiot, but all the other fun audio and video only available at RealWacky dot com or at the toll-free number 1-866-754-8273.
 
 [01:55:04] Art Bell:  
 I don't know why, but it seems to me this is a kind of book that typically I'd pick up at an airport, knowing I had like a two or three hour flight ahead of me. This is the kind of book I'd pick up and take onto the airplane.
@@ -3922,7 +3922,7 @@ Right.
 Yes, indeed, I agree. All right, well, we still have wacky nine one one here, and a few minutes for anything you like.
 
 [02:31:50] Leland Gregory:  
-Yeah, there's a funny one that took place in Nashville, Tennessee, and let me. I want to give out the toll free number one more time, real fast.
+Yeah, there's a funny one that took place in Nashville, Tennessee, and let me. I want to give out the toll-free number one more time, real fast.
 
 [02:31:57] Art Bell:  
 Sure.
@@ -4232,7 +4232,7 @@ You know they're just they're good people, and if they're not stressed out or un
 Well, that was way over the top. That that was cool. All right. Well, listen one more time. Plug the website.
 
 [02:41:28] Leland Gregory:  
-Website is realwacky. dot com, and if people want to send me emails of stories of stupid boss mistakes or stupid coworkers, I'd appreciate it. Go to realwacky. dot com. Scroll down to the bottom. You'll find a link to that'll open up a mail. Or if you want to order the video, "Stupid Crooks Caught on Tape" or my audio CDs, and you don't have an internet access, you can go to call 1-866-754-8273. That's a toll free number. Our operator, singular, is standing by. So if you don't get through the first time, you have one operator. Keep trying. All right.
+Website is realwacky. dot com, and if people want to send me emails of stories of stupid boss mistakes or stupid coworkers, I'd appreciate it. Go to realwacky. dot com. Scroll down to the bottom. You'll find a link to that'll open up a mail. Or if you want to order the video, "Stupid Crooks Caught on Tape" or my audio CDs, and you don't have an internet access, you can go to call 1-866-754-8273. That's a toll-free number. Our operator, singular, is standing by. So if you don't get through the first time, you have one operator. Keep trying. All right.
 
 [02:42:12] Art Bell:  
 Listen, brother. Thank you for being on the program again.

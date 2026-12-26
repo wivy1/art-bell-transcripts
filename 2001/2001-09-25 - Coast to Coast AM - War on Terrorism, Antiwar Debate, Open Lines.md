@@ -1952,7 +1952,7 @@ No, we should have all learned that during Y2K.
 [01:36:33] Art Bell:  
 Both will invite attack eventually. You know, any weakness, demonstration of weakness, will invite attack. Thank you very much. I've got to scoot. We're at the bottom of the hour. We'll do one more debate, or maybe a couple. I don't know. It's kind of fun. Kind of interesting. So, rabid anti-war, rabid pro-war. However you want to put it, we'll continue to listen to both sides, and I remain amazed, astounded, actually, at what I've been getting this morning. And I think that people who pay attention to things like this should be listening this morning and paying attention, close attention, because there may be some sort of sea change underway out there. I'm Art Bell. This is Coast to Coast AM.
 
-All right, riders on the storm. Here we go again, and let's begin here. On the first time caller line, you're on the air. Hello.
+All right, riders on the storm. Here we go again, and let's begin here. On the first-time caller line, you're on the air. Hello.
 
 [01:37:38] Caller 20 (Dirk):  
 Hey.

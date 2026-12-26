@@ -935,7 +935,7 @@ And you believe that the sixth seal has been opened?
 Yes.
 
 [01:20:26] Art Bell:  
-Okay. First time caller line, you're on the air with Major Ed Dames. Good morning. Hello. Going once.
+Okay. First-time caller line, you're on the air with Major Ed Dames. Good morning. Hello. Going once.
 
 [01:20:35] Caller 1 (Ross):  
 Hello.
@@ -1148,7 +1148,7 @@ And I'll leave you with a Zappa quote if you'd like: "Evelyn, a broad, having un
 Well, I'm glad that I'm entertaining for you, and I'm glad you're there. But there really are some laws that are passed, and they are, they, there are charters and there are laws that apply to the intelligence agencies, and they are quite real. One of those laws has; those laws have not been passed until the last fifteen years, ten years. Two of those laws are: no CIA agents as journalists and as ministers or representatives of religious organizations, and they mean it. So if you do that as an agent or an agency, you go to jail, and those are very real laws. That was not the case 20 years ago at all. It was carte blanche. Take my word for it.
 
 [01:31:37] Art Bell:  
-What my guest the other night said too. First time caller line, you're on the air with Major Ed Dames. Hi.
+What my guest the other night said too. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [01:31:43] Caller 5 (Steve):  
 Hello.
@@ -1412,7 +1412,7 @@ What good would it do for anyone?
 I mean, if the Bible's already been proven to be the truth, and if there's going to be, if this world is going to get worse, no rich or poor person is going to survive. Not even if they're close to water.
 
 [01:44:26] Art Bell:  
-Then, ma'am, what he just said makes all the sense. What good would it do? In other words, if that is what is coming, what good does it do to know that? If you read your Bible and you believe your Bible, then you know it's coming anyway. So I think your answer is appropriate, Ed. First time caller line, you're on the air with Major Ed Dames.
+Then, ma'am, what he just said makes all the sense. What good would it do? In other words, if that is what is coming, what good does it do to know that? If you read your Bible and you believe your Bible, then you know it's coming anyway. So I think your answer is appropriate, Ed. First-time caller line, you're on the air with Major Ed Dames.
 
 [01:44:50] Caller 10:  
 Greetings from Birmingham, Alabama, Art.
@@ -2000,7 +2000,7 @@ It was the world saved by a mother, without hesitation, willing to give her life
 Again the basis the start point for humanity. It all starts right there. It's the spark point. It's square one.
 
 [02:10:13] Art Bell:  
-I'm so glad you got to see that. First time caller line, you're on the air with Major Ed Dames. Hi.
+I'm so glad you got to see that. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:10:18] Caller 16:  
 Hello. I have two questions for.
@@ -2309,7 +2309,7 @@ You never fail to amaze me. Never, never, never. Every program. First time-
 That's a worthwhile. That's a worthwhile project.
 
 [02:27:22] Art Bell:  
-Yeah, it is. First time caller line. You're on the air with Major Ed Dames.
+Yeah, it is. First-time caller line. You're on the air with Major Ed Dames.
 
 [02:27:26] Caller 20 (Nick):  
 Yeah, this is Nick from Oregon.
@@ -2504,7 +2504,7 @@ I wonder if we could fathom, if we could even handle right now a world without s
 I think we'll be we're going to be overcome by events. I don't think we have to worry about jumping into a world without secrets too soon. We're going to have too much to worry about right away.
 
 [02:34:12] Art Bell:  
-That's good, I guess, or not. First time caller line. You're on the air with Major Ed Dames. Hi.
+That's good, I guess, or not. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:34:17] Caller 24:  
 Hi, Art. Hi, Ed. How are you? Hello.

@@ -278,7 +278,7 @@ Okay. What I wanted to let you know about, we've got a radio station up here tha
 Okay.
 
 [00:36:48] Caller 6:  
-And there's a gentleman that used to be on. His name was Ron Knight, and it was the Ron Knight radio show, and it was a late night talk show.
+And there's a gentleman that used to be on. His name was Ron Knight, and it was the Ron Knight radio show, and it was a late-night talk show.
 
 [00:36:55] Art Bell:  
 Yes.

@@ -90,7 +90,7 @@ Well, I know you. You know, when I belonged to NRA, they in their magazines woul
 [00:29:25] Art Bell:  
 All right. Well, clearly, I'd be happy to do that. I'd be more than happy to do that. And whenever I get stories of anybody who has successfully defied, and there are many, many, many, many, many. It's just that the tragedies, you know, the kids who kill other kids, people going into schools with guns and beginning to wildly shoot in offices and day trading and all that crap. All of that is what garners the headlines, to be immediately followed by the latest anti-gun effort. I don't know if I had to make a call. I am afraid I would say that I think that the days of gun ownership in America are numbered. Now everybody's going to fight as hard as they can, but I think the days are numbered. They're going to manage to get so many restrictions of the Second Amendment. I don't think they can get rid of it entirely. That would be a political impossibility. The American people would not go for that. But they can tie it up so far that gun ownership damn near becomes impossible, and I think that's what their goal is. They are pursuing gun manufacturers with regard to liability when somebody is shot. That ought to do it. That's going to put a lot of them out of business. But guns are always going to be available if they are essentially legal. They're just going to make it tighter and harder and harder and harder for a legitimate citizen to own a gun. It's crazy.
 
-By the way, the phone system here-we are experiencing. You may hear it on our lines. I've been raising hell with my phone company locally. It's kind of a little crackly sound that goes on with somebody's voice. And of course, the Nevada Bell sent somebody out here, and he said, "Sounds good to me." You know how it is, and left. It's a pretty subtle problem that they're going to have to pay attention to so Nevada Bell. I hope you're listening because we really do have a problem. Kind of a crackly sound on many of our lines, not all, just some. First time caller line, you're on the air. Hello.
+By the way, the phone system here-we are experiencing. You may hear it on our lines. I've been raising hell with my phone company locally. It's kind of a little crackly sound that goes on with somebody's voice. And of course, the Nevada Bell sent somebody out here, and he said, "Sounds good to me." You know how it is, and left. It's a pretty subtle problem that they're going to have to pay attention to so Nevada Bell. I hope you're listening because we really do have a problem. Kind of a crackly sound on many of our lines, not all, just some. First-time caller line, you're on the air. Hello.
 
 [00:31:39] Caller 2:  
 Hey, Art, how you doing?
@@ -99,7 +99,7 @@ Hey, Art, how you doing?
 All right.
 
 [00:31:42] Caller 2:  
-First time caller. I listen to your show all the time. I'm a truck driver.
+First-time caller. I listen to your show all the time. I'm a truck driver.
 
 [00:31:47] Art Bell:  
 Yes, sir.
@@ -1085,7 +1085,7 @@ I didn't have a silver cord either.
 Yeah.
 
 [01:38:14] Art Bell:  
-Nor did I have any control over any of it. It just happened to me. And I talked to somebody about this who is an expert in OBEs, and they said this occurs to a lot of people, completely unbidden. A lot of other people have warnings. Look, I want to go to the phones, so let's do that. On the first time caller line, you're on the air with Katia and Lauri.
+Nor did I have any control over any of it. It just happened to me. And I talked to somebody about this who is an expert in OBEs, and they said this occurs to a lot of people, completely unbidden. A lot of other people have warnings. Look, I want to go to the phones, so let's do that. On the first-time caller line, you're on the air with Katia and Lauri.
 
 [01:38:37] Caller 5 (Charles):  
 Hi, my name's Charles. I'm from Memphis.
@@ -1742,7 +1742,7 @@ Right.
 of humanity that we all are interwoven together. Pretty cool. It's like a library you can tap into. It's like the internet. You just tap into it, ask your question, and your dreaming mind will answer it. But can you interpret that answer? Are you listening to that answer?
 
 [02:05:52] Art Bell:  
-Yeah, I must say I lean toward your explanation more than I do my little argumentative presentation of they mean absolutely nothing. I think they do mean something, but I'm not sure we've got it all figured out. First time caller line, you're on the air with Dr. Katia and Lauri Quinn Loewenberg. Hi.
+Yeah, I must say I lean toward your explanation more than I do my little argumentative presentation of they mean absolutely nothing. I think they do mean something, but I'm not sure we've got it all figured out. First-time caller line, you're on the air with Dr. Katia and Lauri Quinn Loewenberg. Hi.
 
 [02:06:08] Caller 9 (John):  
 Hi, it's John calling from Halifax.
@@ -1892,7 +1892,7 @@ All right. Well, it is exactly that because the signature is Hannibal Lecter. Yo
 I see how you are.
 
 [02:18:57] Art Bell:  
-I just wanted to see how you'd answer. We knew something was up there. You are rotten. You did very well. All right. First time caller line. You're on the air with Dr. Katia and Lauri Loewenberg.
+I just wanted to see how you'd answer. We knew something was up there. You are rotten. You did very well. All right. First-time caller line. You're on the air with Dr. Katia and Lauri Loewenberg.
 
 [02:19:11] Caller 10:  
 Hi, Art.
@@ -2096,7 +2096,7 @@ What's the difference between legal and illegal drug? In fact, hold. We'll come 
 We're going to do another segment of Dreams with Dr. Katia Romanoff and Lauri Quinn Loewenberg, and we're going to ask about how some people wake up in a moment. I don't know if it has anything to do with dreams, to be honest with you, but Mr. Sunshine, there are some people who wake up and they're just happy-go-lucky from the moment they open their eyes. It's a beautiful day and everything is biffy. And other people wake up. Let's see how to describe those people. Well, for a short period, they're actually evil, totally evil, the worst kind of wake-up you can imagine, grouchy and mean and miserable. We'll ask all that coming up.
 
 [02:38:51] Art Bell:  
-All right. Once again, my two guests, welcome back, Dr. Katia. Sorry about that. It happens. I hit the wrong button. Sometimes it's my fault. Sometimes the phone company does it. This time it was me. No offense. First time caller line. You're on the air with Dr. Katia Romanoff and Lauri Quinn Loewenberg. Hi.
+All right. Once again, my two guests, welcome back, Dr. Katia. Sorry about that. It happens. I hit the wrong button. Sometimes it's my fault. Sometimes the phone company does it. This time it was me. No offense. First-time caller line. You're on the air with Dr. Katia Romanoff and Lauri Quinn Loewenberg. Hi.
 
 [02:39:11] Caller 12:  
 As we went down, down. Remember starting to go down, but I don't remember crashing in my dream. But I remember after we crashed that I saw my brother and I walked up to him. He had like a body bag with him.

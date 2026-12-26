@@ -194,7 +194,7 @@ A tank?
 Well, you know, '77 Chevy Impala is-
 
 [00:32:12] Art Bell:  
-I might want to put him in a tank. All right. Well, listen. Thank you very much. I appreciate the call. I think that he can contemplate for a while driving before he actually gets to drive again. And it's really a shame too, because when he got the car, when I gave him the car, you know, it was like Christmas. Of course, I mean, here he is of an age to drive, and so I gave him the car, and he was so in love with it that he would go out in the driveway and he'd sit in the car for hours, just sit there, dreaming the dream. This was before he got his license, and I gave him the car, and he would sit in the car literally for hours, just enjoying his own space, and he was so in love with that car, and now look at it, dent city, crushed city. First time caller line, you're on the air. Hello.
+I might want to put him in a tank. All right. Well, listen. Thank you very much. I appreciate the call. I think that he can contemplate for a while driving before he actually gets to drive again. And it's really a shame too, because when he got the car, when I gave him the car, you know, it was like Christmas. Of course, I mean, here he is of an age to drive, and so I gave him the car, and he was so in love with it that he would go out in the driveway and he'd sit in the car for hours, just sit there, dreaming the dream. This was before he got his license, and I gave him the car, and he would sit in the car literally for hours, just enjoying his own space, and he was so in love with that car, and now look at it, dent city, crushed city. First-time caller line, you're on the air. Hello.
 
 [00:33:15] Caller 4 (Jeff):  
 Yes, Art. This is Jeff. I've been trying to get a hold of you for some time now.
@@ -1337,7 +1337,7 @@ And in fact, you're almost not loud enough. You've got to stay close to the phon
 Right.
 
 [02:17:15] Art Bell:  
-And I realize you don't want to wake anybody up, particularly the dead. All right. Then we've got plenty of calls. That last tape you played was plenty for me, anyway. First time caller line. You are on the air with Doctor Barry Taff. Hi.
+And I realize you don't want to wake anybody up, particularly the dead. All right. Then we've got plenty of calls. That last tape you played was plenty for me, anyway. First-time caller line. You are on the air with Doctor Barry Taff. Hi.
 
 [02:17:32] Caller 7 (Clay):  
 Hello.
@@ -1490,7 +1490,7 @@ Every bit of that is true. Every bit of it's true. I just wonder the best way. A
 And also you need replicability, the ability to reproduce your results. And see, what I have to stress is this: if this phenomenon, whether it's the paranormals, you know, psi, remote viewing, precognition, ghosts, apparitions, or UFOs, if these things never occurred, they were never reported, we wouldn't be discussing them. The fact, and if they occurred all the time, they'd be accepted part of our reality. And again, there's no reason to discuss it. It's like talking about dumb turning the tap water on. The fact they occur some of the time, not all the time, tells us one important thing: we're ignorant about a big part of the world we exist in.
 
 [02:30:42] Art Bell:  
-Boy, I agree with that one. First time caller line, you're on the air with Dr. Barry Taff. Where are you, please?
+Boy, I agree with that one. First-time caller line, you're on the air with Dr. Barry Taff. Where are you, please?
 
 [02:30:47] Caller 11 (Greg):  
 Greg in St. Louis. Let me kill my radio.
@@ -1745,7 +1745,7 @@ Well, we were just. I appreciate your call, sir. Doctor Barry Taff is not necess
 Well, from what I've read in you know numerous publications, it sounds like it's sort of like it. It sounds like it's a secondary Big Bang. Yeah. Or like a winking effect. But again, they said there, everyone's at a loss to even you know come up with any theories as to what could you know comprehensively explain this. I don't know. The fact that it's so long ago, it's like it's really hard to deal with. And you know, we might see more of these over time. I mean, who knows? With all the instrumentation we have now, you know, orbiting the Earth outside the atmosphere gives us a much better opportunity to
 
 [02:51:16] Art Bell:  
-Whatever mechanism of creation there is may be ongoing. I don't know what else you say about it. Right. First time caller line, you're on the air with Doctor Barry Taff.
+Whatever mechanism of creation there is may be ongoing. I don't know what else you say about it. Right. First-time caller line, you're on the air with Doctor Barry Taff.
 
 [02:51:26] Caller 16:  
 Hi. Good. Good morning, Mister Bell.
@@ -2426,7 +2426,7 @@ But why do you connect one with the other? What does that have to do with it?
 Well, the reason why I didn't tell the government about it because I was scared to get you know because they had came to my house and questioned my mom up and down.
 
 [03:20:55] Art Bell:  
-Well, I think I may have the answer if you'll just listen on the air. Obviously, I have never heard of any paint job that takes three years, and they took so long in painting your car that obviously some sort of time distortion developed. I mean, I don't care what they were doing. There's no way on God's green earth that the best of custom work can take three years. It is in itself a giant time distortion. First time caller line, you're on the air.
+Well, I think I may have the answer if you'll just listen on the air. Obviously, I have never heard of any paint job that takes three years, and they took so long in painting your car that obviously some sort of time distortion developed. I mean, I don't care what they were doing. There's no way on God's green earth that the best of custom work can take three years. It is in itself a giant time distortion. First-time caller line, you're on the air.
 
 [03:21:27] Caller 27 (Jessie):  
 Art Bell.

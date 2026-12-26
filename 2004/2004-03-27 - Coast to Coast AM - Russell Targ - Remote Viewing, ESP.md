@@ -338,7 +338,7 @@ Orange colored.
 And what?
 
 [00:39:13] Caller 6 (Steve):  
-I thought that was real interesting. I've been wanting to call you for years. I'm a long time listener.
+I thought that was real interesting. I've been wanting to call you for years. I'm a long-time listener.
 
 [00:39:17] Art Bell:  
 Thank you very much. Well, you have now, and it does bring up the subject of orbs. Now, I don't know, a few months ago or so, I was kind of, oh, I don't know. I think I was at the stage where I believed that these orb photographs were nothing more than lens reflections. I mean, they very much look like lens reflections, but then at a closer exam, with a closer examination, while some of them surely are, many certainly are not lens reflections. And so an orb, I don't know. An orb could be anything in the world, or out of this world. An orb could be a dimensional being represented by, I don't know, that energy. An orb could be a human spirit, a soul. Or, well, I just don't know. But what I do know is not all orbs are simple reflections of a lens, which at first glance most people, I think, would think they are. East of the Rockies, you're on the air. Hi.

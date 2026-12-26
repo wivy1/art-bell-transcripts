@@ -1994,7 +1994,7 @@ That's right.
 Maybe just maybe this is playing some role in that.
 
 [02:34:28] Art Bell:  
-First time caller line, you're on the air with Doctor Paul Pearsall. Hi.
+First-time caller line, you're on the air with Doctor Paul Pearsall. Hi.
 
 [02:34:32] Caller 2:  
 Hi, Mr. Bell. Thank you for taking my call.

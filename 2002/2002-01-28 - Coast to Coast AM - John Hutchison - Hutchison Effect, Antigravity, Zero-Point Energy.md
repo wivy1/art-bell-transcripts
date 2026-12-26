@@ -1420,7 +1420,7 @@ All right, well somebody named Frode F R O D E in Trondheim, Norway says. Art, I
 Well, yes, that's one of the effects is objects being suspended in midair. Yes. Well, people can actually just take a photograph of it.
 
 [01:14:39] Art Bell:  
-Okay. Let me go to the phones now, and I have no idea what we're going to get, John. We'll see. First time caller line. You're on the air with John Hutchison in Canada. Hello.
+Okay. Let me go to the phones now, and I have no idea what we're going to get, John. We'll see. First-time caller line. You're on the air with John Hutchison in Canada. Hello.
 
 [01:14:49] Caller 1 (Brian):  
 Yes, this is Brian calling from New York City.
@@ -1684,7 +1684,7 @@ And so you're the obvious target.
 No, I'm the obvious target.
 
 [01:27:52] Art Bell:  
-I know the feeling. Believe me. First time caller line, you're on the air with John Hutchison. Hello.
+I know the feeling. Believe me. First-time caller line, you're on the air with John Hutchison. Hello.
 
 [01:27:59] Caller 5:  
 Hello.
@@ -1960,7 +1960,7 @@ All right.
 I love people.
 
 [01:36:28] Art Bell:  
-First time caller line. You're on the air with John Hutchison. Hi. Hi. I can barely hear you, sir. Can you hear me?
+First-time caller line. You're on the air with John Hutchison. Hi. Hi. I can barely hear you, sir. Can you hear me?
 
 [01:36:37] Art Bell:  
 Just yes.
@@ -2245,7 +2245,7 @@ I understand.
 I need a secretary.
 
 [01:49:05] Art Bell:  
-First time caller line, you're on the air with John Hutchison. Hi.
+First-time caller line, you're on the air with John Hutchison. Hi.
 
 [01:49:09] Caller 13 (Tom):  
 Hi, this is Tom, San Antonio, Texas.

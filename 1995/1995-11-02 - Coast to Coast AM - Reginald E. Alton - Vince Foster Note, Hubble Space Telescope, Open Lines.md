@@ -777,7 +777,7 @@ Hey, I was wondering. Well, I'm a... I'm a recent college graduate, and when I w
 Right.
 
 [00:57:48] Caller 9:  
-But now that I've had some time out, I've been listening to late night talk shows, reading editorials, things like this, and I found myself looking at a gentleman for president for the presidential campaign, Alan Keyes. I was wondering if you've heard of him or
+But now that I've had some time out, I've been listening to late-night talk shows, reading editorials, things like this, and I found myself looking at a gentleman for president for the presidential campaign, Alan Keyes. I was wondering if you've heard of him or
 
 [00:58:04] Art Bell:  
 No, I interviewed him.

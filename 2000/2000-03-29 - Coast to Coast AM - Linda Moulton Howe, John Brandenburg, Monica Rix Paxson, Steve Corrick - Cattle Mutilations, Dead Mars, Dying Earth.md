@@ -167,7 +167,7 @@ And Art, I talked this week with Colm Kelleher at the National Institute for Dis
 All right, Linda, hold it there for a moment. My God, logical explanations. Give me a break. No tracks to the animals, no skins, and it was done bloodlessly. No blood in the heart and lungs. No predators would touch the bodies, and hell, the birds-they'll eat anything, including crushed rabbits on the road. X Files, all right. We'll be right back.
 
 [00:20:53] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:30] Art Bell:  
 By the way, for all those would be riders, itinerary information will be available on Friday. This coming, reminding you, I'm on the air this week, tonight, tomorrow night, and the next night, in other words, I'll be here Friday night, Saturday morning. Well, I don't know. You look at all this, all these calves, no tracks, no skins, without blood, no blood in the heart of the lungs, no predators, and a gag order. None of it makes a whole lot of sense to me. We'll get right back to Linda and more of what's going on in Oregon. Once again, here is Linda Moulton Howe. Still, Linda, you know the one thing I don't get. I sure would love to know on what basis a gag order was issued. I mean, this is almost First Amendment kind of stuff.
@@ -293,7 +293,7 @@ Thanks, Art.
 If you don't think about that, if you don't have something to think about there, then you're just you're not listening.
 
 [00:41:26] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:01] Art Bell:  
 Well, good morning, everybody. I am Art Bell, and this week will be a little different. I am here Wednesday, Thursday, and Friday, going into Saturday. So bear that in mind. It'll be a very important show coming up Saturday morning. Coming up in a moment, we have a professor John E. Brandenburg, who is brace yourself now, a plasma physicist, a rocket scientist, a Mars expert, and longtime member of the NASA Technical Advisory Committee of Technology and Commercialization. What there has been, and Monica Rix Paxson, who is a writer and scientific editor, who has appeared, of course, on numerous television and radio programs around the country, to include CNN and CBS. And it says at the top of the little promo, "Mission to Mars is right. Life on Earth probably came from Mars." And their book is entitled, if you're ready for this, "Dead Mars, Dying Earth." I repeat, "Dead Mars, Dying Earth." We've got a lot to talk about coming up next. You consider the name of the title of the book, Dead Mars, Dying Earth. Dead Mars, Dying Earth. I would like to welcome Professor Brandenburg, John E. Brandenburg, and Monica Rix Paxson to the show, respectively. Professor, are you there?
@@ -668,7 +668,7 @@ Yeah, the cat box. And they, what they did is, in fact, they even listed this as
 That's what it looked like. All right, you two. However, hold on, because we're at the bottom of the hour. We'll be right. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
 [01:00:38] Ross Mitchell:  
-Ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:01:13] Art Bell:  
 Gee, would anybody ever lie to us like JPL? No, not an American agency like that. You need to understand the credentials of the people you're listening to right now. Dead Mars, Dying Earth is the book. It's by Dr. John Brandenburg and Monica Rix Paxson, and I've got them both here, and they've already said some just absolutely astounding things. Essentially, that we've been lied to, blown it all sky high, is perhaps correct. I mean, the JPL does not want to make a major discovery on Mars because that might lead to a man mission, which means there's internecine warfare between NASA and JPL, and we haven't even got to the good stuff yet. So, what I would say is, buckle in. Once again, Dr. Brandenburg is a plasma physicist, rocket scientist, Mars expert, and a longtime member of the NASA Technical Advisory Committee of Technology and Commercialization. Monica Rix Paxson, a writer, scientific editor, co-author, I guess. She's appeared on numerous television and radio programs across the country, CNN, CBS, and now here. And both of you are back on now, Doctor. You were saying they applied a high pass filter to those photographs. Were those photographs, to be blunt, intentionally? Let me put it this way: I've seen the other photographs that Mr. Malin has taken of other parts of Mars, and they are spectacular. Are clear, and yet that one strip photograph, the moment I saw it, I said it looks like my cat box.
@@ -986,7 +986,7 @@ If you're going to build a big face, you have to have it facing straight up beca
 Okay, you two, hold on. Absolutely fascinating stuff. Gee, would anybody lie to us in America? No. Our government? By the way, did you know that NASA had a congressional mandate to privatize space? Years ago, actually. But have they done that? No, no, no, no, no, no. We'll be right back. Dead Mars, but why is Earth dying?
 
 [01:22:37] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:23:13] Art Bell:  
 Do you realize what you've heard thus far this morning from Dr. Brandenburg, that a JPL official told him outright that JPL doesn't want to make discoveries, no big discoveries on Mars. My guests are Dr. John Brandenburg, who, get this, is a plasma physicist, rocket scientist, Mars expert, and especially important, longtime member of the NASA Technical Advisory Committee of Technology and Commercialization, as well Monica Rix Paxson, a writer and scientific editor, and together they've got a new book. It's a it's called Dead Mars, Dying Earth, and we're about to get to the Dying Earth part. And maybe that's why, just maybe that's why they don't want us to know what happened on Mars, because if we knew what happened on Mars, then maybe we'd be aware of what's happening on Earth. Well, there's a lot of things to consider, and welcome back, Dr. Brandenburg and Monica Rix Paxson. Welcome back.
@@ -1325,7 +1325,7 @@ Oh, that's nonsense. That that's gonna not gonna affect the price well at all.
 Well, it may not. Doctor, hold on. Monica, hold on. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:42:52] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:43:32] Art Bell:  
 Good morning, everybody. We're talking about Dead Mars, Dying Earth. Kind of a morbid topic, but I don't know. I guess it depends on whether you're the type with your head in the sand or above the sand. I don't know whether that would be the red sands of Mars or the red clay of Georgia. Anyway, we'll get right back to our guests. All right. Once again, back to our guests, Dr. John Brandenburg and Monica Rix Paxson. You two, welcome back.
@@ -1658,7 +1658,7 @@ Absolutely.
 Pretty soon. Absolutely. All right, you two, hold on, stay right there. Coming up toward the top of the hour, my guests are the authors of Dead Mars, Dying Earth, Dr. John Brandenburg and Monica Rix Paxson. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:02:28] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:03:05] Art Bell:  
 Tomorrow night, or more accurately tonight, we're going to have the father of remote viewing here, Ingo Swann. He is the man credited with virtually inventing remote viewing, that then became a military program, that then they say was discontinued. That's tomorrow night, right here, Ingo Swann. In a moment, back to our guests. Well, okay, for another segment, we have Dr. John Brandenburg and Monica Rix Paxson, who I believe can stay on. Hope so, anyway. We've been talking about signs, and here's an interesting one. NASA recently decided that it was going to consult, for whatever its reason, with Native Americans about the changes that are going on, and what Native American history has to say about it. Now I wonder why NASA would do that. But there is recent news with regard to Native Americans that's kind of sad. It's entitled "Sacred White Buffalo Killed." It didn't die; it was killed. Let me read this to you. "Sacred White Buffalo Killed," by Jodi Rave Lee, the Lincoln Journal Star. When Joe Merrival was called to the scene of a buffalo shooting on the Pine Ridge Indian Reservation recently, he stared in disbelief, because not far away lay his sacred buffalo, its throat slit, its hide tattered. Medicine Wheel had been the first white buffalo born on Indian lands in more than a century. He said, "I just felt, oh no, oh no, it's the white buffalo." He said, "I tried to control myself. My mind went blank. Actually, I didn't want to say anything wrong, so I just said, 'It's the white buffalo.'" Born May 9 of 1996, the white calf was immediately viewed as a symbol of hope, rebirth, and unity for numerous Great Plains tribes. For us, this would be something like coming to see Jesus lying in the manger. So, the white buffalo has been killed. Okay, you two, you're back on the air again. There is that.
@@ -2213,7 +2213,7 @@ Well, I think that there would be all kinds of reactions, and they would run the
 Yes, indeed. [unclear: Doug], listen, you too. I'm sorry, we're out of time. Hold on, we'll be back and go to the phones after the break. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. We're not done yet.
 
 [02:42:01] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:42:37] Art Bell:  
 Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpart, the other bookend, Steve Corrick, and of course the book is Dead Mars, Dying Earth. So, if you have any questions, and by now you certainly ought to have, I would imagine, we are going to open the line. So, get ready, cause here it comes. We're in a way open lines. My guests are Monica Rix Paxson and her other half, Steve Corrick, and they are here talking about the book, Dead Mars, Dying Earth. Are you two there?
@@ -2222,7 +2222,7 @@ Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpar
 Yes, we are.
 
 [02:43:24] Art Bell:  
-All right. I want to go to the phones this hour. If that's okay. Great. All right. Turn you over to the audience. I've hogged this long enough. So, hello there, first time caller line. You're on the air with Steve and Monica.
+All right. I want to go to the phones this hour. If that's okay. Great. All right. Turn you over to the audience. I've hogged this long enough. So, hello there, first-time caller line. You're on the air with Steve and Monica.
 
 [02:43:37] Caller 1 (Mars Revealer):  
 Yes, how you doing? It's me.
@@ -2645,7 +2645,7 @@ It's usually the best indication that it's time not to continue doing what you'r
 Exactly.
 
 [03:07:40] Art Bell:  
-First time caller line, you're on the air with Stephen, Monica, and Art Bell. Hi.
+First-time caller line, you're on the air with Stephen, Monica, and Art Bell. Hi.
 
 [03:07:44] Caller 4 (Al):  
 Yes, this is Al calling you from Miami.
@@ -2810,7 +2810,7 @@ I'll see what I can do.
 All right, thanks a lot.
 
 [03:15:00] Art Bell:  
-All right. Thank you. Bye bye. Bye bye. First time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
+All right. Thank you. Bye bye. Bye bye. First-time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
 
 [03:15:07] Caller 1 (Mars Revealer):  
 Yes. How you doing? This is me again. I forgot to answer her question before I got this connected.

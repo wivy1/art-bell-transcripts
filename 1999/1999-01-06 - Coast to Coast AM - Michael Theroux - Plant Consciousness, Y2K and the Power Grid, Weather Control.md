@@ -323,7 +323,7 @@ That's correct. What is your point?
 In his pictures, the depth of field is great.
 
 [00:26:39] Art Bell:  
-Okay, well, okay, I appreciate your call, sir. It's a typical. Now look, I'm not saying that the Reed encounter was real. It could be a hoax. Who the hell knows? But people complain. This guy was complaining because the pictures were too good. And there's no winning. I mean, there really is no winning if the pictures are fuzzy. They say, "How come things of the, you know, this kind are always fuzzy and you can't make out any detail?" Well, here we have clear pictures, and people are complaining about that. So there's no way to win. Maybe if you could come up with sort of a halfway between fuzzy and absolutely clear picture, people wouldn't have anything to say. I don't know. They'd still bitch. First time caller line, you're on the air. Hi.
+Okay, well, okay, I appreciate your call, sir. It's a typical. Now look, I'm not saying that the Reed encounter was real. It could be a hoax. Who the hell knows? But people complain. This guy was complaining because the pictures were too good. And there's no winning. I mean, there really is no winning if the pictures are fuzzy. They say, "How come things of the, you know, this kind are always fuzzy and you can't make out any detail?" Well, here we have clear pictures, and people are complaining about that. So there's no way to win. Maybe if you could come up with sort of a halfway between fuzzy and absolutely clear picture, people wouldn't have anything to say. I don't know. They'd still bitch. First-time caller line, you're on the air. Hi.
 
 [00:27:26] Caller 3 (Bert):  
 Hi there, Art. This is Bert from Greenville, Mississippi, listening on WREC out of Memphis.
@@ -1460,7 +1460,7 @@ Well, no, the ionosphere.
 Well, actually, radio waves travel. Of course, we have what we call ground wave or a line of sight, and then we have it travels in other ways as well. Hold on, we'll pick up right here when we come back. As I continue my little trip, my nostalgic trip here.
 
 [01:54:20] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From East of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From East of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:54:56] Art Bell:  
 My official Millennium Master photograph is on my webcam site right now. I don't know how long I'm going to leave it there, but anybody wanting to trash me in the press needs a copy of this for their files. It may be just great. Trust me, it'll go great with an article when you write it. Anyway, it's up there now on my webcam. Okay, listen. We're going to get back to Michael Theroux, and we're going to talk a little more about biological communications. Consider the possibilities, as they say. Don't touch that dial.
@@ -1675,7 +1675,7 @@ And so yeah, sure, the hoax was a hoax. I think we all know that.
 Well, if you're looking at the other radar anomalies, I don't think they looked anything like what was presented by NEXRAD over Turret Peak for those days. You didn't see the giant rings that you saw like around Amarillo or Brownsville, Texas.
 
 [02:20:58] Art Bell:  
-Right. Exactly. Oh, the one around Brownsville is really incredible. Yeah, incredible. All right. Well, listen, let's take some calls. First time caller line, you're on the air with Michael Theroux. Hi.
+Right. Exactly. Oh, the one around Brownsville is really incredible. Yeah, incredible. All right. Well, listen, let's take some calls. First-time caller line, you're on the air with Michael Theroux. Hi.
 
 [02:21:09] Caller 7 (Cosmo):  
 Yeah, hi. This is Cosmo calling from Houston, Texas.
@@ -1933,7 +1933,7 @@ Every reason to expect that if it would affect homing pigeons or it would affect
 It has to be affecting us in some way. There's there is a lot of research being done on that, but it's difficult to prove, and that's why you don't see a lot of that in the mainstream.
 
 [02:37:06] Art Bell:  
-But you can almost lay a bet, one that would yield you some good money in Vegas. It's going on. First time caller line, you're on the air with Michael Theroux. Hello.
+But you can almost lay a bet, one that would yield you some good money in Vegas. It's going on. First-time caller line, you're on the air with Michael Theroux. Hello.
 
 [02:37:15] Caller 11 (Hal):  
 Hi.
@@ -2401,7 +2401,7 @@ Okay, I'll spell my name first. It's T H E R O U X.
 Okay.
 
 [03:04:56] Michael Theroux:  
-And I do have several things in publication. You can, you can call us. We have a toll free number.
+And I do have several things in publication. You can, you can call us. We have a toll-free number.
 
 [03:05:05] Art Bell:  
 Really?
@@ -2470,7 +2470,7 @@ Right.
 It's very torturing.
 
 [03:06:42] Art Bell:  
-First time caller line, you're on the air with Michael Theroux and Art Bell.
+First-time caller line, you're on the air with Michael Theroux and Art Bell.
 
 [03:06:45] Caller 16 (Dave):  
 Hi. Hello, hello.

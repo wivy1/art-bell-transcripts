@@ -80,7 +80,7 @@ But and by the way, did you see 2012 yet?
 I did. It appeared. You know, 2012. We're kind of with it here. We have digital theaters, and it debuted here the same day as there,
 
 [00:22:31] Ian Punnett:  
-Right? But I mean, did you see? It's sort of an homage to you a little bit, I think, in there a little bit of the Woody Harrelson character, a little bit. I love the idea of that late night talk show host driving the storyline.
+Right? But I mean, did you see? It's sort of an homage to you a little bit, I think, in there a little bit of the Woody Harrelson character, a little bit. I love the idea of that late-night talk show host driving the storyline.
 
 [00:22:46] Art Bell:  
 And well, you know, it's the same guy who did The Day After Tomorrow,

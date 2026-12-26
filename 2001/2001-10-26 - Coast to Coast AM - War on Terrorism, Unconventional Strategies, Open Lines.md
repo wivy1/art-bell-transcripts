@@ -271,7 +271,7 @@ All right. Well, now listen. I'm putting you down there. Peace at any price, vir
 I alluded to the following email the other day when we began talking about this. It was sent by Diane, who says, "Art, please share this with Ramona." It's entitled "Go Girls Go" by Diane. And here's her idea: take well, you know how the Taliban feels about women, right? Take all American women who are within five years of menopause. Train us for a few weeks. Outfit us with automatic weapons, grenades, gas masks, moisturizer with SPF 15, Prozac, hormones, chocolate, and canned tuna. Parachuted, preferably across the landscape of Afghanistan, and let us do what comes naturally. Think about it, Art. Our anger quotient alone, even with just doing standard stuff like grocery shopping and paying bills, is formidable enough, even to make armed men in turbans tremble. We've had our children. We would gladly suffer or die to protect them and their future. We'd like to get away from our husbands if they haven't left already. And for those of us who are single, the prospect of finding a really good man with whom to share life is about as likely as being struck by lightning. We have nothing to lose. We've survived the water diet, the protein diet, the carbohydrate diet, and the grapefruit diet. Been in gyms and saunas across America never lost pounds. We can easily survive months in the hostile terrain of Afghanistan with no food at all. We've spent years tracking down our husbands or lovers who ignore us in bars, hardware stores, or sporting events. Finding Bin Laden in some cave will be no problem. Uniting all the warring tribes of Afghanistan in a new government? Oh, please. We've planned the seating arrangements for in-laws and extended families at Thanksgiving dinner for years. We understand tribal warfare. Between us, we've divorced enough in husbands to know every trick there is for how they hide, launder, and/or cover up bank accounts and money sources. We know how to find that money, and we know how to seize it, with or without the government's help. God, let us go and fight. The Taliban hates women. Imagine their terror as we crawl like ants with hot flashes over their god-forsaken terrain. I'm going to write my congressman, and you should too. Go, girls, go.
 
 [00:26:30] Art Bell:  
-All right, again, the topic tonight: think out of the box, get way out of the box. How do we win this war, or even any aspect of it, for that matter? First time caller line, you are on the air. Hello.
+All right, again, the topic tonight: think out of the box, get way out of the box. How do we win this war, or even any aspect of it, for that matter? First-time caller line, you are on the air. Hello.
 
 [00:26:43] Caller 5 (Cindy):  
 Hello.
@@ -559,7 +559,7 @@ So nobody fights that doesn't want to overseas.
 Right, right. But I think if we keep concentrating over there, just like what they're doing with anthrax, there, you know, if it's terrorism, it's doing the anthrax and they're shutting down postal services and things like that. We need to really start looking at concentrating on protecting our people because we'll lose the war by trying to win the war over there.
 
 [00:37:10] Art Bell:  
-All right. Actually, you know what? He's got a good point. Now, of course, the administration is doing a lot in the homeland defense area, and there's a lot of that going on right now. So we sort of are doing that, and I suppose we can do more, and we can do it more efficiently, right? And that will be part of winning the war. If we, he's right. If we can make the American people comfortable, so they feel relatively safe, then the other side is defeated in the sense that they have not met their objectives of terrorizing and disrupting us. First time caller line, you are on the air.
+All right. Actually, you know what? He's got a good point. Now, of course, the administration is doing a lot in the homeland defense area, and there's a lot of that going on right now. So we sort of are doing that, and I suppose we can do more, and we can do it more efficiently, right? And that will be part of winning the war. If we, he's right. If we can make the American people comfortable, so they feel relatively safe, then the other side is defeated in the sense that they have not met their objectives of terrorizing and disrupting us. First-time caller line, you are on the air.
 
 [00:37:49] Caller 10:  
 Yes, I'm calling you from near Paris, Texas. I live out in the woods.
@@ -1045,7 +1045,7 @@ Yeah, no, I think I've got it. You clear everybody out-the the opposition, the m
 Correct. Just wipe the rest of it all out, and then have that summit meeting with the religious leaders. I like that idea.
 
 [00:58:09] Art Bell:  
-All right. Thank you very much. Take care. Leaving only the men. Well, that's the protocol generally on a sinking ship, right? So, don't you think that the men in the rest of Afghanistan would know that their ship is about metaphorically sink. First time caller line, you are on the air. Hello.
+All right. Thank you very much. Take care. Leaving only the men. Well, that's the protocol generally on a sinking ship, right? So, don't you think that the men in the rest of Afghanistan would know that their ship is about metaphorically sink. First-time caller line, you are on the air. Hello.
 
 [00:58:36] Caller 17:  
 Yes, Art.
@@ -1189,7 +1189,7 @@ All right, sir. Thank you, and thank you for calling. No, he's right. In fact, t
 This is positive music for you. Think out of the box. That's your job tonight. The Pentagon even wants you to do it. And tell us all, how do we win this war?
 
 [01:08:01] Art Bell:  
-All right, out of the box thinking continues. First time caller line, you're on the air.
+All right, out of the box thinking continues. First-time caller line, you're on the air.
 
 [01:08:07] Caller 19 (John):  
 Hi. Hi, this is John, Peoria, Illinois.
@@ -1375,7 +1375,7 @@ That's all I've got, though, is the power of ideas-not any small matter. But you
 But if we, if all of us sent love into the evil, it might do the hundredth monkey thing and turn on a light, and that's when the love would take over, and that's the only way. I don't think you overcome violence by more violence.
 
 [01:15:27] Art Bell:  
-All right. Well, I am registering your idea, almost without comments. I just-that's not me. That's just not me. Me, I'd be more likely to write some nasty little phrase on a bomb that would be dropped, and I understand that our people have been doing that over there, by the way. You know, this one's for George, that kind of thing. But I'll try. I'm really going to try and not be too judgmental here, but the sending of love. You know, do people just kill 5,000 of our citizens? First time caller line, you're on the air.
+All right. Well, I am registering your idea, almost without comments. I just-that's not me. That's just not me. Me, I'd be more likely to write some nasty little phrase on a bomb that would be dropped, and I understand that our people have been doing that over there, by the way. You know, this one's for George, that kind of thing. But I'll try. I'm really going to try and not be too judgmental here, but the sending of love. You know, do people just kill 5,000 of our citizens? First-time caller line, you're on the air.
 
 [01:16:15] Caller 23 (Jeff):  
 Hi, this is Jeff from Peoria.
@@ -2101,7 +2101,7 @@ Yes.
 And it's got some awesome head music on it.
 
 [01:45:20] Art Bell:  
-Okay. "Saucerful of Secrets," as opposed to "Secrets About Saucers." First time caller line, you're on the air. Hello.
+Okay. "Saucerful of Secrets," as opposed to "Secrets About Saucers." First-time caller line, you're on the air. Hello.
 
 [01:45:28] Caller 31 (Eric):  
 Hi, Art.
@@ -2245,7 +2245,7 @@ All right. I think this is a war that will take time. I like your idea, but I ju
 We don't care if it's absurd. We want ideas. This is a thinking out of the box exercise for everybody. I'm Art Bell.
 
 [01:52:29] Art Bell:  
-Well, let's see. Gary in Oceanside, California. Fast blast to me, Art. Send in massive amounts of hookers to overcome these sexually repressed morons. Wild card line? No, first time caller line. You're on the air.
+Well, let's see. Gary in Oceanside, California. Fast blast to me, Art. Send in massive amounts of hookers to overcome these sexually repressed morons. Wild card line? No, first-time caller line. You're on the air.
 
 [01:52:54] Caller 32 (Doug):  
 Good evening, Art.
@@ -2545,7 +2545,7 @@ Yeah,
 And the bottom line is
 
 [02:02:40] Art Bell:  
-I've got it, sir. Okay, thank you very much. I've got it. Divide them up. That would be an unnerving thing, wouldn't it? See a world body meeting to divide you up when you thought you had fought for a revolution that you had won. Evil as it is, women suppressing and torturing as it is, they do have it. It would be unnerving to see your little empire carved up, wouldn't it? First time caller line, you're on the air. Hello.
+I've got it, sir. Okay, thank you very much. I've got it. Divide them up. That would be an unnerving thing, wouldn't it? See a world body meeting to divide you up when you thought you had fought for a revolution that you had won. Evil as it is, women suppressing and torturing as it is, they do have it. It would be unnerving to see your little empire carved up, wouldn't it? First-time caller line, you're on the air. Hello.
 
 [02:03:13] Caller 36 (Jim):  
 Hello, Art. Yes. My name's Jim. Yes. Tampa.
@@ -2953,7 +2953,7 @@ Yeah, see you later.
 Right next here.
 
 [02:25:01] Art Bell:  
-Right, that's a good one. She really is right about that. Bats would seek out caves, and if you put locator beacons, and we've got plenty of satellites that could tell you where that bat is going, the signal might disappear at that point, but it would be obvious, or at least highly probable, that they went into a cave. God, that's a good idea. First time caller line, you're on the air.
+Right, that's a good one. She really is right about that. Bats would seek out caves, and if you put locator beacons, and we've got plenty of satellites that could tell you where that bat is going, the signal might disappear at that point, but it would be obvious, or at least highly probable, that they went into a cave. God, that's a good idea. First-time caller line, you're on the air.
 
 [02:25:31] Caller 43 (Stuart):  
 Hi. Hi, this is Stuart from Talkeetna, Alaska.
@@ -3139,7 +3139,7 @@ God, it really was. All right, thank you very much.
 Thanks.
 
 [02:31:01] Art Bell:  
-Take care. West of the Rockies, you're on the air. Hello. Hello. No, you're not. You're not on the air. First time caller line, you're on the air. Hi.
+Take care. West of the Rockies, you're on the air. Hello. Hello. No, you're not. You're not on the air. First-time caller line, you're on the air. Hi.
 
 [02:31:12] Caller 46 (Norm):  
 Well, I'll be darned. I didn't think I'd ever get through.
@@ -3160,7 +3160,7 @@ Well, yeah, I do.
 Yes.
 
 [02:31:28] Caller 46 (Norm):  
-A little nervous here. First time caller and all.
+A little nervous here. First-time caller and all.
 
 [02:31:32] Art Bell:  
 Take a deep breath. Go ahead. Take a deep breath.
@@ -3391,7 +3391,7 @@ I don't think for one second it's not something we're actively considering. I'm 
 I'm sure it is. It's a big nasty thing, but it's not nearly as nasty as nuclear bombs, and not nearly as politically incorrect.
 
 [02:45:58] Art Bell:  
-No, but it's psychologically disabling, that's for sure, as well as decapitating, perhaps. Thank you very much. He's right. First time caller line, you're on the air. Hello.
+No, but it's psychologically disabling, that's for sure, as well as decapitating, perhaps. Thank you very much. He's right. First-time caller line, you're on the air. Hello.
 
 [02:46:09] Caller 51 (Brandi):  
 Good morning, Mr. Bell.

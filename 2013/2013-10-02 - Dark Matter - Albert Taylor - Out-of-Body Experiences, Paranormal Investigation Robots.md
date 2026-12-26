@@ -659,7 +659,7 @@ What I'd like to do is tell my board op Evan back there in Washington D.C. to cl
 Sounds great. It's one of my favorite things to do.
 
 [02:01:27] Art Bell:  
-All right, good. And you can your questions can be anywhere in what we've talked about, you know, from soul traveling to leaving your body to his robots, what he's found, whether you, you know, whatever. Any of this is fair game, and the number is 855-REAL-UFO. That's a toll free number 855-REAL-UFO or 855-732-5836. Now, where were we? I guess with the we left off at the helicopter. And again, you must have expended a tremendous amount of money to build these sorts of things. It really must have been very costly, huh?
+All right, good. And you can your questions can be anywhere in what we've talked about, you know, from soul traveling to leaving your body to his robots, what he's found, whether you, you know, whatever. Any of this is fair game, and the number is 855-REAL-UFO. That's a toll-free number 855-REAL-UFO or 855-732-5836. Now, where were we? I guess with the we left off at the helicopter. And again, you must have expended a tremendous amount of money to build these sorts of things. It really must have been very costly, huh?
 
 [02:02:14] Albert Taylor:  
 One of the things I've learned. I'm sorry for laughing. One of the things.

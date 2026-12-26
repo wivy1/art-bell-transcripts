@@ -1148,7 +1148,7 @@ Gee, makes you look at the moon in a whole new way.
 Yeah.
 
 [02:38:41] Art Bell:  
-All right, let's go to the phones. First time caller line, you're on the air with Jeanne Cavelos. Hi.
+All right, let's go to the phones. First-time caller line, you're on the air with Jeanne Cavelos. Hi.
 
 [02:38:45] Caller 4 (Alex):  
 Hi, my name's Alex.
@@ -1361,7 +1361,7 @@ Right?
 And this is something that's so, so, so tiny that even being an inch away from it could, you know, seem to be like the equivalent of being, you know, 100 million miles from the sun. So I think it would have very strong effects, but just over a, probably over a very tiny area.
 
 [03:09:07] Art Bell:  
-Okay, first time caller line. You're on the air with Jeanne Cavelos. Hi.
+Okay, first-time caller line. You're on the air with Jeanne Cavelos. Hi.
 
 [03:09:12] Caller 6 (Jeff):  
 Hi. This is Jeff from Nashville.
@@ -1552,7 +1552,7 @@ Have you translated this into your own personal life? Have you reproduced freque
 I only have an iguana.
 
 [03:36:42] Art Bell:  
-Yeah, that doesn't count. All right, first time caller line. You're on the air with Jeanne Cavelos. Hi.
+Yeah, that doesn't count. All right, first-time caller line. You're on the air with Jeanne Cavelos. Hi.
 
 [03:36:48] Caller 10 (William):  
 Hello. This is William in Miami. First, I want to thank you for starting the ball rolling on the Miami Circle to save it.

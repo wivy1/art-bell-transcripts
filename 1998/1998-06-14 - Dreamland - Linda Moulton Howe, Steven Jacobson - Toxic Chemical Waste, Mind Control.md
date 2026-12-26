@@ -1094,7 +1094,7 @@ And Mr. Jacobson, there is a curious effect I started noticing about five years 
 Well, interesting. I think that there are a number of techniques that contribute to some problems that many people have, young people in particular. The use of cutting patterns, quick cutting, and quickly changing camera angles, and use of these shifts, as you are describing, they program a short attention span. So that because television literally plugs into our nervous system, young children, when they are away from television, get fidgety and have difficulties focusing their attention. In fact, the attention deficit disorder is closely connected to this because of the effect that this quick cutting has on young people.
 
 [01:49:30] Art Bell:  
-There is an alternative explanation for what he was talking about as well. If I understood correctly, he was talking about digital transmission. Now, in the world of digital transmission, when you miss a bit or two, even with error correction, this is kind of computer type stuff, but it's a digital transmission. When you miss a bit or two, it freezes. It's the nature of the type of digital transmission they're making, and you'll see a character freeze for a second. That means you missed a bit, and then it'll resume. So there is a technical explanation for that that doesn't necessarily involve mind control. On the first time caller line, you're on the air with Steven Jacobson. Hello.
+There is an alternative explanation for what he was talking about as well. If I understood correctly, he was talking about digital transmission. Now, in the world of digital transmission, when you miss a bit or two, even with error correction, this is kind of computer type stuff, but it's a digital transmission. When you miss a bit or two, it freezes. It's the nature of the type of digital transmission they're making, and you'll see a character freeze for a second. That means you missed a bit, and then it'll resume. So there is a technical explanation for that that doesn't necessarily involve mind control. On the first-time caller line, you're on the air with Steven Jacobson. Hello.
 
 [01:50:14] Caller 5:  
 Hello. Yes. Am I on?
@@ -1166,7 +1166,7 @@ I know. I understand exactly what you're saying. This radio show is not long eno
 Yeah, just to give the general idea of where the source of the problem lies, that because we are spiritual beings essentially, that's who we are, and we the situation we find ourselves in is not a natural situation because a spiritual being living and trying to be happy in a material world is like a fish trying to live on dry land. It's not a compatible situation, and it requires taking a moment out from our lives to examine what we what we're doing here and what we think is really important.
 
 [01:56:24] Art Bell:  
-No, I don't reject that at all. First time caller line, we're almost out of time. You're on the air with Steven Jacobson. Hi.
+No, I don't reject that at all. First-time caller line, we're almost out of time. You're on the air with Steven Jacobson. Hi.
 
 [01:56:31] Caller 7 (Larry):  
 Hi. This is Larry calling from Bellingham.

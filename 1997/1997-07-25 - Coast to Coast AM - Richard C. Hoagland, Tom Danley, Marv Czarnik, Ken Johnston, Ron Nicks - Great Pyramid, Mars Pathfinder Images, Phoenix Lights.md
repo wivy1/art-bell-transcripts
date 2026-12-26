@@ -1499,7 +1499,7 @@ The talk station, AM 1500 KSTP.
 Live on AM 1500 KSTP.
 
 [02:03:54] Ross Mitchell (recording):  
-You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
+You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
 
 [02:05:04] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

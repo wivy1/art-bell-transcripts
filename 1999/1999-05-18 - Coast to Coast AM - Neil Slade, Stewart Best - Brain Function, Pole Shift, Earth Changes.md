@@ -1891,7 +1891,7 @@ Well, there had to be something. There had to be a couple of objects to referenc
 Okay.
 
 [02:08:46] Art Bell:  
-First time caller line, you're on the air with Stewart Best. Hi.
+First-time caller line, you're on the air with Stewart Best. Hi.
 
 [02:08:49] Caller 3:  
 How you doing?
@@ -2368,7 +2368,7 @@ Well, that's the part that I have a hard time just sort of glossing over, saying
 Oh yes, the scripture is very clear that there are few men left after the polar shift. Men are as rare as fine gold, is the way it's worded. Well, fine gold is pretty rare. So are you going to go from six billion down to I don't know, but it'd be well under one million probably.
 
 [02:31:59] Art Bell:  
-Uh huh. That's the part that so many gloss over. First time caller line, you're on the air with Stewart Best. Good morning.
+Uh huh. That's the part that so many gloss over. First-time caller line, you're on the air with Stewart Best. Good morning.
 
 [02:32:06] Caller 7 (Sandra):  
 Good morning.

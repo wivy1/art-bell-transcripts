@@ -1193,7 +1193,7 @@ No, in detail, I don't. But at the bigger level of an answer, I really, honestly
 All right.
 
 [02:29:28] Linda Moulton Howe:  
-Well, and I get into some of that in the book, and it's difficult, I know, for late night talk.
+Well, and I get into some of that in the book, and it's difficult, I know, for late-night talk.
 
 [02:29:34] Art Bell:  
 It is.

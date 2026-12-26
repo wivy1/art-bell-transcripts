@@ -38,7 +38,7 @@ Well, I don't know. Richard would say no, no, no. I don't deal in that stuff.
 Well,
 
 [00:21:22] Art Bell:  
-I appreciate your call, though, sir. Thank you. So there might have been something seen behind the president. I received a bunch of emails on that, and then of course this call. All right, now I'm going to say this again. Only those of you out there with Kreskin need call right now. That's all. Only if you're out there with Kreskin. Everybody else, hang up, so we can find out what's going on. On the first time caller line, you're on the air. Hello.
+I appreciate your call, though, sir. Thank you. So there might have been something seen behind the president. I received a bunch of emails on that, and then of course this call. All right, now I'm going to say this again. Only those of you out there with Kreskin need call right now. That's all. Only if you're out there with Kreskin. Everybody else, hang up, so we can find out what's going on. On the first-time caller line, you're on the air. Hello.
 
 [00:21:45] Caller 2 (Joel):  
 Hi, Art.
@@ -356,7 +356,7 @@ Something different. All right, well, let's see if we get more reports of it.
 Yeah, yeah, this is in North Las Vegas.
 
 [00:29:28] Art Bell:  
-All right, all right. Thank you very much, sir, for the report and take care. You know, there's going to be a lot of sightings of a lot of things. I mean, there were a lot of people out, of course, just you know, watching. And you know, when you pay attention to the sky, you see things that some of them are hard to explain. Just comes from looking. People don't usually look at the sky, but I'm still saying I think from what I'm hearing so far, this doesn't sound like much to me. Doesn't sound like a hit to me. First time caller line, you're on the air. Hello.
+All right, all right. Thank you very much, sir, for the report and take care. You know, there's going to be a lot of sightings of a lot of things. I mean, there were a lot of people out, of course, just you know, watching. And you know, when you pay attention to the sky, you see things that some of them are hard to explain. Just comes from looking. People don't usually look at the sky, but I'm still saying I think from what I'm hearing so far, this doesn't sound like much to me. Doesn't sound like a hit to me. First-time caller line, you're on the air. Hello.
 
 [00:29:59] Caller 6 (Ginger):  
 Hey, Art. This is Ginger. I'm out at the site.
@@ -476,7 +476,7 @@ Yeah. Well, yeah, you're right. It's a very good point, and I appreciate you're 
 Thanks.
 
 [00:31:49] Art Bell:  
-All right. I don't know. It sounds like a bust to me. You know, it sounds like they were airplanes, and it sounds like they're exactly the same thing my wife saw coming from this side. You know, as she pointed out in the San Francisco flight path, and that there were four of them, and but they were definitely airplanes. So there's obviously going to be local television coverage and that sort of thing, and we'll see how they report it. But based on talking with those of you that have been, we're on the scene so far. It like looks like fooey to me. First time caller line, you're on the air. Hello, hello there. No, you're not. West of the Rockies, you're on the air. Hello.
+All right. I don't know. It sounds like a bust to me. You know, it sounds like they were airplanes, and it sounds like they're exactly the same thing my wife saw coming from this side. You know, as she pointed out in the San Francisco flight path, and that there were four of them, and but they were definitely airplanes. So there's obviously going to be local television coverage and that sort of thing, and we'll see how they report it. But based on talking with those of you that have been, we're on the scene so far. It like looks like fooey to me. First-time caller line, you're on the air. Hello, hello there. No, you're not. West of the Rockies, you're on the air. Hello.
 
 [00:32:31] Caller 7:  
 Yes, this is Art Bell show?
@@ -605,7 +605,7 @@ All right. Well, okay. The word is that Kreskin. Just so you know, apparently, a
 Well, it ain't over for me, honey. I'm staying till midnight.
 
 [00:36:07] Art Bell:  
-You hang in there. You hang in there. I'll see you later. All right, good. She's going to stay till midnight. Fine. And there's a there is a plane crawling across right now. Bright plane. I'm watching the skies above Las Vegas, and there's a pretty bright plane that's crossing right now. That's a night vision camera I've got on, and again, you're seeing on the left two telephone poles. Then you're seeing a little glow in the sky. That's Las Vegas, and then a tree on the right. Those are closer. Oh, I'd say it was about a half mile away, and then you're seeing a big piece of the sky of Las Vegas on my webcam. Now, Ramona did see the apparent airplanes. That's what more people than not are calling what was seen. That's what it was. This is going to be in bust territory, I think. First time caller line, you're on the air. Hello. Hello.
+You hang in there. You hang in there. I'll see you later. All right, good. She's going to stay till midnight. Fine. And there's a there is a plane crawling across right now. Bright plane. I'm watching the skies above Las Vegas, and there's a pretty bright plane that's crossing right now. That's a night vision camera I've got on, and again, you're seeing on the left two telephone poles. Then you're seeing a little glow in the sky. That's Las Vegas, and then a tree on the right. Those are closer. Oh, I'd say it was about a half mile away, and then you're seeing a big piece of the sky of Las Vegas on my webcam. Now, Ramona did see the apparent airplanes. That's what more people than not are calling what was seen. That's what it was. This is going to be in bust territory, I think. First-time caller line, you're on the air. Hello. Hello.
 
 [00:37:03] Caller 9 (Kate):  
 Hi, Art. It's Kate from Out There TV.
@@ -689,7 +689,7 @@ So and there's nobody left there now? Would you say the general consensus was th
 It was a bust. It was a hoax. It was a cheap trick.
 
 [00:38:47] Art Bell:  
-Well, all right. Okay. Thanks for your call. There you go. That's an opinion. And what I wanted to do tonight was to get on here and to give you a sense of what was going on, and I think you've got it. I'll try one more here. First time caller line, you're on the air. Hello.
+Well, all right. Okay. Thanks for your call. There you go. That's an opinion. And what I wanted to do tonight was to get on here and to give you a sense of what was going on, and I think you've got it. I'll try one more here. First-time caller line, you're on the air. Hello.
 
 [00:39:07] Caller 10:  
 Hi. I wasn't part of the Kreskin crowd, but I do have something to tell you.
@@ -2558,7 +2558,7 @@ You certainly can.
 So why is it that much more difficult to go to the moon? It's not that far away.
 
 [02:26:18] Art Bell:  
-Uh-huh. First time caller line. You're on the air with Bob Lazar. Hello.
+Uh-huh. First-time caller line. You're on the air with Bob Lazar. Hello.
 
 [02:26:22] Caller 12:  
 Hello. How are you doing?

@@ -221,7 +221,7 @@ So it's a psychic shock, and the nation's still in shock. People are staying hom
 Yeah, it's just yeah. I kind of feel like it's just it feels kind shady, you know. You should have like you know we should have been like you know doing this before, you know. And you know then this happens and we all wake up. It's like oh geez, you know now we're patriotic.
 
 [00:17:24] Art Bell:  
-Yeah, well that's the way life goes. I very much appreciate your call. It's been a real shock to the nation. And for those of those out there who would like to return to normal, they keep saying that return to normalcy. It's not normal. It's not normal now, and it's gonna. It's I don't know when it'll ever feel normal again. I think it's going to be a while. I think this shock is going to last a while. It's still surreal. The whole thing when you see it when you see the pictures, it hasn't changed. It's utterly surreal, and I just I look around at the country, and it's obvious to me that we're not anywhere near normal, not even close. West of the Rockies, you would have been on the air. Sorry about that. First time caller line, you're on the air,
+Yeah, well that's the way life goes. I very much appreciate your call. It's been a real shock to the nation. And for those of those out there who would like to return to normal, they keep saying that return to normalcy. It's not normal. It's not normal now, and it's gonna. It's I don't know when it'll ever feel normal again. I think it's going to be a while. I think this shock is going to last a while. It's still surreal. The whole thing when you see it when you see the pictures, it hasn't changed. It's utterly surreal, and I just I look around at the country, and it's obvious to me that we're not anywhere near normal, not even close. West of the Rockies, you would have been on the air. Sorry about that. First-time caller line, you're on the air,
 
 [00:18:16] Caller 4 (Lewis):  
 Mr. Bell.
@@ -296,7 +296,7 @@ Okay, thank you, sir.
 Take care. Never doubted it for a second. You know we've been in Afghanistan for some time now, don't you?
 
 [00:20:14] Art Bell:  
-I've got a question for all of you. How many of you, since September 11th, have been having a hard time sleeping? I, my sleep patterns are absolutely destroyed. Aside from my back, which, as you know, is a pathetic back, which actually was probably given to, I don't know, probably came from, maybe it was just God's joke. Here you go, have this back. But aside from that, sleep. I can't sleep. I come on the air every night and I deal with this situation. And you know, it's not just all of you that has gone through a kind of a shock. It's me too, a definite shock, a real shock, and it's still affecting me. Four or five hours a night, whatever, to come on here and deal with this, knowing what may come, knowing what we're in the middle of, and knowing what just happened to us, and all of the details of it has put me directly in the middle of it. As I'm sure is the case with many of you, if not most of you, I'm sure. And I wonder, I just wonder, how many of the rest of you have had your sleep patterns just shot to hell? I mean, there are times when I can't even get to sleep anywhere near or within six or eight hours of when I ought to sleep, and so that just throws everything off. You know, everything's cattywampus. And I wonder how many of the rest of you are experiencing that. Wonder what aspect of this is really getting to my psyche the way it obviously is. Is it what occurred on the 11th, or is it what I think yet may occur, or what we may run into in pursuing these bastards? I don't know. Something, something's really going to work on me, and I can I still feel a sense of foreboding as I did in the weeks prior to this happening. I still feel a strong sense of foreboding. My wife shares these feelings with me, and I wonder how many of you are in about the same place. Worth mentioning, I thought. First time caller line, you're on the air. Hi.
+I've got a question for all of you. How many of you, since September 11th, have been having a hard time sleeping? I, my sleep patterns are absolutely destroyed. Aside from my back, which, as you know, is a pathetic back, which actually was probably given to, I don't know, probably came from, maybe it was just God's joke. Here you go, have this back. But aside from that, sleep. I can't sleep. I come on the air every night and I deal with this situation. And you know, it's not just all of you that has gone through a kind of a shock. It's me too, a definite shock, a real shock, and it's still affecting me. Four or five hours a night, whatever, to come on here and deal with this, knowing what may come, knowing what we're in the middle of, and knowing what just happened to us, and all of the details of it has put me directly in the middle of it. As I'm sure is the case with many of you, if not most of you, I'm sure. And I wonder, I just wonder, how many of the rest of you have had your sleep patterns just shot to hell? I mean, there are times when I can't even get to sleep anywhere near or within six or eight hours of when I ought to sleep, and so that just throws everything off. You know, everything's cattywampus. And I wonder how many of the rest of you are experiencing that. Wonder what aspect of this is really getting to my psyche the way it obviously is. Is it what occurred on the 11th, or is it what I think yet may occur, or what we may run into in pursuing these bastards? I don't know. Something, something's really going to work on me, and I can I still feel a sense of foreboding as I did in the weeks prior to this happening. I still feel a strong sense of foreboding. My wife shares these feelings with me, and I wonder how many of you are in about the same place. Worth mentioning, I thought. First-time caller line, you're on the air. Hi.
 
 [00:22:33] Caller 5 (Ronnie):  
 Hello, Art.
@@ -1118,7 +1118,7 @@ Mindazzle is an amazing kit. It's a technical remote viewing kit that, out of th
 All right, it's very inexpensive. How do people how much is it? How do people get it?
 
 [01:33:22] Edward A. Dames:  
-It's $89.95. It's a work of art, cutting edge stuff, and they can order it on a toll free line at 1-866-800-6463.
+It's $89.95. It's a work of art, cutting edge stuff, and they can order it on a toll-free line at 1-866-800-6463.
 
 [01:33:38] Art Bell:  
 Okay.
@@ -1658,7 +1658,7 @@ All right. Is there any way there could be a massive screw up? In other words, a
 Absolutely. That happens. There are so many pitfalls in this business and so many bad bad calls. But when you operate over when all remote viewers that have been trained come up with the same sketches, and the majority of them say this is the Earth and the Sun, and the others say this is a golf ball and this is a you know a beach ball together on the grass somewhere. Then you can draw certain conclusions, and that's what we've done over many, many test cases.
 
 [02:06:19] Art Bell:  
-Gotcha. All right, I think that'll help a lot of people included. First time caller line, you're on the air with Major Ed Dames and Art Bell.
+Gotcha. All right, I think that'll help a lot of people included. First-time caller line, you're on the air with Major Ed Dames and Art Bell.
 
 [02:06:25] Caller 18:  
 Hello. Hello. How are you?
@@ -1889,7 +1889,7 @@ This might also help, since you did add a qualifier to it earlier. Surely, if th
 I disagree. I do not believe that an attack the nature of which we have described and which is planned could destroy the target. Okay. Could be wrong, but I do not believe that it could destroy the target. I do believe that it would cause mass panic.
 
 [02:21:29] Art Bell:  
-Yeah, I do too. All right, first time caller line, you're on the air with Major Ed Dames. Hello.
+Yeah, I do too. All right, first-time caller line, you're on the air with Major Ed Dames. Hello.
 
 [02:21:35] Caller 22 (Cy):  
 Hello, Ed. Hello. This is Cy, Art, in your old stomping grounds in Salinas, California.
@@ -2054,7 +2054,7 @@ No, but you did confirm that Jesus was a real being that walked on Earth, right?
 That's correct.
 
 [02:30:52] Art Bell:  
-Okay. First time caller line, you're on the air with Major Ed Dames and Art Bell. Hello.
+Okay. First-time caller line, you're on the air with Major Ed Dames and Art Bell. Hello.
 
 [02:30:57] Caller 26:  
 Hi.

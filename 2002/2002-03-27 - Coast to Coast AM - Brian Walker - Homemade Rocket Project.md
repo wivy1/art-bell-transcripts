@@ -2399,7 +2399,7 @@ We'll be there.
 Thank you.
 
 [02:39:06] Art Bell:  
-Yeah, I'll be there too. First time caller line, you're on the air with Brian Walker. Hello.
+Yeah, I'll be there too. First-time caller line, you're on the air with Brian Walker. Hello.
 
 [02:39:11] Caller 13:  
 Hello, Mr. Walker. Yes, Mr. Bell.

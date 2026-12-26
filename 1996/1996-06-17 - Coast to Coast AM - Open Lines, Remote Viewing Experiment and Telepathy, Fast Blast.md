@@ -3183,7 +3183,7 @@ Well, thank you, and it's good to know that you people in the Virgin Islands can
 Well, I tried real hard.
 
 [02:21:57] Art Bell:  
-All right, well you made it. Thank you. That's good to know. Virgin Island people can get through on the East of the Rockies toll free line. West of the Rockies, you're on the air. Hi.
+All right, well you made it. Thank you. That's good to know. Virgin Island people can get through on the East of the Rockies toll-free line. West of the Rockies, you're on the air. Hi.
 
 [02:22:06] Caller 78:  
 What if Major Dames knows the future because he is privy to HAARP plans so that he can establish credibility for Operation Starman.

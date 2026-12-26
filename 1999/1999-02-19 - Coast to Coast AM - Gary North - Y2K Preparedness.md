@@ -1038,7 +1038,7 @@ Well, not yet, anyway.
 Not yet. Anyway,
 
 [01:44:12] Art Bell:  
-The time is coming. A lot of people want to talk to you. Rapid fire stuff, if we can. First time caller line. You're on the air with Gary North. Hi.
+The time is coming. A lot of people want to talk to you. Rapid fire stuff, if we can. First-time caller line. You're on the air with Gary North. Hi.
 
 [01:44:19] Caller 1:  
 Hi. How you guys doing?
@@ -1422,7 +1422,7 @@ In one word. Yes.
 One word. Yes. Yeah, that's what I thought. All right. On that note, then stay right where you are. We have yet one more segment to go. Gary North is my guest. Listen to this, everybody. Digest it. Cast aside what you decide you don't want to believe. Absorb what you do want to believe, and most of all, if you believe it, act on it. This is Coast to Coast AM, and we'll be right back.
 
 [02:14:07] Art Bell:  
-And this is my swan song. It's my Friday night, Saturday morning song that I do in the last segment. Not my permanent swan song, just Friday night Saturday morning show. Listen, don't miss Dreamland this coming Sunday. It's Doctor Heather Anne Harder. She has a doctorate in education, a degree. She's a presidential candidate or about to be, an author of Interdimensional Communication: The Art and Science of Talking to Ghost Spirits, Angels, and Other Dead People. And while you might laugh as you hear that, you won't laugh Sunday. She is an intelligent, articulate, striking person, and you don't want to miss it. Dreamland Sunday. One other item, and that is this program. I can imagine that you would want to have a copy of it, to give friends, to give to your family. Back now to Gary North, who's got enough Y2K for us all, anyway. And here we go. First time caller line, you're on the air with Gary North. Good morning.
+And this is my swan song. It's my Friday night, Saturday morning song that I do in the last segment. Not my permanent swan song, just Friday night Saturday morning show. Listen, don't miss Dreamland this coming Sunday. It's Doctor Heather Anne Harder. She has a doctorate in education, a degree. She's a presidential candidate or about to be, an author of Interdimensional Communication: The Art and Science of Talking to Ghost Spirits, Angels, and Other Dead People. And while you might laugh as you hear that, you won't laugh Sunday. She is an intelligent, articulate, striking person, and you don't want to miss it. Dreamland Sunday. One other item, and that is this program. I can imagine that you would want to have a copy of it, to give friends, to give to your family. Back now to Gary North, who's got enough Y2K for us all, anyway. And here we go. First-time caller line, you're on the air with Gary North. Good morning.
 
 [02:15:33] Caller 7:  
 Good morning, sir. Thank you, thank you, thank you, personally to you, sir, and Mr. North for saving mine and my family's lives. Let me start with that. I cannot believe how stupid people can be, and my question is: reasonably, how quickly if I have the hybrid seeds or non-hybrid rather, develop my garden enough to feed my family?
@@ -1707,7 +1707,7 @@ You sound a little unsure.
 Well, I am unsure because we never seen this thing before. So it's real tough for me to make any categorical statement, except to say a lot of systems will break down early in 2000, and a lot of systems will simply shut down, and bad data will be just about everywhere. But the social effects, and even certainly the embedded chip effects, could take place over a considerable period of time.
 
 [02:31:56] Art Bell:  
-All right, first time caller line. You may be the last up with Gary North. Hi.
+All right, first-time caller line. You may be the last up with Gary North. Hi.
 
 [02:32:01] Caller 11 (Barbara):  
 Hi. This is Barbara in Georgia.

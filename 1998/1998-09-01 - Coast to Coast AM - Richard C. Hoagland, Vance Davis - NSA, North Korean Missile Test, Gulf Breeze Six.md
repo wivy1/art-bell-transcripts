@@ -1384,7 +1384,7 @@ Yeah. You agree with that?
 Yeah.
 
 [01:21:18] Art Bell:  
-All right. First time caller line. You're on the air with Vance Davis and Richard C. Hoagland. Hi.
+All right. First-time caller line. You're on the air with Vance Davis and Richard C. Hoagland. Hi.
 
 [01:21:24] Caller 2:  
 Hello.
@@ -1462,7 +1462,7 @@ I'm sorry. This whole spook stuff is really getting me down. I mean, who to beli
 I think all three of us are being used.
 
 [01:23:34] Art Bell:  
-That might be first time caller line. You're on the air. Hello.
+That might be first-time caller line. You're on the air. Hello.
 
 [01:23:37] Caller 4 (Christina):  
 Good evening.
@@ -1699,7 +1699,7 @@ I'm boy.
 I know. I can't. Can it be explained in a nutshell?
 
 [01:33:17] Art Bell:  
-Yeah, I'll do it. Remote viewing is, I a dis. It is somebody who is a disciplined psychic. In other words, the military established certain protocols over a 20-year period to in effect discipline psychics so they could visualize military targets, visualize gas canisters in Iraq, that kind of thing. Military program went on for 20 years. I believe it's still going on. Everybody else says no, except a few. I think it's still going on. It was very real. Nightline did a whole half hour on it. First time caller line, you're on the air. Hi.
+Yeah, I'll do it. Remote viewing is, I a dis. It is somebody who is a disciplined psychic. In other words, the military established certain protocols over a 20-year period to in effect discipline psychics so they could visualize military targets, visualize gas canisters in Iraq, that kind of thing. Military program went on for 20 years. I believe it's still going on. Everybody else says no, except a few. I think it's still going on. It was very real. Nightline did a whole half hour on it. First-time caller line, you're on the air. Hi.
 
 [01:33:57] Caller 7:  
 Hey, Art.

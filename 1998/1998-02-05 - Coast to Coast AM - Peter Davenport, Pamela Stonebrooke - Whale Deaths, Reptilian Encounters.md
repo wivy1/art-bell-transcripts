@@ -1523,7 +1523,7 @@ All right, look, there's a lot of people who want to talk to you, of course, you
 This is true.
 
 [01:45:15] Art Bell:  
-First time caller line. You're on the air with Pamela.
+First-time caller line. You're on the air with Pamela.
 
 [01:45:20] Caller 1 (Marie):  
 Is that me?
@@ -1850,7 +1850,7 @@ Hello. Me. You. Oh yes, yes. This is Bart from Utah.
 Yes, sir.
 
 [01:54:52] Caller 4 (Bart):  
-Also a first time caller. I'm glad to finally get through. It's a pleasure.
+Also a first-time caller. I'm glad to finally get through. It's a pleasure.
 
 [01:54:56] Art Bell:  
 Yeah. This is also a test for all my Utah affiliates.
@@ -2060,7 +2060,7 @@ Oh really? And you didn't say? Sorry, I've got a headache.
 Oh no, not him. I'm sorry. No, I'm talking about the helicopter.
 
 [02:04:12] Art Bell:  
-Oh oh oh, of course not. Yeah. I don't know what that connects to. I'm sorry. I'm sorry. I give you a headache every time. First time caller line. You're on the air with Pamela.
+Oh oh oh, of course not. Yeah. I don't know what that connects to. I'm sorry. I'm sorry. I give you a headache every time. First-time caller line. You're on the air with Pamela.
 
 [02:04:19] Caller 5:  
 Hey, Pamela.
@@ -2498,7 +2498,7 @@ Well, you really do listen, don't you?
 Absolutely.
 
 [02:20:53] Art Bell:  
-All right, first time caller line. You're on the air with Pamela.
+All right, first-time caller line. You're on the air with Pamela.
 
 [02:20:56] Caller 10 (Bill):  
 Yes, Art. I'm on.
@@ -2813,7 +2813,7 @@ I find that hard to believe.
 And you know, Indians have talked about the lizard people for many generations.
 
 [02:31:52] Art Bell:  
-That's true. That is true. First time caller line, you're on the air with Pamela.
+That's true. That is true. First-time caller line, you're on the air with Pamela.
 
 [02:31:57] Caller 15:  
 Oh hello, Pamela. Your description of the reptilian made me think of the biblical Adam and Eve, where Eve got knowledge of good and evil.

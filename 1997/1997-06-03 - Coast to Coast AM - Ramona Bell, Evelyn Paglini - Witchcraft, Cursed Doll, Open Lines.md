@@ -3641,7 +3641,7 @@ Yes. Does she have a website? And what is her view on the quickening of the Eart
 All right. Well, everybody has a website, Doctor.
 
 [03:17:03] Evelyn Paglini:  
-Mine is under construction. It is. It is called Mystical Blend. I also have a live late night talk show of the same name, and as far as the quickening is concerned, he's right on the money. And unfortunately, or fortunately, I have been putting out a newsletter called Insight, and I have been talking about this for the last 25 years. We are in the countdown stages, 1997 to 2004.
+Mine is under construction. It is. It is called Mystical Blend. I also have a live late-night talk show of the same name, and as far as the quickening is concerned, he's right on the money. And unfortunately, or fortunately, I have been putting out a newsletter called Insight, and I have been talking about this for the last 25 years. We are in the countdown stages, 1997 to 2004.
 
 [03:17:31] Art Bell:  
 Oh yes,

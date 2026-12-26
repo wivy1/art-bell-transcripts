@@ -920,7 +920,7 @@ I mean, on this program, we don't screen, so you don't know what's coming up. An
 All right.
 
 [01:32:43] Art Bell:  
-All right. First time caller line. You are on the air with William Thomas. Hi.
+All right. First-time caller line. You are on the air with William Thomas. Hi.
 
 [01:32:48] Caller 1 (Dave):  
 Art. This is Dave.
@@ -1055,7 +1055,7 @@ Well,
 Maybe not. And I'm aware, Art. I've gotten emails this week, and I'm acutely aware that this story is going to break or make my reputation as a journalist that I've spent 30 years working hard at. So I'm not on the radio tonight to deliberately frighten people or be sensationalist. I'm reporting the facts as I know them, the patterns as I see them, because I must. That's my profession.
 
 [01:41:42] Art Bell:  
-All right, very good. We're about to go back to the phones. I understand exactly what you're saying, and in a lot of ways, it must have taken guts to come forward with this in the first place, no doubt about it. Let's do that. First time caller line, you're on the air with William Thomas.
+All right, very good. We're about to go back to the phones. I understand exactly what you're saying, and in a lot of ways, it must have taken guts to come forward with this in the first place, no doubt about it. Let's do that. First-time caller line, you're on the air with William Thomas.
 
 [01:42:00] Caller 3 (Mike):  
 Good evening.
@@ -1310,7 +1310,7 @@ William Thomas and again I want to get these email addresses out now. One of the
 That's correct.
 
 [01:59:02] Art Bell:  
-Okay, good. All right, here come the phone calls again. First time caller line. Oh no! Wait, I shouldn't be there. Let's go back to Healing Woman. Let's go back to Healing Woman. Are you there?
+Okay, good. All right, here come the phone calls again. First-time caller line. Oh no! Wait, I shouldn't be there. Let's go back to Healing Woman. Let's go back to Healing Woman. Are you there?
 
 [01:59:11] Caller 6 (Healing Woman):  
 Yes, I am.
@@ -1529,7 +1529,7 @@ All right.
 Including the death of 17 horses, numerous wildlife in the immediate area. A federal task force has interrogated us, and there is a military presence throughout the area. The symptoms are always fatal to animals, I presume, and we have been told that this is caused by an unnatural toxin. Numerous residents have observed late night unmarked helicopters flying low over the area. Toxic waste disposal trucks being driven by uniformed military personnel have also been seen on rural residential streets. Now this is important. A fine mist-like hairspray substance was observed on the backs of many of the animals. One rancher has lost three horses to whatever this is. I read this, thought, "This is very strange." And then today I was going through these medical research studies, and this jumped out at me. Pseudomonas causes a disease in horses known as glanders. In other words, Pseudomonas kills horses. And I'll just put that out there.
 
 [02:18:11] Art Bell:  
-All right. First time caller line, you're on the air with William Thomas. Hi. Hello.
+All right. First-time caller line, you're on the air with William Thomas. Hi. Hello.
 
 [02:18:18] Caller 10:  
 Yes.
@@ -1796,7 +1796,7 @@ All right. Her first question relating to could they be doing something for our 
 I have considered it. Many people are asking me, is this some kind or could this be an aerial inoculation? I'm saying it's very ineffective. It seems hit and miss. It's very costly. Rural areas are being sprayed as often or more often than large population centers. If you're going to inoculate a populace against a biological attack, I've read extensively on this eventuality. You vaccinate cities. You go to the big population centers, and you do it on the ground. It doesn't seem to be effective. It does seem to be making people very, very sick and really crashing their immune systems. This is not something you want to do to a population if it in fact faces a biological threat. So I don't buy it. Anything is possible at this point. I do remain open to any suggestion that's plausible. But this one from a military standpoint, from a government standpoint, I'm not certain at all. One thing that struck me, Art, the caller from Mount Shasta mentioned a multiple sclerosis outbreak. MS usually doesn't- isn't associated with outbreaks. I would suggest to her that this isn't MS at all, but very possibly Mycoplasma fermentans, which has the exact same symptomology as MS. And again, I would very much like to see people tested and those reports emailed into our network here.
 
 [02:37:57] Art Bell:  
-All right, first time caller line. You are now on the air with William Thomas. Hi.
+All right, first-time caller line. You are now on the air with William Thomas. Hi.
 
 [02:38:03] Caller 14:  
 Yes, hi.
@@ -1976,7 +1976,7 @@ Absolutely. As with the grid patterns, and the aircraft today, of course, are eq
 Correct. And I believe that some of that information also is recorded information that actually might still be on file somewhere. Anyway, great show, guys. I'll get off the phone and let everybody else call in.
 
 [02:44:58] Art Bell:  
-Okay, thank you, sir. Take care. First time caller line, you're on the air with William Thomas.
+Okay, thank you, sir. Take care. First-time caller line, you're on the air with William Thomas.
 
 [02:45:03] Caller 18 (Claudia):  
 Hello.

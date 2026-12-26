@@ -5,7 +5,7 @@
 **Topics:** SETI, Search for Extraterrestrial Signals  
 
 [00:00:28] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:44] Art Bell:  
 Once again, here I am. Good morning, everybody. It's great to be here. We're about to enter the world of SETI, the search for extraterrestrial intelligence, with one of its scientists. And I'm going to have a terrible time with his name. He's Seth Shostak, I believe. I hope that's right. So I'm looking forward to that. That's coming up here in a moment. All right, Seth Shostak. I take a while, folks. Is the public program scientist at the SETI Institute in Mountain View? It's in California, of course. He has an undergraduate degree from Princeton University and a doctorate in astronomy from the California Institute of Technology. For much of his career, he conducted radio astronomy research on galaxies. Has published about 50 papers, which I guess you have to do in professional journals. During more than a decade, he worked at the Kapteyn Astronomical Institute in Groningen, the Netherlands, using the Westerbork Radio Synthesis Telescope, we'll have to ask what that is. He has also written several hundred popular articles on various topics in astronomy, technology, film, and television. For more than 30 years, Seth has been producing his own films, many of them popular science pieces used for TV. He founded and ran a computer animation firm in Holland that made leaders and short films for networks and other video producers. He now lectures on astronomy and other subjects at the California Academy of Sciences and elsewhere. He gives about fifty talks annually at both educational and corporate institutions, and is a distinguished speaker for the American Institute of Aeronautics and Astronautics. His book, yes, he has one, Sharing the Universe. It is a book, Berkeley Hills book. It appeared in February of 1998, so it's just out. Here is Seth Shostak. Is that close enough?
@@ -473,7 +473,7 @@ And I guess you folks have thought that one through. Do you listen both ways?
 Well, old NASA program was going to use both strategies, actually, but you know we don't have enough money to do both. So we have what's called the targeted search. In other words, I mean you might look at it this way: it's sort of like trying to find life in the Sahara. You know, you're going to look at the whole thing, the whole desert, or you just going to zero in on the oases, on the assumption that there's maybe more happening there. Makes sense. So you know there are SETI experiments that sort of scan the whole sky, that just systematically sweep the whole sky, and but our experiment actually just sort of zeroes in on the oases, as it were, the nearby stars. And who's to say which strategy is the better one? Because nobody really knows where ET's hanging out.
 
 [00:32:08] Art Bell:  
-Though there are people who speculate frequency wise, there are places more likely than others, and I've heard it said. I don't know why. Maybe I'm right. Maybe I'm wrong. That somewhere in the two twenty-one gigahertz range, no, two gigahertz range, there's a high likelihood. Three and four gigahertz in those areas. Is there any area that more likely would accommodate a long distance signal?
+Though there are people who speculate frequency wise, there are places more likely than others, and I've heard it said. I don't know why. Maybe I'm right. Maybe I'm wrong. That somewhere in the two twenty-one gigahertz range, no, two gigahertz range, there's a high likelihood. Three and four gigahertz in those areas. Is there any area that more likely would accommodate a long-distance signal?
 
 [00:32:38] Seth Shostak:  
 Well, Art, I hope you're right because two gigahertz is right smack in the middle of where we're looking.
@@ -905,7 +905,7 @@ And in that case, you know, we're kind of barking up the wrong tree, looking for
 Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. SETI is the topic.
 
 [01:05:12] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:06:39] Art Bell:  
 Once again, here I am. We've got the real thing with us tonight, Seth Shostak, actually Doctor Seth Shostak from the SETI Institute in Mountain View, California. And just so you know, though we're not using the formal a manner of address, he does indeed have a doctorate in astronomy from the California Institute of Technology. So as I said, you're listening to the real thing. The parallels so far to the movie Contact are absolutely remarkable. And I've got some news for Seth in a moment. All right, back now to our guest, Seth. I've got some rather remarkable news for you. Even though you got that very mean fax, I've got a million faxes sitting here that are supportive. Moreover, we do a guest credibility poll on our website, and you're scoring the highest of any guest we've ever had so far who's taken this test with like an 88. So I mean, they really, really like you a lot.
@@ -1142,7 +1142,7 @@ All right, that'll do it. Stay right there. We'll be right back to you.
 AM 1500 KSTP.
 
 [01:26:26] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:27:23] Art Bell:  
 All right, we are blessed with an astronomer this morning, a Doctor Seth Shostak, and we are for the purposes of allowing you to communicate with him, are going to call him Seth. But make no mistake about who he is and what he does. He's a scientist at the SETI Institute in Mountain View, California, and we're about to get the lines open. So if you have questions about SETI, about what Seth does and what SETI does and where it's going, why we're about to get to it. Back to Seth, are you there, Seth?
@@ -1436,7 +1436,7 @@ And we now believe that planets are a common rather than uncommon thing. Is that
 Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, 3% or so of the stars looked at have planets. So if you say, well, maybe the real number is 10% or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe. Wow. Just enough.
 
 [01:42:29] Art Bell:  
-Yeah. Okay. Very quickly, first time caller line. You're on the air with Seth and Art. Hello.
+Yeah. Okay. Very quickly, first-time caller line. You're on the air with Seth and Art. Hello.
 
 [01:42:34] Caller 4:  
 Hey, how you doing tonight, Art?
@@ -1601,7 +1601,7 @@ God of the Bible. Pardon me. The God of the Bible.
 Well, yeah, I'm a member of one of the atomist religions, which guess there's, but I don't take the Bible very literally. I have to tell you that, you know, I think it's, oh, I think it was written by humans.
 
 [01:53:25] Art Bell:  
-Oh. Now you have just lost your seat, and I guess one machine is going to have to blow up. Then maybe you get the ride. I don't know. All right, let's go to the phones. First time caller line, you're on the air with Art and Seth. Hi.
+Oh. Now you have just lost your seat, and I guess one machine is going to have to blow up. Then maybe you get the ride. I don't know. All right, let's go to the phones. First-time caller line, you're on the air with Art and Seth. Hi.
 
 [01:53:37] Caller 6 (Dave):  
 Hey, Art, this is Dave in Tampa, Florida.
@@ -1793,7 +1793,7 @@ And if we could look past that Big Bang point, which someday I presume we'll be 
 The talk station.
 
 [02:06:25] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
 Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines open, though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
@@ -1964,7 +1964,7 @@ All right. I hope you get a lot of money.
 Well, we'll put it to very good use.
 
 [02:18:27] Art Bell:  
-First time caller line. You're on the air.
+First-time caller line. You're on the air.
 
 [02:18:29] Art Bell:  
 Hi.
@@ -2033,7 +2033,7 @@ Yeah, yeah, QRM from satellites. That's right. Interference. Well, actually, I'm
 All right, we'll be right back.
 
 [02:26:15] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:29:31] Art Bell:  
 The magic bullet. You got the signal. No doubt about it. You've got it. You've confirmed it. You said the protocols would suggest that you would first confirm, which I'm assuming you now have already done. Then you would contact the government. You would contact the public.
@@ -2090,7 +2090,7 @@ Boy, would that be big news! Really, really big news.
 Yeah.
 
 [02:33:55] Art Bell:  
-And it's hard to even imagine how the world's press and then the people who would read that press and hear it in broadcast medium would handle it. Okay, first time caller line, you're on the air with Seth and Art. Good morning.
+And it's hard to even imagine how the world's press and then the people who would read that press and hear it in broadcast medium would handle it. Okay, first-time caller line, you're on the air with Seth and Art. Good morning.
 
 [02:34:06] Caller 11 (Donna):  
 Hi. Good morning. Is this Art and Seth?
@@ -2201,7 +2201,7 @@ Is this East of the Rockies?
 Well, only you know that for sure. I presume you're East of the Rockies.
 
 [02:37:20] Caller 12 (Dave):  
-Okay. I'm sorry. I'm a first time caller.
+Okay. I'm sorry. I'm a first-time caller.
 
 [02:37:22] Art Bell:  
 But all right, where are you?

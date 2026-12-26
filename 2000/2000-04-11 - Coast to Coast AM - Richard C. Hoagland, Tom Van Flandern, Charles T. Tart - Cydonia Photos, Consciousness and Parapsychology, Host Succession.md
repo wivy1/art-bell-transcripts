@@ -1703,7 +1703,7 @@ At 1:02, I'm Debra Shannon with our top local story. The FAA has ordered inspect
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [02:41:27] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:42:23] Art Bell:  
 It sure is, and we're talking about consciousness, altered states of consciousness, and now consciousness continued after death, physical death. That is whether we are more than the bag or the sack of water and meat that we are. Pretty important question. And I think that I would ask the doctor if you were given, say, I don't know, $50 million to go scientifically after the proof that we survive death. How would you apply the $50 million? That should be an interesting answer, I suspect. MindSpring. MindSpring is a better place to be if you want to be on the internet. If you're on the internet now and you're with some lesser supplier, then you will instantly, just like that, you'll notice the difference. Boom, like that. They have faster, more reliable connections. They've got friendly people. They've got the spaminator; it keeps the junk out of your box. So, you know, if you have an email box, you have just the real email that you want, not the junk. It's remarkable. This company is truly remarkable. It's where you can reach me. I am `artbell@mindspring.com`. I'm there for a good reason. It's better. It's just plain better. That's where I get my email. That's where you should be getting yours. So they're all the things I say they are, and I have this offer. It's a really good one. I don't know how you beat it. I don't know what kind of service you have now, but listen to this. You buy one month of service from them, one month, and they will give you two more months for free. Now I just know of no way at all to beat that. And not only that, but after the free offer, a very generous one I might add, is over. Just about everybody sticks around, and the reason is because it's a better place to be. So it's an obvious temptation to get you there. Give into it. Trust me. Here's their number. You use my name, Art Bell, when you call to get that deal. And the number is 1-888-677-7464, 1-888-677-7464. Whether or not you're a big fan of William Shatner's singing, `priceline.com` really is a great way to save on airline tickets. That's because you get to name your own price. Want to fly to Paris this weekend? Name your own price. Didn't think you could afford tickets to Florida for vacation this summer? That's right, name your own price. Priceline customers can save 40% or more off the lowest available retail airfares, even if you've missed the airline's advance purchase window. So, what are you waiting for? Priceline makes air travel affordable again for everybody. Log on to `priceline.com` and name your own price today.
@@ -1973,7 +1973,7 @@ Or put another way, the buck stops there. Yeah, doctor, hold on. We're gonna ope
 Good morning, everybody. We're about to take questions for Professor Tart, and it's a wide range of questions indeed. So if your interest and curiosity are piqued, pick up the phone.
 
 [03:09:21] Ross Mitchell:  
-It's your turn. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+It's your turn. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:09:57] Art Bell:  
 In a moment, we will take on a severe critic of some of what you've been hearing tonight. Directly. So stay right where you are. In September of 1857, the steamship S.S. Central America, en route to New York, sank off the coast of North Carolina during a terrible storm. The principal cargo of that ship-a massive amount of gold from the gold fields of California and fresh from the U.S. Mint in San Francisco-due to the great depth of the water, it wasn't until years later that modern technology would allow recovery of the wreck. Called America's greatest treasure, the ship was like a time capsule from the era of Abe Lincoln. For a free videotape of the actual discovery, that's free. Call David Hall's North American Trading at 1-800-359-4255. Now, a few of these wonderful coins are being made available to the public. Most as new and beautiful as the day they were minted 140 years ago. Share the excitement of the search for the treasure. Be with the explorers when the first piece of incredible gold is found on the ocean floor, over a mile and a half below the surface. Every American should have this free video of our national treasure. That's 1-800-359-4255. All right, this is kind of interesting, actually. Just before we go to the phones, it comes from Art in Lakeland, Florida. Says it's unfortunate that one of your last shows is devoted, for the most part, to promoting the use of drugs. Oh, gee, what a bunch of crap! I'm not promoting the use of drugs. I have discussed their effects. Do you consider that to be promoting the use? To discuss the effects. He goes on, study after study, and I could fax them to you, support the fact that pot smoking is a gateway to heroin and cocaine. Well, you know, that just plain pisses me off. So, so's milk is exactly right. That was exactly what I was going to say. It's ridiculous to say that, and you know, nothing makes me more angry because what really makes it a gateway to these other things is that we're lying our asses off to young people about the effects of marijuana, and so when they discover that lie, they try, they smoke a little pot, and they say, Oh, gee, I didn't go crazy. My brain isn't sizzling in a pan, whatever. You know, it's I'm okay. I don't seem to be affected. No giant negative effects. It's okay. It's even I even like it or whatever. Then they've been lied to. So when somebody hands them something else with one lie behind them, they are indeed liable to go on to something else because they've been lied to. If we would only tell the truth to our young people about the relative dangers of drugs, then I think they would not be a gateway. But we don't tell the truth; we lie to them. Doctor,
@@ -1982,7 +1982,7 @@ In a moment, we will take on a severe critic of some of what you've been hearing
 There's not much I can add to that, Art. You've summed up the reality very well.
 
 [03:15:12] Art Bell:  
-No. Okay, then we'll go to the phones. First time caller line. You are on the air with Doctor Tart. Hi. Hello.
+No. Okay, then we'll go to the phones. First-time caller line. You are on the air with Doctor Tart. Hi. Hello.
 
 [03:15:21] Caller 1 (Barbara):  
 Who? Are you talking to me?
@@ -2291,7 +2291,7 @@ Nor mine. But most of all, creator. My idea of a creator is not a mean-spirited 
 Right. I expect God to be way beyond me, and I'm not mean enough to punish innocent children.
 
 [03:47:00] Art Bell:  
-You're mean enough to publish some of this, though. First time caller line. You're on the air with the mean Doctor Tart.
+You're mean enough to publish some of this, though. First-time caller line. You're on the air with the mean Doctor Tart.
 
 [03:47:08] Caller 4 (Michael):  
 Yes.
@@ -2519,13 +2519,13 @@ Oh, you're exactly right, Doctor. Hold on, we're at the bottom of the hour again
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [04:08:00] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [04:08:56] Art Bell:  
 Good morning, Professor Charles T. Tart is here. I'm Art Bell, and this is that freight train moving through the night known as Coast to Coast AM.
 
 [04:12:10] Art Bell:  
-All right, stretch run. Guest is Dr. Charles T. Tart. Doctor, welcome back. Boy, it's been a good night. It has. Yeah, really has been a good night. All right, lots of calls, lots of people. First time caller line, you're on the air with Dr. Tart. Good morning.
+All right, stretch run. Guest is Dr. Charles T. Tart. Doctor, welcome back. Boy, it's been a good night. It has. Yeah, really has been a good night. All right, lots of calls, lots of people. First-time caller line, you're on the air with Dr. Tart. Good morning.
 
 [04:12:31] Caller 6 (Michelle):  
 Oh, good morning. Hi. Hi, my name is Michelle, and I'm calling from Indiana.

@@ -1657,7 +1657,7 @@ Well, I think he's taking a real cold, hard look at the financial crisis that is
 You know that copper and steel and coffee beans and pork bellies. The average price of commodities has been dropping for 70 years, and they will probably continue to drop in the 21st century. While the price of brain power, like software and high technology and stuff like that, has been rising over the last several decades, and so I think that the 21st century, the economies are going to be based on a slightly different form of capitalism. Instead of natural resources being the source of wealth, which is what capitalism is normally is based on, brain power, high technology is going to be the currency and the source of income for the 21st century, and that's just on my opinion. I interviewed the economists at MIT and other universities, where they agreed that we are witnessing a seismic shift in what creates things of value. That bananas and coffee beans have been dropping in price, and those countries that used to think they were rich because they had natural resources, they're going to see a lot of their economy being reduced to dust. As small countries that invest in education, science, invest in high technology, those are the countries that are going to thrive in the 21st century.
 
 [02:21:14] Art Bell:  
-All right. I promise phones. I must go to them. First time caller line. You're on the air with Dr. Michio Kaku. Where are you, please?
+All right. I promise phones. I must go to them. First-time caller line. You're on the air with Dr. Michio Kaku. Where are you, please?
 
 [02:21:21] Caller 1 (Brandon):  
 Hi. This is Brandon calling from Houston, Texas.

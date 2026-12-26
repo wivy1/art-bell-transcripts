@@ -257,7 +257,7 @@ This is Bruce from Seattle.
 Hey, Bruce.
 
 [00:27:28] Caller 3 (Bruce):  
-I've been a long time listener since about 1995.
+I've been a long-time listener since about 1995.
 
 [00:27:31] Art Bell:  
 That's a long time.
@@ -1759,7 +1759,7 @@ That's true.
 You know, a lot of people will say, "Well, don't read too much into what a dog or a cat or even an ape or an orca is doing," but I think sometimes they're doing exactly what you think they're doing. In other words, you know that yes, there may be a simpler explanation, but every now and then they do things, and you see a light going off in their head.
 
 [02:33:34] Art Bell:  
-That's it. First time caller on the line. You're on the air with Eugene Linden. Hello.
+That's it. First-time caller on the line. You're on the air with Eugene Linden. Hello.
 
 [02:33:39] Caller 13:  
 Hello.

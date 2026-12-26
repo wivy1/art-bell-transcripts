@@ -161,7 +161,7 @@ Now that could go up or down depending on how we react to the Middle East situat
 Well, I can't deny that it would. It probably would. I mean, if the results of our policy result in a war, then war will have predictable. You know, you can't say that. I guess in this day and age, can you? War will have a predictable outcome. It won't have a predictable outcome, will it? Because today we're dealing with these incredible weapons of mass destruction, and so war could be really different and have a really different outcome. Diseases that can be released. I mean, here they are vaccinating government workers against smallpox. They're not doing that because they're wanting to waste the time of government workers nor the money. They're doing that because they know something. We're getting worried about dirty bombs, and I could tell you things that I can't tell you, but it's just a really scary time out there right now. Very scary time drives the trend numbers down. I expect. I'm Art Bell from the High Desert. You're listening to Coast to Coast AM. Looking for your trend number.
 
 [00:22:30] Art Bell:  
-See what we can have here is a think tank and a feeling tank. We can have a feeling tank too, because how do you decide, you know, where you are between one and ten in the scale I described? How would you just how would you know? It'd be a good question for Celente, give him the one to ten test, huh? One way that you can decide what your number is is just by how you feel. In other words, when you look around you at the world, your fellow population, the state of the country, the state of the economy, the state of war in the world, the state of everything that's important. When you look around like that, do you how do you feel in the pit of your stomach? Is there a warm, fuzzy, comfortable, swollen, happy feeling, or is the pit of your stomach more like, you know, a minute or two after you ate 13 cheap hot dogs? So that'd be the feeling test, and I don't know, you'd give it a number there between one and ten somewhere. Try it. Maybe I'll call this the Bell Comfort Index. What do you think, the Bell Comfort? Writing this down, index, one to ten. Ah, first time caller line, you're on the air. Good morning.
+See what we can have here is a think tank and a feeling tank. We can have a feeling tank too, because how do you decide, you know, where you are between one and ten in the scale I described? How would you just how would you know? It'd be a good question for Celente, give him the one to ten test, huh? One way that you can decide what your number is is just by how you feel. In other words, when you look around you at the world, your fellow population, the state of the country, the state of the economy, the state of war in the world, the state of everything that's important. When you look around like that, do you how do you feel in the pit of your stomach? Is there a warm, fuzzy, comfortable, swollen, happy feeling, or is the pit of your stomach more like, you know, a minute or two after you ate 13 cheap hot dogs? So that'd be the feeling test, and I don't know, you'd give it a number there between one and ten somewhere. Try it. Maybe I'll call this the Bell Comfort Index. What do you think, the Bell Comfort? Writing this down, index, one to ten. Ah, first-time caller line, you're on the air. Good morning.
 
 [00:24:00] Caller 5:  
 Good morning, Art.
@@ -511,7 +511,7 @@ Where did it come from? All right. See, the guest last night said that we were j
 Right. Well,
 
 [00:36:38] Art Bell:  
-I don't know if I believe that or not, but as some people, you know, the opinion ranges from "it is the end of time" to "it is simply the anniversary of a mathematical calculation that takes the Mayan calendar out, either forward or reverse in time." And there are people who even take it reverse in time. First time caller line, you're on the air. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hello.
+I don't know if I believe that or not, but as some people, you know, the opinion ranges from "it is the end of time" to "it is simply the anniversary of a mathematical calculation that takes the Mayan calendar out, either forward or reverse in time." And there are people who even take it reverse in time. First-time caller line, you're on the air. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hello.
 
 [00:37:07] Caller 10 (Doctor Daniel):  
 Yes, this is Doctor Daniel here in Omaha.
@@ -1704,7 +1704,7 @@ I don't know if I told you this before, but this was a really interesting story,
 Well, that's actually that's the double boogie.
 
 [02:16:52] Art Bell:  
-That's the capitalist boogie till the lights go out. First time caller line, you're on the air with Gerald Celente. Hello.
+That's the capitalist boogie till the lights go out. First-time caller line, you're on the air with Gerald Celente. Hello.
 
 [02:17:02] Caller 15:  
 Good morning, Art.
@@ -1860,7 +1860,7 @@ $500 billion. Wow!
 Of course, this is in the Wall Street Journal.
 
 [02:22:37] Art Bell:  
-It was, yes. Of course, that would be. How that would be all the various uses of hemp, and there are many other than the production of marijuana. Many, many, in fact. In fact, once I think early in the war, Second World War, there was a hemp for victory thing, right? Where we had to really start manufacturing hemp. We really needed it. First time caller line, you're on the air with Gerald Celente. Hello.
+It was, yes. Of course, that would be. How that would be all the various uses of hemp, and there are many other than the production of marijuana. Many, many, in fact. In fact, once I think early in the war, Second World War, there was a hemp for victory thing, right? Where we had to really start manufacturing hemp. We really needed it. First-time caller line, you're on the air with Gerald Celente. Hello.
 
 [02:23:05] Caller 18 (Chris):  
 Hi.
@@ -1953,7 +1953,7 @@ Yeah, there you are. Body bag companies, right.
 Yeah, there you go. So there's going to be more of that survival thing, and also health. Anything having to do with health is going to be a big one, not only physical, but emotional and spiritual as well.
 
 [02:31:02] Art Bell:  
-Okay, all right. Back to the phones. First time caller line. You're on the air with Gerald Celente. Hello.
+Okay, all right. Back to the phones. First-time caller line. You're on the air with Gerald Celente. Hello.
 
 [02:31:07] Caller 19 (Benny):  
 Hello. This is Benny. I'm calling through WOKV in Jacksonville, Florida.

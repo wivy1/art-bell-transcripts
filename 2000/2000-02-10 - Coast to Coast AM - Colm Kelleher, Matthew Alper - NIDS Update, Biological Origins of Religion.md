@@ -1791,7 +1791,7 @@ Been thrown a crumb.
 Yeah.
 
 [02:26:10] Art Bell:  
-First time, first time caller line. You're on the air with Matthew Crum Alper.
+First time, first-time caller line. You're on the air with Matthew Crum Alper.
 
 [02:26:14] Caller 5:  
 Hello.

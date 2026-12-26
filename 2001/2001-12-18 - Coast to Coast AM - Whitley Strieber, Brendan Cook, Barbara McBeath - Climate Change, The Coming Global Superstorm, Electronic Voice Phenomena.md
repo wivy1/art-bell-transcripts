@@ -189,7 +189,7 @@ The energies that are involved in this are unimaginable. We think of the Earth a
 Well, I think what we think is that because it's never changed in our lifetimes, it's hard for us to imagine nature, from our point of view, turning against us in such a way. It's just hard to imagine. It's one of those stable things, like you say, standing on the earth. Nature just doesn't do that. There's weather ups and downs, but there's sort of a general average that's pleasing to humanity. Well, that may not always be so. Bottom of the hour, Whitley, and we'll be right back. I'm Art Bell.
 
 [00:20:13] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. It is.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. It is.
 
 [00:21:10] Art Bell:  
 Good morning, everybody. I want to quote just a little bit here from the National Academy of Sciences because we spoke about it, but we didn't tell you what they said. In part, now this is a byline Robert C. Cowen, a special with the Christian Science Monitor, and the headline is interesting. It says, "Be prepared: sudden shifts in climate coming." "If you're concerned about forecasts of long-term global warming, you might be worried about the wrong thing. U.S. National Academy of Sciences warns that sudden, unexpected climate change on a scale that could cause widespread drought or plunge Earth into a deep freeze poses a more immediate danger. The evidence? Embedded in ancient tree rings and ice cores are signs that quick, drastic change is a fundamental characteristic of Earth's climate. These data show that the climate can switch abruptly from one mode, such as an ice age, to another, such as a milder interglacial period, climatologists say." We'll be right back. One more line here from the National Academy of Sciences. This is just out. "In a sense, the report notes, humanity has been living in the meteorological equivalent of a fool's paradise." These are strong words from these people, Whitley. Strong words indeed.
@@ -453,7 +453,7 @@ Thanks for having me.
 Take care. This kind of says it all.
 
 [00:41:59] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:51] Art Bell:  
 You are about to hear voices from the other side. That's exactly what you're going to hear, voices from the other side. It's called electronic voice phenomena. And we keep having Brendan Cook and Barbara McBeath back because their material is absolutely incredible and credible, incredible and credible. And they're credible. They don't take a penny for what they do. They don't write books, at least not yet. They're not selling anything. They just do what they do because they're fascinated. And I've got to tell you, I have them on for the same reason.
@@ -645,7 +645,7 @@ Yes, it would be. It's just like people that you meet in everyday life.
 Right. All right. Hold on, you coming up after the break, we're going to dig into voices from the other side. We had to do that setup so you would understand exactly what it is you're hearing. They don't make a cent on it. They do it because they're fascinated and they want to know the same thing I want to know. What the heck is over there? And what do we have to look forward to? Rather sooner than later. I'm Art Bell and this is Coast to Coast AM.
 
 [01:02:59] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:03:39] Art Bell:  
 That really takes the mood in just the right place. We'll be right back. All right. Now to my guests and our electronic voice phenomena voices, actually from the other side. Brendan Cook and Barbara McBeath, welcome back.
@@ -1029,7 +1029,7 @@ Well, you know, people for so long have been taught, especially in America, have
 I do too. All right. Anyway, we'll lay this down with honors tonight, and we'll be right back with a lot more electronic voice phenomena, voices from the other side, if that's what you want to believe. If you don't want to believe that, I'm sure nothing we can do tonight will convince you. I'm Art Bell.
 
 [01:23:16] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:23] Art Bell:  
 Lots of electronic voice phenomena, voices from the other side, directly ahead. Somebody is fast blasting me, wanting to know actually a number of people, you two, whether there's any danger that any of these entities that you have recorded would take more than just note of you and have ever followed you home.
@@ -1389,7 +1389,7 @@ There you've got it. You decide for yourself what was it you were hearing. Fast 
 And that's it folks, you've got to feel it. And if you stretch a little, you can. More EVP coming up.
 
 [01:43:55] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:44:32] Art Bell:  
 With us tonight, the Ghost Investigators Society, Barbara McBeath, Brendan Cook, and we're listening. That's what we're listening to. Voices from the other side. If you think it's something else, you might want to tell us what that is. And again, we're reviewing one that we heard just before the break, and in a moment, I'll have the results, and they are very, very varied indeed. All right, back to it we go, and this is kind of interesting. Again, what we're trying to do is decipher what was said. They certainly did not give us the easy ones. Here it is one more time. All right, some I thought got close to what I heard. Diane in Washington, the voice sounds like it's saying you got a beer there. Matt, let's see. Matt in Anchorage, Alaska says I heard I'm in the bathroom. Steve in Springfield, Oregon heard. The last one sounded like what's for dinner, and it sound I heard dinner in it myself. Alan in Chicago, I'd be afraid. Rod in La Crosse, Wisconsin. Violets in my bed. So, here's one saying. Second spirit saying, I'll be there. These spirits. He goes on. This is Glenn in Oakland, California. These spirits have an extremely hard time vocalizing, like you have, kind of like you have a sore throat. You do anybody close?
@@ -1692,7 +1692,7 @@ When I can just hear differ.
 I wonder if he's complaining in essence about some conditions on the other side. You don't want to believe that, but I mean, I demand a difference. I demand change. The hierarchy will straighten itself out up here. We in heaven are tired of paying these taxes for low clouds and short wings.
 
 [02:04:50] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:25] Art Bell:  
 Sure is. Good morning, GIS, the Ghost Investigators Society, is with us tonight. Brendan and Barbara, and we've got more voices coming up from the other side, or is it down from the other side? I don't really know. Anyway, more of them coming up shortly. Stay right there. All right, back now to our frequent visitors to graveyards and other places where people have passed away, Brendan and Barbara. You're back on the air again.
@@ -1959,7 +1959,7 @@ All right.
 Stay right where you are. I'm Art Bell. This is Coast to Coast AM.
 
 [02:23:30] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:24:16] Art Bell:  
 Gordon Lightfoot, of course. Good morning, everybody. GIS investigators are here, and you're hearing voices from the other side. We're going to take a few questions for Brendan and Barbara in a moment. Stay right there. Back now to the Ghost Investigators Society, and Brendan and Barbara. And we have just one more to go. One more to play before we take a few calls. What is this one?
@@ -1998,7 +1998,7 @@ Yeah, it does.
 Does a little jingle.
 
 [02:25:41] Art Bell:  
-All right, let's subject you two to the audience and see what they've got to say. First time caller line, you're on the air with GIS. Hello.
+All right, let's subject you two to the audience and see what they've got to say. First-time caller line, you're on the air with GIS. Hello.
 
 [02:25:49] Caller 1 (James):  
 Hi. Hi. I think it was Clorets the gum.

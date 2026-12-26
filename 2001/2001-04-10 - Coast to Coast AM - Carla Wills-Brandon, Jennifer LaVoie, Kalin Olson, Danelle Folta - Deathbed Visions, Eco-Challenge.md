@@ -1436,7 +1436,7 @@ Uh-huh.
 A little bit more with the publisher.
 
 [01:48:14] Art Bell:  
-Yeah. Yeah. Okay. All right. So either way, some people don't have computers. Seems like the advantaged people today have computers and they get the discounts, and everybody else has to call a toll free number and pay more. Anyway, it's probably not that much more. So.
+Yeah. Yeah. Okay. All right. So either way, some people don't have computers. Seems like the advantaged people today have computers and they get the discounts, and everybody else has to call a toll-free number and pay more. Anyway, it's probably not that much more. So.
 
 [01:48:29] Carla Wills-Brandon:  
 No, it's really. It actually, it isn't. Yeah.

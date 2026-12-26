@@ -1964,7 +1964,7 @@ Well, that's for sure.
 As for what we were told that 1996 would be our last president, we don't. We didn't put that out because we couldn't find any proof of that. But we were told 1996 would be our last president elected in the United States. That's one of the reasons why we went AWOL.
 
 [01:19:34] Art Bell:  
-I see. That's a big one, then, Vance. I wish you'd mentioned that earlier. On the toll free line, you're on the air with Vance Davis. Hello.
+I see. That's a big one, then, Vance. I wish you'd mentioned that earlier. On the toll-free line, you're on the air with Vance Davis. Hello.
 
 [01:19:43] Caller 11:  
 Hello?

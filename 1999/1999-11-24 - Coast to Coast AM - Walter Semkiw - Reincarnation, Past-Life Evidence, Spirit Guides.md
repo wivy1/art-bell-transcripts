@@ -418,7 +418,7 @@ All right, friend.
 Thanks.
 
 [00:35:45] Art Bell:  
-Thank you very much, and take care. True story. First time caller line, you're on the air. Hello.
+Thank you very much, and take care. True story. First-time caller line, you're on the air. Hello.
 
 [00:35:50] Caller 5 (Roger):  
 Yes. This is Roger of Chillicothe, Illinois.
@@ -1248,7 +1248,7 @@ Maybe we sing about these karmic things. You ever notice that? You listen to the
 Isn't that what we're talking about? Karma. My guest is Doctor Walter Semkiw, and he says he doesn't think; he knows we reincarnate. He doesn't venture into speculation in areas beyond that. That is to say, the proof he has. I'm Art Bell.
 
 [01:50:02] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:51:09] Art Bell:  
 So, in other words, Doctor, the Pope actually boycotted the decision-making session with regard to whether or not a reincarnation would be included within the main body of Christianity. Is that about right?
@@ -1595,7 +1595,7 @@ I have interviewed Dr. Stevenson.
 Oh. Okay. Great.
 
 [02:18:12] Art Bell:  
-All right. Let's take care of the people that are holding, and then I'm going to release you to sleep, Morpheus. First time caller line, you're on the air with Dr. Walter Semkiw. Hi.
+All right. Let's take care of the people that are holding, and then I'm going to release you to sleep, Morpheus. First-time caller line, you're on the air with Dr. Walter Semkiw. Hi.
 
 [02:18:22] Caller 7 (Daryl):  
 Yeah. My name is Daryl.
@@ -1769,7 +1769,7 @@ Yeah, and and the real, I mean, the real truth is real simple.
 Exactly. Another way to say it. All right, well, doctor, you have given fifteen and a little more, as promised, and I want to thank you for being on the program. If you'd like to get any contact information out one more time, you're welcome to do that.
 
 [02:27:33] Walter Semkiw:  
-Okay. Well, our website is PlutoProject dot com. We have a toll free phone number which is 1-888-22-PLUTO, P-L-U-T-O. The book is called Astrology for Regular People. It has all this reincarnation stuff in it, plus astrology stuff. And you can get it through our website, which for our project financially it would be the most beneficial. But you can also get it at bookstores. Most bookstores at this point in time probably don't stock it, so people would have to order it through the bookstore.
+Okay. Well, our website is PlutoProject dot com. We have a toll-free phone number which is 1-888-22-PLUTO, P-L-U-T-O. The book is called Astrology for Regular People. It has all this reincarnation stuff in it, plus astrology stuff. And you can get it through our website, which for our project financially it would be the most beneficial. But you can also get it at bookstores. Most bookstores at this point in time probably don't stock it, so people would have to order it through the bookstore.
 
 [02:28:11] Art Bell:  
 But they generally go to their computer and bring it up and get it.
@@ -1808,7 +1808,7 @@ All right. Thank you, Doctor.
 Okay. Thank you, bye-bye.
 
 [02:28:45] Art Bell:  
-Good night. So there you have it, folks. That's Doctor Walter Semkiw. He is a physician, regular downtown kind of doctor, MD, and he's got some pretty unusual views, as you have just heard on reincarnation. But again, I would say to you what I said to him, and that is that-and I've really gone through this reincarnation thing and thought about it, and thought about it, and thought about it. And to me, it simply seems the most logical answer, and that doesn't mean it is the answer, but it seems the most logical answer. And so, to me, it probably is the answer. Doesn't mean it, so it's just one man's opinion, or in the case of this show tonight, a couple. So we're going to stay in open lines the remainder of the program. First time caller line, you're on the air. Hi.
+Good night. So there you have it, folks. That's Doctor Walter Semkiw. He is a physician, regular downtown kind of doctor, MD, and he's got some pretty unusual views, as you have just heard on reincarnation. But again, I would say to you what I said to him, and that is that-and I've really gone through this reincarnation thing and thought about it, and thought about it, and thought about it. And to me, it simply seems the most logical answer, and that doesn't mean it is the answer, but it seems the most logical answer. And so, to me, it probably is the answer. Doesn't mean it, so it's just one man's opinion, or in the case of this show tonight, a couple. So we're going to stay in open lines the remainder of the program. First-time caller line, you're on the air. Hi.
 
 [02:29:38] Caller 7 (Daryl):  
 Hi. This is Daryl again.
@@ -2009,7 +2009,7 @@ Okay, Art.
 Take care. Yeah, yeah.
 
 [02:39:59] Art Bell:  
-You know, it's possible. Anything's possible. But again, I tend to agree with the doctor, and I think that we progress. And if it indeed is a progression, it may be egotistically human to imagine that we're at the top of the present food chain. But you know, I think we are. It's a fairly safe conclusion based on what we know with regard to the planet. What's on the planet right now? Not that we know everything. And yes, who knows about dolphins? But generally, we seem to be the top of it all, and that doesn't mean that we're that far progressed in our present position as human beings. But I would think that it doesn't go the other way. That's just conjecture, but it's mine, and apparently the doctor's as well. First time caller line, you're on the air. Hi.
+You know, it's possible. Anything's possible. But again, I tend to agree with the doctor, and I think that we progress. And if it indeed is a progression, it may be egotistically human to imagine that we're at the top of the present food chain. But you know, I think we are. It's a fairly safe conclusion based on what we know with regard to the planet. What's on the planet right now? Not that we know everything. And yes, who knows about dolphins? But generally, we seem to be the top of it all, and that doesn't mean that we're that far progressed in our present position as human beings. But I would think that it doesn't go the other way. That's just conjecture, but it's mine, and apparently the doctor's as well. First-time caller line, you're on the air. Hi.
 
 [02:40:51] Caller 14:  
 Yeah. Hello.
@@ -2300,7 +2300,7 @@ Yeah, I guess the other thing I was going to ask you is, how do you know which w
 Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.
 
 [02:51:27] Caller 19 (Dave):  
-Yeah, because I gave up trying to figure out. Because I figured I call a couple times where I was on hold and the phone would just ring and ring and East of the Rockies the next one and then you pick up first time caller line or something like that.
+Yeah, because I gave up trying to figure out. Because I figured I call a couple times where I was on hold and the phone would just ring and ring and East of the Rockies the next one and then you pick up first-time caller line or something like that.
 
 [02:51:36] Art Bell:  
 You have your radio on, don't you?

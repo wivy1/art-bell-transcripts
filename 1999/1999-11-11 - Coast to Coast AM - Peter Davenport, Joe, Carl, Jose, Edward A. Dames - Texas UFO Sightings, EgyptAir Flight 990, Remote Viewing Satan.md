@@ -262,7 +262,7 @@ All right. What I'd like to do is ask you and Peter to hold on for a moment. We'
 All right, let's go. We'll be right back.
 
 [00:19:36] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [00:20:34] Art Bell:  
 And we really are going to make radio history tonight because we're reporting one of those. Actually, two very brave men, and I really don't loosely use that, are coming forward. Pilot and co-pilot, both major airlines, driving the heavies, you know the big ones. Both had a sighting. You heard the tape, and you're going to hear it again. We're going to have them on at the top of the hour. In the meantime, we're going to chat a little more with this wonderful gentleman we call Joe, who is an air traffic controller in the Dallas-Fort Worth area. All of that coming up, and there's a lot to it. So, and then following that, of course, Ed Dames. So it's going to be quite a night. All right. Once again, Peter Davenport at the UFO Reporting Center in Seattle, Washington, and our our FAA controller from the Dallas-Fort Worth area, who we are calling Joe. Joe, welcome back.
@@ -523,7 +523,7 @@ They have a right to know, and the American government has a responsibility to s
 Well, that's why I asked Joe whether there was any official channel for him to go through his employer, the federal government, and report this, and there isn't, and that concerns me too. All right, Peter, hold it right there. We'll be back, and when we are, we're going to make radio history. Stay right there.
 
 [00:39:23] Ross Mitchell (recording):  
-Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:39:56] Art Bell:  
 Good morning, everybody. Ed Dames is coming up shortly, but before that, we have a little radio history to make. I don't think this has ever happened before. In the skies of Texas, high above the skies of Texas, there was a UFO spotted by two commercial airline crews. We have members of both of those crews on the line. In addition, we have Peter Davenport, the man to whom the report was made by the FAA. We had Joe, the FAA controller, on in the last hour. hour. So coming up in a moment, something I think you've never heard on commercial radio before. Don't touch that dial. All right, welcome back everybody. As I mentioned, we've got two members of two airline crews, both of which saw and reported the same thing. From the National UFO Reporting Center in Seattle. Once again, here is Peter Davenport. It happened in the skies over Texas. When, Peter?
@@ -855,7 +855,7 @@ I would think so. Of course, Jose had the additional advantage of being able to 
 All right, gentlemen, if you would hold on for a moment, we're at the bottom of the hour. We'll take a brief break and come back and finish with you. I don't think you've ever heard this on the radio before. I'm Art Bell. This is Coast to Coast AM, and we're talking about something that happened in the skies over Texas on 26 October '99. It just happened. We'll be right back. Don't touch that dial.
 
 [00:58:47] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:22] Art Bell:  
 Good morning. We're talking about something that happened over Texas on the 26th of October at about zero two thirty eight hours, two thirty eight in the morning, I presume local time. About 38,000 feet or so. We've got two crew members from separate major airline crews. We're not going to identify the airlines. One was a Boeing seven thirty seven eight hundred, brand new, and the other an Airbus A three twenty. And once again, along with Peter Davenport, gentlemen, you're back on the air again. So, Captain Carl, you said that it was very much like a refueling operation, but I guess without a transponder operating, without the air traffic controller being aware of it occurring in the area, it seems unlikely that's what it was. Or if it was, then it was irresponsible. Is that fair?
@@ -1079,7 +1079,7 @@ Good night.
 Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for 20 years conducted with $20 million or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:52] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:20:30] Art Bell:  
 Well, I'll tell you folks, there's a lot of high weirdness going on out there that we will add to, I guess, tonight. A couple of quick items. Ed Dames is coming right up. EgyptAir, the mystery of EgyptAir Flight 990 has deepened yet again today. After examination, flight data recorder indicated that get this, folks, everything was normal until the autopilot disengaged and the plane suddenly descended. Ed Crawley, head of the aeronautics and astronautics department of the Massachusetts Institute of Technology, said a sudden decompression could have occurred from an explosive device ripping a hole in the fuselage. High seas today halted the search for the plane's other black box, that of the cockpit voice recorder, and this this one really, really is a mystery. And I'm going to add to that mystery a little bit right now for you. I was sent the following from the Boston Herald, or at least a copy of the Boston Herald newspaper, and I would presume somebody who was local to that area, Richard Brokaw, is his name, was one of the unfortunate 217 victims of the downing of 990. And in part, this is what jolted me when I read it, and I immediately passed it naturally on to Richard Hoagland, who has, I believe, the whole thing on his website. But quoting this article in part, referring to Mr. Brokaw and what he had done in his life, it says after the war, Mr. Brokaw obtained a Ph.D. in physical chemistry from Princeton University. He worked, brace yourself, for NASA at the Lewis Research Center in Cleveland, Ohio, where he specialized in combustion research and the physical chemistry of high-temperature gases. In 1972, he was awarded the NASA Medal for exceptional scientific achievement. He retired in 1973 as director of the Division of Physics and Chemistry after 22 years. 22 years with NASA, and he was on Flight 990, EgyptAir 990, for some reason we don't yet know why, on his way to Egypt. And we thought we should pass that information on to you. And I know Richard, on his website, has a more detailed the recitation of the Boston Herald article that I sent him earlier today, but that definitely caught my attention, and you can certainly imagine it caught Richards. Coming up in a moment, PsiTech's Major Ed Dames.
@@ -1283,7 +1283,7 @@ We said with Eclipse Y2K, literally and figuratively.
 Hold it right there. We'll be right back. I'm Art Bell.
 
 [01:37:28] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:03] Art Bell:  
 Did you know this song was recently voted the greatest song of all time?
@@ -1495,7 +1495,7 @@ Even though many of us would go to church and mass on a Sunday, and at least you
 All right, Ed, hold on. When we get back, I've got something to ask you about something kind of dark that goes back to last Christmas. I have some very, very, very serious questions about that. We'll see what kind of answers we get. My guest is Major Ed Dames. PsiTech's Major Ed Dames. And by the way, if you're curious about technical remote viewing, we will we'll tell you how to get the tapes that will teach you to do what Ed can do. Any of you out there, virtually any of you, can do this if you want to. Whether or not you want to is something you need to give some fairly serious thought to. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:59:12] Ross Mitchell (recording):  
-First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
+First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:59:23] Art Bell:  
 It is indeed. I am Art Bell. Ed Dames is my guest, Major Ed Dames, PsiTech's Ed Dames, and we're talking about remote viewing. It's going to be some pretty rough stuff throughout the night, so be advised, please take appropriate action.
@@ -1752,7 +1752,7 @@ Yes.
 Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
 
 [02:18:30] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:19:03] Art Bell:  
 Be very careful about the rides you accept. I'm sure your mama told you not to accept rides from strangers in vehicles, right? Something Mama said. We'll get back to Ed Dames and it's going to get deeper and tougher to listen to. So be advised. Warning you, be advised.
@@ -2057,7 +2057,7 @@ Correct.
 All right, hold on. We'll do one more hour. My guest is Major Ed Dames, PsiTech's Major Ed Dames. I'm Art Bell, and this, of course, is the ever strange Coast to Coast AM. Touch not that dial.
 
 [02:40:28] Ross Mitchell (recording):  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:41:04] Art Bell:  
 Do you think Lennon was a prophet or just a dreamer?
@@ -2257,7 +2257,7 @@ FBI, the FBI, the Department of Energy, the White House, the Defense Intelligenc
 Right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.
 
 [03:00:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:00:50] Art Bell:  
 My guest is Major Ed Dames, PsiTech's Major Ed Dames, and I'm pleased to have him here tonight. A lot of what Major says, people don't want to hear, and that results in anger. That's a fairly typical response, frankly. Another way to approach it might be education, and getting at least at at the very least the first technical remote viewing tape. I think would be a good way to begin to get educated. Then you'll understand. There's one thing about it: if you think he's full of it, you can always begin the process yourself and find out for yourself if you are so inclined. And I understand that some out there are not.
@@ -2281,7 +2281,7 @@ Yes, you did
 Because it is a strategic value and it's very important. And indeed, if I let the cat out of the bag. I would be in the bag. Your listeners would be very angry at me because I would have given away something that is vitally important to national defense. Just because you see those chemtrails and people are, it appears that people are getting sick. That don't forget that there may be a big reason for some of those chemtrails to be up there. What you're calling chemtrails, they're really not chemicals. They are contrails, and they're doing something that's important. In some cases, in other cases, they're just it's just your normal flight traffic pattern.
 
 [03:04:16] Art Bell:  
-All right, all right, good Ed. I can accept that answer. Thank you. First time caller line. You're on the air with Ed Dames. Hi.
+All right, all right, good Ed. I can accept that answer. Thank you. First-time caller line. You're on the air with Ed Dames. Hi.
 
 [03:04:23] Caller 1 (Scott):  
 Yeah, this is Scott out of Marshall, North Carolina.
@@ -2470,7 +2470,7 @@ Okay. Even if that's a misnomer, then something, some anomalous something, is pa
 Yes.
 
 [03:13:17] Art Bell:  
-Okay. First time caller line, you're on the air with Major Ed Dames.
+Okay. First-time caller line, you're on the air with Major Ed Dames.
 
 [03:13:21] Caller 5 (Kyle):  
 Yeah, this is Kyle from Texas, listening over the radio broadcast on `broadcast.com` or the internet or whatever.

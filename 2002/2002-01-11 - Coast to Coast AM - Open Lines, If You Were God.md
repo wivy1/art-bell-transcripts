@@ -57,7 +57,7 @@ No past, no future, but now only now, and now forever.
 I'm not so convinced. I think there's going to be time travel. I think there is time travel. I think there are time travelers. And frankly, that makes a whole lot more sense if some of our nation's greatest minds are correct. I have no way of knowing anything for sure, but I think it's coming.
 
 [00:15:33] Art Bell:  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [00:15:35] Caller 2:  
 Hi, Art. If I were God, if what I would do, right?
@@ -396,7 +396,7 @@ Just out of curiosity, which one would that be?
 You know, I don't know. I hadn't thought that far ahead yet. I think if I were God, I would make sure there was only one. And you know, maybe in the long run, that would have saved us a lot of grief throughout history. Because oh, hey! Listen, a lot of people have died in the name of religion, and various gods.
 
 [00:31:32] Art Bell:  
-Absolutely. All right. Thank you very much. And various gods. Oh, yes. People always killing their god's name. You can't get to something as serious as killing without invoking God, whatever God. God's word in this hand and a gun in this hand. That's how it's done. First time caller line. You're on the air. Hello.
+Absolutely. All right. Thank you very much. And various gods. Oh, yes. People always killing their god's name. You can't get to something as serious as killing without invoking God, whatever God. God's word in this hand and a gun in this hand. That's how it's done. First-time caller line. You're on the air. Hello.
 
 [00:31:54] Caller 8 (Bernie):  
 Ah, good evening, Art.
@@ -612,7 +612,7 @@ As God, you know, differently.
 Yeah, to put a big sign on the Rock of Gibraltar saying, "I created everything." Sign God.
 
 [00:38:06] Art Bell:  
-You sign God, all right? So an inscription on the Rock of Gibraltar. That might have been all right, or some other totally gigantus formation of some sort that would be around for literally all time for mankind to see forever. Sort of a final instruction for mankind. That's good. That's very good. First time caller line, you are on the air. Hello.
+You sign God, all right? So an inscription on the Rock of Gibraltar. That might have been all right, or some other totally gigantus formation of some sort that would be around for literally all time for mankind to see forever. Sort of a final instruction for mankind. That's good. That's very good. First-time caller line, you are on the air. Hello.
 
 [00:38:39] Caller 12 (Loella):  
 Hello, Art.
@@ -1140,7 +1140,7 @@ Yeah, that would be magic, wouldn't it? I'm Art Bell.
 And I see that fast blasters are contributing to this question as well. And Robert Huntsville, Utah says, "I'd do this different. Make one more commandment: Thou shalt have no other governments before me."
 
 [01:03:47] Art Bell:  
-A guy walked into a little corner store with a shotgun and demanded all the cash from the cash drawer. After the cashier put the cash in a bag, the robber saw a bottle of scotch that he wanted on the counter on the shelf, and so told the cashier to put it in the bag as well. Cashier refused and said, "I don't believe you're over 21." Robber said he was, but the clerk still refused to give him the booze because he'd said he didn't believe him. So at this point, the robber pulls out his driver's license, gives it to the clerk. The clerk looks it over and agrees the man is in fact over 21. Gives him the scotch. Robber ran away with the loot. Cashier promptly, of course, called the police, gave them the name and address of the robber, and he was arrested about two hours later. Or this: a pair of Michigan robbers entered a record shop nervously, waving revolvers. The first one shouted, "Nobody move!" When his partner moved, the startled first bandit shot him. First time caller line, you are on the air. Hello.
+A guy walked into a little corner store with a shotgun and demanded all the cash from the cash drawer. After the cashier put the cash in a bag, the robber saw a bottle of scotch that he wanted on the counter on the shelf, and so told the cashier to put it in the bag as well. Cashier refused and said, "I don't believe you're over 21." Robber said he was, but the clerk still refused to give him the booze because he'd said he didn't believe him. So at this point, the robber pulls out his driver's license, gives it to the clerk. The clerk looks it over and agrees the man is in fact over 21. Gives him the scotch. Robber ran away with the loot. Cashier promptly, of course, called the police, gave them the name and address of the robber, and he was arrested about two hours later. Or this: a pair of Michigan robbers entered a record shop nervously, waving revolvers. The first one shouted, "Nobody move!" When his partner moved, the startled first bandit shot him. First-time caller line, you are on the air. Hello.
 
 [01:05:18] Caller 20:  
 Hi there, how you doing?
@@ -1314,7 +1314,7 @@ By that, do you mean you would have us die younger with better corpses, or you w
 Shorten the life of the world altogether. Just go through the same routine. Just do it a whole lot faster.
 
 [01:11:54] Art Bell:  
-All right. Very good. So bring it on, the end. You ever wonder about that? Would you want to be around for the end of the world or not? Would it be something that you would be interested in observing in your lifetime? This is really actually a very hard question. Would you like to see the end of the world? And I'm not saying bring it on. I'm just saying that if the world is going to end, would you like to see it in your lifetime? Most are going to say no, of course not. I have children. But I wonder how many people would say yes. You know, if it's going to happen, it would sure be interesting to see. Hear those hoofprints in the middle of the night and hear that horn a blowing. Yes, sir, Easer. Bring it on. First time caller line, you're on the air.
+All right. Very good. So bring it on, the end. You ever wonder about that? Would you want to be around for the end of the world or not? Would it be something that you would be interested in observing in your lifetime? This is really actually a very hard question. Would you like to see the end of the world? And I'm not saying bring it on. I'm just saying that if the world is going to end, would you like to see it in your lifetime? Most are going to say no, of course not. I have children. But I wonder how many people would say yes. You know, if it's going to happen, it would sure be interesting to see. Hear those hoofprints in the middle of the night and hear that horn a blowing. Yes, sir, Easer. Bring it on. First-time caller line, you're on the air.
 
 [01:12:43] Caller 24 (Tommy):  
 Yes, hi, Art. This is Tommy.
@@ -1653,7 +1653,7 @@ Right.
 All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet.
 
 [01:29:01] Art Bell:  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [01:29:04] Caller 30 (Maurice):  
 Hello?
@@ -1974,7 +1974,7 @@ Well, see, there you are. There is something happening here. Maybe there are man
 This is interesting. Bruce, up in Toronto, Canada, expresses the following: If I was God, I'd kick my children out of the house and tell them to do something with their lives and quit trying to rely on the old man to bail them out of everything. I think Bruce may have some issues.
 
 [01:45:50] Art Bell:  
-A motorist was unknowingly caught in an automated speed trap. You know what those are, right? They measure your speed using radar, and instead of having a real live cop there, they have a camera, and it takes a picture of your car, and it prints the speed that you were doing right there on the film. It's like you're caught, you're dead meat. There's nothing you can do. Anyway, this fellow was caught in such a trap. He later received in the mail a ticket for $40 and a photo of his car. So instead of paying, he sent the police department a photograph of $40. Several days later, he received a letter back from the police that contained a picture in it. It was a picture of handcuffs. He immediately mailed in his $40 fine. First time caller line, you're on the air. Hello.
+A motorist was unknowingly caught in an automated speed trap. You know what those are, right? They measure your speed using radar, and instead of having a real live cop there, they have a camera, and it takes a picture of your car, and it prints the speed that you were doing right there on the film. It's like you're caught, you're dead meat. There's nothing you can do. Anyway, this fellow was caught in such a trap. He later received in the mail a ticket for $40 and a photo of his car. So instead of paying, he sent the police department a photograph of $40. Several days later, he received a letter back from the police that contained a picture in it. It was a picture of handcuffs. He immediately mailed in his $40 fine. First-time caller line, you're on the air. Hello.
 
 [01:46:51] Caller 35 (Corinne):  
 Hello.
@@ -2244,7 +2244,7 @@ The Ten Guidelines.
 They'll take care of that.
 
 [01:55:26] Art Bell:  
-Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First time caller line. You're on the air.
+Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First-time caller line. You're on the air.
 
 [01:55:45] Caller 39 (Greg):  
 Hello.
@@ -2448,7 +2448,7 @@ The sort of one of those happy-go-lucky little sucking up, licking dogs.
 Lazy dog.
 
 [02:03:16] Art Bell:  
-A lazy dog. All right, sir. Thank you. That'd be a good subject for a movie, wouldn't it? Maybe I've just given somebody in Hollywood an idea. They don't get ideas mostly on their own. That you know, but they've done every other type of thing like that. So how about that? The animal kingdom switched with the human kingdom. First time caller line, you're on the air. Hello.
+A lazy dog. All right, sir. Thank you. That'd be a good subject for a movie, wouldn't it? Maybe I've just given somebody in Hollywood an idea. They don't get ideas mostly on their own. That you know, but they've done every other type of thing like that. So how about that? The animal kingdom switched with the human kingdom. First-time caller line, you're on the air. Hello.
 
 [02:03:41] Caller 43:  
 Yes, sir.
@@ -2733,7 +2733,7 @@ It's a good point. When you get a chance, check your teeth, sir.
 Ah, I will do.
 
 [02:15:31] Art Bell:  
-All right. First time caller line. You're on the air. Hello.
+All right. First-time caller line. You're on the air. Hello.
 
 [02:15:34] Caller 47 (Mike):  
 Hello, Art.
@@ -2805,7 +2805,7 @@ Well, you know, somebody else suggested the same thing-telepathy-but there's a b
 Yeah, I guess so. But it would also serve to people to make sure that they don't do wrong to others. I would believe.
 
 [02:19:16] Art Bell:  
-No, you see, I think actually it would be even worse than the situation we have now, where we generally kill each other in various gods' names. It would be worse. I mean, there would be killings about what people thought. I know a lot of people actually that would kill me, or probably would want to if they knew what I thought about them, right? And you've got to admit, for many of you, the very same thing is true. And so, if there were total telepathy, it would be a disaster. First time caller line, you're on the air. Hello.
+No, you see, I think actually it would be even worse than the situation we have now, where we generally kill each other in various gods' names. It would be worse. I mean, there would be killings about what people thought. I know a lot of people actually that would kill me, or probably would want to if they knew what I thought about them, right? And you've got to admit, for many of you, the very same thing is true. And so, if there were total telepathy, it would be a disaster. First-time caller line, you're on the air. Hello.
 
 [02:19:53] Caller 49:  
 Is this Talk one hundred?
@@ -3207,7 +3207,7 @@ Time to take the shamanic walk.
 Well, you know, I'm sure that when you get older, I mean, especially in this culture, that might not be the thing you want to do. You might want to be clinging. You know, I've seen a lot of older people and younger people go, and I know they always kind of go, "Oh, give me that last five minutes," no matter how much pain they're in.
 
 [02:38:27] Art Bell:  
-That's generally true. Yes, thank you very much. Thought it was a specific comment about my back. Off I go into the desert, and it'd be my choice. First time caller line, you're on the air. Hello. Hello.
+That's generally true. Yes, thank you very much. Thought it was a specific comment about my back. Off I go into the desert, and it'd be my choice. First-time caller line, you're on the air. Hello. Hello.
 
 [02:38:41] Caller 56:  
 Good morning, Art.

@@ -229,7 +229,7 @@ Shadows with no substance in the shape of men.
 Ah, you're right. Ah, thank you. Shadow people, of course. What a topic that is, shadow people. It never stops. Ever since we began, I've been getting a steady flow of information on shadow people. It has never stopped. I've had thousands and thousands of emails on the subject. Interesting times, to be sure.
 
 [00:36:06] Art Bell:  
-First time caller line, you are on the air. Hello. Hello.
+First-time caller line, you are on the air. Hello. Hello.
 
 [00:36:11] Caller 4:  
 Yes. Yes. Yes. First, I have to prod him with my electromagnetic stun gun, prodicator here to get him to talk a little bit here. There we go. We got a little electricity there. Okay, now can you talk to Art Max? Can you talk to him? What was that talking?
@@ -430,7 +430,7 @@ Well, if it came to that, me too. You bet. If you could get the door open,
 How could we figure out how many Phaedras will be born in about a year, nine months to a year? This is about as close to creation as you can get. We are creating Phaedras. I am convinced of it. Now, how we would get statistics to prove that, I don't know, but I'll bet you a year from now there's a whole lot more Phaedras out there than there are right now. And somehow we'll find somebody who will bring that stat to us, and I'll say, "See, I told you so." In about a year, Phaedra, it is a cool name.
 
 [00:50:20] Art Bell:  
-Back into the darkness of a Friday night, Saturday morning. First time caller line, you are on the air. Hello.
+Back into the darkness of a Friday night, Saturday morning. First-time caller line, you are on the air. Hello.
 
 [00:50:40] Caller 9 (David):  
 Hello. This is David from Monterey.
@@ -700,7 +700,7 @@ And the record, you know, the bureaucracy shows that the car was abandoned, and 
 I can't tell you how I appreciate your call, but that is exactly what I'm talking about. It has happened more than you know. People in this world, in the middle of their everyday lives, are apparently just plucked from life, pulled instantly from life, as in a total disappearing act. It has happened more than once. Let me remind you of some of the things that I would like you to call about tonight. Perform one miracle, and one lady got carried away, and she put a whole lot of miracles in there, but it did add up to chaos. She was right. Well, anyway, just one miracle. What would it be? We would like a line dedicated. These are all lines, really, to vanishings, and you just heard a story of a vanishing. To people who claim they can levitate off the ground, actually lift themselves. That's the wrong word. Not lift nor jump, but actually float above the ground. And we would like you to explain how you do it. Somebody who can get their pet to talk. That was a funny call. You know the guy was putting us on, but it was funny. But if your pet can talk, I'm not going to get over that one for a while. And then, of course, interdimensional beings. Any of you claiming to be interdimensional beings?
 
 [01:03:28] Art Bell:  
-On my first time caller line, you are on the air. Hello.
+On my first-time caller line, you are on the air. Hello.
 
 [01:03:31] Caller 13:  
 Hi, Art. You're asking about miracles.
@@ -868,7 +868,7 @@ He woke up?
 Yes, he sat up and said, "You know what? I am really hungry, and I feel like I haven't eaten for weeks."
 
 [01:15:08] Art Bell:  
-That's incredible. All right, well, that goes along with the story I read you the other night. Only this one went, unfortunately, a little further. They had this guy in a casket, just about on the conveyor belt to be cremated. When he woke up, that would be a really upsetting thing to occur. And by the way, I forgot to tell you about a picture that I was sent the other day. I don't know where this is, but it was an operating room somewhere, and you know, you could see the surgeon and the surgical techs and the nurses and the machines and a patient and way up high above the operating room there was a sign that said, "If you can read this, you're dead." Doctor humor, I guess you know. So many stories of people rising up that I thought I guess doctors are partial to some gallows humor. First time caller line, you're on the air. Hello.
+That's incredible. All right, well, that goes along with the story I read you the other night. Only this one went, unfortunately, a little further. They had this guy in a casket, just about on the conveyor belt to be cremated. When he woke up, that would be a really upsetting thing to occur. And by the way, I forgot to tell you about a picture that I was sent the other day. I don't know where this is, but it was an operating room somewhere, and you know, you could see the surgeon and the surgical techs and the nurses and the machines and a patient and way up high above the operating room there was a sign that said, "If you can read this, you're dead." Doctor humor, I guess you know. So many stories of people rising up that I thought I guess doctors are partial to some gallows humor. First-time caller line, you're on the air. Hello.
 
 [01:16:13] Caller 17:  
 Hi, Art. I just want to say first of all what a huge fan I am. I work nights and you make it great.
@@ -1120,7 +1120,7 @@ I see. All right, I've got it. Very good. Thank you.
 Thank you.
 
 [01:25:32] Art Bell:  
-Take care. So lift all of the oceans and the ice caps. That would be something. What do you think we would find under the very deepest recesses of the ice, where they can only you know even core partially down. They can't go all the way. What do you think might be under some ancient civilization buried suddenly by ice? Probably. First time caller line. You're on the air. Hi.
+Take care. So lift all of the oceans and the ice caps. That would be something. What do you think we would find under the very deepest recesses of the ice, where they can only you know even core partially down. They can't go all the way. What do you think might be under some ancient civilization buried suddenly by ice? Probably. First-time caller line. You're on the air. Hi.
 
 [01:26:02] Caller 22 (The Hammer):  
 Hi. How are you doing?
@@ -1198,7 +1198,7 @@ Well, keep writing to him. In fact, the person you really ought to write to is T
 Good morning, everybody. Open lines, Friday night, Saturday morning style. We are discussing a whole variety of things. We're discussing interdimensional beings, or looking for them, if that would be you. We are listening for pets that can talk. My, what an episode we've had there! Levitators-anybody able to levitate off the ground? We are talking about vanishings. That's particularly interesting. And then, of course, the miracle question: if you could perform one, but one miracle, what would that be? And after you've thought it over very carefully, would it really be a miracle, or would it be a curse?
 
 [01:33:15] Art Bell:  
-All right. Once again, back to the lines. First time caller line. You're on the air. Hi.
+All right. Once again, back to the lines. First-time caller line. You're on the air. Hi.
 
 [01:33:19] Caller 23 (Lorraine):  
 Hello.
@@ -1438,7 +1438,7 @@ Well, there you have it-the first report of a cat's nothing actually being somet
 Okay, thank you.
 
 [01:42:03] Art Bell:  
-Take care. Now, isn't that interesting? I wonder how much more of that there is out there. How many of you have caught a glimpse of your cat's nothing, and maybe even more than a glimpse, a sound as this man heard. Oh, that's really interesting because it goes right into the pot with the lifting or the thinning of the veil between I don't know dimensions or whatever is on the next side. I am convinced it is thinning, as you know, and so we will get more reports like the one we just heard. Fascinating. First time caller line, you're on the air, hi.
+Take care. Now, isn't that interesting? I wonder how much more of that there is out there. How many of you have caught a glimpse of your cat's nothing, and maybe even more than a glimpse, a sound as this man heard. Oh, that's really interesting because it goes right into the pot with the lifting or the thinning of the veil between I don't know dimensions or whatever is on the next side. I am convinced it is thinning, as you know, and so we will get more reports like the one we just heard. Fascinating. First-time caller line, you're on the air, hi.
 
 [01:42:45] Caller 27 (Dan):  
 Art.
@@ -1636,7 +1636,7 @@ All right. All I can do is offer you the opportunity to have some people call in
 Okay, and then I can make one other comment. Remember, the second thing I wrote down was Therp beam question mark. Well, I put in that under search, and there's one subject that was a link that was not really relative. So I thought, well, maybe it was the RPA beam. Well, if you put the RPA beam and search that, that goes into a whole other technological thing. I think it's random phase approximation. So it's complex, but I'm
 
 [01:57:44] Art Bell:  
-Okay. I think I've got it, sir. I've got it. I've got it. I've got it. I've got it. Thank you very much. Take care. We'll see what comes. Therp beam, or Therp beam question mark? Maybe a dream, maybe not. First time caller line. You're on the air. Hello.
+Okay. I think I've got it, sir. I've got it. I've got it. I've got it. I've got it. Thank you very much. Take care. We'll see what comes. Therp beam, or Therp beam question mark? Maybe a dream, maybe not. First-time caller line. You're on the air. Hello.
 
 [01:58:03] Caller 30:  
 Hey, we're calling from Savannah, Georgia.
@@ -2032,7 +2032,7 @@ Yeah. Okay. You take care.
 All right. Take care. All the way from Korea. I wonder if that could be done. If you could actually monitor the fast blasts as I do, some pretty strange stuff comes over there. I'll tell you. Some pretty strange stuff. That's one of those things where I'm not sure it would be good for the public to have access. It's like the U.S. government, right? But it might be fun. It is pretty wild. I mean, it's like one of those things where anything goes, and I get everything fast blasted. You just would not believe. Maybe you would.
 
 [02:11:21] Art Bell:  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [02:11:23] Caller 36 (AJ):  
 Hello.
@@ -2368,7 +2368,7 @@ You never know.
 I don't think so.
 
 [02:30:09] Art Bell:  
-All right. Well, thank you for the story. I guarantee you, I will get more now. Has anybody else out there, at the instant of impact, at the assurance, the assured moment of death, suddenly passed through whatever it is that would have killed you instantly? Oh, I know those stories are out there. Some people tell them when they talk about guardian angels and that sort of thing. But he didn't mention a guardian angel. Just said it occurred. First time caller line, you're on the air.
+All right. Well, thank you for the story. I guarantee you, I will get more now. Has anybody else out there, at the instant of impact, at the assurance, the assured moment of death, suddenly passed through whatever it is that would have killed you instantly? Oh, I know those stories are out there. Some people tell them when they talk about guardian angels and that sort of thing. But he didn't mention a guardian angel. Just said it occurred. First-time caller line, you're on the air.
 
 [02:30:46] Caller 41 (Kate):  
 Hi, this is Kate from California.
@@ -2743,7 +2743,7 @@ But now, now you're sounding kind of like you know. Actually, what are you sound
 Yes, that is true. Another way would be, as Ayn Rand suggested, that there could be. I mean, if you're just making contracts, you would have to pay money to the government in order to make contracts.
 
 [02:49:02] Art Bell:  
-Well, all right. You started out as a pure libertarian, and you are deteriorating quickly to something else. You know, you would take from the rich and give to the military, so that nobody else would have to pay anything. So now you're not exactly a libertarian. You're more of a special interest group yourself. First time caller line, you're on the air. Hello.
+Well, all right. You started out as a pure libertarian, and you are deteriorating quickly to something else. You know, you would take from the rich and give to the military, so that nobody else would have to pay anything. So now you're not exactly a libertarian. You're more of a special interest group yourself. First-time caller line, you're on the air. Hello.
 
 [02:49:28] Caller 46 (JJ):  
 Hi, Art.

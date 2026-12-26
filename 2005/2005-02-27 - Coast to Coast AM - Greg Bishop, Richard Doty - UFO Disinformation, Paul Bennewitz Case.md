@@ -863,7 +863,7 @@ Yeah, I know that you had an FM pirate, didn't you? When you were a teenager, I 
 Ah, actually, that was when I was in the United States Air Force, and the unfortunately, by the time I told that story, why the statute of limitations had long since expired, but yes, we did it. It was a long story, and it was a lot of fun. So there you are, Greg. You've been with the pirates, huh?
 
 [00:48:57] Greg Bishop:  
-Yes. Yeah. It was quite interesting. I had a very late night show. I did interviews and music for a little over two years, till the FCC finally caught up with us and took the equipment and said you can either to the person that was running the station. You said you can either give us your equipment or we can take you to court and you might have to pay a fine of something like $10,000 or $15,000. So she gave them the equipment.
+Yes. Yeah. It was quite interesting. I had a very late-night show. I did interviews and music for a little over two years, till the FCC finally caught up with us and took the equipment and said you can either to the person that was running the station. You said you can either give us your equipment or we can take you to court and you might have to pay a fine of something like $10,000 or $15,000. So she gave them the equipment.
 
 [00:49:21] Art Bell:  
 Oh, an offer she couldn't refuse.

@@ -1666,7 +1666,7 @@ It's awesome. You do it the best.
 Thank you very much for the call. I appreciate it. And let me move on to the phone. You're on the air with Peter Robbins. Hi.
 
 [02:12:41] Caller 9:  
-Hi, Art. Always a pleasure to talk to you. The master of the late night format.
+Hi, Art. Always a pleasure to talk to you. The master of the late-night format.
 
 [02:12:47] Art Bell:  
 Thank you.

@@ -1090,7 +1090,7 @@ Yes.
 And I know that the capability is with the technology today that any call originating from the state of Montana, especially when you say the FBI listens to your show. Sure. They know right now where my call is originating from.
 
 [01:19:36] Art Bell:  
-I suppose if they wanted to investigate, they could find that out. Anytime you make any long distance call somewhere, there's a record.
+I suppose if they wanted to investigate, they could find that out. Anytime you make any long-distance call somewhere, there's a record.
 
 [01:19:45] Caller 20 (Mike):  
 Well, the thing is, well, they can key on that. In other words, if they're monitoring your phone lines, they can tell instantly where the phone call is originating from. So what? And if anyone comes out and supports the militia, Montana, from the state of Montana, they can there be two car there'll be two guys in a car parked out front. No, that's a

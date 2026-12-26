@@ -2147,7 +2147,7 @@ Right.
 I mean, look at all the horrible propaganda directed against our activities, but at least we sensitized, if this model is correct, the inner circle, so they would go and get the missions funded to go and find out the ground truth. Well, what's astonishing is that in the heyday of NASA's Renaissance, when all the indicators should be that it's up and out and away, suddenly there's this screeching halt. This tells me, and it should tell any thinking person, that there's something really bizarre going on between the words and the music. There's a gap here, and the gap has got to be that the honest folks now, the next tier, has found out, surprise, surprise, there's stuff out there, and we can't tell everybody else.
 
 [02:36:43] Art Bell:  
-All right, first time caller line, your turn with Richard C. Hoagland. Hello. Oh, wait a minute. I didn't press the button. First time caller line. Now you're on the air with Richard C. Hoagland. Hello.
+All right, first-time caller line, your turn with Richard C. Hoagland. Hello. Oh, wait a minute. I didn't press the button. First-time caller line. Now you're on the air with Richard C. Hoagland. Hello.
 
 [02:36:54] Caller 13:  
 Great. I'll remain anonymous in Virginia. Providence had me turn you on my FM stereo at 2:30 in the morning Eastern Standard Time, and I've been glued to it ever since. I was I'm young. I was introduced to all of this Molenaar's work about three years ago, and the way I understand it is that the publishing of that book with DiPietro, you'll have to forgive me if I get any of these names wrong, effectively ruined his life. I don't know if you know what Greg Molenaar does these days.

@@ -393,7 +393,7 @@ So I know there's problems with it, but what can you do?
 Really, thanks a lot.
 
 [00:33:36] Art Bell:  
-Yep, you're welcome. First time caller line, you're on the air.
+Yep, you're welcome. First-time caller line, you're on the air.
 
 [00:33:39] Caller 6:  
 Hi. Hi, Art. You know, I'm so glad that you brought up the dream thing.
@@ -1474,7 +1474,7 @@ Bottom line is you are you're not allowed to talk about this. Simple as that.
 If I talked about it, I wouldn't be doing another show with you.
 
 [02:02:23] Art Bell:  
-Yeah, gotcha. All right, here we go. First time caller line. You're on the air with Major Ed Dames. Hi.
+Yeah, gotcha. All right, here we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:02:28] Caller 7 (Gordon):  
 Yeah. Good evening, gentlemen.
@@ -1682,7 +1682,7 @@ Yeah, he's working in, as it said there in the beginning, he has been working fo
 Well, we in we in the intelligence arena had great nanotechnology held great promise for us. I'll leave that right there.
 
 [02:21:58] Art Bell:  
-Okay. All right. All right. Here we go. First time caller line. You're on the air with Major Ed Dames.
+Okay. All right. All right. Here we go. First-time caller line. You're on the air with Major Ed Dames.
 
 [02:22:05] Caller 11:  
 Hi. Hi. Yeah, I have a question. I was wondering if you have remote viewed God.

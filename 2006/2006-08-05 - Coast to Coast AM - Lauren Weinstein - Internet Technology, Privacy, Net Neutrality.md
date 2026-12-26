@@ -258,7 +258,7 @@ Greetings, Art in Manila.
 Yeah, all the way to Manila. Is it or is it not an amazing world when you can do this all the way from the Philippines to the U.S. and then the world? It is amazing.
 
 [00:44:12] Lauren Weinstein:  
-Is it harder to get into the mood for a late night radio program when it's the middle of the afternoon there?
+Is it harder to get into the mood for a late-night radio program when it's the middle of the afternoon there?
 
 [00:44:18] Art Bell:  
 It is not. I've sort of put myself in the routine of doing that, and I get up early enough to sort of be prepared and awake and ready. No, it's not.
@@ -852,7 +852,7 @@ How are you doing?
 Just fine, sir.
 
 [02:03:42] Caller 7:  
-Wow, it is so cool to talk to you. I've never talked to you before, but I'm for sure a long time listener. Hey, I got a quick question for Lauren.
+Wow, it is so cool to talk to you. I've never talked to you before, but I'm for sure a long-time listener. Hey, I got a quick question for Lauren.
 
 [02:03:49] Lauren Weinstein:  
 Sure.

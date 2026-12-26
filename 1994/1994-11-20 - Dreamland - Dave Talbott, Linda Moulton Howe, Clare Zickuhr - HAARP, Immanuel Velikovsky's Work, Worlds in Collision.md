@@ -527,7 +527,7 @@ And so that's why I wondered if you had read about that or knew about that.
 No, again, that's really outside my bailiwick too.
 
 [01:03:28] Art Bell:  
-Okay, on the toll free line, you're on the air with Dave Talbott.
+Okay, on the toll-free line, you're on the air with Dave Talbott.
 
 [01:03:32] Caller 4 (Fritz):  
 Good evening. This is Fritz from Phoenix. Hello there, Dave. Have you ever given thought how Velikovsky came up with his writing system here with Venus? Perhaps he was focused on by some outside intelligence. What do you think?

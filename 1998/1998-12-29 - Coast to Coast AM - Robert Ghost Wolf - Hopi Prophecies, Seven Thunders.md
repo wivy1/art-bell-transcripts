@@ -68,7 +68,7 @@ All right. All right. Well, we open the Bell family vault, as you well know, and
 Okay, Mister Bell.
 
 [00:13:06] Art Bell:  
-All right. Take care. First time caller line. Oops, you would have been on the air. You're a dial tone. Wild card line. You're on the air. Good morning.
+All right. Take care. First-time caller line. Oops, you would have been on the air. You're a dial tone. Wild card line. You're on the air. Good morning.
 
 [00:13:15] Caller 2:  
 Hey, Art.
@@ -260,7 +260,7 @@ All right. See you later.
 God bless you.
 
 [00:19:02] Art Bell:  
-Bye bye. '99. Yes, it is 1999, the year before the rollover. It's going to be a wild year. Absolutely a wild year. First time caller line. You're on the air. Hi.
+Bye bye. '99. Yes, it is 1999, the year before the rollover. It's going to be a wild year. Absolutely a wild year. First-time caller line. You're on the air. Hi.
 
 [00:19:20] Caller 5:  
 Damn! I don't believe it.
@@ -518,7 +518,7 @@ I have. I don't. I have no idea. None. My prediction is that I hope we get throu
 All right. Well, enjoy the concert, Art.
 
 [00:36:54] Art Bell:  
-Thank you very much. Don't have to go see him. Want to go see him? Have wanted to see Neil Diamond all my life, and we got tickets. I mean, boom, just like that, make you mad. And so that's what I'm going to be doing New Year's Day: see Neil Diamond. First time caller line. You're on the air. Hi.
+Thank you very much. Don't have to go see him. Want to go see him? Have wanted to see Neil Diamond all my life, and we got tickets. I mean, boom, just like that, make you mad. And so that's what I'm going to be doing New Year's Day: see Neil Diamond. First-time caller line. You're on the air. Hi.
 
 [00:37:14] Caller 10 (Alan):  
 Yeah. Hi, Art. It's great to listen to you. Actually, I usually listen to you on that weirdo Sliwa's station,
@@ -1734,7 +1734,7 @@ Yeah, I guess that's what we're asking, yeah.
 A little distraught over what will be happening this next year. There's going to be a lot of people who are going to perish unnecessarily, in my mind, in my heart, because of these manipulated diseases that are everywhere, these viruses, because of the manipulation of the weather. There's no need for this to happen. And the way I see it going now, people aren't listening. It's like it doesn't have to be this way. You can change this. But people just want to know where the next 12-pack of beer's going to come from. And how they can get another credit card, or extend their credit for another month. Instead of saying, I better go get a BAYGEN radio.
 
 [02:38:09] Art Bell:  
-Ok, First time caller line.
+Ok, First-time caller line.
 
 [02:38:11] Caller 17:  
 Who are the "they" who are doing all this manipulating?
@@ -1980,7 +1980,7 @@ All right, sir. I appreciate your call, and there have been some people that hav
 Seeing more and more of it every day.
 
 [02:57:15] Art Bell:  
-Yeah, it's really true. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
+Yeah, it's really true. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:57:20] Caller 22 (Richard):  
 Hi, Art. This is Richard from Fort Smith, Arkansas.
@@ -2115,7 +2115,7 @@ In the case of many, I sincerely doubt it. But that's pessimistic me. All right,
 That's one thing I never step on. Good morning.
 
 [03:07:45] Art Bell:  
-Back now to Robert Ghost Wolf and the final segment coming up. Robert, here we go. First time caller line. You're on the air with Robert Ghost Wolf. Hello.
+Back now to Robert Ghost Wolf and the final segment coming up. Robert, here we go. First-time caller line. You're on the air with Robert Ghost Wolf. Hello.
 
 [03:07:55] Caller 25:  
 Hello, Mr. Bell.

@@ -286,7 +286,7 @@ With our luck-
 They wouldn't have moved on that one so fast.
 
 [00:35:47] Art Bell:  
-It could, yeah, could be. With our luck, I'll tell you something. We would we'd start dumping nuclear waste down something like Mel's Hole, and the whole Hollow Earth theory would turn out to be true, and there'd be some civilization down there. And when it began to rain radioactive pellets on them, boy, would they be pissed! Probably declare war on us. We've become part of the Axis of Evil. You know, the truth is, though, that we don't know a lot about the inner Earth. We think we know, and geologists would say, "Oh, yes, well, we know exactly what's down there." No, we don't. First time caller line, you're on the air. Hello.
+It could, yeah, could be. With our luck, I'll tell you something. We would we'd start dumping nuclear waste down something like Mel's Hole, and the whole Hollow Earth theory would turn out to be true, and there'd be some civilization down there. And when it began to rain radioactive pellets on them, boy, would they be pissed! Probably declare war on us. We've become part of the Axis of Evil. You know, the truth is, though, that we don't know a lot about the inner Earth. We think we know, and geologists would say, "Oh, yes, well, we know exactly what's down there." No, we don't. First-time caller line, you're on the air. Hello.
 
 [00:36:29] Caller 4 (John):  
 Yes, this is John. I listened to you on 570 WFLA.
@@ -1159,7 +1159,7 @@ Well, my mom used to put my sandwiches in aluminum.
 Well, I'm talking about aluminum in the food.
 
 [01:15:48] Art Bell:  
-Me too. Little pieces of it. I'm sure I digested many of them. I appreciate it, there, oh Galactic Master. First time caller line, you're on the air. Hello.
+Me too. Little pieces of it. I'm sure I digested many of them. I appreciate it, there, oh Galactic Master. First-time caller line, you're on the air. Hello.
 
 [01:15:57] Caller 14 (Vic):  
 Hi.
@@ -1345,7 +1345,7 @@ You'll make it.
 I hope so.
 
 [01:24:19] Art Bell:  
-It'll be interesting to see the choices you make. Thank you. Take care. And if we do get to it in 10 or 20 years, I may be able to be here and talk to you about how it's going. First time caller line, you're on the air. Hello.
+It'll be interesting to see the choices you make. Thank you. Take care. And if we do get to it in 10 or 20 years, I may be able to be here and talk to you about how it's going. First-time caller line, you're on the air. Hello.
 
 [01:24:31] Caller 17:  
 Hey, Art.
@@ -1750,7 +1750,7 @@ Incredible. Thank you.
 Well, thank you.
 
 [01:43:21] Art Bell:  
-Take care. Able to stop speeding bullets with his leg. That one's weird. Whole thing was weird. There are people like that. First time caller line, you're on the air. Good morning. Hello.
+Take care. Able to stop speeding bullets with his leg. That one's weird. Whole thing was weird. There are people like that. First-time caller line, you're on the air. Good morning. Hello.
 
 [01:43:36] Caller 22:  
 Hello. Let me shut off my radio. All right. Hello, Art.
@@ -2524,7 +2524,7 @@ Yeah.
 You never heard of that before, though, huh?
 
 [02:29:52] Art Bell:  
-No, other than I do recall looking at my sisters several times when I was younger and noticed absolute demonic looks in their eyes. It was usually followed by my getting clobbered by one of them. Yeah, but at times they looked a little demonic. First time caller line, you're on the air. Hello.
+No, other than I do recall looking at my sisters several times when I was younger and noticed absolute demonic looks in their eyes. It was usually followed by my getting clobbered by one of them. Yeah, but at times they looked a little demonic. First-time caller line, you're on the air. Hello.
 
 [02:30:13] Caller 33 (Jeff):  
 Hello.
@@ -2572,7 +2572,7 @@ Well, all right, I see where you're going. If you can point him in my direction 
 Pure D open line. Though we do seem to have gravitated toward the subject of immortality or unbreakability. That is not a word, is it? Unbreakability. But it conveys a message anyway. Stay right there. There is more just around the corner.
 
 [02:34:29] Art Bell:  
-Back into the unbreakable night we go. First time caller line, you're on the air. Hi.
+Back into the unbreakable night we go. First-time caller line, you're on the air. Hi.
 
 [02:34:40] Caller 34:  
 Good morning, Art.
@@ -3052,7 +3052,7 @@ Well, maybe that's the lesson you're supposed to learn. Is how to control all of
 Well, we have, I think, but unfortunately, I think sometimes you have to pay a price really appreciate the lesson.
 
 [02:51:02] Art Bell:  
-Oh, you absolutely do. There's a price for everything, sir. You know the old saying: "There's no free lunch." That's born of real experience. No free lunch. First time caller line, you're on the air. Hello.
+Oh, you absolutely do. There's a price for everything, sir. You know the old saying: "There's no free lunch." That's born of real experience. No free lunch. First-time caller line, you're on the air. Hello.
 
 [02:51:15] Caller 41:  
 Thank you.

@@ -1274,7 +1274,7 @@ Did you remember Brother Love's Traveling Salvation Show when I played that?
 I did.
 
 [01:29:26] Art Bell:  
-All right. Here we go to the phones. First time caller line. You're on the air with Steve Grohman. Where are you, please?
+All right. Here we go to the phones. First-time caller line. You're on the air with Steve Grohman. Where are you, please?
 
 [01:29:32] Caller 1 (Ed):  
 Yes, I'm in Miami. This is Ed in Miami.
@@ -2267,7 +2267,7 @@ So then when you do lose it, it's cracker.
 Yeah.
 
 [02:15:00] Art Bell:  
-Think I've got the picture. All right. Well, thank you and good luck to you. On the first time caller line, you're on the air. Hello.
+Think I've got the picture. All right. Well, thank you and good luck to you. On the first-time caller line, you're on the air. Hello.
 
 [02:15:06] Caller 12:  
 Hi.
@@ -3365,7 +3365,7 @@ Oh, no, like I'm arming to fire at them or something.
 Maybe you should.
 
 [02:50:21] Art Bell:  
-No, no, no, no! Don't say that. I'm just waiting for the some person hit the wrong button out there. Kaboom! First time caller line, you're on the air.
+No, no, no, no! Don't say that. I'm just waiting for the some person hit the wrong button out there. Kaboom! First-time caller line, you're on the air.
 
 [02:50:31] Art Bell:  
 Hi.

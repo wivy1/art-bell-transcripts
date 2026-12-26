@@ -757,7 +757,7 @@ It's Randle, Kevin.
 Yeah. Okay, good. Tell everybody, Kevin, how they can get your book.
 
 [01:01:20] Kevin Randle:  
-Well, it's in the bookstores, of course. So you get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that toll free number.
+Well, it's in the bookstores, of course. So you get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that toll-free number.
 
 [01:01:38] Art Bell:  
 Give us that number one more time, please.
@@ -1008,7 +1008,7 @@ All right.
 Sorry about that.
 
 [01:14:26] Art Bell:  
-I'm terribly sorry, caller. We both blew it off. On the toll free line, you're on the air with Kevin Randle. Hello.
+I'm terribly sorry, caller. We both blew it off. On the toll-free line, you're on the air with Kevin Randle. Hello.
 
 [01:14:32] Caller 12 (Martin):  
 Hi, Art. This is Martin up in Anchorage.
@@ -1269,7 +1269,7 @@ All right. Well, it is important to know where they took dramatic license.
 Oh, absolutely.
 
 [01:33:18] Art Bell:  
-All right. Good. Let's go back to the phones on the toll free line. You're on the air with Kevin Randle. Hi.
+All right. Good. Let's go back to the phones on the toll-free line. You're on the air with Kevin Randle. Hi.
 
 [01:33:24] Caller 16 (Brian):  
 Hi, Art. This is Brian up in Tacoma, Washington.
@@ -1404,7 +1404,7 @@ All right. Did his mental deterioration? Was there a deterioration?
 He the story is he committed suicide. That would suggest there was a mental deterioration, but we don't know what. We as laymen don't know exactly what caused that that deterioration.
 
 [01:44:39] Art Bell:  
-All right. On the toll free line, you're on the air with Kevin Randle. Hi.
+All right. On the toll-free line, you're on the air with Kevin Randle. Hi.
 
 [01:44:43] Caller 19:  
 Hi, Art.
@@ -1463,7 +1463,7 @@ That story came about because of the Barney Barnett testimonies offered from his
 The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by the original investigators.
 
 [01:46:50] Art Bell:  
-All right, on the toll free line, you're on the air with Kevin Randle, top of the evening. Hello. Hello there, sir. Yes. Yes, you're on the air. Where are you calling from?
+All right, on the toll-free line, you're on the air with Kevin Randle, top of the evening. Hello. Hello there, sir. Yes. Yes, you're on the air. Where are you calling from?
 
 [01:46:59] Caller 20:  
 I'm calling from Ellensburg, Washington.
@@ -1511,7 +1511,7 @@ By the way, while we're on the subject, there was an Associated Press report in 
 No, I had not heard that.
 
 [01:49:22] Art Bell:  
-All right. Well, I believe that that is accurate, and I'm going to try to find out more on the toll free line. You're on the air with Kevin Randle. Hello there. No, are you there?
+All right. Well, I believe that that is accurate, and I'm going to try to find out more on the toll-free line. You're on the air with Kevin Randle. Hello there. No, are you there?
 
 [01:49:33] Caller 22:  
 Yes, I am.

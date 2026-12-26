@@ -526,7 +526,7 @@ I've seen it happen. I've seen it happen.
 The difference with Scientology being that we help the individual to help himself, so that it isn't just put in the control of another individual. But yes, I've seen people do healing. Tremendous things happen. I saw it as a kid out there in Utah. They believe on the laying on of hands, that sort of thing. I think again, the difference being that with Scientology, you have an exact technology which helps on the psychosomatic side to help the individual become more able, more well, more healthy. But definitely, the laying on of hands and faith healing is something which has existed in the society for centuries, and it's a phenomena which is real and does occur.
 
 [00:58:23] Art Bell:  
-All right, on the toll free line, you're on the air with Reverend Jentzsch. Hello.
+All right, on the toll-free line, you're on the air with Reverend Jentzsch. Hello.
 
 [00:58:27] Caller 4:  
 Ah yes, Reverend K N Denver, hi. Hello, Reverend. About 15 years ago, so so, I lived in San Francisco, and someone was trying to encourage me to go to a seminar training est, which I refused to do. I kind of felt very much that this was not entirely ethical or helpful, and at that time I was told by this particular member of est that est was a an adversary and opponent an opponent of Scientology, and I'd like you, if you would, to explain that.
@@ -836,7 +836,7 @@ And I think that, I mean, this is insane. I think that it's time for some morali
 And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of his writings.
 
 [01:19:32] Art Bell:  
-All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first-time caller line, you're on the air. Hello.
+All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll-free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first-time caller line, you're on the air. Hello.
 
 [01:19:49] Caller 12 (Ken):  
 Ah, yeah, that's Ken calling from San Diego.
@@ -1016,7 +1016,7 @@ Well, I think they're going to have to get their population under control. We ca
 I was in Mozambique and Rhodesia, and I studied the population of Red China when it collapsed. It had the same ratio of population that El Salvador had, and Angola had, and in Rhodesia had, and now Mexico has. Once the 65, 67% of the population is less than 18 years of age, the country starts to disintegrate quite rapidly, and that's the point that Mexico is at now. It had twenty-seven million people in 1949. It has ninety million today, 65% less than 17 years of age, and the entire population will double in 14 years.
 
 [01:43:30] Art Bell:  
-Wow. All right, I appreciate your call, sir. I've got to run. Thank you very much. But wow is my response. That's a big population burden. There is no question about it. And what'll happen, I think, before it doubles again. On the toll free line, you're on the air. Hello.
+Wow. All right, I appreciate your call, sir. I've got to run. Thank you very much. But wow is my response. That's a big population burden. There is no question about it. And what'll happen, I think, before it doubles again. On the toll-free line, you're on the air. Hello.
 
 [01:43:48] Caller 15 (Steve):  
 Good evening, Art. This is Steve from KNUS in Denver.
@@ -1700,7 +1700,7 @@ I'd be disinclined to use the word hell.
 Well, there's always starvation in the world. There's all and the people are having babies left and right. Whether it's Somalia, whether it's Mexico, and you're going to sit there on your high horse, thinking you're better than anybody else, and tell these people in these countries that they shouldn't practice abortion or whatever it takes.
 
 [02:16:01] Art Bell:  
-All right, Charlie. Thank you. Yes, the Vatican, as I explained shortly after one o'clock, has said that the Pope will indeed later today confront Bill Clinton on the subject of abortion. And I would give anything, just about anything, to have a tape recording of that conversation. I can imagine what the Pope might say, and I can only barely imagine what it is that President Clinton might respond with. Do you have any thoughts about that? How do you think that conversation might go? On the toll free line, you're on the air.
+All right, Charlie. Thank you. Yes, the Vatican, as I explained shortly after one o'clock, has said that the Pope will indeed later today confront Bill Clinton on the subject of abortion. And I would give anything, just about anything, to have a tape recording of that conversation. I can imagine what the Pope might say, and I can only barely imagine what it is that President Clinton might respond with. Do you have any thoughts about that? How do you think that conversation might go? On the toll-free line, you're on the air.
 
 [02:16:39] Caller 25 (Jeremiah):  
 Hello, Mr. Bell. This is Jeremiah in Denver.
@@ -2115,7 +2115,7 @@ All right, thank you.
 You bet.
 
 [02:30:50] Art Bell:  
-I can't imagine the why of it. I think the direction to follow there would be the FAA, I suppose, and see what the actual ruling is on the toll free line. You're on the air. Hello.
+I can't imagine the why of it. I think the direction to follow there would be the FAA, I suppose, and see what the actual ruling is on the toll-free line. You're on the air. Hello.
 
 [02:31:02] Caller 30 (Steve):  
 Yes. Hello.
@@ -2807,7 +2807,7 @@ And I'll probably do it again this morning. I'll get on. I'll tell you where I a
 
 So if you're a ham radio operator, pop on there and I'll say hello.
 
-And if you're just a listener, listen to that frequency and you never know you might hear me. It's lower sideband, 3892 lower sideband. And on the toll free line, you're on the air. Hello.
+And if you're just a listener, listen to that frequency and you never know you might hear me. It's lower sideband, 3892 lower sideband. And on the toll-free line, you're on the air. Hello.
 
 [02:55:16] Caller 37:  
 Good morning, Art.
@@ -3191,7 +3191,7 @@ All right, sir. I appreciate it. Thank you. Wayne LaPierre is actually a pretty 
 
 I thought in this last battle, though he lost it over the assault weapons, though it's not totally lost yet. I might add, by the way, since the crime bill is not signed, sealed, and delivered, I thought he did a pretty good job of arguing against it-a pretty effective job.
 
-So I have no quarrel with Wayne LaPierre personally, it's just some of the staff at NRA, and I should add, I'm a member. Continuing as a member of NRA, I just, you know, we've got millions of people here at night listening to this program, and it's a pretty significant audience of people who would have a lot of sympathy with what he would have to say, and he could motivate an awful lot of people. So it wouldn't make sense that he would not come on unless he didn't know. On the toll free line, you're on the air. Hello.
+So I have no quarrel with Wayne LaPierre personally, it's just some of the staff at NRA, and I should add, I'm a member. Continuing as a member of NRA, I just, you know, we've got millions of people here at night listening to this program, and it's a pretty significant audience of people who would have a lot of sympathy with what he would have to say, and he could motivate an awful lot of people. So it wouldn't make sense that he would not come on unless he didn't know. On the toll-free line, you're on the air. Hello.
 
 [03:08:45] Caller 41:  
 Hi. Good evening.
@@ -3471,7 +3471,7 @@ All right, sir. Thank you very much for the call.
 
 But again, you're asking questions that you have the answer for. I you know I think God is there, but I doubt that He involves Himself in every small detail. And it is my view, just kind of a view, that events are roughly random on this earth, and some will be challenged greatly and suffer, and others will sort of skate through it. And that God is not orchestrating each little thing that occurs to you. But He's there, kind of an overall there.
 
-Oh, I don't even know how to talk about all this. To our toll free line, you're on the air. Good morning.
+Oh, I don't even know how to talk about all this. To our toll-free line, you're on the air. Good morning.
 
 [03:19:50] Caller 44 (Gloria):  
 Hi.

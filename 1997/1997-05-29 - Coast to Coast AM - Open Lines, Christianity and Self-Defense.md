@@ -852,7 +852,7 @@ I've got just a couple announcements about the Art Bell Chat Club, if I may.
 All right. The cells, the cults.
 
 [01:08:44] Caller 14 (Tim):  
-The cells, the cults. First of all, we have a new toll free number. If anyone is interested in contacting us, it's absolutely free now.
+The cells, the cults. First of all, we have a new toll-free number. If anyone is interested in contacting us, it's absolutely free now.
 
 [01:08:53] Art Bell:  
 You have a toll free number now.
@@ -867,7 +867,7 @@ Ah, that means you've come up in the world.
 We've come up just a little bit.
 
 [01:09:00] Art Bell:  
-Ah, what is this toll free number?
+Ah, what is this toll-free number?
 
 [01:09:02] Caller 14 (Tim):  
 Okay, Art. It's 1-800.

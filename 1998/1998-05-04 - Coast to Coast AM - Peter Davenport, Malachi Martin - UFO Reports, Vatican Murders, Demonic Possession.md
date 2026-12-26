@@ -1106,7 +1106,7 @@ You can ignore this question, Father, if you wish. "In the opinion of Father Mar
 No comment.
 
 [01:34:02] Art Bell:  
-I had a feeling that you might say that. All right, let's go back to the lines. First time caller line, you're on the air with Father Malachi Martin.
+I had a feeling that you might say that. All right, let's go back to the lines. First-time caller line, you're on the air with Father Malachi Martin.
 
 [01:34:11] Caller 4 (Annie):  
 Hello.
@@ -1628,7 +1628,7 @@ What question is that?
 Is the sign in the sky that Father is supposed to see? Is that a sign of a cross?
 
 [01:59:37] Art Bell:  
-Well, I think you're not going to get your answer. At least, if I read his comments earlier, you will know it when you see it. In the meantime, relax. First time caller line. Yeah, there you are, first time caller line. You're on the air with Father Malachi Martin. Hello.
+Well, I think you're not going to get your answer. At least, if I read his comments earlier, you will know it when you see it. In the meantime, relax. First-time caller line. Yeah, there you are, first-time caller line. You're on the air with Father Malachi Martin. Hello.
 
 [01:59:55] Caller 9 (Eric):  
 Yes, this is Eric in Houston.

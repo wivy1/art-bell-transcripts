@@ -191,7 +191,7 @@ That's four.
 Yeah. You know. And because I, this is a medium book.
 
 [00:29:06] Art Bell:  
-All right. Well, listen. Get all right. Fine. Get me the information. I'm glad to look at it. I can understand that reasoning, can't you? That in a way, intentionally harming or torturing an animal, could be in the eyes of God a greater sin than what you might do with man. Why? Because man can at least has the ability to protect himself. Animals don't. They're helpless, and if you choose to torture them, you are torturing those who cannot defend themselves in any way at all. Sure. I'd have to think about it, but it's an interesting argument, huh? First time caller line, you're on the air. Hello.
+All right. Well, listen. Get all right. Fine. Get me the information. I'm glad to look at it. I can understand that reasoning, can't you? That in a way, intentionally harming or torturing an animal, could be in the eyes of God a greater sin than what you might do with man. Why? Because man can at least has the ability to protect himself. Animals don't. They're helpless, and if you choose to torture them, you are torturing those who cannot defend themselves in any way at all. Sure. I'd have to think about it, but it's an interesting argument, huh? First-time caller line, you're on the air. Hello.
 
 [00:29:53] Caller 4:  
 Hello. Hello. Yeah, Art.
@@ -293,7 +293,7 @@ There are a lot of people also worried that the frozen methane gas that you spea
 Yeah, I heard about that too.
 
 [00:35:19] Art Bell:  
-But did you? Well, imagine that occurring-all that methane at once getting into the atmosphere. That could certainly tip the balance if it already has not been. West of the Rockies, you're on the air. Good morning. Good morning. Yes, sir. Where are you? First time callers, area code 775-727-1222. Okay, well, I'm going to have to eliminate that. You're not allowed to use your last name on the air, folks. No last names, please. First time caller line, you're on the air.
+But did you? Well, imagine that occurring-all that methane at once getting into the atmosphere. That could certainly tip the balance if it already has not been. West of the Rockies, you're on the air. Good morning. Good morning. Yes, sir. Where are you? First time callers, area code 775-727-1222. Okay, well, I'm going to have to eliminate that. You're not allowed to use your last name on the air, folks. No last names, please. First-time caller line, you're on the air.
 
 [00:35:48] Caller 7 (Rachel):  
 Hi.
@@ -1553,7 +1553,7 @@ Well, let me use an analogy that just shows how absolutely absurd the shuttle is
 All right, both of you hold on. We'll be right back. Best chance for an American to get into space, honestly? Abduction, more likely than. Well, I guess I'm just being cynical. We'll be right back.
 
 [02:17:12] Ross Mitchell (recording):  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:17:50] Art Bell:  
 Here, the line in this song, it'll soon be your tomorrows. That's ever so true. They're going by very quickly indeed. Wouldn't you like to get to space in your lifetime? I certainly would. Well, let's think about it. As I said going into this break, if you think about it, we put one civilian up there, one, right? Dennis Tito. Now, well, that's not technically true. There have been civilian scientists, but I mean pure tourist, one, Dennis Tito. So for the average American, the best chance of getting into space, statistically by a gigantic margin, is abduction. Hell about it because it's nasty. I agree with you. There is nothing we can do about it when the Afro situation is cleared up. That will be cleared up. So, that's why it's happening. For those of you who don't know, that that music that is played during breaks. What can I do? I wouldn't listen either. So, let's just before we return to the whole space tourism thing and the whole question about NASA, Richard, before we go back to this and we get away from this next hour, I want to ask you for a brief, if you wouldn't mind, update on the Antarctic.

@@ -1244,7 +1244,7 @@ Hello.
 Hi.
 
 [01:52:17] Caller 1:  
-Hi, Mr. Bell. Hi. It's a great show. I'm first time call, long time listener. You and your guest discussed the SETI radio telescope.
+Hi, Mr. Bell. Hi. It's a great show. I'm first time call, long-time listener. You and your guest discussed the SETI radio telescope.
 
 [01:52:28] Art Bell:  
 That's right.

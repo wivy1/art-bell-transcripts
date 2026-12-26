@@ -894,7 +894,7 @@ Good evening, Art.
 Good evening.
 
 [00:30:55] Caller 5:  
-Long time listener, and boy, I hate to admit it, but even with J.C. here, I'm glad I called.
+Long-time listener, and boy, I hate to admit it, but even with J.C. here, I'm glad I called.
 
 [00:31:01] Art Bell:  
 Glad to have you.

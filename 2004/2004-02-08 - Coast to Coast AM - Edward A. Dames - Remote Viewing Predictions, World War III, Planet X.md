@@ -50,7 +50,7 @@ Yes, sir. This is Jim. Listening to you on XM.
 Ah, yes, sir.
 
 [00:17:33] Caller 2 (Jim):  
-Long time listener. Really enjoyed your show. I believe I started listening about '93, '94.
+Long-time listener. Really enjoyed your show. I believe I started listening about '93, '94.
 
 [00:17:40] Art Bell:  
 Long time ago.

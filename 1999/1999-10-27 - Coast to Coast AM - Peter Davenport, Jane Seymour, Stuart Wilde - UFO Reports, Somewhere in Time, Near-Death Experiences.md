@@ -1418,7 +1418,7 @@ All right, now listen to this. This is from the BBC, and it just arrived. It's a
 No, I mean definitely not. I think you know most people are convinced that Neanderthals and modern man lived side by side, but how and when they died out, the Neanderthals, nobody knows. I think it's really interesting that they were so recent, you know.
 
 [02:17:34] Art Bell:  
-Ah, it really is very interesting. Yes, yes. All right. Well, I promised we would go to the phones, and so here we go. First time caller line. You're on the air with Stuart Wilde. Hi.
+Ah, it really is very interesting. Yes, yes. All right. Well, I promised we would go to the phones, and so here we go. First-time caller line. You're on the air with Stuart Wilde. Hi.
 
 [02:17:46] Caller 1 (Ross):  
 Hi. How are you doing tonight, Art?
@@ -1619,7 +1619,7 @@ That was it, huh?
 That was it. The minute I mentioned I'd interview David, I got blown out. Funny, huh?
 
 [02:30:26] Art Bell:  
-Yes, I interviewed David Icke. They didn't toss me off. First time caller line, you're on the air with Stuart Wilde. Hi.
+Yes, I interviewed David Icke. They didn't toss me off. First-time caller line, you're on the air with Stuart Wilde. Hi.
 
 [02:30:33] Caller 5 (Nathan):  
 Oh yeah, Art Bell.
@@ -1706,7 +1706,7 @@ I've got you. Hold on, we'll be right back.
 Funny how you can fall in love with music all over again, again and again. It's like you keep falling in love, and this song, loving for me, and I understand that's plucking of violins you're hearing. I don't know why it hasn't been used in more songs. It's really pretty. Stuart Wilde, we'll be right back.
 
 [02:37:36] Art Bell:  
-Right, Stuart, going down the home stretch. We are, and a lot of people want to talk to you. So let us begin again. First time caller line, you're on the air with Stuart Wilde. Hello.
+Right, Stuart, going down the home stretch. We are, and a lot of people want to talk to you. So let us begin again. First-time caller line, you're on the air with Stuart Wilde. Hello.
 
 [02:37:50] Caller 6 (Megan):  
 Hello.
@@ -2015,7 +2015,7 @@ So in other words, go and then come back and talk to us.
 Yep. All right. When it was happening, though, I feel like somebody was standing on my chest and I couldn't breathe.
 
 [02:51:43] Art Bell:  
-Right. That's it. That's a typical description, frankly. First time caller line, you're on the air with Stuart Wilde. Hi.
+Right. That's it. That's a typical description, frankly. First-time caller line, you're on the air with Stuart Wilde. Hi.
 
 [02:51:49] Caller 10:  
 Hello, Art. Please take my call.

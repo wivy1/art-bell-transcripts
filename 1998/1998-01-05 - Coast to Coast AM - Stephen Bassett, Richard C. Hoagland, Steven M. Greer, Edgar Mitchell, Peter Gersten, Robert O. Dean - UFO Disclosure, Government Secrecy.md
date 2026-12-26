@@ -1076,7 +1076,7 @@ Well, I'll tell you what. I'm going to step back for a second. I got a couple th
 Oh well, I like that. Okay.
 
 [02:42:30] Stephen Bassett:  
-All right. I got a treat for your late night listeners.
+All right. I got a treat for your late-night listeners.
 
 [02:42:33] Art Bell:  
 All right.

@@ -190,7 +190,7 @@ Oh, we didn't. I didn't know that. I just like to touch on the Tram Law thing, A
 Well, thank you again, and have a good night. And concentrate on that disappearance that we talked about. And for goodness' sakes, check out this thing about people disappearing generally, just sort of blinking out, as it were. All right, where to go? Where to go? Let's see. Let's go to Ryan. I think it's going to be Ryan calling in on Skype. Yo, Ryan.
 
 [00:23:24] Caller 3 (Ryan):  
-Hey, hey, Art, long time listener. Can you hear me fine?
+Hey, hey, Art, long-time listener. Can you hear me fine?
 
 [00:23:29] Art Bell:  
 I hear you. Sure.
@@ -508,7 +508,7 @@ Yes, I'm a recovering Y2K prepper.
 Oh, how much stock did you have for Y2K?
 
 [00:43:03] Caller 7:  
-Well, I've been a long time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time. Excellent. Actually, I've kind of dipped into that lately, and that stuff is still good.
+Well, I've been a long-time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time. Excellent. Actually, I've kind of dipped into that lately, and that stuff is still good.
 
 [00:43:24] Art Bell:  
 Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y2K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.

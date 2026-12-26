@@ -1176,7 +1176,7 @@ We can't.
 And I don't understand why you know the Americans that are supposed to have all kinds of freedoms can't can't do the things that we can do.
 
 [02:05:23] Art Bell:  
-Well, I think I know why, and I'm perfectly willing to say. I think that there was a deal that was cut with Cuba a long time ago. I think that it's something that none of us specifically know about. After the Bay of Pigs, after the assassination threats to Castro and the assassination of President Kennedy, and the Cuban Missile Crisis, there was a deal struck, and I think that deal remains in place today, and will remain in place until Castro dies. That's what I think. Call me whatever you want for that, but that's what I happen to believe to be true. First time caller line, you're on the air.
+Well, I think I know why, and I'm perfectly willing to say. I think that there was a deal that was cut with Cuba a long time ago. I think that it's something that none of us specifically know about. After the Bay of Pigs, after the assassination threats to Castro and the assassination of President Kennedy, and the Cuban Missile Crisis, there was a deal struck, and I think that deal remains in place today, and will remain in place until Castro dies. That's what I think. Call me whatever you want for that, but that's what I happen to believe to be true. First-time caller line, you're on the air.
 
 [02:06:13] Caller 11 (Steve):  
 Hey, Art Bell.

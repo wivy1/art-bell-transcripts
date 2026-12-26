@@ -253,7 +253,7 @@ How you doing tonight?
 I'm fine.
 
 [00:19:27] Caller 6 (Gary):  
-Reason for the call? I'm not a long time listener of yours, but I recently found you because I watched a show called Strange Universe.
+Reason for the call? I'm not a long-time listener of yours, but I recently found you because I watched a show called Strange Universe.
 
 [00:19:35] Art Bell:  
 Oh yes.
@@ -2105,7 +2105,7 @@ Right. As you go so many billions of light years away, relative to you, those th
 You know, that doesn't make any sense. What you just said to me anyway makes no sense. That doesn't mean it isn't right. I just absolutely positively do not understand it. If they are moving away at the speed of light, or excuse me, sublight, then they are moving at sublight. Relative to me or to Earth, they are still moving away at sublight. So somewhere, either you didn't explain it or I didn't get it. One of the two. All right, we're going to break here at the top of the hour. Open lines. Anything you guys want to talk about? Fair game. Tomorrow night, Wayne Green is going to be here, and Wayne Green, believe me, is something to behold. I'm Art Bell, and this is CBC.
 
 [01:19:29] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:20:54] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.

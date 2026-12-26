@@ -370,7 +370,7 @@ Steve.
 Steve. Okay.
 
 [00:26:55] Caller 7 (Steve):  
-Long time listener, first time I call, obviously.
+Long-time listener, first time I call, obviously.
 
 [00:26:58] Art Bell:  
 Well, thank you. For not abusing the first-time caller line,

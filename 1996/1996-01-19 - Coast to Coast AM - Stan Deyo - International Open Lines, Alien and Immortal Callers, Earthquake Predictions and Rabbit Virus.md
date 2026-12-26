@@ -3021,7 +3021,7 @@ It's kind of an interesting scenario.
 It's hard to know. It's hard to know where to start. Well,
 
 [02:41:11] Caller 25:  
-Well, okay, I'll start on okay. The alien part is I have a very unearthly urge to call late night talk shows and explain my alien nature, and as immortal as far as Well, I have an unending beyond beyond all time and space to continually, as most people in the human race, as to make up stories, and that's also an immortal.
+Well, okay, I'll start on okay. The alien part is I have a very unearthly urge to call late-night talk shows and explain my alien nature, and as immortal as far as Well, I have an unending beyond beyond all time and space to continually, as most people in the human race, as to make up stories, and that's also an immortal.
 
 [02:41:44] Art Bell:  
 In other words, you are a congenital liar.

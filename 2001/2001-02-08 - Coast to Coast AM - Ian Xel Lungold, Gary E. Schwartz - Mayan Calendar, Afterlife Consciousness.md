@@ -2408,7 +2408,7 @@ Glad to have you back, Art.
 Thank you.
 
 [03:03:27] Caller 9 (John):  
-First time caller. I am an example of a multiple medium sitter. I my wife and soulmate, who I consider my twin soul, which is another show, I think, passed away from cancer in January of 2000, and we were very, very tight and already very open and well studied in spiritualism and past lives and reincarnations and things like that. So we had a lot of time to prepare for it, and we made various agreements and pacts about attempted communications afterwards.
+First-time caller. I am an example of a multiple medium sitter. I my wife and soulmate, who I consider my twin soul, which is another show, I think, passed away from cancer in January of 2000, and we were very, very tight and already very open and well studied in spiritualism and past lives and reincarnations and things like that. So we had a lot of time to prepare for it, and we made various agreements and pacts about attempted communications afterwards.
 
 [03:04:02] Art Bell:  
 Oh, really?

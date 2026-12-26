@@ -244,7 +244,7 @@ You're welcome. Have a merry Christmas, Kate.
 Merry Christmas.
 
 [00:11:35] Ramona Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [00:11:38] Caller 5 (Dorothy):  
 Yes, Mrs. Bell.

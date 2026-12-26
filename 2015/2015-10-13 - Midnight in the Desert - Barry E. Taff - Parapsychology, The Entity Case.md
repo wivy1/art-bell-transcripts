@@ -1473,7 +1473,7 @@ Oh, hey, awesome! I got through.
 Yes.
 
 [02:11:04] Caller 11:  
-Yeah, I've been a long time listener to you for since I was about 22. I'm about 40 now.
+Yeah, I've been a long-time listener to you for since I was about 22. I'm about 40 now.
 
 [02:11:09] Art Bell:  
 Thank you for that.

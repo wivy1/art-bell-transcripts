@@ -1244,7 +1244,7 @@ Good morning. This is me.
 Yes, it's you. You're going to have to just about yell at us. You're not very strong.
 
 [01:41:48] Caller 1:  
-Sorry, long time listener. Art, love your show.
+Sorry, long-time listener. Art, love your show.
 
 [01:41:50] Art Bell:  
 Thank you.

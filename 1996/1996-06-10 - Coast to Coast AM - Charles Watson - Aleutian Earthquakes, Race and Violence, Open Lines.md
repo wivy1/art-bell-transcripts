@@ -348,7 +348,7 @@ Yeah.
 There's not a whole lot of establishments out there.
 
 [00:23:41] Art Bell:  
-All right. Let me try this. If you're west of the Rockies, everybody hang up, and let me hold my toll free line open for anybody out in the Aleutians. I'm not sure this is going to work. Gee, can they call on the toll free line? Yeah, they should be able to. Try it. The Aleutian, Aleutian Island chain only, and we'll see if a call can come through from there. I, I rather doubt it. Charles, are you there?
+All right. Let me try this. If you're west of the Rockies, everybody hang up, and let me hold my toll-free line open for anybody out in the Aleutians. I'm not sure this is going to work. Gee, can they call on the toll-free line? Yeah, they should be able to. Try it. The Aleutian, Aleutian Island chain only, and we'll see if a call can come through from there. I, I rather doubt it. Charles, are you there?
 
 [00:24:09] Charles Watson:  
 Oh yeah.

@@ -152,7 +152,7 @@ So that's an educated. That's actually that's an uneducated guess.
 Okay.
 
 [00:29:49] Art Bell:  
-All right. Thank you very much for the call. These were sent to me. Ah. You know, right now I don't want to say any more about it at all, other than just to leave them there for comment. First time caller line. You're on the air. Hello.
+All right. Thank you very much for the call. These were sent to me. Ah. You know, right now I don't want to say any more about it at all, other than just to leave them there for comment. First-time caller line. You're on the air. Hello.
 
 [00:30:09] Caller 4 (Rick):  
 Hi, Art. How are you? This is Rick in Seattle. Let me get my radio real quick.
@@ -1991,7 +1991,7 @@ Yeah, I understand.
 It was on the computer.
 
 [02:03:22] Art Bell:  
-Actually, if you want to know the truth, I thought it sounded weird both ways. I appreciate the call, sir, and the people do that. They take grab things off the air and then redo them. But I thought that sounded weird both ways. How about you, first time caller line? You're on the air. Hi.
+Actually, if you want to know the truth, I thought it sounded weird both ways. I appreciate the call, sir, and the people do that. They take grab things off the air and then redo them. But I thought that sounded weird both ways. How about you, first-time caller line? You're on the air. Hi.
 
 [02:03:40] Caller 20:  
 Hi, I know what that picture is on your web page.
@@ -2303,7 +2303,7 @@ I'd rather have the white trucks. Have a good night, sir.
 You too.
 
 [02:18:06] Art Bell:  
-See you later. First time caller line. You're on the air. Hello.
+See you later. First-time caller line. You're on the air. Hello.
 
 [02:18:12] Caller 25 (Kurt):  
 Oh, this is Kurt from Richland, Washington, home of the atomic bomb.
@@ -2498,7 +2498,7 @@ Thank you very much.
 Thanks, Art.
 
 [02:32:12] Art Bell:  
-Take care. I mean, what would you do with something like this? The person sent it to me two months ago, and they said, "Art, please, don't release this. I'll get fired." And he said more, and a lot more, and I just, I can't give that on the air. And I looked at them, and I thought, "Good God, these look like nuclear detonations to me." Our, or two separate photographs, two photographs of the same incident. And if that's really what it is, then this is a very, really serious thing, because that means there is a nuclear presence where there definitely ought not be, and it means we knew about it, and we know about it. And so, what are you going to do with photographs like this? The only safe thing I figured to do eventually was to post them. I gave notice on the air several times to this person outside the country that I was going to do it. Not hearing from him, I have now done it. You be the judge of what it is. And I'm sure the news of the day about India worked on my little brain before airtime to call up Keith and say, "Okay, Keith, that's it. We've Keith has had the photographs all this time." And I finally called Keith and I said, "Do it. Post them. Go ahead and post them." So that's as much of the story as I can tell. First time caller line, you're on the air. Hi.
+Take care. I mean, what would you do with something like this? The person sent it to me two months ago, and they said, "Art, please, don't release this. I'll get fired." And he said more, and a lot more, and I just, I can't give that on the air. And I looked at them, and I thought, "Good God, these look like nuclear detonations to me." Our, or two separate photographs, two photographs of the same incident. And if that's really what it is, then this is a very, really serious thing, because that means there is a nuclear presence where there definitely ought not be, and it means we knew about it, and we know about it. And so, what are you going to do with photographs like this? The only safe thing I figured to do eventually was to post them. I gave notice on the air several times to this person outside the country that I was going to do it. Not hearing from him, I have now done it. You be the judge of what it is. And I'm sure the news of the day about India worked on my little brain before airtime to call up Keith and say, "Okay, Keith, that's it. We've Keith has had the photographs all this time." And I finally called Keith and I said, "Do it. Post them. Go ahead and post them." So that's as much of the story as I can tell. First-time caller line, you're on the air. Hi.
 
 [02:33:57] Caller 27:  
 Hi. I have two things to tell you. One, we had a mutilation of a cow in northern New Mexico.

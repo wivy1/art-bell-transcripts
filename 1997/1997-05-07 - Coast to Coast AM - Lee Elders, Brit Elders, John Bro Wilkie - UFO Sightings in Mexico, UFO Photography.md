@@ -956,7 +956,7 @@ Oh, absolutely. It could make you absolutely go blind. Or it could ruin your equ
 All right, John. Listen, we're out of time. I've got to run, John. But thank you, and we'll have you on. The photographs and the video photography done by Brit and Lee Elders seem to me to be the kind of things we need if we are going to go to Washington and get a congressional hearing. This kind of evidence, at the very least, you've got some incredible videotapes, you two. How do we? How do people get them? I want to give you a chance to promo those tapes. How do they get them?
 
 [01:25:09] Lee Elders:  
-Okay, it's very simple, Art. We have a direct toll free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is 1-888-814-6494.
+Okay, it's very simple, Art. We have a direct toll-free number in the Phoenix. You can call and order the tapes through that number, Visa, Mastercard. The number is 1-888-814-6494.
 
 [01:25:29] Art Bell:  
 Is it a 24-hour number?

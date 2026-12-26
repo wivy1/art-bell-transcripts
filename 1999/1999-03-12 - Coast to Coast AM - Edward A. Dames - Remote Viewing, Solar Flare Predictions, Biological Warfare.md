@@ -1664,7 +1664,7 @@ Oh yes,
 Like that, Art. It's just like that. Only these are diaphanous light forms that are projections of something from a parsecs away. Actually, I'm not sure how far away, but we'll find out when they tell us. But it will be a true exchange instead of just us watching some amorphous light flit around the sky.
 
 [02:00:56] Art Bell:  
-Well, that'll be something, all right. First time caller line, you're on the air with Major Ed Dames. Hi.
+Well, that'll be something, all right. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:01:02] Caller 6 (Bud):  
 Yes, sir. Calling from Indianapolis, WIBC land. My name is Bud.

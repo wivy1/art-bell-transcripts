@@ -1760,7 +1760,7 @@ Interested? Curious what people think?
 Oh, of course.
 
 [02:07:28] Art Bell:  
-Yeah. Okay. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
+Yeah. Okay. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
 
 [02:07:33] Caller 1:  
 Thank you, gentlemen. Good to talk to you.
@@ -2033,7 +2033,7 @@ It looks familiar.
 Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
 
 [02:15:56] Art Bell:  
-It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
+It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:16:03] Caller 5 (Dino):  
 Hello, Art. This is Dino from Nashville.
@@ -2192,7 +2192,7 @@ It even looks like the landslide knocked down some buildings or something in the
 Yep.
 
 [02:20:25] Art Bell:  
-Okay, appreciate the call, first time caller line. You're on the air with Richard C. Hoagland and Art Bell. Hello.
+Okay, appreciate the call, first-time caller line. You're on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:20:30] Caller 9 (Sean):  
 Hello.
@@ -2288,7 +2288,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, that certainly was an interesting little random test, wasn't it? Of those who had seen the photographs, so that may encourage you. They're on Richard C. Hoagland's main site, the Phobos photographs. The new ones are on my site under Richard's name, and then the older Phobos photographs from a greater distance are on Richard's site. That new, old, new old Phobos photograph. So, pretty incredible stuff. There's no two ways about it. And as you heard, 10 or 12 people heard it and saw it exactly the same way. The question is, what do we do about it, and do we really break free of this Brookings thing that says that we'll go fairly berserk if we find out it's not all the way we thought it was.
 
 [02:32:14] Art Bell:  
-Well, all right. Open lines for the balance of the show. There is so very much to talk about. We've got this shadow government thing. I, you know, what kind of idiots? Or should I even ask that? I mean, why would they call it? Why in God's name the shadow government? Five minutes on the internet, and they would know. It's like George Bush coming out and talking about one worldism, one world governments, one world this and that, and now shadow government. Couldn't they have picked a better name? No, it's got to be the shadow government. So we've got that. We've got an entire wild week that we've had here on the air that we can talk about any of the subjects from chemtrails outward to the terrible rash that nobody can figure out that they're understating. They're very good at understating things, and they're understating this rash, stupendously. It's virtually everywhere, as far as I can see, adults as well as children. So something's going on here. You know, I know nobody has really said this yet. Maybe I shouldn't say it either. You know, and I'm so I'm not going to say this. We'll just leave it as a mystery rash for now. All right, certainly worthy of some discussion. So many things going on, and now we've got Mars on top of all that. So anything you want to do between now and the end of the program, it's all yours. First time caller line, you're on the air. Hi.
+Well, all right. Open lines for the balance of the show. There is so very much to talk about. We've got this shadow government thing. I, you know, what kind of idiots? Or should I even ask that? I mean, why would they call it? Why in God's name the shadow government? Five minutes on the internet, and they would know. It's like George Bush coming out and talking about one worldism, one world governments, one world this and that, and now shadow government. Couldn't they have picked a better name? No, it's got to be the shadow government. So we've got that. We've got an entire wild week that we've had here on the air that we can talk about any of the subjects from chemtrails outward to the terrible rash that nobody can figure out that they're understating. They're very good at understating things, and they're understating this rash, stupendously. It's virtually everywhere, as far as I can see, adults as well as children. So something's going on here. You know, I know nobody has really said this yet. Maybe I shouldn't say it either. You know, and I'm so I'm not going to say this. We'll just leave it as a mystery rash for now. All right, certainly worthy of some discussion. So many things going on, and now we've got Mars on top of all that. So anything you want to do between now and the end of the program, it's all yours. First-time caller line, you're on the air. Hi.
 
 [02:35:58] Caller 11:  
 Hello.
@@ -2582,7 +2582,7 @@ It's not just schools, though. I'm telling you, I'm getting thousands of emails.
 Yeah. I was having a theory on that. Maybe it's an antidote, almost like an antivirus for kids that are about to receive something, or you know, adults.
 
 [02:47:24] Art Bell:  
-I thought of that myself. That they might know of some sort of attack that was going to take place. Vaccination and be vaccinating people. It could be. Any of these things could be true. All right, sir. I appreciate the call. Thank you. Yeah, of course, could be true. No way of knowing. Could be something the shadow government thought up. Shadow government. I just, you know, it's beyond all reason that they would have come up with that name. Anybody trying to think of a name that would be palatable for public consumption, and who had spent even five nerdy minutes on the internet reading some of the conspiracy theory stuff that's going on, the shadow government is the very last thing they would have called it. The very last thing. There could have been ten million names before they would come up with the shadow government. That's what they came up with. First time caller line, you're on the air.
+I thought of that myself. That they might know of some sort of attack that was going to take place. Vaccination and be vaccinating people. It could be. Any of these things could be true. All right, sir. I appreciate the call. Thank you. Yeah, of course, could be true. No way of knowing. Could be something the shadow government thought up. Shadow government. I just, you know, it's beyond all reason that they would have come up with that name. Anybody trying to think of a name that would be palatable for public consumption, and who had spent even five nerdy minutes on the internet reading some of the conspiracy theory stuff that's going on, the shadow government is the very last thing they would have called it. The very last thing. There could have been ten million names before they would come up with the shadow government. That's what they came up with. First-time caller line, you're on the air.
 
 [02:48:27] Caller 15:  
 Hello.
@@ -3275,7 +3275,7 @@ Like a snake shedding his skin. That's pretty incredible, sir.
 Yeah, it is, but it worked.
 
 [03:42:00] Art Bell:  
-Well, I appreciate the hint. Thank you. Uh huh. Take care. Consult your doctors before anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First time caller line. You're on the air. Hello.
+Well, I appreciate the hint. Thank you. Uh huh. Take care. Consult your doctors before anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First-time caller line. You're on the air. Hello.
 
 [03:42:25] Caller 26:  
 Hello.

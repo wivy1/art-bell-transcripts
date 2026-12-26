@@ -1739,7 +1739,7 @@ Baloney.
 Yeah. Well, that part-that that part that they twist into their message-the fact that they're there, that they're beings, that they're out there-that's true. But this big message that they're saying that there are gods and that they're going to help us be one with God and be as God. That's the part that's complete deception.
 
 [02:22:15] Art Bell:  
-Gotcha. All right, here we go. First time caller line. You're on the air with John Milor. Hello.
+Gotcha. All right, here we go. First-time caller line. You're on the air with John Milor. Hello.
 
 [02:22:20] Caller 3:  
 Yes, sir.
@@ -2159,7 +2159,7 @@ Okay. God bless you. I'll be praying for you.
 Yeah, I need it. Thank you. Good night.
 
 [02:39:42] Art Bell:  
-This is pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about, the big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First time caller line, you're on the air. Hello.
+This is pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about, the big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First-time caller line, you're on the air. Hello.
 
 [02:42:31] Caller 7:  
 Really?
@@ -2405,7 +2405,7 @@ All right, take care.
 Thank you very much, my friend. Right.
 
 [02:51:50] Art Bell:  
-One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First time caller line, you're on the air. Hi.
+One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First-time caller line, you're on the air. Hi.
 
 [02:52:16] Caller 10 (Charlene):  
 Yes, Mr. Bell.
@@ -3041,7 +3041,7 @@ Oh, I hope so.
 You know it.
 
 [03:15:33] Art Bell:  
-I don't know how, but I hope so. Take care. First time caller line, you're on the air.
+I don't know how, but I hope so. Take care. First-time caller line, you're on the air.
 
 [03:15:38] Caller 17 (Starwalker):  
 Hello. This is Starwalker from the Land of Enchantment.

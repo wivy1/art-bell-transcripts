@@ -14,7 +14,7 @@ Hey, Art, how's it going?
 It's going fine.
 
 [00:08:54] Caller 1:  
-First time caller. I'm calling from Edmonton, Alberta.
+First-time caller. I'm calling from Edmonton, Alberta.
 
 [00:08:58] Art Bell:  
 Oh yes.
@@ -395,7 +395,7 @@ And but one of her absolute core issues from the day she became a journalist was
 That's right.
 
 [00:25:33] Stephen Bassett:  
-Pick it up. But one media picked it up. A gentleman by the name of Art Bell runs this late night show out of a small place in Pahrump, and put it up on his website. And so that article probably got about a hundred times more attention than some of those fiercely written articles that appear in the New York Times every day. And as a result, that issue did get spread far and wide. It just didn't have the imprimatur of Sam Donaldson or Cokie Roberts. And she has been getting calls ever since. She's thrilled about that. I know any journalist is wants their work to be received and wants to have an impact. But more importantly, she's giving a message to the rest of them. I'm 87 years old. I need a wheelchair to get around. I've got a bad hip that's been replaced, but I work every day. And there isn't a story that I am afraid of. No issue, no government agency, nothing.
+Pick it up. But one media picked it up. A gentleman by the name of Art Bell runs this late-night show out of a small place in Pahrump, and put it up on his website. And so that article probably got about a hundred times more attention than some of those fiercely written articles that appear in the New York Times every day. And as a result, that issue did get spread far and wide. It just didn't have the imprimatur of Sam Donaldson or Cokie Roberts. And she has been getting calls ever since. She's thrilled about that. I know any journalist is wants their work to be received and wants to have an impact. But more importantly, she's giving a message to the rest of them. I'm 87 years old. I need a wheelchair to get around. I've got a bad hip that's been replaced, but I work every day. And there isn't a story that I am afraid of. No issue, no government agency, nothing.
 
 [00:26:28] Art Bell:  
 Yeah, it's really quite true. If you look at, for example, Barry Goldwater, there is a guy. Whether you agree or disagree with him, he doesn't give a damn. He'll say exactly what he wants to say, look into what he wants to look into, and doesn't give a damn. So it seems like age is a valuable asset.
@@ -1508,7 +1508,7 @@ Oh, you are here. Okay. I would like to devote the best part of this hour to, an
 I think it's fair. I believe me, there's much more that can be said about this article, but perhaps I know save for a better time.
 
 [02:45:13] Art Bell:  
-All right. First time caller line, you're on the air with Stephen Bassett and Art Bell. Hi.
+All right. First-time caller line, you're on the air with Stephen Bassett and Art Bell. Hi.
 
 [02:45:17] Caller 3 (Rick):  
 Yes, my name is Rick, and I'm from Cookeville, Tennessee.
@@ -1979,7 +1979,7 @@ That's interesting. You would mention that because I've been tracking the Hollyw
 Oh yeah,
 
 [03:11:30] Art Bell:  
-I have no further comment. First time in Meteor City this year, folks. Yeah, first time caller line. You're on the air with Stephen Bassett and Art Bell. Hi.
+I have no further comment. First time in Meteor City this year, folks. Yeah, first-time caller line. You're on the air with Stephen Bassett and Art Bell. Hi.
 
 [03:11:38] Caller 8 (Ian):  
 Hi, this is Ian from Calaveras County, California.

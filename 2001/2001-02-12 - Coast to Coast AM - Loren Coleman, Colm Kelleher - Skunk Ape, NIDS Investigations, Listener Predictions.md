@@ -1778,7 +1778,7 @@ All right, sleepless, I'm sure, in Seattle. Thank you.
 Bye bye.
 
 [03:12:25] Art Bell:  
-Take care. First time caller line, you're on the air. Hello.
+Take care. First-time caller line, you're on the air. Hello.
 
 [03:12:30] Caller 7:  
 Oh, am I on the air right now?
@@ -2075,7 +2075,7 @@ Well, they're getting to be less of an issue, and I know that causes the Russian
 Well, that would be my prediction. I think you know if anybody's going to smuggle in like a nuclear weapon or decide to do any kind of terrorism, I think we have as much to fear from those people smuggling something into our harbor on a Chinese, you know, boat like they do refugees.
 
 [03:23:38] Art Bell:  
-It's a good point. All right, thank you very much. Ah, lots of big ships come in with cargo containers from China, lots and lots and lots and lots of them. The amount of trade we do with China is incredible. First time caller line, you're on the air. Hi,
+It's a good point. All right, thank you very much. Ah, lots of big ships come in with cargo containers from China, lots and lots and lots and lots of them. The amount of trade we do with China is incredible. First-time caller line, you're on the air. Hi,
 
 [03:23:53] Caller 11:  
 Mr. Bell.

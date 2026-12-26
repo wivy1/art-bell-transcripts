@@ -5,7 +5,7 @@
 **Topics:** Strategic Relocation, Y2K, Nuclear War  
 
 [00:00:05] Ross Mitchell:  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at 702-727-1222, and you may call Art on the Wildcard line at 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at 702-727-1222, and you may call Art on the Wildcard line at 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:00:49] Art Bell:  
 It is, and in a moment, Joel Skousen, who is a high security designer and consultant, and wrote a book called Strategic Relocation: North American Guide to Safe Places. Safe places, safe from what? And where? Well, we'll find out. We all know, I think, there's a lot coming. Now, on to something else, and that something else is Joel Skousen, who wrote Strategic Relocation: North American Guide to Safe Places. Joel, welcome to the show.
@@ -401,7 +401,7 @@ Not at all. I'm a conservative of liberty. I'm against tyranny, and that's why I
 All right, hold it right there. We'll be right back to you. My guest is Joel Skousen. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:32:41] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at 702-727-1222, and you may fax Art at 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at 702-727-1222, and you may fax Art at 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:33:19] Art Bell:  
 Once again, here I am, and again, I want to alert everybody who might be joining at this hour. In the first hour of the program, we had Peter Davenport on. He played audio tape from an airman who removed the film from a gun camera on an F-15, which had film of the object over Phoenix, two miles in size. This one's hot, folks. There's a transcript of it on my website right now, or you can hear the first hour repeated if your station does that at 3 a.m. Pacific time. You don't want to miss that. We're going to have Peter play the whole 40 minutes of that conversation in the next couple of days. My guest is Joel Skousen, and he is a high security designer slash consultant. He's here talking about a book he wrote called Strategic Relocation: North American Guide to Safe Places. Now we really got into it here in the last part of the last hour, and we're going to pick up on that again in a moment regarding Russia because he has said a couple of absolutely mind-blowing things. So we're going to cover that, but I've just got a bit more on Y2K. My guest is Joel Skousen. Welcome back, Joe. I want to read you something very quickly. The following comes from the Associated Press, the business writer through the AP. Insurance companies are asking industry regulators for permission to exclude claims from businesses on losses resulting from the year 2000 problem. Thus far, a company that represents the insurance industry to regulators has received permission. Get this: from 46 states for insurance companies to deny all such claims. Insurance companies are arguing businesses will have had plenty of warning, plenty of time to fix the Y2K technology glitch, which could cause computers to misread 2000 and blah blah blah. Power companies going off, transportation going down, all the rest of it. Why would insurance companies, if they think workarounds are going to be done, why would they be really going at getting any claims excluded if they didn't think a lot was going to happen?
@@ -665,7 +665,7 @@ Something for a relatively short period of time, and what it comes down to is, s
 That's right, and especially there's a great deal of targets now in the new list of the Russians that have to space monitoring, space warning systems, and those can hit relatively unknown places like Maui Space Warning Station and Holloman Air Force Base down in southern New Mexico, which doesn't have any other strategic targets other than the German Air Force now.
 
 [01:01:19] Art Bell:  
-All right, let's see what the audience thinks about all of this. All right. Okay, here we go. First time caller line, you're on the air with Joel Skousen and Art Bell. Hi.
+All right, let's see what the audience thinks about all of this. All right. Okay, here we go. First-time caller line, you're on the air with Joel Skousen and Art Bell. Hi.
 
 [01:01:31] Caller 1:  
 Hi, Art.
@@ -857,7 +857,7 @@ Well, Ronald Reagan. In fact, I was in Washington during Ronald Reagan's term, a
 Oh, I agree completely with that. All right, hold on. Well, folks, I think you've got the lay of the land by now. Joel Skousen is my guest, and this next hour, we're just going to lay straight into the lines, and you can lay into Joel or support him as you will. It's a kind of a live or die situation. We'll be right back.
 
 [01:11:18] Ross Mitchell:  
-With Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at 702-727-1222, and you may call Art on the Wild Card Line at 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+With Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at 702-727-1222, and you may call Art on the Wild Card Line at 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:12:01] Art Bell:  
 All right. I've got a fax here. I sent a fax, not an email, from Stan Deyo down in Australia. So important he faxed me. Gotta look that line. Anyway, we are going to do a commercial break, but I want to ask you several direct questions that simply require yes or no. Joel, Stan writes from Australia. Art, is your guest a relative of Cleon Skousen?
@@ -1499,7 +1499,7 @@ Initially, but I think the evidence I have is compelling, and my ability to expl
 All right, Joel, hold on. To get a copy of this program, folks, right now you can call 1-800-917-4278. That's 1-800-917-4278. In some markets, we'll be right back.
 
 [01:53:51] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at 702-727-1222, and you may fax Art at 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at 702-727-1222, and you may fax Art at 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:54:29] Art Bell:  
 Yeah, and here's Art with the fax. Art, in view of the information, if it's true, which wouldn't surprise me, I'm not sure if I want to be in a safe place. As a mother of seven, we've been getting ready for Y2K and other events that might be happening in the near future. This is the only one that I might consider just going out with a bang. Even if we would be in a safe place, tell me what would we have to hope for? I'm fearful of the life my children might have. My youngest is four, the oldest eighteen. Do you think you could get a copy of what Clinton said and put it on your site? It's a mother of seven, and the answer to that is it's already on the site right now. Go get it. Well, Joel, welcome back. You heard the fax I read from this lady. What do you say to somebody like that who basically is saying, "Look, here's scenario in which I don't think I'd want to live. I don't think I'd want my children to live. This is one where I might walk out and embrace it."
@@ -1895,7 +1895,7 @@ Yeah, right. I've been on a number of low priority military bases, and I don't k
 I am aware, and I have made a concerted attempt to check out as many of those reports as I can, and I frankly find that about half of them do not have any more; that they were temporarily there. There are some other assignments. I know there has been a concerted rumor mill that there is an attempt in a social unrest situation for the UN to come in and take over. It is my consensus that, in fact, that isn't any of their intent. They do not intend to occupy the U.S. Even the Russians, who are going to throw nuclear weapons here, don't intend to occupy. They simply want to remove us from the scenario as a credible force and to use that blackmail on the rest. So once again, in answer to that, I have not found that most of those sightings are, in fact, credible. Some of them are, but most of them can be explained for training exercises and for use of how should I say, enemy vehicles and their maneuvers that they use.
 
 [02:21:15] Art Bell:  
-All right. First time caller line. Good morning. You're on the air with Joel Skousen and Art Bell. Hello there. Going once.
+All right. First-time caller line. Good morning. You're on the air with Joel Skousen and Art Bell. Hello there. Going once.
 
 [02:21:23] Caller 19:  
 Turn off my radio.

@@ -2434,7 +2434,7 @@ Yeah, this is Dennis. I'm calling from Phoenix.
 Yes, Dennis.
 
 [02:17:15] Caller 23 (Dennis):  
-To 550 KFYI. Of course. I'm calling about something that I've been kind of putting together for a long time. First of all, I'm a long time listener. I've learned a heck of a lot from your show and your guests.
+To 550 KFYI. Of course. I'm calling about something that I've been kind of putting together for a long time. First of all, I'm a long-time listener. I've learned a heck of a lot from your show and your guests.
 
 [02:17:31] Art Bell:  
 So have I.

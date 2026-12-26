@@ -296,7 +296,7 @@ Sure. Of course, I mentioned way early on it's in Las Vegas, but you can check o
 Yes, and as you mentioned, we've got a link.
 
 [00:34:07] Paul H. Smith:  
-Yep. And if I can real quickly give the toll free number too. That's... a lot of people don't have access to the web.
+Yep. And if I can real quickly give the toll-free number too. That's... a lot of people don't have access to the web.
 
 [00:34:13] Art Bell:  
 Sure.
@@ -349,7 +349,7 @@ During the times you stare at the image, they will be activated, and their body 
 [00:36:56] Art Bell:  
 Aha. All right, gentlemen, hold on. We'll pick up on remote influencing when we get back after the top of the hour. And I suppose if you can remotely heal, then you can probably remotely hurt. And I would think our military would be interested in that aspect of it. What do you think? Or when it comes to a head of state, just change his mind a little bit. Well, all right.
 
-Once again, Paul H. Smith and Russell Targ. Don't forget, they're going to be part of a remote viewing seminar. I guess it is conference, actually, in Las Vegas, and you can register for this now. And I would recommend the telephone way, probably for the majority of you. It's a toll free number. It's 866-374-4782. That's 866-374-4782. And I can imagine a lot of you would find application for your lives with something like this.
+Once again, Paul H. Smith and Russell Targ. Don't forget, they're going to be part of a remote viewing seminar. I guess it is conference, actually, in Las Vegas, and you can register for this now. And I would recommend the telephone way, probably for the majority of you. It's a toll-free number. It's 866-374-4782. That's 866-374-4782. And I can imagine a lot of you would find application for your lives with something like this.
 
 Gentlemen, welcome back. We were talking about remote influencing, and most people who talk about this talk, as you did, about remote healing and the good side of it. But what I want to ask is, if it's possible to remotely heal, then why is it also equally possible to remotely hurt?
 

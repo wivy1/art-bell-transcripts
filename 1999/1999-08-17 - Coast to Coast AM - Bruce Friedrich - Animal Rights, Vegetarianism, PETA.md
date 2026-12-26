@@ -21,7 +21,7 @@ Let me talk to you about this now. It's an amazing photograph, actually. And at 
 Now listen to me-I'm telling you one of the more interesting things that you can do is to go to my website and download the SETI@home program. Team Art Bell is now 6,000 members strong. The next closest team has about 2,000 members. So we are now about- easily three times the size of the next closest competitor. This is something you download for your computer and you install it in about five minutes. Boom! It goes in like that, and it uses your computer during times when you're not. It acts exactly like a screensaver. When you go up, you know, you move the mouse, it goes away and waits until you're done. And what it does is download information from Arecibo, the world's largest radio telescope. It processes the information and sends it back to the mainframe computer. And it's something you can do to help look for ET. And so I hope as many of you as possible will go up there and get that, and then, by the way, come back and join Team Art Bell. That's my team, all of you out there, and we are now the largest in the nation. Which means to me that we just might be the ones to discover the signal, the signal. I've got a little going into the break here at the bottom of the hour. I want you to listen very carefully to this song, and tell me who it is and whether you've heard it before. It's one of those songs that's driving me absolutely out of my mind. See if you've heard this, folks. Been going through my mind all weekend long.
 
 [00:23:17] Art Bell:  
-Well, I tell you, everybody, I've really been on a music kick lately. I've been collecting the music of my youth, and having a lot of fun doing it too. And so that's some of what you're hearing. But you know this other song? It's been driving me abs- And I've got it. I mean, I played it for you, right, going into the last break. I played it for you, but I can't figure out who it is, when it was sung, or anything else. But I got my hands on it. It's driving me crazy. Please help. You know these things? They get to you. Nothing you can do. Something. Maybe it's piano. I love piano. I don't know. But this one's driving me crazy. Anyway, one of you out there, I'm sure, will be able to help out. On the first time caller line, you're on the air. Good morning.
+Well, I tell you, everybody, I've really been on a music kick lately. I've been collecting the music of my youth, and having a lot of fun doing it too. And so that's some of what you're hearing. But you know this other song? It's been driving me abs- And I've got it. I mean, I played it for you, right, going into the last break. I played it for you, but I can't figure out who it is, when it was sung, or anything else. But I got my hands on it. It's driving me crazy. Please help. You know these things? They get to you. Nothing you can do. Something. Maybe it's piano. I love piano. I don't know. But this one's driving me crazy. Anyway, one of you out there, I'm sure, will be able to help out. On the first-time caller line, you're on the air. Good morning.
 
 [00:24:22] Caller 1:  
 Hi, Art.
@@ -2647,7 +2647,7 @@ It was not tolerable. Bruce, hold on. We're at the bottom of the hour. We'll be 
 Good morning, everybody. Bruce Friedrich from PETA is here. That's People for the Ethical Treatment of Animals, but not restaurants.
 
 [02:38:07] Art Bell:  
-Here we go again with Bruce Friedrich of PETA, and we're going to go to the phones in this segment, this last half hour, and so here you are, first time caller line. You're on the air with Bruce Friedrich. Hi.
+Here we go again with Bruce Friedrich of PETA, and we're going to go to the phones in this segment, this last half hour, and so here you are, first-time caller line. You're on the air with Bruce Friedrich. Hi.
 
 [02:38:27] Caller 11 (Larry):  
 Hello.
@@ -3178,7 +3178,7 @@ I appreciate your calls.
 Well, thank you, Art.
 
 [03:05:21] Art Bell:  
-Take care. First time caller line, you're on the air. Hello.
+Take care. First-time caller line, you're on the air. Hello.
 
 [03:05:24] Caller 16:  
 Hi, Art.
@@ -3262,7 +3262,7 @@ Yes.
 And my comments coming from Alberta beef country. That if a person takes away my snakeskin boots, my leather jacket, and my Big Mac, they better start reaching for my gun, too.
 
 [03:09:16] Art Bell:  
-We didn't even cover the that aspect of it. Thank you, thank you very much. I mean, you're right. You might as well take away everything. We wear things that are made from animal skins, right? Is that wrong? No, I don't think so. It was done from the time that man, as a caveman, could go out and kill an animal and gain from it sustenance and warmth. And it was one of the very first civilized actions that we took. Wasn't it? Had to be. Animal skins have kept man warm since the very, very beginning. First time caller line, you're on the air. Hello.
+We didn't even cover the that aspect of it. Thank you, thank you very much. I mean, you're right. You might as well take away everything. We wear things that are made from animal skins, right? Is that wrong? No, I don't think so. It was done from the time that man, as a caveman, could go out and kill an animal and gain from it sustenance and warmth. And it was one of the very first civilized actions that we took. Wasn't it? Had to be. Animal skins have kept man warm since the very, very beginning. First-time caller line, you're on the air. Hello.
 
 [03:10:02] Caller 18:  
 Hello. Is this Art Bell?

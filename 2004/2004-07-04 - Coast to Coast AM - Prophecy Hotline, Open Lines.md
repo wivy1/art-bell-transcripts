@@ -76,7 +76,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 How cool would it be if you could take two news stories and put them together? For example, you heard about the man who was going to go on the killing spree, right? He had his car all packed with guns. He was on his way to a killing spree, and well, what if you took that story and put it together with the lady who had the blue frog? Now, what if the man on his way to the killing spree had been talked out of it by the loving blue frog? Oh, baby, then you'd have a story. On the rare chance that you just tuned in, but it does happen. You know. People get done with fireworks and boom, they turn the radio on. We're looking for gifted prophets. That's right, the truly talented of you out there, who are prepared to make a prediction of something that's going to happen very soon, a large event, one that will take everybody's breath away, perhaps, and everybody will say, "Oh my God, that was predicted on Coast to Coast AM." Remember, something of that magnitude. So, with that in mind, let us continue. Open lines. So, anything you want to talk about? Wildcard line. You're on the air. Hello.
 
 [00:24:33] Caller 2:  
-Yes. Hi, Art. Long time listener.
+Yes. Hi, Art. Long-time listener.
 
 [00:24:36] Art Bell:  
 Well, howdy.

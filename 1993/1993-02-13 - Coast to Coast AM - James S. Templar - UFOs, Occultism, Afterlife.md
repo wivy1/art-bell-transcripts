@@ -3151,7 +3151,7 @@ Two weeks later, I had a dream about her breed and a puppy, and I'd never seen o
 Yes.
 
 [02:53:37] Caller 61:  
-And through long distance phone calls to the association for her breed, I located one, got one, and the strangest thing, she does really unusual things that the other one that was poisoned did.
+And through long-distance phone calls to the association for her breed, I located one, got one, and the strangest thing, she does really unusual things that the other one that was poisoned did.
 
 [02:53:51] Art Bell:  
 Yeah, but at the very least, the same thing has not happened, has it, ma'am?

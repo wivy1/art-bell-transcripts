@@ -2096,7 +2096,7 @@ And so you packed your bags and got on a airplane and beat it out. I guess
 I got out of Dodge.
 
 [02:21:30] Art Bell:  
-Uh huh. Wise. All right. Well, I have a million questions. I can go on all night, but if I don't answer phones, they get angry. So let me do some of that. First time caller line. You're on the air with Seth Shostak.
+Uh huh. Wise. All right. Well, I have a million questions. I can go on all night, but if I don't answer phones, they get angry. So let me do some of that. First-time caller line. You're on the air with Seth Shostak.
 
 [02:21:41] Art Bell:  
 Hi.

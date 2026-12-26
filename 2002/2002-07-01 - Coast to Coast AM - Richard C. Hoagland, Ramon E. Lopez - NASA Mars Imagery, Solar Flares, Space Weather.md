@@ -1595,7 +1595,7 @@ Uh huh. Okay. Let
 The internet is like a cockroach; you can't kill it.
 
 [02:11:50] Art Bell:  
-All right. Yeah, we might all be gone, the humans, but the internet will still be there. First time caller line, you're on the air with Dr. Lopez. Hello.
+All right. Yeah, we might all be gone, the humans, but the internet will still be there. First-time caller line, you're on the air with Dr. Lopez. Hello.
 
 [02:11:56] Caller 1 (Gil):  
 Yeah, this is Gil in Lockhart, Texas. Get you on KLBJ and out of Austin.

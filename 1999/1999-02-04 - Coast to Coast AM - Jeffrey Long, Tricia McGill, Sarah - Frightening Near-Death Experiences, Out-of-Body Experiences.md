@@ -8,7 +8,7 @@
 Neil Diamond, where are my pictures? God, I love this song. Good morning, everybody. Welcome in.
 
 [00:00:47] Ross Mitchell (recording):  
-From the Kingdom of Nye. This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye. This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:01:42] Art Bell:  
 All right, here we go. We have talked on this program many, many times about near death. As a matter of fact, I've got my very good friend Dannion Brinkley scheduled to do a show here next week. And he's had some very interesting NDEs. One thing that is not talked about, we'll talk about why that is, are the other ones, the ones that don't have the white light. The ones that don't have the relatives and friends beckoning you on to heaven's gate. No, there are negative NDEs, but the thing about them is people don't talk about them. I mean, it's you know it's easier to talk about seeing a flying disc than it is to talk about having gone to hell and back. Something you just wouldn't talk about, so you don't hear a lot about it. Here to talk about it tonight, I've got Dr. Jeff Long, who is a physician who specializes in radiation oncology, the use of radiation to treat cancer. He developed the website devoted to NDE at `www.nderf.org`. And we've got a link to that on the website now. He serves on the board of directors of the International Association for Near Death Studies, serves as chairman of the research committee of IANDS, has a special interest in the topic of frightening near death experiences as a result of his own, and he's coming out of the closet this morning on this one. He's going to share an astonishing and frightening experience that he had. He said maybe you could call the show the horror and the hope, frightening NDE experiences. And I will serve up this word of hope to you because what you're going to hear is pretty scary. All right. They would like for me to strongly urge all of you to remain tuned in for the duration of the program. In other words, you don't want to miss the message of hope that is the end result of what happened, at least in Dr. Long's case.
@@ -997,7 +997,7 @@ You looked at it and said, "Wow. Enough of this place."
 All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown 60 feet by an automobile.
 
 [01:00:25] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:01:04] Art Bell:  
 This certainly is a place where you hear things you don't hear anywhere else at all. There are times when my own program scares me. This is one of those times. We'll get back to Sarah in a moment. Back now, Doctor Jeff Long is here and Tricia McGill is here as well. But we're speaking now with Sarah, and I have never in all.
@@ -1684,7 +1684,7 @@ Yeah, it is.
 People that have had multiple near-death experiences, and we've encountered a number of their stories. Often seem to go through a series of growth as they go through each experience. They seem to have, if you will, more and more of a positive experience, more and more of an understanding, and it seems to be part of the whole growth that we go through. It's very interesting. I'm sure this gentleman's encountered the same thing with his experiences.
 
 [01:50:36] Art Bell:  
-Okay, first time caller line. You're on the air with Doctors Jeff Long and Tricia McGill. Hi.
+Okay, first-time caller line. You're on the air with Doctors Jeff Long and Tricia McGill. Hi.
 
 [01:50:42] Caller 2:  
 Yes, hi, Art.
@@ -2075,7 +2075,7 @@ Oh, he changed really fast.
 All right, Tricia, we've got a break here at the bottom of the hour. Wow. Well, this is a night I'll not forget for a while. Again, to get a copy of this program, please, folks, don't email me. The number is 1-800-917-4278. Don't fax me. If you want a copy of the program? It's 1-800-917-4278.
 
 [02:22:29] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:23:18] Art Bell:  
 We go again. Welcome back, you two.
@@ -2324,7 +2324,7 @@ All right, we'll try and get him back here.
 Yeah, if you can call him.
 
 [02:33:48] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:33:52] Caller 6:  
 Hi.

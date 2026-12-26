@@ -187,7 +187,7 @@ Yeah, I'm sure that'd be good diggings for them.
 Yeah.
 
 [00:31:47] Art Bell:  
-All right. I appreciate the call. Thank you very much. Well, as much recording as goes on on my program and Whitley's and many others, I suppose, from time to time, particularly with the topics we cover, one might expect an occasional odd transmission in the middle of all of it. First time caller line, you're on the air. Hello,
+All right. I appreciate the call. Thank you very much. Well, as much recording as goes on on my program and Whitley's and many others, I suppose, from time to time, particularly with the topics we cover, one might expect an occasional odd transmission in the middle of all of it. First-time caller line, you're on the air. Hello,
 
 [00:32:15] Caller 4:  
 Hello.
@@ -1729,7 +1729,7 @@ Habit is it? Is that how you would now describe it? A habit?
 No, it's a it's really serious research, and we would love to have the opportunity to go to some locations around the world that have reported haunting activity, some of the most haunted ones that are known. But since we are funding ourselves, we probably will not ever have a chance to. But you know, it's a serious research for us, and we put in as much time into this as we do our regular jobs.
 
 [02:11:24] Art Bell:  
-I believe me, I understand. If not more, no doubt, because I'm sure you do it on weekends too. All right, I'd like to go to the phones. We haven't had a chance to allow enough people to ask you enough questions about all of this. It is fascinating work or hobby. First time caller on the line. You're on the air with Brendan Cook and Barbara McBeath. Hi.
+I believe me, I understand. If not more, no doubt, because I'm sure you do it on weekends too. All right, I'd like to go to the phones. We haven't had a chance to allow enough people to ask you enough questions about all of this. It is fascinating work or hobby. First-time caller on the line. You're on the air with Brendan Cook and Barbara McBeath. Hi.
 
 [02:11:43] Caller 7:  
 Hi. How you doing?
@@ -2020,7 +2020,7 @@ Interesting, because there's a lot of bad language over here.
 Yes, and in fact, one the chorus of voices I could hear swearing in that one.
 
 [02:24:42] Art Bell:  
-Oh, really? Glad you didn't point that out to me earlier. Okay, first time caller line, you're on the air with the GIS group. Hi,
+Oh, really? Glad you didn't point that out to me earlier. Okay, first-time caller line, you're on the air with the GIS group. Hi,
 
 [02:24:52] Caller 11 (Angela):  
 Hi. This is Angela calling from San Diego, California.
@@ -2086,7 +2086,7 @@ Would you like to?
 Yes, yeah, yeah. We definitely would. It's something that we're more than open to.
 
 [02:32:24] Art Bell:  
-Okay, it would be interesting to see what they would conclude. First time caller line, you're on the air with the GIS folks. Hello.
+Okay, it would be interesting to see what they would conclude. First-time caller line, you're on the air with the GIS folks. Hello.
 
 [02:32:32] Caller 12:  
 Aloha from the island of Hawaii.
@@ -2266,7 +2266,7 @@ So then, do you realize the value that seven or ten seconds would have between r
 Oh yes.
 
 [02:43:36] Art Bell:  
-Oh my God. All right, first time caller line. You're on the air with the GIS Group. Hello.
+Oh my God. All right, first-time caller line. You're on the air with the GIS Group. Hello.
 
 [02:43:43] Caller 16 (Hannah):  
 Hi, my name's Hannah. I'm calling from Minneapolis.

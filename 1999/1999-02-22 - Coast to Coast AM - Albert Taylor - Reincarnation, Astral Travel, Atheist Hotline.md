@@ -709,7 +709,7 @@ Right. It is definitely shed. I don't know anybody. I'm not saying there isn't a
 Hey, you know what I think I'll do? I think I'll open an atheist line. Hold on, Albert. Let's open an atheist line, shall we? Right after the news. I'm going to open a line for atheists. That'll be an interesting conversation. Listen. This is for Albert Taylor and you.
 
 [00:44:33] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:45:11] Art Bell:  
 Wonder if they'd let me wear my skull and crossbones on Larry King. I bet they wouldn't. I'll be on Larry King Live March 5th, Friday. Albert Taylor is here, and we're going to do something a little different this morning, just for fun. My kind of fun, I guess. I would like-I'm going to open an atheist line. You know, I've had clergymen on before, people of the cloth, men of the cloth, and I've had atheists on with them, but Albert Taylor is a spiritualist. I don't think you'd call him a person of the cloth. He's a spiritualist. He wrote Soul Traveler, and he thinks we have a soul, and moreover, he knows that we can travel with that soul, and that we have an eternal soul, and that near death is but a taste of after death, meaning there is eternal life. And so, it struck me as kind of interesting as I sat here and thought about it to get some atheists on the line. Therefore, a call now goes out to atheists only. Everybody else, in fact, on all lines, just hang up, hang your phone up, stop calling, stop trying to get through, stop. And I'm going to open all my lines for atheists, and I'm going to talk to them and let Al Taylor talk to them, and just sort of curious what would come out of a couple of conversations like that. So, all lines are hereby closed for any anything and everything except atheists. Atheists only for the next little while. I don't know why I think this will be intriguing, but I think it'll be intriguing. So, whatever line you're able to get through on, if you are a true atheist, pick up the phone and call me. Al Taylor, we'll be right back.
@@ -1234,7 +1234,7 @@ But they probably went wobbling home on their bikes.
 They went. They went away with that permanent puzzled look.
 
 [00:59:56] Art Bell:  
-All right, first time caller line. You're on the air with Albert Taylor. Hi.
+All right, first-time caller line. You're on the air with Albert Taylor. Hi.
 
 [01:00:01] Caller 3 (Tina):  
 Hi. It's really nice to speak to you finally. It's a pleasure.
@@ -1387,7 +1387,7 @@ You can't do that.
 If you believe in reincarnation, the past life review is very instrumental in helping you pick out the next life.
 
 [01:09:20] Art Bell:  
-All right. Well, here's some people who don't believe in that kind of stuff. A first time caller line. You're on the air with Al Taylor. Hi.
+All right. Well, here's some people who don't believe in that kind of stuff. A first-time caller line. You're on the air with Al Taylor. Hi.
 
 [01:09:26] Caller 4 (William):  
 Hello.
@@ -2095,7 +2095,7 @@ I know it. I'm really in a skeptical mood tonight for some reason. Now, here's s
 Yeah, you know, I if I can understand his skepticism, like because the experience is the to me that's all that's going to do it for me. It doesn't matter what you say, Art. How many books I read or any of that. I would always have that doubt in the back of my mind if I hadn't had the experiences. The thing about it is that I, you know, I get a lot of letters where people are saying I haven't had the experience. I'm trying this. I'm trying to get the vibration going, and it drops off. Well, the big thing that I'm telling all these that I'd like to tell all these people is release that that wanting to control and just try to let it happen naturally and let it go. For this individual that's talking, he I'm sure Bill gave him a wonderful foundation to work on. The key here now is relaxation and clearing the mind.
 
 [01:52:35] Art Bell:  
-All right. First time caller line, you're on the air with Al Taylor and Art Bell. Top of the morning. Hello.
+All right. First-time caller line, you're on the air with Al Taylor and Art Bell. Top of the morning. Hello.
 
 [01:52:42] Caller 8:  
 Hello. Hi, Art. How are you?
@@ -2233,7 +2233,7 @@ Well, I'll sure vouch for it. I mean, OBEs are absolutely real. Whatever they ar
 Great, wonderful. Thank you, Art, for the endorsement.
 
 [02:01:32] Art Bell:  
-Yeah, you bet. First time caller line. You're on the air with Al Taylor and Art Bell. Good morning.
+Yeah, you bet. First-time caller line. You're on the air with Al Taylor and Art Bell. Good morning.
 
 [02:01:36] Caller 10:  
 Hi, Al. Hi, Art.
@@ -2311,7 +2311,7 @@ I would love to hang in there.
 All right, then hanging in is what you're going to do. Stay right there, Albert. Albert Taylor is my guest. I'm Art Bell, and I do have one quick call I'm going to make. Someone down near Kingsville, Texas. Something weird's going down in Texas. This is Coast to Coast AM. Don't touch that dial.
 
 [02:06:31] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:07:24] Art Bell:  
 That my friend is E.L.O. phased. Just something about it that I love. Well, all right. When I did the first hour of the show tonight, I read you this in part. Art, you need to know about the black helicopters and the no insignia Delta Force troops terrorizing citizens here in Texas. That'll get your attention. There is a nationwide news blackout of the real facts. The black helicopters with no insignia swoop into Texas towns and cities, disgorging shock troops wearing black uniforms with no markings and black ski masks. They use live ammunition. What? Yes, live ammunition. As the helicopters drop into inhabited population centers at below building top level. Loudspeakers blare out their training scenario. Martial law. It's quote here. Quote: Martial law has been instituted. Citizens are barricaded in the building and refusing to surrender their weapons. Disarm them or shoot kill. End quote. Art, I swear to you that three days ago, all this took place in Kingsville, Texas, next to a nursing home, and only the police chief was forewarned. Not even the fire chief knew what was coming. They accidentally started a fire. It burned out a police building. They accidentally cut power lines. This same event has taken place in Texas towns with no warning or permission. They completely terrorized these people. This is open intimidation of the populace by the federal government using paramilitary forces. And here's somebody who used to live in Kingsville, Texas. If you wish, you can give your name, Jim. You want to leave it at that, Jim, or you want to give your name? Hello, Jim. There you are.
@@ -2455,7 +2455,7 @@ Yeah.
 Oh, I you know, there are drugs that will initiate or assist in having an altered state of consciousness experience, or it could be an body. There are some that will inhibit. So yes, it is very possible to do that. I don't recommend it at all, but yes, it probably is valid. But I would say that if you go into the state with any kind of drug that's going to alter your perception, other than being naturally in the experience, then you may not have a true uncontaminated experience, and you may not be able to filter out all the stuff that I talked about earlier that you create yourself.
 
 [02:16:59] Art Bell:  
-Sure. All right. First time caller line. You're on the air with Al Taylor. Hi.
+Sure. All right. First-time caller line. You're on the air with Al Taylor. Hi.
 
 [02:17:03] Caller 12 (Dave):  
 Hi. Good morning, Art.
@@ -3022,7 +3022,7 @@ Sewage was horrible.
 Oh, that is horrible.
 
 [02:38:24] Art Bell:  
-God, there's parts of it I can't even tell. First time caller line, you're on the air with Albert Taylor. Hello.
+God, there's parts of it I can't even tell. First-time caller line, you're on the air with Albert Taylor. Hello.
 
 [02:38:31] Caller 16 (Ron):  
 Yes, this is Ron from Montana.

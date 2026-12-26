@@ -704,7 +704,7 @@ It is, and this is Area 2000. Good evening. I'm Art Bell. My guest is Chad Deetk
 
 In the metropolitan area of Las Vegas, the number is 383-8255 or 8255. Toll free outside the state is 1-800-338-8255. The wildcard direct dial lines are area code 702-385-7214. And finally, if you have never called the program at all, use this line, the first-time caller line at area code 702-385-7213, 7213.
 
-With all the long distance lines, please allow them to ring until they're answered. We'll come to you as soon as we can. If you're disconnected, pick it up and try again.
+With all the long-distance lines, please allow them to ring until they're answered. We'll come to you as soon as we can. If you're disconnected, pick it up and try again.
 
 Chad, are you there?
 

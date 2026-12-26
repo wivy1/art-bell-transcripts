@@ -804,7 +804,7 @@ They like to hear about some poor slug who got his head chopped off by something
 Right.
 
 [00:54:47] Art Bell:  
-And if you really encountered one of these things, I think it wouldn't be as much fun as you think it might be. Now, now for you it might because of course you know that's your bread and butter so to speak. But for the average guy or gal, no, no, no fun. Okay, there's a million people want to talk to you. People love this topic, so let's see what we've got here. First time caller line. You're on the air with Loren Coleman.
+And if you really encountered one of these things, I think it wouldn't be as much fun as you think it might be. Now, now for you it might because of course you know that's your bread and butter so to speak. But for the average guy or gal, no, no, no fun. Okay, there's a million people want to talk to you. People love this topic, so let's see what we've got here. First-time caller line. You're on the air with Loren Coleman.
 
 [00:55:12] Caller 1 (Fran):  
 Good evening, Art. Good evening, Loren.
@@ -1148,7 +1148,7 @@ Yeah, there's a very good point. In other words, what evidence has been gathered
 Not really, too much. I think that if the you know the government's not too interested in this subject yet. I think if it blossoms into a real discovery, I think you're going to see a lot of governmental bodies around, especially if it's on forest land or national parks or something like that, and or which you'll you hear the inkling of them being seen near atomic plants or things like that, where there's kind of green belts around them, or you know, if one shows up in Area 51, I don't know. You know, you're going to have the government involved, but it's right now they're not really too interested that we're know that we know about.
 
 [01:18:10] Art Bell:  
-All right, first time caller line, you're on the air with Loren Coleman. Hi,
+All right, first-time caller line, you're on the air with Loren Coleman. Hi,
 
 [01:18:14] Caller 7 (Chansky):  
 Hello, hi, hi. My name's Dr. Chansky from New Jersey. I was wondering on the subject of evolution, Dr. Coleman. If you're familiar with the work of Dr. Michael Behe, and he wrote a popular book, Darwin's Black Box, where he points out that
@@ -1280,7 +1280,7 @@ Oh man, this thing was gigantic. If I had hit it, I would have been dead.
 Yeah.
 
 [01:25:47] Art Bell:  
-First time caller line, you're on the air with Loren Coleman. Good morning.
+First-time caller line, you're on the air with Loren Coleman. Good morning.
 
 [01:25:51] Caller 10 (Brian):  
 Oh, hello. Let me turn the radio down.

@@ -140,7 +140,7 @@ That's what we're all about, right here, serious thoughts. Thank you very much. 
 Radio. It happens in the middle of the night. That would be us. Good morning, everybody. It's great to be here. And in a moment, we will continue with open lines. Anything you want to discuss? Waylon Jennings, certainly on my mind.
 
 [00:22:03] Art Bell:  
-All right, somebody asked, and I would like to confirm for you that Eric Burdon of the Animals, Eric Burdon, is going to be here on the 21st. He is booked for the 21st, and I'll give you a little hint. We're working pretty hard, or as hard as we can, on Cat Stevens too. I'd like to have Cat Stevens on. He's got a lot of interesting views, and I've always been a really big fan of his music. So a couple people that are in the music world that we're thinking about having. Well, one we are going to have on for sure, Eric Burdon. Boy, does he have a lot to say about Jimi Hendrix. Then Cat Stevens, maybe. So that's kind of a little bit of what we're working on right now. First time caller line, you are on the air. Hello.
+All right, somebody asked, and I would like to confirm for you that Eric Burdon of the Animals, Eric Burdon, is going to be here on the 21st. He is booked for the 21st, and I'll give you a little hint. We're working pretty hard, or as hard as we can, on Cat Stevens too. I'd like to have Cat Stevens on. He's got a lot of interesting views, and I've always been a really big fan of his music. So a couple people that are in the music world that we're thinking about having. Well, one we are going to have on for sure, Eric Burdon. Boy, does he have a lot to say about Jimi Hendrix. Then Cat Stevens, maybe. So that's kind of a little bit of what we're working on right now. First-time caller line, you are on the air. Hello.
 
 [00:22:49] Caller 3 (Ruthanna):  
 Yes. Hi. This is Ruthanna from Atlanta, Georgia.
@@ -374,7 +374,7 @@ Well, a little diffusion maybe, but not you. You have no working system to carry
 Well, you see, the brain can live on after death.
 
 [00:32:37] Art Bell:  
-I know. I've been worried about that for some time myself. Actually, thank you very much. Have a good morning. Yeah, wouldn't it be awful if the brain, in fact, did live on for some time after the body dies? Days, weeks, even months. Bad thought. First time caller line. You're on the air. Hello.
+I know. I've been worried about that for some time myself. Actually, thank you very much. Have a good morning. Yeah, wouldn't it be awful if the brain, in fact, did live on for some time after the body dies? Days, weeks, even months. Bad thought. First-time caller line. You're on the air. Hello.
 
 [00:33:02] Caller 6:  
 Hi, Art. First of all, I want to send my condolences to the Jennings family.
@@ -1907,7 +1907,7 @@ All right, back now to Michael C. Luckman. And Michael, if you're ready, I've go
 Absolutely ready.
 
 [02:12:12] Art Bell:  
-Here they come. Let's see what happens. First time caller, you're on the air with Michael Luckman. Hi.
+Here they come. Let's see what happens. First-time caller, you're on the air with Michael Luckman. Hi.
 
 [02:12:18] Caller 10:  
 Hi. How are you?
@@ -2138,7 +2138,7 @@ That's a totally new one on me. Let's see, about a third the mass, you say, whic
 Perhaps what we see on Mars is part of that same civilization on Earth that built our pyramids here.
 
 [02:23:42] Art Bell:  
-Ah, not bad, not bad. I think it would have to go back a lot further than that, but still, not bad, sir. Not bad at all. All right, thank you, Michael. Michael C. Luckman is up for you next on the first time caller line. Hello.
+Ah, not bad, not bad. I think it would have to go back a lot further than that, but still, not bad, sir. Not bad at all. All right, thank you, Michael. Michael C. Luckman is up for you next on the first-time caller line. Hello.
 
 [02:23:59] Caller 14:  
 Yeah, since we've put a dune buggy up there on the moon, right? How come we haven't built a split level or the carport to park that sucker in? It seems like the American thing to do to me.
@@ -2210,7 +2210,7 @@ Doing all right, huh?
 Sure.
 
 [02:29:58] Art Bell:  
-All right, here we go. First time caller line, you're on the air with Michael C. Luckman. Hi.
+All right, here we go. First-time caller line, you're on the air with Michael C. Luckman. Hi.
 
 [02:30:02] Caller 15 (Julie):  
 Oh, hi. This is Julie from Philadelphia.
@@ -2306,7 +2306,7 @@ Yeah. So, boiling pits of sewage await. West of the Rockies, you're on the air w
 Hi guys. Hi. Hi. I was wondering about a if there's any way we might be able to tell the age sometime because the mist of Atlantis.
 
 [02:34:33] Art Bell:  
-Oh, whoever it was, we just lost him. Sorry about that. His phone just disconnected. First time caller line, you're on the air. Hello.
+Oh, whoever it was, we just lost him. Sorry about that. His phone just disconnected. First-time caller line, you're on the air. Hello.
 
 [02:34:39] Caller 18 (Rachel):  
 Hello.
@@ -2357,7 +2357,7 @@ Is Michael there?
 Yes, I'm here.
 
 [02:35:05] Caller 18 (Rachel):  
-Okay, you're there too. Okay, this is a first time caller, so I can't tell. Ah, yes, this is Rachel from North Carolina. Actually, I was able to get through after you mentioned the story about the white plane, a low-flying white plane. Yes. Yeah, maybe you can talk about that later. I'd like to hear about that.
+Okay, you're there too. Okay, this is a first-time caller, so I can't tell. Ah, yes, this is Rachel from North Carolina. Actually, I was able to get through after you mentioned the story about the white plane, a low-flying white plane. Yes. Yeah, maybe you can talk about that later. I'd like to hear about that.
 
 [02:35:20] Michael C. Luckman:  
 Yeah,
@@ -2438,7 +2438,7 @@ All right, thank you very much. So you see, Michael, as you listen to the variet
 Yeah, I just well, that may be, that may be, but I think what we will hear about it, and I think that you know, while it might be very upsetting to some people, the fact of the matter is, is that a lot of people like you and I hopefully would welcome this and would be very excited about it.
 
 [02:39:43] Art Bell:  
-I welcome the truth. Yes, whatever it is. Right. First time caller line, you're on the air with Michael C. Luckman. Hi.
+I welcome the truth. Yes, whatever it is. Right. First-time caller line, you're on the air with Michael C. Luckman. Hi.
 
 [02:39:51] Caller 21:  
 Hi. Hello.
@@ -2591,7 +2591,7 @@ What would that be?
 Well, well, if you're familiar with the genealogy in the Bible of Genesis about Noah and the flood, I kind there's a possibility that God could have created two human races, one on Earth, one on Mars. And what happened was that later on, man fell into sin and became unfaithful to God, and what and the difference between Mars and Earth is that on Earth only eight people were still faithful to God, and that was Noah and his family. But on Mars, and this is the difference, there was nobody left who was faithful to God. So God wiped them out.
 
 [02:44:34] Art Bell:  
-Well, sir, your theory is as good as anybody else's. Thank you very much. That's as good a theory as anybody's right now. Really? The fact of the matter is, we don't know. We just have we have these pictures, and they do demand some sort of explanation. There's no question about it. First time caller line, you're on the air with Michael C. Luckman. Hello.
+Well, sir, your theory is as good as anybody else's. Thank you very much. That's as good a theory as anybody's right now. Really? The fact of the matter is, we don't know. We just have we have these pictures, and they do demand some sort of explanation. There's no question about it. First-time caller line, you're on the air with Michael C. Luckman. Hello.
 
 [02:44:54] Caller 25:  
 Good morning, Art, from the Low Desert.

@@ -479,7 +479,7 @@ No, I just got another one, which is kind of funny. No, I did not get the one th
 All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Morton. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening to the still independent CBC Radio Network.
 
 [00:44:33] Unknown Speaker 3 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222 and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222 and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:45:42] Unknown Speaker 2 (recording):  
 AM fifteen hundred KSTP.
@@ -731,7 +731,7 @@ All right, hold that. Hold that thought because we're at the bottom of the hour.
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:52] Art Bell (recording):  
-This is Art Bell. Join me at two a.m. for a very different kind of talk show. We talk about the unusual, bizarre, controversial, and you're invited to join. If you're tired of the same old political banter and mindless chatter that clutters the late night airwaves, then tune in for a listening experience that's right out of this world. It's called Coast to Coast AM with Art Bell. Late nights.
+This is Art Bell. Join me at two a.m. for a very different kind of talk show. We talk about the unusual, bizarre, controversial, and you're invited to join. If you're tired of the same old political banter and mindless chatter that clutters the late-night airwaves, then tune in for a listening experience that's right out of this world. It's called Coast to Coast AM with Art Bell. Late nights.
 
 [01:06:26] Unknown Speaker 4 (recording):  
 This weekend on Dreamland, Paul Prather, author of *Modern-Day Miracles*. Don't you dare miss it.

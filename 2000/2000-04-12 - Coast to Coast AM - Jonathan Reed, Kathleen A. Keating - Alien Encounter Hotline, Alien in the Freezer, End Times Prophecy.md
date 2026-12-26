@@ -521,7 +521,7 @@ Thank you. Good night.
 Take care.
 
 [00:27:03] Art Bell:  
-Good night, doctor. Doctor Jonathan Reed, with probably the most controversial contact case in years and years and years. Still on the move. That's got to be a rough life. First time caller line. You're on the air. Hi.
+Good night, doctor. Doctor Jonathan Reed, with probably the most controversial contact case in years and years and years. Still on the move. That's got to be a rough life. First-time caller line. You're on the air. Hi.
 
 [00:27:20] Caller 3:  
 Hi, Art.
@@ -2384,7 +2384,7 @@ He hung up.
 Yeah.
 
 [02:22:49] Art Bell:  
-Or hung himself up. I don't know. First time caller line. You're on air with Kathleen Keating.
+Or hung himself up. I don't know. First-time caller line. You're on air with Kathleen Keating.
 
 [02:22:54] Caller 13 (John):  
 Hi. Hi, Art. Kathleen, how you doing?
@@ -2507,7 +2507,7 @@ All right, is your site up and cranking away?
 It is `finalwarningthebook.com`.
 
 [02:31:10] Art Bell:  
-All right, very good. Here we go. First time caller line. You're on the air with Kathleen Keating. Hi.
+All right, very good. Here we go. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:31:15] Caller 15 (Kevin):  
 Hi.
@@ -2771,7 +2771,7 @@ Regression hypnotherapy has turned up some astounding things. I mean, people hav
 You have to be very careful, and I'm sure Malachi has mentioned this. That you cannot open a door to another level because the spirits do have knowledge, and they're not always good spirits that fill you with that knowledge for you to regurgitate.
 
 [02:41:40] Art Bell:  
-All right. First time caller line. You're on the air with Kathleen Keating. Hi.
+All right. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:41:45] Caller 19 (Ross):  
 Hello, Art.

@@ -206,7 +206,7 @@ I know because it doesn't really pin it down to anything. And the trouble is, it
 Gotta have its own name, trust me. Right, Doctor, hold on. We'll be right back from the High Desert. I'm Art Bell.
 
 [00:10:22] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
 
 [00:10:58] Art Bell:  
 That's interesting. People say, well, who cares? You know, if there were people here long, long ago, well, who cares? What difference does it make? Oh, well, it makes a lot of difference, and I understand that a program and a suggestion like this raises a lot of hackles, makes a lot of people angry because it steps on a lot of archaeological, religious and social toes of all kinds. So it drives people absolutely bananas. But I just don't see how we can properly evaluate our present situation and our likely future unless we understand what's happened in the past. Now once again, Doctor Greg Little. Doctor Little, talk to me about genetics. I want to understand how genetics would prove or disprove or help or whatever, you know, proving what Cayce said about ancient America and ancient Americans and that all we've known it just isn't true. What does genetics tell us and how?
@@ -458,7 +458,7 @@ That's right. They believed they could communicate with the spirit world and God
 Boy, you want to be sure and catch the right tunnel direction in that one. We'll get back to Dr. Greg Little shortly. I've got some crystals. I don't think I have any Life Savers, though. Some of you might give that a try. Let me know how it works. I don't know if I'd like that. You know, if you've got cavities, you don't want to think about electrical sparks in there, very deeply. But I'd like to give that. Some of you out there try and let me know. We'll be right back.
 
 [00:31:06] Ross Mitchell:  
-Of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:31:39] Art Bell:  
 Certainly is. Good morning. You're not going to believe what I just did, but I did it. Again, we're welcoming WCOA in Pensacola, Florida, 1370 on the dial to the network. We're also welcoming live XM Radio to the network as of tonight. Live, live, live on the Ask Channel. Well, I just went into my bedroom, our bedroom, and we have been blessed with people who have given us crystals over the years, and my wife has always had crystals, and so I had a couple big chunks of raw crystal and took it into a dark room. And even lightly striking them together produces a really, really good spark. And it also produces a kind of undefined light, a light that goes beyond the spark. I mean, these are serious sparks, really serious sparks, and serious lights. It's really very, very cool. So if you're blessed to have crystal around, give it a try yourself. That's definitely seriously electrical, no question about that. But then there's something else too. There's another. There's another kind of light with the light of the crystal. Now it's hard to define because you think you're seeing a reflection of all the sparks that are going off, but there's another kind of light there. I'm telling you, oh, that's really wild stuff. We'll be right back.
@@ -688,10 +688,10 @@ Yeah, I know, but I don't generally hear from them. They don't. They, I don't ge
 All right, hold tight. Actually, it would be interesting to understand what your vision of those two locations would be. I'm always interested in what people think about that. I've had my own thoughts about it. Heaven, hell, what would they be? No single thing. There couldn't be any single thing. They have to be as individual as all of you little snowflakes out there, right? I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:50:35] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:07] Art Bell:  
-Why should we be interested in all this? Well, because it's our history, your history, my history. If it's all true, it's our history, and I would say it's something we ought to know about. What do you think? Once again, Doctor Greg Little. And Dr. Little, I should take a moment out and at least promo your book, which is called Mound Builders: Edgar Cayce's Forgotten History of Ancient America. And is the book available? I know it's available, obviously from A.R.E., and I've got a toll free number here, which is 1-800-723-1112. That's easy number 1-800-723-1112.
+Why should we be interested in all this? Well, because it's our history, your history, my history. If it's all true, it's our history, and I would say it's something we ought to know about. What do you think? Once again, Doctor Greg Little. And Dr. Little, I should take a moment out and at least promo your book, which is called Mound Builders: Edgar Cayce's Forgotten History of Ancient America. And is the book available? I know it's available, obviously from A.R.E., and I've got a toll-free number here, which is 1-800-723-1112. That's easy number 1-800-723-1112.
 
 [00:52:13] Gregory Little:  
 I'd like to add there that they are only open during normal business hours.
@@ -1018,7 +1018,7 @@ A boss? Maybe at one end of the. I think they're being pulled by one end of the 
 All right. Hold on, doctor. So, so close. And it's that little inch of difference between the good doctor here in fundamentalist. Really interesting. Being pulled to the other boss. Well, no. But being pulled by one side. Well, who's directing that side anyway? Not a big difference here. Not a really big difference. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:10:29] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:11:15] Art Bell:  
 It certainly is, and we're about to go to the phones. That means all of you with Dr. Greg Little. We're talking about Edgar Cayce and what once was here in America, in the world, for that matter. And what once was is not what most archaeologists think is the way it happened. But it just so happens that most of the evidence, if you've been listening carefully tonight, points directly toward another truth. If you can handle it, increasingly that truth is becoming self-evident. I'm back now to Doctor Greg Little. Doctor, are you there?
@@ -1219,7 +1219,7 @@ Boiling pits of sewage?
 Ah, yeah. I've that's not in the Bible anywhere I know of. That's all I'll say. My answer would be, you know, show me, send me exactly where those quotes are in the Bible. And hey, that's fine. But I don't.
 
 [01:18:18] Art Bell:  
-Six thousand years. Six thousand years or bust. First time caller line. You are on the air with Doctor Greg Little. Hello.
+Six thousand years. Six thousand years or bust. First-time caller line. You are on the air with Doctor Greg Little. Hello.
 
 [01:18:24] Caller 3:  
 Hey, how's it going?
@@ -1453,7 +1453,7 @@ I think Thor Heyerdahl proved that they could do it with the Kon-Tiki. He
 All right, hold that thought, and that's we'll come back to that as we come back to you and everybody else. I'm Art Bell. This is Coast to Coast AM.
 
 [01:30:50] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:31:27] Art Bell:  
 That's exactly what it is. Good morning, everybody. My guest is Dr. Greg Little. We're talking all about Edgar Cayce and what once was. Not exactly what a lot of people think once was. Not even close, actually. Sure is fascinating. Stay right where you are. All right. Once again, Dr. Greg Little. Here's something to really, really, really think about. Stephen in Santa Rosa, California, writes the following: Art, I did research on Charles Manson, and wrote to him. The postcard I got back said he has so much mail he needs two secretaries. He's as big as a rock star. I write horror, so I guess I'm the devil's scribe too. But that first part, Manson would not answer him directly and personally because he needs as much as two secretaries to take care of all the mail he gets. What does that say to you?
@@ -1492,7 +1492,7 @@ If you wish to look at the half full glass of water in this area, then you might
 Right, exactly.
 
 [01:33:52] Art Bell:  
-First time caller line, you're on the air with Doctor Greg Little.
+First-time caller line, you're on the air with Doctor Greg Little.
 
 [01:33:54] Caller 6 (Eric):  
 Hi, Doctor Little. Hello. All right. My name, well, is Eric, and I used to be a professional archaeologist. I have a master's in anthropology from Washington University, and there are a couple of things I kind of wanted to go toe to toe with you.
@@ -1801,7 +1801,7 @@ Well, you don't want to think about or recognize that which would take money out
 Well, pretty much. Yeah, everybody alive that has the wrong views, if they can't change.
 
 [01:44:41] Art Bell:  
-Well, that correct, that would be a very, very, very high percentage of the prison population. First time caller line, you're on the air with Doctor Greg Little. Good morning.
+Well, that correct, that would be a very, very, very high percentage of the prison population. First-time caller line, you're on the air with Doctor Greg Little. Good morning.
 
 [01:44:52] Caller 10 (Steve):  
 Good morning, gentlemen. My name's Steve. I'm from Toledo, Ohio. Quick question: Have you ever heard of a Bible called Oahspe?

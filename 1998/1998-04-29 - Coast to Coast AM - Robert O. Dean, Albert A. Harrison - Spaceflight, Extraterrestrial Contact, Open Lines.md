@@ -971,7 +971,7 @@ Well, we still argue about what occurred at Roswell, and of course, the Air Forc
 I think something occurred at Roswell because I think some of the military events are unquestionable. What it was, what it had to do with-I really got to say-I've read a lot of, I've read some of the books. I have no idea. I am certainly not willing to concede that it was a flying saucer crash, and yet sometimes I'm not entirely convinced by Project Mogul and some of these other explanations. My guess is that Roswell will forever be a mystery.
 
 [01:49:05] Art Bell:  
-Oh boy! All right, let's try the phones. First time caller line, you are on the air with Professor Harrison. Hi.
+Oh boy! All right, let's try the phones. First-time caller line, you are on the air with Professor Harrison. Hi.
 
 [01:49:13] Caller 7 (Frank):  
 Hi. This is Frank in River Grove, Illinois.
@@ -1226,7 +1226,7 @@ And you would probably want to have several national radio shows like mine, with
 Absolutely, lots of professors and people like you to MC the landing, see, and then everything will go this way.
 
 [02:12:10] Art Bell:  
-First time caller line. You're on the air with Professor Harrison and Art Bell. Hi.
+First-time caller line. You're on the air with Professor Harrison and Art Bell. Hi.
 
 [02:12:15] Caller 11 (Mike):  
 Yes, hello, Art. This is Mike in Philadelphia.
@@ -1394,7 +1394,7 @@ That's true. No, I well I think the point might have been not so much poverty an
 Sure, I prefer to think of it as variety, but the point's well taken.
 
 [02:23:40] Art Bell:  
-Okay, first time caller line, you are on the air with Art Bell and Professor Harrison. Hello.
+Okay, first-time caller line, you are on the air with Art Bell and Professor Harrison. Hello.
 
 [02:23:46] Caller 14:  
 Hello. How are you tonight?

@@ -524,10 +524,10 @@ And M. C. Escher, the Dutch artist. Are you familiar with him?
 No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
 
 [00:36:44] Ross Mitchell (recording):  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:38:07] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:38:50] Art Bell:  
 It is, and there really is some interesting news going on. I've got a story here about a gun that you just wouldn't believe. Somebody called in the last half hour And said that they had just received news. Actually, ran on ABC that some microprocessor chips had been noticed to modify themselves of late, and I'm digging for information on that one too. Coming up in just a few moments is Albert Taylor, Doctor Al Taylor, and of course he has a book called Soul Traveler and a very, very, very unique. And I'm going to try. I'm going to try and find some words for it. I had a hell of a thing happen to me in Paris, and I'm going to talk about it with Al in a moment. Now, Al's book is not available right now. How about that? Having a guest on who doesn't even have a book available right now-it's all sold out-but it will be coming out big time, along with a big-I don't know, like 15-city tour or something in August or September. We'll ask Al about that. But because of what happened to me in Paris, I wanted to have Al on for just a little while tonight to kind of roll through what happened to me. It was the most unusual experience of my life. There is no question about it. Now, in just a moment, you are about to meet a truly fascinating man who introduced me, I guess, in a way to the reality of travel outside the body or the prospect of it. And for so long, I intellectualized about it, and listened to stories about it, and heard from so many of you about it, and then all of a sudden, with no warning whatsoever, it happened to me. All right, aeronautical engineer scientist Albert Taylor spent almost two decades evaluating satellite system designs and multiple government classified programs, including the Star Wars and F-117A stealth fighter programs, at major aerospace companies in Southern California. The knowledge he gained there eventually led to his involvement in NASA's International Space Station program. And by the way, there is an announcement tonight indicating the space station, the International Space Station, again is going to be delayed. Albert has also developed two prototype computers and taught art and logistics engineering, real hands-on engineering, huh? Albert Taylor is currently a metaphysical researcher, lecturer, an artist. He is an active member of the International Association of Near Death Studies, a participant in the Monroe Institute's Voyagers program, and volunteers his time at a Los Angeles hospital hospice program. Here is Albert Taylor. Albert, welcome back to the program.
@@ -923,13 +923,13 @@ Yes.
 You will never ever look at your life or anybody else's life ever again the same. So it is a big deal, and your enthusiasm is the same enthusiasm that I have for it, and I've been doing it for a long time. So I totally understand, and that's what's so positive about it. Is it's a wonderful thing to really really find out that you are more than just the physical body, and that you can do these incredible things. So your enthusiasm is justified, 110%.
 
 [01:20:16] Art Bell:  
-It's you're absolutely correct. All right, here we go. Let's see what's out in the audience. And by the way, again for my audience, we're gonna have we're gonna do an hour of calls. Then we're gonna have Al back when his book is close to coming out, August 25th. So on the first time caller line, you're on the air with Albert Taylor. Hi.
+It's you're absolutely correct. All right, here we go. Let's see what's out in the audience. And by the way, again for my audience, we're gonna have we're gonna do an hour of calls. Then we're gonna have Al back when his book is close to coming out, August 25th. So on the first-time caller line, you're on the air with Albert Taylor. Hi.
 
 [01:20:34] Caller 10 (Randy):  
-Hi, Art. You know, I didn't mean to call on the first time caller line, but anyhow, this is your old friend Randy. I talked to him.
+Hi, Art. You know, I didn't mean to call on the first-time caller line, but anyhow, this is your old friend Randy. I talked to him.
 
 [01:20:41] Art Bell:  
-Randy, Randy, if you're not a first time caller, I can't take your call on this line.
+Randy, Randy, if you're not a first-time caller, I can't take your call on this line.
 
 [01:20:45] Caller 10 (Randy):  
 Well, you know, in a sense, I am because I'm it's the OBE I was I faxed you and I was asking you about it and you couldn't answer, I guess. But what I'm asking is, I've done those. It took me 17 years to do it. I read about it like 17 years ago. I'm 34 years old now, and I finally started doing them within the last year or so, and I've always had these questions, and I knew one night we'd get the answer. So here's the question for Mr. Taylor, all right, Dr. Taylor, and that is, while the soul is out of the body, two questions. In fact, one can another soul that's traveling take over the body, and secondly, some of the people that you see, some of the old other souls that are around you, are those people who are astrally traveling and don't know that they're doing it, or people who may not be aware of it, but they're just doing it because I've met like a couple of people that I know, and one of them told me that she's dead, and I've I don't know how to get in touch with her in the living world. So I was wondering, is that a way of contact with the with?
@@ -1193,7 +1193,7 @@ Sure.
 And now I'm sharing with you the next step of understanding. And it's okay if you don't know it now, because if you do this a few more times, you're going to come back and tell me the same thing. Oh my God, Art! I understand what you're talking about.
 
 [01:35:07] Art Bell:  
-All right. First time caller line. You're on the air with Albert Taylor and Art Bell. Hi.
+All right. First-time caller line. You're on the air with Albert Taylor and Art Bell. Hi.
 
 [01:35:12] Caller 14:  
 Is that me?
@@ -1403,7 +1403,7 @@ Okay. What do you think, based on as limited a description as I was able to give
 Well, because you said that you looked down and you didn't see a physical, now the first thing you would have noticed is your as it were your astral body. Your hands would have been transparent and glowing, and little lights going through them. It would have been something that you definitely would have remembered. The fact that you didn't remember that, and the fact that you had this euphoric kind of experience, shows me that you may have had something. You may have had an experience in the etheric body, but not necessarily on the etheric plane.
 
 [01:46:07] Art Bell:  
-Okay. First time caller line, you're on the air with Albert Taylor. Hi.
+Okay. First-time caller line, you're on the air with Albert Taylor. Hi.
 
 [01:46:12] Caller 18 (Sam):  
 Hello.
@@ -1781,7 +1781,7 @@ Okay.
 Right. Have a good one. Break at the bottom of the hour. We'll be right back.
 
 [02:18:12] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:18:52] Art Bell:  
 Good morning, everybody from Florida. Today, it seems the International Space Station is now going to be delayed once again. In addition to that, we were going to spend the U.S. was going to spend about $17.4 billion as our part of it. That cost has now gone to $21 billion, and of course the Russians' share has gone up as well. So they're not giving us a date, but the International Space Station is now delayed once again. Houston, bacteria tainted oysters from Galveston Bay have sickened about 368 people. Of the 368 made ill, 66 cases have been confirmed by lab. So they're having more trouble down in Texas. Other news: You recall I told you Etna was beginning to get active. Check this out: Ash belching out of Mount Etna forced officials to close their only airport Thursday in Sicily as the volcano sent up plumes of smoke six miles high. The airport was shut down late Wednesday, remained closed until Thursday afternoon, while workers cleared runways of a quarter-inch layer of ash that had made the tarmac slick. 10 flights were either canceled or delayed for hours, or diverted to the only other main airport in Palermo. So there you go, folks. In a moment, we'll be back and continue open lines through the balance of the show. Don't forget Gary North tomorrow night. Y2K. Now here's another interesting story. Just before we proceed, from Vancouver, British Columbia. Check this out. British Columbia residents may not always be able to see the hundreds of whales living in nearby waters, but thanks to a new radio station, they can hear them. Beginning this week, Vancouver Island residents can tune into Orca FM for the world's first 24-hour a day broadcast of whale sounds, picked up by a microphone placed on the seabed 120 miles northwest of Vancouver. The microphone is near Robson Bight, right off of Vancouver Island's northeastern coast, and can apparently pick up the sounds of whales within a nine-mile radius. Scientists say the area is home to about 750 killer whales in various groups. The station is broadcasting the whale sounds around Robson Bight. That's B-I-G-H-T, and the transmission is also being picked up from a landline at the Vancouver Aquarium and broadcast there. The aquarium says it hopes to eventually make the noises available on the internet. All right. Whale researcher John Ford organized the project. Says the whale sounds range from excited sounds indicating they're getting food, all the way to squeaks and squawks indicating they are either socializing or mating. Huh. West of the Rockies, you are on the air. Hello. No, I don't know what that was, but it was not discernible. East of, maybe it was a whale. East of the Rockies, you're on the air.
@@ -1958,7 +1958,7 @@ I'll see you later.
 All right, bye bye.
 
 [02:26:25] Art Bell:  
-Take care. Yeah, I know. It's just it's whatever is going on, it's sort of broken. So we have removed the link, and anybody who is able to get in there, who holds Art Bell stock, I'm telling you, sell, sell, sell. If you're able to get in, first time caller line, you're on the air. Hi.
+Take care. Yeah, I know. It's just it's whatever is going on, it's sort of broken. So we have removed the link, and anybody who is able to get in there, who holds Art Bell stock, I'm telling you, sell, sell, sell. If you're able to get in, first-time caller line, you're on the air. Hi.
 
 [02:26:45] Caller 26:  
 Good morning.
@@ -2150,7 +2150,7 @@ No.
 No, it's by an artist called Billy Thorpe. Album came out in the late 1970s. If you get a chance to find it, it's a very very good album.
 
 [02:32:57] Art Bell:  
-Okay, I appreciate the information. Thank you. Never heard of Billy Thorpe either. First time caller line. You're on the air.
+Okay, I appreciate the information. Thank you. Never heard of Billy Thorpe either. First-time caller line. You're on the air.
 
 [02:33:04] Caller 29:  
 Hey, Art, how's it going?
@@ -2381,7 +2381,7 @@ Either that or mankind's going to be driven through. I appreciate your call, sir
 Thank you.
 
 [02:46:06] Art Bell:  
-Thank you. What do you suppose a dispassionate, logically driven, emotionless machine would decide about our present state of affairs? Huh? First time caller line. You're on the air.
+Thank you. What do you suppose a dispassionate, logically driven, emotionless machine would decide about our present state of affairs? Huh? First-time caller line. You're on the air.
 
 [02:46:23] Caller 32 (Molly):  
 Yes. I'm calling. Yes. Hello. Do
@@ -3125,7 +3125,7 @@ We sell the alternative to Viagra, the natural alternative to Viagra.
 Okay. Today I heard that there was this a friend of mine.
 
 [03:09:56] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [03:10:01] Art Bell:  
 I just bleeped that out.

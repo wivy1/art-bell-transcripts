@@ -1080,7 +1080,7 @@ Good night.
 This is called being late from a break.
 
 [01:50:53] Art Bell:  
-Good morning, everybody. Boy, what a fascinating man Stephan Schwartz was, is. He'll be here in Las Vegas. As a matter of fact, on his way to Las Vegas in just about three hours, two and a half hours. I just booked him for July 6th. I absolutely couldn't let it get away, and that's why I'm late from break. I was sitting there negotiating a good date with him because he was just so incredibly interesting. So July 6th, we'll have Stephan A. Schwartz back. In the meantime, if you would like to attend what's going to be obviously an incredible conference, the 2001 International Remote Viewing Association Conference in Las Vegas, from June 14th through the 18th, there is a number you can call. It's a toll free number, and Stephan will be back when he'll have more time. It seemed like a no brainer, so I sat here sort of negotiating the date and blowing away my break. Oh well.
+Good morning, everybody. Boy, what a fascinating man Stephan Schwartz was, is. He'll be here in Las Vegas. As a matter of fact, on his way to Las Vegas in just about three hours, two and a half hours. I just booked him for July 6th. I absolutely couldn't let it get away, and that's why I'm late from break. I was sitting there negotiating a good date with him because he was just so incredibly interesting. So July 6th, we'll have Stephan A. Schwartz back. In the meantime, if you would like to attend what's going to be obviously an incredible conference, the 2001 International Remote Viewing Association Conference in Las Vegas, from June 14th through the 18th, there is a number you can call. It's a toll-free number, and Stephan will be back when he'll have more time. It seemed like a no brainer, so I sat here sort of negotiating the date and blowing away my break. Oh well.
 
 1-866-374-4782. That’s 866-374-4782, toll-free.
 
@@ -2278,7 +2278,7 @@ I've got a secret source at ABC News, and I say secret because I don't want to g
 All right. Once again, we dive into the night and open lines. Wildcard line, you are on the air. Hello.
 
 [02:56:28] Caller 14:  
-I thought this was a first time caller line.
+I thought this was a first-time caller line.
 
 [02:56:30] Art Bell:  
 No, it's a wildcard line, but it doesn't matter.
@@ -2287,7 +2287,7 @@ No, it's a wildcard line, but it doesn't matter.
 Okay. This has been, I'm in Colorado Springs.
 
 [02:56:36] Art Bell:  
-I take it you're a first time caller.
+I take it you're a first-time caller.
 
 [02:56:38] Caller 14:  
 Yeah.
@@ -2509,7 +2509,7 @@ Just the way the craft is behaved.
 Right, the way it looked, the appearance.
 
 [03:02:11] Art Bell:  
-You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. Their reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First time caller line. You're on the air. Hello.
+You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. Their reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First-time caller line. You're on the air. Hello.
 
 [03:02:49] Caller 16 (Mike):  
 Hi. Hi. Mike.
@@ -2665,7 +2665,7 @@ So I would think that there'd be some degree of preservation, actually, as compa
 I see. Yeah, so I'm really excited to see this and see what happens and actually compare the remote viewings to the actual viewings.
 
 [03:09:37] Art Bell:  
-All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was a fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First time caller line, you're on the air.
+All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was a fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First-time caller line, you're on the air.
 
 [03:10:11] Caller 20:  
 Hi. Hi, Mr. Bell.
@@ -2824,7 +2824,7 @@ Mho, you're only allowed to call once, partner.
 Oh no, but I'm on a different line.
 
 [03:18:18] Art Bell:  
-It doesn't matter. One call per night. I don't care what line. I don't care if you're telegraphing it to me. First time caller line, you're on the air. Hello. Hello.
+It doesn't matter. One call per night. I don't care what line. I don't care if you're telegraphing it to me. First-time caller line, you're on the air. Hello. Hello.
 
 [03:18:28] Caller 23 (Miles):  
 Yeah.

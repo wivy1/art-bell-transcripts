@@ -86,7 +86,7 @@ Well, of course, and they're going to be that way for a couple more years. Altho
 Well, that's what I was going to ask. In behalf of hams, have we now detected for sure the change in polarization, indicating that we're going to be on the upswing?
 
 [00:08:16] Wayne Green:  
-Yeah, it look it. It's definitely on the upswing, and as I say, it comes up fast. So I think we'll be seeing our major long distance bands opening up in the evening again. Gosh, when the sunspots are high, you can work twenty meters all night and talk anywhere in the world.
+Yeah, it look it. It's definitely on the upswing, and as I say, it comes up fast. So I think we'll be seeing our major long-distance bands opening up in the evening again. Gosh, when the sunspots are high, you can work twenty meters all night and talk anywhere in the world.
 
 [00:08:35] Art Bell:  
 Sure.

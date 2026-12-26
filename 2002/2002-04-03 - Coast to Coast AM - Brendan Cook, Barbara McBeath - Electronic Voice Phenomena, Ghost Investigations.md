@@ -269,7 +269,7 @@ The answer is, I don't know what the status is. Okay, well I'll find out.
 Appreciate it. Thank you very very much.
 
 [00:34:30] Art Bell:  
-Okay, you're very welcome. Take care. On the first time caller line, you're on the air. Extinguish your radio and proceed.
+Okay, you're very welcome. Take care. On the first-time caller line, you're on the air. Extinguish your radio and proceed.
 
 [00:34:37] Caller 3 (Patrick):  
 I already got it off, Art.
@@ -2324,7 +2324,7 @@ So you'd have to go to sort of a decommissioned hospital, but with the work you 
 No, and really, if you think about it, a hospital is would be the prime place to look. I mean, if you think of how many people have passed away in that one building.
 
 [02:44:26] Art Bell:  
-I know that's the one thing the hospitals, when they're alive, don't want you to think about at all. First time caller line, you're on the air with the GIS. Hi.
+I know that's the one thing the hospitals, when they're alive, don't want you to think about at all. First-time caller line, you're on the air with the GIS. Hi.
 
 [02:44:34] Caller 10 (Lawrence):  
 Hello.
@@ -2474,7 +2474,7 @@ It's like an invitation.
 Yes, and when we're out on investigations, I believe just in going back over the tapes on the things that we're discussing at the times. Most of the time when we get good EVP is when we're discussing what we are, the topic is the most.
 
 [02:49:13] Art Bell:  
-Yep, exactly, exactly. So, I mean that's something to actually to consider for all of my listeners. When you listen to this sort of thing, discuss and think about this sort of thing, you do invite it. So don't be surprised. First time caller line, you're on the air with the GIS Group. Good morning. Where are you?
+Yep, exactly, exactly. So, I mean that's something to actually to consider for all of my listeners. When you listen to this sort of thing, discuss and think about this sort of thing, you do invite it. So don't be surprised. First-time caller line, you're on the air with the GIS Group. Good morning. Where are you?
 
 [02:49:33] Caller 13:  
 I'm basically in the vicinity of Buford, Georgia, headed towards Atlanta.

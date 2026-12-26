@@ -645,7 +645,7 @@ It was very, very quiet. There was no sound whatsoever, and it flew so slowly th
 Just the way I described it. All right. Listen. Thank you. Thank you for coming on the air and congratulations on doing something that 99.9 of us can't do.
 
 [01:00:55] Mark Olson:  
-Thank you, Art. I appreciate it. I've been a long time listener.
+Thank you, Art. I appreciate it. I've been a long-time listener.
 
 [01:00:58] Art Bell:  
 Take care. Take care, my friend. All right. There you have it. Now, you go see this video. This is worth seeing. This is one of those. We got some proof here. Look at it. See what you think. I do. I do say it's mighty coincidental that all of this occurred on the very night that ABC was here. On my Let's Make a Deal line. You're on the air.

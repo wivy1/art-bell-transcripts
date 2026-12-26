@@ -701,7 +701,7 @@ Velcro experience
 To you, and you've got to do something with it. Can't leave it behind.
 
 [01:19:24] Art Bell:  
-That's great. All right, here we go. First time caller line. You're on the air with Phil Cousineau. Hi.
+That's great. All right, here we go. First-time caller line. You're on the air with Phil Cousineau. Hi.
 
 [01:19:29] Caller 1 (Eric):  
 Yeah. Hi, Art. This is Eric from Seattle, Washington.
@@ -977,7 +977,7 @@ Yes.
 Way out there, you know, in the biggest country in the world. Impossibly. But you know, Pasternak wrote a letter back in English, not even in Russian. And this may be a wonderful way to start wrapping things up with the whole subject. In that, he says, you know, the Russian soul is a mystic soul. There are things that are that happen to us in this ancient, ancient land that regular literature or ordinary storytelling just can't encompass. And he says you don't understand this because you come from a whole tradition that's very cause and effect, cause and effect, cause and effect. It's as if the whole world is like a billiard table, and one ball bounces the other ball. Well, that explains a lot of our experience, but it can't explain some of it. So Pasternak writes that he had to put in all these uncanny coincidences in the book just to incorporate that mysterious part of life that cannot be covered through sheer cause and effect.
 
 [01:42:20] Art Bell:  
-That which we discussed this evening. First time caller line. You're on the air with Phil Cousineau. Hi.
+That which we discussed this evening. First-time caller line. You're on the air with Phil Cousineau. Hi.
 
 [01:42:26] Caller 5:  
 Hello. How are you doing?

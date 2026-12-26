@@ -110,7 +110,7 @@ Yes, thank you. And I just want to know if you feel like if it wasn't clear, I m
 Oh no, it was echoey, but I was able to understand it. So I presume the audience was. Okay,
 
 [00:11:42] Linda Moulton Howe:  
-I hope so. Well, if you any of you listening who didn't, please write me at post office box three hundred in Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. Not just about this evening's program, but about all of the various encounters that all of you seem to be having on a lot of fronts. I very much value and welcome your letters. And for information about my books and documentaries, there is the toll free number 800-707-9993. That's 800-707-9993.
+I hope so. Well, if you any of you listening who didn't, please write me at post office box three hundred in Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. Not just about this evening's program, but about all of the various encounters that all of you seem to be having on a lot of fronts. I very much value and welcome your letters. And for information about my books and documentaries, there is the toll-free number 800-707-9993. That's 800-707-9993.
 
 [00:12:27] Art Bell:  
 And they can also, of course, go up to my worldwide web page and get more on your materials, your books, a photograph of you, and a standing right in the middle of a big crop circle.

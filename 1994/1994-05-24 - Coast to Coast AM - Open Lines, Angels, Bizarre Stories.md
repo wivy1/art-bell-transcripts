@@ -133,7 +133,7 @@ Did you happen to see that program?
 I did see the end of it. Yes.
 
 [00:23:37] Art Bell:  
-Well, I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of it got to me. I too think there may be something to this angel business. Hello there, on the toll free line, you're on the air.
+Well, I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of it got to me. I too think there may be something to this angel business. Hello there, on the toll-free line, you're on the air.
 
 [00:24:06] Caller 2:  
 Hey, Art, let me kill my radio here.
@@ -321,7 +321,7 @@ Well, I'll tell you. Most revolutions that have occurred in the world occur when
 Well, thanks. The other thing I want to throw out maybe to listeners is the concept of a single-payer health care plan. What people think about that?
 
 [00:32:16] Art Bell:  
-All right, thank you. Actually, I'm not in favor of that. That, of course, is out-and-out socialism. However, I have frequently thought that a single payer plan might be better than what it is that President Clinton is presently proposing. It's so damn complicated and screws everything up. If we're going to do it, we might as well do it with the simple single payer plan. On the toll free line, you're on the air. Hello.
+All right, thank you. Actually, I'm not in favor of that. That, of course, is out-and-out socialism. However, I have frequently thought that a single payer plan might be better than what it is that President Clinton is presently proposing. It's so damn complicated and screws everything up. If we're going to do it, we might as well do it with the simple single payer plan. On the toll-free line, you're on the air. Hello.
 
 [00:32:43] Caller 4:  
 Hello.
@@ -924,7 +924,7 @@ Well, Doc Barry insists that's his name. That it's only a 7% cutback, and I don'
 
 As I said, early retirements, people separated for the quote good of the service, and all kinds of things. So I think that indeed there has been more of a cutback than 7%, and I worry if we become involved.
 
-Toll free line, you're on the air. Hello.
+Toll-free line, you're on the air. Hello.
 
 [01:06:36] Caller 11:  
 Yeah, Art. I'm calling out of Tucson.
@@ -1621,7 +1621,7 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK
 [01:43:32] Art Bell:  
 Certainly is. By the way, if somebody wants to send me that article on the disease from AOL, then I could get it on the air this morning. I'm not going to have an opportunity to get online until after I get off the air. So, if one of you has that story, forward it to me by all means. I don't know why I'm. Yes, I do. Because I have this terrible feeling that something like The Stand, not the entire body of The Stand, mind you, but that terrible first episode could occur, and so I watch reports of diseases like the one we're hearing about very, very carefully.
 
-On the toll free line, you're on the air. Hello.
+On the toll-free line, you're on the air. Hello.
 
 [01:44:10] Caller 21 (Tony):  
 Hi, Art. This is Tony from Sacramento, the law student.
@@ -1801,7 +1801,7 @@ Well, then we have a real problem. Which girlfriend do we believe?
 Well, Gennifer Flowers apparently getting some. She's going to get some females together. They're going to go down to Washington with arms, and they're going to take some people hostage.
 
 [01:51:17] Art Bell:  
-Oh, goodbye, Charlie. Which which one of these gals do we believe? Which gal is lying? Jennifer Flowers says Bill Clinton would never harass a female, and Paula Jones says she was harassed. So which girlfriend do you believe, ladies and gentlemen? On the toll free line, you're on the air. Hello.
+Oh, goodbye, Charlie. Which which one of these gals do we believe? Which gal is lying? Jennifer Flowers says Bill Clinton would never harass a female, and Paula Jones says she was harassed. So which girlfriend do you believe, ladies and gentlemen? On the toll-free line, you're on the air. Hello.
 
 [01:51:39] Caller 23:  
 Well, hello.
@@ -2246,7 +2246,7 @@ And so, what I guess I'm saying is, this man, who has decided to instead get up 
 
 And I've experienced many times the same thing. You call an answering service about a product and you ask them a question. They say, "I'm sorry, sir, I don't know. I take orders." And you know, I take order. Do you want to place your order? Well, yeah, but how about this? Well, I'm sorry, I don't know about that. You could call back during the day. And so, from that perspective, I meant it, Maggie. Certainly not that you're stupid.
 
-Besides, I like operators. I talk to operators, long distance operators especially. You ever try to engage an operator in conversation? They're not supposed to, but they do. And I have the sense they're thankful for it. That's right. Somebody treating them as a human being. B-E-A-N. Maggie, human being.
+Besides, I like operators. I talk to operators, long-distance operators especially. You ever try to engage an operator in conversation? They're not supposed to, but they do. And I have the sense they're thankful for it. That's right. Somebody treating them as a human being. B-E-A-N. Maggie, human being.
 
 And then this: "Dear Mr. Bell, I have a bit of a problem with this thing concerning Denny's restaurants. Is the Denny's Corporation supposed to sit idly by and allow a certain part of our society that wishes to eat their meal and leave without paying for it to do so? I don't think it's unreasonable for them to request that people that appear as though they may belong to this category pay prior to receiving their meal, it'd be a little inconvenient. But if one has no dishonest intentions, why would they mind? After all, is it not a business? It's not a soup kitchen." Greg Smith, Merced, KYOS. Merced. Yes, I understand that too. But something that might start out for that reason quickly is obviously picked up and used for discriminatory purposes. And I don't think you could make the case, Greg, that half a dozen well-dressed, in fact, impeccably dressed, black Secret Service dudes would fall into the class that would have to prepay, or should be insulted by sitting there while others are served again and again and again. So, if it began that way, Greg, I think that it perhaps was did not continue that way and was used by many for the wrong reasons for prejudice, in other words.
 

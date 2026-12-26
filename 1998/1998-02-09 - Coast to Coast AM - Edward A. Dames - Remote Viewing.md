@@ -5,7 +5,7 @@
 **Topic:** Remote Viewing  
 
 [00:00:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:00:37] Art Bell:  
 Once again, here I am. Good morning, everybody. Coming up in moments, PSI TECH's Major Ed Dames. Major Ed Dames was part of the military's remote viewing project that went on for some I don't know 20 years at a cost of millions and millions of dollars. It's a project was a project designed. Let's see. I guess you would call a remote viewer a disciplined psychic. I'll probably get corrected on that here in a moment. Somebody able to see things remotely through time, through space. I'll let Ed explain it all in a moment. What I do want to say to you is the following: that they don't call Major Dames Doctor Doom for nothing. A lot of what he has to say is going to be very worrisome to you and may cause great concern and consternation, and should be considered. How do I say this properly? I don't want to say it with a grain of salt because Ed would say what he tells you when he tells you it is has a 100% chance of coming true if it is a project that he has undertaken, a full blown PSI TECH project. I don't know. I'll let Ed put in my disclaimer. I would simply say if you have children in the room or you are an adult easily worried and concerned about this kind of thing, tune out and go listen to some rock for a while or something. The Baygen Freeplay radio should be in every home in America. These storms are about to begin in California, in the northwest again. I'm sorry to say, and they're stacked up out in the Pacific like cordwood. As a matter of fact, this is part of a prediction made by Ed Dames. Tens, if not hundreds of thousands of people have been losing power. Don't be one of them. The Baygen radio has a crank on the side. It's a full seven-pound AM/FM shortwave radio with a crank on the side. You turn the crank for 30 seconds, and this amazing radio plays for 30 minutes without batteries, without being plugged into the wall, without any need for external power at all. So obviously, if the power goes out, this is the one you want. That's the basic Baygen at $119.95, and everybody should have one. Flavor B is the Baygen with light, a specially modified Baygen radio with a little jack on the back and a light that you plug into it. A magnet light, as a matter of fact, that is an LED light emitting diode, and the light, the bulb itself, will actually last for one hundred thousand hours. This is amazing. They literally invented this at the C. Crane Company. You plug the light in, you turn the crank for 30 seconds. The radio plays for 30 minutes, and the light lights for 30 minutes as well. Enough to light a room, enough to read by, certainly enough to get you through an emergency without power. Everybody should have one. Get one in the morning at 1-800-522-8863. Either flavor A or B. 1-800-522-8863. The C. Crane Company. A couple of items. The correct number for Lorraine Day is 1-800-574-2437. Once again, 1-800-574-2437. Now I'm going to let him explain himself. It's a lot easier, ladies and gentlemen. Here is PSI TECH's Major Ed Dames. Major Dames, welcome to the show.
@@ -815,7 +815,7 @@ Sure.
 They spun off, and you're going to see that we're not accrediting remote viewers, but the tapes are so effective that people are better than the best natural psychics who ever lived. They're consistent on target. People will form groups, put together companies, and do this work commercially. I'm sure.
 
 [01:27:11] Art Bell:  
-All right, first time caller line, you're on the air with Major Ed Dames. Where are you, please?
+All right, first-time caller line, you're on the air with Major Ed Dames. Where are you, please?
 
 [01:27:16] Caller 3 (Harold):  
 I'm Harold in Sarasota from WKXY Country.
@@ -1013,7 +1013,7 @@ All right, that's more than I expected.
 I don't want to go into the reasons why.
 
 [01:39:10] Art Bell:  
-That's fine. First time caller line, you're on the air with Major Ed Dames. Good morning.
+That's fine. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [01:39:14] Caller 7:  
 Yes. Good morning.
@@ -1247,7 +1247,7 @@ Yeah, but you remember when you were on with Malachi Martin, you were talking ab
 Ah, the similarities in the astr in what we could perceive in terms of another dimension. But one is going there; the other is perceiving it. One would be, for instance, a good analogy would be if we're looking at the astral plane through binoculars from a distance. That would be remote viewing. If we're floating up in into it, that would be astral projection.
 
 [01:54:53] Art Bell:  
-I've got you. I've got you. All right. Okay, that makes sense. First time caller line. You're on the air with Major Ed Dames. Hello.
+I've got you. I've got you. All right. Okay, that makes sense. First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [01:55:00] Caller 10 (Scarek):  
 Hi, my name's Scarek. I'm calling from State College, Pennsylvania.
@@ -1388,7 +1388,7 @@ Makes sense, Ed. If there are multiple dimensions, as we seem to be on the verge
 I don't have an explanation. The only statement I can make is that this tool was developed had its genesis as a military intelligence collection tool, and that's what it supported. It supported we're material guys, and they it supported the material physical world operations in the material physical world. How I relate to that world and other aspects of myself as I exist in other transdimensional states or transpsychological states, I'm not generally concerned about. Maybe I will be when my physical body is dead. Sure, I will be, but at this juncture, I'm just concerned with the physical, material world. And this tool, technical remote viewing, supports knowledge collection and working in that material world very effectively. That's all I can say about it.
 
 [02:24:21] Art Bell:  
-All right, first time caller line, you're on the air with Major Ed Dames. Hello.
+All right, first-time caller line, you're on the air with Major Ed Dames. Hello.
 
 [02:24:24] Caller 11 (Trish):  
 Oh yes, good morning. This is Trish calling from Western New York.
@@ -1583,7 +1583,7 @@ Yeah.
 Just forget it. There's no peace. The peace process was great. We have to thank all of those very hardworking, devoted statesmen, statespersons who worked so hard and so long, gave their you know lives to try to attain peace and probably held off war for as long as they could. But it's over. It's we're going to war.
 
 [02:41:17] Art Bell:  
-First time caller line. You're on the air with Major Ed Dames. Hello.
+First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:41:20] Caller 14:  
 Hello.
@@ -1676,7 +1676,7 @@ Physical gold. Again, based on your prediction of economic collapse coming in wh
 This year.
 
 [02:46:53] Art Bell:  
-Yeah. First time caller line. You're on the air with Ed Dames. Good morning.
+Yeah. First-time caller line. You're on the air with Ed Dames. Good morning.
 
 [02:46:57] Caller 17:  
 Good morning.
@@ -1751,7 +1751,7 @@ Do you locate safe areas by noting where people seem to be alive past a certain 
 No, no, we use their names and the idea of sanctuary as a search term, and then we describe the location, and then we do we analyze the data and fit it. We analyze the data, pattern analysis, and determine where geographically we are, and that's how we find these places.
 
 [02:51:19] Art Bell:  
-All right, first time caller line, you're on the air with Major Ed Dames. Hi.
+All right, first-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:51:23] Caller 19 (Jim):  
 Hi, this is Jim in Virginia.

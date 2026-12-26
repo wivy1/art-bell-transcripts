@@ -2800,7 +2800,7 @@ Yes, indeed it is. I was there one time, as a matter of fact. Oh, wonderful. Wha
 I'm going to be teaching English at the Shenzhen University.
 
 [02:49:17] Art Bell:  
-Wow. That's we have a little bit of a delay, of course, because of the long distance call. But how long have you been there, and what do you think of it?
+Wow. That's we have a little bit of a delay, of course, because of the long-distance call. But how long have you been there, and what do you think of it?
 
 [02:49:30] Caller 36 (Betty Story):  
 I came to Hong Kong on June 25th to see the handover, and was there during all of the ceremonies and so forth. And I've been up in Shenzhen now for a week, and I've just started teaching there.

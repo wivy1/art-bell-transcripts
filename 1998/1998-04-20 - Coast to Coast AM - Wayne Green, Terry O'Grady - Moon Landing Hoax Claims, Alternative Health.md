@@ -1617,7 +1617,7 @@ Crazy. All right, these people are waiting to talk to you, Wayne.
 Okay, good deal.
 
 [01:24:13] Art Bell:  
-All right, first time caller line. You're on the air with Wayne Green. Hello.
+All right, first-time caller line. You're on the air with Wayne Green. Hello.
 
 [01:24:17] Caller 1:  
 Hi.
@@ -2126,7 +2126,7 @@ So we bribed them, is what you say.
 Right.
 
 [01:47:13] Art Bell:  
-Oh God. First time caller line. You're on the air with Wayne Green. Hello.
+Oh God. First-time caller line. You're on the air with Wayne Green. Hello.
 
 [01:47:15] Wayne Green:  
 Maybe just serendipity.
@@ -2480,13 +2480,13 @@ That's absolutely right.
 Or future lives.
 
 [02:02:42] Art Bell:  
-Yep. First time caller line.
+Yep. First-time caller line.
 
 [02:02:43] Wayne Green:  
 They seem to be-
 
 [02:02:44] Art Bell:  
-First time caller line, Wayne.
+First-time caller line, Wayne.
 
 [02:02:46] Caller 7:  
 Hello.
@@ -2750,7 +2750,7 @@ Yes, thank.
 All right, stand by. I'll hold you right there, and Wayne will be right back. And this is yet another song I fell in love with, as well as the gal who sings it, who I fortunately got to meet. Absolutely incredible. This is Crystal Gayle.  Good morning from the high desert. This is Coast to Coast AM.
 
 [02:14:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:14:54] Art Bell:  
 You know it is kind of ironic, and maybe a little embarrassing. That I had, I couldn't remember who I was quoting when I talked about the entity or that was which was before time blowing itself up. I just got a fax that said, "Art, you know, you just quoted Courtney Brown from one of his remote viewing sessions with Ed Dames as a guide. It was in his book, great book. Too bad about him. I think he was politically assassinated." Chris in Beaverton, Oregon. Well, Chris, it's still just as good a quote. And what I would say regarding the political assassination part is no, Chris, it was political suicide, actually, political suicide. Anyway, whoever said it, and it was Courtney. It was good. And then one more little item here, Art. I'll send you a free energy toy. You can consider this a contract. If you do not have a free energy device in hand in one month, I'll send you a $100 bill in its place. To be perfectly explicit, this device will sit on your desk and perform work without any mechanical, electrical, or chemical connections. It will have no batteries, no gears or levers. It will need no winding up or shocking or effort on your part to work. It will have observable continuous movement to give evidence of energy being expended. The shelf life will be 100 years plus. Okay. All right. Back now to Wayne Green in New Hampshire, the Live Free or Die state. How come you're not dead yet?
@@ -2849,7 +2849,7 @@ Okay. I'll look forward to that.
 It's incredible. They came over here and recorded, and they went on to Grand Ole Opry, and well, they're just an amazing group.
 
 [02:21:19] Art Bell:  
-Indeed. First time caller line. You're on the air with Wayne Green.
+Indeed. First-time caller line. You're on the air with Wayne Green.
 
 [02:21:29] Wayne Green:  
 Hello.

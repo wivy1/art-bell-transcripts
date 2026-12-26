@@ -162,7 +162,7 @@ I have no comment on that. Third question.
 Oh, okay. George Bush, what do you think of George Bush and the other? I don't know if you've heard about the committee he got together that wants to go to Egypt for 2000, and also the connection is that Egypt has with the Book of Revelation.
 
 [00:28:46] Art Bell:  
-I'm afraid that's like your second question, sir. I appreciate your call, though. Thank you very much. See answer to second question. First time caller line, you're on the air. Hi.
+I'm afraid that's like your second question, sir. I appreciate your call, though. Thank you very much. See answer to second question. First-time caller line, you're on the air. Hi.
 
 [00:29:00] Caller 3 (Noreen):  
 Thank you, Art, for taking my call.
@@ -1089,7 +1089,7 @@ I want to give you an opportunity. We're going to go to the phones here in this 
 It's available at most of the big bookstores, you know, Barnes & Noble, Borders, that sort of thing, and of course you can get on the internet at `amazon.com`.
 
 [01:40:16] Art Bell:  
-And I think we've got a link to that on my website, so they could go there. All right. Very good. So available nationally and `amazon.com` through my website. Blah blah blah. So that's good. That's easy. First time caller line, you're on the air with Peter Novak. Good morning to you.
+And I think we've got a link to that on my website, so they could go there. All right. Very good. So available nationally and `amazon.com` through my website. Blah blah blah. So that's good. That's easy. First-time caller line, you're on the air with Peter Novak. Good morning to you.
 
 [01:40:35] Caller 7 (Sunny):  
 Hello, Art.
@@ -2148,7 +2148,7 @@ Well, it relies on a repeater a lot of times.
 Well, if you're going to go for extreme extreme distance, yeah.
 
 [02:36:36] Art Bell:  
-Well, yeah, but without a repeater, thank you very much. Most handhelds are restricted to a very short communication distance. Even the good ones, you know, they're just-they're not meant for long-distance communications. That's why you have repeaters, and are repeaters subject to Y2K? Well, let me see. It would be possible that some aspects of the control processor, if they have one, could indeed be so. Or it could be a simple lash up with no processing at all. Could be either way, I suppose. First time caller line, you're on the air. Hi.
+Well, yeah, but without a repeater, thank you very much. Most handhelds are restricted to a very short communication distance. Even the good ones, you know, they're just-they're not meant for long-distance communications. That's why you have repeaters, and are repeaters subject to Y2K? Well, let me see. It would be possible that some aspects of the control processor, if they have one, could indeed be so. Or it could be a simple lash up with no processing at all. Could be either way, I suppose. First-time caller line, you're on the air. Hi.
 
 [02:37:20] Caller 22:  
 Hey, Art. How you doing?
@@ -2208,7 +2208,7 @@ All right, you're just over the hill in Las Vegas. Time's up.
 For a break here at the top of the hour.
 
 [02:40:16] Art Bell:  
-That's Ross Mitchell, voice of Ross Mitchell, and he's making. Since my area code has changed, actually it's in the process of changed. I really feel so violated about that. Incidentally, he's making new bumpers, and I've offered up a suggestion today. And it's if he does it, it's really going to be a cool bumper number bumper. Anyway, there'll be new ones soon because of my new area code. Has that happened to you? For a while, you feel violated. They have taken your number. Soon, your name. First time caller line, you're on the air. Hi.
+That's Ross Mitchell, voice of Ross Mitchell, and he's making. Since my area code has changed, actually it's in the process of changed. I really feel so violated about that. Incidentally, he's making new bumpers, and I've offered up a suggestion today. And it's if he does it, it's really going to be a cool bumper number bumper. Anyway, there'll be new ones soon because of my new area code. Has that happened to you? For a while, you feel violated. They have taken your number. Soon, your name. First-time caller line, you're on the air. Hi.
 
 [02:40:59] Caller 23:  
 Hey,
@@ -2508,7 +2508,7 @@ And call me from the hospital.
 Will do.
 
 [02:50:07] Art Bell:  
-All right. First time caller line. You're on the air. Hello.
+All right. First-time caller line. You're on the air. Hello.
 
 [02:50:11] Caller 27 (Jean):  
 Hi, Art. This is Jean from Seattle.
@@ -2895,7 +2895,7 @@ Only thing about them though. Yeah. Teeth aren't right.
 No. Oh, that could be a canine.
 
 [03:05:34] Art Bell:  
-Yeah. No, they. But see, they don't look right for canine teeth. They look. They look too big, and in a lot of cases, there, you know, the specific teeth that are sticking out look closer to something in Alien. Remember with Sigourney Weaver, almost like that. First time caller line, you're on the air. Hi.
+Yeah. No, they. But see, they don't look right for canine teeth. They look. They look too big, and in a lot of cases, there, you know, the specific teeth that are sticking out look closer to something in Alien. Remember with Sigourney Weaver, almost like that. First-time caller line, you're on the air. Hi.
 
 [03:05:59] Caller 30 (Kiki):  
 Yes, this is Kiki in Kissimmee, Florida.
@@ -3201,7 +3201,7 @@ Yeah, but you know what? My dad used to say that about Paul Anka.
 Yeah, mine did too. Okay, take care of yourself, Art, and God bless.
 
 [03:17:13] Art Bell:  
-All right, see you later. All the early Paul Anka and Elvis Presley and all that stuff. So my dad said, "My God, you call that music?" You know. So we are our father's Oldsmobile, mostly. First time caller line, you're on the air.
+All right, see you later. All the early Paul Anka and Elvis Presley and all that stuff. So my dad said, "My God, you call that music?" You know. So we are our father's Oldsmobile, mostly. First-time caller line, you're on the air.
 
 [03:17:31] Caller 34 (Dan):  
 Hi, Art. This is Dan calling from Tucson.

@@ -655,7 +655,7 @@ Good morning, Art and William. This is Paul calling from Canton, Ohio.
 Yes.
 
 [01:03:16] Caller 3 (Paul):  
-Longtime listener, first time caller.
+Longtime listener, first-time caller.
 
 [01:03:18] Art Bell:  
 Yes, sir.

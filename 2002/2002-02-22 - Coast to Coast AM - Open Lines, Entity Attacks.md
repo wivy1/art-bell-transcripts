@@ -148,7 +148,7 @@ Exactly.
 And basically, I believe they exist. I think that it's kind of a gift that maybe they expand upon. I think it's an easy matter to draw life force away from living beings. I've had a couple other experiences, but that by far was the most the strongest one.
 
 [00:29:14] Art Bell:  
-That'll do. And all I can do is sort of picture her with a satisfied cigarette, sort of after her meal, sort of looking at them, saying, "Thanks, that was great." You know, obviously they munched down on some kind of food, and she psychically munched down on them. First time caller line, you're on the air. Hello.
+That'll do. And all I can do is sort of picture her with a satisfied cigarette, sort of after her meal, sort of looking at them, saying, "Thanks, that was great." You know, obviously they munched down on some kind of food, and she psychically munched down on them. First-time caller line, you're on the air. Hello.
 
 [00:29:40] Caller 4 (Frank):  
 Hello, Mr. Bell, this is Frank, Orlando, Florida.
@@ -334,7 +334,7 @@ And it was a very rapid shaking that began as she moved backwards.
 Yeah, just like I don't know, like Almost like a vibration. Like a vibration. Yes.
 
 [00:36:47] Art Bell:  
-Oh man. Yeah. I appreciate the call, sir. Thank you. It reminds me a little bit of that incident in the state of Washington. Do you remember the description of by Jonathan Reed, Doctor Jonathan Reed of the alien? Do you remember the description of the alien when it was encountering the dog? Somehow or another, when he began to describe what he had seen, it sounded an awful lot like that to me. Then, of course, that poor dog literally turned inside out on itself as shaking, this vibration, very rapid back and forth vibration continued. It's kind of like the caller just described, huh? Anyway, great to have you on board. This is Friday night, Saturday morning into the weekend with Coast to Coast AM, open lines all the way. I'm Art Bell. Stay right where you are. Good morning. Open lines, leaning toward entity attacks for the night, but breaking news now has anthrax, maybe in Atlanta. Civilian workers at a U.S. Army Reserve Command headquarters found a bag containing white powder on Friday. Initial tests, and they are only initial right now, but they do anthrax again. You know that mysterious rash. I'm beginning to get fast blasts from people saying they're reading stories saying now it's beginning to affect adults as well. Interesting, interesting, interesting. East of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Gone like the wind. Wildcard line, you're on the- Oh, maybe not. Hello there. Hello there. Somebody is there somehow. Oh. Oh. Wonder what's going on with my telephone system. I can hear somebody there. Is there somebody there? Going once, going twice, gone. First time caller line. You're on the air.
+Oh man. Yeah. I appreciate the call, sir. Thank you. It reminds me a little bit of that incident in the state of Washington. Do you remember the description of by Jonathan Reed, Doctor Jonathan Reed of the alien? Do you remember the description of the alien when it was encountering the dog? Somehow or another, when he began to describe what he had seen, it sounded an awful lot like that to me. Then, of course, that poor dog literally turned inside out on itself as shaking, this vibration, very rapid back and forth vibration continued. It's kind of like the caller just described, huh? Anyway, great to have you on board. This is Friday night, Saturday morning into the weekend with Coast to Coast AM, open lines all the way. I'm Art Bell. Stay right where you are. Good morning. Open lines, leaning toward entity attacks for the night, but breaking news now has anthrax, maybe in Atlanta. Civilian workers at a U.S. Army Reserve Command headquarters found a bag containing white powder on Friday. Initial tests, and they are only initial right now, but they do anthrax again. You know that mysterious rash. I'm beginning to get fast blasts from people saying they're reading stories saying now it's beginning to affect adults as well. Interesting, interesting, interesting. East of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Gone like the wind. Wildcard line, you're on the- Oh, maybe not. Hello there. Hello there. Somebody is there somehow. Oh. Oh. Wonder what's going on with my telephone system. I can hear somebody there. Is there somebody there? Going once, going twice, gone. First-time caller line. You're on the air.
 
 [00:39:22] Caller 6:  
 Hello.
@@ -952,7 +952,7 @@ Yeah, the Addams Family.
 And they seem to get along pretty well. Just a little misunderstood. A little bit sacrifice here and there.
 
 [01:10:38] Art Bell:  
-Yeah, I can't do it. The Addams Family stopped me. There are limits, the Addams Family. First time caller line, you're on the air. Hello.
+Yeah, I can't do it. The Addams Family stopped me. There are limits, the Addams Family. First-time caller line, you're on the air. Hello.
 
 [01:10:49] Caller 12:  
 Hi, Art.
@@ -1078,7 +1078,7 @@ Said he was down on all fours, sort of human looking, big muscled, but on all fo
 I don't think of myself as an expert on demonic possession or even mental illness, but I do believe that a mental illness can make anybody think that they have the power to turn into a werewolf. There haven't been any actual cases.
 
 [01:15:14] Art Bell:  
-Well, the only problem with all that, sir, is that there are actual sightings out there. And sure, there are those who may delude themselves to the degree that they believe they're werewolves. That doesn't mean there aren't werewolves. That just means there are deluded people, and maybe things that we don't know about moving real fast out there from the high desert, I'm Art Bell. Right, here we go into the night once again. First time caller line, you are on the air. Hello.
+Well, the only problem with all that, sir, is that there are actual sightings out there. And sure, there are those who may delude themselves to the degree that they believe they're werewolves. That doesn't mean there aren't werewolves. That just means there are deluded people, and maybe things that we don't know about moving real fast out there from the high desert, I'm Art Bell. Right, here we go into the night once again. First-time caller line, you are on the air. Hello.
 
 [01:16:03] Caller 14:  
 Hi, how are you?
@@ -1396,7 +1396,7 @@ Well, I, you know, it's pretty odd. I mean, it's pretty isolated, and I wouldn't
 Like, yeah, but the thing I was thinking of is if these are an energy that has not left the planet and keeps going through the same thing, I don't know what you call them.
 
 [01:28:53] Art Bell:  
-You call them? We call them tape loop ghosts, and if that's actually what you're referring to, and that is an entity or a life force or whatever that may not be the consciousness of a deceased person, but rather the spiritual remains of them, the sort of deep echo of them, that just simply keeps repeating the same thing over and over again. First time caller line, you're on the air. Hello.
+You call them? We call them tape loop ghosts, and if that's actually what you're referring to, and that is an entity or a life force or whatever that may not be the consciousness of a deceased person, but rather the spiritual remains of them, the sort of deep echo of them, that just simply keeps repeating the same thing over and over again. First-time caller line, you're on the air. Hello.
 
 [01:29:25] Caller 18:  
 Good morning.
@@ -1663,7 +1663,7 @@ I know, but there's a lot of security around jet airplanes these days, sir.
 Well, I used to work at an airport. I'm a certified aircraft mechanic. I don't do that anymore. I do-believe it or not-I do air conditioning now. It pays better, and there's less paperwork. That's another story.
 
 [01:37:47] Art Bell:  
-Listen, I couldn't agree more with you. And if we can get somebody who can get us a sample, then I'm all for it. I'm all for it. I guess you would have to get several before you'd have anything absolutely conclusive, wouldn't you? You'd have to get several samples. But getting one at altitude would be probably the ultimate way to do it, because for all we know, it's mixed at some other point. I mean, who knows? All I know is that what used to be contrails are definitely not what we have today. We have something utterly different now. Could that be a change in atmospherics? I tend to think not, but I suppose you can't rule that one out either. In other words, jet fuel or jet exhaust is reacting with the atmosphere in some way that it did not previously. But one thing's for damn sure: whatever it is that's up there is doing what people are saying. I've seen it myself so many times. It's not even funny. It turns into a kind of a weird, hazy, gloomy sort of day where the sun is barely making it through, and all this grows from what you know begins as what we think of as contrails. I mean, it's just a natural fact. It's going on, and it's either because of a change in the atmosphere itself, or because of a change of what's being put into the atmosphere. First time caller line, you're on the air. Hello.
+Listen, I couldn't agree more with you. And if we can get somebody who can get us a sample, then I'm all for it. I'm all for it. I guess you would have to get several before you'd have anything absolutely conclusive, wouldn't you? You'd have to get several samples. But getting one at altitude would be probably the ultimate way to do it, because for all we know, it's mixed at some other point. I mean, who knows? All I know is that what used to be contrails are definitely not what we have today. We have something utterly different now. Could that be a change in atmospherics? I tend to think not, but I suppose you can't rule that one out either. In other words, jet fuel or jet exhaust is reacting with the atmosphere in some way that it did not previously. But one thing's for damn sure: whatever it is that's up there is doing what people are saying. I've seen it myself so many times. It's not even funny. It turns into a kind of a weird, hazy, gloomy sort of day where the sun is barely making it through, and all this grows from what you know begins as what we think of as contrails. I mean, it's just a natural fact. It's going on, and it's either because of a change in the atmosphere itself, or because of a change of what's being put into the atmosphere. First-time caller line, you're on the air. Hello.
 
 [01:39:12] Caller 20:  
 Hello.
@@ -2467,7 +2467,7 @@ Well, that can happen. Yeah, I follow what you're saying, but the moisture conte
 Well, it was pretty strange looking though, because I'd never seen it before, and I've looked at. Well, I always look at the sky.
 
 [02:06:06] Art Bell:  
-I hear you, but I okay. I've seen a lot of interesting, very, very interesting, even puzzling things like what she just talked about. I've even seen now. Some freak out. I think I've seen two suns. I actually think that I've seen two suns. Now I'm sure it's an optical conclusion of some sort, but it really has looked like there were two suns at one time. Now it's probably some sort of highly intense reflection on a cloud from the sun itself that causes that effect. But boy, I'll tell you, to the eye, you would swear that you're seeing two suns. First time caller line. You're on the air.
+I hear you, but I okay. I've seen a lot of interesting, very, very interesting, even puzzling things like what she just talked about. I've even seen now. Some freak out. I think I've seen two suns. I actually think that I've seen two suns. Now I'm sure it's an optical conclusion of some sort, but it really has looked like there were two suns at one time. Now it's probably some sort of highly intense reflection on a cloud from the sun itself that causes that effect. But boy, I'll tell you, to the eye, you would swear that you're seeing two suns. First-time caller line. You're on the air.
 
 [02:06:50] Caller 26:  
 Hello, Art.

@@ -404,7 +404,7 @@ All right. Well, I guess it's a good deal for all of us if the message gets out,
 Sure.
 
 [00:36:16] Art Bell:  
-Good luck to all of us. First time caller line, you're on the air. Hello.
+Good luck to all of us. First-time caller line, you're on the air. Hello.
 
 [00:36:22] Caller 5:  
 Yes, sir.
@@ -416,7 +416,7 @@ Yes.
 I'm glad I got you. It's the first time I've ever tried to get you. I can't believe I got through.
 
 [00:36:28] Art Bell:  
-That's how it can happen. That's why we have a first time caller line. Where are you?
+That's how it can happen. That's why we have a first-time caller line. Where are you?
 
 [00:36:32] Caller 5:  
 Yes. I'm Lexington, Kentucky.
@@ -1994,7 +1994,7 @@ It's like launching, I guess.
 My feet braced up against the wall, and a cold one in my hand.
 
 [02:11:34] Art Bell:  
-Yeah, good. All right. First time caller line. You're on the air with Brian Walker. Hello.
+Yeah, good. All right. First-time caller line. You're on the air with Brian Walker. Hello.
 
 [02:11:39] Caller 7:  
 Hi. How you doing?
@@ -2546,7 +2546,7 @@ I'm all for you, and I'm telling you, I think you can do it.
 Well, thank you, and I believe I've had that come from a lot of people, and some people that very important because they know this field. And my whole thinking is that I don't know that I can't do it, which means that I believe that I can do it.
 
 [02:34:39] Art Bell:  
-That's right. I really think you can. I think you're doing it right. First time caller line. You're on the air with Brian. Hello. Hello there.
+That's right. I really think you can. I think you're doing it right. First-time caller line. You're on the air with Brian. Hello. Hello there.
 
 [02:34:47] Caller 11:  
 Hello. Yes,
@@ -3398,7 +3398,7 @@ Well, you know, we might be able to say if we would go there.
 That's true.
 
 [03:18:50] Art Bell:  
-All right, let's get the phones. A lot of people. First time caller line. You're on the air with Brian Walker. Hi.
+All right, let's get the phones. A lot of people. First-time caller line. You're on the air with Brian Walker. Hi.
 
 [03:18:56] Caller 20 (Isometria):  
 Hi, Brian. Ah. Hi, Art.

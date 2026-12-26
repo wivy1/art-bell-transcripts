@@ -686,7 +686,7 @@ First-time callers are always welcome at area code 702-727-1222, 702-727-1222. T
 All ready.
 
 [01:06:51] Art Bell:  
-All right. On the toll free line, you're on the air with Lindsey Williams. Hi.
+All right. On the toll-free line, you're on the air with Lindsey Williams. Hi.
 
 [01:06:55] Caller 1 (Jerry):  
 Hello, Art.
@@ -777,7 +777,7 @@ All right, ma'am. We're going to hold it there, Lindsey. As you well know, we mu
 Yes, I would not give any names out on the air.
 
 [01:10:54] Art Bell:  
-All right, on the toll free line, you're on the air with Lindsey Williams. Hello.
+All right, on the toll-free line, you're on the air with Lindsey Williams. Hello.
 
 [01:10:58] Caller 3 (Sarah):  
 Hello. This is Sarah from Columbia, Missouri.
@@ -974,7 +974,7 @@ Well, so then, what good the advice of Lindsey Williams to bolster your immune s
 Well, I personally would like to be one of the survivors. Hi, I think there are millions of other Americans there that don't know what to do, that if they knew what to do, would likewise like to be amongst that group that do survive and make it through. Because after all, what a wonderful world it's going to be after all that's over with. So yes, I definitely feel that there are many people listening to your program tonight who would like to be amongst the survivors.
 
 [01:27:44] Art Bell:  
-I'd say it's probably a safe bet. On the toll free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there.
+I'd say it's probably a safe bet. On the toll-free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there.
 
 [01:27:51] Caller 6:  
 Hello.
@@ -1030,7 +1030,7 @@ Quite to the contrary, they are. Doctors still use mercury. In fact, the doctor 
 So he came across the border from Tijuana, and after he finished, he said, "Why don't you American doctors?" Now, this is his word privately to me. He said, "Why don't you American doctors tell the American people the truth? Why do you have to ask a person from Tijuana to come over and speak to your dental association?" And the response was, "If the American people-" Now this is his personal words to me, almost verbatim, if I can remember it correctly. He said, "If the American people knew the truth about how deadly mercury is, the American Dental Association would have so many suits on their hands that they could never handle them."
 
 [01:32:29] Art Bell:  
-All right, I promised heavy listener participation this hour. I better stick up to it. On the toll free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there. No, you're not there. On the toll free line- make that first-time caller line. You're on with Lindsey Williams. Hi.
+All right, I promised heavy listener participation this hour. I better stick up to it. On the toll-free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there. No, you're not there. On the toll free line- make that first-time caller line. You're on with Lindsey Williams. Hi.
 
 [01:32:45] Caller 7:  
 Hello, all right. Hello. Make it through. Been listening to the program.

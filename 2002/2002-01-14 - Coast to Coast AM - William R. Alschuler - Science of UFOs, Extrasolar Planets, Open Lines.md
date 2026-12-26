@@ -157,7 +157,7 @@ Yeah, there you are.
 Okay.
 
 [00:21:48] Art Bell:  
-All right. Thank you very much, and take care. She's right. She's exactly right. You ever seen those? I always wonder about the person who's sent down, and no doubt they send them down into the most probably the most chaotic part of the floor, you know, so you get the most dramatic effect. Oh my God, the market's crashing! It's down five hundred and forty points. We just don't understand it. You know, and people are rushing by, and phones are ringing, and people are screaming, and you know, and they do that for the effect. It's so it's kind of like when there's a hurricane. They send some reporter down to where they figure the eye is going to cross land, you know, and he's got to stand there and report. Same deal with stock market. First time caller line, you're on the air. Hello.
+All right. Thank you very much, and take care. She's right. She's exactly right. You ever seen those? I always wonder about the person who's sent down, and no doubt they send them down into the most probably the most chaotic part of the floor, you know, so you get the most dramatic effect. Oh my God, the market's crashing! It's down five hundred and forty points. We just don't understand it. You know, and people are rushing by, and phones are ringing, and people are screaming, and you know, and they do that for the effect. It's so it's kind of like when there's a hurricane. They send some reporter down to where they figure the eye is going to cross land, you know, and he's got to stand there and report. Same deal with stock market. First-time caller line, you're on the air. Hello.
 
 [00:22:33] Caller 5:  
 Hi.
@@ -511,7 +511,7 @@ Did you hear the trucker's story I read earlier?
 I think I was in the shower.
 
 [00:35:38] Art Bell:  
-Oh, then you're going to want to catch that in the repeat. Yes, thank you very much. Those, this whole thing about lights or plasma balls, if you will, is something to consider. Plasma balls. The most recent science on this is they are discovering these plasma balls are able to sustain themselves in the atmosphere, and even grow in strength in the atmosphere. But at the bare minimum, sustain themselves, and that defies all laws of physics. Anything that generates something like that, could imagine lightning doing it or something or another. It would be a process that would slowly lessen until finally it exploded or winked out or the energy was used or whatever. That's the way things work. But that's not the way these plasma balls work. This is now documented science. First time caller line, you're on the air.
+Oh, then you're going to want to catch that in the repeat. Yes, thank you very much. Those, this whole thing about lights or plasma balls, if you will, is something to consider. Plasma balls. The most recent science on this is they are discovering these plasma balls are able to sustain themselves in the atmosphere, and even grow in strength in the atmosphere. But at the bare minimum, sustain themselves, and that defies all laws of physics. Anything that generates something like that, could imagine lightning doing it or something or another. It would be a process that would slowly lessen until finally it exploded or winked out or the energy was used or whatever. That's the way things work. But that's not the way these plasma balls work. This is now documented science. First-time caller line, you're on the air.
 
 [00:36:42] Caller 11 (Don):  
 Hello, Art.
@@ -1722,7 +1722,7 @@ Yeah,
 I want it.
 
 [02:00:55] Art Bell:  
-That's right. All right. Well, listen, we've got phone calls, and I would like to. Good. So, no, plenty of phone calls. So let's give it a try. First time caller line, you're on the air with Professor Alschuler. Hi.
+That's right. All right. Well, listen, we've got phone calls, and I would like to. Good. So, no, plenty of phone calls. So let's give it a try. First-time caller line, you're on the air with Professor Alschuler. Hi.
 
 [02:01:10] Caller 12 (Mike):  
 Hello, my name is Mike,
@@ -1973,7 +1973,7 @@ It would no doubt then create warmer places where it had been cool, perhaps, and
 Right. I don't know if you've ever seen a portrayal of this, but for a while there was on display at the Old State House in Boston an oil painting of the Boston Harbor in Revolutionary times, and the whole harbor was frozen over to the extent that big sledges could go out and pull freight off the ships that were frozen into the ice a mile out, and that simply doesn't happen now. You see the Boston Harbor get iced, but it's chunks of ice floating around in the water. You never see it frozen solid.
 
 [02:22:08] Art Bell:  
-Okay, more phone calls. First time caller line. You're on the air with the professor. Good morning.
+Okay, more phone calls. First-time caller line. You're on the air with the professor. Good morning.
 
 [02:22:14] Caller 15 (Ryan):  
 Hello.

@@ -1773,7 +1773,7 @@ Well, okay, back we go now to Richard C. Hoagland in the beautiful mountains of 
 Yes, sir.
 
 [01:53:14] Art Bell:  
-Here they come. First time caller line. Your turn with Richard C. Hoagland. You're on the air.
+Here they come. First-time caller line. Your turn with Richard C. Hoagland. You're on the air.
 
 [01:53:19] Caller 5:  
 Good morning.

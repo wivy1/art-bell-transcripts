@@ -262,7 +262,7 @@ No, this happened before that.
 Okay. All right. Well, it's very specific, Cheyenne Mountain in Colorado. So I've got it down. Yours is going to be number 5.
 
 [00:25:12] Caller 5 (Jody):  
-Okay, and I'm a long time listener. I'm glad to speak with you, Art.
+Okay, and I'm a long-time listener. I'm glad to speak with you, Art.
 
 [00:25:16] Art Bell:  
 Thank you, hon. Take care.

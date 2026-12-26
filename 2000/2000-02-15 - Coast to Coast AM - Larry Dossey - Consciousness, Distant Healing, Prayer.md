@@ -5,7 +5,7 @@
 **Topics:** Consciousness, Distant Healing, Prayer  
 
 [00:00:59] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:34] Art Bell:  
 Heartaches, teardrops. That was my day yesterday. Today will be better. Coming up shortly is Doctor Larry Dossey. I'll tell you all about him. Doctor Dossey is a physician of internal medicine, very standard, right? Formerly with the Dallas Diagnostic Association and former chief of staff of Medical City Dallas Hospital. So very mainstream. After graduating with high honors from the University of Texas in Austin, he received his M.D. degree from Southwestern Medical School in Dallas in 1967. Following internship, he served as a battalion surgeon in Vietnam, later completing his residency in internal medicine at the Veterans Administration Hospital and Parkland Hospital in Dallas, remember Parkland. Dossey is a past president of the Isthmus Institute of Dallas, an organization dedicated to exploring the possible convergences of science and religious thought. He lectures widely in the U.S. and abroad. In '88, he delivered the annual Mahatma Gandhi Memorial Lecture in New Delhi, India, the only physician ever invited to do that. He's published again and again, as you must do in that position, I guess.
@@ -123,7 +123,7 @@ Yeah, this was in a moment of you know brazen honesty, and so Feynman told it li
 Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very accurate-I don't know-record, I guess, of how time, in fact, is passing in a very linear fashion, right down to the billionths of a second. Right. They've got that. So I mean, there, there really is, there really is a linear time, and it's hard to imagine. Hold on, Doctor. We're at the bottom of the hour. We'll come right back to this. I'm Art Bell, and this is Coast to Coast AM with Doctor Larry Dossey.
 
 [00:20:46] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:22] Art Bell:  
 It certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, "Don't ask me about that."
@@ -359,7 +359,7 @@ Well, that's for sure.
 All right, hold on, Doctor. Top of the hour already. Doctor Larry Dossey is my guest, and we're talking about, you know, the kind of stuff we talk about here: our minds, our souls, our non-local experiences, prayer, the fact that it really does work. But I guess we're asking how come it works, Why it works? We'll be back.
 
 [00:40:42] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:18] Art Bell:  
 Good morning, everybody. Doctor Larry Dossey is here, a conventional researcher into the unconventional. An interesting and very, very difficult topic from a lot of points of view, and I suppose I'm not making it easy with the questions I'm asking. We'll get back to Doctor Dossey in a moment. All right. Once again, Doctor Larry Dossey, M.D., and he has he's written so many books. The latest one, Reinventing Medicine, but he's gone down a kind of a non-traditional path in looking at consciousness and really a whole lot more than just consciousness. But that's where we've been going so far.
@@ -537,7 +537,7 @@ But I found that as this information about particularly the intercessory prayer 
 Hold on one second. We'll be right back.
 
 [00:59:13] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:59:53] Art Bell:  
 Not many raindrops around here lately. All right. Once again, Dr. Larry Dossey, doctor, that radiologist. How's he doing?
@@ -795,7 +795,7 @@ Well,
 I take it very seriously. I think that there's a huge spectrum of how non-linear time manifests, Art, and I think this is a classic example of that. What we have are overlapping events, to the extent that past and present and future just really lose their meaning. I think that the best proof or evidence that this sort of thing can't happen is to have exactly the sort of experience that this person described. This is not rational, and I think that there's no way that you will ever be able to convince somebody who believes in linear time that there's anything to this sort of experience. But for the individual who experiences it, that erases the indecision about it.
 
 [01:22:19] Art Bell:  
-All right, here come the phones. First time caller line, you're on the air with Doctor Larry Dossey. Hi. Hello, actually, Dossey. That's correct, correct, isn't it, Dossey?
+All right, here come the phones. First-time caller line, you're on the air with Doctor Larry Dossey. Hi. Hello, actually, Dossey. That's correct, correct, isn't it, Dossey?
 
 [01:22:31] Larry Dossey:  
 Dossey, D-O-S-S-E-Y.
@@ -1153,7 +1153,7 @@ Okay, so once you had the training wheels come off, how did you apply that to yo
 It became such a an innate, ingrained part of me that I didn't have to wait until I began to get a headache to do this. It became something that I incorporated automatically. It was it became intrinsic, so that the headaches just stopped. It wasn't that I waited till that warning sign and then turned on my biofeedback skills.
 
 [01:50:56] Art Bell:  
-Got you. All right, first time caller line. You're on the air with Doctor Larry Dossey. Hi.
+Got you. All right, first-time caller line. You're on the air with Doctor Larry Dossey. Hi.
 
 [01:51:01] Caller 7 (Jeremy):  
 Hi, this is Jeremy in Burlington, Vermont. How are you doing?
@@ -1288,7 +1288,7 @@ Oh, I've got a very very interesting New York Times story here that I thought yo
 Now, I'd like you to consider the following from the New York Times. It's by James Glanz, G-L-A-N-Z. "The discovery two years ago that the expansion of the universe is speeding up has presented physicists and cosmologists with a major problem. The gravity of all the known matter and energy in our own universe should slow that expansion, not speed up." Think about it. Right? There was, most people think, a big bang, and everything was blown outward. Well, if anything, the laws of everything we know suggest that as time billions of years would go on, those objects would be expanding at a slower rate, not a faster rate. But it's not true. The cosmologists who have made this proposal concede it is a radical proposal, but they are now suggesting that the acceleration effect may be because of another universe. In other words, something is pushing us out. Something with extra dimensions that may exist beyond our own three-dimensional world, pushing us. Now, what other explanation would you have? And and this is going to be, of course, a pretty good question, I guess, for Dr. Ross tomorrow night. What other explanation would you come up with when trying to explain why things are moving faster rather than slower following the old Big Bang? It just doesn't make sense. Well, all right, here we go. Open lines. Anything you would like to talk about is fair game. Unscreened talk radio. Here we go.
 
 [02:03:01] Art Bell:  
-First time caller line. You're on the air. Good morning.
+First-time caller line. You're on the air. Good morning.
 
 [02:03:03] Caller 9 (Kathy):  
 Hi.
@@ -1419,7 +1419,7 @@ Oh, I trust me, I know.
 Sorry.
 
 [02:07:49] Art Bell:  
-See you later. I know. I never heard of a 30-minute LSD trip. Have you? My memory is that they last oh a good long time-eight, ten, twelve, thirteen hours or more. Typical. I read that somewhere, of course. First time caller, line on the air. Hello.
+See you later. I know. I never heard of a 30-minute LSD trip. Have you? My memory is that they last oh a good long time-eight, ten, twelve, thirteen hours or more. Typical. I read that somewhere, of course. First-time caller, line on the air. Hello.
 
 [02:08:16] Caller 12:  
 Hello, Art. How you doing tonight?
@@ -1559,7 +1559,7 @@ Yeah.
 And I had seen a picture of the ozone hole in the Antarctic, and I was shocked to see one that was huge over the Northwest here. And I live just down down the island from him. He lives up a ways from me, and I don't know exactly what's going on, but I'm absolutely shocked and amazed to see these huge contrails. And I'm wondering if if they're spraying to make a patch, then that means that there are some undesirable effects. And one thing I wondered is if the ozone layer is not covered, maybe there is a immune suppressant effect because of the radiation that would be coming in. Yeah,
 
 [02:12:57] Art Bell:  
-We well, we can imagine all kinds of terrible things, sir. All kinds of things, and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
+We well, we can imagine all kinds of terrible things, sir. All kinds of things, and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First-time caller line, you are on the air. Good morning.
 
 [02:13:21] Caller 15:  
 Wow, I made it.
@@ -1676,10 +1676,10 @@ Thing. Right.
 I've considered that really carefully and don't reject it as absolutely possible. And so the antithesis of everything that we've talked about tonight is certainly possible. And it may be that as you can cure people, you can kill them. In fact, in a way, we touched on that with the doctor a little bit earlier, didn't we? Remember this from the other night? We'll be right back.
 
 [02:20:47] Ross Mitchell (recording):  
-Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:21:24] Art Bell:  
-Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM. All right, here we go again. Open lines. First time caller line. You're on the air. Good morning.
+Ah, good morning. Memories, huh? Memories from the last millennium. Good morning, everybody. I'm Art Bell, and this is Open Lines on Coast to Coast AM. All right, here we go again. Open lines. First-time caller line. You're on the air. Good morning.
 
 [02:21:53] Caller 17 (Jasmine):  
 Hi.
@@ -1811,7 +1811,7 @@ Right.
 And perhaps the pyramids are propulsion system for this Earth that we're on, and the Earth came from that solar system that we're from.
 
 [02:24:53] Art Bell:  
-Well, that's a lot of imagining. I've been to the pyramids; they do appear to have been built by the Egyptians. We still don't know how. That's you know, you don't reject anything out of hand, but that's pushing the envelope pretty far for me. But you never know. Truth is usually stranger than fiction, so who knows? First time caller line, you're on the air.
+Well, that's a lot of imagining. I've been to the pyramids; they do appear to have been built by the Egyptians. We still don't know how. That's you know, you don't reject anything out of hand, but that's pushing the envelope pretty far for me. But you never know. Truth is usually stranger than fiction, so who knows? First-time caller line, you're on the air.
 
 [02:25:18] Caller 19 (Christopher):  
 Art,
@@ -2041,7 +2041,7 @@ They said, "You made it." I was almost to heaven.
 [02:31:59] Art Bell:  
 I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
 
-First time callers, area code 775-727-1222. First time caller line, you're on the air.
+First time callers, area code 775-727-1222. First-time caller line, you're on the air.
 
 [02:32:46] Art Bell:  
 Hi.

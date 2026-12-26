@@ -590,7 +590,7 @@ No connection.
 No connection at all.
 
 [00:52:18] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Zahi Hawass. Hello. Hello there.
+All right. First-time caller line. You're on the air with Dr. Zahi Hawass. Hello. Hello there.
 
 [00:52:25] Caller 1 (Mary):  
 Oh, hello.

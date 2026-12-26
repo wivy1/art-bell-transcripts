@@ -106,7 +106,7 @@ It's quite a crowd, yeah, bigger than a lot of cities in America. All right, my 
 Happy New Year!
 
 [00:20:22] Art Bell:  
-Take care. Oh, I should have asked him if he wanted to make a prediction. All right, well then, I've had my Times Square call. That's what I wanted, and so now I will free up the East of the Rockies line for all those craving to make a prediction. And that line again is 1-800-825-5033. On the first time caller line, you're on the air.
+Take care. Oh, I should have asked him if he wanted to make a prediction. All right, well then, I've had my Times Square call. That's what I wanted, and so now I will free up the East of the Rockies line for all those craving to make a prediction. And that line again is 1-800-825-5033. On the first-time caller line, you're on the air.
 
 [00:20:47] Caller 2:  
 Hi.

@@ -1535,7 +1535,7 @@ Well, you know, David.
 Yes,
 
 [01:54:07] Art Bell:  
-I don't even know, I don't even know right now that I want to talk about it much more. I we'll stop it. Let's go to the phones. All right. Okay. First time caller line, you're on the air with David Oates. Hi.
+I don't even know, I don't even know right now that I want to talk about it much more. I we'll stop it. Let's go to the phones. All right. Okay. First-time caller line, you're on the air with David Oates. Hi.
 
 [01:54:19] Caller 3 (J.T.):  
 Yes, Art. How you doing? The best of holidays to you and your family, David. You as well.
@@ -1964,7 +1964,7 @@ Well, listen, I appreciate the comment. I, you know, this always happens, David.
 Yeah, and how many where do you go with it, it's tough sometimes.
 
 [02:18:47] Art Bell:  
-It is first time caller line. You're on the air with David Oates. Hi.
+It is first-time caller line. You're on the air with David Oates. Hi.
 
 [02:18:51] Caller 12 (Matthew):  
 Hello. Hello. My name is Matthew.

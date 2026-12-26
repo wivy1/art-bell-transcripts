@@ -1881,7 +1881,7 @@ All right. The article that I told you about in the its front page, Dallas Morni
 We are here.
 
 [02:37:46] Art Bell:  
-Okay, back to the phones we go. First time caller line, you're on the air with Stan and Holly in Australia. Hello.
+Okay, back to the phones we go. First-time caller line, you're on the air with Stan and Holly in Australia. Hello.
 
 [02:37:54] Caller 7 (John):  
 Good morning.
@@ -2055,7 +2055,7 @@ I don't have my invitation to the underground control center yet. Do you have yo
 No, but I'm going to keep my eye on any of the big CEOs of the major corporations, and when they start disappearing, I'm going to try to follow them. That might be why they have stalking laws now.
 
 [02:51:04] Art Bell:  
-That might be. First time caller line, you're on the air with Stan and Holly in Oz.
+That might be. First-time caller line, you're on the air with Stan and Holly in Oz.
 
 [02:51:10] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.

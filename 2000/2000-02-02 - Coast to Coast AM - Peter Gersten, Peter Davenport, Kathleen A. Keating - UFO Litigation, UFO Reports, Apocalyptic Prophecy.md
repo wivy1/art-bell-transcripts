@@ -1895,7 +1895,7 @@ She went to a place where she actually judged her own actions and prevented hers
 Sure.
 
 [01:57:01] Art Bell:  
-Here it comes. First time caller line. You're on the air with Kathleen.
+Here it comes. First-time caller line. You're on the air with Kathleen.
 
 [01:57:06] Caller 1 (Chris):  
 Good evening, Kathleen. Good evening, Art.
@@ -2110,7 +2110,7 @@ And if the Antichrist could be thwarted or eliminated in some way,
 I don't think he can, except by God. He's going to try to ascend into heaven, and he's going to be knocked down into hell by God. God is the only one that can stop him now. I think that's the way it's always been.
 
 [02:07:12] Art Bell:  
-All right. First time caller line. You're on the air with Kathleen Keating. Hello.
+All right. First-time caller line. You're on the air with Kathleen Keating. Hello.
 
 [02:07:15] Caller 5:  
 Hello. I'd just like to say a couple of things about the references to the Bible, Antichrist, and all that.
@@ -2250,7 +2250,7 @@ Yes, especially that one.
 Now, prophecy has has said in recent years, and even before Gorbachev opened his mouth, That this whole thing was a setup. That they are going to come after us, and we better pay attention.
 
 [02:15:52] Art Bell:  
-All right, here we go again. First time caller line, you're on the air with Kathleen Keating. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air with Kathleen Keating.
+All right, here we go again. First-time caller line, you're on the air with Kathleen Keating. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air with Kathleen Keating.
 
 [02:16:06] Caller 6 (Andy):  
 Hi, Art. This is Andy from Largo, Florida.
@@ -2565,7 +2565,7 @@ Oh, they're going to have a lot of questions.
 Questions are good.
 
 [02:34:35] Art Bell:  
-All right. Well, then let's keep them coming. First time caller line. You're on the air with Kathleen Keating. Hi.
+All right. Well, then let's keep them coming. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:34:41] Caller 9 (Julia):  
 Hello. Hi. This is Julia from Tennessee.
@@ -2972,7 +2972,7 @@ Oh, you bet! I hope you sell a lot of books, and I trust you will. When will the
 As I think, April. I'm not can't. Don't quote me on that, but I think April. If not sooner, they're putting a rush on this. They really are.
 
 [02:51:17] Art Bell:  
-Well, they're getting a big discount, so they're going to have to wait a little bit. So April, sometime. April, April. All right. First time caller line. You're on the air with Kathleen Keating. Hi.
+Well, they're getting a big discount, so they're going to have to wait a little bit. So April, sometime. April, April. All right. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:51:27] Caller 13:  
 Good morning. I'm not a Bible scholar, but I was raised Roman Catholic, and to an earlier reference, as far as never knowing the precise moment that the Lord will come.
@@ -3367,7 +3367,7 @@ Why were we given these egos that we have to sublimate?
 We're all given challenges one way or another. I think the egos are tainted through living.
 
 [03:07:34] Art Bell:  
-First time caller line, you're on air with Kathleen Keating. Hi.
+First-time caller line, you're on air with Kathleen Keating. Hi.
 
 [03:07:38] Caller 20 (Marla):  
 Hi, my name is Marla, and I'm from Spokane, Washington.

@@ -350,10 +350,10 @@ No problem.
 You take care. That's Marshall Barnes in Columbus, Ohio. This is Coast to Coast AM.
 
 [00:37:23] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:38:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:38:58] Art Bell:  
 Well, good morning. We spent the last hour with Marshall Barnes, who was a journalist at the Town Hall Ruckus in Columbus, Ohio, and we got the real story of what really went on there. How would you like to live forever? Is time a factor? How about being young forever? We're going to discuss that. We're going to discuss cloning and much more with Dr. Ronald Klatz coming up in a moment. Dr. Ronald Klatz is recognized as the leading authority on the science of anti-aging medicine. Now that's a pretty heavy statement. Recognized as the leading authority in the science of anti-aging medicine, he is founder and president of the non-profit public foundation American Longevity Research Institute. He has pioneered the exploration of new therapies for the treatment and prevention of aging-related degenerative disease. In his capacity as the president of the Scientific Medical Society, American Academy of Anti-Aging Medicine, Dr. Klatz, as the latest in the advances in biotechnology, preventative healthcare, as well as overseeing medical education programs for more than 1,500 physicians and scientists from 37 countries. Recipient of numerous awards and achievements, such as the Invec's Humanitarian Award, his research has advanced the cause of preventive healthcare throughout the world. And as an advisor to several members of the U.S. Congress and other players on Capitol Hill, he is looked to for answers to the rising cost of healthcare in America. So he is very well qualified to speak on the subject of aging and a possible immortality. Here is Dr. Klatz, Doctor. Welcome to the program.
@@ -1346,7 +1346,7 @@ My God, Doctor, hold on. We're at the top of the hour this time. We'll be right 
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing one eight hundred six one five five. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:09:37] Ross Mitchell:  
-Of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+Of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [02:09:51] Art Bell:  
 Imagine trying to be a dancing queen until you're say two hundred or so. How about that? That is what we're talking about. We're talking about immortality and now cloning. It's quite a world we live in, isn't it? Well, all right. You should know who you're listening to. Dr. Ronald Klatz is recognized as the leading authority period on the science of anti-aging. He is founder and president of the non-profit public foundation American Longevity Research Institute. And we are now discussing cloning, which of course is well, here's a good question for you, Doctor. I'm a little bit cynical about government in general, and it would be my view that this technology, the cloning of human beings, for example, probably, either in a private or black ops government lab, some place or another, already has been done. I would not doubt it.
@@ -1643,7 +1643,7 @@ All right, to the phones we go. Are you ready?
 Yes, sir.
 
 [02:31:50] Art Bell:  
-First time caller line. You are on the air with Dr. Ronald Klatz. Hello.
+First-time caller line. You are on the air with Dr. Ronald Klatz. Hello.
 
 [02:31:54] Caller 1:  
 Hi, doctor.
@@ -1946,7 +1946,7 @@ It's up to you, Art. If you want to keep going, I'm enjoying the heck out of thi
 Let's rock. All right, folks. That number is in Chicago is 773-528-4333. For those of you who want a copy of this program, it is a four-hour program, and you can get it now, beginning now, by calling 1-800-917-4278. That's 1-800-917-4278.
 
 [02:50:28] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:51:52] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

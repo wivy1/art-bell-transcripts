@@ -2006,7 +2006,7 @@ And backwards, he says the fuss will serve us. And then I want to play another o
 Couldn't be clearer. The fuss will serve us.
 
 [01:50:39] David John Oates:  
-Yeah, and I'm a regular on one of Britain's late night radio programs, the James Whale Show. And when I played that one, he said to me, "Well, that's exactly what has happened since the death of Princess Di. The tabloids have been very lenient on the royalty, of course. Family. And here's another one too on the Queen.
+Yeah, and I'm a regular on one of Britain's late-night radio programs, the James Whale Show. And when I played that one, he said to me, "Well, that's exactly what has happened since the death of Princess Di. The tabloids have been very lenient on the royalty, of course. Family. And here's another one too on the Queen.
 
 [01:51:01] Queen Elizabeth II (recording):  
 I, for one, believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.

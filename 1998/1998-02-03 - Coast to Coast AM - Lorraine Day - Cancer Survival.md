@@ -409,7 +409,7 @@ How did you? In what way did you get the photographs? It seems to me somebody in
 Well, I knew that. I knew I was going to get better. I didn't know how. I had great faith, and my husband took the pictures. I said to him, "We've got to take pictures because if I don't, nobody will believe it when I am well."
 
 [00:40:19] Art Bell:  
-You're absolutely correct. Nobody would have believed this. Nobody. All right, first time caller line. You're on the air with Doctor Day. Where are you, please?
+You're absolutely correct. Nobody would have believed this. Nobody. All right, first-time caller line. You're on the air with Doctor Day. Where are you, please?
 
 [00:40:26] Caller 1 (Troy):  
 My name is Troy, and I'm in Minneapolis.
@@ -418,7 +418,7 @@ My name is Troy, and I'm in Minneapolis.
 Hi, Troy.
 
 [00:40:29] Caller 1 (Troy):  
-How you doing? Longtime listener, first time caller. I wanted to ask Dr. Day if she has heard of a Dr. Richard Schulze. He spent 20 years doing nothing but healing terminally ill patients.
+How you doing? Longtime listener, first-time caller. I wanted to ask Dr. Day if she has heard of a Dr. Richard Schulze. He spent 20 years doing nothing but healing terminally ill patients.
 
 [00:40:43] Lorraine Day:  
 Yes, I have.
@@ -490,7 +490,7 @@ Excellent show, Dr. Day.
 Thank you.
 
 [00:45:24] Caller 2 (Nancy):  
-I'm a first time caller. I love your show, Art, and I love your choice of music.
+I'm a first-time caller. I love your show, Art, and I love your choice of music.
 
 [00:45:27] Art Bell:  
 Thank you.

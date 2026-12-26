@@ -549,7 +549,7 @@ And this is, of course, very much like on the national scale what I was describi
 Although we're trying to supply that as best we can with our limited resources, numbers of researchers and mental health professionals are turning around to this, but it means I mean to help people as best they can. Enormous damage, and of course, if they admit now, after years of lying about it, as I said, I wouldn't want to be in the bond market when this happens. So they're really in a spot.
 
 [00:50:27] Art Bell:  
-Right. All right. Let's take some phone calls on our toll free line. You're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
+Right. All right. Let's take some phone calls on our toll-free line. You're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
 
 [00:50:35] Caller 1:  
 Portland, Oregon.
@@ -667,7 +667,7 @@ All right, good. Well, I think that's why you're so highly regarded. You don't, 
 We don't. Yes,
 
 [00:59:36] Art Bell:  
-We don't know. Good. All right. Good evening. On the toll free line, you're on the air with Budd Hopkins. Where are you calling from, please?
+We don't know. Good. All right. Good evening. On the toll-free line, you're on the air with Budd Hopkins. Where are you calling from, please?
 
 [00:59:42] Caller 4:  
 Lawrence Laboratories, Livermore, California.
@@ -770,7 +770,7 @@ All right, Budd.
 That's the news.
 
 [01:03:30] Art Bell:  
-Yes, that that might be big news. Budd, hold on. We've got a couple of things to do. Let's get those done, and let me give Budd's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
+Yes, that that might be big news. Budd, hold on. We've got a couple of things to do. Let's get those done, and let me give Budd's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll-free line. You're on the air with Budd Hopkins. Where are you calling from?
 
 [01:04:05] Caller 5:  
 I'm calling from Grants Pass, Oregon.
@@ -1081,7 +1081,7 @@ So even if you say that's four times too many, say, but to cut it down, mistakes
 And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with 2% of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps 5 million Americans who are abduct who have been through this.
 
 [01:19:59] Art Bell:  
-That's a lot of occurrences, but hold on just a moment. We'll come right back to you. Back to the telephones and on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
+That's a lot of occurrences, but hold on just a moment. We'll come right back to you. Back to the telephones and on the toll-free line. You're on the air with Budd Hopkins. Where are you calling from?
 
 [01:20:09] Caller 9 (Tim):  
 San Jose, California.
@@ -1372,7 +1372,7 @@ Now that means that that camera had stopped. Whether this was, but it was shut o
 But here you have an impossibility. There was no way that the film could have stopped and started this way without somebody doing it or some interruption to the power supply. All right. Otherwise, she would have filmed herself getting in bed.
 
 [01:41:41] Art Bell:  
-All right. I've got one other question in this area, and I'll get to it as soon as we come back. Take a brief break. Budd Hopkins is my guest, and we'll be right back. The hard one to test is right. All right. On the toll free line, you're on the air with Budd Hopkins. Good evening.
+All right. I've got one other question in this area, and I'll get to it as soon as we come back. Take a brief break. Budd Hopkins is my guest, and we'll be right back. The hard one to test is right. All right. On the toll-free line, you're on the air with Budd Hopkins. Good evening.
 
 [01:41:54] Caller 14:  
 Hello. I'm pleased to finally get through.
@@ -1643,7 +1643,7 @@ All right, and that address is IF, IF, Box 30233, New York, New York, zip code 1
 That's correct. Yes.
 
 [01:54:15] Art Bell:  
-All right. Good. On the toll free line, you're on the air with Budd Hopkins. Good evening.
+All right. Good. On the toll-free line, you're on the air with Budd Hopkins. Good evening.
 
 [01:54:19] Caller 17 (Brian):  
 Yes, this is Brian from Seattle.
@@ -1752,7 +1752,7 @@ All right, and we do speak with him frequently. Stand by, Budd. Stand by just on
 I certainly am.
 
 [01:59:03] Art Bell:  
-All right, time is short. On our toll free line, you're on the air with Budd Hopkins. Hi, where are you calling from?
+All right, time is short. On our toll-free line, you're on the air with Budd Hopkins. Hi, where are you calling from?
 
 [01:59:09] Caller 20 (Gail):  
 I'm calling from Richland, Washington.
@@ -1835,7 +1835,7 @@ That implies alien matchmaking.
 Well, it sort of does the great dating service in the skies. Yeah, that's right. But the basic point is that these people assumed all along when they remembered that they knew somebody, they assumed well, it's a dream or something. I'm having a dream companion, but it's real.
 
 [02:02:59] Art Bell:  
-Wow. Toll free line. You're on the air with Budd Hopkins. Time is short. Where are you calling from?
+Wow. Toll-free line. You're on the air with Budd Hopkins. Time is short. Where are you calling from?
 
 [02:03:03] Caller 23:  
 Tacoma, Washington.

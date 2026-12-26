@@ -2044,7 +2044,7 @@ We, for the people used to going to my site, we've got a link up there right now
 Yep.
 
 [02:47:43] Art Bell:  
-Thanks. And take care. First time caller, you're on the air with Dr. Paul Shuch. Hi.
+Thanks. And take care. First-time caller, you're on the air with Dr. Paul Shuch. Hi.
 
 [02:47:47] Caller 10:  
 Hello.
@@ -2140,7 +2140,7 @@ Dr. H. Paul Shuch is my guest, and just before we go back to the phones, Doctor,
 Sure, I'll give it all. The website, of course, `www.setileague`, S-E-T-I-L-E-A-G-U-E, one word, dot org. For email, drop us an email to `radio@setileague.org`, and be sure to put your postal address in there because my brochure doesn't fit in the floppy drive.
 
 [02:55:41] Art Bell:  
-Excellent. Back to the lines we go. First time caller line, you're on the air with Dr. H. Paul Shuch. Hi,
+Excellent. Back to the lines we go. First-time caller line, you're on the air with Dr. H. Paul Shuch. Hi,
 
 [02:55:47] Caller 11 (John):  
 My name is John in Stockton, California.
@@ -2347,7 +2347,7 @@ However, you cannot rule out the possibility that the communication that might e
 Oh yes, this is indeed a valid area for fruitful further study. I just don't have the expertise to work in that area myself.
 
 [03:05:33] Art Bell:  
-Understood. First time caller line, you're on the air with Dr. Paul Shuch. Hi.
+Understood. First-time caller line, you're on the air with Dr. Paul Shuch. Hi.
 
 [03:05:38] Caller 15 (Marty):  
 Hi. This is Marty in San Diego. And if the Wow signal had been repetitive and determined to be intelligent, is there a procedure to find out if the civilization is actually still in existence, or is it impossible to find out if it's gone, like our signal is going out, and if we were destroyed?
@@ -2920,7 +2920,7 @@ Take care, West of the Rockies. You're on the air with Dr. Paul Shuch. Hi.
 Yeah.
 
 [03:29:02] Ross Mitchell (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [03:29:08] Caller 21 (H.B.):  
 San Diego, because I can't hear it up in the L.A. area. I'm in Santa Ana, Orange County, and I used to work with a Paul Shuch, but your voice doesn't sound familiar, so I doubt if you're the same person.
@@ -2998,7 +2998,7 @@ Okay. Thank you.
 Okay.
 
 [03:31:45] Art Bell:  
-Take care. First time caller line. With time going by rapidly, you're on the air with Dr. Paul Shuch. Hi.
+Take care. First-time caller line. With time going by rapidly, you're on the air with Dr. Paul Shuch. Hi.
 
 [03:31:50] Caller 22 (Mike):  
 Hello.

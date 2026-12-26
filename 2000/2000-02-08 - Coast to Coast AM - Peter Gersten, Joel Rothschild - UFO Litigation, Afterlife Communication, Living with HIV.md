@@ -1421,7 +1421,7 @@ It is that. Good morning, everybody. My guest is Joel Rothschild. He'll be back 
 Beautiful point.
 
 [02:03:18] Art Bell:  
-All right, to the phones. First time caller line, you're on the air with Joel Rothschild. Hi.
+All right, to the phones. First-time caller line, you're on the air with Joel Rothschild. Hi.
 
 [02:03:23] Caller 4 (Jeremy):  
 Hi, this is Jeremy in Burlington, Vermont.
@@ -1673,7 +1673,7 @@ All right, caller.
 Okay, thank you very much.
 
 [02:16:41] Art Bell:  
-Right, thank you. First time caller line, you're on the air with Joel Rothschild. Hi.
+Right, thank you. First-time caller line, you're on the air with Joel Rothschild. Hi.
 
 [02:16:46] Caller 8 (Dan):  
 Hi. This is Dan from Long Beach.
@@ -1775,7 +1775,7 @@ Well, I mean it it it almost goes, it it almost goes to the sixth sense, and I d
 Well, in my case, I would want to hold on to Albert if I could now more than ever. I mean, or as much as much as ever, and things haven't happened. So I don't know. I don't think we're that powerful.
 
 [02:23:49] Art Bell:  
-Yeah, it's a good point. First time caller line. You're on the air with Joel Rothschild. Hi.
+Yeah, it's a good point. First-time caller line. You're on the air with Joel Rothschild. Hi.
 
 [02:23:55] Caller 10 (Gemma):  
 Hello.
@@ -2094,7 +2094,7 @@ Oh, in old times, yes. Actually, we're in the suburbs, really.
 Yeah, and I was going to say, so the possibility that life exists has already been proven. It's just a matter of, you know, discovery, I guess.
 
 [02:52:00] Art Bell:  
-Well, that would be my view, but these two scientists think that there there's a good chance there is not life anywhere. And to be honest and fair, you've got to say they could be right because, of course, we have not yet made official, underline official contact with any other race from any other place. So they have a right to that hypothetical point of view. I just, I, I don't think it's very logical, but they have a right to it. First time caller line, you're on the air. Hi. Hello. Yes, turn your radio off, please.
+Well, that would be my view, but these two scientists think that there there's a good chance there is not life anywhere. And to be honest and fair, you've got to say they could be right because, of course, we have not yet made official, underline official contact with any other race from any other place. So they have a right to that hypothetical point of view. I just, I, I don't think it's very logical, but they have a right to it. First-time caller line, you're on the air. Hi. Hello. Yes, turn your radio off, please.
 
 [02:52:40] Caller 18 (Richard):  
 Okay.
@@ -2736,7 +2736,7 @@ All right, my friend. Thank you.
 Uh-huh, thank you.
 
 [03:14:40] Art Bell:  
-Take care. So there's somebody else. Well, so a lot of people saw it. That's what makes the work that Peter Gersten is doing so important. If so many people have seen these things, and our own government knows nothing, meaning they don't have reports, they don't have files they keep on these reports, they haven't put up chase planes, they in fact are not flying these things themselves. If they truly know nothing, then we need some new alphabet type agencies in our government because somebody's really got a blind eye. First time caller line. You're on the air. Hello.
+Take care. So there's somebody else. Well, so a lot of people saw it. That's what makes the work that Peter Gersten is doing so important. If so many people have seen these things, and our own government knows nothing, meaning they don't have reports, they don't have files they keep on these reports, they haven't put up chase planes, they in fact are not flying these things themselves. If they truly know nothing, then we need some new alphabet type agencies in our government because somebody's really got a blind eye. First-time caller line. You're on the air. Hello.
 
 [03:15:21] Caller 27:  
 Hello.

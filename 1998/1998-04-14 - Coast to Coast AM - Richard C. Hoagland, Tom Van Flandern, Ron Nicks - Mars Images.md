@@ -101,7 +101,7 @@ And below that is Van Flandern's also commentary.
 All right, hold it right there. So all you computer people, be on your way. Go take a look. It's new. It's revolutionary, and we'll talk about it in a moment.
 
 [00:17:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art
 
 [00:19:07] Art Bell:  
 From Nelson in Santa Ana. I think he puts it pretty well. Hi Art, a lot of excitement in the air. Wow, Mars pictures. I'm sure the consensus is eventually going to agree that there is, there are in fact, artificial structures on the Martian surface. Let us assume then some of the resulting ripples on the people in our society. Paradigms are going to change, and that's what we're in the middle of this night. Stay right where you are. Well, all right. Once again, the way to see the photograph of the face that we are talking about now, and this would be the Carlotto rectification, photograph of the face on Mars, which only now are we beginning to understand that we had a very poor rendition of and a very poor angle of. To see that, you go to my website at `www.artbell.com`. Go down to the name Richard C. Hoagland and simply click on the link there, and it will take you to the Enterprise Mission website, and it will be right there on the front page. Now, bringing back Richard C. Hoagland and Dr. Van Flandern, gentlemen, welcome back. Hi there. Hi, and Dr.
@@ -308,7 +308,7 @@ But what is really amazing is that we have this wonderful piece of fractal data,
 All right, of course it does. Gentlemen, hold on for a moment. Dr. Tom Van Flandern, an astronomer who has said some very very strong words, and Richard C. Hoagland are my guests. Do you understand the implications this has for everything that we thought we believed? I'm Art Bell. This is Coast to Coast AM.
 
 [00:58:43] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:59:28] Art Bell:  
 I repeat, do you understand the significance of what you're hearing this morning? The new combined photographs of the face on Mars have caused astronomer Tom Van Flandern, Dr. Van Flandern, to say, quote, "In my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the face mesa, and I have never concluded no room for reasonable doubt about anything in my 35 years scientific career," Dr. Thomas Van Flandern. We'll get right back to him. Well, all right. Back now to Dr. Tom Van Flandern and Richard C. Hoagland. And Dr. Van Flandern, I would like to, if I can, just sort of finish up with you because I am. I my temptation is to want to ask you to give us definitive comment on the new photographs that are just now being resolved that we got from Mars today. Now, I know, unfortunately, it would not be very scientific to do so at this time. Is that correct?
@@ -1349,7 +1349,7 @@ All right. I-
 I couldn't imagine sharing it with a nicer guy.
 
 [02:24:20] Art Bell:  
-Oh, that's nice of you. Thank you. First time caller line, you're on the air with Richard C. Hoagland.
+Oh, that's nice of you. Thank you. First-time caller line, you're on the air with Richard C. Hoagland.
 
 [02:24:25] Caller 4 (Michael):  
 Hello. Oh. How you doing?
@@ -1517,7 +1517,7 @@ All right, well thank you. I know Richard that you sort of shy away from this so
 If we can establish this, that goes back to Tom, you know, prediction. If we can establish a record that he had this dream before we got these pictures, I would be very interested.
 
 [02:35:52] Art Bell:  
-All right, well we've all received millions of faxes. Whether we could go back and pull that out or not, I don't know. First time caller line, you're on the air with Richard C. Hoagland.
+All right, well we've all received millions of faxes. Whether we could go back and pull that out or not, I don't know. First-time caller line, you're on the air with Richard C. Hoagland.
 
 [02:36:01] Caller 8:  
 Hi, Mr. Bell and Mr. Hoagland. What a night!

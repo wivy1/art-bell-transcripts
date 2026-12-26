@@ -1608,7 +1608,7 @@ Well, that'll make them just as angry. It won't matter.
 I'd rather people be angry for the right reasons than for misunderstanding me.
 
 [02:35:03] Art Bell:  
-Well, that's true. All right, very good. First time caller line, you are on the air with the Living Dichotomy. Hello.
+Well, that's true. All right, very good. First-time caller line, you are on the air with the Living Dichotomy. Hello.
 
 [02:35:11] Caller 8 (Dave):  
 I miss Pahrump. I used to live about a mile away from you.

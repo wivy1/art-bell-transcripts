@@ -943,7 +943,7 @@ An interesting conclusion to not rule out their existence, but state they have n
 Yeah. Well, they got away with it.
 
 [01:22:25] Art Bell:  
-Yeah. On the toll free line, you're on the air with John Lear. Good morning. Where are you calling from, please?
+Yeah. On the toll-free line, you're on the air with John Lear. Good morning. Where are you calling from, please?
 
 [01:22:30] Caller 7:  
 Kansas City, Missouri.
@@ -1423,7 +1423,7 @@ And so I will show you that photograph when I get a chance, John, and then you'l
 Yeah, interesting. I'd like to see it.
 
 [01:43:03] Art Bell:  
-Yeah. Okay. It's just something I'm working on right now. On the toll free line, you're on the air with John Lear. Where are you calling from, please?
+Yeah. Okay. It's just something I'm working on right now. On the toll-free line, you're on the air with John Lear. Where are you calling from, please?
 
 [01:43:10] Caller 18 (John):  
 This is John from Kansas City, Missouri. How you doing?
@@ -1670,7 +1670,7 @@ I'm 52. I'm going to retire here at 60, and I hope to have you know maybe a coup
 It's an interesting concept. It certainly can be done.
 
 [01:51:52] Art Bell:  
-All right, on the toll free line, you're on the air with John Lear. Good morning.
+All right, on the toll-free line, you're on the air with John Lear. Good morning.
 
 [01:51:56] Caller 23 (Cliff):  
 Morning, Art. Cliff in Glendale, Arizona, KFYI.
@@ -1795,7 +1795,7 @@ Do you believe it can be violated? And I don't mean by the method you just descr
 No, I don't think you can go faster than the speed of light in a linear direction. You have to do it some other way.
 
 [01:57:26] Art Bell:  
-All right, on the toll free line, you're on the air with John Lear. Good morning.
+All right, on the toll-free line, you're on the air with John Lear. Good morning.
 
 [01:57:31] Caller 25 (Susan):  
 Oh, good morning, Art. Good morning, John. You know, listening to you today, I'm Susan from Moscow Mills, and.
@@ -1975,7 +1975,7 @@ Later, I think it was like six months, six or eight months later, they ran it wi
 So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load, or give Turkey every other load that went in permission for flying over their airspace.
 
 [02:03:37] Art Bell:  
-All right, just thought I'd get that out on the toll free line. You're on the air with John Lear. Where are you calling from, please?
+All right, just thought I'd get that out on the toll-free line. You're on the air with John Lear. Where are you calling from, please?
 
 [02:03:43] Caller 28:  
 Seattle. Seattle.
@@ -2061,7 +2061,7 @@ Don't look for the number because it's not in the book.
 It's $29.95 plus $3 in shipping and handling for the Lazar tape, where he describes his experiences with the back engineering on the on the Taj.
 
 [02:06:29] Art Bell:  
-All right, good. On the toll free line, you're on the air. Good morning.
+All right, good. On the toll-free line, you're on the air. Good morning.
 
 [02:06:32] Caller 29:  
 Hi, Vancouver, Canada, calling. Art, great show. Hello, John. I don't really know too much about UFOs, so I might this might be a real basic question, but can you tell me about navigation of these crafts and what what they'd be built of, what kind of compounds are?

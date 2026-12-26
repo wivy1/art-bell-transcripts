@@ -44,7 +44,7 @@ Great, Art. Hey, I love your bumper music, and if you ever get a chance, go see 
 They're great. I absolutely. Well, you know I would. I use their music all the time as bumper. We'll be right back. This is Coast to Coast AM.
 
 [00:17:15] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:18:11] Art Bell:  
 Well, you know, I hate to steal a contact line, but I guess I will. When you look at the night sky, as we have here in the desert in Nevada, and as I have on my webcam right now, it is updating about every 30 seconds, I believe. And you look at the stars that are out there, and you imagine that those stars are light years away, many, many light years away. Light years-that's a long way. And when you're looking at these stars, you are actually looking back in time. As a matter of fact, we're going to have a guest this coming Sunday on Dreamland on precisely this subject. I'm really looking for-he's Ed Krupp, Dr. Ed Krupp, and he is an astronomer at Griffith Park Observatory. And we'll talk to him about this whole concept. But when you look at these stars, these incredibly clear, beautiful, desert, thin air, low humidity photography of the kind we're doing here. You've just got to know that there's life out there, and if there is life out there, it may easily, easily be advanced enough to travel through time, because that's virtually the only way you're going to cover that kind of space. And so then, why not imagine time travel in our own future? Is it likely? Absolutely. On my time traveler line, my timeline, you're on the air.
@@ -470,7 +470,7 @@ All right. What kind of government structure do you now have? If you don't have 
 This is the longest thing that's ever existed, and it's. I wish so much that what we had today was more based on the fundamentals and the ethics that is in the United States itself.
 
 [00:45:49] Art Bell:  
-Well, listen, I sure do appreciate your call. It's talk about a long distance call. This is a real winner.
+Well, listen, I sure do appreciate your call. It's talk about a long-distance call. This is a real winner.
 
 [00:45:56] Caller 6 (Jameson):  
 Actually, if I think if somehow this were found out, I'd be in a lot of trouble.
@@ -656,7 +656,7 @@ Yes. You discussed that with Goldberg, and he has a good finger on it. Yes. Hey,
 All right. I appreciate the call. Doctor Goldberg is not who he says he is. Whitley is not who he says he is, and watch out for Richard Hoagland. Earth changes, tsunamis for the northwest sometime, no later than August. Okay, time traveler line at area code 702-727-1295.
 
 [00:57:20] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+Talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:58:04] Art Bell:  
 Well, I just went out and turned the camera out toward Area 51, looking now out over the mountain range toward Area 51, roughly north and west of here, and we'll kind of watch that one for a while. It was really cool. There was a shooting star while I was out there, and that's in the northwest sky. So that's what you're going to be looking at for about the next half hour. Then I'll focus on something else, but you might keep an eye on this one again, focused toward Area 51. All right, here we go again on my time traveler line. You're on the air.
@@ -797,7 +797,7 @@ Well, that readjustment is underway in our age now. Oh, listen, I'm very limited
 There are no major wars. Regional conflicts will continue to be a problem. Surprisingly, the which I will not now, but in your time, I guess the Chinese, I believe that the China was the nation, I believe, will lead the movement towards kind of a unification, not just of world government. I think in your time, one of the greatest fears is one world government, as it implies some type of puritanization, some type of inhuman authoritarianism.
 
 [01:06:45] Art Bell:  
-Well, listen. I'm going to have to leave the line at this point. Thank you for the very long distance call, and call us again.
+Well, listen. I'm going to have to leave the line at this point. Thank you for the very long-distance call, and call us again.
 
 [01:06:52] Caller 8 (Lento):  
 You bet.

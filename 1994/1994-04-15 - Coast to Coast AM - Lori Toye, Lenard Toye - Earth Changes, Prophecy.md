@@ -1059,7 +1059,7 @@ It contains such a strong spiritual teaching, and after doing some research with
 So, these spiritual truths now are known as prophecies, and these spiritual truths are the things that will assure that everything will have a balance in what happens.
 
 [01:11:08] Art Bell:  
-All right, on our toll free line, you're on the air with Lori Toye.
+All right, on our toll-free line, you're on the air with Lori Toye.
 
 [01:11:13] Caller 7:  
 Yeah, yes, Art. I've been listening very intently for the last 90 minutes, and with the extreme sincerity to Lori, I'm retired now, but I was a clinical psychologist for 22 years, and I must tell you that this is a classical case, a classical case, textbook case of deep emotional rejection. The title of your map, I Am America, gave away pretty much the trouble that I see and hear in your voice, and I would just recommend that you seek some kind of professional help in your state. I can certainly recommend a couple of names of people that you might be able to see.
@@ -1154,7 +1154,7 @@ You think it's a natural function.
 It's a natural function, and and we limit it by our labels, and and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic people.
 
 [01:17:33] Art Bell:  
-All right, well, let us try another one of them here on our toll free line. You're on the air with Lori Toye.
+All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye.
 
 [01:17:39] Caller 9:  
 Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and and perish?
@@ -1241,7 +1241,7 @@ Well, thank you, and I want to thank Lori for what she's doing tonight and sprea
 That's our vision, and furthermore, Art. I was just wondering if maybe you would want to join us on welfare when people stop working because they're so afraid of everything, meteor showers and all. Maybe they won't be able to afford none of them fancy radios no more, huh?
 
 [01:23:29] Art Bell:  
-Maybe they won't, sir. Certainly you and Mom won't. Thanks for the call. He's going on welfare. On the toll free line, you're on the air with Lori Toye. Hello.
+Maybe they won't, sir. Certainly you and Mom won't. Thanks for the call. He's going on welfare. On the toll-free line, you're on the air with Lori Toye. Hello.
 
 [01:23:38] Caller 12:  
 Yeah, Mr. Bell. I wanted to ask you if you're planning to have a opposing view, a guest, possibly a Christian who could explain most of the things that she's explained this evening.
@@ -1326,10 +1326,10 @@ Okay. Do you want to give out your number again for the map?
 [01:25:55] Lori Toye:  
 Yes, I would. For those listening, you can call this evening. Our secretary has graciously donated some time to come in. 602-474-1341.
 
-And for folks who don't want to do the long distance phone calling, you can always write us. Post Office Box 2511 Payson Arizona 85547.
+And for folks who don't want to do the long-distance phone calling, you can always write us. Post Office Box 2511 Payson Arizona 85547.
 
 [01:26:19] Art Bell:  
-All right, to the phone lines again, and on our toll free line, you're on the air with Lori Toye. Good morning.
+All right, to the phone lines again, and on our toll-free line, you're on the air with Lori Toye. Good morning.
 
 [01:26:24] Caller 13:  
 Good morning.
@@ -1460,7 +1460,7 @@ What it was basically is that he worked with the nuclear physicist Bohm, and and
 And they set up two microscopes, and they were studying the movement of subatomic particles. And on one they had a computer eye, and they noticed that there was no motion. Then the other one they always viewed through the human eye, and they noticed that when the human eye went over to the one that was allocated for it, then there was movement.
 
 [01:34:45] Art Bell:  
-All right. On the toll free line, you're on the air with Lori Toye. Hello. Where are you calling from, please?
+All right. On the toll-free line, you're on the air with Lori Toye. Hello. Where are you calling from, please?
 
 [01:34:51] Caller 15 (Jeremiah):  
 I'm calling from Denver, Colorado.
@@ -1729,7 +1729,7 @@ That is true.
 And you know that is what this map is addressing. It is a warning that if we refuse to love in the spirit of brotherhood and sisterhood, what potentially can happen?
 
 [01:45:54] Art Bell:  
-All right. Well, let's explore a little more here. On the wild card line, you would have been on the toll free line. You're on the air with Lori Toye.
+All right. Well, let's explore a little more here. On the wild card line, you would have been on the toll-free line. You're on the air with Lori Toye.
 
 [01:46:02] Caller 19:  
 Hi. A tenth amendment. Good morning to you, Mr. Bell,
@@ -1982,7 +1982,7 @@ Thank you very much, ma'am. I watched the program about prophecy, and by golly, 
 You know, there is another good book out, and it's called Mary's Message to the World, written by Annie Kirkwood, and it's basically the same thing again. Same thing again talks about major earth changes and planetary changes.
 
 [01:57:16] Art Bell:  
-All right, on the toll free line, you're on the air with Lori Toye. Where are you calling from, please?
+All right, on the toll-free line, you're on the air with Lori Toye. Where are you calling from, please?
 
 [01:57:21] Caller 23:  
 I'm KVI in Seattle.

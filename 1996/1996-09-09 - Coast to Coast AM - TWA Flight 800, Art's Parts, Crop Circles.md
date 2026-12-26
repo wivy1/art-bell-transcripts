@@ -439,7 +439,7 @@ All right, my friend.
 Thanks, Art. We enjoy it.
 
 [00:39:58] Art Bell:  
-Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I understand Fox has contacted us for advertising as well, so that's cool too. And by the way, for those of you down in Louisiana and down New Orleans, Louisiana, we now are talking to two stations, WTIX and WSMB. And the latest is WSMB, and now it's becoming kind of a bidding war for the show in New Orleans. So obviously, we're going to be back in New Orleans very quickly. If you get an opportunity, give WSMB a call and tell them you'd like to have the program, and we'll see which one gets it. And there may even be a third. So we're going to be in New Orleans in days. You figured, told you. You're listening to the best in late night live spontaneous talk.
+Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I understand Fox has contacted us for advertising as well, so that's cool too. And by the way, for those of you down in Louisiana and down New Orleans, Louisiana, we now are talking to two stations, WTIX and WSMB. And the latest is WSMB, and now it's becoming kind of a bidding war for the show in New Orleans. So obviously, we're going to be back in New Orleans very quickly. If you get an opportunity, give WSMB a call and tell them you'd like to have the program, and we'll see which one gets it. And there may even be a third. So we're going to be in New Orleans in days. You figured, told you. You're listening to the best in late-night live spontaneous talk.
 
 [00:42:19] Art Bell:  
 So you might enjoy a little bit of the real thing. I don't know why. I guess I'm like everybody else. I kind of like this dumb song.

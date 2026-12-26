@@ -1341,7 +1341,7 @@ That's very sweet. Thank you.
 Okay, thank you. Goodbye.
 
 [02:15:47] Art Bell:  
-Goodbye. Take care. First time caller line, you are on the air. Hello.
+Goodbye. Take care. First-time caller line, you are on the air. Hello.
 
 [02:15:51] Caller 2:  
 Mr. Bell?
@@ -1569,7 +1569,7 @@ No, see that's beautiful thing about an RV. You don't have suitcases, sir. Every
 I think something set you up for that accident. I think you were strained doing something during the trip. I don't know what.
 
 [02:28:05] Art Bell:  
-Well, I appreciate your thought, but it should have occurred if it was going to prior to that. Certainly prior to that. No, this was. Listen, trust me when I tell you, I was on the phone. As a matter of fact, I was on the telephone when this happened. I walked out. You know, I'm on the phone all the time. It's like one's glued to me. And in fact, I was on the phone with my boss. And I went out. I was talking to him about this or that regarding the network and going back on the air and everything. And I got out at the porch, leaned down, put the solar candle down in the sun, and he heard the crack on the phone. He could hear my back go on the telephone. That's how loud it was. You don't want to know. I mean, it was just absolutely awful. If you can imagine a kind of a, I can't even simulate it properly. It was actually a sharper sound. Something like that. It's going to make me hurt just to think about it. First time caller line, you're on the air. Hello.
+Well, I appreciate your thought, but it should have occurred if it was going to prior to that. Certainly prior to that. No, this was. Listen, trust me when I tell you, I was on the phone. As a matter of fact, I was on the telephone when this happened. I walked out. You know, I'm on the phone all the time. It's like one's glued to me. And in fact, I was on the phone with my boss. And I went out. I was talking to him about this or that regarding the network and going back on the air and everything. And I got out at the porch, leaned down, put the solar candle down in the sun, and he heard the crack on the phone. He could hear my back go on the telephone. That's how loud it was. You don't want to know. I mean, it was just absolutely awful. If you can imagine a kind of a, I can't even simulate it properly. It was actually a sharper sound. Something like that. It's going to make me hurt just to think about it. First-time caller line, you're on the air. Hello.
 
 [02:29:06] Caller 6 (Richard):  
 Ah, good morning, Art.
@@ -1581,7 +1581,7 @@ Yes, good morning, sir. Where are you?
 Ah, this is Richard calling from Naples, Florida.
 
 [02:29:11] Art Bell:  
-And a first time caller at that, I presume.
+And a first-time caller at that, I presume.
 
 [02:29:13] Caller 6 (Richard):  
 Yes, sir.
@@ -2287,7 +2287,7 @@ All right, sir.
 Thank you.
 
 [02:55:41] Art Bell:  
-Take care and good luck with the hunt. And make sure you've got enough of that tranquilizer, because otherwise, well, first time caller line, you're on the air. Good morning.
+Take care and good luck with the hunt. And make sure you've got enough of that tranquilizer, because otherwise, well, first-time caller line, you're on the air. Good morning.
 
 [02:55:52] Caller 13:  
 Good morning. I would just like to say that when I first heard, I never called before.
@@ -2299,7 +2299,7 @@ Never?
 No.
 
 [02:56:00] Art Bell:  
-That's why we have a first time caller line.
+That's why we have a first-time caller line.
 
 [02:56:01] Caller 13:  
 Yeah.

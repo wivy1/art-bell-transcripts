@@ -274,7 +274,7 @@ Well, that's a wonderful story, Leonard. I imagine the preacher probably had to 
 
 Well, there it is. The power, the power. I don't know. Well, I don't know. I've tried about everything to kick this habit. You know. You know what's really going to kick it for me when they raise. And I've made a promise to myself, and I shall keep it too. When they raise the tax on cigarettes, I'm not. I'm not playing the game. I'm not going to do it. And that's what I'm going to quit. And every time I think of a cigarette, I'm going to think of Bill Clinton, and it's going to help me quit. I just know it.
 
-On our toll free line, you're on the air. Good morning.
+On our toll-free line, you're on the air. Good morning.
 
 [00:32:43] Caller 4:  
 Hey, Art, how you doing?
@@ -1228,7 +1228,7 @@ All right, another subject, and that is federal gun control. As you know, there'
 Well, my guess is that if we are going to get the ability to carry concealed or anything like that, it'll have to come from the people. I don't know of very many legislatures that are going to actually pass those kind of bills. So, but you would be in effect exempt from that if your state should choose to claim that exemption, you would have that power.
 
 [01:42:05] Art Bell:  
-All right. One more quick call on our wildcard line. You're on the air with Representative Duke in Colorado. Hello. Hello there on the wildcard line. Wonder if that line's all right. On the toll free line, you're on the air with Representative Duke. Hello.
+All right. One more quick call on our wildcard line. You're on the air with Representative Duke in Colorado. Hello. Hello there on the wildcard line. Wonder if that line's all right. On the toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:42:21] Caller 15:  
 Yes. Hello. Hello.
@@ -1394,7 +1394,7 @@ Oh,
 I am told it has already been introduced in Texas.
 
 [01:51:41] Art Bell:  
-Aha! Well, that is news. That is a little bit of news, actually, on our toll free line, you're on the air with Representative Duke. Good morning.
+Aha! Well, that is news. That is a little bit of news, actually, on our toll-free line, you're on the air with Representative Duke. Good morning.
 
 [01:51:49] Caller 17 (Terry):  
 Yes, Art. This is Terry from Silverdale, Washington.
@@ -1447,7 +1447,7 @@ I'm not sure who said it, but somebody great said, "Our most profound right is t
 Well, that's similar to what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
 
 [01:55:27] Art Bell:  
-That's a good way to look at it. On our toll free line. You're on the air. Good morning. Hello there.
+That's a good way to look at it. On our toll-free line. You're on the air. Good morning. Hello there.
 
 [01:55:34] Caller 19:  
 Hey, good morning.
@@ -3151,7 +3151,7 @@ All right, sir. Well, thank you.
 Thanks a lot.
 
 [03:12:03] Art Bell:  
-Take care. That simple. Is it really that simple? And hello on our toll free line. You're on the air. Oh, wait a minute. No, you're not. Let me do this and this. You're on the air now on our toll free line. Hello.
+Take care. That simple. Is it really that simple? And hello on our toll-free line. You're on the air. Oh, wait a minute. No, you're not. Let me do this and this. You're on the air now on our toll-free line. Hello.
 
 [03:12:18] Caller 46:  
 Coleman, Ohio.
@@ -3409,7 +3409,7 @@ That's a good point.
 And they're going to give up a constitutional right for that. I mean, that that's that seems pretty ridiculous to me.
 
 [03:25:44] Art Bell:  
-And me and to me as well, sir. Thank you very much for the call, White City, Oregon, on the toll free line. You're on the air. Good morning.
+And me and to me as well, sir. Thank you very much for the call, White City, Oregon, on the toll-free line. You're on the air. Good morning.
 
 [03:25:52] Caller 54:  
 Yes.

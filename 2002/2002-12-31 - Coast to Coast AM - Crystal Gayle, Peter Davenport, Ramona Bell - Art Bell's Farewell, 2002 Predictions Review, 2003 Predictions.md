@@ -1315,7 +1315,7 @@ I have a prediction.
 All right, lay it on me. Number 22.
 
 [02:03:16] Caller 22 (Garrett):  
-Well, there's going to be a series of events in the next year that'll draw you back to late night radio with your own new program and show from Pahrump.
+Well, there's going to be a series of events in the next year that'll draw you back to late-night radio with your own new program and show from Pahrump.
 
 [02:03:27] Art Bell:  
 Okay. Well, I'll put it down.

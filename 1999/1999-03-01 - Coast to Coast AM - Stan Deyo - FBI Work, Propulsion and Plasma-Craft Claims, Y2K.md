@@ -1278,7 +1278,7 @@ I do. I just always wanted to ask that. Do they? We always say down under when w
 The globes are stuck on that way. I mean, we're down the bottom of the globe, and the way they make it. Poor planning, as far as I'm concerned.
 
 [02:14:02] Art Bell:  
-All right. Well, anyway, first time caller line. You're on the air with Stan. Down under.
+All right. Well, anyway, first-time caller line. You're on the air with Stan. Down under.
 
 [02:14:09] Caller 10 (Pauline):  
 Hello.
@@ -1422,7 +1422,7 @@ Hello there. Okay, that's good. Good.
 I'm still having a dropout even talking to you.
 
 [02:23:20] Art Bell:  
-No, I understand. We have that condition that occurs occasionally, and I guess you know we're staying hooked up here between America and Australia for what four hours. So, aside from a big phone bill, I think you begin to get effects after a while. All right. Well done. First time caller line. You're on the air with Stan Deyo. Hi.
+No, I understand. We have that condition that occurs occasionally, and I guess you know we're staying hooked up here between America and Australia for what four hours. So, aside from a big phone bill, I think you begin to get effects after a while. All right. Well done. First-time caller line. You're on the air with Stan Deyo. Hi.
 
 [02:23:43] Caller 14 (Dan):  
 Hi. This is Dan from Portland.

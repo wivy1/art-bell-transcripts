@@ -381,7 +381,7 @@ Yep.
 Yikes.
 
 [00:39:48] Caller 4 (Casey):  
-Well, I've been known to stay up and talk with our late night host, and they've just been, you know, the 38 states, the Great Voices of Great Lakes.
+Well, I've been known to stay up and talk with our late-night host, and they've just been, you know, the 38 states, the Great Voices of Great Lakes.
 
 [00:40:00] Art Bell:  
 But that's what I've heard. The WJR covers 38 states. That's remarkable,

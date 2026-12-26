@@ -176,7 +176,7 @@ In order to come back? You mean
 And Britain is broadcasting something toward us about that?
 
 [00:33:25] Art Bell:  
-I don't know. The title, if you want to look it up, is "Earth will expire by 2050." Pretty wild stuff. Earth will expire by 2050, and it comes from the Observer. And I suppose we ought to get a copy of it up on the website for you. It'll be released today, and so probably later today there'll be a whole lot of talk about it. You're going to hear a lot of talk about it. I would imagine. I'll bet it'll be on CNN. A lot of the facts they have here and so forth will be on CNN. Interesting stuff, anyway. First time caller line. You're on the air. Hello.
+I don't know. The title, if you want to look it up, is "Earth will expire by 2050." Pretty wild stuff. Earth will expire by 2050, and it comes from the Observer. And I suppose we ought to get a copy of it up on the website for you. It'll be released today, and so probably later today there'll be a whole lot of talk about it. You're going to hear a lot of talk about it. I would imagine. I'll bet it'll be on CNN. A lot of the facts they have here and so forth will be on CNN. Interesting stuff, anyway. First-time caller line. You're on the air. Hello.
 
 [00:33:55] Caller 4 (Jacob):  
 Hi, how you doing?
@@ -1222,7 +1222,7 @@ Oh, that's all right. Let's see what people have to say about this.
 Okay,
 
 [01:52:46] Art Bell:  
-It'll be very interesting. First time caller line, you're on the air with John Cogan. Hello.
+It'll be very interesting. First-time caller line, you're on the air with John Cogan. Hello.
 
 [01:52:50] Caller 7 (Melvin):  
 Hello.
@@ -1432,7 +1432,7 @@ All right, you're welcome.
 You bet. Oh yeah, we're going to get hit again. It's just a question of when and how big that asteroid's going to be. And industry, yes, unfortunately, we need it for our way of life. But yes, it does affect global warming. As Art and I were talking before, I think that man's contribution is rather small by comparison to nature's, but nevertheless, every bit hurts and yeah, it's we've got to do all we can to stop it.
 
 [02:04:34] Art Bell:  
-All right, let's keep mining the public field. First time caller line, you're on the air with John Cogan. Hello.
+All right, let's keep mining the public field. First-time caller line, you're on the air with John Cogan. Hello.
 
 [02:04:41] Caller 11 (Tom):  
 Hi, Art.
@@ -1570,7 +1570,7 @@ So what you're saying isn't going to come easily to a lot of people.
 Nope.
 
 [02:14:08] Art Bell:  
-All right. Well, then here are some of them. First time caller line. You're on the air with John Cogan.
+All right. Well, then here are some of them. First-time caller line. You're on the air with John Cogan.
 
 [02:14:13] Caller 12:  
 Hi. Good evening.
@@ -2071,7 +2071,7 @@ All right.
 Thank you.
 
 [02:43:56] Art Bell:  
-I appreciate the call, and I don't know what to tell you. We'll listen. Ottawa, is it true? First time caller line. You're on the air. Hello.
+I appreciate the call, and I don't know what to tell you. We'll listen. Ottawa, is it true? First-time caller line. You're on the air. Hello.
 
 [02:44:03] Caller 20 (Brad):  
 Yeah. Hello, Brad from Omaha.
@@ -2209,7 +2209,7 @@ Listen, I gotta go. If you don't have me,
 You want me to help you.
 
 [02:48:13] Art Bell:  
-Bye. Yeah, bye. West of the Rockies, you are on the air with John Cogan. Good morning. Whoops, sorry about that. First time caller line. You're on the air with John Cogan. Hello.
+Bye. Yeah, bye. West of the Rockies, you are on the air with John Cogan. Good morning. Whoops, sorry about that. First-time caller line. You're on the air with John Cogan. Hello.
 
 [02:48:26] Caller 23:  
 Hello. Yes, I had a question. I'm in a truck on a cell phone. You probably know that.
@@ -2233,7 +2233,7 @@ You're not really all that far away from mainstream geology and evolution and a 
 I think you're right, Art, and that's deliberate. I don't want to get out there in left field and have a bunch of crazy ideas. I try to hold it right to the facts, you know, and not to spread out. And so, in a sense, I'm very conservative.
 
 [02:49:59] Art Bell:  
-All right, first time caller line. You're on the air with John Cogan. Good morning.
+All right, first-time caller line. You're on the air with John Cogan. Good morning.
 
 [02:50:05] Caller 24:  
 Hello there. Hello.

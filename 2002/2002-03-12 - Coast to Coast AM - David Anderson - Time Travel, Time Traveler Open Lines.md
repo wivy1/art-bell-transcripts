@@ -2186,7 +2186,7 @@ Yeah, we teach lessons in bandwidth. All right, listen, I've got a lot of people
 Okay.
 
 [02:01:02] Art Bell:  
-All right. First time caller line, you're on the air with Doctor David Anderson. Hi.
+All right. First-time caller line, you're on the air with Doctor David Anderson. Hi.
 
 [02:01:06] Caller 7 (Anne):  
 Hello.
@@ -2513,7 +2513,7 @@ Yes, yes, yes, because of the problems inherent in biological transfers.
 Exactly.
 
 [02:19:52] Art Bell:  
-All right. First time caller line, you're on the air with Doctor Anderson. Hi.
+All right. First-time caller line, you're on the air with Doctor Anderson. Hi.
 
 [02:19:56] Caller 11:  
 Hello. How you doing?

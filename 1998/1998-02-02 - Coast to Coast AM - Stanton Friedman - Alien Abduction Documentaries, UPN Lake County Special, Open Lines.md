@@ -98,7 +98,7 @@ Yes. You mean if their buddy got sucked up and dropped on a fire?
 Yeah. Yes, I do.
 
 [00:18:09] Art Bell:  
-No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air. Yes, sir. Okay, you're going to have to speak up good and loud. Where are you?
+No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air. Yes, sir. Okay, you're going to have to speak up good and loud. Where are you?
 
 [00:18:45] Caller 3:  
 I'm sorry, Art?
@@ -365,7 +365,7 @@ Stanton Friedman is there, and I think that he's four time zones away from the W
 Uh huh. Well, it's I don't know why they even want to bother with this thing. I think it's crazy. I mean, they're talking about oh well, we'll have sunset, you know, after eight, it won't be dark till almost nine o'clock at night. Well, that's right. So what? Who cares? You know, I've never bothered setting 30 clocks ahead.
 
 [00:31:07] Art Bell:  
-That's right. I thank you. I have never understood the logic of that. I have wanted to start a national movement to change it. It's a nightmare twice a year for me. I've got to change my clocks, and I have more clocks than Carter has little liver pills. Oh, I've got clocks and everything. Clocks and computers, clocks and VCRs, clocks and clocks that do change themselves. I've got, I've just got clocks that go tick tock. You know, with a long pendulum on them. I've got clocks all over the house, and I've. It takes about half the day twice a year, and I just don't understand why we're doing it. First time caller line, you're on the air.
+That's right. I thank you. I have never understood the logic of that. I have wanted to start a national movement to change it. It's a nightmare twice a year for me. I've got to change my clocks, and I have more clocks than Carter has little liver pills. Oh, I've got clocks and everything. Clocks and computers, clocks and VCRs, clocks and clocks that do change themselves. I've got, I've just got clocks that go tick tock. You know, with a long pendulum on them. I've got clocks all over the house, and I've. It takes about half the day twice a year, and I just don't understand why we're doing it. First-time caller line, you're on the air.
 
 [00:31:58] Caller 8 (Dale):  
 Yeah, this is Dale.
@@ -1175,7 +1175,7 @@ Well, you can certainly build one that small. It's kind of heavy. Uranium is hea
 Now, hold on, Stan.
 
 [01:46:24] Ross Mitchell:  
-This is Coast to Coast AM. That was night from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702. Or on the wild card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+This is Coast to Coast AM. That was night from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702. Or on the wild card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:46:59] Art Bell:  
 Oh, it sure is. Stanton Friedman is my guest. He is a real nuclear physicist. We're talking about how to make an atomic bomb right now in the suitcase nukes from Russia.                 Right back now to Stanton Friedman. Stan, welcome back. If you had the facilities, and I assume it wouldn't take a building a mile long anymore to.
@@ -1463,7 +1463,7 @@ What the heck is going on? STS-48, STS-50.
 Yeah, but there's no serious concern here. That's different from saying that we should be told nothing about what's going on. I'm an Earthling. You're an Earthling. Shouldn't we have some idea if the planet's part of a larger picture here?
 
 [02:17:10] Art Bell:  
-I would like that. I would like to know that. First time caller line. You're on the air with Stan Friedman.
+I would like that. I would like to know that. First-time caller line. You're on the air with Stan Friedman.
 
 [02:17:16] Caller 17:  
 Hello. Is that me?
@@ -1568,7 +1568,7 @@ Had a couple professors on saying all this stuff was baloney, and I'm sure a lot
 I'm sure they did. All right, hold on, Stan. Once again, if you'd like to get the real stuff, send Stan Friedman a number ten envelope. That's all you need to do. He'll send you back free stuff. It's Stan Friedman, PO Box 958 in Houlton, Maine. That's H-O-U-L-T-O-N, Maine, 30-0958, that's dash 0958, and he'll send you a bunch of free stuff.
 
 [02:27:40] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at seven eight four nine nine. Please limit your faxes to one or two pages. This is Coast to Coast AM, but now here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at seven eight four nine nine. Please limit your faxes to one or two pages. This is Coast to Coast AM, but now here's Art.
 
 [02:28:12] Art Bell:  
 Once again, here I am. By the way, I'm scanning some electron scanning microscope photographs of implants removed by Dr. Roger Leir, and I'm sort of doing that in the breaks tonight. We're going to get those up on the website tomorrow. Actual implants removed by a physician. We'll be talking with Doctor Leir later in the week. The BayGen Freeplay Radio is, if you're listening carefully tonight, to the storms going on in Canada, then you know power can go out in storms. The BayGen radio comes in two flavors. It is a remarkable radio with a device inside called the BayGen. And the clockwork generator is a device that, when wound for 30 seconds, on FM and shortwave bands, the radio plays for 30 minutes with no external power. Otherwise, nothing. 30 seconds of winding, 30 minutes of play, full room volume. Now, there is a second flavor of the BayGen. So, in other words, if the power goes off, you need, there are two things you immediately need. One is information. The second, if it is at night, is light. And it comes equipped with an LED light, a very bright LED that will light it up. You plug it into the side of the BayGen radio, and again, when you wind the radio for 30 seconds, and the light which lights for 30 minutes. If you're not comfortable with our weather right now, get comfortable with a BayGen. Now put it up in the closet or use it every day. It doesn't matter. Radio A, just the basic BayGen, is $119.95. Radio flavor B with the plug-in light is $149.95. The number to call is 1-800-562-6438 in the morning. 1-800-562-6438. For Valentine's Day, why not give your sweetheart the most romantic and unique gift in the universe? As your love. Boy, did I blow it! The BayGen radio comes from the C. Crane Company, and if you call the number I gave, you're going to get flowers. It's Absolutely Fresh Flowers. The C. Crane Company is 1-800-522-8863. That's 1-800-522. All right, back now to Stan. Somebody wants me to ask you about time travel, Stan. Possible?
@@ -1670,7 +1670,7 @@ So it's entirely possible they were there.
 Very. I mean, before I separated from the military, I saw many of them. I guarded the damn things. I mean, it's ludicrous for somebody to call up and say, you know, Luke's a training base. They've never been there, and then they're since '94. Well, that's ludicrous because since Luke is a training base, they do have to keep you know current flight records going, and not only that, they have to keep their pilots knowledgeable on all types of possible aircraft they may fly. And the F-15 is long from being decommissioned.
 
 [02:38:09] Art Bell:  
-Indeed, so I thank you very much for the call. That settles that. First time caller line, you're on the air with Stanton Friedman. Hello,
+Indeed, so I thank you very much for the call. That settles that. First-time caller line, you're on the air with Stanton Friedman. Hello,
 
 [02:38:15] Caller 21 (Jim):  
 Art Bell.
@@ -2027,7 +2027,7 @@ It wasn't a bet. Now this was a challenge. I didn't have to put up anything.
 Stan, hold on. We're at the bottom of the hour. We'll be right back. This is the Crystal Gayle, and this, of course, is Coast to Coast AM. I'm Art Bell. We'll be right back.
 
 [03:06:44] Ross Mitchell (recording):  
-If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Kingdom of Nye.
+If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Kingdom of Nye.
 
 [03:07:36] Art Bell:  
 It is Stanton Friedman is my guest. We'll get back to him in a moment.

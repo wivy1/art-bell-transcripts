@@ -266,7 +266,7 @@ Oh, that's really interesting. Well, that was a self-serving term. You know, the
 Ah, interesting. Peter, hold on. Bottom of the hour. We'll be right back. Peter Gersten, our nation's only UFO attorney, is here, and we'll delve into this a little further. The spirit of FOIA. I like that. The spirit. I wonder what the spirit of FOIA really is. I'm Art Bell, and we'll be right back.
 
 [00:20:34] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:21:05] Art Bell:  
 Indeed, it is. Good morning, everybody. Peter Gersten is my guest, and we're talking about the summary dismissal of the case that Peter had trying to find out about triangles with regard to what the Department of Defense might or might not know. In a moment, we'll get back to that, and we'll try and define what we mean by a search. All right, back now to Peter Gersten. Peter, are you there?
@@ -773,7 +773,7 @@ Okay.
 All right, Ingo Swann, the father of remote viewing and so much more to say, is my guest. A rare opportunity. He'll be right back.
 
 [00:58:04] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:58:40] Art Bell:  
 Well, I must say that was pretty bizarre. In about the last five minutes of conversation, we had a cross conversation going on of some sort, and such things have happened before. But I just called my network and they checked the tape and they said it's absolutely on there. Ingo heard it, I heard it, and it was on the tape. We'll see if another connection takes care of it. Ingo Swann, back in a moment. All right, let's see if I've got this right. First of all, let's see if we've got a connection, Ingo.
@@ -998,7 +998,7 @@ Gotcha. Hold on, Ingo. We're at the top of the hour break. Ingo Swann, the fathe
 Would our government lie to us, lack telling us the truth, deceive us, feed us disinformation? Our government.
 
 [01:18:16] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:52] Art Bell:  
 The man said to be the man with the greatest natural ability in the areas we've been discussing, Ingo Swann, is my guest. A rare opportunity to look into the mind of the man who began it all. We'll be right back.
@@ -1295,7 +1295,7 @@ By one Michael Wolf, who's talking about them like mad in his book.
 Ingo, hold it right there. We're at a break point. Listen, everybody. Ingo has written a whole bunch of books that you're going to want to read about. On my website, we've got links to his books. Go up there, `www.artbell`, scroll down to the name Ingo Swann and read.
 
 [01:37:40] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:17] Art Bell:  
 I wonder if that's true that you might not come back. Good morning, everybody from the High Desert. I'm Art Bell. My guest is a rare bird. He's Ingo Swann, thought to be one of the greatest naturals who's ever lived. We'll get right back to him. All right, back now to Ingo Swann. After that last little bombshell, I would like to ask Ingo just exactly how much do you know about human extraterrestrial intercourse? Intellectual, intellectual, or otherwise.
@@ -1559,7 +1559,7 @@ Okay.
 Stay right where you are. I'm Art Bell. This is Coast to Coast AM.
 
 [01:57:58] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:58:30] Art Bell:  
 And at last, Ingo Swann, the father of remote viewing, and probably one of our nation's greatest. He said it himself, psychics, but a word that probably doesn't travel too well. So, whatever word you want to put to it, do that. Mental telepathy, intuitive ability-I don't think it matters. You know what we're talking about. I know I've never heard that sound, and I never want to hear that sound. Back now to our guest, Ingo Swann. Ingo, you know, one of the great interests in my life has been the concept, the idea of time travel. And I have been told by many, if not all, the remote viewers, that remote viewing, the present, is only one of the things you can do. That, in effect, time travel, or viewing into the future or into the past, is equally possible. Is would you agree with that?
@@ -1802,7 +1802,7 @@ Yes, it is.
 Yeah. Ingo, hold on. We're at the bottom of the hour. We'll be right back. Ingo Swann is my guest. Good morning from the high desert. This is Coast to Coast AM.
 
 [02:17:15] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:17:51] Art Bell:  
 You know, every line in the house, of course, has been ringing since Ingo Swann has been on, and I have not yet opened the line, and I'm not sure I'm not. I may not open the lines, and the reason is that Ingo does not want to comment on other remote viewers. And I know, I know, I can see those lines blinking and ringing and dialing, and I know that you want to do exactly that and ask about other remote viewers. But I can't let you do that because he doesn't want to talk about them by name. But we'll squeeze a question in, generally about what's going on in the remote viewing community, in a moment.
@@ -2180,10 +2180,10 @@ All right. Good night.
 We'll be right back with open lines, unscreened calls.
 
 [02:40:00] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:40:37] Art Bell:  
-Well, that was an interview that I've wanted to do for many years. That was Ingo Swann, who, despite his disclaimers, with Hal Puthoff, I'll add, that really began the whole thing. A master, if you will. Good morning. We're about to go into open lines, unscreened. Who knows what the hell is going to happen to talk radio? That comes next. Well, as I said at the beginning of the program, there's only a couple of items that are sort of interesting in the news. One is a volcano erupting in northern Japan, Mount Usu, really just firing out hot rock, gas, and a plume of ash and smoke over the very snowy countryside in northern Japan. And of course the endless Elian Gonzalez story. And my current take on this is that it'll finally drag out so long he'll become 18 and then he'll make his own choice. So beyond that, there's not a lot going on in the regular news. There's a lot going on, however, with our sun, which continues to issue flare after flare after flare, a couple of X class flares recently, biggest ones, and then a series of M class flares. It's just really going wild up there, and if you're listening to short wave, if you're not listening to short wave, you're missing out because, boy, it is really hopping. I mean, you just can hear the whole world. Short wave is really something right now. So actually, I have a number of things that I could bring up here, but what I really want to do is an hour of open lines, and I want to hear what you have to say. So that's exactly what we're going to do, and here we go. First time caller line, you're on the air. Good morning.
+Well, that was an interview that I've wanted to do for many years. That was Ingo Swann, who, despite his disclaimers, with Hal Puthoff, I'll add, that really began the whole thing. A master, if you will. Good morning. We're about to go into open lines, unscreened. Who knows what the hell is going to happen to talk radio? That comes next. Well, as I said at the beginning of the program, there's only a couple of items that are sort of interesting in the news. One is a volcano erupting in northern Japan, Mount Usu, really just firing out hot rock, gas, and a plume of ash and smoke over the very snowy countryside in northern Japan. And of course the endless Elian Gonzalez story. And my current take on this is that it'll finally drag out so long he'll become 18 and then he'll make his own choice. So beyond that, there's not a lot going on in the regular news. There's a lot going on, however, with our sun, which continues to issue flare after flare after flare, a couple of X class flares recently, biggest ones, and then a series of M class flares. It's just really going wild up there, and if you're listening to short wave, if you're not listening to short wave, you're missing out because, boy, it is really hopping. I mean, you just can hear the whole world. Short wave is really something right now. So actually, I have a number of things that I could bring up here, but what I really want to do is an hour of open lines, and I want to hear what you have to say. So that's exactly what we're going to do, and here we go. First-time caller line, you're on the air. Good morning.
 
 [02:42:46] Caller 1 (Jim):  
 Good evening, Art. It's Jim in Canada.
@@ -2648,7 +2648,7 @@ Would it interfere with somebody sensitive to the other side?
 Well, would it interfere or would it help? That's what I'm curious about.
 
 [03:01:08] Art Bell:  
-I guess that would depend on how you used it. Thank you very much. It would depend on how you used it. You know, if you listen, Ingo, that's what he was saying all the way through the conversation. That it simply is, and how you use it-ethics, morality, all of that does not really enter into it, which runs in the face of, by the way, what a lot of other remote viewers and sensitives have said. That things done for ill-gotten gains or negative things, like popping the blood vessel, you know, that we've talked about, this sort of thing, simply cannot be done in those realms. But the fact of the matter is, they can. Now, that's really provocative to think about, but I think Ingo's right on the money. First time caller line, you're on the air. Hello.
+I guess that would depend on how you used it. Thank you very much. It would depend on how you used it. You know, if you listen, Ingo, that's what he was saying all the way through the conversation. That it simply is, and how you use it-ethics, morality, all of that does not really enter into it, which runs in the face of, by the way, what a lot of other remote viewers and sensitives have said. That things done for ill-gotten gains or negative things, like popping the blood vessel, you know, that we've talked about, this sort of thing, simply cannot be done in those realms. But the fact of the matter is, they can. Now, that's really provocative to think about, but I think Ingo's right on the money. First-time caller line, you're on the air. Hello.
 
 [03:02:09] Caller 6 (Doug):  
 Good morning, Art Bell.
@@ -2807,7 +2807,7 @@ I think if you do a search on the web about Amityville, you'll find it very quic
 But you don't have a name.
 
 [03:07:20] Art Bell:  
-No, I can't give it to you offhand. It may have been was it the Warrens, family named the Warrens that might be, or it's another case. I may have them confused. At any rate, my last information on that house was that it was vacant. So what I would suggest to you is go to the internet, go to one of the search engines, you know Netscape, Infoseek, whatever, and enter Amityville and see what you come up with. And I'm sure that you will find what you're seeking. First time caller line, you're on the air.
+No, I can't give it to you offhand. It may have been was it the Warrens, family named the Warrens that might be, or it's another case. I may have them confused. At any rate, my last information on that house was that it was vacant. So what I would suggest to you is go to the internet, go to one of the search engines, you know Netscape, Infoseek, whatever, and enter Amityville and see what you come up with. And I'm sure that you will find what you're seeking. First-time caller line, you're on the air.
 
 [03:07:57] Caller 9:  
 Hi.

@@ -427,7 +427,7 @@ Everybody gets that confused. What I'm thinking is, I'd like to kind of pose a q
 [00:39:49] Art Bell:  
 Ooh, that is all right. Thank you. That is actually a pretty interesting question. Do you think this last election, along with the post-election surveys that show it was indeed, in effect, a referendum on the Clinton administration, since we don't have votes of confidence in our system in this country, and we don't have them, he's entitled to stay in office for a couple more years, but in effect, since this election has been shown to be such a referendum on the work of Mr. Clinton, do you think that he should resign? That he should offer to resign now? Now, bear in mind, if he does resign, that's going to mean we get the guy who looks like he's got a board strapped to his butt, the vice president, and straight up is bad. Never seen anybody sits at attention the way the vice president does. Al Gore would be president.
 
-How many of you think the president ought to resign? On the toll free line, you're on the air. Hello.
+How many of you think the president ought to resign? On the toll-free line, you're on the air. Hello.
 
 [00:40:57] Caller 7 (John):  
 Hi, Art. This is John from Kansas City.
@@ -968,7 +968,7 @@ Uh huh.
 I just like to wish those guys the best luck, man. Please do do some good for our nation.
 
 [01:10:06] Art Bell:  
-All right, sir. Thank you very much. Somehow I read all that a little differently. Hey, I'm really stoked for you, Republicans. Yeah, I don't. I think "stuffed" was closer to the word he was wishing he could reach for. On the toll free line, you're on the air. Good morning.
+All right, sir. Thank you very much. Somehow I read all that a little differently. Hey, I'm really stoked for you, Republicans. Yeah, I don't. I think "stuffed" was closer to the word he was wishing he could reach for. On the toll-free line, you're on the air. Good morning.
 
 [01:10:25] Caller 16 (Raymond):  
 How you doing, Art? This is Raymond in San Antonio.
@@ -1155,7 +1155,7 @@ Thank you, sir. Bye-bye, and I hope we did have something to do with it, and I h
 A perfect example is Washington State, and the change that has been brought to Washington State through talk radio, through KVI Radio in Seattle, KGA Radio in Spokane, all of our other affiliates dotted throughout Washington. Talk radio in this election made a big difference, without question. And I think if they still had the power, they would be trying to find right now a way to shut us up, and the fairness doctrine would again be back on the table. Fortunately, they no longer control the table.
 
 [01:19:57] Art Bell:  
-To our toll free line, you're on the air. Good morning. Where are you calling from, please?
+To our toll-free line, you're on the air. Good morning. Where are you calling from, please?
 
 [01:20:01] Caller 20 (Chris):  
 Chris from San Marcos, Texas.
@@ -1840,7 +1840,7 @@ Well, we did. Thank you. Contain yourself, though. What we have won does entail 
 
 In other words, we've got to come through, and that may be difficult to do if we get an obstinate veto wielding president. If that's what we have on our hands, it's going to be very difficult to come through, and he can endeavor to do to Congress what essentially was just done to him. I don't think it's going to work, but I think he may try, and that is to stop things by vetoing them, giving the appearance of gridlock, and then blaming Congress. May be hard for him to do, but I believe he may try.
 
-If his intent is to proceed with his agenda, he's going to try, and don't underestimate this man. Though down, he may not be out, even though it looks like he's out, even though it looks like he's a duck swimming in circles. He's come back from the dead before. He has a propensity for doing that, and so I'm not taking anything for granted. Nor should you. On the toll free line, you're on the air. Hi,
+If his intent is to proceed with his agenda, he's going to try, and don't underestimate this man. Though down, he may not be out, even though it looks like he's out, even though it looks like he's a duck swimming in circles. He's come back from the dead before. He has a propensity for doing that, and so I'm not taking anything for granted. Nor should you. On the toll-free line, you're on the air. Hi,
 
 [01:52:46] Caller 31:  
 Mr. Bell.
@@ -2540,7 +2540,7 @@ Well, do you think Roger Ailes would like that?
 I would imagine that anybody, any any Republican would think that would be great. However, it's Dreamsville. Thank you very much for the call. And I realize that you have your tongue so far into the cheek, into your cheek, that you're in danger of choking to death, there, sir. Don't try and swallow like that. Damage yourself. That's a good dream, but I realize how facetiously you were presenting it. No, it's not going to happen. Not going to happen. Not in this lifetime, anyway. Not in this dimension.
 
 [02:27:44] Art Bell:  
-Toll free line, you're on the air.
+Toll-free line, you're on the air.
 
 [02:27:45] Caller 43:  
 Good morning.
@@ -2597,7 +2597,7 @@ Absolutely, and I think they're in for a very big surprise. I really believe tha
 So do I, sir. Thank you. I agree with you. Well, okay, we're just about down here at the bottom of the hour here. You know, that was obviously that was obviously Democrat, very frustrated, very angry, and I think that's the way it's coming out. They're just going to get angry, and they're going to get facetious and bitter, and we're going to be hearing a lot of that. This election on Tuesday really just knocked the stuffing right out of a lot of them, and I guess we should be compassionate about that.
 
 [02:30:56] Art Bell:  
-Well, it absolutely is. If you'd like to send a fax, by the way, you can do so at area code 702-727-8499. Let me give you that again. I don't give it out very frequently. It's my fax number, area code 702-727-8499. On the toll free line, you're on the air. Hi.
+Well, it absolutely is. If you'd like to send a fax, by the way, you can do so at area code 702-727-8499. Let me give you that again. I don't give it out very frequently. It's my fax number, area code 702-727-8499. On the toll-free line, you're on the air. Hi.
 
 [02:31:21] Caller 44:  
 Hello, Art.
@@ -3082,7 +3082,7 @@ Yeah, that's right.
 Well, have somebody call you up if they're from any part of the country where a ban has been put to a popular vote, and if it's passed, because it's my understanding that any time any of these measures have been put to a popular vote, they get defeated.
 
 [02:51:41] Art Bell:  
-That's a natural fact. Thank you. And there was just another recent case of it that we heard about this morning. I mean, they have been voted down when there is a vote on it. That it's voted down. That's right. Well, there's been a lot of popular selling going on, frankly, about assault weapons, and I think that in surveys Americans do respond that assault weapons ought to be banned or this or that. It's because they have been psychologically battered about the head and shoulders until they're politically correct on guns, and it's oh no, assault weapons. Oh my God! You know, and there is a lot of that reaction out there, and that tells you why we get the polls we do. But when we are, when it comes down to gun bans, Americans aren't going for it. Toll free line, you're on the air. Good morning.
+That's a natural fact. Thank you. And there was just another recent case of it that we heard about this morning. I mean, they have been voted down when there is a vote on it. That it's voted down. That's right. Well, there's been a lot of popular selling going on, frankly, about assault weapons, and I think that in surveys Americans do respond that assault weapons ought to be banned or this or that. It's because they have been psychologically battered about the head and shoulders until they're politically correct on guns, and it's oh no, assault weapons. Oh my God! You know, and there is a lot of that reaction out there, and that tells you why we get the polls we do. But when we are, when it comes down to gun bans, Americans aren't going for it. Toll-free line, you're on the air. Good morning.
 
 [02:52:32] Caller 51 (Barb):  
 Well, good morning, Art. This is Barb in Bellevue.
@@ -3376,7 +3376,7 @@ I have no idea.
 Okay, Art, we're all happy about everything.
 
 [03:01:38] Art Bell:  
-All right, take care, sir. On the toll free line, you're on the air. Good morning.
+All right, take care, sir. On the toll-free line, you're on the air. Good morning.
 
 [03:01:43] Caller 56 (Michael):  
 Hi, hang on.

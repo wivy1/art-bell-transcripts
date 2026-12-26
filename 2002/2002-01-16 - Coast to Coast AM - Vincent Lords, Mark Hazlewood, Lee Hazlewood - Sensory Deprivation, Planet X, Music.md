@@ -1340,7 +1340,7 @@ Oh, I bet. Yeah, I bet.
 And by the way, I do not get upset at these people that approach me that way because when I was first introduced to this material, I fit in that category. I was my language is a little more colorful than even some of the ones that I've gotten, and I ignored it completely for several months. I mean, it just that's the nature of the first introduction to this material. All reactions are perfect, in my opinion.
 
 [01:37:31] Art Bell:  
-Okay. Well, then you're liable to get the range of them. I know that a lot of people in my audience know a lot about what you're talking about. That's a good thing. You're gonna sure get some of that, but I bet we get the full range. Anyway, we'll never know until we try. First time caller line, you're on the air with Mark Hazlewood. Hi.
+Okay. Well, then you're liable to get the range of them. I know that a lot of people in my audience know a lot about what you're talking about. That's a good thing. You're gonna sure get some of that, but I bet we get the full range. Anyway, we'll never know until we try. First-time caller line, you're on the air with Mark Hazlewood. Hi.
 
 [01:37:49] Caller 1 (Jamie):  
 Yeah, Mark.
@@ -1601,7 +1601,7 @@ Maybe it is relevant in some way. Who knows?
 It could be a tie into the other sun, the dark sun.
 
 [01:51:36] Art Bell:  
-Yeah, could be. So many things we just don't know. First time caller line. You're on the air with Mark Hazlewood. Hi.
+Yeah, could be. So many things we just don't know. First-time caller line. You're on the air with Mark Hazlewood. Hi.
 
 [01:51:43] Caller 5 (Brandon):  
 Hi there. How you doing?
@@ -1655,7 +1655,7 @@ Well, I guess that brings me a little bit back to what you're doing now. Here, y
 This is the reality that I'd like to see. If that is true, as far as my how people view me, I hope it is. That's all I can say. I don't know about that. I figure that I have to stay positive while doing this, and I'm not going to consider the other possibilities. But at the same time, I have no fear. I figure, you know, God has a plan for me, and He wants me to be taken out at a certain point, that's fine by me. I'm sure whatever existence that I go onto next will be better than this one.
 
 [01:57:13] Art Bell:  
-I share that view in general. All right, let's take some more calls. See what we get. First time caller line. You're on the air with Mark Hazlewood. Hello.
+I share that view in general. All right, let's take some more calls. See what we get. First-time caller line. You're on the air with Mark Hazlewood. Hello.
 
 [01:57:21] Caller 6 (Michael):  
 Hello. My name is Michael from Merlin, Oregon, and I've waited 40 years for this show.
@@ -1859,7 +1859,7 @@ This is Coast to Coast with Art Bell.
 Now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at `artbell.com` or call right now, 1-888-727-5505. That's 1-888-727-5505.
 
 [02:17:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:52] Art Bell:  
 Driver's Seat. Boy, can you imagine being a long haul trucker this morning? You know, hauling butt between one place and another, all the way across country, so you're driving all night long, and you're listening to this. You know, got a load of beef or something in the back, and you're chewing on this information. Can you imagine that, Mark?
@@ -1883,7 +1883,7 @@ Well, then they know exactly what I just said.
 That's what I'm saying.
 
 [02:21:04] Art Bell:  
-Yeah, a lot of people would think about a lot of things if they knew this was true. They'd start thinking about all kinds of things. It'd be interesting to see what the world would do. Maybe we'll find out. First time caller line, you're on the air with Mark Hazlewood. Hello. Hello. Yes, sir. Where are you?
+Yeah, a lot of people would think about a lot of things if they knew this was true. They'd start thinking about all kinds of things. It'd be interesting to see what the world would do. Maybe we'll find out. First-time caller line, you're on the air with Mark Hazlewood. Hello. Hello. Yes, sir. Where are you?
 
 [02:21:24] Caller 9:  
 I am in San Diego. Okay. I've heard a lot of stuff on your program, Art, and you know I can accept past civilizations long gone and yes, I can pretty much accept UFOs and stuff like that. But I have a hard time going along with this because if we're talking about two thirds of the world population being destroyed, I think it's kind of irresponsible and negligent to say that someone would try to debunk this when we're looking at this and it's less than two years away, especially with all the technology that we have out there now.
@@ -1973,7 +1973,7 @@ Huh?
 I mean, you'll you will. I go along with the other caller more than you know about you know raising your vibratory rate. That there is something to that.
 
 [02:30:19] Art Bell:  
-Sure. Okay. First time caller line. You are on the air with Mark Hazlewood. Hello.
+Sure. Okay. First-time caller line. You are on the air with Mark Hazlewood. Hello.
 
 [02:30:24] Caller 12:  
 Mark, I wanted to talk to you more about what you were talking about the domes and how you feel they're safer. Was wondering where you came across that idea.

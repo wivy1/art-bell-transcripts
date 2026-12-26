@@ -777,7 +777,7 @@ And this is a really a holy crap kind of night. I'm not kidding you. With all we
 So. We've got the face. The face, a face crop circle, the other one for you to look at, and of course from Nova Scotia, I've got a video which is, believe me, a new thing. This is a video, moving video of a ghost crossing a street. Oh, that's right, of a ghost crossing a street, taken by this man's wife, with a video camera as they vacationed in Nova Scotia. It was just sent to me about two days ago, and I held it for tonight. It's a total, blow away. I mean, it's a total blow away. All right, You know, there are many things that I could bring to the table that I really ought to hold for, I guess, you know, other shows, because what's happening tonight is so unbelievable. These crop circles are-the first one we had was inexplicable and brain torturing to even look at. Obviously, humans didn't do it. This second one is going to put chills down your spine. I really mean it, folks. It's about an hour and a half old now in terms of our receiving it. It came from the Crop Circle Connector. It's on my website right now. It's a face. It's obviously a face, and it's not human. That's all I can say. It's not human. Listen, tomorrow night is going to be very interesting. I have never interviewed a bishop, and we are going to interview a bishop tomorrow night, the Right Reverend Sean Manchester, and he is a bishop in the Old Catholic Church. He'll come to us tomorrow night from Britain, and this man is a little different, folks. A bishop, mind you, is a member of all kinds of prestigious organizations in Great Britain, and he's an exorcist. That's right, he's an exorcist. Even more, he is brace yourself, a vampire hunter. I repeat, a vampire hunter. And now, really brace yourself. He claims, this bishop claims, that he has killed, I repeat, killed a vampire. That's tomorrow night, in the second hour. But tonight, you know, I just, I don't see any point in opening up any other topics. If there's a topic hotter than this right now, I sure as hell don't know what it is. We've got a crop circle just now appearing in England that is a face. It's on my website at `artbell.com`. Let's see what's on minds out there, shall we? Open lines.
 
 [01:53:34] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [01:53:35] Caller 1:  
 Hello. Hey, Art, how you doing?
@@ -1107,7 +1107,7 @@ Well, then the situation for mankind is about to change.
 Yes.
 
 [02:05:26] Art Bell:  
-I appreciate your call, sir. Thank you. First time caller line, you're on the air. Good morning.
+I appreciate your call, sir. Thank you. First-time caller line, you're on the air. Good morning.
 
 [02:05:31] Caller 6 (Daniel):  
 Yes. Is this Art Bell?
@@ -1206,7 +1206,7 @@ I thank you.
 Yes, thank you, and good night.
 
 [02:11:23] Art Bell:  
-It is, and I think I'm going to take it five hours tonight. So everybody, get ready for that. We've got two more. That means we've got two more hours of open lines. Anything you want to talk about? Oh my, there's so much to talk about, isn't there? Breaking news night on Coast to Coast AM. Real breaking news, and I think the biggest item is clearly the. We could have spent the whole night talking about the first crop circle, but the second crop circle. Oh my gosh! First time caller line, you are on the air. Hello.
+It is, and I think I'm going to take it five hours tonight. So everybody, get ready for that. We've got two more. That means we've got two more hours of open lines. Anything you want to talk about? Oh my, there's so much to talk about, isn't there? Breaking news night on Coast to Coast AM. Real breaking news, and I think the biggest item is clearly the. We could have spent the whole night talking about the first crop circle, but the second crop circle. Oh my gosh! First-time caller line, you are on the air. Hello.
 
 [02:12:58] Caller 7:  
 Yes, hello, Art. My name is Cindu Casper. I'm from a town near San Diego, California.
@@ -2583,7 +2583,7 @@ Premiere Radio Networks.
 It sure is. More open lines directly ahead.
 
 [03:15:09] Art Bell:  
-Back into the night of open lines on the first time caller line. You're on the air. Cheerio.
+Back into the night of open lines on the first-time caller line. You're on the air. Cheerio.
 
 [03:15:14] Caller 26:  
 Hello, Art. Hi there. I have a question to ask you. I heard you talk several times over the air about seeing a V-shaped UFO.
@@ -2787,7 +2787,7 @@ Email's always best. Art, my address is `artbell@mindspring.com`.
 I got that.
 
 [03:23:39] Art Bell:  
-All right, good. I'll look for it then. And oh yes, I mean you're always trying to best the other guy by a few dB, right? So if you've got an antenna like that. First time caller line, you're on the air. Hello.
+All right, good. I'll look for it then. And oh yes, I mean you're always trying to best the other guy by a few dB, right? So if you've got an antenna like that. First-time caller line, you're on the air. Hello.
 
 [03:23:57] Caller 30 (Stan):  
 Yes. Hi.
@@ -2859,7 +2859,7 @@ I would appreciate that. I'm a lover of T-shirts, as you can see from looking at
 When are you going to have the Ghost to Ghost again?
 
 [03:25:09] Art Bell:  
-Well, all right, let's think about that. This is now the 24th of August, right? And of course, we'll have one on Halloween. However, I would say there is enough time between now and Halloween to do at least one Ghost to Ghost. In fact, really, I should schedule it in the next couple of weeks. So, I will arrange for that. First time caller line, you're on the air. Hi.
+Well, all right, let's think about that. This is now the 24th of August, right? And of course, we'll have one on Halloween. However, I would say there is enough time between now and Halloween to do at least one Ghost to Ghost. In fact, really, I should schedule it in the next couple of weeks. So, I will arrange for that. First-time caller line, you're on the air. Hi.
 
 [03:25:44] Caller 31 (Steve):  
 Hi there.

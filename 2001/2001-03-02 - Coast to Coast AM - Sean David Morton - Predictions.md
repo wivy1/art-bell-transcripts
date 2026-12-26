@@ -539,7 +539,7 @@ That's quite possible. We've opened up the website to unlimited bandwidth for th
 All right. So if you want the newsletter, obviously you've got a phone number.
 
 [00:52:28] Sean David Morton:  
-If people want to call the toll free number, which is 888-452-7999.
+If people want to call the toll-free number, which is 888-452-7999.
 
 [00:52:36] Art Bell:  
 So you have it. Have you opened it up to unlimited operators?
@@ -1679,7 +1679,7 @@ I'm thinking so.
 You're in for it.
 
 [02:42:30] Caller 7:  
-Late night radio. It's back where it should be. We did miss you. So I got a question for Sean.
+Late-night radio. It's back where it should be. We did miss you. So I got a question for Sean.
 
 [02:42:35] Sean David Morton:  
 Sure.

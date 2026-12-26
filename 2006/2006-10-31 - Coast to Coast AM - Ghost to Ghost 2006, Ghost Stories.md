@@ -964,7 +964,7 @@ Was that me, Art?
 That's you.
 
 [02:06:59] Caller 24 (Tim):  
-Oh, fabulous! Long time listener, good to hear you, and good to hear that you're getting along very well over in your second life dimension, shall we say, experience.
+Oh, fabulous! Long-time listener, good to hear you, and good to hear that you're getting along very well over in your second life dimension, shall we say, experience.
 
 [02:07:14] Art Bell:  
 Thank you.

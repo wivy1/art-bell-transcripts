@@ -47,7 +47,7 @@ Why is that?
 Because I think it has moved.
 
 [00:16:27] Caller 1 (Diane):  
-It's moved. Oh, this is Diane from Minneapolis. By the way, I'm a first time caller.
+It's moved. Oh, this is Diane from Minneapolis. By the way, I'm a first-time caller.
 
 [00:16:32] Art Bell:  
 Okay.
@@ -491,7 +491,7 @@ You're welcome.
 Right.
 
 [00:36:27] Art Bell:  
-All right. Well, goodbye. And I can see now why you're not praying and why you go to the third secret. So we'll have to get some more opinion. I thought it was pretty good. Came from a 16-year-old boy in Las Vegas, Las Vegan. I don't know how he got his hands on it. Maybe something. Maybe nothing. Atheists. Really interesting. Here lies so and so, all dressed up and nowhere to go, an atheist, tombstone. First time caller line, you're on the air. Hi.
+All right. Well, goodbye. And I can see now why you're not praying and why you go to the third secret. So we'll have to get some more opinion. I thought it was pretty good. Came from a 16-year-old boy in Las Vegas, Las Vegan. I don't know how he got his hands on it. Maybe something. Maybe nothing. Atheists. Really interesting. Here lies so and so, all dressed up and nowhere to go, an atheist, tombstone. First-time caller line, you're on the air. Hi.
 
 [00:37:00] Caller 7:  
 Hello.
@@ -1349,7 +1349,7 @@ February of this year.
 In Chechnya, when try to organize earthquake in Chechen capital city of Grozny, but I don't think that this test was successful because instead of really big earthquake, it was very small earthquake about two three degrees by Richter scale.
 
 [02:01:45] Art Bell:  
-Okay, I would like to take a couple of calls and I need to think about what you just said to me. On my first time caller line, you're on the air with Stan and Art. Where are you, please?
+Okay, I would like to take a couple of calls and I need to think about what you just said to me. On my first-time caller line, you're on the air with Stan and Art. Where are you, please?
 
 [02:01:59] Caller 8 (Milosh):  
 Hello.
@@ -1931,7 +1931,7 @@ What you heard him say was that they are building underground cities below Mosco
 Okay, that's probably one of the parts that I missed.
 
 [03:02:05] Art Bell:  
-Doggone. Well, anyway, good luck with your computer. And I believe what Stan said is absolutely accurate, and it has been on a number of news reports. So you all ask yourself same question: Why would they be doing that? Why would they be building shelters to ensure that the hierarchy of Russian government and no doubt the mafia would survive a war? Why do that unless you anticipate or even plan a war? First time caller line, you're on the air. Hello. Hello,
+Doggone. Well, anyway, good luck with your computer. And I believe what Stan said is absolutely accurate, and it has been on a number of news reports. So you all ask yourself same question: Why would they be doing that? Why would they be building shelters to ensure that the hierarchy of Russian government and no doubt the mafia would survive a war? Why do that unless you anticipate or even plan a war? First-time caller line, you're on the air. Hello. Hello,
 
 [03:02:44] Caller 15 (Brian):  
 Mr. Bell.

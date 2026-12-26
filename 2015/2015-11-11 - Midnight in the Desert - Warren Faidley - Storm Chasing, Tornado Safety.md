@@ -929,7 +929,7 @@ Yeah. Oh yeah. Hi.
 Hi,
 
 [01:47:14] Caller 8 (Mario):  
-Man. My name is Mario. I live in Norwalk, California, Southern California. Man, I just want to say I've been a long time fan. I'm sure Coast to Coast regrets letting you go. You know, you're over here back on live though, so I'm sure you know they see the fans leaving their station and listening to you.
+Man. My name is Mario. I live in Norwalk, California, Southern California. Man, I just want to say I've been a long-time fan. I'm sure Coast to Coast regrets letting you go. You know, you're over here back on live though, so I'm sure you know they see the fans leaving their station and listening to you.
 
 [01:47:32] Art Bell:  
 Well, I don't know. I'm just glad to be here.

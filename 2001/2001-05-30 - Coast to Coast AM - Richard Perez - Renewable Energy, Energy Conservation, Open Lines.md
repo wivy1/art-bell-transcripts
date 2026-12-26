@@ -3188,7 +3188,7 @@ And you'll probably disappear in some sort of time mistake. Yeah. But you are a 
 Afraid so.
 
 [03:13:30] Art Bell:  
-Appreciate the call, thank you. He's one of the world's good guys, but he's also the kind that will wisp right out when somebody screws up in time. Victim written right across his forehead. There, first time caller line. You're on the air. Hello.
+Appreciate the call, thank you. He's one of the world's good guys, but he's also the kind that will wisp right out when somebody screws up in time. Victim written right across his forehead. There, first-time caller line. You're on the air. Hello.
 
 [03:13:47] Caller 34 (Joe):  
 Hi, Mister Bell. Hi. This is Joe in Sacramento.
@@ -3347,7 +3347,7 @@ Well, if you take the optimistic point of view, they or them, if you will, are t
 Thank you.
 
 [03:22:27] Art Bell:  
-First time caller line. You're on the air.
+First-time caller line. You're on the air.
 
 [03:22:31] Caller 37:  
 Hi.

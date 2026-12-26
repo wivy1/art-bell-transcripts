@@ -295,7 +295,7 @@ My name is Ron. I'm calling from Connecticut.
 Okay, Ron.
 
 [00:39:39] Caller 8 (Ron):  
-Hey, Art. I've been listening to you for years and years and years. I'm a late night radio junkie from way back in the late '60s.
+Hey, Art. I've been listening to you for years and years and years. I'm a late-night radio junkie from way back in the late '60s.
 
 [00:39:46] Art Bell:  
 Yes, sir.

@@ -1186,7 +1186,7 @@ Just like Contact, the movie.
 It's like the movie Contact. So a wormhole machine and a time machine are basically the same thing. Okay, a wormhole will connect you to a distant point in space. A time machine connects you to a distant point in time, and they are basically the same.
 
 [01:18:17] Art Bell:  
-Okay, I have dominated you. Let's let a few people get in here and ask questions. First time caller line, you're on the air with Dr. Kaku. Hi.
+Okay, I have dominated you. Let's let a few people get in here and ask questions. First-time caller line, you're on the air with Dr. Kaku. Hi.
 
 [01:18:25] Caller 1:  
 Hey, how you guys doing?

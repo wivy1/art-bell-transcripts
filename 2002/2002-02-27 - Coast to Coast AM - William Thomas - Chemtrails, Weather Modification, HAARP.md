@@ -2337,7 +2337,7 @@ How close might we be to having as many as a dozen air traffic controllers comin
 I'm not certain. I'm working with S. T. Brendt at this time, and our consensus together is that if they all come together, they will not all get fired. And again, they could come out legitimately and say, you know, as technicians as air traffic controllers, we don't know anything about chemtrails. We are not making any allegations. We are not attacking the government. We are simply concerned in doing our jobs that we need to know, you know, what is going on. And I agree with you. It's a long shot in the sense of what they have to lose, and we are being very careful of their identities. But instead of one now, we have ten to a dozen, and probably more coming on board as this circulates. And I'm hoping that they'll find courage together and step forward, and that would be instant national news.
 
 [02:39:55] Art Bell:  
-It certainly would. First time caller line, you're on the air with William Thomas. Hello.
+It certainly would. First-time caller line, you're on the air with William Thomas. Hello.
 
 [02:40:01] Caller 14:  
 Hello.

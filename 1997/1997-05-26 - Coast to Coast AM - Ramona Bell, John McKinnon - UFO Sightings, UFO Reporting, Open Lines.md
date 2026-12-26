@@ -665,7 +665,7 @@ That is correct. I was.
 Was. All right. What did you do as manager there? Explain the story, if you would.
 
 [00:45:47] John McKinnon:  
-Well, we had basically a pretty dry format. Political shows dealing with the governor of Wisconsin, interviews and with state representatives, and so on and so forth. And I wanted to inject some a little bit more entertainment into this station. And well, I've been a long time listener of your show, Art, and I thought, well, I'm going to try to do something like Art Bell.
+Well, we had basically a pretty dry format. Political shows dealing with the governor of Wisconsin, interviews and with state representatives, and so on and so forth. And I wanted to inject some a little bit more entertainment into this station. And well, I've been a long-time listener of your show, Art, and I thought, well, I'm going to try to do something like Art Bell.
 
 [00:46:20] Art Bell:  
 All right. Now, bear in mind, folks, this is a public station, a PBS-like station.

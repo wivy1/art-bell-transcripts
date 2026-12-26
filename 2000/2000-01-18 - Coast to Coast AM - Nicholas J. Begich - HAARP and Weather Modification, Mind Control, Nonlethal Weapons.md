@@ -1025,7 +1025,7 @@ That is a lot. There's so much in this book, Doctor. We could do a hundred shows
 You know, this this what we really wanted to do too is give give a good overview, but still pack it pretty full. So it's pretty dense in terms of the amount of material. But I think it's real manageable in terms of how the story builds because we try and explain each technology that you need to understand in order to get to the next one. So it's ordered in that kind of a way, and it really builds a knowledge of average people in terms of these areas.
 
 [02:01:10] Art Bell:  
-All right, a lot of people have a lot of questions for you, so let's go explore. First time caller line, you're on the air with Doctor Begich. Good morning.
+All right, a lot of people have a lot of questions for you, so let's go explore. First-time caller line, you're on the air with Doctor Begich. Good morning.
 
 [02:01:18] Caller 6 (Ricardo):  
 Yes, I'm on the line.
@@ -1190,7 +1190,7 @@ Oh, we're losing our caller here. Hey, caller, are you there? Now we lost him to
 In any case, those drugs are being developed, and and the marketing trends that you see on television right now is doing a lot of things. One one is it's again sort of indoctrinating the next generation with the idea that take a pill for anything. That's where the solutions are. And the other thing that it's doing is it's significantly driving up the price of prescription and patent medicines because that advertising is an expensive element to the entire equation. So it's having two effects, neither of which is necessarily good. And the idea of taking a pill to change your behavior, you know, it's sometimes it's important. I mean, the emotions we're feeling are indicators that you know we need to deal with things, whether they're fear, pleasure, depression, whatever. Those are important human human attributes that are signals to us, you know, in terms of our interpretation of the reality around us. We don't want to be walking around in some semi-zombification state to maintain some level of happiness. That's just as abusive as as as an alcoholic, quite frankly.
 
 [02:23:17] Art Bell:  
-Right, you are. First time caller line, you're on the air with Dr. Begich. Hi.
+Right, you are. First-time caller line, you're on the air with Dr. Begich. Hi.
 
 [02:23:22] Caller 10:  
 Hello. Hello. Hi, Doctor. I've got a question for you about you're talking before about using the transmitters to to I guess to do a deep base resonance kind of thing to alter behavior.

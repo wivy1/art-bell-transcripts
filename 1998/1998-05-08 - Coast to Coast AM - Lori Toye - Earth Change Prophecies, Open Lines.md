@@ -5,7 +5,7 @@
 **Topics:** Earth Change Prophecies, Open Lines  
 
 [00:00:00] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:38] Art Bell:  
 Good morning. You're really in for quite a ride this night. My guest is Lori Toye. Lori Toye is a very special person who has seen what the future holds, much like Gordon Michael Scallion, with a map much like Gordon Michael Scallion's, and two people who visualize a future that we will tell you about in a moment, as well as a lot about Lori.            In a moment, Lori Toye.          Well, all right, here comes Lori Toye. Lori, are you there?
@@ -812,7 +812,7 @@ I want to read you another fax from Tennessee, and this is just puts kind of a s
 Wow.
 
 [01:19:43] Art Bell:  
-And that is typical of what I'm receiving weather wise. It really is. It really is. I'm afraid beginning to come to pass. Let's go to the phones. First time caller line. You're on the air with Lori Toye. Hi.
+And that is typical of what I'm receiving weather wise. It really is. It really is. I'm afraid beginning to come to pass. Let's go to the phones. First-time caller line. You're on the air with Lori Toye. Hi.
 
 [01:19:56] Caller 2 (Art):  
 Hello. My name is Art. I'm calling from Ketchikan, Alaska.
@@ -1523,7 +1523,7 @@ Hello.
 Yes, you're on the air, ma'am.
 
 [02:07:06] Caller 10:  
-Hey, I'm first time caller.
+Hey, I'm first-time caller.
 
 [02:07:07] Art Bell:  
 All right, where are you?

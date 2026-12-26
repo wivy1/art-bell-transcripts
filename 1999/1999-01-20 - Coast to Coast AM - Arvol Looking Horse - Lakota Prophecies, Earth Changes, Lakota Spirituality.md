@@ -469,7 +469,7 @@ Yeah, they are very important. But we're not communicating to our children, and 
 Chief, hold on, we're at the bottom of the hour. I would like to open up some phone lines and allow some of you to ask questions. No doubt, the ones I haven't gotten to. I'm Art Bell. This is Coast to Coast AM.
 
 [01:00:44] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:01:51] Art Bell:  
 Good morning, everybody. Chief Arvol Looking Horse is my guest. He is the spiritual leader and chief of the Lakota Nation, and he has a lot to say. And I hope you're listening very carefully. So he'll be right back. I've got a lot to say, so I hope you're listening carefully. Back now to Chief Arvol Looking Horse and Chief, welcome back. There are people all over the country who would like to ask you questions.
@@ -727,7 +727,7 @@ I guess I am an old, cynical person, doing my job here on the radio. I, you know
 Uh huh. Yeah. Yeah. I guess that's what we have. We have to start communicating, and we have to start respecting each other's ways, and that's what this positive change is about too.
 
 [01:13:38] Art Bell:  
-All right, first time caller line, you're on the air with Chief Arvol Looking Horse. Hello.
+All right, first-time caller line, you're on the air with Chief Arvol Looking Horse. Hello.
 
 [01:13:43] Caller 4:  
 Hello, calling from Butler, Pennsylvania. Art, I love your show. Just picked it up yesterday, in fact, and I've really found it educational in all aspects. Similarly, on the subject matter of just like Indian culture, I saw this movie called The Education of Little Tree, and it pretty much takes place in Tennessee post-Depression times, and it basically goes into showing how America robbed the Indians of their rights of freedom of their nativeness and all the culture that they practiced prior to our coming, it like robbed them of their names. They had to like take American names, and they weren't allowed to you know speak any of their tongue or anything along those lines. And it was just very disheartening to see that that was done at such an early age to this little child. That he overcame the great evil. That's all I really wanted to say. And I love your show, and I hope it prospers with this word of peace, you know, because the world really needs it. Thank you very much.
@@ -823,7 +823,7 @@ It has helped. I know
 It's a survival,
 
 [01:23:32] Art Bell:  
-Survival. All right, here we go again. First time caller line. You're on the air with Chief Arvol Looking Horse. Hi.
+Survival. All right, here we go again. First-time caller line. You're on the air with Chief Arvol Looking Horse. Hi.
 
 [01:23:40] Caller 6 (Les):  
 Hello.
@@ -1057,7 +1057,7 @@ So that is not your name. It is our name for you.
 Yeah, that was yeah that was our who we are is like a Lakota or the Dakota Nakoda. It's a just in a dialect is different.
 
 [01:43:25] Art Bell:  
-I understand. I understand. Believe me. Thank you. That clears it up. All right. First time caller line. You're on the air with Chief Arvol Looking Horse.
+I understand. I understand. Believe me. Thank you. That clears it up. All right. First-time caller line. You're on the air with Chief Arvol Looking Horse.
 
 [01:43:34] Caller 9:  
 Hi, Art. How are you?
@@ -1468,7 +1468,7 @@ I see back peyote.
 Right, and it refers to line thirty-two of thirty-two, which in English refers to the grapes of wrath, which refers to the bitter herb, and the bitter herb was hidden and would be coming out at this time as the punishment and the blessing, and it's referred to in line thirty-two twenty-six and thirty-two thirty-two.
 
 [02:10:01] Art Bell:  
-All right, I appreciate the information, sir. Thank you. June 21st. Now we've got another day to worry about, huh? Think about, be concerned about. It's going to be a very interesting year. 1999 is really going to be an interesting year. It has begun on kind of a terribly sad note for me. Just hours ago, one of my best friends passed away, completely unexpectedly. Just like that. All in all, in some ways, not a bad way to go. And it's the ones of course that are left here that do all the grieving. And I assume that one way or the other, he's beyond the grieving. He's either someplace or no place. I hope someplace. First time caller line, you're on the air. Hello.
+All right, I appreciate the information, sir. Thank you. June 21st. Now we've got another day to worry about, huh? Think about, be concerned about. It's going to be a very interesting year. 1999 is really going to be an interesting year. It has begun on kind of a terribly sad note for me. Just hours ago, one of my best friends passed away, completely unexpectedly. Just like that. All in all, in some ways, not a bad way to go. And it's the ones of course that are left here that do all the grieving. And I assume that one way or the other, he's beyond the grieving. He's either someplace or no place. I hope someplace. First-time caller line, you're on the air. Hello.
 
 [02:11:03] Caller 17 (Billy):  
 Hi, Art. This is Billy from Mobile, Alabama.

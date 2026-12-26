@@ -842,7 +842,7 @@ You won't get it.
 You won't get it. That's what's going to happen.
 
 [01:24:12] Art Bell:  
-All right. Here we go. First time caller line. You're on the air with Gary North. Hi.
+All right. Here we go. First-time caller line. You're on the air with Gary North. Hi.
 
 [01:24:16] Caller 1 (Dave):  
 Hello. Hi.
@@ -1100,7 +1100,7 @@ Yep.
 And the lawyers are gathering. I have a whole section on my website under litigation. You can see the extent to which the lawyers are putting on seminars for each other on how to get ready for Y2K litigation.
 
 [01:35:51] Art Bell:  
-Like circling vultures. First time caller line. You're on the air with Gary North. Hello.
+Like circling vultures. First-time caller line. You're on the air with Gary North. Hello.
 
 [01:35:57] Caller 5:  
 Hello.
@@ -1205,7 +1205,7 @@ People won't pay, and they'll stay right where they are.
 They'll stay because they have no choice but to stay where they are. So my opinion is you are going to see a collapse. I mean, absolutely no questions asked. Collapse of those large mortgage lending organizations, federally insured lending organizations, because they will be stiffed by literally tens of millions of mortgage holders who will simply stop paying. And there's no way to come repossess the house. You couldn't get it through the courts, and even if you did, who are you going to sell it to?
 
 [01:44:43] Art Bell:  
-I think I'm starting to get a headache. First time caller line, you're on the air with Gary North. Hello.
+I think I'm starting to get a headache. First-time caller line, you're on the air with Gary North. Hello.
 
 [01:44:48] Caller 6:  
 Good morning, Art.
@@ -1661,7 +1661,7 @@ What about the Economist? The Economist is everywhere in Europe.
 Yes, they have not. I have not seen as strong a reporting as the Sunday Times has done out of them. But Financial Times has done a pretty good job too. So there are sources out there. It's not that this thing is being buried in a corner. It's just that it's not on the front pages.
 
 [02:19:59] Art Bell:  
-It sure ought to be. All right, first time caller line. You're on the air with Gary North. Hi.
+It sure ought to be. All right, first-time caller line. You're on the air with Gary North. Hi.
 
 [02:20:03] Caller 10:  
 Hi.
@@ -1877,7 +1877,7 @@ Okay, you can find, by the way, everybody. If you have a computer, you can find 
 That's it, just like the direction. `garynorth.com`.
 
 [02:33:03] Art Bell:  
-Good, good and simple. Almost out of time. First time caller line. You're on the air with Gary North. Hi.
+Good, good and simple. Almost out of time. First-time caller line. You're on the air with Gary North. Hi.
 
 [02:33:09] Caller 14 (Grant):  
 Hello, Art. This is Grant, a specialist in the year 2000 issue, and I've worked for major computer corporation for two and a half years now.

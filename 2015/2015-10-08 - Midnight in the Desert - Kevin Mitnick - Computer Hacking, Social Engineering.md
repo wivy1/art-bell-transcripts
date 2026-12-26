@@ -452,7 +452,7 @@ Didn't matter. And so I was held in what they called a hole in the Metropolitan 
 Wait a minute. What were the actual charges?
 
 [00:36:18] Kevin Mitnick:  
-Possession of unauthorized access devices. So I had access codes to be able to dial into MCI, which was a long distance carrier, and then hacking into DEC, Digital Equipment Corporation, and getting access to source code of one of their security tools that acted as an automated hacker because I wanted to learn how the tool worked. So-
+Possession of unauthorized access devices. So I had access codes to be able to dial into MCI, which was a long-distance carrier, and then hacking into DEC, Digital Equipment Corporation, and getting access to source code of one of their security tools that acted as an automated hacker because I wanted to learn how the tool worked. So-
 
 [00:36:41] Art Bell:  
 Well, that's fairly serious, actually.

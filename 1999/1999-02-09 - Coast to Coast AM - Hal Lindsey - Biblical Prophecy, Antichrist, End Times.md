@@ -92,7 +92,7 @@ All right. Thank you.
 Thank you.
 
 [00:25:07] Art Bell:  
-All right. See you later. Yes. Very interesting. First time caller line. You are upon the air. Good morning. Hi, all. Hello.
+All right. See you later. Yes. Very interesting. First-time caller line. You are upon the air. Good morning. Hi, all. Hello.
 
 [00:25:14] Caller 2:  
 I can't believe I got through.
@@ -1070,7 +1070,7 @@ And I'm not the only one, by the way. If I were the only one that sees the scena
 Everybody always wants to know about timelines, how close we're getting, and we're going to take a break here. And when we come back, Hal, I'd like to ask you, press you, and see if you can talk to us about what's coming, and then also when, or approximately when. No man shall know, but we all guess a lot. We'll be right back.
 
 [01:19:27] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:20:10] Art Bell:  
 That's exactly what it is. My guest is Hal Lindsey, and he'll be right back. A lot of you have been waiting a long time for Hal Lindsey, so this is that night.
@@ -1568,7 +1568,7 @@ But she did, and now others are beginning to do it, and so I don't know. I just 
 Well, I listen to them, study them with great interest, but I don't believe having that experience suddenly gives them infallible knowledge about death. The only man that's ever come back from the dead says that if you don't know him, death is a terrible thing.
 
 [01:50:06] Art Bell:  
-All right, here we go. First time caller line, you're on the air with Hal Lindsey. Good morning.
+All right, here we go. First-time caller line, you're on the air with Hal Lindsey. Good morning.
 
 [01:50:11] Caller 8 (Nick):  
 Hi, this is Nick calling from Flower Mound, Texas, and listening on 570 KLIF.
@@ -2480,7 +2480,7 @@ Well, it wouldn't put it too far outside a decade, would it?
 Not too far.
 
 [02:36:10] Art Bell:  
-First time caller line, you're on the air with Hal Lindsey. Good morning.
+First-time caller line, you're on the air with Hal Lindsey. Good morning.
 
 [02:36:13] Caller 15:  
 Good morning.
@@ -2696,7 +2696,7 @@ A lot of that going on though, and a lot. And what really bothers me is that tho
 That's not going to separate people from God. Sorry.
 
 [02:46:52] Art Bell:  
-All right, first time caller line. You're on the air with Hal Lindsey. Hi.
+All right, first-time caller line. You're on the air with Hal Lindsey. Hi.
 
 [02:46:55] Caller 16 (Larry):  
 Hi, this is Larry from Reno.
@@ -2978,7 +2978,7 @@ So it would seem,
 And so I think there could be some trouble, but I don't think that's going to be the one that ignites the final war.
 
 [03:01:47] Art Bell:  
-Okay, first time caller line, you're on the air with Hal Lindsey. Good morning.
+Okay, first-time caller line, you're on the air with Hal Lindsey. Good morning.
 
 [03:01:52] Caller 19 (Wayne):  
 Good morning, Art.

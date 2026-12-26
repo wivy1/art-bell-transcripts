@@ -5,7 +5,7 @@
 **Topics:** Big Thicket Mysteries, Ghost Lights, Bigfoot  
 
 [00:01:02] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:38] Art Bell:  
 All right, coming up in a moment, Rob Riggs. You know, I note here though from people who are fast blasting me, Rochester was on here bragging about their snow mountain. I'm being told here by people in the New York area that Buffalo is a trucker flashes me here that Buffalo is trucking snow to Rochester for their snow mountain. They certainly have snow to spare, right? But they're trucking the snow all the way to Rochester for the mountain. Is that really true? All right, coming up in a moment, Rob Riggs, who is a journalist and the former publisher of a series of award-winning community newspapers down in Texas. His interest is in ghost lights, wild man sightings, and related phenomena. It all began when he was a child. Of course, it did. When he heard tales about all of these things in his hometown of Sour Lake in Big Thicket country, Riggs began writing about the subject more than 20 years ago while working as a reporter for the Kountze News. Since then, his studies of the phenomena have been featured in the Houston Chronicle and the Beaumont Enterprise. Riggs has also consulted on ghost lights for Waseda University in Tokyo and Harvard College Observatory. So all of that immediately ahead. Okay, here in the nighttime is Mr. Riggs, Rob Riggs. Rob, how are you?
@@ -977,7 +977,7 @@ Uh-huh.
 I think. Listen, you're going to have to hold right at that point. Okay. We're at the bottom of the hour. It's really a good point to break, actually, and this is good bumper music to do it. It's in the woods. It's in the thicket. And it's looking at you. Maybe even many of them, thousands.
 
 [01:03:25] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:04:17] Art Bell:  
 Sorry, I couldn't resist. I wonder if there's any stories about these things getting interested in our women. What? We'll be right back.
@@ -1718,7 +1718,7 @@ Yeah. So there's your ley line, your inadvertent ley line, again, see.
 That's fascinating. I bet it was during the summer too. All right. Hold on. We're at the bottom of the hour once again, Rob. Rob Riggs, whose book is *In the Big Thicket: On the Trail of the Wild Man*. If you get on the trail of my website, you can get over there and get that book. Fascinating subject, fascinating man. I'm Art Bell. This is Coast to Coast AM.
 
 [01:46:22] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:58] Art Bell:  
 This is Gordon Lightfoot. I got to interview Gordon Lightfoot, and when you interview him, he is exactly like he sounds when he sings. And by that I mean when he's singing, he's singing about what happened to him. He's a pretty wild guy, Gordon Lightfoot. Anyway, Rob Riggs is my guest. We're talking about what's in the thickets, and we'll be right back.

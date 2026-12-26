@@ -2194,7 +2194,7 @@ Well, I had a humdinger of a story, huh? But I'll wait until. Well, I can't call
 Why not?
 
 [02:43:46] Caller 34:  
-Well, I don't. My boss here, man, I work for. You know, he doesn't want me making long distance phone calls.
+Well, I don't. My boss here, man, I work for. You know, he doesn't want me making long-distance phone calls.
 
 [02:43:52] Art Bell:  
 Oh, you mean you call me on company time?
@@ -2587,7 +2587,7 @@ That we don't know. Right. So, nobody's mentioned that. I think we should consid
 Well, I mentioned it, sir, and I appreciate your call. And with regard to the ongoing argument between such as it is, and it isn't much between Clinton and Dole, I don't even know what it is. I think those sort of concerns pale-I said pale by comparison-to predictions, for example, made yesterday on ABC from very mainstream scientists that our farm belt may be about to turn into a desert. You want to worry about something? Worry about that. You want to worry about the nonsensical arguments between Bob Dole and Bill Clinton? Go ahead and worry about that. Just don't blame me when something comes and kicks you in the butt from behind while you were worried about nonsensical arguments going on. I'll tell you, well, no, I wouldn't. I'll spare you. I think I've already told you. If politics suddenly gets interesting, you'll find me right back into the middle of it. But right now, five hours a night of Clinton bashing or whatever, boring, boring, boring. You know, I'm not a Clinton basher. I'm just not. I guess it's not in me. There are certain things that he may have done. He may get in trouble for them. Maybe he'll come clear on them. I don't know. He's a man who will say and do whatever it takes to get reelected. The economy is arguably not in that bad a shape right now. It's not in bad shape. It's really not. Unemployment is reasonably low. The market is taking off. It's going to be hard to make the "vote your wallet" argument. I suppose Mr. Dole's is going to try to come up with a 15% tax cut suggestion or something. But in view of the continuing deficits we're running, it's going to be a little hard to justify. So, I'm not a Clinton basher. I'm just not. Should I be? Should I be all exorcised the way so many hosts are now about Clinton? And we could have a little five-hour "How We Hate Clinton" club. Nah, I don't think so. Not me. Now I'll tell you.
 
 [03:02:17] Art Bell:  
-The most interesting late night talk radio on the air. Period.
+The most interesting late-night talk radio on the air. Period.
 
 [03:02:24] Art Bell:  
 I think. "Hey Art, the latest edition of the write-up on your web page of Art's saucer parts is impressive, and I'm convinced you're trying to make metallurgists of all of us, if nothing else." It is impressive. The science is well done, and we've been kind of holding out for this report. So those of you who want to know about those parts and that metal, and it is very, very strange. Go take a look. It's up there right now. "The latest picture of El Chupacabra is a sham, and you've been had." No, I haven't. You see, I just take what is sent to me, and I put it up there on the web page without comment. I don't endorse it. I have no idea. I've never seen a chupacabra, so I wouldn't know one if I ran into one, which I surely hope I don't. He goes on: "I'm sorry to say that that was my third wife just before I left her," and then he goes into a very detailed thing that I can't repeat here. 

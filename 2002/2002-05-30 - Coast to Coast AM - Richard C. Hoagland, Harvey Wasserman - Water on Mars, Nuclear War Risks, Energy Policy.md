@@ -1875,7 +1875,7 @@ Are you?
 Absolutely, I love hearing from the vox populi here.
 
 [02:02:40] Art Bell:  
-All right, well, I'll tell you, no telling what awaits here. So here we go. First time caller line, you're on the air with Harvey Wasserman. Hi.
+All right, well, I'll tell you, no telling what awaits here. So here we go. First-time caller line, you're on the air with Harvey Wasserman. Hi.
 
 [02:02:48] Caller 1 (Brian):  
 Hi. How you doing, Art? My name is Brian. I'm a PhD student in nuclear engineering down here in Texas, and I have to counter some of the statements that were made by your guest in the first part of the show.
@@ -2409,7 +2409,7 @@ I guess that's it. Thank you very much.
 Hey, well, thanks for the blessing.
 
 [02:28:55] Art Bell:  
-Yeah, we can always use those. Yeah, we can. First time caller line, you're on the air with Harvey Wasserman. Hello.
+Yeah, we can always use those. Yeah, we can. First-time caller line, you're on the air with Harvey Wasserman. Hello.
 
 [02:29:00] Caller 5:  
 Yes, hi, Art. Pleasure to speak to you.

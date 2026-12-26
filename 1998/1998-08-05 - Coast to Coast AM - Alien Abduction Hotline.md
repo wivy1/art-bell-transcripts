@@ -121,7 +121,7 @@ What is described as a white male, 35 to 40 years old, six foot tall, approximat
 The boys were taken to Harborview Medical Center for observation. They're reported in stable condition tonight. It's too early to determine if they were sexually assaulted. 25 residents of an apartment complex in Bellingham were burned out of their homes today when fire raced through the building this afternoon. Eight units destroyed. No injuries reported. The cause of that fire is under investigation. High winds are continuing to cause problems for firefighters battling a forest fire south of Lake Chelan. The winds have died down only slightly, from gusts to 40 miles per hour this afternoon. The blaze is estimated now at up to 4,000 acres, and there's no estimate when it might be contained. Firefighters battling a 150-plus acre wildfire in Thurston County. That blaze is burning in grassland near Offutt Lake, that's north of Tenino. Firefighters are trying to keep the blaze from spreading to nearby homes and structures. They've put fire lines around the homes. They're telling us now those homes are not threatened by that blaze. And the BPA says all power has been restored in the Shelton area where a wildfire burned near power lines, but no power lines were felled by that blaze. The KOMO 24-hour traffic network reports a stalled semi southbound five approaching State Route 18. Our forecast: clouds through the night into the morning, afternoon sunshine into the mid 70s for Thursday. I'm Jeff French, KOMO News Talk 1000.
 
 [00:18:10] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here is Art,
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here is Art,
 
 [00:19:14] Art Bell:  
 And this is Abduction Night. The stats say millions. That's right, millions of Americans and no doubt Canadians as well have been abducted. So tonight we're going to find out. We're going to find out what's been done to these people, and I have a feeling some of it is not altogether friendly. So that's what's on tap.              Now tonight we will have a full night of abductions. In fact, as I have said, we will answer other lines, and I'm restricting one line to abductees only. But anybody can call any line if you really have been abducted, and I mean a real, physical, we went to the ship type abduction. And now, once again, on my abduction line, you are on the air.
@@ -1093,7 +1093,7 @@ Yes, sir. The caller before the disembodied entity.
 Yes.
 
 [01:34:33] Caller 10:  
-I guess this guy wants us to believe this ET come from many, many miles away just to call on your late night talk show.
+I guess this guy wants us to believe this ET come from many, many miles away just to call on your late-night talk show.
 
 [01:34:39] Art Bell:  
 And that's what he wanted us to believe.
@@ -1309,7 +1309,7 @@ The KOMO 24-hour traffic network. Roadway is wide open for your early morning co
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [01:47:59] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
+This is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [01:48:27] Art Bell:  
 Well, we've really opened up a can of aliens. Is the night we're doing those of you who believe you have been abducted by aliens. I set aside one line. It was so busy, all the other lines were abductees. So I said to myself, self, maybe we ought to turn it around and let the abductees call on all the other lines, and let the abductors call on the single line area code 702-727-1295, and that is what we're doing. We had an alien on here a little while ago who claimed to be talking through somebody named David, a human named David, in California, and Chris writes David, the unwitting host to the abductor in California, is going to have a rude surprise when he gets his long distance phone bill. Ought to be fun trying to dispute that one, huh? In the meantime, I've got a man on the line who, when he was in the Air Force, was recruited to help abduct people. Are you still there, sir?
@@ -1627,7 +1627,7 @@ Gates is a busy man, so busy that the company says he cannot provide two days of
 In the KOMO 24-hour traffic network, lots of construction out there, but no accidents blocking your way or disabled. This traffic is service of the Odyssey, the Discovery of Maritime Center. Catch the action in Elliott Bay live from Harbor Watch Exhibit at Odyssey, the Maritime Discovery Center. The weekend pier is at Pier sixty-six, north of the Seattle Aquarium. Call 374-4000. In the exclusive KOMO Weather Center forecast, low clouds, fog developing, local morning drizzle, lows near 55 degrees. Cloudy skies, sixty-four in downtown Seattle at KOMO News Talk 1000.
 
 [02:15:03] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:16:01] Art Bell:  
 It is exactly that, and I don't know what happened to our last caller, but our last caller seems to have evaporated, or maybe was liquidated. I don't know. Disappeared. Proof. One can use one's imagination, or maybe the last caller simply fell over on the desk. Who knows? Going to our international line. You are on the air. Hello.

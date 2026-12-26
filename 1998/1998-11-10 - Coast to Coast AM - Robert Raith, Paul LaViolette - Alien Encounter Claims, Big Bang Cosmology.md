@@ -1641,7 +1641,7 @@ possible.
 You can approach the conclusion of a higher dimension in a in an existence that goes beyond the physical by studying the physical. That's the approach. If you take the approach of systems theory, studying the structure of existence. You come to inevitable conclusion that there must that we are a manifestation of a beyond, and that there is an eternality, to life. So it's not just figment of our imagination. Through logic, you can come to the same conclusion.
 
 [02:46:05] Art Bell:  
-You can. It is interesting that if you go into the jungles of Brazil and you encounter a tribe that has never before touched been touched by civilization, they inevitably worship something. And have some sort of belief in an afterlife. Inevitably, they do. And so I suppose your conclusion would be as good as Matthew Alper's. All right, first time caller line. You're on the air with Doctor LaViolette. Hi.
+You can. It is interesting that if you go into the jungles of Brazil and you encounter a tribe that has never before touched been touched by civilization, they inevitably worship something. And have some sort of belief in an afterlife. Inevitably, they do. And so I suppose your conclusion would be as good as Matthew Alper's. All right, first-time caller line. You're on the air with Doctor LaViolette. Hi.
 
 [02:46:38] Caller 9 (Chris):  
 Hey, how you doing?

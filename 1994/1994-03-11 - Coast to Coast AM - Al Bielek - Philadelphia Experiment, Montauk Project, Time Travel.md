@@ -1781,7 +1781,7 @@ All right. What I want to do now, Al, is open up the telephone lines and begin t
 Sure.
 
 [02:17:47] Art Bell:  
-All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295, 1295, and the toll free line is 1-800-618-8255 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
+All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295, 1295, and the toll-free line is 1-800-618-8255 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
 
 [02:18:28] Al Bielek:  
 Okay.
@@ -2129,7 +2129,7 @@ As many problems were created by that lockup, but one of the things that occurs 
 For some reason, reasons not known to either Duncan and myself, and I don't know whom if anyone knows the answers. Duncan and I act as human dampers on the time trail, so to speak, to maintain a damping coefficient of some type, so that the whole thing doesn't go off and rupture again.
 
 [02:39:55] Art Bell:  
-All right, back to the telephone lines, and on our toll free line, you're on the air with Al Bielek. Good morning.
+All right, back to the telephone lines, and on our toll-free line, you're on the air with Al Bielek. Good morning.
 
 [02:40:02] Caller 12:  
 Yes, Art. This is Dansdale from the U District in Seattle, KVI Country.
@@ -2513,7 +2513,7 @@ Good. All right. I want to just get right back to the phones, Al, and give you g
 Okay.
 
 [02:54:57] Art Bell:  
-On our toll free line, you're on the air with Al Bielek. Hi. Where are you calling from, please?
+On our toll-free line, you're on the air with Al Bielek. Hi. Where are you calling from, please?
 
 [02:55:02] Caller 20:  
 Art. I'm calling from Hawaii.
@@ -2681,7 +2681,7 @@ So after they sent a camera and it didn't disappear in rock, they sent several c
 I was on two of those trips, perhaps more than two as I remember now, but two unauthorized ones with Duncan and myself, and we had our wrists slapped after we got back from the second one, and we were pulled off that project. How far that went afterwards, I don't know, but it wasn't a very extensive exploration.
 
 [03:05:38] Art Bell:  
-Well, that's an that's incredible. All right, on our toll free line, you're on the air with Al Bielek. Hi, where are you calling from?
+Well, that's an that's incredible. All right, on our toll-free line, you're on the air with Al Bielek. Hi, where are you calling from?
 
 [03:05:45] Caller 24:  
 Hi, I'm calling from California.

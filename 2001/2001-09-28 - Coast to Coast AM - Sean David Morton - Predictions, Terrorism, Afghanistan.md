@@ -131,7 +131,7 @@ That is true. They have airspace above sporting events cut out.
 Yeah, and it takes all the 22 seconds to divert and hit the airplane.
 
 [00:13:30] Art Bell:  
-Well, yeah, I know. I appreciate that. I listen. You know, he's right. I thought about that too. There would not be time to prevent an aircraft going, as he pointed out, at you know 525 miles an hour, to divert it in any way or to shoot it down before it could reach a sporting event. And I think that some of what's been done out there is for public consumption. You know, to make everybody feel a little bit safer. That doesn't mean we are safer. That means they're trying to get us to feel safer. But he's right about that. I mean, a plane, even though there is a certain restricted airspace, x number of miles around a sporting event. If somebody was on a plane diverted, you know, to a sporting event and crashed plane, there wouldn't be time to do damn thing about it. I think the best security precautions they can take are the ones they're taking in airplanes. They need to get those doors in place so that no matter what happens, it's impossible to get to the cockpit. And it looks like they're doing that. We talked about that literally the day after the disaster here on the air. That and I said double doors. You remember that? Well, that's exactly apparently what they're proceeding to do. And then, as unfortunate and horrible as it might be, no matter what might occur in the back of the airplane, nobody could get to the cockpit. First time caller line, you're on the air. Hi.
+Well, yeah, I know. I appreciate that. I listen. You know, he's right. I thought about that too. There would not be time to prevent an aircraft going, as he pointed out, at you know 525 miles an hour, to divert it in any way or to shoot it down before it could reach a sporting event. And I think that some of what's been done out there is for public consumption. You know, to make everybody feel a little bit safer. That doesn't mean we are safer. That means they're trying to get us to feel safer. But he's right about that. I mean, a plane, even though there is a certain restricted airspace, x number of miles around a sporting event. If somebody was on a plane diverted, you know, to a sporting event and crashed plane, there wouldn't be time to do damn thing about it. I think the best security precautions they can take are the ones they're taking in airplanes. They need to get those doors in place so that no matter what happens, it's impossible to get to the cockpit. And it looks like they're doing that. We talked about that literally the day after the disaster here on the air. That and I said double doors. You remember that? Well, that's exactly apparently what they're proceeding to do. And then, as unfortunate and horrible as it might be, no matter what might occur in the back of the airplane, nobody could get to the cockpit. First-time caller line, you're on the air. Hi.
 
 [00:15:02] Caller 4:  
 Hi, Art. How are you doing?
@@ -203,7 +203,7 @@ You mean so I should be hung up like a fish, huh?
 You should be stretched until the vertebrae and discs jump back into alignment.
 
 [00:18:12] Art Bell:  
-Okay, well, I'll just I'll lay on the floor and just push my back the way the back to where it ought to be the way you did with your shoulder. There are inversion setups that people talk about, and I may give that a try where you actually invert yourself totally. I mean, just upside down and spend some period of time, and that supposedly helps. But I'm not liable to pop anything, not voluntarily anyway. First time caller line, you're on the air. Hello.
+Okay, well, I'll just I'll lay on the floor and just push my back the way the back to where it ought to be the way you did with your shoulder. There are inversion setups that people talk about, and I may give that a try where you actually invert yourself totally. I mean, just upside down and spend some period of time, and that supposedly helps. But I'm not liable to pop anything, not voluntarily anyway. First-time caller line, you're on the air. Hello.
 
 [00:18:42] Caller 6 (David):  
 Hello. Hello, Art.
@@ -347,7 +347,7 @@ Exactly. If you let him get away with it and let him get away with it, he'll be 
 That's right.
 
 [00:26:16] Caller 8 (Ed):  
-And keep up the good work. I've really enjoyed your program this week. I'm a first time caller. I've listened to you all week. I didn't know you were out there really, and had to work nights this week. And you've really kept me awake.
+And keep up the good work. I've really enjoyed your program this week. I'm a first-time caller. I've listened to you all week. I didn't know you were out there really, and had to work nights this week. And you've really kept me awake.
 
 [00:26:31] Art Bell:  
 Thank you, Ed.
@@ -386,7 +386,7 @@ Okay, don't read to me.
 Yeah, this is from Nostradamus. Right, a real one. Right. So I wanted to see what we can get out of Ed Dames if we're not on the internet right now because it's all crashed as far as what we could be concerned with, what we could have heard if we were allowed to. So I would wish that you could possibly make an effort to warn people for five, ten minutes, and then give us a chance out here. We're not children, and we're not Michael Dukakis who's afraid of doing something. His legions.
 
 [00:28:16] Art Bell:  
-All right. Well, the information is up there for you now. It's not crashed. It's up there under what's new. So take a look if you wish. And yes, I realize you're not children. First time caller line, you're on the air. Hello.
+All right. Well, the information is up there for you now. It's not crashed. It's up there under what's new. So take a look if you wish. And yes, I realize you're not children. First-time caller line, you're on the air. Hello.
 
 [00:28:29] Caller 10 (Mark):  
 Hi, Art. How are you? This is Mark from Manhattan.
@@ -1356,7 +1356,7 @@ So not so well is really the answer.
 Well, you know they get bloody, we get bloody. This is going to be a long conflict, and it's you know it's not a short thing. It's just a question of whether or not the American people have the resolve to you know watch American servicemen coming home in body bags like we did during the Vietnam War, and whether or not we have the resolve to see this through to the end, it'll be tough. That's all I can tell you.
 
 [02:15:05] Art Bell:  
-All right, first time caller line, you're on the air with Sean David Morton. Hi.
+All right, first-time caller line, you're on the air with Sean David Morton. Hi.
 
 [02:15:09] Caller 14:  
 Hello. How are you?

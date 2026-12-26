@@ -164,7 +164,7 @@ So I don't buy into the argument that it's just more reporting. It's not.
 Yeah.
 
 [00:29:57] Art Bell:  
-I appreciate your call, hon. It's a-it's a-it's a social, a basic profound social change that has occurred to us, and yes, it is part of the quickening. What I call the quickening. More and more mindless violence. We've actually begun to control some other aspects of crime are actually down, but this kind of crime, this mindless violence by adults and now of course children, is something new and distinctive to modern life. So you can ask yourself, what is there in modern life that would cause this? Why would somebody who was going to get canned kill a bunch of fellow employees? Saying they were going to get canned is is no reason, no reason at all. Does not explain it. Period. First time caller line, you're on the air. Hi.
+I appreciate your call, hon. It's a-it's a-it's a social, a basic profound social change that has occurred to us, and yes, it is part of the quickening. What I call the quickening. More and more mindless violence. We've actually begun to control some other aspects of crime are actually down, but this kind of crime, this mindless violence by adults and now of course children, is something new and distinctive to modern life. So you can ask yourself, what is there in modern life that would cause this? Why would somebody who was going to get canned kill a bunch of fellow employees? Saying they were going to get canned is is no reason, no reason at all. Does not explain it. Period. First-time caller line, you're on the air. Hi.
 
 [00:30:59] Caller 3 (Bobby):  
 Hi, this is Bobby from Colorado.
@@ -1451,7 +1451,7 @@ Okay.
 Mhm.
 
 [01:39:05] Art Bell:  
-All right, there you are. First time caller line. You're on the air with the Jamison twins. Hello.
+All right, there you are. First-time caller line. You're on the air with the Jamison twins. Hello.
 
 [01:39:10] Caller 13 (Freddie):  
 Hi. How's it going?
@@ -1646,7 +1646,7 @@ Yes, that's what he's talking about.
 Well, I I don't know much about witchcraft. I personally have nothing against white magic. It doesn't interfere necessarily with the Buddhist practice. We we feel that there's no way that you can create harm through practicing Buddhism at all. So I don't see that practicing witchcraft is harmful unless it's black magic or something.
 
 [01:43:57] Art Bell:  
-Very interesting. All right. First time caller line. You're on the air with the Jamison twins. Hello.
+Very interesting. All right. First-time caller line. You're on the air with the Jamison twins. Hello.
 
 [01:44:02] Caller 16 (Keith):  
 Hi, Art. This Keith from Kansas City.
@@ -1831,7 +1831,7 @@ All right, going into a final segment now with the psychic twins, the Jamison si
 Yes, yes, we are.
 
 [01:54:15] Art Bell:  
-Here they come. First time caller line, you're on the air with the Jamison twins. Hi.
+Here they come. First-time caller line, you're on the air with the Jamison twins. Hi.
 
 [01:54:20] Caller 19 (Jane):  
 Hi. Good morning.
@@ -2040,7 +2040,7 @@ All right, thank you very much.
 Very noisy.
 
 [02:00:14] Art Bell:  
-First time caller line, you're on the air with the Jamison twins. Hello.
+First-time caller line, you're on the air with the Jamison twins. Hello.
 
 [02:00:17] Caller 23 (Doug):  
 Oh yeah, this is Doug from Omaha, Nebraska.
@@ -2421,7 +2421,7 @@ All right. Good enough. Thank you very much. There you have it, folks. That was 
 Good morning, everybody, and this is Al Stewart's year of the cat. For some reason, it has a lot of meaning for me. I haven't quite nailed it down, but this song means a lot to me. That is to say, besides the fact that I love saxophone so much. All right, open lines directly ahead. Anything you want to talk about, Farragut?
 
 [02:16:33] Art Bell:  
-All right, it's back to open lines now. Anything goes. First time caller line, you're on the air.
+All right, it's back to open lines now. Anything goes. First-time caller line, you're on the air.
 
 [02:16:39] Caller 29:  
 Hi. Hi, Art. Hello. How you doing?
@@ -2780,7 +2780,7 @@ And what do you think?
 Me, I think this is the only time in the in my entire life that I trust the federal government because they'll lock it up forever. I mean, I'm sorry, I don't trust them, but this is the one time because I love that land.
 
 [02:28:57] Art Bell:  
-All right. Well, I understand how you feel. Believe me, I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First time caller line, you're on the air. Hi.
+All right. Well, I understand how you feel. Believe me, I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First-time caller line, you're on the air. Hi.
 
 [02:29:55] Caller 35:  
 Hi, Mr. Bill.
@@ -2978,7 +2978,7 @@ You bet. Thank you, and take care.
 Yeah.
 
 [02:39:54] Art Bell:  
-Why would I not be here? We'll talk the new year in, actually the new millennium, and I don't think it's going to be. I don't think a lot is going to happen that night. I mean, there are going to be intense, gigantic celebrations going on. There's going to be a lot of consternation and worry, but I don't think it's going to be apparent on New Year's Eve. I think that if Y2K is going to bite, it will bite on the first business day after the new year, and I think that, of course, is going to be time to watch when people begin using computer programs that are not compliant. A lot of small companies are going to have a problem. First time caller line, you're on the air.
+Why would I not be here? We'll talk the new year in, actually the new millennium, and I don't think it's going to be. I don't think a lot is going to happen that night. I mean, there are going to be intense, gigantic celebrations going on. There's going to be a lot of consternation and worry, but I don't think it's going to be apparent on New Year's Eve. I think that if Y2K is going to bite, it will bite on the first business day after the new year, and I think that, of course, is going to be time to watch when people begin using computer programs that are not compliant. A lot of small companies are going to have a problem. First-time caller line, you're on the air.
 
 [02:40:41] Caller 39:  
 Hi. Hi. This is I'm calling from Nebraska.

@@ -3416,7 +3416,7 @@ Well, you sure have done a good job. Well,
 thank you.
 
 [03:16:21] Art Bell:  
-You really have. I mean, in explaining all of this and sort of having the story unwind in a way that, at the end of the day, really does make a whole lot of sense. You know, in the beginning, it sounds nutty, of course, but it comes together. First time caller line. You're on the air with Paul Coulbeck. Hi. Hi.
+You really have. I mean, in explaining all of this and sort of having the story unwind in a way that, at the end of the day, really does make a whole lot of sense. You know, in the beginning, it sounds nutty, of course, but it comes together. First-time caller line. You're on the air with Paul Coulbeck. Hi. Hi.
 
 [03:16:39] Caller 18:  
 How are you?

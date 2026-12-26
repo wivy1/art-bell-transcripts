@@ -134,7 +134,7 @@ Dwight Eisenhower.
 And so we were warned. Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Steven Greer is my guest. And when we get back, I think we'll ask whether, gee, shouldn't the press approach the current director of the Defense Intelligence Agency and ask him about that statement? We'll be right back.
 
 [00:22:13] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:50] Art Bell:  
 Doctor Steven Greer is here, very serious man and a very serious subject, and he's doing what a lot of people have wanted to do for a long time, letting it all hang out there. He'll be right back. All right, now back to Doctor Steven Greer. And Doctor Greer, before I even ask anything else, if the press were now to go to the head of the Defense Intelligence Agency, and ask him about the statement that you said he made to you. What do you think he would say?
@@ -290,7 +290,7 @@ So that more and more of these insiders can come forward and establish this to t
 Doctor, hold on. We'll be right back. It's the top of the hour. We'll have a surprise guest for you in this coming hour. Doctor Steven Greer is my guest.
 
 [00:43:29] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:25] Art Bell:  
 Well, good morning, Doctor Steven Greer is here. He said he's Steven Greer, and you know what he just did at the National Press Club. If not, you're hearing about it this morning. What do you think? We'll get right back to him. Stay right there. All right, once again, back to Doctor Steven Greer. We have a special guest waiting on the line in a moment, Doctor Greer. I guess I would like to ask you one more, well, a couple of more questions, maybe. The people are asking these. Hank in Galveston, Texas. Everybody would ask it. Doctor Greer, do any of your eyewitnesses have any physical evidence to offer of any kind?
@@ -470,7 +470,7 @@ Oh, we do. In fact, we have links on our website, the Disclosure Project. Well, 
 All right.
 
 [01:02:31] Rhiannon:  
-But you do need to fax the information to the D.C. office. There's a possibility if you fax it to the local office, which will be cheaper because it's not going to be a long distance call. These people will get you know these letters and they'll just freak out and they'll throw them away and they won't get to Washington and the legislative director will never have a chance to look at this.
+But you do need to fax the information to the D.C. office. There's a possibility if you fax it to the local office, which will be cheaper because it's not going to be a long-distance call. These people will get you know these letters and they'll just freak out and they'll throw them away and they won't get to Washington and the legislative director will never have a chance to look at this.
 
 [01:02:51] Art Bell:  
 Rhiannon, thanks for having the guts to come on tonight.
@@ -488,7 +488,7 @@ Thanks, Rhiannon. Great hearing your voice again.
 Thank you. Good night, Doctor. Hold on, we'll be right back.
 
 [01:03:58] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:38] Art Bell:  
 Morning, afternoon, or evening, depending on where you are in the world. I'm Art Bell. My guest is Doctor Steven Greer, and he'll be right back. All right, Rhiannon was her real name, and it's not going to take rocket scientists to figure out who she is. And I'd like to add that we're going to be watching Rhiannon very, very carefully, and there better not be any retribution for her having the guts to come on the air tonight.
@@ -626,7 +626,7 @@ Thank you so much for having me, Art.
 Doctor Greer. Good night. Good night. Take care, my friend. We'll be right back. Open lines directly ahead. You may have comment on everything you've just heard. I'm Art Bell.
 
 [01:24:35] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:26] Art Bell:  
 All right, here's the plan. I imagine you might want to comment on what Doctor Greer had to say. How could you not? So you have that option. Otherwise, we're headed to unscreened, unexpected, and generally who knows what kind of talk radio coming up directly next. And listen, let me get just two quick things. One, the number to get the name and address of your congressional representative is area code 202-224-3121. You can call that anytime. That's area code 202-224-3121. And one quick note on previous evening's subjects. You know this big plan to move Earth. Robert in Fort Smith, Arkansas, contributes the following. Remember, Art, if the government decided to move the Earth into another orbit to counter global warming, just remember the contractors that would get that job would be the lowest bidders. All right, here we go into the land of unknown, unscreened phone calls. First-time caller line, you are on the air. Good morning.
@@ -875,7 +875,7 @@ All right. Will you get it to me?
 Just give me an address that I can mail one to.
 
 [01:38:23] Art Bell:  
-Yes. Just listen on the air. It's as follows. Are you ready to write? Art Bell, that's me, A-R-T B-E-L-L, Post Office Box, P.O. Box 4755, in Pahrump. That's my little town, Pahrump. That's P as in Paul, A-H-R-U-M-P, Pahrump, Nevada, and the zip code here is 89041. That's 89041. There you have it. First time caller line. You're on the air. Hello. Going once. Going twice. Gone. A wildcard line. You're on the air. Hello.
+Yes. Just listen on the air. It's as follows. Are you ready to write? Art Bell, that's me, A-R-T B-E-L-L, Post Office Box, P.O. Box 4755, in Pahrump. That's my little town, Pahrump. That's P as in Paul, A-H-R-U-M-P, Pahrump, Nevada, and the zip code here is 89041. That's 89041. There you have it. First-time caller line. You're on the air. Hello. Going once. Going twice. Gone. A wildcard line. You're on the air. Hello.
 
 [01:39:12] Caller 5:  
 Hey. Good morning, Art.
@@ -995,7 +995,7 @@ Well, I absolutely don't have the answer to that one. I absolutely don't. In fac
 West of the Rockies, you're on the air. Hi. That's another. Whoops, missed you.
 
 [01:43:43] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [01:43:46] Caller 7:  
 Yeah. How you doing, Art?
@@ -1040,10 +1040,10 @@ No, no, no. I'm not guy in the oldies.
 I hear you. I'm into them too. Witness the following. We'll be right back.
 
 [01:46:41] Ross Mitchell (recording):  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:16] Art Bell:  
-Good morning. We're still talking about what Doctor Greer had to say, and that doesn't surprise me one bit. Pretty compelling stuff, huh? I'm Art Bell. Open lines directly ahead. Into the night, stormy night once again. First time caller line, you're on the air. Hello.
+Good morning. We're still talking about what Doctor Greer had to say, and that doesn't surprise me one bit. Pretty compelling stuff, huh? I'm Art Bell. Open lines directly ahead. Into the night, stormy night once again. First-time caller line, you're on the air. Hello.
 
 [01:47:34] Caller 8:  
 Yes. Hi, Art.
@@ -1418,7 +1418,7 @@ Thanks for having me on.
 Thank you. But he's right, you know. Absolutely right. We will be right back.
 
 [02:08:13] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:08:49] Art Bell:  
 Now here's an interesting little item for you. This is a response from President Clinton, former President Bill Clinton, to somebody who wrote to him about UFOs, and the response is as follows: "Dear Michael." It's on a letterhead here. "Dear Michael, thank you for voicing your opinion on UFOs. A Clinton-Gore administration-" This was obviously prior to their election. "A Clinton-Gore administration will seek to meet the needs of the U.S. and other nations while moving toward our long-term space objectives, including human exploration of the solar system. We will also stress efforts to learn about other planets, which improves our understanding of our own world and stimulates advances in computers, sensors, image processing, and communications. Sincerely, Bill Clinton." His question now was about UFO. Now to open lines, and away we go. First-time caller line, you're on the air. Good morning.
@@ -1796,10 +1796,10 @@ Well, I think they want to do what they want. Wow. They have their own reasons t
 Well, how about this one? Maybe they're observing us, and certainly the way we see them would indicate they are indeed observing us because they have not yet come down and said glad to meet you. So they're probably watching us since we have all these sightings. If they're watching us, then perhaps they're saying to themselves, Well, look at Earth, God, what a mess! Now, are they really going to put weapons in space? You see, while we're down here and we're in low Earth orbit, not much problem, right? But if we begin to put weapons in space, well, that might be a decision point for them. And if they have a little button they can push, when they decide that we're not worthy to join in the Galactic Federation. Well.
 
 [02:28:34] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:12] Art Bell:  
-Good morning, everybody. This song is just so haunting to me, always has been. Unlike any other Presley song ever sung, I don't know. There's just something about it. It's definitely different. Anyway, we're in open lines for the remainder of the program tonight. Anything you've got is fair game. Well, I will write. I'll write a letter. I have signed affidavits. I've done all sorts of things for court cases with regard to this sort of thing. But I will definitely write a letter, and I hope you will too. If you want to get hold of your local representative, there's a phone number you can call if you don't have the address, and you probably don't. Then there's a phone number you can call. What's it going to cost you? Few cents, actually. Make the phone call, and then a little money to send the letter, try and personalize it if you can. We want open investigate, you know, a good open congressional hearing on the matter. It's area code 202-224-3121. They will tell you who to write to and what the address is. That's area code 202-224-3121. First time caller line, you are on the air. First time callers, area code 775-727-1222. No, I'm going to have to bleep that out. We don't. That's one thing we don't allow last names on the air. So let's start all over again. And your first name only is?
+Good morning, everybody. This song is just so haunting to me, always has been. Unlike any other Presley song ever sung, I don't know. There's just something about it. It's definitely different. Anyway, we're in open lines for the remainder of the program tonight. Anything you've got is fair game. Well, I will write. I'll write a letter. I have signed affidavits. I've done all sorts of things for court cases with regard to this sort of thing. But I will definitely write a letter, and I hope you will too. If you want to get hold of your local representative, there's a phone number you can call if you don't have the address, and you probably don't. Then there's a phone number you can call. What's it going to cost you? Few cents, actually. Make the phone call, and then a little money to send the letter, try and personalize it if you can. We want open investigate, you know, a good open congressional hearing on the matter. It's area code 202-224-3121. They will tell you who to write to and what the address is. That's area code 202-224-3121. First-time caller line, you are on the air. First time callers, area code 775-727-1222. No, I'm going to have to bleep that out. We don't. That's one thing we don't allow last names on the air. So let's start all over again. And your first name only is?
 
 [02:30:40] Caller 18 (Kerry):  
 Kerry.
@@ -2222,7 +2222,7 @@ Good night.
 Be right back.
 
 [02:50:16] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:50:52] Art Bell:  
 Hey, you know that's really a good idea. Let's open the international lines. Europe, Asia, South America, wherever you are, across the face of this great globe of ours, come join us. We have a code for you on the website, or you call the AT&T operator internationally. It's a free call. We'll pay for the call. You just somehow out there manage to dial 800-893-0903. Again, internationally, 800-893-0903. We'll be right back. Now here's an interesting article from my own website, from the Quickening part of my own website at `artbell.com`. The headline is, "Global Warming Natural May End Within 20 Years," says Ohio State University researcher. This is the other side of the coin, folks. Columbus, Ohio, global warming is a natural geological process that could begin to reverse itself within 10 to 20 years, predicts an Ohio State University researcher. The researcher suggests that atmospheric carbon dioxide, often thought of as a key greenhouse gas, isn't the cause of global warming. The opposite is most likely to be true, according to Robert Essenhigh, E. G. Bailey, professor of energy conservation in Ohio State's Department of Mechanical Engineering. It is, he says, the rising global temperatures that are naturally increasing the levels of carbon dioxide, not the other way around. Essenhigh explains his position in a viewpoint article in the current issue of the Journal of Chemical Innovation, published by the American Chemical Society. I hadn't read down this far. Okay, west of the Rockies, you're on the air. Hello.
@@ -2363,7 +2363,7 @@ Call him and tell him I'm not dead, would you?
 I know I did.
 
 [02:55:31] Art Bell:  
-All right, thank you very much. I highly appreciate that. Ah, the rumors that abound. I have been killed off on the internet countless times, countless times. Just laid out on a slab, countless times. First time caller line, you're on the air. Hello.
+All right, thank you very much. I highly appreciate that. Ah, the rumors that abound. I have been killed off on the internet countless times, countless times. Just laid out on a slab, countless times. First-time caller line, you're on the air. Hello.
 
 [02:55:47] Caller 24 (David):  
 Hello. Hello. Hey, hi. My name's David from Gardnerville, Nevada.
@@ -2672,7 +2672,7 @@ But do you think that the government is going to?
 I think if we, sir, I think if we don't try, then there is no hope, and they will keep their secrets. So we have no choice but to try. That's my opinion.
 
 [03:10:51] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:12:08] Art Bell:  
 Yes, and I would like to apologize to the out of country callers, the international callers. That line has been ringing. It's just caught me at the wrong times, and I know they can only ring so long. So, sorry about that. If you want to keep trying, I'll try and pick that line up ASAP. Internationally, of course, 800-893-0903. That's 800-893-0903, and we will pay for the call if we can catch it. We'll be right back. It is amazing to me how undercovered what happened in Houston was. They just the major media somehow? For the most part, I mean, they did cover it. Don't get me wrong, but they did not cover the magnitude of the disaster down there. This is from Rena in Houston. Rena says, "Art, as much as I've heard and seen in the media about the flood here in Houston, there is one significant result that I haven't heard mentioned very much. It's a warning for everyone, no matter where in the country they live. An estimated 76,000 ATMs and 300,000 point-of-sale debit machines in 22 states went down over the weekend when the building housing the Pulse Electronic Funds Transfer Network, which has a major office located here in Houston was flooded, including its backup generator. Millions of unsuspecting people in 22 states were suddenly unable to access their bank funds over the weekend and even into the early part of the week. To those people who think they don't need to keep a little cash and emergency supplies on hand because they don't live in an area that's prone to earthquakes, hurricanes, tornadoes, or floods, I say, guess again." Rena in Houston. West of the Rockies, you're on the air. Hello.
@@ -2975,7 +2975,7 @@ I wonder how the misery index would be today.
 Well, I don't know. A lot of people in our country, I think, think they're miserable or are because they have to work so hard for the unattainable goal.
 
 [03:24:56] Art Bell:  
-Yeah. Yep. Maybe you're right. It'll be fun to have another misery index. How miserable are you? I can't remember exactly how they measured misery. Was it on a one to ten? I can't remember. First time caller line. You're on the air. Hello.
+Yeah. Yep. Maybe you're right. It'll be fun to have another misery index. How miserable are you? I can't remember exactly how they measured misery. Was it on a one to ten? I can't remember. First-time caller line. You're on the air. Hello.
 
 [03:25:13] Caller 35 (Jim):  
 Good morning, Art.

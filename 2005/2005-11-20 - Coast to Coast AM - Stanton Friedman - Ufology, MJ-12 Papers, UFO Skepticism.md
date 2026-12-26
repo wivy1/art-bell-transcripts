@@ -1285,7 +1285,7 @@ Yes.
 All right. Well, that alone makes it worthwhile. So you've got this new PayPal thing. People can quickly get your book and.
 
 [02:00:46] Stanton Friedman:  
-Or if they don't belong, if they don't have a PayPal account, they can send me a check for $17 to Stanton Friedman, Post Office Box 958, Houlton, H O U L T O N, Maine ME 04730-0958. If they get it from me, I autograph it. Whether it's PayPal or by check, I want to give out a toll free number because I'm looking for people, Art, who have questions about this stuff, and we're racing the undertaker.
+Or if they don't belong, if they don't have a PayPal account, they can send me a check for $17 to Stanton Friedman, Post Office Box 958, Houlton, H O U L T O N, Maine ME 04730-0958. If they get it from me, I autograph it. Whether it's PayPal or by check, I want to give out a toll-free number because I'm looking for people, Art, who have questions about this stuff, and we're racing the undertaker.
 
 [02:01:22] Art Bell:  
 Ah, yeah, I know. We all are.

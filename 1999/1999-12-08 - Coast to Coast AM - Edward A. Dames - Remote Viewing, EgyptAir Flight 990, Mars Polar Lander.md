@@ -929,7 +929,7 @@ There's just been another, another school shooting, again and again and again an
 Recall, yes. That is that was the that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
 
 [01:15:45] Art Bell:  
-Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I, I don't know. All right. Anyway, I promise. So, first time caller line, you're on the air with Major Ed Dames.
+Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I, I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames.
 
 [01:16:23] Caller 1:  
 Hi. Hi, Art.
@@ -1121,7 +1121,7 @@ Because I remember you have said the Antichrist is alive. i think you said that 
 If it's meant to be found, it will be found.
 
 [01:31:51] Art Bell:  
-Okay. Well, that's a healthy attitude, I guess. First time caller line. You are on the air with Major Ed Dames. Hi.
+Okay. Well, that's a healthy attitude, I guess. First-time caller line. You are on the air with Major Ed Dames. Hi.
 
 [01:31:58] Caller 4 (Rosemarie):  
 Good morning, Art. My name is Rosemarie from Nova Scotia.
@@ -1389,10 +1389,10 @@ That's why you say machines. Well,
 No, there are parts of these structures that are actually moving. They fulfill some type of a function that I don't quite understand.
 
 [01:47:46] Art Bell:  
-Gotcha. All right, first time caller line. You're on the air with Major Ed Dames. Good morning.
+Gotcha. All right, first-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [01:47:50] Caller 7:  
-Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've tried to call before. I really enjoy this this evening, and some of it's so over it's, but it's it's. I feel connected. I wanted to ask Major Dames if he is giving any lectures anytime soon in the Los Angeles area. And I also wanted to ask. I called before art. I got to run the line. I'm sorry, I'm calling on the first time caller line, but I'd ask. I was trying to ask a question about visions and psychic stuff, and I wondered. I tried a long time ago to get through to Major Dames, but I wondered if. Natural, you know, like visions and psychic ability or whatever, you know, predispose someone to be able to. Do technical remote viewing, and in other words, is this something I'd want to pursue? Not on basis, just for my own curiosity, because I've had eerie, predictive type visions.
+Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've tried to call before. I really enjoy this this evening, and some of it's so over it's, but it's it's. I feel connected. I wanted to ask Major Dames if he is giving any lectures anytime soon in the Los Angeles area. And I also wanted to ask. I called before art. I got to run the line. I'm sorry, I'm calling on the first-time caller line, but I'd ask. I was trying to ask a question about visions and psychic stuff, and I wondered. I tried a long time ago to get through to Major Dames, but I wondered if. Natural, you know, like visions and psychic ability or whatever, you know, predispose someone to be able to. Do technical remote viewing, and in other words, is this something I'd want to pursue? Not on basis, just for my own curiosity, because I've had eerie, predictive type visions.
 
 [01:48:51] Art Bell:  
 All right, all right. All right, that's a clear question, and I think we've dealt with it before. The question really is: Does a natural psychic ability predispose one to be a better remote viewer?

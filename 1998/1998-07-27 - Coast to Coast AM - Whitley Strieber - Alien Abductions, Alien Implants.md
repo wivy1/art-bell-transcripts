@@ -518,7 +518,7 @@ happening all over.
 I think that's our boys playing with those physics that your guest referred to last night. I don't believe that that's anything natural.
 
 [00:29:16] Art Bell:  
-Well, I'm with you. I don't either. We are undergoing a profound weather change, and the term is global warming. A lot of people call it global warming. I have chosen not to call it. I'm going to stop calling it global warming. Global warming comes with too much political baggage. I am going to call it climatic discontinuity. That's a new phrase. It's one that Al Gore doesn't use, so it'll probably work because most people know the weather is indeed changing. On the first time caller line, you're on the air. Good morning.
+Well, I'm with you. I don't either. We are undergoing a profound weather change, and the term is global warming. A lot of people call it global warming. I have chosen not to call it. I'm going to stop calling it global warming. Global warming comes with too much political baggage. I am going to call it climatic discontinuity. That's a new phrase. It's one that Al Gore doesn't use, so it'll probably work because most people know the weather is indeed changing. On the first-time caller line, you're on the air. Good morning.
 
 [00:29:50] Caller 7 (Sharon):  
 Hi.
@@ -1961,7 +1961,7 @@ Well, just a quick note: it never fails. The site is down. My website is down ri
 I am.
 
 [02:08:26] Art Bell:  
-All right, to the phones we go. Let's see what's on their minds out there. First time caller line, you're on the air with Whitley Strieber. Where are you, please?
+All right, to the phones we go. Let's see what's on their minds out there. First-time caller line, you're on the air with Whitley Strieber. Where are you, please?
 
 [02:08:33] Caller 10:  
 Fallon, Nevada, Art.
@@ -2216,7 +2216,7 @@ That's right. So in any actually in any altered state whatsoever, other than ful
 I wonder if full consciousness is not the altered state then.
 
 [02:22:17] Art Bell:  
-Oh well, that's really a twist. Yeah. All right, first time caller line. Good morning. You're on the air with Whitley Strieber and Art Bell.
+Oh well, that's really a twist. Yeah. All right, first-time caller line. Good morning. You're on the air with Whitley Strieber and Art Bell.
 
 [02:22:26] Caller 14:  
 Hi, guys. We're talking about time.
@@ -2396,7 +2396,7 @@ I know, and I'm so sorry he had to pass away without that having been rectified.
 Yes.
 
 [02:37:44] Art Bell:  
-First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:37:48] Caller 16 (Matt):  
 Good evening.
@@ -2630,7 +2630,7 @@ Well, I know there are good reasons why I shouldn't ask you any more about that,
 I hope so.
 
 [02:55:49] Art Bell:  
-All right, Keith, if you're listening, that's `alienfx.com`. My guess would be it's already up there. First time caller line, you're on the air with Whitley Strieber. Hi.
+All right, Keith, if you're listening, that's `alienfx.com`. My guess would be it's already up there. First-time caller line, you're on the air with Whitley Strieber. Hi.
 
 [02:55:59] Caller 18 (Kim):  
 Hi, this is Kim from Austin, Texas.
@@ -2868,7 +2868,7 @@ Why do you think it went unreviewed?
 Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the 6th, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
 
 [03:16:59] Art Bell:  
-Well, you know, if it was just Whitley Strieber who had these encounters, boy would I be in trouble. And the rest of the world didn't. Yeah, boy would you be in trouble. But more and more people are coming forward, so I sense a sort of a sea change in the way these things are greeted. Anyway, back to the lines. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+Well, you know, if it was just Whitley Strieber who had these encounters, boy would I be in trouble. And the rest of the world didn't. Yeah, boy would you be in trouble. But more and more people are coming forward, so I sense a sort of a sea change in the way these things are greeted. Anyway, back to the lines. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [03:17:26] Caller 22 (Mike):  
 Good morning. Is this Art?

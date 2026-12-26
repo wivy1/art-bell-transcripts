@@ -407,7 +407,7 @@ And I know that.
 But the old must go because it's just illusions. What will die will be the illusions that we've been holding on to, and that has been suffocating us as a civilization.
 
 [00:50:14] Art Bell:  
-All right, let's try taking a couple of calls. First time caller line. You're on the air with John Major Jenkins. Hi.
+All right, let's try taking a couple of calls. First-time caller line. You're on the air with John Major Jenkins. Hi.
 
 [00:50:20] Caller 1 (Laura):  
 Hi.

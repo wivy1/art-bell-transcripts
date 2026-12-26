@@ -131,7 +131,7 @@ Well, what's interesting is just very briefly, these aren't the classic mutilati
 Right. All right. We've got to scoot. So give us your info quick.
 
 [00:19:20] Linda Moulton Howe:  
-Okay. Thanks. I would like to give my fax number. Is area code 215-491-9842. My address is Linda Moulton Howe at post office box five thirty eight in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. And the toll free number for information about my books and documentaries is 800-707-9993. Again, that's 800-707-9993. And on that toll free number, people can leave phone numbers for me to call back. Also, if they do have something report,
+Okay. Thanks. I would like to give my fax number. Is area code 215-491-9842. My address is Linda Moulton Howe at post office box five thirty eight in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six. And the toll-free number for information about my books and documentaries is 800-707-9993. Again, that's 800-707-9993. And on that toll-free number, people can leave phone numbers for me to call back. Also, if they do have something report,
 
 [00:20:15] Art Bell:  
 Linda. I've got a scoot. Thanks a million.

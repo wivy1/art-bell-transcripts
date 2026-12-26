@@ -50,7 +50,7 @@ I really wish we could know, but now there's a gag order apparently, and so mayb
 You're welcome.
 
 [00:15:09] Art Bell:  
-Thank you. I probably wouldn't leap to the vampire thing, but the reason given so far is not what I feel is the ultimate reason at all. So I don't think we know it all yet. On the first time caller line, you are on the air. Hello.
+Thank you. I probably wouldn't leap to the vampire thing, but the reason given so far is not what I feel is the ultimate reason at all. So I don't think we know it all yet. On the first-time caller line, you are on the air. Hello.
 
 [00:15:29] Caller 2 (Joseph):  
 Hello, Art. How's it going?
@@ -482,7 +482,7 @@ It's all right. I got it. We all got it. Believe me. Thank you. Take care.
 All right.
 
 [00:29:37] Art Bell:  
-All right. I'm a firm believer in you know good and evil, the real forces of good and evil. I don't know if you call them God and the devil, Lucifer, a Buddha, what you call them. These are all names, and there were mostly all early prophets from these deities, entities, or a single creator. Who knows? Just imparted in different ways. That you know, when you study the various religions, they all basically say pretty much the same thing. Now a lot of people, of course, mispractice all of them, and you end up with plenty of people killing plenty of people in all of their names, but that doesn't make them any less real, or that singular entity any less real. So when you hear something like that, first time caller line, you're on the air. Hello.
+All right. I'm a firm believer in you know good and evil, the real forces of good and evil. I don't know if you call them God and the devil, Lucifer, a Buddha, what you call them. These are all names, and there were mostly all early prophets from these deities, entities, or a single creator. Who knows? Just imparted in different ways. That you know, when you study the various religions, they all basically say pretty much the same thing. Now a lot of people, of course, mispractice all of them, and you end up with plenty of people killing plenty of people in all of their names, but that doesn't make them any less real, or that singular entity any less real. So when you hear something like that, first-time caller line, you're on the air. Hello.
 
 [00:30:32] Caller 6:  
 Hi, Art. How are you?
@@ -2033,7 +2033,7 @@ I bet that thing would just about go straight up.
 Yeah.
 
 [02:20:14] Art Bell:  
-All right. First time caller line. You're on the air with Eric Burdon. Hello.
+All right. First-time caller line. You're on the air with Eric Burdon. Hello.
 
 [02:20:18] Caller 14 (Brian):  
 Hi, Eric. This is Brian from San Diego. How are you doing?
@@ -2318,7 +2318,7 @@ Oh my God!
 And in fact, on my new album, which will be out in the next few weeks, I have a song that is about that incident. It's called Highway 62.
 
 [02:35:16] Art Bell:  
-Wow! I haven't heard any of that. Holy smokes! First time caller line. You're on the air with Eric Burdon. Hi.
+Wow! I haven't heard any of that. Holy smokes! First-time caller line. You're on the air with Eric Burdon. Hi.
 
 [02:35:24] Art Bell:  
 Hello.

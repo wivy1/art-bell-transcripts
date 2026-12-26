@@ -1367,7 +1367,7 @@ Thank you. And I want to tell everybody my webmaster, who is fast, Keith Rowland
 Gosh.
 
 [01:24:37] Art Bell:  
-All right, first time caller line. You're on the air with James Van Praagh. Hello.
+All right, first-time caller line. You're on the air with James Van Praagh. Hello.
 
 [01:24:40] Caller 3 (Teresa):  
 Hi.
@@ -1541,7 +1541,7 @@ I thought you might enjoy that.
 Yes, I love that. That's great.
 
 [01:31:49] Art Bell:  
-All right, back to those who await. First time caller line, you're on the air with James Van Praagh. Good morning.
+All right, back to those who await. First-time caller line, you're on the air with James Van Praagh. Good morning.
 
 [01:31:55] Caller 5:  
 Hi, I have James' book and I just want to say it's great and I love your show.
@@ -2072,7 +2072,7 @@ And one who is thick as a brick spiritually now might simply be in an early stag
 Mm-hmm. Sure. And what helps you to progress? Experience. Experiences. Experiences are the great teachers, aren't they? This is how we learn our lessons, and that's how we become enlightened, evolved. You see, and we're all at different levels of that, and we're thrown down here in this world so we can learn different methods and lessons with other people on different levels. When you pass over, you're on a level which you've created, and you're with other souls of like minds who are on the same exact level as you. But down here, it's a mishmash of all different types of people.
 
 [01:55:18] Art Bell:  
-Makes sense. First time caller line, you're on the air with James Van Praagh. Hello.
+Makes sense. First-time caller line, you're on the air with James Van Praagh. Hello.
 
 [01:55:23] Caller 12:  
 You're very good at what you do. I like the way you pull that together.

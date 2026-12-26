@@ -977,7 +977,7 @@ All right, one more question, then we go to the phones. It is from the same Mike
 Oh, the Bible says in Genesis chapter 5 that Adam lived after he begat Seth, who was his third son. He had Cain, Abel, and Seth. It says he lived after Seth 800 years and begat sons and daughters. You could have an awful lot of kids in 800 years. So in the first generation, they married sisters. There was no other choice. There were no laws against it. There was nobody to report him to, and there were no deformed chromosomes. The laws against marrying sisters were not given until Moses twenty five hundred years later. Even Abraham married his half sister, according to scripture. Of course, the evolutionist has a much worse problem. They always bring that one out: who did Cain marry? Right, but they don't stop and look in the mirror and say, "Man, what a problem they have!" Because they have to get two cells to evolve out of the rocks at the same time in the same place of the opposite sex. Talk about a major problem!
 
 [01:16:15] Art Bell:  
-All right, let's turn to the phones, and here we go. You'll see what a diverse audience there is. First time caller line, you're on the air with Doctor Hovind.
+All right, let's turn to the phones, and here we go. You'll see what a diverse audience there is. First-time caller line, you're on the air with Doctor Hovind.
 
 [01:16:23] Caller 1 (Matthew):  
 Hi, how you doing?

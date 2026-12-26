@@ -1938,7 +1938,7 @@ I meant to ask you that first. One of these days, I'm going to co-opt you on tha
 Well, I and every Art nut in the world, we love you very much, and we appreciate Ramona being back there, earning her pay.
 
 [02:24:04] Art Bell:  
-Yeah, she's doing that all right. First time caller line, you are on the air with Dannion Brinkley. Where are you, please?
+Yeah, she's doing that all right. First-time caller line, you are on the air with Dannion Brinkley. Where are you, please?
 
 [02:24:09] Caller 1 (Dreamay):  
 I'm in Port Angeles, Washington.
@@ -2599,7 +2599,7 @@ But preparation for whatever may be coming is only common sense, and some storab
 Art.
 
 [02:59:50] Art Bell:  
-Yes. Final segment here, and here we go. First time caller line. You're on the air with Dannion Brinkley and Art Bell. Good morning. Where are you, please?
+Yes. Final segment here, and here we go. First-time caller line. You're on the air with Dannion Brinkley and Art Bell. Good morning. Where are you, please?
 
 [03:00:00] Caller 7 (Barb):  
 Cedar Rapids, Iowa.

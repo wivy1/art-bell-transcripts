@@ -1445,7 +1445,7 @@ So this was basically a big plug for your ET restaurant.
 Absolutely.
 
 [02:29:57] Art Bell:  
-Right off my phone lines. Alien burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
+Right off my phone lines. Alien burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First-time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
 
 [02:30:27] Caller 9 (Matt):  
 Hi. Hi. Hello. My name's Matt, and I'm calling from Columbia, Missouri.
@@ -2966,7 +2966,7 @@ Well I don't know if we're doing that. But there you are. Speaking of blue helme
 Well there've been nasty forecasts but then there's also the sort of a detente sort of atmosphere but it's like 'let's be nice to each other. You first.'
 
 [04:08:36] Art Bell:  
-Yeah, I hear you. Well this is such a long distance call, you must have had something specific on your mind?
+Yeah, I hear you. Well this is such a long-distance call, you must have had something specific on your mind?
 
 [04:08:44] Caller 21:  
 Art, about two hours ago, you had a caller that talked about seeing the being in the bar.
@@ -3056,7 +3056,7 @@ With black driving wind and rain.
 Alright, sir, thank you.
 
 [04:12:44] Art Bell:  
-Alright, you take care. All the way from Korea. Whew. That's quite a call. Quite a story as well. Yeah, I don't — I wouldn't like that at all. First time caller line, you're on the air. Hello. Hello?
+Alright, you take care. All the way from Korea. Whew. That's quite a call. Quite a story as well. Yeah, I don't — I wouldn't like that at all. First-time caller line, you're on the air. Hello. Hello?
 
 [04:12:59] Caller 22 (Travis):  
 Hi.

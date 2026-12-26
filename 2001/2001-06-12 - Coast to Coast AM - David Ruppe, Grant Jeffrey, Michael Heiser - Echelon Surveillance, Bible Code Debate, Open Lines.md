@@ -182,7 +182,7 @@ Oh.
 That's a good, very good question. Is big business national security? All right, hold on, David. David Ruppe from `ABCNews.com` is my guest. He's written on the subject of Echelon. I assume you can go to `abcnews.com`, search under the name David Ruppe. R-U-P-B, I believe it is. See if that's right. R-U-P-B-E? That's R-U-P-P-E. We're talking about Echelon. And believe me, Echelon's listening to you and me. All of us.
 
 [00:28:41] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:18] Art Bell:  
 You know, if you go outside at night, like now, but all within an hour of sunset, about an hour before sunrise, you will see all of these little tiny dots, these lesser magnitude stars, crisscrossing the sky. You can't miss them. They're everywhere. You just stare up there long enough, and you'll see them. Little teeny weeny dots of light. They're all satellites, and 120 of those satellites are listening to everything we do. 120 satellites. Do you know how much one satellite costs? One really good spy satellite. They cost a lot of money. In the B for billions, sometimes hundreds of millions, if not billions, and there's 120 of them up there, and they're listening, they're digesting, and they're spewing forth. It's called Echelon, or maybe by now, as David points out, something else. But it doesn't matter what it's called, does it?
@@ -671,7 +671,7 @@ In the next half hour, I'm going to show you 115 in 15 verses.
 All right, hold it right there, gentlemen. Mike Heiser, author of The Bible Code Myth, along with Grant Jeffrey, one of the world's leading authorities on the Bible Code, here tonight. And I'd say that who's right here is really important, wouldn't you? I'm Art Bell, and this is Coast to Coast AM.
 
 [01:27:45] Ross Mitchell (recording):  
-Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:28:59] Art Bell:  
 So the Bible code is not predictive material. The Bible code is only confirmation material. In other words, God knew that by the time 2,000 years had passed, mankind would be changing radically. That's a lot of time, 2,000 years, no matter how carefully text is preserved. God knew there would be doubters, and so inserted in the Bible in key places are codes designed to only be understood when technology has progressed to the point that it can decipher them. That would be now, by the way, a very elegant explanation of why secret codes in the Bible, and the best I've heard ever. That's from Grant Jeffrey, who's one of the world's leading authorities on the Bible code. Also here tonight, Mike Heiser, who's author of The Bible Code Myth. Both gentlemen deal in ancient texts, and they'll be right back.
@@ -1251,7 +1251,7 @@ Well, we did look for some of them. We didn't find those. We you know we did do 
 All right, gentlemen, listen. We're at the bottom of the hour here. We'll pick up when we get back. Mike Heiser and Grant Jeffrey are my guests, and we're talking about the Bible Code.
 
 [02:28:23] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:55] Art Bell:  
 I'd say it's pretty non-trivial debate, wouldn't you? Grant Jeffrey, one of the world's leading authorities on the Bible Code, and Mike Heiser, author of The Bible Code Myth, are on tap right now. We'll go to open lines at the top of the hour. It was a two-hour set debate, so that's coming up. Stay right where you are.
@@ -1597,7 +1597,7 @@ I mean, you know, you might get on the air, right?
 Right. That's why. Anyway, yeah. Anyway, it's not universally accepted, and a lot of Christian scholars and slash philosophers are against it, like Dr. Norman Geisler and Dr.
 
 [03:17:48] Art Bell:  
-I know, sir. Right. Thank you. I have no argument with that. I think both of my guests had no argument with that at all. It is not. We all know it's not universally accepted, and that was merely a debate over the Bible Code itself, which, again, I think everybody would acknowledge is not universally accepted, not by a long shot. So, sure, first time caller, line, you're on the air.
+I know, sir. Right. Thank you. I have no argument with that. I think both of my guests had no argument with that at all. It is not. We all know it's not universally accepted, and that was merely a debate over the Bible Code itself, which, again, I think everybody would acknowledge is not universally accepted, not by a long shot. So, sure, first-time caller, line, you're on the air.
 
 [03:18:14] Caller 2 (Dennis):  
 Hi, hi, Art. This is Dennis in Louisville, Kentucky. Hi, I sent you some emails to have you get Grant on a couple of weeks back when you were calling out for somebody who's a Bible Code expert.
@@ -1702,7 +1702,7 @@ Yeah.
 All right, we're at the bottom of the hour, so hold it right there.
 
 [03:28:28] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:29:42] Art Bell:  
 Ah, falling love with songs all over again. Just falling love all over again. Do it all the time. This is one that I'm in love with again. So nice. Good morning, everybody. So that I don't keep him waiting, here once again is my caller from Fort Walton Beach, right caller?
@@ -1876,13 +1876,13 @@ Yeah, but again, the God part of my brain is really cooking. No problem there. I
 Thank you.
 
 [03:39:51] Art Bell:  
-Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up into communist China, down into Thailand. It was really something. First time caller line, you're on the air. Hello.
+Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up into communist China, down into Thailand. It was really something. First-time caller line, you're on the air. Hello.
 
 [03:40:06] Caller 6:  
-I'm not exactly a first time caller.
+I'm not exactly a first-time caller.
 
 [03:40:08] Art Bell:  
-Well, then you can't exactly use this line, sir. Sorry. That's the absolute rule. Why would we have a first time caller line? It's for first time callers so they can get through. Let me try again. First time caller line, you're on the air.
+Well, then you can't exactly use this line, sir. Sorry. That's the absolute rule. Why would we have a first-time caller line? It's for first-time callers so they can get through. Let me try again. First-time caller line, you're on the air.
 
 [03:40:27] Caller 7 (Lane):  
 Hello, my name is Lane. I'm calling from Falls Church, Virginia.
@@ -2098,7 +2098,7 @@ In the several studies that have been done previously, nobody was able to show t
 Two other studies confirm suspicions that most people complaining of Lyme disease symptoms don't have the disease at all. The CBS Market Watch S&P futures are unchanged. This is CBS News.
 
 [04:00:25] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [04:00:59] Art Bell:  
 Certainly is. Well, thank you. That song I'm in love with was Gerry Rafferty, and I found that out during the break. It's great to be here, and if you'll stay right where you are, we've got another hour of open lines directly ahead. Devil woman and all.
@@ -2314,13 +2314,13 @@ Yes.
 I'd give everybody a copy of the Bible.
 
 [04:08:56] Art Bell:  
-All right. Thank you. Give everybody a copy of the Bible. Don't you think that? See, then we'd be back to war, because all the Koran carriers, well, they're not going to like that. The I wonder what happened to the Taliban. Now the Taliban, they'd be really upset. They're already saying that women can't drive and have to wear veils, and oh gosh, all kinds of things. So I don't think that'd go over too well. First time caller line, you are on the air. Hello.
+All right. Thank you. Give everybody a copy of the Bible. Don't you think that? See, then we'd be back to war, because all the Koran carriers, well, they're not going to like that. The I wonder what happened to the Taliban. Now the Taliban, they'd be really upset. They're already saying that women can't drive and have to wear veils, and oh gosh, all kinds of things. So I don't think that'd go over too well. First-time caller line, you are on the air. Hello.
 
 [04:09:28] Caller 13 (Chris):  
 Yes, this is Chris from Richmond, Virginia.
 
 [04:09:32] Art Bell:  
-Hello, Chris. You are a first time caller, right?
+Hello, Chris. You are a first-time caller, right?
 
 [04:09:35] Caller 13 (Chris):  
 Yes, I am. All right. You were talking about the 40 authors of the Bible.
@@ -2506,7 +2506,7 @@ God's error correction, sir, is not like Microsoft's.
 No, by far not. But they were talking about differences in spelling and letters here and there that from the different spelling can change the sure and offset the code sure. And if we have error correction, then differences in the spelling will probably not result in a change in the code unless it's a really big difference.
 
 [04:19:43] Art Bell:  
-I know exactly what you're saying, but again, God's error correction would be infallible, and it would anticipate all the changes, deletions, little dots that were in there, and all the rest of it. God's error correction would be delivering a totally workable text to us at any given moment because it would be God's error correction. First time caller line, you're on the air. Hello.
+I know exactly what you're saying, but again, God's error correction would be infallible, and it would anticipate all the changes, deletions, little dots that were in there, and all the rest of it. God's error correction would be delivering a totally workable text to us at any given moment because it would be God's error correction. First-time caller line, you're on the air. Hello.
 
 [04:20:09] Caller 17:  
 Hi, Art. How are you doing this evening?
@@ -2551,7 +2551,7 @@ Can you tell a little bit about your motorhome on the air?
 Well, it's really hard to tell about. I'll do what I can. It's 37 feet long. It's a diesel motorhome, a diesel pusher, and as I said, it's 37 feet long. And I've got some pictures of it on the website, and it's about to get some use instead of sitting out there just sort of gathering a moss. It's about to get some use. The best way I think I could describe it is have Keith put a little, maybe Keith could put it up there because I actually put the photographs up a long time ago and I think a lot of you probably will never have seen them, so let me see if I can do that. Keith, could you possibly put a what's new pointer to it, so everybody could find it? Why not? Let's do it. I took those photos a long time ago. I could take a fresh set of photos, I suppose, and I'll get those up. But I think the ones that I put up earlier some months ago would do, Keith, if you would be so kind as to put a what's new pointer on the website to my motorhome pictures, and it's been kind of sitting out there, and every now and then I go out and I start it up and I roll it forward and then I roll it in reverse. That's about the most I get to do with it because of the pressure of the time, of course, to do this program. And so I am going to take a few days, and we are going to escape in the motor home, while we have somebody sit here and babysit the house, which is what we've got to do because of who we are. But I'll see if I can get Keith to get those photographs up for me. Keith, if you would please. I'm Art Bell, and this is Coast to Coast AM.
 
 [04:28:37] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [04:29:12] Art Bell:  
 Ah, it is indeed. I've got to have the best webmaster in the world, Keith Rowland. During the last break, the photos went up. So if you go to my site right now, under What's New, you'll see caller asks for pictures of RV, and there are two pages of pictures of my RV. The only things that you don't see there, really, are the ham rig. Yes, I've got a ham rig in there, and I can go on all the HF bands. In addition to that, two meters and 440. I've got a CB radio in there, so I can talk to truckers. And there's a really cool instrument that, and really is cool too, that will tell me to turn right or turn left, and it scrolls. It's GPS with a scrolling map, and it shows you as a vehicle going along the road, you know, and it shows all the little intersections and everything. So you don't see some of the electronics that are in there, but I've done an awful lot to it. So there's about how many are there? Let's see, one, two, three, four. There's going to be about a total of eight photographs of it up on the website right now. So if you want to know what my getaway mobile is, that's it. And what we'll probably do is take a series of short trips. At any rate, should you see me on the highway or out and about, you'll know. Caller asks. It goes up during a break. Not bad, good Keith. Because we had such a response from listeners about the shadow people, it made sense to do a cover story on them in the After Dark newsletter. Stories, drawings, and speculation about where these creatures come from. Also, just as shadow people appear, real people disappear. Are they connected? Find out in the June issue of After Dark for only $39.95. You'll receive this colorful June issue along with a year long subscription. Subscribe today by calling 1-888-727-5505. You'll get two free issues. That's fourteen for the price of twelve. Or log on to the secure server on `artbell.com`. Just hit library and choose After Dark from the menu, or call toll free 1-888-727-5505. That's 1-888-727-5505. Don't miss another fabulous edition of the After Dark newsletter.
@@ -2845,7 +2845,7 @@ Well, the problem is that when you consult the experts, they say yes, and they c
 And what is it? And where did it come from? You know, those are real good questions.
 
 [04:43:00] Art Bell:  
-Well, behind your fridge. This is a fairly recent phenomena at this scale. There's absolutely no question about it. I've had I cannot tell you how many emails and faxes people describing buildings that have had to have been literally torn down because of this mold. It's awfully prolific, and I think awfully new. Wildcard line, you're on the air. Hello. Emails. I can't deal with that. First time caller line. You're on the air. Hello.
+Well, behind your fridge. This is a fairly recent phenomena at this scale. There's absolutely no question about it. I've had I cannot tell you how many emails and faxes people describing buildings that have had to have been literally torn down because of this mold. It's awfully prolific, and I think awfully new. Wildcard line, you're on the air. Hello. Emails. I can't deal with that. First-time caller line. You're on the air. Hello.
 
 [04:43:33] Caller 24 (Ray):  
 Yes, this is Ray from Indianapolis.

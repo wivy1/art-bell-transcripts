@@ -1478,7 +1478,7 @@ Good for you. Good for you.
 When you're right, pursue it.
 
 [01:45:47] Art Bell:  
-What percent of the time? So you're part of the lucky fifteen. All right, let's take a few quick calls. First time caller line, you're on the air with Jim Berkland. Hi.
+What percent of the time? So you're part of the lucky fifteen. All right, let's take a few quick calls. First-time caller line, you're on the air with Jim Berkland. Hi.
 
 [01:45:58] Caller 4 (Jeff):  
 Good morning, Art.

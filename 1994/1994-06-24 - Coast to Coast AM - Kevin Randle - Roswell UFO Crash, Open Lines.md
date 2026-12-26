@@ -1935,7 +1935,7 @@ So we're talking about individual. We're talking about we're talking about $60, 
 Right, that's for the tickets.
 
 [02:16:30] Art Bell:  
-Oh man! All right, thank you. Oh, I'd really pay $60 to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
+Oh man! All right, thank you. Oh, I'd really pay $60 to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll-free line, you're on the air. Hello.
 
 [02:17:04] Caller 27:  
 Ah yes, let me get my radio down, please.

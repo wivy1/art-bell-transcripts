@@ -36,7 +36,7 @@ It's the same building where anthrax-contaminated letter was opened on October 1
 
 It's unusual because Congress normally takes money away. Well, in this particular case, Congress is supporting something that NASA in the Bush administration really don't have a lot of support for, but in essence, it's to create a probe that will go out into the far regions where Pluto is and do a little exploratory mission there. And they say they've got to get there; they've got to launch it soon because if they miss the window out there by Pluto, there will be too much frozen atmosphere, and it won't thaw out again for two centuries. That's a long time. And in Morristown, Tennessee, very unusual story. Police in Tennessee say an apparent prank gone wrong has cost a man his life.
 
-Police say that a Morristown man found spray-painted orange from his head to his knees. Died from inhaling paint fumes, and now they are ruling his death a homicide. Well, those are some of the stories of the day. I'm George Noory, and you're listening to Coast to Coast. Let's now go to the open line phone calls, if we can. We'll pick it up by going to first time caller on the road in Arkansas, Amy. You're on Coast to Coast. Hello, Amy. Amy. Now we're on a little delay, so, Amy, you got to be with us here.
+Police say that a Morristown man found spray-painted orange from his head to his knees. Died from inhaling paint fumes, and now they are ruling his death a homicide. Well, those are some of the stories of the day. I'm George Noory, and you're listening to Coast to Coast. Let's now go to the open line phone calls, if we can. We'll pick it up by going to first-time caller on the road in Arkansas, Amy. You're on Coast to Coast. Hello, Amy. Amy. Now we're on a little delay, so, Amy, you got to be with us here.
 
 [00:13:58] Caller 1 (Amy):  
 Okay.
@@ -963,7 +963,7 @@ No, not at all. It's very safe. What Dr. Case is working toward right at the mom
 Exactly. Well, the same thing could happen in, and has happened actually, in several cold fusion reactions. There was one that a company called Clean Energy Technology had. They fell on hard times, unfortunately, and in fact, recently their CEO died. But neither here nor there. They had a cell that had 20 watts being put out, and they turned the input power off, and it stayed hot by itself for quite a while.
 
 [01:45:02] George Noory:  
-That's pretty good. Let's go to some of the phone calls, okay? A lot of people want to talk with you about this fascinating cold fusion, this alternative energy. I'd like to see it in operation right now. To tell you the truth, first time caller, Mountain View, California. James, you're on Coast to Coast. Hi, James.
+That's pretty good. Let's go to some of the phone calls, okay? A lot of people want to talk with you about this fascinating cold fusion, this alternative energy. I'd like to see it in operation right now. To tell you the truth, first-time caller, Mountain View, California. James, you're on Coast to Coast. Hi, James.
 
 [01:45:19] Caller 14 (James):  
 Hi. Thanks for taking my call.
@@ -1734,7 +1734,7 @@ And you're going to teach me about it, and
 More recently, yes, and more recently, the Correas in Canada and Harold Aspden in England, and many other people who speculate about it. We will find out eventually what the real theory of the ether is.
 
 [03:01:46] George Noory:  
-All right, let's go to some more calls. First time caller, Boston, Massachusetts. Harvey, welcome to Coast to Coast. Good morning, Harvey.
+All right, let's go to some more calls. First-time caller, Boston, Massachusetts. Harvey, welcome to Coast to Coast. Good morning, Harvey.
 
 [03:01:53] Caller 24 (Harvey):  
 Yes, good morning… Harvey… I'm just outside of Boston in Quincy, Massachusetts.
@@ -2140,7 +2140,7 @@ That's an amazing story. Thanks for the call, Rick.
 You're quite welcome.
 
 [03:26:33] George Noory:  
-Appreciate your input into the program. First time caller out there in California, Bill. You're on Coast to Coast AM. Good morning,
+Appreciate your input into the program. First-time caller out there in California, Bill. You're on Coast to Coast AM. Good morning,
 
 [03:26:42] Caller 27 (Bill):  
 Program, and good morning, Doctor.
@@ -2421,7 +2421,7 @@ A little support, you know. You know, some of us like to eat, and we like to pay
 That's off the subject, but a couple nights ago, you guys. This is way off the subject, but you had a show where you talked about a conspiracy that we never landed people on the...
 
 [03:48:00] George Noory:  
-Those programs? I doubt that very much. I think we went. I think I don't think I know. Oh, I know we went. You know, I've talked to, like Edgar Mitchell. I believe him. He's an astronaut. He was there. Let's go to some more callers, if we can. First time caller out there, also out there in Kansas City. Kevin, you're on Coast to Coast. Good morning, Kevin.
+Those programs? I doubt that very much. I think we went. I think I don't think I know. Oh, I know we went. You know, I've talked to, like Edgar Mitchell. I believe him. He's an astronaut. He was there. Let's go to some more callers, if we can. First-time caller out there, also out there in Kansas City. Kevin, you're on Coast to Coast. Good morning, Kevin.
 
 [03:48:22] Caller 31 (Kevin):  
 Good morning. Physics question.

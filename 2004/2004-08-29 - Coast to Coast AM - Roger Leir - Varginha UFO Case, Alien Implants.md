@@ -50,7 +50,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Those are the numbers, everybody. In a moment, it's all yours. Incidentally, at the top of the hour, we're going to have Dr. Roger Leir here, and Dr. Leir has overseen or removed any number of implants, possibly alien implants, from human beings. Some kind of implants. In fact, the materials of many of them, when they have been tested, and oh, believe me, they've tested them very carefully, have properties that are very similar to meteorites. So, is that whole thing baloney, or is there really something to it? Tonight might be a night for you to find out. Doctor Roger Leir, who wouldn't spend his time and waste his time otherwise, removes these things from human beings. All right, away we go. First-time caller line, you are on the air. Hello.
 
 [00:24:19] Caller 1 (Glenn):  
-Oh, good evening, Art Bell, a long time listener. My name is Glenn from the Berkshires of Massachusetts.
+Oh, good evening, Art Bell, a long-time listener. My name is Glenn from the Berkshires of Massachusetts.
 
 [00:24:25] Art Bell:  
 I, it's in your voice all the way, my friend. How you doing?

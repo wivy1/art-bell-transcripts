@@ -251,7 +251,7 @@ No, but he actually eventually gave me that phone booth to call him.
 Okay, so you actually returned a call to that area code. Okay, well that's just as good then. So he fled from Ohio to New England. We'll hold it right there, and we'll let the rest of this story unwind. And hold on, because David Oates is coming up with the reversals that clinched it all. I'm Art Bell. This is Coast to Coast AM.
 
 [00:20:10] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. 702-727-1222.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222.
 
 [00:20:25] Art Bell:  
 Ah, good morning everybody. We've got Richard C. Hoagland and David Oates, and the subject is going to be the Kent interview, the alleged JPL employee. We've got a lot to do tonight, and I would like to offer Kent the opportunity. Kent, you have my number. If you want to get on the air and defend yourself, if you feel you can even do that, call that number now. Give my wife a number to call you back, and I'll get you on the air, and we'll have a real roundhouse because wait till you hear what's coming up. Am I ready yet to tell you what this is? Nope. Good morning, everybody. This is Coast to Coast AM. Who's got the pain? Well, all right. All I have to say is we had better find out who Cartman's father is tonight on South Park, which is recorded. Or I'm going to go find the people who do that show and wring their necks personally. Some of you will understand that comment. Others will not. Back now to Richard C. Hoagland, and the saga continues.

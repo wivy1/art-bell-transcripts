@@ -2444,7 +2444,7 @@ All right, take care. That's Keith Rowland. All right. Now, are you guys ready f
 Sure.
 
 [02:38:20] Art Bell:  
-All right. Here they come. First time caller line. You're on the air with the group.
+All right. Here they come. First-time caller line. You're on the air with the group.
 
 [02:38:27] Caller 10:  
 Well, hi. I guess I'll just make this a group question.
@@ -2588,7 +2588,7 @@ Yeah.
 Probably a script kiddie who is craving lots of attention.
 
 [02:41:13] Unknown Speaker 6 (recording):  
-First time callers call area 702-727-1222.
+First-time callers call area 702-727-1222.
 
 [02:41:18] Disorder:  
 But he's...
@@ -2627,7 +2627,7 @@ Sniffer. Sniffer.
 We'll talk about this later.
 
 [02:41:42] Art Bell:  
-Okay. All right. First time caller line, you are on the air with the group.
+Okay. All right. First-time caller line, you are on the air with the group.
 
 [02:41:47] Caller 12:  
 Oh, thank you for taking my call, Art. I just started listening to your show, and I really enjoy it.
@@ -3062,7 +3062,7 @@ The remarkable thing about Duract is that even though the liver toxicity of this
 Larry Sasich is a pharmacist with a watchdog organization, Public Citizen's Health Research Group. A funeral procession in Freestone County, Texas, turned into a traffic pileup that killed three people Monday. The funeral was delayed, but went ahead anyway. I'm Claudia Marshall, CBS News.
 
 [03:00:36] Ross Mitchell (recording):  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:01:19] Art Bell:  
 That is exactly what it is. Good morning. I'm Art Bell, and my guests are hackers, Disorder, Shipley, and Garph. Or maybe I ought to do it the other way around for the billing. Garph, Shipley and Disorder, or Shipley, Disorder and Garph. They're all here. Are you having arthritis pain? Would you like to stop it now? Well, there are two nutrients that, according to the New York Times, actually help your body rebuild cartilage, and that is what stands between two bones that otherwise rub together, and when they do, you've got arthritis. There's a third element in this product called gelatin, full of exactly the same kind of protein found in cartilage, and it works. I've had a million emails, faxes from people who are relieved after using it. It's you know they're nutrients, so they're not going to. It's not going to be day one or day two. It's going to take two or three bottles before you begin to feel the relief, but it's real and it works. And when you buy the product, a 90-day supply of Arthritis Assist, they send a pain relief cream that gives immediate topical relief to you, while you go to work on the root solution. Call 1-800-232-5665. That's 1-800-232-5665. I have a special message for men about male potency and performance. This may seem like an embarrassing subject, particularly here on the air, but it's really a matter of personal confidence and self-esteem. Some of you may be taking Viagra or at least thinking about it. You should know that Viagra is not a cure-all, and according to Time Magazine, there are risks involved. Here's what I recommend: the Super Libido Formula. This is a natural and effective male potency product developed by Dr. Michael Teplisky, a medical doctor and nutritionist. The Super Libido Formula has been clinically tested with remarkable results: enhanced sex drive, improved performance, new levels of pleasure and satisfaction for both partners, without all the side effects of Viagra. Now, a no-risk offer. First, it's confidential and guaranteed to work or your money back. Plus, when you call 1-800-472-5151 and you order a two-month supply, you get a third one free. So, call Physicians' Choice now at 1-800-472-5151. That's 1-800-472-5151. Well, all right. Back now to my guests. You're back, Pete. Yep, you're back. You're all back. I've got a couple of faxed questions here. First, which you yeah, let's do the faxes first. These are short, sweet, and simple. Here's the first one. Ask one or any of your guests if they are currently working for the CIA. You'll find they will not comment about it. Are you working for the CIA?
@@ -3470,7 +3470,7 @@ No, no respect, huh? Even though they've literally invented a lot of the operati
 No, no, they have not invented anything. Well, what they basically do is they imitate everything that that Microsoft has come out with was first invented somewhere else. They appropriate what these other people do, and then present it as their own. And when they do this, they almost always screw something up.
 
 [03:15:53] Art Bell:  
-All right, let's go to another question. First time caller line, you're on the air with a group.
+All right, let's go to another question. First-time caller line, you're on the air with a group.
 
 [03:15:58] Caller 19 (Roy):  
 Hi, Roy in Winnipeg,
@@ -3632,7 +3632,7 @@ Is the internet ever going to be a safe place?
 Hope not. It'll be as safe as walking down Broadway.
 
 [03:20:30] Art Bell:  
-It's not very safe. First time caller line. You're on the air with the group.
+It's not very safe. First-time caller line. You're on the air with the group.
 
 [03:20:35] Caller 22 (Ralph):  
 All right.
@@ -4013,7 +4013,7 @@ Okay, wildcard line, you're on the air with the group. Hello.
 Federal Reserve says all computers will be hacked.
 
 [03:43:08] Art Bell:  
-Thank you. First time caller line, you're on the air. Hi.
+Thank you. First-time caller line, you're on the air. Hi.
 
 [03:43:12] Caller 29 (Matt):  
 Hi, this is Matt from Tamaqua, Pennsylvania.
@@ -4145,7 +4145,7 @@ With smoke coming out of their engines.
 Fog rules because these people don't even know that the blue smoke coming out their tailpipe is bad.
 
 [03:47:02] Art Bell:  
-I know. First time caller line, you're on the air with a group. Hi.
+I know. First-time caller line, you're on the air with a group. Hi.
 
 [03:47:06] Caller 31:  
 Hey, how you doing?
@@ -4223,7 +4223,7 @@ All right, but we're going to
 PCs are rather is rather bad hardware.
 
 [03:49:15] Art Bell:  
-Really. This will descend though into a Ford Chevy argument that will never end. First time caller line. You're on the air with the group. Hello.
+Really. This will descend though into a Ford Chevy argument that will never end. First-time caller line. You're on the air with the group. Hello.
 
 [03:49:25] Caller 33:  
 Yes. Good morning. Wonderful show.
@@ -4493,7 +4493,7 @@ I see.
 Nobody does. That's true. Just a little thing to mention.
 
 [04:13:04] Art Bell:  
-I had to, you know, the you know the paper I had the numbers on. Yes, sir. I had to eat it. Oh man, that should give you indigestion. Yeah, during the news, I had to eat it. Grape jelly? Raw. Well, any topping at all, or just? No, just raw, straight raw. Oh, that's no fun. Well, it's okay after it gets moist enough. It's rough. It's kind of rough at first. Well, yeah, anything if you chew on it long enough, you'll eventually be able to eat it. Thank you. Thank you. First time caller line, you're on the air. Hello. No, we just missed a wildcard line. You're on the air. Good morning.
+I had to, you know, the you know the paper I had the numbers on. Yes, sir. I had to eat it. Oh man, that should give you indigestion. Yeah, during the news, I had to eat it. Grape jelly? Raw. Well, any topping at all, or just? No, just raw, straight raw. Oh, that's no fun. Well, it's okay after it gets moist enough. It's rough. It's kind of rough at first. Well, yeah, anything if you chew on it long enough, you'll eventually be able to eat it. Thank you. Thank you. First-time caller line, you're on the air. Hello. No, we just missed a wildcard line. You're on the air. Good morning.
 
 [04:13:39] Caller 39 (Howard):  
 Oh, hi. All right. This is Howard calling from Honolulu, KHVH.
@@ -4829,7 +4829,7 @@ Yeah.
 And I wanted to know like if you had contact information.
 
 [04:35:34] Art Bell:  
-Well, I'm getting it. If you listen to the program, they said there are there is a specific group doing exactly that. And I don't want to. Obviously, I don't want to reveal any more on the air. I'm not going to. And they weren't about to tell me either. But I will be in contact. I'm sure with this group. And we'll go from there. First time caller line. You're on the air. Hi.
+Well, I'm getting it. If you listen to the program, they said there are there is a specific group doing exactly that. And I don't want to. Obviously, I don't want to reveal any more on the air. I'm not going to. And they weren't about to tell me either. But I will be in contact. I'm sure with this group. And we'll go from there. First-time caller line. You're on the air. Hi.
 
 [04:36:00] Caller 45:  
 Hello?

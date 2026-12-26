@@ -494,7 +494,7 @@ Yeah, when's it going to be on?
 Well, my guess is in about a month or two.
 
 [00:40:23] Art Bell:  
-Oh, a month or two. All right. Well, we've got plenty of time. Thank you, Fritz. Yeah, that's a good thing about doing what I do, and that is nobody can really set me up because I'll air anything. I'll air anything, and I'll always disclaim it the way I do. I air what's interesting. I don't warranty any of it to be true, period. So what are they going to say? What can they say? I just treat you as adults, and when there's something interesting to run, I run it, and I let you decide as adults whether what you're hearing is entertaining, baloney, or sounds like the Holy Grail to you. You know that one's up to you. That's my attitude about it. So I never get set up. First time caller line, you are upon the air. Hello.
+Oh, a month or two. All right. Well, we've got plenty of time. Thank you, Fritz. Yeah, that's a good thing about doing what I do, and that is nobody can really set me up because I'll air anything. I'll air anything, and I'll always disclaim it the way I do. I air what's interesting. I don't warranty any of it to be true, period. So what are they going to say? What can they say? I just treat you as adults, and when there's something interesting to run, I run it, and I let you decide as adults whether what you're hearing is entertaining, baloney, or sounds like the Holy Grail to you. You know that one's up to you. That's my attitude about it. So I never get set up. First-time caller line, you are upon the air. Hello.
 
 [00:41:19] Caller 9 (Tim):  
 Hey, Art, this is Tim listening to the Mighty 1190 KEX
@@ -2086,7 +2086,7 @@ All right. Well, let's see what awaits then on the phones for you.
 Sure.
 
 [02:15:37] Art Bell:  
-First time caller line. You're on the air with Joseph DeLouise and Art Bell. Hi.
+First-time caller line. You're on the air with Joseph DeLouise and Art Bell. Hi.
 
 [02:15:41] Caller 10:  
 How you doing? Can you hear me?
@@ -2959,7 +2959,7 @@ Yeah.
 And I'm enhancing that Monday. I'm going to find out. I have no doubt that I'll be able to see what that sign says. It could be just a danger. Don't stand right here. If that was a tunnel machine, that would be good advice.
 
 [02:50:01] Art Bell:  
-Yeah, that would be good advice. But if it was a jet engine or a rocket engine, that would also be really sound advice. First time caller line, you're on the air. Hi.
+Yeah, that would be good advice. But if it was a jet engine or a rocket engine, that would also be really sound advice. First-time caller line, you're on the air. Hi.
 
 [02:50:11] Caller 20:  
 Hello.

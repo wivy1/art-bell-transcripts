@@ -793,7 +793,7 @@ I'd been back from Vietnam. I was 22.
 So it's like party time. You've got your own place.
 
 [01:20:53] Caller 9 (Fred):  
-Oh, you know it. All right. So I'm listening to late night talk radio. Unfortunately, this is back to 1972. I don't think I was listening to you at that time, but I was listening to the radio, and I turned it off and I was getting ready to go to bed. All of a sudden, you know, we have a lot of at that time we had a lot of factories going on around here. I mean, steel mills were all still going on. You know, great guns. Sure, but now they're all dead. But the thing that is, I'm laying in bed, and I start hearing what sounded like breathing, labored breathing.
+Oh, you know it. All right. So I'm listening to late-night talk radio. Unfortunately, this is back to 1972. I don't think I was listening to you at that time, but I was listening to the radio, and I turned it off and I was getting ready to go to bed. All of a sudden, you know, we have a lot of at that time we had a lot of factories going on around here. I mean, steel mills were all still going on. You know, great guns. Sure, but now they're all dead. But the thing that is, I'm laying in bed, and I start hearing what sounded like breathing, labored breathing.
 
 [01:21:34] Art Bell:  
 Of course, labored,

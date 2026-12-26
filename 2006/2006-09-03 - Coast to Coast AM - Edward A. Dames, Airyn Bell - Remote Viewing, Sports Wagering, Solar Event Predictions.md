@@ -815,7 +815,7 @@ In the next - for the rest of the year, I'll be in Ukraine most of the time, and
 All right, all right. Are the workshops already full, or do you want to promote them? I mean, you are a very good remote viewing teacher. Whatever anybody else thinks about anything else you say, you are a good teacher. So, are they full, or are there still spots left, or what?
 
 [01:51:45] Edward A. Dames:  
-Each is about half full, but there each is that will change quickly. Usually, does one September this month the 23rd and the 24th is the basic, in October the 21st and the 22nd that weekend is the advance, and there's both in Las Vegas. If someone is interest, if they're interested in them, the links to my websites are on. Lonehood put them on your homepage, and or you can go right to `learnrv.com` if you want. There's a toll free number if you want to sign up for the workshops as well.
+Each is about half full, but there each is that will change quickly. Usually, does one September this month the 23rd and the 24th is the basic, in October the 21st and the 22nd that weekend is the advance, and there's both in Las Vegas. If someone is interest, if they're interested in them, the links to my websites are on. Lonehood put them on your homepage, and or you can go right to `learnrv.com` if you want. There's a toll-free number if you want to sign up for the workshops as well.
 
 [01:52:20] Art Bell:  
 Yeah, go ahead. What is it?
@@ -1277,7 +1277,7 @@ That's right.
 It's afternoon where you're at. I needed to ask Ed Dames. Do I have to go to a workshop, or have you got coursework that I can take that I can't afford to drive all the way out to Las Vegas?
 
 [02:25:39] Edward A. Dames:  
-No, don't. That's why the DVD. I created a set of DVDs from the workshops, and it's the it's top of the line instruction from the ground up. So check that out either on the web or that toll free number that I gave out earlier. That will get you going.
+No, don't. That's why the DVD. I created a set of DVDs from the workshops, and it's the it's top of the line instruction from the ground up. So check that out either on the web or that toll-free number that I gave out earlier. That will get you going.
 
 [02:25:54] Art Bell:  
 All right. Let me

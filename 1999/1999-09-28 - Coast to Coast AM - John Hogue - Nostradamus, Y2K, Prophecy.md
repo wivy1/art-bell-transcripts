@@ -1510,7 +1510,7 @@ Maybe we were like Sitchin said, you know, just put here to dig gold, not made t
 Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next 1,000 years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other 90% of the brain we don't use.
 
 [02:19:06] Art Bell:  
-That might be it. All right, let's see what's out there. First time caller line. You're on the air with John Hogue.
+That might be it. All right, let's see what's out there. First-time caller line. You're on the air with John Hogue.
 
 [02:19:11] Caller 8 (Danny):  
 Hi. Hey, this is Danny from Kentucky.
@@ -1969,7 +1969,7 @@ Yes.
 And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality and the fully developed mind." All right, here we go again.
 
 [03:02:30] Art Bell:  
-First time caller line, you're on the air with Art Bell and John Hogue. Good morning.
+First-time caller line, you're on the air with Art Bell and John Hogue. Good morning.
 
 [03:02:33] Caller 14:  
 Hi, Art. How you doing? Fine. Okay, great. John, under your interpretation, what did Nostradamus predict about the third Antichrist? And did he ever mention anything about the aligning of the planets on May 5th of 2000?
@@ -2122,7 +2122,7 @@ It's always weird, isn't it, to go into a bookstore and see your own book? like
 Yeah. It's even weirder to like with this article the Seattle Times did where my picture is on the front cover and you know I go down the street and see myself staring down my nose at myself.
 
 [03:13:44] Art Bell:  
-Yeah, kind of freaky. It is really eerie. All right, well here we go. First time caller line, you're on the air. Good morning.
+Yeah, kind of freaky. It is really eerie. All right, well here we go. First-time caller line, you're on the air. Good morning.
 
 [03:13:51] Caller 17:  
 Morning, Art. Hi. I don't have a question for John per se. You're off the air here in Maine right now.

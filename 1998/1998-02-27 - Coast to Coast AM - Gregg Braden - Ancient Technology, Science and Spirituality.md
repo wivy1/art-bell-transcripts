@@ -1861,7 +1861,7 @@ I wanted to thank you for doing so much to remove a lot of the fear that's going
 Thank you for recognizing that, and I appreciate that.
 
 [02:13:34] Art Bell:  
-All right. Let's see. First time caller line, you're on the air with Gregg Braden. Good morning.
+All right. Let's see. First-time caller line, you're on the air with Gregg Braden. Good morning.
 
 [02:13:39] Caller 7 (Mark):  
 Good morning, Mr. Bell and Mr. Braden.
@@ -1930,7 +1930,7 @@ Well, you're fun to interview.
 Oh, thank you.
 
 [02:16:45] Art Bell:  
-All right, first time caller line. You're on the air with Gregg Braden. Hi.
+All right, first-time caller line. You're on the air with Gregg Braden. Hi.
 
 [02:16:50] Caller 8:  
 You're so art. It's so refreshing to hear a guest just tonight who is so positive about the future, and spare me from the Dames of the world who can only spread fear. And you know that emotion that that emotion does to our

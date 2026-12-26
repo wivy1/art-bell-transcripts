@@ -992,7 +992,7 @@ I'll tell you this: we're having something really weird go on with our lines her
 Well, probably "Secret Life." Actually, the new one, UFOs and Abductions, is is is a good sort of primer in what we know about certain areas. In other words, there's a wonderful article in there by Michael Swords about the early Air Force's take on the subject, and it turns out that they were much more involved with thinking this was extraterrestrial than we had thought before. And as I said, there's that excellent article by Hopkins on hypnosis, and I've done a little piece about the history of the abduction controversy in the United States, and there's some arguments back and forth between people in there, and some articles about science. But if they want to know about the abduction phenomenon, I would start with Secret Life, probably, and then go on to The Threat, which sort of extends our knowledge and brings it up to date.
 
 [01:50:23] Art Bell:  
-All right. Good. We've got lots of calls here. First time caller line, you're on the air with Doctor Jacobs. Where are you, please?
+All right. Good. We've got lots of calls here. First-time caller line, you're on the air with Doctor Jacobs. Where are you, please?
 
 [01:50:30] Caller 3:  
 Are you talking to me?
@@ -1394,7 +1394,7 @@ Well, I absolutely appreciate your call. Stay in touch. If anything else happens
 Okay, thank you.
 
 [02:16:09] Art Bell:  
-All right, thank you, and take care. I guess I'm beginning to see what the professor was talking about. It's occurring. What are we going to do about it? What can we do about it? If it's from a civilization that far ahead of us technologically, and socially, and intellectually, then it is as magic to us, huh? Magic or religion or whatever name you want to lay on it. Kind of a helpless, annoying feeling, isn't it? First time caller line, you're on the air. Hello.
+All right, thank you, and take care. I guess I'm beginning to see what the professor was talking about. It's occurring. What are we going to do about it? What can we do about it? If it's from a civilization that far ahead of us technologically, and socially, and intellectually, then it is as magic to us, huh? Magic or religion or whatever name you want to lay on it. Kind of a helpless, annoying feeling, isn't it? First-time caller line, you're on the air. Hello.
 
 [02:16:57] Caller 7 (Joe):  
 Hello.
@@ -2057,7 +2057,7 @@ All right. Well, listen. I think.
 Well, the thing is, though, is that the grays, you know, I think they're hybriding because they need that capacity to love to make the shift. Because if you're not in the vibration of love, and you're with that. If you don't know that, it won't. You won't. You won't make the shift, because it's a really fast vibration. It's got a really fast wave, as opposed to fear, which has a really slow one. So the really fast wave lock it like activates all the codons, all the amino acids, everything to make us the highest potential human being we can be. So we can join, you know, our star brothers and sisters.
 
 [02:44:46] Art Bell:  
-All right. Well, there we have it again. Our star brothers and sisters. Now, as you listen to people who have been abducted, and we've had a whole string of them here in this hour, what is what's a commonality? The commonality seems to be that everybody feels it's a good thing. It's a good thing. Our brothers, our space brothers, are going to help us. They're here to help us rise to the next human level and all the rest of it. That's what the individual experience seems to be, or that's how it's been rationalized by the individual. But the serious college professor, who's been researching this now for 35 years, has a very different answer, and he has an answer for why you're all feeling the way you are. That it's a good thing that these are our space brothers and sisters. Well, maybe it's just not that way. I understand that they might want us to think that. I understand that you might want to rationalize that because to believe the other is pretty much a horror, right? Even if we can't do anything about it, it's a horror. First time caller line, you're on the air.
+All right. Well, there we have it again. Our star brothers and sisters. Now, as you listen to people who have been abducted, and we've had a whole string of them here in this hour, what is what's a commonality? The commonality seems to be that everybody feels it's a good thing. It's a good thing. Our brothers, our space brothers, are going to help us. They're here to help us rise to the next human level and all the rest of it. That's what the individual experience seems to be, or that's how it's been rationalized by the individual. But the serious college professor, who's been researching this now for 35 years, has a very different answer, and he has an answer for why you're all feeling the way you are. That it's a good thing that these are our space brothers and sisters. Well, maybe it's just not that way. I understand that they might want us to think that. I understand that you might want to rationalize that because to believe the other is pretty much a horror, right? Even if we can't do anything about it, it's a horror. First-time caller line, you're on the air.
 
 [02:46:14] Caller 14 (Todd):  
 Hey, Art, how you doing?

@@ -1129,7 +1129,7 @@ I do a lot of air travel. I have been to Europe any number of times, to Asia any
 Well, precisely, and indeed it happens all the time. The airlines do serve as an amplifier of outbreaks nowadays, and outbreaks can occur, and then all of a sudden they'll pop up in another city because someone came along on an airline. That's the way it works.
 
 [02:08:18] Art Bell:  
-All right, back to the lines. Lots of people. First time caller line, you're on the air with Richard Preston. Where are you, please?
+All right, back to the lines. Lots of people. First-time caller line, you're on the air with Richard Preston. Where are you, please?
 
 [02:08:25] Caller 4 (Tony):  
 I'm in Santa Cruz, California.
@@ -1333,7 +1333,7 @@ It's hard, I know, and you just wait till tomorrow. All right, here's a question
 Well, the Ebola virus can live. Experimenters in the U.S. Army, a guy that I was talking to said that he took Ebola virus, he put it in clean water at room temperature, and he left it on a tabletop for about 10 days. At the end of that time period, he took it and he was able to infect cells with it. It was alive and well after sitting in water for 10 days. These were little tiny Ebola virus particles just floating around in the water. Most viruses would die under such conditions. Ebola virus is a very tough, hardy virus, and so you can catch Ebola virus from a dead body. That's easy.
 
 [02:26:00] Art Bell:  
-Okay. First time caller line. You're on the air with Richard Preston. Hello.
+Okay. First-time caller line. You're on the air with Richard Preston. Hello.
 
 [02:26:05] Caller 8:  
 Hi. I'm calling from Grande Prairie, Alberta, Canada.
@@ -1492,7 +1492,7 @@ Well, that that was where my question was going. If there was an outbreak somewh
 Well, from real life experience, especially from reporting on the events that occurred with The Hot Zone, and also my sources in the FBI and The Cobra Event are telling me that in a low grade kind of invisible bioterror event, if there was a release of a military virus into a human population or something like anthrax, the initial knee jerk reaction would be to say, "Holy moly, we better not tell anybody about this because it's just going to start a panic and more people are going to die." So there would be, and this is the basic scenario of the Cobra event that the secret bioterror unit, which really exists at Quantico, would be brought in, and these people would go to work with their forensic tools and their little machines and everything, studying the cases, kind of like it's a little bit like The X-Files, I guess, to try to figure out quickly what the source of this outbreak is, to try to stop it quietly before the entire public finds out and has a massive freakout.
 
 [02:35:02] Art Bell:  
-Exactly. First time caller line, you're on the air with Richard Preston. Where are you, please?
+Exactly. First-time caller line, you're on the air with Richard Preston. Where are you, please?
 
 [02:35:08] Caller 12 (Dan):  
 This is Dan. I'm in Virginia, not too far from Reston, and I know the labs that you're talking about. The thing I wanted to bring up is that there's a possibility that you can use essential oils help protect against viruses and things. If you go back and look in the Bible, when the plague happened, they used lamb's blood, but there was essential oils mixed in with it, like frankincense and myrrh. And then there's a reference to it when the plague happened. There were the grave robbers who actually robbed the bodies, but they never caught the plague. And the reason why is is they were using essential oils, you know, to put on their body to protect them. All right. Well, is there?
@@ -1675,7 +1675,7 @@ I know. I know, and we'll play some of them tomorrow night. But there is new mat
 Yeah. Are you going to have those on tomorrow night?
 
 [02:47:17] Art Bell:  
-Ah, yes. Again, yes. To answer your question, yes, yes, yes, yes. We will do the best of tomorrow night. Reverse speech is a very. Plus, there is a lot that's happened to David, and we'll talk about that as well. So, yes, tomorrow night. First time caller line, you're on the air. Hello. Hello there.
+Ah, yes. Again, yes. To answer your question, yes, yes, yes, yes. We will do the best of tomorrow night. Reverse speech is a very. Plus, there is a lot that's happened to David, and we'll talk about that as well. So, yes, tomorrow night. First-time caller line, you're on the air. Hello. Hello there.
 
 [02:47:39] Caller 16:  
 Yeah, Art.
@@ -2026,7 +2026,7 @@ I'd start seeing visions here in my studio, you know.
 Well, then maybe you'd have Gordon Michael Scali, and not the two of you could talk to the public.
 
 [03:05:37] Art Bell:  
-Away with you! Yes, I look. I don't deny that fasting is probably a very good thing for you, but you know, trying to do something like that while you're on the air-that'd work. First time caller line, you're on the air. Hello. Digestive difficulties. We used to have a sponsor for that, but they went off the air. Maybe we ought to try to get them back. Sad. You can imagine that guy going through that 24 hours a day. Be hard to live with, huh? Wildcard line, you're on the air. Hello.
+Away with you! Yes, I look. I don't deny that fasting is probably a very good thing for you, but you know, trying to do something like that while you're on the air-that'd work. First-time caller line, you're on the air. Hello. Digestive difficulties. We used to have a sponsor for that, but they went off the air. Maybe we ought to try to get them back. Sad. You can imagine that guy going through that 24 hours a day. Be hard to live with, huh? Wildcard line, you're on the air. Hello.
 
 [03:06:15] Caller 23 (Rittmeister Gerhard):  
 Well, that's easy to follow.
@@ -2134,7 +2134,7 @@ Sure.
 On the hunter virus thing, I subscribed to a couple of newspapers and, like, on subjects like you talk about on your show. And point was raised a few years ago when that broke out out in the desert that there was possibility that the government had, in fact, engineered on that hanta virus, and that it was in some storage pits that were out there in the desert. And one of two things either happened: those rodents either got in there and dragged it out and mutated it, or they simply dragged it out in the form that it was engineered to. And as a consequence, it broke out on the reservations out there.
 
 [03:12:33] Art Bell:  
-You're, I'm sure, exactly right. We always have been, thank you, very inventive about the ways that we kill each other. And I'm sure that we've been using germs, as we can, viruses and bacteria, to kill for as long as we've realized we could do it. How many of you out there hold up your hands? Think we will make it from a Type Zero to a Type One civilization? I don't see any hands. First time caller line, you're on the air. Hello.
+You're, I'm sure, exactly right. We always have been, thank you, very inventive about the ways that we kill each other. And I'm sure that we've been using germs, as we can, viruses and bacteria, to kill for as long as we've realized we could do it. How many of you out there hold up your hands? Think we will make it from a Type Zero to a Type One civilization? I don't see any hands. First-time caller line, you're on the air. Hello.
 
 [03:13:09] Caller 25 (Todd):  
 Hi, Art.

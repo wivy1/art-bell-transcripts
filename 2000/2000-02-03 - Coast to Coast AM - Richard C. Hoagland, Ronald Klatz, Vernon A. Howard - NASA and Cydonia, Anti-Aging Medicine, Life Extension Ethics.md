@@ -5,7 +5,7 @@
 **Topics:** NASA and Cydonia, Anti-Aging Medicine, Life Extension Ethics
 
 [00:00:28] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, and welcome to another edition, the best in talk radio, late night talk radio from coast to coast and well beyond the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This, in fact, is Coast to Coast AM, and I'm Art Bell. Coming up in a moment is Richard C. Hoagland, and for a variety of very good reasons, we're going to do an hour with Richard. You know, there's a new movie coming out, Mission to Mars, and there's quite a story involved with that. And of course, Richard and NASA, and we're going to get Richard to comment on what's going on with CAUS and Peter Gersten and Court on Monday, and it's just it's getting pretty wild out there. So, all of that coming up in a moment. For the moment, stay right where you are. Don't budge. All right, coming up in just a moment, Richard C. Hoagland. Now, as many of you know, whatever you may think of Richard, one way or the other, he has been years and years, a decade deep into Cydonia and Mars. There is a movie coming up called Mission to Mars. It's a big budget, big time, no doubt. I've heard really downtown movie. Matter of fact, the producers of that movie have contacted me to do something here on the air, and it seems logical, and no doubt I will end up doing that. 
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, and welcome to another edition, the best in talk radio, late-night talk radio from coast to coast and well beyond the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This, in fact, is Coast to Coast AM, and I'm Art Bell. Coming up in a moment is Richard C. Hoagland, and for a variety of very good reasons, we're going to do an hour with Richard. You know, there's a new movie coming out, Mission to Mars, and there's quite a story involved with that. And of course, Richard and NASA, and we're going to get Richard to comment on what's going on with CAUS and Peter Gersten and Court on Monday, and it's just it's getting pretty wild out there. So, all of that coming up in a moment. For the moment, stay right where you are. Don't budge. All right, coming up in just a moment, Richard C. Hoagland. Now, as many of you know, whatever you may think of Richard, one way or the other, he has been years and years, a decade deep into Cydonia and Mars. There is a movie coming up called Mission to Mars. It's a big budget, big time, no doubt. I've heard really downtown movie. Matter of fact, the producers of that movie have contacted me to do something here on the air, and it seems logical, and no doubt I will end up doing that. 
 
 But I got this fax last night from Peter in Milwaukee, and so let me read you in part what he said. Art, last night I wrote you a fax griping about the Mission to Mars website. All movies these days, of course, have websites, and it's a list of Mars sites all belonging to NASA that completely ignored the one site, especially that should be there, Richard C. Hoagland's Enterprise mission, since he more than anyone else has popularized the Cydonia area of Mars, which happens to be the theme of the movie. Well, guess what? It gets worse. This morning, I went back to the site and found once you access Flash or no Flash, whatever that means, after you scroll down, three sites prominently displayed. They are the Planetary Society, the National Space Society, and the Mars Polar Lander site. 
 
@@ -1498,7 +1498,7 @@ You know this group, right? It's ABBA. We were talking about ABBA last night. Do
 Yes. I know you're here, Art, but if that fellow who offered ABBA the billion is still is listening, I'll get them back to the way they were for half that.
 
 [02:05:57] Art Bell:  
-Yes, that's so. That points out exactly what we're talking about. First time caller line, you're on the air with Doctor Klatz and Howard. Hello.
+Yes, that's so. That points out exactly what we're talking about. First-time caller line, you're on the air with Doctor Klatz and Howard. Hello.
 
 [02:06:06] Caller 1 (Marty):  
 Hi, my name's Marty. I'm calling from Point Pleasant, New Jersey.
@@ -2161,7 +2161,7 @@ Sure,
 The, the, the risks. Now, admittedly, these people were engaged in creating imaginative works of art, but they were struggling with these issues. It's the earthly dream. That's it's different from the dream of immortality. But anybody interested in literature or read stories like Virginia Woolf's Orlando will know that these are the issues that these people have been dealing with. So they're in the woodwork. They're in the literature, and I think as the public becomes more and more aware, practically speaking, that I think the ethical social issues, even as they emerge out of literature and art, will come to the forefront.
 
 [03:06:52] Art Bell:  
-All right, first time caller line. You're on the air with Doctors Klatz and Howard. Hi there.
+All right, first-time caller line. You're on the air with Doctors Klatz and Howard. Hi there.
 
 [03:06:59] Caller 6 (Joel):  
 Hi, this is Joel in beautiful Orange County, California.
@@ -2323,7 +2323,7 @@ I don't really know much about them. I couldn't comment.
 Okay. Well, thank you very much.
 
 [03:14:41] Art Bell:  
-All right, dear. Thank you for the call and take care. First time caller line, you're on the air with Dr. Howard and Dr. Klatz. Hello.
+All right, dear. Thank you for the call and take care. First-time caller line, you're on the air with Dr. Howard and Dr. Klatz. Hello.
 
 [03:14:49] Caller 9:  
 Hello.

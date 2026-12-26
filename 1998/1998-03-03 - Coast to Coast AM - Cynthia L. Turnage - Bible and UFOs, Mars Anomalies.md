@@ -1073,7 +1073,7 @@ Right.
 If we know a huge earthquake's going to hit in Tokyo. We can mass evacuate people in that during that time. If we know we're a an asteroid is going to strike, we can try to break it apart with our particle beam weapons. You know our Star Wars defense system. The whole thing was designed to help us to save us. I think it's absolutely phenomenal. There's no other book on Earth that's coded this way, and I've got the computer code. I know the thing is real.
 
 [00:58:09] Art Bell:  
-All right. There would have been a million places during this interview so far that I could have stopped you, and pressed you for details. But what I'm going to do is let the audience do it instead. And I'm sure each person will pick up on something different. The one thing I would ask the audience is: yes, this is controversial, but be polite. Press Cynthia if you like, but please be polite when you do it. Otherwise, I'll blow you out of here like a bad wind. First time caller line, you're on the air with Cynthia Turnage. Hello.
+All right. There would have been a million places during this interview so far that I could have stopped you, and pressed you for details. But what I'm going to do is let the audience do it instead. And I'm sure each person will pick up on something different. The one thing I would ask the audience is: yes, this is controversial, but be polite. Press Cynthia if you like, but please be polite when you do it. Otherwise, I'll blow you out of here like a bad wind. First-time caller line, you're on the air with Cynthia Turnage. Hello.
 
 [00:58:42] Caller 1 (Laura):  
 Hi.
@@ -1433,7 +1433,7 @@ And that might give somebody some indication of how high.
 Well, plus there's tidal waves that occur during that pole shift. If you read the Atrahasis, it describes in there flooding, terrible rain, a dark cloud, the earth's gone crazy. You know, if you read that book, 5/5/2000 Ice, he gives another excellent description of what happens. It's pretty much catastrophic all over the earth. Maybe some of the highest mountains people managed to survive on those, but that's all I know about that.
 
 [01:13:41] Art Bell:  
-All right, first time caller line, you're on the air with Cynthia Turnage. Good morning.
+All right, first-time caller line, you're on the air with Cynthia Turnage. Good morning.
 
 [01:13:45] Cynthia L. Turnage:  
 Good morning.
@@ -1874,7 +1874,7 @@ But you do know.
 Oh yeah. Absolutely. People that are being abducted, they're in communication.
 
 [01:36:20] Art Bell:  
-I understand. It's obvious. Okay. West of the Rockies, you're on the air with Cynthia Turnage. Hello. Are you there? Going once, going twice. Go on. First time caller line, you're on the air with Cynthia Turnage.
+I understand. It's obvious. Okay. West of the Rockies, you're on the air with Cynthia Turnage. Hello. Are you there? Going once, going twice. Go on. First-time caller line, you're on the air with Cynthia Turnage.
 
 [01:36:34] Caller 14 (Jamie):  
 Hi, this is Jamie. I'm calling from Santa Monica, California.
@@ -2192,7 +2192,7 @@ No, absolutely.
 Other researchers haven't noticed this, okay? Because they don't know anything about the Mesopotamian religion. But the Mesopotamian priest, when they wanted to contact the deities, would draw a magical circle and stand in the middle of it. That's how they contacted their deities. And it just seemed odd to me that the first formations that appeared were circles, and it was as though these Mesopotamian deities were saying to us, "Okay, now we're ready to talk to you. Get in the circle." And if we think about where they started to appear in 1976, to really proliferate. I mean, I'm not going to say they haven't ever appeared before that time, but they really began to proliferate in 1976 in England. England is one of the last remaining monarchies on earth, and the Mesopotamian texts state that kingship was lowered from heaven. So, wouldn't these Nibirians go to a place that they consider legal to begin their dialogue with mankind? And I believe that those are transmissions from that serpent faction to mankind.
 
 [01:50:44] Art Bell:  
-I see. That could absolutely be so. All right. Here we go. First time caller line. You're on the air with Cynthia Turnage. Hi.
+I see. That could absolutely be so. All right. Here we go. First-time caller line. You're on the air with Cynthia Turnage. Hi.
 
 [01:50:54] Caller 20:  
 Yeah. Hi. This is Art Bell?

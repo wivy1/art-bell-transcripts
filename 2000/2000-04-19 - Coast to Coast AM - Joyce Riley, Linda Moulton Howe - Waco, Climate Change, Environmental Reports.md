@@ -810,7 +810,7 @@ Well, the only absolute constant in life is change. But as you point out, hopefu
 Yeah.
 
 [02:27:30] Art Bell:  
-That's what counts for me. It means a lot to me. First time caller line, you're on the air with Linda Moulton Howe.
+That's what counts for me. It means a lot to me. First-time caller line, you're on the air with Linda Moulton Howe.
 
 [02:27:35] Caller 8 (Mark):  
 Hi. Hey, Linda, hi, Art.
@@ -936,7 +936,7 @@ Ah, and what's going on in a lot of places. I mean, there is a lot of you know y
 They would support the publication of this journal.
 
 [02:36:57] Art Bell:  
-Precisely. All right, let's move. First time caller line. You're on the air with Linda Moulton Howe.
+Precisely. All right, let's move. First-time caller line. You're on the air with Linda Moulton Howe.
 
 [02:37:02] Caller 10 (Roberta):  
 Hi. Hi, it's Roberta. I live in Twain Harte, California.

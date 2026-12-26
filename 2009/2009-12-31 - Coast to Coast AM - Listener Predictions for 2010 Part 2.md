@@ -466,7 +466,7 @@ Hi, Art.
 Hello.
 
 [00:34:19] Caller 10 (Jennifer):  
-That was good talking to you. Long time fan.
+That was good talking to you. Long-time fan.
 
 [00:34:25] Art Bell:  
 What is your first name, and where be you?
@@ -1690,7 +1690,7 @@ And so,
 What is causing this? Can you tell me that?
 
 [01:53:47] Caller 37 (Daniel):  
-Yeah, I'm going to get to that in a second. So I look outside and it's utter chaos. And then I go to call my mother, who lives in Pennsylvania. She lives in a pretty secluded area in Pennsylvania, so I want to get out of Dodge and head over to her place. So I call her, but the long distance lines are already down. So it's already started. Luckily, my TV still works, and I could put on the news. And I put on the news, and now this may sound like a joke, but it's not. So please bear with me. But on the news, under the breaking news caption, stuff is just scrolling by like crazy. Breaking news! Breaking news! Breaking news! And then, and they're interviewing Howard Stern on the news. And Howard Stern says that the chaos came from a blast away.
+Yeah, I'm going to get to that in a second. So I look outside and it's utter chaos. And then I go to call my mother, who lives in Pennsylvania. She lives in a pretty secluded area in Pennsylvania, so I want to get out of Dodge and head over to her place. So I call her, but the long-distance lines are already down. So it's already started. Luckily, my TV still works, and I could put on the news. And I put on the news, and now this may sound like a joke, but it's not. So please bear with me. But on the news, under the breaking news caption, stuff is just scrolling by like crazy. Breaking news! Breaking news! Breaking news! And then, and they're interviewing Howard Stern on the news. And Howard Stern says that the chaos came from a blast away.
 
 [01:54:41] Art Bell:  
 Came from what? Oh, a blast! But yeah, he's gone. Somebody at the network did me a favor, but I got it, and I'm not recording it. 92 coming up after the break from Manila. I'm Art Bell. We own the night.

@@ -1157,7 +1157,7 @@ And I've been getting a lot of email and a lot of messages from England, and we 
 Right?
 
 [01:38:16] Art Bell:  
-And of course, we have a live toll free line for them, so it would really be an adventure in radio, wouldn't it, to get on the air in Britain?
+And of course, we have a live toll-free line for them, so it would really be an adventure in radio, wouldn't it, to get on the air in Britain?
 
 [01:38:25] Caller 10 (Tim):  
 Oh, it would be wonderful. Yeah, wonderful, especially if you know if it was beside something other than the internet. But anyway, I want to remind folks we've got chapters in Phoenix, Portland, Houston, Santa Fe, Oakland, San Francisco, Los Angeles, Las Vegas, Sarasota, San Antonio, Austin, and in Denver. Eleven total, with three or four more on the way very soon.

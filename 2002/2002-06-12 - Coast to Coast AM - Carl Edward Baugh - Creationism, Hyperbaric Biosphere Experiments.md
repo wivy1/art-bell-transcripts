@@ -328,7 +328,7 @@ Very good, sir. You're exactly right. Now, if you could be invisible at will and
 No, I agree.
 
 [00:36:34] Art Bell:  
-All right, thanks for the call. Okay, take care. Yeah. Being able to fly, oh my, would I love to be able to fly? I've always wanted to. I keep talking about an ultralight aircraft. I would love to get an ultralight aircraft, and I can afford to, but nobody will let me. Wife veto power, you know, and all that sort of stuff. We've had some discussions. Hello there, on the first time caller line, you're on the air. Hello. Hello. Yes, you're on the air, sir. Bingo, your time.
+All right, thanks for the call. Okay, take care. Yeah. Being able to fly, oh my, would I love to be able to fly? I've always wanted to. I keep talking about an ultralight aircraft. I would love to get an ultralight aircraft, and I can afford to, but nobody will let me. Wife veto power, you know, and all that sort of stuff. We've had some discussions. Hello there, on the first-time caller line, you're on the air. Hello. Hello. Yes, you're on the air, sir. Bingo, your time.
 
 [00:37:12] Caller 6 (Morris):  
 This is Morris from Utah.
@@ -1826,7 +1826,7 @@ I'll tell you. You take care, and thanks for the endorsement.
 She was very gracious. I didn't invite that plug, but I appreciate her calling.
 
 [02:42:52] Art Bell:  
-Oh, absolutely! First time caller line. You're on the air with Doctor Baugh. Hello.
+Oh, absolutely! First-time caller line. You're on the air with Doctor Baugh. Hello.
 
 [02:42:56] Caller 15 (Matthew):  
 Hello.

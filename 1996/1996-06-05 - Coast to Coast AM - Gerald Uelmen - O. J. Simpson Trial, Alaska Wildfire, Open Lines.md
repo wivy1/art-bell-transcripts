@@ -864,7 +864,7 @@ Good morning, sir. Where are you?
 Reno.
 
 [01:36:09] Art Bell:  
-Reno. We're holding this line, sir, open for Alaska, but I appreciate the call. Until about the bottom of the hour, we're holding the west of the Rockies toll free line open for the state of Alaska, particularly in the fire affected areas. It's a it's a horrible thing going on up there right now.
+Reno. We're holding this line, sir, open for Alaska, but I appreciate the call. Until about the bottom of the hour, we're holding the west of the Rockies toll-free line open for the state of Alaska, particularly in the fire affected areas. It's a it's a horrible thing going on up there right now.
 
 [01:36:54] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -2733,7 +2733,7 @@ Money is- their office? Their office?
 Yes.
 
 [03:00:15] Art Bell:  
-We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long distance call costs money, right?
+We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long-distance call costs money, right?
 
 [03:00:29] Caller 42:  
 Right.

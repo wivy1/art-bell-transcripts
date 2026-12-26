@@ -368,7 +368,7 @@ I know.
 You know, I saw an ape. I was, no, I was in my early twenties. I saw an ape. She noticed that I was looking at her and her child, and she looked. It must have been a newborn baby because she did it just the way a human would do it. And I'm like, if anybody can tell me how you can convince these people in the dark ages, hey, yes, every living thing has a soul. You know, I'd like to know where I can do that. You know,
 
 [00:50:53] Art Bell:  
-Well, the answer is you're not going to do that. They're off burning books, Harry Potter books, and other stuff, and they're calling it satanic, and you know, and the religions don't want a thing to do with any proof that there might be a soul separate to the body. I just, so you know, I mean, what are you going to prove to those people? Nothing at all, and that shows you how far away I am from understanding this aspect of Christian fundamentalism. I don't get it. I absolutely straight on don't get it. If science is closing in on proving what they believe, why would they be upset by that? That doesn't make sense. On the first time caller line, you are on the air. Hello.
+Well, the answer is you're not going to do that. They're off burning books, Harry Potter books, and other stuff, and they're calling it satanic, and you know, and the religions don't want a thing to do with any proof that there might be a soul separate to the body. I just, so you know, I mean, what are you going to prove to those people? Nothing at all, and that shows you how far away I am from understanding this aspect of Christian fundamentalism. I don't get it. I absolutely straight on don't get it. If science is closing in on proving what they believe, why would they be upset by that? That doesn't make sense. On the first-time caller line, you are on the air. Hello.
 
 [00:51:45] Caller 2 (Squirrel):  
 Art. Art. Art.
@@ -410,7 +410,7 @@ Oh yes.
 It's life after death, Art.
 
 [00:52:19] Art Bell:  
-It will have to be for you because this is phone death. You see, the first time caller line is is for exactly that and only that is for first-time callers, only, and you can only be a first-time caller one time, ever. So if you are a first-time caller, use that line. Otherwise, use any of the others. First-time caller line is area code 775-727-1222. Put there obviously to allow people who have never called the show before an opportunity to do so without going through as much traffic. So there you are. Maybe you will get through on another line, which will be like life after death. East of the Rockies, you're on the air.
+It will have to be for you because this is phone death. You see, the first-time caller line is is for exactly that and only that is for first-time callers, only, and you can only be a first-time caller one time, ever. So if you are a first-time caller, use that line. Otherwise, use any of the others. First-time caller line is area code 775-727-1222. Put there obviously to allow people who have never called the show before an opportunity to do so without going through as much traffic. So there you are. Maybe you will get through on another line, which will be like life after death. East of the Rockies, you're on the air.
 
 [00:53:13] Caller 3 (Santiago):  
 Hello, Art.
@@ -622,7 +622,7 @@ Oh, there's no question about it. Thank you very much, sir. Well, listen. Number
 
 And as far as the ghost is concerned, you know I know there are a lot of people Friday night, Saturday morning that are not would not have been here. For example, last night. Let's see if I can crash this part of the website, huh? One of the best ghost photographs that I have ever seen in my years of doing this is on my website, and it went up last night under the What's New. As you go to `artbell.com` on the left-hand side under What's New, there's something entitled "Parking Garage Ghost in Japan." It's from some sort of Japanese broadcast. It was obviously broadcast in Japan somewhere, and it's a real video file. And what you will see, well, I've been getting emails all day long, not fast blast because they appear to be quite broken at the moment. But if you'll go take a look at this parking garage ghost, and you've got to watch this, absolutely have to watch it several times, not just once. You'll see an apparition, not fully involved, not fully physical. Walk behind a concrete pillar, along the wall, behind a car, and then walk right through the wall. I mean, this is motion video, folks. This is a security camera, you know, in a parking garage in Japan. No wonder they ran it. It's the damnedest thing you've ever seen. So, get to my website, take a look at this, and let me know what you think. So do I think there are ghosts? Why? As a matter of fact, yes, I do. I sure do. So what you're seeing, sir, is not a shock to me. You know, it just occurred to me that guy said he didn't believe in the devil. I should have asked him if he believed in God. I wonder if he just believes in the good guy and believes there's no bad guy. Oh, what a surprise he could have, huh?
 
-So anyway, the question is, what would you do if you were the devil? You were the devil. What would you do? How would you go about disrupting things and causing strife and death and starvation and all the things that people think he's responsible for? On my first time caller line, you are on the air. Hello. Hello.
+So anyway, the question is, what would you do if you were the devil? You were the devil. What would you do? How would you go about disrupting things and causing strife and death and starvation and all the things that people think he's responsible for? On my first-time caller line, you are on the air. Hello. Hello.
 
 [01:07:31] Caller 5:  
 Am I on the air?
@@ -940,7 +940,7 @@ Well.
 Okay.
 
 [01:28:20] Art Bell:  
-All right, but here's what my problem is. If it accelerated and went into position in front of the last plane in the line and planes line up. You see them all lined up, either taking off or landing. Then the logical presumption would be, despite the fact that the light maintained its brightness through the turn, that an air controller put it in that spot. That's what they do; is they line them up. Now, if it was some sort of UFO, then you know it just got into the landing pattern, and I'm sure some pilot had quite a sight. But I would doubt that was the case. I would say it was much more likely that was an airliner, but that's just a guess. First time caller line, you're on the air. Hello. West of the Rockies, you're on the air. Are you going to speak?
+All right, but here's what my problem is. If it accelerated and went into position in front of the last plane in the line and planes line up. You see them all lined up, either taking off or landing. Then the logical presumption would be, despite the fact that the light maintained its brightness through the turn, that an air controller put it in that spot. That's what they do; is they line them up. Now, if it was some sort of UFO, then you know it just got into the landing pattern, and I'm sure some pilot had quite a sight. But I would doubt that was the case. I would say it was much more likely that was an airliner, but that's just a guess. First-time caller line, you're on the air. Hello. West of the Rockies, you're on the air. Are you going to speak?
 
 [01:29:19] Caller 10 (Deborah):  
 Art.
@@ -1048,7 +1048,7 @@ Well, Mister, you're good humored. Thank you. Thank you very much.
 Yes, we do believe in that.
 
 [01:32:07] Art Bell:  
-Bye. Bye. Bye. Bye. Indeed. I guess she was serious, a satanic feminist. You know, there's a lot of people who say, "Well, they're all satanic." That was an interesting call. Now, if there are any other satanic feminists out there to confirm what this lady laughed her way through, be sure and try and get through tonight on one of the lines. As the general question persists, what would you do if you were the devil? First time caller line, you are on the air. Hello.
+Bye. Bye. Bye. Bye. Indeed. I guess she was serious, a satanic feminist. You know, there's a lot of people who say, "Well, they're all satanic." That was an interesting call. Now, if there are any other satanic feminists out there to confirm what this lady laughed her way through, be sure and try and get through tonight on one of the lines. As the general question persists, what would you do if you were the devil? First-time caller line, you are on the air. Hello.
 
 [01:32:51] Caller 11 (Paul Reddy):  
 Yeah, Art.
@@ -1174,7 +1174,7 @@ So in other words, you think the devil is really he's on the right career track 
 Uh huh. Because it's the career that he's chosen for himself.
 
 [01:38:55] Art Bell:  
-Well, that's a good. It's a good point. Thank you. He wouldn't change a thing. She would just continue. She'd fill the seat and just you know keep the same devilish direction going that's going right now because it's working. She has point. First time caller line. You are on the air. Hello.
+Well, that's a good. It's a good point. Thank you. He wouldn't change a thing. She would just continue. She'd fill the seat and just you know keep the same devilish direction going that's going right now because it's working. She has point. First-time caller line. You are on the air. Hello.
 
 [01:39:16] Caller 15 (Dave):  
 Hi, it's Dave from Sacramento.
@@ -1564,7 +1564,7 @@ You said
 I did see aluminum. I did see red blood cells under the microscope. Yes, and the neighbors also saw.
 
 [01:54:20] Art Bell:  
-Yes, yeah. All right. Well, I appreciate it. That's pretty weird to think about, isn't it? There's been a lot of speculation about aluminum particles and experimentation with these chemtrails in an effort to cool the Earth down. That's one theory. And frankly, I like it an awful lot better than hearing about red blood cells in rain. That's probably a bad omen. Now I'm not a biologist and I'm not a scientist of any sort. But right away I know when I think about it that red blood cells in raindrops would be really bad. Somehow, really bad. First time caller line, you're on the air.
+Yes, yeah. All right. Well, I appreciate it. That's pretty weird to think about, isn't it? There's been a lot of speculation about aluminum particles and experimentation with these chemtrails in an effort to cool the Earth down. That's one theory. And frankly, I like it an awful lot better than hearing about red blood cells in rain. That's probably a bad omen. Now I'm not a biologist and I'm not a scientist of any sort. But right away I know when I think about it that red blood cells in raindrops would be really bad. Somehow, really bad. First-time caller line, you're on the air.
 
 [01:55:10] Caller 22:  
 Hey, Art.
@@ -1594,7 +1594,7 @@ Right. And a lot of people, you know, they don't. Anyway, listen, we're at a bre
 If I was the devil, I guess I would do exactly what it is prophesied that I would do, and that's come to Earth, pretend to be Jesus, and get the world to follow me.
 
 [01:56:15] Art Bell:  
-Sounds good, and I hear that's going to happen soon. And we return to the denizens of the night. First time caller line, you're on the air. Hello.
+Sounds good, and I hear that's going to happen soon. And we return to the denizens of the night. First-time caller line, you're on the air. Hello.
 
 [01:56:31] Caller 23:  
 Hi, how you doing?
@@ -1756,7 +1756,7 @@ Well, if you are, I'm probably high on your list.
 Thanks, Art. You have a good night.
 
 [02:04:30] Art Bell:  
-Yeah, you too. Take care. First time caller line, you're on the air.
+Yeah, you too. Take care. First-time caller line, you're on the air.
 
 [02:04:34] Caller 27 (Steve):  
 Well, yeah. Hi, my name's Steve.
@@ -1942,7 +1942,7 @@ I see.
 It makes me love him more.
 
 [02:13:06] Art Bell:  
-Well, he is now your familiar, right? Now you're familiar. Look it up. First time caller line. You're on the air. Hello.
+Well, he is now your familiar, right? Now you're familiar. Look it up. First-time caller line. You're on the air. Hello.
 
 [02:13:15] Caller 30:  
 Hi, Mr. Bell.
@@ -1984,7 +1984,7 @@ Mm-hmm. Okay.
 I feel that. I mean, if you look, I think like a lot of people have a tendency to think that intelligence is an endpoint in evolution. But if you look at most creatures on the Earth, the ones that have succeeded the most in evolution are insects, things like cockroaches, and I don't think that there's going to be this vast amount of extraterrestrial intelligence out there in the universe.
 
 [02:14:29] Art Bell:  
-Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I Maybe I like this sound so much? First time caller line, you're on the air. Hello. Hello. Hello. Hi. Hi. How are you?
+Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I Maybe I like this sound so much? First-time caller line, you're on the air. Hello. Hello. Hello. Hi. Hi. How are you?
 
 [02:15:45] Caller 31:  
 I'm just fine.
@@ -2224,7 +2224,7 @@ Yes.
 That's my opinion. I got open escape. Nice talking to you.
 
 [02:25:16] Art Bell:  
-Nice talking to you, and have a non-snooty day. First time caller line, you're on the air. Hello.
+Nice talking to you, and have a non-snooty day. First-time caller line, you're on the air. Hello.
 
 [02:25:23] Caller 35 (Brother Bill):  
 Hi, how are you doing, Mr. Bell?
@@ -2374,7 +2374,7 @@ I just watch CNN.
 That's a major possibility.
 
 [02:32:04] Art Bell:  
-I appreciate your call, sir. Okay, thank you very much. Take care. Gonna get in trouble. First time caller line. You're on the air. Hello.
+I appreciate your call, sir. Okay, thank you very much. Take care. Gonna get in trouble. First-time caller line. You're on the air. Hello.
 
 [02:32:13] Caller 39:  
 Yes. If I was the devil, I would be a writer.

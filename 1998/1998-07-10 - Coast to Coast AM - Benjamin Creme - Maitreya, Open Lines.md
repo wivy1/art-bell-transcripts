@@ -1853,7 +1853,7 @@ I don't know.
 Japan's going to freak, and then they're going to start selling the U.S. stuff. We're going to have financial chaos, and then this guy's going to come in, and he did sound awfully socialist to me.
 
 [02:13:41] Art Bell:  
-Yeah, spread the wealth kind of deal. So I agree. All right, thank you very much. It did sound that way, but you know, in a lot of ways, if you read the Bible and if you read about Jesus, you would have to conclude Jesus, at a bare minimum, was a socialist. Somebody called earlier and said libertarian, but actually, his own particular political philosophy would lean towards socialism, certainly. Right, sharing what there is, and that the fat rich guys would have as much chance of going to heaven as pulling the humped camel through the eye of a needle, that kind of thing. Wildcard line, you're on the air. Hello, hello, hello. Going once, going twice, going three times, gone. First time caller line, you're on the air.
+Yeah, spread the wealth kind of deal. So I agree. All right, thank you very much. It did sound that way, but you know, in a lot of ways, if you read the Bible and if you read about Jesus, you would have to conclude Jesus, at a bare minimum, was a socialist. Somebody called earlier and said libertarian, but actually, his own particular political philosophy would lean towards socialism, certainly. Right, sharing what there is, and that the fat rich guys would have as much chance of going to heaven as pulling the humped camel through the eye of a needle, that kind of thing. Wildcard line, you're on the air. Hello, hello, hello. Going once, going twice, going three times, gone. First-time caller line, you're on the air.
 
 [02:14:39] Caller 20 (Casey):  
 Hi, this is Casey calling from Colorado Springs. KVOR Hot Talk 1300.
@@ -2822,7 +2822,7 @@ I see. Well, if you do a search and you're looking for specific phrases in somet
 Oh yeah, well.
 
 [02:57:15] Art Bell:  
-In other words, why not just say it? Yeah. Yeah. Thanks for the call. Why not just say it? Thou shalt not kill. It's very clear. Why would God put predictions about when presidents are going to be killed in a code that would have to be deciphered by a computer into the Bible? That part bothers me a little bit, but I'm open to the possibility that it is scientifically verifiable. Believe me, I'm open. First time caller line, you're on the air.
+In other words, why not just say it? Yeah. Yeah. Thanks for the call. Why not just say it? Thou shalt not kill. It's very clear. Why would God put predictions about when presidents are going to be killed in a code that would have to be deciphered by a computer into the Bible? That part bothers me a little bit, but I'm open to the possibility that it is scientifically verifiable. Believe me, I'm open. First-time caller line, you're on the air.
 
 [02:57:55] Caller 30 (Jeffrey):  
 Oh, hi, Art. It's a real pleasure to get a hold of you.
@@ -2927,7 +2927,7 @@ Quite interesting stuff. Yeah, I've got.
 I wonder if I'd be on that list. They would have to take over broadcasting, right? Lord, I hope not. You're providing an incredible service here. Listen, can you hold during the break? Please. Okay, stand by. We'll be right back. From the High Desert, this is Coast to Coast AM.
 
 [03:03:02] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First time caller line, you're back on the air.
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Well, all right, from Terence the following: "Art, the eye of the needle is a place, a narrow passage where a camel can get through and barely get through loaded. Hence, a rich man like yourself, quite a presumption on your part, I must add, can get to heaven, but it's a rough passage." Thanks, Terence. Who says I'm rich? Besides, what is rich? Really not rich. First-time caller line, you're back on the air.
 
 [03:03:49] Caller 30 (Jeffrey):  
 Hi. Hi, hi there. Well, looks like I made it through the break. That's good. I'm from the U.S.
@@ -3245,7 +3245,7 @@ It's not over until the guy in the great beard says so.
 Whatever it is, it's we're in the middle of it.
 
 [03:17:07] Art Bell:  
-Well, with that, I certainly agree. Thank you. We are in the middle of it, to be sure. We're in the middle of something. We're in the middle of something that is coming and coming now rapidly. I believe that with every fiber of my being. Not necessarily the end of the world. I'm not an end of the worlder, because the world is going to go on. However, whether we continue to walk upon it and twirl upon it, that's a different question entirely. West of the Rockies, you're a dial tone. You're boring. First time caller line. You're on the air. Hi. Going once. Going twice. Gone. Wildcard line. You're on the air. Good morning.
+Well, with that, I certainly agree. Thank you. We are in the middle of it, to be sure. We're in the middle of something. We're in the middle of something that is coming and coming now rapidly. I believe that with every fiber of my being. Not necessarily the end of the world. I'm not an end of the worlder, because the world is going to go on. However, whether we continue to walk upon it and twirl upon it, that's a different question entirely. West of the Rockies, you're a dial tone. You're boring. First-time caller line. You're on the air. Hi. Going once. Going twice. Gone. Wildcard line. You're on the air. Good morning.
 
 [03:17:50] Caller 35 (Jeff):  
 Hey, Art, how you doing?

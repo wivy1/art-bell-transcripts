@@ -2776,7 +2776,7 @@ Oh, let me catch my breath here.
 Took your breath away, huh?
 
 [02:10:05] Caller 35:  
-Ah, did it. I'm a first time caller. Like I said, I've only found out about your show about three weeks ago.
+Ah, did it. I'm a first-time caller. Like I said, I've only found out about your show about three weeks ago.
 
 [02:10:11] Art Bell:  
 Mm-hmm.
@@ -4234,10 +4234,10 @@ Oh, you're not supposed to be on twice.
 I'm sorry, but this is, you know.
 
 [02:51:23] Art Bell:  
-All right, well, all right. I've got to get off the line. You're not supposed to call twice. Think of all the people trying to get through. But if your message nevertheless made it through, so look at your Windows 95 screen and see if you all see a face there. It'd be there, right? First time caller line, you're on the air. Hello.
+All right, well, all right. I've got to get off the line. You're not supposed to call twice. Think of all the people trying to get through. But if your message nevertheless made it through, so look at your Windows 95 screen and see if you all see a face there. It'd be there, right? First-time caller line, you're on the air. Hello.
 
 [02:51:47] Caller 47:  
-This is first time caller line.
+This is first-time caller line.
 
 [02:51:49] Art Bell:  
 Well, I'm sorry. No, that's of course that's incorrect. Where's my head? Now you're on.

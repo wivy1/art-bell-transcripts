@@ -2108,7 +2108,7 @@ I understand.
 Because of that gap, there's going to be a constant pull.
 
 [02:09:25] Art Bell:  
-No, I understand. It's sure there is, but and I appreciate your call, and you follow up with me with email, and I'm glad to look at it. And there may be an aspect of it I don't understand, but it just seems to me that the barometric pressure difference for 1500 feet, you know, unless there's some process that is ongoing from that, which you seem to be suggesting that that accounts for more than just a pressure difference, I don't see. It's not exactly Niagara Falls, you know. So, I'd have to see it, and I'd have to know more. Send me email. Well, my email address is Art Bell, A R T B E L L at mindspring dot com. That's Art Bell at mindspring dot com, or Art Bell at aol dot com will work as well. First time caller line, you're on the air. Hello.
+No, I understand. It's sure there is, but and I appreciate your call, and you follow up with me with email, and I'm glad to look at it. And there may be an aspect of it I don't understand, but it just seems to me that the barometric pressure difference for 1500 feet, you know, unless there's some process that is ongoing from that, which you seem to be suggesting that that accounts for more than just a pressure difference, I don't see. It's not exactly Niagara Falls, you know. So, I'd have to see it, and I'd have to know more. Send me email. Well, my email address is Art Bell, A R T B E L L at mindspring dot com. That's Art Bell at mindspring dot com, or Art Bell at aol dot com will work as well. First-time caller line, you're on the air. Hello.
 
 [02:10:12] Caller 19 (Mark):  
 Hello, Art.

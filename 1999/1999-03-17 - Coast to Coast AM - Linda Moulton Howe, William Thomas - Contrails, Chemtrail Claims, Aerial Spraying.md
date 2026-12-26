@@ -1426,10 +1426,10 @@ Great, and there was an elementary school teacher there that requested of the ma
 I think we all ought to be requesting an investigation.
 
 [02:58:10] Art Bell:  
-No, no kidding, no kidding. All right, first time caller line, you're on the air with William Thomas. Hi. Hello.
+No, no kidding, no kidding. All right, first-time caller line, you're on the air with William Thomas. Hi. Hello.
 
 [02:58:19] Caller 7 (Anna):  
-First time caller.
+First-time caller.
 
 [02:58:20] Art Bell:  
 Yep.
@@ -1678,7 +1678,7 @@ If you are in the media and you would like to follow up, if you have the guts to
 Thanks, Art.
 
 [03:14:14] Art Bell:  
-Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program. No, go ahead. I don't know really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First time caller line. You're on the air with William Thomas.
+Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program. No, go ahead. I don't know really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First-time caller line. You're on the air with William Thomas.
 
 [03:15:18] Caller 11:  
 Hi, Art. Hi, William.
@@ -1849,7 +1849,7 @@ Yes.
 William? They have to where you're trying to figure out these contrails and everything, and people getting sick. And what I want to say to you is that they have their own agenda, so you're not going to get any justice. Because as Art knows, I live here in Knik, Alaska, and they put next to my property a medical waste incinerator, where we have to smell everything from body parts to car batteries, and you can go to the EPA, the DEC. You can go to borough meetings. You can call your senator, and you can't get a lawyer. Nobody wants to represent you. You can go to Americans with Disabilities, and right now they have costed me my business, work in my land. I can't sell my property unless I get sued.
 
 [03:24:42] Art Bell:  
-Okay, well, you're a little off topic, but I'll tell you what, Lady of Knik. You're going to want to go watch a movie called “Civil Action.” If you want to know why people won't take up cases like this, go watch a movie called “A Civil Action,” and I think you'll understand. And I'll just leave it at that. It'll be available soon on videotape, if not already. First time caller line, you're on the air with William Thomas.
+Okay, well, you're a little off topic, but I'll tell you what, Lady of Knik. You're going to want to go watch a movie called “Civil Action.” If you want to know why people won't take up cases like this, go watch a movie called “A Civil Action,” and I think you'll understand. And I'll just leave it at that. It'll be available soon on videotape, if not already. First-time caller line, you're on the air with William Thomas.
 
 [03:25:04] Caller 15:  
 Yeah, Art, Thanks for taking the call. I wanted to ask a question to William about the lupus-like symptoms, the Mycoplasma lumitans.

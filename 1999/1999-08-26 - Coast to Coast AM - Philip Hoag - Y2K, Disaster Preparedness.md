@@ -1060,7 +1060,7 @@ Yeah, but if you want an autographed book, you are probably going to have to get
 Well, yes, you'll have to go through the primary order line, which is 1-800-327-7656.
 
 [01:07:30] Art Bell:  
-See, I just pushed you into something, didn't I? All right, first time caller line. You're on the air with Philip Hoag. Hello.
+See, I just pushed you into something, didn't I? All right, first-time caller line. You're on the air with Philip Hoag. Hello.
 
 [01:07:37] Caller 1 (Greg):  
 Hi, Art. This is Greg from Clovis, California.
@@ -1549,7 +1549,7 @@ And so, you would need a small community of people who know individual- have ind
 Right. And there's a great dynamics. You know, your ability to do things squares if you can work as a group. But as I say, there's pitfalls to working in groups that people need to understand so they can avoid them. And I cover all this in the book.
 
 [01:30:30] Art Bell:  
-No, it really does sound like a very, very comprehensive book to me. So again, folks, worth having, worth studying, worth having in your library just in case. 1-800 for the autograph version. 1-800-327-7656. And on the first time caller line, you're on the air with Philip Hoag. Hi.
+No, it really does sound like a very, very comprehensive book to me. So again, folks, worth having, worth studying, worth having in your library just in case. 1-800 for the autograph version. 1-800-327-7656. And on the first-time caller line, you're on the air with Philip Hoag. Hi.
 
 [01:30:54] Caller 5:  
 Hello, Philip.
@@ -1966,7 +1966,7 @@ Nope. Appreciate the call, sir.
 Hey, Art. I love you. Take care.
 
 [01:49:09] Art Bell:  
-Take care. First time caller line. Your turn with Philip Hoag. Hello.
+Take care. First-time caller line. Your turn with Philip Hoag. Hello.
 
 [01:49:13] Caller 11 (Tom):  
 Hi, Art and Philip. This is Tom from the Eugene area in Oregon. I have Philip's book, and I have two questions about shielding against electromagnetic-

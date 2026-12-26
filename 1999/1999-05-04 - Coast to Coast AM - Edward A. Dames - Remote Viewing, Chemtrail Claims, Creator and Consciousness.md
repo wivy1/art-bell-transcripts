@@ -234,7 +234,7 @@ Yeah.
 Somewhere in the atmosphere.
 
 [00:29:29] Art Bell:  
-In the atmosphere. Well, probably not. The only way plutonium would make it up there is if it was in a dust form, and it's not. So where, where could 2 tons of plutonium be? What sort of names can you imagine? You know, people out there that might have possession of some of this 2 tons of plutonium. And what the hell are they going to do with it? First time caller line, you're on the air. Cheerio.
+In the atmosphere. Well, probably not. The only way plutonium would make it up there is if it was in a dust form, and it's not. So where, where could 2 tons of plutonium be? What sort of names can you imagine? You know, people out there that might have possession of some of this 2 tons of plutonium. And what the hell are they going to do with it? First-time caller line, you're on the air. Cheerio.
 
 [00:30:00] Caller 5:  
 Oh wow.
@@ -420,7 +420,7 @@ Well, I thought it was a pretty unique name for a chat room of any kind, the Gra
 Yeah, neat.
 
 [00:34:56] Art Bell:  
-Yeah, and actually, a lot of them that are in there, I think they'd probably agree it's a good name. Let's put it that way. First time caller line. Now you're on the air. Good morning.
+Yeah, and actually, a lot of them that are in there, I think they'd probably agree it's a good name. Let's put it that way. First-time caller line. Now you're on the air. Good morning.
 
 [00:35:08] Caller 7 (Wild Wayne):  
 Good morning, Art Bell.

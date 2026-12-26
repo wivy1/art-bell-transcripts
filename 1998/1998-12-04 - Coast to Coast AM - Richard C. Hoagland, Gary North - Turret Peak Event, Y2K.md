@@ -515,7 +515,7 @@ Yeah.
 This is the best chat room on America Online.
 
 [00:29:21] Art Bell:  
-All right, thank you very much. Maybe I'll drop in there later and say hello. You can go to if you're on AOL, go to the keyword and type in Art Bell, my name, and it will take you to the ParaScope area of AOL, and in that area you will find the Grassy Knoll, and the Grassy Knoll. Just click on that, and you'll go there, and you can chat with a whole bunch of people that are now, no doubt, talking about this program and other stuff. First time caller line, you're on the air.
+All right, thank you very much. Maybe I'll drop in there later and say hello. You can go to if you're on AOL, go to the keyword and type in Art Bell, my name, and it will take you to the ParaScope area of AOL, and in that area you will find the Grassy Knoll, and the Grassy Knoll. Just click on that, and you'll go there, and you can chat with a whole bunch of people that are now, no doubt, talking about this program and other stuff. First-time caller line, you're on the air.
 
 [00:29:53] Caller 4:  
 Good morning.
@@ -1555,7 +1555,7 @@ Well, I've thought about that, and I think you have to think about that. One str
 Well, I'm sorry, but you and I both know there are going to be a lot of the "You will give me what you've got" people.
 
 [01:41:38] Gary North:  
-In the area in which I live, I honestly believe that the majority of those kinds of people probably will not make it to my particular doorstep because of the nature of the neighbors that I've got. There are some regions of the country where that's not a good policy, and I moved into one of them. But your basic question is correct. Now let's get to the heart of the matter, and this is the problem of every system. Let's assume, and by the way, I do assume it, that the stock market sometime in the next six months is going to take a dive, a big one. Now I can go on the air and say, hey everybody, on a particular date, you better get out of the market. Now if hardly anybody believes me, which of course hardly anybody will, those people who say, yeah, you know that makes sense, I don't trust all this, I'm selling, they can get out because nobody else believes them. Everybody can't get into or out of any market overnight. If nothing else, you call the toll free 800 number to sell, and you get the busy signal. And the busy signal is going to lock up liquidity at some point because you can't get through to your broker to buy or sell.
+In the area in which I live, I honestly believe that the majority of those kinds of people probably will not make it to my particular doorstep because of the nature of the neighbors that I've got. There are some regions of the country where that's not a good policy, and I moved into one of them. But your basic question is correct. Now let's get to the heart of the matter, and this is the problem of every system. Let's assume, and by the way, I do assume it, that the stock market sometime in the next six months is going to take a dive, a big one. Now I can go on the air and say, hey everybody, on a particular date, you better get out of the market. Now if hardly anybody believes me, which of course hardly anybody will, those people who say, yeah, you know that makes sense, I don't trust all this, I'm selling, they can get out because nobody else believes them. Everybody can't get into or out of any market overnight. If nothing else, you call the toll-free 800 number to sell, and you get the busy signal. And the busy signal is going to lock up liquidity at some point because you can't get through to your broker to buy or sell.
 
 [01:43:00] Art Bell:  
 Right.
@@ -2209,7 +2209,7 @@ Yeah, it probably is. You're right.
 Self-government is where government begins, and you're right. If people are not self-governed, if they're not self-restrained, there is not enough weaponry, police force, power, whatever that can be applied to them. And yes, you can have martial law, but they're talking 120 cities. And if you look at the 120 cities with the total U.S. force of everybody, Air Force, Marines, the rest of it, it'd still only be about 10,000 law enforcement troops per city. It wouldn't be enough in L.A. No, you can't think in those terms. It has to be self-government, neighborhood watches, and the rest of it. If you don't have that where you are, you're vulnerable. And that was the one really good thing about the basic storyline in The Trigger Effect. The theme of that movie was the breakdown of community as a result of a crisis that nobody could deal with, and you have to think of that when you're planning for the year 2000.
 
 [02:30:54] Art Bell:  
-All right, first time caller line, you're on the air with Gary North. Hi.
+All right, first-time caller line, you're on the air with Gary North. Hi.
 
 [02:30:58] Caller 11 (John):  
 Hi, how's it going?

@@ -810,7 +810,7 @@ See Gordon's map, and you can click on specific continents so that you can have 
 Yes.
 
 [01:57:56] Art Bell:  
-Okay, here we go. Let's go to the lines. First time caller line. You're on the air with Gordon-Michael Scallion. Where are you, please?
+Okay, here we go. Let's go to the lines. First-time caller line. You're on the air with Gordon-Michael Scallion. Where are you, please?
 
 [01:58:04] Caller 1:  
 I'm about 50 miles north of Anchorage.
@@ -984,7 +984,7 @@ Well, he's just simply saying, "Listen to yourself." We've got to run here, but 
 Thank you.
 
 [02:10:48] Art Bell:  
-You take care. First time caller line, you're on the air with Gordon-Michael Scallion.
+You take care. First-time caller line, you're on the air with Gordon-Michael Scallion.
 
 [02:10:51] Caller 5 (Brenda):  
 Hi.
@@ -1122,7 +1122,7 @@ All right.
 Yeah, scary stuff.
 
 [02:17:46] Art Bell:  
-All right, my friend. I wish I could tell you more, but that's it for now. When I get any news, it could come at any moment. I'll certainly let you know. First time caller line, you're on the air. Hi.
+All right, my friend. I wish I could tell you more, but that's it for now. When I get any news, it could come at any moment. I'll certainly let you know. First-time caller line, you're on the air. Hi.
 
 [02:17:58] Caller 8:  
 Hello. I have a couple of comments for you.

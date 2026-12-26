@@ -1103,7 +1103,7 @@ Mm-hmm.
 Okay, these things you've been talking about now, okay, it kind of relates back to where the Jews-
 
 [00:54:21] Art Bell:  
-All right, that's it. On the wild card line, you're on the air. Hello. Would have been on the air. Let me see. Let's go to the toll free line. You're on the air. Good morning.
+All right, that's it. On the wild card line, you're on the air. Hello. Would have been on the air. Let me see. Let's go to the toll-free line. You're on the air. Good morning.
 
 [00:54:22] Caller 3:  
 Oh, good evening, Art. Yes, sir. I had a question for your guest before the last commercial break. He spoke briefly about him and his some of his colleagues turning against this project because things were getting, he said, evil. If you could have him expand on that and tell us a little bit more about exactly what he meant by the evil nature the project was taking.
@@ -1518,7 +1518,7 @@ Well, I have a guest, sir. Are you calling for my guest?
 No, I was just calling.
 
 [01:11:52] Art Bell:  
-All right. Well, thank you very much, but please call back at another time. And on the toll free line, you're on the air with Preston Nichols. Good evening.
+All right. Well, thank you very much, but please call back at another time. And on the toll-free line, you're on the air with Preston Nichols. Good evening.
 
 [01:11:53] Caller 10:  
 Yes. Hello?
@@ -1756,7 +1756,7 @@ How many other people have corroborated what you're saying, or even parts, subst
 Oh, about thirty odd people.
 
 [01:18:11] Art Bell:  
-Thirty odd people. All right. On the toll free line, you're on the air with Preston Nichols. Hello.
+Thirty odd people. All right. On the toll-free line, you're on the air with Preston Nichols. Hello.
 
 [01:18:12] Caller 15:  
 Hi. Mr. Bell?
@@ -2421,7 +2421,7 @@ Okay. Well, the next ones are why do when humans are embryos or all mammals, for
 And the second one is, is a challenge to the Bible of how did Noah possibly get all the species, all the known and all the unknown species, and the provisions for them on a boat for 120 days? And he would have to get all the marine organisms on the boat too because they couldn't survive the.
 
 [01:59:34] Art Bell:  
-And when he came off, how poorly did he smell? Thanks for the call. 120 days on a boat with all the world's animals, boy, you'd come off reeking. Hello there on the toll free line. You're on the air.
+And when he came off, how poorly did he smell? Thanks for the call. 120 days on a boat with all the world's animals, boy, you'd come off reeking. Hello there on the toll-free line. You're on the air.
 
 [01:59:50] Caller 25:  
 Hi, Art. Goodness, I about fell over. This is in Glendale, KFYI. And I wanted to say hi to King Arthur of the Kingdom of Nye. I think that's kind of neat.
@@ -3122,7 +3122,7 @@ So there is free will.
 
 And so I don't know. In cases where people are going to claim later that it was harassment, but indeed the act was ensuing for some time, I think that fact would tend, if I were a juror, to weaken the case in my mind quite a bit.
 
-On the toll free line, you're on the air.
+On the toll-free line, you're on the air.
 
 [02:35:57] Caller 36:  
 Hi, good morning. How you doing?

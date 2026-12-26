@@ -401,7 +401,7 @@ This is a way for Putin to show that he's a man of action, paying homage to the 
 Bill Gasperini in Moscow. Sounds like some people in Asia were actually hoping there would be Y2K problems. They went to automatic teller machines today to see if maybe a computer glitch had put money into their bank accounts. No such luck, as far as we know. Everything seems to be working normally. I'm Sam Litzinger, CBS News.
 
 [00:54:44] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:55:18] Art Bell:  
 The millennium is now racing across the final stretch of the cold waters of the Atlantic toward the East Coast, where millions, literally up and down the coast, are gathered. Times Square filled with hundreds of thousands waiting for the new year. My guest is Gordon Michael Scallion. At the moment, we're discussing Egypt. Well, that's not entirely true. We're discussing what was on the earth before the earth was as we know it now. That's what we're really talking about. But there's some pretty interesting stuff occurring in Egypt. We'll get right back to it. This is a special announcement. The C. Crane Company is open right now tonight, New Year's Eve. They're spending their New Year's Eve down there. I already told you last hour. The Zeit clock, the atomic clock. Normally, $79.95. Now $59.95 tonight only. Item two, the BayGen Classic Radio. The BayGen Radio, full size, seven-pound portable radio with a crank on the end. You turn that crank for 30 seconds. This amazing device, then, without power from the wall, without batteries because there's no place to put them. It plays at full room volume on AM, FM, and seven shortwave bands for 30 minutes, and it comes with a light, LED array that it's just incredible actually. And it it you plug it into the back. It now it's going for 30 minutes every time you turn that crank. Radio and light for 30 minutes. Y2K or not, we're getting some pretty bad weather, and the average American goes I don't know through about 72 hours of power loss per year. That's an average. Good thing to have around. On sale right now. Normally $149.95. Right now tonight, now $109.95. If you want one, this is the only time you can impulsively buy from the C. Crane Company. They're actually there right now. 1-800-522-8863 is the number. That's 1-800-522-8863. And again, I stress, they are unusually there at this very moment. Give them a call. Give it a try. 1-800-522-8863. How would you like to look and feel ten years younger in ten weeks? Now there's proof that aging can be slowed down and even reversed. You've heard me talk several times about the incredible age reversing benefits of HGH, human growth hormone. Well, according to many scientific studies, higher HGH levels can help you look and feel younger. That's why I'm taking Ultimate HGH, a natural formula without hormones, designed to boost your body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for too. When you order two bottles of Ultimate HGH, you'll get a third bottle absolutely free. That's only thirty-three dollars a month-a tremendous savings off the typical $100 a month for comparable products. Plus, you receive a free audio cassette tape on the incredible benefits of HGH. So, call Great American Products now at 1-800-557-4627. That's 1-800-557-4627. One more time, 1-800-557-4627.
@@ -602,7 +602,7 @@ There's no doubt in my mind that they will go down. All right. The question is,
 How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon Michael Scallion, and we'll be right back. AMA forty.
 
 [01:17:37] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:18:13] Art Bell:  
 A special marathon New Year's Eve edition. We're about 25 minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. Also, a very rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, 3 a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only $59.95. The BayGen Classic Radio, you know the BayGen with a light $109.95, and now the Sangean ATS-909 AM/FM shortwave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS-909. Normally, $259.95. Tonight, $239.95. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, 1-year warranty. This is the big one with regard to shortwave. You'll find me frequently on 3885 lower sideband, you'll hear me with the Sangean. Believe me. So tonight only $239.95, C. Crane Company on duty. That's where they're going to bring in the new year. That's their company. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863.
@@ -814,7 +814,7 @@ Good morning. The new millennium is on our shores.
 Are you watching New York? Incredible. Only in America does the giant sign come down, the giant ball, the tetrahedron of the ball. And as the new year, as the new millennium touches America, the tetrahedron touches the Discover card sign.
 
 [01:45:28] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:04] Art Bell:  
 That's who we are. Welcome to the new millennium on the East Coast, and they're showing on the various networks all the cities up and down the East Coast celebrating. It's absolutely spectacular. But as I said, just in a slightly cynical way, as you look at Times Square, the giant ball with all these rotating tetrahedron things comes down and nearly banged into the Discover Card sign, but maybe for us, maybe for us here in the West, that's just about the way it ought to be, huh? Anyway, it looks like everybody's having a lot of fun, and it looks safe so far. Cross your wing fingers, knock on wood. It's still early, but the new millennium is now on our shores, folks, and it's headed toward us here in the West at the speed of the sun. Anyway, we'll be right back. Okay, the C. Crane Company is open right now, right this very minute. So if you're at home and you would like something really inexpensive, you want a really good buy, it's a tonight only sale. The Zeit Atomic Clock, normally $79.95, now $59.95. I told you about it. The BayGen Classic with a light, $109.95 tonight. The Sangean ATS-909 shortwave radio and so much more, normally $259.95, now $239.95, and now the CC Expedition Light, which is seven brilliant LED C cell flashlight. It's a C cell flashlight. Well, it's a not a flashlight. It's like a flashlight. It makes as much light as a regular flashlight. The LEDs will last a hundred thousand hours. This is one powerful son of a gun. This is the king of all LED lights, and it's just $59.95. And if you order two tonight only, as the new millennium races across our land now, our nation two, you can buy two for $119.90, $119.90, and get a free CC Trek Light, a $34.95 value, free of charge along with it. So there you have it, the Trek light, which has not been in much stock. They just can't keep them in stock. You can get it now along with the other items I mentioned, because the C. Crane Company is spending their New Year's at work. That's where they are. So if you want to call them, call them right now at 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company.
@@ -997,7 +997,7 @@ AM 840 KXNT
 I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the 1,000-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon Michael Scallion next.
 
 [02:06:00] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:06:36] Art Bell:  
 It is, and we're all on a ride right now. Can't you feel it? It's everywhere around you. You can feel it. It's electric. By the way, the electricity is still on out there. We'll get back to Gordon Michael Scallion going to the phones next. How's your internet provider? Now I'm not talking about Y2K problems. I'm talking about normal times, which, by the way, they are right now. And even in normal times, an awful lot of Y2K, Y2K, awful lot of internet providers out there serve up something less than ideal. Actually, totally foul connections, slow speeds, non-connectivity, people who won't help you when you call and tell tell you generally tell you it's your fault. Call us when you've got it fixed. that kind of thing. Mindspring is such a better place to be. If you would like to email me, that's where you're going to find me, Art Bell. That's me, A R T B E L L at mindspring. dot com. And you ought to be there too. They've got the fast connections, reliable connections, good people. They've got the Spaminator. Now, the Spaminator is something that will eliminate all the crap from your email box. All the unsolicited ads and x-rated stuff, all gone. You don't want your kids seeing that anyway, do you? So please listen to me when I tell you it's a better place. And if you buy one month from them, when you mention my name, Art Bell, they'll give you two months free. And the only way they can do that is if you're absolutely sure you're going to stick around, and they are. So call them, even now at 1-888-677-7464. That's 1-888-677-7464.
@@ -1015,7 +1015,7 @@ You want to give out that number?
 Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's 603-363-4164. And the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
-The American Red Cross. Notes from the Cosmos. Area code 603-363-4164. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
+The American Red Cross. Notes from the Cosmos. Area code 603-363-4164. Or in bookstores, no doubt across America. All right, to the phones we go. First-time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
 
 [02:10:28] Caller 1 (Donna):  
 Well, Happy New Year to you too.
@@ -1251,10 +1251,10 @@ I'm Dean DeVore with the exclusive AccuWeather forecast. Partly to mostly cloudy
 Now. Happy New Year, all across the middle U.S. The millennium is here. Good morning. I'm Art Bell, and this is Coast to Coast AM, and there's a big, big party going on out there. Let me tell you.
 
 [02:31:37] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:11] Art Bell:  
-Interesting time to be alive, isn't it? It's here, and it's coming to where I am shortly, in the Midwest and the East Coast. Now you're in a new millennium. How does it feel? Do you feel any different? So far, so good. Y2K wise, a few minor glitches thus far. And for those of you who think I might be disappointed that there's not more, I'm not. I could not be happier. And if you prepared for Y2K, good for you. Stay prepared because there are interesting times ahead. As far as the new millennium is concerned, so far, boy, I'm telling you, so good. All across the world, it's been pretty smooth. We'll see what happens first day back at business. At any rate, we're going to kind of wing it for the rest of the show. We may bring in a few people that we know here and there, have a word or two with you. But we're going to continue taking predictions, of course, as we roll out the final opportunity to make predictions for this new year. Then we close out the list of predictions, and of course, we review them. As I'm about to review some in a few moments for you made last year for 1999 batting record. So so. If you're on the internet now and you have a provider, then well, you know what it's already like. If you're not on the internet yet, and you're you maybe you got a computer for Christmas. Well, why don't you start out the right way, and you'll not be disappointed with the way things are. The way you can do that is by joining Mindspring, as I have done. If you want to email me, that's how you do it. I'm Art Bell at `mindspring.com`. Why am I there? Because they have good, fast connections. Because they've got friendly people. Because they've got the spaminator, takes all that junk email out of your email box. All the same reasons you ought to be there, and then of course the deal. The deal you can't refuse. You call them. I'm going to give you the number here in a second. You can call them right now. Use my name, and buy one month of service. And when you do, lo and behold, they will level upon you two months of service, free of charge. Now that's a really really good deal. So call them. Here's the number. Call now. 1-888-677-7464. It's a toll free number. 1-888-677-7464. And now, the C. Crane Company. This may happen once a year, if that. They're open right now, this minute, and we have a whole bunch of New Millennium specials for you, going on that you can purchase now. You know this is impulse buying the Zeit atomic clock discounted to $59.95. The BayGen Classic Radio with a light $109.95. The Sangean ATS-909 shortwave receiver, and so much more, discounted tonight to $239.95. The CC Expedition Light, a light even the military is now using. It's so damn good. Discounted, well the price is $59.95. But tonight you buy two at $119.90 and you get a free CC Trek Light, a $34.95 value. And now the CC radio. This is the best radio in the world. There's no discount on this tonight. Oh, now wait a minute. Wait a minute. Yes, there is. It's still $159.95. But if you buy a CC radio tonight, lo and behold, you get a free CC Trek Light, a $34.95 value. So that's tonight only, folks, and going on right now because the C. Crane Company will be there for about another hour and 45 minutes or so. So call them. The best radio in the world, without qualification, is the CC radio. Go for it. Tonight only, you get this big bonus. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Now, let's see. I've got a couple of other things that I've got to get done. This is confusing. All of these hours, I've got so many hours. Eight hours we're going to be on the air tonight, but I'm glad to be here.
+Interesting time to be alive, isn't it? It's here, and it's coming to where I am shortly, in the Midwest and the East Coast. Now you're in a new millennium. How does it feel? Do you feel any different? So far, so good. Y2K wise, a few minor glitches thus far. And for those of you who think I might be disappointed that there's not more, I'm not. I could not be happier. And if you prepared for Y2K, good for you. Stay prepared because there are interesting times ahead. As far as the new millennium is concerned, so far, boy, I'm telling you, so good. All across the world, it's been pretty smooth. We'll see what happens first day back at business. At any rate, we're going to kind of wing it for the rest of the show. We may bring in a few people that we know here and there, have a word or two with you. But we're going to continue taking predictions, of course, as we roll out the final opportunity to make predictions for this new year. Then we close out the list of predictions, and of course, we review them. As I'm about to review some in a few moments for you made last year for 1999 batting record. So so. If you're on the internet now and you have a provider, then well, you know what it's already like. If you're not on the internet yet, and you're you maybe you got a computer for Christmas. Well, why don't you start out the right way, and you'll not be disappointed with the way things are. The way you can do that is by joining Mindspring, as I have done. If you want to email me, that's how you do it. I'm Art Bell at `mindspring.com`. Why am I there? Because they have good, fast connections. Because they've got friendly people. Because they've got the spaminator, takes all that junk email out of your email box. All the same reasons you ought to be there, and then of course the deal. The deal you can't refuse. You call them. I'm going to give you the number here in a second. You can call them right now. Use my name, and buy one month of service. And when you do, lo and behold, they will level upon you two months of service, free of charge. Now that's a really really good deal. So call them. Here's the number. Call now. 1-888-677-7464. It's a toll-free number. 1-888-677-7464. And now, the C. Crane Company. This may happen once a year, if that. They're open right now, this minute, and we have a whole bunch of New Millennium specials for you, going on that you can purchase now. You know this is impulse buying the Zeit atomic clock discounted to $59.95. The BayGen Classic Radio with a light $109.95. The Sangean ATS-909 shortwave receiver, and so much more, discounted tonight to $239.95. The CC Expedition Light, a light even the military is now using. It's so damn good. Discounted, well the price is $59.95. But tonight you buy two at $119.90 and you get a free CC Trek Light, a $34.95 value. And now the CC radio. This is the best radio in the world. There's no discount on this tonight. Oh, now wait a minute. Wait a minute. Yes, there is. It's still $159.95. But if you buy a CC radio tonight, lo and behold, you get a free CC Trek Light, a $34.95 value. So that's tonight only, folks, and going on right now because the C. Crane Company will be there for about another hour and 45 minutes or so. So call them. The best radio in the world, without qualification, is the CC radio. Go for it. Tonight only, you get this big bonus. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Now, let's see. I've got a couple of other things that I've got to get done. This is confusing. All of these hours, I've got so many hours. Eight hours we're going to be on the air tonight, but I'm glad to be here.
 
 [02:37:18] Art Bell:  
 Me see if I can decipher my own handwriting, and we'll look at a few of the other predictions made. Let's see, number thirty made in 1998 for 1999 was terrorism from Iraq in 99. I'm going to put a question mark because that is a question mark. We never know, do we? Number thirty one is Hillary runs for president, bonk, but close, close but no cigar. Sorry about that. I couldn't resist. Close but no cigar. She's running for the Senate. Number thirty two, we will all finally receive pay for our widgets, our money back for our widgets. Remember the widget guy? Well, Bonk, we have not. Although he tried to contact me recently, and I said, "Well, have you followed through on your promise?" And I get nothing in return. On number thirty-three, Area 51 is found to be nothing but a smokescreen. Bonk, it's still there, and it's still doing its thing. Number thirty. In fact, if anything, we kind of dug up a little piece of proof here recently with the telephone outage we had. Remember that? We've got that document up there. Go look yourself. It says Area 51, along with a little of Las Vegas. On number thirty-four was invasion of the Middle East by the USA. Bonk, we did not do that. That things are looking rather peaceful over there at the moment. Number thirty-five, an entire family of Bigfoot. Or would it be big feet, or Bigfoots would be discovered? Well, either way, bonk. Wrong. Number thirty-six, the air war with Iraq continues all year long. Ding, ding, ding, ding, ding, ding. A big ding on that one. Number thirty-seven, our blessed Constitution to be done away with. Bonk. That one's made every year, and sure enough, the Constitution remains in full force. Number thirty-eight, A general fizzle.
@@ -1947,7 +1947,7 @@ Those are nice vehicles.
 Oh, they are. But but they displace a lot.
 
 [03:13:54] Caller 8 (David):  
-Well, I've got to get on this airplane. It leaves in 15 minutes. I've been a long time listener of your show, and I just read your book. The your book you wrote with Whitley Strieber. Oh,
+Well, I've got to get on this airplane. It leaves in 15 minutes. I've been a long-time listener of your show, and I just read your book. The your book you wrote with Whitley Strieber. Oh,
 
 [03:14:04] Art Bell:  
 You must have bought that before you left.
@@ -2025,7 +2025,7 @@ Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new 
 Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one. And we're going to be here all night long.
 
 [03:21:05] Ross Mitchell (recording):  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:21:44] Art Bell:  
 We are taking predictions for 2000. If you want to make one, come on ahead and listen. If you're outside the country, way far away somewhere, we've got a special. What's this? Pentagon reports temporary communications problem. CNN's area. Now what's this? Pentagon reporting a temporary communications problem with what? With who? Now they're not smiling as much on CNN. What's going on?
@@ -2211,7 +2211,7 @@ Hello. Hello. Hi. Is this Art Bell?
 It is.
 
 [03:28:16] Caller 12:  
-Good morning. I'm a long time listener. I've only called once or twice. How are you today?
+Good morning. I'm a long-time listener. I've only called once or twice. How are you today?
 
 [03:28:23] Art Bell:  
 Just fine. Where are you?
@@ -3200,7 +3200,7 @@ A-
 Well, that's it. The millennium is here. It has now swept across the contiguous U.S. states, headed for Hawaii, headed for Alaska, and the Pacific.
 
 [04:08:14] Ross Mitchell (recording):  
-Five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Five five. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:08:44] Art Bell:  
 It certainly is, and it is here. The year 2000. Well, we made it here on the West Coast. How about that? Listen, I've got this. I've got two things for you. One is I took a remarkably cool Webcam shot right at the moment. Just there's a lot of zeros in there. I'll tell you that that was pretty close. So check it out.
@@ -3356,7 +3356,7 @@ What's her first name?
 Benny.
 
 [04:15:14] Art Bell:  
-Benny. All right. Well, you just said hi to her. Okay. Thank you. Thank you, sir. And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first time caller line, you're on the air.
+Benny. All right. Well, you just said hi to her. Okay. Thank you. Thank you, sir. And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first-time caller line, you're on the air.
 
 [04:15:56] Caller 26 (Chris):  
 Hi. Hi, Art.
@@ -3623,7 +3623,7 @@ Will it really be Milli Vanilli this time?
 I believe it will be. Yeah. Well, they have an alien-enhanced voice.
 
 [04:22:02] Art Bell:  
-Goodbye. First time caller line, you're on the air. Hello.
+Goodbye. First-time caller line, you're on the air. Hello.
 
 [04:22:08] Caller 29:  
 Hi, Art Bell.
@@ -3899,7 +3899,7 @@ Look back on your-
 It's here, everybody. Year 2000 has arrived. How do you feel? Do you feel any different? I do a little bit. But then again, that might be the glass of champagne.
 
 [04:28:40] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:29:19] Art Bell:  
 You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who who wants to call and thinks they want to take the hundred dollar challenge, I can afford a hundred bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a put a hundred dollar bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
@@ -3908,7 +3908,7 @@ You know, it occurs to me that I've got all these oldies, and I think I've got $
 Well, I'm
 
 [04:30:27] Art Bell:  
-Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for a hundred dollars. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First time caller line, you're on the air. Hi.
+Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for a hundred dollars. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
 
 [04:31:31] Caller 31 (Jessica):  
 Hello.
@@ -4301,7 +4301,7 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of 15 years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of 15 years now. First-time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
 
 [04:37:54] Caller 35:  
 Hi. How are you?
@@ -4958,7 +4958,7 @@ All right, I got you.
 Well, God bless.
 
 [05:00:24] Art Bell:  
-Thank you, and take care. Outlaw fireworks in Hawaii. Okay. Well, we'll see. First time caller line. You're on the air. Hello. Yes, hi.
+Thank you, and take care. Outlaw fireworks in Hawaii. Okay. Well, we'll see. First-time caller line. You're on the air. Hello. Yes, hi.
 
 [05:00:37] Caller 41:  
 I wanted to attempt the challenge.
@@ -5162,7 +5162,7 @@ That's right. That's uh, that's one. Oh, you're playing older stuff now. Okay, y
 If you had kept on with the '60s stuff, it would have been no, no problem.
 
 [05:07:54] Art Bell:  
-Well, I know, but I was beginning to see my hundred fluttering away. No. Yeah. I'll see you later. All right, bye. All right, bye. First time caller line, you're on the air. Hello.
+Well, I know, but I was beginning to see my hundred fluttering away. No. Yeah. I'll see you later. All right, bye. All right, bye. First-time caller line, you're on the air. Hello.
 
 [05:08:04] Caller 44:  
 Hi, Art.
@@ -5899,7 +5899,7 @@ Thank you so much.
 Oh, you're very welcome.
 
 [05:45:56] Art Bell:  
-Take care. All right, first time caller line, you're on the air. Hi. Hello. You would have been. Wildcard line, you're on the air.
+Take care. All right, first-time caller line, you're on the air. Hi. Hello. You would have been. Wildcard line, you're on the air.
 
 [05:46:05] Caller 49 (Chris):  
 Hello, [unclear: Horace]. Chris up in Fairbanks.
@@ -6143,7 +6143,7 @@ You know that reminds me. We just had a commercial by Larry King, the first one 
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell (recording):  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
@@ -6317,7 +6317,7 @@ So we'll see.
 Thank you, Art.
 
 [06:06:07] Art Bell:  
-All right, take care. Me. You know the pizza punch I do have. That's all over my clothing. First time caller line, you're on the air.
+All right, take care. Me. You know the pizza punch I do have. That's all over my clothing. First-time caller line, you're on the air.
 
 [06:06:17] Caller 54:  
 Art, how you doing? Happy New Year.
@@ -6542,7 +6542,7 @@ A cup of tea. Yeah.
 Have a good one, Art.
 
 [06:14:38] Art Bell:  
-Right, you too. First time caller line, you're on the air.
+Right, you too. First-time caller line, you're on the air.
 
 [06:14:43] Caller 59 (Ron):  
 Yeah, Art?

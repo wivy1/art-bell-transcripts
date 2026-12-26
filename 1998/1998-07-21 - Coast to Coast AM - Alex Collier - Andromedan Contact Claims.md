@@ -250,7 +250,7 @@ I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we hav
 Actually, I was just thinking about that. Do we have a shotgun big enough to blow a hole in the middle of the damn thing?
 
 [00:24:31] Art Bell:  
-I don't know. Thank you very much. I'm sure we've got something that would do the trick. I wonder if that would be considered to be an act of war. Probably shooting somebody else's satellite out of the sky is generally considered to be bad form. But I mean, what right do they have? What right do they have? This would affect northern latitudes. So I mean, what about Canada? Huh? Alaska, which already suffers-well, they suffer actually both a lot of light at one point and a lot of darkness at another. But the middle upper latitudes, Canada, Seattle, and so forth across-you kind of draw a line across there. And that's going to be it. Nighttime will be gone. And every time you look up at that bright shiny object in the sky, you can thank the Russians. Well, there are other implications I'm just beginning to think about. Kevin down in Tampa, Florida, says, "Gee, not that I'm paranoid or anything, but if nighttime ended, wouldn't that remove most, if not all, of nighttime UFO sightings?" Good point, Kevin. Very good point. Yes, it would. Here's an here's another. Art, just a quick weather report. We had quite a lightning show. It looked like a strobe light for about 30 minutes here in Ohio. So Ohio continuing to experience. I I just this thing about the Russians. Ending nighttime. How dare they? I mean, I do a nighttime radio program. I'm going to do something about this. I don't know what just yet, but something. First time caller line. You're on the air. Hey, how's it going? Well, I you know it was all right until I read this story.
+I don't know. Thank you very much. I'm sure we've got something that would do the trick. I wonder if that would be considered to be an act of war. Probably shooting somebody else's satellite out of the sky is generally considered to be bad form. But I mean, what right do they have? What right do they have? This would affect northern latitudes. So I mean, what about Canada? Huh? Alaska, which already suffers-well, they suffer actually both a lot of light at one point and a lot of darkness at another. But the middle upper latitudes, Canada, Seattle, and so forth across-you kind of draw a line across there. And that's going to be it. Nighttime will be gone. And every time you look up at that bright shiny object in the sky, you can thank the Russians. Well, there are other implications I'm just beginning to think about. Kevin down in Tampa, Florida, says, "Gee, not that I'm paranoid or anything, but if nighttime ended, wouldn't that remove most, if not all, of nighttime UFO sightings?" Good point, Kevin. Very good point. Yes, it would. Here's an here's another. Art, just a quick weather report. We had quite a lightning show. It looked like a strobe light for about 30 minutes here in Ohio. So Ohio continuing to experience. I I just this thing about the Russians. Ending nighttime. How dare they? I mean, I do a nighttime radio program. I'm going to do something about this. I don't know what just yet, but something. First-time caller line. You're on the air. Hey, how's it going? Well, I you know it was all right until I read this story.
 
 [00:26:37] Caller 5:  
 Oh, I guess so.
@@ -2356,7 +2356,7 @@ No, she's not.
 Okay. I just want to say this. To me, the real issue is not whether or not there's ETs. I'll tell you what the real issue is that I see it is that everybody is going to realize that we're not alone, and that there is more to us than we possibly could have imagined, and you know we have a very bad self-esteem issue as a race, and that to me is the issue we're going to need to resolve because in that issue involves betrayal, and to me the betrayal is going to be the hardest thing for all of us to overcome because we're going to want to lash out, and you know that energy is not going to serve anybody. You know, once we really put all the pieces together, we're going to want to lash out at somebody for misleading us and lying to us. And I hope that is something that we handle with advanced maturity.
 
 [02:55:50] Art Bell:  
-I hope so too. All right, first time caller line, you're on the air with Alex Collier. Hi.
+I hope so too. All right, first-time caller line, you're on the air with Alex Collier. Hi.
 
 [02:55:57] Caller 17 (Ben):  
 Hello. Hello. Hi. This is Ben in Las Vegas.
@@ -2497,7 +2497,7 @@ All right, back now to Alex Collier, and I know, Alex, we have not had an opport
 All right, sir.
 
 [03:07:31] Art Bell:  
-All right, first time caller line, you're on the air with Alex Collier. Hi.
+All right, first-time caller line, you're on the air with Alex Collier. Hi.
 
 [03:07:35] Caller 20 (Josh):  
 Hello.

@@ -260,7 +260,7 @@ The messenger boy.
 I've been taking my information from the crop circles and giving it to the U.S. government.
 
 [00:30:56] Art Bell:  
-Messenger 666, right? That's what we'll call you. All right, thanks. Yeah, I remember him now. He's the guy who has decided and has received messages from God via the crop circles about what's going to happen. First time caller line, you are on the air. Good evening.
+Messenger 666, right? That's what we'll call you. All right, thanks. Yeah, I remember him now. He's the guy who has decided and has received messages from God via the crop circles about what's going to happen. First-time caller line, you are on the air. Good evening.
 
 [00:31:18] Caller 4 (Red):  
 Hey, this is Red listening to you on screaming audio.
@@ -389,7 +389,7 @@ I appreciate it being dropped. Thank you.
 Thanks, Art.
 
 [00:35:33] Art Bell:  
-Take care. Bye. First time caller line, you are on the air.
+Take care. Bye. First-time caller line, you are on the air.
 
 [00:35:37] Caller 7 (Jim):  
 Hey, Art.
@@ -485,7 +485,7 @@ Well, that's just not true. Not true. The Plains states, sir. Yesterday had a ra
 I'm just looking at what's going on right now. There's like severe thunderstorm warnings in effect for Texas, severe thunderstorm, another one in Texas, Oklahoma. Yep. Yeah, I took a look at the satellite imagery and the what email. Yeah, about that from that fellow. Clockwise storm,
 
 [00:38:43] Art Bell:  
-Yes. Yeah, that was a little bit odd. Normally, it's you know the other way around, but like you're. Well, but that shouldn't happen. I you know I suppose there could be a set of systems situated in such a way that it would cause a storm like that to begin rotating in the wrong direction. Of course, we should keep an eye on it. Seems to me, if it keeps going in the wrong direction, then we have a number of questions we should be immediately asking. First time caller line, you're on the air. Hi.
+Yes. Yeah, that was a little bit odd. Normally, it's you know the other way around, but like you're. Well, but that shouldn't happen. I you know I suppose there could be a set of systems situated in such a way that it would cause a storm like that to begin rotating in the wrong direction. Of course, we should keep an eye on it. Seems to me, if it keeps going in the wrong direction, then we have a number of questions we should be immediately asking. First-time caller line, you're on the air. Hi.
 
 [00:39:12] Caller 9:  
 Yes, Art.
@@ -1730,7 +1730,7 @@ I'm prepared for a controlled experiment, and to be a negotiation with him about
 I agree with you, sir.
 
 [02:16:22] Art Bell:  
-All right, thank you very much, and take care. Chicken. First time caller line, you're on the air.
+All right, thank you very much, and take care. Chicken. First-time caller line, you're on the air.
 
 [02:16:28] Caller 13 (Steve):  
 Art, this is Steve from Coos Bay, Oregon.
@@ -1895,7 +1895,7 @@ But there's a big but there. But we always have the capacity to regenerate. But 
 But there is. But you see, I think, sir, that things have so changed that it's not necessary to have canisters upon canisters, warehouses of canisters anymore. We live in a new age, and the biological threat now could be in a single test tube. Let me repeat that: the global biological threat could be in a single test tube. You don't need warehouses full of deliverable chemicals and biologicals, because now we have the ability to genetically modify, let's say, a flu virus, for example, and turn it into something so horrible that the world would virtually, might as well, turn into gray goo. So I think times have changed, and with them, the weapons have changed. But just one little test tube. Remember Twelve Monkeys? Remember that movie? Well, I think it's true today.
 
 [02:28:33] Art Bell:  
-You know, I'm still thinking about our spy plane. It appears to be true. I can't believe it. I really can't believe it. Our spy plane that went down in China, you know, maybe as a result of what they did, probably, as opposed to what we did. But I mean, we had it over there near their territory, right? And so she goes down in China. She's examined in detail by the Chinese, and then we contract with the Russians to bring our plane back to us. The Russians to bring our plane back to us. Please, I just cannot believe that I would have lived long enough to have seen this occur. Have the Russians bring back our plane? I just, I sort of don't believe it, but I recognize it is happening. Back now to open lines. Russians, first time caller line. You're on the air. Good morning.
+You know, I'm still thinking about our spy plane. It appears to be true. I can't believe it. I really can't believe it. Our spy plane that went down in China, you know, maybe as a result of what they did, probably, as opposed to what we did. But I mean, we had it over there near their territory, right? And so she goes down in China. She's examined in detail by the Chinese, and then we contract with the Russians to bring our plane back to us. The Russians to bring our plane back to us. Please, I just cannot believe that I would have lived long enough to have seen this occur. Have the Russians bring back our plane? I just, I sort of don't believe it, but I recognize it is happening. Back now to open lines. Russians, first-time caller line. You're on the air. Good morning.
 
 [02:29:35] Caller 16 (Ken):  
 Good morning, Art. Hi. Hi, this is Ken in Washington, KOMO 1000.

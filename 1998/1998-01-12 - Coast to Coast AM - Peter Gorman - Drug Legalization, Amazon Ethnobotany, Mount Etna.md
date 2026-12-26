@@ -569,7 +569,7 @@ Well, 60 Minutes did quite a piece on it, and after they did it, I actually went
 Well, no question. I had a tooth pulled recently, and you know it was you know it was going it was quite painful, and the guy says, "Get Tylenol." I said, "Well, you know, give me something." And he said, "I can't." Yeah, come on! I had tooth pulled. You got stitches all over my mouth. So, you know, at the moment, yeah, I'm just hoping that it's a glitch, and that you know, three more years down the line, we can put it behind us and let doctors be doctors. They spend a lot of money, a lot of time, and we spend a lot of time subsidizing their medical schools to make sure they're intelligent about what they're doing. And at some point, you've got to let go the child's hand and say, "We've trained you as best we can. We trust you."
 
 [01:15:31] Art Bell:  
-All right, let's try some phone calls. First time caller line.
+All right, let's try some phone calls. First-time caller line.
 
 [01:15:35] Peter Gorman:  
 A plug before we do?
@@ -659,7 +659,7 @@ Yeah.
 See if I sounded like a reasonable human being. In that way, that's something I would get back to them on and be able to discuss, you know, what's in the trip beyond, you know, what would appear in a brochure.
 
 [01:18:14] Art Bell:  
-Okay. 212-387-0769. Now to the phones. First time caller line. You're on the air with Peter Gorman. Good morning.
+Okay. 212-387-0769. Now to the phones. First-time caller line. You're on the air with Peter Gorman. Good morning.
 
 [01:18:24] Caller 1:  
 Good morning, Art.
@@ -881,7 +881,7 @@ Yeah,
 And look for enlightenment in that. Well, there is no enlightenment in that. It just can't be, as opposed to communing with the natural world by eating a mushroom or two. Given it's the right set, the right setting, that you're mentally prepared, that you're with the right person, and I don't know that you actually get enlightenment from any of them, but I think you can glimpse some things that you can then, without the influence of any substance, work towards, and I think glimpsing something that that you can then work towards is a very healthy thing for expanding your own your presence here on the planet in a gentle and meaningful way.
 
 [01:33:53] Art Bell:  
-All right, first time caller line, you're on the air with Peter Gorman. Hi.
+All right, first-time caller line, you're on the air with Peter Gorman. Hi.
 
 [01:33:56] Caller 6 (Jason):  
 Hi, this is Jason.
@@ -1058,7 +1058,7 @@ And ultraviolet appears to be doing a job on frogs. As a matter of fact, a lot o
 Right.
 
 [01:46:04] Art Bell:  
-All right. First time caller line. You are on the air with Peter Gorman. Where are you, please?
+All right. First-time caller line. You are on the air with Peter Gorman. Where are you, please?
 
 [01:46:09] Caller 9 (Dan):  
 I'm in Wisconsin. My name is Dan.
@@ -1205,7 +1205,7 @@ Yep.
 Oh, hi, Art. This is Doug, the National Militiaman from Depoe Bay. I thought I'd throw that in. You know what? I think that our problem isn't really drugs as much as it is crime. And either legalize it or cut down on crime. If we can cut down on this crime, that's what I think the problem is. And I'm really sorry about your wife. I feel bad about that. My girlfriend Otika got burned on the face, so we're kind of having a time with that. That's all I got to say, and I really enjoy your show.
 
 [01:54:56] Art Bell:  
-All right. Well, thank you very much for the call. First time caller line, you're on the air with Peter Gorman. Hi.
+All right. Well, thank you very much for the call. First-time caller line, you're on the air with Peter Gorman. Hi.
 
 [01:55:02] Caller 13 (Carl):  
 Yeah, it's Art Bell. This is Carl from Fairbanks, Alaska.
@@ -1463,7 +1463,7 @@ Wow.
 Is low key in that you are not feeling out of control, you never forget who you are. You can open your eyes and say, "Hey, I'm just sitting here on somebody's platform." But on the other hand, it allows very easy. You know, beginners can do. As I was surprised the first time I did it, do some astral projection, and really go places with directive. Like I want to go see a friend. I'm going to know what he's wearing, when he's wearing it, or she's wearing. Write a notebook in the morning, and then when you get back to town, tell him, call your friend, and you'll be surprised how often. Like, huh? Wait, you were there doing that, wearing that. That's what I wrote down. I saw you. So now that mean that would be for the beginner, but for people in a place like the jungle where distances are great and it might be days and days to access one friend or relative, something like that is become a natural medicine. For well, I've got to talk to my sister, and you know she lives 600 miles away. Let me go visit her and see how she's doing.
 
 [02:10:03] Art Bell:  
-All right, on that note, my friend, we are utterly and completely out of time. If you wish to contact Peter Gorman, his personal voicemail is area code 212-387-0769. There is another number, a toll free number, if you'd like to inquire about going down to Peru with Peter. It's 1-888-777-5981, is that correct, Peter?
+All right, on that note, my friend, we are utterly and completely out of time. If you wish to contact Peter Gorman, his personal voicemail is area code 212-387-0769. There is another number, a toll-free number, if you'd like to inquire about going down to Peru with Peter. It's 1-888-777-5981, is that correct, Peter?
 
 [02:10:31] Peter Gorman:  
 Absolutely.
@@ -1514,7 +1514,7 @@ Well, on any one line, only one person.
 Huh.
 
 [02:23:37] Art Bell:  
-Well, that's actually that's not quite true. I have wildcard lines, so there would be several people there. But generally on other lines like this toll free line, the one you're on right now, just one at a time.
+Well, that's actually that's not quite true. I have wildcard lines, so there would be several people there. But generally on other lines like this toll-free line, the one you're on right now, just one at a time.
 
 [02:23:50] Caller 20:  
 Huh? Because, back when you were doing predictions,
@@ -1862,7 +1862,7 @@ You know,
 Flares. There was a crash retrieval case too. There was also residents that I've even had people who are in logging companies now, who were loggers back then and executives now, who claim to have almost gotten into fistfights with soldiers on the logging roads, not because they cared one bit about UFOs, but they wanted to go into the area to work and they were denied access.
 
 [02:43:29] Art Bell:  
-Uh-huh. I sincerely appreciate your report and believe every word of it. Thank you very much. Really typical. I get so much information from law officers regarding this topic. As a matter of fact, I've got a couple. I've just been biding my time to read you, and I will the next day or so. But tomorrow night, in the first hour of the program, Frances Emma Barwood is going to be on. You're not going to want to miss that. She's running for office, and I'm not going to steal her thunder tonight until you will let her sort of announce it for you tomorrow. So Frances Emma Barwood from Arizona tomorrow night, followed by Gerald Celente. Gerald Celente is a very, very interesting fellow. We had he's from the Trends Research Institute, and a couple of weeks ago, Linda Moulton Howe interviewed him on environmental questions. And he is, without question, an environmentalist and one who watches trends, real trends. As a matter of fact, has a book called Trends 2000. So we're going to be interviewing Gerald Celente tomorrow in the second hour of the program, following Frances Emma Barwood, it's going to be a very very interesting program tomorrow night. Do not miss it. On the first time caller line, you're on the air.
+Uh-huh. I sincerely appreciate your report and believe every word of it. Thank you very much. Really typical. I get so much information from law officers regarding this topic. As a matter of fact, I've got a couple. I've just been biding my time to read you, and I will the next day or so. But tomorrow night, in the first hour of the program, Frances Emma Barwood is going to be on. You're not going to want to miss that. She's running for office, and I'm not going to steal her thunder tonight until you will let her sort of announce it for you tomorrow. So Frances Emma Barwood from Arizona tomorrow night, followed by Gerald Celente. Gerald Celente is a very, very interesting fellow. We had he's from the Trends Research Institute, and a couple of weeks ago, Linda Moulton Howe interviewed him on environmental questions. And he is, without question, an environmentalist and one who watches trends, real trends. As a matter of fact, has a book called Trends 2000. So we're going to be interviewing Gerald Celente tomorrow in the second hour of the program, following Frances Emma Barwood, it's going to be a very very interesting program tomorrow night. Do not miss it. On the first-time caller line, you're on the air.
 
 [02:45:12] Caller 27 (Paul):  
 Hi. Hi, Art. This is Paul from St. Pete, Florida.

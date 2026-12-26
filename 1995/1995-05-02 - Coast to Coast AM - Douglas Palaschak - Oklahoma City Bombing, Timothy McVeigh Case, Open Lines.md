@@ -2817,7 +2817,7 @@ Yes, sir.
 Yeah. You know. First of all, you know I got that toll-free number. I want you to know
 
 [02:55:35] Art Bell:  
-What toll free number?
+What toll-free number?
 
 [02:55:36] Caller 49:  
 That the man gave out, Douglas.

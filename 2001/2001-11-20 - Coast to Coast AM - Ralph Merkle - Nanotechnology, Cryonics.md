@@ -406,7 +406,7 @@ I knew it.
 Because who was in charge of Iron Chef? William Shatner. William Shatner was on the Iron Chef.
 
 [00:26:23] Art Bell:  
-J.C. J.C. J.C. Goodbye. J.C. Goodbye. J.C. You're fading away. You're fading away. You're going. You're gone. That would be my limit of J.C. for tonight. First time caller line. You're on the air. Hello.
+J.C. J.C. J.C. Goodbye. J.C. Goodbye. J.C. You're fading away. You're fading away. You're going. You're gone. That would be my limit of J.C. for tonight. First-time caller line. You're on the air. Hello.
 
 [00:26:42] Caller 4 (Valerie):  
 Hello. I'm just giggling. I can't help it.
@@ -703,7 +703,7 @@ Thank you very much.
 And good morning. I'm Art Bell. This is Coast to Coast AM. Nanotechnology next.
 
 [00:40:56] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:32] Art Bell:  
 It certainly is. Good morning, everybody. Do you remember that movie? And the title escapes me at the moment. But they shrunk a guy down in a submarine and injected him into somebody's body to travel the blood vessels and byways of the body, and go in and fix something. It was the work of science fiction not very long ago, and I suppose in a way it still is. Actually, still is. But it suggests the world of nanotechnology, and that's the world we're about to explore with Dr. Ralph Merkle. Merky, I guess it is. Merkle. Merkle is correct. Merkle, I hope. Dr. Merkle received his Ph.D. from Stanford University in '79, where he, get this, folks, co-invented public key cryptography. Cryptography. Ha ha ha ha! Cryptography. In other words, the secret codes, I guess, that you can use, you can get on the internet now and use to keep your messages secret, even perhaps from the government. We'll ask about that. He joined Xerox PARC in 1988, where he pursued research in computational nanotechnology until 1999. He is now a principal fellow at Zyvex, where he continues to pursue research in nanotechnology. He chaired the Fourth and Fifth Foresight Conferences on Nanotechnology. Was co-recipient of the 1988 Feynman Prize for nanotechnology for theory. Was co-recipient of ACM's, I believe it's, Kanellakis Award for theory and practice, the 2000 RSA Award in mathematics, and the IEEE Kobayashi Award. My my, Dr. Merkle has published and spoken extensively on this subject. Tonight he will speak to you. Coming up in a moment. Dr. Merkle, welcome to the program.
@@ -943,7 +943,7 @@ I can duck that one real easy.
 Yeah, I hear that, doctor. Hold on, we're at the bottom of the hour, and we'll be right back. I think that's my definition of consciousness. What's yours?
 
 [00:59:59] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:01:04] Art Bell:  
 Good morning, everybody. Dr. Merkle is with us, Dr. Ralph Merkle, and we're talking about nanotechnology and right now about molecular computers-computers so powerful and so small that right now they're virtually unimaginable-and yet they're actually on the horizon. We'll get right back to Dr. Merkle. Maybe things like emotion and envy and ego are products of computational power, Doctor.
@@ -1165,7 +1165,7 @@ Well, with a powerful technology, you have a lot of possibilities. You have to b
 Yeah, I'm just looking at the present state of the world and saying not a whole lot is probably going to change. There will be bad people in the world as it goes forth, and if they have the ability to eliminate or to conduct genocide with that kind of technology, they do. Doctor, hold on, we're at the top of the hour. My guest is Dr. Merkle, and Dr. Ralph Merkle, and we're talking about very little things, very, very, very little things.
 
 [01:21:00] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:21:35] Art Bell:  
 My guest is Dr. Ralph Merkle. We're talking about nanotechnology, little bitty things that'll change our world and turn it totally upside down. That will happen. We'll get right back to him. Once again, Dr. Ralph Merkle. Doctor, welcome back.

@@ -16,7 +16,7 @@ Stop! This is the LAPD. The recording says, "We have just taken your photograph.
 Boy, it feels good to be back. I'll tell you. By the way, one more medical addendum, and my doctor doubled my dose of anti-inflammatories. I take a very, very strong anti-inflammatory, and now I'm taking twice as much. Coming up at the top of the hour is Ky Michaelson. He's a guy who built all the rockets for the movie *October Sky*. Remember that awesome movie? Ky Michaelson, top of the hour tonight.
 
 [00:23:53] Art Bell:  
-By the way, one more medical addendum for all of us, not just me. West Nile virus is sickening people far earlier this summer than usual, spreading so quickly, it's hit 33 states. I mean, you remember when it was just in New York, and now it's hit 33 states as far west as South Dakota, and they say it's going to reach California this year or next. Nobody knows how bad the mosquito-borne illness might get. Although a rapidly growing outbreak among 32 people in Louisiana began a month earlier than West Nile has ever struck in the USA, big worry indeed. But it's clear the virus, first detected in New York City a mere three years ago, has become a permanent summertime threat in most states. So apparently, in the next year or two, it will be everywhere, including where you are. First time caller line. You're on the air. Good morning,
+By the way, one more medical addendum for all of us, not just me. West Nile virus is sickening people far earlier this summer than usual, spreading so quickly, it's hit 33 states. I mean, you remember when it was just in New York, and now it's hit 33 states as far west as South Dakota, and they say it's going to reach California this year or next. Nobody knows how bad the mosquito-borne illness might get. Although a rapidly growing outbreak among 32 people in Louisiana began a month earlier than West Nile has ever struck in the USA, big worry indeed. But it's clear the virus, first detected in New York City a mere three years ago, has become a permanent summertime threat in most states. So apparently, in the next year or two, it will be everywhere, including where you are. First-time caller line. You're on the air. Good morning,
 
 [00:24:49] Caller 1 (Teresa):  
 Art.
@@ -1983,7 +1983,7 @@ You know. Could be.
 I mean, years ago we used to make rain. You know,
 
 [02:17:56] Art Bell:  
-I mean, you know. We did. First time caller line. You're on the air with Ky Michaelson. Good morning.
+I mean, you know. We did. First-time caller line. You're on the air with Ky Michaelson. Good morning.
 
 [02:18:01] Caller 6:  
 Hi, hi. I'm wondering if there's a if you can use balloons to get the rocket up high enough to where you don't need to use as much fuel to get a given payload into space.
@@ -2061,7 +2061,7 @@ You're out there, really, once you're out there, you're just step away from the 
 Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing it, you know.
 
 [02:21:26] Art Bell:  
-All right, first time caller line. You're on the air with Ky Michaelson. Good morning.
+All right, first-time caller line. You're on the air with Ky Michaelson. Good morning.
 
 [02:21:31] Caller 8:  
 Good morning there. Glad that you're back.
@@ -2298,7 +2298,7 @@ Well, I hope so too. I mean, it is-you've got to admit-under the best of circums
 Well, you know, like the amateur rockets, I mean, like NAR and Tripoli, they have a tremendous amount of rules that we have to abide by, and it's like anything else. I mean, you really have to know your stuff, and you have to be careful all the time, you know, because it's the simplest thing that will get you. That's the bottom line of it, and you have to do everything in a safe manner.
 
 [02:36:57] Art Bell:  
-All right, here we go. First time caller line, you're on the air with Ky Michaelson. Hello.
+All right, here we go. First-time caller line, you're on the air with Ky Michaelson. Hello.
 
 [02:37:00] Caller 13 (Chris):  
 Hello, Ky. My name is Chris. By the way, Art, thank you so much for the Moody Blues. It brings back a lot of memories of doing observing stars and that with Moody Blues in the background. I'm kind of curious, Ky. This one that's going up now is this one you hope to keep up for four years?
@@ -2361,7 +2361,7 @@ We went away.
 We lost our thoughts.
 
 [02:39:17] Art Bell:  
-I mean, that just blew everything right out of my mind. Wow. All right. Well, let's just continue. Okay. With the old line. I forgot what I was thinking. Believe me, that was weird. First time caller line. You're on the air with Ky Michaelson. Hello.
+I mean, that just blew everything right out of my mind. Wow. All right. Well, let's just continue. Okay. With the old line. I forgot what I was thinking. Believe me, that was weird. First-time caller line. You're on the air with Ky Michaelson. Hello.
 
 [02:39:30] Caller 14 (Dale):  
 Hi there. This is Dale from Barksdale Air Force Base.
@@ -2694,7 +2694,7 @@ All right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
 Yes. Yeah. Hi, hi, Art. Yeah, I just
 
 [02:50:59] Art Bell:  
-Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First time caller line, you're on the air with Ky Michaelson. Hello.
+Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First-time caller line, you're on the air with Ky Michaelson. Hello.
 
 [02:51:07] Caller 20:  
 Yeah, I just got a question. All fast, kind of falls along the lines of the balloons.

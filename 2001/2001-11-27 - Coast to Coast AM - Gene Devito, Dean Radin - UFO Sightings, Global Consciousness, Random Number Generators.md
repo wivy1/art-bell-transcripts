@@ -194,7 +194,7 @@ You bet. Good night. How could I resist? So, the photographs that I just mention
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:21:44] Art Bell:  
-We're just about to move into open lines for the next segment, and then Dean Radin will be here with regard to the Global Consciousness Project and so much more. Fascinating guy. Top of the hour. In the meantime, we've got that UFO photograph on my website as of the top of the hour. Take a look and let us know what you think. Watching my fast blasts, you're able at my website `artbell.com` to send me a quick little message that I see on a computer screen here. Benny in Montgomery, Alabama, sends just simply the following: "Believe in the paranormal? I didn't. But recently, I had an encounter." That's where it says it all. So many people do not believe until finally it happens to them, and then there is no choice. Let's do it. First time caller line, you're on the air. Good evening, morning, whatever. Hello.
+We're just about to move into open lines for the next segment, and then Dean Radin will be here with regard to the Global Consciousness Project and so much more. Fascinating guy. Top of the hour. In the meantime, we've got that UFO photograph on my website as of the top of the hour. Take a look and let us know what you think. Watching my fast blasts, you're able at my website `artbell.com` to send me a quick little message that I see on a computer screen here. Benny in Montgomery, Alabama, sends just simply the following: "Believe in the paranormal? I didn't. But recently, I had an encounter." That's where it says it all. So many people do not believe until finally it happens to them, and then there is no choice. Let's do it. First-time caller line, you're on the air. Good evening, morning, whatever. Hello.
 
 [00:22:39] Caller 1 (Carla):  
 Hello.
@@ -1949,7 +1949,7 @@ Well, that doesn't make sense.
 Well, I can say that I would be very disappointed if there wasn't a program somewhere.
 
 [02:28:52] Art Bell:  
-Yes. All right. Very good. Let's take a few calls. I've got to do that. First time caller line. You're on the air with Dr. Dean Radin. Hi.
+Yes. All right. Very good. Let's take a few calls. I've got to do that. First-time caller line. You're on the air with Dr. Dean Radin. Hi.
 
 [02:28:58] Caller 9:  
 Yes, sir. How are you doing tonight, Art?

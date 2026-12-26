@@ -1753,7 +1753,7 @@ Hello, Art.
 Hi.
 
 [02:10:02] Caller 20:  
-Hi there. I'm a long time listener, and so happy that you're back. To me, you are radio.
+Hi there. I'm a long-time listener, and so happy that you're back. To me, you are radio.
 
 [02:10:10] Art Bell:  
 Well, thank you.

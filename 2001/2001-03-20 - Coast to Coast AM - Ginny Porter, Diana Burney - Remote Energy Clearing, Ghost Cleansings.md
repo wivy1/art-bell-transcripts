@@ -431,7 +431,7 @@ Does that help you out a little?
 Well, that's a shame because you know, I mean it's a cliche, but it truly is a beautiful country and it's just been so messed up.
 
 [00:34:26] Art Bell:  
-I appreciate the call. First time caller on the air. Hello.
+I appreciate the call. First-time caller on the air. Hello.
 
 [00:34:30] Caller 8 (Ben):  
 Hi, this is Ben from Utah.

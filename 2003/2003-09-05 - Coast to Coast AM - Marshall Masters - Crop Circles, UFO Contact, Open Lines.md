@@ -914,7 +914,7 @@ Good morning, Art. This is Steve from Portland, Oregon.
 Hello, Steve. Yes, sir.
 
 [01:07:19] Caller 6 (Steve):  
-How are you doing? Long time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
+How are you doing? Long-time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
 
 [01:07:32] Art Bell:  
 Well, I gave you know a few clues about that last night. I mean, I stay radio oriented. You know, Ramona and myself have a radio station here in Pahrump, Nevada. That requires no minor amount of attention. I have ham radio, and I have radio, radio, radio. So you know that and basket weaving. I

@@ -14,7 +14,7 @@ Now, guess what? Today, KNYE, my radio station here in Pahrump, 95.1 on the FM d
 Good morning from the high desert. Our lines are open. Phaedra, you like that name, Phaedra? I do too. We're going to do open lines, and then top of the hour, we're going to be talking with Robert Morgan, the Bigfoot researcher. Robert Morgan, I think I've got a couple of surprises lined up for you.
 
 [00:24:08] Art Bell:  
-On the first time caller line, you are on the air. Hello, hello. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
+On the first-time caller line, you are on the air. Hello, hello. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
 [00:24:20] Caller 1 (Julie):  
 Hi, this is Julie from Kansas City.

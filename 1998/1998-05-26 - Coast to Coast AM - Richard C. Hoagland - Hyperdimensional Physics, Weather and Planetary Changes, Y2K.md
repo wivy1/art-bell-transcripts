@@ -911,7 +911,7 @@ Billions of years ago, are created by the scattering of energy in the local gala
 Richard, hold on. We'll be right back. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:04:26] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:04:59] Art Bell:  
 All right, here we go back to Richard C. Hoagland, and what I want to do is drag him back down to Earth for a moment. All right, let's for the sake of argument, because I don't want one here, assume that they are wrong, that the redshift thing is wrong, that our theory of the how everything came to be and is wrong. Assume all of that. Assume hyperdimensional physics, and now tell me what the hell's going on in Mexico and Central America, where volcanoes are popping like crazy, the ground is 200 degrees centigrade in places. Volcanism is all over the place. It's causing fires. It's not being reported. The fires finally are being reported, but not one of the causes. What's going on?
@@ -1199,7 +1199,7 @@ Not say that. I don't think strongly suggesting that there's some overarching th
 Changing consciousness. Now that's interesting. All right, hold on. We are at the top of the hour. My guest is Richard C. Hoagland, and we're talking about why things are beginning to get strange down here. That really is what we're talking about. We'll be right back.
 
 [01:24:00] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:24:51] Art Bell:  
 All right, once again, Richard C. Hoagland. Now, Richard, again, assuming all of this is true, and would you be willing to admit that your hyperdimensional concept is built on as much of a house of bricks as the conventional wisdom concept is? Yeah, in other words, if part of it is wrong, then
@@ -1868,7 +1868,7 @@ Should be very interesting.
 Look, I will obviously let you guys know.
 
 [02:08:50] Art Bell:  
-All right, let me get some calls in here. All right. Yep. All right. First time caller line. You're on the air with Richard C. Hoagland. Hi. Hi.
+All right, let me get some calls in here. All right. Yep. All right. First-time caller line. You're on the air with Richard C. Hoagland. Hi. Hi.
 
 [02:08:58] Caller 2 (Tim):  
 Hi, Art. This is Tim from Phoenix.
