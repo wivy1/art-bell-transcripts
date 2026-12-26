@@ -2838,7 +2838,10 @@ All right, I'll watch for it.
 Okay, you got it.
 
 [02:27:38] Art Bell:  
-Thank you. Take care, Art. I think a lot of people will agree with me. I do not think that any church, business, or home owner should be assessed a tax on their property. I do not think that churches should be taxed on free will offerings. I do think that religious organizations should be taxed on revenue-generating ventures that offer a book or some other item for a suggested donation. This is B.S. Free will offerings are fine. Free enterprise sales ventures should be treated as taxable income. Well, actually, I agree with that. You know what? But in terms of being taxed on their property, no. When churches and and I believe it is generally true when they have profit-making ventures, I think they are taxed, generally. Generally, I said, "East of the Rockies, you're on the air."
+All right. Thank you. Take care.
+
+[02:27:40] Art Bell:  
+Art, I think a lot of people will agree with me. I do not think that any church, business, or home owner should be assessed a tax on their property. I do not think that churches should be taxed on free will offerings. I do think that religious organizations should be taxed on revenue-generating ventures that offer a book or some other item for a suggested donation. This is B.S. Free will offerings are fine. Free enterprise sales ventures should be treated as taxable income. Well, actually, I agree with that. You know what? But in terms of being taxed on their property, no. When churches and and I believe it is generally true when they have profit-making ventures, I think they are taxed, generally. Generally, I said. East of the Rockies, you're on the air.
 
 [02:28:38] Caller 45 (Ken):  
 Good morning, Art.

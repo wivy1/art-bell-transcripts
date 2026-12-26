@@ -1740,7 +1740,7 @@ That's right.
 All right. All out of Georgia. All right. Well, it's going to be easier to find out what Philadelphia does not cover. Twelve ten. We're still holding the line open for Philadelphia. WPHT-AM twelve ten. Love to hear from you.
 
 [01:50:32] Art Bell:  
-That's what it is-live talk radio in the nighttime, going who knows where. Art, you're saying that a poll revealed that 58% of men claim that they've slept with women they actively dislike? Well, I-I CNN said that, sir. I didn't. He goes on. Could these women actually be their wives? That's from Babs in St. Louis. Yeah, you might be onto something there.
+That's what it is-live talk radio in the nighttime, going who knows where. Art, you say that a poll revealed that 58% of men claim that they've slept with women they actively dislike? Well, I-I CNN said that, sir. I didn't. He goes on. Could these women actually be their wives? That's from Babs in St. Louis. Yeah, you might be onto something there.
 
 [01:53:21] Art Bell:  
 When it rains, why don't sheep shrink? Anybody have any idea? When it rains, when sheep get wet, why don't they shrink? East of the Rockies, you're on the air.

@@ -2061,7 +2061,7 @@ It's entirely possible. As a matter of fact, that's what Doctor Greer said. Yeah
 Art, I have to apologize.
 
 [02:34:27] Art Bell:  
-Art, you're not Mel?
+All right, you're not Mel?
 
 [02:34:28] Caller 21:  
 I am Mel.
@@ -2091,7 +2091,7 @@ Then you're lying.
 I'm not Mel.
 
 [02:34:45] Art Bell:  
-Your lot, your pants are on fire.
+You're ly- your pants are on fire.
 
 [02:34:47] Caller 21:  
 I am.

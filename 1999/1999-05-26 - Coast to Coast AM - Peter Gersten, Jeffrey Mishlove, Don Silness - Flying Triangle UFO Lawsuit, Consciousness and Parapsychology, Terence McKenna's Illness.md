@@ -2211,7 +2211,13 @@ Yes, five.
 That's right. You were on for an hour before I joined you.
 
 [02:59:05] Art Bell:  
-That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way. Well, it's a good role model, Art. Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
+That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way.
+
+[02:59:17] Jeffrey Mishlove:  
+Well, it's a good role model, Art.
+
+[02:59:19] Art Bell:  
+Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
 
 [02:59:25] Caller 10 (Claudia):  
 Hi, my name's Claudia, and I'm calling from South Lake Tahoe.
@@ -2238,7 +2244,13 @@ Because I believe that the spirit is eternal. Like you were saying earlier, it's
 Well, I would say to you, I hope you're right.
 
 [03:01:47] Caller 10 (Claudia):  
-I had a joke the other day. It came to me, and it was, if you knew you were a mortal being, would you want to be someone you could live with? Okay. Good night, Doctor Mishlove.
+I had a joke the other day. It came to me, and it was, if you knew you were immortal being,
+
+[03:01:53] Art Bell:  
+Yeah.
+
+[03:01:53] Caller 10 (Claudia):  
+Wouldn't you want to be someone you could live with? Okay. Good night, Doctor Mishlove.
 
 [03:02:00] Art Bell:  
 Good night.
@@ -2250,7 +2262,13 @@ Good night.
 Bye.
 
 [03:02:02] Art Bell:  
-That was excellent. Well, delight. yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
+That was excellent.
+
+[03:02:03] Jeffrey Mishlove:  
+She's a delight.
+
+[03:02:03] Art Bell:  
+Well, yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
 
 [03:04:27] Art Bell:  
 That's what it is. Doctor Jeffrey Mishlove is my guest. Again, I want to remind you tomorrow night a very important program. If you are interested in what's been occurring in my life that has caused the recent disruptions, tomorrow night should be enlightening. This program that I should have done a long time ago- wish I could have done a long time ago. And though all of the information is not going to be apparent tomorrow night, sufficient enough of it will. A sufficiently large amount of it will that you'll be enlightened. Well, all right. Back now to my guest, Dr. Jeffrey Mishlove. Doctor, how are you doing?

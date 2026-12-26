@@ -1322,7 +1322,37 @@ President, weak president.
 Yeah, but he dole could not afford to say, if we get involved in Iraq, we cannot. We don't have the forces to get involved in the Far East if the Chinese move. He couldn't say that, but he knows it's true, because our own forces are down. We're in terrible shape. We can't wage wars on two fronts anymore, thanks to the current administration. With the Bush administration, he could say, anybody makes a move, we're going to nail them. But this guy can't say that because he knows the whole world knows that we can't do it anymore.
 
 [01:55:16] Art Bell:  
-Well, this is a precursor. In other words, we're setting things up. Thirty-third parallel, just south Baghdad. We're slicing that country and making it a real small little country, and we are. I think, and Saddam is not going to stand for that. There's going to be a reaction. Yep, he's going to respond just the way you just described three minutes ago. Yeah, sorry about that. Good luck, Art. Yeah, good luck to us. I would say the president in the next stage will have no more choice than he apparently had in this stage. As president, had to act. He had to act. Bob Dole would have eaten him alive if he had not acted. And now, by acting, he has-he's put Bob Dole in check. Not yet checkmate, but check. And and that doesn't it doesn't mean that I think it's all political. There is there's certainly a political component to it, though. Wildcard line, you're on the air. Good morning.
+Well, this is a precursor.
+
+[01:55:18] Caller 13 (George):  
+Yeah.
+
+[01:55:18] Art Bell:  
+In other words, we're setting things up. Thirty-third parallel, just south Baghdad. We're slicing that country
+
+[01:55:23] Caller 13 (George):  
+That's right.
+
+[01:55:23] Art Bell:  
+and making it a real small little country, and we are.
+
+[01:55:26] Caller 13 (George):  
+I think-
+
+[01:55:26] Art Bell:  
+And Saddam is not going to stand for that. There's going to be a reaction.
+
+[01:55:29] Caller 13 (George):  
+Yep, he's going to respond just the way you just described three minutes ago.
+
+[01:55:32] Art Bell:  
+Yeah.
+
+[01:55:33] Caller 13 (George):  
+Sorry about that. Good luck, Art.
+
+[01:55:35] Art Bell:  
+Yeah, good luck to us, I would say. The president in the next stage will have no more choice than he apparently had in this stage. As president, had to act. He had to act. Bob Dole would have eaten him alive if he had not acted. And now, by acting, he has-he's put Bob Dole in check. Not yet checkmate, but check. And and that doesn't it doesn't mean that I think it's all political. There is there's certainly a political component to it, though. Wildcard line, you're on the air. Good morning.
 
 [01:56:17] Caller 14:  
 Hi, Art. How you doing?
