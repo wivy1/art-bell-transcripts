@@ -935,7 +935,7 @@ Yeah.
 I mean, I don't know how you could miss that. Even on a poor speaker, how could you miss that?
 
 [01:15:53] Patrick Burns:  
-And that is not the Ovilus. That's not- The Ovilus has a very monotone computer voice dictionary. You know, it's very monotone, very, very electronic sounding. But that one's just really really good.
+And that is not the Ovilus. That's not- The Ovilus has a very monotone computer voice dictionary. You know, it's very monotone, very, very electronic sounding. But that one's just really, really good.
 
 [01:16:09] Patrick Burns (recording):  
 Please make your presence known to us.

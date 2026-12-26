@@ -308,7 +308,7 @@ That's a very strong statement to say there is no question that that was real wh
 That's correct. Absolutely, absolutely in the United States since the 1950s. I was told we have been given craft, and even some of our astronauts have flown these craft. Gordon Cooper, who I knew, who was a supporter of mine, I had the great privilege of. I never actually met him, but we corresponded and spoke. But he told a friend of mine, who I trust implicitly, that he himself had flown some of these craft on quite a number of occasions, and he that he was actually prepared back in 1978 to fly one of these craft and land it in front of the United Nations building in New York, if it ever came to want people wanting proof,
 
 [00:50:17] Art Bell:  
-Yeah, that would be proof, all right. But I've interviewed Gordon, never a peep. Many years, many many years ago, I interviewed Gordon, and never a peep about that.
+Yeah, that would be proof, all right. But I've interviewed Gordon, never a peep. Many years, many, many years ago, I interviewed Gordon, and never a peep about that.
 
 [00:50:28] Timothy Good:  
 Right. Well, these guys keep their secrets, you know. And but certainly, he told someone that I know, obviously who I wouldn't name. He gave a lot of information away.

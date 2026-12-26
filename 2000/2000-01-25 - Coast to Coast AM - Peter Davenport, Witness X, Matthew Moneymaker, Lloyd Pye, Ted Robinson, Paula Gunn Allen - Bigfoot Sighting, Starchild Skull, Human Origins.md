@@ -2260,7 +2260,7 @@ That is exactly what I believe and talk about in my book. So yes, that would hav
 Now that flies in the face, of course, of what your second guest said, Lloyd.
 
 [02:52:16] Lloyd Pye:  
-That's no. What I'm saying is it could. Though there are many many reports of that, yes, of sexual union, and some are do indeed produce hybrids, but others could be produced by in vitro by by manipulation by genetic manipulation because many stories about greys many stories about greys and there are other kinds of of aliens understand
+That's no. What I'm saying is it could. Though there are many, many reports of that, yes, of sexual union, and some are do indeed produce hybrids, but others could be produced by in vitro by by manipulation by genetic manipulation because many stories about greys many stories about greys and there are other kinds of of aliens understand
 
 [02:52:41] Caller 4:  
 Sure

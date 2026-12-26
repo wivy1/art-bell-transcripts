@@ -959,7 +959,7 @@ It will be placed in shallow holes that are scooped out of the dirt or in the ro
 Correct.
 
 [01:13:43] Edward A. Dames:  
-And when the sun evaporates the water in the gel, it slowly, day by day, it leaves a powdery film on the surface of almost pure anthrax spores, which are now under the force of gravity and the wind, they become a plume that drifts down from above the hills in Jerusalem into the old city, slowly infecting and continuously, I might add, infecting the population of Israel. And the Israelis will not know what hit them because the attackers will be long gone, the city will continue to be infected as long as this gel evaporates, and many many people will be will die as a result of this.
+And when the sun evaporates the water in the gel, it slowly, day by day, it leaves a powdery film on the surface of almost pure anthrax spores, which are now under the force of gravity and the wind, they become a plume that drifts down from above the hills in Jerusalem into the old city, slowly infecting and continuously, I might add, infecting the population of Israel. And the Israelis will not know what hit them because the attackers will be long gone, the city will continue to be infected as long as this gel evaporates, and many, many people will be will die as a result of this.
 
 [01:14:28] Art Bell:  
 Good son.

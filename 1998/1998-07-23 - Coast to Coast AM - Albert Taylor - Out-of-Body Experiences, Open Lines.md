@@ -920,7 +920,7 @@ Well, Art, it's a big deal. It's a life changing experience.
 Yes.
 
 [01:19:47] Albert Taylor:  
-You will never ever look at your life or anybody else's life ever again the same. So it is a big deal, and your enthusiasm is the same enthusiasm that I have for it, and I've been doing it for a long time. So I totally understand, and that's what's so positive about it. Is it's a wonderful thing to really really find out that you are more than just the physical body, and that you can do these incredible things. So your enthusiasm is justified, 110%.
+You will never ever look at your life or anybody else's life ever again the same. So it is a big deal, and your enthusiasm is the same enthusiasm that I have for it, and I've been doing it for a long time. So I totally understand, and that's what's so positive about it. Is it's a wonderful thing to really, really find out that you are more than just the physical body, and that you can do these incredible things. So your enthusiasm is justified, 110%.
 
 [01:20:16] Art Bell:  
 It's you're absolutely correct. All right, here we go. Let's see what's out in the audience. And by the way, again for my audience, we're gonna have we're gonna do an hour of calls. Then we're gonna have Al back when his book is close to coming out, August 25th. So on the first-time caller line, you're on the air with Albert Taylor. Hi.

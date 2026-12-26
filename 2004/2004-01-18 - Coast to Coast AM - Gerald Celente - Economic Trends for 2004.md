@@ -1820,7 +1820,7 @@ But I'm wondering what kind of comments you might have.
 All right. Well, traditionally, wait a minute. You mentioned the middle class. Traditionally, around the world, Gerald, civil wars don't occur until the middle class is virtually defunct, and then you have civil war. You think that you think that's true?
 
 [02:19:38] Gerald Celente:  
-Yeah, I don't see a civil war happening in this country. I really really don't. I was talking about before how in the '30s people had a dignity and but now they're so overburdened with debt and responsibility and they've lost their passion for a lot of things. I don't think they'll fight. And also, I don't to answer Bill's question: Who would have thought that Russia and China would have become probably the two most ardent capitalist countries in the world?
+Yeah, I don't see a civil war happening in this country. I really, really don't. I was talking about before how in the '30s people had a dignity and but now they're so overburdened with debt and responsibility and they've lost their passion for a lot of things. I don't think they'll fight. And also, I don't to answer Bill's question: Who would have thought that Russia and China would have become probably the two most ardent capitalist countries in the world?
 
 [02:20:11] Art Bell:  
 Well, that's true.

@@ -883,7 +883,7 @@ Okay, let me think about it. Well, I just moved recently to Washington State, an
 Really. And what did you do?
 
 [01:10:35] Caller 18 (Tanya):  
-Oh, I strange enough, I wasn't really really that scared because I've had some other experiences before. But I tried just to go back to bed. Or well, the first one I actually jumped out of bed and I said, "Okay, I better get in the shower and wake up." The second one, I just it was actually while right before I went to sleep, and I just was like, "Okay, I'm going to ignore this, put a cover over my head, and go back to bed." But it was really weird. I didn't.
+Oh, I strange enough, I wasn't really, really that scared because I've had some other experiences before. But I tried just to go back to bed. Or well, the first one I actually jumped out of bed and I said, "Okay, I better get in the shower and wake up." The second one, I just it was actually while right before I went to sleep, and I just was like, "Okay, I'm going to ignore this, put a cover over my head, and go back to bed." But it was really weird. I didn't.
 
 [01:10:59] Art Bell:  
 The words "save me" have obvious meaning. So, didn't you feel compelled to get up, investigate, and try to help somebody?

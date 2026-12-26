@@ -545,7 +545,7 @@ All right, there are many that I have interviewed, many others who see the futur
 His teachings that were given to him, and he has understood that yes, that the solar axis itself, the sun, is going to change. The places you know that normally have cold weather will have hot weather, and you know the weather itself is going to get even worse. You know where the this temperatures are going to even rise higher, and that will you know burn up the crops and dry up the earth. That nothing will you know be able to grow, but it is true that the sun itself is you know being affected by this also.
 
 [01:09:04] Art Bell:  
-In farmers' fields around the world, in many many places in the world, as a matter of fact, even tonight, for the first time ever in the state of Virginia, there is a very complex what we call crop circle. These are strange formations in farmers' crops. Does Grandfather know anything about what these may be, and why they happen?
+In farmers' fields around the world, in many, many places in the world, as a matter of fact, even tonight, for the first time ever in the state of Virginia, there is a very complex what we call crop circle. These are strange formations in farmers' crops. Does Grandfather know anything about what these may be, and why they happen?
 
 [01:10:30] Grandfather 1:  
 [Speaking Hopi]

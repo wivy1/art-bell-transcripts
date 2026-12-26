@@ -1832,7 +1832,7 @@ Do you think we're doing the leading research right now?
 I think. I think the answer to that is yes. I believe the answer that is yes. You look at some of the theoretical work that Kip Thorne is doing, Doctor Gott in the United States. This is wonderful work, but again, I'm not naive. There's there is work going on in other areas in China. I don't know.
 
 [01:46:20] Art Bell:  
-You do understand that what you're saying to a lot tonight to many many people out there, including me by the way, is a complete blow away. We had no idea that such experimentation was underway anywhere, much less here, much less Long Island.
+You do understand that what you're saying to a lot tonight to many, many people out there, including me by the way, is a complete blow away. We had no idea that such experimentation was underway anywhere, much less here, much less Long Island.
 
 [01:46:36] David Anderson:  
 Well, I think the interesting thing is is that you know the I think the hardest part is like I said earlier. Sometimes we shrink all this magic in the world to the size of our daily routines, and you know we have a lot of cultural and biological evolution where we're conditioned that time is a certain thing. But what's interesting is these concepts, like for instance, we were just talking before the last break about reversing time travel and the death of cause and effect. This is taught. This concept of space time diagrams and closed time-like curves is now taught in college level physics courses, and this is not. But what's interesting is because we don't see the effects of this apparent in our daily lives, and we haven't been exposed to it, we don't accept it, we don't think about it. It doesn't mean it's not there.

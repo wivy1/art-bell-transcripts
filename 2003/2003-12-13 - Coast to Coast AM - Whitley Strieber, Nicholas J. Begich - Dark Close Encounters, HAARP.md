@@ -638,7 +638,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 You know, actually, HAARP could make a claim just like that, from coast to coast and worldwide, because what they do has exactly that kind of reach. What they're blasting up from the ground in Alaska to the ionosphere has exactly that kind of reach. That's what we're talking about. Doctor Begich, would it be possible to take a very active, very aggressive, even military person and have them become lethargic?
 
 [01:06:47] Nick Begich:  
-Yeah, absolutely. In fact, that's you know when you look at what's happening in terms of military science right now, this is one of the big initiatives. It's not just about HAARP. HAARP is just one of many many systems being developed that essentially utilize energy for a number of weapons applications, including debilitating troops in the field by using energy as the base rather than bullets and bombs,
+Yeah, absolutely. In fact, that's you know when you look at what's happening in terms of military science right now, this is one of the big initiatives. It's not just about HAARP. HAARP is just one of many, many systems being developed that essentially utilize energy for a number of weapons applications, including debilitating troops in the field by using energy as the base rather than bullets and bombs,
 
 [01:07:11] Art Bell:  
 Or even potentially set up a state where the person's nearly frightened to death.

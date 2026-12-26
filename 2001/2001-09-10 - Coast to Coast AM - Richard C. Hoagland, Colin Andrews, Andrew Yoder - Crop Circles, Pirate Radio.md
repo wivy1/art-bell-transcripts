@@ -920,7 +920,7 @@ Yeah, really, it is.
 And then there are various motivations though. Some of them I've heard are quite political. For example, some very anti whatever president's in office or anti U.S. or whatever, right?
 
 [01:07:13] Andrew Yoder:  
-Yeah, there are plenty of stations that are political to one extent or another. Usually, most of the pirates on shortwave, at least, aren't really really extremely serious. Most of them, at least, have some fun on the air. Most of them aren't, you know, out there every night trying to overthrow the government.
+Yeah, there are plenty of stations that are political to one extent or another. Usually, most of the pirates on shortwave, at least, aren't really, really extremely serious. Most of them, at least, have some fun on the air. Most of them aren't, you know, out there every night trying to overthrow the government.
 
 [01:07:34] Art Bell:  
 Yeah. How much would it cost, just from a curiosity point of view? Of course, to set up a shortwave pirate station that would be somewhat effective. And anyway, if you did it on the cheap,

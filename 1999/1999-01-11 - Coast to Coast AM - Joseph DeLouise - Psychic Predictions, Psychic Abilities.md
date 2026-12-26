@@ -2194,7 +2194,7 @@ Name's Robert.
 Hi.
 
 [02:19:43] Caller 11 (Robert):  
-And I even had to use my mind powers to get on this line. Usually, months I've tried. What I've done is I dialed and then I kept pressing redial. I said, “Wait a second.” Didn't press redial. I did. Sure enough, I got through. What I was wondering, which I believe is true, maybe you can do a show on it to help people concentrate on good things. On good things. Of course, you put a little fear into them of things more likely yet to come. But of course, you can see into the future, and then many many times I could see things and try to help people, and but I believe by you can make these things happen too.
+And I even had to use my mind powers to get on this line. Usually, months I've tried. What I've done is I dialed and then I kept pressing redial. I said, “Wait a second.” Didn't press redial. I did. Sure enough, I got through. What I was wondering, which I believe is true, maybe you can do a show on it to help people concentrate on good things. On good things. Of course, you put a little fear into them of things more likely yet to come. But of course, you can see into the future, and then many, many times I could see things and try to help people, and but I believe by you can make these things happen too.
 
 [02:20:27] Art Bell:  
 Oh yeah, that's coming back full circle to where we were, Joseph. In other words, sometimes you said yourself that you have done PK. You did it with dice in Vegas.

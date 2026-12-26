@@ -2316,7 +2316,7 @@ Wrote a wait a minute-you wrote a dead cat poem.
 I wrote I wrote a poem about this dead cat.
 
 [02:21:55] Art Bell:  
-Well, send all right. Send me the poem, and if it's really really good, I'll read it. Dead cat poems. Who'd write a poem about a dead cat? Imagine having sleep paralysis with a cat in the room. Eat your nose, or something. All right, here we go to our international line. You are on the air. Good morning. Where are you calling from, please?
+Well, send all right. Send me the poem, and if it's really, really good, I'll read it. Dead cat poems. Who'd write a poem about a dead cat? Imagine having sleep paralysis with a cat in the room. Eat your nose, or something. All right, here we go to our international line. You are on the air. Good morning. Where are you calling from, please?
 
 [02:22:24] Caller 35:  
 Good morning. I'm calling from Australia. Australia,

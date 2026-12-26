@@ -1053,7 +1053,7 @@ Hi, brother.
 Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you really do agree from what you've been saying on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
 
 [01:49:03] Dannion Brinkley:  
-Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
+Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really, really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
 
 [01:49:15] Caller 4 (Jack):  
 Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And I have one simple question to ask you, basically, and what will help or me.

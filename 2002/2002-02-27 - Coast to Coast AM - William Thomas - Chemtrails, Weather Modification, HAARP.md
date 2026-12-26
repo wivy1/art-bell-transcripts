@@ -2094,7 +2094,7 @@ Ma'am, you're right on the mark. You're right on the mark there. The National Ce
 Well, that's what we have here in Arizona. I don't know about the other states.
 
 [02:23:52] Art Bell:  
-Well, you're in a very similar climate to that which I am here. You're probably 10 degrees on average above us in Phoenix, but, ma'am, confirm what I'm saying. Normally here in the desert, it's very warm even in the winter. Certainly most of the months of the year, very warm during the day. But then, of course, in the city, and if you're really in the middle of Phoenix, it might not cool down as much at night because of the amount of concrete. But out here where I am, with radiational cooling, you get oh my gosh, 30, 40, 50 degrees difference between many days and many many nights, right?
+Well, you're in a very similar climate to that which I am here. You're probably 10 degrees on average above us in Phoenix, but, ma'am, confirm what I'm saying. Normally here in the desert, it's very warm even in the winter. Certainly most of the months of the year, very warm during the day. But then, of course, in the city, and if you're really in the middle of Phoenix, it might not cool down as much at night because of the amount of concrete. But out here where I am, with radiational cooling, you get oh my gosh, 30, 40, 50 degrees difference between many days and many, many nights, right?
 
 [02:24:28] Caller 10 (Lee):  
 Well, it has been cooling down here lately in Phoenix. It's been warm in the evening.

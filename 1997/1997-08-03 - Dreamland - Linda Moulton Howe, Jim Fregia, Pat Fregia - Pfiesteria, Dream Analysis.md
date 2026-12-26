@@ -167,7 +167,7 @@ Yeah.
 And I have a way with electronics. I am obsessed, as I am with most things in my life. And when I have something that is broken, I have spent sometimes Days on end working on this stupid piece of equipment, not being able to find the problem, to the point where I'm dead tired and I just I drop in bed, boom, drop. This was years ago, and then I would wake up the next morning and lo and behold, even though I have no conscious recollection of a dream telling me the answer, I walk into the room where this piece of equipment is, and within minutes I have solved the problem.
 
 [00:36:29] Jim Fregia:  
-Absolutely, and this is extremely common. It's recorded many many times of people who solve problems like this, many inventions. For example, Eli Whitney invented the sewing machine as a direct result of a dream.
+Absolutely, and this is extremely common. It's recorded many, many times of people who solve problems like this, many inventions. For example, Eli Whitney invented the sewing machine as a direct result of a dream.
 
 [00:36:41] Art Bell:  
 Really?

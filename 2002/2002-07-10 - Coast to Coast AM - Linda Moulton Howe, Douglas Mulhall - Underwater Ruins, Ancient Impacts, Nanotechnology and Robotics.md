@@ -1289,10 +1289,10 @@ Hello, Art. Hello, honored guest. I've been trying to call you for years and yea
 Yes, sir.
 
 [02:49:45] Caller 6:  
-And I grew up with reading science fiction and watching science fiction programs, and my poison of choice when it came to science fiction has always been Star Trek: Next Generation and the continuing stories thereon. And one of the things that they really focused on was nanite technology, and the fact that it's getting to the point now where we can actually see it possibly happening is really exciting. My question for the guest is: Does he really believe that these things will be possible? I mean, I know he's saying this, but does he really really believe this and deep inside?
+And I grew up with reading science fiction and watching science fiction programs, and my poison of choice when it came to science fiction has always been Star Trek: Next Generation and the continuing stories thereon. And one of the things that they really focused on was nanite technology, and the fact that it's getting to the point now where we can actually see it possibly happening is really exciting. My question for the guest is: Does he really believe that these things will be possible? I mean, I know he's saying this, but does he really, really believe this and deep inside?
 
 [02:50:24] Art Bell:  
-All right, well, it's kind of like where's my robot? Yeah, I know the Sony, but in other words, some of these things they're incredible, they're amazing to imagine, as this caller just said. But do you really really believe they will manifest as you hope?
+All right, well, it's kind of like where's my robot? Yeah, I know the Sony, but in other words, some of these things they're incredible, they're amazing to imagine, as this caller just said. But do you really, really believe they will manifest as you hope?
 
 [02:50:40] Douglas Mulhall:  
 Art, one of the main points I make in the book is this collision of futures that we face. Nothing is certain, and that is really the conclusion that I have come to is that it's it is dangerous to predict the future. You can certainly prognosticate and you can make suppositions about it, but to say that one future or the other is going to take place is very dangerous. And I think that there's just as equal a possibility that due to cultural limitations or climate changes or other natural occurrences, we may not reach this point.

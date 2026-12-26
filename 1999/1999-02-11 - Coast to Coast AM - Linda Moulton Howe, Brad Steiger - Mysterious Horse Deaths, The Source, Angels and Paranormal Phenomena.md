@@ -1290,7 +1290,7 @@ And there are skeletal remains which I have designated all over the United State
 All of this is covered, by the way, in The Source, folks.
 
 [01:53:59] Brad Steiger:  
-Yes, it is. Yes, it is. Now, I of course, and I think the situation there, because the Army Corps of Engineers just covered everything again under tons and tons and tons of rock and gravel to avoid having what they said a political incident. Now, I've said before, and I've said to my Native American friends, because I am a have been adopted by the Seneca, I'm Wolf Clan Seneca. I'm married to a Swedish Chippewa, and our concern, we support many many Native American charities. The Native Americans will always be the Aboriginal people of record.
+Yes, it is. Yes, it is. Now, I of course, and I think the situation there, because the Army Corps of Engineers just covered everything again under tons and tons and tons of rock and gravel to avoid having what they said a political incident. Now, I've said before, and I've said to my Native American friends, because I am a have been adopted by the Seneca, I'm Wolf Clan Seneca. I'm married to a Swedish Chippewa, and our concern, we support many, many Native American charities. The Native Americans will always be the Aboriginal people of record.
 
 [01:54:48] Art Bell:  
 That's right.

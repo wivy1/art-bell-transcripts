@@ -95,7 +95,7 @@ Oh, I meant to ask you that. Where was Larry?
 Larry was in a suburb outside of Los Angeles when this whole thing occurred.
 
 [00:05:36] Art Bell:  
-Now, I'm not a big expert on airports, but I know LAX is really really controlled airspace.
+Now, I'm not a big expert on airports, but I know LAX is really, really controlled airspace.
 
 [00:05:45] Mark Barry:  
 Oh yeah.
@@ -254,7 +254,7 @@ I'm sorry. What was that?
 I said after the children took the lawn chair. I assume the authorities found Larry.
 
 [00:13:30] Mark Barry:  
-Yes, yeah, they found him quite quick, and at first the FAA didn't know what he had done. They knew he had done something wrong. They knew he had violated some rules, but they actually could not do anything to him until they figured out. And he was fined, and but it really really wasn't that big of a deal. And later he went on a little touring circuit and went on David Letterman.
+Yes, yeah, they found him quite quick, and at first the FAA didn't know what he had done. They knew he had done something wrong. They knew he had violated some rules, but they actually could not do anything to him until they figured out. And he was fined, and but it really, really wasn't that big of a deal. And later he went on a little touring circuit and went on David Letterman.
 
 [00:13:54] Art Bell:  
 I would imagine even the FAA would have some bit of sense of humor about this.

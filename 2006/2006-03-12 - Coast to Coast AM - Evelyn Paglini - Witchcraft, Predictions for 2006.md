@@ -509,7 +509,7 @@ For fear of being called a kook, or they're not real.
 All right. Well, you won't get that from me. So
 
 [00:29:01] Caller 8:  
-I understand that. And the thing that really really got me going last night was when they the guest that you had on said they were moving towards the Tucson area.
+I understand that. And the thing that really, really got me going last night was when they the guest that you had on said they were moving towards the Tucson area.
 
 [00:29:14] Art Bell:  
 That's right.

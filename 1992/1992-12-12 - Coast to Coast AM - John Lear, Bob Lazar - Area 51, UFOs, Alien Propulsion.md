@@ -1249,7 +1249,7 @@ Yes.
 Holy mackerel!
 
 [01:52:16] John Lear:  
-And the bottom line is, yes, you could very easily build a time machine-not very easily, but a lot simpler than you might think-to go forward. Now it's much much more difficult to go back in time, but it can be done.
+And the bottom line is, yes, you could very easily build a time machine-not very easily, but a lot simpler than you might think-to go forward. Now it's much, much more difficult to go back in time, but it can be done.
 
 [01:52:30] Caller 12:  
 Well, Billy Meier, I understand, went back to the 15th century in France in his stories and gave the Frenchman some information on a battery-operated light, which he later looked up in a encyclopedia when he got back to our time. Wow! You heard about that, probably?

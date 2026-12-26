@@ -530,7 +530,7 @@ Right.
 Now, have there been demonstrations in the U.S. or Russia of things larger, heavier, bigger?
 
 [00:47:08] Loyd Auerbach:  
-Well, you know, the interesting thing is that we do set limits on what we even believe we can possibly witness there. There was a researcher named Kenneth Batcheldor who, many many decades back in the '60s, he came up with two things that really prevent us from doing big things.
+Well, you know, the interesting thing is that we do set limits on what we even believe we can possibly witness there. There was a researcher named Kenneth Batcheldor who, many, many decades back in the '60s, he came up with two things that really prevent us from doing big things.
 
 [00:47:26] Art Bell:  
 All right, hold that thought. We have a break. Okay, so I want to underscore that Lumen spot. I really do. I've had a whole bunch of people have emailed me. They all know how bad my back has been, and all I can tell you is it works. Honestly, for me, it worked. It's the only thing in all these years that has worked for my back. So there, you know, this LED therapy is amazing stuff. So what I would suggest to you is look into it. I can't absolutely say it's going to work for everybody. I can only tell you that in a world of tried everything, all my life, it's the only thing that actually ever worked. Loyd, welcome back.

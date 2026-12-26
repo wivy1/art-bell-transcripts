@@ -1670,7 +1670,7 @@ I'm 27 now. And there was this field of woods that we always used to play around
 Right.
 
 [02:19:50] Caller 12 (Kieran):  
-And a friend of mine, Sam and I, we were up one night. He was spending the night at my parents' house, and we had noticed really really strange brightness in the air. And then there was a slam in the woods, just like you'd hear in a car crash.
+And a friend of mine, Sam and I, we were up one night. He was spending the night at my parents' house, and we had noticed really, really strange brightness in the air. And then there was a slam in the woods, just like you'd hear in a car crash.
 
 [02:20:09] Art Bell:  
 Right.

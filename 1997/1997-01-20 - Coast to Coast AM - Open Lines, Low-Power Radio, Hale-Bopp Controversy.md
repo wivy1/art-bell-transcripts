@@ -2543,7 +2543,7 @@ Yeah, I mean it's really easy to over here. It's really a different lifestyle. I
 That's right.
 
 [02:09:54] Caller 36:  
-I joined the military to get get away from the Reagan years. I kind of self exiled and I've just been overseas since 1985. And I don't really really want to come back right now, but about time I suppose. I've got two kids. I'm a single parent and I'm all I see on is on the news about the crime and the drugs and everything. Kind of concerned about that there. Here it's real safe. Kids can go out pretty much and.
+I joined the military to get get away from the Reagan years. I kind of self exiled and I've just been overseas since 1985. And I don't really, really want to come back right now, but about time I suppose. I've got two kids. I'm a single parent and I'm all I see on is on the news about the crime and the drugs and everything. Kind of concerned about that there. Here it's real safe. Kids can go out pretty much and.
 
 [02:10:18] Art Bell:  
 Well, there have been a lot of changes. And you're in the situation I'm in. If you don't come back pretty soon, you probably won't come back at all.

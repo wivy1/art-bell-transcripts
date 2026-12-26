@@ -2882,7 +2882,7 @@ Yeah, me too.
 I really hope.
 
 [02:16:55] Caller 26:  
-Also, who do you think can carry on your legacy when you know after you're gone many many years in the future? Do you see anyone who can pick up from you when you're going to?
+Also, who do you think can carry on your legacy when you know after you're gone many, many years in the future? Do you see anyone who can pick up from you when you're going to?
 
 [02:17:07] Art Bell:  
 Asia, Asia Rayne Bell is the name that comes to mind.

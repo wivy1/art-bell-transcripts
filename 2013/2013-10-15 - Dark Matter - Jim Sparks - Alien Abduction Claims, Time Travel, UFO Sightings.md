@@ -965,7 +965,7 @@ Well, the interaction has been going on up to the last few months. So, so it's a
 You're allowed to plug the book. Plug the book. I don't care.
 
 [03:00:57] Jim Sparks:  
-Okay, if you go onto my website, it's `jim-sparks.com`, and you know, you look up the for listeners of the Art Bell show. And when I wrote this work, I wrote this work in much much more detail than I have in two or three or four or five hours to talk about it. And it goes into those things in much more graphic detail, and that way, you know, a lot of these questions can be answered, and that's the reason I wrote The Keepers, and I wrote The Keepers in a way that as if it were you, and what would you do? And then you get to see what I do, and okay, that's the best. Yeah, that's the best thing I can do with that.
+Okay, if you go onto my website, it's `jim-sparks.com`, and you know, you look up the for listeners of the Art Bell show. And when I wrote this work, I wrote this work in much, much more detail than I have in two or three or four or five hours to talk about it. And it goes into those things in much more graphic detail, and that way, you know, a lot of these questions can be answered, and that's the reason I wrote The Keepers, and I wrote The Keepers in a way that as if it were you, and what would you do? And then you get to see what I do, and okay, that's the best. Yeah, that's the best thing I can do with that.
 
 [03:01:39] Art Bell:  
 All right.

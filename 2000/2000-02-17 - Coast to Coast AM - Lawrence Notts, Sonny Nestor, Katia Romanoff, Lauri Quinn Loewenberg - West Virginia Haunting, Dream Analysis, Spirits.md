@@ -2369,7 +2369,7 @@ Right.
 "I don't want to hear it. This is what the Bible says." So they cut you off and they have nothing more to say about it.
 
 [02:24:38] Katia Romanoff:  
-Yes, yeah, that's the standard Protestant fundamentalist response, and it's sad, but fortunately, there's a whole wave of people who are evolving and moving into the open-minded modern world. But yes, many many Christians will have their faith shaken by some of these new, but really aren't new; they're ancient beliefs, and many will cry, "That's of the devil." It's so easy to point out things as being of the devil.
+Yes, yeah, that's the standard Protestant fundamentalist response, and it's sad, but fortunately, there's a whole wave of people who are evolving and moving into the open-minded modern world. But yes, many, many Christians will have their faith shaken by some of these new, but really aren't new; they're ancient beliefs, and many will cry, "That's of the devil." It's so easy to point out things as being of the devil.
 
 [02:25:12] Art Bell:  
 Sure, that's a lot. I'm not so sure about needing a new religion. You know, some great mixture of the world's current religions, why do we need a new one? The old ones are still causing lots of trouble.

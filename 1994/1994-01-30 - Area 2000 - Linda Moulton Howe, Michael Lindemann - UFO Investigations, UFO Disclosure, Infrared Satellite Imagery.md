@@ -572,7 +572,7 @@ But that would be, I thought, well, there's a way. They could begin opening up, 
 [00:49:08] Michael Lindemann:  
 Well, I agree. I think Roswell is the ideal venue to do this, and if anyone's going to do it, this is a good way to do it. I think we have to acknowledge where the real problems lie.
 
-We live in a world today which is extremely shaky, and many many people are turning to very rigid belief systems to sort of protect themselves against the basic uncertainty of life, what we see above all is a split between sort of rationalism on the one side and religious fundamentalism on the other.
+We live in a world today which is extremely shaky, and many, many people are turning to very rigid belief systems to sort of protect themselves against the basic uncertainty of life, what we see above all is a split between sort of rationalism on the one side and religious fundamentalism on the other.
 
 And I think our government knows that where the real problem lies is in a very large and growing group of believers, not just Christians, but believers literally worldwide from various religious persuasions, who will see this as the absolute proof of the end time, and that is a formula for disaster.
 

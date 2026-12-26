@@ -326,7 +326,7 @@ All right, now go down, image number 6. This is now the detailed binary decoding
 That's right.
 
 [00:16:12] Richard C. Hoagland:  
-By our your friends Carl and Frank out to M13. It would take 26,000 light-years to get there. 26,000 years because that's as far away as M13 is, and obviously nobody's going to get the message for many many years because it was only sent in '74. Somebody quote intercepted the message, knew we had sent it. Now, if you go through this decoding, if you look at image number 6 on the right, you'll see a series of English subtitles, numbers one to ten, number labels, atomic numbers. This is your code for decoding the message. All right. And if you look about midway down, around where the little figure of the guy is in the middle, there's a little humanoid figure.
+By our your friends Carl and Frank out to M13. It would take 26,000 light-years to get there. 26,000 years because that's as far away as M13 is, and obviously nobody's going to get the message for many, many years because it was only sent in '74. Somebody quote intercepted the message, knew we had sent it. Now, if you go through this decoding, if you look at image number 6 on the right, you'll see a series of English subtitles, numbers one to ten, number labels, atomic numbers. This is your code for decoding the message. All right. And if you look about midway down, around where the little figure of the guy is in the middle, there's a little humanoid figure.
 
 [00:16:57] Art Bell:  
 I see him. Yes.

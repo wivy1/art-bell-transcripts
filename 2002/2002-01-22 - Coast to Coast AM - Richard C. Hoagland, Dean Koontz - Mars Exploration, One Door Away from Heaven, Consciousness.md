@@ -998,7 +998,7 @@ All right. Another hour it shall be. Stay right there. I'm Art Bell. All good th
 Koontz is here and he's all yours this hour. This is an eerie song and this is the song that man was talking about. Pretty eerie, huh? Phaedra, what a name! I am convinced that playing this song, talking about it, and we're going to check the birth records. That a year from now we're going to have a lot of little Phaedras running around out there. We'll see.
 
 [02:35:08] Art Bell:  
-Once again, here is Dean Koontz, and there is he's got, of course, many many books. His latest is One Door Away from Heaven, in which he actually mentions me. Oh, I meant to ask, how did you decide to? How did that come about?
+Once again, here is Dean Koontz, and there is he's got, of course, many, many books. His latest is One Door Away from Heaven, in which he actually mentions me. Oh, I meant to ask, how did you decide to? How did that come about?
 
 [02:35:26] Dean Koontz:  
 Well, I deal with subjects in this book, not to give anything away, but I deal with the possibility of extraterrestrial life. And when there was a couple of characters in this book who were fascinated with that subject, and are two of the most fun characters I've ever written, when they were in a conversation and something untoward had just happened, or something particularly strange had happened, it would fall to them immediately as I was writing the piece. When I'm writing dialogue, a lot of times, if it's really going well, I almost don't write it. It flows as if I'm listening to it.

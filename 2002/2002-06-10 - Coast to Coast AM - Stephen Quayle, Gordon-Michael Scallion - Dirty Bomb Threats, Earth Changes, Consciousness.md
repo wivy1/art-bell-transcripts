@@ -497,7 +497,7 @@ How much Al Qaeda do you think we have crushed?
 Are you serious?
 
 [00:39:19] Stephen Quayle:  
-I'm serious. You know, I've talked to servicemen and had guys call and say, you know, their parents and their parents have called me and said, "Listen, my son says when you see the reports that they killed two or three hundred, they're lucky to find two or three." And that's what I think is really really wrong. We're getting lies, yet the issues demand the truth. You remember when this whole thing started? That we were told right out we're not going to get much information. Then it went to we're going to have a whole department of disinformation. The Pentagon. The people got up.
+I'm serious. You know, I've talked to servicemen and had guys call and say, you know, their parents and their parents have called me and said, "Listen, my son says when you see the reports that they killed two or three hundred, they're lucky to find two or three." And that's what I think is really, really wrong. We're getting lies, yet the issues demand the truth. You remember when this whole thing started? That we were told right out we're not going to get much information. Then it went to we're going to have a whole department of disinformation. The Pentagon. The people got up.
 
 [00:39:48] Art Bell:  
 I don't remember.

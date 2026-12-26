@@ -710,7 +710,7 @@ Members are going to be very mad at you.
 No, no, no, not me. It's you. They want to choke. I've got the facts right here. All right, so go ahead, lay it out.
 
 [00:48:46] Richard C. Hoagland:  
-Okay, so where did we last leave it? We've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many many years, since back in 1983 when I started to take this all seriously. And at the UN in 92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
+Okay, so where did we last leave it? We've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many, many years, since back in 1983 when I started to take this all seriously. And at the UN in 92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
 
 [00:49:12] Art Bell:  
 Right.

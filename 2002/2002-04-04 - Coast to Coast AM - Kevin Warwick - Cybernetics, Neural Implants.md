@@ -818,7 +818,7 @@ That's right. That's right. The moment in the operation when the there's an arra
 When you say fire it in, what do you mean? A hundred connections? How do you fire a hundred connections at once?
 
 [00:56:19] Kevin Warwick:  
-Well, it's on a little array. It's on a like a hairbrush, but much much smaller, obviously. And the whole array is fired in one go with a very a sort of miniature pneumatic drill.
+Well, it's on a little array. It's on a like a hairbrush, but much, much smaller, obviously. And the whole array is fired in one go with a very a sort of miniature pneumatic drill.
 
 [00:56:31] Art Bell:  
 Oh, you're kidding! You mean so if you could picture this a little tiny millions of little brushes, little connection points, and it's fired in to the nerve? How do they match, or do they just assume that they're going to get x number of connections to the nerve, firing it in?
@@ -1358,7 +1358,7 @@ Yeah, the computer would be just like a telephone network connects one human to 
 Yeah, you talk about posthumans. What kind of society posthumans would live in? What do you mean by What do you mean by posthumans? You mean your you or and or your successors? What do you mean?
 
 [01:41:21] Kevin Warwick:  
-Well, I think different people mean different things by it. I think there are some more philosophical views of it. My own view would be that the cyborg, an upgraded human with capabilities, I would see it more from the mental side, not the Six Million Dollar Man type thing with physical capabilities, but more with much much more mental capabilities. And the posthuman would be that simply cyborgs that have the ability to communicate by thinking to each other, have different senses that humans don't have, and because they have a brain linked to a computer, have the power of thinking in many many dimensions, which humans are very much restricted to thinking in three or four dimensions.
+Well, I think different people mean different things by it. I think there are some more philosophical views of it. My own view would be that the cyborg, an upgraded human with capabilities, I would see it more from the mental side, not the Six Million Dollar Man type thing with physical capabilities, but more with much much more mental capabilities. And the posthuman would be that simply cyborgs that have the ability to communicate by thinking to each other, have different senses that humans don't have, and because they have a brain linked to a computer, have the power of thinking in many, many dimensions, which humans are very much restricted to thinking in three or four dimensions.
 
 [01:42:09] Art Bell:  
 So, in other words, ultimately, you could imagine with a high bandwidth connection an interface to a human brain, which would mean that the brain would be on the internet.

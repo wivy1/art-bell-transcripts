@@ -1741,7 +1741,7 @@ Holy mackerel!
 One of the yeah, and he was the band leader, or he played in the band. I wasn't quite sure. He seemed to be kind of like my boss, but not exactly. And I knew that we were intimately involved as more than just friends, and he was married, and not to me, and as we walked toward the hotel, it was you know the doorman that opened the door, and it was a nice, fancy hotel, like in the movies. And he said, "Hello, good evening," and we walked in, and
 
 [01:33:10] Art Bell:  
-Kind of like he'd seen you many many times before.
+Kind of like he'd seen you many, many times before.
 
 [01:33:14] Caller 24 (Sheila):  
 Correct. And we were there was a respect in his greeting, okay? And I knew that we were on the big band circuit, whatever that was. I knew they were in Chicago. We had been in. We started out in Florida. We went to where was it in the South? Not New Orleans, somewhere in there. And then it came up to Kansas City, Chicago, and we were heading to L.A. At the time, I had a friend who was kind of a older. Well, she was an older lady, and her husband had been a band leader for MGM Grand.

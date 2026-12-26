@@ -200,7 +200,7 @@ Well, it was my understanding that 30 minutes elapsed, and then they played the 
 Yeah, because the commissioner called them in their locker room and said, "You can't do that. You have to go out there and finish the game."
 
 [00:29:38] Art Bell:  
-That's right. They certainly did. But okay. I you know look I, and then bottles and stuff were thrown, and I guess people were really really pissed.
+That's right. They certainly did. But okay. I you know look I, and then bottles and stuff were thrown, and I guess people were really, really pissed.
 
 [00:29:49] Caller 2 (Brandy):  
 I was really, really mad.

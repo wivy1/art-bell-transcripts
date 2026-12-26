@@ -140,7 +140,7 @@ I have a special request for you.
 Yes.
 
 [00:17:59] Art Bell:  
-And that is it comes from several listeners. We're about after the bottom of the hour to get into some incredible examples of reverse speech, but the big first debate is coming this Sunday, and I've had many many people fax me already and say, "Be sure David records the full debate."
+And that is it comes from several listeners. We're about after the bottom of the hour to get into some incredible examples of reverse speech, but the big first debate is coming this Sunday, and I've had many, many people fax me already and say, "Be sure David records the full debate."
 
 [00:18:21] David John Oates:  
 I have every intention of doing that. In point of fact, I did have a camping trip scheduled for my family this weekend, and much to my daughter's dismay, I cancelled the trip.

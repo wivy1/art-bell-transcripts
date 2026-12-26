@@ -934,7 +934,7 @@ I was even a little concerned about calling the police because I had killed some
 With you all the way. With you all the way.
 
 [01:25:44] Jonathan Reed:  
-And at that point, comfort seemed to be to contact my friends who knew me, who I knew, and so I just did that. I called my girlfriend; she wasn't home. I left a message: "Call me, please, immediately." I called other friends that I worked with; they weren't available. I called my very best friend Gary, and I left him a message, and he called me back within just a few minutes. And I literally said, "Help me." I'm sick. My dog has been killed. Susie's dead, and I'm home, and I need some help. And he said, I'll be there. And he immediately came, and I told him the story. And of course, he didn't believe me, but he was my good friend for many many years, and he listened. So he came. He knew I was sick. He came and sat in my living room.
+And at that point, comfort seemed to be to contact my friends who knew me, who I knew, and so I just did that. I called my girlfriend; she wasn't home. I left a message: "Call me, please, immediately." I called other friends that I worked with; they weren't available. I called my very best friend Gary, and I left him a message, and he called me back within just a few minutes. And I literally said, "Help me." I'm sick. My dog has been killed. Susie's dead, and I'm home, and I need some help. And he said, I'll be there. And he immediately came, and I told him the story. And of course, he didn't believe me, but he was my good friend for many, many years, and he listened. So he came. He knew I was sick. He came and sat in my living room.
 
 [01:26:43] Art Bell:  
 Mm-hmm.

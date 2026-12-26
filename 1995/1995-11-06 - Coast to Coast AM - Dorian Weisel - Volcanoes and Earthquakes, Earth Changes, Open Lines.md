@@ -930,7 +930,7 @@ That's right.
 Hawaii is a shield volcano, and essentially the magma is coming from deep within the Earth, rather than the source of magma in stratovolcanoes being more a shallower.
 
 [01:03:37] Art Bell:  
-All right, I've got you. Now we're very short on time. We're at the bottom of the hour here. Vesuvius, many many earthquakes under Vesuvius. I saw a CBS piece about Sunday a week ago that said, and they showed an Italian geologist who said she thinks Vesuvius is getting ready to blow. Now, when we come back, I want to ask you about that. Stay right there, Dorian.
+All right, I've got you. Now we're very short on time. We're at the bottom of the hour here. Vesuvius, many, many earthquakes under Vesuvius. I saw a CBS piece about Sunday a week ago that said, and they showed an Italian geologist who said she thinks Vesuvius is getting ready to blow. Now, when we come back, I want to ask you about that. Stay right there, Dorian.
 
 [01:06:25] Art Bell:  
 Here I am. My guest is Dorian Weisel, and he is about a quarter mile from the Kilauea crater, active crater on Kilauea on the Big Island in Hawaii, and he'll be back here in just one second. You know, he says he doesn't mind living a quarter mile from the crater, but somehow I don't think I could do it. I'd have dreams about waking up in the middle of the night to a sort of a sizzling sound, looking down and seeing hot lava all around my bed, filling up my house like water would fill a house during a rainstorm, slowly rising higher and higher. The bed catching flames. You get the picture. But I guess it's not that way. 

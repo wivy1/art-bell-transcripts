@@ -2407,7 +2407,7 @@ Most of it is actually no. It's far more civilized now than it is then. I'll tel
 Great. Is there much that you can reveal to us about the immediate future without risking paradox?
 
 [02:47:52] Caller 26 (Steve):  
-The immediate future. Okay. Well, there's a recession in There's a massive computer problem which results in basically a worldwide collapse near the year 2000. I know that sounds cliche and all that, but essentially things go really skewed from there in all directions. The rich get super rich and essentially isolate themselves. World, you know, goes through many many changes, especially around the year 2010 to 2012. And December 2012 is when I, you know, entered it.
+The immediate future. Okay. Well, there's a recession in There's a massive computer problem which results in basically a worldwide collapse near the year 2000. I know that sounds cliche and all that, but essentially things go really skewed from there in all directions. The rich get super rich and essentially isolate themselves. World, you know, goes through many, many changes, especially around the year 2010 to 2012. And December 2012 is when I, you know, entered it.
 
 [02:48:28] Art Bell:  
 So then it's really not such a bad deal that you're out of there.

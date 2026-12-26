@@ -1298,7 +1298,7 @@ Yeah,
 I realize just how bad things were. You know, when you're in the middle of it, you don't really realize. I know, but I'm going to be okay.
 
 [01:38:05] Art Bell:  
-I you know I wrote a book about my own life, and mine is nothing compared to yours. And I and it was really really painful to write. And I think most people, if they actually take the time to sit down and start writing about everything they've done in their life, or the high points, or the low points, or whatever-it's quite an experience. But for somebody like yourself, holy smokes!
+I you know I wrote a book about my own life, and mine is nothing compared to yours. And I and it was really, really painful to write. And I think most people, if they actually take the time to sit down and start writing about everything they've done in their life, or the high points, or the low points, or whatever-it's quite an experience. But for somebody like yourself, holy smokes!
 
 [01:38:29] Kent Walker:  
 Yeah, I agree.

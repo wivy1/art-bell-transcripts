@@ -1321,7 +1321,7 @@ That's very.
 Lucky Gratzin said, "Not for fun."
 
 [01:42:59] Art Bell:  
-Yeah, that's really really clear. But I wonder what it means.
+Yeah, that's really, really clear. But I wonder what it means.
 
 [01:43:03] David John Oates:  
 Well, I have no idea. The next one, I think is probably connected. And it's talking about the whole financial aspect of it. So you got to realize, I mean, these all eventually became a commercial enterprise, you know. So it's not for fun.

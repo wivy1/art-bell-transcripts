@@ -1028,7 +1028,7 @@ Okay, so somebody named Crypto Lord ought to have a an opinion on Apple and the 
 Yeah, you know, it's kind of hard to say about that. I kind of think that Apple should stick by their guns on it and not you know give up the code or anything.
 
 [01:15:07] Art Bell:  
-I am in agreement with that. I figure somebody named Crypto Lord is like really really into the internet and tech stuff like that, right?
+I am in agreement with that. I figure somebody named Crypto Lord is like really, really into the internet and tech stuff like that, right?
 
 [01:15:17] Caller 13 (Crypto Lord):  
 Yeah, remember I emailed you that time about Windows 10. In fact, I've got a good story about Windows 10 for you. Have you ever did you put 10 on your computers yet?

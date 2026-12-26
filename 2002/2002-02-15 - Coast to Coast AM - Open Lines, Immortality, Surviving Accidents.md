@@ -2788,7 +2788,7 @@ It may be true. Yeah, I appreciate your call, sir.
 Thank you very much.
 
 [02:41:07] Art Bell:  
-It may be true. Many many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change- slow, perhaps, the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
+It may be true. Many, many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change- slow, perhaps, the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
 
 [02:41:27] Caller 37:  
 Hi. Are you talking to me?

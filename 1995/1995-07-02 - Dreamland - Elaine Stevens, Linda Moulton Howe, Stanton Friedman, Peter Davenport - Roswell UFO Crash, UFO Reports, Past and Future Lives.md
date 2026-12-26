@@ -827,7 +827,7 @@ Mm hmm.
 Is that true of the individual life course as well?
 
 [01:04:20] Elaine Stevens:  
-I think so. I think many many years ago, when I first started exploring all of these questions, I was reading the Seth material, and one of the books called, I believe it was, "The Unknown Reality," by Jane Roberts, and it was part of the Seth material, part of that series of books.
+I think so. I think many, many years ago, when I first started exploring all of these questions, I was reading the Seth material, and one of the books called, I believe it was, "The Unknown Reality," by Jane Roberts, and it was part of the Seth material, part of that series of books.
 
 [01:04:41] Art Bell:  
 Yes.

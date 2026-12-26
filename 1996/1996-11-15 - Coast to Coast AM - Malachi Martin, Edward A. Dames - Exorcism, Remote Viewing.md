@@ -902,7 +902,7 @@ Yeah, but
 I'm also a simple Christian.
 
 [01:19:45] Malachi Martin:  
-Yeah, I and basically it's a great simplicity, and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
+Yeah, I and basically it's a great simplicity, and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really, really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
 
 [01:20:30] Art Bell:  
 I find that remarkable. You both apparently agree on the general nature of the middle ground. With-

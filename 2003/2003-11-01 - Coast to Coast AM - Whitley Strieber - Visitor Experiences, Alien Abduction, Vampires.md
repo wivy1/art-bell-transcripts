@@ -1262,7 +1262,7 @@ Beat up. I it wasn't there were physical effects. I could barely sit down. I had
 Yeah, you were in shock actually.
 
 [01:29:27] Whitley Strieber:  
-And I was in shock, and I knew something had gone wrong during the night, and it was a terribly eerie feeling because it wasn't like I'd fallen out of bed or anything. It was really a sense of there having been people around or something dreadfully wrong. I was terribly scared. I'd been scared all fall because this had been happening all fall. It had happened three or four times apparently during the course of the fall, and I was so scared. My marriage was breaking up because I had thought I was going psychotic, and I was really really going through the ringer.
+And I was in shock, and I knew something had gone wrong during the night, and it was a terribly eerie feeling because it wasn't like I'd fallen out of bed or anything. It was really a sense of there having been people around or something dreadfully wrong. I was terribly scared. I'd been scared all fall because this had been happening all fall. It had happened three or four times apparently during the course of the fall, and I was so scared. My marriage was breaking up because I had thought I was going psychotic, and I was really, really going through the ringer.
 
 [01:30:08] Art Bell:  
 Yeah, I know you've been through some rough times.

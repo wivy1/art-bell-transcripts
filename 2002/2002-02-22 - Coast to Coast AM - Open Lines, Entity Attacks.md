@@ -277,7 +277,7 @@ It was actually like a smaller lady that was crossing the road whenever it. We'r
 Right.
 
 [00:34:34] Caller 5 (Dustin):  
-Whenever she was crossing the road, which it really really freaked me out because you know normally you don't see you know too many people out and about and especially you know at that point in the evening it was probably around like eleven thirty somewhere around there in the evening.
+Whenever she was crossing the road, which it really, really freaked me out because you know normally you don't see you know too many people out and about and especially you know at that point in the evening it was probably around like eleven thirty somewhere around there in the evening.
 
 [00:34:49] Art Bell:  
 Yes.

@@ -770,7 +770,7 @@ It grew for many years and grew to a point where I just couldn't stand to work w
 All right, boy, are we going to do a lot of talking about this, Doctor David Race Bannon is my guest. He worked for Interpol for many, many years and did some very serious work for Interpol. My goodness, this is going to be quite an interview from the High Desert. I'm Art Bell, and this is Coast to Coast AM, right here in the middle of the night, where we belong.
 
 [01:27:55] Art Bell:  
-It is. What an interview we walk right into the middle of here, Doctor David Race Bannon, an Interpol member for many many years, here to tell us what Interpol is all about more than I think you thought it might have been about. We'll get right back to him. Once again, Doctor David Race Bannon, Doctor, welcome back.
+It is. What an interview we walk right into the middle of here, Doctor David Race Bannon, an Interpol member for many, many years, here to tell us what Interpol is all about more than I think you thought it might have been about. We'll get right back to him. Once again, Doctor David Race Bannon, Doctor, welcome back.
 
 [01:28:28] David Race Bannon:  
 Thank you.
