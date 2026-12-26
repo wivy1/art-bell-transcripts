@@ -1606,7 +1606,7 @@ Okay. All right, I just wanted your opinion.
 Okay, well there it is. I'm being honest with you. No, I don't think so. I mean, you might catch them, and with enough antenna gain and directionality, you might be able to pick them up. But I think it's going to be a struggle for you. First-time caller line, you're on the air. Hi.
 
 [02:18:42] Caller 18:  
-Yeah. Hi, Art. Tonight I was. I was re-listening to that broadcast with guys talking about the Eldridge.
+Yeah. Hi, Art. Tonight I was- I was re-listening to that broadcast with guys talking about the Eldridge.
 
 [02:18:50] Art Bell:  
 That would be Al Bielek, yes.

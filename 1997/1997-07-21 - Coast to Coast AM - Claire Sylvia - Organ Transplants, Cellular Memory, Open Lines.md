@@ -2500,7 +2500,7 @@ All my income's gone. Everything's gone. I live off my wife's salary and that so
 Right. Yeah. I became very spiritual. I did a lot of prayer. I did a lot of meditation and visualization. I read books like Elisabeth Kübler-Ross, Stephen Levine, Gerald Jampolsky. They were wonderful books that helped me get through that very difficult time, and so
 
 [02:31:35] Art Bell:  
-Is that. Is that the advice that you would give to somebody like that young man, waiting?
+Is that- is that the advice that you would give to somebody like that young man, waiting?
 
 [02:31:39] Claire Sylvia:  
 Yes, just do the best you can every day. If you can learn to meditate, if you can find a psycho spiritual healer to help you through it, those are the kinds of things that I did.

@@ -281,7 +281,7 @@ How are you doing?
 Well, I don't know. I'm all right. The news is kind of weird.
 
 [00:42:16] Caller 1 (Paula):  
-Yeah, I was. I was wondering if you remember me calling up late, doing my late prediction about a woman to watch out for in the government.
+Yeah, I was- I was wondering if you remember me calling up late, doing my late prediction about a woman to watch out for in the government.
 
 [00:42:26] Art Bell:  
 I recall something about that. Yes.

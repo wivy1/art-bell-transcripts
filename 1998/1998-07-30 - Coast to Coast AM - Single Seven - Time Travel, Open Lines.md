@@ -1126,7 +1126,7 @@ Oh yeah, from I'm going back to my science classes now. From that, what I rememb
 Well, actually, that's a very good explanation. It has an incredible magnetic field.
 
 [00:56:36] Single Seven:  
-Yeah, I'm going. I'm going back to my elementary science.
+Yeah, I'm going- I'm going back to my elementary science.
 
 [00:56:40] Art Bell:  
 All right.

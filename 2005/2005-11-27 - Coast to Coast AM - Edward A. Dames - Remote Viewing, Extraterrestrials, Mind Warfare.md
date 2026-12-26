@@ -2469,7 +2469,7 @@ I am not aware of that network.
 China and Russia. Where is this network located?
 
 [02:17:40] Caller 12:  
-I don't know where it's headquartered at, Art. It's on. It's on the internet. I saw it in the newspaper about two years ago.
+I don't know where it's headquartered at, Art. It's on- it's on the internet. I saw it in the newspaper about two years ago.
 
 [02:17:49] Edward A. Dames:  
 Is it part of the National Academy of Sciences network?

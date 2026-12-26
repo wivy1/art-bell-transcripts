@@ -4213,7 +4213,7 @@ I came across something tonight when your show was on about the Antichrist, and 
 Well, I tell you, maybe not.
 
 [02:50:07] Caller 46:  
-Well, I was. I was sitting at a distance from my computer, listening to the different callers, and after the first caller,
+Well, I was- I was sitting at a distance from my computer, listening to the different callers, and after the first caller,
 
 [02:50:14] Art Bell:  
 Yes,

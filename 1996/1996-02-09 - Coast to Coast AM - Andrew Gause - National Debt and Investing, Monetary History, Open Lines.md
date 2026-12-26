@@ -1067,7 +1067,7 @@ Are you familiar with the New World Mine outside of Yellowstone?
 Oh yes,
 
 [01:08:08] Andrew Gause:  
-Sure. Okay. Yeah, that's that. That's that mine that we invited the UN, as I understand UNESCO, to come in and declare that some type of a protected area.
+Sure. Okay. Yeah, that's that- that's that mine that we invited the UN, as I understand UNESCO, to come in and declare that some type of a protected area.
 
 [01:08:19] Caller 7:  
 Right. It was considered a World Heritage Site.

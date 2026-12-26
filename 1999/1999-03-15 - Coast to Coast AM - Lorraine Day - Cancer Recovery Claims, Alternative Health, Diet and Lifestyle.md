@@ -1141,7 +1141,7 @@ Well, actually, the spiritual change started before I developed cancer, when I w
 Foxhole conversion.
 
 [01:43:00] Lorraine Day:  
-Well, it wasn't. I was. I was beginning my road before, but what I had to do, I had no place else to turn, because I knew everything every other doctor did, and I knew that chemotherapy and radiation never really cure you. All they can do is try to. See, chemotherapy is poison.
+Well, it wasn't. I was- I was beginning my road before, but what I had to do, I had no place else to turn, because I knew everything every other doctor did, and I knew that chemotherapy and radiation never really cure you. All they can do is try to. See, chemotherapy is poison.
 
 [01:43:21] Art Bell:  
 Right.

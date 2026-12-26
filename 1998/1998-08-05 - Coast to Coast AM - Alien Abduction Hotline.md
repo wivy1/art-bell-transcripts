@@ -1351,7 +1351,7 @@ Well, just the crossbreeding program when we were taking women and doing the cro
 You took women,
 
 [01:51:20] Caller 11:  
-Yes. Not like the Amulet thing, but it. But it just wasn't that. As I was saying earlier, that that I had had experiences since I was a child with a different race that what we would call the Greys, and they came back into my life, and there was this whole thing with they were making me aware of what I was doing was not beneficial to mankind and that the beings that the that our government was working with were not in connection with them at all, even though they looked similar like you know, but they were taller and they had more digits than the smaller beings.
+Yes. Not like the Amulet thing, but it- but it just wasn't that. As I was saying earlier, that that I had had experiences since I was a child with a different race that what we would call the Greys, and they came back into my life, and there was this whole thing with they were making me aware of what I was doing was not beneficial to mankind and that the beings that the that our government was working with were not in connection with them at all, even though they looked similar like you know, but they were taller and they had more digits than the smaller beings.
 
 [01:52:05] Art Bell:  
 Can you tell us where you were based?

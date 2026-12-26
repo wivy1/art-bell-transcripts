@@ -1436,7 +1436,7 @@ I was approached by many people in jail. Yes,
 Indeed. Did you give up information freely?
 
 [01:07:44] John Draper:  
-Initially, not because it was. I was. I was really unsure of what was going on. But when it became very clear what would happen to me if I didn't, I changed my mind.
+Initially, not because it was. I was- I was really unsure of what was going on. But when it became very clear what would happen to me if I didn't, I changed my mind.
 
 [01:07:57] Art Bell:  
 In other words, you'd end up with something sticking out of your belly.

@@ -947,7 +947,7 @@ It is. Remoteviewing. La. And that'll get you. That'll get you to me. It also wi
 Now wait a minute. That's not an email. That's. Is that a web address or what?
 
 [01:08:41] Edward A. Dames:  
-That's. You can. You can find my email address there.
+That's. You can- you can find my email address there.
 
 [01:08:45] Art Bell:  
 Well, yeah, but that wouldn't be a.

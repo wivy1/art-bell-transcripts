@@ -1898,7 +1898,7 @@ Yes.
 And I was just actually calling in to give you an update because we're.
 
 [02:55:55] Art Bell:  
-Yeah, I was. I was about to ask about that. How's it going?
+Yeah, I was- I was about to ask about that. How's it going?
 
 [02:55:58] Caller 24 (Aileen):  
 It's very flooded. It's intensely flooded. There's like foot and a half or something just around our house. Oh my god. It's really nuts. We're trapped in here.

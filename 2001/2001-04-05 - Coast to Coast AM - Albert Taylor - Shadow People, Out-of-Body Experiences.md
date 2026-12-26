@@ -1659,7 +1659,7 @@ I didn't know if I was with me yet or not, Dr. Taylor.
 Yes, ma'am.
 
 [01:40:06] Caller 7 (Pamela):  
-I have. I have a question. My name is Pamela, and what are the- I never heard this term before. The shadow people.
+I have- I have a question. My name is Pamela, and what are the- I never heard this term before. The shadow people.
 
 [01:40:14] Albert Taylor:  
 Mm-hmm.

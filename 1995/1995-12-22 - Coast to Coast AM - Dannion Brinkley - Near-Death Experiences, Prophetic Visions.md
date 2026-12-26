@@ -988,7 +988,7 @@ Yeah, I, I just, I wanted to thank you. There's something, but I have a question
 Drastically.
 
 [01:41:04] Caller 3 (Barbara):  
-Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was. I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
+Okay. My parents tried to pass on what they thought was a set of enduring rules to me, and it's never quite fit. About 10 years ago, I was- I was kind of shaken awake. I call it kind of being spiritually kicked in the behind, you know, to wake up.
 
 [01:41:21] Dannion Brinkley:  
 Happens to a lot of us, honey. It took
