@@ -1950,7 +1950,7 @@ Rock and roll. He had a little rock and roll station. He had a hundred watts. Yo
 All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now 100 watts, properly at a decent altitude anyway, was going to cover Tampa very well.
 
 [01:32:53] Pat Murphy:  
-Yes,
+Yes.
 
 [01:32:54] Art Bell:  
 Tampa's a pretty good sized market.

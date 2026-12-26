@@ -1123,7 +1123,7 @@ Elton, there's about as much chance of that as there is of the authorities invit
 Well, that's probably absolutely true. And of course that that opens up a whole other can of worms, but I and and that involves the social ramifications. I mean, if for instance one of the big arguments that's been made, the reason why the government may be covering up things in, you know, various and sundry places, dealing with what your guest at the top of your show talked about.
 
 [01:22:53] Art Bell:  
-Yes,
+Yes.
 
 [01:22:53] Elton Elliott:  
 One of those reasons might be simply they're concerned about the social ramifications, about social dislocation.

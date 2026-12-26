@@ -638,7 +638,7 @@ Yeah, major troublemaker. That's you. All right, so there you were with King Hus
 Well, he got the government around the table, and I explained the benefit to the country of doing this, and how it would provide them with high tech career youngsters, which would save them an awful lot of money, because we are entering into an age of communications and electronics. So they bought it, and the result was that they asked me to write rules and regulations for them so that they could have an amateur radio service, and I did that. And I got out of there just before the big revolution when they when the Palestinians tried to kill the King Hussein.
 
 [00:42:29] Art Bell:  
-Yes,
+Yes.
 
 [00:42:29] Wayne Green:  
 And tried to take over the country. So in the midst of all that, he was busy setting up amateur radio stations in all of the schools in Jordan. So in 1973, 3 years later, I was operating slow-scan television and talking to a chap in Athens on slow scan, and we were swapping pictures of each other and our family and our hand stations and so forth.

@@ -2916,7 +2916,7 @@ Take care. No, I'm not going to do it. And I really, really, really hate turning
 I'd like to revisit the Bosnia subject, okay, and tell you about the way I have interpreted this thing over the last couple of years. It's been obvious through the newspapers and is reported widely that the Serbs have always had superior firepower.
 
 [02:43:12] Art Bell:  
-Yes,
+Yes.
 
 [02:43:12] Caller 37:  
 They have been unable to defeat or achieve a victory against the Muslims. In any event, I think that if we were able to release this embargo, I think that very quickly this thing would come to a stalemate.

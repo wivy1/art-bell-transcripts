@@ -1909,7 +1909,7 @@ In India.
 And a researcher friend of mine, his name is David Hatcher Childress.
 
 [02:14:15] Caller 7 (Mark):  
-Okay,
+Okay.
 
 [02:14:16] Gregg Braden:  
 I met with him up in Boulder, Colorado, along with Hancock and Bauval and John West and those people. And he, David Hatcher Childress, has written extensively about that column.

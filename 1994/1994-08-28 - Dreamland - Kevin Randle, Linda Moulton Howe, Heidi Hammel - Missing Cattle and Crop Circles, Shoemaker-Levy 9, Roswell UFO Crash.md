@@ -333,7 +333,7 @@ Yeah, but that was a gigantic debris field, and how much of that kind of stuff c
 Yeah, that's a very good question, and we simply don't have the answer to that question. What we know is we have a debris field, and that was described by a number of people. Mac Brazel telling his son, his son talking about that. We have General Exon, for example, told us about two distinct sites: the one closer to Roswell, the debris field.
 
 [00:27:28] Art Bell:  
-Yes,
+Yes.
 
 [00:27:28] Kevin Randle:  
 We have a number of witnesses leading us, telling us those things. There are questions we don't have the answers to because we don't- we haven't got to the internal workings of this thing.

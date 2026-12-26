@@ -1471,7 +1471,7 @@ Thank goodness.
 There's one other point I'd like to make.
 
 [01:18:42] Art Bell:  
-Sure,
+Sure.
 
 [01:18:43] Jonathan Reed:  
 It's a perfect time. This isn't about just me anymore. This is about everyone who's listening to my voice. It's about Art Bell. It's about people who respect Art Bell's show and the availability for people to come on, tell their story, without the fear of being, you know, threatened. This is a wonderful forum. We need more forums like this. But there's one thing that nobody knows, and I'm going to tell you now. There was a piece of hard evidence that I have, that I had in my possession, that has been examined and safely stored, and is now out of this country.
@@ -2359,7 +2359,7 @@ It was much denser than the skin on our face, much more leathery is the best wor
 Okay, and then I have a question about the lie detector test.
 
 [01:56:22] Jonathan Reed:  
-Yes,
+Yes.
 
 [01:56:23] Caller 17 (Scarlett):  
 I wondered where you had the test taken, who took the test, and how that came about.

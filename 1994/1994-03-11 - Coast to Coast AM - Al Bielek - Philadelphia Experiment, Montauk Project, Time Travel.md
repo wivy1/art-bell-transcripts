@@ -2177,7 +2177,7 @@ All right, thank you very much for the call. And it's interesting he should ask 
 Well, I happen to know Dr. Lindemann myself. He's from Santa Barbara.
 
 [02:41:44] Art Bell:  
-Yes,
+Yes.
 
 [02:41:45] Al Bielek:  
 He's been doing a lot of very good work and expose of the conspiracy. He's sort of a latecomer to it, but nevertheless, when I say latecomer, the last five years, he's done a great deal of homework and he has had some excellent material released on this, and he's very heavily into it.
@@ -2189,7 +2189,7 @@ Well, I had him on a program called Area 2000, Al. I'm going to have him on agai
 Right. What was the other part of that question about Dr. Adamski?
 
 [02:42:17] Art Bell:  
-Yes,
+Yes.
 
 [02:42:17] Al Bielek:  
 He has long left the mortal coil, as they say. I met him personally many years ago in 1954 when I was first in California, and he was a mysterious person. He made many claims, including having been on flying saucers, a flying saucer craft, and speaking with Venusians, and all this sort of thing. I don't know how much credence to give to some of his claims, but he wrote a series of books, and he did have what appeared to be considerable amount of knowledge of what was going on, he was one of the mysterious people from the past that I can't give a really concise answer on, other than to say he was at his stand on the foothills of Mount Palomar for many many years, and had a lot of audience and a lot of interest, and I guess that's about the most I can say about him.

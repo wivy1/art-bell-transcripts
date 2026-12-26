@@ -516,7 +516,7 @@ I know it. I know it. I know it. And I called. I'm telling you what happened. An
 Okay, I have a niece that has some kind of immune deficiency.
 
 [00:36:47] Art Bell:  
-Yes,
+Yes.
 
 [00:36:48] Caller 4:  
 And they don't know what is causing it. And I listened to your show one night, and you had someone on that was talking about germ warfare.

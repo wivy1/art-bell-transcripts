@@ -397,7 +397,7 @@ Yeah, we'd all already
 We'd charcoaled already be, absolutely, we'd be toast. I'd like to get back to this question: Is this the familiar visitors or not?
 
 [00:20:33] Art Bell:  
-Yes,
+Yes.
 
 [00:20:33] Whitley Strieber:  
 This is a real interesting one, and I think it. Here's why I think it may be. back in the arguably they showed up at least they emerged into, in into our more more ordinary world back in the '40s and late '40s and early '50s. There's a certain amount of evidence at that time, judging from what happened in July of 1952, over Washington, that there was some kind of an attempt going on to communicate with the government. Maybe succeeded, maybe failed. In either case, after that, they went underground, and they made a direct appeal to individuals. They began to approach the individual in his most secret, most intimate places-in his home, in his bed, in the middle of the night-penetrating the sexual body of mankind and appealing to the psyche of mankind, as we've discussed earlier, in two totally different ways. Now, here this object comes, and it's a totally different kind of communication, but one that fits that whole pattern, because here it is suddenly appealing for the first time to another kind of social institution, the scientific community, and doing it publicly. And if if they are trying to develop some means of communicating with us and of not simply not simply simply staring across space at each other like we do with the dolphins and not really know what's going on in the other's mind, but really participating in our lives and thus in theirs, it's a logical next step to attempt. Can they break through the paradigm that locks this community into its belief system?

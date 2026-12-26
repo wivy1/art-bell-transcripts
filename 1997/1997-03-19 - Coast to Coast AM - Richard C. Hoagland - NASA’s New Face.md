@@ -3002,7 +3002,7 @@ Oh, and I might get a sponsor. I mean, I've got to look at the positive side of 
 Look, look, anything is possible. And what we want, of course, folks, is for you to tell us what happens. All right, report back. Fax Art, fax me. And if enough of you do it, it's numbers here that count. Because if they realize the jig is up, we figured it out. I mean, for God's sake, the whole you know Yeltsin Clinton summit was delayed, so this timing takes place at the right time, and he's coming back on the 21st.
 
 [03:28:35] Art Bell:  
-Yep,
+Yep.
 
 [03:28:36] Richard C. Hoagland:  
 It's one day there and back. What that? What hell of a kind of summit is that to decide the fate of Europe and the expansion of NATO?

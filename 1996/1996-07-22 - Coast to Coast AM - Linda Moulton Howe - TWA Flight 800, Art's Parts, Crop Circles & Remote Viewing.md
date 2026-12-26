@@ -2548,7 +2548,7 @@ Yes, I know.
 I wanted to make a couple of comments in reference to the TWA crash and specifically of Mayor Giuliani in New York.
 
 [02:06:04] Art Bell:  
-Yes,
+Yes.
 
 [02:06:05] Caller 33:  
 And I think he did a lot of positive things in supporting the families, but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and and particularly, of course, you know the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
@@ -2563,7 +2563,7 @@ Yeah, sure. That way, absolutely. And and you know, I think it would be easy for
 Yeah, can you imagine what would happen if they released a name of someone who was on the plane who was not?
 
 [02:07:21] Caller 33:  
-Yeah,
+Yeah.
 
 [02:07:21] Art Bell:  
 I mean, you could cause a heart attack or a stroke.

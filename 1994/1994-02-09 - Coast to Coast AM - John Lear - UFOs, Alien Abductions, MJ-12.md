@@ -153,7 +153,7 @@ And of course George Knapp and Linda Howe were on there. You know, George.
 When I first went on George Knapp's program On the Record in 1987, you know, he I clearly remember him very very skeptical. You know, geez, John, you know, it's kind of hard to believe, you know, extraterrestrial craft at the test site, and after a couple years, he went, you know, got pretty involved in the research, and then did those very, very well done Best Evidence programs that he did, UFO: Best Evidence, and now he's out on the road. He does almost every UFO lecture on the lecture beat that there is.
 
 [00:16:54] Art Bell:  
-Right,
+Right.
 
 [00:16:54] John Lear:  
 And he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started.

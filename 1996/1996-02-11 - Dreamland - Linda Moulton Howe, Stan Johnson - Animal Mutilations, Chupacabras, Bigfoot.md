@@ -425,7 +425,7 @@ No kidding.
 And we have I don't know how many of the people will be there, and a guy that you had not too long ago, which is the very dear friend of mine, the Colonel Harley Byrd.
 
 [00:23:21] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:23:22] Stan Johnson:  
 He he will be there, and we will be down there, and we'll be on CNN.

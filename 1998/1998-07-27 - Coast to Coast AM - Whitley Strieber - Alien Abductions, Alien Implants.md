@@ -2177,7 +2177,7 @@ No, I'm not.
 Well, the other thing that I'd like to ask you is you touched on this just a minute ago that you've always believed that maybe the ETs it's not just something as straightforward as another race visiting from another planet.
 
 [02:18:56] Whitley Strieber:  
-Yes,
+Yes.
 
 [02:18:57] Caller 13 (Stewart):  
 I've always had the belief that maybe the real purpose here is to give us a hand up to the Creator. Do you think that could possibly be why they're here?

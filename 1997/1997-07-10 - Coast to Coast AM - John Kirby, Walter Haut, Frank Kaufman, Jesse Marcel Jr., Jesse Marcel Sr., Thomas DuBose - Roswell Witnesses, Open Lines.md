@@ -200,7 +200,7 @@ All right, here's where I get puzzled. With all of the newspaper headlines, the 
 Yeah, it's very odd. I think their claim art is back in 1947 that there was a crash of a Mogul balloon on the Brazel Ranch.
 
 [00:18:02] Art Bell:  
-Yes,
+Yes.
 
 [00:18:03] John Kirby:  
 And they still targeted that date as being in 1947. The trouble is, people were reporting bodies, and so what they did was they looked over the history to see whether they can record anything having to do with body recovery.

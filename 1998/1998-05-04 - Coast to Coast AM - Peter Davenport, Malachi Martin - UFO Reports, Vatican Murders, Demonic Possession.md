@@ -2027,7 +2027,7 @@ Yes, did you ever consider Catholicism?
 Well, my ex-husband was a Catholic, and I used to go to masses with him.
 
 [02:21:17] Malachi Martin:  
-Yes,
+Yes.
 
 [02:21:19] Caller 13:  
 But that got a little bit hard for me.

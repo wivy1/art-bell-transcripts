@@ -194,7 +194,7 @@ Okay.
 I was with Cronkite, one of the things that we dealt with was the fact that during every Apollo mission, NASA launched on a Saturn V, which was the equivalent of a tactical atomic bomb in terms of 3,000 tons of fuel lifting off from Cape Canaveral.
 
 [00:30:17] Art Bell:  
-Yes,
+Yes.
 
 [00:30:18] Richard C. Hoagland:  
 The ALSEP experiments, powered by radioactive plutonium, radioisotope thermoelectric generators, hung on the outside of the lunar module, up under the or inside the shroud below the command module as the rocket lifted off from the cape. And there obviously was at that point a concern that if the worst case scenario occurred, meaning an explosion, or if the spacecraft somehow inadvertently re-entered before leaving for the moon.

@@ -2253,7 +2253,7 @@ Hello there.
 And I just had one of those eureka experiences during the first three hours of your show myself.
 
 [03:14:48] Art Bell:  
-I understand,
+I understand.
 
 [03:14:49] Caller 22 (Scotty):  
 And I was just wondering. The question that came to mind was there was one crop circle that seemed to resemble a DNA strand.

@@ -1987,7 +1987,7 @@ Yes.
 You got—I got a couple of comments. You guys were maybe a little in the dark on the Hubble's mission. Our particular paper had a pretty detailed story on what they were going to do, and that without going into great detail. Basically, they were going to revamp it. I think it says here that they're going to install eleven major components, including a $125 million imaging spectrograph, $105 million near infrared camera, and corrective optics. Basically, 70s technology replaced with 1990s. And also, the Astronomy Magazine February issue. There are two pictures of Comet Hale-Bopp with the companion in it. And one's right on the cover as you open the. Shows you the lead story. And there's actually a lot of pictures of Hale-Bopp in that issue, but but there's that particular one that was on your website that has the companion in it. And there's not a word said about the fact that there's this big, huge, circular star, for lack of a better word, right next to the comet.
 
 [02:56:26] Art Bell:  
-Yes,
+Yes.
 
 [02:56:28] Caller 20:  
 And I thought that was kind of interesting because no one even mentions anything about that object, and it's just about as bright as the comet.

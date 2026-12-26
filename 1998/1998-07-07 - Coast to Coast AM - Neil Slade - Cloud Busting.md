@@ -1505,7 +1505,7 @@ Yeah.
 We've got a few lingering clouds, storm clouds, that kind of thing, and I could try that on a good calm day.
 
 [01:39:14] Neil Slade:  
-Okay,
+Okay.
 
 [01:39:15] Art Bell:  
 How would I mentally get into the mode, put myself in the mode to be able to do that? What is the actual exercise?

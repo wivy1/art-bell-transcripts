@@ -305,7 +305,7 @@ Well, he said Atlantis is going to rise, and the first thing that will appear wi
 Okay, we know there are pyramids in Egypt.
 
 [00:23:06] Wendy Lockwood:  
-Yes,
+Yes.
 
 [00:23:07] Art Bell:  
 We know now, or we're beginning to know, and I don't know if a lot of my audience is aware of this or not. But there have been now found pyramids submerged off the coast of Japan.

@@ -663,7 +663,7 @@ The fibromyalgia is a Gulf War related illness. Is all I can really go into at t
 Yeah, it's it gets to debilitating.
 
 [01:19:21] Joyce Riley:  
-Absolutely,
+Absolutely.
 
 [01:19:22] Caller 4:  
 And I just thought, my God, you know, I'm out in the community, I wasn't there, and like you said, the this stuff is so on the increase. I mean, I can tell you, I mean, how many people I have met that say that have this, and I'm going, where did this come from all of a sudden?

@@ -1548,7 +1548,7 @@ Ah, indeed, mine included. East of the Rockies, you're on the air with Kevin Ran
 Hi. Yes, I got two things. Number one, this morning between five minutes and six minutes past one on CBS Radio. Yes, they was reporting something about the Roswell fiftieth anniversary.
 
 [02:05:22] Art Bell:  
-Yes,
+Yes.
 
 [02:05:23] Caller 15:  
 The government claims what crashed in Roswell was a top secret balloon.

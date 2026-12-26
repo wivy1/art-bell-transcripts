@@ -1137,7 +1137,7 @@ All right, all right, we've got to continue on the toll-free line on the air wit
 Yes, I'm a religious studies student at the University of Arizona, Tucson.
 
 [01:46:15] Art Bell:  
-Yes,
+Yes.
 
 [01:46:16] Caller 18:  
 And I'd like Mr. Talbott to clarify a statement he had made earlier. It was about primitive religion.

@@ -1258,7 +1258,7 @@ What is it?
 Top secret slash magic M A J I C about the infamous Majestic Twelve documents. I've been to fifteen archives. I get around. I because I worked on classified programs. I know something about security, and it reviews the evidence, including some new documents never previously published about MJ12 Majestic Twelve, and makes a strong case. I hope only time will tell. I suppose that some of the MJ12 documents are legitimate and therefore the most important ones ever leaked to the American public, because they state unequivocally that in 1947 a crash flying saucer was recovered with bodies, and that a group was appointed, Majestic 12, accountable only to the President of the United States, and the question, of course, is whether the documents are genuine.
 
 [02:02:44] Art Bell:  
-Yes,
+Yes.
 
 [02:02:45] Stanton Friedman:  
 And there are a lot of armchair theorists out there who think they don't need to go to an archive; they can write letters, and those documents are obviously fraud. They say. I think I make the case in the book that they're not obvious frauds, and that some are genuine. And it's been an exciting time with regard to MJ12 and Roswell, and that crazy big fuss about the autopsy footage, supposed autopsy footage.

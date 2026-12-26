@@ -1271,7 +1271,7 @@ Oh, she's an incredible woman, Coyote.
 I have one of those myself.
 
 [01:11:25] Art Bell:  
-Yeah,
+Yeah.
 
 [01:11:25] Caller 17 (Coyote):  
 Keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a real dark Nevada night. Same in Colorado. I think she's right on.
@@ -1792,7 +1792,7 @@ Yes,
 delivering the news about the murder weapon.
 
 [01:31:49] Art Bell:  
-Yes,
+Yes.
 
 [01:31:50] Caller 21 (Mark):  
 I just watched CNN, a local news here in Reno, and then I listened to the ABC update between the break and your and now, and they're not saying anything about anything like that.
@@ -2026,7 +2026,7 @@ That's a problem.
 Right. I mean, everything. They just got mountains and mountains of evidence, and I understand they're about ready to close the investigation and make an arrest. So we'll have to wait and see what happens there.
 
 [01:43:50] Art Bell:  
-Yes,
+Yes.
 
 [01:43:51] Caller 23 (Doctor Democrat):  
 But anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
@@ -2939,7 +2939,7 @@ She seemed real, and in a way, Sam Donaldson, I think, did his cause or his agen
 Yes, I think so, too, and I was really quite pleased that they ran that story back-to-back with the O.J. Simpson story.
 
 [02:27:52] Art Bell:  
-Yes,
+Yes.
 
 [02:27:53] Caller 33:  
 I think that even helped it more. Truly. Oh, we're in Foley country up here in Spokane, listening on KSBN.

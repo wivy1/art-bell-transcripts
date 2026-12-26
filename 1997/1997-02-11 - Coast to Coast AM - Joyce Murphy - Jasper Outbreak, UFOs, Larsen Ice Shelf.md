@@ -1081,7 +1081,7 @@ Yes, sir.
 My brother and I were outside seeing if we could spot the space shuttle before it landed.
 
 [01:00:45] Art Bell:  
-Yes,
+Yes.
 
 [01:00:46] Caller 6 (Billy):  
 And we saw a what we thought was a meteor heading north to south, and it seemed to be heading in the direction of Arkansas. And this was like two days before the report on the ball that fell in Texas. And that same night.

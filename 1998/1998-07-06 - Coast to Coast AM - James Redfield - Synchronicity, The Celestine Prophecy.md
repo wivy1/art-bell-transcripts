@@ -128,7 +128,7 @@ Hi, Gene.
 Back in May, I sent you some information concerning a man by the name of Benjamin Creme.
 
 [00:24:49] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:24:50] Caller 3 (Gene):  
 And he is a disciple of a master who, in his in Creme's particular task right now, is to spread the news of.

@@ -967,7 +967,7 @@ Yes, very well. Thank you.
 Good. If you are in that condition, if you think you fulfill all those conditions in your life, you should apply to the local bishop, the bishop of the diocese in which you live. I don't know what that diocese is. I don't need to know. San Francisco diocese. San Francisco. Yeah. Well, there may be a difficulty there because. lot of the clergy in San Francisco have given up any belief in the existence of evil, above all in the existence of evil spirits, and I wouldn't at all be surprised if the Archbishop of San Francisco is among those.
 
 [02:09:18] Caller 1 (Eva):  
-Yeah,
+Yeah.
 
 [02:09:19] Malachi Martin:  
 I do not know Eva. I don't don't work. I love San Francisco. I've been there several times in my life. I'd love to live there.

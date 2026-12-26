@@ -257,7 +257,7 @@ But modern life and pressure and all the rest of it obviously has descended on J
 I, I have to tell you something. Tell me what you think of this. A close, very close friend of mine got - she got pregnant about two months ago. She's only sixteen, and she went got tested at a health clinic.
 
 [00:45:12] Art Bell:  
-Yes,
+Yes.
 
 [00:45:13] Caller 4 (Nomad):  
 And right after the test, that was confidential. They didn't tell her parents. She's, you know, she's only sixteen.

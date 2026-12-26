@@ -396,7 +396,7 @@ So he has concluded that we're in trouble.
 Well, I can't say for a fact that he's wrong, but by the same token, from this one person that I was telling you about who had told me these things, and she did not. The only thing that had upset her was that she didn't understand the whole thing. She said actually this entity was very gracious to her. I mean, you know, it was all efficient. It just said, look, don't worry. We just have to take a couple quick tests. Nothing, no harm's going to come to you. We'll drop you right back off again. Just relax. But she was just scared because she didn't understand what was happening, and I've talked with some other people who I believe are genuine abductees who said pretty much the same thing. All right, says kind of changed his stance. He used to be sort of middle of the road.
 
 [00:24:56] Art Bell:  
-I know,
+I know.
 
 [00:24:57] Bruce Rux:  
 And I think that part of that may be that the defense establishment puts a lot of fake abductees out there, and I'm not sure whether they're able to tell the real ones from the fake ones.

@@ -794,7 +794,7 @@ Yes, sir.
 And as I as noon approached, I realized somehow they told me I was gonna. I should look for something, information in my head, which I had no idea how to do. And it turns out as we were, my daughter and I were walking back to the parking lot where I had my notebook and pencil to get there at noon. The light of the streetlight was green, and I stepped out in the street, and the car went through the light. And as I jumped back, clear as a bell, in my head popped this image of a, or a quadrangle, a rectangular space, several evergreens. It was an overcast day, and there was a large squiggly thing sort of in the right-hand centered corner. And I sketched that, and at that time we didn't even have the protocols. I wasn't even worried about that, but I put it in an envelope and saved it. And later I was told by Princeton they took pictures of it, the Polaroid, and got the information back to me. When we checked, it turned out that the squiggly thing was a Henry Moore sculpture, which I couldn't figure out. But the direction was correct, the trees were correct, the cloudy day was correct, and it was the Princeton Engineering Quadrangle, which is that space was as it was laid out in my drawing. I remember at that time I was so amazed I went out in the I flew to Princeton almost immediately to exactly see with my own eyes the thing that the picture had shown.
 
 [00:55:00] Art Bell:  
-Yes,
+Yes.
 
 [00:55:01] John E. Haaland:  
 And from then on I began to realize there was an information transfer here that was not easily explained.

@@ -847,7 +847,7 @@ What comments do you have?
 Well, I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
 
 [01:25:55] Art Bell:  
-Yes,
+Yes.
 
 [01:25:55] Michael Lindemann:  
 But we know that we live in a an earthquake zone that is overdue for major quakes. One of the things they pointed out is that over the last century, there has been only one quake in Southern California measuring seven plus, and that happened a year and a half ago, the Landers quake, which was mysteriously non-destructive.
@@ -947,7 +947,7 @@ Boy, is there any way to weave these coming predicted Earth changes by Scallion 
 They are being woven together, and despite the fact that I feel that science cannot rationally support the very extreme parts of Scallion's prediction, I will say that there are many UFO contactees and abductees who have been told that there will be great disasters on this planet. This is one of the most robust themes that comes up time and again when people are reporting the content of their abduction. This has become, I think, the signal is more strident and more consistent today than it was even a couple of years ago.
 
 [01:37:37] Art Bell:  
-Yes,
+Yes.
 
 [01:37:38] Michael Lindemann:  
 I hear it time and again that the abductees are being warned, they are being shown graphic images, they are seeing earth disasters, they are seeing war, they are seeing riots, starvation, they are seeing many very unhappy images. So this- there's a definite correlation. Why this is occurring, I don't know.

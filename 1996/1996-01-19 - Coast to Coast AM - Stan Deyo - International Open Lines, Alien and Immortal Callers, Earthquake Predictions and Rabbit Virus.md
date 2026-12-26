@@ -1409,7 +1409,7 @@ And now tell us where will this big floating luxury hotel take us?
 When we leave Copenhagen, Denmark, we're bound for St. Petersburg, Russia, which has been known over the last century as Leningrad, and it's been known as Petrograd, but now it's been renamed Saint Petersburg. Along the way, and I think it's important to mention, Art, that you're going to hold a little get together for everybody.
 
 [01:35:08] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:35:09] Paul Niskanen:  
 They can have their picture taken with you, and you'll share some of your stories. It'll be a good chance for people that have spoken with you throughout the years to, you know, have a chance to chat with you right in person. And that last year, that was a good time.

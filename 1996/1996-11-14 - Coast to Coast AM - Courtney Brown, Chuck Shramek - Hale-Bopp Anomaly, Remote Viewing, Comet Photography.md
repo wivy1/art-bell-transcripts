@@ -1987,7 +1987,7 @@ Well, ma'am, I don't think it would be the one world order. It might produce one
 Most likely, we're always going to be as varied as we've always been. We've always had different opinions and different cultures, and other people are probably other people in other places are probably the same. But that certainly we're going to have some type of a human response.
 
 [03:08:58] Art Bell:  
-Yes,
+Yes.
 
 [03:08:59] Courtney Brown:  
 That will be cross-cutting all ethnicities and nationalities and languages, and with luck, with a little bit of education thrown in, that human response can be a positive one with the new changes that are involved. Remember, we have the rest of the galaxy to help us along. We're not out there by ourselves.

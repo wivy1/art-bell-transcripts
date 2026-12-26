@@ -2007,7 +2007,7 @@ And that the consecration of Russia to the heart of Mary had been accepted in 19
 Well, I'll tell you. Here's the point that what Lucy did say and has said more than once is this: that although the consecration hasn't been done as she asked it to be done, what the Pope did in 1984 in St. Peter's Square will suffice. That's what she said. That was Lucy said, and that. But it is quite clear to you and to me and to anybody looking at it that Russia has not been converted.
 
 [02:25:19] Caller 5:  
-Sure,
+Sure.
 
 [02:25:20] Malachi Martin:  
 That that hasn't even started. True enough, since the disappearance of the USSR and the rise of Russia as a separate nation with the other former nations in what they call the the the CIS, the the Confederation of Independent States, the the the the 4,000 churches have been opened, reopened. They were closed by the Bolsheviks.

@@ -951,7 +951,7 @@ It's almost like a magnet that pulls you there, almost to repel you. So it's alm
 Yeah, you may need closure there. You may need to take a you know a trip there for a day or a few hours, and just be quiet and still with the area and let the feelings come let the feelings come over you, and a lot of times we have to go back to the scene of something that was, you know. You saw your question by saying it was such a beautiful area. I know the area; I've spent time there.
 
 [02:09:10] Caller 4:  
-Yeah,
+Yeah.
 
 [02:09:11] Gordon-Michael Scallion:  
 I know it very well, and it is gorgeous.

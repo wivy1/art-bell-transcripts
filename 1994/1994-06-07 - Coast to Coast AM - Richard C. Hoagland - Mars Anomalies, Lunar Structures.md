@@ -393,7 +393,7 @@ So you did do it, though.
 We did do it, and we're that's why we're delaying. If we didn't want to include that, we could probably have this thing ready in a week or so.
 
 [00:30:09] Art Bell:  
-Okay,
+Okay.
 
 [00:30:09] Richard C. Hoagland:  
 But I want to wait about two or three weeks so that Carlotto can take the stereo, the three-dimensional, two different missions, five different geometries, three different lightings that we've got of some of these objects, and literally create the 3D so that you will fly around the several thousand foot high crystalline skyscrapers we have found standing on the moon.
@@ -1109,7 +1109,7 @@ I can't imagine that this government, having that information, would not, if nec
 Well, that I presume, as we move through this process. Remember, this is the beginning of the space program all over again.
 
 [01:02:19] Art Bell:  
-Yes,
+Yes.
 
 [01:02:19] Richard C. Hoagland:  
 We'll find out. Let me tell you how we're going to find out. Within 48 hours of my address at Ohio State, I got a call from a very well-connected intelligence source.
@@ -2802,7 +2802,7 @@ So we don't really have anything that'll look at.
 Well, yes, we do. We have Voyager and we have Galileo.
 
 [02:22:10] Art Bell:  
-All right,
+All right.
 
 [02:22:10] Richard C. Hoagland:  
 And then we have Hubble and we have all the. I mean, this is a huge array of stuff. But this is what's really important. Why did why when they couldn't kill it financially? Don't you think it's cute that a couple days later they have a computer problem and it dies and disappears?
@@ -3560,7 +3560,7 @@ Okay.
 And then the other triangle, which is formed by taking the bright highlight parts of the crater wall, and connecting those are upside down. In other words, the point is at six o'clock, and the other two points are midway between.
 
 [02:55:40] Caller 10 (Kevin):  
-Okay,
+Okay.
 
 [02:55:41] Richard C. Hoagland:  
 And you'll see this on the video very clearly because we did a false color. We substituted color for grayscale.
@@ -3755,7 +3755,7 @@ And providing a renaissance for the American century, this is the way to do it.
 The space program, gentlemen, was stillborn. The Kennedy vision never got off the launching pad. It was choked off by a bunch of timid wimps.
 
 [03:01:33] Caller 12 (James):  
-Right,
+Right.
 
 [03:01:34] Richard C. Hoagland:  
 And we've got to take it back.

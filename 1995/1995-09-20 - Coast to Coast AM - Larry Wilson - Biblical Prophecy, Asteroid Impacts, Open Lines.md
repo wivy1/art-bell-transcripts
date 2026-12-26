@@ -407,7 +407,7 @@ Yes, in fact, they're called civilization-threatening, and I come I come at this
 All right, let's come back to Earth for a second. We're probably in the middle of what is going to be, in all times of keeping records, the biggest hurricane season, period.
 
 [00:34:34] Larry Wilson:  
-Yeah,
+Yeah.
 
 [00:34:35] Art Bell:  
 We are in a time of a lot of earthquake movement. Latest North LA yesterday, Central California, really shaken. Five point eight, seven point some or not some seven point. I can't recall what it was down in Mexico.

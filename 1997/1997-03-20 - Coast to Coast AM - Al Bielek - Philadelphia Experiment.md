@@ -685,7 +685,7 @@ Okay, so you were still at 160 megahertz, or had there been a change?
 No, there was no change. The RF exciter, which was a separate unit, was at 160, slightly under 160 megahertz, but rounded numbers, 160.
 
 [00:48:45] Art Bell:  
-Okay,
+Okay.
 
 [00:48:46] Al Bielek:  
 And it had the basic RF oscillator generator. It had a first level driver. This went into a secondary driver exciter, which put out 10 kW, and then that went to a final stage transmitter. We recovered most of the earlier equipment from various salvage operations over the years. That is Preston Nichols has.

@@ -1698,7 +1698,7 @@ There's a 24-hour, seven-day-a-week 800 line. They can call toll-free 1-800-628-
 To keep updated on what we're doing, our forecast, and how you can plug into this new network, this phone network, phone network. By the way, will also give daily earthquake activity in the world and a weekly summary. And so you'll be able to keep informed about what's actually happening. And there's other things that it's going to offer. It's going to offer resources and networking, and all you need is a telephone. You don't need a computer or anything.
 
 [02:35:13] Art Bell:  
-Okay,
+Okay.
 
 [02:35:13] Gordon-Michael Scallion:  
 That'll be announced in the Earth Changes Report, and that number again is 1-800-628-7493.

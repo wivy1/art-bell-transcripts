@@ -146,7 +146,7 @@ By the way, do you believe they were built then?
 I have nothing to base it on, Art. I believe the Sphinx is older only because of the brilliant work that I think Robert Schoch from Boston University did in identifying the marks on the outside, but the problem with the pyramids is you don't have an outside; it's been stripped away. I don't know when they were built, but I think I tend to think they're older. I mean, if you ask me for an opinion, I think they were older.
 
 [00:31:07] Art Bell:  
-All right,
+All right.
 
 [00:31:08] Boris Said:  
 But assuming they were built in 3500 BC, there was the first pharaonic the first pharaoh's body that was ever found. I believe was in 2550 BC. So where were they all before that?

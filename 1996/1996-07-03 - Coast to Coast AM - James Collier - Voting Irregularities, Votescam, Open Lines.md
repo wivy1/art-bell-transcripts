@@ -2742,7 +2742,7 @@ Okay, turn your radio off, please.
 All righty. Thank you. Well, I got on faster than I thought. I was in and out of the conversation with the gentleman that was on your guest.
 
 [02:15:49] Art Bell:  
-Yes,
+Yes.
 
 [02:15:50] Caller 26 (John):  
 And he made a statement that just it it just bothered me, and I had to call and was like, he said that when we were talking about all the Republican freshmen being elected, and he says yes, and they voted to, you know, voted down some of our human rights. It's like we're losing all of our rights as an American, and I'm 43 years old, and I've lived under liberalism for my entire life, and I've seen more government intrusion in say the last 20 years. I've seen more loss of rights, whether it be from taking God out of a society. All you have to do is walk down the street in the middle of a night, and you'll see crime and gangs.

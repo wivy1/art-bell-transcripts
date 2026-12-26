@@ -3001,7 +3001,7 @@ That is true.
 And it, it saddens me completely to think that there are people out there who want to disband what we have going for us. I mean, America is by far the single greatest conception that mankind has made.
 
 [03:03:58] Art Bell:  
-I agree,
+I agree.
 
 [03:03:59] Caller 51 (John):  
 And that is because it allows us personal, religious, financial freedoms that we can attain through ourselves and not through government shoving something down our throats, or even a dictatorship under the guise of religion.

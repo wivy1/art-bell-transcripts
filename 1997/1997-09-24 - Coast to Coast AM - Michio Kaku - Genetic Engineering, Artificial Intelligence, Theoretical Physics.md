@@ -1775,7 +1775,7 @@ That's right.
 That vacuum, what a layman might think of as a vacuum, could really be composed of particles that are constantly coming into existence with their anti-pairs and annihilating each other somehow.
 
 [02:37:34] Michio Kaku:  
-That's right,
+That's right.
 
 [02:37:35] Caller 7 (Jim):  
 And it all adds up to the same thing as a vacuum. What I want to ask you is this. Well, I guess several questions. First of all, are these things all around me right now doing this?

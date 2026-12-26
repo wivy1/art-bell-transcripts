@@ -1052,7 +1052,7 @@ Are you at times worried that the Republicans are stealing so many libertarian i
 Well, as I said earlier, they always campaign as though they were libertarians.
 
 [01:59:46] Art Bell:  
-Yes,
+Yes.
 
 [01:59:46] Harry Browne:  
 But when they get in, they govern like Democrats, and we have to, at some point, show that up. We have to show that Phil Gramm, for instance, who is going around saying government is too big and too oppressive, is the very man who voted for this oppression? He's the one who voted for the Department of Education that he wants to get rid of. He's the one who voted for the tax increase in 1982 and 1983, and he's the one who arranged the Bush tax increase in 1990. That that he is, and Robert Dole and the other senators who are running for president are all part of the very problems that they try to say that they're going to get rid of today. Only the Libertarian Party has stood fast since its inception in 1971 as the party of individual freedom, self responsibility, and a lot less government. And we will always stand for that. And I hope that after all this time that I've spent with you, I may have answered indirectly the question you asked earlier that I didn't have an answer for, and that is how can you be sure that I won't change if I get into office.

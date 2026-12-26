@@ -3434,7 +3434,7 @@ I'll see what I can find out. All right. Okay, great. And we'll get it on the we
 Hey, Art, I was just calling to make a mention about all these liberals that keep calling in.
 
 [03:05:18] Art Bell:  
-Yeah,
+Yeah.
 
 [03:05:19] Caller 49:  
 Give you a different point of view here from a conservative view. One thing I was going to say is, like a previous caller just said, I wouldn't trust the polls. I think a lot of the conservatives, after we had that big sweep back in November, they're starting to get a little upset because things aren't going the way you know they all were. We were all hoping it would be.

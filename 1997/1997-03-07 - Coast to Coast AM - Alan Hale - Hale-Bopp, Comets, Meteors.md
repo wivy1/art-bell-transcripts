@@ -3687,7 +3687,7 @@ Yes, sir.
 I live a little bit southwest of St. Louis, and the guy that called from Arnold about the Bigfoot.
 
 [03:12:00] Art Bell:  
-Yes,
+Yes.
 
 [03:12:01] Caller 37 (Mike):  
 A friend of mine had a personal encounter with one of those down by a little town called Valley Mines, and it seemed to have tried to break into his neighbor's house.

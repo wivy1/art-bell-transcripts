@@ -1524,7 +1524,7 @@ Well, I'd love to see such a thing. I'd really love to.
 You should go. You'd enjoy it, and it's great food too.
 
 [02:04:46] Art Bell:  
-All right,
+All right.
 
 [02:04:46] Caller 22 (Mike):  
 Get out of the desert, see the mountains.
@@ -2397,7 +2397,7 @@ Wet but comfortable. All right,
 And I hope we get a lot more rain. Such a dry winter, I'm worried about forest fires.
 
 [02:39:50] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:39:52] Caller 33 (Will):  
 But what I was calling about-had you heard that they possibly have the fellow that killed Joe Vogler?

@@ -1702,7 +1702,7 @@ It is. Yes, it is.
 Yeah. Art, my name's Lee, and I have I'm having a hard time getting a hold of your radio station tonight. But I happen to be talking, listening to another program that's out of Phoenix here.
 
 [01:48:02] Art Bell:  
-Yes,
+Yes.
 
 [01:48:03] Caller 26 (Lee):  
 And they've got a couple of senators on coming across with you know about illegal aliens and educating them stuff like that. And I tried to get a hold of it you here the other night. You know when they had that incident where they the beating. Yeah, the beating.

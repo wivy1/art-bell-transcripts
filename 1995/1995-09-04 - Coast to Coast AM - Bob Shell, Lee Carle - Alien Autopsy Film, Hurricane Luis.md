@@ -3458,7 +3458,7 @@ Did Bob Shell say that this photographer was involved in Manhattan Project and s
 I don't think so. No. We didn't go into a lot. He said that this photographer had given him a lot of information, which has caused him now to file Freedom of Information Acts, trying to pry some more out. But so he said he knew a lot about the photographer that he couldn't air just yet.
 
 [03:13:21] Caller 29 (Ed):  
-Okay,
+Okay.
 
 [03:13:21] Art Bell:  
 But he's going to come back on this program and air it soon as he can.

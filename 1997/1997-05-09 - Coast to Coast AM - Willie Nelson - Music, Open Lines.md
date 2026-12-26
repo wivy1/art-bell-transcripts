@@ -406,7 +406,7 @@ Yeah, and I think that's a decision that we make when we get into business that 
 No, I made that deal with myself. I mean, I knew what I was getting into.
 
 [00:32:32] Willie Nelson:  
-Yeah,
+Yeah.
 
 [00:32:33] Art Bell:  
 And I figure you do did too.
@@ -637,7 +637,7 @@ Yeah, I sure do.
 When Jimmy Carter ran for office, Willie, he said to the American people as a campaign promise, that when he got in office, he'd tell them everything there was to know about UFOs.
 
 [00:47:19] Willie Nelson:  
-Yeah,
+Yeah.
 
 [00:47:20] Art Bell:  
 And he never, he sort of never got around to really discussing that. And I wonder, this person is wondering if he ever talked to you about that.

@@ -1578,7 +1578,7 @@ Well, yeah, I think Whitley pointed out that at Kyoto we suggested more or less 
 Well, yeah, I think there's something to that and such, but so many things like I think the question of the streptococcus, they didn't want to deal, and another thing also, and this is another thing that deals with the media's sort of role as there's a big premium placed on not alarming the public needlessly.
 
 [02:29:58] Art Bell:  
-I agree,
+I agree.
 
 [02:29:59] Caller 7 (Eric):  
 And you know, it's I had to object to Barry Taff a few episodes ago when he says, Oh no no no, the media, oh no the media is completely independent. I mean we just want to entertain people and make money. You know, Sands of Iwo Jima made a lot of money. It also was an incredible piece of propaganda. And you know, the news people, particularly as they've gotten more prosperous and closer to the centers of power, I think they've internalized those values about keeping things nice and even keel and not upsetting the people needlessly. Don't upset the children. Don't let them. Don't you know? Don't let them look behind the curtain.

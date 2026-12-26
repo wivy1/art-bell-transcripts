@@ -1453,7 +1453,7 @@ Correct again.
 I mean, this is a clear indication, boys and girls. If you don't understand, you know, double speak one and one. When the government says one thing and does another, follow what they do, don't follow what they say. What they say are lies and propaganda. What they do is actually what's going on, and what they're doing is canceling NASA. Now, remember, several months ago we had some pretty amazing reversals from Doug and Dave. No, from Don Savage and Ray Villard.
 
 [01:43:56] Art Bell:  
-Yes,
+Yes.
 
 [01:43:57] Richard C. Hoagland:  
 And you know, Dave Oates, David Oates, God bless him, is probably a national treasure because without him, we would not have out of their own mouths in a voluminous stream now, which can be correlated with photographs and memos and a lot of other data. The absolute truth, as their subconscious is telling us, despite what their words are saying forward. And remember one of those peculiar reversals that made no sense at all, where they, where either it was Savage or Villard who said something about, and I can't remember this because I don't have the web in front of me. They're killing NASA slowly.

@@ -3426,7 +3426,7 @@ Hello, Nathan.
 Well, I just like to say this is how it seems to me. I consider myself a liberal, and I believe in the right to bear arms. I actually think a lot more liberals do than people think. And matter of fact, I think when you get to the left, towards even towards socialists, you actually tend to get more people. That's been my experience. I don't think that the way to solve problems, like you say, is to fly off the handle and do things that are irrational, like go violate Congress people's jury, you know, Sixth Amendment rights, trial by jury.
 
 [02:51:35] Art Bell:  
-Yeah,
+Yeah.
 
 [02:51:36] Caller 47 (Nathan):  
 That just seems far out. I mean, I do believe in the right of revolution, but it just it doesn't seem right.
@@ -4148,7 +4148,7 @@ Yes.
 And another and I would really I would appreciate if you would start saying defensive weapons as opposed to assaultive weapons or assault weapons. The other thing is is that during that debate one of the people talked about the lethality of the AR-15 round.
 
 [03:20:19] Art Bell:  
-Yes,
+Yes.
 
 [03:20:20] Caller 57 (Charles):  
 It doesn't matter what all a gun is is a tube, to from which to launch something a projectile.

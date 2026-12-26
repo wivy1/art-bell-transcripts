@@ -424,7 +424,7 @@ Not due to speed of the object leaving us, in effect, but rather that as the lig
 That's a little bit of a confusion of another effect, which is called gravitational lensing, which is the bending of light in the path. But the proposal that was referred to last night by your guests was an old idea that quasars, which have these very high red shifts, might actually be shot out of galaxies. That idea was discarded years ago, and current thinking is that the red shift of very high redshift objects like quasars is gravitational, meaning not not not that light, but light leaving this high redshift object. It may be, strong gravity field. Of to counter that gravity field, it loses energy on the way out, and that makes it redshifted.
 
 [00:41:24] Art Bell:  
-All right,
+All right.
 
 [00:41:26] Tom Van Flandern:  
 That's another explanation of the redshift. The whole point here is that astronomers all over the place have have devoted have gone over completely to the assumption that the Big Bang is the only viable interpretation. There are several others on the table. There was a table recently published that showed twenty different mechanisms that would redshift light.

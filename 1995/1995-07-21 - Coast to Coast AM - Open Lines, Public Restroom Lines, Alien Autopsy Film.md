@@ -930,7 +930,7 @@ Well, no, it's a no-brainer. It's Colin Powell, but I don't think he's intereste
 Well, you say it's a no-brainer, but the election literally depends on California.
 
 [01:23:01] Caller 15 (Rick):  
-Yeah,
+Yeah.
 
 [01:23:02] Art Bell:  
 And if Clinton loses California, he loses the election. I mean, that's all there is to it. It's gone. It's history.
@@ -1422,7 +1422,7 @@ Well, I just I can't comment. I've never been in a women's room.
 I have not either, but I like calling about the situation with the Waco hearings.
 
 [02:06:07] Art Bell:  
-Yes,
+Yes.
 
 [02:06:07] Caller 21 (Jerry):  
 Your comments in the first hour about the lack of media coverage were right on point.

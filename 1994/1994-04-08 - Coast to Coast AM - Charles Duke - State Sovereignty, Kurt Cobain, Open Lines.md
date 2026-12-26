@@ -2404,7 +2404,7 @@ Thank you.
 I'd like to give a brief note on that grunge rock.
 
 [02:39:46] Art Bell:  
-Yes,
+Yes.
 
 [02:39:47] Caller 32 (Tom):  
 I don't know much about the particular character in question, but it was, in fact, the man who called earlier did say that it was originally meant to describe the their look. Their, you know, the Levi's with no knees.

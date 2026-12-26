@@ -3371,7 +3371,7 @@ Yes.
 It would me awake mostly out of excitement, but I also happen to be living in Coalinga, California, when the six when the six point seven hit about eighty two.
 
 [03:01:26] Art Bell:  
-Yes,
+Yes.
 
 [03:01:27] Caller 41 (Scott):  
 And that was centered directly under underneath Coalinga, downtown Coalinga, and it was not something comparable in by any sense. I mean, no.
