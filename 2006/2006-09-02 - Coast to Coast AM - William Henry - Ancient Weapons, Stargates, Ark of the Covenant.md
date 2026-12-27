@@ -496,7 +496,13 @@ It's absolutely stunning.
 This really is stunning, and it's major universities doing the research?
 
 [01:12:05] William Henry:  
-It's individuals from major universities. That's right. In fact, I know one gentleman is writing a book about this site in northern Michigan that's going to be out later this year, if not early next year, with scientists from the University of Michigan involved.
+It's individuals from major universities. That's right. Mm-hmm.
+
+[01:12:09] Art Bell:  
+Mm-hmm.
+
+[01:12:10] William Henry:  
+In fact, I know one gentleman is writing a book about this site in northern Michigan that's going to be out later this year, if not early next year, with scientists from the University of Michigan involved.
 
 [01:12:23] Art Bell:  
 Wow, I would certainly like to know more about that, and ask me if I'd like to have him on the radio.

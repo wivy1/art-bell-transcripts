@@ -1421,7 +1421,13 @@ You know, actually, my little story about the guy running up the driveway with a
 I think, Art, that your statement was-I hate to say this because it sounds too good to be true-I think it was absolutely brilliant. And to take it another step further, if that man running up your driveway shoots your wife, are you an accomplice in that murder? Yes. Yes. Yes.
 
 [01:36:25] Art Bell:  
-Well, if you wait, if you when you saw him coming, you knew what he was going to do. If you stood by and did nothing, then yes.
+Well, if you wait-
+
+[01:36:26] Howard Bloom:  
+An accomplice in that murder.
+
+[01:36:26] Art Bell:  
+If you- when you saw him coming, you knew what he was going to do. If you stood by and did nothing, then yes.
 
 [01:36:31] Howard Bloom:  
 Yeah, and that means that when the United States told Franklin Roosevelt in 1936, "Shut up about this stuff already, you're a warmonger." Those people who said that were the accomplices in 40 million deaths. When I went to television producers and to publishers in the 1980s, asking them to cover the Hutus and the Tutsis, and none of them would do it. Those people, in my mind, became accomplices in the death of a million Hutus and Tutsis.

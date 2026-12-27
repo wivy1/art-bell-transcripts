@@ -434,13 +434,25 @@ Right. What happens is the government of Israel, as we know it today, the state 
 Yeah, I've heard that already. I mean, I'm asking you the mechanism. How does it end? I mean, they just say we don't want any more government, and what?
 
 [00:39:44] Caller 6 (Daniel):  
-Well, it's a long, long conversation. But to start-
+Well, it's a long, long conversation. But to start with-
 
 [00:39:47] Art Bell:  
-Well, you're right. We don't have time for a long conversation. Give me the short version.
+Okay. Well, you're right. We don't have time for a long conversation.
+
+[00:39:49] Caller 6 (Daniel):  
+Yes.
+
+[00:39:50] Art Bell:  
+Give me the short version.
 
 [00:39:51] Caller 6 (Daniel):  
-The short version of it is basically that the citizenry of Israel will not stand for a non-religious prime minister leading the country down the path. I see. It's been let.
+The short version of it is basically that the citizenry of Israel will not stand for a non-religious prime minister leading the country down the path-
+
+[00:40:04] Art Bell:  
+I see.
+
+[00:40:05] Caller 6 (Daniel):  
+It's been let.
 
 [00:40:05] Art Bell:  
 All right. All right. Well, thank you very much. I'll put that down. But I don't know. That sounds more like a personal bias than a short-term prediction to me. First-time caller line. You're on the air. Hello.

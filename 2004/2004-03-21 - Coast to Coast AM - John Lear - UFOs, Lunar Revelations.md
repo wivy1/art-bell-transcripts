@@ -275,10 +275,28 @@ I wanted to know whether it was real or not, and I knew I had to get to Jimmy Do
 Your mom's all right, John.
 
 [00:30:00] John Lear:  
-She was a trooper. Yeah, she really was. That's what did it for me because everything hinged on those papers: are they real or not? Sure. As far as I'm concerned, they were real.
+She was a trooper.
+
+[00:30:02] Art Bell:  
+Yeah, she really was.
+
+[00:30:03] John Lear:  
+That's what did it for me because everything hinged on those papers: are they real or not?
+
+[00:30:09] Art Bell:  
+Sure.
+
+[00:30:09] John Lear:  
+And as far as I'm concerned, they were real.
 
 [00:30:12] Art Bell:  
-So he confirmed it. The general confirmed it to your mom. Right. All right. What do you know? If we are an experiment, I guess I would like to know the nature of this experiment.
+So he confirmed it. The general confirmed it to your mom.
+
+[00:30:15] John Lear:  
+Right.
+
+[00:30:17] Art Bell:  
+All right. What do you know? If we are an experiment, I guess I would like to know the nature of this experiment.
 
 [00:30:30] John Lear:  
 Wouldn't we all?

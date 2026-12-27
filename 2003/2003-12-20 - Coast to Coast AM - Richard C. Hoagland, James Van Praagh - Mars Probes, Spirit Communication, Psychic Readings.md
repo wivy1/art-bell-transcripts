@@ -2099,10 +2099,16 @@ All right. Let's see what we get. First-time caller line. You're on the air with
 Hi, hi, James. I've been trying to get in touch with you for a long time.
 
 [02:12:27] James Van Praagh:  
-Oh well, here you go.
+Oh well, here you go. Hi.
 
 [02:12:28] Caller 1:  
-Hi. Everything that you've talked about, I have experienced. I'm an Aquarius, and my mother was an Aquarius, and we had like a psychic connection between the two of us. Sure. And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened. And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see him, but he does things that you can either hear or see.
+Now, everything that you've talked about, I have experienced. I'm an Aquarius, and my mother was an Aquarius, and we had like a psychic connection between the two of us.
+
+[02:12:38] James Van Praagh:  
+Sure.
+
+[02:12:38] Caller 1:  
+And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened. And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see him, but he does things that you can either hear or see.
 
 [02:13:06] James Van Praagh:  
 Yes.
@@ -2114,7 +2120,19 @@ And then, you know, what you're saying about God being the force of love, I have
 Yes.
 
 [02:13:23] Caller 1:  
-You can't even take it all in. It's so powerful. That's right. Then he showed up on film at my grandson's funeral. I come from Manessa, and he appeared on film at his funeral, and his mother was there, and there was a woman standing at the end of the casket in white, which we figured out who it was later. But-
+You can't even take it all in. It's so powerful.
+
+[02:13:25] James Van Praagh:  
+That's right.
+
+[02:13:26] Caller 1:  
+Then he showed up on film at my grandson's funeral. I come from Manessa.
+
+[02:13:31] James Van Praagh:  
+Yep.
+
+[02:13:31] Caller 1:  
+And he appeared on film at his funeral, and his mother was there, and there was a woman standing at the end of the casket in white, which we figured out who it was later. But-
 
 [02:13:40] Art Bell:  
 All right, is there anything specific?

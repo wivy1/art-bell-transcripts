@@ -176,7 +176,13 @@ Drugs or bullet wounds residue from a gunshot or stab wounds, type of knife used
 So an open case. I- Did they find, to your knowledge, any physical, you know, paraphernalia or cocaine at the scene?
 
 [00:30:52] Butch Witkowski:  
-No, sir. Not that we're aware of. No. And
+No, sir. Not that we're aware of. No.
+
+[00:30:55] Art Bell:  
+Hmm.
+
+[00:30:56] Butch Witkowski:  
+And-
 
 [00:30:56] Art Bell:  
 Isn't that strange?

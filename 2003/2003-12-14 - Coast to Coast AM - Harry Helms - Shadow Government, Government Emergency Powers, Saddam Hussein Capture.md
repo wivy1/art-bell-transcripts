@@ -284,7 +284,19 @@ You still watch the show?
 Well, you know, not as much as I used to. I never missed an episode of South Park.
 
 [00:17:51] Caller 8 (Jake):  
-I remember you used to talk about it all the time. That's right. But I'm highly suspect about this whole Saddam thing. He had four or five body doubles all the time. So, and I'm just also highly suspect because this is so close.
+I remember you used to talk about it all the time.
+
+[00:17:53] Art Bell:  
+That's right.
+
+[00:17:54] Caller 8 (Jake):  
+But, uh-
+
+[00:17:55] Art Bell:  
+Was totally twisted.
+
+[00:17:55] Caller 8 (Jake):  
+I'm highly suspect about this whole Saddam thing. He had four or five body doubles all the time. So, and I'm just also highly suspect because this is so close.
 
 [00:18:07] Art Bell:  
 Oh, you mean you think we might have gotten one of the doubles?

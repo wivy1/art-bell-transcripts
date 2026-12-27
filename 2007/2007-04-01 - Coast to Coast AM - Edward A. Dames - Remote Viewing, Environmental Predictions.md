@@ -895,7 +895,7 @@ Okay, and you've got a well. After the break, we'll tell everybody about it. But
 I have a workshop coming up in Vegas, and I teach online at my website.
 
 [01:38:18] Art Bell:  
-All right, all right, hold it right there, and we'll also get the website out to you. I believe it's up on `coasttocoastam.com`, but we'll get it here on the air as well. Workshop coming in Las Vegas. We'll tell you all about it. I'm Art Bell. So he's not going to write a book. Ed Dames is not going to write a book. Just about everybody else has. That's true. But he is going to have a workshop in Las Vegas, of all places, just over the hill from me. And he does have a website that instructs you to do what he does, and that's remote view, look ahead. So in a moment, we'll tell you all about the workshop. Stay right there.
+All right, all right, hold it right there, and we'll also get the website out to you. I believe it's up on `coasttocoastam.com`, but we'll get it here on the air as well. Workshop coming in Las Vegas. We'll tell you all about it. I'm Art Bell. So he's not going to write a book. Major Ed Dames is not going to write a book. Just about everybody else has. That's true. But he is going to have a workshop in Las Vegas, of all places, just over the hill from me. And he does have a website that instructs you to do what he does, and that's remote view, look ahead. So in a moment, we'll tell you all about the workshop. Stay right there.
 
 [01:38:56] Art Bell:  
 Okay, let's cover it. A workshop coming in Las Vegas. What exactly, Ed, is a workshop? I mean, you conduct this personally, right?
@@ -1150,7 +1150,13 @@ Yes, the idea of Satan. Everything exists as a pattern of information. I did not
 Okay, first-time caller line, Greg in Los Angeles. You're on with Major Ed Dames.
 
 [02:02:06] Caller 13 (Greg):  
-Hey guys, nice to talk with you. My question is: Does once you start to learn remote viewing, does that permanently change your brain? And are there negative effects to tapping into this Pandora's box?
+Hey guys, nice to talk with you. My question is: Does once you start to learn remote viewing, does that permanently change your brain? And are there negative effects to
+
+[02:02:16] Edward A. Dames:  
+They-
+
+[02:02:17] Caller 13 (Greg):  
+Tapping into this can of wor- this Pandora's box?
 
 [02:02:19] Edward A. Dames:  
 You said other negative effects? Do you say -

@@ -465,7 +465,13 @@ It really sounds as though it had a very profound effect on your life.
 [00:47:48] Leo Sprinkle:  
 That's right, uh huh. And I've gone even farther in a little paper where I think that it had a psychological analysis. That it that it has.
 
-I think that people who have sightings are not only looking at something physical, but they're also having a psychic experience. I think that they are having some kinds of mental communication, and this can be very powerful influence on their lives. If they choose to, they can allow it to have send them for a tailspin, or if they wish, they can be on a grand adventure.
+I think that people who have sightings are not only looking at something physical, but they're also having a psychic experience.
+
+[00:48:04] Art Bell:  
+Oh?
+
+[00:48:04] Leo Sprinkle:  
+I think that they are having some kinds of mental communication, and this can be very powerful influence on their lives. If they choose to, they can allow it to have send them for a tailspin, or if they wish, they can be on a grand adventure.
 
 [00:48:24] Art Bell:  
 I don't know if it's always grand. I know that a lot of people, particularly professional people, when they begin biting into all of this, find it's pretty sour indeed because they get a lot of criticism from their colleagues.
@@ -948,6 +954,10 @@ Yes, the example you gave was a good one. When I finally got to be thirteen, my 
 [01:30:06] Leo Sprinkle:  
 Yeah. Mm-hmm. Because you realize the pain and suffering, and so that was a that's a good example of a lesson that you didn't have to repeat over and over.
 
+[01:30:17] Art Bell:  
+Precisely.
+
+[01:30:18] Leo Sprinkle:  
 Other times were like the guy who went to Italy and sang, and everybody said "encore, encore." He sang again, and "encore, encore." Finally, he said, "I'm tired. I can't go on." And the guy in the balcony said, "You've got to keep it up until you get it right." Well, maybe that's the way it is with some of our lessons in lifetimes that we repeat until we get it right.
 
 [01:30:38] Art Bell:  

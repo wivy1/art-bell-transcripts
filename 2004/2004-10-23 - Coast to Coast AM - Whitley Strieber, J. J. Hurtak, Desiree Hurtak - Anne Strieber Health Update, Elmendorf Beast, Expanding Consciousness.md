@@ -1325,7 +1325,13 @@ I like to use the word biogenesis rather than reincarnation or incarnation becau
 All right, let's go to the wildcard line. You're on the air with the Hurtaks. Hello.
 
 [02:42:37] Caller 5:  
-Hello. Hi. I have several questions, and one of them is: I have a sister-in-law who is very much has feelings for Orion, and I would like to know if there's anything the Hurtaks could tell me about that, and if they can play their music.
+Hello. Hi. I have several questions, and one of them is: I have a sister-in-law who is very much has feelings for Orion, and I would like to know if there's anything the Hurtaks could tell me about that, and if they
+
+[02:42:50] Art Bell:  
+Okay.
+
+[02:42:50] Caller 5:  
+Can play their music.
 
 [02:42:51] Art Bell:  
 Okay, just hold on. Orion, that's a pretty big question.
@@ -1334,13 +1340,19 @@ Okay, just hold on. Orion, that's a pretty big question.
 She does.
 
 [02:42:56] Desiree Hurtak:  
-Well, if I can say, the Keys of Enoch was the first book that I know of to publish the alignment of the Great Pyramid, one side with Orion, the other side with Alpha Draconis. This was back in the early 1970s, which is a belt
+Well, if I can say, the Keys of Enoch was the first book that I know of to publish the alignment of the Great Pyramid, one side with Orion, the other side with Alpha Draconis. This was back in the early 1970s, which is a-
 
 [02:43:09] J. J. Hurtak:  
-Of Orion.
+The belt of Orion.
 
 [02:43:10] Desiree Hurtak:  
-Yeah, with connected with the belt of Orion, and we commend Bauval for bringing this out and helping fulfill one of the keys by making this thing known. But not only is Orion significant in Egypt, but Orion is also significant to the Mayans. They consider the Orion part of the source of creation, and so we feel also that the higher Lords of Light, some of the higher intelligence, is based in Orion. In fact, in Dr. Hurtak's experience, he was actually taken through a certain field or area of Orion that was like the gateway out of this three-dimensional universe into higher realms. So we do feel that that's a key location. I want to reiterate that the Great Pyramid people think that's where the Pharaoh actually was to go back to Orion when he ascended. Uh huh. But from our cosmology, also the Lords of Light kind of came to this planet and brought the wisdom from Orion down here. So it works both ways. It's a very significant constellation in terms of the Keys of Enoch.
+Yeah, with connected with the belt of Orion, and we commend Bauval for bringing this out and helping fulfill one of the keys by making this thing known. But not only is Orion significant in Egypt, but Orion is also significant to the Mayans. They consider the Orion part of the source of creation, and so we feel also that the higher Lords of Light, some of the higher intelligence, is based in Orion. In fact, in Dr. Hurtak's experience, he was actually taken through a certain field or area of Orion that was like the gateway out of this three-dimensional universe into higher realms. So we do feel that that's a key location. I want to reiterate that the Great Pyramid people think that's where the Pharaoh actually was to go back to Orion when he ascended.
+
+[02:44:00] Caller 5:  
+Uh huh.
+
+[02:44:00] Desiree Hurtak:  
+But from our cosmology, also the Lords of Light kind of came to this planet and brought the wisdom from Orion down here. So it works both ways. It's a very significant constellation in terms of the Keys of Enoch.
 
 [02:44:13] Caller 5:  
 It's really funny because she's not involved at all in anything new age, paranormal, etc. But she has this longing or feeling, or that something is very significant there. So she may be in her deep past. She had something to do with it.
