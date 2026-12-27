@@ -654,7 +654,7 @@ Well, what kind of a response? You know what you're writing. What kind of a resp
 I really don't know. I would hope the former. Would hope that it would inspire other investigators to be involved and to help. That would be my dream.
 
 [01:08:57] Art Bell:  
-Would you like consultation with other people who have perhaps also quietly for years done the same sort of thing, because one one could guess there are quite a number of people like that since there have been so many incidents. Perhaps not people that have followed it and become involved as you have, but people who have done singular or even multiple examinations and have simply kept their mouths shut.
+Would you like consultation with other people who have perhaps also quietly for years done the same sort of thing, because one could guess there are quite a number of people like that since there have been so many incidents. Perhaps not people that have followed it and become involved as you have, but people who have done singular or even multiple examinations and have simply kept their mouths shut.
 
 [01:09:24] John Altshuler:  
 I would like. It would be great.
@@ -814,7 +814,7 @@ There never has been any contact with the with anybody in these helicopters or k
 Not contact, but I do know ranchers that have shot. In fact, I've met ranchers that have shot at the helicopter and have heard their bullets hit the helicopter, so they know they've hit him, but they've never crashed, and
 
 [01:18:02] Art Bell:  
-Gee, that's quite an action to take. I mean, one one would presume, even without a tail number, that it's a terrestrial origin of the craft, and pull out your gun and start firing at the thing is quite incredible.
+Gee, that's quite an action to take. I mean, one would presume, even without a tail number, that it's a terrestrial origin of the craft, and pull out your gun and start firing at the thing is quite incredible.
 
 [01:18:14] John Altshuler:  
 Well, you know, the ranchers were very upset about this. Back in the early '70s, when there were quite a few of the mutilations taking place in Las Animas County, down in Colorado, the ranchers would shoot at any airplane that flew by.

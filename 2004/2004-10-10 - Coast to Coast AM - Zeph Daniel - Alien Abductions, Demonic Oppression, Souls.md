@@ -598,7 +598,7 @@ And also another aspect of it is to do good works to offset the negative, and th
 Like when the mafia gives money to needy organizations, right?
 
 [00:53:14] Zeph Daniel:  
-Very. It's the spiritual mafia, and you know. But the idea is again to get the soul to dislodge. In other words, to traumatize a child or traumatize a victim or a target to the point where they will give up. Their spirit will give up, and they'll be able to be indwelt with whatever the family spirit is or whatever the group spirit is, because Satanists work in groups. So, and that's the idea. The more powerful an entity one one is indwelt by, the better they're going to do in life. That's what they think. So, what happens to people that refuse or fight back?
+Very. It's the spiritual mafia, and you know. But the idea is again to get the soul to dislodge. In other words, to traumatize a child or traumatize a victim or a target to the point where they will give up. Their spirit will give up, and they'll be able to be indwelt with whatever the family spirit is or whatever the group spirit is, because Satanists work in groups. So, and that's the idea. The more powerful an entity one is indwelt by, the better they're going to do in life. That's what they think. So, what happens to people that refuse or fight back?
 
 [00:53:55] Art Bell:  
 Do you know? In fact, that's true. I mean, can you tell me definitively that there are not a lot of Satanists who are rich, powerful, and some names we'd recognize. You know that that there are not people out there gaining from Satan now.

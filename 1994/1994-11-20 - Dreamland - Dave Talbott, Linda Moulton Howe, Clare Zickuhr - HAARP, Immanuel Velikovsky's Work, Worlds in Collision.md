@@ -1021,7 +1021,7 @@ Well, actually, you're mentioning that right now is the first I've ever heard of
 Well, it is Velikovsky, and it's just-
 
 [01:36:33] Dave Talbott:  
-It's a Velikovskyan idea, certainly. I mean, it has that that motif to it, and I'd be interested in seeing when people have something to suggest relative to an anticipated disaster and so on, I'd be interested in seeing the nature of the reasoning. I do think we have to apply normal rules of logic and demonstration, and not not fall into the trap of just simply speculating on a subject randomly. And we do see a lot of that when it comes to this type of subject.
+It's a Velikovskyan idea, certainly. I mean, it has that that motif to it, and I'd be interested in seeing when people have something to suggest relative to an anticipated disaster and so on, I'd be interested in seeing the nature of the reasoning. I do think we have to apply normal rules of logic and demonstration, and not fall into the trap of just simply speculating on a subject randomly. And we do see a lot of that when it comes to this type of subject.
 
 So I'm personally I'm very reluctant to make statements relative to anticipated disasters. That that the solar system has been unstable in very recent times is enough of a warning to us. And beyond that, I think that we have to speak with some evidence in hand, and so on.
 

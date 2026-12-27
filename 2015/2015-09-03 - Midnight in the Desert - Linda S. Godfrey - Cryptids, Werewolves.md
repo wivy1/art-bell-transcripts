@@ -173,7 +173,7 @@ Exactly. Yeah. And the other thing was, if you're a hoaxer, you don't usually ca
 And you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time. Yeah, and
 
 [00:25:03] Linda S. Godfrey:  
-That's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
+That's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
 
 [00:25:26] Art Bell:  
 Dumb.

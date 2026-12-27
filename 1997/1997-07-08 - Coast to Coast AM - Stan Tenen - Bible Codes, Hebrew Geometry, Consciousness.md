@@ -32,7 +32,7 @@ Well, there's a couple of different problems with that. One, I'm not a Bible sch
 All right. Can we talk about Genesis?
 
 [00:07:55] Stan Tenen:  
-Genesis is the story. Well, let me tell you the teaching here. This is what most people don't know. First, the Bible we have in English is a translation of one one form or another. The most common in the United States is the so-called King James translation. Yes, which is basically very similar to the others. There are minor differences. The official Hebrew translation is a little different than the King James. The Catholic is a little different than the Protestant versions. But these are in English. The original text of the Hebrew Bible is not written in English. It's written in Hebrew, and Hebrew has a different number of letters in the alphabet, and obviously, the words are spelled differently than in English.
+Genesis is the story. Well, let me tell you the teaching here. This is what most people don't know. First, the Bible we have in English is a translation of one form or another. The most common in the United States is the so-called King James translation. Yes, which is basically very similar to the others. There are minor differences. The official Hebrew translation is a little different than the King James. The Catholic is a little different than the Protestant versions. But these are in English. The original text of the Hebrew Bible is not written in English. It's written in Hebrew, and Hebrew has a different number of letters in the alphabet, and obviously, the words are spelled differently than in English.
 
 [00:08:40] Art Bell:  
 Right.

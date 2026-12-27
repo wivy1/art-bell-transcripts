@@ -505,7 +505,7 @@ So I remember I checked on the patient to make sure that indeed they were alive,
 Just doesn't that I'm sorry, Doctor. Doesn't that doesn't that bring into question? I mean, if you can really be careful and examine somebody and know they are dead, and then it turns out they're not dead, doesn't that honestly bring into question the whole question of when somebody really is dead?
 
 [00:47:53] T. Lee Baumann:  
-Absolutely, absolutely, and I think that's why we read so many stories about. In fact, one one very interesting case that I discuss in God at the Speed of Light was a patient lay in the hospital morgue in cold storage for like three days, you know. And the pathologist came in and was getting ready to perform his autopsy when he noticed his eyelid move, and one thing led to another, and they ended up doing surgery, and the patient fully recovered. I think it happened more than we would like to admit.
+Absolutely, absolutely, and I think that's why we read so many stories about. In fact, one very interesting case that I discuss in God at the Speed of Light was a patient lay in the hospital morgue in cold storage for like three days, you know. And the pathologist came in and was getting ready to perform his autopsy when he noticed his eyelid move, and one thing led to another, and they ended up doing surgery, and the patient fully recovered. I think it happened more than we would like to admit.
 
 [00:48:28] Art Bell:  
 Oh, oh! Lying in the morgue in cold storage for three days-yes, that that's awful.

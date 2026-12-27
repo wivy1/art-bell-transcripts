@@ -1019,7 +1019,7 @@ Oh, we do.
 Yeah, you mentioned your computer. I mean, when you're involved, as I am, in so much information and computers and things that are keeping your mind going, you're not in an intuitive mood.
 
 [01:14:37] Elaine Stevens:  
-No, you're not. But that's one one of the values of hypnosis is to provide ourselves, to gift ourselves with that that opportunity on a daily basis.
+No, you're not. But that's one of the values of hypnosis is to provide ourselves, to gift ourselves with that that opportunity on a daily basis.
 
 [01:14:50] Art Bell:  
 Oh, now that makes sense.
