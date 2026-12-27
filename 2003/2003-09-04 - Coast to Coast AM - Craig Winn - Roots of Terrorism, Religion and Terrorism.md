@@ -1985,19 +1985,37 @@ Would we both, all three of us, agree that the most accurate book of prophecy wo
 Absolutely.
 
 [02:39:59] Caller 13:  
-Okay, and the Muslims do believe in Christ, and that he will return. No,
+Okay, and the Muslims do believe in Christ, and that he will return.
 
 [02:40:05] Craig Winn:  
-No, no, no, no, no. You had to be really careful there. I,
+No, no, no, no, no, no, no, no. You had to be really careful there.
 
 [02:40:07] Art Bell:  
-I'm
+I-
+
+[02:40:07] Craig Winn:  
+They-
+
+[02:40:07] Art Bell:  
+I'm not even sure-
 
 [02:40:08] Caller 13:  
-Not even sure they believe that Christ was a great.
+No, they believe that Christ was a great prophet.
 
 [02:40:10] Art Bell:  
-Hold on, ma'am. I just, I want to specify one thing. I, I don't, ma'am. Listen to me. I don't know if I, if I buy, if I agree with that. So please don't include me, but proceed with the conversation.
+Hold on, ma'am. I just, I want to specify one thing.
+
+[02:40:12] Caller 13:  
+That he will return.
+
+[02:40:13] Art Bell:  
+I, I don't, ma'am. Listen to me. I don't know if I, if I buy, if I agree with that. So please don't include me, but-
+
+[02:40:18] Craig Winn:  
+Okay.
+
+[02:40:18] Art Bell:  
+Proceed with the conversation.
 
 [02:40:20] Caller 13:  
 Oh, all right, all right. I'm just saying that that the Koran, they have a belief in Christ. Christ was a great prophet, and that he will return.
@@ -2006,13 +2024,19 @@ Oh, all right, all right. I'm just saying that that the Koran, they have a belie
 Yes,
 
 [02:40:31] Caller 13:  
-But he was no more special. But yet, he's the only one who returns.
+But he was no more special. But yet, he's the only one who returns. All right.
 
 [02:40:34] Craig Winn:  
 No, he doesn't. They don't believe he's going to return.
 
 [02:40:37] Caller 13:  
-Okay, a friend of mine did tell me that he will return.
+Okay.
+
+[02:40:37] Craig Winn:  
+They believe he-
+
+[02:40:38] Caller 13:  
+A Muslim friend of mine did tell me that he will return.
 
 [02:40:41] Craig Winn:  
 No, they have Christ. He's first, they alamize him. They Christ is destroyed in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.

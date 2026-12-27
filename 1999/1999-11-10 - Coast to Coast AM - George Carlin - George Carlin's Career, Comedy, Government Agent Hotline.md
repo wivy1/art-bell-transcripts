@@ -2386,10 +2386,10 @@ Tuskegee.
 Yes. Well, you can go on and on.
 
 [02:39:49] Art Bell:  
-Hazel O'Leary, our own energy secretary, walking out incredibly just a couple of years ago and saying we fed plutonium to kids and pregnant women and stuff like
+Hazel O'Leary, our own energy secretary, walking out incredibly just a couple of years ago and saying we fed plutonium to kids and pregnant women and stuff like that.
 
 [02:39:59] George Carlin:  
-That. I know it. Oh, and these stories are legion. I mean, the list is getting longer and longer. And if you just think about the labor violence in the 1930s, you know, in the name of commerce, in the name of big business, it is a terrible blotted record. And I have always said, when people revere the flag, I've always said you have to look at that flag for everything it stands for-not just what you perceive to be heroic and perhaps good things, but everything it's ever stood for. And the record is more than just mixed.
+I know it. Oh, and these stories are legion. I mean, the list is getting longer and longer. And if you just think about the labor violence in the 1930s, you know, in the name of commerce, in the name of big business, it is a terrible blotted record. And I have always said, when people revere the flag, I've always said you have to look at that flag for everything it stands for-not just what you perceive to be heroic and perhaps good things, but everything it's ever stood for. And the record is more than just mixed.
 
 [02:40:32] Art Bell:  
 Well, yeah, it is. And you know, I remember when I was young, and I'm not that that much younger than you are. I remember when the Federal Bureau of Investigation would come out, and they'd come on television. It'd be like, we've caught so and so. It was like the word of gold. I mean, the FBI came on, man, you believed every word they said. Today, if the FBI says something, you almost automatically disbelieve it.
@@ -3118,16 +3118,22 @@ Well, FM is really cool. It's so cool that when the band is right, you can be ta
 God.
 
 [03:25:55] Art Bell:  
-Full quieting FM. Every bit as good as a two-meter contact across town. It's absolutely amazing, and the band is opening up on ten just about every day now. So oh,
+Full quieting FM. Every bit as good as a two-meter contact across town. It's absolutely amazing, and the band is opening up on ten just about every day now. So-
 
 [03:26:05] Caller 17:  
-I know
+Oh, I know. It's great.
 
-[03:26:06] Art Bell:  
-It's
+[03:26:08] Art Bell:  
+Yep.
 
-[03:26:07] Caller 17:  
-Great. Yep, it's something else, and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guest suggestion. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
+[03:26:09] Caller 17:  
+And it's something else, and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guest suggestion. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address for him.
+
+[03:26:32] Art Bell:  
+All right.
+
+[03:26:32] Caller 17:  
+Guy's name is Allan Weiner. He's with WBCQ, the Planet.
 
 [03:26:36] Art Bell:  
 Really?

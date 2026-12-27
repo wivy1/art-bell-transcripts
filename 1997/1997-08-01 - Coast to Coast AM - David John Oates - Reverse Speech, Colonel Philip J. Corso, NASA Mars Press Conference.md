@@ -374,10 +374,10 @@ And essentially, what it means is, is what you're seeing is not what it really a
 Do you think you might be able to find an asbestos house?
 
 [00:30:19] David John Oates:  
-I think I'm going to have to find something like that. Yeah, I really, you know, when we, well, I've made certain security arrangements, which we hope will be in which we hope will work. And we had a we had another break into the office this week. It's starting to drive me crazy. How
+I think I'm going to have to find something like that. Yeah, I really, you know, when we, well, I've made certain security arrangements, which we hope will be in which we hope will work. And we had another break into the office this week. It's starting to drive me crazy. This-
 
 [00:30:39] Art Bell:  
-Many times now have they broken into your office?
+How many times now have they broken into your office?
 
 [00:30:42] David John Oates:  
 This is the third in since the fire, and the fire was at the beginning of April. So what's that? April, May, June, July, four months.

@@ -2106,10 +2106,10 @@ I don't know about these appeals.
 Well, you know, when you come on and say they should just be killed, you've got to be a little bit specific, Troy, because we do have a whole system set up. So I'm just asking, do you want to eliminate all the appeals, or you know, just I mean, take them off to the execution point when the jury comes back and says guilty.
 
 [01:52:30] Caller 27 (Troy):  
-Yeah, they're done. They should
+Yeah, they're done. They should be done.
 
 [01:52:31] Art Bell:  
-Be done. All right, all right, Troy. Well, let's see what other people think of that. Immediate justice. What do you all think of that idea? Is that a good idea? Immediate justice. You know, I would like to see some statistics on how many people are reversed in capital cases on appeal, and I don't mean necessarily on technicalities, but I mean on new proof of some sort or another that is brought forth that has that renders them innocent. I think there's been a fair rash of that with the new genetic testing hasn't there? Okay, here we go. East of the Rockies, you're on the air. Hello.
+They're done. All right, all right, Troy. Well, let's see what other people think of that. Immediate justice. What do you all think of that idea? Is that a good idea? Immediate justice. You know, I would like to see some statistics on how many people are reversed in capital cases on appeal, and I don't mean necessarily on technicalities, but I mean on new proof of some sort or another that is brought forth that has that renders them innocent. I think there's been a fair rash of that with the new genetic testing hasn't there? Okay, here we go. East of the Rockies, you're on the air. Hello.
 
 [01:53:22] Caller 28 (Steve):  
 Yes, Art. Steve from South Dakota.

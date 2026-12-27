@@ -2263,10 +2263,10 @@ Hey, well, Art. How are you doing?
 Just fine, sir.
 
 [03:23:29] Caller 13 (Wes):  
-Okay. Being that it's October, I just gotta throw this out to you. I have that same issue, I guess you'd call it, with the red eyes in the dark. So you're not
+Okay. Being that it's October, I just gotta throw this out to you. I have that same issue, I guess you'd call it, with the red eyes in the dark. So you're not the only one.
 
 [03:23:39] Art Bell:  
-Going on. I don't like red eyes. Oh, our phone connection is not so good. So, we've got to make it quick.
+Yeah, I don't like red eyes. Oh, our phone connection is not so good. So, we've got to make it quick.
 
 [03:23:45] Caller 13 (Wes):  
 Okay. Yeah. Real quick, I want to ask your guest if he's had, if he has had any experience with the double slit experiment, and also if he's experimented with structured water, and I'll take my answer off the air.
