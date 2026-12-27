@@ -1588,16 +1588,16 @@ Sure.
 And same thing with contraception. Same thing with homosexuality. Same thing with divorce and remarriage. No, sir, nothing like that. But if you say to the Holy Father, "I would like to see women priests," He becomes pathetic. He will say to you, "I wish I had the power." There's no sudden. He doesn't become airborne. He's not protesting, but he wished he had. And by the way, in year 1995, there was a meeting of 15,000 altar servers. You know those people that serve the masses in the churches. In St. Peter's Square, 15,000 of them, and the Pope came out to address them, and he came out on the famous balcony of St. Peter's. Now there were, by the way, there were 4,000 girl servers there amongst the 15,000, and he knew that. And he said to them in his speech, which was an enthusiastic speech, he said, "I hope that some of you or the majority of you will one day celebrate mass at the altar."
 
 [02:02:58] Art Bell:  
-Oh my! So he knew
+Oh my! So-
 
 [02:02:59] Malachi Martin:  
-What he was talking about.
+And he knew what he was talking about.
 
 [02:03:00] Art Bell:  
-Many areas, then he is altogether too liberal for you.
+In many areas, then he is altogether too liberal for you.
 
 [02:03:03] Malachi Martin:  
-Well, too liberal. I see. I regard liberalism and the way he is liberal as fatal errors. I regard. But listen, I'm a little man. No wonder they didn't make me pope. I couldn't manage it at. But I mean, I can't judge him just from my poor little mind. It is very dangerous what he is attempting to do outside of sexual morality. It is very dangerous. He is endangering the integrity of his organization, not of Catholic faith, but the organization itself is in danger due to his liberalism as regards sharing things with other religions.
+Well, too liberal. I see. I regard liberalism and the way he is liberal as fatal errors. I regard. But listen, I'm a little man. No wonder they didn't make me pope. I couldn't manage it, Art. But I mean, I can't judge him just from my poor little mind. It is very dangerous what he is attempting to do outside of sexual morality. It is very dangerous. He is endangering the integrity of his organization, not of Catholic faith, but the organization itself is in danger due to his liberalism as regards sharing things with other religions.
 
 [02:03:41] Art Bell:  
 So then, given an opportunity, you would urge him to resign.
@@ -2643,13 +2643,25 @@ The Bible says that Jesus fasted for 40 days and for 40 nights, and Moses also b
 That's right.
 
 [02:35:23] Caller 9 (Ed):  
-And many saints have done so in the Christian tradition. That's right. And for myself, in the last year, for 20 days, I've fasted twice, and I would highly recommend it to anyone. And so I have two questions for you. One, what is your opinion of the spiritual practice of fasting? And two, why has the church shied away from recommending fasting?
+And many saints have done so in the Christian tradition.
+
+[02:35:26] Malachi Martin:  
+That's right.
+
+[02:35:26] Caller 9 (Ed):  
+And for myself, in the last year, for 20 days, I've fasted twice.
+
+[02:35:30] Malachi Martin:  
+Ah!
+
+[02:35:30] Caller 9 (Ed):  
+And I would highly recommend it to anyone. And so I have two questions for you. One, what is your opinion of the spiritual practice of fasting? And two, why has the church shied away from recommending fasting?
 
 [02:35:41] Art Bell:  
 All right.
 
 [02:35:41] Malachi Martin:  
-Well, number one, Christ himself recommends fasting very much, both by his example, as you've allegedly just fasted for 40 days before he started his work, and also when he spoke about dealing with the devil and dealing with evil, prayer and fasting he recommended. And we've all found, we have all found in the past that fasting is a very salutary thing. It does sharpen the wits and it does make you more attentive to spiritual things. Why the churches shy away from it? Well, here I have to appear to be an old curmudgeon and to have the grumbling and grumpy. The reason is this: that a lot of clerics, a lot of prelates, a lot of bishops, a lot of cardinals have lost the spirit of Christianity, and they themselves like a good square meal four times a day, and they think everybody else should have it if they can afford it. So it's a lack of faith, believe you me, because fasting is a part of salvation.
+Well, number one, Christ himself recommended fasting very much, both by his example, as you've alleged, he just fasted for 40 days before he started his work, and also when he spoke about dealing with the devil and dealing with evil, prayer and fasting he recommended. And we've all found, we have all found in the past that fasting is a very salutary thing. It does sharpen the wits and it does make you more attentive to spiritual things. Why the churches shy away from it? Well, here I have to appear to be an old curmudgeon and to have the grumbling and grumpy. The reason is this: that a lot of clerics, a lot of prelates, a lot of bishops, a lot of cardinals have lost the spirit of Christianity, and they themselves like a good square meal four times a day, and they think everybody else should have it if they can afford it. So it's a lack of faith, believe you me, because fasting is a part of salvation.
 
 [02:36:38] Art Bell:  
 Does it not induce itself in a kind of an altered state?

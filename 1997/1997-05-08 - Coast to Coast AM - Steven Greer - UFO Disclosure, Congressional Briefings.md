@@ -556,19 +556,43 @@ At least a third.
 At the top control point of this, they don't, or it would be out. Now, listen, doctor. There are two ways of releasing information. One is to release it yourself if you are the one who has the power and controls the information. Release it yourself and do damage control. The other way is to have somebody like Doctor Greer and Company drag the information out. When that happens, you're in deep doo doo. You're likely to be accused of being a traitor.
 
 [01:11:15] Steven Greer:  
-Well, we've recommended to the White House and staff that we've met with that actually that there be a general amnesty issued so that anyone involved with this could come forward safely without recriminations and difficulties. And personally, we I feel that there's nothing to be gained from getting into a recriminating and negative thing. What I think we need to do is say, look, the past, whatever has happened, we need to look at the current situation and the future and come together as a people, both nationally and globally, to say, look, we're not alone in the universe. Let's figure out a way to get the information out, but more importantly, do what was really the purpose that I founded CSETI for, and that is try to come together as a global civilization and enter into some kind of communication with these life forms that can lead eventually to peaceful coexistence and mutual benefit, rather than sliding down the slippery slope of tension and conflict, because there's nothing to be gained from that and much to be lost. And I'm afraid that given the way this thing is being managed, that there have not been the thinkers and the statesmen who should have been involved with this involved with it, and in that kind of the darkness of that kind of secrecy, a lot of things can wrong, and I think that is a current and real threat to the national security, but also to global security.
+Well, we've recommended to the White House and staff that we've met with that actually that there be a general amnesty issued so that anyone involved with this could come forward safely without recriminations and difficulties. And personally, we I feel that there's nothing to be gained from getting into a recriminating and negative thing. What I think we need to do is say, look, the past, whatever has happened, we need to look at the current situation and the future and come together as a people, both nationally and globally, to say, look, we're not alone in the universe. Let's figure out a way to get the information out, but more importantly, do what was really the purpose that I founded CSETI for, and that is try to come together as a global civilization and enter into some kind of communication with these life forms that can lead eventually to peaceful coexistence and mutual benefit, rather than sliding down the slippery slope of tension and conflict, because there's nothing to be gained from that and much to be lost. And I'm afraid that given the way this thing is being managed, that there have not been the thinkers and the statesmen who should have been involved with this involved with it, and in that kind of the darkness of that kind of secrecy, a lot of things can go wrong, and I think that is a current and real threat to the national security, but also to global security.
 
 [01:12:50] Art Bell:  
-All right, let me now back up a little bit. You said you thought in the STS-48 video that you saw us possibly using a technology to shoot at shoot at right an extraterrestrial craft.
+All right, let me now back up a little bit. You said you thought in the STS-48 video that you saw us possibly using a technology to shoot at, shoot at
+
+[01:13:04] Steven Greer:  
+Right.
+
+[01:13:05] Art Bell:  
+An extraterrestrial craft.
 
 [01:13:06] Steven Greer:  
-Well, we know that we have more than one witness who has information and has been present when systems have been used to actually track, target, and destroy these objects, and it's not terribly effective. But we occasionally do hit them. Yes, well, I think that perhaps the crash in Brazil may have been the result of such a hit. Uh huh. And if there's, and I've said this, I said this to a member of the Senate Senate Intelligence Committee, I said if there's only a 1% chance that this could remotely be true, and by the way, I have a half a dozen people who are witnesses who have been in operations where these sort of things have happened, then this is something which really should send up some red flags. I mean, this is obviously insane and dangerous and must be brought under control.
+Well, we know that we have more than one witness who has information and has been present when systems have been used to actually track, target, and destroy these objects, and it's not terribly effective. But we occasionally do hit them.
+
+[01:13:20] Art Bell:  
+Yes, well-
+
+[01:13:21] Steven Greer:  
+I think that perhaps the crash in Brazil may have been the result of such a hit.
+
+[01:13:25] Art Bell:  
+Uh huh.
+
+[01:13:26] Steven Greer:  
+And if there's, and I've said this, I said this to a member of the Senate Intelligence Committee, I said if there's only a 1% chance that this could remotely be true, and by the way, I have a half a dozen people who are witnesses who have been in operations where these sort of things have happened, then this is something which really should send up some red flags. I mean, this is obviously insane and dangerous and must be brought under control.
 
 [01:13:52] Art Bell:  
 Ah, well, that's where I was going. In other words, if you are an ET and you're observing this planet or whatever it is you're doing near our atmosphere, and somebody shoots at you, this is going to be regarded as less than friendly.
 
 [01:14:03] Steven Greer:  
-Well, yes, but that's been going on for decades, actually, and I think that they understand that we're in a very primitive state of emerging from a you once, sort of jungle-like mentality of murderous warfare, but at the same time developing weapons of mass destruction in early space exploration. And I think, frankly, that's one of the reasons why they've been monitoring us so intensely over the last 50 years. Is that there is some enlightened self-interest? I think you'd have to be brain dead if you were an extraterrestrial and viewed the fact that here is a group of people, lifeforms that have killed 200 million of our own in warfare in this century on this planet, and now we're developing weapons of mass destruction and the capacity for space travel. I think that would give any intelligent species some pause for thought. You bet. And I think that there have been things done to try to contain our space operations, and I think this has caused a number of tensions between certain human interests and some of these extraterrestrial interests. But I think it's a terrible misunderstanding of cosmic proportions, and we need some really good statesmen to ameliorate the tensions that I think have evolved over the last 40 or 50 years.
+Well, yes, but that's been going on for decades, actually, and I think that they understand that we're in a very primitive state of emerging from a, you know, at once sort of jungle-like mentality of murderous warfare, but at the same time developing weapons of mass destruction in early space exploration. And I think, frankly, that's one of the reasons why they've been monitoring us so intensely over the last 50 years, is that there is some enlightened self-interest, I think. You'd have to be brain dead if you were an extraterrestrial and viewed the fact that here is a group of people, lifeforms that have killed 200 million of our own in warfare in this century on this planet, and now we're developing weapons of mass destruction and the capacity for space travel. I think that would give any intelligent species some pause for thought.
+
+[01:14:55] Art Bell:  
+You bet.
+
+[01:14:55] Steven Greer:  
+And I think that there have been things done to try to contain our space operations, and I think this has caused a number of tensions between certain human interests and some of these extraterrestrial interests. But I think it's a terrible misunderstanding of cosmic proportions, and we need some really good statesmen to ameliorate the tensions that I think have evolved over the last 40 or 50 years.
 
 [01:15:20] Art Bell:  
 What about what about contact? In other words, if you can't proceed as you want to proceed and open all of this up like a big can of worms, then what about contact outside of government channels?

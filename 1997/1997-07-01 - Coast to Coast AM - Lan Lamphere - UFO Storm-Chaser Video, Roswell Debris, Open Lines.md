@@ -668,19 +668,55 @@ I have some questions, and I've been bothered by that Roswell news report that t
 Yes.
 
 [00:36:24] Caller 10 (David):  
-What I'm wondering about is, they said that they dropped dummies in several instances or whatever. Yes. Correct. What kills me is one of the odds of those dummies landing in the same place that supposedly was the crash site. You know, crash site. You know, if they dropped, they showed a picture of looked like a little flying saucer with the rockets spinning it around. Yep. But there weren't any dummies on that, supposedly. And he said when he put.
+What I'm wondering about is, they said that they dropped dummies in several instances
+
+[00:36:33] Art Bell:  
+Yes.
+
+[00:36:33] Caller 10 (David):  
+Or whatever.
+
+[00:36:34] Art Bell:  
+Correct.
+
+[00:36:34] Caller 10 (David):  
+Well, what kills me is, what are the odds of those dummies landing in the same place that supposedly was the crash site? You know, crash site.
+
+[00:36:43] Art Bell:  
+Mmm.
+
+[00:36:43] Caller 10 (David):  
+You know, if they dropped, they showed a picture of looked like a little flying saucer with the rockets spinning it around.
+
+[00:36:49] Art Bell:  
+Yep.
+
+[00:36:49] Caller 10 (David):  
+But there weren't any dummies on that, supposedly. And he said when you put-
 
 [00:36:53] Art Bell:  
 No, and the dummies they did drop came down in parachutes.
 
 [00:36:56] Caller 10 (David):  
-Right, but was that possible?
+Right, but what are the odds of-
 
 [00:36:58] Art Bell:  
-No, I haven't heard any reports of aliens landing in parachutes.
+Now, I haven't heard any reports of aliens landing in parachutes.
 
 [00:37:03] Caller 10 (David):  
-Exactly, Trey. Is that right? And one other question: Have you heard anything about the? I'm seven miles, well, seven hours south of Jasper, Arkansas, where supposedly the school children were like. Oh yes. Sprayed or something like that. Correct. Yes. Have you heard anything about that?
+Exactly true. Is that right? And one other question: Have you heard anything about the? I'm seven miles, well, seven hours south of Jasper, Arkansas, where supposedly the school children were like-
+
+[00:37:17] Art Bell:  
+Oh yes.
+
+[00:37:18] Caller 10 (David):  
+Sprayed or something like that or something.
+
+[00:37:19] Art Bell:  
+Correct. Yes. Uh-huh.
+
+[00:37:20] Caller 10 (David):  
+Have you heard anything about that?
 
 [00:37:20] Art Bell:  
 Well, I was going to ask you. I'm. You're there.
@@ -1009,7 +1045,7 @@ Well, hi, Art.
 Hello.
 
 [01:11:11] Caller 18 (Bill):  
-It's a TVA phone. I'm talking to you.
+It's a dubious honor talking to you.
 
 [01:11:12] Art Bell:  
 It's who?
@@ -1021,13 +1057,37 @@ My name's Bill.
 Yes, Bill.
 
 [01:11:16] Caller 18 (Bill):  
-Okay, I happen to own land real close to where Mel's Hole supposedly is. Yes. And it is very unique. But that you saw the thing they did on Strange Universe, right? I was part of it.
+Okay, I happen to own land real close to where Mel's Hole supposedly is.
 
-[01:11:35] Art Bell:  
-I know you were part of it, but you saw yes, I saw the white trailer there. Yes.
+[01:11:23] Art Bell:  
+Yes.
+
+[01:11:25] Caller 18 (Bill):  
+And it is very unique. But that you saw the thing they did on Strange Universe, right?
+
+[01:11:34] Art Bell:  
+I was part of it.
+
+[01:11:35] Caller 18 (Bill):  
+I know you were part of it, but you saw-
+
+[01:11:38] Art Bell:  
+Yes, I saw-
+
+[01:11:38] Caller 18 (Bill):  
+The white trailer there?
+
+[01:11:40] Art Bell:  
+Yes.
 
 [01:11:41] Caller 18 (Bill):  
-That supposedly empty and nobody is in it, and whatever abandoned.
+That's supposedly empty and nobody is in it, and whatever?
+
+[01:11:45] Art Bell:  
+Yes.
+
+[01:11:45] Caller 18 (Bill):  
+Abandoned?
 
 [01:11:45] Art Bell:  
 Yes, yes.
@@ -1045,7 +1105,19 @@ Yeah. Well, I live there, so I know.
 So that guy is you?
 
 [01:11:58] Caller 18 (Bill):  
-No, unfortunately, there's a big story behind that. But at any rate, yeah, there is supposedly a hole there, and that antenna stack isn't too far from where it's at. So it's very interesting.
+No, unfortunately, there's a big story behind that.
+
+[01:12:02] Art Bell:  
+Right.
+
+[01:12:02] Caller 18 (Bill):  
+But at any rate, yeah, there is supposedly a hole there, and that antenna stack isn't too far from where it's at.
+
+[01:12:13] Art Bell:  
+Mm.
+
+[01:12:14] Caller 18 (Bill):  
+So it's very interesting.
 
 [01:12:17] Art Bell:  
 Well, I don't know what to say. It is what it is. I made my promises. Thank you to Mel. And look, when you're in my business, if you don't keep your promises regarding information you receive, then pretty soon nobody comes to you with any more information. So you've got to keep your promises. I try to do that, and I really I have to do that. There's no other way. A lot of times it is inconvenient, but identifying Mel would have been a terrible breach of my professional ethics, such as they are, or you imagine them to be. West of the Rockies, you're on the air. Hi.
