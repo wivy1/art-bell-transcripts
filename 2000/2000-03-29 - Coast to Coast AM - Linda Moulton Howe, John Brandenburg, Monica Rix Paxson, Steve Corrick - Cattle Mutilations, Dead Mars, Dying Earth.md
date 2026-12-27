@@ -1799,10 +1799,10 @@ Well, but only if we want it to. Only if we want to be doing that at 2525. Peopl
 I'm one of those.
 
 [02:12:34] John Brandenburg:  
-Oh, oh no, hard. Yeah, yeah, I think it's
+Oh, oh no, Art. I was trying to think-
 
-[02:12:37] Art Bell:  
-Inevitable. Can't quit. I continue to try, but.
+[02:12:36] Art Bell:  
+Yeah. Oh yeah, I think it's inevitable. Can't quit. I continue to try, but.
 
 [02:12:42] John Brandenburg:  
 Well, it's. I know it's very hard. I have. I'm by the grace of God. I did not start smoking. But that's an example where people have been making choices.

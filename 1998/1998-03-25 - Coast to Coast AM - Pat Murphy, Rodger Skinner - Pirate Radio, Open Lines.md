@@ -1259,13 +1259,13 @@ Right.
 Well, I don't know what happened, but somehow the FCC decided to come in and shut them down. Now the funny thing is, is just recently these guys have really closed their offices down and like scaled it down to like just this really small monitoring station right here in Anchorage. So I really find it really hard to believe why they would just all of a sudden crack the whip on a little, you know, town.
 
 [01:00:01] Art Bell:  
-Well, it's
+Well-
 
 [01:00:02] Caller 11 (Super Dave):  
-kind of you know.
+It's kind of-
 
 [01:00:03] Art Bell:  
-Let me tell you something. It depends. For example, to some degree, on the attitude of the FCC field office, and the one in Anchorage has been traditionally very tough. Very tough on any sort of illicit broadcast at all.
+You know, let me tell you something. It depends. For example, to some degree, on the attitude of the FCC field office, and the one in Anchorage has been traditionally very tough. Very tough on any sort of illicit broadcast at all.
 
 [01:00:20] Caller 11 (Super Dave):  
 Right.
