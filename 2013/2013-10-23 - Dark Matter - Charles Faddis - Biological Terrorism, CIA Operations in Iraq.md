@@ -665,19 +665,37 @@ And that's going to drive you completely nuts.
 Dramatic license. I mean, you'll find out if they make a movie out of your book, you'll find out.
 
 [01:53:29] Charles Faddis:  
-There you go. Well, you know, I'll be happy to have that problem, but so you know, one of the things about Homeland that drives me crazy and probably turns me off to it is is the that every CIA person in every show these days is an analyst who somehow is also a field officer. So they're a headquarters officer and an analyst, and yet they run operations in the field, and those are not just different jobs, but completely different animals. I mean, if you walked into a room in a briefing and there were analysts sitting down with case officers, with officers, you would know precisely the folks with the number two pencils stacked up in front of them and the legal pads would be the analysts. Right. And the guy sitting in the room with his feet up on the table, looking like he's bored and wants to go back overseas, that's definitely your case officer. You know, the guy who has a problem with authority.
+There you go. Well, you know, I'll be happy to have that problem, but so you know, one of the things about Homeland that drives me crazy and probably turns me off to it is is the that every CIA person in every show these days is an analyst who somehow is also a field officer. So they're a headquarters officer and an analyst, and yet they run operations in the field, and those are not just different jobs, but completely different animals. I mean, if you walked into a room in a briefing and there were analysts sitting down with case officers, with officers, you would know precisely the folks with the number two pencils stacked up in front of them and the legal pads would be the analysts.
+
+[01:54:14] Art Bell:  
+Right.
+
+[01:54:14] Charles Faddis:  
+And the guy sitting in the room with his feet up on the table, looking like he's bored and wants to go back overseas, that's definitely your case officer. You know, the guy who has a problem with authority.
 
 [01:54:24] Art Bell:  
 So in other words, he is bored. He does want to get overseas, and he's wondering why he's locked in with these nerds. Well, that's a bad word.
 
 [01:54:32] Charles Faddis:  
-No, that's a perfect summation of exactly what the dietician is going on. He's like, get me out of geek town and let me get back to where the fun is.
+No, that's a perfect summation of exactly what the dynamic is that's going on.
+
+[01:54:38] Art Bell:  
+I see. Okay.
+
+[01:54:38] Charles Faddis:  
+He's like, get me out of geek town and let me get back to where the fun is.
 
 [01:54:42] Art Bell:  
-Okay. Well, just making friends as you go here, we have this. I have read our Fourth Amendment. Surprise! I've read it, and so I want you to comment a little on the NSA and what they're doing, listening to and reading virtually. I guess everything. Well, that's not fair. They're not really. They're reading what the computer tells them to read after it monitors what we write and what we say. How do you feel about
+Okay. Well, just making friends as you go here, we have this. I have read our Fourth Amendment. Surprise! I've read it, and so I want you to comment a little on the NSA and what they're doing, listening to and reading virtually. I guess everything. Well, that's not fair. They're not really. They're reading what the computer tells them to read after it monitors what we write and what we say. How do you feel about that?
 
-[01:55:16] Charles Faddis:  
-That? Well, I think that we're we have crossed a line here. I mean, to start with the bottom line. I mean, I think that troubles me greatly when I hear people characterize talk about this issue, and then say something to the effect of, "Well, it doesn't matter to me because I'm not doing anything wrong. I don't have anything to hide." This kind of stuff, you know. First of all, you don't get to decide what constitutes right and wrong. Once you allow the government to do this kind of thing, it's the government that makes that decision. And you may consider that everything you're doing is completely legitimate, but they may decide that they think to the contrary, and their definition of what's right and wrong today may not be the same definition they have 10, 15, 20 years from now under a different government. So I mean, there's a reason why we have these hard lines, and shouldn't cross them. And I, so that doesn't mean that there aren't a lot of great people in NSA and that they don't do a very important job. They do, and also by the way, I think that effectively everybody who's involved in this is acting genuinely out of the best in what they perceive to be the best interest of the country. In other words, I don't think there's any secret plot on their part to install a communist government in Washington D.C. They're all doing what they think is the right thing to do to keep Americans safe. I don't think that changes the bottom line. The bottom line is the Fourth Amendment is there for a reason, and we should not be allowing collection on American citizens to the degree that we are allowing it, we've gone too far. It's dangerous. We ought to roll it back.
+[01:55:18] Charles Faddis:  
+Well, I think that we're- we have crossed a line here. I mean, to-
+
+[01:55:26] Art Bell:  
+Mm-hmm.
+
+[01:55:27] Charles Faddis:  
+To start with the bottom line. I mean, I think that it troubles me greatly when I hear people characterize talk about this issue, and then say something to the effect of, "Well, it doesn't matter to me because I'm not doing anything wrong. I don't have anything to hide." This kind of stuff, you know. First of all, you don't get to decide what constitutes right and wrong. Once you allow the government to do this kind of thing, it's the government that makes that decision. And you may consider that everything you're doing is completely legitimate, but they may decide that they think to the contrary, and their definition of what's right and wrong today may not be the same definition they have 10, 15, 20 years from now under a different government. So I mean, there's a reason why we have these hard lines, and shouldn't cross them. And I, so that doesn't mean that there aren't a lot of great people in NSA and that they don't do a very important job. They do, and also by the way, I think that effectively everybody who's involved in this is acting genuinely out of the best in what they perceive to be the best interest of the country. In other words, I don't think there's any secret plot on their part to install a communist government in Washington D.C. They're all doing what they think is the right thing to do to keep Americans safe. I don't think that changes the bottom line. The bottom line is the Fourth Amendment is there for a reason, and we should not be allowing collection on American citizens to the degree that we are allowing it, we've gone too far. It's dangerous. We ought to roll it back.
 
 [01:57:08] Art Bell:  
 One would have to think that if this went to the U.S. Supreme Court, if they ever accepted a case and looked at this, there is no way it could pass constitutional muster. Just no way.
@@ -1175,10 +1193,16 @@ Sure, actually I think that was the sort of the theory. In most every war, you'r
 Exactly same principle.
 
 [03:13:49] Art Bell:  
-Yeah. To Illinois and Scott.
+So- yeah. To Illinois and Scott.
 
 [03:13:53] Caller 8 (Scott):  
-Hey, Art Roswells and Fifty One's spoke to you last week. I used to be stationed, and Charles, nice to meet you. You've been a great guest. I used to be in the military as well, just retired last year, and I was privy to some information as far as getting briefings there in northern Japan. We had to always, you know, the joke was we were closer to Pyongyang than we were Tokyo, so we'd always worry about the threats that could come about and had to see those various briefings and be ready and prepared for that. But one of the places that we were always kind of concerned with, and I know you brought it up earlier, was India and Pakistan. And my question is, with their pretty much, my knowledge is that they've got a pretty antiquated detection system to where it's they see you fire, they fire. You know, there's no red phone, there's no 30 minutes coming over the Arctic Circle like there would be if it was a Russian attack. And with those two countries going to war, it's almost guaranteed that nukes will be used if they were to ever go to war. And hopefully, they don't. What would the world's response and what would our response be to that scenario, or would we stay out of it? I mean, I can't see us staying out of it because you know it's obviously not in our nature to stay out of something of that gravity.
+Hey, Art. Roswells and 51s.
+
+[03:13:56] Art Bell:  
+Thank you.
+
+[03:13:56] Caller 8 (Scott):  
+Spoke to you last week. I used to be stationed, and Charles, nice to meet you. You've been a great guest. I used to be in the military as well, just retired last year, and I was privy to some information as far as getting briefings there in northern Japan. We had to always, you know, the joke was we were closer to Pyongyang than we were Tokyo, so we'd always worry about the threats that could come about and had to see those various briefings and be ready and prepared for that. But one of the places that we were always kind of concerned with, and I know you brought it up earlier, was India and Pakistan. And my question is, with their pretty much, my knowledge is that they've got a pretty antiquated detection system to where it's they see you fire, they fire. You know, there's no red phone, there's no 30 minutes coming over the Arctic Circle like there would be if it was a Russian attack. And with those two countries going to war, it's almost guaranteed that nukes will be used if they were to ever go to war. And hopefully, they don't. What would the world's response and what would our response be to that scenario, or would we stay out of it? I mean, I can't see us staying out of it because you know it's obviously not in our nature to stay out of something of that gravity.
 
 [03:15:13] Art Bell:  
 Oh, really? Good question.
@@ -1271,7 +1295,13 @@ Well, I think on some level the Russians have definitely already taken a stance 
 Okay, Ross in Florida, you're on the air.
 
 [03:25:15] Caller 12 (Ross):  
-Hey, Art Roswell's in 51 to you. My question to your guest tonight is changes subject a little bit. I wanted to ask about the JFK assassination. I'm obviously not expecting that you know anything that we don't know. Maybe you do, maybe you don't. But I imagine if you did, that'd be something that they wouldn't allow you to talk about. But your own personal theories-do you believe in the lone gunman? And with that said, the lone gunman-even if it was just him taking the shots-it still could have been a conspiracy. And if you had anything that you know, add to that.
+Hey, Art. Roswells and 51s to you.
+
+[03:25:19] Art Bell:  
+Thank you.
+
+[03:25:19] Caller 12 (Ross):  
+My question to your guest tonight is changes subject a little bit. I wanted to ask about the JFK assassination. I'm obviously not expecting that you know anything that we don't know. Maybe you do, maybe you don't. But I imagine if you did, that'd be something that they wouldn't allow you to talk about. But your own personal theories-do you believe in the lone gunman? And with that said, the lone gunman-even if it was just him taking the shots-it still could have been a conspiracy. And if you had anything that you know, add to that.
 
 [03:25:58] Charles Faddis:  
 Well,

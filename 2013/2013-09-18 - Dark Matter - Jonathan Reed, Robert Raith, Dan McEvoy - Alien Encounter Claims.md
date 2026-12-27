@@ -2338,24 +2338,48 @@ I stayed in the Vatican for four days.
 Holy smokes! No pun intended. Incredible. You were invited. You were invited to the Vatican.
 
 [03:01:38] Jonathan Reed:  
-I was invited for two reasons. One, I had met the past Pope when I was in the hospital in Mexico some years back, and he happened to be in Mexico. And he was visiting the hospital, and I had an opportunity to talk to him because I was sick in the hospital. Also, I had actually died for 19 minutes. And
+I was invited for two reasons. One, I had met the past Pope when I was in the hospital in Mexico some years back, and he happened to be in Mexico. And he was visiting the hospital, and I had an opportunity to talk to him because I was sick in the hospital. Also, I had actually died for 19 minutes. And-
 
 [03:02:05] Art Bell:  
-You actually arrested? Visible signs? All gone. Wow. That's another subject I'm really interested in pursuing.
+You actually, actually arrested?
+
+[03:02:07] Jonathan Reed:  
+Yes.
+
+[03:02:07] Art Bell:  
+Physical signs all gone?
+
+[03:02:08] Jonathan Reed:  
+Yes.
+
+[03:02:08] Art Bell:  
+Wow.
+
+[03:02:09] Jonathan Reed:  
+Yes. And he-
+
+[03:02:10] Art Bell:  
+That's another subject I'm really interested in pursuing.
 
 [03:02:13] Jonathan Reed:  
 And he came to talk with many people, not just me, but he said that this is a good thing. He actually asked me, Pope Benedict asked me, how can we help them? How can we help the aliens?
 
 [03:02:30] Art Bell:  
-Okay. Dark Matter, you're on the air with Doctor Reed. Hello. Hello, hello. Yes.
+Okay. Dark Matter, you're on the air with Doctor Reed. Hello. Hello, hello.
+
+[03:02:39] Caller 9:  
+Welcome home, Art.
+
+[03:02:40] Art Bell:  
+Yes.
 
 [03:02:40] Caller 9:  
-Welcome.
+Welcome home. I like to ask Doc-
 
-[03:02:42] Art Bell:  
+[03:02:43] Art Bell:  
 I'm sorry?
 
-[03:02:43] Caller 9:  
+[03:02:45] Caller 9:  
 I like to ask Doctor Reed. Was the alien wearing clothes? And did you feel them? Was he wearing shoes? How many fingers did he have?
 
 [03:02:56] Jonathan Reed:  

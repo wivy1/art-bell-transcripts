@@ -395,7 +395,25 @@ It's a very good question because that would both impact perhaps a slightly cool
 What actually happened to her?
 
 [01:26:52] Linda Moulton Howe:  
-It was near 11:15 a.m. on a Sunday or a Saturday, and it was on July 11th, not that long ago. The place was Salty Brine State Beach in Narragansett, Rhode Island, and I have an email, so I need to start the story actually before the boom and what happened to her, because this is one of the most fascinating developments to me. After the story and everything I'm going to tell you, I received this email from people who were there and experienced this, and this is going to shove the timeline back from what initially made the headlines of the woman going up in the air with the boom. The Providence Journal Online and WJAR NBC N B C in Providence, Rhode Island, have reported that swimmers in the water felt the explosion in the water slightly before it happened on the beach and before the booms, and that the swimmers said they experienced it as an earthquake in their estimation. Close quote in the water. Then came the boom, and the woman. She was sitting in a beach chair. Her family was around her. They were the eyewitnesses to this, and she was catapulted by energy, straight up. They estimated 10 feet. That is a lot to go from inertia sitting in a chair up 10 feet, and that's what the people around her said. She went straight up 10 feet. Then her body arced down onto the rock jetty. She had to go to the hospital. She had two cracked ribs. Her body was all bruised. She was kept until the end of the next day. Now the witnesses there said that with this huge boom that everybody heard, there it was as if the beach under her chair separated, and that there was one eyewitness who said that you could look down into the beach, and they compared it to like a crevice if there was an earthquake in the beach. Now the water comes in. They were close to the water line. The water comes in and fills up this whole evidence, but it gets sort of stranger.
+It was near 11:15 a.m. on a Sunday or a Saturday, and it was on July 11th, not that long ago. The place was Salty Brine State Beach in Narragansett, Rhode Island, and I have an email, so I need to start the story actually before the boom and what happened to her, because this is one of the most fascinating developments to me. After the story and everything I'm going to tell you, I received this email from people who were there and experienced this, and this is going to shove the timeline back from what initially made the headlines of the woman going up in the air with the boom. The Providence Journal Online and WJAR NBC in Providence, Rhode Island,
+
+[01:27:48] Art Bell:  
+Mm-hmm.
+
+[01:27:48] Linda Moulton Howe:  
+Have reported that swimmers in the water felt the explosion in the water slightly before it happened on the beach and before the booms,
+
+[01:28:03] Art Bell:  
+Huh.
+
+[01:28:03] Linda Moulton Howe:  
+And that the swimmers said they experienced it as an earthquake in their estimation. Close quote in the water.
+
+[01:28:14] Art Bell:  
+An earth-
+
+[01:28:14] Linda Moulton Howe:  
+Then came the boom, and the woman. She was sitting in a beach chair. Her family was around her. They were the eyewitnesses to this, and she was catapulted by energy, straight up. They estimated 10 feet. That is a lot to go from inertia sitting in a chair up 10 feet, and that's what the people around her said. She went straight up 10 feet. Then her body arced down onto the rock jetty. She had to go to the hospital. She had two cracked ribs. Her body was all bruised. She was kept until the end of the next day. Now the witnesses there said that with this huge boom that everybody heard, there it was as if the beach under her chair separated, and that there was one eyewitness who said that you could look down into the beach, and they compared it to like a crevice if there was an earthquake in the beach. Now the water comes in. They were close to the water line. The water comes in and fills up this whole evidence, but it gets sort of stranger.
 
 [01:29:36] Art Bell:  
 I don't know how.
