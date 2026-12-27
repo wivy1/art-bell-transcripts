@@ -496,7 +496,7 @@ And she walked me to the center, and sure enough, it sounded like somebody hitti
 Yes, and she lived on the bottom floor.
 
 [00:24:27] Caller 5:  
-She lived on the bottom floor, and it just it was just unbelievably loud. I said, well, we'll need to get the manager and go upstairs to see what's going on. She says, well, nobody lives there. I said, all right. Well, we'll still need to get the manager and see what the problem is. I ruled out water pipes because no water ran through that area.
+She lived on the bottom floor, and it just it was just unbelievably loud. I said, "well, we'll need to get the manager and go upstairs to see what's going on." She says, "well, nobody lives there." I said, "all right. Well, we'll still need to get the manager and see what the problem is." I ruled out water pipes because no water ran through that area.
 
 [00:24:45] Art Bell:  
 Sure.

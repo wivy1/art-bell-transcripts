@@ -296,7 +296,7 @@ I called the guy. The guy that did it was a fellow by the name of Eligio Aragon.
 No, no, no. I mean, how did you get this past the BLM? You didn't.
 
 [00:33:22] William H. Doleman:  
-They came out and we said, you know what? What do you think about us using a backhoe? They said, well, we'll go back and find out. They said that was okay with them.
+They came out and we said, "you know what? What do you think about us using a backhoe?" They said, "well, we'll go back and find out." They said that was okay with them.
 
 [00:33:29] Art Bell:  
 All right. So they gave permission.

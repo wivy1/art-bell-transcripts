@@ -1786,7 +1786,7 @@ I wasn't sure, but see, I still thought it was a real person.
 Yeah.
 
 [01:37:50] Caller 14:  
-And so I said, you can't even. I just need numbers. He says, I never was very good with numbers. Okay, so I think okay, I'm not going to make fun of somebody if they aren't good with numbers. Maybe he's got dyslexia and he doesn't want to embarrass himself.
+And so I said, "you can't even. I just need numbers." He says, "I never was very good with numbers." Okay, so I think okay, I'm not going to make fun of somebody if they aren't good with numbers. Maybe he's got dyslexia and he doesn't want to embarrass himself.
 
 [01:38:06] Caller 14:  
 Huh. So I said, okay. Could you just come to the door and and? I mean, he told me a bunch of stuff about his family, and he only talked for quite a while because it was cold out there, and I waited till I got warm. And I said, "Can you just like take me to the door? Because I can't remember where it is now. We've wandered around in here so long. Could you just tell me what you see across the street? Maybe I could figure out where I am."

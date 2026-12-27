@@ -2611,7 +2611,7 @@ And there's something else I wanted to add about that, that convinced me to call
 Okay.
 
 [01:57:30] Caller 40 (Jordan):  
-When I was telling this woman about it, I just had this vision. I said, it's really bothering me, Chicago. She said, well, it is the Windy City. And when she said that the light in her bedroom over her head clicked on right when she said it, and that just was kind of like a sign to me.
+When I was telling this woman about it, I just had this vision. I said, "it's really bothering me, Chicago." She said, "well, it is the Windy City." And when she said that the light in her bedroom over her head clicked on right when she said it, and that just was kind of like a sign to me.
 
 [01:57:49] Art Bell:  
 Well, kind of.

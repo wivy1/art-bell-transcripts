@@ -952,7 +952,7 @@ That may be the case, but we suspect that since the goal has seemed to have been
 I was going to say we're not dealing with fully competent abductors here in every case, are we? I mean, they dump people off in the wrong place, and they make mistakes.
 
 [01:45:44] Budd Hopkins:  
-They really do, but the point about this particular case is, as the event was over and the cars started up again and they're feeling extremely strange and there's that feeling of what just happened but they can't remember what it was. The man in this case turned to the woman and said, you know, I saw a very strange thing out the window. Now he's the driver out the left side. He said it looked like a huge football stadium all lit up, but he said it didn't seem to be up a little bit. And he said, did you see that? And she said, yes. She said, you mean that thing that was right in front of the car?
+They really do, but the point about this particular case is, as the event was over and the cars started up again and they're feeling extremely strange and there's that feeling of what just happened but they can't remember what it was. The man in this case turned to the woman and said, you know, I saw a very strange thing out the window. Now he's the driver out the left side. He said it looked like a huge football stadium all lit up, but he said it didn't seem to be up a little bit. And he said, "did you see that?" And she said, "yes." She said, "you mean that thing that was right in front of the car?"
 
 [01:46:28] Art Bell:  
 Huh.

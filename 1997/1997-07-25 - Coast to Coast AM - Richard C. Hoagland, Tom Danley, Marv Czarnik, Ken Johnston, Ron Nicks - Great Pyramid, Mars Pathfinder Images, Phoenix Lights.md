@@ -1934,7 +1934,7 @@ I take it you're not quite willing to make the leap that Richard is with regard 
 Yeah, I don't have a natural explanation for that. There's too many things that don't add up. I mean, one mountain's got a point, other ones flat. They were subjected to the same catastrophe. I'm looking at it strictly from a geologic point of view. That's my expertise.
 
 [02:30:50] Art Bell:  
-All right. Well, I used the Ramona test on it here a minute ago. I brought my wife in. I said, look at this, and now look at the high resolution picture. And she said, wow, that's weird.
+All right. Well, I used the Ramona test on it here a minute ago. I brought my wife in. I said, "look at this, and now look at the high resolution picture." And she said, "wow, that's weird."
 
 [02:31:02] Richard C. Hoagland:  
 Is that like the Caravan test?

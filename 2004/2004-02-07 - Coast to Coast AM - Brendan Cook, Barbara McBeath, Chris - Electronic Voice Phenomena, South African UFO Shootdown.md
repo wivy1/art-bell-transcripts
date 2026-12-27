@@ -500,7 +500,7 @@ Yeah, because the object, the thing inside was like the size of a 10-year-old ch
 Yes.
 
 [00:27:20] Chris:  
-And I said to him, get away from there, and he got away eventually. And then he says, well, they must have been burnt because they're gray as hell.
+And I said to him, "get away from there," and he got away eventually. And then he says, "well, they must have been burnt because they're gray as hell."
 
 [00:27:29] Art Bell:  
 Gray.

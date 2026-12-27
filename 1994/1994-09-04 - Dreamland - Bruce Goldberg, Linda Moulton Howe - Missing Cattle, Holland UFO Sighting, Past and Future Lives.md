@@ -289,7 +289,7 @@ In fact, I tell you, I had an interesting confrontation. I was doing an intervie
 Right.
 
 [00:29:28] Bruce Goldberg:  
-And the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, you know, I did some research, doctor. I have a little. I have a person on the line I want, I want you to speak to. And I said, sure. Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
+And the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, "you know, I did some research, doctor. I have a little. I have a person on the line I want, I want you to speak to." And I said, "sure." Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
 
 [00:29:46] Art Bell:  
 Right.

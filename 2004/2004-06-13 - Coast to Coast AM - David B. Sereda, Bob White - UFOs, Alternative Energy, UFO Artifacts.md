@@ -371,7 +371,7 @@ And so I calmed her down, and I got her back in the car, and I could see that sh
 Logic again, yes.
 
 [00:16:09] Bob White:  
-And she said, she laid down in the front seat, and I said, she said, I can't drive. I said, I'll drive when I get back. I just want to check something out. So I went back to the trunk, and I took the keys because I didn't want her to drive off and leave me.
+And she said, she laid down in the front seat, and I said, she said, "I can't drive." I said, "I'll drive when I get back. I just want to check something out." So I went back to the trunk, and I took the keys because I didn't want her to drive off and leave me.
 
 [00:16:23] Art Bell:  
 Right.

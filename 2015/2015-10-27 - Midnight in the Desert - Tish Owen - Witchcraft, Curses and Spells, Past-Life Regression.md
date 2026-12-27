@@ -1080,7 +1080,7 @@ And so to send them back and to and then to watch them when they come back and g
 Oh my.
 
 [01:04:28] Tish Owen:  
-And so I said to her because it's very helpful to see how you die, to help you process what's going on, and she was saying, oh, really hurt, I really hurt, and I said, I want you to leave your body, and I want you to walk over to the car because the man then hit a fence pole after he was drunk from the night before. It's early Sunday morning, still drunk, and he hit the fence pole, and I said, I want you to walk over and look at him, and she said, oh, I think he's dead too. I said, okay, and I want you to understand and to be able to identify if you in the here and now lifetime know this man, and we can talk about it when you, you know when you come back, and she said, oh no! I know him. I know this man.
+And so I said to her because it's very helpful to see how you die, to help you process what's going on, and she was saying, oh, really hurt, I really hurt, and I said, I want you to leave your body, and I want you to walk over to the car because the man then hit a fence pole after he was drunk from the night before. It's early Sunday morning, still drunk, and he hit the fence pole, and I said, "I want you to walk over and look at him," and she said, "oh, I think he's dead too." I said, "okay, and I want you to understand and to be able to identify if you in the here and now lifetime know this man, and we can talk about it when you, you know when you come back," and she said, "oh no! I know him. I know this man."
 
 [01:05:18] Art Bell:  
 Oh, good lord!
