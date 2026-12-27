@@ -538,7 +538,7 @@ It very well could hit them pretty hard if, in fact, they're the kind of psychic
 Really?
 
 [00:56:43] Loyd Auerbach:  
-Yeah. So it's you know the media has kind of given us this idea, and some and certain psychics have done the same thing too, that a psychic is a catch-all for everything. But it's kind of like you know a painter doesn't necessarily sculpt, and even if he tried, probably couldn't unless he was somebody who could cross over to that, so you really have to consider that people, just like athletes, have particular talents, whether it's creatively or otherwise. There are different psychic applications and abilities. Some people are extremely good at remote viewing, but if they, you know, if they were in a room full of ten ghosts, they couldn't see a single one of them.
+Yeah. So it's you know the media has kind of given us this idea, and some and certain psychics have done the same thing too, that a psychic is a catch-all for everything. But it's kind of like you know a painter doesn't necessarily sculpt, and even if he tried, probably couldn't unless he was somebody who could cross over to that, so you really have to consider that people, just like athletes, have particular talents, whether it's creatively or otherwise. There are different psychic applications and abilities. Some people are extremely good at remote viewing, but, you know, if they were in a room full of ten ghosts, they couldn't see a single one of them.
 
 [00:57:21] Art Bell:  
 All right, let's talk for a second about remote viewers because Lord knows I've had enough of them on my program, and there really was, of course, a CIA program for remote viewers. Are

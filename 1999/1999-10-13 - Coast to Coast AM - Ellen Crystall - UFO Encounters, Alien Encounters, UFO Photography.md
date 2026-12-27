@@ -1148,7 +1148,7 @@ I understand. Yep, I understand. But you're the first person. You are the first 
 I got a response.
 
 [01:36:21] Art Bell:  
-And it had a response, right? And now, if you had continued to yell, I wonder if it would have, like a, you know, like a whale or something, swatted you with its tail.
+And it had a response, right? And now, if you had continued to yell, I wonder if it would have, you know, like a whale or something, swatted you with its tail.
 
 [01:36:32] Ellen Crystall:  
 Well, what our joke was that the aliens turned the sound off and just watched our lips move, so we could say whatever we wanted to them, and they didn't hear a thing. They'd say, "Aha! Look at that! Look at that!" You know, they make jokes about everybody who was.

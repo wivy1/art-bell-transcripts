@@ -197,7 +197,7 @@ Okay. I actually I told this story to George a couple weeks ago on a Friday nigh
 Okay.
 
 [00:31:52] Caller 7 (John):  
-Okay. Well, actually, I'm 25 years old, but it began in 1989. I was eight years old then, and it was either on a Saturday or a Sunday during either the spring, the summer, or the fall. And I was sitting in the living room, and I was getting up, and I was walking to my bedroom, and I was walking down the hallway, and before the hallway starts, there's the kitchen, and as I was walking down the hallway, out of the corner of my right eye, I saw like a, you know, like a black shadow. So I turned and I was looking towards the kitchen, and out of the kitchen window, I could see a black shadow.
+Okay. Well, actually, I'm 25 years old, but it began in 1989. I was eight years old then, and it was either on a Saturday or a Sunday during either the spring, the summer, or the fall. And I was sitting in the living room, and I was getting up, and I was walking to my bedroom, and I was walking down the hallway, and before the hallway starts, there's the kitchen, and as I was walking down the hallway, out of the corner of my right eye, I saw, you know, like a black shadow. So I turned and I was looking towards the kitchen, and out of the kitchen window, I could see a black shadow.
 
 [00:32:33] Art Bell:  
 Out of the window, in other words, outside.

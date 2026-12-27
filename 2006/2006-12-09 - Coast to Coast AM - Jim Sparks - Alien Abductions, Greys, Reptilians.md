@@ -590,7 +590,7 @@ Well, yes, it is, and I mean, see, different types of ETs or extraterrestrials o
 All right, you moved from the punishment-reward phase where you were totally resisting and very, very obviously angry to a point where you began to cooperate with them. Is that fair?
 
 [01:13:02] Jim Sparks:  
-Because that's right. Because I knew I could always go home quicker, and that you call that part of the reward thing. So the more I, you know, the more I cooperated, the faster it would get over with, and I can go home. So yes, that's fair.
+Because that's right. Because I knew I could always go home quicker, and that you call that part of the reward thing. So, you know, the more I cooperated, the faster it would get over with, and I can go home. So yes, that's fair.
 
 [01:13:15] Art Bell:  
 How hard was it after an experience to make the transition? I mean, my God, every day you had to come back. You said it was happening two or three times a week. You had to come back, and there was your wife, there was your business. There was the real world, and you had to make the transition back to the real world. How hard was that?

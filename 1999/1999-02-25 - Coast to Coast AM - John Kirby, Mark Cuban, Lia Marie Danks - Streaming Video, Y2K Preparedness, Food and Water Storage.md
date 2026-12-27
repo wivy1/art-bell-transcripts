@@ -1219,7 +1219,7 @@ In other words, you would want. I'm just going to say what I feel, you know, and
 Yeah. Yeah, I would think so. But the problem with antibiotics, Art, is they're perishable, and they don't last that long. And so, you know, you can't just stock up today for the next two years. Problem.
 
 [01:08:16] Art Bell:  
-Well, if you were to get a broad-spectrum antibiotic in a, you know, in a capsule form, for example, how long might it be good for?
+Well, if you were to get a broad-spectrum antibiotic, you know, in a capsule form, for example, how long might it be good for?
 
 [01:08:24] Lia Marie Danks:  
 Well, usually a year is the longest.

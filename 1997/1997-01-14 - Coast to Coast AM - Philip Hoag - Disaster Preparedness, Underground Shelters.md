@@ -452,7 +452,7 @@ Right.
 And I have a very comprehensive chapter in this book on air supply systems, air filtration and whatnot, and how to calculate how many people your air supply system will support because oxygen is not the issue. It's CO2 buildup. And when people breathe, they give off CO2, and if you're not moving enough ventilation through there, CO2 levels quickly rise to a level where it starts killing people long before you've used up the oxygen.
 
 [00:45:52] Art Bell:  
-All right. Well, I've had a lot of people who have said they've seen your shelter or know know about it, and it is very impressive. How many people could a 7,000 square foot shelter hold?
+All right. Well, I've had a lot of people who have said they've seen your shelter or know know about it, and it is very impressive. How many people could a 7,000-square-foot shelter hold?
 
 [00:46:04] Philip Hoag:  
 Again, it goes back to the air supply system.

@@ -1970,7 +1970,7 @@ Then there's this one shot of taken of a rod 3,000 feet up in the air from a hel
 We don't have that one on here, do we?
 
 [02:06:02] Jose Escamilla:  
-No, I haven't. I haven't been able to get the license to that footage. But Gary England of Channel 9 News in Oklahoma videotaped a rod flying into the wind, 300 mile an hour winds.
+No, I haven't. I haven't been able to get the license to that footage. But Gary England of Channel 9 News in Oklahoma videotaped a rod flying into the wind, 300-mile-an-hour winds.
 
 [02:06:13] Art Bell:  
 Oh my! We'll get into the wind. Hold on, both of you.

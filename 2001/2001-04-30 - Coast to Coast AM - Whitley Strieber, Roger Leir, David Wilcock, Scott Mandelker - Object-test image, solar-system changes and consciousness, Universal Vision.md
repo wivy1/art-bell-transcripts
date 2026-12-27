@@ -407,7 +407,7 @@ There will be names, absolutely.
 Okay, that's pretty impressive. Then you're going to shake everybody up.
 
 [00:32:43] Whitley Strieber:  
-Well, if they, you know, if they feel they have proved this, their names will then become public. I mean, they won't hesitate at that point.
+Well, you know, if they feel they have proved this, their names will then become public. I mean, they won't hesitate at that point.
 
 [00:32:51] Art Bell:  
 Ah, very important. I was afraid they were going to hold all this secret, which would always cast a pall of doubt on it.

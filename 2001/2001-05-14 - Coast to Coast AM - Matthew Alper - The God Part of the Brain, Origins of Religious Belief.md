@@ -845,7 +845,7 @@ Well, you know, here we have this mechanism telling us there's more, and then wh
 Yes.
 
 [01:34:01] Matthew Alper:  
-And you know, we do not see their spirit rise and sit with us at the, you know, sit with us at the table, and we basically lose that person as much as we want to believe that somehow their spirit is with us, regardless.
+And you know, we do not see their spirit rise and, you know, sit with us at the table, and we basically lose that person as much as we want to believe that somehow their spirit is with us, regardless.
 
 [01:34:13] Art Bell:  
 Or we see that person suffer physically.

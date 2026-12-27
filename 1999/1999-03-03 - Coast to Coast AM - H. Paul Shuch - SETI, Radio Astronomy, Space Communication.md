@@ -2752,7 +2752,7 @@ Oh, oh, oh, 70 ohm.
 That like 70 ohms.
 
 [03:21:54] H. Paul Shuch:  
-LNA's and LNBs are designed to use 75 ohm coax. Yes, we're using 50 ohm coax in our SETI systems. That's kind of the standard for a lot of ham equipment, and our LNA's for SETI use are designed for 50 ohms in and out. But if you only have 70 ohm cable, you'll have a little bit of loss. You'll have a little bit of mismatch, but it's still usable. The point to make here is that this is amateur radio. This is hobby electronics, and things don't have to be perfect. You start off with what you've got, and then you improve from there.
+LNA's and LNBs are designed to use 75-ohm coax. Yes, we're using 50-ohm coax in our SETI systems. That's kind of the standard for a lot of ham equipment, and our LNA's for SETI use are designed for 50 ohms in and out. But if you only have 70-ohm cable, you'll have a little bit of loss. You'll have a little bit of mismatch, but it's still usable. The point to make here is that this is amateur radio. This is hobby electronics, and things don't have to be perfect. You start off with what you've got, and then you improve from there.
 
 [03:22:23] Caller 19 (Steve):  
 I like perfect.

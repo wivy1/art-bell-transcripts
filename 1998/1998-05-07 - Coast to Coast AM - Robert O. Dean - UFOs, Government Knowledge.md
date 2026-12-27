@@ -1469,13 +1469,13 @@ Yes.
 All right. Let's do this again. The incident where a warhead was actually melted. Can you? Where was this and when?
 
 [01:39:09] Robert O. Dean:  
-Art, it happened in November of 1981 at Minot, North Dakota, a few miles outside of the city, where there was an entire complex of Minuteman intercontinental ballistic missile silos, and they put them all around a central control point. Now, each one of these Minuteman silos at that time has it had a 10 megaton warhead, and it was all pre-programmed and pre-guided by computer, and all they had to do was launch the damn thing, and it would go to the target that had been selected.
+Art, it happened in November of 1981 at Minot, North Dakota, a few miles outside of the city, where there was an entire complex of Minuteman intercontinental ballistic missile silos, and they put them all around a central control point. Now, each one of these Minuteman silos at that time has it had a 10-megaton warhead, and it was all pre-programmed and pre-guided by computer, and all they had to do was launch the damn thing, and it would go to the target that had been selected.
 
 [01:39:40] Art Bell:  
 Sure.
 
 [01:39:41] Robert O. Dean:  
-With a 10 megaton warhead. Now, that if you know anything about nuclear or thermonuclear power? Is an absolute unbelievable warhead.
+With a 10-megaton warhead. Now, that if you know anything about nuclear or thermonuclear power? Is an absolute unbelievable warhead.
 
 [01:39:50] Art Bell:  
 Yes, I know. Take out
@@ -2846,7 +2846,7 @@ Yes.
 All right. '81, of course, was the time that Robert O. Dean just talked about with regard to a warhead problem, a missile problem, and UFOs. What do you know, if anything?
 
 [03:15:42] Caller 13 (Bill):  
-Well, I can say that if anything did happen to a warhead, it didn't happen on the system he described in Minot. The Minuteman III missile system has a Mark 12 reentry system on it, consisting of three warheads, 75 kilotons each. So there's no 10 megaton warheads in Minot.
+Well, I can say that if anything did happen to a warhead, it didn't happen on the system he described in Minot. The Minuteman III missile system has a Mark 12 reentry system on it, consisting of three warheads, 75 kilotons each. So there's no 10-megaton warheads in Minot.
 
 [03:16:04] Art Bell:  
 Well, I know at some point we had single warheads that were converted to multiple reentry warheads, and I don't know when that conversion occurred.

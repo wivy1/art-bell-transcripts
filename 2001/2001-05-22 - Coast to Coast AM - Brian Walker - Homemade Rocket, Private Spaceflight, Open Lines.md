@@ -3293,7 +3293,7 @@ These are people that have joined the show late, I suppose.
 Yeah, yeah, but I missed it earlier. Yeah. And how much power does it take to launch? I mean, you know, 747s, MD-80s are 280 miles an hour when they take off, but how what is your speed at takeoff?
 
 [03:10:21] Brian Walker:  
-Well, my speed at takeoff is it's not so much a matter of speed as it's acceleration rate because obviously I go from a standing still position to accelerating upwards, and the speed I'm hoping to accelerate to about or around the 140 mile an hour range in the first four to five seconds, and then from that point on, it's just a steady increase in velocity, and once I clear that 6 to 10 second danger zone. If it's still on a straight course upwards, then there's very little that can go wrong from that point on.
+Well, my speed at takeoff is it's not so much a matter of speed as it's acceleration rate because obviously I go from a standing still position to accelerating upwards, and the speed I'm hoping to accelerate to about or around the 140-mile-an-hour range in the first four to five seconds, and then from that point on, it's just a steady increase in velocity, and once I clear that 6 to 10 second danger zone. If it's still on a straight course upwards, then there's very little that can go wrong from that point on.
 
 [03:10:59] Art Bell:  
 Have you noticed that most of the callers this morning have been guys?

@@ -290,7 +290,7 @@ Thank you. It's a little windy tonight.
 Please say - a little windy?
 
 [00:15:55] Richard C. Hoagland:  
-It's 60-mile an-hour gusts.
+It's 60-mile-an-hour gusts.
 
 [00:15:56] Art Bell:  
 Yeah, that's - I was seeing forecasts saying 60 miles an hour, 80-mile-an-hour, occasional gusts recorded. So a little windy. Stay inside.

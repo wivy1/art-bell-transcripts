@@ -152,7 +152,7 @@ Oh no, no, it's a snowball. We're definitely snowballing here.
 What does this portend for New York in the morning?
 
 [00:18:43] Andrew Gause:  
-A bloodbath. When the market closed today, I predicted that we would hit the 350 point breaker by lunchtime. I really think that the market will be at the 550 point breaker by lunchtime now. And the interesting side of this is the rally in the long bond, in the 30-year government bond, which is quite the opposite of what I would expect in such an environment. I don't think investors have caught on yet that this crisis digs much deeper than just the stock market. I think it's going to bleed through the bonds as well.
+A bloodbath. When the market closed today, I predicted that we would hit the 350-point breaker by lunchtime. I really think that the market will be at the 550-point breaker by lunchtime now. And the interesting side of this is the rally in the long bond, in the 30-year government bond, which is quite the opposite of what I would expect in such an environment. I don't think investors have caught on yet that this crisis digs much deeper than just the stock market. I think it's going to bleed through the bonds as well.
 
 [00:19:10] Art Bell:  
 All right, Andrew, hold on. We'll be right back to you. We are discussing the bloodbath that occurred in New York yesterday, the one that may occur tomorrow. And again, as of about 30 minutes ago, the Hong Kong market for this day was down another 16.2%. Absolutely incredible. My guest is Andrew Gause. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -335,7 +335,7 @@ That's right. Absolutely. And if my flow of phone calls between three and five p
 Is there a point at which it is too late when the advice changes? When the market has fallen so far that you have lost so much that you might as well hang on.
 
 [00:39:24] Andrew Gause:  
-At this point, I would put that number at 2,000 points. Once you have a 2,000 point drop at 6,200 Dow, I mean I think fair value there is between five and six thousand at current economic conditions. So and again, I'm not a stock expert. I'm a gold and silver coin expert.
+At this point, I would put that number at 2,000 points. Once you have a 2,000-point drop at 6,200 Dow, I mean I think fair value there is between five and six thousand at current economic conditions. So and again, I'm not a stock expert. I'm a gold and silver coin expert.
 
 [00:39:37] Art Bell:  
 Sure.
@@ -836,7 +836,7 @@ Well, because you still will have producers out there producing. Farmers will st
 So your best take on what's going to occur in the morning, despite the best efforts of the Fed, is going to be there's going to be more trouble, and you think this will go on for several more days, perhaps as much as 2,000 points.
 
 [01:20:10] Andrew Gause:  
-That's right. Yeah, I see a 2,000 point drop, and I think that by lunchtime tomorrow we'll hit that breaker again. By lunchtime tomorrow, the markets will have hit 550 points down.
+That's right. Yeah, I see a 2,000-point drop, and I think that by lunchtime tomorrow we'll hit that breaker again. By lunchtime tomorrow, the markets will have hit 550 points down.
 
 [01:20:21] Art Bell:  
 How does the psychology on this work? At what point, or has it already occurred? Do people decide there is no real buy opportunity here? There really is no bargain because it's all going to be downside, and so everybody just, in effect, psychologically gives up, and I'm going to cut my losses. I'm getting the hell out of here now.
