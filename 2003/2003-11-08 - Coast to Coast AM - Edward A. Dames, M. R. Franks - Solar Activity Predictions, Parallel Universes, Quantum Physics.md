@@ -188,7 +188,7 @@ Fried. It looked like a supernova, but it wasn't. It looked like the sun went in
 You know, there's been some fairly late scientific news that suggests that they've just discovered that stars that are considered to be relatively stable, like ours, a good old soul, from time to time throw tantrums and have been known to fry planets in their vicinity, or at least they've had activity which would have fried planets had they been seen. In other words, planets that are considered to be stable every now and then go berserk, short of going supernova, but it's enough to sterilize planets in their vicinity.
 
 [00:33:01] Edward A. Dames:  
-Well, I mean, the solar system is very a tight. It's a tight system. It is a system. It's connected and linked by magnetic fields and by lots of other fields. And we are not that far away from this star of ours. And if it's going to throw a tantrum, and it is, it's going to be like all hell breaking loose. But it appears to be a periodic function, and this one is a long function. In this case, about 11,500 years. That's why recorded history only goes back about nine thousand.
+Well, I mean, the solar system is very a tight. It's a tight system. It is a system. It's connected and linked by magnetic fields and by lots of other fields. And we are not that far away from this star of ours. And if it's going to throw a tantrum, and it is, it's going to be like all hell breaking loose. But it appears to be a periodic function, and this one is a long function. In this case, about 11,500 years. That's why recorded history only goes back about 9,000.
 
 [00:33:31] Art Bell:  
 Yeah,

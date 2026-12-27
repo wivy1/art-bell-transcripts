@@ -616,7 +616,7 @@ Well, that's still open for debate at the moment. But it's the scientists are re
 How extended?
 
 [01:07:09] Philip Gardiner:  
-Well, you know that's another thing, isn't it? Because how do you know that you're not going to you know that one minute somebody could die at fifty or die at a hundred? It's impossible to say whether they're extended. They claim this. They claim boosting their life,
+Well, you know that's another thing, isn't it? Because how do you know that you're not going to you know that one minute somebody could die at 50 or die at 100? It's impossible to say whether they're extended. They claim this. They claim boosting their life,
 
 [01:07:23] Art Bell:  
 Right? But I mean, a claim is a claim. Has anybody actually looked into at what age these people passed away? Whether it was at least you know past the average, or is there any way to prove that the claims have any validity at all?
