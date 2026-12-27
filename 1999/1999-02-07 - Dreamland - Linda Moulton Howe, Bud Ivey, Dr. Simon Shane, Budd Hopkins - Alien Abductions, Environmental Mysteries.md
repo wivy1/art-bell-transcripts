@@ -331,7 +331,7 @@ Well, there doesn't seem to be any way we can talk about what their ultimate int
 Yes.
 
 [00:38:34] Budd Hopkins:  
-But you see, there isn't any doubt in my mind that UFOs have been flying around here for quite some time, and certainly in the 20th century we have many, many sightings going back into just in the short term going back to World War II. And yet I don't know of a single solitary Jewish man, woman, or baby saved from the Holocaust. I don't know that there was any intervention to prevent the allies from dropping the atomic bomb and killing so many Japanese people, I don't see any sense that there's been any kind of intervention on any level. So, if you look back over past history, and you realize they've been here, but apparently have not done anything to alter things, that at least anything that we can see,
+But you see, there isn't any doubt in my mind that UFOs have been flying around here for quite some time, and certainly in the 20th century we have many, many sightings going back into just in the short term going back to World War II. And yet I don't know of a single solitary Jewish man, woman, or baby saved from the Holocaust. I don't know that there was any intervention in trying to prevent the Allies from dropping the atomic bomb and killing so many Japanese people, I don't see any sense that there's been any kind of intervention on any level. So, if you look back over past history, and you realize they've been here, but apparently have not done anything to alter things, that at least anything that we can see,
 
 [00:39:24] Art Bell:  
 Then do we presume the prime directive to use a Star Trekism?

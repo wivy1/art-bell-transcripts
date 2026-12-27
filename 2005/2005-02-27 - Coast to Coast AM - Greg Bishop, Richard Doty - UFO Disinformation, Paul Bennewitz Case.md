@@ -2894,7 +2894,7 @@ And I'd like to ask about Philip Corso and what he might know of verification of
 Excellent question. I interviewed Phil Corso many times. Richard, do you know anything about Philip?
 
 [02:51:41] Richard Doty:  
-Yeah, I had a very interesting chat with Phil on two occasions, one in Los Alamos, New Mexico, and one in Washington D.C. Where he we spoke quite openly, and he filled me in a lot of things that I never knew because he was around in the early days, and he verified a lot of things personally between him and I that I'm saying tonight about Roswell. Now I didn't know about the crates and some of these things that he knew about, but again I wasn't around there.
+Yeah, I had a very interesting chat with Phil on two occasions, one in Los Alamos, New Mexico, and one in Washington D.C., where he- we spoke quite openly, and he filled me in a lot of things that I never knew because, of course, he was around in the early days, and he verified a lot of things personally between him and I that I'm saying tonight about Roswell. Now I didn't know about the crates and some of these things that he knew about, but again I wasn't around there.
 
 [02:52:11] Art Bell:  
 So Phil Corso was not in your line of work.

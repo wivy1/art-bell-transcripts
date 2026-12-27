@@ -907,7 +907,7 @@ Yeah.
 But if I were Catholic and devout, I'd probably want to hit you on the head.
 
 [01:14:58] Jordan Maxwell:  
-Well, I'll tell you what. If you were of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at a time in France and Germany by the church. There's been a lot of crime committed by churches and religious organizations throughout the world.
+Well, I'll tell you what. If you were a member of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at a time in France and Germany by the church. There's been a lot of crime committed by churches and religious organizations throughout the world.
 
 [01:15:26] Art Bell:  
 Well, indeed, wars have been fought.
