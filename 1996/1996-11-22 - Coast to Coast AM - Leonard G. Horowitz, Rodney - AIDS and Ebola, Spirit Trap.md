@@ -425,19 +425,31 @@ Absolutely. The only thing, the answer to the question, what do you need is you 
 Yeah, yeah. That's the trouble with viruses. They're too easily kept and too easily, I guess, reproduced. So it's pretty frightening. There's no question about it. And you're convinced there is somebody. Now let's talk about Ebola for a second. It seems to burn very hot, very fast. And I've used this analogy. Tell me if it's correct. I live out here in the desert, and we have a little bit of brush here and a little bit of brush there, and not very dense brush. So, if there's an outbreak, if something catches on fire, it burns very brightly, very fast, because it's very dry here in the desert. But it's not close enough to any other brush generally to catch it on fire. So fires don't spread over a wide area in the desert. You have a little fire and it's out. Now, in the forest, if it's dry, we've got a different situation. One match, and it goes up like crazy and consumes a very wide area. Is that kind of like Ebola? In other words, it'll take out a little village, and just about everything dies. But if it were to ever get loose in a population center outside Washington D.C., Reston, Virginia, would be a good place to talk about. If it were to get loose there, what would have happened?
 
 [00:30:55] Leonard G. Horowitz:  
-Well, again, Ebola is fairly rapidly brought under control through the use of universal precautions for infection control, gloves and masks and goggles and sterilization and disinfection methods. You can treat Ebola patients very well using those techniques, so long as you don't get a blood-to-blood transmission.
+Well, again, Ebola is fairly rapidly brought under control through the use of universal precautions for infection control, gloves and masks and goggles and sterilization and disinfection methods. You can treat Ebola patients very well using those techniques, so long as you don't get a-
+
+[00:31:17] Art Bell:  
+Airborne?
+
+[00:31:17] Leonard G. Horowitz:  
+Blood-to-blood transmission.
 
 [00:31:18] Art Bell:  
 What about airborne?
 
 [00:31:19] Leonard G. Horowitz:  
-Well, that's the issue. I'll show you in Emerging Viruses: Agent Ebola. I show you the viruses even that they cause to be airborne. How would you like to have an airborne leukemia virus?
+Well, that's the issue. I'll show you in Emerging Viruses: AIDS and Ebola, Art. I show you the viruses even that they cause to be airborne. How would you like to have an airborne leukemia virus?
 
 [00:31:33] Art Bell:  
 I wouldn't like that. It's not that outrageous because the Reston Virginia case, though it was not infectious to humans, damn well was airborne.
 
 [00:31:41] Leonard G. Horowitz:  
-Right. See, I show you that Landon and Bionetics Research Laboratory researchers, including Dr. Robert Gallo, created a combination of influenza and parainfluenza viruses with acute human leukemia viruses. They recombined everything. Yeah. You know, a couple weeks ago, that movie Pandora's Clock.
+Right. See, I show you that Landon and Bionetics Research Laboratory researchers, including Dr. Robert Gallo, created a combination of influenza and parainfluenza viruses with acute human leukemia viruses.
+
+[00:31:56] Art Bell:  
+Whew.
+
+[00:31:57] Leonard G. Horowitz:  
+They recombined everything. Yeah. You know, a couple weeks ago, that movie Pandora's Clock.
 
 [00:32:02] Art Bell:  
 Yes.
@@ -449,7 +461,7 @@ Okay. It was the story of a virus getting into an airplane, and then they wouldn
 Yes, correct.
 
 [00:32:13] Leonard G. Horowitz:  
-Well, a reporter from the Miami Herald called me and they said to me, "Dr. Horowitz, you're just written this book, Emerging Viruses: Agents of Bola. You're an expert." He says, "What do you think? Is this possible that you could create a virus, a respiratory virus, airborne virus that could cause heart failure?" I said to him, "That's absolutely correct. You can. There's no doubt in my mind that you could do that." So he types that in, and I said, "Now, can I talk to you off the record for a minute?" He says, "Yes." I said, "I can even tell you who made those viruses." He says, "What?" I said, "Yeah, those types of viruses were made by Mark Chitigny and Alfred Hellman from the Atomic Energy Commission." He says, "What? How do you know that?" I said, "I have their contracts."
+Well, a reporter from the Miami Herald called me and they said to me, "Dr. Horowitz, you're just written this book, Emerging Viruses: AIDS and Ebola. You're an expert." He says, "What do you think? Is this possible that you could create a virus, a respiratory virus, airborne virus that could cause heart failure?" I said to him, "That's absolutely correct. You can. There's no doubt in my mind that you could do that." So he types that in, and I said, "Now, can I talk to you off the record for a minute?" He says, "Yes." I said, "I can even tell you who made those viruses." He says, "What?" I said, "Yeah, those types of viruses were made by Mark Chitigny and Alfred Hellman from the Atomic Energy Commission." He says, "What? How do you know that?" I said, "I have their contracts."
 
 [00:32:55] Art Bell:  
 What made with what intent?
@@ -993,7 +1005,13 @@ And then also for your folks on the web, they'll get a 20% discount if they conn
 Right, good. That's `www.artbell.com`. Let me read you a fax from a former research immunologist. It says, "Doctor, the main reason I left laboratory and clinical research is the possibility of contracting a disease, not just AIDS or hepatitis, but an odd autoimmune disease." After 15 years in the lab, it was alarming how many of my associates were contracting autoimmune diseases, diseases that attack their nerves or the lining of their blood vessels, etc. Many researchers contracted, I believe, it's mycoplasmic diseases from cell culture. These diseases were being routinely explained as genetically linked, but it is quite clear to me that they are an occupational hazard. Too many viruses, viral kinds, microplastic infections floating around in the air and environment in a laboratory and in the clinical setting. I walked away and became a medical writer. I don't believe these diseases are genetically linked at all, but rather manufactured. And by the way, I agree. Don't get a flu shot. They're processed too quickly with too many risk factors. Signed, Denise.
 
 [01:17:40] Leonard G. Horowitz:  
-Well, you just heard it from an expert, and that's exactly what we said. You know, that's exactly what I said. I know. You know, you heard. I mean, I can't tell you the number of researchers that I find that have left labs like Denise. They are appalled. I had another one in my seminar last night, a brilliant doctor who said she just got fed up. She was working under Fort Detrick biological weapons programs. Garth Nicolson had worked at Fort Detrick also. I mean, these people are not fools.
+Well, you just heard it from an expert, and that's exactly what we said. You know, that's exactly what I said. I mean-
+
+[01:17:48] Art Bell:  
+I know.
+
+[01:17:49] Leonard G. Horowitz:  
+You know, you heard it. I mean, I can't tell you the number of researchers that I find that have left labs like Denise. They are appalled. I had another one in my seminar last night, a brilliant doctor who said she just got fed up. She was working under Fort Detrick biological weapons programs. Garth Nicolson had worked at Fort Detrick also. I mean, these people are not fools.
 
 [01:18:12] Art Bell:  
 All right, Doctor, we've got a lot of people who want to speak with you, so let's try and take a few calls. Wildcard line, you're on the air with Doctor Leonard Horowitz. Hello.
@@ -1002,10 +1020,16 @@ All right, Doctor, we've got a lot of people who want to speak with you, so let'
 About two years ago, there was a book that said that blacks and Latinos and Indians were inferior to whites and Asians, and I had the feeling that that kind of research in a new society could be used to turn people of color into serfs. What's your idea of that?
 
 [01:18:35] Art Bell:  
-Are you, sir? Are you referring to the study? I think Chronicle the Bell Curve.
+Are you- Sir, are you referring to the study, I think-
 
-[01:18:41] Caller 1:  
-Yeah. Yes.
+[01:18:40] Caller 1:  
+The Bell Curve?
+
+[01:18:41] Art Bell:  
+Chronicled The Bell Curve? Yeah. That-
+
+[01:18:42] Caller 1:  
+Yes. Uh-huh.
 
 [01:18:42] Art Bell:  
 All right. That's what he's talking about.
@@ -1017,13 +1041,13 @@ Yeah, I see that. I conclude that that's part of a mass propaganda campaign that
 Can I ask you who funded that research for that study?
 
 [01:19:22] Leonard G. Horowitz:  
-That's a good question. I mean, all right, we're going to talk about The Hot Zone, and we're going to talk about that. And it's probably I haven't researched The Bell Curve, but that's a good point. I should, because when you come back down to who funded The Hot Zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
+That's a good question. I mean, Art, we're going to talk about The Hot Zone, and we're going to talk about that. And it's probably I haven't researched The Bell Curve, but that's a good point. I should, because when you come back down to who funded The Hot Zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
 
 [01:19:46] Art Bell:  
-Well, yes. I want to get as many calls as I can in. Okay,
+Well, yes. I want to get as many calls as I can in, uh, but-
 
 [01:19:50] Leonard G. Horowitz:  
-Real quick then. The Hot Zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Litton Bionetics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in Ebola viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pilot and a black co-pilot,
+Okay. Real quick then. The Hot Zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Litton Bionetics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in Ebola viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pilot and a black co-pilot,
 
 [01:21:05] Art Bell:  
 Sure.
