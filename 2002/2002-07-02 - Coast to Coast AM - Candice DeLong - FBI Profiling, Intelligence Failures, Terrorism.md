@@ -1389,10 +1389,16 @@ Especially anniversaries. I'm told in the Muslim world and in the world of terro
 So we do it in our own society.
 
 [02:16:47] Candice DeLong:  
-In regards to your emailer from North Carolina, I no sooner had finished saying eleven jetliners when it struck me too. God, eleven. Why eleven? Why not ten or fifteen or twenty?
+In regards to your emailer from North Carolina, I no sooner had finished saying 11 jetliners when it struck me too. "God, 11? Why 11? Why not 10 or-"
 
 [02:16:59] Art Bell:  
-Yeah. Yeah.
+Yeah.
+
+[02:16:59] Candice DeLong:  
+"15 or 20?"
+
+[02:17:00] Art Bell:  
+Yeah.
 
 [02:17:00] Candice DeLong:  
 And I'm told that there is some significance to the number eleven in the Muslim or Islamic world, but I don't know what it is.

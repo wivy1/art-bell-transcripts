@@ -590,16 +590,40 @@ Reminded me of you.
 It came from the story, Art. It came from one of the early scripts of Saved by the Light? Because everybody, you change certain things, but it happened to me. I went through all of that. I still have notebooks of equations. I still have trunks of stuff that I wrote down, that I still don't know what the hell it means. You know, I'm not. You know, I'm not the Swami Rama. You know, I came into spiritual enrollment answering the damn telephone. One day I never believed one single word of this crap, Art. The next day I was dead, and the day after that I started becoming everything I despised and never believed in before. So mine has been a struggle with it, and to try to find a context like people say, the God given right, and they have all these words, and most of the times when I run across those people who are supposedly psychic, they're frauds, and I can sense it in them. When a person is perceiving, there is a form of energy that I detect in my sinus cavities that is detectable. Like I can smell radar and turning televisions off and on, but I can pick it up. And it has a fragrance to it. And I teach people when you do hospice work and you work with the CIA, Compassion in Action, this is the group. Then we teach it and we talk about it and we have conversations about it. And a lot of nurses and a lot of people who are a part of this really realize that it's a natural part of them.
 
 [01:43:17] Art Bell:  
-I have a I have another question for you before we leave movies. Have you yet seen Contact?
+I have another question for you before we leave movies. Have you yet seen Contact?
 
 [01:43:24] Dannion Brinkley:  
-Isn't it terrific? Yes, and just like what happened in the near-death experience.
+Isn't it terrific?
+
+[01:43:25] Art Bell:  
+Yes, and-
+
+[01:43:26] Dannion Brinkley:  
+Just like what happened in the near-death experience.
 
 [01:43:28] Art Bell:  
-Well, that's where I was going, Dannion. The tunnel, oh yeah. The movement, the meeting with, in this case, her father. A panoramic life review. Even though all of it was dynamic life review, even though all of it was revolving around ET contact. Oh yeah. The parallels were unmistakable.
+Well, that's where I was going, Dannion. The tunnel.
+
+[01:43:31] Dannion Brinkley:  
+Oh yeah.
+
+[01:43:32] Art Bell:  
+The movement, the meeting with, in this case, her father.
+
+[01:43:39] Dannion Brinkley:  
+Mm-hmm. Panoramic life review.
+
+[01:43:40] Art Bell:  
+Even though all of it was dynamic life review, even though all of it was revolving around ET contact.
+
+[01:43:46] Dannion Brinkley:  
+Oh yeah.
+
+[01:43:47] Art Bell:  
+The parallels were unmistakable.
 
 [01:43:51] Dannion Brinkley:  
-All right, don't you understand? Thanks to like, and I'm proud as my part. I'm really proud, like myself and Raymond and Betty Eadie and Elizabeth and Melvin Morse and Paul Perry and some of the great pioneers. We have dragged the near-death experience in the mainstream America. I watch it and interwoven in so many things, and the story of me and a few other people that I see interwoven in it, that has created a way that we will never be able to be beaten back. They'll never see it. They're can never go back to oxygen brain deprivation and temporal seizures and all kinds of shock and stuff like that. We'll never go back. I'm really proud of all of us who stood our ground and created a way that you can explore your deep mystical spiritual traditions and ways without putting a religion in it, an institution in it, or a government in it. The near-death experience is a byproduct of cardiopulmonary resuscitation techniques, so they are guilty of giving us for us who come back. So it's like really caught the government and medicine in its own quagmire. But I'm really proud of all of us who stayed the course, and now it's mainstream.
+Oh, Art, don't you understand? Thanks to, like, and I'm proud of my part. I'm really proud, like myself and Raymond and Betty Eadie and Elizabeth and Melvin Morse and Paul Perry and some of the great pioneers. We have dragged the near-death experience in the mainstream America. I watch it and interwoven in so many things, and the story of me and a few other people that I see interwoven in it, that has created a way that we will never be able to be beaten back. They'll never say it. It- they're- can never go back to oxygen brain deprivation and temporal lobe seizures and all kinds of shock and stuff like that. We'll never go back. I'm really proud of all of us who stood our ground and created a way that you can explore your deep mystical spiritual traditions and ways without putting a religion in it, an institution in it, or a government in it. The near-death experience is a byproduct of cardiopulmonary resuscitation techniques, so they are guilty of giving us for us who come back. So it's like really caught the government and medicine in its own quagmire. But I'm really proud of all of us who stayed the course, and now it's mainstream.
 
 [01:45:15] Art Bell:  
 One last movie, an older one, Flatliners. Do you know, offhand, Dannion, whether there is actually, or whether there have been actually, any experiments, in effect, duplicating what you went through and others have gone through?
