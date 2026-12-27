@@ -953,7 +953,7 @@ We have to look at at a certain level. The United States is being subjected to e
 It's a good question.
 
 [01:26:40] Philip Hoag:  
-The other point is, is eight out of nine, eight out of ten of their space shots are military oriented. They do more space shots than the U.S.
+The other point is, is 8 out of 9, 8 out of 10 of their space shots are military oriented. They do more space shots than the U.S.
 
 [01:26:52] Art Bell:  
 It's all a good question. I have no answers except to say, what we think they are is not what they are. Simple as that.

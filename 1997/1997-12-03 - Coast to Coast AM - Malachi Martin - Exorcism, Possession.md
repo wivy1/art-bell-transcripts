@@ -349,7 +349,7 @@ How many times have you begun to investigate a possible exorcism and then reject
 7 out of 10 cases.
 
 [00:18:36] Art Bell:  
-Seven out of ten.
+7 out of 10.
 
 [00:18:38] Malachi Martin:  
 Yep. Because you see, asks also the question of disease. Some people, for instance, with Tourette's syndrome, were used to be confused with possession.

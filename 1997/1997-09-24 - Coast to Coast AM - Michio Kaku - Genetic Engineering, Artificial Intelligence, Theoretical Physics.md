@@ -443,7 +443,7 @@ Yeah, well, you see, a microgram, that you can't even see, a dust particle that'
 No, I know, and we're ready to send Mr. Wolf up there.
 
 [00:47:03] Michio Kaku:  
-Right, and given the fact that the booster rocket, the Titan IV booster rocket, misfires one in twenty times, that makes me uneasy. A track record of one in twenty. Now, to be fair, you know NASA does say that a misfire with the Cassini mission is one in a million, right? But hey, you know Jimmy the Greek wouldn't believe those odds. You know Jimmy the Greek would say, "Well, have you launched a million space probes and only one has failed?" The first thing he would say was, "Look at the track record." You know, what's the track record with horses? What's the track record with booster rockets? And booster rockets, unfortunately, have a nasty tendency of blowing up. Yes, we're in our infancy. We're still a Type Zero civilization, right? And as a consequence of that, one in twenty have blown up on the launch pad. And if one of them has Cassini on board, that could be havoc for Florida. For example, I had a chat with the guy who was in charge of emergency evacuation for NASA, 25 years of service to NASA. Alan Kohn is the guy's name, and he was in charge of all the evacuation for the previous mission. He told me that NASA was planning for emergencies such that plutonium will go into Disney World. And I said, "What?"
+Right, and given the fact that the booster rocket, the Titan IV booster rocket, misfires 1 in 20 times, that makes me uneasy. A track record of 1 in 20. Now, to be fair, you know NASA does say that a misfire with the Cassini mission is 1 in 1 million, right? But hey, you know Jimmy the Greek wouldn't believe those odds. You know Jimmy the Greek would say, "Well, have you launched a million space probes and only one has failed?" The first thing he would say was, "Look at the track record." You know, what's the track record with horses? What's the track record with booster rockets? And booster rockets, unfortunately, have a nasty tendency of blowing up. Yes, we're in our infancy. We're still a Type Zero civilization, right? And as a consequence of that, 1 in 20 have blown up on the launch pad. And if one of them has Cassini on board, that could be havoc for Florida. For example, I had a chat with the guy who was in charge of emergency evacuation for NASA, 25 years of service to NASA. Alan Kohn is the guy's name, and he was in charge of all the evacuation for the previous mission. He told me that NASA was planning for emergencies such that plutonium will go into Disney World. And I said, "What?"
 
 [00:48:15] Art Bell:  
 What?
@@ -563,7 +563,7 @@ Sunday, right?
 What did you tell them?
 
 [00:54:44] Michio Kaku:  
-Well, I told them I'm not sure what's going to wind up on the cutting room floor. You only get a few minutes on national television, right? But I told them basically it's a one in twenty gamble with Florida, with the lives of perhaps thousands of people, and it's a science experiment because no one's ever done this experiment of blasting this RTG, as it's called, at 42,000 miles per hour. Nobody knows how much will escape. It's guesswork, and so we have this human guinea pig called the United States that are being used as tests for an experiment that's never been conducted with 72 pounds of plutonium. Now it could be, as I told 60 Minutes, that it'll be fired, it'll be perfect, and people will look like Chicken Littles and hysterics and alarmists. But there are 12 more shots coming up. You know, the 12 more plutonium shots. If the rate of misfire is one in 20, then that means about a 50-50 chance in the next 10 years. 50-50 chance.
+Well, I told them I'm not sure what's going to wind up on the cutting room floor. You only get a few minutes on national television, right? But I told them basically it's a 1 in 20 gamble with Florida, with the lives of perhaps thousands of people, and it's a science experiment because no one's ever done this experiment of blasting this RTG, as it's called, at 42,000 miles per hour. Nobody knows how much will escape. It's guesswork, and so we have this human guinea pig called the United States that are being used as tests for an experiment that's never been conducted with 72 pounds of plutonium. Now it could be, as I told 60 Minutes, that it'll be fired, it'll be perfect, and people will look like Chicken Littles and hysterics and alarmists. But there are 12 more shots coming up. You know, the 12 more plutonium shots. If the rate of misfire is 1 in 20, then that means about a 50-50 chance in the next 10 years. 50-50 chance.
 
 [00:55:45] Art Bell:  
 Yeah.
@@ -587,7 +587,7 @@ That's right.
 If we had a disaster of this magnitude, we might give up space for generations.
 
 [00:56:27] Michio Kaku:  
-Right. And you see, I want to save the space program from NASA bureaucrats. NASA bureaucrats have deadlines and they have press conferences and they have press releases. But you see, the most serious error, the most serious mistake that a scientist can make, is to believe a press release. You can't believe these press releases. I know, because they're based on computer programs of one in a million probabilities, which are worthless. I have these studies, by the way. I asked NASA for them. I've gone through all these computer studies. I've simulated some on my computer, in fact. And it's about a foot thick of computer programs, and I use them as a doorstop because they're worthless. They have no understanding of human failure. You know, it's human failure and design flaws that cause Challenger to blow up, that cause Mars 96 to misfire, that cause Mars Observer in 1993 to misfire around Mars, that caused the Titan IV missile to blow up in 1993. A twin, by the way, of the current Cassini mission blew up in 1993. So it's always design flaws. It's always human failure. That and how do you put a number on that? How do you put a number on human stupidity?
+Right. And you see, I want to save the space program from NASA bureaucrats. NASA bureaucrats have deadlines and they have press conferences and they have press releases. But you see, the most serious error, the most serious mistake that a scientist can make, is to believe a press release. You can't believe these press releases. I know, because they're based on computer programs of 1 in 1 million probabilities, which are worthless. I have these studies, by the way. I asked NASA for them. I've gone through all these computer studies. I've simulated some on my computer, in fact. And it's about a foot thick of computer programs, and I use them as a doorstop because they're worthless. They have no understanding of human failure. You know, it's human failure and design flaws that cause Challenger to blow up, that cause Mars 96 to misfire, that cause Mars Observer in 1993 to misfire around Mars, that caused the Titan IV missile to blow up in 1993. A twin, by the way, of the current Cassini mission blew up in 1993. So it's always design flaws. It's always human failure. That and how do you put a number on that? How do you put a number on human stupidity?
 
 [00:57:39] Art Bell:  
 Only with history.
@@ -629,7 +629,7 @@ Well, their attitude is, look, it's one in 20. The Titan IV booster rocket does 
 Well, it's like taking a revolver with 20 chambers and spinning it with one bullet in there, and going ahead and putting it to your head and pulling the trigger.
 
 [01:01:49] Michio Kaku:  
-That's right. A NASA bureaucrat could do that. I couldn't do that. You know, I can't point it at my head or a child's head and pull the trigger. But a NASA bureaucrat will say, "Yeah, go for it." You know, it's only one in 20. Type of a booster rocket, for the most part, seems to work, and the flyby accident is one in a million. They say, but like I said, these one in a million type scenarios are worthless because these one in a million accidents happen all the time, because you can't quantify human stupidity.
+That's right. A NASA bureaucrat could do that. I couldn't do that. You know, I can't point it at my head or a child's head and pull the trigger. But a NASA bureaucrat will say, "Yeah, go for it." You know, it's only 1 in 20. Type of a booster rocket, for the most part, seems to work, and the flyby accident is 1 in 1 million. They say, but like I said, these 1 in 1 million type scenarios are worthless because these 1 in 1 million accidents happen all the time, because you can't quantify human stupidity.
 
 [01:02:18] Art Bell:  
 So he would urge people then to write or email the president.
@@ -713,7 +713,7 @@ I think we have a small chance. Remember, there's 3.4 billion reasons for to lau
 Yes.
 
 [01:11:41] Michio Kaku:  
-No one consciously wants to be contaminated by plutonium. The American people weren't told; they didn't decide that they wanted to have this one in twenty risk of having a launch accident. No one was told about this, and in a democracy, that's wrong. People have a right to know what dangers their machines are going to get them into?
+No one consciously wants to be contaminated by plutonium. The American people weren't told; they didn't decide that they wanted to have this 1 in 20 risk of having a launch accident. No one was told about this, and in a democracy, that's wrong. People have a right to know what dangers their machines are going to get them into?
 
 [01:12:03] Art Bell:  
 Well, how much of science should be democratized? That's a pretty good question, actually, and it applies not just to Cassini and space launches, but to genetic experiments and all kinds of areas of research and progress. In quotes, alphabet in quotes.
@@ -770,10 +770,10 @@ Well, again, though, if you had to reach out and give us a number, the odds of p
 Okay, I'd say thinking I'd say there's maybe a 1 in 10 chance that will make it to type one.
 
 [01:17:15] Art Bell:  
-In ten?
+In 10?
 
 [01:17:16] Michio Kaku:  
-One in ten.
+1 in 10.
 
 [01:17:17] Art Bell:  
 So it could be the age of Aquarius.

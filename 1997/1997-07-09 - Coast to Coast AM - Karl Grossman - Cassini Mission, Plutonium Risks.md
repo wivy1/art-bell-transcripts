@@ -179,7 +179,7 @@ Well, it's a little under. I mean, there's been a there was Titan threes and you
 Okay.
 
 [00:26:39] Karl Grossman:  
-On the flyby though, I don't think we really. I mean, NASA is saying the likelihood of a flyby accident is one in a million. This is what they claim.
+On the flyby though, I don't think we really. I mean, NASA is saying the likelihood of a flyby accident is 1 in 1 million. This is what they claim.
 
 [00:26:49] Art Bell:  
 Yeah, but they're going to be they're going to aim this thing straight back roughly at Earth. I mean, when you're talking about the distances involved, coming within even 500 miles, the outside limit of Earth, is, I mean, just a hair miss, right?
@@ -191,7 +191,7 @@ Well, I agree. I think this is kind of like, frankly, three stooges go to space.
 Three.
 
 [00:27:13] Karl Grossman:  
-To aim, essentially, a gun containing plutonium at your head, figuring you're just going to miss it slightly. But I no, I just think it's nuts. And in terms of the one in a million, I mean, how do they know? In science, you know, because you've gotten empirical evidence, you've done enough experiments, enough tests, so you can figure it's a 5% failure rate on a Titan four or what have you. But
+To aim, essentially, a gun containing plutonium at your head, figuring you're just going to miss it slightly. But I no, I just think it's nuts. And in terms of the 1 in 1 million, I mean, how do they know? In science, you know, because you've gotten empirical evidence, you've done enough experiments, enough tests, so you can figure it's a 5% failure rate on a Titan four or what have you. But
 
 [00:27:42] Art Bell:  
 Okay, but when they're coming back, when they're going to use Earth gravity as a slingshot to increase speed yet again and head out towards Saturn. They're going to be doing presumably mid-course maneuvers burns so that they come precisely at this 500-mile point. Correct.
@@ -362,13 +362,13 @@ Predecisional. Back when I got the documents, finally in late '85, after applyin
 Was that before Challenger?
 
 [00:50:10] Karl Grossman:  
-Yeah, yeah. They put the odds of a shuttle accident in the paperwork that they finally sent me at one in a hundred thousand.
+Yeah, yeah. They put the odds of a shuttle accident in the paperwork that they finally sent me at 1 in 100,000.
 
 [00:50:18] Art Bell:  
-One in a hundred thousand.
+1 in 100,000.
 
 [00:50:19] Karl Grossman:  
-And then I really didn't know what to do with the story. I mean, here you could have a disaster, but the likelihood NASA was saying was infinitesimal, like we're saying now about Cassini, a shuttle's likelihood of a catastrophe, of a major accident, one in a hundred thousand.
+And then I really didn't know what to do with the story. I mean, here you could have a disaster, but the likelihood NASA was saying was infinitesimal, like we're saying now about Cassini, a shuttle's likelihood of a catastrophe, of a major accident, 1 in 100,000.
 
 [00:50:37] Art Bell:  
 The equivalent of nothing can go wrong.
@@ -404,10 +404,10 @@ It fell on Chile and Bolivia. That contained a half a pound of plutonium.
 Yeah, there were a whole bunch military folks swarming around down
 
 [00:54:04] Karl Grossman:  
-There. Well, what the Soviets and now Russia does mostly is to send up actual reactors, actual nuclear reactors, which they may go critical. In other words, the chain reaction only begins when they're up there. But the problem is, I mean, Newton's law of gravity is still operable. What goes up can easily come down. And the cosmos that you're speaking of is the Cosmos 954. And in 1978, that fell over the Northwest Territories of Canada. They didn't know where it was going to fall. Ultimately, it fell over Canada and it splattered tens of thousands of square miles of the Northwest Territory with. With nuclear debris. I mean, six out of forty-one is their record of mishaps with nuclear space shots. Ours is three now out of twenty-six.
+There. Well, what the Soviets and now Russia does mostly is to send up actual reactors, actual nuclear reactors, which they may go critical. In other words, the chain reaction only begins when they're up there. But the problem is, I mean, Newton's law of gravity is still operable. What goes up can easily come down. And the cosmos that you're speaking of is the Cosmos 954. And in 1978, that fell over the Northwest Territories of Canada. They didn't know where it was going to fall. Ultimately, it fell over Canada and it splattered tens of thousands of square miles of the Northwest Territory with. With nuclear debris. I mean, 6 out of 41 is their record of mishaps with nuclear space shots. Ours is 3 now out of 26.
 
 [00:54:56] Art Bell:  
-No, nowhere near a hundred thousand to one.
+No, nowhere near 100,000 to 1.
 
 [00:54:58] Karl Grossman:  
 Well, they make up these numbers basically. I mean, they factor in their self-interest and they want to you know.
@@ -1009,7 +1009,7 @@ Take care. From British Columbia, again our international line. If you would lik
 [01:21:33] Art Bell:  
 Well, good morning, everybody. Those of you who have access to the internet might go up there and take a look. We've got the webcam back on today. I had a big fight with my computer yesterday, and I had you know parts all over the room. It messy, so I was embarrassed. I didn't turn it on. It's back on today, and my computer is fixed, and I'm happy about that. Darrell says, "Hey Art, I like that T-shirt. It's one I got in Stockholm, Sweden." He says an aura of Abba, so I'm playing Abba in honor of that. Have these Studio Cam images over my shoulder on a 70-inch Mitsubishi, another web TV at our home here in Los Angeles, and I have to tell you fill the room. 70-inch Mitsubishi. That must be something.
 
-All right. We'll get back to what we're doing here in a moment, and what we're doing now, coming up on, is open lines, and I'll update you on a little bit of what's going on, and we will launch. The last two hours consumed by Karl Grossman telling us about Cassini, 72.3 pounds of plutonium to go up on a Titan IV, October 6. It'll head towards Saturn, but not before it comes back to Earth in a slingshot effort to increase its speed. It will come toward us at 42,000 miles per hour, and will graze Earth at anywhere from two to five hundred miles. They hope should it reenter, and should it come down in a populated area, NASA has plans to relocate, and for example, L.A. or New York, all the citizens of these cities, plans the American people know nothing about, and I, you know, I really don't have a problem with our space program. I'm a big supporter, but I do think the people have a right to know what the risks are. Now NASA has always said there are risks associated with our space effort, and I have always generally assumed those to be, for the most part, to the astronauts, very brave who go up in these vehicles. But if there is a risk, a substantial risk, or even a reasonably sizeable risk, after all, NASA said the chances of a shuttle exploding were one in 100,000, and of course turned out to be not quite that, and we've had Titan IVs that have gone up like Roman candles as well. So I'm not saying that we shouldn't do it. I'm not even sure about. We talked with Mr. Grossman about solar power, the advisability of using that, whether we can or we cannot. I'm not enough of a scientist to know that, but what I do think is that we have a right to know what the risks are, and apparently the only way we can find out what they are is to do what Mr. Grossman has done. He's an award-winning journalist, and he's pryed that information from NASA through the Freedom of Information route, and it just seems to me that NASA should be more open and should at least tell us what we're facing. We have a right to know, so that's why he was on the air.
+All right. We'll get back to what we're doing here in a moment, and what we're doing now, coming up on, is open lines, and I'll update you on a little bit of what's going on, and we will launch. The last two hours consumed by Karl Grossman telling us about Cassini, 72.3 pounds of plutonium to go up on a Titan IV, October 6. It'll head towards Saturn, but not before it comes back to Earth in a slingshot effort to increase its speed. It will come toward us at 42,000 miles per hour, and will graze Earth at anywhere from two to five hundred miles. They hope should it reenter, and should it come down in a populated area, NASA has plans to relocate, and for example, L.A. or New York, all the citizens of these cities, plans the American people know nothing about, and I, you know, I really don't have a problem with our space program. I'm a big supporter, but I do think the people have a right to know what the risks are. Now NASA has always said there are risks associated with our space effort, and I have always generally assumed those to be, for the most part, to the astronauts, very brave who go up in these vehicles. But if there is a risk, a substantial risk, or even a reasonably sizeable risk, after all, NASA said the chances of a shuttle exploding were 1 in 100,000, and of course turned out to be not quite that, and we've had Titan IVs that have gone up like Roman candles as well. So I'm not saying that we shouldn't do it. I'm not even sure about. We talked with Mr. Grossman about solar power, the advisability of using that, whether we can or we cannot. I'm not enough of a scientist to know that, but what I do think is that we have a right to know what the risks are, and apparently the only way we can find out what they are is to do what Mr. Grossman has done. He's an award-winning journalist, and he's pryed that information from NASA through the Freedom of Information route, and it just seems to me that NASA should be more open and should at least tell us what we're facing. We have a right to know, so that's why he was on the air.
 
 Looking around at what's going on, as you know, Tyson here in Nevada has been banned. No more boxing for Mr. Tyson, and they fined him $3 million. That is a record fine, by the way. Now, I don't know how much that hurts because it amounts to only 10% of the $30 million purse from the fight, so in other words, he's left with $27 million. Not a bad payday, huh? He'll fight again. He'll be able to appeal every year, and if they ever let him out of the country, he can go box in South Africa or something.
 
@@ -1865,7 +1865,7 @@ Yes.
 And he talked about the percentages of the Atlas, the percentages of the yeah,
 
 [02:04:30] Art Bell:  
-He talked about the space shuttle. Originally, was said to have about a one in 100,000 chance of anything going wrong, you know, tragically wrong, blowing up.
+He talked about the space shuttle. Originally, was said to have about a 1 in 100,000 chance of anything going wrong, you know, tragically wrong, blowing up.
 
 [02:04:41] Caller 17:  
 Right,
