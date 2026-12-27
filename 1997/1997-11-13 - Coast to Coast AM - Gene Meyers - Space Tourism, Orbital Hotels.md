@@ -80,7 +80,7 @@ Well, the shuttles that NASA bought were really prototypes. They were over engin
 Right?
 
 [00:18:21] Gene Meyers:  
-They could be built for about five hundred million each.
+They could be built for about 500 million each.
 
 [00:18:24] Art Bell:  
 You're kidding.
@@ -89,7 +89,7 @@ You're kidding.
 No, I'm not.
 
 [00:18:26] Art Bell:  
-That's five hundred million. Well, let me tell you something I know about. I know a little bit about cruising. I've done a lot of cruising. You know, the average cruise ship, a luxury cruise ship, can cost five, six hundred million dollars.
+That's 500 million. Well, let me tell you something I know about. I know a little bit about cruising. I've done a lot of cruising. You know, the average cruise ship, a luxury cruise ship, can cost five, six hundred million dollars.
 
 [00:18:45] Gene Meyers:  
 Yes, that's right.
@@ -125,7 +125,7 @@ I think, geez, how long is it going to be before I can buy one of those things?
 Well, yeah, you've got it. Here it is, and it's. I've had to keep my mouth shut because you know before we sell something we take a look at everything that's on the market, and there's a big difference between company A, B, C, D, E, and F, and we wanted to find the best, so it took a long time. Anyway, getting back to tourism in space, what you are proposing is that the external tank, that big orange sucker, that is carries the shuttle into orbit, not in fact be sent back to Earth to burn up and crash into the waters between Hawaii and the U.S., but instead, be kept in space, and it's big. It's about size space wise of a 747. And you are proposing somewhere about 12, I guess, be in effect welded together, not really, but joined together. And then you would have this giant circle with spokes, kind of like the 2001 movie portrayed. That would spin, providing on the outside of the ring about half gravity or so, or depending on how fast you were spinning. And then, of course, in the middle, there would be zero g. And you're proposing that we do all. What do you suppose, Gene, that it would cost? Actually cost to construct that aspect of it, to construct the tourist location itself.
 
 [00:29:25] Gene Meyers:  
-Well, now just for comparison here, you've mentioned this International Space Station, and NASA has been designing and redesigning for the last 15 years. Right, that thing is going to end up costing roughly $100 billion. We've already spent $40 billion on redesign since the program started. It's going to cost about a hundred billion to build, launch, and supply over a 10-year lifetime. The first of these big external tank ring stations, or the International Station, by the way, as you mentioned, will hold about eight people. These ring stations, these external tank ring stations, which we call space islands, would cost the first one would cost roughly $10 billion. See. The second one would be about six billion, and then from that point on, they'd be about four billion each.
+Well, now just for comparison here, you've mentioned this International Space Station, and NASA has been designing and redesigning for the last 15 years. Right, that thing is going to end up costing roughly $100 billion. We've already spent $40 billion on redesign since the program started. It's going to cost about 100 billion to build, launch, and supply over a 10-year lifetime. The first of these big external tank ring stations, or the International Station, by the way, as you mentioned, will hold about eight people. These ring stations, these external tank ring stations, which we call space islands, would cost the first one would cost roughly $10 billion. See. The second one would be about 6 billion, and then from that point on, they'd be about 4 billion each.
 
 [00:30:20] Art Bell:  
 You mean you're talking now about completed islands?
@@ -134,7 +134,7 @@ You mean you're talking now about completed islands?
 Right.
 
 [00:30:26] Art Bell:  
-You've got to be kidding! Ten billion, and then how much for number two?
+You've got to be kidding! 10 billion, and then how much for number two?
 
 [00:30:30] Gene Meyers:  
 Number two would be about six, and from that point on, they'd be about four each.
@@ -176,7 +176,7 @@ Sure.
 And the movie 2001, which was made in 1968, really was a striking example of what the interiors of these things could look like, as far as hotel suites and the rest of it. I watched that movie again here a couple of months ago, and I was just stunned at how similar those proposals from 1968 are to what would happen inside these.
 
 [00:32:31] Art Bell:  
-All right, let me understand now. The external tanks. I understand your theory on the external tanks using them, but there would be a conversion involved of the external tanks. In other words, you would need obviously windows. You would need. I'm just sitting here beginning to think about what you would need. You would need supplies of oxygen. You would need the interior converted. You would need a lot of work done before an external tank would become part of a luxurious space station for tourism. So you're telling me that the $10 billion figure, six billion for a couple, and then four billion after that, would include the conversion money and the work it would take to get that done.
+All right, let me understand now. The external tanks. I understand your theory on the external tanks using them, but there would be a conversion involved of the external tanks. In other words, you would need obviously windows. You would need. I'm just sitting here beginning to think about what you would need. You would need supplies of oxygen. You would need the interior converted. You would need a lot of work done before an external tank would become part of a luxurious space station for tourism. So you're telling me that the $10 billion figure, 6 billion for a couple, and then 4 billion after that, would include the conversion money and the work it would take to get that done.
 
 [00:33:24] Gene Meyers:  
 Right. The tanks are built down in New Orleans right now by Lockheed Martin.
@@ -440,7 +440,7 @@ I've seen shots of astronauts in their forties taking an hour before they were l
 I'm really, I'm literally drooling. I mean, I've always wanted to go to space anyway, and I would take the opportunity just like that, or pay dearly to go. Oh, that brings up another topic. It's going to be expensive. I mean, certainly at first, for the individual or, say, a couple to book a couple of weeks or a month is going to be an expensive proposition. How expensive? Would you guess?
 
 [00:57:53] Gene Meyers:  
-Well, there's kind of two components involved here in the cost. One is the transportation of getting up to the station, and you'd have to you know factor in the shuttle launch costs, which are about a hundred million per launch, and then the cost of the shuttle itself. And the second one is staying aboard the station. But one of the peculiar things that I've found in the in finance, every time the shuttle went up, if it released its external tank and sold it to, in effect, a real estate consortium in orbit that would use the tank to build another station.
+Well, there's kind of two components involved here in the cost. One is the transportation of getting up to the station, and you'd have to you know factor in the shuttle launch costs, which are about 100 million per launch, and then the cost of the shuttle itself. And the second one is staying aboard the station. But one of the peculiar things that I've found in the in finance, every time the shuttle went up, if it released its external tank and sold it to, in effect, a real estate consortium in orbit that would use the tank to build another station.
 
 [00:58:27] Art Bell:  
 Yeah, would be in other words, as you continued to take people up, each time you would add a component to a new station.
@@ -530,7 +530,7 @@ Private sector, right? And you know, when I mentioned that NASA paid $2.5 billio
 Second generation,
 
 [01:05:36] Gene Meyers:  
-Much improved version for five hundred million. Part of it is that private buyers would not have to jump through all the hoops that government purchasing requires. You've heard these stories of you know $7,000 coffee pots and $500 screwdrivers.
+Much improved version for 500 million. Part of it is that private buyers would not have to jump through all the hoops that government purchasing requires. You've heard these stories of you know $7,000 coffee pots and $500 screwdrivers.
 
 [01:05:52] Art Bell:  
 Oh yeah, yeah.
@@ -578,7 +578,7 @@ Exactly, a very bright shiny aluminum up there, and because there's no atmospher
 Right, of course not.
 
 [01:09:59] Gene Meyers:  
-So it'd be a pretty spectacular sight. That if you remember the first couple of launches, the first two shuttle launches had white tanks. They simply painted the foam insulation with white paint, and that's one of the reasons that a company like Coca-Cola is so interested in this, because you could paint the tank white and then have the red Coke logo along the whole length of the tank. Now, five hundred million sounds like a lot of money for a company like Coke
+So it'd be a pretty spectacular sight. That if you remember the first couple of launches, the first two shuttle launches had white tanks. They simply painted the foam insulation with white paint, and that's one of the reasons that a company like Coca-Cola is so interested in this, because you could paint the tank white and then have the red Coke logo along the whole length of the tank. Now, 500 million sounds like a lot of money for a company like Coke
 
 [01:10:28] Art Bell:  
 Mm.
@@ -632,7 +632,7 @@ Oh, it'd be enormous. We lost about 500,000 jobs in aerospace jobs in California
 Sure.
 
 [01:14:08] Gene Meyers:  
-So the shipyards could actually build the external tanks. There's nothing magical about it. It's a pretty straightforward construction thing, and they could add these little these aft cargo carriers, you know, that I was talking about the little sort of a trunk that goes in the end. Right. They could build those whole structures actually for quite a bit less than Martin Marietta is charging. They're selling their tanks now for about forty million each. The shipyards could build them for half that price with all the electronics, you know, and all that built into it. And then of course they would be in a very good position to design the life support system for the whole station because they have to worry about you know plumbing and electrical things on the cruise ships and the in the you know the submarines and that that they do.
+So the shipyards could actually build the external tanks. There's nothing magical about it. It's a pretty straightforward construction thing, and they could add these little these aft cargo carriers, you know, that I was talking about the little sort of a trunk that goes in the end. Right. They could build those whole structures actually for quite a bit less than Martin Marietta is charging. They're selling their tanks now for about 40 million each. The shipyards could build them for half that price with all the electronics, you know, and all that built into it. And then of course they would be in a very good position to design the life support system for the whole station because they have to worry about you know plumbing and electrical things on the cruise ships and the in the you know the submarines and that that they do.
 
 [01:14:57] Art Bell:  
 Gene, you're on the air right now. Everywhere NASA is. 
@@ -770,19 +770,19 @@ It would actually look. It would actually be a cargo pod that fit into that that
 All right, all the people. Now this would be a second generation shuttle. Presently, shuttles cost how much?
 
 [01:30:19] Gene Meyers:  
-They cost about two billion to buy, and they cost roughly three hundred to four hundred million to launch.
+They cost about 2 billion to buy, and they cost roughly 300 to 400 million to launch.
 
 [01:30:24] Art Bell:  
 And you're saying that a second generation civilian model of this, built by Rockwell and Company, would cost how much?
 
 [01:30:33] Gene Meyers:  
-The engineers that the cost the engineers that worked on the original shuttle tell me that the second generation ones could be built for five hundred million to six hundred million.
+The engineers that the cost the engineers that worked on the original shuttle tell me that the second generation ones could be built for 500 million to 600 million.
 
 [01:30:43] Art Bell:  
 Oh my!
 
 [01:30:44] Gene Meyers:  
-Which is about three times the price of a 747, but it's considering what these shuttles have to go through on reentry and you know the extensive engines that they require. And that's I don't think that's too far a line. I think the two billion is for the NASA shuttles, but they were bought with government procedures rather than for corporate you know corporate purchasing things. And they were intentionally overdesigned because nobody had ever built anything like that before. So there was a certain logic to it.
+Which is about three times the price of a 747, but it's considering what these shuttles have to go through on reentry and you know the extensive engines that they require. And that's I don't think that's too far a line. I think the 2 billion is for the NASA shuttles, but they were bought with government procedures rather than for corporate you know corporate purchasing things. And they were intentionally overdesigned because nobody had ever built anything like that before. So there was a certain logic to it.
 
 [01:31:12] Art Bell:  
 Well, they've done all the developmental work now, so obviously it would get cheaper.
@@ -794,7 +794,7 @@ Right. You asked me earlier what NASA thought about this, and to me, if private 
 No question about it. All right, how much to launch?
 
 [01:31:34] Gene Meyers:  
-The newer shuttles would cost about a hundred million to launch.
+The newer shuttles would cost about 100 million to launch.
 
 [01:31:39] Art Bell:  
 Okay.
@@ -812,13 +812,13 @@ Right, you would leave the tank in orbit, and the tank would be modified so that
 And you would sell these tanks for that purpose for about the amount of money it costs to launch.
 
 [01:32:25] Gene Meyers:  
-Right. You could sell them for say three hundred million each.
+Right. You could sell them for say 300 million each.
 
 [01:32:28] Art Bell:  
 Wow.
 
 [01:32:28] Gene Meyers:  
-So if it cost a hundred million to launch, then you could apply maybe a hundred million more towards the purchase price of the shuttle, and a hundred million would be profit. So the shuttles would be making a profit every time you launched them, without having to charge anything for the cargo, whether it was freight going up to the station or coming back, or passengers going up and back.
+So if it cost 100 million to launch, then you could apply maybe 100 million more towards the purchase price of the shuttle, and 100 million would be profit. So the shuttles would be making a profit every time you launched them, without having to charge anything for the cargo, whether it was freight going up to the station or coming back, or passengers going up and back.
 
 [01:32:49] Art Bell:  
 It would be both at separate times. Right. Right.
@@ -896,7 +896,7 @@ Oh yeah, and the thing is that one of the other uses for these stations, if it w
 So instead of replacing them constantly when they would something would go wrong, you would simply pull them in. You'd have a station, you'd have technicians and scientists, and they'd repair them and kick them out the door.
 
 [01:40:19] Gene Meyers:  
-Exactly right. Those things, the satellites, cost five to ten million each. So the station for 1 million bucks could repair one in a matter of hours or days. Send a little one of these little robot out to grab it, drag it back into the station, bring it inside, replace the you know solar panels or refuel it, which is a big problem. There's thousands of satellites in space now that are perfectly useful, but they've just run out of fuel. There's no way to add more fuel to their little engine.
+Exactly right. Those things, the satellites, cost 5 to 10 million each. So the station for 1 million bucks could repair one in a matter of hours or days. Send a little one of these little robot out to grab it, drag it back into the station, bring it inside, replace the you know solar panels or refuel it, which is a big problem. There's thousands of satellites in space now that are perfectly useful, but they've just run out of fuel. There's no way to add more fuel to their little engine.
 
 [01:40:47] Art Bell:  
 All right. Well, now back to the tourist side of things for a moment. I just went on a cruise to the Med. We had one night when we got into 30-foot waves. Now, even a big cruise ship, big Holland America Beautiful cruise ship, in 30-foot waves, it begins to rock and roll a little bit. Right. And all of a sudden, people were not in the theater. They were not in the showroom. They were not on any of the main decks with the entertainment. Everybody was getting sick, and so you could walk through the ship, and it was literally empty because they were all in their room, turning purple. Now the reason I bring that up is because in space, in zero g, not that I've ever been there, but I'm told that you have the feeling that you are falling, right? And so there would be the possibility of space sickness, and I would imagine space sickness like sea sickness. Once it begins, you would have a very, very hard time stopping it. So that's what I want to address when we come back, and then I'm going to open the lines. There'd have to be space barf bags, but wait a minute, you could go out to the end where there'd be gravity, couldn't you? This is Coast to Coast AM. My guest is Gene Meyers, and he will be right back.
