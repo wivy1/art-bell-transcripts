@@ -717,10 +717,10 @@ Uh huh.
 I ever bought something from someone advertising.
 
 [00:39:11] Art Bell:  
-I listen. I'm sure they appreciate it, and I appreciate the plug. And he's right; it's the best radio in the world. And that's something the rest of you might think about because when something like this comes along, and increasingly over the years, I've told you it's going to come along more and more. There are certain basic things you've got to have. One of them is a radio. It's the only comfort you're going to have. Electricity goes out, telephones go out, television goes out. All of that happens when storms of this magnitude occur and will increasingly occur. And you need to have a good radio. So that's good radio, and other things, lights. They sell those. And by the way, particularly the newer style light with LEDs that last millions of times longer. I don't want to do a commercial here, but these are the things that you need to have with you. First-time caller line, you're on the air.
+I listen. I'm sure they appreciate it, and I appreciate the plug. And he's right; it's the best radio in the world. And that's something the rest of you might think about because when something like this comes along, and increasingly over the years, I've told you it's going to come along more and more. There are certain basic things you've got to have. One of them is a radio. It's the only comfort you're going to have. Electricity goes out, telephones go out, television goes out. All of that happens when storms of this magnitude occur and will increasingly occur. And you need to have a good radio. So that's good radio, and other things, lights. They sell those. And by the way, particularly the newer style light with LEDs that last millions of times longer. I don't want to do a commercial here, but these are the things that you need to have with you. First-time caller line, you're on the air. Hi.
 
 [00:40:05] Caller 14:  
-Hi. Ah yes,
+Ah yes. Hello, this is-
 
 [00:40:06] Art Bell:  
 Where? Yes, sir. Where are you?
@@ -729,13 +729,25 @@ Where? Yes, sir. Where are you?
 I'm in Pensacola, Florida.
 
 [00:40:10] Art Bell:  
-Pensacola, and are you in a vehicle?
+Pensacola. And-
+
+[00:40:12] Caller 14:  
+Yeah.
+
+[00:40:12] Art Bell:  
+Are you in a vehicle?
 
 [00:40:14] Caller 14:  
 No, I'm in my home.
 
 [00:40:15] Art Bell:  
-In your home. huh. Okay, so how do you feel about all this?
+In your home.
+
+[00:40:16] Caller 14:  
+Uh-huh.
+
+[00:40:17] Art Bell:  
+Okay, so how do you feel about all this?
 
 [00:40:20] Caller 14:  
 Well the trucker that was just on there, he ought to pull off the road. We had a trucker like that trying to beat this storm here in Pensacola when Ivan came through, and he was going across the Interstate 10 bridge, and a 40-foot wall of water came and wiped the bridge out.

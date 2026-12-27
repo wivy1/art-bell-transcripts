@@ -1359,13 +1359,19 @@ East and west, all right.
 And we're about 5 miles west of the Everglades.
 
 [01:58:33] Art Bell:  
-Ah,
+Uh-huh.
 
 [01:58:34] Caller 16:  
 5 miles east, excuse me.
 
 [01:58:36] Art Bell:  
-Well, so then you'd be right. right. You'd probably be right in the area where this sucker'd hang out.
+Well, so then you'd be right-
+
+[01:58:37] Caller 16:  
+It's very late.
+
+[01:58:38] Art Bell:  
+You'd probably be right in the area where this sucker'd hang out.
 
 [01:58:40] Caller 16:  
 Yeah. What what happened? I had this house built 20 years ago, and this was about it. They weren't going to go much further towards the Everglades. But you know, people get land hungry and money hungry, and they've built almost up to the edge of the Everglades now.

@@ -1761,7 +1761,13 @@ Four seven three.
 One nine four one.
 
 [02:09:19] Art Bell:  
-One nine four one. Is that like a daytime number? huh. 310-473-1941.
+One nine four one. Is that like a daytime number?
+
+[02:09:23] Dannion Brinkley:  
+Mm-hmm.
+
+[02:09:23] Art Bell:  
+310-473-1941.
 
 [02:09:26] Dannion Brinkley:  
 Yeah. Or they could just send me a dollar. That's helping, Art.

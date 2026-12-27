@@ -1014,16 +1014,40 @@ Well, many, many people who have had abduction experiences at one point or anoth
 Yes, sir. More, much like the young, the one the young lady related about 15 minutes ago, where she was paralyzed.
 
 [01:16:28] Budd Hopkins:  
-Yeah. Well, that's a classic account. yeah. What was your experience, sir?
+Yeah. Well, that's a classic account, yeah. What was your experience, sir?
 
 [01:16:31] Caller 8 (Simon):  
-Well, I woke up. I called before and talked to Linda Moulton Howe about this, and also Mr. Bell. But I woke up to a droning, whirring noise in the room, just whirring, you know, a mechanical droning. That woke me up, and I looked up and had a gigantic crucifix on the wall, and the ball of light came out the crucifix, and it just pulsated there, about the size of a baseball.
+Well, I woke up. I called before and talked to Linda Howe about this.
 
-[01:16:52] Unknown Speaker 1:  
-Huh.
+[01:16:36] Budd Hopkins:  
+Uh-huh.
+
+[01:16:36] Caller 8 (Simon):  
+And also Mr. Bell.
+
+[01:16:37] Budd Hopkins:  
+Uh-huh.
+
+[01:16:38] Caller 8 (Simon):  
+But I woke up to a droning, whirring noise in the room, just whirring, you know, a mechanical droning.
+
+[01:16:43] Budd Hopkins:  
+Uh-huh.
+
+[01:16:43] Caller 8 (Simon):  
+That woke me up, and I looked up and had a gigantic crucifix on the wall, and the ball of light came out the crucifix, and it just pulsated there, about the size of a baseball.
+
+[01:16:52] Budd Hopkins:  
+Uh-huh.
 
 [01:16:53] Caller 8 (Simon):  
-And then it tracked the ceiling, went over the ceiling, went down her side of the room, and I tried to wake her up. And my girlfriend's really light sleeper. I said, "Wake up, please wake up, look at this," and she wouldn't wake up.
+And then it tracked the ceiling, went over the ceiling, went down her side of the room, and I tried to wake her up. And my girlfriend's really light sleeper. I said, "Wake up."
+
+[01:16:59] Budd Hopkins:  
+Yeah.
+
+[01:16:59] Caller 8 (Simon):  
+"Please wake up, look at this," and she wouldn't wake up.
 
 [01:17:02] Budd Hopkins:  
 Yeah.
@@ -1515,7 +1539,7 @@ Okay, I was leaving. I live on the Olympic Peninsula, Gig Harbor. I was going to
 
 A very odd thing. It was about 110 degrees out, middle of summer, very hot area.
 
-[01:47:50] Unknown Speaker 2:  
+[01:47:50] Unknown Speaker 1:  
 Mm-hmm.
 
 [01:47:50] Caller 15:  
