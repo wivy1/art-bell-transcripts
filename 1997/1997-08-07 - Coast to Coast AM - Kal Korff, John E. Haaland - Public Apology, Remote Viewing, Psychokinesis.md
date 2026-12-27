@@ -848,7 +848,7 @@ Yes.
 And from then on I began to realize there was an information transfer here that was not easily explained.
 
 [00:55:07] Art Bell:  
-How does a scientist like yourself react when presented with evidence of something that science simply does not recognize, how do you assimilate that? You're used to strict scientific methods, and this must have been, at that moment, somewhat painful for you in some ways.
+How does a scientist like yourself react when presented with evidence of something that science simply does not recognize? How do you assimilate that? You're used to strict scientific methods, and this must have been, at that moment, somewhat painful for you in some ways.
 
 [00:55:31] John E. Haaland:  
 Well, I think I've been pretty careful about how I assimilate information, and I, my sort of rational thinking, scientific mind, is pretty quick to reject this kind of thing. But there's another part of myself I call my immediate direct perception, where I simply, every once in a while, things popped into your head, and a good scientist or any individual who's aware will recognize how important that is. Most major discoveries in science happen because things sort of pop into your head, like the man who invented benzene. Kekulé had a dream of snakes biting each other's tails and came up with the benzene molecule. And so what you do is you begin to say, well, I better not discount this. What I need to do is look at it more carefully.

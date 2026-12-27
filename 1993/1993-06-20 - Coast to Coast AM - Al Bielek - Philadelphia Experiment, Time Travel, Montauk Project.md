@@ -687,7 +687,7 @@ Yes, and furthermore, the project, though it was scuttled by the Navy in '43, wa
 But in any case, the first one was completed, and he built a new system at the Navy, having solved the problem. In '53, they had a new test on another ship, and there was no personal side effects. Was declared a success finally, and of course they reclassified the project again and put it under the code name Project Phoenix.
 
 [01:21:34] Art Bell:  
-All right, an obvious question now: Yeah, if we have this capability now, invisibility, why not? Why are we building stealth aircraft? Why are we putting special skins on aircraft and corners that are non-reflective of radar and that sort of thing. If we have technology that will do that, or is it still to the degree that you could not fit it, for example, reasonably on an airplane?
+All right, an obvious question now: Yeah, if we have this capability now, invisibility, why not? Why are we building stealth aircraft? Why are we putting special skins on aircraft and corners that are non-reflective of radar and that sort of thing if we have technology that will do that, or is it still to the degree that you could not fit it, for example, reasonably on an airplane?
 
 [01:21:59] Al Bielek:  
 Or no, they've long since solved that problem. We'll fit it to aircraft. It's on used on the B-1 bomber, the B-2, which is a stealth bomber.

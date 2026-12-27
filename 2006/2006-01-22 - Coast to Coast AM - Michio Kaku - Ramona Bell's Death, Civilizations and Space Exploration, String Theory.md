@@ -336,7 +336,7 @@ We could be hearing it actually now, and of course, not even know it.
 We could be listening to all these cosmic conversations that we would be totally clueless. It would appear as to us as gibberish, just like if you intercept email, it appears as gibberish because you're only looking at one piece of an email, which is spread out over many cities. You'd be listening to nonsense, and so of course, we're just going to be listening to nonsense because we could be listening to the tiniest piece.
 
 [01:05:13] Art Bell:  
-So is it your view we probably are, listening to nonsense. That there's a lot of it out there, and we just are looking in all the wrong places with not enough instruments and money to buy them?
+So is it your view we probably are, listening to nonsense, that there's a lot of it out there, and we just are looking in all the wrong places with not enough instruments and money to buy them?
 
 [01:05:24] Michio Kaku:  
 That's right. Like I said, you know, ants trying to listen in on human conversations wouldn't know the frequencies. They're being bombarded by all the vibrations and noise from workers next door, but they're clueless because they're listening to the wrong frequencies. They don't know how to process the information, and so I think just like ants cannot detect the presence of humans.

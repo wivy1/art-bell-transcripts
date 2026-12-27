@@ -526,7 +526,7 @@ Do you believe, Graham? Do you believe it's possible? Certainly, at the fringes 
 Yes.
 
 [01:10:24] Art Bell:  
-So, do you believe that if it were, if we were in effect reborn, and behaved entirely differently than we are now. That mass consciousness actually could avert the kind of catastrophic event, physical event that you've been talking about?
+So, do you believe that if it were, if we were in effect reborn, and behaved entirely differently than we are now, that mass consciousness actually could avert the kind of catastrophic event, physical event that you've been talking about?
 
 [01:10:41] Graham Hancock:  
 Avert it or at least make its consequences less damaging, and perhaps avert it entirely. Yes, yes, yes, I do believe that. There's so much wisdom has come down to us from antiquity that sees mankind not simply as a little local issue here on this planet, but really as the focus of a kind of cosmic struggle between the forces of light and the forces of darkness, and that the decisions and actions of mankind may rebound far beyond ourselves, out into the cosmos, that we may in fact be the fulcrum on which the entire cosmos pivots. And while that may sound, you know, very self self-aggrandizing, it is the message of the ancient texts. It is, for example, the message of the Gnostic text, the Nag Hammadi Library that comes down to us from Egypt that was found in 1945. Documents that were written more than 2,000 years ago see us as the focus and fulcrum of a cosmic struggle. And I think again we need only look into our own lives in the small scale to see how this might work on a much larger scale.

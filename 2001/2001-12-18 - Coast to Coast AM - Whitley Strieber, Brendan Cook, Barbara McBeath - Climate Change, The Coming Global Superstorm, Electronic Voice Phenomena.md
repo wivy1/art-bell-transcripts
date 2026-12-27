@@ -2298,7 +2298,7 @@ You know, you should take a tape recorder with you next time.
 Now, does it take a special kind of microphone to record this, or is it just a regular standard tape recorder?
 
 [02:35:56] Art Bell:  
-Yeah, good question. Why don't you tell them what the optimal equipment is, you two, that you have found, what is it?
+Yeah, good question. Why don't you tell them what the optimal equipment is, you two, that you have found? What is it?
 
 [02:36:02] Brendan Cook:  
 For one, it doesn't take a special kind of microphone. We do. We use an external mic, and that cuts down on the inner noise of the recorder itself.

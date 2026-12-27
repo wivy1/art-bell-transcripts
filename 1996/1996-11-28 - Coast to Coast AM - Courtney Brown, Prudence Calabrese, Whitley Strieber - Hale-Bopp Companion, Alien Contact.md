@@ -1521,7 +1521,7 @@ I'm well. A little overwhelmed.
 Yeah. Well, you're not alone in that.
 
 [02:05:54] Art Bell:  
-Whitley, when did you get involved in this chain of information, how did you get involved in this?
+Whitley, when did you get involved in this chain of information? How did you get involved in this?
 
 [02:06:05] Whitley Strieber:  
 I saw Chuck Shramek's material on online.

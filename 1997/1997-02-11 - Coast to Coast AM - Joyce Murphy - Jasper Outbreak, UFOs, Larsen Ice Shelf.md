@@ -1659,7 +1659,7 @@ No, no, I wouldn't agree with that at all. No.
 Well,
 
 [01:33:38] Art Bell:  
-Why would it be good? Why would it be good for the American people for them to be experimented on with chemical or biological agents, why would that be good?
+Why would it be good? Why would it be good for the American people for them to be experimented on with chemical or biological agents? Why would that be good?
 
 [01:33:47] Caller 12:  
 Well, the bottom card here is civilian control.

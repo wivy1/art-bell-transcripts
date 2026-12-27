@@ -485,7 +485,7 @@ Oh yes, oh, I'm glad you mentioned that. I'm glad you mentioned it, Michael. The
 Correct.
 
 [01:44:47] Art Bell:  
-And I expected a much, much bigger reaction. I expected perhaps even military action. So, would it be your opinion that indeed they were in Iranian waters when they were picked up, what do you think about that?
+And I expected a much, much bigger reaction. I expected perhaps even military action. So, would it be your opinion that indeed they were in Iranian waters when they were picked up? What do you think about that?
 
 [01:45:01] Michael Shrimpton:  
 No, I think the captain made it quite clear at the press conference yesterday that they were 1.7 nautical miles inside Iraqi territorial waters. I have absolutely no problem with that whatsoever. It's perfectly clear the Iranians came inside Iraqi territorial waters, seized our guys, and it's perfectly clear that that was planned.

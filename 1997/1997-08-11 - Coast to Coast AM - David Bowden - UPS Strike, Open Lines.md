@@ -317,7 +317,7 @@ The union to give up the pension entirely.
 Yes, with well, they say that the union will still be involved, but then I don't know the fine details.
 
 [00:37:27] Art Bell:  
-Mm-hmm. What is the company pension program like say for you, what does it mean to you?
+Mm-hmm. What is the company pension program like say for you? What does it mean to you?
 
 [00:37:32] Caller 3:  
 Well, actually, as a part timer, I can retire. There is a formula that does have to be met underneath the Teamsters, and I can retire at age 52 with about a $1,200 benefit

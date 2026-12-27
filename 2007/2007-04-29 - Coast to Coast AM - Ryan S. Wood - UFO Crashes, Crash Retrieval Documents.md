@@ -1158,7 +1158,7 @@ All right, well, Donna, listen, thank you. Let's take up the subject with Ryan v
 Yeah, I mean, I'm not an abduction expert, but it's a classic method of either allowing the aliens to mask the experience for the human, or the human to cope with the experience of the alien. I don't know which is which. And it's they seem to be multiple types of screen memories from owls to kittens to other animals or situations.
 
 [02:16:22] Art Bell:  
-Ryan, what is your take on the motive for interaction with human beings for abduction for all the rest of it, why do you think they're doing it?
+Ryan, what is your take on the motive for interaction with human beings for abduction for all the rest of it? Why do you think they're doing it?
 
 [02:16:33] Ryan S. Wood:  
 Well, I think many people need to realize that there's multiple reasons for multiple civilizations. Just the way there's that's why they crash too. I think there's different civilizations doing different things, and their craft are imperfect. So it's not one thing that's the sort of silver bullet, aha. But I think the evidence suggests genetic manipulation, genetic understanding, influencing people's brains and minds, and information being imparted into them is another theme that I've seen and I believe. But again, I'm not. I mean, this is a great question for David Jacobs.

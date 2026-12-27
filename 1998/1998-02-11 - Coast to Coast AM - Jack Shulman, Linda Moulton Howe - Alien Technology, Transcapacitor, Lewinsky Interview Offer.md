@@ -1052,7 +1052,7 @@ And did I understand you to say that the consultant inherited this lab book or l
 Well, that's interesting because that actually has been the conception some people have passed on to others. You may have heard it that way. The fact is, the consultant's friend, a widow of the lab shopkeeper, the widow of the lab shopkeeper had it from his estate, and she had in fact discussed with the consultant the possibility of it being fully evaluated initially, because she felt it had tremendous, potentially tremendous financial value.
 
 [01:49:27] Linda Moulton Howe:  
-Do you have any understanding why such a highly sensitive lab notebook from a lab as highly classified and sensitive as Bell Labs would have been in 1947. That that lab notebook would ever have been with this scientist in a way that would have escaped being scooped up by the government?
+Do you have any understanding why such a highly sensitive lab notebook from a lab as highly classified and sensitive as Bell Labs would have been in 1947, that that lab notebook would ever have been with this scientist in a way that would have escaped being scooped up by the government?
 
 [01:49:46] Jack Shulman:  
 Well, frankly, I believe that this is probably not the only edition of this lab notebook. I believe that this was one of several from the secret research facility that was engaging in this research, and I believe that the shopkeeper very deliberately, instead of destroying the materials, kept them for himself.

@@ -897,7 +897,7 @@ Not nearly.
 But we have now MRIs and we have PET scans and we have stuff we didn't have 10 years ago. And those are some of those things are starting to get really you know sophisticated. But what the question is, what kind of energy is it? I think it's a quantum field, and in that regard.
 
 [00:56:55] Art Bell:  
-A quantum field. All right. Can you break that down in a way that the average person can understand it, what is a quantum field?
+A quantum field. All right. Can you break that down in a way that the average person can understand it? What is a quantum field?
 
 [00:57:05] Garland Landrith:  
 Well, in let me just start from the beginning here. Let's see, you I think your audience might be familiar with some of the research that's been done, so I can kind of jump ahead like this. But we've you know the main thing is some of the research has found that we can know events before they actually happen in normal time and space.
