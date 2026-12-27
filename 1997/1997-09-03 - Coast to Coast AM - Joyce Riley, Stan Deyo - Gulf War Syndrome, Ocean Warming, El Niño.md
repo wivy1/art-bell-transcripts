@@ -1001,7 +1001,7 @@ Amazing,
 Amazing. So it would appear to be we're getting reports of tropical fish swimming about near the Golden Gate Bridge in San Francisco.
 
 [01:55:22] Stan Deyo:  
-Amazing, absolutely amazing. Look, I think that we're going to see a lot more of this. I mean, where was it? I can't quote it to, but somewhere in the Bible there was a forecast of hailstones weighing fifty pounds, I think, hitting the earth in the last days with the storms. And you know these take tremendous heat engines to make storms that big, and we've certainly got for the first time in this century, and we've got something here that would generate that kind of storm. So maybe the fish are moving with the heat, and the storms are going to produce these tremendous hailstones. And gosh,
+Amazing, absolutely amazing. Look, I think that we're going to see a lot more of this. I mean, where was it? I can't quote it to, but somewhere in the Bible there was a forecast of hailstones weighing 50 pounds, I think, hitting the earth in the last days with the storms. And you know these take tremendous heat engines to make storms that big, and we've certainly got for the first time in this century, and we've got something here that would generate that kind of storm. So maybe the fish are moving with the heat, and the storms are going to produce these tremendous hailstones. And gosh,
 
 [01:55:58] Art Bell:  
 All right, I don't know. West of the Rockies, you're on the air with Stan Deyo in Australia. Hello.

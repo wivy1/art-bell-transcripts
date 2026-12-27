@@ -322,7 +322,7 @@ Yeah, and it's all part of the trigger that's causing all of this, which has not
 Right. The volcanism has been increasing as well.
 
 [00:49:39] Gordon-Michael Scallion:  
-Volcanism. We have some things that just are new. I mean, we've had extremely deep earthquakes. You know, five hundred or plus kilometer earthquakes. I mean, very deep. We've had major volcanism going off. You know, South America, Mount St. Helens right now has got. You know, is going through its swarms of earthquakes again.
+Volcanism. We have some things that just are new. I mean, we've had extremely deep earthquakes. You know, 500 or plus kilometer earthquakes. I mean, very deep. We've had major volcanism going off. You know, South America, Mount St. Helens right now has got. You know, is going through its swarms of earthquakes again.
 
 [00:50:01] Art Bell:  
 Yeah, you know about that.

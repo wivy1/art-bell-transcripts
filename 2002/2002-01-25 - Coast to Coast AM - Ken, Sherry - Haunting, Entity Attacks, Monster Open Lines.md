@@ -2831,7 +2831,7 @@ And they were standing in the street, you know, facing towards the middle of the
 Right.
 
 [02:29:36] Caller 14:  
-And they were sat just side by side talking, and between them and me was another car, and this guy was driving crazy. I don't know if he was drunk or what, but it almost seemed to me as if he was aiming for them. This happened like maybe a hundred, about oh, probably 150, 200 feet away ahead of me, and it's like he was aiming at their legs. And you know, it was like watching something horrible that was
+And they were sat just side by side talking, and between them and me was another car, and this guy was driving crazy. I don't know if he was drunk or what, but it almost seemed to me as if he was aiming for them. This happened like maybe 100, about oh, probably 150, 200 feet away ahead of me, and it's like he was aiming at their legs. And you know, it was like watching something horrible that was
 
 [02:30:00] Art Bell:  
 Otherwise, or just he actually seemed to be aiming at them?

@@ -2392,7 +2392,7 @@ Of course. It's 46 years ago. I was stationed over there. I used to listen to th
 Ryukyuso, we were, and we were up. I think I can't remember second, third floor, second floor, I think, and no third floor, and or even more. And yes, it was. It was an awesome time. We were the only commercial broadcast station in the whole Far East.
 
 [02:29:59] Caller 37:  
-Yep, that was no small matter. Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded thousand-pound bomb right in their vicinity.
+Yep, that was no small matter. Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded 1,000-pound bomb right in their vicinity.
 
 [02:30:12] Art Bell:  
 Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found, as a matter of fact. West of the Rockies, you're on the air. Hello.

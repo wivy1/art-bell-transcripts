@@ -2237,7 +2237,7 @@ Oh yes, by all means. Yes.
 Yeah. Yes, please.
 
 [02:29:29] Caller 12:  
-I worked for 20 odd years or so with a guy who was a LRRP team radio man in Nam. And as you may or may not know, LRRP teams get dropped would get dropped fifty, a hundred clicks up to the trail to watch what was coming down to give some warning.
+I worked for 20 odd years or so with a guy who was a LRRP team radio man in Nam. And as you may or may not know, LRRP teams get dropped would get dropped 50, 100 clicks up to the trail to watch what was coming down to give some warning.
 
 [02:29:49] Art Bell:  
 Yes.

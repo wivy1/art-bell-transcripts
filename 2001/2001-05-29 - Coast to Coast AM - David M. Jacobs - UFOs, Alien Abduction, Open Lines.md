@@ -1325,7 +1325,7 @@ I mean, no. I'm saying at the moment of your abduction, do you think you were in
 I don't believe so. We came home and we were fine. We there were we both took a shower. There were no.
 
 [02:12:21] Art Bell:  
-Yes, but you're saying there were a thousand unaccounted for miles on the odometer.
+Yes, but you're saying there were 1,000 unaccounted for miles on the odometer.
 
 [02:12:25] Caller 6 (Alicia):  
 Yes.

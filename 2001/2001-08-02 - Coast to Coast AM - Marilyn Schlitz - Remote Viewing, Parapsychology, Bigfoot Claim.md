@@ -56,10 +56,10 @@ They call it a highway up there.
 Okay. All right. And so here you are doing about how many miles per hour?
 
 [00:02:38] Caller 1 (Rob):  
-Seventy-five.
+75.
 
 [00:02:39] Art Bell:  
-Seventy-five.
+75.
 
 [00:02:40] Caller 1 (Rob):  
 Yeah, because that's normal for up there because there's everything so far, far and, you know, I'm not.

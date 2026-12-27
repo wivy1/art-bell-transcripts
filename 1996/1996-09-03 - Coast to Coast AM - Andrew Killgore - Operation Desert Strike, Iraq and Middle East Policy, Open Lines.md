@@ -1799,7 +1799,7 @@ Oh ho ho. KVEG. Yes. Hey, since you're calling from Las Vegas, did you happen? T
 I didn't get the chance to pick up the paper, so I will go out though tomorrow and get it from the main office.
 
 [02:16:37] Art Bell:  
-Well, I've got a really cool picture in there of me in the studio and everything. It was kind of neat and a very nice long story, about thirty column inches in the RJ.
+Well, I've got a really cool picture in there of me in the studio and everything. It was kind of neat and a very nice long story, about 30 column inches in the RJ.
 
 [02:16:45] Caller 19 (Doctor Independent):  
 That's pretty good.

@@ -626,7 +626,7 @@ That's right. It's what we call a local gravitational minimum, so you can set so
 That's incredible. So then, the sun's mass is that much bigger. As a matter of fact, the explosion today-they say that was 30 times, 30 times the diameter of the Earth.
 
 [00:49:27] Ramon E. Lopez:  
-That's right. It was pretty huge. That's a pretty large fraction of the sun because the sun is about a hundred Earths across. So that's a very, very large prominence, and it is really quite spectacular.
+That's right. It was pretty huge. That's a pretty large fraction of the sun because the sun is about 100 Earths across. So that's a very, very large prominence, and it is really quite spectacular.
 
 [00:49:43] Art Bell:  
 Now, if that fiery extrusion that we're looking at right there had been aimed instead of where it is, just you know a few more days had gone by and it had been aimed at Earth, just presume that had been aimed at Earth. What would we experience?

@@ -1564,7 +1564,7 @@ Okay.
 All right. This was sent in just by a listener. But it doesn't matter. Obviously, I would say it's a real photograph that we're looking at. And judging from this, now was there any other than the sex organs? Was there any discernible difference between the male and the female?
 
 [01:39:43] Bugs:  
-That was it, Art. The male was a little taller. Like I say, probably six, eight inches taller, and probably weighed, I'd say thirty, maybe thirty pounds more, maybe forty something in that neighborhood. They were both extremely muscular. They didn't appear to have any what I would call human type fat on them in their abdomen area of the mid age bulge or whatever you want to call it. They appeared to be just very, very muscular type people. I wanted to say people, but animals. I still kind of feel like they're people.
+That was it, Art. The male was a little taller. Like I say, probably six, eight inches taller, and probably weighed, I'd say 30, maybe 30 pounds more, maybe 40 something in that neighborhood. They were both extremely muscular. They didn't appear to have any what I would call human type fat on them in their abdomen area of the mid age bulge or whatever you want to call it. They appeared to be just very, very muscular type people. I wanted to say people, but animals. I still kind of feel like they're people.
 
 [01:40:29] Art Bell:  
 Really.

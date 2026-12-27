@@ -197,7 +197,7 @@ Did not deploy exactly as planned. There was some kind of gunk or metallic parti
 I hear you.
 
 [00:14:58] Richard C. Hoagland:  
-And they couldn't open the door totally. Couldn't open the panel totally to where it would click into place and lock. Okay. Now in zero gravity doesn't make much. You know, there's really no problem because it was very close to being deployed. In fact, we were quoted that the angle from full deployment was. You're not going to like this, Art. Nineteen point five degrees. Anyway.
+And they couldn't open the door totally. Couldn't open the panel totally to where it would click into place and lock. Okay. Now in zero gravity doesn't make much. You know, there's really no problem because it was very close to being deployed. In fact, we were quoted that the angle from full deployment was. You're not going to like this, Art. 19.5 degrees. Anyway.
 
 [00:15:20] Art Bell:  
 Yes. And so then.

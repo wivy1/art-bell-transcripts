@@ -1678,7 +1678,7 @@ Yeah, I know, but you mean, I mean, actually frozen, completely frozen.
 Well, I guess maybe not. Each individual fly survives. Some do, some don't. But I know I've seen it myself over the years many times. You go into a cold cabin or something.
 
 [01:38:48] Art Bell:  
-She said it was twenty below Celsius.
+She said it was 20 below Celsius.
 
 [01:38:52] Caller 15 (Larry):  
 Yeah.

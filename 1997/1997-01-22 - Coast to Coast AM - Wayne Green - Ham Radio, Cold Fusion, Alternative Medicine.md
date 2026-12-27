@@ -2127,7 +2127,7 @@ Mm-hmm.
 I believe it's a very promising product. I have done research on it. I am a registered nurse. Of the things I find to be confusing is the dosage. It takes a relatively high dose.
 
 [02:09:07] Wayne Green:  
-Yes, it does take a very. I notice that the cartilage capsules that I have have approximately three quarters of a gram, and the book recommends twenty, thirty grams a day.
+Yes, it does take a very. I notice that the cartilage capsules that I have have approximately three quarters of a gram, and the book recommends 20, 30 grams a day.
 
 [02:09:19] Caller 9:  
 Grams. Yes.

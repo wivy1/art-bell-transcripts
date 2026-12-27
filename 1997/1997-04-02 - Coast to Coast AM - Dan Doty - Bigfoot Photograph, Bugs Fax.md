@@ -281,7 +281,7 @@ Because as soon as we backed out, they're like, "Whoa, you know this? This is fr
 Oh, so in other words, there was a UFO involved in this. Yes,
 
 [00:11:13] Dan Doty:  
-And we're both at this time. it felt like somebody dumped like ten gallons of ice cold water over me.
+And we're both at this time. it felt like somebody dumped like 10 gallons of ice cold water over me.
 
 [00:11:19] Art Bell:  
 I'm certain. Yeah, I'm certain.

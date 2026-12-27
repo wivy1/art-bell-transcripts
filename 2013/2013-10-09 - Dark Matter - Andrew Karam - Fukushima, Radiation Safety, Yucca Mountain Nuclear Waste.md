@@ -2107,7 +2107,7 @@ Yeah, when you get up into say a 10 megaton weapon, which is 1,000 times as powe
 And then the fallout, of course.
 
 [02:48:38] Andrew Karam:  
-Yeah, yeah, the fallout. I did some calculations once and figured out that a one megaton nuclear, or I mean a ten megaton nuclear weapon that was set off on the east coast. If the winds were blowing directly west, you could detect radioactivity as far away as St. Louis, and that would be fairly easily detectable. And of course, a single nuclear test, you can pick up radioactivity all over the northern hemisphere.
+Yeah, yeah, the fallout. I did some calculations once and figured out that a one megaton nuclear, or I mean a 10 megaton nuclear weapon that was set off on the east coast. If the winds were blowing directly west, you could detect radioactivity as far away as St. Louis, and that would be fairly easily detectable. And of course, a single nuclear test, you can pick up radioactivity all over the northern hemisphere.
 
 [02:49:04] Art Bell:  
 Are we picking up anything at all from? Well, I guess they're not. You know, the North Koreans are the only ones that I'm aware of that are actually testing right now, but that's all underground. So there's not much above ground, right?

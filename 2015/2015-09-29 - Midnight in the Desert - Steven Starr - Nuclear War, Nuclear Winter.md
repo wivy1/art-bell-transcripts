@@ -257,7 +257,7 @@ So in a way, multiple warheads are just a way of doing more with less, sort of.
 Well, you know, if you want to get into the calculations, if you set off a number of smaller warheads over an area, you actually create more blast damage and just as big a thermal effects as one big warhead. Military planners tend to focus on blast, which is because they wanted you know, and so that's why a city like New York or well Washington D.C. would be a good example. They might target it with say 40 warheads, where actually one of these 800 kiloton warheads would be more than enough to set the whole city and way beyond into the suburbs on fire.
 
 [00:36:11] Art Bell:  
-A hundred and some odd miles, right? Of yeah,
+100 and some odd miles, right? Of yeah,
 
 [00:36:14] Steven Starr:  
 It's a you know they calculate these firestorms based on average weather conditions, but even under the very worst weather conditions, for 800 kiloton warhead, you're going to have about 90 square miles where you're going to have a certain fire zone. But on average weather conditions, it's more like about 150 square miles, and it can be more than that on an exceptionally clear day. So I, on my website, I focus on fire because as we mentioned earlier, it's the fire is what creates the smoke, and the smoke gets up into the stratosphere and can block the sunlight and create these ice age weather conditions on Earth that eliminate the ability to grow food crops for years.

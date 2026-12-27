@@ -1599,7 +1599,7 @@ Well, I don't know whether I've been promoted to professional, but anyway, my op
 That's right.
 
 [01:46:45] Stan Deyo:  
-All right. Well, now I called after that. I called the various government organizations that do this for a living, and I talked to a number of them and found out that yes, due to an interaction between the solar wind, charged magnetic particles from the sun, with our atmosphere and with our magnetopause, we do get isolated magnetic storms like that that'll tweak your compass twenty-some odd degrees, even up to thirty sometimes for a few hours and then back.
+All right. Well, now I called after that. I called the various government organizations that do this for a living, and I talked to a number of them and found out that yes, due to an interaction between the solar wind, charged magnetic particles from the sun, with our atmosphere and with our magnetopause, we do get isolated magnetic storms like that that'll tweak your compass 20-some odd degrees, even up to 30 sometimes for a few hours and then back.
 
 [01:47:08] Art Bell:  
 That's a big variation. Well,

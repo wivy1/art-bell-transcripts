@@ -2063,7 +2063,7 @@ About 1 trillion barrels of oil in the ground.
 We scientifically know that for sure.
 
 [02:49:04] Richard Heinberg:  
-Well, to within a 10% margin of error. Now, if that's true, that last trillion barrels of oil is very valuable, and we should be using it for the most important, life-sustaining purposes, rather than just guzzling it down. We should be using it to fund the transition to renewable energies. We should be using it for absolutely essential purposes.
+Well, to within a 10% margin of error. Now, if that's true, that last 1 trillion barrels of oil is very valuable, and we should be using it for the most important, life-sustaining purposes, rather than just guzzling it down. We should be using it to fund the transition to renewable energies. We should be using it for absolutely essential purposes.
 
 [02:49:29] Art Bell:  
 Yes.

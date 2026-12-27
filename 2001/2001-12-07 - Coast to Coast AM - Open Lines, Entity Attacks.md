@@ -520,7 +520,7 @@ Any effect in the last two years? Anything really weird?
 I notice I have memory lapses from things that happened before that. I don't remember things that took place several years ago that I used to remember. With
 
 [00:36:09] Art Bell:  
-Yeah, they gave you at least ten cc's of wipe juice.
+Yeah, they gave you at least 10 cc's of wipe juice.
 
 [00:36:12] Caller 5:  
 Something.

@@ -440,7 +440,7 @@ All right. So there you are. And I must tell you, Don. And maybe you can comment
 
 One night on the way home from work, my wife on a very lonely country road. I lived about 65 miles west of Las Vegas. As we were approaching home or near home, she said, "What the hell is that?" And looked over my shoulder. I was driving. I said, "I don't know." And I stopped the car, turned off the engine, totally quiet. You could only hear crickets. Don, a quarter of a mile away, that tells you how quiet it was. Here comes this gigantic triangular, very dark shape, about 150 feet above me, not high at all, with lights on white lights on two sides and a strobing red light on the front of the triangle. It was close enough to me. There was a moon out that I could see it perfectly. I could actually make out the mass, the black mass of this thing, and it was going slowly. Could not have been supported in aerodynamic flight at that speed. I would describe it as floating. Floated just almost directly over my car, and kept going out across the valley.
 
-It was totally silent. Not even the sound of rushing air, and could not have been flying as we understand flying. And it was big, hundred, maybe 150 feet from one edge of the triangle to the other. It was monstrous. I've never seen anything like it in my life, Don.
+It was totally silent. Not even the sound of rushing air, and could not have been flying as we understand flying. And it was big, 100, maybe 150 feet from one edge of the triangle to the other. It was monstrous. I've never seen anything like it in my life, Don.
 
 We live close to Area 51. We're just one valley over, so it might have been government experimental. But I'll guarantee it's technology that I don't, I'm not aware of.
 

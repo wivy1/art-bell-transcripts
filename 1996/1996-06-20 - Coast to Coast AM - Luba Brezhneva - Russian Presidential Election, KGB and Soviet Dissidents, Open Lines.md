@@ -1800,7 +1800,7 @@ Okay,
 Something happens, it does. I want to. I want to walk around. I want to see the place.
 
 [02:30:15] Caller 27 (Phil):  
-You know, well, they can keep ten paces behind you. You know, they're not going to be right in your face all the time.
+You know, well, they can keep 10 paces behind you. You know, they're not going to be right in your face all the time.
 
 But anyway, my main point was I had this strange feeling that the Republicans don't want to win this election somehow. I mean, you know, Bob Dole against this young, this this young guy. I don't know whether something to do with the new world order. They want him to win. Conspiracy between parties or something. I mean, I just have this just crazy feeling that they don't want to win, and I just can't put my finger on it.
 

@@ -1802,7 +1802,7 @@ Because as soon as we backed out, they're like, "Whoa! You know, this is freaky.
 Oh, so in other words, there was a UFO involved in this.
 
 [01:20:58] Caller 13 (Dan Doty):  
-Yes, and we're both. At this time, it felt like somebody dumped like ten gallons of ice cold water over me.
+Yes, and we're both. At this time, it felt like somebody dumped like 10 gallons of ice cold water over me.
 
 [01:21:03] Art Bell:  
 I'm certain. Yeah, I'm certain.

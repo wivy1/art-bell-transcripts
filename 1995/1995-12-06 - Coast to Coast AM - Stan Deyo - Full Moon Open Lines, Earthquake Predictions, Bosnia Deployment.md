@@ -2273,7 +2273,7 @@ They were-
 And following each other, it was the most marvelous thing.
 
 [02:27:42] Art Bell:  
-I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
+I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh 20 degrees, 10 or 20 degrees, 15 or 20, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
 
 [02:28:35] Caller 34 (John):  
 Yes, Mr. Bell.

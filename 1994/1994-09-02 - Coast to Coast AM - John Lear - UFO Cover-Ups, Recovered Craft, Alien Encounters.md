@@ -387,7 +387,7 @@ And so, if you ever see a copy of this, you'll see Rod Serling, who does the nar
 All right, what is Dulce? The building of Dulce.
 
 [00:37:33] John Lear:  
-Dulce was an underground base that that's still active. It's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about thousand to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
+Dulce was an underground base that that's still active. It's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about 1,000 to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
 
 I've been out to Dulce. I've talked with Gabe Valdez, who was head of the Highway Patrol, New Mexico Highway Patrol, and his area was Dulce. I spent two evenings with him, driving around the entire area, heard all his stories about all the craft he'd seen, and the evidence that Dulce was in fact there, and there's no question in my mind that it was there, and that it still is there.
 
