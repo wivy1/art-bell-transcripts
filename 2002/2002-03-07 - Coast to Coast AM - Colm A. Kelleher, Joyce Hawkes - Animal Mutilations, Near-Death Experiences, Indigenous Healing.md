@@ -1430,7 +1430,7 @@ There doesn't seem to be any sense to most people who acquire this ability. I gi
 Oh yeah.
 
 [01:50:09] Art Bell:  
-Yeah, The Green Mile. Oh God, what a movie! In that case, a condemned prisoner who had the power to heal, and there just doesn't seem to be any sense. In his case, it was interesting because his brain was probably wired a little differently from the get go. And you mentioned that's how you acquired that power. You think something essentially got rewired in your brain. So I make that analogy. In other words, his brain was already wired. He'd had that power apparently all his life, as many healers have.
+Yeah, The Green Mile. Oh God, what a movie! In that case, a condemned prisoner who had the power to heal, and there just doesn't seem to be any sense. In his case, it was interesting because his brain was probably wired a little differently from the get-go. And you mentioned that's how you acquired that power. You think something essentially got rewired in your brain. So I make that analogy. In other words, his brain was already wired. He'd had that power apparently all his life, as many healers have.
 
 [01:50:53] Joyce Hawkes:  
 Right, come right in with it.

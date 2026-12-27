@@ -96,7 +96,7 @@ Right.
 That begins to make- I still don't know if it says it's consciousness, but it sure does say here's some solid science. Somebody better take a darn hard look at this.
 
 [00:15:29] Dean Radin:  
-So sometimes what people say is okay. Well, we'll buy the idea that there are these correlations, correlations between large movements and mind, and there's something happening in these random circuits. So maybe what's happening is that when everybody turns on the TV and is watching something. That there's a change in the power grid, or there's a magnetic change, or there's some kind of physical change, and that's what we're seeing. And our answer to that is that the random number generators are designed from the get go to exclude all of the known mundane influences. So these are metal boxes that are grounded, so it's not electromagnetic effects. It's impervious to radiation. It's impervious to changes in temperature. Impervious to all known physical effects up to the point where the device begins to melt.
+So sometimes what people say is okay. Well, we'll buy the idea that there are these correlations, correlations between large movements and mind, and there's something happening in these random circuits. So maybe what's happening is that when everybody turns on the TV and is watching something. That there's a change in the power grid, or there's a magnetic change, or there's some kind of physical change, and that's what we're seeing. And our answer to that is that the random number generators are designed from the get-go to exclude all of the known mundane influences. So these are metal boxes that are grounded, so it's not electromagnetic effects. It's impervious to radiation. It's impervious to changes in temperature. Impervious to all known physical effects up to the point where the device begins to melt.
 
 [00:16:22] Art Bell:  
 Yeah, right.
@@ -520,7 +520,7 @@ See the boards that these generators are made on are little printed circuit boar
 You're so far ahead of me, Doctor. You're making me feel inferior.
 
 [00:42:23] Dean Radin:  
-No, no, no. You're asking exactly the right questions. So these are, of course, things that we're thinking of in the process of doing the experiment. We make the pairs of generators. They're by definition linked. They're entangled from the get go, and then they're separated, and some go here and some go there.
+No, no, no. You're asking exactly the right questions. So these are, of course, things that we're thinking of in the process of doing the experiment. We make the pairs of generators. They're by definition linked. They're entangled from the get-go, and then they're separated, and some go here and some go there.
 
 [00:42:40] Art Bell:  
 I see.

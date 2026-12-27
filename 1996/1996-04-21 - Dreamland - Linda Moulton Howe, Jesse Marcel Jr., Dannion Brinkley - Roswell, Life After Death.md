@@ -349,7 +349,7 @@ Yeah, absolutely. Because first you take oaths of silence, and second, the gover
 Quick, quick answer. Near-death experience. You were there twice. Does a person or a soul or an entity or a light have a choice about coming back? Can you say I want to go back or forget that? Leave the body. I'm out of here.
 
 [00:37:49] Dannion Brinkley:  
-A lot of people say they're given a choice. A lot of times I don't like those people because if I was given a choice, Art, you would have never got me to come back. And if those beings of light would have given me any inkling that I was going to ever return, I would have been figuring out a way from the get go to keep from having to come back.
+A lot of people say they're given a choice. A lot of times I don't like those people because if I was given a choice, Art, you would have never got me to come back. And if those beings of light would have given me any inkling that I was going to ever return, I would have been figuring out a way from the get-go to keep from having to come back.
 
 [00:38:07] Art Bell:  
 Why do you think you did, Dannion?

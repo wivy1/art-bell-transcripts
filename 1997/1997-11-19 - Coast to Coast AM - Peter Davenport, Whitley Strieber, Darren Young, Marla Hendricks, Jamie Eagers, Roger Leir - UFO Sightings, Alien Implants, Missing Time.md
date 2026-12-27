@@ -1364,7 +1364,7 @@ Foreign bodies.
 Yes.
 
 [02:16:53] Dr. Roger Leir:  
-So from the get go, as I said, these surgeries were a little different. Now, on the first case, which was the foot case, Derrel's a certified hypnoanesthesiologist, so he put the person out with hypnoanesthesia, and then I came in with two local anesthetics, anesthetized the toe area. In other words, this lady was zonked.
+So from the get-go, as I said, these surgeries were a little different. Now, on the first case, which was the foot case, Derrel's a certified hypnoanesthesiologist, so he put the person out with hypnoanesthesia, and then I came in with two local anesthetics, anesthetized the toe area. In other words, this lady was zonked.
 
 [02:17:20] Art Bell:  
 Yes.

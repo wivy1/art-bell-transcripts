@@ -671,7 +671,7 @@ Incredible. So that was an early book for you then.
 That's one of the earlier ones. Yeah, it's.
 
 [01:33:45] Art Bell:  
-Gee whiz. Then you've been fascinated with this sort of thing from the get go.
+Gee whiz. Then you've been fascinated with this sort of thing from the get-go.
 
 [01:33:50] Dean Koontz:  
 You know, when I was eight years old, I was writing little stories on tablet paper and drawing covers and peddling them to relatives for nickel. And if I were to tell you what the subjects of them were, they were uncannily like what I became obsessed with as a writer and an adult. So, where they came from at eight, I have no idea.

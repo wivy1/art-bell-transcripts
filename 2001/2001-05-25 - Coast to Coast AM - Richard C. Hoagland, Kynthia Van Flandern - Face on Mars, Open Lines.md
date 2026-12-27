@@ -1148,7 +1148,7 @@ Lan Fleming, when the June image, which was released, you know, last April, this
 Yes.
 
 [01:15:53] Richard C. Hoagland:  
-And he calculated that what Malin had done is to take the whole thing, slice it in half, and give us only the left half, the western half. Now that wasn't me saying that. That was Lance Fleming. If that was done a year ago, that's by the way, roughly when I had my dinner in Pasadena, it would have given them a heads-up of a year. Look, all I'm saying is that if NASA had been so convinced from the get go that this thing was just a mesa, as they've gone over backwards to tell everybody now, why didn't they take an honest picture in '98? Why did they sit on this picture for three months? Or I'm sorry, two months? Why did they put in that hit piece that they wrote on the Marshall Space Flight website a MOLA piece of data? You know what MOLA is? It's the laser.
+And he calculated that what Malin had done is to take the whole thing, slice it in half, and give us only the left half, the western half. Now that wasn't me saying that. That was Lance Fleming. If that was done a year ago, that's by the way, roughly when I had my dinner in Pasadena, it would have given them a heads-up of a year. Look, all I'm saying is that if NASA had been so convinced from the get-go that this thing was just a mesa, as they've gone over backwards to tell everybody now, why didn't they take an honest picture in '98? Why did they sit on this picture for three months? Or I'm sorry, two months? Why did they put in that hit piece that they wrote on the Marshall Space Flight website a MOLA piece of data? You know what MOLA is? It's the laser.
 
 [01:16:40] Art Bell:  
 I do now.

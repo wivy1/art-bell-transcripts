@@ -604,7 +604,7 @@ Okay.
 I mean, that okay implies to me that you disagree with that.
 
 [01:02:56] Sean David Morton:  
-What I was going to say was is that he was simply looking for any excuse, and I've been saying from the get go that he will find any excuse to go in and do what he's going to do. And Paul O'Neill, in his latest book, the former Treasury Secretary, said from day one, the minute Bush got in office, he said, "Look, we're going in there. Somebody find me a way to do it. Find me an excuse." And that's a direct quote out of O'Neill's book, which just plays out everything that I was saying from the get go. I mean, I think that the political realities are, if you really want to look at it from the political realities of this, good or bad, that the United States is an empire.
+What I was going to say was is that he was simply looking for any excuse, and I've been saying from the get-go that he will find any excuse to go in and do what he's going to do. And Paul O'Neill, in his latest book, the former Treasury Secretary, said from day one, the minute Bush got in office, he said, "Look, we're going in there. Somebody find me a way to do it. Find me an excuse." And that's a direct quote out of O'Neill's book, which just plays out everything that I was saying from the get-go. I mean, I think that the political realities are, if you really want to look at it from the political realities of this, good or bad, that the United States is an empire.
 
 [01:03:30] Art Bell:  
 Well, what am I going to tell the Iraqis the disappointing news that we're not leaving as expected?

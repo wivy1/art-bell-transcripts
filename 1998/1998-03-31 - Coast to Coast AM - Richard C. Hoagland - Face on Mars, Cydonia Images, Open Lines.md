@@ -1145,7 +1145,7 @@ No, no, no, I'm talking about his discussion of previous Viking Cydonia variety.
 I'm talking about his website.
 
 [02:00:50] Richard C. Hoagland:  
-No, I'm talking about how he has dealt with the whole Cydonia issue from the get go.
+No, I'm talking about how he has dealt with the whole Cydonia issue from the get-go.
 
 [02:00:53] Art Bell:  
 All right.

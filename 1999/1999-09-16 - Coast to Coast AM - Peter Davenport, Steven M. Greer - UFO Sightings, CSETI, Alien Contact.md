@@ -671,7 +671,7 @@ Now, okay. Now, if the strategy which somebody is putting forward is fatally fla
 I'm sure
 
 [01:55:15] Steven M. Greer:  
-To set up the kind of meetings. I'm not, and I'm, you know, we have had some serious losses, and that's all I'm going to say on the public airways. Now I'm not willing to put people in harm's way for a an ill thought out strategy, which we know from the get go is fatally flawed. Now this gets to the question: is that then how do you do it? I mean, obviously, a presidential commission would be great. Clinton's not going to do it; he's terrified of taking this issue on.
+To set up the kind of meetings. I'm not, and I'm, you know, we have had some serious losses, and that's all I'm going to say on the public airways. Now I'm not willing to put people in harm's way for a an ill thought out strategy, which we know from the get-go is fatally flawed. Now this gets to the question: is that then how do you do it? I mean, obviously, a presidential commission would be great. Clinton's not going to do it; he's terrified of taking this issue on.
 
 [01:55:41] Art Bell:  
 I agree.
