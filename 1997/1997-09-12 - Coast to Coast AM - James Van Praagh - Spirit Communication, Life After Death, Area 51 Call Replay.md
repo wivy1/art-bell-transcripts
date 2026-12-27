@@ -888,10 +888,16 @@ Have you heard of people who have?
 No, I haven't. But I must say, you like attracts like. I'd have to know what these people's backgrounds were before they went passed over, and also what their conditions were when they died, and what their makeup was.
 
 [01:08:21] Art Bell:  
-All right, here's another one for you.
+All right, here's another one for you. Uh, please-
 
 [01:08:24] James Van Praagh:  
-Please. I just also mentioned that my book Talking to Heaven. I just want to put that in there because people were asking me. Where it in? Yeah, October 27th it comes out, and that's how people can contact me in the book, and they have my website and my address, and I'm answering all these questions on suicide and AIDS and Alzheimer's and life extension machines, and also how to become a medium, how to deal with grief, the process of grief, how one goes through the process, the various steps.
+Can I just also mention that my book Talking to Heaven, I just want to put that in there because people were asking me.
+
+[01:08:29] Art Bell:  
+Put it in.
+
+[01:08:30] James Van Praagh:  
+Yeah, October 27th it comes out, and that's how people can contact me in the book, and they have my website and my address, and I'm answering all these questions on suicide and AIDS and Alzheimer's and life extension machines, and also how to become a medium, how to deal with grief, the process of grief, how one goes through the process, the various steps.
 
 [01:08:47] Art Bell:  
 All of that in your book?

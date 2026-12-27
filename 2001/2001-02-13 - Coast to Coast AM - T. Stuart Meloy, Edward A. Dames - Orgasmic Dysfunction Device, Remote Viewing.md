@@ -236,7 +236,19 @@ And the net effect of that is that you can stimulate the chest wall or stimulate
 Mm-hmm.
 
 [00:15:45] T. Stuart Meloy:  
-Gone through that. What you do is you turn off the power and you ask them what they felt, and it gives you information about where to move the electrode next. I mean, precise, of course. They're telling you you're getting colder instead of warmer. Sure, no pun intended. And in this case, we were getting farther and farther down her leg and farther and farther down her spine. And she exclaimed again. And we cut the power. And I asked her, you know, what was the matter? And there was a pause, and then she said, "You're going to have to teach my husband how to do that." And that kind of brought the procedure to a halt for a few moments while I tried to ascertain exactly what she was telling me.
+And so we'd gone through that. What you do is you turn off the power and you ask them what they felt, and it gives you information about where to move the electrode next. I mean-
+
+[00:15:54] Art Bell:  
+Preci- of course.
+
+[00:15:55] T. Stuart Meloy:  
+They're telling you you're getting colder instead of warmer.
+
+[00:15:57] Art Bell:  
+Sure.
+
+[00:15:58] T. Stuart Meloy:  
+No pun intended. And in this case, we were getting farther and farther down her leg and farther and farther down her spine. And she exclaimed again. And we cut the power. And I asked her, you know, what was the matter? And there was a pause, and then she said, "You're going to have to teach my husband how to do that." And that kind of brought the procedure to a halt for a few moments while I tried to ascertain exactly what she was telling me.
 
 [00:16:28] Art Bell:  
 Uh huh.
@@ -1868,10 +1880,22 @@ Okay, all right, we'll leave it there.
 Now had I never been exposed to those projects and bleeps on them, if I were only to remote view them, then I could talk to you about them.
 
 [02:39:23] Art Bell:  
-Is that a project you could take on from a remote viewing perspective only, or would not
+Is that a project you could take on from a remote viewing perspective only, or would-
 
 [02:39:28] Ed Dames:  
-Me? Some of my students, some of my students could do it and then talk to you. They could do it because I would have plausible denial. My students could remote view the target and talk to you and say they got this for remote viewing.
+Not me.
+
+[02:39:29] Art Bell:  
+Not you.
+
+[02:39:29] Ed Dames:  
+Some of my students-
+
+[02:39:30] Art Bell:  
+Yeah.
+
+[02:39:30] Ed Dames:  
+Some of my students could do it and then talk to you. They could do it because I would have plausible denial. My students could remote view the target and talk to you and say they got this for remote viewing.
 
 [02:39:43] Art Bell:  
 Can I give you a remote viewing target? I would really love to have you go after.
@@ -1994,7 +2018,7 @@ Oh, I get the picture very well.
 But I have not studied it. All I know is that it does appear. There does appear to be a reality there, but I have not studied it. I'm not sure I'll get around to it in my life, but yes, something.
 
 [02:51:08] Art Bell:  
-I had Colm Kelleher on from the National Institute for Discovery Science, and he's
+I had Colm Kelleher on from the National Institute for Discovery Science, and he said-
 
 [02:51:14] Ed Dames:  
 A brilliant man.

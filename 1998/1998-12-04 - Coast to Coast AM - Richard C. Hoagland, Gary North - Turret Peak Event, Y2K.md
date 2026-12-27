@@ -165,10 +165,16 @@ Turret Mountain, like a tank turret.
 Turret.
 
 [00:11:58] Richard C. Hoagland:  
-T-U-R-R-E T-T.
+T-U-R-R-E-T-T.
 
 [00:12:00] Art Bell:  
-Okay, Turret Mountain, right?
+Okay, Turret Mountain.
+
+[00:12:01] Richard C. Hoagland:  
+Turret Mountain.
+
+[00:12:01] Art Bell:  
+Right?
 
 [00:12:02] Richard C. Hoagland:  
 There has been reports via fax and email from various correspondents, including people talking to Peter Gersten, who's been doing a yeoman service in this.

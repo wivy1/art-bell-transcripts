@@ -1247,7 +1247,13 @@ In other words, that we can do this, and we can do it through the existing struc
 Misdirected. I do not have a website at the present time, but in February, I will have State of Art, pardon the pun, website on the internet, of course, and it will have some really interesting new things. But until then, I would like to compile a mailing list. I would like all your listeners out there who have email addresses who are online to email me, and they can reach me at UFO Lawyer Number One. In other words, just the way it sounds, UFO Lawyer L A W Y E R with the number one at apocent AOL dot com. So I can compile a mailing list of the people who, as Dr. Mitchell said, want to force the issue.
 
 [02:52:21] Art Bell:  
-UFO Lawyer Number One. UFO Lawyer One at AOL dot com.
+UFO Lawyer
+
+[02:52:22] Peter Gersten:  
+Yeah.
+
+[02:52:23] Art Bell:  
+Number One. UFO Lawyer One at AOL dot com.
 
 [02:52:26] Peter Gersten:  
 That's it.

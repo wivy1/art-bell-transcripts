@@ -704,13 +704,13 @@ We think we can control the San Andreas by putting in steel beams, steel reinfor
 Girders,
 
 [00:39:31] Jim Berkland:  
-Yeah, just like you know, stitches, but stitches in the San Andreas. Well, of course, the earth would just bypass those stitches quite easily. Yes,
+Yeah, just like you know, stitches, but stitches in the San Andreas. Well, of course, the earth would just bypass those stitches quite easily.
 
 [00:39:39] Art Bell:  
-Yes. The forces were they really serious about
+Yes. Yes. The forces, uh, are- were they really serious about that?
 
 [00:39:42] Jim Berkland:  
-That? The stitches, yes, they were serious about that one.
+The stitches, yes, they were serious about that one.
 
 [00:39:45] Art Bell:  
 Was there any reason to believe that any anything like that could actually be done?
@@ -1776,10 +1776,10 @@ Uh huh. So then, other seismically active areas in the world should also look to
 All right.
 
 [01:48:34] Jim Berkland:  
-The ground may tilt if you're near a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping 30 times faster than it was for the previous 30 years. Yeah,
+The ground may tilt if you're near a fault that's been known to creep. It may suddenly increase its creep rate as the Hayward Fault has been known to do. Now since Christmas time, it's been creeping 30 times faster than it was for the previous 30 years.
 
 [01:48:47] Art Bell:  
-I heard that. And here's the perfect place for this fax, Jim, Art. My house sits actually directly on the Hayward Fault. I was wondering if you could ask Mr. Berkland if he thinks any movement might occur on this particular fault. Thanks, Mark, KSFO, San Francisco.
+Yeah, I heard that. And here's the perfect place for this fax, Jim. Art, my house sits actually directly on the Hayward Fault. I was wondering if you could ask Mr. Berkland if he thinks any movement might occur on this particular fault. Thanks, Mark, KSFO, San Francisco.
 
 [01:49:05] Jim Berkland:  
 If I were there, the chief movement would be me getting out.
@@ -3363,7 +3363,13 @@ Yeah.
 And we were going to do that with nuclear devices. What would you say of such a plan?
 
 [03:04:53] Jim Berkland:  
-Well, I think we've had enough nuclear. I think we're trying to keep up with the Russians. They were going to change the course of several of their north-flowing streams to bring them to the south, where they'd do some good with nuclear blasts.
+Well, I think we've had enough nuclear. I think we're trying to keep up with the Russians. They were going to change the course of several of their north-flowing streams to bring them to the south, where they'd do some good
+
+[03:05:02] Art Bell:  
+Yeah.
+
+[03:05:02] Jim Berkland:  
+with nuclear blasts.
 
 [03:05:03] Art Bell:  
 Right.
@@ -3421,16 +3427,16 @@ And I called it the World Series earthquake.
 And one week later, I was called in to talk to the boss, and they wanted to fire me. I was suspended for two and a half months for supposedly panicking the public. And I was doing my best to lay facts out. It's like, well, we know this hurricane is coming, but we don't dare tell anybody because it might excite
 
 [03:06:53] Caller 21 (Ann):  
-Okay, you know, I respect, you know, very much. I respect everyone from every walk of life, geologists, seismologists, or whatever. But, you know, the point you made about scaremongering, you know, that's the thing that worries me. This lady who called in who wanted to travel to,
+Okay, you know, I respect, you know, very much. I respect everyone from every walk of life, geologists, seismologists, or whatever. But, you know, the point you made about scaremongering, you know, that's the thing that worries me. This lady who called in who wanted to travel to, um-
 
 [03:07:09] Art Bell:  
-San Jose,
+San Jose.
 
 [03:07:10] Caller 21 (Ann):  
-No
+Up north to San Jose.
 
-[03:07:11] Jim Berkland:  
-Problem.
+[03:07:10] Jim Berkland:  
+Yeah. No problem.
 
 [03:07:12] Caller 21 (Ann):  
 Fourth of July, and now she's concerned about traveling.

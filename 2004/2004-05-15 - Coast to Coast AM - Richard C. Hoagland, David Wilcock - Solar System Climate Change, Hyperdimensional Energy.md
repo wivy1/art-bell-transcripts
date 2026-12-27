@@ -1337,10 +1337,28 @@ Statue of Liberty. Yeah. If you imagine that we have lines going from the North 
 I knew it was magnificent,
 
 [01:57:31] Richard C. Hoagland:  
-The biggest party ever thrown. But it was the wrong date. The millennium, as we know, was 2000 to 2001, not 1999 to 2000. And no wiggling the figures can make a fact wrong or right. The numbers are the numbers. So I kept asking myself, "why do they want to have this huge planetary party on the wrong night, a year ahead of when it should be taken care of?" It turned out very simply that that was the night for the only time. Get this, David, in galactic history, when Sirius crossed the meridian, the ancient Giza meridian, precisely at midnight. Huh. From then on, it is to the east of the meridian, and it was to the west before. So that was like a dividing line.
+The biggest party ever thrown. But it was the wrong date. The millennium, as we know, was 2000 to 2001, not 1999 to 2000. And no wiggling the figures can make a fact wrong or right. The numbers are the numbers. So I kept asking myself, "why do they want to have this huge planetary party on the wrong night, a year ahead of when it should be taken care of?" It turned out very simply that that was the night for the only time. Get this, David, in galactic history, when Sirius crossed the meridian, the ancient Giza meridian, precisely at midnight.
+
+[01:58:10] David Wilcock:  
+Uh-huh.
+
+[01:58:11] Richard C. Hoagland:  
+From then on, it is to the east of the meridian,
+
+[01:58:15] Art Bell:  
+Yeah.
+
+[01:58:16] Richard C. Hoagland:  
+and it was to the west before. So that was like a dividing line.
 
 [01:58:19] Art Bell:  
-I know this has great meaning for you, Richard.
+I know this has
+
+[01:58:19] Richard C. Hoagland:  
+Now-
+
+[01:58:19] Art Bell:  
+great meaning for you, Richard, but I'm-
 
 [01:58:21] Richard C. Hoagland:  
 Wait, wait, wait, wait, wait. We're not getting to the good stuff yet. If you look at that line where it is in the sky, you extend that line like a celestial meridian out into space, so it goes through you know where Sirius is in the sky. If you track 12 degrees to the east, one degree per year, which is how Sirius will move relation to the Earth and relation to the galactic center. When that alignment occurs at midnight in 2012, that will be the winter solstice and D-Day will have arrived. In other words, that ceremony marked the beginning of a 12-year clock, the final countdown to something happening in 2012 by these guys led by Zahi, who know something that they are not wanting the rest of us to figure out.
