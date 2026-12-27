@@ -584,7 +584,13 @@ And while he was away on business in February of this year. They - it was freezi
 Sure.
 
 [00:43:37] Dave Oester:  
-And the little girl just vanished. Oh. And she, this woman who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
+And the little girl just vanished.
+
+[00:43:40] Art Bell:  
+Oh.
+
+[00:43:41] Dave Oester:  
+And she, this woman who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
 
 And then a little while later, she was in the bedroom doing some work, and she heard this little girl crying again. So she ran back out to the banister, the stairs, and looked down, and there was a little girl. This time, she walked down the stairs, walked up to the girl, and she put her hands out to give her a hug. But she was crying, and her hands went right to her, and she vanished instantly.
 
@@ -607,10 +613,22 @@ All right, let's try this attack. You said generally you don't - do not exorcise
 That's correct.
 
 [00:45:24] Art Bell:  
-In your description of ghosts in the first place, you describe them as confused, misdirected, or on a mission, but not necessarily pleased about being earthbound and not having gone on to the light or whatever comes next. Mm-hmm. Would not an exorcism be a compassionate thing to do? In other words, when you exorcise a ghost, don't you send it off on the right path?
+In your description of ghosts in the first place, you describe them as confused, misdirected, or on a mission, but not necessarily pleased about being earthbound and not having gone on to the light or whatever comes next.
+
+[00:45:38] Dave Oester:  
+Mm-hmm.
+
+[00:45:39] Art Bell:  
+Would not an exorcism be a compassionate thing to do? In other words, when you exorcise a ghost, don't you send it off on the right path?
 
 [00:45:49] Dave Oester:  
-Not if it doesn't want to go. You know, the belief systems of ghosts and the belief systems of we humans are can be quite a bit different. You know, if someone lived, let's say they were a Chinese and they practiced the Buddhist or the Hindu belief system, and they died, practicing some type of a Christian exorcism isn't going to make any difference to them because they don't accept that. Huh? You know, they leave when they want to leave. It's been our experience that a lot of times these that when they're ready to go, they're ready to go, and just by talking to them, they'll leave.
+Not if it doesn't want to go. You know, the belief systems of ghosts and the belief systems of we humans are can be quite a bit different. You know, if someone lived, let's say they were a Chinese and they practiced the Buddhist or the Hindu belief system, and they died, practicing some type of a Christian exorcism isn't going to make any difference to them because they don't accept that.
+
+[00:46:18] Art Bell:  
+Huh?
+
+[00:46:19] Dave Oester:  
+You know, they leave when they want to leave. It's been our experience that a lot of times these that when they're ready to go, they're ready to go, and just by talking to them, they'll leave.
 
 [00:46:30] Art Bell:  
 Well, what about the famous old movie, The Exorcist? Based, by the way, I understand on a true story from St. Louis, or the St. Louis area, and there, of course, it became possession. Have you ever seen an entity move into, or have you investigated a case of possession?

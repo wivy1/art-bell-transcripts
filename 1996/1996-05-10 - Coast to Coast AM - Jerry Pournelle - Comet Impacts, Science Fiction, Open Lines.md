@@ -3464,16 +3464,22 @@ There's a lot of infighting.
 Mm-hmm. Yeah, I think a lot of the conservatives are just scared to death to even touch the issue of gun control because the conservative voters typically don't speak that loud, so they don't know if they're going to be backed up if they do it or not.
 
 [03:05:48] Art Bell:  
-It's true. No, it's true. Mm-hmm. A lot can change. Look, the election is not until November. In politics, that's a lifetime.
+It's true. No, it's true.
+
+[03:05:52] Caller 49:  
+Mm-hmm. And I mean, even-
+
+[03:05:53] Art Bell:  
+A lot can change. Look, the election is not until November. In politics, that's a lifetime.
 
 [03:05:59] Caller 49:  
 Oh yes.
 
 [03:06:01] Art Bell:  
-So
+So-
 
 [03:06:01] Caller 49:  
-Even you said it yourself. You said you're sick of politicians.
+But I mean, even you said it yourself. You said you're sick of politicians.
 
 [03:06:03] Art Bell:  
 I'm sick of the whole thing right now. I'm just not engaged, and I think I'm not unusual. I think most of the American public is either fed up or simply not engaged, not even interested.

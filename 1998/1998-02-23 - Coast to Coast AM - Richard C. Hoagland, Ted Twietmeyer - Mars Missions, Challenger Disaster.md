@@ -542,7 +542,13 @@ Right.
 If we got really crisp new images from Surveyor in morning light, then people like Mark Carlotto, with today's imaging algorithms and computer 3D modeling, could put those two sets of data together, and give us an astonishing, incredibly rigorous scientific 3D view of the whole landscape, all the geometry, all the structures, and compare and test all the things we suspect from the one lighting angle that we got. Even though we have two separate pictures at two different angles above the horizon.
 
 [00:32:32] Art Bell:  
-Now bear in mind, everybody. Dan Goldin promised that we would image Cydonia at every single opportunity. He's playing the politician. He's understanding the American people want to know what the hell this is at Cydonia. They want to know, and he's caved to that degree that he made a promise that we would image at every available opportunity. Well, the best opportunity is right in front of us. Yep. And what's on that website?
+Now bear in mind, everybody. Dan Goldin promised that we would image Cydonia at every single opportunity. He's playing the politician. He's understanding the American people want to know what the hell this is at Cydonia. They want to know, and he's caved to that degree that he made a promise that we would image at every available opportunity. Well, the best opportunity is right in front of us.
+
+[00:32:55] Richard C. Hoagland:  
+Yep.
+
+[00:32:55] Art Bell:  
+And what's on that website?
 
 [00:32:56] Richard C. Hoagland:  
 Malin continues. The Mars Orbiter Camera has been imaging the planet each orbit shortly after passing through the atmosphere, as I described before. To image, the spacecraft rotates and sweeps the camera field of view across the planet. After using relatively long rollouts, 25 minutes, to acquire pictures of the southern hemisphere earlier in January, by month's end the rollouts had been shortened to six minutes, owing to spacecraft power limitations. Only images between 10 degrees north and 7 degrees south can be taken at present. Continued power conservation and increasing spacecraft team workload associated with the shorter orbits may require turning the camera off soon.
@@ -551,7 +557,7 @@ Malin continues. The Mars Orbiter Camera has been imaging the planet each orbit 
 Turning the camera off.
 
 [00:33:51] Richard C. Hoagland:  
-Yeah. In other words,
+Yeah. In other words, just before we get to Cydonia.
 
 [00:33:52] Art Bell:  
 They're going to get over Cydonia and they're going to turn. They're going. He's ordered the camera. He's going to order the camera to be turned off.

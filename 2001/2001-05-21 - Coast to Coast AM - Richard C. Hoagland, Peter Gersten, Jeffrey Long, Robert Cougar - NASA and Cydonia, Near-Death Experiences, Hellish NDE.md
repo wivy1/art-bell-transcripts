@@ -1999,7 +1999,13 @@ Yes.
 Really, because I mean, what I was thinking is, you know, at the minimum, if I can use put some solar panels up to power my AC throughout the day, you know, which probably draws the most power of anything in my house throughout the day. Living in Arizona, I mean, it's been 107 degrees already anyway.
 
 [02:43:42] Art Bell:  
-Right, an air conditioner in an in the areas where we live, you're going to need an awful lot of power, an awful lot of current for that. Mm-hmm. And it may or may not be a proper application. Using a swamp cooler, I think you'd get away with it.
+Right, an air conditioner in an in the areas where we live, you're going to need an awful lot of power, an awful lot of current for that.
+
+[02:43:49] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:43:50] Art Bell:  
+And it may or may not be a proper application. Using a swamp cooler, I think you'd get away with it.
 
 [02:43:55] Caller 7 (Jonathan):  
 Yeah.
@@ -2011,7 +2017,19 @@ You're going to need an awful lot of power for a full, you know, like 4 or 5 ton
 Yeah, but at least you could at least help it.
 
 [02:44:03] Art Bell:  
-You can aug. What you can do is you can augment the power going to your house so that it will use the power first from your solar panels or whatever you've got.
+You can aug-
+
+[02:44:04] Caller 7 (Jonathan):  
+You know?
+
+[02:44:04] Art Bell:  
+What you can do is you can augment the power-
+
+[02:44:08] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:44:08] Art Bell:  
+Going to your house so that it will use the power first from your solar panels or whatever you've got.
 
 [02:44:14] Caller 7 (Jonathan):  
 Yeah.

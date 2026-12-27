@@ -702,7 +702,19 @@ That would change a great deal. In fact, in the world of smoking, that did chang
 Yep, it is. It is. And so the whole question is becomes how much national courage and national will do we really have?
 
 [01:57:24] Art Bell:  
-Not that much. Not that much. You know, cigarettes. Wow, it was a pretty easy target. You know, revenue. We all think it's bad, so slam tax on it, and it did work. Yep. But that was that. That's an easy target compared to oil.
+Not that much.
+
+[01:57:26] Peter Ward:  
+Hm?
+
+[01:57:26] Art Bell:  
+Not that much. You know, cigarettes. Wow, it was a pretty easy target. You know, revenue. We all think it's bad, so slam tax on it, and it did work.
+
+[01:57:36] Peter Ward:  
+Yep.
+
+[01:57:37] Art Bell:  
+But that was that. That's an easy target compared to oil.
 
 [01:57:40] Peter Ward:  
 Yep.
