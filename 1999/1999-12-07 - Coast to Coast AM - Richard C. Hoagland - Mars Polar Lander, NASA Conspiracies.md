@@ -1493,25 +1493,37 @@ Yes, yes, Richard. I have a fantastic theory. Let me tell you about what I think
 No, no! I'm not laughing. I'm laughing with you because Mike Bara and I were discussing this outrageous idea.
 
 [01:57:50] Caller 3 (Bill):  
-And while they were sending the signal to MCO, NASA was following the South Poles, so relaying the there the fake signal to the Mars. What was the there?
+And while they were sending the signal to MCO, NASA was following the South Poles, so relaying the there the fake signal to the Mars Global Surveyor.
 
 [01:58:00] Richard C. Hoagland:  
-Technically, it is not at all impossible.
+Technically, it is not at all impossible. All right? The key thing here is who in their right mind designs a mission like Mars Observer was designed back in '93?
 
-[01:58:03] Caller 3 (Bill):  
-All right.
+[01:58:11] Caller 3 (Bill):  
+Yes.
 
-[01:58:03] Richard C. Hoagland:  
-The key thing here is who in their right mind designs a mission like Mars Observer was designed back in '93? Yes. Where you turn off the signal and can't follow for any engineering the flight all the way to the surface.
+[01:58:12] Richard C. Hoagland:  
+Where you turn off the signal and can't follow for any engineering the flight all the way to the surface.
 
 [01:58:18] Caller 3 (Bill):  
 Yes.
 
 [01:58:19] Richard C. Hoagland:  
-There's nothing to analyze. When Dan Goldin says we're going to go back now and analyze this, he's whistling up whatever because there's nothing to analyze.
+There's nothing to analyze.
+
+[01:58:19] Caller 3 (Bill):  
+Unless the bad guys-
+
+[01:58:21] Richard C. Hoagland:  
+When Dan Goldin-
+
+[01:58:21] Caller 3 (Bill):  
+Unless the bad-
+
+[01:58:22] Richard C. Hoagland:  
+says we're going to go back now and analyze this, he's whistling up whatever because there's nothing to analyze.
 
 [01:58:26] Caller 3 (Bill):  
-What do you think of the possibility that MPO, the polar lander, flew over Cydonia, got real close. Had pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close ups of the fort and everything.
+What do you think of the possibility that MPO, the polar lander, flew over Cydonia, got real close-up pictures of the fort, et cetera, et cetera. Landed relatively near Cydonia, sent back the signal via Mars Climate Orbiter, and the bad guys got real super duper close ups of the fort and everything.
 
 [01:58:42] Richard C. Hoagland:  
 Technically, it is feasible. Whether it happened, I mean, I have no way of knowing. But technically, what you are describing could have been done.

@@ -3386,22 +3386,34 @@ I saw one in 1982.
 Well, then you are a constituent of Peter Gersten’s and CAUS.
 
 [03:20:35] Caller 13 (Mike):  
-This was strange. It was at a carnival, on a golf course in New York State.
+This was strange. It was at a carnival, on a golf course in New York State. And, uh-
 
 [03:20:41] Art Bell:  
 It was as good a place as any, I guess.
 
 [03:20:43] Caller 13 (Mike):  
-Yeah, it came over a. Well, it kind of like hovered, over a patch of trees, and it stopped right above me and three other people. We just looked up at it for I don't know how long, but. Yep. It just, I mean, kind of grew small.
+Yeah, it came over a- Well, it kind of like hovered over a patch of trees, and it stopped right above me and three other people. And we just-
+
+[03:20:53] Art Bell:  
+Mm-hmm.
+
+[03:20:54] Caller 13 (Mike):  
+looked up at it for, well, I don't know how long, but-
+
+[03:20:57] Art Bell:  
+Yep.
+
+[03:20:58] Caller 13 (Mike):  
+It just, I mean, kind of grew small.
 
 [03:21:01] Art Bell:  
 Oh, you heard probably Peter Gersten, didn't you?
 
 [03:21:05] Caller 13 (Mike):  
-Earlier, yes.
+Earlier, yeah.
 
 [03:21:07] Art Bell:  
-You know the guy going to court about the black triangles.
+You know the guy going to court about the black triangles?
 
 [03:21:09] Caller 13 (Mike):  
 Yeah.

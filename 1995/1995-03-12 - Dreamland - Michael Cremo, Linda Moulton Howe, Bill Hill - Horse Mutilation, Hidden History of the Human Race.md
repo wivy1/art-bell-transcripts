@@ -482,7 +482,13 @@ Right. And this is- I think we really have to pay this attention to the evidence
 
 So let's look at some discoveries that were made by some California gold miners back in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
 
-Now, my question is, why don't we hear about these anymore? Why aren't they on display in the museums? That's right. They were suppressed. The evidence was suppressed. There was a very powerful anthropologist named William H. Holmes in Washington, D.C., at the Smithsonian Institution, that institution that's still there on the Mall in Washington, D.C. And, and here's what-
+Now, my question is, why don't we hear about these anymore? Why aren't they on display in the museums?
+
+[00:45:23] Art Bell:  
+That's right.
+
+[00:45:24] Michael Cremo:  
+They were suppressed. The evidence was suppressed. There was a very powerful anthropologist named William H. Holmes in Washington, D.C., at the Smithsonian Institution, that institution that's still there on the Mall in Washington, D.C. And, and here's what-
 
 [00:45:39] Art Bell:  
 And, and I might add, Michael, in the business, in my view, of distorting or trying to- even recent history, with respect to World War II, but that's another story.
