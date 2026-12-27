@@ -1686,7 +1686,7 @@ I mean, this guy has a good point.
 Who's going to be the work ready force?
 
 [02:28:46] Art Bell:  
-Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace six out of ten people. 10 people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
+Yeah, I've got a good question, Howard. Let me frame it this way. I've got a really good friend right now that works for a network. Well, his network's being absorbed by another network, and this other network is going to begin to use computers. And in doing so, they're going to replace 6 out of 10 people. 10 people were doing the job. Now computers are going to do it, and there's only going to be four people. And you know what? Those four people are going to be mostly sitting watching computers.
 
 [02:29:11] Caller 3 (Bob):  
 Are we going to have any jobs?

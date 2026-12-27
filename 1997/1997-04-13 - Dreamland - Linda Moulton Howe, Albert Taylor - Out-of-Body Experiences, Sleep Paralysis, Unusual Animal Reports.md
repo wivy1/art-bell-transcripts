@@ -787,7 +787,7 @@ About once a week.
 Once a week?
 
 [01:16:45] Albert Taylor:  
-Yeah. Yeah, about once a week. If and that's without trying. It just happens to me once a week. Now, if I wanted to try it, I'm about my average is about eight out of ten times
+Yeah. Yeah, about once a week. If and that's without trying. It just happens to me once a week. Now, if I wanted to try it, I'm about my average is about 8 out of 10 times
 
 [01:16:55] Art Bell:  
 All right.

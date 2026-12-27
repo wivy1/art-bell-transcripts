@@ -1331,7 +1331,7 @@ Do they? All right, then here's a good question: Do the researchers come to simi
 They all agree on the reality of the phenomenon, and by and large, they do agree on its origin. I think most of Puerto Rican researchers believe that it's an extraterrestrial phenomenon, and some way related to the strong presence of allegedly alien beings on the island. As I said, you could just you could write an entire book.
 
 [01:55:01] Art Bell:  
-Well, you know, again, Scott, people used to you know scoff a lot at the sort of thing, but here we have a survey done this last weekend by CNN and USA Today that shows that eight out of ten Americans believe the U.S. government is hiding information about contact with aliens. That's eight out of ten. That's a higher percentage than support abortion, for example. As a matter of fact, eight out of ten is rarely taken as agreement. Well, I think we had it in the Gulf War, maybe. But Americans rarely agree to that percentage on anything. So I thought that was amazing. Wildcard line, you're on the air with Scott Corrales.
+Well, you know, again, Scott, people used to you know scoff a lot at the sort of thing, but here we have a survey done this last weekend by CNN and USA Today that shows that 8 out of 10 Americans believe the U.S. government is hiding information about contact with aliens. That's eight out of ten. That's a higher percentage than support abortion, for example. As a matter of fact, eight out of ten is rarely taken as agreement. Well, I think we had it in the Gulf War, maybe. But Americans rarely agree to that percentage on anything. So I thought that was amazing. Wildcard line, you're on the air with Scott Corrales.
 
 [01:55:42] Caller 11:  
 Hi.

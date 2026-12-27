@@ -2087,7 +2087,7 @@ But anyways, I was wanting to tell you and your audience, I guess I'm part of it
 Yes.
 
 [02:06:49] Caller 41 (Will):  
-That Mount Hood, in the next 30 years, has a one in fifteen chance of erupting.
+That Mount Hood, in the next 30 years, has a 1 in 15 chance of erupting.
 
 [02:06:55] Art Bell:  
 Huh.

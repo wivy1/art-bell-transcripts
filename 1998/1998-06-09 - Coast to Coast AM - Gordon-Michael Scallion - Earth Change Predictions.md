@@ -745,7 +745,7 @@ So people now are saying, you know, wow, you know, I've got to do something. And
 I know it was the NBC piece the other night when they said that the weather appears to be permanently changing, and it's as though for a lot of America, Gordon, they don't believe it until Peter Jennings, Tom Brokaw, or one of the big guys says it. When they say it, then it begins. Then it's true for them.
 
 [01:53:41] Gordon-Michael Scallion:  
-Well, well, it's now. You know, it's not in 10 years or five years.
+Well, well, it's now. You know, it's not in 10 years or 5 years.
 
 [01:53:50] Art Bell:  
 It's now.

@@ -21,7 +21,7 @@ Good evening, everybody. Here he is from Snowflake, Arizona. Actually, the place
 Good evening.
 
 [00:07:42] Art Bell:  
-Good evening. It has been, I don't know, six years, ten years, like forever since we have had an opportunity to talk. So yes, it's really an honor to have you back. And I was serious about scratching out that alleged stuff. What happened to you happened. Period. That's it.
+Good evening. It has been, I don't know, 6 years, 10 years, like forever since we have had an opportunity to talk. So yes, it's really an honor to have you back. And I was serious about scratching out that alleged stuff. What happened to you happened. Period. That's it.
 
 [00:08:00] Travis Walton:  
 Absolutely. I mean, we're at the tipping point. Back in the day, they used to say anybody who believes in such things is a kook. Now we're actually coming to the point where the debunkers and the skeptics are the kooks, because the definition of a kook is someone who believes things that are at odds with known facts and accepted beliefs, and that's them, not us.

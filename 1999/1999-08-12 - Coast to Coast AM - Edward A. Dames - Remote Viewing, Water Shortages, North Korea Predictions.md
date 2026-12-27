@@ -1145,7 +1145,7 @@ Yeah.
 And I'll leave you with a Zappa quote if you'd like: "Evelyn, a broad, having undergone further modification, pondered the significance of short person behavior in pedal depressed, panchromatic resonances, and other highly ambient domains."
 
 [01:30:54] Edward A. Dames:  
-Well, I'm glad that I'm entertaining for you, and I'm glad you're there. But there really are some laws that are passed, and they are, they, there are charters and there are laws that apply to the intelligence agencies, and they are quite real. One of those laws has; those laws have not been passed until the last fifteen years, ten years. Two of those laws are: no CIA agents as journalists and as ministers or representatives of religious organizations, and they mean it. So if you do that as an agent or an agency, you go to jail, and those are very real laws. That was not the case 20 years ago at all. It was carte blanche. Take my word for it.
+Well, I'm glad that I'm entertaining for you, and I'm glad you're there. But there really are some laws that are passed, and they are, they, there are charters and there are laws that apply to the intelligence agencies, and they are quite real. One of those laws has; those laws have not been passed until the last 15 years, 10 years. Two of those laws are: no CIA agents as journalists and as ministers or representatives of religious organizations, and they mean it. So if you do that as an agent or an agency, you go to jail, and those are very real laws. That was not the case 20 years ago at all. It was carte blanche. Take my word for it.
 
 [01:31:37] Art Bell:  
 What my guest the other night said too. First-time caller line, you're on the air with Major Ed Dames. Hi.

@@ -331,7 +331,7 @@ Okay. So then, to sum up, other than that great excitement, and of course the Wo
 That's right. That is correct. And some people think that's you know significant. They think, well, you know, you guys have had plenty of time to do this.
 
 [00:32:13] Art Bell:  
-After all, even you were one of them. I remember you telling me, and I'm sure you remember it. You said if we don't get a signal, and I forget what it was, the next five years, ten years, something like that, we're going to have to start thinking there may not be one to get.
+After all, even you were one of them. I remember you telling me, and I'm sure you remember it. You said if we don't get a signal, and I forget what it was, the next 5 years, 10 years, something like that, we're going to have to start thinking there may not be one to get.
 
 [00:32:29] Seth Shostak:  
 Well, I don't quite remember that that way, Art.

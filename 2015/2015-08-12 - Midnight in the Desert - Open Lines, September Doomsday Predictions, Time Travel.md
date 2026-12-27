@@ -2507,7 +2507,7 @@ Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it'
 Yeah. I would love to get a call from Greece. I mean, have you been there? How bad is it really getting in Greece? Can you tell?
 
 [02:01:50] Caller 22 (Nicholas):  
-I've not been to Greece, but one of the big problems is not really. I don't think it's reported over your end. Is all the immigrants coming over in the boats from Turkey? There's the island of Kos. I think one in ten people is a you know an asylum seeker, and they had riots there yesterday.
+I've not been to Greece, but one of the big problems is not really. I don't think it's reported over your end. Is all the immigrants coming over in the boats from Turkey? There's the island of Kos. I think 1 in 10 people is a you know an asylum seeker, and they had riots there yesterday.
 
 [02:02:05] Art Bell:  
 My God!

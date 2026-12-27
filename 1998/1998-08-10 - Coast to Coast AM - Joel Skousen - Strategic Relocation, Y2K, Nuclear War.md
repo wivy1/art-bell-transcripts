@@ -824,7 +824,7 @@ If you're getting 300 rads an hour, you're a dead person real quick.
 That's right. You know, death occurs from slowly from 3 to 500, and very rapidly from 500 to 1,000, and over 1,000 just a few.
 
 [01:07:16] Art Bell:  
-Yeah, but use that per hour. I mean, if you're sitting in 300 rads for say six hours, or 12 hours, or 24, one day,
+Yeah, but use that per hour. I mean, if you're sitting in 300 rads for say 6 hours, or 12 hours, or 24, one day,
 
 [01:07:25] Joel Skousen:  
 You'll be dead.

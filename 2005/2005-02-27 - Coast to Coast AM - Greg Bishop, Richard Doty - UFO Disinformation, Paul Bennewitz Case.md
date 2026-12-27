@@ -785,7 +785,7 @@ Right, you might want to check. It's pretty late news.
 But anyway, he must be a real Jekyll and Hyde because all these church members thought he's a great guy. I know one personally, and he was on TV tonight.
 
 [00:41:55] Art Bell:  
-Oh, you always hear that about serial killers. Why he was next door, he was an okay guy. Oh, he was very quiet, and he always held the door for me when I came through, and he always had a smile on his face. And you know, he worked with the Cub Scouts. I mean, just the nicest guy in the world. And of course, he murdered six people, 13 people, whatever. I'm speaking more generically now. You're on the air, Coast to Coast AM with Art Bell. Good morning.
+Oh, you always hear that about serial killers. Why he was next door, he was an okay guy. Oh, he was very quiet, and he always held the door for me when I came through, and he always had a smile on his face. And you know, he worked with the Cub Scouts. I mean, just the nicest guy in the world. And of course, he murdered 6 people, 13 people, whatever. I'm speaking more generically now. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [00:42:30] Caller 17:  
 Good morning, Mr. Bell.

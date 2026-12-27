@@ -1220,7 +1220,7 @@ Well, you have to relive everything.
 Exactly.
 
 [01:12:31] James Van Praagh:  
-And it's amplified ten times, twenty times stronger of every thought you had of someone.
+And it's amplified 10 times, 20 times stronger of every thought you had of someone.
 
 [01:12:36] Art Bell:  
 So in other words, it's a torture chamber.

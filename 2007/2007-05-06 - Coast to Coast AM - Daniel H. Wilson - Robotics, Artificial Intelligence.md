@@ -976,7 +976,7 @@ Well, I think a lot of the law enforcement software. Well, first of all, if you 
 That's a good point.
 
 [01:38:05] Daniel H. Wilson:  
-Yes. The thing there is, you probably just want to put on a mustache or some other type of less conspicuous. And this is why you know the computer. The thing is, if you're doing face recognition and you know that the person you're looking at is one out of ten people, let's say, you got it, or maybe it's nobody. So you got like a one in eleven chance of getting it right. That's you know, you can do really well.
+Yes. The thing there is, you probably just want to put on a mustache or some other type of less conspicuous. And this is why you know the computer. The thing is, if you're doing face recognition and you know that the person you're looking at is 1 out of 10 people, let's say, you got it, or maybe it's nobody. So you got like a 1 in 11 chance of getting it right. That's you know, you can do really well.
 
 [01:38:31] Art Bell:  
 By the way, I read a story, professor, earlier tonight. The English are now combining lip reading software with facial recognition software.

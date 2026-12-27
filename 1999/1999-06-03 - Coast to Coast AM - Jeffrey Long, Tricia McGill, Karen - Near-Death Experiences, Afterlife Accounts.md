@@ -2231,13 +2231,13 @@ Yeah, great. Hey, what about people that- see, I've had a near death. I've been 
 Oh, good, good, good, good, good question. Thank you. Yes, remember, doctors, there's a great percentage of people who come back from near death, and say they remember absolutely nothing. It was good night, Charlie Brown. No memories, no dreams, nothing, blackness, and then they're back.
 
 [01:59:10] Jeffrey Long:  
-Art, you are absolutely right. It's about 70% or seven out of ten people that come very, very close to death, will not have a near-death experience that they remember. And Gary, it sounds like you're one of those. You're actually in the majority. You're among those people that really didn't remember anything. Gary, I have a question for you, though.
+Art, you are absolutely right. It's about 70% or 7 out of 10 people that come very, very close to death, will not have a near-death experience that they remember. And Gary, it sounds like you're one of those. You're actually in the majority. You're among those people that really didn't remember anything. Gary, I have a question for you, though.
 
 [01:59:28] Art Bell:  
 Well, Gary's not here to answer it. So his question was simply, how do you explain that?
 
 [01:59:36] Jeffrey Long:  
-You know, I really wish I had a good answer for that. There's a lot of mystery that we're faced with near-death experience research, and that's one of them. I don't really, and Tricia doesn't really know why seven out of ten people that come close to death don't have a near-death experience. And, Art, we were talking earlier about that. Possibly it's because they may have actually had an experience, but don't remember it. And probably the best indication whether they've had a near-death experience that they remember, or a near-death experience that they don't remember, is what happens for the rest of their life. Are they changed? Do they become more loving, more spiritual, more godly? I think anybody that's had that kind of change in their life, whether they remembered or not, has probably had a near-death experience.
+You know, I really wish I had a good answer for that. There's a lot of mystery that we're faced with near-death experience research, and that's one of them. I don't really, and Tricia doesn't really know why 7 out of 10 people that come close to death don't have a near-death experience. And, Art, we were talking earlier about that. Possibly it's because they may have actually had an experience, but don't remember it. And probably the best indication whether they've had a near-death experience that they remember, or a near-death experience that they don't remember, is what happens for the rest of their life. Are they changed? Do they become more loving, more spiritual, more godly? I think anybody that's had that kind of change in their life, whether they remembered or not, has probably had a near-death experience.
 
 [02:00:18] Tricia McGill:  
 Also, may I add one other thing?

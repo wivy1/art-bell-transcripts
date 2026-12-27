@@ -552,7 +552,7 @@ Or you can find what stock to buy. You can also find a way to stop your mental c
 How are the two of you doing in the market?
 
 [00:54:10] Paul H. Smith:  
-Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80% essentially, eight out of ten tries.
+Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80% essentially, 8 out of 10 tries.
 
 [00:54:31] Art Bell:  
 Oh, really?
@@ -600,7 +600,7 @@ In fact, our publisher said if my colleague Jane Katra and I wrote this book cla
 Right.
 
 [00:55:54] Russell Targ:  
-And just two mild mannered scientists were able to get eleven out of twelve hits successfully. So the secret is that this is very easy to do.
+And just two mild mannered scientists were able to get 11 out of 12 hits successfully. So the secret is that this is very easy to do.
 
 [00:56:06] Paul H. Smith:  
 But there's a little more to it, which goes beyond just the remote viewing aspect. You have to know how to pick the stocks, how to pick the targets for the ARV. And so-

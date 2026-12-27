@@ -346,7 +346,7 @@ Yes.
 How many times have you begun to investigate a possible exorcism and then rejected it?
 
 [00:18:34] Malachi Martin:  
-Seven out of ten cases.
+7 out of 10 cases.
 
 [00:18:36] Art Bell:  
 Seven out of ten.

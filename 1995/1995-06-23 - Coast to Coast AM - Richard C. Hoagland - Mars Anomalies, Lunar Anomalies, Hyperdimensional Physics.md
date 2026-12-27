@@ -3145,7 +3145,7 @@ Including a whole range of rather remarkable drugs that have been suddenly appea
 I have been hearing this,
 
 [02:46:12] Richard C. Hoagland:  
-And I've got some people that may be willing to talk to you. And we tried to get one of these into Christopher Reeve. All right, which documentably has helped two people I know who were quadriplegics hurt in sports accidents literally get up and walk when the doctors said they would never walk again, and there appears to be a very strange horror story going on around one of these drugs called Sygen, That if you take it, it will kill you. And my suspicious nature, after eleven years, twelve years doing this, I have developed a suspicious nature, Art, says, does someone not want Superman to get up and walk because he would tell the world how he got up and walked with this drug, and maybe this drug is too valuable and only a few people want to keep it secret?
+And I've got some people that may be willing to talk to you. And we tried to get one of these into Christopher Reeve. All right, which documentably has helped two people I know who were quadriplegics hurt in sports accidents literally get up and walk when the doctors said they would never walk again, and there appears to be a very strange horror story going on around one of these drugs called Sygen, That if you take it, it will kill you. And my suspicious nature, after 11 years, 12 years doing this, I have developed a suspicious nature, Art, says, does someone not want Superman to get up and walk because he would tell the world how he got up and walked with this drug, and maybe this drug is too valuable and only a few people want to keep it secret?
 
 [02:46:53] Art Bell:  
 I've heard about Sygen.

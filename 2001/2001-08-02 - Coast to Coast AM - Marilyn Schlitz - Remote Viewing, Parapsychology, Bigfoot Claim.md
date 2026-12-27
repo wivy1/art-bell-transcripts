@@ -1316,7 +1316,7 @@ Okay.
 And what we found was six direct hits out of ten, which gave us probabilities of about four times in a million that you'd expect these results. So, for example.
 
 [00:52:22] Art Bell:  
-Six out of ten direct hits. Now, yes, as an example, you would draw what?
+6 out of 10 direct hits. Now, yes, as an example, you would draw what?
 
 [00:52:28] Marilyn Schlitz:  
 For example, one day the impression was of a strong depth of field, little blue lights, things shooting up in the air. Wanted to say an airport, then said there were holes in the ground and sort of standing back from the scene. As it turns out, he had the outbound person had randomly selected the Rome International Airport, and he was standing in a field where there were holes in the ground where clandestine diggers had been digging for Roman coins.
@@ -1346,7 +1346,7 @@ Not a complete neophyte.
 No.
 
 [00:53:36] Art Bell:  
-All right. Six out of ten hits. Gee whiz, as you point out, four out of a million, the possibility of that, or if not greater, I would think, that's just astounding.
+All right. 6 out of 10 hits. Gee whiz, as you point out, four out of a million, the possibility of that, or if not greater, I would think, that's just astounding.
 
 [00:53:47] Marilyn Schlitz:  
 We then replicated that study.
@@ -1358,7 +1358,7 @@ You replicated it.
 Yeah, with another, and actually, Hal Puthoff has told me that our experiment happened at exactly the right time in terms of the SRI program because you know there were some doubts and suddenly an independent person had come in and replicated this and published it and you know in a peer-reviewed journal and it gave them a big boost in their program and it was about that time that I got involved as a consultant for the SRI program.
 
 [00:54:19] Art Bell:  
-How were the judges affected? I would assume certainly they were at the very least skeptical, prepared to be fair, but certainly skeptical. How were they affected when they saw six out of ten hits? That would have to affect those who were judging.
+How were the judges affected? I would assume certainly they were at the very least skeptical, prepared to be fair, but certainly skeptical. How were they affected when they saw 6 out of 10 hits? That would have to affect those who were judging.
 
 [00:54:35] Marilyn Schlitz:  
 Yeah, I mean I think that actually I think the judges were fairly open-minded people. I don't think we had recruited anybody who was so skeptical that they wouldn't give us the time. But I think anybody when you see this kind of anomaly happen, and you see it so clearly, it can shake up your worldview. It really can because we aren't taught that these things are possible.

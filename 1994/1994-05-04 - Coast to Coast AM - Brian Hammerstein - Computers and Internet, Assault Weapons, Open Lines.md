@@ -1091,7 +1091,7 @@ Yes.
 You know, I have no idea where, or at least who they ask. Okay. And because I've never been asked on any survey, and I'm definitely against any assault weapon ban or gun control or anything like that. I'm also on the majority or minor minority, I guess. Law enforcement, I sure disagree with the political correct chiefs.
 
 [01:13:40] Art Bell:  
-Well, right, and that was the nature of the police support yesterday. The president had was, of course, a politically correct chiefs. But it doesn't it doesn't it strain you a bit to imagine that seven out of ten people think this is an effective way to get less crime in America?
+Well, right, and that was the nature of the police support yesterday. The president had was, of course, a politically correct chiefs. But it doesn't it doesn't it strain you a bit to imagine that 7 out of 10 people think this is an effective way to get less crime in America?
 
 [01:13:59] Caller 12:  
 Oh yes, it does. It really does strain me. I live in a city about 13,000 people, and I don't know anybody here that's for the ban. You know, of course, that's Wyoming for you, or a state of probably three hundred fifty
@@ -1304,7 +1304,7 @@ Hotbed of conservatism.
 It sure is.
 
 [01:22:38] Caller 15:  
-You know, you seven out of ten Americans are must be have their mind numbed by television or something instead of opening their mind to the radio.
+You know, you 7 out of 10 Americans are must be have their mind numbed by television or something instead of opening their mind to the radio.
 
 [01:22:48] Art Bell:  
 Well, I do. I do agree with that. I mean, seven out of ten. How else? How do you account for it?
@@ -1370,7 +1370,7 @@ Well, that's why every time Greenspan nudges at a notch, the market goes kaboom.
 Oh, it's that that's exactly right.
 
 [01:24:54] Caller 15:  
-And the United States is asleep. People are, you know, it's like the seven out of ten people that are concerned about assault weapons when our country financially is in enormous trouble.
+And the United States is asleep. People are, you know, it's like the 7 out of 10 people that are concerned about assault weapons when our country financially is in enormous trouble.
 
 [01:25:05] Art Bell:  
 There's no question about it, and the short-term financing tells you how much trouble we're in.
@@ -1465,7 +1465,7 @@ Well, all of a sudden, it's got. You know, it's rolling along like a snowball do
 Yeah, I didn't expect that from President Reagan, but
 
 [01:32:20] Art Bell:  
-Seven out of ten Americans believe it will cut down on help with crime.
+7 out of 10 Americans believe it will cut down on help with crime.
 
 [01:32:25] Caller 16 (Clint):  
 Well, they've been duped by the media, though.
@@ -2495,7 +2495,7 @@ It is true, so it could be true.
 Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
 
 [02:10:22] Art Bell:  
-I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. They seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first-time caller line, you're on the air.
+I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. They seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that 7 out of 10 people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first-time caller line, you're on the air.
 
 [02:11:01] Caller 29:  
 Hi, I just called from Columbia. This that would have been my first time for calling, but I just had to jump into that debate. I'm listening on KFRU.
@@ -3043,7 +3043,7 @@ But with guns.
 I don't think that's a good idea.
 
 [02:32:50] Caller 38 (Paul):  
-I mean that that's pretty stupid. I mean, you know, and how? So, because and also, another thing I like to point out is I don't know how many people she's going to get involved in her march. If seven out of ten people actually do think that this ban is a good idea,
+I mean that that's pretty stupid. I mean, you know, and how? So, because and also, another thing I like to point out is I don't know how many people she's going to get involved in her march. If 7 out of 10 people actually do think that this ban is a good idea,
 
 [02:33:09] Art Bell:  
 It apparently is so, and I'm scratching my head over it. Well, listen, I've got to scoot, but I appreciate your call, sir.
@@ -3236,7 +3236,7 @@ Yeah, that's right.
 All right. Well, thanks for thanks for taking my call.
 
 [02:41:24] Art Bell:  
-I thanks for making it, sir. I really appreciate it. So it's all pretty obvious, at least to us. But to seven out of ten Americans, those guns have got to go. And on our toll-free line, you're on the air.
+I thanks for making it, sir. I really appreciate it. So it's all pretty obvious, at least to us. But to 7 out of 10 Americans, those guns have got to go. And on our toll-free line, you're on the air.
 
 [02:41:37] Caller 43:  
 Yes, I'm calling from Hawaii.
@@ -4154,7 +4154,7 @@ That is not precisely what this is. It's a ban on the manufacture and the sale o
 Well, they're taking away a future opportunity, and any time the government takes away anything, anything at all, that is a great cause for concern. No matter what your political perspective, whether you're liberal or conservative, is there? Ask yourself: Is there anything that the government does so well you'd like to see them do more of it?
 
 [03:19:26] Art Bell:  
-Well, I'm getting to the point where any time I see an apparent government campaign against something. It means they plan legislation to do away with it soon. Because look how long they've been working on guns. Now they've got surveys showing seven out of ten people in America think it will affect crime in a positive way.
+Well, I'm getting to the point where any time I see an apparent government campaign against something. It means they plan legislation to do away with it soon. Because look how long they've been working on guns. Now they've got surveys showing 7 out of 10 people in America think it will affect crime in a positive way.
 
 [03:19:44] Caller 57 (Charles):  
 I doubt the credibility of those. But I'd like if excuse me for butting in. But I'd like a couple other points I'd like to address.
@@ -4288,7 +4288,7 @@ You could quote James Madison until Charlie turned blue and he wouldn't change h
 Well, the thing is, the thing that bothers me about a guy like that is he puts it out like it's fact, as if he's educated, and a lot of these people that don't read much might just believe it.
 
 [03:25:08] Art Bell:  
-Might might just believe. All right, thank you. Might just believe it. Seven out of ten Americans think crime will be positively reduced by eliminating these weapons.
+Might might just believe. All right, thank you. Might just believe it. 7 out of 10 Americans think crime will be positively reduced by eliminating these weapons.
 
 Do you realize what an incredible sales job somebody had to do to get the American people to this point? If you want something to hang your head about, whether this thing passes later today or not. If you want something to be sad about, it's a survey with a result like this. It means the people have bought the arguments of Charlie and people like him, and they're now convinced that these awful pieces of hardware, these tubes, as the man called them a while ago, the instructor, will be blamed. That we will take action and all congratulate ourselves afterwards, saying, "Gee, well, we really took a bite out of crime today, didn't we?"
 

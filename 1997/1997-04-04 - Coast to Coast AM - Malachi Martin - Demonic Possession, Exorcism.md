@@ -2747,7 +2747,7 @@ That's right.
 Now, why would they have done that, Father?
 
 [03:09:13] Malachi Martin:  
-Because the mental, the attitude, mentality amongst those who, at the higher levels, the highest levels of Vatican administration and Vatican geopolitics, know that now knowledge of what's going on in space and what's approaching us could be of great import in the next five years, ten years.
+Because the mental, the attitude, mentality amongst those who, at the higher levels, the highest levels of Vatican administration and Vatican geopolitics, know that now knowledge of what's going on in space and what's approaching us could be of great import in the next 5 years, 10 years.
 
 [03:09:48] Art Bell:  
 Carefully and well chosen words, Father. Thank you. West of the Rockies, you're on the air with Father Malachi Martin.

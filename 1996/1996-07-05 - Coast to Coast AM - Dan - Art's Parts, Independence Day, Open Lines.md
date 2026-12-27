@@ -1866,7 +1866,7 @@ Well, look, his safety is guaranteed by the fact a that he went public, b that h
 Well, Art, God bless you for doing that. Second thing, I have seen the movie ID Four in Bennett's Day, the inferences that they have with Roswell, it is just unreal. It's just the movie is just it is an e-ticket. That's the best way to put it. So
 
 [02:01:01] Art Bell:  
-Well, that's what most people are saying. I would say eight out of ten people that call are raving about it, and two of them inevitably will call up and go, "Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
+Well, that's what most people are saying. I would say 8 out of 10 people that call are raving about it, and two of them inevitably will call up and go, "Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
 
 [02:01:16] Caller 23 (Cliff):  
 Okay. All right. Well, Art, I just wanted to call in, and I the man sounded so scared, and I.

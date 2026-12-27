@@ -1592,7 +1592,7 @@ Hey, the big Kahuna. Good morning, Art. How you doing?
 Just okay.
 
 [01:58:17] Caller 1:  
-Good, Art. Kevin. Hey, here's a answer. What do you think about this? You're a tremendous expert. I long time ago, I was a phone phreaker and a cracker. That's a long, long time ago. When I go on the internet, Art, I just swap in. I have a removable C drive. I just pop out my C drive, pop in another C drive that has all the programs I use. I keep my data on my D drive. If anything does happen, which does happen, I don't have to go through 16 hours, eight hours the next day. All I do is pop out. You know.
+Good, Art. Kevin. Hey, here's a answer. What do you think about this? You're a tremendous expert. I long time ago, I was a phone phreaker and a cracker. That's a long, long time ago. When I go on the internet, Art, I just swap in. I have a removable C drive. I just pop out my C drive, pop in another C drive that has all the programs I use. I keep my data on my D drive. If anything does happen, which does happen, I don't have to go through 16 hours, 8 hours the next day. All I do is pop out. You know.
 
 [01:58:53] Art Bell:  
 Yeah, I got the idea. It's actually pretty interesting. And who cares? Hold on a sec, Kevin. Would it be possible to put in a very, very, very easy switching arrangement to put indeed a sort of a dummy, don't care what you do to this drive, kind of drive in there when you go on the internet? What about it?

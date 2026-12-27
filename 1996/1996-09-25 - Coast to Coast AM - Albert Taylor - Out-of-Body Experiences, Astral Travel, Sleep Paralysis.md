@@ -1201,7 +1201,7 @@ Eight out of ten times, eight out of ten, pretty much successful. And even somet
 Wow!
 
 [01:47:37] Albert Taylor:  
-Yeah, I'd say eight out of ten times. That's about my bet, my best average.
+Yeah, I'd say 8 out of 10 times. That's about my bet, my best average.
 
 [01:47:42] Art Bell:  
 Have you been off planet?

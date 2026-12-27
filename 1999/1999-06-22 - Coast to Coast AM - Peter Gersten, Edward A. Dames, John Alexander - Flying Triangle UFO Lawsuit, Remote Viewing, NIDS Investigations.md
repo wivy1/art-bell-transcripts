@@ -1277,7 +1277,7 @@ Even if it means that when we get that contact and we find out what it's really 
 Possibly yes. Possibly our own creators.
 
 [01:25:13] Art Bell:  
-I don't think we're ready for that information. I really don't. And hearkening back now to the NIDS survey, the big survey- they had a big survey done, big enough that it was a two point something or another error margin, and they said that eight out of ten Americans believe the government would absolutely hide the information if they had it, and not all that many people necessarily want contact. The majority of people certainly believe there's something out there, but I don't know about wanting contact.
+I don't think we're ready for that information. I really don't. And hearkening back now to the NIDS survey, the big survey- they had a big survey done, big enough that it was a two point something or another error margin, and they said that 8 out of 10 Americans believe the government would absolutely hide the information if they had it, and not all that many people necessarily want contact. The majority of people certainly believe there's something out there, but I don't know about wanting contact.
 
 [01:25:49] Edward A. Dames:  
 I think that I'm familiar with the survey. I know the people that conducted it, but I'm suggesting that there may be a new sense of urgency here in terms of our survival, vis-a-vis what's coming, what's coming, what you call the Quickening. And-

@@ -166,7 +166,7 @@ That's right.
 They universally, they majority believe ETs are. I believe. I think the majority number is almost that they are. They certainly exist. A significant portion believe they're here now. A very large proportion believe UFOs are, in fact, craft and so forth and so forth.
 
 [00:20:20] Art Bell:  
-Hey, look, eight out of ten Americans say that if they existed and they believe they do, the government would absolutely classify it and make it top secret. That's eight out of ten, and you don't get many polls that big in America.
+Hey, look, 8 out of 10 Americans say that if they existed and they believe they do, the government would absolutely classify it and make it top secret. That's eight out of ten, and you don't get many polls that big in America.
 
 [00:20:38] Stephen Bassett:  
 And they're ignored, and their wishes are ignored. But you put a few million dollars into a PAC, and watch how quickly all of a sudden this issue and their concerns suddenly start to register.

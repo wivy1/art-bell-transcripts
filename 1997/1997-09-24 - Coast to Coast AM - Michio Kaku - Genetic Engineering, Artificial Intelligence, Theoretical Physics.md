@@ -767,7 +767,7 @@ Indeed. Right. And so.
 Well, again, though, if you had to reach out and give us a number, the odds of proceeding to type one.
 
 [01:17:09] Michio Kaku:  
-Okay, I'd say thinking I'd say there's maybe a one in ten chance that will make it to type one.
+Okay, I'd say thinking I'd say there's maybe a 1 in 10 chance that will make it to type one.
 
 [01:17:15] Art Bell:  
 In ten?

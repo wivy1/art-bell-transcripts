@@ -1313,7 +1313,7 @@ Okay, they will appear to you as you will remember them, because that's how you 
 Oh yes.
 
 [01:30:04] James Van Praagh:  
-Yes, and what it is is again because of the time properties and laws and physical laws are very different there because it's another dimension. What appears on this world to be let's say a year or several years can be brief seconds over there. So you experience every single situation you had in your life on this your last life on this earth. You see it, you feel it, and you hear it. Not only do you do that, you feel it intensity ten times or twenty times more intense. And you, for instance, if you were very angry one day and you yelled at someone, you will feel how that person felt when you yelled at them.
+Yes, and what it is is again because of the time properties and laws and physical laws are very different there because it's another dimension. What appears on this world to be let's say a year or several years can be brief seconds over there. So you experience every single situation you had in your life on this your last life on this earth. You see it, you feel it, and you hear it. Not only do you do that, you feel it intensity 10 times or 20 times more intense. And you, for instance, if you were very angry one day and you yelled at someone, you will feel how that person felt when you yelled at them.
 
 [01:30:41] Art Bell:  
 That's what I've heard.

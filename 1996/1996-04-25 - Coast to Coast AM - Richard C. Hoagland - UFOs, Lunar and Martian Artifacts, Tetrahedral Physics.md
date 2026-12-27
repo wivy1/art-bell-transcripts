@@ -2539,7 +2539,7 @@ Well, this stuff is so transparent that if I were to put the numbers, the only g
 I did not.
 
 [02:40:04] Richard C. Hoagland:  
-That the phone company picked the landing sites, boys and girls, for the Apollo astronauts on the moon. Ask Dr. Mitchell this tomorrow night. And it's the phone company that suddenly comes out because they're all one. It's like there's only one network. All right, Sprint and MCI and AT&T-they all share the same executives and the same data at some level. The technology is really all the same. Is it not possible that maybe this is another example of a technological transfer from a very sophisticated culture to a less sophisticated culture, namely ours, in the normal thirty-year, twenty-five-year duty cycle of science to engineering to technology to making money to profits on the stock market?
+That the phone company picked the landing sites, boys and girls, for the Apollo astronauts on the moon. Ask Dr. Mitchell this tomorrow night. And it's the phone company that suddenly comes out because they're all one. It's like there's only one network. All right, Sprint and MCI and AT&T-they all share the same executives and the same data at some level. The technology is really all the same. Is it not possible that maybe this is another example of a technological transfer from a very sophisticated culture to a less sophisticated culture, namely ours, in the normal 30-year, 25-year duty cycle of science to engineering to technology to making money to profits on the stock market?
 
 [02:40:45] Art Bell:  
 I don't know, but I've always thought if any one entity would take over the world, it would be the phone company.

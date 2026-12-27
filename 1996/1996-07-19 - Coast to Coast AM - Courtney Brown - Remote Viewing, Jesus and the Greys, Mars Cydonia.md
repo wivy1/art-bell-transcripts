@@ -798,7 +798,7 @@ You've been having me on for over two hours.
 Right.
 
 [01:37:29] Courtney Brown:  
-People are basically just now getting it right, but in the normal news, you've got a ten-second, thirty-second soundbite at most.
+People are basically just now getting it right, but in the normal news, you've got a 10-second, 30-second soundbite at most.
 
 [01:37:35] Art Bell:  
 That's right,
