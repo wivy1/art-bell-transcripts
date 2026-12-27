@@ -112,7 +112,7 @@ Then-
 Something like to the kangaroos. I mean-
 
 [00:32:01] Art Bell:  
-And somebody called yesterday and said, "Well, you know, that doesn't mean it's going to jump to a human. No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
+And somebody called yesterday and said, "Well, you know, that doesn't mean it's going to jump to a human." No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
 
 [00:32:11] Caller 2:  
 Right, right, and also what? Now, what was that about the telescope thing? I missed the first part of your show tonight.

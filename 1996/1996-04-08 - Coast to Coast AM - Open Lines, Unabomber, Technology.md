@@ -1580,7 +1580,19 @@ I was. I'm a fairly new listener.
 Yes, sir.
 
 [01:45:43] Caller 19:  
-I just started listening to you the past couple weeks, and I really enjoy your show. I listen to every day I go to work. Thank you. I wanted. I was curious because I heard you mention HAARP a couple times. What is HAARP?
+I just started listening to you the past couple weeks.
+
+[01:45:45] Art Bell:  
+Yeah.
+
+[01:45:45] Caller 19:  
+And I really enjoy your show. I listen to every day I go to work.
+
+[01:45:48] Art Bell:  
+Thank you.
+
+[01:45:49] Caller 19:  
+I wanted. I was curious because I heard you mention HAARP a couple times. What is HAARP?
 
 [01:45:54] Art Bell:  
 It is a special government project underway in Alaska to actually heat the ionosphere with two stated goals: to improve communications, ha ha ha, and to map underground bunkers and tunnels. That's HAARP.
@@ -2162,7 +2174,13 @@ Are you pulling my leg?
 Yes.
 
 [02:11:13] Caller 28:  
-Okay. Good. I have some questions about. First of all, caller here. Well, on my radio, just earlier asked about HAARP. Yes, is that an acronym?
+Okay. Good. I have some questions about. First of all, caller here. Well, on my radio, just earlier asked about HAARP.
+
+[02:11:27] Art Bell:  
+Yes.
+
+[02:11:28] Caller 28:  
+Is that an acronym?
 
 [02:11:29] Art Bell:  
 Yes, it is.
@@ -2672,33 +2690,43 @@ Yes, I am.
 Okay.
 
 [02:35:06] Caller 35:  
-In reference to HAARP, and I'm glad to hear you got the name, Doug through your paperwork.
+In reference to HAARP, and I'm glad to hear you got the name, dug through your paperwork.
 
 [02:35:11] Art Bell:  
-Well, you know, they really don't have it right anyway. When you think about it, it should be it should be H F A A R P.
+Well, you know, they really don't have it right anyway. When you think about it.
+
+[02:35:16] Caller 35:  
+That's true.
+
+[02:35:16] Art Bell:  
+It should be- it should be H F A A R P.
 
 [02:35:19] Caller 35:  
-Granted, and anybody who has access through the computer and the internet and that, in a section of the paper in Anchorage Daily News, in a section called We Alaskans, the just about that entire section is devoted to heart, and it gives the pros and the cons. It gives you both sides.
+Granted, and anybody who has access through the computer and the internet and that, in a section of the paper in Anchorage Daily News, in a section called We Alaskans, the just about that entire section is devoted to HAARP, and it gives the pros and the cons. It gives you both sides.
 
+[02:35:37] Art Bell:  
+Mm-hmm.
+
+[02:35:38] Caller 35:  
 It also gives reference to Nick Begich,
 
 [02:35:41] Art Bell:  
 Right,
 
 [02:35:41] Caller 35:  
-The author of Angels.
+The author of Angels Don't Play This HAARP.
 
 [02:35:43] Art Bell:  
-Don't play this,
+Don't play this... Right.
 
 [02:35:45] Caller 35:  
-Right? And I heard him while he was on your show, and he's very informed, and you know he's the son of a U.S. representative.
+And I heard him while he was on your show, and he's very informed, and you know he's the son of a U.S. representative.
 
 [02:35:54] Art Bell:  
 Yes,
 
 [02:35:55] Caller 35:  
-And I've got to believe that he's got a little more insight on what's going on than just say a normal guy like me who's trying to figure things out. His father was in politics, and he's aware of some of the things that they may do. And I'm kind of curious because he really takes a hard stand on some of the things that Harper has the possibilities is doing, and points it out in his book and also in this article in Sunday's paper.
+And I've got to believe that he's got a little more insight on what's going on than just say a normal guy like me who's trying to figure things out. His father was in politics, and he's aware of some of the things that they may do. And I'm kind of curious because he really takes a hard stand on some of the things that HAARP has the possibilities of doing, and points it out in his book and also in this article in Sunday's paper.
 
 [02:36:24] Art Bell:  
 Oh yes, well I'm I am very aware of it. Thank you of the possibility of weather modification at higher power levels, the possibility of human effect. In other words, the human brain operates, we know, at certain very low frequencies, or is affected. It might be more accurate to say by certain very low frequencies, and the amount of radiation coming back to Earth at the higher power levels could actually affect human thought, or maybe it already is. West of the Rockies, you're on the air. Hello.
