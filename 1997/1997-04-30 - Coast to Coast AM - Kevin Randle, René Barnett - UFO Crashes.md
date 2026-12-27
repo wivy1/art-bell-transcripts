@@ -688,7 +688,7 @@ Bop was a much better comet.
 Sure, we can only go by what they said, but the press roundly ignored that and told the story the way they wanted to tell it.
 
 [00:59:32] Kevin Randle:  
-But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, "Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, "You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon.
+But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, "Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, "You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon."
 
 [01:00:06] Art Bell:  
 That's right, crazy.

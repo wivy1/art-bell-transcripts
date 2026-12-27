@@ -754,7 +754,7 @@ And so it really is getting pretty deep. This is getting a lot of fun. Sometimes
 Well, I yeah, I think it'll be less of a burden soon. I think you've probably made enough noise. They're going to have to do something now. Just one technical point: you don't necessarily have to put the high voltage on a structure like that. You can ring it at a certain frequency, and it will start to convert ambient energy into electricity and develop the high voltage itself.
 
 [01:05:12] Art Bell:  
-That's right on target with what people have been saying. All right, very good." Let us go back to the phones. First-time caller line, you're on the air with Stan Deyo in Perth, Australia.
+That's right on target with what people have been saying. All right, very good. Let us go back to the phones. First-time caller line, you're on the air with Stan Deyo in Perth, Australia.
 
 [01:05:21] Caller 10:  
 Hello.

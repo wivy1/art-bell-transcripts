@@ -385,7 +385,7 @@ And after a few nights, it actually developed a voice. And the first actual thin
 Oh my God! You see, I don't know about John Bell, and he may have been locked into the farm and couldn't leave, or you know, for
 
 [00:55:10] Neal Sibley:  
-Well, the reason he didn't leave was when it started talking, it told him it was going to stay until it killed John Bell, and then it said, "You're not going to run. I can follow you all the way to hell. So don't even think about running.
+Well, the reason he didn't leave was when it started talking, it told him it was going to stay until it killed John Bell, and then it said, "You're not going to run. I can follow you all the way to hell. So don't even think about running."
 
 [00:55:23] Art Bell:  
 Oh.

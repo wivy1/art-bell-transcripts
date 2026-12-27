@@ -2459,7 +2459,7 @@ Yeah, they'd probably wake up, take good look around, say, "What the hell's the 
 Yeah, that's probably true.
 
 [03:06:53] Art Bell:  
-Thank you. There is that, isn't there, Brian? In other words, if we were to be able to bring somebody back from, say, 200 years ago today, would they be able to assimilate? Would they even like it? Would they even want to be around, or would they say, "I'm out of here?
+Thank you. There is that, isn't there, Brian? In other words, if we were to be able to bring somebody back from, say, 200 years ago today, would they be able to assimilate? Would they even like it? Would they even want to be around, or would they say, "I'm out of here"?
 
 [03:07:14] Brian Shock:  
 Oh, I think it really depends on the individual. I mean, if you pick someone like, say, Benjamin Franklin, I think he would be overjoyed at seeing the present day. As a matter of fact, Benjamin Franklin actually wrote something like that. He had observed that if flies were drowned in Madeira wine and then allowed to dry out in sunlight, they would frequently appear to come back to life. And he rather fancifully suggested that perhaps when he was near death, he might be preserved in a cask of wine, and who knows, maybe someone might bring him back. Of course, that was never done, though.

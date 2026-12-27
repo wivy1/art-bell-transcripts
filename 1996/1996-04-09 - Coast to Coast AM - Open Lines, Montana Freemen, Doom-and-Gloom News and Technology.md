@@ -100,7 +100,7 @@ Since when? On the basis of what physical evidence?
 I'm not sure. I don't have any details, but maybe one of your listeners does. I have the general information.
 
 [00:24:48] Art Bell:  
-All right. Well, I appreciate the call, thank you. But I know of no scientific way of measuring the presence of a soul. We've had people who have seen souls depart at the moment of death. As I said on yesterday's program, they actually measured a difference in weight at the moment of death. That was really fascinating. But how, through an autopsy, one could determine the presence of a soul, I would not know then or now. I don't think you can do that. I don't think there's any little area of the body that you can cut open and say, "Oh, that's where it was. See, it's empty. East of the Rockies, you're on the air. Hello.
+All right. Well, I appreciate the call, thank you. But I know of no scientific way of measuring the presence of a soul. We've had people who have seen souls depart at the moment of death. As I said on yesterday's program, they actually measured a difference in weight at the moment of death. That was really fascinating. But how, through an autopsy, one could determine the presence of a soul, I would not know then or now. I don't think you can do that. I don't think there's any little area of the body that you can cut open and say, "Oh, that's where it was. See, it's empty." East of the Rockies, you're on the air. Hello.
 
 [00:25:36] Caller 3 (Jamie):  
 Hi, Art. This is Jamie in South Dakota. Let me grab my radio.

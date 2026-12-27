@@ -431,7 +431,7 @@ So the baby is just found dead in the crib the next morning for no apparent reas
 Right.
 
 [00:49:14] Larry Dossey:  
-So these SIDS researchers asked parents of babies who died from SIDS, "Did you ever have a premonition, or a dream, or a dream, or a very strong hunch that your baby was going to die?" And 21% of these parents said, "Yes, We knew it. We saw it coming, and this was so real to us that we made a big deal out of this with our pediatrician.
+So these SIDS researchers asked parents of babies who died from SIDS, "Did you ever have a premonition, or a dream, or a dream, or a very strong hunch that your baby was going to die?" And 21% of these parents said, "Yes, We knew it. We saw it coming, and this was so real to us that we made a big deal out of this with our pediatrician."
 
 [00:49:36] Larry Dossey:  
 So

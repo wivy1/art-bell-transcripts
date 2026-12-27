@@ -1007,7 +1007,7 @@ Oh, absolutely. Yeah, because Corso, because Trudeau confirmed the whole thing.
 Okay.
 
 [01:29:45] William Birnes:  
-I mean, he wrote in his memoirs that he went to Strom Thurmond. He had this material that was not invented here. He said that he wanted money to develop this, and Strom Thurmond said to him, "The only way the Senate would give you money to develop this technology was that if you brought it to companies that were already that were defense contractors, so we could trust them, that were already working on this technology, and this would give them a boost. That will be your budget, and that's what Corso became responsible for first as the at the foreign technology desk, then as deputy director. So Corso really, when we first met at the outset, he really was the bag man for Arthur Trudeau.
+I mean, he wrote in his memoirs that he went to Strom Thurmond. He had this material that was not invented here. He said that he wanted money to develop this, and Strom Thurmond said to him, "The only way the Senate would give you money to develop this technology was that if you brought it to companies that were already that were defense contractors, so we could trust them, that were already working on this technology, and this would give them a boost. That will be your budget," and that's what Corso became responsible for first as the at the foreign technology desk, then as deputy director. So Corso really, when we first met at the outset, he really was the bag man for Arthur Trudeau.
 
 [01:30:28] Art Bell:  
 All right. So we've just about debunked the world. You guys claim you can give scientific rationale for the existence of ghosts. If so, what would that be, please?

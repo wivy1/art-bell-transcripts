@@ -746,7 +746,7 @@ Yeah, they give him very high marks, and these were contemporaries. They were wh
 All right. Let's try developing as we did in the last interview, Colonel, because it is very important. Tell the story about General Trudeau one day delivering to you a file cabinet.
 
 [01:02:04] Philip J. Corso:  
-Yes. Well, he gave me the file cabinet, and he said, "There's some things in there. I want you to develop a program for utilization and exploitation of these.
+Yes. Well, he gave me the file cabinet, and he said, "There's some things in there. I want you to develop a program for utilization and exploitation of these."
 
 [01:02:16] Art Bell:  
 Utilization and exploitation.

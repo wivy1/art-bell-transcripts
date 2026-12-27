@@ -113,7 +113,7 @@ Oh no, you cannot. Listen, I should tell the audience: many, many, many photogra
 It's very clear. Our original hope was to be able to put them up on the internet tonight, but the photographs are of such quality because they were taken with professional equipment at a major university, that it would become instantly aware of not only where the photographs were taken, but under whose direction and who would be responsible for them.
 
 [00:15:58] Art Bell:  
-So, in other words, anybody in the astronomical community would be able to take one look. They're very high quality, and they would very high quality. And they would say, "We know that telescope. That's Joe Smo's pictures.
+So, in other words, anybody in the astronomical community would be able to take one look. They're very high quality, and they would very high quality. And they would say, "We know that telescope. That's Joe Smo's pictures."
 
 [00:16:08] Art Bell:  
 Yeah,

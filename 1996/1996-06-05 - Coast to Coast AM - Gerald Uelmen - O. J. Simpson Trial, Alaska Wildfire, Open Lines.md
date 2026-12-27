@@ -533,7 +533,7 @@ Hey, you know, Dole's not going to get Clinton, but Whitewater might.
 Well, it, it's. I don't think it's going to get Clinton. If Whitewater gets anybody, it's going to get Mrs. Clinton.
 
 [01:19:55] Caller 4 (Chuck):  
-Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called "Non- denial Pardon." And I went. I was talking to my attorney today, and he said Clinton cannot afford to give the denial before the election. But he's probably. I mean, the pardon before the election. But he's probably talking to the McDougals and Jim Guy Tucker right now, saying, "Slow down. Once I'm elected, I'll pardon you guys.
+Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called "Non- denial Pardon." And I went. I was talking to my attorney today, and he said Clinton cannot afford to give the denial before the election. But he's probably. I mean, the pardon before the election. But he's probably talking to the McDougals and Jim Guy Tucker right now, saying, "Slow down. Once I'm elected, I'll pardon you guys."
 
 [01:20:20] Art Bell:  
 Yeah, it's a good thought.

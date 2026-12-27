@@ -2418,7 +2418,7 @@ My story is not unlike the story of a beautiful mind. When I was going through t
 I can imagine that. Yes,
 
 [02:32:00] Hank Wesselman:  
-It was. It was. It was classic shamanic initiation crisis. Well, he looked at me and he said, "You know, I've only been able to find thirteen other people who can do this, and I have a theory that those of you who can achieve these very high frequency brainwave states could very well be prototypes for a new species.
+It was. It was. It was classic shamanic initiation crisis. Well, he looked at me and he said, "You know, I've only been able to find thirteen other people who can do this, and I have a theory that those of you who can achieve these very high frequency brainwave states could very well be prototypes for a new species."
 
 [02:32:22] Art Bell:  
 I it's entirely within reason.

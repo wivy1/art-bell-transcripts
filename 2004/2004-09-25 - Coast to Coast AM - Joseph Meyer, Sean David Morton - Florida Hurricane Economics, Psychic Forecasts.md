@@ -1114,7 +1114,7 @@ Well, we're sure going to talk about that, okay? Because I know that's another a
 Well, this was exactly you know again, and I remember you and I speaking about this you know well before this started, almost a year before this began. I talked about the first thing that Bush when I predicted back in here's a prediction made on your show back in 1997 I think it was late '97 when I said George W. Bush was going to be the next president of the United States that you know he'd run against Al Gore that Lieberman would be his vice presidential candidate you know three years before it happened. Then we talked about you know I kept saying you know Bush is going to be president months before this happened and you know I got all the mocking phone calls when you know they announced that Gore was the winner and everybody oh you're wrong you're a big fraud you're a big fake and then of course they turned it around and you know Bush won the election after all and then about a year
 
 [01:22:27] Art Bell:  
-How many of those people wrote back to you and said, "Oh, sorry, Sean. Actually, you hit that right on the money. I'm sorry about that email.
+How many of those people wrote back to you and said, "Oh, sorry, Sean. Actually, you hit that right on the money. I'm sorry about that email"?
 
 [01:22:35] Sean David Morton:  
 None.

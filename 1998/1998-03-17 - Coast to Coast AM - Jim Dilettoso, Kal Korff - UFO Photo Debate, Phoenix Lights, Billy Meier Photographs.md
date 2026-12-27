@@ -1577,7 +1577,7 @@ Oh, Jim, you're a liar. You're lying.
 All right, well, now, now, turn simple. All right, okay. Now, how Erskine would you prove that he lied?
 
 [01:58:57] Jeff Erskine:  
-Well, Howard, give me a break. How you gonna prove a negative? If you don't prove a negative, well, the man is making accusations which are patently untrue. One way I could prove it, I didn't have a copy of Kal's book. I kept calling him and calling the publisher, asking for it. Am I going to go somewhere and say, "Hey, look, what's written in the book I don't have, but I'd love to give it to you if I did.
+Well, Howard, give me a break. How you gonna prove a negative? If you don't prove a negative, well, the man is making accusations which are patently untrue. One way I could prove it, I didn't have a copy of Kal's book. I kept calling him and calling the publisher, asking for it. Am I going to go somewhere and say, "Hey, look, what's written in the book I don't have, but I'd love to give it to you if I did"?
 
 [01:59:17] Jim Dilettoso:  
 But Erskine, didn't you go to the New Times with all of these allegations about me?

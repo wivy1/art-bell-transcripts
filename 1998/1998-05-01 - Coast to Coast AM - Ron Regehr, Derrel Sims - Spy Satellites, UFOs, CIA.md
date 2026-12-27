@@ -1524,7 +1524,7 @@ And so the sheriff sent out a helicopter because you know that's a remote area a
 Mm-hmm.
 
 [01:22:49] Ron Regehr:  
-Well, a short time after that, within a I think it was two weeks, three weeks, I didn't know about the Colorado thing. I got a message from one of our analysts that said, "Gee, here's something you might be interested in. We had a moving forest fire in Colorado.
+Well, a short time after that, within a I think it was two weeks, three weeks, I didn't know about the Colorado thing. I got a message from one of our analysts that said, "Gee, here's something you might be interested in. We had a moving forest fire in Colorado."
 
 [01:23:08] Art Bell:  
 A moving forest fire. How fast was this forest fire moving?

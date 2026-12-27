@@ -536,7 +536,7 @@ Well, either that or it was done some time ago by the military. That technology,
 Yeah, because it sounded to me like the point was this guy, you know, this happened only a couple years back or something, and that he was claiming his clone supposedly did it. And I thought, wait a minute, now cloning, regardless of all the other discussions, still, you know, it relates to raising a baby.
 
 [00:32:05] Art Bell:  
-Well, I see. I was think I was wondering what it was like, you know, at the police station where probably his attorney was meeting with him, you know, and they were talking about their defense. And the guy said, "Look, here's what we're going with. My clone did this." And the attorney probably looked at him and went, "Brother Medley, you know, of course, brother, you're going away for a long time.
+Well, I see. I was think I was wondering what it was like, you know, at the police station where probably his attorney was meeting with him, you know, and they were talking about their defense. And the guy said, "Look, here's what we're going with. My clone did this." And the attorney probably looked at him and went, "Brother Medley, you know, of course, brother, you're going away for a long time."
 
 [00:32:27] Caller 6:  
 Maybe that's the other side. Maybe they'll go with the insanity defense.

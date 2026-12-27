@@ -3984,7 +3984,7 @@ For the first time, well, I was absolutely intrigued. I couldn't believe it.
 Yes.
 
 [02:43:32] Caller 51 (Greta):  
-The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, "It's true, Greta. I've been there. I died when I was 23.
+The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, "It's true, Greta. I've been there. I died when I was 23."
 
 [02:43:55] Art Bell:  
 Many

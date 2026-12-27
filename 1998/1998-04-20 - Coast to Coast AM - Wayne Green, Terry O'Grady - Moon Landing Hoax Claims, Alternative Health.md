@@ -1220,7 +1220,7 @@ Well, this is reflected in our factories now. I visited the American manufacture
 Yep.
 
 [00:58:14] Wayne Green:  
-And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers, and they all come over and say, "Oh, W2NSD. Oh, I'm J so and so.
+And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers, and they all come over and say, "Oh, W2NSD. Oh, I'm J so and so."
 
 [00:58:31] Art Bell:  
 Yeah,

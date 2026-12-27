@@ -1844,7 +1844,7 @@ And then one day I was we were at home and talcum powder. We were sitting on the
 Yes.
 
 [01:44:40] Caller 14 (Theo):  
-And I took my time. I came back and my wife was laying on the bed. She was crying. Oh, just yelling, crying. And I said, "What's wrong, baby? You know?" And she says, "Something is making love to me and it hurts. Something is making love to me and it hurts and having sex with me.
+And I took my time. I came back and my wife was laying on the bed. She was crying. Oh, just yelling, crying. And I said, "What's wrong, baby? You know?" And she says, "Something is making love to me and it hurts. Something is making love to me and it hurts and having sex with me."
 
 [01:45:02] Art Bell:  
 Yeah.

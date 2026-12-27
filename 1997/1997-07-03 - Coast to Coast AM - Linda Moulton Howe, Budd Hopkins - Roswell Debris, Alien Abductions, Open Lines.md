@@ -267,7 +267,7 @@ But you know, Art, what this comes down to, if they've got the hard data, and if
 And of course, we're going to be interviewing Colonel Corso on Sunday.
 
 [00:37:57] Linda Moulton Howe:  
-On Sunday on Dreamland, and hopefully all will go well, and we can talk with him for two two hours at least. So there is a kind of convergence and a kind of merging here in this 50th anniversary, and yet at a time when the Air Force still has been trying to explain it all away as balloons and dummies, and the most refreshing thing is, I flew in with a producer from NBC, and we were talking about the whole 50 years and all of the explanations. And he turned to me and he said, "You know, that most recent Air Force report, none of us are buying it.
+On Sunday on Dreamland, and hopefully all will go well, and we can talk with him for two two hours at least. So there is a kind of convergence and a kind of merging here in this 50th anniversary, and yet at a time when the Air Force still has been trying to explain it all away as balloons and dummies, and the most refreshing thing is, I flew in with a producer from NBC, and we were talking about the whole 50 years and all of the explanations. And he turned to me and he said, "You know, that most recent Air Force report, none of us are buying it."
 
 [00:38:42] Art Bell:  
 Dummies, nobody's buying it.

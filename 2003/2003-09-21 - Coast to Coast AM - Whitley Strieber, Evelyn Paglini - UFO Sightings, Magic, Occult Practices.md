@@ -1266,7 +1266,7 @@ Yes, yes.
 It predates the Etruscans and the Romans and the Egyptians. It has been found in ancient Mesopotamia. This has been around a long time, and it has been handed down from generation to generation, from culture to culture.
 
 [01:38:41] Art Bell:  
-Let's cross the border one more time, white to black, with regard to black magic. This is David in Bullhead City, Arizona, who says, and this is one I really want you to answer. He says, "Black magic can only affect those who believe it's real. You believe it's phony; it can't touch you.
+Let's cross the border one more time, white to black, with regard to black magic. This is David in Bullhead City, Arizona, who says, and this is one I really want you to answer. He says, "Black magic can only affect those who believe it's real. You believe it's phony; it can't touch you."
 
 [01:38:59] Evelyn Paglini:  
 Magic works, whether you believe it or not. It is the practitioner who makes it happen. You don't have to believe it, and it crosses miles. There is no distance.
