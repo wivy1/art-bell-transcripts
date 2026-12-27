@@ -593,10 +593,13 @@ That's right.
 All right, this is your moment.
 
 [01:17:40] Caller 9:  
-Is this art?
+Is this Art?
 
-[01:17:41] Art Bell:  
-Call the Wild Card Lines, area 702-727-1295. sir, you just hit a touch tone.
+[01:17:41] Unknown Speaker 1 (recording):  
+Call the Wild Card Lines, area 702-727-1295.
+
+[01:17:48] Art Bell:  
+Sir, you just hit a touch tone.
 
 [01:17:49] Caller 9:  
 I'm sorry.
@@ -1236,11 +1239,14 @@ Yes.
 [01:40:17] Caller 16:  
 I got a book title for you.
 
-[01:40:19] Art Bell:  
+[01:40:19] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
+[01:40:25] Caller 16:  
+Or-
+
 [01:40:25] Art Bell:  
-Or no, no, no, no, no, no. No book titles. No book titles. I think I've decided on the book title, and it was given to me by a caller. Not quite. There was more to it than that, but look, this is an autobiography, right? That I'm writing. I should tell you, I'm about done. The book, in all likelihood, will be out in late October or early November. It is going to be a blockbuster. I think you're going to, you know, everybody says that hyping books, right? But it will be, and. What should a book title do? For, in my estimation, it should be short and sweet. It should say what it is, and give the person who will glance at it quickly an idea of what it's about. So, I like The Art of Talk myself, and I keep getting suggestions. And you're welcome to send them by fax or any other way. I'd rather not have them on the air because it'll turn into something that I can't control. But the one I like is The Art of Talk. You know, it's short, it's simple, it's descriptive, and I have yet to run into anything that I like better. That doesn't mean that's what it's going to be. That simply means that, simply means that it's going to probably be that, unless I run into something a lot better. It's hard to think of. You write the whole book and then you're still stuck trying to think of the title. Weird, huh? Hey,
+No, no, no, no, no, no. No book titles. No book titles. I think I've decided on the book title, and it was given to me by a caller. Not quite. There was more to it than that, but look, this is an autobiography, right? That I'm writing. I should tell you, I'm about done. The book, in all likelihood, will be out in late October or early November. It is going to be a blockbuster. I think you're going to, you know, everybody says that hyping books, right? But it will be, and. What should a book title do? For, in my estimation, it should be short and sweet. It should say what it is, and give the person who will glance at it quickly an idea of what it's about. So, I like The Art of Talk myself, and I keep getting suggestions. And you're welcome to send them by fax or any other way. I'd rather not have them on the air because it'll turn into something that I can't control. But the one I like is The Art of Talk. You know, it's short, it's simple, it's descriptive, and I have yet to run into anything that I like better. That doesn't mean that's what it's going to be. That simply means that, simply means that it's going to probably be that, unless I run into something a lot better. It's hard to think of. You write the whole book and then you're still stuck trying to think of the title. Weird, huh? Hey,
 
 [01:42:44] Art Bell:  
 Wildcard line, you're on the air.
@@ -2433,16 +2439,16 @@ Yeah.
 Yeah.
 
 [02:35:12] Caller 34 (Alan):  
-Okay. Security wise, I heard you say. I've been running in and out by the radio, and I heard you say, "Do the wild thing."
+Okay. Security wise, I heard you say. I've been running in and out by the radio, and I heard you say-
 
-[02:35:21] Art Bell:  
-It's 702-727-1295.
+[02:35:20] Unknown Speaker 1 (recording):  
+Do the wild thing. It's 702-727-1295.
 
 [02:35:25] Caller 34 (Alan):  
-You said something.
+You said something. I heard. I just thought-
 
 [02:35:26] Art Bell:  
-I heard. I just no. You you heard incorrectly, sir.
+No, you heard incorrectly, sir.
 
 [02:35:28] Caller 34 (Alan):  
 Okay, so there's no danger to you.

@@ -1607,19 +1607,52 @@ So when you see these things happen and you hear the news day to day and we craw
 Not at all. But I do want to say a lot of people have a phobia about all of these things. It isn't. It doesn't become something that is lethal or something that is wrong until you're required to swear allegiance to this antichrist in order to be able to buy and sell, and then you get this prefix.
 
 [03:16:44] Art Bell:  
-Even I have a little of it, and I'm all that non-religious. But I looked up at my the other day. I looked up at the thermometer. We've got an inside outside thermometer. I said, Hey, look, it's 66.6 degrees inside and out. Uh-huh. Oh. Wildcard line. You're on the air with Hal Lindsey. Hello.
+Even I have a little of it, and I'm all that non-religious. But I looked up at my- The other day I looked up at the thermometer. We've got an inside outside thermometer. I said,
+
+[03:16:52] Hal Lindsey:  
+Uh-huh.
+
+[03:16:52] Art Bell:  
+Hey, look, it's 66.6 degrees inside and out. Uh-oh.
+
+[03:16:58] Hal Lindsey:  
+Yeah.
+
+[03:16:58] Art Bell:  
+Wildcard line. You're on the air with Hal Lindsey. Hello.
 
 [03:17:01] Caller 2:  
-Yes, I'd like to ask Hal Lindsey if he's familiar with a prophet by the name of John Leary from Rochester, New York, who talks about the mark of the beast.
+Yes, I'd like to ask Hal Lindsey if he's familiar with a prophet by the name of John Leary from Rochester, New York,
 
-[03:17:14] Art Bell:  
-East of the Rockies, called toll free 1-800-825-5033. Okay, well let me get that out on the air.
+[03:17:11] Hal Lindsey:  
+No, I'm not.
+
+[03:17:11] Caller 2:  
+Who talks about the mark of the beast.
+
+[03:17:14] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll free 1-800-825-5033.
+
+[03:17:19] Art Bell:  
+I can't-
+
+[03:17:19] Caller 2:  
+Okay, well, let me just-
+
+[03:17:20] Art Bell:  
+I can't let you give that out on the air, sir. We don't, we don't-
 
 [03:17:21] Caller 2:  
 Okay, I'm sorry, but let me just tell you what he's saying.
 
 [03:17:24] Art Bell:  
-Okay, again, we don't give out websites on the air.
+Okay, again,
+
+[03:17:25] Caller 2:  
+He's saying he-
+
+[03:17:25] Art Bell:  
+We don't give out websites on the air.
 
 [03:17:26] Caller 2:  
 Okay, he's confirming Hal Lindsey by saying, definitely that the mark of the beast will be a microchip, which keeps a record every time you buy or sell. For example, when there's a worldwide famine and a Middle East war, this will cause a need to ration food and oil. So every time you pull up to the gas tank, that chip will keep a record, and you can't cheat by saying, you know, trying to lie and say I was. This is the first time I got the food or the oil because the microchip keeps an accounting of it, so.

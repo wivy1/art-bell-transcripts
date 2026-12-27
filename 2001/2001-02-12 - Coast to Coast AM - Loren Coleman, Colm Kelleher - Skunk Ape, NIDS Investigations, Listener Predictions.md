@@ -1673,10 +1673,22 @@ Yeah. Well, I mean I'm for it. The party that's right in the valley where I live
 Well, I'll tell you what I wrote down here for number sixty-five. I wrote Canadians become conservative, and that's more of a wish and a dream than a prediction. But I'll put it down.
 
 [03:08:57] Caller 5:  
-Yeah, for the alliance. Woohoo! That's what I want. Canadian alliance.
+Yeah, for the alliance. Woohoo! That's what I want.
+
+[03:09:00] Art Bell:  
+Right.
+
+[03:09:00] Caller 5:  
+Canadian Alliance.
 
 [03:09:01] Art Bell:  
-All right. Thank you. That's what you get when you hear a Canadian go woohoo, that's serious. West of the Rockies, call toll free 1-800-618-8255. All right. I couldn't understand that person at all. West of the Rockies, you're on the air. Hello.
+All right. Thank you. That's when you get- When you hear a Canadian go woohoo, that's serious.
+
+[03:09:08] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[03:09:15] Art Bell:  
+All right. I couldn't understand that person at all. West of the Rockies, you're on the air. Hello.
 
 [03:09:19] Caller 6 (Reba):  
 Yeah. Hi, Art.
