@@ -2196,16 +2196,16 @@ What?
 Then signed books all day until eight thirty the next night. In other words, it was rough. Really rough. And so I don't know. The answer is I probably somehow will. But anyway, I don't want to think about it yet. My book will be out about middle of April, and I'll start thinking about it then.
 
 [03:05:11] Caller 18:  
-So my pictures of you were stolen. My pictures of you.
+So my pictures of you were stolen. My pictures of you from the book signing.
 
 [03:05:15] Art Bell:  
 What? They were?
 
 [03:05:17] Caller 18:  
-Yeah, my car was broken into, and my.
+Yeah, my car was broken into, and my-
 
 [03:05:20] Art Bell:  
-And they and they stole my pictures.
+And they, and they stole my pictures?
 
 [03:05:22] Caller 18:  
 I got everything back in my purse, but the pictures of you. And it's really weird because the other person, it was broken into at work, and the other person at work that listens to you, his car was broken into also, but nobody else's was broken into.

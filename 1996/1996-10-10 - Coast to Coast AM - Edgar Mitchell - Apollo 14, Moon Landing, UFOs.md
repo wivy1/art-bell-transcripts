@@ -917,28 +917,25 @@ Right.
 My wife and I were in the car together. She turned around and she said, "What the hell is that?" And so she said, "Stop the car." So I stopped the car, And it was late at night. We're in the desert. There's hardly anything out here. It's very sparsely populated. We got out of the car, and here coming up from behind us, at about 150 feet in altitude, I would guess, is this large, very large, I would triangular craft. It was a nearly a full moon night, doctor. You could hear crickets at a quarter mile. I mean, there was no noise at all. And it had two white lights on the back part of the triangle, and a strobing or red lights, and a strobing white light in the front part of the triangle. And it flew. No, it didn't fly. Fly. It moved. I was in the Air Force, doctor. I know what aerodynamic flight takes. This floated without sound, directly over our heads at 150 feet. I mean, blocking out the moon, blocking out the stars, and just kept floating right across the valley, out toward the west and slightly to the north west. And we stood there and watched it float out across the entire valley. About a week later, a number of people had seen it. Not just the two of us, but a number of people here in the valley had seen it. The local newspaper ran a story saying it was a C-130 on a secret mission from Nellis. Well, doctor, I flew C-130s, and at 150 feet they'd rattle your bones. This was no C-130. I don't know what it was. I'm not saying it was extraterrestrial, but I'm telling you it wasn't flying; it was floating, and I don't know of any technology that allows that.
 
 [01:19:38] Edgar Mitchell:  
-Yeah, Art, I don't doubt your story because I've heard the same story. I've talked with a lot of people, and investigators I work with have talked with a lot of people have had very similar experiences in the same area. This was
+Yeah, Art, I don't doubt your story because I've heard the same story. I've talked with a lot of people, and investigators I work with have talked with a lot of people have had very similar experiences in the same area. And-
 
 [01:19:53] Art Bell:  
-Not a light, Doctor. It was.
-
-[01:19:55] Unknown Speaker 2:  
-No...
+This was not a light, Doctor. It was-
 
 [01:19:55] Edgar Mitchell:  
-No,
+No, no, no. I know, I know.
 
 [01:19:55] Art Bell:  
-I know. It was. I see the black body of the craft. Yeah,
+It was- I see the black body of the craft.
 
 [01:19:59] Edgar Mitchell:  
-I have. I have been working with people who are working on precisely those sorts of things, and there's just too many of them to ignore. And I don't have the answers. That's why I'm convinced that there's a classified domain of information that needs to be released in this whole area, so that we can talk about it. It's got to be released.
+Yep. I have. I have been working with people who are working on precisely those sorts of things, and there's just too many of them to ignore. And I don't have the answers. That's why I'm convinced that there's a classified domain of information that needs to be released in this whole area, so that we can talk about it. It's got to be released.
 
 [01:20:24] Art Bell:  
-Do
+Do you know-
 
 [01:20:24] Edgar Mitchell:  
-You know? One of the more go ahead.
+One of the more- go ahead.
 
 [01:20:25] Art Bell:  
 Do you know of things that you can't talk about?

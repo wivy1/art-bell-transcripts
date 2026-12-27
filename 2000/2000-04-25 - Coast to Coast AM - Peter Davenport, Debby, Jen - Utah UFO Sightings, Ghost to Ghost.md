@@ -563,13 +563,37 @@ So anyway, my wife went to California with one of her girlfriends, seeing a bunc
 Right. Okay.
 
 [00:26:59] Caller 1 (Marshall):  
-Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and our basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs. Walking upstairs. Oh, walking right past me, probably 20 feet away. I'm going, whoa! There's somebody else in the house.
+Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and our basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs.
+
+[00:27:18] Art Bell:  
+Walking upstairs.
+
+[00:27:20] Caller 1 (Marshall):  
+Oh, walking right past me, probably 20 feet away. I'm going, whoa! There's somebody else in the house.
 
 [00:27:25] Art Bell:  
-Oh, you but yeah, people sit and they listen to this, and it just sort of they hear this, but honest, to God, truth. You cannot understand the terror when you've got a deadbolt and someone's in your house.
+Oh, you, boy, yeah, people sit and they listen to this, and it just sort of, they hear this, but-
+
+[00:27:29] Caller 1 (Marshall):  
+Well, this is honest to God truth.
+
+[00:27:30] Art Bell:  
+You cannot understand the terror when you've got a deadbolt and someone's in your house.
 
 [00:27:36] Caller 1 (Marshall):  
-So I gently reach into the deal, grab my nine millimeter, cocked and loaded. Oh. I'm searching the house. Oh. Because there's somebody in here with me. I search that whole house head to toe, and there's nothing there. And after that, I believed everything my wife and my kids told me. Because I'll tell you what, it's just frightening. It's just, it just, you know, it just makes your hair on the.
+So I gently reach into the deal, grab my nine millimeter, cocked and loaded.
+
+[00:27:40] Art Bell:  
+Oh.
+
+[00:27:40] Caller 1 (Marshall):  
+I'm searching the house.
+
+[00:27:42] Art Bell:  
+Oh.
+
+[00:27:42] Caller 1 (Marshall):  
+Because there's somebody in here with me. I search that whole house head to toe, and there's nothing there. And after that, I believed everything my wife and my kids told me. Because I'll tell you what, it's just frightening. It's just, it just, you know, it just makes your hair on the back of your head-
 
 [00:27:55] Art Bell:  
 And you're saying that toward the end, as you were remodeling the house,

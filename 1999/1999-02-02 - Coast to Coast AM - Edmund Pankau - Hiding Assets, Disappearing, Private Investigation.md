@@ -356,13 +356,13 @@ You just might be opening Pandora's box there, pal.
 Well, no, no. Look, the door is being opened by those dispensing this thing to kill all the hemp plants. That's opening the door. All this is doing is trying to pull it back shut again.
 
 [00:31:16] Caller 5:  
-Well, that we are Daconil does slow the process down a bit from what we gather of it, but we just can't get the.
+Well, that we are... Daconil does slow the process down a bit from what we gather of it, but we just can't get the-
 
 [00:31:27] Art Bell:  
-No, we lost him. We lost him. Sorry about that. Your phone. Wildcard line, you're on the air.
+Yep, we lost him. We lost him. Sorry about that. Your phone. Wildcard line, you're on the air. Hi.
 
 [00:31:35] Caller 6 (Andrew):  
-Hi. Hi, this is Andrew calling you from Whidbey Island.
+Hi, this is Andrew calling you from Whidbey Island.
 
 [00:31:38] Art Bell:  
 Ah, yes, Andrew. How are you?

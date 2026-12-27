@@ -1379,19 +1379,25 @@ Say it. Say it. What? Say it. She's not going to say it.
 No.
 
 [01:20:36] Caller 26:  
-Sorry, Art. She took off. I had. I had the. The phone was ringing before, and.
+Sorry, Art. She took off. I had, I had the... The phone was ringing before, and-
 
 [01:20:41] Art Bell:  
-And she was uttering all. She was saying, “Art Bell, Art Bell, Art Bell, Art Bell,” but the moment you connected... She was. She was talking.
+And she was uttering all- she was saying, “Art Bell, Art Bell, Art Bell, Art Bell,” but the moment you connected... that was it.
 
-[01:20:48] Caller 26:  
-I heard you before, but then.
+[01:20:47] Caller 26:  
+She was, she was talking. I had you before, but then-
 
 [01:20:49] Art Bell:  
-Stage fright. Get through, so.
+Stage fright.
+
+[01:20:49] Caller 26:  
+I didn't get through, so-
+
+[01:20:50] Art Bell:  
+Yeah.
 
 [01:20:50] Caller 26:  
-Yeah, I'll try again. Thanks.
+I'll try again. Thanks.
 
 [01:20:51] Art Bell:  
 All right, goodbye. I don't know if I believe that or not. Wildcard line, you're on the air. Hello.

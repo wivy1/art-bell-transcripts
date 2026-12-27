@@ -2216,16 +2216,22 @@ It's. I mean, we're the toolmakers. That's what we do. That's how we have surviv
 Yes, but it may be getting a bit ahead of us.
 
 [02:17:51] Caller 37:  
-Now, now that's a good possibility. That's a good possibility. We are progressing ever faster. The the the.
+Now, now that's a good possibility. That's a good possibility. We are progressing ever faster. The-
 
 [02:17:59] Art Bell:  
 I'm not sure the social structure or change is keeping up with the change in technology.
 
 [02:18:04] Caller 37:  
-Well, no, no, I agree with you there. The more I look around at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we socially spring forth from. Yeah, socially.
+Well, no, no, I agree with you there. The more I look around at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we
+
+[02:18:20] Art Bell:  
+Socially. Yes.
+
+[02:18:20] Caller 37:  
+spring forth from. Yeah, socially.
 
 [02:18:21] Art Bell:  
-All right, sir. Thank you very much for the call, and have a good morning. Again, let me go to my international line. You're on the air. Good morning.
+Uh-huh. All right, sir. Thank you very much for the call, and have a good morning. Again, let me go to my international line. You're on the air. Good morning.
 
 [02:18:28] Caller 38:  
 Oh, hi, Art.

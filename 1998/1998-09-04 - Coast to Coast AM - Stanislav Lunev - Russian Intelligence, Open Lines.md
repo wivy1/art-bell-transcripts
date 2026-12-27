@@ -2300,25 +2300,31 @@ Hello, Bob.
 Don't you find it kind of interesting that a supposedly high-ranking intelligence officer doesn't know what a double agent is?
 
 [03:16:57] Art Bell:  
-He knew
+He knew.
 
 [03:16:58] Caller 19 (Bob):  
-only after you mentioned it, and then it was a.
+Only after you mentioned it, and then it was a "No."
 
 [03:17:01] Art Bell:  
 Look, you've got to remember, we're dealing with English here. When I got down and I said "working for the USSR or the Soviet Union and America," he said, "Oh no!" Immediate reaction. So.
 
 [03:17:11] Caller 19 (Bob):  
-Yeah, after you explained it, and also the little giggle factor when the UFO question was mentioned. Yeah. I wouldn't put too much stock. Well,
+Yeah, after you explained it, and also the little giggle factor when the UFO question was mentioned.
+
+[03:17:19] Art Bell:  
+Yeah.
+
+[03:17:20] Caller 19 (Bob):  
+I wouldn't put too much stock-
 
 [03:17:21] Art Bell:  
-our government officials giggle too.
+Well, our government officials giggle too.
 
 [03:17:24] Caller 19 (Bob):  
-You're quite an apologist, aren't you?
+You're quite an apologist, ain't you?
 
 [03:17:26] Art Bell:  
-No, I'm just telling you the truth. Our government officials giggle about that question all the time. You do. Well, that that there is yet another candidate for Mensa. They better grab them up quick. Wildcard line, you're on the air.
+No, I'm just telling you the truth. Our government officials giggle about that question all the time. Do you- do you- Well, that- that- there is yet another candidate for Mensa. They better grab them up quick. Wildcard line, you're on the air.
 
 [03:17:48] Caller 20:  
 Hi. Yes, Mr. Bell.

@@ -1793,10 +1793,28 @@ Yes, sir.
 All right. Yeah, that's a very, very good question, Sean. People dead?
 
 [02:22:59] Sean David Morton:  
-Well, the answer is primarily military grade. It's coming from, it's the only people that have the ability to make it like that are either the U.S. government, which means its stockpiles have been stolen, or it's coming directly from the Iraqis. I think that there's going to be, well, it's just this is one of those Captain Obvious things. I mean, it's just going to, it's one of those things that's going to continue. You are going to see, you know, I don't see thousands of people dead. You know, there's maybe dozens of people that are probably directly affected by it here in the United States. The only thing I can tell you specifically about it, I mean, there are a series of isolated incidences. I think that they're probably going to pin a lot of the anthrax attacks directly on Saddam, which is going to be another reason why we're going to go after him. And of course, the next big thing is not only going to be anthrax to the mail, but also anthrax actually dusted onto money and then distributed into the.
+Well, the anthrax-
+
+[02:23:00] Art Bell:  
+People sick?
+
+[02:23:01] Sean David Morton:  
+The anthrax is primarily military grade. It's coming from, it's the only people that have the ability to make it like that are either the U.S. government, which means its stockpiles have been stolen, or it's coming directly from the Iraqis. I think that there's going to be, well, it's just this is one of those Captain Obvious things. I mean, it's just going to, it's one of those things that's going to continue. You are going to see, you know, I don't see thousands of people dead. You know, there's maybe dozens of people that are probably directly affected by it here in the United States. The only thing I can tell you specifically about it, I mean, there are a series of isolated incidences. I think that they're probably going to pin a lot of the anthrax attacks directly on Saddam, which is going to be another reason why-
+
+[02:23:47] Art Bell:  
+Mm-hmm.
+
+[02:23:47] Sean David Morton:  
+We're going to go after him.
+
+[02:23:49] Art Bell:  
+Sure.
+
+[02:23:49] Sean David Morton:  
+And of course, the next big thing is not only going to be anthrax to the mail, but also anthrax actually dusted onto money and then distributed into the-
 
 [02:23:55] Art Bell:  
-We are going to need a new reason to go after Saddam. In other words, Samuel is not going to do it to actually mount a big military force against Saddam or do anything else.
+We are going to need a new reason to go after Saddam. In other words, same old, same old is not going to do it. To actually mount a big military force against Saddam or do anything else-
 
 [02:24:06] Sean David Morton:  
 Right.

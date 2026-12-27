@@ -74,10 +74,22 @@ Oh yeah, and you know we're all startled.
 So things hanging in the air.
 
 [00:08:32] Whitley Strieber:  
-Yeah, and I think to myself, could that be a helicopter? Because there's helicopters with red running lights. I don't see anything about this. I'm just waiting to see. The object moves. It. I believe it rose, and then it moved to the right, hung there for a while, and then it starts to come slowly, much more slowly than an airplane. We see planes flying past all the time. It's a very clear night, and there's a lot of air traffic around there. It begins to move toward us until it is directly overhead, and it just sits there. And I'm telling you, Art, I've seen in my life. I always joke that I've hardly ever seen a UFO except from the inside, and I have seen three objects in my life that could have been UFOs, but never anything as long term as this. This was really amazing.
+Yeah, and I think to myself, could that be a helicopter? Because there's helicopters with red running lights. I don't see anything about this. I'm just waiting to see. The object moves. It. I believe it rose, and then it moved to the right, hung there for a while, and then it starts to come slowly, much more slowly than an airplane. We see planes flying past all the time. It's a very clear night, and there's a lot of air traffic around there. It begins to move toward us until it is directly overhead, and it just sits there. And I'm telling you, Art, I've seen in my life. I always joke that I've hardly ever seen a UFO except from the inside.
+
+[00:09:18] Art Bell:  
+Uh-huh.
+
+[00:09:19] Whitley Strieber:  
+And I have seen three objects in my life that could have been UFOs, but never anything as long term as this. This was really amazing.
 
 [00:09:28] Art Bell:  
-I hear you. I've had the same experience. It changes you. Changes you. Yes, oh no doubt.
+I hear you. I've had the same experience. It changes you.
+
+[00:09:31] Whitley Strieber:  
+Changes you.
+
+[00:09:32] Art Bell:  
+Yes, oh no doubt.
 
 [00:09:32] Whitley Strieber:  
 And my wife saw it for the really for the first time, and she was. We were awed.

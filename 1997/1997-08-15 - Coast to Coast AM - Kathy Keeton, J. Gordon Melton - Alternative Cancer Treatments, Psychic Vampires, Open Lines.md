@@ -3934,13 +3934,19 @@ Exactly.
 A religion. There, I saw on CNN the other day, and this was serious. Hundreds, thousands of people are going to this location where there is a bust of Elvis that cries. Serious. And they're going and visiting and virtually worshiping the crying Elvis.
 
 [02:53:58] Caller 34 (Michael):  
-That's strange. Kind of like a.
+That's strange. Kind of like a-
 
 [02:54:00] Art Bell:  
-It's no yeah no stranger than. No no stranger than my vampires.
+It's no, yeah, no stranger than-
+
+[02:54:02] Caller 34 (Michael):  
+Saint Mary or something.
+
+[02:54:04] Art Bell:  
+No, no stranger than my vampires.
 
 [02:54:06] Caller 34 (Michael):  
-We know it's strange, you know. I wanted to ask the priest that was on earlier.
+Well, you know what's strange, you know? I wanted to ask the priest that was on earlier.
 
 [02:54:11] Art Bell:  
 Yes.

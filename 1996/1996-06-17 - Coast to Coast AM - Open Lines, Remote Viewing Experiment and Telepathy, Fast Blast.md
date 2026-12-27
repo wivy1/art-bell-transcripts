@@ -3124,19 +3124,31 @@ We're not quite dancing naked, but we're close.
 All right, my friend. Thank you. West, west of the Rockies. You're on the air.
 
 [02:20:01] Caller 73:  
-Good morning, Ot.
+Good morning, Art.
 
 [02:20:02] Art Bell:  
 Good morning.
 
 [02:20:02] Caller 73:  
-Ah, yes. One thing about the chupacabra, pronouncing that right.
+Ah, yes. One thing about the chucacabra, if I'm pronouncing that right.
 
 [02:20:07] Art Bell:  
-Chupacabra, sir. Say it. Say it. Say. Let me hear you. Chupacabra.
+Chupacabra, sir. Say it.
+
+[02:20:10] Caller 73:  
+Okay.
+
+[02:20:10] Art Bell:  
+Say it. Say- let me hear you. Chupacabra.
 
 [02:20:13] Caller 73:  
-Not bad. One thing you haven't hit on when it comes to that little creature, for it to avoid humans the way it does and everything, it would have to have an IQ of about three hundred. Well. If that would be the case, we couldn't let it live, and we would have to keep it in the cage if we did.
+Not bad. One thing you haven't hit on when it comes to that little creature, for it to avoid humans the way it does and everything, it would have to have an IQ of about three hundred.
+
+[02:20:26] Art Bell:  
+Well.
+
+[02:20:26] Caller 73:  
+And if that would be the case, we couldn't let it live and would have to keep it in the cage if we did.
 
 [02:20:29] Art Bell:  
 All right, sir. Thank you. First-time caller line. You're on the air. Well, that wasn't clear.

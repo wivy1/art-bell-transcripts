@@ -1721,13 +1721,19 @@ And, Art, I know that you can contribute to this, the safety of this country, an
 All right, all right. I've already done that, sir. And listen, I'll tell you right off the bat then I talked to Ed Dames, who I've got scheduled for next Wednesday. Now, listen to me carefully, everybody. What we do on this program, I've got a full week of guests scheduled next week, but with the following caveat: if the United States mounts an attack, I will disassemble all guests who are scheduled. That caveat being in place, I would assume there's at least a possibility that for a period of time we'll get back to some of the things we normally do here. Ed Dames is scheduled on Wednesday, moved from this last Wednesday to the following Wednesday, and I had a conversation with him on the phone earlier tonight that just scared the hell out of me, really scared the hell out of me. And in terms of where they are, Ed Dames has already supplied a drawing of specifically and exactly where Bin Laden is and from where this attack was mounted. But he has had further things to say to me. To say to me earlier in the day today that just were really, really frightening, and I would have to give a lot of thought to whether I would air these things or not. We may. East of the Rockies, you're on the air. Hello.
 
 [01:58:19] Caller 30:  
-Hello. Hello. Hi.
+Hello.
+
+[01:58:20] Art Bell:  
+Hello.
+
+[01:58:21] Caller 30:  
+Hi.
 
 [01:58:21] Art Bell:  
 Hi.
 
 [01:58:21] Caller 30:  
-Oh, hi! Didn't know I was on. Well, time for the. Well, thanks for having me.
+Oh, Art, hi! Didn't know I was on. Well, time for the... Well, thanks for having me.
 
 [01:58:25] Art Bell:  
 Sure.

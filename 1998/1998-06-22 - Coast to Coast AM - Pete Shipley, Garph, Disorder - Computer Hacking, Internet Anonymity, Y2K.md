@@ -3956,7 +3956,28 @@ Microsoft likes little toadies who will do what they're told and won't question 
 I see. Well, again, my basic question was: both of those browsers, are they safe or not?
 
 [03:40:53] Garph:  
-Netscape is, I feel, is quite a bit safer, mainly because. A car is as safe as its driver. What? A car is as safe as its driver. And a car is also safer if the hood is not welded shut, like Microsoft's offering is. Good point.
+Netscape is, I feel, is quite a bit safer, mainly because-
+
+[03:40:56] Pete Shipley:  
+A car is as safe as its driver.
+
+[03:40:58] Garph:  
+What?
+
+[03:40:59] Pete Shipley:  
+A car is as safe as its driver.
+
+[03:41:01] Garph:  
+Mm-hmm.
+
+[03:41:03] Art Bell:  
+So, so-
+
+[03:41:03] Garph:  
+And a car is also safer if the hood is not welded shut, like Microsoft's offering is.
+
+[03:41:09] Pete Shipley:  
+Good point.
 
 [03:41:10] Art Bell:  
 All right, Wildcard Line, you're on the air with the group.

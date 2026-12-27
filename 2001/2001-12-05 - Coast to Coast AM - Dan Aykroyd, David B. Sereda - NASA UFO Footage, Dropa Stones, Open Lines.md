@@ -28,7 +28,19 @@ Thank you. You know, I have never listened to your program until after nine elev
 You know, you're probably right in that a lot of people like yourself were traumatized and couldn't sleep after that event, after the nine eleven event. And I bet I got a lot of listeners that way, huh?
 
 [00:11:08] Caller 1:  
-One thing I want to bring up, you-you know-I keep hearing you talking about what to do with Bin Laden if they-if they catch him. Yes. I don't know if this has come up or not, but you know, truth serum to have him captured alive, truth serum, and find out what he knows not only about areas in, but the other couple of countries we've been concerned about. So that was my only thought about that.
+One thing I want to bring up, you-you know-I keep hearing you talking about what to do with Bin Laden if they-if they catch him.
+
+[00:11:13] Art Bell:  
+Yes.
+
+[00:11:14] Caller 1:  
+I don't know if this has come up or not, but you know, truth serum to have him captured alive.
+
+[00:11:20] Art Bell:  
+Yeah.
+
+[00:11:21] Caller 1:  
+Truth serum, and find out what he knows not only about areas in, but the other couple of countries we've been concerned about. So that was my only thought about that.
 
 [00:11:31] Art Bell:  
 In other words, and so for that reason, because of the intelligence you could get about Al Qaeda's plans around the world, yeah, sure, strap him down, inject him with some irresistible juice.

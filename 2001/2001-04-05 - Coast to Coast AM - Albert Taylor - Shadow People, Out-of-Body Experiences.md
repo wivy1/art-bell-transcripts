@@ -1614,10 +1614,22 @@ I understand. All right. So there you are. Same thing again. Afraid to go to sle
 And can I ask you this? What- do you know what you might be afraid of?
 
 [01:38:22] Art Bell:  
-Yeah, of the. I can answer. Of the fear of being paralyzed again. In fact, I've got somebody here Fast Blasting that after the experience, and yanking themselves out of it, they threw up. Oh. Nauseated.
+Yeah, of the- I can answer it. Of the fear of being paralyzed again. In fact, I've got somebody here Fast Blasting that after the experience, and yanking themselves out of it, they threw up.
+
+[01:38:34] Albert Taylor:  
+Oh.
+
+[01:38:34] Art Bell:  
+Nauseated. Threw-
 
 [01:38:35] Albert Taylor:  
-Threw up. That steak sandwich they had the night before.
+Oh.
+
+[01:38:35] Art Bell:  
+Threw up.
+
+[01:38:37] Albert Taylor:  
+That bad steak sandwich they had the night before, I think.
 
 [01:38:39] Art Bell:  
 Maybe not. Maybe it was the incomplete experience.

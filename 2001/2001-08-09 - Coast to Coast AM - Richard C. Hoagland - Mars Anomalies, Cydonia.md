@@ -848,13 +848,13 @@ Yeah.
 I appreciate the call. Thank you. And that's what they do have. They have a, kind of a subtle brilliance, and if you don't recognize subtle brilliance, then I suppose they seem dumb to you. But you've got to look for the small things. If you look carefully in a smart cat's eyes, the intellect is unmistakable. East of the Rockies, you're on the air. Good morning.
 
 [00:34:50] Caller 12 (Dave Crawford):  
-Hi, I'm Dave Crawford, in Scranton, Pennsylvania.
+Hi, I'm Dave Crawford, in Scranton, Pennsylvania. How you doing?
 
 [00:34:53] Art Bell:  
-Yes, hi, Dave.
+Yes, hi. Hi, Dave.
 
 [00:34:53] Caller 12 (Dave Crawford):  
-Hi, I don't know what happened to the guy from the day you had your tooth pullout. You were going to have someone on from Oregon to report.
+Hi. How you doing? What happened to the guy from the day you had your tooth pulled out? You were going to have someone on from Oregon to report.
 
 [00:35:01] Art Bell:  
 Oh yes, well he has simply been moved, and he will be on Monday.
@@ -869,13 +869,25 @@ Yeah, he'll be on Monday, this coming Monday.
 How did you make out with your tooth? You didn't mention it.
 
 [00:35:17] Art Bell:  
-Well, no, you don't want to talk about your.
+Well, I-
+
+[00:35:18] Caller 12 (Dave Crawford):  
+Know you don't want to
+
+[00:35:18] Art Bell:  
+It was-
 
 [00:35:19] Caller 12 (Dave Crawford):  
-Almost, I understand now.
+talk about your illness. I understand that.
 
 [00:35:20] Art Bell:  
-I didn't hear you. Well, it was under. You see, it was this. I had about 1995 or six. I had this root canal done, so they could put a bridge on. And they put the bridge on, and they put it on with super duper glue or whatever. So the bridge didn't come off. So they had to drill down through the bridge into the tooth. And it turns out that lucky me, most normal people have two roots, right?
+No.
+
+[00:35:20] Caller 12 (Dave Crawford):  
+But I didn't hear you.
+
+[00:35:21] Art Bell:  
+Well, it was under. You see, it was this. I had about 1995 or six. I had this root canal done, so they could put a bridge on. And they put the bridge on, and they put it on with super duper glue or whatever. So the bridge didn't come off. So they had to drill down through the bridge into the tooth. And it turns out that lucky me, most normal people have two roots, right?
 
 [00:35:45] Caller 12 (Dave Crawford):  
 Right.
