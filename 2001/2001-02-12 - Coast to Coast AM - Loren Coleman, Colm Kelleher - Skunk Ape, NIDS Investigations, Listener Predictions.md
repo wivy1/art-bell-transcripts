@@ -815,7 +815,7 @@ Well, I guess there's two choices. Either you're being invited to see what you s
 Well, the data goes both ways. There's definitely aberrancies in perception from what people report and see. I mean, we even have people who go in two people go into the same incident and report different things, different features of craft, which seems to me to be fairly indicative. Number one of eyewitness unreliability, but also number two of this whole facet of interactions with psychology, the short answer is we really don't have enough data to say. And
 
 [01:40:56] Art Bell:  
-John in Brooklyn, Ohio, asked a question on. We have a little facility here called Fast Blast where they can send a computer question, and he says hi, Art. In the UFO phenomenology section of the NIDS website, under the news items section, there are articles about UFO encounters that occurred in China, but for some reason they cannot be accessed.
+John in Brooklyn, Ohio, asked a question on. We have a little facility here called Fast Blast where they can send a computer question, and he says, "Hi, Art. In the UFO phenomenology section of the NIDS website, under the news items section, there are articles about UFO encounters that occurred in China, but for some reason they cannot be accessed."
 
 [01:41:20] Colm Kelleher:  
 They cannot be accessed?

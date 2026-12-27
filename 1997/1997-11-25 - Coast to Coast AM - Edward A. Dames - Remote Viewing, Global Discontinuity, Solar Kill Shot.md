@@ -1658,7 +1658,7 @@ So, in other words, he's got the right idea. If you could be way below sea level
 That's correct. I am. I plan upon going below it.
 
 [02:31:27] Art Bell:  
-All right. One last, kind of an interesting question to ask. Art, please ask Ed. Would the Great Pyramid be a good place to be to ride this out?
+All right. One last, kind of an interesting question to ask. "Art, please ask Ed. Would the Great Pyramid be a good place to be to ride this out?"
 
 [02:31:41] Edward A. Dames:  
 Inside?

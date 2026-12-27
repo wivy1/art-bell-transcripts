@@ -2315,7 +2315,7 @@ So that proves two things: one, yes, there is something, and two, yes, it can be
 This is Coast to Coast AM with Art Bell.
 
 [02:49:24] Art Bell:  
-Here is a actually a fax from Lee. Thank you, Lee. Howdy, Art. I tried. I tickled that area as per your guest's instructions, and almost immediately began to laugh uncontrollably. Belly laughs, the applause - it could be heard throughout the house. Even now, almost 45 minutes later, I still feel strangely elevated. There definitely is something going on here. Well, the basis of Neil Slade's presentation tonight I found rather compelling, and I think that a great deal of what he said has a basis in truth. It makes - it simply makes sense if you got a chance to hear most of it. It simply makes sense. The only argument, as I now endlessly repeat that I have with it is its ultimate use. East of the Rockies, you're on the air. Hi.
+Here is a actually a fax from Lee. Thank you, Lee. "Howdy, Art. I tried. I tickled that area as per your guest's instructions, and almost immediately began to laugh uncontrollably. Belly laughs, the applause - it could be heard throughout the house. Even now, almost 45 minutes later, I still feel strangely elevated. There definitely is something going on here." Well, the basis of Neil Slade's presentation tonight I found rather compelling, and I think that a great deal of what he said has a basis in truth. It makes - it simply makes sense if you got a chance to hear most of it. It simply makes sense. The only argument, as I now endlessly repeat that I have with it is its ultimate use. East of the Rockies, you're on the air. Hi.
 
 [02:50:22] Caller 13:  
 Yeah, I'm looking for Art.

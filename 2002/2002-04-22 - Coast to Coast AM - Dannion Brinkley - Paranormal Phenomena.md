@@ -924,7 +924,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:52] Art Bell:  
-You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody fast blast to me. Hey Art, where can I get what he's smoking? Well, you sir are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented, and so you sir don't know what you're talking about.
+You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody fast blast to me. "Hey Art, where can I get what he's smoking?" Well, you sir are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented, and so you sir don't know what you're talking about.
 
 [01:01:25] Art Bell:  
 I really think most people are very curious about what happens to them when they die.

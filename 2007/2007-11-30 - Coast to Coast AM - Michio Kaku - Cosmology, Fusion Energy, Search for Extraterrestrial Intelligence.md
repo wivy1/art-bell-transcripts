@@ -890,7 +890,7 @@ Okay, it depends on which estimate you choose. Okay, Frank Drake, the astronomer
 Okay.
 
 [01:32:42] Michio Kaku:  
-So, given these numbers, and now given the fact that our ability to scan the stars will be increased by factor of a thousand, factor of a thousand. Okay. We're now in the ballpark. Okay. It's no longer 0.0001% probability of finding something. Now I think we have a few percent probability. We're you know we're on the radar screen now. Before we were not even on the radar screen. Now I think we have enough quote radar ability to scan a thousand times more efficiently.
+So, given these numbers, and now given the fact that our ability to scan the stars will be increased by factor of 1,000, factor of 1,000. Okay. We're now in the ballpark. Okay. It's no longer 0.0001% probability of finding something. Now I think we have a few percent probability. We're you know we're on the radar screen now. Before we were not even on the radar screen. Now I think we have enough quote radar ability to scan 1,000 times more efficiently.
 
 [01:33:15] Art Bell:  
 Okay, let's just take the numbers and the numbers of Earth-like planets that now are considered possible with what we know versus 1,000 times better listening capacity. Right. What do you suppose that makes it percentage wise? Right.

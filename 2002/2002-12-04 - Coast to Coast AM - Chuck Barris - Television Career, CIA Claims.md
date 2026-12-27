@@ -1967,7 +1967,7 @@ I've noticed that a lot of artists say luck, and they actually carry a little bi
 Well, yeah, I know. I never felt that. I never felt guilty about anything like that. You know, I think when you work hard and get that, there's the luck and I think and timing are almost the same thing.
 
 [02:01:59] Art Bell:  
-Wanda in Escondido writes on the computer to me, Hey Art, tell Chuck I watched all his shows and I loved them, and most of all the Gong Show. And I'll bet he was laughing all the way to the bank while the critics were blasting his shows.
+Wanda in Escondido writes on the computer to me, "Hey Art, tell Chuck I watched all his shows and I loved them, and most of all the Gong Show. And I'll bet he was laughing all the way to the bank while the critics were blasting his shows."
 
 [02:02:09] Chuck Barris:  
 That's true.

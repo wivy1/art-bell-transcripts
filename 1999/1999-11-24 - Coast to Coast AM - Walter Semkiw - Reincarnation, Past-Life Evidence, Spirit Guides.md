@@ -236,7 +236,7 @@ This time, have you ever thought of the quickening in regards to this? I'm sure 
 Of course, I have. And you know,
 
 [00:31:16] Caller 3:  
-A thousand years ago.
+1,000 years ago.
 
 [00:31:17] Art Bell:  
 And is all that manifesting itself right now?

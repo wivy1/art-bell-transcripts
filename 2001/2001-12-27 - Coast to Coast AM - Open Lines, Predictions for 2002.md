@@ -310,7 +310,7 @@ I'm only able to get 50 nanowatts out of 5,000 or near 6,000 diodes. It's not ve
 So we're not going to be powering any little toys with it.
 
 [00:36:53] Caller 4 (Charlie):  
-Well, I expect a better model to have a nanowatt per diode and be able to have a trillion diodes per square centimeter.
+Well, I expect a better model to have a nanowatt per diode and be able to have 1 trillion diodes per square centimeter.
 
 [00:37:04] Art Bell:  
 Whew. So all that would be done on a board?

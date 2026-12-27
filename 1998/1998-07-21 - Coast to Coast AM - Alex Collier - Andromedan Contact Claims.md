@@ -640,7 +640,7 @@ Oh yes, sir. It sure is. And you know, we're about to come out of the age of den
 All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover-up, is about to come to an end. Hmm. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:53:43] Art Bell:  
-From Michael in Forest Park, Georgia, Art, I'm surprised that you have not come to the conclusion I have about this regarding the night thing with the Russians, because you mentioned night vision. Remember, why did we win Desert Storm? Because we had night vision and the Iraqis did not. Need I say more? No, you need not. It's a good point.
+From Michael in Forest Park, Georgia, "Art, I'm surprised that you have not come to the conclusion I have about this regarding the night thing with the Russians, because you mentioned night vision. Remember, why did we win Desert Storm? Because we had night vision and the Iraqis did not. Need I say more?" No, you need not. It's a good point.
 
 [00:54:41] Art Bell:  
 All right. Now, I guess we probably, with Alex, had better go back to the beginning here. What's making that noise, anyway? What kind of crazy noise is that? Oh well. Alex, we better go back to the beginning. And it began, I guess, for you. You say in 1964, and a lot of people, when they hear an extraterrestrial contactee, you know, they roll their eyes and they go, "Oh come on, somebody in touch with the Andromedans? Oh come on." So tell us how it happened.

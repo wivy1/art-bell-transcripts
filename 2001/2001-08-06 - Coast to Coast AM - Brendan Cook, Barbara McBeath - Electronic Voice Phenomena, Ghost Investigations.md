@@ -1559,7 +1559,7 @@ I get a lot of questions by computer with something called Fast Blast, which peo
 We have had a ghost voice come in and say a word prior to one of us saying that word.
 
 [01:42:23] Art Bell:  
-All right, that leads to another question from Mike in Las Vegas. Art, I notice the voices usually come when they are interacting? Have they ever considered that it might be their own thoughts that are being recorded?
+All right, that leads to another question from Mike in Las Vegas. "Art, I notice the voices usually come when they are interacting? Have they ever considered that it might be their own thoughts that are being recorded?"
 
 [01:42:38] Barbara McBeath:  
 Yes, we've had that brought up to us.

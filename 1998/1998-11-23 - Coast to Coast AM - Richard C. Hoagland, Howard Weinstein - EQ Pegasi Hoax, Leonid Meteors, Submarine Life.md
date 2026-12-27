@@ -2843,7 +2843,7 @@ Well, I guess it's on the way to me. Had you heard rumors, or did any - did you 
 You know, a submarine is a platform, and we can deliver equipment and people and do all kinds of things. So, if there was sabotage to be done and a submarine could take part in it, I'm sure it has happened in the past.
 
 [02:34:28] Art Bell:  
-Art, I was a communications officer for many years, but in the HF and higher range satellite, would you please ask Howard how ELF works? Do the messages come in super slow, or just an alert? Then they come up for faster communications. How fast can they modulate ELF? I've heard they can actually modulate at higher rates than the carrier frequency, which I thought was impossible.
+"Art, I was a communications officer for many years, but in the HF and higher range satellite, would you please ask Howard how ELF works? Do the messages come in super slow, or just an alert? Then they come up for faster communications. How fast can they modulate ELF? I've heard they can actually modulate at higher rates than the carrier frequency, which I thought was impossible."
 
 [02:34:56] Howard Weinstein:  
 We used, Art, the lowest frequencies that we used when I was in VLF was about between 13 and 15 kilohertz. ELF was not used when I was in. It's fairly new, as far as I can tell, and I hate to say it, Art, but as you know, I've been a ham for over 30 years, and worked in RF for some years, and I am really not very familiar with propagation or modulation techniques used for ELF and communicating with submarines.

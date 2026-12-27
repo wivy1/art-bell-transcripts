@@ -446,7 +446,7 @@ And he said, "You know, that's the average that I could see for addicts." Well, 
 Sure is.
 
 [00:53:56] Heber Jentzsch:  
-Or it's you know it runs close to you know a million crimes in a year, whatever. The point simply being that there is a way to turn this thing around, and we can do something about it. So, no, Scientology uses its capabilities to help other people. And by the way, can I give a number if they want more information?
+Or it's you know it runs close to you know 1 million crimes in a year, whatever. The point simply being that there is a way to turn this thing around, and we can do something about it. So, no, Scientology uses its capabilities to help other people. And by the way, can I give a number if they want more information?
 
 [00:54:16] Art Bell:  
 Of course.

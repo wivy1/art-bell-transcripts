@@ -529,7 +529,7 @@ Ah, man, we I we have got so much to talk about. This story is just it's just a 
 So fire away.
 
 [00:40:34] Art Bell:  
-All right, this will take a few emails, you know, from people. One, we'll start a softball here. Hey Art, I distinctly heard Ed tell George a few weeks ago that he was moving to the Ukraine. Well, you told me that too. I was kind of half asleep when he said that. Did he really say that? And if it's so, why?
+All right, this will take a few emails, you know, from people. One, we'll start a softball here. "Hey Art, I distinctly heard Ed tell George a few weeks ago that he was moving to the Ukraine." Well, you told me that too. "I was kind of half asleep when he said that. Did he really say that? And if it's so, why?"
 
 [00:40:56] Edward A. Dames:  
 I am moving to Ukraine permanently. In fact, I spent half my time there. Now I'm moving there permanently in late spring. For personal reasons, my fiancée lives there.

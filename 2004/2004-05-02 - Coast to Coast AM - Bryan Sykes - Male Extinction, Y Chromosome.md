@@ -735,10 +735,10 @@ Sure. Sure.
 And it's an incredible fact that the DNA in a man of 60 has already been copied 1,000 times, and so the Y chromosome in a man of 60 has been copied 1,000 times, and although the other chromosomes have also been copied over time. They actually spend a bit hard to get across, but they actually spend half their time not in the cells that produce sperm, but in the cells that produce eggs, because they sort of swap around from males to females as the generations pass.
 
 [01:19:49] Art Bell:  
-So you're saying, in a man of 60 years of age, it's like his Y has been copied on a bad copying machine a thousand times.
+So you're saying, in a man of 60 years of age, it's like his Y has been copied on a bad copying machine 1,000 times.
 
 [01:19:57] Bryan Sykes:  
-It's a pretty good copying machine, actually, but yes, a thousand times. So that's of course not all men are 60 when they reproduce, but you can see that over a thousand generations, let's say, then that's 1 million times it's been copied, and that and without the ability to repair those mutations, clearly it's something-it's an unstable system that will degenerate, and it is.
+It's a pretty good copying machine, actually, but yes, 1,000 times. So that's of course not all men are 60 when they reproduce, but you can see that over 1,000 generations, let's say, then that's 1 million times it's been copied, and that and without the ability to repair those mutations, clearly it's something-it's an unstable system that will degenerate, and it is.
 
 [01:20:22] Art Bell:  
 Isn't that an evolutionary outrage, Professor? I mean, why would design be such? It would be-I mean, it's like a motor company designing a car to fall apart in 20 years.

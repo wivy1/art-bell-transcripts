@@ -677,7 +677,7 @@ Circular reasoning. I see.
 Again, it wouldn't hold up 10 seconds in a court of law with a freshman law student, and yet that's how they date these things. And I've got all sorts of quotes from major brand name evolutionists who are admitting it. Hey, look, this is definitely based on circular reasoning.
 
 [00:59:48] Art Bell:  
-Okay, I understand. Here's another one for you. Hi, Art. I beg to differ with your guest. He said there was no proof that there were any other planets around any other stars. I thought the Hubble telescope had just discovered several planets around other stars. What does your guest have to say about this?
+Okay, I understand. Here's another one for you. "Hi, Art. I beg to differ with your guest. He said there was no proof that there were any other planets around any other stars. I thought the Hubble telescope had just discovered several planets around other stars. What does your guest have to say about this?"
 
 [01:00:03] Kent Hovind:  
 Okay, they discovered there was a wobble that was producing a light phenomena that was producing. As they looked at the star, it wasn't the Hubble either. It was a ground-based telescope, and it was a wobble that was producing this effect of a dark spot

@@ -1634,7 +1634,7 @@ Ha ha! By the way, you sound so very good. Bob Crane, we had Bob Crane send you 
 I know I got that lovely telephone. It's installed. I'm speaking on.
 
 [01:53:18] Art Bell:  
-What a difference it makes! All right, listen to this. Hi, Art. Please tell Father Malachi Martin, this is from a programmer in Arizona, that the Y2K problem is all too real. No hoax. It's every bit as serious as he believes it is. If the problems had begun to be addressed in the last few years, there might have been hope. Now, it's too late. Prepare, Art. There is no better preparation than faith in Christ. From a programmer in Arizona. Ah,
+What a difference it makes! All right, listen to this. "Hi, Art. Please tell Father Malachi Martin," this is from a programmer in Arizona, "that the Y2K problem is all too real. No hoax. It's every bit as serious as he believes it is. If the problems had begun to be addressed in the last few years, there might have been hope. Now, it's too late. Prepare, Art. There is no better preparation than faith in Christ." From a programmer in Arizona. Ah,
 
 [01:53:51] Malachi Martin:  
 It's very realistic.

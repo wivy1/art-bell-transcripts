@@ -1202,7 +1202,7 @@ Listen, I want to give you an opportunity. I know you have any number of books. 
 Well, I would recommend that they read Visions because that takes us 20, 50, 100 years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year 2020, and then works its way up to 2100, and I've interviewed 150 of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by 150 interviews with the scientists who are inventing the future. These are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
 
 [01:27:09] Art Bell:  
-A thousand scientists.
+1,000 scientists.
 
 [01:27:11] Michio Kaku:  
 150 scientists. 150 scientists were interviewed for the book Visions, and the book then takes you 20, 50, 100 years into the future with regards to medicine, space travel, quantum physics, robots, artificial intelligence, and talks about what life would look like in the future, as told to me by the scientists who are inventing the computers, inventing the robots, inventing the DNA therapies that will change our lifestyle. So it's the most scientifically authoritative account of the next 100 years.
