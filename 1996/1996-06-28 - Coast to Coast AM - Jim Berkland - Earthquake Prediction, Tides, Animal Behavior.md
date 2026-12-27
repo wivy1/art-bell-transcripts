@@ -2283,7 +2283,7 @@ Yeah,
 wouldn't you have to sit down and think pretty hard about it before you?
 
 [02:10:24] Jim Berkland:  
-Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October 14th to 21st had an 85% chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
+Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October 14th to 21st had an 85% chance of a 3.5 to 5.5. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
 
 [02:10:48] Art Bell:  
 Yes.
@@ -3281,7 +3281,7 @@ Yeah.
 And that accounts for where the water goes, doesn't it, Jim?
 
 [02:57:09] Jim Berkland:  
-Oh sure, that's we're the fifth wettest 2-year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to seven, and so I predicted we would have a five, and it happened already in May. I was 4.8.
+Oh sure, that's we're the fifth wettest 2-year period in the history of San Jose, and that's why when my June Syzygy went out there, it was at the printers. I showed that the previous four years that double years that topped this last two. They each were accompanied by quakes of 5.5 to 7, and so I predicted we would have a 5, and it happened already in May. I was 4.8.
 
 [02:57:37] Art Bell:  
 So not only do we have the moon, do we have these tidal forces all coming together at once in the window that we're in right now, but we have the northwest, which took probably the biggest soaking that's had in a long time. That's an awful lot coming together.

@@ -165,7 +165,7 @@ Okay. In January, there were 10 quakes measuring 6.0 or larger. Okay. In Februar
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can look, but is there a discernible pattern?
 
 [00:11:39] Charles Watson:  
-Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most six point zeros ever recorded during a year, and we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
+Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most 6.0s ever recorded during a year, and we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
 
 [00:12:09] Art Bell:  
 Yikes!
