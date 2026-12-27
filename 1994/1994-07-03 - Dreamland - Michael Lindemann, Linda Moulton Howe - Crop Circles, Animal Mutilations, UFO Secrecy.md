@@ -1219,7 +1219,7 @@ Grants Pass.
 Grants Pass, Oregon. Yes.
 
 [01:43:09] Caller 9:  
-I personally think that aliens are a lot of garbage, and the reason being that the human mind, I see, is the most powerful tool in the universe, and because of its power, it can create or conjure up, or any number of ways you want to express it, phenomenon.
+I personally think that aliens are a lot of garbage, and the reason being that the human mind, I see, is the most powerful tool in the universe, and because of its power, it can create or conjure up, or any number of ways you want to express it, these phenomenon.
 
 Now, the other thing is that, in addition to that, I see that man has always been in the universe on the earth, and because of that, there have been many cultures, there have been many civilizations, and quite possibly these artifacts and phenomenon that we've been finding are a result of these past civilizations.
 

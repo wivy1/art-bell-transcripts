@@ -490,12 +490,30 @@ I am in Phoenix.
 Phoenix.
 
 [00:17:42] Caller 6 (Jeff):  
-Ah, yeah, you bet. And but originally I'm from Eugene, Oregon. Oh yes. And you know, seeing that you, Mr. Goddard, or Dr. Goddard, Ken Goddard, Ken Clyde. All right, Ken.
+Ah, yeah, you bet. And but originally I'm from Eugene, Oregon.
 
-I'm Jeff, and I understand that being in Ashland, as you are, that possibly a lot of I want to go back to the question you had before about devil worshiping. Uh huh. Because I've heard some rumors, and I've lived in South America and in Texas and Arizona and Oregon, and I've heard them from each state.
+[00:17:47] Ken Goddard:  
+Oh yes.
 
-[00:18:19] Art Bell:  
-And what are the rumors, sir?
+[00:17:48] Caller 6 (Jeff):  
+And you know, seeing that you, Mr. Goddard, or Dr. Goddard-
+
+[00:17:53] Ken Goddard:  
+Ken Goddard. Ken's fine.
+
+[00:17:55] Caller 6 (Jeff):  
+All right, Ken.
+
+I'm Jeff, and I understand that being in Ashland, as you are, that possibly a lot of- I want to go back to the question you had before about devil worshiping.
+
+[00:18:07] Ken Goddard:  
+Uh-huh.
+
+[00:18:08] Caller 6 (Jeff):  
+Because I've heard some rumors, and I've lived in South America and in Texas and Arizona and Oregon, and I've heard them from each state, and-
+
+[00:18:20] Art Bell:  
+What are the rumors, sir?
 
 [00:18:21] Caller 6 (Jeff):  
 Well, the rumors are concerning. Now, I guess the occult, so to speak.
@@ -510,10 +528,16 @@ Well, when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I 
 Where are you going?
 
 [00:18:49] Ken Goddard:  
-I'd be amazed about because Ashland doesn't seem to be the type of city that runs anybody.
+I'd be amazed about because Ashland doesn't seem to be the type of city that runs anybody out.
 
 [00:18:53] Caller 6 (Jeff):  
-No, exactly. It's pretty mild. I used to play soccer there in high school and in tournaments.
+No, exactly.
+
+[00:18:54] Ken Goddard:  
+Even the cops are pretty mild.
+
+[00:18:55] Caller 6 (Jeff):  
+I used to play soccer there in high school and in tournaments.
 
 [00:18:58] Art Bell:  
 Okay, where are you going with this?

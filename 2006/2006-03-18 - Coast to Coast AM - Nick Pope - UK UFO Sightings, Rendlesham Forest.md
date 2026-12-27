@@ -1503,7 +1503,13 @@ Ah.
 And they plotted it out, and it formed the shape of an equilateral triangle, suggesting that the thing had been on some sort of tripod-like landing Legs.
 
 [01:22:22] Art Bell:  
-The quality of the witnesses. There were three total witnesses to it. Is that correct? Actually, seeing it on the ground.
+The quality of the witnesses. There were three total witnesses to it. Is that correct? Actually-
+
+[01:22:27] Nick Pope:  
+Three-
+
+[01:22:27] Art Bell:  
+Seeing it on the ground.
 
 [01:22:28] Nick Pope:  
 Yes, Jim Penniston, John Burroughs, and Ed Cabansag.

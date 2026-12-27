@@ -673,19 +673,55 @@ This is Jay over in Henderson.
 Hi, Jay.
 
 [01:01:40] Caller 7 (Jay):  
-This is more fascinating than usual. I hadn't thought about the Templars for years, and here I turn on the ever fascinating Hart Brower, and what is he talking about the Templars?
+This is more fascinating than usual. I hadn't thought about the Templars for years, and here I turn on the ever fascinating Art Bell, and what is he talking about? The Templars.
 
 [01:01:51] Art Bell:  
-You never know what I'm going to be talking about. I never know.
+You never know what I'm going to be talking about.
+
+[01:01:53] Caller 7 (Jay):  
+I said, well-
+
+[01:01:54] Art Bell:  
+I never know.
 
 [01:01:55] Caller 7 (Jay):  
-This is more fascinating than you realize, because everything I read-I'm pushing seventy now-and hadn't thought about the Templars for many years. And this morning, I think about. As I said, I'm repeating myself. Well, there was general consensus. I was led to believe that the Order of Templars ended, died in Malta in about 1500, and here is your guest saying that they are alive and well, and for whatever purpose they are here, they're here in the second half of the 20th century. Yep. And and God bless us. I was always fascinated, but now I'm going to start again. Maybe there's some new research being done. Some new. You're talking to the man who's doing it. Yeah. Other than that, I have no questions, and I will certainly try and. Has he been published?
+This is more fascinating than you realize, because everything I read-I'm pushing seventy now-and hadn't thought about the Templars for many years. And this morning, I think about it. As I said, I'm repeating myself. Well, there was general consensus. I was led to believe that the Order of Templars ended, died in Malta in about 1500, and here is your guest saying that they are alive and well, and for whatever purpose they are here, they're here in the second half of the 20th century.
+
+[01:02:24] Art Bell:  
+Yep.
+
+[01:02:25] Caller 7 (Jay):  
+And-
+
+[01:02:25] Robert Morning Sky:  
+That's correct.
+
+[01:02:26] Caller 7 (Jay):  
+And God bless us. I was always fascinated, but now I'm going to start again. Maybe there's some new research being done. Some new-
+
+[01:02:35] Art Bell:  
+You're talking to the man who's doing it.
+
+[01:02:37] Caller 7 (Jay):  
+Yeah. Other than that, I have no questions, and I will-
+
+[01:02:40] Art Bell:  
+Right.
+
+[01:02:40] Caller 7 (Jay):  
+Certainly try and- Has he been published?
 
 [01:02:44] Art Bell:  
 No, but that's coming. Well, he has been published with other works, yes, but with regard to this newest information, it's a good question, Robert.
 
 [01:02:57] Robert Morning Sky:  
-Well, we have taken copies of the initial. Again, it was in a report form that we sent to Europe, and we have the original, and we have had several people, other researchers, researchers in fact, who have called us, and if truly one wants to delve into what has got to be, I mean, the word controversial does not.
+Well, we have-
+
+[01:02:58] Art Bell:  
+Who's gonna-
+
+[01:02:59] Robert Morning Sky:  
+Taken copies of the initial. Again, it was in a report form that we sent to Europe, and we have the original, and we have had several people, other researchers, researchers in fact, who have called us, and if truly one wants to delve into what has got to be, I mean, the word controversial does not.
 
 [01:03:21] Art Bell:  
 Yeah, maybe you can produce a nice easier to burn version.
