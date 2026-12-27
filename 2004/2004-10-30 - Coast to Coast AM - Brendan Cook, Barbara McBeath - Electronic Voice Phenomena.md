@@ -356,16 +356,22 @@ And I remember the first time I ever heard Coast to Coast. It was just before yo
 I don't know what you're talking about.
 
 [00:30:46] Caller 9 (J Max):  
-Remember that sounder at the end of the break or before
+Remember that sounder at the end of the break or before the break?
 
 [00:30:50] Art Bell:  
-The break? Oh, oh yes, oh yes.
+Oh, oh yes, oh yes. Yeah.
 
 [00:30:51] Caller 9 (J Max):  
-It would go swing ring, and that just drew me into Coast to Coast. That's what did it for me, Art. And then I was.
+It would go swing ring, and that just drew me into Coast to Coast. That's what did it for me, Art. And then I was-
 
 [00:30:58] Art Bell:  
-It was my personal favorite, sir. My personal favorite, all time favorite, is the thunder. When I heard the thunder, I mean that thunder. Boy, if you listen carefully, and of course you're not getting it for the most of you, in fact all of you, really in stereo, you're getting it in mono. But if you had the thunder in stereo, you would hear it. It was as it's as though it's echoing across a valley. It sounds so cool in stereo, but even mono, it's excellent, and it fits right in for this kind of program, from my point of view. Wildcard line, you are on the air. Hello.
+Well-
+
+[00:30:58] Caller 9 (J Max):  
+It was Mike Siegel.
+
+[00:31:00] Art Bell:  
+My personal favorite, sir. My personal favorite, all time favorite, is the thunder. When I heard the thunder, I mean that thunder. Boy, if you listen carefully, and of course you're not getting it for the most of you, in fact all of you, really in stereo, you're getting it in mono. But if you had the thunder in stereo, you would hear it. It was as it's as though it's echoing across a valley. It sounds so cool in stereo, but even mono, it's excellent, and it fits right in for this kind of program, from my point of view. Wildcard line, you are on the air. Hello.
 
 [00:31:36] Caller 10:  
 Hello, Mr. Bell.

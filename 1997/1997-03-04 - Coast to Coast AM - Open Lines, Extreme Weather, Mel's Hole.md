@@ -1294,13 +1294,19 @@ Hi, it's Michael in Lake Elsinore.
 Hi.
 
 [00:59:12] Caller 19 (Michael):  
-Hi. The statistics that were released today in regards to the rise in drug
+Hi. The statistics that were released today in regards to the rise in drug use.
 
 [00:59:18] Art Bell:  
-Use. It has doubled
+It has doubled-
 
 [00:59:19] Caller 19 (Michael):  
-For our young people. Those statistics were released, I believe, by the Agency for Stopping the Use of Drugs in America, one of your sponsors. I forget what their name is.
+Right.
+
+[00:59:19] Art Bell:  
+For our young people.
+
+[00:59:20] Caller 19 (Michael):  
+Those statistics were released, I believe, by the Agency for Stopping the Use of Drugs in America, one of your sponsors. I forget what their name is.
 
 [00:59:31] Art Bell:  
 Not my sponsor.

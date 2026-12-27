@@ -323,16 +323,22 @@ And this is completely unrelated. You had a caller yesterday who said that we sh
 Yes.
 
 [00:37:18] Caller 5 (Mike):  
-And I kind of agree with his thinking on what will happen. I'm not sure I care, you know, how they do this, but I kind of think the longer you wait, the more they are playing the string, you know. Yeah, I've been I've
+And I kind of agree with his thinking on what will happen. I'm not sure I care, you know, how they do this, but I kind of think the longer you wait, the more they are playing the string, you know, on the FBI.
 
-[00:37:34] Art Bell:  
-Been trying to figure that one out myself. And
+[00:37:33] Art Bell:  
+Yeah, I've been trying to figure that one out myself.
 
-[00:37:36] Caller 5 (Mike):  
-So
+[00:37:35] Caller 5 (Mike):  
+And-
 
 [00:37:36] Art Bell:  
-You think as time goes on, the danger of it turning out poorly increases?
+And you-
+
+[00:37:36] Caller 5 (Mike):  
+I mean, put yourself-
+
+[00:37:36] Art Bell:  
+So you think as time goes on, the danger of it turning out poorly increases?
 
 [00:37:41] Caller 5 (Mike):  
 Yes. And the reason is, I don't think our government or any of our foreign policy people, when we're dealing with other countries, puts themselves in the other person's position enough. It's one thing to understand philosophy; it's another thing to vision yourself sitting in their spot. What would you do? And if I were the Freemen, I'd be plotting away number one to not lose any political points when this ends, no matter what, and then worry about my own survival second. You know, they want to win the public opinion battle first, and the longer this goes on, the more they're going to have to become martyrs.

@@ -1571,10 +1571,10 @@ Good morning. I think this sums it up pretty well, Hi, Art. I just had to tell y
 Hey, listen. Somebody just wrote to me and said I'm having trouble finding the Millennium Master photo. The one I took tonight. It's on my webcam. You go to my website. At the top, you'll see where it says webcam. Click on that, and you'll see it. And maybe a couple of you out there could collect that photograph for me and send it to, on the east coast. Send it to Curtis Sliwa. Tell him it's from Art for him. On the left coast, send it to Mister KABC and tell him I said it's from Art. Okay, that photograph, grab it off there. I'm telling you. Valentine's Day is rapidly approaching. The American Gold Rose Company would like to remind you they've got oh do they have a collection for Valentine's Day. Now, are you going to leave your Valentine in the lurch? A tear running down her beautiful cheek. Mentally thinking, heavens knows what about you. No, you're not. You're going to get her something. Why not a gold rose, a real rose dipped in 24 karat gold? Here is the collection: classic rose, priced at 49.95, eleven inches long, comes in a beautiful gift box, and it's been dipped in 24 karat gold. It'll always be you know right there at the zenith of its life. Then the Hollywood elite, they begun. For $65, you send your special Valentine a long stem gold rose, 17 inches long, delivered right to their door in a gold presentation box. And of course, you can go with the original rose, no leaves, simple, but dipped in 24 karat gold. Nevertheless, 39.95, all three perfect gifts. And when you buy any two gold roses, you receive free a genuine rose leaf dipped in 24 karat gold, on a gold-plated chain. It's all from the American Gold Rose Company. Call now. 1-800-458-7134. Don't forget your Valentine. Do not leave your Valentine in the lurch. 1-800-458-7134. 24 hours a day. 1-800-458-7134. Online, of course, at AmericanGoldRose. Dot com. Well, all right. Back now to Ed Dames, and I haven't been issuing my normal warnings tonight, Ed. I guess I just figured my audience by now they know you. Got a lot of people would like to talk to you, Ed, with questions generated from a lot of what you've said. But judging from the mail I'm getting, you freaked them out pretty well tonight. I think this is one subject. I don't know. It sort of it lurks in the innermost, frightening recesses of everybody's mind, and so I think it touched them really hard.
 
 [03:25:41] Edward A. Dames:  
-It's funny to have used a former top secret military intelligence collection tool against an enemy in another dimension. I would have never predicted
+It's funny to have used a former top secret military intelligence collection tool against an enemy in another dimension. I would have never predicted that.
 
 [03:25:52] Art Bell:  
-That. It is funny. I never would have either. You know, in all the years we've been doing interviews, I never never would have predicted you would have done this. First-time caller line, you are on the air with PSI TECH's Major Ed Dames. Hi.
+It is funny. I never would have either. You know, in all the years we've been doing interviews, I never never would have predicted you would have done this. First-time caller line, you are on the air with PSI TECH's Major Ed Dames. Hi.
 
 [03:26:04] Caller 1:  
 Hello.
@@ -1589,7 +1589,13 @@ How are you tonight?
 Mmm. That's a subjective question, but I mean pretty much all right.
 
 [03:26:13] Caller 1:  
-Ah, well, I was wondering, Ed. Yes. If these you mentioned these two beings, the devil and the other one.
+Ah, well, I was wondering, Ed.
+
+[03:26:17] Edward A. Dames:  
+Yes.
+
+[03:26:17] Caller 1:  
+If these- you mentioned these two beings, the devil and the other one?
 
 [03:26:23] Edward A. Dames:  
 The other one, I don't have a name for.

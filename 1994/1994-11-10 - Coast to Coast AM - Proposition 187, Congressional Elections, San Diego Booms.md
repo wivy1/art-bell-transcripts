@@ -1446,13 +1446,19 @@ I understand, and I wanted to ask you if your face was sore from grinning and la
 My face is sore from four shots into my gum yesterday.
 
 [01:33:37] Caller 24 (the Godmother):  
-Oh
+Uh-oh.
 
 [01:33:37] Art Bell:  
-Man! Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas. oh!
+Oh, man!
 
-[01:33:49] Caller 24 (the Godmother):  
-I also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
+[01:33:38] Caller 24 (the Godmother):  
+That's tough.
+
+[01:33:39] Art Bell:  
+Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas.
+
+[01:33:48] Caller 24 (the Godmother):  
+Uh-oh. I also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
 
 [01:33:55] Art Bell:  
 Oh, okay.

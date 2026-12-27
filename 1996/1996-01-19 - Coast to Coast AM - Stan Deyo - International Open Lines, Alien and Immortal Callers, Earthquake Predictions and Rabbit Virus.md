@@ -3061,16 +3061,22 @@ Well, okay, I'll start on okay. The alien part is I have a very unearthly urge t
 In other words, you are a congenital liar.
 
 [02:41:47] Caller 25:  
-Well, that's also a
+Well, that's also a-
 
 [02:41:49] Art Bell:  
-Timeless, immortal congenital liar,
+A timeless, immortal congenital liar.
 
 [02:41:51] Caller 25:  
-And also alien too, because it's it's
+And also alien too, because it's almost-
 
 [02:41:55] Art Bell:  
-Almost impossible. You already blew it, sir. You're gone. You've blown it because if you are an admitted immortal congenital liar, then anything else you have to say is not worth listening to. And I might add that that applies to a number of mortals, which we'll go unnamed at this moment as well. Wildcard line, you're on the air.
+Well, look, look, look-
+
+[02:41:56] Caller 25:  
+It's not of this earth.
+
+[02:41:57] Art Bell:  
+You already blew it, sir. You're gone. You've blown it because if you are an admitted immortal congenital liar, then anything else you have to say is not worth listening to. And I might add that that applies to a number of mortals, which we'll go unnamed at this moment as well. Wildcard line, you're on the air.
 
 [02:42:22] Caller 26:  
 Hi.

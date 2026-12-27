@@ -1469,7 +1469,13 @@ Excuse me. What did you say?
 Fiddlesticks of the F Unlimited.
 
 [02:01:34] Caller 19 (Ray):  
-Yeah, yeah. That's one mine. I felt like that was exactly what was happening, and it was a reality. So I fiddlesticks, and you know, come on, come down to Georgia and face me on the fiddle, okay? And then there's one more thing. It's
+Yeah.
+
+[02:01:36] Art Bell:  
+Mm-hmm.
+
+[02:01:36] Caller 19 (Ray):  
+Yeah. That's one mine. I felt like that was exactly what was happening, and it was a reality. So I fiddlesticks, and you know, come on, come down to Georgia and face me on the fiddle, okay? And then there's one more thing. It's -
 
 [02:01:55] Art Bell:  
 Very short on time, Ray. So quickly.

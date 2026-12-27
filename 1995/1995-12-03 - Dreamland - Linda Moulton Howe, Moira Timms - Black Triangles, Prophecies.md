@@ -524,22 +524,28 @@ All right, all right, Moira, hold on. Just currency is going to change. All righ
 Let's preserve the secrets to keep the system going.
 
 [00:52:46] Art Bell:  
-Yes,
+Yes, of course.
 
 [00:52:46] Moira Timms:  
-Of course. These new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. We don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal reality.
+Or these new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. We don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal reality.
 
 [00:53:13] Art Bell:  
 Slow down, slow down, slow down, Moira. What does transpersonal reality mean?
 
 [00:53:18] Moira Timms:  
-Well, it just means real, so real that it seems like fiction. You know, truth can be stranger than
+Well, it just means real, so real that it seems like fiction. You know, truth can be stranger than fiction.
 
 [00:53:24] Art Bell:  
-Fiction. You mean like today's headlines?
+You mean like today's headlines?
 
 [00:53:27] Moira Timms:  
-No, I mean like the things we're talking about, like the fulfillment of prophecy, like new inventions, like super intelligence, like suddenly being able to do it right instead of the way we do things. It means moving, moving into a level of maybe more more of the group sense of things, so that we don't just protect our own interests. We realize that we're all more similar than we are different, and we do things for all of us. that a world that works for everyone-that's what I'm talking about. Sounds good. We have that capability. We have the resources, but the way the system is set up does not allow for that right now.
+No, I mean like the things we're talking about, like the fulfillment of prophecy, like new inventions, like super intelligence, like suddenly being able to do it right instead of the way we do things. It means moving, moving into a level of maybe more more of the group sense of things, so that we don't just protect our own interests. We realize that we're all more similar than we are different, and we do things for all of us. that a world that works for everyone-that's what I'm talking about.
+
+[00:54:05] Art Bell:  
+Sounds good.
+
+[00:54:05] Moira Timms:  
+We have that capability. We have the resources, but the way the system is set up does not allow for that right now.
 
 [00:54:12] Art Bell:  
 Well, yes, but according to all prophecy, time is short. So, I believe the year that most point to is 2012, depending on the calendar you use.

@@ -1129,10 +1129,10 @@ Huh? That's really interesting.
 It is. I've taken hundreds and hundreds of photographs of this, and we'll give you an idea. The Winter Olympics started last Saturday, for example. And watching newspapers and listening to radio and stuff, I see they had a bit of a warm spell there, positive two, positive three degrees, leading into the Olympics on Thursday.
 
 [01:47:36] Art Bell:  
-Well, you know what, sir? I can tell you something else that's going on with regard to the Olympics. And I can't tell you exactly where I got this news. Well, yes, I can too. It's
+Well, you know what, sir? I can tell you something else that's going on with regard to the Olympics. And I can't tell you exactly where I got this news. Well, yes, I can too. It's-
 
 [01:47:48] Caller 8:  
-Probably the same thing I've noticed.
+It's probably the same thing I've noticed.
 
 [01:47:50] Art Bell:  
 It's from people in the Salt Lake area. Now, they watch their local forecasters like everybody else does. You know the weather guy on TV.

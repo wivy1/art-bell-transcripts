@@ -2657,16 +2657,22 @@ Down at the space museum.
 Oh yes.
 
 [03:01:46] Caller 25:  
-And they have a ride down there that they put in this year called Space Shot. And what
+And they have a ride down there that they put in this year called Space Shot. And what it does-
 
 [03:01:51] Art Bell:  
-Does? Let me ask you what I'm hearing in the background.
+What- Let me ask you what I'm hearing in the background.
 
 [03:01:54] Caller 25:  
 I drive a truck.
 
 [03:01:55] Art Bell:  
-Oh, you're driving a truck. All right, all right.
+Oh, you're driving a truck. All right.
+
+[03:01:56] Caller 25:  
+Yeah.
+
+[03:01:56] Art Bell:  
+All right.
 
 [03:01:57] Caller 25:  
 And I'm in traffic, so I'm gearing down and all that stuff.

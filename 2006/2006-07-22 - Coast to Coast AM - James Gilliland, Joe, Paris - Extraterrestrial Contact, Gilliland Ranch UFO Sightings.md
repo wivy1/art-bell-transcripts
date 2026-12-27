@@ -1150,7 +1150,13 @@ Yeah. I'm big on the gravitational wave theory of Stephen Hawking, and you know 
 Okay, James.
 
 [02:19:53] James Gilliland:  
-Yeah, you know, having not seen that footage, I'm not sure if I saw that exact footage, so I couldn't really tell you. But I know a lot of them actually. I've seen craft. We actually have them on film where they have a void in front of the craft itself, and it creates a void, and it actually pulls the ship into that void. That's right. Have kind of an orangish color light on the bottom of them, kind of a yellow-orange light, which is the frequency they have to use to operate here on the planet. But when they get off the planet and start going interstellar, they change frequencies and usually become white or blue when they start making their shift, you know, to blast out of this planet.
+Yeah, you know, having not seen that footage, I'm not sure if I saw that exact footage, so I couldn't really tell you. But I know a lot of them actually. I've seen craft. We actually have them on film where they have a void in front of the craft itself, and it creates a void, and it actually pulls the ship into that void.
+
+[02:20:12] Art Bell:  
+That's right.
+
+[02:20:12] James Gilliland:  
+And they'll have kind of an orangish color light on the bottom of them, kind of a yellow-orange light, which is the frequency they have to use to operate here on the planet. But when they get off the planet and start going interstellar, they change frequencies and usually become white or blue when they start making their shift, you know, to blast out of this planet.
 
 [02:20:33] Art Bell:  
 How much? How much more of the manner of propulsion do you understand about these craft?
@@ -1159,13 +1165,31 @@ How much? How much more of the manner of propulsion do you understand about thes
 I know a lot of it. They're using counter gravity, and it's not anti gravity. It's actually counter gravity, and that propels the ship about 7,000 plus miles an hour versus just floating a craft, and it's fuelless. And that's the main reason why they are a threat to our society because they have the fuelless technology, and you know they're a threat to, you might say, the oil industry and people of that nature.
 
 [02:21:05] Art Bell:  
-Well, it certainly would be. Although we could certainly use that technology right
+Well, it certainly would be.
+
+[02:21:07] James Gilliland:  
+Mm-hmm.
+
+[02:21:07] Art Bell:  
+Although we could certainly use that technology right now.
 
 [02:21:10] James Gilliland:  
-Now. Oh, we can, and it's on the planet right now. And I've met people, I've held it in my hand, I've watched it operate, and unfortunately, these people, like we've often heard about, have been threatened. They've had their labs, you know, blown up and -
+Oh, we can.
+
+[02:21:11] Art Bell:  
+Do you, do you -
+
+[02:21:11] James Gilliland:  
+And it's on the planet right now. And I've met people, I've held it in my hand, I've watched it operate, and unfortunately, these people, like we've often heard about, have been threatened. They've had their labs, you know, blown up and -
 
 [02:21:26] Art Bell:  
-Families threatened. You said you held it in your hand.
+Well, wait, wait.
+
+[02:21:26] James Gilliland:  
+Families threatened.
+
+[02:21:27] Art Bell:  
+You said you held it in your hand.
 
 [02:21:29] James Gilliland:  
 Yes, I have.

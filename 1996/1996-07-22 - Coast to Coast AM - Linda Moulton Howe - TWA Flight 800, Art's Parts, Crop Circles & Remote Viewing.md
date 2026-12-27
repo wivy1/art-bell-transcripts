@@ -3459,13 +3459,10 @@ I think your show is great. I really liked it. Courtney Brown interview on Frida
 Yes, that was good stuff.
 
 [02:42:30] Caller 46:  
-There was a book written by Brad Steiger in 1965. There's
+There was a book written by Brad Steiger in 1965.
 
 [02:42:35] Art Bell:  
-Another guy I really like. I've had Brad on the air, and you will hear him while I'm on vacation.
-
-[02:42:41] Caller 46:  
-Ha ha ha!
+There's another guy I really like. I've had Brad on the air, and you will hear him while I'm on vacation. Ha ha ha!
 
 [02:42:42] Caller 46:  
 Great, great. yeah. Courtney Brown, Brad Steiger, and Hoagland are just yeah. I can listen to those guys all day.
