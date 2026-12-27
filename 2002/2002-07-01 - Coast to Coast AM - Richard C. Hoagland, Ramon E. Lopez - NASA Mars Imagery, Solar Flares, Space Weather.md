@@ -1175,16 +1175,34 @@ That's right. And there are other effects which wouldn't affect ham operators, b
 Right.
 
 [01:36:26] Ramon E. Lopez:  
-And so there's a lot of background radio noise in that direction as well. Actually, be the other way around because you want to be pointing, have the sun pointing at the tower. So actually, you'd want the tower to be east of you, but you wouldn't, I should say, because the tower is going to have a hard time sorting out your signal from the radio noise from the sun. There was a paper published just some months ago by colleagues of mine, actually, that looked at historical data of solar radio noise and compared it to, you know, what cell phones are using in terms of their power and how much signal to noise you've got to have to be able to get a clear signal from from the from the towers. And they determined that in fact a lot of times that our cell phones just aren't don't seem to be working right. It's probably radio noise. And in fact, during solar maximum, when there's more radio noise and radio noise bursts from the sun, it could be, you know, every few days that there would be significant cell phone problems, depending on where the sun was, where you are, where the tower
+And so there's a lot of background radio noise in that direction as well. Actually, be the other way around because you want to be pointing, have the sun pointing at the tower. So actually, you'd want the tower to be east of you, but you wouldn't, I should say, because the tower is going to have a hard time sorting out your signal from the radio noise from the sun. There was a paper published just some months ago by colleagues of mine, actually, that looked at historical data of solar radio noise and compared it to, you know, what cell phones are using in terms of their power and how much signal to noise you've got to have to be able to get a clear signal from the towers. And they determined that in fact a lot of times that our cell phones just aren't-don't seem to be working right. It's probably radio noise. And in fact, during solar maximum, when there's more radio noise and radio noise bursts from the sun, it could be, you know, every few days that there would be significant cell phone problems, depending on where the sun was, where you are, where the tower is.
 
 [01:37:33] Art Bell:  
-Is. Yeah, I had never thought of that. Now, I'm a, I've been a big satellite dish aficionado. I've got about six satellite dishes here at home, and I know that at equinox, when the sun lines up with the low noise amplifier at the focal point of the dish, and you know it lines up, everything goes dead. I mean, the sun takes over, and there's so much noise that the satellite is just simply it doesn't exist while it's lined up. And so you're, it's really sort of the same thing with cell phones, isn't it? Same,
+Yeah, I had never thought of that. Now, I'm a, I've been a big satellite dish aficionado. I've got about six satellite dishes here at home, and I know that at equinox, when the sun lines up with the low noise amplifier at the focal point of the dish, and you know it lines up, everything goes dead. I mean,
+
+[01:37:54] Ramon E. Lopez:  
+Mm-hmm.
+
+[01:37:54] Art Bell:  
+The sun takes over, and there's so much noise that the satellite is just simply-it doesn't exist while it's-
+
+[01:38:01] Ramon E. Lopez:  
+That's right.
+
+[01:38:02] Art Bell:  
+While it's lined up. And so you're, it's really sort of the same thing with cell phones, isn't it? Same-
 
 [01:38:07] Ramon E. Lopez:  
-Absolutely,
+Absolutely.
 
 [01:38:07] Art Bell:  
-Same principle. Yeah,
+Same principle.
+
+[01:38:07] Ramon E. Lopez:  
+Absolutely.
+
+[01:38:08] Art Bell:  
+Yeah.
 
 [01:38:08] Ramon E. Lopez:  
 Yeah, and it happens with our all of our communication satellites that when they're right along the line with the Earth and the sun, they get swamped by the solar radio noise, and so that you know the same thing will happen with cell phones. So a lot of our technology, you know, I've become very dependent on my cell phone. Both my wife and I have one, and we use it to communicate all the time. And you know, who's going to pick up the kids and do this?
@@ -1202,7 +1220,7 @@ That's right.
 That signal may be routed by a spacecraft at some point along the way, and that spacecraft is vulnerable to space weather. So, if that spacecraft goes down, you may not be able to buy your gas. These things really affect us on a very daily basis.
 
 [01:39:14] Art Bell:  
-Oh, they do! In fact, a satellite-I can't remember which one-just now went down a couple of years ago, and doctors were not being paged, and bank machines weren't working, and oh, it was horrible.
+Oh, they do! In fact, a satellite-I can't remember which one just now-went down a couple of years ago, and doctors were not being paged, and bank machines weren't working, and oh, it was horrible.
 
 [01:39:28] Ramon E. Lopez:  
 Yeah, that was Galaxy 4.
