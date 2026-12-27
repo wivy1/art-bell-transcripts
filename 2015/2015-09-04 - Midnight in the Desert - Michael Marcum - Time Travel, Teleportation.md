@@ -593,10 +593,10 @@ Yeah, I mean, I'm so long story short, I basically got busted red-handed. So
 Okay, all right, so in you go. They sweat you, I'm sure, for your buddies' names and all that kind of stuff, and then eventually you have a court date, right?
 
 [00:41:19] Michael Marcum:  
-Yep. Ended up doing 60 days in jail and five years probation.
+Yep. Ended up doing 60 days in jail and five years' probation.
 
 [00:41:24] Art Bell:  
-God, five years probation, and that brings another thing to mind.
+God, five years' probation, and that brings another thing to mind.
 
 [00:41:27] Michael Marcum:  
 Well, I mean, if it's a Class C felony, what's just cause the value of them? So.

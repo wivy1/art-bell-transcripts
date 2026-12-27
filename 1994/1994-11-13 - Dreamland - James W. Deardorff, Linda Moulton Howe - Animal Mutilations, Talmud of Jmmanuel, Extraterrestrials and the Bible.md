@@ -405,7 +405,7 @@ Well, another- just a single sentence in the Talmud of Jmmanuel mentions Jmmanue
 Yes.
 
 [00:33:23] James W. Deardorff:  
-So there you'll recall the stories you've probably heard of those lost years having been spent in India from other sources, and this confirms that. Of course, again, a hoaxer would say it's the other way around, so it doesn't prove anything that way. But if anything, that's just one brief sentence in the whole Talmud of Jmmanuel, which is longer document than the Gospel Matthew, with like several chapters worth.
+So there you'll recall the stories you've probably heard of those lost years having been spent in India from other sources, and this confirms that. Of course, again, a hoaxer would say it's the other way around, so it doesn't prove anything that way. But if anything, that's just one brief sentence in the whole Talmud of Jmmanuel, which is longer document than the Gospel Matthew, with like several chapters' worth.
 
 [00:33:51] Art Bell:  
 Well, Jim, you have a great advantage. You have studied these documents carefully now for six years. Are you convinced in your own mind they are authentic?

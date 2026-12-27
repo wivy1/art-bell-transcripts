@@ -1225,7 +1225,7 @@ Well, hello, Trish. Yes, this is Art Bell.
 Hi. Hi. I was calling. I wanted to ask about. I know you've had a lot of callers calling about ants and such things going into freezers. I was wondering if anybody's if flies tend to reanimate after coming in from the cold.
 
 [01:11:09] Art Bell:  
-Well, I can only tell you that a man who said that he had several inches worth of dead ants in his freezer tried desperately to revive some of them, but they just lay there like little frozen bugs.
+Well, I can only tell you that a man who said that he had several inches' worth of dead ants in his freezer tried desperately to revive some of them, but they just lay there like little frozen bugs.
 
 [01:11:23] Caller 12 (Trish):  
 Okay, because we brought in the middle of winter, we brought in a box full of old winter coat, and there were a ton of really big, the great big fat black flies from the end of the summer.

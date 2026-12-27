@@ -2023,7 +2023,7 @@ Osgood, what do you think the timeline is before these? I'm sure many of these t
 All right. The first question, one thing at a time here. The timeline to something like you described that. Well, that
 
 [02:23:11] Charles Ostman:  
-Material exists, and I mean, in fact, we did enough. can't talk anymore. It has existed for some time. They keep producing better versions of it because the lifetime of the material is UV sensitive and so on. It degrades two or three seasons worth of exposure and essentially falls apart. But it's so cheap that you can just replace it and throw the old ones away. So that's just a matter of degree. In terms of the larger picture, the decentralization of these control systems, and I think that's what the guest is.
+Material exists, and I mean, in fact, we did enough. can't talk anymore. It has existed for some time. They keep producing better versions of it because the lifetime of the material is UV sensitive and so on. It degrades two or three seasons' worth of exposure and essentially falls apart. But it's so cheap that you can just replace it and throw the old ones away. So that's just a matter of degree. In terms of the larger picture, the decentralization of these control systems, and I think that's what the guest is.
 
 [02:23:41] Art Bell:  
 You're the guest. He's the client.

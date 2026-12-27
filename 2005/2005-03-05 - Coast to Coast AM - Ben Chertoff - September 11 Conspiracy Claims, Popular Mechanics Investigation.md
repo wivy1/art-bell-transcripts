@@ -720,7 +720,7 @@ Right, and that seems to be the one that at the end they'll say, "Well, okay, fi
 And?
 
 [01:43:00] Ben Chertoff:  
-Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25% of the south facade. And of course, there no, I'm sorry.
+Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings' worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25% of the south facade. And of course, there no, I'm sorry.
 
 [01:43:44] Art Bell:  
 I just said my God. That's already documented visually at this point.

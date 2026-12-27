@@ -2609,7 +2609,7 @@ Good morning.
 I got one question for you about the show you had on the pyramids way back. Was that room in the Great Pyramid that they were secretly digging in?
 
 [02:55:00] Art Bell:  
-The Great Pyramid, yes, from the Kings to Queens chamber.
+The Great Pyramid, yes, from the King's to Queen's chamber.
 
 [02:55:05] Caller 24:  
 Okay, because I saw a thing today, and I think it was the other one they sent the robot up to. The other thing was a little piece of information I just found out about Arizona, having to do with the Grand Canyon. I was wondering if you heard of a guy named David Hatcher Childress. No. He wrote a bunch of books, Lost Cities of North America, this, this, and they had a bunch of lost cities. Well, this one, 1909, April 5th, the Arizona Gazette. This guy named Kincaid coming down the Colorado saw some strange cave.

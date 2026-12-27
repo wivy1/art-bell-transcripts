@@ -959,7 +959,7 @@ Yeah, we didn't have anything yesterday, and then it all came in today, and it's
 I may be, but I don't know the citations. You'll have to refresh me. I know that. Well, I I can tell you,
 
 [02:20:05] Art Bell:  
-Doctor. I referenced it earlier. It simply basically says that the government can experiment on American civilian populations given 30 days notice to local authorities, unspecified dog catcher, whoever, and within 30 days they can then begin experimenting biologically or chemically on the American civilian population. I know it seems bizarre, and people sit there and say this can't be true. But caller, I'll bet you've seen it, haven't you?
+Doctor. I referenced it earlier. It simply basically says that the government can experiment on American civilian populations given 30 days' notice to local authorities, unspecified dog catcher, whoever, and within 30 days they can then begin experimenting biologically or chemically on the American civilian population. I know it seems bizarre, and people sit there and say this can't be true. But caller, I'll bet you've seen it, haven't you?
 
 [02:20:34] Caller 8 (Frank):  
 Well, listen, I called you once before, Art, in regards to this. I have a friend, and he's in a lawsuit against the government right now, in regards to a radiation experiment that were done on him back

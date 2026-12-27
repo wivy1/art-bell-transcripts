@@ -1337,7 +1337,7 @@ And I worked for a four-star admiral in a government leased building in Arlingto
 All right.
 
 [01:59:21] Caller 7:  
-And I had been ordered to destroy that document, along with a whole bunch of others, and several drawers worth, and came across that I had the chance to make a photocopy of the briefing document, the president's letter, and the first page of a operations manual, but didn't feel I had time to make copies of other documents that were in the drawers.
+And I had been ordered to destroy that document, along with a whole bunch of others, and several drawers' worth, and came across that I had the chance to make a photocopy of the briefing document, the president's letter, and the first page of a operations manual, but didn't feel I had time to make copies of other documents that were in the drawers.
 
 [01:59:50] Art Bell:  
 What did you do with the copy?

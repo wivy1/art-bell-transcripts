@@ -971,7 +971,7 @@ Yes.
 They're saying that that North Dakota oil may be as big as what's in you know Saudi Arabia. Is that true?
 
 [02:36:21] Caller 6:  
-Well, what I keep reading in the local papers are that it just keeps yeah keeps on coming keeps on coming. As a matter of fact, a little segue. I was up in Canada here a few weeks ago, and I talked to an oil guy who was up there in the Edmonton oil fields that they're you know talking about the oil sands, and he says they've got 150 years worth of oil up there too, and I, you know, I don't know if he meant worldwide demand or what, but there is a tremendous amount of oil, and I guess if I could plug the oil field out here, there are a lot of jobs. They pay well, and I know the country is hurting. It's nothing to come out here and make $60,000 to $100,000, but you have to have your housing in place.
+Well, what I keep reading in the local papers are that it just keeps yeah keeps on coming keeps on coming. As a matter of fact, a little segue. I was up in Canada here a few weeks ago, and I talked to an oil guy who was up there in the Edmonton oil fields that they're you know talking about the oil sands, and he says they've got 150 years' worth of oil up there too, and I, you know, I don't know if he meant worldwide demand or what, but there is a tremendous amount of oil, and I guess if I could plug the oil field out here, there are a lot of jobs. They pay well, and I know the country is hurting. It's nothing to come out here and make $60,000 to $100,000, but you have to have your housing in place.
 
 [02:37:07] Art Bell:  
 Gotcha. All right, I don't want to take Doctor Taylor's time, but I did. We'll talk more about that. Do you have a question for you?

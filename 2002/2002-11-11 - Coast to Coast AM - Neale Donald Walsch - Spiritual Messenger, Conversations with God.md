@@ -681,7 +681,7 @@ Yes. And I even asked what I thought was my inner self that question. I said, yo
 That's a great answer, too.
 
 [01:18:19] Neale Donald Walsch:  
-It really is, because and in that answer, I received the main message of what turned out to be seven books worth of dialogue. But I got that in about the first minute and a half, which was there is no separation. By the way, of anything from anything.
+It really is, because and in that answer, I received the main message of what turned out to be seven books' worth of dialogue. But I got that in about the first minute and a half, which was there is no separation. By the way, of anything from anything.
 
 [01:18:39] George Noory:  
 You know, I've read Conversations with God, and it's remarkable. More importantly, it's your soul, and for you to be able to conceive of that, and to be able to let so many other people share that, and as you said, you didn't do it with the intent of having the entire world seen that. How did that? Anybody seeing it anyway at all? What happened at that stage as your life is beginning to change? At that very moment, how did you decide, or when did you decide to share that?

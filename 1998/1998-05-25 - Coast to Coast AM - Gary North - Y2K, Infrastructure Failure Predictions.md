@@ -758,7 +758,7 @@ So my, you will have a fixed supply of paper money. Under those conditions, I th
 No, that's true. God, I, you know, I'm sure you have stopped several times before you would deliver this kind of a message to a national audience, and you've said to yourself, "Am I really sure of what I'm saying?" Are you?
 
 [01:15:46] Gary North:  
-To the extent that I completely disrupted my own life, I sold a beautiful house that my beautiful wife was very sad to get rid of. I sold it at a loss to get out and get it fast enough. I'm living in an area where I don't have my house built yet that I want, and she is unhappy, and we have been disrupted for months. I have left what I thought was a relatively safe area to go to an even safer area. Now I would not do this personally if I just thought that this was a possibility rather than a probability. So in my own personal planning, I'm telling people that I'm doing it, and I think they ought to do it. Did I buy a year's supply of food? No, I bought a two years supply.
+To the extent that I completely disrupted my own life, I sold a beautiful house that my beautiful wife was very sad to get rid of. I sold it at a loss to get out and get it fast enough. I'm living in an area where I don't have my house built yet that I want, and she is unhappy, and we have been disrupted for months. I have left what I thought was a relatively safe area to go to an even safer area. Now I would not do this personally if I just thought that this was a possibility rather than a probability. So in my own personal planning, I'm telling people that I'm doing it, and I think they ought to do it. Did I buy a year's supply of food? No, I bought a two years' supply.
 
 [01:16:32] Art Bell:  
 Possibility, probability, or certainty?

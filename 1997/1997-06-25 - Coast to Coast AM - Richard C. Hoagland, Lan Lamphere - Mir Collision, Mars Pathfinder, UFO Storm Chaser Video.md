@@ -1280,7 +1280,7 @@ It's U.S. Title 50.
 I believe that's what it was.
 
 [02:04:41] Art Bell:  
-Yes, they with 30 days notification to some sort of civilian official, they can test biological or chemical agents on the American public.
+Yes, they with 30 days' notification to some sort of civilian official, they can test biological or chemical agents on the American public.
 
 [02:04:51] Caller 10 (Paula):  
 Right, and they have done this to school kids without the parents' consent.

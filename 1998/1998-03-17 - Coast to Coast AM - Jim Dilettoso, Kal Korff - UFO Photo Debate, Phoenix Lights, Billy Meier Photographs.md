@@ -452,7 +452,7 @@ But is there a report or is there a comment?
 Well, all right.
 
 [00:42:27] Kal Korff:  
-The book's 439 pages worth.
+The book's 439 pages' worth.
 
 [00:42:29] Art Bell:  
 All right, but and we know he hasn't read the book, so we're not going to get anywhere with this. But he has. You both have seen the same photograph, so we can discuss yes a specific photograph or even the early set of photographs of Meier photographs. Right?

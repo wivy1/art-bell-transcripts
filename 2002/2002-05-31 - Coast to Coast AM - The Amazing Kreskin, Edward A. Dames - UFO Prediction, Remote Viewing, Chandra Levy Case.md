@@ -1459,7 +1459,7 @@ Oh, that that is early.
 Yeah, it's early. As early
 
 [01:45:44] Art Bell:  
-Early as 2003, and there will be. But you're saying three months warning. You think you think the public would be aware three months beforehand?
+Early as 2003, and there will be. But you're saying three months' warning. You think you think the public would be aware three months beforehand?
 
 [01:45:54] Edward A. Dames:  
 I think I think that astronomers worldwide, including amateurs, would see this thing and know that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is-

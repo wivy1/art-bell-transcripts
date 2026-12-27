@@ -428,7 +428,7 @@ It was - well, it startled us. Let's put it that way.
 All right, so there, one prediction came true. Had you verified that prediction, by the way, by recording it in some manner prior to its occurrence?
 
 [00:17:18] Vance Davis:  
-Yes, we did. We had notes and tapes, and a lot of those. Some people had them. We gave them to some people there at the base. Of course, some of them are still in the military, and most of the notes just let everybody know. Most of the notes, 1,500 pages worth of notes, and a couple tapes and some CD records or computer records were taken by the FBI.
+Yes, we did. We had notes and tapes, and a lot of those. Some people had them. We gave them to some people there at the base. Of course, some of them are still in the military, and most of the notes just let everybody know. Most of the notes, 1,500 pages' worth of notes, and a couple tapes and some CD records or computer records were taken by the FBI.
 
 [00:17:45] Art Bell:  
 The FBI.

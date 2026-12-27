@@ -1543,7 +1543,7 @@ Oh, sure. The Los Angeles chapter is area code 213-965-5537.
 Okay.
 
 [02:22:26] Caller 16 (Tim):  
-And also the evening before the 24th, the Chat Club in L.A. is going to sponsor a field trip to see a presentation by Joyce Riley. She's going to be in Los Angeles, and we like to support all of arts guests, especially Joyce. She's going to be speaking in our Southern Texas clubs very soon, also.
+And also the evening before the 24th, the Chat Club in L.A. is going to sponsor a field trip to see a presentation by Joyce Riley. She's going to be in Los Angeles, and we like to support all of Art's guests, especially Joyce. She's going to be speaking in our Southern Texas clubs very soon, also.
 
 [02:22:43] Art Bell:  
 Okay.

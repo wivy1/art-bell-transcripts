@@ -2855,4 +2855,4 @@ It has been great, Albert. Thank you.
 My pleasure.
 
 [02:40:20] Art Bell:  
-And good night. All right, tomorrow night. Warning, warning, warning, warning. Major Ed Dames is going to be here, and he has said to me personally that it's going to be grim, not unusual for Major Ed Dames, but I'm giving you a full 24 hours warning. Take the radio away from the kids if they're up at this hour. From the High Desert, I'm Art Bell.
+And good night. All right, tomorrow night. Warning, warning, warning, warning. Major Ed Dames is going to be here, and he has said to me personally that it's going to be grim, not unusual for Major Ed Dames, but I'm giving you a full 24 hours' warning. Take the radio away from the kids if they're up at this hour. From the High Desert, I'm Art Bell.

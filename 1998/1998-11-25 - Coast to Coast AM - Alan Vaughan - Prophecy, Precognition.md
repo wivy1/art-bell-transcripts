@@ -217,7 +217,7 @@ A tofu turkey. I lived. I lived in the Orient for 10 years. Do you know how much
 No.
 
 [00:29:16] Art Bell:  
-I ate about a thousand turkeys worth of tofu. There is no way in hell that I'd eat a tofu turkey. Now I have sympathy with some of PETA's thoughts about the treatment of animals.
+I ate about a thousand turkeys' worth of tofu. There is no way in hell that I'd eat a tofu turkey. Now I have sympathy with some of PETA's thoughts about the treatment of animals.
 
 [00:29:31] Caller 3:  
 Oh, I definitely agree on that.

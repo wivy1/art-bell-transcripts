@@ -932,7 +932,7 @@ Well, it was explained to me once by a colleague of mine who's a retired supervi
 And if you don't, then it's like being passed over in the military. You're probably dead meat.
 
 [01:35:32] Candice DeLong:  
-Right, right. If you stay five years in one place, that's a kiss of death. And so, unfortunately, there's a lot of people go into management that were did not have very much time on the street since Hoover died. Now, when Hoover, I'm told, I never worked under Hoover. He passed away eight years before I became an agent, but I'm told by the old timers, the Hooverites, we call them, that no one would even be considered to be a supervisor on a squad that didn't have 10 to 15 years experience with that violation, with that what that squad handled. Now that's the way it should be.
+Right, right. If you stay five years in one place, that's a kiss of death. And so, unfortunately, there's a lot of people go into management that were did not have very much time on the street since Hoover died. Now, when Hoover, I'm told, I never worked under Hoover. He passed away eight years before I became an agent, but I'm told by the old timers, the Hooverites, we call them, that no one would even be considered to be a supervisor on a squad that didn't have 10 to 15 years' experience with that violation, with that what that squad handled. Now that's the way it should be.
 
 [01:36:08] Art Bell:  
 Yeah, I understand. I just I wonder how that all came to be. I mean, you're saying it was a military influence. You think
