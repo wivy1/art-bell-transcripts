@@ -1052,7 +1052,13 @@ Oh yeah, clear as a bell. Yeah.
 Oh really?
 
 [01:11:41] Kevin Warwick:  
-Oh yeah, yeah, yeah, yeah, yeah. Oh yeah, we've actually done it mainly the hard wired way, so with the wire, literally a wire connection to the computer. Uh-huh. And oh yeah, yeah, I can safely say I have interfaced. That's for sure.
+Oh yeah, yeah, yeah, yeah, yeah. Oh yeah, we've actually done it mainly the hard wired way, so with the wire, literally a wire connection to the computer.
+
+[01:11:50] Art Bell:  
+Uh-huh.
+
+[01:11:51] Kevin Warwick:  
+And oh yeah, yeah, I can safely say I have interfaced. That's for sure.
 
 [01:11:55] Art Bell:  
 Oh my. What about other things? For example, if you are experiencing extreme discomfort or extreme joy or some extreme emotion, do you believe you've seen that register?

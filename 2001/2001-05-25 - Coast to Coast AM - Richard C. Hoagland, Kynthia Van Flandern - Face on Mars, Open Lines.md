@@ -1325,13 +1325,19 @@ Well, first I just I wanted to ask you right quick if you got my email about the
 Ah, yes, I did.
 
 [01:32:59] Caller 2:  
-Okay. Yes, I was just wondering about that. If you had received that, that just
+Okay. Yes, I was just wondering about that. If you had received that, that just seemed-
 
 [01:33:03] Art Bell:  
-Seemed very odd.
+Yep. Very odd.
 
 [01:33:04] Caller 2:  
-Seemed really weird to me. Yep. But my reason for calling tonight is, I've you know in the past I've seen different things you know out of the corner of my eye you know stuff like that and just dismissed them.
+Seemed really weird to me.
+
+[01:33:06] Art Bell:  
+Yep.
+
+[01:33:07] Caller 2:  
+But my reason for calling tonight is, I've you know in the past I've seen different things you know out of the corner of my eye you know stuff like that and just dismissed them.
 
 [01:33:16] Art Bell:  
 Oh, the shadow people.

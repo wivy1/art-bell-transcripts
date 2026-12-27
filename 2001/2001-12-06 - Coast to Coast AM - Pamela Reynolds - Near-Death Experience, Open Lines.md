@@ -2846,7 +2846,13 @@ Right, and the speed at which things seem to happen. You think a thing, and ther
 Whoosh!
 
 [02:11:57] Pamela Reynolds:  
-In there, yeah, whoosh! Right away, immediately. That's right, Art. And I kind of got the impression that the reason we're in school in these dense bodies is because you don't give Porsches to three-year-olds because they can't drive.
+In there, yeah, whoosh! Right away, immediately.
+
+[02:12:00] Art Bell:  
+Whoosh! Right. All right.
+
+[02:12:01] Pamela Reynolds:  
+And I kind of got the impression that the reason we're in school in these dense bodies is because you don't give Porsches to three-year-olds because they can't drive.
 
 [02:12:11] Art Bell:  
 That's right.

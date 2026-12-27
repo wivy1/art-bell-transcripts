@@ -1403,7 +1403,13 @@ Oh well, you got him further pinned down than I did. That's amazing. And so then
 Oh yeah.
 
 [01:55:17] Art Bell:  
-Huh. When and you believe there are people from Andromeda? Andromeda, of course, relatively close.
+Huh. When- And you believe there are people from Andromeda? Andromeda,
+
+[01:55:24] Sylvia Browne:  
+Uh-huh.
+
+[01:55:24] Art Bell:  
+Of course, relatively close.
 
 [01:55:25] Sylvia Browne:  
 I think that Andromeda is probably where we've been colonized most. I'm sure we have some Pleiades and all that, but I think that most of the people that I found or did regressions with, and those go into the thousands, keep mentioning Andromeda. So I think that makes sense. Not only, like I said, from the distance factor, but that we did come. And every time I take someone into a past, not only in this life, but let's say to another planet, no planet seems to be as maniacal as this one. In fact, when I was a young girl in Missouri, my guide said to me, my spirit guide said, "This is the insane asylum of the universe." And for a young Catholic Jewish girl, I thought, well, that's a mean thing to say. But after you grow up and you get older, you think, my God, this is there. Everything that you could ever even imagine or not imagine in horror goes on in this world, and that's not being negative. It's just the molestations, the kidnapping, the murders, the serials. I mean, it's just things that man has ever even thought of are going. Cannibalism. I mean, it's just horrifying.

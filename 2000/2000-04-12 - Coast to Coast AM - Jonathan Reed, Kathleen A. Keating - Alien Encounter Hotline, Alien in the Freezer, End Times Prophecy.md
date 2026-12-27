@@ -656,19 +656,25 @@ Right next to us, they're within 20 feet of us.
 Oh my!
 
 [00:32:39] Caller 3:  
-Then we both looked at each other, and we were completely calm, and we just said, "Let's go back." And it was like from you know being totally scared to death to just totally calm and wanting to go back.
+Then we both looked at each other, and we were completely calm, and we just said, "Let's go back." And it was like from you know being totally scared to death to just totally calm and wanting to go back. So-
 
 [00:32:53] Art Bell:  
 Well, I know, I'm sure. So you went back where you were?
 
 [00:32:57] Caller 3:  
-Where we were. Okay. And we watched these vehicles from about well, from then till almost dusk, and they did. We watched them do all sorts of things. I mean, you know, maneuvering and putting
+Where we were.
+
+[00:32:58] Art Bell:  
+Okay.
+
+[00:32:58] Caller 3:  
+And we watched these vehicles from about well, from then till almost dusk, and they did. We watched them do all sorts of things. I mean, you know, maneuvering, and they were-
 
 [00:33:11] Art Bell:  
-On a real air show.
+Putting on a real air show.
 
 [00:33:13] Caller 3:  
-They put exactly. They put on this air show, and I was even, you know, trying to communicate with them. I don't know if they, you know, I don't know, but they-
+They put- Exactly. They put on this air show, and I was even, you know, trying to communicate with them. I don't know if they, you know, I don't know, but they-
 
 [00:33:21] Art Bell:  
 Well, maybe you did. I mean, obviously, it has got to have occurred to you that during the time you were, quote, "asleep," end quote, that something happened to you.
