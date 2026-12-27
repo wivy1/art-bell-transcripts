@@ -2252,7 +2252,7 @@ Terrific.
 So I Rodger Skinner. Sure enough, I've got him. I've got his home number here, and I could call him and get him on the air, and I may. Now, so anyway, listen. Ideally, if you could do the rulemaking, if you could lay down the law right now, what would it be?
 
 [01:50:08] Pat Murphy:  
-If I could do it, I think I would make it one to fifty watts. Keep the height above average terrain to Under 100 feet. I don't think it's realistic to expect hobbyists to get anything over 100 feet.
+If I could do it, I think I would make it 1 to 50 watts. Keep the height above average terrain to Under 100 feet. I don't think it's realistic to expect hobbyists to get anything over 100 feet.
 
 You know.
 
@@ -2271,19 +2271,19 @@ But that was authorized.
 But the point is, is that it would be. I just don't see commercial broadcasters going for fifty to three kilowatts. That truly would be a threat.
 
 [01:51:04] Art Bell:  
-Next issue. Suppose. Well, look. First of all, I think you've gone too far. If you get something a hundred watts at a hundred feet, that's going to cover the average city, isn't it?
+Next issue. Suppose. Well, look. First of all, I think you've gone too far. If you get something 100 watts at 100 feet, that's going to cover the average city, isn't it?
 
 [01:51:17] Pat Murphy:  
 The average small town.
 
 [01:51:18] Art Bell:  
-The average.
+The average- well, all right. The average small town.
 
-[01:51:19] Pat Murphy:  
-Well,
+[01:51:21] Pat Murphy:  
+Sure.
 
-[01:51:20] Art Bell:  
-All right. The average small town. Sure. Particularly, for example, in the Midwest, you get something with a hundred watts at a hundred feet. I guarantee you, out in the flatlands, Wichita, no problem.
+[01:51:22] Art Bell:  
+Particularly, for example, in the Midwest, you get something with 100 watts at 100 feet. I guarantee you, out in the flatlands, Wichita, no problem.
 
 [01:51:30] Pat Murphy:  
 Sure.
@@ -2292,17 +2292,21 @@ Sure.
 It's going to cover Wichita.
 
 [01:51:32] Pat Murphy:  
-Well, I'm talking about one to fifty watts, not
+Well, I'm talking about 1 to 50 watts, not a hun-
 
 [01:51:34] Art Bell:  
-One to fifty.
+Oh. 1 to 50.
 
 [01:51:35] Pat Murphy:  
-Fifty watts.
+50 watts.
 
 [01:51:35] Art Bell:  
-Oh no, even fifty watts will cover a small town in the Midwest.
+Oh-
 
+[01:51:36] Pat Murphy:  
+No, even 50 watts will cover a small town in the Midwest.
+
+[01:51:39] Art Bell:  
 Yes, sir. And you want to allow commercial presentation?
 
 [01:51:44] Pat Murphy:  
@@ -2764,15 +2768,37 @@ And it's like a three legged stool. If any one of those falls down, you've got a
 It's true. All right, and your third class of license?
 
 [02:15:30] Rodger Skinner:  
-The third class, and the one that's that that the broadcasters are saying, wait a minute, like yourself, is the LPFM-1. This would be a primary service. By that I mean it can't be bumped. It would have to be protected by other full power, you know, broadcasters. This will be 50 watts up to three kilowatts, three thousand watts, and that's the old class A FM power level. The antenna height would be the same as the old class A, three hundred twenty-eight feet, which is a hundred meters. That would give you a maximum range of your one millivolt contour out to 15 miles.
+The third class, and the one that's that that the broadcasters are saying, wait a minute, like yourself, is the LPFM-1. This would be a primary service. By that I mean it can't be bumped. It would have to be protected by other full power, you know, broadcasters. This will be 50 watts up to 3 kilowatts, 3,000 watts.
 
-Now, I'd like to point out that this power level was the old class A for standard FM broadcast stations. It was the lowest broadcast station there was on FM. It wasn't fifty thousand watts nor hundred thousand, but these folks, a lot of them, found that three kilowatts just wasn't cutting it. So they've gotten it raised to six thousand watts now.
+[02:15:54] Art Bell:  
+Oh.
+
+[02:15:55] Rodger Skinner:  
+And that's the old class A FM-
+
+[02:15:58] Art Bell:  
+Yep.
+
+[02:15:59] Rodger Skinner:  
+power level. The antenna height would be the same as the old class A, 328 feet, which is 100 meters. That would give you a maximum range of your 1 millivolt contour out to 15 miles.
+
+[02:16:11] Art Bell:  
+Mm-hmm.
+
+[02:16:12] Rodger Skinner:  
+Now, I'd like to point out that this power level was the old class A for standard FM broadcast stations. It was the lowest broadcast station there was on FM.
+
+[02:16:22] Art Bell:  
+Yeah.
+
+[02:16:22] Rodger Skinner:  
+It wasn't 50,000 watts nor 100,000, but these folks, a lot of them, found that 3 kilowatts just wasn't cutting it. So they've gotten it raised to 6,000 watts now.
 
 [02:16:33] Art Bell:  
 Right.
 
 [02:16:34] Rodger Skinner:  
-And so we may not get three thousand watts. I'm the first to realize that.
+And so we may not get 3,000 watts. I'm the first to realize that.
 
 [02:16:39] Art Bell:  
 No, you're not.
