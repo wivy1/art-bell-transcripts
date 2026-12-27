@@ -1453,7 +1453,7 @@ Away from each other. Yep. And they would switch positions. Oh, stars! Not like 
 Stars don't do that.
 
 [01:50:55] Caller 14 (Chris):  
-Yeah. So we live, or I live, I guess, near the largest or second largest shipyard in the U.S. and near an airbase and an airport. And I'm familiar with jets. The F22 flies over my house all the time, and it's quite disruptive. But there was no sound or anything. And I mean, it was-I've never seen anything like it. I don't know if it was some type of test aircraft or what. It was flying westward, and it went across the whole sky in about 12 seconds.
+Yeah. So we live, or I live, I guess, near the largest or second largest shipyard in the U.S. and near an airbase and an airport. And I'm familiar with jets. The F-22 flies over my house all the time, and it's quite disruptive. But there was no sound or anything. And I mean, it was-I've never seen anything like it. I don't know if it was some type of test aircraft or what. It was flying westward, and it went across the whole sky in about 12 seconds.
 
 [01:51:27] Art Bell:  
 I know of no aircraft that would display anything like that.

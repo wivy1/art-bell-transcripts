@@ -17,7 +17,7 @@ Thanks very much, Art.
 You have spent your life, adult life, as a high security designer slash consultant.
 
 [00:01:38] Joel Skousen:  
-All of my professional career after I got out of the military service, I spent time as an F4 pilot in the Vietnam era.
+All of my professional career after I got out of the military service, I spent time as an F-4 pilot in the Vietnam era.
 
 [00:01:47] Art Bell:  
 Oh, you did. Were you actually in Vietnam?

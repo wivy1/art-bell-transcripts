@@ -3353,7 +3353,7 @@ Yeah. Yeah. You know something? I found out when I've got a Ku band uplink here.
 Huh.
 
 [02:49:58] Art Bell:  
-Actually, send a signal up to satellite. It's a rather strong signal, relatively strong signal. And when we have F15s and F16s that come roaring over the house, my microwave Ku band sets off their threat receivers.
+Actually, send a signal up to satellite. It's a rather strong signal, relatively strong signal. And when we have F-15s and F-16s that come roaring over the house, my microwave Ku band sets off their threat receivers.
 
 [02:50:13] Caller 19:  
 Oh no.

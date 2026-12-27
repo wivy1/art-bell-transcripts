@@ -155,7 +155,7 @@ Well, Art, all I can say is at this point in time, I'm looking into it. I don't 
 Bill, real quick, because we're out of time here.
 
 [00:20:44] Bill Hamilton:  
-Okay, F16 supposedly didn't go up that particular night. Now Lieutenant Colonel Hauser is saying F16s were in the air, but they didn't chase the UFO.
+Okay, F-16 supposedly didn't go up that particular night. Now Lieutenant Colonel Hauser is saying F-16s were in the air, but they didn't chase the UFO.
 
 [00:20:54] Art Bell:  
 But they. So first they said flares. Now they say there were no flares in the sky that night, and there was no operation going on in the sky that night. We're not getting any stories straight. Bill, let's stay in touch. Thank you very much.
