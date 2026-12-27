@@ -709,10 +709,22 @@ Mm-hmm.
 The one who had examined you and everything.
 
 [01:10:59] Albert Taylor:  
-No, it wasn't. No, not that doctor. It was more of the metaphysical teacher. The one
+No, it wasn't. No, not that doctor. It was more of the metaphysical teacher.
+
+[01:11:02] Art Bell:  
+Metaphysical teacher.
+
+[01:11:02] Albert Taylor:  
+The one who had it-
 
 [01:11:03] Art Bell:  
-Who had it. Sorry, Doctor H. Fine. And you said to Doctor H, "Do you sleep in a separate bed from your husband?" Doctor H probably
+All right, Doctor H. Fine.
+
+[01:11:05] Albert Taylor:  
+Mm-hmm.
+
+[01:11:05] Art Bell:  
+And you said to Doctor H, "Do you sleep in a separate bed from your husband?" Doctor H probably
 
 [01:11:11] Albert Taylor:  
 Yes.
