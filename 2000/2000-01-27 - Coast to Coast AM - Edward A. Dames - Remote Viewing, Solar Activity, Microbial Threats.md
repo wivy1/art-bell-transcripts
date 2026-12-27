@@ -65,22 +65,28 @@ It's going to be a good game.
 Oh, I'm really looking forward to it. You know, so many times those Super Bowls are kind of disappointments, and your prediction is not this time, huh?
 
 [00:15:36] Caller 1 (Travis):  
-No, it is going to be wild. It's going to. We're going to have fumbles. We're going to have interceptions. Look for like a thirty to twenty-seven, real exciting stuff.
+No, it is going to be wild. It's going to. We're going to have fumbles. We're going to have interceptions. Look for like a thirty to twenty-seven, real exciting stuff. So-
 
 [00:15:45] Art Bell:  
-So. Oh, give me that kind of game any day. Lots of fumbles, lots of interceptions, lots of heart-stopping
+Oh, give me that kind of game any day. Lots of fumbles, lots of interceptions, lots of heart-stopping everything.
 
 [00:15:52] Caller 1 (Travis):  
-Everything.
+There you go.
 
 [00:15:53] Art Bell:  
-There you go. But you think it's going to be so close to take the points, huh? Mm-hmm. Well,
+So, but you think it's going to be so close to take the points, huh?
+
+[00:15:56] Caller 1 (Travis):  
+Mm-hmm.
+
+[00:15:57] Art Bell:  
+Well-
 
 [00:15:57] Caller 1 (Travis):  
-And I was one to add one. That's what.
+And I was wanting to add one more thing.
 
-[00:16:00] Art Bell:  
-That listen, I'm in Nevada.
+[00:15:59] Art Bell:  
+That's what you- That- Listen, I'm in Nevada.
 
 [00:16:02] Caller 1 (Travis):  
 Okay.
@@ -92,30 +98,38 @@ Where are you again?
 I'm calling from east of St. Louis, about two hours.
 
 [00:16:07] Art Bell:  
-Oh, you're that close to St. Louis, and you're taking you're taking Tennessee. Absolutely. Huh.
+Oh, you're that close to St. Louis, and you're taking you're taking Tennessee?
+
+[00:16:13] Caller 1 (Travis):  
+Absolutely.
+
+[00:16:15] Art Bell:  
+Huh.
 
 [00:16:16] Caller 1 (Travis):  
-People down south.
+People down south are a lot friendlier.
 
 [00:16:17] Art Bell:  
-Does not care about your life at all. I mean, there are people who could recognize your voice saying something like that.
+You must not care about your life at all. I mean, there are people who could recognize your voice saying something like that.
 
 [00:16:25] Caller 1 (Travis):  
-Well, that's okay. It's you know, no one, no one's here listening anyway because I'm supposed to be asleep. Oh,
+Well, that's okay. It's you know, no one, no one's here listening anyway because I'm supposed to be asleep.
 
 [00:16:32] Art Bell:  
-Amen! When you hear the shouts outside your door and you see the flickering light of the lit torches and you hear the chants, well, you'll know life is nearly over.
+Oh, amen! When you hear the shouts outside your door and you see the flickering light of the lit torches and you hear the chants, well, you'll know life is nearly over.
 
 [00:16:46] Caller 1 (Travis):  
 Yeah, just look for some surprises. That's awesome. Take care, Art. I gotta go.
 
 [00:16:51] Art Bell:  
-Yeah, I'm sure you do. Good luck to you. See you later.
+Yeah, I'm sure you do. Good luck to you.
 
-[00:16:56] Caller 1 (Travis):  
-Even if they don't, sir. I love you.
+[00:16:53] Caller 1 (Travis):  
+Oh, yeah.
 
-[00:17:00] Art Bell:  
+[00:16:54] Art Bell:  
+See you later. Even if they don't, sir. I love you.
+
 Anyway, take the points in Tennessee, huh? From near St. Louis, or how to live a short life. I'm Art Bell. We'll be right back.
 
 [00:20:22] Art Bell:  
@@ -2054,7 +2068,13 @@ I was just curious.
 I've been really tempted, and then but something has held me back. And for sure, there are some people I think who don't want to know the answer to some questions. They have their head in the sand and are happy with it there. I might be slightly in that category in some areas. It's not for everybody, is it?
 
 [02:37:09] Edward A. Dames:  
-No, no, it's not. And I agree with you. There are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it meant the sacrifice of almost a half a division of people. That's right. And I didn't want to see that as a young man.
+No, no, it's not. And I agree with you. There are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it meant the sacrifice of almost a half a division of people.
+
+[02:37:42] Art Bell:  
+That's right.
+
+[02:37:43] Edward A. Dames:  
+And I didn't want to see that as a young man.
 
 [02:37:46] Art Bell:  
 So once you have learned the discipline, Ed, I mean there are things that you said you would never do with remote viewing that you've done. You said you would never remote view your own death. You did that. Is that generally is that true of most people? In other words, once you have the ability, you lose the resistance to go where you said you wouldn't go.

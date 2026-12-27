@@ -2204,7 +2204,25 @@ Then you're going to call in the elements of air, fire, earth, and water. All of
 Mm-hmm. All right. That's a good square answer to the question. First-time caller line. You're on the air with Doctor Paglini. Hello.
 
 [02:07:00] Caller 22:  
-Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very, very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
+Hi, Art. Hi, Doctor.
+
+[02:07:03] Evelyn Paglini:  
+Hi.
+
+[02:07:04] Caller 22:  
+Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as gen- gene-
+
+[02:07:16] Evelyn Paglini:  
+Genesi-
+
+[02:07:17] Caller 22:  
+Genetical engineering.
+
+[02:07:18] Evelyn Paglini:  
+Mm-hmm.
+
+[02:07:19] Caller 22:  
+A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very, very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
 
 [02:08:24] Evelyn Paglini:  
 I will have to agree that there are some individuals across the world, as well as here in this nation, for their own gain, would join in this agenda. Yes.

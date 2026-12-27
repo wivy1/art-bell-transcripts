@@ -818,10 +818,28 @@ Is that what are we going to do if it does happen?
 We're going to die. I mean, 9 out of 10 of us, according to those who claim it, 9 out of 10, right?
 
 [00:59:38] Caller 11 (John):  
-And if it comes by, it's supposed to knock us off of our axis, so we won't know whether we need to wear Bermuda shorts. Yep. Or mukluks when you come up out of your hole.
+And if it comes by, it's supposed to knock us off of our axis, so we won't know whether we need to wear Bermuda shorts-
+
+[00:59:47] Art Bell:  
+Yep.
+
+[00:59:48] Caller 11 (John):  
+Or mukluks when you come up out of your hole.
 
 [00:59:50] Art Bell:  
-Which means that if you are going to prepare, you've got to prepare for the possibility of everything. Everything, yeah, sure. And lots of good clothing for every possibility.
+Which means that if you are going to prepare, you've got to prepare for the possibility of-
+
+[00:59:55] Caller 11 (John):  
+Everything.
+
+[00:59:56] Art Bell:  
+Everything, yeah, sure.
+
+[00:59:58] Caller 11 (John):  
+And-
+
+[00:59:58] Art Bell:  
+Lots of good clothing for every possibility.
 
 [01:00:01] Caller 11 (John):  
 Must have accessories too.
@@ -833,7 +851,13 @@ Absolutely.
 But you know, I'm just. So many people say that they're going to prepare. Well, how can you prepare for something that's going to be so massive?
 
 [01:00:14] Art Bell:  
-Well, you just told us. I mean, you could dig down, of course. I mean, if you really wanted to, you could dig down and you could put all that varied clothing in there and some food and whatever else you might think would get you through the night. Right. Long says and and prepare. That's about the only thing I can think you could do. You could go bang on the government's doors, you know, and side of their mountain or whatever.
+Well, you just told us. I mean, you could dig down, of course. I mean, if you really wanted to, you could dig down and you could put all that varied clothing in there and some food and whatever else you might think would get you through the night, like-
+
+[01:00:25] Caller 11 (John):  
+Right.
+
+[01:00:26] Art Bell:  
+Song says, and and prepare. That's about the only thing I can think you could do. You could go bang on the government's doors, you know, and side of their mountain or whatever.
 
 [01:00:35] Caller 11 (John):  
 Right.

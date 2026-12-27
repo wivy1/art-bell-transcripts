@@ -1942,7 +1942,7 @@ Oh, hi, Art. This is Frode calling from Trondheim in Norway.
 Oh, you're the one that fast blasted me.
 
 [01:31:58] Caller 7 (Frode):  
-Uh huh, that's right. hi, John.
+Uh huh, that's right. Hi, John.
 
 [01:32:01] John Hutchison:  
 How are you doing?
@@ -1960,19 +1960,31 @@ Oh, great.
 I just vaguely remember something now.
 
 [01:32:17] Caller 7 (Frode):  
-Yeah right. Yeah. I corresponded with you and George Hathaway, also. That's right. And you said you didn't do much documentation of your research, but actually I'd say the correspondence that you did around those years actually serves your documentation.
+Yeah right.
+
+[01:32:18] John Hutchison:  
+Yeah.
+
+[01:32:18] Caller 7 (Frode):  
+I corresponded with you and George Hathaway, also.
+
+[01:32:23] John Hutchison:  
+That's right.
+
+[01:32:24] Caller 7 (Frode):  
+And you said you didn't do much documentation of your research, but actually I'd say the correspondence that you did around those years actually serve as your documentation.
 
 [01:32:42] John Hutchison:  
-The documentation?
+The documentation? That I sent you?
 
 [01:32:44] Caller 7 (Frode):  
-That I said you. Yeah, you said you didn't publish much of your research and and.
+Yeah, you said you didn't publish much of your research and and-
 
 [01:32:49] John Hutchison:  
-No,
+No, not-
 
 [01:32:49] Caller 7 (Frode):  
-Not
+And-
 
 [01:32:49] John Hutchison:  
 Not me. No, other scientists publish it. A lot. I have, I must have at least a cubic yard of solid material.
