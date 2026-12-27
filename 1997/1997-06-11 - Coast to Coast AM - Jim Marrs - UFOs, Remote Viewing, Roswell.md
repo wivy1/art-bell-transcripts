@@ -5,7 +5,7 @@
 **Topics:** UFOs, Remote Viewing, Roswell
 
 [00:00:29] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you good evening or good morning, as the case may be, across all these many many time zones, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands. Good morning. South into South America, north to the pole, and worldwide on the good old internet. Thanks to AudioNet in Dallas, this is Coast to Coast AM. I'm Art Bell. Somebody sent me a little email earlier and said, "You know, I listen to you here in Hawaii, so I know how you get here. But how do you get to Tahiti? Well, the answer is simple. From Hawaii, there's something about salt water that conducts very well, and I get a constant stream of letters and postcards and email from Tahiti, so I include them in. A lot of listeners in Tahiti. You're in for a real treat this morning. Jim Marrs, author of a very, very, very popular new book called Alien Agenda, is my guest. It's a HarperCollins book, so you will find it everywhere, I suppose. I got a piece of email earlier that, actually, a fax, that will perhaps explain it. Art from ancient astronauts to NASA nuts, from the hills to Hopkins, from our very creation to considerations of both religious and metaphysical issues, Alien Agenda. Don't miss even the most minute aspect. Does not miss even the most minute aspect of the UFO alien reality. My word. Interested in crop circles, cattle mutilations, Men in Black, remote viewing, ancient artifacts, underground bases, abductions, the government, etc. You name it. Turn to the chapter; it's all there. In addition to his outstanding, extensive research effort that includes both acknowledgement and description of the hard work of other courageous explorers and writers in the field, Jim Marrs is aware of something he refers to as mindset. He never forgets that what makes an objective evaluation of the data from all these areas so difficult is that collection of nerve cells between our ears. As an ordinary citizen who's looked into these enigmatic issues for the past two years has read countless books, watched and listened to countless tapes, downloaded countless documents, and thought countless thoughts in the process. Reading this book was a rewarding experience that would require countless words to describe. This was the best thing since The Quickening, and in my opinion, not only complements but is a real companion piece to your own extraordinary and enlightening work. I say four cheers for Art and Jim. P.S. Between this book, the quick, and the quickening, I've tagged so many pages that I expect to get a Christmas card from the Post-its division of the 3M Company. I do like the quote: "These babies are huge, sir." Quote on page 20. The speculation about MJ12 on page 168. Very interesting. Last sentences of appendices of page 394 relate to discussion of last night, as does other material in the book. It's the only composite work of its kind that I've ever seen that mentions Robert Morning Sky. So you know this guy has done his work. So there you go, and I very much appreciate that. And we're going to talk to Jim Marrs, author of Alien Agenda, and I suspect this is one night when we are going to get to most aspects of the entire alien question. Here's another one coming in beforehand. The Alien Agenda, the most fascinating, revealing book that I've ever read. I've got it to you. Matter of fact, I'll hold up this fact. Yes, by the way, we have a webcam going, a webcam. So if you get an opportunity to go up on the net, by all means do so, and when you do, just click on the first area that says "Art's Webcams" or " a studio cam or something like that, and when you do, you will see a compelling photograph. One of three, actually, I guess, of me sitting here doing my program. We've got three cameras in sequence monitoring the program, and so for as long as you can stand it, you can sit there. And from time to time, I hold little things up that relate to the program. As a matter of fact, I've got a good picture of Jim Marrs right here in my hand. I had to hold that up so that you can see what he looks like. We'll talk to Jim about that. I'm trying to think of exactly who he looks like. Jim Marrs looks like somebody that I know from the movies or from some place. I'm not exactly sure. I'm going to ask him about that in a moment. So, in a moment, coming up, Jim Marrs and his very substantial book investigating the extraterrestrial presence among us: Alien Agenda.
+From the High Desert and the Great American Southwest. I bid you good evening or good morning, as the case may be, across all these many many time zones, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands. Good morning. South into South America, north to the pole, and worldwide on the good old internet. Thanks to AudioNet in Dallas, this is Coast to Coast AM. I'm Art Bell. Somebody sent me a little email earlier and said, "You know, I listen to you here in Hawaii, so I know how you get here. But how do you get to Tahiti? Well, the answer is simple. From Hawaii, there's something about salt water that conducts very well, and I get a constant stream of letters and postcards and email from Tahiti, so I include them in. A lot of listeners in Tahiti. You're in for a real treat this morning. Jim Marrs, author of a very, very, very popular new book called Alien Agenda, is my guest. It's a HarperCollins book, so you will find it everywhere, I suppose. I got a piece of email earlier that, actually, a fax, that will perhaps explain it. Art from ancient astronauts to NASA nuts, from the hills to Hopkins, from our very creation to considerations of both religious and metaphysical issues, Alien Agenda. Don't miss even the most minute aspect. Does not miss even the most minute aspect of the UFO alien reality. My word. Interested in crop circles, cattle mutilations, Men in Black, remote viewing, ancient artifacts, underground bases, abductions, the government, etc. You name it. Turn to the chapter; it's all there. In addition to his outstanding, extensive research effort that includes both acknowledgement and description of the hard work of other courageous explorers and writers in the field, Jim Marrs is aware of something he refers to as mindset. He never forgets that what makes an objective evaluation of the data from all these areas so difficult is that collection of nerve cells between our ears. As an ordinary citizen who's looked into these enigmatic issues for the past two years has read countless books, watched and listened to countless tapes, downloaded countless documents, and thought countless thoughts in the process. Reading this book was a rewarding experience that would require countless words to describe. This was the best thing since The Quickening, and in my opinion, not only complements but is a real companion piece to your own extraordinary and enlightening work. I say four cheers for Art and Jim. P.S. Between this book, The Quick- and The Quickening, I have tagged so many pages that I expect to get a Christmas card from the Post-its division of the 3M Company. I do like the quote: "These babies are huge, sir." Quote on page 20. The speculation about MJ12 on page 168. Very interesting. Last sentences of appendices of page 394 relate to discussion of last night, as does other material in the book. It's the only composite work of its kind that I've ever seen that mentions Robert Morning Sky. So you know this guy has done his work. So there you go, and I very much appreciate that. And we're going to talk to Jim Marrs, author of Alien Agenda, and I suspect this is one night when we are going to get to most aspects of the entire alien question. Here's another one coming in beforehand. The Alien Agenda, the most fascinating, revealing book that I've ever read. I've got it to you. Matter of fact, I'll hold up this fact. Yes, by the way, we have a webcam going, a webcam. So if you get an opportunity to go up on the net, by all means do so, and when you do, just click on the first area that says "Art's Webcams" or " a studio cam or something like that, and when you do, you will see a compelling photograph. One of three, actually, I guess, of me sitting here doing my program. We've got three cameras in sequence monitoring the program, and so for as long as you can stand it, you can sit there. And from time to time, I hold little things up that relate to the program. As a matter of fact, I've got a good picture of Jim Marrs right here in my hand. I had to hold that up so that you can see what he looks like. We'll talk to Jim about that. I'm trying to think of exactly who he looks like. Jim Marrs looks like somebody that I know from the movies or from some place. I'm not exactly sure. I'm going to ask him about that in a moment. So, in a moment, coming up, Jim Marrs and his very substantial book investigating the extraterrestrial presence among us: Alien Agenda.
 
 [00:10:15] Art Bell:  
 All right, now we are going to Texas, all the way down to Texas, and here is Jim Marrs. Jim, welcome to the program.
@@ -89,13 +89,31 @@ I think you're touching on it there, and I think this is one of the things that 
 You came into all this as a journalist, skeptical, hopefully impartial. And people will ask me this question all the time, so I'll ask you. It's on your little sheet here. Do you now believe in aliens and UFOs?
 
 [00:17:30] Jim Marrs:  
-Okay, I started off skeptical, and now I would have to classify myself as a skeptical believer. Because here, I will say this: UFOs. That the controversy over the reality of UFOs is over and done with. Okay, just forget that they're real. They're here. They represent materials, objects. This is, and this is nothing new. This was the official position of government prior to 1947. They said, "Yeah, there's something flying in the air. They're real." So, and the thing that proves this, because for a long time, I too paid very serious attention to the idea that perhaps sightings and even abductions were the result of some sort of a mass psychosis, some sort of a hallucination, you know, produced by who God knows what, you know. But the thing that raises that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape of a UFO.
+Okay, I started off skeptical, and now I would have to classify myself as a skeptical believer. Because here, I will say this: UFOs. That the controversy over the reality of UFOs is over and done with. Okay, just forget that. They're real. They're here. They represent materials, objects. This is, and this is nothing new. This was the official position of the United States government prior to 1947. They said, "Yeah, there's something flying in the air. They're real." So, and the thing that proves this, because for a long time, I too paid very serious attention to the idea that perhaps sightings and even abductions were the result of some sort of a mass psychosis, some sort of a-
+
+[00:18:18] Art Bell:  
+Sure.
+
+[00:18:18] Jim Marrs:  
+hallucination, you know, produced-
+
+[00:18:19] Art Bell:  
+Sure.
+
+[00:18:19] Jim Marrs:  
+by who God knows what, you know. But the thing that raises that to risk is the advent of the camcorder. Today, everybody and the dog has a camcorder, and there's not a week goes by that somebody doesn't get some pretty decent tape-
 
 [00:18:32] Art Bell:  
-So, it's a fact.
+It's a fact.
+
+[00:18:32] Jim Marrs:  
+of a UFO. So-
+
+[00:18:33] Art Bell:  
+That's a fact.
 
 [00:18:33] Jim Marrs:  
-So you can't take pictures of a hallucination or psychosis. So you know, forget that they're real. Now we're to the question of, okay, who are they and where they want? And this I will freely admit gets into some pretty speculative areas. But with looking over the past history, looking over the information that is now available, looking into our past and looking at the overwhelming evidence that points to advanced technology in man's prehistory and such things as that, and then of course with the remote viewers, I think we can begin to get somewhat of a general picture of the alien agenda.
+So you can't take pictures of a hallucination or psychosis. So you know, forget that. They're real. Now we're to the question of, okay, who are they and where they want? And this I will freely admit gets into some pretty speculative areas. But with looking over the past history, looking over the information that is now available, looking into our past and looking at the overwhelming evidence that points to advanced technology in man's prehistory and such things as that, and then of course with the remote viewers, I think we can begin to get somewhat of a general picture of the alien agenda.
 
 [00:19:14] Art Bell:  
 Um, all right. As you well know, or you probably know, since you've been investigating all of this, there was in San Diego a disaster with 39 people killing themselves.
@@ -515,13 +533,19 @@ How could they have possibly known that?
 They could not because it was only until we had satellites and infrared imaging that we were able to determine the true outline of the coastline of Antarctica because it's under an ice shelf.
 
 [01:02:16] Art Bell:  
-What do we know about the ancient astronauts? How much good documentation is there that others were here aside from mapping? There are a lot of glyphs. There are a lot of there's other proof, isn't there, that they were here or we were here?
+What do we know about the ancient astronauts? How much good documentation is there that others were here aside from mapping? There are a lot of glyphs. There are a lot of there's other proof, isn't there, that they were here-
+
+[01:02:32] Jim Marrs:  
+Right.
+
+[01:02:33] Art Bell:  
+or we were here?
 
 [01:02:33] Jim Marrs:  
-You got ancient batteries. You've got ancient computers that have been found. You've got the undisputed astronomical knowledge of people back in the dim recesses of our early history. How could they have known these things? How does the tribe in Africa that talks about the two sons of the Sirius system? How could they have known that? It took modern telescopes to find out that Sirius was a binary star.
+You got ancient batteries. You've got ancient computers that have been found. You've got the undisputed astronomical knowledge of people back in the dim recesses of our early history. How could they have known these things? How does the tribe in Africa that talks about the two suns of the Sirius system? How could they have known that? It took modern telescopes to find out that Sirius was a binary star.
 
 [01:03:08] Art Bell:  
-I had two NASA spokespeople on recently. One of them for the Hubble Space Telescope, and the other for NASA space missions, and told some kind of interesting stories, Jim. And then somebody came along and did speech reversal on them, and some pretty strange things came out. You've got your own take on NASA. What do you think?
+We had- I had two NASA spokespeople on recently. One of them for the Hubble Space Telescope, and the other for NASA space missions, and told some kind of interesting stories, Jim. And then somebody came along and did speech reversal on them, and some pretty strange things came out. You've got your own take on NASA. What do you think?
 
 [01:03:37] Jim Marrs:  
 Well, I've talked to many people who've worked for NASA, and again, it's one of these things where what they say publicly is often not at all what is said privately. I think that NASA, you have to understand, has been an integral, even though we like to think of it as our space program, it nevertheless has been an integral part of our defense program for years, and has been under the very stringent control of the military.
@@ -530,13 +554,55 @@ Well, I've talked to many people who've worked for NASA, and again, it's one of 
 Well, if what you say about the moon is so, NASA's been to the moon. So, what is it you suspect? I mean, I'll just ask you straight out: Do you believe that NASA has lied to us about the moon?
 
 [01:04:17] Jim Marrs:  
-I think NASA has. Yes, I think they have. I think they have sequestered photographs. I know people who've gone down there and tried to get some of these photographs. They have millions of them, and it seems. And if you go down there and you just want a picture of the surface of the moon, they'll give you a real nice one, almost framed, you know. But if you ask them for the ones that show very odd things, such as tracks moving in odd directions on the moon, suddenly they can't find those, or they give you some blurry shot, you know, that really doesn't show anything. Think there is plenty of evidence to show that NASA has not been very forthcoming with the public. In fact, one of the things in researching my book Alien Agenda that I found the most compelling as far as evidence of UFO activity around the Earth was the videotape from the Space Shuttle Discovery that was taken in September of 1991, and this tape was obtained from NASA, and it clearly shows to just the untrained eye that there are bright objects very great distance away from the space shuttle that are moving, accelerating, decelerating. You are changing course.
+I think NASA has. Yes, I think they have. I think they have sequestered photographs. I know people who've gone down there and tried to get some of these photographs. They have millions of them.
+
+[01:04:30] Art Bell:  
+Mm-hmm.
+
+[01:04:30] Jim Marrs:  
+And it seems. And if you go down there and you just want a picture of the surface of the moon, they'll give you a real nice one-
+
+[01:04:37] Art Bell:  
+Oh yeah.
+
+[01:04:37] Jim Marrs:  
+almost framed,
+
+[01:04:38] Art Bell:  
+Oh yeah.
+
+[01:04:38] Jim Marrs:  
+you know. But if you ask them for the ones that show very odd things, such as tracks moving in odd directions on the moon, suddenly they can't find those, or they give you some blurry shot, you know, that really doesn't show anything. Yes, I think there is plenty of evidence to show that NASA has not been very forthcoming with the public. In fact, one of the things in researching my book Alien Agenda that I found the most compelling as far as evidence of UFO activity around the Earth was the videotape from the Space Shuttle Discovery that was taken in September of 1991, and this tape was obtained from NASA, and it clearly shows to just the untrained eye that there are bright objects very great distance away from the space shuttle that are moving, accelerating, decelerating-
+
+[01:05:31] Art Bell:  
+You are, you are-
+
+[01:05:32] Jim Marrs:  
+changing course.
 
 [01:05:32] Art Bell:  
-Yeah, you're referring, I believe, to STS-48. STS-48,
+Yeah, you're referring, I believe, to STS-48.
 
 [01:05:34] Jim Marrs:  
-Absolutely. And of course, NASA comes back and says, "Oh well, these are just ice crystals from a water dump, you know, and they're floating beside the shuttle." But the problem is, if you watch the entire four-minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
+STS-48, absolutely. And of course, NASA-
+
+[01:05:37] Art Bell:  
+Uh-huh.
+
+[01:05:38] Jim Marrs:  
+comes back and says, "Oh well, these are just ice-
+
+[01:05:42] Art Bell:  
+Crystals.
+
+[01:05:42] Jim Marrs:  
+crystals from a water dump, you know,
+
+[01:05:44] Art Bell:  
+Right.
+
+[01:05:45] Jim Marrs:  
+and they're floating beside the shuttle." But the problem is, if you watch the entire four-minute section of the tape, the camera pans downward to the shuttle, and then the camera comes into focus into the shuttle bay, which means it's focusing close up, which means when it was showing these objects, it was focused at infinity, and you're not going to see ice crystals floating near the shuttle when a camera is focused at infinity. So here again, we have NASA officials that are dissembling right before our eyes.
 
 [01:06:17] Art Bell:  
 Let me tell you something, Jim. I'm good friends with, I'm sure you know, Richard C. Hoagland.
@@ -824,10 +890,22 @@ What about the one down around Austin? And then I think they saw it in Dallas. O
 Yeah. Oh yes, yes, yes, yes. Thank you, caller. Yeah, something that apparently went from Austin toward Dallas. I had a lot of reports about that.
 
 [01:37:44] Jim Marrs:  
-Right. And listen, I think that's one of the things that your show is really doing a bang up good public service on, Art, is because here's what really bothers me, especially coming from the media as I do. Just since the first of this year, 1997, we're not talking ancient history. We're talking about right now. There have been some major UFO sightings in the Boston area, in the Atlanta area, in the Dallas-Fort Worth area, and of course now is mentioned above the above Phoenix. And yet, where's the national media? See, it's almost as if there's a news blackout on all of this. Now, the local media will talk about it.
+Right. And listen, I think that's one of the things that your show is really doing a bang up good public service on, Art, is because here's what really bothers me, especially coming from the media as I do. Just since the first of this year, 1997, we're not talking ancient history. We're talking about right now. There have been some major UFO sightings in the Boston area, in the Atlanta area, in the Dallas-Fort Worth area, and of course now is mentioned above the above Phoenix. And yet, where's the national media? See, it's almost as if there's a news blackout on all of this. Now, the local media will talk about it, cover it.
 
 [01:38:25] Art Bell:  
-Let me tell you something, Jim. I had a Phoenix City Council member on the air. Very brave lady who dared go in front of the council and say, "Shouldn't we investigate this monstrous thing that appeared above our city, almost like ID4? I mean, it was just monstrous, and they came down on her like a ton of bricks.
+Let me tell you something. Let me tell you something, Jim. I had a Phoenix City Council member on the air.
+
+[01:38:33] Jim Marrs:  
+Right.
+
+[01:38:33] Art Bell:  
+Very brave lady-
+
+[01:38:35] Jim Marrs:  
+Uh-huh.
+
+[01:38:35] Art Bell:  
+who dared go in front of the council and say, "Shouldn't we investigate this monstrous thing that appeared above our city, almost like ID4? I mean, it was just monstrous, and they came down on her like a ton of bricks.
 
 [01:38:52] Jim Marrs:  
 That's the mindset at work, reinforced by the government secrecy, and I think it's just horrendous. Now the government is going to do what it does, you know, and if people other politicians, local officials choose to follow them, that's all right too. But again, my thing is, where's the news media? The news media wraps itself in the First Amendment, tells us it's the watchdog for the public. So where are they? And I'll tell you what the problem is: it's not that it's not in censorship or suppression of the individual editors and reporters out here across the country. Obviously that doesn't happen. But here is the key to the control of the media: are is in the control of the distribution of the information.
@@ -968,10 +1046,28 @@ Okay. How's this?
 Better.
 
 [01:46:00] Caller 3:  
-Okay. I'm actually up late here studying for an astronomy final that I have tomorrow morning, and my questions government is keeping this such a secret, why are they doing it? And the second question is: I'm finding in my textbook projects that are funded by NASA and by universities, which are funded by the government, right? And their projects to search for extraterrestrial life.
+Okay. I'm actually up late here studying for an astronomy final-
+
+[01:46:07] Art Bell:  
+Uh-huh.
+
+[01:46:08] Caller 3:  
+that I have tomorrow morning, and my questions are, if the government is keeping this such a secret, why are they doing it? And the second question is: I'm finding in my textbook projects that are funded by NASA and by universities, which are funded by the government.
+
+[01:46:30] Jim Marrs:  
+Right.
+
+[01:46:31] Caller 3:  
+And their projects to search for extraterrestrial life.
 
 [01:46:37] Art Bell:  
-All right. Well, the first question: Why keep it a secret? I think that there's plenty of good reason for Roswell, for example, to have been kept secret. And then secrets have a way of maintaining themselves. And I think that might account for why it is still a secret today. That's just my guess. They sort of you know once it's like a lie, once you begin telling it, you got to keep telling it, or you've got to explain how come you told it in the first place.
+All right. Well,
+
+[01:46:38] Jim Marrs:  
+Right.
+
+[01:46:38] Art Bell:  
+the first question: Why keep it a secret? I think that there's plenty of good reason for Roswell, for example, to have been kept secret. And then secrets have a way of maintaining themselves. And I think that might account for why it is still a secret today. That's just my guess. They sort of you know once it's like a lie, once you begin telling it, you got to keep telling it, or you've got to explain how come you told it in the first place.
 
 [01:47:06] Jim Marrs:  
 That's right. If they come out now and try to say yes, something very unusual did fall near Roswell, then they got the next question is well why have you lied to us for 50 years? But again, let me say the most straightforward answer to that question about secrecy is that there's no question because the documents clearly show that the group in charge of all this is the U.S. military, and the military would view UFOs and spacecraft and all like that as advanced technology, and any advanced technology would therefore be considered potential weaponry, and therefore they got to keep it secret because they've been doing that for the last 50 or 100 years.
@@ -1016,13 +1112,25 @@ Art, this is Vince from Chicago.
 Hello, Vince.
 
 [01:49:41] Caller 4 (Vince):  
-Mr. Marrs, I was wondering if you are related at all to another author from Austin, Texas, by the name of Texe Marrs. Texe Marrs, exactly.
+Mr. Marrs, I was wondering if you are related at all to another author from Austin, Texas, by the name of-
+
+[01:49:49] Jim Marrs:  
+Texe Marrs.
+
+[01:49:50] Caller 4 (Vince):  
+Texe Marrs, exactly.
 
 [01:49:51] Jim Marrs:  
-No, I'm very familiar with Texe Marrs, but as far as I know, there's no relationship there. Although every other Mars I ever ran into, if I talk with them long enough, we generally kind of start coming back to kind of common ground. You know,
+No, I'm very familiar with Texe Marrs, but as far as I know, there's no relationship there.
+
+[01:49:58] Caller 4 (Vince):  
+Because he-
+
+[01:49:58] Jim Marrs:  
+Although every other Marrs I ever ran into, if I talk with them long enough, we generally kind of start coming back to kind of common ground.
 
 [01:50:06] Caller 4 (Vince):  
-Because he's written some books about the National Security Agency and Project L.U.C.I.D. and some of these. He has this theory about.
+You know, because he's written some books about the National Security Agency and Project L.U.C.I.D. and some of these. He has this theory about.
 
 [01:50:16] Art Bell:  
 Oh, I know who Texe Marrs is, and I'm sure Jim does too.
@@ -1826,7 +1934,13 @@ Good landing spot.
 Oh yeah, it'd be perfect landing spot. I've often wondered, you know, what would I do if something really did come down there and land? And you know, I think it's kind of like combat. I think it's one of those situations where you can think, "Whoa, I'd do this or I'd do that," you know. But I don't think anybody really knows what they do until they experience.
 
 [02:47:41] Art Bell:  
-You're exactly right, and I mean here I talk about this kind of stuff. I went through the first, oh, actually forty some odd years of my life and never saw a thing on Tord. Now I've seen two things, and in both case, after the first one, I said, "By God, next time I'm going to be ready. Next time I'm going to wave and say hi. Well, next time I'm going to have a camera. I'm going to do this. I'm going to do that." I was all cocky, and it's like when it happens, you freeze.
+You're exactly right, and I mean here I talk about this kind of stuff. I went through the first, oh, actually forty some odd years of my life and never saw a thing untoward. Now I've seen two things, and in both case, after the first one, I said, "By God, next time I'm going to be ready." You know.
+
+[02:48:00] Jim Marrs:  
+Next time I'm going to wave and say hi. Yeah.
+
+[02:48:01] Art Bell:  
+Well, "Next time I'm going to have a camera. I'm going to do this. I'm going to do that." I was all cocky, and it's like when it happens, you freeze.
 
 [02:48:11] Jim Marrs:  
 Yep.
@@ -1859,10 +1973,25 @@ Okay, this is Don in Tennessee.
 Yes, sir.
 
 [02:48:57] Caller 15 (Don):  
-Like to ask Jim, we're all in agreement that there is next to no media coverage on a nationwide basis of this subject. What, Jim? What is your take on what appears to be in the last couple of years an increasing output of product from Hollywood dealing with the subject. Very good.
+Like to ask Jim, we're all in agreement that there is next to no media coverage on a nationwide basis of this subject. What, Jim? What is your take on what appears to be in the last couple of years an increasing output of product from Hollywood-
+
+[02:49:17] Jim Marrs:  
+Yeah.
+
+[02:49:17] Caller 15 (Don):  
+dealing with the subject?
+
+[02:49:18] Art Bell:  
+Very good.
 
 [02:49:18] Jim Marrs:  
-Good question. I think that I think that's part of the conditioning process, the quickening that Art has talked about. I will say this though. Let me throw this in real quick. I've just gotten back from a two-week whirlwind media tour, and I was hit several different cities and did some signings, did a lot of media. Well, including while I was in New York, I was in the studios of CBS and CNN. And let me tell you, it's kind of interesting. There's kind of a different attitude taking place in the mass media. Now, it's still not breaking that logjam of the nationwide mass media, but individually, there are people within the media who are beginning to take this whole subject a whole lot more seriously.
+Good question.
+
+[02:49:20] Art Bell:  
+Mm-hmm.
+
+[02:49:20] Jim Marrs:  
+I think that I think that's part of the conditioning process, the quickening that Art has talked about. I will say this though. Let me throw this in real quick. I've just gotten back from a two-week whirlwind media tour, and I was hit several different cities and did some signings, did a lot of media. Well, including while I was in New York, I was in the studios of CBS and CNN. And let me tell you, it's kind of interesting. There's kind of a different attitude taking place in the mass media. Now, it's still not breaking that logjam of the nationwide mass media, but individually, there are people within the media who are beginning to take this whole subject a whole lot more seriously.
 
 [02:50:04] Art Bell:  
 Yeah, I won't name names, but there are people at CNN right now that are treating it differently.
@@ -1919,13 +2048,19 @@ No, wait a minute. I'm fading fast here. Yeah, one of the one question here. Whe
 Right? Hypnosis to bring back abduction experiences.
 
 [02:53:01] Jim Marrs:  
-Yeah, I cover that pretty extensively in my book, Alien Agenda. And I think there is an argument, and what seems to be the consensus of opinion, both of people on both pro and con, is that hypnosis is it can be a very good tool, okay, but it is not foolproof, and it has to be used under very stringent conditions. And I'm a big believer in that. But let me quickly point out, though, that there are plenty of abductees who tell very consistent stories, and that are consistent with the people who undergo the hypnosis who tell the same stories without the aid of hypnosis. You so I don't think so. The people who are trying to say that all the abductions can be explained away as bad hypnosis sessions where the hypnotist is you know leading the witness. That's simply not true.
+Yeah, I cover that pretty extensively in my book, Alien Agenda. And I think there is an argument, and what seems to be the consensus of opinion, both of people on both pro and con, is that hypnosis is it can be a very good tool, okay, but it is not foolproof, and it has to be used under very stringent conditions. And I'm a big believer in that. But let me quickly point out, though, that there are plenty of abductees who tell very consistent stories, and that are consistent with the people who undergo the hypnosis who tell the same stories without the aid of hypnosis.
+
+[02:53:46] Caller 16 (Jeff):  
+Do you, um-
+
+[02:53:46] Jim Marrs:  
+So, so I don't think- so the people who are trying to say that all the abductions can be explained away as bad hypnosis sessions where the hypnotist is you know leading the witness. That's simply not true.
 
 [02:53:59] Caller 16 (Jeff):  
 Now, are you telling me this from your opinion or experience with people that you've interviewed?
 
 [02:54:03] Jim Marrs:  
-No, I'm saying that that in my study and I did an extensive study of the literature and there are those who allege that all the experiences can be explained away as just bad hypnosis. But I'm telling you, there's a lot of them that have had conscious recall without the hypnosis. So obviously, there's something going on other than just ill.
+No, I'm saying that that in my study and I did an extensive study of the literature and there are those who allege that all the experiences can be explained away as just bad hypnosis. But I'm telling you, there's a lot of them that have had conscious recall without the hypnosis. So obviously, there's something going on other than just ill-used hypnosis.
 
 [02:54:29] Caller 16 (Jeff):  
 Which brings me to suspicion of how many or why so many people can have the same experience worldwide. I just don't understand it.
