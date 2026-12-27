@@ -50,7 +50,7 @@ Now, in these first tests three weeks ago, we looked at 4 of those 10 different 
 Maybe you better describe the entirety of the first shipment, just at least briefly, so people understand what it is that was sent to me.
 
 [00:08:45] Linda Moulton Howe:  
-Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares, and amid the squares there are two ellipses. well, two ellipticals that our scientist has, and a circle, a very thin, less than one millimeter, 10 inch long, 1.5 inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
+Right. If anybody has gone to the website and seen the photographs, they will see a number of what look like little squares, and amid the squares there are two ellipses. well, two ellipticals that our scientist has, and a circle, a very thin, less than 1 millimeter, 10 inch long, 1.5 inch wide. It is sort of like a very thin blade, and I believe in one of the photographs that it is lying there, looking like almost like a piece of ribbon.
 
 [00:09:25] Art Bell:  
 Yes.
@@ -108,7 +108,7 @@ Yeah.
 Scrapes as those that might have impacted something.
 
 [00:13:24] Linda Moulton Howe:  
-Yes, there were very thin horizontal striations, which would be consistent if the little squares had come in contact with a surface and have rubbed across, but we just don't know at that point. We just know that there were these a few little tiny one to two micron silicon pieces. Now, for clarity, to discuss the anomalies that we have so far, let's go sort of in a short little list. That first, nearly pure aluminum that is one millimeter or less thick should be soft enough to bend. But the lab scientist said that the little squares are too hard to bend with his fingers. Now, that is unusual. But we need to do. We know we need to do further hardness testing on this,
+Yes, there were very thin horizontal striations, which would be consistent if the little squares had come in contact with a surface and have rubbed across, but we just don't know at that point. We just know that there were these a few little tiny one to two micron silicon pieces. Now, for clarity, to discuss the anomalies that we have so far, let's go sort of in a short little list. That first, nearly pure aluminum that is 1 millimeter or less thick should be soft enough to bend. But the lab scientist said that the little squares are too hard to bend with his fingers. Now, that is unusual. But we need to do. We know we need to do further hardness testing on this,
 
 [00:14:15] Art Bell:  
 So it's harder than you would expect it to be as pure aluminum. Now, still remember, folks, at this point they have now only tested the outside of these pieces in coming to the determination it was pure aluminum.
