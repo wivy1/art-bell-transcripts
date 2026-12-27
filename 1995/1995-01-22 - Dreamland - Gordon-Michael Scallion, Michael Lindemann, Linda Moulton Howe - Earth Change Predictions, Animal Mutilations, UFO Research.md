@@ -235,10 +235,28 @@ Having - well, let me interrupt you again. Having said what you just said, I'm -
 We just - yes, we have a staff that does that, and there are other people who do it as well. We just completed 1994. It was done back last Friday, and I just saw the drafts of it this weekend.
 
 [00:23:03] Art Bell:  
-You mean '95? I would, I would - oh, '94. I see, accuracy on '94.
+You mean '95? I would, I would - oh, oh -
+
+[00:23:06] Gordon-Michael Scallion:  
+No.
+
+[00:23:06] Art Bell:  
+'94. I see, accuracy on '94.
 
 [00:23:07] Gordon-Michael Scallion:  
-Yeah. What we do is we publish in the month of February in our Earth Changes Report. We publish all of the hits and misses that we did. So if we say something, we publish it, and we say we were right or we were wrong on this. Right, and we're trying to establish that there's a pattern here or a track record.
+Yeah. What we do is we publish in the month of February in our Earth Changes Report. We publish all of the hits and misses that we did. So if we say something, we publish it.
+
+[00:23:19] Art Bell:  
+Yes.
+
+[00:23:19] Gordon-Michael Scallion:  
+And we say we were right or we were wrong on this.
+
+[00:23:21] Art Bell:  
+Right.
+
+[00:23:21] Gordon-Michael Scallion:  
+And we're trying to establish that there's a pattern here or a track record.
 
 [00:23:24] Art Bell:  
 Of course.
@@ -538,13 +556,13 @@ There is going to be major discoveries made momentarily here. I am involved in i
 Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and we've gone through Earth changes before.
 
 [00:53:51] Art Bell:  
-You predict 12 volcanoes worldwide are going to go off. Twelve new
+You predict 12 volcanoes worldwide are going to go off. Now -
 
 [00:53:56] Gordon-Michael Scallion:  
-Ones,
+12 new ones, yes.
 
 [00:53:57] Art Bell:  
-Yes. Twelve new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with 12 volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
+12 new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with 12 volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
 
 [00:54:26] Gordon-Michael Scallion:  
 Yes, what we're going to see is a Pinatubo itself was responsible for changing weather more than a half a degree, and so we saw a major change in the amount of usable light just from one volcano.

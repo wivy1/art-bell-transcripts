@@ -2084,13 +2084,43 @@ I don't believe that. You know, there's so many different aspects of reality tha
 Exactly.
 
 [02:51:26] Dan Sherman:  
-And by the way, for you folks up in Wisconsin, we've already got two calls from there. One of the three locations that I did look up was in Wisconsin.
+And by the way, for you folks up in Wisconsin, we've already got two calls from there. One of the three locations that I did look up was in Wisconsin, so.
 
 [02:51:35] Art Bell:  
-Oh, really? Yeah. Abduction locations. Yep. All right, west of the Rockies. You're on the air with Dan Sherman. Hi.
+Oh, really?
+
+[02:51:36] Dan Sherman:  
+Yeah.
+
+[02:51:37] Art Bell:  
+Abduction -
+
+[02:51:38] Dan Sherman:  
+Yeah.
+
+[02:51:38] Art Bell:  
+Locations.
+
+[02:51:39] Dan Sherman:  
+Yep.
+
+[02:51:40] Art Bell:  
+All right, west of the Rockies. You're on the air with Dan Sherman. Hi.
 
 [02:51:43] Caller 16:  
-Morning, Art. Aye. My question is, this school could it? Oh man, could it be? The aliens are basically trying to teach us how to use our minds properly. Meaning our God source.
+Morning, Art.
+
+[02:51:44] Art Bell:  
+Morning.
+
+[02:51:44] Caller 16:  
+Morning, Dan.
+
+[02:51:45] Dan Sherman:  
+Hi.
+
+[02:51:46] Caller 16:  
+My question is, this school could it? Oh man, could it be? The aliens are basically trying to teach us how to use our minds properly. Meaning our God source.
 
 [02:52:03] Dan Sherman:  
 You mean using our minds to the fullest extent?
