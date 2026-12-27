@@ -286,7 +286,7 @@ Happy Thanksgiving.
 Thank you.
 
 [00:31:55] Caller 4:  
-Did I hear someone say the other day that Ramona's birthday was on the twenty fourth?
+Did I hear someone say the other day that Ramona's birthday was on the 24th?
 
 [00:32:00] Art Bell:  
 No.

@@ -2165,7 +2165,7 @@ Okay.
 All right. I have not intentionally, folks. I have not listened to these. I've held on to these CDs since
 
 [01:28:36] Leland Gregory:  
-September twelfth.
+September 12th.
 
 [01:28:37] Art Bell:  
 That's right. That's exactly right. Since September 12th. All right, here we go.

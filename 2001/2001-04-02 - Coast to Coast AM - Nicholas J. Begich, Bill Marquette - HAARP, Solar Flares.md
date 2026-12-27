@@ -134,7 +134,7 @@ Yeah, in the X-ray classification.
 Wow, wow. Now the good- there's good news and bad news. The good news is that you were telling me that because it had rotated almost over to the edge, it's not- probably not headed toward Earth.
 
 [00:09:32] Bill Marquette:  
-That's correct. That's it. As far as we can tell right now, the terrestrial effects of this flare will be minor. And the one on the twenty ninth that was I believe an X1.7. Right, but it was in a very favored position.
+That's correct. That's it. As far as we can tell right now, the terrestrial effects of this flare will be minor. And the one on the 29th that was I believe an X1.7. Right, but it was in a very favored position.
 
 [00:09:49] Art Bell:  
 So if this one had occurred, you know, a week ago or a few days. Well, let's say-

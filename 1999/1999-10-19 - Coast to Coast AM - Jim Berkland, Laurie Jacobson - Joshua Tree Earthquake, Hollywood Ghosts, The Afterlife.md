@@ -342,10 +342,10 @@ That's a super syzygy date when everything that can cause high tides is going to
 And in the window for that,
 
 [00:27:08] Jim Berkland:  
-That's the window. The twenty third through the twenty ninth, twenty third to the thirtieth.
+That's the window. The 23rd through the 29th, 23rd to the 30th.
 
 [00:27:14] Art Bell:  
-Twenty third to the thirtieth.
+23rd to the 30th.
 
 [00:27:15] Jim Berkland:  
 Yeah.

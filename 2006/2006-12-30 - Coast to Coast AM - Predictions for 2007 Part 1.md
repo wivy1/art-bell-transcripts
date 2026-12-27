@@ -1882,7 +1882,7 @@ Hi there. How are you doing tonight?
 Just fine.
 
 [02:20:06] Caller 44 (Sherry):  
-Great. Okay. My prediction is that I believe that the government is going to release information this year. They're going to release two reports, one in April, and it's going to lead to a major report, a major release, July seventh of oh seven, that they have proof that there was once intelligent life on other planets.
+Great. Okay. My prediction is that I believe that the government is going to release information this year. They're going to release two reports, one in April, and it's going to lead to a major report, a major release, July 7th of '07, that they have proof that there was once intelligent life on other planets.
 
 [02:20:29] Art Bell:  
 Really?

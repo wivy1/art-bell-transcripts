@@ -475,7 +475,7 @@ I would like to see that. Absolutely,
 Keep the rest of us out,
 
 [00:27:38] Caller 9 (Jim):  
-And keep everybody else out. Yes, I do. I see that happening, and I believe that it will begin on Confederate Memorial Day, which is April twenty fourth.
+And keep everybody else out. Yes, I do. I see that happening, and I believe that it will begin on Confederate Memorial Day, which is April 24th.
 
 [00:27:48] Art Bell:  
 Yikes! That's some prediction. What about California? I mean, California is what do they say a fifth of the U.S. economy or something?

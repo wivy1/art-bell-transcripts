@@ -1246,7 +1246,7 @@ Morning, Art. It's a pleasure to speak to you today.
 Thank you.
 
 [02:02:07] Caller 9 (James):  
-I had a question about intent with your guest. I know that there's a big group growing right now to try and do some healing here on July seventeenth at eleven eleven Greenwich Mean Time.
+I had a question about intent with your guest. I know that there's a big group growing right now to try and do some healing here on July 17th at eleven eleven Greenwich Mean Time.
 
 [02:02:20] Lynne McTaggart:  
 Yeah.
@@ -1554,7 +1554,7 @@ Hi. I'm sorry. Good evening to you both. My story is kind of complicated. I don'
 What? How did he affect you, or what happened?
 
 [02:21:31] Caller 14 (Josh):  
-Okay, now here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November ninth, which is smack dab in the middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
+Okay, now here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November 9th, which is smack dab in the middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
 
 [02:22:05] Art Bell:  
 Okay, we're a real short on time caller, so you're gonna have to get to here.

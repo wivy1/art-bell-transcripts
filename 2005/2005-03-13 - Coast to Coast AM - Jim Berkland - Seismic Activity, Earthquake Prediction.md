@@ -823,7 +823,7 @@ I don't think so. It wasn't. It didn't turn out to be true last time. We had thr
 So the odds are not lower that it could still really blow.
 
 [00:56:26] Jim Berkland:  
-Yes, it. I'm sure they're really instrumenting the heck out of it. They lost some instruments with that last eruption. Now, as far as I was concerned, it was a very timely eruption because my seismic window opened on the eighth and runs through tomorrow, the fifteenth, and it began to erupt on the eighth.
+Yes, it. I'm sure they're really instrumenting the heck out of it. They lost some instruments with that last eruption. Now, as far as I was concerned, it was a very timely eruption because my seismic window opened on the 8th and runs through tomorrow, the 15th, and it began to erupt on the 8th.
 
 [00:56:48] Art Bell:  
 And are these always predictable, Jim?
@@ -1171,7 +1171,7 @@ The next day we had the five magnitude quake over here in Bolinas on the San And
 Right.
 
 [01:25:17] Jim Berkland:  
-Well, that was a pretty good jolt. And then in the year 2000, in September, third, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about 3 miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, "Well, will you give us a specific prediction for our British audience?" And I said, "Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, "Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had a talk. You were mentioning about animals, for sure.
+Well, that was a pretty good jolt. And then in the year 2000, in September, 3rd, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about 3 miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, "Well, will you give us a specific prediction for our British audience?" And I said, "Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, "Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had a talk. You were mentioning about animals, for sure.
 
 [01:26:31] Art Bell:  
 Yes.

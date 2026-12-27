@@ -329,7 +329,7 @@ You know, the first question I would have before time traveling now would be, ca
 Yeah, I would want to come back. There's no place like home, as they say.
 
 [00:36:35] Art Bell:  
-You know, maybe it's a one-way trip, and if it was a one-way trip, I guess I've reached a part of my life where, you know, with a child coming, I definitely want to be back, so that would be important. Otherwise, you have kind of a cool idea. Sure, let me do that. If there is a time traveler out there, and you're able to appear, and perhaps give me some of the hints and kinks of time travel, if not offering me a ride, as it were. Let's pick a date. How about June seventeenth of this year? That'd be my birthday. What a present, huh? So, if there's any time traveler out there, and that's you're able to show up on June seventeenth, we'll set that date and see what happens. First-time caller line, you're on the air. Hi.
+You know, maybe it's a one-way trip, and if it was a one-way trip, I guess I've reached a part of my life where, you know, with a child coming, I definitely want to be back, so that would be important. Otherwise, you have kind of a cool idea. Sure, let me do that. If there is a time traveler out there, and you're able to appear, and perhaps give me some of the hints and kinks of time travel, if not offering me a ride, as it were. Let's pick a date. How about June 17th of this year? That'd be my birthday. What a present, huh? So, if there's any time traveler out there, and that's you're able to show up on June 17th, we'll set that date and see what happens. First-time caller line, you're on the air. Hi.
 
 [00:37:32] Caller 11 (Casey):  
 Hello, this is Casey from Arkansas.

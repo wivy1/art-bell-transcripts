@@ -2214,7 +2214,7 @@ And remember, Spirit and Opportunity are going strong after seven or eight years
 Well, credit where credit is due, Richard. They really know how to build these things, and getting this down to the surface was amazing.
 
 [02:19:56] Richard C. Hoagland:  
-Okay, so they got down to the surface in this miracle sky crane landing, on the early dawn of August sixth. Right. I did a live show with George narrating everything all the way down to the surface.
+Okay, so they got down to the surface in this miracle sky crane landing, on the early dawn of August 6th. Right. I did a live show with George narrating everything all the way down to the surface.
 
 [02:20:08] Art Bell:  
 Yeah, it was amazing.

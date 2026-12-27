@@ -897,7 +897,7 @@ Anyway, so Graham is going to be participating in the press conference. Now, ide
 Your press conference is on...
 
 [01:09:00] Richard C. Hoagland:  
-On the twenty first.
+On the 21st.
 
 [01:09:00] Art Bell:  
 It's on the equinox, isn't it?

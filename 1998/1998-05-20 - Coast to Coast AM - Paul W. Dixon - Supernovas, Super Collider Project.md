@@ -1727,7 +1727,7 @@ It's the 21st of June, not the 14th.
 Is that right?
 
 [02:26:02] Caller 20 (Rand):  
-Fourteenth Flag Day.
+14th Flag Day.
 
 [02:26:03] Art Bell:  
 Well, it's still a sale on Geiger counters, but I appreciate the correction.

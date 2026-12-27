@@ -107,7 +107,7 @@ You were talking about a lot of your friends these days.
 No, no, almost all of them, actually.
 
 [00:25:23] Caller 2:  
-On the twenty-eighth or twenty-ninth, you had a doctor who was a researcher in Houston.
+On the 28th or 29th, you had a doctor who was a researcher in Houston.
 
 [00:25:29] Art Bell:  
 Yes,
