@@ -1552,13 +1552,19 @@ No, no, it was meant for everybody. Everybody.
 No, not everybody. It's called freedom. If it was for everybody, Alice, if it was for everybody, it wouldn't be freedom. It would be the way it is. It would be the law, the rule. You couldn't. It would not be freedom.
 
 [01:43:14] Caller 18 (Alice):  
-Ansyn, I'm sorry. It would be control. Up on things, I really am.
+Ansyn, I'm sorry that-
+
+[01:43:16] Caller 17 (Ansyn):  
+It would be control!
+
+[01:43:17] Caller 18 (Alice):  
+mixed up on things, I really am.
 
 [01:43:19] Caller 17 (Ansyn):  
-You're sorry,
+You're sorry about what?
 
 [01:43:20] Caller 18 (Alice):  
-But it is not the Bible. You say you read the Bible. You claim you're a Christian.
+But it is not. The Bible is- You say you read the Bible. You claim you're a Christian.
 
 [01:43:26] Caller 17 (Ansyn):  
 No, I didn't claim I was a Christian. I said I have a whole different take on it now.
@@ -1567,10 +1573,40 @@ No, I didn't claim I was a Christian. I said I have a whole different take on it
 Oh, sorry about that. I misunderstood.
 
 [01:43:32] Caller 17 (Ansyn):  
-No, I don't want to claim to be something. But didn't you say that you go to a church? Christianity is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what? The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love. But
+No, I don't want to claim to be something that's this hypocritical and this controlling.
+
+[01:43:34] Caller 18 (Alice):  
+But didn't you say that you go to a church? That you-
+
+[01:43:37] Caller 17 (Ansyn):  
+Christianity is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what?
+
+[01:43:45] Caller 18 (Alice):  
+Well-
+
+[01:43:46] Caller 17 (Ansyn):  
+The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love
 
 [01:43:51] Caller 18 (Alice):  
-That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
+But that's a-
+
+[01:43:52] Caller 17 (Ansyn):  
+instead of teaching them to hate.
+
+[01:43:53] Caller 18 (Alice):  
+Well, Ansyn, it even says that
+
+[01:43:53] Caller 17 (Ansyn):  
+Because if you keep teaching people to restrict freedom-
+
+[01:43:55] Caller 18 (Alice):  
+in the Bible that the church is going to fade away in the end times.
+
+[01:43:59] Caller 17 (Ansyn):  
+What is?
+
+[01:43:59] Caller 18 (Alice):  
+And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
 
 [01:44:17] Caller 17 (Ansyn):  
 Then why waste your time worrying about why people are gonna get married? If this quickening and the apocalypse is coming and God's gonna ride down on a horse and save all the Christians-

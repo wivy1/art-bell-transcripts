@@ -2396,10 +2396,34 @@ What's that?
 The hamburger.
 
 [02:55:39] Caller 22 (Brian):  
-Yeah, you're right. We don't learn from our mistakes, but you know, I think the world, our nation needs to be weaned. You know, if this if the information is true, from what Hoagland is saying, and which I won't believe until actually see it laid down in front of me. Right. If it is true, I think we need to be weaned into it. It can't just be like the government. Government's not going to let us just watch
+Yeah.
+
+[02:55:40] Art Bell:  
+Mm.
+
+[02:55:41] Caller 22 (Brian):  
+You're right. We don't learn from our mistakes, but you know, I think the world, our nation needs to be weaned. You know, if this if the information is true, from what Hoagland is saying,
+
+[02:55:53] Art Bell:  
+Mm.
+
+[02:55:54] Caller 22 (Brian):  
+and which I won't believe until actually see it laid down in front of me.
+
+[02:55:56] Art Bell:  
+Mm.
+
+[02:55:57] Caller 22 (Brian):  
+Right. If it is true, I think we need to be weaned into it. It can't just be like the government-
+
+[02:56:03] Art Bell:  
+Dropped on us. Well-
+
+[02:56:04] Caller 22 (Brian):  
+Government's not going to let us just watch them.
 
 [02:56:04] Art Bell:  
-Them. Well, the way the press is operating, I don't think you've got much to worry about because they largely ignored it. Thank you very much for the call. So it will come slowly. Now, there were some pretty good things heard about the press following up. Sarah McClendon is going to follow up. A number of the major networks are now going to follow up. So the ball game is not over. I mean, you folks know how slowly baseball goes, right? West for the Rockies. You're on the air. Hello.
+Well, the way the press is operating, I don't think you've got much to worry about because they largely ignored it. Thank you very much for the call. So it will come slowly. Now, there were some pretty good things heard about the press following up. Sarah McClendon is going to follow up. A number of the major networks are now going to follow up. So the ball game is not over. I mean, you folks know how slowly baseball goes, right? West for the Rockies. You're on the air. Hello.
 
 [02:56:40] Caller 23 (Pete):  
 Oh, hi, Art. This is Pete in Portland.

@@ -1948,7 +1948,13 @@ Oh, I think I'll tell you what I think the structure of the near future of the w
 A prediction of it.
 
 [02:14:36] Malachi Martin:  
-The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
+The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you
+
+[02:15:22] Caller 2 (Liza):  
+No.
+
+[02:15:22] Malachi Martin:  
+or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
 
 [02:15:41] Caller 2 (Liza):  
 Okay.
@@ -2002,22 +2008,58 @@ That's one thing. If you were to use it to guide your life or to guide others' l
 How do I get that?
 
 [02:16:42] Malachi Martin:  
-You get a very good confessor, a very good priest, who knows his stuff, who has what they call discernment of spirits. Because, what is your first name?
+You get a very good confessor, a very good priest,
+
+[02:16:46] Caller 2 (Liza):  
+Okay.
+
+[02:16:46] Malachi Martin:  
+who knows his stuff, who has what they call discernment of spirits. Because, what is your first name?
 
 [02:16:53] Caller 2 (Liza):  
 Liza.
 
 [02:16:54] Malachi Martin:  
-Liza. Liza. You have to. You see, it's discernment of spirits. What spirits are moving you? Once you exercise those gifts of the middle plateau, then you need somebody to say, no, that's that's the wrong instinct.
+Liza. Liza. You have to. You see, it's discernment of spirits. What spirits are moving you?
+
+[02:16:59] Caller 2 (Liza):  
+Mm-hmm.
+
+[02:16:59] Malachi Martin:  
+Once you exercise those gifts of the middle plateau,
+
+[02:17:03] Caller 2 (Liza):  
+Mm-hmm.
+
+[02:17:03] Malachi Martin:  
+then you need somebody to say, no, that's that's the wrong instinct.
 
 [02:17:05] Caller 2 (Liza):  
 Yes, because sometimes I don't know, and I get really stressed out.
 
 [02:17:08] Malachi Martin:  
-You must get a very very saintly confessor.
+You must get a very very saintly confessor. But the-
 
 [02:17:11] Caller 2 (Liza):  
-Now, mummification, you know, is like you know, after dying, it mummification. You know, it's like being mummied for you know instead of being buried in the ground. Is that a sin?
+Now, mummification, you know, is like you know, after dying, it mummification.
+
+[02:17:17] Malachi Martin:  
+Yeah.
+
+[02:17:17] Caller 2 (Liza):  
+You know, it's like being mummied for
+
+[02:17:19] Malachi Martin:  
+Yes, yes, yes.
+
+[02:17:19] Caller 2 (Liza):  
+you know instead of being buried in the ground.
+
+[02:17:21] Malachi Martin:  
+Yes, yes.
+
+[02:17:21] Caller 2 (Liza):  
+Is that a sin?
 
 [02:17:22] Malachi Martin:  
 Well, mummification. Do you are you in favor of that?
