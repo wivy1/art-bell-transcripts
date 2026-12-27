@@ -965,7 +965,13 @@ Well, wouldn't it be a reasonable conclusion that consciousness, if it survives 
 I believe. And what is consciousness? It's energy. Energy never dies. It's out there. Gary Schwartz wrote about that in his book, and I know you have interviewed Gary.
 
 [01:10:41] Art Bell:  
-I have indeed. Of course, the big question is: is it coherent? That's true. It's definitely energy, but energy could be dispersed and non-coherent. And you and I are talking about survival of consciousness. That's very coherent.
+I have indeed. Of course, the big question is: is it coherent?
+
+[01:10:46] Dianne Arcangel:  
+That's it.
+
+[01:10:46] Art Bell:  
+It's definitely energy, but energy could be dispersed and non-coherent. And you and I are talking about survival of consciousness. That's very coherent.
 
 [01:10:57] Dianne Arcangel:  
 Yes. And we say, well, it has to be coherent. It has to be where at least some of them can communicate. I mean, look at Beverly's story with her son Tommy and Charles with Murphy and Debbie with Amanda.

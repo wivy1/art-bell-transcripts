@@ -2045,10 +2045,16 @@ Well, I. Yeah, the comment kind of has to do with that.
 Well, no. Are you? Are you? Or are you not in a secret society?
 
 [01:34:28] Caller 14 (Josh):  
-No, I'm not. I am aware of
+No, I'm not. I am aware of some-
 
 [01:34:29] Art Bell:  
-Josh. I gotta go. You call me on another line. All right, man. That first-time caller line, area code 775-727-1222, is only for society members. On my secret society line, you're on the air.
+All right, Josh. I gotta go.
+
+[01:34:31] Caller 14 (Josh):  
+Okay.
+
+[01:34:31] Art Bell:  
+You call me on another line. All right, man. That first-time caller line, area code 775-727-1222, is only for society members. On my secret society line, you're on the air.
 
 [01:34:46] Caller 15:  
 Hey, Art. My grandparents years ago warned me about master masons. I remember as a kid, my grandmother said a master mason would make you go blind.

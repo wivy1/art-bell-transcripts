@@ -376,13 +376,37 @@ Yeah.
 With all the various maneuvers and commands, they would have sent the spacecraft from the time it left Earth until it prepared to enter Mars orbit. Hopefully, wouldn't they have had? Wouldn't they have? In other words, if you had two separate systems going on, would you not have had the problem crop up long before you were ready to insert into orbit?
 
 [00:31:33] Richard C. Hoagland:  
-Absolutely, and this is one of the things we pointed out in one of our postings on the Enterprise website. Really? And oh yeah, yeah. I mean, we've been looking at this, and we actually the conversion between metric and imperial something like two and a half to one. So the error would have gotten bigger and bigger and bigger and bigger. Yeah. And the JPL analysis claimed that they saw a divergence at the end, but decided to dismiss it and not risk a fifth midcourse correction. And that's why they lost it. Well, this let me let me finish what Lisa says. Sure, yes, please. Something is very fishy. I had never been suspicious before about the Mars missions, but after seeing the complete despair and exasperation of this poor man. I am now convinced that a major cover-up is in the works. I don't want to reveal my friend's identity because I believe he may fear for his job. I can say, however, that he would certainly be in a position to know. And then she just signs it, Lisa in Denver.
+Absolutely, and this is one of the things we pointed out in one of our postings on the Enterprise website.
+
+[00:31:38] Art Bell:  
+Really?
+
+[00:31:39] Richard C. Hoagland:  
+And oh yeah, yeah. I mean, we've been looking at this, and we actually the conversion between metric and imperial something like two and a half to one. So the error would have gotten bigger and bigger and bigger and bigger.
+
+[00:31:50] Art Bell:  
+Yeah.
+
+[00:31:50] Richard C. Hoagland:  
+And the JPL analysis claimed that they saw a divergence at the end, but decided to dismiss it and not risk a fifth midcourse correction. And that's why they lost it. Well, this let me let me finish what Lisa says here.
+
+[00:32:06] Art Bell:  
+Sure, yes, please.
+
+[00:32:07] Richard C. Hoagland:  
+Something is very fishy. I had never been suspicious before about the Mars missions, but after seeing the complete despair and exasperation of this poor man. I am now convinced that a major cover-up is in the works. I don't want to reveal my friend's identity because I believe he may fear for his job. I can say, however, that he would certainly be in a position to know. And then she just signs it, Lisa in Denver.
 
 [00:32:33] Art Bell:  
 Yeah.
 
 [00:32:34] Richard C. Hoagland:  
-Now I've got another one that came in from a Canadian radio station this morning to Mike Bara's site, to the `lunaranomalies.com`. Right. And let's see, we got what about eight minutes here?
+Now I've got another one that came in from a Canadian radio station this morning to Mike Bara's site, to the `lunaranomalies.com`.
+
+[00:32:46] Art Bell:  
+Right.
+
+[00:32:47] Richard C. Hoagland:  
+And let's see, we got what about eight minutes here?
 
 [00:32:49] Art Bell:  
 Well, not quite, but enough time. Go ahead.

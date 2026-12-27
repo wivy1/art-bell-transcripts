@@ -761,7 +761,13 @@ Okay. When I was unloading the deuce and a half, and that's when I was right the
 Right.
 
 [00:30:46] Deek Richards:  
-And that's when they had them all in the formation and everything else, then I got out of there, then I got out of there because I couldn't stand the ammonia and I don't want to put that damn gas mask on. Yep. Back on.
+And that's when they had them all in the formation and everything else, then I got out of there, then I got out of there because I couldn't stand the ammonia and I don't want to put that damn gas mask on.
+
+[00:30:56] Art Bell:  
+Yep.
+
+[00:30:57] Deek Richards:  
+Back on.
 
 [00:30:57] Art Bell:  
 All right, so you're out of there. You're back to your job.

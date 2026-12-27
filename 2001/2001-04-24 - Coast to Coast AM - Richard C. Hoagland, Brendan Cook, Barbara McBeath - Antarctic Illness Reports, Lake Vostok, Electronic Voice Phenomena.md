@@ -545,7 +545,13 @@ Okay. What I'll do is I'll set this first clip up for you.
 Go ahead.
 
 [00:41:35] Brendan Cook:  
-All right, this first one, and this will go into showing that they have personality, and this is one of the most amazing examples of personality I think we've recorded. Really? In this clip, you're going to hear a lady say, "It shouldn't be that old," and she's referring- well, first of all, we recorded this in a Victorian mansion that's here in Ogden, Utah, or it's a Victorian-style mansion, we were talking about a previous investigation at a completely separate house, and this lady just butts in and says, "It shouldn't be that old."
+All right, this first one, and this will go into showing that they have personality, and this is one of the most amazing examples of personality I think we've recorded.
+
+[00:41:46] Art Bell:  
+Really?
+
+[00:41:48] Brendan Cook:  
+In this clip, you're going to hear a lady say, "It shouldn't be that old," and she's referring- well, first of all, we recorded this in a Victorian mansion that's here in Ogden, Utah, or it's a Victorian-style mansion, we were talking about a previous investigation at a completely separate house, and this lady just butts in and says, "It shouldn't be that old."
 
 [00:42:11] Art Bell:  
 And that's what we're going to hear.
@@ -990,7 +996,22 @@ All right. Oh, I'm not so sure about that. I'm going to have to hear it one more
 That's the closest thing I can- that it sounds like to me.
 
 [01:20:24] Art Bell:  
-Well, since you know, yeah, since you know what the question was, and you can- that's marked on the tape, obviously, then it would make sense that your brain would try to put that one together, don't you think? Mm-hmm. All right, one more before the bottom of the hour, number nine.
+Well, since you know what the-
+
+[01:20:25] Barbara McBeath:  
+"We're fine."
+
+[01:20:26] Art Bell:  
+Yeah, since you know what the question was, and you can- that's marked on the tape, obviously, then it would make sense that your brain would try to put that one together, don't you think?
+
+[01:20:34] Brendan Cook:  
+Mm-hmm.
+
+[01:20:34] Barbara McBeath:  
+Mm-hmm.
+
+[01:20:35] Art Bell:  
+Mm. All right, one more before the bottom of the hour, number nine.
 
 [01:20:40] Brendan Cook:  
 All right. This next one, we were investigating a house that it was pretty old. It's called the Eccles House, and the Eccles around- the Eccles family in Ogden is quite prominent. They own a lot of things and have contributed a lot to the city. And we were in this house investigating it, and Barbara and Barry had been walking down the stairway, and both of them picked this up on their recorder, and they say, "They're right behind you. They're right behind you."
