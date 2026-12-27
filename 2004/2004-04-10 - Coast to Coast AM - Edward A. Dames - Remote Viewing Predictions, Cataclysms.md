@@ -836,19 +836,73 @@ I mean, this is all natural cycles. I'm not judging this thing. Everything has a
 Sure.
 
 [01:21:32] Edward A. Dames:  
-Relationships, systems, nations, empires. Yep. Has a beginning and end. So I mean, except for our souls, which leave and go somewhere else. This is a natural cycle. But in terms of survival, we've talked about this before, and now it's going to become more important to take notes. Feels more important to me. Yeah, you need below ground protection at some juncture.
+Relationships, systems,
+
+[01:21:33] Art Bell:  
+Yes.
+
+[01:21:34] Edward A. Dames:  
+And nations,
+
+[01:21:34] Art Bell:  
+Yes.
+
+[01:21:35] Edward A. Dames:  
+And empires.
+
+[01:21:35] Art Bell:  
+Yep.
+
+[01:21:36] Edward A. Dames:  
+Has a beginning and an end. So I mean, except for our souls, which leave and go somewhere else. This is a natural cycle. But in terms of survival, we've talked about this before, and now it's going to become more important to take notes.
+
+[01:21:49] Art Bell:  
+Feels more important to me.
+
+[01:21:51] Edward A. Dames:  
+Yeah, you need below ground protection at some juncture.
 
 [01:21:55] Art Bell:  
-These are the things you've always said too. I mean, there's nothing different here. You've always said underground.
+These are the things you've always said too. I mean, there's nothing different here. You've always-
+
+[01:21:59] Edward A. Dames:  
+There's a couple more-
+
+[01:21:59] Art Bell:  
+Said underground.
 
 [01:22:01] Edward A. Dames:  
-Yeah, there's a couple more things I want to add to this list.
+Yeah, there's a couple more things
+
+[01:22:02] Art Bell:  
+Sure.
+
+[01:22:02] Edward A. Dames:  
+I want to add to this list.
 
 [01:22:03] Art Bell:  
 Underground.
 
 [01:22:04] Edward A. Dames:  
-Okay. Water. You have to have supply of fresh water. It's imperative. Food is, you know, food is a given. The places that you need to be, hopefully, I mean, we don't know in terms of this wobble what kind of wave action we're looking at on Earth. It's just too complex, but to be on the safe side, if one wanted to be on the safe side, you would either have to be either far inland, or very high, or both. There's 3,000 feet above sea level, or very far inland, for instance. Okay. Another very interesting thing: if you own a large sailboat, yes, that's okay too, because
+Okay. Water. You have to have a supply of fresh water. It's imperative.
+
+[01:22:11] Art Bell:  
+Mm.
+
+[01:22:12] Edward A. Dames:  
+Food is, you know, food is a given. The places that you need to be, hopefully, I mean, we don't know in terms of this wobble what kind of wave action we're looking at on Earth. It's just too complex, but to be on the safe side, if one wanted to be on the safe side, you would either have to be either far inland, or very high, or both. There's 3,000 feet above sea level, or very far inland, for instance.
+
+[01:22:43] Art Bell:  
+Mm.
+
+[01:22:44] Edward A. Dames:  
+Okay. Another very interesting thing: if you own a large sailboat,
+
+[01:22:50] Art Bell:  
+Yes.
+
+[01:22:50] Edward A. Dames:  
+That's okay too, because
 
 [01:22:53] Art Bell:  
 I shouldn't laugh.

@@ -2033,10 +2033,22 @@ No, wait a minute! Did you say I'm younger?
 I'm younger.
 
 [02:23:27] Art Bell:  
-Yeah, you're younger. That's right. I was born in '45. Yes.
+Yeah, you're younger. That's right.
+
+[02:23:28] Caller 14 (Lorenia):  
+I mean, you're younger.
+
+[02:23:29] Art Bell:  
+I was born in '45. Yes.
 
 [02:23:31] Caller 14 (Lorenia):  
-Yes. Uh-huh. The spring house to keep everything cold was as cold as a refrigerator, and it was made of stones, big stones. Yep. About 20 feet across.
+Yes. Uh-huh. The spring house to keep everything cold was as cold as a refrigerator, and it was made of stones, big stones.
+
+[02:23:39] Art Bell:  
+Yep.
+
+[02:23:40] Caller 14 (Lorenia):  
+About 20 feet across.
 
 [02:23:41] Art Bell:  
 Right.
@@ -2051,7 +2063,13 @@ Right.
 Round. All it had in it was a little tiny spring that ran out through a little tiny hole at the base, and that was built underneath trees. So that may be an addition for people to build for the future if they need a refrigerator.
 
 [02:24:03] Art Bell:  
-You're absolutely right. Certainly, the pool we built was as good as a refrigerator. Yeah. And that's no joke. But my mom, being the Marine trooper that she was, every day she'd go out to that pool trying to lead the way for the rest of us. We refused to get anywhere near it. After the first time, we froze to death. But she'd lead the way. She'd get in the pool, and she'd swim until her lips were blue and she was all pale. And she'd come back up and say, "God, that was so exhilarating! It was great." We never went.
+You're absolutely right. Certainly, the pool we built was as good as a refrigerator.
+
+[02:24:08] Caller 14 (Lorenia):  
+Yeah.
+
+[02:24:08] Art Bell:  
+And that's no joke. But my mom, being the Marine trooper that she was, every day she'd go out to that pool trying to lead the way for the rest of us. We refused to get anywhere near it. After the first time, we froze to death. But she'd lead the way. She'd get in the pool, and she'd swim until her lips were blue and she was all pale. And she'd come back up and say, "God, that was so exhilarating! It was great." We never went.
 
 [02:24:32] Caller 14 (Lorenia):  
 Well, she was showing you how much she appreciated your work.

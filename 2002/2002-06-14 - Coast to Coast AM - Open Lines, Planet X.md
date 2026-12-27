@@ -3021,7 +3021,13 @@ Okay, that makes you a rooster.
 Yeah.
 
 [02:33:13] Caller 37:  
-And roosters would almost rather die than lie. Yep. I want to help end your program on a really positive thing. That there are positive things that can be done.
+And roosters would almost rather die than lie.
+
+[02:33:18] Art Bell:  
+Yep.
+
+[02:33:20] Caller 37:  
+I want to help end your program on a really positive thing. That there are positive things that can be done.
 
 [02:33:28] Art Bell:  
 Let's hear it.

@@ -1293,11 +1293,20 @@ Right.
 [01:20:30] Caller 4 (Nancy):  
 And like, and it was like, no. Now that was strange. I have no idea what they dug up. I have no idea who they were.
 
-[01:20:39] Caller 4 (Nancy):  
-Huh.
+[01:20:39] Art Bell:  
+Uh-huh.
+
+[01:20:40] Caller 4 (Nancy):  
+Uh-huh. And then-
 
 [01:20:41] Art Bell:  
-Huh. And you know, something you should have had a camera and taken a picture of. I mean, it's not every day men in black dig something up near you and take it away. Oh my God.
+You know, something you should have had a camera and taken a picture of. I mean,
+
+[01:20:45] Caller 4 (Nancy):  
+Yeah.
+
+[01:20:45] Art Bell:  
+It's not every day men in black dig something up near you and take it away. Oh my God.
 
 [01:20:49] Caller 4 (Nancy):  
 No, no, it's not. And then the other instance was back probably in '75, I want to say, that there was a prototype system located in Burlington, Massachusetts.

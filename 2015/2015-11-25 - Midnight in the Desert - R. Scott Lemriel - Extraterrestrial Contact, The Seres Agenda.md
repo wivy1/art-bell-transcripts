@@ -587,13 +587,19 @@ Well, not particularly them, but the good guy Galactic Alliance members, Plaitea
 Okay. Well, there's a lot of testimony from a lot of people to back you up on that,
 
 [00:57:46] R. Scott Lemriel:  
-Yep. A lot of people even know more about that than maybe I do, but I know things about how this came about that I wanted to share with you and your listeners. And more important than information is what I want to get to later with about this protection I talked about. Yeah,
+Yep. A lot of people even know more about that than maybe I do, but I know things about how this came about that I wanted to share with you and your listeners. And more important than information is what I want to get to later with about this protection I talked about.
 
 [00:58:01] Art Bell:  
-It's kind of it's actually kind of comforting. I mean, if somebody, I mean, look at what's going on right now: Russian jets getting shot down by a NATO country. More of that possibly to come. God knows where it could go, but nowhere good. So if it got to the brink and somebody launched a nuclear something, you're saying they'd stop it.
+Yeah, it's kind of it's actually kind of comforting. I mean, if somebody, I mean, look at what's going on right now: Russian jets getting shot down by a NATO country. More of that possibly to come. God knows where it could go, but nowhere good. So if it got to the brink and somebody launched a nuclear something, you're saying they'd stop it.
 
 [00:58:21] R. Scott Lemriel:  
-That's right. There will not be a nuclear war on this planet. They lord that over people's heads to control them, a hidden group that that vote their own members into existence. There, they it was created officially. Got into power after World War II. Basically, it was done in order to have a government that could run things if there was a sudden nuclear attack and the president and cabinet were killed in Washington. So they created a parallel type of control system that could survive that, and then it just got manipulated and taken over. So really, it goes back to Eisenhower. The first group he met with insisted that all people on the world give up all types of nuclear weapons, radioactive isotopes, bomb grade or the weapons themselves, because there absolutely is no constructive use for them. A nuclear power plant does what? Boils water to make steam to drive turbines. Yep. It costs one tenth as much to drive turbines to get electricity from natural gas. One tenth. So who's keeping that profit structure in place when one tenth the cost could be done right now to retrofit everything in this country and run on natural gas?
+That's right. There will not be a nuclear war on this planet. They lord that over people's heads to control them, a hidden group that that vote their own members into existence. There, they it was created officially. Got into power after World War II. Basically, it was done in order to have a government that could run things if there was a sudden nuclear attack and the president and cabinet were killed in Washington. So they created a parallel type of control system that could survive that, and then it just got manipulated and taken over. So really, it goes back to Eisenhower. The first group he met with insisted that all people on the world give up all types of nuclear weapons, radioactive isotopes, bomb grade or the weapons themselves, because there absolutely is no constructive use for them. A nuclear power plant does what? Boils water to make steam to drive turbines.
+
+[00:59:20] Art Bell:  
+Yep.
+
+[00:59:21] R. Scott Lemriel:  
+It costs one tenth as much to drive turbines to get electricity from natural gas. One tenth. So who's keeping that profit structure in place when one tenth the cost could be done right now to retrofit everything in this country and run on natural gas?
 
 [00:59:37] Art Bell:  
 Okay, well, so when they said this to the leaders who possess nuclear weapons, the leaders, Eisenhower, I guess in this case, said what?
