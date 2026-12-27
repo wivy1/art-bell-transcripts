@@ -200,7 +200,7 @@ Well, let me lay out the problem so that everybody understands what's going on. 
 Right.
 
 [00:19:45] Richard C. Hoagland:  
-We are surrounded by an oxygen nitrogen atmosphere with a speck of other stuff in it, and because of ultraviolet light and the copious supply of oxygen in our atmosphere, supplied basically by living organisms, green plants, mostly microscopic green plants in the oceans. Okay. We produce such amounts of oxygen that at the upper level of the atmosphere, at the transition between the so-called troposphere and the stratosphere, about 40 miles up, the ultraviolet from the sun produces a form of oxygen called ozone. Instead of O two, it's O three. It's three oxygen atoms stuck together.
+We are surrounded by an oxygen nitrogen atmosphere with a speck of other stuff in it, and because of ultraviolet light and the copious supply of oxygen in our atmosphere, supplied basically by living organisms, green plants, mostly microscopic green plants in the oceans. Okay. We produce such amounts of oxygen that at the upper level of the atmosphere, at the transition between the so-called troposphere and the stratosphere, about 40 miles up, the ultraviolet from the sun produces a form of oxygen called ozone. Instead of O2, it's O3. It's three oxygen atoms stuck together.
 
 [00:20:29] Art Bell:  
 Right.
@@ -527,7 +527,7 @@ We have very active convective things on Earth called thunderstorms.
 That's true.
 
 [00:47:21] Richard C. Hoagland:  
-And you get very strong. I mean, if you've ever been flying in an airplane, particularly in the lee of the Rocky Mountains, and you do not have your seatbelt fastened, bang bang. And suddenly, exactly, over the long term, and the long term in this case is months or years, even gases that are heavier than air will work their way up and down. And then what happens? You see, is that the solar ultraviolet begins to break the molecule apart. So it's the chlorine that actually winds up floating up, and it's the chlorine that the damage. That's what attacks the oxygen, the triatomic oxygen, the O three, and basically makes ozone. Gobbles up ozone.
+And you get very strong. I mean, if you've ever been flying in an airplane, particularly in the lee of the Rocky Mountains, and you do not have your seatbelt fastened, bang bang. And suddenly, exactly, over the long term, and the long term in this case is months or years, even gases that are heavier than air will work their way up and down. And then what happens? You see, is that the solar ultraviolet begins to break the molecule apart. So it's the chlorine that actually winds up floating up, and it's the chlorine that the damage. That's what attacks the oxygen, the triatomic oxygen, the O3, and basically makes ozone. Gobbles up ozone.
 
 [00:48:09] Art Bell:  
 Okay. Well, I've always wondered about that. I always thought that a good question. Now we were talking about Finland and anti gravity. Yes. And Richard, I'm going to tell you about something I saw the other day, and I don't know if you happen to see it, but believe me when I tell you what I'm about to tell you is true. CNN ran a report again. I think it was Finland with video showing strong magnetic fields levitating. Get this, flowers, tadpoles, and spiders. I saw a spider, Richard, in midair. Just you know, absolutely as though there was no gravity at all, moving his little legs around, probably wondering what the hell's going on. But he was levitated, and flowers. How could they do that with magnetics?
