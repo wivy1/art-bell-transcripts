@@ -1946,7 +1946,7 @@ Isn't that interesting?
 Yes, yes. It was fascinating. All right, east of the Rockies, you're on the air with Dr. Schwartz. Hi.
 
 [02:55:23] Caller 6:  
-Evening, Art. Actually, that that whole conversation just made me think of. Have you ever had any guests on that discuss whether out-of-body experiences can, in fact, be caused by guilt?
+Evening, Art. Actually, that whole conversation just made me think of- Have you ever had any guests on that discuss whether out-of-body experiences can, in fact, be caused by guilt?
 
 [02:55:34] Art Bell:  
 No, I have not.
@@ -1958,7 +1958,13 @@ It's been a sort of a personal experience of mine. But that aside, let's move on
 Sure.
 
 [02:55:42] Caller 6:  
-My name's Skarick. I'm calling from State College, Pennsylvania, WRSC, which is actually not carrying you right now, but I'm listening out of Philly. I have two questions for your guest. First, the first of which is, if energy is an interconnected sort of thing in the universe, why is the vicinity of the sitter in any way relative to the psychic? In other words, what evidence is there to indicate that the physical location of the sitter is any way tied to spiritual entities?
+My name's Skarick. I'm calling from State College, Pennsylvania,
+
+[02:55:45] Gary E. Schwartz:  
+Mm-hmm.
+
+[02:55:46] Caller 6:  
+WRSC, which is actually not carrying you right now, but I'm listening out of Philly. I have two questions for your guest. First, the first of which is, if energy is an interconnected sort of thing in the universe, why is the vicinity of the sitter in any way relative to the psychic? In other words, what evidence is there to indicate that the physical location of the sitter is any way tied to spiritual entities?
 
 [02:56:16] Gary E. Schwartz:  
 Good question.
@@ -1967,13 +1973,13 @@ Good question.
 Why was that at all a factor to start with?
 
 [02:56:21] Gary E. Schwartz:  
-Well, the here's what the mediums claim. The mediums claim that it doesn't matter. They can make these. They can do the same thing hundreds or thousands of miles away by telephone, for example.
+Well, here's what the mediums claim. The mediums claim that it doesn't matter. They can make these. They can do the same thing hundreds or thousands of miles away by telephone, for example.
 
 [02:56:32] Caller 6:  
-That would make sense. Yes,
+That would make sense.
 
 [02:56:33] Gary E. Schwartz:  
-And by the way, one of our next experiments is to actually compare what happens when the sitter is literally in the same room versus hundreds or thousands of miles away to see whether it makes a difference. And our prediction is that it doesn't. So we agree with you that it's probably independent of distance.
+Yes. And by the way, one of our next experiments is to actually compare what happens when the sitter is literally in the same room versus hundreds or thousands of miles away to see whether it makes a difference. And our prediction is that it doesn't. So we agree with you that it's probably independent of distance.
 
 [02:56:50] Caller 6:  
 Excellent. Okay. My other question is: Are you familiar with Ed Dames?
@@ -1981,7 +1987,7 @@ Excellent. Okay. My other question is: Are you familiar with Ed Dames?
 [02:56:54] Gary E. Schwartz:  
 No. Who is he?
 
-[02:56:56] Caller 6:  
+[02:56:56] Art Bell:  
 He is a remote viewer.
 
 [02:56:58] Gary E. Schwartz:  
@@ -1991,7 +1997,7 @@ Okay.
 Ed has the—has proposed the idea that when the spirit leaves the body at death, that it splits into a sort of the body, obviously, and then mind energy and emotional energy and on down the line. I'm not extremely familiar with that with his theory, but do you share that sort of opinion?
 
 [02:57:23] Gary E. Schwartz:  
-Well, let me tell you what if I if we're following the logic of our description. What?
+Well, let me tell you what if I if we're following the logic of our description, what-
 
 [02:57:28] Caller 6:  
 Well, let me let me let me tell you what the example he gave.
@@ -2000,13 +2006,22 @@ Well, let me let me let me tell you what the example he gave.
 Okay.
 
 [02:57:32] Caller 6:  
-I believe he gave this example that so many people can on our planet right now can claim to have been Joan of Arc because they in fact all were. That everybody receives a little bit of a of an ancient spirit that is reincarnated.
+I believe he gave this example that so many people can on our planet right now can claim to have been Joan of Arc because they in fact all were. That everybody receives a little bit of an ancient spirit that is reincarnated.
 
 [02:57:46] Art Bell:  
-The collective consciousness.
+The collective consciousness-
+
+[02:57:48] Caller 6:  
+Right.
 
 [02:57:48] Gary E. Schwartz:  
-Yes. Okay. Well, let me tell you what what the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
+Yes.
+
+[02:57:48] Art Bell:  
+Thing.
+
+[02:57:48] Gary E. Schwartz:  
+Okay. Well, let me tell you what what the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
 
 [02:59:04] Art Bell:  
 Yeah, I've got a break in here.
