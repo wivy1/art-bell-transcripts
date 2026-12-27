@@ -85,16 +85,13 @@ Oh.
 Yes. That miraculous child.
 
 [00:30:41] Art Bell:  
-Yes. Oh well,
+Yes.
 
 [00:30:43] Caller 2:  
-I wonder what lodge it belongs to.
-
-[00:30:45] Unknown Speaker 1:  
-Belongs to.
+Oh, well, I wonder what lodge it belongs to.
 
 [00:30:46] Art Bell:  
-What lodge it belongs to, and what degree mason it might have been?
+Oh, what lodge it belongs to, and what degree mason it might have been?
 
 [00:30:50] Caller 2:  
 Well, it'd be first degree probably, being so young. But it's already gone through the resurrection.
@@ -183,8 +180,8 @@ Y'all,
 [00:33:21] Caller 3 (Alan):  
 And if you believe in something hard enough, be it religion, be it your lucky coin,
 
-[00:33:26] Unknown Speaker 2:  
-Huh,
+[00:33:26] Art Bell:  
+Uh-huh.
 
 [00:33:27] Caller 3 (Alan):  
 I believe anything's possible.
@@ -204,10 +201,8 @@ Yeah.
 [00:33:45] Art Bell:  
 Well, I appreciate your call, thank you. And I, I wouldn't jump on your belief. I know a lot of people are going to out there.
 
-[00:33:57] Unknown Speaker 3:  
-Lucky coins, rabbits' feets, black cats-it's all a bunch of devil stuff, Art.
+"Lucky coins, rabbits' foots, black cats-it's all a bunch of devil stuff, Art."
 
-[00:34:07] Art Bell:  
 Right. So I don't know. A miracle. It is a miracle. The source of the miracle. Oh, we'd have a-we'd have big old go-round about that. Lucky coin? I don't know about that. Wildcard line, you're on the air. Hello.
 
 [00:34:29] Caller 4 (Michael):  

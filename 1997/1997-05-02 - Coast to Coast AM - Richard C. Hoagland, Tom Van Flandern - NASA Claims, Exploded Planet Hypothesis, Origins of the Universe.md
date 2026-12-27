@@ -234,7 +234,7 @@ That's right.
 [00:20:27] Richard C. Hoagland:  
 Like one night you see and you see a spectra, and it looks like a perfectly ordinary, average, run-of-the-mill star. The next night it's 1,000 times brighter, and then the next night it's 500 times brighter than that, etc., etc. Astronomy, because you can't see most of what's beyond the solar system, is what we would call model-driven. You make pictures in computers, you know, ideas, put equations together, create you know, plastic models. Now you would call them, you know, from Star Trek.
 
-[00:20:56] Unknown Speaker 1:  
+[00:20:56] Art Bell:  
 Mm-hmm.
 
 [00:20:57] Richard C. Hoagland:  
@@ -1652,13 +1652,10 @@ Mm-hmm.
 addressing this audience with all the reasons that he thinks it should be done and what he's doing to make sure it's going to happen.
 
 [02:13:39] Art Bell:  
-Here goes his fax
+Here goes his fax machine again. I-
 
-[02:13:43] Art Bell:  
-Machine again. Exactly, they should fax him at.
-
-[02:13:44] Richard C. Hoagland:  
-Shall we give out the number?
+[02:13:41] Richard C. Hoagland:  
+Exactly. They should fax him at- Shall we give out the number?
 
 [02:13:45] Art Bell:  
 Oh yeah, sure.
@@ -2198,13 +2195,13 @@ No, no, I wouldn't.
 Oh, I've got to see it. We got to put it on the web.
 
 [02:42:32] Art Bell:  
+Okay.
+
+[02:42:32] Richard C. Hoagland:  
 We have to publish it.
 
-[02:42:32] Unknown Speaker 2:  
-I
-
 [02:42:33] Art Bell:  
-All right. I hope that lady will send it. I just thought I would pass it on to you.
+I- all right. I hope that lady will send it. I just thought I would pass it on to you.
 
 [02:42:37] Richard C. Hoagland:  
 Please fax it or email it. Our email is enterprise at carol dot com. Our fax number is 201-271-1703, and I would love to know the details and to publish this.
@@ -2359,7 +2356,7 @@ Yeah, well, if they want to do it, they now have an opportunity. It's like a rep
 [02:51:11] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
-[02:51:45] Unknown Speaker 3:  
+[02:51:45] Unknown Speaker 1:  
 The Talk Station, AM 1500 KSTP. 002233 We'll be right back.
 
 [02:52:43] Ross Mitchell (recording):  
