@@ -1118,10 +1118,10 @@ But the thing in terms of survival, Art, we're we really are approaching some ve
 But you think they're ready to do an open air test of a nuclear weapon to raise up the ante in terms of nuclear blackmail?
 
 [01:38:52] Edward A. Dames:  
-They're very frightened by our pullout. We're pulling out the second infantry division and a lot of materiel. They the North Koreans, see that as a threat. They're going to up the ante, and they're going to pop. What they'll do is test a nuclear weapon probably in the sea, and that will probably set the stage for a nuclear tit for tat on the Korean Peninsula. But it won't last long, because this other event over is
+They're very frightened by our pullout. We're pulling out the second infantry division and a lot of materiel. They the North Koreans, see that as a threat. They're going to up the ante, and they're going to pop. What they'll do is test a nuclear weapon probably in the sea, and that will probably set the stage for a nuclear tit for tat on the Korean Peninsula. But it won't last long, because this other event over-
 
 [01:39:19] Art Bell:  
-Going to just stop everybody.
+Is going to just stop everybody.
 
 [01:39:21] Edward A. Dames:  
 Yes,
@@ -1133,7 +1133,13 @@ But you are convinced the North Koreans will detonate a nuclear weapon first, a 
 Yes, I think it's going to be a test first, and I think they'll do that at sea. And what we'll do is say that's enough, and but we won't. We're pulling our troops out, which means that we won't be able to occupy their land.
 
 [01:39:44] Art Bell:  
-We'll say that's enough. In other words, we'll lay down the gauntlet to them and say you will, what you will not do that again, or else.
+We'll say that's enough. In other words, we'll lay down the gauntlet to them-
+
+[01:39:49] Edward A. Dames:  
+Yeah.
+
+[01:39:49] Art Bell:  
+And say you will, what you will not do that again, or else.
 
 [01:39:53] Edward A. Dames:  
 That's correct, and that will actually light the fuse for a war on the peninsula. While we're doing that with whatever bullets we can scrounge because we don't have many left, the People's Republic of China will just walk in a matter of probably 72 hours and take over Taiwan.

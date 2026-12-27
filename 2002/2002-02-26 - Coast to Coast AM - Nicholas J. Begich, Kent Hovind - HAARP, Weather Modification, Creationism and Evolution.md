@@ -2456,7 +2456,19 @@ Females only have XX.
 Right.
 
 [02:22:44] Caller 14:  
-In each chromosome, and I mean, in each cell, that one set of chromosomes is exact.
+In each chromosome.
+
+[02:22:45] Kent Hovind:  
+Sure.
+
+[02:22:45] Caller 14:  
+In, I mean, in each cell,
+
+[02:22:47] Kent Hovind:  
+Right.
+
+[02:22:47] Caller 14:  
+That one set of chromosomes is XX.
 
 [02:22:49] Kent Hovind:  
 Right.
@@ -2465,10 +2477,10 @@ Right.
 You can take an X from two cells of the male. Two Xs and come up with your female, if you want to call it a kind of a clone. But you can't go the other way.
 
 [02:23:03] Kent Hovind:  
-So you'd have
+So you'd have to start with a male.
 
 [02:23:03] Caller 14:  
-To start with a male. You can't take two female cells and come up with the XY to get your guy.
+You can't take two female cells and come up with the XY to get your guy.
 
 [02:23:09] Kent Hovind:  
 So you have to start with a male. So God knew what he was doing.

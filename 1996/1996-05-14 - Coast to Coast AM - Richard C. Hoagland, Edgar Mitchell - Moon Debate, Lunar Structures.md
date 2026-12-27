@@ -824,22 +824,58 @@ It's a good idea, but no cigar, because in order for that to freeze and to remai
 All right.
 
 [01:15:49] Richard C. Hoagland:  
-Well, it was a good try. Right. The audience is thinking.
+Well, it was a good try.
+
+[01:15:51] Edgar Mitchell:  
+Right.
+
+[01:15:51] Richard C. Hoagland:  
+The audience is thinking.
 
 [01:15:52] Edgar Mitchell:  
 That's what we want, and as long as we're looking at natural phenomena and questioning them, we're on the right track.
 
 [01:15:57] Richard C. Hoagland:  
-All right. Let me stop you there, Ed, because you're doing this Descartes thing on me, which I find fascinating. To me, you know, one of the most interesting things of the NBC program the other night was when you stood up in front of an audience. I think it was in Cambridge, and you said there's this false dichotomy of the world, natural and unnatural, or or natural and paranormal. You said it's all normal. If it's experience, it's all there, and we got to figure it out. Yep. For you to separate natural and unnatural, that humans human activities, intelligent activities-I should, you know, frame this in a larger sense-that intellectual, intelligent activity in the universe is unnatural. Is I guess what I'm having a slight problem with because if what we're looking
+All right. Let me stop you there, Ed, because you're doing this Descartes thing on me, which I find fascinating. To me, you know, one of the most interesting things of the NBC program the other night was when you stood up in front of an audience. I think it was in Cambridge, and you said there's this false dichotomy of the world, natural and unnatural, or-
+
+[01:16:17] Edgar Mitchell:  
+Mm-hmm.
+
+[01:16:17] Richard C. Hoagland:  
+Or natural and paranormal. You said it's all normal. If it's experience, it's all there, and we got to figure it out.
+
+[01:16:24] Edgar Mitchell:  
+Yep.
+
+[01:16:25] Richard C. Hoagland:  
+For you to separate natural and unnatural, that humans human activities, intelligent activities-I should, you know, frame this in a larger sense-that intellectual, intelligent activity in the universe is unnatural. Is I guess what I'm having a slight problem with because if what we're looking at on the moon-
 
 [01:16:42] Edgar Mitchell:  
-At on the moon,
+No, no, I'd say it's quite natural.
 
 [01:16:43] Richard C. Hoagland:  
-If what we're looking at on the moon is artificial, then to me it's as natural as if we're looking at geophysics. I will agree in some sense. It may be more improbable. It may be more improbable given what we currently think of as what's going on in our own backyard, but it ain't unnatural.
+If what we're looking at on the moon is artificial, then to me it's as natural as if we're looking at geophysics.
+
+[01:16:49] Edgar Mitchell:  
+I will agree in some sense.
+
+[01:16:50] Richard C. Hoagland:  
+It may be more improbable.
+
+[01:16:52] Edgar Mitchell:  
+Yeah.
+
+[01:16:52] Richard C. Hoagland:  
+It may be more improbable given what we currently think of as what's going on in our own backyard, but it ain't unnatural.
 
 [01:16:59] Edgar Mitchell:  
-No, I agree with that. Okay, we're pushing words here, but what I'm talking about is vestiges. If we're implying vestiges of a civilization and intelligent beings constructing something. I think we've got a problem with that.
+No, I agree with that.
+
+[01:17:00] Richard C. Hoagland:  
+Okay.
+
+[01:17:01] Edgar Mitchell:  
+Yeah. We're pushing words here, but what I'm talking about is vestiges. If we're implying vestiges of a civilization and intelligent beings constructing something. I think we've got a problem with that.
 
 [01:17:17] Richard C. Hoagland:  
 Well, no way. Let me. All right, let's pursue that.

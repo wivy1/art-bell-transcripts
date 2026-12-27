@@ -953,13 +953,19 @@ Well, we know, for example, there would be some things that would be that could 
 Right. How far away is that about?
 
 [01:08:45] Art Bell:  
-I can't remember. It's it might be 30, 40, 50 light years. I don't know. I don't remember it. But you you know something
+I can't remember. It's it might be 30, 40, 50 light years. I don't know. I don't remember it. But you you know something that-
 
 [01:08:53] Caller 1:  
-That yeah. But how could people? How could people? And something like that. Guest you had on last night, I believe it was. It was talking about those spacecrafts that were so small that you have to say be half the size as we are. How could they travel in space?
+Yeah. But how could people? How could people in something like that guest you had on last night, I believe it was. It was talking about those spacecrafts that were so small that you have to say be half the size as we are. How could they travel in space-
 
 [01:09:09] Art Bell:  
-Well, only. Only, obviously. I mean, in those cramped quarters, give me a break. Maybe those crafts were brought by other craft, larger craft. We have no way of knowing, and or maybe they exceed the speed of light with the you know the kind of drive systems that he was describing. In which case,
+Well, only-
+
+[01:09:10] Caller 1:  
+For 30 years?
+
+[01:09:11] Art Bell:  
+Only, obviously. I mean, in those cramped quarters, give me a break. Maybe those crafts were brought by other craft, larger craft. We have no way of knowing, and or maybe they exceed the speed of light with the you know the kind of drive systems that he was describing. In which case,
 
 [01:09:29] Caller 1:  
 Well,
@@ -2304,10 +2310,16 @@ I don't know. All I'm saying is maybe they're getting a wink and a nod. You know
 Oh, that's true. That's true. Now for our second point, Mr. Dames mentioned an Al Qaeda group.
 
 [02:15:13] Art Bell:  
-Ed Dames, yes. A
+Ed Dames, yes. A cell.
 
 [02:15:14] Caller 20 (Cat):  
-Cell. Yes. The first week of last month, somebody in a very organized manner broke into a bunker on the California-Oregon border and absconded with nine hundred pounds
+Yes. The first week of last month, somebody in a very organized manner broke into a bunker on the California-Oregon border and absconded with-
+
+[02:15:30] Art Bell:  
+Dynamite.
+
+[02:15:30] Caller 20 (Cat):  
+Seven hundred pounds of dynamite.
 
 [02:15:32] Art Bell:  
 Of dynamite. I know. I know.
