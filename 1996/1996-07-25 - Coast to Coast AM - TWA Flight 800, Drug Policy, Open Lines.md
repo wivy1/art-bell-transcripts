@@ -591,7 +591,25 @@ Did a little checking on it myself here. Turns out there's a restricted area, mi
 That's true.
 
 [00:44:28] Caller 7 (Kansas Corn Conservative):  
-South of there. Yep. And there were a lot of eyewitnesses that swear to God they saw what they thought was a flare. I know. Go from down toward up.
+South of there.
+
+[00:44:29] Art Bell:  
+Yep.
+
+[00:44:31] Caller 7 (Kansas Corn Conservative):  
+And there were a lot of eyewitnesses that swear to God they saw-
+
+[00:44:34] Art Bell:  
+I know.
+
+[00:44:34] Caller 7 (Kansas Corn Conservative):  
+What they thought was a flare.
+
+[00:44:36] Art Bell:  
+I know.
+
+[00:44:37] Caller 7 (Kansas Corn Conservative):  
+Go from down toward up and merge with-
 
 [00:44:38] Art Bell:  
 Actually, the most important eyewitnesses, sir, were two military men.
@@ -3437,7 +3455,13 @@ But the camaraderie was just incredible.
 Oh, it was. I know it was. It it really was. It was amazing.
 
 [02:40:37] Caller 41 (Kendra):  
-I mean, it was like I was best friends with the people I was in line with. Yep. And we were there, you know, for six hours.
+I mean, it was like I was best friends with the people I was in line with.
+
+[02:40:41] Art Bell:  
+Yep. We were-
+
+[02:40:42] Caller 41 (Kendra):  
+And we were there, you know, for six hours.
 
 [02:40:44] Art Bell:  
 It was a happening.

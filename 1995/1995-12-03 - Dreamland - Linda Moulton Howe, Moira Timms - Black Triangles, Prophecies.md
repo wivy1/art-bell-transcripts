@@ -935,7 +935,13 @@ I haven't heard him say that.
 Oh well, he said that.
 
 [01:24:41] Moira Timms:  
-I don't. I don't know everything he said. I see. But I know Edgar Cayce also say that, and I can tell you what that is based on.
+I don't. I don't know everything he said.
+
+[01:24:43] Art Bell:  
+I see.
+
+[01:24:43] Moira Timms:  
+But I know Edgar Cayce also did say that, and I can tell you what that is based on.
 
 [01:24:49] Art Bell:  
 Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were he alive, why they would give out this information.

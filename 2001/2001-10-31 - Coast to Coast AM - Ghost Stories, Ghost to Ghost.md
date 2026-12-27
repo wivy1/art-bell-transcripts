@@ -523,13 +523,19 @@ And she put her and manager put her hands on either side of her face and said, "
 Another human head story. Oh my God!
 
 [00:25:40] Caller 5:  
-No, I mean he had died of a heart attack.
+No, I mean he had died of a heart attack, but he-
 
 [00:25:41] Art Bell:  
 No, I understand.
 
 [00:25:43] Caller 5:  
-Lane, lane, right there. Yep. And anyway, it was just really strange how everything coordinated and was exactly in a line right where he was lying.
+Laying, laying right there.
+
+[00:25:44] Art Bell:  
+Yep.
+
+[00:25:45] Caller 5:  
+And anyway, it was just really strange how everything coordinated and was exactly in a line right where he was lying.
 
 [00:25:52] Art Bell:  
 Well, it's unusual, you know, that a police officer would actually get to observe all of this. Usually, it's all over by the time you're there on this kind of story.
