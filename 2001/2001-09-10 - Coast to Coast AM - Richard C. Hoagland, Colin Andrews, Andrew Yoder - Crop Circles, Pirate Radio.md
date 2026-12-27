@@ -180,19 +180,31 @@ And at the very bottom, that curved line is the telescope pointing down.
 The telescope that sent this signal.
 
 [00:14:09] Richard C. Hoagland:  
-Sent the signal, and there's an M, which is actually a ray trace of the beam as it broadcasts this into space, away from Earth. By the way, I was understood the other day. If you look at the Earth, the telescope is pointed away from Earth, and then at the very bottom, there is more binary indicating the size of the telescope. Again, with reference to the transmitted wavelength, which of course the ET guys would have because they would know where to tune their receiver.
+Sent the signal, and there's an M, which is actually a ray trace of the beam as it broadcasts this into space, away from Earth. By the way, I was understood the other day. If you look at the Earth, the telescope is pointed away from Earth, and then at the very bottom, there is more binary indicating the size of the telescope. Again, with reference to the transmitted wavelength, which of course the ET guys would have because they would know where to tune their receiver and how to pick up the signal.
 
 [00:14:35] Art Bell:  
-So all in all, a brilliant message in a lot of ways. It may have its flaws, but generally brilliant to send to ET to describe what and who we are-the very basics of who we are. A message. Yep. Then two weeks ago,
+So all in all, a brilliant message in a lot of ways. It may have its flaws, but generally brilliant to send to ET to describe what and who we are-the very basics of who we are. A message.
+
+[00:14:47] Richard C. Hoagland:  
+Yep.
+
+[00:14:48] Art Bell:  
+Then two weeks ago, God, here comes-
 
 [00:14:49] Richard C. Hoagland:  
-God, here comes English crop field.
+This English crop field.
 
 [00:14:52] Art Bell:  
 Yeah.
 
 [00:14:52] Richard C. Hoagland:  
-This answer appears because as you compare, and I'll go to image 4, right, and compare the left image with the right image, you'll see that it's a lot of it's there, but there's some interesting differences, and the
+This answer appears because as you compare, and I'll go to image 4,
+
+[00:14:57] Art Bell:  
+Right.
+
+[00:14:58] Richard C. Hoagland:  
+And compare the left image with the right image, you'll see that it's a lot of it's there, but there's some interesting differences, and the
 
 [00:15:08] Art Bell:  
 At first glance, folks, it's identical. But as you sit and stare at what happened in this wheat field, it's not quite identical to the signal transmitted by Arecibo in '74. There are subtle differences, and you've pretty well mapped them out, right, Richard?

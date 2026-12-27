@@ -3621,16 +3621,34 @@ Well, we're foggy up here, so we really can't see Hillbub, unfortunately. But he
 Oh, that's right. I guess I should tell people they can get the tape, huh?
 
 [03:07:34] Caller 35 (Ed):  
-Yeah, that's a good idea. Also, I sent you a fact a couple days ago concerning. Well, you mentioned it-the quail and the chicken story.
+Yeah, that's a good idea. Also, I sent you a fax a couple days ago concerning. Well, you mentioned it-the quail and the chicken story.
 
 [03:07:41] Art Bell:  
-Uh huh. That's right. A quail. I thought that was awesome. That's incredible. Well, it's also it is true. Of course, as you mentioned, they took apparently a quail and combined it with a chicken. Yep. And the chicken makes quail sounds. Is
+Uh huh. That's right.
+
+[03:07:42] Caller 35 (Ed):  
+What do you think about that?
+
+[03:07:43] Art Bell:  
+A quicken. I thought that was awesome.
+
+[03:07:46] Caller 35 (Ed):  
+That's incredible.
+
+[03:07:48] Art Bell:  
+Well, it's also it is true. Of course, as you mentioned, they took apparently a quail and combined it with a chicken.
+
+[03:07:54] Caller 35 (Ed):  
+Yep.
+
+[03:07:55] Art Bell:  
+And the chicken makes quail sounds. Is-
 
 [03:07:59] Caller 35 (Ed):  
-He can he can make the sound of a quail and he bobs his head like a quail. So he mimics animals. It's the first time animals' habitual actions have been able to be transplanted via this kind of surgery. It's amazing. It
+He can he can make the sound of a quail and he bobs his head like a quail. So he mimics animals. It's the first time animals' habitual actions have been able to be transplanted via this kind of surgery. It's amazing. And-
 
 [03:08:17] Art Bell:  
-Is, and I think a quicken is a great name for it.
+It is, and I think a quicken is a great name for it.
 
 [03:08:21] Caller 35 (Ed):  
 Yeah, and you know, I mean, my cat never sent me a thing about murdering, but he almost like wanted to like murder the computer. I guess he thinks I spend too much time on it because he almost like deleted my Netscape one time by deciding to I don't know how they did this, but walked across the keyboard enough and hit the mouse, and it was almost ready to send it off into La La Land.

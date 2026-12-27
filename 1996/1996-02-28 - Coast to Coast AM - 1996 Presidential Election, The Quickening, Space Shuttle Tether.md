@@ -510,13 +510,25 @@ Not only did I get it, but I passed it on to the network.
 Awesome. Hey, I haven't received a reply though. You do replies or what?
 
 [00:50:06] Art Bell:  
-Well, that's an interesting subject. Not always. Uh huh. You've got to understand. I'm getting 150 to 200 pieces regular snail mail a day.
+Well, that's an interesting subject. Not always.
+
+[00:50:11] Caller 9:  
+Uh huh.
+
+[00:50:11] Art Bell:  
+You've got to understand. I'm getting 150 to 200 pieces regular snail mail a day.
 
 [00:50:16] Caller 9:  
 Right.
 
 [00:50:16] Art Bell:  
-I'm getting more than that in email, and it's not humanly possible.
+I'm getting more than that in email,
+
+[00:50:19] Caller 9:  
+Yeah.
+
+[00:50:20] Art Bell:  
+And it's not humanly possible.
 
 [00:50:22] Caller 9:  
 Yeah. Yeah.
@@ -1512,25 +1524,49 @@ Sir?
 Yeah.
 
 [01:36:49] Art Bell:  
-Thank you.
+Thank you. Can I say something?
 
-[01:36:49] Caller 20:  
-Can I say something?
-
-[01:36:50] Art Bell:  
+[01:36:50] Caller 20:  
 You bet. Go ahead.
 
-[01:36:51] Caller 20:  
-Whether you look at it from a biblical perspective, right? Or you imagine that on Earth now there seems to be an exception to anything you can name, even with AIDS, which is supposed to be 100% fatal. There are prostitutes in Africa immune to AIDS. They have proven this now. So, if there's an exception to everything we can think about, then surely there are some humans walking around out there who had a little genetic switch thrown in another direction, however it was done, and they're not aging.
+[01:36:51] Art Bell:  
+Whether you look at it from a biblical perspective,
 
-[01:37:26] Art Bell:  
-Yeah, so it could be. I don't rule it out biblically or scientifically.
+[01:36:55] Caller 20:  
+Right.
+
+[01:36:55] Art Bell:  
+Or you imagine that on Earth now there seems to be an exception to anything you can name,
+
+[01:37:01] Caller 20:  
+Mm-hmm.
+
+[01:37:01] Art Bell:  
+Even with AIDS, which is supposed to be 100% fatal. There are prostitutes in Africa immune to AIDS. They have proven this now. So, if there's an exception to everything we can think about, then surely there are some humans walking around out there who had a little genetic switch thrown in another direction, however it was done,
+
+[01:37:24] Caller 20:  
+Mm-hmm.
+
+[01:37:24] Art Bell:  
+And they're not aging. Yeah, so it could be. I don't rule it out biblically or scientifically.
 
 [01:37:29] Caller 20:  
-Right. Well, scientifically, let's say just from the aspect of scientifically, someone was walking around who was immortal. What would what what would keep them from coming out and saying I'm an immortal and going on talk shows and saying clock me for 200 years and watch I won't die barring a train wreck or
+Right. Well, scientifically, let's say just from the aspect of scientifically, someone was walking around who was immortal. What would what what would keep them from coming out and saying I'm an immortal and going on talk shows and saying clock me for 200 years and watch I won't die barring a train wreck or an explosion?
 
 [01:37:49] Art Bell:  
-The answer to that is the answer to that is simple and obvious, sir. The answer to that is simple and obvious. Uh huh. We would grind them up into little immortal juice and test it. They would become an immediate guinea pig, locked up until we figured out why, so we could be too.
+The answer to that is the answer to that is simple and obvious,
+
+[01:37:50] Caller 20:  
+As opposed to biblical.
+
+[01:37:51] Art Bell:  
+Sir, the answer to that is simple and obvious.
+
+[01:37:54] Caller 20:  
+Uh huh.
+
+[01:37:55] Art Bell:  
+We would grind them up into little immortal juice and test it. They would become an immediate guinea pig, locked up until we figured out why, so we could be too.
 
 [01:38:04] Caller 20:  
 Well, it would take quite a while before we believed that they were actually immortal.
@@ -1539,16 +1575,16 @@ Well, it would take quite a while before we believed that they were actually imm
 I know, but if you did a convincing job on proving you were immortal, then that would be your fate. You just know it would be. The scientists would have you in a little room. Best case, worst case, you'd be grind ground up into little petri dish size.
 
 [01:38:26] Caller 20:  
-Oh, I don't think so. I don't think that you got enough press that that based on our system of government. Oh man,
+Oh, I don't think so, Art. I don't think that if you got enough press that that based on our system of government-
 
 [01:38:35] Art Bell:  
-You
+Oh man, you really-
 
 [01:38:35] Caller 20:  
-Really individual rights. Do you,
+And freedom and individual rights, that anyone would grind you up.
 
 [01:38:37] Art Bell:  
-Sir? Do you mean? Do you mean? Is that the same government, the one that fed the plutonium to children?
+Do you, sir? Do you mean? Do you mean? Is that the same government, the one that fed the plutonium to children?
 
 [01:38:43] Caller 20:  
 I'm sorry, whose children?

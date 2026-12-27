@@ -461,7 +461,13 @@ Okay.
 Is it your new cat box?
 
 [00:39:22] Art Bell:  
-No, but my new cat box, I am sorry to say, is not going to work out for Comet, my wild cat. He is scared to death of this thing, and he is convinced it is a cat crusher. Uh huh. And so he has not used it, and will not use it. So don't know what we're going to do. The other two are doing it, but the feral cat-he doesn't want a thing to do with this machine. A machine is not a place where you do your business, as far as he's concerned.
+No, but my new cat box, I am sorry to say, is not going to work out for Comet, my wild cat. He is scared to death of this thing, and he is convinced it is a cat crusher.
+
+[00:39:38] Caller 7 (Pat):  
+Uh huh.
+
+[00:39:39] Art Bell:  
+And so he has not used it, and will not use it. So I don't know what we're going to do. The other two are doing it, but the feral cat-he doesn't want a thing to do with this machine. A machine is not a place where you do your business, as far as he's concerned.
 
 [00:40:00] Caller 7 (Pat):  
 Maybe you ought to listen to your cat.
