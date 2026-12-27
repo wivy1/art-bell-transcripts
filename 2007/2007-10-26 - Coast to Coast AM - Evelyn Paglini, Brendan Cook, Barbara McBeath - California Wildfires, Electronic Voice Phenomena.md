@@ -11,10 +11,10 @@ From the high desert and the great American Southwest, I bid you all good evenin
 The weather-it's completely bananas all over the world. In the near term, in the next year or two, if you would look ahead for us, and is there any way you can tell what's coming?
 
 [00:05:23] Evelyn Paglini (recording, 2007-03-31):  
-Well, as far as the weather is concerned, the one thing I'm worried about, and I've been getting this a lot, and it's not just here in the state of California, even though I'm here, I am picking up devastating fires, and I'm talking about the tens of thousands of acres on fire, not only here in the state of California, but like I said, in other states. But what's bothering me, in fact, I'd even ask your audience and those people, especially in the state of California, that maybe they can help out because I am picking up that a lot of this is going to be done by arson, and I keep getting. I'm not seeing them clearly, but I keep getting three or four men, and I only see them kneeling down, and so I can't tell a lot about them. But they have got plans, and they're not just in the state of California. They're in other states, and they are going to start major fires.
+Well, as far as the weather is concerned, the one thing I'm worried about, and I've been getting this a lot, and it's not just here in the state of California, even though I'm here, I am picking up devastating fires, and I'm talking about the tens of thousands of acres on fire, not only here in the state of California, but like I said, in other states. But what's bothering me, in fact, I'd even ask your audience and those people, especially in the state of California, that maybe they can help out because I am picking up that a lot of this is going to be done by arson, and Art, I keep getting- I'm not seeing them clearly, but I keep getting three or four men, and I only see them kneeling down, and so I can't tell a lot about them. But they have got plans, and they're not just in the state of California. They're in other states, and they are going to start major fires.
 
 [00:06:24] Art Bell (recording, 2007-03-31):  
-Do you feel any motive? In other words, why? I've always wondered.
+Do you feel any motive? In other words, why? I've always wondered why somebody would do this.
 
 [00:06:27] Evelyn Paglini (recording, 2007-03-31):  
 This is like it's deliberate. It's deliberate.

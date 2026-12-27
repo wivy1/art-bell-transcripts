@@ -1028,13 +1028,19 @@ No, but we had found some of the plants that I had grown out there had some very
 You think that would have anything to do with the area where they were originally?
 
 [00:41:57] Mel Waters:  
-Absolutely,
+Absolutely, that-
 
 [00:41:58] Art Bell:  
-That near the hole.
+Near the hole?
 
 [00:41:59] Mel Waters:  
-Absolutely, because I've had other plants there that were not native to the whole property, that did not have similar results. So I know that growing in proximity of the hole, and we did a lot of cultivation. I grew a lot of that. One of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did. Right. I tried to find similar conditions out there in Australia as well.
+Absolutely, because I've had other plants there that were not native to the whole property, that did not have similar results. So I know that growing in proximity of the hole, and we did a lot of cultivation. I grew a lot of that. One of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did, and-
+
+[00:42:26] Art Bell:  
+Right.
+
+[00:42:27] Mel Waters:  
+I tried to find similar conditions out there in Australia as well.
 
 [00:42:31] Art Bell:  
 Yeah, but when I say Mel, what happened? I mean, how did you go from being relatively rich and well off in Australia, now you're back here, not well off?
@@ -1136,7 +1142,13 @@ As in my clothes, I oriented myself down there. I looked around. I noticed there
 Yeah.
 
 [00:46:50] Mel Waters:  
-There was still the residue of tape on my arms.
+There was still the residue of tape-
+
+[00:46:54] Art Bell:  
+Oh, man.
+
+[00:46:54] Mel Waters:  
+On my arms.
 
 [00:46:55] Art Bell:  
 Yeah, I understand. So obviously somebody kept you out for 12 days for some reason.
@@ -1466,13 +1478,19 @@ It doesn't matter at this point in a lot of ways. I'm 68 years old,
 Yes, sir.
 
 [00:56:28] Mel Waters:  
-Or I will be 68 in June. I don't, you know, I mean, I've I had a simple life before this. I had, you know, I had an extraordinary run for the last several years, and I still need to get some answers for things. I need to get hold of the guy that I gave the gun to. I believe he contacted yourself.
+Or I will be 68 in June. I don't, you know, I mean, I've I had a simple life before this. I had, you know, I had an extraordinary run for the last several years, and I still need to get some answers for things. I need to get hold of the guy that I gave the gun to. I believe he contacted your show.
 
 [00:56:51] Art Bell:  
-Where did you get that gun?
+Yeah. Now, where did you get that gun?
 
 [00:56:52] Mel Waters:  
-That I dug up on the property. You know, I planted various things out there, and you know, from time to time, you know, when I'm clearing a piece of land to plant on, you know, I'll dig up rocks and I'll dig up metal and all kinds of things there, and I found this
+That I dug up on the property. You know, I planted various things out there, and you know, from time to time, you know, when I'm clearing a piece of land to plant on, you know, I'll dig up rocks and I'll dig up metal and-
+
+[00:57:05] Art Bell:  
+Well, sure.
+
+[00:57:06] Mel Waters:  
+All kinds of things there, and I found this
 
 [00:57:07] Art Bell:  
 A gun.
