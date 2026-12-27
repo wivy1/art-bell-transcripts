@@ -605,7 +605,7 @@ Going into orbit would indicate I'd have to reach orbital velocities, which woul
 Well, actually, it seems as though what you're going to do is more or less go straight up and straight down because you're going to want to come. You're going to. You said you're going to be coming down in the same dry lakebed that you launch in, right?
 
 [00:53:29] Brian Walker:  
-Yep, I'm going to launch above the dry lakebed, go straight up like an arrow, turn around, come straight down. There will be some drift, obviously. The parachute that I land with has a three to one glide ratio, so when I open the parachute up at three to four miles above the ground, I will have potential to glide back between 9 and 12 miles to that starting point. But in a really, in a very real sense, I'm trying to duplicate Alan Shepard, the first American in space. He went on a 52 mile high, 15 minutes suborbital space flight, and I'm trying to recreate that. Except I'm hopefully going to be able to go a little bit more than half as high as he went.
+Yep, I'm going to launch above the dry lakebed, go straight up like an arrow, turn around, come straight down. There will be some drift, obviously. The parachute that I land with has a 3 to 1 glide ratio, so when I open the parachute up at 3 to 4 miles above the ground, I will have potential to glide back between 9 and 12 miles to that starting point. But in a really, in a very real sense, I'm trying to duplicate Alan Shepard, the first American in space. He went on a 52 mile high, 15 minutes suborbital space flight, and I'm trying to recreate that. Except I'm hopefully going to be able to go a little bit more than half as high as he went.
 
 [00:54:11] Art Bell:  
 Still, this is-I mean-you're basically sitting on top of a possible bomb.
