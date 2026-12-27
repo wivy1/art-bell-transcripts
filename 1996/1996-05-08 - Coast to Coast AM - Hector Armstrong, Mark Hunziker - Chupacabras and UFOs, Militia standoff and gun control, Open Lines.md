@@ -209,7 +209,13 @@ Are you a religious person, Tito?
 Not really.
 
 [00:19:00] Art Bell:  
-Okay, there are many religious people who would say this is a manifestation of the devil on earth. Mm-hmm. And certainly, some of what it does is pretty devilish.
+Okay, there are many religious people who would say this is a manifestation of the devil on earth.
+
+[00:19:07] Hector Armstrong:  
+Mm-hmm.
+
+[00:19:08] Art Bell:  
+And certainly, some of what it does is pretty devilish.
 
 [00:19:11] Hector Armstrong:  
 I would guess.

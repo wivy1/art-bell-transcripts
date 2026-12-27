@@ -128,25 +128,43 @@ Sure.
 What is happening to Doctor Anderson? Have you got involved with his family?
 
 [00:27:42] Art Bell:  
-No, listen. No, well, we're trying. We have tried. We had numbers. We had websites. We had, and I'm telling you, man, just.
+No, listen. No, well, we're trying. We have tried every-
+
+[00:27:47] Caller 3 (Joe):  
+The reason I ask-
+
+[00:27:48] Art Bell:  
+We had numbers. We had websites. We had, and I'm telling you, man, just.
 
 [00:27:51] Caller 3 (Joe):  
-Well, the reason that I ask is maybe you can have this professor on, this guy from Italy who built this other time machine. Because if this thing works, maybe the Air Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there.
+Well, the reason that I ask is maybe you can have this professor on, this guy from Italy who built this other time machine. Because if this thing works, maybe the Air Force or Area 51, which I hope you do more programs on, knows about this and they're doing some work down there.
 
 [00:28:05] Art Bell:  
-Maybe we can get a picture of Dr. Anderson or Madman or what happened to them.
+Maybe we can get a picture of Dr. Anderson or Madman.
 
-[00:28:10] Caller 3 (Joe):  
-Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital?
+[00:28:09] Caller 3 (Joe):  
+Or what happened to them. Now, my question is on KNYE. Can you tell us more about your radio station? Because I spoke with Will. I speak with him occasionally, and he says they have failures over their computers. Do you have failures? I mean, you record all your shows. Do you put them on analog or digital? And how-
 
 [00:28:21] Art Bell:  
-We do not have failures. No,
+We do not have failures.
 
 [00:28:24] Caller 3 (Joe):  
-No. Will said that over at the. Well,
+No, no. Will said that over at the-
 
 [00:28:26] Art Bell:  
-Look, everybody has a mass amount of electronics. I was sort of joshing. Of course, we have failures. You know, can have things that go wrong. I mean, everything is on computers. Everything, everything.
+Well, look, everybody has a mass amount of electronics. I was sort of joshing. Of course, we have failures.
+
+[00:28:31] Caller 3 (Joe):  
+Yeah.
+
+[00:28:32] Art Bell:  
+You know, can have things that go wrong. I mean-
+
+[00:28:35] Caller 3 (Joe):  
+How do you avoid-
+
+[00:28:35] Art Bell:  
+Everything is- Everything is on computers. Everything, everything.
 
 [00:28:38] Caller 3 (Joe):  
 You don't use analog or reel-to-reel anymore.
@@ -155,10 +173,10 @@ You don't use analog or reel-to-reel anymore.
 There's not a turntable. There's not a record. There's not anything that even resembles that technology anywhere near the building.
 
 [00:28:50] Caller 3 (Joe):  
-Wow.
+Wow. I don't-
 
 [00:28:52] Art Bell:  
-I don't.
+Everything-
 
 [00:28:52] Caller 3 (Joe):  
 I don't like computers.
@@ -470,10 +488,10 @@ I don't know. It'd be interesting to sit and hypothetically discuss what percent
 Oh, I'm sure that there's a lot, but
 
 [00:43:38] Art Bell:  
-10, 20%?
+10, 20%? What do you think?
 
 [00:43:39] Barbara McBeath:  
-What do you think? I have no idea of the percentage, but
+I have no idea of the percentage, but
 
 [00:43:42] Art Bell:  
 30%, one third, maybe?
