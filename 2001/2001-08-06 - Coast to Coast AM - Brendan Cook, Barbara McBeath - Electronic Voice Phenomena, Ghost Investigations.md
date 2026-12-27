@@ -902,13 +902,13 @@ They're able to see it on video and actually hear a voice that's recorded from t
 All right, on to number two.
 
 [01:05:37] Barbara McBeath:  
-This one might be a little confusing. There's four different voices here. Brendan had told us we were in a cemetery and we were sitting in our lawn chairs and just kind of relaxing. And Brendan had told us about something that he had done, and you'll hear my voice first, and it says, "You're just a little busybody, aren't you?" And Roger didn't know who I was talking about. And the next voice you'll hear is his saying who, and then the ghost voice says Brendan.
+This one might be a little confusing. There's four different voices here. Brendan had told us we were in a cemetery and we were sitting in our lawn chairs and just kind of relaxing. And Brendan had told us about something that he had done, and you'll hear my voice first, and it says, "You're just a little busybody, aren't you?" And Roger didn't know who I was talking about. And the next voice you'll hear is his saying "who," and then the ghost voice says "Brendan."
 
 [01:06:12] Art Bell:  
-The ghost voice says Brendan.
+The ghost voice says "Brendan."
 
 [01:06:14] Barbara McBeath:  
-Yes, and then Brendan says who, and I say you, and Brendan says what? So the voice that says Brendan is the ghost voice.
+Yes, and then Brendan says "who," and I say "you," and Brendan says, "What?" So the voice that says "Brendan" is the ghost voice.
 
 [01:06:23] Art Bell:  
 All right, here we go.
@@ -1025,10 +1025,10 @@ Locations, you know, it's quiet. They go to areas that have a lot of activity ma
 Well, sure. They're associated with crimes and violence and the underside of civilization. And yes, I would imagine if ghostliness is connected with that sort of activity, then sure. Okay, so occasionally they'll actually come to the cemetery with you. All right, so.
 
 [01:13:06] Barbara McBeath:  
-So we were in this cemetery, and Brendan and Roger had wandered off together, and me and Jenny were going through it together. And this was in the dark, and Jenny sound it sounded like she stepped in water, and when we shined the flashlight down, there was no water, and it was the ground was dry, and she was telling Roger and Brendan about it when they came back to where we were. And you'll hear Jenny say it sounded like I stepped in water, and this voice says she did, although she didn't.
+So we were in this cemetery, and Brendan and Roger had wandered off together, and me and Jenny were going through it together. And this was in the dark, and Jenny sound it sounded like she stepped in water, and when we shined the flashlight down, there was no water, and it was the ground was dry, and she was telling Roger and Brendan about it when they came back to where we were. And you'll hear Jenny say, "It sounded like I stepped in water," and this voice says, "She did," although she didn't.
 
 [01:13:44] Art Bell:  
-All right, here we go. Okay. All right, I could hear she did, and it sounded like I thought a female voice.
+All right, here we go. Okay. All right, I could hear "she did," and it sounded like I thought a female voice.
 
 [01:14:01] Brendan Cook:  
 Yeah, it kind of does sound feminine.
@@ -1592,7 +1592,7 @@ However, this voice, I it would not apply to what you were just saying.
 I see.
 
 [01:43:41] Barbara McBeath:  
-Barry had recorded this in a mausoleum, and it sounds like a female voice, and it sounds kind of surprised or delighted. It says people, and it sounds like oh people.
+Barry had recorded this in a mausoleum, and it sounds like a female voice, and it sounds kind of surprised or delighted. It says "people," and it sounds like "oh people."
 
 [01:43:58] Art Bell:  
 Oh really? Was there a female living person present?
@@ -1913,7 +1913,7 @@ Yes.
 Okay, good. All right, then let us move on. This next one, number eighteen.
 
 [02:01:40] Brendan Cook:  
-All right, the next one is oh my, and it's just a simple voice. Barbara recorded it, and it just says oh my.
+All right, the next one is "oh my," and it's just a simple voice. Barbara recorded it, and it just says "oh my."
 
 [02:01:47] Art Bell:  
 Was it was? Did this relate in any way to anything you were saying, or it just popped out?
@@ -1922,7 +1922,7 @@ Was it was? Did this relate in any way to anything you were saying, or it just p
 No, I was. We had just arrived to the location to do the investigation, and I was getting my equipment out of my bag, and the only thing I can think of is that it was saying oh my to what I was equipment I was getting out.
 
 [02:02:05] Art Bell:  
-I see. All right, here we go. I'm not sure that I hear oh my in that. I hear oh something, but I can't quite make it out. But then I guess that's the way it works. Some of this is kind of a Rorschach test, isn't it?
+I see. All right, here we go. I'm not sure that I hear "oh my" in that. I hear "oh" something, but I can't quite make it out. But then I guess that's the way it works. Some of this is kind of a Rorschach test, isn't it?
 
 [02:02:25] Barbara McBeath:  
 Yes.
@@ -2030,7 +2030,7 @@ You know, I think it really. And then again, this doesn't make a whole lot of se
 That may be so. All right, on to the next one.
 
 [02:06:41] Barbara McBeath:  
-This next one was sent in to us after the last show, I believe, and I think this was sent in from Kenneth in Ohio. He emailed us and said that he was quite skeptical, but he had a microcassette recorder and decided to go to a cemetery that was near his house. And he said it was very quiet, and this one word came on, and it says blasphemy.
+This next one was sent in to us after the last show, I believe, and I think this was sent in from Kenneth in Ohio. He emailed us and said that he was quite skeptical, but he had a microcassette recorder and decided to go to a cemetery that was near his house. And he said it was very quiet, and this one word came on, and it says "blasphemy."
 
 [02:07:07] Art Bell:  
 Blasphemy, huh? All right, let's see if we can hear that. Here we go. It says in fine print. Here we go.
@@ -2093,7 +2093,7 @@ All right.
 What had happened was we had been called to do a live investigation with the local Fox affiliate here in Utah, and we had been called to an old military fort called Fort Douglas. And this is kind of interesting because it's a little child's voice, and the lights had just been turned on, but you hear the little child say, "It's dark in here," and this was recorded by GIS member Barry.
 
 [02:10:21] Art Bell:  
-I think I remember this. Here we go. Oh God. That's right. Of all the ones that I've heard, this is the one that I don't like the most. There's no question about it. This is a child's voice, and it's clearly saying it's dark in here. Listen. Ah yeah, yeah, yeah. All right, you two, let's go to the phones, and I want the audience to be able to ask some questions of you. All right?
+I think I remember this. Here we go. Oh God. That's right. Of all the ones that I've heard, this is the one that I don't like the most. There's no question about it. This is a child's voice, and it's clearly saying, "It's dark in here." Listen. Ah yeah, yeah, yeah. All right, you two, let's go to the phones, and I want the audience to be able to ask some questions of you. All right?
 
 [02:10:56] Brendan Cook:  
 Okay.
