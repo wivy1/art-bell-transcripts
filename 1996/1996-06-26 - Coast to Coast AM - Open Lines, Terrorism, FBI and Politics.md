@@ -2298,7 +2298,7 @@ What do you think?
 [02:34:26] Caller 35:  
 Well, my goodness. Hey, I've been listening to you for quite a while, Jack and Reddy.
 
-Yes, Jack. Curious, your son. How did he come out on your when he found the fellow breaking into your house? What What was the final outcome of that?
+Yes, Jack. Curious, your son. How did he come out on your when he found the fellow breaking into your house? What was the final outcome of that?
 
 [02:34:45] Art Bell:  
 He was given an award.

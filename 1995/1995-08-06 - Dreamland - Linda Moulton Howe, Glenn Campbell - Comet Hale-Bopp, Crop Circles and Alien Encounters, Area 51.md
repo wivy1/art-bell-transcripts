@@ -217,7 +217,7 @@ And so then, what was the idea to talk to the locals?
 No, it was to first of all to come here to be here, and then to see what sort of avenues open themselves up. And indeed, avenues did come. You have a base there that that officially does not exist. The question is how do you crack this base? How do you find out more about it?
 
 [00:22:36] Glenn Campbell:  
-And the tools that I use are simply first of all to collect the open information that's there already. There are a lot of misconceptions when people come here as to what the basic geography of the area is, and and what what is that Area 51? What is that Groom base? And what do we know about? And simply to collect that and distribute that information pushes the movement ahead. It creates a base of general information that everyone else can build upon.
+And the tools that I use are simply first of all to collect the open information that's there already. There are a lot of misconceptions when people come here as to what the basic geography of the area is, and and what is that Area 51? What is that Groom base? And what do we know about? And simply to collect that and distribute that information pushes the movement ahead. It creates a base of general information that everyone else can build upon.
 
 [00:23:01] Art Bell:  
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?

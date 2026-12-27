@@ -1316,7 +1316,7 @@ So you had already turned.
 Correct, and at that time, but because the central focus of it had been economic, and we kept picking it up as a military accident involving the money center of the United States slash world, right? With all of this other aspect about it, not realizing that when you think about a military accident, and in a strange kind of a way, it sort of represents a terrorism.
 
 [01:18:56] George Ure:  
-You know what? In radio, there's a very good analogy to the problem we're looking at. When when you think about something called spread spectrum,
+You know what? In radio, there's a very good analogy to the problem we're looking at. When you think about something called spread spectrum,
 
 [01:19:06] Art Bell:  
 Yes,
@@ -1403,7 +1403,7 @@ And the problem with this broad area announcement was I had to boil everything, 
 Wow.
 
 [01:26:36] George Ure:  
-And so you know, if if somebody sent you a PowerPoint slide that said basically, "Hi, we think we can see the future. We need a couple of million bucks, a lot of bandwidth."
+And so you know, if somebody sent you a PowerPoint slide that said basically, "Hi, we think we can see the future. We need a couple of million bucks, a lot of bandwidth."
 
 [01:26:45] Art Bell:  
 Yeah, yeah, yeah. Yeah, I clearly see the problems. A lot of bandwidth. You would need a lot of bandwidth.

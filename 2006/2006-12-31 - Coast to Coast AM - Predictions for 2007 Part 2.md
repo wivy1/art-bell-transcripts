@@ -356,7 +356,7 @@ Okay, I'll agree with that. I'll agree.
 Oh, you will. Okay. Well, I don't want to make your prediction for you, but you're. I mean, that's correct. That's what'll happen.
 
 [00:31:03] Caller 8 (Charlie):  
-Well, what what it is that I saw what happened when Clinton was in, and I saw the sunset clause of the weapons ban and whatnot, and so what I'm thinking is going to happen is that that's going to be reinstated without a sunset clause this time. That's my opinion.
+Well, what it is that I saw what happened when Clinton was in, and I saw the sunset clause of the weapons ban and whatnot, and so what I'm thinking is going to happen is that that's going to be reinstated without a sunset clause this time. That's my opinion.
 
 [00:31:21] Art Bell:  
 All right, a good prediction. It is number sixty.

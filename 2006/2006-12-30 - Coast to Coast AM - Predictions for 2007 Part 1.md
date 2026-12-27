@@ -1280,7 +1280,7 @@ Glad to have you back, and it is an honor to talk to you too.
 Thank you.
 
 [01:42:17] Caller 31 (Bill):  
-I'm calling from the mysterious North Shore up here in Minnesota, Two Harbors, and what what I'm thinking about tonight, and it's funny because the last not the last caller, but the lady that called it 07 from heaven.
+I'm calling from the mysterious North Shore up here in Minnesota, Two Harbors, and what I'm thinking about tonight, and it's funny because the last not the last caller, but the lady that called it 07 from heaven.
 
 [01:42:34] Art Bell:  
 Yes.

@@ -661,7 +661,7 @@ Yeah, that was Jaime Shandera, and one day he received in the mail this film whi
 Now, people say it ain't true, and I say the information was definitely true. Not necessarily that the document itself was a legitimate document.
 
 [01:00:59] Art Bell:  
-All right. All right. Then you say 1985. My interest begins. Actually, it began a little earlier than that. What What made you write that, John? Why 1985?
+All right. All right. Then you say 1985. My interest begins. Actually, it began a little earlier than that. What made you write that, John? Why 1985?
 
 [01:01:11] John Lear:  
 That's when Greg Wilson came through Las Vegas and, and-
@@ -1857,7 +1857,7 @@ Oh, okay. But but there would have been it would it was a different group.
 Yeah, I would say so.
 
 [02:11:11] Art Bell:  
-What would you say it is, caller? What what group was it?
+What would you say it is, caller? What group was it?
 
 [02:11:15] Caller 17:  
 That I don't know, but they come out of the Delta community. It would just be noticed right here in Fort Bragg. There's too many people.

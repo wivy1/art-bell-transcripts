@@ -1379,7 +1379,7 @@ No, I don't know. I don't have that information because I don't know who's on th
 Right.
 
 [01:46:40] Kevin Mitnick:  
-Just stuff that's available in the public domain, and they were able to compromise numerous governmental computer systems just with this publicly available information. So that was quite eye opening. So you have to think about well, what about people that are much more sophisticated that aren't using off the shelf exploits? You know, how how dangerous are they? What are they into?
+Just stuff that's available in the public domain, and they were able to compromise numerous governmental computer systems just with this publicly available information. So that was quite eye opening. So you have to think about well, what about people that are much more sophisticated that aren't using off the shelf exploits? You know, how dangerous are they? What are they into?
 
 [01:47:05] Art Bell:  
 Is this you know this supposed giant? What the hell is it called that monitors everything? So

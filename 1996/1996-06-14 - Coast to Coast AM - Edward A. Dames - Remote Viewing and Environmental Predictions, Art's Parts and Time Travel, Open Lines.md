@@ -1744,7 +1744,7 @@ Well, I know you could go, Professor Barenson. You could go on forever, sure.
 Yes.
 
 [02:27:31] Art Bell:  
-Consideration of such things. What What do you think after listening to that program about the nature of all that is? Do you have you come to any conclusions, or is are you just pleased that it forced thought?
+Consideration of such things. What do you think after listening to that program about the nature of all that is? Do you have you come to any conclusions, or is are you just pleased that it forced thought?
 
 [02:27:45] Caller 5:  
 Well, you know the latter. I just I don't know, but I mean the whole thing, from different points of view, you know, is just you know fascinating.

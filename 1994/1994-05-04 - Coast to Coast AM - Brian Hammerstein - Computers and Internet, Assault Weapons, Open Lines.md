@@ -965,7 +965,7 @@ Not.
 Oh, you're not.
 
 [01:10:03] Art Bell:  
-What What is the IC-229A?
+What is the IC-229A?
 
 [01:10:07] Caller 11:  
 25-watt VHF transceiver.

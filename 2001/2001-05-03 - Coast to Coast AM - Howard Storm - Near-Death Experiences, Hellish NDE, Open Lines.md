@@ -1547,7 +1547,7 @@ That's amazing.
 With any physical law that that I understand, anyway.
 
 [02:24:03] Caller 11:  
-Any anyway, I guess I should get back to what you did. Let me come on the air for, and that is about the near-death experience. A lot of these people have memories that. The answer to the question is whether the mind or consciousness is produced by the brain or the mind, and if they are different, it would show that they're still after the brain is dead, that there is consciousness outside the brain. And therefore, what what seemed to be what your guest was talking about was that religion is really unimportant because I guess that's man's attempt to create a relationship with God. Well,
+Any anyway, I guess I should get back to what you did. Let me come on the air for, and that is about the near-death experience. A lot of these people have memories that. The answer to the question is whether the mind or consciousness is produced by the brain or the mind, and if they are different, it would show that they're still after the brain is dead, that there is consciousness outside the brain. And therefore, what seemed to be what your guest was talking about was that religion is really unimportant because I guess that's man's attempt to create a relationship with God. Well,
 
 [02:24:52] Art Bell:  
 I don't think he would say. I appreciate your call. I don't think he'd say religion is unimportant. I think he would say that an individual commitment is very important, whether it's within a specific religion or not. That's why, if you recall, he was unable to get an answer about what's the best religion. Doesn't really matter. It's what he was told-the one that gets you closest. If I heard the answer correctly. East of the Rockies, you're on the air.

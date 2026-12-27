@@ -424,7 +424,7 @@ No idea. Should be interesting to find out.
 Probably Pahrump, Nevada. He's gone. So do you? That obviously obviously means that some past point there was a gigantic shift in the earth.
 
 [00:35:55] Caller 2 (Eric):  
-It could very well be yes, or or the circulation or the temperature been radically different from what it is now.
+It could very well be yes, or the circulation or the temperature been radically different from what it is now.
 
 [00:36:02] Art Bell:  
 Very, very, very different. Oh

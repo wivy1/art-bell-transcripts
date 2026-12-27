@@ -23,7 +23,7 @@ As I said, Sunstroke. You know, I read years ago and loved it. I just absolutely
 Terrific.
 
 [00:05:44] Art Bell:  
-What What brought you to decide to write Sunstroke?
+What brought you to decide to write Sunstroke?
 
 [00:05:52] David Kagan:  
 Well, sir, a few years back in the late 1980s, I found out that the Energy Department and the Defense Department were going ahead with the development of the solar power satellite project. Now this concept has been around for a while, but I was surprised and shocked to learn that they were going ahead with it. Now,
@@ -1739,7 +1739,7 @@ Don't reelect that. Bleep. Vote for Art.
 Yes, that's right.
 
 [02:18:57] Caller 9:  
-Now, also, what What did you think about the suggestion for the name for your baby girl?
+Now, also, what did you think about the suggestion for the name for your baby girl?
 
 [02:19:04] Art Bell:  
 I thought it was great.

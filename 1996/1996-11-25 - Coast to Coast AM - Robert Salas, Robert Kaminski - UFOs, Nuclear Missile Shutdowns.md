@@ -571,7 +571,7 @@ Absolutely. And so this is just a plain indication that the Air Force was coveri
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.
 
 [00:34:29] Robert Salas:  
-Yes, and I'd like to make an appeal to anybody that's listening that might have been present and saw these UFOs during this time period, during this incident. If they could contact me or or through you, would like to hear from them.
+Yes, and I'd like to make an appeal to anybody that's listening that might have been present and saw these UFOs during this time period, during this incident. If they could contact me or through you, would like to hear from them.
 
 [00:34:50] Art Bell:  
 All right. What about your commander and some of the others at Echo Flight, for example? Have you spoken with them? Are they willing to come forward?

@@ -828,7 +828,7 @@ It goes under a couple different names. Mr. Buchanan calls it controlled remote 
 Controlled remote viewing,
 
 [01:03:01] Caller 13:  
-Which which is really pretty, I'd say an apt title for it because it really is under a very controlled environment that you do this. In response to the question you asked me before the break, I was thinking about it a little bit, and I guess the best way to answer it is I'm not the best person to answer it because of the nature of learning remote viewing. It's kind of akin to like learning to play the piano. You first learn out, you learn to you know do your scales,
+Which is really pretty, I'd say an apt title for it because it really is under a very controlled environment that you do this. In response to the question you asked me before the break, I was thinking about it a little bit, and I guess the best way to answer it is I'm not the best person to answer it because of the nature of learning remote viewing. It's kind of akin to like learning to play the piano. You first learn out, you learn to you know do your scales,
 
 [01:03:33] Art Bell:  
 Sure,

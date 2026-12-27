@@ -779,7 +779,7 @@ On many different levels. Yes, we have soulless beings that are being cloned by 
 All right, here is a fax from J T. in Morgan Hill. Please ask Mister Ghost Wolf this about his reference to our spiritual ability to create through dreams. The Australian Aborigines have an oral tradition of a time before the creation of the world, and they call it the Dream Time. Does he see us returning to this point? And if so, what was the whole point of our existence in this plane?
 
 [01:21:31] Robert Ghost Wolf:  
-We are returning to Dream Point when we go through the shift. The Hopi have told their children that when this when these days come, when these days come, you you are to go inside your houses and close the doors. Many the Lakota people I'm with have told their children to go inside the sweat lodge and close the flap and don't look outside. Things will be happening that will drive you mad. You will not understand it and you will not be able to deal with it. So go inside some natural structure. Go inside the sacred places and shut out the light. Shut out what you are seeing. We are going through again this dimensional shift, which which everything that we have ever created in our thoughts is existing out there. There are those who rather naively say, "Well, there cannot be these evil spirits and dark things out there." But we live in the world of man, and man created that. So to man, they are realities. Skinwalkers in the Southwest are very real.
+We are returning to Dream Point when we go through the shift. The Hopi have told their children that when this when these days come, when these days come, you you are to go inside your houses and close the doors. Many the Lakota people I'm with have told their children to go inside the sweat lodge and close the flap and don't look outside. Things will be happening that will drive you mad. You will not understand it and you will not be able to deal with it. So go inside some natural structure. Go inside the sacred places and shut out the light. Shut out what you are seeing. We are going through again this dimensional shift, which everything that we have ever created in our thoughts is existing out there. There are those who rather naively say, "Well, there cannot be these evil spirits and dark things out there." But we live in the world of man, and man created that. So to man, they are realities. Skinwalkers in the Southwest are very real.
 
 [01:22:32] Art Bell:  
 Skinwalkers,
@@ -1159,7 +1159,7 @@ Yes, and that same kind of phenomenon is going to happen in Alaska.
 In Alaska, what will happen in Alaska? You have many listeners now in Alaska. You're
 
 [01:41:13] Robert Ghost Wolf:  
-Going to have a because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than 5,000 years old.
+Going to have a because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than 5,000 years old.
 
 [01:41:38] Art Bell:  
 Many say that have have we has man been here before, been and gone?

@@ -2368,7 +2368,7 @@ All the way?
 I'm a firm believer that my right to swing my fist ends where your face begins. If I'm not doing you any harm.
 
 [01:54:00] Art Bell:  
-Yeah, but my face might begin when when my 7-year-old turns on the radio and runs into that real filth. Now that might be where my nose drops get smooshed.
+Yeah, but my face might begin when my 7-year-old turns on the radio and runs into that real filth. Now that might be where my nose drops get smooshed.
 
 [01:54:08] Pat Murphy:  
 We certainly have a topic for a lot of debate there, don't we? If you can teach your 7-year-old to turn the radio off when they hear something offensive, then I don't know if you have a case.

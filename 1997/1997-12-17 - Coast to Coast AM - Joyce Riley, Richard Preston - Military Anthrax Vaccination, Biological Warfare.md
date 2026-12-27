@@ -2272,7 +2272,7 @@ Well, pursue it, my friend, because you're just the kind of guy we have in Washi
 Hello, Art.
 
 [03:20:28] Art Bell:  
-Hi. Where Where are you?
+Hi. Where are you?
 
 [03:20:30] Caller 27:  
 I'd rather not say that.

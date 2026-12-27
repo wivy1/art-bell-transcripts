@@ -62,7 +62,7 @@ Well, nobody wants to stick their neck out, doctor.
 Well, I'm sticking my neck out because I predicted this three years ago when I first wrote my book "Voice in the Mirror," and exactly what I wrote about is exactly what's happening right now.
 
 [00:04:38] Art Bell:  
-And what what did you write about?
+And what did you write about?
 
 [00:04:39] Lee Shargel:  
 I wrote about the an event that would take place very far from here, and just today in the news it was reported by several scientists who now are saying that the cause for the extinction of the dinosaurs was by a large radiation pulse from a neutron star that passed through our solar system. Let me explain.

@@ -1580,7 +1580,7 @@ I'm in BC, Canada.
 Ah, Canada. Okay. Go right ahead.
 
 [02:17:18] Caller 8:  
-My question is, you were just saying this is all real, and basically, I guess the purpose of your show is the search for truth. I was wondering if what Dale's opinion on what what extent the truths and secrets of the universe are inherent within us as human beings.
+My question is, you were just saying this is all real, and basically, I guess the purpose of your show is the search for truth. I was wondering if what Dale's opinion on what extent the truths and secrets of the universe are inherent within us as human beings.
 
 [02:17:38] Art Bell:  
 Oh my God, that's a good question. In other words, the larger secrets and questions of the universe, our origin, whether there is a God, whether we have a soul, whether we are immortal-all that sort of stuff-is that within reach of this sort of remote viewing?

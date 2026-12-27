@@ -3874,7 +3874,7 @@ Yeah.
 They wanted to investigate what the underground was like, and he interviewed a little over half a dozen people in the Tampa Bay area. He interviewed one of them and tried to dispel some of the myths by showing them the reality of hacking. Okay, well we aren't all bad people that we don't all out there go read people's email, destroy people's files, steal proprietary information, and well tell me are
 
 [02:25:21] Art Bell:  
-Seven. Tell me, describe the difference between a good hacker and a bad hacker. The bad hacker obviously destroys email, blah blah blah. What What is a good hacker?
+Seven. Tell me, describe the difference between a good hacker and a bad hacker. The bad hacker obviously destroys email, blah blah blah. What is a good hacker?
 
 [02:25:30] Caller 22 (Seven):  
 Good hacker is someone who understands the technology they have before them, the foundation of the internet, the different tools they have available to them, the programming languages, has a fair understanding of it, has the ability to explore the limits of the technology. In other words, not doing what they're told to do, but exploring the boundaries, maybe finding some new uses for the internet, actually being a productive member of the internet community and designing new uses for the internet, instead of letting it just stay where it is now, hoping that someone else comes along and develops something. For example, a good example of a good hacker that then has created the World Wide Web. That was created by hackers because of their exploration and knowledge of the internet. We're able to put two and two together and come up with a new use for it. Yeah,

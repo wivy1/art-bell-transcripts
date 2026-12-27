@@ -1795,7 +1795,7 @@ It is. It sure is.
 It is, and it's strange.
 
 [02:19:05] Caller 9:  
-Well, I'm sure glad to hear you say that. It doesn't seem like it happens when when it's a it's not a conscious effort. It seems just the second my mind lapses from conscious to unconscious, it does it.
+Well, I'm sure glad to hear you say that. It doesn't seem like it happens when it's a it's not a conscious effort. It seems just the second my mind lapses from conscious to unconscious, it does it.
 
 [02:19:16] Art Bell:  
 Well, he Ed, he's got a really good point. There you have it, a police officer. I have I guess over the years I've had hundreds of emails, similar emails, Ed, about this occurrence,

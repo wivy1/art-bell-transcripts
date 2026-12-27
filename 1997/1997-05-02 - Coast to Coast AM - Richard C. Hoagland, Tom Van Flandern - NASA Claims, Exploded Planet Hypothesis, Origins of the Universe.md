@@ -638,7 +638,7 @@ Well, no. If I think of it as a wind, think of it as leaves blowing in the wind.
 Yes.
 
 [01:05:59] Richard C. Hoagland:  
-If if leaves are falling off a tree.
+If leaves are falling off a tree.
 
 [01:06:01] Art Bell:  
 Yes, but in space, no one can hear you scream, or there is no wind.

@@ -3830,7 +3830,7 @@ Yes.
 Well, I had a transplant about two and a half years ago, and about six months after I had the transplant, I started craving root beer for a real long time.
 
 [03:14:37] Art Bell:  
-What What was transplanted?
+What was transplanted?
 
 [03:14:39] Caller 42 (Fred):  
 Oh, my liver.

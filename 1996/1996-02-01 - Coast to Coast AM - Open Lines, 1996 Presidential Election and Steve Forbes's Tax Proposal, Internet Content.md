@@ -3294,7 +3294,7 @@ That? So that would depend. You know, a guy making forty thousand would come out
 That sure seems that way, doesn't it?
 
 [02:32:50] Caller 32:  
-Yes, it does. Now, I heard something on gold. I can't remember where I heard it or read it or or wherever that they had chemically figured out a way to make lead into gold, and it acted like it, and all kinds of things. Except when you actually ran an assay on it, it still came up and said lead. I don't know how true that is. I know that's been a dream of chemists and alchemists for a lot of years.
+Yes, it does. Now, I heard something on gold. I can't remember where I heard it or read it or wherever that they had chemically figured out a way to make lead into gold, and it acted like it, and all kinds of things. Except when you actually ran an assay on it, it still came up and said lead. I don't know how true that is. I know that's been a dream of chemists and alchemists for a lot of years.
 
 [02:33:16] Art Bell:  
 Yes, yes.

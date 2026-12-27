@@ -1092,7 +1092,7 @@ Well, I tell you for sure, you've got my best wishes with you all the way, and m
 Thank you so much, and Art Bell, yes, sir. Please, please get him on again and again and again. All right. And more Hempsters, please, too. Woody Harrelson, all the rest.
 
 [01:03:05] Art Bell:  
-All right. Yeah, be glad to. How about you, Willie? What What kind of thinking did you do about about him about pot before you decided to be public about it?
+All right. Yeah, be glad to. How about you, Willie? What kind of thinking did you do about about him about pot before you decided to be public about it?
 
 [01:03:19] Willie Nelson:  
 Well, it's one of those things that once you realize that you have been lied to about something, you have to decide whether you want to do anything about it or whether you just want to lay down and roll over and say, "Well, those son of a guns lied to me."

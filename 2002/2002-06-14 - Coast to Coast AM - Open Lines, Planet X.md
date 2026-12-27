@@ -686,7 +686,7 @@ It's different.
 Yes, and it's refreshing because you hear so many people with diverse ideas about how things are going in this world and in the universe.
 
 [00:59:19] Art Bell:  
-What What is your diverse idea right now?
+What is your diverse idea right now?
 
 [00:59:21] Caller 11 (John):  
 My My idea on this Planet X thing.

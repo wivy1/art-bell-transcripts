@@ -589,7 +589,7 @@ Where are you, by the way, in Arkansas?
 I'm in El Dorado. Okay. Mm-hmm. I have a novel idea. I think. Why don't we try them by the Constitution, the Bill of Rights, Article Five, Six, and Seven, which basically states that they have a trial by a jury of their own peers. Now.
 
 [00:53:59] Art Bell:  
-Yes. What What does that mean?
+Yes. What does that mean?
 
 [00:54:01] Caller 12 (Ken):  
 Well, what that means is like Patrick Henry quoted. Let me find the quote here.

@@ -1368,7 +1368,7 @@ Yeah, well, we have two links on our site and on your site. The first one is to 
 Oh yes,
 
 [02:08:55] Richard C. Hoagland:  
-In San Jose, which which really knows its stuff. And there's a gal who's interviewed us. Her name is Glenda Chu. She's a Mercury staff news writer. She has got one heck of an article, which is on our website, called "Signs of Life from Lander," which was posted this evening. Okay.
+In San Jose, which really knows its stuff. And there's a gal who's interviewed us. Her name is Glenda Chu. She's a Mercury staff news writer. She has got one heck of an article, which is on our website, called "Signs of Life from Lander," which was posted this evening. Okay.
 
 [02:09:09] Art Bell:  
 Right.

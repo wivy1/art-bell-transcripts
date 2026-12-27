@@ -1018,7 +1018,7 @@ Well, why don't you slip them some little subliminal suggestion right now?
 Yeah, well, you know, Art, the way they can test this, and I'm not talking about the tips of their thumbs, but the fingerprint part of their thumbs. If they put the fingerprint part of their thumbs over their ear canals and still hear me, then they know they're dreaming because they know they're not really awake, really physically blocking the ear canals.
 
 [01:19:16] Art Bell:  
-I think you're messing with them, sir. Where where are you?
+I think you're messing with them, sir. Where are you?
 
 [01:19:19] Caller 14:  
 Boston, Massachusetts.

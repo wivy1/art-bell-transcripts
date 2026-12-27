@@ -2394,7 +2394,7 @@ Yes.
 Hi, I finally got the nerve to call you. Well,
 
 [02:46:18] Art Bell:  
-I'm glad. Where Where are you?
+I'm glad. Where are you?
 
 [02:46:20] Caller 37:  
 I'm in Albuquerque.

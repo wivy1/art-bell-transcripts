@@ -910,7 +910,7 @@ Said they blow up blow up stuff like that before it hits the ground. At the cent
 They meaning Sasquatch.
 
 [00:41:27] Stan Johnson:  
-Yeah. Well, no, no, no, no. I mean people from other space, other planets. Mostly they'll be from Sirius Four or or Tidka or someplace like.
+Yeah. Well, no, no, no, no. I mean people from other space, other planets. Mostly they'll be from Sirius Four or Tidka or someplace like.
 
 [00:41:38] Art Bell:  
 And they are protecting things from hitting hitting Earth.

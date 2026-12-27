@@ -1147,7 +1147,7 @@ But the contacts, we're still going to have many contacts as we do now occasiona
 Do you believe that our government now knows they exist?
 
 [01:30:43] Bruce Goldberg:  
-Oh, absolutely. Are you kidding? I mean, between between the I mean, if the incidents in New Mexico don't scare people, or or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
+Oh, absolutely. Are you kidding? I mean, between between the I mean, if the incidents in New Mexico don't scare people, or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
 
 [01:31:19] Art Bell:  
 Well, I'll give you this, doctor. If our government was able to keep secret the fact that they fed radiation in milk to six-year-old children, they could certainly keep the other secret.

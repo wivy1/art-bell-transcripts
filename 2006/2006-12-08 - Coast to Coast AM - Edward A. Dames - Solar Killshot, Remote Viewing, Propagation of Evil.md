@@ -791,7 +791,7 @@ Oh, oh, oh! Oh! You mean so that for example it would look at your irises in you
 It'll be a keyless jail. Yeah. And then also, you know, this thing about enhanced humans. Well, I believe that they're already here, and there's different formulas for humans and becoming enhanced from spiritual, religious, you know, chemical, of course.
 
 [01:31:25] Art Bell:  
-John, if you if you were going to be enhanced, if you were offered one enhancement, what what would you choose? What would you want? What area of enhancement would you choose?
+John, if you if you were going to be enhanced, if you were offered one enhancement, what would you choose? What would you want? What area of enhancement would you choose?
 
 [01:31:36] Caller 10 (John):  
 I've already chose that, and that's my salvation through Jesus Christ as Lord and Savior. And there's going to be a day in the far future where even Satan himself and death will bend their knees and confess him as Lord, and then they'll be tossed into the eternal lake of hell. And you know, it's just something that I wanted you to also know that that the rapture is is it's going to be a real thing, and it's a real occurrence. And

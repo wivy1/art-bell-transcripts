@@ -553,7 +553,7 @@ Hi. Can I say hi to someone on the internet?
 No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:53:48] Caller 5 (Quincy):  
-Okay, well, anyway, I was just calling about the November 7th date. What what happened, or what was supposed to happen?
+Okay, well, anyway, I was just calling about the November 7th date. What happened, or what was supposed to happen?
 
 [00:53:57] Art Bell:  
 We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November 7th, when in fact we're all dead.
@@ -2503,7 +2503,7 @@ So apparently, knowing what he said wouldn't hurt you or corrupt you morally.
 But but actually hearing it.
 
 [02:45:16] George Carlin:  
-It. But to print the actual letters would somehow violate something. This is how how simple minded and how thin this philosophy is of censoring. And other places probably wouldn't say the "f blank blank blank." They just say blank or expletive, and there's no real standard for this. It's all haphazard, and it's all based on religious fear, guilt, and superstition.
+It. But to print the actual letters would somehow violate something. This is how simple minded and how thin this philosophy is of censoring. And other places probably wouldn't say the "f blank blank blank." They just say blank or expletive, and there's no real standard for this. It's all haphazard, and it's all based on religious fear, guilt, and superstition.
 
 [02:45:39] Art Bell:  
 In the general media, is that ever going to change? In our lifetimes, maybe that's a better question. Is that ever going to change? Is the world going to just open up?

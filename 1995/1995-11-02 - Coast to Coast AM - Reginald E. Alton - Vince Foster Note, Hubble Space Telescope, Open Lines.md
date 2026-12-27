@@ -301,7 +301,7 @@ Yes. I just discovered you a couple of nights ago, actually, and this is the mos
 Thank you. Eclectic. It is true. I am... I... That's what this is. It's utterly different, and I never know where it's going to go, and that's all the fun of it.
 
 [00:34:57] Caller 3:  
-Well, I know it's like sort of it's a and conscious conscious dream of consciousness. If If I can coin a term, but I too have a radio background, not on the air per se, but I've worked in radio in various capacities, and I wanted to say that I would I was aware of the 75th anniversary thing, and you obviously have such a great love of the medium. This is why you're so effective in it. So you said it may not be consequential to many listeners, but I do share the joy that you and your wife have in starting that new venture at such a historic time. And also, while I'm
+Well, I know it's like sort of it's a and conscious conscious dream of consciousness. If I can coin a term, but I too have a radio background, not on the air per se, but I've worked in radio in various capacities, and I wanted to say that I would I was aware of the 75th anniversary thing, and you obviously have such a great love of the medium. This is why you're so effective in it. So you said it may not be consequential to many listeners, but I do share the joy that you and your wife have in starting that new venture at such a historic time. And also, while I'm
 
 [00:35:37] Art Bell:  
 Well, that's what it is. It's an adventure.

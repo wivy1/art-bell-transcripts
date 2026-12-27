@@ -1483,7 +1483,7 @@ Texas, Frank. We're holding this open for Massachusetts, Rhode Island, and Penns
 Had my radio off.
 
 [02:01:52] Art Bell:  
-All right. Thanks for the call. But they can't get in because everybody else is trying to get in. So let me try one last time here. I may have to give up on this idea of letting affiliates trying to get through try to get through when they're new because because there are too many people out there. Nevertheless, once more he says, “If you're listening to WARA in Attleboro, Massachusetts, on 1320, or WAZL in Hazleton, Pennsylvania, and only if you're listening to those, call us now at 1-800-825-5033. It is a free call. We're trying to celebrate your affiliates joining us, but that line is jamming up with other people who just aren't listening. The number is 1-800-825-5033.” West of the Rockies, you're on the air. Hi.
+All right. Thanks for the call. But they can't get in because everybody else is trying to get in. So let me try one last time here. I may have to give up on this idea of letting affiliates trying to get through try to get through when they're new because there are too many people out there. Nevertheless, once more he says, “If you're listening to WARA in Attleboro, Massachusetts, on 1320, or WAZL in Hazleton, Pennsylvania, and only if you're listening to those, call us now at 1-800-825-5033. It is a free call. We're trying to celebrate your affiliates joining us, but that line is jamming up with other people who just aren't listening. The number is 1-800-825-5033.” West of the Rockies, you're on the air. Hi.
 
 [02:02:58] Caller 11:  
 Hi. I was calling to share my view on the death sentence.

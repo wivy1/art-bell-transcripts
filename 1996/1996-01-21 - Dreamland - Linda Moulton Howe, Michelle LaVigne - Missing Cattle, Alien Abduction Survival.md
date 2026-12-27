@@ -1519,7 +1519,7 @@ And it seems that they showed me things that were rather horrifying. Like puttin
 Earth changes,
 
 [01:31:00] Caller 10 (Kurt):  
-Yeah. Right, exactly. And that's one of my questions. Maybe you could relate to something about that. And the second one is, are we somewhat asleep? Like, I don't know if you remember the Twilight Zone that that came on several years ago. It was about mannequins, and they didn't know that when they were human, they didn't realize that they were mannequins, and that when when they realized toward the end that they were mannequins, they were told, "Well, why didn't you come back on time?" And-
+Yeah. Right, exactly. And that's one of my questions. Maybe you could relate to something about that. And the second one is, are we somewhat asleep? Like, I don't know if you remember the Twilight Zone that that came on several years ago. It was about mannequins, and they didn't know that when they were human, they didn't realize that they were mannequins, and that when they realized toward the end that they were mannequins, they were told, "Well, why didn't you come back on time?" And-
 
 [01:31:30] Art Bell:  
 I remember that one.

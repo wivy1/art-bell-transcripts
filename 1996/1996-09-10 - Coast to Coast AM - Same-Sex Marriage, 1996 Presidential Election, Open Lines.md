@@ -1774,7 +1774,7 @@ Mm-hmm.
 Hard, hard, hard.
 
 [02:26:42] Caller 25 (Lou):  
-Yeah. What What is it that's so heinous about same sex relationships? Do you think, to some people?
+Yeah. What is it that's so heinous about same sex relationships? Do you think, to some people?
 
 [02:26:50] Art Bell:  
 I think the biggest objection to it in the minds of those who do object to it is religious.

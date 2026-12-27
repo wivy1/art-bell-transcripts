@@ -296,7 +296,7 @@ All right, I will. I will. I will agree with you in principle. Although I would 
 And if we bumped it at all with our bodies or a spacecraft or anything else over the years, the whole thing would collapse.
 
 [00:31:59] Richard C. Hoagland:  
-Or or portions of it or whatever.
+Or portions of it or whatever.
 
 [00:32:02] Edgar Mitchell:  
 Okay, let's paint some a picture. Let me paint a picture here for a couple of minutes with our audience. Let's pin down exactly what we're talking about. If you look up at the full moon, right in the center, both vertically and horizontally, the center, and just to the left and down, not 15 degrees down, about 3 degrees, you get the area that we're talking about to center the moon. The Apollo 14 landing was the Fra Mauro area.

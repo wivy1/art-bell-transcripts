@@ -921,7 +921,7 @@ Marc, I live in a little town called Pahrump, Nevada, which is about 65 miles we
 Well, I saw one. I saw a large, triangular, silent craft that passed over me at about 150 feet. It was very low, Marc, and very silent, going too slow for normal aerodynamic flight, and utterly silent. I could hear crickets at a quarter mile, and I couldn't hear this thing. This occurred several months ago, and I've seen other things in that valley, but that was the most. And I've seen here some photos of a craft, and I'm curious about shapes since my side.
 
 [01:29:42] Marc Davenport:  
-Well, I've photos of crafts of all different shapes. Generally, the shape has something to do with the sphere, either completely spherical or a disc disc shape, or or something, you know, variation of oval or a toroid or something like that. I think the reason that is because that's efficient shape to use with a field because fields are usually that shape.
+Well, I've photos of crafts of all different shapes. Generally, the shape has something to do with the sphere, either completely spherical or a disc disc shape, or something, you know, variation of oval or a toroid or something like that. I think the reason that is because that's efficient shape to use with a field because fields are usually that shape.
 
 I have heard many instances of these triangular crafts. As a matter of fact, Michael Lindemann and Ralph Steiner were there in Antelope Valley and saw a craft very similar to what you describe, a huge, huge triangular thing.
 
