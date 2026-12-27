@@ -110,7 +110,13 @@ Well, we have people who are on this team who have actually worked on the plans 
 Well, I suppose that's one way to go after it. In other words, if you cannot conclusively prove with the possession of a UFO that these exist, then you might take this tact and build your own, and that's essentially what you're doing, right? You're building your own UFO.
 
 [00:21:24] Steven M. Greer:  
-Well, a sort of small version of one, but more importantly, we're trying. We're going to first build the energy plant, the energy generation system, so that we can show the world that in fact we don't need to be burning fossil fuels for the next hundreds of years, destroying the biosphere.
+Well, a sort of small version of one, but more importantly-
+
+[00:21:27] Art Bell:  
+Well, yeah.
+
+[00:21:27] Steven M. Greer:  
+We're trying. We're going to first build the energy plant, the energy generation system, so that we can show the world that in fact we don't need to be burning fossil fuels for the next hundreds of years, destroying the biosphere.
 
 [00:21:39] Art Bell:  
 Well, I guarantee you, Doctor, that a small, even a scale version of UFO that did what we've seen UFOs do, or even some portion of it, would go a long way toward doing that.

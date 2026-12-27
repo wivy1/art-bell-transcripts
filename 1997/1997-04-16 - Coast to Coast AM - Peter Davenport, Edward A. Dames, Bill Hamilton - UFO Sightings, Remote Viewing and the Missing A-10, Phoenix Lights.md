@@ -38,25 +38,43 @@ I think I will leave it just as he is a federal employee. I have satisfied mysel
 All right.
 
 [00:09:09] Peter Davenport:  
-I'm quite satisfied that he would be in a position to know these facts. Also, that he would have the technical expertise and acumen to know some of the fine details about this particular incident or this photograph, but in short, what he reported to me was that a U.S. Navy reconnaissance or weather satellite, essentially a GOES nine, I don't know who owns them, but a GOES nine satellite, I think they're in geosynchronous orbit, according to what you've reported to me, Art. GOES nine, yes. More about them than I.
+I'm quite satisfied that he would be in a position to know these facts. Also, that he would have the technical expertise and acumen to know some of the fine details about this particular incident or this photograph, but in short, what he reported to me was that a U.S. Navy reconnaissance or weather satellite, essentially a GOES-9, I don't know who owns them, but a GOES-9 satellite, I think they're in geosynchronous orbit, according to what you've reported to me, Art.
+
+[00:09:40] Art Bell:  
+GOES-9, yes.
+
+[00:09:40] Peter Davenport:  
+You may know more about them than I.
 
 [00:09:42] Art Bell:  
 Yes.
 
 [00:09:42] Peter Davenport:  
-Took a photograph at about 15:30 Zulu this morning, and it showed what must be a monstrous object. If it is not an artifact, if it's not an error of the system or something like that, and I think rightfully we still have to establish that beyond reasonable doubt. But this individual reported to me that they have analyzed the photograph in their facility, and they found many things about it that is very that are very intriguing. One, it appeared to be above the troposphere of the Earth's atmosphere. Bob,
+Took a photograph at about 15:30 Zulu this morning, and it showed what must be a monstrous object. If it is not an artifact, if it's not an error of the system or something like that, and I think rightfully we still have to establish that beyond reasonable doubt. But this individual reported to me that they have analyzed the photograph in their facility, and they found many things about it that are very intriguing. One, it appeared to be above the troposphere of the Earth's atmosphere.
 
 [00:10:19] Art Bell:  
+Above the, uh-
+
+[00:10:19] Peter Davenport:  
+Number two-
+
+[00:10:20] Art Bell:  
 Help me out. How high is the troposphere? Do you know?
 
 [00:10:22] Peter Davenport:  
-I don't know. Perhaps some of our callers can call in. I think that is the layer of the atmosphere that may be above the stratosphere, but I'm not sure. I am remiss in not having that information for our listeners, but maybe some of them can call in.
+I don't know. Perhaps some of our callers can call in. I think that is the layer of the atmosphere that may be above the stratosphere, but I'm not sure. I am remiss in not having that information for our listeners, but maybe some of them can call in and let us know.
 
 [00:10:38] Art Bell:  
-I'm sure somebody will help us. Yes,
+I'm sure somebody will help us. Yes.
 
 [00:10:40] Peter Davenport:  
-They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our audience, or to reveal to them how large the object appears to be. But you have seen the object. It's on your website as it is on ours. It appears to be on the order of 20 or 25 miles on a side. On a side. On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
+They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our audience, Art, to reveal to them how large the object appears to be. But you have seen the object. It's on your website as it is on ours. It appears to be on the order of 20 or 25 miles on a side. And-
+
+[00:11:10] Art Bell:  
+On a side.
+
+[00:11:11] Peter Davenport:  
+On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
 
 [00:11:53] Art Bell:  
 Would have been about 8:30, I think, in the morning.

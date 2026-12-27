@@ -1114,10 +1114,16 @@ Evening, Art. Evening, Mr. Bigelow. I had a couple of points that were interesti
 I'm sorry, it says Paul.
 
 [02:16:31] Caller 2 (Carl):  
-I wave in K zero A Z I, and that's 30 years, and that's a kilo zero.
+I wave in K0AZI, and that's 30 years, and that's Kilo Zero Arizona-
 
 [02:16:38] Art Bell:  
-Okay, hold on. You can't really give call letters on the air, so go ahead and ask your question.
+Okay, hold on. You can't really give call letters on the air, so-
+
+[02:16:42] Caller 2 (Carl):  
+Okay.
+
+[02:16:42] Art Bell:  
+Go ahead and ask your question.
 
 [02:16:43] Caller 2 (Carl):  
 Okay, yeah, I was going to throw a religious element in here. Now, I'm not particularly sure if God, if it's a standard religion format through a lot of religions that God created us in His own image, or if that's just a particular tenet of the Christian religion. But if it is throughout several religions, did not God, as a creation and himself, give man the power to create, and God being able to create reality in which we now live, do we not perhaps have the power to create, as a collective consciousness, or perhaps even individually, our own realities?

@@ -1615,7 +1615,13 @@ You know, without a doubt. Because it gives all the energy you need to perform t
 Right, right. In every case we've heard with these sorts of effects, it's been these exact combinations. There was a connection to Area 51 with Lockheed Martin. What was that all about?
 
 [01:19:00] John Hutchison:  
-Well, my friend, who Nick Cook of Defense Weekly, chief aviation editor, went into the United States to check out why so much money is using to be used for the Black Budget project. I think the show was called the Billion Dollar Question. So he did many interviews until he hit extremely lucky at Lockheed Martin Skunk Works. Interviewed Boyd Bushman, who had copies of my tape and showed them, and this I didn't know was on television. I was getting phone calls the next day, and people saying, "Gee, that's you know that's incredible stuff. What's going on there? You should contact these people and all this and that." And which I didn't do. I did email. I tried to email the Skunk Works people for Boyd Bushman, but I didn't get through. Didn't get a response. Then later on, just about a month or so ago, Nick's book came out, explaining everything. And I'm reading this book. I'm featured in the book. I'm reading stuff that I never even knew had transpired with all the CIA guys and all the Defense contractors and Boyd Bushman. Yes. And I just learned a week ago that there's a court fight between Bushman and Lockheed Martin over something.
+Well, my friend, who- Nick Cook of Jane's Defence Weekly, chief aviation editor, went into the United States to check out why so much money is using to be used for the Black Budget project. I think the show was called the Billion Dollar Question. So he did many interviews until he hit extremely lucky at Lockheed Martin Skunk Works. Interviewed Boyd Bushman, who had copies of my tape and showed them, and this I didn't know was on television. I was getting phone calls the next day, and people saying, "Gee, that's you know that's incredible stuff. What's going on there? You should contact these people and all this and that." And which I didn't do. I did email. I tried to email the Skunk Works people for Boyd Bushman, but I didn't get through. Didn't get a response. Then later on, just about a month or so ago, Nick's book came out, explaining everything. And I'm reading this book. I'm featured in the book. I'm reading stuff that I never even knew had transpired with all the CIA guys and all the Defense contractors and Boyd Bushman.
+
+[01:20:11] Art Bell:  
+Yes.
+
+[01:20:11] John Hutchison:  
+And I just learned a week ago that there's a court fight between Bushman and Lockheed Martin over something.
 
 [01:20:22] Art Bell:  
 Well, how does Area 51 get into this?
