@@ -1133,7 +1133,7 @@ Yo, Steve.
 This is one of the best shows you've ever had on. It's finally glad to hear Peter cut loose like this. I have never heard him. He sounds like Richard C. tonight. You need to get the two of them together on this whole thing. But as far as the systems as what he's talking about and so on, we already have that. The U.S. Navy by itself in the reverse, if you will, with the VLF underseas and that kind of thing. Do you think we not see all of these things detected one way or another?
 
 [02:20:14] Art Bell:  
-Well, the question, though, is whether we know we have these things. But should we, as in, I don't know, as in UFO organizations or concerned people getting together, should citizens have these things?
+Well, the question, though, is whether we know we have these things. But should we, as in, I don't know, as in UFO organizations or concerned people getting together, should citizens have these things? That's-
 
 [02:20:31] Caller 13 (Steve):  
 Absolutely. But we have the technology, just as you are talking about this evening, to receive the signals and observe these things.

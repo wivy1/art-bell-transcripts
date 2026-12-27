@@ -865,7 +865,7 @@ No, I don't think it's resolved. There, something happened subsequent to that. D
 I got your email.
 
 [00:47:48] Caller 8 (Peggy):  
-Okay. Subsequent to that, in my daughter ran away from home, and she called me about two weeks later and proceeded to tell me that my ex-husband had been molesting her.
+Okay. Subsequent to that, in 1985, my daughter ran away from home, and she called me about two weeks later and proceeded to tell me that my ex-husband had been molesting her.
 
 [00:48:10] Art Bell:  
 Oh God! It just gets worse and worse.

@@ -3635,13 +3635,22 @@ Kathleen and NDEs.
 It could be both. I think that some people see Jesus and some people see the angel of light. A lot. We know that at death we see demons as well as we go through that valley of darkness through the tunnel and headed for the light. So I pay more attention to the bad experiences of NDEs than the good ones.
 
 [03:08:18] Art Bell:  
-You know, it's funny. There are a lot of bad ones, but people don't talk about them.
+You know, it's funny. There are a lot of bad ones.
+
+[03:08:20] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:08:21] Art Bell:  
+But people don't talk about them.
 
 [03:08:23] Kathleen A. Keating:  
-They don't want to talk about.
+They don't want to talk about-
 
 [03:08:24] Art Bell:  
-I've had a few really fascinating interviews from people who have had the bad ones, but you don't hear about them very often, and they certainly don't write about them in books. Kathleen, hold on. We are at the bottom of the hour. Me too. But if you're listening carefully, before they do, it's going to get a lot, lot worse. Don't touch that dial. I'm Art Bell. This is Coast to Coast AM.
+I've had a few really fascinating interviews from people who have had the bad ones, but you don't hear about them very often, and they certainly don't write about them in books. Kathleen, hold on. We are at the bottom of the hour.
+
+[03:08:51] Art Bell:  
+Me too. But if you're listening carefully, before they do, it's going to get a lot, lot worse. Don't touch that dial. I'm Art Bell. This is Coast to Coast AM.
 
 [03:09:22] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

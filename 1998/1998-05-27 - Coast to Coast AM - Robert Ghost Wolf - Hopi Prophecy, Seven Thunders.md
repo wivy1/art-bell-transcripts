@@ -647,7 +647,7 @@ So you're telling me that elders who would not come on before because we're so c
 People feel that their voices have to be heard, and the stories have to be heard, so that the children of today can have a legacy, and at least a direction toward the truth of what they're about and where they come from, and what's going to happen. So a lot of those attitudes that existed for a long time, and I think that the attitudes are justified, because a lot of the words have been misinterpreted, a lot of the elders have been misrepresented, and they don't necessarily understand the sophistication of the media. I've seen a lot of shows where they'll have elders up there speaking, and they chop it up so much that it has nothing to do with what they were saying. Do you know what I'm saying?
 
 [00:47:17] Art Bell:  
-Yes, of course. Do I know?
+Yes, of course. Do I know what you're saying?
 
 [00:47:18] Robert Ghost Wolf:  
 So they're like, well, I'm not going to go into that because then it looks like I said this and I've seen it and that's not what I said.

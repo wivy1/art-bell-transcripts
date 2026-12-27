@@ -2468,7 +2468,13 @@ Yeah.
 You feel that strongly about baseball?
 
 [02:20:38] Caller 59 (Tom):  
-Absolutely. I am a Cubs fan. I am a diehard Cubs fan, and God knows we've been dying for the last 25 years. I'm only 35 years old, Art, and I'm still waiting for a winner on the north side of Chicago. You know.
+Absolutely. I am a Cubs fan. I am a diehard Cubs fan, and God knows we've been dying for the last 25 years. I'm only 35 years old,
+
+[02:20:52] Art Bell:  
+Mm-hmm.
+
+[02:20:53] Caller 59 (Tom):  
+Art, and I'm still waiting for a winner on the north side of Chicago. You know what I'm saying?
 
 [02:20:58] Art Bell:  
 Well, I hope that before your life ends, there is some pleasure for you.

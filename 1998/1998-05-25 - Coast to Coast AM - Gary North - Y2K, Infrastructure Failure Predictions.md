@@ -1352,7 +1352,7 @@ The lawyers are planning for it.
 I know they are planning for it, but I'm saying that it's not as big an issue as he's making it to be.
 
 [01:54:32] Art Bell:  
-All right. Well, go ahead with something.
+All right. Well, go ahead with something else.
 
 [01:54:33] Caller 7:  
 Okay. Another question. Another point I want to make to him. You're talking about the Arkansas criminal justice system.

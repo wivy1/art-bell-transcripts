@@ -652,7 +652,13 @@ Act of war.
 It would be an absolute act of war. Period.
 
 [00:58:03] Ed Dames:  
-We're going to go to war on the Korean Peninsula. We are. That's as much a fait accompli as the Israelis neutralizing the Iranian nascent nuclear program. Both those things are going.
+We're going to go to war on the Korean Peninsula. We are. That's as much a fait accompli as the Israelis neutralizing the Iranian nascent nuclear program.
+
+[00:58:15] Art Bell:  
+All right.
+
+[00:58:15] Ed Dames:  
+Both those things are going to happen.
 
 [00:58:16] Art Bell:  
 All right. Well, let's see if you're actually telling us something that we can write down here. Are you saying the next war is going to begin that way? Are you sort of officially saying that that they will use the bomb in that way instead of testing or
