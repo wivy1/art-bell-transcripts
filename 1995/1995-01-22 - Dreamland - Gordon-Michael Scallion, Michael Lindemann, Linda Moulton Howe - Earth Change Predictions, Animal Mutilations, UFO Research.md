@@ -551,7 +551,7 @@ Yes, what we're going to see is a Pinatubo itself was responsible for changing w
 
 The ones that I see occur around the world. Some of them are smoldering now. That, some defructful eruption. Others will be quiet. The kind of fallout that I see is going to cause. There'll be one particular case. There'll be three days of total darkness, pretty much globally, and then some. Some amazing. It'll be called a miracle. No one will really know what happened. But all of a sudden, the third day, the blackness will go away, and the sun will come out again.
 
-So we go through that, but I don't see it as a nuclear winter. But we do change our weather patterns. Some countries, we we end up having a dust bowl repeat itself here in the United States as a result of it, and so this this happens in ninety six ninety seven time frame is when the results of all this will happen. But we'll start to see the volcanoes here.
+So we go through that, but I don't see it as a nuclear winter. But we do change our weather patterns. Some countries, we end up having a dust bowl repeat itself here in the United States as a result of it, and so this this happens in ninety six ninety seven time frame is when the results of all this will happen. But we'll start to see the volcanoes here.
 
 The one that I've been predicting for two years to watch for to signal this beginning of this was a volcano in Mexico called Popocatépetl, and that began to be active, seriously active, and they actually evacuated about 75,000 people there in the past month. So that's getting ready to go off, and that that will signal the start of this.
 

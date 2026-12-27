@@ -1563,7 +1563,7 @@ And I've also had about 10 million emails saying people feel the sun is hotter, 
 So is helium hotter than hydrogen?
 
 [01:44:23] Art Bell:  
-I don't know. I I guess I I really don't know. That would be a question for a physicist.
+I don't know. I guess I really don't know. That would be a question for a physicist.
 
 [01:44:29] Caller 11 (Sandy):  
 Okay. So, but Sean mentioned that when the sun flares, it produces an effect on our limbic systems that causes fear. So I'm trying to understand if there is fear being brought out in the war, Pakistan, India.

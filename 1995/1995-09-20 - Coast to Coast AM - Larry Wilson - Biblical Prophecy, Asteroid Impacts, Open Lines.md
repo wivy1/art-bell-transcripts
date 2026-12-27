@@ -607,7 +607,7 @@ So
 He doesn't.
 
 [00:49:44] Caller 1 (John):  
-That's my one question. Is like if if God says you're not going to know when it's going to happen, you're pretty much saying we we should all be ready because you know when it's going to happen. That's my first question.
+That's my one question. Is like if if God says you're not going to know when it's going to happen, you're pretty much saying we should all be ready because you know when it's going to happen. That's my first question.
 
 [00:49:56] Art Bell:  
 All right. Answer it, Larry. You are saying roughly you know when it's going to happen.

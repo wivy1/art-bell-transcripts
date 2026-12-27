@@ -959,7 +959,7 @@ I know.
 You just connect with the person, and there's no logical reason why it should happen the way it did.
 
 [01:24:34] Art Bell:  
-And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
+And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
 
 [01:24:56] Walter Semkiw:  
 And and by the way, one thing I'd like to mention too is that's where the Buddhists I think have it a little wrong, where they say that to be happy you have to get rid of desire. Really, desire is what leads you along your karmic path, and falling in love with people you fall in love with people because you're supposed to fall in love with them because you're supposed to spend time with them.

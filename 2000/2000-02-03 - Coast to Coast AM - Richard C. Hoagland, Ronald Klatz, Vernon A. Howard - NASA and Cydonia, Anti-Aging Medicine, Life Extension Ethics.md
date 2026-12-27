@@ -698,7 +698,7 @@ Well, during the during the during in the fetus, it is. They're it's the early f
 Okay.
 
 [01:03:40] Ronald Klatz:  
-And what we've just found out, which is incredibly exciting, is is that you see, we thought these stem cells just disappeared as we got older, right? And they were gone. You know, after you were a fetus, or after you were a very young child, there were no more stem cells around. They did their job, and yeah, gone. And so you have the number of cells you have, and that's the end of it. You know, just like they said, they they taught us in medical school that you're born with so many brain cells, and you lose ten thousand or to a hundred thousand brain cells a day for the rest of your life until eventually you're a blithering idiot.
+And what we've just found out, which is incredibly exciting, is is that you see, we thought these stem cells just disappeared as we got older, right? And they were gone. You know, after you were a fetus, or after you were a very young child, there were no more stem cells around. They did their job, and yeah, gone. And so you have the number of cells you have, and that's the end of it. You know, just like they said, they taught us in medical school that you're born with so many brain cells, and you lose ten thousand or to a hundred thousand brain cells a day for the rest of your life until eventually you're a blithering idiot.
 
 [01:04:09] Art Bell:  
 I think I can feel mine going by the day.
