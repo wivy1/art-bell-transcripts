@@ -1579,7 +1579,7 @@ Yeah, it could wait.
 All right, thank you. I appreciate it. I mean, I, I, you know, it's kind of open to everything. But if I get going with ghost stories, I won't be able to stop it. You know what I mean?
 
 [01:50:22] Caller 17:  
-I know. Hey, you have a Kenwood eight thirty.
+I know. Hey, you have a Kenwood 830.
 
 [01:50:26] Art Bell:  
 I do.

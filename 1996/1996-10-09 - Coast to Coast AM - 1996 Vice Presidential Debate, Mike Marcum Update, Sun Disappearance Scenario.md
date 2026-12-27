@@ -2762,7 +2762,7 @@ Oh
 Yeah. And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands to get better.
 
 [02:50:00] Caller 40 (Dwight):  
-Yeah, I've got. Stupid son. I got a Kenwood four fifty at home, and then a ICOM seven hundred six here in the truck with me.
+Yeah, I've got. Stupid son. I got a Kenwood 450 at home, and then a ICOM 706 here in the truck with me.
 
 [02:50:06] Art Bell:  
 Well, I say we all go out and chant at the sun.

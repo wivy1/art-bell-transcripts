@@ -2628,7 +2628,7 @@ Yes, I am. Hi, Art.
 Hi. Where are Where are you?
 
 [02:38:12] Caller 20:  
-List in Eugene, Oregon, listening to on the mighty blowtorch KEX eleven ninety fifty thousand watts.
+List in Eugene, Oregon, listening to on the mighty blowtorch KEX 1190, 50,000 watts.
 
 [02:38:19] Art Bell:  
 Oh boy, that's a way to do a station idea. All right. So you heard HAARP, albeit somewhat weakly. There, I take it.
