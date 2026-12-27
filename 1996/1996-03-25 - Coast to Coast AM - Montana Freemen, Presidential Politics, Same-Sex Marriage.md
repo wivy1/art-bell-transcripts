@@ -2264,7 +2264,7 @@ What About them? I guess I don't understand.
 Well, I'm going with your premise here. Right. And I'm asking, what about the heterosexual couple that raises a child that turns out to kill others or do something awful? If if
 
 [02:13:20] Caller 26 (Tim):  
-I don't I don't think I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
+I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
 
 [02:13:32] Art Bell:  
 Well, all right. Listen, I've got to run. I'm sorry, but the point I think I do see. At least I saw your premise, and you just couldn't figure out a way to answer what I said. You were suggesting that the burden of proof be on those who raise a child, and I was saying, well then, okay, fine. What about the heterosexuals who raise a child that doesn't turn out well? What should happen to them? We'll be back.

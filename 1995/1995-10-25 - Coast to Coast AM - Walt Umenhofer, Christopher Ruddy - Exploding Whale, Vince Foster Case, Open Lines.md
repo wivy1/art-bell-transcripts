@@ -86,7 +86,7 @@ That's what they estimated.
 Oh well, I'm sure it was every bit of that. It looked. I saw people standing next to it, and they were dwarfed. I mean, this was big.
 
 [00:11:17] Walt Umenhofer:  
-So we were able to, fortunately, get down. They were kind of keeping people back, but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and it was just it was just awful.
+So we were able to, fortunately, get down. They were kind of keeping people back, but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and it was just awful.
 
 [00:11:39] Art Bell:  
 It was on its way.

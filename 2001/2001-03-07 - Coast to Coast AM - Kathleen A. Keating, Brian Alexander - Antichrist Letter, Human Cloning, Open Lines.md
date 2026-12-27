@@ -4307,7 +4307,7 @@ You know, you had a caller earlier who said he had been one of those people that
 But what if they proved it to you conclusively?
 
 [03:26:15] Caller 40:  
-I have my doubts that they can prove it to me. But anyway, I don't think I don't think that's going to happen. For one thing, so I wouldn't worry about it. And I guess maybe there are some Christians out there that would be very bothered by that, but I don't think they would run screaming into the streets, and the whole world, you know, our society would collapse.
+I have my doubts that they can prove it to me. But anyway, I don't think that's going to happen. For one thing, so I wouldn't worry about it. And I guess maybe there are some Christians out there that would be very bothered by that, but I don't think they would run screaming into the streets, and the whole world, you know, our society would collapse.
 
 [03:26:31] Art Bell:  
 Well, you know, you say all this, and yet if they really did prove it to you, and your faith was pierced, and all of a sudden you thought there wasn't a God, and there was only this life, and then that was it. You might react rather strangely.

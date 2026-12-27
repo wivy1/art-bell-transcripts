@@ -2560,7 +2560,7 @@ Wait, you cut out there. If Ed Dames what?
 If he's still putting out the those packages for the remote viewing, or if you can't get them?
 
 [02:55:34] Art Bell:  
-We covered that right at the beginning of the at the beginning of the hour, and they. I'm sorry,
+We covered that right at the beginning of the hour, and they. I'm sorry,
 
 [02:55:40] Caller 28:  
 I just got out of work, and I only caught the last part.

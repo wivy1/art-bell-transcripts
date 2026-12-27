@@ -2192,7 +2192,7 @@ Oh.
 And that's not in the cards for just like a land launch? It's not in the cards to do a water landing?
 
 [02:16:25] Brian Walker:  
-Oh, I don't want to do- I don't want to do a water landing.
+Oh, I don't want to do a water landing.
 
 [02:16:27] Art Bell:  
 Yeah, and if you have to do a water landing, that means you have drifted way too far.

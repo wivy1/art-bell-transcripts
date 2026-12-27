@@ -2482,7 +2482,7 @@ Yes. My name is Reuben from Delano, California.
 Yes. Hi.
 
 [02:37:26] Caller 52 (Reuben):  
-I I wanted to I wanted to say first of all that I we listened to you six hours here in out of Bakersfield.
+I wanted to say first of all that I we listened to you six hours here in out of Bakersfield.
 
 [02:37:33] Art Bell:  
 My goodness,

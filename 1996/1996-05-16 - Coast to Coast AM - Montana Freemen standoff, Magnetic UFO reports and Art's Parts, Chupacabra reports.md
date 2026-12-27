@@ -184,7 +184,7 @@ Wow. Yeah. Yeah. Well, in any case, this blood sample that they said they said t
 Well, it's very interesting, but again, sir, it's from a publication called Paranoid.
 
 [00:28:41] Caller 3 (Chris):  
-Indeed, it is. However, they they do seem to they do seem to be pretty precise with their information.
+Indeed, it is. However, they do seem to be pretty precise with their information.
 
 [00:28:47] Art Bell:  
 You know what we need? You know, hey, I've got an idea. You know what we need in America?

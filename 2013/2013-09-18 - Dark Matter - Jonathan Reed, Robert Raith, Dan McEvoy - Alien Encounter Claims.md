@@ -1930,7 +1930,7 @@ Exactly.
 Okay. And you worked with the J. Allen Hynek Group and you worked with MUFON, right?
 
 [02:34:46] Dan McEvoy:  
-Well, yes. And you know this case has put a schism between those folks. You know, there's been so much controversy. You know that they you know that they did nothing for me and was just abused and just a not you know the organizations aren't what they used to be.
+Well, yes. And you know this case has put a schism between those folks. You know, there's been so much controversy. You know that they did nothing for me and was just abused and just a not you know the organizations aren't what they used to be.
 
 [02:35:17] Art Bell:  
 I understand.

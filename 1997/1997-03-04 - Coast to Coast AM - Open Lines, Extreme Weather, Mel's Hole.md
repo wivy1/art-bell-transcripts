@@ -3018,7 +3018,7 @@ Well, there's a couple of other things that he has to get that he has to pass by
 Hard, isn't it?
 
 [02:15:02] Caller 44 (Ten):  
-It's very hard, but you know I, you know I keep positive because in this age of lots of divorce, I tell you that there's a man out there with a child too, and I would be more than willing to take another child into my house.
+It's very hard, but you know I keep positive because in this age of lots of divorce, I tell you that there's a man out there with a child too, and I would be more than willing to take another child into my house.
 
 [02:15:16] Art Bell:  
 So you could merge as a family.

@@ -1995,7 +1995,7 @@ But the thing that he absolutely nailed was the basic, basic decency and the bas
 Were you present while it was unfolded?
 
 [01:58:10] David Brin:  
-I showed up for about two days, and they treated me with minimal courtesy. They never consulted me, so they were fools in that regard. But you know, people tend to take themselves too seriously, and people tend to have too high expectations. And I, I try to be I try to be a grown-up about this. After all, you know how many people get a movie.
+I showed up for about two days, and they treated me with minimal courtesy. They never consulted me, so they were fools in that regard. But you know, people tend to take themselves too seriously, and people tend to have too high expectations. And I try to be a grown-up about this. After all, you know how many people get a movie.
 
 [01:58:33] Art Bell:  
 True. Well, I hope the money part turned out right.

@@ -954,7 +954,7 @@ Suppose I were to cut through it for a second, and I were to say that I've been 
 Okay. In what respect?
 
 [01:44:02] Art Bell:  
-That there is going to be- there is going to be something that Father Martin talked about with regard to three days and night- or three days of darkness. That there is going to be some information soon regarding a celestial body.
+That there is going to be something that Father Martin talked about with regard to three days and night- or three days of darkness. That there is going to be some information soon regarding a celestial body.
 
 [01:44:18] Richard C. Hoagland:  
 Yes.

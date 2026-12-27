@@ -344,7 +344,7 @@ I'm sorry about that.
 I don't recall you're mentioning it.
 
 [00:37:28] Ed Dames:  
-I'll I'll put the I'll put the work up. I'll have Joni Dourif put the work up on the website so people can see exactly how that hoax was perpetrated.
+I'll put the work up. I'll have Joni Dourif put the work up on the website so people can see exactly how that hoax was perpetrated.
 
 [00:37:37] Art Bell:  
 When you announce something like this, the fact that you have identified a hoax, and we're going to get to another one here in a moment, do you identify people?
@@ -2527,7 +2527,7 @@ On the other hand, the Carlos Diaz plasma ship...
 Yeah.
 
 [03:08:31] Ed Dames:  
-Is not a ship at all. It is it is a it is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
+Is not a ship at all. It is a projection from a very deep part of from a very distant part of our galaxy. It is a projection through space time. It's an opening through space time, a twisted, contorted opening that people call a vehicle, and yet it's as much a vehicle as a spotlight shining on the clouds. Is it alien induced? You bet. On the other side is a very strange set of creatures. So this is the kind of things you run into, and you have to put it into context. Each frame, each different event has its own contextual information.
 
 [03:09:05] Caller 25:  
 Well, on the next time you're on Art's show, can you get up a artistic rendition of the inside of an alien that you've remotely viewed?
@@ -2713,7 +2713,7 @@ Don't worry about the mortgage. Worry about eating,
 And don't worry about your instinct. You know, use use these training courses, specifically to research the idea of a sanctuary and those kinds of survival conditions, effective survival conditions for yourself and your family.
 
 [03:17:22] Caller 27:  
-Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement tonight.
+Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the announcement tonight.
 
 [03:17:53] Ed Dames:  
 I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and draw on about that. But there's excuses for not doing it all the time.

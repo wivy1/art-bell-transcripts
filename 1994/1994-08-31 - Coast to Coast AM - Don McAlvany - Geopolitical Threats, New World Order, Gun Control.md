@@ -452,7 +452,7 @@ We got people feel across the country -
 Don.
 
 [00:53:50] Don McAlvany:  
-We've got a lot of emotion about both those things, and these idiots are messing with both. And I think that they - I think that they are. There is an anger growing across the land. There, there is a, an incipient resistance to this that is growing. There are the militias that are popping up around the country, and the Constitution says they're constitutional. A friend of mine who's got a talk show down in Florida says that there's 50,000 people in the militias in Florida. I've not confirmed that number, but but but there, there is a - the government knows that there is this growing resistance and anger
+We've got a lot of emotion about both those things, and these idiots are messing with both. And I think that they are. There is an anger growing across the land. There, there is a, an incipient resistance to this that is growing. There are the militias that are popping up around the country, and the Constitution says they're constitutional. A friend of mine who's got a talk show down in Florida says that there's 50,000 people in the militias in Florida. I've not confirmed that number, but but but there, there is a - the government knows that there is this growing resistance and anger
 
 [00:54:24] Art Bell:  
 Right.

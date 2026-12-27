@@ -4085,7 +4085,7 @@ Carolyn is one of those people who's trying to do this to hacking.
 You mean following others' footsteps?
 
 [03:44:26] Pete Shipley:  
-And then claiming to be, and then claiming to be an original.
+And then claiming to be an original.
 
 [03:44:30] Art Bell:  
 Okay, so you-you guys think of yourselves as originals?

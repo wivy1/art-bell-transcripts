@@ -1291,7 +1291,7 @@ Hey, Art. Do you ever feel like that guy on the movie Network that you're mad as
 Yeah.
 
 [01:34:57] Caller 17 (Jim):  
-Yeah, sure. Well, you know what I'm angry about is the fact that yes, this energy crisis is real, but it's actually coming upon us like 20 or 30 years premature, and the American people and obviously your show hasn't had anybody on to say anything about what the real true problem is, and it's not the availability of crude oil, it's the it is the our ability to our ability to refine it and ship it in pipelines around our own country because our refinery systems and our pipelines are in disrepair. And there was a Saudi royal on TV just the other day that said, "Look, you know, it's not a problem with you know availability of crude. We can send you as much as you can handle, but it's the fact that you cannot refine it. So what's the use?" He said that right on national TV. We are not able to refine enough oil, which is the fault of who knows who knows who.
+Yeah, sure. Well, you know what I'm angry about is the fact that yes, this energy crisis is real, but it's actually coming upon us like 20 or 30 years premature, and the American people and obviously your show hasn't had anybody on to say anything about what the real true problem is, and it's not the availability of crude oil, it's the it is the our ability to refine it and ship it in pipelines around our own country because our refinery systems and our pipelines are in disrepair. And there was a Saudi royal on TV just the other day that said, "Look, you know, it's not a problem with you know availability of crude. We can send you as much as you can handle, but it's the fact that you cannot refine it. So what's the use?" He said that right on national TV. We are not able to refine enough oil, which is the fault of who knows who knows who.
 
 [01:35:48] Art Bell:  
 Well, nobody wants a refinery in their backyard, sir.
@@ -2073,7 +2073,7 @@ Oh, you do know where it is.
 Yes, I do.
 
 [02:08:17] Art Bell:  
-You must have a you must have a death wish. Yeah, right. Calling a talk show like this with a story like that.
+You must have a death wish. Yeah, right. Calling a talk show like this with a story like that.
 
 [02:08:23] Caller 23:  
 How do we get that out without dying? Ended up in the same problem he had.

@@ -2734,7 +2734,7 @@ Which has historically been with us. It's just been moved one planet over.
 Well,
 
 [02:37:49] Richard C. Hoagland:  
-So we had so we had a migration. So we had a California Gold Rush to Earth. That doesn't change the fundamentals. What does change the fundamentals?
+So we had a migration. So we had a California Gold Rush to Earth. That doesn't change the fundamentals. What does change the fundamentals?
 
 [02:37:57] Art Bell:  
 But it said something about Earth being created.

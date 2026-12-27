@@ -1378,7 +1378,7 @@ Yeah, Art. That was quick. I'm calling you from Reno. This is Sam. Reno, the mos
 Now, why do you feel that way? Well,
 
 [02:08:22] Caller 23 (Sam):  
-I just came home and I was, you know, looking around to have a bite to eat late at night. I mean, it's like we got one Denny's open. Unless you want to go to a truck stop or one of these casinos, it's pretty boring. I got to say that. But I, I got a, I got a theory. I wanted to run by you, and then I've got a proposal.
+I just came home and I was, you know, looking around to have a bite to eat late at night. I mean, it's like we got one Denny's open. Unless you want to go to a truck stop or one of these casinos, it's pretty boring. I got to say that. But I got a theory. I wanted to run by you, and then I've got a proposal.
 
 [02:08:38] Art Bell:  
 Why do you want to stay in a boring place?

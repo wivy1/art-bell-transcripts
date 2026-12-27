@@ -491,7 +491,7 @@ Well,
 That's too weird for me to even think about.
 
 [01:07:16] Caller 4 (Pablo):  
-I know what you're saying, and I and I agree with the I agree with the concept of how weird it is. But again, going back to the fundamental concepts of physics, and I'm by no means a physicist, as it were, but I got a pretty good feel for what's going on as a result of listening to you and your show, and George and his show, and many other shows on the radio.
+I know what you're saying, and I and I agree with the concept of how weird it is. But again, going back to the fundamental concepts of physics, and I'm by no means a physicist, as it were, but I got a pretty good feel for what's going on as a result of listening to you and your show, and George and his show, and many other shows on the radio.
 
 [01:07:39] Art Bell:  
 Yes.

@@ -674,7 +674,7 @@ Doctor, would all of us would we collectively receive a totality of benefits, or
 And tonight, you are blessed with the presence of Dr. Ronald Klatz, who's probably the world's expert in anti-aging right now, and I hope you're listening carefully to what he's saying. And of course, Dr. Vernon Howard, who's going to address the really big questions that Dr. Klatz is raising. It's really the perfect team for what we're talking about tonight. How about you? How long do you want to live? All right. Once again, as we set this up, back briefly to Dr. Klatz, Dr. So that if the rest of anti-aging and any of these areas that you've just spoken about should get lucky, in effect, and as the human genome product process goes on unraveling it, that is, it's suddenly happening faster than we thought it would. If the rest of it happens faster, then there is at least a slim chance that people of my age or younger, or even a little older, might in their lifetimes have an opportunity to begin to roll it back. Is that is that?
 
 [01:01:02] Ronald Klatz:  
-That's absolutely correct, Art. As a matter of fact, there's every reason to believe. I don't even think I don't even think you have to get very lucky. I think that you just have to be able to hang out for another 30 years or so, 35 years, in reasonably good health. And the technology is advancing at such a rapid rate. Realize that biomedical knowledge is increasing at a rate it's doubling every 3.5 years. That means that in 20 years, we're going to know 64 times more about how and why we age and how not to. In twenty three and a half years, we're going to know 128 times more.
+That's absolutely correct, Art. As a matter of fact, there's every reason to believe. I don't even think you have to get very lucky. I think that you just have to be able to hang out for another 30 years or so, 35 years, in reasonably good health. And the technology is advancing at such a rapid rate. Realize that biomedical knowledge is increasing at a rate it's doubling every 3.5 years. That means that in 20 years, we're going to know 64 times more about how and why we age and how not to. In twenty three and a half years, we're going to know 128 times more.
 
 [01:01:40] Art Bell:  
 You know, a lot of people think that doctors like yourself think of themselves as gods. Do you?
@@ -2063,7 +2063,7 @@ Yeah, I've had enough. You know, I would have a difficult time with physicians h
 With there are two different there are two different issues. Very different issues.
 
 [02:57:04] Ronald Klatz:  
-Yes, I think I would have a problem with doctors just you know taking people giving people a way out simply because they're bored. I think if if they want if they want to if they want to go, then it's time to go bungee jumping with defective bungee cords.
+Yes, I think I would have a problem with doctors just you know taking people giving people a way out simply because they're bored. I think if they want to go, then it's time to go bungee jumping with defective bungee cords.
 
 [02:57:21] Art Bell:  
 Dr. Howard, any comments on that?

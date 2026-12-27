@@ -764,7 +764,7 @@ I don't know. Honestly, I honestly have no idea. You know, when I published Fing
 Well, how many how savage for Magicians, you might as well make your prediction now.
 
 [01:42:48] Graham Hancock:  
-Well, I suspect it's going to be pretty tough, you know, and you know, so I'm having to brace myself for that. You know, I'm like anybody else. I don't want to be hated. It's nice to be it's nice to be liked. And when you know when people attack me personally, not just my work, not just what I say.
+Well, I suspect it's going to be pretty tough, you know, and you know, so I'm having to brace myself for that. You know, I'm like anybody else. I don't want to be hated. It's nice to be liked. And when you know when people attack me personally, not just my work, not just what I say.
 
 [01:43:09] Art Bell:  
 Oh, that's different.

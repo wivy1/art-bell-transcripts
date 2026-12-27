@@ -1451,7 +1451,7 @@ Well, even if this was completely a natural process, wouldn't it make sense that
 You would think so, but maybe they're afraid of the you know you can't tell what's going to happen. Like that was there all of a sudden and it was gone, and maybe there's something up there. There's a they're afraid of. And
 
 [02:25:02] Don Ecker:  
-Well, believe me, this this is not this is not unusual because, like I said, it's been documented for well over 400 years.
+Well, believe me, this is not unusual because, like I said, it's been documented for well over 400 years.
 
 [02:25:10] Caller 3 (Julia):  
 Well, Art, you know your UFO that you've seen the big triangle.

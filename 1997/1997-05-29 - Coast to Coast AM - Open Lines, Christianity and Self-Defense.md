@@ -1182,7 +1182,7 @@ She was supposed to- the defense attorneys wanted her to testify, and naturally,
 With respect to-
 
 [01:20:53] Caller 17 (Brett):  
-Because she had a lot of- she had a lot of information about who really did the bombing.
+Because she had a lot of information about who really did the bombing.
 
 [01:21:02] Art Bell:  
 Yeah. Well, so it is said. Look, I was not in the courtroom. You were not in the courtroom. Cameras were not in the courtroom. So this is a whole bunch of second guessing, as far as I'm concerned.

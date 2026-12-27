@@ -1955,7 +1955,7 @@ Absolutely, there are a lot of successful black people who came from the ghetto.
 How do I explain intelligent black people who came from the ghetto?
 
 [02:18:18] Caller 12 (Charlie):  
-I think I think there I think there are just as many intelligent black people born in the ghetto as there are white people born to rich families. Unfortunately, you have so many factors around you when you are in the ghetto, such as drugs, such as gangs. It's very difficult for an average person to break out of that.
+I think there are just as many intelligent black people born in the ghetto as there are white people born to rich families. Unfortunately, you have so many factors around you when you are in the ghetto, such as drugs, such as gangs. It's very difficult for an average person to break out of that.
 
 [02:18:36] Emmanuel McLittle:  
 Let me inform you something. But blacks by the millions are learning something that liberals haven't caught on that we're learning yet, and we're changing our minds quietly all over this country, and we see you, my friend, for what you are. And no, I'm not taking this personally. I'm talking about liberalism. I'm not talking about an individual. But you are being seen, and you're so blind that you don't know that the blacks and the Crips and the gangsters, the blacks that are in jail, we have 30 years of watching you manipulate us. We see you clearly.

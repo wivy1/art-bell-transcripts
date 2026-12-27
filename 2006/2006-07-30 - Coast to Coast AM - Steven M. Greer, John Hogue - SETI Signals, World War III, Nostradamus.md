@@ -474,7 +474,7 @@ And but if you're in Tel Aviv or any other city, then yes, it is a dangerous tim
 Yes, of course.
 
 [01:31:31] John Hogue:  
-And it doesn't mean you're right. It's not about it's not about right and wrong. It's about reaction to a situation.
+And it doesn't mean you're right. It's not about right and wrong. It's about reaction to a situation.
 
 [01:31:38] Art Bell:  
 Well, from their point of view, it's considered, I suppose, self-defense.

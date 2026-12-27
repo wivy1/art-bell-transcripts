@@ -423,7 +423,7 @@ Yeah, I actually mentioned some people that have touched my life that were preac
 There's a lot of that. There's especially a lot of it in the Republican Party.
 
 [00:47:47] Art Bell:  
-There's a lot of it in humanity. So you got you got to you got to turn everything into the Republicans or Democrats or whatever. If there's so much of it in the Republican Party, sir, then why are so many Democrats converting to become Republicans?
+There's a lot of it in humanity. So you got to turn everything into the Republicans or Democrats or whatever. If there's so much of it in the Republican Party, sir, then why are so many Democrats converting to become Republicans?
 
 [00:48:01] Caller 7:  
 Oh, that-that is one of the best things that's ever happened to the Democratic Party. Is these-

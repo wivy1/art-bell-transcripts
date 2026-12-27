@@ -2434,7 +2434,7 @@ It is back in a way. I mean, we're not going to have the ICBMs flying against Ne
 Well, and also the difference is that in those days, as you point out, wrong as we thought they were, they were rational and not suicidal in the Soviet Union, and that carried us through. But now we've got again. Let me come back to it. People like Saddam Hussein, and we all know the UN inspectors were kicked out, so they could, as quickly as possible, build biological and nuclear weapons to kill us, Harvey. That's going on in Iraq right now. We all know damn well it's going on. Yeah,
 
 [02:26:29] Harvey Wasserman:  
-And I don't know what I don't know what we can do about it, frankly. And you know, I don't think that you know, in a situation like this, getting Saddam Hussein, what does it mean? There's going to be somebody else. I mean, it's a very, very difficult situation.
+And I don't know what we can do about it, frankly. And you know, I don't think that you know, in a situation like this, getting Saddam Hussein, what does it mean? There's going to be somebody else. I mean, it's a very, very difficult situation.
 
 [02:26:41] Art Bell:  
 Yeah, I know. But you get down, Harvey, you get down to the point where it's like, do we absorb everything?

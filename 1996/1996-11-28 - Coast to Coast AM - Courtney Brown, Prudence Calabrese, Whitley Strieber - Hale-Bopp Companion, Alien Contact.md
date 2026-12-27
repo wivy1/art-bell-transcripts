@@ -1578,7 +1578,7 @@ Well, I think I'll cross that bridge when I come to it. My inclination would be 
 I agree.
 
 [02:12:28] Whitley Strieber:  
-I don't think that I don't think that we have a right to hide this from the public. And if he needs to get his ducks in a row, that's fine. But at the same time, this is arguably the single most important piece of information, an event in human history, and it's time to quit playing games with it, and for the intelligence community to quit playing these silly, childish games of keeping it secret.
+I don't think that we have a right to hide this from the public. And if he needs to get his ducks in a row, that's fine. But at the same time, this is arguably the single most important piece of information, an event in human history, and it's time to quit playing games with it, and for the intelligence community to quit playing these silly, childish games of keeping it secret.
 
 [02:12:58] Art Bell:  
 Any doubt in your mind, but that the government is well aware of this object.

@@ -671,7 +671,7 @@ That's right, and there's going to be super droughts now, very, very quickly, an
 On the stand. Probably can't get it yet. It's really not supposed to be out until December fourteenth, but that is what we wrote about it. Well,
 
 [00:56:53] Edward A. Dames:  
-That happens to be that happens to be something that is that is that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
+That happens to be something that is that is that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
 
 [00:57:07] Art Bell:  
 How far is it going to go in terms of human survival? In other words, how many of us are going to make it through to the other side? Is there any way to know that? There is,

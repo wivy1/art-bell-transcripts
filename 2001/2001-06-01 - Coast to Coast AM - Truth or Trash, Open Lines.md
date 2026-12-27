@@ -3961,7 +3961,7 @@ Pulled into a McDonald's and ordered some chicken McNuggets.
 Yeah,
 
 [02:36:02] Caller 83:  
-And while she was waiting for her order, somehow she got thrown out of the car. The car started up, went in, went into gear, and drove across the highway with the chihuahua in the car, and came right into the drove right into the right into the lane for the where you make your orders in the taco place. And when they opened the door, there was the chihuahua with his hands on the wheel, with his paws on the wheel.
+And while she was waiting for her order, somehow she got thrown out of the car. The car started up, went in, went into gear, and drove across the highway with the chihuahua in the car, and came right into the drove right into the lane for the where you make your orders in the taco place. And when they opened the door, there was the chihuahua with his hands on the wheel, with his paws on the wheel.
 
 [02:36:44] Art Bell:  
 Yeah, you lied like a rug. No, there's no way.

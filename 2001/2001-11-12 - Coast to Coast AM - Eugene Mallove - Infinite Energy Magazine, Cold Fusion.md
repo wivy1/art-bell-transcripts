@@ -2520,7 +2520,7 @@ Yes, that's what he's got.
 Right. Well, when it's colder, I suppose you get slight reduction in the total volume occupied by the liquid. So therefore, you can by the a liquid of a given mass. So therefore, you can put in more of that liquid. It's denser, and therefore you have more mass in your tank.
 
 [03:49:49] George Noory:  
-Yeah, because I don't think I don't think his whole tank weighs more once he weighs it once and then weighs it again. I think what you're saying is absolutely true. I think if he took some of it out, it would compress a little bit more if it got colder. You put more in to even it out.
+Yeah, because I don't think his whole tank weighs more once he weighs it once and then weighs it again. I think what you're saying is absolutely true. I think if he took some of it out, it would compress a little bit more if it got colder. You put more in to even it out.
 
 [03:50:05] Eugene Mallove:  
 All if it if the truck weighs more on some weighing scale, if that's what the effect is, I didn't know. I wouldn't have imagined it would be that measurable, but I would assume that the fuel is just denser at that cold temperature. Therefore, there's more mass or weight, as we say, with the pull of gravity. So, therefore, I can imagine a tanker truck having more actual gasoline in it by mass in colder weather. But I don't.

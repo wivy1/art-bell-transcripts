@@ -1005,7 +1005,7 @@ Oh, he's been dead for 12 years.
 I mean, but up until then?
 
 [00:56:54] Caller 2:  
-He didn't. After he seen his father had been his father had been dead for five years.
+He didn't. After he seen his father had been dead for five years.
 
 [00:57:00] Bruce Goldberg:  
 Yeah?

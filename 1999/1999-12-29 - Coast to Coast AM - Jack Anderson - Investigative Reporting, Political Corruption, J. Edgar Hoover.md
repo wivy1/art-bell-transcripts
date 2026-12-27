@@ -1017,7 +1017,7 @@ And he was. He was not. He's been portrayed by the political elite here in Washi
 Yeah, I know.
 
 [01:36:09] Jack Anderson:  
-He was bright. He had a good story. He had. I saw him frequently, and I never ever found him to be lacking in brains. He had brains. He was he was on the he was on the bridge. He was running the ship of state. He didn't pay as much attention, maybe as he should, to what was going on in the engine room. But he was improvement over Jimmy Carter, who spent four years in the engine room tinkering with the water pump. He was never on the bridge.
+He was bright. He had a good story. He had. I saw him frequently, and I never ever found him to be lacking in brains. He had brains. He was on the bridge. He was running the ship of state. He didn't pay as much attention, maybe as he should, to what was going on in the engine room. But he was improvement over Jimmy Carter, who spent four years in the engine room tinkering with the water pump. He was never on the bridge.
 
 [01:36:46] Art Bell:  
 I know details. Details. He immersed himself in details.

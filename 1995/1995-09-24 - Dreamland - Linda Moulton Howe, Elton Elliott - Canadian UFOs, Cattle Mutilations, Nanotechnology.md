@@ -377,7 +377,7 @@ Uh huh. Yes, indeed. All right. Thank you very much for the call. And again, bec
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
-Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they first hear about this technology. So therefore, once you get accustomed to the notion of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
+Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they first hear about this technology. So therefore, once you get accustomed to the notion of shall we say operating from a program, for instance, you can for instance you could take and let's talk about a house. All right. Our houses today are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
 
 [00:28:49] Art Bell:  
 Wow, that's incredible. In other words, well, all right. Let me try to understand.
@@ -395,7 +395,7 @@ We we have we have something we're going to have to come up with a new term. It'
 You're stretching my mind. Another in other words, let's say with a brick. In other words, how does the brick? Okay. How is the brick programmed or different from a normal brick in its ability to let air through?
 
 [00:29:53] Elton Elliott:  
-The brick would the brick would be the brick would be designed with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control this by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
+The brick would be designed with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control this by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
 
 [00:30:32] Art Bell:  
 Oh my, Elton, how far away from such technology do you think we might be?
@@ -845,7 +845,7 @@ You're right where you should be. Talk 102.
 First, win the battle for understanding. In other words, if we get to the technology before we win the battle for honesty and morality, we're dead meat.
 
 [01:04:11] Elton Elliott:  
-Well, boy, I tell you something. This is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the early '70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that the way that we begin the way that we begin thinking about moral issues is to begin thinking about them.
+Well, boy, I tell you something. This is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the early '70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that we begin thinking about moral issues is to begin thinking about them.
 
 [01:04:48] Art Bell:  
 All right. Well, I'm thinking about one right now, and I want to repeat it. It was earlier in the program. You said we now have or are about to have a computer that computes at a trillion decisions per second.
@@ -1264,7 +1264,7 @@ I'm sorry about that.
 All right. No, you know the point is, and here's the hard question. You said you wouldn't be afraid of these. Let's say they hooked me up, and they in effect uploaded or downloaded all of the information in my brain. What would the question is? Hold on for the question. On the other end, in this nanotechnological device, what would they have? Would they have me? Would they have my soul? Would they have? What would they have?
 
 [01:33:28] Elton Elliott:  
-Hey, let's say let's say that let's say that you're out at the beach, and you take a picture of a particularly spectacular sunset.
+Hey, let's say that you're out at the beach, and you take a picture of a particularly spectacular sunset.
 
 [01:33:35] Art Bell:  
 Yeah.

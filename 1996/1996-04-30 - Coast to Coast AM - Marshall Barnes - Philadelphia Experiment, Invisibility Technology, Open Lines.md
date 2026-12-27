@@ -262,7 +262,7 @@ We found a replica of that. We videotaped it, and while the camera was running, 
 So the answer is, it is possible.
 
 [00:25:54] Marshall Barnes:  
-Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, it's like you know, the only thing we don't know right now is the how intense the how intense the electromagnetic field had to be, what kind of rotation, all that kind of stuff, all the things in terms of like a target, a goal, a methodology, and how to get there. We have all that information right now. All that's taken care of. We just this is a specific detail that needs to be worked out. And when you get that far, that means you're not dealing with science fiction anymore. I mean, you're
+Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, it's like you know, the only thing we don't know right now is the how intense the electromagnetic field had to be, what kind of rotation, all that kind of stuff, all the things in terms of like a target, a goal, a methodology, and how to get there. We have all that information right now. All that's taken care of. We just this is a specific detail that needs to be worked out. And when you get that far, that means you're not dealing with science fiction anymore. I mean, you're
 
 [00:26:24] Art Bell:  
 Well, sure.
@@ -2017,7 +2017,7 @@ I'm sure you're familiar with advertising and how how absolutely powerful that c
 But the American people surely can read. It says right here, I've got one right here. Surgeon General's warning: Quitting smoking now greatly reduces serious risks to your health. I mean, it's not like they don't know what's
 
 [02:05:10] Caller 26 (Charlie Liberal):  
-Yeah, but when you start, when you start manipulating nicotine when you start some of the commercials aimed at teenagers. Yeah, I don't think I don't think it's enough just to put something on your package, and I really think the oil companies have gone overboard. Basically, what they want to do is maintain their high profits, and they don't give a damn about because they could eat some of that. They could eat some of that.
+Yeah, but when you start, when you start manipulating nicotine when you start some of the commercials aimed at teenagers. Yeah, I don't think it's enough just to put something on your package, and I really think the oil companies have gone overboard. Basically, what they want to do is maintain their high profits, and they don't give a damn about because they could eat some of that. They could eat some of that.
 
 [02:05:31] Art Bell:  
 Aren't you? Aren't you jumping the gun a little bit? Why should they have to eat anything? You don't know whether whether these prices are market driven or whether there's.
@@ -3553,7 +3553,7 @@ The rest of the story. That's right. All right, thank you very much. All right,
 Thanks.
 
 [03:05:29] Art Bell:  
-Take care. Yeah, sure. I mean, people feel it. This is not this is not something that is lightly felt nor trivial. It's something that a lot of Americans know about, particularly the Americans who have been around for a while, and frankly, some of them that haven't been around for a while, they can all feel it. It's non-trivial. You know, I'm surprised that more people right now are not writing about it. The declining state of civility and civilization. Events quickening at a pace. You know, I, I got actually had a piece of email from a priest yesterday who's writing a document, writing about the quickening, and asked me as best I could to explain it. It's not easy. I just can't, on a moment's notice, lay down everything that adds up to what it is that I feel is going on. I just know it, so I feel it, just like that last caller, just like so many other people. They know what I'm talking about. Everybody except Elizabeth, I guess, who says it's all false. Back to it, we go west of the Rockies. You're on the air. Hello.
+Take care. Yeah, sure. I mean, people feel it. This is not something that is lightly felt nor trivial. It's something that a lot of Americans know about, particularly the Americans who have been around for a while, and frankly, some of them that haven't been around for a while, they can all feel it. It's non-trivial. You know, I'm surprised that more people right now are not writing about it. The declining state of civility and civilization. Events quickening at a pace. You know, I, I got actually had a piece of email from a priest yesterday who's writing a document, writing about the quickening, and asked me as best I could to explain it. It's not easy. I just can't, on a moment's notice, lay down everything that adds up to what it is that I feel is going on. I just know it, so I feel it, just like that last caller, just like so many other people. They know what I'm talking about. Everybody except Elizabeth, I guess, who says it's all false. Back to it, we go west of the Rockies. You're on the air. Hello.
 
 [03:07:03] Caller 50 (Jill):  
 Hi, Art. This is Jill calling from Portland.

@@ -1537,7 +1537,7 @@ Yeah, NASA. NASA was going to have some town meeting type things with people, so
 Oh yeah, sounds like a cover story to me.
 
 [01:23:55] Caller 23:  
-Well, no, it it was on it was on the radio, and it didn't sound far fetched at all. It just
+Well, no, it was on the radio, and it didn't sound far fetched at all. It just
 
 [01:23:59] Art Bell:  
 Sounded like oh, but what if NASA? Yeah, but sir, what if what, sir? What if NASA actually knows they're coming down this weekend in Montana?

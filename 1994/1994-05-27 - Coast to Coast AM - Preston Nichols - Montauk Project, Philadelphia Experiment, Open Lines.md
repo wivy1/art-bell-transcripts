@@ -3489,7 +3489,7 @@ Evil. There are some evil, crazy people out there who you would not want to be p
 You're correct. You're correct, Charlie. I'm the same that there are some evil, crazy people, and if you look in the mirror, you will see one of them.
 
 [02:47:15] Caller 38 (Charlie, Big C):  
-Well, no, I think here's what's going to happen in the next 20 years. Because I don't think I don't think right now it'd be possible to confiscate guns.
+Well, no, I think here's what's going to happen in the next 20 years. Because I don't think right now it'd be possible to confiscate guns.
 
 But I think in the next 20 years, because I, the way we're going to go about this, and I think this is the best way to do it, is that it's kind of like a landing on a beach. You first have to bombard, and after you bombard, then you can invade. And I think you guys are going to be in the next 20 years. You guys, the gun nuts like yourself, are going to be turned basically into pariahs in this country.
 

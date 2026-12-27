@@ -496,7 +496,7 @@ All of a sudden, a gentleman in gray appeared in a tattered, you know, tattered 
 Right,
 
 [00:38:19] Caller 9 (Chris):  
-With bayonet in hand, he ran up on the gentleman in blue and started sticking him. My God! Over and over, repeatedly gutting this gentleman with the bayonet. And when I say gutting, I mean intestines hanging off the end of the bayonet, kind of guy. It was quite nasty. And then, after a few moments of a few moments of that sticking him, and she's forgive the term, freaking out, understandably, poof, vanish.
+With bayonet in hand, he ran up on the gentleman in blue and started sticking him. My God! Over and over, repeatedly gutting this gentleman with the bayonet. And when I say gutting, I mean intestines hanging off the end of the bayonet, kind of guy. It was quite nasty. And then, after a few moments of that sticking him, and she's forgive the term, freaking out, understandably, poof, vanish.
 
 [00:38:49] Art Bell:  
 So it's like you. It's kind of like you had a North-South battle of manifest right in front of you on all apparently. You, I guess you would guess over a woman.

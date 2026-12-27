@@ -1333,7 +1333,7 @@ So in his own language, his name is sort of like I am. I am the one that is, or 
 Well, you obviously you think a lot of him, but he doesn't think a lot of you. Why? Why is that?
 
 [01:31:25] Caller 9 (Mike):  
-I couldn't tell you exactly. I think I'm a pretty good guy. All I know is all I know is that he's going to be able to stand up and go, hey guys, look, I've got an answer for you, and it's going to be a good answer. It's going to be a smart, sensible answer.
+I couldn't tell you exactly. I think I'm a pretty good guy. All I know is that he's going to be able to stand up and go, hey guys, look, I've got an answer for you, and it's going to be a good answer. It's going to be a smart, sensible answer.
 
 [01:31:45] Art Bell:  
 It's going to seem logical.

@@ -1544,7 +1544,7 @@ Our first time to talk with you. Always a pleasure to listen to you, Mister Spar
 Okay.
 
 [03:14:23] Jim Sparks:  
-Well, those are two big ones, and they're good ones. Being pessimistic about them is absolutely a right to feel that way and think that way. And I'm with you that way. As far as that is concerned, that's what I. That's I don't I don't want to I don't want to be a self self proclaimed mouthpiece or spokesman for this thing, but it's turning out that the roads seem to be leading that direction. Yes, I do have information. Yes, I do have data. Yes, I do have plans. Yes, I do have their ideas, and this evening, it looks like I'm not going to be able to get that across to you. But yes, there are plans for the average person.
+Well, those are two big ones, and they're good ones. Being pessimistic about them is absolutely a right to feel that way and think that way. And I'm with you that way. As far as that is concerned, that's what I. That's I don't want to be a self self proclaimed mouthpiece or spokesman for this thing, but it's turning out that the roads seem to be leading that direction. Yes, I do have information. Yes, I do have data. Yes, I do have plans. Yes, I do have their ideas, and this evening, it looks like I'm not going to be able to get that across to you. But yes, there are plans for the average person.
 
 [03:15:09] Art Bell:  
 All right. So you're aware of technology. You know you have some of their technology.

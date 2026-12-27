@@ -1138,7 +1138,7 @@ A place, you know, where all of the merchants of the earth came and had all thes
 Michael, how do you view AIDS?
 
 [01:44:07] Michael H. Brown:  
-I, I find it - I find it peculiar that, you know, that it strikes the way it does. There's always plagues that take innocence with them. I'd be a liar if I told you it didn't have some of the earmarks of a classical plague. Of a - but, you know, I know that that raises tremendous ire with people, and yet it seems kind of site-specific.
+I find it peculiar that, you know, that it strikes the way it does. There's always plagues that take innocence with them. I'd be a liar if I told you it didn't have some of the earmarks of a classical plague. Of a - but, you know, I know that that raises tremendous ire with people, and yet it seems kind of site-specific.
 
 [01:44:35] Art Bell:  
 It does, but as you mentioned, of course, it takes with it innocence -

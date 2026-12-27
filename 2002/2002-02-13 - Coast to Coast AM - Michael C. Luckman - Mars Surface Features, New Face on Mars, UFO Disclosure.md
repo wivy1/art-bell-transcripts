@@ -1054,7 +1054,7 @@ Absolutely.
 Now, what was it about Mr. Falwell and Moral Majority that drove?
 
 [01:11:13] Michael C. Luckman:  
-I don't want to get- I don't want to get into particulars. I mean, it you know, it kind of you know, I think it kind of speaks for itself to anyone who was.
+I don't want to get into particulars. I mean, it you know, it kind of you know, I think it kind of speaks for itself to anyone who was.
 
 [01:11:21] Art Bell:  
 So then you have clashed. You have clashed, I take it, with the religious right.
@@ -1797,7 +1797,7 @@ Well, I don't know. I don't want to put words in his mouth. I, you know, but he.
 I'm trying to second guess a jury. If they stay out for a long time, it means one thing. Or yeah, if they come back quick, it means something else.
 
 [01:59:09] Michael C. Luckman:  
-Yeah, no. But my strong feeling is that this is going to be that this is going to be it. That this is going to- that we're going to know in a short time what the face means, and that it's real, that the original Cydonia face is real, and consequently, by extension, that some of these other unique features such as these giant pyramids- not only, well, the five-sided pyramid in Cydonia, the giant pyramids twice as tall as what the World Trade Center was in the Elysium section, and, of course, now in Syrtis Major, this face, or this double face-
+Yeah, no. But my strong feeling is that this is going to be it. That this is going to- that we're going to know in a short time what the face means, and that it's real, that the original Cydonia face is real, and consequently, by extension, that some of these other unique features such as these giant pyramids- not only, well, the five-sided pyramid in Cydonia, the giant pyramids twice as tall as what the World Trade Center was in the Elysium section, and, of course, now in Syrtis Major, this face, or this double face-
 
 [01:59:51] Art Bell:  
 Or this double face. Yes, the implications of this are so staggering for everything that we've believed about ourselves.

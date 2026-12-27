@@ -1684,7 +1684,7 @@ A Clinton Gingrich?
 Yeah.
 
 [02:11:26] Caller 30 (Charles):  
-No, Gingrich. The difference is that Gingrich has no Gingrich sells himself. I mean, basically is a prostitute for the communications, you know. So it doesn't doesn't do anything for doesn't do anything for me at all. Anyway, as far as this jerk, this Pope guy, whoever the whoever you're reading about here, you know, I really get sick.
+No, Gingrich. The difference is that Gingrich has no Gingrich sells himself. I mean, basically is a prostitute for the communications, you know. So it doesn't do anything for me at all. Anyway, as far as this jerk, this Pope guy, whoever the whoever you're reading about here, you know, I really get sick.
 
 [02:11:47] Art Bell:  
 Oh, you shouldn't call the Pope a jerk.

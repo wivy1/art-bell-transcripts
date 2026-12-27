@@ -1042,7 +1042,7 @@ Okay, well until or put into an artificial womb, but that's again science fictio
 Right.
 
 [01:23:38] Ronald Klatz:  
-Well, we can do everything that I've talked about in a laboratory in glassware without ever touching a without ever touching a woman, without ever touching a human being, without ever touching you know anything else. All you have to do is take a you know in a in vitro, and it's done every day of the week. By the way, in vitro fertilization labs. I mean, all these people who want to have babies, who want artificial insemination, or want to have some sort of you know chemically enhanced fertilization.
+Well, we can do everything that I've talked about in a laboratory in glassware without ever touching a woman, without ever touching a human being, without ever touching you know anything else. All you have to do is take a you know in a in vitro, and it's done every day of the week. By the way, in vitro fertilization labs. I mean, all these people who want to have babies, who want artificial insemination, or want to have some sort of you know chemically enhanced fertilization.
 
 [01:24:08] Art Bell:  
 Yes.

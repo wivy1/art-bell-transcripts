@@ -279,7 +279,7 @@ Well, all I can tell you is what Adrain told me about this. His case is kind of 
 That's us.
 
 [00:35:07] Sean David Morton:  
-That's us. All right. That that makes these that makes these beings you know literally physically ill. So it's very difficult for them to be around.
+That's us. All right. That makes these beings you know literally physically ill. So it's very difficult for them to be around.
 
 [00:35:12] Art Bell:  
 They are so ascended that they to be around our base selves,

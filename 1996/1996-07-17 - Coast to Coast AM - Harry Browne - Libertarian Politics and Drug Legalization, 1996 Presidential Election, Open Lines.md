@@ -1731,7 +1731,7 @@ I understand.
 I've been able to kind of.
 
 [03:19:48] Art Bell:  
-Well, the answer is that's that's one of the that's one of the reasons.
+Well, the answer is that's one of the reasons.
 
 [03:19:51] Caller 20:  
 Well, I mean, well, yeah, that's one of the reasons. But then it's also the fact that they want to jack up the price so much. You know, I went to a local hospital that was state run. Had a lot of work done, a lot of reconstruction type work. expensive type work done.
