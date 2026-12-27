@@ -596,10 +596,34 @@ Yeah.
 You know, and then they tend to get out of hand. Some of them with the big amplifiers and the fact that there was no licensing of it really made it sort of a renegade service of you know the FCC. It's been a thorn in the side of the Federal Communications Commission for years and years.
 
 [00:59:50] Art Bell:  
-Yeah, we're pretty tightly regulated as amateur operators, but CB is not particularly. I mean, there are rules, but they I've heard they have these shootouts, Bonnie, where Bonnie Crystal.
+Yeah, we're pretty tightly regulated as amateur operators, but CB is not particularly. I mean, there are rules, but they- I've heard they have these shootouts, Bonnie, where they have people who have their amplifier on a trailer behind their vehicle running thousands of watts.
 
-[01:00:45] Bonnie Crystal:  
-People come from all around and get together in a parking lot or in a vacant area of a farm.
+[01:00:09] Bonnie Crystal:  
+Sure, 10,000 watts, and-
+
+[01:00:10] Art Bell:  
+10,000 watts!
+
+[01:00:11] Bonnie Crystal:  
+So much so that the antennas that are on their vehicles have coronal discharges coming from the tops of the antennas.
+
+[01:00:19] Art Bell:  
+You mean like they're glowing?
+
+[01:00:21] Bonnie Crystal:  
+Glowing balls of plasma, ionized gas, glowing purple and fuchsia-colored. And it's really amazing. You can actually hear their voice modulating the air like a flame loudspeaker.
+
+[01:00:36] Art Bell:  
+Is that right? And they-
+
+[01:00:37] Bonnie Crystal:  
+That's some power.
+
+[01:00:38] Art Bell:  
+And they demonstrate these in these, what, shootouts to see who's loudest?
+
+[01:00:42] Bonnie Crystal:  
+Yes, they have big shootouts, and, you know, it's- people come from all around and get together in a parking lot or in a vacant area of a farm.
 
 [01:00:51] Art Bell:  
 Yeah, why wouldn't the FCC come to these? You know, come visit one of these shootouts. I mean, these people are only running.
