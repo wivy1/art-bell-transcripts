@@ -2884,7 +2884,7 @@ Hi, Sean. KOH up here in Reno. I believe on the southern border of North Korea, 
 Yes.
 
 [03:24:01] Caller 32:  
-That if that dam ever blew, it would wipe out hundreds of square miles, maybe a piece ten by fifty.
+That if that dam ever blew, it would wipe out hundreds of square miles, maybe a piece 10 by 50.
 
 [03:24:07] Sean David Morton:  
 Yes.

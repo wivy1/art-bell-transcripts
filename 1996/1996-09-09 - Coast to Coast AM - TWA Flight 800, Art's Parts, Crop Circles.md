@@ -1072,10 +1072,10 @@ I really have a cool pair of binoculars. That's the next best thing. I mean, the
 What are the power?
 
 [01:10:22] Art Bell:  
-I think they're eight by forty.
+I think they're 8 by 40.
 
 [01:10:24] Caller 13 (Steve):  
-I got a pair of sixteen by seventy Fujinons.
+I got a pair of 16 by 70 Fujinons.
 
 [01:10:27] Art Bell:  
 Well,
@@ -1134,7 +1134,7 @@ Perfect, huh?
 A perfect S. And I ordered two frames from Apollo eight, one from Apollo ten, and two from Apollo fourteen. And I'm sending these negatives down to Texas to a really good lab. And I'm having about twenty eight by tens blown up of these. Really, I got some of this stuff from you know Steckling's book.
 
 [01:11:51] Art Bell:  
-Well, I'll tell you what, Steve. Again, if you get an eight by ten, fire it off to me, and I'll scan it, get it up to the website.
+Well, I'll tell you what, Steve. Again, if you get an 8 by 10, fire it off to me, and I'll scan it, get it up to the website.
 
 [01:11:58] Caller 13 (Steve):  
 Well, this crater, this S crater, is going to be as big as a fifty-cent piece, and it's a sixteenth of an inch on the actual print.

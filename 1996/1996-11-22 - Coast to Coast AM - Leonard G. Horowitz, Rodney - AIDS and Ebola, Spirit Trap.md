@@ -1720,7 +1720,7 @@ So what we came up with was the casing to a drop light, like what you'd use to w
 Sure.
 
 [02:01:34] Rodney:  
-Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the one wall of the room. The room is twelve by fourteen. The platform we have built is 5 foot by 4 foot, and that's where everything's trapped, right there. Actually, I mean.
+Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the one wall of the room. The room is 12 by 14. The platform we have built is 5 foot by 4 foot, and that's where everything's trapped, right there. Actually, I mean.
 
 [02:01:55] Art Bell:  
 So it's a relatively small area where you trap it,

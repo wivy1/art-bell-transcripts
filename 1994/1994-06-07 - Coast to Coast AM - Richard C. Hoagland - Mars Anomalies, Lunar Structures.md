@@ -1945,7 +1945,7 @@ Well, did you know, by the way, and here's a cute little thing, that Arthur's or
 Of course.
 
 [01:41:04] Richard C. Hoagland:  
-With the geometry, the one by four by nine ratio.
+With the geometry, the 1 by 4 by 9 ratio.
 
 [01:41:08] Art Bell:  
 Yes, sir, I do.

@@ -1971,7 +1971,7 @@ And you say our government says we don't have one?
 Well, they don't admit it.
 
 [01:41:22] Caller 30:  
-Well, my son worked on that, and I also have a book right here, a Canadian Forces CP 140 Aurora, and it's nine by thirteen, and it has 30-some pages of all the things in it. You believe that?
+Well, my son worked on that, and I also have a book right here, a Canadian Forces CP 140 Aurora, and it's 9 by 13, and it has 30-some pages of all the things in it. You believe that?
 
 [01:41:42] Art Bell:  
 Ah, well, I mean, I believe you have it. Now, who can know if it's genuine?

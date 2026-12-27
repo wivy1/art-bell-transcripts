@@ -3463,7 +3463,7 @@ A bear. And I got to looking around the canned goods and stuff, and he'd been in
 Ah, you shot the bear.
 
 [02:23:09] Caller 92 (Jake):  
-You get into a you know a little eight by twelve sheep camp and see what you do with a bear. You know the only way out between you and the door.
+You get into a you know a little 8 by 12 sheep camp and see what you do with a bear. You know the only way out between you and the door.
 
 [02:23:18] Art Bell:  
 And you poked him with a gun, and he broke wi- Oh, man.
