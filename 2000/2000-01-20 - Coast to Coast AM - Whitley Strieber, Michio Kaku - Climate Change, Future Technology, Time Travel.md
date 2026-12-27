@@ -397,7 +397,7 @@ The point here is that Silicon cannot sustain these fantastic advances beyond ab
 So you don't think that you don't think Silicon Valley will become Molecule Valley? That'll be somewhere else.
 
 [00:31:22] Michio Kaku:  
-If they can make the transition, any nation that sees this transition could grab the leadership of computing power away from Silicon Valley, and they could be the next great powerhouse of the future. Computing in the future will be done at the molecular level, and we already have DNA computers. The first one was built at Princeton about three four years ago, and we're now beginning to create the first molecular transistor. That was done by Hewlett Packard just a few months ago.
+If they can make the transition, any nation that sees this transition could grab the leadership of computing power away from Silicon Valley, and they could be the next great powerhouse of the future. Computing in the future will be done at the molecular level, and we already have DNA computers. The first one was built at Princeton about three four years ago, and we're now beginning to create the first molecular transistor. That was done by Hewlett-Packard just a few months ago.
 
 [00:31:50] Art Bell:  
 Well, do you think that we can develop all this technology? Obviously, the brain power is coming from here, and keep it and market it, or will the Chinese take it and market it and do us in like the Japanese did for a time?
