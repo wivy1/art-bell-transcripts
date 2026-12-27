@@ -346,7 +346,7 @@ He was just happy to receive a little bit of the reward. Reward for being a good
 All right. Well, actually, this is a very, very good truth or trash story, Vinnie. Hold on a second. We'll find out what the audience thinks. Now I don't want to color anybody's response out there, but how many of you buy what you just heard? East of the Rockies, you're on the air. Vinnie's money story: truth or trash?
 
 [00:28:43] Caller 7:  
-Well, art, I mean, trash.
+Well, Art, I mean, trash.
 
 [00:28:46] Art Bell:  
 Trash, huh?
@@ -1172,7 +1172,7 @@ Trash. I'm sorry about that. I want to be.
 We call it trash
 
 [00:55:10] Caller 26:  
-Crap, if you. It's Trash art, no doubt.
+Crap, if you. It's Trash, Art, no doubt.
 
 [00:55:12] Art Bell:  
 All right. Well, all right. Well, don't say nobody does it. Listen, I live near Las Vegas. Things like this do happen. West of the Rockies, you're on the air. What do you think of Rogers' incredible rags to riches story?
