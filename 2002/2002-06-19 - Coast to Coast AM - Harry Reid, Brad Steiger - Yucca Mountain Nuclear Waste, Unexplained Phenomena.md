@@ -866,7 +866,7 @@ It's a great entrance. Yes, in Dresbach, Minnesota, just not too far from where 
 Metal frying pans.
 
 [01:13:31] Brad Steiger:  
-Yeah, yeah, and in some of these mounds, art they have found metal implements, eating implements, knives, forks, and so forth. Now that just again doesn't fly into what we know of the Native American tribes people.
+Yeah, yeah, and in some of these mounds, Art, they have found metal implements, eating implements, knives, forks, and so forth. Now that just again doesn't fly into what we know of the Native American tribes people.
 
 [01:13:47] Art Bell:  
 Oh no!

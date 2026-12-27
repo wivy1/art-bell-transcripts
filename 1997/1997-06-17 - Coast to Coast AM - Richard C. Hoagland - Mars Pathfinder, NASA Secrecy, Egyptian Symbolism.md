@@ -422,7 +422,7 @@ The moon is quarter million miles away, and the shuttle is 200 miles up.
 Right.
 
 [00:38:09] Richard C. Hoagland:  
-Well, this object, the one I just described, in that position should leave the field of view, art camera left. It should accelerate. It should move faster because it's going in a lower orbit, and it should drift out of sight to the bottom left of your screen. Instead, it stops dead, hovers for a while, and then moves opposite toward the right side of the screen at a diagonal, parallel to the airglow of the Earth. And that, of course, in terms of any orbital mechanics, is simply out of the question.
+Well, this object, the one I just described, in that position should leave the field of view, Art, camera left. It should accelerate. It should move faster because it's going in a lower orbit, and it should drift out of sight to the bottom left of your screen. Instead, it stops dead, hovers for a while, and then moves opposite toward the right side of the screen at a diagonal, parallel to the airglow of the Earth. And that, of course, in terms of any orbital mechanics, is simply out of the question.
 
 [00:38:44] Art Bell:  
 Sure.
