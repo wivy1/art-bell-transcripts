@@ -573,7 +573,7 @@ I have a question that kind of relates from a topic that one of our guests had d
 The Native American who was on my program, who spoke a great deal, by the way, about weather modification, who had himself a massive heart attack and died.
 
 [01:30:27] Caller 2 (Craig):  
-Yes, sir. Speaking that, what I'm referring to is that Speaking Wind had mentioned that there would be amount of great depression, which would be caused by possibly correct me if I'm wrong, Art, by the alignment of planets, and it leads into my question, which is this: Kevin, do you have a take on our nation's young people and the hopelessness, which I believe would be led to by depression in this day and age that they do feel, and because of these feelings of hopelessness, the terrible acts that they do act out upon at times because of these feelings.
+Yes, sir. Speaking that, what I'm referring to is that Speaking Wind had mentioned that there would be amount of great depression, which would be caused by possibly correct me if I'm wrong, Art, by the alignment of planets, and it leads into my question, which is this: Kevin, do you have a take on our nation's young people and the hopelessness, which I believe would be led to by depression in this day and age that they do feel, and because of these feelings of hopelessness, the terrible acts that they do act out upon at times because of these feelings?
 
 [01:31:04] Kevin Ryerson:  
 Well, part of what I think that we need to include in you know programs like these is you know is some of the patterns of hope that can emerge for the future for young people because these are very trying times not only for us veterans who've been around for a while, but in particular for the forthcoming generation.

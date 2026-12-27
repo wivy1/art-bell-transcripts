@@ -2149,7 +2149,7 @@ So, does that answer your question, ma'am?
 It does, but still, overuse of electromagnetism does concern me.
 
 [02:35:32] Art Bell:  
-Yeah, it concerns me a little bit as well, and I deal in it all the time. Thank you very much. Take care. You would be essentially, I'm not sure, maybe in military applications there would be some questions about this, where you'd be really, or would it be exactly the same, Ray? In other words, would there be applications for the military where you would be using pretty strong electromagnetic radiation to achieve the cloaking effect.
+Yeah, it concerns me a little bit as well, and I deal in it all the time. Thank you very much. Take care. You would be essentially, I'm not sure, maybe in military applications there would be some questions about this, where you'd be really, or would it be exactly the same, Ray? In other words, would there be applications for the military where you would be using pretty strong electromagnetic radiation to achieve the cloaking effect?
 
 [02:36:03] Ray Alden:  
 Well, I think if you were going to try to use electromagnetic radiation to mimic the sun, that you would be hard pressed to. You could probably run into some effects, but if you're mimicking light that is being diffused a source off of a building, then the amount of electromagnetic radiation you're using can be minimized.

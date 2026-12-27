@@ -905,7 +905,7 @@ Oh yeah, I think in the electric chair it's like 2,500 volts, something like tha
 Yeah.
 
 [00:51:37] Art Bell:  
-This is 3 million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
+This is 3 million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test?
 
 [00:51:47] Michael Marcum:  
 Oh, geez, I would say probably 18 months, I guess.

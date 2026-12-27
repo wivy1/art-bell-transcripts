@@ -1358,7 +1358,7 @@ Yeah, I want to talk a little bit about that. As a matter of fact, yeah, patents
 Right.
 
 [01:35:53] Art Bell:  
-Whatever patents you have, what's this about a SWAT team coming in and grabbing all of your data and computers.
+Whatever patents you have, what's this about a SWAT team coming in and grabbing all of your data and computers?
 
 [01:36:03] Bob Lazar:  
 You know, I have to stop you there. We can't even touch that one. I spoke to my attorney after I sent that email.

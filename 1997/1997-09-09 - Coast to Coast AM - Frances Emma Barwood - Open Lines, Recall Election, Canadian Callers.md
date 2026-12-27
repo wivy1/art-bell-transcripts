@@ -2804,7 +2804,7 @@ That's right.
 And you had the pilot, supposed pilot.
 
 [02:35:31] Art Bell:  
-Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line.
+Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line?
 
 [02:35:41] Caller 31:  
 Well, that's great. The I'll be listening in for tomorrow to find out about that. But the pilot is not the guy who flew in Area 51. I'm not talking about that. I'm talking about the time pilot, who is constantly improving on the future.
@@ -3188,7 +3188,7 @@ Hi, Art. How are you?
 Okay.
 
 [02:49:47] Caller 34:  
-Say a question on the hundred missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster.
+Say a question on the hundred missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster?
 
 [02:50:02] Art Bell:  
 CIA.

@@ -2795,7 +2795,7 @@ My name's Leonard, and I'm calling from Ina and Thornydale area.
 Okay,
 
 [03:29:17] Caller 14 (Leonard):  
-Doctor, you had answered part of my question about the UFOs, but how about cross-species, who, say, are animals or pets and things.
+Doctor, you had answered part of my question about the UFOs, but how about cross-species, who, say, are animals or pets and things?
 
 [03:29:28] Gary E. Schwartz:  
 Oh boy, that's a wonderful, wonderful question.

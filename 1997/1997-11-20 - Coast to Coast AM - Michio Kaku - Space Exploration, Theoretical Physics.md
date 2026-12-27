@@ -176,7 +176,7 @@ Yeah, yeah.
 That's why the galaxy could be teeming with all sorts of interesting conversations between different, let's say, type one, type two, type three civilizations. Of course, of course. And we'd never know. Okay.
 
 [00:23:33] Art Bell:  
-Well, how about this? In other words, is there a way when you talk to the people at SETI and they're looking at all these millions of frequencies? By the way, they've got this big program now for people with PCs to help them out, help them look. My question is, if we decided we wanted to look for a spread spectrum signal, could we engage a computer, a large one, a Cray, or whatever it would take, to begin looking for some sort of a pattern that it could begin to recognize, and then start toward looking for a key.
+Well, how about this? In other words, is there a way when you talk to the people at SETI and they're looking at all these millions of frequencies? By the way, they've got this big program now for people with PCs to help them out, help them look. My question is, if we decided we wanted to look for a spread spectrum signal, could we engage a computer, a large one, a Cray, or whatever it would take, to begin looking for some sort of a pattern that it could begin to recognize, and then start toward looking for a key?
 
 [00:24:09] Michio Kaku:  
 That's right, but it costs money, and that's the bottom line. So when I confronted the director of the SETI Institute on the East Coast and the on the West Coast and the SETI League on the East Coast, and I asked them, well, obviously you're looking at the wrong signal. You should look at all signals. And they said, well, look, we're very poor on money. We're not funded. The government withdrew funding for our project a few years ago.

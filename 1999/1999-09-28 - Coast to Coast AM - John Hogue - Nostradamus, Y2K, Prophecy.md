@@ -532,7 +532,7 @@ So you're saying they did this to help us?
 They did this to help us, and it was a very big deed of fortune for us.
 
 [00:39:06] Art Bell:  
-Well, if that's true, then why would they let our sun explode on October 3rd.
+Well, if that's true, then why would they let our sun explode on October 3rd?
 
 [00:39:11] Caller 5 (Dan):  
 Well, you see, back on July 14th, President Clinton found out about it and sent our space forces against another planet.

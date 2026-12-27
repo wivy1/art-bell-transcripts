@@ -547,7 +547,7 @@ All right, one more and then back to the phone. Please ask your guest how he vie
 Okay. Well, it's sort of relevant. I think Sitchin. I think Sitchin is definitely on to something. With, I mean, particularly in dating the pyramids and the Sphinx as older and so on. His extraterrestrial contact theory, I think, probably has something to it too. However, see, I'm not a Sumerologist and an Assyriologist, so when he's talking about Sumeria and Assyria, I'm not in a position to argue. However, when he's talking about Egypt, it seems to me, without going into specifics here, we don't have enough time on a thing like on a radio show. It seems to me that he's making the data conform to what he wants it to say. Beyond that, he's effectively what I call a galactic materialist. In other words, the beings from outer space, as it were, are just smarter and even more malignant people than ourselves, and have colonized us to be slaves for them. And there is no higher consciousness, there is no meaning, there is no destiny. And quite frankly, though I respect his work in many ways, I find his philosophy and his conclusions repellent.
 
 [01:05:54] Art Bell:  
-Perhaps so, but is it not consistent with history that the strong, the intelligent, those with technology enslave the weak, one way or the other.
+Perhaps so, but is it not consistent with history that the strong, the intelligent, those with technology enslave the weak, one way or the other?
 
 [01:06:05] John Anthony West:  
 Well, yes and no. For a while, yes. Ultimately, I'm not so sure.

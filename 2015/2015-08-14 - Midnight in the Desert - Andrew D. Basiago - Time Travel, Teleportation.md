@@ -1058,7 +1058,7 @@ Yeah, well, I can't resist.
 I haven't seen it, so I can't comment.
 
 [02:13:57] Caller 11:  
-Exactly. I've often wondered about the time travel thing. Shouldn't like those of us who aren't going anywhere be bumping into time travelers here and there? Like in other words, wouldn't there be a cumulative effect of all these, you know, more and more people doing this, and like more and more people bumping into them, such that it would kind of, you know, become more known.
+Exactly. I've often wondered about the time travel thing. Shouldn't like those of us who aren't going anywhere be bumping into time travelers here and there? Like in other words, wouldn't there be a cumulative effect of all these, you know, more and more people doing this, and like more and more people bumping into them, such that it would kind of, you know, become more known?
 
 [02:14:18] Art Bell:  
 It's a good question. I don't know how we would know we're bumping into them, but Andrew, that

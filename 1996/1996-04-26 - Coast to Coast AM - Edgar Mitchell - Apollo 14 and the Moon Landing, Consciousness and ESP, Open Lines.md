@@ -1468,7 +1468,7 @@ What would you? Was there any surprise for you on the moon? Was there anything y
 Well, not along the lines you're talking about. The only big surprise was it was much more difficult to navigate than we thought, because it looks like a fairly smooth surface where we landed, relatively smooth. But it turns out the undulations of the crater impacts are like sand dunes, and they're much higher than you think they are. So, whereas we thought we could navigate across the surface very, very precisely within inches if we wanted to, it turns out you couldn't do that because you lose sight of your landmarks, just like walking through the desert with sand dunes. You come over one sand dune, and lo and behold, there's another one, and you can't quite see what's over the next one.
 
 [01:39:44] Art Bell:  
-Would that have blocked your? In other words, with that kind of geography, which is hillier than you thought, would that have blocked your view, or did you have a great view to the moon horizon.
+Would that have blocked your? In other words, with that kind of geography, which is hillier than you thought, would that have blocked your view, or did you have a great view to the moon horizon?
 
 [01:39:57] Edgar Mitchell:  
 We had great views. What I'm talking about is micro navigation here.

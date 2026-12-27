@@ -1514,7 +1514,7 @@ Okay.
 Not through necessarily having to go to a healer, but finding a way to do this for themselves or integrating it in our medical practices, so that there is a spiritual dimension and component that people can access.
 
 [01:55:58] Art Bell:  
-Well, what about bringing it mainstream? In other words, what about using scientific, the scientific method of repetition to document, even if it's only by percentage, a sufficient number of healings inexplicable healings, to bring it in to mainstream.
+Well, what about bringing it mainstream? In other words, what about using scientific, the scientific method of repetition to document, even if it's only by percentage, a sufficient number of healings inexplicable healings, to bring it in to mainstream?
 
 [01:56:20] Joyce Hawkes:  
 Well, yeah, and people are doing that. You know, Caryle Hirshberg's book, Remarkable Recovery, is just huge number of case histories that Institute of Noetic Sciences collected when Brendan O'Regan was there, and so there's a ton of data that's well documented on this. The fact that it works, I think, is pretty solid. Now we need to be at some place where someone can say, "How can we test this to find out what the where the effects are?"

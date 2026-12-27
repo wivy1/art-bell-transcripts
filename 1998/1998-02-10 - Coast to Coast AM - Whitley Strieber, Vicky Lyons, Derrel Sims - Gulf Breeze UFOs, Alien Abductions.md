@@ -2426,7 +2426,7 @@ Good morning, and welcome to Minnesota. Mentioned physical attributes to an enco
 Absolutely.
 
 [03:17:20] Caller 18:  
-And during a dream, what about if you wake up and your stomach has gone away, and that's the reason that you wake up because you've either fallen off a cliff, ridden off a cliff, are accelerating upwards in an elevator, or accelerating downwards in an elevator, sort of thing.
+And during a dream, what about if you wake up and your stomach has gone away, and that's the reason that you wake up because you've either fallen off a cliff, ridden off a cliff, are accelerating upwards in an elevator, or accelerating downwards in an elevator, sort of thing?
 
 [03:17:38] Derrel Sims:  
 Well, what we've had in some of the abduction scenarios, the reason some of the people knew that something physically really happened is they were actually dropped on their bed. Drop when they have a waterbed that tends to shake, and it really wakes you up big time.

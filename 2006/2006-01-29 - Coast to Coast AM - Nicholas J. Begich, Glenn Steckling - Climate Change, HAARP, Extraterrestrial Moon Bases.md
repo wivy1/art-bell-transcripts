@@ -1749,7 +1749,7 @@ Sure.
 I get that. All right. Thank you very much. Wildcard line, you're on the air with Glenn Steckling. Good morning.
 
 [02:25:10] Caller 12:  
-Good morning. I just had a quick question as far as disclosure goes. From my understanding, other governments and other countries have full disclosure, and how would someone here on the United States side get a hold of some of that governmental information from other countries.
+Good morning. I just had a quick question as far as disclosure goes. From my understanding, other governments and other countries have full disclosure, and how would someone here on the United States side get a hold of some of that governmental information from other countries?
 
 [02:25:30] Art Bell:  
 There, in fact, are governments that have claimed that they are opening up and giving everything they have. A lot of that lately, in fact, Glenn.

@@ -892,7 +892,7 @@ Yes,
 And he states about what is what's basically what's going on there with him and his trying to get this thing to come to court. And he talks a little bit about the new judge and the new judge is allowing him to have local rules. We could enter the papers into the court with, and they didn't have to follow the local rules. They could enter these papers any with any heading they chose.
 
 [01:09:38] Art Bell:  
-Well, what do you think ought to happen now? Do you think they ought to walk out? Would you urge them to walk out? And if they don't, how much longer should the law enforcement people wait.
+Well, what do you think ought to happen now? Do you think they ought to walk out? Would you urge them to walk out? And if they don't, how much longer should the law enforcement people wait?
 
 [01:09:48] Caller 16:  
 Well, I personally don't believe the FBI has any authority in Montana, so I think as soon as the FBI pulls out, that these people would immediately surrender to the local established sheriff.

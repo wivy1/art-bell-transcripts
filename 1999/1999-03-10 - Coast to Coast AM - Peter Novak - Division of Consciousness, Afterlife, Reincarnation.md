@@ -2820,7 +2820,7 @@ Okay. Now that I can buy.
 Yeah.
 
 [03:01:46] Caller 28 (Jenny):  
-But there were some other things that he didn't fully cover for me. Number one, what about all of the people that see their deceased loved ones or friends that actually appear to them or talk to them.
+But there were some other things that he didn't fully cover for me. Number one, what about all of the people that see their deceased loved ones or friends that actually appear to them or talk to them?
 
 [03:02:07] Art Bell:  
 That's never. It's never happened to me. Has it to you?

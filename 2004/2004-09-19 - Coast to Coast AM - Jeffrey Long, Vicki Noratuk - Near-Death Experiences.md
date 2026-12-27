@@ -737,7 +737,7 @@ Given that's a lot numerically, it's a bunch, but far from the even majority. So
 Yeah, certainly. With any medical phenomena or psychological or any kind of paranormal experiences, you almost never encounter a situation where everybody had a particular experience or everybody didn't. So, I think it's far more startling that that number of people have had an experience like that than a majority didn't have an experience.
 
 [00:54:38] Art Bell:  
-All right. Well, let's talk about that number for a second. Of that number, doctor, how many commonalities are found in the stories they tell.
+All right. Well, let's talk about that number for a second. Of that number, doctor, how many commonalities are found in the stories they tell?
 
 [00:54:46] Jeffrey Long:  
 That's one of the most evidential things to me about near-death experience. Is that unlike dreams or hallucinations, or just random experiences that people might have, the pattern of near-death experience is very, very ordered. Of course, there's the associated life-threatening event. Their heart stops, or they stop breathing. After about 10 seconds of your heart not beating, blood no longer flows to the brain. Within about 10 seconds, if you measure an electroencephalogram, that's a measure of electrical activity in the brain, it goes to zero. These people are not capable of thinking, and yet at this time, they may have their consciousness apart from the body. Very often, above their body, looking down at their resuscitation efforts. This happens in about half the near-death experiences. They're able to hear and see what's going on down below them at a time they're clinically dead.

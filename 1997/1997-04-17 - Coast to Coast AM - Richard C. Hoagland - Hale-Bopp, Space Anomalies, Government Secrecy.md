@@ -266,7 +266,7 @@ Right in front of an Old Navy store. Now he also, this individual, was able to s
 Sure.
 
 [00:34:31] Richard C. Hoagland:  
-So, what in the world is an Old Navy store being, being doing, being used as a headquarters for some kind of very ultra modern communications gear, which requires, among other things, the vertical emplacement of about a mile of high bandwidth fiber optic cable vertically down a hole in front of the store.
+So, what in the world is an Old Navy store being, being doing, being used as a headquarters for some kind of very ultra modern communications gear, which requires, among other things, the vertical emplacement of about a mile of high bandwidth fiber optic cable vertically down a hole in front of the store?
 
 [00:34:55] Art Bell:  
 Well, I don't have that answer, Richard. Nor do I actually know what the Old Navy stores, according to you, were even up to.
