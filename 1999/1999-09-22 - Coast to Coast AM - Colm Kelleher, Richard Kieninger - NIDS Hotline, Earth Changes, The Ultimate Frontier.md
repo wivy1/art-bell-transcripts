@@ -1323,13 +1323,19 @@ I'm just passing along what I've been told, and it seems to work for me. The boo
 All right. So if somebody really wants to find out more about what we've been discussing tonight, The Ultimate Frontier, or The Hidden Christ, would be books you'd recommend. Your books available? Are they both generally available?
 
 [02:00:24] Richard Kieninger:  
-Yes. Uh huh. I mean, Baker and Taylor wholesales them, and `Amazon.com` handles them. So and we sell them directly too. I mean, if people are interested in buying, I mean, The Ultimate Frontier we sell is $4.95, and we pay the postage.
+Yes. Uh huh. I mean, Baker and Taylor wholesales them, and `Amazon.com` handles them. So and we sell them directly too. I mean, if people are interested in buying, I mean, The Ultimate Frontier we sell is $4.95, and we pay the postage, and-
 
 [02:00:41] Art Bell:  
 Oh, that's not much at all.
 
 [02:00:42] Richard Kieninger:  
-No, it's only 256 pages, you know, so it's not very expensive. Mm-hmm. And we price it in order for getting information out more than anything else.
+No, uh-uh. It's only 256 pages, you know, so it's not very expensive.
+
+[02:00:48] Art Bell:  
+Mm-hmm.
+
+[02:00:49] Richard Kieninger:  
+And we price it in order for getting information out more than anything else.
 
 [02:00:53] Art Bell:  
 I understand.

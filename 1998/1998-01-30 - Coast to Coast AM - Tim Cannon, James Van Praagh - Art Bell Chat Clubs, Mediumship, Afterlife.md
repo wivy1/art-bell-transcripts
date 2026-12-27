@@ -359,10 +359,10 @@ But it's only a small component of what we've got down here, because we have hat
 That's right, but you know also, Art, we have to appreciate the way we appreciate love is by feeling these other things, because you have to have duality. You see, you have to learn about the negative so you can appreciate the positive.
 
 [00:25:12] Art Bell:  
-Can't have the good without the bad. Can't know the good without the bad. Right. Exactly.
+Can't have the good without the bad. Can't know the good without the bad, right?
 
 [00:25:16] James Van Praagh:  
-Right. So you can appreciate it more. That's right. But yet, you know, I think that people should people have some faith with love. I mean, it's there. Just, I guess it takes evolution for each soul to evolve on their own path and their own progression, but love is the answer. I'll tell you, love is it, and that's one of the things about why I do the work I do. Because the love bonds that we create on this earth with our loved ones, they transcend death. And I'll tell you, those emotions-
+Exactly right. So you can appreciate it more. Exactly right. But yet, you know, I think that people should people have some faith with love. I mean, it's there. Just, I guess it takes evolution for each soul to evolve on their own path and their own progression, but love is the answer. I'll tell you, love is it, and that's one of the things about why I do the work I do. Because the love bonds that we create on this earth with our loved ones, they transcend death. And I'll tell you, those emotions-
 
 [00:25:43] Art Bell:  
 Mm-hmm.

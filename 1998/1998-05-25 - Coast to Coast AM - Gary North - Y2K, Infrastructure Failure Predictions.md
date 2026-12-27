@@ -767,10 +767,22 @@ Possibility, probability, or certainty?
 Certainty is, and I mean certainty. Expect at least a seven, 1974-level recession. Yardeni's right. That's what you have to say is the minimal possibility. But I don't see any compliant system. Now we've never seen this before, Art. We have never been in a situation where you could date a crisis.
 
 [01:17:02] Art Bell:  
-What about this possibility? I'm getting several faxes that say things like, "Well, why not just put another date into these computers while you work on the problem? How about that?
+What about this possibility? I'm getting several faxes that say things like, "Well, why not just put another date into these computers while you work on the problem?" How about that?
 
 [01:17:15] Gary North:  
-That is one of the strategies that some outfits have said they're using. But usually, when they you have to interconnect the data. Let me give you an example. The Internal Revenue Service has already announced that they will only accept four-digit year, four-digit century. That's an IRS requirement. Of course, they're not compliant, but that's what they have required others to have. There is no standard. There's no agreed upon way, even to whether the date, the century, comes at the beginning or the end. These computers have to talk with each other. What Joe can fix the computer one way, Fred can fix it another way, and Sam can fix it a third, and Teruo Yamamoto can fix it a fourth way. That's for sure. But they've got to talk with each other. They've got to agree, and each of the computers has to interact with each other, and they can't get them to interact with each other.
+That is one of the strategies that some outfits have said they're using. But usually, when they- you have to interconnect the data. Let me give you an example. The Internal Revenue Service has already announced that they will only accept four-digit year, four-digit century. That's an IRS requirement. Of course, they're not compliant, but that's what they have required others to have. There is no standard. There's no agreed upon way, even to whether the date, the century, comes at the beginning or the end. These computers have to talk with each other. What- Joe can fix-
+
+[01:17:52] Art Bell:  
+Sure.
+
+[01:17:52] Gary North:  
+The computer one way, Fred can fix it another way, and Sam can fix it a third, and Teruo Yamamoto can fix it a fourth way.
+
+[01:17:59] Art Bell:  
+That's for sure.
+
+[01:18:00] Gary North:  
+But they've got to talk with each other. They've got to agree, and each of the computers has to interact with each other, and they can't get them to interact with each other.
 
 [01:18:09] Art Bell:  
 So, what we do is almost academic, if not everybody else does it as well.

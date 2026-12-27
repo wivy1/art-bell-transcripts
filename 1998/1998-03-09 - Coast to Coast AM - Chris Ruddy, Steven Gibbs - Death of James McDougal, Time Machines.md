@@ -1520,22 +1520,52 @@ Yeah.
 To the far past, for example. Augie was just mentioning plugging it in. I was thinking, what if you traveled to a time before there was power? Now, what then?
 
 [01:31:28] Steven Gibbs:  
-Well, hopefully, you'd have your vehicle with you. What I suggest to a lot of people who buy units from me that, you know, in order because a lot of people because a lot of these grid points are far away from where a person, you know, lives at from a power source.
+Well, hopefully, you'd have your vehicle with you. What I suggest to a lot of people who buy units from me that, you know, in order- because a lot of these grid points are far away from where a person, you know, lives at-
+
+[01:31:43] Art Bell:  
+So you're saying take-
+
+[01:31:44] Steven Gibbs:  
+From a power source.
 
 [01:31:44] Art Bell:  
-So you're saying take your car.
+So you're saying take your car?
 
 [01:31:46] Steven Gibbs:  
-Well, yeah. What you get is a DC a 12 volt DC or DC to AC inverter. Yep. That converts 12-volt DC into 150-volt AC that plugs right into your cigarette lighter, and that way, if you want to take your vehicle with you through time, you can just program that into the unit and off you go.
+Well, yeah. What you get is a DC, a 12-volt DC to-
+
+[01:31:51] Art Bell:  
+Inverter.
+
+[01:31:52] Steven Gibbs:  
+Or DC to AC inverter.
+
+[01:31:54] Art Bell:  
+Yep.
+
+[01:31:55] Steven Gibbs:  
+That converts 12-volt DC into 150-volt AC that plugs right into your cigarette lighter, and that way, if you want to take your vehicle with you through time, you can just program that into the unit and off you go.
 
 [01:32:08] Art Bell:  
-Well, that might create another problem, Steven. If you suddenly ended up back in, say, the 1400s, with your car. Yeah. Right, right away there could be a problem.
+Well, that might create another problem, Steven. If you suddenly ended up back in, say, the 1400s, with your car-
+
+[01:32:21] Steven Gibbs:  
+Yeah.
+
+[01:32:23] Art Bell:  
+Right, right away there could be a problem.
 
 [01:32:27] Steven Gibbs:  
-Well, they'll just probably think you're some sort of a space traveler or something.
+Well, they'll just probably think you're some sort of a-
 
-[01:32:31] Art Bell:  
-Or a warlock. And you're liable to get burned at the stake along with your machine.
+[01:32:30] Art Bell:  
+Space traveler or something.
+
+[01:32:31] Steven Gibbs:  
+Or a warlock.
+
+[01:32:34] Art Bell:  
+And you're liable to get burned at the stake along with your machine.
 
 [01:32:37] Steven Gibbs:  
 Yeah, yeah. Get one of those nice big swords through you.

@@ -1764,6 +1764,9 @@ Okay.
 [02:28:04] Caller 2 (Charles):  
 I want to ask the doctor a question.
 
+[02:28:06] Michio Kaku:  
+Sure.
+
 [02:28:06] Art Bell:  
 Go.
 
@@ -1771,7 +1774,13 @@ Go.
 Is electricity and magnetism ever been unified with gravity?
 
 [02:28:13] Michio Kaku:  
-Well, electricity can turn into magnetism. Magnetism can turn into electricity. That's right. But the energy at which magnetism turns into gravity is again the Planck energy. Now, it was Michael Faraday himself who went to the London Bridge in London and dropped magnets, and he tried to see whether magnets fall faster or slower than ordinary rocks when he dropped them off the London Bridge. And he could find nothing. And in fact, even today, if we take a magnet and fling it even near the speed of light, it would have almost no visible difference from a rock flung at that velocity. You would have to energize it to about the Planck energy before gravity and electricity begin to mix.
+Well, electricity can turn into magnetism. Magnetism can turn into electricity.
+
+[02:28:18] Art Bell:  
+That's right.
+
+[02:28:19] Michio Kaku:  
+But the energy at which magnetism turns into gravity is again the Planck energy. Now, it was Michael Faraday himself who went to the London Bridge in London and dropped magnets, and he tried to see whether magnets fall faster or slower than ordinary rocks when he dropped them off the London Bridge. And he could find nothing. And in fact, even today, if we take a magnet and fling it even near the speed of light, it would have almost no visible difference from a rock flung at that velocity. You would have to energize it to about the Planck energy before gravity and electricity begin to mix.
 
 [02:28:57] Art Bell:  
 Let me touch on the world of ufology since you're at gravity. Do you imagine, Doctor, that gravity could be amplified?
