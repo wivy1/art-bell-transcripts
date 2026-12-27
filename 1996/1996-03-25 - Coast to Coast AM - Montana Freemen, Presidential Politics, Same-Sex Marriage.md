@@ -769,16 +769,22 @@ All right, sir. We're going to have to hold it there. We're at the top of the ho
 All right, back we go to the lines. Here's my caller from Las Vegas, right?
 
 [01:17:57] Caller 15 (Ryan):  
-Yes, that's right. My name is
+Yes, that's right. My name is Ryan.
 
-[01:17:57] Art Bell:  
-Ryan. Ryan?
+[01:17:58] Art Bell:  
+Ryan?
 
 [01:17:59] Caller 15 (Ryan):  
 Yes.
 
 [01:17:59] Art Bell:  
-Okay, Ryan. Very good. Thank you for holding on. And you are a Christian homosexual who plans to get married, if the law allows for it.
+Okay, Ryan. Very good. Thank you for holding on.
+
+[01:18:03] Caller 15 (Ryan):  
+No problem.
+
+[01:18:03] Art Bell:  
+And you are a Christian homosexual who plans to get married, if the law allows for it.
 
 [01:18:10] Caller 15 (Ryan):  
 I desire it.
@@ -787,7 +793,7 @@ I desire it.
 You desire it. All right.
 
 [01:18:12] Caller 15 (Ryan):  
-Desire. I've been waiting for the day, and I'm excited about these new happenings in San Francisco.
+I desire- I've been waiting for the day, and I'm excited about these new happenings in San Francisco.
 
 [01:18:17] Art Bell:  
 I can imagine. Right. Hold on, Ryan. Hold on. Let's see who else we've got here. Your first name, please.
@@ -1032,295 +1038,304 @@ I'd like to get back to the Kraftwerk.
 [01:25:26] Art Bell:  
 All right. Well, we're going to end it right here. I think we'll end it right there. I guess. I guess when we give up on arguments, we have various ways of hanging up. And his was to talk about a song I didn't play. I have no idea what he was talking about. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
 
-[01:25:54] Caller 17 (Anson):  
-Art, this is Anson from Missoula. I'm so liberal. I'm going to scare everybody tonight. Put me on with that redneck you just had on there a second ago.
+[01:25:54] Caller 17 (Ansyn):  
+Art, this is Ansyn from Missoula. I'm so liberal. I'm going to scare everybody tonight. Put me on with that redneck you just had on there a second ago.
 
 [01:26:03] Art Bell:  
 He's already gone.
 
-[01:26:03] Caller 17 (Anson):  
+[01:26:03] Caller 17 (Ansyn):  
 Oh darn it! That poor little guy in Las Vegas. He was confused. Listen, people just need to get out of other people's business.
 
 [01:26:12] Art Bell:  
 Okay. Look, let me put you through the same hoops I put him through. Then, all right.
 
-[01:26:16] Caller 17 (Anson):  
+[01:26:16] Caller 17 (Ansyn):  
 Okay.
 
 [01:26:16] Art Bell:  
 You're obviously in favor of gay marriage.
 
-[01:26:18] Caller 17 (Anson):  
+[01:26:18] Caller 17 (Ansyn):  
 I am in favor of privacy and gay marriage. Yes. You can-
 
 [01:26:22] Art Bell:  
 Okay.
 
-[01:26:23] Caller 17 (Anson):  
+[01:26:23] Caller 17 (Ansyn):  
 You- no one should be able to tell you who you choose to love and who you choose to stay with and recognize-
 
 [01:26:29] Art Bell:  
 Okay.
 
-[01:26:29] Caller 17 (Anson):  
+[01:26:29] Caller 17 (Ansyn):  
 Legally as your partner.
 
 [01:26:30] Art Bell:  
 All right, fine. All right, let's go from there then. What about somebody wants to marry their sister? No problem.
 
-[01:26:38] Caller 17 (Anson):  
+[01:26:38] Caller 17 (Ansyn):  
 Well, there's a problem genetically. I think that there's a genetic, we have like a genetic disposition.
 
 [01:26:45] Art Bell:  
 Yeah, but who's- who- wait a minute now.
 
-[01:26:47] Caller 17 (Anson):  
+[01:26:47] Caller 17 (Ansyn):  
 Now you're thinking morally, and I'm headed there. I'm just saying that you- it would be- we would consider it sick. All of us, we would look at it and we'd go, "Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business.
 
 [01:27:03] Art Bell:  
 All right.
 
-[01:27:03] Caller 17 (Anson):  
+[01:27:03] Caller 17 (Ansyn):  
 We can think it's sick, but it doesn't hurt us.
 
 [01:27:03] Art Bell:  
 So in other words, you're- so in other words- no, hold it. In other words, then you're saying, despite the genetic problems or the possibility of a malformation or whatever,
 
-[01:27:12] Caller 17 (Anson):  
+[01:27:12] Caller 17 (Ansyn):  
 Right.
 
 [01:27:14] Art Bell:  
 they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
 
-[01:27:18] Caller 17 (Anson):  
+[01:27:18] Caller 17 (Ansyn):  
 Well, in a perfect world, yeah. As long as we could all say, you know, they need help or whatever, we could say to make us feel better to realize that it doesn't hurt us. Maybe it hurts them, but it's not any of our business what they do to themselves. As long as we're happy and just kind of love each other, don't try to-
 
 [01:27:36] Art Bell:  
 Well, just gonna love each other. All right. Well, what about the product of this marriage that has to be taken care of by society because they can't afford it?
 
-[01:27:43] Caller 17 (Anson):  
+[01:27:43] Caller 17 (Ansyn):  
 Yeah, you start. I I don't know. You know, I the incest issue. That's I I just don't know. I don't have that answer. I, I-
 
 [01:27:49] Art Bell:  
 All right, then let's, we'll leave that one then.
 
-[01:27:50] Caller 17 (Anson):  
+[01:27:50] Caller 17 (Ansyn):  
 I do think we should be out of each other's lives, you know.
 
 [01:27:52] Art Bell:  
 All right, all right, all right, all right, all right. We'll leave that one. What about three people who want to get married?
 
-[01:27:58] Caller 17 (Anson):  
+[01:27:58] Caller 17 (Ansyn):  
 Right on. No, bring them to me. No, that's that's up to people to. You know, that's their own choice. As a matter of fact, there's a lot of studies that prove that polygamy is a lot better for raising children. That actually, the average people who go into polygamy have much higher IQs than the average citizen. It's a better atmosphere for raising and being with children. The there's no breakdown of morals there. I think that Christianity's kind of embedded this fear of you know the sex that goes on, but that's just our morbid fascination. You know, that's not. You just have to leave people alone. You have to let them choose their course in life and let them live life and live our own lives and stay out of people's personal, very personal love affairs. So then, comes down to bringing in mental retarded children because of genetic defects. I that's a that's a really tough one. I mean, there's maybe there's a line that that society just has to say you cannot do this to someone. You know, you you're a brother and sister. You need help. We can't hurt your love affair, but we cannot interfere. We can't condone a marriage that may bring someone into the world that won't have as good a chance as at living as the rest of us. Well,
 
 [01:29:07] Art Bell:  
 One could argue that a homosexual union that would then adopt would provide a home that would psychologically, in some way, harm that child?
 
-[01:29:18] Caller 17 (Anson):  
+[01:29:18] Caller 17 (Ansyn):  
 Not at all. Not at all. As a matter of fact, I think it's completely opposite. I think that child is going to grow up a lot more open in a society that is today. We're moving away from the chains and the old religious values. We're moving into a technological society that that is out of people's lives. We'll have our own person if we have to just stay. So
 
 [01:29:38] Art Bell:  
 You would say polygamy for good family values?
 
-[01:29:41] Caller 17 (Anson):  
+[01:29:41] Caller 17 (Ansyn):  
 I would say polygamy for it's your own business and nobody gets hurt. I mean, no one literally do what you want to do as long as no one else gets hurt. And polygamy is a situation where no one gets hurt, not even psychologically. So is the same-sex marriage. No one is getting hurt there, especially us who are judging it. And there's one thing that all these, you know, people, these all these Christians, so-called, calling in, what the hell ever happened to "Thou shalt not judge"? You know, pull the thorns out of your own. You can believe in God vehemently, love Him vehemently, but don't use Him to hurt others or to defy others' their lives. Let they have. They're here. God trusts them to make their own choices, and He will watch them. Nobody else's business. We should just stay right the heck out of that. Let people live.
 
 [01:30:26] Art Bell:  
 All right, look, I've got another one. This is a night for debates. Can you hold?
 
-[01:30:30] Caller 17 (Anson):  
+[01:30:30] Caller 17 (Ansyn):  
 Sure.
 
 [01:30:30] Art Bell:  
 All right. What is your first name, by the way?
 
-[01:30:32] Caller 17 (Anson):  
-Anson.
+[01:30:32] Caller 17 (Ansyn):  
+Ansyn.
 
 [01:30:33] Art Bell:  
 I'm sorry.
 
-[01:30:34] Caller 17 (Anson):  
-Anson.
+[01:30:34] Caller 17 (Ansyn):  
+Ansyn.
 
 [01:30:35] Art Bell:  
-A n t h o n.
+A-N-T-H-O-N?
 
-[01:30:37] Caller 17 (Anson):  
-A n Anson. You made me read my own name. I'm so nervous. A n s y n Anson.
+[01:30:37] Caller 17 (Ansyn):  
+A-N- Ansyn. You made me forget my own name. I'm so nervous. A-N-S-Y-N. Ansyn.
 
 [01:30:42] Art Bell:  
-Oh, Anson.
+Oh, Ansyn.
 
-[01:30:43] Caller 17 (Anson):  
-Yeah, Anson. I'm sorry. Maybe I'm not pronouncing it correctly.
+[01:30:43] Caller 17 (Ansyn):  
+Yeah, Ansyn. I'm sorry. Maybe I'm not pronouncing it correctly.
 
 [01:30:46] Art Bell:  
-Well, you were really cranked up there, Anson. All right. Oh, I
+Well, you were really cranked up there, Ansyn. All right.
 
-[01:30:48] Caller 17 (Anson):  
-Get
+[01:30:48] Caller 17 (Ansyn):  
+Oh, I get going.
 
 [01:30:49] Art Bell:  
-Going. Hold on a moment. So, Anson is a devout believer in the homosexual union and homosexual marriage. Anybody want to take on Anson? We'll be right back. Back to the lines we go, and I believe it's Anson. Is Anson right?
+Hold on a moment. So, Ansyn is a devout believer in the homosexual union and homosexual marriage. Anybody want to take on Ansyn? We'll be right back.
 
-[01:31:28] Caller 17 (Anson):  
-Yep, that's
+[01:31:20] Art Bell:  
+Back to the lines we go, and I believe it's Ansyn. Is Ansyn right?
+
+[01:31:28] Caller 17 (Ansyn):  
+Yep, that's it.
 
 [01:31:29] Art Bell:  
-It. Okay, Anson, you're on the air, and here comes your debate partner, and she is Alice. Alice, it's Anson and Alice.
+Okay, Ansyn, you're on the air, and here comes your debate partner, and she is?
 
-[01:31:38] Caller 17 (Anson):  
+[01:31:35] Caller 18 (Alice):  
+Alice.
+
+[01:31:36] Art Bell:  
+Alice. It's Ansyn and Alice.
+
+[01:31:38] Caller 17 (Ansyn):  
 Hello, Alice.
 
 [01:31:39] Art Bell:  
-Where are Alice? Where are you?
+Where are- Alice, where are you?
 
 [01:31:42] Caller 18 (Alice):  
 I'm in Illinois.
 
 [01:31:43] Art Bell:  
-Illinois, and Anson, where are you?
+Illinois, and Ansyn, where are you?
 
-[01:31:44] Caller 17 (Anson):  
+[01:31:44] Caller 17 (Ansyn):  
 I'm in Missoula, Montana.
 
 [01:31:46] Art Bell:  
 All right, the two of you are on the air. Go for it.
 
-[01:31:49] Caller 17 (Anson):  
+[01:31:49] Caller 17 (Ansyn):  
 Go ahead.
 
 [01:31:52] Caller 18 (Alice):  
-Well, okay. To begin with, Anson, this is not the same-sex relationship or partnership, whatever descriptive term you want to call it, is not a part of God's gift of life.
+Well, okay. To begin with, Ansyn, this is not the same-sex relationship or partnership, whatever descriptive term you want to call it, is not a part of God's gift of life.
 
-[01:32:06] Caller 17 (Anson):  
+[01:32:06] Caller 17 (Ansyn):  
 Did God tell you that, ma'am?
 
 [01:32:08] Caller 18 (Alice):  
 And yes, in the Bible.
 
-[01:32:10] Caller 17 (Anson):  
+[01:32:10] Caller 17 (Ansyn):  
 Did God write the Bible, ma'am?
 
 [01:32:14] Caller 18 (Alice):  
 No, he did not. He gave it to prophets here on this planet.
 
-[01:32:18] Caller 17 (Anson):  
+[01:32:18] Caller 17 (Ansyn):  
 You're just gonna it's been it's been recycled.
 
 [01:32:21] Caller 18 (Alice):  
 And he gave it to Jesus, the word to Jesus, and he's in the Bible, right? I mean, it's his life, the second half of the Bible.
 
-[01:32:29] Caller 17 (Anson):  
+[01:32:29] Caller 17 (Ansyn):  
 Yeah, sure.
 
 [01:32:30] Caller 18 (Alice):  
 Okay,
 
-[01:32:31] Caller 17 (Anson):  
+[01:32:31] Caller 17 (Ansyn):  
 All right.
 
 [01:32:31] Caller 18 (Alice):  
 But okay, now let's look at this planet as a whole, the whole planet itself.
 
-[01:32:37] Caller 17 (Anson):  
+[01:32:37] Caller 17 (Ansyn):  
 Right.
 
 [01:32:38] Caller 18 (Alice):  
 Do you agree that God created this planet?
 
-[01:32:43] Caller 17 (Anson):  
+[01:32:43] Caller 17 (Ansyn):  
 Not in the way you think He did, but yeah, for that.
 
 [01:32:47] Caller 18 (Alice):  
 However, He did. I, you know, I don't think He just said, "Okay, let that planet be Earth," you know, et cetera. It's just years and years and years. Yeah, I think He did it through
 
-[01:32:57] Caller 17 (Anson):  
+[01:32:57] Caller 17 (Ansyn):  
 Evolution.
 
 [01:32:58] Caller 18 (Alice):  
 Right. You can bring evolution into this, and I can understand how they say evolution, and then-
 
-[01:33:04] Caller 17 (Anson):  
+[01:33:04] Caller 17 (Ansyn):  
 Okay.
 
 [01:33:05] Caller 18 (Alice):  
 I think it all kind of grows together, honestly, myself.
 
-[01:33:08] Caller 17 (Anson):  
+[01:33:08] Caller 17 (Ansyn):  
 Right. Okay.
 
 [01:33:09] Caller 18 (Alice):  
 But that's not what we're here for.
 
-[01:33:10] Caller 17 (Anson):  
+[01:33:10] Caller 17 (Ansyn):  
 Right.
 
 [01:33:11] Caller 18 (Alice):  
 Okay. The planet itself-if you take it as this whole process-it, it, it depends on every other thing that's on this planet to, for this planet to keep surviving. You know, I mean, it feeds off of this energy, or the water comes along and it cleanses something and feeds this and etc. Okay?
 
-[01:33:37] Caller 17 (Anson):  
+[01:33:37] Caller 17 (Ansyn):  
 Sure.
 
 [01:33:38] Caller 18 (Alice):  
 You know, the winds do things; they help to sow the seeds and all this other stuff.
 
-[01:33:41] Caller 17 (Anson):  
+[01:33:41] Caller 17 (Ansyn):  
 Okay, I'm pretty versed in geology.
 
 [01:33:43] Caller 18 (Alice):  
 Okay. So everything kind of evolves around one another, but neither of these things are the same. What do I want to say? The same, like the same sex. Okay, they are. They all have their part in life.
 
-[01:34:01] Caller 17 (Anson):  
+[01:34:01] Caller 17 (Ansyn):  
 Well, ma'am, it's all life. Everything is life, and I don't want to get into the debate of life. What I'm trying to say is the. It always comes back to the Bible, and they continually say, and I hear this over and over tonight. God said there should be no same-sex marriages. God said this. Now, the fact is, none of us quite know exactly what God said. The only thing we know is what God put in each of our hearts, and I think that the one things that we can pretty much pick out of the Bible that work are the "Do unto others as you would have done to yourself." Don't judge. You know, basically, if God said anything, He said, "Don't be jerks to each other. Just love each other. Live and live the life I've given you. Don't try to crawl in everyone else's lives. Live your own and live it to the fullest." Now, you just can't go around saying that that God is going to strike these people down or that there's judgment. Don't even hope for that. Stay out of that because if there is a God, so help me if there is, and I hope He is everything you've said He is, He will catch the people that are coming up into heaven. That are all these little devout Christians that were like, "God, I was there. I stomped all those gays into the dirt and I told them not to live like this."
 
 [01:35:13] Art Bell:  
 All right, listen, you two, hold it.
 
-[01:35:14] Caller 17 (Anson):  
+[01:35:14] Caller 17 (Ansyn):  
 They
 
 [01:35:16] Art Bell:  
 Hold it! Hold it! Hold it! We're out of time here at the bottom of the hour. Do you both want to hold on?
 
-[01:35:20] Caller 17 (Anson):  
+[01:35:20] Caller 17 (Ansyn):  
 Oh yeah!
 
 [01:35:21] Caller 18 (Alice):  
 Yeah!
 
 [01:35:21] Art Bell:  
-Oh yeah! All right. Well, you're both holding. Anson and Alice, two A's, going at it. We'll be back.
+Oh yeah! All right. Well, you're both holding. Ansyn and Alice, two A's, going at it. We'll be back.
 
 [01:36:13] Art Bell:  
-Once again, here we are, and I have Anson and Alice. Subject: Homosexual Marriage, and they're both back on the air again. It's all yours, folks. Go ahead.
+Once again, here we are, and I have Ansyn and Alice. Subject: Homosexual Marriage, and they're both back on the air again. It's all yours, folks. Go ahead.
 
-[01:36:22] Caller 17 (Anson):  
+[01:36:22] Caller 17 (Ansyn):  
 Go ahead, Alice.
 
 [01:36:24] Caller 18 (Alice):  
 I was okay.
 
-[01:36:25] Caller 17 (Anson):  
+[01:36:25] Caller 17 (Ansyn):  
 Go ahead.
 
 [01:36:27] Caller 18 (Alice):  
 Well, I kind of forgot what you last said.
 
-[01:36:29] Caller 17 (Anson):  
+[01:36:29] Caller 17 (Ansyn):  
 Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and I've come to get a very different outlook on it now. And if you choose to- if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And-
 
 [01:37:03] Caller 18 (Alice):  
-Oh, wait a minute, Anson.
+Oh, wait a minute, Ansyn.
 
-[01:37:05] Caller 17 (Anson):  
+[01:37:05] Caller 17 (Ansyn):  
 Mm-hmm.
 
 [01:37:05] Caller 18 (Alice):  
 Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this
 
-[01:37:13] Caller 17 (Anson):  
+[01:37:13] Caller 17 (Ansyn):  
 Because you just disagree with it.
 
 [01:37:13] Caller 18 (Alice):  
@@ -1329,7 +1344,7 @@ subject.
 [01:37:15] Caller 18 (Alice):  
 Okay.
 
-[01:37:15] Caller 17 (Anson):  
+[01:37:15] Caller 17 (Ansyn):  
 You just disagree with it, right?
 
 [01:37:15] Caller 18 (Alice):  
@@ -1338,278 +1353,278 @@ I do-
 [01:37:16] Caller 18 (Alice):  
 No, I do not. I do not think it's right. I think it's against God's will.
 
-[01:37:23] Caller 17 (Anson):  
+[01:37:23] Caller 17 (Ansyn):  
 And so they shouldn't be able to have marriage?
 
 [01:37:23] Caller 18 (Alice):  
-And it says in- and Anson, it does say so in the Bible. So help me. One night, as I was reading it, I found it. I found where he said it, and you know I regret it because I did not write down where I found it.
+And it says in- and Ansyn, it does say so in the Bible. So help me. One night, as I was reading it, I found it. I found where he said it, and you know I regret it because I did not write down where I found it.
 
-[01:37:38] Caller 17 (Anson):  
+[01:37:38] Caller 17 (Ansyn):  
 I know it's there too, ma'am. You don't have to worry about. I know it's there too. You don't have to tell me where you found. You don't have to quote to me. What I'm trying to tell you, okay, is that there are that's your belief. You found that in the Bible, so okay, there. That's your belief. And sure, there's a large amount of people in America who believe that way. But you know what? We don't all believe that way. We have the freedom of religion and choice. You can no for you can't force that belief on me, Alice.
 
 [01:38:04] Caller 18 (Alice):  
 Oh no, I'm not trying to.
 
-[01:38:05] Caller 17 (Anson):  
+[01:38:05] Caller 17 (Ansyn):  
 It's against your. It's against my rights for you to force that on me. Does it hurt you that these people are getting married? These gays that are getting married. No,
 
 [01:38:14] Caller 18 (Alice):  
 It doesn't hurt me. I just think it's terrible that they're ruining their lives.
 
-[01:38:19] Caller 17 (Anson):  
+[01:38:19] Caller 17 (Ansyn):  
 They're choosing to love. They are choosing to love. Alice, are you against love?
 
 [01:38:23] Caller 18 (Alice):  
 Oh no, not at all.
 
-[01:38:25] Caller 17 (Anson):  
+[01:38:25] Caller 17 (Ansyn):  
 Is there something wrong with them loving? Do you know how rare it is for people to actually go out and make a conscious choice to love nowadays? There's people dying everywhere across this country and
 
 [01:38:35] Caller 18 (Alice):  
 Call it. I mean, you know, I just don't. There's just a lot of things I don't. I don't want. Well, I'm not going to get into politics or anything like that.
 
-[01:38:43] Caller 17 (Anson):  
+[01:38:43] Caller 17 (Ansyn):  
 Yeah.
 
 [01:38:43] Caller 18 (Alice):  
 But anyway, I have other subjects, you know,
 
-[01:38:44] Caller 17 (Anson):  
+[01:38:44] Caller 17 (Ansyn):  
 Alice, you have- It's good that you have those beliefs, and you should keep those to yourself, Alice.
 
 [01:38:46] Caller 18 (Alice):  
 That I'm going to disagree with a lot of other people on, you know.
 
-[01:38:48] Caller 17 (Anson):  
+[01:38:48] Caller 17 (Ansyn):  
 You should live by them by yourself. You should not try to force them on other people. We have. There's a thing in our country, well, supposed to be. I don't think it actually exists. The separation of church and state. The state can go ahead and let people get married. They're choosing to love. They want to. They want to share that. They want to know that that more people recognize it than just themselves. That their country is behind them. That's what the separation's there for. Not because Christianity says, "Well, the hell with that," and stomps their foot down. No, it's not any of their business. It's the state's business and it's the couple's business. And Alice, if they're choosing love, you just let them love, honey. And you go do whatever it is that you do, and they won't bug you. And you don't bug. How could it hurt you? How could it hurt anyone in this country to allow gay couples to get married? Who in this world is going to get hurt because of that? Tell me that. No one. And don't give me that crap about spreading AIDS.
 
 [01:39:40] Art Bell:  
-Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
+Well, no, no, no. Wait a minute. Ansyn. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
 
 [01:39:55] Caller 18 (Alice):  
 The only person are the only ones that I see that it might hurt the people themselves involved, and also like you were speaking about raising the family, you know, children and that.
 
-[01:40:10] Caller 17 (Anson):  
+[01:40:10] Caller 17 (Ansyn):  
 How does that hurt them, Alice?
 
 [01:40:10] Caller 18 (Alice):  
 I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will change their way of thinking. Now,
 
-[01:40:25] Caller 17 (Anson):  
+[01:40:25] Caller 17 (Ansyn):  
 Do you think that they're going to be-
 
 [01:40:25] Caller 18 (Alice):  
 I heard you also argue back,
 
-[01:40:28] Caller 17 (Anson):  
+[01:40:28] Caller 17 (Ansyn):  
 But do you think they're going to be gay if they grow up in a gay family?
 
 [01:40:29] Caller 18 (Alice):  
 That this makes their mind open, and there are a lot of closed-minded people in this world. I agree with-
 
-[01:40:36] Caller 17 (Anson):  
+[01:40:36] Caller 17 (Ansyn):  
 You're one of them, Alice. You are one of the many closed-minded people.
 
 [01:40:38] Caller 18 (Alice):  
 No, I am not. Oh, no.
 
-[01:40:41] Caller 17 (Anson):  
+[01:40:41] Caller 17 (Ansyn):  
 Yes, you are. Yes, you are. But that's okay.
 
 [01:40:43] Caller 18 (Alice):  
 Oh, I'm so open-minded, you would not believe it.
 
-[01:40:44] Caller 17 (Anson):  
+[01:40:44] Caller 17 (Ansyn):  
 You can be. I'm not- I mean, you can be.
 
 [01:40:46] Caller 18 (Alice):  
 I cannot be-
 
-[01:40:46] Caller 17 (Anson):  
+[01:40:46] Caller 17 (Ansyn):  
 I don't think there should be a law to make us all open-minded either.
 
 [01:40:48] Caller 18 (Alice):  
 I cannot be. I'm open-minded about this, but I cannot say that it's correct or that it's right. Okay?
 
-[01:40:55] Caller 17 (Anson):  
+[01:40:55] Caller 17 (Ansyn):  
 Maybe according to your beliefs, it's not. But as far as the state having a say whether people
 
 [01:40:59] Caller 18 (Alice):  
 No. Yeah, my belief is God, okay?
 
-[01:41:01] Caller 17 (Anson):  
+[01:41:01] Caller 17 (Ansyn):  
 Can legally be married or not, it has nothing to do with beliefs. That doesn't. Your beliefs have no ramification in that realm. None. That's that. That deals with the people who are getting married. It's their beliefs, not yours, Alice. Not not the people like you. It's the people that are getting married in the state. It's their beliefs. It's none of our business. None of it.
 
 [01:41:22] Caller 18 (Alice):  
 Now the state. What are you talking about? The state.
 
-[01:41:25] Caller 17 (Anson):  
+[01:41:25] Caller 17 (Ansyn):  
 The government, but
 
 [01:41:26] Caller 18 (Alice):  
 The government. The government is my business. I pay the government.
 
-[01:41:30] Caller 17 (Anson):  
+[01:41:30] Caller 17 (Ansyn):  
 So in other words, you want to use the government to interfere with religious beliefs? You don't believe that there should be freedom of religion.
 
 [01:41:39] Caller 18 (Alice):  
 Yes, I do.
 
-[01:41:40] Caller 17 (Anson):  
+[01:41:40] Caller 17 (Ansyn):  
 Then why the hell do you want to get in the way and have somebody's marriage?
 
 [01:41:43] Caller 18 (Alice):  
 Wait a minute. I can go down the street here, and there's all kinds of different churches on this street.
 
-[01:41:49] Caller 17 (Anson):  
+[01:41:49] Caller 17 (Ansyn):  
 Okay. Is there a gay church on the street?
 
 [01:41:51] Caller 18 (Alice):  
 No, no, no.
 
-[01:41:53] Caller 17 (Anson):  
+[01:41:53] Caller 17 (Ansyn):  
 If there was, would you not want to be?
 
 [01:41:54] Caller 18 (Alice):  
 There isn't any in my town. Okay.
 
-[01:41:56] Caller 17 (Anson):  
+[01:41:56] Caller 17 (Ansyn):  
 Oh, because you guys can vote them out, or what?
 
 [01:41:58] Caller 18 (Alice):  
 No.
 
-[01:42:00] Caller 17 (Anson):  
+[01:42:00] Caller 17 (Ansyn):  
 Would you want to?
 
 [01:42:00] Caller 18 (Alice):  
 I guess because we're just a small town. Oh, small towns don't have gay people. I don't know why. There might be in St. Louis, which ain't too far from us, you know.
 
-[01:42:10] Caller 17 (Anson):  
+[01:42:10] Caller 17 (Ansyn):  
 Right, but you wouldn't want you wouldn't if somebody said, "Okay, we're going to vote to see if it's okay for these people to get married." You'd say, "No, it's against God's law," and I'm going to vote for no.
 
 [01:42:19] Caller 18 (Alice):  
-No, no, no. Now listen to me, Anson. I didn't call to condemn you.
+No, no, no. Now listen to me, Ansyn. I didn't call to condemn you.
 
-[01:42:24] Caller 17 (Anson):  
+[01:42:24] Caller 17 (Ansyn):  
 No, I'm not gay.
 
 [01:42:25] Caller 18 (Alice):  
 It's not for me to condemn.
 
-[01:42:25] Caller 17 (Anson):  
+[01:42:25] Caller 17 (Ansyn):  
 You're not condemning me. I'm not gay. I'm-
 
 [01:42:27] Caller 18 (Alice):  
 God's going to do that, not me.
 
-[01:42:29] Caller 17 (Anson):  
+[01:42:29] Caller 17 (Ansyn):  
 Extraordinarily heterosexual.
 
 [01:42:30] Caller 18 (Alice):  
 I do not judge. I am just telling you my belief, and that I read the Bible. I believe what God says. Everything that's in that Bible is going way back to wherever.
 
-[01:42:43] Caller 17 (Anson):  
+[01:42:43] Caller 17 (Ansyn):  
 Yeah, that's your belief.
 
 [01:42:43] Caller 18 (Alice):  
 To Adam and Eve.
 
-[01:42:44] Caller 17 (Anson):  
+[01:42:44] Caller 17 (Ansyn):  
 That's fine. That's not what we're here to debate.
 
 [01:42:44] Caller 18 (Alice):  
 Everything in there is an example of life. It happened back then. It's happening now.
 
-[01:42:52] Caller 17 (Anson):  
+[01:42:52] Caller 17 (Ansyn):  
 For you! For you and for other Christians, but not for everyone. Other people can get examples-
 
 [01:42:55] Caller 18 (Alice):  
 Oh, just Christians?
 
-[01:42:56] Caller 17 (Anson):  
+[01:42:56] Caller 17 (Ansyn):  
 God will appear to other people in his own way.
 
 [01:42:56] Caller 18 (Alice):  
 No, no, it was meant for everybody. Everybody.
 
-[01:43:00] Caller 17 (Anson):  
+[01:43:00] Caller 17 (Ansyn):  
 No, not everybody. It's called freedom. If it was for everybody, Alice, if it was for everybody, it wouldn't be freedom. It would be the way it is. It would be the law, the rule. You couldn't. It would not be freedom.
 
 [01:43:14] Caller 18 (Alice):  
-Anson, I'm sorry. It would be control. Up on things, I really am.
+Ansyn, I'm sorry. It would be control. Up on things, I really am.
 
-[01:43:19] Caller 17 (Anson):  
+[01:43:19] Caller 17 (Ansyn):  
 You're sorry,
 
 [01:43:20] Caller 18 (Alice):  
 But it is not the Bible. You say you read the Bible. You claim you're a Christian.
 
-[01:43:26] Caller 17 (Anson):  
+[01:43:26] Caller 17 (Ansyn):  
 No, I didn't claim I was a Christian. I said I have a whole different take on it now.
 
 [01:43:29] Caller 18 (Alice):  
 Oh, sorry about that. I misunderstood.
 
-[01:43:32] Caller 17 (Anson):  
+[01:43:32] Caller 17 (Ansyn):  
 No, I don't want to claim to be something. But didn't you say that you go to a church? Christianity is a dying tree. Okay, it's in its last legs. It's fighting now desperately to come back, but you know what? The world's changing, and it's going to die by the wayside unless it learns to open up in love and just teach people to love. But
 
 [01:43:51] Caller 18 (Alice):  
 That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
 
-[01:44:17] Caller 17 (Anson):  
+[01:44:17] Caller 17 (Ansyn):  
 Then why waste your time worrying about why people are gonna get married? If this quickening and the apocalypse is coming and God's gonna ride down on a horse and save all the Christians-
 
 [01:44:23] Caller 18 (Alice):  
-Anson, will you kind of let me [unclear] something once in a while?
+Ansyn, will you kind of let me [unclear] something once in a while?
 
-[01:44:25] Caller 17 (Anson):  
+[01:44:25] Caller 17 (Ansyn):  
 Then, then why worry about who's getting married? God'll handle them, won't he, Alice?
 
 [01:44:29] Caller 18 (Alice):  
 Oh yes, I know that.
 
-[01:44:31] Caller 17 (Anson):  
+[01:44:31] Caller 17 (Ansyn):  
 Then then listen to that. Let them believe what they'll believe, and let you believe what you believe. Let them get married. It doesn't. Why are you on this phone? Why are you on the phone, Art Bell's phone? Willing to take on people to argue with them when you won't even let them have their own freedom? No, I want you to. I want you to have your beliefs, Alice. You are so confused. You can have your beliefs.
 
 [01:44:54] Caller 18 (Alice):  
 I am not confused.
 
-[01:44:55] Caller 17 (Anson):  
+[01:44:55] Caller 17 (Ansyn):  
 I want you to. You need to, but you have to stop trying to stop other people from having their beliefs, Alice.
 
 [01:44:57] Caller 18 (Alice):  
 You are the one that's confused because-
 
-[01:44:59] Caller 17 (Anson):  
+[01:44:59] Caller 17 (Ansyn):  
 You're the one that, that has lost the focus here. You need to leave people alone.
 
 [01:45:03] Caller 18 (Alice):  
 Boy, you sure can get up in a storm, can't you?
 
-[01:45:05] Caller 17 (Anson):  
+[01:45:05] Caller 17 (Ansyn):  
 Christians can't go around stuffing Christianity down everyone's throat. I don't need your stamp of approval on my butt to get into heaven. I'll put it there myself, or God will put it there myself.
 
 [01:45:14] Caller 18 (Alice):  
 I don't. I'm not giving you a stamp of approval.
 
-[01:45:16] Caller 17 (Anson):  
+[01:45:16] Caller 17 (Ansyn):  
 Then, Alice, Alice-
 
 [01:45:17] Caller 18 (Alice):  
 Don't you understand?
 
-[01:45:17] Caller 17 (Anson):  
+[01:45:17] Caller 17 (Ansyn):  
 You are. You are, Alice. You're giving everyone one.
 
 [01:45:20] Caller 18 (Alice):  
 No, I'm not.
 
-[01:45:20] Caller 17 (Anson):  
+[01:45:20] Caller 17 (Ansyn):  
 You say it's wrong. For you, it's wrong, Alice, but not for everyone. Just for you and for Christians. So Christians should gather, and they should say, "Okay, this is wrong." And everyone would be like, "Okay, that's cool." The Christians think that's wrong. That's fine. The Christians can. They won't do it. Then they can stick to their own moral beliefs, and they can, and that's good. That's really good for them. That's awesome that they can stay in those ideals. But Christianity cannot, on the same foot, turn around and restrict other people. Christianity should look at it that way too. They should say, "We believe this way, and hey, that's really nice that the gays believe that way. I'm glad they're choosing to love. At least try to look for something nice there. We don't believe that way. We don't think it's right, but you're choosing to love. You know, God will handle you. You have our blessing.
 
 [01:46:02] Art Bell:  
-All right, listen, you two. Listen, you two. We're out of time. Thank you both very much. That was a really good debate. And from it, on Anson's side, I seem to detect the theory that for Christianity to survive, it will have to become the biggest tent of all, embracing homosexual marriage, embracing all that it is been taught. It does not believe in. It will have to embrace all that is said to be wrong, and anything that is done in the name of love will have to be embraced, lest Christianity will die. We'll be right back. First-time caller line, you're on the air. Hi,
+All right, listen, you two. Listen, you two. We're out of time. Thank you both very much. That was a really good debate. And from it, on Ansyn's side, I seem to detect the theory that for Christianity to survive, it will have to become the biggest tent of all, embracing homosexual marriage, embracing all that it is been taught. It does not believe in. It will have to embrace all that is said to be wrong, and anything that is done in the name of love will have to be embraced, lest Christianity will die. We'll be right back. First-time caller line, you're on the air. Hi,
 
 [01:47:08] Caller 19 (Lance):  
 Hi, Mr. Bell.
@@ -1993,7 +2008,7 @@ Yeah, I thought I'd weigh in on our homosexuality issue this morning.
 Yes.
 
 [02:02:51] Caller 23 (Mitch):  
-Of course, as you well know by my moniker, I'm a Bible believing Christian. Therefore, I've got to come down on the side of our Somewhat, my brothers and sisters, this morning have been somewhat slow-spoken. I've noticed, and a little, a little bit less than well-armed when it comes to the battle of wits, especially when it came to Anson. Well, that guy was a machine gun, wasn't he?
+Of course, as you well know by my moniker, I'm a Bible believing Christian. Therefore, I've got to come down on the side of our Somewhat, my brothers and sisters, this morning have been somewhat slow-spoken. I've noticed, and a little, a little bit less than well-armed when it comes to the battle of wits, especially when it came to Ansyn. Well, that guy was a machine gun, wasn't he?
 
 [02:03:15] Art Bell:  
 Yeah. All right. So you've got the answers. Give them.
@@ -2504,13 +2519,19 @@ Talk to you later.
 Take care. Yeah, I got savaged. That's a good word for it. Savaged. And were it not for the modern miracle of penicillin, antibiotics, I'd probably be history right now, or at least my right arm would be. Oh, I got mauled. No question about it. All right. Let me take a second out and do a couple things here, get my mind back together, and back to the phones we go. It has been a very, very interesting evening. East of the Rockies, you're on the air. Hello.
 
 [02:21:53] Caller 28:  
-Yeah, you talk. You talk about these homosexuals. Where
+Yeah, you talk. You talk about these homosexuals, and-
 
 [02:21:57] Art Bell:  
-Are you calling from, sir?
+Where are you calling from, sir?
 
 [02:21:58] Caller 28:  
-Oh, I'm calling from St. Louis. Hey, by the way, 630 KSW got the idea where that's at. Denver. Oh, Denver. All right. But anyway, you talk about these homosexuals, and I want to know. You know what about the homo that have these kids? You know they're going to be screwed up. You know what I'm saying?
+Oh, I'm calling from St. Louis. Hey, by the way, 630 KHOW, got any idea where that's out of?
+
+[02:22:06] Art Bell:  
+Uh, Denver.
+
+[02:22:08] Caller 28:  
+Oh, Denver. All right. But anyway, you talk about these homosexuals, and I want to know. You know what about the homo that have these kids? You know they're going to be screwed up. You know what I'm saying?
 
 [02:22:19] Art Bell:  
 I know what you're saying. I'm not sure if it's true. I think it certainly is possible to be true. Thank you. In other words, simply, I'm not saying that two people of the same sex cannot raise a child who will turn out okay. I would think the odds of it would be very much against them, not necessarily because of their behavior, but because society lays such a pressure on the norm, in quotes, heterosexual relationship, that that child would be up against some pretty tough odds. Wouldn't you think that would be true? The child would be against some pretty tough odds. 
