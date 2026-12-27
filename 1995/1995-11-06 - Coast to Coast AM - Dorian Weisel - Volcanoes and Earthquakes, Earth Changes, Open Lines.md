@@ -741,9 +741,6 @@ And I think what?
 [00:42:29] Art Bell:  
 I think that a lot of people who have evil on their hands live very long evil lives, but that however long you live on this earth is a very minor matter compared to what you face in eternity. So, you know, a few years, one way or the other, sir. I don't think it's a big deal, and I don't think Rabin was cut down because he was the antithesis of evil. That's my view, and your view, frankly, was obvious.
 
-[00:43:29] Unknown Speaker 1:  
-Dorian
-
 [00:44:45] Art Bell:  
 Good morning, everybody. Some listeners can be so cruel. Jim, for example, and a ham operator at that, says Satan and Art Bell. It is obvious now why your affiliates are expanding, and you are succeeding in your efforts. I'll bet you end up with six hundred and sixty-six affiliates before he takes your soul. Yeah, thanks, Jim. Actually, when you think about it, wasn't Rush just about up in that area, six hundred and sixty somewhere in there when he peaked? Ah, Jim, may the bird of paradise, you know. Okay, in a moment we're going to get eclectic on you, and we're going to the Big Island of Hawaii. I'll tell you about it in a moment.
 

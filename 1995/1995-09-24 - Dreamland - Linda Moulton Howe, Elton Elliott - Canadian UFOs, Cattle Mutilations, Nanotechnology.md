@@ -523,9 +523,6 @@ On computers.
 [00:38:55] Art Bell:  
 Figures, figures. Instead of modeling a cure for cancer or the way cancer cells replicate, we've got a model. We get a computer that fast, and we're modeling nuclear explosions. And that makes my point perfectly. We're at the top of the hour. Elton, sit back, relax. You've got about five or six minutes or so, and we'll be right back to you. You're listening to Dreamland from the High Desert. God, this is fascinating. We'll be right back.
 
-[00:39:44] Unknown Speaker 2:  
-Moulton
-
 [00:40:29] Art Bell:  
 And it is very substantial, and by the way, it's got a lot of photographs that relate to this program. Photographs, for example, from Linda Moulton Howe of crop circles, complex crop circles, that sort of thing. It's the reason I mention it. I cover Dreamland. It's actually biographical, autobiographical, I guess. It's the story of my life. I think you'll find it funny, sad, but worth reading. You know, it's all of those things, and it is as my life has been. But a lot of it does deal with Dreamland material. So if you want a first edition, please send twenty-eight ninety-five. That includes shipping and handling to Paper Chase Press. Paper like you write on. Chase like Bronco did. Press like what is doing my book right now. The address is 8175 South Virginia Street. 8175 South Virginia Street, number 850. That's 850. D is in dog. Reno, Nevada. Zip code 89511.
 
@@ -836,10 +833,10 @@ The future version of the self sealing tire.
 Absolutely, absolutely.
 
 [01:03:20] Art Bell:  
-Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back. Don't go changing.
+Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back.
 
-[01:03:55] Unknown Speaker 3 (recording):  
-You're right where you should be. Talk 102.
+[01:03:55] Unknown Speaker 2 (recording):  
+Don't go changing. You're right where you should be. Talk 102.
 
 [01:04:01] Art Bell:  
 First, win the battle for understanding. In other words, if we get to the technology before we win the battle for honesty and morality, we're dead meat.
@@ -1182,10 +1179,10 @@ All right, that's a good hook. The human mind coming up next with Elton Elliott.
 [01:24:35] Ross Mitchell (recording):  
 Hot talk, Talk 102.
 
-[01:24:51] Unknown Speaker 4:  
+[01:24:51] Unknown Speaker 3:  
 Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with a low near 50 degrees. Increasing cloudiness tomorrow and a high around 75. And Tuesday's outlook: occasional showers and thunderstorms likely with a high near 65 degrees. At 7:27, it's 66 degrees. Keep listening. Dreamland continues on Talk 102.
 
-[01:26:09] Unknown Speaker 5 (recording):  
+[01:26:09] Unknown Speaker 4 (recording):  
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena. Then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, "An Alien Harvest" and "Glimpses of Other Realities," are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
 
 [01:27:16] Art Bell:  
@@ -1290,7 +1287,7 @@ All right. Boy, this is just a mind-boggling technology and I'm sitting here alm
 [01:34:40] Caller 12:  
 Yeah, this reminds me of a couple things that in my past. One is be careful what you ask for. The second one reminded me of King Midas and the Golden Touch when he hugged his daughter.
 
-[01:34:50] Unknown Speaker 6:  
+[01:34:50] Art Bell:  
 Mm-hmm.
 
 [01:34:51] Caller 12:  
@@ -1303,7 +1300,7 @@ Yes.
 That she would be like God.
 
 [01:35:04] Art Bell:  
-Yes. All right. Very good.
+Yes. All right. Very good. Thank you.
 
 [01:35:06] Elton Elliott:  
 Okay, but that wasn't necessarily the fruit of the tree of knowledge. That was the fruit of the tree of knowledge of good and evil. Yes, right. Good and evil, and in the Bible, knowledge meant knowing. Knowing somebody meant acting. There was some sort of action that that went along with eating the fruit of that particular tree. In this case, disobeying a direct order.
