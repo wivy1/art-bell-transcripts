@@ -2315,7 +2315,7 @@ Really?
 Oh yeah, 2012 is when the Mayan calendar just abruptly ends, like they didn't have anything more to anyway.
 
 [01:46:45] Pamela Reynolds:  
-Well, I don't see the end of the world, but I do see a breakthrough in physics that will make it cause us to understand the space time continuum and how terribly wrong we are to look at time as a linear thing.
+Well, I don't see the end of the world, but I do see a breakthrough in physics that will make it cause us to understand the space-time continuum and how terribly wrong we are to look at time as a linear thing.
 
 [01:46:58] Art Bell:  
 Holy mackerel! Did you understand all of these concepts prior to this?

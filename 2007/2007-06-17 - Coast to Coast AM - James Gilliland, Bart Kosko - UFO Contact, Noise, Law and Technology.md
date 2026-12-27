@@ -1060,7 +1060,7 @@ Or at least in some kind of statistically correlated way. That's right. That's t
 Well, it is magic. Because there has got to be, and I bet eventually there will be discovered some kind of communication between the two. Now we may not understand on what frequency or in what way, but there's got to be something. And people say no, no, no. There isn't.
 
 [01:49:27] Bart Kosko:  
-Well, and Einstein shared your intuition. I think I understand that. You know, we. I don't think I have a good sense. I mean, another thing, Art. What happened to your past life of 30 minutes ago? Where did it go? You know, we really don't know. I mean, we know it's sitting there in the space time continuum, but can we access that? And maybe if we could, it would give some insight into what appears to be action at a distance because of the time thing. But we tend to associate, you know, whatever now is with like the current playing of a movie and ignore that what you are is the entire film in the camera.
+Well, and Einstein shared your intuition. I think I understand that. You know, we. I don't think I have a good sense. I mean, another thing, Art. What happened to your past life of 30 minutes ago? Where did it go? You know, we really don't know. I mean, we know it's sitting there in the space-time continuum, but can we access that? And maybe if we could, it would give some insight into what appears to be action at a distance because of the time thing. But we tend to associate, you know, whatever now is with like the current playing of a movie and ignore that what you are is the entire film in the camera.
 
 [01:50:00] Art Bell:  
 Do you have any sense of how these two particles act in concert without communication that we're able to detect?

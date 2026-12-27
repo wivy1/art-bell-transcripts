@@ -1976,7 +1976,7 @@ Well, yeah. There's a- I would say at the maximum, there's a nine-hour time limi
 Okay. Okay. So just sort of automatically brings you back.
 
 [01:57:15] Steven Gibbs:  
-Yeah. Yeah. Unless you start screwing around with your own space time continuum, then you maybe get locked in another time period.
+Yeah. Yeah. Unless you start screwing around with your own space-time continuum, then you maybe get locked in another time period.
 
 [01:57:23] Caller 6 (Matt):  
 Okay. Okay. But if you follow the instructions, you'll be all right.

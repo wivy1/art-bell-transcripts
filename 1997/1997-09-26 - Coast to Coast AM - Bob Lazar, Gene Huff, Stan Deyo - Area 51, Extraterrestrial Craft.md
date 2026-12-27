@@ -1934,7 +1934,7 @@ And to do this, they were essentially using huge microwave generators, which is 
 You bet.
 
 [03:19:51] Bob Lazar:  
-I think the accident that occurred was more along the lines of radiation injuries and things along those lines, not the more sensationalized space time continuum,
+I think the accident that occurred was more along the lines of radiation injuries and things along those lines, not the more sensationalized space-time continuum,
 
 [03:20:08] Art Bell:  
 People coming up in the middle of the metal and all.

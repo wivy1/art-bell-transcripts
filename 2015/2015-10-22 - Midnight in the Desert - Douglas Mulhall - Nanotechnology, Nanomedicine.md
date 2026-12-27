@@ -1408,7 +1408,7 @@ Yeah, Doug Adams said 42 was the answer, as everybody knows, and the Earth was a
 Well, right, why not? I guess, but a quantum computer, it is said. Well, I guess it would be the beginning of communication with others. We might actually talk to those in another dimension. We might get info. Let me re. We're not going to talk to them. Let me rephrase that. Unless they get a quantum Skype program, it's going to be information they believe might be exchanged. Are you comfortable with that thought?
 
 [02:06:20] Douglas Mulhall:  
-Yes. The. I think we're coming back to this issue of the space time continuum and bending time and whether quantum computing is going to allow us to do that. The real issue definitely is if we can bend the space time continuum and if we can, that's going to open up the possibility that you just talked about, and I think that is why, for example, some of the work that's going on right now that you discussed earlier in the show is so important. But the in physics, the theory is there, so the question is if we can get on with the practice.
+Yes. The. I think we're coming back to this issue of the space-time continuum and bending time and whether quantum computing is going to allow us to do that. The real issue definitely is if we can bend the space-time continuum and if we can, that's going to open up the possibility that you just talked about, and I think that is why, for example, some of the work that's going on right now that you discussed earlier in the show is so important. But the in physics, the theory is there, so the question is if we can get on with the practice.
 
 [02:07:09] Art Bell:  
 There you have it. All right, Marvin. Well, welcome.
