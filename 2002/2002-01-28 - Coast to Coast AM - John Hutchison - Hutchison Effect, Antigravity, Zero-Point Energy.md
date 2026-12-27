@@ -460,10 +460,10 @@ That's what you think you're doing.
 That's what I think I'm doing. Now the results have been duplicated a tiny bit by friend and well-respected scientist Ken Shoulders and well-respected scientist Richard Hull on the invisibility factor.
 
 [00:20:16] Art Bell:  
-Invisibility. Again, boy, I'll tell you, we're really brushing up against the Philadelphia experiment in more ways than one. So the tale told of the Philadelphia experiment, at least technically, I don't know whether you've ever heard it or not, but what they used really sounded an awful lot like what you're doing.
+Invisibility. Again, boy, I'll tell you, we're really brushing up against the Philadelphia Experiment in more ways than one. So the tale told of the Philadelphia Experiment, at least technically, I don't know whether you've ever heard it or not, but what they used really sounded an awful lot like what you're doing.
 
 [00:20:37] John Hutchison:  
-I was highly fascinated by the Philadelphia experiment. I read some of the books that were published in the early days, and some U.S. scientist in New York, Dr. Guy Obolensky, suggested to me to fine-tune the frequencies I was using, and I got similar results, and which I did do. But unbeknownst to me, was after analysis of the metals and videos and that that these things would show up later on.
+I was highly fascinated by the Philadelphia Experiment. I read some of the books that were published in the early days, and some U.S. scientist in New York, Dr. Guy Obolensky, suggested to me to fine-tune the frequencies I was using, and I got similar results, and which I did do. But unbeknownst to me, was after analysis of the metals and videos and that that these things would show up later on.
 
 [00:21:01] Art Bell:  
 What made you decide on, for example, 455 kilohertz?
@@ -1131,7 +1131,7 @@ It became part of it.
 Became part of it, yes. And then what we do is machine it down to try and see what is in there.
 
 [00:55:05] Art Bell:  
-What's in there? Oh my gosh! Yeah. Do you remember the description in the Philadelphia experiment where, horribly, toward the end, human beings were halfway embedded into the ship?
+What's in there? Oh my gosh! Yeah. Do you remember the description in the Philadelphia Experiment where, horribly, toward the end, human beings were halfway embedded into the ship?
 
 [00:55:18] John Hutchison:  
 Yep. That reminds me of the piece of wood inside that metal block, which is coming back from New York. That's
@@ -2113,7 +2113,7 @@ Yes, John. Question for you on your work out there. Have you ever, or were you e
 Do you mean put the equipment on a spinning table?
 
 [01:36:55] Caller 9:  
-Yeah, yeah, yeah. An inside-out motor will levitate because we've done it here in Pittsburgh with a PhD that was part of the Philadelphia experiment.
+Yeah, yeah, yeah. An inside-out motor will levitate because we've done it here in Pittsburgh with a PhD that was part of the Philadelphia Experiment.
 
 [01:37:05] John Hutchison:  
 Hmm.
@@ -2143,7 +2143,7 @@ The other is any wood. Did you embed any wood in these different? I saw some of 
 Yeah, there's one on the website there that there's a block of metal, or sorry, a block of wood in there, and other samples have wood embedded in them that were cut open.
 
 [01:38:01] Caller 9:  
-Okay, well that means then that a bug or a frog or me could be embedded in that metal. So you reproduce the Philadelphia experiment.
+Okay, well that means then that a bug or a frog or me could be embedded in that metal. So you reproduce the Philadelphia Experiment.
 
 [01:38:07] Art Bell:  
 That's what I think too.
@@ -2155,7 +2155,7 @@ Right.
 Well, I guess so.
 
 [01:38:13] Art Bell:  
-Yeah, it's impossible not to go there. I went there right away. The moment I heard, what you were using, it was obviously the Philadelphia experiment. A little different, but not that different. And yes, with the embeddings that we can see, caller, you're dead right. I agree with you.
+Yeah, it's impossible not to go there. I went there right away. The moment I heard, what you were using, it was obviously the Philadelphia Experiment. A little different, but not that different. And yes, with the embeddings that we can see, caller, you're dead right. I agree with you.
 
 [01:38:31] Caller 9:  
 Can four coils give you a time shift?

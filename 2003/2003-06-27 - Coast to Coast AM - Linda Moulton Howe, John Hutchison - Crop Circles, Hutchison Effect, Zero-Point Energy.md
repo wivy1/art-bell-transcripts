@@ -359,7 +359,7 @@ It's a vast amount of equipment, which is Tesla coils and RF generation equipmen
 I'm trying to get there, Art.
 
 [00:49:45] Art Bell:  
-All right. Well, these are the same things that were used in the so-called Philadelphia experiment. You know, the experiment to make a ship disappear. They had rotating RF fields. They had a large electromagnet. All of those same things seem to be involved with what you're telling me.
+All right. Well, these are the same things that were used in the so-called Philadelphia Experiment. You know, the experiment to make a ship disappear. They had rotating RF fields. They had a large electromagnet. All of those same things seem to be involved with what you're telling me.
 
 [00:50:05] John Hutchison:  
 It's yeah, in a way, it is actually, and it's very complex. It's very random too. In the early days, it was maybe one effect per day.
@@ -449,7 +449,7 @@ Yeah, I'm running into a lot of that lately, John. So
 Especially if we take like the famous coherers.
 
 [00:53:35] Art Bell:  
-So if you're sort of playing around with a lot of the same things that involved the Philadelphia experiment, I all right. So you get all of this going, and then what happens to the object? What's observable?
+So if you're sort of playing around with a lot of the same things that involved the Philadelphia Experiment, I all right. So you get all of this going, and then what happens to the object? What's observable?
 
 [00:53:50] John Hutchison:  
 Well, it was an accidental discovery by me.
@@ -691,13 +691,13 @@ You're saying the Canadian government seized your lab
 Pretty well, Art, and it made front-page news on *The Vancouver Sun* because the Canadian government wanted to keep it a big secret.
 
 [01:03:29] Art Bell:  
-All right, John. Hold on. Actually, the entire lab seized. John Kenneth Hutchison is my guest, and I think. Well, I think we're talking about zero-point energy. That's a very good question. Actually, we're certainly talking about the same mixture applied in the Philadelphia experiment, and that's really something to think about because there could be implications for time and time travel and all kinds of good stuff. We'll be right back.
+All right, John. Hold on. Actually, the entire lab seized. John Kenneth Hutchison is my guest, and I think. Well, I think we're talking about zero-point energy. That's a very good question. Actually, we're certainly talking about the same mixture applied in the Philadelphia Experiment, and that's really something to think about because there could be implications for time and time travel and all kinds of good stuff. We'll be right back.
 
 [01:05:18] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:06:03] Art Bell:  
-The gelification of metal-that's one of the effects, one of the Hutchison effects-the gelification of metal. Now think back, the Philadelphia experiment, the tragic end, the Philadelphia experiment. Men who were half in and half out of a metal ship's deck. Horrible ending, horrible. But somehow or another, it just clicked in my mind that horrible ending and the gelification of metal objects. Something we'll ask about in a moment. Stay right there. The confiscation of his lab, all of his lab equipment, virtually taken, and then I guess retained by the Canadian government, right, John?
+The gelification of metal-that's one of the effects, one of the Hutchison effects-the gelification of metal. Now think back, the Philadelphia Experiment, the tragic end, the Philadelphia Experiment. Men who were half in and half out of a metal ship's deck. Horrible ending, horrible. But somehow or another, it just clicked in my mind that horrible ending and the gelification of metal objects. Something we'll ask about in a moment. Stay right there. The confiscation of his lab, all of his lab equipment, virtually taken, and then I guess retained by the Canadian government, right, John?
 
 [01:07:02] John Hutchison:  
 Well, basically they tried to keep it a secret. Now I did get half the lab returned to me when I returned from Germany and Europe, and
@@ -1432,7 +1432,7 @@ But I mean, if you've got a spectrum analyzer, you're looking at a wide spectrum
 Of about, I think it was 450 megahertz.
 
 [01:38:07] Art Bell:  
-There we go again. You know, I have a doctor. I'll tell you something, John. I did the show with the man who knows about the Philadelphia experiment? And listen to me, brother. When I tell you that it was 450 megahertz energy they were using in the Philadelphia experiment, that's exactly what they were using. I remember. I'll remember this interview till my dying day.
+There we go again. You know, I have a doctor. I'll tell you something, John. I did the show with the man who knows about the Philadelphia Experiment? And listen to me, brother. When I tell you that it was 450 megahertz energy they were using in the Philadelphia Experiment, that's exactly what they were using. I remember. I'll remember this interview till my dying day.
 
 [01:38:30] John Hutchison:  
 Wow. I mean, that's. It must have been. You think it would be a subharmonic because the zero point area is so high up? But he was. He did say it was subharmonics.

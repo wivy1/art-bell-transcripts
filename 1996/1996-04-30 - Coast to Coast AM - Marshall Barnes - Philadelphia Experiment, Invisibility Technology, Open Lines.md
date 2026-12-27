@@ -43,7 +43,7 @@ Okay. What? Actually, you can tell us. Other than a secret base, you're in Ohio,
 No.
 
 [00:05:09] Art Bell:  
-All right. What in the world got you interested in the Philadelphia experiment, Marshall?
+All right. What in the world got you interested in the Philadelphia Experiment, Marshall?
 
 [00:05:15] Marshall Barnes:  
 See. To avoid the long version of the story, basically just the fact that the experiment seemed to be possible. I think that's one of the things that attracts people to it anyway, because the basic idea of the concept of invisibility goes back a long way into ancient history. I mean, like you know, the idea of like you know being able to be invisible to hide from your enemies and all that kind of stuff. You know, in fact, the military various military forces throughout history have used various forms of cloaking, camouflage, and all kinds of stuff to attempt you know one form of invisibility or another. So, but aside from that,
@@ -94,7 +94,7 @@ Well, I want to be first of all, I want to be careful in terms of where I want t
 All right.
 
 [00:08:49] Marshall Barnes:  
-I'll leave open just for just because I'm curious. I'll leave open time travel. Okay. I will not, however, leave the unified field theory open. I have found no evidence at all for the unified field theory of Albert Einstein being applied to the Philadelphia experiment. Although I have found evidence that the photoelectric effect would have been a big part of the experiment, and oddly enough, Einstein did win the Nobel Prize in Physics. I believe it was for the photoelectric effect. I believe it was in 1927. So, and also I have found documentation that Albert Einstein was working for the Navy and the Ordnance Bureau or Bureau of Ordnance Division at the time the experiment allegedly was taking place, and his assignment was to solve quote mathematical physical problems unquote for the for the Navy.
+I'll leave open just for just because I'm curious. I'll leave open time travel. Okay. I will not, however, leave the unified field theory open. I have found no evidence at all for the unified field theory of Albert Einstein being applied to the Philadelphia Experiment. Although I have found evidence that the photoelectric effect would have been a big part of the experiment, and oddly enough, Einstein did win the Nobel Prize in Physics. I believe it was for the photoelectric effect. I believe it was in 1927. So, and also I have found documentation that Albert Einstein was working for the Navy and the Ordnance Bureau or Bureau of Ordnance Division at the time the experiment allegedly was taking place, and his assignment was to solve quote mathematical physical problems unquote for the for the Navy.
 
 [00:09:43] Art Bell:  
 What about Tesla? Was he involved?
@@ -178,10 +178,10 @@ We're talking about dielectric breakdown of the air and disturbance of the water
 All right. Now I want to. I'm a slight bit of a technical person, so I want to ask you here. Al Bielek talked about a magnetic field, strong magnetic fields, and rotating RF fields. Now that made some sense to me at the time. Very intense rotating RF fields. Do you think that was part of it?
 
 [00:15:31] Marshall Barnes:  
-Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
+Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia Experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia Experiment. So we can see for our own eyes, you know, if you have this book, you know, you can look at this and see exactly the same kind of things that witnesses of the Philadelphia Experiment claimed that they were they were seeing.
 
 [00:17:11] Art Bell:  
-All right. Well, one big part of the Philadelphia experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are electrical beings.
+All right. Well, one big part of the Philadelphia Experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are electrical beings.
 
 [00:17:29] Marshall Barnes:  
 Yeah,
@@ -217,7 +217,7 @@ It disrupted. You're suggesting it disrupted the molecular structure of everythi
 Yeah, and the thing about it is, see, I just got that out of a college textbook on physics. Now, Al Bielek has a different reason for why he thinks it happened, but I can't find that reason verified in any other kind of a text, but here in a college textbook, I've got you know an example here where it says how our bodies are held together by these electromagnetic forces, and so it's easy if you're messing around with a really high intensity electromagnetic field and something goes wrong, it's easy how to see how something like that could happen and someone could become part of a boat. I mean, it's really freaky, but what they were trying to do was really freaky.
 
 [00:19:55] Art Bell:  
-Indeed, Marshall, hold on. We're at the bottom of the hour. We'll be right back to you. My guest is Marshall Barnes. He spent three years investigating the Philadelphia experiment, the validity of that experiment that ONR denies can even exist except in the realm of science fiction. We'll be right back.
+Indeed, Marshall, hold on. We're at the bottom of the hour. We'll be right back to you. My guest is Marshall Barnes. He spent three years investigating the Philadelphia Experiment, the validity of that experiment that ONR denies can even exist except in the realm of science fiction. We'll be right back.
 
 [00:20:59] Art Bell:  
 Top of the morning, everybody. Ever really want to know what happened with the Philadelphia Experiment? A man who thinks he knows-he's been investigating it for three years. Marshall Barnes. Back in a moment. He'll be giving a presentation May 2nd at Columbus State Community College, all about the Philadelphia Experiment. We'll get back to him in just a moment.
@@ -391,7 +391,7 @@ That's right.
 And some people say it was dematerialized. It didn't dematerialize. What is theoretically possible that did happen is that that field took on it was so dense, by the way, and it's always been described as being extremely powerful and extremely dense. But the field took on a soliton wave kind of aspect, and it quantum tunneled from Philadelphia to Norfolk and then went back again. That is theoretically possible. I talked to a number of physicists about that and said, "Yeah, if you could figure out a way to make it happen, then it would work." But no one I've talked to has swallowed that the ship dematerializing and then rematerializing again in the way they do in Star Trek. No one's no one's bought that at all. But if you could figure out a way that you can make this electromagnetic field act like a gigantic electron, because electrons and other particles like that can tunnel, or in other words, they make these quantum leaps from one position to like a totally different position without spending any time in between, and they said that yeah, that's theoretically possible. And I've also been told by somebody who has knows someone who works at NASA, and NASA is trying to figure out how to do it right now. So it's a secret project. He wouldn't say anything else about it. But when he was queried by myself and a physicist I was talking to about that idea, because I'm also interested in that concept of transdimensional travel, he said, yeah, you're in the right ballpark, but I can't tell you anything else about it because NASA is trying to do the same thing. So which, by the way, would be an answer to interstellar travel, the sort of problem of overcoming great distances. So that is what Bielek's idea was that it didn't teleport at all. It went into like hyperspace or something, and then it gets off into all this other weird stuff, and the problem with that is that you get into a lot of areas where some of the story makes sense, okay? Some of the story is is kind of sounds like what things that are starting to come out into the public knowledge now already, but then other parts of it are completely unverifiable, and because both Al Bielek and Preston Nichols, you know, admit to being brainwashed and you know,
 
 [00:36:30] Art Bell:  
-Well, my my my threshold my threshold is pretty high, but Al Bielek at times lost me, and yet it sure seems like a lot of this was real. It seems like there was something really to this Philadelphia experiment, and so it occurred.
+Well, my my my threshold my threshold is pretty high, but Al Bielek at times lost me, and yet it sure seems like a lot of this was real. It seems like there was something really to this Philadelphia Experiment, and so it occurred.
 
 [00:36:47] Marshall Barnes:  
 Right now, and that's the problem. See, and because I know both these guys, you know, and I've hung out with Preston Nichols on a number of occasions, and but from being an objective researcher, where I have to deal with facts, and see, I'll even risk my life to get facts because I'm on both. Do work as a special civilian investigator, and you know, I'm out there most of the time doing the you know the Fox Mulder thing, you know, which is a whole nother shit, probably. But the thing about it is, I'm interested in verifiable facts that I can deal with, because otherwise you're left with nothing. And the interesting thing, the reason why I got into the Montauk Project story to begin with is because you had these guys who were claiming that certain things were going on, and they didn't seem to understand why they were happening, what the special significance was. And I knew already; I had been already working on and studying the concepts that come from what they call the new physics, the idea of between the link of reality and consciousness, and parallel universes, and all that stuff. And this is what the Montauk Project sounded like. But it didn't sound like to me that you know Preston Nichols, at least the way it was written out in the book, understood the significance of some of the things that he was describing. That what he was describing jives with all the other weird projects that I've been running into that allegedly dealt with the same kind of material. But he was totally ignorant.
@@ -451,10 +451,10 @@ Yes.
 Discover magazine is talking about it. Scientific American in the March issue of 1994, where a published article which had a very interesting ending was called "The Quantum Physics of Time Travel," it ended with a paragraph that included the statement, basically, that said that if the Everett Wheeler hypothesis isn't true, then someone needs to come up with a reason to prove that it isn't true, which is really radical for a scientific publication to like take that position because of the fact that normally, if you make a statement about something, you have to prove that it's true. You know what I'm saying? It's not the reverse, and that was something that the editors of Scientific American could have just clipped out very easily, but they allowed it to stay in there. So, you know,
 
 [00:41:08] Art Bell:  
-Well, all right, if you're pressed in the same way to prove that the Philadelphia experiment did occur, other than the experiments you've done with optical invisibility, I'll let you think of this during the news break. What things would you cite to say, look, this thing absolutely did happen, and here's my proof. Marshall, think about that one. We'll be back to you. My guest is Marshall Barnes. Subject: The Philadelphia Experiment. Don't move.
+Well, all right, if you're pressed in the same way to prove that the Philadelphia Experiment did occur, other than the experiments you've done with optical invisibility, I'll let you think of this during the news break. What things would you cite to say, look, this thing absolutely did happen, and here's my proof. Marshall, think about that one. We'll be back to you. My guest is Marshall Barnes. Subject: The Philadelphia Experiment. Don't move.
 
 [00:42:18] Art Bell:  
-And we've got Marshall Barnes, a man who has been investigating the Philadelphia Experiment for three years. He will address Columbus State Community College on this. Coming up May 2nd at 2:45 in the afternoon, we've got him just ahead of that, telling you what he's going to tell them. And he thinks the experiment did occur. And so, if you have questions, we're about to go to the phones here, and it's going to be very interesting. Back to Ohio now, and Marshall Barnes, who's been looking into the Philadelphia experiment for three years solid. Marshall, this fax. A quick comment from you, and then I'd like to go to the phones if we can. Hi, Art. I personally knew Carlos Alene, A L E N E, who was involved in the Philadelphia experiment. He studied with Einstein in preparation for the experiment. In fact, he showed me photos of him and Einstein together. His accounts of what happened during the experiment were incredible. Please ask your guest about Carlos. I wish I had more time to go into more detail. Do you know anything about that?
+And we've got Marshall Barnes, a man who has been investigating the Philadelphia Experiment for three years. He will address Columbus State Community College on this. Coming up May 2nd at 2:45 in the afternoon, we've got him just ahead of that, telling you what he's going to tell them. And he thinks the experiment did occur. And so, if you have questions, we're about to go to the phones here, and it's going to be very interesting. Back to Ohio now, and Marshall Barnes, who's been looking into the Philadelphia Experiment for three years solid. Marshall, this fax. A quick comment from you, and then I'd like to go to the phones if we can. Hi, Art. I personally knew Carlos Alene, A L E N E, who was involved in the Philadelphia experiment. He studied with Einstein in preparation for the experiment. In fact, he showed me photos of him and Einstein together. His accounts of what happened during the experiment were incredible. Please ask your guest about Carlos. I wish I had more time to go into more detail. Do you know anything about that?
 
 [00:43:44] Marshall Barnes:  
 Well, that's now he says. How do you spell the last name of this guy?
@@ -493,7 +493,7 @@ Without that.
 How do magnetics work in space?
 
 [00:44:35] Marshall Barnes:  
-Yeah. Yeah, there's nothing to do with the Philadelphia experiment, so
+Yeah. Yeah, there's nothing to do with the Philadelphia Experiment, so
 
 [00:44:38] Caller 1 (Mike):  
 No, but I was wondering if you knew anything about that.
@@ -901,7 +901,7 @@ When was this? When was this?
 This was '81 through '85.
 
 [01:09:42] Marshall Barnes:  
-Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
+Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia Experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
 
 [01:09:59] Caller 10 (Brian):  
 Right?
@@ -913,7 +913,7 @@ And we ended up with some of the best radar stuff because we had the British hel
 Right.
 
 [01:10:12] Marshall Barnes:  
-So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
+So, but what you're describing is an outgrowth of what the Philadelphia Experiment was trying to do, one part of it at least,
 
 [01:10:20] Caller 10 (Brian):  
 Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so
@@ -937,7 +937,7 @@ Right. And the Germans used to do similar kind of things. Well, they would take.
 Right.
 
 [01:10:46] Marshall Barnes:  
-So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
+So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and that's why the Philadelphia Experiment as an optical thing was just the next logical step. They already done everything else you could think of.
 
 [01:11:01] Art Bell:  
 All right, I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
@@ -1114,7 +1114,7 @@ Well, this is not the field that they're using, though.
 Okay.
 
 [01:18:04] Caller 13:  
-When you're talking electromagnetics, you have to create a large enough charge. Now, in the Philadelphia experiment years ago, this is basically what they were attempting to pull off.
+When you're talking electromagnetics, you have to create a large enough charge. Now, in the Philadelphia Experiment years ago, this is basically what they were attempting to pull off.
 
 [01:18:18] Art Bell:  
 All right, Marshall, did that? Did that make sense to you?
@@ -1231,7 +1231,7 @@ Marshall, it has been a pleasure. I thank you. I'm in a continuing quest, so sta
 I will.
 
 [01:22:12] Art Bell:  
-I'm absolutely fascinated by the whole Philadelphia experiment.
+I'm absolutely fascinated by the whole Philadelphia Experiment.
 
 [01:22:15] Marshall Barnes:  
 All right, thank you very much.
@@ -1447,7 +1447,7 @@ Yeah. Okay. Anyway, in regards to your guest, Marshall Barnes.
 Yes. Yes. Yes.
 
 [01:36:32] Caller 16:  
-And your previous discussions on it, I also heard the Villa broadcaster. I don't know how that name is spelled, but in so many words, I don't believe that the Philadelphia experiment ever took place.
+And your previous discussions on it, I also heard the Villa broadcaster. I don't know how that name is spelled, but in so many words, I don't believe that the Philadelphia Experiment ever took place.
 
 [01:36:47] Art Bell:  
 Why?
@@ -1516,7 +1516,7 @@ Hi, Ed.
 Yeah, I was very interested in the Philadelphia Experiment, and I didn't hear all of it, but you mentioned something about Tesla giving a warning about.
 
 [01:40:12] Art Bell:  
-Well, the story goes, the one Al Bielek tells and others, that Tesla participated in the early stages of the Philadelphia experiment, and then at some point he began to realize the biological hazards to the people involved and began to warn them, "No, don't do it."
+Well, the story goes, the one Al Bielek tells and others, that Tesla participated in the early stages of the Philadelphia Experiment, and then at some point he began to realize the biological hazards to the people involved and began to warn them, "No, don't do it."
 
 [01:40:29] Caller 17 (Ed):  
 By the way, how could we contact Marshall Barnes? His name?

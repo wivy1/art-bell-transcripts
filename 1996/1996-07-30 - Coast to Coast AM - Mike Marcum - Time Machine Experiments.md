@@ -839,7 +839,7 @@ Without dimming down the town.
 Well, yeah, only the electromagnets only use about eight kilowatts, so it's about the same as a light fixture, maybe a tiny bit more, but.
 
 [00:28:02] Art Bell:  
-Right. You know, you are getting very close now to the technology described in the Philadelphia experiment. Do you realize that?
+Right. You know, you are getting very close now to the technology described in the Philadelphia Experiment. Do you realize that?
 
 [00:28:12] Mike Marcum:  
 They used some sort of radio transmitter, didn't they?
@@ -1950,7 +1950,7 @@ So you're trying to suggest you cannot generate enough energy.
 Well, what most physicists say now, in order to explore hyperspace or time, you need to generate an amount of energy called the Planck energy, or 10 to the 19 billion electron volts, which is about 1 quadrillion times larger than energies currently available in our accelerators.
 
 [01:09:15] Art Bell:  
-All right. Well, I appreciate that suggestion, but there are, in fact, indications. If you look at the Philadelphia experiment, if you look at Lazar's work, there are indications that it can be done with much lower voltage if other factors are involved, like this large rotating magnetic field that Madman is talking about. Right, Madman?
+All right. Well, I appreciate that suggestion, but there are, in fact, indications. If you look at the Philadelphia Experiment, if you look at Lazar's work, there are indications that it can be done with much lower voltage if other factors are involved, like this large rotating magnetic field that Madman is talking about. Right, Madman?
 
 [01:09:39] Mike Marcum:  
 Yeah. Now the work got to use like in like megavolts, basically the guy I talked to says it worked best. Unfortunately, I can't generate that much right now, but it worked best. I had the forty million volts two phase. Now I'm having a heck of a time insulating three volts. No, three million volts.
@@ -2309,7 +2309,7 @@ What will happen?
 Yeah. What do you think will happen based on the design you've heard him describe?
 
 [01:19:00] Caller 10 (Tim):  
-Well, that's hard to say. Doing the Philadelphia experiment, it can happen like that, or well, it just depends.
+Well, that's hard to say. Doing the Philadelphia Experiment, it can happen like that, or well, it just depends.
 
 [01:19:08] Art Bell:  
 Now, it's worth reminding Madman at this point that
@@ -2321,7 +2321,7 @@ Yeah,
 He could possibly get killed over it. Yeah.
 
 [01:19:15] Art Bell:  
-Well, well, even if he gets through, let's say he gets through. Remember the results of the Philadelphia experiment? Sailors were like half, you know, buried in the deck. It was horrible. You remember that?
+Well, well, even if he gets through, let's say he gets through. Remember the results of the Philadelphia Experiment? Sailors were like half, you know, buried in the deck. It was horrible. You remember that?
 
 [01:19:27] Caller 10 (Tim):  
 Yes, and I also heard that people who did survive were crazy over it. Just went totally crazy.
@@ -2666,7 +2666,7 @@ Hi, this is Chris from Eastern Kentucky.
 Hello, Chris.
 
 [01:37:19] Caller 17 (Chris):  
-I was just wondering. I don't think anyone's brought this up yet, but you've kind of hit on it here and there with the Philadelphia experiment stuff. But what might be the biological implications to you when you go through it?
+I was just wondering. I don't think anyone's brought this up yet, but you've kind of hit on it here and there with the Philadelphia Experiment stuff. But what might be the biological implications to you when you go through it?
 
 [01:37:34] Art Bell:  
 Oh, severe! I mean, he could be a French fry.
@@ -2968,7 +2968,7 @@ Hi, Art. Hi, Madman.
 Yes, hi.
 
 [01:48:28] Caller 19 (Pete):  
-Just real quick, if the Philadelphia experiment really did happen, you know, the government picked up a lot of it. Oh, by the way, my name's Pete in Anchorage.
+Just real quick, if the Philadelphia Experiment really did happen, you know, the government picked up a lot of it. Oh, by the way, my name's Pete in Anchorage.
 
 [01:48:35] Art Bell:  
 Yes, Pete, Anchorage, Alaska.
@@ -3355,7 +3355,7 @@ Yeah, and one last thing.
 Yes.
 
 [01:59:19] Caller 25 (Brian):  
-I know some people mentioned this Montauk Project. I heard something about an alternative one, two, and three, and then Philadelphia experiment all tied in.
+I know some people mentioned this Montauk Project. I heard something about an alternative one, two, and three, and then Philadelphia Experiment all tied in.
 
 [01:59:27] Art Bell:  
 Yep.
