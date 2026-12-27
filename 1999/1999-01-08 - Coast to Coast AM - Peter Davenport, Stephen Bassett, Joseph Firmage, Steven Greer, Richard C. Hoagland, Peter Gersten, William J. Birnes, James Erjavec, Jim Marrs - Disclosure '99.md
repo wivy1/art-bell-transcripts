@@ -507,7 +507,7 @@ Yes, we have spoken before, actually, quite recently.
 And Stephen Bassett. So, Stephen, your turn.
 
 [01:03:04] Stephen Bassett:  
-Well, I think the thing that's nice about them being able to appear together is they have two, they have one thing very significant in common. I think it's fair to say that there is no lack of work and opportunities available for someone who can do emergency room doctoring, or someone who can build internet companies. Both of these men, nevertheless, have really made momentous decisions to devote their life almost in total to pressing these issues on behalf of not simply themselves by any means, but the larger community. And it's just great to see them on the same show. I know Stephen that you also had some strong thoughts about the M12 MJ-12 documents. I wonder what you'd like to comment on that. Maybe you have a question for Joe.
+Well, I think the thing that's nice about them being able to appear together is they have two, they have one thing very significant in common. I think it's fair to say that there is no lack of work and opportunities available for someone who can do emergency room doctoring, or someone who can build internet companies. Both of these men, nevertheless, have really made momentous decisions to devote their life almost in total to pressing these issues on behalf of not simply themselves by any means, but the larger community. And it's just great to see them on the same show. I know Steven that you also had some strong thoughts about the M12 MJ-12 documents. I wonder what you'd like to comment on that. Maybe you have a question for Joe.
 
 [01:03:49] Steven Greer:  
 Oh well, I don't have so much a question for Joe. My only comment on is that the MJ-12 documents, the new ones that have come out, the SOM 1-01. I think the jury is very much still out. And one of the things I would say, and this is sort of a case study in how these sort of things should be managed.
@@ -530,7 +530,7 @@ And let's not limit our parameters because there are a lot of high-quality docum
 Right.
 
 [01:07:19] Art Bell:  
-I take it both gentlemen, Joe and Stephen, are available. No doubt have email addresses available on their websites, gentlemen.
+I take it both gentlemen, Joe and Steven, are available. No doubt have email addresses available on their websites, gentlemen.
 
 [01:07:29] Steven Greer:  
 Right. `www.cseti.org` is how you can reach me.
