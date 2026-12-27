@@ -862,24 +862,34 @@ Yes. This art?
 Yes, it is.
 
 [01:27:48] Caller 1:  
-Yes, hi. Glad I got through. What I have to say is kind of in line with what your guest has had to say about chemtrails, and it also carries on into something even oh, it's going to blow your mind. I received a email from a gentleman who was a friend of my father's, and this man had worked closely with the CDC. He had been fired from his job for sending my father a letter informing him way back when, before public disclosure about AIDS had come through, warning him about that, so I know that this man's information was, you know, is something that you could take.
+Yes, hi. Glad I got through. What I have to say is kind of in line with what your guest has had to say about chemtrails, and it also carries on into something even oh, it's going to blow your mind. I received a email from a gentleman who was a friend of my father's, and this man had worked closely with the CDC. He had been fired from his job for sending my father a letter informing him way back when, before public disclosure about AIDS had come through, warning him about that, so I know that this man's information was, you know, is something that you could take for granted.
 
 [01:28:36] Art Bell:  
 So, in other words, some man emailed your father and told him about AIDS before it ever became public.
 
-This
-
 [01:28:42] Caller 1:  
-Was before email. Okay, he wrote him a letter.
+This was before email.
+
+[01:28:45] Art Bell:  
+Oh, okay.
+
+[01:28:45] Caller 1:  
+He wrote him a letter.
 
 [01:28:46] Art Bell:  
-I got you. All right. So you trust the man as a source? What's he
+I got you. All right. So you trust the man as a source? What's he saying now?
 
 [01:28:49] Caller 1:  
-Saying now? He emailed me with an attachment, stating in it, and I'll try and put it in a nutshell because I don't know how much time I have to talk about this. that what's to come is on or about November the 14th. You're going to see a major pullout in the stock market, and the reason behind that is, you know, I'll get to that. On or about the turn of the century, of course, the new year, he alluded to in his letter. I'm not going to use any exact quotes because he writes in quite a unique fashion, and you might recognize that. Yes, that several major U.S. cities will be destroyed, and he said that the government is going to allude to possible extraterrestrial source of this occurrence. said that the reason will be that in order to jump into a type of martial law, you've got to have an emergency, right? You've got to have an emergency, and so
+Correct. He emailed me with an attachment, stating in it, and I'll try and put it in a nutshell because I don't know how much time I have to talk about this. that what's to come is on or about November the 14th. You're going to see a major pullout in the stock market, and the reason behind that is, you know, I'll get to that. On or about the turn of the century, of course, the new year, he alluded to in his letter, and I'm not going to use any exact quotes because he writes in quite a unique fashion, and you might recognize that. Yes, that several major U.S. cities will be destroyed, and he said that the government is going to allude to possible extraterrestrial source of this occurrence. He said that the reason will be that in order to jump into a type of martial law-
+
+[01:30:17] Art Bell:  
+You've got to have an emergency, right?
+
+[01:30:19] Caller 1:  
+You've got to have an emergency, correct.
 
 [01:30:20] Art Bell:  
-You're saying they're going to cook it up, and it's coming soon.
+And so you're saying they're going to cook it up, and it's coming soon.
 
 [01:30:23] Caller 1:  
 Correct. And that the in order for this to happen, we have to have the old common enemy. He said that the U.S. troops right now there aren't enough in action to support such action in the United States as it exists.

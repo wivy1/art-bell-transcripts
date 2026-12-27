@@ -1457,21 +1457,19 @@ I appreciate the call, sir.
 Thank you,
 
 [01:21:29] Art Bell:  
-Thank you. Yeah, I don't think I'd keep driving. I mean, I would take that as a sign. Green hooded, no face, Left lane, stop car. Take keys. Airl taxi. West of the Rockies. You are on the air. Good morning.
+Thank you. Yeah, I don't think I'd keep driving. I mean, I would take that as a sign. Green hooded, no face, Left lane, stop car. Take keys. Hail taxi. West of the Rockies. You are on the air. Good morning.
 
 [01:21:53] Caller 11:  
-Yeah, thanks, Art. This little story, and I, and it's going to hit maybe a little bit personal for you.
+Yeah, thanks, Art. This little story, and I, and it's going to hit maybe a little bit personal for you and-
 
 [01:22:01] Art Bell:  
-That's right. Where
-
-Are you,
+That's all right. Where are you?
 
 [01:22:02] Caller 11:  
-Ed Dames,
+Ed Dames. In Nipomo, California.
 
-[01:22:02] Art Bell:  
-In Napa, California? Oh, I know Napa. All right.
+[01:22:04] Art Bell:  
+Nipo- Oh, I know Nipomo. All right.
 
 [01:22:06] Caller 11:  
 I had my brother was murdered on October 24th of last year. Or actually, he supposedly disappeared on October 19th, which was about three days after I was on the air with you and Ed Dames talking about Taylor Kramer's purported suicide.

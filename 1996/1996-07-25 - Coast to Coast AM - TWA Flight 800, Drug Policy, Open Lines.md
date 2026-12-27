@@ -109,12 +109,16 @@ Let us recall some evil deeds with attorneys employed by the ACLU that that are 
 Thank you. Yeah. And then there's lawyers with no ideological preference at all. Their only preference is for color, and that color is green. West of the Rockies, you're on the air. Hello.
 
 [00:27:48] Caller 2:  
-Good morning, Art. Good morning to you.
+Good morning, Art.
 
-Let me be the first to wish you bon voyage. Have a great vacation.
+[00:27:49] Art Bell:  
+Good morning to you.
+
+[00:27:50] Caller 2:  
+Let me be the first to wish you bon voyage. Have a great vacation. And-
 
 [00:27:54] Art Bell:  
-Oh, now I got a week. I've got a week.
+Oh, now I got a week. I've got a week. Yeah.
 
 [00:27:55] Caller 2:  
 I know, but let me be the first.
@@ -123,13 +127,31 @@ I know, but let me be the first.
 Thank you.
 
 [00:27:59] Caller 2:  
-In case I don't get in, and the next. I see. All right. And I hope you get plenty of pictures to get up, so we can all visit and. Oh, you. What your vacation was like?
+In case I don't get in in the next-
+
+[00:28:01] Art Bell:  
+Oh, I see. All right.
+
+[00:28:02] Caller 2:  
+And I hope you get plenty of pictures to get up, so we can all visit and-
+
+[00:28:08] Art Bell:  
+Oh, you can-
+
+[00:28:08] Caller 2:  
+See what your vacation was like.
 
 [00:28:09] Art Bell:  
 You can depend on it.
 
 [00:28:11] Caller 2:  
-And a comment about the other night when people were calling in, saying, suggesting that you take up remote viewing. Yes. My brother and I had a long discussion, and we thought of someone that would even be better than you.
+And a comment about the other night when people were calling in, saying, suggesting that you take up remote viewing.
+
+[00:28:18] Art Bell:  
+Hmm! Yes.
+
+[00:28:19] Caller 2:  
+My brother and I had a long discussion, and we thought of someone that would even be better than you.
 
 [00:28:23] Art Bell:  
 Who?

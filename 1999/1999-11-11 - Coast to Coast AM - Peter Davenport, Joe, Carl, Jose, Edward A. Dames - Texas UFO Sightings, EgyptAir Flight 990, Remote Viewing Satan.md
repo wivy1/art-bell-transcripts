@@ -1655,23 +1655,25 @@ Depending on what you believe, you may do it over again.
 Well, we you know that's problematic, but I'm we're here and now right here where the you know rubber meets the road and the focus is generally in this narrow bandwidth of time right here in this physical reality that we're in.
 
 [02:11:54] Art Bell:  
-Are you willing?
-
-Are you
+Are you willing? Are you willing?
 
 [02:11:55] Edward A. Dames:  
-Willing? How do we optimize that? That
+How do we optimize that? That was-
 
 [02:11:58] Art Bell:  
-Was well.
-
-I guess you give that a lot of thought when you face your own mortality. So, you know, obviously I've got to ask, and you don't have to answer. What did you find out about your own death?
+Well, I guess you give that a lot of thought when you face your own mortality. So, you know, obviously I've got to ask, and you don't have to answer. What did you find out about your own death?
 
 [02:12:10] Edward A. Dames:  
-In terms of the the
+In terms of the-
 
 [02:12:12] Art Bell:  
-What did you want to find out? Yeah. What did you want to find out? How long you have? The manner of your death?
+What did you want to find out?
+
+[02:12:12] Edward A. Dames:  
+The event itself?
+
+[02:12:14] Art Bell:  
+Yeah. What did you want to find out? How long you have? The manner of your death?
 
 [02:12:18] Edward A. Dames:  
 No.

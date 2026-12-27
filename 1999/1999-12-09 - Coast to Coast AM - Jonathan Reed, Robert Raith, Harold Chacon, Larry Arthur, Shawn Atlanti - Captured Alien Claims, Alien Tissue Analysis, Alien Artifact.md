@@ -1893,16 +1893,22 @@ Yes, sir. Okay.
 And I rolled it up inside the thermal blanket just like you'd roll up a sleeping bag.
 
 [02:29:05] Art Bell:  
-And
+Mm-hmm.
 
 [02:29:06] Jonathan Reed:  
-I had two straps from my pack. I tied it around kind of midpoint and I figured I'd drag it over to the hillside, which was, you know, probably 60 feet from where I was standing, and pile rocks on top of it, and, or, you know, some branches to sort of a temporary
+And I had two straps from my pack. I tied it around kind of midpoint and I figured I'd drag it over to the hillside, which was, you know, probably 60 feet from where I was standing, and pile rocks on top of it, and, or, you know, some branches to kind of-
 
 [02:29:24] Art Bell:  
-Burial place.
+Sort of a temporary burial place.
 
 [02:29:25] Jonathan Reed:  
-Well, to keep it from the animals, what I was thinking.
+Well, to keep it from the animals-
+
+[02:29:28] Art Bell:  
+Yep.
+
+[02:29:28] Jonathan Reed:  
+What I was thinking.
 
 [02:29:29] Art Bell:  
 Yep, yep.
@@ -1917,12 +1923,10 @@ Not that heavy, and you had a lot of adrenaline going.
 Oh, I was moving on adrenaline like you couldn't believe.
 
 [02:29:52] Art Bell:  
-Mm hmm.
-
-So
+Mm hmm. So you made it-
 
 [02:29:53] Jonathan Reed:  
-You. I grabbed it. I went over to the hillside. I tried to dig out some rocks. I didn't have a shovel. I had nothing as far as tools other than a camping knife, and these rocks were not giving themselves up. Because this is a mountainous area. This is not just a park or you know in the lowerlands.
+So I grabbed it. I went over to the hillside. I tried to dig out some rocks. I didn't have a shovel. I had nothing as far as tools other than a camping knife, and these rocks were not giving themselves up. Because this is a mountainous area. This is not just a park or you know in the lowerlands.
 
 [02:30:13] Art Bell:  
 Got you.
