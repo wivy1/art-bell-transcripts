@@ -1623,7 +1623,7 @@ Discharged.
 [01:05:36] Caller 11:  
 I started getting-
 
-[01:06:00] Art Bell:  
+[01:06:21] Art Bell:  
 Well, this was certainly interesting. We are now on a backup system, everybody. A backup system, and that one caller that I had on the air. I guess we were about in the middle of his transmission, his telephone call, which was one of the strangest ones I've ever had, and the entire transmitting system by satellite went down here, and we were notified we were off the air, and it would appear to be from this end, and some sort of massive transmit failure. So we are now using a backup system to be on the air, and not that I would normally believe this kind of thing, mind you, but I can't help but wonder if somebody zapped us in some way. We'll find out. East of the Rockies, you're on the air. Hello.
 
 [01:07:16] Caller 12:  

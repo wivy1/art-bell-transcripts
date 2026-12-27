@@ -3578,10 +3578,22 @@ That's right. In other words, they went no go or off alert, and they could not b
 And what does that mean? Does that mean that the system has detected that there is some sort of malfunction in the missile or in the mechanism that would launch it? Something faulty, and so it begins an auto shutdown.
 
 [02:52:28] Robert Salas:  
-That's correct. That's basically was some problem within the system, so that the missile could not be properly launched, and so the system warned us that the missile had gone off alert and not launchable. And this happened to at least my original recollection was that we lost just about all of them. But I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both. Did they? It was somewhere between five and ten missiles that we lost. Then.
+That's correct. That's basically it. There's- there was some problem within the system, so that the missile could not be properly launched, and so the system warned us that the missile had gone off alert and not launchable. And this happened to at least my original recollection was that we lost just about all of them. But I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both-
+
+[02:53:15] Art Bell:  
+Did they-
+
+[02:53:16] Robert Salas:  
+It was somewhere between five and ten missiles that we lost that-
 
 [02:53:18] Art Bell:  
-All right. Did they? Did they go offline simultaneously, one after the other, over what kind of period of time? Can you?
+All right.
+
+[02:53:19] Robert Salas:  
+That day.
+
+[02:53:19] Art Bell:  
+Did they- did they go offline simultaneously, one after the other, over what kind of period of time? Can you?
 
 [02:53:24] Robert Salas:  
 Yeah, a very short period of time. They started shutting down sequentially, not numerically sequentially, but one right after another.
@@ -3908,7 +3920,13 @@ Right.
 Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
 [03:26:15] Bob Kaminski:  
-Art, to my knowledge, that happened only once to us. Now, it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had 10 missiles go down.
+Art, to my knowledge, that happened only once to us. Now, it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight-
+
+[03:26:31] Art Bell:  
+Echo-
+
+[03:26:31] Bob Kaminski:  
+Because it was the one that had 10 missiles go down.
 
 [03:26:34] Art Bell:  
 What are the odds of 10 missiles?
@@ -3917,7 +3935,7 @@ What are the odds of 10 missiles?
 Impossible.
 
 [03:26:36] Art Bell:  
-Impossible.
+Impossible?
 
 [03:26:37] Bob Kaminski:  
 It's absolutely impossible. Even if the power leading to the sites go down, these sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities, it's virtually impossible to shut down 10 sites.
