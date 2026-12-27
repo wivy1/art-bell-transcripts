@@ -391,7 +391,7 @@ Charleston, South Carolina. South Carolina. And I'm a police officer, and that d
 But yes, it does.
 
 [00:47:59] Caller 3:  
-Anyway, I have had numerous experiences with entities, and I would probably say in my lifetime, thirty years, I would say probably ten or fifteen.
+Anyway, I have had numerous experiences with entities, and I would probably say in my lifetime, 30 years, I would say probably 10 or 15.
 
 [00:48:09] Art Bell:  
 How long have you been a police officer?

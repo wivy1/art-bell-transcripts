@@ -565,7 +565,7 @@ I see. Now, now, are you sure? I mean, I do see these things. Now that you bring
 Well, until I would go to the moon, Art, I would have to leave that possibility open. I personally am 95% positive that what I'm looking at are artificial anomalies.
 
 [01:00:18] Art Bell:  
-All right. Well, we haven't been back. How long has it been since we've been to the moon? Thirty.
+All right. Well, we haven't been back. How long has it been since we've been to the moon? 30.
 
 [01:00:22] Don Ecker:  
 Well, it's been 1972. It's been almost 30 years.

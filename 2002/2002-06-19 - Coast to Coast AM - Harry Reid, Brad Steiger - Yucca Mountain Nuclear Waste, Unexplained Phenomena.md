@@ -914,7 +914,7 @@ Yes,
 And double rows of teeth. You say, is that really true?
 
 [01:15:44] Brad Steiger:  
-That is really true, and a couple mounds have been found, not with as many as the one with sixty-eight.
+That is really true, and a couple mounds have been found, not with as many as the one with 68.
 
 [01:15:52] Art Bell:  
 But where was that?

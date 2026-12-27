@@ -827,7 +827,7 @@ Many years ago. Many years ago, it was against a group of what we thought were h
 How many years ago, Ed, was this?
 
 [01:00:10] Edward A. Dames:  
-About thirteen.
+About 13.
 
 [01:00:12] Art Bell:  
 It was during the military program.

@@ -2053,13 +2053,13 @@ Hold on, caller. Hold on. Question. Go ahead, Gillian.
 I just wanted to know how long. If you can remember how long you've been having it, a year or two years. Do you know?
 
 [02:13:27] Caller 16 (Andrew):  
-At least twenty.
+At least 20.
 
 [02:13:29] Art Bell:  
 Oh my.
 
 [02:13:30] Gillian Holloway:  
-Twenty?
+20?
 
 [02:13:31] Caller 16 (Andrew):  
 Yeah,

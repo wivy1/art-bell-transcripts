@@ -1473,7 +1473,7 @@ Well, Stan raises an interesting point about the possibility of time travel, and
 But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on 40 years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, 6,000 years. That's it. That's the lifespan of Earth.
 
 [01:34:48] H. Paul Shuch:  
-I thought he put it more like four thousand.
+I thought he put it more like 4,000.
 
 [01:34:50] Stanton Friedman:  
 What?

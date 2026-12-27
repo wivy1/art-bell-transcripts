@@ -626,7 +626,7 @@ Huh. That is young.
 Well, we've had, as I said, a number of AIDS patients, and of course they have died quite young. Our youngest patient was actually about. Let's see, she was only about 18, I believe. Our oldest patient was actually 99.
 
 [01:12:36] Art Bell:  
-Ninety-nine.
+99.
 
 [01:12:38] Brian Shock:  
 So yes, it's all over the board there.

@@ -74,7 +74,7 @@ An artificial rose under my wife's pillow that came from a vase in another part 
 Oh, all right. So it's yourself, your wife, your son?
 
 [00:05:20] Tom:  
-Yes, everybody has experienced something except for my youngest daughter, who's fourteen.
+Yes, everybody has experienced something except for my youngest daughter, who's 14.
 
 [00:05:26] Art Bell:  
 Have you actually seen anything move in the air, that kind of thing?

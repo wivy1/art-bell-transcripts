@@ -1223,7 +1223,7 @@ Well, and actually that brings up something really interesting, and I meant to m
 Right. So kind of just you know eliminates the idea of having to store this stuff for 100,000 years because well you know I mean by that time I don't, you know, if humanity hasn't killed each other off by then, then you know, I think we'd have the power to, you know, we've have evolved the technology to get to that point because, I mean, it was only 150 years ago we had electricity, and 75 years ago that we got the first nuclear power, and you know, 150 years from now, who knows? You know.
 
 [01:49:07] Art Bell:  
-Yes, you're right. 150 years from now, who knows? And so, 100,000 or a million.
+Yes, you're right. 150 years from now, who knows? And so, 100,000 or 1 million.
 
 [01:49:13] Caller 6 (Jared):  
 Yeah, I can't. I mean, you can't even fathom ideas that far off into the future, but you can see the progression of technology easily getting to that point within the next 100, 150 years. So your storage problems shorten down dramatically into hundreds of years instead of hundreds of thousands. Art, great, great show, big fan, longtime listener, great guest.
