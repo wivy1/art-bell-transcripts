@@ -1226,12 +1226,15 @@ Yes.
 That's right.
 
 [01:35:38] Linda Moulton Howe (recording):  
-On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules that seem to somehow be attached or also embedded. Now what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished, and they may have been exposed to other things. That part's hard to know. Well, a question still hanging is, even if they are all aluminum on the outside, could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares that we talked about.
+On that and on what we're calling the little vent were granules that were different. These turned out to be 10% manganese, 10% iron, and 80% aluminum. I'm talking now only in little granules that seem to somehow be attached or also embedded. Now what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished, and they may have been exposed to other things. That part's hard to know. Well, a question still hanging is, even if they are all aluminum on the outside, could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had, with your permission, Art, he had cut into one of the little five squares-
 
-[01:36:39] Art Bell (recording):  
+[01:36:38] Art Bell (recording):  
 Yes.
 
-[01:36:39] Unknown Speaker 1 (recording):  
+[01:36:38] Linda Moulton Howe (recording):  
+That we talked about.
+
+[01:36:39] Art Bell (recording):  
 Yes.
 
 [01:36:39] Linda Moulton Howe (recording):  
@@ -2090,12 +2093,6 @@ Right. Right, right. But I'm just saying in regards to this contract with Americ
 
 [02:21:31] Art Bell:  
 Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of '94 can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.
-
-[02:22:16] Unknown Speaker 2:  
-The world was on fire,
-
-[02:22:28] Unknown Speaker 3:  
-And no one can save me
 
 [02:22:50] Art Bell:  
 Top of the morning, everybody. Good to be with you. With respect to the report by Linda Moulton Howe on the scientific tests on parts, parts. Go back and read the letters on the internet on my web page. They will, of course, also be published in our newsletter with photographs of the parts. By the way, that'll be in the next newsletter. Just thought you ought to know that. High quality photographs that I took of them, and I want to tell you something. Go back and read the letters. If you read the letters, you will see that the person who sent the materials claimed that his grandfather indeed said they would turn out to be tested as pure extract aluminum. That is exactly the test that came back. Now I have no way of knowing that doesn't validate these materials as being from anywhere else or anything else. Doesn't do any of that. It simply validates what was written in the letters prior to the testing. It doesn't mean these are extraterrestrial. It doesn't mean anything at all. It simply means the man had the correct information in the letter. But do by all means go back now and reread with the testing in mind. Reread the letters that are posted on the internet that have been there now for some time. Read those carefully, both of them. West of the Rockies, you're on the air. Hi.
