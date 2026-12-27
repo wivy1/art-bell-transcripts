@@ -1107,7 +1107,7 @@ You just don't come up with an answer. We are missing something fundamental here
 Fundamental, interesting. So that whatever it is might change our whole view of planetary science.
 
 [01:14:52] John Dvorak:  
-That's right. And what's out there? Remember, Pluto is just one of maybe ten thousand, a hundred thousand objects like that out there, and so what are those things like?
+That's right. And what's out there? Remember, Pluto is just one of maybe 10,000, 100,000 objects like that out there, and so what are those things like?
 
 [01:15:06] Art Bell:  
 Yes, indeed. Okay, that's just

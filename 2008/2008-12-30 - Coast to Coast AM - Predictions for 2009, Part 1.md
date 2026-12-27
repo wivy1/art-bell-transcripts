@@ -142,7 +142,7 @@ Hi, and I have a prediction for 2009, and it relates to the fact that I am emoti
 Okay. Yeah, so your prediction is Kepler will find one or what?
 
 [00:20:18] Caller 3 (Bill):  
-Well, Kepler is there's a saying now. They don't know right now yet, but they're saying tentatively it could find a hundred.
+Well, Kepler is there's a saying now. They don't know right now yet, but they're saying tentatively it could find 100.
 
 [00:20:24] Art Bell:  
 Okay, what is your prediction?

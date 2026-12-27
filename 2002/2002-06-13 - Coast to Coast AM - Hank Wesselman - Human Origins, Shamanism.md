@@ -1759,7 +1759,7 @@ People were in shock. And I talked a little bit about this phenomenon which had 
 And it's getting worse.
 
 [01:49:41] Hank Wesselman:  
-Well, half the world's population. You know, we passed the six billion mark.
+Well, half the world's population. You know, we passed the 6 billion mark.
 
 [01:49:44] Art Bell:  
 Yes.

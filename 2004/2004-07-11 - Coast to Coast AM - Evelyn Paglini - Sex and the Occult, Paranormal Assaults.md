@@ -1824,7 +1824,7 @@ Good morning.
 Hi.
 
 [02:12:20] Caller 11:  
-Hi. I am the girl that spoke with you and Art a couple years ago, and I was being attacked not just by one, but up to fifteen at a time. You sent me some stuff in the mail, in which I did. I had so much fear at the time that this was happening, and I went and I followed what you had suggested for me to do, and as I called you along the way,
+Hi. I am the girl that spoke with you and Art a couple years ago, and I was being attacked not just by one, but up to 15 at a time. You sent me some stuff in the mail, in which I did. I had so much fear at the time that this was happening, and I went and I followed what you had suggested for me to do, and as I called you along the way,
 
 [02:12:44] Art Bell:  
 I think I remember your call.

@@ -1847,7 +1847,7 @@ Nothing. Just these black and white feathers for about fifteen twenty minutes.
 I mean, like hundreds of them.
 
 [02:07:18] Caller 16 (Debra):  
-I would say what I could count was probably between fifty and one hundred.
+I would say what I could count was probably between 50 and 100.
 
 [02:07:22] Art Bell:  
 Hold on a sec. All right, we're. Yeah. By the way, Ian Gomm, who sings this song, sent me an email the other day. Maybe we'll have him on. I'm Art Bell.

@@ -895,7 +895,7 @@ Well, I've got a friend that is a distributor of these things, and he sells on t
 And I wonder where they're all going.
 
 [01:11:51] Roger Tolces:  
-Well, the point is, is he's only one of maybe ten.
+Well, the point is, is he's only one of maybe 10.
 
 [01:11:54] Art Bell:  
 Oh yes.

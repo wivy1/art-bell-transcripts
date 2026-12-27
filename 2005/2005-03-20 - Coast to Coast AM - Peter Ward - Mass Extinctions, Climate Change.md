@@ -1022,7 +1022,7 @@ Well, the problem is too that if you get past a certain temperature range, they 
 Yes.
 
 [01:12:18] Peter Ward:  
-I mean, they have a pretty critical temperature threshold, and what we're doing now is again the temperature rises are historic, and the rate at which it seems to be going up-and this is what spooks me again-is looking at past some of the past mass extinctions. There are about fifteen past mass extinctions, and we can only find one of them that's been caused by asteroid impact, and the other fourteen all seem to be related to rapid rise in carbon dioxide.
+I mean, they have a pretty critical temperature threshold, and what we're doing now is again the temperature rises are historic, and the rate at which it seems to be going up-and this is what spooks me again-is looking at past some of the past mass extinctions. There are about 15 past mass extinctions, and we can only find one of them that's been caused by asteroid impact, and the other 14 all seem to be related to rapid rise in carbon dioxide.
 
 [01:12:47] Art Bell:  
 Do you project this scenario to the universe in general? In other words, when we're talking about the possibility of alien or intelligent life evolving on another planet somewhere, do you think it unlikely because they go through exactly the same cycles that you're talking to us about us going through right now? In other words, if in another 100 years it's going to look as you've suggested in 200 years, who knows? I mean, I can see that after a while we wouldn't have the ability to contact anybody else, much less the will. We might not even be here. So, is that what happens on planet after planet after planet? These cycles that eradicate life, generally.

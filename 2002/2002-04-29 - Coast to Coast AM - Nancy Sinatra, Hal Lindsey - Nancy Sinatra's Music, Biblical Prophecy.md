@@ -1106,7 +1106,7 @@ Yes, it is. You know, I remember back in the 1970s when they were talking about 
 Well, naturally, more mouths.
 
 [02:11:03] Hal Lindsey:  
-That was the first, but that's only one part of it. But just to give you an idea of the exponential part of it is when I was, it took from the beginning of civilization to 1850 to reach the first one billion in population, from 1850 to 1930 to reach the second billion, from 1930 to 1960 the fourth billion, from '60 to '75 the fifth billion, from '75 until just before 2000 over six billion.
+That was the first, but that's only one part of it. But just to give you an idea of the exponential part of it is when I was, it took from the beginning of civilization to 1850 to reach the first 1 billion in population, from 1850 to 1930 to reach the second billion, from 1930 to 1960 the fourth billion, from '60 to '75 the fifth billion, from '75 until just before 2000 over 6 billion.
 
 [02:11:38] Art Bell:  
 Yes.

@@ -801,7 +801,7 @@ Now down to the number, I ask that question. Now, when I did my research for Gra
 Wow.
 
 [01:10:19] Tess Gerritsen:  
-And what Columbia was STS-107. We've had two disasters in the shuttle program, out of about a hundred. He was right on the money.
+And what Columbia was STS-107. We've had 2 disasters in the shuttle program, out of about 100. He was right on the money.
 
 [01:10:27] Art Bell:  
 Mm hmm.

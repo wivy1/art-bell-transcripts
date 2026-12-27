@@ -701,7 +701,7 @@ No, that's right. So eventually, what happened?
 Well, eventually they flew away.
 
 [01:24:55] Art Bell:  
-They flew away. Okay. Well, there you've got it. That's a report from here in the Philippines, here in Manila, because of course it's a very large city. I think we're a city of eleven million, fifteen million. I don't know, a lot of people here. The air is, as you would imagine, in a city for the most part, and there's a great deal of humidity. So rarely do you get to see but one or two stars, and of course the moon. Now, when you get out of the city, you get into the mountainous areas here in the Philippines, or down, for example, into the area off Cebu, as he mentioned, you might have very clear skies, save the humidity factor. They're everywhere, aren't they? West of the Rockies, in El Paso, Texas. Donna, you're on the air.
+They flew away. Okay. Well, there you've got it. That's a report from here in the Philippines, here in Manila, because of course it's a very large city. I think we're a city of 11 million, 15 million. I don't know, a lot of people here. The air is, as you would imagine, in a city for the most part, and there's a great deal of humidity. So rarely do you get to see but one or two stars, and of course the moon. Now, when you get out of the city, you get into the mountainous areas here in the Philippines, or down, for example, into the area off Cebu, as he mentioned, you might have very clear skies, save the humidity factor. They're everywhere, aren't they? West of the Rockies, in El Paso, Texas. Donna, you're on the air.
 
 [01:25:41] Caller 9 (Donna):  
 Hi there. Hi. How are you?

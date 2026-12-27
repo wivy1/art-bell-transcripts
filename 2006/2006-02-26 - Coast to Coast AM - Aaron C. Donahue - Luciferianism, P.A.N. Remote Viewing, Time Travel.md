@@ -368,7 +368,7 @@ Well, I ran a little thought experiment, and a
 Thought experiment.
 
 [00:26:02] Caller 5 (Glenn):  
-Yeah, regarding the amount of biomass versus, let's say, in pre-Columbian times. Yes, that's not fair because we want to go worldwide. So they estimate the population of African elephants in pre-Columbian times at and/or up to a hundred million.
+Yeah, regarding the amount of biomass versus, let's say, in pre-Columbian times. Yes, that's not fair because we want to go worldwide. So they estimate the population of African elephants in pre-Columbian times at and/or up to 100 million.
 
 [00:26:30] Art Bell:  
 I see lots and lots of methane.

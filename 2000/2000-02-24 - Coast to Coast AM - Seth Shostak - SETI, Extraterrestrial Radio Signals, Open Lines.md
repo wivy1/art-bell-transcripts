@@ -584,7 +584,7 @@ Well, okay, you're right. We ought to give her credit for perseverance there. Bu
 Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money. It doesn't happen very often, but it does happen.
 
 [00:46:42] Seth Shostak:  
-Well, okay, fair enough. She might have been able to do it with one channel, but you know, we figured that's a bit of a long shot. So that's why we try and monitor as many channels as we can. Twenty-eight million's not a magic number or anything. It just happens to be the number that this equipment can handle. But the consequence of that is we don't sit around with earphones because there's no way you could do that to keep tabs on that many channels. So that's why you see all the computers here. They're actually doing the listening.
+Well, okay, fair enough. She might have been able to do it with one channel, but you know, we figured that's a bit of a long shot. So that's why we try and monitor as many channels as we can. 28 million's not a magic number or anything. It just happens to be the number that this equipment can handle. But the consequence of that is we don't sit around with earphones because there's no way you could do that to keep tabs on that many channels. So that's why you see all the computers here. They're actually doing the listening.
 
 [00:47:13] Art Bell:  
 Well, you're not going to believe this, and you never know what has happened. But guess what's come up on the SETI Cam.

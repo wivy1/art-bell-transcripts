@@ -440,7 +440,7 @@ Well, we're looking seriously at the enrichment because it makes the vehicle a l
 Does putting a deposit on one of these right now mean that you'll get one of the first ones?
 
 [00:47:47] Paul Moller:  
-Yes, yes. Depending on the size of the deposit, you could be one of the first one hundred, one of the first two hundred, or one of the first three hundred. Most of the people right now in the are in the one hundred to two hundred because that's a modest deposit.
+Yes, yes. Depending on the size of the deposit, you could be one of the first 100, one of the first 200, or one of the first 300. Most of the people right now in the are in the 100 to 200 because that's a modest deposit.
 
 [00:47:59] Art Bell:  
 Yes, like how much?
@@ -1586,7 +1586,7 @@ Right, right. Yeah, we do some welding right now. I think eventually there'll be
 All right. Well, look, we're out of time for the program, but coming up in the spring, this is kind of, I'm sure, the next time my listeners will suddenly hear from and or see you this coming spring. Big demonstration above the lake, and that'll be covered by the major media. Correct?
 
 [02:07:55] Paul Moller:  
-That's correct. Yeah, we have about 600 TV magazines, newspapers, radio stations, etc., signed up for the attendance, and I'm sure as we get closer, that's going to get closer to a thousand.
+That's correct. Yeah, we have about 600 TV magazines, newspapers, radio stations, etc., signed up for the attendance, and I'm sure as we get closer, that's going to get closer to 1,000.
 
 [02:08:10] Art Bell:  
 My friends, I wish you all the luck in the world with the Skycar.

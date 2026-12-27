@@ -444,7 +444,7 @@ Yes, I do. It is a situation where if you have three major religions converging 
 World War Three: a great misunderstanding. John, you refer or Nostradamus hints apparently to a black or dark leader describing what the press is calling atomic ayatollahs, and you mentioned ayatollahs earlier as sort of driving all of this from Iran. Do you have any information or knowledge with regard to whether there is an Islamic bomb?
 
 [01:26:25] John Hogue:  
-Well, there already is an Islamic bomb. Pakistan has a few dozen, maybe twenty-five.
+Well, there already is an Islamic bomb. Pakistan has a few dozen, maybe 25.
 
 [01:26:31] Art Bell:  
 Yes.
