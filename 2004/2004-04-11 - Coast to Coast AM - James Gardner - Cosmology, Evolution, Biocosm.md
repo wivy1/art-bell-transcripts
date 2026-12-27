@@ -1055,19 +1055,37 @@ You are a big proponent for germline therapy, is that correct?
 Well, I'm I think it's coming. I'm not necessarily. I think it's virtually inevitable.
 
 [01:23:03] Art Bell:  
-I would think you'd be a proponent of it with your theory.
+I would think you'd be a proponent of it with your theory. I mean, is it-
 
 [01:23:06] James Gardner:  
 I'm a limited proponent of it.
 
 [01:23:08] Art Bell:  
-Oh, really? Yeah. What are those? What are those limits?
+Oh, really?
+
+[01:23:09] James Gardner:  
+Yeah, because I think that it-
+
+[01:23:09] Art Bell:  
+What are those-
+
+[01:23:10] James Gardner:  
+I think it's-
+
+[01:23:10] Art Bell:  
+What are those limits?
 
 [01:23:11] James Gardner:  
 Well, I think that the thing that we have to think through very carefully is how it might be used to essentially discriminate against less people that aren't kind of artificially manipulated.
 
 [01:23:35] Art Bell:  
-Now, why the Gattaca theory? Why would an optimist do such thinking?
+Now, why-
+
+[01:23:36] James Gardner:  
+The Gattaca theory.
+
+[01:23:37] Art Bell:  
+Why would an optimist do such thinking?
 
 [01:23:40] James Gardner:  
 Well, because I think in every technology there is a dark side.
