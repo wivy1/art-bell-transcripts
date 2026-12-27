@@ -407,7 +407,7 @@ He's a prize-winning journalist. He's written a 600-page book. He took five year
 That's true.
 
 [00:46:55] Moira Timms:  
-So things like that are very compelling. And I'll tell you now what Gordon Michael told me. He said, "Watch Egypt in '96." He said, "The stuff that will be discovered in '96." I think I'm quoting here. He said, "Will leave people gasping." Gossiping. Gasping. Gasping.
+So things like that are very compelling. And I'll tell you now what Gordon-Michael told me. He said, "Watch Egypt in '96." He said, "The stuff that will be discovered in '96." I think I'm quoting here. He said, "Will leave people gasping." Gossiping. Gasping. Gasping.
 
 [00:47:14] Art Bell:  
 Oh, gasping!
@@ -422,7 +422,7 @@ Your English accent is to me every now and then. Gasping. Gordon-Michael Scallio
 Yes.
 
 [00:47:27] Art Bell:  
-Well, I know there has been a new chamber recently confirmed as discovered, and Gordon Michael's indicating there's going to be a lot more in the year to come.
+Well, I know there has been a new chamber recently confirmed as discovered, and Gordon-Michael's indicating there's going to be a lot more in the year to come.
 
 [00:47:38] Moira Timms:  
 Yes, there have been myths that have come down to us through the Greek historians, you know Herodotus and Eudocy. Some of the Arabic sources that have been preserved, and they always spoke about a complex of tunnels and chambers beneath the Giza plateau, beneath the Sphinx and the pyramids, that would be that are, a repository of knowledge from previous civilizations, and we're thinking probably Atlantis. Okay, knowledge of their technology, their arts, their sciences, things like that. Moira,
@@ -944,7 +944,7 @@ I see.
 But I know Edgar Cayce also did say that, and I can tell you what that is based on.
 
 [01:24:49] Art Bell:  
-Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were he alive, why they would give out this information.
+Oh no! I was just wondering if you would ask Gordon-Michael or Edgar Cayce, were he alive, why they would give out this information.
 
 [01:24:57] Moira Timms:  
 Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific.

@@ -140,7 +140,7 @@ And Robert Ghost Wolf, who's kind of an intermediary for me, is now talking to t
 This.
 
 [00:11:58] Art Bell:  
-In other words, next month. Time is so short, according to these elders. They feel that they have no choice but to go public. Pretty, pretty strange. And then the other day, I got a call from Gordon Michael Scallion, and he said, "Art, we better do a show. We have to do a show because I have seen visions of massive Earth changes in July." Freaked me out a little bit. Now, I'm not. What's your take on prophecy? In other words, do you think that knowledge of prophecy or something bad that's going to happen can be lessened in some way by the very knowledge of it?
+In other words, next month. Time is so short, according to these elders. They feel that they have no choice but to go public. Pretty, pretty strange. And then the other day, I got a call from Gordon-Michael Scallion, and he said, "Art, we better do a show. We have to do a show because I have seen visions of massive Earth changes in July." Freaked me out a little bit. Now, I'm not. What's your take on prophecy? In other words, do you think that knowledge of prophecy or something bad that's going to happen can be lessened in some way by the very knowledge of it?
 
 [00:12:46] Brad Steiger:  
 By knowledge of it, the analogy that I have used is: we know that winter is coming. We would be foolish not to prepare for winter, but we cannot prevent winter from coming. So, I know there's a whole new age contingent out there that says, you know, if we think really positive thoughts, these things will not happen.

@@ -842,13 +842,13 @@ Kind of like the jump, jump, snap.
 Yeah, yeah. I feel like the well, the you know, I'm beginning to become a believer in seismic windows, Art, which is what are what are the times in which earthquakes occur? When do they occur most?
 
 [01:29:58] Art Bell:  
-Well, how does a geologist come to seismic windows? That's the working lingo of Gordon Michael and Company.
+Well, how does a geologist come to seismic windows? That's the working lingo of Gordon-Michael and Company.
 
 [01:30:05] Charles Watson:  
 Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about 25 to 30 physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to do this and in order to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to help people. We need to. I know. We need to really tell them that that things like this could happen.
 
 [01:30:54] Art Bell:  
-I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off-air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
+I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off-air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon-Michael.
 
 [01:31:34] Charles Watson:  
 You know, and he's got touches with all the other leading people that do the same thing. And so he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And I think the network that he's building to alert people to this is in that field is great.

@@ -29,7 +29,7 @@ Well, which you're referring to? Generally, you mean to generally UFOs, karma, e
 Yes. Rather than a judgmental tone, I think I myself have been a did that before. But anyway, I think if we think of the predicament of a spirit interacting with us, primitive humans accustomed to trying to attribute goodness or evil to the experiences, sometimes in superficial or materialistic ways, it makes you remember. And something that you can really observe on your interviews is what better way for a spirit to communicate than through our events and experiences?
 
 [00:24:33] Art Bell:  
-And well, I don't know. Gordon Michael's words seem to me to be saying that there's karma for everything, right? There's karma for everything, and it either comes immediately or it can take several lifetimes to manifest itself, or you know.
+And well, I don't know. Gordon-Michael's words seem to me to be saying that there's karma for everything, right? There's karma for everything, and it either comes immediately or it can take several lifetimes to manifest itself, or you know.
 
 [00:24:49] Caller 1:  
 Well, interpreting it is the problem, though. I remember he made that one prediction once about the year of putting it to the test, and I remember like there was a famous poltergeist case called The Haunting of Cashen's Gap that Harry Price and R. S. Lambert wrote.

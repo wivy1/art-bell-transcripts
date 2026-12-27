@@ -853,7 +853,7 @@ Unfortunately, it's not the line. But you know what he said about being shown sc
 Yes. Yes.
 
 [02:08:35] Art Bell:  
-Gordon Michael had similar experiences. He was shown when he has his visions or precognitive experiences. He's shown several screens, and finally the experience will reoccur and reoccur. Finally, one of the screens, the only way he can describe it is it will be brilliant. It will be in color and it will be very vivid, while the other screens, through these experiences, slowly sort of fade to black and white, if you will. So the one that becomes vivid is the one that is going to become the reality. At least that's the way he explained it.
+Gordon-Michael had similar experiences. He was shown when he has his visions or precognitive experiences. He's shown several screens, and finally the experience will reoccur and reoccur. Finally, one of the screens, the only way he can describe it is it will be brilliant. It will be in color and it will be very vivid, while the other screens, through these experiences, slowly sort of fade to black and white, if you will. So the one that becomes vivid is the one that is going to become the reality. At least that's the way he explained it.
 
 [02:09:12] Starfire Tor:  
 Well, that sounds great, and that would be completely specific to him, and it sounds beautiful, and I've no problem with it. And if this, if David is having something similar to that, and he has not been exposed to Scallion's screens, then that would be very interesting. But beyond that, I don't know what to do with the information. I'd say write it up, and any other things like that you've ever had, and see if there's a pattern.
@@ -901,7 +901,7 @@ Good morning, Art.
 Good morning.
 
 [02:13:56] Caller 5 (Ed):  
-Rare pleasure, and really happy to speak to both you and to Starfire. I was wondering if Starfire, if you had ever come across anybody who had lack of oxygen, like a you know medical condition that caused them to, you know, see precognitively, and or happen to other universes. I had an experience in 2001, in which, and I did have a precog the morning of 9/11. Right, getting ready for work at 4 o'clock in the morning. Was a very busy person, and actually, part of my question and comment was about Gordon-Michael Scallion because when I was in the hospital, I was having similar experiences to him, and then Art mentioned Gordon Michael. The thing was, my oxygen levels had resulted from twenty plus years of chronic sleep apnea untreated.
+Rare pleasure, and really happy to speak to both you and to Starfire. I was wondering if Starfire, if you had ever come across anybody who had lack of oxygen, like a you know medical condition that caused them to, you know, see precognitively, and or happen to other universes. I had an experience in 2001, in which, and I did have a precog the morning of 9/11. Right, getting ready for work at 4 o'clock in the morning. Was a very busy person, and actually, part of my question and comment was about Gordon-Michael Scallion because when I was in the hospital, I was having similar experiences to him, and then Art mentioned Gordon-Michael. The thing was, my oxygen levels had resulted from twenty plus years of chronic sleep apnea untreated.
 
 [02:14:58] Starfire Tor:  
 Yeah,

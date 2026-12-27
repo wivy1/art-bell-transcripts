@@ -185,7 +185,7 @@ No, no. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know
 I certainly do.
 
 [00:26:36] Art Bell:  
-To me, he is the modern day Edgar Cayce, and if there is a real McCoy, Gordon Michael is the living entity.
+To me, he is the modern day Edgar Cayce, and if there is a real McCoy, Gordon-Michael is the living entity.
 
 [00:26:43] Frank Joseph:  
 Well, I don't see how people can really disagree. I think fundamentally with him because the things that he's already said have come true.
