@@ -2712,10 +2712,16 @@ I just wanted to like bring up a topic of like Nostradamus, you know, because di
 Three what?
 
 [03:20:33] Caller 18 (Josh Wallace):  
-Waves. Like the first wave would be like worldwide, like all kinds of earthquakes and hurricanes and tornadoes and stuff like
+Waves. Like the first wave would be like worldwide, like all kinds of earthquakes and hurricanes and tornadoes and stuff like that.
 
 [03:20:44] Art Bell:  
-That. Yes, I believe he did make a prediction of that sort. I'm not sure I specifically remember three waves, but he did talk of a period of the kinds of things that we seem to be having right now. It's written on the wind. Wildcard line, you're on the air. Hi.
+Yes, I believe he did make a prediction of that sort.
+
+[03:20:48] Caller 18 (Josh Wallace):  
+Uh-huh.
+
+[03:20:48] Art Bell:  
+I'm not sure I specifically remember three waves, but he did talk of a period of the kinds of things that we seem to be having right now. It's written on the wind. Wildcard line, you're on the air. Hi.
 
 [03:21:03] Caller 19 (Paul):  
 Hey, good morning, Art. It's Paul in Philadelphia.

@@ -1967,16 +1967,16 @@ Yeah, yeah, and you're totally right on that aspect, Willie. I think
 It's funny. I think it's funny that the that country music and reggae sort of make the big circle.
 
 [01:36:05] Art Bell:  
-We're at the top of the hour again. Choice point. You got a choice. I've got the hours. You know, I'm you
+We're at the top of the hour again. Choice point. You got a choice. I've got the hours. You know.
 
 [01:36:11] Willie Nelson:  
-Know I don't want to hog all the program. You got other folks coming or something, but I'm here. How much longer we got an hour?
+Oh, I'm, you know, I don't want to hog all the program if you got other folks coming or something, but I'm here. How much longer we got an hour?
 
 [01:36:18] Art Bell:  
-An hour? Hours? I've got two hours left, Willie, and I've got nothing but time on my hands. That's the luxury of radio, you know. It's
+An hour? Hours? I've got two hours left, Willie, and I've got nothing but time on my hands. That's the luxury of radio, you know. It's not like-
 
 [01:36:26] Willie Nelson:  
-Not like if I if I'm not you know if you got somebody coming in or something, I don't want to hog the whole show. But I'm having fun.
+Well, if I, if I'm not, you know, if you got somebody coming in or something, I don't want to hog the whole show. But I'm having fun.
 
 [01:36:33] Art Bell:  
 If you're having fun, then let's keep going.

@@ -1100,10 +1100,16 @@ I know the theme. What happens? Do the lights go out in Los Angeles? I think.
 Well, they stay out for you know a fairly protracted period of time, somewhere past two or three days or something. And for the first day or two, people are pretty cool, and then things start going to hell real quick. And I don't know if that's Hollywood portraying something that's real inaccurate, or I have a sinking feeling it probably is real inaccurate. You feel the same way?
 
 [01:55:28] Edward Yourdon:  
-Not having seen the movie, I really can't comment, but I think most serious people would agree with you that if the lights stay out for more than a few days, it starts causing all kinds of problems. First and foremost, possible water contamination. You know, you don't want to have cholera, dysentery, and typhoid spreading around on top of everything
+Not having seen the movie, I really can't comment, but I think most serious people would agree with you that if the lights stay out for more than a few days, it starts causing all kinds of problems. First and foremost, possible water contamination. You know, you don't want to have cholera, dysentery, and-
+
+[01:55:48] Art Bell:  
+That's right. That's right.
+
+[01:55:49] Edward Yourdon:  
+Typhoid spreading around on top of everything else.
 
 [01:55:52] Art Bell:  
-Else. I had never thought that the toilets might not flush, but they might not, huh?
+I had never thought that the toilets might not flush, but they might not, huh?
 
 [01:55:57] Edward Yourdon:  
 Well, if the toilets not flushing, I mean that I mean I had that experience in 1977 living in a high-rise apartment building. You need electricity to power the pumps. You get the water up to flush the toilets, etc. And if the power goes out in the water purification plants, for any urban center, this is a serious problem.

@@ -1533,22 +1533,28 @@ Yeah, I know, but when you'll see what I mean. All right. Well, you'll see the a
 All right, sir. I appreciate it. Thank you. All right. Well, we'll see. Sounded a little sexist. Female actors been okay, huh? Well, now you see what I mean. There are millions of you out there, and millions of different taste buds. So you're going to get millions of different opinions. But the fact remains, ID4 is breaking all records right now, shattering them, and I expect it will continue to do so. Will it be recognized at the end of the year by awards? I doubt it. I doubt it. Perhaps in the special effects category, but from what I've been hearing, I doubt it. They tend not to do that with science fiction movies for some reason. I don't know why. Because the American appetite for them has done nothing but grow. But you see what I mean about all the different opinions. It's kind of like when I get my mail. I get a lot of mail, hundreds and hundreds of letters per week. Probably an average of about 200 a day now. And I monitor my mail very carefully. And if there's not a mixture of criticism and praise, and I love you and I hate you, then I know something is wrong. And so I actually look for that. It's got to be there. And that's the way the public reacts to things, and that's fine. The only problem that it presents these days is when you're trying to look into something seriously. No matter what you present, there will be there'll be every flavor of opinion and criticism that you can imagine, and it tends to obscure pure research when you're trying to do it. You just do the best you can. That's all you can do. West of the Rockies, you're on the air.
 
 [01:50:39] Caller 18 (Brent):  
-On the
+On the air.
 
 [01:50:40] Art Bell:  
-Air. On the air.
+On the air.
 
 [01:50:40] Caller 18 (Brent):  
-West
+West of the Rockies.
 
 [01:50:41] Art Bell:  
-Of the Rockies. Turn off your radio.
+Turn off your radio.
 
 [01:50:43] Caller 18 (Brent):  
 Okay.
 
 [01:50:45] Art Bell:  
-Good. Now, now, where are you?
+Good.
+
+[01:50:46] Caller 18 (Brent):  
+Are you-
+
+[01:50:46] Art Bell:  
+Now, now, where are you?
 
 [01:50:47] Caller 18 (Brent):  
 I live in Sacramento. My name is Brent.
@@ -1560,10 +1566,16 @@ Yes, Brent. What can we do for you?
 Am I on the air now?
 
 [01:50:53] Art Bell:  
-I already told you you're on the air, Brent.
+I already told you-
+
+[01:50:55] Caller 18 (Brent):  
+Oh.
+
+[01:50:55] Art Bell:  
+You're on the air, Brent.
 
 [01:50:56] Caller 18 (Brent):  
-Okay. Excuse me. Yeah, I fully believe in with the man, he's kind of scared to me and Dan. And you know, my dad, he retired out of the army as a special expert and a lot of stuff. And he won't talk to me about. He just, you know. But he gave me a book not too long ago. I haven't located it yet. But there's a short story about Bigfoot in there that they killed back in 1844.
+Okay. Excuse me. Yeah, I fully believe in what the man-he sounded scared to me and Dan. And you know, my dad, he retired out of the army as a special expert and a lot of stuff. And he won't talk to me about. He just, you know. But he gave me a book not too long ago. I haven't located it yet. But there's a short story about Bigfoot in there that they killed back in 1844.
 
 [01:51:23] Art Bell:  
 Really?

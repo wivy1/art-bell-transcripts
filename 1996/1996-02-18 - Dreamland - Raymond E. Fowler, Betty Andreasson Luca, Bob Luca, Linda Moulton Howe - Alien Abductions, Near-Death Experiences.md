@@ -43,10 +43,10 @@ Oh yes, I've got 10 pages from Budd of exactly that sort of thing that they have
 No, he doesn't. And you know what they should really do is have each person, you know, tell the audience about their research, what they've done, and so forth, and the pros and the cons, and then let them have it out with each other, and have a rather sort of a refereed debate, rather than sucking these people into something that they think is going to help their research, and then finding out that what they're doing is sort of trying to slam the door on it. I think the abduction experiences have become so well known through a number of TV programs and books like my own and Budd Hopkins and Dr. Mack and so forth that someone out there, conservative science, whatever you want to call it, decides that something has to be done, so they get just like they did with the UFO phenomena several years ago. Get some psychiatrists together and so forth, and put them on Nova, which is a very respected program, and use that as a vehicle to try to squelch all this stuff.
 
 [00:09:14] Art Bell:  
-Well, the tip-off, of course, is that it's driven by an agenda. They have decided prior to the program exactly what kind of program they're going to do, and by hook or crook, they're going to make it come out that way. It's
+Well, the tip-off, of course, is that it's driven by an agenda. They have decided prior to the program exactly what kind of program they're going to do, and by hook or crook, they're going to make it come out that way.
 
 [00:09:26] Raymond E. Fowler:  
-A shame that Budd and John didn't realize that from the outset and try to get something on paper where they would-I don't know what they did-but make sure that what they wanted to say would be on TV. Unfortunately, they'll editorialize it according to their whim.
+It's a shame that Budd and John didn't realize that from the outset and try to get something on paper where they would-I don't know what they did-but make sure that what they wanted to say would be on TV. Unfortunately, they'll editorialize it according to their whim.
 
 [00:09:46] Art Bell:  
 Well, that's the problem with television, Ray. Is that you can even take something in context and then bring on somebody else with another piece of tape directly behind that person, showing the first to be seemingly ridiculous.
