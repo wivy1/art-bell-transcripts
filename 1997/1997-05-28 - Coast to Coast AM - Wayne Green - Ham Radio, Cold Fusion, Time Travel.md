@@ -2067,7 +2067,7 @@ Hello. Finally. Yes. Leave it.
 You're on there.
 
 [01:56:55] Caller 5:  
-I have a couple of comments. The second one has to do with electrons, but the first one, which has to do with you're getting sick. Well, you see, Dave Hinkson, he was on a the guy that the show that comes on before you. He talked about your colloidal silver, but he liked to refer to it as water-soluble silver, but anyways, what happens? What happens when you got the water-soluble silver? Kills, suffocates all the viruses and bacteria. Therefore, when all these viruses and bacteria dying off, it raises the toxicity level of in your body.
+I have a couple of comments. The second one has to do with electrons, but the first one, which has to do with your getting sick. Well, you see, Dave Hinkson, he was on a the guy that the show that comes on before you. He talked about your colloidal silver, but he liked to refer to it as water-soluble silver, but anyways, what happens? What happens when you got the water-soluble silver? Kills, suffocates all the viruses and bacteria. Therefore, when all these viruses and bacteria dying off, it raises the toxicity level of in your body.
 
 And you get sick. Well, I don't know if you got sick from the plane or from all the viruses dying off. The only way to tell that is for you to take try this stuff again, you know, and not go anywhere. But you know, just keep on doing with your regular business. Don't go on a trip.
 

@@ -872,7 +872,7 @@ Okay, let's get the real story. Bob, you're a physicist, correct?
 Mm-hmm. Well, I was at one time. Right now, I'm not doing anything.
 
 [00:49:04] Art Bell:  
-Yeah, I know. Take me back to way before S4 and before Area 51 and all the rest of it, and just tell me something about yourself. I mean, how did you get interested in the things you're interested in that eventuated in you're getting that job? How did you get to be who you are?
+Yeah, I know. Take me back to way before S4 and before Area 51 and all the rest of it, and just tell me something about yourself. I mean, how did you get interested in the things you're interested in that eventuated in your getting that job? How did you get to be who you are?
 
 [00:49:23] Bob Lazar:  
 Well, I wonder how far I should go back. I guess at one point I had moved to New Mexico in the early '80s, and that was to take on a job with Los Alamos National Lab.

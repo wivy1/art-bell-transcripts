@@ -737,7 +737,7 @@ I watch you. I watch you go until you're ready to drop, and it's going to get yo
 Well, I have outlived all the rest of them. You know, I'm still here. 20 years ago, they gave me up. They gave me six months to live. I listened to that for 10 years. Then I was struck by lightning. Then I had heart failure from complications from it. They gave me about nine months to live. And here it is, eight years later. I live in some pretty horrendous things, okay? But you play the hand you're dealt. But if I'm going to have a value in my life, and I'm going to have a value with just the guys who had near-death experiences, that is not. I'm not fearless or a hero. And I see the change in health care, and I'm watching it formulate itself now. And the value of my life is protecting not only the veterans. But protecting the quality of life of my family.
 
 [02:10:34] Art Bell:  
-Well, then there's value in you're continuing your life for as long as you can.
+Well, then there's value in your continuing your life for as long as you can.
 
 [02:10:38] Dannion Brinkley:  
 That's why I stayed in Virginia Beach tonight instead of going to South Carolina.
