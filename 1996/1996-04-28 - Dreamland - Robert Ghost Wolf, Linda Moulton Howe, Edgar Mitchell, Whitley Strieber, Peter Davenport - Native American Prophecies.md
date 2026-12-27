@@ -1130,7 +1130,13 @@ They're both.
 They're both.
 
 [01:38:59] Caller 9:  
-How do we know the difference? I don't. I wouldn't think a good guy would perform exams. And
+How do we know the difference? I don't-
+
+[01:39:01] Robert Ghost Wolf:  
+You usually have choice when it's good.
+
+[01:39:02] Caller 9:  
+I wouldn't think a good guy would perform exams. And-
 
 [01:39:05] Art Bell:  
 All right, he just answered your question.
@@ -1139,10 +1145,10 @@ All right, he just answered your question.
 You usually have a choice if it was good.
 
 [01:39:12] Caller 9:  
-Okay. Okay. Gotcha. Number two. Where is that now? Okay. Is it we the people on this planet that are causing a lot of this quickening to happen?
+Okay. Okay. Gotcha. Number two. Where's it at now? Okay. Is it we the people on this planet that are causing a lot of this quickening to happen?
 
 [01:39:28] Robert Ghost Wolf:  
-We the people are causing it by our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're causing a situation situation that basically can it cannot exist anymore. We're causing our own ending.
+We the people are causing it by our refusal to let down our attitudes. We're causing it by our refusal to acknowledge our connection with the earth, with the mother, with each other. We're causing a situation that basically can- it cannot exist anymore. We're causing our own ending.
 
 [01:39:52] Caller 9:  
 Okay, okay. Number three, what do you have to say about the Giza Pyramid?

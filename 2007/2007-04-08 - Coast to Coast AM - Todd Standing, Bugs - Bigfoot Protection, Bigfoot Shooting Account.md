@@ -1141,10 +1141,16 @@ So sort of in the paranormal realm, I guess, in a sense. And there are a lot of 
 And actually, I have a response to their vanishing ability. I think that again goes back to the ability that they're social animals and they stick together. When an animal, for example, I believe that an animal that I saw was in an area where it couldn't escape. It was trapped, and I believe what happened was another animal from above reached over, bent a tree down, broke the tree, handed the tree to the animal, and then the animal grabbed the tree and he lifted him up. And when I came there, it looks like the animal disappeared. Well, he didn't disappear. It wasn't supernatural. Simply another animal handed him down this huge log and removed the log after. And I have no knowledge of what happened. So that's not supernatural. That's just being a social creature, and having it's not even some kind of huge intellectual thing. It's just being smart enough to know your surroundings and how to evade people because that's what they do.
 
 [01:43:39] Art Bell:  
-So, all right, Carol in Claremont, California. You're on with Todd.
+Mm-hmm.
+
+[01:43:39] Todd Standing:  
+So.
+
+[01:43:39] Art Bell:  
+All right, Carol in Claremont, California. You're on with Todd.
 
 [01:43:43] Caller 13 (Carol):  
-Good. How? Hi. I have a question. Apparently, in nineteen in the late '50s, there was a man who was a wealthy oil man, and his name was Tom Slick, and he funded missions to the Himalayas to investigate Yeti.
+Good. How- Hi. I have a question. Apparently, in nineteen- in the late '50s, there was a man who was a wealthy oil man, and his name was Tom Slick, and he funded missions to the Himalayas to investigate Yeti.
 
 [01:43:58] Todd Standing:  
 Yep.
@@ -1153,13 +1159,13 @@ Yep.
 And in '59, apparently they found some feces which were analyzed by Bernard Heuvelmans, a big biologist, who said that since each animal has its own parasites, they're species specific, that and this host animal was an equally unknown animal. Have you do you know about this, and have you ever found anything that you could analyze?
 
 [01:44:23] Todd Standing:  
-Yeah, I know about it. Hair has been DNA analyzed by Harvard, who has some sort of unknown species that was from China, which is most likely the Yeti.
+Yeah, well, I know about- there's been DNA analyzed by Harvard, who has some sort of unknown species that was from China, which is most likely the Yeti.
 
 [01:44:33] Caller 13 (Carol):  
-Yes, right.
+Uh-huh. Yes, right. Uh-huh.
 
 [01:44:33] Todd Standing:  
-But that just really it really wasn't our goal. We were out on our expeditions to get because the hairs have been done. The hairs are there. I am not going to even there have been fecal hairs.
+But that just really- it really wasn't our goal when we were out on our expeditions to get- because the hairs have been done. The hairs are there. I am not going to even- there have been fecal matters done, and-
 
 [01:44:42] Caller 13 (Carol):  
 But I am thinking when you come face to face and nose to nose with these bureaucratic minded people who want to give validity or maybe don't actually want to give validity. If you had one more thing that actually you could see under a microscope.

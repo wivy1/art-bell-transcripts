@@ -1280,19 +1280,31 @@ Okay, well, missed opportunity. All right, to Michigan, I guess now, and John.
 Yes, Art. Nice to talk to you. How are you tonight?
 
 [03:24:46] Art Bell:  
+I'm-
+
+[03:24:46] Caller 16 (John):  
+There?
+
+[03:24:47] Art Bell:  
 I'm just fine, thank you.
 
 [03:24:48] Caller 16 (John):  
 I've got a question, I guess. Maybe for Jim and for you, I guess. This is something that happened to me. What he had mentioned about fish scales, correct? Was it like skin, or was it something he saw?
 
 [03:25:01] Art Bell:  
-Well, he said scales. He mentioned another breed or another type that had scales.
+Well, he said scales.
+
+[03:25:04] Caller 16 (John):  
+Oh.
+
+[03:25:04] Art Bell:  
+He mentioned another breed or another type that had scales.
 
 [03:25:07] Caller 16 (John):  
-This just a quick story of something that happened to me. And I'm on a riding lawnmower, and I see this fish scale kaleidoscope in front of me, and then it takes over my vision. I try to get you know get rid of whatever it is in front of me. I jump off my riding lawnmower, and for whatever reason, this took over my vision, and then I then there's no recollection of time from when I walked back from my riding lawnmower to my house, which my house is 200, 300 yards away from where I was mowing the lawn.
+This just a quick story of something that happened to me. And I'm on a riding lawnmower, and I see this fish scale kaleidoscope in front of me, and then it takes over my vision. I try to get you know get rid of whatever it is in front of me. I jump off my riding lawnmower, and for whatever reason, this took over my vision, and then I then there's no recollection of time from when I walked back from my riding lawnmower to my house, which my house is 200, 300 yards away from where I was mowing the lawn. Is this-
 
 [03:25:44] Art Bell:  
-John, we're almost we're so out of time. You probably should have tried to mow it down. I'm sorry, we've got to leave you at that point. So one last, perhaps, let's go all the way to New York, back to the East Coast. Mike, you're on the air very quickly.
+John, we're almost- we're so out of time. You probably should have tried to mow it down. I'm sorry, we've got to leave you at that point. So one last, perhaps, let's go all the way to New York, back to the East Coast. Mike, you're on the air very quickly.
 
 [03:26:02] Caller 17 (Mike):  
 I just wanted to know, did they ever give him any idea of where they're from, any visuals or anything?

@@ -675,10 +675,19 @@ Okay. I was wondering if you'd ever read a book called The Rainbow Conspiracy by
 No, I haven't.
 
 [00:56:26] Caller 1:  
-Okay. It talks about different ETIs that have basically had contact with the Earth since 1943. Mm-hmm. And there's different groups, supposedly, and the group that's in question, the Pleiadians that you've been talking about?
+Okay. It talks about different ETIs that have basically had contact with the Earth since 1943.
+
+[00:56:33] Randolph Winters:  
+Mm-hmm.
+
+[00:56:34] Caller 1:  
+And there's different groups, supposedly, and the group that's in question, the Pleiadians that you've been talking about?
 
 [00:56:46] Art Bell:  
 Yes.
+
+[00:56:46] Randolph Winters:  
+Mm-hmm.
 
 [00:56:47] Caller 1:  
 Okay. Yes, sir. Are they the ones that, you know, the- that we commonly think of, like with the Close Encounters of the Third Kind?

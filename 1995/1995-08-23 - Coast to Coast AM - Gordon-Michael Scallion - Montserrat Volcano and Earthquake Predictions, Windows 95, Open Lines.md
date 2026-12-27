@@ -2861,7 +2861,13 @@ On that, I from what I understood is, and I don't want to speak for the companie
 Well, that's a guess.
 
 [03:13:58] Caller 45 (Douglas):  
-That's something I think you should feel fairly confident about. About that way, a lot of them are there. The other thing is, is that a lot of your virus software. Yes. I have found it to work work fairly well for people, as long as they use. I've used McAfee's under it before, to their later versions, to do it. Another thing with virus software, what you have to realize.
+That's something I think you should feel fairly confident about. About that way, a lot of them are there. The other thing is, is that a lot of your virus software.
+
+[03:14:10] Art Bell:  
+Yes.
+
+[03:14:10] Caller 45 (Douglas):  
+I have found it to work work fairly well for people, as long as they use. I've used McAfee's under it before, to their later versions, to do it. Another thing with virus software, what you have to realize.
 
 [03:14:22] Art Bell:  
 Can you use the old DOS MSAV? Will it do you any good with Windows 95?

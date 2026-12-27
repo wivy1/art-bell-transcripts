@@ -568,10 +568,16 @@ What is 750?
 760 WJR.
 
 [00:54:14] Art Bell:  
-Ah, oh, in Detroit?
+Ah, oh, in-
+
+[00:54:15] Caller 10 (Sean):  
+Detroit.
+
+[00:54:16] Art Bell:  
+Detroit? Yes.
 
 [00:54:16] Caller 10 (Sean):  
-Yes.
+Yeah.
 
 [00:54:17] Art Bell:  
 Uh huh.
@@ -580,7 +586,13 @@ Uh huh.
 I don't understand why the change.
 
 [00:54:19] Art Bell:  
-Well, there's always changes going on. Mm-hmm. And I don't know that it represents a change. Usually, we find out that a wrong tape got played, or a satellite feed is down, or something like that.
+Well, there's always changes going on.
+
+[00:54:22] Caller 10 (Sean):  
+Mm-hmm.
+
+[00:54:23] Art Bell:  
+And I don't know that it represents a change. Usually, we find out that a wrong tape got played, or a satellite feed is down, or something like that.
 
 [00:54:31] Caller 10 (Sean):  
 Well, anyway, I got you on 1180, so I think that's out in New York.
