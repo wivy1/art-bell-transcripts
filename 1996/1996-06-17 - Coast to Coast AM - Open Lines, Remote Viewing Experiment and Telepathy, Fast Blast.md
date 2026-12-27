@@ -3022,7 +3022,7 @@ Yeah, this is Kermit, and I like to say that need to pay more attention to IRC.
 All right, thank you. Wildcard line, you're on the air.
 
 [02:14:02] Caller 47:  
-Yes, the American Revolution was caused by the issuance of currency by America. This is what the freemen have done, and they are being persecuted. I call the same lies that the patriots of the early Americas were called by the media today.
+Yes, the American Revolution was caused by the issuance of currency by America. This is what the Freemen have done, and they are being persecuted. I call the same lies that the patriots of the early Americas were called by the media today.
 
 [02:14:17] Art Bell:  
 All right, thank you. First-time caller line on the air.

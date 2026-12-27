@@ -1112,7 +1112,7 @@ That's not in the papers up here.
 Matter of fact, quite the opposite. I understand that this group actually issued an arrest warrant or something for the head of the Montana militia.
 
 [01:26:11] Caller 15:  
-I have heard that too. I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that we have in this county around Bozeman, Montana.
+I have heard that too. I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the Freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that we have in this county around Bozeman, Montana.
 
 [01:26:37] Art Bell:  
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
@@ -1142,7 +1142,7 @@ Yeah, we talked last night for a while.
 We sure did.
 
 [01:30:30] Caller 16 (Anson):  
-Well, I'm on a less liberal note. On a more something, maybe I can be a little calmer about it. I'm a countercultural religions major. I was at the University of Montana here, and we used to. I mean, being right in the middle of it all, we used to talk about it all the time. The militias and the freemen and everything, and my father is one of the directors for the FMHA in the state, so we hear about this kind of thing all the time. Well, these guys-they did first of all-the caller from Spokane is pretty confused. They-they did-they have been for a long time. This is nothing new. Making up their own checks and money orders on banks that they make up in their minds, I guess they-they like. Well, they decide that I don't know. It all starts that you know that they start to lose money on their farms and things.
+Well, I'm on a less liberal note. On a more something, maybe I can be a little calmer about it. I'm a countercultural religions major. I was at the University of Montana here, and we used to. I mean, being right in the middle of it all, we used to talk about it all the time. The militias and the Freemen and everything, and my father is one of the directors for the FMHA in the state, so we hear about this kind of thing all the time. Well, these guys-they did first of all-the caller from Spokane is pretty confused. They-they did-they have been for a long time. This is nothing new. Making up their own checks and money orders on banks that they make up in their minds, I guess they-they like. Well, they decide that I don't know. It all starts that you know that they start to lose money on their farms and things.
 
 [01:31:14] Art Bell:  
 Oh, it's a cool idea. So, in other words, if I need some money, I could create the Bank of Art Bell and then write write checks.
@@ -1349,7 +1349,7 @@ Well, a disclaimer is saying that somewhere along the line in my life I've lied,
 Ah, sure.
 
 [01:39:29] Caller 19:  
-Okay. A friend of mine came up tonight and told me what had happened at the courthouse today, and he said it was a very pathetic situation. According to him, Richard Anderson, the magistrate in the 10th District Court did a terrible job of trying to get this thing out in the open. Him and Schweitzer immediately got into this verbal exchange back and forth. And what the judge Anderson doesn't understand that in common law, which is different from his admiralty court, is that the common law people get their powers from their own people, which was the people in the background, the seven men, the seven freemen who were in the back of the courthouse.
+Okay. A friend of mine came up tonight and told me what had happened at the courthouse today, and he said it was a very pathetic situation. According to him, Richard Anderson, the magistrate in the 10th District Court did a terrible job of trying to get this thing out in the open. Him and Schweitzer immediately got into this verbal exchange back and forth. And what the judge Anderson doesn't understand that in common law, which is different from his admiralty court, is that the common law people get their powers from their own people, which was the people in the background, the seven men, the seven Freemen who were in the back of the courthouse.
 
 [01:40:18] Art Bell:  
 And what source of law is that?
@@ -1586,7 +1586,7 @@ Well, relatively, yes. There's a couple things you should understand, probably a
 All right.
 
 [01:51:19] Caller 20 (Murph):  
-Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and the they got themselves into way too much debt, and what you know their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what happened then beyond that is that and there and there's still there's still quite a few freemen sprinkled around that aren't necessarily part of this compound.
+Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and the they got themselves into way too much debt, and what you know their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what happened then beyond that is that and there and there's still there's still quite a few Freemen sprinkled around that aren't necessarily part of this compound.
 
 [01:52:23] Art Bell:  
 Understood.

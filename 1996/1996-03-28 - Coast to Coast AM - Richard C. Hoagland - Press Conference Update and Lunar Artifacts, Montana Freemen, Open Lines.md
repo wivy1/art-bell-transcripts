@@ -1905,7 +1905,7 @@ Mindset. So you're doing a good job on that thing, and I think half the people i
 Thank you very much, my friend.
 
 [02:10:01] Caller 14 (Bob):  
-And we have more movie stars than freemen, so don't worry about this.
+And we have more movie stars than Freemen, so don't worry about this.
 
 [02:10:05] Art Bell:  
 Okay. Thank you. By the way, I well, I saw a movie yesterday. I'm going to stop right in the middle of all this, and I'm going to recommend a movie to you. And I don't recommend many. I've recommended perhaps three or four in the years I've done radio. And yesterday I saw one that set me back. It was the most dramatic, incredible presentation of any movie of the genre I've ever seen. It was called Seven. Just what I needed yesterday morning. I happened to have it. I had heard, I think, on the recommendation of one of you in the audience, that it was a good movie, and it just appeared in the rental market. So, on the recommendation of somebody in the audience here a few days ago, I rented Seven, and I was blown away, absolutely, positively blown away. As far as I'm concerned, the acting in that movie, and I'm not going to give away what it was about, except to say it was about a serial killer. Now, there have been many movies done about serial killers, and you probably roll your eyes and say, "Oh God, not another one of those." Well, it's not another one of those. Seven was unique, different, intellectual, challenging, frightening, and kept you on the edge of your seat every second you watched it. It's one of the best movies I've seen in years. Do yourself a favor, go to your video store and rent Seven. The movie called Seven. Let me know what you think. East of the Rockies, you're on the air. Hi.
@@ -2400,7 +2400,7 @@ How are you tonight?
 I'm fine.
 
 [02:39:44] Caller 22:  
-I think the freemen are crooks.
+I think the Freemen are crooks.
 
 [02:39:47] Art Bell:  
 Well, that is yet to be officially determined. I guess they are charged.
