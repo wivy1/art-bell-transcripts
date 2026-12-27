@@ -1667,7 +1667,13 @@ All right.
 Second site at AT&T. Let me give you that one. `http://nasa.att.net/ops/sol18-19.html`.
 
 [02:11:35] Art Bell:  
-All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing.
+All right. Let's now turn to Ron. Ron?
+
+[02:11:37] Ron Nicks:  
+Yes.
+
+[02:11:38] Art Bell:  
+If we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing.
 
 [02:11:47] Ron Nicks:  
 Right.

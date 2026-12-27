@@ -656,16 +656,34 @@ Yeah.
 As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.
 
 [01:11:11] John Kierein:  
-Well, no, it's
+Well, no, it's radiation pressure from the outside that pushes you towards the mass because the mass shields the radiation from the other directions, so that it-
 
-[01:11:12] Caller 8 (Matt):  
-It's
+[01:11:21] Caller 8 (Matt):  
+Exactly.
 
-[01:11:13] John Kierein:  
-The radiation pressure from the outside that pushes you towards the mass because the mass shields the radiation from the other directions, so that it becomes an unbalanced situation. And the more mass there is there, the more shielding it is, and the and the and the the more you're pushed towards that mass, this idea that gravity comes from the outside, it turns out, goes all the way back to the time of Newton, when there was a Swiss physicist by the name of Le Sage, who came up with the idea that, gee, what's causing gravity would be ultramundane particles. He called them that were coming from outside. Ultra mundane meaning outside the Earth. Mundane is a Latin word for coming from mundo or from the Earth or whatever. And so this is sort of an old idea, and it was even presented to Newton, and Newton was just sort of he agreed that indeed that could look like it could be a cause of it, but he didn't commit himself one way or the other as saying as whether he agreed or disagreed with Le Sage, and then some later on there were some people who basically have this very same idea. There was a fellow by the name of Brush, who was the inventor of the electric dynamo and the carbon arc lamp, and I think he his Brush Electric Company was the first one to introduce street lighting to the world and all that sort of stuff. I think he when he merged with Edison, they became General Electric. He back in 1910, about the same time Einstein was propounding the theory of relativity, came up with the idea that long wavelength radiation pushing from the outside must cause gravity. I mean, he did this basically by worrying about the problem of potential energy, as you began to lift objects higher and higher from the Earth, and then pretty soon you got halfway to the Moon and it lost all its potential energy. Somehow, from those kinds of arguments, he came up with this very same idea that long wavelength electromagnetic radiation was pushing everything together. He did a whole bunch of experiments trying to prove this, and eventually he changed these ideas and decided that maybe it was short wavelength when he saw that X-rays could penetrate matter as well as long wavelength.
+[01:11:21] John Kierein:  
+Becomes an unbalanced situation. And the more mass there is there, the more shielding it is, and the more you're pushed towards that-
+
+[01:11:29] Art Bell:  
+Yeah, I've got that.
+
+[01:11:29] John Kierein:  
+That mass. This idea that gravity comes from the outside, it turns out, goes all the way back to the time of Newton, when there was a Swiss physicist by the name of Le Sage, who came up with the idea that, gee, what's causing gravity would be ultramundane particles. He called them that were coming from outside. Ultra mundane meaning outside the Earth. Mundane is a Latin word for coming from mundo or from the Earth or whatever. And so this is sort of an old idea, and it was even presented to Newton, and Newton was just sort of he agreed that indeed that could look like it could be a cause of it, but he didn't commit himself one way or the other as saying as whether he agreed or disagreed with Le Sage, and then some later on there were some people who basically have this very same idea. There was a fellow by the name of Brush, who was the inventor of the electric dynamo and the carbon arc lamp, and I think he his Brush Electric Company was the first one to introduce street lighting to the world and all that sort of stuff. I think he when he merged with Edison, they became General Electric. He back in 1910, about the same time Einstein was propounding the theory of relativity, came up with the idea that long wavelength radiation pushing from the outside must cause-
+
+[01:12:54] Art Bell:  
+Mm.
+
+[01:12:54] John Kierein:  
+Gravity. I mean, he did this basically by worrying about the problem of potential energy, as you began to lift objects higher and higher from the Earth, and then pretty soon you got halfway to the Moon and it lost all its potential energy. Somehow, from those kinds of arguments, he came up with this very same idea that long wavelength electromagnetic radiation was pushing everything together. He did a whole bunch of experiments trying to prove this, and eventually he changed these ideas and decided that maybe it was short wavelength when he saw that X-rays could penetrate matter as well as long wavelength.
 
 [01:13:26] Art Bell:  
-Very interesting. I find I can accept that concept as well as I can traditional explanations of gravity. Interesting. Wildcard line. You're on the air with John Kierein. Hi.
+Very interesting. I find I can accept that concept as well as I can traditional explanations of gravity. Interesting.
+
+[01:13:33] John Kierein:  
+Yeah.
+
+[01:13:34] Art Bell:  
+Wildcard line. You're on the air with John Kierein. Hi.
 
 [01:13:37] Caller 9 (Mike):  
 Hi. This is Mike from Tucson.
