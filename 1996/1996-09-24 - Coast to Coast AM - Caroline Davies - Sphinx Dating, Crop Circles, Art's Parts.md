@@ -515,7 +515,7 @@ I'm in Kennewick, Washington.
 Kennewick. All right.
 
 [00:48:52] Caller 10:  
-K-O-N-A.
+KONA.
 
 [00:48:53] Art Bell:  
 Yes, sir.

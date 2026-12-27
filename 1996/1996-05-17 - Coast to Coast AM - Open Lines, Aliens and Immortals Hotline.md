@@ -802,7 +802,7 @@ Right, thank you, sir, for the call. West of the Rockies, you're on the air. Hi.
 Hello. Hello. I'm calling from Cheyenne, Wyoming.
 
 [00:49:34] Art Bell:  
-Well, great, K R A E.
+Well, great, KRAE.
 
 [00:49:38] Caller 12:  
 Yeah, K R E.

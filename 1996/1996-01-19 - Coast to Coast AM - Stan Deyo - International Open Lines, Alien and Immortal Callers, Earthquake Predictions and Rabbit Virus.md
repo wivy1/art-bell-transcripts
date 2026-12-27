@@ -1829,7 +1829,7 @@ You're calling from London, England. Huh. And where? How are you able to hear us
 And 1000.
 
 [01:53:22] Art Bell:  
-1000? That would be K-O-M-O in, uh, Seattle. Oh, well, that's absolutely amazing.
+1000? That would be KOMO in, uh, Seattle. Oh, well, that's absolutely amazing.
 
 [01:53:30] Caller 11:  
 Now, you were talking about the virus down in Australia?

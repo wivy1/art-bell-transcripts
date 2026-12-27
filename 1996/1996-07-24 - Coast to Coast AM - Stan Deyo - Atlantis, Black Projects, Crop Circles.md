@@ -3438,7 +3438,7 @@ All right, you too. Talk to you later. Take care. That's Phoenix, Arizona. Phoen
 Good morning, Art. Kevin with Bakersfield, California.
 
 [02:56:04] Art Bell:  
-Ah, right, K-E-R-N in Bakersfield.
+Ah, right, KERN in Bakersfield.
 
 [02:56:08] Caller 51:  
 Yes, loving you over here in Kern.

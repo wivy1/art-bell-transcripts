@@ -1929,7 +1929,7 @@ Yes, well there are plans for new money. Thank you.
 The new money is going to be in two forms, the way I understand it. One bill that you would use inside the country, and another bill that you would use outside the country. And when you travel outside the country, you would be required to exchange your money. And there may be red money and blue money. The blue money would be used outside, the red money inside. I don't know if all of that is true. I just know that that's what they're talking about, and I've got it on pretty good word that that's what it's going to be. On the toll-free line, you're on the air. Good morning.
 
 [01:57:54] Caller 33 (Dennis):  
-Good morning, Art. Dennis from Raleigh, W.E.E.B.
+Good morning, Art. Dennis from Raleigh, WEEB.
 
 [01:57:57] Art Bell:  
 Raleigh, North Carolina. Hi, Dennis. Yes, sir.

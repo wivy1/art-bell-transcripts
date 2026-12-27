@@ -1493,10 +1493,10 @@ Hello. This is Fresno.
 Yes, sir.
 
 [02:49:12] Caller 10:  
-K F R E
+KFRE
 
 [02:49:13] Art Bell:  
-K F R E
+KFRE
 
 [02:49:14] Caller 10:  
 Freeway.

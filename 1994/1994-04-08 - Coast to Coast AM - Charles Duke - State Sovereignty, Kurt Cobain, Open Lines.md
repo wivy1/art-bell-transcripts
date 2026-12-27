@@ -3396,7 +3396,7 @@ On the first-time caller line, you're on the air. Good morning.
 Yeah, this is Stephen. I'm from Boise, Idaho.
 
 [03:22:31] Art Bell:  
-Boise, Idaho. K-I-D-O. I suspect.
+Boise, Idaho. KIDO. I suspect.
 
 [03:22:34] Caller 51 (Stephen):  
 Yep.

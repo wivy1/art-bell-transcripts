@@ -2264,7 +2264,7 @@ I was just wondering, Ma Bell, what station do you hear Art on in New York? My f
 Well, I've been listening currently to Rochester, which I think is called, uh-
 
 [02:17:14] Art Bell:  
-W-H-A-M in Rochester, yes.
+WHAM in Rochester, yes.
 
 [02:17:16] Jane Bell:  
 Yes, yes.
@@ -2359,7 +2359,7 @@ This is Paul [unclear: Al] from San Marcos, Texas.
 How do you do?
 
 [02:18:55] Caller 24 (Paul):  
-I listen to the mighty W-O-A-I.
+I listen to the mighty WOAI.
 
 [02:18:58] Art Bell:  
 Big station, yes indeed.

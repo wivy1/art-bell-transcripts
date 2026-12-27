@@ -444,7 +444,7 @@ All right.
 Number 65. I return to Coast to Coast AM on a regular basis. Of course, I've had many, many, many, many requests of that sort, but what I'm doing, folks, is you know spending time with my family, my new daughter, who, by the way, don't miss that photograph. She's really something. And my wife and my-I don't know. I guess second chance at life. And so that's kept me pretty well occupied. I would say, and I'm very proud and very happy. And you only get one shot. Life is short. After I lost Ramona, that's the one thing that the coroner told me that I'll never forget. Life is short, and so live it. And I pass that advice along to all of you. Life is short, live it. Back to the phone lines, east of the Rockies, you are on the air. Hello.
 
 [00:26:17] Caller 8:  
-Hey, Art. 960 W-E-L- I.
+Hey, Art. 960 WELI.
 
 [00:26:20] Art Bell:  
 Yes, sir.

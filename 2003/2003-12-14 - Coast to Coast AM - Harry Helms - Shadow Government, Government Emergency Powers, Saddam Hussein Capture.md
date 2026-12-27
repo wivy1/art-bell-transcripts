@@ -386,10 +386,10 @@ Yeah. Listening to Art Bell.
 No, no, no, no, sir. Come on, you're in Pahrump. What radio station?
 
 [00:25:14] Caller 10:  
-Oh, K. N. K N Y E.
+Oh, K. N. KNYE.
 
 [00:25:18] Art Bell:  
-K N Y E.
+KNYE.
 
 [00:25:19] Caller 10:  
 Yeah.
