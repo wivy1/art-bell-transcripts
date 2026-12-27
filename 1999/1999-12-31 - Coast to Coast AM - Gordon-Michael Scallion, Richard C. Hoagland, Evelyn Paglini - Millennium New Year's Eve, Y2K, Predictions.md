@@ -4076,7 +4076,7 @@ Does that make sense?
 Well, I don't know whether it does or not. I mean, how old are you?
 
 [04:32:59] Caller 32:  
-I'm fifty, just turned fifty.
+I'm 50, just turned 50.
 
 [04:33:01] Art Bell:  
 Well, you might be able to do it. All right, what the heck? Here we go. You ready?

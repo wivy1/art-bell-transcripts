@@ -290,7 +290,7 @@ Yes, and I believe there's two states. There's time and there's timeless, and we
 June 17, 1945.
 
 [00:21:05] Scott Flansburg:  
-Sunday. Turned eighteen on a Sunday. Twenty-one on a Wednesday. This year it's a Saturday.
+Sunday. Turned 18 on a Sunday. 21 on a Wednesday. This year it's a Saturday.
 
 [00:21:12] Art Bell:  
 My birth date, of course.

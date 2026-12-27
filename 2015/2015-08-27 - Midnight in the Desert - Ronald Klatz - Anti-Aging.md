@@ -1473,7 +1473,7 @@ Hi, Art. Ben in Tucson. Doctor Klatz, just curious. I just another method of ing
 I have. In order to activate the THC, you need to heat it. It's very interesting. The THC only becomes a psychoactive chemical. There's a chemical reaction that occurs when you heat it. So people will bake the marijuana into brownies. That'll get them high, or they'll smoke it. That'll get them high as well, or they'll vape it.
 
 [01:35:02] Caller 1 (Ben):  
-But if you juice it, you don't have that problem, which is the reason why I do it. Now, my question for you is this: lifestyle diseases. So the number two, one and two killers in the U.S. still are overnutrition, eating too much, and smoking. So now, in order to live to all these ages, one hundred twenty, whatever, you're going to have to stop smoking and eating too much, and then do everything else. Am I correct or no?
+But if you juice it, you don't have that problem, which is the reason why I do it. Now, my question for you is this: lifestyle diseases. So the number two, one and two killers in the U.S. still are overnutrition, eating too much, and smoking. So now, in order to live to all these ages, 120, whatever, you're going to have to stop smoking and eating too much, and then do everything else. Am I correct or no?
 
 [01:35:29] Ronald Klatz:  
 Well, you know, there are some people who have smoked a long time and lived to a prodigious old age. You know, there's a lot of people who are in their nineties who've smoked their whole life.

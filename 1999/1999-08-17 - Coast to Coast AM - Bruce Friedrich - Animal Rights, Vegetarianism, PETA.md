@@ -1693,16 +1693,16 @@ A little over 12 years.
 12 years. And how old are you?
 
 [01:43:38] Bruce Friedrich:  
-I'm just turned thirty, actually.
+I'm just turned 30, actually.
 
 [01:43:41] Art Bell:  
-Thirty. Thirty. So, in other words, you're telling me that since you were what, about eighteen or something?
+30. 30. So, in other words, you're telling me that since you were what, about 18 or something?
 
 [01:43:48] Bruce Friedrich:  
-Yeah, I turned completely vegetarian just before I turned eighteen.
+Yeah, I turned completely vegetarian just before I turned 18.
 
 [01:43:52] Art Bell:  
-Just before you turned eighteen. So you wouldn't even know what a great big porterhouse, and then sex is like, because you haven't had it, have you?
+Just before you turned 18. So you wouldn't even know what a great big porterhouse, and then sex is like, because you haven't had it, have you?
 
 [01:44:04] Bruce Friedrich:  
 I think I might take the Fifth Amendment on that. I grew up in Oklahoma, and there's not really a lot to do in Oklahoma, so people start kind of early.

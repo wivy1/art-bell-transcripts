@@ -587,7 +587,7 @@ Well, I questioned the owners of it and they said, oh yeah, we keep it locked up
 Yeah, that's really odd. You lived, Darren, all your young life in Glenrock.
 
 [01:05:43] Darren Young:  
-Oh yeah, up until like I was twenty four, I just turned thirty one last Friday, last Saturday.
+Oh yeah, up until like I was 24, I just turned 31 last Friday, last Saturday.
 
 [01:05:48] Art Bell:  
 And this was fairly. These kinds of things were fairly commonplace in Glenrock.

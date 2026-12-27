@@ -2942,7 +2942,7 @@ After I tell this, I probably won't be able to sleep for a couple of days.
 Well, try and tell it gently.
 
 [03:00:53] Caller 25 (James):  
-Okay. Well, when I was about fifteen or sixteen, I went to bed one night, and about 3 o'clock in the morning, I woke up from a sound sleep, and I had that feeling like I was being watched.
+Okay. Well, when I was about 15 or 16, I went to bed one night, and about 3 o'clock in the morning, I woke up from a sound sleep, and I had that feeling like I was being watched.
 
 [03:01:08] Art Bell:  
 I know the feeling.

@@ -842,7 +842,7 @@ So he the reason he funded it was because he called some other people. They look
 How old were you then?
 
 [01:07:12] David Adair:  
-I was at this time. I was sixteen, about sixteen. I just turned sixteen. So I'm building this design and all the stuff, and I think it was I think Hawkins had a lot to do with it because he was sold on the idea that this thing could work. So anyway. Funding came through. In addition to funding, also authorizations of congressional level came through because I needed some fuel pellets from Oak Ridge, Tennessee. When that happened, another person showed up at the time on the scene. This guy was a retired general named Curtis LeMay.
+I was at this time. I was 16, about 16. I just turned 16. So I'm building this design and all the stuff, and I think it was I think Hawkins had a lot to do with it because he was sold on the idea that this thing could work. So anyway. Funding came through. In addition to funding, also authorizations of congressional level came through because I needed some fuel pellets from Oak Ridge, Tennessee. When that happened, another person showed up at the time on the scene. This guy was a retired general named Curtis LeMay.
 
 [01:07:53] Art Bell:  
 Curtis LeMay.

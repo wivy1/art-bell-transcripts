@@ -662,7 +662,7 @@ At this particular moment, I am just below the age of 25.
 How long have you been doing the kind of work you do?
 
 [00:55:05] Gabriel:  
-Since I was about eighteen or nineteen.
+Since I was about 18 or 19.
 
 [00:55:09] Art Bell:  
 How frequently, in the kind of work that you do, does it require that you kill?

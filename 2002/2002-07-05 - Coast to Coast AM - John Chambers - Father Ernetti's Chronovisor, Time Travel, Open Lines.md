@@ -1362,22 +1362,22 @@ Did you say motorcycle?
 Yeah, I got it when I was 10 years old.
 
 [01:45:13] Art Bell:  
-Your mama, your mama, you're telling me your mama let you have a motorcycle at ten?
+Your mama, your mama, you're telling me your mama let you have a motorcycle at 10?
 
 [01:45:17] Caller 12 (Gilbert):  
-Actually, I bought it myself. I worked summers, and yeah, and actually bought a brand new one by the time I was thirteen. I bought my third one when I was thirteen, and was racing by the time I was twenty.
+Actually, I bought it myself. I worked summers, and yeah, and actually bought a brand new one by the time I was 13. I bought my third one when I was 13, and was racing by the time I was 20.
 
 [01:45:26] Art Bell:  
 Oh my god!
 
 [01:45:27] Caller 12 (Gilbert):  
-Yeah, but I never had a bad wreck. You know, that never got hurt, and even raced up until I was thirty three in four wheelers and stuff.
+Yeah, but I never had a bad wreck. You know, that never got hurt, and even raced up until I was 33 in four wheelers and stuff.
 
 [01:45:33] Art Bell:  
 And- Anyway, okay, so-
 
 [01:45:35] Caller 12 (Gilbert):  
-But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at 60 seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm forty two now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
+But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at 60 seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm 42 now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
 
 [01:46:32] Art Bell:  
 Well, I haven't figured out yet what you mean by speeding up. Speeding up. Okay,
