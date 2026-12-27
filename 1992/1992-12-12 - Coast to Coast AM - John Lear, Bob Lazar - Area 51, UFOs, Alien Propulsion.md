@@ -3156,7 +3156,7 @@ Yeah, they said there's a hole that goes into the. They can't even, you know, th
 Well, let me join this little parade of strangeness. I've also heard that there are large earth-moving machines on the moon, and that sort of thing. John, any anything about that?
 
 [03:59:28] John Lear:  
-Oh, now the guy the guest we had on the other day, Ron Bailey. It was his father that saw the picture of the earth-moving machine. It was three hundred or a hundred yards in length, and it was shown to him by an NASA photographer, very confidentially. But in fact, yes, that picture was taken by.
+Oh, now the guy the guest we had on the other day, Ron Bailey. It was his father that saw the picture of the earth-moving machine. It was 300 or 100 yards in length, and it was shown to him by an NASA photographer, very confidentially. But in fact, yes, that picture was taken by.
 
 [03:59:48] Caller 40:  
 Am I still online?

@@ -575,7 +575,7 @@ Yes.
 Would anybody notice?
 
 [00:36:29] Art Bell:  
-Oh yes, they would. They noticed when three thousand or four thousand died in New York. They noticed that real well.
+Oh yes, they would. They noticed when 3,000 or 4,000 died in New York. They noticed that real well.
 
 [00:36:37] Caller 5:  
 That's not in part. That's not what I mean. I mean that the people that actually perish thousands at a time Would they notice any type of transference? Would they notice that something happened?

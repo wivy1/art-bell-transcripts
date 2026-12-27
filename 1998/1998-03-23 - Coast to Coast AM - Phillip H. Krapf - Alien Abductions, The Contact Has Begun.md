@@ -575,7 +575,7 @@ I'm just having dialogue with you.
 Sure.
 
 [00:43:26] Art Bell:  
-But I'll tell you, when I walk into a room full of maybe a hundred or two hundred people. I freeze. I'm just. I people don't understand that. I talk to millions every night, but they don't understand that to do that, I put myself in a position where you're the Phillip is the only one out there.
+But I'll tell you, when I walk into a room full of maybe 100 or 200 people. I freeze. I'm just. I people don't understand that. I talk to millions every night, but they don't understand that to do that, I put myself in a position where you're the Phillip is the only one out there.
 
 [00:43:45] Phillip H. Krapf:  
 Yeah, I have accepted actually one speaking invitation, and I felt that I have an obligation to them because I actually it's what they call an Art Bell chat club. The Art Bell chat club of the San Fernando Valley.

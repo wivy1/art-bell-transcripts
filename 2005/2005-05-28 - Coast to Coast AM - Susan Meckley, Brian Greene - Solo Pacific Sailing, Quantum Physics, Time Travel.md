@@ -1692,7 +1692,7 @@ You're talking back, traveling back in time. Now, if you were to go back in time
 Okay, well let's tackle the butterfly effect since you called the butterfly effect, Professor. Can you explain it?
 
 [02:30:08] Brian Greene:  
-Well, the butterfly effect is the idea that a small change in the conditions today can yield a huge change in the conditions a hundred or a thousand or ten thousand years from now. So the prototypical example that people often talk about is, you know, maybe you accidentally step on a butterfly at some moment in time, and you don't think that really matters very much. But that little butterfly, if it had lived, would have flapped its little wings. That would have moved a few air molecules. That would have moved some others, and perhaps those molecules would have created some tremendous hurricane. You know, 100 years later. So it's the idea that small changes can be amplified over time into big changes.
+Well, the butterfly effect is the idea that a small change in the conditions today can yield a huge change in the conditions 100 or 1,000 or 10,000 years from now. So the prototypical example that people often talk about is, you know, maybe you accidentally step on a butterfly at some moment in time, and you don't think that really matters very much. But that little butterfly, if it had lived, would have flapped its little wings. That would have moved a few air molecules. That would have moved some others, and perhaps those molecules would have created some tremendous hurricane. You know, 100 years later. So it's the idea that small changes can be amplified over time into big changes.
 
 [02:30:50] Art Bell:  
 Does that make sense?

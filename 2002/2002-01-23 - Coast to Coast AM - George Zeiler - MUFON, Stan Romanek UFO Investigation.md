@@ -1777,7 +1777,7 @@ No, no, it wasn't jet propelled. Nor was there any sound at all associated with 
 Was very typical, and again, witnesses like your caller, those are important sightings from very. He sounds like a very credible man. Who again, we'd like to record the documents from that because there may be correlations from other sightings.
 
 [02:33:10] Art Bell:  
-Where I wonder does it all lead, George? If we put a million, two million, five million reports together, where does it get us ultimately? Does it really break things open? Does the government finally throw up their hands at two million reports and say, "We can't hold on to this anymore. Here's the information"? Or does it not matter? I mean, could we put together all the reports?
+Where I wonder does it all lead, George? If we put 1 million, 2 million, 5 million reports together, where does it get us ultimately? Does it really break things open? Does the government finally throw up their hands at two million reports and say, "We can't hold on to this anymore. Here's the information"? Or does it not matter? I mean, could we put together all the reports?
 
 [02:33:36] George Zeiler:  
 Well, you know, I think there's a couple of things that pass through my head when you ask me that. The first one is, and it's more global question. Are we you know are we being psychologically conditioned?

@@ -468,7 +468,7 @@ Well, sure, but I mean, before you sort of gloss over it, 40 feet. If you were t
 You'd fail geography, all right.
 
 [01:27:38] Art Bell:  
-That map would look. It would look a lot different, and there would be a billion, two billion people gone, dead.
+That map would look. It would look a lot different, and there would be 1 billion, 2 billion people gone, dead.
 
 [01:27:48] Peter Ward:  
 Displaced. Well, we'll just say displaced. But yeah, the Gulf Coast is gone. Much of the eastern seaboard, all the way up to the Appalachians, is gone. The Big Puget Lowlands is gone. The Sacramento Valley is now a great big inland sea. A lot of Australia. I mean, just on and on and on and on and on. It's just it's a whole it's a water world. It's a wholly different world.

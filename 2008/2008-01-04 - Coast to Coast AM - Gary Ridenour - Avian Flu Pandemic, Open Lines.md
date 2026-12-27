@@ -1226,7 +1226,7 @@ The first
 Week or two.
 
 [01:44:12] Gary C. Ridenour:  
-A week or two. Once the pandemic hits us. The look at for New York City four days without power, the entire subway system is flooded. They pump thirteen million, thirty million gallons, sorry, of water out of the subway system a day to keep it dry. And four days, the subway system is flooded. Four days without electrical power in New York, it'll take them a year to put the fires out. And
+A week or two. Once the pandemic hits us. The look at for New York City four days without power, the entire subway system is flooded. They pump 13 million, 30 million gallons, sorry, of water out of the subway system a day to keep it dry. And four days, the subway system is flooded. Four days without electrical power in New York, it'll take them a year to put the fires out. And
 
 [01:44:41] Art Bell:  
 What do you say to people who say, "Look, this book, the whole bird flu thing, it's scaremongering. It's just not real."

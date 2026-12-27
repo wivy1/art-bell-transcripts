@@ -1711,7 +1711,7 @@ The number 666 relates to sex. Six is the number of sex, by the way.
 It is.
 
 [02:30:52] John Hogue:  
-And it you know it's also in Hebraic numerling a numeral spelling that it spells out the name Nero, and it may very well be that Saint John of Patmos who wrote the Book of Revelation was honestly thought that the Antichrist would come as he says in the Scripture in his own time, and it was Nero. Certainly the mark of the beast, if it is 666, would have been on the coinage as they were saying Nero's image. Any Roman emperor always stamped his image on the coinage of the day, and since he was ruling Europe at the time, many of the prophecies that people wait for Messiah in the future or Antichrist may have already happened a thousand, two thousand years ago.
+And it you know it's also in Hebraic numerling a numeral spelling that it spells out the name Nero, and it may very well be that Saint John of Patmos who wrote the Book of Revelation was honestly thought that the Antichrist would come as he says in the Scripture in his own time, and it was Nero. Certainly the mark of the beast, if it is 666, would have been on the coinage as they were saying Nero's image. Any Roman emperor always stamped his image on the coinage of the day, and since he was ruling Europe at the time, many of the prophecies that people wait for Messiah in the future or Antichrist may have already happened 1,000, 2,000 years ago.
 
 [02:31:35] Art Bell:  
 All right, we'll be right back.

@@ -1576,7 +1576,7 @@ That's because they learned it from you.
 No. My second question is also: Will this affect fish as a food source? Ah.
 
 [01:54:43] Lorraine Day:  
-Okay. Well, fish have their own problems. Most fish is caught within 200 miles offshore, where they are contaminated with the sewage that is dumped into the water, and they are found to be heavily contaminated, particularly with heavy metals, which are very dangerous for humans to eat, mercury and things like that. And as they go up higher in the food chain, in other words, the tiny fish eat the algae which are contaminated, and then the bigger fish eat the small fish. So you can, when you eat the fish, somewhat larger fish, you can get a fish that is a thousand or a million times more contaminated than the water because of their ability to concentrate the heavy metals as well.
+Okay. Well, fish have their own problems. Most fish is caught within 200 miles offshore, where they are contaminated with the sewage that is dumped into the water, and they are found to be heavily contaminated, particularly with heavy metals, which are very dangerous for humans to eat, mercury and things like that. And as they go up higher in the food chain, in other words, the tiny fish eat the algae which are contaminated, and then the bigger fish eat the small fish. So you can, when you eat the fish, somewhat larger fish, you can get a fish that is 1,000 or 1 million times more contaminated than the water because of their ability to concentrate the heavy metals as well.
 
 [01:55:29] Art Bell:  
 All right.

@@ -1517,7 +1517,7 @@ I hope so. You know, there's that old thing about throwing enough against the wa
 Exactly. Well, we're doing on experiments and in research and development of workaround economics in community development here in Oregon, and we're musical activists. And in my younger days, I spent 14 years as a hitchhiker. And I sent you an email about it. Is that like a needle in a haystack trying to get an email to you?
 
 [01:56:39] Art Bell:  
-Kind of. People at a time. Kind of. You've got to put something in the subject line that will grab my attention because when you get that, you know, I know, and I apologize to people for it, but there's no other way. When you get a thousand to two thousand emails a day, right? If you've got to use triage because nobody could sit down. There's not enough hours in the day to do it, and I insist on reading my own mail. So all I can do is look at the subject line, and if that grabs me, I read the email.
+Kind of. People at a time. Kind of. You've got to put something in the subject line that will grab my attention because when you get that, you know, I know, and I apologize to people for it, but there's no other way. When you get 1,000 to 2,000 emails a day, right? If you've got to use triage because nobody could sit down. There's not enough hours in the day to do it, and I insist on reading my own mail. So all I can do is look at the subject line, and if that grabs me, I read the email.
 
 [01:57:10] Caller 8 (Aben):  
 Well, I'm gonna send you a subject line having to do with worker ownership. We have a nonprofit organization. I have quite a story myself, and I would love to be on your show.

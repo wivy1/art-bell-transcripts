@@ -1916,7 +1916,7 @@ First-time caller. I'm very interested in what y'all talking about. I'm a light 
 All right, let's ask Sir Charles about that. Is - that's a tough question? Well, as we -
 
 [02:04:28] Charles Shults III:  
-There may be a very good answer for that, because of the way that we're progressing. We expect that pretty soon we may see direct mind-to-machine interface. And you have to ask yourself the question: What happens when a hundred or a thousand or a billion people link their minds together in a network? Is it something that will allow them to think together as one, or is it something that will give everyone an induced epileptic seizure? It's difficult to say. I think that we can only wait and hold our breath and see what happens.
+There may be a very good answer for that, because of the way that we're progressing. We expect that pretty soon we may see direct mind-to-machine interface. And you have to ask yourself the question: What happens when 100 or 1,000 or 1 billion people link their minds together in a network? Is it something that will allow them to think together as one, or is it something that will give everyone an induced epileptic seizure? It's difficult to say. I think that we can only wait and hold our breath and see what happens.
 
 [02:04:58] Art Bell:  
 Okay, wildcard line. You're on the air with Sir Charles. Hi.

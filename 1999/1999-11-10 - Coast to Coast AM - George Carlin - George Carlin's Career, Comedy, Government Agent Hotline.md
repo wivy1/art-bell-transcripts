@@ -1267,7 +1267,7 @@ That's incredible. Well, that must. The only reason for that could be that you h
 Well, I, you know, the problem is when you scratch a cynic, you find a disappointed idealist underneath.
 
 [01:35:05] George Carlin:  
-And I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe 1,000 or 10,000 years to evolve, and we got past this stuff of national borders with 168 countries or whatever it is, and two thousand or five thousand languages or whatever it is, and all of these rivalries, we could have a chance.
+And I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe 1,000 or 10,000 years to evolve, and we got past this stuff of national borders with 168 countries or whatever it is, and 2,000 or 5,000 languages or whatever it is, and all of these rivalries, we could have a chance.
 
 [01:35:33] Art Bell:  
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
@@ -1450,7 +1450,7 @@ Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out
 A chemical accident. We crawled, in other words, way back when, out of some mud puddle or the ocean to become what we are now.
 
 [01:47:44] George Carlin:  
-Some catalytic agent took the ingredients and put them together, and it's probably happened in a million or ten million or ten billion other places in the universe, and it's just it's all just an accident. The interesting thing.
+Some catalytic agent took the ingredients and put them together, and it's probably happened in 1 million or 10 million or 10 billion other places in the universe, and it's just it's all just an accident. The interesting thing.
 
 [01:47:58] Art Bell:  
 Well, but if man evolved from monkeys and apes,

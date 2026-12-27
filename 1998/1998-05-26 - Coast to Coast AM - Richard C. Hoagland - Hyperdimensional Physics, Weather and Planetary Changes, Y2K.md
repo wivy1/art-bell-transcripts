@@ -1439,7 +1439,7 @@ Exactly, and that's where you get pretty exotic. And remember Arthur Clarke: any
 All right, I know, but what people really want to know-I mean, you covered it pretty quickly. You said things are going to get worse before they get better. Yep. How much worse, and for how long?
 
 [01:38:16] Richard C. Hoagland:  
-We're talking probably a thousand, two thousand years.
+We're talking probably 1,000, 2,000 years.
 
 [01:38:21] Art Bell:  
 Of getting worse

@@ -872,7 +872,7 @@ Very quickly,
 The Titanic. Fax him three five one zero two zero two three five eight two eight one zero and don't forget to send copies to Copple and Holloman because unless there are witnesses, the faxes may disappear like the missing scan lines.
 
 [00:58:44] Jim Berkland:  
-I had a hundred, a thousand letters in my support after the county tried to fire me for predicting the World Series quake. I went to see where they were and they showed me three. The others had gone into the round file.
+I had 100, 1,000 letters in my support after the county tried to fire me for predicting the World Series quake. I went to see where they were and they showed me three. The others had gone into the round file.
 
 [00:58:55] Art Bell:  
 All right, listen, that's it. It's the bottom of the hour, Richard. I had to get that stuff on the air. Thank you for coming on the air. We'll have you on the air next week, of course.

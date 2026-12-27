@@ -758,7 +758,7 @@ That's right. You'd have to have a hundred-sized Jupiters, and then maybe you co
 So then, is it correct that it's the actual mass of the object, and when it's finally massive enough and there's enough pressure, then this hydrogen, this fusion process, automatically begins?
 
 [00:58:13] Ramon E. Lopez:  
-That's right. That's right. And in fact, depending on how massive the star is, we have a pretty good idea of what the life cycle of the star is. Extremely supermassive stars, stars that are let's say a hundred or a thousand times the mass of our sun, don't live for very long. They go through their life cycle fairly quickly.
+That's right. That's right. And in fact, depending on how massive the star is, we have a pretty good idea of what the life cycle of the star is. Extremely supermassive stars, stars that are let's say 100 or 1,000 times the mass of our sun, don't live for very long. They go through their life cycle fairly quickly.
 
 [00:58:34] Art Bell:  
 Really?
