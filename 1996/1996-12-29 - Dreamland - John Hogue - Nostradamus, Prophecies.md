@@ -152,7 +152,19 @@ Well, Nostradamus was really concerned several prophecies about the great loss i
 Well, you said before the top of the hour, we are now, you believe, in the seven final plagues. What are the seven final plagues?
 
 [00:23:39] John Hogue:  
-Well, the seven final plagues are paralleling what both the Revelation says, but with other prophets. I would interpret it to mean the first is immune system. What Nostradamus called is followed by the second disease, which is the pollution of the world's drinking waters and the ocean. My oil slicks, pollution. The third disease would be the hidden poisons that we have put into our atmosphere and into our water table through nuclear power plants, 1,500 nuclear detonations in rehearsal for the third world war, which actually has been the third world war for the fourth world, the indigenous peoples, because we've set most of the bombs off on their land.
+Well, the seven final plagues are paralleling what the Book of Revelation says, but with other prophets. I would interpret it to mean the first disease, if you will, is that- the breakdown of our immune systems, what Nostradamus would call the-
+
+[00:23:59] Art Bell:  
+Mm-hmm.
+
+[00:24:00] John Hogue:  
+That is followed by the second disease, which is the pollution of the world's drinking waters and the ocean-
+
+[00:24:08] Art Bell:  
+Mm-hmm.
+
+[00:24:08] John Hogue:  
+By oil slicks and pollution. The third disease would be the hidden poisons that we have put into our atmosphere and into our water table through nuclear power plants, 1,500 nuclear detonations in rehearsal for the third world war, which actually has been the third world war for the fourth world, the indigenous peoples, because we've set most of the bombs off on their land.
 
 [00:24:37] Art Bell:  
 Well, you know, John, I've been wondering about these deformed frogs. There was a big headline in our Las Vegas paper here recently about deformed carp in Lake Mead, which is only the drinking water for Las Vegas and much of Southern California. So that
@@ -170,7 +182,19 @@ Whatever.
 Yeah.
 
 [00:25:53] John Hogue:  
-And it cuts up the sky. The flame, the smoke. When you think of all the pollution that each launch causes, watching all the other way. Let us take disease four, the plague from the sky. Now the disease has become more subtle, more existential. Disease five, I call depression and hopelessness, and that's basically when, as one prophet says, when man is becoming mature and aware that he has been cheated by the false promises of priests and politicians. Society has been breeding him all these old folks. Age, to die, live on the farm, and the first thing wounded will be your sexuality. To me, that is age. Age has nothing to do with intellectual, sexual, or interpersonal behavior. To me, it means humanity is simply losing its will to live. And that was Osho in 1985 who said that. Now, it is so that. such a new world where none of our old traditions and values matter, and we have not reached the point of excruciating dilemma, where and crisis where we have to create a new morality. So we're kind of in the twilight zone between the two, which leads us to Eve six, and that is the opiate of false prophets. Psychologists is all the predictions that every religious tradition seems to have, pointing the finger at everybody else as having false prophets and saviors, and they're all doing it to each other. It might be, and it's reasonable. later, with centuries, becomes an organization, a political unit, a dogma. And there seems to be a cycle in history and in prophecy where the established dogmas of today reach their crystallization and have to be broken down by new radical mystics and people that are often called cult leaders. Who are leaders teaching? So in a way, the Antichrist that everyone keeps talking about could just as much be the established religious thinking as it is some new character who wants to undermine things.
+And it cuts up the sky. The flame, the smoke. When you think of all the pollution that each launch causes, and the punching holes in the ozone layer. So that is, that's disease four, the plague from the sky. Now the disease has become more subtle, more existential. Disease five, I call depression and hopelessness, and that's basically when, as one prophet says, when man is becoming mature and aware that he has been cheated by the false promises of priests and politicians. Society has been breeding him all these old folks. Age, realize that, desire to live falls apart, and the first thing wounded will be your sexuality. To me, that is AIDS. AIDS has nothing to do with either homosexual or heterosexual behavior. To me, it means humanity is simply losing its will to live. And that was Osho in 1985 who said that.
+
+[00:26:54] Art Bell:  
+Mm.
+
+[00:26:55] John Hogue:  
+Now, it is- so that's the thing there.
+
+[00:27:01] Art Bell:  
+Mm-hmm.
+
+[00:27:02] John Hogue:  
+Then we see that we are entering such a new world where none of our old traditions and values matter, and we have not reached the point of excruciating dilemma, where and crisis where we have to create a new morality. So we're kind of in the twilight zone between the two, which leads us to disease six, and that is the opiate of false prophets, I call it. It is all the predictions that every religious tradition seems to have, pointing the finger at everybody else as having false prophets and saviors. Since they're all doing it to each other, my feeling is that, you know, and it's reasonable, they may very well be... When something is new and it's an organism... brought into the earth, it later, with centuries, becomes an organization, a political unit, a dogma. And there seems to be a cycle in history and in prophecy where the established dogmas of today reach their crystallization and have to be broken down by new radical mystics and people that are often called cult leaders. Who are leaders teaching? So in a way, the Antichrist that everyone keeps talking about could just as much be the established religious thinking as it is some new character who wants to undermine things.
 
 [00:28:31] Art Bell:  
 Well, it seems to me, John, the breakdown in confidence in our present political system is already very well underway. As a matter of fact, I've felt it on a personal basis. The right, the left, the middle. I look at what Washington does these days, and I've almost given up, John. I tell you, the two major political parties seem to do nothing that, in the end, is all that different and nor pleasing in any way. So that process seems well underway, and I think I'm joined by many in that.

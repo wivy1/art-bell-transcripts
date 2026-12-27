@@ -124,8 +124,23 @@ You know, here's the cool part, Art. Zahi fought to get it put on. They found it
 [00:08:33] Art Bell:  
 Yeah, I know. He bragged to me that he was going to put it on when I was there.
 
+[00:08:37] Dannion Brinkley:  
+Everybody fought it. The Congress-
+
+[00:08:42] Art Bell:  
+So, why?
+
+[00:08:43] Dannion Brinkley:  
+-body knows.
+
+[00:08:44] Art Bell:  
+I mean, why- what-
+
+[00:08:45] Dannion Brinkley:  
+It wasn't Zahi first, Art.
+
 [00:08:46] Art Bell:  
-But what is the opposition?
+I've got you, but what is the opposition?
 
 [00:08:48] Dannion Brinkley:  
 Zahi was fighting to get it put on.
