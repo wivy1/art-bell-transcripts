@@ -58,13 +58,19 @@ Well, I think that the whole concept of national defense is in the process of ch
 Would a portion of the technology that you helped create be known as SDI?
 
 [00:08:25] John B. Alexander:  
-I'm sorry, I missed the last.
+I'm sorry, I missed the last. Have you known as what?
 
 [00:08:27] Art Bell:  
-Have you known that as what? Would it be known? Could it otherwise be known as SDI or part of the Strategic Defense Initiative?
+Would it be known? Could it otherwise be known as SDI or part of the Strategic Defense Initiative?
 
 [00:08:34] John B. Alexander:  
-Oh, SDI. Yeah. In general, no. I don't think there's anything. But in fact, in the early years around 1990, 1991, as the concepts were first being developed, one of the thoughts was something like a parallel initiative. It certainly did not seem like there was a political will to create a new initiative. But I think the technologies in general would be very, very different.
+Oh, SDI.
+
+[00:08:36] Art Bell:  
+Yeah.
+
+[00:08:36] John B. Alexander:  
+In general, no. I don't think there's anything. But in fact, in the early years around 1990, 1991, as the concepts were first being developed, one of the thoughts was something like a parallel initiative. It certainly did not seem like there was a political will to create a new initiative. But I think the technologies in general would be very, very different.
 
 [00:09:05] Art Bell:  
 All right. Suppose we were to begin to get into a various, very serious situation with a country like Iran, and we wanted to, as best we could, disable them, disable their infrastructure, without dropping bombs. How would we technically accomplish that?
