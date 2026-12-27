@@ -971,7 +971,13 @@ He's from another galaxy.
 What galaxy is he from?
 
 [01:41:36] Caller 15 (Holly):  
-Europa. Europa. He's got a name for it. I got it written down here. If I can find it,
+Europa.
+
+[01:41:38] Art Bell:  
+Europa?
+
+[01:41:38] Caller 15 (Holly):  
+He's got a name for it. I got it written down here. If I can find it,
 
 [01:41:42] Art Bell:  
 Must be a very bloody place.

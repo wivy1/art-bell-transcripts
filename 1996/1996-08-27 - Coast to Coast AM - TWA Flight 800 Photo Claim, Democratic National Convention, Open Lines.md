@@ -945,8 +945,8 @@ Well, yes. On that one point, we can agree, and I do agree. Of course, they're d
 [01:24:48] Art Bell:  
 This is so politically incorrect.
 
-[01:25:03] Art Bell:  
-Good an occupation as that, unless you're kissing rats.
+[01:25:09] Art Bell:  
+As good an occupation as any, unless you're kissing rats.
 
 [01:25:12] Unknown Speaker 2:  
 It's good.
@@ -967,7 +967,7 @@ Not too bad at all. Say, I got a something that, on this Flight 800. There's som
 Okay.
 
 [01:33:15] Caller 19 (Marv):  
-If you recall, there was a, I believe, is Air Sea Rescue thirty that was in the air.
+If you recall, there was a, I believe, is Air Sea Rescue C-130 that was in the air.
 
 [01:33:22] Art Bell:  
 That's correct.
@@ -1249,19 +1249,19 @@ Revenues.
 Yeah,
 
 [01:44:56] Art Bell:  
-Yeah, it always does, ma'am. So
+Yeah, it always does, ma'am.
 
 [01:44:58] Caller 23 (Roberta):  
-The thing is, Kennedy is one of their own, and he was a supply-sider.
+So the thing is, Kennedy is one of their own, and he was a supply-sider.
 
 [01:45:03] Art Bell:  
-No, that's how can they
+No, that's-
 
 [01:45:03] Caller 23 (Roberta):  
-All come out against
+So how can they all come out against him?
 
 [01:45:04] Art Bell:  
-Him? Well, because it's fashionable to do that now. That's why I thought my rainforest analogy was a good one. I thought it up just at that very moment, and maybe I'll repeat it and refine it.
+Well, because it's fashionable to do that now. That's why I thought my rainforest analogy was a good one. I thought it up just at that very moment, and maybe I'll repeat it and refine it.
 
 [01:45:53] Art Bell:  
 Top of the morning.
