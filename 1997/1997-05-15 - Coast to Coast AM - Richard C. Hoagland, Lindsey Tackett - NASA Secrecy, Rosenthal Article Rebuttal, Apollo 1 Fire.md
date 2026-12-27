@@ -1408,13 +1408,25 @@ Well wait a minute. Let me stop you there. Yeah. You know, I'm not making the br
 Well, no, you're mentioning to me as far as
 
 [02:03:37] Richard C. Hoagland:  
-Sir sir Betty Grissom is talking to the Los Angeles Times about a NASA cover up on the subject of the fire going back 30 thirty years, but what I am reporting, not her.
+Sir, sir, Betty Grissom is talking to the Los Angeles Times about a NASA cover-up on the subject of the fire going back 30 years.
 
-[02:03:48] Caller 5:  
-What you are talking murder, not her. She's.
+[02:03:46] Caller 5:  
+Yeah, but-
+
+[02:03:46] Richard C. Hoagland:  
+What I am reporting-
+
+[02:03:46] Caller 5:  
+Talking murder, not her.
+
+[02:03:48] Richard C. Hoagland:  
+What?
+
+[02:03:49] Caller 5:  
+You were talking murder, not her.
 
 [02:03:51] Richard C. Hoagland:  
-Well, what is? What are they covering up? Everything else was exactly.
+She's- well, what is? What are they covering up? Everything else was exactly.
 
 [02:03:55] Caller 5:  
 Well, I'm sure they may be covering up something, but I'm sure it was not. They were covering up a lot of things, possibly. But it was like what they weren't covering up. What would they

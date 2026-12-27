@@ -352,7 +352,7 @@ But why would we sell it to Iran at the same time that we sold it to Iraq?
 Well, because we're schizoid.
 
 [00:56:53] Joyce Riley:  
-Well, that could be a good reason, and there again we have the mental illness in the Defense Department. But you know, let me just tell you also. Here is what was found after the war. Now this is another interesting comparison as to how the Department of Defense, how how well how they think that we are so stupid we're going to accept everything they say. Here are some of the agents that were found after the war. They found Scuds loaded, thirteen thousand one hundred and fifty-five millimeter shells loaded with mustard gas.
+Well, that could be a good reason, and there again we have the mental illness in the Defense Department. But you know, let me just tell you also. Here is what was found after the war. Now this is another interesting comparison as to how the Department of Defense, how how well how they think that we are so stupid we're going to accept everything they say. Here are some of the agents that were found after the war. They found Scuds loaded, 13,000 155-millimeter shells loaded with mustard gas.
 
 [00:57:27] Art Bell:  
 I know.
@@ -370,10 +370,10 @@ Yes, and we thought these weren't used, and we thought he just left them on the 
 Yeah, I know. Actually, there was a story about some UN guys who drilled a hole. I think we talked about this last time into the warhead of a Scud and sarin came pouring out, sarin gas.
 
 [00:57:53] Joyce Riley:  
-Wow, that sounds like a government employee to me that would do that. Yeah,
+Wow, that sounds like a government employee to me that would do that.
 
 [00:57:57] Art Bell:  
-All right, we've got calls. Oh, there is one more thing. After you were on, I think the last time, you told us about a U.S. Code Chapter 50, I think it was.
+Yeah. All right, we've got calls. Oh, there is one more thing. After you were on, I think the last time, you told us about a U.S. Code Chapter 50, I think it was.
 
 [00:58:10] Joyce Riley:  
 Correct.

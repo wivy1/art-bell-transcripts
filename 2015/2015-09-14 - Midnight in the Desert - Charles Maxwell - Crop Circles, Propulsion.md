@@ -332,13 +332,19 @@ It's in the film. Actually, it's very clearly described how far we got. We got t
 Can you give me a sense of the actual hardware that you did put together?
 
 [00:42:48] Charles Maxwell:  
-Yeah, so what we did was we had we used I think twenty between twelve and twenty four neodymium magnets that we had to get actually cut to order.
+Yeah, so what we did was we had- we used, I think, 20- between 12 and 24 neodymium magnets that we had to get actually cut to order.
 
 [00:43:00] Art Bell:  
 Right.
 
 [00:43:01] Charles Maxwell:  
-We worked with a company in Simi Valley called Ritec. They were aerospace engineers, and they helped us with the chassis, which we made out of aluminum six hundred six one. That's actually to people at home, that's the stuff that commercial airliners are built out of.
+We worked with a company in Simi Valley called Ritec. They were aerospace engineers, and they helped us with the chassis, which we made out of aluminum 6061.
+
+[00:43:11] Art Bell:  
+Okay.
+
+[00:43:12] Charles Maxwell:  
+That's actually- to people at home, that's the stuff that commercial airliners are built out of.
 
 [00:43:16] Art Bell:  
 Right.
@@ -350,7 +356,19 @@ So we were worried about the stresses and the tensions that it was going to unde
 So these magnets were spinning.
 
 [00:43:30] Charles Maxwell:  
-Yeah. Well, actually, the magnets were going to be stationary. They were going to spin the disc. Okay, so it would be like an Oreo cookie, and the cream would be spinning, and the black, the cookie itself would be the disc.
+Yeah. Well, actually, the magnets were going to be stationary.
+
+[00:43:33] Art Bell:  
+Stationary.
+
+[00:43:33] Charles Maxwell:  
+They were going to spin the disc.
+
+[00:43:36] Art Bell:  
+Okay.
+
+[00:43:36] Charles Maxwell:  
+So it would be like an Oreo cookie, and the cream would be spinning, and the black, the cookie itself would be the disc.
 
 [00:43:42] Art Bell:  
 Okay, that's starting to sound like a saucer.

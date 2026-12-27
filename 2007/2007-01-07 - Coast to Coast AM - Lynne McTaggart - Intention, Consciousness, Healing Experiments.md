@@ -409,7 +409,13 @@ Mr. Bell.
 Yes.
 
 [00:34:55] Caller 7 (John):  
-Oh, thank you very much, sir, for having me on your show. It's been a while. I haven't talked to you. I guess about 10 years ago, with Mr. Jim Wilkerson, Channel 10 News, reporting a 300 documents on UFO by Army Intelligence Fort Meade.
+Oh, thank you very much, sir, for having me on your show. It's been a while. I haven't talked to you. I guess about 10 years ago, with-
+
+[00:35:02] Art Bell:  
+Okay.
+
+[00:35:02] Caller 7 (John):  
+Mr. Jim Wilkerson, Channel 10 News, reporting 300 documents on UFO by Army Intelligence Fort Meade?
 
 [00:35:09] Art Bell:  
 Yes.
@@ -421,7 +427,13 @@ Oh, great! You remember?
 I do.
 
 [00:35:13] Caller 7 (John):  
-Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Times in Fort Meade, and this has to do with a website that has everything about UFOs. There are about nine hundred, nine no nine million eight hundred thousand reports on UFOs, and some are old, some are new, and some are classified. And the old ones date back to the '40s and the '50s.
+Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Intelligence Fort Meade, and this has to do with a website that has everything about UFO. There are about 900, 9- no, 9,800,000 reports-
+
+[00:35:33] Art Bell:  
+Mm.
+
+[00:35:33] Caller 7 (John):  
+On UFOs, and some are old, some are new, and some are classified. And the old ones date back to the '40s and the '50s.
 
 [00:35:42] Art Bell:  
 All right, John. Well, here's what I would say. I would say sit down, fire the address off to me, and for the rest of you, anybody who would like to send me an email, you're welcome to. I am Art Bell at mindspring dot com. That's the main address. A R T B E L L at mindspring dot com. M I N D S P R I N G dot com, or ArtBell at AOL dot com. The MindSpring address holds a little more, so I'd sort of recommend that one. Let's see. Let's go to Richard in Houston, Texas. You're on the air.

@@ -2486,6 +2486,9 @@ All right, slow up. You talk very quickly, Dannion. Give me the address slowly. 
 [03:26:25] Dannion Brinkley:  
 Aiken.
 
+[03:26:26] Art Bell:  
+A-
+
 [03:26:26] Dannion Brinkley:  
 A-I-K-E-N.
 
@@ -2505,19 +2508,25 @@ And please write on the envelope, "Art Bell is wonderful."
 Oh, Dannion.
 
 [03:26:36] Dannion Brinkley:  
-They have to because, Art, I get 300 to 600 pieces of mail a week. I read every letter sent to me. I mean, I read it. I'm not an empire. I'm one guy. Somebody reads my books and writes me. I read them, and you know, I'm probably 2,000 behind. But there's people who write and they want their books, and it's a way that I can pull those out. I can read them. I can autograph it. I can get it out to them because I'm like I have out of the last fifty five or six thousand letters, I have 16,000 more to read. But anybody who doesn't buy a book who writes me a letter, please don't write me an encyclopedia. Write me and talk to me and ask me questions, and I put you on my mailing list. And when something really important happens and moves, I'll send it out to you. But write to me. I mean, reach out to me as I'm trying to reach out to you. That way we can stay informing each other. And those people who read the books knows what I'm doing and my issues and who I am and what I try to stand for and how I try to represent us and I'm as honest and as straightforward as I can be and I only do this on Art Bell show.
+They have to because, Art, I get 6- 300 to 600 pieces of mail a week. I read every letter sent to me. I mean, I read it. I'm not an empire. I'm one guy. Somebody reads my books and writes me. I read them, and you know, I'm probably 2,000 behind. But there's people who write and they want their books, and it's a way that I can pull those out. I can read them. I can autograph it. I can get it out to them.
+
+[03:27:07] Art Bell:  
+Mm.
+
+[03:27:07] Dannion Brinkley:  
+Because I'm like, I have- out of the last fifty... five or six thousand letters, I have 16,000 more to read. But anybody who doesn't buy a book who writes me a letter, please don't write me an encyclopedia. Write me and talk to me and ask me questions, and I put you on my mailing list. And when something really important happens and moves, I'll send it out to you. But write to me. I mean, reach out to me as I'm trying to reach out to you. That way we can stay informing each other. And those people who read the books knows what I'm doing and my issues and who I am and what I try to stand for and how I try to represent us and I'm as honest and as straightforward as I can be and I only do this on Art Bell show.
 
 [03:27:54] Art Bell:  
-That's all. Well,
+That's all. Well, incredible.
 
 [03:27:56] Dannion Brinkley:  
-Incredible. So that's
+So that's about then getting in the bookstore.
 
 [03:27:58] Art Bell:  
-About then getting in the bookstore. Yeah, exactly.
+Yeah, exactly. All right.
 
 [03:28:00] Dannion Brinkley:  
-All right, but my way of saying, hey, everybody, this is me. We're up together. We're looking and facing because we're listening to Art. We know what his issues are and they're the issues we're trying to deal with. And this is my way of saying, hey, as you reach out and touch me, I'm trying to reach out and touch you because we can collectively, spiritual beings, in hours in the middle of the night, make decisions, form our thoughts, and move forward in changing the issues that are wrong in our eyes and supporting the things that we think are right in our eyes, we have accomplished this tonight. We've opened up a whole new way to look at what's going on with the Egyptian problem and the issues that are a lot of times on your show. We've incorporated your show and you into this to help try to create a forum that would present these issues so the world can decide if this chamber is there. Then the history of us, who we really are, and the ancients-whether it's extraterrestrials or Atlanteans-we're going to know that, and we're going to protect that. I think that's a monumental movement, Art.
+You know, but my way of saying, hey, everybody, this is me. We're up together. We're looking and facing because we're listening to Art. We know what his issues are and they're the issues we're trying to deal with. And this is my way of saying, hey, as you reach out and touch me, I'm trying to reach out and touch you because we can collectively, spiritual beings, in hours in the middle of the night, make decisions, form our thoughts, and move forward in changing the issues that are wrong in our eyes and supporting the things that we think are right in our eyes, we have accomplished this tonight. We've opened up a whole new way to look at what's going on with the Egyptian problem and the issues that are a lot of times on your show. We've incorporated your show and you into this to help try to create a forum that would present these issues so the world can decide if this chamber is there. Then the history of us, who we really are, and the ancients-whether it's extraterrestrials or Atlanteans-we're going to know that, and we're going to protect that. I think that's a monumental movement, Art.
 
 [03:29:09] Art Bell:  
 I'll tell you what. When we come back, I'm going to ask you exactly what you think it is. I understand you don't know for sure. Ancients? Is it us? Aliens? What? Who was here before we were here, or was it us? We'll ask when we come back.
