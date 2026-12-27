@@ -658,13 +658,19 @@ It's a far forward technology. For example, I mean, if we're really really reall
 Yes.
 
 [00:59:53] Ronald Klatz:  
-Okay, we might be able to find some combination of nanotechnology and stem cells and DNA repair technology that would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because look how far we've come in the last 35 years.
+Okay, we might be able to find some combination of nanotechnology and stem cells and DNA repair technology that would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because-
+
+[01:00:31] Art Bell:  
+And-
+
+[01:00:31] Ronald Klatz:  
+look how far we've come in the last 35 years.
 
 [01:00:34] Art Bell:  
 Yes.
 
 [01:00:35] Ronald Klatz:  
-Is it conceivable? Yes. Do I have? Do I have a belief? Do I believe that it's probable? Not really, but it certainly can be conceived of, and anything you can conceive of, you know, we're pretty good at achieving as a species, aren't we?
+Is it conceivable? Yes. Do I have? Do I have a belief? Do I believe that it's probable? Not really, but it certainly can be conceived of, and anything you can conceive of, you know, we're pretty good at achieving as a species, aren't we, Art?
 
 [01:00:51] Art Bell:  
 Well, that is what we're moving toward, though, isn't it? Even though we might be taking baby steps of 5, 10, 15, or even 20-year steps right now, in another 10, 20, 30 years, how do you think it will come? Do you think it will come as a magic bullet kind of deal figured out suddenly by some brilliant mind, or will it be more like elimination of finally so many diseases that there's virtually nothing left that could kill us?

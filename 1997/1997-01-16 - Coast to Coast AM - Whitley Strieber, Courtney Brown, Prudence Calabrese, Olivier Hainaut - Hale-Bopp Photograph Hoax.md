@@ -637,7 +637,13 @@ But that doesn't necessarily mean that this individual is the one who created th
 Okay,
 
 [00:54:07] Whitley Strieber:  
-it's essential that we know who that is. I don't think there's any way of getting around that.
+it's essential that we know who that is. I don't think-
+
+[00:54:10] Courtney Brown:  
+Let me, let me speak.
+
+[00:54:10] Whitley Strieber:  
+there's any way of getting around that.
 
 [00:54:12] Courtney Brown:  
 Let me speak. There were two possibilities I was saying. The first is, what if the person did perpetrate it and actually went through all of this trouble to make this thing the way it is? All right. What if they actually did try to create this fraud for whatever reason?
@@ -646,13 +652,13 @@ Let me speak. There were two possibilities I was saying. The first is, what if t
 You're referring now to the professor.
 
 [00:54:30] Courtney Brown:  
-To the professor. Yes. All right.
+To the professor.
 
-[00:54:32] Art Bell:  
-So what- what if he did?
+[00:54:31] Art Bell:  
+Yes. All right. So what- what if he did? Yes.
 
 [00:54:33] Courtney Brown:  
-Yes. Okay. What if he did? Well, if we put his name out there, then the very- if he's actually done it with a evil intent, then the very first thing he would do is simply deny it, and we'd be slapped with a libel suit. It's-
+Okay. What if he did? Well, if we put his name out there, then the very- if he's actually done it with a evil intent, then the very first thing he would do is simply deny it, and we'd be slapped with a libel suit. It's-
 
 [00:54:48] Whitley Strieber:  
 You said you had a paper trail, including FedEx receipts.

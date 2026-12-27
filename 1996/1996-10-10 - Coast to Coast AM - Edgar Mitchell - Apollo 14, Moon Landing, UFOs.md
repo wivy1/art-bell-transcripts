@@ -1322,7 +1322,19 @@ I'm here, Art.
 All right, good. Zero G. I've always wanted to ask about that. I was told back in the days of the Apollo missions that zero G made you feel nauseous. That it made you feel as though you were constantly falling. Is that true?
 
 [01:43:06] Edgar Mitchell:  
-It's not really the zero G necessarily. It is the disorientation of the inner ear that Makes you feel nauseous. Frankly, I found the zero G, the weightless, absolutely delightful. Really? But you start moving your head around too much without a little training, yes, you can become nauseous. We happened to train on it, or I did. Some of us did by taking our T-38 trainers up and doing aerobatics and conditioning the inner ear so that we could control it and that seemed to help a lot.
+It's not really the zero G necessarily. It is the disorientation of the inner ear-
+
+[01:43:12] Art Bell:  
+Ah.
+
+[01:43:12] Edgar Mitchell:  
+that makes you feel nauseous. Frankly, I found the zero G, the weightless, absolutely delightful.
+
+[01:43:20] Art Bell:  
+Really?
+
+[01:43:20] Edgar Mitchell:  
+But you start moving your head around too much without a little training, yes, you can become nauseous. We happened to train on it, or I did. Some of us did by taking our T-38 trainers up and doing aerobatics and conditioning the inner ear so that we could control it and that seemed to help a lot.
 
 [01:43:37] Art Bell:  
 How many people got sick?

@@ -563,16 +563,58 @@ Yes,
 I knocked on your door.
 
 [00:35:18] Art Bell:  
-You did? You did not.
+You did?
+
+[00:35:18] Caller 8:  
+That's no joke.
+
+[00:35:19] Art Bell:  
+You did not.
 
 [00:35:21] Caller 8:  
-I went to sleep, and when you started the show, and I had a dream of flying to your place and knocked on your door. Really? No answer. I got frustrated, and I thought, well, he's going to hear this, and I hit it with my fist, and it woke me up.
+I went to sleep, and when you started the show, and I had a dream of flying to your place-
+
+[00:35:27] Art Bell:  
+And knocking-
+
+[00:35:28] Caller 8:  
+knocked on your door.
+
+[00:35:29] Art Bell:  
+Really?
+
+[00:35:29] Caller 8:  
+No answer. I got frustrated, and I thought, well, he's going to hear this, and I hit it with my fist, and it woke me up.
 
 [00:35:36] Art Bell:  
-All right, all right. Well, let me tell the MacGregors about this. One night, I was interviewing Brad Steiger. I take it you know who he is. Yes, we do. And I had three sharp poundings, boom, boom, boom, on my door, and it scared the hell out of me, and I, you know, I work from home, and so I got up during the break and went out and looked, and my wife was asleep in bed, and the cats were in there. Nobody banged on the door, nobody was there to bang on the door. But I'm telling you, these bangs. Well, if you've ever seen a movie where a door bows inward, it was like that strong. Boom, boom, boom. On while I was on the air, and that's what that caller was talking about. And of course, he was claiming he was one who did the bangs, but that really did happen. Yeah, it. Well, maybe he was.
+All right, all right. Well, let me tell the MacGregors about this. One night, I was interviewing Brad Steiger. I take it you know who he is.
 
-[00:36:42] Trish MacGregor:  
-That's interesting. Yeah, it is interesting. This brings us, Rob, to that thing we were talking about before, where you, where sometimes, quite often, I think, events in your waking life are things you can interpret like you might a dream.
+[00:35:44] Trish MacGregor:  
+Yes, we do.
+
+[00:35:45] Rob MacGregor:  
+Yes.
+
+[00:35:46] Art Bell:  
+And I had three sharp poundings, boom, boom, boom, on my door, and it scared the hell out of me, and I, you know, I work from home, and so I got up during the break and went out and looked, and my wife was asleep in bed, and the cats were in there. Nobody banged on the door, nobody was there to bang on the door. But I'm telling you, these bangs. Well, if you've ever seen a movie where a door bows inward, it was like that strong. Boom, boom, boom. On while I was on the air, and that's what that caller was talking about. And of course, he was claiming he was one who did the bangs, but that really did happen.
+
+[00:36:38] Trish MacGregor:  
+He may well have been.
+
+[00:36:40] Art Bell:  
+Yeah, it. Well, maybe he was.
+
+[00:36:42] Rob MacGregor:  
+That's interesting.
+
+[00:36:43] Trish MacGregor:  
+Yeah, it is interesting.
+
+[00:36:45] Rob MacGregor:  
+There's a-
+
+[00:36:45] Trish MacGregor:  
+This brings us, Rob, to that thing we were talking about before, where you, where sometimes, quite often, I think, events in your waking life are things you can interpret like you might a dream.
 
 [00:36:57] Rob MacGregor:  
 In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it reminded me of
