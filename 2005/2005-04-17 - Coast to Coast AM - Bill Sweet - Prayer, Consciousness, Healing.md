@@ -687,7 +687,7 @@ So this young lady interviewed me and was so shocked by my lack of faith in almo
 Hi, yeah.
 
 [01:33:04] Art Bell:  
-The the the Klingbeils ended up committing suicide, right?
+The Klingbeils ended up committing suicide, right?
 
 [01:33:11] Bill Sweet:  
 They did, and I was the last one to speak to them.

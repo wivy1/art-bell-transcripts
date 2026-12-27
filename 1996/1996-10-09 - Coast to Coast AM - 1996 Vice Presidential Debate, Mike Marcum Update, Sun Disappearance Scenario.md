@@ -450,7 +450,7 @@ Pleasure to be with you. I had some statistics I wanted to share. I wanted on th
 Okay, share them.
 
 [00:56:00] Caller 8:  
-It's what you were talking about earlier-the the statistics in some foreign countries. Japan sees about 35 gun-related murders a year. Great Britain is eight. Canada six, Sweden seven, and Australia is four.
+It's what you were talking about earlier-the statistics in some foreign countries. Japan sees about 35 gun-related murders a year. Great Britain is eight. Canada six, Sweden seven, and Australia is four.
 
 [00:56:17] Art Bell:  
 Yeah, but you know what? That's not the whole story. Now I understand that there are fewer gun murders, but then you've got to look at the per capita difference, not just in guns, but in murders. Period. And they manage to do themselves in in other ways. Now, what about those stats? Do you happen to have those handy?

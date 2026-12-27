@@ -2427,7 +2427,7 @@ No, there was actually a new tenant there. So
 Yeah, that's what I meant. Yeah, I knew it.
 
 [02:29:49] Michael Marcum:  
-I mean, if there was anything, basically, with the well, where my the the main contraption was, I guess you could call it the main vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So a bunch of was dragging. If there was skid marks or whatever, they were covered up.
+I mean, if there was anything, basically, with the well, where my the main contraption was, I guess you could call it the main vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So a bunch of was dragging. If there was skid marks or whatever, they were covered up.
 
 [02:30:14] Art Bell:  
 So another tenant. Very quickly, you're on the air with Madman Marcum coming up in a break. Hi.

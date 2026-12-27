@@ -446,7 +446,7 @@ And it would have been very helpful had I been able to find out that yes, Theodo
 Well, that's but still, Candice, that's a in connection with a specific investigation and the investigation of a specific individual, totally understandable. But expanded to a nationwide program of monitoring what's getting checked out from the library.
 
 [00:55:48] Candice DeLong:  
-Well, this is what I was getting at. I was unable to find anything out because one of the things I learned is that for about at least the last 20 years, when you take out a book, it is the the library-it's private information. I would have to have a subpoena to find out the library and say what has Art Bell checked out.
+Well, this is what I was getting at. I was unable to find anything out because one of the things I learned is that for about at least the last 20 years, when you take out a book, it is the library-it's private information. I would have to have a subpoena to find out the library and say what has Art Bell checked out.
 
 [00:56:13] Art Bell:  
 Really,

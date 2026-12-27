@@ -259,7 +259,7 @@ This has been quite of an experience. I really didn't know what I was getting in
 You may get what you wish for, huh? All right. All right. Give me a sort of a 101. I don't know why, with a name like mine, I wouldn't know the history of the Bell Witch, but fill us all in a little bit on the history of the Bell Witch.
 
 [00:48:38] Neal Sibley:  
-Okay, this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
+Okay, this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
 
 [00:49:20] Art Bell:  
 Of course.

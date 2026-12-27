@@ -882,7 +882,7 @@ Good evening, Art.
 Good evening.
 
 [01:43:24] Caller 14 (Jim):  
-I called you a few months ago and shared a an interesting ice cream product with you-the the cheddar cheese ice cream. I was wondering if you had a chance to look into that.
+I called you a few months ago and shared a an interesting ice cream product with you-the cheddar cheese ice cream. I was wondering if you had a chance to look into that.
 
 [01:43:35] Art Bell:  
 I have not. Cheddar-the idea of cheddar cheese and ice cream just don't go together in my mind.

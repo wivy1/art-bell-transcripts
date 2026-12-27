@@ -1402,7 +1402,7 @@ Fascinating.
 Does that strike you as strange?
 
 [01:21:23] Albert Taylor:  
-That's fascinating. This sounds like the other-the the left hand doesn't know what the right hand is doing, or something.
+That's fascinating. This sounds like the other-the left hand doesn't know what the right hand is doing, or something.
 
 [01:21:26] Art Bell:  
 Or, or maybe does. Hold on, Albert.

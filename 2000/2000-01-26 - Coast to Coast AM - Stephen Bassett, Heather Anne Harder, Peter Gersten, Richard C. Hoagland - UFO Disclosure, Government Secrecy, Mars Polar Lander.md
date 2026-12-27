@@ -1261,7 +1261,7 @@ In the good old days, and you and I are old enough to remember that there used t
 Right. That's well. There still is.
 
 [02:03:00] Richard C. Hoagland:  
-There still is, but mostly people, you know, maybe in Appalachia are listening, or out here in the desert, but certainly not in cities, because everything is almost wired now. But it used to be that you had to put up a coat hanger or a or a a TV antenna on your TV or up on the roof with big like like you know parallel bars.
+There still is, but mostly people, you know, maybe in Appalachia are listening, or out here in the desert, but certainly not in cities, because everything is almost wired now. But it used to be that you had to put up a coat hanger or a or a TV antenna on your TV or up on the roof with big like like you know parallel bars.
 
 [02:03:18] Art Bell:  
 I think I object to that characterization. I still have an antenna like that here, and I use it every day.

@@ -2245,7 +2245,7 @@ Really?
 Yes, and overwhelmingly, people who are interested in vampires. I'm now in my mid fifties, and overwhelmingly, people who get interested in vampires get interested in them as teenagers and just stick with them.
 
 [01:58:43] Art Bell:  
-There was, Doctor, a story which ran on the major wire services not more than a year ago. I can't pin down the exact date, about a wife who divorced her husband or who was divorcing him because in the middle of the night, sure enough, he was gorging himself on her blood, neck, vampire-the the real thing. Now it was ascribed to too many Dracula-type movies. In other words, he had taken that action because he had been seeing movies. So the inevitable question about the see how can I put this whether or not such movies affect people to take such actions.
+There was, Doctor, a story which ran on the major wire services not more than a year ago. I can't pin down the exact date, about a wife who divorced her husband or who was divorcing him because in the middle of the night, sure enough, he was gorging himself on her blood, neck, vampire-the real thing. Now it was ascribed to too many Dracula-type movies. In other words, he had taken that action because he had been seeing movies. So the inevitable question about the see how can I put this whether or not such movies affect people to take such actions.
 
 [01:59:35] J. Gordon Melton:  
 I doubt it very much. I suspect that once this case is explicated, investigated, and the like, that we will find someone who had a blood fetish, who could not find a ready source for satisfying it, and then attack someone who was available to them as a means of satisfying that blood fetish. We have a number of cases of that, and from Jeffrey Dahmer on down.
@@ -4450,7 +4450,7 @@ The areas, the feel of the areas, and the actual atmosphere-I don't think would 
 It would be the atmosphere, the old kind of mystical, semi-voodoo kind of atmosphere.
 
 [03:12:07] Caller 38 (Darren):  
-True, and also because it's the area hasn't changed that much, you would also have what would attract a vampire in the first place-the the ambiance or whatever-it doesn't change over a couple of hundred years, so they would tend to stay around in that area.
+True, and also because it's the area hasn't changed that much, you would also have what would attract a vampire in the first place-the ambiance or whatever-it doesn't change over a couple of hundred years, so they would tend to stay around in that area.
 
 [03:12:22] Art Bell:  
 Good word. Good word. Ambiance.

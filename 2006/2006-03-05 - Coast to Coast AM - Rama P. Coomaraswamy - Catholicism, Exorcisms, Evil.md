@@ -1151,7 +1151,7 @@ No problem.
 Sorry, it's a tough one. So you would agree with that? The old traditional mass has strayed?
 
 [01:17:18] Rama P. Coomaraswamy:  
-Well, I wouldn't use the word "strayed." I'd be inclined to use that it's the the new mass is is a joke.
+Well, I wouldn't use the word "strayed." I'd be inclined to use that it's the new mass is is a joke.
 
 [01:17:25] Art Bell:  
 Is a joke?

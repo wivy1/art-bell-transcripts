@@ -1031,7 +1031,7 @@ Well, I think the definitions are different. This social engineering is where th
 A rose by any other name, it's still a grift. All right. So anyway, I get the picture. I get how it's done, and that's pretty awful.
 
 [01:23:57] Kevin Mitnick:  
-I mean, you know, a quick other story is imagine you're at a Premiere Radio Networks in Sherman Oaks, and that's a quite a a building
+I mean, you know, a quick other story is imagine you're at a Premiere Radio Networks in Sherman Oaks, and that's a quite a building
 
 [01:24:05] Art Bell:  
 If you

@@ -125,7 +125,7 @@ Right. I kind of found it hard to believe some of the things he was saying. I sa
 Yes,
 
 [00:25:15] Caller 2:  
-And he the the show on that had the phone booth on showed an older man that was out there that did that. No, like an elderly man who who.
+And he the show on that had the phone booth on showed an older man that was out there that did that. No, like an elderly man who who.
 
 [00:25:27] Art Bell:  
 No, this is absolutely going to be the right thing. His website's right on the money. It shows everything. It's all there. You can check his website out. He's real McCoy.

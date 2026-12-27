@@ -2295,7 +2295,7 @@ Robert Miles believed what he was saying.
 Oh yeah,
 
 [02:45:26] Edward A. Dames:  
-That was not an ET experience. It was a guardian angel reading his mind and manipulating it. The older man and the young child that he saw that he was sitting next to are symbolic for himself, like the riddle of the Sphinx, the three the three the the three ages of man, the young child, the old man, and himself. That the angel would be there throughout his whole life. That was symbolic for that. That's why she called herself his friend.
+That was not an ET experience. It was a guardian angel reading his mind and manipulating it. The older man and the young child that he saw that he was sitting next to are symbolic for himself, like the riddle of the Sphinx, the three the three the three ages of man, the young child, the old man, and himself. That the angel would be there throughout his whole life. That was symbolic for that. That's why she called herself his friend.
 
 [02:45:55] Art Bell:  
 You mentioned regrets, with reference to work you'd done.

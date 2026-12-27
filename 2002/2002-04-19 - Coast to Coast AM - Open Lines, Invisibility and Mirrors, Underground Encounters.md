@@ -3218,7 +3218,7 @@ I'd say we didn't miscalculate. We calculated it based on known aluminum's magne
 I understand.
 
 [03:15:14] Caller 31 (Mark):  
-I understand. And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle was.
+I understand. And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle was.
 
 [03:15:46] Art Bell:  
 What about any warnings about talking about what you had just done?

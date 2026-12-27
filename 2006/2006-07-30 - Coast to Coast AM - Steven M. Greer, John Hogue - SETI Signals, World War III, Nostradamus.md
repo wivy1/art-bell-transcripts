@@ -1003,7 +1003,7 @@ Hi. I prophesize the next commercial is going to be like six minutes long, but t
 Oh, sure.
 
 [02:36:32] Caller 11 (Tony):  
-I think it's all to me. It's all interpretation, and what we're doing basically, what everybody is doing, is basically playing the the the the Vatican's hand, basically. Because to me, I don't believe in the Vatican. I believe, as far as I'm concerned, they were back when they first originated. They were all criminals anyway, and there were thieves, and there were murders, and whatever.
+I think it's all to me. It's all interpretation, and what we're doing basically, what everybody is doing, is basically playing the Vatican's hand, basically. Because to me, I don't believe in the Vatican. I believe, as far as I'm concerned, they were back when they first originated. They were all criminals anyway, and there were thieves, and there were murders, and whatever.
 
 [02:36:52] John Hogue:  
 But on the point of prophecy, at the least, I could say yes. There's a lot of things that are open to interpretation. However, there are enough things in Nostradamus that show that sometimes you can document a prediction and have it happen. I mean, I was back in 2000, the year 2000, on the 12th of November, when it wasn't clear who was going to end up being president of the United States, whether it was going to be Gore or Bush. I was on Coast to Coast with the Ian Punnett, and it's all documented that I said, "Well, if it is Bush, I'm looking into this astrology, just calculating what I can see in it by the middle of his term, we will be in a war, a new Vietnam in Iraq. After 2002, we'll he'll depose Saddam Hussein, and then we'll that'll be the easy part, and then he'll get the United States Army bogged down in a new Vietnam."

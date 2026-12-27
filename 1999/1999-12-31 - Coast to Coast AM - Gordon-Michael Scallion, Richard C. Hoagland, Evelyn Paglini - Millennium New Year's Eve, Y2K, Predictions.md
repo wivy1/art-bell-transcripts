@@ -1716,7 +1716,7 @@ Well, but you can't really damage it because there is, as you know, this big iro
 Yeah.
 
 [03:04:22] Richard C. Hoagland:  
-which goes to the presumed height. It kind of is a lightning rod that sticks up to where the the the 480-some-feet pyramid would come to an apex to a point.
+which goes to the presumed height. It kind of is a lightning rod that sticks up to where the 480-some-feet pyramid would come to an apex to a point.
 
 [03:04:32] Art Bell:  
 Yes.

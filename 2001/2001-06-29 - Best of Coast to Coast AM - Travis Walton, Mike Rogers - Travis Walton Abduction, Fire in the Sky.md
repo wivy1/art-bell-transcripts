@@ -1120,7 +1120,7 @@ All right, that's where we're going to have to break it off. You two take it eas
 It absolutely is. I make no guarantees about getting to the telephone. We're going to let this story unwind as it needs to unwind. And in just a moment, we will return to our guests, Travis Walton, the abductee, Mike Rogers, the crew chief in the group in which Mr. Walton was present when he was abducted. We'll get back to them in just a moment. Right, back now to my guests, Mike Rogers and Travis Walton. Hi there, you two. We're back again. Travis, I just got a fax from somebody in Washington, and they ask the following. Though there are many questions I'd like to ask both Mike and Travis, my main question is why the human type being, the one who showed Travis the star map, was never shown in the movie.
 
 [01:06:27] Travis Walton:  
-Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this being is just kind of like excluded from the report. It's you know it came off that way from the very start, and to me, you know, this the the the amazing similarity to human is this could be the key to the whole thing, and you know, for people to just ignore this,
+Yeah, that's very curious, you know. And I've always been really amazed at how many times I've been interviewed over the years in which this being is just kind of like excluded from the report. It's you know it came off that way from the very start, and to me, you know, this the amazing similarity to human is this could be the key to the whole thing, and you know, for people to just ignore this,
 
 [01:06:54] Art Bell:  
 Maybe maybe maybe Travis, the movie makers thought, gee, how pedestrian or how common to show somebody who looks like a human, and they wanted to just show aliens or alien-looking beings. Could that be?
@@ -2809,7 +2809,7 @@ Yeah, yeah, you know, basically, you know, I would die if they continued any fur
 And There've been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
 
 [02:57:04] Travis Walton:  
-You know, everything that's happened to me-the the the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
+You know, everything that's happened to me-the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
 
 [02:57:28] Art Bell:  
 Keep it to yourself.
@@ -2836,7 +2836,7 @@ Oh yeah. As a matter of fact, are you talking about the newly discovered physica
 Sure.
 
 [02:58:02] Mike Rogers:  
-Yeah, in '93, right before the movie came out, the the Paramount sent a bunch of film crews, various people, hard copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber, that had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled, and it was very recognizable. We'd been there many times, especially way back many, many years ago. I hadn't been there in several years until then, and this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had grown tremendously, almost to the size of the larger trees around it.
+Yeah, in '93, right before the movie came out, the Paramount sent a bunch of film crews, various people, hard copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber, that had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled, and it was very recognizable. We'd been there many times, especially way back many, many years ago. I hadn't been there in several years until then, and this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had grown tremendously, almost to the size of the larger trees around it.
 
 [02:59:04] Art Bell:  
 Wow.

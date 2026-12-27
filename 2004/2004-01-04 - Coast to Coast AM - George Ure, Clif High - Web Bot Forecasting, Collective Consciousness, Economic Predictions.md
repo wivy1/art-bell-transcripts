@@ -1772,7 +1772,7 @@ Yeah.
 We still need the humans as the antenna.
 
 [01:48:23] Art Bell:  
-Yeah. But but I mean everything you're saying goes nowhere in saying no to what I said. I mean, ultimately, it seems to me that some future form of what you're doing or I don't know what's being done at Princeton, all of this is going to coalesce into a a pretty fine, reliable
+Yeah. But but I mean everything you're saying goes nowhere in saying no to what I said. I mean, ultimately, it seems to me that some future form of what you're doing or I don't know what's being done at Princeton, all of this is going to coalesce into a pretty fine, reliable
 
 [01:48:47] Clif High:  
 Receiver or

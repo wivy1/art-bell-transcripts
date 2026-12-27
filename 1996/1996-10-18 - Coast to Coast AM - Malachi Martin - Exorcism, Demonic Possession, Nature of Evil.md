@@ -104,7 +104,7 @@ It decides this way. All right. So somebody comes to the church authorities and 
 In the longest or the hardest exorcisms, how long typically might it go on?
 
 [00:18:12] Malachi Martin:  
-It can go on for the the the classic one in the United States was about two and a half years long.
+It can go on for the classic one in the United States was about two and a half years long.
 
 [00:18:19] Art Bell:  
 Two and a half years.
@@ -230,7 +230,7 @@ We will know him by two main qualities. First of all, he will arrive at a time w
 Yeah. Yes, sir.
 
 [00:32:43] Malachi Martin:  
-Supposing we find we have insuperable health problems, a disease, wasting wasting nation after nation. That's the first thing. He will have solutions for those problems. He will have wise solutions, solutions that are real solutions. And number two, his the result of his of his intervention, and his the the results of his of his solutions will be such that people will say, "You must be God." And he will accept that attribute.
+Supposing we find we have insuperable health problems, a disease, wasting wasting nation after nation. That's the first thing. He will have solutions for those problems. He will have wise solutions, solutions that are real solutions. And number two, his the result of his of his intervention, and his the results of his of his solutions will be such that people will say, "You must be God." And he will accept that attribute.
 
 [00:33:24] Art Bell:  
 He will accept that.

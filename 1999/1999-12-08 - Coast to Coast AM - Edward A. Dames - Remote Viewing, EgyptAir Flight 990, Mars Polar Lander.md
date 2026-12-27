@@ -215,7 +215,7 @@ Or the symbols on the helmet.
 Yes, yes. Give me the colors.
 
 [00:16:58] Edward A. Dames:  
-Or even in one case, I remember the Green Bay Packers. The the remote one of the remote viewers actually sketched the city of Green Bay, Wisconsin.
+Or even in one case, I remember the Green Bay Packers. The remote one of the remote viewers actually sketched the city of Green Bay, Wisconsin.
 
 [00:17:08] Art Bell:  
 Really?

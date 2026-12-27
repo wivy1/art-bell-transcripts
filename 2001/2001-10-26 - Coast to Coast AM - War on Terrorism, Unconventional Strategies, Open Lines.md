@@ -1063,7 +1063,7 @@ Yeah, and we have lots of B-52s. They're really good at that.
 Right. But meanwhile, you have to sift through what's in North Afghanistan to make sure that we're not saving any Taliban.
 
 [00:57:46] Art Bell:  
-Yeah, no, I think I've got it. You clear everybody out-the the opposition, the men, women, children, all of them. Then you get the women and children from the rest of Afghanistan out of there, out of where they are, and up to northern Afghanistan, and basically bomb everybody else.
+Yeah, no, I think I've got it. You clear everybody out-the opposition, the men, women, children, all of them. Then you get the women and children from the rest of Afghanistan out of there, out of where they are, and up to northern Afghanistan, and basically bomb everybody else.
 
 [00:58:04] Caller 16:  
 Correct. Just wipe the rest of it all out, and then have that summit meeting with the religious leaders. I like that idea.

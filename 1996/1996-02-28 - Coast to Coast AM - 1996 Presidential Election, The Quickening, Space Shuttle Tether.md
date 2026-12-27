@@ -2650,7 +2650,7 @@ Mm-hmm.
 The guy was astounded.
 
 [02:31:00] Art Bell:  
-So you're saying he utterly missed it-the the material. Yeah, but what if the material actually did date from 200,000 years ago because it was spewed out of Mount St. Helens?
+So you're saying he utterly missed it-the material. Yeah, but what if the material actually did date from 200,000 years ago because it was spewed out of Mount St. Helens?
 
 [02:31:12] Caller 36:  
 Now that what he did, he dated actually in the layers. You know how they go by layer and layer.

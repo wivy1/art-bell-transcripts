@@ -663,7 +663,7 @@ Oh yeah, yeah. For every cognitive function that we have, whether it's our langu
 Right.
 
 [01:09:12] Matthew Alper:  
-Right. And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same
+Right. And if you suffer damage to this part of the brain, you'll lose, for instance, your ability to comprehend certain words, or the way you can the manner in which you can comprehend words. So, for instance, certain linguistic aphasia, you might suffer a brain trauma, and be able to read words and understand words that you read, but not understand the same
 
 [01:09:33] Art Bell:  
 Words as they're spoken. I've got the spirit of that. Can you cite even one case in which somebody had head trauma of any kind

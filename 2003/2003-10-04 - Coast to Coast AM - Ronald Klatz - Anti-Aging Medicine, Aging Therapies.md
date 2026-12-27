@@ -1885,7 +1885,7 @@ And perhaps against some forms of adult onset diabetes.
 Really?
 
 [02:23:32] Ronald Klatz:  
-Again, by the anti-inflammatory process. Now, whether Celebrex will have the same beneficial effect, we don't know. But it stands to reason that if you can lower the the the levels of circulating inflammatory cytokines,
+Again, by the anti-inflammatory process. Now, whether Celebrex will have the same beneficial effect, we don't know. But it stands to reason that if you can lower the levels of circulating inflammatory cytokines,
 
 [02:23:48] Art Bell:  
 Yes,

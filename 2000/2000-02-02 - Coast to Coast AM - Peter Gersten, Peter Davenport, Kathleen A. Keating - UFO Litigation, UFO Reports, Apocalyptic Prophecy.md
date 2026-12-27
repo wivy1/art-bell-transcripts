@@ -2134,7 +2134,7 @@ Yes, it is.
 Yeah.
 
 [02:07:53] Caller 5:  
-Like okay, about the pope. There, the the the pope. I keep up on a lot of things, and also it says Nostradamus says that there's only two more popes after this one. Also, that the pope is going to offer up the antichrist as the real Jesus Christ.
+Like okay, about the pope. There, the pope. I keep up on a lot of things, and also it says Nostradamus says that there's only two more popes after this one. Also, that the pope is going to offer up the antichrist as the real Jesus Christ.
 
 [02:08:15] Kathleen A. Keating:  
 That will be the anti-pope, not not an officially elected pope. That will be the pope that will seize power, but not be duly elected.

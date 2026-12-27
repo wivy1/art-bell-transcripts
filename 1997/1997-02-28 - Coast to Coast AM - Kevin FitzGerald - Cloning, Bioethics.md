@@ -1677,7 +1677,7 @@ Sure. Well,
 Don't you think that's a little unfair? I mean, not at all. Not at all. You think everybody involved in paramilitary activities is haters of the government and/or skinheads, or people who would go out and kill blacks or other racial minorities-that's an incredibly unfair connection.
 
 [02:49:01] Caller 17 (Jim):  
-All right, the the only the only intelligent militia person I ever heard on your show, and I used to call in quite a bit, was some guy from the three tri-state militia.
+All right, the only the only intelligent militia person I ever heard on your show, and I used to call in quite a bit, was some guy from the three tri-state militia.
 
 [02:49:12] Art Bell:  
 Again, you're mixing apples and oranges here, sir. Why do you assume that anybody who is interested in gun rights or even paramilitary education is militia involved? Apples and oranges, apples and oranges, and I think you're intentionally mixing them.

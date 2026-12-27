@@ -1467,7 +1467,7 @@ Never.
 So here we are at this. You're part of the Crystal City, and this being is not going in with you.
 
 [01:33:27] Dannion Brinkley:  
-Yeah, I'm expanding, Art. The the Dannion that is is is not anymore. It's I'm different. I'm like lost. I don't really know who I am, but I am so comfortable in. I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me. I believe that the being merged with me, Art. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath, and when I took the breath, the entrance lit up as though it was the energy was colors. You know, it was red, and I mean the color of it, the violet, then a hue of red.
+Yeah, I'm expanding, Art. The Dannion that is is is not anymore. It's I'm different. I'm like lost. I don't really know who I am, but I am so comfortable in. I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me. I believe that the being merged with me, Art. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath, and when I took the breath, the entrance lit up as though it was the energy was colors. You know, it was red, and I mean the color of it, the violet, then a hue of red.
 
 [01:34:14] Art Bell:  
 Okay.
@@ -3240,7 +3240,7 @@ We had better be very careful about Quebec. I believe that Canada will hold toge
 That's what I said. It's going to be by the skin of its teeth.
 
 [03:18:35] Dannion Brinkley:  
-But what we better pay attention to is Canada is the true melting pot of the northern hemisphere, and these divisions are very, very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
+But what we better pay attention to is Canada is the true melting pot of the northern hemisphere, and these divisions are very, very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
 
 [03:19:24] Art Bell:  
 They're actually doing very well with it in Western Canada. It's worked out very well.

@@ -1402,7 +1402,7 @@ This is this is Robert Raith.
 Okay, Robert,
 
 [01:53:37] Robert Raith:  
-And offering $1.5 million for the video, the private collector, and Jonathan flatly refused because this is information art that belongs to the world. And as a matter of fact, we are going to we were invited to speak at the the International UFO UFO Congress in Laughlin, Nevada, in March.
+And offering $1.5 million for the video, the private collector, and Jonathan flatly refused because this is information art that belongs to the world. And as a matter of fact, we are going to we were invited to speak at the International UFO UFO Congress in Laughlin, Nevada, in March.
 
 [01:54:02] Art Bell:  
 Yes,
@@ -1600,7 +1600,7 @@ And at that point, well, actually, at this point, we've got a break, so hold it 
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:10:43] Art Bell:  
-It is indeed. Good morning, everybody. I've been busy. Boy, have I been busy during the break doing something perhaps I should not have been doing. I don't know. We're going to ask permission for something as part of the proof for what story you're being told right now, and we're right in the middle of it. I was sent negatives. I have not only the prints, but I have negatives negatives of the original pictures sent of the alien and of the obelisk, and you can see those the the photographs themselves on my website. I also so I've got the negatives. They've been tested by Eastman Kodak in New York. I am told by Robert Raith. Robert, is that correct?
+It is indeed. Good morning, everybody. I've been busy. Boy, have I been busy during the break doing something perhaps I should not have been doing. I don't know. We're going to ask permission for something as part of the proof for what story you're being told right now, and we're right in the middle of it. I was sent negatives. I have not only the prints, but I have negatives negatives of the original pictures sent of the alien and of the obelisk, and you can see those the photographs themselves on my website. I also so I've got the negatives. They've been tested by Eastman Kodak in New York. I am told by Robert Raith. Robert, is that correct?
 
 [02:11:32] Robert Raith:  
 That is correct.

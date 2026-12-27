@@ -2876,7 +2876,7 @@ I have a quick comment on one of the C. Crane.
 Yes, sir.
 
 [02:37:20] Caller 49 (Brad):  
-C. Crane radios. I bought one of the the TV band radio.
+C. Crane radios. I bought one of the TV band radio.
 
 [02:37:24] Art Bell:  
 Oh yes, small one.

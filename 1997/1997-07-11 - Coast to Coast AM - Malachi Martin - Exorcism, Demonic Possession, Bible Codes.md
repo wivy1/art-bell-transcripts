@@ -467,7 +467,7 @@ Never,
 Never. I haven't seen them. I'm only seventy-six.
 
 [00:50:44] Art Bell:  
-So it is-it is not, sir-the the classic possession that we all recall from the exorcist. Not that, but a more perfect…
+So it is-it is not, sir-the classic possession that we all recall from the exorcist. Not that, but a more perfect…
 
 [00:50:56] Malachi Martin:  
 It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or "I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.

@@ -2770,7 +2770,7 @@ Right?
 You know,
 
 [03:19:27] Caller 40:  
-I'm just saying that if the general will and morality of the people is such the Constitution cannot be repugnant to that, and there is a remedy, and it is for Congress to act to appeal something that the the Supreme. See, we have in balance of powers, nobody is has the final word in the U.S. Constitution, and that's the reason why the Supreme Court has only appellate jurisdiction here.
+I'm just saying that if the general will and morality of the people is such the Constitution cannot be repugnant to that, and there is a remedy, and it is for Congress to act to appeal something that the Supreme. See, we have in balance of powers, nobody is has the final word in the U.S. Constitution, and that's the reason why the Supreme Court has only appellate jurisdiction here.
 
 [03:19:51] Art Bell:  
 Well,

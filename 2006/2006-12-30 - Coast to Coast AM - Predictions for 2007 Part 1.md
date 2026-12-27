@@ -2022,7 +2022,7 @@ Well, all right. I've got it officially recorded. That actually could happen, an
 My prediction is that Al Qaeda will next strike a Carnival cruise ship in the Caribbean. They will be Venezuelan agents of Al Qaeda.
 
 [02:27:53] Art Bell:  
-Okay, Al Qaeda hits a cruise ship, and you think it'll be, and you're even predicting the the the one, huh?
+Okay, Al Qaeda hits a cruise ship, and you think it'll be, and you're even predicting the one, huh?
 
 [02:28:04] Caller 48 (Patton):  
 Yes, it will go after a low-level cruise ship like Carnival.

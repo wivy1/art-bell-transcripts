@@ -457,7 +457,7 @@ Oh, it is unfair.
 I think so because I suppose
 
 [00:50:24] Robert Morning Sky:  
-The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it...
+The question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it...
 
 [00:50:49] Art Bell:  
 Well, that's up to the audience. But I'm not asking about the audience. I'm asking I'm asking you.

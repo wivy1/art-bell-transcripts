@@ -1303,7 +1303,7 @@ It could be absolutely catastrophic.
 Yeah,
 
 [01:41:45] Caller 8 (John):  
-But the point the the point I'm trying to make is when somebody comes out and says, "Oh, it's because people are driving SUVs," that there is absolutely no valid scientific way to make that projection. To make a projection like that, you step outside of hard science into political motivation.
+But the point the point I'm trying to make is when somebody comes out and says, "Oh, it's because people are driving SUVs," that there is absolutely no valid scientific way to make that projection. To make a projection like that, you step outside of hard science into political motivation.
 
 [01:42:04] Art Bell:  
 Well, I'd say if you're driving an SUV, you're forking out a pretty penny for fuel these days.
