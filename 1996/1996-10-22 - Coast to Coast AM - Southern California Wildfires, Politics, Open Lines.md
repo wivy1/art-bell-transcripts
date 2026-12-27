@@ -2622,43 +2622,43 @@ Well, hello, Nick.
 Yeah, good talk to you. Fill in many hours of the night, believe me. A couple questions. Are you available on C-band satellite?
 
 [01:53:52] Art Bell:  
-Oh yes. Let's see. That would be F5 transponder. I think it's transponder five. 5.8 wideband audio.
+Oh yes. Let's see. That would be F5 transponder. I think it's transponder 5. 5.8 wideband audio.
 
 [01:54:05] Caller 39 (Nick):  
-Okay, F five. I might be out of range for me. I think that's the one way over on one side, isn't it?
+Okay, F5. I might be out of range for me. I think that's the one way over on one side, isn't it?
 
 [01:54:09] Art Bell:  
-Oh, it's F one.
+Oh, it's F1.
 
 [01:54:11] Caller 39 (Nick):  
-Oh, F one.
+Oh, F1.
 
 [01:54:11] Art Bell:  
-F one. I'm sorry,
+F1. I'm sorry,
 
 [01:54:12] Caller 39 (Nick):  
-F one. Yeah, F five is slightly out of range.
+F1. Yeah, F5 is slightly out of range.
 
 [01:54:14] Art Bell:  
-You're right. It's F one.
+You're right. It's F1.
 
 [01:54:16] Caller 39 (Nick):  
-Oh, okay. F five. F one. What was the transponder again?
+Oh, okay. F5. F1. What was the transponder again?
 
 [01:54:20] Art Bell:  
-A transponder five. God, I hope I'm right. I believe it's transponder five with 5.8 wideband audio.
+A transponder 5. God, I hope I'm right. I believe it's transponder 5 with 5.8 wideband audio.
 
 [01:54:26] Caller 39 (Nick):  
 Oh, okay.
 
 [01:54:27] Art Bell:  
-We also can be heard on C five. That's what I meant to say.
+We also can be heard on C5. That's what I meant to say.
 
 [01:54:31] Caller 39 (Nick):  
-Yes, which is also G five, right?
+Yes, which is also G5, right?
 
 [01:54:33] Art Bell:  
-G five. Yes. And I'm not sure the transponder. I forget which one it is. It's WWTN. Okay.
+G5. Yes. And I'm not sure the transponder. I forget which one it is. It's WWTN. Okay.
 
 [01:54:40] Caller 39 (Nick):  
 I think I might be able to find it. By the way, greetings from a fellow ham.
