@@ -3445,10 +3445,22 @@ Fourth of July, and now she's concerned about traveling.
 I'm traveling myself. I'm flying out of San Jose at this time.
 
 [03:07:18] Caller 21 (Ann):  
-Yeah, but you know, she's concerned about it because you know she said this prediction and
+Yeah, but-
+
+[03:07:18] Jim Berkland:  
+And I'm not bothered.
+
+[03:07:18] Caller 21 (Ann):  
+You know, she's concerned about it because you know she said this prediction and what have you.
 
 [03:07:22] Jim Berkland:  
-What have you. Well, yeah, are you focusing on the higher end of the prediction? It's a three and a half to six. It may well be a 3.8, which you couldn't feel for more than a oh seventy-five mile.
+Well-
+
+[03:07:22] Caller 21 (Ann):  
+Um, and wha-
+
+[03:07:23] Jim Berkland:  
+Again, are you focusing on the higher end of the prediction? It's a three and a half to six. It may well be a 3.8, which you couldn't feel for more than a oh seventy-five mile.
 
 [03:07:33] Caller 21 (Ann):  
 Well, that's the thing. You know, there are earthquakes in California every day, virtually. You know, but most of them, you know, we don't feel. You know, most of them we're not aware of.
