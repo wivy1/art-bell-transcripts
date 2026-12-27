@@ -139,7 +139,7 @@ You trying to learn Bluetooth? The Walmart. Okay, sir.
 Yes, I believe that there is such a shortage of prisons in our country, and if there ever is mass panic, the Walmart stores, like there's 4,400 Walmart locations plus their distribution centers, which are strategically located across the country, would make ideal prisons for mass incarceration. If there is mass panic in Greece, the banks were shut down for about three weeks hard, and the looting the stores.
 
 [00:20:45] Art Bell:  
-You mean to tell me that you think? Oh my God! That Walmart's would be used as prison centers.
+You mean to tell me that you think? Oh my God! That Walmarts would be used as prison centers.
 
 [00:20:51] Caller 2:  
 Oh, they have the trucks. They have all the trucks. They have all the equipment. They have the cooling centers. They have all kinds of stuff. And if one thing is kind of interesting, before I'd like to really talk. Find
@@ -148,7 +148,7 @@ Oh, they have the trucks. They have all the trucks. They have all the equipment.
 By the way, do you have any comment on people just spontaneously disappearing in their restrooms?
 
 [00:21:07] Caller 2:  
-Well, kind of sort of. If you Walmart spelled backwards is tram law, and there's a lot of mumbo jumbo stuff about tram law on the internet. But if somebody Google's tram law and looks that up, there's a lot of people have a lot to say about Walmart. I shopped at Walmart yesterday. You know, I love the good prices. I used to think that you know they put mom and pops out of business, but if people could afford to buy food for their family at Walmart, you know, so be it. But and also, I'd really like to touch on basically because a lot of people say, you know, I'm mostly white. That you know, I'm I. It wasn't me that that did slavery. It wasn't me that killed the Native Americans. It was my ancestors. And you know, darn right, it was our ancestors. We're a young country.
+Well, kind of sort of. If you Walmart spelled backwards is tram law, and there's a lot of mumbo jumbo stuff about tram law on the internet. But if somebody Googles tram law and looks that up, there's a lot of people have a lot to say about Walmart. I shopped at Walmart yesterday. You know, I love the good prices. I used to think that you know they put mom and pops out of business, but if people could afford to buy food for their family at Walmart, you know, so be it. But and also, I'd really like to touch on basically because a lot of people say, you know, I'm mostly white. That you know, I'm I. It wasn't me that that did slavery. It wasn't me that killed the Native Americans. It was my ancestors. And you know, darn right, it was our ancestors. We're a young country.
 
 [00:21:45] Art Bell:  
 That, but you carry genetic shame because of it, sir.

@@ -1628,7 +1628,7 @@ I've always been, you know, into UFOs, interested in UFOs, I should say, and par
 Yep.
 
 [02:24:33] Caller 8:  
-I had dreams that night that my car was stopped in the middle of the snow, and I was surrounded by what appeared to be deer with arms and legs and hands. If you look at a deer head-on, what do you see? Large eyes, small face. Of course, you have the big ears because deer's have the ears.
+I had dreams that night that my car was stopped in the middle of the snow, and I was surrounded by what appeared to be deer with arms and legs and hands. If you look at a deer head-on, what do you see? Large eyes, small face. Of course, you have the big ears because deers have the ears.
 
 [02:24:53] Art Bell:  
 That's right.

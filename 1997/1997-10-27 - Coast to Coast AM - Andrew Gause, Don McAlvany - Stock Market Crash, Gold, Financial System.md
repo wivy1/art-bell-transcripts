@@ -269,7 +269,7 @@ Yeah, we saw at the close of trading today in New York, gold jumped up $5 just b
 It did.
 
 [00:34:51] Andrew Gause:  
-It did. It did. And in the physical market, that's this is the interesting part. All of this is driven by derivatives, its futures driven. But in the physical market, gold is actually commanding a premium over the what the so-called spot market is. So in the market where you physically buy gold and take it in your hand, there's a tremendous shortage around. It's only in the futures and options that you can execute a clean trade.
+It did. It did. And in the physical market, that's this is the interesting part. All of this is driven by derivatives, it's futures driven. But in the physical market, gold is actually commanding a premium over the what the so-called spot market is. So in the market where you physically buy gold and take it in your hand, there's a tremendous shortage around. It's only in the futures and options that you can execute a clean trade.
 
 [00:35:13] Art Bell:  
 I saw pictures again.
