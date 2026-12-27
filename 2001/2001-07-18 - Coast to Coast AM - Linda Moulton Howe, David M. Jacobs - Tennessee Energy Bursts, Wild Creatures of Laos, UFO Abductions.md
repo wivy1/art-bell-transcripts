@@ -62,9 +62,15 @@ And that's all. Hearing what the electrician has to say, they couldn't figure it
 Ted, you're there. Why do you think the grounding efforts that you've done are not working?
 
 [00:04:36] Ted Randall (recording):  
-I believe because the grounding efforts to the radio station and normal grounding on the telephone system and all of that, the grounds were burned in two. I was telling Linda, we have a static drain choke on the tower. We also have a lightning choke.
+I believe because the grounding efforts to the radio station and normal grounding on the telephone system and all of that, the grounds were burned in two. I was telling Linda, we have a static drain choke-
 
-[00:04:54] Linda Moulton Howe (recording):  
+[00:04:51] Dave Fluehe (recording):  
+Uh-huh.
+
+[00:04:51] Ted Randall (recording):  
+on the tower. We also have the lighting choke.
+
+[00:04:54] Dave Fluehe (recording):  
 Did it burn those up?
 
 [00:04:55] Ted Randall (recording):  
@@ -86,7 +92,10 @@ It was also suggested by a, I guess, a physicist, that it was probably a lightni
 Yeah, but there was no lightning on Friday.
 
 [00:05:39] Ted Randall (recording):  
-Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many square. I mean, we've got at least a mile in diameter.
+Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many- how many square- I mean, we've got five-
+
+[00:05:49] Linda Moulton Howe (recording):  
+At least a mile- a mile in diameter.
 
 [00:05:53] Dave Fluehe (recording):  
 Right. I actually picked up one of the dead birds several days after I had- apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
