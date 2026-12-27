@@ -1030,7 +1030,7 @@ Here's the difference in Leviticus. Those laws were written by Moses and spoken 
 That would that include the abomination of homosexuality?
 
 [02:01:31] Caller 17 (Brent):  
-When you deal with homosexuality, the part of the Bible that speaks to that is in the New Testament, which would be Romans one, one, and also I believe it's in Corinthians or Colossians. I'm not sure. Maybe Brother Dimond, you can, you know, but the only law that carries over from the Old Testament are the Ten Commandments, which were written with the finger of God, and that is called the Royal Law in the Book of James 2:8 in the New Testament. So, so there's maybe a little clarification on that.
+When you deal with homosexuality, the part of the Bible that speaks to that is in the New Testament, which would be Romans one, one, and also I believe it's in Corinthians or Colossians. I'm not sure. Maybe, Brother Dimond, you can, you know, but the only law that carries over from the Old Testament are the Ten Commandments, which were written with the finger of God, and that is called the Royal Law in the Book of James 2:8 in the New Testament. So, so there's maybe a little clarification on that.
 
 [02:02:15] Michael Dimond:  
 Well, I would say that there are certain things, obviously, that are abolished, and there's some things that are unchangeable, like the Ten Commandments you were mentioning. Our Lord talks about how Moses allowed, you know, people to have many wives because of the hardness of their heart.

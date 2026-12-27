@@ -1361,7 +1361,7 @@ Okay. My name is Angelique from Utah, and I have a couple comments that I'd like
 Sure.
 
 [02:14:28] Caller 11 (Angelique):  
-And then about star babies, and then Mr. Bell, if you'd allow me, I have a comment about the moon or a question about the moon.
+And then about star babies, and then, Mr. Bell, if you'd allow me, I have a comment about the moon or a question about the moon.
 
 [02:14:34] Art Bell:  
 No, go ahead.

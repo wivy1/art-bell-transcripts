@@ -646,7 +646,7 @@ Oh, isn't that interesting? Are you saying we now have the technology to do that
 We could put solar mirrors up at any time. I know that the Russians put a at least one good-sized solar mirror up to project a spot of sunlight on the ground on the night side of the Earth, and it was just a matter of time before somebody figured out that it could be used for advertising. Of course, they put the lid on that very quickly because nobody wants huge brilliant beacons in the night sky talking about the latest products.
 
 [01:17:47] Art Bell:  
-Yes, sir Charles. How well did that work? I mean, I heard about the experiment, but I never really heard how it worked.
+Yes, Sir Charles. How well did that work? I mean, I heard about the experiment, but I never really heard how it worked.
 
 [01:17:53] Charles Shults III:  
 It was partially effective. The real problem was stabilizing the mirror itself. Aiming it, I don't think would have been a great problem, but the structure of the mirror they used made it a little bit difficult to manage. They did receive some results, but it wasn't as good as it could have been.

@@ -976,7 +976,7 @@ Okay, was he moving at that time? Did he want to get out of there, or where did 
 Well, I had been considering selling the house, this was kind of the capper, you know. For that, I, you know, at that point, I fixed the house up, put it on the market, and sold it.
 
 [01:36:10] Art Bell:  
-And at that point, then Doctor Reed, I take it you moved, you got the hell out of there.
+And at that point, then, Doctor Reed, I take it you moved, you got the hell out of there.
 
 [01:36:14] Jonathan Reed:  
 Well, first of all, there was nothing left of mine in the house except things that were torn apart, like the sofa had been just completely shredded, like somebody had been looking through the inside of it.

@@ -707,7 +707,7 @@ Excuse me?
 That's good country. I built a church in Spring Lake Park some years ago.
 
 [00:56:11] Caller 1:  
-Oh, OK. Yeah, I know where that is. Uh, my question for you Dr. Stranges is, have you, or are you planning at some point in the future, to go on, or are you going off of this planet?
+Oh, OK. Yeah, I know where that is. Uh, my question for you, Dr. Stranges, is, have you, or are you planning at some point in the future, to go on, or are you going off of this planet?
 
 [00:56:38] Art Bell:  
 Ho ho!

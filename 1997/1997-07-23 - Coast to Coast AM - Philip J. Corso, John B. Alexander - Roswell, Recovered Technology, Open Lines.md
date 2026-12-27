@@ -1367,7 +1367,7 @@ He knew
 Because I went up to MIT with him and gave a lecture, and the speaker was a grand old man, and he was a good friend of mine. We got along real fine. So he knew. I told him about it.
 
 [01:38:22] Art Bell:  
-One wonders, and it is reasonable to ask Colonel, why you are the only one who has come forward this publicly with this information? It's incredible.
+One wonders, and it is reasonable to ask, Colonel, why you are the only one who has come forward this publicly with this information? It's incredible.
 
 [01:38:31] Philip J. Corso:  
 I don't know. Maybe I'm. Maybe I don't know any better. I don't know. I can't answer that, Art.
@@ -1616,7 +1616,7 @@ That's right. You bet they're working.
 Artificial intelligence. The wrong word I gave you. Now, von Neumann, I didn't start that project, and a lot of people told me, well, it wasn't time because there were no supercomputers in. Now they can work on that, and they're working on it. Artificial intelligence, because a supercomputer is available now, which wasn't available back then. So I think this is some of the developments that are coming up out of this. That new things can be taken, can be new developments, maybe taken from that craft. Maybe they can work in now. What I said that the being itself was part of the propulsion system, part of the UFO itself.
 
 [01:56:50] Art Bell:  
-Well, that also is interesting because Dr. Alexander, I'm sure you can confirm, we are beginning to work very seriously now on integration of pilots with our aircraft, they tell us, or I'm told, that there may come a time soon when a pilot will simply think commands for the aircraft. Is that ongoing research?
+Well, that also is interesting because, Dr. Alexander, I'm sure you can confirm, we are beginning to work very seriously now on integration of pilots with our aircraft, they tell us, or I'm told, that there may come a time soon when a pilot will simply think commands for the aircraft. Is that ongoing research?
 
 [01:57:14] John B. Alexander:  
 No, Firefox is certainly ongoing. I think, however, the next step is to take the pilot out of the aircraft

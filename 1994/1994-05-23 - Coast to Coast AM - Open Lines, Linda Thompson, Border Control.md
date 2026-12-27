@@ -2356,13 +2356,13 @@ Ah no. What did they say?
 Ah, 57% believe Bill Clinton.
 
 [01:43:53] Art Bell:  
-Oh, now Doc, when did that come?
+Oh, now, Doc, when did that come?
 
 [01:43:56] Caller 31 (Doctor Democrat):  
 Ah, yesterday on the CNN Gallup poll.
 
 [01:43:58] Art Bell:  
-Last time I saw Doc, more people than not did not believe the president. They also didn't believe Paula Jones.
+Last time I saw, Doc, more people than not did not believe the president. They also didn't believe Paula Jones.
 
 [01:44:04] Caller 31 (Doctor Democrat):  
 No, well, the latest poll came out yesterday. I'm a news junkie like you, and it said 57% believe Bill Clinton, and 27% believe Paula Jones. Now that 27% is your conservative base.
