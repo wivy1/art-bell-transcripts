@@ -446,7 +446,7 @@ That's correct.
 Okay, how do you manage to lift the weight of four people and whatever they've brought along safely vertically into the air, and then begin transporting them horizontally, and then landing again? How do you? What has to happen to do that? That's a lot of weight.
 
 [00:56:06] Paul Moller:  
-The first thing you have to do is become a mechanical hummingbird, which means you have to have a pretty high metabolism and the form of a lot of power, and that was the critical thing for us. That took us the last 10 years. People have often asked, you know, why weren't you flying this 400 ten years ago? And we actually had the airframe and the undercarriage and everything built, but we didn't have engines that were powerful enough to be able to lift it off and lift it off safely, and to be able to tolerate an engine failure, for example, or some other kind of failure that would allow you to continue to operate safely.
+The first thing you have to do is become a mechanical hummingbird, which means you have to have a pretty high metabolism and the form of a lot of power, and that was the critical thing for us. That took us the last 10 years. People have often asked, "you know, why weren't you flying this 400 ten years ago?" And we actually had the airframe and the undercarriage and everything built, but we didn't have engines that were powerful enough to be able to lift it off and lift it off safely, and to be able to tolerate an engine failure, for example, or some other kind of failure that would allow you to continue to operate safely.
 
 [00:56:39] Art Bell:  
 Okay, so how did you get that? How did you finally get the breakthrough point where you had enough engine to build it?

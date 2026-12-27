@@ -442,7 +442,7 @@ And I have seen them face to face. One of the main contacts that we've been work
 I'm going to tell you, James, if you were telling me these things without the witnesses that you've had come forth, I'd really be cringing right now. Pink with blue and all the rest of it. I mean, crazy stuff. But -
 
 [01:07:21] James Gilliland:  
-Well, that's the hard part for people because the problems are our information is that we have the video and the witnesses at the time to back up the event, and you know people say, well, you faked the video. I said, well, what do you do with the witnesses? And people go, well, you know they always have a reason to try to discount these things, and we're not really here to prove anything to anybody. We're just making an offering if they want to experience a greater reality and understand that we do live in a much bigger universe than -
+Well, that's the hard part for people because the problems are our information is that we have the video and the witnesses at the time to back up the event, and you know people say, "well, you faked the video." I said, "well, what do you do with the witnesses?" And people go, well, you know they always have a reason to try to discount these things, and we're not really here to prove anything to anybody. We're just making an offering if they want to experience a greater reality and understand that we do live in a much bigger universe than -
 
 [01:07:51] Art Bell:  
 You know, in a lot of ways, you're reminding me of Billy Meier. You're almost a Meier kind of guy.

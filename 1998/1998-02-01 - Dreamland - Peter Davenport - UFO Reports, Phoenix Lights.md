@@ -212,7 +212,7 @@ Yes, that is what immediately occurred to us, it is part of the reason that we d
 Oh, really?
 
 [00:17:09] Peter Davenport:  
-Now, the commanders of Luke laugh and guffaw in response to this query, they say, but we are only an F-16 base. They are exactly correct. I accept what they say on that point, except for the following exception. There is a branch of the Air Force that I believe is referred to as Ready Alert. Whenever the President or Vice President or any important dignitaries fly over the United States, they are chaperoned by fighters.
+Now, the commanders of Luke laugh and guffaw in response to this query, they say, "but we are only an F-16 base." They are exactly correct. I accept what they say on that point, except for the following exception. There is a branch of the Air Force that I believe is referred to as Ready Alert. Whenever the President or Vice President or any important dignitaries fly over the United States, they are chaperoned by fighters.
 
 [00:17:40] Art Bell:  
 Absolutely.

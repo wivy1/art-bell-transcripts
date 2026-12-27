@@ -578,7 +578,7 @@ Yeah, everything just stops. I mean, they know it is around, so they're staying 
 Mm-hmm.
 
 [00:18:13] Dan Doty:  
-And I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. How did you get so close? He said, "Well, I just covered myself in snow and brush."
+And I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. "How did you get so close?" He said, "Well, I just covered myself in snow and brush."
 
 [00:18:23] Art Bell:  
 Yeah, that-

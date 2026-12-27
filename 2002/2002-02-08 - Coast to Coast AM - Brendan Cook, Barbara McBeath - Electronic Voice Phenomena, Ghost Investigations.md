@@ -997,7 +997,7 @@ I understand.
 Yeah.
 
 [01:20:12] Art Bell:  
-So I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. Are you prepared for what's going to happen? And they always say, oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can. Boom, blows up in the first 15 minutes.
+So I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. "Are you prepared for what's going to happen?" And they always say, "oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can." Boom, blows up in the first 15 minutes.
 
 [01:20:28] Brendan Cook:  
 So in our case today, it actually went off before we even came on the show.

@@ -539,7 +539,7 @@ Me too. Me too.
 You too.
 
 [01:19:29] Stan Tenen:  
-I mean, people say, Stan, haven't you done these meditations? You've been working on this for 30 years. I say, look, there are a lot of things that are really important in life that take more than 30 years to work on. I'm a coward with regards to pushing the limits here.
+I mean, people say, "Stan, haven't you done these meditations? You've been working on this for 30 years." I say, "look, there are a lot of things that are really important in life that take more than 30 years to work on." I'm a coward with regards to pushing the limits here.
 
 [01:19:45] Art Bell:  
 Me too.

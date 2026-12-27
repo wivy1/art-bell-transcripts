@@ -710,7 +710,7 @@ The moon has neither a magnetosphere or an atmosphere, so it has washed over the
 Yes.
 
 [01:06:04] Charles Proser:  
-And they said, Yeah, of course. So what? So they're saying, Well, we know how to do fusion. We think, but we don't have any fuel. They have fuel, but they don't know what to do with it. So the two of them got together, and they realized that there is enough helium-3 on the moon to power us for as long as we need. And because once we get to the moon, it's a stepping stone to other areas in the solar system.
+And they said, "Yeah, of course. So what?" So they're saying, Well, we know how to do fusion. We think, but we don't have any fuel. They have fuel, but they don't know what to do with it. So the two of them got together, and they realized that there is enough helium-3 on the moon to power us for as long as we need. And because once we get to the moon, it's a stepping stone to other areas in the solar system.
 
 [01:06:35] Art Bell:  
 Yes.

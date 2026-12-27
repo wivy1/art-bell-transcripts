@@ -328,7 +328,7 @@ All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment
 [00:27:17] Linda Moulton Howe:  
 Dear friend and colleague, and he and I have spent many hours discussing the poetry. Why is there so much angry denial about the possibility of another intelligence being involved with our planet in some way?
 
-And when I was getting to the area of what's called an epilogue in a book, where you try at least to wrap up some of the thoughts and maybe leave readers with some kind of a launching off point. In my case, to the next book. Michael had written something for a presentation he was given, and he had read it to me. And I asked him, I said, I think that that is such a concise and focused summary for this moment right now. Could I use this as your quote in my epilogue?
+And when I was getting to the area of what's called an epilogue in a book, where you try at least to wrap up some of the thoughts and maybe leave readers with some kind of a launching off point. In my case, to the next book. Michael had written something for a presentation he was given, and he had read it to me. And I asked him, I said, "I think that that is such a concise and focused summary for this moment right now. Could I use this as your quote in my epilogue?"
 
 And I want to share with our listeners right now what I think is a very cogent and perceptive summary of the condition of our planet in relationship to this phenomenon. And this is from my friend Michael Lindemann.
 

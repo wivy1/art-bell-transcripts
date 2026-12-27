@@ -623,7 +623,7 @@ And I think when you put the Dreamtime, the chemistry of DMT, the abduction stor
 Yes.
 
 [01:11:18] Terence McKenna:  
-Yes. So I don't see the UFO, the modern wave, as anything more than the latest wave of this mysterious relationship we have with disembodied minds through the imagination. Well, then people say, well, so this is the old psychological reduction argument. No, because when I say the human imagination, I don't mean some paltry psychological function. I think the human imagination is the largest part of us, and where we're going to spend most of the rest of human history.
+Yes. So I don't see the UFO, the modern wave, as anything more than the latest wave of this mysterious relationship we have with disembodied minds through the imagination. Well, then people say, "well, so this is the old psychological reduction argument." No, because when I say the human imagination, I don't mean some paltry psychological function. I think the human imagination is the largest part of us, and where we're going to spend most of the rest of human history.
 
 [01:11:59] Art Bell:  
 Hear, hear. All right. How is such a theory greeted by the majority of people who listen to it? I mean, right now I'm getting a lot of faxes, and a lot of people are really hearing what you're saying. Even though you've got to listen very carefully, they're hearing what you're saying, Terence, and a lot of them are agreeing with you. But there's going to be a big body of very violent disagreement too, isn't there?

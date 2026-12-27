@@ -218,7 +218,7 @@ So then, then they then they plan this press conference. It is inconceivable the
 Stranger and stranger. If that were the case, Richard, why wouldn't they want to hurry to the podium to correct to straighten out the nasty media?
 
 [00:14:38] Richard C. Hoagland:  
-Exactly. But here's what they did, which also makes no sense unless there was a beautiful hidden agenda. And there are many times when I claim a hidden agenda, people say, Ah, Hoagland, you're just seeing things. But follow this logic.
+Exactly. But here's what they did, which also makes no sense unless there was a beautiful hidden agenda. And there are many times when I claim a hidden agenda, people say, "Ah, Hoagland, you're just seeing things." But follow this logic.
 
 [00:14:51] Art Bell:  
 Well, it is where you go off. But go ahead.
