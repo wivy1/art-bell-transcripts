@@ -1430,7 +1430,13 @@ Oh, there've been circles in ice and snow, not only here in North America but in
 As a matter of fact, we've got an example of an ice circle on my website right now. I know it's one that you know about, Linda.
 
 [02:40:09] Linda Moulton Howe:  
-Yes, and do you want to take that two minutes or minute 45 to hear that description by? Yes, this is Jim Lafferty. He lives in Delta, Ontario, Canada. This what you're going to hear. He found he was going out to feed his cows, and it was about December 1, 2000, just a few months ago. And for people wanting to know where Delta is, if you think in your mind where Ottawa is, and you go 50 miles west, you'll be sort of where Delta is. And this is December 1st, and Mr. Lafferty is walking to feed his cows, and here he goes.
+Yes, and do you want to take that two minutes or minute 45 to hear that description by-
+
+[02:40:18] Art Bell:  
+Yes.
+
+[02:40:19] Linda Moulton Howe:  
+This is Jim Lafferty. He lives in Delta, Ontario, Canada. This what you're going to hear. He found he was going out to feed his cows, and it was about December 1, 2000, just a few months ago. And for people wanting to know where Delta is, if you think in your mind where Ottawa is, and you go 50 miles west, you'll be sort of where Delta is. And this is December 1st, and Mr. Lafferty is walking to feed his cows, and here he goes.
 
 [02:41:00] Jim Lafferty (recording):  
 In my backyard is a fairly large pond, and as I was going over the bridge beside the pond, I noticed this clear circle around 20 feet across, and it was turning very slowly, and it was turning, I think, because of the current from the small creek that was just touching the edge of the circle. Now the circle was all clear ice. There was no signs of any pieces. Now the rest of the pond was more white-colored ice.

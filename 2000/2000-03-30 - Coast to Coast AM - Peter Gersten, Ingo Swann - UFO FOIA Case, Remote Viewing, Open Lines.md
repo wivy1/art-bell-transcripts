@@ -164,7 +164,25 @@ I like that Department of Triangle. I wonder who's in charge of that department.
 Well, they you know if you knew that name, they'd have to kill you.
 
 [00:11:42] Peter Gersten:  
-The bottom line is the Joint Chiefs of Staff have to have information, even periphery, on a need to know basis, just so they don't do anything foolish in regard to these triangles, just so they know not to scramble jets every single time they're observed, detected on satellites. You know, we're talking about. I guess there are five in the Joint Chiefs of Staff, and there's the Chairman of the Joint Chiefs of Staff. You mean to tell me that they don't have information within the Joint Chiefs of Staff? I'm sure every person that has some type of responsibility within the Department of Defense for intelligence and security is aware of this object. Well, they could have helped identify it. So I didn't use the correct word. Now you mean to tell me that unless you know the exact identifier, the exact keyword, the exact project name, the exact password, that's the only way you're going to get information from the?
+The bottom line is the Joint Chiefs of Staff have to have information, even periphery, on a need to know basis, just so they don't do anything foolish in regard to these triangles, just so they know not to scramble jets every single time-
+
+[00:11:57] Art Bell:  
+That's true.
+
+[00:11:57] Peter Gersten:  
+They're observed,
+
+[00:11:59] Art Bell:  
+That's true.
+
+[00:11:59] Peter Gersten:  
+Detected on satellites. You know, we're talking about. I guess there are five in the Joint Chiefs of Staff, and there's the Chairman of the Joint Chiefs of Staff. You mean to tell me that they don't have information within the Joint Chiefs of Staff? I'm sure every person that has some type of responsibility within the Department of Defense for intelligence and security is aware of this object.
+
+[00:12:24] Art Bell:  
+Well-
+
+[00:12:24] Peter Gersten:  
+So they could have helped identify it. So I didn't use the correct word. Now you mean to tell me that unless you know the exact identifier, the exact keyword, the exact project name, the exact password, that's the only way you're going to get information from the?
 
 [00:12:37] Art Bell:  
 Well, yeah, but as I said earlier, even knowing Manhattan or atomic bomb would not have yielded you a damn thing. They, I promise you, they would not have told you, spirit of or not, anything about the atomic bomb prior to its first ignition.

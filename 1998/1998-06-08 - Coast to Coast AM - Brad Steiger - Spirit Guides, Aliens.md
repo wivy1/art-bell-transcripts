@@ -1756,37 +1756,61 @@ Good morning.
 Good morning. You're going to have to talk right into your phone, sir. I can't hear you.
 
 [02:30:16] Caller 15:  
-Am I doing alright?
+Yeah. Am I doing alright?
 
 [02:30:16] Art Bell:  
 That's better.
 
 [02:30:17] Caller 15:  
-Very good. Brad, I had my first experience when I was 12. Mm-hmm. I was tossed out of bed onto the floor, and I was sitting there, and this white light, like a star, came down and just smiled right through me, and I started to yell. And my family got up, my brother, sister, my mother, father, they stood around me, and they said, "What's going on?" I said, "Can't you see this light?" It came down like that about a few, about a dozen times. Mm-hmm. Then it quit. Mm-hmm. I went back to bed. Next morning, when I woke up, everything was different. My birds sounded different. Everything looked different. I went to the kitchen. My mother looked different. She sounded different.
+Very good. Brad, I had my first experience when I was 12.
+
+[02:30:22] Brad Steiger:  
+Mm-hmm.
+
+[02:30:22] Caller 15:  
+I was tossed out of bed onto the floor, and I was sitting there, and this white light, like a star, came down and just smiled right through me, and I started to yell. And my family got up, my brother, sister, my mother, father, they stood around me, and they said, "What's going on?" I said, "Can't you see this light?" It came down like that about a few, about a dozen times.
+
+[02:30:41] Brad Steiger:  
+Mm-hmm.
+
+[02:30:41] Caller 15:  
+Then it quit.
+
+[02:30:42] Brad Steiger:  
+Mm-hmm.
+
+[02:30:43] Caller 15:  
+I went back to bed. Next morning, when I woke up, everything was different. My birds sounded different. Everything looked different. I went to the kitchen. My mother looked different. She sounded different.
 
 [02:30:53] Art Bell:  
 Oh.
 
 [02:30:53] Caller 15:  
-And she said, "You better not go to school." Well, I went. We had a Redemptorist monastery there. I went to a Redemptorist priest and I told him about it. He said, "Well, you better read a book called Saint John of the Cross." Mm-hmm. Wrote a book about mystical experience.
+And she said, "You better not go to school." Well, I went. We had a Redemptorist monastery there. I went to a Redemptorist priest and I told him about it. He said, "Well, you better read a book called Saint John of the Cross."
 
-[02:31:05] Art Bell:  
+[02:31:03] Brad Steiger:  
+Mm-hmm.
+
+[02:31:03] Caller 15:  
+Wrote a book about mystical experience.
+
+[02:31:05] Brad Steiger:  
 Right.
 
 [02:31:06] Caller 15:  
 Which made sense to me. I went to a Jewish rabbi in the neighborhood. He said, "Oh, you have to find mystical people like yourself."
 
-[02:31:14] Art Bell:  
+[02:31:14] Brad Steiger:  
 Mm-hmm.
 
 [02:31:14] Caller 15:  
-So then I started searching. I went all the way through. I went to a monastery for three and a half years, and I went to. I discovered Gurdjieff in Europe, and then I discovered Subud, which is a very good spiritual experience. And now I'm going to Peru to the Incas next week on a mystical journey.
+So then I started searching. I went all the way through. I went to a monastery for three and a half years, and I went to. I discovered Gurdjieff in Europe, and then I discovered Subud, which is a very good spiritual experience. And now I'm going to Peru to the Incas next week-
 
 [02:31:30] Brad Steiger:  
 Right.
 
 [02:31:30] Caller 15:  
-Have you been there?
+On a mystical journey. Have you been there?
 
 [02:31:32] Brad Steiger:  
 Yes.
@@ -1795,7 +1819,13 @@ Yes.
 Well, I think it's worth going. What do you think?
 
 [02:31:35] Brad Steiger:  
-Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's 30 some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
+Absolutely.
+
+[02:31:36] Art Bell:  
+Hmm.
+
+[02:31:38] Brad Steiger:  
+Absolutely. I think you will probably find a very significant answer for you there. Your pathway is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's 30 some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
 
 [02:32:19] Art Bell:  
 Here's a question I have for you to be the final one of the night, probably. Do you consider it possible, Brad, that there could be a planet-wide, sort of a spiritual shock to the system, something that would be felt by everybody, short of the Second Coming, something that would, without even our knowledge, virtually change us overnight?

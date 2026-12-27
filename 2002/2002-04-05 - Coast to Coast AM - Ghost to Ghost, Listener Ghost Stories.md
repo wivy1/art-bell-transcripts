@@ -2488,19 +2488,31 @@ Yeah, but in the Caribbean, it's the same type of culture. Like the people who l
 So this may be a worldwide phenomenon.
 
 [03:43:27] Caller 25 (Cynthia):  
-Yes, people in South America they talk about it. I also have a friend from Guyana, and over there they call them baccoo, and they would appear and disappear at will. My friend told me her aunt had them living in her house, but they were nice to her, and they would ask for food. They like rice and they like ripe bananas.
+Yes, people in South America they talk about it. I also have a friend from Guyana, and over there they call them baccoo, and they would appear and disappear at will. My friend told me her aunt had them living in her house, but they were nice to her, and they would ask for food.
+
+[03:43:46] Art Bell:  
+What?
+
+[03:43:46] Caller 25 (Cynthia):  
+They like rice and they like ripe bananas.
 
 [03:43:48] Art Bell:  
 What? Oh, really? What? What Caribbean island are you from?
 
 [03:43:52] Caller 25 (Cynthia):  
-Tobago. Trinidad and Tobago.
+Tobago.
+
+[03:43:53] Art Bell:  
+Tobago.
+
+[03:43:53] Caller 25 (Cynthia):  
+Trinidad and Tobago.
 
 [03:43:54] Art Bell:  
-Trinidad Tobago,
+Trinidad, Tobago, yes.
 
 [03:43:55] Caller 25 (Cynthia):  
-Yes.
+Mm-hmm.
 
 [03:43:56] Art Bell:  
 And you're really saying this is as common in Trinidad Tobago as it is on Guam?

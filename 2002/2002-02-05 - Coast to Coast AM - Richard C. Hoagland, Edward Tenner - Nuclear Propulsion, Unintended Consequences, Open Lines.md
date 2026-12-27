@@ -737,10 +737,28 @@ Okay.
 All right. Which is just about the time that a number of things are going to hit that rotating thing I just talked about.
 
 [00:41:29] Art Bell:  
-Well, we should be really warming up to a Mars mission by then, right? Certainly talking heavily about it, maybe even beginning.
+Well, we should be really warming up to a Mars mission-
+
+[00:41:33] Richard C. Hoagland:  
+Exactly.
+
+[00:41:33] Art Bell:  
+By then, right?
+
+[00:41:34] Richard C. Hoagland:  
+Exactly.
+
+[00:41:34] Art Bell:  
+Certainly talking heavily about it, maybe even beginning.
 
 [00:41:37] Richard C. Hoagland:  
-If Odyssey is going to do what I think they're planning to do with it, you've got to provide the carrot. You have to excite the body politic. There's got to be a response to a stimulus, and the need of stimulus is some kind of anomalous. My God, there's something weird down there. That's right. We have to go find out what it is.
+If Odyssey is going to do what I think they're planning to do with it, you've got to provide the carrot. You have to excite the body politic. There's got to be a response to a stimulus, and the neatest stimulus is some kind of anomalous, "My God, there's something weird down there."
+
+[00:41:55] Art Bell:  
+That's right.
+
+[00:41:56] Richard C. Hoagland:  
+We have to go find out what it is.
 
 [00:41:59] Art Bell:  
 Well, maybe that's exactly what we're going to get, and one can only imagine they've got something like that in mind, making Cydonia such a high priority when it just simply wasn't before.
