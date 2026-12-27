@@ -769,7 +769,7 @@ Well, scientists are aware, very painfully aware, I guess, is the best way to sa
 Okay, right, it is. But we've been traveling through this cosmic junkyard until now, since the dinosaurs, without a species-ending event.
 
 [00:56:00] Larry Wilson:  
-That's correct. Now, the the discovery. In fact, do you know that the?
+That's correct. Now, the discovery. In fact, do you know that the?
 
 [00:56:03] Art Bell:  
 So what I'm asking is, where is the science that would suggest that such an event is ahead in the short term?
@@ -1771,7 +1771,7 @@ So you would, as God, you would do something to eliminate a bunch of folks,
 Probably.
 
 [02:25:08] Art Bell:  
-All right, sir. All right, all right. I'm. I'm going to hold it there. I look. Try the approach yourself. Try the approach yourself. Ask yourself. I know it. Person never really should put themselves in a position of God. But suppose you were. In other words, all powerful, the creator. And you looked down now on your created, your creation. And you sort of looked around and you read the L.A. Times, this morning's edition, I might add, and and or the the Bee here with the story about the child. Or you read about mothers tossing kids out of windows and all the rest of it. And you read about the young lady in South Carolina and all the rest of it. I could really go on and on and on, and won't, because it just depresses me. But I mean, if you were looking down on all this as a creator, what would you do? Ask yourself. Really, really, ask yourself that question.
+All right, sir. All right, all right. I'm. I'm going to hold it there. I look. Try the approach yourself. Try the approach yourself. Ask yourself. I know it. Person never really should put themselves in a position of God. But suppose you were. In other words, all powerful, the creator. And you looked down now on your created, your creation. And you sort of looked around and you read the L.A. Times, this morning's edition, I might add, and and or the Bee here with the story about the child. Or you read about mothers tossing kids out of windows and all the rest of it. And you read about the young lady in South Carolina and all the rest of it. I could really go on and on and on, and won't, because it just depresses me. But I mean, if you were looking down on all this as a creator, what would you do? Ask yourself. Really, really, ask yourself that question.
 
 [02:26:23] Art Bell:  
 First-time caller line, you're on the air.

@@ -1945,7 +1945,7 @@ Broadcasting to you, 900 megahertz strong from Seattle here. This is Howard.
 Hello, Howard. Well, you're a good advertisement. You sound great.
 
 [02:55:38] Caller 22 (Howard):  
-Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the the government the government out here has decided to give them a stadium.
+Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the government the government out here has decided to give them a stadium.
 
 [02:55:57] Art Bell:  
 How do? How can they do that?

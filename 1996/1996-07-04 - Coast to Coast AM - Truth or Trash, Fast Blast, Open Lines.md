@@ -152,7 +152,7 @@ I'm.
 Even even after your experience,
 
 [00:21:00] Caller 1 (Marv):  
-Right? I'm a a little, I'm a little leery of it. Seems like there's a lot of unknowns there.
+Right? I'm a little, I'm a little leery of it. Seems like there's a lot of unknowns there.
 
 [00:21:04] Art Bell:  
 All right, Marv, I'm going to have to ask you to hold on now.

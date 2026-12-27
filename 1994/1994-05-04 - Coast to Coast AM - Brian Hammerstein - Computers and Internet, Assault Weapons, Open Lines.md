@@ -1172,7 +1172,7 @@ Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and Jane 
 You mark my words. And if I if I bet man, and under some circumstances I might be, I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
 
 [01:17:55] Caller 13 (Pagan Plinton):  
-Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and these other issues, he's he can't put his foot down anywhere and state his case on anything. But the the issue on
+Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and these other issues, he's he can't put his foot down anywhere and state his case on anything. But the issue on
 
 [01:18:18] Art Bell:  
 It is what I worry about most with this president. Not not his not his moral history, not his domestic policy, because the United States will survive Bill Clinton.

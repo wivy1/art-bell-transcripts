@@ -1941,7 +1941,7 @@ Well, I wouldn't. Why would you say that? I'm just curious.
 Well, because
 
 [02:26:29] Art Bell:  
-I might question the literal the the literal belief in it, in every word being absolutely infallible. I'm not there, but I'm also not to the place where you are saying it's a load. I mean, how how how can you say that?
+I might question the literal the literal belief in it, in every word being absolutely infallible. I'm not there, but I'm also not to the place where you are saying it's a load. I mean, how how how can you say that?
 
 [02:26:44] Caller 22 (Kiwi):  
 I believe that there's a creator of some kind, but I don't believe that what's written in the Bible is what's true.

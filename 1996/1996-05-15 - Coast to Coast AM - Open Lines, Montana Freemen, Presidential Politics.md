@@ -1063,7 +1063,7 @@ Yes, sir. On the Freemen deal,
 That's right.
 
 [01:17:18] Caller 19:  
-I kind of think. Why has it in the past, and with this deal too, has the the FBI and ATF? Why have they not captured or apprehended these people, you know, right off the street instead of having to go out and make a big force show of themselves, anyway?
+I kind of think. Why has it in the past, and with this deal too, has the FBI and ATF? Why have they not captured or apprehended these people, you know, right off the street instead of having to go out and make a big force show of themselves, anyway?
 
 [01:17:38] Art Bell:  
 Well, as you must know, sir, they did apprehend a couple, Schweitzer, when he went to the post office, I believe, as well as the other man. But there are many involved in this, so they took the two most important people, you know, the old cut off the head of the snake thing. So they did do that this time.

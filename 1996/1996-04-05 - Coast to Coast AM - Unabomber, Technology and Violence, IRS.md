@@ -1172,7 +1172,7 @@ And
 Now you're that. I don't. I don't know about that. That the ripples of that, sir, are still rippling.
 
 [01:20:19] Caller 20 (Sky):  
-Oh well, sure. Especially, you know, it's sad the way the the way it's just going to keep torturing the family. I definitely feel for them. But Clinton, of course, you know, he made his political plug in the midst of all that. You know, trying to keep the Commerce Department's interest going because, you know, that's one of the ones that are being targeted. You know, for you know, being shut down.
+Oh well, sure. Especially, you know, it's sad the way the way it's just going to keep torturing the family. I definitely feel for them. But Clinton, of course, you know, he made his political plug in the midst of all that. You know, trying to keep the Commerce Department's interest going because, you know, that's one of the ones that are being targeted. You know, for you know, being shut down.
 
 [01:20:40] Art Bell:  
 Yes, I know.

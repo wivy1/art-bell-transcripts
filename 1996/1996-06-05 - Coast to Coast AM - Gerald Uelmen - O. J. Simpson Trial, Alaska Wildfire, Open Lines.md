@@ -539,7 +539,7 @@ Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called "
 Yeah, it's a good thought.
 
 [01:20:22] Caller 4 (Chuck):  
-And the the bottom line is,
+And the bottom line is,
 
 [01:20:25] Art Bell:  
 But that you know, even then, even after an election, that would bring on such a firestorm and such a serious investigation. The man be looking at impeachment if he tried that. Well,
@@ -2274,7 +2274,7 @@ This is Mark from Missouri.
 All right.
 
 [02:39:28] Caller 34 (Mark):  
-Hey, I heard you been talking about the the Major Dames, and he apparently was like on your show for about a half an hour or so.
+Hey, I heard you been talking about the Major Dames, and he apparently was like on your show for about a half an hour or so.
 
 [02:39:37] Art Bell:  
 Yes, he was.

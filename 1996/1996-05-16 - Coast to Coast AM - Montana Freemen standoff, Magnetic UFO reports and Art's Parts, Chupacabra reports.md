@@ -979,7 +979,7 @@ Well, well, all right. Then, what do you have to say about this? That then other
 Well, it may or may not begin to happen generally. If it does, obviously, or I think by by course, the authorities, the law enforcement, are going to take each situation case by case, and if if if they have the if the situation allows them to take the person into custody without giving them their say, that they're going to do that. If they're in a situation like this, where it saves everybody a lot of trouble by letting them say what they want to say, then they'll let them have their say. I think it's a case by case type thing.
 
 [01:16:30] Art Bell:  
-All right, sir. If there the Atlantic the the Olympics are coming up in Atlanta.
+All right, sir. If there the Atlantic the Olympics are coming up in Atlanta.
 
 [01:16:36] Caller 16 (Tim):  
 Yeah.

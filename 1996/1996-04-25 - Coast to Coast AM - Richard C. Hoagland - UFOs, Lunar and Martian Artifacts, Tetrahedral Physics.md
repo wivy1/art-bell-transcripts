@@ -1606,7 +1606,7 @@ Well, I recall they went through all this rigmarole as they were coming back to 
 They said, "Oh my God, we're in the wrong place. We're going to burn up."
 
 [01:45:37] Richard C. Hoagland:  
-Well, what was happening was that the the trajectory, the fall home,
+Well, what was happening was that the trajectory, the fall home,
 
 [01:45:41] Art Bell:  
 Yes,

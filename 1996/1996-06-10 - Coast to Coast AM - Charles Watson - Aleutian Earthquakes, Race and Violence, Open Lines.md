@@ -2129,7 +2129,7 @@ Cowards.
 Keyword is fear. I think.
 
 [02:02:36] Caller 21:  
-Yeah, the Ku Klux Klan, the skinheads, the the white Aryan-they're all cowards. That's what I think.
+Yeah, the Ku Klux Klan, the skinheads, the white Aryan-they're all cowards. That's what I think.
 
 [02:02:43] Art Bell:  
 Why do you think it's on the increase? That's the important question.

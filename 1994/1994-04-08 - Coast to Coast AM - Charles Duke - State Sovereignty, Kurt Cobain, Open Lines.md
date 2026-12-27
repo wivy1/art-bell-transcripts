@@ -535,7 +535,7 @@ Well, I believe it would. What this resolution is designed to do is to restore, 
 What about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
 
 [00:50:40] Charles Duke:  
-Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
+Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the feds want to meddle in. They're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
 
 All over the West, counties are reclaiming. In fact, in your own Nevada, you're well aware, I'm sure, of
 
@@ -789,7 +789,7 @@ Yes.
 And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. What I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
 
 [01:14:08] Caller 7:  
-And and I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
+And and I hope you're right, but I'm old enough to remember the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
 
 [01:14:24] Art Bell:  
 Sure,

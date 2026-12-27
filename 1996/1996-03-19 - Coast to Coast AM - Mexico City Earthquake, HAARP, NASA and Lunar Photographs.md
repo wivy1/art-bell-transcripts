@@ -2277,7 +2277,7 @@ You lie. Comets don't change course.
 Well, maybe it was the optics or something. The way I was looking at it, it was.
 
 [02:13:12] Caller 36 (Scott):  
-Anyway, I have a comment for you on one of your callers called about the the Noah's Ark and the in Mount Ararat and the flood and that kind of thing.
+Anyway, I have a comment for you on one of your callers called about the Noah's Ark and the in Mount Ararat and the flood and that kind of thing.
 
 [02:13:20] Art Bell:  
 Yes.

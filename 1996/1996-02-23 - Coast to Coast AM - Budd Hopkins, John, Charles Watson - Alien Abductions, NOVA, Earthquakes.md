@@ -1575,7 +1575,7 @@ In any recorded time. So that now, see, I back in 1960.
 Wait a minute.
 
 [02:17:40] Charles Watson:  
-Back in 1960, the the world became the monitoring network around the world got sophisticated enough to start detecting more and more earthquakes. Right. at the 6.0 level and even the 5.0 level, and so there was a burst of. I mean, when you go back through the seismic records, you can you'll see that all of a sudden it jumps back and there's there's series of jumps in which certain networks networks become online and so the resolution gets better and better and better. But the truly large quakes, the sevens and eights, are well documented and populated regions going back to you know BC time. So but the six is a six is really not a big quake, right? You know, and I'm going to get a lot of calls from that on from Northridge people.
+Back in 1960, the world became the monitoring network around the world got sophisticated enough to start detecting more and more earthquakes. Right. at the 6.0 level and even the 5.0 level, and so there was a burst of. I mean, when you go back through the seismic records, you can you'll see that all of a sudden it jumps back and there's there's series of jumps in which certain networks networks become online and so the resolution gets better and better and better. But the truly large quakes, the sevens and eights, are well documented and populated regions going back to you know BC time. So but the six is a six is really not a big quake, right? You know, and I'm going to get a lot of calls from that on from Northridge people.
 
 [02:18:31] Art Bell:  
 Yeah, but totally if you're sitting on top of it, it feels pretty big.

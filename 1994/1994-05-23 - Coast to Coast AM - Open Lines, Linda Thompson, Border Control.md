@@ -985,7 +985,7 @@ A couple others, but anyway, that's Linda Thompson. Geez, that's really spooky. 
 Well, you know what it means. It means the great experiment is over and it's a failure. That's what it means. No, I'm okay. If we can't change things peaceably, if we've got to pick up a gun, then it has all failed, and America is a failure.
 
 [00:48:29] Caller 14:  
-But didn't the continent isn't the the Continental Congress? Isn't that our right to call a Continental Congress and do it peacefully? But that it's the same thing. We're tearing it all down and starting over. Who are we going to put in? Who are we going to put in charge of starting over? No way. It's spooky. Let's just leave it the way it is, or change it somehow, but not take up arms.
+But didn't the continent isn't the Continental Congress? Isn't that our right to call a Continental Congress and do it peacefully? But that it's the same thing. We're tearing it all down and starting over. Who are we going to put in? Who are we going to put in charge of starting over? No way. It's spooky. Let's just leave it the way it is, or change it somehow, but not take up arms.
 
 [00:48:51] Art Bell:  
 You want Linda Thompson in charge?

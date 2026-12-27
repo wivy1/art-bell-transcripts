@@ -1637,7 +1637,7 @@ Yeah, that's my feeling too. I appreciate your call, sir.
 Thanks.
 
 [01:17:21] Art Bell:  
-Thank you, and take care. So, so there you are. As I say, it's may have been a bad night for Stan, or I don't know. It's just the way it the the presentation was hard to swallow, and I'm generally capable of swallowing. You know, because we we have we've had a number of guests on here talking about a lot of, as a matter of fact, the same things that Stan talked about, but generally individually, and generally not stringing them all together. I mean, we've had a lot of very credible researchers on here regarding other dimensions. The late Robert Monroe, for example, from the Monroe Institute, talks of other dimensions, very much the way Stan did, with a bit of a different slant, but still the same sort of thing. East of the Rockies, you're on the air. Hello.
+Thank you, and take care. So, so there you are. As I say, it's may have been a bad night for Stan, or I don't know. It's just the way it the presentation was hard to swallow, and I'm generally capable of swallowing. You know, because we we have we've had a number of guests on here talking about a lot of, as a matter of fact, the same things that Stan talked about, but generally individually, and generally not stringing them all together. I mean, we've had a lot of very credible researchers on here regarding other dimensions. The late Robert Monroe, for example, from the Monroe Institute, talks of other dimensions, very much the way Stan did, with a bit of a different slant, but still the same sort of thing. East of the Rockies, you're on the air. Hello.
 
 [01:18:24] Caller 15 (Dave):  
 Hello, Art. This Dave from Cape Coral, Florida.

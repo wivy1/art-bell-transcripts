@@ -714,7 +714,7 @@ But not the aluminum density.
 No.
 
 [01:16:47] Art Bell:  
-The question is, do you know of any current use for this supposed outside skin that we have? This the the way it's layered and so forth and so on. Is there any current use for that?
+The question is, do you know of any current use for this supposed outside skin that we have? This the way it's layered and so forth and so on. Is there any current use for that?
 
 [01:17:04] Brent:  
 Well, there may have been 40 years ago for an ablative shield for spacecraft nose cones or bodies trying to maneuver through the atmosphere, the ICBMs and things like that. But it would be on the launch side. Reentry uses typically different materials, such as phenolic carbon and plastics that burn away. So here you'd have a need for a material that has structure to weather the elements and provide some sort of protection for the inner vehicle. The way the material is laid out, you get a very poor heat conduction through the sample, and very good heat conduction along the sample. So it has a tendency to dissipate the heat of friction through the atmosphere out over the entire surface, which is good. You want to spread that heat off the nose cone or off the leading edge of your vehicle as far back as you can, so that you can radiate it.

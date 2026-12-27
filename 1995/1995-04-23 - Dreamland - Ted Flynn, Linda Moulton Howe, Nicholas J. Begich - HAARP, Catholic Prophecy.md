@@ -427,7 +427,7 @@ Now, back to Ted Flynn. Ted, I intentionally left the pot up on the news so that
 [00:42:44] Ted Flynn:  
 Absolutely. You know, the thing, you know, I'm actually in finance and marketing, was living in Europe, former Soviet Union, Eastern Europe, over, you know, really about the last five five years, and you know, this isn't something that we, you know, woke up one day and said, listen, let's write a book on this, but we had had a magazine that wrote about a lot of this phenomena on a quarterly basis.
 
-It was my wife's magazine. It's called Signs of the Times, and the thing that struck us most was to see the similarities of these messages, to see that this material, Waco, Texas, the the thing that I guess that cult leader was just stabbed to death, as we just heard,
+It was my wife's magazine. It's called Signs of the Times, and the thing that struck us most was to see the similarities of these messages, to see that this material, Waco, Texas, the thing that I guess that cult leader was just stabbed to death, as we just heard,
 
 [00:43:27] Art Bell:  
 The sarin gas attacks. I mean, we could
