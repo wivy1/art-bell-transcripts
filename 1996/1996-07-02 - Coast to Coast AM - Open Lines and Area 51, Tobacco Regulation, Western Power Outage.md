@@ -543,7 +543,7 @@ Hey, I've got a theory for that power outage today.
 Don't we all? What is yours?
 
 [00:52:04] Caller 9:  
-I think it was Mad Man Marcum to tell you the truth.
+I think it was Madman Marcum to tell you the truth.
 
 [00:52:10] Art Bell:  
 I've got a call, Madman. I know where he is now.
@@ -570,7 +570,7 @@ Oh, I was wondering why we had such a delay. Kodiak Island. All right.
 Yeah. Well, darn it. I was hoping it was the old Madman, and he'd finally done it. If you could ever get him back on the air again, that was great. That was one of the best interviews you ever had.
 
 [00:52:52] Art Bell:  
-I see. All right. I will try and get Mad Man Marcum back for you. I've been meaning to do that. He is resuming his experiments. So you never know. Maybe it was Madman. That was a wild interview. One of these days, we should replay that interview. In fact, maybe we'll do it when I'm on vacation. A lot of the people that a lot of people on the network now never did hear that, and then what I ought to do is bring him back for sort of an encore and see where he has gone from where he was. West of the Rockies, you're on the air.
+I see. All right. I will try and get Madman Marcum back for you. I've been meaning to do that. He is resuming his experiments. So you never know. Maybe it was Madman. That was a wild interview. One of these days, we should replay that interview. In fact, maybe we'll do it when I'm on vacation. A lot of the people that a lot of people on the network now never did hear that, and then what I ought to do is bring him back for sort of an encore and see where he has gone from where he was. West of the Rockies, you're on the air.
 
 [00:53:29] Caller 10:  
 Hi.
@@ -1710,7 +1710,7 @@ It might be. Who knows?
 I've had another thing. It's about that time guy. You know that guy, that Mad Max guy you have.
 
 [01:50:22] Art Bell:  
-Mad Man Marcum.
+Madman Marcum.
 
 [01:50:24] Caller 31:  
 Yeah, there we go.

@@ -2077,7 +2077,7 @@ I have, and I'm not ridiculing them. They the ones that aggravated me are the on
 Well, I don't know that that's really true. This is what the media tells us, and that's all I know. That's all you know. That's all really anybody knows. I haven't seen their paperwork. I have studied the common law, and the common law, for instance, I beat three tickets in the last two years right here in St. Joseph without having to go to court because I bring lawful process to an unlawful court.
 
 [02:06:54] Art Bell:  
-Yeah, but at least you're doing it. You're doing it as you just suggested. The free men ought to be doing it, not hold up with guns.
+Yeah, but at least you're doing it. You're doing it as you just suggested. The Freemen ought to be doing it, not hold up with guns.
 
 [02:07:02] Caller 35 (Gary):  
 But I'm trying to let well enough alone. See, I could. Well, they're not hold. I'm not talking about holding up with guns now. I'm talking about common law process.

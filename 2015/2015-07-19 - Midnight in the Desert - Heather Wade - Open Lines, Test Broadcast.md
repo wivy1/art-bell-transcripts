@@ -1894,7 +1894,7 @@ It is off. I had a big list of things I'd like to hear. Now that you're back on 
 Oh yes, it sounds like you're shifting all around there.
 
 [02:04:14] Caller 16 (Tazar):  
-I guess I'm just moving on the chair, but I didn't hear that. I'd like to hear. Do you still have Mad Man Marcum? Are you still in contact with him?
+I guess I'm just moving on the chair, but I didn't hear that. I'd like to hear. Do you still have Madman Marcum? Are you still in contact with him?
 
 [02:04:24] Art Bell:  
 It's interesting. You should ask. Yes, I am in contact with Madman. I've talked to him. I saved his number, you know, and I called him about three weeks ago now. And that man is planning a bigger, better-I don't know if the word is better-but a bigger time machine. And if he doesn't fry himself alive, we'll try and get him on the air.

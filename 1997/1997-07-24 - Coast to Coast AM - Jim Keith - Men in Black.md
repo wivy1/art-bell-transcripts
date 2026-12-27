@@ -1772,7 +1772,7 @@ Hundreds of years, at least.
 And what I would like to discuss is a previous show you had a gentleman who was going to go into this electric field, three hundred, three million milliwatt electric field. No, no, no, no, no, no, no, no, no, no, three million volts.
 
 [02:21:58] Art Bell:  
-A Jacob's ladder improved, actually. Mad Man Marcum. Mad Man Marcum has not been heard from. He is either by now a total French fry, or he is some time else.
+A Jacob's ladder improved, actually. Madman Marcum. Madman Marcum has not been heard from. He is either by now a total French fry, or he is some time else.
 
 [02:22:14] Caller 20:  
 And what I would like to know is there any videotape of the event? Any witnesses? Any follow-up story?

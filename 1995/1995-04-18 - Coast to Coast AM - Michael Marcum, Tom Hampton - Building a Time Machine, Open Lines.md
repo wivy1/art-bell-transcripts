@@ -1550,7 +1550,7 @@ That's good, Michael.
 Yeah.
 
 [00:58:29] Art Bell:  
-Very good. Stay right where you are. We'll be right back with you. Michael Marcum, Mad Man Michael Marcum, is my guest. We'll be right back.
+Very good. Stay right where you are. We'll be right back with you. Michael Marcum, Madman Michael Marcum, is my guest. We'll be right back.
 
 [00:58:57] Art Bell:  
 All right, back to Michael Marcum. Michael, were you surprised to hear from your arresting officer?
@@ -1672,7 +1672,7 @@ And then about two weeks later, he kind of came up to me. He came up to me; he w
 Well, that's something, and it's another, yet another effect. In the case of Michael's experiment, the screw disappeared and then reappeared.
 
 [01:06:40] Art Bell:  
-Here again, I am. My guest is Michael Marcum. He's too young to call him Father Time, so we're calling him Mad Man Marcum.
+Here again, I am. My guest is Michael Marcum. He's too young to call him Father Time, so we're calling him Madman Marcum.
 
 Here are a couple of faxes in on the subject. "Art, no, I don't think you juice this one up. Well done, what a scoop! What tremendous bloodhound, intuitive tenacity! You're one in a million, as is young Michael. I predict a great future for him if he doesn't blow himself up or get lynched first. I can just see the light pouring out from the cracks in the porch. Art, help him find a mentor quickly." And then, like he needs encouragement, get this.
 
@@ -2326,7 +2326,7 @@ And then this, and then we'll get the phone lines open. “Art, you have a great
 
 That's Mark from Clackamas, Oregon, and I thought it was a profound argument for legalization. And there are reasons to argue for it as well as against it.
 
-All right, we're going to open the lines now. If you want to comment on the show we had on between 11 and 1 Pacific time, the first two hours of the program, you're welcome to do it. Time travel, what Mad Man Marcum is doing, has done, plans to do. You're welcome to comment on that, or anything I just brought up, or anything that you would like to bring up at all. And I would like to say once again to everybody that, in my estimation, talk radio is many things. It's not just politics. It's not just, at least to me, it's not. It's my style of talk radio, and you will hear me do many, many different things on this program. I'm convinced over the years that that has contributed to and is part of the reason for its success. It sometimes upsets people, but in my estimation, if you make no waves, then you're not really doing anything at all. So I will continue to do what some people think of as a little more than passing strange every now and then. It's just me, folks.
+All right, we're going to open the lines now. If you want to comment on the show we had on between 11 and 1 Pacific time, the first two hours of the program, you're welcome to do it. Time travel, what Madman Marcum is doing, has done, plans to do. You're welcome to comment on that, or anything I just brought up, or anything that you would like to bring up at all. And I would like to say once again to everybody that, in my estimation, talk radio is many things. It's not just politics. It's not just, at least to me, it's not. It's my style of talk radio, and you will hear me do many, many different things on this program. I'm convinced over the years that that has contributed to and is part of the reason for its success. It sometimes upsets people, but in my estimation, if you make no waves, then you're not really doing anything at all. So I will continue to do what some people think of as a little more than passing strange every now and then. It's just me, folks.
 
 [01:43:44] Art Bell:  
 Wildcard line, you're on the air.
@@ -3338,7 +3338,7 @@ Yes, you have. Where are you?
 In Kansas City.
 
 [02:24:25] Art Bell:  
-Kansas City. Yeah. Not, not far from Mad Man Marcum.
+Kansas City. Yeah. Not, not far from Madman Marcum.
 
 [02:24:29] Caller 29:  
 Right. Except I woke up as he went off.

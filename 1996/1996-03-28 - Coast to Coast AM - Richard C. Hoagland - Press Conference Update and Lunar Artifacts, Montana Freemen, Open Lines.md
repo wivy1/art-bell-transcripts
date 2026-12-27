@@ -1558,7 +1558,7 @@ Billings. All right. Well, you're right there then.
 Yeah.
 
 [01:47:21] Art Bell:  
-What can you tell us about what you know about the people in Montana, the people around you, the people right there that are experiencing all of this with regard to the Free Men?
+What can you tell us about what you know about the people in Montana, the people around you, the people right there that are experiencing all of this with regard to the Freemen?
 
 [01:47:34] Caller 12:  
 Okay. First of all, I have to applaud you because you are at least being honest and using common sense on this. Most of the people in Billings on the local talk show here in the morning are, first of all, they're shocked that you know this is great as far as local press coverage, and now it's national press coverage of such a terrible event, and everyone has this misperception of what's going on up here. Most people are absolutely opposed to what these freemen have been doing. I mean, they've been basically terrorizing this area for about a year now.

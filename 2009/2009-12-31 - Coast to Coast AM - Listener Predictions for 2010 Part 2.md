@@ -295,7 +295,7 @@ Okay.
 Okay. So, what do you think is coming in 2010?
 
 [00:26:03] Caller 6 (Mark):  
-Well, I think I have a feeling that Mad Man Marcum is going to reappear, reemerge, and will and you guys will be doing an interview with him.
+Well, I think I have a feeling that Madman Marcum is going to reappear, reemerge, and will and you guys will be doing an interview with him.
 
 [00:26:14] Art Bell:  
 I would so like to talk to Madman.
