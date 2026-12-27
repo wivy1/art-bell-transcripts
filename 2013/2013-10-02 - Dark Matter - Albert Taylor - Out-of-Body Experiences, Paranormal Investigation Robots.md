@@ -716,7 +716,7 @@ So this is
 It is what it is. It is what right, all right. That's going to get people really frantic trying to get to the right place on the website. But it is a recent saucer photograph, and it's framed by these windjennies, these monster windjennies in California. So you can decide its size for yourself. Of course, you can't know exactly the distance from that object, but it's a good yeah, it's a very good photograph. You are on the air with Dr. Albert Taylor. Hello,
 
 [02:08:46] Caller 1:  
-Hello, hi, Art Mega Roswell.
+Hello, hi, Art. Mega Roswell.
 
 [02:08:49] Art Bell:  
 Thank you.

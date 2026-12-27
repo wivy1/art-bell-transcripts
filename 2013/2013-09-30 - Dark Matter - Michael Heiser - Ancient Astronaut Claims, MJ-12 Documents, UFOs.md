@@ -1391,7 +1391,7 @@ Well, I'll answer you quickly, but just so that you know, if you go to my websit
 All right, you're on the air with Mike Heiser. Hello.
 
 [03:12:04] Caller 15 (Mike):  
-Hey, Art Roswell.
+Hey, Art. Roswell.
 
 [03:12:08] Art Bell:  
 Thank you.

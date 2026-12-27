@@ -2330,7 +2330,7 @@ He was just trying to make it to the Austin to the University of Texas football 
 Gotcha. And think about it-you darn near killed yourself chasing after a Fujifilm advertisement in the air. My goodness, Michael on Skype. Hello.
 
 [02:02:57] Caller 29 (Michael):  
-Hello, Art Giga Roswells from Salt Lake City.
+Hello, Art. Giga Roswells from Salt Lake City.
 
 [02:03:00] Art Bell:  
 Thank you, brother.

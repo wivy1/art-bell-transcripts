@@ -2861,7 +2861,7 @@ Well, glad to see you're listening, though. I mean, who knows? Past lives, genet
 Wildcard line, you're on the air.
 
 [03:48:58] Caller 37:  
-Oh, good morning, Art Bell from KEX Portland.
+Oh, good morning, Art Bell, from KEX Portland.
 
 [03:49:00] Art Bell:  
 Yes, sir.

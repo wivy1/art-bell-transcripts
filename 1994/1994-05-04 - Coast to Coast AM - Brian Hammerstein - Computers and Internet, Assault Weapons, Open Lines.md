@@ -1226,7 +1226,7 @@ That's scary. You know.
 I agree, sir. I've got to run. Thank you. I think the 48 Hours program was the most frightening television program I've seen in a very, very, very long time, because it really could happen. It really almost did happen, and inevitably it will happen. And one big question is: Are we well? Are we prepared for it? No, of course we're not prepared for it. How can you prepare for something like that? They said it on the program. What are you going to do? Throw a big net over the United States? You can't do that. We are as subject to disease. We can protect against missiles, but not disease. Hi there, on the toll-free line, you're on the air.
 
 [01:20:07] Caller 14:  
-Hi, Art KOH in Reno.
+Hi, Art. KOH in Reno.
 
 [01:20:08] Art Bell:  
 Yes, sir.

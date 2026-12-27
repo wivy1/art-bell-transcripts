@@ -1927,7 +1927,7 @@ You said that NASA was withholding Mars pictures and changing images. Richard Ho
 I've considered the possibility that technical advancement was being suppressed, and indeed, there are many science fiction stories that cover the same thing. Many of Larry Niven's stories have a United Nations agency that suppresses advanced technology to keep peace all over the world. In the real world, the same sort of thing is possible, although it would be very difficult because in many cases, researchers all over are working in parallel and don't even know it. Many of the great inventions are arrived at simultaneously by many people, so suppressing new developments would be difficult. It could be done, sure. I don't know if there's any credible evidence that it is being done, but it is a potential possibility.
 
 [02:48:15] Art Bell:  
-All right, first-time caller line, you are on the air. With Sir Charles. Good morning.
+All right, first-time caller line, you are on the air with Sir Charles. Good morning.
 
 [02:48:19] Caller 18 (Sean):  
 Good morning. Hi, this is Sean

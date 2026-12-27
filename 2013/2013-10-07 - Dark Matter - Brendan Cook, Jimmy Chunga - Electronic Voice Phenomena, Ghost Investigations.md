@@ -3055,7 +3055,7 @@ Hello.
 Hello. Yes.
 
 [03:18:04] Caller 12:  
-Hi. Art Roswell.
+Hi, Art. Roswell.
 
 [03:18:07] Art Bell:  
 Yes.

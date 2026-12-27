@@ -2257,7 +2257,7 @@ So I was very careful in locating it, just a little bit out of the actual site w
 Good, because you know what you're saying is the absolute truth. Dark Matter. You're on the air with Dr. Reed.
 
 [02:56:53] Caller 7:  
-Hello. Art Roswell. Roswell. Thank you for taking my call.
+Hello, Art. Roswell. Roswell. Thank you for taking my call.
 
 [02:56:56] Art Bell:  
 Thank you. Thank you.

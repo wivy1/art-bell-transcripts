@@ -1379,7 +1379,7 @@ All right, sir. Thank you. I yes, I suppose I can tell this story now. I used to
 Good morning, everybody. This is a Friday night, Saturday morning version, or if you're listening to the repeat, the Sunday night, Monday morning, one way or the other. Anyway, we're here from the National Werewolf Society. That's right, the Werewolf Society. I just got a fax. And I wonder what it'll say. "Dear Art, we're tired of you, goofy humans, and we're declaring war against you, jerks. Art, please don't be offended. We consider you to be a useful tool for opening human minds to the possibility of other realities. However, we are now initiating our first wave of human consumption in the state of Oregon, as of this morning." Oh no! Why would you want to start eating Oregonians? They are particularly a tough breed, and oh well. West of the Rockies, you're on the air. Hello.
 
 [01:43:57] Caller 24:  
-Hello, Art Bell from Yakima, Washington.
+Hello, Art Bell, from Yakima, Washington.
 
 [01:43:59] Art Bell:  
 Well, good.

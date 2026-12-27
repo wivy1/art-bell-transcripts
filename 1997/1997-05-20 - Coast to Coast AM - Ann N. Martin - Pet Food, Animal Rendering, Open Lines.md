@@ -1296,7 +1296,7 @@ Not one state prohibits the use of rendered companion animals in pet food.
 God. West of the Rockies, you're on the air with Ann Martin. Hello.
 
 [01:15:02] Caller 9 (Charlotte):  
-Greetings, Art Bell from Charlotte in Seattle.
+Greetings, Art Bell, from Charlotte in Seattle.
 
 [01:15:06] Art Bell:  
 Hi, Charlotte.

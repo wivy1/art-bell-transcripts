@@ -1075,7 +1075,7 @@ Hello. Hello.
 Hi.
 
 [02:31:10] Caller 7:  
-Hi, Art Roswell.
+Hi, Art. Roswell.
 
 [02:31:12] Art Bell:  
 Thank you.
@@ -1117,7 +1117,7 @@ This is Derek in Arizona.
 Hey, Derek.
 
 [02:32:43] Caller 8 (Derek):  
-Hi, Art Roswell. I hope you're not tired of hearing it.
+Hi, Art. Roswell. I hope you're not tired of hearing it.
 
 [02:32:47] Art Bell:  
 No, no, it's just a shortened way to say welcome back and all that without saying it.

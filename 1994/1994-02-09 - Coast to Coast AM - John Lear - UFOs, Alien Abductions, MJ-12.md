@@ -634,10 +634,10 @@ Well, my original advice was run like hell, but like Whitley Strieber said when 
 Run away! Run where? Exactly right, John. Let's take a couple of calls. Intersperse all this with some telephone calls. Here we go. Good morning on our east of the Rockies line. You're on the air. Where are you calling from, please?
 
 [01:02:59] Caller 1:  
-Edmonton, Alberta CJCA country
+Edmonton, Alberta. CJCA country.
 
 [01:03:01] Art Bell:  
-Edmonton Alberta yes, sir.
+Edmonton, Alberta. Yes, sir.
 
 [01:03:03] Caller 1:  
 Okay, I've been very interested in this for many years because the performance the capability of some of these things seems to have been captured on film and reported by very credible credible eyewitnesses. It defies almost any explanation to apply terms like anti-gravity or antimatter conversion to these things because we know about those things how these things move we don't know.

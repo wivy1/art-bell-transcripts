@@ -722,7 +722,7 @@ Right now.
 Yes. In what city?
 
 [00:39:21] Caller 10:  
-Oh, Las Vegas. Nevada.
+Oh, Las Vegas, Nevada.
 
 [00:39:23] Art Bell:  
 Okay. Okay.

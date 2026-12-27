@@ -1199,7 +1199,7 @@ I think I've already done that, Art.
 Very little time here before the top of the hour. West of the Rockies you're on the air with Major Ed Dames.
 
 [03:56:51] Caller 8 (Jim):  
-Hi, how are you doing. This is Jim from Phoenix. First of all I'd like to say, Art, I love your show, I've been listening to you for over five years. I love your show and I've read your books.
+Hi, how are you doing? This is Jim from Phoenix. First of all I'd like to say, Art, I love your show, I've been listening to you for over five years. I love your show and I've read your books.
 
 [03:57:17] Art Bell:  
 Well, thank you.
