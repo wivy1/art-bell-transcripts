@@ -2952,16 +2952,22 @@ Well, what is it? What is it about this that makes you hesitant to discuss it ah
 Well, I just looked at the other sixteen in my head and said, which one of these can I say that's safe? And this was the one I could say that was safe.
 
 [02:15:25] Art Bell:  
-Why? Why are the others not safe to say? Is it because?
+Why? Why are the others not safe to say? Is it because-
 
 [02:15:29] Ron Fink:  
-Is because I believe
+It is because I believe that-
 
 [02:15:30] Art Bell:  
-That your competitors might get this.
+You might- your competitors might get this?
 
 [02:15:32] Ron Fink:  
-Well, I just believe that most people have their own concepts about what it would take for sentience to occur. Yes. Or maybe they believe that sentience is not possible in a machine. And for now, I think I would just as soon leave it that way.
+Well, I just believe that most people have their own concepts about what it would take for sentience to occur.
+
+[02:15:40] Art Bell:  
+Yes.
+
+[02:15:40] Ron Fink:  
+Or maybe they believe that sentience is not possible in a machine. And for now, I think I would just as soon leave it that way.
 
 [02:15:49] Art Bell:  
 I think it is possible. What about you?

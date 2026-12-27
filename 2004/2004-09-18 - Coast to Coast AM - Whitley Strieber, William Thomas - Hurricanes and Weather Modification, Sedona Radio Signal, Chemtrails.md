@@ -1651,13 +1651,13 @@ Well, the reason I say this is because every time I've noticed a hurricane appro
 Okay, well, listen, I appreciate your call, but I don't know that you can say that we know that HAARP will create a high pressure system or is capable of any such thing. But they're thinking about it. That's clear. I mean, affecting the weather in some way.
 
 [02:40:02] William Thomas:  
-Art, we can say this. If I may jump in here, we do know that HAARP can move the jet stream around. And again, my friend Bob Fitrakis, the reporter for Columbus Alive, has looked into this, and he does maintain that they can move high pressure systems out of Canada. I was thrown because the gentleman said create, but if you're going to say move around by steering the jet stream, the answer is a big perhaps. Looks like they a big
+Art, we can say this. If I may jump in here, we do know that HAARP can move the jet stream around. And again, my friend Bob Fitrakis, the reporter for Columbus Alive, has looked into this, and he does maintain that they can move high pressure systems out of Canada. I was thrown because the gentleman said create, but if you're going to say move around by steering the jet stream, the answer is a big perhaps. Looks like they can.
 
 [02:40:27] Art Bell:  
-Perhaps
+A big perhaps?
 
 [02:40:28] William Thomas:  
-A big. They can move the jet stream.
+A big per- They can move the jet stream. That's a yes.
 
 [02:40:30] Art Bell:  
 Have they documented the fact that they've moved the jet stream? If so, that's something I hadn't heard, and that's a big one.

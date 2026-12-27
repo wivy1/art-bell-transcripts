@@ -921,10 +921,10 @@ Two would be, drugs are not the problem in this country. They are the symptom of
 Okay. What is the problem?
 
 [00:43:29] Caller 10:  
-What
+Um-
 
 [00:43:30] Art Bell:  
-Do you think? If drugs are a symptom, in other words, people are taking them
+What do you think? If drugs are a symptom, in other words, people are taking them
 
 [00:43:33] Caller 10:  
 To escape,

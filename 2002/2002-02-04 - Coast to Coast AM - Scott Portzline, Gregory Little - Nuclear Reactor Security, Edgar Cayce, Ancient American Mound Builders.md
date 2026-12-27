@@ -332,10 +332,16 @@ They basically extend from the entire East Coast all the way to roughly Texas, s
 So whatever it was, it was almost universal across.
 
 [00:23:00] Gregory Little:  
-It was universal. In fact, the mounds. The more incredible part of the mounds are the earthworks. The earthworks here in America are more incredible than the ancient earthworks or ancient buildings erected anywhere in the world. They're larger. There are more of them, and they're complex. What
+It was universal. In fact, the mounds. The more incredible part of the mounds are the earthworks. The earthworks here in America are more incredible than the ancient earthworks or ancient buildings erected anywhere in the world. They're larger. There are more of them.
+
+[00:23:17] Art Bell:  
+What do you mean-
+
+[00:23:17] Gregory Little:  
+And they're complex.
 
 [00:23:18] Art Bell:  
-Do you mean, earthworks?
+What do you mean, earthworks?
 
 [00:23:19] Gregory Little:  
 Okay, if you take Stonehenge, most people are familiar with Stonehenge.
@@ -344,7 +350,13 @@ Okay, if you take Stonehenge, most people are familiar with Stonehenge.
 Of course.
 
 [00:23:23] Gregory Little:  
-Let's say you take something like Stonehenge, and instead of using stone, you heap up earth. Yes. And so you make round circles of earth where the walls are maybe up to 33 feet tall, and you make octagons, connect them to circles, and then have a parallel wall, two different walls that are parallel with each other, running 56 miles to another circle and octagon. That's actually in Ohio, and a lot of it still remains today.
+Let's say you take something like Stonehenge, and instead of using stone, you heap up earth.
+
+[00:23:30] Art Bell:  
+Yes.
+
+[00:23:30] Gregory Little:  
+And so you make round circles of earth where the walls are maybe up to 33 feet tall, and you make octagons, connect them to circles, and then have a parallel wall, two different walls that are parallel with each other, running 56 miles to another circle and octagon. That's actually in Ohio, and a lot of it still remains today.
 
 [00:23:52] Art Bell:  
 And then what were these things, and what were they supposed to represent or do?

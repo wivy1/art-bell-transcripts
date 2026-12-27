@@ -1673,16 +1673,16 @@ Oh man, all right. Well, thank you very much.
 All right.
 
 [01:49:04] Pamela Stonebrooke:  
-And remember, it's our prejudice that has demonized the very presence of reptilians.
+And remember, it's our prejudice that has demonized the very presence of reptilians. We've done it throughout history.
 
 [01:49:10] Art Bell:  
-Interesting. You should say demon on part of the born agains. I've got to ask you know, because they will, I guarantee, someone on one of these lines is going to come at you like this. Do you realize
+Interesting. You should say demon on part of the born agains. I've got to ask you know, because they will, I guarantee, someone on one of these lines is going to come at you like this. Do you realize-
 
 [01:49:20] Pamela Stonebrooke:  
-That I got the most threats from?
+Well, they're the ones that I got the most threats from, to tell you-
 
 [01:49:21] Art Bell:  
-Today. Don't you? Do you realize that you had sex with a demon?
+Yep, I'm sure. Do you realize that you had sex with a demon?
 
 [01:49:26] Pamela Stonebrooke:  
 Well, that's what I got a lot. And again, I believe that again it's a prejudice because I, you know, I don't believe in the devil or in Satan. I think Satanists are just bad Catholics, you know. And you know, I believe in the good and the evil in men's heart.
@@ -1691,7 +1691,13 @@ Well, that's what I got a lot. And again, I believe that again it's a prejudice 
 Right. This is a Jacor test. Wildcard line, you're on the air with Pamela. Hello.
 
 [01:49:50] Caller 2 (Jim):  
-Hello. Hello. Oh wow, this is me.
+Hello.
+
+[01:49:52] Art Bell:  
+Hello.
+
+[01:49:52] Caller 2 (Jim):  
+Oh wow, this is me, huh?
 
 [01:49:53] Art Bell:  
 Only you know that for sure, maybe your hairdresser.
@@ -2831,19 +2837,22 @@ Only the only graphic details are the things that I talked about. Yeah.
 Okay.
 
 [02:28:26] Caller 13:  
-Because this night I saw on my rounds because I'm a security guard at this one place. Somebody was watching a video. Either I don't know if it was a tape, but it was on you know the TV screen, a large TV screen. He got really paranoid when I walked in on him. And it was of a female, dark-haired female, with a reptilian who was green. Now this was
+Because this night I saw on my rounds because I'm a security guard at this one place. Somebody was watching a video. Either I don't know if it was a tape, but it was on you know the TV screen, a large TV screen. He got really paranoid when I walked in on him. And it was of a female, dark-haired female, with a reptilian who was green.
+
+[02:28:49] Art Bell:  
+Oh, man.
 
 [02:28:50] Pamela Stonebrooke:  
-A film that a friend of yours had?
+Now this was a film that a friend of yours had?
 
 [02:28:53] Caller 13:  
 No, I. As I said, I'm a security guard. I'm checking doors. Opening this door and there's a guy sitting there with a remote control in his hand. He saw me and freaked.
 
 [02:29:03] Art Bell:  
-And he was watching a
+And he was watching a video of a-
 
 [02:29:04] Caller 13:  
-Video of. I looked at the TV screen that he was watching, and there's a woman laying on the bed who had dark hair, a dark kind of like a.
+And I looked at the TV screen that he was watching, and there's a woman laying on the bed who had dark hair, a dark kind of like a.
 
 [02:29:15] Art Bell:  
 Okay, well that's not Pamela.

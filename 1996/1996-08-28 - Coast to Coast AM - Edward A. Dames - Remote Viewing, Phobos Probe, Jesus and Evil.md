@@ -398,13 +398,19 @@ Nope, that is one of the restrictions that we have. It's a right brain process, 
 Right?
 
 [00:35:40] Edward A. Dames:  
-We what we can do is acquire that as a target, and we can detail out, we can sketch out all of the topics and subjects that is appertains to that particular document, the people that are associated with it, any facilities, but we can't read it, nor can we understand speech? We can pull out all the ideas about what a person is talking about, but we cannot not replicate the speech,
+We what we can do is acquire that as a target, and we can detail out, we can sketch out all of the topics and subjects that is appertains to that particular document, the people that are associated with it, any facilities, but we can't read it, nor can we understand speech? We can pull out all the ideas about what a person is talking about, but we cannot-
+
+[00:36:06] Art Bell:  
+Not-
+
+[00:36:06] Edward A. Dames:  
+replicate the speech.
 
 [00:36:07] Art Bell:  
-Not specific speech. In other words, what about senses, taste, smell? All
+Not specific speech. In other words, what about senses, taste, smell, touching?
 
 [00:36:15] Edward A. Dames:  
-Those things are primal. Yes, those are our trainees are taught to do that in day two of our training course. Smells, taste, sounds, temperatures, colors, all all of the senses plus some other senses that we teach. The ability to discern infrasonic and ultrasonic and magnetics are available to our remote viewers, and those bypass imagination for the most part.
+All those things are primal. Yes, those are our trainees are taught to do that in day two of our training course. Smells, taste, sounds, temperatures, colors, all all of the senses plus some other senses that we teach. The ability to discern infrasonic and ultrasonic and magnetics are available to our remote viewers, and those bypass imagination for the most part.
 
 [00:36:40] Art Bell:  
 All right, Major, hold tight, relax. We'll be right back to you. Major Ed Dames is my guest. This is CBC.

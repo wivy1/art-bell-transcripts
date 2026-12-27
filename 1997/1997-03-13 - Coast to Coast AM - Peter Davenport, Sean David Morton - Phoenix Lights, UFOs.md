@@ -151,16 +151,34 @@ Thank you. I feel blessed.
 Well, it's you're doing great work, and I said that before when I was on the show, and now that you've gone, now that you're living large, as they say, you know, greater congratulations are in order. Thank you. I was, as a matter of fact, I was just looking through back issues of the Delphi newsletter, and on February 18th of 1996, I was saying one of the predictions was that UFOs would make dazzling displays over major U.S. cities. The phenomenon that began in Mexico in July of 1991 is about to spread to El Norte in a big way. New York, Arizona, Los Angeles, Reno, Chicago, Miami, Seattle. These sightings will be filmed and picked up for the first time by the national media. So that was a prediction that was made in '96.
 
 [00:23:25] Art Bell:  
-Let me tell you a little bit about a guest I've got coming up next week from such a different direction. He was close to two popes. He's Father Malachi Martin. Oh
+Let me tell you a little bit about a guest I've got coming up next week from such a different direction. He was close to two popes. He's Father Malachi Martin.
 
 [00:23:34] Sean David Morton:  
-My God,
+Oh my God, Malachi!
 
 [00:23:34] Art Bell:  
-Malachi! Malachi, yeah. I'm gonna have Malachi on, and you know why his secretary called me earlier today? What? She said Malachi wants to comment on what's coming in the skies this spring. I said, "Oh, okay, no problem."
+Malachi, yeah.
+
+[00:23:36] Sean David Morton:  
+I knew-
+
+[00:23:36] Art Bell:  
+I'm gonna have Malachi on, and you know why his secretary called me earlier today?
+
+[00:23:41] Sean David Morton:  
+Uh, why?
+
+[00:23:41] Art Bell:  
+She said Malachi wants to comment on what's coming in the skies this spring. I said, "Oh, okay, no problem."
 
 [00:23:53] Sean David Morton:  
-Malachi. Malachi used to be a professor at the University of Santa Clara, and years ago, I actually helped edit some chapters of a book that Malachi wrote called Hostage to the Devil, which was a fascinating book on demonic possession and exorcism. And as a matter of fact, Malachi has a new book out which is brilliant that I recommend to all your listeners. It's called Windswept House.
+Malachi-
+
+[00:23:53] Art Bell:  
+Go ahead.
+
+[00:23:53] Sean David Morton:  
+Malachi used to be a professor at the University of Santa Clara, and years ago, I actually helped edit some chapters of a book that Malachi wrote called Hostage to the Devil, which was a fascinating book on demonic possession and exorcism. And as a matter of fact, Malachi has a new book out which is brilliant that I recommend to all your listeners. It's called Windswept House.
 
 [00:24:15] Art Bell:  
 That's correct.

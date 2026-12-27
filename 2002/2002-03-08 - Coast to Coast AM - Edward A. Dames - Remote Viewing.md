@@ -937,22 +937,28 @@ Yes.
 But there have been times where it has caused tremendous amounts of has a tremendous effect on Earth.
 
 [01:16:14] Art Bell:  
-And this city
+And this next-
 
 [01:16:15] Edward A. Dames:  
-Off the coast of Cuba.
+The city off the coast of Cuba.
 
 [01:16:16] Art Bell:  
 This next pass is going to be one of those times.
 
 [01:16:19] Edward A. Dames:  
-This next pass will be one of those times, and that's why biblical prophets 2,500 years ago nominally could see this thing happening. It's such a big event, and mind you're
+This next pass will be one of those times, and that's why biblical prophets 2,500 years ago nominally could see this thing happening. It's such a big event, and mind is outside of time.
 
 [01:16:30] Art Bell:  
-Saying you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
+And you're saying, you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
 
 [01:16:41] Edward A. Dames:  
-That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if you will, passing in the inner solar system, caused the Earth to not just precess but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
+That's correct. That's what we're saying.
+
+[01:16:44] Art Bell:  
+Oh.
+
+[01:16:44] Edward A. Dames:  
+That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if you will, passing in the inner solar system, caused the Earth to not just precess but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
 
 [01:17:13] Art Bell:  
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?

@@ -524,13 +524,13 @@ Hello from Kennewick, Washington.
 Kennewick, yes, sir.
 
 [00:30:17] Caller 7:  
-Why? Sure, certainly a weird world we live in, isn't it?
+Yeah. Why? Sure, certainly a weird world we live in, isn't it?
 
 [00:30:20] Art Bell:  
-And getting stranger by the day. Just
+And getting stranger by the day.
 
 [00:30:23] Caller 7:  
-Give it a chance. Sure enjoyed the Willie Nelson program.
+Just give it a chance. Sure enjoyed the Willie Nelson program.
 
 [00:30:28] Art Bell:  
 That was fun.

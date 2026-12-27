@@ -38,16 +38,22 @@ Oh, well, okay. Let me tell you the story properly. This bug is number one. Not 
 Well, did you ever hear of Osage oranges?
 
 [00:25:24] Art Bell:  
-Osage. Osage oranges.
+Osage-
+
+[00:25:26] Caller 1:  
+Osage.
+
+[00:25:26] Art Bell:  
+oranges.
 
 [00:25:27] Caller 1:  
 Yeah.
 
 [00:25:27] Art Bell:  
-They're like
+They're like-
 
 [00:25:28] Caller 1:  
-They're. You don't eat them.
+They're- You don't eat them.
 
 [00:25:30] Art Bell:  
 What do you do with them?
@@ -56,10 +62,10 @@ What do you do with them?
 Well, you have to pick them. They don't. You can't use the ones that fall on the ground from the tree. You have to pick them.
 
 [00:25:40] Art Bell:  
-Yes, and
+Yes, and then?
 
 [00:25:41] Caller 1:  
-Then. And you cure them for a week or two.
+And you cure them for a week or two.
 
 [00:25:43] Art Bell:  
 Yes.

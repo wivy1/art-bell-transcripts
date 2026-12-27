@@ -977,10 +977,10 @@ Something that would threaten the oil companies. Would that be national security
 I wouldn't surprise me if it was. Wouldn't surprise me if it was. We live and breathe oil in this country. It's in our blood.
 
 [01:10:09] Art Bell:  
-Oil in our blood. Yes, I suppose. All right, let's turn our attention for a minute to things that we know are out there. I have other energy sources where I live here. I have wind energy, and I have solar energy, and at
+Oil in our blood. Yes, I suppose. All right, let's turn our attention for a minute to things that we know are out there. I have other energy sources where I live here. I have wind energy, and I have solar energy, and-
 
 [01:10:31] Mark McLaughlin:  
-Your house, you mean?
+At your house, you mean?
 
 [01:10:32] Art Bell:  
 I have so much of it that I can power my entire house with it.
@@ -1001,10 +1001,10 @@ Yeah, I know. That's a, but it's a lot of money.
 Yeah, I know.
 
 [01:10:42] Art Bell:  
-Expensive
+And-
 
 [01:10:42] Mark McLaughlin:  
-To get in.
+Expensive to get in.
 
 [01:10:43] Art Bell:  
 Yeah, and so these two technologies, where do we stand with wind, and where do we stand with solar? The cost of solar panels and the cost of manufacturing solar panels. By the way, manufacturing them would be a monstrous job that would require a lot of fossil fuels. So, so how about what we do have now, wind and solar? What do you say?

@@ -1468,10 +1468,10 @@ Right. What, assuming that they had the financial means and it sounded like they
 That's a good point you brought up. We felt it would be at that point an easy move. Other circumstances happened, however, in Europe at that time. It was over there for two years. Now in one of those years, the German groups were working with the lawyers to get the lab over there, and all other stuff is going on. And actually, they sent representatives from Switzerland over there to talk to these people to release the goods. So by that time, things shifted, and I got kind of burned out on all of this stuff. Because
 
 [01:10:49] Art Bell:  
-Yeah, it sounds like you went through a lot, all right. Oh
+Yeah, it sounds like you went through a lot, all right.
 
 [01:10:51] John Hutchison:  
-My God!
+Oh my God!
 
 [01:10:51] Art Bell:  
 And then you're thinking you're going to come back to Canada, and they're going to arrest you and throw you in jail.
