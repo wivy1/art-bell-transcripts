@@ -1855,7 +1855,13 @@ For a period of about five years.
 Yes.
 
 [02:22:00] Robert Zimmerman:  
-And there have been other volcanoes that have done similar effects. The issue here, though, is once again, I don't know what papers the caller is reading. I'm looking right now at that same National Academy report. The great uncertainty about human forcing factors presents a severe handicap both for the interpretation of past climate change and for the future assessments of climate change. They, it's not a known issue right now. That's all I've been saying. That there are a lot of unknowns, and it's. I think it's a real mistake to come to a firm conclusion before you really have all the facts.
+And there have been other volcanoes that have done similar effects. The issue here, though, is once again, I don't know what papers the caller is reading. I'm looking right now at that same National Academy report. The great uncertainty about human forcing factors presents a severe handicap both for the interpretation of past climate change and for the future assessments of climate change. They, it's not a known issue right now. That's all I've been saying. That there are a lot of unknowns.
+
+[02:22:37] Art Bell:  
+Mm.
+
+[02:22:37] Robert Zimmerman:  
+And it's- I think it's a real mistake to come to a firm conclusion before you really have all the facts.
 
 [02:22:43] Art Bell:  
 Have you ever been in Bangkok?
@@ -1864,7 +1870,25 @@ Have you ever been in Bangkok?
 No, I haven't actually.
 
 [02:22:46] Art Bell:  
-No, it's a wonderful city. I've been to Russia and it's amazing when you go to Bangkok. I think it's about sixty-four or five percent of the traffic police in Bangkok have lung disease, and when you actually walk in Bangkok on most days, and you inhale, it hurts your lungs.
+No, it's a wonderful city, but-
+
+[02:22:47] Robert Zimmerman:  
+I've been to Russia and-
+
+[02:22:48] Art Bell:  
+It's amazing when you go to Bangkok. I think it's about sixty-four or five percent of the traffic police in Bangkok have lung disease.
+
+[02:22:56] Robert Zimmerman:  
+Mm.
+
+[02:22:56] Art Bell:  
+And when you actually walk in Bangkok on most days, and you inhale, it hurts your lungs.
+
+[02:23:05] Robert Zimmerman:  
+Mm.
+
+[02:23:05] Art Bell:  
+Hmm?
 
 [02:23:06] Robert Zimmerman:  
 That's from the vehicles, I'm sure.
@@ -1879,13 +1903,25 @@ Yeah.
 Yes, and no question about it.
 
 [02:23:11] Robert Zimmerman:  
-I mean, you know, it. One of the signs. One of the things I'm hopeful is that for example, L.A., the L.A. Basin, you have to clean up the city.
+I mean, you know, it. One of the signs. One of the things I'm hopeful is that for example, L.A., the L.A. Basin used to be a lot worse-
 
 [02:23:19] Art Bell:  
-Has cleaned up to some degree today.
+Has cleaned up to some degree.
 
 [02:23:20] Robert Zimmerman:  
-Yes, you're right. It's cleaned up to some degree. We've adapted. We've improved our technology.
+Is today.
+
+[02:23:20] Art Bell:  
+Yes, you're right. It's cleaned up to some degree.
+
+[02:23:22] Robert Zimmerman:  
+And we have adapted.
+
+[02:23:23] Art Bell:  
+But it's just-
+
+[02:23:23] Robert Zimmerman:  
+You know, we've improved our technology.
 
 [02:23:25] Art Bell:  
 The problem here is that these scientists keep saying, even if we were to stop all emissions tomorrow, the future is already absolutely in concrete.
