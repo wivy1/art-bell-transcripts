@@ -301,7 +301,7 @@ I think that's probably something they should look into.
 You feel sorry for Dan on his way to the pokey?
 
 [00:32:17] Caller 5 (Dale):  
-Not a bit. Not a bit. You know, quite some time ago, I did a little stint for some drunk driving, and I believe me, I paid for my incarceration.
+Not a bit. Not a bit. You know, quite some time ago, I did a little stint for some drunk driving, and I, believe me, I paid for my incarceration.
 
 [00:32:26] Art Bell:  
 What did it cost you?

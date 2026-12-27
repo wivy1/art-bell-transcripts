@@ -1720,7 +1720,7 @@ Kind of like the place Sarah described.
 Yeah, I mean, I was utterly so aware of everything, but also aware that I kind of panicked because I, you know, I felt like okay, I'm in trouble here. Something's not right. And then I felt this incredible feeling of velocity, like I was, you know, traveling through some kind of tunnel at a very high speed, which you know was very scary. But it ended with a crushing sensation. I feel like I was being squeezed into my body. I laid there for you know quite a few minutes, and eventually I like moved a finger, you know, to make sure that I was, know back where I should be, and as I was regaining consciousness, or as I was getting my bearings, I got up and you know the bed was all wet and everything. I got up and said, "What the heck happened?" And it's what she describes sounded a lot like what happened to me without the without seeing anything. I didn't see anything, but yet I could feel everything. It was just complete utter darkness. It's really hard to describe to put in words.
 
 [01:53:01] Art Bell:  
-Well, I know that I know it's hard to describe. It is hard to put in words. I believe me, I understand that.
+Well, I know that I know it's hard to describe. It is hard to put in words. I, believe me, I understand that.
 
 [01:53:08] Jeffrey Long:  
 You know, Art, a real classic word used to describe these experiences and is ineffable, and the word means you simply can't put the experience in words, and that's so typical of what the barriers are of people trying to describe the rather profound experiences they've been through.

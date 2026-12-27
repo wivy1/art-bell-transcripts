@@ -1366,7 +1366,7 @@ Let me tell you a very interesting story and see if this resonates, good word, w
 In fact, near Rachel?
 
 [00:56:19] Art Bell:  
-Yeah, that's right. In fact, he works there, and I will not identify him behind it. This friend of mine built a porch. He's got a mobile home on the other side of the valley. He built a porch, and he sunk two by fours or better into the ground, you know, to support the porch, right? And he began to hear these and feel these strange vibrations at night, so strong, so strong that believe me, it killed him to do it. He ended up tearing the porch down to stop the vibrations because he couldn't sleep at night.
+Yeah, that's right. In fact, he works there, and I will not identify him behind it. This friend of mine built a porch. He's got a mobile home on the other side of the valley. He built a porch, and he sunk two by fours or better into the ground, you know, to support the porch, right? And he began to hear these and feel these strange vibrations at night, so strong, so strong that, believe me, it killed him to do it. He ended up tearing the porch down to stop the vibrations because he couldn't sleep at night.
 
 [00:56:56] Caller 9:  
 No kidding.

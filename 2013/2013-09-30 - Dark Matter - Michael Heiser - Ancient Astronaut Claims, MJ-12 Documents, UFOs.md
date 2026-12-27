@@ -371,7 +371,7 @@ Right, right. Well, I interviewed him.
 He created a narrative.
 
 [01:16:50] Art Bell:  
-I interviewed him many times, and he believe me, was very, very married to it. There's no question about it.
+I interviewed him many times, and he, believe me, was very, very married to it. There's no question about it.
 
 [01:16:57] Michael Heiser:  
 Oh, I know. He was absolutely committed to it.

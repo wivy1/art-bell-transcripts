@@ -1598,7 +1598,7 @@ Well, a lot of people, Bob, think that. I mean, when they have these reality TV 
 But I hate being on TV. I hate doing interviews, and I don't do lectures and all that. How could that possibly be my motivation?
 
 [01:53:42] Art Bell:  
-Yeah, that's right. Well, I believe me, I do understand. Do you have any knowledge? Diane up in Washington wants to know. I get a computer message every now and then, a lot of them actually. Do you have any knowledge? It's a good question. Of any agreement between any group of aliens and humans, or the U.S. government? Do you believe that to be true, or know it to be true that there is some understanding?
+Yeah, that's right. Well, I, believe me, I do understand. Do you have any knowledge? Diane up in Washington wants to know. I get a computer message every now and then, a lot of them actually. Do you have any knowledge? It's a good question. Of any agreement between any group of aliens and humans, or the U.S. government? Do you believe that to be true, or know it to be true that there is some understanding?
 
 [01:54:07] Bob Lazar:  
 I've heard rumors of that from various sources, but you know, I don't have any firsthand knowledge of an actual agreement that was cut between anybody.

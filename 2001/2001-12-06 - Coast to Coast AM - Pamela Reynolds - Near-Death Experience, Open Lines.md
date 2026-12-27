@@ -2240,7 +2240,7 @@ Yes.
 Now, is this something you can turn off?
 
 [01:41:38] Pamela Reynolds:  
-No. If I could believe me, I would. See, I believe the energy is a lot like electricity; it'll light the house up or burn it down. Now, not being an electrician, I don't play with that. But when the lights go on, I can't help but see.
+No. If I could, believe me, I would. See, I believe the energy is a lot like electricity; it'll light the house up or burn it down. Now, not being an electrician, I don't play with that. But when the lights go on, I can't help but see.
 
 [01:41:57] Art Bell:  
 Right.

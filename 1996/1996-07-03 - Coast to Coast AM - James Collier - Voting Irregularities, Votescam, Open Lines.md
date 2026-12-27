@@ -2002,7 +2002,7 @@ Computers there.
 However, yeah, right. However, we take them over then, and then they throw them in the computer, and who knows what happens.
 
 [01:31:53] James Collier:  
-Right. And I believe me, I know Jane Carroll real well, and she knows what I think of her, and I don't have to say more to all you people reading between the lines.
+Right. And I, believe me, I know Jane Carroll real well, and she knows what I think of her, and I don't have to say more to all you people reading between the lines.
 
 [01:32:01] Caller 14:  
 Right.

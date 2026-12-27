@@ -1108,7 +1108,7 @@ Sure.
 I wonder if maybe with all the conductivity you have with your towers, if you're picking up just static electricity and causing that arc. And I'll take my answer off the phone.
 
 [02:27:44] Art Bell:  
-Okay. If that were the case, and I believe me, I considered it. The towers, of course, are or the antenna-I guess I should say-is insulated in every case from the towers. It would have to be to function as it does. If that were the case, if it was simple static electric buildup, then you wouldn't notice. There wouldn't be a steady. You can sit there with the switch and go ch ch ch ch just that quickly, and you get the same size giant spark every time. So if it was static electricity, you'd have a buildup, and then you'd have a discharge in a period of time before it would build up again. There is no period of time before it builds up. So no, it's something else.
+Okay. If that were the case, and I, believe me, I considered it. The towers, of course, are or the antenna-I guess I should say-is insulated in every case from the towers. It would have to be to function as it does. If that were the case, if it was simple static electric buildup, then you wouldn't notice. There wouldn't be a steady. You can sit there with the switch and go ch ch ch ch just that quickly, and you get the same size giant spark every time. So if it was static electricity, you'd have a buildup, and then you'd have a discharge in a period of time before it would build up again. There is no period of time before it builds up. So no, it's something else.
 
 [02:28:27] Robert Koontz:  
 Not only that, Art. Static charges tend to not allow for much current flow. It sounds like you were getting pretty good spark there.

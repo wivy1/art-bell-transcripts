@@ -237,7 +237,7 @@ Right, but what I'm saying is that people feel that the so-called big one. You k
 That's right. Well, actually, I think they narrowed down to the next 30 years. Could be tomorrow or within the next 30 years, but science is out there also warning right now of a big earthquake? So you're right. You're running against the trend, but that's fine. I hope you're right.
 
 [00:26:20] Bruce Goldberg:  
-You know, the point is that is not to be scared by. This is what you call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I believe me, I'm the last person in the world to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
+You know, the point is that is not to be scared by. This is what you call playing defense. And see, my point here as a therapist is empowerment. Number one, I'm not saying. I, believe me, I'm the last person in the world to do things of complete folly. I didn't move from the east coast to the west coast because I wanted to be in the middle of the Pacific Ocean on a dinghy. You know.
 
 [00:26:39] Art Bell:  
 Well, maybe this is why somebody accosted Dan Rather and demanded to know the frequency. I don't know. But
@@ -321,7 +321,7 @@ Now the question is, again, did he tell his wife about the thing? As a matter of
 I'm sure.
 
 [00:34:35] Bruce Goldberg:  
-She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
+She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that, believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
 
 [00:35:02] Art Bell:  
 I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not. Allowed her to go out on any of those nights and had changed it.

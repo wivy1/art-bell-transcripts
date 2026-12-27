@@ -372,7 +372,7 @@ Really? I didn't think it was that much. I I didn't. Well, of course, I was flip
 [00:31:54] Art Bell:  
 Do you know his name is?
 
-Unless you've got some sort of Canadian version of David Blaine, that believe me, that's an incredible story, and you encountered a time traveler, and that's one of the most interesting subjects in my life. So I want that tape pronto. Okay. Okay.
+Unless you've got some sort of Canadian version of David Blaine, that, believe me, that's an incredible story, and you encountered a time traveler, and that's one of the most interesting subjects in my life. So I want that tape pronto. Okay. Okay.
 
 [00:32:09] Caller 1 (Teresa):  
 I have no problem with that.

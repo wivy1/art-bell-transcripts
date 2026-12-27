@@ -2411,7 +2411,7 @@ Yeah, a little bit.
 Okay, so we had two cats and two dogs. They wouldn't go upstairs. So the priest came. He came in the house. He went upstairs. He started sweating real bad. He started becoming real ill. He said, and so he blessed the house as good as he could. He said he had to leave anyway. He had to serve mass later that afternoon, and he fainted at mass, and he became real ill for about two or three weeks. And then when we'd go to mass, he wouldn't talk to us. And so finally, we started blessing the house ourselves, and I believe that we finally sent the old woman to the light, and her grave settled. I've heard we had heard that when there's still a mound over the grave and it hasn't settled, that means the spirit's earthbound. We don't know if that's true or not, but anyway, the grave settled because we found her grave, and there was a baby that would cry, and it was just okay.
 
 [02:19:24] Art Bell:  
-I believe me, I've got this picture graphically. Thank you very much.
+I, believe me, I've got this picture graphically. Thank you very much.
 
 [02:19:31] Caller 17 (Cheryl):  
 You're welcome, sir.
