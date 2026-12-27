@@ -1887,10 +1887,10 @@ So let me turn my radio down. Yes, Father.
 Yes.
 
 [02:36:42] Caller 16:  
-Yeah. I was wondering if I read Revelation twelve. Would I be fairly more enlightened as to the aspect of the third secret? Would that help?
+Yeah. I was wondering if I read Revelation 12. Would I be fairly more enlightened as to the aspect of the third secret? Would that help?
 
 [02:36:53] Malachi Martin:  
-Well, Sister Lucia, who wrote down the third secret, says that the whole of the secret is contained in chapters. I think it's twelve to seventeen of the Book of Revelation.
+Well, Sister Lucia, who wrote down the third secret, says that the whole of the secret is contained in chapters. I think it's 12 to 17 of the Book of Revelation.
 
 [02:37:06] Caller 16:  
 Okay, that makes. That's starting to make absolute sense.

@@ -387,7 +387,7 @@ And Napoleon he called Napoleon Roy, Napoleon the King. It is a anagram from Nay
 Yes, indeed,
 
 [00:41:25] John Hogue:  
-And that he would break unions in '37, '41, '42, and '45. He talks about the great empire falling through an invasion through the Ardennes Forest, and it's not in code. He says the Ardennes, and the quatrain is numbered quatrain forty-five of that particular volume. In fact, it's Century V, 45.
+And that he would break unions in '37, '41, '42, and '45. He talks about the great empire falling through an invasion through the Ardennes Forest, and it's not in code. He says the Ardennes, and the quatrain is numbered quatrain 45 of that particular volume. In fact, it's Century V, 45.
 
 Now, the only major invasions that have happened through the Ardennes of where whole empires fallen was in 1940 when Hitler went through the Ardennes to defeat France and thereby, of course, defeat its empire, its holdings around the world. That's one interpretation. Of course, he did it again a few years later, where he tried the same trick for the Battle of the Bulge, which is going to be celebrating its fiftieth anniversary very soon. In this case, his Nazi empire fell. That was his last chance, last gamble. And May, that is five of 1945, is the- could be the prediction of the ending date of World War II.
 
@@ -415,10 +415,10 @@ Good morning. Welcome back, or into the program, if you are one of those just jo
 John Hogue, and we're talking about, no surprise there, prophecy, predictions, soothsayers, our past and our future, and we'll get back to him in just a moment.
 
 [00:45:00] Art Bell:  
-For many, many years now, John Hogue has been studying prophets and prophecy and soothsayers, and here he is back once again. And we were discussing quatrain Twenty, I believe.
+For many, many years now, John Hogue has been studying prophets and prophecy and soothsayers, and here he is back once again. And we were discussing quatrain 20, I believe.
 
 [00:45:11] John Hogue:  
-This is Quatrain Twenty of Century Nine, and I will read it again quickly and take it line by line. It's basically about the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number twenty, and it says, "By night he will come by the forest of Reines." Reines is- they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
+This is Quatrain 20 of Century Nine, and I will read it again quickly and take it line by line. It's basically about the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number 20, and it says, "By night he will come by the forest of Reines." Reines is- they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
 
 So the next line says, "A married couple, devious route." They changed their route from the original plan. Then he says in the next line, "Queen White Stone." Now that is an apt description in three words for Marie Antoinette. Her hair had turned white from the stresses of the revolution. She- the diamond necklace scandal attributed to her was one of the major steps towards a revolution. The White Stone, and she was dressed in white, witnesses say, as this wife disguise.
 

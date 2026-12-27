@@ -2276,7 +2276,7 @@ Give me a break. He wasn't talking about microbes-the only kind of life you can 
 Does that answer your question, caller?
 
 [02:34:42] Caller 3 (Brad):  
-Answers part of it, but not all. For instance, Richard, isn't it true that many of the equations that address this problem are available in Maxwell? I mean, like recently, I've been perusing A Treatise on Electricity and Magnetism by him, and there are well nine chapters from three to twelve that seem to cover almost everything you've covered tonight.
+Answers part of it, but not all. For instance, Richard, isn't it true that many of the equations that address this problem are available in Maxwell? I mean, like recently, I've been perusing A Treatise on Electricity and Magnetism by him, and there are well nine chapters from 3 to 12 that seem to cover almost everything you've covered tonight.
 
 [02:35:15] Richard C. Hoagland:  
 And the short answer is yes. Now, for people who are not interested in reading equations or may not understand them, Maxwell also wrote a exquisite series of hyper-dimensional poems, Art, and I'm going to call my source and put them on the web because they are crystal clear tetrahedral hyperdimensional statements in very literate and metaphorical poetry.

@@ -1925,7 +1925,7 @@ In fact, on my book, on pages 133 and 134, I reproduce the exact wording of fede
 That's a really justified wow. I didn't know that, Harry. I it's hard to imagine any provision under any conditions that would allow that sort of decision to be made by a military person. That's incredible.
 
 [02:15:47] Harry Helms:  
-It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter Five, Subchapter A, Part 501.4, and I reproduced the full text of it. It surprised me when I found it, but it is on the books and it is standing federal law.
+It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter 5, Subchapter A, Part 501.4, and I reproduced the full text of it. It surprised me when I found it, but it is on the books and it is standing federal law.
 
 [02:16:11] Art Bell:  
 Okay, first-time caller line, you're on the air with Harry Helms. Hello.

@@ -296,7 +296,7 @@ It's more of a spiritual belief than just you know a circus trick.
 Sure. No, believe me, I understand.
 
 [00:41:51] Albert Taylor:  
-Right. So I couldn't see just handing this over to some screenwriter who wasn't at least semi-experienced or had some kind of understanding of what this phenomenon was all about. So I set out to learn about screenplays, which is this crazy thing. And I met a few actors and here and there, and it's amazing how many people came out of the woodwork to help me. And next thing I knew, I was plugging through page fifty, page a hundred, and I had written this screenplay about based on my book. But what's wonderful about this particular movie? It's not going to be just a movie. It's going to be very entertaining. It's going to be funny because if you read my book, you see how you know I have a little bit of a wacky sense of humor.
+Right. So I couldn't see just handing this over to some screenwriter who wasn't at least semi-experienced or had some kind of understanding of what this phenomenon was all about. So I set out to learn about screenplays, which is this crazy thing. And I met a few actors and here and there, and it's amazing how many people came out of the woodwork to help me. And next thing I knew, I was plugging through page 50, page 100, and I had written this screenplay about based on my book. But what's wonderful about this particular movie? It's not going to be just a movie. It's going to be very entertaining. It's going to be funny because if you read my book, you see how you know I have a little bit of a wacky sense of humor.
 
 [00:42:43] Art Bell:  
 Uh huh.

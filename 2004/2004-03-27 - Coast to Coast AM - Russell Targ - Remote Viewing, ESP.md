@@ -56,7 +56,7 @@ Yes, I agree with you. It makes you wonder what the people, if the people at Thr
 I don't know, but everybody should see it. Everybody. Oh yes. So I, you know, I hope the poor lady.
 
 [00:26:25] Caller 1 (Orville):  
-Well, it is back up now because I just went and looked at page one.
+Well, it is back up now because I just went and looked at page 1.
 
 [00:26:28] Art Bell:  
 All right. Excellent.

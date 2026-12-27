@@ -2507,7 +2507,7 @@ At the University of Oregon, Eugene.
 Mm-hmm.
 
 [03:21:04] Caller 32 (John):  
-And this book is coming out by McGraw-Hill at June the fourth, and it's going to be called "God and Lucifer: Your Two Personalities." What do you think of that?
+And this book is coming out by McGraw-Hill at June the 4th, and it's going to be called "God and Lucifer: Your Two Personalities." What do you think of that?
 
 [03:21:18] Art Bell:  
 I don't know. I haven't read it.
