@@ -442,7 +442,7 @@ Well, that's well. Then then do what I do. Go on radio, not television. All righ
 That's not that's not why I called.
 
 [01:03:10] Caller 7 (Crystal):  
-My understanding is that that you you were not for this women's conference in China.
+My understanding is that that you were not for this women's conference in China.
 
 [01:03:15] Art Bell:  
 No, not only no, but hell no. China has about as much regard for women's rights.
@@ -1585,7 +1585,7 @@ Now you're going to scare people.
 I'm mostly worried about Jupiter. I'm glad to see it; it's pretty far away from Jupiter, but it's still under its influence.
 
 [01:58:59] Art Bell:  
-Yeah, that's right. All right, thank you. And it has to move through the asteroid belt, doesn't it? So there's going to be various pulls and tugs on it there as well. And you know, everybody who's anybody is saying it's going to miss Earth. What do they know? I tend to think they're probably right, and the odds of it missing are much greater than of it hitting. But I just I think the timing of it, and the size of it, and the location of it, and all of that is very fascinating. And I guess that's all I'm going to say about it right now. You you be sure and get our newsletter. You take a look at that thing. It's something against a star field. It's very impressive, and the photograph is going to come out very well. So anyway, you order get that newsletter if you don't have our newsletter yet. I can't imagine why. Wildcard line, you're on the air. Hello.
+Yeah, that's right. All right, thank you. And it has to move through the asteroid belt, doesn't it? So there's going to be various pulls and tugs on it there as well. And you know, everybody who's anybody is saying it's going to miss Earth. What do they know? I tend to think they're probably right, and the odds of it missing are much greater than of it hitting. But I just I think the timing of it, and the size of it, and the location of it, and all of that is very fascinating. And I guess that's all I'm going to say about it right now. You be sure and get our newsletter. You take a look at that thing. It's something against a star field. It's very impressive, and the photograph is going to come out very well. So anyway, you order get that newsletter if you don't have our newsletter yet. I can't imagine why. Wildcard line, you're on the air. Hello.
 
 [02:00:03] Caller 22:  
 KQMS, Redding, California.
