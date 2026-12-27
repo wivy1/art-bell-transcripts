@@ -456,7 +456,7 @@ Well, the evidence is pretty good that you can activate him or change his physio
 Right?
 
 [00:43:46] Russell Targ:  
-Thirty of them contributed picture. Well, they all contributed pictures. Thirty lucky people were in the healing group, and their pictures were sent to healers around the country, who then prayed for them or did rituals. You had American Indian healers and Catholic prayer groups and all kinds of different healers. The 30 people in the prayer, the 30 people who received the prayers, had much better responses, fewer opportunistic illnesses, fewer trips to the hospital, fewer days in the hospital.
+30 of them contributed picture. Well, they all contributed pictures. 30 lucky people were in the healing group, and their pictures were sent to healers around the country, who then prayed for them or did rituals. You had American Indian healers and Catholic prayer groups and all kinds of different healers. The 30 people in the prayer, the 30 people who received the prayers, had much better responses, fewer opportunistic illnesses, fewer trips to the hospital, fewer days in the hospital.
 
 [00:44:20] Art Bell:  
 Was it a convincing percentage?

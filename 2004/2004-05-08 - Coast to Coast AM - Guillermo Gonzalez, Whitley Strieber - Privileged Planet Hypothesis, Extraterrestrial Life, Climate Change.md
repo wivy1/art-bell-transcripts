@@ -653,25 +653,25 @@ Now, I'm not ready to say that we're alone in the entire universe. I just don't 
 A new version.
 
 [00:58:38] Guillermo Gonzalez:  
-Yes, we have twenty factors. If you remember the original version that Drake, Frank Drake, produced around 1960, had seven factors.
+Yes, we have 20 factors. If you remember the original version that Drake, Frank Drake, produced around 1960, had 7 factors.
 
 [00:58:46] Art Bell:  
-It was okay. No, I didn't know there were actually seven factors.
+It was okay. No, I didn't know there were actually 7 factors.
 
 [00:58:51] Guillermo Gonzalez:  
 Yeah.
 
 [00:58:51] Art Bell:  
-But yeah. But so you add that many more to get to how many? Twenty.
+But yeah. But so you add that many more to get to how many? 20.
 
 [00:58:56] Guillermo Gonzalez:  
-Twenty.
+20.
 
 [00:58:56] Art Bell:  
-Twenty factors, and that does what to the math?
+20 factors, and that does what to the math?
 
 [00:58:59] Guillermo Gonzalez:  
-Well, if you give a conservative 10% to each of the first thirteen, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
+Well, if you give a conservative 10% to each of the first 13, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
 
 [00:59:38] Art Bell:  
 I'm still. You went through the numbers very quickly. Yeah. What does that mean?
