@@ -503,7 +503,7 @@ Sure, look that way.
 Yeah, it does.
 
 [01:21:21] Art Bell:  
-And I must tell you that Richard C. Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS 50 video makes the 48 video look like kindergarten stuff. So I will have that to show you as well.
+And I must tell you that Richard C. Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS-50 video makes the 48 video look like kindergarten stuff. So I will have that to show you as well.
 
 [01:21:45] Stanton Friedman:  
 Okay. I think we got to go out west.

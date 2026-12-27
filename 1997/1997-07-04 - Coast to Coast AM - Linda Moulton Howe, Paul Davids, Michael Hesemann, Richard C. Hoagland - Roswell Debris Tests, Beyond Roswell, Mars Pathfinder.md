@@ -1907,7 +1907,7 @@ Yeah, Art, I'm real pleased to be able to talk to Richard and you. Very interest
 Right.
 
 [02:45:17] Caller 8:  
-Basically, yeah, he has some interesting ideas. One of the confounding thing on the so-called STS 94, which should be 84.
+Basically, yeah, he has some interesting ideas. One of the confounding thing on the so-called STS-94, which should be 84.
 
 [02:45:27] Art Bell:  
 No, that's really not true. We can explain that, Richard. Can you explain that why it's 94? There is a reason.

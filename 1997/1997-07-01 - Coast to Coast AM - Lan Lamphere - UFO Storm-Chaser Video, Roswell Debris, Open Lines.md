@@ -107,7 +107,7 @@ My name is John. I'm in Sacramento.
 Yes, John.
 
 [00:10:29] Caller 3 (John):  
-And I happen to be the original provider on the STS eighty footage. Oh? 
+And I happen to be the original provider on the STS-80 footage. Oh? 
 
 [00:10:35] Art Bell:  
 Really?
@@ -116,7 +116,7 @@ Really?
 I'm a close friend of Bill Hamilton's.
 
 [00:10:38] Art Bell:  
-Oh, really? All right, then I have a copy of the STS eighty footage. We had a report from Linda Moulton Howe. Did you hear Dreamland this last Sunday?
+Oh, really? All right, then I have a copy of the STS-80 footage. We had a report from Linda Moulton Howe. Did you hear Dreamland this last Sunday?
 
 [00:10:48] Caller 3 (John):  
 I listened to parts of it.
@@ -137,13 +137,13 @@ Yeah, well, I think what happened is Hoagland's got an original footage that inc
 Oh, you don't have it.
 
 [00:11:49] Caller 3 (John):  
-And well, I don't have all of the footage. No, I got the STS eighty on December 1st at five minutes to twelve Pacific about 25 after 12, which had been December 2nd, right? Pacific Standard Time. Oh, okay. What I sent Bill on the clip was a control track. It had the low image night camera.
+And well, I don't have all of the footage. No, I got the STS-80 on December 1st at five minutes to twelve Pacific about 25 after 12, which had been December 2nd, right? Pacific Standard Time. Oh, okay. What I sent Bill on the clip was a control track. It had the low image night camera.
 
 [00:12:13] Art Bell:  
 Yes.
 
 [00:12:14] Caller 3 (John):  
-From a previous mission day, as a control tape to show what's typical, and then I put the STS 80 December 1st footage following that after control track break to show the non typical anomalous content. But that didn't mean that I had all the footage for the whole mission, which I didn't.
+From a previous mission day, as a control tape to show what's typical, and then I put the STS-80 December 1st footage following that after control track break to show the non typical anomalous content. But that didn't mean that I had all the footage for the whole mission, which I didn't.
 
 [00:12:33] Art Bell:  
 Okay, well a remarkable event is captured on tape. I've got it.
@@ -173,7 +173,7 @@ That's correct. That's what they're saying. But they're displaying on ground con
 I don't know how we would get to ninety-four.
 
 [00:13:43] Caller 3 (John):  
-Yeah, well, they're saying ninety-four on their narrator, and they're displaying STS ninety-four on their mission display board.
+Yeah, well, they're saying ninety-four on their narrator, and they're displaying STS-94 on their mission display board.
 
 [00:13:52] Art Bell:  
 Well, maybe they launched a few things we didn't notice. Who knows?
@@ -233,7 +233,7 @@ And it's a little confusing to me because Richard's been on your program. He say
 Okay, now this must be in addition to that,
 
 [00:15:45] Caller 3 (John):  
-Yeah, because he's talking two locations. One is you know Australia, and one's the STS 80 footage that I provided was going. He's determined was going over Santiago, Chile.
+Yeah, because he's talking two locations. One is you know Australia, and one's the STS-80 footage that I provided was going. He's determined was going over Santiago, Chile.
 
 [00:15:57] Art Bell:  
 Okay, the latest now pinpointed it as, and I can't remember. He said it may have been Melbourne or Perth. I can't recall, but they did pinpoint it to an Australian city.
@@ -281,7 +281,7 @@ Well, you know, I talked with a friend of mine about this before calling you ear
 Yes.
 
 [00:19:23] Caller 3 (John):  
-Their timetables and everything else-they all have the mission nomenclature identifier and everything on it, and how they could get it up there in say 94s, and then orally announce it as STS 94, along with that other thing on the display board, is kind of a mystery to me.
+Their timetables and everything else-they all have the mission nomenclature identifier and everything on it, and how they could get it up there in say 94s, and then orally announce it as STS-94, along with that other thing on the display board, is kind of a mystery to me.
 
 [00:19:41] Art Bell:  
 Just one answer for it, sir.
