@@ -1247,7 +1247,7 @@ Yes, and yet it's just all. And then the European Space Agency. This ought to ge
 Okay, well, I'm not as sure about that, but Doctor, they did really miss '06 in terms of the U.S. East Coast. All the modeling apparently told them it was going to be a horrible year for hurricanes. Well, almost nothing touched us. On the other hand, over on the Pacific side, the typhoons were unbelievable. So, where was the modeling for all of that?
 
 [02:30:30] Orrin Pilkey:  
-Well, I think that's a really good example of where we stand in our modeling, in accurate modeling of this is a major process. The hurricanes, something we really need to know about, and we just we're not at a stage where we can predict this, and we haven't been very good in the past either. So I think, and we've learned to live with that. I think we can just kind of view the predictions about hurricanes for the next year as being something like stock market predictions, and kind of curious and maybe interesting. But we shouldn't take them much more seriously than that.
+Well, I think that's a really good example of where we stand in our modeling, in accurate modeling of a- This is a major process, the hurricanes, something we really need to know about, and we just- we're not at a stage where we can predict this, and we haven't been very good in the past either. So I think, and we've learned to live with that. I think we can just kind of view the predictions about hurricanes for the next year as being something like stock market predictions, and kind of curious and maybe interesting. But we shouldn't take them much more seriously than that.
 
 [02:31:09] Art Bell:  
 Oh boy, Bruce in Memphis, you're on with Doctor Pilkey. Good morning.

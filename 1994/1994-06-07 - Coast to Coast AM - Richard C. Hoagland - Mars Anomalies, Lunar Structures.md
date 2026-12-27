@@ -795,7 +795,19 @@ Well, no. It requires Euclidean geometry, but it's different angles. Instead of 
 
 The simplest of those forms is the tetrahedron, which is a four-sided, four-cornered pyramid made out of a series of equilateral triangles.
 
-If you take a sheet of paper, you take a pen or a pencil and a scissors and a ruler, and you draw four equilateral triangles on the piece of paper. Now, an equilateral triangle is a triangle whose sides and angles are all equal. Remember, the angles in a triangle in two dimensions have to add up to 180 degrees. Right. So, if you have a 60-degree angle and a 60-degree angle and a 60-degree angle, that satisfies the first criteria. Mm-hmm. That makes 180, and each edge will be exactly the same.
+If you take a sheet of paper, you take a pen or a pencil and a scissors and a ruler, and you draw four equilateral triangles on the piece of paper. Now, an equilateral triangle is a triangle whose sides and angles are all equal. Remember, the angles in a triangle in two dimensions have to add up to 180 degrees.
+
+[00:47:45] Art Bell:  
+Right.
+
+[00:47:46] Richard C. Hoagland:  
+So, if you have a 60-degree angle and a 60-degree angle and a 60-degree angle, that satisfies the first criteria.
+
+[00:47:53] Art Bell:  
+Mm-hmm.
+
+[00:47:54] Richard C. Hoagland:  
+That makes 180, and each edge will be exactly the same.
 
 You cut those out, and you take a piece of you take a tube of glue, or you take some masking tape or Scotch tape, and you carefully glue them or tape them together into a pyramid. And you've got one on the bottom and three on the sides, and it's got four sides and four corners, and there is a tetrahedral pyramid. You put that in a sphere, and you're off and running.
 

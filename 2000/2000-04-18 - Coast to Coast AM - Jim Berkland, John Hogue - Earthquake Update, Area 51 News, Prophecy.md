@@ -299,13 +299,25 @@ And I see from the top there was an X20 flare.
 Oh, that's a gigantic flare.
 
 [00:34:14] Jim Berkland:  
-Yeah. That occurred on the day of the full moon, and just before thousands were killed by a big quake in Ethiopia. Then next was an X15. Huh. That occurred the day before the new moon, and the day before perigee. That was a seismic window that was excellent, and then a Fiji quake hit four days later, a 6.2, not that bad. Then in another X15 was in Taiwan in 1978, and that occurred just six days after the new moon in the window. Now here's the most intriguing thing: there were two quakes that had an X. I mean, two flares of X13. Yes. Both.
+Yeah. That occurred on the day of the full moon, and just before thousands were killed by a big quake in Ethiopia. Then next was an X15.
+
+[00:34:24] Art Bell:  
+Uh-huh.
+
+[00:34:24] Jim Berkland:  
+That occurred the day before the new moon, and the day before perigee. That was a seismic window that was excellent, and then a Fiji quake hit-
+
+[00:34:34] Art Bell:  
+Fiji.
+
+[00:34:34] Jim Berkland:  
+Four days later, a 6.2, not that bad. Then in another X15 was in Taiwan in 1978, and that occurred just six days after the new moon in the window. Now here's the most intriguing thing: there were two quakes that had an X- I mean, two flares of X13s. Both of wh-
 
 [00:34:58] Art Bell:  
-Yes.
+X13s. Okay.
 
 [00:34:59] Jim Berkland:  
-One was April 24th, 1984, the day of the strongest quake in the Bay Area since 1911 until we had the World Series quake. That was the Morgan Hill quake on the same day as the largest flare, the tied for the fourth largest flare. The other one of the tie was a actually occurred on 10/19/1989. That was just two days after the Loma Prieta quake. Now the Morgan Hill quake was the largest since 1911, and the Loma Prieta quake was the largest in the Bay Area since 1906. And if I scan on down, I see number 22, an X9.0, was on 11/6/1980, which happened to be the day before the new moon, and the day before the 7.2 quake at Eureka, which was the strongest in the state.
+Yes. One was April 24th, 1984, the day of the strongest quake in the Bay Area since 1911 until we had the World Series quake. That was the Morgan Hill quake on the same day as the largest flare, the tied for the fourth largest flare. The other one of the tie was a actually occurred on 10/19/1989. That was just two days after the Loma Prieta quake. Now the Morgan Hill quake was the largest since 1911, and the Loma Prieta quake was the largest in the Bay Area since 1906. And if I scan on down, I see number 22, an X9.0, was on 11/6/1980, which happened to be the day before the new moon, and the day before the 7.2 quake at Eureka, which was the strongest in the state.
 
 [00:35:54] Art Bell:  
 Well, Jim, I've been interviewing you now for several years, right?

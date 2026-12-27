@@ -162,7 +162,19 @@ Well, anyway, my contribution is this: Friday, my mother requested 911 service t
 Right.
 
 [00:17:56] Caller 3 (Thomas):  
-She was taken to ER between her advanced stage four cancer, and her stomach bleeding, intestinal bleeding. She bled out four pints. Oh my God! Over the course of the weekend, this previous weekend, Sunday morning, she was shuffling in bed, trying to get herself comfortable, as she related to me. And turns out, all the staff, the floor had arrived in her room. She said she'd seen the light from well, I guess some people would call it the hereafter, or Sto-vo-kor, or the other side, or however.
+She was taken to ER between her advanced stage four cancer-
+
+[00:18:02] Art Bell:  
+Mm.
+
+[00:18:03] Caller 3 (Thomas):  
+And her stomach bleeding, intestinal bleeding. She'd bled out four pints.
+
+[00:18:07] Art Bell:  
+Oh my God!
+
+[00:18:08] Caller 3 (Thomas):  
+Over the course of the weekend, this previous weekend, Sunday morning, she was shuffling in bed, trying to get herself comfortable, as she related to me. And turns out, all the staff, the floor had arrived in her room. She said she'd seen the light from well, I guess some people would call it the hereafter, or Sto-vo-kor, or the other side, or however.
 
 [00:18:35] Art Bell:  
 Yes.

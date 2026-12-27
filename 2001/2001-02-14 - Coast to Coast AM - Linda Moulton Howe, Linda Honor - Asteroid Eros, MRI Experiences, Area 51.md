@@ -2129,19 +2129,73 @@ Well, you can. I'm telling you, the Earth is getting active. I've sat here in my
 Tell me about it. I, you know, when you get a moment, an opportunity, look at the California Nevada earthquake map. I'm here in, you know, not too far from Las Vegas, near the California border, and it's circling me like the wagon circling. You know, I'm it's scaring me.
 
 [03:21:57] Caller 15 (Chris):  
-Well, well, Art, I was gonna, I tried like heck to call you during your prediction night, and I just couldn't get through. The lines are jammed. Yes, but my prediction is that this is going to be the year of the big one in California. Okay, and it has to do with the alignment of the planets and astrology. It has to do with if you remember, Mount St. Helens went off in 1980, and then there was the big El Nino, and then there was after that there was the Vesuvius or at Mount Etna and the Pinatubo and all those other things. Yes, that was a seven planet alignment. In fact, in the seventies, there was a book written called "The Jupiter Effect," and the guys were scoffed at by the so-called scientific community because they were basing it on astrology.
+Well, well, Art, Art, I was gonna, I tried like heck to call you during your prediction night, and I just couldn't get through. The lines are jammed.
+
+[03:22:07] Art Bell:  
+Yes.
+
+[03:22:08] Caller 15 (Chris):  
+But my prediction is that this is going to be the year of the big one in California. Okay?
+
+[03:22:15] Art Bell:  
+Okay.
+
+[03:22:15] Caller 15 (Chris):  
+And it has to do with the alignment of the planets and astrology. It has to do with if you remember, Mount St. Helens went off in 1980, and then there was the big El Nino, and then there was, after that-
+
+[03:22:27] Art Bell:  
+El Nino.
+
+[03:22:27] Caller 15 (Chris):  
+There was the Vesuvius or at Mount Etna and the Pinatubo and all those other things.
+
+[03:22:33] Art Bell:  
+Yes.
+
+[03:22:33] Caller 15 (Chris):  
+That was a seven planet alignment. In fact, in the seventies, there was a book written called "The Jupiter Effect," and the guys were scoffed at by the so-called scientific community because they were basing it on astrology.
 
 [03:22:45] Art Bell:  
 Okay, well, you're kind of drifting away from the topic we're on tonight.
 
 [03:22:47] Caller 15 (Chris):  
-Okay, the topic. Yeah, I'm just saying that based on that, there's we're in a nine planet alignment now, and it's probably going to be this year would be the year that California is going to be shaken up quite a bit. The reason I called though is not about that. Yeah, you're right. We've kind of drifted off, and you mentioned earthquakes and shaking and all that in the volcano. I've been MRI'd 10 years ago, and you mentioned having been MRI'd yourself. Yes. Oh, I went into this thing, and it's extremely claustrophobic, as you know.
+Okay, the topic. Yeah, I'm just saying that based on that, there's we're in a nine planet alignment now, and it's probably going to be this year would be the year that California is going to be shaken up quite a bit. The reason I called though is not about that. Yeah, you're right. We've kind of drifted off, and you mentioned earthquakes and shaking and all that in the volcano. I've been MRI'd 10 years ago.
+
+[03:23:11] Art Bell:  
+Oh.
+
+[03:23:11] Caller 15 (Chris):  
+And you mentioned having been MRI'd yourself.
+
+[03:23:15] Art Bell:  
+Yes.
+
+[03:23:16] Caller 15 (Chris):  
+Oh, I went into this thing, and it's extremely claustrophobic, as you know.
 
 [03:23:19] Art Bell:  
-Oh, it's terrible.
+Oh, it's terrible, yes.
 
-[03:23:20] Caller 15 (Chris):  
-Yes, I mean you're in a tube. Oh, it's I had to go into the best meditative state I could muster because I do have a mild case of claustrophobia. And I mean this thing was oh god, it was so scary being inside this thing, and I could feel this energy.
+[03:23:21] Caller 15 (Chris):  
+I mean, it-
+
+[03:23:21] Art Bell:  
+You're in a tube.
+
+[03:23:23] Caller 15 (Chris):  
+Oh, it's- I had to go into the best meditative state I could muster.
+
+[03:23:29] Art Bell:  
+Mm-hmm.
+
+[03:23:29] Caller 15 (Chris):  
+Because I do have a mild case of claustrophobia.
+
+[03:23:32] Art Bell:  
+Hm.
+
+[03:23:33] Caller 15 (Chris):  
+And I mean this thing was oh god, it was so scary being inside this thing, and I could feel this energy.
 
 [03:23:39] Art Bell:  
 That's right.

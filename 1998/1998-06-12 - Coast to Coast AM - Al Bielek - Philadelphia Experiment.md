@@ -425,16 +425,46 @@ Yes.
 And he thought it would be biologically a safe thing to do.
 
 [00:26:04] Al Bielek:  
-He was not concerned about the biological aspects at first. He was only concerned about the most efficient way to achieve the results, and he decided to drop the analog approach and go to a digital or pulsed approach, in which the power into the coils, for example, as well as into the antenna system, was pulsed to about a 10% duty cycle pulse for the frequencies.
+He was not concerned about the biological aspects at first. He was only concerned about the most efficient way to achieve the results, and he decided to drop the analog approach and go to a digital or pulsed approach, in which the power into the coils, for example, as well as into the antenna system, was pulsed to about a 10% duty cycle pulse-
+
+[00:26:29] Art Bell:  
+Oh my God!
+
+[00:26:29] Al Bielek:  
+For the frequencies.
 
 [00:26:30] Art Bell:  
-Oh my God! Oh my God! That would increase the power exponentially.
+Oh my God! That would increase the power exponentially.
 
 [00:26:35] Al Bielek:  
-It would increase the power enormously. But they were able to do. They increased the power of the RF final stage boosters from their original half-megawatt output continuous rating to about a two-megawatt continuous rating. Wow! And then they could pulse this 10% duty cycle. That says theoretically, if the equipment would take it, they could get 20-megawatt peak pulse power. Wow! They didn't go that high. They kept it well within the design limits. They're running about eight-megawatt peak pulse power in the RF system.
+It would increase the power enormously. But they were able to do. They increased the power of the RF final stage boosters from their original half-megawatt output continuous rating to about a two-megawatt continuous rating.
+
+[00:26:52] Art Bell:  
+Wow!
+
+[00:26:53] Al Bielek:  
+And then they could pulse this 10% duty cycle. That says theoretically, if the equipment would take it, they could get 20-megawatt peak pulse power-
+
+[00:27:00] Art Bell:  
+Wow!
+
+[00:27:00] Al Bielek:  
+Out of it.
+
+[00:27:01] Art Bell:  
+Wow!
+
+[00:27:02] Al Bielek:  
+They didn't go that high. They kept it well within the design limits. They're running about eight-megawatt peak pulse power in the RF system.
 
 [00:27:08] Art Bell:  
-That's still a lot of RF. A lot of RF. You better believe it. And this was still was this still at about 160 megahertz?
+That's still a lot of RF, Al.
+
+[00:27:11] Al Bielek:  
+A lot of RF. You better believe it.
+
+[00:27:13] Art Bell:  
+And this was still- was this still at about 160 megahertz?
 
 [00:27:17] Al Bielek:  
 Yes.
@@ -443,7 +473,13 @@ Yes.
 All right. Was it still modulated? Was it pulse? Was there AM modulation?
 
 [00:27:25] Al Bielek:  
-Would be difficult to call it AM modulation because it was a pulse system, but there was modulation waveforms on the pulse. Okay. It was a complex system which produced it. It produced a series, call a Fourier series, of waveforms, which caused even more problems because with a simple, well, I say simple by comparison, an analog system where you have known frequencies of modulation, and they are continuous. The effects on the physiology and the nervous system are not nearly as disastrous as a pulse system. A pulse system is a sudden shot of energy, if you will, and then after it shuts off, you have this Fourier series of diminishing waves, which can be even more complex terms of frequencies than the original system.
+Would be difficult to call it AM modulation because it was a pulse system, but there was modulation waveforms on the pulse.
+
+[00:27:33] Art Bell:  
+Okay.
+
+[00:27:34] Al Bielek:  
+It was a complex system which produced it. It produced a series, call a Fourier series, of waveforms, which caused even more problems because with a simple, well, I say simple by comparison, an analog system where you have known frequencies of modulation, and they are continuous. The effects on the physiology and the nervous system are not nearly as disastrous as a pulse system. A pulse system is a sudden shot of energy, if you will, and then after it shuts off, you have this Fourier series of diminishing waves, which can be even more complex terms of frequencies than the original system.
 
 [00:28:17] Art Bell:  
 All right, this was still being radiated from an antenna located at the top of the ship.

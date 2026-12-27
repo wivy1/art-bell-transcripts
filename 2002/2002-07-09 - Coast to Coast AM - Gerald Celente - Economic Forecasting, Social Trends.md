@@ -170,15 +170,13 @@ Good morning, Art.
 Yes, sir.
 
 [00:24:02] Caller 5:  
-Yeah, I was thinking a minute ago that I feel pretty confident. I would say a seven.
+Yeah, I was thinking a minute ago that I feel pretty confident. I would say a seven. I'm not-
 
 [00:24:09] Art Bell:  
-Really?
+Really? Really?
 
 [00:24:10] Caller 5:  
-Really?
-
-In in vulnerable, confident, but
+Invulnerable confident, but-
 
 [00:24:12] Art Bell:  
 No, no, a seven though. I mean, that's like much better than average. It's way way on up there from today's point of view, from my point of view. So I'd like to know what gives you a seven.

@@ -695,25 +695,55 @@ At what voltage?
 Probably around 20 volts.
 
 [00:49:13] Art Bell:  
-Around 20 volts. Mm-hmm. And you're running it from one nickel to the other through in a glass with potassium carbonate inside, huh?
+Around 20 volts.
+
+[00:49:14] Wayne Green:  
+Mm-hmm.
+
+[00:49:15] Art Bell:  
+And you're running it from one nickel to the other through in a glass-
+
+[00:49:21] Wayne Green:  
+Right.
+
+[00:49:21] Art Bell:  
+With potassium carbonate inside, huh?
 
 [00:49:22] Wayne Green:  
 Right. And you want to make sure not to have your copper wire that is connected to the nickels in the water, because otherwise the copper starts coming out into the solution, and I've got pictures here of people that have tried that, and they get a nice blue solution.
 
 [00:49:38] Art Bell:  
-Oh, how do you get the nickel into the water? Oh, I see. Then you would have to attach the copper wire at the edge of the nickel, right?
+Oh, how do you get the nickel into the water? Oh, I see. Then you would have to attach the copper wire at the edge of the nickel.
 
 [00:49:47] Wayne Green:  
-Yeah, and just or a little alligator clip will do it.
+Right. Yeah.
+
+[00:49:48] Art Bell:  
+And just dip-
+
+[00:49:48] Wayne Green:  
+Or a little alligator clip will do it.
 
 [00:49:50] Art Bell:  
-Okay. Oh, that'd be a good idea. All right. So you alligator clip on and hang-
+Okay. Oh, that'd be a good idea.
+
+[00:49:52] Wayne Green:  
+Sure.
+
+[00:49:52] Art Bell:  
+All right. So you alligator clip on and hang the-
 
 [00:49:55] Wayne Green:  
-The nickel down in the water with some potassium carbonate.
+And then you hang the nickel down in the water with some potassium carbonate.
 
 [00:49:58] Art Bell:  
-Two nickels, one at each side, right?
+Two nickels-
+
+[00:49:59] Wayne Green:  
+Right.
+
+[00:49:59] Art Bell:  
+One at each side, right?
 
 [00:50:00] Wayne Green:  
 Right. And put the voltage on it, and have a some way of stirring the water to keep it in motion. And you put a thermometer in there, and then another thermometer outside, and you'll find that the amount of heat generated is more than the amount of energy that you're putting into the system.
