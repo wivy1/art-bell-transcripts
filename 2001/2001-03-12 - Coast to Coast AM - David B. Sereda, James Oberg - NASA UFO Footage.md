@@ -1596,8 +1596,8 @@ They are not off-the-shelf cameras. I've got that confirmed from Joe Nuth. I act
 [02:12:00] James Oberg:  
 The camera's been flying in the shuttle for 20 years, and I've been in mission control watching the video from them for that long. And we've seen what happens with bright objects in this particular kind of vidicon because it's got the image intensifier, and especially in low light levels, it can get over bright in the middle of a bright white field. And just for- to prevent burnout, the vidicon, the center-
 
-[02:13:30] Michio Kaku (recording, 2001-02-06):  
-Our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
+[02:13:33] Michio Kaku (recording, 2001-02-06):  
+Our universe may have budded, or our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
 
 [02:13:42] Art Bell (recording, 2001-02-06):  
 So then another dimension could be very close to us.
@@ -1609,28 +1609,91 @@ That's right, and that's what's causing an enormous amount of articles in the Ne
 Yes.
 
 [02:14:05] Michio Kaku (recording, 2001-02-06):  
-If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe. Now think about it. If you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but the people in our universe couldn't see you. And so that's why he was invisible.
+If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe.
+
+[02:14:17] Art Bell (recording, 2001-02-06):  
+Mm-hmm.
+
+[02:14:17] Michio Kaku (recording, 2001-02-06):  
+Now think about it. If you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible-
 
 [02:14:30] Art Bell (recording, 2001-02-06):  
-Well, would there be conceivably another universe as populated as this one, and very much like or very much different from this one?
+Well-
+
+[02:14:31] Michio Kaku (recording, 2001-02-06):  
+in the novel, *The Invisible Man*.
+
+[02:14:32] Art Bell (recording, 2001-02-06):  
+Would there be conceivably another universe as populated as this one, and very much like or very much different from this one?
 
 [02:14:42] Michio Kaku (recording, 2001-02-06):  
-Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, we would feel its gravity. The other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Of course, this is still wild speculation. But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible because light goes underneath it. But it would have gravity because gravity goes across hyperspace.
+Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble,
+
+[02:14:48] Art Bell (recording, 2001-02-06):  
+Yes.
+
+[02:14:48] Michio Kaku (recording, 2001-02-06):  
+we would feel its gravity. It would- this other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Of course, this is still wild speculation.
+
+[02:15:00] Art Bell (recording, 2001-02-06):  
+Sure.
+
+[02:15:01] Michio Kaku (recording, 2001-02-06):  
+But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible because light goes underneath it. But it would have gravity because gravity goes across hyperspace.
 
 [02:15:21] Art Bell (recording, 2001-02-06):  
-But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
+Gotcha. But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
-[02:15:33] Michio Kaku (recording, 2001-02-06):  
-We would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. We think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II. If these things are existing,
+[02:15:37] Michio Kaku (recording, 2001-02-06):  
+Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage-
+
+[02:16:26] Art Bell (recording, 2001-02-06):  
+Mm-hmm.
+
+[02:16:26] Michio Kaku (recording, 2001-02-06):  
+in Hitler's mother.
+
+[02:16:27] Art Bell (recording, 2001-02-06):  
+Mm-hmm.
+
+[02:16:28] Michio Kaku (recording, 2001-02-06):  
+That universe is only one quantum event different from our universe, except they never had World War II.
+
+[02:16:35] James Oberg:  
+If these things are existing-
 
 [02:16:36] Art Bell:  
-Gentlemen, gentlemen, I've got to break in for a second. Gentlemen, hold on, I've got to break in for a second. I am just told by Master Control, you're not going to believe this, or maybe, David, you will. For the second time in all the years that I've been in broadcasting, about three minutes ago or four minutes ago, we lost our satellite. We actually lost our satellite. It would appear we lost our satellite. I've never had this happen before. We're now back on the air. I've connected this by what's called an ISDN line, which is a secondary way of getting the signal from where I am to the network. So we lost about the last three or four minutes of a discussion between the two. So backtrack a little bit, gentlemen.
+Gentlemen, gentlemen, I've got to break in for a sec-
+
+[02:16:38] James Oberg:  
+They're not, they're not being confirmed.
+
+[02:16:39] Art Bell:  
+Gentlemen, hold on, I've got to break in for a second. I am just told by Master Control, you're not going to believe this, or maybe, David, you will. For the second time in all the years that I've been in broadcasting, about three minutes ago or four minutes ago, we lost our satellite. We actually lost our satellite. It would appear we lost our satellite. I've never had this happen before. We're now back on the air. I've connected this by what's called an ISDN line, which is a secondary way of getting the signal from where I am to the network. So we lost about the last three or four minutes
+
+[02:17:12] David B. Sereda:  
+Oh.
+
+[02:17:12] Art Bell:  
+of a discussion between the two. So backtrack a little bit, gentlemen.
 
 [02:17:15] David B. Sereda:  
 Okay, it was me talking. Basically, I was saying that NASA used ultraviolet cameras. Lou Frank was using ultraviolet cameras on the DE spacecraft back in 1985. He's now using the Polar satellite, which has a much better ultraviolet camera on it, to see his alleged water balls, which are only appearing in the ultraviolet spectrum. Joe Nuth wrote me and said one of the confusing things about Lou Frank's discovery is they're not visible in the visible spectrum and the infrared spectrum, which they should be according to their data. The fact that they're seeing an object that only appears in the ultraviolet is consistent with the idea that I'm hypothetically saying here that these UFOs are only appearing in the ultraviolet, which is a wavelength higher than the human eye can see. So, to answer James' question, why didn't people see them from the ground? One, they were either too far away. Two, the tether and satellite was over the west coast of northern Africa, and nobody in North America would have seen it. And three, they may have been invisible to the astronauts' naked eye or not. The astronauts, if they did not see them with their naked eye and saw them through the camera, they also may have been confused and thought perhaps they were debris or they didn't know what they were because they were not visible to the naked eye.
 
 [02:18:36] James Oberg:  
-Okay, one, two, three, David. One, they're too far away. You're saying they're miles wide, two miles, maybe five miles wide, and that's against of the tether, 12-mile length of the tether, and they're 200 miles up. So do the math. How big? How wide in the sky would that be? How big of a?
+Okay, one, two, three, David. One, they're too far away. You're saying they're miles wide, two miles, maybe five miles wide, and that's only-
+
+[02:18:44] David B. Sereda:  
+Against the length of the tether.
+
+[02:18:45] James Oberg:  
+Against-
+
+[02:18:46] David B. Sereda:  
+The 12-mile length of the tether.
+
+[02:18:47] James Oberg:  
+And they're 200 miles up. So do the math. How big? How wide in the sky would that be? How big of a?
 
 [02:18:53] David B. Sereda:  
 No, you're talking about something 300 miles away from the Earth, James. It's a long ways away.

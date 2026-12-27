@@ -1706,25 +1706,73 @@ That's right, and that's what's causing an enormous amount of articles in the Ne
 Yes.
 
 [02:18:37] Michio Kaku:  
-If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe. Now think about it: if you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible in the novel, *The Invisible Man*.
+If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe.
+
+[02:18:49] Art Bell:  
+Mm-hmm.
+
+[02:18:49] Michio Kaku:  
+Now think about it: if you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible-
+
+[02:19:03] Art Bell:  
+Well-
+
+[02:19:03] Michio Kaku:  
+in the novel, *The Invisible Man*.
 
 [02:19:04] Art Bell:  
 Would there be, conceivably, another universe as populated as this one, and very much like or very much different from this one?
 
 [02:19:14] Michio Kaku:  
-Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, yes, we would feel its gravity. It would- this other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Now, of course, this is still wild speculation.
+Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble,
+
+[02:19:20] Art Bell:  
+Yes.
+
+[02:19:21] Michio Kaku:  
+we would feel its gravity. It would- this other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Now, of course, this is still wild speculation.
 
 [02:19:32] Art Bell:  
 Sure.
 
 [02:19:33] Michio Kaku:  
-But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible because light goes underneath it. But it would have gravity because gravity goes across hyperspace.
+But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity,
+
+[02:19:42] Art Bell:  
+Hmm.
+
+[02:19:42] Michio Kaku:  
+just like another alternate universe that's about a millimeter away from ours would be invisible because light goes underneath it. But it would have gravity because gravity goes across hyperspace.
 
 [02:19:53] Art Bell:  
-Gotcha. But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
+Gotcha.
+
+[02:19:54] Michio Kaku:  
+See?
+
+[02:19:55] Art Bell:  
+But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
 [02:20:09] Michio Kaku:  
-Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them, each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II.
+Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace.
+
+[02:20:23] Art Bell:  
+Mm-hmm.
+
+[02:20:23] Michio Kaku:  
+So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them, each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage-
+
+[02:20:59] Art Bell:  
+Mm-hmm.
+
+[02:20:59] Michio Kaku:  
+in Hitler's mother.
+
+[02:21:00] Art Bell:  
+Mm-hmm.
+
+[02:21:01] Michio Kaku:  
+That universe is only one quantum event different from our universe, except they never had World War II.
 
 [02:21:06] Art Bell:  
 And so it developed an entirely different track, similar situation, but different track.
