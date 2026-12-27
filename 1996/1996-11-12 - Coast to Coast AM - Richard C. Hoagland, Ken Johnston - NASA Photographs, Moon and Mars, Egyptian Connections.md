@@ -224,13 +224,43 @@ Well, I am just not clear, Richard, on how she was selling this as something tha
 Well, Richard asked that question, and he asked specifically, "Who is it bothering?" And she said, "Well, members of the press." And he says, "Well, you know, get me someone that it's bothering," and she couldn't.
 
 [00:27:52] Richard C. Hoagland:  
-So she went in this little shack. It was more like a like a almost was a vine covered cottage. It was a natural paneled glass in control room where the NASA people and the Air Force people would gather.
+So she went in this little shack. It was more like a like a almost was a vine covered cottage. It was a natural paneled glass in control room where the NASA people and the Air Force
+
+[00:28:04] Art Bell:  
+Sure.
+
+[00:28:05] Richard C. Hoagland:  
+people would gather.
 
 [00:28:06] Art Bell:  
 Right.
 
 [00:28:06] Richard C. Hoagland:  
-It had communications and it had air conditioning, and of course that's where all the NASA folks were in the air conditioning. While we were out burling under this brilliant Florida sun, putting on what we had, what thirty four sunblock cans. I only had the who did the second day. The first day we got cooked. Anyway, some of us got cooked. Anyway, so out of this door, this air conditioned little little control room comes this Air Force second lieutenant, and this woman then makes her big speech, and I'm you know basically causing a disturbance, and I'm not comporting with the rules of facility, and you know I have to take this thing down, or I'm going to be ejected, et cetera. And this very nice second lieutenant looks at me, and she looks at the poster, and she looks at this JPL person, and she says basically, well I there's nothing I can do. And this woman then said, not the Air Force person, but the JPL woman says, she says don't you understand? You're on a military reservation. And I said, Madam, I said, I am in the United States of America. I am an accredited member of the press, functioning under the First Amendment of the Constitution. And unless you can provide someone who is complaining, I said that poster stays where it is, and she walked away. She said, "Well, stay on my way." Now Ken can describe what happened next.
+It had communications and it had air conditioning, and of course that's where all the NASA folks were in the air conditioning while we were out broiling under this brilliant Florida sun,
+
+[00:28:15] Art Bell:  
+Mm.
+
+[00:28:15] Richard C. Hoagland:  
+putting on, what was, we had, what, 34 sunblock, Ken? Is that what
+
+[00:28:18] Ken Johnston:  
+Yes.
+
+[00:28:18] Richard C. Hoagland:  
+we finally had to resort to?
+
+[00:28:19] Ken Johnston:  
+We did the second day. The first day we got cooked.
+
+[00:28:21] Richard C. Hoagland:  
+Anyway, some of us got cooked. Anyway, so out of this door, this air conditioned little little control room comes this Air Force second lieutenant, and this woman then makes her big speech, and I'm you know basically causing a disturbance, and I'm not comporting with the rules of facility, and you know I have to take this thing down, or I'm going to be ejected, et cetera. And this very nice second lieutenant looks at me, and she looks at the poster, and she looks at this JPL person, and she says basically, well I there's nothing I can do. And this woman then said, not the Air Force person, but the JPL woman says, she says don't you understand? You're on a military reservation. And I said, Madam, I said, I am in the United States of America. I am an accredited member of the press, functioning under the First Amendment of the Constitution. And unless you can provide someone who is complaining, I said that poster stays where it is.
+
+[00:29:19] Art Bell:  
+Hmm.
+
+[00:29:19] Richard C. Hoagland:  
+And she walked away. She said, "Well, stay out of my way." Now Ken can describe what happened next.
 
 [00:29:26] Ken Johnston:  
 Well, that that caused people that may not have been paying any attention to certainly start taking a look at it. Let me jump ahead just a little bit there, Richard. Is it up until that point we really hadn't made any headway and hadn't really tried talking to very many members of the press. We were focusing on getting ready for the launch, and it seemed like everyone was just waiting. As soon as the bird was up and going and secure and safe and on its way, we lift the switch, you know, and every single one of the press, maybe about six of them, the major networks, starting off with CNN. Every one of them wanted to get Richard cornered and do a spotlight piece, and that's what they did. Throughout the next hour, there was just one right after the other. So it got, it created the attention that they were trying to avoid.

@@ -1084,25 +1084,43 @@ Well, you started with the key problem. There are too many of us. It is, and it 
 Mandatory, like China.
 
 [01:43:12] John Hogue:  
-If people can understand that this sacrifice is needed so that your children can have a future, yes. I hope we don't have to make it a law. I hope that.
+If people can understand that this sacrifice is needed so that your children can have a future, yes. I hope we don't have to make it a law. I hope that people-
 
 [01:43:21] Art Bell:  
-But this is the home of the free, land of the brave. Constitution, Bill of Rights. You.
+But this is the home of the free, land of the brave, the Constitution, Bill of Rights. You-
 
 [01:43:25] John Hogue:  
 I know, but if your Bill of Rights, it'll be the home of the dead. The you know, by the dead and from the dead because it will cause wars in the 2020s with the same people in the future. If there's 2 billion more people on this planet, there are prophecies that are waiting to be fulfilled that will show that Armageddon came not because of what was going on in the Middle East, but because everybody's running out of water and food.
 
 [01:43:53] Art Bell:  
-Oh gosh, John, there's going to be 2 billion people more on the planet very quickly.
+Oh gosh, John, there's going to be 2 billion people more on the planet very quickly. In fact, I-
 
-[01:43:58] John Hogue:  
-In fact, 11 years will be seven, and another 11, it will be eight.
+[01:43:59] John Hogue:  
+11 years will be seven, and another 11, it will be eight.
 
 [01:44:04] Art Bell:  
-Eight billion more. So then you're suggesting that just two billion more and the prophecies, the dire prophecies, begin to unwind.
+Eight billion more.
+
+[01:44:05] John Hogue:  
+Yes.
+
+[01:44:05] Art Bell:  
+So then you're suggesting that just two billion more and the prophecies, the dire prophecies, begin to unwind.
 
 [01:44:12] John Hogue:  
-Well, yes, unfortunately. So I'm hopeful. I don't believe in abolishing rights. I'm an American. I love my Bill of Rights, but I am I'm afraid that if people don't make these choices, like personally, what I did when I lived in India and saw where it was going, and I lived there for the both of the late '80s. Right. My reaction, my response to overpopulation was to get myself sterilized. I will never have children. If I want to have children, I will adopt the already swelling numbers of children in the world.
+Well, yes, unfortunately. So I'm hopeful. I don't believe in abolishing rights. I'm an American. I love my Bill of Rights, but-
+
+[01:44:22] Art Bell:  
+But?
+
+[01:44:22] John Hogue:  
+I am- I'm afraid that if people don't make these choices, like personally, what I did when I lived in India and saw where it was going, and I lived there for the bulk of the late '80s.
+
+[01:44:34] Art Bell:  
+Right.
+
+[01:44:35] John Hogue:  
+My reaction, my response to overpopulation was to get myself sterilized. I will never have children. If I want to have children, I will adopt the already swelling numbers of children in the world.
 
 [01:44:48] Art Bell:  
 Okay. Well, you're walking the walk. That's fine.

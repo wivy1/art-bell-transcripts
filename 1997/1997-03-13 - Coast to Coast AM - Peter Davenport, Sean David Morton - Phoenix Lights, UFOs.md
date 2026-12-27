@@ -714,13 +714,13 @@ Yes, sir. They have camels and horses. There's a gentleman there by the name of 
 Oh, you may. What is the newsletter is primarily prophecy, isn't it?
 
 [01:08:09] Sean David Morton:  
-Well, it's a little bit of everything. I the reason I called it the Delphi Associates as well is because I wanted to be able to take not only my research, but the psychic information and a lot of the Nostradamus decoding that we're doing with myself and my buddy and partner down in San Diego, Robert Egan. Want to say hi too? And for example, in just this last newsletter that we published, February 17th, we've had nineteen major hits in the newsletter. For example, predicted the freak tornadoes in Arkansas, the death of Deng Xiaoping. The you did, you
+Well, it's a little bit of everything. I the reason I called it the Delphi Associates as well is because I wanted to be able to take not only my research, but the psychic information and a lot of the Nostradamus decoding that we're doing with myself and my buddy and partner down in San Diego, Robert Egan. Want to say hi too? And for example, in just this last newsletter that we published, February 17th, we've had nineteen major hits in the newsletter. For example, predicted the freak tornadoes in Arkansas, the death of Deng Xiaoping. The-
 
 [01:08:44] Art Bell:  
-Did. When did you predict these? This
+You did. You did. When did you predict these?
 
 [01:08:47] Sean David Morton:  
-Was February 17th. Just to give you an example, just of what you've been talking about.
+This was February 17th. Just to give you an example, just of what you've been talking about tonight.
 
 [01:08:50] Art Bell:  
 Boy, those are hits, all right.

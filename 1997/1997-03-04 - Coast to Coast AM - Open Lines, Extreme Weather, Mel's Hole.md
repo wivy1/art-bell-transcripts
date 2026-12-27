@@ -5293,7 +5293,7 @@ Yes.
 I think that I might have a solution to your problem. Well, you said that you want to like rent out the uplink room or whatever, however you said it. Well, what I think you ought to do is invite her and just pay her way to go up there and stay with y'all for a night or two, and that would increase the value of the uplink room, and you can have a big picture in there. And I mean, surely that would increase it.
 
 [03:21:04] Art Bell:  
-Oh, it's so bored.
+Oh, Lord.
 
 [03:21:06] Caller 73 (Kate):  
 What do you think?
@@ -5302,13 +5302,13 @@ What do you think?
 I don't know. I think you sound pretty high on the scale yourself, actually.
 
 [03:21:13] Caller 73 (Kate):  
-Lexi, I think maybe, maybe you and I could be together instead. How about that?
+Well, actually, I think maybe, maybe she and I could be together instead. How about that?
 
 [03:21:19] Art Bell:  
-You and I?
+She and I?
 
 [03:21:22] Caller 73 (Kate):  
-I'm confusing.
+I'm just teasing.
 
 [03:21:23] Art Bell:  
 Ah, you're a Dallas girl, huh?
@@ -5320,10 +5320,25 @@ I'm a Dallas girl. You know what?
 What?
 
 [03:21:27] Caller 73 (Kate):  
-I got this thing. I'm a paramedic, and I went on a retreat, and kind of like a search and rescue. Sure. And I met this guy there, and he's really pretty cool.
+I got this thing. I'm a paramedic, and I went on a retreat, and kind of like a search and rescue.
+
+[03:21:34] Art Bell:  
+Sure.
+
+[03:21:34] Caller 73 (Kate):  
+And I met this guy there, and he's really pretty cool.
+
+[03:21:36] Art Bell:  
+Mm.
 
 [03:21:36] Caller 73 (Kate):  
-And he gave me the seat, and talks about the Antichrist. Yes, the seat says the Antichrist is.
+And he gave me this sheet, and talks about the Antichrist.
+
+[03:21:41] Art Bell:  
+Mm-hmm.
+
+[03:21:42] Caller 73 (Kate):  
+Guess who this sheet says the Antichrist is.
 
 [03:21:43] Art Bell:  
 Me.
@@ -5335,16 +5350,46 @@ Well, actually, that's probably a pretty logical choice, but no, Prince Charles.
 Prince Charles.
 
 [03:21:50] Caller 73 (Kate):  
-Yeah, it's really weird. Says that he has, like, says that the Bible gives forty-two sons of the Antichrist, and he has twenty-seven of them. Kind of weird, huh? He even talks about Hellbot, didn't it? Anyway, I'm gonna send you a copy of it. It's really long. It's really kind of funny, I think.
+Yeah, it's really weird.
+
+[03:21:53] Art Bell:  
+Hmm.
+
+[03:21:53] Caller 73 (Kate):  
+Says that he has, like, says that the Bible gives forty-two signs of the Antichrist,
+
+[03:21:58] Art Bell:  
+Mm-hmm.
+
+[03:21:59] Caller 73 (Kate):  
+and he has twenty-seven of them. Kind of weird, huh? Even talks about Hale-Bopp in it.
+
+[03:22:04] Art Bell:  
+He's not the one. He's not the one. I'm the one. I am the one.
+
+[03:22:04] Caller 73 (Kate):  
+Anyway, I'm gonna send you a copy of it, 'cause it's really long. It's really kind of funky, I think.
 
 [03:22:11] Art Bell:  
 Yeah, me too.
 
 [03:22:12] Caller 73 (Kate):  
-But I thought you might find. I'm like to hear that. I've never heard that kind of a link, but anyway.
+But I thought you might kind of
+
+[03:22:13] Art Bell:  
+Boy, isn't that spooky?
+
+[03:22:14] Caller 73 (Kate):  
+like to hear that. I've never heard that kind of a link, but anyway.
 
 [03:22:18] Art Bell:  
-All right, thanks, Peter. See you later. What would you say, folks? That voice, that was good. Moving up on toward an eight to ten, wouldn't you say? West of the Rockies, you're on the air. Hello.
+All right, thanks, dear.
+
+[03:22:19] Caller 73 (Kate):  
+All right. Bye-bye.
+
+[03:22:20] Art Bell:  
+See you later. What would you say, folks? That voice, that was good. Moving up on toward an eight to ten, wouldn't you say? West of the Rockies, you're on the air. Hello.
 
 [03:22:34] Caller 74 (Marcus):  
 Yes, sir. This is Marcus from Portland, the aforementioned pistol-packing pagan.
