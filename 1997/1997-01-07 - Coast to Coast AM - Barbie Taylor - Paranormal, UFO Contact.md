@@ -2831,7 +2831,7 @@ K V E what there?
 V E N, as in Ventura.
 
 [02:58:52] Caller 40 (Ginny):  
-Okay. Thank you so much, because I'm- we talk quite often, and I'm always telling him about you know his home, and he said, "Well, I can't get him, Auntie Jenny." Oh, and I you know I think I know it all. I said try K A D C, and he says no, that they're not in a good reception area.
+Okay. Thank you so much, because I'm- we talk quite often, and I'm always telling him about you-know-whom, and he said, "Well, I can't get him, Auntie Ginny." Oh, and I you know I think I know it all. I said try K A D C, and he says no, that they're not in a good reception area.
 
 [02:59:10] Art Bell:  
 Yeah, that may be. That may be in Ventura.

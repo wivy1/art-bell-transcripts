@@ -266,13 +266,22 @@ My God, Gene,
 Which is striking thing, and once you put it in this figure eight orbit between the Earth and the Moon, where it swings around the backside of the Earth for 45 minutes, and then breaks orbit and heads out to the Moon for three days.
 
 [00:41:27] Art Bell:  
-Yes,
+Yes, yes.
 
-[00:41:27] Gene Meyers:  
-Yes. You could transfer the people, the tourists, to the station and an off station to a shuttle that was going back as it swung around the backside of the Earth. Then three days later, as it swung around the backside of the Moon, if there were moon bases there, you could drop the people off at the hotels on the Moon.
+[00:41:28] Gene Meyers:  
+You could transfer the people, the tourists, to the station and off station to a shuttle that was going back as it swung around the backside of the Earth. Then three days later, as it swung around the backside of the Moon, if there were moon bases there, you could drop the people off at the hotels on the Moon.
 
 [00:41:44] Art Bell:  
-Oh, what an incredible idea! Absolutely incredible. No wonder you wanted to get on and spread the word. Thanks. No, this is amazing, Gene, and we haven't even started on the fun part yet. Gene Meyers is my guest. Can you imagine booking a tour as you would a cruise into orbit, or maybe one that would go to the moon and back? Practical, cheap, and it sounds like an awful lot of fun. This is Coast to Coast AM. Tonight's at nine on AM 1500 KSTP.
+Oh, what an incredible idea! Absolutely incredible. No wonder you wanted to get on and spread the word.
+
+[00:41:53] Gene Meyers:  
+Thanks.
+
+[00:41:53] Art Bell:  
+No, this is amazing, Gene, and we haven't even started on the fun part yet. Gene Meyers is my guest. Can you imagine booking a tour as you would a cruise into orbit, or maybe one that would go to the moon and back? Practical, cheap, and it sounds like an awful lot of fun. This is Coast to Coast AM.
+
+[00:42:24] Unknown Speaker 1:  
+Nights at nine on AM 1500 KSTP.
 
 [00:43:28] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1616,10 +1625,10 @@ Oh, look, I can think of people in all kinds of categories, not just the high ro
 Tom Hanks, you know, as big a fan as he is of space, he's. But when he was doing Apollo 13, he gave several interviews where he said, "This has been his dream since he was a little kid." Guys like him, and you know, folks in the entertainment industry would just, I think, they'd be tripping over themselves to sign up for something like this if they were, you know, reasonably certain it was safe.
 
 [02:50:36] Art Bell:  
-I agree. A million people want to talk to you. West of the Rockies, you're on the air with Gene Meyers.
+I agree. A million people want to talk to you. West of the Rockies, you're on the air with Gene Meyers. Hi.
 
 [02:50:40] Caller 7 (Melody):  
-Hi. Hi. This is Melody from Medford.
+Hi. This is Melody from Medford.
 
 [02:50:43] Art Bell:  
 Oh, hi, Melody.

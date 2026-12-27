@@ -1507,7 +1507,7 @@ Is Ryan in Denver?
 Yes, Ryan.
 
 [02:10:14] Caller 15 (Ryan):  
-Yes, I'm a cab driver here. You're pretty much the only thing on during the night that's fresh to listen to after being in a car 70 hours a week.
+Yes, I'm a cab driver here, and you're pretty much the only thing on during the night that's fresh to listen to after being in a car 70 hours a week.
 
 [02:10:23] Art Bell:  
 Well, Ryan, we're not the only thing on to be sure in Denver, but I'll tell you what we are. We're the number one thing.
