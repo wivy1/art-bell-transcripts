@@ -311,13 +311,13 @@ Well, I did that the entire time I was in, and I was down. I was overseas almost
 Were you ever close to apprehended? Because it's not good to get caught if you're in the CIA. Really in the CIA, it's very bad.
 
 [00:54:05] Charles Faddis:  
-Yes. How's that for an expensive answer?
+Yes. How's that for an expansive answer?
 
 [00:54:09] Art Bell:  
-Maybe I should extend the question. Were you actually caught? I
+Maybe I should extend the question. Were you actually caught?
 
 [00:54:14] Charles Faddis:  
-I spent some time I spent some time on one occasion talking to some local officials about what I was up to. Yeah.
+I, I spent some time, I spent some time on one occasion talking to some local officials about what I was up to. Yeah.
 
 [00:54:25] Art Bell:  
 Well, you're a good talker. Did you talk yourself out of it?
@@ -626,7 +626,13 @@ Let me drag you back to Syria for a second, as we all know, they allegedly used 
 So there has been a lot of discussion and a lot of reporting for a long time that the Syrians were working with biological agents. That that they want, and then the question is, you know, what exactly does that mean? Does that mean you're researching them? Does that mean you're producing them? They declared actually as part of this deal, if that's what it is, that we have that the Russians and the United States struck regarding Syria and so forth, the Syrians had to begin this whole process of getting rid of their chemical weapons by declaring what agents they had, what chemical agents they had. They actually included on that list, ricin. So ricin is not a chemical weapon. Ricin is a biological agent. It is a toxin. And they so at least in regard to that, they have openly and freely admitted that they have ricin in their possession.
 
 [01:50:52] Art Bell:  
-Okay. Is it your view that the and by the way after what you said I darned if I'd if I went to Syria I would not eat beef. You said earlier. No might find the biological weapons. Yeah, that's right. Close up. So if the Syrians do have biologicals, one can imagine if they have ricin that they have more. Do you think those the really horrible things will get turned over? Seems to me to be awfully easy for them to spirit those away to a location where they could be used in a last ditch whatever.
+Okay. Is it your view that the and by the way after what you said I darned if I'd if I went to Syria I would not eat beef. Based on what you said earlier. No hamburgers.
+
+[01:51:10] Charles Faddis:  
+You might find the biological weapons.
+
+[01:51:12] Art Bell:  
+Yeah, that's right. Close up. So if the Syrians do have biologicals, one can imagine if they have ricin that they have more. Do you think those the really horrible things will get turned over? Seems to me to be awfully easy for them to spirit those away to a location where they could be used in a last ditch whatever.
 
 [01:51:40] Charles Faddis:  
 Well, at this point, you know, look, you're talking about a war zone. It's been going on for two years. Big chunks of territory are not under government control anymore. Stuff has been moved around. Government bases have been overrun. So, the idea that somehow or another stuff is not going to leak out of government is-it's crazy to assume that somehow, in the midst of that, that the Syrians are going to retain complete control over whatever they have. I mean, absolutely, 100% possible. Real could have already happened that chemical biological agents, if they have them, have gotten into other people's hands and been moved away.
@@ -977,7 +983,13 @@ I mean, this is you know true more broadly than Al Qaeda of problems, instabilit
 Right.
 
 [02:49:37] Charles Faddis:  
-So they now are in places where the water table in some places is falling like 3 feet a year. You're chasing the water down. Okay. Well, obviously, at some point, you can't get the water anymore. In Yemen, places where the wells are now used to the well used to be say 100 feet deep in Ammos City, and now you're not finding the water table till you hit 2,000 feet, and they're actually having to employ techniques from the oil drilling industry to get water out of the ground. Well, you know, even all of that only works for a certain period of time. I mean, this is just there's a clock ticking, and you're going to have you know you're going to have disaster. Saudi Arabia decided a number of years ago it was going to go into wheat production to become self-sufficient in food. They had an aquifer underground, but it was what's called a fossil aquifer, meaning there's a certain amount of water, but it's not recharging from rainfall. Whatever the hell's in the aquifer, it's there, and when you finish sucking it dry, it's not going to recharge because well, it's a desert now. They've drained it, so they don't produce their wheat crop. That's done. Now they got to import food. That entire effort is terminated. They've already used all of that water. So this is happening all over the place, you know, population growth, and you know, I mean, what results when you all of a sudden you got people and you can't feed them, and entire cities can't get water, you know, madness, chaos, breakdown, civil order, violence, and there are big portions of the world where this is what you're going to see.
+So they now are in places where the water table in some places is falling like 3 feet a year. You're chasing the water down. Okay. Well, obviously, at some point, you can't get the water anymore. In Yemen, places where the wells are now used to the well used to be say 100 feet deep in Ammos City, and now you're not finding the water table till you hit 2,000 feet.
+
+[02:50:05] Art Bell:  
+Wow.
+
+[02:50:05] Charles Faddis:  
+And they're actually having to employ techniques from the oil drilling industry to get water out of the ground. Well, you know, even all of that only works for a certain period of time. I mean, this is just there's a clock ticking, and you're going to have you know you're going to have disaster. Saudi Arabia decided a number of years ago it was going to go into wheat production to become self-sufficient in food. They had an aquifer underground, but it was what's called a fossil aquifer, meaning there's a certain amount of water, but it's not recharging from rainfall. Whatever the hell's in the aquifer, it's there, and when you finish sucking it dry, it's not going to recharge because well, it's a desert now. They've drained it, so they don't produce their wheat crop. That's done. Now they got to import food. That entire effort is terminated. They've already used all of that water. So this is happening all over the place, you know, population growth, and you know, I mean, what results when you all of a sudden you got people and you can't feed them, and entire cities can't get water, you know, madness, chaos, breakdown, civil order, violence, and there are big portions of the world where this is what you're going to see.
 
 [02:51:21] Art Bell:  
 There are people, Charles, who feel that everything you just said is completely accurate, and that in order to avoid that outcome, something biological should be released, and the world's population should be reduced. Are you familiar with that line of thought?

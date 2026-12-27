@@ -1613,7 +1613,13 @@ My God! So it's going to be a while before you can get around to anybody's machi
 Well, they well, yeah, yeah. It's but you know that's not unusual to have 37 back orders. A lot of people who sell radionic machines usually end up having that.
 
 [01:35:09] Art Bell:  
-Is there enough information in the drawing for people course, you don't show any of the internal parts of this machine. Yeah. Is there enough information for people to build them themselves?
+Is there enough information in the drawing for people to- Of course, you don't show any of the internal parts of this machine.
+
+[01:35:19] Steven Gibbs:  
+Yeah.
+
+[01:35:20] Art Bell:  
+Is there enough information for people to build them themselves?
 
 [01:35:24] Steven Gibbs:  
 Well, now for the ones who want to build their own time machine, that's similar. Now they wouldn't be, it wouldn't be the same as the units I sell, and it may and well, it just depends on which reports you go through. But basically, if they want to build a machine which is almost identical to the one I sell, I would suggest they go with report number nine. That tells you that that gives instructions on how to build the multiverse resonator.
