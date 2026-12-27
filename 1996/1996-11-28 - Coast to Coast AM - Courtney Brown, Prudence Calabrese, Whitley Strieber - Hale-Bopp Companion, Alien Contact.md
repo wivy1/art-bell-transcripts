@@ -1704,13 +1704,13 @@ Indeed, with all your experience, Whitley, what do you think they want with us, 
 Well, let me tell you that this is going to surprise you. For all of the bravado that I have seen from them, and the posturing, and there's been a lot of that. Bottom line, they find us extremely appealing. They're they are. I think they're fascinated by our minds. We have actually, in my years of relationship with them, as my opinion of human beings has begun to be more and more a reflection of theirs. My estimation of mankind has risen dramatically. I think that we are literally a sleeping giant, and they know it. And I think they're very excited by that. I think they find us extremely exciting and fascinating. And I think that they've at times been tempted to try to take like genetic material and stuff from us that they should have asked for. Probably would have been given if they had been asked for, if we had been asked for, because we're also a very generous creatures.
 
 [02:32:42] Art Bell:  
-On a scale of ten, all the information presented tonight, how high a probability do you give it that what we are experiencing right now is indeed first contact?
+On a scale of 10, all the information presented tonight, how high a probability do you give it that what we are experiencing right now is indeed first contact?
 
 [02:32:58] Whitley Strieber:  
-An eight.
+An 8.
 
 [02:32:59] Art Bell:  
-An eight out of ten.
+An 8 out of 10.
 
 [02:33:00] Whitley Strieber:  
 Yeah, and I'll tell you why.

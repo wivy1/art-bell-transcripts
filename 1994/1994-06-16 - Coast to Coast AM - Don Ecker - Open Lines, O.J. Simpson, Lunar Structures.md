@@ -2368,13 +2368,13 @@ Well, I wonder what you'd be saying if you'd have seen Paula Jones, sweet little
 Yeah. Well, I don't like Bill Clinton much
 
 [01:57:57] Art Bell:  
-On a scale of ten, with ten being really liking him, how much do you like him?
+On a scale of 10, with 10 being really liking him, how much do you like him?
 
 [01:58:02] Caller 27 (Stephen):  
-Minus ten.
+Minus 10.
 
 [01:58:03] Art Bell:  
-Minus ten. Yeah. Are you going to be voting?
+Minus 10. Yeah. Are you going to be voting?
 
 [01:58:10] Caller 27 (Stephen):  
 Not for four years.

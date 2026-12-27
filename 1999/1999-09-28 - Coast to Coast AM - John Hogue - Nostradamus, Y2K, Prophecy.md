@@ -442,7 +442,7 @@ Well, these are the fast black.
 They call them. Well, these guys, I tell you, they run like a wind. You can see the back of them when they about a half a block away before you even recognize what happened.
 
 [00:36:11] Art Bell:  
-All right. Well, I give that story about a six on a scale of ten. I'm not saying what you're saying is not so. I mean, over in the vegetable section. I don't spend enough time in grocery store to. Anybody else out there encounter an alien in the vegetable area of the grocery store? Producers, west of the Rockies. You're on the air. Hello.
+All right. Well, I give that story about a 6 on a scale of 10. I'm not saying what you're saying is not so. I mean, over in the vegetable section. I don't spend enough time in grocery store to. Anybody else out there encounter an alien in the vegetable area of the grocery store? Producers, west of the Rockies. You're on the air. Hello.
 
 [00:36:38] Caller 5 (Dan):  
 Hi. This is Dan in Idaho Falls.

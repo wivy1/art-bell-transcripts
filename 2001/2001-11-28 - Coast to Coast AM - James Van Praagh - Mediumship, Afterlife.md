@@ -308,7 +308,7 @@ This is Dave, WTAQ 1360, Green Bay.
 Yes, sir.
 
 [00:22:29] Caller 6 (Dave):  
-Yeah, I noticed after September the 11th that women suddenly, and I on a scale of zero to ten, I'm about a four or five, and these women in my job in my workplace,
+Yeah, I noticed after September the 11th that women suddenly, and I on a scale of 0 to 10, I'm about a 4 or 5, and these women in my job in my workplace,
 
 [00:22:45] Art Bell:  
 Yes.

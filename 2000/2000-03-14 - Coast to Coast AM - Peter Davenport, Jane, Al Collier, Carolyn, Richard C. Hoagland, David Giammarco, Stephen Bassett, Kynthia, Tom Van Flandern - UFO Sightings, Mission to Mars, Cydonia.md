@@ -518,7 +518,7 @@ Well, I mean, it's funny. The trade papers here in Los Angeles, the Hollywood Re
 It's not that bad.
 
 [00:38:57] Art Bell:  
-No, no, no. Richard, I think, liked it about an eight or a nine on a scale of ten. I liked it about a three or four, not that much, but I was intrigued by what it did say and what it didn't say. In other words, it's an intriguing film to me. And apparently, you felt somewhat the same way, David.
+No, no, no. Richard, I think, liked it about an 8 or a 9 on a scale of 10. I liked it about a 3 or 4, not that much, but I was intrigued by what it did say and what it didn't say. In other words, it's an intriguing film to me. And apparently, you felt somewhat the same way, David.
 
 [00:39:15] David Giammarco:  
 Yeah, and you know, talking, I was doing some interviews for another film this weekend, the Ridley Scott movie Gladiator, and I was talking with you know some of my colleagues again about this, and you know, quite frankly, they were just pretty nonplussed about the whole thing. They were, you know, they had moved on to the next film, and they quite frankly, the film opened, and they didn't care much, too much about it. I had mentioned I had called NASA about this to get their reaction to the movie and what developed from that, and their reaction to me was, wow, you're actually doing real journalism.
@@ -1463,7 +1463,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of 20 years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission to Mars yet?
 
 [01:53:36] Tom Van Flandern:  
-Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a six on a scale of one to ten, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact-based than the movie makers probably gave it credit for themselves.
+Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a 6 on a scale of 1 to 10, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact-based than the movie makers probably gave it credit for themselves.
 
 [01:54:08] Art Bell:  
 Sure. Your criticisms of the movie, if any?

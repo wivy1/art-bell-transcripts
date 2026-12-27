@@ -1465,7 +1465,7 @@ Oh, a rating?
 Not an... Right.
 
 [01:43:22] Caller 22 (Joe):  
-A rating. I would give it a nine on a scale of ten. I could see this being very huge with families and children. Although there's a little bit of salty language.
+A rating. I would give it a 9 on a scale of 10. I could see this being very huge with families and children. Although there's a little bit of salty language.
 
 [01:43:34] Art Bell:  
 Would you say? Would you say the movie of the year?

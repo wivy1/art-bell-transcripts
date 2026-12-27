@@ -1502,13 +1502,13 @@ I mean, you can say you don't recollect.
 No, I'm just trying to make the point that anybody who looks at the wind machines, who's familiar from an engineering standpoint with that equipment, knows it's easy to build. This isn't exotic technology. It's no more difficult to build than cars and trucks. It's just a matter of getting focused. In World War II, for example, our country retooled every major industry in less than 12 months, from peacetime to wartime. Now we could do the same thing now if we were focused. If George Bush says we're going to shift from oil to hydrogen, we're going to do it with wartime speed. Everybody's going to get involved: the oil companies, the utility companies, all of the major industries in the country are all going to understand that's our objective. We're going to get there in five years. We'd be there in less than five years.
 
 [01:31:53] Art Bell:  
-Now, on a scale of one to ten, with ten being an absolute, how likely do you think it is George Bush will make such an announcement? Would that be a one, a four, a five, an eight, a ten?
+Now, on a scale of 1 to 10, with 10 being an absolute, how likely do you think it is George Bush will make such an announcement? Would that be a 1, a 4, a 5, an 8, a 10?
 
 [01:32:05] Harry Braun:  
 Well, he's not going to make it today. But thanks to your program, Art, more people are going to hear about this and get on the phone and get him and Mr. Cheney up to speed.
 
 [01:32:15] Art Bell:  
-Probably be more like about a negative five, right?
+Probably be more like about a negative 5, right?
 
 [01:32:18] Harry Braun:  
 Well, I'll make this point about our president. He has just initiated one of the largest hydrogen fuel programs in the history of the country.

@@ -2356,7 +2356,7 @@ Hi. Hi, Art. This is Alicia calling from Colorado.
 Yes.
 
 [02:39:54] Caller 18 (Alicia):  
-Yeah. Listen, on a scale of one to ten, Emanuel, ten. I am so pleased to hear from a man, a human being, and a black that seems to have a lot of rationale. And it seems like you've been paying attention. And you know what I give the credit to is actual raw experience.
+Yeah. Listen, on a scale of 1 to 10, Emanuel, 10. I am so pleased to hear from a man, a human being, and a black that seems to have a lot of rationale. And it seems like you've been paying attention. And you know what I give the credit to is actual raw experience.
 
 [02:40:20] Emmanuel McLittle:  
 Yes.

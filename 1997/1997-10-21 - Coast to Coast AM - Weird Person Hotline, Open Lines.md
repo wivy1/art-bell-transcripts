@@ -628,7 +628,7 @@ Yeah, yeah, there's that. And Yeah, there's that. Does it offer its user a cigar
 No, but that would be a very good accessory.
 
 [00:50:41] Art Bell:  
-All right. Listen, on a scale of ten, I think you qualify as roughly an eight.
+All right. Listen, on a scale of 10, I think you qualify as roughly an 8.
 
 [00:50:46] Caller 5:  
 Thank you. I appreciate that. And may I just say so that you're not inundated, and I'm not asking to give a phone number, but can I say what city we're in so if people want to call information they could?
@@ -646,7 +646,7 @@ Absolutely. Abco. Yeah.
 And we're in Monticello, Illinois.
 
 [00:51:04] Art Bell:  
-All right. I appreciate your call, and you definitely qualify as an eight out of ten on the scale of weirdness. Now, what I am doing this night, because I got a call earlier from Strange Universe today, and I can already see I'm on the right track here, and they're going to have a weird contest, a weird person contest, and that man definitely qualifies as an entrant. As a matter of fact, he really should enter the Strange Universe Contest, but I thought who better qualified to go out and find strange and weird people than me? And I can assure you, before the night is over, you will definitely agree with me. I do like the Orgasmatron as a name. The world is changing before our very eyes. West of the Rockies, you're on the air. Hello.
+All right. I appreciate your call, and you definitely qualify as an 8 out of 10 on the scale of weirdness. Now, what I am doing this night, because I got a call earlier from Strange Universe today, and I can already see I'm on the right track here, and they're going to have a weird contest, a weird person contest, and that man definitely qualifies as an entrant. As a matter of fact, he really should enter the Strange Universe Contest, but I thought who better qualified to go out and find strange and weird people than me? And I can assure you, before the night is over, you will definitely agree with me. I do like the Orgasmatron as a name. The world is changing before our very eyes. West of the Rockies, you're on the air. Hello.
 
 [00:52:03] Caller 6 (Ken):  
 Yeah, hi, Art. This is Ken in Las Vegas.
@@ -862,7 +862,7 @@ And blow the smog away.
 That's right. That's exactly right. I've also seen nine UFOs, four of which, in my opinion, were driven by something other than human. I've invented things like the spider leg vehicle, arms and legs fit into independent suspension slash suit. In other words, you put your, you put the vehicle on like a spacesuit, and all your arms and your legs they fit into the independent axles, which have tires on each end.
 
 [00:59:47] Art Bell:  
-All right. Well, I think I've got the picture, and I'm giving you a five out of ten on the weird scale. Keep at it, sir. This is Coast to Coast AM.
+All right. Well, I think I've got the picture, and I'm giving you a 5 out of 10 on the weird scale. Keep at it, sir. This is Coast to Coast AM.
 
 [01:01:14] Art Bell:  
 I'm holding open one line for weird people, and I really mean weird, not just a little weird. You've got to be very weird. Anyway, that line is normally my first-time caller line. All right, a fax here. Art, will you allow Hancock and Bauval to reply to Hawass's statements? I'm sure you agree. That would only be fair. Welcome home. Get well. Thank you. Yes, of course, I would allow Hancock and Bauval on to counter the statements made by Zahi Hawass. Of course, I would. So, if anybody out there wants to contact them and let them know that I have issued an invitation for them to respond, they're more than welcome to come on the air. On my weird person line, you are on the air. Good morning.
@@ -1009,7 +1009,7 @@ Get me by email or snail mail or however you can get it to me privately. The num
 Yeah, well, I will get. You know, like I say, it's going to be a couple weeks before I get connected back up to the internet. But when I get connected back up to the internet, I will send you an email with the doctor's name and two phone numbers.
 
 [01:07:43] Art Bell:  
-All right, wonderful. I'll look forward to it. Thank you very much. I give that man a seven. You know, lacking documentation, of course, at this point. I give him a seven on a scale of weirdness. Pretty cool. Rh equal blood. Blood that prevents colds or even a serious flu. We need that man's blood, don't we? West of the Rockies, you're on the air. Good morning. No, wait a minute. Push the button. There we go. West of the Rockies. Now you're on the air. Hello,
+All right, wonderful. I'll look forward to it. Thank you very much. I give that man a 7. You know, lacking documentation, of course, at this point. I give him a 7 on a scale of weirdness. Pretty cool. Rh equal blood. Blood that prevents colds or even a serious flu. We need that man's blood, don't we? West of the Rockies, you're on the air. Good morning. No, wait a minute. Push the button. There we go. West of the Rockies. Now you're on the air. Hello,
 
 [01:08:15] Caller 10:  
 Mr. Bell.
@@ -1393,10 +1393,10 @@ Oh my God!
 And of course, I value those greatly.
 
 [01:20:36] Art Bell:  
-All right. Well, contact me privately because I've got some very famous nails for you. We've got a break here at the top of the hour. Nine on a scale of ten.
+All right. Well, contact me privately because I've got some very famous nails for you. We've got a break here at the top of the hour. 9 on a scale of 10.
 
 [01:21:50] Art Bell:  
-Good morning, everybody. We are doing many things this morning. Nothing tremendously important, but a lot of fun. I've got a special weird person line open. Now, why would I open a line for weird people? Well, because earlier in the day I got a call from Strange Universe, you know the TV show, and they wanted me to be a judge. They're going to have a weird person contest, and I've been invited to be one of five judges. And I thought, well, I have a program. I have weird people, maybe even more than the average. And so I thought I would open a line for weird people, and I am so far not disappointed. Now the caller just before the top of this last hour definitely was a nine on a scale of ten. I mean, we're talking about a man who watched Faces of Death 27 times and finds it erotic. We're talking about a man who collects toenails. He had an entire coffee can full of toenails. Some of them from famous people. In fact, some of them even labeled as Madonna's toenails. And here too is a man who followed an ant on his hands and knees for five hours until it fooled him by going down a storm drain. I'm giving him a good nine out of ten. Then there was an earlier fellow who has invented and possibly patented, I forgot to ask about that, orgasm machines. One for men, one for women. Here's somebody faxing. Art, tell your caller I will sell my toenails for 20¢ each. I'm broke. Signed, Tom. And this, I guess, on a more serious note, Dale from Atlanta, Georgia, just heard on ABC News thousands of seabirds found dead in Alaska due to starvation. El Nino is what's being blamed. The quickening. Oh, and that reminds me. He says the quickening continues. It's from Dale. East of the Rockies, you're on the air. Good morning.
+Good morning, everybody. We are doing many things this morning. Nothing tremendously important, but a lot of fun. I've got a special weird person line open. Now, why would I open a line for weird people? Well, because earlier in the day I got a call from Strange Universe, you know the TV show, and they wanted me to be a judge. They're going to have a weird person contest, and I've been invited to be one of five judges. And I thought, well, I have a program. I have weird people, maybe even more than the average. And so I thought I would open a line for weird people, and I am so far not disappointed. Now the caller just before the top of this last hour definitely was a 9 on a scale of 10. I mean, we're talking about a man who watched Faces of Death 27 times and finds it erotic. We're talking about a man who collects toenails. He had an entire coffee can full of toenails. Some of them from famous people. In fact, some of them even labeled as Madonna's toenails. And here too is a man who followed an ant on his hands and knees for five hours until it fooled him by going down a storm drain. I'm giving him a good 9 out of 10. Then there was an earlier fellow who has invented and possibly patented, I forgot to ask about that, orgasm machines. One for men, one for women. Here's somebody faxing. Art, tell your caller I will sell my toenails for 20¢ each. I'm broke. Signed, Tom. And this, I guess, on a more serious note, Dale from Atlanta, Georgia, just heard on ABC News thousands of seabirds found dead in Alaska due to starvation. El Nino is what's being blamed. The quickening. Oh, and that reminds me. He says the quickening continues. It's from Dale. East of the Rockies, you're on the air. Good morning.
 
 [01:25:50] Caller 14:  
 Good morning, Mr. Bell.
@@ -1888,7 +1888,7 @@ That's right. That's exactly right. Now you what size rocks? I mean, did you eat
 Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a 5-pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
 
 [01:42:54] Art Bell:  
-Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of ten.
+Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of 10.
 
 [01:43:02] Caller 16:  
 Ah, sir, it doesn't end there, but I don't know if you have enough time for me.
@@ -1930,7 +1930,7 @@ Yeah. Sure, I can do that. All right. I'll look forward to your. I'll think of y
 Rock man.
 
 [01:43:48] Art Bell:  
-All right. All right. Thank you. Okay. What do you folks think? That deserves a good eight out of ten.
+All right. All right. Thank you. Okay. What do you folks think? That deserves a good 8 out of 10.
 
 [01:45:24] Art Bell:  
 Well, as you can see, I'm doing weird tonight, and I'm definitely not disappointed. We've had some real winners thus far. What do you folks think, Tony? Anyway, it continues. If you think you qualify as an exceptionally weird person for one reason or another, I have my weird person line open since I'm going to be an official judge in a contest of this sort. I thought I might prepare, and there probably is no way to prepare for something like this. So anyway, that's what we're doing for whatever that's worth.
@@ -1990,7 +1990,7 @@ You probably scare people.
 Well, if I scare people, I think maybe they're neurotic, you know. Well, there is that. Seemingly, however, my behavior would be taken as neurotic, but in a sense, well, I'd be normal because the only way we can,
 
 [01:49:14] Art Bell:  
-You know, normal is a strange kind of word anyway. I mean, what's normal? The only way you can suggest that something is normal is by averages. In other words, that say nine out of ten people would say you're neurotic or strange, and so by that measure, I suppose we could say you are, according to the norm, neurotic. That doesn't necessarily make you so, but there's a good chance you are.
+You know, normal is a strange kind of word anyway. I mean, what's normal? The only way you can suggest that something is normal is by averages. In other words, that say 9 out of 10 people would say you're neurotic or strange, and so by that measure, I suppose we could say you are, according to the norm, neurotic. That doesn't necessarily make you so, but there's a good chance you are.
 
 [01:49:39] Caller 17:  
 Yeah, there's a psychiatrist that's dead now named R. D. Laing, who spoke to this whole thing, and he said the people that go around the way they do in everyday society, robotic like dead. Yep. This is actually more abnormal than the so-called neurotic. In other words, yeah. The way people pass each other by in everyday society, and
@@ -2086,7 +2086,7 @@ What is the most interesting answer you ever got to your question?
 Basically, I guess it runs along the lines of some of the same things that people say that, you know, just the fact that we have arms and legs here and are standing up is like a miracle in itself. Like that very fact, you know. I mean,
 
 [01:53:03] Art Bell:  
-What is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about five on a scale of ten. East of the Rockies, you're on the air, hi.
+What is for a lot of people. All right, sir. Well, I appreciate the call. I can imagine that you would have some difficulty in a small Pennsylvania town walking around asking people that kind of question. So yes, you're weird. Probably though, no more than say about 5 on a scale of 10. East of the Rockies, you're on the air, hi.
 
 [01:53:27] Caller 18 (Ray):  
 Hi, Art. This is Ray from Peoria. How you doing?

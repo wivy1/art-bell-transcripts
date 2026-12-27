@@ -2194,7 +2194,7 @@ Yes.
 Like you're talking about all the bad things that are happening and stuff that are going on. But I always wonder like the topics you bring up are never about like the actual people on the planet who are doing like causing the suffering of like mankind. As far as like the environmental destruction, you never attack the people who are doing it. Or as far as like.
 
 [03:14:08] Art Bell:  
-Well, they won't talk. I mean, it's like let's say that I determined there was a factory with smokestacks emitting all kinds of crap into the air. All right. Right. So I'm going to call them up and I'm going to say, listen, I'd like to have the president of your company or a public relations guy, on the air to talk about what you're emitting into the air. Now, what do you think the odds are that they're going to come on the air? I mean, just like on a scale of one to ten.
+Well, they won't talk. I mean, it's like let's say that I determined there was a factory with smokestacks emitting all kinds of crap into the air. All right. Right. So I'm going to call them up and I'm going to say, listen, I'd like to have the president of your company or a public relations guy, on the air to talk about what you're emitting into the air. Now, what do you think the odds are that they're going to come on the air? I mean, just like on a scale of 1 to 10.
 
 [03:14:33] Caller 25 (Todd):  
 Oh, they won't. But you can still name names.

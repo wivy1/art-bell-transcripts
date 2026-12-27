@@ -1648,16 +1648,16 @@ Oh, never say that to me. All right, stay right where you are then, and we will 
 Dr. Harold Levison is my guest. He is a senior research fellow, Department of Space Sciences Instrumentation and Space Research Division, with the Southwest Research Institute. We're talking about the Mars meteorite that apparently harbors life. We're talking about Europa and beyond, and we'll get back to the good doctor in just a moment.
 
 [02:13:48] Art Bell:  
-Dr. Levison, on a scale of one to ten, how exciting is this meteorite signs of life or life within the meteorite? How exciting a scientific discovery is it?
+Dr. Levison, on a scale of 1 to 10, how exciting is this meteorite signs of life or life within the meteorite? How exciting a scientific discovery is it?
 
 [02:14:04] Harold Levison:  
-It's cautiously a ten.
+It's cautiously a 10.
 
 [02:14:06] Art Bell:  
 Wow.
 
 [02:14:06] Harold Levison:  
-The reason why I think, like, I think it's one of the most important scientific discoveries, if it's right, in the century. I, the idea that there's life elsewhere than on the Earth is really a spectacular discovery. Now, that's not what this is, but it really is sort of leading in that direction. So, I cautiously give it a ten.
+The reason why I think, like, I think it's one of the most important scientific discoveries, if it's right, in the century. I, the idea that there's life elsewhere than on the Earth is really a spectacular discovery. Now, that's not what this is, but it really is sort of leading in that direction. So, I cautiously give it a 10.
 
 [02:14:34] Art Bell:  
 If in the next few years they recover a lot more meteorites, or some more meteorites, and also discover fossilized life of varying sorts, or even something more exciting like plant life or a small animal fossils, or something like that, I take it then the excitement level would go through the roof.

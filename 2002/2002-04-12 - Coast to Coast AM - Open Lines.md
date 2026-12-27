@@ -1598,7 +1598,7 @@ Well, did they come down, as in from the sky, and then below Earth, or did they 
 First contact with alien beings was a little experience we had at a thing called Philadelphia Experiment.
 
 [01:16:07] Art Bell:  
-That would be Al Bielek's thing. All right, sir. Thank you very, very much. Well, what grade do you give that story? Man who claims he worked at Area 51 had an awful lot of details there about underground stuff. Scale of one to ten. What do you give that? With ten being unimpeachable. With one being, you've got to be kidding. First-time caller line, you are on the air. Hello.
+That would be Al Bielek's thing. All right, sir. Thank you very, very much. Well, what grade do you give that story? Man who claims he worked at Area 51 had an awful lot of details there about underground stuff. Scale of 1 to 10. What do you give that? With 10 being unimpeachable. With 1 being, you've got to be kidding. First-time caller line, you are on the air. Hello.
 
 [01:16:40] Caller 13 (Jeffrey):  
 Art, for whom the nocturnal bell tolls.

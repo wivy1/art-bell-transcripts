@@ -884,7 +884,7 @@ Oh, wait till you see it. It's going to be. I think it's going to be the movie o
 Wow.
 
 [01:14:14] Art Bell:  
-And those who have called me, you know, I've got some friends in Hollywood that have been to the opening, and they're all raving about it. Ten on a scale of ten. So this is going to be a big event.
+And those who have called me, you know, I've got some friends in Hollywood that have been to the opening, and they're all raving about it. 10 on a scale of 10. So this is going to be a big event.
 
 [01:14:26] Caller 15 (Lily):  
 Yeah, but I mean, I was really amazed at the preview. That's I mean, they took it serious. They have Whitley Strieber and all those guys on there.

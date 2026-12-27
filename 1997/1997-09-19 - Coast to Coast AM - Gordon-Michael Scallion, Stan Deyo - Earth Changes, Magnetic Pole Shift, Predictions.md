@@ -1007,7 +1007,7 @@ Well, it's you know, waterfront property has high value regardless of what's hap
 Oh yes.
 
 [01:53:44] Gordon-Michael Scallion:  
-And as long as we're willing to, you know, to bail out mass problems, we will continue to do these kind of things. It'll eventually come to the point where the money will not be there to do that. The number of crises and the amount of money being poured into natural disasters is already unprecedented. If you look at the last couple of years, it's just like it's unfathomable how much money has gone. And we're not even at what I call level two yet of a scale of one to one hundred. We're just the beginning stages.
+And as long as we're willing to, you know, to bail out mass problems, we will continue to do these kind of things. It'll eventually come to the point where the money will not be there to do that. The number of crises and the amount of money being poured into natural disasters is already unprecedented. If you look at the last couple of years, it's just like it's unfathomable how much money has gone. And we're not even at what I call level 2 yet of a scale of 1 to 100. We're just the beginning stages.
 
 [01:54:18] Art Bell:  
 Well, you must not be the only one who knows because insurance companies are beginning to stop underwriting, refusing to underwrite in a lot of cases. And I can only presume they must know something.

@@ -1523,13 +1523,13 @@ You can melt a Buick.
 It's just a matter of how much of it you want to put in, and that's pretty much limited by how much you need and how big is your pocketbook. But an efficient home, $6,000 to $15,000, less than $10,000 for a wind system. If you're fortunate enough to have a creek in your backyard with some falls, some drop to it, you can get off for as little as $4,000 or $5,000 for a microhydro system. But that's most folks don't have that. Solar is the dominant renewable energy source for folks making their own electricity because the sun is freely and democratically delivered to us all daily, so
 
 [01:38:15] Art Bell:  
-It sure is. Let me see if I can get you in some trouble. I'm hesitant to do this, but I just I can't resist. The Bush administration just submitted its energy plan. How would you rate the Bush energy plan on a scale of one to ten? Ten being fantastic, fabulous, best thing you ever heard. Zero being well, obviously what zero would be. How would you rate it?
+It sure is. Let me see if I can get you in some trouble. I'm hesitant to do this, but I just I can't resist. The Bush administration just submitted its energy plan. How would you rate the Bush energy plan on a scale of 1 to 10? 10 being fantastic, fabulous, best thing you ever heard. 0 being well, obviously what 0 would be. How would you rate it?
 
 [01:38:48] Richard Perez:  
-About minus three.
+About minus 3.
 
 [01:38:50] Art Bell:  
-Minus three, huh?
+Minus 3, huh?
 
 [01:38:52] Richard Perez:  
 Yeah, I just finished an editorial for Home Power where I termed it suicidal and terminally stupid.

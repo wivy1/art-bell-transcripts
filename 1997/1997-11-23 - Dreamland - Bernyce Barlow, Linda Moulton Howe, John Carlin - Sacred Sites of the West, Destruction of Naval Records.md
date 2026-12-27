@@ -182,7 +182,7 @@ Well let's just get right down to the science and the larger organizations that 
 Right.
 
 [00:34:26] Bernyce Barlow:  
-Okay. Their latest report is if — how low are the Earth's magnetics — we put it on a scale of one to ten, okay? With ten being the highest?
+Okay. Their latest report is if — how low are the Earth's magnetics — we put it on a scale of 1 to 10, okay? With 10 being the highest?
 
 [00:34:38] Art Bell:  
 Yes.

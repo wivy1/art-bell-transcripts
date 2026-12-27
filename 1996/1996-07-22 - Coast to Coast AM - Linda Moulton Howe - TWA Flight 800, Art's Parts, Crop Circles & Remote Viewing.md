@@ -452,7 +452,7 @@ Yes.
 Didn't Ross Perot warn us about a giant sucking sound from Mexico?
 
 [00:34:37] Art Bell:  
-Yes, he did, sir. Thank you. That's at least seven on a scale of ten. The giant sucking sound. Ah, yes, good old Ross Perot, and he's going to run again, you know. West of the Rockies, you are on the air. Hi.
+Yes, he did, sir. Thank you. That's at least 7 on a scale of 10. The giant sucking sound. Ah, yes, good old Ross Perot, and he's going to run again, you know. West of the Rockies, you are on the air. Hi.
 
 [00:34:53] Caller 7 (Tim):  
 Good evening, Art. Hi. Tim in Denver.
@@ -4163,7 +4163,7 @@ But there are also degrees of evil.
 Yes.
 
 [03:10:57] Art Bell:  
-And on a scale of ten, in my estimation, I don't care what this guy says, he's a ten.
+And on a scale of 10, in my estimation, I don't care what this guy says, he's a 10.
 
 [03:11:03] Caller 56 (Josh):  
 At least.

@@ -1860,7 +1860,7 @@ The story I heard said that there was chuckling going on in the background.
 Yeah.
 
 [02:43:11] Art Bell:  
-Yeah. Well, when people call and tell me a story like that, and I hear laughing in the background, you know, the credibility level goes from whatever it is, six or seven on a scale of ten, right down to about zero. The laughing in the background-that gives it away. First-time caller line, you're on the air. Hello.
+Yeah. Well, when people call and tell me a story like that, and I hear laughing in the background, you know, the credibility level goes from whatever it is, 6 or 7 on a scale of 10, right down to about 0. The laughing in the background-that gives it away. First-time caller line, you're on the air. Hello.
 
 [02:43:30] Caller 17:  
 Hello. Good evening, Art.

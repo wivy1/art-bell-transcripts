@@ -967,10 +967,10 @@ They probably could not resist.
 Yeah, I bet you they couldn't.
 
 [01:01:48] Art Bell:  
-How would you rate the movie on a scale of one to ten? How would you rate it?
+How would you rate the movie on a scale of 1 to 10? How would you rate it?
 
 [01:01:54] Caller 18 (Tim):  
-I'd have to split the rating from special effects, probably a nine, but it was so full of political correctness and so full of. Oh, I don't know. Yeah, I don't know. I don't. I didn't really appreciate the way that it was portrayed. I think that it was just there was too much propaganda in it.
+I'd have to split the rating from special effects, probably a 9, but it was so full of political correctness and so full of. Oh, I don't know. Yeah, I don't know. I don't. I didn't really appreciate the way that it was portrayed. I think that it was just there was too much propaganda in it.
 
 [01:02:19] Art Bell:  
 Well,
