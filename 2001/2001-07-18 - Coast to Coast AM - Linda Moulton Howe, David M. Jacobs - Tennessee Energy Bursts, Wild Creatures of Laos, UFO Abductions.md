@@ -5,13 +5,13 @@
 **Topics:** Tennessee Energy Bursts, Wild Creatures of Laos, UFO Abductions  
 
 [00:00:00] Art Bell:  
-Now from Philadelphia, Pennsylvania comes Linda Moulton Howe. She is a crop circle investigator, actually investigator of all things kind of strange and unusual. That's Linda, and that's our Linda. She recently hopped off to Laos, something she probably should not have done. It's a very dangerous place, remains that, with a lot of- a pretty wild life, and a lot of landmines that were planted, frankly, by both sides and remain there. So it's a very dangerous place to go. Nevertheless, she went. She also is very much onto the story that we brought you last night about the incredible occurrences at the radio station in Tennessee, WJKM, in Hartsville, Tennessee. A remarkable story with photographs of those birds that apparently were scorched out of midair. It's just a remarkable story. Here from Philadelphia is Linda Moulton Howe. Linda, hi.
+Now from Philadelphia, Pennsylvania comes Linda Moulton Howe. She is a crop circle investigator, actually investigator of all things kind of strange and unusual. That's Linda, and that's our Linda. And she recently hopped off to Laos, something she probably should not have done. It's a very dangerous place, remains that, with a lot of pretty wildlife in the area and a lot of landmines that were planted, frankly, by both sides and remain there. So it's a very dangerous place to go. Nevertheless, she went. She also is very much onto the story that we brought you last night about the incredible occurrences at the radio station in Tennessee, WJKM, in Hartsville, Tennessee. A remarkable story with photographs of those birds that apparently were scorched out of midair. It's just a remarkable story. Here from Philadelphia is Linda Moulton Howe. Linda, hi.
 
 [00:00:57] Linda Moulton Howe:  
-Art, hi there. And I do have some developing news today about that story. But first, I would like to let coasters here in Arizona know that I'll be in Phoenix Friday night, July 20th, day after tomorrow, to speak about my latest book, Mysterious Lights and Crop Circles. The location would be Vision Quest Bookstore at 2212 North Scottsdale Road, just south of Oak Street. I will have lots of color slides and video excerpts of mysterious lights, crop formations, and scientific research. The program by Mishka Productions begins at 7 p.m. and I would like to meet Coast listeners there. For tickets and information, I have a phone number that you can call for ticket information to this *Mysterious Lights and Crop Circles* presentation this Friday, day after tomorrow, July 20th, at the Vision Quest Bookstore. Sorry.
+Art, hi there. And I do have some developing news today about that story. But first, I would like to let coasters here in Arizona know that I'll be in Phoenix Friday night, July 20th, day after tomorrow, to speak about my latest book, Mysterious Lights and Crop Circles. The location would be Vision Quest Bookstore at 2212 North Scottsdale Road, just south of Oak Street. I will have lots of color slides and video excerpts of mysterious lights, crop formations, and scientific research. The program by Mishka Productions begins at 7 p.m. and I would like to meet Coast listeners there. For tickets and information, I have a phone number that you can call for ticket information to this *Mysterious Lights and Crop Circles* presentation this Friday, day after tomorrow, July 20th, at the Vision Quest Bookstore.
 
 [00:01:48] Art Bell:  
-Fire away. What is it?
+All right, fire away. What is it?
 
 [00:01:49] Linda Moulton Howe:  
 And that number is 480-970-8543. Again, 480-970-8543. And come introduce yourself to me. Now I have updates on that strange Hartsville, Tennessee energy burst that damaged the transmitter, phone lines, computer equipment, and killed at least 60 birds at 10:45 a.m. on July 6th at Country Music Radio Station WJKM and the surrounding area. Today, I learned from Ted Randall that dead birds with burned wings were found all over Hartsville City Park, and that is a diameter of at least a mile. In fact, in the afternoon of that same day, power surges and dimming were reported at an insurance company more than a mile from WJKM.
@@ -22,14 +22,17 @@ Oh, no kidding.
 [00:02:43] Linda Moulton Howe:  
 Yes, and this afternoon, I talked with Ted Randall and Dave Fluehe, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fluehe was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
 
-[00:03:23] Dave Fluehe (recording):  
-Again, huh? The only thing that I noticed was that the lights had dimmed once. The computers kind of flickered, and I said, "What in the world was that?" to one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once. And when I was there, actually, the electrician came in and looked at the breaker box.
+[00:03:24] Art Bell:  
+Hmm. Again, huh?
+
+[00:03:27] Dave Fluehe (recording):  
+The only thing that I noticed was that the lights had dimmed once. The computers kind of flickered, and I said, "What in the world was that?" to one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once. And when I was there, actually, the electrician came in and looked at the breaker box.
 
 [00:03:52] Linda Moulton Howe (recording):  
 And this insurance company is how far from the radio station and the newspaper?
 
 [00:03:57] Dave Fluehe (recording):  
-Would probably be willing to say maybe a mile and a half.
+I would probably be willing to say maybe, maybe a mile and a half.
 
 [00:04:02] Linda Moulton Howe (recording):  
 A mile and a half?
@@ -41,10 +44,16 @@ Yeah, a mile and a half.
 And had they had any computer equipment actually go out, or?
 
 [00:04:08] Dave Fluehe (recording):  
-No, it wasn't smoke. There was nothing there that was smoky. Just there was a real groaning sound like Ted had described. It was like a-
+No, it wasn't smoke. There was nothing there that was smoked. It just- there was a real groaning sound like Ted had described. It was like a-
 
 [00:04:16] Linda Moulton Howe (recording):  
-Oh, they had a morning impact out there as there had been at the radio station and the newspaper in the center of town, and then you're there in the afternoon, and you're experiencing firsthand seeing lights flicker.
+So they had a morning impact out there as there had been at the radio station and the newspaper in the center of town, and then you're there in the afternoon-
+
+[00:04:25] Dave Fluehe (recording):  
+Right.
+
+[00:04:25] Linda Moulton Howe (recording):  
+and you're experiencing firsthand seeing lights flicker.
 
 [00:04:28] Dave Fluehe (recording):  
 And that's all. Hearing what the electrician has to say, they couldn't figure it out. It baffled the heck out of them.
@@ -62,22 +71,34 @@ Did it burn those up?
 No. I believe a lot of the energy entered through the antenna system, but there was. It's not just a cut and dry thing. In other words, you're not dealing with everything's properly grounded. I mean, Dave will account for that.
 
 [00:05:06] Dave Fluehe (recording):  
-Yeah, yeah, it is. Everything is grounded and grounded and grounded and bypassed and grounded some more. You know. So it's not a lack of a ground. You know.
+Yeah, yeah, it is.
 
-[00:05:14] Ted Randall (recording):  
-I don't think so either. It was also suggested by a, I guess, a physicist, that it was probably a lightning strike that would do this. And my comment was is that I mean I've dealt with lightning over and over again, putting stations back on the and repairing all sorts of damage from lightning. And I've seen dead animals and things around tower sites. Yeah, but there was no lightning on Friday. Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many square. I mean, we've got at least a mile in diameter.
+[00:05:08] Ted Randall (recording):  
+Everything is grounded and grounded and grounded and bypassed and grounded some more. You know. So it's not a lack of a ground. You know, and-
+
+[00:05:14] Dave Fluehe (recording):  
+Yeah. I don't think so either.
+
+[00:05:16] Ted Randall (recording):  
+It was also suggested by a, I guess, a physicist, that it was probably a lightning strike that would do this. And my comment was is that I mean I've dealt with lightning over and over again, putting stations back on the- and repairing all sorts of damage from lightning. And I've seen dead animals and things around tower sites, but-
+
+[00:05:38] Dave Fluehe (recording):  
+Yeah, but there was no lightning on Friday.
+
+[00:05:39] Ted Randall (recording):  
+Well, they were talking about clear day, clear sky lightning, a phenomenon that takes place. But even then, these birds were from one end of city park to the other, which is how many square. I mean, we've got at least a mile in diameter.
 
 [00:05:53] Dave Fluehe (recording):  
-Right. I actually picked up one of the dead birds of several days after I apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
+Right. I actually picked up one of the dead birds several days after I had- apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
 
 [00:06:08] Linda Moulton Howe (recording):  
 It did not look like microwave.
 
 [00:06:09] Dave Fluehe (recording):  
-No, it did not look like microwave radiation. It looked like that there could be a possibility of electrostatic discharge. When I looked at the bird, it looked like it had been fried.
+No, it did not look like microwave radiation. It looked like that there could be a possibility of electrostatic discharge. When I looked at the bird, it looked like it had been fried. But-
 
-[00:06:19] Linda Moulton Howe (recording):  
-Ted, this morning at 4 a.m. on you had another power surge at the radio station that caused more problems.
+[00:06:18] Linda Moulton Howe (recording):  
+And Ted, this morning at 4 a.m. on- you had another power surge at the radio station that caused more problems.
 
 [00:06:27] Ted Randall (recording):  
 Right, and I'm just very curious. Did you lose power in Hartsville this morning, or do you know?
@@ -221,7 +242,7 @@ This is on- Yeah, this is on the trail of the most recent sightings have been as
 
 In Chinese literature, there are descriptions about, quote, "gigantic apes" in the far south of China. A Ming Dynasty dictionary mentions a yellow-haired ape with a human face and with human feet that they called Sing-sing, and this was known in the area that extended down from China to what we would know today as Vietnam and Laos.
 
-And in the war, there were very important stories that came out of the Vietnam War, in which in one there was a downed helicopter and it had four crew members, and the four crew members were found dead, obviously as a result of the crash. But nearby there were four North Vietnamese soldiers, and when they were examined, there was not a single bullet or any combat wounds on the North Vietnamese. Of those North Vietnamese had their backs broken, and when the rescue patrol was doing the examination, some of the Laotians that were with them looked around and murmured what was translated as the hairy, meaning, was responsible. And then 1968, there was another incident. It was only about 100 kilometers north of this first helicopter crash, and this time it was a U.S. fighter plane. The pilot was shot down when he had ejected, and he was found hanging by his parachute in a tree above the river. He was very badly wounded, sort of semi-conscious, but our guys got there in time for him to tell them that the two North Vietnamese that were found dead near the foot of a tree near him, where he was hanging in his parachute. They again had no visible wounds, and the pilot said that quote a big gorilla had killed the two Vietnamese below, and their backs were also broken.
+And in the war, there were very important stories that came out of the Vietnam War, in which in one there was a downed helicopter and it had four crew members, and the four crew members were found dead, obviously as a result of the crash. But nearby there were four North Vietnamese soldiers, and when they were examined, there was not a single bullet or any combat wounds on the North Vietnamese. But each of those North Vietnamese had their backs broken, and when the rescue patrol was doing the examination, some of the Laotians that were with them looked around and murmured what was translated as the hairy, meaning, was responsible. And then 1968, there was another incident. It was only about 100 kilometers north of this first helicopter crash, and this time it was a U.S. fighter plane. The pilot was shot down when he had ejected, and he was found hanging by his parachute in a tree above the river. He was very badly wounded, sort of semi-conscious, but our guys got there in time for him to tell them that the two North Vietnamese that were found dead near the foot of a tree near him, where he was hanging in his parachute. They again had no visible wounds, and the pilot said that quote a big gorilla had killed the two Vietnamese below, and their backs were also broken.
 
 Now these are the sort of the context and history of many reports. And then there is the famous Minnesota Iceman, which is a very complicated and amazing story. But it's because of the work of a Dr. Bernard Heuvelmans back in December of 1968, he heard about this farm in Minnesota that was supposed to have some kind of human ape creature frozen in a block of ice on a farm, he got the science writer back then, Ivan Sanderson, to go with him to that farm. And the scientist, known really basically on a worldwide basis as the leading cryptozoologist of the day, he spent three days doing meticulous notes, drawings, even photographs, did measurements as best he could through the ice. And he wrote up in a book that was published called "L'Homme de Néanderthal est toujours vivant," which is the man or the Neanderthal man is always living. And it was about this creature that he described as being a hominid, meaning it would walk on two legs. And he got an artist to take all of the sketches that he had made in the ice, and then try to take the laying down position and raise it up as artists can do, reconstituting the lying down position for an erect position. And this drawing from Dr. Heuvelmans' work in 1968 is a drawing that Bang Productions out of Hong Kong arranged with one of the Laos Department of Ministry departments to have distributed in one of the villages that we went to. And it is so interesting because both in our work and in other scientists' work, people have a positive reaction to this hairy hominid, and all of this is to say that there is a current as well as a past context for these tall, bigfoot, Sasquatch-type creatures, and they are mostly described in an area that is near the Vietnam border on the Laos side that climatologists and geologists tell us has remained unchanged since the time of the dinosaurs. Even the ice ages did not touch it. And when you start moving into this country, there is a primeval feeling about it. It's as if anything could be up in those rugged mountains, and the villagers will tell you that no one goes into those mountains.
 
