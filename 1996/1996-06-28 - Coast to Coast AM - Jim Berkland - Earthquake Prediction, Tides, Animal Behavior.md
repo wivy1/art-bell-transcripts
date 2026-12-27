@@ -563,19 +563,37 @@ Oh no, I'll see it. And the reason I mentioned Charles Watson is because Charles
 Oh yes.
 
 [00:33:10] Art Bell:  
-And his answer was a very quick yes. What would yours be?
+And his answer was a very quick yes.
+
+[00:33:13] Jim Berkland:  
+Uh-huh.
+
+[00:33:13] Art Bell:  
+What would yours be?
 
 [00:33:14] Jim Berkland:  
 Yes, no question.
 
 [00:33:15] Art Bell:  
-No
+No question.
 
 [00:33:16] Jim Berkland:  
-Question. I would like to know where the fault was, so I had at least I wasn't straddling the fault. I wouldn't like to do the splits. Right,
+I would like-
+
+[00:33:17] Art Bell:  
+Mm.
+
+[00:33:17] Jim Berkland:  
+to know where the fault was, so I had at least- I wasn't straddling the fault.
+
+[00:33:21] Art Bell:  
+Um, so you-
+
+[00:33:21] Jim Berkland:  
+I wouldn't like to do the splits.
 
 [00:33:22] Art Bell:  
-But other than that, you'd stand relatively at the epicenter.
+Right, but other than that, you'd stand relatively at the epicenter.
 
 [00:33:26] Jim Berkland:  
 Oh, absolutely. People say, "Well, are you leaving the state as I will be next week because of this window? And you know, absolutely not. I would hate to miss something. I'm hoping it happens early on before I leave.
@@ -963,13 +981,19 @@ That's about the only place that's still shaking really strongly.
 Well, I know, but wouldn't something like that potentially produce a tsunami?
 
 [01:00:55] Jim Berkland:  
-Oh, it could. A tsunami requires up and down motion on the seafloor, so the San Andreas fault isn't going to give you much of a tsunami. It's Like if you have a big dishpan full of water and there's a dish, a big platter in the bottom. If you pick the platter up by the edge and just slip it out. Nothing happens.
+Oh, it could. A tsunami requires up and down motion on the seafloor, so the San Andreas fault isn't going to give you much of a tsunami.
+
+[01:01:03] Art Bell:  
+Mm-hmm.
+
+[01:01:03] Jim Berkland:  
+It's like if you have a big dishpan full of water and there's a dish, a big platter in the bottom. If you pick the platter up by the edge and just slip it out, nothing happens.
 
 [01:01:11] Art Bell:  
-All right, we're going
+All right, we're going to-
 
 [01:01:12] Jim Berkland:  
-To pick it up straight. It's going to make the water well over the top.
+But if you pick it up straight, it's going to make the water well over the top.
 
 [01:01:15] Art Bell:  
 I've got you. All right, stay put. We'll be right back to you and your calls. Jim Berkland, back in a moment.

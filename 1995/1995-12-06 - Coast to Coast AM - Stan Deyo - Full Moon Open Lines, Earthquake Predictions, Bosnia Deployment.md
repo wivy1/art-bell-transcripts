@@ -542,19 +542,25 @@ Look, if Michael New wants to do it the way he's doing it, that's fine. He can d
 Yeah. Well, I didn't mean to call him. Give you a hard time. I love your show.
 
 [00:55:21] Art Bell:  
-Well, I appreciate
+Well, I appreciate that.
 
 [00:55:22] Caller 9 (Rob):  
-That. I just happened to go across it one night, and I listen. I get off work at 2 a.m. here Eastern Time, and that's when it comes on, and I love it.
+I just happened to go across it one night, and I listen. I get off work at 2 a.m. here Eastern Time, and that's when it comes on, and I love it.
 
 [00:55:29] Art Bell:  
-Look, if I didn't have people giving me a hard time, I wouldn't have a show.
+Look, if I didn't have-
+
+[00:55:30] Caller 9 (Rob):  
+But I-
+
+[00:55:30] Art Bell:  
+If I didn't have people giving me a hard time, I wouldn't have a show.
 
 [00:55:33] Caller 9 (Rob):  
-Well, that's right. Well, that's what I like about the show: no call screeners. There's some local shows here that have call screeners, and half the time they won't let me through. So, all right.
+Well, that's right. Well, that's one thing I like about your show: no call screeners. There's some local shows here that have call screeners, and half the time they won't let me through. So-
 
 [00:55:41] Art Bell:  
-Well, I appreciate your call.
+All right. Well, I appreciate your call.
 
 [00:55:42] Caller 9 (Rob):  
 I love your show, and you have a good evening.
@@ -2693,19 +2699,19 @@ Well, it's about twenty-three below here and no snow.
 That's weird.
 
 [02:42:25] Caller 41 (Dan):  
-And I think that guy just called us, headed out to Bristol Bay in January on that factory trawler, got a lot more to worry about than earthquakes. You get 40 and 50 foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
+And I think that guy just called that's headed out to the Bristol Bay in January on that factory trawler got a lot more to worry about than earthquakes. You get 40- and 50-foot seas in January out in Bristol Bay, and they've been known to take down a few trawlers from time to time.
 
 [02:42:42] Art Bell:  
 Really?
 
 [02:42:44] Caller 41 (Dan):  
-There is.
+There is-
 
 [02:42:44] Art Bell:  
 That's not my idea of a fun cruise.
 
 [02:42:47] Caller 41 (Dan):  
-No, me neither. There've been over the course of the last few years probably three or four hundred, two hundred foot vessels that have sunk out there.
+No, me neither. I've- there've been, over the course of the last few years, probably three or four, uh, 100-, 200-foot vessels that have sunk out there.
 
 [02:42:55] Art Bell:  
 No, no, I wouldn't like that. And even if I didn't sink, I would be sicker than a dog. When I go on a ship, I like these great big ships with giant stabilizers on them. Cost them a lot of money and fuel, but you know they keep the ship nice and stable, and you don't get seasick.

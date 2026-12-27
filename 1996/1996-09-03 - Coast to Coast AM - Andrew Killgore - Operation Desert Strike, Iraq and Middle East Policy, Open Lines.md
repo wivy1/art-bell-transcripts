@@ -620,13 +620,19 @@ All right, well look out because you're going to get a big response. The offer i
 That's exactly right, Art. And I thank you very much.
 
 [01:00:10] Art Bell:  
-Well, Mr. Ambassador, I thank you. And when the occasion comes up, I hope we can have you you back again. I'd
+Well, Mr. Ambassador, I thank you. And when the occasion comes up, I hope we can have you back again.
 
 [01:00:19] Andrew Killgore:  
-Be delighted. This is a fascinating program. I think the best one ever been on.
+I'd be delighted. This is a fascinating program. I think the best one ever been on.
 
-[01:00:23] Art Bell:  
-Thank you so much. Very kind of you. Take care, Mr. Ambassador. All right, that's Ambassador Andrew Killgore, and he was very informative indeed. Well, what's going on in Iraq is absolutely nothing short of fascinating, and I really mean that fascinating. The one question the ambassador did not seem to answer, and I don't hold that against him, because I don't think there is a cool answer to it, or a right answer to it, and that is, what are we doing? I mean, that's a really, really good question. What are we doing? What do we? What is the mission? What do we hope to accomplish? And where does it go from here? We'll consider all of that with open lines coming up next.
+[01:00:24] Art Bell:  
+That's very-
+
+[01:00:24] Andrew Killgore:  
+Thank you so much.
+
+[01:00:25] Art Bell:  
+Very kind of you. Take care, Mr. Ambassador. All right, that's Ambassador Andrew Killgore, and he was very informative indeed. Well, what's going on in Iraq is absolutely nothing short of fascinating, and I really mean that fascinating. The one question the ambassador did not seem to answer, and I don't hold that against him, because I don't think there is a cool answer to it, or a right answer to it, and that is, what are we doing? I mean, that's a really, really good question. What are we doing? What do we? What is the mission? What do we hope to accomplish? And where does it go from here? We'll consider all of that with open lines coming up next.
 
 [01:01:47] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1991,7 +1997,7 @@ We're just having a little fun with him. We need an excuse to, you know, we just
 Sometimes, sometimes, sir, when a cat bites mouse, it gets terrible disease and dies too.
 
 [02:26:28] Caller 21:  
-Yeah, but I just thought that you know, I mean, here, here, the Democrats are running on a platform of family values, and the main man in his campaign turns out to be a war monger. I mean, I mean, come on, I mean, it's a, I mean, it just really just will kind of wipe them out. I mean, this this really George Stephanopoulos
+Yeah, but I just thought that you know, I mean, here, here, the Democrats are running on a platform of family values, and the main man in his campaign turns out to be a whoremonger. I mean, I mean, come on, I mean, it's a, I mean, it just really just will kind of wipe them out. I mean, this this really George Stephanopoulos
 
 [02:26:46] Art Bell:  
 War monger? All right, sir, war monger. I mean, you know, I don't, I, I can't go along with that. I'm sorry, I can't go along with that war monger, Clinton. No, Clinton had to do what he did. At minimum, he had to do what he did. He really didn't do enough. Unless there's more to the, you know, to follow on. He had to do that, and if he hadn't done that, Dole would have politically buried him. I guarantee it. Mister weak president, Mister abhors the military president, Mister doesn't know how to be commander in chief president. Dole would have buried him. As it is, he has buried Dole. Dole has been forced to retreat with regard to the remarks he made questioning policy that made this necessary, which even you know that's the worst that Doles said, and that was still admitting this was necessary. Oh no, he had to do something. But where is this intended to go? Is the answer nowhere? That he has just done this for what political effect it has, and because he had to do it and he won't do any more. That's pretty risky because Saddam is pushed hard enough now, I believe, that he is going to strike back, one way or the other, and when he does, we are then engaged. East of the Rockies, you're on the air. Hi.
@@ -2000,10 +2006,10 @@ War monger? All right, sir, war monger. I mean, you know, I don't, I, I can't go
 Hey, I just kind of want to go in a couple different directions.
 
 [02:28:43] Art Bell:  
-Go right
+Go right ahead.
 
 [02:28:43] Caller 22:  
-Ahead. But the last caller, I think you misunderstood him. He wasn't talking about Clinton and calling Clinton a war monger. He was talking about the guy who resigned, who was a war monger. I believe that's what the fellow said.
+But the last caller, I think you misunderstood him. He wasn't talking about Clinton and calling Clinton a war monger. He was talking about the guy who resigned, who was a whoremonger. I believe that's what the fellow said.
 
 [02:28:57] Art Bell:  
 Well, then I misheard it certainly.

@@ -647,22 +647,28 @@ It would not be.
 What would we notice?
 
 [01:28:43] Michio Kaku:  
-Well, it would not be pleasant. It would destroy not just the Earth. It would destroy most of the solar system. The radiation is the most intense since the Big Bang itself. We see these gamma ray bursts all the time now with our satellites, but usually they're headed the wrong way. They're not headed toward Earth. Here we have two stars that have not yet collided, and when they do collide and undergo gamma ray burst, it'll create a gigantic rifle bullet, and this rifle bullet is headed our way. There's a debate among astronomers as to how close it's going to graze the Earth, whether it will totally hit the Earth or graze the Earth. Astronomers are not yet decided. It goes
+Well, it would not be pleasant. It would destroy not just the Earth. It would destroy most of the solar system. The radiation is the most intense since the Big Bang itself. We see these gamma ray bursts all the time now with our satellites, but usually they're headed the wrong way. They're not headed toward Earth. Here we have two stars that have not yet collided, and when they do collide and undergo gamma ray burst, it'll create a gigantic rifle bullet, and this rifle bullet is headed our way. There's a debate among astronomers as to how close it's going to graze the Earth, whether it will totally hit the Earth or graze the Earth. Astronomers are not yet decided. It goes back and forth.
 
 [01:29:24] Art Bell:  
-Back. I haven't heard about this debate. In fact, I haven't heard of WR104 or anything until just now. You're the one telling me about this.
+I haven't heard about this debate. In fact, I haven't heard of WR104 or anything until just now. You're the one telling me about this.
 
 [01:29:32] Michio Kaku:  
 Yes, it's something that we have to look at seriously. It's thousands of light years away. However, a gamma ray burst will go across 6,000 to 8,000 light years, and anything in its path will be incinerated. The ozone layer of the atmosphere will be blown off, and life forms will be scorched by ultraviolet radiation from the sun. So it's not going to be pleasant, and we don't know when it's going to go off. Some people think that maybe it has already gone off, but you know it takes thousands of years for the light to hit us. But when the light hits us, it's going to scorch the earth.
 
 [01:30:10] Art Bell:  
-So in other words, it would basically sterilize. Well, or even that's right.
+So-
 
-[01:30:17] Michio Kaku:  
-That's right,
+[01:30:10] Michio Kaku:  
+So-
 
-[01:30:17] Art Bell:  
-And you know, sterilize, Professor, or worse.
+[01:30:10] Art Bell:  
+in other words, it would basically sterilize. Well, or even worse.
+
+[01:30:16] Michio Kaku:  
+That's right. That's right. And you know-
+
+[01:30:18] Art Bell:  
+Sterilize, Professor, or worse.
 
 [01:30:21] Michio Kaku:  
 Yeah, it'll scorch the earth. Life forms as we know it will die, and you know the earth could be laid barren by this. And you know, if you Google WR104, we have motion pictures of this thing, motion pictures of the two stars in a death dance as they circle each other, and they will explode by the laws of physics, by the laws of physics, it will undergo a hypernova of some sort, and it'll release like a rifle bullet, a burst of radiation to the north pole and the south pole, and we are in the we are staring down the gun barrel. We're staring down the gun barrel of WR 104.

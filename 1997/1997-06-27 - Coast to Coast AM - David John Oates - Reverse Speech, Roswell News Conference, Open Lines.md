@@ -1906,37 +1906,70 @@ Yeah, I was playing with voice reversal myself. You know, I was kind of skeptica
 Yes.
 
 [02:27:56] Caller 5:  
-And what's the other guy's name he was talking with?
+And what's the other guy's name?
+
+[02:27:58] Art Bell:  
+Um.
+
+[02:27:59] Caller 5:  
+He was talking with someone else.
 
 [02:28:00] Art Bell:  
-Oh, you would ask. I'm sorry, I've got it in the other room, but.
+Oh, you would ask. I'm sorry, I've got it in the other room, but-
 
 [02:28:04] Caller 5:  
-Yeah, I guess that's okay. Anyway, I
+Yeah, I guess that's okay. Anyway, I-
 
 [02:28:08] Art Bell:  
 Indiana Jones.
 
 [02:28:10] Caller 5:  
-Okay. Yeah. Anyway, he said when I reverse the part, and I got the sample here. But basically, he said they'll reverse it back. They'll reverse it back, and I'll go ahead and put the phone up to the speaker here and at the surface level. At the surface level. Well, that was a reverse effect. Well, that was the perfect. Isn't that? I guess I don't know if that came over. Okay. It's
+Okay. Yeah. Anyway, he said when I reverse the part, and I got the sample here, but basically, he said, "They'll reverse it back. They'll reverse it back." And I'll go ahead and put the phone up to the speaker here, and-
+
+[02:28:29] Richard C. Hoagland (recording):  
+Sands of Egypt.
+
+[02:28:29] Larry Hunter (recording):  
+At the surface level.
+
+[02:28:30] Richard C. Hoagland (recording):  
+At the surface level.
+
+[02:28:33] Richard C. Hoagland (reversed recording):  
+Well, they'll reverse it back.
+
+[02:28:35] Larry Hunter (reversed recording):  
+Well, that was the perfect.
+
+[02:28:35] Richard C. Hoagland (reversed recording):  
+Isn't that?
+
+[02:28:37] Caller 5:  
+Um, I guess, I don't know if that came over okay.
 
 [02:28:39] Art Bell:  
-A little difficult to do reversals in that way, and when David was first doing them on this program, that's the way he was doing them literally, holding it up to the speaker in the early days, and then he got it wired in directly, and it makes a very big difference in the way you can hear it.
+It's a little difficult to do reversals in that way, and when David was first doing them on this program, that's the way he was doing them literally, holding it up to the speaker in the early days, and then he got it wired in directly, and it makes a very big difference in the way you can hear it.
 
-[02:28:57] Caller 5:  
-Let's see. I was able to get an extensive conversation, a little block, but it isn't very clear, and I guess.
+[02:28:56] Caller 5:  
+Mm-hmm. Let's see. I was able to get an extensive conversation, a little block, but it isn't very clear, and I guess-
 
 [02:29:03] Art Bell:  
-No, hold off on it. Yeah.
+No, hold off on it.
 
-[02:29:06] Caller 5:  
-Anyway, I also wanted to mention about the Seattle quake.
+[02:29:05] Caller 5:  
+Yeah. Anyway, I also wanted to mention about the Seattle quakes. Usually-
 
 [02:29:11] Art Bell:  
-Yeah, whole kind of a spit of quakes going on up there.
+Yeah, whole kind of a-
+
+[02:29:12] Caller 5:  
+Yeah.
+
+[02:29:12] Art Bell:  
+spit of quakes going on up there.
 
 [02:29:15] Caller 5:  
-Yeah,
+Yeah.
 
 [02:29:15] Art Bell:  
 In the three and four range.

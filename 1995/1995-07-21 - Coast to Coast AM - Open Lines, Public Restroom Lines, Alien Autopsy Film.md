@@ -242,10 +242,16 @@ With your feeling about earthquakes, I suppose it is incumbent on me to ask you 
 [00:39:24] Caller 4 (Pat):  
 That's a fair question. Actually, I lived in Anchorage for 12 years after that major one hit, and then you know I went to the military, you know, after that, and I ended up in Southern California because I was sent here by the military.
 
-But I decided to stay in San Diego because I fell in love with my husband, and you know, I decided to blow off the fear of the earthquakes. But I, at the same time, knew that that was you know part of the package deal. That's
+But I decided to stay in San Diego because I fell in love with my husband, and you know, I decided to blow off the fear of the earthquakes. But I, at the same time, knew that that was you know part of the package deal, but-
 
 [00:39:54] Art Bell:  
-Fact. Yes. Well, San Diego is perhaps not as much at risk as north of the area.
+That's fact, yes.
+
+[00:39:56] Caller 4 (Pat):  
+But-
+
+[00:39:56] Art Bell:  
+Well, San Diego is perhaps not as much at risk as north of the area.
 
 [00:40:01] Caller 4 (Pat):  
 Yeah, I agree with you. But I was just thinking how I don't know. I've just been listening to the show for the last year, and I just identified with. I've heard other callers call in and mention that you know something's going to be happening, and I had a real strong sense that I don't think necessarily San Diego per se, but it's been a long time since the - well, since 1989 that really bad one hit Northern Cal, and I don't know.
@@ -335,13 +341,13 @@ However, a couple of things to bear in mind: one, these came from film that Koda
 Mm-hmm.
 
 [00:44:41] Art Bell:  
-So
+So-
 
 [00:44:42] Caller 5 (Steve):  
-That's
+That's true. Now they haven't-
 
-[00:44:42] Art Bell:  
-True. Now what we've got here is not a product of today's computer generation, and really that is not a concern in this case. We have had talked to lots of people, have seen the 16-millimeter original black-and-white film, so it's a little different.
+[00:44:43] Art Bell:  
+It's not- no, what we've got here is not a product of today's computer generation, and really that is not a concern in this case. We have had talked to lots of people, have seen the 16-millimeter original black-and-white film, so it's a little different.
 
 [00:44:56] Caller 5 (Steve):  
 Well, if I was a betting man and I had $100, I'd put $40 down that Mr. Santilli's tape is genuine, $10 saying it's a fake, and $50 for myself. And I think, and I think, and again, I'm giving him the benefit of the doubt. I haven't seen his stills, and although the film may actually be from '47, we can't prove the date of the exposure.
