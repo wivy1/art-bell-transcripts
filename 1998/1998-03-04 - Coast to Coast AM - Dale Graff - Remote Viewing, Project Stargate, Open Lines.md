@@ -1724,7 +1724,7 @@ Yeah, that's the next thing I'm going to.
 Laying on of hands.
 
 [02:25:29] Dale Graff:  
-In healing, now again, we think something like this is a possible interaction mechanism. Now you're going to a really nasty issue. Can you actually adversely affect someone? And I'm I have my doubts, although many people will not agree with me. And here here is a reason why I doubt that you could do this.
+In healing, now again, we think something like this is a possible interaction mechanism. Now you're going to a really nasty issue. Can you actually adversely affect someone? And I'm I have my doubts, although many people will not agree with me. And here is a reason why I doubt that you could do this.
 
 [02:25:49] Art Bell:  
 All right.

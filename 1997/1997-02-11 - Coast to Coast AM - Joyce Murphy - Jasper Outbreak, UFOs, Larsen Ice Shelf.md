@@ -910,7 +910,7 @@ Well, the students reported seeing a jet fly over the school. That was said by s
 A jet.
 
 [00:54:18] Caller 5 (Alan):  
-Right. But there have not been any military, you know, there there haven't been any ground troops or anything like that near. There hasn't been any military activity other than a jet.
+Right. But there have not been any military, you know, there haven't been any ground troops or anything like that near. There hasn't been any military activity other than a jet.
 
 [00:54:31] Art Bell:  
 All right. When did they see that jet? With respect to when they began to get sick.

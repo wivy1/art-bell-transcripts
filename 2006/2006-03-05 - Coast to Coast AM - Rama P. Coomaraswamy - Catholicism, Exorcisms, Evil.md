@@ -1343,7 +1343,7 @@ So, are these not the result of a larger evil impressing itself disproportionate
 I think when you don't use the sacraments which Christ established in the way in which He established them, you open yourself up to evil influences.
 
 [01:30:44] Art Bell:  
-Wow. So, you are saying that there there is an external evil that is visited upon those who open themselves to it. Fair?
+Wow. So, you are saying that there is an external evil that is visited upon those who open themselves to it. Fair?
 
 [01:30:56] Rama P. Coomaraswamy:  
 Yes, yes, I would put you. I think you could put it that way.
@@ -1505,7 +1505,7 @@ Now, let me stick my neck out and ask you if there is biblical support for that.
 Oh yes. For instance, the whole part of I think it's in Corinthians where it speaks about the fact that a woman should not preach in public and she should have her head covered. And there's a great deal in Scripture about the role of women, but it's not to denigrate them. It's because women are different than men, and as such, they have different functions and different gifts.
 
 [01:40:33] Art Bell:  
-Okay, here here we go. East of the Rockies, you're on the air with Father Coomaraswamy.
+Okay, here we go. East of the Rockies, you're on the air with Father Coomaraswamy.
 
 [01:40:40] Caller 13 (Tim):  
 Hello.

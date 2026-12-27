@@ -158,7 +158,7 @@ Well, I worked with the postal service. I see a lot of the religious tracts come
 [00:30:27] Art Bell:  
 Yeah, I know, I know. I look, sir. Thank you.
 
-I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the people I've ever known. It's a, you know, there there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
+I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the people I've ever known. It's a, you know, there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
 
 [00:31:29] Caller 3:  
 Carson, California.

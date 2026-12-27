@@ -1448,7 +1448,7 @@ Oh yeah, they had said that natural gas and methane was the same thing, basicall
 Or maybe I'm wrong. Maybe I know they add a smell to gas that consumers use, you know, so that you'll understand that you're in danger. Now, maybe methane doesn't have a particular smell to it. I thought it did, but maybe maybe you're right because there was this situation in I think it was Africa. I can't remember where it was, where a lake emitted a bunch of methane gas and killed virtually a whole village, and I guess there was no odor attached to it.
 
 [02:24:36] Caller 21 (Chad):  
-Well, I was kind of thinking along what you were saying, just about maybe there might be some subtle difference between methane gas and natural gas, and there might be an odor. Maybe sometimes there is. Maybe sometimes there there isn't. But I'm not no expert on it, so I was just wondering if you had an opinion about it. So thank you.
+Well, I was kind of thinking along what you were saying, just about maybe there might be some subtle difference between methane gas and natural gas, and there might be an odor. Maybe sometimes there is. Maybe sometimes there isn't. But I'm not no expert on it, so I was just wondering if you had an opinion about it. So thank you.
 
 [02:24:55] Art Bell:  
 Okay, you're very welcome. Well, my opinion would be that there is some danger. That there's a lot of methane that's trapped on the ocean floor, and with the changes that are going on, I would not be surprised if we were to hear about a sudden methane release. It's not something they like to talk about because it's extremely dangerous. East of the Rockies, you're on the air.

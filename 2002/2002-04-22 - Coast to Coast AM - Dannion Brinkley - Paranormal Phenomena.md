@@ -3255,7 +3255,7 @@ Fabulous.
 The Canadians teach the the us in the States, Art a way to truly look at integrating a world perspective.
 
 [03:19:37] Art Bell:  
-All right, here here we go. West of the Rockies, you're on the air with Dannion Brinkley. Hello.
+All right, here we go. West of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [03:19:41] Caller 20 (Cindy):  
 Hello.

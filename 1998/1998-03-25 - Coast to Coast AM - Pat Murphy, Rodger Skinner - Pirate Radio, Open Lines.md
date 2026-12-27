@@ -833,7 +833,7 @@ Portland.
 Yes, yes, and they're very powerful. So there's, I mean, it's amazing how powerful AM is, especially at nighttime, and it's a shame that FM just doesn't hit the
 
 [00:39:05] Art Bell:  
-Yes. But there there are advantages to FM. One of them, for example, is within the city of coverage, FM will go through buildings, buildings that AM doesn't begin to penetrate. You know, some people are working in buildings late at night and so forth and so on can hear the FM and can't hear any AM.
+Yes. But there are advantages to FM. One of them, for example, is within the city of coverage, FM will go through buildings, buildings that AM doesn't begin to penetrate. You know, some people are working in buildings late at night and so forth and so on can hear the FM and can't hear any AM.
 
 [00:39:24] Caller 5 (Hurricane Frank):  
 So if you're out driving, or if you are if you have a good boombox or a little good small radio like I have a little Sony Walkman and I can pick you up at nighttime walking down you know town or whatever.

@@ -2402,7 +2402,7 @@ Okay.
 All right. Take care. I use a virtual private network myself for certain things, Kevin. So it's fairly secure.
 
 [02:31:10] Kevin Mitnick:  
-Yeah, yeah, yeah, yeah. I think it would do the job. There's there there have been vulnerabilities identified with different types of implementations. I don't know what yours is, but it certainly raises the bar.
+Yeah, yeah, yeah, yeah. I think it would do the job. There's there have been vulnerabilities identified with different types of implementations. I don't know what yours is, but it certainly raises the bar.
 
 [02:31:22] Art Bell:  
 On top of that, of course, it's virtually always connected. Right now, in my case, so

@@ -880,7 +880,7 @@ Right.
 Is that ozone that enters the layer then?
 
 [01:29:02] Pat:  
-I'm not really sure. I know that up until 50 years ago, there there wasn't any problem with it. There wasn't any global warming, and mass production of air conditioning started about 50 ago, and Benning started venting,
+I'm not really sure. I know that up until 50 years ago, there wasn't any problem with it. There wasn't any global warming, and mass production of air conditioning started about 50 ago, and Benning started venting,
 
 [01:29:18] Art Bell:  
 And the problem has been measurably larger. Absolutely, in that period of time. So you don't think it's a bunch of ideological baloney. You think it is a real danger.
@@ -1769,7 +1769,7 @@ Yes.
 You know, I I know, and I just I I see I can't find the upside to it.
 
 [02:37:18] Caller 23:  
-No, there there is none. It's a feel good measure, I think, and I'm not trying to belittle people who really feel a compassionate need to intervene in this. I understand the way they feel. I really do, but you laid it out beautifully as to what's going to happen. Logically, we're going to have to stay there forever if we want the fighting to stop. And even then, it won't stop.
+No, there is none. It's a feel good measure, I think, and I'm not trying to belittle people who really feel a compassionate need to intervene in this. I understand the way they feel. I really do, but you laid it out beautifully as to what's going to happen. Logically, we're going to have to stay there forever if we want the fighting to stop. And even then, it won't stop.
 
 [02:37:41] Art Bell:  
 Yeah. Well, I think eventually we'll be regarded about as the English are in Ireland.

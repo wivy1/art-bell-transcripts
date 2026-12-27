@@ -2948,7 +2948,7 @@ Yeah, there's something going on out there.
 Well, I've always wondered, and then later on, when I was a police officer in 1967 in Yamhill County, Oregon, we had a we had a some type of craft, and it wasn't just myself. There was about 30 or 40 people outside their cars. All the cops had clicked their radios, and everybody was out looking. It was right overhead, and the National Guard Air Force scrambled out of Portland and zipped all over the place. Never found anything. This thing just kind of drifted off. But that, of course, was never reported. You know, it's just so much of this that goes on, and just what little bit of my life I've experienced, you just have to know that something is going on.
 
 [02:46:39] Art Bell:  
-Well, yeah, there there are there are things in our skies. I've seen one that nobody can explain. Period, and that's the name of that tune. I mean, there's no argument about it. They are there now. What they are, that's a different story.
+Well, yeah, there are there are things in our skies. I've seen one that nobody can explain. Period, and that's the name of that tune. I mean, there's no argument about it. They are there now. What they are, that's a different story.
 
 [02:46:54] Caller 38 (Bob):  
 And one of our reserve police officers was also a a in the National Guard that that's in the same unit that scrambled for the ones in 1967.

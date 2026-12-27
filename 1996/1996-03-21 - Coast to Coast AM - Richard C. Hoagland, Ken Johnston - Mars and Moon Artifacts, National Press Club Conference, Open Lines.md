@@ -757,7 +757,7 @@ All right.
 All right. Good. Now, Ken, you've got your neck out a couple of miles or more here, and how much consideration did you give to going public before you did?
 
 [01:02:35] Ken Johnston:  
-Well, fortunately, I'm 53 years old now, and at the time, I was probably one of the youngest engineers involved in the program. And each time I listen to Richard talk, I realize that that limb's getting a Little further out there. Hopefully, there there are other people. The fact that I know there has to be. Just today, when I was listening to Richard talk, he was talking about the fact that most of the documentation and stuff how to build the Apollo Five and the Saturn Five and the spacecrafts has been. I believe you said Richard has been destroyed or has been retrieved or what have you.
+Well, fortunately, I'm 53 years old now, and at the time, I was probably one of the youngest engineers involved in the program. And each time I listen to Richard talk, I realize that that limb's getting a Little further out there. Hopefully, there are other people. The fact that I know there has to be. Just today, when I was listening to Richard talk, he was talking about the fact that most of the documentation and stuff how to build the Apollo Five and the Saturn Five and the spacecrafts has been. I believe you said Richard has been destroyed or has been retrieved or what have you.
 
 [01:03:06] Richard C. Hoagland:  
 The FBI went around the country after Apollo and they literally called back the blueprints from the contractors, from engineers, from private consultants, and they destroyed them. We could not build a Saturn V today. You know, if our life depended on it, we would have to reinvent the wheel.

@@ -1586,7 +1586,7 @@ Well,
 except that one repeat.
 
 [01:54:37] Art Bell:  
-Well, but there there is something that's happening beginning June sixteenth. You know what we're going to do?
+Well, but there is something that's happening beginning June sixteenth. You know what we're going to do?
 
 [01:54:45] Caller 15 (Jim):  
 I heard you say you were going to be starting an hour early. Does that mean you end an hour early also?

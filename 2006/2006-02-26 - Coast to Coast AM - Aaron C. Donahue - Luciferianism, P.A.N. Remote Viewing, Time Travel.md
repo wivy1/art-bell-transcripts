@@ -2129,7 +2129,7 @@ I'll take that as a yes.
 Well, that is a hell of a story, though. If it is, there something to that, Aaron? Without going into
 
 [02:23:00] Aaron C. Donahue:  
-No, there there is nothing to that. To take that literally, it's wrong. I love my parents and I respect them deeply, and I wouldn't say anything negative about them here before millions of people. So I realize the question is very interesting. There's some there's an aspect to this that has nothing to do with my parents, but rather the type of environment that I'd been thrown into that did not appreciate my spiritual knowledge. I was born with my spiritual eye wide open.
+No, there is nothing to that. To take that literally, it's wrong. I love my parents and I respect them deeply, and I wouldn't say anything negative about them here before millions of people. So I realize the question is very interesting. There's some there's an aspect to this that has nothing to do with my parents, but rather the type of environment that I'd been thrown into that did not appreciate my spiritual knowledge. I was born with my spiritual eye wide open.
 
 [02:23:24] Art Bell:  
 So it's metaphorical.

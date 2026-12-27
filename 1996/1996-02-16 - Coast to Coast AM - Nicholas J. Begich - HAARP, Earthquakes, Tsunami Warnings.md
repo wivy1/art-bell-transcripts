@@ -651,7 +651,7 @@ You know, in terms of the scientists, you know, first of all, let's be fair fair
 Sure.
 
 [02:00:34] Nicholas J. Begich:  
-So, you know, we can't look at them as all a bunch of villains because I don't think that's the case. I think at a certain level, probably more on the order of the Pentagon, and at those levels, there there might be certainly is a lot more coordination of these various bits and pieces. But at this,
+So, you know, we can't look at them as all a bunch of villains because I don't think that's the case. I think at a certain level, probably more on the order of the Pentagon, and at those levels, there might be certainly is a lot more coordination of these various bits and pieces. But at this,
 
 [02:00:51] Art Bell:  
 All right, doctor. Well, doctor, listen. Here's what brings this on, and I want you to react to this. The reason you're on tonight, the reason we're doing this program, is because of the conversation I had with the HAARP program manager, John Heckscher. Now, at one point in our conversation, he was in Boston. We were talking. It's been a good half hour on the phone. I said, "Mr. Heckscher, are you sure? Are you certain that your agenda, which I I could believe you believe is your agenda, since the military is involved, might not be different than their agenda? There, meaning the military." He said, "Oh no, there's no possibility of that." I take it you wouldn't necessarily agree with that.

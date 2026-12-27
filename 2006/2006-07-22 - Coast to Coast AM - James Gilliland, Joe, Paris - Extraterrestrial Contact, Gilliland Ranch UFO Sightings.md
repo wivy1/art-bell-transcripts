@@ -1254,7 +1254,7 @@ Okay, thanks, and I hope that James is right that the higher energies went out h
 I hope that's not true, James.
 
 [02:29:48] James Gilliland:  
-Yeah, it sounds like an incredible science fiction movie, you know. But no, I don't think that's going to be the scenario. There has been influences. There has been throughout history, you know, there there has been negative encounters all the way back to biblical days, where they did pit one group against another, and there were some pretty tyrannical things going on with some very unevolved ETs, you might say. But that scenario is playing itself out, and it we're pretty much coming to the end of that, and hopefully that'll all be folded in on itself pretty soon here.
+Yeah, it sounds like an incredible science fiction movie, you know. But no, I don't think that's going to be the scenario. There has been influences. There has been throughout history, you know, there has been negative encounters all the way back to biblical days, where they did pit one group against another, and there were some pretty tyrannical things going on with some very unevolved ETs, you might say. But that scenario is playing itself out, and it we're pretty much coming to the end of that, and hopefully that'll all be folded in on itself pretty soon here.
 
 [02:30:26] Art Bell:  
 I hope you're right. On the international line, you're on the air with James Gilliland. Where are you calling from, please?

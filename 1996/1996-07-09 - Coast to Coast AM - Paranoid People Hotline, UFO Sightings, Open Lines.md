@@ -694,7 +694,7 @@ Yeah, control, control, control. Only 65% of the people get some recovery, but t
 Devastated by the side effects. Well, as opposed to what? Dying.
 
 [00:49:08] Caller 10 (Terrence):  
-Well, actually, there's there there are a couple of cures. I'm an author. I have a couple of proven cures demonstrated by decades of testing that actually fully control AIDS without the side effects. Fully control it.
+Well, actually, there's there are a couple of cures. I'm an author. I have a couple of proven cures demonstrated by decades of testing that actually fully control AIDS without the side effects. Fully control it.
 
 [00:49:21] Art Bell:  
 So

@@ -379,7 +379,7 @@ So yes, I'm convinced that they are seeing something here now. Does anyone know 
 Is there a military base close enough to offer an explanation of that sort, where the secret stuff goes on?
 
 [00:33:11] Marc Davenport:  
-Yes, there's Eglin Air Force Base is close here, but that's the case. You'll find that in most of the country, there there will be a military base close by just about any place.
+Yes, there's Eglin Air Force Base is close here, but that's the case. You'll find that in most of the country, there will be a military base close by just about any place.
 
 [00:33:22] Art Bell:  
 Indeed. All right. Well, let us once again jump forward. You you in the little things we ought to talk about here. They've got a section where it talks about 100,000 mile per hour flight, 180-degree turns without sound or damage. Well, obviously, if human biological animals went through that, they would be a puddle of biological soup.

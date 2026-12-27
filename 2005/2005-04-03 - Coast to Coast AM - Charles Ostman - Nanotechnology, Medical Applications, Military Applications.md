@@ -1835,7 +1835,7 @@ I won't put it on there.
 Thank you.
 
 [02:04:31] Caller 15:  
-But I will say this: seems like seems like there there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this website, seems to have been manufactured to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
+But I will say this: seems like seems like there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this website, seems to have been manufactured to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
 
 [02:04:57] Charles Ostman:  
 Well,

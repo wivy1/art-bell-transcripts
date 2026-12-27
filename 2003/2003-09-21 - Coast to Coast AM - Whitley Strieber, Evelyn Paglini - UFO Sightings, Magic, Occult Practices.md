@@ -831,7 +831,7 @@ And these are the tools that you would use to keep it away from you personally.
 Yes, and from your family, from your loved ones, you can put shields of protection around your loved ones, your family, your home.
 
 [01:10:51] Art Bell:  
-What's the difference, Evelyn, between luck and fate, and luck versus fate? I mean, is there real luck? I guess you would say there there is, right? You can make your own luck to some degree.
+What's the difference, Evelyn, between luck and fate, and luck versus fate? I mean, is there real luck? I guess you would say there is, right? You can make your own luck to some degree.
 
 [01:11:05] Evelyn Paglini:  
 To some degree, you make your own luck as well as you can create your own destiny. Because if you have the knowledge, then what you're going to use are those tools. you're going to use? The elements you're going to use-that which you can to aid you and assist you in getting your goals and bringing in luck, opening up doors of opportunity.

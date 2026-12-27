@@ -635,7 +635,7 @@ Yeah, that's right. Unfortunately, there's no such thing as a right to know here
 In other words, it's not part of their constitution.
 
 [01:01:05] Peter Hadfield:  
-It's not part of the constitution. There's no Freedom of Information Act, for example. However, unworkable that actually turns out to be in practice, as I've learned from the experience of friends. But in Japan, there there isn't even a starting point on that. So yes, we do have assurances from the government that these plants will be safe. But the public is now getting more and more disillusioned about, you know, assurances that come from the government on nuclear issues, because the government has its own agenda here. It wants to promote nuclear energy as Japan's future power source.
+It's not part of the constitution. There's no Freedom of Information Act, for example. However, unworkable that actually turns out to be in practice, as I've learned from the experience of friends. But in Japan, there isn't even a starting point on that. So yes, we do have assurances from the government that these plants will be safe. But the public is now getting more and more disillusioned about, you know, assurances that come from the government on nuclear issues, because the government has its own agenda here. It wants to promote nuclear energy as Japan's future power source.
 
 [01:01:39] Art Bell:  
 Well, gee, it sounds like the Japanese really are becoming Americanized in that regard. Anyway.

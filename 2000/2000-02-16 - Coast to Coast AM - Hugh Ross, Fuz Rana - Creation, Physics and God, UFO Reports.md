@@ -622,7 +622,7 @@ The only thing the Bible rules out on that is God creating a spiritual, intellig
 Now, I would want to make this point clear: the Bible is silent on the issue of extraterrestrial physical life in our universe. It says a lot about angels, but that's not physical life confined to our space-time continuum. So it could be, it could not be. But one thing the Bible is clear about: if it's out there, it didn't happen through Darwinian evolution or some primordial soup. It took place the same way it did here on Earth. Evolution. Miraculous intervention.
 
 [01:15:30] Art Bell:  
-Miraculous intervention. So there's really there there is no way for the two miraculous intervention and evolution to be compatible. They simply are not compatible, are they?
+Miraculous intervention. So there's really there is no way for the two miraculous intervention and evolution to be compatible. They simply are not compatible, are they?
 
 [01:15:42] Hugh Ross:  
 Well, I'm not negating that our species has changed over time, but we're still human beings. Our eyesight today is better than it was a couple of thousand years ago. On the other hand, we got a lot more diabetics in the population.

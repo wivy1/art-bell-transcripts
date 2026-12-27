@@ -907,7 +907,7 @@ To learn if they want to. Yes. To do what you do.
 Yes.
 
 [00:50:31] Art Bell:  
-And yet there is there there are natural sensitives, aren't there? Like Ingo, Ingo Swann, for example.
+And yet there is there are natural sensitives, aren't there? Like Ingo, Ingo Swann, for example.
 
 [00:50:40] Beverly Jaegers:  
 I knew Ingo.

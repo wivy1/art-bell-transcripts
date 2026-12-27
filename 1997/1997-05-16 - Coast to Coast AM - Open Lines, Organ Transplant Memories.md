@@ -2438,7 +2438,7 @@ Now, wait a minute, you and yes, it is murder,
 Absolutely. I have no arguments with you, but also hold it, sir. There are times when there are last-minute emergencies. Well, God knows, lots of women, sir, lots of women have died in childbirth.
 
 [02:24:29] Caller 29 (Amos):  
-Well, yes, there there are quite a few die in childbirth. Most of them without because they're doing it without a doctor at all, as my mother did. How many of us? Seven out of nine, my mother had, without a doctor, and I'm the first one. So that
+Well, yes, there are quite a few die in childbirth. Most of them without because they're doing it without a doctor at all, as my mother did. How many of us? Seven out of nine, my mother had, without a doctor, and I'm the first one. So that
 
 [02:24:45] Art Bell:  
 That doesn't bear on this question.

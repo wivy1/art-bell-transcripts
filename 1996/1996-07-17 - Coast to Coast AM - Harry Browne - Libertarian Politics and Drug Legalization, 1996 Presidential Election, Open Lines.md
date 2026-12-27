@@ -85,7 +85,7 @@ Well, that choice faced me for 30 years, and I took I took the high road. I did 
 Well, what I was fishing for, of course, was that libertarians ideologically are closer brethren, surely, of the conservatives, the Republicans, or at least traditionally it has been so, than of the liberals. Yes.
 
 [00:20:15] Harry Browne:  
-Well, I would say of the conservative individuals in the country that there there is a certain amount to that, but not to the conservative politicians. I think we need to realize that the conservative politicians in Washington are almost indistinguishable from the liberal politicians in Washington. The only thing that differs between them is the rhetoric, the things that they say. But what they do is almost identical.
+Well, I would say of the conservative individuals in the country that there is a certain amount to that, but not to the conservative politicians. I think we need to realize that the conservative politicians in Washington are almost indistinguishable from the liberal politicians in Washington. The only thing that differs between them is the rhetoric, the things that they say. But what they do is almost identical.
 
 [00:20:39] Art Bell:  
 It really is, Harry Browne. Hold on, we'll be right back to you. Relax, my guest is the Libertarian candidate for the presidency, Harry Browne. We'll be right back. We'll be right back.
