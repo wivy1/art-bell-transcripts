@@ -323,7 +323,7 @@ The hair stood up on the back of my neck. I showed it to Kenneth, and then I hea
 Really.
 
 [00:22:22] James Collier:  
-And and then the they shipped all the voting machines out of town in 1973, refitted them with a device called the Printomatic. Now, what I'm about to tell you is being used in one in 30% of the country right now.
+And and then the they shipped all the voting machines out of town in 1973, and they refitted them with a device called the Printomatic. Now, what I'm about to tell you is being used in one—in 30% of the country right now.
 
 [00:22:38] Art Bell:  
 Okay.
@@ -1030,10 +1030,10 @@ And we quote him in the book.
 All right, east of the Rockies. You're on the air with James Collier. Good evening.
 
 [01:06:47] Caller 4:  
-Oh, good
+Oh, good evening, Art.
 
 [01:06:48] Art Bell:  
-Evening, Art. Where are you?
+Where are you?
 
 [01:06:49] Caller 4:  
 Great show, Erie, Pennsylvania.
@@ -1300,10 +1300,13 @@ Well, I think it's certainly an issue worth being fired over if it's true.
 Well, it is. And next election, sir, call me.
 
 [01:14:44] Caller 7:  
-All
+All right.
+
+[01:14:44] James Collier:  
+Yeah, me too.
 
 [01:14:44] Art Bell:  
-Right. Yeah, me too. Thank you.
+All right. Thank you.
 
 [01:14:45] James Collier:  
 Victoria House Press in New York City.
@@ -1471,10 +1474,16 @@ What makes you think I have?
 Well, I guess I guess I'm not sure.
 
 [01:17:59] Art Bell:  
-Okay. All right, I'm listening. I'm listening, and I'm listening to the callers. To me, it's very important that we get the people that
+Okay.
+
+[01:17:59] Caller 9:  
+I'm not sure.
+
+[01:18:00] Art Bell:  
+All right, I'm listening. I'm listening, and I'm listening to the callers. To me, it's very important that we get the people that have worked in the precincts.
 
 [01:18:05] Caller 9:  
-Worked in the precinct. I understand that, but this just sounds like one of those conspiracy conspiracy theories.
+I understand that, but this just sounds like one of those conspiracy conspiracy theories.
 
 [01:18:11] Art Bell:  
 I agree.
@@ -1636,16 +1645,16 @@ Why am I hesitant?
 Because it's human nature to be.
 
 [01:20:53] Art Bell:  
-Because I have an abiding faith in the majority of Americans being honest people,
+Because I have an abiding faith in the majority of Americans being honest people.
 
 [01:21:00] James Collier:  
-Not
+And—
 
 [01:21:00] Art Bell:  
-All
+Not all of them, James.
 
 [01:21:00] James Collier:  
-Of them. It is the majority are honest, but the people who are running elections are behind closed doors, and they're a handful compared to the population.
+It is the majority are honest, but the people who are running elections are behind closed doors, and they're a handful compared to the population.
 
 [01:21:11] Art Bell:  
 West of the Rockies, you're on the air with James Collier. Hello. Hello. Where are you?
@@ -1774,10 +1783,10 @@ No, one was talking paper ballots.
 I'm sorry, but both of them said they're square. You agreed with both of them, and the first four callers were people you knew.
 
 [01:26:36] Art Bell:  
-Well, I think that he agreed with the first caller until he found out more about that particular process. The second caller down in Houston, I think he agreed with fully.
+Well, I think that he agreed with the first caller until he found out more about that particular process. The second caller down in Houston, I think he agreed with fully. That's my memory.
 
 [01:26:47] Caller 12:  
-Well, you had two precinct callers.
+Well, you had two precinct callers call in.
 
 [01:26:48] James Collier:  
 No, no, the lady in Houston didn't know anything. I said, "Go videotaping."
@@ -1786,16 +1795,16 @@ No, no, the lady in Houston didn't know anything. I said, "Go videotaping."
 No, no, it was Two men.
 
 [01:26:55] James Collier:  
-Right, I can't help that. But I mean, what's your point? What's
+Right, I can't help that. But I mean, what's your point?
 
 [01:26:59] Caller 12:  
-The point? Is what you're talking about.
+What's the point? Is what are you talking about?
 
 [01:27:01] James Collier:  
-Well, read the book. I don't know. I mean,
+Well, read the book. I don't know. I mean, you're trying to be clever or something?
 
 [01:27:03] Caller 12:  
-You're trying to be clever. I guess I just got to read the book.
+Oh, okay. I guess I just got to read the book.
 
 [01:27:05] James Collier:  
 Yeah.
@@ -1804,10 +1813,16 @@ Yeah.
 Sorry.
 
 [01:27:06] Art Bell:  
-All right. Thank you. Thank you. I mean, there's
+All right. Thank you. Thank you very much.
 
 [01:27:08] James Collier:  
-Nobody who can. I suggest reading. It's a lost art in this country. Can read the book and come away and say that. I mean, the feel that you're clever that that nobody agreed or whatever. You didn't hear the whole show, or you didn't listen.
+I mean, there's nobody who can— I suggest reading. It's a lost art in this country. Can read the book and come away and say that. I mean, to feel that you're clever that that nobody agreed or whatever. You didn't hear the whole show.
+
+[01:27:20] Art Bell:  
+All right.
+
+[01:27:20] James Collier:  
+Or you didn't listen.
 
 [01:27:21] Art Bell:  
 West of the Rockies. You're on the air with James Collier. Hi.
@@ -2570,10 +2585,10 @@ Oh, you did.
 Yeah. Fifty-fourth Street and the Lake.
 
 [01:56:34] Caller 23 (Josie):  
-Well, we moved from Chicago in 1976. We were there from '63 to '76. And anyway, when I was precinct captain, it was late '60s, early '70s, about that time. And I, I really don't remember. I, I believe we counted ballots at that time. I remember that we had to be sure that none of the ballots had any other pencil marks on it. There were judges that we, as people, had to vote for. I remember that you could tell the people didn't know who the judges were. They would be either all the Irish names marked or all of the Italian-sounding names marked or whatever. All
+Well, we moved from Chicago in 1976. We were there from '63 to '76. And anyway, when I was precinct captain, it was late '60s, early '70s, about that time. And I, I really don't remember. I, I believe we counted ballots at that time. I remember that we had to be sure that none of the ballots had any other pencil marks on it. There were judges that we, as people, had to vote for. I remember that you could tell the people didn't know who the judges were. They would be either all the Irish names marked or all of the Italian-sounding names marked or whatever.
 
 [01:57:17] Art Bell:  
-Right. What bothered me was a man who called a little while ago, who said he participated in invalidating ballots by simply adding additional punches or marks.
+All right. What bothered me was a man who called a little while ago, who said he participated in invalidating ballots by simply adding additional punches or marks.
 
 [01:57:28] Caller 23 (Josie):  
 I had heard of that happening in Chicago, also, just sort of making little marks on the paper. We had to watch for that, and especially after the 1960 election, there were a number of us. It was called the Oh something like the Eagle Group or a name like that, where we went to all sorts of different precincts all over the city to watch to see that the votes didn't get stolen with the Goldwater election the way it had with the Nixon election, and I think we kept them pretty honest.
@@ -2884,13 +2899,13 @@ I just got a new job actually in the international marketing field. I don't know
 I don't care. Go ahead.
 
 [02:21:41] Caller 28:  
-It's called Power Bar, and it's an energy bar for people who like to do very difficult exercise and so forth,
+It's called Power Bar, and it's an energy bar for people who like to do very difficult exercise and so forth.
 
 [02:21:49] Art Bell:  
-Real
+Aha.
 
 [02:21:49] Caller 28:  
-Athletes.
+Real athletes.
 
 [02:21:50] Art Bell:  
 I understand.
@@ -2923,7 +2938,13 @@ The third world war?
 No, I'm kidding. I know when you get out of the country, you feel out of touch. What's going on? Well, there's all kinds of things going on. What are you interested in?
 
 [02:22:44] Caller 28:  
-I'm actually my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
+I'm actually my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which allows people the freedom to smoke marijuana without, uh, without, uh, say, 10 years in prison, like—
+
+[02:23:04] Art Bell:  
+Mm-hmm.
+
+[02:23:04] Caller 28:  
+Like is the law in Nevada.
 
 [02:23:05] Art Bell:  
 Oh yes.
@@ -2935,19 +2956,43 @@ And it's unfortunate. I've been discussing this with my colleague. I don't think
 How do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
-In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which is about 8 pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to
+In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which is about 8 pounds. That's quite a lot.
+
+[02:24:10] Art Bell:  
+That's quite a lot. Yeah, sure is.
+
+[02:24:10] Caller 28:  
+That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to you.
 
 [02:24:20] Art Bell:  
-You. All right. Well, look, I'm going to have to run, but I that's fine. Sincerely appreciate your call. Sure. You've got our international number. Call anytime.
+Mm-hmm. All right. Well, look, I'm going to have to run, but I—
+
+[02:24:23] Caller 28:  
+That's fine.
+
+[02:24:23] Art Bell:  
+Sincerely appreciate your call, and—
+
+[02:24:26] Caller 28:  
+Sure.
+
+[02:24:26] Art Bell:  
+You've got our international number. Call anytime.
 
 [02:24:28] Caller 28:  
 Okay. Bye bye.
 
 [02:24:29] Art Bell:  
-Take care. There's Germany within eyesight of Austria, but that's a pretty country. Well, I'm going over to see it next month, so we'll see. We're going to take a look at the drug laws over there, and I'm going to take a good, careful look at how it's working. I'm going into a number of Scandinavian countries, and we'll take a look and I'll let you know. Nothing like a little bit of travel. Listen, if you want to call us internationally, if you're listening on the internet, or one of our big 50 kW stations is blazing into Europe or Asia, you can get us internationally. I never give out that number. I should do it, huh? The way you do it is call your AT&T operator or call and get the AT&T USA direct number. Now you can call us for free. I don't care where you are. Guy was in Germany. It's free call. Didn't cost him a penny. You can do the same thing. Get the AT&T USA direct number or the AT&T operator, and then call 800-893-09 nine, zero three. That number again is 800-893-0903. On the first-time caller line, you're on the air. Hello,
+Take care. There's Germany within eyesight of Austria, but that's a pretty country. Well, I'm going over to see it next month, so we'll see. We're going to take a look at the drug laws over there, and I'm going to take a good, careful look at how it's working. I'm going into a number of Scandinavian countries, and we'll take a look and I'll let you know. Nothing like a little bit of travel. Listen, if you want to call us internationally, if you're listening on the internet, or one of our big 50 kW stations is blazing into Europe or Asia, you can get us internationally. I never give out that number. I should do it, huh? The way you do it is call your AT&T operator or call and get the AT&T USA direct number. Now you can call us for free. I don't care where you are. Guy was in Germany. It's free call. Didn't cost him a penny. You can do the same thing. Get the AT&T USA direct number or the AT&T operator, and then call 800-893-0903. That number again is 800-893-0903. On the first-time caller line, you're on the air. Hello?
 
 [02:25:45] Caller 29 (Raven):  
-Arthur. Yes. Hello, this is the Raven from Tombstone.
+Arthur?
+
+[02:25:45] Art Bell:  
+Yes.
+
+[02:25:46] Caller 29 (Raven):  
+Hello, this is the Raven from Tombstone.
 
 [02:25:48] Art Bell:  
 Yes, sir.
@@ -3091,7 +3136,19 @@ Daytime. I know that, but you have the most interesting guest, Mr. Collier. He h
 Well, I-I hope there's. It worries me. I don't want there to be a lot of believability there. It-it would be, as a previous caller said, we'd have a revolution.
 
 [02:32:09] Caller 31:  
-Well, I'll tell you what happened with the recent election is just a little short. I went in to vote. I voted on those punch cards, and there were two things he voted for-only two things. I pulled the card out; there were three holes in it, and I took it over to the table and showed the people who were in charge. And she checked all the other cards, and sure enough, they were pre-cut-one ex-they were already pre-cut with one ex-you know, with one notch in it. So I got home. I called the the Daily Sentinel, which is my newspaper. I called our local talk show, which we used to have at that time, and they both followed up on it, but nothing. And the lady at the voting precincts followed up and called me back and said, "Well, you know, those cards come to us that way from Texas. We have nothing to do with that, and I wanted to tell you one more thing. I too was a Perot voter. Now, do you think our votes were just erased somewhere?
+Well, I'll tell you what happened with the recent election is just a little short. I went in to vote. I voted on those punch cards, and there were two things you voted for, only two things. I pulled the card out; there were three holes in it.
+
+[02:32:22] Art Bell:  
+Mm.
+
+[02:32:22] Caller 31:  
+And I took it over to the table and showed the people who were in charge. And she checked all the other cards, and sure enough, they were pre-cut-one ex-they were already pre-cut with one ex-you know, with one notch in it. So I got home. I called the the Daily Sentinel, which is my newspaper. I called our local talk show, which we used to have at that time, and they both followed up on it, but nothing. And the lady at the voting precincts followed up and called me back and said, "Well, you know, those cards come to us that way from Texas. We have nothing to do with that."
+
+[02:33:00] Art Bell:  
+I see.
+
+[02:33:01] Caller 31:  
+And I wanted to tell you one more thing. I too was a Perot voter. Now, do you think our votes were just erased somewhere?
 
 [02:33:09] Art Bell:  
 I don't want to believe that. I just don't want to believe that.
@@ -3103,16 +3160,16 @@ I love the way you use the English language. It is so interesting. You never use
 I wonder how I do that.
 
 [02:33:26] Caller 31:  
-I don't know, but it's just so exciting. All
+I don't know, but it's just so exciting.
 
 [02:33:29] Art Bell:  
-Right, thank you very much.
+All right, thank you very much.
 
 [02:33:30] Caller 31:  
 Thank you.
 
 [02:33:30] Art Bell:  
-Take care, Colorado. Is that true? Don't I say paradigm shift twice in a night? Quickening. Now, there's a word I use frequently twice in a night. I do that wildcard line. You're on the air. Hi.
+Take care, Colorado. Is that true? Don't I say paradigm shift twice in a night? Quickening. Now, there's a word I use frequently twice in a night. I do that. Wildcard line, you're on the air. Hi.
 
 [02:33:46] Caller 32:  
 Oh, hi.
@@ -4253,10 +4310,10 @@ Well, it is, and later today you will see things going boom and into the sky in 
 Hey, Art. Let me get the radio real quick.
 
 [03:13:14] Art Bell:  
-Turn that sucker off. Right by your telephone. Well, are you there? No, he hung up. Wildcard line, you're on the air. Hello. All
+Turn that sucker off. Right by your telephone. Well, are you there? No, he hung up. Wildcard line, you're on the air. Hello.
 
 [03:13:31] Caller 47:  
-Right, Art Bell.
+All right, Art Bell.
 
 [03:13:32] Art Bell:  
 Yes, sir.
