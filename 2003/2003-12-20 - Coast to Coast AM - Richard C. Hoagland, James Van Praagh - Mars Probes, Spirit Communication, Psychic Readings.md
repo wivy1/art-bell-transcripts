@@ -1646,7 +1646,13 @@ And I've had tests done where they would take pictures of myself and the aura an
 Have you published any of these photographs in the books?
 
 [01:43:16] James Van Praagh:  
-Actually, not yet. My next book I'm working on right now is about spirit photography. That includes spirit photography in there, and some pretty amazing pictures. On my show Beyond, we had some people who took spirit photographs. One was spectacular. I remember one. There was a lady that came in the show, and she had two boys. And one of the boys passed over, and the mother and the son came on the show. And I'm talking and I'm communicating with the son that passed over. And I said, "This boy is telling me. I was saying to his brother, he comes to you on the computer. Do you understand that?" And the kid goes, "Yes, I understand that." I said, "Well, he said, you know this, you know this." And he goes, "Yes." The kid pulls out a picture. There on is the boy sitting at the computer, the live one sitting at the computer, and on the computer itself is the face of the dead boy. Now the mother sitting right there, she said, "That computer was not on. I promise you, that was not on. That this is a spirit photo." And it was pretty weird because it did not stay within the boundaries of the screen, either.
+Actually, not yet. My next book I'm working on right now is about spirit photography. That includes spirit photography in there, and some pretty amazing pictures. On my show Beyond, we had some people who took spirit photographs. One was spectacular. I remember one. There was a lady that came in the show, and she had two boys. And one of the boys passed over, and the mother and the son came on the show. And I'm talking and I'm communicating with the son that passed over. And I said, "This boy is telling me," I was saying to his brother, "he comes to you on the computer. Do you understand that?" And the kid goes, "Yes, I understand that." I said, "Well, he said, you know this, you know this." And he goes, "Yes." The kid pulls out a picture. There on is the boy sitting at the computer, the live one sitting at the computer, and on the computer itself is the face of the dead boy. Now the mother sitting right there, she said, "That computer was not on. I promise you, that was not on. That this is a spirit photo."
+
+[01:44:10] Art Bell:  
+Huh.
+
+[01:44:11] James Van Praagh:  
+And it was pretty weird because it did not stay within the boundaries of the screen, either.
 
 [01:44:18] Art Bell:  
 People who commit suicide.

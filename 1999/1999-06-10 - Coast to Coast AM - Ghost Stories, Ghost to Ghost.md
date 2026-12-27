@@ -466,13 +466,19 @@ Yeah, I think that kind of stopped after that. In fact, I started things of this
 I have interviewed them, yes.
 
 [00:30:34] Caller 2 (Ed):  
-Yeah, and I felt like a fool calling him, but I'll tell you what. Leading up to that, I was working nights at a mental institution as like an orderly, and I come home one morning and my wife is really upset to the point of tears. I said, "What?" She goes, "It was a." I go—she goes, "Just strange things in the house." I said, "Like what?" And she goes, "Well, I heard music last night."
+Yeah, and I felt like a fool calling him, but I'll tell you what. Leading up to that, I was working nights at a mental institution as like an orderly, and I come home one morning and my wife is really upset to the point of tears. I said, "What?" She goes, "It was a-" I go, "Uh-" She goes, "Just strange things in the house." I said, "Like what?" And she goes, "Well, I heard music last night."
 
 [00:30:52] Art Bell:  
 Ah.
 
 [00:30:52] Caller 2 (Ed):  
-And she goes, "I thought it may be the neighborhood kids." So she goes, "Through about three o'clock in the morning," she goes, "I went out to tell them please hold it down." She goes, “I walked completely around the mobile home.” She goes, “And there wasn't a kid out. It was dead quiet.” And as she come around the corner, there was a large red maple that was as big as a telephone pole and as straight and loaded. She said, but she goes, it had to be ten thousand small starling blackbirds in it. Now birds don't fly at you know at night. They just don't do it. They don't see in the dark, or for whatever reason, evolution. They don't. They roost at night. And as if she had stepped out there, they had flown completely over and over the mobile home. And she goes, in a black loud chattering. She goes, and it scared the hell out of her. And she'd run back into the house with the dog. Now she was pretty shook up by this, and but it got even a little worse. She heard the music again, and now my golden retriever wouldn't go in the room. He started cowering down, and normally that's a dog that if you went near the door, he was on the door. He was very protective. You know, I had two young children at the time, and he was obviously scared. He was scared. He wouldn't go into the room. And she started hearing three taps on the wall. She goes, “That's—it was coming from within the wall, in successions of three.”
+And she goes, "I thought it may be the neighborhood kids." So she goes, "Thr- about three o'clock in the morning," she goes, "I went out to tell them please hold it down." She goes, “I walked completely around the mobile home.” She goes, “And there wasn't a kid out. It was dead quiet.” And as she come around the corner, there was a large red maple that was as big as a telephone pole and as straight and loaded. She said, but- she goes, "It had to be ten thousand small starling blackbirds in it."
+
+[00:31:15] Art Bell:  
+Hmm.
+
+[00:31:15] Caller 2 (Ed):  
+Now birds don't fly at, you know, at night. They just don't do it. They don't see in the dark, or for whatever reason, evolution. They don't. They roost at night. And as if she had stepped out there, they had flown completely over and over the mobile home. And she goes, in a black loud chattering. She goes, and it scared the hell out of her. And she'd run back into the house with the dog. Now she was pretty shook up by this, and but it got even a little worse. She heard the music again, and now my golden retriever wouldn't go in the room. He started cowering down, and normally that's a dog that if you went near the door, he was on the door. He was very protective. You know, I had two young children at the time, and he was obviously scared. He was scared. He wouldn't go into the room. And she started hearing three taps on the wall. She goes, “That's—it was coming from within the wall, in successions of three.”
 
 [00:31:59] Art Bell:  
 Inside the wall?
