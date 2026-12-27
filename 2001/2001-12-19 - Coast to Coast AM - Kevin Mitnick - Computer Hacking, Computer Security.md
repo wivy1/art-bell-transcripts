@@ -428,10 +428,10 @@ Intimately is a good word. And what I ended up doing is for you know in my youth
 How old are you now?
 
 [00:47:57] Kevin Mitnick:  
-Thirty-eight.
+38.
 
 [00:47:58] Art Bell:  
-Thirty-eight.
+38.
 
 [00:47:58] Kevin Mitnick:  
 I was involved. I started in computer systems and telephones when I was 16 years old, and I just developed a fascination for technology, and I wanted to explore technology to the nth degree.

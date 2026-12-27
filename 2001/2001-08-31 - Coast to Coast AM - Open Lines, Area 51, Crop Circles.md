@@ -634,10 +634,10 @@ Yeah. I was wondering. I had a couple things, but I was wondering if there was a
 Well, there probably are, but you know, first of all, how old are you?
 
 [00:49:27] Caller 10:  
-Fourteen.
+14.
 
 [00:49:27] Art Bell:  
-Fourteen. Why would you want to be abducted by aliens? I mean, haven't you heard the stories of what happens to some people who are abducted?
+14. Why would you want to be abducted by aliens? I mean, haven't you heard the stories of what happens to some people who are abducted?
 
 [00:49:37] Caller 10:  
 Well, yeah, but
@@ -1408,10 +1408,10 @@ Yeah.
 How old are you now?
 
 [01:17:54] Caller 21 (Rose):  
-Forty-seven.
+47.
 
 [01:17:55] Art Bell:  
-Forty-seven. What is your first name?
+47. What is your first name?
 
 [01:17:57] Caller 21 (Rose):  
 Roe. And I've had some pretty interesting.

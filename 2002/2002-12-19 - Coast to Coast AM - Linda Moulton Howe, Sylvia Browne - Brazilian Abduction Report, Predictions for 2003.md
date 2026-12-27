@@ -608,10 +608,10 @@ We have things like candida and Legionnaires'. Now, are no way in this world are
 You know, you're right about. How old are you, Sylvia?
 
 [00:55:58] Sylvia Browne:  
-Sixty-six.
+66.
 
 [00:55:58] Art Bell:  
-Sixty-six. You're right. I'm not as old as you are.
+66. You're right. I'm not as old as you are.
 
 [00:56:01] Sylvia Browne:  
 Well, that's what I said.

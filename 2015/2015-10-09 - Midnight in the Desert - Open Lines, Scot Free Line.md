@@ -2768,10 +2768,10 @@ And then last year, I was 21 years old, and I went on a paranormal investigation
 Well, how old are you now?
 
 [02:20:49] Caller 34 (Adriana):  
-Twenty-two.
+22.
 
 [02:20:50] Art Bell:  
-Twenty-two. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young 22-year-old girl. She's about to be torn to shreds, pieces.
+22. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young 22-year-old girl. She's about to be torn to shreds, pieces.
 
 [02:21:08] Caller 34 (Adriana):  
 Oh, well, I actually joined that paranormal group.

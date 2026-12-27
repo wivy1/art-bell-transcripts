@@ -1297,10 +1297,10 @@ Yeah, I just had an email about somebody who might be a Roswell witness.
 Therein lies - We'll get to the witness thing in a moment. But there's a good question, Stanton. You're getting old. How old are you now?
 
 [02:01:37] Stanton Friedman:  
-Seventy-one.
+71.
 
 [02:01:37] Art Bell:  
-Seventy-one. Yeah.
+71. Yeah.
 
 [02:01:40] Stanton Friedman:  
 Both parents lived to be 89.

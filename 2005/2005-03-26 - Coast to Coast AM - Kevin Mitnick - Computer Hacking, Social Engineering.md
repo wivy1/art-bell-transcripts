@@ -1991,10 +1991,10 @@ I would be absolutely be curious about Area 51 and be interested, but not to the
 How old are you now?
 
 [02:15:16] Kevin Mitnick:  
-Forty-one.
+41.
 
 [02:15:17] Art Bell:  
-Forty-one. So you're becoming progressively conservative.
+41. So you're becoming progressively conservative.
 
 [02:15:22] Kevin Mitnick:  
 Yeah, I mean, when you get old, you know, I grew out of it. You know, when you get older, you you have

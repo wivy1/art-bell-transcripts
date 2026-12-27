@@ -380,13 +380,13 @@ No, I didn't even know things like this existed. I I actually I wasn't really tu
 Okay. How old are you now, Jim?
 
 [00:43:15] Jim Sparks:  
-Fifty-two.
+52.
 
 [00:43:16] Art Bell:  
-Fifty-two. These experiences began when you were how old?
+52. These experiences began when you were how old?
 
 [00:43:21] Jim Sparks:  
-Thirty-four.
+34.
 
 [00:43:22] Art Bell:  
 18 years ago.

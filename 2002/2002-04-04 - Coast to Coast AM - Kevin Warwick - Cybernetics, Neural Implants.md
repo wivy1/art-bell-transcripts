@@ -68,10 +68,10 @@ You could use magnetism. If you put a magnet on the end of the piston in an elec
 You know, how old are you?
 
 [00:18:30] Caller 1:  
-Fifteen.
+15.
 
 [00:18:30] Art Bell:  
-Fifteen. You have just said something fairly important, possibly. Well,
+15. You have just said something fairly important, possibly. Well,
 
 [00:18:36] Caller 1:  
 I'm the caller that gave you the idea to use time warp field generators to speed up the decay of nuclear waste.

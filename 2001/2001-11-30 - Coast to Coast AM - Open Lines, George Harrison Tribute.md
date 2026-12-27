@@ -1441,10 +1441,10 @@ Okay.
 How old are you?
 
 [01:31:08] Caller 21 (Sarah Jane):  
-Fifty.
+50.
 
 [01:31:09] Art Bell:  
-Fifty. If you were in the hospital dying, maybe the doctor is giving you a day or two, or even a week, if you're lucky, because your heart was failing. But there's this clone heart available, this perfect, absolutely guaranteed not to be rejected. Heart available from a clone.
+50. If you were in the hospital dying, maybe the doctor is giving you a day or two, or even a week, if you're lucky, because your heart was failing. But there's this clone heart available, this perfect, absolutely guaranteed not to be rejected. Heart available from a clone.
 
 [01:31:34] Caller 21 (Sarah Jane):  
 Yes.

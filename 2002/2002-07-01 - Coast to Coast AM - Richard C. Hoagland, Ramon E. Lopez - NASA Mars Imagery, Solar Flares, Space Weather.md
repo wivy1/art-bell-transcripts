@@ -1127,10 +1127,10 @@ Well, I have always been interested in communicating this kind of science to the
 How old are you now?
 
 [01:31:52] Ramon E. Lopez:  
-Forty-two.
+42.
 
 [01:31:53] Art Bell:  
-Forty-two. I'm now fifty-seven, and I remember those moonshots really, really well. And I wonder really, really hard why we haven't done anything since. I mean, why we haven't gone back to the moon? We haven't gone to Mars. We're just talking about Mars, and it seems like we retreated from space, from the whole idea of going into space, and now, now the biggest thing the United States has to worry about is what's going to blow up next.
+42. I'm now 57, and I remember those moonshots really, really well. And I wonder really, really hard why we haven't done anything since. I mean, why we haven't gone back to the moon? We haven't gone to Mars. We're just talking about Mars, and it seems like we retreated from space, from the whole idea of going into space, and now, now the biggest thing the United States has to worry about is what's going to blow up next.
 
 [01:32:22] Ramon E. Lopez:  
 Yeah,
