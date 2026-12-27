@@ -914,7 +914,7 @@ You do. Does it cause you to have thoughts to go get a gun? And you sound young.
 I am 25.
 
 [01:40:06] Art Bell:  
-Twenty-five.
+25.
 
 [01:40:07] Caller 16:  
 Yes.

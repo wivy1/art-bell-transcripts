@@ -1640,7 +1640,7 @@ Okay.
 All right. How young are you?
 
 [01:27:30] Caller 10:  
-Twenty-four.
+24.
 
 [01:27:31] Art Bell:  
 That is young.

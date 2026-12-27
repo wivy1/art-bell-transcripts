@@ -692,7 +692,7 @@ They took her there to visit. The first thing they tell her when she hits the gr
 How old was she?
 
 [00:54:05] Lloyd Pye:  
-At fifteen, sixteen, seventeen. So
+At 15, 16, 17. So
 
 [00:54:07] Art Bell:  
 At that age, that's exactly where you go. Is where

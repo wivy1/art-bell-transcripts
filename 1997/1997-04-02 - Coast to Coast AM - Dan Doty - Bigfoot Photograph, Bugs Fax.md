@@ -98,16 +98,16 @@ Right. Other people had seen them. His mother had. Other neighbors had.
 So, so you? How old were you?
 
 [00:05:23] Dan Doty:  
-At the time, twenty-five.
+At the time, 25.
 
 [00:05:25] Art Bell:  
-Twenty-five. And your buddy?
+25. And your buddy?
 
 [00:05:27] Dan Doty:  
-Around, around thirty.
+Around, around 30.
 
 [00:05:31] Art Bell:  
-Around thirty. And so you guys decided we're going to go try and find this thing, huh?
+Around 30. And so you guys decided we're going to go try and find this thing, huh?
 
 [00:05:36] Dan Doty:  
 Right.

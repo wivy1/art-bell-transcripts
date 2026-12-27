@@ -43,10 +43,10 @@ Mm-hmm. Well, you know, the beginning of that is really hard to nail down, but I
 Mike, may I ask your age?
 
 [00:06:31] Michael Rugg:  
-Ah, sixty-nine.
+Ah, 69.
 
 [00:06:33] Art Bell:  
-Sixty-nine. Okay, I got a year on you, buddy.
+69. Okay, I got a year on you, buddy.
 
 [00:06:37] Michael Rugg:  
 All right.

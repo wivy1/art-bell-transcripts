@@ -5182,10 +5182,10 @@ Okay, my parents don't like that I do this. Okay, but anyway, I really called to
 Well, no, you didn't tell me how old you were. Come on, that's not your name. You can tell me how old you are.
 
 [03:14:15] Caller 98:  
-Well, I'm gonna be eighteen.
+Well, I'm gonna be 18.
 
 [03:14:16] Art Bell:  
-You're gonna be eighteen.
+You're gonna be 18.
 
 [03:14:17] Caller 98:  
 Yes.

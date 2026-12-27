@@ -458,10 +458,10 @@ Right
 Now, that's not quite the same as. Well, yes, it is too. I mean, I guess you can say that. But I mean, there are so many people who believe that there is something after life. That if you were, how old are you now?
 
 [00:35:33] Caller 6 (Kevin):  
-Ah, seventeen.
+Ah, 17.
 
 [00:35:35] Art Bell:  
-Oh, so easy to be an atheist when you're seventeen.
+Oh, so easy to be an atheist when you're 17.
 
 [00:35:37] Caller 6 (Kevin):  
 Oh, don't pull that.

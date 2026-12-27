@@ -2183,10 +2183,10 @@ Sure.
 It was about 10 years ago. I was 19 years old. I was—
 
 [02:48:41] Art Bell:  
-You must be twenty-nine.
+You must be 29.
 
 [02:48:44] Caller 22:  
-Actually, it was about 10 years ago. I'm twenty-seven.
+Actually, it was about 10 years ago. I'm 27.
 
 [02:48:46] Art Bell:  
 Oh, okay.

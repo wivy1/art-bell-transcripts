@@ -2049,10 +2049,10 @@ But it's the problem is that's what that's what it is, man. And it led me down a
 How, how old are you now?
 
 [02:16:52] Caller 18:  
-I'm forty-one.
+I'm 41.
 
 [02:16:53] Art Bell:  
-Forty-one.
+41.
 
 [02:16:54] Caller 18:  
 Mm-hmm.

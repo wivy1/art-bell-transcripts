@@ -481,10 +481,10 @@ Well, I had a I kind of grew a suspicion maybe 20 years ago because of my activi
 How old are you now?
 
 [01:01:40] Caller 2:  
-I don't know, about sixty.
+I don't know, about 60.
 
 [01:01:42] Art Bell:  
-You're sixty.
+You're 60.
 
 [01:01:43] Caller 2:  
 Yeah,

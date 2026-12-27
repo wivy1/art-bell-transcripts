@@ -1001,10 +1001,10 @@ What was your age then?
 I was 35 years old.
 
 [00:53:05] Art Bell:  
-Oh God, thirty-five.
+Oh God, 35.
 
 [00:53:06] Pamela Reynolds:  
-Yes, and a very young thirty-five.
+Yes, and a very young 35.
 
 [00:53:10] Art Bell:  
 Oh my.

@@ -3166,10 +3166,10 @@ I went into convulsions, and I scared the holy heck out of my parents.
 How old were you then?
 
 [02:43:59] Caller 38:  
-I was in barely twenty, I think.
+I was in barely 20, I think.
 
 [02:44:02] Art Bell:  
-Twenty.
+20.
 
 [02:44:03] Caller 38:  
 It was a long time ago, and so they called the doctor because they were there, you know, visiting me at my house.
