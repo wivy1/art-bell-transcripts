@@ -892,7 +892,7 @@ Oh, the new CC kitten, the cloned cat. Yes,
 Absolutely. I was kind of shocked about the eccentric that was doing that study just so he could rip people off to make clones of their beloved pets and have them.
 
 [01:03:09] Art Bell:  
-Well, necessarily, it's not necessarily a rip off. I mean, if you want a clone of your pet and you've got the bucks and you're willing to do it, then hey, more power to you.
+Well, necessarily, it's not necessarily a ripoff. I mean, if you want a clone of your pet and you've got the bucks and you're willing to do it, then hey, more power to you.
 
 [01:03:17] Caller 11 (Susan):  
 But then, when they die five or six years after you've only had them that time, then you know that's still. Well, anyway, that's an ethical thing that we won't get into. But I was calling because in the article it mentioned that the hair coat was the pattern was a little different, but the that's not related to genetics.

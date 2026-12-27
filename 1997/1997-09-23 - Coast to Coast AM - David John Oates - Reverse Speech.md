@@ -2508,7 +2508,7 @@ And I remember them from that night, but hearing this now really gives me the he
 Yeah, yeah. And here's another one on you.
 
 [01:55:29] Art Bell:  
-And then at the very end, this is all stuff you didn't hear. Right. It was kind of a scream and a screech and a cut off.
+And then at the very end, this is all stuff you didn't hear. Right. It was kind of a scream and a screech and a cutoff.
 
 [01:55:39] David John Oates:  
 And you say, and did we fuss?

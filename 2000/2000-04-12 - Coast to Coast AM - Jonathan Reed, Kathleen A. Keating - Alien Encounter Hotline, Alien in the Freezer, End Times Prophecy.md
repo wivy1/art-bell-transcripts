@@ -1988,7 +1988,7 @@ And the first hour that I listened to you back here in Ohio is a replay of the n
 Oh yes.
 
 [01:52:49] Caller 5:  
-And in a wrap up of that, you were talking about God visiting the sins onto the children for three generations.
+And in a wrap-up of that, you were talking about God visiting the sins onto the children for three generations.
 
 [01:52:57] Art Bell:  
 That's right.

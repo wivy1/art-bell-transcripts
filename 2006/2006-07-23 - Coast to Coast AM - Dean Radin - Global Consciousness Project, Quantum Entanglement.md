@@ -1146,7 +1146,7 @@ So there's a couple of experiments looking at distance, and while it's not exact
 Huh. Okay. Well, that would suggest, if true, that it is kind of like RF in a sense that it does dissipate with distance, and that would also - I don't know - it seems to me it would suggest to me that it is using a specific medium in which to communicate. This is a surprise. What you're saying right now is a gigantic surprise to me. I didn't expect that. I thought that across time and distance there was no discernible lessening of the of this. I'm going to call it a signal. I don't know if that's right or wrong, but whatever.
 
 [02:14:59] Dean Radin:  
-It is also true that, at least within the experiments on precognition, that there is a fall off in accuracy with increased time. 
+It is also true that, at least within the experiments on precognition, that there is a falloff in accuracy with increased time. 
 
 So both in time and space, the assumption for a long time was that this is completely non-local and that it is the same everywhere. But in looking, I've sifted through the data pretty significantly to see if I could find evidence for that or against it. And to my surprise too, I found that there actually is some reason to believe that there it does drop off, which is great because it means that there's a way to get a handle on what's happening physically.
 

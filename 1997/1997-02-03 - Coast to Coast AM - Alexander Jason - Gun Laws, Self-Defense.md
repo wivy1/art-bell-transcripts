@@ -293,7 +293,7 @@ And they're going to think you're part of it. So it's best just to get a good de
 And the police in that situation. Suppose now let's put the police there instead of the citizen. The guy's backing out of the bank with a money bag. The alarms are going off. What options do the police have?
 
 [00:27:19] Alexander Jason:  
-Well, the police would have a. Let's say they got just a hold up alarm with no further information. Hold up alarm at this bank in this address. They drive up there. They see the guy coming out with money bags. The first thing the police do whenever they arrive anywhere, as I did, you look at the guy's hands. You is he armed? That's the key thing. Does he have a weapon?
+Well, the police would have a. Let's say they got just a holdup alarm with no further information. Holdup alarm at this bank in this address. They drive up there. They see the guy coming out with money bags. The first thing the police do whenever they arrive anywhere, as I did, you look at the guy's hands. You is he armed? That's the key thing. Does he have a weapon?
 
 [00:27:38] Art Bell:  
 Let's say no.

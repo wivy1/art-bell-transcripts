@@ -791,7 +791,7 @@ Right?
 And the passage of legislation that it could be argued infringes to some degree on our rights. More emails being read, more communication monitored, that sort of thing. On the other hand, how can we not do it?
 
 [00:49:59] Kathleen Keating:  
-It's a double deal, isn't it? I mean, we're damned if we do and we're damned if we don't. We're losing our freedoms in blocks, in chunks, and the more that these activities happen, the more that we have the need to have a clamp down. But we also are losing our freedoms as we know it. I ran a code last summer on July 4th that said that the U.S. would be-I don't know what the word for it was-that would be suspended. I guess is what the code said by the U.N. Can you imagine that?
+It's a double deal, isn't it? I mean, we're damned if we do and we're damned if we don't. We're losing our freedoms in blocks, in chunks, and the more that these activities happen, the more that we have the need to have a clampdown. But we also are losing our freedoms as we know it. I ran a code last summer on July 4th that said that the U.S. would be-I don't know what the word for it was-that would be suspended. I guess is what the code said by the U.N. Can you imagine that?
 
 [00:50:30] Art Bell:  
 The U.N. suspending?

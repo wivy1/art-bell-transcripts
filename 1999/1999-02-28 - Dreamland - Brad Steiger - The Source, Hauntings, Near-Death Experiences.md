@@ -465,7 +465,7 @@ And I guess you know it just seemed as though.
 All right. Well, all right. So I'm provoked to a million questions about this.
 
 [01:03:19] Brad Steiger:  
-May I just give the wrap up?
+May I just give the wrap-up?
 
 [01:03:21] Art Bell:  
 Oh, you sure may.

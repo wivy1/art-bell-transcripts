@@ -1646,7 +1646,7 @@ Yes.
 On your contacts from Venus, does he ever mention anything about, you know, the human soul?
 
 [01:44:49] Frank E. Stranges:  
-Oh! He most certainly does. He wrote a book called "Outwitting Tomorrow." And that's in your book stores right now. And in that he explains the make up of the physical body and the soul and the spirit. He also gives the 5 pointed star of life that if man can perfect all of these points evenly, why he'll be a well balanced individual.
+Oh! He most certainly does. He wrote a book called "Outwitting Tomorrow." And that's in your book stores right now. And in that he explains the makeup of the physical body and the soul and the spirit. He also gives the 5 pointed star of life that if man can perfect all of these points evenly, why he'll be a well balanced individual.
 
 [01:45:29] Caller 11:  
 And one other quick question. Uh, I'm a little bit skeptical because Hoagland mentions this, you mentioned it and a few other people Art has had on as guests and they talk about these civilizations that existed before, you know, uh, Mesopotamia and stuff like that.
