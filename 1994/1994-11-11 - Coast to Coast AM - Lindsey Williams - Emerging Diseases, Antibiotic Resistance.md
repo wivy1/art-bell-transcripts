@@ -1492,10 +1492,22 @@ It. They said no, and probably not, but it was pretty scary. It was inner city o
 Well, I don't see how it could not be the new form if it was that contagious. That's airborne contagion, right?
 
 [01:58:48] Caller 15 (Doc Conservative):  
-Well, they denied it, but you know, if it wasn't full-blown, you know, it looked like it wasn't. But I've seen some pretty scary stuff, and the guy who was pooing what you're seeing, he just doesn't know what's coming.
+Well, they denied it, but you know, if it wasn't full-blown, you know, it looked like it wasn't. But I've seen some pretty scary stuff, and the guy who was pooh-poohing what you're saying, he just doesn't know what's coming.
 
 [01:59:03] Lindsey Williams:  
-Well, I do know the story that was written up in Time magazine about Westminster, California, where a 16-year-old Vietnamese immigrant infected the native land. Four hundred young people, 30% of the school came down with it, and twelve of them were diagnosed as having the new strain that is resistant to drugs.
+Well, you do know the story that was written up in Time magazine about Westminster, California, where a 16-year-old Vietnamese immigrant-
+
+[01:59:12] Caller 15 (Doc Conservative):  
+Infected a bunch of people.
+
+[01:59:12] Lindsey Williams:  
+the native land. Four hundred young people, 30% of the school came down with it,
+
+[01:59:17] Art Bell:  
+My God.
+
+[01:59:17] Lindsey Williams:  
+and twelve of them were diagnosed as having the new strain that is resistant to drugs.
 
 [01:59:24] Caller 15 (Doc Conservative):  
 Well, this particular lady was in Puerto Rico, and she ended up infecting about seven or eight people in a short period of time. And I have seen- I was also did work in Yale, and at times they say the hospital was 50% HIV positive.

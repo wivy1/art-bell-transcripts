@@ -1862,22 +1862,34 @@ You know, with the percentages of accidents that NASA's been having.
 Yes.
 
 [02:04:26] Caller 17:  
-And he talked about the percentages of the Atlas, the percentages of the yeah,
+And he talked about the percentages of the Atlas, the percentages of the space shuttle.
 
 [02:04:30] Art Bell:  
-He talked about the space shuttle. Originally, was said to have about a 1 in 100,000 chance of anything going wrong, you know, tragically wrong, blowing up.
+Well, I- yeah, he talked about the space shuttle originally was said to have about a 1 in 100,000 chance of anything going wrong, you know, tragically wrong,
 
-[02:04:41] Caller 17:  
-Right,
+[02:04:40] Caller 17:  
+Yeah.
 
 [02:04:41] Art Bell:  
-And well,
+blowing up.
+
+[02:04:41] Caller 17:  
+Right, and well-
+
+[02:04:41] Art Bell:  
+And-
 
 [02:04:42] Caller 17:  
-And that was wrong, and the at
+And even that was wrong. And the Atlas-
 
 [02:04:45] Art Bell:  
-By just a little. I mean, it was more like one in 25.
+By just a little. I mean,
+
+[02:04:46] Caller 17:  
+Yeah.
+
+[02:04:46] Art Bell:  
+it was more like 1 in 25.
 
 [02:04:47] Caller 17:  
 As a human being, who polices the people, or who's in charge to make the decision to say, well, you know, if we have an accident, we can kill so many billions of people, but that's okay. Let's go ahead and do that. You know, we don't have a choice.
