@@ -1279,7 +1279,13 @@ You're kidding?
 No, it's our first snow this year.
 
 [01:46:07] Art Bell:  
-You're listening to K H O W I back in Denver. Wow! Now I didn't hear. I hadn't heard about that-a snowstorm in Denver.
+You're listening to KHOW, I... back in Denver.
+
+[01:46:10] Caller 10:  
+Right. Uh-huh.
+
+[01:46:11] Art Bell:  
+Wow! Now I didn't hear. I hadn't heard about that-a snowstorm in Denver.
 
 [01:46:15] Caller 10:  
 Yeah, matter of fact, it held up Clinton and Gore's planes, Air Force One and Air Force Two, because they landed out at the National Guard, and none of the icing machines worked, or de icing machines, rather. So they had to send in for stuff from DIA.

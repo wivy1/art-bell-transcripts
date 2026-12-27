@@ -2422,10 +2422,16 @@ Well then, in that case, maybe you can tell me when did we start showing up on 8
 This is the first time I picked you up. I've been digging you out of the fuzz out of San Diego.
 
 [02:46:54] Art Bell:  
-So this is coming in a lot stronger. Needless.
+So this is coming in a lot stronger, needless to say.
 
 [02:46:57] Caller 27 (Big Daddy):  
-Oh yes, KDXU is coming in well. I couldn't get you on KDon very well. It was in and out from this location.
+Oh yes.
+
+[02:46:58] Art Bell:  
+Mm-hmm.
+
+[02:46:58] Caller 27 (Big Daddy):  
+KDXU is coming in well. I couldn't get you on KDWN very well. It was in and out from this location.
 
 [02:47:05] Art Bell:  
 Oh, KDXU. Listen, Utah is a very difficult area. We have an affiliate, of course, in Salt Lake and some others, but St. George was a big old empty spot, and boy, does it get filled by KDXU.

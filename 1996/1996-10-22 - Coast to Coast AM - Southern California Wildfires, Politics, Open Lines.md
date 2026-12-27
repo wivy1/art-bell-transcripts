@@ -3360,13 +3360,19 @@ Yes.
 Okay.
 
 [02:19:18] Caller 46 (Roberta):  
-Let's name Nakona.
+Listening on KONA.
 
 [02:19:20] Art Bell:  
-K O N A and try cities.
+KONA in Tri-Cities.
 
 [02:19:22] Caller 46 (Roberta):  
-That's right. I'm trying to get through to you for the longest time, and I finally made it.
+That's right.
+
+[02:19:24] Art Bell:  
+Mm-hmm.
+
+[02:19:24] Caller 46 (Roberta):  
+I'm trying to get through to you for the longest time, and I finally made it.
 
 [02:19:26] Art Bell:  
 I'm glad you did.
