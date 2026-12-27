@@ -2285,7 +2285,7 @@ I understand.
 I pretty much ignored it, you know.
 
 [03:13:27] Art Bell:  
-I get it. Thank you very much. That is fascinating. How many of the rest of you have that? Can you imagine having a dream every single night and having it come true the next day religiously, and or as he pointed out, this was a real trick part of it. I thought being able to recognize that you're in the middle of that dream and then changing something that then changed the rest of the day. Now, what does that say about time? I'm going to be thinking about this one for a while. That is really, really cool. A dark matter has you on the air. Hello.
+I get it. Thank you very much. That is fascinating. How many of the rest of you have that? Can you imagine having a dream every single night and having it come true the next day religiously, and or as he pointed out, this was a real trick part of it. I thought being able to recognize that you're in the middle of that dream and then changing something that then changed the rest of the day. Now, what does that say about time? I'm going to be thinking about this one for a while. That is really, really cool. Uh, Dark Matter has you on the air. Hello.
 
 [03:14:05] Caller 22:  
 Oh, that's wonderful. Let me take out my gum. I almost swallowed it there. So excited, my heart's beating like a zebra tap dancing on Jello.

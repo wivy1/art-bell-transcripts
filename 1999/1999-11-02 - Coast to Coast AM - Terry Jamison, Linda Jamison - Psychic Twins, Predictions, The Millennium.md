@@ -3063,16 +3063,16 @@ And I was just wanting. I don't know how long I'm going to get my cell phone to 
 Okay. Well, I'll I say I'll say what I can. I had a lot of echo there too. The last I heard, the spirit is loose. There is no update from the program you heard, unless you had not heard the last portion of it, in which Rodney was released, and apparently has moved on to wherever spirits move on to. That was the only update. Rodney is gone. Wildcard line, you're on the air. Hello.
 
 [02:41:35] Caller 40 (Mike):  
-Hi, this is the Mike from Elk Grove Village. Listen to me on W T A M, Cincinnati, and then I switch over to W J T W M T T J M. I'm not sure. W
+Hi, this is the Mike from Elk Grove Village. Listen to you on WTAM, Cincinnati, and then I switch over to W J T, W M T J, T J M. I'm not sure what... Milwaukee.
 
 [02:41:47] Art Bell:  
-T M W T M J in Milwaukee.
+WTM, WTMJ in Milwaukee?
 
 [02:41:49] Caller 40 (Mike):  
-Yeah,
+Yeah.
 
 [02:41:50] Art Bell:  
-And as W T A M in Cleveland, I think you're
+And it's WTAM in Cleveland, I think you're referring to.
 
 [02:41:52] Caller 40 (Mike):  
 Right. And then I switch to LS, WLS in Chicago.
