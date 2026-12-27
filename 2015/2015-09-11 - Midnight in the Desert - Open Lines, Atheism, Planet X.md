@@ -1137,7 +1137,7 @@ Oh, it was just you know the whole entire Nibiru-
 I'm sorry?
 
 [00:51:34] Caller 12 (Ian):  
-Planet X thing. It's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this planet X?
+Planet X thing. It's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this Planet X?
 
 [00:51:42] Art Bell:  
 Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll have to call it. I know it's stupid. It seems stupid to me too. But one day, one day, it may not be. One day, one of these things may happen. Of course, none of these people would be around to say "I told you so," or anything like that. No, unless they had the right manhole cover, I guess. Hello there, you're on the air.
