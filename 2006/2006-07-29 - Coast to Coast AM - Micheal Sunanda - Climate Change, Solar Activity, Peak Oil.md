@@ -770,7 +770,19 @@ Well, okay, but that's not the same as doomed to run out.
 Well, okay, I overstated it there.
 
 [01:43:50] Art Bell:  
-I see. Okay, all right. What I'd like to do is go to the phones and see what the audience wants to ask you. So let's do that. Wildcard line, you're on the air with Micheal Sunanda, Sunanda.
+I see. Okay.
+
+[01:43:50] Micheal Sunanda:  
+Yeah.
+
+[01:43:51] Art Bell:  
+All right. What I'd like to do is go to the phones and see what the audience wants to ask you. So let's do that.
+
+[01:43:55] Micheal Sunanda:  
+Good.
+
+[01:43:56] Art Bell:  
+Wildcard line, you're on the air with Micheal Sunanda, Sunanda.
 
 [01:44:00] Micheal Sunanda:  
 Yeah.
@@ -782,7 +794,7 @@ Hi, Art. This is Brino from Northern California, and I'm so glad to be on your s
 I'm glad to have you.
 
 [01:44:07] Caller 9 (Brino):  
-Thank you, sir. And the reason I'm calling is I heard Micheal say that you live in Northern California, up in Oregon. Oregon, I'm in Northern California, and I was - I downloaded your map, looking at the global view of the heat wave and that sort of thing. The area - arid regions that may face more drought is what it's called. What I'm wondering is, what is your prediction on the areas on the globe that are going to be the most livable in the times to come? Hopefully, Art Bell's area would be included in that.
+Thank you, sir. And the reason I'm calling is I heard Micheal say that you live in Northern Calif- up in Oregon. I'm in Northern California, and I was - I downloaded your map, looking at the global view of the heat wave and that sort of thing. The area - arid regions that may face more drought is what it's called. What I'm wondering is, what is your prediction on the areas on the globe that are going to be the most livable in the times to come? Hopefully, Art Bell's area would be included in that.
 
 [01:44:40] Art Bell:  
 All right, the most livable areas, Micheal, you've already described the coasts as not particularly livable. What would be good?

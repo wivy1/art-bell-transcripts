@@ -900,13 +900,19 @@ Good morning, Art.
 Good morning.
 
 [01:36:40] Caller 17 (Anne):  
-This is the luck of the draw. I've been on redial.
+This is the luck of the draw. I've been on redial. Listen -
 
 [01:36:45] Art Bell:  
 Oh, where are you?
 
 [01:36:46] Caller 17 (Anne):  
-I'm in Phoenix. Phoenix. My name's Anne.
+I'm in Phoenix.
+
+[01:36:47] Art Bell:  
+Phoenix.
+
+[01:36:47] Caller 17 (Anne):  
+My name is Anne.
 
 [01:36:49] Art Bell:  
 Yes, Anne.
@@ -2096,7 +2102,13 @@ So if that's the case, then how come we don't have places and hospitals offering
 [02:45:19] Art Bell:  
 Well, that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
 
-First-time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
+First-time caller line, you're on the air. Hi.
+
+[02:46:01] Caller 35:  
+Oh, hello?
+
+[02:46:02] Art Bell:  
+Oh, I'm sorry. You're - this is my Windows 95 line.
 
 [02:46:05] Caller 35:  
 You better believe it.
@@ -2162,13 +2174,19 @@ Really?
 It's a 486 50-megahertz system.
 
 [02:47:12] Art Bell:  
-50\. Yeah. Well, that sounds like a pretty good review so far. So you're a happy camper.
+50\.
+
+[02:47:13] Caller 35:  
+Yeah.
+
+[02:47:14] Art Bell:  
+Well, that sounds like a pretty good review so far. So you're a happy camper.
 
 [02:47:19] Caller 35:  
-Right now, I am 100 happy. I even accessed. Now,
+Right now, I am 100% happy. I even accessed -
 
 [02:47:24] Art Bell:  
-Did you install this over 3.1?
+Now, did you install this over 3.1?
 
 [02:47:27] Caller 35:  
 I sure did. Yeah.
@@ -2213,10 +2231,10 @@ It really is for me too.
 All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
 
 [02:48:54] Caller 36 (Clinton):  
-Hello, Art. This is Clinton,
+Hello, Art. This is Clinton, Oklahoma City.
 
 [02:48:56] Art Bell:  
-Oklahoma City. Oklahoma City. Yes, sir.
+Oklahoma City. Yes, sir.
 
 [02:48:58] Caller 36 (Clinton):  
 Yes, I have OS/2 and got the Windows 95. And Windows 95 did just fine, except for some files. They were real old DOS programs that I had problems with. But overall, it's doing pretty good.
@@ -2225,7 +2243,7 @@ Yes, I have OS/2 and got the Windows 95. And Windows 95 did just fine, except fo
 Well, did it just flat refuse to run some of the older stuff?
 
 [02:49:21] Caller 36 (Clinton):  
-Yeah, it got piled up in the hard drive. I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download.
+Yeah, it got fouled up in the hard drive, but I had prepped the machine with Norton Utilities for Windows, and we've experienced some people over here having virus programs. There's got a lot of virus programs running through the system when you download.
 
 [02:49:41] Art Bell:  
 Right.

@@ -386,13 +386,25 @@ Indeed, Walt. I would like to submit just a few moments of questions from listen
 Sure.
 
 [00:31:08] Art Bell:  
-I don't know what people would ask. It's all pretty self-explanatory, but we can find out. East of the Rockies, you're on the air with Walt Umenhofer. Hello there. Hi. Hi. Where are you? In Eugene, Oregon. Eugene, Oregon. All right. Well, you're on the air.
+I don't know what people would ask. It's all pretty self-explanatory, but we can find out. East of the Rockies, you're on the air with Walt Umenhofer. Hello there.
+
+[00:31:18] Walt Umenhofer:  
+Hi.
+
+[00:31:18] Art Bell:  
+Hi. Where are you?
+
+[00:31:19] Walt Umenhofer:  
+In Eugene, Oregon.
+
+[00:31:21] Art Bell:  
+Eugene, Oregon. All right. Well, you're on the air.
 
 [00:31:27] Caller 1 (Ron):  
 This is Ron in Houston, Texas. I'm not in Eugene, Oregon.
 
 [00:31:31] Art Bell:  
-Oh, Ron, Houston, Texas. Yeah, that's what I meant to ask. Where you were?
+Oh, Ron in Houston, Texas. Yeah, that's what I meant to ask, where you were.
 
 [00:31:35] Caller 1 (Ron):  
 Yes, sir.

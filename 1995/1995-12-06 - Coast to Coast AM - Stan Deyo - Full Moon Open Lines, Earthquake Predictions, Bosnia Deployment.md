@@ -955,18 +955,21 @@ Well, you know, you got something in common with Bill Clinton because I was list
 Drafting? Oh, oh yes, yes.
 
 [01:19:02] Caller 17:  
-And you didn't want to really tell him how you did it, you know? Because so you were kind of dodging the draft question.
+And you didn't want to really tell him how you did it, you know? Because so you were kind of dodging the draft question. Thank you.
 
-[01:19:08] Art Bell:  
-Thank you. You're welcome, sir. You must have probably thought about that one all night and then tried for about two hours to get through to say that. Dodging the draft question. I didn't want people to try it out there, you know. It's really obviously extremely dangerous and stupid, and it's something you do when you're young and don't know any better. West of the Rockies, you're on the air. Hello.
+[01:19:10] Art Bell:  
+You're welcome, sir. You must have probably thought about that one all night and then tried for about two hours to get through to say that. Dodging the draft question. I didn't want people to try it out there, you know. It's really obviously extremely dangerous and stupid, and it's something you do when you're young and don't know any better. West of the Rockies, you're on the air. Hello.
 
 [01:19:31] Caller 18:  
-Hello. Hello.
+Hello.
 
 [01:19:32] Art Bell:  
 Hello.
 
 [01:19:34] Caller 18:  
+Hello.
+
+[01:19:34] Art Bell:  
 Hello.
 
 [01:19:36] Caller 18:  

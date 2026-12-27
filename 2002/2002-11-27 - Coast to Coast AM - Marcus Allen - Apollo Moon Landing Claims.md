@@ -29,10 +29,10 @@ Hello, Art. How you doing?
 I'm doing okay, sir. Where are you?
 
 [00:24:00] Caller 1:  
-California. California.
+California.
 
 [00:24:02] Art Bell:  
-Let me divine this. A cell phone.
+Yeah. California on a- Let me divine this. A cell phone.
 
 [00:24:06] Caller 1:  
 I'm sorry. How's the connection?
@@ -50,10 +50,10 @@ You did?
 Yeah.
 
 [00:24:16] Art Bell:  
-Uh-huh. I mean, saying stuff like, "Hey, can you hear this cinder block drop?"
+Uh-huh. I mean, saying stuff like, "Hey, can you hear this cinder block drop?" Boom!
 
 [00:24:21] Caller 1:  
-Exactly.
+Exactly, yeah.
 
 [00:24:22] Art Bell:  
 Nice. I can't hear you. Anyway, what's up, sir?

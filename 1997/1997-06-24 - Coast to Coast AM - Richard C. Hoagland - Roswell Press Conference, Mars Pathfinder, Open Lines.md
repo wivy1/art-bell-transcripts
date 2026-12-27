@@ -2610,7 +2610,7 @@ Well, it's really been nice talking to you, and I love your show, and just keep 
 Thank you. Make them believe, son. It's your job as a patriotic American and an officer and a gentleman in the Air Force. Make them believe. You're going places, son. Get out there and do your job. West of the Rockies, you're on the air. Hi.
 
 [02:46:30] Caller 37:  
-Oh, hi, Art. You know, I think this Phoenix incident was a staged government incident. The other night, or last night, when you had that replay of the guy from Thesady, he mentioned something about how the government was trying to stage like a hostile alien invasion.
+Oh, hi, Art. You know, I think this Phoenix incident was a staged government incident. The other night, or last night, when you had that replay of the guy from CSETI, he mentioned something about how the government was trying to stage like a hostile alien invasion.
 
 [02:46:55] Art Bell:  
 Yes,
@@ -2628,16 +2628,28 @@ Mm-hmm.
 Maybe there is. I mean, think about it. Maybe there is. Maybe that's what they know is coming.
 
 [02:47:42] Caller 37:  
-Yeah. Well, then why don't they just say it? Why do they have to do and be so cute about it? I mean, if where
+Yeah. Well, then why don't they just say it? Why do they have to do and be so cute about it? I mean, if-
 
 [02:47:48] Art Bell:  
-Where are you? Los Angeles. Los Angeles. Oh, that's perfect. If you were to wake up in the morning, you know, like in ID4, and go outside and look up, and here covering the entire skyline of Los Angeles, probably up through Hollywood, was this giant ship. What do you think would happen in LA?
+Where, where, where, where are you?
+
+[02:47:50] Caller 37:  
+Los Angeles.
+
+[02:47:51] Art Bell:  
+Los Angeles. Oh, that's perfect. If you were to wake up in the morning, you know, like in ID4, and go outside and look up, and here covering the entire skyline of Los Angeles, probably up through Hollywood, was this giant ship. What do you think would happen in LA?
 
 [02:48:12] Caller 37:  
 Ah, I don't know. Just another thing. Well, I tell you.
 
 [02:48:23] Art Bell:  
-Just another day in LA, huh? Yeah, just another disaster. All right, thank you very much for the call. You might have a point there. The people in L.A. are like people, kind of like people in New York, so jaded that. Wow, look at that! Must be MGM. West of the Rockies. You're on the air. Hi.
+Just another day in LA, huh?
+
+[02:48:25] Caller 37:  
+Yeah, just another disaster.
+
+[02:48:28] Art Bell:  
+All right, thank you very much for the call. You might have a point there. The people in L.A. are like people, kind of like people in New York, so jaded that. Wow, look at that! Must be MGM. West of the Rockies. You're on the air. Hi.
 
 [02:48:45] Caller 38 (Ron):  
 Good morning, Art.
