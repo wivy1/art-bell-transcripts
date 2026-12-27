@@ -935,10 +935,10 @@ Yeah, I want to say hey to Robert. I was just wondering, you know, I mean, when 
 Yes.
 
 [01:51:10] Caller 5:  
-But like, I mean, you think about Buddhism and the thought of maybe possibility of reincarnation, you know, and the thought of us who continue here. You talk about like the comet that comes to expel the bad people, you know. What what will be the focus in life, you know, afterwards? I mean, now. Oh, afterwards.
+But like, I mean, you think about Buddhism and the thought of maybe possibility of reincarnation, you know, and the thought of us who continue here. You talk about like the comet that comes to expel the bad people, you know. What what will be the focus in life, you know, afterwards? I mean, now-
 
-[01:51:28] Art Bell:  
-All right. After the purifier, let us assume the purifier does its job, and the oven scrapings disappear. What then? What what what comes after?
+[01:51:27] Art Bell:  
+Oh, afterwards. All right. After the purifier, let us assume the purifier does its job, and the oven scrapings disappear. What then? What what what comes after?
 
 [01:51:42] Robert Morning Sky:  
 Okay. The basic concept of reincarnation, as I generally heard it expressed on the circuit, on the speaker circuit, and you will correct me if I'm wrong, but the essence of what I understand is being said is that reincarnation, when one passes on, depending on one's life, the way one conducted oneself, you will return to planet Earth, and you will be this or that or whatever the case might be. The actual concept of reincarnation came from what is called transmigration, and the difficulty I have with reincarnation, as has been explained to me by the New Age sophisticates, is that one is always going to come back to planet Earth. That is not generally the practice, or excuse me, the accepted notion in the primitive peoples, and particularly in the Hopi,
