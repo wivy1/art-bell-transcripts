@@ -104,7 +104,7 @@ I had no idea you had Cherokee.
 I cut from 9 to 12 inches off a year.
 
 [00:10:00] Art Bell:  
-Nine to twelve?
+9 to 12?
 
 [00:10:02] Crystal Gayle:  
 Yeah, yeah. You know, it just grows so fast. I don't know how long my hair would have been if I'd never trimmed it.
@@ -116,7 +116,7 @@ In other words, you might be trailing it like a bridal thing.
 Yeah. When I started stepping on it, I said that's too long. So that's when I cut it back.
 
 [00:10:18] Art Bell:  
-So nine to twelve is like how much it grows in a year?
+So 9 to 12 is like how much it grows in a year?
 
 [00:10:20] Crystal Gayle:  
 Yeah, you know, I think the normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from 9 to 12 inches.

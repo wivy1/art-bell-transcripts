@@ -2137,7 +2137,7 @@ I felt okay, so I said, "Okay. Let's head on down." So I get down to my drop dow
 Oh my goodness!
 
 [02:31:19] Caller 44:  
-Now I got a Cat C15 in this truck, but there ain't no way this thing is going to do no hundred and seven mile an hour. Now I'm thinking about it. With a GPS, it isn't registered speed by motion. It's by points off a satellite.
+Now I got a Cat C15 in this truck, but there ain't no way this thing is going to do no 107 mile an hour. Now I'm thinking about it. With a GPS, it isn't registered speed by motion. It's by points off a satellite.
 
 [02:31:35] Art Bell:  
 Yes, sir.

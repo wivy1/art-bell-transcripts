@@ -1559,7 +1559,7 @@ Actually, if you are at ground zero of a detonation, it doesn't matter anyway, d
 No, not really. They say 10 to 15 miles.
 
 [01:48:04] Art Bell:  
-Ten.
+10.
 
 [01:48:04] Ted Wright:  
 They'll tell you 2 miles, but it's doubtful.

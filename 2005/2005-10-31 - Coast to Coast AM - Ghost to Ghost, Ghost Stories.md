@@ -274,7 +274,7 @@ I hate red eyes.
 I mean, of all the, so how 10 feet?
 
 [00:18:07] Caller 3 (Glenn):  
-Ten or twelve.
+10 or 12.
 
 [00:18:08] Art Bell:  
 10 or 12 feet, and red eyes.

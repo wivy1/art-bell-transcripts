@@ -550,7 +550,7 @@ Unbelievable, extraordinary, and talking about what happens if you were to hit o
 That would be very bad. How fast does a neutron star spin? And as it spins, it generates, does it not, radio waves?
 
 [01:03:12] Richard Berendzen:  
-Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even a hundred times a second. So you have to imagine an object which is initially 10 times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around 100 times a second. Quite
+Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even 100 times a second. So you have to imagine an object which is initially 10 times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around 100 times a second. Quite
 
 [01:03:38] Art Bell:  
 Amazing. Aren't they kind of like radio beacons in space?

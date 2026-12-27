@@ -2642,13 +2642,13 @@ Yeah, which would fit nicely into a flying saucer.
 Exactly. You bet. Now, I didn't want to mention it. You said you I'm sorry, but you said you reduced the weight of that your one experiment by 70 pounds.
 
 [02:10:20] James Cox:  
-Sixty.
+60.
 
 [02:10:21] Caller 3:  
-Oh, sixty. Okay, I thought.
+Oh, 60. Okay, I thought.
 
 [02:10:24] Art Bell:  
-Was it sixty?
+Was it 60?
 
 [02:10:25] James Cox:  
 It was almost 50%. It weighed 150 pounds, so it was about 70 pounds.

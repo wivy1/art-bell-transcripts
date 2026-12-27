@@ -1574,7 +1574,7 @@ Yeah. I mean, you can get some that are more expensive, and you know, as they st
 Well, that's within reason. That's within reason. That's let's see, 70 miles to the gallon, huh?
 
 [01:37:56] Mark McLaughlin:  
-Yeah, sixty, seventy.
+Yeah, 60, 70.
 
 [01:37:58] Art Bell:  
 And what about?

@@ -1337,7 +1337,7 @@ And then when he got through, they tested what was in the ashes that were left o
 And
 
 [01:28:25] Wayne Green:  
-Nothing that they put in to start with had a weight of over twenty, you know, an atomic weight of over twenty.
+Nothing that they put in to start with had a weight of over 20, you know, an atomic weight of over 20.
 
 [01:28:35] Art Bell:  
 Right.
