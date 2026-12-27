@@ -2724,16 +2724,16 @@ All right.
 This can go on your "I don't believe it" news.
 
 [02:24:53] Art Bell:  
-No, that's a big list I've got there. This
+No, that's a big list I've got there.
 
-[02:24:58] Caller 38 (Mike):  
-Is. I won't mention the name of the town, but this was on the news today. This man came up to his vacation home and found the door was forced open.
+[02:24:56] Caller 38 (Mike):  
+This is - I won't mention the name of the town, but this was on the news today. This man came up to his vacation home and found the door was forced open.
 
 [02:25:04] Art Bell:  
 Right.
 
 [02:25:05] Caller 38 (Mike):  
-And found two kids inside with handcuffs around their wrists. They'd eaten a pizza of his and drank twelve packs of soda. And he decided he was going to get his own back. He threatened to break their arms unless they painted his kitchen. And they painted his kitchen.
+And found two kids inside with handcuffs around their wrists. They'd eaten a pizza of his and drank twelve-pack of soda. And he decided he was going to get his own back. He threatened to break their arms unless they painted his kitchen. And they painted his kitchen.
 
 [02:25:21] Art Bell:  
 They did.

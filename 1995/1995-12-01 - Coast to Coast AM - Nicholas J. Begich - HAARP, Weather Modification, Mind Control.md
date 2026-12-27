@@ -1313,10 +1313,10 @@ We're very short on time. You had a second part.
 Yeah, I work in the mental health industry, or I used to, and I'm wondering if the if a lot of crazy people aren't like the canaries in the mine in this situation because I noticed when I was working in a group home for retarded adults that after they turned ELF on, a lot of them just started acting stranger and stranger, and I always wondered if it had anything to do with that. And I'm just wondering if there's just a level of resistance that certain people have to this. And I'll get off.
 
 [02:23:38] Nicholas J. Begich:  
-Yeah, each each person you can look at each person as a transducer, something that changes energy from one form to another, and each of us is unique and different. So how we each individually handle energy is unique and different. It's like in Maui, 4 out of 10 people hear the thing, and the rest, the other six don't. It's because their physiology is such, biochemically and electromagnetically, they're more sensitive in certain areas. Likewise, I think a lot of mental illness, and what we're finding in a lot of it's so new. I mean, it's just leading edge. But what they're finding is that by manipulating brain frequencies deliberately and with understanding, they can change brain states and make unhealthy people healthy, and vice versa. So there's a lot going
+Yeah, each each person you can look at each person as a transducer, something that changes energy from one form to another, and each of us is unique and different. So how we each individually handle energy is unique and different. It's like in Maui, 4 out of 10 people hear the thing, and the rest, the other six don't. It's because their physiology is such, biochemically and electromagnetically, they're more sensitive in certain areas. Likewise, I think a lot of mental illness, and what we're finding in a lot of it's so new. I mean, it's just leading edge. But what they're finding is that by manipulating brain frequencies deliberately and with understanding, they can change brain states and make unhealthy people healthy, and vice versa. So there's a lot going on in that area.
 
-[02:24:25] Art Bell:  
-On. It cuts both ways. All right, maybe one more very quickly. West of the Rockies with Dr. Begich. Hello.
+[02:24:24] Art Bell:  
+So it's- it cuts both ways. All right, maybe one more very quickly. West of the Rockies with Dr. Begich. Hello.
 
 [02:24:30] Caller 16:  
 Yes, Rayco Art. Can you hear me?

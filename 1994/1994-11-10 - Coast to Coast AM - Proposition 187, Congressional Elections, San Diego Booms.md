@@ -1494,16 +1494,22 @@ I just wanted to say that I've voted in the last several presidential elections,
 Right?
 
 [01:35:36] Caller 26:  
-And I was kind of pushed in the wrong direction by Bush and Pat Buchanan and some of those people who didn't seem to have the best interests of the country or myself at heart. Well,
+And I was kind of pushed in the wrong direction by Bush and Pat Buchanan and some of those people who didn't seem to have the best interests of the country or myself at heart.
 
 [01:35:50] Art Bell:  
-Of course, that of course is perceptual. In other words, you disagreed with them.
+Well, of course, that of course is perceptual. In other words, you disagreed with them.
 
 [01:35:54] Caller 26:  
-Right, I disagreed with their stand on some issues. Clinton disappointed me. He let me down. You know, first thing right out of the chute, he tackled the gays and the military issue, which I thought was an issue that he never should have tackled. It
+Right, I disagreed with their stand on some issues. Clinton disappointed me. He let me down. You know, first thing right out of the chute, he tackled the gays in the military issue, which I thought was an issue that he never should have tackled.
 
 [01:36:08] Art Bell:  
-Was a big mistake, big big mistake. He wasted a lot of political capital on that that he could have used for his real agenda.
+It was a big mistake, big -
+
+[01:36:09] Caller 26:  
+Right.
+
+[01:36:10] Art Bell:  
+Big mistake. He wasted a lot of political capital on that that he could have used for his real agenda.
 
 [01:36:15] Caller 26:  
 Yeah, he squandered everything, all the goodwill that the people who thought he was going to be a moderate president had in store for him.

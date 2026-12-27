@@ -460,10 +460,10 @@ Oh, yeah! His question is about a turn to
 Fuel. Okay. Well, I'm not taking it. No, Beavis. Butthead wants to ask a question. You tell him to call. East of the Rockies, you're on the air. Hello.
 
 [00:38:59] Caller 8:  
-Yes. Turn
+Yes.
 
 [00:39:00] Art Bell:  
-Your radio off, please.
+Turn your radio off, please.
 
 [00:39:02] Caller 8:  
 Yes, I just did.
@@ -472,22 +472,22 @@ Yes, I just did.
 Where are you calling from, sir?
 
 [00:39:04] Caller 8:  
-Pickering, Illinois.
+Pekin, Illinois.
 
 [00:39:05] Art Bell:  
 We're holding this open for New Orleans right now.
 
 [00:39:08] Caller 8:  
-We are.
+Oh, you are?
 
 [00:39:09] Art Bell:  
 Yes, sir.
 
 [00:39:09] Caller 8:  
-Sorry about
+Sorry about that.
 
 [00:39:10] Art Bell:  
-That. That's all right. Thank you. First-time caller line, you're on the air. Hello.
+That's all right. Thank you. First-time caller line, you're on the air. Hello.
 
 [00:39:15] Caller 9 (Kevin):  
 Hi, Art Bell.
