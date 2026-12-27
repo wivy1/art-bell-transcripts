@@ -563,7 +563,7 @@ Yeah. All right. Of course, I live in California. Where all these things. He als
 Yes, several of them.
 
 [01:15:13] Caller 8:  
-And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the well, the scientists say he didn't say that went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, a hundred miles across or 133 miles across? 100,
+And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the well, the scientists say he didn't say that went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, 100 miles across or 133 miles across? 100,
 
 [01:15:43] Art Bell:  
 100\. A minimum they're saying now of 100 miles across. Others have said as much thousand. Thank you very much for your call. Either way, it wouldn't matter. The estimated size of the ones, the one that did in the dinosaurs, I think, was about five miles. So, what more should I say?

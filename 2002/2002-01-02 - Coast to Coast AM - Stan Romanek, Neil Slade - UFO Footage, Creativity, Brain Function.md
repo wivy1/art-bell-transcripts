@@ -134,7 +134,7 @@ Yes, I was one of them. I admit it.
 Okay. All right. Well, anyway, so this first sighting, so all these cars slow down, you almost get hit, and you see this thing, and then what?
 
 [00:10:08] Stan Romanek:  
-Well, I was driving along, I had my video camera down by my side, and I was actually driving along, and it started as it started moving, I kind of kept up with it, and I sped up in front of it and pulled over, and right at that point when I was getting out of my car, it kind of orientated itself straight up and just popped to about a thousand foot. Now this thing made no noise until it accelerated away, and it made a small sonic explosion.
+Well, I was driving along, I had my video camera down by my side, and I was actually driving along, and it started as it started moving, I kind of kept up with it, and I sped up in front of it and pulled over, and right at that point when I was getting out of my car, it kind of orientated itself straight up and just popped to about 1,000 foot. Now this thing made no noise until it accelerated away, and it made a small sonic explosion.
 
 [00:10:36] Art Bell:  
 Oh!

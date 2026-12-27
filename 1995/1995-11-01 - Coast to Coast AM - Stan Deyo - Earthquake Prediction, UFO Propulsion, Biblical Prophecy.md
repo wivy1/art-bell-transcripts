@@ -1770,7 +1770,7 @@ It's pertaining to, yeah, theory pertaining to Bigfoot and the Abominable Snowma
 Yes.
 
 [01:39:36] Caller 20:  
-Now, in the, I got a fossil book. It's one primate is called Gigantopithecus, and he was like six hundred and two pounds.
+Now, in the, I got a fossil book. It's one primate is called Gigantopithecus, and he was like 602 pounds.
 
 [01:39:45] Art Bell:  
 I bet he couldn't even say his own name.

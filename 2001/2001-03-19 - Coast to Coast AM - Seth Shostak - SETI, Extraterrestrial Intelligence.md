@@ -530,7 +530,7 @@ Yes, in a really short flash, maybe a trillionth of a second.
 Mm-hmm.
 
 [00:32:53] Seth Shostak:  
-Now imagine now you're on a planet around that nearby star, and you've got a small telescope. Doesn't even have to be a very large telescope. It could be something the size that an amateur astronomer might have for their backyard use. And they're pointing back toward us. This laser flash is. They've got a little bit of high-speed electronics connected to that telescope, and they can see this flash. It's not hard. It doesn't take a lot of equipment. It's not expensive equipment, and you know it could be that there are nearby civilizations, and I don't know how nearby is nearby. Maybe a couple hundred light years or a thousand light years away, that are sort of pinging stars around them. Maybe once a day they send you know, 100 pulses to every star system that's around them.
+Now imagine now you're on a planet around that nearby star, and you've got a small telescope. Doesn't even have to be a very large telescope. It could be something the size that an amateur astronomer might have for their backyard use. And they're pointing back toward us. This laser flash is. They've got a little bit of high-speed electronics connected to that telescope, and they can see this flash. It's not hard. It doesn't take a lot of equipment. It's not expensive equipment, and you know it could be that there are nearby civilizations, and I don't know how nearby is nearby. Maybe a couple hundred light years or 1,000 light years away, that are sort of pinging stars around them. Maybe once a day they send you know, 100 pulses to every star system that's around them.
 
 [00:33:37] Art Bell:  
 Well, let me ask you this: an optical shot of the type you're talking about, how efficiently would that travel compared to radio?
@@ -542,7 +542,7 @@ Well, it would be you know it goes at the speed of light. That's point one. So i
 Now that's why I'm asking about efficiency of in terms of seeability or contactability or however you want to phrase it.
 
 [00:34:02] Seth Shostak:  
-If you're talking about relatively short distances by astronomical standards, if you're talking about you know a few hundred light years, I probably have a few hundred light years on my car outside here. A few hundred light years. That's what you know, like a thousand trillion miles or something like that.
+If you're talking about relatively short distances by astronomical standards, if you're talking about you know a few hundred light years, I probably have a few hundred light years on my car outside here. A few hundred light years. That's what you know, like 1,000 trillion miles or something like that.
 
 [00:34:16] Art Bell:  
 Yes.

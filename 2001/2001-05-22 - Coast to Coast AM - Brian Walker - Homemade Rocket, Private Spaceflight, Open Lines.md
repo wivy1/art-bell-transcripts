@@ -371,7 +371,7 @@ So the ocean level is dropped down to nothing.
 Nothing.
 
 [00:35:17] Caller 4:  
-And to where all kinds of fish are just jumping up out of the shallow ocean water. Well, it's about a hundred foot below the continental shelf.
+And to where all kinds of fish are just jumping up out of the shallow ocean water. Well, it's about 100 foot below the continental shelf.
 
 [00:35:29] Art Bell:  
 Oh my! Well, that's

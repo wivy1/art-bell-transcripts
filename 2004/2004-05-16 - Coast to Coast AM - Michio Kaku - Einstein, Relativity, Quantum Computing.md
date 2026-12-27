@@ -464,7 +464,7 @@ Disappointing. We wouldn't have any warning at all. Well, maybe we would. We've 
 Well, we have the Gravity Probe B out there, and it's supposed to measure what is called the missing inch.
 
 [00:53:15] Art Bell:  
-No, I meant there's at about a million miles. I believe we've got a satellite that observes the sun.
+No, I meant there's at about 1 million miles. I believe we've got a satellite that observes the sun.
 
 [00:53:22] Michio Kaku:  
 Oh, yes, right. There are satellites that observe the sun.

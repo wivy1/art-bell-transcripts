@@ -458,7 +458,7 @@ Well, you know, I think they are on the one hand, and on the other hand, it's ki
 I believe we also at one time had a fairly serious plan to use thermonuclear devices to blow a canal through Nicaragua.
 
 [01:16:44] Nicholas J. Begich:  
-Yeah, and this whole thing was actually part of the same program. And when it was conceived originally, it was believed that you first had to show that it was okay by doing it on U.S. soil. And the place they wanted to try it was the North Slope of Alaska. The problem would have been had they actually done that, they could have created a huge fallout problem. Right now, for many that don't know it, Alaska, the North Slope, is the primary producer of domestic oil oil products in terms of oil to a million and a half barrel a day. Very important for national defense. It may have been seriously impaired in terms of its development for strategic purposes if that actually had been taken place.
+Yeah, and this whole thing was actually part of the same program. And when it was conceived originally, it was believed that you first had to show that it was okay by doing it on U.S. soil. And the place they wanted to try it was the North Slope of Alaska. The problem would have been had they actually done that, they could have created a huge fallout problem. Right now, for many that don't know it, Alaska, the North Slope, is the primary producer of domestic oil oil products in terms of oil to 1.5 million barrel a day. Very important for national defense. It may have been seriously impaired in terms of its development for strategic purposes if that actually had been taken place.
 
 [01:17:23] Art Bell:  
 Gee, make all the worry about yellow snow be nothing, huh?

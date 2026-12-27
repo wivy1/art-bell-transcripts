@@ -93,7 +93,7 @@ Oh, sure, because you have to be very precise in your navigation. They're talkin
 Yeah, toast. I know.
 
 [00:12:54] Richard C. Hoagland:  
-Seventy-two, you know, pounds.
+72, you know, pounds.
 
 [00:12:56] Art Bell:  
 I know. In other words, oops, it reentered. Now, may I ask you about one line in the story first? It says human or software error was to blame. Well, I don't see the difference between the two because humans write the software.

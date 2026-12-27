@@ -1364,7 +1364,7 @@ we like to use the more highfaluting term staterooms.
 Staterooms, okay.
 
 [01:31:25] Paul Niskanen:  
-They're very comfortable. A typical ship that many people have been on might be one hundred and thirty, one hundred and forty square feet, which is pretty compact. Most of these rooms are going to be very close to 200 square feet.
+They're very comfortable. A typical ship that many people have been on might be 130, 140 square feet, which is pretty compact. Most of these rooms are going to be very close to 200 square feet.
 
 [01:31:38] Art Bell:  
 So they're way above the industry standard.

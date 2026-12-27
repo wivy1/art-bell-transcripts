@@ -400,7 +400,7 @@ You bet. After I built the first boat, Art, I went ahead and built the one a ver
 Right.
 
 [00:48:09] Robert D. Miles:  
-And built that in Portland, Oregon, with my partner, and we sailed down the Oregon coast. We hit a tremendous storm, a hundred mile an hour winds.
+And built that in Portland, Oregon, with my partner, and we sailed down the Oregon coast. We hit a tremendous storm, 100 mile an hour winds.
 
 [00:48:17] Art Bell:  
 There you go.

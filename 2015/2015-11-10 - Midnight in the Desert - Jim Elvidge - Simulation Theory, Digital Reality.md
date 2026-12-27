@@ -1113,7 +1113,7 @@ I had one related to this subject tonight,
 And it showed you what?
 
 [02:00:53] Caller 11 (John):  
-What I saw was, we think of like black holes being something that's like a million light years away in the center of the universe or something.
+What I saw was, we think of like black holes being something that's like 1 million light years away in the center of the universe or something.
 
 [02:01:06] Art Bell:  
 Not that many light years, but yes.

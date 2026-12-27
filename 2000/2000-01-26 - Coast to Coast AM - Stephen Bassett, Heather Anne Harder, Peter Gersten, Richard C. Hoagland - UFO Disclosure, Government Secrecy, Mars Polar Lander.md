@@ -1588,7 +1588,7 @@ Four hundred one even?
 [02:20:24] Richard C. Hoagland:  
 Yeah, well, not even, but in other words, the actual frequency is published on the on the in the San Jose Mercury News, and there is a website which is out of Stanford, which I will put up on our site and on your site that gives the actual technical specs of the Mars Relay Experiment, which is what this is officially called.
 
-So even amateurs with good ham equipment may have a shot, although because it's so weak, I mean this is a hundred and fifty foot dish. I think that it's going to be a little bit beyond your rig. Okay.
+So even amateurs with good ham equipment may have a shot, although because it's so weak, I mean this is a 150 foot dish. I think that it's going to be a little bit beyond your rig. Okay.
 
 [02:20:55] Art Bell:  
 Well, you know, I've got some really good UHF radios that cover that frequency, and I've got a nice 12.5 foot dish. Nothing I know.

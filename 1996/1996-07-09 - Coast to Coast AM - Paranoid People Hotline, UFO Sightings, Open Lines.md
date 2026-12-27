@@ -2874,7 +2874,7 @@ I referred to Area 51 and Roswell as well.
 Right, right. But as far as what is Vegas, about as close as you can get to a theater.
 
 [02:07:41] Art Bell:  
-For the moment, yes, that is true, and that's you know it's about a hundred and twenty mile round trip. So well,
+For the moment, yes, that is true, and that's you know it's about a 120 mile round trip. So well,
 
 [02:07:46] Caller 36 (Mike):  
 I wouldn't make the trip.

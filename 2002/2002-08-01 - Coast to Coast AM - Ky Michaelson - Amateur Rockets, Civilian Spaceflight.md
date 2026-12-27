@@ -2878,7 +2878,7 @@ Okay, not a lot of time. So go ahead. Okay,
 Yeah. Me and my fiance would just like to say if there is any Indian land that he would like to use, then we have about 6 acres of land out here in Oklahoma that he could use, and it's Indian land.
 
 [02:52:51] Ky Michaelson:  
-Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need at least we need at least 26 miles. So there's a problem there.
+Yeah, we need thou we need 1,000 acres. I mean, 1,000 acres. We need at least we need at least 26 miles. So there's a problem there.
 
 [02:52:59] Art Bell:  
 26 miles. Yep. So that means probably you end up talking to the Bureau of Land Management because they're the kind of people out here in Nevada who's got that kind of land.

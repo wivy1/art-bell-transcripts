@@ -734,7 +734,7 @@ That's correct. Two video cameras were rolling simultaneously and we captured th
 Oh.
 
 [00:46:18] Joshua P. Warren:  
-And I can't say that it's a spaceship with aliens in it, but it was certainly an unidentified flying object. We were about maybe a thousand yards from, or a thousand feet, I should say, from the mountain at about 10:00 p.m. at night, and we were there, of course, with the intention of observing the traditional lights. But at one point, I was the first researcher who noticed a light that looked like a very bright white star that was somewhere low to the tree line. I couldn't tell how if it was close to the ridge itself or not, but it was certainly in the vicinity. And this light was not blinking; it wasn't making any noise, and it, over the period of about one minute, rose straight up into the air until it just vanished into outer space.
+And I can't say that it's a spaceship with aliens in it, but it was certainly an unidentified flying object. We were about maybe 1,000 yards from, or 1,000 feet, I should say, from the mountain at about 10:00 p.m. at night, and we were there, of course, with the intention of observing the traditional lights. But at one point, I was the first researcher who noticed a light that looked like a very bright white star that was somewhere low to the tree line. I couldn't tell how if it was close to the ridge itself or not, but it was certainly in the vicinity. And this light was not blinking; it wasn't making any noise, and it, over the period of about one minute, rose straight up into the air until it just vanished into outer space.
 
 [00:47:04] Art Bell:  
 Ah, really. And most of this you caught on tape?

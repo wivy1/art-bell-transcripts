@@ -3128,7 +3128,7 @@ Why don't you tell me what the wind deflection would be at 400 yards with a 10 m
 It's what you have available.
 
 [02:47:05] Caller 7 (Derek):  
-Okay. Typically, then you're going to have a one hundred sixty-plus grain ball ammunition available from various military sources. What would be in a 10 mile an hour wind. You're sniper trained, and this is they're very basic. I'm not hitting you with 20 or 30 mile an hour wind.
+Okay. Typically, then you're going to have a 160-plus grain ball ammunition available from various military sources. What would be in a 10 mile an hour wind. You're sniper trained, and this is they're very basic. I'm not hitting you with 20 or 30 mile an hour wind.
 
 [02:47:22] Gabriel:  
 That 20 or 30 mile an hour wind, I wouldn't be shooting, sir.

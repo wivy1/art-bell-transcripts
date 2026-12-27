@@ -409,7 +409,7 @@ I wanted to talk about near-death experience.
 Oh, you had one?
 
 [00:52:02] Caller 1:  
-Yes, and what happened was I was in the hospital, a young man, for appendicitis, and stamped all over my chart in red was allergic to penicillin. And a foreign intern came in. He was supposed to go to the room across the hall. Came into my room and gave me a million units of penicillin.
+Yes, and what happened was I was in the hospital, a young man, for appendicitis, and stamped all over my chart in red was allergic to penicillin. And a foreign intern came in. He was supposed to go to the room across the hall. Came into my room and gave me 1 million units of penicillin.
 
 [00:52:19] Art Bell:  
 Oh man, away you went.

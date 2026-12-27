@@ -521,7 +521,7 @@ Well, it certainly indicates that. But on the other hand, there would be ancilla
 Yes, but that does sort of sound like a nuclear test versus something.
 
 [01:24:38] Doug Beason:  
-Well, that's right. I don't think I'm not a geologist, but I bet that not too many earthquakes occur right at the surface, or even a thousand feet above-I mean, below the surface.
+Well, that's right. I don't think I'm not a geologist, but I bet that not too many earthquakes occur right at the surface, or even 1,000 feet above-I mean, below the surface.
 
 [01:24:48] Art Bell:  
 Indeed, not. What else would you look for? You say obviously, if it was above ground, there'd be plenty of evidence. But I suppose you would look for any signature. Is it possible, Doctor? Let's just get theoretical for a second. We've done plenty of our own nuclear testing. Is it possible to go underground and test a nuclear device and have no radiation leakage above ground at all?

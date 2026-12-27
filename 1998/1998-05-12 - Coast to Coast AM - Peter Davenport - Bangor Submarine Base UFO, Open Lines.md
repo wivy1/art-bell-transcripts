@@ -1220,7 +1220,7 @@ No, no, that's not the question I want. About more more exploration and more res
 Well, I don't know. I don't have the slightest idea whether he could provide precise pointing data for the Hubble. Nor do I know if it's close enough to even yet be seen by Hubble. So I don't know any of that.
 
 [01:31:50] Caller 10 (Gary):  
-Well, the reason I was asking is because when you get pictures back now from the Hubble telescope, you get galaxies and starbursts and black holes and so forth that seem to be several thousands of light years away from the Earth. But the twelfth planet, according to him, is although it has an orbit of about a trillion miles or something like that, in the way it takes about 3,600 years to get around the Earth around the Sun once. Then it looks to me like that would be close enough to where we could probably see it if it was coming back on its return trip toward the Sun now, which I believe it is, in my estimation and my calculations.
+Well, the reason I was asking is because when you get pictures back now from the Hubble telescope, you get galaxies and starbursts and black holes and so forth that seem to be several thousands of light years away from the Earth. But the twelfth planet, according to him, is although it has an orbit of about 1 trillion miles or something like that, in the way it takes about 3,600 years to get around the Earth around the Sun once. Then it looks to me like that would be close enough to where we could probably see it if it was coming back on its return trip toward the Sun now, which I believe it is, in my estimation and my calculations.
 
 [01:32:35] Art Bell:  
 What do you base that on?

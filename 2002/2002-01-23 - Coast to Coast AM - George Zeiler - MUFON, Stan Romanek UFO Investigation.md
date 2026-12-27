@@ -271,7 +271,7 @@ How fast an object would be going?
 Yeah, and well, it
 
 [00:34:23] Art Bell:  
-Would depend. It would depend, of course, on its relative altitude. That would depend. You know, it's all line of sight. In other words, if it's at forty or fifty thousand feet, or a hundred thousand feet, or three hundred thousand feet, then you've got a very, very different measurement. If, on the other hand, for example, you, I'm sure, seen a jet scream over your head. Right. You hear it about three seconds before and about three seconds after, and it's gone. So, it depends on the altitude. That's the only way you'd measure speed.
+Would depend. It would depend, of course, on its relative altitude. That would depend. You know, it's all line of sight. In other words, if it's at 40 or 50 thousand feet, or 100,000 feet, or 300,000 feet, then you've got a very, very different measurement. If, on the other hand, for example, you, I'm sure, seen a jet scream over your head. Right. You hear it about three seconds before and about three seconds after, and it's gone. So, it depends on the altitude. That's the only way you'd measure speed.
 
 [00:34:53] Caller 6 (James):  
 Yeah. What about like how? Because I'm not going to get into the whole story, but seen something about five times, had someone with me about three times, and like it, you know, stops and starts and goes back, but can never figure out, like, how much distance it's covering and how quickly, like, you know what I mean?
