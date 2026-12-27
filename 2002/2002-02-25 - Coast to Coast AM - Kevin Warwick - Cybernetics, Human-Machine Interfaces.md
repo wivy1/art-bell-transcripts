@@ -1222,10 +1222,16 @@ Yes. And I guess what does United Airlines hire the guy who's had pilot 7.0? You
 Ah, that's exactly it. Yes, your firstly is going to be in terms of the connection that you've got, the port, I will have a fairly simple thing because it's what we can do at the moment. I guess a couple of years down line, it'll be much more, you know, a much higher powered device and so on. And then, as you say, we're into the 7.0 as opposed to 7.1 or 6.8. Yes. You get yourself a better job or a better position if that's what it's about by having the upgrade. Yeah, I mean, in a way, it's connected to where we are now. You've got to have the latest that there is, otherwise your system is so slow and way behind, you can't compete. There's that bit of a race on, and this is doing it with things in the body, I guess.
 
 [01:39:44] Art Bell:  
-Yeah. Well, do you want to get in the seat of an airplane with a 6.5 or a 7.0? Yeah, easy answer to that, right? All right, east of the Rockies, you're on the air with Professor Kevin Warwick. Where are you, please? Hello, hello.
+Yeah. Well, do you want to get in the seat of an airplane with a 6.5 or a 7.0?
+
+[01:39:49] Kevin Warwick:  
+Yeah.
+
+[01:39:49] Art Bell:  
+Easy answer to that, right? All right, east of the Rockies, you're on the air with Professor Kevin Warwick. Where are you, please? Hello?
 
 [01:39:59] Caller 6:  
-Are you speaking to me?
+Hello, are you speaking to me?
 
 [01:39:59] Art Bell:  
 I am.

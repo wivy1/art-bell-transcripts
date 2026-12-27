@@ -1939,10 +1939,10 @@ So, despite brain damage, hip cancer, and God knows what else, they will keep us
 Yes.
 
 [01:27:11] Art Bell:  
-Can you hear me now? All right. Thank you very much.
+Mm-hmm. Can you hear me now? All right. Thank you very much.
 
 [01:27:14] Caller 36 (Adam):  
-Okay, Art. I think you're great.
+Okay, Art Bell. I think you're great.
 
 [01:27:16] Art Bell:  
 Thank you.
@@ -2203,10 +2203,10 @@ Some kind of ghost ship, huh?
 Some kind of ghost ship, something like that.
 
 [01:37:47] Art Bell:  
-Well, that's a again, it's right in line with the predictions. I mean, this is very unusual stuff-a ghost ship discovered in the ocean, and it becomes a big story after a while. I mean, if you were to hit something like that, I'd have to have you as a guest. I mean, that's so off the wall that it's
+Well, that's a again, it's right in line with the predictions. I mean, this is very unusual stuff-a ghost ship discovered in the ocean, and it becomes a big story after a while. I mean, if you were to hit something like that, I'd have to have you as a guest. I mean, that's so off the wall that
 
 [01:38:06] Caller 40 (Jason):  
-Just a feeling. You know, it's like something this year is not. It's not going to be this year specifically. I don't think something super huge, but I think something that is going to lead up to something is going to happen.
+It's just a feeling. You know, it's like something this year is not. It's not going to be this year specifically. I don't think something super huge, but I think something that is going to lead up to something is going to happen.
 
 [01:38:16] Art Bell:  
 All right. Well, if that happens, you're coming on the show as a guest. All right.

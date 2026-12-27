@@ -737,13 +737,19 @@ See you later, sir.
 All right, bye-bye. Bye.
 
 [00:35:34] Art Bell:  
-All right. Well, so there's somebody involved with the phone company, and so there's been apparently some sort of massive coronary of the system, somehow or another. All right. Well, the only thing I've got open lines for is Pahrump. And as I said, what I'm going to do, because obviously, you know, we can't go on like this forever. What I'm going to do is go to tape here at the top of the hour if we've not had our service returned, and I'm not too hopeful considering how long it's been from 5:30 now, coming up on 11 o'clock here in the Pacific time zone. Boy, too weird. On my first-time caller line, you're on the air.
+All right. Well, so there's somebody involved with the phone company, and so there's been apparently some sort of massive coronary of the system, somehow or another. All right. Well, the only thing I've got open lines for is Pahrump. And as I said, what I'm going to do, because obviously, you know, we can't go on like this forever. What I'm going to do is go to tape here at the top of the hour if we've not had our service returned, and I'm not too hopeful considering how long it's been from 5:30 now, coming up on 11 o'clock here in the Pacific time zone. Boy, too weird. On my first-time caller line, you're on the air. Hi.
 
 [00:36:17] Caller 8:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:36:18] Art Bell:  
-Yes. How are you? Well.
+Yes.
+
+[00:36:19] Caller 8:  
+How are you?
+
+[00:36:19] Art Bell:  
+Well.
 
 [00:36:20] Caller 8:  
 I'm from the southern part of Pahrump here.

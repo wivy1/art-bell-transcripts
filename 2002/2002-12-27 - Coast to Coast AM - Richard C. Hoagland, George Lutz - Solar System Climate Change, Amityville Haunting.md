@@ -488,7 +488,13 @@ Yeah, no kidding.
 Okay. Anyway, back to the Egypt thing because if there is a piece of technology that's inexplicable, and we've described what that piece did with the radium watch and all that.
 
 [00:31:06] Art Bell:  
-It should be noted, by the way, that the piece that I got, and you know how I got it, I did not personally bring it out of Egypt. Do you hear that, Zahi? I did not do it. And Richard, there were other pieces that came out of Egypt, so the one I have is not the only one.
+It should be noted, by the way, that the piece that I got, and you know how I got it,
+
+[00:31:11] Richard C. Hoagland:  
+Yeah.
+
+[00:31:11] Art Bell:  
+I did not personally bring it out of Egypt. Do you hear that, Zahi? I did not do it. And Richard, there were other pieces that came out of Egypt, so the one I have is not the only one.
 
 [00:31:22] Richard C. Hoagland:  
 That's right. In fact, after we did our last show, some folks emailed me and offered me pieces of what they've got, and that is in process. And obviously, we will report what happens in future programs. But getting back to the Egypt thing, were you aware that Egypt, you know, ancient Egypt had a major enemy in the same time frame, circa you know three, four thousand, five thousand years ago?

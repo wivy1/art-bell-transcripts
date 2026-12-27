@@ -2627,10 +2627,25 @@ Hard, fast, and at night, and you just take out whoever's in your way to get eve
 Everybody that you can. I mean, there's no reason to leave somebody behind if you can't, but you can't take everybody. It's just, it's an impossibility. I wish I could. I mean,
 
 [02:24:08] Art Bell:  
-Yeah, I understand. East of the Rockies, you're on the air with Gabriel. Hello. Hello. Hello. How are you? Hi.
+Yeah, I understand.
 
-[02:24:15] Caller 3:  
-Listen, Gabriel, I have a question for you, and I know this may seem a little bit off the wall. And initially, I know that you haven't been in this business long enough to know the answer specifically to this, but like in my case, I'm an accountant, and I've picked up a lot of analytical skills from doing auditing and things like that, and that applies across the board to other things.
+[02:24:08] Gabriel:  
+One of those things.
+
+[02:24:09] Art Bell:  
+East of the Rockies, you're on the air with Gabriel. Hello.
+
+[02:24:12] Caller 3:  
+Hello.
+
+[02:24:13] Art Bell:  
+Hello.
+
+[02:24:14] Gabriel:  
+How are you, sir?
+
+[02:24:14] Caller 3:  
+Hi. Listen, Gabriel, I have a question for you, and I know this may seem a little bit off the wall. And initially, I know that you haven't been in this business long enough to know the answer specifically to this, but like in my case, I'm an accountant, and I've picked up a lot of analytical skills from doing auditing and things like that, and that applies across the board to other things.
 
 [02:24:35] Gabriel:  
 Then you'd be surprised. The ability to track a paper trail is one of my most reliable assets.

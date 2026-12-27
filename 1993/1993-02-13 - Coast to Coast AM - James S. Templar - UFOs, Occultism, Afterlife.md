@@ -2270,7 +2270,13 @@ Yeah, after that question.
 I think anybody who's trying to do something positive deserves a pat on the back. I'm assuming they're trying to help people.
 
 [02:01:18] Art Bell:  
-Well, that's a good safe answer. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM with James Templar and Art Bell. Where are you calling from? Hello, ma'am. Oh. Yes.
+Well, that's a good safe answer. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM with James Templar and Art Bell. Where are you calling from? Hello, ma'am.
+
+[02:01:28] Caller 42:  
+Oh?
+
+[02:01:29] Art Bell:  
+Yes.
 
 [02:01:30] Caller 42:  
 Yes, I'm calling from San Diego.

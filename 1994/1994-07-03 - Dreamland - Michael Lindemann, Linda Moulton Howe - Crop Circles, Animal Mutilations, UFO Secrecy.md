@@ -1569,7 +1569,13 @@ I sure can.
 [02:01:39] Art Bell:  
 All right, good, good. We'll look forward to it. She sounds good.
 
-On the toll-free line, you're on the air with Michael Lindemann. Where are you calling from, please? Hello. Yes, where are you, sir?
+On the toll-free line, you're on the air with Michael Lindemann. Where are you calling from, please?
+
+[02:01:47] Caller 16:  
+Hello.
+
+[02:01:47] Art Bell:  
+Yes, where are you, sir?
 
 [02:01:48] Caller 16:  
 Oh, Raleigh, North Carolina, listening on WCRY, Fuquay-Varina.
