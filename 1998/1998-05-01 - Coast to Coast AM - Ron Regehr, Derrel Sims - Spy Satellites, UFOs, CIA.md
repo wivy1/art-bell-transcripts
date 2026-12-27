@@ -1857,7 +1857,7 @@ Radar reflections off the moon. That's one of the things that led me to believe 
 You may.
 
 [01:45:26] Ron Regehr:  
-The first study investigate phenomenology from space was led out by President Truman. The Rand Corporation. His secretary of the Navy was Dan Kimball. Dan Kimball spotted a UFO. Dan Kimball left the White House in 1952 when Eisenhower was elected. Dan Kimball went to Aerojet and was the president of Aerojet. Aerojet was founded by Theodore von Karman, who was also the founder of Jet Propulsion Labs.
+The first study investigate phenomenology from space was led out by President Truman. The RAND Corporation. His secretary of the Navy was Dan Kimball. Dan Kimball spotted a UFO. Dan Kimball left the White House in 1952 when Eisenhower was elected. Dan Kimball went to Aerojet and was the president of Aerojet. Aerojet was founded by Theodore von Karman, who was also the founder of Jet Propulsion Labs.
 
 [01:46:02] Art Bell:  
 Uh-huh.

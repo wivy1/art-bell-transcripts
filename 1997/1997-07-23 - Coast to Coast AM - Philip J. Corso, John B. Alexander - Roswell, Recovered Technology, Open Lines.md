@@ -626,7 +626,7 @@ Uh-huh. There's 50 pages are in the book, but the project itself was 310 pages. 
 John, have Dr. Alexander, John, have you looked into this aspect of the Colonel's story that we had a whole plan to put a base on the moon?
 
 [00:51:21] John B. Alexander:  
-Oh, that absolutely exists. I he's given me a copy, and one of the things that's not very well known is that now you referred to the Germans before. Remember that was Operation Paperclip, where at the end of the war we had selected a number of scientists, Werner von Braun and Oberth and others, and brought them in, and they were working for the army, and so the army had developed this plan. And then, when NASA was formed, the plans went over to NASA. So basically, the plans on and they were very detailed on how to get from here to there, and not just travel, but actually to establish bases and fight in space was being thought about in the '50s.
+Oh, that absolutely exists. I he's given me a copy, and one of the things that's not very well known is that now you referred to the Germans before. Remember that was Operation Paperclip, where at the end of the war we had selected a number of scientists, Wernher von Braun and Oberth and others, and brought them in, and they were working for the army, and so the army had developed this plan. And then, when NASA was formed, the plans went over to NASA. So basically, the plans on and they were very detailed on how to get from here to there, and not just travel, but actually to establish bases and fight in space was being thought about in the '50s.
 
 [00:52:10] Art Bell:  
 All right, so this was sort of an ongoing. We've got to get there before they do. Kind of plan.

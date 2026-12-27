@@ -1495,7 +1495,7 @@ Course. Listen, I want to ask you about something pretty far out there. You're o
 Yes, sir.
 
 [01:43:12] Art Bell:  
-Okay. Well, in the first hour of the show tonight, which you might not have heard, I read from Jane's Defense Weekly, very credible publication. Oh, yeah.
+Okay. Well, in the first hour of the show tonight, which you might not have heard, I read from Jane's Defence Weekly, very credible publication. Oh, yeah.
 
 [01:43:20] Ky Michaelson:  
 Oh, yes.

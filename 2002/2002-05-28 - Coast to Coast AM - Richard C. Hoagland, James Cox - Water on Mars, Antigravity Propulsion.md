@@ -1634,7 +1634,7 @@ Keep in mind that this occurred in 1960, roughly speaking, and Kennedy had given
 Oh yes.
 
 [01:22:48] James Cox:  
-And he was very close to Dr. Werner von Braun, who was the chief scientist behind the Apollo spacecraft space vehicle. So a political decision had been made that we're going to the moon using the Saturn V rocket, and von Braun is the man to lead the effort. And I think Dean was a victim of that political decision.
+And he was very close to Dr. Wernher von Braun, who was the chief scientist behind the Apollo spacecraft space vehicle. So a political decision had been made that we're going to the moon using the Saturn V rocket, and von Braun is the man to lead the effort. And I think Dean was a victim of that political decision.
 
 [01:23:11] Art Bell:  
 Ah. Well, to be sure.

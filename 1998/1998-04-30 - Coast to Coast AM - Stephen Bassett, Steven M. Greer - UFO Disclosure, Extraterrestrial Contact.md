@@ -635,7 +635,7 @@ Well, I don't think so because we always have viewed it as a process, not as som
 If you had all the money you wanted, Doctor, how would you do it?
 
 [01:04:57] Steven M. Greer:  
-All right, here's how it would be done. And by the way, this is not just a pipe dream concocted by me or a couple. We have had discussions with Rand Corporation. We've had major think tanks and PR firms meet with us to discuss how this needs to be done. What we know would have to be done to make a difference. And I have to emphasize, there's no point in these top-secret witnesses taking the risk of coming forward unless it's going to be efficacious.
+All right, here's how it would be done. And by the way, this is not just a pipe dream concocted by me or a couple. We have had discussions with RAND Corporation. We've had major think tanks and PR firms meet with us to discuss how this needs to be done. What we know would have to be done to make a difference. And I have to emphasize, there's no point in these top-secret witnesses taking the risk of coming forward unless it's going to be efficacious.
 
 [01:05:24] Art Bell:  
 I agree.

@@ -706,7 +706,7 @@ Stealth stealth aircraft? A believer that there are machines piloted by someone 
 Well, now see, that's where you lose me. Why does it have to be from somewhere else? It might be, but I would say the odds are better that it's some sort of black project. And Marshall, that's what you talked about earlier-that you saw something as well that, in effect, blinked out. And it would make sense to me that if the Philadelphia experiment occurred, they wouldn't drop that technology. There's no way in hell they'd continue the research. And if you allowed that many years of research, I would imagine today we can literally cloak. Would you imagine that to be true?
 
 [00:56:17] Marshall Barnes:  
-Yeah, exactly. I've heard other stories about it that were in publications, like I think it was Jane's Defense Weekly or something like that. Was supposedly they have some kind of a unmanned flying vehicle that can change, you know, the way it reflects light so it can cloak itself.
+Yeah, exactly. I've heard other stories about it that were in publications, like I think it was Jane's Defence Weekly or something like that. Was supposedly they have some kind of a unmanned flying vehicle that can change, you know, the way it reflects light so it can cloak itself.
 
 [00:56:36] Art Bell:  
 A lot of what Al Bielek said made sense. The magnetic fields, the rotating RF fields, all of that made sense to me. He even talked about what frequency, VHF frequency, the fields were operating at. Does that make sense?

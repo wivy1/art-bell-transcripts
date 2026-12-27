@@ -2081,7 +2081,7 @@ Dear Art, I can sympathize with Americans who are denied their freedom. I can sy
 You know how leery it is when I go to see the movie. Did you hear in Minnesota or Michigan or Wisconsin the other night, people were driving or watching that when a twister came through?
 
 [02:19:02] Art Bell:  
-And I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lynn Whitlake, who with me or leading me is more like it. Lynn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lynn on the air and we're going to talk for about an hour about tornadoes.
+And I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lyn Whitlake, who with me or leading me is more like it. Lyn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lyn on the air and we're going to talk for about an hour about tornadoes.
 
 [02:19:40] Caller 31:  
 You should take Mike Murphy with you.
