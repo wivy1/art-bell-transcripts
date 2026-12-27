@@ -2881,7 +2881,13 @@ I kind of sorta. Yeah. Okay. Very good. Thank you, sir. So Jim is roaming in the
 Now I want you to go to your psychic center to get these predictions. Anybody telling jokes or anything like that? I'm not even going to record it because you're going to drag down our psychic average, and it's coming up in the world. Although you hate to think, this year's coming predictions are going to be even half correct. Because if they are, oh my, it's going to be some year. I would say we're generally right on target for the number of predictions taken tonight, and the number we will take on New Year's Eve itself. Just about dead on target for every year. Very good. First-time caller line. You are on the air. Hello.
 
 [02:30:44] Caller 33:  
-Hello. Hi. Oh, hi. That was silent. No click. No nothing.
+Hello.
+
+[02:30:45] Art Bell:  
+Hi.
+
+[02:30:46] Caller 33:  
+Oh, hi. That was silent. No click. No nothing.
 
 [02:30:50] Art Bell:  
 Hey, modern technology.
@@ -2895,11 +2901,20 @@ Sure.
 [02:30:55] Caller 33:  
 One involves the Clintons. I predict in the coming year that I would say enough controversy comes to light about Bill and Hillary, specifically Bill selling secrets to the Chinese, and which is why their technology is going to enable them to go to the moon so easily. The other prediction is that you-
 
-[02:31:16] Art Bell:  
-Wildcard line at 775-727-1295. No, West of the Rockies, call toll-free 1-800-618-8255. Quite all right. You're just expressing your natural personal self. That's all. Wildcard line, you're on the air.
+[02:31:16] Unknown Speaker 1 (recording):  
+The wild thing at 775-727-1295.
+
+[02:31:21] Art Bell:  
+Now, I-
+
+[02:31:22] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll-free 1-800-618-8255.
+
+[02:31:28] Art Bell:  
+Quite all right. You're just expressing your natural personal self. That's all. Wildcard line, you're on the air. Hello.
 
 [02:31:34] Caller 34 (Dean):  
-Hello, hello, sir. How are you doing this morning?
+Hello, sir. How are you doing this morning?
 
 [02:31:36] Art Bell:  
 I'm doing just spiffy. How are you?
@@ -3160,7 +3175,19 @@ I'm not really laughing. That's sort of a considered laugh. I'm laughing because
 Okay.
 
 [02:38:17] Art Bell:  
-Take care. It's something for people to think about. That the soul is liquid, and is contained in the whole of the blood, or any part of the blood contains the soul. It certainly does contain your DNA information, right? It's one easy way to get DNA. Boy, you have blood, you have DNA. Boom, like that. So maybe. And maybe when you ask where was Pam during that hour, maybe she was in that vat over there where they were storing her blood. Watching. West of the Rockies, you're on the air. Hello. Hello. Yes.
+Take care. It's something for people to think about. That the soul is liquid, and is contained in the whole of the blood, or any part of the blood contains the soul. It certainly does contain your DNA information, right? It's one easy way to get DNA. Boy, you have blood, you have DNA. Boom, like that. So maybe. And maybe when you ask where was Pam during that hour, maybe she was in that vat over there where they were storing her blood. Watching. West of the Rockies, you're on the air. Hello.
+
+[02:38:59] Caller 37:  
+Hi.
+
+[02:38:59] Art Bell:  
+Hello?
+
+[02:39:00] Caller 37:  
+Hello?
+
+[02:39:00] Art Bell:  
+Yes.
 
 [02:39:01] Caller 37:  
 You had mentioned wanting something nice, so I was concentrating on something nice.
@@ -3171,8 +3198,20 @@ Yes.
 [02:39:07] Caller 37:  
 And the words came into my head.
 
-[02:39:10] Art Bell:  
-East of the Rockies, call toll-free 1-800-825-5033. There. Okay. I would rather not air. Yeah, that's right.
+[02:39:10] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll-free 1-800-825-5033.
+
+[02:39:15] Caller 37:  
+There.
+
+[02:39:16] Art Bell:  
+Okay. I would rather not air-
+
+[02:39:18] Caller 37:  
+Not do that.
+
+[02:39:18] Art Bell:  
+Yeah, that's right.
 
 [02:39:19] Caller 37:  
 Okay.
@@ -3199,7 +3238,13 @@ Hey, Art Bell, this is Matt in Alaska.
 Hello, Matt in Alaska, how are you doing?
 
 [02:39:48] Caller 38 (Matt):  
-Yeah, the weather up here in Wasilla, where I'm from. Yeah. It's been negative 15 for the last month and a half until Christmas, and then it jumped up to about 40 degrees.
+Yeah, the weather up here in Wasilla, where I'm from.
+
+[02:39:57] Art Bell:  
+Yes.
+
+[02:39:58] Caller 38 (Matt):  
+It's been negative 15 for the last month and a half until Christmas, and then it jumped up to about 40 degrees.
 
 [02:40:05] Art Bell:  
 40 degrees.

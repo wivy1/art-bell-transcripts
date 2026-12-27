@@ -381,13 +381,19 @@ All right. How about a few phone calls?
 Yeah, love it.
 
 [00:46:48] Art Bell:  
-All right, let's do it. On the wild card line, you call toll-free 1-800-618-8255. Denise, I'm going to take that out, and we're going to try and start all over again here. What we don't do is give first names on the air. So let's just say it's Denise in San Diego. How's that?
+All right, let's do it. On the wild card line, you are-
+
+[00:46:51] Unknown Speaker 3:  
+Call toll-free 1-800-618-8255.
+
+[00:46:56] Art Bell:  
+Denise, I'm going to take that out, and we're going to try and start all over again here. What we don't do is give first names on the air. So let's just say it's Denise in San Diego. How's that?
 
 [00:47:09] Caller 1 (Denise):  
-Okay.
+Okay, that's great.
 
 [00:47:09] Art Bell:  
-That's great. All right, good. Go ahead. You're on the air.
+All right, good. Go ahead. You're on the air.
 
 [00:47:11] Caller 1 (Denise):  
 Hi, Linda.
@@ -417,7 +423,13 @@ That will be fine.
 Okay.
 
 [00:47:43] Caller 1 (Denise):  
-Okay, and I just wanted to say it's great listening to your show tonight. Great. And thanks a lot for having Linda back on.
+Okay, and I just wanted to say it's great listening to your show tonight.
+
+[00:47:47] Art Bell:  
+Great.
+
+[00:47:47] Caller 1 (Denise):  
+And thanks a lot for having Linda back on.
 
 [00:47:49] Art Bell:  
 You bet. Thank you, and we'll do that, of course, from time to time. Linda, while we're on the subject of photos, I received one last week, and I've never in my life seen anything like it, and I don't know that it directly relates. But I want you to listen to this letter that I got.
