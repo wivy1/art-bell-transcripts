@@ -511,13 +511,25 @@ We kind of degrade to primal type nature when things like that happen. But nonet
 Well, comrade, I think-
 
 [00:39:27] Philip Hoag:  
-We need the National Guard.
+"We need the National Guard."
 
 [00:39:28] Art Bell:  
 Well, the National Guard actually, the governors could activate the National Guard in their own state, right?
 
 [00:39:35] Philip Hoag:  
-Correct. That's correct. But nonetheless, we need federal help here.
+Correct.
+
+[00:39:35] Art Bell:  
+Mm-hmm.
+
+[00:39:35] Philip Hoag:  
+That's correct.
+
+[00:39:36] Art Bell:  
+Yeah.
+
+[00:39:36] Philip Hoag:  
+But nonetheless, "We need federal help here."
 
 [00:39:38] Art Bell:  
 Federal help, yes.
@@ -826,7 +838,13 @@ And so I think the medical-
 Why is it? May I? Can I ask? And now, the antibiotics for a horse are basically the same antibiotics, aren't they? That we take. Is that true?
 
 [00:57:40] Philip Hoag:  
-Well, some of them, yes. Some of them, no. Yes, the ones that they use in vet- for veterinary-type activities are the same, if they are the same.
+Well, some of them, yes. Some of them, no.
+
+[00:57:43] Art Bell:  
+And some, no. All right.
+
+[00:57:44] Philip Hoag:  
+Yes, the ones that they use in vet- for veterinary-type activities are the same, if they are the same.
 
 [00:57:51] Art Bell:  
 But-
@@ -835,7 +853,13 @@ But-
 There are some-
 
 [00:57:52] Art Bell:  
-And so these can be just purchased off the shelf. Now why is that?
+And so these can be just purchased off the shelf. Now why-
+
+[00:57:57] Philip Hoag:  
+Correct.
+
+[00:57:57] Art Bell:  
+Why is that?
 
 [00:57:58] Philip Hoag:  
 Until the show is over and the FDA gets uptight about it, but you know there's mail order Jeffers Veterinary Supply. I've got the phone number in my book. You can call up and you can order antibiotics for your livestock. Now you have to be careful and you need to know what you're doing. And like I say, I've got the references in my book. There are certain veterinary antibiotics that you don't want to use on humans.
@@ -850,7 +874,7 @@ But they're not they're different. They don't use them on humans. In other words
 Uh huh. All right. So you could make a big, big mistake if you didn't know what you were doing.
 
 [00:58:42] Philip Hoag:  
-Correct, but there are some very good books out there. There's a book out there called Where There Is No Doctor, and it's a third-world- it's a health worker's guide to third world country medical services, an excellent book. And it gives you all the antibiotic conversion charts, and it gives you the dosages per body weight and things like that. This stuff could be absolutely priceless in the face of disaster or some situation that created a shortage of medications. I mean, you know, so it's important consideration. The other thing is we have to start looking at and being realistic. You know, you start looking at a large scale natural disaster, be it war or something else, and we kind of start falling into the triage scenario that you know we can only do what we can do.
+Correct, but there are some very good books out there. There's a book out there called Where There Is No Doctor, and it's a third-world- it's a health worker's guide to third world country medical services, an excellent book. And it gives you all the antibiotic conversion charts, and it gives you the dosages per body weight and things like that. This stuff could be absolutely priceless in the face of a natural disaster or some situation that created a shortage of medications. I mean, you know, so it's important consideration. The other thing is we have to start looking at and being realistic. You know, you start looking at a large scale natural disaster, be it war or something else, and we kind of start falling into the triage scenario that you know we can only do what we can do.
 
 [00:59:40] Art Bell:  
 What about now? If you're in Chicago and it's the middle of the winter and power goes out, baby, you're in trouble. It's going to get cold.
@@ -1213,13 +1237,13 @@ I'm serious.
 Oh come on.
 
 [01:15:09] Caller 2:  
-I'm serious.
+I'm serious as a heart attack.
 
 [01:15:09] Art Bell:  
-Well, really?
+I mean, no, no. Well, really?
 
 [01:15:12] Caller 2:  
-Yeah. And we were asked to write.
+Yeah. And we were asked to write a memo.
 
 [01:15:14] Art Bell:  
 Why would you, as a police-
@@ -1231,7 +1255,13 @@ Well, now let me finish.
 Yeah, please.
 
 [01:15:17] Caller 2:  
-Okay. Okay. So we were asked to you know look for these things and then write a memo. And when we asked you know who wants to know this information, all we're told is that our administration had an interest in it and they wouldn't tell us anything else.
+Okay.
+
+[01:15:18] Art Bell:  
+Do.
+
+[01:15:18] Caller 2:  
+Okay. So we were asked to you know look for these things and then write a memo. And when we asked you know who wants to know this information, all we're told is that our administration had an interest in it and they wouldn't tell us anything else.
 
 [01:15:30] Art Bell:  
 You're serious?
@@ -1366,7 +1396,13 @@ Good. How y'all?
 Good.
 
 [01:19:34] Caller 3 (Alan):  
-This is Alan calling from Christiana, Tennessee. First, real quick, Art, checked out your kind of litigation page, if you want to call it that.
+This is Alan calling from Christiana, Tennessee.
+
+[01:19:37] Art Bell:  
+Yes, sir.
+
+[01:19:37] Caller 3 (Alan):  
+First, real quick, Art, checked out your kind of litigation page, if you want to call it that.
 
 [01:19:43] Art Bell:  
 Yes.
@@ -1570,7 +1606,7 @@ I am calling from Columbia, South Carolina.
 Okay.
 
 [01:30:59] Caller 5:  
-What I have a question for is about preparedness today. Well, yesterday's paper, the front page said that there was 800 Marines from Camp Lejeune in about the second week of November, going to practice here in our city. This really worries me and makes me wonder about how we should prepare. Whatever. I guess everyone can understand it.
+What I have a question for is about preparedness. Today- well, yesterday's paper, the front page said that there was 800 Marines from Camp Lejeune in about the second week of November, going to practice here in our city. This really worries me and makes me wonder about how we should prepare. Whatever. I guess everyone can understand this.
 
 [01:31:29] Philip Hoag:  
 Well, there's a. This is going on all over the country, and they're training the military in urban warfare. What's equally serious is the fact that they're cross-training law enforcement at these same facilities. So it's a real situation, and people are getting more and more indoctrinated through the media to the idea of seeing troops on the streets.
