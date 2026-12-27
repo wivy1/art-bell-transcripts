@@ -2214,7 +2214,7 @@ But when I came to Las Vegas, I drove out with my wife and my kids in the statio
 What message? What message? What message?
 
 [03:02:16] Jack Anderson:  
-I said. I told him what message. I told him who had delivered it, and he said, "No, I didn't write that. I didn't send you any message." He said, "Err, stay in my hotel. See the show. Be my guest. I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
+I said. I told him what message. I told him who had delivered it, and he said, "No, I didn't write that. I didn't send you any message." He said, "Err, stay in my hotel. See the show. Be my guest." I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
 
 [03:02:42] Art Bell:  
 Well, well, you couldn't be sure. You couldn't be absolutely sure. There's no way. I mean, when you walked in there, you had to be at least a little concerned that he might have been listening.

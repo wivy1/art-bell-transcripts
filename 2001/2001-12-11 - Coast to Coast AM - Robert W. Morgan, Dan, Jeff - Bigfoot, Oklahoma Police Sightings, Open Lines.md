@@ -1913,7 +1913,7 @@ No, it's the opposite. What has happened is that they had report after report af
 Oh man!
 
 [02:50:32] Robert W. Morgan:  
-And I absolutely rejected it. I thought this was the most ludicrous. But I kept getting them, and suddenly it dawned on me. And thank God it was for Nino Cochise, my adopted father. He said, "Look, dummy." I think that was his favorite name for me. Hey, dummy." He said, "Look, they must think that's what we smell like, and they're trying to." When because lots of times people smell this putrid thing next to your house that they actually find human feces, rub themselves in it, in order to think that's the way we smell. And the other night when I was in Walmart, I was in those long lines. No, never mind.
+And I absolutely rejected it. I thought this was the most ludicrous. But I kept getting them, and suddenly it dawned on me. And thank God it was for Nino Cochise, my adopted father. He said, "Look, dummy." I think that was his favorite name for me. "Hey, dummy." He said, "Look, they must think that's what we smell like, and they're trying to." When because lots of times people smell this putrid thing next to your house that they actually find human feces, rub themselves in it, in order to think that's the way we smell. And the other night when I was in Walmart, I was in those long lines. No, never mind.
 
 [02:51:13] Art Bell:  
 You thought you detected a Bigfoot in lines.

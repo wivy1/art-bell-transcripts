@@ -271,7 +271,7 @@ As a solid being.
 Your real dad?
 
 [00:15:38] Caller 3 (John):  
-I mean, he was. Absolutely, and people, when I tell this story, people always say, "Well, what year did your father die? He didn't die. He's still alive today.
+I mean, he was. Absolutely, and people, when I tell this story, people always say, "Well, what year did your father die?" He didn't die. He's still alive today.
 
 [00:15:45] Art Bell:  
 Gotcha.
