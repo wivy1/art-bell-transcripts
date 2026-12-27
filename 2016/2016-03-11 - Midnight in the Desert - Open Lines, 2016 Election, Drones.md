@@ -1357,7 +1357,7 @@ And I see this dark object. It's about 6 o'clock, and there's still daylight, bu
 Mm-hmm.
 
 [01:33:41] Caller 19:  
-So when I got up to the door, I knocked, and I go, "Come out here! Everybody, come out here and look at this! And I was just amazed by this. And I told my friend, I go, you know what? You're busted! And I think they found your plants out there. And he goes, I don't have any plants out there in the pasture. And I go, well, what's what is this? What's this light? And no noise. It was totally silent. And then about that time, two jets come into view, coming into the valley where I was.
+So when I got up to the door, I knocked, and I go, "Come out here! Everybody, come out here and look at this!" And I was just amazed by this. And I told my friend, I go, you know what? You're busted! And I think they found your plants out there. And he goes, I don't have any plants out there in the pasture. And I go, well, what's what is this? What's this light? And no noise. It was totally silent. And then about that time, two jets come into view, coming into the valley where I was.
 
 [01:34:14] Art Bell:  
 Chasing it? You think?

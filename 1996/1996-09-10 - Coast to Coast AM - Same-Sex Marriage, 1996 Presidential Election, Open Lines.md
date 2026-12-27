@@ -949,7 +949,7 @@ What do you think of that idea?
 I think it's kind of scary because if they bring back like the T-Rex and
 
 [01:16:16] Art Bell:  
-Well, if you were in charge and they said, "All right, we've done it. We've got Dino DNA. We can essentially do now at least part of what was in Jurassic Park. Should we do it or not? What would you say?
+Well, if you were in charge and they said, "All right, we've done it. We've got Dino DNA. We can essentially do now at least part of what was in Jurassic Park. Should we do it or not?" What would you say?
 
 [01:16:33] Caller 14 (Misty):  
 I don't know. I, because they had, I guess, because they had their chance while they were here, and yet God, for some reason, decided not to let them live to be in our generation now.

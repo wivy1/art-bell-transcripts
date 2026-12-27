@@ -1862,7 +1862,7 @@ On the mark, huh?
 Yeah, it was. I think where would we be without the antichrist? In some respects.
 
 [01:54:43] Art Bell:  
-Well, here's somebody who says, "Art, maybe it'd be a good idea to have Kathleen tell the listeners exactly what the Antichrist means.
+Well, here's somebody who says, "Art, maybe it'd be a good idea to have Kathleen tell the listeners exactly what the Antichrist means."
 
 [01:54:53] Kathleen A. Keating:  
 Well, that's a really good question. The the Antichrist is can be a group of people. We're talking about one specific person though, who denies the deity of Jesus. He is therefore an Antichrist. He puts himself above Jesus. The number six six six was taken by Lucifer because God's number is three three three for the Blessed Trinity. He puts himself above God, so he doubles it, six six six.

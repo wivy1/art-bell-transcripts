@@ -3563,7 +3563,7 @@ Very skilled mathematician, Doctor John von Neumann.
 Oh yes.
 
 [03:17:12] Garph:  
-He was quoted as saying, "Anyone who considers a mathematical way to get random numbers is, of course, living in sin. So,
+He was quoted as saying, "Anyone who considers a mathematical way to get random numbers is, of course, living in sin." So,
 
 [03:17:22] Art Bell:  
 Wildcard Line, you're on the air. Hello.

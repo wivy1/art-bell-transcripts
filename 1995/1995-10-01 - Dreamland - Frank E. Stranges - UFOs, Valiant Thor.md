@@ -275,7 +275,7 @@ And by now the attention of the audience so hold on just a moment, we'll be righ
 Alright. Back now to Dr. Stranges. The lady had approached. She presented him with ID Got his attention. Now has ours. What did she do?
 
 [00:19:39] Frank E. Stranges:  
-We started leaving the platform. She stopped in front of the picture of this gentleman, who I found out later his name was Commander Valiant Thor. She said, "How would you like to meet him personally?" Well, my God, what would you say? I said, "Absolutely so. She said, "meet me downstairs in front of your hotel at 8 o'clock tomorrow morning sharp and I'll take you to where he is." I said, "Where is he?" She said, "At the Pentagon."
+We started leaving the platform. She stopped in front of the picture of this gentleman, who I found out later his name was Commander Valiant Thor. She said, "How would you like to meet him personally?" Well, my God, what would you say? I said, "Absolutely so." She said, "meet me downstairs in front of your hotel at 8 o'clock tomorrow morning sharp and I'll take you to where he is." I said, "Where is he?" She said, "At the Pentagon."
 
 [00:20:19] Art Bell:  
 She represented Commander so and so to be a Pentagon official?

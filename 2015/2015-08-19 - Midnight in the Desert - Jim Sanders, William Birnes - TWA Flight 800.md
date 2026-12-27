@@ -617,7 +617,7 @@ And Bill Scott looked at the film too because I sent it off to Bill Scott, and w
 Right,
 
 [00:57:42] William Birnes:  
-And he said, "Boy, you know this thing looks like a missile. There's a missile contrail. Now, that's as far as he would go because we weren't close up to the plane. But yeah, he took a look at it.
+And he said, "Boy, you know this thing looks like a missile. There's a missile contrail." Now, that's as far as he would go because we weren't close up to the plane. But yeah, he took a look at it.
 
 [00:57:57] Jim Sanders:  
 And it, you know, send the TWA files.

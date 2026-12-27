@@ -1789,7 +1789,7 @@ Look, about a week ago, we had something appear over this, just about over Washi
 Wow.
 
 [02:02:58] Art Bell:  
-And you know, they just say, "Well, yeah, we had it on radar. Yeah, we chased it with F-16s, and we came home, and now everything's okay. I mean, that's like the story you get. So there's got to be something out there. Something's going on.
+And you know, they just say, "Well, yeah, we had it on radar. Yeah, we chased it with F-16s, and we came home, and now everything's okay." I mean, that's like the story you get. So there's got to be something out there. Something's going on.
 
 [02:03:08] Ky Michaelson:  
 Well, there's no doubt about it. You know, back in the '60s, I tell you, there was a lot of sightings in the late '60s. I remember them very well. You know, I you know, I don't consider myself as a kook, but I'll tell you what I've seen things up there

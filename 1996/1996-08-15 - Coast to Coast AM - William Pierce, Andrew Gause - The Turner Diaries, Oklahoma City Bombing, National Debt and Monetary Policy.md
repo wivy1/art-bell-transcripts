@@ -659,7 +659,7 @@ Well, it's just something that I imagined you would have thought of since you fe
 Well, no, I mean I don't try to design the type of government that some other group of people will have. I don't believe that we should impose our ideas about government on other people. I've never agreed with this idea that it was America's mission to make sure that every country in the world had a democratic form of government. I don't believe that we should have taken upon ourselves the burden of changing the religion of the people in Africa or India or anywhere else. I think that we should concern ourselves with our own problems, our own people, our own development, and let other people have the form of government, the religion, the institutions that they find congenial to them.
 
 [01:12:31] Art Bell:  
-So then, what might you say to a black man or Hispanic or any other race who would stand before you and say, "Look, I don't want to be separate. I'm an American. I like where I am now. I like the country that I live in, I don't want to go somewhere else. I don't want to be separated. What do you say to that person?
+So then, what might you say to a black man or Hispanic or any other race who would stand before you and say, "Look, I don't want to be separate. I'm an American. I like where I am now. I like the country that I live in, I don't want to go somewhere else. I don't want to be separated." What do you say to that person?
 
 [01:12:50] William Pierce:  
 Then we're going to have a conflict. We'll have to fight each other.

@@ -278,7 +278,7 @@ Probably, probably. And that was Project Twinkle.
 That was Project Twinkle. Well, how that all started, they called in Dr. Lincoln LaPaz, who had also been called in on the Roswell crash. He was a meteor expert, and he was quite sure that the objects being seen were not meteors, based on all of the reports that he was given and the fact that he could find no fragments where they supposedly came down.
 
 [00:16:54] Art Bell:  
-You know, Bruce, we're in the same situation today. Greenland, El Paso, Colorado, again and again and again. We've got these things coming down. The scientists always refer to them immediately as meteors. But they don't. They're not correct. I don't know how they do that because until you find it and it's a rock, and you go, "Oh, look, a meteor! How can you declare something that has entered our atmosphere very dramatically, automatically, without question, just da? It's a meteor.
+You know, Bruce, we're in the same situation today. Greenland, El Paso, Colorado, again and again and again. We've got these things coming down. The scientists always refer to them immediately as meteors. But they don't. They're not correct. I don't know how they do that because until you find it and it's a rock, and you go, "Oh, look, a meteor!" How can you declare something that has entered our atmosphere very dramatically, automatically, without question, just da? It's a meteor.
 
 [00:17:26] Bruce Rux:  
 Well, it depends on who you're asking, basically.

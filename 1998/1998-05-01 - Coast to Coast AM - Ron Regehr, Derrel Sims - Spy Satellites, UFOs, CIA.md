@@ -2865,7 +2865,7 @@ See that's what I've concluded. I've given up on it.
 Other than, like anything else in life, check what people do, and you'll find out the truth most of the time.
 
 [02:53:32] Derrel Sims:  
-This is true. I've talked to several people who claim to have alleged Roswell evidence. I've got two people between me and them, and the first question out of their mouth was, "Well, you're ex-CIA, so you're obviously suspect. I said, look, if I was going to spy on you, I wouldn't tell you upfront. That's got to be the stupidest thing anybody could ever do in the world.
+This is true. I've talked to several people who claim to have alleged Roswell evidence. I've got two people between me and them, and the first question out of their mouth was, "Well, you're ex-CIA, so you're obviously suspect." I said, look, if I was going to spy on you, I wouldn't tell you upfront. That's got to be the stupidest thing anybody could ever do in the world.
 
 [02:53:52] Art Bell:  
 Well, yeah, but I mean, let's play along here for a second. How do I know, for example, that in effect you both aren't black ops and you're using me to spread disinformation here on the air? How do I know that? I don't know that, do I?

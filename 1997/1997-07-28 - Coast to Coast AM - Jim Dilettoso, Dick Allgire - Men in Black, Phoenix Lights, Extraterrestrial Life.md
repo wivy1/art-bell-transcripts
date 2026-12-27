@@ -1919,7 +1919,7 @@ I can tell people that know how to not trip over the wires. Lighthearted but ver
 All right.
 
 [01:54:27] Jim Dilettoso:  
-Okay. Let's talk then. So what are you interested in? And he said, "I've we've heard that you've been testing the lights." And I said, "Yes, I have. What are you interested in?" And he said, "What is its optical pattern? Do you have the original tapes? And I said yes, I have them in the computer. He said, "Well, can we look at them?" And I said, "Well, tell me what this is about."
+Okay. Let's talk then. So what are you interested in? And he said, "I've we've heard that you've been testing the lights." And I said, "Yes, I have. What are you interested in?" And he said, "What is its optical pattern? Do you have the original tapes?" And I said yes, I have them in the computer. He said, "Well, can we look at them?" And I said, "Well, tell me what this is about."
 
 [01:54:54] Art Bell:  
 Right.
