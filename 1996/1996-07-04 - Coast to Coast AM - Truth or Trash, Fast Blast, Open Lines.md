@@ -143,16 +143,16 @@ By the way, were you surprised what happened in the Ron Brown crash?
 Yeah, kind of.
 
 [00:20:56] Art Bell:  
-Kind of, huh? Yeah,
+Kind of, huh?
 
 [00:20:57] Caller 1 (Marv):  
-I'm.
+Yeah, I'm a little bit-
 
 [00:20:58] Art Bell:  
-Even even after your experience,
+Even after your experience?
 
 [00:21:00] Caller 1 (Marv):  
-Right? I'm a little, I'm a little leery of it. Seems like there's a lot of unknowns there.
+Right. I'm a little leery of it. Seems like there's a lot of unknowns there.
 
 [00:21:04] Art Bell:  
 All right, Marv, I'm going to have to ask you to hold on now.
