@@ -326,7 +326,7 @@ Tangent to a long path. That indicates that the flight angle was up from somewhe
 No, no, no, no. No, I'm not buying it. So, if have you been able to conclude yet, Richard, what the speed of that object would have been? Is there any reference, any way to determine what the speed?
 
 [00:31:16] Richard C. Hoagland:  
-Well, yeah, I mean, we can do that. We just need to have time to sit down and do the numbers. And because the primary focus of tonight's program is going to be a couple of other breakthroughs that have hit us between the eyes, we will do that when we do the integrated STS eighty, we're in the process of putting all these databases together. Let me tell you one other thing that is going to blow everybody's mind when the main event begins. This is only a precursor. This is like prologue. A few minutes later, in real time, you're still on the night side of the Earth. The spacecraft, the shuttle, at two twenty miles altitude over the Amazon jungle, enters sunlight. Dawn breaks for the shuttle.
+Well, yeah, I mean, we can do that. We just need to have time to sit down and do the numbers. And because the primary focus of tonight's program is going to be a couple of other breakthroughs that have hit us between the eyes, we will do that when we do the integrated STS eighty, we're in the process of putting all these databases together. Let me tell you one other thing that is going to blow everybody's mind when the main event begins. This is only a precursor. This is like prologue. A few minutes later, in real time, you're still on the night side of the Earth. The spacecraft, the shuttle, at 220 miles altitude over the Amazon jungle, enters sunlight. Dawn breaks for the shuttle.
 
 [00:31:55] Art Bell:  
 Right.

@@ -23,7 +23,7 @@ Yeah, the International Data Center was set up after the Comprehensive Nuclear T
 Exactly.
 
 [00:01:44] Linda Moulton Howe:  
-So, the questions were, "What was the seismic source?" and "Could there be another Chernobyl nuclear radiation disaster?" California Internet researcher Tim Heckert sent the information to Matt Drudge, who put it on his Internet "Drudge Report," and the story began to spread. But, when I tried to check with the IDC last week to find out exactly what the facts were, I kept getting "Internet Server Failure" notices. I also tried to phone their Arlington, Virginia office. The phone was disconnected. So, this morning I called Dr. Anatoly Vinogradov, Secretary General and head of the Kola Science Center of the Russian Academy of Sciences, whose office is only 10km from the latitude and longitude given for the 8.4 seismic event.
+So, the questions were, "What was the seismic source?" and "Could there be another Chernobyl nuclear radiation disaster?" California Internet researcher Tim Heckert sent the information to Matt Drudge, who put it on his Internet "Drudge Report," and the story began to spread. But, when I tried to check with the IDC last week to find out exactly what the facts were, I kept getting "Internet Server Failure" notices. I also tried to phone their Arlington, Virginia office. The phone was disconnected. So, this morning I called Dr. Anatoly Vinogradov, Secretary General and head of the Kola Science Center of the Russian Academy of Sciences, whose office is only 10 km from the latitude and longitude given for the 8.4 seismic event.
 
 [00:02:35] Art Bell:  
 All right.

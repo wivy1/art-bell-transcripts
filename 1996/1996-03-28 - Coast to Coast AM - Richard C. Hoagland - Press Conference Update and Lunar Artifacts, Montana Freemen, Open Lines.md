@@ -692,7 +692,7 @@ I went out there and I looked at it last night, and it's just you know it's raw 
 That's fact.
 
 [00:59:43] Caller 2 (Richard):  
-You know how fast it's going? What hundred thousand miles an hour or something like that?
+You know how fast it's going? What 100,000 miles an hour or something like that?
 
 [00:59:47] Art Bell:  
 I don't know. Fast.

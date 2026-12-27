@@ -1637,7 +1637,7 @@ Well,
 You know, I'm launching myself in a lawn chair, and nobody would ever take you seriously. But you, on the other hand, you had enough free publicity, and what you're doing is obviously very serious, and so.
 
 [01:58:21] Brian Walker:  
-Yeah, and getting back to your question about you know whether or not at this altitude and because of the low heat signature and everything else, this would not really be picked up as a threat from any, you know, just like model the model rockets people launch, like we were talking about earlier. They have some of those rockets doing the hundred thousand foot distance themselves as well, and that there again, if this was something done in the cover of night without any notification or anything, then I'd be absolutely inviting trouble from you know a variety of areas.
+Yeah, and getting back to your question about you know whether or not at this altitude and because of the low heat signature and everything else, this would not really be picked up as a threat from any, you know, just like model the model rockets people launch, like we were talking about earlier. They have some of those rockets doing the 100,000 foot distance themselves as well, and that there again, if this was something done in the cover of night without any notification or anything, then I'd be absolutely inviting trouble from you know a variety of areas.
 
 [01:58:54] Art Bell:  
 Military for sure.

@@ -500,7 +500,7 @@ Well, the fastest ones are capable of incredible, apparently instantaneous accel
 Wow!
 
 [00:46:03] Stan Deyo:  
-I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
+I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, 100,000 feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
 That's right. All right, let's go back to the lines. First-time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.

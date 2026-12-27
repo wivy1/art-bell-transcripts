@@ -92,7 +92,7 @@ What do you think the temperature was where I am here today?
 Fahrenheit, I wouldn't even know because I'll make a guess. Seventy-nine.
 
 [00:15:16] Art Bell:  
-It was a hundred and six.
+It was 106.
 
 [00:15:19] Caller 2:  
 Oh, well, we got pretty warm here too this week, starting to heat up.
@@ -110,7 +110,7 @@ Very cool.
 No, it's not.
 
 [00:15:30] Art Bell:  
-Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by a hundred and six degree Fahrenheit temperatures, it's really cool. Now, to get to a hundred and six, you'd be what 41, 42 degrees centigrade.
+Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by 106 degree Fahrenheit temperatures, it's really cool. Now, to get to 106, you'd be what 41, 42 degrees centigrade.
 
 [00:15:43] Caller 2:  
 And I wouldn't even know. We don't even learn that in school anymore. What do you?

@@ -3720,7 +3720,7 @@ Good morning, Art. Good morning, Dannion.
 Hello, sir.
 
 [03:47:15] Caller 26 (Ed):  
-This is Ed, Nalla, Texas. I listen to you on WTAW sixteen twenty AM out of Bryan College Station.
+This is Ed, Nalla, Texas. I listen to you on WTAW 1620 AM out of Bryan College Station.
 
 [03:47:23] Art Bell:  
 Yes, sir. I'm a boy, Ed.

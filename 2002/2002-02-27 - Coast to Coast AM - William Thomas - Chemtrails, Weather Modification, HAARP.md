@@ -304,7 +304,7 @@ Yes, the nostril breathers. Yes. Now the scripture tells the Bible. Bible tells 
 Right.
 
 [00:32:08] Caller 3:  
-We're also told that it was to have three decks in it. This would be just a little bit under hundred thousand square feet of floor space, or about 1.4 million cubic feet of internal volume.
+We're also told that it was to have three decks in it. This would be just a little bit under 100,000 square feet of floor space, or about 1.4 million cubic feet of internal volume.
 
 [00:32:21] Art Bell:  
 Okay,

@@ -2027,7 +2027,7 @@ She's also fine.
 Okay. I am calling from KFRE, Fresno County.
 
 [02:52:09] Art Bell:  
-Ah, Fresno, Fresno, California. Nine forty on the AM dial.
+Ah, Fresno, Fresno, California. 940 on the AM dial.
 
 [02:52:13] Caller 17:  
 They said that this area is now fourth in line for asthma.

@@ -374,7 +374,7 @@ I'm delighted to be talking about it.
 All right, good. So we were talking about getting the thread from geosync down to Earth, and you were mentioning you'd have a rocket, and I wonder why you need a rocket if you're up at geosync, what gravity would not be enough? I take it to pull my fishing weight down.
 
 [00:48:06] William R. Forstchen:  
-Initially, no. But as we transition in closer to Earth, of course, the effect of gravity increases. The tough part of the maneuver is the last hundred thousand feet, because now you're dealing with wind, atmosphere, potential storms, and part of the drama in my book is they're dealing with the potential of thunderstorms in the area.
+Initially, no. But as we transition in closer to Earth, of course, the effect of gravity increases. The tough part of the maneuver is the last 100,000 feet, because now you're dealing with wind, atmosphere, potential storms, and part of the drama in my book is they're dealing with the potential of thunderstorms in the area.
 
 [00:48:29] Art Bell:  
 Of course.

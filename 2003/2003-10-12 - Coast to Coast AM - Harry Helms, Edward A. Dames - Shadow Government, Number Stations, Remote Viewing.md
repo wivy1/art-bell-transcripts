@@ -304,16 +304,16 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:57] Art Bell:  
-Mysterious, reassuring, indeed. Harry Helms is my guest, and sometimes the U.S. government transmits strange signals on the broadcast band. That's right, the regular AM broadcast band. Maybe you actually have heard something like is going to be described in a moment, so stay right where you are. A number of months ago, the rumors were wild, absolutely wild. For those who listened to the AM broadcast band, there was some strange, unidentified signal just above eleven on the dial eleven thirty, eleven forty. I can't remember. Just above eleven on the AM dial, there was this weird signal that people were hearing. You know something about that, Harry?
+Mysterious, reassuring, indeed. Harry Helms is my guest, and sometimes the U.S. government transmits strange signals on the broadcast band. That's right, the regular AM broadcast band. Maybe you actually have heard something like is going to be described in a moment, so stay right where you are. A number of months ago, the rumors were wild, absolutely wild. For those who listened to the AM broadcast band, there was some strange, unidentified signal just above eleven on the dial 1130, 1140. I can't remember. Just above eleven on the AM dial, there was this weird signal that people were hearing. You know something about that, Harry?
 
 [00:23:51] Harry Helms:  
-Well, Art, that was one of the more interesting experiences I had lately. In February of 2001, at night, listeners throughout the country were hearing what sounded like a high-pitched whistle or a pulsing sound near eleven forty on the AM dial.
+Well, Art, that was one of the more interesting experiences I had lately. In February of 2001, at night, listeners throughout the country were hearing what sounded like a high-pitched whistle or a pulsing sound near 1140 on the AM dial.
 
 [00:24:07] Art Bell:  
 Yes.
 
 [00:24:08] Harry Helms:  
-Speculation had it that perhaps this was a Cuban jammer because there's a Spanish language station in Miami on eleven forty that Castro doesn't like. But why was it stronger west of the Mississippi than east of the Mississippi?
+Speculation had it that perhaps this was a Cuban jammer because there's a Spanish language station in Miami on 1140 that Castro doesn't like. But why was it stronger west of the Mississippi than east of the Mississippi?
 
 [00:24:24] Art Bell:  
 Right. No, that wouldn't make sense.
@@ -521,13 +521,13 @@ Really?
 Usually at the new expanded in the broadcast band from sixteen ten up to seven seventeen hundred.
 
 [00:32:14] Art Bell:  
-A lot. A lot of people don't even know the AM band expanded. You know, the newer radios have it, of course, but the AM band used to end at sixteen hundred. Now it goes all the way up to what seventeen seventeen
+A lot. A lot of people don't even know the AM band expanded. You know, the newer radios have it, of course, but the AM band used to end at 1600. Now it goes all the way up to what seventeen seventeen
 
 [00:32:24] Harry Helms:  
 Hundred even
 
 [00:32:25] Art Bell:  
-Seventeen hundred. So there's a whole new part of the AM band, and you're telling me there are pirates that are jumping in that part of the band?
+1700. So there's a whole new part of the AM band, and you're telling me there are pirates that are jumping in that part of the band?
 
 [00:32:32] Harry Helms:  
 Particularly in Boston and South Florida, many of these pirates are almost community stations serving a new immigrant group.

@@ -182,7 +182,7 @@ To what was called an omni antenna,
 Right,
 
 [00:12:56] Richard C. Hoagland:  
-Which broadcast a much lower power in all directions of space in a three sixty degree bubble. So it didn't matter which way the spacecraft was rolling or pointing at any
+Which broadcast a much lower power in all directions of space in a 360 degree bubble. So it didn't matter which way the spacecraft was rolling or pointing at any
 
 [00:13:05] Art Bell:  
 Instant. They would get a signal.
@@ -577,7 +577,7 @@ They do. Yeah.
 All right. What I need now is for the honest people to make a very important decision tonight. I love what NASA stands for-the real NASA, the NASA that you go to work every single morning and would pay them to let you work there and do what you do as the last best hope of mankind. What I need is for a few brave people to send art, or send me, or send Mike Bara either email or fax information that will allow us to catch the guilty here to finally get enough evidence together for critical mass to take to a congressional investigation or take to some of the presidential candidates who right now.
 
 [00:52:31] Art Bell:  
-Richard, hold it right there. Hold it right there. We'll be right back. By the way, our new affiliate, Las Vegas KXNT eight forty on the AM dial, is very, very good down the LA corridor. In other words, as you head toward Los Angeles from Las Vegas, and or the other way around, you'll find eight forty a very pleasurable listening opportunity. It fills in a lot of holes for some people who have had a tough opportunity in that area. So, welcome again, eight forty KXNT Las Vegas, just over the hill from me. Richard, welcome back.
+Richard, hold it right there. Hold it right there. We'll be right back. By the way, our new affiliate, Las Vegas KXNT eight forty on the AM dial, is very, very good down the LA corridor. In other words, as you head toward Los Angeles from Las Vegas, and or the other way around, you'll find eight forty a very pleasurable listening opportunity. It fills in a lot of holes for some people who have had a tough opportunity in that area. So, welcome again, 840 KXNT Las Vegas, just over the hill from me. Richard, welcome back.
 
 [00:53:13] Richard C. Hoagland:  
 Hi there.
@@ -1847,7 +1847,7 @@ Let me just say that I was turned on to your show just only a couple of months a
 Okay, Ray,
 
 [02:11:27] Caller 7 (Ray):  
-Listening on CJOB six eighty. Yes, sir. And I don't know. I just had an interesting thought. I'd heard him. I'd heard Rich saying like thirty three a whole lot, and it's something that I came up with. I don't know. Basically, taken from the Aztec calendar and like some of your shows and whatnot with the year 2012. I don't know. It was just a weird thought, and I was like…
+Listening on CJOB 680. Yes, sir. And I don't know. I just had an interesting thought. I'd heard him. I'd heard Rich saying like thirty three a whole lot, and it's something that I came up with. I don't know. Basically, taken from the Aztec calendar and like some of your shows and whatnot with the year 2012. I don't know. It was just a weird thought, and I was like…
 
 [02:11:54] Art Bell:  
 Go ahead, lay it out.

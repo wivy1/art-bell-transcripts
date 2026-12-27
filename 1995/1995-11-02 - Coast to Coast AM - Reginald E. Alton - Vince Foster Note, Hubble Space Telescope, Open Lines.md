@@ -1750,7 +1750,7 @@ At least.
 Holy smokes. That's a big... That's a big station.
 
 [01:54:21] Caller 19:  
-Yes, I normally listen to you on twelve forty down here, WINK AM.
+Yes, I normally listen to you on 1240 down here, WINK AM.
 
 [01:54:25] Art Bell:  
 Right.

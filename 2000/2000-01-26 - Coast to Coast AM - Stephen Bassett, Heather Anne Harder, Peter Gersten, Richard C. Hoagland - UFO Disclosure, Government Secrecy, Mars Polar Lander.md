@@ -1468,7 +1468,7 @@ So, but at the same time, if you look at the geometry of where we think they rea
 That's where you think it is.
 
 [02:13:10] Richard C. Hoagland:  
-Of course, because the Mars Polar Lander site is almost exactly opposite the Mars of the Cydonia site. If you look at Mars, look at the globe of Mars, and plot the one nine five longitude ellipse.
+Of course, because the Mars Polar Lander site is almost exactly opposite the Mars of the Cydonia site. If you look at Mars, look at the globe of Mars, and plot the 195 longitude ellipse.
 
 [02:13:23] Art Bell:  
 Right.
@@ -2113,7 +2113,7 @@ And with great resistance, they claim they were sticking to the original plan, e
 Right?
 
 [02:47:06] Richard C. Hoagland:  
-Because of some other reason. And this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this choice of the one nine five longitude was absolutely nineteen point five. So he's absolutely right. There is a reasonable suspicion based on the Denver Post, you know, story.
+Because of some other reason. And this faxer obviously is onto what we've been onto. We published this you know months ago on our website that this choice of the 195 longitude was absolutely 19.5. So he's absolutely right. There is a reasonable suspicion based on the Denver Post, you know, story.
 
 [02:47:26] Art Bell:  
 Sure.

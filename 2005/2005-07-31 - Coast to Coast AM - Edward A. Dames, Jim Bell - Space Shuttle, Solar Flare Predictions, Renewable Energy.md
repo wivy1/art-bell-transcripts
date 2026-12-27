@@ -1796,7 +1796,7 @@ Yeah. So seeing big things happen, and I think when you really present a good id
 How about a small f, like fusion? Now we talked about nuclear. Well, there are problems attendant with that, but fusion could be on you know it could be another 10, 15 years away. But when we get fusion, it doesn't have the byproducts, but it's got a lot of real energy. What do you think?
 
 [01:43:50] Jim Bell:  
-Well, if I can cover only 20% of my buildings and parking lots with solar panels and get all the energy I need with no danger of anything, you know, no hundred million degrees centigrade temperature to hold. I mean, magnetic bottles don't hold neutrons. I mean, yeah, you can maybe contain the positive and negative charges, but you're not going to contain the neutrons. So the result will be the whole plant will become radioactive.
+Well, if I can cover only 20% of my buildings and parking lots with solar panels and get all the energy I need with no danger of anything, you know, no 100 million degrees centigrade temperature to hold. I mean, magnetic bottles don't hold neutrons. I mean, yeah, you can maybe contain the positive and negative charges, but you're not going to contain the neutrons. So the result will be the whole plant will become radioactive.
 
 [01:44:16] Art Bell:  
 Well, okay, you know we don't have fusion yet, but I'm presuming that.
