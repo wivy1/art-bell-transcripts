@@ -1426,7 +1426,13 @@ Good question for you, Emmanuel. Why are there cultural differences between blac
 That there are huge cultural differences. I think that we all live in a culture called American culture, and that blacks have been encouraged to reject it, and we've been encouraged to reject it, not because we genuinely hate it, but because this is another point that I've listened to you and I know that you disagree with. But I must say that I learned the lesson as early as 10 years old, living on a block where I didn't have the money to buy a bike. Never had a bike until I got to be an adult. But there was a kid on the same block who had a beautiful ten-speed. I mean, I hadn't heard anything about a three-speed, but this guy had a ten-speed, beautiful red. I wanted it. And the inference that we sometimes hear that there is no one that wants to control the wealthiest, the most powerful, the most obviously gifted nation in the world is a fallacy. There are people who want to change us. There are people who want to manipulate, to deal with us, to put us down. And I say, part of my reasons for being and doing what I do is I want to see large numbers of my kind, racially, on the right side of a great struggle that I believe is coming to this country. I don't want us to be on the side of those people that I intuitively know hate our guts, and we misconstrue who those people are. We traditionally think that the haters of blacks are conservatives, but the true haters are very very Marxist in their thinking.
 
 [01:44:36] Art Bell:  
-All right. Let's go to Florida. You're on the air with Emmanuel McLittle. Hello. Hello. Hello. Where are you, sir?
+All right. Let's go to Florida. You're on the air with Emmanuel McLittle. Hello.
+
+[01:44:42] Caller 6 (Bill):  
+Hello?
+
+[01:44:43] Art Bell:  
+Hello. Where are you, sir?
 
 [01:44:44] Caller 6 (Bill):  
 I'm calling from Sarasota. Bill.
@@ -1435,19 +1441,31 @@ I'm calling from Sarasota. Bill.
 Sarasota. Hi, Bill.
 
 [01:44:47] Caller 6 (Bill):  
-Hi. Tell which his name again,
+Hi. This fellow, what's his name again that's been talking?
 
 [01:44:50] Art Bell:  
-Emmanuel McLittle.
+Emmanuel, Emmanuel McLittle.
 
 [01:44:52] Caller 6 (Bill):  
-Hello, sir. Emmanuel McLittle. Made a mention before of something that is crucial to what he's talking about. That's the basic reason for what for all the other things you were talking about. Now, I'm just skirting the issue, and he mentioned it before.
+Hello.
+
+[01:44:52] Emmanuel McLittle:  
+Yes, sir. How are you?
+
+[01:44:53] Caller 6 (Bill):  
+Emmanuel McLittle made a mention before of something that is crucial to what he's talking about. That's the basic reason for what for all the other things you were talking about now are just skirting the issue, and he mentioned it before.
 
 [01:45:07] Art Bell:  
 Lay it out.
 
 [01:45:08] Caller 6 (Bill):  
-The home, the home. You get you graduate from high school. Say you graduate or you don't graduate, whatever. You grow up, you have children, and you have no idea except for maybe from your parents, maybe taught you a little bit here and there, and what you saw around you. But do you ever get educated? What when you get married, you have children. What to do with that child? All the education covers everything, but it doesn't teach you how to raise a child.
+The home.
+
+[01:45:09] Emmanuel McLittle:  
+Yeah.
+
+[01:45:10] Caller 6 (Bill):  
+The home. You graduate from high school. Say you graduate or you don't graduate, whatever. You grow up, you have children, and you have no idea except for maybe from your parents, maybe taught you a little bit here and there, and what you saw around you. But do you ever get educated? What when you get married, you have children. What to do with that child? All the education covers everything, but it doesn't teach you how to raise a child.
 
 [01:45:33] Emmanuel McLittle:  
 Yes,
