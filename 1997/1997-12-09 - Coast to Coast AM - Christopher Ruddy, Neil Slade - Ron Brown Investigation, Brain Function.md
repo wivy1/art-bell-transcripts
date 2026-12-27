@@ -1256,7 +1256,13 @@ Okay, and this switch is like a click switch. It's like a light switch.
 Understand.
 
 [01:32:21] Neil Slade:  
-It can turn on and off. Yep. Okay. Now, when it's when this click switch, and it's called the amygdala, and that comes from the Greek word meaning almond because it's a little nut-shaped protuberance inside, right in the middle of our brain.
+It can turn on and off.
+
+[01:32:22] Art Bell:  
+On and off. Yep.
+
+[01:32:23] Neil Slade:  
+Okay. Now, when it's when this click switch, and it's called the amygdala, and that comes from the Greek word meaning almond because it's a little nut-shaped protuberance inside, right in the middle of our brain.
 
 [01:32:40] Art Bell:  
 Okay.

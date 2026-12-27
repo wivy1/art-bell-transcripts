@@ -497,22 +497,64 @@ Oh, we're looking at 80,000. Exactly.
 80,000 pounds. 80,000. All right. Thank you. 80,000 pounds. Wow. Now that's big. As I prepare to consider taking off in my RV, my measly little maybe 30,000 pounds. But I'll tell you, to me who mostly spends his time driving a Geo Metro, that is our primary car here, a Geo Metro. The concept of converting from that to a 30,000-pound vehicle is an interesting transition, and it takes a little shifting of the mind to avoid catastrophic occurrences. You have to think and act in a very different way when you have something 40 feet long. To me, see that's long. These guys there, they laugh at 40 feet. That's nothing to a trucker. But to me, going from a little Geo to 40 feet, that's- West of the Rockies, you're on the air. Hi.
 
 [00:37:52] Caller 8:  
-Hello. Yes. Yes, I have a just a little update on.
+Hello, Art Bell.
+
+[00:37:54] Art Bell:  
+Yes!
+
+[00:37:54] Caller 8:  
+Yes, I have a just a little update on-
 
 [00:37:57] Art Bell:  
 I can barely hear you. Why don't you speak up like a normal human?
 
 [00:38:00] Caller 8:  
-A little update on the weather. That's good. Okay, just a little update on the weather in the states right now. There's nothing really severe going on, according to the local folks.
+A little update on the weather.
+
+[00:38:02] Art Bell:  
+That's good.
+
+[00:38:02] Caller 8:  
+Okay, just a little update on the weather in the states right now. There's nothing really severe going on, according to the local folks.
 
 [00:38:11] Art Bell:  
-Well, that's just not true. Not true. The Plains states, sir. Yesterday had a rash of tornadoes. Nebraska had tornadoes, and again, the weather is. Take a good, better look at the map along the cold front proceeding east. Well,
+Well, that's just not true.
+
+[00:38:13] Caller 8:  
+Not true?
+
+[00:38:13] Art Bell:  
+The Plains states-
+
+[00:38:14] Caller 8:  
+Well-
+
+[00:38:14] Art Bell:  
+The Plains states, sir, yesterday had a rash of tornadoes. Nebraska had tornadoes, and again, the weather is. Take a good, better look at the map along the cold front proceeding east.
 
 [00:38:25] Caller 8:  
-I'm just looking at what's going on right now. There's like severe thunderstorm warnings in effect for Texas, severe thunderstorm, another one in Texas, Oklahoma. Yep. Yeah, I took a look at the satellite imagery and the what email. Yeah, about that from that fellow. Clockwise storm,
+Well, I'm just looking at what's going on right now. There's like severe thunderstorm warnings in effect for Texas, severe thunderstorm, another one in Texas,
 
-[00:38:43] Art Bell:  
-Yes. Yeah, that was a little bit odd. Normally, it's you know the other way around, but like you're. Well, but that shouldn't happen. I you know I suppose there could be a set of systems situated in such a way that it would cause a storm like that to begin rotating in the wrong direction. Of course, we should keep an eye on it. Seems to me, if it keeps going in the wrong direction, then we have a number of questions we should be immediately asking. First-time caller line, you're on the air. Hi.
+[00:38:33] Art Bell:  
+There you are.
+
+[00:38:34] Caller 8:  
+Oklahoma.
+
+[00:38:34] Art Bell:  
+Yep.
+
+[00:38:35] Caller 8:  
+Yeah, I took a look at the satellite imagery and the what email. Yeah, about that from that fellow.
+
+[00:38:42] Art Bell:  
+Clockwise storm, yes.
+
+[00:38:44] Caller 8:  
+Yeah, that was a little bit odd. Normally, it's you know the other way around, but like you're-
+
+[00:38:49] Art Bell:  
+Well, yeah, but that shouldn't happen. I you know I suppose there could be a set of systems situated in such a way that it would cause a storm like that to begin rotating in the wrong direction. Of course, we should keep an eye on it. Seems to me, if it keeps going in the wrong direction, then we have a number of questions we should be immediately asking. First-time caller line, you're on the air. Hi.
 
 [00:39:12] Caller 9:  
 Yes, Art.

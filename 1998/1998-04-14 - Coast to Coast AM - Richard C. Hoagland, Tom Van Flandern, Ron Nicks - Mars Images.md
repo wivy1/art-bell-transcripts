@@ -1568,13 +1568,43 @@ You know, the Yellow Brick Road.
 We are not in Kansas anymore.
 
 [02:36:21] Caller 8:  
-It was an allegory, of course. I know. I'm sure you're aware of that. Yellow Brick Road led to a kingdom. It led to a palace. Yep. Where there was a man there who purported to be a god, the Wizard of Oz.
+It was an allegory, of course. I know. I'm sure you're aware of that.
+
+[02:36:26] Richard C. Hoagland:  
+At many different levels.
+
+[02:36:26] Caller 8:  
+Yellow Brick Road led to a kingdom. It led to a palace.
+
+[02:36:31] Richard C. Hoagland:  
+Yep.
+
+[02:36:31] Caller 8:  
+Where there was a man there who purported to be a god.
+
+[02:36:37] Art Bell:  
+The wizard.
+
+[02:36:38] Caller 8:  
+The Wizard of Oz.
 
 [02:36:39] Richard C. Hoagland:  
 Behind the curtain.
 
 [02:36:41] Caller 8:  
-Yes, behind the curtain. And when the curtain was pulled back when he was unveiled, as you might say. He was exposed to be a fake, a charlatan. He wasn't a god at all. Little bitty guy. Yeah, that's something to think about in the coming days. Thank you very much.
+Yes, behind the curtain. And when the curtain was pulled back when he was unveiled, as you might say. He was exposed to be a fake, a charlatan.
+
+[02:36:54] Art Bell:  
+No, he-
+
+[02:36:54] Caller 8:  
+He wasn't a god at all. He was a man.
+
+[02:36:55] Art Bell:  
+Little bitty guy, yeah.
+
+[02:36:57] Caller 8:  
+That's something to think about in the coming days. Thank you very much.
 
 [02:37:02] Art Bell:  
 Oh, wait, before you go, what was that? An up? No, he hung up. That was an allegory, I think, Richard, and I think that was a slam.

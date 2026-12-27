@@ -47,7 +47,13 @@ Right.
 Ever. And I think I probably am like most Americans, don't you think so?
 
 [00:04:50] Patch Adams:  
-Well, medicine is a big business. Mm-hmm. I mean, business is big business, and medicine just happens to be the greediest one.
+Well, medicine is a big business.
+
+[00:04:52] Art Bell:  
+Mm-hmm.
+
+[00:04:53] Patch Adams:  
+I mean, business is big business, and medicine just happens to be the greediest one.
 
 [00:04:58] Art Bell:  
 It's well, it's one of the biggest ones, that's for sure. All businesses. Remember the movie about Wall Street where the guy stood up and said, "Greed is good."

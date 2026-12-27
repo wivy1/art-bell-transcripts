@@ -2369,7 +2369,13 @@ Well, I did an entire program on that. Actually, a result of about seven weeks r
 Right.
 
 [02:44:35] Edward A. Dames:  
-Okay. And what fell out of that project was the idea that Satan was not geographically associated with this Earth anymore, but that there is an entity, two other entities, discrete individual entities, that one could call lieutenants of Satan that are here. And operating, yes. Although their resources are limited, they're elegantly focused in certain areas, focused to cause a war because war is a primary source of hatred, and hatred spawns more hatred. So that's where their efforts are generally focused.
+Okay. And what fell out of that project was the idea that Satan was not geographically associated with this Earth anymore, but that there is an entity, two other entities, discrete individual entities, that one could call lieutenants of Satan that are here. And operating.
+
+[02:45:01] Caller 5 (Ben):  
+They're on Earth.
+
+[02:45:02] Edward A. Dames:  
+And operating, yes. Although their resources are limited, they're elegantly focused in certain areas, focused to cause a war because war is a primary source of hatred, and hatred spawns more hatred. So that's where their efforts are generally focused.
 
 [02:45:17] Caller 5 (Ben):  
 Do they manifest themselves as actual people?

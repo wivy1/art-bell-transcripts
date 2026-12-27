@@ -1622,10 +1622,34 @@ The January 17, 1994, earthquake, was on Martin Luther King Day weekend.
 Oh.
 
 [01:54:20] Bonnie Ramthun:  
-And I was thinking, wow, you know, either nature has an affinity for Martin Luther King Day, or there's something to this. Yep. It was a lot of fun to write the book, but the more I delved into it, the more I realized that it parallels reality, almost too much.
+And I was thinking, wow, you know, either nature has an affinity for Martin Luther King Day-
+
+[01:54:26] Art Bell:  
+Yeah.
+
+[01:54:27] Bonnie Ramthun:  
+Or there's something to this.
+
+[01:54:28] Art Bell:  
+Yep.
+
+[01:54:29] Bonnie Ramthun:  
+It was a lot of fun to write the book, but the more I delved into it, the more I realized that it parallels reality, almost too much.
 
 [01:54:38] Art Bell:  
-Almost too much, right? All right, let's try this one. Buildings came down in New York. The Pentagon was attacked by yet another plane, and behind this, it is said in quotes, is Osama bin Laden. What do you think you know about Osama bin Laden, and what should we, if you were war gaming the scenario, knowing what you know now about Osama's willingness and capability, what kind of gaming would you be doing about this?
+Almost too much, right? All right, let's try this one. Buildings came down in New York. The Pentagon was attacked by yet another plane, and behind this, it is said in quotes, is Osama bin Laden. What do you think you know about Osama bin Laden, and what should we, if you were war gaming the scenario, knowing what you know now-
+
+[01:55:08] Bonnie Ramthun:  
+Mm-hmm.
+
+[01:55:09] Art Bell:  
+About Osama's willingness and capability-
+
+[01:55:13] Bonnie Ramthun:  
+Mm-hmm.
+
+[01:55:14] Art Bell:  
+What kind of gaming would you be doing about this?
 
 [01:55:19] Bonnie Ramthun:  
 We actually gamed the scenario.

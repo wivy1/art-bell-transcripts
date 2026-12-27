@@ -635,7 +635,19 @@ Serious problem.
 Did anybody track what happened to these men prior to the next experiment? Did von Neumann track what happened to these men?
 
 [00:38:07] Al Bielek:  
-I don't believe he did because he didn't have time enough to do it. The pressure was on to correct the system, as the Navy said a few days later, well, we don't really need optical invisibility. In fact, we don't even want it at this point because, as in '43, they did not have the LORAN, the SHORAN, all of the tracking systems, the satellites, and everything we have today. Of course, they were totally dependent on either radar contact, telling where the position of the ships in a convoy were, or eyeball contact, if you will. Mm-hmm. Consequently, they decided the radar invisibility. They had to have some means of optically seeing ships between each other in a convoy, so at night they didn't ram each other, particularly if they're in a bad storm. Sure. So they made one slight concession. We don't need optical invisibility. Well, it's meant a slight change in the system and a slight reduction of the power and the amount of, shall we say, time field rotation that was involved.
+I don't believe he did because he didn't have time enough to do it. The pressure was on to correct the system, as the Navy said a few days later, well, we don't really need optical invisibility. In fact, we don't even want it at this point because, as in '43, they did not have the LORAN, the SHORAN, all of the tracking systems, the satellites, and everything we have today. Of course, they were totally dependent on either radar contact, telling where the position of the ships in a convoy were, or eyeball contact, if you will.
+
+[00:38:41] Art Bell:  
+Mm-hmm.
+
+[00:38:43] Al Bielek:  
+Consequently, they decided the radar invisibility. They had to have some means of optically seeing ships between each other in a convoy, so at night they didn't ram each other, particularly if they're in a bad storm.
+
+[00:38:56] Art Bell:  
+Sure.
+
+[00:38:57] Al Bielek:  
+So they made one slight concession. We don't need optical invisibility. Well, it's meant a slight change in the system and a slight reduction of the power and the amount of, shall we say, time field rotation that was involved.
 
 [00:39:11] Art Bell:  
 All right. Were there were earlier experiments, I guess, that said to you could achieve radar invisibility before you could achieve optical invisibility. Was it a matter only of power, or was it a matter of, in other words, what drove the system from radar invisibility to optical invisibility? How much difference in power was there?
@@ -1886,7 +1898,19 @@ Oh, yeah, it might have been. I don't remember his name.
 I interviewed Al Bielek. He did the Philadelphia Experiment story.
 
 [01:53:58] Caller 19 (Joe):  
-It was yeah, it was the person who said that they were one of the survivors of the 25 guys, I believe 23 of them alive, 2 of them died. Yep. The story was that he was saying was that there was a hospital. He was, or no, they called it soul transplanting.
+It was yeah, it was the person who said that they were one of the survivors of the 25 guys, I believe 23 of them alive.
+
+[01:54:05] Art Bell:  
+That's right.
+
+[01:54:06] Caller 19 (Joe):  
+2 of them died.
+
+[01:54:07] Art Bell:  
+Yep.
+
+[01:54:09] Caller 19 (Joe):  
+The story was that he was saying was that there was a hospital. He was, or no, they called it soul transplanting.
 
 [01:54:17] Art Bell:  
 Is your dad still alive?

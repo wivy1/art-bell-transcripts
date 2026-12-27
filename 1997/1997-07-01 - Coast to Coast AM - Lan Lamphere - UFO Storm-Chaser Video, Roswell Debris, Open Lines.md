@@ -32,22 +32,46 @@ Yes.
 And it's also amazing that the government says, "Oh, gee, we don't have a Star Wars program anymore. It's gone. You know, it's defunct." And all of a sudden, they're getting hold of him.
 
 [00:08:00] Art Bell:  
-Yeah, and we don't investigate that stuff anymore. Yeah, we inquire about it.
+Yeah, and we don't investigate that stuff anymore.
+
+[00:08:02] Caller 1:  
+Yeah, and-
+
+[00:08:03] Art Bell:  
+We inquire about it.
 
 [00:08:04] Caller 1:  
-But isn't that something? Apparently,
+But isn't that something?
 
 [00:08:06] Art Bell:  
-You've got to say just the right words these days. It's like time compression.
+Apparently, you've got to say just the right words these days. It's like time compression.
 
 [00:08:10] Caller 1:  
-Uh huh. But it-I thought it was awfully funny that you know, oh, we don't have a Star Wars program anymore. But now they're trying to get hold of him. Mm-hmm. What's wrong with this picture?
+Uh huh. But it-I thought it was awfully funny that you know, oh, we don't have a Star Wars program anymore. But now they're trying to get hold of him.
+
+[00:08:18] Art Bell:  
+Mm-hmm.
+
+[00:08:20] Caller 1:  
+What's wrong with this picture?
 
 [00:08:23] Art Bell:  
-Everything's wrong with the whole picture on all of this right now. Oh, isn't it? This is a very big announcement. If in fact they have done isotopic tests, isotopic tests, I guess it would be ratio tests, and this material is not of Earth origin, then they really got a gotcha here. Oh, isn't it wonderful?
+Everything's wrong with the whole picture on all of this right now.
 
-[00:08:43] Caller 1:  
-Yes. I think it's great. But I wanted to, you know, just let him know that it's nice to hear someone who has that much honesty and integrity in their life.
+[00:08:26] Caller 1:  
+Oh, isn't it something?
+
+[00:08:26] Art Bell:  
+This is a very big announcement. If in fact they have done isotopic tests, isotopic tests, I guess it would be ratio tests, and this material is not of Earth origin, then they really got a gotcha here.
+
+[00:08:42] Caller 1:  
+Oh, isn't it wonderful?
+
+[00:08:43] Art Bell:  
+Yes.
+
+[00:08:44] Caller 1:  
+I think it's great. But I wanted to, you know, just let him know that it's nice to hear someone who has that much honesty and integrity in their life.
 
 [00:08:52] Art Bell:  
 Yes.
