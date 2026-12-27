@@ -981,7 +981,7 @@ That's about the only place that's still shaking really strongly.
 Well, I know, but wouldn't something like that potentially produce a tsunami?
 
 [01:00:55] Jim Berkland:  
-Oh, it could. A tsunami requires up and down motion on the seafloor, so the San Andreas fault isn't going to give you much of a tsunami.
+Oh, it could. A tsunami requires up and down motion on the seafloor, so the San Andreas Fault isn't going to give you much of a tsunami.
 
 [01:01:03] Art Bell:  
 Mm-hmm.

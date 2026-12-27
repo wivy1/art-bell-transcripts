@@ -200,7 +200,7 @@ Yes, because you can get a sense of when somebody has very little academic knowl
 All right, that'll be coming up shortly. I want to ask you about one other thing, since you are and have been for so many years an environmental reporter. There is a piece of breaking news from the New York Times that a 75 mile square mile, a piece of the Larsen B ice shelf has broken off at in the Antarctic.
 
 [00:32:22] Linda Moulton Howe:  
-Yes, and I think that's an extraordinary piece of news. It was only about a year ago that you and I were on Coast for about five hours, and I was talking about global warming, and I was talking about all of the scientific data from tree rings and Arctic conditions and all of the various data points that have been saying that the temperature is increasing incrementally each year, and that one of the targets to be watched was the Larsen ice shelf.
+Yes, and I think that's an extraordinary piece of news. It was only about a year ago that you and I were on Coast for about five hours, and I was talking about global warming, and I was talking about all of the scientific data from tree rings and Arctic conditions and all of the various data points that have been saying that the temperature is increasing incrementally each year, and that one of the targets to be watched was the Larsen Ice Shelf.
 
 [00:32:55] Art Bell:  
 The additional statement here is the British Antarctic Survey has predicted the entire Larsen Ice Shelf, which covers more than 4,000 square miles, is nearing its limit of stability.
