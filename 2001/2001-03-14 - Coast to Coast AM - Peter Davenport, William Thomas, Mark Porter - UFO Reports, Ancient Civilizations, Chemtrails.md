@@ -1965,22 +1965,73 @@ That's an interesting question.
 First answer: Yes, absolutely. This is cumulative in human tissue and brain tissue. Secondly, I guess theoretically it would make us more susceptible to HAARP. And again, if I can harp on this, if you'll let me get away with that, it's the electromagnetic smog in cities that you're exposed to as a trucker, that we're all exposed to. That is, to me, of even greater concern because this is daily, and these are a multitude of frequencies and intensities. And any aluminum in our bodies or any chemical in the air is going to enhance the conductivity of this electromagnetic pollution, which I've written about in my book *Scorched Earth*, and this is very serious indeed. I don't take away from HAARP, but HAARP is not on continuously. The smog is 24 hours a day.
 
 [03:23:34] Art Bell:  
-Boy, all right. West of the Rockies, you're on the air with William Thomas. Hello.
+Mm-hmm. Boy, all right. West of the Rockies, you're on the air with William Thomas. Hello.
 
 [03:23:39] Caller 24:  
-Hello. I'm on.
+Hello. I'm on?
 
 [03:23:41] Art Bell:  
 You're on.
 
 [03:23:42] Caller 24:  
-Okay, I've been wanting to get a hold of you. I'm up in Northeast Washington, north of Spokane. We do have the spraying at night. We live in a canyon that goes north-south, and normally there weren't any planes up here until they started spraying. Our skies have been white as much as not. Summer of '99, we had snow every month of the year on one of the high passes up here. June, four inches in July, two or three inches in August, September, October-the whole year-it was the only year they've ever had with snow every month. But the next summer we had fires up here. JP-8 is flammable. Suddenly we had nice blue skies, no spraying. And the other thing I'm curious about-I heard them talking on your HAARP program the other night about creating holes in the ozone that would cause the lower atmosphere to go up and fill a hole. Would that cause a weather high that would sit over us since those fires? Because we had those high big enough to suck the clouds from the Mexico monsoons down in Arizona clear up here. Right. We didn't have any rain from them because the moisture wasn't there. But we were so darn dry last summer with all those fires, and now we've had a high sit on us all winter long. We had highs from October until just a week or so ago. The high was 30. The lows were down in the teens and the zeros. No snow, two or three inches here, three or four inches there. We haven't had enough snow to shake a stick at, but we have been dang near freezing to death with the high sitting over us. And the weather would come in on the coast and go up into Canada north of us, and go down the Bitterroots in Montana, or it would go down the coast to California. And it seems like we have had a high sitting here for dang near a year. But as a result, we've got extremely low water in the Roosevelt. Dam behind. They've been putting a foot of water a day over Grand Coulee Dam, and we're down lower than we've been in 70 years. Apple crops and everything else could take a loss because of it. You can pay people not to raise wheat or peas or whatever, but apple crops have to be watered or they die. And it just seems like there's too much going on to call it all coincidence. And why Northeast Washington, where there's usually more water than anywhere in the country? One of your guests commented that the safest place if you want water was between Glacier National Park and Vancouver, Canada. We've had a drought for over a year.
+Okay, I've been wanting to get a hold of you. I'm up in Northeast Washington, north of Spokane. We do have the spraying at night. We live in a canyon that goes north-south, and normally there weren't any planes up here until they started spraying. Our skies have been white as much as not. Summer of '99, we had snow every month of the year on one of the high passes up here. June, four inches in July, two or three inches in August, September, October-the whole year-it was the only year they've ever had with snow every month. But the next summer we had fires up here. JP-8 is flammable. Suddenly we had nice blue skies, no spraying. And the other thing I'm curious about-I heard them talking on your HAARP program the other night about creating holes in the ozone that would cause the lower atmosphere to go up and fill a hole. Would that cause a weather high that would sit over us since those fires? Because we had those
+
+[03:24:38] Art Bell:  
+Hmm.
+
+[03:24:38] Caller 24:  
+high big enough to suck the clouds from the Mexico monsoons down in Arizona
+
+[03:24:43] Art Bell:  
+Uh-huh.
+
+[03:24:43] Caller 24:  
+clear up here.
+
+[03:24:44] Art Bell:  
+Right.
+
+[03:24:44] William Thomas:  
+Hmm.
+
+[03:24:44] Caller 24:  
+We didn't have any rain from them because the moisture wasn't there. But we were so darn dry last summer with all those fires, and now we've had a high sit on us all winter long. We had highs from October until just a week or so ago. The high was 30. The lows were down in the teens and the zeros. No snow, two or three inches here, three or four inches there. We haven't had enough snow to shake a stick at, but we have been dang near freezing to death with the high sitting over us. And the weather would come in on the coast and go up into Canada north of us, and go down the Bitterroots in Montana, or it would go down the coast to California. And it seems like we have had a high sitting here for dang near a year.
+
+[03:25:28] William Thomas:  
+Mm-hmm.
+
+[03:25:30] Art Bell:  
+Boy, sure did-
+
+[03:25:30] Caller 24:  
+But as a result, we've got extremely low water in the Roosevelt Dam behind-they've been putting a foot of water a day over Grand Coulee Dam, and we're down lower than we've been in 70 years.
+
+[03:25:44] Art Bell:  
+Hmm.
+
+[03:25:45] William Thomas:  
+Hmm.
+
+[03:25:45] Caller 24:  
+Apple crops and everything else could take a loss because of it. You can pay people not to raise wheat or peas or whatever, but apple crops have to be watered or they die. And it just seems like there's too much going on to call it all coincidence. And why Northeast Washington, where there's usually more water than anywhere in the country? One of your guests commented that the safest place if you want water was between Glacier National Park and Vancouver, Canada. We've had a drought for over a year.
 
 [03:26:15] Art Bell:  
-I think one of the answers is it's everywhere now.
+Well, I think one of the answers is it's everywhere now.
 
 [03:26:18] Caller 24:  
-I know. All right. All right. Well, thank you very much. I appreciate you being on. I've got your book and your tape, and I support what you're doing.
+I know.
+
+[03:26:20] Art Bell:  
+All right?
+
+[03:26:21] Caller 24:  
+Mm-hmm.
+
+[03:26:22] Art Bell:  
+All right. Well, thank you very much.
+
+[03:26:22] Caller 24:  
+And I appreciate you being on. I've got your book and your tape, and I support what you're doing.
 
 [03:26:26] Art Bell:  
 Oh, there you are, Will.

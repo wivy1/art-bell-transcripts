@@ -682,13 +682,19 @@ Yes, you can get into the mind of Kim Il Sung, get into the mind of his commande
 Have you done that?
 
 [00:59:24] Ed Dames:  
-To a limited degree, because frankly, it wouldn't pay off in terms of information. Would not be that great in light of other things I'll say tonight. Things are happening so fast and furious now. I mean, I've been, I think, 2005 and 2000. For instance, this Thanksgiving, stay home and give thanks, because last year was the last Merry Christmas we're going to have. This Christmas, don't go out and buy anything. Stay home. Just stay home.
+To a limited degree, because frankly, it wouldn't- payoff in terms of information would not be that great in light of other things I'll say tonight. Things are happening so fast and furious now. I mean, I've been- I think, 2005 and 2000- for instance, this Thanksgiving, stay home and give thanks, because last year was the last Merry Christmas we're going to have. This Christmas, don't go out and buy anything. Stay home. Just stay home.
 
 [00:59:57] Art Bell:  
 All right. Well, you can't stop with just saying that. I mean, you've got to tell us.
 
 [01:00:01] Ed Dames:  
-What I'm saying is, you're facing a global economic collapse in 2005. You're facing at least one or both of these two scenarios: one in the Middle East, one on the Korean Peninsula.
+What I'm saying is,
+
+[01:00:02] Art Bell:  
+Tell us wh-
+
+[01:00:02] Ed Dames:  
+you're facing a global economic collapse in 2005. You're facing at least one or both of these two scenarios: one in the Middle East, one on the Korean Peninsula.
 
 [01:00:11] Art Bell:  
 Hold on, that was a big one all by itself-a global economic collapse in 2005.

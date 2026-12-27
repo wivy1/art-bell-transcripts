@@ -752,13 +752,37 @@ That's right, it wasn't there. They knew it wasn't there, and of course they cou
 Yep, for their from their perspective, it was that was it. You were gone. Now tell me, at that moment, you said a blinding blue flash, obviously reported by observers. What about you? You were in the control room.
 
 [00:48:16] Al Bielek:  
-Oh, Duncan and I in the control room noticed after approximately 30 seconds or so that things weren't right, and we were getting strange, wavering effects in the light level of the 6L6s. They were getting brighter and they were getting dimmer, and this never had happened before, and any of the tests. And then we started to get what appeared to be high voltage jock over in the control room from various equipment, and there was no high voltage equipment in that control.
+Oh, Duncan and I in the control room noticed after approximately 30 seconds or so that things weren't right, and we were getting strange, wavering effects in the light level of the 6L6s. They were getting brighter and they were getting dimmer, and this never had happened before in any of the tests. And then we started to get what appeared to be high voltage arc-over in the control room from various equipment, and there was no high voltage equipment in that control.
 
 [00:48:43] Art Bell:  
-Brighter and dimmer, right? The 6L6 had a filament, a six-volt filament, a red bright one. That's right. So they're getting brighter and dimmer, would indicate the filament voltage was changing. At least that's the first thing I would lead to, I guess.
+Brighter and dimmer, right? The 6L6 had a filament,
+
+[00:48:46] Al Bielek:  
+Oh, yes.
+
+[00:48:46] Art Bell:  
+a six-volt filament.
+
+[00:48:48] Al Bielek:  
+A very bright one.
+
+[00:48:49] Art Bell:  
+That's right. So they're getting brighter and dimmer, would indicate the filament voltage was changing. At least that's the first thing I would leap to, I guess,
 
 [00:49:02] Al Bielek:  
-Yes, assumption. And we didn't see any indication of changes in level of the plate current. At first, we didn't see anything other than that visual effect. Then we had what appeared to be high voltage jock over, but no high voltage equipment. But on the course, we tried at this point to reach somebody on the radio. The radio had nothing but static on it. And at this point, I said, "Well, we're on our own. What do we do now? And where are we? And where are we? We didn't think about where are we at first.
+Yes.
+
+[00:49:03] Art Bell:  
+an assumption.
+
+[00:49:04] Al Bielek:  
+And we didn't see any indication of changes in level of the plate current. At first, we didn't see anything other than that visual effect. Then we had what appeared to be high voltage arc-over, but no high voltage equipment. But-and of course, we tried at this point to raise somebody on the radio. The radio had nothing but static on it. And at this point, I said, "Well, we're on our own. What do we do now?"
+
+[00:49:29] Art Bell:  
+And where are we?
+
+[00:49:31] Al Bielek:  
+And where are we? We didn't think about "Where are we?" at first.
 
 [00:49:33] Art Bell:  
 Did you have any communication at this point with the other sailors on the ship or any of the officers?
