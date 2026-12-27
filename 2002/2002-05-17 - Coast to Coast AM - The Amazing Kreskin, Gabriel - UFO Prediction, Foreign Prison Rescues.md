@@ -1493,7 +1493,13 @@ Do you know? I mean, you must know. You run the operation. Is that correct?
 I do.
 
 [01:32:22] Art Bell:  
-You have- all right. So then-
+You do.
+
+[01:32:22] Gabriel:  
+I have-
+
+[01:32:22] Art Bell:  
+All right. So then-
 
 [01:32:23] Gabriel:  
 I have one or two other people that do logistical and-
@@ -2072,19 +2078,19 @@ That I enjoy, yeah, very much.
 And you enjoy going out and inviting a mugging just to test yourself.
 
 [01:56:29] Gabriel:  
-I've spent a good deal of time throughout the throughout my training where that's happened. Yes, good deal of time. I would say over a hundred that you could count.
+I've spent a good deal of time throughout the- throughout my training where that's happened. Yes, good deal of time. I would say over a hundred that you could count.
 
 [01:56:43] Art Bell:  
-A hundred?
+A hundred? A hundred?
 
 [01:56:44] Gabriel:  
-Hundred. If you were to call up particular law enforcement agencies and you had my real name where the things were actually involved in, you could probably report a hundred hell of a lot more than you couldn't. I mean, I've been I've done a lot of traveling, so-
+If you were to call up particular law enforcement agencies and you had my real name where the things were actually involved in, you could probably report a hundred. Hell of a lot more that you couldn't. I mean, I've been- I've done a lot of traveling, so-
 
 [01:57:01] Art Bell:  
-So you just do that for to keep the edge.
+So you just do that for- to keep the edge.
 
 [01:57:04] Gabriel:  
-Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kitty's play. That's not real. That's a sheltered environment. Combat is in a sheltered situation. It's balls out, 100%, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that no, I don't need that. I can do it. I can go into the real deal, 100%, all the time, and come out. Or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control. You're not in a foreign country, or not. Sometimes maybe you are.
+Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kiddies' play. That's not real. That's a sheltered environment. Combat isn't a sheltered situation. It's balls out, 100%, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that no, I don't need that. I can do it. I can go into the real deal, 100%, all the time, and come out. Or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control. You're not in a foreign country, or not. Sometimes maybe you are.
 
 [01:57:54] Art Bell:  
 Yeah, I guess that makes sense. What about failed operations? Have you had any failed operations?
@@ -2147,7 +2153,13 @@ Do you have to use subterfuge to get in beyond, you know, the American business?
 I would think so.
 
 [02:00:59] Art Bell:  
-Yeah, I would- they were any good? I would think so too. So what are you saying? That they're not that good?
+Yeah, I would-
+
+[02:01:00] Gabriel:  
+They were any good.
+
+[02:01:01] Art Bell:  
+I would think so too. So what are you saying? That they're not that good?
 
 [02:01:05] Gabriel:  
 No, some of them are very good, but they are not as good as me. I sure hope. I mean, that's why I'm still alive.
@@ -2648,13 +2660,13 @@ The gun was put together from separate pieces.
 That's right. It was a compilation of other guns. It was-
 
 [02:25:21] Gabriel:  
-All right. Let me explain why that was. A lot of times when you are doing that sort of operation, you have one particular piece of firearm that has a traceable serial number, and you have to replace that particular piece with other pieces. The reason for that is obviously the traceability factor. Now, as far as I'm not very specific with the details other than the gun. I know that the gun was a bunch of different pieces put together. Normally, if I were to do a job, it would be your armament would be stock. That's just the way I like.
+All right. Let me explain why that was. A lot of times when you are doing that sort of operation, you have one particular piece of firearm that has a traceable serial number, and you have to replace that particular piece with other pieces. The reason for that is obviously the traceability factor. Now, as far as I'm not very specific with the details other than the gun. I know that the gun was a bunch of different pieces put together. Normally, if I were to do a job, it would be your armament would be stock. That's just the way I like to work.
 
 [02:26:03] Art Bell:  
-I'm sure he wanted you to answer who killed Vince Foster and probably you know who was on the grassy knoll and whatever else you could tell us, but there's no reason why you would know that necessarily, is it?
+Well, I'm sure he wanted you to answer who killed Vince Foster and probably you know who was on the grassy knoll and whatever else you could tell us, but there's no reason why you would know that necessarily, is it?
 
 [02:26:12] Gabriel:  
-Well, as far as the grassy knoll. I do not know who killed Vince Foster. I would never have. I don't even have the foggiest. I know it wasn't me.
+Well, as far as the grassy knoll- No, I do not know who killed Vince Foster. I would never have- I don't even have the foggiest. I know it wasn't me.
 
 [02:26:23] Art Bell:  
 There you go.
