@@ -1814,7 +1814,7 @@ You and I have talked about the possibility of some nation getting very close to
 [01:38:00] Unknown Speaker 4:  
 Absolutely. Anybody that's involved in this issue asks, why have we not been thinking about this? I hope we straighten it out before we have to pay a terrible price.
 
-[01:38:08] Unknown Speaker 5:  
+[01:38:08] Unknown Speaker 3:  
 Well, I hope so too.
 
 [01:38:18] Art Bell:  
@@ -1829,8 +1829,11 @@ I have got you.
 [01:38:45] Caller 26 (War Dancer 492):  
 Well, that's for you. You pronounce it correctly. This is for all you other people out there. But hey, I got a Chupatina sighting.
 
-[01:38:52] Art Bell:  
-Call toll free 1-800-618-8255. Yeah. Well, you know I won't air that kind of thing, so why do you bother?
+[01:38:52] Unknown Speaker 5:  
+Call toll free 1-800-618-8255.
+
+[01:38:58] Art Bell:  
+Yeah. Well, you know I won't air that kind of thing, so why do you bother?
 
 [01:39:02] Caller 26 (War Dancer 492):  
 Oh no, I mean just just take be a psychophant.
@@ -2607,7 +2610,13 @@ Good evening. Is that Art?
 Yes, this is Art. Hello.
 
 [02:18:50] Caller 36:  
-Wonderful. I have information for you about the machine that the alien used few minutes ago. Oh yes. I found it yesterday on the internet. They are selling telephone that can disguise your voice in sixteen different ways for fifty nine ninety five.
+Wonderful. I have information for you about the machine that the alien used few minutes ago.
+
+[02:18:56] Art Bell:  
+Oh yes?
+
+[02:18:56] Caller 36:  
+I found it yesterday on the internet. They are selling telephone that can disguise your voice in sixteen different ways for fifty nine ninety five.
 
 [02:19:04] Art Bell:  
 Fifty-nine ninety-five. That seems like a...

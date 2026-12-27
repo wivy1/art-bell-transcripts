@@ -796,9 +796,6 @@ It was a picture-perfect landing for the space shuttle Atlantis on Friday after 
 [00:59:02] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free.
 
-[01:00:44] Unknown Speaker 2:  
-Were the
-
 [01:01:10] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
@@ -1261,7 +1258,7 @@ On the international line, you're on the air. Where are you, please?
 [01:24:14] Caller 15 (George) (recording):  
 Oslo, Norway.
 
-[01:24:15] Unknown Speaker 3 (recording):  
+[01:24:15] Unknown Speaker 2 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:26] Caller 16 (Kayla) (recording):  
@@ -1338,7 +1335,7 @@ No, no anchovies.
 [01:26:46] Caller 18 (recording):  
 I can't stand anchovies.
 
-[01:26:46] Unknown Speaker 4 (recording):  
+[01:26:46] Unknown Speaker 3 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
@@ -1814,7 +1811,7 @@ All right, good. It's a good place to hang everybody up. Anyway, I remember hear
 [01:51:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12, the number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[01:52:50] Unknown Speaker 5 (recording):  
+[01:52:50] Unknown Speaker 4 (recording):  
 No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
 
 [01:52:54] Art Bell (recording):  
@@ -1962,7 +1959,13 @@ Right.
 And we had taken the children to the Exploratorium, and it was a beautiful summer day out, and she and I were talking, and all of a sudden I felt that shift, and it kind of startled me because it's as if, well, it's not as if it's, I can be standing talking to you, but I can feel this feel this energy going somewhere else, and in my mind, I can-I know how I lived and died, and what my entire life was. And I finally learned. I think what bothered me the most was that I couldn't control it. I mean, it would just come on me.
 
 [02:10:02] Art Bell:  
-Well, that's what I'm hearing. Thank you very much from this article and from so many other people that it appears to be involuntary. Even that man who did his doings in Circuit City and elsewhere, he said he warned that it would come and go unexpectedly. Therefore, I guess you couldn't make a career of what he was doing, or at least he wasn't ready for that yet. But in every case, it seems to be involuntary. I suppose you could learn. There must be a way to learn to do that. First-time caller line, you're on. Western Rockies, call toll free 1-800-618-8255. Oh no! Oh no! No no! You're not allowed to give your last name on the air, dear. I'm going to have to bleep that part out, and so we'll just say you're Laura. Where are you?
+Well, that's what I'm hearing. Thank you very much from this article and from so many other people that it appears to be involuntary. Even that man who did his doings in Circuit City and elsewhere, he said he warned that it would come and go unexpectedly. Therefore, I guess you couldn't make a career of what he was doing, or at least he wasn't ready for that yet. But in every case, it seems to be involuntary. I suppose you could learn. There must be a way to learn to do that. First-time caller line, you're on.
+
+[02:10:45] Unknown Speaker 5 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[02:10:50] Art Bell:  
+Oh no! Oh no! No no! You're not allowed to give your last name on the air, dear. I'm going to have to bleep that part out, and so we'll just say you're Laura. Where are you?
 
 [02:10:59] Caller 24 (Laura):  
 I'm in South Carolina.
