@@ -625,7 +625,7 @@ My producer follows up with, I get messages. You know, during the show, she says
 57 years old.
 
 [01:00:37] Art Bell:  
-Fifty-seven, and you've had how many light bulbs in your life?
+57, and you've had how many light bulbs in your life?
 
 [01:00:40] Todd Robbins:  
 Somewhere around 5,000. So it's time for 5,001, or-

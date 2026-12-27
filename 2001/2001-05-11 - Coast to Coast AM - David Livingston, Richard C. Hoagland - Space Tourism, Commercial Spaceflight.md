@@ -569,7 +569,7 @@ How old is Dennis Tito?
 I believe he's 60 years old.
 
 [00:57:15] Art Bell:  
-Sixty. Do you know, I mean, we're going to discuss, I guess, why NASA has had such a problem. Goldin has made comments. Glenn has made comments. Some U.S. representatives have made derogatory comments. It's just been an absolute mess. I mean, it's been a mess, and I take it that you know, or you can help us out perhaps with some reasons.
+60. Do you know, I mean, we're going to discuss, I guess, why NASA has had such a problem. Goldin has made comments. Glenn has made comments. Some U.S. representatives have made derogatory comments. It's just been an absolute mess. I mean, it's been a mess, and I take it that you know, or you can help us out perhaps with some reasons.
 
 [00:57:45] David Livingston:  
 Well, I can, but I'm not surprised by any of it.

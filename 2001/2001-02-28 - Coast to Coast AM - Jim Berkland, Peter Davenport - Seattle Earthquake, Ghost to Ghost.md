@@ -2043,7 +2043,7 @@ Above me.
 You know, there are a lot of people, my dear, who say that meditation opens the door.
 
 [02:19:24] Caller 15:  
-Well, I know that now. I didn't really know that then. I was only about sixteen or seventeen. I'm in my late 30s now.
+Well, I know that now. I didn't really know that then. I was only about 16 or 17. I'm in my late 30s now.
 
 [02:19:31] Art Bell:  
 And for some reason, 16 or 17 year old girls are particularly subject to this sort of thing. We don't know why. Anyway, something cold above you.

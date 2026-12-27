@@ -728,7 +728,7 @@ Okay, we'll use phone booth.
 Okay, and the thing is, I'll only be in it for maybe 45 seconds.
 
 [01:11:15] Art Bell:  
-Forty-five.
+45.
 
 [01:11:16] Brian Walker:  
 So there's no reason

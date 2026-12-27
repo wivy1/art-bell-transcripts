@@ -860,7 +860,7 @@ Right. Well, see, it was all there, and during the day I'd build the engines bec
 Yeah.
 
 [00:58:18] David Adair:  
-And so I had that. Plus I had all the expertise around me with all the machinists, and I was pretty fair machinist myself by the time I was twelve. So I had all the materials there, and I was starting to build rockets, big ones, vast ones.
+And so I had that. Plus I had all the expertise around me with all the machinists, and I was pretty fair machinist myself by the time I was 12. So I had all the materials there, and I was starting to build rockets, big ones, vast ones.
 
 [00:58:33] Art Bell:  
 Didn't your dad and your mom have anything to say about this as you, you know?

@@ -299,7 +299,7 @@ The rods. God, I haven't smoked pot in about 20 years ago.
 22 years ago.
 
 [00:33:12] Art Bell:  
-Twenty-two. Well, in the three years that you still smoked, you never saw him again.
+22. Well, in the three years that you still smoked, you never saw him again.
 
 [00:33:16] Caller 2 (Al):  
 Nah.

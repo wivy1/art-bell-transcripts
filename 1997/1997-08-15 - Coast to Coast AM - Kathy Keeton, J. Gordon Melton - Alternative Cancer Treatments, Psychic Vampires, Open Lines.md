@@ -3706,7 +3706,7 @@ I'm a lot older than I look. I don't look my age. I'm a lot older than I look. M
 How old, actually, physiologically, are you?
 
 [02:47:42] Caller 31:  
-Sixty, but I look like I'm in my twenties.
+60, but I look like I'm in my twenties.
 
 [02:47:44] Art Bell:  
 You have the wisdom of a 60-year-old.
@@ -3724,7 +3724,7 @@ Yes.
 You think we might have the real thing here?
 
 [02:47:54] Caller 29:  
-It's possible, but I wouldn't think he was sixty. I'd think he'd be older.
+It's possible, but I wouldn't think he was 60. I'd think he'd be older.
 
 [02:47:58] Caller 31:  
 Well, maybe I am older.

@@ -235,7 +235,7 @@ You're hearing Coast to Coast AM with Art Bell. International callers may reach 
 Once again, here I am. Actually, anything more than three pages never will print out on my machine. Listen, I've made one more small modification to my combo line, and that is how can I forget aliens? So the combo line, which used to be the first-time caller line yesterday, and will be again tomorrow, now includes time travelers, men in black, Area 51 employees, werewolves, vampires, and aliens. I really don't want to discriminate. So, if you are in any of those categories, and I don't mean have stories about, be contemplating, have plans for conceptual ideas of, but unless you actually fit into one of these categories, do not call area code 702-727-1222. Okay, it's for those categories of beings only. All right, now back up to our. How old are you?
 
 [00:22:09] Caller 2 (Jessie):  
-Thirty-eight.
+38.
 
 [00:22:10] Art Bell:  
 38-year-old young lady living by herself in the bush.

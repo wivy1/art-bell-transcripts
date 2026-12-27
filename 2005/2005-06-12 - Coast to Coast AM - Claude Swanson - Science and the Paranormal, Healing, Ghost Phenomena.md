@@ -25,7 +25,7 @@ How you doing, Art?
 I'm very well, sir.
 
 [00:14:07] Caller 1:  
-Look here, sir. I really wanted to call you and just wish you a very happy birthday. Sixty is very special.
+Look here, sir. I really wanted to call you and just wish you a very happy birthday. 60 is very special.
 
 [00:14:18] Art Bell:  
 Yes, I'm going to be 60 years old on June 17th. It is now. I'm looking right down the barrel. I am now 59 and ninety-nine hundredths.

@@ -2294,7 +2294,7 @@ Oh, that's wonderful. Let me take out my gum. I almost swallowed it there. So ex
 Oh, it'll get better.
 
 [03:14:19] Caller 22:  
-Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about 22 years ago. Back in the late '50s, early '60s, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid '60s, when I was about ten, she and my parents had a falling out, and I wasn't allowed to see her anymore.
+Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about 22 years ago. Back in the late '50s, early '60s, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid '60s, when I was about 10, she and my parents had a falling out, and I wasn't allowed to see her anymore.
 
 [03:14:50] Art Bell:  
 Right.

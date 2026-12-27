@@ -902,7 +902,7 @@ Name is Doctor Arthur Rudolph? You ever heard of him?
 I've heard the name.
 
 [01:13:32] David Adair:  
-Yeah, you should. He's a senior design chief architect of the Saturn V engines of the Apollo program, and he shows up. I thought that was interesting. So he comes over and I ask him, "Hi, what's your name?" He gives me a name like Henry Wilkerson, the snow white hair, blue eyed guy with a German accent, and his name's Henry. And I'm maybe seventeen at the time, but I'm going. There's something wrong with this picture. But I just knew who he was anyhow, so I knew well he's not telling me the truth already. So I asked him, "What do you do?" And he goes, "Oh, I just go around looking at things for a friend of mine now and then." I thought, "Oh God."
+Yeah, you should. He's a senior design chief architect of the Saturn V engines of the Apollo program, and he shows up. I thought that was interesting. So he comes over and I ask him, "Hi, what's your name?" He gives me a name like Henry Wilkerson, the snow white hair, blue eyed guy with a German accent, and his name's Henry. And I'm maybe 17 at the time, but I'm going. There's something wrong with this picture. But I just knew who he was anyhow, so I knew well he's not telling me the truth already. So I asked him, "What do you do?" And he goes, "Oh, I just go around looking at things for a friend of mine now and then." I thought, "Oh God."
 
 [01:14:11] Art Bell:  
 Yeah, right.

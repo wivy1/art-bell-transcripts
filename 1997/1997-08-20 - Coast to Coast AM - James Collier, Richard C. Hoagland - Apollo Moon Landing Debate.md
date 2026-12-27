@@ -1929,7 +1929,7 @@ Now, 1965 in Aerospace Medicine Magazine, there is a report in March of 1965, an
 So I called James Van Allen at Iowa, and I interviewed him. He's 83 years old, a professor emeritus, and I said they trashed your report in a Scientific American magazine that you wrote in 1959, and they named the belt after you. And he said, "Well, I didn't write the report." I said, "What do you mean you didn't write the report?" And he said, "My students wrote it." I said, "Then why did they name it after you?" He says, "Well, actually, I did write it." So he right there, I know I'm dealing with some problems. So then I said, "Dealing with what?" Problems. There's a man reversed himself right there on me.
 
 [02:13:45] Art Bell:  
-Now, well, allow for the fact that he's how old? Eighty two, eighty three, eighty three.
+Now, well, allow for the fact that he's how old? 82, 83, 83.
 
 [02:13:49] Richard C. Hoagland:  
 Okay, I'll allow for the fact. Professors is done by graduate students. Jim, you know that.

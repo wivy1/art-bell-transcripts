@@ -2437,7 +2437,7 @@ Thank you.
 That's a really sad thing to consider.
 
 [03:00:16] Ed Dames:  
-It wasn't only sad to consider, Art. Think of me as a 17-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was something that was fired from within the vehicle, and that means that it had to be put there.
+It wasn't only sad to consider, Art. Think of me as a 17-year-old. I was in the army from the time I was 17 to 41, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was something that was fired from within the vehicle, and that means that it had to be put there.
 
 [03:00:46] Art Bell:  
 A lot of my innocence is gone too. There really was a day, Ed, when I believed everything the FBI. If the FBI would come to a podium, make an announcement, boy, I'll tell you, it was good as gold for me. And I don't know exactly when that day stopped, but it was sometime after the assassination. That changed America. That was a real turning point in America for a lot of people. Whether you believe in a conspiracy or not, JFK's murder, assassination, was a turning point, wasn't it?

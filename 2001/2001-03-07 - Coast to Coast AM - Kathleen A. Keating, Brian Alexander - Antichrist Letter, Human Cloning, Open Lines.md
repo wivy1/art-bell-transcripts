@@ -1400,7 +1400,7 @@ Actually, I'm calling because I'm looking for someone to help me. When I was you
 How old were you when you were told this?
 
 [01:30:57] Caller 15 (Christie):  
-The first time I was, it was told to me was when I was fifteen.
+The first time I was, it was told to me was when I was 15.
 
 [01:31:01] Art Bell:  
 What a hell of a thing to tell a 15-year-old.

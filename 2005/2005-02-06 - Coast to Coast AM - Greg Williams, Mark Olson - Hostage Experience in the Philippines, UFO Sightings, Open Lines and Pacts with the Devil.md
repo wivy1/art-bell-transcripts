@@ -2886,7 +2886,7 @@ How old were you? Wait a minute! How old were you when you made your deal?
 The first time that they came out, I was under the age of 12.
 
 [02:52:08] Art Bell:  
-Under the age of twelve-that's a little early. Maybe even not legally old enough to.
+Under the age of 12-that's a little early. Maybe even not legally old enough to.
 
 [02:52:15] Caller 19:  
 Not man's law, sir. God's law. At the age of 12, the agreements that you make between God and or the devil gives you a trend.

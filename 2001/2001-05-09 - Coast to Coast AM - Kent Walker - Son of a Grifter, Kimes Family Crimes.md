@@ -1685,7 +1685,7 @@ Yes.
 The looks you talked about that she had earlier fade as they do with all of us.
 
 [02:01:21] Kent Walker:  
-Right. Although I will say, at sixty, she didn't look sixty. She looked. She looked. She was a sexy 60-year-old.
+Right. Although I will say, at 60, she didn't look 60. She looked. She looked. She was a sexy 60-year-old.
 
 [02:01:27] Art Bell:  
 I understand.
