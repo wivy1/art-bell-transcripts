@@ -1991,7 +1991,7 @@ Maybe maybe
 We certainly need to look at it and find out what's going on and if we are at fault. If it's a natural process, then it'll right itself. But if we're at fault, if we're causative, then we need to correct ourselves
 
 [02:22:17] Art Bell:  
-Before we're corrected.
+Mm-hmm. Before we're corrected.
 
 [02:22:19] Edgar Mitchell:  
 Before we're corrected.
@@ -2006,34 +2006,58 @@ Good morning, Art.
 Good morning.
 
 [02:22:25] Caller 14:  
-Morning, Doctor Mitchell. Good Morning. Are you there?
+Morning, Doctor Mitchell.
+
+[02:22:26] Edgar Mitchell:  
+Good morning.
+
+[02:22:27] Caller 14:  
+How you doing?
 
 [02:22:28] Art Bell:  
 Where are you, sir?
 
 [02:22:29] Caller 14:  
-Gardenia, California.
+Gardena, California.
 
 [02:22:30] Art Bell:  
-14\.
+All right.
 
 [02:22:31] Caller 14:  
-All right. Yeah. I'm sorry. I missed out on quite a bit. I was up on arts, WW, thing with over 800.
+Yeah. I'm sorry. I missed out on quite a bit. I was up on Art's WW thing with over 800.
 
 [02:22:40] Art Bell:  
 World Wide Web.
 
 [02:22:41] Caller 14:  
-Right. Yes, sir. And I'm sorry, but anyway, Doctor Mitchell, I'd like to ask you. And excuse me if you've already, you know, answered this question before. But the last time I heard from you, you were on with Richard Hoagland, and that you were discussing between the two of you the like the I guess you call it like the ether above the moon.
+Right.
+
+[02:22:42] Art Bell:  
+Yes, sir.
+
+[02:22:42] Caller 14:  
+Yeah. And I'm sorry, but anyway, Doctor Mitchell, I'd like to ask you. And excuse me if you've already, you know, answered this question before. But the last time I heard from you, you were on with Richard Hoagland, and that you were discussing between the two of you the like the I guess you call it like the ether above the moon.
 
 [02:23:11] Edgar Mitchell:  
-Yeah, we have touched on that, caller. The fact is, I have been continuing the look into what into Hoagland's claims, and I've looked at a large number of photos in the last several months. I don't spend a great deal of time at it, but I've come to nothing that supports his position. Although I am going to Houston in the next month or so, and I'm going to get to the lab and look at a lot more photographs, and then maybe I can have something definitive.
+Yeah, we have touched on that, caller. The fact is, I have been continuing the look into what into Hoagland's claims, and I've looked at a large number of photos in the last several months. I don't spend a great deal of time at it, but I've come to nothing that supports his position. Although I am going to Houston in the next month or so, and I'm going to get to the lab and look at a lot more photographs, and then maybe I can have something definitive to talk about.
 
 [02:23:39] Art Bell:  
-Yeah, and we'll get back together again at that time. Yeah. So east of the Rockies, you're on the air with Dr. Edgar Mitchell. Hello.
+Yeah, and we'll get back together again at that time.
+
+[02:23:42] Edgar Mitchell:  
+Yeah.
+
+[02:23:42] Art Bell:  
+So east of the Rockies, you're on the air with Dr. Edgar Mitchell. Hello.
 
 [02:23:46] Caller 15 (Cliff):  
-Good morning, Art. Good morning, Dr. Mitchell. Good morning. This is Cliff calling from Lake St. Louis, Missouri.
+Good morning, Art. Good morning, Dr. Mitchell.
+
+[02:23:48] Edgar Mitchell:  
+Good morning.
+
+[02:23:49] Caller 15 (Cliff):  
+This is Cliff calling from Lake St. Louis, Missouri.
 
 [02:23:51] Art Bell:  
 Yes, sir.

@@ -62,7 +62,13 @@ They were coming out of the bottom of the helicopters, probably at least, I'd sa
 But immediately after these helicopters stopped coming around, there were two green Huey helicopters, as the military would use. No serial numbers. I only saw them one time. They went over the mountain where these other two helicopters had been going. And two days after that, there were two jet fighters that flew through this valley. And there has been no activity since.
 
 [00:11:01] Linda Moulton Howe:  
-In that area, Art, where she has been seeing this combination of these strange light transformation activity from the rectangle to the triangle, and then followed by this military activity, is Eagles Peak area, which is directly east of Pyramid Lake, Nevada, and not too far south from the Alturas, California area and Rhye, Nevada, where I've reported this past year about many strange triangle-shaped and disc-shaped objects that have been sighted.
+In that area, Art, where she has been seeing this combination of these strange light transformation activity from the rectangle to the triangle, and then followed by this military activity, is in the Eagles Peak area, which is directly east of Pyramid Lake, Nevada, and not too far south from the Alturas, California area and Vya, Nevada,
+
+[00:11:26] Art Bell:  
+Hmm.
+
+[00:11:26] Linda Moulton Howe:  
+where I've reported this past year about many strange triangle-shaped and disc-shaped objects that have been sighted.
 
 [00:11:35] Art Bell:  
 Boy, Linda. It was my one great sighting. I started - I saw that triangle craft before I began hearing a lot of triangle reports, and now every other UFO report these days involves a triangle.

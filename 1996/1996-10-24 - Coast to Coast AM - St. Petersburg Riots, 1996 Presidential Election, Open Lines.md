@@ -2119,7 +2119,7 @@ But certain certainly, and there's a black lady out with a book where she could,
 Yeah, there is still racism. All right, thank you, Charlie. There is still racism. There is absolutely no question about it. But there are people on both sides of the political spectrum using that that horrible, mutilated, mutated human condition for their own political purposes, both from the right and from the left. Charlie, first-time caller line, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Hi.
 
 [01:53:10] Caller 32 (John):  
-How you doing, Eric?
+How you doing, Art?
 
 [01:53:11] Art Bell:  
 I'm doing all right.
@@ -2137,13 +2137,13 @@ And how you doing?
 All right.
 
 [01:53:15] Caller 32 (John):  
-I first I wanted to commend you on the show with the bishop or whatever the Catholic guy doing the exorcism.
+First I wanted to commend you on the show with the bishop or whatever the Catholic guy doing the exorcism.
 
 [01:53:23] Art Bell:  
 Catholic priest, yes.
 
 [01:53:25] Caller 32 (John):  
-Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn-
+Yeah, that was a great show. I thought of any guests you've had on in the- about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn-
 
 [01:53:42] Art Bell:  
 Ah, yes.

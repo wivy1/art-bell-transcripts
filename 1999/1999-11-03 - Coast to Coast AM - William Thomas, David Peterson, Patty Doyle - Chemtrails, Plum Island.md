@@ -1189,10 +1189,10 @@ Mr. Thomas.
 Yes.
 
 [01:52:44] Caller 6:  
-Do you remember the death of Art Bell a few weeks ago? And the man was crying and telling us about the disaster that was going to
+Do you remember the Best of Art Bell a few weeks ago? And the man was crying and telling us about the disaster that was going to happen?
 
 [01:52:53] William Thomas:  
-Happen. Please remind me of that.
+Please remind me of that.
 
 [01:52:55] Caller 6:  
 Okay.
@@ -1204,16 +1204,28 @@ Are you referring to the Area 51?
 Yes, he worked at Area 51.
 
 [01:52:58] Art Bell:  
-Right. Okay,
+Right.
 
 [01:53:00] Caller 6:  
-But he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mount Seventeen. That's M O U N D Seventeen, Hopart, Nevada, is an old naval munitions depot. Also, in Area 51, 4,787 people were executed there in 1966.
+Okay, but he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mound Seventeen. That's M O U N D Seventeen in Hawthorne, Nevada, is an old naval munitions depot.
+
+[01:53:28] Art Bell:  
+All right.
+
+[01:53:28] Caller 6:  
+Also, in Area 51, 4,787 people were executed there in 1966.
 
 [01:53:37] Art Bell:  
-Well, I'm not sure how that relates to what we're talking about. I appreciate your call, but that many people, it seems to me, would be missed. West of the Rockies, you're on the air with William Thomas.
+All right. Well, I'm not sure how that relates to what we're talking about. I appreciate your call, but that many people, it seems to me, would be missed. West of the Rockies, you're on the air with William Thomas.
 
 [01:53:48] Caller 7 (Dave):  
-Hello. Hello. Hi, this is Dave in Denver.
+Hello.
+
+[01:53:49] Art Bell:  
+Hello.
+
+[01:53:50] Caller 7 (Dave):  
+Hi, this is Dave in Denver.
 
 [01:53:51] Art Bell:  
 Hi, Dave.
