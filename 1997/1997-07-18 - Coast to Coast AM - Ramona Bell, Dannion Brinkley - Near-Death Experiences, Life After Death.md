@@ -2302,7 +2302,7 @@ Uh-huh.
 That's a personal place. I don't have to, you know, Art. I don't do this everywhere. But these are the people who's listening to this show are me, and you always give back. Maybe I can help us as we sit up at night and listen and grow and wonder by listening to AM Coast to Coast.
 
 [04:49:23] Art Bell:  
-All right, the deal is then there. It is $23. You send it to Dannion Brinkley. That's D A N N I O N, but I'm going to give it to you with different spelling. Dannion Brinkley, PO Box 1919, Aiken. That's A I K E N, South Carolina.
+All right, the deal is then there. It is $23. You send it to Dannion Brinkley. That's D A N N I O N, but I bet it gets to you with different spelling. Dannion Brinkley, PO Box 1919, Aiken. That's A I K E N, South Carolina.
 
 [04:49:48] Dannion Brinkley:  
 Absolutely.

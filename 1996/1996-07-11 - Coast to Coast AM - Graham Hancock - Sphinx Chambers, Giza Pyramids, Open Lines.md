@@ -1159,7 +1159,13 @@ Yes.
 Very good.
 
 [02:12:50] Caller 15:  
-Ah, art in the Bible it says, "In my father's house are many mansions. And if it weren't so, I would have told you." I think everything is set up by God Almighty. He probably has many people bigger than we are to move stones around or anything he wants done.
+Ah, Art, in the Bible it says, "In my father's house are many mansions."
+
+[02:12:57] Art Bell:  
+It does say.
+
+[02:12:57] Caller 15:  
+"And if it weren't- not so, I would have told you." I think everything is set up by God Almighty. He probably has many people bigger than we are to move stones around or anything he wants done.
 
 [02:13:10] Art Bell:  
 Yeah, that's a good guess.

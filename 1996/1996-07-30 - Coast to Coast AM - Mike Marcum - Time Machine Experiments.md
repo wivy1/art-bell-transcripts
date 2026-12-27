@@ -2393,13 +2393,13 @@ Yeah. It's a garage.
 All right. If you would give the audience a sense of the scale of what you have now built.
 
 [01:25:48] Mike Marcum:  
-Well, that's the electromagnets are circular. That's the.
+Well, let's see. The electromagnets are circular. Let's see.
 
 [01:25:53] Art Bell:  
 And there are how many of them?
 
 [01:25:55] Mike Marcum:  
-All well. There's twenty. There's seven circles. Each circle has twenty four in it.
+All- well, there's twenty- there's seven circles. Each circle has 24 in it.
 
 [01:25:59] Art Bell:  
 And each electromagnet is how big?
@@ -2408,10 +2408,10 @@ And each electromagnet is how big?
 Including the core and the coil, about 200 pounds.
 
 [01:26:05] Art Bell:  
-Good God. All right. And so there are several seven circles of these.
+Good God. All right. And so there are several- seven circles of these.
 
 [01:26:11] Mike Marcum:  
-Well, there's going to be. I haven't finished yet.
+Well, there's going to be. I haven't got it finished yet.
 
 [01:26:13] Art Bell:  
 Yeah. Right. But seven circles of 24 magnets each, and they will be rotating. And then there will be not exactly a Jacob's ladder, but a either a pole. You said,

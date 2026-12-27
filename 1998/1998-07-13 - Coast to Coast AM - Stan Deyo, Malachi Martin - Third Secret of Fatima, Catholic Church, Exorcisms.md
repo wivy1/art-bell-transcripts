@@ -71,7 +71,13 @@ The other way around, of course. That was the tradition. If you want to depart f
 So a sort of a big tent approach to religion.
 
 [00:08:28] Malachi Martin:  
-That's right. The new teaching, the new persuasion, although it's never been the official teaching of the church, it's just that it is a wave of opinion that has been adopted by a majority. Is that you have a right to be wrong in religious matters, and that is against the nature of the church. And then the chief one, the chiefest, if I could put it like that, difference is this: that originally, up to 1965, the Pope was considered to be the head of the Church, in the sense that he had absolute power, which he shared with nobody in religious matters, not in secular matters, but in religious matters.
+That's right. The new teaching, the new persuasion, although it's never been the official teaching of the church, it's just that it is a wave of opinion that has been adopted by a majority. Is that you have a right to be wrong in religious matters, and that is against the nature of the church. And then the chief one, the chiefest, if I could put it like that, difference is this: that originally, up to 1965, the Pope was considered to be the head of the Church, in the sense that he had absolute power, which he shared with nobody in religious matters.
+
+[00:09:10] Art Bell:  
+Mm-hmm.
+
+[00:09:11] Malachi Martin:  
+Not in secular matters, but in religious matters.
 
 [00:09:13] Art Bell:  
 Infallible in religious matters.

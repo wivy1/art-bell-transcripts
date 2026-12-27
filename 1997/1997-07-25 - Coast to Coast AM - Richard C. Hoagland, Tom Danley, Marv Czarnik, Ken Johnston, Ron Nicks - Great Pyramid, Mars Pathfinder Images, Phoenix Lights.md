@@ -454,7 +454,7 @@ The talk station, AM 1500 KSTP.
 [00:42:01] Art Bell (recording):  
 So you can listen. A personal 24-hour toll-free helpline and much more. I invite you to listen. In fact, I challenge some of you to listen to Dreamland Sunday nights at nine on AM 1500 KSTP.
 
-[00:42:17] Ross Mitchell (recording):  
+[00:42:21] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:43] Art Bell:  

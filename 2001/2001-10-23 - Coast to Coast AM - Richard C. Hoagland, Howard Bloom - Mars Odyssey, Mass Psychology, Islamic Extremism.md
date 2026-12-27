@@ -1669,13 +1669,31 @@ Spilling blood.
 I know.
 
 [02:29:12] Howard Bloom:  
-But there's something that I researched and wrote for Global Brain that I want to share with you, and it's basically the concept that we might not be able to do things instantly, we might not be able to do things in our lifetime, but if we work our asses off to make a contribution that moves us in the direction we want to go, that over the course of time, over the course of generations, many generations, we can make those dreams come true. Now, 800 years ago, I mean 800 BC, 2,800 years ago, Isaiah talked about turning swords into plowshares. The dream of peace has been with us for at least 2,800 years, almost 3,000 years,
+But there's something that I researched and wrote for Global Brain that I want to share with you, and it's basically the concept that we might not be able to do things instantly, we might not be able to do things in our lifetime, but if we work our asses off to make a contribution that moves us in the direction we want to go, that over the course of time, over the course of generations, many generations, we can make those dreams come true. Now, 800 years ago, I mean 800 BC, 2,800 years ago, Isaiah talked about turning swords into plowshares.
+
+[02:29:51] Art Bell:  
+Hmm.
+
+[02:29:52] Howard Bloom:  
+The dream of peace has been with us for at least 2,800 years, almost 3,000 years,
 
 [02:29:56] Art Bell:  
 Almost as long as war.
 
 [02:29:58] Howard Bloom:  
-Almost as long. Well, war we can trace back again 3.5 billion years. Yeah, even older. So we're stuck with that. But the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D.,
+Almost as long. Well, no, war we can trace back again 3.5 billion years.
+
+[02:30:02] Art Bell:  
+Yeah, even older.
+
+[02:30:03] Howard Bloom:  
+But- So we're stuck with that.
+
+[02:30:04] Art Bell:  
+That's right.
+
+[02:30:04] Howard Bloom:  
+But, but the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D.,
 
 [02:30:41] Art Bell:  
 A lot in fact, a lot of people crashed trying to prove it could be done.
