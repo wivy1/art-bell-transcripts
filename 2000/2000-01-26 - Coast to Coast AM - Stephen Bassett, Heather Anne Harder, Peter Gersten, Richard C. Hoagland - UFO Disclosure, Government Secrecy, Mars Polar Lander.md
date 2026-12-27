@@ -711,7 +711,7 @@ He was a real member of the intelligence establishment. He was an advisor to Pre
 All the time. Now, but but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones. Right.
 
 [01:21:08] Peter Gersten:  
-First of all, I think you need 19.5 questions. 19.5, no question about that. If you have that number, then you can be sure that there will be asked. Well, in about 11 days, knock on wood, I will be appearing in the U.S. District Court in Phoenix, Arizona, to argue CAUS's position against the Department of Defense's motion to dismiss the lawsuit involving those objects that you saw, art, triangles that fly in our skies.
+First of all, I think you need 19.5 questions. 19.5, no question about that. If you have that number, then you can be sure that there will be asked. Well, in about 11 days, knock on wood, I will be appearing in the U.S. District Court in Phoenix, Arizona, to argue CAUS's position against the Department of Defense's motion to dismiss the lawsuit involving those objects that you saw, Art, triangles that fly in our skies.
 
 [01:21:34] Peter Gersten:  
 Yeah. The issue will be whether the Department of Defense did a reasonable search, and hopefully, unlike the Army lawsuit that CAUS brought involving Colonel Corso that was dismissed a week before I was scheduled to argue the case. This case will not be dismissed, and I will be arguing.

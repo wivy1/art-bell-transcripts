@@ -1615,7 +1615,7 @@ By all means.
 But where are these things from? Are they like maybe some people survived in ancient you know from ancient all those past civilizations and some little bits of DNA were passed down somehow?
 
 [01:41:45] Brad Steiger:  
-Well, the extra nipple thing is quite apart from the other things we're discussing. I have heard one time or another from women who had one extra nipple, but the fact that you have two, two right beneath again, and you know, I will say as art did no comparison. But we know, of course, that map. There are other mammals who do have rows of nipples, and that's. I'm amazed that a doctor has never commented on it.
+Well, the extra nipple thing is quite apart from the other things we're discussing. I have heard one time or another from women who had one extra nipple, but the fact that you have two, two right beneath again, and you know, I will say as Art did no comparison. But we know, of course, that map. There are other mammals who do have rows of nipples, and that's. I'm amazed that a doctor has never commented on it.
 
 [01:42:17] Caller 3:  
 Maybe when I was little, I don't remember. But nothing lately. Right.

@@ -2456,7 +2456,7 @@ Yeah,
 More or less.
 
 [02:41:33] Clif High:  
-More or less to the right individuals, right? I mean, it's good for the universe. It always comes back, art. You know, I don't worry about that.
+More or less to the right individuals, right? I mean, it's good for the universe. It always comes back, Art. You know, I don't worry about that.
 
 [02:41:41] George Ure:  
 Well, we're not even selling anything. I mean, that to us, this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe some of the basic aerodynamics of.
