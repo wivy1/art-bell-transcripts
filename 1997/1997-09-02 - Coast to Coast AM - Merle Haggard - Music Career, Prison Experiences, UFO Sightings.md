@@ -473,7 +473,7 @@ I tell you, it's become a business now, and we're putting each other in jail for
 Yeah. Oh, man. You think the drug war ought to be ended, just ended? The jails the drug war ought to be ended? To end it.
 
 [00:49:45] Merle Haggard:  
-The jails. The jails are the product of a business that's happened, and there's more jails being built in America right now than ever has been. They're going to have a million five hundred thousand people in jail.
+The jails. The jails are the product of a business that's happened, and there's more jails being built in America right now than ever has been. They're going to have 1,500,000 people in jail.
 
 [00:49:57] Art Bell:  
 Yeah, that's what I've heard.

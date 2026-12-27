@@ -318,7 +318,7 @@ All right, toward that end, and I'm probably asking you to speculate or guess no
 Huh. But what do you think it might be?
 
 [00:32:47] Ray Crowe:  
-We've made a lot of approaches. We've done some analysis of population studies of gorillas and tried to compare them and things like that. And the supposedly the best guess right now is Dr. Krantz's, and I'll go along with that. That for every ten or a hundred bears, there's one Bigfoot, which would mean across the nation there's thousands of them, because these things occur in every state. We have reports from Florida and Pennsylvania, or a couple of the biggest report areas, and then out on the west coast, of course, Oregon and Washington and California. But there, you know, Texas, Arizona, New Mexico-you wouldn't expect them out in these dry areas.
+We've made a lot of approaches. We've done some analysis of population studies of gorillas and tried to compare them and things like that. And the supposedly the best guess right now is Dr. Krantz's, and I'll go along with that. That for every 10 or 100 bears, there's 1 Bigfoot, which would mean across the nation there's thousands of them, because these things occur in every state. We have reports from Florida and Pennsylvania, or a couple of the biggest report areas, and then out on the west coast, of course, Oregon and Washington and California. But there, you know, Texas, Arizona, New Mexico-you wouldn't expect them out in these dry areas.
 
 [00:33:30] Art Bell:  
 No, you wouldn't.

@@ -2063,7 +2063,7 @@ So as Mars aged and got colder and as its atmosphere evaporated, the Martians wo
 Mm-hmm. So what percentage of probability or possibility do you assign to that?
 
 [02:48:48] Michio Kaku:  
-Well, it's hard to say. I think if you were to get a hundred scientists, maybe like one or two would give this theory very serious thought. But you can't rule it out. You can't rule it out because all the signs are that Mars had an ocean the size of the United States.
+Well, it's hard to say. I think if you were to get 100 scientists, maybe like 1 or 2 would give this theory very serious thought. But you can't rule it out. You can't rule it out because all the signs are that Mars had an ocean the size of the United States.
 
 [02:49:05] Art Bell:  
 That's big.

@@ -1060,7 +1060,7 @@ Yeah, I would just like to ask you, yes, with reincarnation, how do you know how
 I didn't get. What was the first question?
 
 [02:39:24] Caller 4:  
-How many? How many souls? How do you know how many souls exist? Is there a unlimited? Is there an unlimited? Ten million souls.
+How many? How many souls? How do you know how many souls exist? Is there a unlimited? Is there an unlimited? 10 million souls.
 
 [02:39:32] Art Bell:  
 Yes. Is there an unlimited number of souls, Maurice?

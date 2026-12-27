@@ -2938,7 +2938,7 @@ I think you know that's always a good thing to bear in mind, and so you know I g
 Yeah, and everybody out there ought to consider you know something like this could happen to anybody.
 
 [01:54:28] Mel Waters:  
-Ten million people, or how many? How many are out there? They know about this.
+10 million people, or how many? How many are out there? They know about this.
 
 [01:54:33] Art Bell:  
 Mel, we're out of time. Stay in touch, my friend.

@@ -952,7 +952,7 @@ Actually, I do, but in several different places. Human to human in transit. I ca
 Name them.
 
 [01:48:03] Edward A. Dames:  
-South Korea, Yalta, the and Crimea, Indonesia is a big one. Let's see: South Korea, Indonesia, Cambodia, Thailand, Vietnam. These were these are where a total of 100 people have died. A hundred human cases alone. This thing, you have to think of a virus as a single organism with a brain. If you think, if those of your listeners are familiar with Rupert Sheldrake's idea of a morphogenetic field, these viruses are talking to each other. It's a multi pronged attack. They're want food, and the food is mammals. That's what they eat. They eat us and they eat birds. Okay, that's how they survive. And it's a very, very intelligent organism. It isn't just one microbe swimming around in some of these bloodstream eating cells. It's an entire organism, a holistic gestalt.
+South Korea, Yalta, the and Crimea, Indonesia is a big one. Let's see: South Korea, Indonesia, Cambodia, Thailand, Vietnam. These were these are where a total of 100 people have died. 100 human cases alone. This thing, you have to think of a virus as a single organism with a brain. If you think, if those of your listeners are familiar with Rupert Sheldrake's idea of a morphogenetic field, these viruses are talking to each other. It's a multi pronged attack. They're want food, and the food is mammals. That's what they eat. They eat us and they eat birds. Okay, that's how they survive. And it's a very, very intelligent organism. It isn't just one microbe swimming around in some of these bloodstream eating cells. It's an entire organism, a holistic gestalt.
 
 [01:49:09] Art Bell:  
 And do you see man coming up with a viable defense against this?

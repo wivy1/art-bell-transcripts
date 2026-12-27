@@ -61,7 +61,7 @@ Well, there is though it was a federal crime, and I suppose technically they mig
 I know, but if the crime bill establishes a death penalty for any foreign terrorists that come to America, the United States America, and kill Americans, then that would take precedence over what New York has.
 
 [00:21:19] Art Bell:  
-Well, that's true, and I too think it ought to be that way. Six people lost their lives, a thousand injured, property damage-you can't believe. Yes, I think it would be justified.
+Well, that's true, and I too think it ought to be that way. 6 people lost their lives, 1,000 injured, property damage-you can't believe. Yes, I think it would be justified.
 
 [00:21:30] Caller 1:  
 And they could be in prison for a while, and some of their buddies could hijack or skyjack a Boeing 747 in Europe and start shooting passengers until we release them.

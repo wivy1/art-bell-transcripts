@@ -859,7 +859,7 @@ Well, they're going to cut taxes, so everybody will work harder, and then they'l
 Not necessarily depends on how the money is used. Let's get down to basics here. Do you believe or do you not believe that a tax cut will produce more revenue for the government?
 
 [01:20:37] Caller 18:  
-No, it's absolute absurdity. It's called supply side theory, or whatever trickle down voodoo economics. And in fact, out of eighteen thousand economists who are members of the American Economic Association, only fourteen say that it's even a theory.
+No, it's absolute absurdity. It's called supply side theory, or whatever trickle down voodoo economics. And in fact, out of 18,000 economists who are members of the American Economic Association, only 14 say that it's even a theory.
 
 [01:20:53] Art Bell:  
 Uh-huh. Well, it is. It is a theory. I mean-
@@ -877,7 +877,7 @@ Trickle down? No, that's the biggest monstrous joke they've ever played on you.
 Actually, I'll go even farther than that. It's like a law of nature.
 
 [01:21:06] Caller 18:  
-Only fourteen professional economists say that that is true, and yet eighteen thousand-
+Only 14 professional economists say that that is true, and yet 18,000-
 
 [01:21:12] Art Bell:  
 Sir, sir-

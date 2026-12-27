@@ -145,7 +145,7 @@ All right, I have a question about time travel. You were talking about bringing 
 Okay, I had - to be fair, I had a guest who was talking about data being the first kind of time travel. Yes,
 
 [00:32:58] Caller 4 (Dell):  
-I agree. Let's assume we find a planet some 20 light-years out in space, and we use our time travel machine, and we're going to decide to send a hundred scientists there, and we're going to look at this planet and see and catalog everything that's there. Once we get there, we find there's a small tropical island, and it is just full of plants and animals.
+I agree. Let's assume we find a planet some 20 light-years out in space, and we use our time travel machine, and we're going to decide to send 100 scientists there, and we're going to look at this planet and see and catalog everything that's there. Once we get there, we find there's a small tropical island, and it is just full of plants and animals.
 
 [00:33:22] Art Bell:  
 Wait a minute, man! Are you talking about time travel, or it sounds like you're talking about space travel? There is a big difference.

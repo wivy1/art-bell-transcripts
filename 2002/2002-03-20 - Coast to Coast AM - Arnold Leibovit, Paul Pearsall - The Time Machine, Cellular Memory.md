@@ -323,7 +323,7 @@ And there's a lot, a lot of those.
 Would you be interested in what the theoretical physicists say would happen if you did that?
 
 [00:28:46] Arnold Leibovit:  
-Well, that's the conundrum because can you imagine if you had ten or a hundred or a thousand people popping around in time?
+Well, that's the conundrum because can you imagine if you had 10 or 100 or 1,000 people popping around in time?
 
 [00:28:58] Art Bell:  
 Yes. Well, you couldn't very well have that, I suppose, without utter chaos. But what they suggest, Arnold, is that if somebody went back and actually, for example, prevented 9/11 in one universe, 9/11 would still happen in another universe that had suddenly been created, and that's the way a universe is created. It is suggested by these physicists that that just suddenly another universe in which 9/11 doesn't happen is created, and then everything goes forward from there. So the two don't mix, and the paradox doesn't occur. That's the latest theory.

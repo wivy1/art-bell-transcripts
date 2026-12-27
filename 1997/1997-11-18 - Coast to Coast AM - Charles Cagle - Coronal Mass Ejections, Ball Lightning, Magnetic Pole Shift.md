@@ -377,7 +377,7 @@ Well, no, not always, but typically it's always produced by, you know the scenar
 Which occurs most frequently during a thunderstorm or around a thunderstorm.
 
 [00:30:17] Charles Cagle:  
-Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among seventeen, I think it was seventeen or eighteen thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, 100 yards away from a lightning strike. I mean, it happens certainly.
+Okay. Yeah, and they did actually a study at Oak Ridge National Laboratories among 17, I think it was 17 or 18 thousand workers that they had there a few years back, and they found that just a survey who had seen ball lightning and actually found out like 3% of the people had seen it, so it's not as uncommon as people might think. In fact, it's as common as being very near a lightning strike. In other words, typically people are not, you know, 100 yards away from a lightning strike. I mean, it happens certainly.
 
 [00:30:49] Art Bell:  
 Sure.

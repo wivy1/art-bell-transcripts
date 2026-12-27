@@ -1750,7 +1750,7 @@ Yeah, well, the war on drugs is-you know-don't get me going on that. It's just r
 I don't care-I'll get into anything. I don't-
 
 [01:46:45] Harvey Wasserman:  
-All right. Well, the three major recreational drugs we have in this country, which is alcohol, tobacco, and pot. Pot is by far the least lethal. You know, I have five children, and when they turn twenty-one and can make their own decisions on this, if they have to choose between the three of them, I'm telling them to smoke pot. I mean, tobacco kills a thousand people a day in this country. Alcohol kills fifty thousand a year, and there's never been a recorded dose of an over of a death from an overdose of a recorded case of a death from an overdose of marijuana.
+All right. Well, the three major recreational drugs we have in this country, which is alcohol, tobacco, and pot. Pot is by far the least lethal. You know, I have five children, and when they turn twenty-one and can make their own decisions on this, if they have to choose between the three of them, I'm telling them to smoke pot. I mean, tobacco kills 1,000 people a day in this country. Alcohol kills 50,000 a year, and there's never been a recorded dose of an over of a death from an overdose of a recorded case of a death from an overdose of marijuana.
 
 [01:47:17] Art Bell:  
 Yeah, I know.

@@ -860,7 +860,7 @@ Yeah, and the battery melting,
 And all of that stuff. They look. They said this was eight-millimeter film. Was it?
 
 [01:04:14] Stanton Friedman:  
-Well, I'm sure it wasn't. Look, it was totally a manufactured production. I guess a similar version had been around for some time. I have to ask, though. Okay, suppose somebody else had been on. Forget the community. That's a small percentage of the world. There were probably what three to five million viewers, anyway. I don't know what the ratings were, so I can't say. Would we all be better off if somebody less well equipped, if one of the phonies that are out there, for example, had been on the show instead, and as an expert said things that weren't true? And boy, that happens a lot, Art.
+Well, I'm sure it wasn't. Look, it was totally a manufactured production. I guess a similar version had been around for some time. I have to ask, though. Okay, suppose somebody else had been on. Forget the community. That's a small percentage of the world. There were probably what 3 to 5 million viewers, anyway. I don't know what the ratings were, so I can't say. Would we all be better off if somebody less well equipped, if one of the phonies that are out there, for example, had been on the show instead, and as an expert said things that weren't true? And boy, that happens a lot, Art.
 
 [01:04:53] Art Bell:  
 Yes, it does.

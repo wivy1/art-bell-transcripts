@@ -1414,7 +1414,7 @@ Raw materials.
 Raw materials, but water. I mean, already you have trade-offs between human use, industry, and agriculture. You can't use water for all three, and that is an enormous limit in the interior. China has bigger water problems than almost any country.
 
 [01:57:48] Art Bell:  
-As the population of the world increases, with all of these resources being restricted more and more, where is the break point? Six billion people now. Can we tolerate twelve?
+As the population of the world increases, with all of these resources being restricted more and more, where is the break point? 6 billion people now. Can we tolerate 12?
 
 [01:58:00] Eugene Linden:  
 I don't think so, and I don't think we'll even get there. Population growth is dropping around the world very rapidly. I mean, the industrial nations, it's actually negative population growth in many of them, and even in the third world, in developing countries, population rates are growing, dropping enormously. Part of that has to do with moving to cities. It's just a hell of a lot harder to have a lot of children if you live in an expensive small apartment in a city rather than out in the countryside. But part of that also has to do with the fact that it's hard to support a lot of kids, and they're not quite the insurance that they once were. The old equation was people get richer and then they have fewer kids.

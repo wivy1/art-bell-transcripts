@@ -840,7 +840,7 @@ Have you heard of Dr. Fritz from Brazil, the quantum psychic surgeon?
 I have. Yes, I have.
 
 [01:09:47] Simeon Hein:  
-Okay, he treats, you know, like a thousand people a day with psychic surgery. And I know someone that was very skeptical, Masao Maki, who, you know, is a Japanese author.
+Okay, he treats, you know, like 1,000 people a day with psychic surgery. And I know someone that was very skeptical, Masao Maki, who, you know, is a Japanese author.
 
 [01:09:57] Art Bell:  
 Yes.
