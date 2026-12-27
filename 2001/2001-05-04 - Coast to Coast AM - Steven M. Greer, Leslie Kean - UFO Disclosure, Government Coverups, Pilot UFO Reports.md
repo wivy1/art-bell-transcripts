@@ -785,25 +785,25 @@ Yes, sir.
 And I just wanted to say that, and I wanted to thank you for putting that on, and it was very interesting, and I'm sure it's going to be more interesting as they go on.
 
 [01:58:35] Art Bell:  
-I would suspect so, sir. All right, thank you.
+I would suspect so, sir.
+
+[01:58:37] Caller 4 (Doug):  
+Yeah.
+
+[01:58:37] Art Bell:  
+All right, thank you.
 
 [01:58:38] Caller 4 (Doug):  
 Thank you.
 
 [01:58:39] Art Bell:  
-Take care. West of the Rockies, you're on the air. Good morning.
-
-[01:58:42] Caller 4 (Doug):  
-Hello.
-
-[01:58:44] Art Bell:  
-Hello? Going once. Oh no, East of the Rockies. My fault. Sorry. Are you there?
+Take care. West of the Rockies, you're on the air. Good morning. Hello. Hello? Going once. Oh no, East of the Rockies. My fault. Sorry. Are you there?
 
 [01:58:49] Caller 4 (Doug):  
-That was still me.
+That was still me, yeah.
 
 [01:58:50] Art Bell:  
-Yeah. Oh, that's still you. West of the Rockies now, you're on the air, I think.
+Oh, that's still you. West of the Rockies now, you're on the air, I think.
 
 [01:58:56] Caller 5 (Tony):  
 Hello.

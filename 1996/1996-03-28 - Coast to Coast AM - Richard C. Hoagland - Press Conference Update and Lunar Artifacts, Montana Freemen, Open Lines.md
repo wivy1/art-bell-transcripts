@@ -1504,7 +1504,19 @@ Listen, yes, yes, it is legal maneuvering.
 Listen, I'm not defending what is being done as far as any bullying is concerned. I don't know, and I don't pretend to know, and that's my concern about a person with your very articulate ability and your position there on the communication line that you don't know either. You're getting hearsay.
 
 [01:46:58] Art Bell:  
-Oh, you're absolutely all right. Hold on. All right, it's just hearsay. Hold on. All right, hold on one moment. All right.
+Oh, you're absolutely- All right. Hold on.
+
+[01:47:01] Caller 11 (Richard):  
+Is that right? It's just hearsay.
+
+[01:47:01] Art Bell:  
+Hold on. All right, hold on-
+
+[01:47:03] Caller 11 (Richard):  
+Okay.
+
+[01:47:03] Art Bell:  
+One moment, all right?
 
 [01:47:04] Caller 11 (Richard):  
 Sure.
@@ -1513,16 +1525,16 @@ Sure.
 Here is somebody in Montana. Hello.
 
 [01:47:07] Caller 11 (Richard):  
-That still here?
+But that's still hearsay.
 
 [01:47:08] Art Bell:  
 No, no, no. Now, how do you know what it is, sir? You haven't heard it yet.
 
 [01:47:12] Caller 11 (Richard):  
-Okay. Okay.
+Okay. You're right.
 
 [01:47:12] Art Bell:  
-Hello there.
+Okay? Hello there.
 
 [01:47:14] Caller 12:  
 Yes.
@@ -1609,7 +1621,7 @@ Yeah, and you know, there's a lot of people they want to, and of course they've 
 All right, caller, did you hear that?
 
 [01:50:23] Caller 11 (Richard):  
-Sure, I did. What it leaves me with this, and again, I don't know these guys. I'm not trying to take their part. I am trying to take the part of common sense as far as evidence is concerned. Which of these incidents does your has your caller from Montana personally witnessed?
+Sure, I did. What it leaves me with this, and again, I don't know these guys. I'm not trying to take their part. I am trying to take the part of common sense as far as evidence is concerned. Which of these incidents has your caller from Montana personally witnessed?
 
 [01:50:40] Caller 12:  
 Well, I haven't personally witnessed any of them.
@@ -1618,16 +1630,22 @@ Well, I haven't personally witnessed any of them.
 So then it's all hearsay.
 
 [01:50:45] Caller 12:  
-Well, I would say it's more than hearsay.
+Well, I would say it's more than just hearsay.
 
-[01:50:47] Caller 11 (Richard):  
-Is that a definition of hearsay, Art?
+[01:50:46] Caller 11 (Richard):  
+Art, is that correct? Is that a definition of hearsay, Art?
 
 [01:50:49] Art Bell:  
-Yes. If he did not personally witness it, that's true.
+Yes. If he-
+
+[01:50:50] Caller 11 (Richard):  
+Inadmissible.
+
+[01:50:51] Art Bell:  
+If he did not personally witness it, that's true.
 
 [01:50:54] Caller 11 (Richard):  
-Inadmissible.
+It's inadmissible.
 
 [01:50:54] Art Bell:  
 But it is from the local area, as opposed to the national press. This is the local area. This is common knowledge, is it not, sir, in your part of Montana?

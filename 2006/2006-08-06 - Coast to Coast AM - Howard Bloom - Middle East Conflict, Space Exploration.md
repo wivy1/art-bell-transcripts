@@ -1309,13 +1309,16 @@ Have them get hold of Lisa Lyon, my producer, and have them scheduled to be on a
 I will.
 
 [02:04:55] Art Bell:  
-All right, east of the Rockies, you're on the air with Howard Bloom.
-
-[02:04:57] Caller 9 (Gary):  
-Hi.
+All right, east of the Rockies, you're on the air with Howard Bloom. Hi.
 
 [02:04:58] Caller 9 (Gary):  
-Hi, Art. It's Gary calling you from near St. Louis, Missouri. It's a pleasure to talk to you again after about four years.
+Hi, Art. It's Gary calling you from near St. Louis, Missouri. It's a pleasure to talk-
+
+[02:05:02] Art Bell:  
+Yes.
+
+[02:05:02] Caller 9 (Gary):  
+To you again after about four years.
 
 [02:05:04] Art Bell:  
 Wow.
@@ -1327,25 +1330,37 @@ Hi, Gary.
 How you doing, Mr. Bloom? It's a pleasure to talk to you, too. I've been listening to you for several years with Mr. Bell and Mr. Noory. My question for you is - and I'll try and see if I can listen to it off the air - on the air. You were talking in the first hour about the -
 
 [02:05:20] Howard Bloom:  
-Can I just give you a news bulletin?
+Wait, can I just give you a news bulletin?
+
+[02:05:22] Caller 9 (Gary):  
+Sure.
 
 [02:05:22] Art Bell:  
-Sure, go ahead.
+Yeah, go ahead.
 
 [02:05:23] Howard Bloom:  
-The I told you I was looking out over the airport in Washington D.C.
+I told you I was looking out over the airport in Washington D.C.
 
 [02:05:28] Art Bell:  
 Yes, sir.
 
 [02:05:28] Howard Bloom:  
-The airport lights, the entire thing, have just disappeared. Now it could be. Oh no! No, sorry, sorry. The railing got in the way.
+The airport lights, the entire thing, have just disappeared. Now it could be-
+
+[02:05:34] Art Bell:  
+My God.
+
+[02:05:34] Howard Bloom:  
+Oh no! No, no, sorry, sorry. The railing got in the way. All right.
 
 [02:05:39] Art Bell:  
-All right. Okay.
+Okay.
 
-[02:05:40] Caller 9 (Gary):  
-So much for. I'm glad I'm not in Washington right now.
+[02:05:40] Howard Bloom:  
+So much for-
+
+[02:05:41] Caller 9 (Gary):  
+Well, I'm glad I'm not in Washington right now.
 
 [02:05:43] Art Bell:  
 Yeah. So okay, back to you, Gary.
