@@ -1985,7 +1985,7 @@ Do they kill it right away, or they play with it for a little while?
 So we're doing to Saddam what a cat does?
 
 [02:26:07] Caller 21:  
-We're just having a little fun with him. We need an excuse to, you know, we just keep him on the back burner when when some when some powerful political leader needs an out or needs a little diversion. Look what happened last Thursday when it was Clinton's shiny moment to accept the nomination for the presidency.
+We're just having a little fun with him. We need an excuse to, you know, we just keep him on the back burner when some powerful political leader needs an out or needs a little diversion. Look what happened last Thursday when it was Clinton's shiny moment to accept the nomination for the presidency.
 
 [02:26:22] Art Bell:  
 Sometimes, sometimes, sir, when a cat bites mouse, it gets terrible disease and dies too.

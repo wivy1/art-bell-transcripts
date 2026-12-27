@@ -794,7 +794,7 @@ Now we'll all hear from the attorney general tomorrow. I want to say again that 
 Right.
 
 [01:00:04] Steven Schiff:  
-In other words, what I think is starting to come out of the hearings is that the FBI discounted the possibility that David Koresh would come out by himself. They regarded that as as a as a deception.
+In other words, what I think is starting to come out of the hearings is that the FBI discounted the possibility that David Koresh would come out by himself. They regarded that as a deception.
 
 [01:00:19] Art Bell:  
 Against. I understand all advice of people who knew about cults.

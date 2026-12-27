@@ -819,7 +819,7 @@ And it's all broken out,
 And it's everywhere. And
 
 [01:38:15] Art Bell:  
-All right, but still, Doctor, I can't believe they'd stop it. Look, our CIA, bless their hearts, they've got the morals of an alley cat. And if if they if they could get information about what's going on in Russia or China or wherever, I'm just absolutely certain they've still got a program going on. Maybe not the military one that that you know accounts for your beginnings,
+All right, but still, Doctor, I can't believe they'd stop it. Look, our CIA, bless their hearts, they've got the morals of an alley cat. And if they could get information about what's going on in Russia or China or wherever, I'm just absolutely certain they've still got a program going on. Maybe not the military one that that you know accounts for your beginnings,
 
 [01:38:39] Courtney Brown:  
 But there is no training program going on. I know that. the only there is no training program going on right now within the military. Really, they're trying to distance themselves from what has occurred. As the former now retired remote viewers, are a number of them, not all of them. There were, you know, 19 people that were trained by Ingo Swann, the original military group, and there, you know, the military right now is trying to backpedal as fast as it can from some of the people that were in the unit that are now coming out publicly talking about it. Basically, we're talking about breaking security oaths. We're talking about coming out publicly, writing books, trying to make movies, things like that, on something that was one of the most highly classified projects ever.

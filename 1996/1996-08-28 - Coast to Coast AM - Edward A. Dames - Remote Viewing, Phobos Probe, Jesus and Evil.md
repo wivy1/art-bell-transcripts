@@ -1310,7 +1310,7 @@ It cannot. Remote viewing is a passive act, just like pulling a book off a libra
 There is no way you can cause any physical manifestation. You can't cause me to have a heart attack, an aneurysm.
 
 [01:49:02] Edward A. Dames:  
-No, this is an entirely passive act. What you're talking about is psychokinesis, telekinesis, and other things that we cover in our in our our first couple of days of lectures in class, and have nothing to do with technical remote viewing.
+No, this is an entirely passive act. What you're talking about is psychokinesis, telekinesis, and other things that we cover in our first couple of days of lectures in class, and have nothing to do with technical remote viewing.
 
 [01:49:14] Art Bell:  
 All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell us? Anything?

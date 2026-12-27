@@ -553,7 +553,7 @@ No, just head wounds. In the report, it was said that they died of head wounds.
 Head wounds. Again, that's a lot of relatives who are going to be requiring explanations and that sort of thing. How was it all explained?
 
 [00:52:53] John Lear:  
-Well, now remember, this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
+Well, now remember, this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
 
 [00:53:21] Art Bell:  
 So the people, the people who do these things are screened specially for this kind of work, which includes not-

@@ -1159,7 +1159,7 @@ Good morning, Art. Good to hear you and Dr. Man. I hope I don't sound argumentat
 Hold, hold, hold, hold, hold! Caller. He didn't say that. I'm the one.
 
 [02:31:56] Caller 12 (John):  
-Okay. Well, let me just ask this, Art. If if the if the universe is a result of a big bang, what caused the big bang? There's no such thing, Art, and I believe that you know it as an uncaused cause. So, if it is a result of an explosion, what was the cause?
+Okay. Well, let me just ask this, Art. If the universe is a result of a big bang, what caused the big bang? There's no such thing, Art, and I believe that you know it as an uncaused cause. So, if it is a result of an explosion, what was the cause?
 
 [02:32:16] Art Bell:  
 Okay, that's the one question I think Dr. Carroll's already said he can't answer. Is that correct?

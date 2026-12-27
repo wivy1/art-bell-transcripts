@@ -814,7 +814,7 @@ Great. Great.
 It's not worth it to skin them.
 
 [00:53:54] Art Bell:  
-Yeah, and when when you when you give people information like you're giving it to us this morning, what kind of reaction do you usually get
+Yeah, and when you give people information like you're giving it to us this morning, what kind of reaction do you usually get
 
 [00:54:03] Ann N. Martin:  
 Absolutely shocked? A lot of people cry. A lot of people think of the pets they've had that have gone. Is this what has happened to them? It's well, that's what I say. It's horrifying, you know. When you think, I was sick when I found out what was going on, and I couldn't understand. Well, I guess nobody's bothered though. Why hasn't someone looked into this before?

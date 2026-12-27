@@ -107,7 +107,7 @@ Real good. I'm thinking about your thoughts on the quickening.
 Yes.
 
 [00:24:37] Caller 2 (Gib):  
-I'm trying to figure out what might be a common denominator and where it could be heading, especially with things like Bosnia and whatnot. Wondering if if the if the connection is moving towards a one-world government, and what your thoughts are on a one-world government.
+I'm trying to figure out what might be a common denominator and where it could be heading, especially with things like Bosnia and whatnot. Wondering if the connection is moving towards a one-world government, and what your thoughts are on a one-world government.
 
 [00:24:59] Art Bell:  
 Well, as long as I'm part of the power structure, it would be all right.
