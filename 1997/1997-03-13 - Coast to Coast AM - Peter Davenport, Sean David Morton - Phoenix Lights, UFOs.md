@@ -1491,81 +1491,99 @@ What you know, who you know. But
 It is. It's all you know. The Hollywood's all about relationships and perceptions. And so here it's going to be all about you know this new paradigm that's coming into view is going to be about literally very much the U.S. going back to almost like a tribal system where it's a you know large groups of people then are interacting very much like the American Indians did.
 
 [02:55:35] Art Bell:  
-All right, east of the Rockies, you're on the air with Sean David Morton.
+All right, east of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[02:55:38] Art Bell:  
-Hi.
-
-[02:55:39] Caller 6:  
-Yeah. Hi, Arch.
+[02:55:39] Caller 6 (Paul):  
+Yeah. Hi, Art. I'm-
 
 [02:55:41] Art Bell:  
 Where are you, sir?
 
-[02:55:44] Caller 6:  
-I'm calling from Valparaiso, Indiana.
-
-[02:55:46] Caller 7 (Paul):  
-This is Paul from Green Bay.
+[02:55:42] Caller 6 (Paul):  
+I'm calling from Valparaiso, Indiana. This is Paul from Green Bay.
 
 [02:55:47] Art Bell:  
 Yes, Paul.
 
-[02:55:47] Caller 7 (Paul):  
-Yeah. Hi. Super show, by the way. The early hours of March 1st in Southern California near Palm Springs, I had a very deeply religious experience, and it's the second time I've had such an experience. I wanted to ask your guest, and he mentioned that certain individuals could prevent earthquakes through Prayer and that type of thing. Yeah. I want to ask them if it's possible that they could go the other way that certain individuals through religious experience could actually cause some type of manifestation, i.e. weather.
+[02:55:47] Sean David Morton:  
+Hey, Paul.
+
+[02:55:48] Caller 6 (Paul):  
+Yeah. Hi. Super show, by the way. The early hours of March 1st in Southern California near Palm Springs, I had a very deeply religious experience, and it's the second time I've had such an experience. I wanted to ask your guest, since he mentioned that certain individuals could prevent earthquakes
+
+[02:56:15] Art Bell:  
+Yes.
+
+[02:56:15] Caller 6 (Paul):  
+Through prayer and that type of thing.
+
+[02:56:17] Sean David Morton:  
+Yeah.
+
+[02:56:17] Caller 6 (Paul):  
+I wanted to ask them if it's possible that they could go the other way that certain individuals through religious experience could actually cause some type of manifestation, i.e. weather.
 
 [02:56:30] Art Bell:  
 Oh. Oh. I would imagine I could answer that if if if individuals are able to cause a tragedy, then no doubt they can prevent it or go the other way. Isn't that true?
 
 [02:56:42] Sean David Morton:  
-Indeed. Yeah. I completely agree. Okay.
+Indeed. Yeah. I completely agree.
 
-[02:56:46] Art Bell:  
-Good. Easily answered. West of the Rockies, you're on the air with Sean David Morton. Hi.
+[02:56:44] Art Bell:  
+So- Okay, good. Easily answered. West of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[02:56:50] Caller 8 (Eric):  
+[02:56:50] Caller 7 (Eric):  
 Hi. This is Eric in Seattle.
 
 [02:56:52] Art Bell:  
 Hi, Eric.
 
-[02:56:52] Caller 8 (Eric):  
-Hey,
-
 [02:56:53] Sean David Morton:  
-Eric. I'm going to be in Seattle.
+Hey, Eric. I'm going to be in Seattle.
 
-[02:56:55] Caller 8 (Eric):  
+[02:56:55] Caller 7 (Eric):  
 Oh, great.
 
 [02:56:55] Sean David Morton:  
-I'm going to be up there at the- I'm going to be up there next weekend at the Whole Life Expo, 21st, 22nd, 23rd.
+I'm going to be up there at the-
 
-[02:57:01] Caller 8 (Eric):  
+[02:56:56] Caller 7 (Eric):  
+Looking forward to you.
+
+[02:56:57] Sean David Morton:  
+I'm going to be up there next weekend at the Whole Life Expo, 21st, 22nd, 23rd.
+
+[02:57:01] Caller 7 (Eric):  
 Where at?
 
 [02:57:02] Sean David Morton:  
 At the convention center right by the Space Needle.
 
-[02:57:05] Caller 8 (Eric):  
+[02:57:05] Caller 7 (Eric):  
 Ah.
 
 [02:57:06] Sean David Morton:  
 So.
 
-[02:57:06] Caller 8 (Eric):  
-All right. Two questions.
+[02:57:06] Caller 7 (Eric):  
+Well, I have two questions for you.
 
 [02:57:07] Sean David Morton:  
 I expect you to be there.
 
-[02:57:09] Caller 8 (Eric):  
-Oh. I'll try to make it. Thanks. If I don't have to work. Okay, I have two questions for you. As we know, as you know, Seattle sits pretty close to what's been called the most dangerous volcano in the world, Mount Rainier.
+[02:57:09] Caller 7 (Eric):  
+Oh. I'll try to make it. Thanks. If I don't have to work. Okay, I have
+
+[02:57:14] Art Bell:  
+All right.
+
+[02:57:15] Caller 7 (Eric):  
+Two questions for you. As we know, as you know, Seattle sits pretty close to what's been called the most dangerous volcano in the world, Mount Rainier.
 
 [02:57:23] Sean David Morton:  
 Mount Rainier, yes.
 
-[02:57:24] Caller 8 (Eric):  
+[02:57:24] Caller 7 (Eric):  
 And there's lots of seismologists and geologists that they predict that it's about due to erupt at any time. What do you see about that?
 
 [02:57:32] Sean David Morton:  
@@ -1578,55 +1596,61 @@ Of all the prophecy envisions that you have had, Sean, what would you say is the
 The the New Madrid Fault and the destruction of New York City, the the major like an atomic blast over New York City, some sort of chemical weapon sometime around 2002 that was Washington D.C. or actually what's left of Washington D.C. by that time. A lot of it had to do with the plague as well. I mean, that was just something that couldn't be escaped. It was just everywhere.
 
 [02:59:29] Art Bell:  
-That'll do, Sean.
+That'll do, Sean. That'll do.
 
 [02:59:30] Sean David Morton:  
 I mean, it gets pretty dark.
 
 [02:59:31] Art Bell:  
-Yeah, that'll do. East of the Rockies, you're on the air with Sean David Morton.
+Yeah, that'll do. East of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[02:59:36] Caller 9 (Will):  
+[02:59:36] Caller 8 (Will):  
 Hi, Will KSTP Saint Paul, Minnesota.
 
 [02:59:39] Art Bell:  
 Got a question, Will?
 
-[02:59:41] Caller 9 (Will):  
-How's it going, Ed? Fooling being done of we the people by some of your guests are Tish Tish.
+[02:59:39] Sean David Morton:  
+Hey, Will. How's it going, eh?
+
+[02:59:41] Caller 8 (Will):  
+Fooling being done of we the people by some of your guests, Art. Tish Tish.
 
 [02:59:48] Art Bell:  
-Well, I don't know what that's supposed to mean, Will. Tish Tish, we're not making any sense. West of the Rockies, you're on the air with Sean David Morton.
+Well, I don't know what that's supposed to mean, Will. Tish Tish for not making any sense. West of the Rockies, you're on the air with Sean David Morton. Hello.
 
-[02:59:55] Caller 10 (Magic Christian):  
-Hello, King Arthur.
+[02:59:55] Caller 9 (Magic Christian):  
+King Arthur.
 
 [02:59:56] Art Bell:  
 Yes.
 
-[02:59:56] Caller 10 (Magic Christian):  
+[02:59:56] Caller 9 (Magic Christian):  
 Mitch, the Magic Christian.
 
 [02:59:58] Art Bell:  
 How you doing?
 
-[02:59:58] Caller 10 (Magic Christian):  
-Calling you from beautiful Ventura by the Sea, California. Yes.
+[02:59:58] Caller 9 (Magic Christian):  
+Calling you from beautiful Ventura by the Sea, California.
+
+[03:00:01] Art Bell:  
+Yes, sir. Yes.
 
 [03:00:01] Sean David Morton:  
-Hey, how's it going up there?
+Hey, how's it going up there? We're neighbors.
 
-[03:00:02] Caller 10 (Magic Christian):  
-We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the ruling center of the world as far as a capital.
+[03:00:03] Caller 9 (Magic Christian):  
+Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the ruling center of the world as far as a capital.
 
 [03:00:10] Sean David Morton:  
+Well, I-
+
+[03:00:10] Art Bell:  
 Why?
 
-[03:00:11] Caller 10 (Magic Christian):  
-Believe me, I don't think it's the fun capital of the world either.
-
-[03:00:13] Sean David Morton:  
-I mean, but you know, I just what I see is being a major capital.
+[03:00:11] Sean David Morton:  
+Believe me, I don't think it's the fun capital of the world either. I mean, but, you know, I- it's just what I see as being a major capital.
 
 [03:00:18] Art Bell:  
 I think Omaha couldn't do any worse than D.C. is now.
@@ -1635,66 +1659,90 @@ I think Omaha couldn't do any worse than D.C. is now.
 Well, I think the people in Omaha are nice, but it just it has to do with something changing as far as the monetary system goes. Whereas the central monetary structure is now based on New York and the interest banking structure. That when that goes, Omaha becomes the center of a commodity based system.
 
 [03:00:39] Art Bell:  
-Caller, what's your problem with Omaha? Well,
+Caller, what's your problem with Omaha?
 
-[03:00:41] Caller 10 (Magic Christian):  
-What about all those prophecies in my King James Bible that say that His is going to rule and reign for 1,000 years from Jerusalem?
+[03:00:41] Caller 9 (Magic Christian):  
+Well, what about all those prophecies in my King James Bible that say that His Christ is going to rule and reign for 1,000 years from Jerusalem?
 
 [03:00:48] Sean David Morton:  
 Well, what if I told you that the United States is the new Jerusalem? And what if I also told you that Omaha was the center of a of four or five states that are actually called New Jerusalem?
 
-[03:00:57] Caller 10 (Magic Christian):  
+[03:00:57] Caller 9 (Magic Christian):  
 Well, then I'd have to think about that. Well,
 
 [03:01:00] Sean David Morton:  
-Take advantage, because that's what I see. I see two holy lands. I see the old holy land, but there was a second holy land that was actually promised in the wilderness, and the second holy land would be bordered to the south by a great river, to the east and west by shining seas, and its northern border would be the top of the world. Well,
+Take advantage, because that's what I see. I see two holy lands. I see the old holy land, but there was a second holy land that was actually promised in the wilderness, and the second holy land would be bordered to the south by a great river, to the east and west by shining seas, and its northern border would be the top of the world. Well-
 
-[03:01:16] Caller 10 (Magic Christian):  
-Does this have to do also with the fulfillment of the fifteen hundred mile square new new city of Jerusalem?
+[03:01:16] Caller 9 (Magic Christian):  
+Well, does this have to do also with the fulfillment of the fifteen hundred mile square new new city of Jerusalem?
 
 [03:01:23] Sean David Morton:  
 That actually, if you actually read Revelations, the actual descending of the foursquare city of Jerusalem doesn't really happen until after the 1,000 years of the millennium.
 
-[03:01:32] Caller 10 (Magic Christian):  
+[03:01:32] Caller 9 (Magic Christian):  
 I also believe that that's a pyramidal structure because it doesn't say it's cubic.
 
 [03:01:36] Sean David Morton:  
-You're absolutely right. It's a gigantic mothership of a pyramid of some kind, and that happens according to the Great Pyramid prophecies. That doesn't happen until the year. Geez. two thousand nine hundred eighty nine.
+You're absolutely right. It's a-
+
+[03:01:37] Art Bell:  
+All right.
+
+[03:01:37] Sean David Morton:  
+It's a gigantic mothership of a pyramid of some kind, and that happens according to the Great Pyramid prophecies. That doesn't happen until the year. Geez. two thousand nine hundred eighty nine.
 
 [03:01:50] Art Bell:  
 All right, not a lot of time left. First-time caller line, you're on the air with Sean David Morton. Hi.
 
-[03:01:57] Caller 11:  
-Hey, Art. Hello.
+[03:01:55] Caller 10:  
+Hey, Art.
+
+[03:01:56] Art Bell:  
+Hello.
+
+[03:01:57] Caller 10:  
+How's things going?
 
 [03:01:58] Art Bell:  
-How's things going? What can we do for you, dear?
+What can we do for you, dear?
 
-[03:02:02] Caller 11:  
+[03:02:02] Caller 10:  
 I just wanted to say hi.
 
 [03:02:03] Art Bell:  
-Okay, hi. Hi. Bye. I guess I guess some people just can't resist wild card line. Just can't resist to say hello. That's right, wild card line. You're on the air with Sean David Morton. Hi.
+Okay, hi.
 
-[03:02:14] Caller 12 (Jerry):  
+[03:02:04] Sean David Morton:  
+Hi.
+
+[03:02:06] Art Bell:  
+Bye. I guess I guess some people just can't resist. Wild card line.
+
+[03:02:10] Sean David Morton:  
+Just can't resist to say hello.
+
+[03:02:11] Art Bell:  
+That's right, wild card line. You're on the air with Sean David Morton. Hi.
+
+[03:02:14] Caller 11 (Jerry):  
 Hi. This is Jerry in L.A.
 
 [03:02:16] Art Bell:  
 Yes, Jerry.
 
-[03:02:17] Caller 12 (Jerry):  
+[03:02:17] Caller 11 (Jerry):  
 Hey, you know, the Hale-Bopp comet has been estimated to be last time around 4,200 years ago.
 
 [03:02:27] Art Bell:  
 Yep.
 
-[03:02:27] Caller 12 (Jerry):  
+[03:02:27] Caller 11 (Jerry):  
 Uh, you were talking about the pyramid. You know, in the pyramid, you know, the descending passage, there's a scored line that points to Alcyone, and it's and it's the date is 2141. I think that's pretty close. That's only 62 years off, uh, the, uh, 4,200, uh-
 
 [03:02:47] Art Bell:  
 Yep.
 
-[03:02:48] Caller 12 (Jerry):  
+[03:02:48] Caller 11 (Jerry):  
 So, uh, would you have a comment on that?
 
 [03:02:53] Sean David Morton:  
@@ -1719,24 +1767,21 @@ Alan Hale. Alan Hale, the co-discoverer of the comet.
 Oh, okay. I thought you were talking about the skipper on Gilligan's Island.
 
 [03:03:19] Art Bell:  
-No, no, no. First-time caller line. You're on the air with Sean David Morton.
+No, no, no. First-time caller line. You're on the air with Sean David Morton. Hi.
 
-[03:03:23] Art Bell:  
-Hi.
-
-[03:03:24] Caller 13 (John):  
+[03:03:24] Caller 12 (John):  
 Hi, Art. This is John. I'm calling from El Cajon.
 
 [03:03:29] Art Bell:  
 Yes, John.
 
-[03:03:29] Caller 13 (John):  
+[03:03:29] Caller 12 (John):  
 Yeah, I was just calling to say that I wondered if Sean knew whether or not that if by having he was saying something earlier about the family coming closer together or something.
 
 [03:03:45] Art Bell:  
 Yes.
 
-[03:03:45] Caller 13 (John):  
+[03:03:45] Caller 12 (John):  
 If whether or not that that's some sort of significant sign as far as keeping yourself and your family, you know, from getting or being involved in something more serious down the road.
 
 [03:04:01] Art Bell:  
