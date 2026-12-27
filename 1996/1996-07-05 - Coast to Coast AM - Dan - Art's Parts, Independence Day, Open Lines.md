@@ -2148,13 +2148,13 @@ And my uncle, or my father, I'm sorry, was a pilot in the Air Force.
 Uh huh.
 
 [02:15:37] Caller 27:  
-Flew all over. Flew C5s out of Vacaville, California.
+Flew all over. Flew C-5s out of Vacaville, California.
 
 [02:15:42] Art Bell:  
-Big old C5s, right?
+Big old C-5s, right?
 
 [02:15:43] Caller 27:  
-C5s. biggest plane in the world.
+C-5s. biggest plane in the world.
 
 [02:15:46] Art Bell:  
 Yeah, they're like flying warehouses.

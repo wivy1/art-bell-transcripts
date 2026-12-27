@@ -2785,7 +2785,7 @@ Yeah. So the story was this: is when I was about in 1964, I was 17, and a friend
 Correct.
 
 [02:26:06] Caller 70 (Dave):  
-Sitting off of Guam, full of antennas and all kind of array of stuff, you know. And the U2 flights, some U2 flights used to take off there from Andersen Air Force Base on the north end of the island.
+Sitting off of Guam, full of antennas and all kind of array of stuff, you know. And the U-2 flights, some U-2 flights used to take off there from Andersen Air Force Base on the north end of the island.
 
 [02:26:15] Art Bell:  
 I bet they did, yes.

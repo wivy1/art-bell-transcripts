@@ -105,7 +105,7 @@ Yes, indeed.
 Have you heard the latest hot air about UFOs from the CIA?
 
 [00:14:58] Art Bell:  
-Oh yeah, sure. The CIA has said that during the '50s and '60s, roughly half at least of the sightings were due to U2s and a black Blackbird aircraft. Yes, I've heard it.
+Oh yeah, sure. The CIA has said that during the '50s and '60s, roughly half at least of the sightings were due to U-2s and a black Blackbird aircraft. Yes, I've heard it.
 
 [00:15:12] Caller 1:  
 Yeah, I heard that and sort of chuckled.
@@ -2540,7 +2540,7 @@ You know,
 What could you say if we were to say to you, we doubt what you're saying, we don't believe you. What could you say that would help us believe you?
 
 [02:00:51] Caller 19:  
-Well, look at what the government has come out with over the few years, okay. CIA has admitted that they, yes, indeed, did plant stories about UFOs to cover the U2 spy planes and the SR-71.
+Well, look at what the government has come out with over the few years, okay. CIA has admitted that they, yes, indeed, did plant stories about UFOs to cover the U-2 spy planes and the SR-71.
 
 [02:01:04] Art Bell:  
 It's true.

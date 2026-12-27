@@ -431,7 +431,7 @@ Ah, electronic countermeasures.
 Well, they were designed to capture electronic signals, we were trying to map.
 
 [00:38:18] Art Bell:  
-Oh no, I understand. When I asked, I meant what type of aircraft? Do you know offhand? The actual type? I know. In later years, we flew U two s. And of course, Francis Gary Powers.
+Oh no, I understand. When I asked, I meant what type of aircraft? Do you know offhand? The actual type? I know. In later years, we flew U-2s. And of course, Francis Gary Powers.
 
 [00:38:31] John B. Alexander:  
 That was flying all the way over. These were probes along the borders.
