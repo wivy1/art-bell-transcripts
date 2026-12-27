@@ -395,10 +395,16 @@ Yes, Richard.
 Yes, and my prediction is that Dick Cheney will resign in the next four years.
 
 [00:28:40] Art Bell:  
-Okay, before the end of the Bush administration.
+Okay, before the end of the Bush administration, huh?
 
 [00:28:44] Caller 8 (Richard):  
-Yeah, that's what I meant. Uh huh. Sort of a, in essence, a G. Gordon Liddy type of fiasco.
+Yeah, that's what I meant. Uh huh.
+
+[00:28:47] Art Bell:  
+Okay.
+
+[00:28:48] Caller 8 (Richard):  
+Sort of a, in essence, a G. Gordon Liddy type of fiasco.
 
 [00:28:53] Art Bell:  
 Oh, you mean it's not a simple resignation? It's a resignation under extreme pressure.

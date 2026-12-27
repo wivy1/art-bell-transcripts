@@ -1223,7 +1223,13 @@ There you go. Thank you. And anyway, one of the things that they came up with is
 That's a good question.
 
 [02:38:38] Gordon-Michael Scallion:  
-Yeah, it's a great question. Many influences where you feel like there's a presence in the room. Oftentimes, that is not a possession. It's either someone who currently is alive. It's just their astral body visiting. Sometimes it can be other than that. But when people are going through these changes internally, it's not a- you know, we all look for the quick fix. You know, we want to- we have a virus in our computers, we want to get a patch and fix it. Yep. Well, consciousness and the personality is not always that quickly. You know, it took years and maybe lifetimes if we believe in reincarnation to get to a certain point. The greatest healing that I have seen is that when one person truly cares about another and truly stays the course with them, doesn't give up. The power that I have seen of a single individual working with other people is just unbelievable. I see it with a lot of healers, people who are working with Reiki and other healing modalities. You can just see their true care of service, of being in service, and it makes all the difference in the world.
+Yeah, it's a great question. Many influences where you feel like there's a presence in the room. Oftentimes, that is not a possession. It's either someone who currently is alive. It's just their astral body visiting. Sometimes it can be other than that. But when people are going through these changes internally, it's not a- you know, we all look for the quick fix. You know, we want to- we have a virus in our computers, we want to get a patch and fix it.
+
+[02:39:08] Art Bell:  
+Yep.
+
+[02:39:09] Gordon-Michael Scallion:  
+Well, consciousness and the personality is not always that quickly. You know, it took years and maybe lifetimes if we believe in reincarnation to get to a certain point. The greatest healing that I have seen is that when one person truly cares about another and truly stays the course with them, doesn't give up. The power that I have seen of a single individual working with other people is just unbelievable. I see it with a lot of healers, people who are working with Reiki and other healing modalities. You can just see their true care of service, of being in service, and it makes all the difference in the world.
 
 [02:39:51] Art Bell:  
 Trouble is, in today's world, we're not patient. Corporations aren't patient. People aren't patient with relationships. They walk away. It's easier to walk away. Too many take the easy path, and instead of staying with somebody and fighting, they are gone. They just, you know, they're on to the next thing or person or whatever.

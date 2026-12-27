@@ -74,13 +74,19 @@ Oh yeah, tell us about this big thing I see in the driveway.
 Big old 37-foot diesel pusher RV, and put all my goodies into it. You know, both satellite systems that will track while you're driving, and all kinds of electronic goodies are in it. And it's kind of a home away from home for me.
 
 [00:04:20] Keith Rowland:  
-Yep, I saw a lot of the goodies in there.
+Yep, I saw a lot of the goodies in there. Looks-
 
 [00:04:21] Art Bell:  
 Mr. Gadget, yeah.
 
 [00:04:23] Keith Rowland:  
-You got it. Uh-huh. Well, that's great. I also know you've been working on a radio station. You talked a little bit about it before you left the air. Been in the works for some time.
+Mm-hmm. You got it. Uh-huh. Well, that's great. I also know you've been working on a radio station. You talked a little bit about it before you left the air.
+
+[00:04:31] Art Bell:  
+Mm-hmm.
+
+[00:04:31] Keith Rowland:  
+Been in the works for some time. What's the update on-
 
 [00:04:33] Art Bell:  
 Well, we've been working on that for five years, actually five years, and we finally have the CP, which is a construction permit. We are applying to raise the tower higher than it is right now. That'll be resolved very shortly, and then we're going to put it on the air. It's 95.1 KNYE here in Pahrump, and it will be an all-talk station. And one of the things that my contract provides for is that I will receive Premiere product. That means Rush and Laura, and oh, I don't know, Mike Reagan, and that guy who does all those parodies of me, Phil Hendrie, Phil Hendrie, and of course my program. So we're going to bring talk radio to the Pahrump Valley.

@@ -899,13 +899,31 @@ It is. There's no way around it. And until you get yourself prepared for that me
 Sure, and I know they're prime targets. Look, I we don't have a lot of time, but I do want to ask you about this. What would you think we should do in Syria? God, it's so dangerous over there. It's getting worse by the minute, and that's frankly where all this is coming from. This caliphate is where all this stuff is coming from.
 
 [01:23:17] Caller 9 (John):  
-Well, it's coming from Syria, but understand that prior to Syria, you had other countries that can't stand America. Oh, sure. And our beliefs and everything else. So you already have tons of terrorists that are pocketed in this country that people don't know about. They're homegrown. They're in the country. They have American passports. Now you could go in and eliminate Syria. You could go in and take Bashar out and do what you have to do with this. But the problem you're going to have is Russia. Russia, you don't want to start World War III. That's another disaster you want to try to avoid. So it's a real, it's a chess game out there. It's a chess game in Syria because of the position that Russia's taken on things, China's taken on things. What do you actually do? Do you send the troops in? That might be an alternative to eliminate the Syrian problem, but you're still going to have all these people in this country that are already here.
+Well, it's coming from Syria, but understand that prior to Syria, you had other countries that can't stand America.
+
+[01:23:25] Art Bell:  
+Oh, sure.
+
+[01:23:25] Caller 9 (John):  
+And our beliefs and everything else. So you already have tons of terrorists that are pocketed in this country that people don't know about.
+
+[01:23:33] Art Bell:  
+Mm-hmm.
+
+[01:23:34] Caller 9 (John):  
+They're homegrown. They're in the country. They have American passports. Now you could go in and eliminate Syria. You could go in and take Bashar out and do what you have to do with this. But the problem you're going to have is Russia. Russia, you don't want to start World War III. That's another disaster you want to try to avoid. So it's a real, it's a chess game out there. It's a chess game in Syria because of the position that Russia's taken on things, China's taken on things. What do you actually do? Do you send the troops in? That might be an alternative to eliminate the Syrian problem, but you're still going to have all these people in this country that are already here.
 
 [01:24:10] Art Bell:  
 I think originally we were all in favor of taking out Assad, but you know, I wonder if we thought it through because we took out the leader there in Iraq, and that just didn't work out. Yeah, it didn't work out.
 
 [01:24:22] Caller 9 (John):  
-Backfired. That backfired. It wasn't a good thing.
+Yeah, that backfired.
+
+[01:24:23] Art Bell:  
+Yeah.
+
+[01:24:23] Caller 9 (John):  
+That backfired. It wasn't a good thing.
 
 [01:24:25] Art Bell:  
 So,
@@ -917,10 +935,40 @@ So you have to come to an agreement. They really should sit down with Putin, tal
 No.
 
 [01:24:39] Caller 9 (John):  
-You have to wait. That's the factor you really need to take a close look at. What could be done to protect American lives, to protect French lives? You know, you want to protect your citizens of your country. Now, do you close all immigration for a time? Because I'll be honest with you, there's really no way to completely vet a citizen from another country. That's right. If you don't have any records on them, there's no way to safely do it. I don't care how many people from the NSA or the CIA and everybody else you have investigating them, because now they're saying, well, we're going to do three years of vetting to get them in. Doesn't work that way. If you don't know their background, you're taking their word for stuff. So is that an answer to it? It's a tough. It's a tough spot. Yep. It's a really tough spot. And the only thing I could see logically to do seriously is prepare the people in this country now. In the meantime, if you get it sorted out and do what you have to do there, all right, that may knock some of it down, but you still have to worry about the fanatics that are already here. Because in my view, there's a fine line between religion and fanaticism.
+You have to wait. That's the factor you really need to take a close look at. What could be done to protect American lives, to protect French lives? You know, you want to protect your citizens of your country. Now, do you close all immigration for a time? Because I'll be honest with you, there's really no way to completely vet a citizen from another country.
+
+[01:25:02] Art Bell:  
+That's right.
+
+[01:25:02] Caller 9 (John):  
+If you don't have any records on them, there's no way to safely do it. I don't care how many people from the NSA or the CIA and everybody else you have investigating them, because now they're saying, well, we're going to do three years of vetting to get them in. Doesn't work that way. If you don't know their background, you're taking their word for stuff. So is that an answer to it? It's-
+
+[01:25:23] Art Bell:  
+I-
+
+[01:25:23] Caller 9 (John):  
+It's a tough. It's a tough spot.
+
+[01:25:25] Art Bell:  
+Yep.
+
+[01:25:25] Caller 9 (John):  
+It's a-
+
+[01:25:25] Art Bell:  
+I-
+
+[01:25:26] Caller 9 (John):  
+really tough spot.
+
+[01:25:26] Art Bell:  
+I-
+
+[01:25:27] Caller 9 (John):  
+And the only thing I could see logically to do seriously is prepare the people in this country now. In the meantime, if you get Assad out and do what you have to do there, all right, that may knock some of it down, but you still have to worry about the fanatics that are already here. Because in my view, there's a fine line between religion and fanaticism.
 
 [01:25:47] Art Bell:  
-Why is there?
+Boy, is there.
 
 [01:25:48] Caller 9 (John):  
 There's a very fine line, and believe me when I tell you could tell right away who's going to cross that line. It with me, it's a gut feeling after all the years of doing what I've done. But if you watch closely, you'll see who gets angry with religion. Religion's supposed to be a peaceful thing. It's not supposed to be a violent thing. The ones that get angry and have such hostility that they want to hurt people, those are the ones you have to look at.

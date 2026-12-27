@@ -1536,6 +1536,9 @@ Hi, Art. First-time caller, longtime listener. I just wanted to say two things. 
 [01:38:07] Art Bell:  
 Sure.
 
+[01:38:08] Caller 2:  
+Um, the other thing was-
+
 [01:38:09] Art Bell:  
 And he will come back. He will. We talked about that. He knew what he was facing tonight. I think you know he deserves a gold star for even facing off like this on this subject.
 
@@ -1543,7 +1546,13 @@ And he will come back. He will. We talked about that. He knew what he was facing
 Yes, sir. Yep. So the other thing was for Jon. I don't know if he's still on the line with us.
 
 [01:38:28] Art Bell:  
-No, I didn't think that would be fair.
+No, I didn't think that would-
+
+[01:38:30] Caller 2:  
+Okay.
+
+[01:38:30] Art Bell:  
+Be fair.
 
 [01:38:31] Caller 2:  
 Okay. Yeah. So the deal I would say for him, because he was wondering about airplanes traveling on the globe,

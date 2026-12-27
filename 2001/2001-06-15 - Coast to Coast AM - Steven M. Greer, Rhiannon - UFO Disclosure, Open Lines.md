@@ -3128,7 +3128,25 @@ And I listen to you from old St. Paul.
 It's a kick butt radio, isn't it?
 
 [03:29:08] Caller 36 (William):  
-Oh, it's terrific. Yep. I get you from St. Paul, Albuquerque, Denver. Williamsburg, L.A., San Diego, really all over the whole Western United States. How about that? Of course, I have to jump around once in a while because the atmosphere changes.
+Oh, it's terrific.
+
+[03:29:10] Art Bell:  
+Yep.
+
+[03:29:11] Caller 36 (William):  
+I get you from St. Paul, Albuquerque, Denver. Williamsburg, L.A., San Diego.
+
+[03:29:20] Art Bell:  
+Really? Really?
+
+[03:29:21] Caller 36 (William):  
+All over the whole Western United States.
+
+[03:29:23] Art Bell:  
+How about that?
+
+[03:29:24] Caller 36 (William):  
+Of course, I have to jump around once in a while because the atmosphere changes.
 
 [03:29:28] Art Bell:  
 Yes, it does. But we are indeed in the air everywhere, and if you've got a radio like that one, you'll hear us all over the place.

@@ -1832,13 +1832,19 @@ Mm-hmm.
 That's one access to the internet. Now, when you go in through, you know, a typical IP server in Germany, you're going to get. It's going to cost you a lot of money. But if you go in through AOL, I think it's quite reasonable.
 
 [02:34:17] Caller 18:  
-Mm-hmm. Mm-hmm. I might just try that.
+Mm-hmm.
+
+[02:34:18] Art Bell:  
+Mm-hmm.
+
+[02:34:19] Caller 18:  
+I might just try that.
 
 [02:34:20] Art Bell:  
 Okay.
 
 [02:34:21] Caller 18:  
-All right. Thanks a lot. Gotta go.
+All right. Thanks a lot. Got a great show.
 
 [02:34:23] Art Bell:  
 You take care. And when are you going to Germany?

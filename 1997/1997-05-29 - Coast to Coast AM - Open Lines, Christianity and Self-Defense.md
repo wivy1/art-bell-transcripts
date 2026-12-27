@@ -1608,13 +1608,19 @@ She said she'd come on anytime I ask her.
 Okay.
 
 [01:35:41] Art Bell:  
-And the cool thing, you know what's in what's really neat about interviewing people like Sarah? It's like interviewing Barry Goldwater and a few other people. They're older now. They don't give a, you know what, and they'll say whatever's on their mind. And those kind of people are really fun to interview.
+And the cool thing, you know what's in what's really neat about interviewing people like Sarah? It's like interviewing Barry Goldwater and a few other people. They're older now. They don't give a, you know what-
+
+[01:35:53] Caller 22 (Amanda):  
+Yes.
+
+[01:35:53] Art Bell:  
+And they'll say whatever's on their mind. And those kind of people are really fun to interview.
 
 [01:35:57] Caller 22 (Amanda):  
 Exactly. Yep. She was pretty opinionated, but you know-
 
 [01:36:01] Art Bell:  
-Sure.
+Oh yeah. Sure.
 
 [01:36:02] Caller 22 (Amanda):  
 It's great. It was just, it was a lot of fun getting to talk to her, and I only got to talk with her for a little bit, but it was amazing.

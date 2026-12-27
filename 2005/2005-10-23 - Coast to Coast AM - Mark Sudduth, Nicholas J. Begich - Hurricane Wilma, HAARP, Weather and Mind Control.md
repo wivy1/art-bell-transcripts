@@ -1419,13 +1419,25 @@ And I was as I was pulling in, I noticed why in the heck would they need all tho
 Towers? What do you mean, radio towers?
 
 [02:30:12] Caller 7 (Steve):  
-Radio towers. Uh-huh. Array, you know, of towers that look like there's going to be antennas mounted on.
+Radio towers.
+
+[02:30:13] Art Bell:  
+Uh-huh.
+
+[02:30:14] Caller 7 (Steve):  
+Uh-huh. Array, you know, of towers that look like there's going to be antennas mounted on.
 
 [02:30:18] Art Bell:  
 Oh, you mean similar to perhaps HAARP?
 
 [02:30:21] Caller 7 (Steve):  
-Exactly. Uh-huh. Exactly. And so I didn't think any more about it, and years went by, and years went by. Relocated back to Missouri, and I'm going out to Scott Air Force Base, which is on the Illinois side. And as I'm going through Mascoutah, Illinois, there towards the base, I look to my right, and what do I see? I see towers everywhere with an antenna array, and I'm thinking those are some strange antennas. Looks some are a little different. So I went onto the base and repaired the gear, and I was asking a gentleman, "What is that?" He says, "Oh, well, they're doing some scientific testing." Well, within three, four months, I was viewing television. I don't know what channel it was either. It was Discovery, or and there's a guy that comes on. He says, "Yeah, there's these arrays that they're building. What they're doing is they're going to punch holes in the ionosphere, so they can
+Exactly.
+
+[02:30:22] Art Bell:  
+Uh-huh.
+
+[02:30:23] Caller 7 (Steve):  
+Exactly. And so I didn't think any more about it, and years went by, and years went by. Relocated back to Missouri, and I'm going out to Scott Air Force Base, which is on the Illinois side. And as I'm going through Mascoutah, Illinois, there towards the base, I look to my right, and what do I see? I see towers everywhere with an antenna array, and I'm thinking those are some strange antennas. Looks some are a little different. So I went onto the base and repaired the gear, and I was asking a gentleman, "What is that?" He says, "Oh, well, they're doing some scientific testing." Well, within three, four months, I was viewing television. I don't know what channel it was either. It was Discovery, or and there's a guy that comes on. He says, "Yeah, there's these arrays that they're building. What they're doing is they're going to punch holes in the ionosphere, so they can
 
 [02:31:27] Art Bell:  
 No kidding

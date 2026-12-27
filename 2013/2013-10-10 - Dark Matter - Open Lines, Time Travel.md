@@ -1011,7 +1011,13 @@ I would not.
 You wouldn't do that?
 
 [01:09:40] Caller 19 (John):  
-I would not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
+I would not on a hot bet. Nope.
+
+[01:09:42] Art Bell:  
+Okay. All right.
+
+[01:09:42] Caller 19 (John):  
+Absolutely not. But then again, you know, nice guys don't get the airplanes finished.
 
 [01:09:47] Art Bell:  
 That's right. Look, a lot of people would say, you know, I really don't believe in all of that anyway. Sure, I'll sign here. You go.

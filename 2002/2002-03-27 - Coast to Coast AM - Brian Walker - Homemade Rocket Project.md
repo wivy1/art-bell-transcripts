@@ -314,13 +314,31 @@ Okay, sold. Yeah, it's pretty sold, sold, sold. Send me the photographs.
 Yes, I'm going to get those to you. But one of the reasons I was calling was I wanted to hear more about that soundtrack that you played the other night about those guys that drilled.
 
 [00:39:46] Art Bell:  
-The hole to Siberia.
+Oh, the hole to Siberia.
 
 [00:39:47] Caller 5 (Ken):  
-Yeah,
+Yeah, yes.
 
 [00:39:48] Art Bell:  
-Refer to the hole to Siberia. Well, there's not much more to say or tell. I mean, you know, what can I tell you? They drilled the hole. They lowered the mics. It was a Reuters news, you know, mainstream story. And then I got the file, and you heard me play it. What more is there to say? Oh. I wish I really wish I could bring a guest on and talk about this. And if there's anybody who knows about this, I will sure have them on. Uh huh. How's that?
+Refer to the hole to Siberia. Well, there's not much more to say or tell. I mean, you know, what can I tell you? They drilled the hole. They lowered the mics. It was a Reuters news, you know, mainstream story.
+
+[00:40:02] Caller 5 (Ken):  
+Mm-hmm.
+
+[00:40:03] Art Bell:  
+And then I got the file, and you heard me play it. What more is there to say?
+
+[00:40:07] Caller 5 (Ken):  
+Oh.
+
+[00:40:08] Art Bell:  
+I wish I really wish I could bring a guest on and talk about this. And if there's anybody who knows about this, I will sure have them on.
+
+[00:40:16] Caller 5 (Ken):  
+Uh huh.
+
+[00:40:17] Art Bell:  
+How's that?
 
 [00:40:17] Caller 5 (Ken):  
 That would be good.
@@ -329,10 +347,10 @@ That would be good.
 Best I can.
 
 [00:40:19] Caller 5 (Ken):  
-To hear that again.
+I'd love to hear that again, though.
 
 [00:40:19] Art Bell:  
-Oh, oh, you want to hear it again? Well, we'll get around to it, I'm sure. The Rocket Man is coming up. This guy's going to launch himself 30 miles straight up.
+I don- Oh, you want to hear it again? Well, we'll get around to it, I'm sure. The Rocket Man is coming up. This guy's going to launch himself 30 miles straight up.
 
 [00:42:49] Art Bell:  
 Here he comes. What this man is about to do is going to blow your mind. We've got photographs to back it up too. We call him Rocket Guy, A.K.A. Brian Walker, and he is going to launch himself 30 miles straight up in a rocket of his own construction. He calls the notion Project RUSH, R-U-S-H, an acronym for Rapid Up Super High. That's Rapid Up Super High. There are no plans for orbit, just to set the altitude record for a private citizen. Walker is an inventor whose successful toy designs include the Air Bazooka, the Celestial Seeker, the Alien Orbiter. Long before Project Rush, Rocket Guy was developing ideas and inventions, both practical and amazing. Now we had Rocket Guy on one time previously, and he indicated that he had plans to launch in the spring, probably about now, actually. So that's why we're having him back right now. I said I would go up and I would watch the launch and attend the launch, and I am absolutely going to do that. I know a lot of you will not have heard the first program, so we'll sort of fill you in. We've got these wonderful new photographs on the website tonight of the rocket nozzle and various parts of the engine, and obviously he's made a stupendous amount of progress. Just a stupendous amount of progress in what he's done, and so all of this is well documented on the website. This man is going to launch himself. It's an incredible story, and it's coming right up. All right, here is Brian Walker, A.K.A. Rocket Guy. Brian, welcome back to the program.

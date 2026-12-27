@@ -552,13 +552,19 @@ You take. Can you get a raffia collar around him?
 Well, I suppose you could, but I wouldn't be the one to try it. I have a hand that still is not right.
 
 [00:50:08] Caller 9:  
-Uh huh. Uh huh. I tried to get you earlier when you first got the cat, but couldn't get through. but
+Uh huh.
+
+[00:50:09] Art Bell:  
+Uh huh.
+
+[00:50:10] Caller 9:  
+I tried to get you earlier when you first got the cat, but couldn't get through, but-
 
 [00:50:15] Art Bell:  
-Too late. Works
+Too late.
 
 [00:50:16] Caller 9:  
-Perfect.
+It works perfect.
 
 [00:50:16] Art Bell:  
 Mm-hmm. All right. Well, I'll look forward to you coming this way. I would enjoy. I would enjoy watching you take a stick of butter to my cat's feet. Maybe you could butter up all four claws and skid them across the kitchen floor. That'd be fun to watch. East of the Rockies. You're on the air.

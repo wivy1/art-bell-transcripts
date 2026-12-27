@@ -338,7 +338,13 @@ To do it. In other words, you had mental capabilities as a result of this geneti
 Exactly.
 
 [00:26:39] Art Bell:  
-Or they knew you did, or thought you did, or something. Mm hmm. Now, were you aware of any of this ability before you sat down with this captain at NSA?
+Or they knew you did, or thought you did, or something.
+
+[00:26:42] Dan Sherman:  
+Mm hmm.
+
+[00:26:43] Art Bell:  
+Now, were you aware of any of this ability before you sat down with this captain at NSA?
 
 [00:26:49] Dan Sherman:  
 No.
@@ -353,7 +359,7 @@ Not at all.
 No hint that you could do any of this.
 
 [00:26:55] Dan Sherman:  
-No, no, no. Uh huh. I mean, I'm. I've been a fairly unusual person all my life, but nothing to that extent.
+No, no, no. Uh-uh. I mean, I'm. I've been a fairly unusual person all my life, but nothing to that extent.
 
 [00:27:04] Art Bell:  
 Okay. So he sat you down. I mean, your eyes must have gone wide. Your mother was abducted. You were genetically manipulated, and that's why we have you here. And then what? What did he say?
@@ -908,10 +914,22 @@ All right.
 As soon as I got out of the military, actually, as soon as I was relieved of duty and debriefed, so to speak, I never received any communication. I never received any from my alien contacts or from my commander. So I was completely dropped off the face of the earth, so to speak.
 
 [01:15:55] Art Bell:  
-Huh. All right. Can what can you tell us about the nature of the informal communication?
+Huh. All right. Can what can you tell us about the nature of the informal-
+
+[01:16:00] Dan Sherman:  
+Well-
+
+[01:16:00] Art Bell:  
+communication?
 
 [01:16:01] Dan Sherman:  
-The informal. Yep. Getting back to what you had just mentioned, I did ask one time because I was kind of curious about the future of Project Preserve Destiny and why I was doing it, and if I could get a little bit more information from them. And every time I brought Preserve Destiny up, they always and this was actually my second one, which was Bones. He always signed off and wouldn't discuss it. One time, and I can't remember how we got in, or how I asked it, or how the discussion started. But he did say that the Earth is in its very early formative stages, and that we could expect a lot of different changes. And that was all that I got out of it as far as what the future of Preserve Destiny is, and what's going to precipitate the electromagnetic communication loss, if it's going to happen at all. Which you know maybe I was just fed that as the cover story for my the project, and you know maybe that wasn't it. Who knows? But you know, let's look at what are the things that could knock out electromagnetic communications?
+The informal?
+
+[01:16:02] Art Bell:  
+Yep.
+
+[01:16:04] Dan Sherman:  
+Getting back to what you had just mentioned, I did ask one time because I was kind of curious about the future of Project Preserve Destiny and why I was doing it, and if I could get a little bit more information from them. And every time I brought Preserve Destiny up, they always and this was actually my second one, which was Bones. He always signed off and wouldn't discuss it. One time, and I can't remember how we got in, or how I asked it, or how the discussion started. But he did say that the Earth is in its very early formative stages, and that we could expect a lot of different changes. And that was all that I got out of it as far as what the future of Preserve Destiny is, and what's going to precipitate the electromagnetic communication loss, if it's going to happen at all. Which you know maybe I was just fed that as the cover story for my the project, and you know maybe that wasn't it. Who knows? But you know, let's look at what are the things that could knock out electromagnetic communications?
 
 [01:17:12] Art Bell:  
 Asteroid detonation, nuclear war.
