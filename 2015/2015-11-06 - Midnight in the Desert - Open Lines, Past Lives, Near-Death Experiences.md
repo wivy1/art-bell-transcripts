@@ -2088,7 +2088,7 @@ Never mind. Ah, Sean. So that was just sort of a stupid trick. Ah, never mind. R
 [01:48:52] Art Bell:  
 Let's go to. I think Brandon.
 
-[01:48:56] Caller 31 (Sharon):  
+[01:48:56] Art Bell:  
 Hi.
 
 [01:48:58] Caller 31 (Sharon):  

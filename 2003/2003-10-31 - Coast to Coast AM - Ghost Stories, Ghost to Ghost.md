@@ -1422,7 +1422,7 @@ Exactly. It was great, though.
 [01:19:41] Art Bell:  
 I got you. All right, thank you. Well, yes, in the category of how to get a message across, a watchmaker, you got yourself a new watch, and you didn't stick around for me, huh? Watch this. First-time caller line. You're on the air.
 
-[01:19:56] Caller 13 (Randy):  
+[01:19:56] Art Bell:  
 Hello.
 
 [01:19:57] Caller 13 (Randy):  

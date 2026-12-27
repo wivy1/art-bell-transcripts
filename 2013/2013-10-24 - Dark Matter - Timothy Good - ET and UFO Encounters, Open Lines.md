@@ -711,7 +711,7 @@ And what we're going to do is open lines. So, in back there in D.C., Evan, open 
 [01:31:22] Art Bell:  
 Let us begin in New York with Pete. You're on the air, Pete.
 
-[01:31:25] Caller 1 (Pete):  
+[01:31:25] Art Bell:  
 Hi.
 
 [01:31:26] Caller 1 (Pete):  

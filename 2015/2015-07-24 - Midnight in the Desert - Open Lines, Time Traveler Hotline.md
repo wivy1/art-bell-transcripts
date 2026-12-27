@@ -1565,7 +1565,7 @@ Yeah, that's true. That's very true. All right.
 [01:31:40] Art Bell:  
 Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight.
 
-[01:31:58] Caller 15 (David):  
+[01:31:58] Art Bell:  
 Hi.
 
 [01:31:59] Caller 15 (David):  
@@ -2276,7 +2276,7 @@ Good to hear you, Art. Thank you.
 [02:03:42] Art Bell:  
 Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air.
 
-[02:04:12] Caller 23 (Brandon):  
+[02:04:12] Art Bell:  
 Hello.
 
 [02:04:13] Caller 23 (Brandon):  

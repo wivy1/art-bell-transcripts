@@ -1339,8 +1339,11 @@ Totally makes sense to me. You're on the air with Doctor Taylor. Hello. Hello th
 [03:08:37] Caller 14:  
 Hello.
 
+[03:08:39] Art Bell:  
+Hi.
+
 [03:08:39] Caller 14:  
-Hi, Art.
+Art?
 
 [03:08:40] Art Bell:  
 Yes.

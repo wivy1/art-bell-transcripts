@@ -2901,8 +2901,11 @@ Okay, wildcard line. You're on the air with William Buhlman. Hello.
 [02:21:25] Caller 11:  
 Hi.
 
+[02:21:26] Art Bell:  
+Hi.
+
 [02:21:26] Caller 11:  
-Hi, Art.
+Art?
 
 [02:21:27] Art Bell:  
 Yes.
