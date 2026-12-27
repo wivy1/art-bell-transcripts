@@ -797,7 +797,7 @@ Yeah. For example. And she has a you know cousin who was always interested in as
 Sure.
 
 [00:54:57] Seth Shostak:  
-You call up somebody who's maybe in another country. They have their own telescope, and you tell them, "Look, we got something here that looks interesting. Will you look at it? We won't tell you the exact frequency because we don't want to bias you, but here's the range of frequencies. Tell us if you find something, because you want to rule out the possibility that it's just a prank or a bug in your system. So now people in two countries know about it.
+You call up somebody who's maybe in another country. They have their own telescope, and you tell them, "Look, we got something here that looks interesting. Will you look at it? We won't tell you the exact frequency because we don't want to bias you, but here's the range of frequencies. Tell us if you find something," because you want to rule out the possibility that it's just a prank or a bug in your system. So now people in two countries know about it.
 
 [00:55:16] Art Bell:  
 Did you do that with the SOHO thing?
@@ -911,7 +911,7 @@ Well, I would. Yeah. Now it's true that you know something like half of the Amer
 That's right.
 
 [01:03:48] Seth Shostak:  
-And in that case, you know, we're kind of barking up the wrong tree, looking for them 100 light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a 1% chance that they were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on. And by the way, he's not. So
+And in that case, you know, we're kind of barking up the wrong tree, looking for them 100 light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a 1% chance that they were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on." And by the way, he's not. So
 
 [01:04:39] Art Bell:  
 Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. SETI is the topic.

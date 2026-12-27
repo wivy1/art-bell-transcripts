@@ -2638,7 +2638,7 @@ And I mean, this is a fairly
 Very long for it.
 
 [02:27:04] Art Bell:  
-All right, thank you. It's a fairly minor thing, you know. This whole tobacco thing is a it's ridiculous. And what depresses me about it is not that it was a serious issue, but just the opposite. It was a very non-serious issue, and Bob Dole managed to totally screw it up. I mean, he could not have come out looking worse. All he had to do was go on the air and say, "Look, what I said was some people don't get it. In fact, I know those people. I know people that can take or leave cigarettes, and that's all he had to say. and aside from that, he could have said, "Well, you know, I know they're dangerous, and so forth and so on. Not good for your health. Everybody knows that." 
+All right, thank you. It's a fairly minor thing, you know. This whole tobacco thing is a it's ridiculous. And what depresses me about it is not that it was a serious issue, but just the opposite. It was a very non-serious issue, and Bob Dole managed to totally screw it up. I mean, he could not have come out looking worse. All he had to do was go on the air and say, "Look, what I said was some people don't get it. In fact, I know those people. I know people that can take or leave cigarettes," and that's all he had to say. and aside from that, he could have said, "Well, you know, I know they're dangerous, and so forth and so on. Not good for your health. Everybody knows that." 
 
 But instead, he got mean. He started talking to Katie Couric about the FEC, the Federal Election Commission, how the liberals are crucifying him, how the FEC ought to look into that, how it's not fair, and oh, he was so mean. He was. It's not good. Not good. East of the Rockies, you're on the air.
 

@@ -224,7 +224,7 @@ It was in transit.
 All right.
 
 [00:27:56] Philip J. Corso:  
-I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, "Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second. I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
+I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, "Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second." I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
 
 [00:28:28] Art Bell:  
 And what do you recall seeing? You say you saw a body, Colonel.

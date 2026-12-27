@@ -1808,7 +1808,7 @@ Good landing spot.
 Oh yeah, it'd be perfect landing spot. I've often wondered, you know, what would I do if something really did come down there and land? And you know, I think it's kind of like combat. I think it's one of those situations where you can think, "Whoa, I'd do this or I'd do that," you know. But I don't think anybody really knows what they do until they experience.
 
 [02:47:41] Art Bell:  
-You're exactly right, and I mean here I talk about this kind of stuff. I went through the first, oh, actually forty some odd years of my life and never saw a thing on Tord. Now I've seen two things, and in both case, after the first one, I said, "By God, next time I'm going to be ready. Next time I'm going to wave and say hi. Well, next time I'm going to have a camera. I'm going to do this. I'm going to do that. I was all cocky, and it's like when it happens, you freeze.
+You're exactly right, and I mean here I talk about this kind of stuff. I went through the first, oh, actually forty some odd years of my life and never saw a thing on Tord. Now I've seen two things, and in both case, after the first one, I said, "By God, next time I'm going to be ready. Next time I'm going to wave and say hi. Well, next time I'm going to have a camera. I'm going to do this. I'm going to do that." I was all cocky, and it's like when it happens, you freeze.
 
 [02:48:11] Jim Marrs:  
 Yep.

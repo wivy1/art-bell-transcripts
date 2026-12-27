@@ -1267,7 +1267,7 @@ Yes, with almost no hair on him, white hair. He introduces himself to us and say
 Right.
 
 [01:22:07] Al Bielek:  
-I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour or so ago. He's a much younger man. He looked at us a little bit sternly and in his typical brogue, says, "Gentlemen, I am the same Dr. von Neumann you knew in 1943. This is 1943. It's 1983, and you're at Montauk, Long Island. Welcome, or something to that effect. Well, we didn't believe him. We thought he was a bit off his rocker, whoever he was.
+I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour or so ago. He's a much younger man. He looked at us a little bit sternly and in his typical brogue, says, "Gentlemen, I am the same Dr. von Neumann you knew in 1943. This is 1943. It's 1983, and you're at Montauk, Long Island. Welcome," or something to that effect. Well, we didn't believe him. We thought he was a bit off his rocker, whoever he was.
 
 [01:22:36] Art Bell:  
 Yeah, of course. All right, that's a great place for a cliffhanger. Al, hold on, relax, grab a cup of something. We'll be back to you shortly. You're listening to what I think is a historic interview. He's about 70 now, venerable. Al Bielek. I'm Art Bell. This is CBC.

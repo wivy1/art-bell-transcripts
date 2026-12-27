@@ -1047,7 +1047,7 @@ Yes,
 Of this last year, and they shared with him some things that there's something big going on, and they're aware of that, but they don't know specifically what it is because the cover and the policy control is so far beyond them and the president and the Congress that the guys on the Joint Chiefs are pissed off and they're depressed.
 
 [00:53:30] Art Bell:  
-The other night when I had Ed on, he I'll tell you this: it occurred during a break because we alluded to it when we came back from one of the breaks. He was having a serious conversation with Dr. Greer and the others we had on the line at the time, saying, "You know, should we be giving out the names we're giving out? You know, we could really piss off the wrong person here. I mean, he was really serious about it. This was during the break, and they were having this serious conversation. So I sort of made him talk about it a little bit when he came back.
+The other night when I had Ed on, he I'll tell you this: it occurred during a break because we alluded to it when we came back from one of the breaks. He was having a serious conversation with Dr. Greer and the others we had on the line at the time, saying, "You know, should we be giving out the names we're giving out? You know, we could really piss off the wrong person here." I mean, he was really serious about it. This was during the break, and they were having this serious conversation. So I sort of made him talk about it a little bit when he came back.
 
 [00:54:02] Robert O. Dean:  
 Very thoughtful man.

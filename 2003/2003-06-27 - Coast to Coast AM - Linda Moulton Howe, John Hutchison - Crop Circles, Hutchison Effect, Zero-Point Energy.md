@@ -541,7 +541,7 @@ Probably what got you raided.
 Oh, that was back in 1980. I got raided in 2002 when I was doing a special for Griffin Film Productions.
 
 [00:56:07] Art Bell:  
-Well, I mean, I don't know how the Canadian government feels about things, but somebody calls up and says, "Hey, my neighbor's got a levitating gun. We got to get in here now. Bring the SWAT team. All right. Anyway, so you actually, you actually stumbled into this while you were just trying to have fun with electronics and Tesla coils and stuff. So I understand that and
+Well, I mean, I don't know how the Canadian government feels about things, but somebody calls up and says, "Hey, my neighbor's got a levitating gun. We got to get in here now. Bring the SWAT team." All right. Anyway, so you actually, you actually stumbled into this while you were just trying to have fun with electronics and Tesla coils and stuff. So I understand that and
 
 [00:56:30] John Hutchison:  
 Surplus, you know, surplus gear like from the good old stuff from Fair Radio.

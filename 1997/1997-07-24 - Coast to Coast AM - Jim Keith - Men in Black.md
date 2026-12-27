@@ -869,7 +869,7 @@ And a very sudden paralysis came over me. I fought it with everything I could, a
 I hear you.
 
 [01:13:24] Caller 8 (Gina):  
-And I just had to composure myself, and I said, "Get out of my room. Get out of my room. You don't belong here, and I don't want you ever coming back. And before I knew it, the arm stretched back and snapped into its normal shape, and the face was gone. And the man just looked at me again in the strange face and said, "You'll never know, and you'll never tell." And I said again, "Get out of my room! Get out of my room!" And it stood up before me. It went in a counterclockwise spin into my hardwood floor until it was gone.
+And I just had to composure myself, and I said, "Get out of my room. Get out of my room. You don't belong here, and I don't want you ever coming back." And before I knew it, the arm stretched back and snapped into its normal shape, and the face was gone. And the man just looked at me again in the strange face and said, "You'll never know, and you'll never tell." And I said again, "Get out of my room! Get out of my room!" And it stood up before me. It went in a counterclockwise spin into my hardwood floor until it was gone.
 
 [01:14:00] Art Bell:  
 Oh my God!

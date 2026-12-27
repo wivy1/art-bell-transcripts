@@ -1894,7 +1894,7 @@ All right.
 I'm very ill.
 
 [01:54:21] Art Bell:  
-Well, I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, "Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
+Well, I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, "Was it sustenance? Was it maintenance?" And his answers just sort of seemed to be that it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
 
 [01:55:08] Caller 22 (Mike):  
 Art?

@@ -596,7 +596,7 @@ What the I'm not sure what
 The the military that that writing that you have talked about.
 
 [00:33:22] Jesse Marcel Jr.:  
-Oh, they said it was a tape. As a matter of fact, I got a call from one of the Air Force declassification teams who I and discussed with what I saw. He wanted to know what I saw, and I told him, and he said, "Well, this is what we think you saw." And I said, "No, that's not what I saw." And and he says, "Well, we think you saw a piece of Scotch tape with some flowers On it, from some toy manufacturer back east, what they're that they're using to put these kites back together with, and I said, no, that was not flowers, and it wasn't tape, and so we didn't have a not much of an agreement there.
+Oh, they said it was a tape. As a matter of fact, I got a call from one of the Air Force declassification teams who I and discussed with what I saw. He wanted to know what I saw, and I told him, and he said, "Well, this is what we think you saw." And I said, "No, that's not what I saw." And and he says, "Well, we think you saw a piece of Scotch tape with some flowers On it, from some toy manufacturer back east, what they're that they're using to put these kites back together with," and I said, "no, that was not flowers, and it wasn't tape," and so we didn't have a not much of an agreement there.
 
 [00:33:58] Art Bell:  
 Okay, can you remember the beam when you held the beam in your hand and you looked at the writing? Was it indented into the material the beam was made of? Was there an indentation that created this, or was it paint as it were painted on?
