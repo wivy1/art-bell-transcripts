@@ -1011,7 +1011,7 @@ With great pleasure. But did you? Look, there is one of the airstrips, the so-ca
 Right.
 
 [01:07:05] Erich von Däniken:  
-They call it the ET airport. All together, in the past 30 years, if I count it all together, I was at least eight months in total in Nazca, and I have been flying an immense time over Nazca. I know it very well.
+They call it the ET airport. Altogether, in the past 30 years, if I count it all together, I was at least eight months in total in Nazca, and I have been flying an immense time over Nazca. I know it very well.
 
 [01:07:23] Caller 7 (Wes):  
 Well, it was very much a pleasure to talk to you. I'm glad you're back, Art, and I hope you get everything worked out to the-

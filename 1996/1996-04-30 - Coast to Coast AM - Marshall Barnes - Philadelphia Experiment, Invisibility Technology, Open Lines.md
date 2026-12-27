@@ -352,7 +352,7 @@ Right. Now, I actually saw one of these myself. It was I don't believe it was a 
 Mm-hmm.
 
 [00:32:37] Marshall Barnes:  
-And so, but this thing that I saw was kind of glowing, and then it would like just blink out all together. And this is in broad daylight. This is not a nighttime sighting. This is broad daylight, and this thing was being escorted by I think it was two F-16s or two F-15s. The interesting thing about that was this was near Wright-Patterson Air Force Base in Ohio,
+And so, but this thing that I saw was kind of glowing, and then it would like just blink out altogether. And this is in broad daylight. This is not a nighttime sighting. This is broad daylight, and this thing was being escorted by I think it was two F-16s or two F-15s. The interesting thing about that was this was near Wright-Patterson Air Force Base in Ohio,
 
 [00:32:56] Art Bell:  
 Mm-hmm.

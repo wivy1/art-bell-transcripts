@@ -206,7 +206,7 @@ How's your weather there now? How's the wind at the moment?
 Right now the wind is it's a bit on the calm side, but weather reports are saying it's supposed to be picking up probably by morning, and we got an advisory going till 2 p.m. tomorrow.
 
 [00:27:59] Art Bell:  
-All right. Well, they just closed, according to the network, they closed LAX. Yeah. Just closed it all together, and they're moving Monday night football's game. It's a big deal. 650 homes, 27,000, I've heard, without power. Do you have power?
+All right. Well, they just closed, according to the network, they closed LAX. Yeah. Just closed it altogether, and they're moving Monday night football's game. It's a big deal. 650 homes, 27,000, I've heard, without power. Do you have power?
 
 [00:28:15] Caller 2:  
 Yeah, we got power over here, but it's been it's kind of been flickering on and off. We lost two major radio stations on the FM band, and they've been on and off, and one of the major ones that have like an eighty thousand you know range are completely out.

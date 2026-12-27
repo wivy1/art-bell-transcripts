@@ -2324,7 +2324,7 @@ Oh, I love those.
 I mean, they have like they have a sexy woman singing it. They have a country and western. They got a bossa nova. They got a banjo picker. It's unbelievable. And if I make this tape up, it's going to be like 35 minutes long, and you're going to just have jingles forever.
 
 [03:16:13] Art Bell:  
-All together too cool, Kathy. I gotta go.
+Altogether too cool, Kathy. I gotta go.
 
 [03:16:16] Caller 24 (Kathy):  
 Okay, bye.

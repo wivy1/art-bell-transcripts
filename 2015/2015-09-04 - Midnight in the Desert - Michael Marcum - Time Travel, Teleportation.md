@@ -413,7 +413,7 @@ So, but without a ballast, 10 kVA times... That's 200,000 watts, so...
 Right. That's right.
 
 [00:26:05] Michael Marcum:  
-Anyhow, when you draw that kind of power, you end up crashing a good sized chunk of the grid. But I didn't crash it all together. But I was browning out a good sized chunk of the town. So.
+Anyhow, when you draw that kind of power, you end up crashing a good sized chunk of the grid. But I didn't crash it altogether. But I was browning out a good sized chunk of the town. So.
 
 [00:26:12] Art Bell:  
 Yeah, which they didn't pop you for, right?

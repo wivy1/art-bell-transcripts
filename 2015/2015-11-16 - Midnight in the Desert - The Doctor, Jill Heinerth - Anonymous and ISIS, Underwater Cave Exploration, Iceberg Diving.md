@@ -1855,7 +1855,7 @@ Hello.
 Hello. Go ahead, sir.
 
 [02:01:37] Caller 5 (John):  
-Hi, Art. Hi, Jill. John. Just wanted to ask Jill a couple of questions. Hey, Jill, when you were in the Antarctic, were you diving rebreather or open circuit? And the other question is about how many logged dives do you have all together, and about how many hours?
+Hi, Art. Hi, Jill. John. Just wanted to ask Jill a couple of questions. Hey, Jill, when you were in the Antarctic, were you diving rebreather or open circuit? And the other question is about how many logged dives do you have altogether, and about how many hours?
 
 [02:01:53] Jill Heinerth:  
 So yeah, in Antarctica, we used Cis-Lunar Mark V rebreathers, and that gave us you know the long times, and as well as a bit of an additional warmth for diving in that really cold water because the rebreathers themselves create a little bit of heat in the chemical reaction of the scrubbing process. I have about 7,000 dives. I honestly haven't tallied the total hours, so I'm not sure I could give you that number.
