@@ -764,7 +764,13 @@ Yeah, these guys look like they're poor. You know, I was like, "Are we going to 
 Hmm.
 
 [00:34:34] Caller 5:  
-They're very generous with the money and very well financed. Anyways, the best. Yeah, I'm sorry. I'm just trying to give you a little bit of information before.
+They're very generous with the money and very well financed. Anyways, one-
+
+[00:34:39] Art Bell:  
+The best you-
+
+[00:34:40] Caller 5:  
+Yeah, I'm sorry. I'm just trying to give you a little bit of information before I explain.
 
 [00:34:43] Art Bell:  
 Take a deep breath. Hold on, sir. Hold on.
