@@ -418,7 +418,19 @@ No, the people there on a truck.
 The guardians of the rings.
 
 [00:34:39] Caller 9:  
-Yes, but I was there the other day, and they didn't bother me at all. And the rings were there, so I'm just predicting or something. And I want to say, my Filipina girlfriend died in September 12, 2004.
+Yes, but-
+
+[00:34:40] Art Bell:  
+Okay.
+
+[00:34:40] Caller 9:  
+I was there the other day, and they didn't bother me at all. And the rings were there, so I'm just predicting-
+
+[00:34:46] Art Bell:  
+Maybe you look a little less threatening or something.
+
+[00:34:49] Caller 9:  
+And I want to say, my Filipina girlfriend died in September 12, 2004.
 
 [00:34:54] Art Bell:  
 Very sorry.

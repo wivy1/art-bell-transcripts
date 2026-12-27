@@ -1487,10 +1487,16 @@ So this was basically a big plug for your ET restaurant.
 Absolutely.
 
 [02:29:57] Art Bell:  
-Right off my phone lines. Alien burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First-time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
+Right off my phone lines. Alien burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First-time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
-[02:30:27] Caller 9 (Matt):  
-Hi. Hi. Hello. My name's Matt, and I'm calling from Columbia, Missouri.
+[02:30:28] Caller 9 (Matt):  
+Hi.
+
+[02:30:29] Art Bell:  
+Hello.
+
+[02:30:30] Caller 9 (Matt):  
+Hi, my name's Matt, and I'm calling from Columbia, Missouri.
 
 [02:30:33] Art Bell:  
 Okay, Matt.
@@ -1499,16 +1505,28 @@ Okay, Matt.
 And I've been listening to your show for well about a month now, and I swear it's the best thing I've ever heard.
 
 [02:30:41] Art Bell:  
-It is. It is different.
+It is-
+
+[02:30:42] Caller 9 (Matt):  
+I didn't know-
+
+[02:30:42] Art Bell:  
+It is different.
 
 [02:30:43] Caller 9 (Matt):  
-Yeah, I didn't know this kind of thing was out here. I thought I was twenty-one, you know.
+Yeah, I didn't know this kind of thing was out here. I thought I was the only one, you know.
 
 [02:30:48] Art Bell:  
 Oh no, there are many of us.
 
 [02:30:49] Caller 9 (Matt):  
-I'm realizing that, you know. Well, anyway, about the MRI thing, we're, you know, people kind of getting off the subject and everything. I was going to talk about my mother. I'm on a cell phone, so it's kind of hard to, you know, talk back and forth through here. But my mother, when she was having my little brother at Columbia Hospital or one of the Columbia hospitals, I won't say the name or anything. There was a woman beside her that was getting ready to have a baby also. And in the middle of the night, you know, maybe this could have some kind of radiation or something. But my mom also did have like she did die for a few minutes and came back. She saw a tunnel and light and everything. She doesn't like to talk about it that much, but anyway, when she was in the hospital, I had my little brother. She heard the voice of a little girl, and she didn't think anything of it. You know, she heard it like mommy, and she was like, well, maybe I'm just hearing things, you know?
+I'm realizing that, you know. Well, anyway, about the MRI thing, we're, you know, people kind of getting off the subject and everything. I was going to talk about my mother. I'm on a cell phone, so it's kind of hard to, you know, talk back and forth through here. But my mother, when she was having my little brother at Columbia Hospital or one of the Columbia hospitals, I won't say the name or anything. There was a woman beside her that was getting ready to have a baby also.
+
+[02:31:21] Art Bell:  
+Mm-hmm.
+
+[02:31:22] Caller 9 (Matt):  
+And in the middle of the night, you know, maybe this could have some kind of radiation or something. But my mom also did have like a- Well, she did die for a few minutes and came back. She saw a tunnel and light and everything. She doesn't like to talk about it that much, but anyway, when she was in the hospital to have my little brother, she heard the voice of a little girl, and she didn't think anything of it. You know, she heard it like mommy, and she was like, well, maybe I'm just hearing things, you know?
 
 [02:31:53] Art Bell:  
 Yeah.
@@ -1523,10 +1541,22 @@ Oh,
 Yeah, and that was kind of weird. But there's more to this also, is that well, whenever, excuse me,
 
 [02:32:34] Art Bell:  
-I was just going to say spit it out, but we're on a cell phone, so it's hard to get that in. Go ahead. Right.
+I was just going to say spit it out, but we're on a cell phone, so it's hard to get that in. Go ahead.
 
-[02:32:38] Caller 9 (Matt):  
-Okay. Well, I was also going to say that also when my mother was getting ready to go and she was going to have a C section, is that her father, or I'm sorry, her grandfather was a doctor and his father was a doctor and she saw them both over her talking about what the procedures were and what's going to happen you know things like that. And I thought it was really interesting. But I also want to tell you, Art, that I've seen lots of things in my lifetime. I'm 24 years old. I'm kind of an amateur at this kind of thing. But our house that we have, it's we've seen lights, and you know the stringy streaks of light up, you know on corners of walls, balls of light, stuff like that. And it's I think it kind of seems to center around my mother, and maybe she has some kind of link with the afterworld. I don't know. What do you think about that?
+[02:32:39] Caller 9 (Matt):  
+Right. Okay. Well, I was also going to say that also when my mother was getting ready to go and she was going to have a C section, is that her father, or I'm sorry, her grandfather was a doctor and his father was a doctor and she saw them both over her talking about what the procedures were and what's going to happen you know, things like that.
+
+[02:33:01] Art Bell:  
+Oh.
+
+[02:33:02] Caller 9 (Matt):  
+And I thought it was really interesting.
+
+[02:33:04] Art Bell:  
+Well-
+
+[02:33:04] Caller 9 (Matt):  
+But I also want to tell you, Art, that I've seen lots of things in my lifetime. I'm 24 years old. I'm kind of an amateur at this kind of thing. But our house that we have, it's we've seen lights, and you know the stringy streaks of light up, you know on corners of walls, balls of light, stuff like that. And it's I think it kind of seems to center around my mother, and maybe she has some kind of link with the afterworld. I don't know. What do you think about that?
 
 [02:33:37] Art Bell:  
 Maybe she does. I appreciate the call. Well, that it's I've talked to so many people who have done work with people who consistently have paranormal occurrences around them, they see entities and ghosts and so forth, and there is or does seem to be a clear association with certain people. So one could, I suppose, speculate that whatever it is is being created by these people, or that it is created about them because of something special about that person. So it may not be entirely external; it may be a function of our living brains. East of the Rockies, you're on the air. Hi.
