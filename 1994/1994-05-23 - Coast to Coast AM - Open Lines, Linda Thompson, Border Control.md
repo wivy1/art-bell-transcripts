@@ -630,10 +630,10 @@ Well, we'll just you know we'll mark time and see what she does.
 [00:33:01] Caller 9 (Denise):  
 Yeah, we will. But you know, I mean, at what point are we going to decide that this is wise action? I mean, at some point we have to take a stand, and our founding fathers have given us the legacy, and they called it a duty that we do uphold the Constitution and that we do overcome tyranny, and
 
-I think it's interesting. Art, have you noticed? It seems to be women that are more behind Linda than men. I don't know what that means, but it's
+I think it's interesting. Art, have you noticed? It seems to be women that are more behind Linda than men. I don't know what that means, but, um, I-
 
 [00:33:30] Art Bell:  
-An interesting observation. Yes.
+It's an interesting observation. Yes.
 
 [00:33:33] Caller 9 (Denise):  
 Yeah. Well, I have noticed that, and I don't know. I mean, the New World Order is in our front yard, and at what point do we say, "Okay, it's time to take up arms"?

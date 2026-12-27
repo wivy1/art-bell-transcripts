@@ -3034,10 +3034,10 @@ Yeah. Oh heck, more or less all I got is electromagnets, and then I got like a b
 So we could be a month away from a call for the videotaping.
 
 [01:50:35] Mike Marcum:  
-Yeah. Everything goes. All
+Yeah. If everything goes all- if all goes well.
 
 [01:50:38] Art Bell:  
-The call goes well. Yeah. Okay. East of the Rockies, you're on the air with Madman Marcum. Hi.
+Yeah. Okay. East of the Rockies, you're on the air with Madman Marcum. Hi.
 
 [01:50:43] Caller 20:  
 Hi. How you doing?

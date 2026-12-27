@@ -969,7 +969,13 @@ Yes.
 So I will not be a rapid heartbeat, and I'll be very meditative.
 
 [00:30:22] Art Bell:  
-Well, it's going to be like it's going to be kind of like a sensory deprivation chamber, isn't it? Something
+Well, it's going to be like it's going to be kind of like a sensory deprivation chamber, isn't it?
+
+[00:30:27] Morgan:  
+Mm-hmm.
+
+[00:30:27] Art Bell:  
+Something?
 
 [00:30:27] Morgan:  
 Very much so. But it's vital for me to be in the earth.
@@ -981,13 +987,31 @@ Is this something that all vampires eventually get to somehow, or is this just s
 Oh, many do this. Many do this. Yes, I'm not the only one.
 
 [00:30:45] Art Bell:  
-That's amazing. It's really amazing. So there's like this whole world out there that I don't know anything about.
+That's amazing. It's really amazing. So there's like this whole world out there-
+
+[00:30:50] Morgan:  
+Yes.
+
+[00:30:50] Art Bell:  
+That I don't know anything about.
 
 [00:30:52] Morgan:  
-Mm-hmm. Well, you're learning now.
+Mm-hmm.
+
+[00:30:54] Art Bell:  
+With-
+
+[00:30:54] Morgan:  
+Well, you're learning now.
 
 [00:30:55] Art Bell:  
-I guess I am. West of the Rockies, you're on the air with Morgan the Vampire.
+I guess I am.
+
+[00:30:57] Morgan:  
+Mm-hmm.
+
+[00:30:58] Art Bell:  
+West of the Rockies, you're on the air with Morgan the Vampire.
 
 [00:31:01] Caller 4 (Kurt):  
 Hey, this is Kurt in Phoenix.

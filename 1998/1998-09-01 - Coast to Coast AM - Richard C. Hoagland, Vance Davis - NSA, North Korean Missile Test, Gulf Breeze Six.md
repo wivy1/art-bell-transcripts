@@ -752,19 +752,19 @@ They come from contacts that I have phone, email, certain contacts with that mak
 Obviously,
 
 [00:42:02] Vance Davis:  
-I was an analyst within the military.
+I was an analyst within the military and with NSA.
 
 [00:42:05] Art Bell:  
-You were an NSA analyst,
+You were an NSA analyst.
 
 [00:42:08] Vance Davis:  
-An analyst. That means I took certain portions of information, put them together, and reported to a higher level where they took those, they put them together with other sources of information until you get to a point where there's someone sitting at top or a group of someone who
+An analyst. That means I took certain portions of information, put them together, and reported to a higher level where they took those, they put them together with other sources of information until you get to a point where there's someone sitting at top or a group of someone-
 
 [00:42:24] Art Bell:  
-Knows it all.
+Who knows it all.
 
 [00:42:25] Vance Davis:  
-Who knows it all?
+Who knows it all.
 
 [00:42:26] Art Bell:  
 It is compartmentalized.

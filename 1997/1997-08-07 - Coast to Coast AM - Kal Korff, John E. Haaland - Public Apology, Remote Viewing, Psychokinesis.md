@@ -473,10 +473,10 @@ Yes, sir.
 I got a quick question. I logged onto your website the other day, and when I saw your photo, I was almost knocked in the head with a two by four. It seems to me you and I have met somewhere before.
 
 [00:35:56] Art Bell:  
-Maybe
+Maybe in another life.
 
-[00:35:56] Caller 7 (Orrin):  
-In another life. Well, maybe and maybe not. My question was, were you in the Air Force?
+[00:35:58] Caller 7 (Orrin):  
+Well, maybe and maybe not. My question was, were you in the Air Force?
 
 [00:36:02] Art Bell:  
 Yes, I was.

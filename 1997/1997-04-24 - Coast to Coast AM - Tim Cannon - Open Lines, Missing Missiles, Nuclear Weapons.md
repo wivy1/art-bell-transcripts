@@ -2737,7 +2737,13 @@ Sure.
 Well, for one thing, I think that most of them want you to worship an unseen God, an unseen heaven, an unseen hell, and then they want a cash contribution of seen money.
 
 [01:48:26] Art Bell:  
-Well, they don't want you to worship hell. They don't want you to worship hell.
+Well, they don't want you to worship hell.
+
+[01:48:28] Caller 35 (Ray):  
+Hmm?
+
+[01:48:29] Art Bell:  
+They don't want you to worship hell.
 
 [01:48:30] Caller 35 (Ray):  
 They don't want you to worship hell, huh?
@@ -2752,13 +2758,13 @@ Well, they want you to believe in it.
 Yes.
 
 [01:48:34] Caller 35 (Ray):  
-But anyway, another one of my objections to it is they. There are some
+But anyway, another one of my objections to it is they believe-
 
 [01:48:41] Art Bell:  
-People that worship hell actually, but they're not generally the you know organized religions. Yeah.
+There are some people that worship hell actually, but they're not generally the you know organized religions.
 
-[01:48:50] Caller 35 (Ray):  
-Well, I've got a doctorate degree in psychology, which is not academic, but I do some writing. You know what I mean? And I wrote an article on the negative aspects of religion. And another one of my gripes is these people that love their enemy. In other words, they forgive these criminals that are killing people and let them loose again and again.
+[01:48:48] Caller 35 (Ray):  
+Yeah. Well, I've got a doctorate degree in psychology, which is not academic, but I do some writing. You know what I mean? And I wrote an article on the negative aspects of religion. And another one of my gripes is these people that love their enemy. In other words, they forgive these criminals that are killing people and let them loose again and again.
 
 [01:49:16] Art Bell:  
 Well, that's because we're stupid. In other words, once somebody has demonstrated a lifelong a dedication to committing crimes and hurting people, at some point, and of course, there have been laws passed about this. A repetitive, recidivistic, mean SOB ought to be kept behind bars into you know forever. Once he has demonstrated he has a lifelong ambition to hurt people, break things, and commit crime, then that should be it.

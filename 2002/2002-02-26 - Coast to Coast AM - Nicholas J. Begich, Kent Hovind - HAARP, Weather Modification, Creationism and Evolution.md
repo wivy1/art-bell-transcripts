@@ -1211,10 +1211,10 @@ High pressure oxygen therapy just really, really works.
 It really, really does. Yes.
 
 [01:21:44] Kent Hovind:  
-So, high pressure. I think the whole world was designed for man to be
+So, high pressure. I think the whole world was designed for man-
 
 [01:21:49] Art Bell:  
-A higher pressure.
+To be a higher pressure.
 
 [01:21:50] Kent Hovind:  
 Yeah, to be perfect. I mean, they had not only a perfect place to live, but they had a perfect diet. All the food was also grown under these conditions. So they would, had they not disobeyed God, they probably would have never died.
