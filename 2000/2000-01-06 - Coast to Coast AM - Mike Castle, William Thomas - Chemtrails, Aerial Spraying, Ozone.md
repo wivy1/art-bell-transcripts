@@ -526,10 +526,10 @@ Now, if you're going to mass inoculate somebody, I think the aerosol technique w
 All right. The other thing that people speculate about, of course, is that it's some bio warfare test on the American people, and that's too dark for even me to contemplate. I although we have ample evidence, the U.S. government in the past has done bio warfare testing on its own people. We do know it's happened, but it's just you know on such a massive scale it's hard to believe they would do it. But maybe I'm still not yet cynical enough.
 
 [00:55:00] Mike Castle:  
-I don't know. Well, bio warfare and some of the things that you've had on your website that I've looked at, you know, the revelations of the cadmium spraying right over certain cities. Well, that's not necessarily bio warfare, but it is chemical warfare. And just to see what it would do, I think for anything like cadmium, even in small trace amounts, just to
+I don't know. Well, bio warfare and some of the things that you've had on your website that I've looked at, you know, the revelations of the cadmium spraying right over certain cities. Well, that's not necessarily bio warfare, but it is chemical warfare. And just to see what it would do, I think for anything like cadmium, even in small trace amounts-
 
 [00:55:23] Art Bell:  
-See what it would do,
+Just to see what it would do.
 
 [00:55:24] Mike Castle:  
 Just to see what it would do. But it is horrendously more toxic as a heavy metal. Cadmium is very, very toxic, and it is a known human carcinogen. It takes very small, minute amounts to bring about the same effect that you would get from something like we're talking about, bacteria.
@@ -847,13 +847,13 @@ Well, yes, that's very plausible that in fact could and possibly does happen. Bu
 Well, certainly we have seen plenty of descriptions of oily, kind of an oily substance, haven't we?
 
 [01:21:15] William Thomas:  
-We haven't. That leads me to another question: Can't we do a mass spectrometry from the ground on these very prismatic chemtrails and get an analysis, even from ground level?
+We have, and that leads me to another question: Can't we do a mass spectrometry from the ground on these very prismatic chemtrails and get an analysis, even from ground level?
 
 [01:21:26] Art Bell:  
-Mike, a mass spec?
+Mike?
 
 [01:21:28] Mike Castle:  
-Yes. You mean of what's in the air?
+A mass spec? Yes. You mean of what's in the air?
 
 [01:21:33] William Thomas:  
 Yeah, take an instrument and do a mass spectrometry reading on one of these chemtrails, because we know that they are reflecting, refracting light in prismatic rainbow colors that seem to indicate chemical or petroleum content, and I'm often wondering why we couldn't get a mass spectrometry reading on some of these trails from ground base.
@@ -862,13 +862,25 @@ Yeah, take an instrument and do a mass spectrometry reading on one of these chem
 Yeah. Well, that's an idea, William. Let me ask you this: of the best that you found, the best sample or the most pure samples that you have found, which of I don't know, come from the side of buildings, or I think you did get one at a lower altitude, actually from the air. What's in it? What have you found?
 
 [01:22:17] William Thomas:  
-Let's be very careful to make a very strong distinction here. The good samples that I've gotten with my colleague Erminia Cassani, a very well-trained health researcher and reporter, have been from low level drops of a gel-like, possibly polymer, Mike, material. I think I heard them talking about that. Okay, this is low level. This is from C-130 type turboprop aircraft. We have two very good samples, a year apart, half a half of the country apart, and we have found a variety of toxic molds and Pseudomonas fluorescens and a marker from a distant coral reef out in the ocean somewhere that would enable these samples to be passed under, I presume, a black light and identified very, very quickly. Those samples matched in their main pathogenic components, and I stress that these were highly pathogenic to the point where the lab that did the testing on both samples asked Erminia Cassani where she had gotten this biohazard material, and was very concerned because they could not find research data on some of it. It was restricted information. We have a cocktail of pathogens causing upper respiratory disease dropped at very low level, and we can see absolutely nothing to do with environmental remediation or weather control from these low-level drops that have been reported all over the United States. And I myself witnessed one of these C-130s spraying Pagosa Springs, Colorado, last summer, at 500 feet over that town. Mike, what would those chemicals mean to you?
+Let's be very careful to make a very strong distinction here. The good samples that I've gotten with my colleague Erminia Cassani, a very well-trained health researcher and reporter, have been from low level drops of a gel-like, possibly polymer, Mike, material.
+
+[01:22:38] Mike Castle:  
+I think I heard them talking about that.
+
+[01:22:39] William Thomas:  
+Okay, this is low level. This is from C-130 type turboprop aircraft. We have two very good samples, a year apart, half a half of the country apart, and we have found a variety of toxic molds and Pseudomonas fluorescens and a marker from a distant coral reef out in the ocean somewhere that would enable these samples to be passed under, I presume, a black light and identified very, very quickly. Those samples matched in their main pathogenic components, and I stress that these were highly pathogenic to the point where the lab that did the testing on both samples asked Erminia Cassani where she had gotten this biohazard material, and was very concerned because they could not find research data on some of it. It was restricted information. We have a cocktail of pathogens causing upper respiratory disease dropped at very low level, and we can see absolutely nothing to do with environmental remediation or weather control from these low-level drops that have been reported all over the United States. And I myself witnessed one of these C-130s spraying Pagosa Springs, Colorado, last summer, at 500 feet over that town. Mike, what would those chemicals mean to you?
 
 [01:24:07] Mike Castle:  
 Well, I was going to ask you a question first, William. Do you have any indication that these were genetically mutated strains of anything?
 
 [01:24:16] William Thomas:  
-Yes, because that takes it into a totally different realm. Absolutely, we need molecular level analysis of these samples. However, we did find a restrictor enzyme in the central United States sample that is used by research labs to restrict or cut DNA to transfer it from one organism to another.
+Yes.
+
+[01:24:16] Mike Castle:  
+Because that takes it into a totally different realm.
+
+[01:24:19] William Thomas:  
+Absolutely, we need molecular level analysis of these samples. However, we did find a restrictor enzyme in the central United States sample that is used by research labs to restrict or cut DNA to transfer it from one organism to another.
 
 [01:24:38] Mike Castle:  
 Okay, well that's where it gets very, very scary because of the genetically mutated strains of anything in the case of bacteria, I mean they can genetically mutate bacteria to melt ice. They've actually done that.

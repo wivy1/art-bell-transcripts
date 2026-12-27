@@ -1382,19 +1382,19 @@ Well, I'm quoting him. We made it up. We made it up. We verified that my quote w
 If your contention to him that we did testing there was correct, we made it up, but we never contended that. We contended that their computer systems, one of many places that we went, many better illustrated our test procedures, and as you and many who have read the test publications know, that De Anza was not one of the places where we did testing, but was one of the places where we auditioned a computer system, which we later purchased. I was a De Anza owner. I was a Via Video owner. Each under particular arrangements, and after years of testing the Meier case at various substantial laboratories, which you know in fact happened, you selected to isolate one particular place where you could find a confederate who would collaborate with you for whatever the reason, who's this confederate?
 
 [01:51:01] Art Bell:  
-I would like to add something here. Words do have consequences, and I'm addressing this to you, Kal. I mean, they really do. As you found out when you said them with reference to me, which was a mistake, which eventually you did apologize for. They have consequences. They hurt people. Now you have said of Jim Dilettoso that he is a fraud. That's a very strong word, and you have said a con artist, and that's an extremely strong word. Now it's my understanding that some of Jim's backers, as a result of these words appearing in the new Phoenix New Times, are words equivalent to that, have backed out. Is that true, Jim?
+I would like to add something here. Words do have consequences, and I'm addressing this to you, Kal. I mean, they really do. As you found out when you said them with reference to me, which was a mistake, which eventually you did apologize for. They have consequences. They hurt people. Now you have said of Jim Dilettoso that he is a fraud. That's a very strong word, and you have said a con artist, and that's an extremely strong word. Now it's my understanding that some of Jim's backers, as a result of these words appearing in the new- the Phoenix New Times, or words equivalent to that, have backed out. Is that true, Jim?
 
 [01:51:45] Jim Dilettoso:  
-Correct.
+That is correct.
 
 [01:51:45] Art Bell:  
 So you've lost funding.
 
 [01:51:47] Jim Dilettoso:  
-Well, I can regain my credibility by being absolute and direct with people in my immediate dialogue with them. But the day to day issues are that the New Times story was in the immediacy after the event very devastating to you.
+Well, I can regain my credibility by being absolute and direct with people in my immediate dialogue with them. But the day to day issues are that the New Times story was in the immediacy after the event very devastating.
 
 [01:52:06] Art Bell:  
-Yes, Kal. In messages, you have clearly stated that you thought that that Jim had in essence bilked people. I'll use that word, bilked people out of money. Is that accurate?
+To you, yes. Kal, in messages, you have clearly stated that you thought that that Jim had in essence bilked people. I'll use that word, bilked people out of money. Is that accurate?
 
 [01:52:23] Kal Korff:  
 I don't. I'd have to have those messages in front of me.

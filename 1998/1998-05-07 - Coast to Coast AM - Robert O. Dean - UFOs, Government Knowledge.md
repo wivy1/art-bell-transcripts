@@ -970,11 +970,29 @@ But this object that you've just been quoting about, what the RAF is talking abo
 [01:03:03] Art Bell:  
 Ah, yes, I know. And I again, I don't mean in any way to worry you, but you know that same Wave Rider fax that was up there that caused you so much grief. It made a prediction about a triangular craft observed headed from the British area toward America across the North Atlantic. It predicted that.
 
-[01:03:35] Robert O. Dean:  
-Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley. Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object covered over the Indian Point nuclear reactor for over an hour. Thousands of people had stopped on the freeways and were looking at this thing. And then we had a similar flap in Belgium, where the big black triangles were being spotted, and now they're being spotted all over northern England.
+[01:03:32] Robert O. Dean:  
+Mm-hmm. Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley. Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object covered over the Indian Point nuclear reactor for over an hour.
+
+[01:04:04] Art Bell:  
+Ah.
+
+[01:04:05] Robert O. Dean:  
+Thousands of people had stopped on the freeways and were looking at this thing. And then we had a similar flap in Belgium,
+
+[01:04:12] Art Bell:  
+Oh, yes.
+
+[01:04:12] Robert O. Dean:  
+Where the big black triangles were being spotted, and now they're being spotted all over northern England.
 
 [01:04:18] Art Bell:  
-And that's what I saw myself. That's my big black triangle.
+And that's what I saw myself.
+
+[01:04:20] Robert O. Dean:  
+And, uh-
+
+[01:04:20] Art Bell:  
+That's what I saw. Big black triangle.
 
 [01:04:21] Robert O. Dean:  
 I've made a prediction, and I don't like to be a prophet or a preacher here, but I've been made a prediction that we're going to be seeing more and more and more of this, because frankly, Art, I think that the process is underway, that we're going to be gently and carefully indoctrinated as to what's really happening.

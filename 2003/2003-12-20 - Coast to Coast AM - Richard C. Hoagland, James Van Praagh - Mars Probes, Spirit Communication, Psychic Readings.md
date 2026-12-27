@@ -500,13 +500,13 @@ That dove into the Pacific just off Chile.
 All right. I'm finally on your page. Where do you want me to go?
 
 [00:25:47] Richard C. Hoagland:  
-Okay, go scroll down on the left-hand side of the main page. By the way, this is our new look for Enterprise
+Okay, go scroll down on the left-hand side of the main page. By the way, this is our new look for Enterprise.
+
+[00:25:54] Art Bell:  
+Oh, yes.
 
 [00:25:54] Richard C. Hoagland:  
-UVA
-
-[00:25:55] Richard C. Hoagland:  
-Graphics. What do you think?
+Courtesy of VA Graphics. What do you think?
 
 [00:25:57] Art Bell:  
 Well, very nice. Okay,
@@ -518,13 +518,19 @@ They've done a really terrific job, and we're going to have some surprises when 
 All right, take me left hand side.
 
 [00:26:06] Richard C. Hoagland:  
-Scroll down past the ET conference box, which we'll talk about. You know, we haven't really had a show since we did the God, Man, and ET conference.
+Scroll down past the ET conference box, which we'll talk about. You know, we haven't really had a show since we did the God, Man, and ET conference in Wisconsin.
 
 [00:26:15] Art Bell:  
-Okay, concentrate. Okay, here we are. The Light Finally Dawns at Cydonia. Exactly.
+Okay, concentrate. Okay, here we are.
+
+[00:26:17] Richard C. Hoagland:  
+I am concentrating.
+
+[00:26:17] Art Bell:  
+The Light Finally Dawns at Cydonia.
 
 [00:26:20] Richard C. Hoagland:  
-Click on that.
+Exactly. Click on that.
 
 [00:26:20] Art Bell:  
 Okay.
