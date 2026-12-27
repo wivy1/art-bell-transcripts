@@ -1643,7 +1643,7 @@ Thank you. Have a good morning. Art, I took a spin on your web page tonight. Thi
 Here's yet another entry in the message from another star system. If I were sending it, would be, quote, "Could you come, come over and play?" Patricia in Woodstock, Illinois. Could you come over and play? Yeah, but I can't stay the night. Wild card line. You're on the air,
 
 [01:59:54] Caller 23 (Radio Free America):  
-Radio free America.
+Radio Free America.
 
 [01:59:55] Art Bell:  
 Well, there's a voice.

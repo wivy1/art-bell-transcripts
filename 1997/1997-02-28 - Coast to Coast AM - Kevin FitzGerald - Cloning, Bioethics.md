@@ -1608,7 +1608,7 @@ Hi, John.
 I was wondering if you heard anything from the gentleman that called from Washington last week, and he was telling the story about the hole in Mel's hole.
 
 [02:46:06] Art Bell:  
-Oh, well, yes. We've got the final chapter of Mel's hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run. Yes.
+Oh, well, yes. We've got the final chapter of Mel's Hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run. Yes.
 
 [02:46:24] Caller 16 (John):  
 Yep. No word from him.

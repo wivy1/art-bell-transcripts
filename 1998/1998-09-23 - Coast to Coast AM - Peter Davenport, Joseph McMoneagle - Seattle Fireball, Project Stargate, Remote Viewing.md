@@ -673,7 +673,7 @@ Joe, hold on. We'll obviously pick up on that when we get back. Off into a whole
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:02:41] Art Bell:  
-The sounds of silence. The sounds of thought. Good morning, everybody. Joe McMoneagle is my guest. You ought to know who he is. The first, our nation's first remote viewer, number 001 for the government project Stargate. A man who just said that in a controlled experiment, he bent a metal surgical instrument inside a glass jar.
+The sounds of silence. The sounds of thought. Good morning, everybody. Joe McMoneagle is my guest. You ought to know who he is. The first, our nation's first remote viewer, number 001 for the government Project Stargate. A man who just said that in a controlled experiment, he bent a metal surgical instrument inside a glass jar.
 
 [01:03:20] Art Bell:  
 All right, we are about to, in a moment, open the lines. So if you have any questions for our nation's first remote viewer, Joe McMoneagle, now is a good time to call. You know what the numbers are, and I'm going to turn him over to you in a moment. But Joe, where did you do this? You bent a surgical instrument inside a glass jar. This was an experiment done where, under what conditions?

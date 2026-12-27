@@ -426,7 +426,7 @@ One of the engineers relayed eventually told me that the FCC said we're aware of
 Oh.
 
 [00:28:17] Harry Helms:  
-And the other one who knows some people who work up at the Nevada test site said, "It's actually some project they're working on out at S4."
+And the other one who knows some people who work up at the Nevada Test Site said, "It's actually some project they're working on out at S4."
 
 [00:28:27] Art Bell:  
 S4.

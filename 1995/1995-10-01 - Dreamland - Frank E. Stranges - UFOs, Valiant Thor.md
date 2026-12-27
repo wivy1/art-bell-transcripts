@@ -1100,7 +1100,7 @@ How ya doin'. I have a couple of real quick questions for ya.
 Alright.
 
 [01:15:33] Caller 4 (Mike):  
-OK. Number 1, there was a lot of talk going on about a couple weeks ago, or maybe longer, uh, about the possibility that project Blue Book was completely fictitious. It was made up as a cover to divert people's attention away from the real facts of the Roswell incident and all the other UFO incidents.
+OK. Number 1, there was a lot of talk going on about a couple weeks ago, or maybe longer, uh, about the possibility that Project Blue Book was completely fictitious. It was made up as a cover to divert people's attention away from the real facts of the Roswell incident and all the other UFO incidents.
 
 [01:16:04] Art Bell:  
 Yes.
@@ -1112,7 +1112,7 @@ Do you want my opinion?
 Yeah.
 
 [01:16:09] Frank E. Stranges:  
-You can put project Blue Book in the same category as the Warren Report.
+You can put Project Blue Book in the same category as the Warren Report.
 
 [01:16:17] Caller 4 (Mike):  
 Oh! OK. And, my other question is, uh, for Art. I, uh, sent you a letter a few weeks ago and I was wondering if you had received it. It was in a black envelope? And I discussed about being your field reporter for the Hale-Bopp comet? I would help you talk it in from out in the field?

@@ -5,19 +5,19 @@
 **Topics:** Mel's Hole, Holiday Replay Compilation  
 
 [00:00:29] Unknown Speaker 1:  
-This is a special holiday rebroadcast of Coast to Coast AM with Art Bell. From January 29th and December 20th of this year, it's Art and his guest Mel Waters talking about Mel's hole. And now the best of Coast to Coast AM.
+This is a special holiday rebroadcast of Coast to Coast AM with Art Bell. From January 29th and December 20th of this year, it's Art and his guest Mel Waters talking about Mel's Hole. And now the best of Coast to Coast AM.
 
 [00:00:49] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:23] Art Bell:  
-Mel Waters has appeared on Coast to Coast AM several times over the years. Now many may remember his accounts of the mysterious hole on his property in Central Washington, which appeared to have no bottom. The hole was, by Mel's account, measured to a depth of 80,000 feet, utilizing fishing line and a weight. Since Mel's first appearance on the show, many strange, fascinating, and rather unfortunate things have happened to Mel and the people somehow related to the hole. In a moment, it's back to Mel's hole and more. And now, here he is. From you know, I don't know where he is right now. Mel Waters. Mel, welcome to the program.
+Mel Waters has appeared on Coast to Coast AM several times over the years. Now many may remember his accounts of the mysterious hole on his property in Central Washington, which appeared to have no bottom. The hole was, by Mel's account, measured to a depth of 80,000 feet, utilizing fishing line and a weight. Since Mel's first appearance on the show, many strange, fascinating, and rather unfortunate things have happened to Mel and the people somehow related to the hole. In a moment, it's back to Mel's Hole and more. And now, here he is. From you know, I don't know where he is right now. Mel Waters. Mel, welcome to the program.
 
 [00:02:07] Mel Waters:  
 I'm here in the Pacific Northwest.
 
 [00:02:09] Art Bell:  
-Somewhere in the Pacific Northwest. That'll do. First of all, it's great to hear from you, and I guess we heard from you, Mel. Because what were you out somewhere when we did a rebroadcast of the original Mel's hole thing?
+Somewhere in the Pacific Northwest. That'll do. First of all, it's great to hear from you, and I guess we heard from you, Mel. Because what were you out somewhere when we did a rebroadcast of the original Mel's Hole thing?
 
 [00:02:22] Mel Waters:  
 Yeah, yeah. I guess this was last week, sometime, and I was coming back from Nevada, and we turned up. I get a lot of rides from truckers.
@@ -2051,7 +2051,7 @@ All right. I tell you what. Don't say a word. Good place to hang everybody up. B
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:22:20] Art Bell:  
-It is Mondays can be pretty strange. Tuesdays, obviously, as well, and Wednesday mornings early, definitely. My guest is Mel Waters of Mel's hole fame, and now we've got a new hole, and this one's really something. And something about a sheep coming up in a moment. All right, just about to get back to Mel Waters, and he had brought up the subject of a sheep, which apparently they were considering lowering 1,500 feet into the hole. Now, we were having fun last week with Mel's hole, talking about it a little bit. We knew he was going to be on, and somebody said, "Well, why not toss a cat down Mel's hole and see what happens?" Now, of course, you know I'm a cat lover, and so this is not cruelty because nobody is seriously suggesting tossing a cat down Mel's hole, but some very creative person, with a Sound Blaster and some talent and a little manipulation, created what it would sound like if a cat were to be tossed in Mel's hole. It's meant obviously as pure comedy. This is not actually a cat being tossed in Mel's hole, but here is the way he represented it would sound. It's the second one that gets me, not the first one. The first one is pretty good, as you hear the sort of the echo of the cat disappearing down the hole. It's the second little one. There he goes. That was what somebody thought it would sound like, Mel.
+It is Mondays can be pretty strange. Tuesdays, obviously, as well, and Wednesday mornings early, definitely. My guest is Mel Waters of Mel's Hole fame, and now we've got a new hole, and this one's really something. And something about a sheep coming up in a moment. All right, just about to get back to Mel Waters, and he had brought up the subject of a sheep, which apparently they were considering lowering 1,500 feet into the hole. Now, we were having fun last week with Mel's hole, talking about it a little bit. We knew he was going to be on, and somebody said, "Well, why not toss a cat down Mel's hole and see what happens?" Now, of course, you know I'm a cat lover, and so this is not cruelty because nobody is seriously suggesting tossing a cat down Mel's hole, but some very creative person, with a Sound Blaster and some talent and a little manipulation, created what it would sound like if a cat were to be tossed in Mel's hole. It's meant obviously as pure comedy. This is not actually a cat being tossed in Mel's hole, but here is the way he represented it would sound. It's the second one that gets me, not the first one. The first one is pretty good, as you hear the sort of the echo of the cat disappearing down the hole. It's the second little one. There he goes. That was what somebody thought it would sound like, Mel.
 
 [01:24:11] Mel Waters:  
 Oh my goodness!

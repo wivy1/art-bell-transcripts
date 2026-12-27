@@ -572,7 +572,7 @@ All right.
 I like cliffhangers, so we'll come directly back to this. Lyn Buchanan, Joe McMoneagle, and Paul Smith, all members of Project Stargate, the U.S. military's remote viewing project, are my guests. It is a gathering of eagles, and it's kind of rare. So stick with us. Interesting stuff, and you just heard what's coming.
 
 [01:06:50] Art Bell:  
-My guests Lyn Buchanan, Joe McMoneagle, and Paul Smith, all back within several hundred miles of Washington D.C. one way or the other, all involved in the military's project Stargate. They'll be right back.
+My guests Lyn Buchanan, Joe McMoneagle, and Paul Smith, all back within several hundred miles of Washington D.C. one way or the other, all involved in the military's Project Stargate. They'll be right back.
 
 [01:09:28] Art Bell:  
 All right, back now to Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen. We left off at an interesting point. I had asked whether anybody had remote viewed Jesus. Was he on this earth? Was he the son of God? What do you know, if anything?

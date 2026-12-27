@@ -365,7 +365,7 @@ I wanted to spend all of my time in it, so I stepped down to do it.
 Fascinating, and you then so your total involvement with the military project was how long?
 
 [00:41:28] Edward A. Dames:  
-It was about five years with the remote viewing unit, and in that five years, I developed the training protocols that were used up until the end of the unit's history, just prior to the project Stargate.
+It was about five years with the remote viewing unit, and in that five years, I developed the training protocols that were used up until the end of the unit's history, just prior to the Project Stargate.
 
 [00:41:42] Art Bell:  
 So you wrote the manual.
