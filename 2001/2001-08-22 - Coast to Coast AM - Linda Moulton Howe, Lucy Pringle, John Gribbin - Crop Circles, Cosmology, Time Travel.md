@@ -2598,7 +2598,7 @@ Hello, Art. Hi there. I have a question to ask you. I heard you talk several tim
 Passed right over our heads, my wife and myself.
 
 [03:15:24] Caller 26:  
-Well, I saw one that was in a V shape, and I was looking at it through a pair of binoculars-a ten by fifty pair of binoculars. Only this thing stood up on its end. I mean, it looked like a pyramid in the sky.
+Well, I saw one that was in a V shape, and I was looking at it through a pair of binoculars-a 10 by 50 pair of binoculars. Only this thing stood up on its end. I mean, it looked like a pyramid in the sky.
 
 [03:15:43] Art Bell:  
 Oh, you're kidding!

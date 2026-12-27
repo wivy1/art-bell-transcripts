@@ -2989,7 +2989,7 @@ Right off of Midway. When we were cleaning up the Midway, yes, like we were clea
 Uh huh.
 
 [02:32:29] Caller 42 (Scott):  
-And we found this chip, just like little six by six chip. And next thing we know, we have some divers coming in on our ship, and we had a bunch of brass, and we had this is the first time we ever locked our hangar bay doors on the aircraft carrier.
+And we found this chip, just like little 6 by 6 chip. And next thing we know, we have some divers coming in on our ship, and we had a bunch of brass, and we had this is the first time we ever locked our hangar bay doors on the aircraft carrier.
 
 [02:32:44] Art Bell:  
 Really.

@@ -400,7 +400,7 @@ Which is just it's another affirmation that there is a global cry going out for 
 They don't.
 
 [01:11:02] Robert Ghost Wolf:  
-So, like, you know, how can you complain about what you're getting from the supermarket when all you had to do is go out in your backyard and plant a ten by ten lot, that plot, and you would have enough to eat for the whole year?
+So, like, you know, how can you complain about what you're getting from the supermarket when all you had to do is go out in your backyard and plant a 10 by 10 lot, that plot, and you would have enough to eat for the whole year?
 
 [01:11:12] Art Bell:  
 Could it be that people? I what's the right word? What's the right way to put this? People have accepted the fact that the change is going to occur, and they're simply apathetic about it in their hearts. I mean, I wrote a book, as you know, called The Quickening, and I know that's going on, and most of my audience knows it's going on. It documents what's happening. It doesn't say what's going to happen because I don't know. You more likely would have knowledge about that. I just know what's happening. But I wonder if people have sort of just accepted this as one of those things that's so far beyond the realm of their personal ability to create change that they just throw up their hands and they're just going to sit back and become spectators.

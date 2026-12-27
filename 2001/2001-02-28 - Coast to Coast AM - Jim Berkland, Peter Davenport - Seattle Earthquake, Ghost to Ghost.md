@@ -1425,7 +1425,7 @@ So I look to the library, which is about 500 feet away, and there are glass Fren
 Really?
 
 [01:42:23] Caller 6 (Melissa):  
-Yeah. Revealing a hidden back room that is basically a shrine to this woman. There's a sepia toned picture on the wall that's probably two by three feet with a carved wood frame, hanging really far up above a fireplace. And I try to walk in the room, and I can't.
+Yeah. Revealing a hidden back room that is basically a shrine to this woman. There's a sepia toned picture on the wall that's probably 2 by 3 feet with a carved wood frame, hanging really far up above a fireplace. And I try to walk in the room, and I can't.
 
 [01:42:45] Art Bell:  
 What do you mean you can't?

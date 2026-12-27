@@ -1994,7 +1994,7 @@ Sure.
 All right.
 
 [01:39:58] Wayne Green:  
-My booklets are all six by nine. So.
+My booklets are all 6 by 9. So.
 
 [01:40:01] Art Bell:  
 And if you want a list of all the books, you're crazy. If you don't read plus more, that's five bucks.

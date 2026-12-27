@@ -1181,7 +1181,7 @@ It was actually sort of bang on. I mean, spot on in the sense that where I was u
 Right?
 
 [01:09:46] Clif High:  
-And they have an ability to have an arbitrary space. So I wanted something big, so I just defined an area that was sixty by sixty by sixty. And I was used to seeing these little dots representing a collection of information, a data set, if you will, moving about in a more or less chaotic and semi-random fashion. Bearing in mind that each one might represent a company or how somebody felt about an industry or something like this, because we were economically focused. And then one day in June, about the same time I started discussing things with George in 2001, I noticed that we had a sudden shift, and all of a sudden these chaotic little darting dots started taking the shape of a dumbbell, and I was rather astounded.
+And they have an ability to have an arbitrary space. So I wanted something big, so I just defined an area that was 60 by 60 by 60. And I was used to seeing these little dots representing a collection of information, a data set, if you will, moving about in a more or less chaotic and semi-random fashion. Bearing in mind that each one might represent a company or how somebody felt about an industry or something like this, because we were economically focused. And then one day in June, about the same time I started discussing things with George in 2001, I noticed that we had a sudden shift, and all of a sudden these chaotic little darting dots started taking the shape of a dumbbell, and I was rather astounded.
 
 [01:10:31] Art Bell:  
 A dumbbell,

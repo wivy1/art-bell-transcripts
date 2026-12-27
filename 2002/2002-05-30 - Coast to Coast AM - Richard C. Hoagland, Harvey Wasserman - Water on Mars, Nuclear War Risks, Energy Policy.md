@@ -419,7 +419,7 @@ I held up. We have it on tape. I will. I will send you a tape part. It's kind of
 The big
 
 [00:23:37] Richard C. Hoagland:  
-Sixteen by twenty print that I had mounted.
+16 by 20 print that I had mounted.
 
 [00:23:39] Art Bell:  
 Yes.
