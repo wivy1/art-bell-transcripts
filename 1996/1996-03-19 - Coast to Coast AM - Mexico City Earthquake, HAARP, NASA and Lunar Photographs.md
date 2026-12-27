@@ -1583,7 +1583,7 @@ He's the writer for Babylon 5.
 Oh, I see. Yes, I absolutely sure I would. I would. I'm very open to just about everything. Thank you very much for the call. By the way, do you know what? Nevada is the fastest growing state in the union, and there was just a newspaper article indicating Pahrump, Nevada, where I live, is the fastest growing town in Nevada. Do you realize that makes us the fastest growing town in the whole country? Yikes!
 
 [01:43:08] Art Bell:  
-With all mixed up phone lines this morning, here's another fax. Art confirming from here in Michigan, we cannot dial five zero three three, the east of the Rockies line. Signed, the Sage. Well, yeah, What what has happened here is we've kind of gone to work one way or the other on all of the lines, and so there's problems more or less on all of the lines. Let us muddle through and get it corrected as we can. West of the Rockies, you're on the air. Hello,
+With all mixed up phone lines this morning, here's another fax. "Art, confirming from here in Michigan, we cannot dial five zero three three, the east of the Rockies line." Signed, the Sage. Well, yeah, What what has happened here is we've kind of gone to work one way or the other on all of the lines, and so there's problems more or less on all of the lines. Let us muddle through and get it corrected as we can. West of the Rockies, you're on the air. Hello,
 
 [01:43:45] Caller 26:  
 Art. I'm calling. I'd like to say two things. I and I love your show.

@@ -1152,7 +1152,7 @@ So you see the satellite come out. You see the tether, which is long, a mile lon
 12 miles long, the tether, and it breaks away and floats away from the space shuttle to a distance of about what?
 
 [01:37:30] David B. Sereda:  
-Starting camera is about 77 miles away, drifting to a hundred.
+Starting camera is about 77 miles away, drifting to 100.
 
 [01:37:35] Art Bell:  
 Right.

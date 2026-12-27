@@ -155,7 +155,7 @@ Yes.
 Okay.
 
 [00:21:08] Caller 1:  
-Okay. In 1900, there was no leap day because even though 1900 is a multiple of four, 1900 is a multiple of a hundred. So there are two exceptions. The first exception is every fourth year that's also a multiple of a hundred.
+Okay. In 1900, there was no leap day because even though 1900 is a multiple of four, 1900 is a multiple of 100. So there are two exceptions. The first exception is every fourth year that's also a multiple of 100.
 
 [00:21:30] Art Bell:  
 Okay.
@@ -167,7 +167,7 @@ Okay, you're with me so far.
 Yes.
 
 [00:21:33] Caller 1:  
-Because 1900 ended in zero zero because it was a multiple of a hundred, there was no leap day that year.
+Because 1900 ended in zero zero because it was a multiple of 100, there was no leap day that year.
 
 [00:21:39] Art Bell:  
 Okay.

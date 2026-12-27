@@ -995,7 +995,7 @@ Now the only way we can get those out is to destroy that embryo.
 Yes. All right. Well, my question then would be, ideally, if you were able to do it, how far would you let the embryo develop to get the to harvest the best stem cells?
 
 [01:11:17] Ronald Munson:  
-They need to be only until the stage of about five hundred, about five days' worth of development.
+They need to be only until the stage of about 500, about five days' worth of development.
 
 [01:11:24] Art Bell:  
 Five days.

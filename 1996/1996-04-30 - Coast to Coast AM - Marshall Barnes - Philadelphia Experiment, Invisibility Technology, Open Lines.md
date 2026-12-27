@@ -3490,7 +3490,7 @@ Point of interest, and they are so exciting. You gotta see them sometime. And th
 Ho!
 
 [03:02:52] Art Bell:  
-There's a little piece of piano in the middle of this. It drives me absolutely nuts. Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell. Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this song.
+There's a little piece of piano in the middle of this. It drives me absolutely nuts. "Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell." Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this song.
 
 [03:03:27] Art Bell:  
 Hello, Mr. Bishop. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. I know it's coming up. About now. Oh, that do something to your spine. Let's go lay down on the thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.

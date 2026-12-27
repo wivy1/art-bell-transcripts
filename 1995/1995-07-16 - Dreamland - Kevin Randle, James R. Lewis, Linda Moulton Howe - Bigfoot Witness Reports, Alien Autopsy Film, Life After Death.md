@@ -1143,7 +1143,7 @@ Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, 
 [01:23:16] Art Bell:  
 Boy, that's a good start. That's something. Thank you very much, St. Louis, Missouri.
 
-Art Bell and guest. This is a fax. Dave from Redwood City says, Robert Monroe was definitely on the right track. I've had some of the same experiences. The power of will is awesome, but only if your will is allowed. Rudolf Steiner best explains it. The theory of dimensions, belief systems, and vibrational frequencies is the key to the whole process.
+"Art Bell and guest." This is a fax. Dave from Redwood City says, "Robert Monroe was definitely on the right track. I've had some of the same experiences. The power of will is awesome, but only if your will is allowed. Rudolf Steiner best explains it. The theory of dimensions, belief systems, and vibrational frequencies is the key to the whole process."
 
 And doctor, it sounds to me like that's about the same place or belief system you've developed as a result of all of this. Is that correct?
 

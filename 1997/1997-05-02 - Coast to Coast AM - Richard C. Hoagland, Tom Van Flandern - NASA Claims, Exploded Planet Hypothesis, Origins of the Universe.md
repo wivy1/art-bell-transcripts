@@ -1223,7 +1223,7 @@ at 60,000,000 miles-
 Yes.
 
 [01:43:44] Richard C. Hoagland:  
-as the smallest object, then at 93,000,000 miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than thirteen.
+as the smallest object, then at 93,000,000 miles, which is one third farther away, the object you could see, the smallest object, is one third bigger, right? So it's one third bigger than 13.
 
 [01:43:56] Art Bell:  
 Right.

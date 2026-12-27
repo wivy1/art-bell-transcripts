@@ -519,7 +519,7 @@ Yeah, fire away.
 There's 50 manuscripts left. 50 manuscripts. 50 manuscripts left, and they can get that up on my website.
 
 [01:35:20] Art Bell:  
-His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty?
+His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only 50?
 
 [01:35:30] Robert Ghost Wolf:  
 There's fifty left, and then they're going to have to wait for the book.

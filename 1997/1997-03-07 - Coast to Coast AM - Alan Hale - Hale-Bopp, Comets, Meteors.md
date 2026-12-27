@@ -1147,7 +1147,7 @@ At least once.
 At least once.
 
 [01:22:49] Alan Hale:  
-Yeah, and that was about 4,200 years ago. The reason that's different from the twenty-four hundred figure I just gave you is I mentioned a little while earlier that it passed close to Jupiter last year on its way in, and that shortened its orbit over a period somewhat.
+Yeah, and that was about 4,200 years ago. The reason that's different from the 2,400 figure I just gave you is I mentioned a little while earlier that it passed close to Jupiter last year on its way in, and that shortened its orbit over a period somewhat.
 
 [01:23:02] Art Bell:  
 Are we able to predict where it will cross next time?

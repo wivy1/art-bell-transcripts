@@ -992,7 +992,7 @@ Well, this is odd. I had the fax a little while ago regarding Bexar County. That
 It's Ryan Net R Y A N N E T dot com slash Wolf Lodge.
 
 [01:34:06] Art Bell:  
-All right, there it is. And this question for you: Will you please ask Mr. Ghost Wolf if he would want to live in Northern California right now? A simple yes or no will do. Signed, Nervous in Palo Alto.
+All right, there it is. And this question for you: "Will you please ask Mr. Ghost Wolf if he would want to live in Northern California right now? A simple yes or no will do." Signed, Nervous in Palo Alto.
 
 [01:34:19] Robert Ghost Wolf:  
 I definitely wouldn't live in Palo Alto, and you're better in Nevada.

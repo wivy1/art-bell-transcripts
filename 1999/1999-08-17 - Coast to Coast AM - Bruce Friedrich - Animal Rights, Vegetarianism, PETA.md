@@ -2926,7 +2926,7 @@ I can't even. You know, we're so far from that reality. 1 million people a year 
 How many- how many vegetarians die every year?
 
 [02:49:35] Bruce Friedrich:  
-I'm not sure, but the net total, the net gain, is about a million a year, and according to the National Restaurant Association, 20% of college students identify themselves as vegetarians. And you know the point you make is certainly legitimate. Some of them probably are eating some meat, but it's still very exciting. And the vegetarian world is coming, and it's coming voluntarily because people are realizing that they don't have to eat meat; they'll be healthier without it. It's the only environmentally sound choice, and it's also the only choice that gives even you know a mild nod to animal welfare.
+I'm not sure, but the net total, the net gain, is about 1 million a year, and according to the National Restaurant Association, 20% of college students identify themselves as vegetarians. And you know the point you make is certainly legitimate. Some of them probably are eating some meat, but it's still very exciting. And the vegetarian world is coming, and it's coming voluntarily because people are realizing that they don't have to eat meat; they'll be healthier without it. It's the only environmentally sound choice, and it's also the only choice that gives even you know a mild nod to animal welfare.
 
 [02:50:09] Art Bell:  
 Yeah, but for somebody who said a little while ago that he didn't care if they burn down every McDonald's, which is arson, arson, arson times gazillions.

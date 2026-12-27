@@ -928,7 +928,7 @@ Starfire, the most compelling piece of evidence that you presented tonight, in m
 Correct.
 
 [02:17:16] Art Bell:  
-Dave in Fort Myers, Florida, fast blast the following: Art, it's hard to believe someone when they say they had video proof of an event now for eight years, but they don't want to release it to the public. And that's you know, it's fair. It's fair comment.
+Dave in Fort Myers, Florida, fast blast the following: "Art, it's hard to believe someone when they say they had video proof of an event now for eight years, but they don't want to release it to the public." And that's you know, it's fair. It's fair comment.
 
 [02:17:34] Starfire Tor:  
 Well, actually, Dave, I've had very similar evidence that goes back farther than that. My interest is the research and to get it right and to not just to go to the public and say, oh, look what I found, oh, look what I have. That's-

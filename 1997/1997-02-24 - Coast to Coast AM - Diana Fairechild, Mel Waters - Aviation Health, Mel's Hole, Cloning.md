@@ -1315,7 +1315,7 @@ Most pilots don't smoke anymore.
 Well, go ahead, Diana.
 
 [01:21:32] Diana Fairechild:  
-Oh, I remember that at some point, if one of the pilots, the first officer, the captain, goes to the lavatory, the other one has to automatically go on oxygen. Is that at fourteen thousand or ten thousand?
+Oh, I remember that at some point, if one of the pilots, the first officer, the captain, goes to the lavatory, the other one has to automatically go on oxygen. Is that at 14,000 or 10,000?
 
 [01:21:45] Caller 8:  
 It's at 25,000 feet or above.

@@ -175,7 +175,7 @@ All righty, but I'm a truck driver, and I was running up to Albany, Georgia, abo
 Right.
 
 [00:30:04] Caller 4 (Frank):  
-And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about sixty. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about 60 miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was. It
+And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about 60. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about 60 miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was. It
 
 [00:30:31] Art Bell:  
 That well now? Let me understand. You said in front of you. Do you mean that it just kind of cut across the road in front of you?

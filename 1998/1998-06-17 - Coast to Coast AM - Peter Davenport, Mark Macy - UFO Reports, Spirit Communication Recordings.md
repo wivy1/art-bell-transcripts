@@ -2471,7 +2471,7 @@ All right, I'll see what I can find out.
 Terrific! Thanks so much. Thank you.
 
 [03:53:11] Art Bell:  
-Somebody faxes the following: Art, how can you say you have a system that locks in, referring to my phone lines, when it fails three nights in a row? Isn't that what they call an oxymoron? I hope you have a warranty on it. Signed, Dusty. Dusty, it does precisely what it is advertised to do, and it locks in a phone line on my end. Now, Dusty, that is not a guarantee that the phone company will not do a disconnect, or that a disconnect will not occur elsewhere. It only guarantees a disconnect will not occur on my end. It locks nothing through the phone company. So I hope you understand. West of the Rockies, you're on the air.
+Somebody faxes the following: "Art, how can you say you have a system that locks in," referring to my phone lines, "when it fails three nights in a row? Isn't that what they call an oxymoron? I hope you have a warranty on it." Signed, Dusty. Dusty, it does precisely what it is advertised to do, and it locks in a phone line on my end. Now, Dusty, that is not a guarantee that the phone company will not do a disconnect, or that a disconnect will not occur elsewhere. It only guarantees a disconnect will not occur on my end. It locks nothing through the phone company. So I hope you understand. West of the Rockies, you're on the air.
 
 [03:53:55] Caller 20:  
 Yes, Art.

@@ -1007,7 +1007,7 @@ Huh? Actually, having to heat it in a land where it gets up to 117 degrees.
 Yeah, maybe you wouldn't have to heat it, but you would certainly save on your compressor wear and tear if you can you know have a place.
 
 [01:07:22] Art Bell:  
-Well, actually, sixty-five is just a very comfortable temperature for me.
+Well, actually, 65 is just a very comfortable temperature for me.
 
 [01:07:25] Jim Bell:  
 Well, but you're fighting the 117 on the outside, and if your house was really well insulated, or you could, you know, go down there and kind of shut it off from the rest of the house.

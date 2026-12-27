@@ -116,10 +116,10 @@ My God!
 People down here ignore it, though. I mean, they still go out without hats, and they don't put their sunscreen on. They don't wear sunglasses all the time, and cancers are picking up.
 
 [00:20:23] Art Bell:  
-Holy smokes! Twelve? Did you said twelve to fifteen?
+Holy smokes! 12? Did you said 12 to 15?
 
 [00:20:26] Stan Deyo:  
-Yep. Oh yeah, twelve is kind of average here.
+Yep. Oh yeah, 12 is kind of average here.
 
 [00:20:30] Art Bell:  
 God, you know what? I live in the desert. We've got a lot of sun, and we get threes and fours a lot. I've actually got a little test kit myself, and I can go out there and take a look. But it's typically three and four, twelve to fifteen. Good lord! All right. I see Melbourne. Where would you be from there?

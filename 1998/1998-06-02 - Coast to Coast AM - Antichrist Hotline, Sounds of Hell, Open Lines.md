@@ -2290,7 +2290,7 @@ Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-
 Yeah.
 
 [01:50:23] Caller 31:  
-And if you take Enoch's sixty-five birth years away.
+And if you take Enoch's 65 birth years away.
 
 [01:50:28] Art Bell:  
 Yeah.

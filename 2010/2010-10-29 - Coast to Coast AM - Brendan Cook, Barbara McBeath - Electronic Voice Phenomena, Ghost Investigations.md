@@ -1338,7 +1338,7 @@ And we've actually had two people say that it was a Polish Christmas carol, but 
 Okay, good enough. All right, you two stand by. Break time. I don't want to forget the break. We'll be right back.
 
 [01:40:58] Art Bell:  
-Well, okay. Tony in Medford, Oregon has kind of an interesting question. Art, would you please ask your guests if they've ever picked up EVPs of animals, dogs, cats, so forth?
+Well, okay. Tony in Medford, Oregon has kind of an interesting question. "Art, would you please ask your guests if they've ever picked up EVPs of animals, dogs, cats, so forth?"
 
 [01:41:10] Barbara McBeath:  
 Yeah, we have. We've picked up growling.
