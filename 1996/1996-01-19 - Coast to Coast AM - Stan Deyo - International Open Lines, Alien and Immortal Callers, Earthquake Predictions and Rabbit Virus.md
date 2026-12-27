@@ -100,16 +100,16 @@ Yes, sir.
 And you were talking about how that might go to humans.
 
 [00:31:49] Art Bell:  
-Well, well, it could eventually, or it could go to another host like a mouse, like the hantavirus went to the mouse.
+Well, well, it could eventually, or it could go to another host like a mouse, like the hantavirus went to the mouse, for example.
 
 [00:31:58] Caller 2:  
-For that's what I was thinking.
+That's what I was thinking.
 
 [00:31:59] Art Bell:  
-Something
+Then-
 
 [00:31:59] Caller 2:  
-Like to the kangaroos.
+Something like to the kangaroos. I mean-
 
 [00:32:01] Art Bell:  
 And somebody called yesterday and said, "Well, you know, that doesn't mean it's going to jump to a human. No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
@@ -4026,13 +4026,13 @@ No, it's kind of grim.
 Grim.
 
 [03:12:46] Caller 35:  
-We're here to extract blood plasma
+We're here to extract blood plasma.
 
 [03:12:49] Art Bell:  
-Because
+Oh, no.
 
 [03:12:49] Caller 35:  
-We use that by we need to take that back to our home planet and we pump it into our the turbines which pump out steam into our atmosphere.
+Because we use that by- We need to take that back to our home planet and we pump it into our the turbines which pump out steam into our atmosphere.
 
 [03:12:59] Art Bell:  
 You use blood for energy?

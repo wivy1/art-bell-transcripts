@@ -521,7 +521,7 @@ An email.
 Probably at Wright-Patterson Air Force Base, no doubt.
 
 [00:40:18] Hector Armstrong:  
-Huh. Could be, and that they are studying this right now. And then I think it would if I was a government official, then it would be logical for me to get this to keep this quiet at least for the time being.
+Uh-huh. Could be, and that they are studying this right now. And then I think it would if I was a government official, then it would be logical for me to get this to keep this quiet at least for the time being.
 
 [00:40:31] Art Bell:  
 Until you figured out what you were dealing with.

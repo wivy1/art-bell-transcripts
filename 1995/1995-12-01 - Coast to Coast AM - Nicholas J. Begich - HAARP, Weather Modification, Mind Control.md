@@ -883,7 +883,7 @@ However, next to that is a radio Magnetic Indicator that is reference to magneti
 So you're saying there was a you're speculating there was a change in magnetic north.
 
 [01:46:08] Caller 4 (Jim):  
-Yes, yes, and and also enough.
+Yes, yes, and and also enough to-
 
 [01:46:11] Art Bell:  
 And where again did this occur, please?
@@ -892,16 +892,19 @@ And where again did this occur, please?
 Around Whitehorse.
 
 [01:46:16] Art Bell:  
-Around
+Around-
 
-[01:46:16] Caller 4 (Jim):  
-That
+[01:46:16] Nicholas J. Begich:  
+That would-that would be within, you know, I mean HAARP is at Gakona, Alaska. Which, if you're familiar with that, it's not-that's not very far away.
 
-[01:46:17] Nicholas J. Begich:  
-Would that would be within you know I mean HAARP is that. Gakona, Alaska. Which, if you're familiar with that, it's not-that's not very far away. Arthur, you're within a few hundred miles of the HAARP transmitter.
+[01:46:26] Caller 4 (Jim):  
+I see.
+
+[01:46:27] Nicholas J. Begich:  
+You're within a few hundred miles of the HAARP transmitter.
 
 [01:46:29] Art Bell:  
-All right, sir. Well,
+All right, sir. Well, we-
 
 [01:46:30] Caller 4 (Jim):  
 We had no idea what was going on. And then later, we tried re-engaging the autopilot. One by one, they all worked fine. And the rest of the flight in Anchorage was uneventful.

@@ -3343,10 +3343,10 @@ Using that data and applying it to the amount of degradation we're seeing in the
 Now, why do I pick that time? Now, right away, that means they're not human. They're so far before. The only thing existing on Earth at a half a billion years, guys, was blue green algae.
 
 [02:42:21] Art Bell:  
-Well, of the pond
+Well, of the pres-
 
 [02:42:23] Richard C. Hoagland:  
-Scum
+Pond scum.
 
 [02:42:23] Art Bell:  
 Of the present generation of humans.

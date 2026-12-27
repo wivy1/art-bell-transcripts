@@ -882,10 +882,10 @@ When are we expecting such an alignment?
 Ah, I say within nine months.
 
 [01:01:33] Art Bell:  
-Within
+Within nine months, yeah.
 
 [01:01:34] Krsanna Duran:  
-Nine months, yeah. And it will be, and I will. It will be relative to either it will it will be relative to June or December date.
+That's my gut. And it will be, and I will. It will be relative to either it will it will be relative to June or December date.
 
 [01:01:44] Art Bell:  
 All right, hold it there, Krsanna. We'll be back to you, and we'll get to the phones in a moment.
@@ -909,10 +909,10 @@ Okay, tell them where to go.
 Okay, the address is http
 
 [01:05:14] Art Bell:  
-Colon
+Right.
 
 [01:05:16] Krsanna Duran:  
-Slash slash www dot blue b l u e w a t e r p period com slash and then a tilde, and then-
+Colon slash slash www dot blue b l u e w a t e r p period com slash and then a tilde, and then-
 
 [01:05:33] Art Bell:  
 Sheesh.
@@ -2088,16 +2088,22 @@ Because he needed it for one of his electrical. He had taken a cardboard box and
 Probably lucky I lived through that, huh?
 
 [02:12:05] Jane Bell:  
-Right,
+Right.
 
 [02:12:05] Art Bell:  
-Although
+Didn't electrocute myself.
 
 [02:12:06] Jane Bell:  
-It wasn't plugged in at the time, fortunately.
+Although it wasn't plugged in at the time, fortunately.
 
 [02:12:08] Art Bell:  
-I once-there's something you don't know, maybe you do know it. I don't know if I put it in the book or not. I think I did, and I was afraid to. I when I was very young and I was experimenting with electricity, I got Tina to help me. Tina is my older sister, and we wired Barbara into an electric chair.
+I once-there's something you don't know.
+
+[02:12:11] Jane Bell:  
+What's-
+
+[02:12:11] Art Bell:  
+Or maybe you do know it. I don't know if I put it in the book or not. I think I did, and I was afraid to. I when I was very young and I was experimenting with electricity, I got Tina to help me. Tina is my older sister, and we wired Barbara into an electric chair.
 
 [02:12:26] Jane Bell:  
 That's in the book.

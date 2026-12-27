@@ -1816,10 +1816,10 @@ Sure.
 And so, and there apparently the cover-up effort has not been fully successful. And so I'm very optimistic that there will be more information. The press attitude has been good, and I stress that because if the press attitude is ha ha ha,
 
 [02:50:23] Art Bell:  
-Press
+Press attitude-
 
 [02:50:24] Stanton Friedman:  
-Attitude don't come forward.
+People don't come forward.
 
 [02:50:25] Art Bell:  
 Do you mean the press attitude in Brazil?
