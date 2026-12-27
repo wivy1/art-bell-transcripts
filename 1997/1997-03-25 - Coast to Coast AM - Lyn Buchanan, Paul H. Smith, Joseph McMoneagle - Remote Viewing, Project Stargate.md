@@ -2119,7 +2119,13 @@ Oh yeah, we got quite a bit of that from different customers. Other customers, o
 I'll bet those guys worried about you. In other words, they could come in, they could confiscate your records. But if you really wanted to know, I mean, they of all people knew that you had a certain level of effectiveness, and you probably scared the hell out of them.
 
 [03:03:58] Lyn Buchanan:  
-This is what Paul was saying earlier. One of the reactions we met with other units was sort of fear, simply because we could. of the inner workings and such.
+This is what Paul was saying earlier. One of the reactions we met with other units was sort of fear-
+
+[03:04:10] Art Bell:  
+Sure.
+
+[03:04:10] Lyn Buchanan:  
+Simply because we could see into some of the inner workings and such.
 
 [03:04:16] Art Bell:  
 All right, back to the many waiting phones. Wildcard line, you're on the air with Lyn Buchanan. Hi.

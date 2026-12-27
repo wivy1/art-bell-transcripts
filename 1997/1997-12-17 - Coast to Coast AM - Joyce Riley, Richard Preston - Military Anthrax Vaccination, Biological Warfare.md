@@ -508,10 +508,16 @@ Improve them
 For the use of biological weapons. And Ebola virus has been a big focus of research in the ongoing modern Russian biological weapons program.
 
 [00:57:01] Art Bell:  
-Would it be possible, in your opinion, to genetically modify one of these five easily,
+Would it be possible, in your opinion, to genetically modify one of these five to ma-
 
 [00:57:08] Richard Preston:  
-Very easily, easily, yes. And I think one of the big concerns is that this type of biology, this military biology, which is thought to be occurring in a number of different countries around the world, is really going forward into the area of biotechnology and biotech, where you can alter organisms in the laboratory to make them do what you want. And of course, biotechnology is used for curing diseases, but nowadays the military people are also using it to create new diseases.
+Easily. Very easily.
+
+[00:57:10] Art Bell:  
+Easily?
+
+[00:57:11] Richard Preston:  
+Easily, yes. And I think one of the big concerns is that this type of biology, this military biology, which is thought to be occurring in a number of different countries around the world, is really going forward into the area of biotechnology and biotech, where you can alter organisms in the laboratory to make them do what you want. And of course, biotechnology is used for curing diseases, but nowadays the military people are also using it to create new diseases.
 
 [00:57:40] Art Bell:  
 Would you think that any country would create a disease or modify a disease for which they had not developed a vaccine?
@@ -1066,10 +1072,22 @@ I know.
 And one of the things, one of the focuses was trying to find agents that will crush the human immune system. Maybe you know they were growing up. Maybe the Russians or somebody were growing up the AIDS virus and testing it out in humans, and they found, hey, it doesn't work very well because you know it doesn't kill you, just kind of depresses your immune system. But they failed to recognize the fact that it kills you 10 years later, and then it got out into the human population. And that's one possible scenario. That's highly speculative. That's only a hypothesis. But since the origin of AIDS is unknown, we can't rule these kinds of things out.
 
 [02:00:36] Art Bell:  
-And that's what the caller said that there would be sort of a biological Chernobyl that there yeah be and maybe AIDS was
+And that's what the caller said that there would be sort of a biological Chernobyl. That there-
+
+[02:00:43] Richard Preston:  
+Yeah.
+
+[02:00:43] Art Bell:  
+Could be, and maybe AIDS was.
 
 [02:00:45] Richard Preston:  
-Right. In The Cobra Event, I talk about this and about how there was a biological Chernobyl. It occurred on April 10th, the city of Yekaterinburg in Russia, also known as Sverdlovsk, really, when anthrax blew into the air, a machine blew up.
+Right. In The Cobra Event, I talk about this and about how there was a biological Chernobyl. It occurred on April 10th, 1979, in the city of Yekaterinburg in Russia, also known as Sverdlovsk-
+
+[02:01:00] Art Bell:  
+Really?
+
+[02:01:00] Richard Preston:  
+When anthrax blew into the air. A machine blew up.
 
 [02:01:02] Art Bell:  
 Really?

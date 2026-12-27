@@ -345,7 +345,7 @@ Hello.
 [00:20:31] Caller 4 (Burke):  
 Yes, Art. I have.
 
-[00:20:32] Art Bell (recording):  
+[00:20:32] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [00:20:38] Art Bell:  
@@ -2521,7 +2521,7 @@ Run to my parents' room. There's something wrong with Dennis. There's something 
 Right.
 
 [02:05:37] Caller 27 (Jack):  
-Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, "He's ice cold. He's ice cold, and I don't feel anything." To the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight.
+Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, "He's ice cold. He's ice cold, and I don't feel anything." Takes him to the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight.
 
 [02:06:10] Art Bell:  
 Holy smokes!
@@ -3139,16 +3139,22 @@ But this really spooky thing about it was she had done it two weeks previously.
 Oh my God! Oh my my my my.
 
 [02:35:48] Caller 34 (Jeremy):  
-And this is a true story. I don't know if anyone in Victoria is listening tonight.
+And this is a true story. I don't know if anyone in Victoria is listening tonight. They'll-
 
-[02:35:54] Art Bell:  
-Still. East of the Rockies, call toll-free 1-800-825-5033.
+[02:35:54] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll-free 1-800-825-5033.
 
 [02:35:59] Caller 34 (Jeremy):  
 And Heather didn't last too long in that apartment. She moved shortly after that. But true story.
 
 [02:36:05] Art Bell:  
-I remove the expletive, but I understand its use. Yeah, I mean, holy mackerel.
+I remove the expletive, but I understand its use.
+
+[02:36:10] Caller 34 (Jeremy):  
+Mm-hmm.
+
+[02:36:10] Art Bell:  
+Yeah, I mean, holy mackerel.
 
 [02:36:12] Caller 34 (Jeremy):  
 Yeah.
@@ -3160,4 +3166,10 @@ Thank you.
 Disturbing.
 
 [02:36:14] Art Bell:  
-Thank you very much for the call. And that expletive probably should have remained in because it was contextual. Oh man. To hear the moaning, perhaps a plea for the body to be discovered, and to hear that after the person had been dead for that long. I don't know. Well, you have now experienced Ghost to Ghost AM. Maybe you're an inch or two farther along the way. You know, in understanding that there really is something on the other side, because there is. If you have not personally experienced it, then if you only believe a small portion of what you've heard tonight, that should be enough. Anyway, that's how we do it. I'm Art Bell.
+Thank you very much for the call.
+
+[02:36:16] Caller 34 (Jeremy):  
+Okay.
+
+[02:36:17] Art Bell:  
+And that expletive probably should have remained in because it was contextual. Oh man. To hear the moaning, perhaps a plea for the body to be discovered, and to hear that after the person had been dead for that long. I don't know. Well, you have now experienced Ghost to Ghost AM. Maybe you're an inch or two farther along the way. You know, in understanding that there really is something on the other side, because there is. If you have not personally experienced it, then if you only believe a small portion of what you've heard tonight, that should be enough. Anyway, that's how we do it. I'm Art Bell.
