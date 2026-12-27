@@ -470,7 +470,10 @@ Three.
 Oh yeah, sure. It would get smaller and dimmer, and it might even get down to. Well, I'm not sure it'd get all the way down to just a Venus, but I'm sure it would be considerably dimmer. You bet. All right. Anyway, thank you very much for the call. Take care. Have a good week. It is. Hey, it is the beginning of a week, isn't it? I'm Art Bell in for George. We'll be back tomorrow night. He's taking care of a little business. Coming up next, one of the most brilliant minds in the world.
 
 [00:41:42] Ross Mitchell:  
-Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
+
+[00:43:15] Ross Mitchell (recording):  
+Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:43:56] Art Bell:  
 It is, and you're about to be presented with for your consideration one of the greatest minds in the world today, Dr. Michio Kaku. He is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat professorship in theoretical physics at the City College and the Graduate Center of the City University of New York, has lectured round the world, and his Ph.D. level textbooks are, in fact, required reading at many of the top physics labs worldwide. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class at that. Received his Ph.D. from the University of California at Berkeley Radiation Laboratory in 1972. Held a lectureship at Princeton University in '73, then joined the faculty at the City University of New York, where he has been a professor of theoretical physics for now 25 years. His goal is to help complete Einstein's dream of a theory of everything that would be a single equation perhaps no longer than one inch like your thumb, little shorter actually which will unify all the fundamental forces in the universe. Coming up in just a moment. Well, first of all, Dr. Kaku, welcome to the program.
@@ -1039,19 +1042,31 @@ And they classified the whole thing. Only the Queen of England. She was the only
 [01:24:15] Art Bell:  
 Professor, rest for a moment. We're at the top of the hour. Just totally blown away would be the way I would describe this last hour. Some of it I had heard a little bit about, but almost everything we had this last hour I had no idea about. Did you? Absolutely incredible stuff. Well, from an incredible guy, Professor Michio Kaku is my guest from the high desert in the middle of the night, the right time. This is Coast to Coast AM.
 
-[01:26:32] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255.
+[01:26:32] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255.
 
 [01:26:55] Art Bell:  
-You know,
+You know-
 
-[01:26:55] Ross Mitchell:  
-International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. You know, from coast to coast and worldwide on the internet.
+[01:26:55] Ross Mitchell (recording):  
+International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903.
+
+[01:27:06] Art Bell:  
+You know, I-
+
+[01:27:06] Ross Mitchell (recording):  
+From coast to coast
+
+[01:27:08] Art Bell:  
+Sorry.
+
+[01:27:08] Ross Mitchell (recording):  
+And worldwide on the internet.
 
 [01:27:10] Art Bell:  
-Ross,
+Sorry, Ross.
 
-[01:27:10] Ross Mitchell:  
+[01:27:10] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [01:27:13] Art Bell:  
