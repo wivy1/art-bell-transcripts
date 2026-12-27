@@ -1408,7 +1408,7 @@ Well, I. There's a lot of theories on that, of course, but I think that I think 
 So let's think about this. If it was a military base and a military experiment, then if it got loose, they wouldn't need much of a cover story, would they? In other words, it's just something that came out of the forest.
 
 [02:08:15] Peter von Puttkamer:  
-Yeah, I mean that's possible. I mean, we did talk, you know, we talked to the people at Arecibo, and we talked to the people at in the national park, you know, and of course they're very adamant of their not being such a creature there.
+Yeah, I mean that's possible. I mean, we did talk, you know, we talked to the people at Arecibo, and we talked to the people at in the national park, you know, and of course they're very adamant of there not being such a creature there.
 
 [02:08:33] Art Bell:  
 Oh, I'm sure they are. Seth Shostak, who's down at Arecibo frequently, would be the first to tell you what a bunch of bunk.

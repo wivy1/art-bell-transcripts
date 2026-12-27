@@ -197,7 +197,7 @@ Yeah, that's the battle. With movies we've moved in from an area of, it used to 
 What is the rating of 'Baby Geniuses'?
 
 [00:18:45] Jon Voight:  
-Oh I would assume its for everybody in the world.
+Oh I would assume it's for everybody in the world.
 
 [00:18:49] Art Bell:  
 I mean G? PG?
