@@ -369,7 +369,7 @@ When I got back, though, so testing the hypothesis, you don't just read about hy
 I would think anybody would volunteer for it would automatically be considered to be a good prospect, wouldn't they?
 
 [00:36:56] Bruce Goldberg:  
-Well, she was open-minded. What I didn't know until later on, until after working with her, was that she was a somnambul, which is the relatively rare kind of person-about one in twenty-who can actually go into a very deep level of trance, speak foreign languages fluently in trance, and even give enough information for complete validation. But that really wasn't my interest at the time. I didn't perceive at that time. I didn't do progression and focus on me doing a documented case on CBS in 1974. As it turned out, she went into these nine different lives.
+Well, she was open-minded. What I didn't know until later on, until after working with her, was that she was a somnambul, which is the relatively rare kind of person-about 1 in 20-who can actually go into a very deep level of trance, speak foreign languages fluently in trance, and even give enough information for complete validation. But that really wasn't my interest at the time. I didn't perceive at that time. I didn't do progression and focus on me doing a documented case on CBS in 1974. As it turned out, she went into these nine different lives.
 
 And what was interesting was that while I was working with her, I wasn't doing anything therapeutic-at least purposely. I was just using experiments, techniques, and asking questions and finding out how to deepen the let trance levels, doing some of the things that we do in hypnosis.
 
