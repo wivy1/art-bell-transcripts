@@ -1187,7 +1187,7 @@ Yes, so this is essentially the same kinds of things we did, except this time we
 It's very exciting. How many people will be involved with you in the project in Polynesia? Can you say that?
 
 [01:57:17] Ed Dames:  
-Probably less than twelve on site.
+Probably less than 12 on site.
 
 [01:57:23] Art Bell:  
 God, what an exciting project!

@@ -560,7 +560,7 @@ In my view, just by looking at the evidence, you can tell that, and by observing
 Well, are you are you saying are you saying that you can actually? And of course, you got to have the apparatuses for it, but you can actually take water and get energy out of it.
 
 [00:59:20] Eugene Mallove:  
-Absolutely, there's there is zero doubt, and there has been no doubt at all since about '91, two years after the announcement. And this is published in federal research. People can go to our website, and they can look up the several. I think I quoted about seven to ten particular federal research references that are public. Okay, and they were in a memo to the White House. The White House did ask me, called me in Bow, New Hampshire, in early 2000, year 2000, submitted this memo. It's 8,500 words. It basically gives the overall message to the White House that they wanted. It's been resubmitted to the Bush White House.
+Absolutely, there's there is zero doubt, and there has been no doubt at all since about '91, two years after the announcement. And this is published in federal research. People can go to our website, and they can look up the several. I think I quoted about 7 to 10 particular federal research references that are public. Okay, and they were in a memo to the White House. The White House did ask me, called me in Bow, New Hampshire, in early 2000, year 2000, submitted this memo. It's 8,500 words. It basically gives the overall message to the White House that they wanted. It's been resubmitted to the Bush White House.
 
 They've done absolutely nothing.
 

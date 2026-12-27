@@ -368,7 +368,7 @@ Well, the difficulty with answering the question is that certainly the amount of
 Real black budget
 
 [01:08:58] Stanton Friedman:  
-Yeah, real black budget. I mean, stealth aircraft was built. Fifty-two of them, I think it was, were built. Over $10 billion was spent in something like a 15-year period before anything was said to the public about it. So, what I'm trying to say is not that there haven't been strange leaps, but on the most sophisticated technology, we really have no way to judge whether the new developments per billion dollars spent is high or low.
+Yeah, real black budget. I mean, stealth aircraft was built. 52 of them, I think it was, were built. Over $10 billion was spent in something like a 15-year period before anything was said to the public about it. So, what I'm trying to say is not that there haven't been strange leaps, but on the most sophisticated technology, we really have no way to judge whether the new developments per billion dollars spent is high or low.
 
 [01:09:27] Art Bell:  
 I follow you.

@@ -2175,7 +2175,7 @@ No, I've known pilots that use this stuff. What it does is it breaks up clouds a
 All right. Hold on. Listen. Hold on through the bottom of the hour. I want to hold you over. All right. Yes. Okay. All right. Stay right where you are. And of course, William Thomas, stay where you are. We'll be right back.
 
 [02:29:32] Art Bell:  
-Good morning, William Thomas is my guest, and we're talking about chemtrails. Getting the latest on chemtrails, he says as many as twelve major city air traffic controllers are getting close to the point where they're ready to come forward. That would break this whole thing totally wide open.
+Good morning, William Thomas is my guest, and we're talking about chemtrails. Getting the latest on chemtrails, he says as many as 12 major city air traffic controllers are getting close to the point where they're ready to come forward. That would break this whole thing totally wide open.
 
 [02:30:19] Art Bell:  
 Once again, way up north we go to William Thomas. Can't tell you how I appreciate your being here tonight, William.

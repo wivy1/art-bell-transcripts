@@ -1171,7 +1171,7 @@ Almost always they see the shadow, which really begs the point. It appears in my
 Yeah, I understand. Ed, I'm curious. I sent emails your way last time we had a program. I sent you an email, Ed. How many emails did you get?
 
 [01:51:35] Ed Dames:  
-I got about two hundred, three hundred, something like that.
+I got about 200, 300, something like that.
 
 [01:51:38] Art Bell:  
 There they are from one night of show, two or three hundred emails. So it's a really really common. I got thousands of emails, Ed. It's an incredibly common phenomenon now.

@@ -2201,7 +2201,7 @@ Really? Yes, they're all sold out. Well, hound them, hound them.
 Oh, I, you know, they said, well, we can order it, so I'm going to do that. But no, I, they said it's very popular. They knew exactly what I was talking about. I didn't think they would. And I thought, you know, oh, not Des Moines. They wouldn't know this. Yeah, right. They did. They said, oh yes. They says we're all sold out. They says we'll have to special order it for you. How many copies do you think you've sold so far?
 
 [03:46:11] Art Bell:  
-There's a hundred thousand in print.
+There's 100,000 in print.
 
 [03:46:13] Caller 15 (Jerry):  
 And still going.

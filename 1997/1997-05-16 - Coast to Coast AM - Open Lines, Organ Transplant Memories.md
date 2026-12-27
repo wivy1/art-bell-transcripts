@@ -1137,7 +1137,7 @@ Well, it's accessible, but the steep terrain in the general area is six hours fr
 Yeah, but aren't bighorn sheep pretty good at climbing things like that?
 
 [01:14:53] Caller 15:  
-Oh, yes, they are. Yes, they are. But thirteen of them in the same spot at the same time, dead for the same amount of time. They were dead, what six months to a year, I think.
+Oh, yes, they are. Yes, they are. But 13 of them in the same spot at the same time, dead for the same amount of time. They were dead, what six months to a year, I think.
 
 [01:15:04] Art Bell:  
 Well, without an autopsy having been performed to determine a cause of death, we're really guessing.

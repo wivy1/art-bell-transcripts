@@ -491,7 +491,7 @@ The first test was made 22 July 1943, and it was downriver several miles from th
 All right. How many? We've got the Eldridge, and how many people, souls on board the Eldridge?
 
 [00:32:25] Al Bielek:  
-I remember there about thirty. Thirty. The normal ship's complement is one hundred and fifty. What they normally needed was a skeleton crew to take it down the river, set it on station, and of course Duncan and I were assigned the task of turning the equipment on in the right sequence.
+I remember there about 30. 30. The normal ship's complement is 150. What they normally needed was a skeleton crew to take it down the river, set it on station, and of course Duncan and I were assigned the task of turning the equipment on in the right sequence.
 
 [00:32:40] Art Bell:  
 Where were you?

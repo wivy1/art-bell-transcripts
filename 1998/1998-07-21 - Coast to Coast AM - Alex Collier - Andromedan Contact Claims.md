@@ -796,7 +796,7 @@ Yes, sir.
 How many additional contacts, or is it uncountable, have you had with the Andromedans?
 
 [01:05:09] Alex Collier:  
-I stopped counting at two hundred and seventy-nine. Now let me just explain something here. It has not been continuous. There have been stretches of years where there's been no contact, and in truth, there's no pattern to it whatsoever. I will have three in a week. I will have two in a month, and then I'll have nothing for six months or eight months.
+I stopped counting at 279. Now let me just explain something here. It has not been continuous. There have been stretches of years where there's been no contact, and in truth, there's no pattern to it whatsoever. I will have three in a week. I will have two in a month, and then I'll have nothing for six months or eight months.
 
 [01:05:33] Art Bell:  
 What's it been like lately?
@@ -892,13 +892,13 @@ Yes, sir. Yes, sir. Okay. We're saying the same thing, but we use different expr
 Okay, I just want to be sure. Doctor Kaku theorizes 10 or 11 dimensions or more.
 
 [01:10:36] Alex Collier:  
-The Andromedans said that there have been eleven, and as of March 23rd, 1994, a energy frequency which contains sound and color and space started permeating from all the black holes on that date in our linear time.
+The Andromedans said that there have been 11, and as of March 23rd, 1994, a energy frequency which contains sound and color and space started permeating from all the black holes on that date in our linear time.
 
 [01:10:56] Art Bell:  
 Wow!
 
 [01:10:56] Alex Collier:  
-And it's adding a holographic imprint, which is encompassing not only the eleven, but it is adding a twelfth.
+And it's adding a holographic imprint, which is encompassing not only the 11, but it is adding a twelfth.
 
 [01:11:07] Art Bell:  
 So you use the term the quickening. So then the process the virtual process of creation, and that's what that is, continues.

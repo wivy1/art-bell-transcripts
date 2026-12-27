@@ -2303,7 +2303,7 @@ Yep. It's with a little trepidation that I offer this information to you. I want
 Uh-huh. So here is one of these people that you're going to have to study, James.
 
 [02:46:19] Caller 28 (William):  
-Yeah. Well, I've done this in dreams too all my life, but there's about oh maybe fifteen, sixteen occurrences that happened in real life.
+Yeah. Well, I've done this in dreams too all my life, but there's about oh maybe 15, 16 occurrences that happened in real life.
 
 [02:46:28] Art Bell:  
 Okay. How does this relate to my guest, caller? Hello.

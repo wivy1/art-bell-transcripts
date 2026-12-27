@@ -269,7 +269,7 @@ Well, again, the movie Stargate was based on the work of physicists. It's based 
 Yes.
 
 [00:38:33] Michio Kaku:  
-Einstein was actually wrong on that point. We've seen 12 black holes now in outer space. The Hubble Space Telescope, the Large Array Telescope, has photographed twelve of them in space now.
+Einstein was actually wrong on that point. We've seen 12 black holes now in outer space. The Hubble Space Telescope, the Large Array Telescope, has photographed 12 of them in space now.
 
 [00:38:42] Art Bell:  
 Have they positively identified them as black holes?
@@ -404,7 +404,7 @@ They're actually invisible, right? People often ask the question, "How do you kn
 Okay, so that is how we discovered them.
 
 [00:55:57] Michio Kaku:  
-That's right, and twelve of them have now been discovered definitively, by the way. No ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about 30,000 light years from us, there probably is a black hole, and also there's fountains of antimatter, by the way.
+That's right, and 12 of them have now been discovered definitively, by the way. No ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about 30,000 light years from us, there probably is a black hole, and also there's fountains of antimatter, by the way.
 
 [00:56:20] Art Bell:  
 What- Okay, before we get to- what is a black hole? A black hole is, I thought, a collapsed star

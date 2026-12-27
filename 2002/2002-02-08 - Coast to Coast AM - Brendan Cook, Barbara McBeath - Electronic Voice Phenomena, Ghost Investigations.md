@@ -1276,10 +1276,10 @@ And Brendan's been frantically working trying to get it back up. But if it goes 
 For the count, yeah. So, how many photographs are on the website?
 
 [01:42:25] Brendan Cook:  
-We have just over a hundred, I believe.
+We have just over 100, I believe.
 
 [01:42:28] Art Bell:  
-Over a hundred-that's a lot of photographs. Do you take cameras with you on each investigation?
+Over 100-that's a lot of photographs. Do you take cameras with you on each investigation?
 
 [01:42:34] Barbara McBeath:  
 Oh yes.

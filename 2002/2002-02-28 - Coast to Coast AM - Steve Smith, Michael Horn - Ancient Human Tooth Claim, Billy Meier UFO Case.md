@@ -1458,13 +1458,13 @@ You could take that, I suppose, and apply it to our present situation, right?
 Well, the next quote sort of leads to say, in actual fact, the so-called American retaliatory measures against the Afghans are merely a campaign of revenge and an act of counter-terror, whereby predominantly the innocent population suffers heavy casualties, but not the terrorists against whom this campaign is supposedly waged. In fact, the question arises if this war, which indeed it is, is not rather an execution of a long-planned military campaign against Islam and a means to an end to secure the access to the vast resources of oil, mineral gas, and other resources of Central Asia.
 
 [02:13:30] Art Bell:  
-Speaking of assassination attempts, there were supposedly how many? Sixteen against Billy Meier.
+Speaking of assassination attempts, there were supposedly how many? 16 against Billy Meier.
 
 [02:13:36] Michael Horn:  
-Eighteen.
+18.
 
 [02:13:37] Art Bell:  
-Eighteen assassination attempts. Do we know anything about the origin of them, or?
+18 assassination attempts. Do we know anything about the origin of them, or?
 
 [02:13:40] Michael Horn:  
 I have spoken with two people who have witnessed a total of seven of them. Wendelle Stevens sat with Meier on the front porch during one of his interviews. When Meier's head suddenly jerked to the side, they heard a sound. You know, I guess coinciding. They got up and there was a rifle bullet embedded in the wall of the residence where Meier's head had been. Meier could not obviously have voluntarily moved his head out of the way. A man that I did some work with on the farm there, who was kind of the main groundsman, if you will, he was with Billy on five separate attempts. So there are people that don't particularly like what he has to say or what he's doing, and it apparently comes with the territory. So if you want to say that he's a kind of a prophet or a message carrier, there's nothing glamorous about it, because you end up getting shot at, and that's why I want to just make it clear. I'm a reporter. It's this is what's in the material.

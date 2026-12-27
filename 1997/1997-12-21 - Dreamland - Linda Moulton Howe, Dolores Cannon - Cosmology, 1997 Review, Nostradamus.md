@@ -461,16 +461,16 @@ France, and it was very dangerous to be doing what he was.
 Very dangerous.
 
 [00:44:08] Dolores Cannon:  
-That's why he devised this code. And when this happened, I didn't even know what a quatrain was. A quatrain is a four-line poem, but in the case of Nostradamus, it's a four-line prophecy, or puzzle. And he wrote almost one thousand of these that have come down to our time.
+That's why he devised this code. And when this happened, I didn't even know what a quatrain was. A quatrain is a four-line poem, but in the case of Nostradamus, it's a four-line prophecy, or puzzle. And he wrote almost 1,000 of these that have come down to our time.
 
 [00:44:26] Art Bell:  
-One thousand,
+1,000,
 
 [00:44:27] Dolores Cannon:  
-Almost one thousand. He told me later he actually wrote fifteen hundred of them, but only just a little under a thousand have survived in our time.
+Almost 1,000. He told me later he actually wrote 1,500 of them, but only just a little under 1,000 have survived in our time.
 
 [00:44:36] Art Bell:  
-Objectively, with what we know of the thousand that he did write, objectively, how many have come true?
+Objectively, with what we know of the 1,000 that he did write, objectively, how many have come true?
 
 [00:44:44] Dolores Cannon:  
 Oh, I would gather to say maybe half or more, because see in my work with him, this is the first time in history all of these have been interpreted, and translated, and put into their proper little niche. It has never been done before. All the other books will explain what the words mean because he has strange words as well as symbols and uses many different languages. There are many books that will tell you what the words mean, but not what the prophecy means. And when we were finished, well, I do want to finish with this girl because it was very interesting what happened when she woke up. But anyway, all this is on my computer, and it took a computer to put the entire thing together. It is so much information. But he told me he wanted me to get the book and to read them to him, and it would be put into everyday language that people would understand. And well, naturally, I this was quite astounding. I was thinking, what's going on here? So when the woman woke up, and I told her what she had said. She was so frightened. She moved to Alaska.
@@ -881,7 +881,7 @@ I think there was no doubt about the proof because of the tremendous amount of i
 Yes.
 
 [01:13:39] Dolores Cannon:  
-And here we were in actually the whole time spent with all of this was about six months. We're able to do almost one thousand of these.
+And here we were in actually the whole time spent with all of this was about six months. We're able to do almost 1,000 of these.
 
 [01:13:48] Art Bell:  
 Wow.

@@ -2510,7 +2510,7 @@ It worked.
 It worked. Oh, it- I was wondering how many people actually got that number.
 
 [02:25:29] Art Bell:  
-Probably about a million.
+Probably about 1 million.
 
 [02:25:32] Caller 7:  
 Probably. Okay. Yeah, I was laughing about it.

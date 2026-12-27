@@ -3322,7 +3322,7 @@ That's a good question, but my parents came over here as his parents did in the 
 How many vampires have you tracked down and eliminated?
 
 [02:37:42] Caller 29:  
-Yes, between eight and ten, let's say.
+Yes, between 8 and 10, let's say.
 
 [02:37:47] Art Bell:  
 Is the traditional method of elimination the one that is used? I refer, of course, to the stake through the heart.
@@ -3394,7 +3394,7 @@ And that's the end of them.
 And you've actually done this. I'm sorry. How many times?
 
 [02:38:43] Caller 29:  
-Between, let's say, between eight and ten.
+Between, let's say, between 8 and 10.
 
 [02:38:46] Art Bell:  
 Do you view this as doing humanity a favor?

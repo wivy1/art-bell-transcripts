@@ -208,7 +208,7 @@ Well, but I'd like to finish. I'd like to finish what happened. As I've said sin
 41 people.
 
 [00:13:45] The Amazing Kreskin:  
-Forty-one because of the nine, the nine college students that ran into the distance and came back to the casino.
+41 because of the nine, the nine college students that ran into the distance and came back to the casino.
 
 [00:13:52] Art Bell:  
 That's that's not hundreds.

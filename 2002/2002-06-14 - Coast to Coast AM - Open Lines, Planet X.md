@@ -2196,7 +2196,7 @@ So.
 You know, and that's pretty sad. That because there's like how many of us on this planet?
 
 [02:03:02] Art Bell:  
-Six billion.
+6 billion.
 
 [02:03:03] Caller 28 (Natalie):  
 There you go.
@@ -2205,7 +2205,7 @@ There you go.
 And counting.
 
 [02:03:04] Caller 28 (Natalie):  
-Six billion and counting. And out of all those people, say, what? Two million are dying every day around the world.
+6 billion and counting. And out of all those people, say, what? Two million are dying every day around the world.
 
 [02:03:12] Art Bell:  
 Yeah, at least that many.

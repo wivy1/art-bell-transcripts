@@ -182,7 +182,7 @@ Now, the energy necessary to do that would be quite large. Fabulous. You're talk
 Is a wormhole a black hole? Are they one and the same?
 
 [00:22:38] Michio Kaku:  
-Almost one and the same thing. It turns out that black holes, twelve of them, have now been seen in outer space. In fact, the Milky Way galaxy, our home, our home now is known to have a black hole at the very center.
+Almost one and the same thing. It turns out that black holes, 12 of them, have now been seen in outer space. In fact, the Milky Way galaxy, our home, our home now is known to have a black hole at the very center.
 
 [00:22:52] Art Bell:  
 Do we really?

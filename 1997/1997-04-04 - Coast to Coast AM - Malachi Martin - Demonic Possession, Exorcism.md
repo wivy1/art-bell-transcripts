@@ -3086,7 +3086,7 @@ So I don't find the middle plateau gifts. Perhaps he had them. He had a great gi
 Yes,
 
 [03:20:18] Malachi Martin:  
-A very tortured individual, and he does deserve our prayers, no matter how he ends his life, and only God can judge a man like that and judge the whole thirty-nine of them, and anybody else. But I have the impression that it's a Christian heresy, really, a deviation from Christianity of a very violent kind.
+A very tortured individual, and he does deserve our prayers, no matter how he ends his life, and only God can judge a man like that and judge the whole 39 of them, and anybody else. But I have the impression that it's a Christian heresy, really, a deviation from Christianity of a very violent kind.
 
 [03:20:43] Art Bell:  
 Yes, west of the Rockies, you're on the air with Father Malachi Martin. Hi.

@@ -5593,7 +5593,7 @@ Yes.
 We had 10 copiers on the truck. Okay.
 
 [03:31:33] Art Bell:  
-Ten what?
+10 what?
 
 [03:31:34] Caller 103 (John):  
 Copying machines. I delivered copying machines. Ah. For a particular. Yes. I don't know if I can say their names.

@@ -947,7 +947,7 @@ No, to which I do have an answer. Absolutely, I believe that the Sumerians give 
 Who were the Sumerians?
 
 [01:45:03] Lloyd Pye:  
-The Sumerians were the first ancient culture that we have on the planet. They walk out of the Stone Age, literally. You go from the Stone Age to the Sumerians at around 6,000 years ago, and they have over a hundred of the firsts that we consider necessary to a high technology. They are in fact the highest of the ancient high civilizations, better than the Egyptians, better than the Greeks, better than the Romans, and they had the first of everything at an extremely high level of sophistication. They were amazing, absolutely amazing, and we know as much about them, if not more, than we know about those other cultures. But we're not taught about the Sumerians in our schools, nor at the universities.
+The Sumerians were the first ancient culture that we have on the planet. They walk out of the Stone Age, literally. You go from the Stone Age to the Sumerians at around 6,000 years ago, and they have over 100 of the firsts that we consider necessary to a high technology. They are in fact the highest of the ancient high civilizations, better than the Egyptians, better than the Greeks, better than the Romans, and they had the first of everything at an extremely high level of sophistication. They were amazing, absolutely amazing, and we know as much about them, if not more, than we know about those other cultures. But we're not taught about the Sumerians in our schools, nor at the universities.
 
 [01:45:45] Art Bell:  
 How much do we know about the degree of civilization that they reached?

@@ -146,7 +146,7 @@ Right.
 Good point. Okay.
 
 [00:11:31] Ian Xel Lungold:  
-And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into thirteen equal sections. And we can look at both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that matched the purpose of these thirteen sections throughout all of the eight levels that we've so far passed through.
+And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into 13 equal sections. And we can look at both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that matched the purpose of these 13 sections throughout all of the eight levels that we've so far passed through.
 
 [00:12:13] Art Bell:  
 All right, and so then you, again, you took this calendar and somehow squared it with the Gregorian?
@@ -230,7 +230,7 @@ Okay.
 Oh yes.
 
 [00:16:15] Ian Xel Lungold:  
-Here we go. Now each of these nine levels has thirteen sections. It starts with inception, a beginning. The first section, it goes through a period of enlightenment, and then it goes through a period of application or adjustment, then it goes through another period of enlightenment, then adjustment and enlightenment, and so on. There are actually seven periods of light and six periods of dark in each one of these nine sections. Each one of those periods has a specific purpose and a specific end or outcome. The seventh light, or the very end, the thirteenth section, is the fruit, if you want to call it that way, the fruit of the plant or the end result of the plant, the expulsion of seeds for the procreation of another plant. And what we have here is that the very first section after quite a long time, after 16.4 billion years, it produced the cell, the human cell.
+Here we go. Now each of these nine levels has 13 sections. It starts with inception, a beginning. The first section, it goes through a period of enlightenment, and then it goes through a period of application or adjustment, then it goes through another period of enlightenment, then adjustment and enlightenment, and so on. There are actually seven periods of light and six periods of dark in each one of these nine sections. Each one of those periods has a specific purpose and a specific end or outcome. The seventh light, or the very end, the thirteenth section, is the fruit, if you want to call it that way, the fruit of the plant or the end result of the plant, the expulsion of seeds for the procreation of another plant. And what we have here is that the very first section after quite a long time, after 16.4 billion years, it produced the cell, the human cell.
 
 [00:17:27] Art Bell:  
 Okay.

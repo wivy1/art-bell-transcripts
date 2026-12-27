@@ -1358,7 +1358,7 @@ That's correct. But you still have a spray effect, so it's spraying the planet r
 Tremendous aurora borealis, I would think, associated with it.
 
 [01:59:34] Edward A. Dames:  
-I can only assume, Art, the solar physics are something that I am just not familiar with, and there's plenty other people that can do that. And the links that I'll post on our company's website will have the names of the best in the world up there. I've spent the last several days finding the very best warning sites for something like this. The very best, sorting through about thirty of them, and I'll post those as links.
+I can only assume, Art, the solar physics are something that I am just not familiar with, and there's plenty other people that can do that. And the links that I'll post on our company's website will have the names of the best in the world up there. I've spent the last several days finding the very best warning sites for something like this. The very best, sorting through about 30 of them, and I'll post those as links.
 
 [01:59:58] Art Bell:  
 Okay.

@@ -826,7 +826,7 @@ As a matter of fact, that's what I'm going to tell you about. I had my bachelor 
 You did.
 
 [01:15:08] Caller 13 (Robert):  
-There was twenty five of us who, in the condition we were in, could have took the soul if they wanted it.
+There was 25 of us who, in the condition we were in, could have took the soul if they wanted it.
 
 [01:15:13] Art Bell:  
 In other words, if she'd been pretty enough, and she would have been after that many beers or whatever. Oh, that's

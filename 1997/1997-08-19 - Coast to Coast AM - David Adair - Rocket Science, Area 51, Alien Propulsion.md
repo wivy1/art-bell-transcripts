@@ -1064,7 +1064,7 @@ Yeah, Steve got he taught he really put a bait out there. I went for it, and bec
 Nope, I understand. All right, let's continue with the story. So the floor is dropping in this hangar.
 
 [01:27:42] David Adair:  
-Right. It went down, and I was looking at the worm screws. They're huge. They must be about in diameter. They've got to be the size of a semi in diameter. And they're giant. There's twelve of them. And they're lowering this floor down, and we're going down rather quickly. And the floor must weigh hundreds of tons. And the worm screws can carry tremendous loads. Whatever they roll out on this thing is pretty heavy. So we go down. I guess about oh, must be about 200 feet.
+Right. It went down, and I was looking at the worm screws. They're huge. They must be about in diameter. They've got to be the size of a semi in diameter. And they're giant. There's 12 of them. And they're lowering this floor down, and we're going down rather quickly. And the floor must weigh hundreds of tons. And the worm screws can carry tremendous loads. Whatever they roll out on this thing is pretty heavy. So we go down. I guess about oh, must be about 200 feet.
 
 [01:28:16] Art Bell:  
 Wow.

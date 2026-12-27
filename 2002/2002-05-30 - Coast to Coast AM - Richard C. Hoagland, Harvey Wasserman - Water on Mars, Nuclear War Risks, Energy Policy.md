@@ -104,7 +104,7 @@ And we basically discussed an upcoming Odyssey briefing by the new mission manag
 Mm-hmm.
 
 [00:09:45] Richard C. Hoagland:  
-And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted, using, you know, Coast to Coast. A lot of Enterprise folks showed up both nights, including people like Paul Davids-
+And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them 10 or 12 sample questions, and we basically promoted, using, you know, Coast to Coast. A lot of Enterprise folks showed up both nights, including people like Paul Davids-
 
 [00:10:02] Art Bell:  
 Hm.

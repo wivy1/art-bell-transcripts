@@ -3575,10 +3575,10 @@ Right.
 Then it should have lost it for everything.
 
 [02:39:45] Tony Howell:  
-Well, strangely enough, many channels did stay on the air, including our channel, except your channel and fifty others.
+Well, strangely enough, many channels did stay on the air, including our channel, except your channel and 50 others.
 
 [02:39:52] Art Bell:  
-And fifty.
+And 50.
 
 [02:39:52] Tony Howell:  
 So, it just depended who you were and where you were.
@@ -3602,10 +3602,10 @@ Oh, Tony.
 I know. It took them about a half an hour to get it back together. They had everybody scrambling around GE, trying to get it oriented properly.
 
 [02:40:30] Art Bell:  
-Well, I sure would like to understand how you can lose fifty channels out of a total of how many do you think?
+Well, I sure would like to understand how you can lose 50 channels out of a total of how many do you think?
 
 [02:40:37] Tony Howell:  
-I would say there's probably at least two hundred up there, at least.
+I would say there's probably at least 200 up there, at least.
 
 [02:40:43] Art Bell:  
 So, so then a quarter of the channels were lost because it lost its look at Earth. I just, you know what? I almost don't believe that. I mean, I guess I've got to accept the explanation.

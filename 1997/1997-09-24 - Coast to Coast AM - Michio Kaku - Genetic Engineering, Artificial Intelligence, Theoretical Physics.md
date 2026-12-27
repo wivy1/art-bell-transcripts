@@ -734,7 +734,7 @@ Well, look. You're putting numbers on the Cassini launch. NASA's put numbers on 
 Well, it's hard to say, right? Because we have the atomic bomb, and we have nations tearing at each other, right? We even have Yeltsin admitting that a suitcase worth of plutonium may be missing.
 
 [01:15:32] Art Bell:  
-No, actually, a hundred of them, according to Alexander Lebed. A hundred, according to other Russian officials, maybe fewer than a hundred, but we're arguing about numbers. The obvious thing is there are suitcase nukes missing.
+No, actually, 100 of them, according to Alexander Lebed. 100, according to other Russian officials, maybe fewer than 100, but we're arguing about numbers. The obvious thing is there are suitcase nukes missing.
 
 [01:15:47] Michio Kaku:  
 Right, and you know I was in Russia about a year and a half ago, and I visited the what's left of the Soviet Academy of Sciences, which regulates these things, right? And I talked to my counterparts, you know, people who design warheads there, just like I almost design warheads in this country.

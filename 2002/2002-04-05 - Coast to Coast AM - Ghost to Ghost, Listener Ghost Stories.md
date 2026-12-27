@@ -2014,7 +2014,7 @@ Yes. Just like turning on a faucet, water pours out. We something happens, you k
 Do you understand how hard that is for some people here in the mainland U.S. or Canada to understand that an entire culture, albeit a relatively small one, on an island? How many people are on Guam?
 
 [03:07:24] Caller 19:  
-About hundred fifty thousand.
+About 150,000.
 
 [03:07:25] Art Bell:  
 Well, okay, that's quite a few people, actually. But that a culture that big just simply lives with it. That's something we wouldn't understand here.

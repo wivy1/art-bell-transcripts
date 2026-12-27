@@ -3488,7 +3488,7 @@ This fellow sent the book in, and you know, it claimed that NASA faked the whole
 Well, I think it's bunk, but I thought amalgam was okay too. So that-
 
 [03:01:44] Wayne Green:  
-You haven't read René's book, and I have not found one single person who has read his book, and I've sold over five hundred of those so far.
+You haven't read René's book, and I have not found one single person who has read his book, and I've sold over 500 of those so far.
 
 [03:01:52] Art Bell:  
 Yeah.

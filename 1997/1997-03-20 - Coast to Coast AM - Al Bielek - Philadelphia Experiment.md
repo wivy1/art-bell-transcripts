@@ -1141,7 +1141,7 @@ Well, do you remember offhand 6L6? Of course, by its designation, took six volts
 Six point three volts heater voltage.
 
 [01:17:18] Art Bell:  
-Six point three. That's right. And three thousand of them used a hell of a lot of current.
+Six point three. That's right. And 3,000 of them used a hell of a lot of current.
 
 [01:17:23] Al Bielek:  
 Amen. A lot of current.

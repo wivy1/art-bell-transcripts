@@ -962,7 +962,7 @@ Oh yeah, exactly, exactly. He could then ask me questions. How's that feel? What
 So, well, all right. So now you have how many wires that come out of you?
 
 [01:07:59] Kevin Warwick:  
-We've actually got twenty. We've got twenty small, very, very small wires, and they come out onto a connector pad, which is about the array itself is positioned just up from my wrist. There's a two-inch incision, which you were saying about cutting me open before. There's a two-inch incision, and that's where the array is positioned on my median nerve. There's then a bunch of wires that the surgeon had to tunnel up my arm about 15 centimeters, and the wires actually come out a little bit down from the elbow. So,
+We've actually got 20. We've got 20 small, very, very small wires, and they come out onto a connector pad, which is about the array itself is positioned just up from my wrist. There's a two-inch incision, which you were saying about cutting me open before. There's a two-inch incision, and that's where the array is positioned on my median nerve. There's then a bunch of wires that the surgeon had to tunnel up my arm about 15 centimeters, and the wires actually come out a little bit down from the elbow. So,
 
 [01:08:36] Art Bell:  
 Wow!

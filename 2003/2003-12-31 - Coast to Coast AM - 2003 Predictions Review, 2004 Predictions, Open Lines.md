@@ -2137,7 +2137,7 @@ I know,
 Especially if you did it the right way. And for that, I thank you because last one I had sounded like a wish. You know. Right. Okay. So Michelle thought really hard there on the Big Island, and thought what?
 
 [01:34:08] Caller 32 (Michelle):  
-Well, what I have come up with is that I have the impression, or the intuitive impression, that twelve dirty bombs will be detonated simultaneously, or twelve will be attempted in twelve major cities, and I my impression is that ten of them will actually be successful in detonating. And I actually have a list of the cities which I can give to you if you want, or I won't. You let me know if you want me to give you the names of the cities.
+Well, what I have come up with is that I have the impression, or the intuitive impression, that 12 dirty bombs will be detonated simultaneously, or 12 will be attempted in 12 major cities, and I my impression is that 10 of them will actually be successful in detonating. And I actually have a list of the cities which I can give to you if you want, or I won't. You let me know if you want me to give you the names of the cities.
 
 [01:34:45] Art Bell:  
 You know what?
@@ -2149,7 +2149,7 @@ What?
 Go ahead.
 
 [01:34:49] Caller 32 (Michelle):  
-Okay. I'm starting on the west coast: Seattle, Portland, San Francisco, L.A., Chicago, Detroit, Houston, Dallas, New York City, Baltimore. And I kind of raised my eyebrows at that one. Why Baltimore? But Washington D.C. and Miami. And that ten out of twelve, it would actually happen. So I just felt it was my, like you said, duty to call that in.
+Okay. I'm starting on the west coast: Seattle, Portland, San Francisco, L.A., Chicago, Detroit, Houston, Dallas, New York City, Baltimore. And I kind of raised my eyebrows at that one. Why Baltimore? But Washington D.C. and Miami. And that 10 out of 12, it would actually happen. So I just felt it was my, like you said, duty to call that in.
 
 [01:35:19] Art Bell:  
 Well, I do notice Las Vegas was not on your list.

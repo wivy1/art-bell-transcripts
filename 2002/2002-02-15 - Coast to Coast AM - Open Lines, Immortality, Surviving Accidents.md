@@ -2167,7 +2167,7 @@ Hi, I'm John. I'm from Cleveland.
 Yes, John.
 
 [02:14:54] Caller 27 (John):  
-And speaking of the immortality, you know, there was. I think it's a gift from God. I've been in a plane wreck. I've been in over ten very bad car accidents. Not say, and I've been physically hurt very, very badly. I've had the outer body experience where it's God or whomever higher power says it's just not time yet. We don't want you yet.
+And speaking of the immortality, you know, there was. I think it's a gift from God. I've been in a plane wreck. I've been in over 10 very bad car accidents. Not say, and I've been physically hurt very, very badly. I've had the outer body experience where it's God or whomever higher power says it's just not time yet. We don't want you yet.
 
 [02:15:23] Art Bell:  
 Mm-hmm.

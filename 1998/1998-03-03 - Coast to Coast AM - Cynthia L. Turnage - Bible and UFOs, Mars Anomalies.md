@@ -134,7 +134,7 @@ And I wound up with her notes, so I gleaned what I could out of the notes, and y
 How many cases of ET human sexual interaction have you documented?
 
 [00:06:39] Cynthia L. Turnage:  
-Well, I have about like thirty-five in the book, but since this book has been available, you wouldn't believe how many people have written to me and told me, "Oh, I've had an encounter. I want to talk to you." I got one like two days ago. This woman wants me to call her, and she wants to tell me all about it. And
+Well, I have about like 35 in the book, but since this book has been available, you wouldn't believe how many people have written to me and told me, "Oh, I've had an encounter. I want to talk to you." I got one like two days ago. This woman wants me to call her, and she wants to tell me all about it. And
 
 [00:06:55] Art Bell:  
 Well, that's see now that's what got me about Pamela. I thought this is the weirdest of them all, and there's never and the audience reaction is going to be horrible. But both times I had Pamela on, I'm telling you, the phones were full of people saying, "I too have had this kind of sexual encounter, men and women."

@@ -345,7 +345,7 @@ Oh, I would agree. You know, I think that there's all kinds of, you know, many p
 Which is again why, even if this man, who I, you know, I'm leaning toward. I mean, here we've got a physicist who consulted with how many other physicists in the world?
 
 [00:51:05] John Chambers:  
-Well, he claimed it. Well, twelve, and I don't. Twelve. We don't know very much about that, really. You mentioned you read something from another article de Matos, the Portuguese. I'm not sure another physicist, and we know he had something to do with him, but we don't know very much about that, really. And all of these people, these physicists denied. I think they all denied, or not exactly denied ever having anything to do with the Chronovisor, but they sort of didn't reply to their messages and had gone on vacation when they were approached about this. Oh, gee, I don't know much about that.
+Well, he claimed it. Well, 12, and I don't. 12. We don't know very much about that, really. You mentioned you read something from another article de Matos, the Portuguese. I'm not sure another physicist, and we know he had something to do with him, but we don't know very much about that, really. And all of these people, these physicists denied. I think they all denied, or not exactly denied ever having anything to do with the Chronovisor, but they sort of didn't reply to their messages and had gone on vacation when they were approached about this. Oh, gee, I don't know much about that.
 
 [00:51:38] Art Bell:  
 Gee, that sounds just like my own government here.

@@ -1849,7 +1849,7 @@ Oh yes.
 And if there's anything that you can talk about them, and also with the huge caves in Peru in the mountains, and the ones that are so huge, why are they so huge? And that all the walls are like glass, melted, like ceramic.
 
 [03:43:28] Art Bell:  
-All right. There is a lady, Robert, in Texas, and there are other skulls located throughout the world. I believe about a total of thirteen of them, crystal skulls. Do you know quite a few of those?
+All right. There is a lady, Robert, in Texas, and there are other skulls located throughout the world. I believe about a total of 13 of them, crystal skulls. Do you know quite a few of those?
 
 [03:43:43] Robert Ghost Wolf:  
 I don't know enough about that to be an expert, but I've seen some of them, and I know that there are several of them that were found in the Mayan pyramids in South America. Some of them seem to be very old. Some of them seem to be a few thousand years old. What I mean by very old is there are a lot of artifacts that have been found, which now this is an interesting point. They can't be carbon dated.

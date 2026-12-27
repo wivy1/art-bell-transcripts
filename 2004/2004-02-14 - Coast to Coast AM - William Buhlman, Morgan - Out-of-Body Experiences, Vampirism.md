@@ -1797,7 +1797,7 @@ And it can be very metallic sounding. And again, I like to connect this to the a
 Do you believe they actually are connected in more than just the ways you're describing? I mean, people hit you with that question.
 
 [01:01:31] William Buhlman:  
-Oh, I get hit with that all the time. I've spoken at jeez, I think ten UFO conferences. Doing a I I do an hour and a half lecture just on that connection. So yes, it's I think it's a serious connection because it's a multi-dimensional continuum that we live in, and I think alien experiences and OBEs are multi-dimensional experiences. So the two tie together. I mean, they're just they're so much in sync with one another. Anyway, getting to the list, the next one that many people experience is a feeling of being lifted or floating or sinking.
+Oh, I get hit with that all the time. I've spoken at jeez, I think 10 UFO conferences. Doing a I I do an hour and a half lecture just on that connection. So yes, it's I think it's a serious connection because it's a multi-dimensional continuum that we live in, and I think alien experiences and OBEs are multi-dimensional experiences. So the two tie together. I mean, they're just they're so much in sync with one another. Anyway, getting to the list, the next one that many people experience is a feeling of being lifted or floating or sinking.
 
 [01:02:11] Art Bell:  
 Yes,

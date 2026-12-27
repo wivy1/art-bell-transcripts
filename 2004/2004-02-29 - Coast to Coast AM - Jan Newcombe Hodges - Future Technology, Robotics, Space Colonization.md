@@ -683,7 +683,7 @@ No.
 Huh. I have a question about a general question about robots. I mean, if you grew up when I did, by now, Jan, we were supposed to do every little drudgery in life. Everything that we didn't want to do was supposed to be done by robots. That promise has not come true yet.
 
 [00:50:52] Jan Newcombe Hodges:  
-Interesting thing happened around the late '80s. If we can think back to the automotive industry when the car first came out, there were hundreds and hundreds, maybe a thousand, small car companies that were producing automobiles.
+Interesting thing happened around the late '80s. If we can think back to the automotive industry when the car first came out, there were hundreds and hundreds, maybe 1,000, small car companies that were producing automobiles.
 
 [00:51:06] Art Bell:  
 Right.

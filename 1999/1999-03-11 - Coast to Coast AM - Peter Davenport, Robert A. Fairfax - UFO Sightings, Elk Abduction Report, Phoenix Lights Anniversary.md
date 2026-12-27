@@ -541,7 +541,7 @@ Yeah, it stands four and a half feet at the shoulder and about six and a half fe
 Now this is a pretty wild story, folks. Let's go back to the beginning. How many people, pray tell, saw this?
 
 [00:45:45] Robert A. Fairfax:  
-Fourteen.
+14.
 
 [00:45:46] Peter Davenport:  
 14 witnesses,

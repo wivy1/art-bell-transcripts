@@ -302,7 +302,7 @@ I found four that I could quote.
 All right, and Ken Rhyer, how many did you find?
 
 [00:21:19] Caller 1 (Ken):  
-I found, I'd say, about twenty.
+I found, I'd say, about 20.
 
 [00:21:22] Art Bell:  
 In the same two minute.

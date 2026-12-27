@@ -800,7 +800,7 @@ Thank you.
 Going back to the news of the day, you know, when you think about it, when we bombed Japan, we killed a million people on contact, and I don't know, we would probably consider doing that in Afghanistan if we thought it would solve the problem.
 
 [00:56:07] Art Bell:  
-Well, look, when we bombed Japan, we were faced with a choice. We were prepared to put at risk perhaps a million American men who, in all likelihood, would have lost their lives taking the mainland of Japan.
+Well, look, when we bombed Japan, we were faced with a choice. We were prepared to put at risk perhaps 1 million American men who, in all likelihood, would have lost their lives taking the mainland of Japan.
 
 [00:56:27] Caller 17:  
 Yeah.
@@ -818,7 +818,7 @@ Yeah, that's not quite the same situation we're facing today.
 If you've heard or listened, the first reason they'll tell you is because if you take like Afghanistan, well, you'd be blowing up a bunch of holy sites, and they go, "Well, you can't replace that." You know what I mean? So even if you considered dropping another nuclear weapon over there and try to wipe out that terrorism, they wouldn't let you do it.
 
 [00:57:01] Art Bell:  
-Let me just say this to you: If we were faced with the same decision today, and we were going to have to invade a country where, in all likelihood, we would lose a million men, I would not hesitate for one second to make the same decision and drop that bomb to end whatever conflict had brought that kind of choice on. But we're not faced with that.
+Let me just say this to you: If we were faced with the same decision today, and we were going to have to invade a country where, in all likelihood, we would lose 1 million men, I would not hesitate for one second to make the same decision and drop that bomb to end whatever conflict had brought that kind of choice on. But we're not faced with that.
 
 [00:57:20] Caller 17:  
 Yeah. Well, your Quickening is coming around. I don't know. This was probably written into it somewhere.
