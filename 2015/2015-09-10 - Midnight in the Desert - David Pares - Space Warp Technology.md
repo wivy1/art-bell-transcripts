@@ -1491,7 +1491,7 @@ Hello. Hello. I've got a question for David.
 Yes.
 
 [02:22:43] Caller 7:  
-The fact is the time might be a differential along the line of the compression, and possibly you could get a gain in you know by altering the speed of light. Have you thought about putting this thing near a a Wilson cloud chamber and see what effect it has on the particles that are displayed in there?
+The fact is the time might be a differential along the line of the compression, and possibly you could get a gain in you know by altering the speed of light. Have you thought about putting this thing near a Wilson cloud chamber and see what effect it has on the particles that are displayed in there?
 
 [02:23:09] David Pares:  
 That's well, it's a good idea. I got a Wilson cloud chamber in the lab. We just haven't had that kind of luxury of time to play around with that kind of stuff. I, you know, I get a lot of suggestions through emails that that are posted to the to our website, and they're all very interesting. Except I have to maintain my focus to get to the end goal here, and that's to get this thing off the ground. And I would be more than happy as when I have adequate funding from selling this device is to hire a whole team of engineers and scientists to analyze all the backfill, in other words, of all the other potentials of what happens, and really narrow this thing down and be extremely specific. Now, I don't want to, I don't want to also, I don't want give the impression that we're moving ahead so quickly that we're not considering biologic factors here. We have and we do, and that's why we have a level of safety in our lab to protect ourselves from anything that goes on within the chamber itself.

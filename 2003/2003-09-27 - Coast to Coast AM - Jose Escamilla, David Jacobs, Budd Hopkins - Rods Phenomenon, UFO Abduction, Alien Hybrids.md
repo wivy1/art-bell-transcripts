@@ -1123,7 +1123,7 @@ This is an area where not enough talented people have have thought about and put
 Dude, what's our best guess? What do we think?
 
 [01:59:54] David Jacobs:  
-Well, if it's 5% of the American population, it's almost certainly 5% of of the world population, and 5% of six billion is
+Well, if it's 5% of the American population, it's almost certainly 5% of the world population, and 5% of six billion is
 
 [02:00:02] Art Bell:  
 What

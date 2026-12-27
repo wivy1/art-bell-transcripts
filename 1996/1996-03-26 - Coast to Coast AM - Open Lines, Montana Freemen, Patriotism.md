@@ -2160,7 +2160,7 @@ Excuse me. I've got a huge newsflash for you. You take out your wallet. You take
 Exactly.
 
 [02:16:13] Caller 24 (Bob):  
-Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the government is doing it. It's not that they're choosing their money. Excuse me. Did you know that they just raided the the Civil Rights Task Force for these commercial liens because judges have been upholding
+Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the government is doing it. It's not that they're choosing their money. Excuse me. Did you know that they just raided the Civil Rights Task Force for these commercial liens because judges have been upholding
 
 [02:16:30] Caller 25 (Jim):  
 Liens? The the Freemen's lien.

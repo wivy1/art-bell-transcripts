@@ -459,7 +459,7 @@ This was a very straight-laced kind of guy. It's almost like the ETs were tellin
 Wow!
 
 [00:55:12] Richard Boylan:  
-He was given some telepathic messages about their version of God, the One. He was told that from a golden planet, it's part of a confederation that oversees the spiritual conduct of the universe and that the Earth is in transition and that they're coming to bring us the Earth into into a family of planets when our gradually increased awareness of other intelligent life in the universe has come to a point that we can accept that, 
+He was given some telepathic messages about their version of God, the One. He was told that from a golden planet, it's part of a confederation that oversees the spiritual conduct of the universe and that the Earth is in transition and that they're coming to bring us the Earth into a family of planets when our gradually increased awareness of other intelligent life in the universe has come to a point that we can accept that, 
 
 And then he's brought down the ground, and B.T. went, slipped back into the shadows, and he and his brother got in their car and drove home.
 

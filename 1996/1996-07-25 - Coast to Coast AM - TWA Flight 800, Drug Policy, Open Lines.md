@@ -4141,7 +4141,7 @@ And he was shocked, but anyway, I don't know. His mind must have been somewhere 
 My lips are sealed.
 
 [03:09:42] Caller 52:  
-The the little life forms.
+The little life forms.
 
 [03:09:44] Art Bell:  
 My lips are sealed.

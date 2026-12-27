@@ -2196,7 +2196,7 @@ Say, Art, what's your feeling on this? I mean, you know, as you look at the Y2K,
 Are you talking about WTO or Y2K?
 
 [03:12:48] Caller 23:  
-Well, a little bit of both, probably. But the the WTO.
+Well, a little bit of both, probably. But the WTO.
 
 [03:12:52] Art Bell:  
 All right, WTO.

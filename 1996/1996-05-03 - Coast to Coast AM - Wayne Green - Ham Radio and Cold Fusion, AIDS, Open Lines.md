@@ -1319,7 +1319,7 @@ Well, indeed. As I say, one of the things that I do is read an awful lot of book
 Wait Wait a minute! Wait a minute! Let's back up. The moon doesn't make tides. What does?
 
 [01:27:30] Wayne Green:  
-The the sun.
+The sun.
 
 [01:27:31] Art Bell:  
 The sun.

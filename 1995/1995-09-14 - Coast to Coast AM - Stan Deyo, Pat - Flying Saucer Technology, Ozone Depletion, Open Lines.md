@@ -1847,7 +1847,7 @@ So I have no idea what y'all are talking about, but I do have a question for you
 All right.
 
 [02:41:47] Caller 25:  
-The the alien autopsy.
+The alien autopsy.
 
 [02:41:51] Art Bell:  
 Yes, sir.

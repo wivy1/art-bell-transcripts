@@ -1052,7 +1052,7 @@ Oh, she's talking. She's talking about the protected areas, right, ma'am?
 Yes.
 
 [01:26:33] Lori Toye:  
-Oh, the the five areas?
+Oh, the five areas?
 
 [01:26:35] Caller 1:  
 But you named eight.

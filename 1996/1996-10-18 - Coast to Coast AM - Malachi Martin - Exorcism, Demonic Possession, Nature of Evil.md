@@ -416,7 +416,7 @@ Psychiatry. This I gave him a code name of Hammond. That's not his real name, bu
 Doctor, how frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form of...
 
 [00:47:51] Malachi Martin:  
-Well over 50% of the the cases I have observed. Well over 50% are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
+Well over 50% of the cases I have observed. Well over 50% are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
 
 [00:48:13] Art Bell:  
 When you have done your job, and when we come back from the top of the hour, we'll talk about what an actual exorcism is like. I guess I want to know. But when you have done your job,

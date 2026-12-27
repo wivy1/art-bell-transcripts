@@ -1778,7 +1778,7 @@ Okay, so there's somebody who's saying there's going to be a pole shift, Doctor,
 Let me just say this to you, Gordon. You know that's a pretty dramatic thing to say. Obviously, clearly, I'm not, not. I don't. I don't believe it, but, but you have at least made a prediction. You said by 2003 we're going to see something. A pole shift is that a pole shift of the Earth or a pole shift of the Moon?
 
 [02:25:27] Art Bell:  
-Oh no, the the Earth.
+Oh no, the Earth.
 
 [02:25:29] Seth Shostak:  
 Of the Earth, okay.

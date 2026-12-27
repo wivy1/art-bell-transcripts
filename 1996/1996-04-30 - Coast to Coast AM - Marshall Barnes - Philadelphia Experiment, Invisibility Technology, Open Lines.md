@@ -2434,7 +2434,7 @@ With its arms swing as if in mid stride.
 Right.
 
 [02:23:58] Caller 33:  
-Which struck me is very similar to a famous tape, I believe, taped in the '40s or '50s, of a wooded scene. It was one of the first videotaped or documented viewings of of Sasquatch or
+Which struck me is very similar to a famous tape, I believe, taped in the '40s or '50s, of a wooded scene. It was one of the first videotaped or documented viewings of Sasquatch or
 
 [02:24:14] Art Bell:  
 Bigfoot. So you think it smacked of a little Yeti vanity?

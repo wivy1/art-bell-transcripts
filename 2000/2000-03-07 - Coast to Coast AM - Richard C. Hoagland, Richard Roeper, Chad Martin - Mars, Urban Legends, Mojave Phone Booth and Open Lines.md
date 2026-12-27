@@ -3565,7 +3565,7 @@ You know who he is, right?
 No.
 
 [03:07:19] Caller 18 (Adam):  
-Okay, he's the the Gonzo journalist.
+Okay, he's the Gonzo journalist.
 
 [03:07:22] Art Bell:  
 The Gonzo journalist.

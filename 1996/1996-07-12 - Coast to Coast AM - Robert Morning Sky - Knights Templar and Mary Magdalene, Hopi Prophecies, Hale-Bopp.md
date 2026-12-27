@@ -1828,7 +1828,7 @@ I'm in Nashville, Tennessee.
 Nashville, all right. Okay, fair question. Tell her.
 
 [02:26:35] Robert Morning Sky:  
-Okay, I'm not familiar with with the name York. York, I'm sorry, York. With apologies, I'm not familiar with this individual. I can sit and quote some of the authors and the researchers if you would like. Certainly, Baigent, Leigh, Lincoln, Barbara Thiering, several researchers who are probably nameless, but the individual that she named, I am not familiar with.
+Okay, I'm not familiar with the name York. York, I'm sorry, York. With apologies, I'm not familiar with this individual. I can sit and quote some of the authors and the researchers if you would like. Certainly, Baigent, Leigh, Lincoln, Barbara Thiering, several researchers who are probably nameless, but the individual that she named, I am not familiar with.
 
 [02:27:03] Caller 34:  
 A lot of people call him the Messiah. He's been teaching, you know, a lot of things what you're saying about angelic beings or aliens breeding with the human race and us being a part of them. A lot of what you're saying, he's been teaching for well over 25 years. It's really not something new to people who read his teachings. He's written over hundreds of books that can date back to 20 years ago, where you can get the same information from. And it seems like about the Chitnubiru or the Planetnubiru. He's from Planet Reds and the Orión Nebula. And it seems like a lot of what you're saying is a lot of what he's written about. I mean,

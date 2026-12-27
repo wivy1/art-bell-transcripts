@@ -1095,7 +1095,7 @@ Say, I got some negatives today from NASA.
 Yeah.
 
 [01:10:43] Caller 13 (Steve):  
-And of of the moon, and I hope I get in on when you know Mister Hoagland's on.
+And of the moon, and I hope I get in on when you know Mister Hoagland's on.
 
 [01:10:48] Art Bell:  
 Yeah.

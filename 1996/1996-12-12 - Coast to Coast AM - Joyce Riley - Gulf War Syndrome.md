@@ -2835,7 +2835,7 @@ Well, the reason I was calling is that woman in Seattle had mentioned about the 
 Yes.
 
 [03:35:43] Caller 54:  
-And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the poisons in the air. Well, they did that up here in Alaska, up here in Fairbanks.
+And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the poisons in the air. Well, they did that up here in Alaska, up here in Fairbanks.
 
 [03:35:58] Art Bell:  
 You know, that's the... that stuff smells absolutely foul. I mean, it is horrible smelling.

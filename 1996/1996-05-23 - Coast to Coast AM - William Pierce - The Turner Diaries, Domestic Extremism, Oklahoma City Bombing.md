@@ -301,7 +301,7 @@ Now, again, asking you, would you, in other words, your personal preference? Wou
 Well, I've Always been a peaceful man. I've been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:34:55] Art Bell:  
-But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in in change.
+But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in change.
 
 [00:35:08] William Pierce:  
 The Turner Diaries is not a book of advocacy. It's not a book which says this is the way the future should be. It's a book which says this is the way the future will be.

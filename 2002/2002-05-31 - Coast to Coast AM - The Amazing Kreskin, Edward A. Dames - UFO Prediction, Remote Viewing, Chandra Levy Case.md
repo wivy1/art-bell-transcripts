@@ -1885,7 +1885,7 @@ Yeah, periodic.
 Yeah.
 
 [02:12:25] Edward A. Dames:  
-From from the North Pole.
+From the North Pole.
 
 [02:12:27] Art Bell:  
 Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. It's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. Ed, are those—somebody asks—our robots?

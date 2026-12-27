@@ -1538,7 +1538,7 @@ Yeah.
 and using a powerful motor to rotate it, and I think if I do that, I can generate a gravity field to surround it.
 
 [02:08:22] Richard C. Hoagland:  
-Well, the the gravity aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
+Well, the gravity aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
 
 [02:08:28] Caller 13 (Chris):  
 Okay.

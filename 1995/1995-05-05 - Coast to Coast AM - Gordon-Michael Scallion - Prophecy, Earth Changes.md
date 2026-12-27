@@ -848,7 +848,7 @@ Yeah, the Mexico City quake in '85 showed me the magnitude and also that the dam
 But you haven't seen that for the Los Angeles area.
 
 [01:16:37] Gordon-Michael Scallion:  
-No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that we can pinpoint it. The earlier quakes in '92 were a result of of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
+No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that we can pinpoint it. The earlier quakes in '92 were a result of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
 
 [01:16:57] Art Bell:  
 All right, one of your predictions for '95 is Sonoma County in the Bay areas of Northern California to be hit by a magnitude 8.5 plus or minus 0.3, it says. Now, could that vision of the twisted Golden Gate Bridge- I've never heard you say that before. Could it be from that quake? It

@@ -912,7 +912,7 @@ Yes.
 [01:31:53] Michael Lindemann:  
 Hey, time to time to get serious and be a human." You know, I think the American people have been sold short in terms of their the so called loss of morality and all the rest. I would look to the American people to rise to the occasion. In all honesty, and I would of course like you expect there would be a certain amount of looting, a certain amount of taking advantage, but I would not expect to see a lot of gouging of prices. I would not expect to see a lot of wholesale plunder.
 
-What I do think there would be, though, is over time, as days tick by, as resources literally run out, that is when people begin to realize that they are actually in a life-threatening situation. They've survived the the quake, but their nerves are on edge because there are aftershocks, probably many aftershocks.
+What I do think there would be, though, is over time, as days tick by, as resources literally run out, that is when people begin to realize that they are actually in a life-threatening situation. They've survived the quake, but their nerves are on edge because there are aftershocks, probably many aftershocks.
 
 [01:32:39] Art Bell:  
 Yes,

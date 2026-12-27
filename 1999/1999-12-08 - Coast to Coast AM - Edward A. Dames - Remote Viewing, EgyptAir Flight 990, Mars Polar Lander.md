@@ -857,7 +857,7 @@ On this and globally
 Yes.
 
 [01:08:41] Edward A. Dames:  
-In anger, will be by by the North Koreans.
+In anger, will be by the North Koreans.
 
 [01:08:44] Art Bell:  
 The North Koreans. Is there any update on what's going on with North Korea?
@@ -1208,7 +1208,7 @@ Be an interesting project, though, wouldn't it?
 I've always been drawn to Antarctica, as you know. It was once in the Paleozoic. I think it was
 
 [01:34:30] Art Bell:  
-The way, folks, the the Chernobyl reactor that they had restarted is now shut down. Apparently, they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents? Nothing
+The way, folks, the Chernobyl reactor that they had restarted is now shut down. Apparently, they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents? Nothing
 
 [01:35:05] Edward A. Dames:  
 That I want to talk about right now.

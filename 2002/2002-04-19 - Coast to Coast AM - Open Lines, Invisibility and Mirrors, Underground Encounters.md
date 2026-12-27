@@ -1504,7 +1504,7 @@ He threw them against the clay bank, and we all of us saw the imprint of the ext
 Shimmers up?
 
 [01:42:37] Caller 20 (Lisa):  
-Yeah, that's kind of like what it looks like when you see one of these things. You can even walk by it, you know. So you should really be careful with with these things because-
+Yeah, that's kind of like what it looks like when you see one of these things. You can even walk by it, you know. So you should really be careful with these things because-
 
 [01:42:48] Art Bell:  
 I've got you. I'm with you all the way there.
