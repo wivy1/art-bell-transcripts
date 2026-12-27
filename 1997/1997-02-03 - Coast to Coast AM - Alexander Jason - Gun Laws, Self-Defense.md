@@ -209,22 +209,34 @@ I'm not encouraging anybody to lie. I'm just trying to make it clear that if you
 Well, dead men don't give contrary testimony.
 
 [00:17:54] Alexander Jason:  
-But wounded men do, and witnesses do. That's right.
+Well, but wounded men do, and witnesses do.
 
 [00:17:56] Art Bell:  
-That's right.
+That's right. That's right.
 
 [00:17:56] Alexander Jason:  
-The guy next door, or the cab driver out front, or whatever. he said.
+The guy next door, or the cab driver out front, or whatever, he said-
 
 [00:18:00] Art Bell:  
-No, no problem.
+No, no problem. I-
 
 [00:18:01] Alexander Jason:  
-I heard someone say, "Oh, please don't shoot me," and I heard someone else say, "Man, you you have no business here. You're going to get it. I'm going to get even with you." Bang. Now we got. Now we have something else happening. So what's going to happen? The officers are going to come in and they're going to say to you, "What happened?" And they're going to be listening real careful to what you're saying, what you say, and they may even get more specific and say, "Now tell me, you were standing where? Here? Where were you standing? Show me where you were standing. And where was he standing? And now then you went from what room to what room? Because they're going to lock you down into a scenario, into a statement, and then they're going to take you and put you down on the couch or something, and they're going to look around and see if there's anything inconsistent with what you said. You said the guy came in the window, well, go over the window. It's got a screen on. It's locked, and things like that. Then now you're in trouble.
+I heard someone say, "Oh, please don't shoot me," and I heard someone else say, "Man, you have no business here. You're going to get it. I'm going to get even with you." Bang. Now we got. Now we have something else happening. So what's going to happen? The officers are going to come in and they're going to say to you, "What happened?" And they're going to be listening real careful to what you're saying, what you say, and they may even get more specific and say, "Now tell me, you were standing where? Here? Where were you standing? Show me where you were standing."
+
+[00:18:25] Art Bell:  
+Right.
+
+[00:18:25] Alexander Jason:  
+"And where was he standing?"
+
+[00:18:26] Art Bell:  
+Right.
+
+[00:18:27] Alexander Jason:  
+"And now then you went from what room to what room?" Because they're going to lock you down into a scenario, into a statement, and then they're going to take you and put you down on the couch or something, and they're going to look around and see if there's anything inconsistent with what you said. You said the guy came in the window, well, go over the window. It's got a screen on. It's locked, and things like that. Then now you're in trouble.
 
 [00:18:46] Art Bell:  
-I went through a concealed course. Let me tell you what my instructor told me. He said, even if a guy comes in the house, your best bet is to back yourself into the into a room somewhere in the house, of as far away from him as you can get. Crouch down and wait. In other words, let it be the absolute last resort. Even if the jerk is in your house.
+I went through a concealed course. Let me tell you what my instructor told me. He said, even if a guy comes in the house, your best bet is to back yourself into a room somewhere in the house, as far away from him as you can get. Crouch down and wait. In other words, let it be the absolute last resort. Even if the jerk is in your house.
 
 [00:19:12] Alexander Jason:  
 Now that's good advice. Now I'm not saying I know people out there their stomachs are turning, saying I'm not going to let anybody come into my house and that sort of thing. You can do what you want, but what you were told is good advice for staying out of trouble. Believe me, I've seen what happens to people, not only in criminal courts, but in civil courts when you're sued. So if you can avoid it, believe me, you are better off. Shooting someone is not going to make you a hero. Not likely. You're probably going to have more trouble from the fallout from that than from not shooting. Now I'm not saying you should hesitate in protecting your life, but you should not be eager to shoot somebody nowadays.

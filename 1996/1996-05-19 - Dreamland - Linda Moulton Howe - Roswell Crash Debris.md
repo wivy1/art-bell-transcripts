@@ -181,19 +181,31 @@ And aluminum might be the outside, and something on the inside, whatever is coat
 [00:19:18] Charlie Maak (recording):  
 That's exactly right.
 
-[00:19:20] Charlie Maak (recording):  
+[00:19:20] Linda Moulton Howe (recording):  
 Yeah, yeah.
 
+[00:19:22] Charlie Maak (recording):  
+Exactly.
+
 [00:19:23] Linda Moulton Howe (recording):  
-And that's what it has to get on the inside to cut through a whole piece. Would it make sense to you from all of your experience that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams?
+And that's what it has to get on the inside to cut through a whole piece.
+
+[00:19:28] Charlie Maak (recording):  
+Right.
+
+[00:19:29] Linda Moulton Howe (recording):  
+Would it make sense to you from all of your experience that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams?
 
 [00:19:46] Charlie Maak (recording):  
-The
+The means by which it was punched, the tooling would have to be in order to hold up to the same volume of material punched out, which of course is kind of unusual.
 
-[00:19:50] Charlie Maak (recording):  
-The means by which it was punched, the tooling would have to be in order to hold up to the same volume of material punched out, which of course is not unusual. Okay. It would not be that way.
+[00:20:05] Linda Moulton Howe (recording):  
+Okay.
 
-[00:20:08] Linda Moulton Howe (recording):  
+[00:20:05] Charlie Maak (recording):  
+It's kind of peculiar that they would all be that way.
+
+[00:20:12] Linda Moulton Howe (recording):  
 So it is not normal for scrap aluminum punch-out material that's thrown away to end up looking identical, being exactly the same size and weighing exactly the same.
 
 [00:20:25] Charlie Maak (recording):  
