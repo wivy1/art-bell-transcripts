@@ -206,10 +206,16 @@ If that had hit the Earth, what would have happened? The first thing that would 
 Yes.
 
 [00:29:38] Richard Berendzen:  
-And then the winds would have picked that up and spread the smoke, which would have then dropped the temperature, broken the food chain, and the poor dinosaurs would have hit it in many different ways. To say nothing of the tidal waves when the chunks hit the water, the tidal waves could have been far taller than the World Trade Center, rushing inland at it several hundred miles per hour. And if you consider the weight of water, that would have been one heck of a mess. Would any we could have had that happen at Shoemaker-Levy nine? It hit us.
+And then the winds would have picked that up and spread the smoke, which would have then dropped the temperature, broken the food chain, and the poor dinosaurs would have hit it in many different ways. To say nothing of the tidal waves when the chunks hit the water, the tidal waves could have been far taller than the World Trade Center, rushing inland at it several hundred miles per hour. And if you consider the weight of water, that would have been one heck of a mess.
+
+[00:30:04] Art Bell:  
+Would any-
+
+[00:30:04] Richard Berendzen:  
+We could, we could have had that happen if Shoemaker-Levy 9 had hit us.
 
 [00:30:07] Art Bell:  
-Would anybody survive it? Would any human survive it deep underground to rise again like the phoenix?
+Uh-huh. Would anybody survive it? Would any human survive it deep underground to rise again like the phoenix?
 
 [00:30:13] Richard Berendzen:  
 Very unlikely. However, we know that when the dinosaurs were hit, if our theories on that are right, and I really think the evidence is pretty strong on it, roughly half of the species on Earth were killed. The big ones, the big dinosaurs, but on the other hand, about half survived. Cockroaches survived. Nothing can kill a cockroach, apparently.
@@ -311,10 +317,10 @@ Echoes of the original explosion.
 Yeah, if you imagine an explosion of almost unimaginable intensity, 15 billion years ago, the universe expands. The radiation, the energy that that explosion led to, is still in the universe, but the universe is now vastly larger. Then the amount of energy per cubic centimeter would necessarily be lower. The temperature is lower, and it is 3 Kelvin, 3 degrees Kelvin, actually about 2.8, and that's exactly what your radio telescope picks up.
 
 [00:40:15] Art Bell:  
-All right, doctor, you've got about a 8 or 10 minute break. Relax, get a cup of something or another, and we'll be right back to you. It's
+All right, doctor, you've got about a 8 or 10 minute break. Relax, get a cup of something or another, and we'll be right back to you.
 
 [00:40:22] Richard Berendzen:  
-A deal,
+It's a deal.
 
 [00:40:23] Art Bell:  
 Doctor Richard Berendzen. I presume by now you're getting the idea. There will be more. You're listening to the American CBC Radio Network. I'm Art Bell. Don't move.

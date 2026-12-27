@@ -502,25 +502,25 @@ No?
 No, I didn't see that. What picture was this?
 
 [00:36:41] Art Bell:  
-You never saw a movie where they used frog DNA to create a link to dinosaurs.
+You never saw a movie where they used frog DNA to create a link to dinosaurs?
 
 [00:36:47] Caller 8:  
-Ah, what's the name of it?
+Uh-uh. What's the name of it? Unless you're stumping me here, are you? You're not pulling me a fast one, are you?
 
-[00:36:48] Art Bell:  
-Unless
+[00:36:53] Art Bell:  
+No.
 
-[00:36:50] Caller 8:  
-You're stumping me here, are you? You're not pulling me a fast one, are you? No. Okay.
+[00:36:54] Caller 8:  
+Okay.
 
 [00:36:54] Art Bell:  
 No, no.
 
 [00:36:55] Caller 8:  
-What's
+What's the name of it?
 
 [00:36:56] Art Bell:  
-The name of it? There's a very, a very famous movie. I'm not telling you. I'm making you guess. Now, what famous movie had as its storyline an island off, I think it was South America, where they put together a theme park about dinosaurs?
+There's a very, a very famous movie. I'm not telling you. I'm making you guess. Now, what famous movie had as its storyline an island off, I think it was South America, where they put together a theme park about dinosaurs?
 
 [00:37:12] Caller 8:  
 Well, okay, I just didn't see it.

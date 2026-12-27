@@ -566,10 +566,16 @@ Very, very much like what I saw.
 And it was in, you know, New York City.
 
 [00:37:47] Art Bell:  
-Yeah, well, that's the other odd thing, isn't it? I mean, there you've got a city full of millions and millions of people, but more so in New York than perhaps anywhere else. People don't look up, sir. If you're in New York, you know you're looking at what's directly ahead of you. You're looking down the street. You're looking at a million different things, but you're not looking
+Yeah, well, that's the other odd thing, isn't it? I mean, there you've got a city full of millions and millions of people, but more so in New York than perhaps anywhere else. People don't look up, sir. If you're in New York, you know you're looking at what's directly ahead of you. You're looking down the street. You're looking at a million different things, but you're not-
 
-[00:38:05] Caller 10:  
-Up. And there's a lot of this is pre nine eleven, of course.
+[00:38:04] Caller 10:  
+Absolutely.
+
+[00:38:05] Art Bell:  
+Looking up.
+
+[00:38:06] Caller 10:  
+And there's a lot of- This is pre nine eleven, of course.
 
 [00:38:08] Art Bell:  
 Yeah.

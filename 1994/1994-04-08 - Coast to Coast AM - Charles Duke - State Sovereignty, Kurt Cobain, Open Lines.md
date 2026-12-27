@@ -2352,10 +2352,10 @@ Okay, then after it's ratified, then will go on a ballot in front of the people,
 No, it becomes law, sir.
 
 [02:36:22] Caller 31 (Bill):  
-Okay, then what would the scenario be in any case if any state was to decide to declare entire sovereignty? I mean, they hold quite a bit of. Well, I don't know.
+Okay, then what would the scenario be in any case if any state was to decide to declare entire sovereignty? I mean, they hold quite a bit of-
 
 [02:36:33] Art Bell:  
-It's anybody's guess.
+Well, I don't know. It's anybody's guess.
 
 [02:36:36] Caller 31 (Bill):  
 They hold quite a bit of federal material.
@@ -2364,31 +2364,25 @@ They hold quite a bit of federal material.
 That's right,
 
 [02:36:40] Caller 31 (Bill):  
-Including the the Air Force base.
+Including the Air Force base.
 
 [02:36:43] Art Bell:  
-Look, he didn't. He's not suggesting that Colorado is going to suddenly secede from the Union. That's not what this is about, nor that it
+Look, he didn't. He's not suggesting that Colorado is going to suddenly secede from the Union. That's not what this is about, nor that it is-
 
-[02:36:52] Caller 31 (Bill):  
-Is. Between secession and.
+[02:36:51] Caller 31 (Bill):  
+Well, what's the difference between secession and, and-
 
 [02:36:53] Art Bell:  
 Nor, nor that are they going to seize federal assets or anything? They are simply going to consider each federal mandate as it comes down, and if they get one they don't like, asserting their rights under the Tenth Amendment, they're going to tell the federal government to go jump in a federal lake.
 
 [02:37:09] Caller 31 (Bill):  
-And what will the federal government's response?
-
-[02:37:11] Caller 31 (Bill):  
-Well, of course, we don't know. This has never happened before, apparently, since the Civil War.
+And what will the federal government's response- Well, of course, we don't know. This has never happened before, apparently, since the Civil War.
 
 [02:37:14] Art Bell:  
-Very good.
-
-[02:37:15] Art Bell:  
-That's right. We don't know.
+Very good. That's right. We don't know.
 
 [02:37:17] Caller 31 (Bill):  
-Is is this is is there a precedent from the Civil War?
+Is this- Is there a precedent from the Civil War, Art?
 
 [02:37:21] Art Bell:  
 Well, there are, I guess, a couple of precedents, but what's going to happen here is anybody's guess.

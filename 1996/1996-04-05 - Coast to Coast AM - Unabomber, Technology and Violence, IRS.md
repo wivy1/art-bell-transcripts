@@ -1142,10 +1142,10 @@ Well, what kind of organization is it? That's what I'm asking.
 Well, I'm sure you were able to read that in the brochures, and you know what they're concerned with-the things they're concerned with-that is-and you've just got to sit down and decide whether you associate with that, whether you agreed to the extent that you would become involved. I've just always shied away from involvement in that kind of thing. So, again, I wouldn't advise you.
 
 [01:18:52] Caller 19 (Ann):  
-Okay. Well, I don't know anything about political organizations and stuff, and I, so I just, I'll just toss it. I just. That's
+Okay. Well, I don't know anything about political organizations and stuff, and I, so I just, I'll just toss it. I guess not.
 
 [01:19:02] Art Bell:  
-What I would do. Thank you. I would just toss it, and that's no gripe with Common Cause. I just, I don't, I don't know why that is. I have just never been a person to join organizations. If I feel passionately about something, I fire off a letter or a fax myself, and I don't feel I need an organization to tell me when I need to do that. So, I've never, never joined anything. East of the Rockies, you're on the air. Hi.
+That's what I would do. Thank you. I would just toss it, and that's no gripe with Common Cause. I just, I don't, I don't know why that is. I have just never been a person to join organizations. If I feel passionately about something, I fire off a letter or a fax myself, and I don't feel I need an organization to tell me when I need to do that. So, I've never, never joined anything. East of the Rockies, you're on the air. Hi.
 
 [01:19:36] Caller 20 (Sky):  
 Good morning, Sky in New Orleans.

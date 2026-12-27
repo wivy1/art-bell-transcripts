@@ -1446,13 +1446,25 @@ Right, that's very much the way I felt, and with my back problem and stuff, I wa
 Interesting.
 
 [02:23:47] Chris Conrad:  
-Very true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoke it so you can sleep better, or whether you're smoking it it for the pain, but if you're using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
+Very true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoked it so you can sleep better, or whether you're smoking it for the pain, but if you were using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
 
 [02:24:07] Art Bell:  
-I he's he's not here. He's already gone. But I can pick up on that, and I want to ask you this, Chris. You know, people keep saying they use it for pain. Marijuana intensifies most things. I am told. Right. In other words, whatever sex, music, whatever emotion or feeling or input you're getting, it intensifies your concentration on it. So very often, yes. With respect then to pain, why would it not cause you to focus more on the pain that you're having? It's not really a narcotic in the sense that it stops pain. So, how? In what way would it prevent pain? I would think quite the opposite. It would cause you to concentrate on it or feel it more sharply. That's
+He's not here. He's already gone. But I can pick up on that, and I want to ask you this, Chris. You know, people keep saying they use it for pain.
+
+[02:24:15] Chris Conrad:  
+Mm-hmm.
+
+[02:24:16] Art Bell:  
+Marijuana intensifies most things, I am told, right? In other words, whatever sex, music, whatever emotion or feeling or input you're getting, it intensifies your concentration on it. So-
+
+[02:24:33] Chris Conrad:  
+Very often, yes.
+
+[02:24:35] Art Bell:  
+With respect then to pain, why would it not cause you to focus more on the pain that you're having? It's not really a narcotic in the sense that it stops pain. So, how? In what way would it prevent pain? I would think quite the opposite. It would cause you to concentrate on it or feel it more sharply.
 
 [02:24:56] Chris Conrad:  
-Why it doesn't work for everybody. Because for some people, it does have exactly the effect you're describing, Art, of bringing people's attention to something like that. But for most people, what has been demonstrated to do is two things. The first is it has an analgesic effect. It's not an anesthetic. It doesn't kill the pain,
+That's why it doesn't work for everybody. Because for some people, it does have exactly the effect you're describing, Art, of bringing people's attention to something like that. But for most people, what it's been demonstrated to do is two things. The first is it has an analgesic effect. It's not an anesthetic. It doesn't kill the pain,
 
 [02:25:12] Art Bell:  
 Right?
