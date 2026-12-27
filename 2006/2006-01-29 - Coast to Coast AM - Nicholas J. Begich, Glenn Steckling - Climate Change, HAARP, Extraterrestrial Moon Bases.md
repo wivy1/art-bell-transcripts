@@ -1712,11 +1712,17 @@ Yeah, I got - I'm the same person I called earlier. I guess.
 [02:23:53] Art Bell:  
 Oh no, no, no, no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling.
 
-[02:24:00] Caller 11 (Ed):  
+[02:24:00] Art Bell:  
 Hi.
 
 [02:24:01] Caller 11 (Ed):  
-Hello, hello. Hi, this is Ed from Lansing, Michigan. I have a question for Glenn.
+Hello?
+
+[02:24:02] Art Bell:  
+Hello.
+
+[02:24:03] Caller 11 (Ed):  
+Hi, this is Ed from Lansing, Michigan. I have a question for Glenn.
 
 [02:24:06] Glenn Steckling:  
 Hi, Ed.
@@ -1793,7 +1799,7 @@ That's how easily it's handled.
 [02:28:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Glenn Steckling.
 
-[02:28:54] Caller 13:  
+[02:28:54] Art Bell:  
 Hello.
 
 [02:28:55] Caller 13:  

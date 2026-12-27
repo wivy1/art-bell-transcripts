@@ -190,6 +190,9 @@ Well, thank you, sir.
 [00:17:00] Caller 3 (Bill):  
 You bet you.
 
+[00:17:00] Art Bell:  
+That's-
+
 [00:17:00] Caller 3 (Bill):  
 Good evening.
 
@@ -568,7 +571,7 @@ Talk about consciousness tonight. I've tried to get this word off before, but I'
 [00:36:32] Art Bell:  
 Maybe absolutely nothing. I mean, that's a fascinating question because if there's nobody to observe, nobody at all to observe ongoing reality, then is it actually ongoing, or does the simple fact of observation propel it into action? Interesting question. Wildcard line, you're on the air. Hello.
 
-[00:36:58] Caller 14:  
+[00:36:58] Art Bell:  
 Hello.
 
 [00:36:59] Caller 14:  

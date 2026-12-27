@@ -2257,18 +2257,19 @@ Oh, there's a documentary being made as we speak about this cloning, and it's an
 All right. Look, we're going to go and take some phone calls now, and let's see what's out there. But that one, I'm not so sure of at all. First-time caller line, you're on the air with Peter. Hello.
 
 [03:14:03] Caller 13:  
-Hello.
+Hello?
 
-Hi, Art.
+[03:14:03] Art Bell:  
+Hi.
 
 [03:14:04] Caller 13:  
-Hello, Art. Hi, Peter.
+Art? Hello, Art. Hi, Peter.
 
 [03:14:05] Peter von Puttkamer:  
 Hi there.
 
 [03:14:06] Caller 13:  
-I've been listening to Art Show for a long time, and that gives me the opportunity to hear different sounds that are emitted by different creatures.
+Hi. I've been listening to Art Show for a long time, and that gives me the opportunity to hear different sounds that are emitted by different creatures.
 
 [03:14:15] Art Bell:  
 Yes,

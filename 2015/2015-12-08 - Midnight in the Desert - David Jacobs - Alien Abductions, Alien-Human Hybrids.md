@@ -892,7 +892,7 @@ That's probably true. She would not have questioned the idea that the person wal
 [01:47:04] Art Bell:  
 Yeah. All right. Let's go to our first-time caller line. You're on the air.
 
-[01:47:09] Caller 5:  
+[01:47:09] Art Bell:  
 Hello.
 
 [01:47:11] Caller 5:  
@@ -1371,7 +1371,7 @@ At-
 [02:22:51] Art Bell:  
 Very quickly, you're on the air with Dr. Jacobs, and not a lot of time.
 
-[02:22:56] Caller 13:  
+[02:22:56] Art Bell:  
 Hi.
 
 [02:22:57] Caller 13:  

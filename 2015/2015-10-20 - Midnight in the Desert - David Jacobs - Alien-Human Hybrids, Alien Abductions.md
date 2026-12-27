@@ -1071,7 +1071,7 @@ Right. Well, you know, this happens to people who are religious, people who are 
 [02:00:37] Art Bell:  
 Well, maybe, but you know, if they don't know music, I feel sorry for them. That is it's losing a lot. Mike on Skype, very quickly.
 
-[02:00:45] Caller 9 (Mike):  
+[02:00:45] Art Bell:  
 Hello.
 
 [02:00:46] Caller 9 (Mike):  
@@ -1083,7 +1083,7 @@ Hi.
 [02:00:48] Caller 9 (Mike):  
 Yeah.
 
-[02:00:49] Caller 9 (Mike):  
+[02:00:49] Art Bell:  
 Hello, sir.
 
 [02:00:50] Caller 9 (Mike):  
