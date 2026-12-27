@@ -1195,7 +1195,7 @@ Yes, that's how you do it. When you say when your team loses, you say they lost.
 I usually think they threw the point spread.
 
 [01:50:38] Howard Bloom:  
-I see, but at any rate, the point is that there is that winning is a socially magnetic force. It's what we call an attraction cue. Because bacteria have all these things too. These are things that go back three and a half billion years in our evolution. We won't go back three and a half billion years. The point is that victories are attraction cues, and defeats are repulsion cues. The trick is to keep a defeat from becoming a martyrdom, because there's some subtle difference between a defeat and a martyrdom. A martyrdom is another social attraction cue. We are playing a game of psychology.
+I see, but at any rate, the point is that there is that winning is a socially magnetic force. It's what we call an attraction cue. Because bacteria have all these things too. These are things that go back 3.5 billion years in our evolution. We won't go back 3.5 billion years. The point is that victories are attraction cues, and defeats are repulsion cues. The trick is to keep a defeat from becoming a martyrdom, because there's some subtle difference between a defeat and a martyrdom. A martyrdom is another social attraction cue. We are playing a game of psychology.
 
 [01:51:15] Art Bell:  
 You know, I understand exactly what you're saying, but I'm not sure that that solution-bringing him back, trying him, and then keeping him in jail for the you know the rest of his life-I'm not sure that's a politically viable possibility. What do you think?
@@ -1615,7 +1615,7 @@ Right,
 Could actually somehow turn the tide. That might not be it, but that's the that's kind of it's the kind of thinking that we're talking about here.
 
 [02:21:23] Howard Bloom:  
-Exactly. The ridiculous. Let's make the ridiculous thinkable. That's exactly what Osama's done. He's made the absurd thinkable, the unthinkable thinkable. Now back to a point that you made a little while ago: your discouragement over the fact that we're still doing what we were doing three and a half billion years ago, making war, and we haven't evolved past that.
+Exactly. The ridiculous. Let's make the ridiculous thinkable. That's exactly what Osama's done. He's made the absurd thinkable, the unthinkable thinkable. Now back to a point that you made a little while ago: your discouragement over the fact that we're still doing what we were doing 3.5 billion years ago, making war, and we haven't evolved past that.
 
 [02:21:42] Art Bell:  
 I tell you what, it's already the top of the hour. So hold that thought. We'll cover that as soon as we get back. And then, if you wouldn't mind, there are a lot of people that would like to speak to you. Good. Is that good?
@@ -1663,7 +1663,7 @@ Spilling blood. I know, but there's something that I researched and wrote for Gl
 Almost as long as war.
 
 [02:29:58] Howard Bloom:  
-Almost as long. Well, war we can trace back again three and a half billion years. Yeah, even older. So we're stuck with that. But the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D.,
+Almost as long. Well, war we can trace back again 3.5 billion years. Yeah, even older. So we're stuck with that. But the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D.,
 
 [02:30:41] Art Bell:  
 A lot in fact, a lot of people crashed trying to prove it could be done.

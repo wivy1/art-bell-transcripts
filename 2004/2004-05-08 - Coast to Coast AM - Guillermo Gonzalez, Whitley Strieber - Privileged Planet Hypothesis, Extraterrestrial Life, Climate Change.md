@@ -605,7 +605,7 @@ There could be a danger, yes. And by the way, another thing that we advocate in 
 And if we find that ejecta from Earth, what would it tell us?
 
 [00:55:27] Guillermo Gonzalez:  
-Well, it might actually contain fossils, microfossils, and there's a lot of controversy as to when life began on Earth and how it began. Scientists are pretty much at an impasse as to there's so many theories, competing theories as to how life began on Earth, and even when it began. It's some say 3.8 billion years ago, but some dispute that evidence. The evidence is probably most widely accepted up to about three and a half billion years ago.
+Well, it might actually contain fossils, microfossils, and there's a lot of controversy as to when life began on Earth and how it began. Scientists are pretty much at an impasse as to there's so many theories, competing theories as to how life began on Earth, and even when it began. It's some say 3.8 billion years ago, but some dispute that evidence. The evidence is probably most widely accepted up to about 3.5 billion years ago.
 
 [00:55:52] Art Bell:  
 Do you accept the conventional theory of oh, I don't know how life began and how we have changed and you know evolution basically? Are you on the side of evolution?

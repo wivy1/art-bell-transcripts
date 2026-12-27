@@ -906,13 +906,13 @@ Okay.
 All right. Now here's something for you. If the doctor thinks that Von Neumann probes are possible, why can't these probes be in the form of bacteria? That is, why couldn't these advanced civilizations, in fact, seed the universe with their own DNA? That would imply that individuals from these advanced civilizations could possibly interbreed with humans. It could also be possible that we were formed in the image of these beings.
 
 [01:45:44] Michio Kaku:  
-That's possible. That's called the panspermia thesis, and Fred Hoyle, who's a prominent cosmologist, has actually advanced this theory, stating that life occurred on Earth in a very short period of time. You know, Earth is about four and a half billion years old, and within a few hundreds of millions of years, DNA formed, so that it's too short, he claims, and so there were spores or seeding that took place.
+That's possible. That's called the panspermia thesis, and Fred Hoyle, who's a prominent cosmologist, has actually advanced this theory, stating that life occurred on Earth in a very short period of time. You know, Earth is about 4.5 billion years old, and within a few hundreds of millions of years, DNA formed, so that it's too short, he claims, and so there were spores or seeding that took place.
 
 [01:46:08] Art Bell:  
 Precisely.
 
 [01:46:09] Michio Kaku:  
-And well, it's conceivable on Mars, for example, three and a half billion years ago. Mars was quite tropical. There were oceans and seas on Mars, and meteorites impacted on it, and perhaps we are Martians. That was actually entertained by some NASA scientists.
+And well, it's conceivable on Mars, for example, 3.5 billion years ago. Mars was quite tropical. There were oceans and seas on Mars, and meteorites impacted on it, and perhaps we are Martians. That was actually entertained by some NASA scientists.
 
 [01:46:24] Art Bell:  
 Could Mars be a failed zero?

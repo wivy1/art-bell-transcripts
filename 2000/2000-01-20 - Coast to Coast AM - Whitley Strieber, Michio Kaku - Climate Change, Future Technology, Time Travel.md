@@ -927,7 +927,7 @@ That's right. As it sort of came barreling by, and it would basically just swall
 How do you know it's going to be millions of years in the future?
 
 [01:12:17] Michio Kaku:  
-Well, it's hard to say. You know, the Earth's been around for four and a half billion years. So so far, we haven't encountered anything other than comets or meteors that have you know extinguished life on the Earth. So there hasn't been any planet-killing object that has come by in four and a half billion years. But it's hard to say with this latest discovery.
+Well, it's hard to say. You know, the Earth's been around for 4.5 billion years. So so far, we haven't encountered anything other than comets or meteors that have you know extinguished life on the Earth. So there hasn't been any planet-killing object that has come by in 4.5 billion years. But it's hard to say with this latest discovery.
 
 [01:12:37] Art Bell:  
 What do you think happened to Mars?
