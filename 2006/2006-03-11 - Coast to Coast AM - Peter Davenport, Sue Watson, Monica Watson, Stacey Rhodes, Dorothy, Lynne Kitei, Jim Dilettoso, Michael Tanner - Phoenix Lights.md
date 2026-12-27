@@ -20,19 +20,61 @@ Okay. I got two quick ones for you. One's a spooky. Second one's a spooky. This 
 And you're a first-time caller.
 
 [00:16:55] Caller 1 (Dave):  
-Yes, yes, sir, I am. All right. I've tried to call before and they couldn't hear me. I see. So you know, I took it as a first time call. Anyway. So, long-time listener, you've got me through many nights. And my blessings to you too. You know, Art. Okay. Anyway, what happened was, we have, you know, trailer trucks, flatbeds. That this is building supply company that I'm working with, and we got a guy that comes out with a big tanker. You know, he fills them up late at night. You know, I work night shift, of course. Well, I'm sitting there, I'm standing there with him, we're jawing, watching him fill up this truck, and I turn around and look up in the air, and art about I guess maybe it couldn't have been no more than 300 feet above me is this craft, okay, and it's triangular shaped, and I can tell it's not really large. It's probably about the size of a Cessna or something, and it's just tracking along very, very slowly, okay. It's utterly silent. I hear him behind me. He goes, "What the you know bleep is that?" I says I don't know. Now see I've got...
+Yes, yes, sir, I am.
+
+[00:16:56] Art Bell:  
+All right.
+
+[00:16:57] Caller 1 (Dave):  
+I've tried to call before and they couldn't hear me.
+
+[00:17:00] Art Bell:  
+I see.
+
+[00:17:00] Caller 1 (Dave):  
+So you know, I took it as a first time call. Anyway. So, long-time listener, you've got me through many a nights.
+
+[00:17:08] Art Bell:  
+Mm.
+
+[00:17:09] Caller 1 (Dave):  
+And my blessings to you too. You know, Art. Okay. Anyway, what happened was, we have, you know, trailer trucks, flatbeds. That this is building supply company that I'm working with, and we got a guy that comes out with a big tanker. You know, he fills them up late at night. You know, I work night shift, of course. Well, I'm sitting there, I'm standing there with him, we're jawing, watching him fill up this truck, and I turn around and look up in the air, and Art, about I guess maybe it couldn't have been no more than 300 feet above me is this craft, okay, and it's triangular shaped, and I can tell it's not really large. It's probably about the size of a Cessna or something, and it's just tracking along very, very slowly, okay.
+
+[00:17:53] Art Bell:  
+Mm.
+
+[00:17:54] Caller 1 (Dave):  
+It's utterly silent. I hear him behind me. He goes, "What the you know bleep is that?"
+
+[00:18:01] Art Bell:  
+Mm.
+
+[00:18:01] Caller 1 (Dave):  
+Yeah, I says I don't know. Now see I've got...
 
 [00:18:04] Art Bell:  
 Well, you're lucky to be out alive, sir. Security guards are really like big busted women in horror movies when they go to the basement. You guys are just total toast, you know.
 
 [00:18:13] Caller 1 (Dave):  
-Well, I had I know. Here's what happened. I have a great big light, like a 15 million candle spotlight, right? And he says, "Light it up, man." I says, "I know it's not it's not a police copter, you know." So I'm going to light it up, and I painted the belly of the thing, Art. And here's what happened. Okay, now yes, it's the oddest thing.
+Well, I had I know. Here's what happened. I have a great big light, like a 15 million candle spotlight, right? And he says, "Light it up, man." I says, "I know it's not it's not a police copter, you know." So I'm going to light it up, and I painted the belly of the thing, Art. And here's what happened. Okay, now-
+
+[00:18:27] Art Bell:  
+Yes.
+
+[00:18:27] Caller 1 (Dave):  
+It's the oddest thing.
 
 [00:18:28] Art Bell:  
 Yes.
 
 [00:18:29] Caller 1 (Dave):  
-It the light hit the belly, okay, but it didn't like reflect back, so we couldn't really tell any detail of the bottom. I don't know. It like ate the light. It just kind of dissipated the light, you know. But it was very quite low enough for me to hit it. Right. Well, the thing changed direction. It started tracking around to the right. I'm like, oh my god! I'm about to hand him this light and run, you know. And
+It the light hit the belly, okay, but it didn't like reflect back, so we couldn't really tell any detail of the bottom. I don't know. It like ate the light. It just kind of dissipated the light, you know.
+
+[00:18:40] Art Bell:  
+Mm-hmm.
+
+[00:18:40] Caller 1 (Dave):  
+But it was very quite low enough for me to hit it, right? Well, the thing changed direction. It started tracking around to the right. I'm like, oh my god! I'm about to hand him this light and run, you know. And
 
 [00:18:52] Art Bell:  
 Well, yeah, I mean, it's going to zap the light, right?

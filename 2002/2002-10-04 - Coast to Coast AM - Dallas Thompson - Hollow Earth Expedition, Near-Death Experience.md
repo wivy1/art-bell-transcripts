@@ -1013,7 +1013,19 @@ I'm getting a breakup on our phone line here.
 Yeah, I'm hearing it also. I was going to have you redial at the bottom of the hour here.
 
 [00:57:13] Dallas Thompson:  
-Okay, I'll do that. Okay. Like I said, I don't like to claim an exact date or time, and I think people that do, you should be wary of. Okay. But I do feel that it's coming, and it's going to come in the blink of the eye, and it's going to be at night. It's going to be like a thief in the night, and it'll be when you people are least expecting it. Everyone will have one day in particular, and then it won't be that date, so they will lose interest, and then bam, it'll come in through the back door, basically.
+Okay, I'll do that.
+
+[00:57:14] Art Bell:  
+Okay.
+
+[00:57:15] Dallas Thompson:  
+Like I said, I don't like to claim an exact date or time, and I think people that do, you should be wary of. But-
+
+[00:57:21] Art Bell:  
+Huh.
+
+[00:57:21] Dallas Thompson:  
+I do feel that it's coming, and it's going to come in the blink of the eye, and it's going to be at night. It's going to be like a thief in the night, and it'll be when you people are least expecting it. Everyone will have one day in particular, and then it won't be that date, so they will lose interest, and then bam, it'll come in through the back door, basically.
 
 [00:57:41] Art Bell:  
 Well, that's when these things happen when you're least expecting it, you know.

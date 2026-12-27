@@ -2498,7 +2498,13 @@ And so I thought I'd pay back the favor. I really have to relate this to you.
 Okay.
 
 [03:21:28] Caller 22:  
-So many times off and on for a period of one or two weeks at a time, I'd look at a digital clock, and you see this, kind of a, either 1:11 or 3:33. Right. And you know, if you look at a clock, ever anyone would say, yeah, a certain percentage of time you're going to see the numbers line up.
+So many times off and on for a period of one or two weeks at a time, I'd look at a digital clock, and you see this, kind of a, either 1:11 or 3:33.
+
+[03:21:42] Art Bell:  
+Right.
+
+[03:21:43] Caller 22:  
+And you know, if you look at a clock, ever- anyone would say, yeah, a certain percentage of time you're going to see the numbers line up.
 
 [03:21:50] Art Bell:  
 That's right.

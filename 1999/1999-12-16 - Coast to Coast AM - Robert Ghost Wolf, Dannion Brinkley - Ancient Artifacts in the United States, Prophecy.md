@@ -1058,19 +1058,25 @@ I believed it was going to happen. I believe it would create such a magnetic flu
 You and I both know Zahi. Could you describe for me his demeanor in losing the battle with regard to the capstone? How's Zahi doing? Is he old?
 
 [01:03:16] Dannion Brinkley:  
-Mad as hell. He's mad as hell. Hey, see, Art. We've always started with Zahi, you know. And even I have some suspicions about stuff because I know it. I've been going at 26 years, and I saw him fight. The president couldn't get it done. Somebody knows something, Art. And then all of a sudden, all those conspiracies and all that stuff that you and I worked really hard with Graham and Robert. Yep. Yeah. Stop being children.
+Mad as hell.
 
-[01:03:45] Art Bell:  
-Let's look at it, myth or not. I guess we've got to give these photographs to Graham and Robert soon, if they don't already have them, as they haven't been consulted. Have they been yet? Nope. No. Nobody's. I can't even imagine what they're going to say.
+[01:03:17] Art Bell:  
+He's mad as hell?
 
-[01:04:00] Robert Ghost Wolf:  
-Well, we'll certainly give them a chance.
+[01:03:19] Dannion Brinkley:  
+Hey, see, Art. We've always started with Zahi, you know. And even I have some suspicions about stuff because I know it. I've been going at 26 years, and I saw him fight. The president couldn't get it done. Somebody knows something, Art. And then all of a sudden, all those conspiracies and all that stuff that you and I worked really hard with Graham and Robert.
 
-[01:04:03] Dannion Brinkley:  
-But I'm going to verify two or three of the pieces.
+[01:03:43] Art Bell:  
+Yep.
 
-[01:04:06] Robert Ghost Wolf:  
-I'm going to make sure, just from my own way of looking at it, and verify it for myself using the great, the world's most famous archaeologist, Egyptologist, on the Giza Plateau. Another guy in Ireland. A couple of other people that Robert have.
+[01:03:43] Dannion Brinkley:  
+Yeah. Stop being children. Let's look at it, myth or not.
+
+[01:03:48] Art Bell:  
+I guess we've got to give these photographs to Graham and Robert soon, if they don't already have them, as they haven't been consulted. Have they been yet? Nope. No. Nobody's. I can't even imagine what they're going to say.
+
+[01:04:00] Dannion Brinkley:  
+Well, we'll certainly give them a chance. But I'm going to verify two or three of the pieces. I'm going to make sure, just from my own way of looking at it, and verify it for myself using the great, the world's most famous archaeologist, Egyptologist, on the Giza Plateau. Another guy in Ireland. A couple of other people that Robert have.
 
 [01:04:23] Art Bell:  
 Can we also carbon date the adjacent ground?
@@ -1088,7 +1094,19 @@ And would get the full knowledge. Would they ever get the full knowledge? That's
 Robert, other than yourself and Dannion, how many people know about this find? Where it is and the details about it? How many people know?
 
 [01:05:31] Robert Ghost Wolf:  
-A handful. Like a half dozen people, maybe. Maybe less.
+Just a handful.
+
+[01:05:34] Art Bell:  
+Like-
+
+[01:05:35] Robert Ghost Wolf:  
+Just a handful.
+
+[01:05:35] Art Bell:  
+Half dozen, a half dozen people, maybe?
+
+[01:05:38] Robert Ghost Wolf:  
+Maybe, maybe less.
 
 [01:05:42] Art Bell:  
 All right, we're about to end the segment, and Dan is going to go to bed and try to stay alive.

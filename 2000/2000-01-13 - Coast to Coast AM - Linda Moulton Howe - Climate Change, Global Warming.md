@@ -1030,10 +1030,31 @@ I can't believe it. Finally, I've gotten through to you.
 Yes, you have.
 
 [01:48:54] Caller 7 (Naomi):  
-Oh, good gravy! Anyway, the world. First of all, the world owes you a note of thanks for you raising the awareness for the Y2K problem. Just as you said in your interview, you pay insurance. Do you do you do you smack yourself in the head
+Oh, good gravy! Anyway, the world. First of all, the world owes you a note of thanks for you raising the awareness for the Y2K problem. Just as you said in your interview, you pay insurance. Do you smack yourself in the head
 
 [01:49:15] Art Bell:  
-When your house when your house doesn't burn down and you still pay your premium? That's right. Exactly. Exactly. Yeah, I mean, 250 billion dollars worldwide was spent on Y2K, and so it's a good thing that we didn't have a disaster.
+When your house-
+
+[01:49:15] Caller 7 (Naomi):  
+Because-
+
+[01:49:16] Art Bell:  
+When your house doesn't burn down and you still pay your premium?
+
+[01:49:17] Caller 7 (Naomi):  
+Right. Exactly.
+
+[01:49:18] Art Bell:  
+Sure, that's right.
+
+[01:49:19] Caller 7 (Naomi):  
+Exactly.
+
+[01:49:20] Art Bell:  
+Yeah, I mean, 250 billion dollars worldwide was spent on Y2K, and so it's a good thing that we didn't have a disaster.
+
+[01:49:27] Caller 7 (Naomi):  
+And it-
 
 [01:49:27] Art Bell:  
 But if nobody had done anything, we surely would have.
@@ -1045,7 +1066,13 @@ That's correct, and you were a part of raising the awareness, and I personally w
 You're very welcome.
 
 [01:49:38] Caller 7 (Naomi):  
-Now, now, Linda, I'll tell you something. Just as Art has handled Y2K, and I come from 30 miles north of Philadelphia, WPHT. Oh. My name is Naomi. Good old WCAU. Okay. Just as Art has raised the awareness for Y2K and has prevented large global problems already, as he's already committed in his book to do the same environmentally, and I will tell you, I feed birds. This summer there was a drought. The birds outside of my house and I have I have several acres had eaten over 500 pounds of seed because there was no seed. We can make an effect. We can do something good, and 30 years of knowledge of recorded climatic history doesn't touch base because geologically speaking, it says it in the ground. It's in the rock. If you go to the Grand Canyon, if you go to the center of the trees, you the climate tells you the whole story.
+Now, now, Linda, I'll tell you something. Just as Art has handled Y2K, and I come from 30 miles north of Philadelphia, WPHT.
+
+[01:49:51] Art Bell:  
+Oh.
+
+[01:49:51] Caller 7 (Naomi):  
+My name is Naomi. Good old WCAU. Okay. Just as Art has raised the awareness for Y2K and has prevented large global problems already, as he's already committed in his book to do the same environmentally, and I will tell you, I feed birds. This summer there was a drought. The birds outside of my house and I have I have several acres had eaten over 500 pounds of seed because there was no seed. We can make an effect. We can do something good, and 30 years of knowledge of recorded climatic history doesn't touch base because geologically speaking, it says it in the ground. It's in the rock. If you go to the Grand Canyon, if you go to the center of the trees, you the climate tells you the whole story.
 
 [01:51:00] Art Bell:  
 It does, and Linda, she's very close to you, and I notice. I know that you noticed some pretty strange occurrences this last year in Philadelphia. I think there was a time when the flies or something were absolutely driving you crazy back there, and

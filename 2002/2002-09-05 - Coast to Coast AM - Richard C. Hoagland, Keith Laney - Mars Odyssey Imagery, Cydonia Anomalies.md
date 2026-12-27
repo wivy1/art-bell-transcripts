@@ -2381,7 +2381,13 @@ With the big crater north of it.
 Right.
 
 [01:38:10] Richard C. Hoagland:  
-And on the left we have wide angle of the D and M and big crater in the infrared. I see. Multi-spectral Keith has made up.
+And on the left we have wide angle of the D and M and big crater in the infrared.
+
+[01:38:14] Art Bell:  
+I see it.
+
+[01:38:14] Richard C. Hoagland:  
+Multi-spectral Keith has made up.
 
 [01:38:15] Art Bell:  
 Got it.

@@ -1445,7 +1445,19 @@ That's their number one target. And the reason why they did not hit us last year
 Was enough.
 
 [01:48:17] Aaron C. Donahue:  
-Was they felt that that was Allah. They thought that was an act of their God. Really? That that took out our oil installations in the region. And this is really what they're thinking. I've gone into their mind. I'm very good at mind probing, and I know what they're thinking. And I'm very interested in terrorism. I want to stop it. I don't like what they're doing because I don't want the economy to fail. I'm very pro economy. Maybe. Very pro government.
+Was they felt that that was Allah. They thought that was an act of their God.
+
+[01:48:22] Art Bell:  
+Really?
+
+[01:48:22] Aaron C. Donahue:  
+That that took out our oil installations in the region. And this is really what they're thinking. I've gone into their mind. I'm very good at mind probing, and I know what they're thinking. And I'm very interested in terrorism. I want to stop it. I don't like what they're doing because I don't want the economy to fail. I'm very pro economy.
+
+[01:48:40] Art Bell:  
+Maybe they were-
+
+[01:48:41] Aaron C. Donahue:  
+Very pro government.
 
 [01:48:41] Art Bell:  
 Maybe they were awed by Katrina and felt they couldn't outdo it.
