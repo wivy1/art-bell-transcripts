@@ -876,7 +876,13 @@ Yes. I think that I think the global consciousness is inevitable, absolute. I th
 And I understand. All right, stay right where you are, Sean David Morton is my guest. Intrigued? Yeah, I bet. Stay right where you are. We will be back. This is CBC.
 
 [01:25:14] Art Bell:  
-Cautionary word: There is news breaking at this hour that our president, President Clinton, is in the hospital. The initial reports are that it is nothing more than a sprained or injured ankle, some kind of problem with his ankle. Now, I, after many, many years of talk radio, I want to caution you that a lot of what you hear when a president goes to the hospital, this may be absolutely accurate, but a lot of what you hear is absolute bull. And generally, if a president has a serious medical condition, they don't tell you about it. That's just a caution. I've learned that over the years. So the top of the news was the president apparently is hurt or injured in some way. His ankle. That is the story they're giving out at the moment. As it develops, we'll let you know because we are here live. While others repeat regurgitated rec. regurgitated, recycled, relentless, regurgitated stuff from yesterday or the day before or whatever. We're here live so we can report this kind of thing, and we will track it throughout the night with you. So bear with me on that, and we'll find out what we can as we can. Back now to my guest, Sean David Morton. Sean, yes, sir. The photographs, a couple of which anyway that you have given to us and we've put up on the website right now of these incredible ships, also came into the possession of Randolph Winters.
+Cautionary word: There is news breaking at this hour that our president, President Clinton, is in the hospital. The initial reports are that it is nothing more than a sprained or injured ankle, some kind of problem with his ankle. Now, I, after many, many years of talk radio, I want to caution you that a lot of what you hear when a president goes to the hospital, this may be absolutely accurate, but a lot of what you hear is absolute bull. And generally, if a president has a serious medical condition, they don't tell you about it. That's just a caution. I've learned that over the years. So the top of the news was the president apparently is hurt or injured in some way. His ankle. That is the story they're giving out at the moment. As it develops, we'll let you know because we are here live. While others repeat regurgitated rec. regurgitated, recycled, relentless, regurgitated stuff from yesterday or the day before or whatever. We're here live so we can report this kind of thing, and we will track it throughout the night with you. So bear with me on that, and we'll find out what we can as we can. Back now to my guest, Sean David Morton. Sean?
+
+[01:26:39] Sean David Morton:  
+Yes, sir.
+
+[01:26:40] Art Bell:  
+The photographs, a couple of which anyway that you have given to us and we've put up on the website right now of these incredible ships, also came into the possession of Randolph Winters.
 
 [01:26:55] Sean David Morton:  
 Actually, Randy was originally how we met Adrain down in Miami.
@@ -888,16 +894,28 @@ He introduced you.
 He was the original contact. Yeah.
 
 [01:27:04] Art Bell:  
-I see. And then you've got a couple that I have not seen before, and so they're the same
+I see. And then you've got a couple that I have not seen before, and so they're the same source?
 
-[01:27:09] Sean David Morton:  
-Source. Yes. Same gentleman, and it's as I said, Randy was our original contact with Adrain down in Miami. So we first flew down with Randy to meet Adrain about, I guess it was May of last year. Mm-hmm. So that's probably originally how some of those photographs were released. And I'm not sure if Randy has a photograph or two on his website or not.
+[01:27:11] Sean David Morton:  
+Yes. Same gentleman, and it's as I said, Randy was our original contact with Adrain down in Miami. So we first flew down with Randy to meet Adrain about, I guess it was May of last year.
+
+[01:27:26] Art Bell:  
+Mm-hmm.
+
+[01:27:27] Sean David Morton:  
+So that's probably originally how some of those photographs were released. And I'm not sure if Randy has a photograph or two on his website or not.
 
 [01:27:38] Art Bell:  
-All right, everybody wants to. Here's what I want to cover, if I can. Earth changes. They are a coming. I call it the quickening. It is social, political, in every area of life, the environment, the economy, socially, every area, politically, you name it, things are quickening. They're happening faster. They're more severe. They're more extreme. We're obviously headed for something, and a lot of people think it's going to be earth changes. And I know you've got prophecy regarding earth changes, and everybody wants timelines. They want to know what's going to happen and when. Yeah, yeah.
+All right, everybody wants to. Here's what I want to cover, if I can.
+
+[01:27:42] Sean David Morton:  
+Okay.
+
+[01:27:42] Art Bell:  
+Earth changes. They are a coming. I call it the quickening. It is social, political, in every area of life, the environment, the economy, socially, every area, politically, you name it, things are quickening. They're happening faster. They're more severe. They're more extreme. We're obviously headed for something, and a lot of people think it's going to be earth changes. And I know you've got prophecy regarding earth changes, and everybody wants timelines. They want to know what's going to happen and when.
 
 [01:28:22] Sean David Morton:  
-Yeah, easy for them to say.
+Uh, yeah, yeah, easy for them to say.
 
 [01:28:24] Art Bell:  
 That's right.

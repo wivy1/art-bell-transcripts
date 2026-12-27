@@ -1403,21 +1403,37 @@ All right. Well, I appreciate your call. He says, from a physics point of view, 
 But I don't know. I cut that. I have a seventh grade education. I don't know anything about that physics, but I do know that I can travel thousands and thousands of miles with their help in about 5 to 10 seconds, because you travel by thought and mind alone, and that's how now they run a lot of their spaceships. They put a helmet on their head or a strap around their head deal, and they think about where they're going, and that's where they're going. In the Bible, there's one place that says man will learn to travel, but thought alone. I had a Catholic priest to tell me that, and I have had a lot of them coming and congratulate me on what I said about where we came from.
 
 [00:58:04] Art Bell:  
-Well, actually, on that score, you're not very far off at all. As a matter of fact, right now, Stan, they are testing helmets for our jet fighters that, in fact, allow aircraft to be manipulated by thought alone. Stay right where you are, Stan. We'll be right back to you. This is Dreamland. 
+Well, actually, on that score, you're not very far off at all. As a matter of fact, right now, Stan, they are testing helmets for our jet fighters that, in fact, allow aircraft to be manipulated by thought alone. Stay right where you are, Stan. We'll be right back to you. This is Dreamland.
 
-All right, let's try and reconnect here with the fifth dimension, Stan. Yeah. Okay. Let's take a couple more calls here, Stan, and see what people are saying. East of the Rockies, you're on the air with Stan Johnson. Hi. Hello there. Yes. You're on the air, sir. Where are you?
+[01:00:57] Art Bell:  
+All right, let's try and reconnect here with the fifth dimension. Stan?
+
+[01:01:01] Stan Johnson:  
+Yep.
+
+[01:01:01] Art Bell:  
+Okay. Let's take a couple more calls here, Stan, and see what people are saying. East of the Rockies, you're on the air with Stan Johnson. Hi. Hello there.
+
+[01:01:11] Caller 8:  
+Yes.
+
+[01:01:11] Art Bell:  
+You're on the air, sir. Where are you?
 
 [01:01:13] Caller 8:  
 From Duluth, Minnesota.
 
 [01:01:14] Art Bell:  
-Oh, okay.
-
-[01:01:17] Art Bell:  
-Go ahead.
+Oh, okay. Go ahead.
 
 [01:01:17] Caller 8:  
-Oh. Yes. Duluth, Minnesota.
+Oh.
+
+[01:01:19] Art Bell:  
+Yes?
+
+[01:01:20] Caller 8:  
+Duluth, Minnesota.
 
 [01:01:21] Art Bell:  
 Yes, I got that. Go ahead, sir.
@@ -1429,10 +1445,19 @@ All right. I'd like to know if if he knew of any other people that.
 Yes.
 
 [01:01:35] Stan Johnson:  
-Where to go?
+Where'd he go?
+
+[01:01:35] Caller 8:  
+That, uh-
 
 [01:01:36] Art Bell:  
-I don't know, sir. Why do you keep stopping? Ask your question. President. Goodbye. West of the Rockies. You're on the air with Stan Johnson. Hello. Hello. Hello.
+I don't know, sir. Why do you keep stopping? Ask your question. President. Goodbye. West of the Rockies. You're on the air with Stan Johnson. Hello.
+
+[01:01:48] Caller 9:  
+Hello?
+
+[01:01:48] Art Bell:  
+Hello?
 
 [01:01:49] Caller 9:  
 Yes. Is this the Stan Johnson on the?
@@ -1441,7 +1466,19 @@ Yes. Is this the Stan Johnson on the?
 Stan Johnson. Yes.
 
 [01:01:53] Caller 9:  
-Okay. I had a couple comments. One was I thought it was supposed to be about Bigfoot, and I have a thing about that. That an encounter about 1994 in the summer in the Cascades. Yep. Hello. There, there. And and it was the there were two objects there. I I had a forty pound back on my our backpack. It was up by Trout Lake and Big Heart and Little Heart Lake in the North Cascades, and it was about a oh I don't know a six or eight hour hike back there. And I never said this out publicly, but anyway, I saw these two objects. I thought they were bears, you know, because they were down on their all fours, and it turned out to be. And then I sat down to rest a little bit, and I saw these objects. And then all of a sudden, I saw them stand up, and I was I thought was bears standing up under their hind paws. They were about I imagine two hundred three hundred feet away, and so anyway, after they had left, they walked away, and they were like I say, about six and a half feet, maybe five and a half feet, something like that. 
+Okay. I had a couple comments. One was I thought it was supposed to be about Bigfoot, and I have a thing about that. That an encounter about 1994 in the summer in the Cascades.
+
+[01:02:08] Stan Johnson:  
+Yep.
+
+[01:02:08] Caller 9:  
+Hello?
+
+[01:02:09] Stan Johnson:  
+They're there.
+
+[01:02:11] Caller 9:  
+And and it was the there were two objects there. I I had a forty pound back on my our backpack. It was up by Trout Lake and Big Heart and Little Heart Lake in the North Cascades, and it was about a oh I don't know a six or eight hour hike back there. And I never said this out publicly, but anyway, I saw these two objects. I thought they were bears, you know, because they were down on their all fours, and it turned out to be. And then I sat down to rest a little bit, and I saw these objects. And then all of a sudden, I saw them stand up, and I was I thought was bears standing up under their hind paws. They were about I imagine two hundred three hundred feet away, and so anyway, after they had left, they walked away, and they were like I say, about six and a half feet, maybe five and a half feet, something like that. 
 
 So, when I got my courage up, I went over to where they were to see what they were doing. And there were some wild strawberries and stuff there, and they were kind of dark brownish color. They were not bears, definitely not bears, because I've shot bears before, and I was scared out of my pants. 
 

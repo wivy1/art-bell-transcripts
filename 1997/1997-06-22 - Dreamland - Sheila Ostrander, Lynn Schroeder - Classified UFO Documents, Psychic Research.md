@@ -713,22 +713,52 @@ Have heard it, yes.
 Yeah, it's really it does hit the spot. All right. With respect to concentration on and then contact from beyond, a tap on the shoulder. What do you think?
 
 [00:56:49] Lynn Schroeder:  
-I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less new that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for. Electronic. Yes, it's called electronic voice phenomena. It's been going on in Europe for about 20 years. It's even on television over there.
+I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less new that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for-
+
+[00:57:10] Art Bell:  
+Electronic?
+
+[00:57:11] Lynn Schroeder:  
+Yes, it's called electronic voice phenomena. It's been going on in Europe for about 20 years. It's even on television over there.
 
 [00:57:17] Art Bell:  
 Is this the business where you take a tape recorder?
 
+[00:57:19] Sheila Ostrander:  
+Mm-hmm.
+
 [00:57:19] Lynn Schroeder:  
-Yep. Uh huh. And there's a lot of work being done on it. And what's nice about it, however, is you can just sit there to your heart's content and try it. And if you get voices through and you know you didn't put them on there, you didn't phony it up, then you can decide what you want. I mean, it's where you can find out yourself.
+Yep.
+
+[00:57:20] Art Bell:  
+Uh huh.
+
+[00:57:22] Lynn Schroeder:  
+And there's a lot of work being done on it. And what's nice about it, however, is you can just sit there to your heart's content and try it. And if you get voices through and you know you didn't put them on there, you didn't phony it up, then you can decide what you want. I mean, it's where you can find out yourself.
 
 [00:57:38] Art Bell:  
 Well, again, kind of like a with channeling, I'm suspicious of this. In other words, a lot of times when you erase the tape, it had something on it.
 
-[00:57:49] Lynn Schroeder:  
-What you know, vestiges
+[00:57:49] Sheila Ostrander:  
+Mm-hmm.
+
+[00:57:50] Lynn Schroeder:  
+Well, start-
+
+[00:57:50] Art Bell:  
+Vest- you know, vesti-
+
+[00:57:51] Sheila Ostrander:  
+Yeah, you have to use fresh tape.
+
+[00:57:52] Lynn Schroeder:  
+You have to start with a new tape.
+
+[00:57:53] Sheila Ostrander:  
+Yeah.
 
 [00:57:53] Art Bell:  
-Of that remain.
+Vestiges of that remain.
 
 [00:57:55] Lynn Schroeder:  
 Yeah, but you also what they were getting. A lot of this is written up, particularly in England and here in the United States. People were saying, "Oh, it's wandering broadcast," which is viable because that could happen. But broadcasts don't talk to you. They don't say, "Hey, Art, you're sitting there in a green sweater or something." In other words, some of the tapes are really quite interesting. And again,
@@ -737,7 +767,19 @@ Yeah, but you also what they were getting. A lot of this is written up, particul
 Yeah, but imagine if you ran a recorder, and a portion of this three-hour program were to appear, you'd probably be totally freaked out because you'd hear obscure little phrases like afterlife or psychic or remote viewing or dead grandfather or who knows what you'd hear, but it would freak you out.
 
 [00:58:36] Lynn Schroeder:  
-Well, it probably wouldn't talk to you, and they also do it for a very specific length of time. In other words, so I don't know. I'm not arguing. I'm just saying, if you're open-minded, try it. All right. Do it yourself.
+Well, it probably wouldn't talk to you, and they also do it for a very specific length of time. In other words, so I don't know. I'm not arguing. I'm just saying,
+
+[00:58:43] Art Bell:  
+I hear you.
+
+[00:58:43] Lynn Schroeder:  
+If you're open-minded, try it.
+
+[00:58:45] Art Bell:  
+All right.
+
+[00:58:45] Lynn Schroeder:  
+Do it yourself.
 
 [00:58:46] Art Bell:  
 East of the Rockies, you're on the air with Sheila Ostrander and Lynn Schroeder. Hi. Where are you?

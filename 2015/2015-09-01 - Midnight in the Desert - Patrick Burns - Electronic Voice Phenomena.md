@@ -1257,7 +1257,13 @@ So there is one by the way. It's called Ghost Radar Connect.
 Yes.
 
 [01:33:29] Art Bell:  
-Just so you know, have you heard of it? Oh, you are?
+Just so you know, have you heard of it?
+
+[01:33:31] Patrick Burns:  
+I'm familiar with it.
+
+[01:33:31] Art Bell:  
+Have you wor- Oh, you are?
 
 [01:33:33] Patrick Burns:  
 Yeah. Yep. And I've got a bit of an echo going on here.
@@ -1269,7 +1275,13 @@ You do?
 Yeah. Let's see. Does that help?
 
 [01:33:43] Art Bell:  
-I don't know. I'm not hearing it here.
+I don't know.
+
+[01:33:44] Patrick Burns:  
+Um... Okay.
+
+[01:33:45] Art Bell:  
+I'm not hearing it here.
 
 [01:33:48] Patrick Burns:  
 Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. It looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
