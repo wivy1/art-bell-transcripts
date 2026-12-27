@@ -1499,13 +1499,31 @@ No, just wanted to make sure that you could, you know, hop off before going 22,0
 Sure.
 
 [02:08:22] Art Bell:  
-Well, you remember that guy that went up? I think he went up to was it ninety or a hundred and thousand? Maybe a hundred and ten, twenty thousand feet, something like that.
+Well, you remember that guy that went up? I think he went up to- was it ninety or a hundred and thou- maybe a hundred and ten, twenty thousand feet, something like that?
 
 [02:08:29] William R. Forstchen:  
-Yeah, he got up. I think it was actually around 130 or 135 thousand. Was it that high? He broke this what would be defined as the sound, the speed of sound at
+Yeah, he got up. I think it was actually around 130 or 135 thousand.
+
+[02:08:33] Art Bell:  
+Was it that high?
+
+[02:08:33] William R. Forstchen:  
+And he- he broke this, what would be defined as the sound- the speed of sound at
 
 [02:08:38] Art Bell:  
-Coming down. That's right. Yeah. That's exactly right. Just incredible stuff. All right, let's go to wherever we go when we go here. You're on the air on the phone. Hello there. You've been waiting. Do you want to speak?
+Coming down.
+
+[02:08:39] William R. Forstchen:  
+Ground level.
+
+[02:08:39] Art Bell:  
+That's right.
+
+[02:08:40] William R. Forstchen:  
+Yeah.
+
+[02:08:40] Art Bell:  
+That's exactly right. Just incredible stuff. All right, let's go to wherever we go when we go here. You're on the air on the phone. Hello there. You've been waiting. Do you want to speak?
 
 [02:08:55] Caller 7 (Phil):  
 Hello, Art.

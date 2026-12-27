@@ -527,7 +527,19 @@ That's right.
 That's really interesting. So the cost of the baghouses and the process itself. How high is that? How does that weigh against your profit?
 
 [00:38:08] Stan Abrams:  
-Well, this project is probably a $26 million to $27 million project to build a 26 or 27 megawatt plant, but includes all of our scrubbing and our bypass and our byproduct manufacturing CO2 plants and everything else. So, it really does not. When you add the other profit centers in there, yes, it reduces our investment and our returns are greater because we are able to apply the different the multi profit centers to the project. Where if you take a typical gas fired or oil fired coal fired plant, they have one income stream, and that is to make electricity.
+Well, this project is probably a $26 million to $27 million project to build a 26 or 27 megawatt plant, but includes all of our scrubbing and our bypass and our byproduct manufacturing CO2 plants and everything else. So, it really does not. When you add the other profit centers in there, yes, it reduces our investment and our returns are greater because we are able to apply the different- the multi-profit centers to the project. Where-
+
+[00:38:42] Art Bell:  
+Well-
+
+[00:38:42] Stan Abrams:  
+If you take a typical gas-fired or oil-fired, coal-fired plant-
+
+[00:38:49] Art Bell:  
+Plant, yes.
+
+[00:38:49] Stan Abrams:  
+They have one income stream, and that is to make electricity.
 
 [00:38:53] Art Bell:  
 Right. You're really sure about these other profit centers? You've looked through the process carefully enough to know there's no big gotchas in there.
@@ -959,13 +971,19 @@ That would be some fairly shocking news for the world if there was suddenly news
 It's probably about 12,000 feet down, something along that order.
 
 [01:26:29] Art Bell:  
-Thousand feet down.
+12,000 feet down.
 
 [01:26:31] Paul Mayewski:  
 Yep.
 
 [01:26:31] Art Bell:  
-So that's well over 2 miles. Well over 2 miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
+So that's well over 2 miles.
+
+[01:26:36] Paul Mayewski:  
+Mm-hmm.
+
+[01:26:37] Art Bell:  
+Well over 2 miles down. All right, hold on, doctor. Doctor, Doctor Paul Mayewski is my guest. That's incredible when you consider how far down that is. And there's a lake down there. There may be things living down there. There may be little things, or gee, you never know. Maybe not so little. We'll be back.
 
 [01:29:07] Art Bell:  
 So you gotta wonder, they're gonna find us a few million years from now, like mid-stride, you know, with a Quarter Pounder in our mouths, frozen instantly, and if they do, what do you think they'll make of that?

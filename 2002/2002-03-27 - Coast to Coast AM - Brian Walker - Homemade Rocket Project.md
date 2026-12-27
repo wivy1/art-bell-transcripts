@@ -1121,7 +1121,7 @@ Now, going back to the full-scale model, if you're up 30 miles, essentially ther
 There's no air.
 
 [01:32:47] Art Bell:  
-In fact, where does the well, good, easily breathable air is about thirteen thousand five, somewhere in there feet.
+In fact, where does the- well, good, easily breathable air is about thirteen thousand five, somewhere in there, feet.
 
 [01:32:54] Brian Walker:  
 Well, yeah, yes. For instance,

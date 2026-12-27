@@ -496,7 +496,13 @@ Well, Kansas City would not be; it would be Ground Zero, and wouldn't be the pla
 It sure does.
 
 [00:46:38] Jim Forbes:  
-I mean, that happened 49,000 years ago, which geologically speaking was yesterday. So next time we're 10 minutes late, think about that. And you know, it's forty thirty five forty miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, 49,000 miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art, one is, will we know it's coming? And that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
+I mean, that happened 49,000 years ago, which geologically speaking was yesterday. So next time we're 10 minutes late, think about that.
+
+[00:46:46] Art Bell:  
+Mm-hmm.
+
+[00:46:47] Jim Forbes:  
+And you know, it's forty- 35, 40 miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, 49,000 miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art, one is, will we know it's coming? And that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
 
 [00:47:31] Art Bell:  
 You bet.

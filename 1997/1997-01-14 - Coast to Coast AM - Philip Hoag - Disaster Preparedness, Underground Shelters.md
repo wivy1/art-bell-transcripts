@@ -1796,26 +1796,35 @@ I live in Grants Pass, Oregon.
 [02:10:00] Art Bell:  
 Ground zero, no doubt. Yeah.
 
-[02:10:04] Caller 17:  
-Maybe jump in the river. The river's right behind my house. Maybe that.
+[02:10:02] Caller 17:  
+Mm. Maybe jump in the river. The river's right behind my house. Maybe that.
 
 [02:10:06] Art Bell:  
 Jump in the river.
 
 [02:10:07] Caller 17:  
-I don't know what I would do, but that is the only place I could go. We do have a national National Guard armory about five five ten miles away, but by the time it gets there, you know, forget it.
+I don't know what I would do, but that'd be the only place I could go. We do have a national- National Guard armory about five- 5, 10 miles away, but I don't-
+
+[02:10:18] Art Bell:  
+Uh-huh.
+
+[02:10:18] Caller 17:  
+By the time we get there, you know, forget it.
 
 [02:10:21] Art Bell:  
 That'd be my guess.
 
+[02:10:23] Caller 17:  
+Uh-huh.
+
 [02:10:23] Art Bell:  
-Huh. So you'd just jump in the river, and that way you'd be conveniently floating away.
+So you'd just jump in the river, and that way you'd be conveniently floating away.
 
 [02:10:26] Caller 17:  
 There you go.
 
-[02:10:28] Art Bell:  
-All right. Well, thank you very much for the call and good swimming. Wildcard line, you're on the air.
+[02:10:27] Art Bell:  
+Mm-hmm. All right. Well, thank you very much for the call and good swimming. Wildcard line, you're on the air.
 
 [02:10:37] Caller 18:  
 Hi, Art. Have you heard of the show What If on the Discovery Channel?

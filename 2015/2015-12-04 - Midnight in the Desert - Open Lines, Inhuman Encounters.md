@@ -826,19 +826,37 @@ Oh yeah. The priest. I went with the priest. This was my first time where I actu
 Well, there you have it. You watch, you learn, you do.
 
 [00:53:23] Caller 9 (Wolfman Mike):  
-Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there is woods and stuff. So I was walking with a staff, and kind of like Moses, I noticed the fireflies were really building up in one area, so I went over there, and I banged staff on the ground. I said, "Show yourself, spirit of nature."
+Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there's wolves and stuff. So I was walking with a staff. Anyways-
+
+[00:53:58] Art Bell:  
+Kind of like- kind of like Moses.
+
+[00:54:00] Caller 9 (Wolfman Mike):  
+I noticed the fireflies were really building up in one area, so I went over there.
+
+[00:54:04] Art Bell:  
+Mm-hmm.
+
+[00:54:04] Caller 9 (Wolfman Mike):  
+And I banged staff on the ground. I said, "Show yourself, spirit of nature."
 
 [00:54:09] Art Bell:  
-Show yourself.
+Show yourself?
 
 [00:54:11] Caller 9 (Wolfman Mike):  
-Show yourself, spirit of nature, because I knew something was watching me.
+And- show yourself, spirit of nature.
+
+[00:54:14] Art Bell:  
+And?
+
+[00:54:14] Caller 9 (Wolfman Mike):  
+Because I knew something was watching me.
 
 [00:54:16] Art Bell:  
 Right.
 
 [00:54:17] Caller 9 (Wolfman Mike):  
-Well, one single firefly came up to me, right up to my face, and then it blew up into a like a sphere, a ten like ten inch sphere of red glowing energy, like a ball of energy.
+Well, one single firefly came up to me, right up to my face, and then it blew up into a- like a sphere, a ten- like 10-inch sphere of red glowing energy, like a ball of energy.
 
 [00:54:33] Art Bell:  
 Oh my god!
