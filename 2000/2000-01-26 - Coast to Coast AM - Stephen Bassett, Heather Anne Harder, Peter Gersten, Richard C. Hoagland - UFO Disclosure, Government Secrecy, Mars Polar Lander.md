@@ -2119,7 +2119,7 @@ Because of some other reason. And this faxer obviously is onto what we've been o
 Sure.
 
 [02:47:26] Richard C. Hoagland:  
-That the faint signals are coming from around the planet. By the way, I was looking through this technical website, which is up now linked on ours. You know, Scotty Roland is on the job.
+That the faint signals are coming from around the planet. By the way, I was looking through this technical website, which is up now linked on ours. You know, Scotty Rowland is on the job.
 
 [02:47:35] Art Bell:  
 Oh yes.

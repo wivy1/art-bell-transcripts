@@ -812,10 +812,10 @@ It's $49.95 plus shipping. I think it comes to $54.95 or something like that, in
 Of course, it you're going to send it to China.
 
 [02:57:46] Edward A. Dames:  
-Now, these were produced by an Oscar nominee. William Gazeky, who was nominated for Waco: The Rules of Engagement.
+Now, these were produced by an Oscar nominee. William Gazecki, who was nominated for Waco: The Rules of Engagement.
 
 [02:57:56] Art Bell:  
-Oh, I no. It is an exceptionally professional series of tapes, there is no question about that.
+Oh, I know. It is an exceptionally professional series of tapes, there is no question about that.
 
 [02:58:07] Edward A. Dames:  
 Yes, we pulled out all the stops to make sure that people could learn this. It's the only way to learn this, video tapes. You can't learn this audio or through a book. You've got to watch professionals do it and professionals instruct you.

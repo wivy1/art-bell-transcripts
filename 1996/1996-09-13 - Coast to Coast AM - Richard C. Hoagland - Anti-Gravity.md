@@ -1094,7 +1094,7 @@ It is a good old Doc Lensman tractor beam. Which means there is a frequency inte
 It is called a scientific analysis, and there is reference to a professor Herman Ober, who was the first to conclude that UFOs would send gravitational energy to propulsive purposes.
 
 [02:32:49] Richard C. Hoagland:  
-He was a contemporary of Van Braun in Germany before the war, and was part of their rocket experiments and their basic space flight inclinations leading up to World War II.
+He was a contemporary of von Braun in Germany before the war, and was part of their rocket experiments and their basic space flight inclinations leading up to World War II.
 
 [02:33:01] Caller 6:  
 There was a Frank Edwards who said that after World War II the West German government hired him to head a commission for the study of UFOs.

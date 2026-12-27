@@ -56,7 +56,7 @@ That scene because of millions of Americans and because of you is going to remai
 What do you mean, we won?
 
 [00:04:30] Richard C. Hoagland:  
-Miami-Dade County - the Commissioners voted with the exception of one, almost unanimously to begin proceedings for Eminent Domain to take control and title to the 2.2 acres of Brickle Point at the mouth of the Miami River and to preserve as a park or whatever is appropriate the Miami Circle and whatever else lays there.
+Miami-Dade County - the Commissioners voted with the exception of one, almost unanimously to begin proceedings for Eminent Domain to take control and title to the 2.2 acres of Brickell Point at the mouth of the Miami River and to preserve as a park or whatever is appropriate the Miami Circle and whatever else lays there.
 
 [00:04:52] Art Bell:  
 Oh my God! The entire two and a half acres?
@@ -251,7 +251,7 @@ And he had no background to know how to deal with this other than to maintain fa
 Good. Good, I'm glad.
 
 [00:19:56] Richard C. Hoagland:  
-The problem is that it set a precedent and I was standing on the Brickle Bridge with Peter Danshube who is a correspondent here for Channel 10 I believe which is the ABC affiliate, and we've done a lot of shows together, we've done a lot of commentary, we looked down on the circle from that bridge and done one of those stand-ups, you know, more nights than I can remember now.
+The problem is that it set a precedent and I was standing on the Brickell Bridge with Peter Danshube who is a correspondent here for Channel 10 I believe which is the ABC affiliate, and we've done a lot of shows together, we've done a lot of commentary, we looked down on the circle from that bridge and done one of those stand-ups, you know, more nights than I can remember now.
 
 [00:20:25] Art Bell:  
 Sure.

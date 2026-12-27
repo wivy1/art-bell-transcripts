@@ -2001,7 +2001,7 @@ Well, I actually seem to remember hearing quite an interesting one on your show 
 That would be Mel Waters, yeah. Yeah, and he's now found a second hole that you might be interested in, located here in the state of Nevada. And the people doing investigation, follow-up investigation on this hole, are finding. People in the area of the original Mel's Hole up in Washington State that are backing his story about this hole, while nobody's actually, you know, an organized party has found it yet. They are looking, and they think they're closing in on it, and they think they know roughly where it is. So there may be some portholes to some other place below us in the Earth.
 
 [02:49:56] Peter von Puttkamer:  
-Well, it's interesting you mention that. I in my film Sasquatch Odyssey: The Hunt for Bigfoot, we actually went in some caves around Mount St. Helens, and I think you've had Ray Crow on your show before.
+Well, it's interesting you mention that. I in my film Sasquatch Odyssey: The Hunt for Bigfoot, we actually went in some caves around Mount St. Helens, and I think you've had Ray Crowe on your show before.
 
 [02:50:09] Art Bell:  
 Oh yes.

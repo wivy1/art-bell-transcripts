@@ -3131,7 +3131,7 @@ Yeah, here's because you sound like a physics guy or an engineer. The problem wi
 Interesting. The other thing I wanted to ask is, have you heard of the NASA Breakthrough Propulsion Physics Project?
 
 [02:29:07] James Cox:  
-Absolutely. Mark Millis is heading that up in Glenn Research.
+Absolutely. Marc Millis is heading that up in Glenn Research.
 
 [02:29:12] Caller 8 (Curtis):  
 Okay. Did you submit to that, or are you going to?

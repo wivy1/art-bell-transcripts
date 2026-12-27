@@ -2081,7 +2081,7 @@ And the last two hours will be transmitted on Art Bell.
 Right, and we've got to get together, by the way, on technical arrangements for that. They're going to have to occur pretty much on that end, Richard.
 
 [02:53:42] Richard C. Hoagland:  
-Well, Keith and I were in touch today, so you know, Scotty Roland is on the job.
+Well, Keith and I were in touch today, so you know, Scotty Rowland is on the job.
 
 [02:53:47] Art Bell:  
 All right. Well, as always, even though we disagree on this one, Richard.

@@ -203,7 +203,7 @@ Well, three working days according to the law. Once the permits are permitted, t
 Why is this not a national story? It's obviously a big story in Miami. Why not everywhere else?
 
 [00:29:28] Richard C. Hoagland:  
-That's a good question. I talked to John Zarella, this afternoon, at CNN, my other friend over there who is in the Miami bureau. He said they had pitched this to Atlanta and Atlanta had passed. Once I told him that we had a new emergency and that I'm prepared to stand in front of a bulldozer, John said, "Oh, that might make a nice shot."
+That's a good question. I talked to John Zarrella, this afternoon, at CNN, my other friend over there who is in the Miami bureau. He said they had pitched this to Atlanta and Atlanta had passed. Once I told him that we had a new emergency and that I'm prepared to stand in front of a bulldozer, John said, "Oh, that might make a nice shot."
 
 [00:29:54] Art Bell:  
 You know, to some degree, I would damn near fly to Miami to see that myself.

@@ -1021,7 +1021,7 @@ Otherwise, it wouldn't be a world war.
 Right.
 
 [00:52:17] Art Bell:  
-Right. Huh. And Condie Rice pushes the button, huh?
+Right. Huh. And Condi Rice pushes the button, huh?
 
 [00:52:22] Caller 19 (Reverend John):  
 Yep.

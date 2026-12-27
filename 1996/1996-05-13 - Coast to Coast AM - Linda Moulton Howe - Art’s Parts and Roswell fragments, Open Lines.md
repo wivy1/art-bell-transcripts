@@ -347,7 +347,7 @@ Yes. After I tell you, I'd like to also get Wayne Green's correct address if you
 There. No, I don't.
 
 [00:35:42] Caller 8 (Sky):  
-Oh, nuts. Oh, well. Aside from the usual Hollywood Barbara Streisand, I would go see it just for the effects alone.
+Oh, nuts. Oh, well. Aside from the usual Hollywood Barbra Streisand, I would go see it just for the effects alone.
 
 [00:35:51] Art Bell:  
 Really?
