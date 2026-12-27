@@ -372,10 +372,10 @@ Bees usually aren't playful.
 They are usually very busy. And the other thing was, I just wanted to say I'm happy for you and your wife and your baby to be.
 
 [00:26:35] Art Bell:  
-Cross fingers, knock on wood. Yes.
+Cross fingers, knock on wood. Press wood.
 
 [00:26:37] Caller 9:  
-And I just wanted to tell you that I have a volunteer job, and that involves holding brand new babies.
+Yes. And I just wanted to tell you that I have a volunteer job, and that involves holding brand new babies.
 
 [00:26:45] Art Bell:  
 Really?
@@ -384,10 +384,16 @@ Really?
 Isn't that cool?
 
 [00:26:47] Art Bell:  
-It is kind of cool. Brand new babies are kind of scary to hold, but
+It is kind of cool. Brand new babies are kind of scary to hold, but-
 
 [00:26:50] Caller 9:  
-No, you think? No.
+No. You think?
+
+[00:26:52] Art Bell:  
+No? Well-
+
+[00:26:53] Caller 9:  
+No.
 
 [00:26:54] Art Bell:  
 A little bit.
@@ -399,7 +405,13 @@ Oh, they're adorable. They're so soft
 And so delicate.
 
 [00:27:00] Caller 9:  
-Though they're delicate to touch, they're soft and all, but they're tough. But anyway, enjoy your beautiful baby. I know you will.
+Though they're delicate to touch, they're soft
+
+[00:27:03] Art Bell:  
+Yes.
+
+[00:27:03] Caller 9:  
+And all, but they're tough. But anyway, enjoy your beautiful baby. I know you will.
 
 [00:27:09] Art Bell:  
 Thank you. She really should be something. You know, it's been something to follow along for nine months ever since the visible double lines indicated a positive pregnancy, and from there to this point has been amazing to watch. It is an amazing thing. There's simply no question about it. It's amazing. Wildcard line, you're on the air. Hello.

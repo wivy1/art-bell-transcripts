@@ -1504,12 +1504,12 @@ That's what I would have expected. West of the Rockies, you're on the air with D
 Yeah. Hi. Maybe we should all do a group prayer for the doctors. Thank the doctor and his family. You know, just to send some good energy his way because I, you know, I really believe that he's doing the right thing. You know, I talked to you once before, and you mentioned an FBI unit that could be reached for if you know someone who's an offender, like in the United States, and also, you know, would they go? You know, could they?
 
 [02:40:10] Art Bell:  
-You wanted to ask, I believe, if the FBI and Interpol are
+You wanted to ask, I believe, if the FBI and Interpol are-
 
 [02:40:15] Caller 9:  
-That too? Yes.
+That too, yes. Affiliated.
 
-[02:40:16] Art Bell:  
+[02:40:18] Art Bell:  
 Affiliated in some way. I suppose, Doctor, to some degree, all the three letter agencies probably bump up against each other and share some information, or do they not?
 
 [02:40:30] David Race Bannon:  

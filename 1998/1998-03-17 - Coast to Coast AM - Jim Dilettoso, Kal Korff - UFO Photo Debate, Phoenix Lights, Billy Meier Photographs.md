@@ -1214,13 +1214,19 @@ I need to go back a little bit on this so we get something very clear. The infor
 By whom?
 
 [01:39:51] Kal Korff:  
-I don't have to identify who that is.
+I don't have to identify who that is-
 
-[01:39:52] Jim Dilettoso:  
-You do. Journalist?
+[01:39:53] Jim Dilettoso:  
+Yes, you do.
 
-[01:39:54] Kal Korff:  
-No, I don't, Jim, and certainly not to you.
+[01:39:53] Kal Korff:  
+As a journalist. No, I don't, Jim-
+
+[01:39:55] Jim Dilettoso:  
+Yes, you do.
+
+[01:39:55] Kal Korff:  
+And certainly not to you.
 
 [01:39:57] Jim Dilettoso:  
 By whom? Well, then, to the 12 million people listening.

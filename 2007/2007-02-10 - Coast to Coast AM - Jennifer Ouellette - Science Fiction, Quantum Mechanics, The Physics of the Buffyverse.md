@@ -2086,7 +2086,13 @@ Well, you refuted that a theory because you said, "Well, if that were so, then t
 Yeah, yeah, and that's just simply too many. I mean, you can't have
 
 [02:30:56] Caller 19 (Rex):  
-An infinite amount of universes is too many? Well, doesn't that is that really the current? That's not too far out of the mainstream, is it, to think that there are an infinite amount of universes? I mean, yeah, that is pretty. Or supposed to be maybe on the branes they call them membranes and
+An infinite amount of universes is too many? Well, doesn't that is that really the current? That's not too far out of the mainstream, is it, to think that there are an infinite amount of universes? I mean-
+
+[02:31:10] Jennifer Ouellette:  
+Yeah, that is pretty-
+
+[02:31:10] Caller 19 (Rex):  
+We're supposed to be maybe on the branes they call them membranes and
 
 [02:31:15] Jennifer Ouellette:  
 Yeah, but those aren't infinite in number. I mean, the unusual thing about the many worlds theory is it's saying that every time, say that you have you know a quantum particle or something happens at the subatomic level, a new universe gets created to account for that. You've got billions upon billions upon billions every second being created, and that's just ridiculous. That is not the same thing as the branes and the various multiverse scenarios proposed by string theory by Stephen Hawking and some of the others. They're very, very different things.
