@@ -67,7 +67,7 @@ That's right.
 And as I said, until these people have to appreciate the consequences of their decisions, as most other people do when they've made some kind of a decision or other, I think it's going to be a big problem. I don't think it's going to work.
 
 [00:19:27] Art Bell:  
-What would you do, Nick, at this point if you were the decision maker, what would you do?
+What would you do, Nick, at this point? If you were the decision maker, what would you do?
 
 [00:19:34] Caller 1 (Nick):  
 Oh, I wish I had an answer. If I did, I'd run for president. But in the meantime,

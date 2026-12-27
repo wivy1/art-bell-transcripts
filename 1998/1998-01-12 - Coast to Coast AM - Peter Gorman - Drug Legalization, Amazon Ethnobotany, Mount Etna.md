@@ -1430,13 +1430,13 @@ We've done stories, but we don't review them in that we're not a scientific or y
 Yep. Wildcard line, you're on the air with Peter Gorman. Hello, where are you, please?
 
 [02:04:49] Caller 17 (Howard):  
-Howard calling from KHVH Honolulu. Honolulu. Yeah.
+Hi, this is Howard calling from KHVH Honolulu.
 
-[02:04:53] Art Bell:  
-Yeah.
+[02:04:52] Art Bell:  
+Honolulu.
 
 [02:04:53] Caller 17 (Howard):  
-And then there is this A&E program called I think it's the Curse of the Cocaine Mummies. They said this German toxicologist looked into these mummies and found traces of tobacco, cocaine, and hashish in their hairs. And then this was verified by Rosalie David of the Manchester Museum, keeper of Egyptology, and so this sort of would be a good thing to know for your show since it mixes drugs with Egyptology.
+Yeah, yeah. And then there is this A&E program called I think it's the Curse of the Cocaine Mummies. They said this German toxicologist looked into these mummies and found traces of tobacco, cocaine, and hashish in their hairs. And then this was verified by Rosalie David of the Manchester Museum, keeper of Egyptology, and so this sort of would be a good thing to know for your show since it mixes drugs with Egyptology.
 
 [02:05:27] Art Bell:  
 Well, I'm not surprised. I suppose as long as there have been people walking the face of the earth, they have found things to eat that seem to change the way they feel. Fair comment, Peter.

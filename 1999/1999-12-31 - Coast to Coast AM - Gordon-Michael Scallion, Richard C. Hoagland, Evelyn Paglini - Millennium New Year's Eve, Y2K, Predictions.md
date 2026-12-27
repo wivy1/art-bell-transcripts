@@ -1179,22 +1179,34 @@ Happy New Year to you too. What is your name?
 Something has tweaked my interest in Queensland near Cooktown. I wondered if you have any impressions concerning that part of the continent.
 
 [02:22:02] Gordon-Michael Scallion:  
-One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the South Pole, and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places.
+One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the South Pole, and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places. So there's-
 
 [02:23:01] Caller 3 (John):  
-So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, 1,000 feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
+Speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, 1,000 feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might have.
 
 [02:23:31] Gordon-Michael Scallion:  
-Have. Ah, Ears Rock did. Ears Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it wherever the water would end. And I'm quite certain that what you're talking about is that area.
+Ah, Ayers Rock did. Ayers Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it-
+
+[02:24:04] Art Bell:  
+Mm-hmm.
+
+[02:24:04] Gordon-Michael Scallion:  
+Wherever the water would end. And I'm quite certain that what you're talking about is that area. These were-
 
 [02:24:10] Caller 3 (John):  
-Because, well, given its proximity to the coast of Australia, it's only about 50 miles from the coast. So that that might jive with the Oceania, the Lemuria extinction phenomenon, perhaps.
+Well, given its proximity to the coast of Australia, it's only about 50 miles from the coast. So that that might jive with the Oceania, the Lemuria extinction phenomenon, perhaps.
 
-[02:24:24] Caller 3 (John):  
-I believe so. All right. Thank you very much.
+[02:24:24] Gordon-Michael Scallion:  
+I believe so.
+
+[02:24:25] Art Bell:  
+All right.
+
+[02:24:26] Caller 3 (John):  
+Thank you very much.
 
 [02:24:27] Art Bell:  
-Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code 603-363-4164. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the Midwest time zone in a few moments. Anything you want to tell everybody?
+Okay, caller. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code 603-363-4164. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
 I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the potential for personal growth will be greater than it's ever been in our lifetime.
@@ -1284,10 +1296,22 @@ Me see if I can decipher my own handwriting, and we'll look at a few of the othe
 Ding, ding, ding, ding. So far, all right. Somebody caught that one. I think we'll know more about that next week. Now, number thirty-nine, Air Force One will crash. Bonk! It did not crash, although it had a close encounter, a very close encounter. Number forty, a major city destroyed by a weapon of mass destruction. Well, we've got a little time to go yet, but so far, bonk, and we're going to leave that as a hopeful bonk. Now, let me see. Number forty-one is Harley Davidson. Somebody's going to buy Harley Davidson now. I'm going to have to put a question mark by that. I don't think anybody's bought Harley, but I heard something about Harley. I can't recall what it was. A number forty two Star Trek, the final year for Star Trek. Bonk. Star Trek is never going to end. Star Trek will go on all our lives. Number forty three, a change in our constitution. Bonk. No change that I know of, unless you consider the continued erosion of it, perhaps. A number forty four, Y2K, the media event of the year. Well, now that's a different story. Even if the ding I gave as the general fizzle is true. Was it the story of the year? At the beginning of the year, it certainly was. Later on, not. So I'm giving that a ding and a bonk. It was. It was kind of both. And then forty-five, and I'll stop here for a while. The prophecy, or a prophecy, no, a single prophecy of Edgar Cayce comes true.
 
 [02:41:45] Art Bell:  
-I think that's a bonk, but I don't know. I would have to talk to the Cayce Foundation. I'm putting a question mark by that one. Maybe some of you can help me out. So there you have it, and we will continue to go through list from last year shortly, but I will now commence to take new predictions, and I will resume that at number forty-four. So, if you have a prediction to make when you call, with whatever you want to say, I will record it, assign it a number. Remember, you can make only one prediction. It can only be made on the phones, not by email, not by fax, not by carrier pigeon. You've got to make it here on the phones, so everybody can hear it. On my international line, you're on the air. Hi. Hello.
+I think that's a bonk, but I don't know. I would have to talk to the Cayce Foundation. I'm putting a question mark by that one. Maybe some of you can help me out. So there you have it, and we will continue to go through list from last year shortly, but I will now commence to take new predictions, and I will resume that at number forty-four. So, if you have a prediction to make when you call, with whatever you want to say, I will record it, assign it a number. Remember, you can make only one prediction. It can only be made on the phones, not by email, not by fax, not by carrier pigeon. You've got to make it here on the phones, so everybody can hear it. On my international line, you're on the air. Hi.
 
 [02:42:37] Caller 4:  
-Hello. Calling from Israel. Israel. Yeah, the sun is up here. Birds are singing. My electricity still works.
+Hello.
+
+[02:42:38] Art Bell:  
+Hello.
+
+[02:42:38] Caller 4:  
+I'm calling from Israel.
+
+[02:42:39] Art Bell:  
+Israel.
+
+[02:42:40] Caller 4:  
+Yeah, the sun is up here. Birds are singing. My electricity still works.
 
 [02:42:44] Art Bell:  
 And the world has continued.

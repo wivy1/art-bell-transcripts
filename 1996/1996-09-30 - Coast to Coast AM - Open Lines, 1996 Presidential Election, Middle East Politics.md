@@ -76,13 +76,13 @@ Good morning, Art.
 Yes, sir.
 
 [00:28:37] Caller 2:  
-This is New Orleans. New Orleans
+This is New Orleans.
 
 [00:28:39] Art Bell:  
-Again. Good morning to you.
+New Orleans again. Good morning to you.
 
 [00:28:40] Caller 2:  
-I told you to call WWL.
+Yeah. I told you to call WWL.
 
 [00:28:43] Art Bell:  
 WWL.
@@ -2370,13 +2370,10 @@ I wrote I wrote a poem about this dead cat.
 Well, send all right. Send me the poem, and if it's really, really good, I'll read it. Dead cat poems. Who'd write a poem about a dead cat? Imagine having sleep paralysis with a cat in the room. Eat your nose, or something. All right, here we go to our international line. You are on the air. Good morning. Where are you calling from, please?
 
 [02:22:24] Caller 35:  
-Good morning. I'm calling from Australia. Australia,
+Good morning, Art. I'm calling from Australia.
 
-[02:22:29] Art Bell:  
-Way down under.
-
-[02:22:30] Art Bell:  
-Where are you in Australia?
+[02:22:27] Art Bell:  
+Australia! Way down under. Where are you in Australia?
 
 [02:22:33] Caller 35:  
 Queensland, Rockhampton area. How's that?

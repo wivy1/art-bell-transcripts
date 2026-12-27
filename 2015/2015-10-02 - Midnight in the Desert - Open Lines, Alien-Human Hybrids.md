@@ -2319,16 +2319,40 @@ Yeah.
 And what was she shape shifting into, if I can ask?
 
 [01:51:47] Caller 29 (Mark):  
-Well, she'd be in a regular form and like a reptilian type skin. And it's happened like three times now.
+Well, she'd be in a regular form and like a reptilian type skin. And it's happened like three times now. And-
 
-[01:52:00] Art Bell:  
-And that's a real mood crusher. I mean, when you look over it, yeah. Did you have you had the guts yet to even talk to her about it?
+[01:52:01] Art Bell:  
+That's a real mood crusher. I mean, when you look over and-
+
+[01:52:05] Caller 29 (Mark):  
+Yeah.
+
+[01:52:05] Art Bell:  
+Yeah.
+
+[01:52:07] Caller 29 (Mark):  
+Yeah.
+
+[01:52:07] Art Bell:  
+Did you- have you had the guts yet to even talk to her about it?
 
 [01:52:10] Caller 29 (Mark):  
 No, that's what I was just saying. I'm really afraid.
 
 [01:52:13] Art Bell:  
-I would be very careful about bringing this up.
+I would be
+
+[01:52:14] Caller 29 (Mark):  
+And-
+
+[01:52:14] Art Bell:  
+very careful
+
+[01:52:15] Caller 29 (Mark):  
+Yeah.
+
+[01:52:15] Art Bell:  
+about bringing this up.
 
 [01:52:17] Caller 29 (Mark):  
 Oh, honey, no! I'm just I'm talking to Ron.

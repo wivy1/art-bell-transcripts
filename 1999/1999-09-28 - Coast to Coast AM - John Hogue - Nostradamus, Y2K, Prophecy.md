@@ -1966,13 +1966,25 @@ In 2010 through 12, and then it comes really dynamite stuff happening in the wha
 Yes.
 
 [03:01:15] John Hogue:  
-And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality and the fully developed mind." All right, here we go again.
+And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality-"
 
-[03:02:30] Art Bell:  
-First-time caller line, you're on the air with Art Bell and John Hogue. Good morning.
+[03:02:24] Art Bell:  
+Mm.
+
+[03:02:25] John Hogue:  
+"And the fully developed mind."
+
+[03:02:28] Art Bell:  
+All right, here we go again. First-time caller line, you're on the air with Art Bell and John Hogue. Good morning.
 
 [03:02:33] Caller 14:  
-Hi, Art. How you doing? Fine. Okay, great. John, under your interpretation, what did Nostradamus predict about the third Antichrist? And did he ever mention anything about the aligning of the planets on May 5th of 2000?
+Hi, Art. How you doing?
+
+[03:02:35] Art Bell:  
+Fine.
+
+[03:02:36] Caller 14:  
+Okay, great. John, under your interpretation, what did Nostradamus predict about the third Antichrist? And did he ever mention anything about the aligning of the planets on May 5th of 2000?
 
 [03:02:52] John Hogue:  
 For first, for the last part, the there are at least seven references to spring as being a very important time. The year is not given, but since it links to that long narrative that I spoke of a few hours ago, my interpretation is that it links to the coming spring in the year 2000, and yeah, you name it-the huge winds, the wind storms-he talks about earthquakes, reversals of nations. These things are definitely coming between now and spring. Whether he is fallen victim, as many prophets do, to over exaggerating from the emotional charge that he has, whether he's misinterpreted his signs by seeing large areas black out and think the world is going to black out-I guess that'll be the test of the coming few months.

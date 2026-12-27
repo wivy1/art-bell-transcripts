@@ -959,13 +959,28 @@ I think you're right. I think the obligation started with Marcia Clark trying to
 All right, east of the Rockies, you're on the air with Mark Fuhrman. Good morning. Hello. I guess you're not. West of the Rockies, you're on the air with Mark Fuhrman. Good morning.
 
 [01:50:47] Caller 3 (Jack):  
-Yeah, good morning. My name is Jack, and I'm on the Oregon coast.
+Yeah, good morning, Art. My name is Jack, and I'm on the Oregon coast.
 
 [01:50:52] Art Bell:  
 All right.
 
 [01:50:52] Caller 3 (Jack):  
-And yeah, good evening, Mark Fuhrman. Good evening. I didn't ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably I'm no less so more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were well they implied low life anyway, and that did you ever at any time ever refer to them as niggers? Okay, and I think they came up with some kind of recordings of a screenplay. Is that a fact?
+And yeah, good evening, Mark Fuhrman.
+
+[01:50:56] Mark Fuhrman:  
+Good evening.
+
+[01:50:56] Caller 3 (Jack):  
+I didn't ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably I'm no less so more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were well they implied low life anyway, and that did you ever at any time ever refer to them as niggers? Okay, and I think they came up with some kind of recording in court.
+
+[01:51:47] Art Bell:  
+They came up with recordings of a screenplay.
+
+[01:51:50] Mark Fuhrman:  
+Screenplay.
+
+[01:51:51] Caller 3 (Jack):  
+Is that a fact?
 
 [01:51:52] Mark Fuhrman:  
 A fictional screenplay.
@@ -976,8 +991,8 @@ Is that a fact?
 [01:51:54] Mark Fuhrman:  
 It's copyrighted and it exists today.
 
-[01:51:57] Caller 3 (Jack):  
-Because I was wondering because everything you said sounded pretty straight to me, and I couldn't believe that you could just turn it around like that.
+[01:51:55] Caller 3 (Jack):  
+You just told me something I didn't know. Because I was wondering because everything you said sounded pretty straight to me, and I couldn't believe that you could just turn it around like that.
 
 [01:52:06] Mark Fuhrman:  
 Well, you know what's interesting is is do you see how effective the defense and the media's careful picking and choosing of half truth?

@@ -99,13 +99,25 @@ Okay, Emmanuel, back away from the phone just a little bit.
 Okay.
 
 [00:11:25] Art Bell:  
-And I think it'll be better. You're almost overmodulating a little bit. Okay. Now listen, you're on the air right now, in Detroit, and you're talking to no doubt. My
+And I think it'll be better. You're almost overmodulating a little bit. Okay. Now listen, you're on the air right now, in Detroit, and you're talking to, no doubt-
 
 [00:11:37] Emmanuel McLittle:  
-Brothers
+My brothers and sisters.
 
 [00:11:38] Art Bell:  
-And sisters. You've got it, and in the inner city, the same place you were.
+You've got it.
+
+[00:11:39] Emmanuel McLittle:  
+Yes.
+
+[00:11:39] Art Bell:  
+And in the inner city,
+
+[00:11:41] Emmanuel McLittle:  
+Yes.
+
+[00:11:41] Art Bell:  
+the same place you were.
 
 [00:11:42] Emmanuel McLittle:  
 Yes.
@@ -545,7 +557,13 @@ Hello. How are you, Mister McLittle?
 Hello, sir. How are you?
 
 [00:56:56] Caller 1:  
-Pretty good. Pretty good. I'm. Where do you live? Hi.
+Pretty good. Pretty good. I'm-
+
+[00:56:57] Emmanuel McLittle:  
+Where do you live?
+
+[00:56:58] Caller 1:  
+I- huh?
 
 [00:56:59] Emmanuel McLittle:  
 Where do you live?

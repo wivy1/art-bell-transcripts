@@ -2021,7 +2021,13 @@ I see. I'll be darned. First-time caller line. You're on the air with Father Mal
 Hi, I am in Colorado.
 
 [02:18:43] Art Bell:  
-Colorado. Okay, ma'am.
+Colorado. Okay.
+
+[02:18:44] Caller 13:  
+Uh-huh.
+
+[02:18:44] Malachi Martin:  
+Ma'am.
 
 [02:18:44] Caller 13:  
 Hi. First of all, I just want to say, Father Martin, I just you are very much a man with the spirit of God in you. I just cannot believe. This is the first time I've ever heard you, and this is just it's just wonderful listening to you.
