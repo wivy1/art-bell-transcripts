@@ -5458,7 +5458,7 @@ Yeah, Art. Happy birthday! Hey, look, that Glen Canyon water release. That was 6
 Well, the banks of the river are now nurtured once again. So
 
 [03:22:41] Caller 205:  
-Yeah, at 6.7 billion plus the other costs, Art, that's maybe ten billion.
+Yeah, at 6.7 billion plus the other costs, Art, that's maybe 10 billion.
 
 [03:22:46] Art Bell:  
 Yeah, maybe.

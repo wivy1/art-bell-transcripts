@@ -2757,7 +2757,7 @@ Okay, here's my alternative. As it is, after three violent felonies, life term s
 Yes.
 
 [02:35:40] Caller 46 (Errol):  
-Okay, what I'd like to happen is execution should replace life term sentences because a single prisoner costs us about seventy eight thousand a year.
+Okay, what I'd like to happen is execution should replace life term sentences because a single prisoner costs us about 78,000 a year.
 
 [02:35:49] Art Bell:  
 So you would call that three strikes and your lights are out.
@@ -2769,10 +2769,10 @@ Exactly.
 I see.
 
 [02:35:54] Caller 46 (Errol):  
-Okay, and change the felonies into violent felonies, so three violent felonies would make you out. Out. And because one one prisoner costs seventy-eight thousand a year.
+Okay, and change the felonies into violent felonies, so three violent felonies would make you out. Out. And because one one prisoner costs 78,000 a year.
 
 [02:36:07] Art Bell:  
-Well, it costs now with the appeals process almost a million to execute one. Did you know that?
+Well, it costs now with the appeals process almost 1 million to execute one. Did you know that?
 
 [02:36:12] Caller 46 (Errol):  
 Yeah, but if this became like a more, if it wasn't such a rare occasion, it'd be cheaper.

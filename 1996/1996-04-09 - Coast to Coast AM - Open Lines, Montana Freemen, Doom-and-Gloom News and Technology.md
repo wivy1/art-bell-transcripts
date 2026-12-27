@@ -1541,7 +1541,7 @@ And I wanted to make a comment about the cat, but first I would want to pose a q
 Okay.
 
 [01:36:35] Caller 23 (Dave):  
-If Rodney King was entitled to five million, and these illegal Mexicans are suing for ten million, I wonder how much money that girl in Okinawa that was raped is entitled to.
+If Rodney King was entitled to 5 million, and these illegal Mexicans are suing for 10 million, I wonder how much money that girl in Okinawa that was raped is entitled to.
 
 [01:36:48] Art Bell:  
 Now see, in her case, she's actually not a U.S. citizen, nor did the beating occur on U.S. territory, so it may be a little different. Those GIs, as you know, were subject to Japanese justice, and it was meted out.

@@ -692,7 +692,7 @@ Which is to say, unlike the shuttle, where the flights are in the order of betwe
 Yeah,
 
 [00:57:05] Jerry Pournelle:  
-You're talking about somewhere between 9 and 19 thousand pounds to orbit for a few million dollars, not a billion.
+You're talking about somewhere between 9 and 19 thousand pounds to orbit for a few million dollars, not 1 billion.
 
 [00:57:15] Art Bell:  
 Wow.

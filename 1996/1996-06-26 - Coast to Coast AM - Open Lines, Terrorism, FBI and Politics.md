@@ -2577,7 +2577,7 @@ Well, I have a guilty conscience because I have done the same thing where I've g
 Yep.
 
 [02:41:35] Caller 39 (Bryant):  
-Gave the lady a twenty, and I've got twelve fifty in gas. She gave me back $10. Too much.
+Gave the lady a twenty, and I've got 12.50 in gas. She gave me back $10. Too much.
 
 [02:41:42] Art Bell:  
 Really.

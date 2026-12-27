@@ -85,7 +85,7 @@ And-
 That was the lab that Heckscher at Hanscom Air Force Base and Phillips Laboratory, they were working in coordination with APTI on the development of HAARP?
 
 [00:06:08] Nick Begich (recording):  
-Correct. And what happened is APTI was a nothing organization. The only thing they owned is a couple of government grants, 12 patents, and that's it. They never made a profit. And yet they come in and they show in the record that their annual sales, whatever that means, was five million a year.
+Correct. And what happened is APTI was a nothing organization. The only thing they owned is a couple of government grants, 12 patents, and that's it. They never made a profit. And yet they come in and they show in the record that their annual sales, whatever that means, was 5 million a year.
 
 And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was $25 million, and a second phase estimated at $150 million. So how does a $5 million company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board.
 

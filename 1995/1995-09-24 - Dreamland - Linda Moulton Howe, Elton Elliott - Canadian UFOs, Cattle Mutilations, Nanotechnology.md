@@ -155,7 +155,7 @@ Right.
 Not purebred, or nothing, but it does hurt.
 
 [00:12:12] Linda Moulton Howe (recording):  
-Yeah, that's about nine thousand six hundred, or almost $10,000 in animals.
+Yeah, that's about 9,600, or almost $10,000 in animals.
 
 [00:12:17] Unknown Speaker 1 (recording):  
 In this summer, yeah.

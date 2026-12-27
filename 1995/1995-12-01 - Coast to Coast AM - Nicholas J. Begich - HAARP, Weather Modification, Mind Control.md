@@ -509,7 +509,7 @@ They sold that Congress on this counter-proliferation, non-proliferation applica
 Maybe, maybe. But you know, these kind of projects seem to find a way and a route and funding somehow or another through some black project.
 
 [01:07:46] Nicholas J. Begich:  
-That's- and that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book.
+That's- and that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and what they were was a twenty. They reported 5 million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book.
 
 [01:08:18] Art Bell:  
 Mm-hmm.

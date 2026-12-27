@@ -1223,7 +1223,7 @@ Oh, it's great. It's a breath of fresh air. Let me tell you. First off, I want y
 Well, I mean, I wouldn't go spend money on those stupid patches if I didn't.
 
 [01:17:48] Caller 18:  
-Oh yeah, what's that like? Did you pay a hundred and sixty or something?
+Oh yeah, what's that like? Did you pay 160 or something?
 
 [01:17:52] Art Bell:  
 Well, no, it was what was it about seventy- seventy-something dollars?
