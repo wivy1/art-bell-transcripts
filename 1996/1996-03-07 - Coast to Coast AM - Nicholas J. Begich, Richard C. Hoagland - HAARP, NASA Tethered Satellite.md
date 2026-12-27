@@ -517,10 +517,22 @@ Right, that's what I'm suggesting is that lure, the mask.
 But I think it's much bigger, and I do not think, in fact, they're military. I think, you know, with all due respect, a well overused phrase these days. Ah, but that's another red herring, and I don't mean that you're proposing it. I think you sincerely believe, but in terms of the parameter in which you've been looking, that's a logical potential explanation for the inexplicable. What Art knows full well is that our team has been looking at things that are so stunning and extraordinary that the inexplicable becomes almost the norm. So let me raise some additional ideas for what HAARP really may be up to, and I must say, gentlemen, that I really wasn't all that concerned with this thing until this shuttle incident made me kind of look at it, and I began putting the numbers together. And as you know, Art, that's what we do over here.
 
 [01:17:28] Art Bell:  
-All right, but Richard, I think you really do both agree. What Nick was saying was that's the local political slant to keep the dollars flowing in the.
+All right, but Richard, I think you really do both agree. What Nick was saying was that's the local political slant to keep the dollars flowing-
 
 [01:17:38] Richard C. Hoagland:  
-Oh, really? Sure. My part is not to make money. It's not to find gold. It's not to feed Indians. It's not. It's not a CIA plot to control people's brains or to do any of these things. I believe it is part of the global planetary quickening, Art, that you and I have discussed. Now let me raise a theory here, a hypothesis, and then you guys can take shots at it if you will. All right. A person who should be participating in this discussion tonight, who is not here yet but will be, I believe, is Graham Hancock. Graham Hancock. Nick, are you familiar with Graham's work?
+Oh, sure, sure, sure.
+
+[01:17:38] Art Bell:  
+Flowing into HAARP, and that makes all kinds of sense.
+
+[01:17:39] Richard C. Hoagland:  
+I totally agree with that.
+
+[01:17:40] Art Bell:  
+Yeah.
+
+[01:17:41] Richard C. Hoagland:  
+I totally agree with that, but that's a forlorn hope. HAARP is not to make money. It's not to find gold. It's not to feed Indians. It's not. It's not a CIA plot to control people's brains or to do any of these things. I believe it is part of the global planetary quickening, Art, that you and I have discussed. Now let me raise a theory here, a hypothesis, and then you guys can take shots at it if you will. All right. A person who should be participating in this discussion tonight, who is not here yet but will be, I believe, is Graham Hancock. Graham Hancock. Nick, are you familiar with Graham's work?
 
 [01:18:17] Nicholas J. Begich:  
 I don't believe so.
