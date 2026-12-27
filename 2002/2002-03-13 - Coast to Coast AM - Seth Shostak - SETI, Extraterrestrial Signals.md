@@ -749,9 +749,6 @@ They didn't know what they were, and they seriously thought that well, something
 [01:04:18] Art Bell:  
 Hold tight, Seth. We'll be right back. It is bottom of the hour, and this is really cool. These photographs live from Arecibo are really cool. You can actually see inside the control room. It's a little congested right now, but hang in there.
 
-[01:05:16] Unknown Speaker 3:  
-Oh.
-
 [01:06:20] Art Bell:  
 And we're talking with Seth Shostak, who's actually at Arecibo in at the observatory in Puerto Rico right now. If you follow the links, you can actually see photographs updating about every minute with Seth Shostak, and the operator of the telescope on the right, and Jill Tarter, who indeed contact was based on, on the left. Now it is pretty congested, but if you hang in there, you will get photographs, and it's absolutely cool being able to look at them. And I can see Seth now getting ready to get back on the air again. To be able to look at somebody that many miles, four time zones away, as you speak with them is pretty cool stuff, especially inside Arecibo. We'll be right back.
 
@@ -1182,13 +1179,16 @@ And so we've had lots of interesting signals so far. They've all turned out to b
 Going off. What does that mean?
 
 [01:41:56] Seth Shostak:  
-Yeah. Well, it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we can see it.
+Yeah. Well, it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we...
 
 [01:42:08] Art Bell:  
 Oh, I see, and then come back and see if...
 
-[01:42:11] Unknown Speaker 4:  
-Huh.
+[01:42:10] Seth Shostak:  
+Yeah.
+
+[01:42:11] Art Bell:  
+Uh-huh.
 
 [01:42:12] Seth Shostak:  
 The idea is really quite simple. I mean, if you have a telecommunications satellite or a local radar or something like that, that signal will be so strong that you'll pick it up no matter where you point your antenna.
