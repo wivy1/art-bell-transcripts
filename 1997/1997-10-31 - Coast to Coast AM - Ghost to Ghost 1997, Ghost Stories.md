@@ -484,16 +484,22 @@ You may.
 Harlot, if you're listening, I want you to know that when you went and summoned Lucifer, who's actually in the lower heavens right now, to talk to God about having your son to be in the satanic religion,
 
 [00:51:00] Art Bell:  
-She didn't talk to God about having. She talked
+She didn't talk to God about having her son.
 
 [00:51:02] Caller 5 (Lady of Knik):  
-To Satan.
+She talked to Satan.
 
 [00:51:03] Art Bell:  
-She talked to Satan and delivered her son. To deliver
+She talked to Satan and delivered her son to Satan.
 
 [00:51:06] Caller 5 (Lady of Knik):  
-Her son to where he would be into the craft to be a priest for Satan.
+To deliver her son to where he would be into the craft
+
+[00:51:09] Art Bell:  
+That's right.
+
+[00:51:09] Caller 5 (Lady of Knik):  
+To be a priest for Satan.
 
 [00:51:11] Art Bell:  
 Yes.
@@ -2839,10 +2845,16 @@ Oh, we did, and we eventually got divorced. But that's another story.
 Yeah, I'm sure it's a horror story too.
 
 [04:40:49] Caller 35 (Ron):  
-Well, there's the other thing of climbing off of Mount Shasta and seeing visions up there, and I knew nothing about that at the time. And I saw this. I thought it was like a guardian angel, and I thought I was going crazy. But I hiked off the mountain dragging a toboggan, and it was full moon night. And you know how you feel something behind you, and the hair goes up. Mm-hmm. And I'm thinking, Castaneda. Left is death. Right is the other way I'm going. Left, right, left, right. Okay, make sure you turn to the right, Ron. So I turn around, and on top of this rock, I see this glowing figure, kind of like the statue down at L.A. for the awards. But the hands are at the side. It's not threatening, and I thought, I'm going straight to Napa. I lost my cookie. I'm going crazy. And so I said, Well, I turn around, and I looked at the statue. I said, Thanks. I appreciate your help. You know. And I turned around, and I walked a couple steps, and I said, I better check one more time. I turned around. It was still there. And the only thing I could think to do was whistle a happy tune and run.
+Well, there's the other thing of climbing off of Mount Shasta and seeing visions up there, and I knew nothing about that at the time. And I saw this. I thought it was like a guardian angel, and I thought I was going crazy. But I hiked off the mountain dragging a toboggan, and it was full moon night. And you know how you feel something behind you, and the hair goes up?
+
+[04:41:16] Art Bell:  
+Mm-hmm.
+
+[04:41:19] Caller 35 (Ron):  
+And I'm thinking, Castaneda. Left is death. Right is the other way I'm going. Left, right, left, right. Okay, make sure you turn to the right, Ron. So I turn around, and on top of this rock, I see this glowing figure, kind of like the statue down at L.A. for the awards. But the hands are at the side. It's not threatening, and I thought, I'm going straight to Napa. I lost my cookie. I'm going crazy. And so I said, Well, I turn around, and I looked at the statue. I said, Thanks. I appreciate your help. You know. And I turned around, and I walked a couple steps, and I said, I better check one more time. I turned around. It was still there. And the only thing I could think to do was whistle a happy tune and run.
 
 [04:42:04] Art Bell:  
-Divorce, did an entity visit you and advise you to get a lawyer?
+Hey, hey, prior to your divorce, did an entity visit you and advise you to get a lawyer?
 
 [04:42:10] Caller 35 (Ron):  
 No. As a matter of fact, they didn't. Because after that, you know, we moved, and I haven't experienced any other crazy things.

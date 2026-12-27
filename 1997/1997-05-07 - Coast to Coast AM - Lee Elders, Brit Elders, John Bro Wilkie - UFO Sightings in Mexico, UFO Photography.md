@@ -1052,10 +1052,28 @@ And I've seen three crafts that are very familiar to me. I'd say during the last
 Are these like glowing things?
 
 [01:28:13] Caller 1:  
-Well no they really don't glow. I mean the closer they get I'd say the orange one is very you can see it not with the naked eye but you have to have you know good telescope whatever you. But the one that does glow sparkles like a diamond kind of. Yep. That's the red and the blue and the green, like fluorescent green. And the third one is, it's like they look like stars, but they're in a triangular form.
+Well no they really don't glow. I mean the closer they get I'd say the orange one is very you can see it not with the naked eye but you have to have you know good telescope whatever you. But the one that does glow sparkles like a diamond kind of.
+
+[01:28:30] Art Bell:  
+Yep.
+
+[01:28:31] Caller 1:  
+That's the red and the blue and the green,
+
+[01:28:33] Art Bell:  
+Uh-huh.
+
+[01:28:33] Caller 1:  
+Like fluorescent green. And the third one is, it's like they look like stars, but they're in a triangular form.
 
 [01:28:41] Art Bell:  
-All right. Well, that's what we're getting a lot of these days. You two, what do you have to say? Triangular form. That seems to be a repeating. as Phoenix, Mexico City, Belgium. The one Belgium. the only sighting I ever had was an absolute triangle. Mine was close, very close. And so repeating, again and again and again, triangles. Why triangles?
+All right. Well, that's what we're getting a lot of these days. You two, what do you have to say? Triangular form. That seems to be a repeating. as Phoenix, Mexico City-
+
+[01:28:54] Brit Elders:  
+Belgium.
+
+[01:28:54] Art Bell:  
+The one- Belgium. The only sighting I ever had was an absolute triangle. Mine was close, very close. And so repeating, again and again and again, triangles. Why triangles?
 
 [01:29:07] Brit Elders:  
 I have no idea why triangles. It's just so common. Sometimes they seem to be three objects creating a triangular form, and sometimes it seems to be a triangular-shaped object. So I don't know what it is with triangles that they have an attraction to, but they do have one. I would like to say that on the orange craft, we have several reports and several videos from Mexico. There's also several reports out of Arizona, of orange spherical craft. In fact, we've had a professor in Mexico that took some remarkable video footage and still photographs of one, and that sounds very similar to what she's seeing.
