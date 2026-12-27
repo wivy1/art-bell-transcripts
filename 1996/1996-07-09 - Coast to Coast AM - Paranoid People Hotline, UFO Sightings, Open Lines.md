@@ -2302,7 +2302,13 @@ Fine, okay. So what did they do to him for this?
 Within two weeks, he had four moving violations.
 
 [01:44:55] Art Bell:  
-Four moving violations within two weeks. Were these not proper violations? I mean, had he done nothing?
+Four moving violations?
+
+[01:44:57] Caller 29:  
+Within two weeks.
+
+[01:44:59] Art Bell:  
+Were these not proper violations? I mean, had he done nothing?
 
 [01:45:03] Caller 29:  
 Oh, he was just going about his way. Like I said, he only had one moving violation.

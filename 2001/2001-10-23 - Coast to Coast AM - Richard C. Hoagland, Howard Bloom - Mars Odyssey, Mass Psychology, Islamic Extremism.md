@@ -728,16 +728,40 @@ Yes. What the man, Dr. Rogério Lobo, the chairman of obstetrics and gynecology 
 We know,
 
 [00:59:31] Howard Bloom:  
-So we rule out a bunch of stuff. He says we could have ignored the findings, but that would not help to advance the field. And he wants to raise the question of how this thing can happen biologically. Now, I run the International Paleopsychology Project, which is a group of 80 scientists and science writers all around the world, and I raised the following very Art Bellian possibility, but very non-Howard Bloomian possibility. Yeah, and I said, look, back around nineteen- or 1812 or so, a kid named Michael Faraday, who had no credentials in science, he had not really he had not gone to university at all. Michael Faraday discovered something brand new. He discovered the electromagnetic field. Now, you and I, as kids, went through the same experiment that Faraday went through: putting a piece of paper in a magnet, putting droppings of iron shavings onto the piece of paper, then watching the iron shavings arrange themselves as if by magic.
+So we rule out a bunch of stuff. He says we could have ignored the findings, but that would not help to advance the field. And he wants to raise the question of how this thing can happen biologically. Now, I run the International Paleopsychology Project, which is a group of 80 scientists and science writers all around the world, and I raised the following very Art Bellian possibility, but very non-Howard Bloomian
+
+[00:59:57] Art Bell:  
+Okay.
+
+[00:59:58] Howard Bloom:  
+possibility.
+
+[00:59:59] Art Bell:  
+Yes.
+
+[00:59:59] Howard Bloom:  
+And I said, look, back around nineteen- or 1812 or so, a kid named Michael Faraday, who had no credentials in science.
+
+[01:00:07] Art Bell:  
+Oh, yes.
+
+[01:00:07] Howard Bloom:  
+He had not really- he had not gone to university at all. Michael Faraday discovered something brand new. He discovered the electromagnetic field.
+
+[01:00:16] Art Bell:  
+Mm.
+
+[01:00:16] Howard Bloom:  
+Now, you and I, as kids, went through the same experiment that Faraday went through: putting a piece of paper on a magnet, putting droppings of iron shavings onto the piece of paper, then watching the iron shavings arrange themselves as if by magic.
 
 [01:00:31] Art Bell:  
-You bet.
+You bet. You bet.
 
 [01:00:32] Howard Bloom:  
-Into these concentric loops, and discovering that there's an invisible set of concentric loops in some field of a sort that we hadn't known before. Now, if that new
+Into these concentric loops, and discovering that there's an invisible set of concentric loops in some field of a sort that we hadn't known before. Now, if that new field could come as a total surprise to people in 1812, there may yet be other fields that we will be surprised by. There are more things on heaven and earth, as Shakespeare said, than are dreamt of in our scientific philosophies.
 
-[01:01:29] Art Bell:  
-Study you just quoted bolsters it even further. The question is, what is it? How is it working? And is it potentially dangerous? These are all questions that I've got to answer personally before I proceed with it.
+[01:01:00] Art Bell:  
+Yeah, would appear as though I have stumbled into something, along with other people, I'm sure. You know, it is happening concurrently, I guess, elsewhere, but maybe you can ad- In fact, Howard, maybe you can even advise on this. The results in the early experiments we did in years past were astounding. I mean, weather-changing stuff and healing and all the rest of it. And now this. It's obviously, at least in my opinion, absolutely real. The study you just quoted bolsters it even further. The question is, what is it? How is it working? And is it potentially dangerous? These are all questions that I've got to answer personally before I proceed with it.
 
 [01:01:46] Howard Bloom:  
 I don't. I don't think it's dangerous. Look, whenever we try to tap into mass human emotions, whenever we try to tap into the mass human mood and mass perceptions, we have to watch out for something. It's very possible we're tapping the gods and other people. By the gods, I, an atheist, mean the passions.
@@ -746,7 +770,13 @@ I don't. I don't think it's dangerous. Look, whenever we try to tap into mass hu
 You are an atheist.
 
 [01:02:08] Howard Bloom:  
-Yes, I mean the passions and the deepest innate instincts in other human beings, and we are synchronizing them. And we have to watch out. The easiest way to synchronize a group, the easiest way to create a synchronized mass mood, is to find an enemy, to demonize it, and to organize everybody against that enemy. That's what Osama bin Laden is attempting to do right now with the United States. He's trying to galvanize all of the Islamic world, Ummah, the Ummah, the people, the overarching. But
+Yes.
+
+[01:02:10] Art Bell:  
+Uh-huh.
+
+[01:02:10] Howard Bloom:  
+I mean the passions and the deepest innate instincts in other human beings, and we are synchronizing them. And we have to watch out. The easiest way to synchronize a group, the easiest way to create a synchronized mass mood, is to find an enemy, to demonize it, and to organize everybody against that enemy. That's what Osama bin Laden is attempting to do right now with the United States. He's trying to galvanize all of the Islamic world, Ummah, the Ummah, the people, the overarching. But
 
 [01:02:38] Art Bell:  
 But Howard, I'm going to pick a hole in your theory right now, and that is that you mention Osama, I would mention Hitler. The power that we're talking about tonight, you know, fits into what they have done as well as what I and others have done.

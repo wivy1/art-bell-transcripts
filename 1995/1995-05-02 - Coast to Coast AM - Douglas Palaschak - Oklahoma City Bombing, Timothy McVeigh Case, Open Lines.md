@@ -1628,13 +1628,19 @@ Douglas, who fired the first shot at Waco?
 Who fired the first shots? Oh, I think it was David Koresh when they came in, wasn't it, or somebody on his side?
 
 [01:30:01] Caller 24 (Keith):  
-Yes, it was. All right, let's talk equality for a second. Want to put Timothy McVeigh in the same characteristics, David Koresh? Okay. They surrounded- Let me tell the difference in this: the government did not drive up to the compound in Waco in a Ryder van with a ton of explosives and set it off without warning.
+Yes, it was. All right, let's talk equality for a second. Want to put Timothy McVeigh in the same characteristics, David Koresh? Okay. They surrounded- Let me tell the difference in this: the government did not drive up to the compound in Waco in a Ryder van with a ton of explosives and set it off without warning. They gave you-
 
 [01:30:22] Douglas Palaschak:  
 Oh, I've heard that comparison. I have an answer to that.
 
 [01:30:24] Art Bell:  
-All right. Okay, go ahead. Go ahead.
+All right.
+
+[01:30:25] Caller 24 (Keith):  
+Okay, go ahead.
+
+[01:30:25] Art Bell:  
+Go ahead.
 
 [01:30:26] Douglas Palaschak:  
 The answer is that since Timothy McVeigh and the Patriots are such small groups, they have to use sneak attacks and surreptitious strategies, just as our forefathers hid behind trees and didn't march down like the Redcoats did. It's defensive action. If they went out and said, "we're going to bomb the federal building," he'd be in prison already.
