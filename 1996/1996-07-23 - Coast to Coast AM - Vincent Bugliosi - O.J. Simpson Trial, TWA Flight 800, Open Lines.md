@@ -1830,10 +1830,10 @@ I don't know. You hadn't mentioned anything about it on your show, but I heard a
 No, I was not aware of that.
 
 [02:17:35] Caller 21 (Lynn):  
-I didn't.
+I didn't think you would, 'cause I knew you would've said something about it.
 
 [02:17:36] Art Bell:  
-I've not heard. I mean, seven seven hundred. Yeah, seven hundred is a pretty big number. We know they got in a lot of trouble over sacking the travel office people. So
+I've not heard. I mean, seven, 700. Yeah, seven hundred is a pretty big number. We know they got in a lot of trouble over sacking the travel office people. So
 
 [02:17:44] Caller 21 (Lynn):  
 Yeah, but this sounds almost like the same kind of thing, and now they want to put those files in the hands of private citizens to be checked. So that was just something to get out there. Also, I don't have a computer myself, but I have gotten onto your web page. Uh, and-

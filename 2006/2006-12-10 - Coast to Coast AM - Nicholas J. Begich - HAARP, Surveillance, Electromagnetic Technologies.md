@@ -190,34 +190,40 @@ Okay. Well, I you know I always I always thought about it, and not that it was a
 Well, he was dead right. He was absolutely right. In other words, we all know you are a product of your father and your mother's genetics, right? So I suppose the little one I've got in the cooker right now also perhaps has that a genetic trait, or perhaps not. It may be that Airyn, that you know, the baby will follow Airyn's genetic line and not have that problem, but the answer to the question is sure, sure you betcha. If it's genetic and we're finding out that now that most things are genetic, then there's a possibility that will be passed on, and the probability that it was passed on to you. First-time caller line, David from Westbrook, Maine. You're on the air.
 
 [00:37:50] Caller 7 (David):  
-Hey, Art, great to talk with you. Been a long-time listener. From my experience concerning when we pass, how do we? How does it work? You asked when we pass and and we come face to face or soul to soul with our our our loved our former loved ones, which in fact they're never former. They're always loved ones. The love never dies. The and and when we pass, we we don't differentiate between
-
-[00:38:31] Caller 7 (David):  
-There's there's no male.
+Hey, Art, great to talk with you. Been a long-time listener. From my experience concerning when we pass, how do we? How does it work? You asked when we pass and and we come face to face or soul to soul with our our our loved our former loved ones, which in fact they're never former. They're always loved ones. The love never dies. The and and when we pass, we we don't differentiate between- There's, there's no male, female.
 
 [00:38:32] Art Bell:  
 I think the way you have to say it is it's not the same there as it is here.
 
 [00:38:36] Caller 7 (David):  
-As it is here. There's no there's no male female. You know and and the soul wise gender is the word I was looking for. There's no gender. And so when we encounter the other one, the other soul, it's my experience has been it's much like the parts of my body. For example, I have 10 fingers. I love all 10 of them equally, and I don't distinguish between.
+As it is here. There's no-
+
+[00:38:37] Art Bell:  
+Yeah.
+
+[00:38:38] Caller 7 (David):  
+There's no male, female. You know and and the soul wise gender is the word I was looking for. There's no gender. And so when we encounter the other one, the other soul, it's my experience has been it's much like the parts of my body. For example, I have 10 fingers. I love all 10 of them equally, and I don't distinguish between them.
 
 [00:39:07] Art Bell:  
-Do you
-
-[00:39:08] Art Bell:  
-Tell them that every day, sir? That you love them all equally?
+Do you, do you tell them that every day, sir? That you love them all equally? Hey, thumb.
 
 [00:39:11] Caller 7 (David):  
-Yeah, all the parts.
+Yeah, all the parts of me that are-
 
 [00:39:12] Art Bell:  
-You and the little guy here, we. I love you both the same.
+Thumb, you and the little guy here, we- I love you both the same.
 
 [00:39:16] Caller 7 (David):  
-You know, but and and I think some another caller, or was it you, who asked about the pets, or our animals and so on, and and it's really very much. The word I.
+You know, but and and I think some another caller, or was it you, who asked about the pets, or our animals and soul, and and it's really very much. The word I have-
 
 [00:39:32] Art Bell:  
-Listen, we're out of time. I my hour is gone. I got to go, buddy. But I truly understand exactly what you're saying. You take care. That was David from Westbrook, Maine. I'm Art Bell. Coming up in a moment from Alaska, Doctor Nick Begich. I'm Art Bell. Hey everybody, how you doing? In a moment, coming up is Doctor Nick Begich, and what a program this is going to be. Ken Kaiser from Galion, Ohio, said, "Hey Art, how's smoking accepted where you're at?" Well, meaning here in the Philippines, a lot of Filipinos smoke. No question about that. They shouldn't, but they do. Accepted? Not at all. It's not allowed in any public building. Can you believe that? I thought, boy, when you get to Philippines, it's going to be wide open. And but they don't allow it anywhere. Not in restaurants. Not in stores of any kind. They just don't. They plain don't allow it. That's all there is to it. That's item A. Item B. I was distressed to find. For example, I have a pack of Marlboros here in my hand right now. Twenty class A cigarettes. It says on the side. It says government warning: cigarette smoking is dangerous to your health. Not for sale to minors. It says, and otherwise you would not know it from any other. Oh well, it does say manufactured in Batangas, Philippines. Other than that, there's no difference except that the pack cigarettes here cost 37 pesos. 37 pesos now. Again, at 50 pesos to the dollar, there went one reason to stop. You know, money-it's expensive. It's cheap here: 37 pesos for a pack. That tells you how much tax really is applied to a pack of cigarettes. It does indeed. All right, coming up in a moment. Doctor Nick Begich is the eldest son of the late United States Congressman from Alaska, Nick Begich Senior, and he and political activist Peggy Begich. He was twice elected president of both the Alaska Federation of Teachers and the Anchorage Council of Education. Begich received his doctorate in traditional medicine from the Open International University for Complementary Medicines in 1994. Dr. Begich serves as executive director of the Lay Institute on Technology, and is also the publisher and co-owner of Earthpulse Press Incorporated, an Alaska-based organization. Nick is currently lecturing on new invasive technologies as well as new breakthroughs in healing sciences that are emerging. He also has been lecturing on the impact of our technologies on humankind and the planet in the twenty-first century. And of course, he's the author of that book, "Angels Don't Play This HAARP," as well as many others. And we are going to ask him for the very latest on HAARP in just a moment. We have done many programs with Dr. Nick Begich on this intriguing, intriguing technology called HAARP, which is an ionospheric heater. This incredible thing up in Alaska that points at the ionosphere and is capable of burning a hole right through it with intensely focused RF energy, or many, many other things, bouncing it off the ionosphere, perhaps confusing troops on the ground, all kinds of things. We've done that show over the years. We will touch on many other things tonight than that. However, welcome to the program, Doctor Begich.
+Listen, we're out of time. I-
+
+[00:39:33] Caller 7 (David):  
+Yes.
+
+[00:39:34] Art Bell:  
+My hour is gone. I got to go, buddy. But I truly understand exactly what you're saying. You take care. That was David from Westbrook, Maine. I'm Art Bell. Coming up in a moment from Alaska, Doctor Nick Begich. I'm Art Bell. Hey everybody, how you doing? In a moment, coming up is Doctor Nick Begich, and what a program this is going to be. Ken Kaiser from Galion, Ohio, said, "Hey Art, how's smoking accepted where you're at?" Well, meaning here in the Philippines, a lot of Filipinos smoke. No question about that. They shouldn't, but they do. Accepted? Not at all. It's not allowed in any public building. Can you believe that? I thought, boy, when you get to Philippines, it's going to be wide open. And but they don't allow it anywhere. Not in restaurants. Not in stores of any kind. They just don't. They plain don't allow it. That's all there is to it. That's item A. Item B. I was distressed to find. For example, I have a pack of Marlboros here in my hand right now. Twenty class A cigarettes. It says on the side. It says government warning: cigarette smoking is dangerous to your health. Not for sale to minors. It says, and otherwise you would not know it from any other. Oh well, it does say manufactured in Batangas, Philippines. Other than that, there's no difference except that the pack cigarettes here cost 37 pesos. 37 pesos now. Again, at 50 pesos to the dollar, there went one reason to stop. You know, money-it's expensive. It's cheap here: 37 pesos for a pack. That tells you how much tax really is applied to a pack of cigarettes. It does indeed. All right, coming up in a moment. Doctor Nick Begich is the eldest son of the late United States Congressman from Alaska, Nick Begich Senior, and he and political activist Peggy Begich. He was twice elected president of both the Alaska Federation of Teachers and the Anchorage Council of Education. Begich received his doctorate in traditional medicine from the Open International University for Complementary Medicines in 1994. Dr. Begich serves as executive director of the Lay Institute on Technology, and is also the publisher and co-owner of Earthpulse Press Incorporated, an Alaska-based organization. Nick is currently lecturing on new invasive technologies as well as new breakthroughs in healing sciences that are emerging. He also has been lecturing on the impact of our technologies on humankind and the planet in the twenty-first century. And of course, he's the author of that book, "Angels Don't Play This HAARP," as well as many others. And we are going to ask him for the very latest on HAARP in just a moment. We have done many programs with Dr. Nick Begich on this intriguing, intriguing technology called HAARP, which is an ionospheric heater. This incredible thing up in Alaska that points at the ionosphere and is capable of burning a hole right through it with intensely focused RF energy, or many, many other things, bouncing it off the ionosphere, perhaps confusing troops on the ground, all kinds of things. We've done that show over the years. We will touch on many other things tonight than that. However, welcome to the program, Doctor Begich.
 
 [00:43:36] Nicholas J. Begich:  
 Hey, it's a pleasure to be with you again. It's been a while, and we're just glad to be on the air again and talking about these very important topics.

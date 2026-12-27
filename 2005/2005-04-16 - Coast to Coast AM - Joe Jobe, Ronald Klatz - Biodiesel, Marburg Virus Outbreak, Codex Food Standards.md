@@ -1693,13 +1693,16 @@ Ma'am, there you are.
 Thank you, Art. And I think the guy that left you that note is just a very unevolved, probably a teenager. That's
 
 [02:24:05] Art Bell:  
-Yeah, but you know it. Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping you know Good records?
+Yeah, but you know it. Yeah, it just indicates, I guess, what mindsets are out there, and some of them are very evil and very hateful. And when you know when these when these people are in positions of, why do you think these? Do you think, first of all, Doctor, that an abnormal number of microbiologists and scientists have been murdered, or is it just somebody keeping, you know-
 
-[02:24:36] Ronald Klatz:  
+[02:24:35] Ronald Klatz:  
+Good records?
+
+[02:24:36] Art Bell:  
 Well, I can't figure it out.
 
 [02:24:39] Ronald Klatz:  
-Well, I'll tell you. You know, at first I started thinking, well, you know, there's a lot of you know scientists out there. This isn't you know you know fifty fifty deaths in the last three four years isn't so unusual. But when you look at how these people died,
+Well, I'll tell you. You know, at first I started thinking, well, you know, there's a lot of you know scientists out there. This isn't, you know, you know, 50, 50 deaths in the last three, four years isn't so unusual. But when you look at how these people died,
 
 [02:24:53] Art Bell:  
 Yeah,
