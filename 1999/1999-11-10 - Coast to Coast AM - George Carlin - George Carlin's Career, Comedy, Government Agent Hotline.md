@@ -2233,7 +2233,7 @@ Well, I know about some of those projections. I don't know them in such a detail
 But you're kind of on the edge here.
 
 [02:35:17] George Carlin:  
-It's funny that you say 30 years because I have predicted for myself to live to ninety-four.
+It's funny that you say 30 years because I have predicted for myself to live to 94.
 
 [02:35:22] Art Bell:  
 Really?

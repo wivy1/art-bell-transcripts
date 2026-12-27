@@ -425,7 +425,7 @@ That's correct.
 So it's a long, long way from the foot to you know the object in the sky or the implant in the ear.
 
 [00:46:51] Roger Leir:  
-A long way to Tipperary, exactly. Most of my things in my life have been sort of one synchronicity upon the other. Years ago, when I was quite young, maybe eleven or twelve, I have a distinct recollection of my father bringing the San Francisco Examiner into the kitchen, and reading the headline to my mother, I said, "You, U.S. Army Air Force captures flying saucer." And then he went on a long dissertation about how. See, I told you. You know, we can't be the only intelligent living beings in this vast universe, and I stood there listening to it. Now, how do I remember it was the San Francisco Examiner? Well, quite simple because it was the only paper that he ever took, and I love the comics. So that's how.
+A long way to Tipperary, exactly. Most of my things in my life have been sort of one synchronicity upon the other. Years ago, when I was quite young, maybe 11 or 12, I have a distinct recollection of my father bringing the San Francisco Examiner into the kitchen, and reading the headline to my mother, I said, "You, U.S. Army Air Force captures flying saucer." And then he went on a long dissertation about how. See, I told you. You know, we can't be the only intelligent living beings in this vast universe, and I stood there listening to it. Now, how do I remember it was the San Francisco Examiner? Well, quite simple because it was the only paper that he ever took, and I love the comics. So that's how.
 
 [00:47:48] Art Bell:  
 Boy, that was some headline. Say it again. U.S. Army.

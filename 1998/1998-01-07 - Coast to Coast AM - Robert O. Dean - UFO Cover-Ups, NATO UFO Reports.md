@@ -925,10 +925,10 @@ Well, you give me a reason to be optimistic. I've given you a reason to be pessi
 Well, I've lived 69 years, Art. I think I may have a few years on you.
 
 [00:46:01] Art Bell:  
-Are you really sixty-nine?
+Are you really 69?
 
 [00:46:02] Robert O. Dean:  
-I'm sixty-nine.
+I'm 69.
 
 [00:46:03] Art Bell:  
 You sure don't sound it.

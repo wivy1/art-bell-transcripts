@@ -3469,10 +3469,10 @@ I mean, not the attic. The cellar. My bad. And it down. It's a little, teeny. I 
 How old were you when you did this?
 
 [03:17:28] Caller 33 (Michael):  
-I was oh nineteen.
+I was oh 19.
 
 [03:17:31] Art Bell:  
-Nineteen, and must have been really stupid. I mean, because then you're going to go down into a basement and down to a little confined space in a haunted house where something had just growled at you and kept you there all night long.
+19, and must have been really stupid. I mean, because then you're going to go down into a basement and down to a little confined space in a haunted house where something had just growled at you and kept you there all night long.
 
 [03:17:42] Caller 33 (Michael):  
 Well, yeah, inside of there. Well, we figured it. Well, since it's dawn, it should be okay. Well, I don't know, but there was a small window right there in the attic or the cellar that went to straight dirt.
@@ -3574,7 +3574,7 @@ Give it good, wide berth.
 And you know, I just say that there was something there that told me not to go in. Did not want me in there.
 
 [03:21:45] Art Bell:  
-Well, you reacted rationally, unlike my previous caller, and I appreciate your call. Thank you. That was rational. That's what I would do. Out of there, cover as much distance as quickly as possible. Now, I don't mean to be too hard on that caller. He was nineteen and hadn't built up obviously a lot of brilliance yet. But I mean, after being pinned down by a growl all night long, are you going back there? And are you going to the basement? And are you going to a little tiny area in the basement? Well, I guess maybe at nineteen. East of the Rockies, you're on the air. Hello.
+Well, you reacted rationally, unlike my previous caller, and I appreciate your call. Thank you. That was rational. That's what I would do. Out of there, cover as much distance as quickly as possible. Now, I don't mean to be too hard on that caller. He was 19 and hadn't built up obviously a lot of brilliance yet. But I mean, after being pinned down by a growl all night long, are you going back there? And are you going to the basement? And are you going to a little tiny area in the basement? Well, I guess maybe at 19. East of the Rockies, you're on the air. Hello.
 
 [03:22:25] Caller 35:  
 Hey there.

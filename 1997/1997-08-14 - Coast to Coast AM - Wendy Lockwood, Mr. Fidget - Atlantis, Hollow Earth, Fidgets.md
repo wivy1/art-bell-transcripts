@@ -575,7 +575,7 @@ Are you familiar with Taylor Caldwell?
 Yes.
 
 [00:45:32] Caller 2 (Bruce):  
-And she wrote a book when she was twelve.
+And she wrote a book when she was 12.
 
 [00:45:34] Wendy Lockwood:  
 Yes, she was quite a genius woman.

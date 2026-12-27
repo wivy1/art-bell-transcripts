@@ -474,7 +474,7 @@ So, so we don't know anything that goes on backstage. Oddly enough, even with pe
 All right. Here's a question for you: At what age, generally, doctor, are these hybrids-ones that can be returned to Earth because they look enough like us. At what point are they returned to Earth?
 
 [00:56:56] David Jacobs:  
-Right. Well, the word "returned" is probably not right. It's set loose on Earth is what it is. They're settling down on Earth. They still live in the UFOs up until they live here. The ages starts around seventeen, eighteen. Now it's impossible to tell because number one, they do not know their own ages because they are not born. They are just taken out of a gestation tank, and age means nothing up there. They don't have birthdays. They don't celebrate ages. So so if they think about it, they- if- my guess is between the age of around 17 and 23.
+Right. Well, the word "returned" is probably not right. It's set loose on Earth is what it is. They're settling down on Earth. They still live in the UFOs up until they live here. The ages starts around 17, 18. Now it's impossible to tell because number one, they do not know their own ages because they are not born. They are just taken out of a gestation tank, and age means nothing up there. They don't have birthdays. They don't celebrate ages. So so if they think about it, they- if- my guess is between the age of around 17 and 23.
 
 [00:57:38] Art Bell:  
 Okay, and they've been in virtually in tanks until that point, or at some point do they come out of the tanks? Do they go through some sort of oh god, I don't know what the right word is, briefing procedure? I mean, they've got to be told something about Earth,

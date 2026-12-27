@@ -2070,7 +2070,7 @@ And you know, heck, I've given up. You know, I didn't have much of a youth. I st
 Yeah, that's right.
 
 [02:34:36] Ronald Klatz:  
-It's because people were old when they were thirty. Well, heck, people ain't old over thirty now.
+It's because people were old when they were 30. Well, heck, people ain't old over 30 now.
 
 [02:34:41] Art Bell:  
 Well, you really are right.

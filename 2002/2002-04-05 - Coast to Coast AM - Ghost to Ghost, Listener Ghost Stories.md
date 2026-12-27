@@ -2512,7 +2512,7 @@ Yeah, I grew up hearing stories about that, and something very strange happened 
 Oh my god!
 
 [03:44:37] Caller 25 (Cynthia):  
-And this thing happened a lot when I was little. I remember when I was about eight or ten in elementary school.
+And this thing happened a lot when I was little. I remember when I was about 8 or 10 in elementary school.
 
 [03:44:44] Art Bell:  
 Yes.

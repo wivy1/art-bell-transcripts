@@ -2435,7 +2435,7 @@ Yeah, they kept running.
 But that's why they get a lot ice fog that way too.
 
 [02:16:45] Caller 27 (Mike):  
-Yes. Yes. Oh, it when it's amazing because when I was a kid, fourteen, fifteen, whatever, I remember rolling in the snow and enjoying it. And now, if I have to put a sweater on, I'm getting upset.
+Yes. Yes. Oh, it when it's amazing because when I was a kid, 14, 15, whatever, I remember rolling in the snow and enjoying it. And now, if I have to put a sweater on, I'm getting upset.
 
 [02:17:00] Art Bell:  
 Well,

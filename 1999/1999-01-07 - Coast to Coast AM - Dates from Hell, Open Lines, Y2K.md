@@ -2962,7 +2962,7 @@ Oh, of Ramona.
 Yes, she's absolutely beautiful.
 
 [02:09:05] Art Bell:  
-Thank you. Thank you very much. Yes, it is a neat picture of her. That's Ramona when she was twenty. That's on the website, and she still is very beautiful, indeed. Wildcard line, you're on the air. Hi.
+Thank you. Thank you very much. Yes, it is a neat picture of her. That's Ramona when she was 20. That's on the website, and she still is very beautiful, indeed. Wildcard line, you're on the air. Hi.
 
 [02:09:20] Caller 34 (Jeff):  
 Hi.

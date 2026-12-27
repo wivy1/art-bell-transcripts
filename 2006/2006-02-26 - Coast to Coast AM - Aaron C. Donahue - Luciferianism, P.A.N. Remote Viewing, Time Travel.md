@@ -443,13 +443,13 @@ Hi.
 My goodness, you know, I'm 85 years old, and I have had an experience, and I shouldn't say an experience. I had a long experience with UFOs. It sounds really crazy. That's why I'm talking to a believer, and I hope you'll. I just have to tell you that it's a long story. It wasn't that I just saw a UFO for a second. It was a long, extended period of time. They were here a long time, almost a year, and at the end of the year, or at the end, I should say, the last time I saw one, I it was one of those things where I just got up for some reason or other, went to the window, and I saw these things. And I don't know how to start to tell you because all these years that I've been keeping this without telling people, because most of the times I would be, you know, just made a fool of, and it wasn't believed.
 
 [00:35:40] Art Bell:  
-Okay, you said you were eighty-five.
+Okay, you said you were 85.
 
 [00:35:42] Caller 8:  
-I am eighty-five.
+I am 85.
 
 [00:35:43] Art Bell:  
-Eighty-five, and how long ago did this occur?
+85, and how long ago did this occur?
 
 [00:35:45] Caller 8:  
 About the middle of the '70s.

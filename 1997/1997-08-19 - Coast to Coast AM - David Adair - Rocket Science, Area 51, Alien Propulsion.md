@@ -1508,7 +1508,7 @@ David.
 Yes, sir.
 
 [02:05:58] Caller 1:  
-When I was 17 and eighteen. I won two major awards. One from the Navy Science Cruiser Award in '68.
+When I was 17 and 18. I won two major awards. One from the Navy Science Cruiser Award in '68.
 
 [02:06:06] David Adair:  
 Ah,
