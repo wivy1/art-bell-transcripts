@@ -838,13 +838,25 @@ Well, I guess that would do it, wouldn't it?
 Yes, a lot of the dinosaurs. If you look at the dinosaurs,
 
 [00:35:07] Art Bell:  
-Listen. Why are you worried? They're tracing your call, anyway. Yeah. I said, why are you worried? They're tracing your
+Listen. Why are you worried they're tracing your call, anyway?
+
+[00:35:11] Caller 6:  
+What did you say?
+
+[00:35:11] Art Bell:  
+Yeah. I said, why are you worried they're tracing your call?
 
 [00:35:15] Caller 6:  
 Well, I got the whine right here on my line.
 
 [00:35:18] Art Bell:  
-I know, but I mean, why are you worried? Well, you haven't said anything yet that they would care about. We'll be right back.
+I know, but I mean, why are you worried?
+
+[00:35:21] Caller 6:  
+Well.
+
+[00:35:22] Art Bell:  
+You haven't said anything yet that they would care about. We'll be right back.
 
 [00:35:33] Art Bell:  
 This frequently, but let me read you yet another fax I have, and I will try making a call. All right, Art. I worked at Area 51 for 15 years, and would like to talk to you about what really went on there. I worked in base ops. I'm also involved in the class action suit against the government. I can be reached tonight at the phone. He gives me a number, which, by the way, is a Nevada number, a work number. Please, he says, don't give out my number, which I certainly will not do. But I am now going to try to place a call to this gentleman, and we'll see if there's anything to it. Nothing like radio on the fly, huh? Now let's see if we can get him. Hold on here. We'll try. Anything's worth a shot here. This may go go nowhere at all. But his name is Fred, or he calls himself Fred. We'll see if he's really at the number. He suggests he's at ABC. Hello there.

@@ -1452,13 +1452,25 @@ Well, I was told by my own wife long ago, and I've said this many times on the r
 I think that that has a good ring of truth to it. I you know I don't know if that she could very well be right.
 
 [01:59:50] Art Bell:  
-By the way, harkening back to that photograph that's up on the web right now that I had you look at, I interviewed while he was alive a truly great man named Father Malachi Martin, and I interviewed him many times. And after I interviewed this young lady who so disturbed me, named Harlot, I went to Father Martin here on the air. I did it on the air, and I said, Father, it just couldn't be true, could it? In other words, how could a mother couldn't possibly take her son to hell with her, and there was this long pause, and Father Martin said, "I'm sorry, Art, but she could." This is a Catholic priest who was advisor to a couple of popes and very high up in the Catholic Church, a critic of it at some levels, but he said, "Make no mistake, she absolutely could have done that, taken her son, an innocent soul, from my point of view, to hell with her, and here was a highly placed Catholic priest telling me, indeed she could have done that. Doesn't seem right, does it?
+By the way, harkening back to that photograph that's up on the web right now that I had you look at,
+
+[01:59:56] Laurie Jacobson:  
+Mm-hmm.
+
+[01:59:58] Art Bell:  
+I interviewed while he was alive a truly great man named Father Malachi Martin, and I interviewed him many times. And after I interviewed this young lady who so disturbed me, named Harlot,
+
+[02:00:12] Laurie Jacobson:  
+Mm-hmm.
+
+[02:00:14] Art Bell:  
+I went to Father Martin here on the air. I did it on the air, and I said, Father, it just couldn't be true, could it? In other words, how could a mother- a mother couldn't possibly take her son to hell with her, and there was this long pause, and Father Martin said, "I'm sorry, Art, but she could." This is a Catholic priest who was advisor to a couple of popes and very high up in the Catholic Church, a critic of it at some levels, but he said, "Make no mistake, she absolutely could have done that." Taken her son, an innocent soul, from my point of view, to hell with her, and here was a highly placed Catholic priest telling me, indeed she could have done that. Doesn't seem right, does it?
 
 [02:01:09] Laurie Jacobson:  
 No.
 
 [02:01:10] Art Bell:  
-And yet it's true. Hold on, stay right where you are, and. Rick, why not? I'm Art Bell and this is Coast to Coast AM.
+And yet it's true. Hold on, stay right where you are, and speaking of Rick, why not? I'm Art Bell and this is Coast to Coast AM.
 
 [02:04:01] Art Bell:  
 Can't tell I'm stuck on this song, can you? Good morning, everybody. Laurie Jacobson is here, and her book is "Haunted Hollywood." *Hollywood Haunted*, actually. And we're going to tell you how to get it in a moment. The usual way, of course, at `amazon.com`. That's the easy way. Also a little cheaper, actually. It's the wave of the future, you know. The way we're going to be ordering everything. Probably kidneys one day. Just go online, `kidney.com`. Not that I know there is such a place. There probably is, or .com, or anything else. Anyway, we're going to- I'm going to turn Laurie over to you. And so, if you have a question about Hollywood and ghosts, or just ghosts, she's your lady, Laurie Jacobson, and the phone's coming up shortly.

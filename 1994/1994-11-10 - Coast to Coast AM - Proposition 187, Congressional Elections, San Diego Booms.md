@@ -3975,7 +3975,13 @@ All right. Well, hopefully you will. Thank you. No, I don't. I don't believe tha
 On the toll-free line, you're on the air. Hi.
 
 [03:21:15] Caller 63:  
-Hi, Art. Hello. Yeah, you're right. I was wrong.
+Hi, Art.
+
+[03:21:16] Art Bell:  
+Hello.
+
+[03:21:17] Caller 63:  
+Yeah, you were right. I was wrong.
 
 [03:21:18] Art Bell:  
 On what?
