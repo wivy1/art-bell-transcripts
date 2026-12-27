@@ -1130,10 +1130,16 @@ Good morning, Gordon.
 Good morning.
 
 [02:12:17] Caller 9 (Tony):  
-I have a very brief segmented comment for you, Art, and a question for your guest. First off, Major Ed Dames said about six months ago that the timeline event, or for the event, was one and a half to three years. Now he says 2012, and he doesn't like the term "remote viewer" anymore. If he expects people to remain interested in his claimed capabilities, he might try creating the same light seen over northern Arizona, Tucson, and Phoenix with his proposed two-watt lasers.
+I have a very brief segmented comment for you, Art, and a question for your guest. First off, Major Ed Dames said about six months ago that the timeline event, or for the event, was one and a half to three years. Now he says 2012, and he doesn't like the term "remote viewer" anymore. If he expects people to remain interested in his claimed capabilities, he might try creating the same light seen over northern Arizona, Tucson, and Phoenix with his proposed two-watt lasers there.
 
 [02:12:48] Art Bell:  
-Well, he is going to do that, indeed. Okay. We have a question for you.
+Well, he is going to do that, indeed.
+
+[02:12:50] Caller 9 (Tony):  
+Okay.
+
+[02:12:51] Art Bell:  
+But do you have a question for Gor-
 
 [02:12:52] Caller 9 (Tony):  
 Yes, I do. A very brief question. Any visions about Gene Shoemaker Levy's untimely demise and Earth orbit crossing asteroids? And I'll listen off the air.

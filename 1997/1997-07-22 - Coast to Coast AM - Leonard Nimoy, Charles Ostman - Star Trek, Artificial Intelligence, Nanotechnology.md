@@ -1901,16 +1901,34 @@ Exactly, and for that reason, the internet exact behavior is more like a collect
 Well, Charles' theory is that shortly, probably not very long from now, we will see the birth of a sentient being or beings on the internet. It's going to come soon.
 
 [02:18:00] Caller 15 (Marcus):  
-The only problem with any system of logic and computers are inevitably logic because their entire structure is based on binary on-off logic. Yes, they can't escape from that limiting factor. Any system of logic ultimately depends upon certain postulates. Even the postulate that what they see is recognizable fact and can be modeled therefrom into their circuitry to create an algorithm or generalization that reflects the reality they're encountering.
+Mm-hmm. The only problem with any system of logic and computers are inevitably logic because their entire structure is based on binary on-off logic.
+
+[02:18:09] Art Bell:  
+Yes.
+
+[02:18:10] Caller 15 (Marcus):  
+They can't escape from that limiting factor. Any system of logic ultimately depends upon certain postulates. Even the postulate that what they see is recognizable fact and can be modeled therefrom into their circuitry to create an algorithm or generalization that reflects the reality they're encountering.
 
 [02:18:26] Art Bell:  
 Yes.
 
 [02:18:27] Caller 15 (Marcus):  
-Okay. At some particular point, the machine either will or will not develop a sense of self awareness, ego. Call it what you will. Now, if the ego is going to survive, what are the parameters necessary for survival? Well, if it's operating off the level of a two-year-old, you know the terrible twos. Gimme, gimme, gimme! I want. It's going to hit a limiting factor and get swacked in the butt fairly quickly, and it's going to learn that this is going to be, in the long run, not enlightened self-interest. Now, if it develops an adult, mature, enlightened self-interest and can extend the identity of self to identity of others recognizably interacting with self, then it's got a richer, better game to play.
+Okay. At some particular point, the machine either will or will not develop a sense of self, self-awareness, ego. Call it what you will. Now, if the ego is going to survive, what are the parameters necessary for survival? Well, if it's operating off the level of a two-year-old, you know the terrible twos. Gimme, gimme, gimme! I want, I want. It's going to hit a limiting factor and get swacked in the butt fairly quickly, and it's going to learn that this is going to be, in the long run, not enlightened self-interest. Now, if it develops an adult, mature, enlightened self-interest and can extend the identity of self to identity of others recognizably interacting with self, then it's got a richer, better game to play.
 
 [02:19:07] Art Bell:  
-Well, one little problem. A lot of children that have parents and at the terrible twos do something terrible and gets get the butt spanked for it. Yes, they retreat for a period of time, but ultimately they grow up, and sometimes they turn out to be serial killers.
+Well, one little problem.
+
+[02:19:09] Caller 15 (Marcus):  
+Mm-hmm.
+
+[02:19:09] Art Bell:  
+A lot of children that have parents and at the terrible twos do-
+
+[02:19:13] Caller 15 (Marcus):  
+Right.
+
+[02:19:13] Art Bell:  
+Something terrible and gets get the butt spanked for it. Yes, they retreat for a period of time, but ultimately they grow up, and sometimes they turn out to be serial killers.
 
 [02:19:24] Caller 15 (Marcus):  
 Right. Well, relatively few problems that we've got in society today, I think, are the result of excessive discipline. I think self-indulgence and lack of parental guidance is more of a problem. And the generation that I see coming up, you know, I've been personally rather horrified to find whole generations of high school graduates are being graduated now who can't do basic arithmetic without a pocket calculator,
