@@ -1755,7 +1755,7 @@ Oh, that's a good long span. All right, this is a good hook. So what I'm going t
 Okay.
 
 [01:37:14] Art Bell:  
-All right. Good. I just I absolutely love doing that to people. It's a fault that you acquire the more and more you do radio. You learn to sort of keep people on the hook, as it were. Thank you, gentlemen. Stay right where you are. We'll be right back. Spy satellites. We have an expert. The CIA. We have an ex-employee. And then there's me. Lock ups, right? I wonder if this broadcast will make it to term. This is Coast to Coast AM.
+All right. Good. I just I absolutely love doing that to people. It's a fault that you acquire the more and more you do radio. You learn to sort of keep people on the hook, as it were. Thank you, gentlemen. Stay right where you are. We'll be right back. Spy satellites. We have an expert. The CIA. We have an ex-employee. And then there's me. Black ops, right? I wonder if this broadcast will make it to term. This is Coast to Coast AM.
 
 [01:39:28] Art Bell:  
 It is, and boy, what have we got for you this morning? Probably trouble. Ronald Regehr, who is an expert, designed spy satellites. Knows about them. Knows the pictures they can take and took. And we're going to ask about that in a moment. Derrel Sims, who's ex-CIA, and is an investigator in a ufology investigator. And we'll sort of merge all of these for you as time goes on. This is my first opportunity, though, to talk to an expert on spy satellites, and I love it. Back now to my guests Ronald Regehr and Derrel Sims, gentlemen. Welcome back. We were about to drop a number on them, and the question was, how many of these fast walkers, so-called, during those years that you specified, and you can tell us what they are again, did our satellites image?

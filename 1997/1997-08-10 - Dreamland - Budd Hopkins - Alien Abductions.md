@@ -416,7 +416,7 @@ And that was organized essentially by David Pritchard and John Mack. And David P
 You know, John. There's another one. They went after John Mack. Oh boy, did they go after John Mack?
 
 [00:48:58] Budd Hopkins:  
-Yeah. Well, there's a personal vendetta now. I think that's why I say it's getting more vicious. But at any rate, we're going to win. But the back to the issue of witnessed.
+Yeah. Well, there's a personal vendetta now. I think that's why I say it's getting more vicious. But at any rate, we're going to win. But the- back to the issue of Witnessed.
 
 [00:49:12] Art Bell:  
 Yes.
