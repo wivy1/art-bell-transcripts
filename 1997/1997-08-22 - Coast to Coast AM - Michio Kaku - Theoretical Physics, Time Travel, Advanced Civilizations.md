@@ -846,22 +846,22 @@ I am told that only a few years more would bring the ability, even in deep space
 NASA itself admits that Cassini is 130 pounds overweight. That's it, just 130 pounds overweight. My attitude, and that's 1% overweight. The whole thing is about 13,000 pounds. I would suggest we simply downsizes it, like the Mars rover. You know, the Mars rover has shown us the way: small, cheap, fast, and solar. Downsize Cassini. Remove 130 pounds of equipment. Remove even more. Cassini is a Cadillac of space missions. We can send a compact, two compacts in outer space, rather than a Cadillac in outer space that's based on plutonium, we could send for the same price two small compacts made out of with solar power, because we're talking about 800 watts, which is eight light bulbs worth, eight light bulbs worth of power. Solar could make up the difference, okay? And that's why I think we should have a safe exploration of outer space, like the rover. The rover has shown us the way, and I've gone through NASA's studies, and I simply don't believe that they understand how dangerous plutonium really is.
 
 [01:41:00] Art Bell:  
-Well, NASA, I believe, prior to the Challenger accident, estimated the possibility of a shuttle blowing up to be about one in 100,000. After Challenger, they were forced to reduce that to one in 25.
+Well, NASA, I believe, prior to the Challenger accident, estimated the possibility of a shuttle blowing up to be about 1 in 100,000. After Challenger, they were forced to reduce that to 1 in 25.
 
 [01:41:14] Michio Kaku:  
-That's right. In fact, 20/20 gave me a list of their calculations, and they had the probability of one in a million for a Challenger explosion.
+That's right. In fact, 20/20 gave me a list of their calculations, and they had the probability of 1 in 1 million for a Challenger explosion.
 
 [01:41:23] Art Bell:  
-One in a million.
+1 in 1 million.
 
 [01:41:24] Michio Kaku:  
-Yeah. Now everybody knows that a chain is no stronger than its weakest link, and the weak link is the booster rocket. And the Titan IV booster rocket has a failure rate of one in twenty. One in twenty is more the correct failure rate, not one in a million. That's some bureaucrat at NASA saying that space travel is like a Sunday picnic.
+Yeah. Now everybody knows that a chain is no stronger than its weakest link, and the weak link is the booster rocket. And the Titan IV booster rocket has a failure rate of 1 in 20. 1 in 20 is more the correct failure rate, not 1 in 1 million. That's some bureaucrat at NASA saying that space travel is like a Sunday picnic.
 
 [01:41:44] Art Bell:  
 Can we apply that to the Cassini launch? Those numbers?
 
 [01:41:48] Michio Kaku:  
-I think so. The Titan IV is going to be the booster rocket for the Cassini mission on October 6, and they're going to be a lot of people crossing their fingers and making sure they got a full tank of gasoline when that thing goes up over Cocoa Beach, because if that thing blows up, then it has a propensity to do so. One in twenty have blown up in the past. Then they're going to take their car and hit the interstates and get the hell out of there.
+I think so. The Titan IV is going to be the booster rocket for the Cassini mission on October 6, and they're going to be a lot of people crossing their fingers and making sure they got a full tank of gasoline when that thing goes up over Cocoa Beach, because if that thing blows up, then it has a propensity to do so. 1 in 20 have blown up in the past. Then they're going to take their car and hit the interstates and get the hell out of there.
 
 [01:42:54] Ross Mitchell (recording):  
 From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
@@ -1074,19 +1074,19 @@ Okay, we've had 23 plutonium-fired missions that NASA has sent into outer space,
 Are our politicians, the president, the vice president, those in power, properly informed of the dangers?
 
 [02:03:27] Michio Kaku:  
-I don't think so. They're just told that the accident risk is one in a million, one in a billion. However, you know, if these were one of my students and they came up to me with these ridiculous numbers, a one in a million, I'd flunk them. Does that mean that we fired a million space shots and only one has failed out of a million space shots? No, I mean Jimmy the Greek wouldn't even give you these odds.
+I don't think so. They're just told that the accident risk is 1 in 1 million, 1 in 1 billion. However, you know, if these were one of my students and they came up to me with these ridiculous numbers, a 1 in 1 million, I'd flunk them. Does that mean that we fired 1 million space shots and only 1 has failed out of 1 million space shots? No, I mean Jimmy the Greek wouldn't even give you these odds.
 
 [02:03:48] Art Bell:  
 No, he wouldn't.
 
 [02:03:49] Michio Kaku:  
-Jimmy the Greek would give you the odds of a booster rocket failure, which is one in twenty. One out of every twenty Titan IV rockets blow up on the launch pad. That's just the laws of physics, right? Not these imaginary one in a million. You know, Richard Feynman, who was a friend of mine, who won the Nobel Prize, he was on the Challenger investigation, and he reported to the United States Congress, and he was shocked at the fact that these bureaucrats don't understand physics. They don't understand the slightest things about statistics and accident records and physics. They're just optimists, eternal optimists, people. You know?
+Jimmy the Greek would give you the odds of a booster rocket failure, which is 1 in 20. 1 out of every 20 Titan IV rockets blow up on the launch pad. That's just the laws of physics, right? Not these imaginary 1 in 1 million. You know, Richard Feynman, who was a friend of mine, who won the Nobel Prize, he was on the Challenger investigation, and he reported to the United States Congress, and he was shocked at the fact that these bureaucrats don't understand physics. They don't understand the slightest things about statistics and accident records and physics. They're just optimists, eternal optimists, people. You know?
 
 [02:04:26] Art Bell:  
 Well, that's kind.
 
 [02:04:27] Michio Kaku:  
-And you know the fact that the Mir is falling apart shows us graphically that space travel is dangerous. It's always been dangerous. We've been lulled to sleep because of all these fantastic shuttle launches, thinking that it's like a Sunday picnic. It's not like a Sunday picnic at all. You know, these are largely military people who know they could die in the next shuttle mission, and you know, shuttle missions are the latest figures are one in seventy shuttle missions will in fact blow up, and the American people have to get used to the fact that one out of seventy shuttle missions will in fact probably blow up on national television, and when NASA puts a good face on it and an explosion takes place, people feel lied to. They feel betrayed by NASA, and I don't want that to happen. I love the space program, so I have to help to save NASA from itself.
+And you know the fact that the Mir is falling apart shows us graphically that space travel is dangerous. It's always been dangerous. We've been lulled to sleep because of all these fantastic shuttle launches, thinking that it's like a Sunday picnic. It's not like a Sunday picnic at all. You know, these are largely military people who know they could die in the next shuttle mission, and you know, shuttle missions are the latest figures are 1 in 70 shuttle missions will in fact blow up, and the American people have to get used to the fact that 1 out of 70 shuttle missions will in fact probably blow up on national television, and when NASA puts a good face on it and an explosion takes place, people feel lied to. They feel betrayed by NASA, and I don't want that to happen. I love the space program, so I have to help to save NASA from itself.
 
 [02:05:17] Art Bell:  
 All right, Wildcard line. You're on the air with Dr. Kaku. Hi.
