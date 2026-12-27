@@ -328,7 +328,13 @@ Volcanism. We have some things that just are new. I mean, we've had extremely de
 Yeah, you know about that.
 
 [00:50:03] Gordon-Michael Scallion:  
-Mammoth Lakes is active again, and as you recall, five point one predicted that Mammoth Lakes area would become a volcano.
+Mammoth Lakes is active again, and as you recall-
+
+[00:50:06] Art Bell:  
+Five point one.
+
+[00:50:07] Gordon-Michael Scallion:  
+Predicted that Mammoth Lakes area would become a volcano.
 
 [00:50:09] Art Bell:  
 Yep.

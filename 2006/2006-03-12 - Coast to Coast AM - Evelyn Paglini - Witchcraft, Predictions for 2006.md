@@ -2375,7 +2375,7 @@ Yes. Good morning, Art. Good morning, Miss Evelyn. Good morning. I was actually 
 As I had mentioned, there is going to be earthquakes not only in California but in the Midwest.
 
 [02:11:24] Art Bell:  
-Yeah, well, everybody thinks of the New Madrid Fault when you say the Midwest. Is do you know if it's specifically that, Evelyn?
+Yeah, well, everybody thinks of the New Madrid Fault when you say the Midwest. Is- do you know if it's specifically that, Evelyn?
 
 [02:11:30] Evelyn Paglini:  
 I don't know for sure, Art, but I did notice that I'm looking at like Missouri and I'm looking at parts of Illinois.
@@ -2384,7 +2384,7 @@ I don't know for sure, Art, but I did notice that I'm looking at like Missouri a
 New Madrid, Missouri. Yes.
 
 [02:11:41] Evelyn Paglini:  
-And I don't like what I'm seeing. And as far as tornadoes are concerned, I told you I am not only looking at the intensity of tornadoes, but I've got a category four and a category five. F four is an F five.
+And I don't like what I'm seeing. And as far as tornadoes is concerned, I told you I am not only looking at the intensity of tornadoes, but I've got a Category 4 and a Category 5. F4s and F5s.
 
 [02:11:58] Art Bell:  
 Oh, hurricanes. I mean tornadoes. Okay. All right. Well, I take that as a definite possible, sir.

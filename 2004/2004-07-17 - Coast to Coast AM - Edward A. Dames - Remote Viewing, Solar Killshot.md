@@ -1820,13 +1820,13 @@ So there could be what-hundreds of miles, thousands, hundreds of miles at least,
 You're going to see in certain areas, for instance, Tokyo, north and south of Tokyo, and in places like Three Mile Island, those kinds of things, where once cooling can't be, can no longer be obtained, and they can't shut the reactors down. They're gonna start leaking gas. Start.
 
 [02:27:51] Art Bell:  
-I guess after what kind of sphere it would depends I suppose on winds and a lot of things. But so-
+I guess I was after what kind of sphere it would- depends, I suppose, on winds and a lot of things. But-
 
 [02:27:57] Edward A. Dames:  
-I think the permutations are so great that we would as remote viewers we wouldn't even try to calculate, you know, any of the permutations. But what we can do and what we have been doing is looking at those safe zones, which might not necessarily be exodus points, but we know that there are certain safe zones, and they appear to be generally north of as we put down in the Killshot DVD, north of about fifty forty eight forty six degrees something like
+So I think the permutations are so great that we would as remote viewers we wouldn't even try to calculate, you know, any of the permutations. But what we can do and what we have been doing is looking at those safe zones, which might not necessarily be exodus points, but we know that there are certain safe zones, and they appear to be generally north of, as we put down in the Killshot DVD, north of about fifty- 48, 46 degrees, something like that.
 
 [02:28:30] Art Bell:  
-Very quickly, you're on the air with Major Ed Dames. Hello.
+Hmm. Very quickly, you're on the air with Major Ed Dames. Hello.
 
 [02:28:34] Caller 13:  
 Hi there.
@@ -1844,7 +1844,7 @@ Toronto. Okay.
 Okay. Main question is, you know, I understand that your guest is pretty accurate, but there was another remote viewer, I think by the name of Lyn Buchanan, that was on Coast to Coast some time ago, and he says there is no Planet X. And just with all due respect, I don't know, you know, who are we to believe? You know what I mean?
 
 [02:28:58] Art Bell:  
-That is a he. Now, I don't do I recall his saying that. I did you are you aware Ed that Lyn has said there's no Planet X?
+That is a- he- now, I don't recall. Do I recall his saying that? I- did- do you- are you aware, Ed, that Lyn has said there's no Planet X?
 
 [02:29:09] Edward A. Dames:  
 I'm not aware of that. No.
@@ -1853,7 +1853,7 @@ I'm not aware of that. No.
 I wasn't specifically aware of it. I don't exactly remember.
 
 [02:29:14] Edward A. Dames:  
-To believe is a personal choice.
+And who to believe is a personal choice.
 
 [02:29:17] Art Bell:  
 Well, yes, but the caller raises an awfully good point. Both of you hold on for a second. I mean, he really does raise a good point. If you have two remote viewers, both of good repute, as it were, but they're saying very different things about something so gigantic, well, that is conceivably a problem, isn't it? We'll ask and we'll explore when we get back from the high desert in the middle of the night. You're listening to Coast to Coast AM. I'm Art Bell.

@@ -1004,13 +1004,43 @@ I believe that it would, but that's just a personal prejudice based on seeing it
 Can you tell me how much energy you measured, and what you began the process with?
 
 [01:33:38] Charles Shults III:  
-Okay. Well, our input energy was typically from around a hundred millionths of a watt, or a hundred milliwatts, or so, to charge a cell up. So there was a total input of maybe a half a watt put into the cell to get the process started, and we got energy out from 5 to 15 watts in many cases, and it was all showing up as heat energy, and it was low-level heat. The thing got hot. That's all it did. But the point is that if we can trigger that thing on a larger scale, we might be able to run something useful like a thermal voltaic generator that goes in use now.
+Okay. Well, our input energy was typically from around a hundred millionths of a watt, or a hundred milliwatts, or so-
+
+[01:33:45] Art Bell:  
+Uh-huh.
+
+[01:33:45] Charles Shults III:  
+To charge a cell up. So there was a total input of maybe a half a watt put into the cell to get the process started.
+
+[01:33:52] Art Bell:  
+Right.
+
+[01:33:52] Charles Shults III:  
+And we got energy out from 5 to 15 watts in many cases, and it was all showing up as heat energy, and it was low-level heat. The thing got hot. That's all it did. But the point is that if we can trigger that thing on a larger scale, we might be able to run something useful like a thermal voltaic generator.
+
+[01:34:09] Art Bell:  
+So it is-
+
+[01:34:09] Charles Shults III:  
+They have those in use now.
 
 [01:34:10] Art Bell:  
-So it's your position then that this is a legitimate claim, even though you cited some other things.
+So it's your position then that this is a legitimate claim, even though-
+
+[01:34:17] Charles Shults III:  
+I do believe-
+
+[01:34:17] Art Bell:  
+Even though you cited some other things.
 
 [01:34:20] Charles Shults III:  
-That's correct. I do believe that there is a legitimate effect in cold fusion that some sort of a nuclear process is taking place, and yes, it's notoriously difficult to locate and duplicate, and I don't think the mechanisms are really fully understood at this point. But now you see that people are trying to look at it again because there are many unanswered questions, and if you think about it, the process of science is based on looking at something, formulating a theory, and then let's say let's do a test on it and then you collect your data and then you make an assessment of what you found, and we learn that way. We ask questions and we learn from them. And in any sort of thing where we're investigating something as important as the production of energy, if there's any slim chance of something producing power that we can use, then certainly we should pursue it. But you know, you've got the same problem in any field that you do. Well, you run into crackpots or charlatans or someone who's trying to make a quick buck, and it really gives a black eye to serious researchers who are trying to find out the facts.
+That's correct. I do believe that there is a legitimate effect in cold fusion that some sort of a nuclear process is taking place.
+
+[01:34:26] Art Bell:  
+Hmm.
+
+[01:34:26] Charles Shults III:  
+And yes, it's notoriously difficult to locate and duplicate, and I don't think the mechanisms are really fully understood at this point. But now you see that people are trying to look at it again because there are many unanswered questions, and if you think about it, the process of science is based on looking at something, formulating a theory, and then let's say let's do a test on it and then you collect your data and then you make an assessment of what you found, and we learn that way. We ask questions and we learn from them. And in any sort of thing where we're investigating something as important as the production of energy, if there's any slim chance of something producing power that we can use, then certainly we should pursue it. But you know, you've got the same problem in any field that you do. Well, you run into crackpots or charlatans or someone who's trying to make a quick buck, and it really gives a black eye to serious researchers who are trying to find out the facts.
 
 [01:35:19] Art Bell:  
 Well, it's just like your Mars stuff, really.
