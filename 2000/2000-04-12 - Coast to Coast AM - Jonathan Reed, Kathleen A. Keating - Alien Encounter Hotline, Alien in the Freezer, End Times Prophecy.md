@@ -2657,16 +2657,34 @@ They say that it was the darkest since Christ was crucified, and all kinds of th
 Yes, it was a very strange week, also.
 
 [02:34:49] Caller 16 (Gary):  
-It was. Our friend Putin was actually appointed prime minister that week, also, on August the 9th. Kathleen, do you see any special significance to that? What is your take on that?
+It was.
 
-[02:35:03] Kathleen Keating:  
-What? Yeah. Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
+[02:34:49] Art Bell:  
+Mm-hmm.
+
+[02:34:50] Caller 16 (Gary):  
+Our friend Putin was actually appointed prime minister that week, also,
+
+[02:34:55] Art Bell:  
+Mm-hmm.
+
+[02:34:56] Caller 16 (Gary):  
+On August the 9th. Kathleen, do you see any special significance to that? What is your take on that? What- Yeah.
+
+[02:35:05] Kathleen Keating:  
+Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
 
 [02:35:30] Art Bell:  
-All right, east of the Rockies, you're on the air with Kathleen Keating. Good morning.
+Mm-hmm. All right, east of the Rockies, you're on the air with Kathleen Keating. Good morning.
 
 [02:35:34] Caller 17:  
-Good morning, Art. Good morning, Kathleen. Good morning. Before I ask Kathleen or have a statement there, Art, I just want to say something to you. You know, sometimes things that are outside of you in terms of entertainment or media or whatever really end up feeling like part of your life and part of family. And I got to just say one thing: you're going to be missed, my friend.
+Good morning, Art. Good morning, Kathleen.
+
+[02:35:36] Kathleen Keating:  
+Good morning.
+
+[02:35:37] Caller 17:  
+Before I ask Kathleen or have a statement there, Art, I just want to say something to you. You know, sometimes things that are outside of you in terms of entertainment or media or whatever really end up feeling like part of your life and part of family. And I got to just say one thing: you're going to be missed, my friend.
 
 [02:35:54] Art Bell:  
 Thank you.

@@ -101,10 +101,10 @@ Yeah, actually, this is it's a great question you raise because this goes into a
 Bred to hate, though.
 
 [00:09:32] Michael Horn:  
-Bred to fight, for sure, and to have high level of aggression. But they did not destroy what they called the positive. I'm paraphrasing here. The positive evolutionary genetics that would ultimately allow these beings to attain, if they weren't annihilated, to attain spiritual development, to evolve, and to go into, indeed, you know, their own evolution. Now the problem here was that these ETs that brought them here, in many cases, represented themselves as the creators of all things, including the gods of the universe.
+Bred to fight, for sure, and to have high level of aggression. But they did not destroy what they called the positive. I'm paraphrasing here. The positive evolutionary genetics that would ultimately allow these beings to attain, if they weren't annihilated, to attain spiritual development, to evolve, and to go into, indeed, you know, their own evolution. Now the problem here was that these ETs that brought them here, in many cases, represented themselves as the creators of all things, including the gods of the universe. And they-
 
 [00:10:08] George Noory:  
-I don't know what's- I see. I don't know what's so amazing about Billy is that the prophetic revelations or the tremendous pictures and things that he has of these crafts. Does he ever have pictures of what the beings might look like?
+I don't know what's- I see. I don't know what's so amazing about Billy. Is it the prophetic revelations or the tremendous pictures and things that he has of these craft? Does he ever have pictures of what the beings might look like?
 
 [00:10:23] Michael Horn:  
 The closest you'll find in the book is with the faces cut off. There's a couple shots of a woman in a spacesuit holding the weapon, for a simple reason, they said, "Look, human beings have a propensity to deify and cultify beings, to create the ideas of saints and ascended masters and angels and gods where none such really exist, and so we don't want to perpetuate that. We don't want to start that all over again. So no, we'll give you some drawings of our faces, and those drawings are seen on the website of three of these ETs, and they would pass easily here on Earth. I guess you can't see the website from where you are, George, or you'd be able to see the.
@@ -257,16 +257,34 @@ I'll do my best, my friend. I thank you for having me on.
 Okay. Like to get Billy Meier on. He doesn't talk to anybody in the media. We'll try to get him on Coast to Coast. State for Will Hilliard, Rondey Bussinger, Anna Vilka, Lisa Lyon, DeLani Conrad, Howard Morton, Keith Rowland, the webmaster, Alan Corbeth, who puts it all together, and of course Art Bell, recuperating from that sore, sore back. I'm George Noory. Art may not be on for tomorrow. If not, we'll do open lines on Friday. I'm out there somewhere, deep in space, on Coast to Coast.
 
 [00:18:45] George Noory:  
-Michael Horn, like I said, has been researching the Billy Meier UFO contacts for more than 23 years, is now the authorized American representative for the new book on the Meier case. And Yet... They Fly! Though he has long been fascinated with the amazing photos, films, and other irreproducible physical evidence, Michael's main focus since 1988 has been on Meier's prophetically accurate scientific and world event-related information published from one to more than 25 years in advance of terrestrial discovery or occurrence. Michael recently came back from Switzerland with prophecies allegedly given to Meier in 1987 by the Pleiadians, protectors that pertain precisely to these times. They have just been translated from German into English, and Michael will be sharing them right now with us for the first time on Coast to Coast. Michael, welcome to the program. How are you, George?
+Michael Horn, like I said, has been researching the Billy Meier UFO contacts for more than 23 years, is now the authorized American representative for the new book on the Meier case. And Yet... They Fly! Though he has long been fascinated with the amazing photos, films, and other irreproducible physical evidence, Michael's main focus since 1988 has been on Meier's prophetically accurate scientific and world event-related information published from one to more than 25 years in advance of terrestrial discovery or occurrence. Michael recently came back from Switzerland with prophecies allegedly given to Meier in 1987 by the Pleiadians, protectors that pertain precisely to these times. They have just been translated from German into English, and Michael will be sharing them right now with us for the first time on Coast to Coast. Michael, welcome to the program. How are you?
 
 [00:19:47] Michael Horn:  
-Thank you very much. I'm fine. Thank you for having me on again.
+George, thank you very much. I'm fine.
+
+[00:19:48] George Noory:  
+Mm.
+
+[00:19:49] Michael Horn:  
+Thank you for having me on again.
 
 [00:19:50] George Noory:  
-My pleasure. Tell us, you know, a lot of regular Coast to Coast listeners know who Billy Meier is, but there are some people, and we get thousands of people every day now, brand new listeners as new affiliates begin to be added to the growing family of Coast to Coast stations. They're probably saying, "Who is Billy Meier?" So why don't you tell us that?
+My pleasure. Tell us, you know, a lot of regular Coast to Coast listeners know who Billy Meier is, but there are some people, and we get thousands of people every day now, brand new listeners as new affiliates begin to be added to the growing family of Coast to Coast stations. They're probably saying, "Who is Billy Meier?"
+
+[00:20:09] Michael Horn:  
+Sure.
+
+[00:20:09] George Noory:  
+So why don't you tell us that?
 
 [00:20:10] Michael Horn:  
-I'd like. I'm going to do that right now, if I may. There were a couple of folks that had really asked me to send regards to Art, and I promised I would. So let me absolutely. David Brin is a science fiction writer whom I've actually never met, but we've carried on correspondence. He's a he's been a guest in Art's show, and he's a healthy skeptic. And I told him I would send Art his regards, especially you know with Art's back being out. A couple of good wishes, and my friends Dyson and Vivian, and with the Disclosure Project in Australia, and I know my friend in Dirty Jersey wants to send regards too. So I wanted to cover that, and of course everybody at Steelmark and I know all the people that listen to Art regularly have sent their thoughts and good wishes to him.
+I'd like. I'm going to do that right now, if I may. There were a couple of folks that had really asked me to send regards to Art, and I promised I would. So let me do-
+
+[00:20:18] George Noory:  
+Absolutely.
+
+[00:20:19] Michael Horn:  
+David Brin is a science fiction writer whom I've actually never met, but we've carried on correspondence. He's a he's been a guest in Art's show, and he's a healthy skeptic. And I told him I would send Art his regards, especially you know with Art's back being out. A couple of good wishes, and my friends Dyson and Vivian, and with the Disclosure Project in Australia, and I know my friend in Dirty Jersey wants to send regards too. So I wanted to cover that, and of course everybody at Steelmark and I know all the people that listen to Art regularly have sent their thoughts and good wishes to him.
 
 [00:20:48] George Noory:  
 Very good. Well said, Michael. Well said.

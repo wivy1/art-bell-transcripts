@@ -2184,28 +2184,52 @@ No, I can't. But you're distorting.
 Huh?
 
 [02:31:24] Art Bell:  
-The greys have been tampering with you. None.
+The greys have been tampering with your-
 
-[02:31:27] Caller 3:  
-No, I had an encounter here, right?
+[02:31:26] Caller 3:  
+No, no. No, I had an encounter here, right?
 
 [02:31:29] Art Bell:  
-I want you to speak further away from the telephone so you don't distort so much. Yeah, that's better.
+I want you to speak further away from the telephone so you don't distort so much.
+
+[02:31:32] Caller 3:  
+Can you hear me good?
+
+[02:31:33] Art Bell:  
+Yeah, that's better.
 
 [02:31:34] Caller 3:  
-They go. They're in the fourth dimension. They go by the devil advocates, and they influence people with high pitches.
+They go. They're in the fourth dimension. They go by the devil advocates, and they influence people with high pitches, and they- in a negative way.
 
 [02:31:41] Art Bell:  
-Did you say the devil's advocates? So, in other words, they deal with lawyers.
+Did you say the devil's advocates? So, in other words, they deal with lawyers?
 
 [02:31:45] Caller 3:  
-No, no, the greys go by the devil advocates. I see. They also go by the Lord Jesus Christ and Almighty God.
+No, no, the greys-
+
+[02:31:47] Art Bell:  
+Oh, I see.
+
+[02:31:47] Caller 3:  
+Go by the devil advocates.
+
+[02:31:48] Art Bell:  
+I see.
+
+[02:31:49] Caller 3:  
+They also go by the Lord Jesus Christ and Almighty God.
 
 [02:31:51] Art Bell:  
-They do well. That makes me feel safer.
+They do? Well, that makes me feel safer.
 
 [02:31:54] Caller 3:  
-But anyway, what I'm trying to tell the people is, if you're ever in your house and you hear a high pitch, the greys in the fourth dimension they influence people. Through well, I don't want to get as a perverted. You know, they get there. But.
+But anyway, what I'm trying to tell the people is, if you're ever in your house and you hear a high pitch, the greys in the fourth dimension, they influence-
+
+[02:32:03] Art Bell:  
+Higher than that.
+
+[02:32:03] Caller 3:  
+People through the- well, I don't want to get- it's a perverted, you know, how they get there- but-
 
 [02:32:12] Art Bell:  
 But what? You're running out of steam here.
