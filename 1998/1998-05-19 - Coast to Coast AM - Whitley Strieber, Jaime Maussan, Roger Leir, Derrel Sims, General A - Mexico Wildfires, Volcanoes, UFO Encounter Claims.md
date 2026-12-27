@@ -621,13 +621,13 @@ Nuclear.
 Yeah, without question, and they were discharging nuclear waste and radioactivity in that part of the valley. There's a canyon that Dr. Leir mentioned, Bell Canyon, where the horses, the animals, the cats, and the dogs mysteriously died, and they're still dying because the radioactivity exhausts are located in that canyon and they're just afraid to tell the public because of the panic that would ensue or the difficulties that would ensue and they feel that the public really could not take it.
 
 [01:13:05] Roger Leir:  
-I'd like to just ask General to go back to one of the most important parts of the story. Was when the General, when the soldier came back from the communications trailer, he had made a statement about what he could tell him and what he couldn't tell him, and the time span that they would be there. Would you go ahead and tell them that, gentlemen?
+I'd like to just ask General to go back to one of the most important parts of the story. Was when the General, when the soldier came back from the communications trailer, he had made a statement about what he could tell him and what he couldn't tell him, and the time span that they would be there. Would you go ahead and tell them that, General?
 
 [01:13:34] General A:  
-I asked them what has happened here, what is going to happen, and give me the full details. And he said I'm not positioned to give you that information at this time. You would have to call Washington to get. He said to my own self, I don't really know myself. So he stopped at that point. What was the other point, Doctor Leir?
+I asked him what has happened here, what is going to happen, and give me the full details. And he said I'm not positioned to give you that information at this time. You would have to call Washington to get. He said to my own self, I don't really know myself. So he stopped at that point. What was the other point, Doctor Leir, that you mentioned?
 
 [01:13:58] Roger Leir:  
-He told me that he had said that they would be. They were on a clean up.
+He told me that he had said that they would be through- they were on a cleanup mission.
 
 [01:14:03] General A:  
 There's a cleanup mission to clean up that which had occurred, and they'll probably be out there within a day or two. And he said we're here on a special mission only, and we'll be gone. And the private guards or the private personnel security will return and take care of it thereafter.

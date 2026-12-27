@@ -1762,7 +1762,13 @@ I do.
 I'm confounded about that.
 
 [01:54:01] Art Bell:  
-I mean, this miracle baby. I- you know what I think it is? I think people are so blown by it that they don't know what to say, and I really do believe that's it. I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
+I mean, this miracle baby. I- you know what I think it is? I think people are so blown by it that they don't know what to say.
+
+[01:54:09] Caller 24:  
+They're afraid.
+
+[01:54:10] Art Bell:  
+And I really do believe that's it. I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
 
 [01:54:17] Caller 24:  
 I know. It's a miracle.
