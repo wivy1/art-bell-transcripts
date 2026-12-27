@@ -807,7 +807,7 @@ And what Columbia was STS-107. We've had two disasters in the shuttle program, o
 Mm hmm.
 
 [01:10:28] Tess Gerritsen:  
-So I mean, I guess you can say one out of fifty. Well, you know, take your chances; you get a great ride. But it's-I mean, that's pretty dangerous to me.
+So I mean, I guess you can say 1 out of 50. Well, you know, take your chances; you get a great ride. But it's-I mean, that's pretty dangerous to me.
 
 [01:10:36] Art Bell:  
 That is pretty dangerous. I guess they have to be insured, but I wonder if an insurance company probably would go, "No, thank you." Especially for somebody, you know, relatively young, which an astronaut would be-young, healthy,

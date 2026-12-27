@@ -473,7 +473,7 @@ And you're on a cell phone.
 Oh, it's terrible sounding?
 
 [00:36:25] Art Bell:  
-I would rate this one at no better than a five out of ten.
+I would rate this one at no better than a 5 out of 10.
 
 [00:36:30] Caller 7 (Jamie):  
 A little better now?

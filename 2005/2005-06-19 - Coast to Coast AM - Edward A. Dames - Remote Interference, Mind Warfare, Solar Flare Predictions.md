@@ -2203,7 +2203,7 @@ And I work with you know 40,000 different part numbers and so forth. That I'm a 
 Did you when you were in the course? Did you get to the point, caller, where you absolutely believed that what was being taught was as real as breathing?
 
 [02:08:38] Caller 15 (Tom):  
-Yes, I got a sense that the group could accomplish something, and in fact, it had something to do with you know large tidal wave type of action, and I'd say seven out of ten were pretty much on target, and I was 50% of the way there by the end of the first day.
+Yes, I got a sense that the group could accomplish something, and in fact, it had something to do with you know large tidal wave type of action, and I'd say 7 out of 10 were pretty much on target, and I was 50% of the way there by the end of the first day.
 
 [02:08:57] Art Bell:  
 That's quite remarkable.

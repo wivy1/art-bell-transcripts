@@ -353,7 +353,7 @@ Well, I think that's another way you could look at it. I mean, I'll tell you som
 No kidding.
 
 [00:56:43] Peter von Puttkamer:  
-And my hair on the back of my neck was standing up all the time when I was in there because, for one thing, it gets very dark in there. It's as soon as the sun sets, I don't know if you've been in the Eastern Woods, but it's like the Amazon. These cicadas or something-they start up. So you've got on a level of, you know, out of ten, a seven out of ten on the audio level. You're just-you've got this piercing, buzzing sound, just like eating your brain, you know, as you're trying to focus and trying to look for something.
+And my hair on the back of my neck was standing up all the time when I was in there because, for one thing, it gets very dark in there. It's as soon as the sun sets, I don't know if you've been in the Eastern Woods, but it's like the Amazon. These cicadas or something-they start up. So you've got on a level of, you know, out of 10, a 7 out of 10 on the audio level. You're just-you've got this piercing, buzzing sound, just like eating your brain, you know, as you're trying to focus and trying to look for something.
 
 [00:57:22] Art Bell:  
 I know the sound.

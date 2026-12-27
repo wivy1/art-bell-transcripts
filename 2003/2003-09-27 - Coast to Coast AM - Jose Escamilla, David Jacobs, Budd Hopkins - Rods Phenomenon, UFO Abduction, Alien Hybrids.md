@@ -1393,7 +1393,7 @@ That is exactly right.
 That's incredible!
 
 [02:28:09] David Jacobs:  
-I actually- I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which were sort of higher indicator but not quite. And then we refused to accept any people who had answered less than four or all five of the questions positively, and you could have answered eight out of the ten questions positively in that poll and not made it to the final statistics.
+I actually- I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which were sort of higher indicator but not quite. And then we refused to accept any people who had answered less than 4 or all 5 of the questions positively, and you could have answered 8 out of the 10 questions positively in that poll and not made it to the final statistics.
 
 [02:28:40] Art Bell:  
 Doctor, our time is up. Your book, *UFOs and Abductions: Challenging the Borders of Knowledge*, sounds like some book that somebody had to run right out and get if they want to know more about what we've been talking about. I thank you for being here.

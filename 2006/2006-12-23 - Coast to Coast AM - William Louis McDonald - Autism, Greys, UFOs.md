@@ -1042,7 +1042,7 @@ Well, caller, I really appreciate that. If any contact information, any way that
 I'm sure that's right. Yeah, I'm sure that's right.
 
 [02:34:13] William Louis McDonald:  
-Seven out of every ten fathers who have an autistic child say adios to the mom, and they'll pay money, but they just won't be involved in that child's daily life. Now, my wife and I have made a commitment that no matter what it costs us, like I could be making tons and tons and tons more money, traveling and investigating stuff for a number of clients, and instead I work locally. I do security work, I do detective work, and I do special assignments locally, so that I can pull a full, you know, four to eight hour shift every day, giving Laurie a break from Michael's care, and we literally have to live in shifts in order to, you know, keep the house running.
+7 out of every 10 fathers who have an autistic child say adios to the mom, and they'll pay money, but they just won't be involved in that child's daily life. Now, my wife and I have made a commitment that no matter what it costs us, like I could be making tons and tons and tons more money, traveling and investigating stuff for a number of clients, and instead I work locally. I do security work, I do detective work, and I do special assignments locally, so that I can pull a full, you know, four to eight hour shift every day, giving Laurie a break from Michael's care, and we literally have to live in shifts in order to, you know, keep the house running.
 
 [02:35:01] Art Bell:  
 Yeah, I don't know how you're doing it. I really don't.

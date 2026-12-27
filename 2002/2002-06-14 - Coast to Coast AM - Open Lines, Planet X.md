@@ -311,7 +311,7 @@ Planet X is coming in three months. Sorry, we'll have to keep your cats for four
 They quarantine the cats for six months, so I'm not going to leave them behind.
 
 [00:36:22] Art Bell:  
-All right, I appreciate it. I wouldn't leave my cats either. I don't blame her, but I don't think they'd be at their posts. Now there is another thing. You know, if essentially the end of the world is coming, and the Planet X scenario pretty much writes that out. I mean, yeah, sure, one out of ten might live. In what I don't know, but one out of ten, nine out of ten are gone. That's basically the end of the world as we know it, anyway, right? So, do you really think most police would stay policing? Most firemen would stay where they are? That most civil servants would stay where they are? The guys who quarantine cats at the Canadian border, you think they'd stay where they are? Probably not, or at least not many. First-time caller line, you're on the air. No, you're not. Wildcard line, you're on the air. Hello.
+All right, I appreciate it. I wouldn't leave my cats either. I don't blame her, but I don't think they'd be at their posts. Now there is another thing. You know, if essentially the end of the world is coming, and the Planet X scenario pretty much writes that out. I mean, yeah, sure, 1 out of 10 might live. In what I don't know, but 1 out of 10, 9 out of 10 are gone. That's basically the end of the world as we know it, anyway, right? So, do you really think most police would stay policing? Most firemen would stay where they are? That most civil servants would stay where they are? The guys who quarantine cats at the Canadian border, you think they'd stay where they are? Probably not, or at least not many. First-time caller line, you're on the air. No, you're not. Wildcard line, you're on the air. Hello.
 
 [00:37:14] Caller 5:  
 Art, good to talk to you.
@@ -515,7 +515,7 @@ Well, as a shadow of our former selves.
 Well, maybe not. Maybe not. Maybe not. Maybe not. I mean, it when if if Prometheus had gone somewhere out of fashion, it would the the limitations of of faith would come back and and Prometheus asked, "Did you perhaps go further than you have told us?" Prometheus said, "I caused mortals to cease foreseeing doom." Chorus, "What cure did you provide them with against that sickness?" Prometheus, "I placed in them blind hopes."
 
 [00:50:37] Art Bell:  
-Blind hopes. Well, a lot of people would need, and in fact, a lot of people have blind hopes, otherwise known as faith, sort of. Well, I mean, blind hopes. I guess it would be an absolute belief in something you can't prove, right? That would be faith, and a lot of people would turn to their faith and be comfortable with their faith about what was happening. And a lot wouldn't. I mean, that's what this is really all about tonight. What would you do if it was apparent that you know, in three months, kaboom, nine out of ten gone? That's what my guests say. That's what the guy who wrote this email that I read at the beginning of the program say. If that were really to occur, I'm very, very, very, very curious about how you would react personally, and what I would like is an honest response. You know, I know it's tempting, right, to call up here and say, "Well, I would immediately turn to God and I would pray every day of those three months." And to be honest, a lot of people would do that, but there's an awful lot that wouldn't too. East of the Rockies, you're on the air. Hello.
+Blind hopes. Well, a lot of people would need, and in fact, a lot of people have blind hopes, otherwise known as faith, sort of. Well, I mean, blind hopes. I guess it would be an absolute belief in something you can't prove, right? That would be faith, and a lot of people would turn to their faith and be comfortable with their faith about what was happening. And a lot wouldn't. I mean, that's what this is really all about tonight. What would you do if it was apparent that you know, in three months, kaboom, 9 out of 10 gone? That's what my guests say. That's what the guy who wrote this email that I read at the beginning of the program say. If that were really to occur, I'm very, very, very, very curious about how you would react personally, and what I would like is an honest response. You know, I know it's tempting, right, to call up here and say, "Well, I would immediately turn to God and I would pray every day of those three months." And to be honest, a lot of people would do that, but there's an awful lot that wouldn't too. East of the Rockies, you're on the air. Hello.
 
 [00:51:47] Caller 9 (Cheryl):  
 Hi, Art. This is Cheryl in Newell, Texas.
@@ -698,7 +698,7 @@ Yes.
 Is that what are we going to do if it does happen?
 
 [00:59:31] Art Bell:  
-We're going to die. I mean, nine out of ten of us, according to those who claim it, nine out of ten, right?
+We're going to die. I mean, 9 out of 10 of us, according to those who claim it, 9 out of 10, right?
 
 [00:59:38] Caller 11 (John):  
 And if it comes by, it's supposed to knock us off of our axis, so we won't know whether we need to wear Bermuda shorts. Yep. Or mukluks when you come up out of your hole.
@@ -2493,7 +2493,7 @@ Yeah.
 And just get rid of everything.
 
 [02:15:32] Art Bell:  
-Yeah. Well, I mean, some people believe that whether they believe the biblical one third, one third, one third, or they believe Planet X or whatever it is. Maybe it's metaphoric for Planet X, or Planet X is metaphoric for that who knows either way, a lot of people do believe as you do that nine out of ten gone. Hey, better world.
+Yeah. Well, I mean, some people believe that whether they believe the biblical one third, one third, one third, or they believe Planet X or whatever it is. Maybe it's metaphoric for Planet X, or Planet X is metaphoric for that who knows either way, a lot of people do believe as you do that 9 out of 10 gone. Hey, better world.
 
 [02:15:51] Caller 31:  
 I mean, I grew up as a Southern Baptist missionary kid, and I, after seeing my second UFO at the age of 11, I felt no connection to the religion whatsoever.
@@ -2547,7 +2547,7 @@ All right, sir. I appreciate the call.
 Take care.
 
 [02:17:20] Art Bell:  
-Yo, yo. See, there's some attitudes about all of this out there. This fellow just flat out told us it'd be better if nine out of ten are gone. Maybe ten out of ten. I didn't ask him that. East of the Rockies, you're on the air. Hello.
+Yo, yo. See, there's some attitudes about all of this out there. This fellow just flat out told us it'd be better if 9 out of 10 are gone. Maybe 10 out of 10. I didn't ask him that. East of the Rockies, you're on the air. Hello.
 
 [02:17:34] Caller 32 (Frank):  
 Hey, all right. This is Frank from Selinsgrove.
@@ -3102,7 +3102,7 @@ I'm doing all right, sir.
 All right. I talked to Alan some time ago, and hopefully he can hook up with you. But what I wanted to tell you is, I think we're only going to lose at most a quarter, and of the Earth's population,
 
 [02:42:26] Art Bell:  
-One in four. Even that would be, pretty serious.
+1 in 4. Even that would be, pretty serious.
 
 [02:42:31] Caller 40:  
 Yes, sir. What a pleasure to talk with you. I can't believe it. I've got a big story for you down the road. Now, other things in the Bible have to take place, which gives me hope that it's not going to be cataclysmic. And aren't they

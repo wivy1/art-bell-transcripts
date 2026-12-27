@@ -2762,7 +2762,7 @@ But I thought it was just me, and I just kind of turned and looked back at the p
 Oh, isn't that interesting?
 
 [02:35:13] Caller 26 (Kathleen):  
-And it also included two other people at the table that were, you know, sitting nearby. But it got at least eight out of the ten people.
+And it also included two other people at the table that were, you know, sitting nearby. But it got at least 8 out of the 10 people.
 
 [02:35:22] Art Bell:  
 Deja vu, as in we've all been here just like this before.
