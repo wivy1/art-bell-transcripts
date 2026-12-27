@@ -1033,13 +1033,22 @@ No, I think that surrounding you are people that are just monsters, and you're j
 I pity you.
 
 [01:16:13] Caller 18:  
-Oh yeah, you pity me, huh? I pity you.
+Oh yeah, you pity me, huh?
+
+[01:16:14] Art Bell:  
+I pity you.
 
 [01:16:15] Caller 18:  
 Yeah, well I'm sick of you.
 
 [01:16:16] Art Bell:  
-You're going up again, sir, and soon. What? You're going up again soon.
+You're going up again, sir, and soon.
+
+[01:16:19] Caller 18:  
+What?
+
+[01:16:19] Art Bell:  
+You're going up again soon.
 
 [01:16:21] Caller 18:  
 Going up where, huh?
@@ -1048,13 +1057,25 @@ Going up where, huh?
 You know where.
 
 [01:16:24] Caller 18:  
-Oh yeah. Needles, long, long needles. Oh yeah. you know what? What? I'm shaking.
+Oh yeah.
+
+[01:16:25] Art Bell:  
+Needles, long, long needles.
+
+[01:16:29] Caller 18:  
+Oh yeah. You know what?
+
+[01:16:32] Art Bell:  
+What?
+
+[01:16:32] Caller 18:  
+I'm shaking.
 
 [01:16:34] Art Bell:  
-Well,
+Well, that's good.
 
-[01:16:34] Caller 18:  
-That's good. Yeah.
+[01:16:35] Caller 18:  
+Yeah.
 
 [01:16:35] Art Bell:  
 Goodbye. Friendly call, huh? He was doing all right until he got to the machine part. Wildcard line, you're on the air. Hello.

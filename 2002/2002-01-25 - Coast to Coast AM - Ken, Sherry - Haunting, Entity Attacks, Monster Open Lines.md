@@ -1297,11 +1297,9 @@ So I go to jump out of bed, and something slams me back on the bed. And my I'm o
 Right,
 
 [01:12:31] Caller 1 (Doug):  
-Going up the center of his body. And he was wearing like a white cassock, I think it's called. I wore one when I was an altar boy. I go up. It gets to his chest, and my eye my eyes start going down to his right side because his arms were held out. So my eyes are going down his left arm, and right before I would have got to see his hand, it let me go, or I-I don't know what happened, but I ran. I end up jumping out of bed and
+Going up the center of his body. And he was wearing like a white cassock, I think it's called. I wore one when I was an altar boy. I go up. It gets to his chest, and my eye my eyes start going down to his right side because his arms were held out. So my eyes are going down his left arm, and right before I would have got to see his hand, it let me go, or I-I don't know what happened, but I ran. I end up jumping out of bed and running.
 
 [01:13:01] Art Bell:  
-Running.
-
 Logical reaction.
 
 [01:13:02] Caller 1 (Doug):  
@@ -1975,17 +1973,20 @@ Do you often tell people about this?
 [01:43:18] Caller 6 (Cat):  
 No.
 
-[01:43:20] Art Bell:  
-I appreciate you telling me. All righty. You have a good morning.
+[01:43:18] Art Bell:  
+Mm. I appreciate you telling me.
+
+[01:43:22] Caller 6 (Cat):  
+All righty.
+
+[01:43:23] Art Bell:  
+You have a good morning.
 
 [01:43:24] Caller 6 (Cat):  
 I shall.
 
-[01:43:28] Caller 6 (Cat):  
-Yeah, that
-
 [01:43:28] Art Bell:  
-Many women. don't know. He called them his flock. Psychic vampires. We have done a little bit of talk about psychic vampires in past. They're an interesting group, and they do appear to be real. West of the Rockies, you're on the air.
+Yeah, that many women. I don't know. He called them his flock. Psychic vampires. We have done a little bit of talk about psychic vampires in past. They're an interesting group, and they do appear to be real. West of the Rockies, you're on the air.
 
 [01:43:49] Caller 7 (Doug):  
 Hi, Art. My name's Doug. I live in Bozeman, Montana.

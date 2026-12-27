@@ -281,10 +281,10 @@ Yes, we're in very good shape. All the instruments, electronics are working well
 Well, we're all looking forward to that. A lot of people feel that NASA at its beginnings is not the NASA NASA of today. That in the beginning of the very beginnings of NASA, there was a lot more openness than there is today. For example, with regard to the photographs that come in, at one time they used to come in in real time. And now I refer to photography or imaging coming back from the shuttle or from our probes. And these days, we hear stories that there is a proprietary period of time. For example, with probes that are sent out, where scientists are able to view this and have the data all to themselves for some period of time, six months or whatever, before it's released to the public. Is that a change?
 
 [00:31:32] Don Savage:  
-Well, let me start with that, and then Ray can also talk about how that works on Hubble. But in fact, proprietary periods have been around for a long time. But specifically for the images, there is a difference. I guess in the last six or seven years, roughly, I don't know exactly how long. But in the past, most of the imaging instruments have been what we call facility instruments, which are they were provided by like the Jet Propulsion Laboratory or one of the other NASA centers. So they were not provided by a principal investigator, or we call them PI, which is a scientist from. instance, Arizona State or Stanford or other institutions that propose to put their instrument on a particular spacecraft because they want to study, you know, gamma rays or the magnetic field around Saturn, something like that. They would propose an instrument. They would build. They would fund that instrument out of the grants and put together a team and do all the work. So that's why you'd have a proprietary period. Okay,
+Well, let me start with that, and then Ray can also talk about how that works on Hubble. But in fact, proprietary periods have been around for a long time. But specifically for the images, there is a difference. I guess in the last six or seven years, roughly, I don't know exactly how long. But in the past, most of the imaging instruments have been what we call facility instruments, which are they were provided by like the Jet Propulsion Laboratory or one of the other NASA centers. So they were not provided by a principal investigator, or we call them PI, which is a scientist from, for instance, Arizona State or Stanford or other institutions that propose to put their instrument on a particular spacecraft because they want to study, you know, gamma rays or the magnetic field around Saturn, something like that. They would propose an instrument. They would build. They would fund that instrument out of the grants and put together a team and do all the work. So that's why you'd have a proprietary period.
 
 [00:32:45] Art Bell:  
-But that that still is when you're talking talking about grants. That's public money, yes.
+Okay, but that that still is when you're talking talking about grants. That's public money, yes.
 
 [00:32:50] Don Savage:  
 Yes, and the reason that they would have that proprietary period of, in some cases, six months to a year. I think a year is the longest I've ever heard, and we're trying to move away from that as much as we can. But it's still it's a very cost effective and fair way of doing science, in that it gives the scientists who have spent in some cases a decade or more of their career building this instrument, putting a science team together,
@@ -401,22 +401,43 @@ Right here, Art.
 Good, good, good. All right, let me repose the question to you, and that is regarding Hubble's resolution that Hubble can resolve roughly one pixel at the distance of Mars, or about 1.5 miles. Would that be about right?
 
 [00:55:57] Ray Villard:  
-No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was 60,000,000 miles away.
+No. Let me give you the numbers, Art.
+
+[00:55:59] Art Bell:  
+All right.
+
+[00:55:59] Ray Villard:  
+When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was 60,000,000 miles away.
+
+[00:56:08] Art Bell:  
+Right.
 
 [00:56:09] Ray Villard:  
-Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was 13 miles across.
+And we at that moment we took pictures, and we could resolve. Well, each pixel was 13 miles across.
 
 [00:56:15] Art Bell:  
 Thirteen?
 
 [00:56:16] Ray Villard:  
-Yeah. We released pictures just before opposition. We have a bunch of beautiful pictures. We're going to be putting out in a few weeks. And again, it's about
+Yeah.
+
+[00:56:17] Art Bell:  
+All right.
+
+[00:56:17] Ray Villard:  
+We released pictures just before opposition. We have a bunch of beautiful pictures we're going to be putting out in a few weeks. And again, it's about 13 miles per pixel.
 
 [00:56:28] Art Bell:  
-Thirteen miles per pixel. All right. Let me ask you both. It's been a long time since a man has walked on the moon. Why?
+All right. Let me ask you both. It's been a long time since a man has walked on the moon. Why?
 
 [00:56:39] Don Savage:  
-Well, that's a question that's I think bigger than both of us certainly. Yeah. Right. We it's definitely not something that that is in the area of space science, which is the area that we work in. But I can tell you that you know we in NASA we certainly are very, very enthusiastic about exploring space and want to get back out there and certainly look forward to getting the International Space Station up and running and hope that that could lead to exploration of the moon and Mars again and then open up a whole new era. But you know all of those things are yet to come, yet to be funded and you know the first step in any exploration is to get the International Space Station up there and getting the kind of research about what we need to know to exist and to live in space for long periods of time.
+Well, that's a question that's I think bigger than both of us certainly,
+
+[00:56:43] Ray Villard:  
+Yeah.
+
+[00:56:43] Don Savage:  
+Ray and I. We- it's definitely not something that that is in the area of space science, which is the area that we work in. But I can tell you that you know we in NASA we certainly are very, very enthusiastic about exploring space and want to get back out there and certainly look forward to getting the International Space Station up and running and hope that that could lead to exploration of the moon and Mars again and then open up a whole new era. But you know all of those things are yet to come, yet to be funded and you know the first step in any exploration is to get the International Space Station up there and getting the kind of research about what we need to know to exist and to live in space for long periods of time.
 
 [00:57:41] Art Bell:  
 All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that?
