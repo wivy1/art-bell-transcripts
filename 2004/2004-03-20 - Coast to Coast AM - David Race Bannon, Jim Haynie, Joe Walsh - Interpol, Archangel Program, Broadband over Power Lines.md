@@ -629,13 +629,19 @@ My God, I'm assuming that this material is sort of a collection of skeletal mate
 Exactly, and although I was with Interpol for many years, my inside information doesn't even come close to someone like Jacques, who is a commissioner with the organization and actually helped create the subdirectorate for which I worked all these years. He was something of a master spy, to use a melodramatic term.
 
 [01:12:22] Art Bell:  
-Doctor Bannon, would it do me any good at all to survey you on some of that material? Probably not, huh?
+Doctor Bannon, would it do me any good at all to survey you on some of that material?
+
+[01:12:28] David Race Bannon:  
+No.
+
+[01:12:29] Art Bell:  
+Probably not, huh?
 
 [01:12:30] David Race Bannon:  
-Oh well, I gave some of it to an intelligence agency here in the United States as a guarantee of my safety, and the rest of it, of course, is distributed among other intelligence officers as a guarantee of myself and my family.
+Oh well, I gave some of it to an intelligence agency here in the United States as a guarantee of my safety, and the rest of it, of course, is distributed among other intelligence officers as a guarantee of the safety of myself and my family.
 
 [01:12:47] Art Bell:  
-Holy smokes!
+Holy smokes! Well-
 
 [01:12:48] David Race Bannon:  
 However, there is some public information about Interpol that I think people might find shocking, and certainly I think they might be interested to know what the subdirectorate for which I worked was doing.

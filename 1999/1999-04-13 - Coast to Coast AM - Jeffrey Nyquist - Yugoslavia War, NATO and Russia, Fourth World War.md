@@ -1023,10 +1023,22 @@ No. Well, just- we-
 No, I think you're on the right track with the nature of the weapon, but I think it was our own. Jeff?
 
 [01:21:04] Jeffrey Nyquist:  
-Yeah, we were actually surprised a year or two ago when we found out that the Russians were right up there with us in the development of these weapons. And I think that there's been some exchanges, obviously, between the U.S. and America in technology, and you know, they want what we have, and we want what they are working on. So then we can peek at yours if you let us peek at ours.
+Yeah, we were actually surprised a year or two ago when we found out that the Russians were right up there with us in the development of these weapons. And I think that there's been some exchanges, obviously, between the U.S. and America in technology, and-
+
+[01:21:21] Art Bell:  
+Mm-hmm.
+
+[01:21:21] Jeffrey Nyquist:  
+You know, they want what we have, and we want what they are working on. So then we can peek at yours if you let us peek at ours.
+
+[01:21:28] Art Bell:  
+Hmm.
+
+[01:21:29] Jeffrey Nyquist:  
+You know?
 
 [01:21:30] Art Bell:  
-You know, do you have any idea, Jeffrey, how conventional weapons or explosives can be used, or the energy can be converted to create an electromagnetic pulse that of radiation? I haven't got that one worked out in my mind. I- obviously they can do it, but how?
+Do you have any idea, Jeffrey, how conventional weapons or explosives can be used, or the energy can be converted to create an electromagnetic pulse that would leave traces of radiation? I haven't got that one worked out in my mind. I- obviously they can do it, but how?
 
 [01:21:51] Jeffrey Nyquist:  
 I don't know either. I'm not a physicist, so I don't understand. You know I've had certain bombs explained to me, but that one has never been explained to me.

@@ -1562,7 +1562,13 @@ Well, Doctor McDonald, professor of philosophy at Sonoma State University, that'
 Are you familiar with anything regarding the creation of earthquakes?
 
 [01:49:19] Jim Berkland:  
-Well, yes. If you're talking about Tesla, yeah, and that's certainly a whole new topic. I believe that story about him devising a little in tune with a big building and it began to build up, so that the building might have collapsed, given enough time.
+Well, yes. If you're talking about Tesla.
+
+[01:49:22] Caller 5 (Howard):  
+Yeah.
+
+[01:49:22] Jim Berkland:  
+And that's certainly a whole new topic. I believe that story about him devising a little oscillator that got in tune with a big building and it began to build up, so that the building might have collapsed, given enough time.
 
 [01:49:37] Art Bell:  
 Jim, going back to the outage, I was on the air the night of that outage. Ah, and I'm telling you right now that outage took went from northern BC in Canada down across the western third of the U.S. and into Mexico, and they never adequately explained. They have, I have no idea.
