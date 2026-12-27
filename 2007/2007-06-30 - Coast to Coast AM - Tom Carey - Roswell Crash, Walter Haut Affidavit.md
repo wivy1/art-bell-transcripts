@@ -941,16 +941,22 @@ Yes. I can I just say something about to end at the story about the firemen.
 You certainly may.
 
 [01:41:36] Tom Carey:  
-The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of the former fire chief. Rue Chrisman was the fire chief. He had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker, which is basically a pickup with a large tank on the back filled with water.
+The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of the former fire chief. Rue Chrisman was the fire chief. He had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker,
+
+[01:42:15] Art Bell:  
+Would you-
+
+[01:42:15] Tom Carey:  
+Which is basically a pickup with a large tank on the back filled with water.
 
 [01:42:19] Art Bell:  
 Right,
 
 [01:42:20] Tom Carey:  
-And that's went out. That's what went out. Dan Dwyer was the driver, and his co pilot was a fellow named Lee Reeves. Dwyer was dead before we came calling, and Lee Reeves we've never found, and he's presumed to be dead. So a tanker truck went out. Just
+And that's went out. That's what went out. Dan Dwyer was the driver, and his co pilot was a fellow named Lee Reeves. Dwyer was dead before we came calling, and Lee Reeves we've never found, and he's presumed to be dead. So a tanker truck went out. Just to-
 
 [01:42:41] Art Bell:  
-To you've never found, and he is presumed to be dead.
+You've never found, and he is presumed to be dead.
 
 [01:42:45] Tom Carey:  
 Lee Reeves. Yes, I looked for it. You know, basically, what we have are our phone books, the internet phone book, and we have not been able to find a Lee Reeves that used to live in Roswell.
@@ -961,11 +967,23 @@ So, if he's still out there, if he's still alive, I'm sure you'd love to hear fr
 [01:43:06] Tom Carey:  
 I sure would.
 
-[01:43:09] Art Bell:  
-All right, so we have actually several three crash sites.
+[01:43:07] Art Bell:  
+Uh-huh. All right, so we have actually several- three crash sites?
 
 [01:43:13] Tom Carey:  
-Yes, total. Believe there. Well, one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that it blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
+Yes.
+
+[01:43:14] Art Bell:  
+Total?
+
+[01:43:14] Tom Carey:  
+We believe there- well, one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that-
+
+[01:43:24] Art Bell:  
+Right.
+
+[01:43:25] Tom Carey:  
+It blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
 
 [01:43:33] Art Bell:  
 Actually, I was going to additionally ask: Is there any possibility, or has it been suggested, Tom, that we may have shot it down?
@@ -983,7 +1001,13 @@ Early July, and we've seen some of that lightning and thunder, and it's scary.
 Oh, it is indeed. We have it. We get it here a little bit later, but oh yes, Roswell gets pounded by incredible lightning storms.
 
 [01:44:42] Tom Carey:  
-So it you know, speculating along those lines, yeah, you you know, makes as much sense as anything else. And of course, the radar is is again speculation, but no no I no thought that they were tracking it and opened up on it and shot it down. All right, that we don't buy that.
+So it you know, speculating along those lines, yeah, you you know, makes as much sense as anything else. And of course, the radar is is again speculation, but no no I no thought that they were tracking it and opened up on it and shot it down.
+
+[01:44:59] Art Bell:  
+All right.
+
+[01:44:59] Tom Carey:  
+That- we don't buy that.
 
 [01:45:01] Art Bell:  
 All right, you, I take it, are quite familiar, I hope, with Lieutenant Corso's Philip Corso's book and his testimony.
