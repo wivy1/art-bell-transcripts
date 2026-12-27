@@ -3711,7 +3711,7 @@ No, I understand. The resolution would not have been. What I really needed was a
 Any lens over 80 millimeters would have done better than a video.
 
 [03:23:20] Art Bell:  
-I hear you. All right, thank you. I know I understand what you're saying, but I've just got the standard lens on a 35-millimeter camera, and it's got a you know like an eight to one zoom or something. Totally useless for what I would have tried to have done yesterday. But I really still think, and you're right about the resolution, but I sure could have come a lot closer with that 8 millimeter if I'd only thought of that. West of the Rockies, you're on the air. Hi.
+I hear you. All right, thank you. I know I understand what you're saying, but I've just got the standard lens on a 35-millimeter camera, and it's got a you know like an 8 to 1 zoom or something. Totally useless for what I would have tried to have done yesterday. But I really still think, and you're right about the resolution, but I sure could have come a lot closer with that 8 millimeter if I'd only thought of that. West of the Rockies, you're on the air. Hi.
 
 [03:23:48] Caller 55 (Mike):  
 Oh well. Hi, how are you?
