@@ -718,7 +718,7 @@ Well, okay. You ever hear of the USS Liberty?
 Ah, yes, yes, I know know all about that. Yes,
 
 [00:41:32] Caller 7:  
-Thirty four of our servicemen were killed and one hundred and seventy one wounded.
+34 of our servicemen were killed and 171 wounded.
 
 [00:41:36] Art Bell:  
 All right, yeah, I recall.

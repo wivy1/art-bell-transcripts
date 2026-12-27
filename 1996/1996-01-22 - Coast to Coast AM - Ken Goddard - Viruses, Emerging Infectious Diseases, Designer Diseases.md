@@ -609,7 +609,7 @@ Yeah.
 Now, now it's a couple of million people. Same, same decision?
 
 [00:23:38] Ken Goddard:  
-It's a- it's a decision. Do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
+It's a- it's a decision. Do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you look at individual people, their individual faces? Do you look at the remaining what 250 million people in the United States?
 
 [00:23:59] Art Bell:  
 Well,

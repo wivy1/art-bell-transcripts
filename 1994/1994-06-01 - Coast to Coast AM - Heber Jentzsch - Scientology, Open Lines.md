@@ -260,7 +260,7 @@ I think that's insane. I think that the problem is that look at how many thousan
 Right? Right, but the main argument appears to be our jails are full. We now have just short of 1 million people in jail in America. About 60% of them are in there on drug-related offenses. America, Reverend, is falling apart.
 
 [00:31:08] Heber Jentzsch:  
-It's a very good point you bring up, Art. There are seven hundred and fifty thousand prisoners in America. By the way, the highest per capita of any place in the world. We put more people in prison than anyone else.
+It's a very good point you bring up, Art. There are 750,000 prisoners in America. By the way, the highest per capita of any place in the world. We put more people in prison than anyone else.
 
 [00:31:17] Art Bell:  
 Actually, the, actually, Reverend, the late figures are nine over nine hundred thousand. That's as of tonight.

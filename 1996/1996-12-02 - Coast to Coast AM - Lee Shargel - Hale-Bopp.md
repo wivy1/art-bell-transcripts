@@ -445,7 +445,7 @@ Companion or anomaly, whatever.
 Yeah, the Hale-Bopp. Yes, perhaps that anomaly is keeping Hale-Bopp from hurting Earth.
 
 [00:26:24] Art Bell:  
-Well, it's I believe not projected to hit Earth anyway. It's going to what? The closest approach, one hundred and twenty-three million miles, or something like that.
+Well, it's I believe not projected to hit Earth anyway. It's going to what? The closest approach, 123 million miles, or something like that.
 
 [00:26:32] Lee Shargel:  
 Right. In astronomical terms, it's close, but in actuality, it's going to be very far away. But not too far for a signal to reach up.

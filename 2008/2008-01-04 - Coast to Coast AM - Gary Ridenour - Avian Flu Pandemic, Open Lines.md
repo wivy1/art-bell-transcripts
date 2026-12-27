@@ -1406,7 +1406,7 @@ Right on the website. Yep.
 Okay. All right. We're going to take some. Well, one question before we do that, Doctor, I've got. Let's see, Steve in Clemson, South Carolina, wants to know what kind of warning we might expect before the flu actually is imminent. Where we are, I mean, a week to store up stuff. Will we have months, days, hours? What?
 
 [01:58:53] Gary C. Ridenour:  
-It will probably come out of we all. Everyone expects it to come out of somewhere in Asia, quite possibly Indonesia. And once we see it going human-human in Indonesia, and the word gets out that this virus has mutated and become human friendly. Then we can look for you know maybe at the max a couple weeks. Possibility a lot less because there could be somebody on an airplane right now flying from Indonesia with it. I mean it's just we travel so much. Seven hundred and fifty million people travel around the world per year. So we everybody's mobile. It's not like 1918. So the possibility is the time limit is very short.
+It will probably come out of we all. Everyone expects it to come out of somewhere in Asia, quite possibly Indonesia. And once we see it going human-human in Indonesia, and the word gets out that this virus has mutated and become human friendly. Then we can look for you know maybe at the max a couple weeks. Possibility a lot less because there could be somebody on an airplane right now flying from Indonesia with it. I mean it's just we travel so much. 750 million people travel around the world per year. So we everybody's mobile. It's not like 1918. So the possibility is the time limit is very short.
 
 [01:59:44] Art Bell:  
 So you might have a couple of weeks. You might have a couple of days.
