@@ -1589,7 +1589,25 @@ Okay. Well, epileptic girls, as I mentioned before, once they hit, once they nea
 All right. Well, he might watch for that. All right. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:09:10] Caller 12:  
-Hello. Hello. Hi. Hi. I just have. I was listening to your show last night, and I was trying to get through. I never got through. My question is, is that? Well, I just thought of another question while you were talking to that other gentleman. What about people with depression?
+Hello.
+
+[02:09:11] Art Bell:  
+Hello.
+
+[02:09:12] Caller 12:  
+Hi.
+
+[02:09:12] Art Bell:  
+Hi.
+
+[02:09:13] Caller 12:  
+I just have- I was listening to your show last night.
+
+[02:09:16] Art Bell:  
+Oh, yes.
+
+[02:09:16] Caller 12:  
+And I was trying to get through. I never got through. My question is, is that? Well, I just thought of another question while you were talking to that other gentleman. What about people with depression?
 
 [02:09:29] Art Bell:  
 Ah, people with depression, bipolar, that kind of thing.
@@ -1601,16 +1619,31 @@ Maybe not so much bipolar, but just like
 Fits of depression.
 
 [02:09:38] Caller 12:  
-Yeah, because I've had.
+Yeah, because I've had-
 
-[02:09:39] Edward A. Dames:  
-Can a calypso interrupt here and interject?
+[02:09:41] Edward A. Dames:  
+Can I-
+
+[02:09:41] Caller 12:  
+Things have happened to me.
+
+[02:09:42] Edward A. Dames:  
+Interrupt here and interject, Art?
+
+[02:09:43] Caller 12:  
+Sure.
 
 [02:09:44] Art Bell:  
 Yes.
 
 [02:09:44] Edward A. Dames:  
-Okay. Depression does not affect the remote viewer remote viewing session itself. Once you begin the process, your attention is pulled into the target. Your action, you're held in place by because of your training, and you don't have any time for depression. We're capacity constrained in terms of information processing. Our brains can only process so much information, and the resources that are demanded in terms of remote viewing don't allow any excess resources to be depressed while you're remote viewing, or to be sad or angry or anything else like that. You have to remember what you were sad or angry about at the end of 45 minutes because you were all of your attention was utilized to remote view.
+Okay. Depression does not affect the remote viewer- remote viewing session itself. Once you begin the process, your attention is pulled into the target. You're held in place by- because of your training,
+
+[02:09:59] Caller 12:  
+Mm-hmm.
+
+[02:09:59] Edward A. Dames:  
+And you don't have any time for depression. We're capacity constrained in terms of information processing. Our brains can only process so much information, and the resources that are demanded in terms of remote viewing don't allow any excess resources to be depressed while you're remote viewing, or to be sad or angry or anything else like that. You have to remember what you were sad or angry about at the end of 45 minutes because you were all of your attention was utilized to remote view.
 
 [02:10:30] Caller 12:  
 Well, what my question is is that somebody that's depressed-is there? What I'm asking is, is their mind more open to be psychic or to be to do what you're talking about, or?

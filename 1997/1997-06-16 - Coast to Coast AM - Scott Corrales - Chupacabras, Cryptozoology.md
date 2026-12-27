@@ -1337,10 +1337,16 @@ Well, you know, again, Scott, people used to you know scoff a lot at the sort of
 Hi.
 
 [01:55:43] Caller 11:  
-Hi. I'm so excited to get on. Hi, Scott. Hi. How are you doing? Hi. I'm researching and investigating the chupacabras. I moved to Puerto Rico in '95, and the chupacabras has been a part of my life. Not exactly personal, but you know, just being exposed to it. It's interesting that the indigenous people there had a myth of a bat-like creature that represented death, and it was called ibi. And also another thing geographically about the island is that it's just a great big catacomb. When I was there, I went to classes and I did some cave exploring. And there's just one place called Camuy, where there are 2,000 caves in the area, and only 200 have been explored. Right. And it's just a great big catacomb. Anything can be down there. And the fact that you mentioned that
+Hi. I'm so excited to get on. Hi, Scott. Hi. How are you doing? Hi. I'm researching and investigating the chupacabras. I moved to Puerto Rico in '95, and the chupacabras has been a part of my life. Not exactly personal, but you know, just being exposed to it. It's interesting that the indigenous people there had a myth of a bat-like creature that represented death, and it was called ibi. And also another thing geographically about the island is that it's just a great big catacomb. When I was there, I went to classes and I did some cave exploring. And there's just one place called Camuy, where there are 2,000 caves in the area, and only 200 have been explored.
 
-[01:56:33] Scott Corrales:  
-Actually, very few people know about the Camuy cave systems, but 40 kilometers long.
+[01:56:27] Scott Corrales:  
+Right.
+
+[01:56:27] Caller 11:  
+And it's just a great big catacomb. Anything can be down there. And the fact that it's indigenous-
+
+[01:56:32] Scott Corrales:  
+It's funny you mention that, actually. Very few people know about the Camuy cave systems, but 40 kilometers long.
 
 [01:56:37] Caller 11:  
 Yes, I swam through a couple of those myself, and I know that it could be anything out there. And I'm sure that these farmers are not killing off their goats. They're very expensive on the island. They wouldn't just be killing off their goats for no reason. Another thing is the UFO connection. There are Sebo's satellites sending out messages to aliens. You know, waiting for an answer. Maybe we got one. And there's also a experimentation place there, a military animal experimentation place, and a lot of the people feel that there might be a connection there, some kind of genetic. Some people, you know, have described it as a monkey, and but I don't think we have blood sucking monkeys that I know of. But you know, it's just, and the animals don't get rigor mortis after they're dead. They do not get rigor mortis. I mean, that's what I heard on the television over in Puerto Rico when I was there. And what's interesting is that you know I went there and I came back. I took a Greyhound bus from Florida back all through the southern part of the country up to, and I live near Oregon now. This thing is like following me or something. It's kind of funny. Yeah. My kids love the story. They, my son, has written a book about it, and it's great mythology to know. But it's also very, very old. In the '70s and in the 50s, there were stories of you know vampire creatures on the island, and it's part of the culture, really, a mythology. And it's really possible that these things could have come up from the center of the earth, with so many caves that have not been explored there, and the military thing and the alien thing. You know, there's the Arecibo.
@@ -1752,16 +1758,22 @@ And when I start to piece the whole thing together, and you know I'm not really 
 Well, the best way you could do that would be not to put it on them, but exactly, but to put it in them.
 
 [02:30:36] Caller 20:  
-Yes, put it in them. The chip would, you know, there's that one county I believe in some state where they were injecting animals with chips.
+Yes, put it in them. The chip would, you know, there's that one county I believe in some state where they were
+
+[02:30:43] Art Bell:  
+A transponder.
+
+[02:30:43] Caller 20:  
+Injecting animals with chips.
 
 [02:30:44] Art Bell:  
-Yeah, I don't no, they're doing it all over the place.
+Yeah, I- no, they're doing it all over the place.
 
 [02:30:46] Caller 20:  
-Exactly, and it was mandatory.
+Exactly, and it was mandatory in one county.
 
 [02:30:47] Art Bell:  
-And that requires an active scanner. What they could put in you is an active device that would, in effect, be like an airplane transponder.
+But that requires an active scanner. What they could put in you is an active device that would, in effect, be like an airplane transponder.
 
 [02:30:56] Caller 20:  
 Mm-hmm.

@@ -1517,7 +1517,13 @@ There's a photograph showing Armstrong and Aldrin saluting the flag.
 Yes.
 
 [01:33:25] Wayne Green:  
-And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be twenty six point twenty six point four degrees above the horizon. If you measure the shadow for Armstrong, the sun had to be at 36.9 degrees above the horizon, and the two shadows cross. Why isn't that weird?
+And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be 26.4 degrees above the horizon. If you measure the shadow for Armstrong, the sun had to be at 36.9 degrees above the horizon, and the two shadows cross.
+
+[01:34:04] Art Bell:  
+Hmm.
+
+[01:34:05] Wayne Green:  
+Boy, isn't that weird?
 
 [01:34:06] Art Bell:  
 Yes.
@@ -1781,13 +1787,25 @@ So they commissioned her,
 And so they cooked up this whole around the world flight so that she could take those pictures. And they had her plane changed so that they had more powerful engines on it,
 
 [01:41:08] Art Bell:  
-Bigger
+Wayne, hold-
 
 [01:41:09] Wayne Green:  
-Wing tanks,
+And bigger wing tanks,
 
-[01:41:09] Art Bell:  
-So that she could. Wayne, hold it right there. We've got to cut away. We'll be right back.
+[01:41:10] Art Bell:  
+Hold it.
+
+[01:41:10] Wayne Green:  
+So that she could-
+
+[01:41:10] Art Bell:  
+Wayne, hold it right there.
+
+[01:41:12] Wayne Green:  
+Yeah.
+
+[01:41:12] Art Bell:  
+We've got to cut away. We'll be right back.
 
 [01:41:43] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2078,40 +2096,64 @@ There's any pictures like that, they were probably taken somewhere in the, you k
 All right, then. If that's the case, what the hell are they doing with big glass structures out west?
 
 [01:50:53] Wayne Green:  
-Well, I just visited one down in Arizona.
+Well, I just visited one down in Arizona. Biosphere.
 
-[01:50:56] Art Bell:  
-Biosphere.
+[01:51:00] Art Bell:  
+Oh Lord! East of the Rockies, you're on the air with Wayne Green,
 
-[01:50:57] Art Bell:  
-Oh Lord! East of the Rockies, you're on the air with Wayne Green. Good evening, John. Who's in his own biosphere?
+[01:51:04] Caller 5:  
+Good evening, John.
+
+[01:51:04] Art Bell:  
+Who's in his own biosphere.
 
 [01:51:06] Caller 5:  
-Okay,
+Okay, Mr. Green, regarding the cold fusion
 
-[01:51:06] Art Bell:  
-Mr. Green.
+[01:51:10] Wayne Green:  
+Mm-hmm.
 
-[01:51:08] Caller 5:  
-Regarding the cold fusion you were talking about earlier in the show. Yes. If that were to be mass produced, I don't know if I'm saying that right, but you know, if it were introduced, manufactured,
+[01:51:10] Caller 5:  
+You were talking about earlier in the show?
+
+[01:51:12] Art Bell:  
+Yes.
+
+[01:51:12] Wayne Green:  
+Right.
+
+[01:51:12] Caller 5:  
+If that were to be mass produced, I don't know if I'm saying that right, but you know, if it were introduced-
 
 [01:51:19] Wayne Green:  
-Right?
+Manufactured, right?
 
 [01:51:19] Caller 5:  
-Right. Would that have any effect on Howard Stern and Bababooey? On
+Right. Would that have any effect on Howard Stern and Bababooey?
 
 [01:51:25] Wayne Green:  
-Who?
+On who?
 
 [01:51:25] Art Bell:  
-Oh, it's a Howard Stern thing. Hey, hey, listen, listen, listen! While you're on Howard Stern out there, you're calling from New York, right?
+Oh, it's a Howard Stern thing.
+
+[01:51:29] Caller 5:  
+Do you like Howard Stern?
+
+[01:51:29] Art Bell:  
+Hey, hey, listen, listen, listen! While you're on Howard Stern out there, you're calling from New York, right?
 
 [01:51:34] Caller 5:  
 Right.
 
 [01:51:35] Art Bell:  
-Yeah. Number one. Number one. Number one. Number one. Number one. Number one.
+Yeah. Number one.
+
+[01:51:36] Caller 5:  
+Number one, WHAM.
+
+[01:51:37] Art Bell:  
+Number one. Number one. Number one. Number one.
 
 [01:51:39] Caller 5:  
 Hey, Art, at least we're listening.
@@ -2119,7 +2161,7 @@ Hey, Art, at least we're listening.
 [01:51:41] Art Bell:  
 Yeah, that's good.
 
-[01:51:42] Caller 5:  
+[01:51:43] Wayne Green:  
 No, I used to live in New York.
 
 [01:51:46] Art Bell:  
@@ -2128,11 +2170,11 @@ Really?
 [01:51:46] Wayne Green:  
 I can talk the language.
 
-[01:51:48] Art Bell:  
-30 years.
+[01:51:50] Art Bell:  
+West of the-
 
-[01:51:49] Wayne Green:  
-Yeah, I lived in Brooklyn for 30 years.
+[01:51:50] Wayne Green:  
+Certainly. Yeah, I lived in Brooklyn for 30 years.
 
 [01:51:53] Art Bell:  
 Did you? Oh, that's right. You did, I guess, didn't you?
@@ -3844,7 +3886,13 @@ You backed down. She came after you with glassy eyes, staring into the distance,
 Pretty much.
 
 [02:50:34] Art Bell:  
-All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it. My does it work? Does anybody know? Can you can you cast a spell and get somebody? West of the Rockies, you're on the air. Hi. Hi. Hello.
+All right. Well, I don't know what to say about that. I don't believe it works. If it did, I would have tried it my- Does it work? Does anybody know? Can you cast a spell and get somebody? Hmm? West of the Rockies, you're on the air. Hi.
+
+[02:50:55] Caller 28 (Ian):  
+Hi.
+
+[02:50:56] Art Bell:  
+Hello?
 
 [02:50:56] Caller 28 (Ian):  
 Hello, Art.
@@ -3853,7 +3901,13 @@ Hello, Art.
 Yes.
 
 [02:50:57] Caller 28 (Ian):  
-Hey, listen. This is Ian. in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KABC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
+Hey, listen. This is Ian in Banning, California.
+
+[02:51:02] Art Bell:  
+Yes, Ian.
+
+[02:51:02] Caller 28 (Ian):  
+Two things. I can't get your. I want to get you on KVEG. The KABC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
 
 [02:51:12] Art Bell:  
 Sure. I believe you've got an FM station in the Palm Springs area.

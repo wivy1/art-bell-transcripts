@@ -1343,7 +1343,22 @@ Absolutely not. Absolutely not. For example, many of his pronouncements about hi
 All right, east of the Rockies, you're on the air with Craig O. Thompson. Hi.
 
 [02:13:21] Caller 18 (Keith):  
-Oh yes, hello, Art. Hi. Hi. It's Keith from Hamilton, Ontario. Yes. Hold your guest. I could be way off here, but I'm wondering if those contrails that ran rampant everywhere. Could the government or high ups have done some sort of inoculation worldwide, presenting us a sort of vaccine to fight any chemical warfare?
+Oh yes, hello, Art.
+
+[02:13:22] Art Bell:  
+Hi.
+
+[02:13:23] Craig O. Thompson:  
+Hi.
+
+[02:13:23] Caller 18 (Keith):  
+It's Keith from Hamilton, Ontario.
+
+[02:13:25] Art Bell:  
+Yes, Keith.
+
+[02:13:25] Caller 18 (Keith):  
+Hello to your guest. I could be way off here, but I'm wondering if those chemtrails that ran rampant everywhere. Could the government or high ups have done some sort of inoculation worldwide, presenting us a sort of vaccine to fight any chemical warfare?
 
 [02:13:41] Art Bell:  
 All right. Well, I don't know if Craig is even aware of the chemtrail controversy.
@@ -1697,7 +1712,13 @@ That's a good word.
 All right. West of the Rockies, you're on the air with Craig O. Thompson. Hi.
 
 [02:40:41] Caller 25:  
-Hello, Art. Hello. How are you?
+Hello, Art.
+
+[02:40:42] Art Bell:  
+Hello.
+
+[02:40:43] Caller 25:  
+How are you?
 
 [02:40:43] Art Bell:  
 Okay, sir. Go ahead.
@@ -1709,19 +1730,19 @@ Bismillah ir-Rahman ir-Rahim. You know, I'm a Sunni Orthodox Muslim, and I'm rea
 Oh.
 
 [02:40:53] Caller 25:  
-And I find a lot of the things that this guy is saying here tonight. And I'm also an American. I'm born here and bred here and was brought here 200 years ago on a ship. And you guys, oftentimes, I was looking at the president the other night. You win.
+And I find a lot of the things that this guy is saying here tonight. And I'm also an American. I'm born here and bred here and was brought here 200 years ago on a ship. And you guys, oftentimes, I was looking at the president the other night.
 
 [02:41:08] Art Bell:  
-Hold it. You were brought here 200 years ago on a ship.
+You- wait a minute. Hold it. You were brought here 200 years ago on a ship?
 
 [02:41:11] Caller 25:  
-I was brought. My parents were.
+I was brought- my parents were. My forefa-
 
-[02:41:12] Art Bell:  
-Your parents? Okay, I'll buy
+[02:41:13] Art Bell:  
+Your parents? Okay, I'll buy that.
 
 [02:41:15] Caller 25:  
-Okay, all right. 200 years ago, on a ship, you know. And you guys talk about hatred and how you're hated, and your lifestyle, you know. But you've been watching as so-called the leaders of the world. A lot of people every night I see mothers screaming on TV about their children and their husbands, dying in Palestine and all over the world. You know, we have a responsibility as a leader. But my point to the gentleman here tonight, and I won't delay your time by asking my question. You know, he's been telling us all night long. He's been running this thing about Osama bin Laden was like this. Osama bin Laden said this. Osama bin Laden. Where in the hell is he getting this stuff from? He doesn't know that.
+Okay, Art. 200 years ago, on a ship, you know. And you guys talk about hatred and how you're hated, and your lifestyle, you know. But you've been watching as so-called the leaders of the world. A lot of people every night I see mothers screaming on TV about their children and their husbands, dying in Palestine and all over the world. You know, we have a responsibility as a leader. But my point to the gentleman here tonight, and I won't delay your time by asking my question. You know, he's been telling us all night long. He's been running this thing about Osama bin Laden was like this. Osama bin Laden said this. Osama bin Laden. Where in the hell is he getting this stuff from? He doesn't know that.
 
 [02:41:58] Craig O. Thompson:  
 Right off the internet.

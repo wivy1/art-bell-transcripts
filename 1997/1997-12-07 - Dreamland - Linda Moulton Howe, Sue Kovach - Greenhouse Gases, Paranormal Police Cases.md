@@ -998,10 +998,16 @@ All right. Oh, you have.
 Yes.
 
 [01:15:24] Art Bell:  
-All right. Wildcard line, you're on the air with Sue Kovach. Hi. Hello. Hello. Yes, sir, you're on the air. Where are you?
+All right. Wildcard line, you're on the air with Sue Kovach. Hi. Hello?
+
+[01:15:30] Caller 3:  
+Hello?
+
+[01:15:31] Art Bell:  
+Yes, sir, you're on the air. Where are you?
 
 [01:15:33] Caller 3:  
-Ah, yes, sir. Well, I'm in Aberdeen, Washington.
+Ah, yes, Art. Well, I'm in Aberdeen, Washington.
 
 [01:15:35] Art Bell:  
 Okay.

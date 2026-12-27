@@ -1340,19 +1340,37 @@ I weigh 195.
 195 pounds. When you had all your gear on, both engines, the DieHard battery, the oil, the whole ball of wax here, how much would you weigh?
 
 [01:06:25] James Cox:  
-Well, actually, this system here actually built this system full up, and it weighed about forty-two two pounds. So it's I decided it was too heavy. I'm working on a second model, which I just actually tested here about a couple days ago. You did. It weighs 25 pounds.
+Well, actually, this system here actually built this system full up, and it weighed about 42 pounds. So it's- I decided it was too heavy. I'm working on a second model, which I just actually tested here about a couple days ago.
+
+[01:06:42] Art Bell:  
+You did?
+
+[01:06:43] James Cox:  
+It weighs 25 pounds.
 
 [01:06:44] Art Bell:  
 Oh, really?
 
 [01:06:45] James Cox:  
-Yeah. That's 25 pounds. It's one engine though. It's one engine.
+Yeah. Yeah.
+
+[01:06:46] Art Bell:  
+That's 25 pounds? That's not-
+
+[01:06:47] James Cox:  
+It's just one engine though. It's one engine, and-
 
 [01:06:48] Art Bell:  
 Oh, I see.
 
 [01:06:49] James Cox:  
-So you don't have the redundancy. But hopefully that engine has a lot of reliability.
+So you don't have the redundancy.
+
+[01:06:51] Art Bell:  
+Yeah.
+
+[01:06:51] James Cox:  
+But hopefully that engine has a lot of reliability.
 
 [01:06:54] Art Bell:  
 Would you be willing, if it came to it, to take a flight with one engine? You know, after you'd done some tethered stuff.
@@ -1765,8 +1783,20 @@ But you're not. You're leaving the atmosphere. You're, but the gravity's still t
 [01:29:21] Art Bell:  
 The gravity is still there.
 
+[01:29:22] James Cox:  
+Yeah.
+
+[01:29:23] Art Bell:  
+At least-
+
 [01:29:23] James Cox:  
-A little bit weaker, but not that much weaker. Well, as you go further from the center of the Earth, it falls off as r squared.
+A little bit weaker, but not that much weaker.
+
+[01:29:27] Art Bell:  
+Well-
+
+[01:29:28] James Cox:  
+As you go further from the center of the Earth, it falls off as r squared.
 
 [01:29:33] Art Bell:  
 Well, suppose you get out to the point where you do begin to actually lose the magnetic influence of the Earth as a strong factor. In other words, somewhere between here and I don't know.
@@ -2990,22 +3020,37 @@ I think any time you break symmetry, asymmetric electric fields, which is the Bi
 Gee, if you could get it light enough, you could make one hell of a frisbee, couldn't you?
 
 [02:25:34] James Cox:  
-That's right. Of course, the magnets now are generally very heavy, and one of the things that's limited the use of magnetic fields in propulsion is the weight of the magnets.
+That's right. Of course, the magnets now are generally very heavy, and one of the things that's limited the use of magnetic fields in propulsion is the-
+
+[02:25:43] Art Bell:  
+The weight.
+
+[02:25:43] James Cox:  
+Weight of the magnets.
 
 [02:25:44] Art Bell:  
-Uh huh. The weight of the magnet, of course. All right. East of the Rockies, you're on the air with James Cox. Good morning. Hello. Yes. Hello.
+Uh huh. The weight of the magnet, of course. All right. East of the Rockies, you're on the air with James Cox. Good morning. Hello?
+
+[02:25:51] Caller 7 (Chase):  
+Hello?
+
+[02:25:52] Art Bell:  
+Yes, hello.
 
 [02:25:53] Caller 7 (Chase):  
 Oh my gosh.
 
 [02:25:56] Art Bell:  
-Oh my gosh.
-
-[02:25:57] James Cox:  
-Yep.
+Oh my gosh. Yep. Here you are.
 
 [02:25:59] Caller 7 (Chase):  
-My name's Chase. Okay. I'm 11 years old.
+My name's Chase.
+
+[02:25:59] Art Bell:  
+Okay.
+
+[02:26:00] Caller 7 (Chase):  
+I'm 11 years old.
 
 [02:26:00] Art Bell:  
 Okay. 11.

@@ -634,10 +634,16 @@ Would you? Would you? You. What you do? If you go to a Trump rally and you're go
 Yeah. All right.
 
 [00:55:57] Art Bell:  
-Thank you for the call and take care. And you are on the air wherever you are. Hello. Hello. What? Yes. Hello. Yes, hello.
+Thank you for the call and take care. And you are on the air wherever you are. Hello. Hello? Huh? What? Yes?
 
-[00:56:14] Caller 9:  
-Oh, is it me?
+[00:56:12] Caller 9:  
+Hello?
+
+[00:56:12] Art Bell:  
+Yes, hello.
+
+[00:56:13] Caller 9:  
+Thank you. Oh, is it me?
 
 [00:56:16] Art Bell:  
 Only you know that for sure, but it sounds like it might be you.

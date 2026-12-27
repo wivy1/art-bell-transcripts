@@ -2671,8 +2671,23 @@ The term. I see.
 [03:28:16] Dale Graff:  
 Yeah, there's a generic connection, but Jung didn't start that one off.
 
-[03:28:20] Art Bell:  
-Okay. Well, thank you. All right. Thank you very much for the call, and take care. On the first-time caller line, you're on the air with Dale Graff and Art Bell. Hi. Hi. Where are you?
+[03:28:21] Caller 23 (Brad):  
+Okay. Well, thank you.
+
+[03:28:22] Art Bell:  
+All right.
+
+[03:28:22] Caller 23 (Brad):  
+Thank you, Art.
+
+[03:28:22] Art Bell:  
+Thank you very much for the call, and take care. On the first-time caller line, you're on the air with Dale Graff and Art Bell. Hi.
+
+[03:28:29] Caller 24:  
+Hi.
+
+[03:28:29] Art Bell:  
+Where are you?
 
 [03:28:30] Caller 24:  
 Ontario, Canada.
