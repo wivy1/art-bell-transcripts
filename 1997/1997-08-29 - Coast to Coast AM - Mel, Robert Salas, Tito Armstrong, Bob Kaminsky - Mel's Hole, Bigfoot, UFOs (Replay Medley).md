@@ -386,19 +386,25 @@ Oh well, I was calling about something else.
 All right. Well, thank you. First-time caller line. You're on the air with Mel. Hello.
 
 [00:16:40] Caller 2:  
-Mel.
+Mel?
 
 [00:16:40] Art Bell:  
 Yes, Mel.
 
 [00:16:41] Caller 2:  
-Oh oh, Mel. I wanted to talk to Art. I'm on the wrong line.
+Oh, oh, Mel, Mel, Mel. I wanted to talk to Art.
+
+[00:16:45] Art Bell:  
+Uh, this-
+
+[00:16:45] Caller 2:  
+I'm on the wrong line.
 
 [00:16:45] Art Bell:  
 Yeah, you are.
 
 [00:16:47] Caller 2:  
-I'm sorry. That's the 222 line.
+I'm sorry. That's the 222 line?
 
 [00:16:50] Art Bell:  
 1222 is first-time caller line.
@@ -407,13 +413,13 @@ I'm sorry. That's the 222 line.
 That's what I thought I was calling.
 
 [00:16:55] Art Bell:  
-Well, that's what you got. But I'm I mean, we're talking with Mel right now. I'm trying to. He's a guy with the hole in East Eastern Washington.
+Well, that's what you got. But I'm- I mean, we're talking with Mel right now. I'm trying to- he's a guy with the hole in Eastern Washington.
 
 [00:17:01] Caller 2:  
 Okay. Okay. I just have something for Art.
 
 [00:17:03] Art Bell:  
-All right. Well, call me back when we're in open lines. Wildcard line. You're on the air with Mel. Hello.
+All right. Well, call me back when we're into open lines. Wildcard line. You're on the air with Mel. Hello.
 
 [00:17:08] Caller 3 (Dave):  
 Hi, Art. This is Dave in Milwaukee.
@@ -422,7 +428,7 @@ Hi, Art. This is Dave in Milwaukee.
 Hi, Dave.
 
 [00:17:10] Caller 3 (Dave):  
-Yeah, I was listening to this. Very interesting.
+Hey, uh, I was listening to this. Very interesting.
 
 [00:17:12] Art Bell:  
 Yeah, it is.

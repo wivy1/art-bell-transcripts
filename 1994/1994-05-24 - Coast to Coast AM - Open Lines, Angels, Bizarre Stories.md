@@ -2199,13 +2199,19 @@ Yes.
 Art, I'm in Denver, Colorado, and I'm a big fan of yours and listen every week.
 
 [02:02:58] Art Bell:  
-Listen, sir, I've got to ask a favor. I picked this up when I had business to do. Can I put you on hold and come back to you?
+Listen, sir, I've got to ask a favor.
+
+[02:03:00] Caller 26:  
+Sure.
+
+[02:03:00] Art Bell:  
+I picked this up when I had business to do. Can I put you on hold and come back to you?
 
 [02:03:04] Caller 26:  
 Of course.
 
 [02:03:04] Art Bell:  
-All right, in Denver, stand by, and we'll come back to you. We'll come back to you all. The man I've got holding, though I don't do this frequently, I'm in Denver. I'm going to continue to have you hold. It would not be fair to pick you up now, So you will be the first customer after the news at the top of the hour, which I might add is coming up immediately. So lots and lots to talk about this morning. Angels, police searches, new diseases, trouble in Haiti, and you can tell that one's escalating towards some sort of a crisis, and I think very soon now, so we're going to blockade the Dominican Republic, choke them off too. Great idea.
+All right, in Denver, stand by, and we'll come back to you. We'll come back to you all. The man I've got holding, though I don't do this frequently, I'm- In Denver, I'm going to continue to have you hold. It would not be fair to pick you up now, so you will be the first customer after the news at the top of the hour, which I might add is coming up immediately. So lots and lots to talk about this morning. Angels, police searches, new diseases, trouble in Haiti, and you can tell that one's escalating towards some sort of a crisis, and I think very soon now, so we're going to blockade the Dominican Republic, choke them off too. Great idea.
 
 [02:04:19] Art Bell:  
 Good morning. Don't forget this Friday night, Saturday morning. Friday night, actually, at 11 o'clock Pacific time. We'll have Preston Nichols here, Preston Nichols of the Montauk Project or the Philadelphia Experiment Part Two. You're not going to want to miss that. 11 o'clock. Your radio station doesn't yet carry the program at eleven. You might make a polite, discreet inquiry and see if they're going to be able to do so.
@@ -2219,13 +2225,19 @@ Good morning again, and thank you for holding on, Art.
 Yes, sir.
 
 [02:05:11] Caller 26:  
-All right, your sister station here, KNUS in the Denver area. Larry Nichols makes a lot of appearances here. I don't know whether you're aware of that on one of the talk show talk shows here. And I did a little unofficial baiting for you last week when Larry appeared.
+All right, your sister station here, KNUS in the Denver area. Larry Nichols makes a lot of appearances here. I don't know whether you're aware of that on one of the talk shows here. And I did a little unofficial baiting for you last week when Larry appeared.
 
 [02:05:29] Art Bell:  
 Did you?
 
 [02:05:30] Caller 26:  
-I called up and I said, Larry, I don't know whether you're aware of it, but there's a nationwide talk show, the Art Bell show, out of Las Vegas. Yes. And Mr. Bell has mentioned several times that your reps have contacted him and said that you know, very much like an appearance that Larry would appear on the Art Bell show.
+I called up and I said, Larry, I don't know whether you're aware of it, but there's a nationwide talk show, the Art Bell show, out of Las Vegas.
+
+[02:05:43] Art Bell:  
+Yes.
+
+[02:05:43] Caller 26:  
+And Mr. Bell has mentioned several times that your reps have contacted him and said that you know, very much like an appearance that Larry would appear on the Art Bell show.
 
 [02:05:57] Art Bell:  
 Yes.
@@ -2237,7 +2249,13 @@ And then along about that time, Art Bell mentions, "But you understand that if M
 Yes.
 
 [02:06:08] Caller 26:  
-And Larry appeared genuinely a bit perplexed by this. He said-
+And Larry appeared genuinely a bit perplexed by this.
+
+[02:06:14] Art Bell:  
+Mm.
+
+[02:06:14] Caller 26:  
+He said-
 
 [02:06:15] Art Bell:  
 Well, you know, it's getting to the point where he's been perplexed about this almost too many times because I've had other people call who have done exactly what you've done. I don't understand why he continues to be perplexed.
