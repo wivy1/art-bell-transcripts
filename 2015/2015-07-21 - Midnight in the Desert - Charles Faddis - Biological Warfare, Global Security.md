@@ -1280,7 +1280,19 @@ I'm going to ask three easy ones. Okay. What's your position? Pro life, pro choi
 Ooh, good call. Good call. I love it. Three quick ones too. All right. So, life.
 
 [02:22:19] Charles Faddis:  
-You know, here's my stance. I reject these labels. I am not. I don't support trying to roll back Roe v. Wade. I don't think outlawing abortion wholesale in the United States is the answer. I do think we perform way too many abortions in this country, particularly amongst minority women. Got it. Ridiculous numbers.
+You know, here's my stance. I reject these labels. I am not. I don't support trying to roll back Roe v. Wade. I don't think outlawing abortion wholesale in the United States is the answer. I do think we perform way too many abortions in this country,
+
+[02:22:45] Art Bell:  
+Guns?
+
+[02:22:45] Charles Faddis:  
+Particularly amongst minority women.
+
+[02:22:47] Art Bell:  
+All right. Got it.
+
+[02:22:47] Charles Faddis:  
+Ridiculous numbers.
 
 [02:22:48] Art Bell:  
 Right. Got it. Guns.

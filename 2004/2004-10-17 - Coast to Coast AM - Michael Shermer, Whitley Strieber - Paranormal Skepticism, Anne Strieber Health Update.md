@@ -923,22 +923,58 @@ Really?
 Yeah.
 
 [01:08:43] Art Bell:  
-Well, some of them I will grant you can be very interpretive, but a few times I've heard ones there's nothing interpretive about them at all. I mean, they're exceptionally clear. And.
+Well, some of them I will grant you can be very interpretive, but a few times I've heard ones there's nothing interpretive about them at all. I mean, they're exceptionally clear.
+
+[01:08:53] Michael Shermer:  
+Mm-hmm.
+
+[01:08:53] Art Bell:  
+And.
 
 [01:08:54] Michael Shermer:  
-But this is a little bit like the play the Beatles albums backwards and looking for the spooky words. You're going to get that where some where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human. We faces are important for us.
+But this is a little bit like the play the Beatles albums backwards and looking for the spooky words.
+
+[01:09:00] Art Bell:  
+Uh-huh.
+
+[01:09:01] Michael Shermer:  
+You're going to get that where some where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human.
+
+[01:09:11] Art Bell:  
+Mm-hmm. Yep.
+
+[01:09:11] Michael Shermer:  
+We faces are important for us.
 
 [01:09:13] Art Bell:  
-Our brain wants to see something we relate to, right? Uh huh. So sure, there's some of that, and then would you then also attribute that to all of these millions of UFO sightings? You know, just millions.
+Our brain wants to see something we relate to.
+
+[01:09:15] Michael Shermer:  
+Right.
+
+[01:09:16] Art Bell:  
+Uh huh. So sure, there's some of that, and then would you then also attribute that to all of these millions of UFO sightings? You know, just millions.
 
 [01:09:26] Michael Shermer:  
 First of all, there aren't millions.
 
 [01:09:27] Art Bell:  
-Well, there are
+Well, there are actually.
 
 [01:09:28] Michael Shermer:  
-Actually. And second of all, different sightings have different explanations. There's not one universal explanation for all UFO sightings, and most serious ufologists will admit that a good 90% or so of the sightings are explainable.
+And second of all, different sightings have different explanations. There's not one universal explanation for all UFO sightings, and
+
+[01:09:36] Art Bell:  
+Mm-hmm.
+
+[01:09:37] Michael Shermer:  
+Most serious ufologists will admit that a good 90% or so of the-
+
+[01:09:41] Art Bell:  
+Right.
+
+[01:09:41] Michael Shermer:  
+Sightings are explainable.
 
 [01:09:42] Art Bell:  
 Sure.
@@ -953,13 +989,19 @@ Granted.
 So for me, it's perfectly okay to just say I don't know. We don't know. We don't have a good explanation for it. Let's just leave it at that.
 
 [01:09:57] Art Bell:  
-But see, that's not perfectly okay to say that. It's perfectly okay to say there's 10% we cannot explain. But wouldn't that justify a serious scientific investigation of that? Was a yes?
+But see, that's not perfectly okay to say that. It's perfectly okay to say there's 10% we cannot explain. But wouldn't that justify a serious scientific investigation of-
+
+[01:10:08] Michael Shermer:  
+Sure.
+
+[01:10:09] Art Bell:  
+That was a yes?
 
 [01:10:09] Michael Shermer:  
-Yeah.
+Yeah. Sure.
 
 [01:10:10] Art Bell:  
-Sure. Okay. Good.
+Okay. Good.
 
 [01:10:12] Michael Shermer:  
 But a serious scientific investigation is not the same thing as aliens landed here.

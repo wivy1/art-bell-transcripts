@@ -2103,13 +2103,19 @@ In fact, we do.
 Uh huh.
 
 [01:31:58] Ron Fink:  
-I actually live here in Las Vegas on.
+I actually live here in Las Vegas on Sunrise Mountain.
 
 [01:32:01] Art Bell:  
 So you fully understand what it's like here, then.
 
 [01:32:04] Ron Fink:  
-And three blocks from me is some really rugged mountain desert. Yep. And that's where we test.
+And three blocks from me is some really rugged mountain desert.
+
+[01:32:07] Art Bell:  
+Yep.
+
+[01:32:08] Ron Fink:  
+And that's where we test.
 
 [01:32:10] Art Bell:  
 Ah, the perfect test ground.
@@ -2817,7 +2823,13 @@ Well, right now, it's actually still quite far from reality.
 Is it?
 
 [02:04:51] Ron Fink:  
-Is it? Yes. For some people, further than others. And I don't.
+Thankfully.
+
+[02:04:51] Art Bell:  
+Is it?
+
+[02:04:52] Ron Fink:  
+Yes. For some people, further than others. And I don't.
 
 [02:04:59] Art Bell:  
 Well.
@@ -3129,13 +3141,25 @@ And you have an accident rate. That means that, according to their actuarial tab
 All right.
 
 [02:26:28] Ron Fink:  
-Now, let's say that they you put this technology on board, and they can only charge you $30 a month because that's all the market will bear. Yep. But wait, since they're only spending a dollar a month in average payouts,
+Now, let's say that they you put this technology on board, and they can only charge you $30 a month because that's all the market will bear.
+
+[02:26:39] Art Bell:  
+Yep.
+
+[02:26:39] Ron Fink:  
+But wait, since they're only spending a dollar a month in average payouts,
 
 [02:26:45] Art Bell:  
 Yeah, yeah,
 
 [02:26:46] Ron Fink:  
-They actually are making more money. I think making more money with less revenue is a good thing.
+They actually are making more money.
+
+[02:26:48] Art Bell:  
+Hmm. Yeah, that, that- you could be right.
+
+[02:26:49] Ron Fink:  
+I think making more money with less revenue is a good thing.
 
 [02:26:53] Art Bell:  
 You could be right. And here I was thinking they were going to have you murdered.

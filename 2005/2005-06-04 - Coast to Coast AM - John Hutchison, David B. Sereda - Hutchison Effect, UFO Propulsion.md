@@ -1781,10 +1781,10 @@ Mm-hmm.
 And now -
 
 [02:26:25] Art Bell:  
-But part of that, John, being honest, comes from this irregular ability to repeat your experiments. Just like Pons and Fleischmann, really.
+But part of that, John, being honest, comes from this irregular ability to repeat your experiments. Just like Pons and Fleischmann, really. It -
 
 [02:26:41] John Hutchison:  
-Well, I see. I was able to produce it for Fox Television for Gryphon Film Productions. Peter Puttkamer.
+Well, I - you see, I was able to produce it for Fox Television for Gryphon Film Productions. Peter Puttkamer.
 
 [02:26:48] Art Bell:  
 That's impressive.

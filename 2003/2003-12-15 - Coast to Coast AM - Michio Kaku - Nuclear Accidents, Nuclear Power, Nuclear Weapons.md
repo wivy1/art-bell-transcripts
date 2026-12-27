@@ -2129,7 +2129,13 @@ Yeah, there's huge parts of the moon that are totally unexplored.
 Would you recommend digging it up and activating it? In other words, what kind of calculation, as a physicist scientist, would you make about the nature of the people we would eventually meet as a result of what we were about to do?
 
 [02:42:09] Michio Kaku:  
-Well, in the movie, an astronaut touches the obelisk and it sends a message to the home planet. That's right. That you know, like a screaming message, right?
+Well, in the movie, an astronaut touches the obelisk and it sends a message to the home planet.
+
+[02:42:15] Art Bell:  
+That's right.
+
+[02:42:16] Michio Kaku:  
+That you know, like a screaming message, right?
 
 [02:42:18] Art Bell:  
 That's right.

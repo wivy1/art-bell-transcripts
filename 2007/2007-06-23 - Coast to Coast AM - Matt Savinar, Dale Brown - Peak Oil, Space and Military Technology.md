@@ -335,7 +335,19 @@ Yeah, no that the only way the large oil companies can stay large oil companies 
 The trouble is it's not working out too well yet.
 
 [00:35:41] Matt Savinar:  
-It will. It depends. You know, I don't want to get too conspiratorial. If the because in war the if you have the number you know if you can't get a certain resource or a certain strategic point, the second goal is to deny it to your enemy. And you could argue that we're not getting at the oil, but neither are China or you know Russia or whoever else. That's true. A lot of the contracts that Saddam had, they were with the you know Chinese or French companies, and they're not getting at the oil.
+It will. It depends. You know, I don't want to get too conspiratorial. If the because in war the if you have the number you know if you can't get a certain resource or a certain strategic point, the second goal is to deny it to your enemy. And you could argue that we're not getting at the oil, but neither are China or you know Russia or whoever else.
+
+[00:36:04] Art Bell:  
+That's true.
+
+[00:36:04] Matt Savinar:  
+And a lot - a lot of the contracts that Saddam had, they were with the you know Chinese or French companies,
+
+[00:36:11] Art Bell:  
+Mm-hmm.
+
+[00:36:11] Matt Savinar:  
+And they're not getting at the oil.
 
 [00:36:12] Art Bell:  
 What about the oil in the old Soviet Union? I mean, there is there's an awful lot of there's quite a number of fields. I don't know how much potential there is there, but I know there.
