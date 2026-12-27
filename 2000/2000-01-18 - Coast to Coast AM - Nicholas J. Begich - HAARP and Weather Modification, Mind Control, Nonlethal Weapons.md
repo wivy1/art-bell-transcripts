@@ -669,7 +669,7 @@ Well, that's not to suggest that they're doing a crappy job if that's what they'
 But let's look at a couple of things that that are again referenced in our newest work. It's one was a quote. Do you remember when the bad tornadoes hit Oklahoma? I think it was last summer or the summer.
 
 [01:04:46] Art Bell:  
-It wasn't just a bad tornado, Nick. They had near Oklahoma City an F six tornado. A climatologist, a meteorologist, said an F six is impossible. Our atmosphere cannot sustain it, and yet it reached those winds.
+It wasn't just a bad tornado, Nick. They had near Oklahoma City an F6 tornado. A climatologist, a meteorologist, said an F6 is impossible. Our atmosphere cannot sustain it, and yet it reached those winds.
 
 [01:05:03] Nicholas J. Begich:  
 Well, here's here's Clinton's Clinton. What Clinton said, according to an article that we quote from, Mr. Clinton said he would support money for a national weather center at the University of Oklahoma, where he hoped research could be done into how to deflate the strength of some of these very powerful tornadoes before they hit. You know, and everyone kind of laughed about it, except what had also happened at the University of Oklahoma is Dr. Bernard Eastlund had completed work under contract to the European Space Agency for doing exactly that, utilizing their computers and modeling systems. He was able to demonstrate the effectiveness of a HAARP-type system for mitigating tornadoes by being able to counteract their energy. You know, this report was presented in October of ’98 at a major space symposium in Sardinia, Italy.
