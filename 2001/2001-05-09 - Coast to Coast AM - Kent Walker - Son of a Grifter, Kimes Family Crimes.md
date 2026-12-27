@@ -1202,7 +1202,7 @@ Right.
 So I think she's the oldest person in New York history to carry a shank. It's 65 years old.
 
 [01:32:02] Art Bell:  
-Sixty-five.
+65.
 
 [01:32:03] Kent Walker:  
 Yeah. And so I went and visited Kenny, and he more or less confessed to the crimes, and we go into great detail about that in the book.

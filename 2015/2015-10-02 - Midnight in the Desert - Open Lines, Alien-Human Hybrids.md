@@ -2151,7 +2151,7 @@ Hey. So I wanted to share a, I guess you would say a time traveling out-of-body 
 Okay.
 
 [01:45:34] Caller 27 (John):  
-All right. I was eighteen at the time, living probably eighteen or twenty, and living at home. And now let me preface by saying, out-of-body experiences aren't something that fits my religious beliefs. It's not something I would want. So I went to sleep this particular night, and when I woke up, I realized that it was daylight, and I, my room, my bedroom, was reverting back to when I was a little boy, and I could feel myself reverting back to a child.
+All right. I was 18 at the time, living probably 18 or 20, and living at home. And now let me preface by saying, out-of-body experiences aren't something that fits my religious beliefs. It's not something I would want. So I went to sleep this particular night, and when I woke up, I realized that it was daylight, and I, my room, my bedroom, was reverting back to when I was a little boy, and I could feel myself reverting back to a child.
 
 [01:46:08] Art Bell:  
 Really.

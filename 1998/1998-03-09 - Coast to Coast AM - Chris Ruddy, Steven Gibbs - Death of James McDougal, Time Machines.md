@@ -158,7 +158,7 @@ He had suffered several breakdowns apparently in the course of his life.
 He was how old when he died?
 
 [00:11:28] Chris Ruddy:  
-Fifty-seven. Fifty-seven.
+57. 57.
 
 [00:11:31] Art Bell:  
 Well, I guess that's in the range, but it's still a little on the young side.

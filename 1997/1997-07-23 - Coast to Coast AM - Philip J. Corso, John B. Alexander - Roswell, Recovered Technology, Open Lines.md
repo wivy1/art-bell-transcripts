@@ -272,7 +272,7 @@ Because I went to Fort Riley, Kansas. I was stationed out there for garrison dut
 All right. Since you're an eyewitness to this, and you're now 82 years old, is that correct?
 
 [00:29:49] Philip J. Corso:  
-Eighty-two.
+82.
 
 [00:29:50] Art Bell:  
 Ah, it's very, very important that we be very clear about what you saw there. This is a very key point, I believe, the Air Force, as you well know, had a news conference and said, "Well, they were dummies." Now, is there any chance that what you saw, and in fact, as you know, the Air Force at their news conference showed these dummies that they dropped in later years, 1953, actually. But even if they had dropped them in 1947, they might have. Could you have been looking at a dummy, a non-being? You know,
@@ -2290,7 +2290,7 @@ How old are you?
 I am 20 years old.
 
 [02:39:57] Art Bell:  
-Twenty. So you really don't remember a lot of the Reagan administration, do you?
+20. So you really don't remember a lot of the Reagan administration, do you?
 
 [02:40:01] Caller 11:  
 No.

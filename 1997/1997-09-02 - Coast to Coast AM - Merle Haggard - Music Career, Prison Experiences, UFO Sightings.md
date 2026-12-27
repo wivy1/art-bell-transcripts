@@ -65,7 +65,7 @@ Really,
 Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the script writing, and it's going to be a you know a full-blown major motion picture of my life or a period of my life. And I guess if you could paint a picture of a guy that was supposed to be a country artist, it would things happen to me that didn't happen to President Lincoln. You know, it was like it was all forethought out. If you believe in predestination, it's it proves itself almost every day to me. I my father passed away when I was nine, and I had an older brother and sister, but they were already busy with their lives, so it left me with a an older mother. And I was it wasn't long from nine until about eleven, and I felt out of place, and I started leaving home when I was that young. I started riding freight trains, and I eventually got into trouble and wound up in San Quentin when I was 19 years old.
 
 [00:10:15] Art Bell:  
-Nineteen,
+19,
 
 [00:10:16] Merle Haggard:  
 And all of a sudden I'm there in a cell next to a guy named Caryl Chessman. You may remember who was 12 years in being put to death in the state of California,

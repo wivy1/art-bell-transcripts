@@ -1129,7 +1129,7 @@ Right, it's right there, and it's still considered an economically viable area, 
 50 million years old.
 
 [01:23:00] Michael Cremo:  
-Fifty. Five-zero.
+50. Five-zero.
 
 [01:23:01] Art Bell:  
 And they're finding human skeletons. Now, the only argument I could see that anybody could make was that somebody at some time dug some really deep graves in relatively modern times.

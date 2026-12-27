@@ -194,7 +194,7 @@ Oh yeah, we were living on Red Hill, just south of Pearl Harbor, just below the 
 You ever remember looking up on a nice clear day and feeling a soft mist come down on you?
 
 [00:31:23] Caller 3 (Kathy):  
-No. I wonder how many times they did spray it though, because we moved back there again when I was five and lived there until I was ten, and later lived on Maui. So, and I heard you worked on Maui. It's so gorgeous there.
+No. I wonder how many times they did spray it though, because we moved back there again when I was five and lived there until I was 10, and later lived on Maui. So, and I heard you worked on Maui. It's so gorgeous there.
 
 [00:31:37] Art Bell:  
 Yeah, it's gorgeous.

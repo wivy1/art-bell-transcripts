@@ -44,10 +44,10 @@ And therefore, when you came to Egypt, and I took you around, that was very impo
 Well, yes. Let's cover that. I, of course, you are very strong. And how old are you, doctor?
 
 [00:03:58] Zahi Hawass:  
-I am fifty, five-zero. Fifty.
+I am 50, five-zero. 50.
 
 [00:04:00] Art Bell:  
-You're fifty. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed papers and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
+You're 50. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed papers and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
 
 [00:04:47] Zahi Hawass:  
 Fair, of course.

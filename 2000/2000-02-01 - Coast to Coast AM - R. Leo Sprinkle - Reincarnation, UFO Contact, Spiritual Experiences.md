@@ -744,10 +744,10 @@ Okay. I was also interested in your guest tonight. He's wonderful. I think we're
 How old are you, ma'am?
 
 [01:23:38] Caller 1:  
-I'm sixty-nine.
+I'm 69.
 
 [01:23:39] Art Bell:  
-Sixty-nine.
+69.
 
 [01:23:40] Caller 1:  
 I'm retired now, that's why I can talk about it.

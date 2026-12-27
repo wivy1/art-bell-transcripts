@@ -2498,7 +2498,7 @@ Okay, my phone number is going to be 281-587-5455. That's 281-587-5455.
 That's answered 24 hours a day.
 
 [03:20:56] Derrel Sims:  
-Twenty four, and I do return calls.
+24, and I do return calls.
 
 [03:20:59] Art Bell:  
 Okay, well, you've got a lot of talking ahead of you, Derrel, because this is a gigantic topic.

@@ -4219,7 +4219,7 @@ And how many years do you, in fact, think you've been here?
 30 years, sir.
 
 [03:03:58] Art Bell:  
-Thirty. Oh, so so. In other words, you are a vampire, but you have not yet begun to.
+30. Oh, so so. In other words, you are a vampire, but you have not yet begun to.
 
 [03:04:05] Caller 37:  
 I am no different from anybody else at this time.

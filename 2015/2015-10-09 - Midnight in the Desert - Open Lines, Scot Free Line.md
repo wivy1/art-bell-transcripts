@@ -224,7 +224,7 @@ Extinguish your. Oh yes. All right. I see. We have a break. So, Paul, you hold o
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:55] Art Bell:  
-Or if you have something that you got away scot-free with, call my Scot-Free line at area code 575-208-7787. And I want to reflect a little on the guy in Mississippi. He reminded me actually of an event in my own life. When I was sixteen, I ran away from home, ran, ran, ran, and I hitchhiked to Florida, which is where my grandma was at the time. And I remember, of course, when you're hitchhiking, you know, you don't number one at sixteen have much money, and I sure didn't. Number two, I made it all the way to Georgia, and I remember Georgia because oh, there was red clay everywhere, boy, it grew on you. It's horrible. Anyway, I remember this cop pulled over. You know that was in a day when you could hitchhike, and people actually picked you up and they were nice to you. Anyway, this cop pulls over. It happens a lot when you hitchhike, and he said, "Well, what you doing out here at this time night, boy? I'm trying to get to Florida, sir, where my grandma is. Well, you know it's dangerous out here. He said, "I'll tell you what. You're not in any trouble. How about we take you in, put you in a cell with the door open, or not so much, maybe, 'cause we got about 300 Freedom Riders in jail right now. I said, well, thank you, sir. I appreciate the offer of a good night's sleep, but I think maybe I'll pass. He said, all right, you be careful out here, and took off. Oh yes, yes, yes. Hello on Skype. You're on the air, James. I think it is.
+Or if you have something that you got away scot-free with, call my Scot-Free line at area code 575-208-7787. And I want to reflect a little on the guy in Mississippi. He reminded me actually of an event in my own life. When I was 16, I ran away from home, ran, ran, ran, and I hitchhiked to Florida, which is where my grandma was at the time. And I remember, of course, when you're hitchhiking, you know, you don't number one at 16 have much money, and I sure didn't. Number two, I made it all the way to Georgia, and I remember Georgia because oh, there was red clay everywhere, boy, it grew on you. It's horrible. Anyway, I remember this cop pulled over. You know that was in a day when you could hitchhike, and people actually picked you up and they were nice to you. Anyway, this cop pulls over. It happens a lot when you hitchhike, and he said, "Well, what you doing out here at this time night, boy? I'm trying to get to Florida, sir, where my grandma is. Well, you know it's dangerous out here. He said, "I'll tell you what. You're not in any trouble. How about we take you in, put you in a cell with the door open, or not so much, maybe, 'cause we got about 300 Freedom Riders in jail right now. I said, well, thank you, sir. I appreciate the offer of a good night's sleep, but I think maybe I'll pass. He said, all right, you be careful out here, and took off. Oh yes, yes, yes. Hello on Skype. You're on the air, James. I think it is.
 
 [00:29:43] Caller 4 (James):  
 Hey, Art.
@@ -2738,7 +2738,7 @@ Oh, I will.
 You know we deal in that sort of thing.
 
 [02:18:57] Caller 34 (Adriana):  
-Yeah, I'll have to find it. But the thing about the skeleton face is that his teeth weren't like normal human teeth. I mean, they were. They look like it. They were just much larger, like much, much larger. When I was fifteen, again,
+Yeah, I'll have to find it. But the thing about the skeleton face is that his teeth weren't like normal human teeth. I mean, they were. They look like it. They were just much larger, like much, much larger. When I was 15, again,
 
 [02:19:16] Art Bell:  
 For example, teeth that would go after a neck.
@@ -2798,7 +2798,7 @@ And I went to talk with her, and she asked me she was like, you know, I wanna do
 Yes.
 
 [02:21:50] Caller 34 (Adriana):  
-And I said yes, and we got some answers. Apparently, he knew me from a past life, and he said he was here to hurt me. But he was around since I was three years old, and I was twenty one when we crossed him over.
+And I said yes, and we got some answers. Apparently, he knew me from a past life, and he said he was here to hurt me. But he was around since I was three years old, and I was 21 when we crossed him over.
 
 [02:22:04] Art Bell:  
 Well, he was just waiting for the right time.
