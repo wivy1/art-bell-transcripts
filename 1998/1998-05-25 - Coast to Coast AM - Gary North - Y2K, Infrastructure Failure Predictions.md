@@ -962,16 +962,28 @@ Yes.
 In the city limits?
 
 [01:28:20] Caller 3 (Wanda):  
-No, I'm 20 miles outside the city limits. Mm-hmm. I own my home, and I have a well that pumps. I have an artesian well, so I've got 100 gallons a minute.
+No, I'm 20 miles outside the city limits.
 
-[01:28:31] Gary North:  
+[01:28:24] Art Bell:  
+Mm-hmm.
+
+[01:28:25] Caller 3 (Wanda):  
+I own my home, and I have a well that pumps. I have an artesian well, so I've got 100 gallons a minute. But I have to have-
+
+[01:28:33] Gary North:  
 I agree. Well, basically, I would tell you you've done what 99% of the public would like to do or will want to do in 2000. You've done it. You are in much better shape than the vast majority of Americans. My opinion is the most important thing you do get some food in and make certain that you can pump that well. It indicates that you can. I would say sit tight. It sounds to me as if you're in a much better situation than most people.
 
 [01:29:00] Caller 3 (Wanda):  
 Okay, thank you very much.
 
 [01:29:02] Art Bell:  
-Right, thanks for listening. For further, thank you all. Thank you, ma'am. And I know this is a very sensitive question, but as you recall, in that movie that we talked about tonight, The Trigger Effect, which by the way I've been recommending to people before we even talked. They quickly- things quickly got out of hand. Now, if you have a lot, and somebody else has a little, they're going to want to take what you've got away, and it brings up a sensitive question of protecting what you've got. Any comments?
+Right, thanks.
+
+[01:29:02] Caller 3 (Wanda):  
+I'll be listening for further. Thank you all.
+
+[01:29:04] Art Bell:  
+Thank you, ma'am. And I know this is a very sensitive question, but as you recall, in that movie that we talked about tonight, The Trigger Effect, which by the way I've been recommending to people before we even talked. They quickly- things quickly got out of hand. Now, if you have a lot, and somebody else has a little, they're going to want to take what you've got away, and it brings up a sensitive question of protecting what you've got. Any comments?
 
 [01:29:30] Gary North:  
 Are you speaking to me?

@@ -3155,22 +3155,40 @@ I would have to compare it.
 Yeah, I haven't seen that movie, but I'd love to hear that sound.
 
 [02:32:27] Art Bell:  
-I've seen the movie.
+I've seen the movie, but I don't recall-
 
 [02:32:28] James Gilliland:  
 What was the movie again?
 
 [02:32:29] Art Bell:  
-It was The Arrival. The Arrival. Yeah. The Arrival.
+It was-
+
+[02:32:30] Caller 4 (Glenn):  
+The Arrival.
+
+[02:32:31] Art Bell:  
+The Arrival. Yeah.
 
 [02:32:32] James Gilliland:  
-Okay.
+The Arrival? Okay.
 
 [02:32:33] Art Bell:  
-Martin Sheen was in that, right? I'll have to go.
+Martin Sheen was in that, right?
+
+[02:32:34] James Gilliland:  
+I'll have to go-
 
 [02:32:35] Caller 4 (Glenn):  
-Wonderful. Watch that. Check it out. Yep. Okay. Well, thanks, guys. That's it.
+Yeah. Wonderful, wonderful movie.
+
+[02:32:35] James Gilliland:  
+rent that and check it out.
+
+[02:32:37] Art Bell:  
+Yep.
+
+[02:32:37] Caller 4 (Glenn):  
+Okay. Well, thanks, guys. That's it.
 
 [02:32:39] Art Bell:  
 All right. Well, thank you very much, and take care. Yeah, it's such a weird sound. And again, people in the audience should know that unless you have a bass system capable of reproducing the sound, it's not going to sound like much to you because it really is all at the low end. I mean, the real low end. Hold on, James. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM.

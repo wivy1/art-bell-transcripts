@@ -2191,31 +2191,85 @@ Pardon me.
 What's on your mind?
 
 [01:56:02] Caller 8 (Daphne):  
-I have two questions, if I can. The first one deals with: I was born into an intergenerational satanic cult, and my father was the high
+I have two questions, if I can.
+
+[01:56:04] Malachi Martin:  
+Sure.
+
+[01:56:05] Caller 8 (Daphne):  
+The first one deals with: I was born into an intergenerational satanic cult.
+
+[01:56:13] Malachi Martin:  
+Uh-huh.
+
+[01:56:13] Caller 8 (Daphne):  
+And my father was the high priest.
 
 [01:56:15] Malachi Martin:  
-Was the high priest.
+Yep.
 
-[01:56:15] Caller 8 (Daphne):  
-Yep. I was at my birth; my soul was given to Satan by my parents. Yeah. So my first question is: How can I be released from that?
+[01:56:16] Caller 8 (Daphne):  
+I was- at my birth, my soul was given to Satan by my parents.
+
+[01:56:21] Malachi Martin:  
+Yes.
+
+[01:56:21] Caller 8 (Daphne):  
+And so my first question is: How can I be released from that?
 
 [01:56:26] Malachi Martin:  
-Very simple, ma'am. Mm-hmm. Provided you are baptized.
+Very simple, ma'am.
+
+[01:56:29] Caller 8 (Daphne):  
+Mm-hmm.
+
+[01:56:30] Malachi Martin:  
+Provided you are baptized.
 
 [01:56:33] Caller 8 (Daphne):  
 Yes.
 
 [01:56:34] Malachi Martin:  
-And that you go to confession or communion and mass. You should, on the feast of the Immaculate Conception, which is just in a couple of days' time. Mm-hmm. You should consecrate yourself to Our Lady. Okay.
+And that you go to confession or communion and mass. You should, on the feast of the Immaculate Conception, which is just in a couple of days' time.
 
-[01:56:52] Caller 8 (Daphne):  
-I did denounce Satan. Is it as simple as that?
+[01:56:47] Caller 8 (Daphne):  
+Mm-hmm.
+
+[01:56:47] Malachi Martin:  
+You should consecrate yourself to Our Lady.
+
+[01:56:51] Caller 8 (Daphne):  
+Okay. I did denounce Satan. Is it as simple as that?
 
 [01:56:56] Malachi Martin:  
-It's as simple as that. Okay. If you need anything further, you could write to me about it. Okay. But that's all that's necessary, really.
+It's as simple as that.
+
+[01:56:58] Caller 8 (Daphne):  
+Okay.
+
+[01:56:59] Malachi Martin:  
+If you need anything further, you could write to me about it.
+
+[01:57:04] Caller 8 (Daphne):  
+Okay.
+
+[01:57:04] Malachi Martin:  
+But that's all that's necessary, really.
 
 [01:57:07] Caller 8 (Daphne):  
-Okay, and thank you. My second question is: as a result of the experiences that I had with this cult, I developed multiple personalities. So this whole evening's program is very interesting to me. Yes. I was highly programmed by the cult, and I've been in therapy for many years. Along with all the personalities, are nine demons. They're not part of my personalities, but they're separate.
+Okay, and thank you. My second question is: as a result of the experiences that I had with this cult, I developed multiple personalities. So this
+
+[01:57:17] Malachi Martin:  
+Uh-huh.
+
+[01:57:17] Caller 8 (Daphne):  
+whole evening's program is very interesting to me.
+
+[01:57:20] Malachi Martin:  
+Yes.
+
+[01:57:21] Caller 8 (Daphne):  
+I was highly programmed by the cult, and I've been in therapy for many years. Along with all the personalities, are nine demons. They're not part of my personalities, but they're separate.
 
 [01:57:34] Malachi Martin:  
 Yes.

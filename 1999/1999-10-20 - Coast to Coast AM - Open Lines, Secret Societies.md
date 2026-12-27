@@ -2645,7 +2645,7 @@ Great. Speaking of secret societies, I think people have been calling to find ou
 Well, I don't rule it out.
 
 [01:55:37] Caller 20 (Terry):  
-Yeah, you read his latest book.
+Yeah. Have you read the- his latest book?
 
 [01:55:39] Art Bell:  
 And I don't rule it in.
@@ -2657,7 +2657,13 @@ You don't.
 Yeah, I've heard. I know a lot about David.
 
 [01:55:43] Caller 20 (Terry):  
-Yeah. And about the reptiles and everything. Yeah. Yep. Yep. Pretty out there stuff.
+Yeah. And about the reptiles and everything.
+
+[01:55:46] Art Bell:  
+Yeah. Yep.
+
+[01:55:48] Caller 20 (Terry):  
+Yep. Pretty out there stuff.
 
 [01:55:49] Art Bell:  
 I know.
@@ -4004,22 +4010,64 @@ The Prieuré de Sion.
 Sounds French.
 
 [02:50:48] Caller 28:  
-Yeah, it is French. Uh-huh. That's the secret society behind that keeps the secret. Wow.
+Yeah, it is French.
 
-[02:50:56] Art Bell:  
-All right. So there is.
+[02:50:50] Art Bell:  
+Uh-huh.
+
+[02:50:51] Caller 28:  
+That's the secret society behind that keeps the secret.
+
+[02:50:55] Art Bell:  
+Wow. All right. So there is a-
 
 [02:50:56] Caller 28:  
-Oh, I got another thing to ask about or to say. You know, you do those experiments with people?
+Oh, I got another thing to ask about
+
+[02:51:00] Art Bell:  
+What?
+
+[02:51:00] Caller 28:  
+or to say
+
+[02:51:01] Art Bell:  
+What?
+
+[02:51:02] Caller 28:  
+is, you know when you do those experiments with people?
 
 [02:51:04] Art Bell:  
 Yes.
 
 [02:51:07] Caller 28:  
-Why doesn't everybody just think about you quitting smoking and starting to exercise? Well, if somebody does that tonight, maybe he'll quit smoking, and you'll live longer, and you'll be on the air longer.
+Why doesn't everybody just think about you quitting smoking and starting to exercise?
+
+[02:51:14] Art Bell:  
+Well, that'd be-
+
+[02:51:15] Caller 28:  
+If everybody does that tonight, maybe
+
+[02:51:17] Art Bell:  
+That'd-
+
+[02:51:17] Caller 28:  
+you'll quit smoking,
+
+[02:51:18] Art Bell:  
+That'd be-
+
+[02:51:18] Caller 28:  
+and you'll live longer, and you'll be on the air longer.
 
 [02:51:20] Art Bell:  
-How do you know- do you know there was a lady who passed away at 120 years of age recently, and she quit smoking when? Do you think? At 118. Now how do you account for that?
+How do you know?
+
+[02:51:22] Caller 28:  
+Well, who knows?
+
+[02:51:22] Art Bell:  
+I might- do you know there was a lady who passed away at 120 years of age recently, and she quit smoking when? Do you think? At 118. Now how do you account for that?
 
 [02:51:38] Caller 28:  
 It's not a very good drug, those cigarettes.
@@ -4052,13 +4100,31 @@ Yeah. I had a pretty good job.
 Try doing a radio program like this. I'm talking about pressure. Even though it sounds easy, you know, relaxed and all that, there's a lot of pressure.
 
 [02:52:16] Caller 28:  
-It must be. So. Well, you only do it three nights a week. No, that's not too bad. That's right. That's it's still pressure.
+Well, it must be.
 
-[02:52:22] Art Bell:  
-And there's things going on behind the scenes you don't know about. A lot of pressure. And so, if you were a smoker, you know when you're pressured, when you've got stress in your life, what do you do?
+[02:52:18] Art Bell:  
+So-
+
+[02:52:18] Caller 28:  
+Well, you only do it three nights a week now. It's not too bad.
+
+[02:52:20] Art Bell:  
+That's right. That's- it's still pressure. And there's things going on behind the scenes you don't know about. A lot of pressure. And so, if you were a smoker, you know when you're pressured, when you've got stress in your life, what do you do?
 
 [02:52:38] Caller 28:  
-Yeah, it must be making more difficult to quit. Yeah, that's what I'm saying. Like you know, or when you're on the. Everybody thought about it might make it easier.
+Yeah, it must be making more difficult to quit.
+
+[02:52:42] Art Bell:  
+Yeah.
+
+[02:52:42] Caller 28:  
+That's what I'm saying. Like you know,
+
+[02:52:43] Art Bell:  
+Or when you're on the-
+
+[02:52:44] Caller 28:  
+Everybody thought about it might make it easier.
 
 [02:52:46] Art Bell:  
 Or when you're on the telephone, what do you do? If you're a smoker, you grab a cigarette, right?

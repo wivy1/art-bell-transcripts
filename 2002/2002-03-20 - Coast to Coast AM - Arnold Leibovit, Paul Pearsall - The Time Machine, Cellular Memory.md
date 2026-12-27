@@ -343,14 +343,29 @@ Does it?
 [00:30:33] Arnold Leibovit:  
 Yeah.
 
+[00:30:33] Art Bell:  
+Mm.
+
 [00:30:34] Arnold Leibovit:  
-So it's not a subject that I'm just lightly taking.
+So it's not a subject that I'm just lightly-
+
+[00:30:37] Art Bell:  
+Brushing.
+
+[00:30:38] Arnold Leibovit:  
+Taking.
 
 [00:30:39] Art Bell:  
-Well, spill as many beans, or have you now spilled as many beans as you're able to about it?
+Yeah. Well, spill as many beans, or have you now spilled as many beans as you're able to about it?
 
 [00:30:46] Arnold Leibovit:  
 Well, I'll tell you this. This is as much as I can say, because you know we're only talking to millions of people here.
+
+[00:30:51] Art Bell:  
+Mm.
+
+[00:30:53] Arnold Leibovit:  
+I would say-
 
 [00:30:54] Art Bell:  
 Whisper it, whisper it in my ear.
@@ -362,7 +377,13 @@ Huh?
 Just whisper it in my ear.
 
 [00:30:58] Arnold Leibovit:  
-Well, without telling you the whole story, it has to do with an alien. Uh huh. One of I know your favorite subjects.
+Well, without telling you the whole story, it has to do with an alien.
+
+[00:31:04] Art Bell:  
+Uh-huh.
+
+[00:31:05] Arnold Leibovit:  
+One of I know your favorite subjects.
 
 [00:31:07] Art Bell:  
 Yes.
@@ -1405,19 +1426,49 @@ Don't you suppose, Doctor, that the critics of this, and there still are critics
 Right. I've been told that, and you're quite right. It's funny. You wonder what those critics so dead against heart transplant would do if their heart was failing totally, or someone they love was losing their heart.
 
 [01:40:49] Art Bell:  
-There was a commercial about that that ran on radio for a long time. That was really, really good. I think the fellow's heart, or something or another, was failing, and the doctor said, "Well, we've got a heart, you know, but it's from a black person, or something or another." Right. And do you ever hear that commercial?
+There was a commercial about that that ran on radio for a long time. That was really, really good. I think the fellow's heart, or something or another, was failing, and the doctor said, "Well, we've got a heart, you know, but it's from a black person, or something or another."
+
+[01:41:04] Paul Pearsall:  
+Right.
+
+[01:41:04] Art Bell:  
+And do you ever hear that commercial?
 
 [01:41:07] Paul Pearsall:  
-I've heard about it.
+I've heard about it, yeah.
 
 [01:41:08] Art Bell:  
-Yes. Yes. And of course, he ended up. The alternative was rather immediate, and so all of a sudden his prejudices just melted right away, and that's
+Yes. And of course, he ended up. The alternative was rather immediate, and so all of a sudden his prejudices just melted right away, and-
+
+[01:41:19] Paul Pearsall:  
+That's funny. I-
+
+[01:41:20] Art Bell:  
+got his new heart.
 
 [01:41:20] Paul Pearsall:  
-Funny. Another example: I was rounding with patients and saw a heart transplant patient, and the man had heard that he had received the heart of a black man, a white guy, and he said, "They should have asked me first." And I said, "You're kidding, yeah." And I said, "Don't worry about it." Then I said, "We have a money-back guarantee here. I'm going to cut that out right now and get that right out of you." Yeah,
+That's another example: I was rounding with patients and saw a heart transplant patient, and the man had heard that he had received the heart of a black man, a white guy,
+
+[01:41:30] Art Bell:  
+Mm-hmm.
+
+[01:41:31] Paul Pearsall:  
+and he said, "They should have asked me first." And-
+
+[01:41:35] Art Bell:  
+Right.
+
+[01:41:35] Paul Pearsall:  
+I said-
+
+[01:41:35] Art Bell:  
+You're kidding.
+
+[01:41:36] Paul Pearsall:  
+Yeah. And I said, "Don't worry about it." Then I said, "We have a money-back guarantee here. I'm going to cut that out right now and get that right out of you."
 
 [01:41:47] Art Bell:  
-That's right.
+Yeah, that's right.
 
 [01:41:47] Paul Pearsall:  
 Remarkable how he didn't want to have that done.

@@ -865,13 +865,40 @@ I mean, all of the ones that seem to be coming, other than the gentle references
 No, and we'll just do one more.
 
 [01:14:35] Ray Villard (recording):  
-And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So personally, I've never been convinced with this.
+And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars.
 
-[01:14:47] David John Oates:  
-I see. And reversal says these ships are on it, but nobody's getting answered. You should get to them, but nobody's getting answered. Yep. Clear as day that one. Yep. So there's a big question. There's a big mystery around this whole thing. What's going on? And they're going back, obviously, from what I can determine from the reversals, to find out. My question is, why aren't we being told this? Why is this being kept in secrecy from a so-called public agency? Why the deception and this these bizarre stories? Which, when you look at the Roswell press conference, gets even bizarre. Well, because
+[01:14:45] Art Bell (recording):  
+Rorschach test.
+
+[01:14:45] Ray Villard (recording):  
+So personally, I've never been convinced with this.
+
+[01:14:47] Art Bell (recording):  
+I see.
+
+[01:14:48] David John Oates:  
+And reversal says these ships are on it, but nobody's getting answered.
+
+[01:14:55] Ray Villard (reversed recording):  
+You should get to them, but nobody's getting answered.
+
+[01:14:57] Art Bell:  
+Yep.
+
+[01:14:58] David John Oates:  
+Clear as day that one.
+
+[01:14:59] Art Bell:  
+Yep.
+
+[01:15:00] Ray Villard (reversed recording):  
+You should get to them, but nobody's getting answered.
+
+[01:15:03] David John Oates:  
+And so there's a big question. There's a big mystery around this whole thing. What's going on? And they're going back, obviously, from what I can determine from the reversals, to find out. My question is, why aren't we being told this? Why is this being kept in secrecy from a so-called public agency? Why the deception and this these bizarre stories? Which, when you look at the Roswell press conference, gets even bizarre still.
 
 [01:15:36] Art Bell:  
-We live in a deceptive world, David. We live in a deceptive world.
+Well, because we live in a deceptive world, David. We live in a deceptive world.
 
 [01:15:41] David John Oates:  
 And that's sad. That's all I can say. That's not how I was raised, and I don't know why it's necessary. The way I approach life is honesty and openness is the best way. The deception and lies and deceits creates paranoia and anger and violence, and that's what we see in society now.
@@ -1396,13 +1423,49 @@ But I mean, look at the trend here. We faked it. It's not true. Sell the babble 
 That's when he began to do further research. He sent it up the chain, and they said this is excellent information. It's outstanding scientific research by the Air Force,
 
 [01:42:13] David John Oates:  
-And this is another NASA reversal. Curse you to beat NASA, and we had the other one earlier that says you defeat NASA. So what's going on here? There's some rivalry here. I mean, they're sharing the secrets, but there's also an obvious rivalry of some description. Curse you to beat NASA.
+And this is another NASA reversal. Curse you to beat NASA, and we had the other one earlier that says you defeat NASA. So what's going on here? There's some rivalry here. I mean, they're sharing the secrets, but there's also an obvious rivalry of some description.
+
+[01:42:29] John Haynes (reversed recording):  
+Curse you to beat NASA.
 
 [01:42:31] Art Bell:  
 Yeah.
 
-[01:42:31] David John Oates:  
-Curse you to beat NASA. Yeah, and let's run that again. Curse you to beat NASA. Curse you to beat NASA. Yep. Curse you to beat NASA. And there's another reversal after it. In point of fact, it was actually one reversal, but I split it into two, and the other half reversal, I have no idea what it means. Lying in its slice, lying in its slice, lying in its slice. No idea. Lying in its slice. In its slice. Absolutely no idea. This colonel has a couple of obscure reversals, and that's one of them. And I just have absolutely no idea what that means. But as you say, I'm sure someone out there who knows more than me will have the answer. So I'm going to play it. Okay, and let's move on. This next one's concerning.
+[01:42:31] John Haynes (reversed recording):  
+Curse you to beat NASA.
+
+[01:42:33] David John Oates:  
+Yeah, and let's run that again. Curse you to beat NASA.
+
+[01:42:36] John Haynes (reversed recording):  
+Curse you to beat NASA.
+
+[01:42:38] Art Bell:  
+Yep.
+
+[01:42:38] John Haynes (reversed recording):  
+Curse you to beat NASA.
+
+[01:42:40] David John Oates:  
+And there's another reversal after it. In point of fact, it was actually one reversal, but I split it into two, and the other half reversal, I have no idea what it means. Lying in its slice.
+
+[01:42:52] John Haynes (reversed recording):  
+Lying in its slice. Lying in its slice.
+
+[01:42:57] David John Oates:  
+No idea.
+
+[01:42:58] Art Bell:  
+Lying in its slice.
+
+[01:43:00] David John Oates:  
+In its slice. Absolutely no idea. This colonel has a couple of obscure reversals, and that's one of them. And I just have absolutely no idea what that means. But as you say, I'm sure someone out there who knows more than me-
+
+[01:43:19] Art Bell:  
+Yes.
+
+[01:43:20] David John Oates:  
+will have the answer. So I'm going to play it. Okay, and let's move on. This next one's concerning.
 
 [01:43:28] Unknown Speaker 2 (recording):  
 Why do you think people in Roswell and elsewhere still don't still are not convinced no matter what you say?

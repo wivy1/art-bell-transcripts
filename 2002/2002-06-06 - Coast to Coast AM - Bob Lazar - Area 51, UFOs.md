@@ -911,25 +911,43 @@ Oh, and it's it was certainly worth doing. So I left the lab and at that time st
 Radiation detection equipment.
 
 [00:50:48] Bob Lazar:  
-Specifically, alpha radiation detection, which is the type of particles given off by plutonium and Los Alamos making bombs and that sort of thing.
+Specifically, alpha radiation detection, which is the type of particles given off by plutonium and Los Alamos making bombs and that sort of thing,
 
 [00:50:59] Art Bell:  
-Yeah,
+Yeah.
 
 [00:51:00] Bob Lazar:  
-A lot of plutonium laying around, so they want to be able to detect even minute particles that may cling to clothing, so on.
+has a lot of plutonium laying around, so they want to be able to detect even minute particles that may cling to clothing, so on and so forth.
 
 [00:51:05] Art Bell:  
-So, in other words, this was a sort of a protective detective device, right? For human beings,
+So, in other words, this was a sort of a protective detective device.
+
+[00:51:11] Bob Lazar:  
+Right.
+
+[00:51:12] Art Bell:  
+For human beings.
 
 [00:51:12] Bob Lazar:  
-They essentially frisk you with it. Yep. When you leave, it also scans the floors and cars as they leave too.
+Right. They essentially frisk you with it
+
+[00:51:14] Art Bell:  
+Yep.
+
+[00:51:15] Bob Lazar:  
+when you leave. It also scans the floors and cars as they leave too.
 
 [00:51:20] Art Bell:  
 Was that a pretty good business to be in?
 
 [00:51:21] Bob Lazar:  
-It was fantastic. Huh? It was absolutely fantastic at the time, and we were awarded a government contract about four years in a row, and things were great. Well, I did still go down to the lab a lot because I knew people there, and one day there was a local Los Alamos newspaper called the Monitor,
+It was fantastic.
+
+[00:51:24] Art Bell:  
+Huh?
+
+[00:51:24] Bob Lazar:  
+It was absolutely fantastic at the time, and we were awarded a government contract about four years in a row, and things were great. Well, I did still go down to the lab a lot because I knew people there, and one day there was a local Los Alamos newspaper called the Monitor,
 
 [00:51:45] Art Bell:  
 Right,
