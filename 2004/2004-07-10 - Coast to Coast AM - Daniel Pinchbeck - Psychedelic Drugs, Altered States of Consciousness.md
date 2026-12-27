@@ -368,13 +368,13 @@ And then '66, the drugs were made illegal, and then by the end of the '60s, the 
 Oh yes,
 
 [00:48:55] Daniel Pinchbeck:  
-And you know, came up with some really brilliant ideas and speculations about what these substances are.
+And you know, came up with some really brilliant ideas and speculations about what these substances are and mean.
 
 [00:49:02] Art Bell:  
-I always thought, you know, I had Terence on many times. He turned into be a he was a good friend. And Terence was about, gosh, he was the worst. Bro, yeah, you know, he just absolutely destroyed these anti-drug commercials. You know, the brain on drugs and fried brain cells. And Terence was a brilliant, brilliant man, and he'd been on more trips than most of us had made to 7-Eleven. Right?
+I always thought, you know, I had Terence on many times. He turned in to be a- he was a good friend. And Terence was about- gosh, he was the worst pro- yeah, you know, he just absolutely destroyed these anti-drug commercials. You know, the brain on drugs and fried brain cells. And Terence was a brilliant, brilliant man, and he'd been on more trips than most of us had made to 7-Eleven.
 
 [00:49:30] Daniel Pinchbeck:  
-Well, I mean, you know, a lot of the anti-drug, especially the anti-psychedelic kind of propaganda, has been just bad science. You know, I mean, in the '60s, they sort of had this scary study that said that LSD damaged chromosomes, but it turned out to be completely untrue.
+Right. Well, I mean, you know, a lot of the anti-drug, especially the anti-psychedelic kind of propaganda, has been just bad science. You know, I mean, in the '60s, they sort of had this scary study that said that LSD damaged chromosomes, but it turned out to be completely untrue.
 
 [00:49:46] Art Bell:  
 But that is a hell of a story. I mean, that's going to scare you. Oh my God, my chromosomes!

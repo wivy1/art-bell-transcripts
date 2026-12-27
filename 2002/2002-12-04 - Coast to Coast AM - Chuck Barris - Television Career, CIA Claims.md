@@ -614,28 +614,46 @@ No, no.
 You didn't.
 
 [00:32:15] Chuck Barris:  
-As a matter of fact, no, I didn't, and I don't know. And now, in retrospect, one of the things I think about a lot in these days is why did not? Why did I take it so hard? I mean, that's kind of wimpy thing to do, you know. So he can't take the heat. Get out of the kitchen, and I ran out of the kitchen. I mean, after about four years of the Gong Show, I just couldn't deal with it, and it really crumbled me up. And I took off, you know, I left for Europe, and I went and got rid of the company, and I-
+As a matter of fact, no, I didn't, and I don't know. And now, in retrospect, one of the things I think about a lot in these days is, why didn't I- why did I take it so hard? I mean, that's kind of wimpy thing to do, you know. So he can't take the heat. Get out of the kitchen, and I ran out of the kitchen. I mean, after about four years of the Gong Show, I just couldn't deal with it, and it really crumbled me up. And I took off, you know, I left for Europe, and I went and got rid of the company, and I- and now-
 
 [00:32:49] Art Bell:  
-And now you moved to France or something, right?
+And you moved to France or something, right?
 
 [00:32:51] Chuck Barris:  
-Yeah, I lived there for about eight years,
+Yeah, I lived there for about eight years or something like that.
 
 [00:32:54] Art Bell:  
-And you left because of all that.
+And you left because of all that?
 
 [00:32:57] Chuck Barris:  
-Yeah, I mean, it just wanted to get the hell out and get into get away. And I really don't think that was the thing to do. You know, I really think that was a really chicken thing. I wasn't really doing all those. The stuff wasn't that bad, and I didn't have any reason to take it that hard. And if I had to do over again, I probably would do the same thing.
+Yeah, I mean, it just wanted to get the hell out and get into- get away.
+
+[00:33:04] Art Bell:  
+France will do that.
+
+[00:33:04] Chuck Barris:  
+And I really don't think that was the thing to do. You know, I really think that was a really chicken thing. I wasn't really doing all those- the stuff wasn't that bad, and I didn't have any reason to take it that hard. And if I had it to do over again, I probably would do the same thing.
 
 [00:33:21] Art Bell:  
 How do you feel on the general subject of celebrity or notoriety or maybe even the word notorious would be appropriate in the way you were thinking then? Anyhow, I mean, how do you feel? People should be. So many people want to be celebrities. They should really be careful what they wish for.
 
 [00:33:41] Chuck Barris:  
-Oh yeah, in a lot of ways. Well, it depends. You know, I- certain celebrities love it. I mean, if they weren't recognized and in a crowd, or they would be really heartbroken. To me, I think it affects people totally differently. I couldn't take it. I don't know why. I mean, I don't have any great explanation for it. But I hated the thought that you know I couldn't go to breakfast in a luncheonette or a diner anymore without getting you know people asking questions to me. Or going to a movie and standing in line, or going to a sporting event. And again, you know,
+Oh yeah.
+
+[00:33:42] Art Bell:  
+In a lot of ways.
+
+[00:33:44] Chuck Barris:  
+Well, it depends. You know, I- certain celebrities love it. I mean, if they weren't recognized and in a crowd, or they would be really heartbroken. To me, I think it affects people totally differently. I couldn't take it. I don't know why. I mean, I don't have any great explanation for it. But I hated the thought that you know I couldn't go to breakfast in a luncheonette or a diner anymore without getting you know people asking questions to me. Or going to a movie and standing in line, or going to a sporting event. And again, you know,
 
 [00:34:23] Art Bell:  
-I mean, to do something as radical as go to France to go live in France. I love Paris, by the way. God, what a beautiful city! So not so bad a place to go, but I mean to be driven that far, yeah, it must really have affected you. I'm not so wild about celebrity either. I'm it is not near so bad in radio because hardly anybody knows what you look like. But still, in all, I'm recognized even when I go to South America to sing, and it I don't really like it.
+I mean, to do something as radical as go to France to go live in France. I love Paris, by the way. God, what a beautiful city!
+
+[00:34:29] Chuck Barris:  
+Yeah.
+
+[00:34:29] Art Bell:  
+So not so bad a place to go, but I mean to be driven that far, yeah, it must really have affected you. I'm not so wild about celebrity either. I'm- it is not near so bad in radio because hardly anybody knows what you look like. But still, in all, I'm recognized even when I go to South America. It's the daggonedest thing. And it- I don't really like it.
 
 [00:34:49] Chuck Barris:  
 Well, you know, I again I don't think this is a great attitude. I mean, you go up there on television. I mean, I'm speaking for myself.

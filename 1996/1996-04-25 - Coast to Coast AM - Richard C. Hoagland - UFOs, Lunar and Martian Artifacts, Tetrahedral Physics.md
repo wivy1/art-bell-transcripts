@@ -2204,54 +2204,67 @@ Well, I'd put it just a little different way, perhaps more simply and in a short
 That's why the big trucks have a sign that says "Don't tailgate."
 
 [02:22:49] Art Bell:  
-Yeah, that's exactly right. East of the Rockies, you're on the air with Richard C. Hoagland.
+Yeah, that's exactly right. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
-[02:22:55] Caller 5:  
-Hello.
-
+[02:22:56] Caller 5:  
 Yes, hello.
 
 [02:22:58] Art Bell:  
 Where are you, sir?
 
 [02:22:59] Caller 5:  
-The state of Florida, northern Florida.
+The state of Florida, northern Florida there.
 
 [02:23:01] Art Bell:  
 All right.
 
 [02:23:03] Caller 5:  
-Yeah, accolades and tremendous thanks to the excuse me, both of you for putting together such a tremendous, well, array of knowledge, shall we say, to make a quick quote of the Bible. Matter of fact, I can't hear you right now, only on the phone. The local affiliate is went to some other morning show program. Yeah, and it's, oh, what a frustration! My gosh, I should have got the put together a short way some time ago. There's everyone of your new listeners is that one that's been sort of studying the sciences for well.
+Yeah, accolades and tremendous thanks to the- excuse me, the both of you for putting together such a tremendous, well, array of knowledge, shall we say, to make a quick quote of the Bible. Matter of fact, I can't hear you right now, only on the phone. The local affiliate is- went to some other-
+
+[02:23:25] Art Bell:  
+Morning show.
+
+[02:23:26] Caller 5:  
+Program. Yeah, and it's, oh, what a frustration! My gosh, I should have got the- put together a shortwave some time ago. There's everyone of your new listeners is that one that's been sort of studying the sciences for, well, going on-
 
 [02:23:42] Richard C. Hoagland:  
 Well, Art just needs more affiliates.
 
-[02:23:44] Caller 5:  
+[02:23:45] Caller 5:  
+Well-
+
+[02:23:45] Richard C. Hoagland:  
 That's all.
 
 [02:23:45] Art Bell:  
-We're at two sixty two or three or something now, Richard, and climbing and climbing fast. Yes. Anyway, caller, go ahead.
+We're at two sixty two or three or something now, Richard.
+
+[02:23:49] Richard C. Hoagland:  
+And climbing.
+
+[02:23:49] Art Bell:  
+And climbing fast. Yes. Anyway, caller, go ahead.
 
 [02:23:51] Caller 5:  
-Yes, yes. Is it? You know, Mr. Hoagland, when you spoke, it was in the previous hour or so. there, I've got the good portion of it on tape. I've got to relay to some friends about the, you know, in the past 6,000 years, living in somewhat of a tyrannical every civilization, somewhat has been under some sort of tyranny, tyrant, tyranny, or you know, some despot, whoever be the case, and you hit the proverbial nail on the head, shall we say? And it has certainly at times squelched freedom, true freedom of the spirit, not only of the spirit, but of the acquisition of knowledge. Therefore, is a quick quote of the Bible and Proverbs that says, "He that appreciates knowledge geteth understanding." Another quote is, "Of all you get in life is understanding. Obviously, you are a very knowledgeable, if not wise, man. Another quick quote is that.
+Yes, yes. Is it? You know, Mr. Hoagland, when you spoke, it was in the previous hour or so there, I've got the good portion of it on tape. I've got to relay to some friends about the, you know, in the past 6,000 years, living in somewhat of a tyrannical- every civilization somewhat has been under some sort of tyranny, or you know, some despot, whoever be the case, and you hit the proverbial nail on the head, shall we say? And it has certainly at times squelched freedom, true freedom of the spirit, not only of the spirit, but of the acquisition of knowledge. Therefore, is a quick quote of the Bible in Proverbs. It says, "He that appreciateth knowledge getteth understanding." Another quote is, "Of all you get in life is understanding." Obviously, you are a very knowledgeable, if not wise, man. Another quick quote is that-
 
 [02:24:52] Art Bell:  
-All right, sir. Well, we really.
+All right, sir. Well, we really-
 
 [02:24:54] Caller 5:  
-Okay, just bear with me, just very quickly. Very quickly. Other callers, I have tried to call in. Yes.
+Yeah, okay, just bear with me, just very quickly.
+
+[02:24:58] Art Bell:  
+Very quickly.
+
+[02:24:58] Caller 5:  
+I know you have other callers. I have tried to call in and got on.
 
 [02:25:00] Art Bell:  
-Go ahead.
+Yes, go ahead, go ahead, go ahead.
 
-[02:25:00] Richard C. Hoagland:  
-Go ahead.
-
-[02:25:00] Caller 5:  
-Go ahead. Yes, Sir. Thank you. Is that?
-
-[02:25:02] Caller 5:  
-Is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
+[02:25:01] Caller 5:  
+Yes, sir. Thank you. Is that- is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready. We're-
 
 [02:25:23] Art Bell:  
 All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. Even in our supposed free society today, there is a censorship of omission.
@@ -2260,10 +2273,19 @@ All right, sir. I appreciate the call. There is another kind of tyranny, though,
 Yes.
 
 [02:25:37] Art Bell:  
-And there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
+And there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without information, without real good information. You have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
-Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, "Madam, a republic." If we can. He also then added, "If you can keep it,
+But Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, "Madam, a republic."
+
+[02:26:10] Art Bell:  
+If we can keep it.
+
+[02:26:10] Richard C. Hoagland:  
+He also then added, "If you can keep it."
+
+[02:26:14] Art Bell:  
+Mm-hmm.
 
 [02:26:14] Richard C. Hoagland:  
 The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the Enterprise Mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
