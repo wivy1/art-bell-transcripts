@@ -1413,7 +1413,7 @@ By the sun.
 By the sun.
 
 [01:36:45] Caller 28 (Brent):  
-Yeah, I got 30, about 30 pictures of Planet X, and Hoagland. Remember, he was saying about the Ison, that when you looked at one of the pictures, it looked like honeycomb, and he thinks that there was you know people coming out and flying something.
+Yeah, I got 30, about 30 pictures of Planet X, and Hoagland. Remember, he was saying about the ISON, that when you looked at one of the pictures, it looked like honeycomb, and he thinks that there was you know people coming out and flying something.
 
 [01:36:59] Art Bell:  
 No, we're confusing some things. He had a picture of a comet. Right,
@@ -1422,7 +1422,7 @@ No, we're confusing some things. He had a picture of a comet. Right,
 The comet ISON, right?
 
 [01:37:06] Art Bell:  
-No, no, no, sir. That was not a picture of Ison. Oh, I was that was a picture that NASA that they took of a comet, but it was not Ison.
+No, no, no, sir. That was not a picture of ISON. Oh, I was that was a picture that NASA that they took of a comet, but it was not ISON.
 
 [01:37:17] Caller 28 (Brent):  
 Well, anyway, I got about 30 pictures. I've been taking these pictures for the last six months of the sun. You know, you put your sunglasses up to the lens of the camera, and you take the pictures, and you get to see Planet X right there by the sun, which is around seven o'clock, you know, and then

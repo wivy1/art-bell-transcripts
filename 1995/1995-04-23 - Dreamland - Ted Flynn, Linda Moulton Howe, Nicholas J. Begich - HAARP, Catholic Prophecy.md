@@ -93,7 +93,7 @@ And yet they come in, they compete against Raytheon, one of the biggest companie
 Which were the patents?
 
 [00:07:01] Nick Begich (recording):  
-Which were the patents. And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
+Which were the patents. And so APTI swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
 
 [00:07:41] Linda Moulton Howe (recording):  
 And could you please explain E Systems?

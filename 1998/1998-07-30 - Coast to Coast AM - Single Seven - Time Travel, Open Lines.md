@@ -164,7 +164,7 @@ Here's let me ask you about this. In the process of warming the planet, if that'
 They already are. It's happening now.
 
 [00:08:04] Art Bell:  
-And here's something I need answered. You're coming back, or they're coming back, the climate team, and doing this is going to kill millions of people. What about the paradox problem? If you kill millions of people to, in effect, give Earth a poison pill so the Mim can't occupy it, then don't you end up doing yourself in through the paradox problem?
+And here's something I need answered. You're coming back, or they're coming back, the climate team, and doing this is going to kill millions of people. What about the paradox problem? If you kill millions of people to, in effect, give Earth a poison pill so the MIM can't occupy it, then don't you end up doing yourself in through the paradox problem?
 
 [00:08:36] Single Seven:  
 We don't see it that way, or they do not see it that way. I've come to see the light on this, but they don't see it that way. They don't see any paradox problems. They have gone back into ancient history, and they've changed things, and it has not changed the future.

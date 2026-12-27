@@ -1433,7 +1433,7 @@ ASU is Arizona State University, Art.
 Right. Yes.
 
 [00:54:34] Richard C. Hoagland:  
-They're the prime contractor for the Themis camera on the Odyssey mission.
+They're the prime contractor for the THEMIS camera on the Odyssey mission.
 
 [00:54:38] Art Bell:  
 Okay.

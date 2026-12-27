@@ -1607,7 +1607,7 @@ And so
 Yeah, in a small unit, I would imagine that would have to be true.
 
 [02:33:22] Lyn Buchanan:  
-Oh sure, yeah. But most of the well, when I went there, all of the slots were for officers, and it was later after we moved to Dia that they made a slot for Mel and me as enlisted.
+Oh sure, yeah. But most of the well, when I went there, all of the slots were for officers, and it was later after we moved to DIA that they made a slot for Mel and me as enlisted.
 
 [02:33:39] Art Bell:  
 Okay. All right.

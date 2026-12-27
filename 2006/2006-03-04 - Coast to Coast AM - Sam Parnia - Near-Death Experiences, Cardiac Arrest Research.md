@@ -104,7 +104,7 @@ Right. Right.
 The people that get the blood drained out of them, they're not having any NDEs. The people that have the cardiac arrest that do the DMT that that that do the deep meditation, they report the experience. So that leads me to believe that that perhaps you know there's some proof or some truth to the fact that the brain is acts as a computer, and if you shut the computer down through this, you know, draining of the blood and freezing the body to something, your computer doesn't work.
 
 [00:19:28] Art Bell:  
-Now now now wait a minute. I, I don't know that I agree. I mean, where is your research showing? I'm familiar, certainly familiar with the people you're talking about, but how do you back up what you're saying with regard to they have not had NDES? Once again, top of the hour, a physician on NDES, and let me go back now to my caller. And I again, sir, what I was asking was how can you really be sure? I haven't read the reports one way or the other. Have have you on people who have undergone the kind of operation you were talking about,
+Now now now wait a minute. I, I don't know that I agree. I mean, where is your research showing? I'm familiar, certainly familiar with the people you're talking about, but how do you back up what you're saying with regard to they have not had NDEs? Once again, top of the hour, a physician on NDEs, and let me go back now to my caller. And I again, sir, what I was asking was how can you really be sure? I haven't read the reports one way or the other. Have have you on people who have undergone the kind of operation you were talking about,
 
 [00:20:18] Caller 2:  
 Just one. You know, it was the woman. I believe she was a guest on Coast to Coast. I don't know if you interviewed her.

@@ -421,7 +421,7 @@ There's a low-cost alternative that we haven't touched on. That is the used comp
 Ah.
 
 [00:35:27] Brian Hammerstein:  
-There are a number of organizations that broker used computers, and it might be that this gentleman could get a really good price-not on a power PC because they're new, but one of the older Macintosh models that would still, I think, serve his needs quite well. And if you look in the back of Macintosh or PC magazines, they often list these used computer brokers.
+There are a number of organizations that broker used computers, and it might be that this gentleman could get a really good price-not on a PowerPC because they're new, but one of the older Macintosh models that would still, I think, serve his needs quite well. And if you look in the back of Macintosh or PC magazines, they often list these used computer brokers.
 
 [00:35:52] Art Bell:  
 Good idea.
