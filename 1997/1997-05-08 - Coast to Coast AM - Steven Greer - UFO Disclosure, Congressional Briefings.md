@@ -398,10 +398,22 @@ Yes.
 He said that he had looked into this issue because they were trying to figure out where the heck all these billions of dollars in black budget funds were going. And the old adage, you follow the money, and bam, it led him right into this issue. But even though he had a top secret clearance and also had subpoena power, he could not penetrate this entity and these operations. He knew they were there. He absolutely is certain they are there. And he turned to me and he said, "We were sitting in the Senate Appropriations Meeting Chamber when he said this to me. He turned to me and an assistant that was with me, and he says, 'Look, he says, Doctor Greer, you are dealing with the varsity team of black projects. You know, good luck. I couldn't penetrate them. And so there have been efforts, but this thing is like I think it's gotten so out of control and has been managed in such an extraordinary way that people that you would think would know about the subject and that almost every American would assume would know about it do not know about it and really have no access to knowing about it.
 
 [00:51:45] Art Bell:  
-Doctor, how do you delineate, or for the purposes of following the money or anything else, between legitimate national security projects and the kind of thing you're talking about? I mean, you're talking about the fact that we've already got anti-gravity. You said in 1988, anti-gravity was demonstrated at Edwards
+Doctor, how do you delineate, or for the purposes of following the money or anything else, between legitimate national security projects and the kind of thing you're talking about? I mean, you're talking about the fact that we've already got anti-gravity. You said in 1988, anti-gravity was demonstrated at Edwards Air Force Base.
 
-[00:52:04] Steven Greer:  
-Air Force Base. That's correct. And they've been up. I mean, let me tell you, the breakthroughs on that happened in the 50s. 50s. All right. And the tragedy here is that there have been breakthroughs in energy devices and technologies which have vast benefits potentially in medicine, in energy, transportation, cleaning up the environment, that are being held back because there are certain vested interests in the military-industrial sector. Operative word here: industrial private sector. Yes. That do not want this information coming out. Let me tell you about a conversation I had with a man who worked as a subcontractor to a major aerospace firm on these devices. He was working on a system to create an engine that would use gasoline but would create no pollution from it. But I said, "Why use gasoline if you know technologies exist that could completely obviate the need for fossil fuels or internal combustion engines?" And he said to me, "Because I like to stay alive."
+[00:52:05] Steven Greer:  
+That's correct. And they've been up. I mean, let me tell you, the breakthroughs on that happened in the '50s.
+
+[00:52:10] Art Bell:  
+'50s.
+
+[00:52:11] Steven Greer:  
+All right, then. And the tragedy here is that there have been breakthroughs in energy devices and technologies which have vast benefits potentially in medicine, in energy, transportation, cleaning up the environment, that are being held back because there are certain vested interests in the military-industrial sector. Operative word here: industrial private sector.
+
+[00:52:37] Art Bell:  
+Yes.
+
+[00:52:37] Steven Greer:  
+That do not want this information coming out. Let me tell you about a conversation I had with a man who worked as a subcontractor to a major aerospace firm on these devices. He was working on a system to create an engine that would use gasoline but would create no pollution from it. But I said, "Why use gasoline if you know technologies exist that could completely obviate the need for fossil fuels or internal combustion engines?" And he said to me, "Because I like to stay alive."
 
 [00:53:07] Art Bell:  
 Well, and how about you, Doctor?

@@ -1985,13 +1985,19 @@ What?
 All the way off, actually.
 
 [02:56:13] Caller 22 (Morris the Cat):  
-It's off. It's off. It's off. It was just a little bit out of reach.
+It's off. It's off. It's off.
+
+[02:56:15] Art Bell:  
+That's good.
+
+[02:56:15] Caller 22 (Morris the Cat):  
+It was just a little bit out of reach from where I was.
 
 [02:56:17] Art Bell:  
 Okay, go right ahead, sir.
 
 [02:56:19] Caller 22 (Morris the Cat):  
-Okay, do you realize this year, following the movie 2001, how nine thousand is supposed to be built or next year ninety eight?
+Okay, do you realize this year, following the movie 2001, HAL 9000 is supposed to be built, or next year, '98?
 
 [02:56:26] Art Bell:  
 No, I didn't know that.

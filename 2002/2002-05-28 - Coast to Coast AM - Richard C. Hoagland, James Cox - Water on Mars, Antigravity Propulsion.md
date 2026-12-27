@@ -1796,10 +1796,16 @@ A little bit weaker, but not that much weaker.
 Well-
 
 [01:29:28] James Cox:  
-As you go further from the center of the Earth, it falls off as r squared.
+As you go further from the center of the Earth, it falls off as-
+
+[01:29:31] Art Bell:  
+Yes.
+
+[01:29:32] James Cox:  
+As r squared.
 
 [01:29:33] Art Bell:  
-Well, suppose you get out to the point where you do begin to actually lose the magnetic influence of the Earth as a strong factor. In other words, somewhere between here and I don't know.
+Well, suppose you get out to the point where you do begin to actually lose the magnetic influence of the Earth as a strong factor. In other words, somewhere between here and, I don't know, the Moon.
 
 [01:29:50] James Cox:  
 Well, they call it Lagrangian point. You get a certain distance between the Earth and the Moon where the Moon, the force of the Moon, takes over

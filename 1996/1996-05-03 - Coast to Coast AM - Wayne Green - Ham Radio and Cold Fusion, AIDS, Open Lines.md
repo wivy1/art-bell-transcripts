@@ -3501,14 +3501,56 @@ Well, I don't mean you. I mean Mr. Green.
 [02:32:39] Art Bell:  
 I see.
 
-[02:32:40] Caller 22:  
-Oh, the government, with one exception, has no control over what I say and usually hates it. Amen. Okay. Yeah, I have a simple procedure that Congress could enact, which would make it so that every government bureau would cut itself enthusiastically and cooperatively in half within three years. Great. I have a question for you, Mr. Green. And they would hate it on your book, the mending of the government, fixing what's wrong with the government. Yeah. Why are you not in the running for president? I'm not a good administrator. Ah, well, we'll vote for you. No, you don't want me in there running things. I have ideas. I do a lot of research, a lot of reading, and then I say put it all together and say, okay, here's what the best ideas that I have found anywhere in the world on these things.
+[02:32:40] Wayne Green:  
+Oh, the government, with one exception, has no control over what I say and usually hates it.
 
-[02:33:33] Wayne Green:  
+[02:32:48] Caller 22:  
+Amen. Okay.
+
+[02:32:50] Wayne Green:  
+You know,
+
+[02:32:51] Caller 22:  
+And one other question, Mr. Green.
+
+[02:32:51] Wayne Green:  
+I have a simple procedure that Congress could enact, which would make it so that every government bureau would cut itself enthusiastically and cooperatively in half within three years.
+
+[02:33:02] Caller 22:  
+Great. I have a question for you, Mr. Green.
+
+[02:33:05] Wayne Green:  
+And they would hate it.
+
+[02:33:06] Caller 22:  
+On your book, the mending of the government,
+
+[02:33:08] Wayne Green:  
 Right.
 
-[02:33:34] Caller 22:  
-Those that can teach and those that can't do. Right.
+[02:33:08] Caller 22:  
+Fixing what's wrong with the government.
+
+[02:33:10] Wayne Green:  
+Yeah.
+
+[02:33:10] Caller 22:  
+Why are you not in the running for president?
+
+[02:33:14] Wayne Green:  
+I'm not a good administrator.
+
+[02:33:17] Caller 22:  
+Ah, well, we'll vote for you. Art, thank you for your time.
+
+[02:33:19] Wayne Green:  
+No, you don't want me in there running things. I have ideas. I do a lot of research, a lot of reading, and then I say put it all together and say, okay, here's what the best ideas that I have found anywhere in the world on these things.
+
+[02:33:33] Caller 22:  
+Right. Those that can, teach, and those that can't, do.
+
+[02:33:37] Wayne Green:  
+Right.
 
 [02:33:38] Art Bell:  
 All right, sir. Thank you.
@@ -3517,7 +3559,19 @@ All right, sir. Thank you.
 Thank You.
 
 [02:33:40] Art Bell:  
-Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First-time caller line, you're on the air with Wayne Green. Hello.
+Take care.
+
+[02:33:42] Unknown Speaker 1 (recording):  
+Call the Wild Card Lines, area 702-727-1295.
+
+[02:33:47] Art Bell:  
+Thank you. East of the Rocky-
+
+[02:33:49] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
+
+[02:33:57] Art Bell:  
+First-time caller line, you're on the air with Wayne Green. Hello.
 
 [02:34:00] Caller 23 (Steve):  
 Good morning, Art. Good morning, Wayne.

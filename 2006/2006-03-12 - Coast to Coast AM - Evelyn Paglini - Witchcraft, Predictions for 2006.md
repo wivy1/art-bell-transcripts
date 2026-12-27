@@ -1124,10 +1124,10 @@ All at once, huh?
 Yeah.
 
 [01:08:41] Art Bell:  
-This is going to happen all at once. Are we going to
+This is going to happen all at once. Are we going to-
 
 [01:08:44] Evelyn Paglini:  
-Two thousand six two thousand seven two thousand eight? The next.
+2006, 2007, 2008. The next three.
 
 [01:08:47] Art Bell:  
 Would you like to offer any items that we can look for that, if that happens, then then obviously the rest of this is unfolding, or is it just a done deal?

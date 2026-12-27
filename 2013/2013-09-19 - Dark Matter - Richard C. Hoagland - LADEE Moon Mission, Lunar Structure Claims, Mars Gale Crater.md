@@ -2130,19 +2130,31 @@ All right. This is a beautiful mosaic shot with the onboard camera of our little
 It is gorgeous,
 
 [02:16:24] Richard C. Hoagland:  
-And it's got all kinds of really cool instrumentation. Everything you ever wanted to know about Mars environment, or Mars atmosphere, or surface composition, or the ruins of an ancient civilization. This robot can tell us, and what it's been doing for the last year since August six twenty.
+And it's got all kinds of really cool instrumentation. Everything you ever wanted to know about Mars environment, or Mars atmosphere, or surface composition, or the ruins of an ancient civilization.
+
+[02:16:39] Art Bell:  
+Hmm.
+
+[02:16:39] Richard C. Hoagland:  
+This robot can tell us. And what it's been doing for the last year since August 6, 2012-
 
 [02:16:47] Art Bell:  
-Looks like it's sitting. Looks like it's sitting on somebody's old terrace. How's that for
+Looks like it's sitting- Looks like it's sitting on somebody's old terrace. How's that for
 
 [02:16:52] Richard C. Hoagland:  
-Well? It is sitting on a bunch of like flagstones. Very good.
+It- Well, it is
+
+[02:16:53] Art Bell:  
+Seeing stuff?
+
+[02:16:53] Richard C. Hoagland:  
+Sitting on a bunch of, like, flagstones. Very good.
 
 [02:16:55] Art Bell:  
-That's what I said.
+That's what I said, terrace.
 
 [02:16:56] Richard C. Hoagland:  
-Terrace are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part 1 and part 2 of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old Apache saying, right?
+Which are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part 1 and part 2 of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old Apache saying, right?
 
 [02:17:23] Art Bell:  
 Not really.

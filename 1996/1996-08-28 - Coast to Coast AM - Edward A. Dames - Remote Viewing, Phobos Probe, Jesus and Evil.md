@@ -80,10 +80,16 @@ All right. So we were talking about protocols for doing this remote viewing,
 And by protocols, I mean that the discovery availed itself of the natural process by which unconscious communicates with conscious awareness, and this became a set of instructions, a recipe, if you will, that if followed rigorously, just like grammar is followed in language, allowed us to hold on to a target at a distance, information, details, specific details a target. Hold on to the target and continue to produce details, while at the same time recognizing, allowing us to recognize when our imagination was entering into the picture, or our personal analysis, our biased opinions about the data, was starting to overlay the information. So this technique became extremely valuable as a military intelligence tool, and I've mentioned this in earlier programs.
 
 [00:04:55] Art Bell:  
-Mm And the military used it for how many years?
+Mm-hmm. And the military used it for how many years?
 
 [00:05:00] Edward A. Dames:  
-It was used. The team existed from 1977 in the army to 1986 as an army team, and then from 86. about eighty nine as a Defense Intelligence Agency team, and then the CIA took the remnants of the team and researched with it. They did not use it for operations.
+It was used. The team existed from 1977 in the Army to 1986 as an Army team, and then from '86 to about '89 as a Defense Intelligence Agency team.
+
+[00:05:23] Art Bell:  
+Mm.
+
+[00:05:23] Edward A. Dames:  
+And then the CIA took the remnants of the team and researched with it. They did not use it for operations.
 
 [00:05:30] Art Bell:  
 Okay, and until recently, nobody in America knew that all of that had been going on. All the news is fairly recent about remote viewing that they did in fact do it. They seem to suggest they are ending the program, but to me, if the program worked, I would rather imagine that right now, secretly, it would still be going on. What do you imagine?

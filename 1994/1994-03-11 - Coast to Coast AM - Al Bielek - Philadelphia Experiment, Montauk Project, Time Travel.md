@@ -808,15 +808,15 @@ Not totally. They say it could go with the right hardware. It could go to anothe
 So then the object actually did not leave this time. It just began the transition that would be time travel if you continued.
 
 [00:57:47] Al Bielek:  
-Correct. That was the approach at that time, and the mathematics that supported it was very involved. Involved earlier work that had been done by many people. I won't go into the history of it, but one of the principles that set up the math was a Dr. David Hilbert from Germany, who was famous for his multiple space, multiple reality mathematics, and Dr. John von Neumann, who himself was a premier mathematician. In many respects, I think he was ahead of Einstein because he could build hardware. Einstein didn't know what transistor or tube from a screwdriver. He was an excellent theoretician, but he knew nothing of practical matters in terms of designing equipment, yeah,
+Correct. That was the approach at that time, and the mathematics that supported it was very involved. Involved earlier work that had been done by many people. I won't go into the history of it, but one of the principles that set up the math was a Dr. David Hilbert from Germany, who was famous for his multiple space, multiple reality mathematics, and Dr. John von Neumann, who himself was a premier mathematician. In many respects, I think he was ahead of Einstein because he could build hardware. Einstein didn't know a transistor or a tube from a screwdriver. He was an excellent theoretician, but he knew nothing of practical matters in terms of designing equipment.
 
 [00:58:30] Art Bell:  
-Not not hands-on,
+Yeah, not not hands-on.
 
 [00:58:32] Al Bielek:  
-Right? Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for 3 years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three unnamed.
+Right. Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for 3 years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three I named.
 
-Einstein, just as a curiosity, also left Germany in 1930, but he did not go directly to the institute, and he went actually to Caltech and taught there for a number of years, 3 years, and was in Pasadena, California. And it's a long story how he got out of Germany. He was smuggled out by friends, the National Socialists Party did not want him to leave. They considered him a national asset. But after 3 years in the West Coast, he was invited to join the Institute in 1933, and he did. He was ailed to his death in 55.
+Einstein, just as a curiosity, also left Germany in 1930, but he did not go directly to the institute, and he went actually to Caltech and taught there for a number of years, 3 years, and was in Pasadena, California. And it's a long story how he got out of Germany. He was smuggled out by friends, the National Socialists Party did not want him to leave. They considered him a national asset. But after 3 years in the West Coast, he was invited to join the Institute in 1933, and he did. And he was there till his death in '55.
 
 [00:59:27] Art Bell:  
 So you had some of the best minds in the world at that time working on the project.
