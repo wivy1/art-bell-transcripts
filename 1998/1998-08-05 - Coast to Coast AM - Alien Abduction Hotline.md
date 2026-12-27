@@ -2170,16 +2170,28 @@ Well, it doesn't happen with them. They don't have sickness anymore. They don't 
 Well, that would go. Thank you very much. That would go along with a book called Forbidden Archeology, which has found things all over the world that simply don't belong here. They date to a time that simply can't be. It does not fit in with what we, what our model of science suggests about the evolution of man. Things that are way older than they ought to be, even discs, metal discs. I remember that. I really need to get hold of the author who wrote Forbidden Archeology and have him on the show. So, if anybody out there has contact info, send it to me. My, my, my. On my abductor line, you're on the air.
 
 [02:52:42] Caller 21:  
-Hello. Hello. I'm calling from Miami Beach.
+Hello.
+
+[02:52:44] Art Bell:  
+Hello.
+
+[02:52:44] Caller 21:  
+I'm calling from Miami Beach.
 
 [02:52:46] Art Bell:  
 Miami Beach, Florida.
 
 [02:52:48] Caller 21:  
-Yes. WINZ Yes. Well, I've been listening to the radio, and when I was about eight years old, my mother noticed on my rear that I had like a missing section of skin.
+Yes.
+
+[02:52:48] Art Bell:  
+WINZ.
+
+[02:52:49] Caller 21:  
+Yes. Well, I've been listening to the radio, and when I was about eight years old, my mother noticed on my rear that I had like a missing section of skin. And what happened-
 
 [02:53:07] Art Bell:  
-A missing section of your buttocks?
+A missing- a missing section of your buttocks?
 
 [02:53:10] Caller 21:  
 Yes.
@@ -2188,31 +2200,31 @@ Yes.
 Oh my!
 
 [02:53:13] Caller 21:  
-Oh, I still have it. Happened when I was eight.
+Oh, I still have it. That happened when I was eight.
 
 [02:53:17] Art Bell:  
-Is it a large missing section or just like?
+Is it a large missing section or just like a-
 
 [02:53:21] Caller 21:  
 It was about half a fist.
 
 [02:53:25] Art Bell:  
-Half a fist?
+Half a fifth?
 
 [02:53:26] Caller 21:  
-Yes, not so deep, right? But about half the size of a fist. And when I was
+Yes, not so deep, right? But about half the size of a fist. And when I was-
 
 [02:53:33] Art Bell:  
-Oh, I see, of a fist. I'm sorry.
+Of a- oh, I see, of a fist. I'm sorry.
 
 [02:53:35] Caller 21:  
-Yes, not a.
+Yes, not a f-
 
 [02:53:36] Art Bell:  
 Well, that's a big missing piece of your butt.
 
 [02:53:38] Caller 21:  
-Yeah. Well, well, good stranger. When I was about 18 or 19.
+Yeah. Well, well, it gets stranger. When I was about 18 or 19.
 
 [02:53:44] Art Bell:  
 Yes.

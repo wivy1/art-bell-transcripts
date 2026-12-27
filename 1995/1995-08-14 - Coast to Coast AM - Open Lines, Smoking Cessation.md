@@ -641,13 +641,28 @@ No, just like a heavy one.
 No, not a heavy one. No.
 
 [00:52:12] Caller 9 (Eric):  
-I was wondering if you ever heard of the fa fa fa we connection.
+I was wondering if you ever heard of the fa fa fooey connection.
 
 [00:52:15] Art Bell:  
-No. Call the wildcard lines area 702-727-1295. Our fa fa. I see. On the west of the Rockies line, you're on the air. Good morning.
+No.
+
+[00:52:17] Unknown Speaker 1 (recording):  
+Call the wildcard lines, area 702-727-1295.
+
+[00:52:23] Caller 9 (Eric):  
+Our fa fa foo-
+
+[00:52:24] Art Bell:  
+I see. On the west of the Rockies line, you're on the air. Good morning.
 
 [00:52:29] Caller 10 (Todd):  
-Good morning, it's Todd, Berkeley again, KFO. Hello. About the V-chip, somebody called in earlier.
+Good morning, Art. It's Todd in Berkeley again, KSFO.
+
+[00:52:32] Art Bell:  
+Hello.
+
+[00:52:33] Caller 10 (Todd):  
+About the V-chip, somebody called in earlier.
 
 [00:52:35] Art Bell:  
 Yes.
