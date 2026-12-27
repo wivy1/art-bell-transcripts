@@ -950,7 +950,7 @@ And in fact, your guest last night, Dr. Kaku, was talking about our being about 
 Type one, yes.
 
 [00:51:12] James V. Hardt:  
-And we've got maybe a fifty-fifty chance of making it.
+And we've got maybe a 50-50 chance of making it.
 
 [00:51:16] Art Bell:  
 Well, I should warn you that in the past he's given much poorer odds.
@@ -965,7 +965,7 @@ I mean -
 Yeah.
 
 [00:51:26] Art Bell:  
-Like one in a million or something awful. So that was somewhat -
+Like 1 in 1 million or something awful. So that was somewhat -
 
 [00:51:30] James V. Hardt:  
 Encouraging.

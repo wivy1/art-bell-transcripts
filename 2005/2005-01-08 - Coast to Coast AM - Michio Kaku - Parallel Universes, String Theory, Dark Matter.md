@@ -1116,7 +1116,7 @@ Well, I think that one reason, perhaps, why we don't see lots of aliens in outer
 Yes, being absolutely honest, this is the sad, hard to take part, folks. The hopeful part is that we could get to be a Type One. The downside of this is that the odds of a zero getting to a one, especially through this dangerous period that we're in right now, are approximately what, Professor?
 
 [01:38:39] Michio Kaku:  
-Well, my friend Sir Martin Rees, who's the Royal Astronomer of England, tried to make that estimate, and he put it at fifty-fifty.
+Well, my friend Sir Martin Rees, who's the Royal Astronomer of England, tried to make that estimate, and he put it at 50-50.
 
 [01:38:48] Art Bell:  
 Oh,
@@ -1128,7 +1128,7 @@ I think it's a little bit generous.
 Oh,
 
 [01:38:50] Michio Kaku:  
-But he, the Royal Astronomer of Great Britain, put it at fifty-fifty that we'll make Type One.
+But he, the Royal Astronomer of Great Britain, put it at 50-50 that we'll make Type One.
 
 [01:38:55] Art Bell:  
 Well, it's extremely optimistic. Some of the numbers you imagined, oh, I don't know, a year or so ago, much worse,
