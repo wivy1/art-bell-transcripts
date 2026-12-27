@@ -554,15 +554,21 @@ Yes, we do. That's a result by a Martian geologist, Peter Schultz. He had he was
 Uh-huh. With that evidence independently gathered and the new photographic evidence or enhanced photographic evidence showing that this face has not one eye but two, has one on the other side, and so forth and so on. Then, when you begin to calculate the odds that this face is not natural, what do you come up with?
 
 [01:24:44] Tom Van Flandern:  
-Well, the combined odds of all these tests being passed are rather overwhelming. Four of the tests, four of the eight tests I mentioned, stand on their own two feet as statistically significant all by themselves without the help of their of the others. So even just the location and orientation tests alone by themselves have enough statistical significance to say we ought to be paying attention to the likelihood that an object as interesting as the face was built right on the equator or appears right on the equator. That's unlikely to happen by chance. But when you look at something like bilateral symmetry, the chances of that happening-remember the shadowed side resembling a mere human face-yes, by rights we should be looking at desert sand rubble and not a symmetric human face. The odds against that are almost incalculably large.
+Well, the combined odds of all these tests being passed are rather overwhelming. Four of the tests, four of the eight tests I mentioned, stand on their own two feet as statistically significant all by themselves without the help of their of the others. So even just the location and orientation tests alone by themselves have enough statistical significance to say we ought to be paying attention to the likelihood that an object as interesting as the face was built right on the equator or appears right on the equator. That's unlikely to happen by chance. But when you look at something like bilateral symmetry, the chances of that happening- remember the shadowed side resembling a mere human face?
+
+[01:25:39] Art Bell:  
+Yes.
+
+[01:25:42] Tom Van Flandern:  
+By rights we should be looking at desert sand or rubble and not a symmetric human face. The odds against that are almost incalculably large.
 
 [01:25:53] Art Bell:  
 50 million to 1.
 
-[01:25:56] Tom Van Flandern:  
-Perhaps so.
+[01:26:00] Tom Van Flandern:  
+Well taken. Perhaps so.
 
-[01:25:57] Art Bell:  
+[01:26:03] Art Bell:  
 So you have been sort of issuing warnings to people: get ready, because if they do some good high resolution imaging of the Cydonia region, there's going to be big, big shock for the world, and part of the shock, of course, is going to be as you explained right at the end of the last hour, that if Mars was the moon of the larger planet, and whoever lived on that planet built this face to be seen from that planet, as it reasonably seems they would, and the face is humanoid, then there is every chance that whoever lived on that planet, as recently as 3 million years ago, was looking for a new home, and of course we would be the third rock from the sun. Close by would be their best opportunity. We already know they would have to be space-faring people, for they could not have built the face, so they could travel in space. Would they have had? Now I understand we're getting into the area of conjecture, but would they have had warning of what was going to occur to their planet, Doctor? Enough warning that they could have, in effect, seeded Earth with life. Us.
 
 [01:27:17] Tom Van Flandern:  
