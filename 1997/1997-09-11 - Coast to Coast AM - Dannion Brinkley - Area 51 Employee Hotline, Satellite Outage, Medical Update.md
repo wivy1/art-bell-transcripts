@@ -1082,7 +1082,7 @@ I've got it. All right. Well, you've been a very, very interesting caller, and I
 I will do so.
 
 [01:08:29] Art Bell:  
-All right. Thank you very much. Take care. There is a future Area 51 employer present employee present time traveler. I don't know. He sounded pretty good, huh? I've got to give him a good seven or eight, maybe even better than an eight on a scale of ten. What do you think? East of the Rockies, you're on the air. Good morning. Hello there.
+All right. Thank you very much. Take care. There is a future Area 51 employer present employee present time traveler. I don't know. He sounded pretty good, huh? I've got to give him a good 7 or 8, maybe even better than an 8 on a scale of 10. What do you think? East of the Rockies, you're on the air. Good morning. Hello there.
 
 [01:08:51] Caller 3:  
 Yes. Hello.
@@ -1316,13 +1316,13 @@ You too, huh? And did you hear my time caller a minute ago?
 I, yes, I heard your time caller.
 
 [01:16:10] Art Bell:  
-And on a scale of ten, what did you think of his credibility?
+And on a scale of 10, what did you think of his credibility?
 
 [01:16:14] Caller 4 (Boris):  
-Somehow six comes into my mind. I don't know why.
+Somehow 6 comes into my mind. I don't know why.
 
 [01:16:17] Art Bell:  
-Only a six.
+Only a 6.
 
 [01:16:18] Caller 4 (Boris):  
 Yeah.

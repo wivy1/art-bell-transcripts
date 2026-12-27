@@ -58,19 +58,19 @@ And what a what a you know a great thing. Have you had a chance to see the movie
 I'm dying to see the movie The Fifth Element.
 
 [00:16:09] Caller 1 (Mark):  
-Would you like to hear Mark's scale of one to ten?
+Would you like to hear Mark's scale of 1 to 10?
 
 [00:16:11] Art Bell:  
 I would, sir.
 
 [00:16:13] Caller 1 (Mark):  
-A six.
+A 6.
 
 [00:16:14] Art Bell:  
-A six.
+A 6.
 
 [00:16:14] Caller 1 (Mark):  
-A six.
+A 6.
 
 [00:16:15] Art Bell:  
 That sounds. I would put that in the almost in the disappointed territory. Not quite, I guess, but.

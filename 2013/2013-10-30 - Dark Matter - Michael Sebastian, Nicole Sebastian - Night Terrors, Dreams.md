@@ -121,10 +121,10 @@ Night terror could probably best be described as a nightmare on steroids, and it
 All right. Do you differentiate between a night terror and a, you know, just a bad dream, or a scary dream, or are they all one and the same? A nightmare. In other words, any difference between a night terror and a nightmare?
 
 [00:22:07] Michael Sebastian:  
-Yeah, I'd put them on a scale of one to ten. Let's quantify it. And we all have nightmares. Who hasn't had a nightmare? And it could be as simple as, you know, having a blowup with your boss, and you wake up thinking, oh my god, I'm glad that was a dream. And but a night terror is something that we're actually almost afraid to go back to sleep because it was so traumatic. So a nightmare might be a six on a scale one to ten. A night terror is a ten.
+Yeah, I'd put them on a scale of 1 to 10. Let's quantify it. And we all have nightmares. Who hasn't had a nightmare? And it could be as simple as, you know, having a blowup with your boss, and you wake up thinking, oh my god, I'm glad that was a dream. And but a night terror is something that we're actually almost afraid to go back to sleep because it was so traumatic. So a nightmare might be a 6 on a scale 1 to 10. A night terror is a 10.
 
 [00:22:35] Art Bell:  
-A ten.
+A 10.
 
 [00:22:36] Michael Sebastian:  
 Mm-hmm.

@@ -61,19 +61,19 @@ And more general systems which are able to do a wide variety of jobs, like say a
 We wish, yes.
 
 [00:09:11] Marcus Hutter:  
-And so we should distinguish whether we talk about narrow AI for particular tasks or general AI like we humans can do. So if we only talk about narrow AI, so we have speech recognition capacity on a scale between zero and ten, and say humans are maybe nine or ten or so.
+And so we should distinguish whether we talk about narrow AI for particular tasks or general AI like we humans can do. So if we only talk about narrow AI, so we have speech recognition capacity on a scale between 0 and 10, and say humans are maybe 9 or 10 or so.
 
 [00:09:29] Art Bell:  
 Okay.
 
 [00:09:29] Marcus Hutter:  
-Then I would say Siri is maybe on a level of seven already.
+Then I would say Siri is maybe on a level of 7 already.
 
 [00:09:34] Art Bell:  
 Oh, but not in AI. You're just talking about speech recognition.
 
 [00:09:40] Marcus Hutter:  
-Exactly, only on this narrow task, speech recognition. While for chess, for instance, on a scale from zero to ten, we are already at ten. But for face recognition, on this scale, maybe we are at the level of three, maybe. And for car driving, maybe we are also at three or four. And for other tasks like cooking, we are one, maybe or two.
+Exactly, only on this narrow task, speech recognition. While for chess, for instance, on a scale from 0 to 10, we are already at 10. But for face recognition, on this scale, maybe we are at the level of 3, maybe. And for car driving, maybe we are also at 3 or 4. And for other tasks like cooking, we are 1, maybe or 2.
 
 [00:10:00] Art Bell:  
 Right. Got it. Okay. So, at the moment, what would you say is state of the art?

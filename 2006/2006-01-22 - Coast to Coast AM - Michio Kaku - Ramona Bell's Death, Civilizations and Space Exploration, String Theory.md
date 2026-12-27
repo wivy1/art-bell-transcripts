@@ -456,7 +456,7 @@ Might they not regard such behavior as not worthy? In other words, that maybe th
 Well, it's conceivable. Many science fiction stories are based on that fact. The point is that Type Zero civilizations are probably still quite savage. They're just coming out of the swamp. They have all the signs of the savagery of the swamp. You know, fundamentalism and sectarianism and racial strife, you know. By the time you're Type One, you are planetary.
 
 [01:15:04] Art Bell:  
-Professor, maybe you can answer where we are. If there was a scale of one to ten, ten being when you made Type One, where are we on that scale, roughly?
+Professor, maybe you can answer where we are. If there was a scale of 1 to 10, 10 being when you made Type One, where are we on that scale, roughly?
 
 [01:15:16] Michio Kaku:  
 Well, Carl Sagan tried to answer that question. He put it at 0.7.

@@ -953,10 +953,10 @@ But the effects, the end effects, I don't know. They'd be perhaps more severe, b
 Yes, it would. And I, you know, I really, you know, I don't know the timing exactly, but I do believe that we are on the verge. With all of the things that have been going on with Yellowstone, with all of that activity, and volcanic activity around the world is now the greatest that it's been in more than 500 years.
 
 [01:34:23] Art Bell:  
-Well, how much in the real world? How much more concerned should we be about what you've just told me about Yellowstone? You know, the people burning their feet, the cordoned-off areas, the government not much talking about it. I mean, what level of concern should we have on a scale of one to ten?
+Well, how much in the real world? How much more concerned should we be about what you've just told me about Yellowstone? You know, the people burning their feet, the cordoned-off areas, the government not much talking about it. I mean, what level of concern should we have on a scale of 1 to 10?
 
 [01:34:48] Robert Felix:  
-I would be concerned right now on let's say a number five because it's because the earthquake activity has picked up because it is acting in ways that it hasn't acted in recorded history. But you know, it's too bad that we don't have more information to go on. The last time it actually exploded, and this could be a small one too, about 13,800 years ago, there was a explosion in one of the lakes where one of those lava domes built up, like is building up now.
+I would be concerned right now on let's say a number 5 because it's because the earthquake activity has picked up because it is acting in ways that it hasn't acted in recorded history. But you know, it's too bad that we don't have more information to go on. The last time it actually exploded, and this could be a small one too, about 13,800 years ago, there was a explosion in one of the lakes where one of those lava domes built up, like is building up now.
 
 [01:35:22] Art Bell:  
 Yes,
@@ -1748,7 +1748,7 @@ Yes, but of course, with the Yellowstone occurrence, we're talking about a far d
 I hate even talk about that because that's hard to even comprehend.
 
 [02:25:19] Art Bell:  
-Well, and yet you felt obviously compelled to discuss it to some degree tonight, and that's why I kind of probed you and said, "Look, how serious is the latest news about Yellowstone?" You're saying five on a scale of ten, maybe.
+Well, and yet you felt obviously compelled to discuss it to some degree tonight, and that's why I kind of probed you and said, "Look, how serious is the latest news about Yellowstone?" You're saying 5 on a scale of 10, maybe.
 
 [02:25:30] Robert Felix:  
 I think so, because of all of the earthquakes and all of the things that are indeed going on.

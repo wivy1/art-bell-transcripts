@@ -563,7 +563,7 @@ Yes. On the current track, I assume you're watching it very carefully, Lyn.
 Sure am.
 
 [00:57:18] Art Bell:  
-On a scale of one to ten, how poor does it look for the city of New Orleans now?
+On a scale of 1 to 10, how poor does it look for the city of New Orleans now?
 
 [00:57:24] Lyn Whitlake:  
 Well, right now, as close as this thing is in, a slight jog this way or that way could make a lot of difference. And sometimes these hurricanes do tend to make a slight jog as they cross the coast.

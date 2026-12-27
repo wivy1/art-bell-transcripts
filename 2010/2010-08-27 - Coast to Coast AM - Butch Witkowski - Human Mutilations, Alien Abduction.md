@@ -81,7 +81,7 @@ Well, abduction itself is wild. I, of course, have interviewed Travis Walton a n
 Yes. Yes.
 
 [00:18:05] Art Bell:  
-How would you rate that in the, I don't know, on a scale of one to ten in the abduction stories?
+How would you rate that in the, I don't know, on a scale of 1 to 10 in the abduction stories?
 
 [00:18:13] Butch Witkowski:  
 I would say it's definitely an 8.

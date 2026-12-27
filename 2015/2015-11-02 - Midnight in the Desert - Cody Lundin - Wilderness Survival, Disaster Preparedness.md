@@ -416,7 +416,7 @@ Obviously you did it. But again, my question is: for me, if I started out and I 
 Well, again, we're starting slow. I mean, callus tissue. I don't have the, you know, I don't know how quick calluses grow. Let's say that you could feel definite results within just a few weeks.
 
 [00:38:58] Art Bell:  
-And the amount of pain, the amount of pain involved in those definite results, would be on a scale of one to ten?
+And the amount of pain, the amount of pain involved in those definite results, would be on a scale of 1 to 10?
 
 [00:39:04] Cody Lundin:  
 The pain never ends. You know, when you go barefoot in Arizona, you deal with pain.
