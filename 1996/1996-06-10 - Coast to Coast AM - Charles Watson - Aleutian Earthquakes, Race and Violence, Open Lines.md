@@ -2763,7 +2763,7 @@ Well, I know about triangular things that make no noise, but the one I saw was b
 You're listening to the CBC Radio Network.
 
 [02:26:01] Art Bell:  
-Good morning, everybody. Good to be here. If you'd like to join us online, you're welcome to do so. We're in a chat room on AOL. Just go on AOL and hit keyword and type Art Bell A R T B E L L, and then go into the Grassy Knoll chat room. There I am. So join us if you will. There is an ongoing discussion of many things in there right now. And east of the Rockies, you're on the air. Good morning. Going once, going twice, gone like the wind. West of the Rockies, you're on the air. Hi.
+Good morning, everybody. Good to be here. If you'd like to join us online, you're welcome to do so. We're in a chat room on AOL. Just go on AOL and hit keyword and type Art Bell, A R T B E L L, and then go into the Grassy Knoll chat room. There I am. So join us if you will. There is an ongoing discussion of many things in there right now. And east of the Rockies, you're on the air. Good morning. Going once, going twice, gone like the wind. West of the Rockies, you're on the air. Hi.
 
 [02:26:36] Art Bell:  
 Hello there.

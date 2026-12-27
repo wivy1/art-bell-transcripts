@@ -388,7 +388,7 @@ But, but it bears great a great deal of relevance, given the fact that there wer
 Look, in-including two military, the one that got me was the two military pilots, jocks who were in a commercial aircraft and said without equivocation that was a missile, period.
 
 [00:55:23] Caller 11:  
-Yeah, and and you know the other thing was I don't know if you've heard this I don't know it got to be classified a rumor I suppose but on KSFO somebody called in who had been to Paris and said that an Israeli newspaper published in Paris, two days after the crash had stated that it was in fact shot down by accident by the U S military, and the very next day, huge noise was made about Jonathan Pollard being released, and his wife went on a hunger strike.
+Yeah, and and you know the other thing was I don't know if you've heard this I don't know it got to be classified a rumor I suppose but on KSFO somebody called in who had been to Paris and said that an Israeli newspaper published in Paris, two days after the crash had stated that it was in fact shot down by accident by the U.S. military, and the very next day, huge noise was made about Jonathan Pollard being released, and his wife went on a hunger strike.
 
 [00:55:55] Art Bell:  
 Well, the Israelis know a lot about military attacks by accident. I'm recalling a ship of ours that got wiped out
@@ -1636,7 +1636,7 @@ Yeah, yeah. I'll read you what I've got.
 Thank you.
 
 [02:00:08] Art Bell:  
-Yes, here it is: UFO confrontation in the Southwest last night. Question mark D R. Early this morning, between eight fifteen and eight forty-five, a newscaster on Las Vegas radio station KJUL announced between songs that quote the National UFO Research Department is seeking witnesses to an event in the Southwest that occurred last night that could be described as a battle between people on the ground and a hovering craft. He was adamant the story was real. I called the station who indicated the programming was syndicated from satellite originated with Westwood One in the L A area. Maybe it was on the Leykis show. Anyway, I contacted Westwood One. They told me they'd investigate the matter get back to me tomorrow. So he also contacted CNN in Atlanta who had no record of the story. So anybody know anything about it? Signed Wayne in Las Vegas, east of the Rockies. You're on the air. Hello.
+Yes, here it is: UFO confrontation in the Southwest last night. Question mark D R. Early this morning, between eight fifteen and eight forty-five, a newscaster on Las Vegas radio station KJUL announced between songs that quote the National UFO Research Department is seeking witnesses to an event in the Southwest that occurred last night that could be described as a battle between people on the ground and a hovering craft. He was adamant the story was real. I called the station who indicated the programming was syndicated from satellite originated with Westwood One in the L.A. area. Maybe it was on the Leykis show. Anyway, I contacted Westwood One. They told me they'd investigate the matter get back to me tomorrow. So he also contacted CNN in Atlanta who had no record of the story. So anybody know anything about it? Signed Wayne in Las Vegas, east of the Rockies. You're on the air. Hello.
 
 [02:01:11] Caller 28 (Paul):  
 Hello, Art.

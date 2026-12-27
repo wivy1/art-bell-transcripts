@@ -140,7 +140,7 @@ No, no, I they went to take my ticket because of my hacking stuff.
 Yes,
 
 [00:16:23] Kevin Mitnick:  
-But I went to a hearing in D C. It cost me like 20 grand,
+But I went to a hearing in D.C. It cost me like 20 grand,
 
 [00:16:28] Art Bell:  
 Right?

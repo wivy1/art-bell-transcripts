@@ -1297,7 +1297,7 @@ All right, buddy. Take care.
 Thank you.
 
 [02:24:23] Art Bell:  
-And by the way, if you want to reach me, I'm Art Bell A-R-T-B-E-L-L at AOL dot com or Art Bell at MindSpring dot com. That's probably the better way to go. Art Bell at MindSpring, M-I-N-D-S-P-R-I-N-G. So that's Art Bell at MindSpring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air.
+And by the way, if you want to reach me, I'm Art Bell, A-R-T-B-E-L-L, at AOL dot com or Art Bell at MindSpring dot com. That's probably the better way to go. Art Bell at MindSpring, M-I-N-D-S-P-R-I-N-G. So that's Art Bell at MindSpring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air.
 
 [02:24:54] Caller 29 (Sam):  
 Hi. Hey, Art.

@@ -1295,7 +1295,7 @@ I do have some assistance, maybe, on this. In my perusal on the web, can I menti
 Sure.
 
 [01:44:53] Caller 13 (Ron):  
-I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective entity.
+I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A, ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective entity.
 
 [01:45:51] Art Bell:  
 Mm-hmm.
@@ -1577,7 +1577,7 @@ All right, that's
 Okay. That's that.
 
 [02:06:29] Art Bell:  
-Now wait, wait, wait, wait, wait, wait. No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech T E C H P O Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years.
+Now wait, wait, wait, wait, wait, wait. No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech, T E C H, P.O. Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years.
 
 [02:06:52] Edward A. Dames:  
 A couple more years.

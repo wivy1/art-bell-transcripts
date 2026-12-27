@@ -989,7 +989,7 @@ What hope is there? On that note, hold on. One thing I do know is we'll be back 
 Well, this is odd. I had the fax a little while ago regarding Bexar County. That's where San Antonio, Texas, is, and that would be a logical location to hear about these creatures. If it were coming from the just a thought, San Antone. Art, can you get Robert's internet address again, please? And it's Keith. This may be my web page, Keith. So, what is your internet address?
 
 [01:33:58] Robert Ghost Wolf:  
-It's Ryan Net R Y A N N E T dot com slash Wolf Lodge.
+It's Ryan Net, R Y A N N E T, dot com slash Wolf Lodge.
 
 [01:34:06] Art Bell:  
 All right, there it is. And this question for you: "Will you please ask Mr. Ghost Wolf if he would want to live in Northern California right now? A simple yes or no will do." Signed, Nervous in Palo Alto.

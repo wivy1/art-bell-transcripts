@@ -1014,7 +1014,7 @@ Same availability.
 All right, that's 1-800-898-0284. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a, what's a get hold of William type address?
 
 [02:13:55] William Thomas:  
-They can email me at willthomas@telus.net. That's t e l u s dot net. Will Thomas, one word, at Telus t e l u s dot net.
+They can email me at willthomas@telus.net. That's t e l u s dot net. Will Thomas, one word, at Telus, t e l u s, dot net.
 
 [02:14:12] Art Bell:  
 All right, Will Thomas, W-I-L-L-T-H-O-M-A-S, right?
