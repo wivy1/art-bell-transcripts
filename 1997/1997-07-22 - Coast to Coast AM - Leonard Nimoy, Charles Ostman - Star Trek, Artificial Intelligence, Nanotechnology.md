@@ -1244,10 +1244,16 @@ Probably, most likely, not being at odds with us, rather than putting the ideas 
 Yes. All right. Suppose it said all that, and still we plow forth. At some point, it would make a decision in our behalf, one that we might not necessarily be all that pleased about.
 
 [01:20:57] Caller 13 (Cyrus):  
-Well, that's one view. I think it could be a beautiful thing. I think it could point out the inherent untruths of our reality and the world.
+Well, that's one view. I think it could be a beautiful thing. I think it could point out the inherent untruths of our reality-
+
+[01:21:05] Art Bell:  
+Yes, but since-
+
+[01:21:05] Caller 13 (Cyrus):  
+And would force the world to take another look.
 
 [01:21:06] Art Bell:  
-Since when? You're right. It could, but since when do we listen to such proclamations, no matter who they come from?
+Yeah, but, sir, since when? You're right. It could, but since when do we listen to such proclamations, no matter who they come from?
 
 [01:21:14] Caller 13 (Cyrus):  
 We're going to have to start, truly, and you're really helping to do that. You're bringing things to the forefront of consciousness that have never before been able to be aired. And

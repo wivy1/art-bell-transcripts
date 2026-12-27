@@ -1100,16 +1100,28 @@ Yeah, really. Yeah.
 He is one of our kind of Tesla tinkerers. Brad Perry is one of the few people that actually understand Nikola Tesla and has made some of his gadgets work.
 
 [02:09:48] Caller 1 (Brad):  
-Well, a few. Yeah, I have got several thousand questions, but the first one is: I know it's too bad that Ron's left because there's something that I wanted to ask about. There's a kick in that thing now because the equator has moved and the face is
+Well, a few. Yeah, I have got several thousand questions, but the first one is: I know it's too bad that Ron's left because there's something that I wanted to ask about. There's a kick in that thing now because the equator has moved and the face is north now.
 
 [02:10:09] Richard C. Hoagland:  
-North now.
+Mm-hmm.
 
 [02:10:10] Caller 1 (Brad):  
-And the kinds of questions I've got is there seems to be a mathematical relationship here between where it is now and where it was. That's right, and that's kind of frightening because that indicates that there just may have been a well, what to call it, but a mechanical reason for it to be set at that angle.
+And the kinds of questions I've got is there seems to be a mathematical relationship here between where it is now and where it was.
+
+[02:10:19] Richard C. Hoagland:  
+That's right.
+
+[02:10:20] Caller 1 (Brad):  
+And-
+
+[02:10:21] Richard C. Hoagland:  
+Oh, Brad-
+
+[02:10:22] Caller 1 (Brad):  
+That's kind of frightening because that indicates that there just may have been a well, what to call it, but a mechanical reason for it to be set at that angle.
 
 [02:10:32] Richard C. Hoagland:  
-Oh, Brad, you are brilliant. All right, are you following what he's saying?
+Oh, Brad, you are brilliant. All right? Art, are you following what he's saying?
 
 [02:10:37] Art Bell:  
 Yes, I think so.

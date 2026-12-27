@@ -499,10 +499,16 @@ All right. Go ahead.
 Robert Morning Sky. I did receive your letter. Thank you. I also would like to know: Is there any way of getting? Are you planning on putting any of these books on tape?
 
 [00:51:44] Robert Morning Sky:  
-Would very much like to put all the information that we have. The original Terra Papers documents is over 1,500 pages, and obviously to print something like that gets to be quite monumental in cost. We have literally thousands of pages of research. Which, assuming we can find the wherewithal to produce the tapes or the printing or even the video, you know, perhaps the video version of it, I would like to. Yes, but at the moment, you know, it's about recuperation and basically staying out of the limelight. And yeah,
+I would very much like to put all the information that we have. The original Terra Papers documents is over 1,500 pages, and obviously to print something like that gets to be quite monumental in cost.
+
+[00:51:56] Art Bell:  
+Mm. Mm.
+
+[00:51:58] Robert Morning Sky:  
+We have literally thousands of pages of research. Which, assuming we can find the wherewithal to produce the tapes or the printing or even the video, you know, perhaps the video version of it, I would like to. Yes, but at the moment, you know, it's about recuperation and basically staying out of the limelight. And-
 
 [00:52:21] Art Bell:  
-She was staying way out. I think that'd be a good idea. She was she was talking about on tape.
+Yeah, she was- Staying way out, I think that'd be a good idea. She was talking about on tape.
 
 [00:52:27] Robert Morning Sky:  
 I think that's probably very plausible to sit and to narrate or read from the papers. What we have is very plausible. I think it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
