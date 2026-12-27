@@ -11,10 +11,10 @@ Hi, everybody. I am Art Bell, and tonight we've got Whitley Strieber here. He's 
 I'm not sure I'm ever going to be able to listen to that again without thinking of what the lady said. The garbage cans falling down stairs. That's funny. We'll find something else eventually. Whitley Strieber is a friend of many, many, many years. He's the host of Dreamland. He is a prolific author. Has written many things. Probably most famous for Communion, I suppose. Do you think that's true, Whitley?
 
 [00:02:22] Whitley Strieber:  
-Yeah, I would think so. Communion, a few others before that. That War Day was pretty famous. The Hunger.
+Yeah, I would think so. Communion, a few others before that. That Warday was pretty famous. The Hunger.
 
 [00:02:30] Art Bell:  
-My favorite, as you know, was War Day. I love War Day. It's one of my favorite books of all time.
+My favorite, as you know, was Warday. I love Warday. It's one of my favorite books of all time.
 
 [00:02:36] Whitley Strieber:  
 Oh, thanks. I really appreciate that.
