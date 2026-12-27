@@ -488,7 +488,7 @@ Wow, I can't believe I got you.
 And you.
 
 [00:34:43] Caller 11 (Elizabeth):  
-My name is Elizabeth. I'm from British Columbia, Westminster. Yeah. I don't have to vote in your elections, but I do take an interest. I always have been interested in politics since I was about twelve. So, I mean, one thing about George Bush, I noticed. I do look at people a lot and try to fathom them, and I always thought George Bush had a very honest look about him, more than most people. I can't believe what people are thinking about him and saying about him.
+My name is Elizabeth. I'm from British Columbia, Westminster. Yeah. I don't have to vote in your elections, but I do take an interest. I always have been interested in politics since I was about 12. So, I mean, one thing about George Bush, I noticed. I do look at people a lot and try to fathom them, and I always thought George Bush had a very honest look about him, more than most people. I can't believe what people are thinking about him and saying about him.
 
 [00:35:06] Art Bell:  
 Yeah, I know.

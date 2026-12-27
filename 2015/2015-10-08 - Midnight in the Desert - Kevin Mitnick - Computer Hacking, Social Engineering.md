@@ -2165,7 +2165,7 @@ I mean, he was a pretty- you know, he was the only one that I think was prosecut
 Um.
 
 [02:22:20] Kevin Mitnick:  
-Anyway. Anyway, when I was during my younger years, me and Burton used to go at it, and I think at one time I turned off his phone or something when I was like fifteen. But anyway, that's a longer story.
+Anyway. Anyway, when I was during my younger years, me and Burton used to go at it, and I think at one time I turned off his phone or something when I was like 15. But anyway, that's a longer story.
 
 [02:22:32] Art Bell:  
 Yes, you know the FCC is beginning to shut down a bunch of field offices. A lot of people are not all that happy about that fact, and then of course there's others in Southern California that are happy.

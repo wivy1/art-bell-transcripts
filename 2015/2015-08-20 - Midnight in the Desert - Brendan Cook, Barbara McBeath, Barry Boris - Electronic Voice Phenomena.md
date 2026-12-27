@@ -2298,7 +2298,7 @@ GIS people.
 Yeah, I would recommend that you start recording and ask. Is your partner still healthy?
 
 [01:49:20] Caller 2 (Marty):  
-Yeah, she's feeling very well within herself. She lost her father when she was very young. She was only twelve. And my personal theory, I haven't shared this with her, but I think it might be him. Trying to you know maybe reach through and comfort her, maybe. That's my own personal theory on why this is suddenly starting to happen.
+Yeah, she's feeling very well within herself. She lost her father when she was very young. She was only 12. And my personal theory, I haven't shared this with her, but I think it might be him. Trying to you know maybe reach through and comfort her, maybe. That's my own personal theory on why this is suddenly starting to happen.
 
 [01:49:42] Barry Boris:  
 I would agree with that too.

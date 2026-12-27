@@ -1164,7 +1164,7 @@ Yes, sir.
 Washington, and I want to know what you think about the ARRL licensing proposal for ham radio.
 
 [01:18:19] Art Bell:  
-Wow, there's a jumping topic. Okay, I am a ham operator, as you know. I am W6OBB, old broken bones, and have been since I was like twelve.
+Wow, there's a jumping topic. Okay, I am a ham operator, as you know. I am W6OBB, old broken bones, and have been since I was like 12.
 
 [01:18:32] Caller 15 (Kyle):  
 Yeah.

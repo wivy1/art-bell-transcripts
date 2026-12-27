@@ -1184,7 +1184,7 @@ The devil?
 Yeah. In other words, if you're going to be the devil's assistant when you pass, then what about Wesley? Is he also going to be, you know, sort of privileged down there?
 
 [01:50:14] Caller 17 (Josie):  
-I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like thirteen, I asked the Ouija board with my friends, and I said, "Is anybody here the devil's advocate kind of thing, assistant?" And the
+I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like 13, I asked the Ouija board with my friends, and I said, "Is anybody here the devil's advocate kind of thing, assistant?" And the
 
 [01:50:36] Art Bell:  
 God, that was a great movie.

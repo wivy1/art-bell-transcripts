@@ -919,7 +919,7 @@ Yeah. And I think you guys, especially Dr. Greer here, is overlooking one extrem
 Okay, we lost him.
 
 [02:32:51] Steven M. Greer:  
-We lost him. Well, actually, I don't overlook that at all. I'm not a particularly religious person, but I'm very spiritually minded, and I have no doubt that there's a supreme being, and I have no doubt that there is continuation of life after death. And I personally, you know, I think that yes, there is a larger picture here. That's not what we've been discussing, but I certainly write about it in my autobiography, Hidden Truth, Forbidden Knowledge, and my own experience. When I was seventeen, I had a near-death experience, even though I was raised an atheist, and I found that in fact, boy, it's a big cosmos out there, and there is a big guy. There is.
+We lost him. Well, actually, I don't overlook that at all. I'm not a particularly religious person, but I'm very spiritually minded, and I have no doubt that there's a supreme being, and I have no doubt that there is continuation of life after death. And I personally, you know, I think that yes, there is a larger picture here. That's not what we've been discussing, but I certainly write about it in my autobiography, Hidden Truth, Forbidden Knowledge, and my own experience. When I was 17, I had a near-death experience, even though I was raised an atheist, and I found that in fact, boy, it's a big cosmos out there, and there is a big guy. There is.
 
 [02:33:29] Art Bell:  
 Well, there is. You know, there is, and I too, I'm about where you are, Doctor. Though I wasn't raised as an atheist, he was about to say, "There's nothing we can do; that God is going to take care of it all." And I would take exception to that. I think-

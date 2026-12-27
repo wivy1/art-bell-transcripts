@@ -1345,7 +1345,7 @@ And listening to you here in Phoenix on Mighty Streamlink.
 Oh, yes.
 
 [01:17:10] Caller 12 (Brad):  
-And the story I have is it's not so much a terrifying one, but a spooky one, nonetheless. My grandfather passed away when I was about fifteen, and he was an unusual guy. The best way to describe him would probably be as a little bit ornery. You know, he was 77 when he died, and he was still.
+And the story I have is it's not so much a terrifying one, but a spooky one, nonetheless. My grandfather passed away when I was about 15, and he was an unusual guy. The best way to describe him would probably be as a little bit ornery. You know, he was 77 when he died, and he was still.
 
 [01:17:32] Art Bell:  
 You earn the right to be ornery. Exactly. By 77.

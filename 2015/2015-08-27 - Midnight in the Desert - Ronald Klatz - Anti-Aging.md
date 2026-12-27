@@ -1710,7 +1710,7 @@ I have a very specific question. I heard him talking about athletes and how they
 Right.
 
 [01:45:14] Caller 5 (James):  
-Now, I've experienced something that's totally different. It's working with the military. I've I joined when I was seventeen in the Army, and then the Marine Corps at twenty, and had several combat tours. Plus, I'm a contractor now, and I noticed with myself, I may be gray, but I still can hump with the young hump, meaning go up mountains in Afghanistan.
+Now, I've experienced something that's totally different. It's working with the military. I've I joined when I was 17 in the Army, and then the Marine Corps at 20, and had several combat tours. Plus, I'm a contractor now, and I noticed with myself, I may be gray, but I still can hump with the young hump, meaning go up mountains in Afghanistan.
 
 [01:45:42] Art Bell:  
 Gotcha. Thank you.

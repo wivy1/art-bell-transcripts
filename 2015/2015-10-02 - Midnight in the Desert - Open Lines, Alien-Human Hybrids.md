@@ -2565,7 +2565,7 @@ Well, I identify with him. I was all excited, and then her response was, "He's e
 Ah, you're not evil
 
 [02:03:49] Caller 32 (Steve):  
-I had asthma until I was twelve.
+I had asthma until I was 12.
 
 [02:03:51] Art Bell:  
 Okay, well listen, you're not evil. I understand you are autistic and you're definitely not evil.

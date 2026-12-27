@@ -1132,7 +1132,7 @@ Yeah. Well, when that's a very interesting question. When you realize you're dre
 That's called lucid dreaming. Stephen LaBerge has done the most work on that, where you gain control, but still manage to stay dreaming, and it becomes quite a whole art form. Actually, he's written a lot about it, and but I think dreaming itself is a form of consciousness. The question is how does it differ, and looking at its logic and so forth. So, I don't know if that answers your question.
 
 [02:31:56] Caller 18 (Keith):  
-Yeah, it does. Thank you. I just I've been able to do it since I was fifteen, and I just I'm so confused by it because I ask questions and I get certain answers when I realize that I'm dreaming, and that's why I was wondering because you said what was it that you have certain conscious knowledge while you're dreaming that you don't have while you're awake?
+Yeah, it does. Thank you. I just I've been able to do it since I was 15, and I just I'm so confused by it because I ask questions and I get certain answers when I realize that I'm dreaming, and that's why I was wondering because you said what was it that you have certain conscious knowledge while you're dreaming that you don't have while you're awake?
 
 [02:32:24] Stuart Hameroff:  
 Yeah, I think you're more directly in touch with you could be more directly in touch with this underlying quantum information, whatever you want to call it, at the Planck scale, the Platonic realm, we'll call it. So I because it's in it's more directly in control. So maybe we do get advice and whatnot if we allow ourselves to act in a non-rash, reflexive way, but a thoughtful way to be more influenced by these Platonic factors.
