@@ -178,31 +178,55 @@ Teresa. All right. Do you have a pencil or a pen?
 Yeah, right here.
 
 [00:29:35] Art Bell:  
-Okay. I want you to send this to a 540. Okay. 540 East Vilas Road. I don't know. That's V I L A S.
+Okay. I want you to send this to a 540.
+
+[00:29:41] Caller 1 (Teresa):  
+Okay.
+
+[00:29:41] Art Bell:  
+540 East Vilas Road. I don't know. That's V I L A S.
 
 [00:29:47] Caller 1 (Teresa):  
-Z I
+Z I L.
 
 [00:29:48] Art Bell:  
-L. No, no, no. V is in Victor. I L A S Road. Code. Road.
+No, no, no. V as in Victor. I L A S.
+
+[00:29:51] Caller 1 (Teresa):  
+Okay.
+
+[00:29:51] Art Bell:  
+Road.
+
+[00:29:53] Caller 1 (Teresa):  
+Code?
+
+[00:29:53] Art Bell:  
+Road.
 
 [00:29:54] Caller 1 (Teresa):  
 Road.
 
 [00:29:56] Art Bell:  
-Suite
+Suite C.
 
 [00:29:58] Caller 1 (Teresa):  
-C. Suite C. This is a
+Suite C.
 
 [00:29:59] Art Bell:  
-Long damn address. PO Box, thirty one thirty.
+This is a long damn address. PO Box, thirty one thirty.
 
 [00:30:03] Caller 1 (Teresa):  
 PO Box, thirty one thirty.
 
 [00:30:07] Art Bell:  
-Central Point, Oregon. Okay. Central Point, Oregon.
+Central Point, Oregon.
+
+[00:30:09] Caller 1 (Teresa):  
+Okay.
+
+[00:30:11] Art Bell:  
+Central Point, Oregon.
 
 [00:30:14] Caller 1 (Teresa):  
 Oregon, or.

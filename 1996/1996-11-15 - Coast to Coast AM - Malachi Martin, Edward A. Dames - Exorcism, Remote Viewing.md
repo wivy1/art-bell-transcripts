@@ -2493,21 +2493,28 @@ Hey, this is a great show. Hi, Doctor Malachi.
 Hi there. How are you? What's on your mind?
 
 [02:33:30] Caller 8 (Tony):  
-Oh well, well, I
+Oh, well, well, I got a comment-
 
-[02:33:32] Caller 8 (Tony):  
-Got a channel of goodwill.
+[02:33:32] Malachi Martin:  
+Just channel goodwill.
 
-Yeah, I
+[02:33:33] Caller 8 (Tony):  
+Yeah.
+
+[02:33:34] Malachi Martin:  
+Good, that's a good idea.
 
 [02:33:34] Caller 8 (Tony):  
-Got a comment for you and Art. All right.
+I got a comment for you and Art.
+
+[02:33:36] Art Bell:  
+All right.
 
 [02:33:37] Malachi Martin:  
-He
+Well, he deserves-
 
-[02:33:37] Caller 8 (Tony):  
-Deserves. I well, I've been watching. I've been watched by people for a little while, and you know they try to plug me as paranoid schizophrenic.
+[02:33:38] Caller 8 (Tony):  
+I, well, I've been watching. I've been watched by people for a little while, and you know they try to plug me as paranoid schizophrenic.
 
 [02:33:49] Malachi Martin:  
 Yes.
@@ -2519,13 +2526,19 @@ And that's just recent. That's all recent. But I've seen, you know, I've been th
 Yes.
 
 [02:34:04] Caller 8 (Tony):  
-And it's hard for me to follow up on and participate as much as interesting as you are, Dr.
+And it's hard for me to follow up on and participate as much as interesting as you are, Dr. Malachi.
 
 [02:34:11] Malachi Martin:  
-Malachi. Yes. Yes.
+Yes. Yes. Yes.
 
 [02:34:12] Caller 8 (Tony):  
-As much as I'd like to, with these, with some of the things that you do say. Yes. But let me, if I may, these I've been watched during UFO events by military jet planes. I assume that are also in the area, and I can't, for the life of me, describe stuff like this to people without them thinking I'm a paranoid schizophrenic. And you know, I just kind of wanted to quick comment on that. Then I got a question for Art.
+As much as I'd like to, with these, with some of the things that you do say.
+
+[02:34:17] Malachi Martin:  
+Yes.
+
+[02:34:18] Caller 8 (Tony):  
+But let me, if I may, these I've been watched during UFO events by military jet planes. I assume that are also in the area, and I can't, for the life of me, describe stuff like this to people without them thinking I'm a paranoid schizophrenic. And you know, I just kind of wanted to quick comment on that. Then I got a question for Art.
 
 [02:34:46] Art Bell:  
 All right.
@@ -2870,16 +2883,37 @@ Hello. Good day. Good day, Dr. Martin. My name is Joan.
 Where are you, Joan?
 
 [02:44:04] Caller 14 (Joan):  
-I'm in San Fernando Valley, outside Los Angeles. Very good. Dr. Martin. Yes. With that lovely name Malachi, pronounced in the Gaelic, you obviously have heard of the prophecies of Saint Malachi. I'm
+I'm in San Fernando Valley, outside Los Angeles.
+
+[02:44:07] Art Bell:  
+Very good.
+
+[02:44:09] Caller 14 (Joan):  
+Dr. Martin?
+
+[02:44:10] Malachi Martin:  
+Yes.
+
+[02:44:11] Caller 14 (Joan):  
+With that lovely name Malachi,
+
+[02:44:13] Malachi Martin:  
+Yes.
+
+[02:44:13] Caller 14 (Joan):  
+pronounced in the Gaelic, you obviously have heard of the prophecies of Saint Malachi.
 
 [02:44:18] Malachi Martin:  
-Sure I have.
+I'm sure I have.
+
+[02:44:19] Art Bell:  
+Mm-hmm.
 
 [02:44:19] Caller 14 (Joan):  
-Are the prophecies of Saint Malachi are a little like like Nostradamus, but not quite. That's
+Art, the prophecies of Saint Malachi are a little like Nostradamus, but not quite.
 
 [02:44:24] Malachi Martin:  
-Right. They're always sufficiently clear to interest you, but sufficiently vague to puzzle you.
+That's right. They're always sufficiently clear to interest you, but sufficiently vague to puzzle you.
 
 [02:44:29] Caller 14 (Joan):  
 Yes, and they're only on the popes.

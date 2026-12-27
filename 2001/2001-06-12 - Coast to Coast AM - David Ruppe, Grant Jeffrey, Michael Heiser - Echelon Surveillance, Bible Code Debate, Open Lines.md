@@ -299,7 +299,13 @@ All right. Well, you know, here once again, you know, I said that I could see a 
 On the other hand, you're not liable to hear that either. In other words, if that information was used, it probably would be laundered several times before it got to where it was going.
 
 [00:43:42] David Ruppe:  
-Possibly. However, you did hear it back in the '70s because there were two or three really important congressional investigations that basically exposed the kind of illegal wrongdoing that we're talking about. The NSA was involved. They were gathering intelligence on civil rights leaders, Martin Luther King. Oh yeah. Keeping files on these people.
+Possibly. However, you did hear it back in the '70s because there were two or three really important congressional investigations that basically exposed the kind of illegal wrongdoing that we're talking about. The NSA was involved. They were gathering intelligence on civil rights leaders, Martin Luther King.
+
+[00:44:05] Art Bell:  
+Oh yes.
+
+[00:44:05] David Ruppe:  
+Keeping files on these people.
 
 [00:44:07] Art Bell:  
 Now I heard that was the FBI. You're saying that went all the way to the NSA.
@@ -307,11 +313,11 @@ Now I heard that was the FBI. You're saying that went all the way to the NSA.
 [00:44:10] David Ruppe:  
 Oh yeah. Oh yeah. NSA was involved.
 
-[00:44:12] Art Bell:  
-FBI
+[00:44:13] Art Bell:  
+My.
 
-[00:44:14] David Ruppe:  
-NSA. NSA.
+[00:44:13] David Ruppe:  
+FBI, NSA.
 
 [00:44:15] Art Bell:  
 Mm-hmm. Well, gee, I can understand the FBI, perhaps, but the NSA, gosh, they aren't they a little like? Well, I guess their territory. The FBI is national, right? And the CIA is international, and the NSA is without borders. Is that right?
