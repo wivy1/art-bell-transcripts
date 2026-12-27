@@ -1913,7 +1913,7 @@ All right. West of the Rockies, you're on the air with Alex Jason. Good morning.
 [02:23:33] Caller 14:  
 Yeah, actually, I was going to plug his tape. I actually saw it 10 years ago, and nobody's called. I know you're kind of pushing this tape.
 
-[02:23:41] Art Bell:  
+[02:23:41] Alexander Jason:  
 Oh, you saw the-
 
 [02:23:42] Caller 14:  
@@ -1926,7 +1926,7 @@ The deadly weapons tape, probably.
 Right, and it was beautiful. It was excellent. I loved it. In fact, I was about 18. No, I was 20 years old when I saw it. I'm 30 now, and I have reflected back on it many times. Is this the tape, or at the end, you actually do shoot the engine block with a 60 caliber?
 
 [02:23:58] Alexander Jason:  
-Well, we shoot a car with caliber machine gun.
+Well, we shoot a car with a 50-caliber machine gun.
 
 [02:24:01] Caller 14:  
 50 caliber machine gun. It does go through the block, actually. Armored
@@ -1935,10 +1935,10 @@ Well, we shoot a car with caliber machine gun.
 Piercing incendiary
 
 [02:24:07] Caller 14:  
-Bullet. Right. It shot through the seat. Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right? Yes,
+Bullet. Right. It shot through the seat. Okay, that was an excellent tape. You actually shot to some clay blocks through some brush and showed tumbling of bullets, right?
 
 [02:24:15] Alexander Jason:  
-Yes.
+Yes, yes. Uh-huh.
 
 [02:24:16] Caller 14:  
 Excellent tape. Thank you very much. Any listeners buy this tape.
@@ -2076,9 +2076,16 @@ And as a former medic and also as a former army officer, I know a little bit abo
 And that was the idea because then it takes that guy out plus somebody else to carry him away.
 
 [02:35:52] Caller 17 (Tim):  
-Exactly. Yeah. And there's massive resources to put him in the hospital and treat him. Sure.
+Exactly.
 
-Exactly. So really, you know, generally, when it hits, it penetrates and knocks the person down.
+[02:35:53] Art Bell:  
+Yeah.
+
+[02:35:53] Alexander Jason:  
+Yeah. And there's massive resources to put him in the hospital and treat him. Sure.
+
+[02:35:57] Caller 17 (Tim):  
+Exactly. So really, you know, a 45 generally, when it hits, it penetrates and knocks the person down.
 
 [02:36:03] Alexander Jason:  
 Well, it doesn't doesn't knock them down. That's a myth. But it does penetrate very deeply.
@@ -2089,16 +2096,10 @@ Yeah, indeed it does. Indeed it does. In fact, working in emergency rooms, you k
 [02:36:23] Alexander Jason:  
 Sure.
 
-See another variance in twenty-two's that makes them so odd, and that's why you have so much anecdotal evidence describing different occurrences. Is because sometimes they're fired from a handgun, sometimes from a rifle.
+See another variance in twenty-two's that makes them so odd, and that's why you have so much anecdotal evidence describing different occurrences. Is because sometimes they're fired from a handgun, sometimes from a rifle. So you get all kinds of different effects.
 
 [02:36:33] Caller 17 (Tim):  
-So you
-
-[02:36:33] Art Bell:  
-Go yeah exactly.
-
-[02:36:35] Caller 17 (Tim):  
-Yeah, you get a little more spin on the bullet with a rifle, and it tends to penetrate a little better. But another thing too is if it hits the chest, it gets inside there and bounces all around, tears things up pretty good too. So it just all depends on you know the velocity and the and and the amount of mass of the bullet.
+Yeah, exactly. Yeah, you get a little more spin on the bullet with a rifle, and it tends to penetrate a little better. But another thing too is if it hits the chest, it gets inside there and bounces all around, tears things up pretty good too. So it just all depends on you know the velocity and the and and the amount of mass of the bullet.
 
 [02:36:52] Alexander Jason:  
 Well, not only the velocity is what the bullet hits. If it hits something important, you got problems. If it doesn't, you don't as much. So that's really the key thing. But it's not velocity alone. I have a picture I use in in in some when I give talks where I show a foot. And this is a naked foot of someone who's been shot through the foot along the plane of the sole of the foot. So it went in so just under the heel, just about the sole of the foot, came out just before the toes. So it just went under the skin and came out. And I show it to people. I say, what what what what what do you think did this? What kind of a weapon? What kind of bullet? You all kind of estimate. But it's an M16. Because because M sixteen does no more damage than a twenty two caliber bullet, slightly more, but nothing significant if it doesn't yaw. But this is, I guess, time maybe for another program or something. But how bullets work and what they do. But generally, the velocity of an M sixteen is much higher than the twenty two. Velocity M sixteen is like thirty two hundred, thirty one hundred feet per second, and a twenty two is like typically eleven hundred, maybe twelve, thirteen hundred feet per second. But the effect is not very different if the bullet doesn't yaw. But I'm sorry, I'm getting too technical here. But anyway, velocity is not the thing. Placement, what the bullet hits, is the important thing.

@@ -705,13 +705,31 @@ Once again, here I am. We're in the middle of very serious breaking news on all 
 That's the gist of it, Art.
 
 [01:27:26] Art Bell:  
-Yep. All right. Then we come to the general, and in the last hour, he described what he had done. He was curious. He saw the object, as my listener did, by the way, and went up to that facility without his ID. Was encountered there, I guess, a number of military. Were they military policemen, general? Yes. Would you describe them as military policemen?
+Yep. All right. Then we come to the general, and in the last hour, he described what he had done. He was curious. He saw the object, as my listener did, by the way, and went up to that facility without his ID. Was encountered there, I guess, a number of military. Were they military policemen, general?
+
+[01:27:53] General A:  
+Yes.
+
+[01:27:53] Art Bell:  
+Would you describe them as military policemen?
 
 [01:27:56] General A:  
-No, they were not military. They were special or special services.
+No.
+
+[01:27:57] Art Bell:  
+They were not military policemen?
+
+[01:27:58] General A:  
+They were special or special services.
 
 [01:28:02] Art Bell:  
-Special services, and they in fact drew weapons and pointed them at you and encouraged you to leave, which you did. Yes. You then got your ID, went back the next day, inquiring what had occurred, and they did some checking, came to a full came to full attention, recognized your authority, but still would not tell you what had occurred other than something had landed or crashed of a nuclear nature, and it had been repaired or something had been done, and it had taken off again. Is that correct?
+Special services, and they in fact drew weapons and pointed them at you and encouraged you to leave, which you did.
+
+[01:28:09] General A:  
+Yes.
+
+[01:28:10] Art Bell:  
+You then got your ID, went back the next day, inquiring what had occurred, and they did some checking, came to a full came to full attention, recognized your authority, but still would not tell you what had occurred other than something had landed or crashed of a nuclear nature, and it had been repaired or something had been done, and it had taken off again. Is that correct?
 
 [01:28:43] General A:  
 That's right.
