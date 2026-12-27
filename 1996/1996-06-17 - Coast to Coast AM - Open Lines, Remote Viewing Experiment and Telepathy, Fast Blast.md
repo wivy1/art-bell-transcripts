@@ -4113,8 +4113,11 @@ Aha! West of the Rockies, you're on the air.
 [02:42:09] Caller 144 (Matt):  
 Hello, this is Matt from Farmington, New Mexico.
 
-[02:42:12] Caller 144 (Matt):  
-Howdy. You know, tonight with your remote viewing thing would be a great chance for Major Dames to put up, to put up or shut up, you know?
+[02:42:12] Art Bell:  
+Howdy.
+
+[02:42:13] Caller 144 (Matt):  
+You know, tonight with your remote viewing thing would be a great chance for Major Dames to put up, to put up or shut up, you know?
 
 [02:42:18] Art Bell:  
 Well, he said he actually put up. He said it's not really remote viewing, and he's of course correct. First-time caller line, you're on the air.

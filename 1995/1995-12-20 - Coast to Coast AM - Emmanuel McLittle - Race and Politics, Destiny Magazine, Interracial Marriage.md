@@ -789,6 +789,9 @@ Yes, sir.
 [01:11:19] Caller 2:  
 And I've lived about half my life in Los Angeles, half in Detroit.
 
+[01:11:22] Art Bell:  
+All right.
+
 [01:11:22] Caller 2:  
 I'm from Detroit.
 
@@ -1330,10 +1333,19 @@ Yes.
 So then,
 
 [01:34:04] Emmanuel McLittle:  
-Am I wrong? We went to look to integration for a solution that wasn't there. Because now we are back to in Milwaukee, like our next cover story will say, certain magnet schools that give inner-city kids a choice, and some of them are choosing all-black schools, and in some cases, all-black male schools, like Saint Aloysius.
+Am I wrong? We went to look to integration for a solution that wasn't there. Because now we are back to in Milwaukee, like our next cover story will say, certain magnet schools that give inner-city kids a choice, and some of them are choosing all-black schools, and in some cases, all-black male schools,
+
+[01:34:29] Art Bell:  
+Okay.
+
+[01:34:30] Emmanuel McLittle:  
+like Saint Aloysius,
 
 [01:34:31] Art Bell:  
-Okay. Okay. My question is for girls in New York.
+Okay, okay. My question is...
+
+[01:34:32] Emmanuel McLittle:  
+for young black males in New York.
 
 [01:34:34] Art Bell:  
 All right, Emmanuel. Why is that better?
