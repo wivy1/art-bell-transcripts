@@ -913,10 +913,10 @@ It's a localized, you know, it's a focused signal. It's not like you know, just 
 Got it.
 
 [00:54:52] David Darling:  
-You know, beamed at stars within about 100 light years, and I think there's been maybe, oh, I don't know, maybe a half a dozen or ten signals. I'd have to check the details.
+You know, beamed at stars within about 100 light years, and I think there's been maybe, oh, I don't know, maybe a half a dozen or 10 signals. I'd have to check the details.
 
 [00:55:02] Art Bell:  
-Because, might I ask, you mean ten transmitted signals?
+Because, might I ask, you mean 10 transmitted signals?
 
 [00:55:06] David Darling:  
 Yeah, specific stars.

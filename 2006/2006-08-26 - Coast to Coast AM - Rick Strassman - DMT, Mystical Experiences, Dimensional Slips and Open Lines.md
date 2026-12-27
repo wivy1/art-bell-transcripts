@@ -828,7 +828,7 @@ Yes. Well, I can consciously travel to other dimensions. It's not a gift. It's m
 Oh.
 
 [01:23:32] Caller 14 (Jason):  
-Yes. You know, I've. You know, I used to be a witch and learned their form of psychic training, developing the psychic mind, and I have you know continually applied myself, and I can personally verify there are eleven dimensions, one time, ten spatial dimensions. I've that kind of correspond to what we think of in witchcraft as higher and lower planes.
+Yes. You know, I've. You know, I used to be a witch and learned their form of psychic training, developing the psychic mind, and I have you know continually applied myself, and I can personally verify there are 11 dimensions, one time, 10 spatial dimensions. I've that kind of correspond to what we think of in witchcraft as higher and lower planes.
 
 [01:24:02] Art Bell:  
 Okay, well that's quite a claim. If you could, could you describe the differences that you found in some of these other dimensions?

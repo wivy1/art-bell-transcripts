@@ -207,7 +207,7 @@ Mm-hmm.
 And it ran all the way through mid January. I mean, as we were going to press, I guess it was earlier than that.
 
 [00:56:36] Art Bell:  
-Ben, how did you decide on what the sixteen most important claims to investigate would be?
+Ben, how did you decide on what the 16 most important claims to investigate would be?
 
 [00:56:48] Ben Chertoff:  
 What we did was we looked through a lot of website searches and got Thierry Meyssan's book and got the Painful Questions book, read through all the literature and watched the DVDs and tried to pick out not only what we saw repeated the most because we wanted to have claims that sort of represented what was out there, the most common 16 claims - but also the most plausible because a lot of them can a lot of the claims are sort of at face value pretty counterintuitive. So we chose the ones that seemed like there could be truth there and we picked the ones that we saw the most.

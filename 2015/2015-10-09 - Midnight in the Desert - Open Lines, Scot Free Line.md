@@ -374,13 +374,13 @@ So that is your scot-free story.
 Oh yeah. Oh yeah. That was international scot-free.
 
 [00:33:40] Art Bell:  
-And then you're busted for twenty-something cigarettes.
+And then you're busted for 20-something cigarettes.
 
 [00:33:43] Caller 4 (James):  
 Coming home, coming back to Indonesia to go back to where I live in America.
 
 [00:33:47] Art Bell:  
-I got it. Yeah. All right. I got it. Thank you. That's a good one. You're dealing with homicides and stuff like that in Indonesia. You make it out and get busted for twenty-something cigarettes in Singapore. Yikes. Ridiculous. Let's go to our Scot-Free line, and I think you're on the air. Hello.
+I got it. Yeah. All right. I got it. Thank you. That's a good one. You're dealing with homicides and stuff like that in Indonesia. You make it out and get busted for 20-something cigarettes in Singapore. Yikes. Ridiculous. Let's go to our Scot-Free line, and I think you're on the air. Hello.
 
 [00:34:11] Caller 5:  
 Well, I hope I'm on the air. That me, Art?

@@ -1088,7 +1088,7 @@ And stop and think-that's a very sobering thought. We are on the threshold of th
 Proceed.
 
 [01:12:08] Charles Shults III:  
-We know that neurons are simply devices that are like computer circuits, and they fire at a known rate with a known voltage. We can record those signals, and we can even play them back into the neurons, so it feels like the original sensation. What happens if we have ten or a thousand or ten thousand channels, and we plug into neurons? We can synthesize the sensations of an entire body.
+We know that neurons are simply devices that are like computer circuits, and they fire at a known rate with a known voltage. We can record those signals, and we can even play them back into the neurons, so it feels like the original sensation. What happens if we have 10 or 1,000 or 10,000 channels, and we plug into neurons? We can synthesize the sensations of an entire body.
 
 [01:12:32] Art Bell:  
 Think about when Hollywood gets hold of that technology.

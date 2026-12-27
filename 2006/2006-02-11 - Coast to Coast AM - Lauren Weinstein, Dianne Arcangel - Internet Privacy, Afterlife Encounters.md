@@ -365,7 +365,7 @@ Yeah, oversight also has to look at whether the reporting is even accurate.
 And then you have, and on top of that, you have the issue of archives, right? What happens to the information? So, for example, if people are being tapped and it turns out that they were they had nothing to do with terrorism, which reportedly is pretty much what's happened most of the time with this domestic program.
 
 [00:24:35] Art Bell:  
-In fact, the other day, you know, I heard a report that they only had like ten or twelve things even of interest, which is a little difficult to believe considering the probably billions of things they have to monitor.
+In fact, the other day, you know, I heard a report that they only had like 10 or 12 things even of interest, which is a little difficult to believe considering the probably billions of things they have to monitor.
 
 [00:24:49] Lauren Weinstein:  
 Well, well, right. That's exactly right. And then the question comes up: Well, what happened to the information from the people that weren't interesting? And we don't know that. Was that information thrown out? Was it stored somewhere? Is it still in the files? Without oversight, like you said, you we don't really know what's happening to the innocents that get swept up in what could otherwise be useful programs. So that's really where that ends up, and that's why so many people have been concerned. For example, it's the same thing with the internet. There's been a lot of concern about the government going after internet records, and people are concerned. Well, what happens to the records that aren't involved in these cases? Is are the subpoenas are the requests appropriate given what you're trying to accomplish? So there's lots of problems that relate in this area.

@@ -206,7 +206,7 @@ Where are the tracks?
 After Dark, I think September or around September or October.
 
 [00:32:54] Art Bell:  
-No, no, no. I'm talking about around these eleven thousand mutilated corpses.
+No, no, no. I'm talking about around these 11,000 mutilated corpses.
 
 [00:32:58] Caller 5 (Mike):  
 I understand. This is something I'm throwing out. I'm not discounting the other theories. I'm just putting this in there. I want to go on to something else of even more interest, and this has to do with the autism and bonobos and the connection between the two.
