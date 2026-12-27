@@ -863,7 +863,7 @@ I'm going to St. Louis first, and I'm going to be giving a talk tomorrow night. 
 Yes.
 
 [01:54:00] Graham Hancock:  
-Wednesday, the 19th of June, at a bookshop called The Library, Limited, in St. Louis, between seven o'clock and eight thirty. That's at 7700 Forsyth Street, St. Louis.
+Wednesday, the 19th of June, at a bookshop called The Library, Limited, in St. Louis, between seven o'clock and 8:30. That's at 7700 Forsyth Street, St. Louis.
 
 [01:54:11] Art Bell:  
 Yes. Okay.

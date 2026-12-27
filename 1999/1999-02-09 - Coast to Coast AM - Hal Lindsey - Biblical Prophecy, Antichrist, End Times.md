@@ -2069,7 +2069,7 @@ We somewhat, yeah, somewhat. But I'll tell you what's generating the greatest re
 Right,
 
 [02:16:46] Hal Lindsey:  
-Every Thursday, five thirty and eleven o'clock Pacific.
+Every Thursday, 5:30 and eleven o'clock Pacific.
 
 [02:16:51] Art Bell:  
 That's national, isn't it?

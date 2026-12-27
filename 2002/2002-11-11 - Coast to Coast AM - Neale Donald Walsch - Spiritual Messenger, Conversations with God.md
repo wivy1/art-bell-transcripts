@@ -687,7 +687,7 @@ It really is, because and in that answer, I received the main message of what tu
 You know, I've read Conversations with God, and it's remarkable. More importantly, it's your soul, and for you to be able to conceive of that, and to be able to let so many other people share that, and as you said, you didn't do it with the intent of having the entire world seen that. How did that? Anybody seeing it anyway at all? What happened at that stage as your life is beginning to change? At that very moment, how did you decide, or when did you decide to share that?
 
 [01:19:20] Neale Donald Walsch:  
-A very good question. About one third of the way into what became Book 1, which for me was, let me explain that this dialogue that I was having went on for the entire night. It was for the next four hours or so. It was 8:30 in the morning on a Saturday morning. This began on a Friday in the Friday Saturday morning time, and by Saturday morning at eight thirty, I had been sitting there for four hours writing.
+A very good question. About one third of the way into what became Book 1, which for me was, let me explain that this dialogue that I was having went on for the entire night. It was for the next four hours or so. It was 8:30 in the morning on a Saturday morning. This began on a Friday in the Friday Saturday morning time, and by Saturday morning at 8:30, I had been sitting there for four hours writing.
 
 And you know, ordinarily, if I was writing a letter to someone, my hand would get tired after about 20 minutes.
 

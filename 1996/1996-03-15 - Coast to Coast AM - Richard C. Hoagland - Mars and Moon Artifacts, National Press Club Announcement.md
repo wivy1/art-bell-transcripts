@@ -951,7 +951,7 @@ No, no. This we are on a roll. The truth is finally going to come out. And what 
 All right, that that participation aside, what do you expect in terms of coverage? For example, might you get C-SPAN? There,
 
 [01:13:17] Richard C. Hoagland:  
-We are actively talking to C-SPAN. We are actively talking to CNN right now, and it looks like I'm going to be with some of my colleagues on Burden of Proof at twelve thirty on Thursday.
+We are actively talking to C-SPAN. We are actively talking to CNN right now, and it looks like I'm going to be with some of my colleagues on Burden of Proof at 12:30 on Thursday.
 
 [01:13:28] Art Bell:  
 Oh, no kidding!

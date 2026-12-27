@@ -847,7 +847,7 @@ Well, listen, that's not so bad. You get what? Four hours of the show?
 Ah, no, we're only going to get three hours of the show.
 
 [01:03:14] Art Bell:  
-Three hours of the show? Let's see, what time is there? Two thirty now?
+Three hours of the show? Let's see, what time is there? 2:30 now?
 
 [01:03:18] Caller 13:  
 That's correct.

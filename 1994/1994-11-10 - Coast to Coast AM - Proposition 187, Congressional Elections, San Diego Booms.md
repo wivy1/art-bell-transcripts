@@ -1383,7 +1383,7 @@ Yes, and the NRA was helpful. There were many other groups: the Christian Coalit
 Yeah, oh yes.
 
 [01:25:56] Caller 23:  
-Actually, on his program, a group sprouted up, and every single weekend from that time on till the election, had a rally at North-Northtown Mall. Ten thirty every morning, every Saturday morning, they'd be out there with their signs.
+Actually, on his program, a group sprouted up, and every single weekend from that time on till the election, had a rally at North-Northtown Mall. 10:30 every morning, every Saturday morning, they'd be out there with their signs.
 
 [01:26:12] Art Bell:  
 Well, this proves it. It worked. I've got to run.

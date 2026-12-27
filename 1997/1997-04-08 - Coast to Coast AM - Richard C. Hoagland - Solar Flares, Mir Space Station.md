@@ -224,7 +224,7 @@ Scale. Size. In other words, the sun is hiccuping, but on a scale bigger, much b
 As in firecracker compared to bomb.
 
 [00:10:39] Richard C. Hoagland:  
-Yeah, exactly. All right. And the effects, you know, let me describe the physics of what's going to happen. Four days ago, Sunday at eighteen twenty-two Greenwich Mean Time, which is six twenty-two in the evening in London, on Sunday evening, London time.
+Yeah, exactly. All right. And the effects, you know, let me describe the physics of what's going to happen. Four days ago, Sunday at 18:22 Greenwich Mean Time, which is 6:22 in the evening in London, on Sunday evening, London time.
 
 [00:10:55] Art Bell:  
 Right.

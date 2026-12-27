@@ -221,7 +221,7 @@ I would say four to five hundred. I did not see a thousand.
 All right. All right, four or five hundred.
 
 [00:26:29] Caller 3:  
-We just missed the crowd at eleven, at 10:20. I mean, twenty minutes after the hour.
+We just missed the crowd at eleven, at 10:20. I mean, 20 minutes after the hour.
 
 [00:26:34] Art Bell:  
 So then it sounds like what my wife saw would have been about the right time, about 10:15.

@@ -268,7 +268,7 @@ It was earthquake. It was an earthquake in, of all places, Phoenix, and as well 
 Well, I hope you're wrong too. It's always worth asking people like this. Did your dream identify when?
 
 [00:38:19] Caller 6 (Kurt):  
-Ah, well, it was. I saw when I called my dad. It was six twelve p.m. When I woke up, on nine two. But it didn't say when. It's
+Ah, well, it was. I saw when I called my dad. It was 6:12 p.m. When I woke up, on nine two. But it didn't say when. It's
 
 [00:38:31] Art Bell:  
 That's what I wanted to know. All right. Well, listen. Thank you very much for the call and the ominous possibility. And now you have managed to register it for all time in case it should occur. First-time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.

@@ -196,7 +196,7 @@ He brought up a couple places he used to be. He's passed away now. God rest his 
 Yeah, you should have asked him. Hey, Dad, where did you hear about Men in Black?
 
 [00:30:17] Caller 4:  
-I was six or seven. Hey, I emailed you yesterday with some pictures of those singing schnauzers that got shot with the electric harmonica. Did you catch my email yesterday at eight thirty?
+I was six or seven. Hey, I emailed you yesterday with some pictures of those singing schnauzers that got shot with the electric harmonica. Did you catch my email yesterday at 8:30?
 
 [00:30:28] Art Bell:  
 No, unfortunately.

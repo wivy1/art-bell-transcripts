@@ -1299,7 +1299,7 @@ Yes, just as I sort of expected.
 What time? What time, sir, is it now in Israel?
 
 [02:42:52] Caller 4:  
-It is eight nineteen here.
+It is 8:19 here.
 
 [02:42:53] Art Bell:  
 8:19 in the morning.

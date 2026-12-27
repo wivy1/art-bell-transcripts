@@ -860,7 +860,7 @@ And I just had a weird gut feeling in my stomach that something was seriously wr
 Kind of like a kind of like a deer just before it's going.
 
 [01:03:40] Kevin Mitnick:  
-Yeah, yeah, just like something really bad's going to happen. So I walk outside my apartment and over. I could see the parking lot and I scan the cars in the parking lot because I just have this overwhelming you know fear. And then I go back in the apartment. Well, it turned out that when they traced the radio signals, I went to the other side of the apartment. But because I went outside and it looked suspicious at one thirty in the morning that some guy is looking at the cars in the parking lot and goes back in his apartment. That's how the U.S. Marshal that was on the team to apprehend me actually saw me, and that's how they were able to nab me.
+Yeah, yeah, just like something really bad's going to happen. So I walk outside my apartment and over. I could see the parking lot and I scan the cars in the parking lot because I just have this overwhelming you know fear. And then I go back in the apartment. Well, it turned out that when they traced the radio signals, I went to the other side of the apartment. But because I went outside and it looked suspicious at 1:30 in the morning that some guy is looking at the cars in the parking lot and goes back in his apartment. That's how the U.S. Marshal that was on the team to apprehend me actually saw me, and that's how they were able to nab me.
 
 [01:04:16] Art Bell:  
 So they were probably afraid you made them.

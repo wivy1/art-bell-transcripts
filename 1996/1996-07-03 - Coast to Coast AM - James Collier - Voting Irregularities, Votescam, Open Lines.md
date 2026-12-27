@@ -799,7 +799,7 @@ This time they said, and now you'll know why I'm telling you about the media. Th
 Right,
 
 [00:50:44] James Collier:  
-And raise their hands or they vote on the paper ballot. So at six fifty-five in the Iowa caucus, the television media came on the air, and this is all documented, and said, "We got the the total. We know who the numbers and Dole's going to win." And not a single vote had been cast. and so after the election, the numbers that they were told: don't register those votes downtown; those paper ballots, just throw them away. It's not a real, you know. Then
+And raise their hands or they vote on the paper ballot. So at 6:55 in the Iowa caucus, the television media came on the air, and this is all documented, and said, "We got the the total. We know who the numbers and Dole's going to win." And not a single vote had been cast. and so after the election, the numbers that they were told: don't register those votes downtown; those paper ballots, just throw them away. It's not a real, you know. Then
 
 [00:51:16] Art Bell:  
 Why wasn't Pat Buchanan screaming bloody murder?

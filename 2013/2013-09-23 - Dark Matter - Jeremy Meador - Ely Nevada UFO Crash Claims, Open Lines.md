@@ -1052,7 +1052,7 @@ Is there any way you could have Keith email me first, and I reply to him and sen
 Well, it's not too complicated, Jeremy. It's webmaster at artbell.
 
 [01:46:12] Jeremy Meador:  
-At eight forty one and eight twenty five, it says that they were sent through.
+At 8:41 and 8:25, it says that they were sent through.
 
 [01:46:18] Art Bell:  
 They were sent through, so you didn't get a bounce.

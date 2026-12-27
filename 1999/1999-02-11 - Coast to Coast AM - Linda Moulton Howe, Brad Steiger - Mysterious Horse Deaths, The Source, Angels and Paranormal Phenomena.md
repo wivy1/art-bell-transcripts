@@ -1662,7 +1662,7 @@ Hi, good morning.
 Good morning.
 
 [02:27:44] Caller 2 (Dave):  
-This is Dave from San Jose. Oh, by the way, there was another report on, uh, KCBS out of San Francisco about another fireball in the Bay Area at seven thirty this evening.
+This is Dave from San Jose. Oh, by the way, there was another report on, uh, KCBS out of San Francisco about another fireball in the Bay Area at 7:30 this evening.
 
 [02:27:53] Art Bell:  
 Yet an…

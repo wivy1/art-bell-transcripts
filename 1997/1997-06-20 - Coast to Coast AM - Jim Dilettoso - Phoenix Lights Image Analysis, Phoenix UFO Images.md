@@ -617,7 +617,7 @@ Wait a minute, I need to my reply back to Mister Hoagland.
 I see. All right, you take issue with that?
 
 [00:58:56] Caller 1 (Richard Motzer):  
-Then we have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is eight twenty eight. So that's a neat trick. That it is not over Phoenix at eight twenty-two. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.
+Then we have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is 8:28. So that's a neat trick. That it is not over Phoenix at 8:22. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.
 
 [00:59:30] Art Bell:  
 Oh, you two disagree with that? All right. Let me ask you both the following question, and I think it's a good one. The contention, whether it's earlier or later during this whole period of the sightings, 106 minutes in total. The contentious issue seems to be what can be seen from where. Am I correct?

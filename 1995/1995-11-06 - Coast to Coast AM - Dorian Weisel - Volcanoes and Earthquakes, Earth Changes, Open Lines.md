@@ -580,7 +580,7 @@ Yeah, hey, you know how long I've been trying to get a hold of you?
 No, I don't.
 
 [00:36:40] Caller 6:  
-Almost about two weeks. And then one night, late at night, when I was coming home, one thirty in the morning. I finally got the eight hundred number, and I was a happy camper. Anyway, I wanted to say to you, I agree with you on the quickening taking place, and I think it's something that's caused great contemplation in my life about my individual existence here on Earth and about what's going on around. And I agree with you on your perception of the fact that I think that the quickening that's taking place is not necessarily a positive thing. A lot of people are going to be eliminated and kicked on over to the other side.
+Almost about two weeks. And then one night, late at night, when I was coming home, 1:30 in the morning. I finally got the eight hundred number, and I was a happy camper. Anyway, I wanted to say to you, I agree with you on the quickening taking place, and I think it's something that's caused great contemplation in my life about my individual existence here on Earth and about what's going on around. And I agree with you on your perception of the fact that I think that the quickening that's taking place is not necessarily a positive thing. A lot of people are going to be eliminated and kicked on over to the other side.
 
 [00:37:24] Art Bell:  
 Well, I mean, ultimately, it may be in some sort of greater spiritual sense, but my way of looking at it is, a lot of people are going to die.

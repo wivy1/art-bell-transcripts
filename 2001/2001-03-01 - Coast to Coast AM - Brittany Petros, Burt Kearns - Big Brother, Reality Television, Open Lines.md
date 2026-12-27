@@ -61,7 +61,7 @@ And I get a phone call from a lady, and she says, "Hi, this is Jill from Big Bro
 So you were gonna miss it.
 
 [00:08:37] Brittany Petros:  
-Yeah, I was gonna miss it. So I said, you know, I have to go to this meeting. So I went to the meeting, and I had called the girl several times back and forth. I kept going, oh, is there any way I can do it a different day, or is there any way I can do it from Arizona? And no was the answer. So Friday night, I packed up my bags and I put them at a bell stand, and I went to the morning conference. And at nine thirty, I excused myself to go to the bathroom, and I ran to the bell stand, got my suitcase, hopped on a standby flight, and got back to Minneapolis at like five.
+Yeah, I was gonna miss it. So I said, you know, I have to go to this meeting. So I went to the meeting, and I had called the girl several times back and forth. I kept going, oh, is there any way I can do it a different day, or is there any way I can do it from Arizona? And no was the answer. So Friday night, I packed up my bags and I put them at a bell stand, and I went to the morning conference. And at 9:30, I excused myself to go to the bathroom, and I ran to the bell stand, got my suitcase, hopped on a standby flight, and got back to Minneapolis at like five.
 
 [00:09:09] Art Bell:  
 Wow!

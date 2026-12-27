@@ -2543,7 +2543,7 @@ Right.
 And you came back on the air, and I'm driving along, you know, and I'm just thinking to myself, boy, you know, this whole synchronicity thing, you know, I'm just having these thoughts. You know, you were talking about it. I don't know, maybe a month earlier on the show, you talked about it, and that kind of stuff happens to me all the time. And just as you came back on the air, you start talking, and I glance down at the clock, and I see 1:11, and I started laughing, you know, just out loud. I thought, oh, there's that synchronicity again. I wonder if, you know, I wonder what Art, you know, would say about that. And honest to God, well, here's what Art.
 
 [03:23:49] Art Bell:  
-Okay, now listen, honestly, here's what I'd say about it. If you take the news into account, and the commercial set that I generally do at the beginning after a little teaser, by the time I come back on the radio, it's eleven minutes after the hour. So if it was in the 1 o'clock hour, it would be 1:11.
+Okay, now listen, honestly, here's what I'd say about it. If you take the news into account, and the commercial set that I generally do at the beginning after a little teaser, by the time I come back on the radio, it's 11 minutes after the hour. So if it was in the 1 o'clock hour, it would be 1:11.
 
 [03:24:10] Caller 22:  
 But this is perfect because as soon as I had that thought, and I kid you not, as soon as I had that thought, you said, "Did you ever think about synchronicity?" No. Okay. Now here's the best part of the twist.

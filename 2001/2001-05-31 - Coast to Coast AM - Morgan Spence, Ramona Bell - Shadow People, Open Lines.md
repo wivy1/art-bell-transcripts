@@ -2579,7 +2579,7 @@ little people, about all these sort of very, very interesting things, which seem
 Well, I can tell you this: I sure would like to get a satellite that would get us to South Africa. It's not impossible, and actually get the show on the South African station there and get regular regular callers. Wouldn't that be great?
 
 [03:15:23] Caller 16 (Marius):  
-That'll be great. The problem though is that it's eleven thirty in the morning here.
+That'll be great. The problem though is that it's 11:30 in the morning here.
 
 [03:15:28] Art Bell:  
 True,
