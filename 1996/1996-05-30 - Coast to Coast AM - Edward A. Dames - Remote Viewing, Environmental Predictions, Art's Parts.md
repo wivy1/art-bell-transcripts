@@ -693,7 +693,7 @@ Yeah, thirty. And these people are trained at standards as good or better than t
 Well, you've I'm sure you've scared a lot of people this morning. What I guess I'd better do is ask you if on another night we can schedule a program with you at an earlier hour to begin at an earlier hour.
 
 [01:21:31] Edward A. Dames:  
-We can do that. Again, keep in mind though that these are in house studies. The studies will require this particular study, this environmental study, will require another year of work before we before I sign my name to the report, so we're talking about preliminary interim results here.
+We can do that. Again, keep in mind though that these are in-house studies. The studies will require this particular study, this environmental study, will require another year of work before we before I sign my name to the report, so we're talking about preliminary interim results here.
 
 [01:21:50] Art Bell:  
 All right. So in other words, consider what you have just told us to be preliminary information.

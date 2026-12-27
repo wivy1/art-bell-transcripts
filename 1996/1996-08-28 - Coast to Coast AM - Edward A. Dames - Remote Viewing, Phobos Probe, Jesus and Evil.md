@@ -221,7 +221,7 @@ Well, I can only judge by the behavior and use our own analytical terms. It, I'm
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
 
 [00:17:36] Edward A. Dames:  
-Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in house project and looked at it more circumspectly. What we can say about the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
+Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in-house project and looked at it more circumspectly. What we can say about the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
 
 [00:19:02] Art Bell:  
 Oh,
@@ -1610,7 +1610,7 @@ How those trapdoors were put out on the streets because the Department of Defens
 Yes, Sir.
 
 [02:10:18] Edward A. Dames:  
-Suppose you had a material, the origin from whence you did not understand, and all of your in house assets could not figure out what this what the debris, perhaps was?
+Suppose you had a material, the origin from whence you did not understand, and all of your in-house assets could not figure out what this what the debris, perhaps was?
 
 [02:10:31] Art Bell:  
 Yes.
