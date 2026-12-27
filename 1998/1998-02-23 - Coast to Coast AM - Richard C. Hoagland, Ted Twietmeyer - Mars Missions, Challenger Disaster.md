@@ -101,13 +101,13 @@ Well, we had much inferior technology. We have come light years in microelectron
 So how much better?
 
 [00:10:25] Richard C. Hoagland:  
-Well, with all factors you know put in, on the order of 40 to times sharper.
+Well, with all factors you know put in, on the order of 40 to 50 times sharper.
 
 [00:10:32] Art Bell:  
-Oh my God, forty to fifty times sharper. Forty to fifty times.
+Oh my God, forty to fifty times sharper.
 
 [00:10:35] Richard C. Hoagland:  
-The Viking images were taken with TV cameras, you know, little tiny vidicon, you know, vacuum tube TV cameras.
+Forty to fifty times. The Viking images were taken with TV cameras, you know, little tiny vidicon, you know, vacuum tube TV cameras.
 
 [00:10:44] Art Bell:  
 Sure.

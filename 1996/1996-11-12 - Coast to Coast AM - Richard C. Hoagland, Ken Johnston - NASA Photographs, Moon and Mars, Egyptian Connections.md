@@ -203,7 +203,7 @@ It says that there are three dimensional structures that are so eerily familiar,
 All right, Ken, how much better are the photographs we expect to get from Surveyor?
 
 [00:25:50] Ken Johnston:  
-Okay, well I'm certainly not an expert in photography, but from what I understand, that it'd be is it about fifty times, ten, ten, twenty times more. The one of the interesting things was that they had a program out here this week, the Sunday town meeting at the local TV program where they had DePetro was on it, and this was one of the things that he was pointing out that how important it is. He was stressing to Lou Friedman that when we do get the pictures back, that they will see in the eye socket, they will see that there's an eyeball in the eye socket. They'll see that there are actually teeth in the mouth, which they've been able to bring up with their special imaging process. We expect to see that kind of detail, unless unless that kind of
+Okay, well I'm certainly not an expert in photography, but then from what I understand, that it'd be - is it about fifty times? Ten, ten, twenty times more. The one of the interesting things was that they had a program out here this week, the Sunday town meeting at the local TV program where they had DePetro was on it, and this was one of the things that he was pointing out that how important it is. He was stressing to Lou Friedman that when we do get the pictures back, that they will see in the eye socket, they will see that there's an eyeball in the eye socket. They'll see that there are actually teeth in the mouth, which they've been able to bring up with their special imaging process. We expect to see that kind of detail, unless unless that kind of
 
 [00:26:37] Art Bell:  
 Detail is masked.

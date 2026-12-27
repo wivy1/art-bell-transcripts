@@ -543,7 +543,13 @@ Let me try this on you, Lindsey. Right now, it's in Zaire. It's on the African c
 Well. I don't know how to answer it without being honest. Have you ever seen airlines shut down? Have you seen countries close out the rest of the world? That just isn't done in our modern-day society. And to think that newsmen and ladies aren't going to sneak in there to get pictures and bring this stuff out. To think that we can close down our modern-day world is unthinkable.
 
 [00:55:58] Art Bell:  
-So it will spread? Yes, so nine out of ten people are dying. Lindsey Williams, back in just one moment. This is Coast to Coast AM.
+Hmm.
+
+[00:55:58] Lindsey Williams:  
+So it possibly will spread.
+
+[00:55:58] Art Bell:  
+So, so- Yes, so's nine out of ten people dying. Lindsey Williams, back in just one moment. This is Coast to Coast AM.
 
 Right, back now to Lindsey Williams. Lindsey, another fax from Hawaii this time. “Art, your assumption is wrong. You stress repeatedly that you have no hard evidence that Ebola virus is airborne. That's true. It's also true there is no hard evidence that it is not airborne. Now, when confronted with such a dilemma involving public health, prudence demands the worst-case, case danger be assumed, not the least. For example, if an object is found that appears to be a bomb, the disposal squad's assumption, until proven otherwise, must be that it is a bomb. That's why standard medical procedures require an immediate quarantine of unknown illnesses, such as the Ebola virus, until, until knowledge is certain one way or the other.” And as you just said, Lindsey, either it's too late, it's already out, or it will shortly be out, one way or the other. They are not imposing that kind of quarantine. Doesn't that indicate that they don't think that it's so airborne that it will spread in a flash fire around the world?
 

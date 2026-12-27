@@ -1681,11 +1681,11 @@ I, I, I have to. I believe that that collective consciousness is pretty much cha
 [02:14:58] Art Bell:  
 Ed, there is now a six-second difference in my clocks.
 
-[02:15:04] Art Bell:  
-Six
+[02:15:04] Edward A. Dames:  
+Hmm?
 
 [02:15:05] Art Bell:  
-Seconds, as of let me check it. Boom, thirty, thirty six, six seconds, Ed. Thanks a lot.
+Six seconds. As of - let me check it. Boom. Thirty. Thirty-six. Six seconds, Ed. Thanks a lot.
 
 [02:15:15] Edward A. Dames:  
 Well, the back half of you is slowing down, and the front half is in speed. So,
