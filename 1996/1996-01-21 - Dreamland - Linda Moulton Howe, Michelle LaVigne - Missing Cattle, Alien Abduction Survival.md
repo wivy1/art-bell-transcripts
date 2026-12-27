@@ -538,7 +538,7 @@ Well, that's better than my dentist most times. All right. Actually, I'm cool to
 Look, it's always good to be nice to your dentist because you're going to have to go back.
 
 [00:38:10] Art Bell:  
-Oh well, that's well said. Yes. All right. Suppose I, at my late age now I'm fifty. Suppose I were to begin to be abducted. Could I do anything about it? First of all, could I prevent it?
+Oh well, that's well said. Yes. All right. Suppose I, at my late age now I'm 50. Suppose I were to begin to be abducted. Could I do anything about it? First of all, could I prevent it?
 
 [00:38:26] Michelle LaVigne:  
 Well, the thing is, and this is an answer that not many people are going to like, especially people who are experiencing this. I have yet to find one thing that people say works to prevent an abduction that actually does prevent the abduction.

@@ -2217,10 +2217,10 @@ I will do that for you.
 Well, you well, it has been a remarkable night, David. And I know that for you. How old are you?
 
 [01:49:56] David John Oates:  
-I am forty.
+I am 40.
 
 [01:49:57] Art Bell:  
-Forty.
+40.
 
 [01:49:58] David John Oates:  
 Yeah.

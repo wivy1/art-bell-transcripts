@@ -590,7 +590,7 @@ I have.
 And what did they tell you?
 
 [00:29:10] Stan Johnson:  
-They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got $900 a month. Why do we worry about money? My wife's seventy-five and I'm eighty.
+They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got $900 a month. Why do we worry about money? My wife's 75 and I'm 80.
 
 [00:29:25] Art Bell:  
 So they feel safe with you?

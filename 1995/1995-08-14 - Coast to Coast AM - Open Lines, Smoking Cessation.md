@@ -3073,7 +3073,7 @@ Yes. I'm still angry at him because he died on me, and he didn't tell me everyth
 Did he Did he tell you anything?
 
 [02:36:53] Caller 42:  
-Yes, my father was a Navy flight surgeon, and he won the war in the South Pacific and all of that. He was a Navy captain and an MD and a very fine surgeon and a very fine pilot. When he came back from winning the war for us, he was detached to the Marines and ran Marine wings and stuff all over the South Pacific. Anyway, when he came back, instead of getting back out of the Navy, he was sent to Washington. We never knew why. I was seventeen, eighteen, or so. In 1947, he came home briefly, said that he had some duty in New Mexico, and I remember so vividly. My mother just looked at him.
+Yes, my father was a Navy flight surgeon, and he won the war in the South Pacific and all of that. He was a Navy captain and an MD and a very fine surgeon and a very fine pilot. When he came back from winning the war for us, he was detached to the Marines and ran Marine wings and stuff all over the South Pacific. Anyway, when he came back, instead of getting back out of the Navy, he was sent to Washington. We never knew why. I was 17, 18, or so. In 1947, he came home briefly, said that he had some duty in New Mexico, and I remember so vividly. My mother just looked at him.
 
 [02:37:35] Art Bell:  
 I'm sorry. We're going to have to interrupt your story right now to cover Frank Cox, who's going to try to make a split spare.

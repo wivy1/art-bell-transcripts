@@ -2644,10 +2644,10 @@ As Ed Cameron, I was 30, almost 31. I was born in 27, according to the birth cer
 A matter of fact, how old are you?
 
 [03:02:19] Al Bielek:  
-According to a birth certificate, I am sixty-six, almost sixty-seven.
+According to a birth certificate, I am 66, almost 67.
 
 [03:02:23] Art Bell:  
-Almost sixty-seven. Okay. All right. Let's take a few fast calls on the wild card line. You're on the air with Al Bielek. Hello.
+Almost 67. Okay. All right. Let's take a few fast calls on the wild card line. You're on the air with Al Bielek. Hello.
 
 [03:02:30] Caller 22 (Ron):  
 Hi. This is Ron from Bellevue, Washington.

@@ -1927,7 +1927,7 @@ I agree, Doctor. Here's a good example. I've used this on the air, and it's so t
 Exactly, exactly. And you know, another thing too is sometimes sit down. I think what's very telling about our society or the state of mind we're in is watch kids' cartoons. Now, I remember, I don't know how old you are, but I grew up in the '50s, and I can remember things like Howdy Doody and, uh-
 
 [02:38:50] Art Bell:  
-Oh, me too. I'm fifty.
+Oh, me too. I'm 50.
 
 [02:38:51] Dr. Rod Lewis:  
 No, just, you know, fun, fun kind of stuff. But now it's almost all very post-apocalyptic. There's a lot of post-apocalyptic themes that that the world is subjugated. That that it's not a very pleasant place to live, and there's just this theme of despair. And

@@ -2575,10 +2575,10 @@ Yeah.
 Boy, talk about something the social service agencies would. Anyway, so you're now how old?
 
 [02:21:17] Caller 30 (Job):  
-I'm twenty-one.
+I'm 21.
 
 [02:21:18] Art Bell:  
-Twenty-one. Will you age?
+21. Will you age?
 
 [02:21:21] Caller 30 (Job):  
 Yeah, I will. Yeah, a little bit, but I'll go back to yeah. I can assume pretty much any physical form that I wish. Actually, it just takes time. Years, actually. I could practically go back to being a baby, but that would be
@@ -2749,16 +2749,16 @@ Yeah, I've decided that I'm. called a while ago, and I was born in England, and 
 You sound a little young.
 
 [02:25:35] Caller 34 (Chris):  
-Yeah, I'm nineteen.
+Yeah, I'm 19.
 
 [02:25:35] Art Bell:  
-Nineteen
+19
 
 [02:25:36] Caller 34 (Chris):  
 Chronologically.
 
 [02:25:38] Art Bell:  
-Oh well, in every way, you sound to be nineteen.
+Oh well, in every way, you sound to be 19.
 
 [02:25:43] Caller 34 (Chris):  
 Well, I'd like to give some. Well, you know, you have to keep up the jargon because the basic society is—actually, society is pretty much crumbling, in my opinion. But you have to keep it up, or you can't keep the act going.

@@ -3084,7 +3084,7 @@ It was a certain way they would call you.
 Yes, you would know. You better pay attention, or else trouble comes.
 
 [02:21:42] Caller 40 (Sharon):  
-That's right, and my father was always very stickler about calling me in for supper and stuff. So it was like that call, and I would lay down, and as I would be falling off to sleep, I would hear him call me in my left ear. And I was twelve at the time. And the following year, in September, I was going to high school. And my friend and I-
+That's right, and my father was always very stickler about calling me in for supper and stuff. So it was like that call, and I would lay down, and as I would be falling off to sleep, I would hear him call me in my left ear. And I was 12 at the time. And the following year, in September, I was going to high school. And my friend and I-
 
 [02:22:09] Art Bell:  
 I'm sorry to do this to you, but the show is over. You can probably hear the music in the background. I have to go. I am so sorry.

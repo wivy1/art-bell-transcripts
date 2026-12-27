@@ -1342,7 +1342,7 @@ Being that I'm calling from California.
 Yes.
 
 [01:47:31] Caller 13 (Jeff):  
-Let's say a prayer it doesn't fall into the ocean. I'm only twenty nine. I'd like to live to be at least as old as you are.
+Let's say a prayer it doesn't fall into the ocean. I'm only 29. I'd like to live to be at least as old as you are.
 
 [01:47:38] Art Bell:  
 Well, I'd like to be older than I am now. Yeah. And that would be nice. You know, there is some indication that should California go, why Southern Nevada might go in with it. So, you know, I could be down there with you.

@@ -635,7 +635,7 @@ Yeah, and I talk about you quite a bit. I really enjoy your show.
 You-you slam-I bet you slam me around a lot, huh?
 
 [00:52:27] Caller 9 (Bob):  
-No, no, it's total complimentary. This is a serious call. Okay, I called to let you know that my mom died in 1991, February of 1990, and I used the inheritance I had to buy my station, and so I would love to have heard a message like that from her. And I thought what your mom said was wonderful, and so I think I can't. I'm forty, and you're fifty, and I can't give you any advice because you're older than I am. But I will say this: that you're very fortunate to have your mother there to give you a message like that. Because I really, sometimes I really, really miss my mom.
+No, no, it's total complimentary. This is a serious call. Okay, I called to let you know that my mom died in 1991, February of 1990, and I used the inheritance I had to buy my station, and so I would love to have heard a message like that from her. And I thought what your mom said was wonderful, and so I think I can't. I'm 40, and you're 50, and I can't give you any advice because you're older than I am. But I will say this: that you're very fortunate to have your mother there to give you a message like that. Because I really, sometimes I really, really miss my mom.
 
 [00:53:09] Art Bell:  
 Oh, I understand, and believe me, it was so good hearing it. So you know, I'll tell you if this is any comfort, and it ought to be. I personally, through all my investigations and all the weird things that I look into, I am convinced there is an afterlife. So it's not like your mom doesn't know what's going on.

@@ -40,10 +40,10 @@ Newsflash: teenagers use drugs. Well, a lot of these things go in cycles. I thin
 How old are you?
 
 [00:23:20] Caller 1:  
-I'm fifteen or sixteen.
+I'm 15 or 16.
 
 [00:23:22] Art Bell:  
-Sixteen, all right. You willing be absolutely honest with me?
+16, all right. You willing be absolutely honest with me?
 
 [00:23:27] Caller 1:  
 Sure.
@@ -802,7 +802,7 @@ I was drug and alcohol counselor until we lost our funding, and I worked with ad
 You know, I don't know how you do that. They're not listening. They're not going to listen. And the people that have called and said we simply have forgotten. I'm sure. I'm certain they're dead right. And angry as I may be at the slashing and burning of the budget, the real answer is that people stopped doing drugs 30 years ago for a period of time because they did see what the drugs did. They didn't have to see TV and you know brains burning on frying pans to quit. They quit because they saw their friends going down the tubes, and we've simply forgotten.
 
 [01:13:28] Caller 12 (Dennis):  
-Well, I think it takes a whole lot of time and attention as well, you know. It really does, and that's what I, you know, have two children myself that are ten and eleven now, so they're getting close to that age, and I think we can kid ourselves. There's no easy solution, you know, and you can try to stop it at the borders and all that stuff. You know, I guess a certain effort has to be done in that matter, but and
+Well, I think it takes a whole lot of time and attention as well, you know. It really does, and that's what I, you know, have two children myself that are 10 and 11 now, so they're getting close to that age, and I think we can kid ourselves. There's no easy solution, you know, and you can try to stop it at the borders and all that stuff. You know, I guess a certain effort has to be done in that matter, but and
 
 [01:13:52] Art Bell:  
 It may even be worse now because, sir, we live. Thank you, in an age of more immediate gratification, people more now than even then want immediate gratification in lieu of long-term health benefits. They don't care. There's more of a sort of live for today attitude now than there was even then. So the problem, arguably, may be worse. People forget the effects of drugs. The gums recede. The bone calcium begins to go away. The face wrinkles, ages rapidly. Mental problems begin to develop that last a lifetime. Bodies are wrecked, virtually wrecked. Remember speed. Well, it's back. You know what it does to the body. A lot of you are old enough to remember it. A lot of you aren't. So I think that's more of a factor than what the administration has or hasn't done with regard to drugs. But what they have done is shameful on the face of it, and what they are doing is, in my opinion, an effort to cover that up. First-time caller line. You're on the air. Hi.
@@ -850,10 +850,10 @@ Because I mean, I hear all my friends, you know, stuff like that, and I'm saying
 How old are you? How old are you?
 
 [01:16:20] Caller 13:  
-I'm seventeen.
+I'm 17.
 
 [01:16:20] Art Bell:  
-Seventeen. I'm going to ask you what I asked the others. How many of your friends are doing drugs?
+17. I'm going to ask you what I asked the others. How many of your friends are doing drugs?
 
 [01:16:29] Caller 13:  
 Almost all. And no, I have not even touched. I am dead serious.

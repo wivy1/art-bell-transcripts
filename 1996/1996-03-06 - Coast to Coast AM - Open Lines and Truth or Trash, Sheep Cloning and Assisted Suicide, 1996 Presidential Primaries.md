@@ -2833,7 +2833,7 @@ The OIN Office of Naval Investigation was there. The FBI was there.
 I bet.
 
 [02:27:36] Caller 70 (Dave):  
-So they interrogated us, you know, and we told them what was going on. They took the vodka away. We're too young. I was only seventeen. Gave us a rash of hell that you wouldn't believe.
+So they interrogated us, you know, and we told them what was going on. They took the vodka away. We're too young. I was only 17. Gave us a rash of hell that you wouldn't believe.
 
 [02:27:45] Art Bell:  
 I, I, well, that's an incredible story.

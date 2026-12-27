@@ -1384,7 +1384,7 @@ Yes, it did.
 [01:43:43] Caller 15 (David):  
 Yes, it did. I've had my own personal experiences with death in the family and so forth, and I believe, as your guest does, that spirit is matter. It's more finely- more refined, but it can manipulate matter. I've definitely seen that.
 
-My father passed away, and we had some real strange things happen afterwards. I was about sixteen at the time, and just things that no one could explain, as far as physical things in the house breaking, and he did die unexpectedly at a rather young age. So those may have been some manifestations of some anger or, you know, some rage, like you say.
+My father passed away, and we had some real strange things happen afterwards. I was about 16 at the time, and just things that no one could explain, as far as physical things in the house breaking, and he did die unexpectedly at a rather young age. So those may have been some manifestations of some anger or, you know, some rage, like you say.
 
 [01:44:27] Art Bell:  
 All right.

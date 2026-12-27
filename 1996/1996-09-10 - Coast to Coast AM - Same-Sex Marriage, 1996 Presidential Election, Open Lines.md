@@ -376,10 +376,10 @@ No.
 Really?
 
 [00:39:15] Caller 5:  
-I'm only thirty.
+I'm only 30.
 
 [00:39:16] Art Bell:  
-You're only thirty. Well, that might account for it.
+You're only 30. Well, that might account for it.
 
 [00:39:19] Caller 5:  
 Yeah.

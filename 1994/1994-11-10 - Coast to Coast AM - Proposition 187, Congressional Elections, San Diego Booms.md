@@ -624,7 +624,7 @@ And what you talk about a political sea change? Man, I've never seen a political
 Well, that makes two of us, partner. I've never seen it. I've I cannot remember the time when we had the House and Senate. I was a little bitty baby.
 
 [00:54:05] Caller 10 (Brian):  
-I would. My dad was alive back then, but I wouldn't. My dad was. He's fifty-seven right now.
+I would. My dad was alive back then, but I wouldn't. My dad was. He's 57 right now.
 
 [00:54:12] Art Bell:  
 Well, then you can say this is a good time to be alive, isn't it?
