@@ -251,7 +251,13 @@ Hi, Art. This is Jeff from Pensacola, Alabama again.
 Yes, sir.
 
 [00:30:49] Caller 5 (Jeff):  
-I just want to talk about the Iraqi situation here. I can't help but wonder if some of Saddam's palaces might not be too close to some of the oil pipelines. Because if I wanted to smuggle some types of warheads around, you do understand that in some of these oil pipelines they have these things called pigs. What better way to move things around than to put warheads inside these pigs? You could put them underground. Satellites couldn't pick them up. Yep. You could slip them all into these pipelines, and at the terminus you could put them, disguise them just as regular acetylene tanks. You could ship them all over the place and put them on ships. Let everybody, let the inspectors come in, look at everything, say everything's fine. All right. Now the so-called war is over, and they ship them over here to us. And next time Saddam gets around, and we come over there, he's already got the weapons in place here.
+I just want to talk about the Iraqi situation here. I can't help but wonder if some of Saddam's palaces might not be too close to some of the oil pipelines. Because if I wanted to smuggle some types of warheads around, you do understand that in some of these oil pipelines they have these things called pigs. What better way to move things around than to put warheads inside these pigs? You could put them underground. Satellites couldn't pick them up.
+
+[00:31:15] Art Bell:  
+Yep.
+
+[00:31:15] Caller 5 (Jeff):  
+You could slip them all into these pipelines, and at the terminus you could put them, disguise them just as regular acetylene tanks. You could ship them all over the place and put them on ships. Let everybody, let the inspectors come in, look at everything, say everything's fine. All right. Now the so-called war is over, and they ship them over here to us. And next time Saddam gets around, and we come over there, he's already got the weapons in place here.
 
 [00:31:38] Art Bell:  
 Yeah. Well, I'll tell you, we've already decided we're going to go to war with Iraq. The most interesting news of the night is that we have quietly changed our nuclear weapons policy to admit the to include the targeting of Iraq with tactical nuclear weapons.

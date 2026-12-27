@@ -647,10 +647,22 @@ You bet.
 Can, you know, I don't know, soul, spirit, whatever. I don't know. Can leave the body and can transit and you know to virtually anywhere. And
 
 [01:14:02] Art Bell:  
-All right, but the key thing again, well, let's roll over it. You have abilities, and you've had them all your life, but you're alive now.
+All right, but the key thing again, well, let's roll over it. You have abilities, and you've had them all your life,
 
-[01:14:12] Barry Taff:  
-Well, I guess the best way to describe it is when I was a young kid, I'd lay back in bed and think, someday I'm going to get old like everyone else. Yep. Someday I'm going to die like everyone else.
+[01:14:08] Barry Taff:  
+Mm-hmm.
+
+[01:14:09] Art Bell:  
+but you're alive now.
+
+[01:14:11] Barry Taff:  
+Mm-hmm. Well, I guess the best way to describe it is when I was a young kid, I'd lay back in bed and think, gee, someday I'm going to get old like everyone else.
+
+[01:14:18] Art Bell:  
+Yep.
+
+[01:14:19] Barry Taff:  
+Someday I'm going to die like everyone else.
 
 [01:14:20] Art Bell:  
 Yep.

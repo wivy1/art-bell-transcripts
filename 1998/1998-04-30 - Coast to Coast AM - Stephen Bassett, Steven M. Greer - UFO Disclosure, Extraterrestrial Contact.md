@@ -1664,10 +1664,34 @@ Yeah.
 I'm also in relatively close contact with a number of the scientists, the independent scientists that are following it. I can only tell you that this story hasn't even started to get going. This is one of the reasons why I'm not so. I'm very. This is another reason why the paradigm clock is set at three minutes to midnight. It was originally set retroactively. It's seven minutes. It got as far away as about ten minutes, but it's three minutes to midnight, and it's getting close. And that's this is part of the reason. You know, you talk about witnesses all day long, but then over here you've got something else, and over here you have this. Well, over here is the Mars photos. They ain't going away. They're still up on the Malin site. Anybody that takes them down and looks at them closely enough in Corel six, eight, ten, whatever, is going to see the same things that we're seeing now. Even though we have shown some of these anomalies to fairly high end people in the media, their fundamental reaction is, you know, if you would just bring me something fuzzy, something inconclusive, something you know that clearly I can debunk, because the person once was picked up for jaywalking when they were in high school or whatever, then I could just blow this off and we could get this over with. But you bring me this, and it's so obvious now. I've got to make a decision. I can't do that. You see, I mean, we have sponsors, we have corporate owners, we've got careers, we've got mortgages. You know, I can't do this. They're frozen solid. Well, let me tell you, they're going to thaw out eventually. This story will come out, and this story actually could take us where we have to go, and we may not have to ever have to have hearings.
 
 [02:53:52] Caller 4 (John):  
-It would seem to me that this Berlin Wall is so weak. Yeah, with the overwhelming evidence to present a prima facie case for you know the existence of all this that all it take is just a puff of wind you know to knock this wall
+It would seem to me that this Berlin Wall is so weak.
+
+[02:53:56] Stephen Bassett:  
+Yeah, it is.
+
+[02:53:56] Caller 4 (John):  
+With the overwhelming evidence to present a prima facie case for you know the existence of all this that all it take is just a puff of wind you know to knock it over.
 
 [02:54:06] Stephen Bassett:  
-This firewall between mainstream institutional worldview and the evidence that the good citizens in the UFO community and in the fringe communities have found will probably come down as fast as the Berlin Wall finally did come down. In other words, once it goes, it goes. They're not going to take it apart brick by brick over a period of five years. It was down in a couple of days, and everybody was shocked by that. Yeah. The pressure is building and building. So the Mars issue is not dead. Trust me, it's going to be around.
+This wall, this firewall-
+
+[02:54:07] Art Bell:  
+Mm.
+
+[02:54:08] Stephen Bassett:  
+Between mainstream institutional worldview and the evidence that the good citizens in the UFO community and in the fringe communities have found will probably come down as fast as the Berlin Wall finally did come down. In other words, once it goes, it goes.
+
+[02:54:24] Caller 4 (John):  
+Well-
+
+[02:54:24] Stephen Bassett:  
+Right. They're not going to take it apart brick by brick over a period of five years.
+
+[02:54:28] Caller 4 (John):  
+Right.
+
+[02:54:28] Stephen Bassett:  
+It was down in a couple of days, and everybody was shocked by that. Nah. The pressure is building and building and building. So the Mars issue is not dead. Trust me, it's going to be around.
 
 [02:54:36] Caller 4 (John):  
 Good.
@@ -1679,25 +1703,34 @@ There's a lot of major media being talked to. Somebody is going to reach out and
 Well, for the average man on the street, until unless they do see it on you know CNN or
 
 [02:54:55] Stephen Bassett:  
-You're absolutely right,
+You're absolutely right.
 
 [02:54:56] Caller 4 (John):  
-Ed or Peter, somebody's telling them this. Yep. Just they're not going to accept it. I agree.
+Ed or Peter, somebody's telling them this.
+
+[02:54:58] Art Bell:  
+Yep.
+
+[02:54:58] Caller 4 (John):  
+Just they're not going to accept it.
+
+[02:55:00] Art Bell:  
+And I agree.
 
 [02:55:00] Stephen Bassett:  
 The day they do, the paradigm clock will strike midnight.
 
-[02:55:02] Caller 4 (John):  
+[02:55:03] Art Bell:  
+All right.
+
+[02:55:03] Caller 4 (John):  
 Boy, what a domino effect that will be!
 
-[02:55:04] Stephen Bassett:  
-Indeed.
+[02:55:05] Art Bell:  
+Indeed. All right.
 
-[02:55:05] Caller 4 (John):  
-That makes us start having some real fun.
-
-[02:55:06] Stephen Bassett:  
-That's when the really interesting and important stuff begins.
+[02:55:05] Stephen Bassett:  
+Then we can start having some real fun. That's when the really interesting and important stuff begins.
 
 [02:55:09] Art Bell:  
 Yep. East of the Rockies, you're on the air with Stephen Bassett, Art Bell. Hi.

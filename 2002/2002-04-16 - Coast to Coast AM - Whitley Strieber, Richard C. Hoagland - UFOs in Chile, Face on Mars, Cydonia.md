@@ -1946,7 +1946,13 @@ What you see on the left is the image. On the right is the overlay.
 Okay.
 
 [02:14:39] Richard C. Hoagland:  
-On the left, that is the partial edges of a former tetrahedron, which is a four-cornered, four-sided pyramid. All right. It's one of the so-called Platonic solids. Yep. Now the reason I'm so intrigued with this is if you scroll back up a little bit, is this tetrahedron isn't sitting on Mars just any old place? It's sitting about halfway between the face and this big massive pyramid to the south called the D&M.
+On the left, that is the partial edges of a former tetrahedron, which is a four-cornered, four-sided pyramid. All right. It's one of the so-called Platonic solids.
+
+[02:14:54] Art Bell:  
+Yep.
+
+[02:14:55] Richard C. Hoagland:  
+Now the reason I'm so intrigued with this is if you scroll back up a little bit, is this tetrahedron isn't sitting on Mars just any old place? It's sitting about halfway between the face and this big massive pyramid to the south called the D&M.
 
 [02:15:08] Art Bell:  
 I agree.

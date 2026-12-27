@@ -1967,9 +1967,15 @@ No, I don't.
 You ever heard of Omni?
 
 [03:28:36] Caller 12 (Dave):  
-Yeah, that's good point. All of a sudden it's gone, and all of a sudden this distributor that was publishing all these new age books and UFO books is gone. Yep. They're playing hardball, and
+Yeah, that's good point. All of a sudden it's gone, and all of a sudden this distributor that was publishing all these new age books and UFO books is gone.
 
-[03:28:48] Art Bell:  
+[03:28:47] Art Bell:  
+Yep.
+
+[03:28:47] Caller 12 (Dave):  
+They're playing hardball, and-
+
+[03:28:49] Art Bell:  
 Well, I don't know that to be true. I'll tell you behind the scenes, I'm doing some work in this area. All right.
 
 [03:28:57] Caller 12 (Dave):  

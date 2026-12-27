@@ -1628,16 +1628,25 @@ It is. It's very, very logical.
 And I've heard compelling evidence from people, you know, guests that- it's very compelling evidence. So I lean toward believing it may well be.
 
 [01:38:22] Katia Romanoff:  
-But it's still a struggle for you. Yep. Well, I think it's obvious why the dreams are coming to you. This you need to deal with this and decide your opinion one way or the other. Perhaps
+But it's still a struggle for you.
+
+[01:38:24] Art Bell:  
+Yep.
+
+[01:38:25] Katia Romanoff:  
+Well, I think it's obvious why the dreams are coming to you. This you need to deal with this and decide your opinion one way or the other. Perhaps you-
 
 [01:38:34] Lauri Quinn Loewenberg:  
 I have two more questions.
 
 [01:38:36] Katia Romanoff:  
-Oh, there's two more, Molly. Well, let's
+Oh, there's two more, Molly.
 
-[01:38:38] Lauri Quinn Loewenberg:  
-Go.
+[01:38:37] Lauri Quinn Loewenberg:  
+Yes.
+
+[01:38:38] Katia Romanoff:  
+Well, let's go.
 
 [01:38:38] Art Bell:  
 No problem. All you want.
@@ -2456,16 +2465,16 @@ You do.
 Uh huh.
 
 [02:28:08] Art Bell:  
-It may be on one of your phone lines. It's hard to tell. Wow. That's really bad.
+It may be on one of your phone lines. It's hard to tell. Wow. That's really bad, whatever it is.
 
-[02:28:16] Lauri Quinn Loewenberg:  
+[02:28:16] Katia Romanoff:  
 Yeah, I hear that. It's those solar flares again.
 
 [02:28:19] Art Bell:  
-I don't think so, but I-that's
+I don't think so, but I-
 
-[02:28:21] Lauri Quinn Loewenberg:  
-an M class.
+[02:28:21] Katia Romanoff:  
+That's an M class.
 
 [02:28:22] Art Bell:  
 That I tell you what you're hearing right now is weird. I have no idea where it's coming from. I'm sitting here moving wires, trying to see if. boy, that is bizarre stuff. What I'm trying to say, and I'm going to approach it again, if consciousness, on some occasions at least, was non-local, meaning you leave your body, you have the kind of dream that I had in somebody else's life. Here it comes again.
@@ -2482,17 +2491,26 @@ So it just hasn't hit a blind person or frightening of thoughts. It doesn't. It 
 [02:29:12] Art Bell:  
 Then you do understand then what I mean by the stake through the heart. All right. Maybe we need a bigger database before we make any declarations.
 
-[02:29:21] Lauri Quinn Loewenberg:  
-Right. Right.
-
-[02:29:22] Katia Romanoff:  
-You don't.
+[02:29:21] Katia Romanoff:  
+Right. Right. You don't want to throw any wet blankets on it.
 
 [02:29:22] Lauri Quinn Loewenberg:  
 We have to remember that dreaming is a biological function first.
 
 [02:29:29] Katia Romanoff:  
-Yes. It is a function of the brain. Mm-hmm. Before it is our connection to the divine and the all spiritual realms. Good point.
+Yes.
+
+[02:29:30] Lauri Quinn Loewenberg:  
+It is a function of the brain.
+
+[02:29:32] Katia Romanoff:  
+Mm-hmm.
+
+[02:29:33] Lauri Quinn Loewenberg:  
+Before it is our connection to the divine and the out there.
+
+[02:29:36] Katia Romanoff:  
+And the spiritual realms. Good point.
 
 [02:29:39] Art Bell:  
 All right. East of the Rockies, you're on the air with Dr. Katia and Lauri and Art Bell. Hello.

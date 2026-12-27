@@ -2378,7 +2378,31 @@ Okay. Second of all,
 Live with it.
 
 [02:43:22] Caller 2 (Craig):  
-Actually, kind of appalled that of the humanocentric kind of attitude with the whole NDE thing, humanocentric. Well, when you mentioned like, and this leads into my question. Actually, is what I thought of it. When you mentioned Robert White, yes, I mean the monkey head transplant. Yep. Something Josef Mengele would never even have dreamed of doing, but since there's animals involved, everyone seems to be okay with it.
+Actually, kind of appalled that of the humanocentric kind of attitude with the whole NDE thing.
+
+[02:43:32] Art Bell:  
+Humanocentric?
+
+[02:43:33] Caller 2 (Craig):  
+Well, when you mentioned like, and this leads into my question, actually-
+
+[02:43:37] Art Bell:  
+Sure.
+
+[02:43:37] Caller 2 (Craig):  
+Is what I thought of it. When you mentioned Robert White-
+
+[02:43:40] Art Bell:  
+Yes.
+
+[02:43:40] Caller 2 (Craig):  
+I mean the monkey head transplant.
+
+[02:43:43] Art Bell:  
+Yep.
+
+[02:43:44] Caller 2 (Craig):  
+Something Josef Mengele would never even have dreamed of doing, but since there's animals involved, everyone seems to be okay with it.
 
 [02:43:52] Art Bell:  
 Josef Mengele would have dreamed of that.
@@ -2390,13 +2414,19 @@ Don't know about that.
 Maybe he just didn't think of it, but I mean that would have been down his alley.
 
 [02:44:00] Caller 2 (Craig):  
-But and as an agnostic person, I'm wondering. Okay, they mentioned the bishop who had what he considered a negative thing.
+But and as an agnostic person, I'm wondering. Okay, they mentioned the bishop who had the-
+
+[02:44:12] Art Bell:  
+Yeah.
+
+[02:44:12] Caller 2 (Craig):  
+What he considered a negative thing.
 
 [02:44:13] Art Bell:  
-That's right. Yes,
+That's right. Yes.
 
 [02:44:14] Caller 2 (Craig):  
-Still saw the white light and all that.
+He still saw the white light and all that.
 
 [02:44:16] Art Bell:  
 That's right.
@@ -2408,10 +2438,16 @@ I'm wondering if, when I'm thinking, Robert White would go through if there is a
 All right.
 
 [02:44:34] Caller 2 (Craig):  
-Or what would be viewed by them as hell with?
+Or what would be viewed by them as hell with-
 
 [02:44:38] Art Bell:  
-No, no, no. That's a fine question, and there are two answers to it. One is yes, there are reports. I think one of you said only 1 or 2%, something like that.
+No, no, no, that's-
+
+[02:44:38] Caller 2 (Craig):  
+You know, fire, brimstone-
+
+[02:44:39] Art Bell:  
+That's a fine question, and there are two answers to it. One is yes, there are reports. I think one of you said only 1 or 2%, something like that.
 
 [02:44:49] Tricia McGill:  
 Right.

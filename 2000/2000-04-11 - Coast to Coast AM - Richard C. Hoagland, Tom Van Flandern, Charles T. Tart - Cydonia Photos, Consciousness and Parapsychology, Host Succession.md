@@ -902,7 +902,13 @@ Right.
 I can't possibly know what's inside your head, and I don't. In other words, I don't know what you personally regard as consciousness, what you know it to be, though you can't put it in words. I don't know what you're feeling, and you can't know what I'm feeling.
 
 [01:24:56] Charles T. Tart:  
-And most of the time, we just make educated guesses that you know. So if you tell me you're angry about something, I can kind of remember what I feel like when I'm angry and sort of assume it's like that for you. But if I'm smart, I'll try to check that out and see how much that really fits, rather than just assume it. Mm-hmm. We make a lot of assumptions about what goes on in other people's minds that turns out to be wrong.
+And most of the time, we just make educated guesses that you know. So if you tell me you're angry about something, I can kind of remember what I feel like when I'm angry and sort of assume it's like that for you. But if I'm smart, I'll try to check that out and see how much that really fits, rather than just assume it.
+
+[01:25:14] Art Bell:  
+Mm-hmm.
+
+[01:25:15] Charles T. Tart:  
+'Cause we make a lot of assumptions about what goes on in other people's minds that turns out to be wrong.
 
 [01:25:19] Art Bell:  
 All right, what about psychologists, doctor, who make up these battery of tests that determine the state of your mind? Does that render up any anything about consciousness at all?

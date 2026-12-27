@@ -1853,10 +1853,10 @@ Yeah, yeah. With a lot of psychic activity, sometimes it happens involuntarily. 
 I've never thought of that, but that's actually that could be an explanation of this latent current. Maybe there's a short circuit somehow, or maybe you know. And I have read you know pretty good documented instances of this spontaneous combustion. It's not at all common, but it has happened on it on occasion.
 
 [02:37:47] Art Bell:  
-Yes, it has
+Yes, it has. Documented, yeah.
 
-[02:37:48] Neil Slade:  
-Documented. So you know, we talk about the latent or potential current in the body. This may be an example of a short circuit in that electrical system, and that may be an explanation for it.
+[02:37:49] Neil Slade:  
+So you know, we talked about the latent or potential current in the body. This may be an example of a short circuit in that electrical system, and that may be an explanation for it.
 
 [02:38:04] Caller 7 (Charlie):  
 Well, it sounds like one of those kind of things, Art, that you really don't care to have in your life is something you have to experience.
@@ -1889,10 +1889,10 @@ Yeah,
 Maybe that's part of the instinctual brain we should be listening to.
 
 [02:40:53] Neil Slade:  
-Well, that may be a that may be an instance where the intuitive, or the instinctual, or even the environmental cues that we're getting is saying no, you have to be afraid of this. That's right.
+Well, that may be a that may be an instance where the intuitive, or the instinctual, or even the environmental cues that we're getting is saying no, you have to be afraid of this person.
 
-[02:41:09] Art Bell:  
-That's well, that could be. All right, very quickly, west of the Rockies, you're on the air with Neil Slade. Hello.
+[02:41:08] Art Bell:  
+That's right. That's- well, that could be. All right, very quickly, west of the Rockies, you're on the air with Neil Slade. Hello.
 
 [02:41:16] Caller 8 (Yogi Don):  
 Hello.
@@ -1952,7 +1952,13 @@ All right, then it's a done deal. We'll be back with more of your phone calls fo
 Here's Neil Slade. Neil, welcome back.
 
 [02:43:42] Neil Slade:  
-Thanks. You know, I've got a little story about cosmic memory. Can I relate that to you?
+Thanks. You know, I've got a little story about cosmic memory.
+
+[02:43:45] Art Bell:  
+Cosmic-
+
+[02:43:45] Neil Slade:  
+Can I relate that to you?
 
 [02:43:47] Art Bell:  
 Yeah, sure. What is cosmic memory?
@@ -1997,16 +2003,22 @@ I don't know. I don't know if I had to call it that, but it's a connection with 
 It's going beyond the limitations of what you know in your own life.
 
 [02:44:58] Art Bell:  
-Oh, big time!
+Oh, big time! Yeah.
 
 [02:44:59] Neil Slade:  
-Yeah, yeah, okay, sure.
+Yeah, okay.
 
-[02:45:00] Art Bell:  
-Sure.
+[02:44:59] Art Bell:  
+Yeah, sure. Sure.
 
 [02:45:00] Neil Slade:  
-Well, there's four known ways that that historically people have been able to do this. One is the near-death experience, which is one good way to experience this cosmic connection, or the cosmic memory, or the what they call the akashic records to view them. The drawback being that it may not be healthy for you. You may or may not come back from the near-death experience. The second way to achieve this cosmic consciousness is you can take a psychedelic drug, for example. You could take 500 milligrams of LSD or mushrooms. The drawback of this being is you could get arrested, or you might have a bummer trip. You know, you might see God, but you also might see Satan with this particular method. Yep. The third method is a is the traditional classical meditation and fasting method, and this seems to work for people. But again, even as Dynamo Jack attested, he had done it for 18 years. People sometimes meditate for 20 years before they have one of these cosmic consciousness experiences.
+Well, there's four known ways that that historically people have been able to do this. One is the near-death experience, which is one good way to experience this cosmic connection, or the cosmic memory, or the what they call the akashic records to view them. The drawback being that it may not be healthy for you. You may or may not come back from the near-death experience. The second way to achieve this cosmic consciousness is you can take a psychedelic drug, for example. You could take 500 milligrams of LSD or mushrooms. The drawback of this being is you could get arrested, or you might have a bummer trip. You know, you might see God, but you also might see Satan with this particular method.
+
+[02:45:54] Art Bell:  
+Yep.
+
+[02:45:54] Neil Slade:  
+The third method is a is the traditional classical meditation and fasting method, and this seems to work for people. But again, even as Dynamo Jack attested, he had done it for 18 years. People sometimes meditate for 20 years before they have one of these cosmic consciousness experiences.
 
 [02:46:20] Art Bell:  
 Well, most of the people like Dynamo Jack and the people, the New Age people that you talk to, when you talk about these powers and these abilities. They say the greater cosmos will only allow these things to be used for good. You cannot use these things for evil. Well, you know that's a bunch of- I got to admit, I used to say that. That's a steaming pile of- You understand what I'm saying?

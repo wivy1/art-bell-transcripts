@@ -1573,7 +1573,19 @@ He organized an enormous fleet to carry these guys simultaneously across the sea
 He sure did.
 
 [02:16:25] Howard Bloom:  
-And the Germans never had a clue. Meanwhile, he set up a feint. He gave them an idea that an attack was going to be coming from a different direction. That's correct. So they concentrated their troops elsewhere. Yep. We're talking. We are talking about warfare on two terrains simultaneously.
+And the Germans never had a clue. Meanwhile, he set up a feint. He gave them an idea that an attack was going to be coming from a different direction.
+
+[02:16:34] Art Bell:  
+That's correct.
+
+[02:16:35] Howard Bloom:  
+So they concentrated their troops elsewhere.
+
+[02:16:37] Art Bell:  
+Yep.
+
+[02:16:38] Howard Bloom:  
+We're talking, Art, we are talking about warfare on two terrains simultaneously.
 
 [02:16:44] Art Bell:  
 Well, it's just not one bit different, in my opinion, than the way every army has tried to fight throughout all of history.

@@ -2292,13 +2292,25 @@ You know, if they're listening, it's crazy. You kind of wonder if some of the st
 [03:21:34] Art Bell:  
 I know, not as outrageous as you might think. Ed Dames has said that he sees the first nuclear device used by North Korea against the South. One never knows. They're making a lot of sounds about peace now, and how North Korea is getting making peaceful sounds toward the U.S. and so forth and so on. I don't think I buy it. They've been putting all of their national gross gross national product, or nearly all, to the point their own people are starving. Toward arming, and they're going to do something with it.
 
-[03:22:09] John Hogue:  
-A lot of fear, a lot of hunger, and it's really that's another very important flashpoint. And Taiwan in July of 1999 nearly went to war with China. Yep. Well, because of the statements of the president of Taiwan.
+[03:22:08] John Hogue:  
+A lot of fear, a lot of hunger.
 
-[03:22:22] Caller 18:  
+[03:22:10] Art Bell:  
 Yep.
 
-[03:22:22] John Hogue:  
+[03:22:10] John Hogue:  
+And it's really that's another very important flashpoint. And Taiwan in July of 1999 nearly went to war with China.
+
+[03:22:18] Art Bell:  
+Yep.
+
+[03:22:19] John Hogue:  
+Well, because of the statements of the president of Taiwan.
+
+[03:22:22] Art Bell:  
+Yep.
+
+[03:22:23] John Hogue:  
 And it's like I keep seeing these things coming, and I kind of hold my breath when I see them, think, "Wow, we're going to miss the bullet again," and I kind of hope that maybe we'll just keep. You know, early '92, '91 was another window of danger, and we just squeaked by there by having. It could have very easily been a nuclear attack from Israel on Iraq, which could have caused Armageddon to start in the early '90s. We missed the bullet there, and we were on a show just a few days before another crisis. Art, remember when Kofi Annan was off to Baghdad?
 
 [03:22:56] Art Bell:  
