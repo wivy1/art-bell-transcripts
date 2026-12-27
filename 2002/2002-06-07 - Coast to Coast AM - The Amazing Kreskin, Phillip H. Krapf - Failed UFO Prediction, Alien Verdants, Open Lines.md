@@ -266,19 +266,55 @@ I'm talking about thousands.
 No, you're talking about you're talking about.
 
 [00:13:56] The Amazing Kreskin:  
-I haven't finished. Yes. Okay. So that we might. I may have finished what
+I haven't finished.
+
+[00:13:58] Art Bell:  
+Yes. Well, okay. So that we might-
+
+[00:14:00] The Amazing Kreskin:  
+May I finish what happened-
 
 [00:14:01] Art Bell:  
-Happened. Yeah, there was an object seen and filmed.
+Yeah, there was an object seen and filmed.
 
 [00:14:04] The Amazing Kreskin:  
-No, no, there wasn't. There wasn't an object seen. What happened at 11:03, as the crews were packing, is that one of the people glanced up and saw what I had suggested as a green light form, but of course I was inside being interviewed. Further, starting in the same pattern as the others had hallucinated at 11:04, a second one appeared, and by thank God, a gentleman from NBC here in Las Vegas, his camera was still on. I know. So he called Steve Crupi. He called and interrupted the news broadcast, and literally thousands of people saw this phenomenon take place. As a matter of fact, there are two people who left letters here.
+No, no, there wasn't. There wasn't an object seen. What happened at 11:03, as the crews were packing, is that one of the people glanced up and saw what I had suggested as a green light form, but of course I was inside being interviewed. Further, starting in the same pattern as the others had hallucinated at 11:04, a second one appeared, and by thank God, a gentleman from NBC here in Las Vegas, his camera was still on.
+
+[00:14:41] Art Bell:  
+No, I know.
+
+[00:14:41] The Amazing Kreskin:  
+So he called Steve Crupi. He called and interrupted the news broadcast, and literally thousands of people saw-
+
+[00:14:50] Art Bell:  
+What he filmed.
+
+[00:14:50] The Amazing Kreskin:  
+This phenomenon take place. As a matter of fact, there are two people who left letters here.
 
 [00:14:56] Art Bell:  
-But you know what, Kreskin? It doesn't matter because you you intended you to. You intended to deceive from the beginning.
+But you know what, Kreskin? It doesn't matter because you-
 
-[00:15:03] The Amazing Kreskin:  
-I am saying that. The truth of the matter is that there were thousands for the first. Where have in history? We've all seen films that can be altered, but people saw this for real because some of the crew called home to tell their families and said we're watching it. And if anyone saw the playbacks this morning on the news and at noon, it was seen originally live, live by. Now, in the end, sure it may. Who knows what it could be? It could be someone throwing plates at someone.
+[00:14:58] The Amazing Kreskin:  
+Well, it does matter. It does matter because in the end-
+
+[00:14:59] Art Bell:  
+You intended, you intended to-
+
+[00:15:01] The Amazing Kreskin:  
+Because-
+
+[00:15:01] Art Bell:  
+You intended to deceive from the beginning.
+
+[00:15:02] The Amazing Kreskin:  
+It does. You may say that, but the truth of the matter-
+
+[00:15:03] Art Bell:  
+I am saying that.
+
+[00:15:05] The Amazing Kreskin:  
+All right. The truth of the matter is that there were thousands for the first. Where have in history? We've all seen films that can be altered, but people saw this for real because some of the crew called home to tell their families and said we're watching it. And if anyone saw the playbacks this morning on the news and at noon, it was seen originally live, live by. Now, in the end, sure it may. Who knows what it could be? It could be someone throwing plates at someone.
 
 [00:15:33] Art Bell:  
 Could be anything. There were people firing flares.

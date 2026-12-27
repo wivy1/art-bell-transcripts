@@ -1125,10 +1125,10 @@ Jack, do we have the proper infrastructure right now in our intelligence communi
 It's an impossible job, and I don't think that we do have.
 
 [01:44:56] Art Bell:  
-Yeah, I didn't. That
+Yeah, I didn't think so.
 
 [01:44:57] Jack Anderson:  
-they are moving in the right direction, I can tell you that they're doing the right thing. They we have some pretty good super secret groups, and I worry about them because they can work against the people of this country if they get too powerful. And yet we've got to have them because these super secret operators are infiltrating the terrorists. They're finding out what terrorists are coming here. They're keeping book on them. We have dozens, not dozens, hundreds.
+That they are moving in the right direction, I can tell you that they're doing the right thing. They we have some pretty good super secret groups, and I worry about them because they can work against the people of this country if they get too powerful. And yet we've got to have them because these super secret operators are infiltrating the terrorists. They're finding out what terrorists are coming here. They're keeping book on them. We have dozens, not dozens, hundreds.
 
 [01:45:39] Art Bell:  
 I'd like to say so far so good, but you know that
