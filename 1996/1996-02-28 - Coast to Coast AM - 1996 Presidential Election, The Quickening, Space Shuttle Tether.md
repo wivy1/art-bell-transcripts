@@ -2964,9 +2964,7 @@ Oh, they didn't. Well, if they went from point A to point B with a VFR flight pl
 Yeah,
 
 [02:47:23] Caller 42:  
-They could go through there, but they shouldn't have their hands slapped.
-
-Because a warning area is used; it's either hot or cold. And if the governing facility, which is the United States, which more than likely it was,
+They could go through there, but they shouldn't have their hands slapped. Because a warning area is used; it's either hot or cold. And if the governing facility, which is the United States, which more than likely it was,
 
 [02:47:34] Art Bell:  
 Yeah,

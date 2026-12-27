@@ -443,9 +443,7 @@ He- see, the wonderful thing is that he's given us free choice. He's given us th
 Hmm.
 
 [00:43:41] David Scott:  
-Or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm.
-
-On the other hand, if we live our life in forgiveness and we continually strive to serve and we continually seek to know the truth, then that- we're going to be in an entirely different existence, solely based on what we, what the desires of our heart is.
+Or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm. On the other hand, if we live our life in forgiveness and we continually strive to serve and we continually seek to know the truth, then that- we're going to be in an entirely different existence, solely based on what we, what the desires of our heart is.
 
 [00:44:11] Art Bell:  
 Well, there are a lot of people who would say that what you're doing, the areas you're investigating, you should not be investigating. The things you're looking into, you should not be looking into.

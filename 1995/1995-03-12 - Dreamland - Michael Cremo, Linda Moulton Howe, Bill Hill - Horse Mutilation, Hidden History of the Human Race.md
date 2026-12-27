@@ -664,9 +664,7 @@ Yes, sir. It starts with the premise that the spiritual progression in the what 
 Gotta hurry here.
 
 [00:58:05] Caller 1 (Ed):  
-Yeah, it sets forth the whole history of the human race, of humanity in general, its place, the extent and degree to which our guesswork has been nothing much more than that.
-
-And it confirms that we are a spliced job and probably ninth or tenth or fifteenth one down the line.
+Yeah, it sets forth the whole history of the human race, of humanity in general, its place, the extent and degree to which our guesswork has been nothing much more than that. And it confirms that we are a spliced job and probably ninth or tenth or fifteenth one down the line.
 
 [00:58:24] Art Bell:  
 All right, are you aware of this, Michael?
@@ -1531,9 +1529,7 @@ Now, if you know how those operate, that means you take somebody who's outside t
 That's right.
 
 [01:54:14] Michael Cremo:  
-That's right. So that they- it creates the sense of being involved in the computer world, even though they're outside of it.
-
-So, in one sense, you could say that the person is being implanted into the virtual reality system inside the computer. So, I think you're mentioning soul, and I think what we really are is we are souls who have been implanted by some system into the- a virtual reality.
+That's right. So that they- it creates the sense of being involved in the computer world, even though they're outside of it. So, in one sense, you could say that the person is being implanted into the virtual reality system inside the computer. So, I think you're mentioning soul, and I think what we really are is we are souls who have been implanted by some system into the- a virtual reality.
 
 [01:54:45] Art Bell:  
 All right. That is where we're going to have to end it, Michael. Very quickly, because we're out of time. Where can they get your book?

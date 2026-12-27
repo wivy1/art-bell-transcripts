@@ -1026,9 +1026,7 @@ They don't do that. Now, the other source, Jarod, says that what he has seen wha
 And this is exactly how information is gathered, isn't it, Glenn? In other words, a piece here, a piece there, and you piece it all together.
 
 [01:19:50] Glenn Campbell:  
-You put it all together into a big puzzle, and if you do, certain inconsistencies will come up if the stories are in fact false, or if they're true, you see a much richer set of connections.
-
-You see, reality is different from a lie in that reality has a lot of rich connections with other parts of reality, and this is how you tell when someone's telling the truth or someone is lying.
+You put it all together into a big puzzle, and if you do, certain inconsistencies will come up if the stories are in fact false, or if they're true, you see a much richer set of connections. You see, reality is different from a lie in that reality has a lot of rich connections with other parts of reality, and this is how you tell when someone's telling the truth or someone is lying.
 
 [01:20:13] Art Bell:  
 It's interesting in a way. You're using the government's own method of making determinations against them.

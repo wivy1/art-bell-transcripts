@@ -621,9 +621,7 @@ In China, you bring in your local Taoist priest traditionally, who would address
 Doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?
 
 [00:42:11] James R. Lewis:  
-Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
-
-I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about-
+Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church. I mean, there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about-
 
 [00:42:45] Art Bell:  
 Mm.

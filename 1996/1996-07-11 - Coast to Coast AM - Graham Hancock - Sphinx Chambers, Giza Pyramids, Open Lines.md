@@ -2269,9 +2269,7 @@ Okay. There's a place down here called the Coral Castle, and it's a two-story st
 Interesting.
 
 [03:06:38] Caller 33:  
-Yeah, and it was supposedly built totally with blocks and tackles and primitive tools.
-
-And they tell you when you're going through the tour here that this fellow knew the secrets of the Egyptians or whoever who built the pyramids. And it's an amazing structure, and just everything about this place is like maybe something you'd be interested in.
+Yeah, and it was supposedly built totally with blocks and tackles and primitive tools. And they tell you when you're going through the tour here that this fellow knew the secrets of the Egyptians or whoever who built the pyramids. And it's an amazing structure, and just everything about this place is like maybe something you'd be interested in.
 
 [03:06:59] Art Bell:  
 All right.

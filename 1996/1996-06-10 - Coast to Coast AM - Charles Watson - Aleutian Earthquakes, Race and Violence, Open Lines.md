@@ -3410,9 +3410,7 @@ And that was centered directly under underneath Coalinga, downtown Coalinga, and
 Well, You're helpless if you're on the ground in an earthquake. There is no escape. You can't run away from it. Tornadoes, you can run away from.
 
 [03:01:46] Caller 41 (Scott):  
-Yeah, it hit just after track practice, and everyone that was around me fell instantly to the ground.
-
-I mean, it was so strong.
+Yeah, it hit just after track practice, and everyone that was around me fell instantly to the ground. I mean, it was so strong.
 
 [03:01:56] Art Bell:  
 Sure, it's scary.

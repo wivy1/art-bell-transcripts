@@ -366,9 +366,7 @@ Yeah, no, no rest. I know the parents are just totally frazzled. Bill,
 I could be making tons of money traveling, like I did last year for Steve Alten's publisher, but I can't do that because my wife, Laurie, absolutely needs a break. So I have to take a shift. She has to take a shift, and I work graveyards in order to work outside the home,
 
 [00:59:17] Art Bell:  
-I completely understand. I these these is this confirmed that the numbers that you gave me, 1996, one in ten thousand, two thousand, one in five thousand, two thousand six, one in a hundred and sixty six.
-
-Are these numbers confirmed?
+I completely understand. I these these is this confirmed that the numbers that you gave me, 1996, one in ten thousand, two thousand, one in five thousand, two thousand six, one in a hundred and sixty six. Are these numbers confirmed?
 
 [00:59:32] William Louis McDonald:  
 It was on the CNN and MSNBC and a whole bunch of other websites. I get all news all day long. I believe as do you. I get the news websites all day long. I have a laptop and a PC that I'm constantly checking. When Lori isn't working on our website, you know, I'm you know checking my news websites and I'm working on my timeline project, which one of the government think tanks actually helped me out with the financing? On thank God and God bless them. They made it possible for me to do a little bit of work at home here. But what ended up happening was a lot of the information that was on these websites. A number of my physicist friends were also, you know, calling me up and saying, "Hey Bill, did you see this?" And "Hey Bill, did you see that?" So I've had a lot of help from them.

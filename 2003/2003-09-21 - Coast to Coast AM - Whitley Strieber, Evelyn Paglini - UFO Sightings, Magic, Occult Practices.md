@@ -384,9 +384,7 @@ Yes.
 Why? Iron is not invisible.
 
 [00:35:51] Whitley Strieber:  
-Or Art’s Parts.
-
-Remember Art’s Parts?
+Or Art’s Parts. Remember Art’s Parts?
 
 [00:35:53] Art Bell:  
 Well, yes. I still have them.

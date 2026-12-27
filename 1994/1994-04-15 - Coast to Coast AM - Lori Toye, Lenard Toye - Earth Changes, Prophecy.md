@@ -370,9 +370,7 @@ I do know that. Yes.
 Yes, that that NASA was trying to figure out a way to explode the asteroid before it was caught in our gravitational pull.
 
 [00:28:07] Art Bell:  
-Well, I know that you know I watched the news, Lori, very closely, and I would say two or maybe three times in the last three years there have been associated press stories saying astronomers just announced that we had a close call.
-
-Had past tense. In other words, they announced it after the fact, and as though they had only found out about it after the fact, and that worried me.
+Well, I know that you know I watched the news, Lori, very closely, and I would say two or maybe three times in the last three years there have been associated press stories saying astronomers just announced that we had a close call. Had past tense. In other words, they announced it after the fact, and as though they had only found out about it after the fact, and that worried me.
 
 [00:28:35] Lori Toye:  
 Well, I think there's a lot of things going on that that we, as quote unquote the public at large, never hear, never hear what's happening in terms of what's happening with Earth changes and the potential for these tremendous changes that will literally just alter life on the planet.
@@ -1711,9 +1709,7 @@ No, because of no, no, no, absolutely not. I find them to be narrow-minded becau
 Oh, okay. And I guess I would be considered narrow-minded. Okay. Because and I do not believe that the New Age movement it can be tolerated, but as far as being a truth, I don't believe so, because when you, Lori, Lori, say that we are divine, that is very blasphemous. So thank you very much.
 
 [01:45:12] Art Bell:  
-Thank you, ma'am. Yeah, that's the difference. Again, I said somebody delineated rather well earlier, and that does seem to be the difference, Lori.
-
-And it's what the religious folks object to-the divinity they think is not within themselves at all, or anywhere near themselves, but on up there.
+Thank you, ma'am. Yeah, that's the difference. Again, I said somebody delineated rather well earlier, and that does seem to be the difference, Lori. And it's what the religious folks object to-the divinity they think is not within themselves at all, or anywhere near themselves, but on up there.
 
 [01:45:31] Lori Toye:  
 Well, and you said it too, Art. It's called tolerance. You know, and this is a country that was founded on the idea of religious or spiritual tolerance.

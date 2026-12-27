@@ -684,9 +684,7 @@ Well, we certainly are working to hope that the government can change its policy
 And I thank you for your comments, sir. Thank you very much. Okay, I'm not sure, but even if I let's say I were a business person or somebody with pretty good career underway, and I had an abduction experience, frankly, Budd, I don't know that I'd relate it to anybody.
 
 [01:03:25] Budd Hopkins:  
-Well, I advise people I work with abductees not to go public because there are hidden risks.
-
-As an example, one woman desperately wrote to me that she had gotten herself after exploring her experiences, she had gotten herself involved in a divorce and messy divorce with her husband, he was trying to get custody of the children on the grounds that she was insane because she believed she had been abducted by a UFO.
+Well, I advise people I work with abductees not to go public because there are hidden risks. As an example, one woman desperately wrote to me that she had gotten herself after exploring her experiences, she had gotten herself involved in a divorce and messy divorce with her husband, he was trying to get custody of the children on the grounds that she was insane because she believed she had been abducted by a UFO.
 
 [01:03:56] Art Bell:  
 Did he win?

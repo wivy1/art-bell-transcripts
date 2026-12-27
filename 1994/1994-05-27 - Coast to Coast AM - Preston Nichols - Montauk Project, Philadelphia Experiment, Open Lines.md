@@ -494,9 +494,7 @@ And probably some of the most dangerous, as the wind blows, that asbestos is pow
 Well, what kind of buildings are there?
 
 [00:27:50] Preston Nichols:  
-They're demolishing a lot of the old derelict base building. We believe the active area is underground. We've had reports, and I know I've been in there underground.
-
-But we've had reports that there's now an eight-level underground, which is huge. Goes out for miles. Of course, some of this could be exaggeration.
+They're demolishing a lot of the old derelict base building. We believe the active area is underground. We've had reports, and I know I've been in there underground. But we've had reports that there's now an eight-level underground, which is huge. Goes out for miles. Of course, some of this could be exaggeration.
 
 [00:28:10] Art Bell:  
 Is there anything?
@@ -3626,9 +3624,7 @@ I am no, but I'm not saying the American people are going to wake up tomorrow.
 The American people are going to wake up and start turning their weapons on these people who want to confiscate it.
 
 [02:51:20] Caller 38 (Charlie, Big C):  
-Let me tell you something. I can give you a perfect example.
-
-Perfect example was the civil rights movement in the 1960s. Somebody had gone if somebody out of 1962 had been told that you could go into the South right now and a black guy could go and do anything he basically wanted in the South, that person would have told you that you're crazy. That was only 25, 30 years ago,
+Let me tell you something. I can give you a perfect example. Perfect example was the civil rights movement in the 1960s. Somebody had gone if somebody out of 1962 had been told that you could go into the South right now and a black guy could go and do anything he basically wanted in the South, that person would have told you that you're crazy. That was only 25, 30 years ago,
 
 [02:51:45] Caller 41:  
 The right to keep their arms is also a civil right.

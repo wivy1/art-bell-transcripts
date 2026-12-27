@@ -300,9 +300,7 @@ That that say that we're approaching, as I said, some type of major series of ev
 Are these the final days?
 
 [00:29:04] Michael H. Brown:  
-The final days, to me, implies the end of the world or the end of the Book of Revelation. And I'll say this: I think that we're going through parts of the Book of Revelation, but I never would say that we're approaching the end of the world.
-
-We're approaching the end of an era, and therefore it is the later days of an era.
+The final days, to me, implies the end of the world or the end of the Book of Revelation. And I'll say this: I think that we're going through parts of the Book of Revelation, but I never would say that we're approaching the end of the world. We're approaching the end of an era, and therefore it is the later days of an era.
 
 [00:29:28] Art Bell:  
 You wrote, "During the past century, and especially the last ten years, we on Earth have been experiencing a major supernatural episode." Now, give me an example of what you mean. The apparitions, the Virgin Mary - is it bigger than that?

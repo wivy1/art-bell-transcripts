@@ -1280,9 +1280,7 @@ Yeah, that's the glass-like object. We don't know much about. I mean, I've held 
 Oh, you have?
 
 [01:33:09] Budd Hopkins:  
-Actually, I've held several of these things.
-
-However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth.
+Actually, I've held several of these things. However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth.
 
 [01:33:36] Art Bell:  
 Sure.

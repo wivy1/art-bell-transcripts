@@ -1089,9 +1089,7 @@ That sounds good.
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:29:31] John Lear:  
-Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You can't get a look. You can see their shape, but you can't see their face. And that's prevalent.
-
-If you read John Mack's book, that's prevalent throughout all the abductions. Is they cannot see the face.
+Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You can't get a look. You can see their shape, but you can't see their face. And that's prevalent. If you read John Mack's book, that's prevalent throughout all the abductions. Is they cannot see the face.
 
 [01:29:50] Art Bell:  
 Yeah, it's true. I had John Mack on the program about three weeks ago. John,
@@ -1774,9 +1772,7 @@ No,
 You are jumping across an area.
 
 [01:56:28] John Lear:  
-Correct. You are pulling space towards you and coalescing or uniting with space that's maybe hundreds of light years away.
-
-But that's why they invent wormholes because they're trying. They know that it can be done. They're just trying to figure out a way that it can be done.
+Correct. You are pulling space towards you and coalescing or uniting with space that's maybe hundreds of light years away. But that's why they invent wormholes because they're trying. They know that it can be done. They're just trying to figure out a way that it can be done.
 
 [01:56:44] Art Bell:  
 I think I know the concept of a black hole. What's the difference between a black hole and a wormhole, John?
@@ -1824,9 +1820,7 @@ And I think that's what he's talking about when he says, "Go on and live your li
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [01:58:29] Caller 25 (Susan):  
-Right. Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality?
-
-I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or
+Right. Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or
 
 [01:58:55] John Lear:  
 No, I don't have an answer to that.
@@ -1888,9 +1882,7 @@ My own speculation is that we are containers of soul.
 Well, it's the, I guess it's a good one, and I hope I hope we do contain souls.
 
 [02:00:13] John Lear:  
-You can never destroy the soul. It goes on forever, ever and ever.
-
-And some people are able to recall past experiences, but most people are not. You're not supposed to be able to recall, but in fact the soul goes on forever.
+You can never destroy the soul. It goes on forever, ever and ever. And some people are able to recall past experiences, but most people are not. You're not supposed to be able to recall, but in fact the soul goes on forever.
 
 [02:00:27] Art Bell:  
 All right, on that note, vessels, all of you, containers, we are going to have to pause for mortal news at the top of the hour. We'll be back with John Lear, and more from the CBC Radio Network.

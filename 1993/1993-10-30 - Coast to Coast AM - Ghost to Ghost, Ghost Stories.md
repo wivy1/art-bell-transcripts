@@ -1044,9 +1044,7 @@ Yeah. Well, one of them, the first one is I was dating this girl in St. George, 
 Right.
 
 [01:24:02] Caller 19 (Don):  
-And for some reason, I woke up and I looked towards the door and I could see, I don't know, three, four, or five people looking in at me. So I rubbed my eyes and I thought, you know, I was seeing something.
-
-And after I rubbed my eyes, I saw someone standing next to me in the bed. And you know how you can see, in even though it's dark, you can still kind of see him.
+And for some reason, I woke up and I looked towards the door and I could see, I don't know, three, four, or five people looking in at me. So I rubbed my eyes and I thought, you know, I was seeing something. And after I rubbed my eyes, I saw someone standing next to me in the bed. And you know how you can see, in even though it's dark, you can still kind of see him.
 
 [01:24:29] Art Bell:  
 Yes.
