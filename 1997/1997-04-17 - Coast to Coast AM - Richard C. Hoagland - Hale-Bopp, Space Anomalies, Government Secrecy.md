@@ -854,10 +854,7 @@ Everybody, almost who listens to my show will recall that those are the ones whe
 That's right. But although extensive analyses by myself, Dr. Mark Carlotto, and Dr. Jack Kasher, independently, Kasher in particular, because he has the computer program to really do an extremely thorough detail analysis, have unequivocally demonstrated to any physicist who really wants to look that what you see in that shuttle video footage that was downlinked by satellite live that night in September 1991 is not ice crystals. Jim Oberg, notwithstanding.
 
 [01:31:10] Art Bell:  
-Right.
-
-[01:31:10] Unknown Speaker 2:  
-Okay.
+Right. Okay.
 
 [01:31:11] Richard C. Hoagland:  
 Can't wait to see what Jim Oberg's response is going to be to the analysis we're going to put forth on this one.
@@ -994,7 +991,7 @@ I agree.
 [01:38:26] Richard C. Hoagland:  
 It's an order of magnitude or more beyond what we had with STS-48. And let me start with what we can absolutely say in terms of the video.
 
-[01:38:35] Unknown Speaker 3:  
+[01:38:35] Art Bell:  
 All right.
 
 [01:38:36] Richard C. Hoagland:  
@@ -1036,11 +1033,17 @@ Right.
 [01:42:00] Richard C. Hoagland:  
 As he zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
-[01:42:07] Unknown Speaker 4:  
-Right.
+[01:42:07] Art Bell:  
+Right. Okay.
 
 [01:42:08] Richard C. Hoagland:  
-Okay. And when he zooms back out, it goes back to blink, blink, blink. In other words, whoever it was was waving through the lights. Now there's no way that an ice particle can know a that you're zooming in on it and change its blink rate, change its tumbling rate. The fact that whoever is in this vehicle can change the lighting means that it knows it is being photographed and it's semaphoreing back. Now, if I show this tape to the Heaven's Gate folks, there would be no doubt that be packing their bags to get on these things if they were told that's what they were to expect.
+And when he zooms back out, it goes back to blink, blink, blink.
+
+[01:42:13] Art Bell:  
+Hmm.
+
+[01:42:13] Richard C. Hoagland:  
+In other words, whoever it was was waving through the lights. Now there's no way that an ice particle can know a that you're zooming in on it and change its blink rate, change its tumbling rate. The fact that whoever is in this vehicle can change the lighting means that it knows it is being photographed and it's semaphoreing back. Now, if I show this tape to the Heaven's Gate folks, there would be no doubt that be packing their bags to get on these things if they were told that's what they were to expect.
 
 [01:42:50] Art Bell:  
 All right. What do you estimate or imagine these objects to be, Richard?
@@ -1313,9 +1316,15 @@ If you don't think it's valuable, you won't support it. All right, let's. Simple
 Richard. Let's try this approach. If you're new to Richard C. Hoagland and all that's being said tonight, and you were to try to recommend a good starting point for somebody to order one of your books or tapes, what would you recommend they order?
 
 [01:57:45] Richard C. Hoagland:  
-If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? 1983, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
+Well, if you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start it? 1983,
 
-[01:58:03] Unknown Speaker 5:  
+[01:57:54] Art Bell:  
+Mm-hmm.
+
+[01:57:54] Richard C. Hoagland:  
+Which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
+
+[01:58:03] Art Bell:  
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
@@ -1438,8 +1447,11 @@ Well, I want the audience who's not seen this to get very clearly in mind that w
 [02:07:21] Richard C. Hoagland:  
 Who knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down? I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was going to hit.
 
-[02:07:53] Unknown Speaker 6:  
+[02:07:53] Art Bell:  
 Okay.
+
+[02:07:53] Richard C. Hoagland:  
+Just before.
 
 [02:07:54] Art Bell:  
 All right. One quick backtrack, and then away we go on the comet because we've got to get to that. But I think this is worth reading. It's from Sherri in Hollywood, California. Dear Art, I think Mr. Hoagland just might be right about the Heaven's Gate event, and if so, one might look for the same secret society to be behind the Courtney Brown fake photo. It certainly makes more sense to think that Courtney was acting out of fear than out of some strange ethical sense when he refused to reveal the source of the photograph. Does that make any sense?
@@ -1492,7 +1504,7 @@ Because it's the key to our past.
 [02:13:22] Art Bell:  
 All right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. 1-800-864-7991. That's 1-800-864-7991. Hale-Bopp, just ahead.
 
-[02:13:53] Unknown Speaker 5:  
+[02:13:53] Unknown Speaker 2:  
 Parents.
 
 [02:14:15] Ross Mitchell (recording):  
@@ -1513,11 +1525,11 @@ Then via the calculable properties of a discipline called celestial mechanics, w
 [02:17:35] Art Bell:  
 What does that mean for us?
 
-[02:17:37] Unknown Speaker 7:  
+[02:17:37] Richard C. Hoagland:  
 Well,
 
 [02:17:37] Art Bell:  
-Today,
+Today?
 
 [02:17:38] Richard C. Hoagland:  
 In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a people with reasonably high technology and cultural values and history and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
@@ -1795,7 +1807,7 @@ If that's true, what else might also be a blind alley?
 [02:34:40] Art Bell:  
 All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 8:  
+[02:34:59] Unknown Speaker 3:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1990,7 +2002,7 @@ Well, actually, I have new data. There's another data point.
 [02:51:06] Art Bell:  
 All right, another data point we shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be The Monuments of Mars, or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:05] Unknown Speaker 9 (recording):  
+[02:52:05] Unknown Speaker 4 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell (recording):  
