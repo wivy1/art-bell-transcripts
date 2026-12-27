@@ -740,7 +740,7 @@ Hi. I'm Richard from Seneca, Missouri.
 Hi, Richard.
 
 [01:22:02] Caller 2 (Richard):  
-About seven years ago, probably, I had an experience that it was pretty unusual. I, at that time, I was single and I was living by myself. And our local paper has the RSVP ads where you can call. And at that time, I was living in Joplin. It's a bigger town than this. It's around forty-some thousand, and they had pretty large amount of ads. And I had never attempted to call one before, but I, for some reason, felt drawn to this one particular ad, and I called it. And the girl described herself and told her first name. And about 30 minutes later, I was supposed to go meet a friend of mine at a place there in Joplin. Well, for another unknown reason, I stopped at another place, and I ran into a friend I hadn't seen for years. And he was with a girl that looked an awful lot like the one that was described in this ad.
+About seven years ago, probably, I had an experience that it was pretty unusual. I, at that time, I was single and I was living by myself. And our local paper has the RSVP ads where you can call. And at that time, I was living in Joplin. It's a bigger town than this. It's around 40-some thousand, and they had pretty large amount of ads. And I had never attempted to call one before, but I, for some reason, felt drawn to this one particular ad, and I called it. And the girl described herself and told her first name. And about 30 minutes later, I was supposed to go meet a friend of mine at a place there in Joplin. Well, for another unknown reason, I stopped at another place, and I ran into a friend I hadn't seen for years. And he was with a girl that looked an awful lot like the one that was described in this ad.
 
 [01:23:04] Art Bell:  
 Oh no!

@@ -2480,7 +2480,7 @@ Yes.
 Uh-huh.
 
 [03:25:07] Ronald Klatz:  
-I think it's given us a whole lot more than protease inhibitors. I think it's given us probably a good fifty to a hundred new antiviral drug therapies.
+I think it's given us a whole lot more than protease inhibitors. I think it's given us probably a good 50 to 100 new antiviral drug therapies.
 
 [03:25:16] Art Bell:  
 Well, part of that cocktail AIDS patients take is AZT. Now, Dr. Duesberg's position was that AZT kills people.

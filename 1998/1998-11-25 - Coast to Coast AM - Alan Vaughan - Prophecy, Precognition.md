@@ -841,7 +841,7 @@ Yes. Yes.
 Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Gutilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
 
 [01:02:40] Art Bell:  
-Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as ten or twelve or more.
+Well, for us in this dimension, time is precisely linear. In other words, I can sit here and watch the clock ticking my life away. But I'm very much open to the possibility that there is there are other dimensions. In fact, theoretical physicists in this country now, some of the best minds, are beginning to suggest there are dimensions, perhaps as many as 10 or 12 or more.
 
 [01:03:09] Alan Vaughan:  
 Oh yeah, there was a recent article in Scientific American about that. Well, also that even that there is a another universe, a ten-dimensional universe, is out there.

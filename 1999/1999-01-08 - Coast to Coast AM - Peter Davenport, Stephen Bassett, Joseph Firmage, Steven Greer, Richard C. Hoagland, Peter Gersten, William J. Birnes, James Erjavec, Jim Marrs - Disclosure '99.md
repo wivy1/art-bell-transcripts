@@ -954,7 +954,7 @@ All they have to do is go to the website. The website is `www.caus.org`. That's 
 They certainly do. I understand. After the last time you were on, you got about a couple thousand more.
 
 [02:02:10] Peter Gersten:  
-Two thousand, over two thousand more, and I probably got another five hundred more based on tonight's show.
+2,000, over 2,000 more, and I probably got another 500 more based on tonight's show.
 
 [02:02:15] Art Bell:  
 That's good. All right, and you can reach any of these websites you've heard about tonight, folks. Simply by going to my website, we have the entire selection there with links, including the one to Peter Gersten's website. Now comes William J. Birnes. Welcome, William.

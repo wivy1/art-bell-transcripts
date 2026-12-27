@@ -1889,10 +1889,10 @@ It's one of the first ones on Harlot.
 Oh, okay. I'm sorry.
 
 [02:08:45] Art Bell:  
-There were how many? Thirty? Something like that.
+There were how many? 30? Something like that.
 
 [02:08:48] David John Oates:  
-About thirty odd. It's hard to pinpoint that down.
+About 30 odd. It's hard to pinpoint that down.
 
 [02:08:51] Art Bell:  
 All right, we'd have to go back and review that, ma'am. Thank you very much, David. Hold on, we're at the bottom of the hour once again. Strange night. Well, I'll tell you, I've had a few strange nights in broadcasting. And this one goes down as one of those. Anyway, don't forget tomorrow night.

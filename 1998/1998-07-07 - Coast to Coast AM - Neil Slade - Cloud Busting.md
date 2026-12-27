@@ -1967,7 +1967,7 @@ Yeah. Get some sticks and set them on fire, okay, and then put it out with the h
 I think it's a grand experience.
 
 [02:13:14] Neil Slade:  
-And you know, do this for do this as you go to bed tonight. You can visualize all these different things. Make a game out of it. Make it a fun game. Enjoy doing it. Think of how many things can you think of. Six things? Can you think of ten different ways to visualize? How about a thermometer? Imagine a thermometer on the side of someone's house in Florida, and the temperature on the thermometer is going down as the cool rain hits. You see what I'm saying?
+And you know, do this for do this as you go to bed tonight. You can visualize all these different things. Make a game out of it. Make it a fun game. Enjoy doing it. Think of how many things can you think of. Six things? Can you think of 10 different ways to visualize? How about a thermometer? Imagine a thermometer on the side of someone's house in Florida, and the temperature on the thermometer is going down as the cool rain hits. You see what I'm saying?
 
 [02:13:42] Art Bell:  
 Oh, I see precisely what you're saying.

@@ -865,7 +865,7 @@ No, and in point of fact, he actually says, "I have no information about that." 
 A secret with NASA? Unbelievable!
 
 [01:19:25] David John Oates:  
-Yeah, he obviously has information, and obviously NASA and the Air Force are clueding and looking at their files. Sure, she believes NASA. I mean, there we go. You know, I've got thirty odd reversals here that are just as amusing and as pointed as not quite as clear as the NASA ones, and not quite as much information. I don't think this man knows a great deal. He knows enough to be dangerous, and well, we'll discuss it as we play the reversals. You know, they'll pretty much speak for themselves.
+Yeah, he obviously has information, and obviously NASA and the Air Force are clueding and looking at their files. Sure, she believes NASA. I mean, there we go. You know, I've got 30 odd reversals here that are just as amusing and as pointed as not quite as clear as the NASA ones, and not quite as much information. I don't think this man knows a great deal. He knows enough to be dangerous, and well, we'll discuss it as we play the reversals. You know, they'll pretty much speak for themselves.
 
 [01:19:59] Art Bell:  
 All right.

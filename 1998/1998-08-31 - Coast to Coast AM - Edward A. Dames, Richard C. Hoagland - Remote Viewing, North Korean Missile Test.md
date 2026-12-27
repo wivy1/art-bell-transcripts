@@ -2055,7 +2055,7 @@ Oh, okay, that's real interesting.
 Not natural event, in other words.
 
 [02:08:46] Caller 14 (Eric):  
-Yeah. Oh, one other thing is that I do you have any information correlating, say, all of these prophecies that are like three hundred odd prophecies around the world of the Blessed Virgin Mary about chastisements that are supposed to be coming in the next two years.
+Yeah. Oh, one other thing is that I do you have any information correlating, say, all of these prophecies that are like 300 odd prophecies around the world of the Blessed Virgin Mary about chastisements that are supposed to be coming in the next two years.
 
 [02:09:05] Art Bell:  
 As in the third secret of Fatima.

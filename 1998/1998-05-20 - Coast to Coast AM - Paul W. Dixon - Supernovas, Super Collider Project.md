@@ -620,7 +620,7 @@ Is de Sitter space essentially another dimension?
 It's another dimension. I believe you've had Michio Kaku, a great physicist.
 
 [00:47:49] Art Bell:  
-Dr. Michio Kaku, who says there are ten, and now possibly even eleven other dimensions.
+Dr. Michio Kaku, who says there are 10, and now possibly even 11 other dimensions.
 
 [00:47:55] Paul W. Dixon:  
 So he would be very familiar with these ideas. And the de Sitter space then is recognized as one of these dimensions and has a lot of energy in it.

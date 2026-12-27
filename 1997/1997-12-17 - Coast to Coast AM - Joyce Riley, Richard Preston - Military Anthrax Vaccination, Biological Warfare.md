@@ -637,7 +637,7 @@ That's a good point.
 Basically, you know, with all due respect to physicians, they're not trained in this, and they wouldn't know anthrax if it slapped them upside the head. Much less Ebola or genetically engineered smallpox.
 
 [01:08:17] Art Bell:  
-What happened with Ebola in Africa? I now I you know we heard sort of scattered reports, two hundred and some odd dead, and they I remember they cordoned the military cordoned off a whole area there. They weren't letting people out, but people were breaking out. It was horrible. What happened there? What?
+What happened with Ebola in Africa? I now I you know we heard sort of scattered reports, 200 and some odd dead, and they I remember they cordoned the military cordoned off a whole area there. They weren't letting people out, but people were breaking out. It was horrible. What happened there? What?
 
 [01:08:38] Richard Preston:  
 Well, this was the 1995 outbreak in Zaire, and it affected a larger number of towns and cities than initially was reported. I think at least 30 towns and cities developed Ebola outbreaks. It was a much bigger outbreak than originally was supposed, and it is smoldering now at some lower level in Africa. Ebola has never gone away. It just tends to worm its way around in the human population. Ebola, now the natural Ebola that I'm talking about, as opposed to the weaponized Ebola. Natural Ebola is a kind of feeder at the margins of the human species. It has the potential to move decisively into the human species and become a major human pathogen, but it has not yet done that. And then, of course, the other potential that it has is that, in the hands of terrorists or military people, Ebola could suddenly make a huge appearance in the human species, but in a different form.

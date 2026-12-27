@@ -461,7 +461,7 @@ Well, there are some theoretical physicists who are beginning to get pretty clos
 Absolutely.
 
 [00:38:09] Art Bell:  
-Dr. Michio Kaku, I interview. He talks now of many dimensions, as many as ten or more dimensions.
+Dr. Michio Kaku, I interview. He talks now of many dimensions, as many as 10 or more dimensions.
 
 [00:38:16] Dennis William Hauck:  
 Indeed.

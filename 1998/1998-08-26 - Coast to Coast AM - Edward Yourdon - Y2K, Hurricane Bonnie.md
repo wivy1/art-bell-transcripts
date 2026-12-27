@@ -746,7 +746,7 @@ Well, the simple answer is probably yes. But I want you to think about several o
 Right.
 
 [01:21:49] Edward Yourdon:  
-Add all that up, you've got somewhere between a thousand and eight thousand different specific combinations of makes and models and years.
+Add all that up, you've got somewhere between 1,000 and 8,000 different specific combinations of makes and models and years.
 
 [01:21:56] Art Bell:  
 Right.

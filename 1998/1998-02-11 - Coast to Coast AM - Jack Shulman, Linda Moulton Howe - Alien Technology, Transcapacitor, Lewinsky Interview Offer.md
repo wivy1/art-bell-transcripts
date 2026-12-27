@@ -836,7 +836,7 @@ Well, almost like they just grabbed whatever they at the moment could grab to ma
 Okay.
 
 [01:28:13] Jack Shulman:  
-And also, the all the for all intents and purposes, somebody who'd gone through our motion detectors in our lobby, our key card security system with the silent alarms, the motion detectors that detect the elevator moving when the alarms are set, the heavy-duty, heavy-gauge doors, both glass in the front and glass in the in our offices, and had also then gone through breaking open several doors. And we have about twenty-some odd offices in our facility.
+And also, the all the for all intents and purposes, somebody who'd gone through our motion detectors in our lobby, our key card security system with the silent alarms, the motion detectors that detect the elevator moving when the alarms are set, the heavy-duty, heavy-gauge doors, both glass in the front and glass in the in our offices, and had also then gone through breaking open several doors. And we have about 20-some odd offices in our facility.
 
 [01:28:44] Art Bell:  
 So this was the Watergate group.

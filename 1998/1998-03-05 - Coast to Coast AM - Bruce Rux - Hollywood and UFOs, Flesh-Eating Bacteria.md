@@ -375,10 +375,10 @@ I haven't. He's supposed to have a new book coming out, and I haven't been able 
 Well, I happen to have a copy, and basically, Dr. Jacobs has concluded that the visitors, as we'll call them, I guess, are by no means friendly, and by no means intend any goodwill whatsoever toward us. And he has concluded this painfully through a lot of research, and as you know, many hundreds of regressions.
 
 [00:24:02] Bruce Rux:  
-So in his first book, he was saying sixty some,
+So in his first book, he was saying 60 some,
 
 [00:24:07] Art Bell:  
-Sixty some. Well, well, no, he's had a familiarity of more than two hundred.
+60 some. Well, well, no, he's had a familiarity of more than 200.
 
 [00:24:10] Bruce Rux:  
 You're right.
