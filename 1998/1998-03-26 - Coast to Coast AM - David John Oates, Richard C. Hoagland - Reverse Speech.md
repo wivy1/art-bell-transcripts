@@ -1345,7 +1345,7 @@ Well, you see, it's a whole specialized field.
 But that's also true when Richard and I are discussing mythical and metaphoric things, even in forward speech. So, I'm not surprised. Nevertheless, I do follow what you two are saying.
 
 [01:28:36] Richard C. Hoagland:  
-Well, see, I mean, what David, what's very impressive to me is before you and I ever met, before we had our first conversation, before I, you know, before Art ever sent you that first nasty interview, I was looking in the computer at the landing and liftoff times of various planetary missions, and what we found, and I've had aerospace experts and celestial mechanics totally verify, is that the quote coincidences of key religious alignments of these constellations, which were central to the ancient religious Egyptian calendar thousands of years ago, Art in Egypt, were showing up with incredible repetition and incredible coincidence over and over and over again.
+Well, see, I mean, what, David, what's very impressive to me is before you and I ever met, before we had our first conversation, before I, you know, before Art ever sent you that first nasty interview, I was looking in the computer at the landing and liftoff times of various planetary missions, and what we found, and I've had aerospace experts and celestial mechanics totally verify, is that the quote coincidences of key religious alignments of these constellations, which were central to the ancient religious Egyptian calendar thousands of years ago, Art in Egypt, were showing up with incredible repetition and incredible coincidence over and over and over again.
 
 [01:29:20] Art Bell:  
 All right, Richard, answer.

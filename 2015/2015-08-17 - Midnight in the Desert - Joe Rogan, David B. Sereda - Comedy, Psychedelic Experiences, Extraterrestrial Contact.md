@@ -625,7 +625,7 @@ Yeah, yeah. But so
 They kept touring.
 
 [00:41:40] Caller 3:  
-Yeah, because if you think about Joe, if you go back to the discography, there's they there's the other two guys sung a lot too, just as much as Jerry.
+Yeah, because if you think about, Joe, if you go back to the discography, there's they there's the other two guys sung a lot too, just as much as Jerry.
 
 But the real point that I wanted to make tonight to really open your mind up a little bit more, you know, talking about the UFO community and stuff like that is, you know, I believe that mind altering substances is a gateway, you know, for us not to only be able to see interdimensional beings and extraterrestrials, but to communicate. But those substances are strong tools used in mind control and ritual abuse. And I'll take my comments off the air. Thank you guys. It's an honor to be talking out together.
 

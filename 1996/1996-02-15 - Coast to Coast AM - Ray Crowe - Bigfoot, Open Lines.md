@@ -225,7 +225,7 @@ Ray, hold your thought. Ray, hold your thought. There, we're at a break point. W
 And top of the morning or evening, everybody, whatever the case may be, welcome in. I'm Art Bell, and you are listening to Coast to Coast AM. My guest is Ray Crowe, director of the Western Bigfoot Society, and he'll be back here in just a moment.
 
 [00:24:23] Art Bell:  
-We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body." Well, if a Bigfoot was hairless, would a Bigfoot could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
+We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about, Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body." Well, if a Bigfoot was hairless, would a Bigfoot could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
 
 [00:25:02] Ray Crowe:  
 Well, I think he can put a suit on him probably, and he would probably get by as long as nobody spoke to him. I don't think they have an oral language like we do. Their throats, I don't think, are built for it. But yes, I think he can put a hat on and a suit and a tie, and he can walk down the street if he was all shaved, clean shaved. But that just gets a wet bit away from.

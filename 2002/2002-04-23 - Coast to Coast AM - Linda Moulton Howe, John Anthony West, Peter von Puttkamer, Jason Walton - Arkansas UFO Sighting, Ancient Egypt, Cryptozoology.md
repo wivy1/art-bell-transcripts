@@ -184,7 +184,7 @@ That's an incredible story with an incredible, impressive array of witnesses, of
 Yes, and that the constellations there was a starting point and a stopping point in what we know as constellations, and now what I'd like to have is to join us.
 
 [00:19:36] Art Bell:  
-Just before you do, Linda, I should note for the audience that Linda, I'm sorry, but we've killed your website temporarily. Oh, I'm getting a thousand fast blasts, and we took it down like a mafia-led weight on a bad guy. You know.
+Just before you do, Linda, I should note for the audience that, Linda, I'm sorry, but we've killed your website temporarily. Oh, I'm getting a thousand fast blasts, and we took it down like a mafia-led weight on a bad guy. You know.
 
 [00:19:49] Linda Moulton Howe:  
 Well, hopefully the server will get themselves back up. They know that-

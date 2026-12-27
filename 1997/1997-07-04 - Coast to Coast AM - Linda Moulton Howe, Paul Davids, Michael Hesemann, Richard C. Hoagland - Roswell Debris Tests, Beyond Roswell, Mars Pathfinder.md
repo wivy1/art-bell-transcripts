@@ -1076,7 +1076,7 @@ Don't. No, no, we don't. Let me stop you now. Let me say a word, okay? At your b
 Go to Mars Pathfinder website.
 
 [01:58:18] Art Bell:  
-That's right. Yes. And if Richard, we can confirm that we've got the signal as described coming from the place on Mars as described at that point. What do you say?
+That's right. Yes. And if, Richard, we can confirm that we've got the signal as described coming from the place on Mars as described at that point. What do you say?
 
 [01:58:30] Richard C. Hoagland:  
 Well, at that point we'll have data independent of NASA. Now Wayne's friend works for AT&T. AT&T and Bell Labs is up to their eyebrows in government contracts, so that to me does not qualify as independent confirmation.

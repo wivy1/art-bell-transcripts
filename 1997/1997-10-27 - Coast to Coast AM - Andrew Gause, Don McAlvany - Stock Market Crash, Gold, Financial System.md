@@ -1124,7 +1124,7 @@ Really?
 When the stock, yeah, on up days, down days, the volumes have been kind of leveling out and so forth. Yesterday, the volume exploded on this market. So, so we're talking about a major, major change in psychology and the technical side of the market, and the damage that has been done now is going to take a long time to heal. So, this they've broken the back of the bull market. Once you puncture a balloon, you got this giant overinflated balloon, and you and I can debate as to how big the balloon can be blown up. But once one of us sticks it in the side with the needle, you know, you'll never put it back together again, not like it was before.
 
 [02:08:10] Art Bell:  
-All right. One thing I do want to ask my guest, Don McAlvany, is Don, what do you think later today the Fed is going to do?
+All right. One thing I do want to ask my guest, Don McAlvany, is, Don, what do you think later today the Fed is going to do?
 
 [02:08:18] Don McAlvany:  
 Well, I think they're going to pump money in as fast as they can, and they're going to harness their so-called plunge protection team. In my newsletter, the last few months we've written about the plunge protection team. By the way, before the program's over, if we could tell people how to get my newsletter.

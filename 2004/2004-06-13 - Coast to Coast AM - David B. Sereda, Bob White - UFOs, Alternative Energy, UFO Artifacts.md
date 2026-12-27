@@ -974,7 +974,7 @@ Yes, we are.
 We can't control our skies, being that given that that UFOs exist.
 
 [00:37:43] Art Bell:  
-Well, that that Bob, that might be the exact reason why they don't say anything about it. Our military is all about control, and if they don't have control of even their own skies, can't then they're very unlikely to admit that to those.
+Well, that that, Bob, that might be the exact reason why they don't say anything about it. Our military is all about control, and if they don't have control of even their own skies, can't then they're very unlikely to admit that to those.
 
 [00:37:59] Bob White:  
 Panic, wouldn't it?

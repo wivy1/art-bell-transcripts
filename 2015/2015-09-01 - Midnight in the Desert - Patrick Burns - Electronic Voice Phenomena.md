@@ -750,7 +750,7 @@ Try it again. Two, two. Yep. Okay. No problem hearing that at all. I hope Elizab
 Well, I think you're also right. If people are listening on a, it has to do with their playback hardware.
 
 [01:03:52] Art Bell:  
-Yeah, I'm telling people constantly for I mean we come to them in extreme fidelity in stereo. In fact, if it's what we're sending in stereo, they'll get it that way. It's really really really good fidelity. But if it's coming out of a little teeny speaker, not so good. That's why I keep urging everybody put get some earbuds and plug them into your whatever, and it'll be very clear, particularly for this kind of thing. So you know there is a lot in the hardware. I'm sure you know that Patrick, having worked with it all the time.
+Yeah, I'm telling people constantly for I mean we come to them in extreme fidelity in stereo. In fact, if it's what we're sending in stereo, they'll get it that way. It's really really really good fidelity. But if it's coming out of a little teeny speaker, not so good. That's why I keep urging everybody put get some earbuds and plug them into your whatever, and it'll be very clear, particularly for this kind of thing. So you know there is a lot in the hardware. I'm sure you know that, Patrick, having worked with it all the time.
 
 [01:04:30] Patrick Burns:  
 Yes. Yes, there is.

@@ -2447,7 +2447,7 @@ Yeah, but what liberals do that conservatives object to, is that no matter what 
 Oh, I don't know if that's necessarily true. I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to spend money if you can get a positive result. And I think the conservatives basically believe that people should just be left out in the cold.
 
 [02:18:27] Art Bell:  
-Yeah, but Charlie, Charlie, the difference is that Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it.
+Yeah, but Charlie, Charlie, the difference is that, Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it.
 
 [02:18:48] Caller 31 (Charlie Liberal):  
 Come on, you know the problem. This is why the guys like Newt Gingrich, their popularity has gone down, is because rather than trying to change welfare, which liberals want to do, rather than trying to change that, for example, they simply say, okay, we'll give you, we'll give a state a couple billion, a few billion dollars, and do what you want.

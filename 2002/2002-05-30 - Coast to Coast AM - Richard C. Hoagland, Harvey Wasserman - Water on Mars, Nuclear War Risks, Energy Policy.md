@@ -2587,7 +2587,7 @@ Well, but the problem I find, and I'm not, you know, I'm not a military guy, and
 Harvey, the same way that the mob had a clean house every 30, 40 years, the world is getting ready for its first house clean.
 
 [02:33:22] Art Bell:  
-Well, I tried to make this case a little earlier. Suicide bombers, yeah, you respond conventionally, and that's what Israel has been doing. And they're saying now that homicide bombers, really, are coming to this country. And I'm sure that we will respond conventionally. But if Harvey, if somebody attacks us with a biological weapon that kills millions of Americans, I promise you, there will be no choice.
+Well, I tried to make this case a little earlier. Suicide bombers, yeah, you respond conventionally, and that's what Israel has been doing. And they're saying now that homicide bombers, really, are coming to this country. And I'm sure that we will respond conventionally. But if, Harvey, if somebody attacks us with a biological weapon that kills millions of Americans, I promise you, there will be no choice.
 
 [02:33:49] Harvey Wasserman:  
 Well, who's going to do it? I mean, this again is not my realm. But who is going to do this attack, and how are we going to get back at them? I mean, the problem is that the whole matrix of warfare has changed.

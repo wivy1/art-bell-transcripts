@@ -430,7 +430,7 @@ Nick, that makes absolute sense to me. Nick, now that you are retired, is there 
 Yeah, no, it's a good question. I, of course, the difficulty is that I am still bound by my secrecy oath, so and that actually, even though I've left the department, is binding for life. But inevitably, I think what it does do, and you see this all the time in the media with retired military officers talking about Iraq and Afghanistan and related issues. I think what it does mean, what it will mean, is that I will inevitably be able to speak out a little bit more freely on these issues, but I don't want to. I don't want to rush in and make any sort of preemptive statement.
 
 [01:04:37] Art Bell:  
-Let me rephrase the question in easier form for you. If Nick, you were not bound by this lifelong agreement, you were not bound at all. Is there anything that you could tell us right now that would rock our lives? That would just absolutely shock us.
+Let me rephrase the question in easier form for you. If, Nick, you were not bound by this lifelong agreement, you were not bound at all. Is there anything that you could tell us right now that would rock our lives? That would just absolutely shock us.
 
 [01:05:00] Nick Pope:  
 My honest answer to you is that yes, there are things I could tell you that obviously I couldn't tell you. But now I want to qualify that. I don't think it's the sort of thing that would actually rock your lives. For example, I would not be saying because I honestly do not. It's nothing that I have seen firsthand. I have not seen, for example, evidence that the air force in Britain has any recovered vehicles or bodies or anything like that. So there's nothing earth shattering like that that I would be able to reveal if I wasn't bound.

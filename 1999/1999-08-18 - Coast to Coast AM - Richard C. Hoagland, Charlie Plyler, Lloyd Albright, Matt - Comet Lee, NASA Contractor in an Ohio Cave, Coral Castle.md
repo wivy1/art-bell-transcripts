@@ -2858,7 +2858,7 @@ No, I don't bet the farm on anything, Richard.
 No, what I'm saying is, in this case, let's err on the side of caution and push and probe and get more images and find out what's really out there.
 
 [02:42:17] Art Bell:  
-If Richard, if what you believe about Mr. Albright is true, then I believe we probably would have got exactly what we got tonight on the phone, and that is a man who sounded confused and intentionally wished to defuse.
+If, Richard, if what you believe about Mr. Albright is true, then I believe we probably would have got exactly what we got tonight on the phone, and that is a man who sounded confused and intentionally wished to defuse.
 
 [02:42:39] Richard C. Hoagland:  
 Well, tell everybody that he would not come on the air with me.
