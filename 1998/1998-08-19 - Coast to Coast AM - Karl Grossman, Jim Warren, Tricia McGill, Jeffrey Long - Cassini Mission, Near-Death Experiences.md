@@ -1664,10 +1664,22 @@ Okay, well let me address that. I agree with your passionate desire to find out 
 Well, since we're being honest, I'll tell you. If I thought that it would induce an NDE and I could do it with reasonable safety, I'd try it.
 
 [02:07:47] Jeffrey Long:  
-Okay, well, you know, and that's heroic. You have the same. It's not heroic as that Tricia does. However, Art, let me read to you, if you if I might, some writings about what the exact experience that you get with drug X is from people that have actually experienced it. And I invite you and your listeners to compare and contrast this experience with the kind of near-death experiences that Tricia and I have been discussing previously.
+Okay, well, you know, and that's heroic. You have the same-
+
+[02:07:50] Art Bell:  
+It's not heroic.
+
+[02:07:51] Jeffrey Long:  
+As that Tricia does. However, Art, let me read to you, if you if I might, some writings about what the exact experience that you get with drug X is from people that have actually experienced it. And I invite you and your listeners to compare and contrast this experience with the kind of near-death experiences that Tricia and I have been discussing previously.
 
 [02:08:10] Art Bell:  
-Fire away. Good time for that. Yeah, fire away.
+Fire away.
+
+[02:08:11] Jeffrey Long:  
+Good time for that?
+
+[02:08:12] Art Bell:  
+Yeah, fire away.
 
 [02:08:13] Jeffrey Long:  
 Okay, this is from the most credible source I can find from people that have actually used this, and don't forget this is an illegal substance. And so, in some states, in some cases, this is illegal to be used for, you know, if you will, a trip or a high. But here is the description of people that use it. You've heard near-death experiences. Now hear what happens when you take drug X. Fragmentation will occur, and I'm reading this pretty much verbatim.
@@ -1676,25 +1688,55 @@ Okay, this is from the most credible source I can find from people that have act
 Stop already. Fragmentation.
 
 [02:08:40] Jeffrey Long:  
-Fragmentation. The world will be dissociation. Yeah, the world will begin to spin, but it won't be dizzying. Music will become fragmented. Chaos will ensue. At some point, you will find yourself completely removed from your surroundings and your body. Description of the experience varies substantially, but most include talk of alternate planes of existence, oneness, past and future revelations, and strange fabrics of sorts. It will be very difficult to communicate at this point. You probably will not be able to see or hear others that are around you.
+Fragmentation. The world will-
+
+[02:08:42] Tricia McGill:  
+Disassociation.
+
+[02:08:43] Jeffrey Long:  
+Yeah, the world will begin to spin, but it won't be dizzying. Music will become fragmented. Chaos will ensue. At some point, you will find yourself completely removed from your surroundings and your body. Description of the experience varies substantially, but most include talk of alternate planes of existence, oneness, past and future revelations, and strange fabrics of sorts. It will be very difficult to communicate at this point. You probably will not be able to see or hear others that are around you.
 
 [02:09:14] Art Bell:  
 Wow.
 
 [02:09:15] Jeffrey Long:  
-Some revelations will be extremely quote heavy unquote, and some scary. It does this sound to you like the near death experiences we've described previously? This is from the most credible users of this drug I could identify.
+Some revelations will be extremely quote heavy unquote, and some scary. Does this sound to you like the near death experiences we've described previously? This is from the most credible-
+
+[02:09:27] Art Bell:  
+Well, yeah, some-
+
+[02:09:27] Jeffrey Long:  
+Users of this drug I could identify.
 
 [02:09:29] Art Bell:  
-Yeah, some of it does.
+Yeah, some of it does, yes.
 
 [02:09:31] Jeffrey Long:  
-Yes, some does, but an awful lot of it doesn't.
+Some does, but an awful lot of it doesn't. I mean-
 
 [02:09:33] Art Bell:  
-Well, some of it does, but I mean, you're talking about revelations. You're talking about knowing the future. Disassociation. Well, people who have NDE hell get disassociated with. Yeah, don't they?
+Well, some of it does, but I mean, you're talking about revelations. You're talking about knowing the future. Disassociation. Well, people who have NDEs sure as hell get disassociated with-
+
+[02:09:47] Jeffrey Long:  
+Yeah.
+
+[02:09:48] Art Bell:  
+Don't they?
 
 [02:09:49] Jeffrey Long:  
-Yeah, here's one final statistic: nearly 100% of near-death experiencers believe in the reality of their experience. Among those that take drug X, about 30% believe in the reality of their experience. I see. There is a difference. I think there's some similarities, and I agree with you, Art. I'm very open-minded about this. I think it's interesting. I think it's intriguing. I'm very interested, and I guess I come to you saying that I don't know if drug X is the path to near-death experiences. Or not. I'd say there's some similarities, and there's certainly some dissimilarities. Certainly, some more research under carefully controlled circumstances would be appropriate, and that's not going to come from people that acquire drug X illicitly and use it for recreational purposes.
+Well, there's-
+
+[02:09:49] Tricia McGill:  
+They have OBEs.
+
+[02:09:50] Jeffrey Long:  
+Yeah, and here's one final statistic: nearly 100% of near-death experiencers believe in the reality of their experience. Among those that take drug X, about 30% believe in the reality of their experience.
+
+[02:10:01] Art Bell:  
+I see.
+
+[02:10:02] Jeffrey Long:  
+There is a difference. I think there's some similarities, and I agree with you, Art. I'm very open-minded about this. I think it's interesting. I think it's intriguing. I'm very interested, and I guess I come to you saying that I don't know if drug X is the path to near-death experiences. Or not. I'd say there's some similarities, and there's certainly some dissimilarities. Certainly, some more research under carefully controlled circumstances would be appropriate, and that's not going to come from people that acquire drug X illicitly and use it for recreational purposes.
 
 [02:10:34] Art Bell:  
 All right, it's going to have to come through a controlled experiment.
@@ -2951,7 +2993,19 @@ Well, let me tell you, Jeff and I are planning to build one, and we're going to 
 Are you really?
 
 [03:09:39] Tricia McGill:  
-Yes, we are. And furthermore, if you would like, Art, after I have my experience with drug X? Yes. My controlled experience, I decide that this is safe.
+Yes, we are. And furthermore, if you would like, Art, after I have my experience with drug X-
+
+[03:09:46] Art Bell:  
+Yes.
+
+[03:09:47] Tricia McGill:  
+My controlled experience-
+
+[03:09:48] Art Bell:  
+Yeah.
+
+[03:09:48] Tricia McGill:  
+Providing I decide that it's safe.
 
 [03:09:50] Art Bell:  
 Yes.

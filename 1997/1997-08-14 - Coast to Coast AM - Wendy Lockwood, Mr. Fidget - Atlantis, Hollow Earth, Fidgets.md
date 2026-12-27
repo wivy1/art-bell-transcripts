@@ -2088,19 +2088,31 @@ Yeah, it's dark. Okay, the lights are turned out. There's like four cars here in
 He did?
 
 [02:00:15] Caller 13 (Todd):  
-Incredible
+Incredible gentleman.
 
-[02:00:15] Art Bell:  
-Gentleman. What's your take on that simple little fidget?
+[02:00:19] Art Bell:  
+What's your take on that simple little fidget?
 
 [02:00:22] Caller 13 (Todd):  
-You know what? I've been playing with it ever since I got here. I love it. You know, and you know why? Why? Because I'm all I'm kind of a nervous kind of guy, you know, one of those Type A personalities.
+You know what? I've been playing with it ever since I got here. I love it. You know, and you know why?
+
+[02:00:29] Art Bell:  
+Why? Why?
+
+[02:00:31] Caller 13 (Todd):  
+Because I'm kind of a nervous kind of guy, you know, one of those Type A personalities.
 
 [02:00:35] Art Bell:  
-Yeah, that's right.
+Yeah, that's me too.
 
 [02:00:35] Caller 13 (Todd):  
-I'm always got to go do something. Uh huh. Okay. And I never get enough sleep. And it's like I can guarantee you, I'm going to have this in my pocket forever. You know, what else can I say? It's such a simple little device.
+And I'm always got to go do something.
+
+[02:00:38] Art Bell:  
+Uh-huh.
+
+[02:00:38] Caller 13 (Todd):  
+Okay. And I never get enough sleep. And it's like I can guarantee you, I'm going to have this in my pocket forever. You know, what else can I say? It's such a simple little device.
 
 [02:00:50] Art Bell:  
 I don't know. I'm almost speechless myself.

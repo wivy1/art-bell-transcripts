@@ -445,10 +445,16 @@ I would say no, but you would feel almost every fiber of the couch more than you
 Wow!
 
 [00:40:36] Albert Taylor:  
-Now, and with Robert Monroe, he has actually been out of body and has pinched someone and left a physical bruise on that person. Really? That is very rare. Very rare. But most people just feel the surface and aren't able to affect it, like move objects and things like that while OBE.
+Now, and with Robert Monroe, he has actually been out of body and has pinched someone and left a physical bruise on that person.
+
+[00:40:44] Art Bell:  
+Really?
+
+[00:40:44] Albert Taylor:  
+That is very rare. Very rare. But most people just feel the surface and aren't able to affect it, like move objects and things like that while OBE.
 
 [00:40:53] Art Bell:  
-Robert Monroe was able to pinch a lot of possibilities.
+Robert Monroe was able to pinch- A lot of possibilities here.
 
 [00:40:56] Albert Taylor:  
 Yes, and in his book, I believe it was his first one, where he described how he thought he did this out of body, but then after he returned, he called the person up and they confirmed that he actually did that, and then he saw the person later and they had a bruise exactly where he pinched the person.
