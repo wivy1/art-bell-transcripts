@@ -544,13 +544,25 @@ Just blinked out. All right.
 Yes, that is that is interesting, Art, because the balls of light that were observed on the Yakama Indian Reservation were either hovering or moving slowly, and typically went out like a light switch being thrown.
 
 [01:05:42] Art Bell:  
-All right. Let me read you this from Vincent in Kent, Washington. Art, I lived in Yakima, 1973 to '83. I operated the City of Yakima Senior Center from '73 to '75. Some of the old timers told me about these balls of light. The ones who saw them thought they were balls of flames. Sometimes they would float over north, float north over, I believe it's Ahtanum Ridge, from the reservation. Ahtanum, yeah. Ahtanum Ridge, from the reservation to the city of Yakima. Some said they saw them bounce on the ground, and some just went poof, and they went out like a candle going out. Some thought they even started fires. That's Vince and Kent.
+All right. Let me read you this from Vincent in Kent, Washington. Art, I lived in Yakima, 1973 to '83. I operated the City of Yakima Senior Center from '73 to '75. Some of the old timers told me about these balls of light. The ones who saw them thought they were balls of flames. Sometimes they would float over north, float north over, I believe it's Ahtanum Ridge, from the reservation.
+
+[01:06:16] Greg Long:  
+Ahtanum, yeah.
+
+[01:06:17] Art Bell:  
+Ahtanum Ridge, from the reservation to the city of Yakima. Some said they saw them bounce on the ground, and some just went poof, and they went out like a candle going out. Some thought they even started fires. That's Vince in Kent.
 
 [01:06:33] Greg Long:  
 Well, that's very interesting. I hope I can talk to Vince. I'd like to know more about what he knows.
 
 [01:06:40] Art Bell:  
-Well, toward that end, I try to allow my guests to always do this. The ones who don't pipe up first. I know you've got a book, and so tell them how to get your book. And if you would like, now I caution my guests because there's a lot of people out there, Greg. I know. If you would like to supply a phone number or an address for people to contact you, you are welcome to do so.
+Well, toward that end, I try to allow my guests to always do this. The ones who don't pipe up first. I know you've got a book, and so tell them how to get your book. And if you would like, now I caution my guests because there's a lot of people out there, Greg.
+
+[01:06:57] Greg Long:  
+I know.
+
+[01:06:59] Art Bell:  
+If you would like to supply a phone number or an address for people to contact you, you are welcome to do so.
 
 [01:07:06] Greg Long:  
 Well, let me do that, and I'll take what happens. If anyone's interested in buying, Examining the Earthlight Theory, it does cost $19.95, and you can purchase it from the Center for UFO Studies. The address is two four five seven West Peterson Avenue, Chicago, Illinois, six zero six five nine. I'll repeat that one more time.

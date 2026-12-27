@@ -1714,7 +1714,19 @@ Oh no no I'm leaving the choice.
 I'll take the bad one.
 
 [02:08:09] Art Bell:  
-You want the bad one? All right. Dear Art, Dorian is full of crap. Hey. Wait wait now he is hardly one to talk about man never learning. He's the one living on the volcano. Second, second, maybe he's not happy watching all the sadness in the world on TV. That's hardly a reason to welcome devastating earth changes. Get a life! But it is from somebody named Steve.
+You want the bad one? All right.
+
+[02:08:09] Dorian Weisel:  
+Sure.
+
+[02:08:10] Art Bell:  
+Dear Art, Dorian is full of crap.
+
+[02:08:13] Dorian Weisel:  
+Hey.
+
+[02:08:13] Art Bell:  
+He- wait, wait now. He is hardly one to talk about man never learning. He's the one living on the volcano. Second, second, maybe he's not happy watching all the sadness in the world on TV. That's hardly a reason to welcome devastating earth changes. Get a life! But it is from somebody named Steve.
 
 [02:08:33] Dorian Weisel:  
 I listen to your show enough to know that one. Okay. Well, hi, Steve. Thanks for the fax.

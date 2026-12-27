@@ -1287,7 +1287,7 @@ Exactly. Yeah, at this point, I'm thinking, well, at least she seems familiar wi
 Yes.
 
 [01:16:14] Caller 1 (Dean):  
-So I'm thinking, okay, get back home. So to make a long story short, I'm one to kind of I'm very inquisitive. So I'm like, well, I call up my friend. I said, just had curiosity. Who was that girl, Clarity? He's like, he has no clue what I'm talking about. I'm like, well, you know, the girl, she's like blonde hair, seventeen, eighteen years old. You know, she really wasn't with anybody. She's like, yeah. I seem to think I remember you know talking to somebody, and he's not really much of a drinker, so his memory wasn't too impaired. And I said, well, do you remember you know I'm talking about? She goes, no, it's like I have no idea. Well, it turns out I call, I go back to Denton, Texas, about two years later.
+So I'm thinking, okay, get back home. So to make a long story short, I'm one to kind of I'm very inquisitive. So I'm like, well, I call up my friend. I said, just out of curiosity, who was that girl, Clarity? He's like, he has no clue what I'm talking about. I'm like, well, you know, the girl, she's like blonde hair, seventeen, eighteen years old. You know, she really wasn't with anybody. She's like, yeah. I seem to think I remember you know talking to somebody, and he's not really much of a drinker, so his memory wasn't too impaired. And I said, well, do you remember, you know, who I'm talking about? She goes, no, it's like I have no idea. Well, it turns out I call, I go back to Denton, Texas, about two years later.
 
 [01:16:44] Art Bell:  
 Yes.

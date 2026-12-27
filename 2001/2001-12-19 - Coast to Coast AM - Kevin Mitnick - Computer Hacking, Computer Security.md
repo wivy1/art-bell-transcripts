@@ -1325,7 +1325,7 @@ Mother Teresa of hacking.
 Something in between there. Well, I would characterize myself as definitely a non-malicious fellow. I was more mischievous. I love pulling pranks and in fact when I was a kid we figured out how we can intercept directory assistance? So when customers of the phone company would call directory assistance for Rhode Island, we would get some of the spillage. So when at a certain time we were able to intercept calls, so when they would come into us, we'd go, you know, what city? And the customer go, Providence, and we'd say, okay, the name, and they'd give us the name, and we'd say, okay, that number is five five five three one half two seven. What five five five three one half two seven? How do I dial a half? Well, don't you have that new phone with a half on it?
 
 [02:03:35] Art Bell:  
-And I suppose they'd turn around, call the phone company, and ask for
+And then I suppose they'd turn around, call the phone company, and ask for the-
 
 [02:03:40] Kevin Mitnick:  
 Oh, the phone company disabled that quite quickly, in fact, especially when their customers were queried. Excuse me, sir, do you have a white pages? And they would say yes, and then we'd say, "Well, why are you calling us? Look it up."
@@ -1382,7 +1382,13 @@ No, not at all.
 I see. All right.
 
 [02:08:35] Kevin Mitnick:  
-Hey, but I do have to ask you a question. When you're talking about telephones, yes. Do you subscribe to the caller ID service?
+Hey, but I do have to ask you a question. When you're talking about telephones-
+
+[02:08:38] Art Bell:  
+Yes.
+
+[02:08:39] Kevin Mitnick:  
+Do you subscribe to the caller ID service?
 
 [02:08:43] Art Bell:  
 I do indeed.
@@ -2048,13 +2054,19 @@ Fast computers, you're right. Women, you're right.
 It could have gone. You could have gone either way. There's no question about it. What do you think of Microsoft?
 
 [02:37:11] Kevin Mitnick:  
-I think they have a lot of security issues that they really need to take a hard look at. And I know that for companies to be profitable, they need to rush to market. They need you know they're really Microsoft products are really heavy on interoperability and functionality, and you know I think they're looking more at you know the security issues involving their products because I think what it really is is you know industry response. For instance, the Gartner Group recently has come out and made a public statement. An analyst with Gartner that no one should use Microsoft Internet Information Service or server until Microsoft does a complete rewrite of the code. So when you have a when you have an organization such as Gartner making such a strong statement, Microsoft has to react. They have to build back their customer confidence.
+I think they have a lot of security issues that they really need to take a hard look at. And I know that for companies to be profitable, they need to rush to market. They need you know they're really Microsoft products are really heavy on interoperability and functionality, and you know I think they're looking more at you know the security issues involving their products because I think what it really is is you know industry response. For instance, the Gartner Group recently has come out and made a public statement. An analyst with Gartner that no one should use Microsoft Internet Information Service or server until Microsoft does a complete rewrite of the code. So when you have a when you have an organization such as Gartner making such a strong statement, Microsoft has to react. They have to-
+
+[02:38:01] Art Bell:  
+Sure.
+
+[02:38:02] Kevin Mitnick:  
+They have to build back their customer confidence.
 
 [02:38:03] Art Bell:  
-Sure, but on
+Sure, but on the other hand-
 
 [02:38:04] Kevin Mitnick:  
-The it's important. And then, but don't forget, security is all about a balance. The more security you have, the less functionality you have. And I think operating system vendors could really help themselves and help their customers by building in some you know like a firewall product into the OS that's turned on by default. So the unsuspecting user, you know, the person that goes into Best Buy or CompUSA and doesn't really know much about you know is just a novice plugs in their computer. They're not instantly vulnerable. Nowadays, you go ahead and plug in a computer and everything's turned off. All the security's turned off, and you have to know enough to turn it back on. I think it should be the opposite.
+It's important. And then, but don't forget, security is all about a balance. The more security you have, the less functionality you have. And I think operating system vendors could really help themselves and help their customers by building in some you know like a firewall product into the OS that's turned on by default. So the unsuspecting user, you know, the person that goes into Best Buy or CompUSA and doesn't really know much about you know is just a novice plugs in their computer. They're not instantly vulnerable. Nowadays, you go ahead and plug in a computer and everything's turned off. All the security's turned off, and you have to know enough to turn it back on. I think it should be the opposite.
 
 [02:38:44] Art Bell:  
 I do agree with you, and I'm sure that you're going to find employment in these areas. But you've got to admire what Microsoft has done. I mean, Microsoft a little while ago was in big big trouble with the government. They were going to- an antitrust suit and an antitrust suit. Yes, but I've always thought you know what? They're like being punished for being so successful.

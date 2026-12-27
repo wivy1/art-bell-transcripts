@@ -671,7 +671,13 @@ Yes, set and setting, and that you use your imagination, essentially, to create 
 Sure, I understand.
 
 [00:55:43] Bruce Moen:  
-And then imagine or pretend that your grandfather sits down next to you, and begin what in the beginning is a completely and entirely fabricated fantasy conversation with this grandfather, where you might say, you know, Hi, Gramps. My name is Art. You know, you died before I was born. Right. You might say you you make this conversation up.
+And then imagine or pretend that your grandfather sits down next to you, and begin what in the beginning is a completely and entirely fabricated fantasy conversation with this grandfather, where you might say, you know, Hi, Gramps. My name is Art. You know, you died before I was born.
+
+[00:56:04] Art Bell:  
+Right.
+
+[00:56:05] Bruce Moen:  
+You might say you you make this conversation up.
 
 [00:56:06] Art Bell:  
 Right.

@@ -431,13 +431,13 @@ Who'd you go for?
 Lyndon Johnson and Richard Nixon.
 
 [00:39:13] Art Bell:  
-Really? I'd
+Really?
 
 [00:39:13] Caller 8 (Buzz):  
-Ask him if it's warm enough for him down
+Gotta ask him if it's warm enough for him down there.
 
 [00:39:18] Art Bell:  
-There. You think they're both down there stoking coal?
+You think they're both down there stoking coal?
 
 [00:39:20] Caller 8 (Buzz):  
 Oh, I think one of them's probably running the place.
@@ -1093,13 +1093,13 @@ Okay. Well, isn't that weird? Remember Star Trek: Journey Home when Scotty and B
 Yes.
 
 [01:13:06] Caller 17:  
-Remember, and they went and they gave the sky all the what do you call it, the components to build it.
+Remember, and they went and they gave this guy all the what do you call it, the components to build it.
 
 [01:13:12] Art Bell:  
 Yes.
 
 [01:13:13] Caller 17:  
-And they go, well, how come, you know, should we be doing this? And Scotty goes, well, how do we know he didn't invent it? So all this stuff that Linda's out there putting out feelers to everybody, well, maybe somebody's going to invent it pretty soon.
+And they go, well, how come, you know, should we be doing this? And Scotty goes, well, how do we know he didn't invent it? So all this stuff that Linda Howe's out there putting out feelers to everybody, well, maybe somebody's going to invent it pretty soon.
 
 [01:13:25] Art Bell:  
 Well, maybe they will, and if they do, and if it's a value, then great.

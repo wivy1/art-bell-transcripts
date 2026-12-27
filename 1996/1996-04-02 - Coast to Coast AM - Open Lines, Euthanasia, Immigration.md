@@ -471,7 +471,13 @@ And what would you say about that?
 What would I say about that?
 
 [00:40:20] Art Bell:  
-Yeah, the two million time of war. The two million time of war.
+Yeah, the two million-
+
+[00:40:21] Caller 5 (Jeff):  
+Time of war.
+
+[00:40:22] Art Bell:  
+The two million- time of war?
 
 [00:40:23] Caller 5 (Jeff):  
 Yeah.
@@ -2449,10 +2455,10 @@ You know, I think going back to that other rambling caller, that a lot of people
 Wildcard line, you're on the air.
 
 [02:35:27] Caller 28 (Charlie):  
-Yeah, that, uh, this Charlie Liberal in California. Yeah, that debate I think demonstrated one clear thing, and that is is that it's the Bible thumpers who want to run our lives-they're the one. I mean, how how the heck does some of these guys get off thinking that they can tell that they know how someone should live their lives and when someone should conclude their lives that they're better at deciding that than the person is? I mean, it makes absolutely no sense to me. Seems to me that the person who has these illnesses should be better equipped at making that decision than some guy sitting on his high horse thinking that he's got the insight direct insight with God. To me, that doesn't make any sense whatsoever. And besides that, if you're going to go on that track, what if a guy's like 300 pounds overweight? His doctors told him to stop smoking. He's got high blood pressure, and he continues to do it. Isn't that suicide? He's just doing it, just taking longer. But it seems to me that suicide-just
+Yeah, that, uh, this Charlie Liberal in California. Yeah, that debate I think demonstrated one clear thing, and that is is that it's the Bible thumpers who want to run our lives-they're the one. I mean, how how the heck does some of these guys get off thinking that they can tell that they know how someone should live their lives and when someone should conclude their lives that they're better at deciding that than the person is? I mean, it makes absolutely no sense to me. Seems to me that the person who has these illnesses should be better equipped at making that decision than some guy sitting on his high horse thinking that he's got the insight direct insight with God. To me, that doesn't make any sense whatsoever. And besides that, if you're going to go on that track, what if a guy's like 300 pounds overweight? His doctors told him to stop smoking. He's got high blood pressure, and he continues to do it. Isn't that suicide? He's just doing it, just taking longer. But it seems to me that's suicide too.
 
 [02:36:33] Art Bell:  
-a slower suicide. Yeah, I agree.
+Just a slower suicide. Yeah, I agree.
 
 [02:36:35] Caller 28 (Charlie):  
 So why? So shouldn't they try to stop him from doing that too?

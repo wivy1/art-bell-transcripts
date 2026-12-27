@@ -473,7 +473,7 @@ And so yes, I am. I'm very honored. And I, you know, some people will say, "well
 Absolutely.
 
 [01:10:28] Art Bell:  
-And so I live in both worlds, and I don't have a problem with that, and that is the same here. Now, now the purifier, this is not a good thing necessarily, or it is a good thing really, but a lot of people, a lot of unscrupins are going to be gone, and somehow crop circles wind into this. What do you know about crop circles? What are they telling us?
+And so I live in both worlds, and I don't have a problem with that, and that is the same here. Now, now the purifier, this is not a good thing necessarily, or it is a good thing really, but a lot of people, a lot of oven scrapings are going to be gone, and somehow crop circles wind into this. What do you know about crop circles? What are they telling us?
 
 [01:10:57] Robert Morning Sky:  
 Okay, yes, and I thank you. We kind of got a little bit off track, but essentially, as I was trying to explain, the prophecy suggests that there are two brothers. That an older brother will return, and when he returns, the purifier will accompany the older brother, and or he will be the same. Now, the crop circles come into the picture in this regard. When the older brother returns, the prophecy says that prior to the purification, that he will come searching for what has been interpreted as sacred stone tablet, now the Hopi possess stone tablets as several indigenous people do across the globe, but the interpretation of stone tablet actually means writing the sacred stone writing, which is interpreted as a petroglyph. And when he comes searching for the sacred stone writing, he will see the same writing that the younger brother has. The interpretation, or what seems to be implied here, is that the older brother will come back, and he will be looking for signs which appear to mean the petroglyphs that are thousands of years old in some cases, but generally the ones that have survived are a few hundred years old. And he is looking for these signs. But it also says that, and these are the words, he will have the ability to write things down. This implies that he is able to write in stone. He is able to write in some sort of a medium that will convey the ancient writings, and all of the ancient writings are petroglyphs. What one of the things that that first attracted me to Colin Andrews' work and crop circles were that when I saw diagrams that he had basically sketched out on a chalkboard in Australia, I was we happened to be at the same event. I was amazed because I recognized in them what appeared to be reasonably close to very ancient Anasazi, which are the peoples that existed here in the Southwest. Very ancient Anasazi petroglyphs. So the crop circle formations seem to correlate at least to some degree with petroglyphs and crop circles were coming close together. So the prophecy, the return of the older brother, says that he will be able to write things down. And in the writing, in the words of the older brother, there will be a message for the good people. The implication of that is that he will be, if one can learn to read these writings, he will be telling us one what is going to happen, and two the possible solution as to where we might go. Now I have to agree that under normal circumstances, you have a comet that strikes the planet, you have the unleashing of volcanoes or some sort of airborne disease. The future does not look good if something like that occurs. However, it appears in the prophecy that hidden somewhere in the crop circles is the signal, the sign, the advice of where to go or what to do. I don't know until they start to manifest. I'll tell you a major portion of the research we're doing is applying the petroglyphs to the crop circles, and there is a pattern that is emerging.
@@ -482,7 +482,31 @@ Okay, yes, and I thank you. We kind of got a little bit off track, but essential
 Okay, two things are happening. One is scientists look at the many and say, oh, these are fractal, and so they look at them mathematically. The other thing to note about crop circles is their increasing frequency. Now I don't understand the message, so I can't say urgency, but with the increasing frequency of them, and I'll bet there are more of them yet this year. I can imagine that might mean increasing urgency that we figure out what these mean.
 
 [01:15:24] Robert Morning Sky:  
-Well, I would suggest that's the case. And when I first met Colin down in Australia, and we started to talk about the crop circles and the petroglyph link, one of the things that was interesting to me was that you know originally they started forming as just plain circles. Yep. They were very simple. There were no complex patterns, and then in 1990, suddenly there seemed to be a flurry of, at that time, primitive diagrams, double circles, dumbbells, you know, the very simplistic, the simple, more dramatic crop circles. Sure. And I thought, you know, what is interesting here is that the arrival of the Hale-Bopp comet was seven years after the crop circles began to get very dramatic. One of the circles, which or patterns, which seemed to be extremely out of place. It was out of context. It was extraordinary. as extraordinary to me as the Mandelbrot set, some of the other formations that have occurred. But one of the most dramatic was a series of snails. They were very clearly a snail with an elongated head and a tail and the antenna. I've seen it. Yes, and these crop circles were happening on dates and times that were, again, we will go back to some of the dates, but very significant. And in ancient Egypt, in the hieroglyph, the symbol for the number seven or seven seasons was a snail. My jaw almost hit the floor because what we have were crop circles suddenly signaling seven years from now, boys, you're going to see a dance in the sky. seven years to almost to the day when the crop circle started getting complex. We have comet Hale-Bopp doing its dance. We have seven.
+Well, I would suggest that's the case. And when I first met Colin down in Australia, and we started to talk about the crop circles and the petroglyph link, one of the things that was interesting to me was that you know originally they started forming as just plain circles.
+
+[01:15:42] Art Bell:  
+Yep.
+
+[01:15:43] Robert Morning Sky:  
+They were very simple. There were no complex patterns, and then in 1990, suddenly there seemed to be a flurry of, at that time, primitive diagrams, double circles, dumbbells, you know, the very simplistic, the simple, more dramatic crop circles.
+
+[01:16:04] Art Bell:  
+Sure.
+
+[01:16:05] Robert Morning Sky:  
+And I thought, you know, what is interesting here is that the arrival of the Hale-Bopp comet was seven years after the crop circles began to get very dramatic. One of the circles, which or patterns, which seemed to be extremely out of place. It was out of context. It was extraordinary. as extraordinary to me as the Mandelbrot set, some of the other formations that have occurred. But one of the most dramatic was a series of snails. They were very clearly a snail with an elongated head and a tail and-
+
+[01:16:45] Art Bell:  
+Yes.
+
+[01:16:45] Robert Morning Sky:  
+And the antenna.
+
+[01:16:46] Art Bell:  
+I've seen it.
+
+[01:16:47] Robert Morning Sky:  
+Yes, and these crop circles were happening on dates and times that were, again, we will go back to some of the dates, but very significant. And in ancient Egypt, in the hieroglyph, the symbol for the number seven or seven seasons was a snail. My jaw almost hit the floor because what we have were crop circles suddenly signaling seven years from now, boys, you're going to see a dance in the sky. seven years to almost to the day when the crop circle started getting complex. We have comet Hale-Bopp doing its dance. We have seven.
 
 [01:17:25] Art Bell:  
 We have the blue and white tail. We have the seven-year prediction for the purifier. After that, I can understand why your jaw dropped.
@@ -914,7 +938,7 @@ Yes.
 But like, I mean, you think about Buddhism and the thought of maybe possibility of reincarnation, you know, and the thought of us who continue here. You talk about like the comet that comes to expel the bad people, you know. What what will be the focus in life, you know, afterwards? I mean, now. Oh, afterwards.
 
 [01:51:28] Art Bell:  
-All right. After the purifier, let us assume the purifier does its job, and the oven scrapments disappear. What then? What what what comes after?
+All right. After the purifier, let us assume the purifier does its job, and the oven scrapings disappear. What then? What what what comes after?
 
 [01:51:42] Robert Morning Sky:  
 Okay. The basic concept of reincarnation, as I generally heard it expressed on the circuit, on the speaker circuit, and you will correct me if I'm wrong, but the essence of what I understand is being said is that reincarnation, when one passes on, depending on one's life, the way one conducted oneself, you will return to planet Earth, and you will be this or that or whatever the case might be. The actual concept of reincarnation came from what is called transmigration, and the difficulty I have with reincarnation, as has been explained to me by the New Age sophisticates, is that one is always going to come back to planet Earth. That is not generally the practice, or excuse me, the accepted notion in the primitive peoples, and particularly in the Hopi,

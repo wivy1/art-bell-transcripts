@@ -1046,13 +1046,37 @@ That's what I like about you, Art. You're a thinker.
 Yes.
 
 [01:24:05] Roger Leir:  
-So you ask me, you know, what are these things for? If that's what's going on, and I believe these are sort of genetic monitoring devices. Do we do anything different? I mean, what percentage of whales and bears do we have to tag before we find out the information that we want to know? You don't have to tag them all.
+So you ask me, you know, what are these things for? If that's what's going on, then I believe these are sort of genetic monitoring devices.
+
+[01:24:15] Art Bell:  
+Ay, ay, ay.
+
+[01:24:17] Roger Leir:  
+Do we do anything different? I mean, what percentage of whales and bears do we have to tag before we find out the information that we want to know?
+
+[01:24:26] Art Bell:  
+Yeah.
+
+[01:24:26] Roger Leir:  
+You don't have to tag them all.
 
 [01:24:28] Art Bell:  
-And what do we tag them with? Little radio transmitters, sometimes. Yeah.
+And what do we tag them with? Little radio transmitters, sometimes.
+
+[01:24:31] Roger Leir:  
+Yeah.
+
+[01:24:31] Art Bell:  
+Yeah.
 
 [01:24:32] Roger Leir:  
-Exactly. And you don't certainly have to abduct every individual all over the planet because what are they going to do? They're going to interbreed, and so if you want to change a race of beings, what better way to do it?
+Exactly.
+
+[01:24:35] Art Bell:  
+It's true.
+
+[01:24:35] Roger Leir:  
+And you don't certainly have to abduct every individual all over the planet because what are they going to do? They're going to interbreed, and so if you want to change a race of beings, what better way to do it?
 
 [01:24:52] Art Bell:  
 Change a race of beings. That's a godlike thing to do. Change a race of beings, isn't it? Okay, hold on, Doctor. We're at the top of the hour. How about you? Do you have one of these things in you? Have you suspected you do? Are they trying to change us, assimilate us? Board time, folks. Doctor Roger Leir is my guest, and this is Coast to Coast AM.
