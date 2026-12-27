@@ -366,7 +366,7 @@ Well, I don't know. I don't know what that tells you, but there are, there certa
 Oh yes, I really believe. I believe my son's in heaven and everything else. And but this little boy, I mean, he was constantly looking for his grandfather. And you know, I was kind of hoping that someday, you know, hopefully he would find his grandfather and he'd find his way over.
 
 [00:29:26] Art Bell:  
-I understand. I very much appreciate the story. Thank you. Sure. We go on to where and to what I don't know. Some may remain. But what you will hear tonight will be a consistent thread. Indicating there is obviously something that comes after this life. Wildcard line, you're on the air. Hello.
+I understand. I very much appreciate the story. Thank you. Sure. We go on to where and to what I don't know. Some may remain. But what you will hear tonight will be a consistent thread indicating there is obviously something that comes after this life. Wildcard line, you're on the air. Hello.
 
 [00:29:51] Caller 6 (Tony):  
 Hey, how's it going?

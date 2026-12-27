@@ -1232,7 +1232,7 @@ Good for you.
 I think it's great.
 
 [01:36:19] Art Bell:  
-Well, you know, it's now. I just got a call earlier today. It is now the second most requested book at in all of America at. One of the stores. I forget which now, but one of the big ones. So, in other words, it's selling, and they're going into another printing right now, and they can't keep up.
+Well, you know, it's now. I just got a call earlier today. It is now the second most requested book at in all of America at one of the stores. I forget which now, but one of the big ones. So, in other words, it's selling, and they're going into another printing right now, and they can't keep up.
 
 [01:36:44] Caller 13 (Rod):  
 Couple of questions.

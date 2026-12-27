@@ -197,7 +197,7 @@ Yes, sir.
 All right, why don't we give them an example of reverse speech? As a matter of fact, the early examples don't even have to be NASA; they can be just a couple of classics. Because inevitably, I have new affiliates. We're gaining them at a rate that is not to be believed, and there are going to be some people out there who have never in their life heard reverse speech. Okay. So a little primer.
 
 [00:26:07] David John Oates:  
-All right. Well, actually, I'm just moving to step the file on that one. While I'm moving to that, I actually have a fantastic. Milestone occurred in the history of reverse speech this year. We had our training school approved by the state of California. We've got the official verification down today, and we are now legally and legitimately recognised as a post-secondary educational institution. Mainstream acceptance,
+All right. Well, actually, I'm just moving to step the file on that one. While I'm moving to that, I actually have a fantastic milestone occurred in the history of reverse speech this year. We had our training school approved by the state of California. We've got the official verification down today, and we are now legally and legitimately recognised as a post-secondary educational institution. Mainstream acceptance,
 
 [00:26:35] Art Bell:  
 Legitimised,
