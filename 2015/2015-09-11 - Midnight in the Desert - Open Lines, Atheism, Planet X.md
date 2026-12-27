@@ -121,16 +121,40 @@ Oh, hello, Art Bell.
 Yes. Would you like to have a conversation with this person who says we're going to die on the twenty-third?
 
 [00:11:22] Caller 4 (Sharon):  
-No, that's not why I'm calling. I'll hang up and let you know.
+No, that's not why I'm calling. I'll-
+
+[00:11:24] Art Bell:  
+Okay.
+
+[00:11:24] Caller 4 (Sharon):  
+I'll hang up and let someone else through.
 
 [00:11:25] Art Bell:  
-No, no, no, no, no, no, no. No, I'll take your call. I'll hold on to this person. They're on hold, and they will be quiet, right? Caller. Yes.
+I'll- No, no, no, no, no, no.
 
-[00:11:35] Caller 5 (Ronald):  
+[00:11:26] Caller 4 (Sharon):  
+Oh.
+
+[00:11:26] Art Bell:  
+No. No, I'll take your call. I'll hold on to this person. They're on hold.
+
+[00:11:30] Caller 4 (Sharon):  
+Oh, okay.
+
+[00:11:30] Art Bell:  
+And they will be quiet, right? Caller?
+
+[00:11:33] Caller 5 (Ronald):  
 Yes.
 
+[00:11:34] Art Bell:  
+Yes?
+
+[00:11:35] Caller 5 (Ronald):  
+Yes. Yes, I will be quiet.
+
 [00:11:35] Art Bell:  
-Yes. Really, we're actually going to die on the twenty-third. Is that right?
+Really? We're actually going to die on the twenty-third. Is that right?
 
 [00:11:39] Caller 5 (Ronald):  
 Yes, Art.
@@ -142,7 +166,7 @@ Okay. All right.
 All the research I've done.
 
 [00:11:42] Art Bell:  
-All right. All right. Can't beat that. Not that kind of research. All right. So, ma'am, I'll go right ahead.
+All right. All right. Can't beat that. Not that kind of research. All right. So, ma'am, go right ahead.
 
 [00:11:49] Caller 4 (Sharon):  
 Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck I have in getting through to you. But I just want to take a minute and just comment. You know, when you're talking about how people can use the smartphone to download Skype, right?
