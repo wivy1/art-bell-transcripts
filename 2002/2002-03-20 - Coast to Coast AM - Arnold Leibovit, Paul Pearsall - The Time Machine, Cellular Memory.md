@@ -176,13 +176,13 @@ No, and I think a lot of that is attributed to Oliver, who designed it, and he w
 Well, these things are really important to science fiction nuts, and I'm one of them. So believe me, that's important. Whoever said it was dead right.
 
 [00:19:08] Arnold Leibovit:  
-Well, that's really great. I mean, it's gratifying to hear that, and I think I mean a lot of attention was placed on these very very specific things. And
+Well, that's really great. I mean, it's gratifying to hear that, and I think I mean a lot of attention was placed on these very very specific things. And-
 
 [00:19:19] Art Bell:  
-Who get who gets
+Who gets the ti-
 
 [00:19:20] Arnold Leibovit:  
-At the end of the day? I think the film turns out very well. I think it's what I call it is I call it a an action-adventure film with heart.
+...think at the end of the day, I think the film turns out very well. I think it's - what I call it is I call it an action-adventure film with heart.
 
 [00:19:30] Art Bell:  
 Who gets the time machine?

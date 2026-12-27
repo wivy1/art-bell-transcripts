@@ -1559,10 +1559,10 @@ Yes, yes. I'm trying to get a job. I'm an amateur astronomer. I'm trying to get 
 Gengras Planetarium,
 
 [01:57:21] Caller 3 (Bill):  
-Yes, yes, Richard. I have a fantastic theory. Let me tell you about what I think really happened to the Mars Polar Lander. I think both MPL and MCL were co-opted. I think that once the signal was turned off, the bad guys got control of Mars Polar Lander, assuming they could do this. You'll tell me in a second if they could. They changed trajectory to fly over Cydonia to use the MARDI descent imager.
+Yes, yes, Richard. I have a fantastic theory. Let me tell you about what I think really happened to the Mars Polar Lander. I think both MPL and MCL were co-opted. I think that once the signal was turned off, the bad guys got control of Mars Polar Lander, assuming they could do this. You'll tell me in a second if they could. They changed trajectory to fly over Cydonia to use the MARDI descent imager ... get close-up pictures.
 
 [01:57:44] Richard C. Hoagland:  
-No, no! I'm not laughing. I'm laughing with you because Mike Bara and I were discussing this outrageous idea.
+No, no, no! I'm not laughing at you. I'm laughing with you because Mike Bara and I were discussing this outrageous idea this afternoon.
 
 [01:57:50] Caller 3 (Bill):  
 And while they were sending the signal to MCO, NASA was following the South Poles, so relaying the there the fake signal to the Mars Global Surveyor.
