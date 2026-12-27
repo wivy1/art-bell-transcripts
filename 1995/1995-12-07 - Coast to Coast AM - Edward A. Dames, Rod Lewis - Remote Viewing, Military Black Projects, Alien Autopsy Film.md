@@ -751,7 +751,7 @@ Most psychics, when you talk to them, will say, "Here is my prophecy," but it do
 Many of my students who are scientists and doctors do subscribe to that. I'm more pessimistic by nature, having been a soldier for many years. I don't think we're going to pull ourselves up by the bootstraps. I think that our our it's a finger in the dike approach to many things, including ozone problem. So I disagree. I think the situation is going to get grim, and that we will not, in fact, rise to the occasion.
 
 [01:19:31] Art Bell:  
-All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying "point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
+All right. As you look into the collective unconscious, I too share that half-empty glass of water view with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying "point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
 I really don't. I don't think that this is necessarily the forum to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.

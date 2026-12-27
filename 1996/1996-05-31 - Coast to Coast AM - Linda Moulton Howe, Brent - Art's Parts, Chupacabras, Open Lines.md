@@ -1151,7 +1151,7 @@ And and I'm oh, I'm not saying whether it was made here or on you know on anothe
 Well, that that is one distinct possibility, isn't it, Linda?
 
 [01:45:27] Linda Moulton Howe:  
-Yes, and that's what we were referring to earlier in the program when I was going through step by step. And what we've been learning is one of the reasons to look at the crystal structure and the isotope structure and a lot of other things is that if this is a manufacturing process that's been able affect the number of neutrons, or some other arrangement of the atom we're dealing with. A technology that everyone that I've talked to so far says we can't do yet.
+Yes, and that's what we were referring to earlier in the program when I was going through step by step. And what we've been learning is one of the reasons to look at the crystal structure and the isotope structure and a lot of other things is that if this is a manufacturing process that's been able affect the number of neutrons, or some other arrangement of the atom we're dealing with a technology that everyone that I've talked to so far says we can't do yet.
 
 [01:45:57] Art Bell:  
 Right. All right. East of the Rockies, you're on the air with Linda Moulton Howe. Where are you, please?

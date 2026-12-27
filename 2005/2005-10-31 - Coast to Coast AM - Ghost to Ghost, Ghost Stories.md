@@ -745,7 +745,7 @@ My name is Peggy, and I'm in Rochester, New York.
 All right, Peggy.
 
 [00:41:52] Caller 8 (Peggy):  
-Well, I've got a real. Exciting and some tragic information here.
+Well, I've got a real exciting and some tragic information here.
 
 [00:41:59] Art Bell:  
 Okay.
