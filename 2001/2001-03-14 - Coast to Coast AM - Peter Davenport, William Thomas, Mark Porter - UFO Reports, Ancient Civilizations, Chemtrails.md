@@ -990,7 +990,7 @@ All right, this is important, Art, because this is a broadcast quality documenta
 Oh, really?
 
 [02:12:59] William Thomas:  
-With 13 color photographs, real denial-breaking photographs, probing the chemtrails conundrum. Also available from 1-800-898-0284.
+With 13 color photographs, real denial-breaking photographs, Probing the Chemtrails Conundrum. Also available from 1-800-898-0284.
 
 [02:13:12] Art Bell:  
 How much is the video?

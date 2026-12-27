@@ -1955,7 +1955,7 @@ Well, they will soon, as well as Purple Fables Quartet.
 That's still in print.
 
 [02:29:19] Art Bell:  
-On Amazon. Opening to the infinite human multi-dimensional potential.
+On Amazon. Opening to the Infinite Human Multi-dimensional Potential.
 
 [02:29:29] Ingo Swann:  
 Are you talking about Your Nostradamus Factor?

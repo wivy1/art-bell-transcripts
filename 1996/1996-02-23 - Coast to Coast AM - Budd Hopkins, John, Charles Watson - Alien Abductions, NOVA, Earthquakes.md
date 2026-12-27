@@ -383,7 +383,7 @@ Yes, they did. And I did not let them have that x-ray because this is a current,
 Oh, really?
 
 [00:53:54] Budd Hopkins:  
-True story of the Brooklyn Bridge UFO abductions. This is an extraordinarily important piece of evidence and it's been studied by a neurosurgeon and so forth. I did not - I have other sets of x-rays too. I did not let them have that material. I said you could have everything else but and so of course uh, I mean I don't have to give NOVA everything I have.
+True Story of the Brooklyn Bridge UFO Abductions. This is an extraordinarily important piece of evidence and it's been studied by a neurosurgeon and so forth. I did not - I have other sets of x-rays too. I did not let them have that material. I said you could have everything else but and so of course uh, I mean I don't have to give NOVA everything I have.
 
 [00:54:15] Art Bell:  
 No you don't know what i'm curious

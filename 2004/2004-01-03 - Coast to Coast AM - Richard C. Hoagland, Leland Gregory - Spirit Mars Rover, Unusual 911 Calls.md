@@ -3907,7 +3907,7 @@ Oh well, there you go.
 There's Irate Driver, Rapper, Window Kicker, Drunk Out of Control, Butt Naked, Baby. I'm going to skip a couple here. Don't talk to me. Go to hell. Backwards. Not stale. Traffic stop. Stuck in the window. Whacked out sun.
 
 [02:27:37] Leland Gregory:  
-Yeah, you know that's not the greatest stuff. I think if we want, if you want to stick to the wacky 911 CD, I think that would be the stuff that's funnier.
+Yeah, you know that's not the greatest stuff. I think if we want, if you want to stick to the Wacky 911 CD, I think that would be the stuff that's funnier.
 
 [02:27:46] Art Bell:  
 All right, then we go to editor's choice at this point.
@@ -4120,7 +4120,7 @@ It's a time when you can consider other things. Yes,
 Right.
 
 [02:31:44] Art Bell:  
-Yes, indeed, I agree. All right, well, we still have wacky nine one one here, and a few minutes for anything you like.
+Yes, indeed, I agree. All right, well, we still have Wacky Nine One One here, and a few minutes for anything you like.
 
 [02:31:50] Leland Gregory:  
 Yeah, there's a funny one that took place in Nashville, Tennessee, and let me. I want to give out the toll-free number one more time, real fast.
@@ -4132,13 +4132,13 @@ Sure.
 It's 1-866-754-8273, and the eight two seven three spells tape. How about that?
 
 [02:32:07] Art Bell:  
-What, by the way, wacky nine one one. What else do you after wacky nine one one, or after they've ordered that, if they haven't yet, that'd obviously be the one.
+What, by the way, Wacky Nine One One. What else do you after Wacky Nine One One, or after they've ordered that, if they haven't yet, that'd obviously be the one.
 
 [02:32:17] Leland Gregory:  
 Right.
 
 [02:32:18] Art Bell:  
-But once you get past wacky 911, what's your next favorite?
+But once you get past Wacky 911, what's your next favorite?
 
 [02:32:22] Leland Gregory:  
 Well, my next favorite is the Stupid Crooks Caught on Tape video. It's just- it's very funny. It's an hour video of actual- I mean, there's no reenactments. It's all actual dashcam and security camera footage of stupid criminals getting caught doing stupid things. It's very funny and very embarrassing.
@@ -4273,7 +4273,7 @@ Yeah, it was. He was pretty whacked out on that, but yeah, I love the way the co
 Yeah, yeah.
 
 [02:35:51] Leland Gregory:  
-It's a very interesting gentleman at that one, but yeah. So the wacky nine one one, the first CD that we did on your show, and I think it was, gosh, how long ago was it?
+It's a very interesting gentleman at that one, but yeah. So the Wacky Nine One One, the first CD that we did on your show, and I think it was, gosh, how long ago was it?
 
 I it was like in two thousand,
 
