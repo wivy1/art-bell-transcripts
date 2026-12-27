@@ -74,10 +74,10 @@ Now, where did this come from?
 Well, she believes that this has been around for millions of years, lying in the sediment of the estuaries, dormant, present in small numbers, not causing any problems and it has only been in the last 15 years, as the ecological balance of the estuaries have been tipped because of pollution, that it has created the right kind of conditions for this organism to emerge. Scientists, for years, have been telling us that, as we continue to alter the environment, particularly in our coastal waters, that they will become the breeding ground for previously dormant or previously benign species that will then turn toxic or hostile.
 
 [00:09:45] Linda Moulton Howe:  
-Well, have any other states, with estuaries, been able to identify this particular animal in it's waters?
+Well, have any other states, with estuaries, been able to identify this particular animal in its waters?
 
 [00:09:52] Rodney Barker:  
-Clearly, North Carolina is the epicenter of the problem right now but when Dr. Burkholder published information about this organism she was contacted by state officials up and down the eastern seaboard who had seen unexplained fish die-offs. She was either asked to come and take water sample at the fish die-offs or they sent her water samples and she has confirmed it's presence as far north as Delaware, she confirmed that it was responsible for an aquaculture kill in the Chesapeake Bay last summer where 20,000 striped bass were wiped out, she has found it in South Carolina. Georgia, all around the Florida peninsula, all the way over to Mobile, Alabama.
+Clearly, North Carolina is the epicenter of the problem right now but when Dr. Burkholder published information about this organism she was contacted by state officials up and down the eastern seaboard who had seen unexplained fish die-offs. She was either asked to come and take water sample at the fish die-offs or they sent her water samples and she has confirmed its presence as far north as Delaware, she confirmed that it was responsible for an aquaculture kill in the Chesapeake Bay last summer where 20,000 striped bass were wiped out, she has found it in South Carolina. Georgia, all around the Florida peninsula, all the way over to Mobile, Alabama.
 
 [00:10:37] Linda Moulton Howe:  
 It seems like your book makes it very clear that there has literally been a cover-up in the state health departments, in the environment departments in the State of North Carolina.
