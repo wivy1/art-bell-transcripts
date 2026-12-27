@@ -314,13 +314,16 @@ It was. It was. It gives new meaning to near-Earth objects.
 How big was it?
 
 [00:28:45] Larry Wilson:  
-Well, there was some debate on its actual size, but some concluded that it could have been, you know, 300 meters across, 1,000 feet in diameter.
+Well, there was some debate on its actual size, but some concluded that it could have been, you know, 300 meters across,
 
-[00:28:56] Unknown Speaker 1:  
-Huh.
+[00:28:54] Art Bell:  
+Mm-hmm.
 
-[00:28:57] Art Bell:  
-Do you know that they’re estimating comet Hale-Bopp to be anywhere on the low side, 100 miles to the high side of 1,000 miles in diameter?
+[00:28:55] Larry Wilson:  
+1,000 feet in diameter.
+
+[00:28:56] Art Bell:  
+Uh-huh. Do you know that they’re estimating comet Hale-Bopp to be anywhere on the low side, 100 miles to the high side of 1,000 miles in diameter?
 
 [00:29:08] Larry Wilson:  
 That’s enormous.
@@ -900,7 +903,7 @@ I doubt it.
 [01:01:03] Art Bell:  
 All right, we'll pick up on that in just a moment. We're at the bottom of the hour. If you have questions for Larry Wilson, we've got another half hour.
 
-[01:01:57] Unknown Speaker 2:  
+[01:01:57] Unknown Speaker 1:  
 Wilson.
 
 [01:02:47] Art Bell:  
@@ -990,7 +993,7 @@ Good question.
 [01:09:00] Larry Wilson:  
 There, here is an interesting thing in Revelation 8 verse 5, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this angel casts down his censer. Now, bear in mind this is before the trumpets began.
 
-[01:09:25] Unknown Speaker 3:  
+[01:09:25] Caller 6 (Dave):  
 Okay.
 
 [01:09:26] Larry Wilson:  

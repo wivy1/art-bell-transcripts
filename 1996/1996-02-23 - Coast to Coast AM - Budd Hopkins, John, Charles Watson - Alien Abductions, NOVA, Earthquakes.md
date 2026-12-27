@@ -237,13 +237,25 @@ Yeah, it was what I was hoping for. And it turns out that there was, in fact, no
 Wait a minute, John. Wait a minute. You mean these these experts that were rendering a judgment on you never talked to you?
 
 [00:35:56] John Velez:  
-No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Budd Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, "Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
+No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Budd Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, "Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I'm-
 
-[00:36:37] Art Bell:  
-This is the kind of thing, in Bud, that you would expect of you know, Geraldo.
+[00:36:36] Art Bell:  
+You know, this is the-
 
-[00:36:40] Budd Hopkins:  
-Yeah, you know, the same genre kind of show, and there's a million of them up there, but not NOVA. No, not NOVA. And incidentally, I think it should be pointed out that NOVA had the gall to say that later on to, you know, cover their fannies, I suppose, they said, well, we offered to do tests, but nobody came forward, and Hopkins didn't present anybody. It was, of course, after John had put it in writing that he wanted to do any kind of tests they wanted.
+[00:36:37] John Velez:  
+really genuinely sorry I participated.
+
+[00:36:39] Art Bell:  
+John, this is the kind of thing, and Budd, that you would expect of, you know, Geraldo.
+
+[00:36:44] Budd Hopkins:  
+Yeah.
+
+[00:36:45] Art Bell:  
+You know, or the same genre kind of show, and there's a million of them up there, but not NOVA.
+
+[00:36:50] Budd Hopkins:  
+No, not NOVA. And incidentally, I think it should be pointed out that NOVA had the gall to say that later on to, you know, cover their fannies, I suppose, they said, well, we offered to do tests, but nobody came forward, and Hopkins didn't present anybody. It was, of course, after John had put it in writing that he wanted to do any kind of tests they wanted.
 
 [00:37:15] Art Bell:  
 Did you get any written response, John?
@@ -306,10 +318,19 @@ I didn't know that.
 I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually dishonest.
 
 [00:40:57] Art Bell:  
-All right. On that note, Budd Hopkins and John in New York, hold on. We're going to break the news at the top of the hour. Well, isn't this something? You're listening to Coast to Coast AM on a Friday night now, Saturday morning, out across most all of America, save the Hawaiian Islands. I'm Art Bell. We'll be right back. W-T-A-Z. Sounds like a messy crime.
+All right. On that note, Budd Hopkins and John in New York, hold on. We're going to break the news at the top of the hour. Well, isn't this something? You're listening to Coast to Coast AM on a Friday night now, Saturday morning, out across most all of America, save the Hawaiian Islands. I'm Art Bell. We'll be right back.
 
-[00:41:30] Art Bell:  
-Nuts. Valley Hall, across this great nation, I am Art Bell. I have guests, Budd Hopkins, national bestsellers to include intruders and 10 birds of intruders in missing time. And a ducky. There is a NOVA piece being done coming up February 27th. And you just wouldn't believe what's going on.
+[00:41:27] Unknown Speaker 2 (recording):  
+W-T-A-Z, Morton-
+
+[00:41:29] Unknown Speaker 3 (recording):  
+Sounds like a messy crime.
+
+[00:41:30] Unknown Speaker 4 (recording):  
+Nuts.
+
+[00:41:34] Art Bell:  
+Tally ho, across this great nation, I am Art Bell. I have guests, Budd Hopkins, national bestsellers to include intruders and 10 birds of intruders in missing time. And a ducky. There is a NOVA piece being done coming up February 27th. And you just wouldn't believe what's going on.
 
 [00:41:57] Art Bell:  
 NOVA piece being done coming up February 27th. And you just wouldn't believe what cleared my fax machine. It's a statement on the internet from, I believe, the producers of this program. And that'll kind of set it up for you, even those of you who are joining this hour in just a moment, continuing with Budd Hopkins and John. You hear this music on my show just about every night. It is Cusco. C-U-S-C-O, they're a German group and no matter how many times you hear it, it does nothing but blow on you. It's actually incredible music and I'd like to offer you the opportunity to have it for your own. You can get the Cusco 2000 album, plus Cusco 2002 and the best-selling Mystic Island. That's three CDs for the discount price. "So, we brought the lens of science journalism to one of the strangest stories of our time. One of the trickiest decisions for the film has been how to deal with the alleged physical evidence surrounding abduction. Abduction proponents frequently point to such physical evidence, photographs of ground traces left by UFOs, or most commonly, reports of strange scars or scoop marks on the body of an abductee. When examined more closely, so-called ground traces are usually just a commonly occurring fungus. Scars, scoop marks, appear to be quite ordinary, likely the result from everyday injuries or traumas, but still we at NOVA were curious and open-minded. Abduction proponent Budd Hopkins, for one, claimed to have more compelling evidence, even an x-ray of an alien nasal implant. In interviews and in writing, and specifically in a letter sent October 17th of 95, we offered several abduction proponents the opportunity to have NOVA hire independent scientists to examine any physical evidence from the current case. We went so far as to offer to perform an MRI or other radiological test with the approval of a physician in cases of alleged nasal implants, we were not taken up on the offer, and it was further suggested that the aliens are too smart to let such evidence fall into our hands. One MIT physicist, a fervent proponent in alien abductions, in the process of scientific inquiries, confirmed there is not one single independently confirmed piece of scientific evidence for alien abduction. Not one. In fact, when pressed further, most proponents themselves back off the importance of such conventional data and point instead to what they refer to as the real evidence for abductions, that is, the similarity in the stories themselves and the sincerity and emotionality with which they are told. This, then, is the true heart of the alien abduction phenomenon and the focus of our documentary."
@@ -367,7 +388,7 @@ Wait, wait, wait, wait, wait a minute, Budd. They say it's fungus here.
 [00:50:33] Budd Hopkins:  
 Yeah, they said it's fungus without ever having looked at anything. In other words, it is fungus in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
 
-[00:51:26] Unknown Speaker 2:  
+[00:51:26] Unknown Speaker 5:  
 Yeah.
 
 [00:51:28] Budd Hopkins:  
@@ -1392,7 +1413,7 @@ Hey, Bob.
 [02:08:34] Art Bell:  
 We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[02:08:44] Unknown Speaker 3 (recording):  
+[02:08:44] Unknown Speaker 2 (recording):  
 WTAZ, Morton-Peoria.
 
 [02:09:00] Art Bell:  
@@ -1763,7 +1784,7 @@ Oh, then I'll talk to him the following day, and it's yeah, the birds are singin
 [02:24:46] Art Bell:  
 Yeah. Well, I'm like that myself, and I'm sure you are. I mean, you have days when the world's crashing in on you, and then you have days when things are clicking and the birds are singing, as you say, and all the rest of it. Even though you've gone through this, the mind softens, the memory. I guess. All right, Charles, hold on. We'll be right back to you for the final half hour. My guest, a consulting geologist named Charles Watson from Reno. I'm Art Bell, and this, as usual, is the unexpected. We'll be right back.
 
-[02:25:30] Unknown Speaker 3 (recording):  
+[02:25:30] Unknown Speaker 2 (recording):  
 It's like having the Internet on the radio. Peoria's Talk Radio, News Talk 102.3 WTAZ.
 
 [02:31:07] Ross Mitchell (recording):  
