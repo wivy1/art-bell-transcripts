@@ -1867,7 +1867,7 @@ Good morning.
 Good morning.
 
 [02:54:46] Caller 19:  
-All right, I might be coming from left field because I haven't been listening for the past half hour or so. The earth changes are very prominent in our bodies. We must be conscious of this. It's not a virus or flu that we're experiencing. It's symptoms like the flu. But if we can just maintain consciousness as our bodies are feeling them. For example, I was standing at the sink in Philadelphia. I'm calling from twelve ten a.m. WPHT.
+All right, I might be coming from left field because I haven't been listening for the past half hour or so. The earth changes are very prominent in our bodies. We must be conscious of this. It's not a virus or flu that we're experiencing. It's symptoms like the flu. But if we can just maintain consciousness as our bodies are feeling them. For example, I was standing at the sink in Philadelphia. I'm calling from 1210 AM WPHT.
 
 [02:55:24] Art Bell:  
 That needs to be said because you know they used to be WCAU and they are WPHT. Everybody needs to recall that.

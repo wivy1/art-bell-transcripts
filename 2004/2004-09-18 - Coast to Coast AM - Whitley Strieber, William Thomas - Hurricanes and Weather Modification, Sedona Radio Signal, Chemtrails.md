@@ -1227,7 +1227,7 @@ Well, I'm no friend of cell phones either, William.
 Good for you, Art.
 
 [02:17:28] Art Bell:  
-Well, for different reasons, but you know, so it's very controversial whether cell phone frequencies, which are essentially microwave frequencies, very close to it. Some of them are microwave. One point nine is certainly close enough to that range. Do you feel you've proven your case with regard to the...
+Well, for different reasons, but you know, so it's very controversial whether cell phone frequencies, which are essentially microwave frequencies, very close to it. Some of them are microwave. 1.9 is certainly close enough to that range. Do you feel you've proven your case with regard to the...
 
 [02:17:47] William Thomas:  
 Oh.

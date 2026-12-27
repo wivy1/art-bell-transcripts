@@ -431,10 +431,10 @@ Like what megahertz?
 Yeah.
 
 [00:38:55] Caller 6:  
-At about six point three.
+At about 6.3.
 
 [00:38:59] Art Bell:  
-Six point three.
+6.3.
 
 [00:39:00] Caller 6:  
 Megahertz.

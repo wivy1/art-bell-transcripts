@@ -307,7 +307,7 @@ I wanted to discuss number stations with you.
 Oh yeah, let's rock.
 
 [00:30:27] Caller 6 (Brad):  
-Let's rock it. At first, a couple of little notes. Two more frequencies for those that monitor the U.S. Air Force system. That's one five decimal zero one six and one three decimal two zero zero. So you can add that to your list.
+Let's rock it. At first, a couple of little notes. Two more frequencies for those that monitor the U.S. Air Force system. That's 15.016 and 13.200. So you can add that to your list.
 
 [00:30:47] Art Bell:  
 Okay, got it.

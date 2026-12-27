@@ -2128,7 +2128,7 @@ Oh yes.
 So if you want, if you're an amateur radio astronomer, you can find everything you ever wanted to know about this VHF. I'm sorry, UHF relay, including the downlink frequency, which is 437.1 megahertz.
 
 [02:47:48] Art Bell:  
-Four thirty seven point one. Oh yes, that's different.
+437.1. Oh yes, that's different.
 
 [02:47:50] Richard C. Hoagland:  
 And they involved amateurs in the early relay test back in '96. And there's a whole listing there in QSO did something or QSL.

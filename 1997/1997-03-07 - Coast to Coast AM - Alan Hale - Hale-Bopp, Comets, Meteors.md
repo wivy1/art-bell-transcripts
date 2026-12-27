@@ -2191,7 +2191,7 @@ I didn't have a recorder near the radio. That's what got me a little bit ticked 
 Oh yes, there is a message. Yeah, it was in Morse code, and there's a definite message. You would have known if you could read CW exactly what was said, and I've got it in front of me, but I don't want to read it.
 
 [02:27:16] Caller 13:  
-Well, that's well. The thing is, what I wanted to say, I was going between both frequencies, and I noticed in the six point nine nine, it was very weak and almost in the mud. However, for a couple of dots and dashes, it got real strong, and then it went back to its normal low level again.
+Well, that's well. The thing is, what I wanted to say, I was going between both frequencies, and I noticed in the 6.99, it was very weak and almost in the mud. However, for a couple of dots and dashes, it got real strong, and then it went back to its normal low level again.
 
 [02:27:35] Art Bell:  
 All right. Well, I appreciate the report. We'll continue to hold that line open for HAARP reports, particularly anybody out there who made a recording. Now, I can't believe that some of you didn't get it on tape. On my hard line, you're on the air. Good morning. No, you're not. See, that's somebody just just kidding around, just calling up to see what could happen. Wildcard line, you're on the air. Hi.

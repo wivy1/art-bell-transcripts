@@ -905,7 +905,7 @@ Yes.
 What channels?
 
 [01:25:28] Art Bell:  
-Five zero eight five. Five dot zero eight five.
+5085. 5.085.
 
 [01:25:34] Caller 6 (Donnie):  
 Okay. Okay. And yeah, and my second question is: Can do we sent a message into space with our DNA coding, and like right below was a shape of the human.

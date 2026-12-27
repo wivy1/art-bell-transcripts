@@ -2622,7 +2622,7 @@ Well, hello, Nick.
 Yeah, good talk to you. Fill in many hours of the night, believe me. A couple questions. Are you available on C-band satellite?
 
 [01:53:52] Art Bell:  
-Oh yes. Let's see. That would be F5 transponder. I think it's transponder five. five point eight wideband audio.
+Oh yes. Let's see. That would be F5 transponder. I think it's transponder five. 5.8 wideband audio.
 
 [01:54:05] Caller 39 (Nick):  
 Okay, F five. I might be out of range for me. I think that's the one way over on one side, isn't it?
@@ -2646,7 +2646,7 @@ You're right. It's F one.
 Oh, okay. F five. F one. What was the transponder again?
 
 [01:54:20] Art Bell:  
-A transponder five. God, I hope I'm right. I believe it's transponder five with five point eight wideband audio.
+A transponder five. God, I hope I'm right. I believe it's transponder five with 5.8 wideband audio.
 
 [01:54:26] Caller 39 (Nick):  
 Oh, okay.

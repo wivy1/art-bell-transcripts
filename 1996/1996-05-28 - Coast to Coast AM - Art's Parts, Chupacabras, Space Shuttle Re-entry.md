@@ -2284,7 +2284,7 @@ Do you know how to pick it up?
 No idea at all.
 
 [02:03:15] Caller 37 (Sheldon):  
-Okay, I'll give you it. It's Satcom C three Charlie three, Transponder twenty three, Audio frequency seven point two three five.
+Okay, I'll give you it. It's Satcom C three Charlie three, Transponder twenty three, Audio frequency 7.235.
 
 [02:03:25] Art Bell:  
 Ah, where is it aired though commercially?

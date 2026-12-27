@@ -1855,7 +1855,7 @@ Okay, we're on satellite F one, transponder five.
 Yeah.
 
 [02:48:58] Art Bell:  
-A five point eight wideband audio.
+A 5.8 wideband audio.
 
 [02:49:02] Caller 23:  
 Okay.

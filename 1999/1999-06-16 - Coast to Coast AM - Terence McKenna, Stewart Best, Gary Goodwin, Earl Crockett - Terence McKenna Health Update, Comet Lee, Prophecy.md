@@ -2023,7 +2023,7 @@ Okay, Stewart.
 I'm not sure. I'd have to get out the star charts and take a look. But I do know that they have said that this comet could possibly be seen along the horizon lines in the northern hemisphere. So and it's in the northeast, I believe. Or is it- no, southeast. Excuse me.
 
 [02:58:18] Caller 7 (Brad):  
-Forgive me. This is just about oh, I'd say between three and five degrees below the plane of the ecliptic.
+Forgive me. This is just about oh, I'd say between 3 and 5 degrees below the plane of the ecliptic.
 
 [02:58:28] Art Bell:  
 All right. You know, it's nothing we're going to be able to give you an answer on right away, sir. But look, is that okay?

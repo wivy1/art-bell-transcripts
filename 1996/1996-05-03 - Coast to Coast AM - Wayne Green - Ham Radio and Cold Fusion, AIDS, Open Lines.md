@@ -4213,7 +4213,7 @@ All right, satellite F one or C one. F one
 Or C one.
 
 [03:04:55] Art Bell:  
-Yeah, whatever you want to call it, they call it. And transponder number five, five point eight wideband audio, and that's in the clear. Okay. All right.
+Yeah, whatever you want to call it, they call it. And transponder number five, 5.8 wideband audio, and that's in the clear. Okay. All right.
 
 [03:05:06] Caller 33 (Mike):  
 Thank you very much, Art.

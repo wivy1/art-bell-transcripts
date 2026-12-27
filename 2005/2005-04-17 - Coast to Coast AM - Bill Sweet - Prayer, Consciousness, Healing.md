@@ -1993,7 +1993,7 @@ I see. All right. Well, but anyway, small stuff.
 So the thing is, small stuff. By the way, my mom and sister are ham operators too. I forgot to tell you that.
 
 [02:53:36] Art Bell:  
-Well, perhaps one day we'll run into each other on one of the bands. I tend to hang out on thirty-eight forty on seventy-five meters, and I'd love to hear you get an antenna up that would do that and be able to talk to you.
+Well, perhaps one day we'll run into each other on one of the bands. I tend to hang out on 3840 on 75 meters, and I'd love to hear you get an antenna up that would do that and be able to talk to you.
 
 [02:53:49] Bill Sweet:  
 We have to work on that. So I just hope that we can all tip the world consciousness in the right direction and get away from all this bad stuff going on.

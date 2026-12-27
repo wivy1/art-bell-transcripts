@@ -1766,7 +1766,7 @@ When will the world be told, other than now?
 Well, is we, you know, we're kind of like Hewlett Packard was when they started, you know, in the garage with $500. We're just we've got it done, and now what we have to do is just get it to where it resonates, you know, on the rest of the bands.
 
 [01:55:39] Art Bell:  
-You're suggesting then this antenna will work equally well at seven megahertz or three point five or whatever.
+You're suggesting then this antenna will work equally well at 7 megahertz or 3.5 or whatever.
 
 [01:55:47] Caller 8 (Robert):  
 That's right.
