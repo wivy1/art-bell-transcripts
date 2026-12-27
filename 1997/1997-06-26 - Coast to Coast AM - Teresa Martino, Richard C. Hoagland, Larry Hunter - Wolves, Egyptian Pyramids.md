@@ -1868,7 +1868,13 @@ Which is the day-
 If you'll let me-
 
 [02:27:18] Richard C. Hoagland:  
-The night before I did the show last week, where we talked about NASA and Egypt and Venus. And this is what Larry saw.
+The night before I did the show last week, where we talked about NASA and Egypt and Venus.
+
+[02:27:22] Art Bell:  
+Okay.
+
+[02:27:23] Richard C. Hoagland:  
+And this is what Larry saw.
 
 [02:27:27] Larry Hunter:  
 All right. What we did, if I'll just try and give you a chronology here, Art,
@@ -1877,7 +1883,7 @@ All right. What we did, if I'll just try and give you a chronology here, Art,
 As quick as you can, Larry.
 
 [02:27:32] Larry Hunter:  
-Right now, I've got a fax coming to you or an email with three or more pictures of what I'm talking about right now. My person that was going to help me in this because I'm so well known over there, we had to use a third person or a second person to go in and be my eyes, so to speak, but under my direction. Well, when he first went in on the 17th, he saw two large bags sitting on the Grand Gallery steps, directly below the hole of the Davison entrance above. He saw the two ladders of which one is relatively long and the other one extends it to make it enough distance to get to the hole. And then he saw the power cords going up, and he also saw and noticed that the video camera, which is security for the pyramid, was facing the wall. He took one piece of the rock out of the bag of which the top one had also two plastic bottles for bottled water, which were empty. The photographs that I'm sending you will show you those bags sitting there on the 17th of June. One day after we arrived, going up-
+All right. Right now, I've got a fax coming to you or an email with three or more pictures of what I'm talking about right now. My person that was going to help me in this because I'm so well known over there, we had to use a third person or a second person to go in and be my eyes, so to speak, but under my direction. Well, when he first went in on the 17th, he saw two large bags sitting on the Grand Gallery steps, directly below the hole of the Davison entrance above. He saw the two ladders of which one is relatively long and the other one extends it to make it enough distance to get to the hole. And then he saw the power cords going up, and he also saw and noticed that the video camera, which is security for the pyramid, was facing the wall. He took one piece of the rock out of the bag of which the top one had also two plastic bottles for bottled water, which were empty. The photographs that I'm sending you will show you those bags sitting there on the 17th of June. One day after we arrived, going up-
 
 [02:28:38] Art Bell:  
 Mm.

@@ -434,7 +434,7 @@ All right.
 Good night. And Lawrence, you stay on the line. We'll be right back. Three years. I don't know if I'd stay in that for three years. How about you?
 
 [00:21:12] Art Bell:  
-And Lawrence Notts in West Virginia, who lives now alone in a home where he's lost everything because of an entity, because of a ghost, because of I don't know what it is. But I am sufficiently convinced that his friend examined physical evidence that obviously we're going to ask for a copy of Yukinbed, and we're going to now hear the rest of the story from Lawrence in a moment. So stay right there.
+And Lawrence Notts in West Virginia, who lives now alone in a home where he's lost everything because of an entity, because of a ghost, because of I don't know what it is. But I am sufficiently convinced that his friend examined physical evidence that obviously we're going to ask for a copy of, you can bet. And we're going to now hear the rest of the story from Lawrence, or in a moment. So stay right there.
 
 [00:22:03] Art Bell:  
 All right, back now to my guest Lawrence in West Virginia. Okay, Lawrence, we're back on the air again.

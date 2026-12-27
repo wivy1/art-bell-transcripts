@@ -482,7 +482,7 @@ He said Garvin said that when we get the MRO images, he says your side, your per
 Oh man, that there's a big drop and a big one.
 
 [00:32:26] Richard C. Hoagland:  
-Of course, the whole conversation was.
+Of course, the whole conversation was between us.
 
 [00:32:29] Art Bell:  
 And now, how would you interpret that? What do you expect to see based on that comment?
