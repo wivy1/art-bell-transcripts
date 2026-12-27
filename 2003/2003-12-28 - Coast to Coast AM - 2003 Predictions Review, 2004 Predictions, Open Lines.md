@@ -2545,7 +2545,7 @@ Hey, I am a first-time caller, long-time listener.
 Yes, sir.
 
 [02:03:20] Caller 35 (Chad):  
-The first time my brother turned me on to you, and the first show I ever listened to was with Mad Man Marcum.
+The first time my brother turned me on to you, and the first show I ever listened to was with Madman Marcum.
 
 [02:03:27] Art Bell:  
 Ah.
@@ -2554,13 +2554,13 @@ Ah.
 And after that, I was hooked.
 
 [02:03:28] Art Bell:  
-Yeah, that was so much fun. And you know, I want to say right now, Mad Man Marcum, Doctor David Anderson, and there's one other person that I've interviewed, but those two people are both in the world of the disappeared. I mean, I'm serious, Dr. David Anderson. I have turned over rocks trying to find Dr. David Anderson. He was a serious scientist involved in time experiments, and I'll tell you, baby, he's gone.
+Yeah, that was so much fun. And you know, I want to say right now, Madman Marcum, Doctor David Anderson, and there's one other person that I've interviewed, but those two people are both in the world of the disappeared. I mean, I'm serious, Dr. David Anderson. I have turned over rocks trying to find Dr. David Anderson. He was a serious scientist involved in time experiments, and I'll tell you, baby, he's gone.
 
 [02:04:03] Caller 35 (Chad):  
 Yeah.
 
 [02:04:03] Art Bell:  
-I'm serious. He's gone. At there, his business, his home, he's not reachable at any of the numbers. Mad Man Marcum, gone, gone, gone. You gotta wonder.
+I'm serious. He's gone. At there, his business, his home, he's not reachable at any of the numbers. Madman Marcum, gone, gone, gone. You gotta wonder.
 
 [02:04:16] Caller 35 (Chad):  
 Yeah, he jumped into that big Jacob's ladder.

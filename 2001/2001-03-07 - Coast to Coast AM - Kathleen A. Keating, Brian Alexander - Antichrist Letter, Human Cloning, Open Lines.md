@@ -2453,7 +2453,7 @@ Yes, Jeff.
 I'm gonna sort of jog your memory. I guess it was about a year ago. You had a young fellow that was on the air that had developed something that you assimilated to a Jacob's ladder.
 
 [02:05:13] Art Bell:  
-Oh, Mad Man Marcum.
+Oh, Madman Marcum.
 
 [02:05:15] Caller 25 (Jeff):  
 Yeah, I think that was he had tossed a screw.
@@ -2477,7 +2477,7 @@ Gone, gone. No, I'm serious.
 Okay,
 
 [02:05:57] Art Bell:  
-Not at the telephone number, not at the address. I do a national show. He'd know to get hold of me by email or one way or the other, and he hasn't. Mad Man Marcum is gone.
+Not at the telephone number, not at the address. I do a national show. He'd know to get hold of me by email or one way or the other, and he hasn't. Madman Marcum is gone.
 
 [02:06:06] Caller 25 (Jeff):  
 You would think, yeah. One other thing: those of us that may have missed the show that you were talking about the Antichrist, you had a caller on earlier that you had cut off because they had mentioned a name.
@@ -4457,7 +4457,7 @@ Just outside Kansas City.
 And what was that guy's name again?
 
 [03:28:01] Art Bell:  
-Mad Man Marcum, I called him. You're listening to your radio, aren't you?
+Madman Marcum, I called him. You're listening to your radio, aren't you?
 
 [03:28:06] Caller 41 (James):  
 No.

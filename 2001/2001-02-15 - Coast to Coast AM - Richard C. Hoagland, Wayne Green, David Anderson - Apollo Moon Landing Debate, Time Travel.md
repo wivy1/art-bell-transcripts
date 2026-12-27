@@ -1472,7 +1472,7 @@ Yes,
 It's Dopplered up, which means very quickly it can get to ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventually, essentially, are putting it in a radiation cooker. When we try to go too fast and accelerate time rate, and doing that more stably with lower power is important to us.
 
 [01:36:29] Art Bell:  
-All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again, I'm blown away. I had this character, Dr. Anderson, near out in KCMO territory. About 25 miles from KCMO, our affiliate, and I've got to tell you, I called him Mad Man Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right,
+All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again, I'm blown away. I had this character, Dr. Anderson, near out in KCMO territory. About 25 miles from KCMO, our affiliate, and I've got to tell you, I called him Madman Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right,
 
 [01:37:09] David Anderson:  
 Okay.
@@ -1481,7 +1481,7 @@ Okay.
 For which he went to jail. I mean, I talked to his parole officer. The guy actually stole these transformers, hooked them up backwards to create this gigantic voltage, put together an electromagnet affair, and modulated it with lasers, and claimed that he was going to be able to time travel. He had actually thrown, I forget, a screw or a nut through it or something. The first model he made, and the damn thing disappeared and then reappeared. Now this is a, you know, a wild ass story. I admit that, but it starts to sound an awful lot like, or at least close to, some of what you're doing.
 
 [01:37:50] David Anderson:  
-See, now that's interesting that you say that because you know you're right. On the surface, it sounds like a wild ass story. Now people say our experiment is like the technical description of the Philadelphia. It's absolutely nothing like it. We're using lasers to create the energy, not the electromagnetic field. We're more similar to a plasma generator than a magnetic field, a pure simple magnetic field. But what you're describing that Mad Man Marcum did has much more correlation to what we're doing.
+See, now that's interesting that you say that because you know you're right. On the surface, it sounds like a wild ass story. Now people say our experiment is like the technical description of the Philadelphia. It's absolutely nothing like it. We're using lasers to create the energy, not the electromagnetic field. We're more similar to a plasma generator than a magnetic field, a pure simple magnetic field. But what you're describing that Madman Marcum did has much more correlation to what we're doing.
 
 [01:38:18] Art Bell:  
 Well, again, interesting.

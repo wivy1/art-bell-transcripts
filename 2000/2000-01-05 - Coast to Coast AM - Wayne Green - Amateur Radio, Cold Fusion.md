@@ -305,10 +305,10 @@ Mister Bell. Yes, Jeremy from Lawrence, Kansas.
 Hi, Jeremy.
 
 [00:36:58] Caller 5 (Jeremy):  
-I just wanted to know if you had heard anything from Mad Man Mike Marcum.
+I just wanted to know if you had heard anything from Madman Mike Marcum.
 
 [00:37:03] Art Bell:  
-No, of course not. Mad Man Marcum, as I keep telling everybody who calls, disappeared a long time ago. Now, gone, one way or the other.
+No, of course not. Madman Marcum, as I keep telling everybody who calls, disappeared a long time ago. Now, gone, one way or the other.
 
 [00:37:14] Caller 5 (Jeremy):  
 Well, I was going to predict that he would come back in the next year, but I couldn't get through to the phone lines.

@@ -2584,7 +2584,7 @@ Huh.
 Which, you know, the results were released to me through Roland in Germany. There.
 
 [02:27:59] Art Bell:  
-Did I ever tell you the story of Mad Man Marcum?
+Did I ever tell you the story of Madman Marcum?
 
 [02:28:02] John Hutchison:  
 I don't think so.
@@ -2596,7 +2596,7 @@ Really.
 Madman Mark? Is this a no? Okay, I'm all ears. Sorry.
 
 [02:28:08] Art Bell:  
-Really? You haven't heard the story of Mad Man Marcum?
+Really? You haven't heard the story of Madman Marcum?
 
 [02:28:12] John Hutchison:  
 I don't think so.
@@ -2904,10 +2904,10 @@ I was just wondering if they were to take the frequency bands that he's talking 
 Yeah, it seems to me if they were to deploy a field like that, the one Mister Hutchison is telling us about tonight, why you'd end up with people in the fence, quite literally.
 
 [02:46:26] Caller 9:  
-And you're going to mention Mad Man Marcum.
+And you're going to mention Madman Marcum.
 
 [02:46:28] Art Bell:  
-I am indeed going to mention him, and he was a man who called this program, who was much like yourself in a lot of ways, John. He stole some transformers from the power company in order to construct this device that he eventually walked through, which he claimed at one point in a small scale model had made a bolt when he put it through the field, this high voltage field, modulated with lasers and a bunch of other stuff. Anyway, it made it disappear and reappear, and that sounded just like what you were doing. And then, and then he actually-I know this all happened because I talked to his parole officer on the air. In fact, and you see, they caught him stealing the transformers. Okay. And he was then getting a warehouse, and he was going to construct his device, and he was going to walk through it. And I believe that he did, and we haven't heard from him since. And that's the Mad Man Marcum story. He thinks he might have walked through what he built. Might thought it might have been a time portal.
+I am indeed going to mention him, and he was a man who called this program, who was much like yourself in a lot of ways, John. He stole some transformers from the power company in order to construct this device that he eventually walked through, which he claimed at one point in a small scale model had made a bolt when he put it through the field, this high voltage field, modulated with lasers and a bunch of other stuff. Anyway, it made it disappear and reappear, and that sounded just like what you were doing. And then, and then he actually-I know this all happened because I talked to his parole officer on the air. In fact, and you see, they caught him stealing the transformers. Okay. And he was then getting a warehouse, and he was going to construct his device, and he was going to walk through it. And I believe that he did, and we haven't heard from him since. And that's the Madman Marcum story. He thinks he might have walked through what he built. Might thought it might have been a time portal.
 
 [02:47:34] John Hutchison:  
 That's.

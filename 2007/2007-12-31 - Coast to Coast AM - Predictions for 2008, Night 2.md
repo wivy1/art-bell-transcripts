@@ -2346,7 +2346,7 @@ Hi. Yes, all right. So this is a fun prediction for you. Chris from Columbus, Oh
 Okay, well, I can use a fun prediction.
 
 [01:59:41] Caller 48 (Chris):  
-Okay. Mad Man Marcum will appear on Coast to Coast again sometime this year, and he will also have an encounter in his travels in time with John Titor a little bit. And we'll be looking forward to that. We hope he's listening tonight because we're looking for him to come in.
+Okay. Madman Marcum will appear on Coast to Coast again sometime this year, and he will also have an encounter in his travels in time with John Titor a little bit. And we'll be looking forward to that. We hope he's listening tonight because we're looking for him to come in.
 
 [02:00:00] Art Bell:  
 We've never heard a word from him, as you know.
@@ -2361,7 +2361,7 @@ Well, you would think so if he's in our time.
 Mm-hmm. Oh, that'd be wonderful.
 
 [02:00:17] Art Bell:  
-Now I will say this: I've had a number of time travel guests - David Anderson, Mad Man Marcum, and others - and they truly have disappeared, sir. I mean, just-
+Now I will say this: I've had a number of time travel guests - David Anderson, Madman Marcum, and others - and they truly have disappeared, sir. I mean, just-
 
 [02:00:29] Caller 48 (Chris):  
 If they were going to monitor time, they would definitely listen to the predictions for the year.

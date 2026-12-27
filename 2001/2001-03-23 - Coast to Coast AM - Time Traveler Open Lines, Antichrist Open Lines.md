@@ -2557,7 +2557,7 @@ Wow.
 You I don't know I we've listened in before. There's a man you I believe you call him Mad John or Mad something.
 
 [02:00:17] Art Bell:  
-He was Mad Man, Mad Man Marcum.
+He was Madman, Madman Marcum.
 
 [02:00:20] Caller 18:  
 Exactly.
@@ -2569,13 +2569,13 @@ Yes. What about him?
 Well, he will be brought back out.
 
 [02:00:27] Art Bell:  
-You know something about Mad Man, don't you?
+You know something about Madman, don't you?
 
 [02:00:29] Caller 18:  
 Well, he's with us. He's with us, actually.
 
 [02:00:30] Art Bell:  
-I knew it. I knew it. I knew it. I knew it. So you're saying he didn't turn himself to ash? He's actually all right for Mad Man.
+I knew it. I knew it. I knew it. I knew it. So you're saying he didn't turn himself to ash? He's actually all right for Madman.
 
 [02:00:43] Caller 18:  
 No, you know what they did in Kansas City there too?

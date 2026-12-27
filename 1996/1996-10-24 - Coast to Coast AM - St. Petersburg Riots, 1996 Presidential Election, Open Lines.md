@@ -3804,7 +3804,7 @@ Geez, when I turn off the radio.
 Yes, do that.
 
 [02:50:06] Caller 51:  
-Can you summarize what's up with Mad Man Marcum? I haven't. I thought you were going to go see his new device.
+Can you summarize what's up with Madman Marcum? I haven't. I thought you were going to go see his new device.
 
 [02:50:13] Art Bell:  
 You mean you didn't hear?
@@ -3828,10 +3828,10 @@ What happened?
 Dust. Dust to dust.
 
 [02:50:20] Caller 51:  
-What? A device or Mad Man Marcum?
+What? A device or Madman Marcum?
 
 [02:50:23] Art Bell:  
-Mad Man Marcum.
+Madman Marcum.
 
 [02:50:24] Caller 51:  
 What do you mean?

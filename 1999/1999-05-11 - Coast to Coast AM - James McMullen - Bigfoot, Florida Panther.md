@@ -469,10 +469,10 @@ Oh, I got a couple of questions for you.
 I'll take one.
 
 [00:22:55] Caller 8 (Andy):  
-Okay. Have you heard from Mad Man Marcum yet?
+Okay. Have you heard from Madman Marcum yet?
 
 [00:22:57] Art Bell:  
-Mad Man Marcum? No. The answer is a clear no. Mad Man Marcum is a man who constructed a time machine. First, a small-scale model, which he threw a little bolt through. When he threw the bolt through it, it disappeared. It disappeared, gone. Then he appropriated some transformers from the local electric company, something that got him put in the pokey for a period of time, and was about to push the button, walk through this giant machine he had made on his back porch. Well, he spent a little time paying his debt to society for taking those transformers. Then he got out of jail and was going to build a gigantic time machine, and had a big warehouse, and I think did, and was supposed to notify me. But did he? No. Has he walked through the machine? Possibly. So there may be a warehouse somewhere outside of Kansas City with a big machine and nothing but a little pile of dust on the floor, which could be Mad Man. I called him Mad Man Marcum affectionately, or Mad Man could be who knows when. First-time caller line, you're on the air. Hi.
+Madman Marcum? No. The answer is a clear no. Madman Marcum is a man who constructed a time machine. First, a small-scale model, which he threw a little bolt through. When he threw the bolt through it, it disappeared. It disappeared, gone. Then he appropriated some transformers from the local electric company, something that got him put in the pokey for a period of time, and was about to push the button, walk through this giant machine he had made on his back porch. Well, he spent a little time paying his debt to society for taking those transformers. Then he got out of jail and was going to build a gigantic time machine, and had a big warehouse, and I think did, and was supposed to notify me. But did he? No. Has he walked through the machine? Possibly. So there may be a warehouse somewhere outside of Kansas City with a big machine and nothing but a little pile of dust on the floor, which could be Madman. I called him Madman Marcum affectionately, or Madman could be who knows when. First-time caller line, you're on the air. Hi.
 
 [00:24:19] Caller 9 (Stewart):  
 Hi, Art. This is Stewart in Topeka, Kansas.
