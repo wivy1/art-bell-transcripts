@@ -886,7 +886,7 @@ Well, another thing, Charles. In 1995, I watched these like a march of something
 No. Oh, seriously, not. No. There, there have been more earthquakes in 1995, magnitude 6.0 or greater than any time recorded by instruments.
 
 [01:33:43] Art Bell:  
-All right. Look, I'm holding you over, but I want you to give out the number-the number where people could order seismo fax alert bulletins or your newsletter. Right? Plug it. Do it.
+All right. Look, I'm holding you over, but I want you to give out the number-the number where people could order Seismo-Fax Alert bulletins or your newsletter. Right? Plug it. Do it.
 
 [01:33:54] Charles Watson:  
 Yeah. Well, the number is 1-800-852-2960. That's just a small message phone. So I know it's going to be inundated any moment.

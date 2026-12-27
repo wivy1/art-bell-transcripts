@@ -1016,7 +1016,7 @@ Do you mean how did life happen on Earth?
 Or just everything in general?
 
 [02:35:08] Neale Donald Walsch:  
-Well, that's a huge, that's a big question, huge question. I asked that question with regard to my life and the life that human beings are living on the planet right now, and the answer that I received, and it became even more clear to me in the New Revelations-a conversation with God-which is the book that's just come out three and a half weeks ago-I asked that question in a profoundly urgent way after the events of September 11th a year ago, when I sat down with the God of my understanding and said, "I don't understand.
+Well, that's a huge, that's a big question, huge question. I asked that question with regard to my life and the life that human beings are living on the planet right now, and the answer that I received, and it became even more clear to me in the New Revelations-A Conversation with God-which is the book that's just come out three and a half weeks ago-I asked that question in a profoundly urgent way after the events of September 11th a year ago, when I sat down with the God of my understanding and said, "I don't understand.
 
 What is it that we are not getting here? Why are we creating this worldwide experience that we are creating of constant violence and killing and war? That's a part of the overall experience of humanity's adventure on this planet that I did ask about, and I asked about it very specifically in the New Revelations, this latest book, and because I was deeply disturbed by it, as were many people on the planet. So yes, I did ask that question: What is the what is going on?
 

@@ -3566,7 +3566,7 @@ Yeah.
 Sure, and so David might want to go to work on the contents of this show tonight. And boy, I don't know what I'd be sitting here thinking if some of it came out as congruent.
 
 [02:44:38] Caller 24 (Michael):  
-Oh yeah. And finally, my last question is: somebody going to be doing an audio book on your quickening at some point, either you or someone?
+Oh yeah. And finally, my last question is: somebody going to be doing an audio book on your Quickening at some point, either you or someone?
 
 [02:44:47] Art Bell:  
 Well, yes.

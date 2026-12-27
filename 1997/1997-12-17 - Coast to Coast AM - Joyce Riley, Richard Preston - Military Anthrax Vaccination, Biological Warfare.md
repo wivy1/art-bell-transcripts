@@ -451,7 +451,7 @@ It could have been extremely bad. It would have been a nightmare. It would have 
 And so we certainly will. Yes.
 
 [00:52:15] Richard Preston:  
-I wanted to mention to you that what I discovered when I was working on the new book. The title of this new book is the Cobra Event, and it's a novel. It's a suspense novel about biological terrorism, and it's based on about three years' worth of research that I did. And there's quite a lot of nonfiction in the book. There's quite a lot of reality in it. One of the things I discovered was that one of the reasons why the United States Army was so scared about Ebola virus near Washington is that Ebola virus is now known to be what is called a strategic operational biological weapon. It is a weapon, and it has apparently been loaded into warheads.
+I wanted to mention to you that what I discovered when I was working on the new book. The title of this new book is The Cobra Event, and it's a novel. It's a suspense novel about biological terrorism, and it's based on about three years' worth of research that I did. And there's quite a lot of nonfiction in the book. There's quite a lot of reality in it. One of the things I discovered was that one of the reasons why the United States Army was so scared about Ebola virus near Washington is that Ebola virus is now known to be what is called a strategic operational biological weapon. It is a weapon, and it has apparently been loaded into warheads.
 
 [00:52:55] Art Bell:  
 Now wait a minute, Richard. I thought that the U.S. didn't do that kind of thing anymore.
@@ -523,13 +523,13 @@ Easily, yes. And I think one of the big concerns is that this type of biology, t
 Would you think that any country would create a disease or modify a disease for which they had not developed a vaccine?
 
 [00:57:51] Richard Preston:  
-Yes, and to my knowledge, it's already been done. Let me give you some examples. This material is part of the Cobra event. I want to just give you a little bit of a summary of the Cobra event.
+Yes, and to my knowledge, it's already been done. Let me give you some examples. This material is part of The Cobra Event. I want to just give you a little bit of a summary of The Cobra Event.
 
 [00:58:06] Art Bell:  
 Please do, yes.
 
 [00:58:07] Richard Preston:  
-The Cobra event is a suspense thriller, and it's about a bioterror outbreak in New York City. It's based on a lot of interviews and research that I did with top government people. It's about a bioterror operations team out of the FBI, out of Quantico. You may remember Quantico from The Silence of the Lambs.
+The Cobra Event is a suspense thriller, and it's about a bioterror outbreak in New York City. It's based on a lot of interviews and research that I did with top government people. It's about a bioterror operations team out of the FBI, out of Quantico. You may remember Quantico from The Silence of the Lambs.
 
 [00:58:28] Art Bell:  
 I do. Yes.
@@ -568,16 +568,16 @@ Ah, yes. Go to `www.randomhouse.com`. Random House is my publisher, and that's o
 Right.
 
 [01:01:27] Richard Preston:  
-And look for the Cobra event, and you'll find my email address. And go ahead and send me email.
+And look for The Cobra Event, and you'll find my email address. And go ahead and send me email.
 
 [01:01:33] Art Bell:  
-All right, my webmaster, I'm sure, is listening, so he will get the specific address for the Cobra event, and
+All right, my webmaster, I'm sure, is listening, so he will get the specific address for The Cobra Event, and
 
 [01:01:41] Richard Preston:  
-Also go to `amazon.com` where you can find a lot about the Cobra event.
+Also go to `amazon.com` where you can find a lot about The Cobra Event.
 
 [01:01:45] Art Bell:  
-Okay, but Random House has a specific area for the Cobra event.
+Okay, but Random House has a specific area for The Cobra Event.
 
 [01:01:50] Richard Preston:  
 Yes.
@@ -604,7 +604,7 @@ Well, what they know is that the FBI. What I found out is that the FBI now is ta
 Yeah, let's talk about that. They just announced they're going to inoculate the entire armed forces, 1.4 million people at $130 million against anthrax. So what is anthrax?
 
 [01:05:15] Richard Preston:  
-Well, anthrax is an organism. It's a bacterial organism that you can get into your lungs. If you get a few particles in your lungs, you can disperse it into the air with a device that's about the size of a hairspray bottle. And the particles, the spores of anthrax, will plume out into the air and can drift for 20 to 30 miles in a plume downwind from the point source, from the point of release. People who have been in the plume will be exposed to anthrax. Not everyone will develop anthrax, but some or many will. Now it comes on like the common cold. That's why I was so intrigued by this in the Cobra event. It's very hard to diagnose. You get a tightness in the chest. You may get a little bit of a cough, runny nose. You don't feel too well. This goes on for a couple of days. So that a city that had been exposed to a bioterror attack, people would be going around saying, "Ah, gee, you know, there's some kind of a bug going around. It's another cold or something."
+Well, anthrax is an organism. It's a bacterial organism that you can get into your lungs. If you get a few particles in your lungs, you can disperse it into the air with a device that's about the size of a hairspray bottle. And the particles, the spores of anthrax, will plume out into the air and can drift for 20 to 30 miles in a plume downwind from the point source, from the point of release. People who have been in the plume will be exposed to anthrax. Not everyone will develop anthrax, but some or many will. Now it comes on like the common cold. That's why I was so intrigued by this in The Cobra Event. It's very hard to diagnose. You get a tightness in the chest. You may get a little bit of a cough, runny nose. You don't feel too well. This goes on for a couple of days. So that a city that had been exposed to a bioterror attack, people would be going around saying, "Ah, gee, you know, there's some kind of a bug going around. It's another cold or something."
 
 [01:06:12] Art Bell:  
 Sure.
@@ -718,7 +718,7 @@ Well, let me just point out that smallpox is one of the worst, but there is a va
 If you go in with air strikes, you recall Khamisiyah, where we blew everything up, and now there's a big controversy about the Gulf War syndrome and all the rest of that. People exposed when we blew that series of plants, and boy, boy, there was a lot they blew up there. If we were to go in with airstrikes, and it looks like we're, you know, moving the goalposts, and we want a confrontation with Iraq, it's obvious to me we want one, and we're going to get it one way or the other. Maybe it'll be over inspection of the private presidential areas, whatever it is, we're going to get our conflict. If we go in and we bomb these places, do we burn up whatever it is, or does it get dispersed into the air? What are the scenarios?
 
 [01:17:55] Richard Preston:  
-Well, first of all, we have to hit the place, and in the Cobra event, I have a description of a bioweapons plant in Iraq. This is based on my conversations with weapons inspectors, United Nations guys.
+Well, first of all, we have to hit the place, and in The Cobra Event, I have a description of a bioweapons plant in Iraq. This is based on my conversations with weapons inspectors, United Nations guys.
 
 [01:18:08] Art Bell:  
 Yeah.
@@ -853,7 +853,7 @@ I think that the idea that the armed forces or anybody would bomb an American to
 All right, Richard, hold on. We're at the bottom of the hour. We'll be right back and the phone lines will shortly be open.
 
 [01:41:11] Art Bell:  
-Good morning. Richard Preston wrote the Hot Zone and now has a new book, The Cobra Event. Same subject, More or less is my guess, and we're about to get phones.
+Good morning. Richard Preston wrote The Hot Zone and now has a new book, The Cobra Event. Same subject, More or less is my guess, and we're about to get phones.
 
 [01:41:53] Art Bell:  
 Now, once again, here is Richard Preston, and this from the Associated Press. Richard, just out, a new strain of influenza that comes from chickens may mutate into a bug that can be spread from person to person. A change, they say that could lead to a worldwide epidemic. Quote: There is no evidence yet of human to human transmission, but the very nature of this virus means that it will acquire that. Repeating will acquire that property. Said Robert G. Webster, a member of the World Health Organization's influenza team. Again, a quote: It's only a matter of time. End quote. That sounds pretty serious.
@@ -901,7 +901,7 @@ And thank you so very, very much for having Richard Preston on the program, Art.
 All right.
 
 [01:46:36] Richard Preston:  
-Sure, these are great questions. First of all, yes, I do know about the DARPA work, and indeed, I describe some of it in the Cobra event. The Bioterror Investigation Squad, the team, uses some of these new devices to detect biological weapon in human blood or in you know samples of material. And one of the sensors that I talk about is what I call the Boink Biosensor. It's a little handheld device that looks like a TV remote control that can detect up to 25 bio weapons in a sample of blood or fluid. And if it detects a bio weapon, it emits a pleasant chiming tone.
+Sure, these are great questions. First of all, yes, I do know about the DARPA work, and indeed, I describe some of it in The Cobra Event. The Bioterror Investigation Squad, the team, uses some of these new devices to detect biological weapon in human blood or in you know samples of material. And one of the sensors that I talk about is what I call the Boink Biosensor. It's a little handheld device that looks like a TV remote control that can detect up to 25 bio weapons in a sample of blood or fluid. And if it detects a bio weapon, it emits a pleasant chiming tone.
 
 [01:47:18] Art Bell:  
 A pleasant chiming tone.
@@ -943,7 +943,7 @@ Two quick questions for your guests. Number one, concerning chemical and biologi
 Both good questions. All right, the inspector is on the ground. Is that a worthy endeavor? And if they want to hide these things, are they going to be able to do it successfully?
 
 [01:50:27] Richard Preston:  
-Oh, you better believe it. Well, first of all, the only way to find a bioweapons plant is having inspectors on the ground. You can't see anything from the air. The National Security Agency found that out when they began photographing these bio warfare labs in Russia. And after later, when the American inspection teams went in there, this is all described in the Cobra event. They found that the intelligence analysts had put all the circles and arrows on the wrong places in the photographs, and that the really scary equipment, the really scary facilities, were not even identified by the photo analysts. So you need people on the ground. The problem is that a bio reactor, which grows virus, you can photograph the thing from the outside, but you don't know what's growing inside it. And what was the other question then?
+Oh, you better believe it. Well, first of all, the only way to find a bioweapons plant is having inspectors on the ground. You can't see anything from the air. The National Security Agency found that out when they began photographing these bio warfare labs in Russia. And after later, when the American inspection teams went in there, this is all described in The Cobra Event. They found that the intelligence analysts had put all the circles and arrows on the wrong places in the photographs, and that the really scary equipment, the really scary facilities, were not even identified by the photo analysts. So you need people on the ground. The problem is that a bio reactor, which grows virus, you can photograph the thing from the outside, but you don't know what's growing inside it. And what was the other question then?
 
 [01:51:13] Art Bell:  
 You know what I'm sorry I blew it myself, and it was a good one too. We'll get it, I'm sure. Okay. There are people, Richard, who have accused you of being part of the sort of dissemination of information that's got this whole ball rolling. I'm used to it. People have been calling me for years, and they ask me if I'm CIA, and I just I finally got fed up. I said, Yep, I'm CIA, CFR too, and whatever else you might imagine. So how do you handle those kinds of accusations?
@@ -967,7 +967,7 @@ I was told on a couple of occasions, you know, really, if you describe this buil
 So then you really know a lot more than you were able to write about.
 
 [01:52:40] Richard Preston:  
-Well, I'll tell you. I'll tell you this on air because I'm not afraid to say it anymore. In the Cobra event, one of the characters talks about his experiences as a weapons inspector in Russia, and he went to a place called Koltsovo, which is in Siberia and it's one of the major bio warfare labs. And specifically, my source who was telling me about this place said to me, you know, you can't give the name of the building where they have these huge explosion test chambers where they're testing weapons made of Ebola and smallpox. You can't give the exact name of the thing, and you can't tell exactly where it's located on the campus at Koltsovo. So I said, well, you know, what we all know. And then I gave the guy the real name of the building, and by the way, the real name of the building is Building Corpus Six A. Okay, and Corpus Six A is the Ebola, smallpox air test facility. And he said, you know, you don't want to say Corpus Six A. You want to say, you know, give it another name. So in the book, I called it Corpus Zero, which I thought was a nice poetic name, anyway. But the real name of the building, you know, we now know, is Corpus Six A.
+Well, I'll tell you. I'll tell you this on air because I'm not afraid to say it anymore. In The Cobra Event, one of the characters talks about his experiences as a weapons inspector in Russia, and he went to a place called Koltsovo, which is in Siberia and it's one of the major bio warfare labs. And specifically, my source who was telling me about this place said to me, you know, you can't give the name of the building where they have these huge explosion test chambers where they're testing weapons made of Ebola and smallpox. You can't give the exact name of the thing, and you can't tell exactly where it's located on the campus at Koltsovo. So I said, well, you know, what we all know. And then I gave the guy the real name of the building, and by the way, the real name of the building is Building Corpus Six A. Okay, and Corpus Six A is the Ebola, smallpox air test facility. And he said, you know, you don't want to say Corpus Six A. You want to say, you know, give it another name. So in the book, I called it Corpus Zero, which I thought was a nice poetic name, anyway. But the real name of the building, you know, we now know, is Corpus Six A.
 
 [01:53:48] Art Bell:  
 Well, if you know that,
@@ -1027,7 +1027,7 @@ Perhaps even from an eco terrorist group who doesn't believe that man is treatin
 Sort of a Twelve Monkeys scenario.
 
 [01:56:27] Richard Preston:  
-Yeah, let me just say that you should go ahead and read the Cobra event because that's what it's about.
+Yeah, let me just say that you should go ahead and read The Cobra Event because that's what it's about.
 
 [01:56:35] Caller 3 (Jerry):  
 Okay.
@@ -1039,7 +1039,7 @@ And yeah,
 I'm excited about both your books. I'm going to go down tomorrow and see if I can find them.
 
 [01:56:42] Richard Preston:  
-Specifically, the Cobra. I really don't want to talk too much about the plot. I don't want to give it away. But go read the Cobra event. Readers who have read the book are telling me that it's keeping them up for two nights in a row. The first night you read the book and you can't stop reading it, and then the second night you're awake thinking about what you read.
+Specifically, the Cobra. I really don't want to talk too much about the plot. I don't want to give it away. But go read The Cobra Event. Readers who have read the book are telling me that it's keeping them up for two nights in a row. The first night you read the book and you can't stop reading it, and then the second night you're awake thinking about what you read.
 
 [01:57:00] Caller 3 (Jerry):  
 And then my next question has to do with what I call the aftermath scenario. Okay. Civilizations rise and fall, and I don't think we're going to be an exception. Don't you think we have any responsibility towards future civilizations about somehow warning them of like the pyramid, for instance? What if the pyramid was actually a containment for something that was deadly to humankind? We've encased Chernobyl in a mass of concrete, and we have these hidden biological weapons rooms. To a thousand, two thousand years from now, we're so nosy. Do you think we should have some responsibility towards warning future generations of the dangers of these?
@@ -1102,13 +1102,13 @@ Richard, I have one more hour. Can you hold on?
 Ah, all right, we'll go for it. All right,
 
 [02:01:35] Art Bell:  
-All right, hang in there. We'll be right back. Richard Preston is my guest, the Hot Zone, and now he's got a brand new one, the Cobra event. We'll be right back. Stay right there.
+All right, hang in there. We'll be right back. Richard Preston is my guest, The Hot Zone, and now he's got a brand new one, The Cobra Event. We'll be right back. Stay right there.
 
 [02:03:26] Art Bell:  
 Here I am, and my guest is Richard Preston, and we have pressed him for one more hour. Hey, listen, if you'll go to my website right now, which is up instantly, you will find if you scroll down to Richard Preston's name a link that will take you directly over to a page showing you an explosive and terrifying news story from the best-selling author of The Hot Zone, Richard Preston, and you will see The Cobra Event. So if you want to know more, head up to my website. Here once again is Richard Preston. Richard, is your book now available generally nationwide?
 
 [02:04:26] Richard Preston:  
-Yes, the Cobra event is available in all bookstores.
+Yes, The Cobra Event is available in all bookstores.
 
 [02:04:30] Art Bell:  
 All bookstores. Wow. All right. The missing question from last hour was if the virus is so intelligent, why would it seek out and kill its own host?
@@ -1309,7 +1309,7 @@ Right, they have to have these agents anyway, even to do the defense. So, the li
 Oh my God! Which would do what to your brain?
 
 [02:20:55] Richard Preston:  
-Well, no one has been infected with this that I know of. Curiously enough, in the Cobra event, the girl that dies at the beginning, who is chewing her face off, what she indeed has is a recombinant virus made from smallpox and a brain virus.
+Well, no one has been infected with this that I know of. Curiously enough, in The Cobra Event, the girl that dies at the beginning, who is chewing her face off, what she indeed has is a recombinant virus made from smallpox and a brain virus.
 
 [02:21:15] Art Bell:  
 Well, don't give it all away. Geez,
@@ -1333,7 +1333,7 @@ Good morning, my guest is Richard Preston, and we're going into the stretch run.
 Yeah.
 
 [02:24:19] Art Bell:  
-You know, I've been signing books for zillions of books for people, and I rarely ask, but I would give my some sort of write appendage to have an autographed copy of the Cobra Event.
+You know, I've been signing books for zillions of books for people, and I rarely ask, but I would give my some sort of write appendage to have an autographed copy of The Cobra Event.
 
 [02:24:33] Richard Preston:  
 You've got one, Art. Really? Tell you what you can do is you can send me email. Anybody can send me email.
@@ -1378,7 +1378,7 @@ Hi. I'm calling from Grande Prairie, Alberta, Canada.
 All right.
 
 [02:26:10] Caller 8:  
-And I'm catching your program on Skip, and it was rather interesting. I read the Hot Zone. I've got a question for Richard if you'd like to just discuss it a bit.
+And I'm catching your program on Skip, and it was rather interesting. I read The Hot Zone. I've got a question for Richard if you'd like to just discuss it a bit.
 
 [02:26:18] Art Bell:  
 Go ahead.
@@ -1525,7 +1525,7 @@ Well, I take something of a fatalistic idea about this. That you know, it's sort
 Well, that that was where my question was going. If there was an outbreak somewhere, and the government threw up a cordon, which they no doubt would, around the outbreak area of whatever it was, in your honest opinion, would they tell us?
 
 [02:34:02] Richard Preston:  
-Well, from real life experience, especially from reporting on the events that occurred with The Hot Zone, and also my sources in the FBI and The Cobra Event are telling me that in a low grade kind of invisible bioterror event, if there was a release of a military virus into a human population or something like anthrax, the initial knee jerk reaction would be to say, "Holy moly, we better not tell anybody about this because it's just going to start a panic and more people are going to die." So there would be, and this is the basic scenario of the Cobra event that the secret bioterror unit, which really exists at Quantico, would be brought in, and these people would go to work with their forensic tools and their little machines and everything, studying the cases, kind of like it's a little bit like The X-Files, I guess, to try to figure out quickly what the source of this outbreak is, to try to stop it quietly before the entire public finds out and has a massive freakout.
+Well, from real life experience, especially from reporting on the events that occurred with The Hot Zone, and also my sources in the FBI and The Cobra Event are telling me that in a low grade kind of invisible bioterror event, if there was a release of a military virus into a human population or something like anthrax, the initial knee jerk reaction would be to say, "Holy moly, we better not tell anybody about this because it's just going to start a panic and more people are going to die." So there would be, and this is the basic scenario of The Cobra Event that the secret bioterror unit, which really exists at Quantico, would be brought in, and these people would go to work with their forensic tools and their little machines and everything, studying the cases, kind of like it's a little bit like The X-Files, I guess, to try to figure out quickly what the source of this outbreak is, to try to stop it quietly before the entire public finds out and has a massive freakout.
 
 [02:35:02] Art Bell:  
 Exactly. First-time caller line, you're on the air with Richard Preston. Where are you, please?

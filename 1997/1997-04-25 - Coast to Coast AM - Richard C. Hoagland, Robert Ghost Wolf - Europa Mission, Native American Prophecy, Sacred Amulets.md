@@ -2306,7 +2306,7 @@ Yeah. Well, I know exactly. We all know exactly what you mean, and it's a reason
 We have to start internalizing what we're realizing on the outside. We have to stop running away from what we're realizing on the outside, and realize that what we're realizing from the external world is is telling us what we have to do to change the internal world. You can't expect an effect to happen to the outside world until you change what's going on inside of you. The minute that you do that, we can rectify things in a rapid hurry. I'm working right now with a group of people who are working with frequencies, with understanding what we've been talking about, and are working together with people who are working with technology, where we're taking certain frequencies and blending them together and learning how to internalize them, and how to sing, chant, and omes, and work with the technology where basically we can reverse the entire situation environmentally on the planet within a matter of weeks.
 
 [04:22:41] Art Bell:  
-Yeah, you know, it really does make sense that what is moving very quickly and chronicled in the book I wrote, the quickening, could, if things were right, move as quickly in the other direction.
+Yeah, you know, it really does make sense that what is moving very quickly and chronicled in the book I wrote, The Quickening, could, if things were right, move as quickly in the other direction.
 
 [04:22:54] Robert Ghost Wolf:  
 Absolutely,

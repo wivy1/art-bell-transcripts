@@ -1812,7 +1812,7 @@ You're welcome to sure.
 The number to register for "Danger Close," which is the title of my presentation on November 8th, is 1-866-607-8439.
 
 [02:13:30] Art Bell:  
-Danger close. That's a good title. I just wish we knew how close, Ed.
+Danger Close. That's a good title. I just wish we knew how close, Ed.
 
 [02:13:36] Edward A. Dames:  
 Well, we will. It just takes more work, or we'll be overcome by events one way or another.
