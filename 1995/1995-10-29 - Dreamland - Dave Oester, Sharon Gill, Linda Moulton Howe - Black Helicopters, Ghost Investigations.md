@@ -403,7 +403,7 @@ Uh-huh.
 They were able to trap entities. Now, if you're able to measure a magnetic anomaly, you're proving obviously something is really going on. Something is really happening. It's a good backup to the photographic evidence. But might it be possible to, in effect, someday? Do you think actually trap an entity?
 
 [00:28:22] Dave Oester:  
-I don't think so at this point, and that's because these entities that I can find, because the monitor will jump up to three, four point zero, five point zero, from a background like 0.1, 0.2, and it's there for a while, and all of a sudden it just vanishes. It's gone. They, they
+I don't think so at this point, and that's because these entities that I can find, because the monitor will jump up to 3, 4.0, 5.0, from a background like 0.1, 0.2, and it's there for a while, and all of a sudden it just vanishes. It's gone. They, they
 
 [00:28:45] Sharon Gill:  
 Move very quickly.

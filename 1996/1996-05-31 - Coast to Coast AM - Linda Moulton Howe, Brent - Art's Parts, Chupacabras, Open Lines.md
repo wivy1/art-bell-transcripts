@@ -182,7 +182,7 @@ Okay, that's better than the way I'm hearing it. One and a half times, what it o
 All right. Well, that's crazy. Yeah.
 
 [00:16:51] Linda Moulton Howe:  
-Yeah. What could account for such a huge density difference? And from scientist's point of view, I've been talking with a lot of people, including one of Alcoa Aluminum's most respected and retired aluminum specialists. He started working with Alcoa Aluminum in 1954 and retired recently. And he said, if you had an unusual amount of something or other that causes this huge density increase from two point seven to four point four grams per cubic centimeter, which that in itself astonished him, he said it could well be that you'd get a very distorted crystallographic structure that could give you a clue as to what's going on. And so he is suggesting something that the scientists and I have talked about that we need to do, which is if we can look at the crystal structure and see how the atoms relate to each other in the crystals of aluminum.
+Yeah. What could account for such a huge density difference? And from scientist's point of view, I've been talking with a lot of people, including one of Alcoa Aluminum's most respected and retired aluminum specialists. He started working with Alcoa Aluminum in 1954 and retired recently. And he said, if you had an unusual amount of something or other that causes this huge density increase from 2.7 to 4.4 grams per cubic centimeter, which that in itself astonished him, he said it could well be that you'd get a very distorted crystallographic structure that could give you a clue as to what's going on. And so he is suggesting something that the scientists and I have talked about that we need to do, which is if we can look at the crystal structure and see how the atoms relate to each other in the crystals of aluminum.
 
 [00:17:49] Art Bell:  
 Well, we're jumping ahead here.
@@ -666,7 +666,7 @@ That has to be manufactured.
 Right. Right.
 
 [01:14:01] Linda Moulton Howe:  
-So that right there, anything that is coming up to what is known as eleven hundred aluminum or four nines aluminum, separates it away from anything that would be found naturally on the earth. And when you get into that category, whether it was a Zeta Reticuli or a Epsilon Eridani or a system in another galaxy, and they produced ninety nine point nine nine nine aluminum, it's going to be the same element, whether it's on the Earth in this solar system or any other planetary system.
+So that right there, anything that is coming up to what is known as 1100 aluminum or four nines aluminum, separates it away from anything that would be found naturally on the earth. And when you get into that category, whether it was a Zeta Reticuli or a Epsilon Eridani or a system in another galaxy, and they produced 99.999 aluminum, it's going to be the same element, whether it's on the Earth in this solar system or any other planetary system.
 
 [01:14:37] Art Bell:  
 But what might be different is exactly what we have found different. That is the density.

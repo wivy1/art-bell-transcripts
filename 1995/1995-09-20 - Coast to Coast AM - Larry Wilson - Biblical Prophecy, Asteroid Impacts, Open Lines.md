@@ -410,7 +410,7 @@ All right, let's come back to Earth for a second. We're probably in the middle o
 Yeah.
 
 [00:34:35] Art Bell:  
-We are in a time of a lot of earthquake movement. Latest North LA yesterday, Central California, really shaken. Five point eight, seven point some or not some seven point. I can't recall what it was down in Mexico.
+We are in a time of a lot of earthquake movement. Latest North LA yesterday, Central California, really shaken. 5.8, seven point some or not some seven point. I can't recall what it was down in Mexico.
 
 [00:34:50] Larry Wilson:  
 Yeah.
@@ -425,10 +425,10 @@ Did you see the one in New Zealand Monday?
 What was that?
 
 [00:35:01] Larry Wilson:  
-It was six point seven. I think
+It was 6.7. I think
 
 [00:35:04] Art Bell:  
-Six point seven. All right. Well, that just adds to the list. And is this is the weather change in your view, and the earth movement we're experiencing now, some sort of message as well?
+6.7. All right. Well, that just adds to the list. And is this is the weather change in your view, and the earth movement we're experiencing now, some sort of message as well?
 
 [00:35:19] Larry Wilson:  
 Absolutely, absolutely. The Earth is waxing old, if you will. It bears a very incredible burden. The even the volcanic activity. I was surprised recently to learn that there is a volcano right out of Mexico City, and also Mount Vesuvius, I believe, in Italy, and a number of others that have seismologists extremely worried because of the building pressures. Seem to indicate that a major, like Mount Pinatubo in the Philippines, a major eruption is forthcoming.
