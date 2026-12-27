@@ -617,7 +617,7 @@ How long were you in jail? Five years. Five years. Five years.
 Yeah, the government never alleged that I intended to profit, that I intentionally tried to cause harm by crashing computer systems or erasing data. Right. Right. Right. My and that's not to say that what I did do was you know okay, but I was treated as you know. There's been a lot of other malicious type hacking.
 
 [01:01:20] Art Bell:  
-Yeah, but they claimed you did $80 million in damage. Well, 80 million dollars.
+Yeah, but they claimed you did $80 million in damage. Well, $80 million.
 
 [01:01:25] Kevin Mitnick:  
 No, it was $300 million.

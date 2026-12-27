@@ -1985,10 +1985,10 @@ Right now, if the price gets high enough, those wells will open up. But that doe
 All right, hold it right there.
 
 [02:31:19] Matt Savinar:  
-Excuse me, 50 cents per barrel.
+Excuse me, 50¢ per barrel.
 
 [02:31:20] Art Bell:  
-50 cents per barrel. All right, hold it right there, Matt. Everything comes to an end, doesn't it?
+50¢ per barrel. All right, hold it right there, Matt. Everything comes to an end, doesn't it?
 
 [02:33:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

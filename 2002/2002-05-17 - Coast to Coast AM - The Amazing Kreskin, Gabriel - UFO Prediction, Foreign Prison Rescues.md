@@ -2945,7 +2945,7 @@ Not enough.
 Well, let me be clear about that. There are plenty of people in the world that will kill you with a moment's notice. Plenty.
 
 [02:39:24] Art Bell:  
-But people are killed. You know, in our cities, they're killed for you know twenty bucks, forty bucks. Nothing. I mean,
+But people are killed. You know, in our cities, they're killed for you know 20 bucks, 40 bucks. Nothing. I mean,
 
 [02:39:34] Gabriel:  
 Hopefully, maybe I can get the word out that the people cannot be. Oh, I guess you shouldn't be a victim. I grew up with it ingrained in my head that the victim status is something that is just not shouldn't be tolerated. And maybe if some people out there they don't have to become what I am, but maybe if they get a hint or a clue, who knows?

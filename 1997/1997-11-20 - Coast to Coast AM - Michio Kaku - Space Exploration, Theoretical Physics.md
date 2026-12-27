@@ -596,7 +596,7 @@ It's an exponential fashion. If you have what is called Moore's law, Moore's law
 I know.
 
 [01:04:47] Michio Kaku:  
-If a car obeyed Moore's law, which it doesn't, but if a car obeyed Moore's law, cars today would cost 10 cents, and you would park the car and leave it. You wouldn't even bother to put 25 cents in the meter because the car only cost 10 cents. That's the power of Moore's law, which does hold in the computer business. When you open up a greeting card and the greeting card says "Happy birthday to you" and you throw it away, that greeting card has a chip in it with more computer power than all the Pentagon computers of 1945.
+If a car obeyed Moore's law, which it doesn't, but if a car obeyed Moore's law, cars today would cost 10¢, and you would park the car and leave it. You wouldn't even bother to put 25¢ in the meter because the car only cost 10¢. That's the power of Moore's law, which does hold in the computer business. When you open up a greeting card and the greeting card says "Happy birthday to you" and you throw it away, that greeting card has a chip in it with more computer power than all the Pentagon computers of 1945.
 
 [01:05:18] Art Bell:  
 Or put another way, if you buy a $2,500 high-end computer desktop today, it's worth about $1,000 inside of three or six months.

@@ -1287,13 +1287,13 @@ It is. It was. It was funded by DARPA, which is the Defense Advanced Research Pr
 Right.
 
 [02:09:39] Richard C. Hoagland:  
-And it costs. It's going to cost thousands of dollars per ounce because of the huge demand and the huge fear factor, which has been built up in the last several weeks, this stuff that Dr. Baker has produced is could be available for 70 cents per pound, and it doesn't have any side effect
+And it costs. It's going to cost thousands of dollars per ounce because of the huge demand and the huge fear factor, which has been built up in the last several weeks, this stuff that Dr. Baker has produced is could be available for 70¢ per pound, and it doesn't have any side effect
 
 [02:09:58] Art Bell:  
 Per pound?
 
 [02:10:00] Richard C. Hoagland:  
-70 cents per pound. Which of course is one reason why no one's beating a path to Dr. Baker's door because they're not going to make a fortune on it. You know, there's already profiteering and greed in this war on terrorism. So here's what we've done: I had my friend send this material directly to Tommy Thompson a couple days ago.
+70¢ per pound. Which of course is one reason why no one's beating a path to Dr. Baker's door because they're not going to make a fortune on it. You know, there's already profiteering and greed in this war on terrorism. So here's what we've done: I had my friend send this material directly to Tommy Thompson a couple days ago.
 
 [02:10:19] Art Bell:  
 Right.

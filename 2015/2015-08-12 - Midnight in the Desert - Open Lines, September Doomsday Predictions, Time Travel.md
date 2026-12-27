@@ -763,7 +763,7 @@ Yes, a lot better than dollars.
 Yeah, how's the Australian dollar doing?
 
 [00:44:31] Caller 7 (Jay):  
-Not good against the American dollar. I think we're buying 60 cents to the dollar. I think.
+Not good against the American dollar. I think we're buying 60¢ to the dollar. I think.
 
 [00:44:37] Art Bell:  
 Yeah, you know, it's the world right now, sir. Everybody is so scared that everybody is rushing to the dollar for safety.

@@ -1277,10 +1277,10 @@ I need that aspect of survival that isn't really considered part of the food, wa
 Now, how much is the book?
 
 [01:33:37] Ted Wright:  
-The book is $14.95. I ship it out by priority mail, three bucks. So it's $18.95.
+The book is $14.95. I ship it out by priority mail, 3 bucks. So it's $18.95.
 
 [01:33:47] Art Bell:  
-The three bucks would be $17.95.
+The 3 bucks would be $17.95.
 
 [01:33:49] Ted Wright:  
 $17.95.

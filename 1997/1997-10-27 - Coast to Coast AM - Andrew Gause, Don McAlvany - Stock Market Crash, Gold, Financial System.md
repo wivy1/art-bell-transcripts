@@ -449,7 +449,7 @@ You're the number one guy in the universe, but I do this cautiously. Last time I
 A free newsletter?
 
 [00:52:21] Andrew Gause:  
-Yeah, if you can believe that. I'll spend 32 cents on just anyone.
+Yeah, if you can believe that. I'll spend 32¢ on just anyone.
 
 [00:52:25] Art Bell:  
 You're going to be really busy,

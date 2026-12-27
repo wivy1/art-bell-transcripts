@@ -869,7 +869,7 @@ And they have had several, or at least two, I think, successful launches. It's a
 Right.
 
 [01:25:50] Robert Bigelow:  
-And the Russian Zenit rocket is a reliable vehicle, and the launch cost per pound on that are in- apparently are in the neighborhood of 2,000 dollars a pound.
+And the Russian Zenit rocket is a reliable vehicle, and the launch cost per pound on that are in- apparently are in the neighborhood of $2,000 a pound.
 
 [01:26:01] Art Bell:  
 Oh my! So $2,000 for Zenit, $10,000 for the shuttle.

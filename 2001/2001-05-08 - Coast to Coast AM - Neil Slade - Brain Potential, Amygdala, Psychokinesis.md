@@ -1454,7 +1454,7 @@ Did you say $14.94?
 Yes, $14.94.
 
 [02:10:20] Art Bell:  
-Nobody charges $14.94. It's 95 cents.
+Nobody charges $14.94. It's 95¢.
 
 [02:10:24] Neil Slade:  
 Well, we do, and that includes

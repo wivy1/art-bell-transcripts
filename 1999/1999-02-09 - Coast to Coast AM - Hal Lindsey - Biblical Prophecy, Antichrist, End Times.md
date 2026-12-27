@@ -1301,13 +1301,13 @@ It's my understanding that, and I'm no, my field is not economics.
 Nor mine,
 
 [01:33:01] Hal Lindsey:  
-Cliff Ford feels that. But we, in our studies, we saw that generally speaking, when a bank takes a deposit of $100, there's immediately an electronic message sent to the central banks, which then wires back the authority for them to loan $500 because for every one hundred dollar on deposit, they can loan five hundred.
+Cliff Ford feels that. But we, in our studies, we saw that generally speaking, when a bank takes a deposit of $100, there's immediately an electronic message sent to the central banks, which then wires back the authority for them to loan $500 because for every $100 on deposit, they can loan 500.
 
 [01:33:29] Art Bell:  
 Right.
 
 [01:33:29] Hal Lindsey:  
-Now, that means 20 cents on the dollar is there. So if people start running on the banks and withdrawing their money, if there's not a thing that happens on January 1st, we're going to have problems because that in itself will break the banks.
+Now, that means 20¢ on the dollar is there. So if people start running on the banks and withdrawing their money, if there's not a thing that happens on January 1st, we're going to have problems because that in itself will break the banks.
 
 [01:33:46] Art Bell:  
 Yeah, exactly. Exactly. So then prophecy may unfold. It may be self-fulfilling, or it may seem to be self-fulfilling, but it may nevertheless unfold by our own hand.

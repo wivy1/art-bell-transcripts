@@ -706,7 +706,7 @@ No, we're not going to move on because that is a key part of the model.
 Okay.
 
 [01:02:26] Richard C. Hoagland:  
-You are basically asking the American people to believe, if I understand you correctly, that there is this vast conspiracy, the twenty billion dollars and 400,000 employees conspired to basically sucker the American people into believing we didn't go to the moon, but we spent the money.
+You are basically asking the American people to believe, if I understand you correctly, that there is this vast conspiracy, the $20 billion and 400,000 employees conspired to basically sucker the American people into believing we didn't go to the moon, but we spent the money.
 
 [01:02:43] James Collier:  
 I'm not asking the American people to believe anything. I want to move on a little bit.

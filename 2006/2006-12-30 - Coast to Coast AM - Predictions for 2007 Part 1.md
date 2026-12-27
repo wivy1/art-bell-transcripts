@@ -966,7 +966,7 @@ Yeah, hey, Art. How are you?
 Okay.
 
 [01:23:31] Caller 24 (Drew):  
-Well, this is Drew, and I believe that swampland in Florida is going to skyrocket in price because oil is going to rise. And I'm an insider in oil, being an evil Republican in Texas. I sell oil and gas, and oil is going to go to 160 dollars a barrel. And the wind energy harnessed from hurricanes rushing through Florida is going to cause the price of swampland in Florida to skyrocket.
+Well, this is Drew, and I believe that swampland in Florida is going to skyrocket in price because oil is going to rise. And I'm an insider in oil, being an evil Republican in Texas. I sell oil and gas, and oil is going to go to $160 a barrel. And the wind energy harnessed from hurricanes rushing through Florida is going to cause the price of swampland in Florida to skyrocket.
 
 [01:24:04] Art Bell:  
 Are you sure that you don't own swampland in Florida and you're trying to drive the price up?

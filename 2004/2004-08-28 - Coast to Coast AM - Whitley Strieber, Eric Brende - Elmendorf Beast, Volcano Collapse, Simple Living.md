@@ -1883,7 +1883,7 @@ Well, what about St. Louis, though?
 Well, if you can do it in Manhattan, you can do it in St. Louis because the traffic is, you know, 20 times more heavy in Manhattan than St. Louis. There's really downtown St. Louis is not that heavily trafficked. It's not that busy of a downtown center. A lot of the business has shifted over to Clayton, which is a near suburb.
 
 [02:38:28] Art Bell:  
-All right, look, I don't want to let this pass. If you'd like a copy of the book, it's $24.95. If you're poor, he'll actually send it to you for that price. If you can afford it, and I assume most of you can, it's $27.95. That's three bucks for shipping and handling. You'd write a check to Eric Brende. He's my guest right now. E R I C. You're going to send this to his home. Last name Brende. B R E N D E.
+All right, look, I don't want to let this pass. If you'd like a copy of the book, it's $24.95. If you're poor, he'll actually send it to you for that price. If you can afford it, and I assume most of you can, it's $27.95. That's 3 bucks for shipping and handling. You'd write a check to Eric Brende. He's my guest right now. E R I C. You're going to send this to his home. Last name Brende. B R E N D E.
 
 [02:38:56] Eric Brende:  
 And I'll autograph it.

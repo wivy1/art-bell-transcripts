@@ -2381,10 +2381,10 @@ Much.
 So this is not an unreasonable down the road possible idea, but once again, we Americans love to really think far into the future. Yeah, when we get to about, I tend to like to think really near future.
 
 [02:43:20] Art Bell:  
-When we get to about 50 cents a pound, maybe.
+When we get to about 50¢ a pound, maybe.
 
 [02:43:23] Robert Zimmerman:  
-Yes, we got to bring it down to about 50 cents. I think that's about right.
+Yes, we got to bring it down to about 50¢. I think that's about right.
 
 [02:43:26] Art Bell:  
 Yeah, I would love it.

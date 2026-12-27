@@ -1767,7 +1767,7 @@ The book, the book deal.
 The book,
 
 [02:58:41] Art Bell:  
-the three hundred thousand dollars. The book, three hundred thousand dollars book deal is what I've heard. I don't know if that's true or not, but
+the $300,000. The book, $300,000 book deal is what I've heard. I don't know if that's true or not, but
 
 [02:58:47] Caller 11 (Carl):  
 Well, I still can't believe Monica hasn't taken the five mil yet.
