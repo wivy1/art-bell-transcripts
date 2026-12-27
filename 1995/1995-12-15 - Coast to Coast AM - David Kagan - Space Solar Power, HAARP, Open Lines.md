@@ -554,19 +554,19 @@ Of course, our U.S. Defense Department has seriously considered the weapons pote
 How could they not?
 
 [00:46:10] David Kagan:  
-Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, 3 miles wide, 6 miles long. Let's take a look at what this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square
+Of course, it's the most obvious aspect of the entire system after energy generation. Now, let's recall what we've got. Ultimately, we will be building an enormous powerhouse satellite, 3 miles wide, 6 miles long. Let's take a look at what this structure in space can do to terrestrial population centers on Earth. Now, we know that the ground level, the microwave power intensity will be twenty-three kilowatts per square meter, twenty-three thousand watts per square meter.
 
 [00:46:51] Art Bell:  
-Meter. Per square meter, holy mackerel. We
+Per square meter, holy mackerel.
 
 [00:46:53] David Kagan:  
-Know it's enough to bring one acre foot of water to a boil in seconds. Now, of course,
+We know it's enough to bring one acre foot of water to a boil in seconds. Now, of course,
 
 [00:47:00] Art Bell:  
 Human beings are mostly water, right?
 
 [00:47:02] David Kagan:  
-Yes, exactly. We are 97% water, and this microwave intensity is capable of inducing fatal heating of human tissue within moments, leading, of course, to Now, this most horrifying aspect of the project, of course, has been described in U.S. Defense Department documents. The first symptom that a microwave victim will experience under this intensity is a bizarre clicking in the head. This is caused by rapid expansion of brain tissues. The water is being evaporated out at a fantastically rapid rate.
+Yes, exactly. We are 97% water, and this microwave intensity is capable of inducing fatal heating of human tissue within moments, leading, of course, to death. Now, this most horrifying aspect of the project, of course, has been described in U.S. Defense Department documents. The first symptom that a microwave victim will experience under this intensity is a bizarre clicking in the head. This is caused by rapid expansion of brain tissues. The water is being evaporated out at a fantastically rapid rate.
 
 [00:47:49] Art Bell:  
 You're cooking.
@@ -839,10 +839,10 @@ To cool winter weather. So these are the reasons why it's far more productive, a
 Okay,
 
 [01:08:15] David Kagan:  
-And there is no comparison between ground-based. Would
+And there is no comparison between ground-based-
 
 [01:08:19] Art Bell:  
-We see anything if if if you were near this beam or observing it? Would you actually see anything, or would it be to the eye invisible?
+Would we see anything if if if you were near this beam or observing it? Would you actually see anything, or would it be to the eye invisible?
 
 [01:08:27] David Kagan:  
 I'm glad you asked that question, Mr. Bell, because as I mentioned earlier in the show, the solar power satellite microwave beam is basically just radar only. It's souped up Far more intense than normal radar. Now, I've had the exceptional experience of being at Luke Air Force Base, which is located just about 20 miles from here in Tucson, Arizona, and Luke maintains an array of ground-based radar units. Of course, this is a major Air Force base.
@@ -1469,16 +1469,22 @@ Which is essentially what this satellite would do as well, wouldn't it?
 That's correct. The intensities involved would cause the atmospheric gases to be ionized. That is, it would strip away electrons from the atoms themselves composing our atmosphere, causing them to become charged and turn them into a hot gas, which is the classic definition of a plasma.
 
 [01:53:01] Art Bell:  
-Now, see, this is our Earth too. Now, earlier in the program, you said one of the least effects would be it would ruin AM broadcasting at night. yes, it would destroy, no doubt, most of the short wave spectrum.
+Now, see, this is our Earth too. Now, earlier in the program, you said one of the least effects would be it would ruin AM broadcasting at night.
+
+[01:53:12] David Kagan:  
+Yes.
+
+[01:53:12] Art Bell:  
+It would destroy, no doubt, most of the short wave spectrum.
 
 [01:53:15] David Kagan:  
 Yes, and interfere also with television broadcasts.
 
 [01:53:19] Art Bell:  
-Oh, with television
+Oh, with television too?
 
 [01:53:21] David Kagan:  
-Too. Yes, yes, right there in the electromagnetic spectrum, and they would all be severely impacted.
+Yes, yes, they're right there in the electromagnetic spectrum, and they would all be severely impacted. Yes.
 
 [01:53:27] Art Bell:  
 Well, then they'd have a revolution on their hands. Take away television, that'd be the end.
@@ -1502,16 +1508,22 @@ Yes.
 Without having to go to space and fire something this direction, instead fire it from Earth into the ionosphere, having roughly the same effect on the ionosphere, and from that they would then say, "Well, yeah, we go ahead, or we don't go ahead with the reverse process."
 
 [01:54:54] David Kagan:  
-That's correct. The as I mentioned earlier, I strongly believe that HAARP is based on the Aristapel Radio Telescope Observatory test that were conducted in 1983 at Aristapel, Puerto Rico.
+That's correct. The as I mentioned earlier, I strongly believe that HAARP is based on the Arecibo Radio Telescope Observatory test that were conducted in 1983 at Arecibo, Puerto Rico.
 
 [01:55:07] Art Bell:  
 And when they did that, when they turned on the power there, what happened?
 
 [01:55:11] David Kagan:  
-The ionosphere was heated up to a great extent. It did not plasmafy. It did not turn into hot ionized gas. The power levels were a little too low for that. However, they did determine that it did impact terrestrial communications. testing. It can be done. HAARP is probably a another version of that aerostable test, only more magnified, more
+The ionosphere was heated up to a great extent. It did not plasmafy. It did not turn into hot ionized gas. The power levels were a little too low for that. However, they did determine that it did impact-
+
+[01:55:26] Art Bell:  
+That it could be done.
+
+[01:55:26] David Kagan:  
+Terrestrial communications. Yes, and it can be done. HAARP is probably a another version of that Arecibo test, only more magnified, more powerful.
 
 [01:55:36] Art Bell:  
-Powerful. Do you happen to know what the specific effect on the radio spectrum was?
+Do you happen to know what the specific effect on the radio spectrum was?
 
 [01:55:43] David Kagan:  
 As far as I know, it caused a great damping of the signals, loss of signal.
@@ -1624,8 +1636,17 @@ Could be.
 [01:58:38] David Kagan:  
 It is conducting these bursts. It's conducting the electrical charges that are formed when the cosmic ray bursts hit the atmosphere, and or it is actually inducing ball lightning phenomena.
 
-[01:58:54] Art Bell:  
-Thank you, sir. All right, thank you. My pleasure. First-time caller line, you're on the air with David Kagan. Hi.
+[01:58:54] Caller 7:  
+Thank you, sir.
+
+[01:58:56] Art Bell:  
+All right, thank you.
+
+[01:58:56] David Kagan:  
+My pleasure.
+
+[01:58:57] Art Bell:  
+First-time caller line, you're on the air with David Kagan. Hi.
 
 [01:59:00] Caller 8 (Joe):  
 Good morning, Art.
@@ -2285,13 +2306,19 @@ Well, I don't think that's really their mission. It may be the effect they'll ha
 certainly is, and I squeezed the truth from my board op down at KABC. Shannen Doherty wasn't there. He said, "Well, maybe she was, and maybe she wasn't," but I could tell he really meant she wasn't. That would have killed me. That would have ruined my weekend. So I'm glad she wasn't. You know, I'd love to interview her. That's why we're on radio here instead of television. That way. Couldn't see me drool. She actually is a conservative, you know, Shannen Doherty, rather conservative. She has a. I better not say that. Anyway, she'd be fun to interview. Somebody, tell Shannen Doherty I want to interview her. She. She's nearly at the top of my interview want list. Or is that just my want list? “Please tell me, Art, where I can download a copy of the ear on the mouse picture.” Well, I've got the ear on the mouse picture, but. I don't have permission to upload it, so it is in my private file. I have a private file of photographs that are one way or the other copyrighted that I cannot upload, so I don't do it. And then check this. He finishes the fax. It's Mark from Kennewick, Washington, by saying, "Also, can you tell me if you ever served in Congress? Friend of mine said you said on your show once you did." No, I didn't. See now, where do these things come from? I never served in Congress. Never wanted to serve in Congress. Wouldn't serve in Congress. Don't want to be a politician. Have no desires whatsoever. I mean, not even a little bit of a desire. Nothing. I like doing exactly what I'm doing. I shall not fall victim to the Peter Principle. So many have. Eventually, it says you will be elevated to a position for which you are not qualified, and only you can prevent the Peter Principle from occurring to you. East of the Rockies, you're on the air. Hello.
 
 [02:45:20] Caller 17:  
-Yeah, this is
+Yeah, this is Houston.
 
 [02:45:21] Art Bell:  
-Houston. Houston, hello.
+Houston, hello.
 
 [02:45:23] Caller 17:  
-Yeah. I have a couple of questions.
+Yeah.
+
+[02:45:23] Art Bell:  
+Yes.
+
+[02:45:23] Caller 17:  
+I have a couple of questions.
 
 [02:45:24] Art Bell:  
 Okay.
@@ -2303,10 +2330,28 @@ If these Earth changes occur,
 Yes.
 
 [02:45:27] Caller 17:  
-Would we still be calling on the east of the Rockies if we'd be on the west?
+Would we still be calling on the east of the Rockies if we'd be on the west? I haven't seen the map.
 
-[02:45:32] Art Bell:  
-I haven't seen the map. That's an awfully good question. I just like to know. I don't know. It's troublesome, huh? Yeah. I guess I'd have to shift my phone lines around. Maybe California would be off floating toward Hawaii somewhere, so we'd have to have a special line for that. Maybe an undersea line. I don't know, sir. We'll just have to wait and see how it all shakes out.
+[02:45:33] Art Bell:  
+That's an awfully good question.
+
+[02:45:37] Caller 17:  
+I just like to know.
+
+[02:45:38] Art Bell:  
+I don't know. It's troublesome, huh?
+
+[02:45:41] Caller 17:  
+Yeah.
+
+[02:45:41] Art Bell:  
+I guess I'd have to shift my phone lines around. Maybe California would be off floating toward Hawaii somewhere, so we'd have to have a special line for that. Maybe an undersea line. I don't know, sir. We'll just have to wait and see how it-
+
+[02:45:58] Caller 17:  
+Well-
+
+[02:45:59] Art Bell:  
+How it all shakes out.
 
 [02:46:00] Caller 17:  
 Well, we're off the air here. Got local news.
