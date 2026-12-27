@@ -37,25 +37,43 @@ Oh yes. The experimentation being done that may well, if things go wrong, simply
 No. President Clinton has responded to me with two assassins that he sent.
 
 [00:20:07] Art Bell:  
-Oh. All baloney. They were distributing. All baloney. Now I know who you are. Yeah, you're the guy who thinks the sun is going to go supernova, which would fry the world, as described, and there's no question about that. So I guess we need not get into that technical part. Do you want to hear my
+Oh. Oh, baloney.
+
+[00:20:09] Caller 1 (Dan):  
+They were distributing-
+
+[00:20:10] Art Bell:  
+Oh, baloney. Now I know who you are. Yeah, you're the guy who thinks the sun is going to go supernova, which would fry the world, as described, and there's no question about that. So I guess we need not get into that technical part of your story.
 
 [00:20:28] Caller 1 (Dan):  
-Story about the two assassins?
+Do you want to hear my story about the two assassins?
 
 [00:20:31] Art Bell:  
-Well, you know what? I don't believe it. Make say something to make me believe that President Clinton sent two people to have you killed. I don't believe it.
+Well, you know what? I don't believe it. Make me-
+
+[00:20:34] Caller 1 (Dan):  
+Well-
+
+[00:20:34] Art Bell:  
+Make- Say something to make me believe that President Clinton sent two people to have you killed. I don't believe it.
 
 [00:20:41] Caller 1 (Dan):  
-They were distributing religious literature, and the literature was a biological weapon that causes cancer.
+They were distributing religious literature. On the literature was a biological weapon
+
+[00:20:47] Art Bell:  
+Yeah?
+
+[00:20:47] Caller 1 (Dan):  
+That causes cancer.
 
 [00:20:48] Art Bell:  
 How do you know?
 
 [00:20:50] Caller 1 (Dan):  
-Because I got cancer.
+Because I got cancer. Very aggressive.
 
 [00:20:52] Art Bell:  
-Very aggressive. Now wait a minute. Now you didn't tell me about this. What? You called a week ago at least. You didn't tell me this a week ago.
+Well, now wait a minute. Now you didn't tell me about this. What? You called a week ago at least. You didn't tell me this a week ago.
 
 [00:21:01] Caller 1 (Dan):  
 I didn't know it all.
@@ -67,16 +85,28 @@ Oh, so they sent you religious literature?
 No, they handed it to me.
 
 [00:21:09] Art Bell:  
-Yeah, two guys
+Yeah, two guys-
 
 [00:21:10] Caller 1 (Dan):  
-In my pamphlet.
+In my front door.
 
 [00:21:11] Art Bell:  
-Two guys, right? Two guys.
+Two guys, two guys, right?
+
+[00:21:12] Caller 1 (Dan):  
+Two guys.
+
+[00:21:13] Art Bell:  
+Yeah.
 
 [00:21:13] Caller 1 (Dan):  
-Yeah. Rhinbackers in identical government suits.
+Linebackers in identical
+
+[00:21:14] Art Bell:  
+Lineback- Yeah.
+
+[00:21:15] Caller 1 (Dan):  
+Government suits.
 
 [00:21:15] Art Bell:  
 That's right. With little probably microphones and earphones, right?
@@ -91,10 +121,22 @@ And they gave you religious literature, and in one week you caught cancer.
 No, this has been going on five weeks.
 
 [00:21:31] Art Bell:  
-Five weeks. In five weeks,
+Five weeks. In five weeks you got cancer?
 
 [00:21:33] Caller 1 (Dan):  
-I did not know it until just recently. Well, anyhow, I had religious literature, and I want to file charges against President Clinton.
+And I did not know it until just recently.
+
+[00:21:36] Art Bell:  
+Hmm. Well-
+
+[00:21:40] Caller 1 (Dan):  
+Anyhow, I had religious literature,
+
+[00:21:42] Art Bell:  
+Yeah.
+
+[00:21:42] Caller 1 (Dan):  
+And I want to file charges against President Clinton.
 
 [00:21:44] Art Bell:  
 All right. Well, good luck to you. You got to get permission to sue the government. Anyway, you should be careful what you read. Oh, my. I can picture the guys in my mind right now. Here you go, sir. Free tracks from the press. I'm sorry, I don't believe a word of it. We'll be right back.
@@ -2152,7 +2194,7 @@ Yeah, there was a man named Leonard Stringfield who had.
 I know Leonard.
 
 [02:42:12] Ellen Crystall:  
-Yeah, he comprised a whole list of crashes, and I mean, up to 1980.
+Yeah, he comprised a whole list of crashes, and I mean, up to 1980 he had about-
 
 [02:42:18] Art Bell:  
 I have heard many of them. South America, Africa.
@@ -2161,7 +2203,13 @@ I have heard many of them. South America, Africa.
 Well, worldwide.
 
 [02:42:22] Art Bell:  
-Yeah, worldwide. Yeah, that's right.
+Yeah, worldwide.
+
+[02:42:23] Ellen Crystall:  
+Yeah.
+
+[02:42:24] Art Bell:  
+That's right.
 
 [02:42:24] Ellen Crystall:  
 Yeah, including. I mean, I published a newsletter called Contactee for eight years, and I got the most incredible reports, even military reports of things with aliens and ships in Cambodia and Vietnam, and I printed them. I you know I people can still get back issues. In fact, my address is in the back of the book. If people actually, I guess I could give my address. Can I do that?
