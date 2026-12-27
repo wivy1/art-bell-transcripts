@@ -295,10 +295,10 @@ Well, here's what I'm doing. Since we're both in production right now, I'd like 
 Wait, wait a minute. Whoa, whoa, whoa, slow down. Skyfish at
 
 [00:22:12] Jose Escamilla:  
-Pacbell. P A C.
+PacBell. P A C.
 
 [00:22:13] Art Bell:  
-Pacbell.
+PacBell.
 
 [00:22:14] Jose Escamilla:  
 B E L L. Dot net.
@@ -1909,7 +1909,7 @@ Right.
 And here you have a swallow that goes from zero miles per hour from its nest, flies towards the jumper and tries to peck it, you know, peck him on his foot from zero to 95 within seconds. So that just shows the agility and the speed of this type of bird, and then the next sequence is a swallow that chases a rod.
 
 [01:51:05] Art Bell:  
-Yeah, it is true. It is. It is. You can see a swallow chasing a rod. It's just amazing, folks. And again, please excuse me for screwing it up. Jose Escamilla's email address is skyfish at pacbell. That's P A C B E L L dot net. I'm Art Bell. This is Coast to Coast AM.
+Yeah, it is true. It is. It is. You can see a swallow chasing a rod. It's just amazing, folks. And again, please excuse me for screwing it up. Jose Escamilla's email address is skyfish at PacBell. That's P A C B E L L dot net. I'm Art Bell. This is Coast to Coast AM.
 
 [01:53:42] Unknown Speaker 1 (recording):  
 Your pacemaker. Hot Talk 105.1. KVBC-FM, Las Vegas.
