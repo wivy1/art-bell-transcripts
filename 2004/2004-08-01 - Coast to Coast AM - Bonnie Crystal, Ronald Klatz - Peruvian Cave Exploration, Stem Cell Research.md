@@ -252,10 +252,16 @@ Yeah, that's right. You get down in these caves, and it's like a time machine. I
 Yeah.
 
 [00:26:43] Bonnie Crystal:  
-They seem to preserve anything that is in them that gets preserved differently from what's on the surface because especially if you have these very large cave entrances that go down very deep. You can have plants, animals living down in there.
+They seem to preserve anything that is in them that gets preserved differently from what's on the surface because especially if you have these very large cave entrances that go down very deep. You can have plants, animals living down in there...
 
 [00:27:04] Art Bell:  
-Well, Bonnie, how do plants or animals? No, plants especially. We're talking about a place where there is never ever any light. How does that work?
+Well, Bonnie, how do...
+
+[00:27:05] Bonnie Crystal:  
+That are...
+
+[00:27:05] Art Bell:  
+How do plants or animals? No, plants especially. We're talking about a place where there is never ever any light. How does that work?
 
 [00:27:17] Bonnie Crystal:  
 Well, in the actual areas where there's never where there's zero light, there's very little bit of plant activity. Although we do find some bacteria that is unique, and we find some other types of kinds of plants that don't require sunlight. But in some of these big pits, that the entrances of them are so huge, you know, we're talking hundreds of feet across.

@@ -1447,15 +1447,16 @@ Well, I actually think we give ourselves a lot of significance in that Mother Ea
 All right, let me stop you there and go to the wildcard line. You're on the air with Dorian Weisel. Hi.
 
 [01:53:08] Caller 12 (Mark):  
-Aloha, this is Mark from Honolulu.
+Aloha, this is Mark from Honolulu. Hello, Dorian.
 
 [01:53:10] Art Bell:  
-Hello,
+Oh boy!
 
-[01:53:10] Caller 12 (Mark):  
-Dorian.
+[01:53:11] Dorian Weisel:  
+Aloha.
 
-Aloha. Hey, I'd like to know if what I would call a maximum major magma shift would be enough to lose California back into the ocean, and if that happens, what would be the movement in the Hawaiian Islands? And should we just get our surfboards ready to ride the big one all the way to the coast of China
+[01:53:12] Caller 12 (Mark):  
+Hey, I'd like to know if what I would call a maximum major magma shift would be enough to lose California back into the ocean, and if that happens, what would be the movement in the Hawaiian Islands? And should we just get our surfboards ready to ride the big one all the way to the coast of China
 
 [01:53:36] Art Bell:  
 Or or Nevada?

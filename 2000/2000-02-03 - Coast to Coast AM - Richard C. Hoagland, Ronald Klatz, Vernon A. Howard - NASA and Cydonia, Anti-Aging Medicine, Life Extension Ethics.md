@@ -1813,7 +1813,19 @@ I've got a couple of questions, but before I ask them, I'd like to say something
 Yes.
 
 [02:33:19] Caller 4 (Brian):  
-The fact is that the that conception takes place at all is something of a miracle. After all, it's the implantation of foreign genetic material, and our immune system should destroy it. Generally, it doesn't, and that's something he should think of and count as blessings. Anyway, question A, and if you like this one, maybe it'll give me a chance to ask the second one. It seems that if we're going to approach. Aging is a pathology. There are three ways to view it: as something that can be prevented, something that can be arrested in its progress, or something that can be reversed. And the first two seem fairly likely. The last one, reversing the aging process, is something that I guess Art and I are in a similar age bracket, and it's good news to hear about aging reversal. Is that really in the cards,
+The fact is that the that conception takes place at all is something of a miracle. After all, it's the implantation of foreign genetic material, and our immune system should destroy it. Generally, it doesn't, and that's something he should think of, and...
+
+[02:33:38] Art Bell:  
+All right.
+
+[02:33:38] Caller 4 (Brian):  
+Count his blessings. Anyway, question A, and if you like this one, maybe it'll give me a chance to ask the second one. It seems that if we're going to approach aging as a pathology, there are three ways to view it: as something that can be prevented, something that can be arrested in its progress, or something that can be reversed. And the first two seem fairly likely. The last one, reversing the aging process, is something that I guess Art and I are in a similar age bracket, and...
+
+[02:34:16] Art Bell:  
+Mm-hmm.
+
+[02:34:16] Caller 4 (Brian):  
+It's good news to hear about aging reversal. Is that really in the cards?
 
 [02:34:23] Art Bell:  
 Doctor Klatz?
