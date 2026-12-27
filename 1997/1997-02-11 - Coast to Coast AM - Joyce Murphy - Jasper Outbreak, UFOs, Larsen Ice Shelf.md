@@ -895,9 +895,7 @@ All right, good. What is your first name?
 My first name is Alan.
 
 [00:53:41] Art Bell:  
-Alan.
-
-All right, Alan. What can you tell us?
+Alan. All right, Alan. What can you tell us?
 
 [00:53:44] Caller 5 (Alan):  
 Well, I think the other caller pretty much covered everything with regards to what the local officials are telling people, but I wanted to refute some of the things that were being said with regards to a military presence here.

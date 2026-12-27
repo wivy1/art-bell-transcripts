@@ -1380,9 +1380,7 @@ But do you think they're going to be gay if they grow up in a gay family?
 That this makes their mind open, and there are a lot of closed-minded people in this world. I agree with-
 
 [01:40:36] Caller 17 (Anson):  
-You're one of them, Alice.
-
-You are one of the many closed-minded people.
+You're one of them, Alice. You are one of the many closed-minded people.
 
 [01:40:38] Caller 18 (Alice):  
 No, I am not. Oh, no.

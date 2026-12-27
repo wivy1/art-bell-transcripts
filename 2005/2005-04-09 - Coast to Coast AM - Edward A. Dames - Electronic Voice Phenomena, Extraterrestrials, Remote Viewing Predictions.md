@@ -1717,9 +1717,7 @@ And I don't understand the data, so I don't talk about things I don't understand
 Okay. West of the Rockies, you're on the air with Major Ed Dames. Hi,
 
 [02:30:01] Caller 17 (Tom):  
-Hi, Art. Hi, Ed.
-
-This is Tom in San Diego. I took your class 2 years ago. Think popsicles, but that class it's kind of a use it or lose it type of thing. And last time you were on the air, you mentioned that you have new ways of teaching using a method to reach coordinates and time. So I'm wondering how do how would I restart your lessons?
+Hi, Art. Hi, Ed. This is Tom in San Diego. I took your class 2 years ago. Think popsicles, but that class it's kind of a use it or lose it type of thing. And last time you were on the air, you mentioned that you have new ways of teaching using a method to reach coordinates and time. So I'm wondering how do how would I restart your lessons?
 
 [02:30:26] Edward A. Dames:  
 The Learn RV DVDs. Go to `learnrv.com`. Look at the DVDs and all of that, and that is a heavy duty, very comprehensive review of everything from the fundamentals all the way up through the beginning of the advanced stages. Look at those and see what you need to do in terms of which single DVD you need or whether you need to review the whole set.

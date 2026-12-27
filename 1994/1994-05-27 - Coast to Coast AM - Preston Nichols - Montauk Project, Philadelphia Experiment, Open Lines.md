@@ -2134,9 +2134,7 @@ Yes.
 Because of the, you know, the socialism, the communism. And you hear, I don't know about yourself, but I listen to a lot of talk radio shows, and I hear a lot of the Western states are talking about possible, possibly, maybe if it continues to go in the route that it's going, as far as the federal government getting more and more power over the states, talking about seceding from the union. Yeah. Do you think it's ever going to get to that where we seriously?
 
 [01:45:02] Art Bell:  
-Yes, I do. Yes, I do. I think that the sovereignty movements, these Tenth Amendment movements, and possibly secession movements are beginning to coalesce, and there's going to be a breaking point and a crunch point with the federal government.
-
-When that will come and what issue it will be over, I cannot tell you, but I tell you it's coming.
+Yes, I do. Yes, I do. I think that the sovereignty movements, these Tenth Amendment movements, and possibly secession movements are beginning to coalesce, and there's going to be a breaking point and a crunch point with the federal government. When that will come and what issue it will be over, I cannot tell you, but I tell you it's coming.
 
 [01:45:22] Caller 19 (Bob):  
 Well, you know, what is it, Sarah Brady? The was it gun control incorporator? They call themselves.

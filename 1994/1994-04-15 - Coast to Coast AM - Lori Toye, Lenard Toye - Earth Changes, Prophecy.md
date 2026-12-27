@@ -715,9 +715,7 @@ Yes, I know we will have a polar shift.
 And what will that do?
 
 [00:54:04] Lori Toye:  
-Well, it can do one or two things.
-
-It will either cause outrageous devastation on the planet, or we will have a total raise in consciousness, vibrations, vibes. What you just put out there to the listeners.
+Well, it can do one or two things. It will either cause outrageous devastation on the planet, or we will have a total raise in consciousness, vibrations, vibes. What you just put out there to the listeners.
 
 [00:54:20] Art Bell:  
 Yeah, either the best or the worst of it, huh?
