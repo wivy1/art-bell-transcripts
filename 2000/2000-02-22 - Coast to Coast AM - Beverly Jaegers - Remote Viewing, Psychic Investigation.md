@@ -796,7 +796,7 @@ It's just a natural thing that occurs. Men have more facility with the fact, jus
 And yet, according to what you just said, the female component of any squad would be perhaps even critical to the job.
 
 [00:42:22] Beverly Jaegers:  
-Yeah, we don't eliminate them. I mean, there's not a sex barrier here, but the majority say two out of ten or twelve are female.
+Yeah, we don't eliminate them. I mean, there's not a sex barrier here, but the majority say 2 out of 10 or 12 are female.
 
 [00:42:36] Art Bell:  
 And it usually takes a team of that size to go after a project. Oh, I don't know, a major murder case or something, you would apply that many people to a project like that.

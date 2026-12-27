@@ -2476,7 +2476,7 @@ I practice sort of a kinesiological truth. It's like a form of dowsing, only usi
 It's muscle testing, right?
 
 [02:21:18] Caller 1:  
-Yeah, exactly. So I used it tonight during this whole conversation. I checked again and again and again, even using a second party, and I checked out you and Richard, and you both got a ten out of ten on truth.
+Yeah, exactly. So I used it tonight during this whole conversation. I checked again and again and again, even using a second party, and I checked out you and Richard, and you both got a 10 out of 10 on truth.
 
 [02:21:32] Art Bell:  
 Oh yeah,

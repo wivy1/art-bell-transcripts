@@ -1883,7 +1883,7 @@ Oh yes, I mean compared to what a system would. Yes, it is a good sized system. 
 Yeah, that's pretty good size,
 
 [01:47:58] Caller 7:  
-And I've had a chance to look over some paperwork while I was on hold, and actually eight out of twenty-two of our last sales have been either to Florida Power & Light executives or to the Keys Power Cooperative.
+And I've had a chance to look over some paperwork while I was on hold, and actually 8 out of 22 of our last sales have been either to Florida Power & Light executives or to the Keys Power Cooperative.
 
 [01:48:13] Art Bell:  
 No kidding.

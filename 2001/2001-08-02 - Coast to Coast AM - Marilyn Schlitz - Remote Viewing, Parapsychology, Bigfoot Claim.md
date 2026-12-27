@@ -1313,7 +1313,7 @@ In this case, yes.
 Okay.
 
 [00:52:10] Marilyn Schlitz:  
-And what we found was six direct hits out of ten, which gave us probabilities of about four times in a million that you'd expect these results. So, for example.
+And what we found was 6 direct hits out of 10, which gave us probabilities of about 4 times in 1 million that you'd expect these results. So, for example.
 
 [00:52:22] Art Bell:  
 6 out of 10 direct hits. Now, yes, as an example, you would draw what?
@@ -1346,7 +1346,7 @@ Not a complete neophyte.
 No.
 
 [00:53:36] Art Bell:  
-All right. 6 out of 10 hits. Gee whiz, as you point out, four out of a million, the possibility of that, or if not greater, I would think, that's just astounding.
+All right. 6 out of 10 hits. Gee whiz, as you point out, 4 out of 1 million, the possibility of that, or if not greater, I would think, that's just astounding.
 
 [00:53:47] Marilyn Schlitz:  
 We then replicated that study.

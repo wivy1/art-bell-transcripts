@@ -1118,7 +1118,7 @@ Yes, basically. But see, the part you don't realize is that the Russians were in
 That's true.
 
 [01:21:26] Philip Hoag:  
-And nine out of ten of those space shots were military oriented. They recognized a long time ago that he who dominates space will dominate the earth.
+And 9 out of 10 of those space shots were military oriented. They recognized a long time ago that he who dominates space will dominate the earth.
 
 [01:21:36] Art Bell:  
 That's certain. You can bet on that.

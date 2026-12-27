@@ -71,13 +71,13 @@ They've got about two, two and a half decades on us, and so they are, if anyone,
 Okay.
 
 [00:11:21] Stephen Bassett:  
-And there will be a center for raising funds, getting contributions, as well as providing information as to what is going on. The implications of this are simple. If the American public decides to vote with its pocketbook, and let me put this in perspective: if one out of ten of your viewers, just I'm sorry, one out of a hundred of your viewers, were to decide that they want to make a difference, that they really want to put a little money into actually getting this political stuff moved ahead and resolving this issue with the government and getting the people involved in this subject as partnership and not as recipients of breadcrumbs from time to time.
+And there will be a center for raising funds, getting contributions, as well as providing information as to what is going on. The implications of this are simple. If the American public decides to vote with its pocketbook, and let me put this in perspective: if 1 out of 10 of your viewers, just I'm sorry, 1 out of 100 of your viewers, were to decide that they want to make a difference, that they really want to put a little money into actually getting this political stuff moved ahead and resolving this issue with the government and getting the people involved in this subject as partnership and not as recipients of breadcrumbs from time to time.
 
 [00:12:06] Art Bell:  
 Let me give you a little bit of breaking news, folks. The shuttle launch has just been officially scrubbed due to weather. Go ahead, Stephen.
 
 [00:12:13] Stephen Bassett:  
-Sorry to hear that. One out of a hundred, send $10 and put $10 in this PAC. You would raise $6 million to drive the political processes. Now, what does that mean? Well, for one thing, for this political action committee targeting this issue for the first time in history to get significant funding will be a major media event.
+Sorry to hear that. 1 out of 100, send $10 and put $10 in this PAC. You would raise $6 million to drive the political processes. Now, what does that mean? Well, for one thing, for this political action committee targeting this issue for the first time in history to get significant funding will be a major media event.
 
 [00:12:36] Art Bell:  
 Okay, but you know what, Steve? I want to know if you had, let's say, you got your $6 million. What would you do with it?
@@ -166,7 +166,7 @@ That's right.
 They universally, they majority believe ETs are. I believe. I think the majority number is almost that they are. They certainly exist. A significant portion believe they're here now. A very large proportion believe UFOs are, in fact, craft and so forth and so forth.
 
 [00:20:20] Art Bell:  
-Hey, look, 8 out of 10 Americans say that if they existed and they believe they do, the government would absolutely classify it and make it top secret. That's eight out of ten, and you don't get many polls that big in America.
+Hey, look, 8 out of 10 Americans say that if they existed and they believe they do, the government would absolutely classify it and make it top secret. That's 8 out of 10, and you don't get many polls that big in America.
 
 [00:20:38] Stephen Bassett:  
 And they're ignored, and their wishes are ignored. But you put a few million dollars into a PAC, and watch how quickly all of a sudden this issue and their concerns suddenly start to register.
@@ -602,13 +602,13 @@ In your view, Doctor, of the terrible killers that we are discussing tonight, an
 I can't give you a percentage, but I want to tell you that I'm not naive. I don't think that we need to say, oh, gee, you know, the society it's the society's fault. Poor, guy, and you know we just need to give you a better chance and you know a little bit of education. I mean that is a very naive position, and we generally in our country seem to have oscillated between a more severe punishment model and then we go to a kind of overly reform model where we're too lackadaisical and then we and then something happens and we go back and forth between the two. And so I don't, I'm you know I've been sitting with these people and certainly you know I know what they're like if they're released, and I don't have a naive position that these people - it's an easy thing.
 
 [01:14:06] Art Bell:  
-Well then give me your realistic estimate. Surely you can tell me, oh perhaps one in ten could be rehabilitated or one in twenty or in your experience,
+Well then give me your realistic estimate. Surely you can tell me, oh perhaps 1 in 10 could be rehabilitated or 1 in 20 or in your experience,
 
 [01:14:16] Drew Ross:  
-I, in my experience, I think it's probably well less than one in ten. I think it's more along the lines of one in fifty or one in a hundred.
+I, in my experience, I think it's probably well less than 1 in 10. I think it's more along the lines of 1 in 50 or 1 in 100.
 
 [01:14:26] Art Bell:  
-One in a hundred can be reha-
+1 in 100 can be reha-
 
 [01:14:28] Drew Ross:  
 And that's just the people I've seen. That's not a great statistical study.

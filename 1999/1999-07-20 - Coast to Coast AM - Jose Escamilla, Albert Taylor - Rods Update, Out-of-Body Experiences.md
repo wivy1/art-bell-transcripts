@@ -412,7 +412,7 @@ Let me tell you something. NIDS, which is financed by Bob Bigelow, recently did 
 Oh, definitely.
 
 [00:54:23] Art Bell:  
-The answer came back: eight out of ten said absolutely.
+The answer came back: 8 out of 10 said absolutely.
 
 [00:54:28] Albert Taylor:  
 Yes.
