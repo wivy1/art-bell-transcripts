@@ -645,7 +645,7 @@ Oh yes, and they we worked the Klingbeils in a friendly relationship all for a l
 How amazed! How amazed are you, Bill, at the experiments going on now at Princeton with the eggs?
 
 [01:23:30] Bill Sweet:  
-I find them very encouraging, and there was just a meeting of eight or ten of those guys getting together. You know, your guys you've had on like Russell Targ and
+I find them very encouraging, and there was just a meeting of 8 or 10 of those guys getting together. You know, your guys you've had on like Russell Targ and
 
 [01:23:39] Art Bell:  
 Oh yes.

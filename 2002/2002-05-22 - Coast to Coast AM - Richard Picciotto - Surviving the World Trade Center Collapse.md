@@ -1991,7 +1991,7 @@ Sure.
 I'll hang up. Good to hear you.
 
 [02:36:45] Richard Picciotto:  
-Thanks. Yeah, what happened? We kind of glossed over that one thing when I was going down in the two of the stairwells were blocked and the third one was clear. We were going to the third one. I was still doing a quick sweep of every floor, and I come into this room and there were approximately 50 people there. There were twenty disabled people. I'll say roughly twenty. I didn't count them, and another you know another 30 people that were helping them.
+Thanks. Yeah, what happened? We kind of glossed over that one thing when I was going down in the two of the stairwells were blocked and the third one was clear. We were going to the third one. I was still doing a quick sweep of every floor, and I come into this room and there were approximately 50 people there. There were 20 disabled people. I'll say roughly 20. I didn't count them, and another you know another 30 people that were helping them.
 
 [02:37:18] Art Bell:  
 Right.

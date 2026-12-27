@@ -902,7 +902,7 @@ It was a little ball like object in the individual's hand. And another thing he 
 Well, look, the fact that there's an implant in somebody - that's about enough for me. I've had them described in various ways by a surgeon who's actually cut into them, and they're covered by some sort of web-like material that is really strange and resists even the very sharpest scalpels. And then, sort of, after a while, after it's out, if they can get it, disintegrates. And so, you know, I've heard a lot about this. I mean, there is something to it. Something is being put in people.
 
 [01:05:50] Derrel Sims:  
-Well, the objects that we retrieved, we actually took and placed in a scientific setting through the National Institutes of Discovery Science, and had eighteen of their scientists review the work that had been done.
+Well, the objects that we retrieved, we actually took and placed in a scientific setting through the National Institutes of Discovery Science, and had 18 of their scientists review the work that had been done.
 
 [01:06:04] Art Bell:  
 You mean Bob Bigelow's organization?

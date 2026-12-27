@@ -2192,7 +2192,7 @@ So the fact that 10% of them are not explained, you know, you could say, "Well, 
 It'll be the big one.
 
 [02:27:50] Seth Shostak:  
-But but more than that, more than that, you can check it out for yourself, or anybody with a big antenna can go check it out, and there are a lot of big antennas around. So it isn't one of those things that it's a matter of well, your interpretation versus my interpretation, or you know, it's like a scientific experiment. If you claim success, immediately ten other teams will run out into the field and check it out and prove you're right or wrong.
+But but more than that, more than that, you can check it out for yourself, or anybody with a big antenna can go check it out, and there are a lot of big antennas around. So it isn't one of those things that it's a matter of well, your interpretation versus my interpretation, or you know, it's like a scientific experiment. If you claim success, immediately 10 other teams will run out into the field and check it out and prove you're right or wrong.
 
 [02:28:13] Art Bell:  
 But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that report out of Europe. It was out of Europe some months ago or a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.

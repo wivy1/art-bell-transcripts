@@ -2634,7 +2634,7 @@ But the the mind has to, the mind that was given to us and the spirituality that
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [02:44:15] Caller 32 (Susan):  
-Right. Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or.
+Right. Can you tell me if there's in the other dimensions of what you're talking about in the 70 or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or.
 
 [02:44:41] John Lear:  
 No, I don't have an answer to that.

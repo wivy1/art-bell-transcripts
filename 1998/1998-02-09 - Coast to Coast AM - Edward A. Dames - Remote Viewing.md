@@ -1742,7 +1742,7 @@ Okay, Dave.
 And I got a question for you. Being one of the many blue collar listeners of your show, it kind of worries me that there, unless I want to go to Liechtenstein or East British Columbia or Northern Montana, there seem to be no other safe areas, safe havens. I would think that surely in the entire North American continent there should be a few other hidey holes.
 
 [02:50:34] Ed Dames:  
-I would agree. That's only based upon I'd say nominally oh twenty remote viewers through a commercial course remote viewing pockets sanctuaries using that search term. How many there are? Who knows? But I would be awful surprised if there are only three or four.
+I would agree. That's only based upon I'd say nominally oh 20 remote viewers through a commercial course remote viewing pockets sanctuaries using that search term. How many there are? Who knows? But I would be awful surprised if there are only three or four.
 
 [02:50:50] Art Bell:  
 Do you locate safe areas by noting where people seem to be alive past a certain point? Or

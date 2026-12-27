@@ -3250,7 +3250,7 @@ You believe all this stuff? I mean, how susceptible to suggestion are you?
 I believe some of this stuff.
 
 [02:18:46] Caller 38:  
-I mean, this is crazy. How can you have like fifteen different guys calling you up telling you they're the Antichrist?
+I mean, this is crazy. How can you have like 15 different guys calling you up telling you they're the Antichrist?
 
 [02:18:53] Art Bell:  
 Well, what do you mean? How? I'm demonstrating how right now, aren't I?

@@ -1650,7 +1650,7 @@ Yeah. Plus, Iraq is Saddam Hussein is an easy target for Americans to, you know,
 Perhaps a necessary target, actually.
 
 [02:38:02] Candice DeLong:  
-Well, how about this, Art? Fifteen of the nineteen suicide pilots were Saudis. Do you have any doubt that if fifteen of the nineteen suicide pilots were Iraqi. That there'd be a Starbucks on every corner in Baghdad right now.
+Well, how about this, Art? 15 of the 19 suicide pilots were Saudis. Do you have any doubt that if 15 of the 19 suicide pilots were Iraqi. That there'd be a Starbucks on every corner in Baghdad right now.
 
 [02:38:19] Art Bell:  
 That's a good point.

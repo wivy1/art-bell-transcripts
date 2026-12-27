@@ -900,7 +900,7 @@ You know, but the bottom line is that it happened. I mean, everything that occur
 Right.
 
 [01:44:40] Robert Young Pelton:  
-When twelve seemingly random people flew planes into the World Trade Center and the Pentagon, we didn't get that. Like, who are these people? Why are they doing that? Why did so many people die? So on and so forth. I tend to think we overreacted instead of dealing with this as a criminal event, like Oklahoma and Timothy McVeigh. We actually acted like putting a mouse in a tent with an elephant. We brought the tent down on ourselves. We caused more damage by our reaction than the actual event.
+When 12 seemingly random people flew planes into the World Trade Center and the Pentagon, we didn't get that. Like, who are these people? Why are they doing that? Why did so many people die? So on and so forth. I tend to think we overreacted instead of dealing with this as a criminal event, like Oklahoma and Timothy McVeigh. We actually acted like putting a mouse in a tent with an elephant. We brought the tent down on ourselves. We caused more damage by our reaction than the actual event.
 
 [01:45:12] Art Bell:  
 I wonder though if the leadership of our country really had any choice. They had to react in some big way to an event of that magnitude. They had to, politically, they had to.

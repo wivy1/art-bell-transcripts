@@ -1736,7 +1736,7 @@ Then we have to run a diagnostic on ourselves to make sure we're not lying to us
 Right.
 
 [01:55:34] H. Paul Shuch:  
-Then, with twelve hundred or thirteen hundred and fifty SETI League members around the world, we have our own email lists through which we disseminate this information in a systematic way, so that we can get independent verification from around the world. Once that has been achieved, once we are convinced that what we're seeing is real and duplicable and verifiable, then we tell everybody. And I'd be delighted to be on your show, telling everybody through your wonderful audience and your great radio network.
+Then, with 1,200 or 1,350 SETI League members around the world, we have our own email lists through which we disseminate this information in a systematic way, so that we can get independent verification from around the world. Once that has been achieved, once we are convinced that what we're seeing is real and duplicable and verifiable, then we tell everybody. And I'd be delighted to be on your show, telling everybody through your wonderful audience and your great radio network.
 
 [01:56:01] Art Bell:  
 Well, I can assure you, I can assure you that once you sent out the emails, you'd be telling everybody.

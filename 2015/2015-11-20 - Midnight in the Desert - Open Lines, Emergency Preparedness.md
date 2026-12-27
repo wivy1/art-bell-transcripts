@@ -1351,7 +1351,7 @@ Well, thank you. Yeah, I'm teaching English at a nice school here, so I took a 1
 Well, I know about a lot of people that go to Hong Kong and they teach English, but you're the first one up, way up in China. That's pretty cool.
 
 [01:31:06] Caller 17 (Tom):  
-Yeah, there's quite a few expatriates in Beijing, but Beijing is so it is so huge. I it's twenty plus million people.
+Yeah, there's quite a few expatriates in Beijing, but Beijing is so it is so huge. I it's 20 plus million people.
 
 [01:31:17] Art Bell:  
 Yeah, I hear it's ever so slightly air polluted as well.

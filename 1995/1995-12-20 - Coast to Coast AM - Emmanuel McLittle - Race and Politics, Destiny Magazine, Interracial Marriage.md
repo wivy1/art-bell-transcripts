@@ -1753,7 +1753,7 @@ Well, first of all, you asked him a question in the last half hour about why the
 Yes.
 
 [02:01:11] Caller 10:  
-I think I have the answer to that. I don't. I don't understand why it hasn't came about before. If you have, say, you have ten black, I mean, ten white men and two black men, one white man commits a crime and one black man commits a crime in the black race-that's 50%-and the white race-that's 10%.
+I think I have the answer to that. I don't. I don't understand why it hasn't came about before. If you have, say, you have 10 black, I mean, 10 white men and 2 black men, 1 white man commits a crime and 1 black man commits a crime in the black race-that's 50%-and the white race-that's 10%.
 
 [02:01:33] Art Bell:  
 No, sir, your numbers are incorrect because when we talk about the percentages, we're talking per capita. We're not talking the kind of numbers you're talking about. Is that correct, Emanuel?

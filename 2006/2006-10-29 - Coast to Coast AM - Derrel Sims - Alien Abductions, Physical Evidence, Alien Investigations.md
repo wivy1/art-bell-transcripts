@@ -879,7 +879,7 @@ It was the lab that gave her the report. I'm trying to get the that lab name and
 That's pretty strange, right? But I'll tell you, Derrel, if some lab had come back to me after I paid them to do an analysis of something and gave me that report, I'd want my money back right away.
 
 [02:09:30] Derrel Sims:  
-Well, Bob Bigelow, case in point, we one of our implant cases for two piece of two people we did the surgeries on, removed four objects from them. I did a presentation for NIDS and with eighteen of their scientists present, and they grilled me to no end, and at the end of the day, that we were the only UFO group chosen to for them to spend $22,000 on this study. The study showed that the materials turned out to be meteoric in origin, that were removed from these people surgically deep within their bodies. And I mean, is that extraterrestrial or what? You know, how many meteorites you know that aren't?
+Well, Bob Bigelow, case in point, we one of our implant cases for two piece of two people we did the surgeries on, removed four objects from them. I did a presentation for NIDS and with 18 of their scientists present, and they grilled me to no end, and at the end of the day, that we were the only UFO group chosen to for them to spend $22,000 on this study. The study showed that the materials turned out to be meteoric in origin, that were removed from these people surgically deep within their bodies. And I mean, is that extraterrestrial or what? You know, how many meteorites you know that aren't?
 
 [02:10:05] Art Bell:  
 And yeah, I would say that's pretty hard evidence. If you get a report back saying this could only have come from a meteor and it came from inside somebody's body, you're onto something. Caller, anything else?

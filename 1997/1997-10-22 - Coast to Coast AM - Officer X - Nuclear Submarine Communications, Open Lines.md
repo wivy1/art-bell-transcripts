@@ -1818,7 +1818,7 @@ And they've been there two and a half years already.
 Well. All right. I recall Somalia. Do you remember Somalia?
 
 [02:17:43] Caller 14 (Gerhard):  
-Oh, all forty-four were killed there.
+Oh, all 44 were killed there.
 
 [02:17:46] Art Bell:  
 Right. Well. All right. Were there despicable lies told by people on the right about Somalia and our mission there and what we were going to do and when we were going to leave?

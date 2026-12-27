@@ -252,7 +252,7 @@ Yes, exactly. They're like huge city blocks moving down a shipping channel.
 That's right.
 
 [00:14:18] Bill Miller:  
-Exactly, and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. Twenty three Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
+Exactly, and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. 23 Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
 
 [00:14:39] Art Bell:  
 There must have been an official investigation.

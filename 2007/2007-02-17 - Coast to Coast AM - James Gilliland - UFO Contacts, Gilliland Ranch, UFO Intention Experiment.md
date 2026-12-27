@@ -523,7 +523,7 @@ And he came on the show, and I remember right in the middle of the show, one of 
 That's right.
 
 [00:58:32] James Gilliland:  
-Yeah, and you know, we've had thirty of these engineers at a time. They come up here and you know, bring a sack lunch and sit out and watch these ships come in.
+Yeah, and you know, we've had 30 of these engineers at a time. They come up here and you know, bring a sack lunch and sit out and watch these ships come in.
 
 [00:58:42] Art Bell:  
 Why your area?

@@ -560,7 +560,7 @@ Oxygen. That's correct, but it requires the pressure to do so. For instance, the
 All right. Well, what happens when either humans or plant life or whatever is in this? early creation of the way it used to be? What what happens?
 
 [00:54:51] Carl Edward Baugh:  
-Well, first of all, the oxygen assimilation is driven through the blood system to the deep cell tissue, and that solves the problem of the dinosaurs. You see, dinosaurs had very small lung capacities. I've directed the excavation of eleven of these creatures.
+Well, first of all, the oxygen assimilation is driven through the blood system to the deep cell tissue, and that solves the problem of the dinosaurs. You see, dinosaurs had very small lung capacities. I've directed the excavation of 11 of these creatures.
 
 [00:55:08] Art Bell:  
 Small lungs.

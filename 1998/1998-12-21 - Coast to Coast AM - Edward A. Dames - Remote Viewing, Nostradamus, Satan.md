@@ -500,7 +500,7 @@ Well, this is a biological weapon. It's a powdery biological weapon. You know, a
 How many? How many have come to this conclusion?
 
 [00:37:04] Edward A. Dames:  
-About ten. About ten tape students, but there are many more of my students who do not post their sessions because they're embarrassed. They don't want my critiques because I critique them very strong. I kick some derriere in terms of being a coach, and I want people to learn the right way. And I have very little patience with people who learn the wrong way and continue to make the same mistakes.
+About 10. About 10 tape students, but there are many more of my students who do not post their sessions because they're embarrassed. They don't want my critiques because I critique them very strong. I kick some derriere in terms of being a coach, and I want people to learn the right way. And I have very little patience with people who learn the wrong way and continue to make the same mistakes.
 
 [00:37:30] Art Bell:  
 All right, people are going to ask the obvious questions, so let me ask instead. First of all, you have made a prediction about a kill shot from the sun, and that's serious enough. I mean, it's- if it came, if we had a kill shot from the sun, Ed, it would make everything else academic. Now, depending on the timeline, if it came before July, what difference? Because there won't be any terrorists or anybody at any baseball game anyway.

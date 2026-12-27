@@ -1959,7 +1959,7 @@ Right, contact us. Our next meeting is this coming Saturday, and the phone numbe
 9090.
 
 [01:40:45] Caller 9 (Tim):  
-Last last meeting we had standing room only, and we by the end of the month we'll be moved into a space two doors down with twice the space that we have now, so we'll have plenty of room to accommodate up to probably one hundred fifty, hundred seventy-five people.
+Last last meeting we had standing room only, and we by the end of the month we'll be moved into a space two doors down with twice the space that we have now, so we'll have plenty of room to accommodate up to probably 150, 175 people.
 
 [01:40:58] Art Bell:  
 All right, well if you've really got t-shirts, I'm expecting one.

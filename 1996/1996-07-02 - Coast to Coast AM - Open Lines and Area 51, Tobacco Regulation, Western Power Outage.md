@@ -2119,7 +2119,7 @@ But the most delightful thing about politics is, I had a dismal belief in human 
 Going to court has cheered you up.
 
 [02:09:44] Caller 38 (Tom):  
-Well, because all at once it dawned on me that a jury of twelve are incredibly bright people. Individually, they're stupid, but when you get collectively, they're incredibly bright.
+Well, because all at once it dawned on me that a jury of 12 are incredibly bright people. Individually, they're stupid, but when you get collectively, they're incredibly bright.
 
 [02:09:56] Art Bell:  
 Now, perhaps you would like to take this opportunity to explain the outcome of the O.J. Simpson trial.
