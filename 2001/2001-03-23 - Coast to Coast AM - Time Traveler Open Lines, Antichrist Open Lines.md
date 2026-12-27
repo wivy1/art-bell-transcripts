@@ -4219,31 +4219,49 @@ All right. We'll do.
 Thank you. Right. Take care. West of the Rockies. You're on the air. Hello.
 
 [02:56:12] Caller 32:  
-Hey. How you doing?
+Hey, Art. How you doing?
 
 [02:56:13] Art Bell:  
 Oh well.
 
 [02:56:14] Caller 32:  
-Oh man. Tonight's been yep. Especially well, this is my 13th time calling you since the beginning of the show.
+Oh man. Tonight's been, whew.
+
+[02:56:16] Art Bell:  
+Yep.
+
+[02:56:17] Caller 32:  
+Especially- Well, this is my 13th time calling you since the beginning of the show.
 
 [02:56:23] Art Bell:  
-That's a lot of years. That's like once a year.
+That's a lot of years. That's like once a year then.
 
 [02:56:25] Caller 32:  
-The 13th time, not 13 years.
+No, the 13th time, not 13 years.
 
 [02:56:28] Art Bell:  
 That's what I say though. If you spread it out evenly, that'd be about a call a year.
 
 [02:56:32] Caller 32:  
-Call a year. Yep. But anyways, I wanted to know: Were you able to get on EFnet last night?
+A call a year.
+
+[02:56:33] Art Bell:  
+Yep.
+
+[02:56:33] Caller 32:  
+Whew. But anyways, I wanted to know: Were you able to get on EFnet last night?
 
 [02:56:39] Art Bell:  
 No, no, no. I didn't try. I've got everything written down though, and I will absolutely try it this weekend. During the week with the broadcast, I'm extremely busy, and I'm doing email and a million different things you just wouldn't believe. During the weekend, things lighten up a little bit, and I start to have fun. So I will try some EFnet servers this weekend, and if I can get in, I'll come over to the Art Bell thing.
 
 [02:57:06] Caller 32:  
-Okay. Well, because last night, a little after the show, somebody named Art underscore Bell was in, and we all thought it was you.
+Okay. Well, because last night, a little after the show, somebody named Art underscore Bell was in, and
+
+[02:57:13] Art Bell:  
+Oh.
+
+[02:57:13] Caller 32:  
+we all thought it was you.
 
 [02:57:14] Art Bell:  
 Oh, impostor!

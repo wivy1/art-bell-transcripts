@@ -1820,7 +1820,13 @@ How would you tell the difference?
 How would you tell that God doesn't want him to run the world? Well, no, that wouldn't be gained in remote viewing. That would be gained by just observing what goes on.
 
 [02:12:38] Art Bell:  
-But when you're dealing with having met the mind of Christ, right? I just wonder how you know it's the mind of Christ versus somebody who's delusional and believes it's a fairly common delusion, actually.
+But when you're dealing with having met the mind of Christ...
+
+[02:12:42] Lyn Buchanan:  
+Right. Uh huh.
+
+[02:12:43] Art Bell:  
+I just wonder how you know it's the mind of Christ versus somebody who's delusional and believes it's a fairly common delusion, actually.
 
 [02:12:53] Lyn Buchanan:  
 I see. Uh huh. Because that was the target.

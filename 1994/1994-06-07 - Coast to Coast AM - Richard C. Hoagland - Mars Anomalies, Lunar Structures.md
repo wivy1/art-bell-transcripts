@@ -3790,35 +3790,92 @@ I didn't go along with the explanation that I received from I think his name was
 [03:00:01] Richard C. Hoagland:  
 Oh, Tom Van Flandern.
 
+[03:00:02] Caller 12 (James):  
+Yeah.
+
 [03:00:02] Art Bell:  
-Yeah, that's right. I had him on Dreamland.
+That's right. I had him on Dreamland.
 
 [03:00:04] Caller 12 (James):  
-Uh huh. Mister Hoagland, it's long long observed. There's been lights in craters. Our tourists comes to try.
+Uh huh. Mister Hoagland, it's long long observed. There's been lights in craters. Arcturus comes to mind.
 
-[03:00:12] Richard C. Hoagland:  
-You mean Aristarchus?
+[03:00:10] Richard C. Hoagland:  
+That's right. You mean Aristarchus?
 
 [03:00:14] Caller 12 (James):  
-Yeah. Excuse me. Oh, and that it's seen at certain times when the librations of the moon are just right, and you can look directly dead center into the crater. Mm-hmm. And well,
+Yeah. Excuse me. Oh, and that it's seen at certain times when the librations of the moon are just right, and you can look directly dead center into the crater.
+
+[03:00:22] Richard C. Hoagland:  
+Mm-hmm.
+
+[03:00:23] Caller 12 (James):  
+And-
 
 [03:00:24] Richard C. Hoagland:  
-William Herschel, who was a brilliant astronomer, in fact he was kind of the grandfather of the father of big time astronomy in England. He observed an eclipse of the moon with his big reflectors. He built big reflectors, and he described, Art, seeing like bonfires glowing about 150 points of red, deep red light during a total eclipse of the moon blew him away. Couldn't understand what was causing because he thought they were volcanoes.
+Well, William Herschel,
+
+[03:00:25] Caller 12 (James):  
+Yes.
+
+[03:00:25] Richard C. Hoagland:  
+who was a brilliant astronomer, in fact he was kind of the grandfather of-
+
+[03:00:28] Caller 12 (James):  
+The father of stellar-
+
+[03:00:29] Richard C. Hoagland:  
+of big time astronomy in England.
+
+[03:00:31] Caller 12 (James):  
+Mm-hmm.
+
+[03:00:31] Richard C. Hoagland:  
+He observed an eclipse of the moon
+
+[03:00:34] Caller 12 (James):  
+Mm-hmm.
+
+[03:00:34] Richard C. Hoagland:  
+with his big reflectors. He built big reflectors, and he described, Art, seeing like bonfires glowing about 150 points of red, deep red light during a
+
+[03:00:45] Caller 12 (James):  
+Yeah.
+
+[03:00:46] Richard C. Hoagland:  
+total eclipse of the moon.
+
+[03:00:48] Art Bell:  
+Wow.
+
+[03:00:48] Richard C. Hoagland:  
+Blew him away. Couldn't understand what was causing because he thought they were volcanoes.
 
 [03:00:52] Art Bell:  
-Glass reflections. Glass reflections.
+Glass reflections.
+
+[03:00:53] Richard C. Hoagland:  
+Glass reflections.
 
 [03:00:54] Caller 12 (James):  
-That was my thought.
+That's right. That was my thought exactly.
 
 [03:00:54] Richard C. Hoagland:  
 All the atmospheric refraction of the sun behind the earth.
 
+[03:00:58] Art Bell:  
+Mm-hmm.
+
 [03:00:58] Caller 12 (James):  
-A couple other spots. So Bill Gates would be, I think, an excellent source of funds for having 6 billion that he wants to give away.
+A couple other thoughts. So Bill Gates would be, I think, an excellent source of funds for
+
+[03:01:04] Richard C. Hoagland:  
+Do you know-
+
+[03:01:04] Caller 12 (James):  
+having 6 billion that he wants to give away for any kind of-
 
 [03:01:06] Richard C. Hoagland:  
-Do you know, Mr. Gates?
+Do you know Mr. Gates?
 
 [03:01:07] Caller 12 (James):  
 No.

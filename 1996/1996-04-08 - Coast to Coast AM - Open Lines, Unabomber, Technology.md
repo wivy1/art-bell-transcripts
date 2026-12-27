@@ -383,13 +383,25 @@ Yes.
 Did you actually see this?
 
 [00:54:11] Caller 7:  
-I actually seen it with my own eyes.
+I actually seen it
+
+[00:54:14] Art Bell:  
+All right, what- what-
+
+[00:54:14] Caller 7:  
+with my own eyes.
 
 [00:54:16] Art Bell:  
 All right, and what did it look like? Describe as best you can what you saw.
 
 [00:54:20] Caller 7:  
-All right. It was white in color. I'm a bit nervous because I know everybody's going to call me a nut. It was white in color. Mm-hmm. It was between 12 to 15 inches long, like in that range. It was moving so fast. It was very hard, you know, to say the exact range, but it was-I would say-12 inches long, and it was pure energy, just nothing but pure energy. It was like cloud-like, but not fluffy like a cloud; more compacted.
+All right. It was white in color. I'm a bit nervous because I know everybody's going to call me a nut. It was white in color.
+
+[00:54:32] Art Bell:  
+Mm-hmm.
+
+[00:54:33] Caller 7:  
+It was between 12 to 15 inches long, like in that range. It was moving so fast. It was very hard, you know, to say the exact range, but it was-I would say-12 inches long, and it was pure energy, just nothing but pure energy. It was like cloud-like, but not fluffy like a cloud; more compacted.
 
 [00:55:03] Art Bell:  
 No, I understand.
@@ -2038,7 +2050,25 @@ And that is a death penalty.
 That's correct.
 
 [02:06:18] Caller 26:  
-In this country here, you go get three three meals a day, the best medical insurance you can get, best libraries, everything. Yep. So those people with little freedom they got, they know what freedom is, and they don't want to lose it by going to their prison.
+In this country here, you go get three three meals a day, the best medical insurance you can get,
+
+[02:06:25] Art Bell:  
+Yep.
+
+[02:06:26] Caller 26:  
+best libraries,
+
+[02:06:27] Art Bell:  
+Yep.
+
+[02:06:27] Caller 26:  
+everything.
+
+[02:06:28] Art Bell:  
+Yep.
+
+[02:06:29] Caller 26:  
+So those people with little freedom they got, they know what freedom is, and they don't want to lose it by going to their prison.
 
 [02:06:36] Art Bell:  
 Well, isn't there a song? You don't know what you got till it's gone.

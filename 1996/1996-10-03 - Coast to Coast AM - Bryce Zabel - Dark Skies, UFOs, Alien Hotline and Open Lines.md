@@ -2777,10 +2777,22 @@ Well, I was in 1977 with three people in Huntington Beach.
 Uh huh.
 
 [02:29:07] Caller 29:  
-And we were laying down on a clear summer night. Mm-hmm. And
+And we were laying down on a clear summer night.
+
+[02:29:12] Art Bell:  
+Mm-hmm.
+
+[02:29:13] Caller 29:  
+And, uh...
 
 [02:29:14] Art Bell:  
-That's when. That's when you see them. By the way, I mean most people don't look up to the sky, and so they don't see them.
+That's when...
+
+[02:29:14] Caller 29:  
+With...
+
+[02:29:15] Art Bell:  
+That's when you see them. By the way, I mean most people don't look up to the sky, and so they don't see them.
 
 [02:29:19] Caller 29:  
 Right. Well, we it was so clear, you could almost see the Milky Way, and with your peripheral vision, you could see from one end of the sky to the other. And out of nowhere, about the height of an airplane, excuse me, the height of a helicopter, about the size of a seven forty seven. There was three oval lights, the size of each each light was about the size of a car, and it just appeared right above right above us out of nowhere. We never we never even saw it coming from either side, and we were looking in the sky, looking at planes going by and looking at stars and stuff like that, and if it was a plane,

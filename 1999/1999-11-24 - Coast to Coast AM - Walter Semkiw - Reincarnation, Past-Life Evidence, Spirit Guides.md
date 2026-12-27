@@ -1737,19 +1737,67 @@ Well, all this happened after the Bible. None, none of this is part of the Bible
 Okay.
 
 [02:23:38] Walter Semkiw:  
-I mean, what we're dealing with is church doctrine after the New Testament was written. Yes. Yeah. So it's basically, you know, the thing is, the way that I would think of it is that the church authorities are people just like you and me, you know, and they're like struggling to make sense of it all, and they want to promote, you know, what was there before.
+I mean, what we're dealing with is church doctrine
+
+[02:23:43] Caller 9 (Steve):  
+Mm-hmm.
+
+[02:23:44] Walter Semkiw:  
+after the New Testament was written.
+
+[02:23:46] Caller 9 (Steve):  
+Yes.
+
+[02:23:47] Walter Semkiw:  
+Yeah. So it's...
+
+[02:23:48] Caller 9 (Steve):  
+So what...
+
+[02:23:48] Walter Semkiw:  
+basically, you know, the thing is, the way that I would think of it is that the church authorities are people just like you and me,
+
+[02:23:57] Caller 9 (Steve):  
+Yeah.
+
+[02:23:57] Walter Semkiw:  
+you know, and they're like struggling to make sense of it all,
+
+[02:24:04] Caller 9 (Steve):  
+Okay.
+
+[02:24:04] Walter Semkiw:  
+and they want to promote, you know, what was there before.
 
 [02:24:09] Caller 9 (Steve):  
 Okay.
 
 [02:24:09] Walter Semkiw:  
-But they're human beings, and they can make mistakes.
+But they're human beings, and they...
+
+[02:24:11] Caller 9 (Steve):  
+Yeah.
+
+[02:24:12] Walter Semkiw:  
+they can make mistakes.
 
 [02:24:13] Caller 9 (Steve):  
 Now, yep. Is there anywhere in the Bible that kind of yep refers to it that they don't touch on or?
 
 [02:24:18] Art Bell:  
-Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the church on its doctrine course that it remains on today. And by the way, I understand that the vote that reincarnation lost by one vote.
+Well, you know what, sir, it's in the Bible if you look for it.
+
+[02:24:22] Caller 9 (Steve):  
+Okay.
+
+[02:24:23] Art Bell:  
+But but what the doctor is talking about is the vote that set the church on its doctrine course
+
+[02:24:28] Caller 9 (Steve):  
+Okay.
+
+[02:24:29] Art Bell:  
+that it remains on today. And by the way, I understand that the vote that reincarnation lost by one vote.
 
 [02:24:37] Caller 9 (Steve):  
 Oh Lord.

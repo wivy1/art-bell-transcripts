@@ -622,7 +622,13 @@ Yeah, we'll remain over one patch of sky for up to eight hours.
 To eight hours?
 
 [01:01:24] Rocky:  
-Mm-hmm. Yep. That - we have many test conditions to take care of to certify these airplanes. So when we find some good air, and we always look for the proper atmospheric conditions to do a lot of the testing we do, we'll remain in that patch of the sky for the duration of the test.
+Mm-hmm. Yep. That - we have many test conditions to take care of to certify these airplanes. So when we find some good air, and we always look for the proper atmospheric conditions to do a lot of the testing we do,
+
+[01:01:36] William Thomas:  
+Mm-hmm.
+
+[01:01:37] Rocky:  
+we'll remain in that patch of the sky for the duration of the test.
 
 [01:01:40] William Thomas:  
 And finally, is this a- I'm sure test flying has been going on since airplanes first flew. But is the concentration of testing that you're speaking about this evening - has that been going on for a long time? I mean, people obviously are seeing something they have never seen before.

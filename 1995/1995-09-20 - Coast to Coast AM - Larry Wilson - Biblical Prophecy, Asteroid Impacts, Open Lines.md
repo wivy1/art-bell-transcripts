@@ -356,7 +356,19 @@ Yes.
 And it was obvious if they knew it was coming and was going to be close. Well, it was obvious they didn't, or maybe not so obvious, or maybe they weren't sure they saw it and weren't sure and did not say anything for fear of panicking people. I don't. I don't know one of the above.
 
 [00:31:08] Larry Wilson:  
-Yes. You know, one one only has to look at the moon, and remembering that one face of the moon always is toward the Earth. Mm-hmm. The Earth, the moon rotates on its axis in such a way that we always see the same side of the moon, and the side that we can see is obviously pockmarked with thousands of meteor craters.
+Yes. You know, one one only has to look at the moon, and remembering that one face of the moon always is toward the Earth.
+
+[00:31:19] Art Bell:  
+Mm-hmm.
+
+[00:31:20] Larry Wilson:  
+The Earth, the moon rotates on its axis in such a way that we always see the same side of the moon, and the side that we can see is obviously pockmarked
+
+[00:31:32] Art Bell:  
+Mm-hmm.
+
+[00:31:33] Larry Wilson:  
+with thousands of meteor craters.
 
 [00:31:35] Art Bell:  
 Yes.

@@ -1112,25 +1112,46 @@ Huh. That's a very good book, and he's one of only 200 people that can translate
 All right. Well, I guess that sort of follows where you're going at the moment, Richard. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [01:46:01] Caller 3:  
-Hi. I just like to make a comment. Sure. I do believe that there was a higher advanced civilization prior to the flood that's mentioned in the Bible. That they were destroyed because they were the original world order, and that there's a new world order that's attempting to present itself. Now, let me stop you there. Right. Okay.
+Hi. I just like to make a comment.
+
+[01:46:04] Art Bell:  
+Sure.
+
+[01:46:05] Caller 3:  
+I do believe that there was a higher advanced civilization prior to the flood that's mentioned in the Bible. That they were destroyed because they were the original world order, and that there's a new world order that's attempting to present itself. Now, a lot of the...
+
+[01:46:23] Richard C. Hoagland:  
+Let me stop you there, all right?
+
+[01:46:25] Caller 3:  
+Okay.
 
 [01:46:25] Richard C. Hoagland:  
-If you read the Egyptian texts, you know this stuff is written down. Scholars have decoded this. You know the hieroglyphs are no longer a mystery. We can actually read Egyptian. If you read the pyramid texts, if you read some of these earlier translations, the honest ones 100 years ago, what you find is that the so-called Sons of Horus, or the followers of Horus, believed that they were endowed and trusted by God, by Osiris, to reconstruct, to reconstitute, to rebuild a civilization, as rich and as astonishing as the original, from the Zeptepi, from the first time, from the catastrophe, from in some versions a flood. Right. All we're saying is that if you have a brotherhood believing in these traditions, and they are in the late 20th century, and they have the ability to assemble a technology that can go off planet and go to the moon and find archives of knowledge that that has not been ours for a very long time, it seems logical to say it's part of this longer tradition. And in fact, that's what the intended purpose of this whole exercise apparently was. Until it got sidetracked, and instead of making this knowledge available to the world and to mankind, a few people, a handful of people, have kept it for themselves and kept us all in the dark. Who ultimately paid for
+If you read the Egyptian texts, you know this stuff is written down. Scholars have decoded this. You know the hieroglyphs are no longer a mystery. We can actually read Egyptian. If you read the pyramid texts, if you read some of these earlier translations, the honest ones 100 years ago, what you find is that the so-called Sons of Horus, or the followers of Horus, believed that they were endowed and trusted by God, by Osiris, to reconstruct, to reconstitute, to rebuild a civilization, as rich and as astonishing as the original, from the Zeptepi, from the first time, from the catastrophe, from in some versions a flood.
 
-[01:47:58] Richard C. Hoagland:  
-The missions?
+[01:47:16] Caller 3:  
+Right.
+
+[01:47:17] Richard C. Hoagland:  
+All we're saying is that if you have a brotherhood believing in these traditions, and they are in the late 20th century, and they have the ability to assemble a technology that can go off planet and go to the moon and find archives of knowledge that that has not been ours for a very long time, it seems logical to say it's part of this longer tradition. And in fact, that's what the intended purpose of this whole exercise apparently was. Until it got sidetracked, and instead of making this knowledge available to the world and to mankind, a few people, a handful of people, have kept it for themselves and kept us all in the dark. Who ultimately paid for the missions?
 
 [01:48:00] Caller 3:  
-But I see all of that. The problem I have is that, according to the Bible, the Egyptian processes and the Egyptian mythology is all an apostate version of the original priesthood as it was presented by God. Now I can see that that's been perverted by some people, by a few who are trying to gain power. I don't know what the direction is with that, but I can see that either way that knowledge can be detrimental. Uh huh. If it if it's hidden from the populace, yeah, because that knowledge which
+But I see all of that. The problem I have is that, according to the Bible, the Egyptian processes and the Egyptian mythology is all an apostate version of the original priesthood as it was presented by God. Now I can see that that's been perverted by some people, by a few who are trying to gain power. I don't know what the direction is with that, but I can see that either way that knowledge can be detrimental.
 
-[01:48:40] Richard C. Hoagland:  
-Is hidden can then be used or misused in secrecy. but and I think that's what what we are what we are backtracking. Now, when people say we don't have proof, what we're finding in these documents, in these mission plans, the latitudes, longitudes, locations, the times of the landing, is this incredible ritualistic refrain of Isis, Osiris, and L. The fact that we flew there under that banner, with that patch as the emblem of the mission, the fact that the brotherhood in our midst, the fraternity that preserves this knowledge in its most pristine form, has identifiable members who were appointed to run and control and manage and direct every facet of the American space program, I'm not quite sure why people say we don't have proof. We have we have enough proof here to get a grand jury indictment if I were to present this in a court of law, because you have means, motive, and opportunity.
+[01:48:34] Art Bell:  
+Uh huh.
 
-[01:49:47] Caller 3:  
-You got
+[01:48:35] Caller 3:  
+If it if it's hidden from the populace. And so that little...
 
-[01:49:47] Richard C. Hoagland:  
-All three.
+[01:48:39] Richard C. Hoagland:  
+Yeah, because any knowledge which is hidden can then be used or misused in secrecy.
+
+[01:48:45] Caller 3:  
+Right.
+
+[01:48:46] Richard C. Hoagland:  
+And I think that's what what we are what we are backtracking. Now, when people say we don't have proof, what we're finding in these documents, in these mission plans, the latitudes, longitudes, locations, the times of the landing, is this incredible ritualistic refrain of Isis, Osiris, and L. The fact that we flew there under that banner, with that patch as the emblem of the mission, the fact that the brotherhood in our midst, the fraternity that preserves this knowledge in its most pristine form, has identifiable members who were appointed to run and control and manage and direct every facet of the American space program, I'm not quite sure why people say we don't have proof. We have we have enough proof here to get a grand jury indictment if I were to present this in a court of law, because you have means, motive, and opportunity. You got all three.
 
 [01:49:48] Art Bell:  
 Richard, all I'm trying to tell you in a kindly way is you're beginning to step on some toes.
