@@ -107,16 +107,16 @@ When I was activating the electrostatics and also the Tesla coil machinery and t
 Okay.
 
 [00:05:50] John Hutchison:  
-And I was using also RF generation equipment at four five five kilohertz.
+And I was using also RF generation equipment at 455 kilohertz.
 
 [00:05:57] Art Bell:  
 At four point... I'm sorry, say again?
 
 [00:05:59] John Hutchison:  
-Sorry, four five five?
+Sorry, 455?
 
 [00:06:02] Art Bell:  
-Four hundred and fifty-five kilohertz?
+455 kilohertz?
 
 [00:06:02] John Hutchison:  
 Hertz. Yeah.
