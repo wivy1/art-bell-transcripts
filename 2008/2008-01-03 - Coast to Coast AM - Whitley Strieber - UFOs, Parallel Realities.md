@@ -1422,7 +1422,7 @@ No, exactly. But what was different about it? We had no way to detect the differ
 And never to be forgotten, the testimony of a surgeon who got close to it with a scalpel, and it moved. I'll never forget that. All right, from the high desert, I'm Art Bell.
 
 [02:17:52] Art Bell:  
-Good morning, everybody. I am Art Bell in for George Noory. Well deserved vacation underway. Listen, a couple of weeks ago, Dr. Gary Ridenour sent me his book called simply "Pandemic." It's about the bird flu, and it just scared the hell out of me. So, tomorrow night's program is going to be scary, truly frightening, and with that in mind, decide to tune in or not. But I'm telling you right now, it is frightening. In a moment, Whitley Strieber will be right back with you.
+Good morning, everybody. I am Art Bell in for George Noory. Well-deserved vacation underway. Listen, a couple of weeks ago, Dr. Gary Ridenour sent me his book called simply "Pandemic." It's about the bird flu, and it just scared the hell out of me. So, tomorrow night's program is going to be scary, truly frightening, and with that in mind, decide to tune in or not. But I'm telling you right now, it is frightening. In a moment, Whitley Strieber will be right back with you.
 
 [02:18:30] Art Bell:  
 All right, Whitley, here we go again. Ready?

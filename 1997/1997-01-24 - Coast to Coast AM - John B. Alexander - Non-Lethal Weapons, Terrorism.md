@@ -1542,7 +1542,7 @@ The comment I have is you talked earlier about it was a non nuclear blast, but t
 Yes.
 
 [02:44:11] Caller 15:  
-And the thing I wanted to mention was I believe that is called a fuel air explosive.
+And the thing I wanted to mention was I believe that is called a fuel-air explosive.
 
 [02:44:17] Art Bell:  
 Didn't you hear me mention that?

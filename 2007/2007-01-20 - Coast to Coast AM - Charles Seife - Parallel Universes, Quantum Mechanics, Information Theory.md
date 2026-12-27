@@ -743,7 +743,7 @@ It would be manageable.
 Yes, but if we continue with nuclear power in the same direction we're going right now, I have concerns.
 
 [01:55:42] Charles Seife:  
-And you're right to be concerned. Now the question is, what is the lesser of two evils? Is coal fired plants, which are creating carbon dioxide and sulfur dioxide, better than nuclear waste, or worse than nuclear waste? And you know, a few years ago, it was pretty easy to say, you know, nuclear waste is worse. But even nowadays, I mean, with when we're recognizing how bad the global warming potential is, even green groups, which used to be against nuclear plants are saying, you know, that may be the lesser of two evils.
+And you're right to be concerned. Now the question is, what is the lesser of two evils? Is coal-fired plants, which are creating carbon dioxide and sulfur dioxide, better than nuclear waste, or worse than nuclear waste? And you know, a few years ago, it was pretty easy to say, you know, nuclear waste is worse. But even nowadays, I mean, with when we're recognizing how bad the global warming potential is, even green groups, which used to be against nuclear plants are saying, you know, that may be the lesser of two evils.
 
 [01:56:18] Art Bell:  
 By the way, how bad do you think? Where are you on this whole global warming question? I notice that scientists are falling like dominoes right now, and those that doubted those, all except for perhaps a few in the administration, are beginning to see the light, as it were.
