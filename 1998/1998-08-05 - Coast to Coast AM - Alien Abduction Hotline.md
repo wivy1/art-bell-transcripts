@@ -1287,7 +1287,7 @@ The boys were taken to Harborview Medical Center for observation and are reporte
 [01:44:58] George Lynn:  
 Ray Ford was fishing in a lake when his boat overturned, throwing him into the water. Investigators say he got caught on the anchor, which pulled him overboard and caused him to drown. Some of Ford's colleagues say they'll remember him as a guy who always got the job done.
 
-[01:45:12] Unknown Speaker 6:  
+[01:45:12] Unknown Speaker 6 (recording):  
 If he needed something, he would do it. And hard worker and actually excellent firefighter. Ray was the first one usually into a house.
 
 [01:45:20] George Lynn:  
@@ -2082,7 +2082,7 @@ This was not your garden variety bank robbery by any stretch. Certainly, it's pu
 [02:43:03] Eric Kirschner:  
 KeyBank spokesman Chris Arnold says the burglars were able to override the bank's alarm system and no one was there when the heist finally was discovered. Was Monday morning. This customer may have lost everything he kept in one safe deposit box.
 
-[02:43:14] Unknown Speaker 8:  
+[02:43:14] Unknown Speaker 8 (recording):  
 It's pretty shocking. To say the truth, because that's the reason you put stuff in a safety deposit to keep from you know losing it.
 
 [02:43:23] Eric Kirschner:  

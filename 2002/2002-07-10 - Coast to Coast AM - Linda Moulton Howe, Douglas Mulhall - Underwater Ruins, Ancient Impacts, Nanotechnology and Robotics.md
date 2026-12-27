@@ -319,9 +319,6 @@ Thank you, Art.
 [00:42:53] Art Bell:  
 Yeah, have a good night. She's right about that. So often not covered on the 6 o'clock news, huh? Never covered on the 6 o'clock news. The mystery off Cuba really deepens, and so do the crop circles.
 
-[00:44:57] Unknown Speaker 1:  
-Our Premiere
-
 [00:45:19] Art Bell:  
 You all remember the story about Pandora's box, right? Well, coming up, we have Pandora's box. We're going to be talking about nanotechnology, and it seems like science fiction. Problem? It isn't. It's happening now. Douglas Mulhall's work examines the transformative role of nanotechnology, robotics, genetics, and artificial intelligence. Then he'll explain how we might use such tools to cope with natural disasters and climate changes. He's one of the first journalists to describe the field of nanoecology, that would be the interface between nanotechnology and ecology. He's also co-authored work that depicts nanobacteria, an infectious bacterium whose discovery has stunned healthcare professionals, may lead to cures for diseases like arteriosclerosis. His experience in communications began with an advanced degree in journalism, progressed to documentary filmmaking, diversified into management, and he co-authored the first commercial television network in the new Republic of the Ukraine. Wow! He's produced a broad range of technology training manuals, contributed to media such as The Futurist, he has recently begun co-authoring microcommunications for environmental sensing. He has in-depth experience with the technology environment interface. He was managing director of the Hamburg Environmental Institute, a scientific assessment organization co-founded the first Brazilian institute to be devoted exclusively to water recycling. His hands-on work with natural disaster preparedness came from co-designing, building, and operating water recycling and flood control facilities in China and Brazil, China and Brazil, in cooperation with the European Commission and multinational companies. He was a contributing author to the book Green Business. He co-authored many related works, including the first green technology concept for the 2000 World Exposition, some of the first intelligent product guidelines for industry, and guide to tropical wastewater recycling. Up next, Pandora's box.
 
@@ -704,13 +701,13 @@ Using everything in its path to replicate.
 Using everything in his path to replicate and ultimately converting everything on Earth to gray goo. And it was brought up as long as 15 years ago by Eric Drexler in his books that he has so with such great foresight written about nanotechnology, for which he was roundly criticized for so many years, and now of course is being proven right. So yes, and there's been a huge discussion about it. For example, Bill Joy, who is the founder of the Unix language and a co-founder of Sun Microsystems, has made a very public and very helpful argument about these the dangers associated with this. He wrote a piece in Wired magazine that you know about. You know Why the Future Doesn't Need Us.
 
 [01:44:39] Art Bell:  
-All right. Okay. And help me out here. Suppose a scientist develops this self-replicating machine. He drops the test tube.
+All right. Okay. And help me out here. Suppose a scientist develops this self-replicating machine. He drops the test tube. Oops!
 
-[01:44:48] Unknown Speaker 1:  
-Oops!
+[01:44:49] Douglas Mulhall:  
+Oh!
 
 [01:44:50] Art Bell:  
-Oh, on the floor, the gray goo begins.
+On the floor, the gray goo begins.
 
 [01:44:53] Douglas Mulhall:  
 Right.
@@ -1253,15 +1250,18 @@ There actually are a lot of volunteers. For example, there were seven original v
 And that would be the path you would follow.
 
 [02:46:10] Douglas Mulhall:  
-That would be the path you can follow, but I would suggest to do or have someone do you do for you, or to use voice recognition to surf the net and find out as much as you can about the pros and cons of volunteering for these various experiments. There are naturally you know risks associated with them, and I would suggest you familiarize yourself with them.
+That would be the path you can follow, but I would suggest to do or have someone do you do for you, or to use voice recognition to surf the net and find out as much as you can about the pros and cons of volunteering for these various experiments. There are naturally you know risks associated with them.
+
+[02:46:30] Art Bell:  
+Of course.
+
+[02:46:30] Douglas Mulhall:  
+And I would suggest you familiarize yourself with them.
 
 [02:46:32] Art Bell:  
-All right, west of the Rockies, you're on the air with Douglas Mulhall.
+All right, west of the Rockies, you're on the air with Douglas Mulhall. Hello.
 
-[02:46:36] Caller 5:  
-Hello.
-
-[02:46:37] Unknown Speaker 2:  
+[02:46:37] Caller 5:  
 Hello.
 
 [02:46:37] Art Bell:  
