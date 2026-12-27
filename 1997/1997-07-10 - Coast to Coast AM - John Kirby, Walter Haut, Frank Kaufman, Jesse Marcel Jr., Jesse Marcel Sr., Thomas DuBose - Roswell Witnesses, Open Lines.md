@@ -3367,16 +3367,28 @@ That's a good point. I appreciate the call, sir. Thank you. We're woefully out o
 Yes, hi, Art. This is Diane from California.
 
 [03:22:04] Art Bell:  
-Hello, Diane. We have only seconds. Seconds.
+Hello, Diane. We have only seconds.
 
 [03:22:06] Caller 34 (Diane):  
-I just a couple of things and really quick. I wanted to tell you on your two experiments that we did telepathically.
+Seconds. I just a couple of things and really quick. I wanted to tell you on your two experiments that we did-
+
+[03:22:12] Art Bell:  
+Yes.
+
+[03:22:13] Caller 34 (Diane):  
+Telepathically.
 
 [03:22:14] Art Bell:  
 Yes.
 
 [03:22:14] Caller 34 (Diane):  
-I got a little concerned because it happened in the Southwest and Phoenix. I'm in California. You're in Nevada. Yep. Next one was in Vegas. And you've commented that you're thinking about doing it a third time.
+I got a little concerned because it happened in the Southwest and Phoenix. I'm in California. You're in Nevada.
+
+[03:22:20] Art Bell:  
+Yep.
+
+[03:22:20] Caller 34 (Diane):  
+Next one was in Vegas. And you've commented that you're thinking about doing it a third time.
 
 [03:22:26] Art Bell:  
 I am. Yes.

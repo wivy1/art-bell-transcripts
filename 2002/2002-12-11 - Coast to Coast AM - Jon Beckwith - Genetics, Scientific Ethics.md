@@ -251,7 +251,13 @@ Yep.
 And they just all of a sudden just appear, and you'd see the lines and the chemtrails, and they just keep coming.
 
 [00:34:44] Art Bell:  
-All right. Well, whether they're chemtrails or not, or just the jets flying maneuvers, would take some sort of analysis. But what you did say about the number of jets and aircraft in the air right now in our area, dead on the money. And thank you very much.
+All right. Well, whether they're chemtrails or not-
+
+[00:34:48] Caller 4 (Kathy):  
+Or just the jets flying maneuvers.
+
+[00:34:48] Art Bell:  
+Would take some sort of analysis. But what you did say about the number of jets and aircraft in the air right now in our area, dead on the money. And thank you very much.
 
 [00:34:58] Caller 4 (Kathy):  
 Believe it. I was just-

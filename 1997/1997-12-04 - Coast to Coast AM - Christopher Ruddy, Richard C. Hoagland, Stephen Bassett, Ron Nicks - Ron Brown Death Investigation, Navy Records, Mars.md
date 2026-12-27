@@ -569,10 +569,22 @@ You would think so.
 But in the last hour, you presented excellent evidence from Chris Ruddy, who, by the way, mutual friends have tried to arrange to put us together because of his investigations of Vince Foster's death, which we're going to get into later in the evening, which in turns out may in fact be connected with the NASA discussions that we're having. A lot of things that government appears should do, it doesn't do, for reasons that only come out 10, 20, 30, 40, 50 years later.
 
 [01:12:25] Art Bell:  
-It's true. It's true. All right, Richard, you have a website for the new listeners. What is what would you consider to be whether it's Mars or the Moon or even the more recent Mars pictures? What is the best evidence? If people go up to my website and jump over to yours right now, and they're around. What should they look for?
+It's true. It's true.
+
+[01:12:26] Richard C. Hoagland:  
+So-
+
+[01:12:26] Art Bell:  
+All right, Richard, you have a website for the new listeners. What is what would you consider to be whether it's Mars or the Moon or even the more recent Mars pictures? What is the best evidence? If people go up to my website and jump over to yours right now, and they're looking around, what should they look for?
 
 [01:12:47] Richard C. Hoagland:  
-Well, later tonight, in the next couple of hours, we're going to have a geologist who's part of our enterprise family on, Ron Nicks. I just want to give him a little lead here. Yep. Ron Nicks has been a geologist for over 35 years. He has numerous, you know, backgrounds in EPA and in engineering geology, and he's worked, you know, on contracts with the DOD, and he actually was a member of the staff of Parsons Engineering, the CEO of which was killed in the plane crash with Ron Brown a couple of years ago.
+Well, later tonight, in the next couple of hours, we're going to have a geologist who's part of our enterprise family on, Ron Nicks.
+
+[01:12:54] Art Bell:  
+I just want to give him a little lead here.
+
+[01:12:55] Richard C. Hoagland:  
+Yep. Ron Nicks has been a geologist for over 35 years. He has numerous, you know, backgrounds in EPA and in engineering geology, and he's worked, you know, on contracts with the DOD, and he actually was a member of the staff of Parsons Engineering, the CEO of which was killed in the plane crash with Ron Brown a couple of years ago.
 
 [01:13:17] Art Bell:  
 Really?

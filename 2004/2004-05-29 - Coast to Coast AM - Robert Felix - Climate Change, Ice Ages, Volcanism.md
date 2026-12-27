@@ -2117,10 +2117,10 @@ Well, I don't know. They, I don't think we'd have to go that far. You know, I th
 Alrighty, first-time caller line, you're on the air with Robert Felix. Hello. I think we just missed somebody. Wildcard line, you're on the air with Robert Felix. Hello. I'm not pushing the button. That's my fault. Wildcard line, I think you're on the air now with Robert Felix. Hello.
 
 [02:43:49] Caller 16:  
-Wow, I really like the idea of the grow lights on the moon.
+Wow, I really like the idea of the grow lights on the moon. Pretty cool.
 
 [02:43:55] Art Bell:  
-It was pretty cool.
+Yeah, it was pretty cool.
 
 [02:43:56] Caller 16:  
 I was wondering if I don't know if you're familiar with Earthship style housing.
@@ -2135,7 +2135,13 @@ Yes. I was wondering if Robert knew about that kind of housing. If it was say in
 Well, I would think that the Southwest being relatively okay, at least perhaps so, with what Robert has said, that that kind of housing might be very efficient, right?
 
 [02:44:34] Robert Felix:  
-I do. I have a friend who's getting ready to build an earthship house in Taos, and yes, I think that because they're so self-sufficient, I think that would be a great idea.
+I do. I have a friend who's getting ready to build an earthship house in Taos.
+
+[02:44:39] Art Bell:  
+Uh-huh.
+
+[02:44:39] Robert Felix:  
+And yes, I think that because they're so self-sufficient, I think that would be a great idea.
 
 [02:44:45] Art Bell:  
 I wonder if it'll hum. East of the Rockies, you're on the air with Robert Felix. Hello.

@@ -1247,7 +1247,7 @@ Hi, this is David Phoenix.
 Hi,
 
 [01:03:40] Caller 16 (David):  
-You on KFYI?
+Listening to you on KFYI.
 
 [01:03:41] Art Bell:  
 Yes, sir.
