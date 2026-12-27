@@ -2370,7 +2370,7 @@ Wendy, can I say that?
 Oh, you can. You say now whatever you want to say about chemtrails. Go ahead.
 
 [02:37:05] Dannion Brinkley:  
-Everybody from listening to Art Bell and Robert Ghostwolf and people talking about chemtrails and government conspiracies and William
+Everybody from listening to Art Bell and Robert Ghost Wolf and people talking about chemtrails and government conspiracies and William
 
 [02:37:12] Art Bell:  
 William Thomas is a name that really has to be mentioned.

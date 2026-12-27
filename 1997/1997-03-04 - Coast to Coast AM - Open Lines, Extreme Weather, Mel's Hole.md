@@ -5715,4 +5715,4 @@ Do it.
 Look skyward, America, and stay safe.
 
 [03:30:08] Art Bell:  
-Look skyward and stay safe. That's good advice, because there's really something to see up there. Go take a look. That's it, folks. I'm afraid that's it. So, from Mister Triilateral to the world, good night, cosmos.
+Look skyward and stay safe. That's good advice, because there's really something to see up there. Go take a look. That's it, folks. I'm afraid that's it. So, from Mister Trilateral to the world, good night, cosmos.

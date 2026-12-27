@@ -485,7 +485,7 @@ Correct.
 Mm-hmm.
 
 [00:33:57] Leonard G. Horowitz:  
-So, you know, going back to why did Ebola Kickwit break out?
+So, you know, going back to why did Ebola Kikwit break out?
 
 [00:34:01] Art Bell:  
 Yes.

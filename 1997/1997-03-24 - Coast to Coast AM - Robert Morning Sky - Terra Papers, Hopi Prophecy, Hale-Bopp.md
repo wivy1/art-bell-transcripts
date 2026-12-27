@@ -128,13 +128,13 @@ I think the last posting we put on a paper that I had released last year on what
 Nangasohu.
 
 [00:26:10] Robert Morning Sky:  
-Okay, Nangasohu. Now this kachina figure, and very quickly let me let your audience know that cachinas do not represent gods. They are not cachina dolls, the misnomer that's used in the tourist market today. They are representations of figures that we see, and by we I mean the Hopi. We see them in nature everywhere. The wind has a cachina, the bear, the eagle, everything has a spirit, a breath, an essence.
+Okay, Nangasohu. Now this kachina figure, and very quickly let me let your audience know that kachinas do not represent gods. They are not kachina dolls, the misnomer that's used in the tourist market today. They are representations of figures that we see, and by we I mean the Hopi. We see them in nature everywhere. The wind has a kachina, the bear, the eagle, everything has a spirit, a breath, an essence.
 
 [00:26:40] Art Bell:  
 Right.
 
 [00:26:40] Robert Morning Sky:  
-And this is the cachina. Now there are families of cachinas. There are animal cachinas, there are bird cachinas, there are star cachinas. In other words, several cachinas that represent the spirit of various different stars.
+And this is the kachina. Now there are families of kachinas. There are animal kachinas, there are bird kachinas, there are star kachinas. In other words, several kachinas that represent the spirit of various different stars.
 
 [00:26:56] Art Bell:  
 Okay.

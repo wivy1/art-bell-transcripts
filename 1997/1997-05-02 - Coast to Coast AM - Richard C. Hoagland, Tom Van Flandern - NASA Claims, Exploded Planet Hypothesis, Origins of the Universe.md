@@ -971,7 +971,7 @@ Our show we did on that?
 Yes, I do.
 
 [01:25:20] Richard C. Hoagland:  
-And the web stuff and the letters that came in from academics and the question, Doctor Squires, isn't this close to plagiarism? What about Hoagland's paper, et cetera, et cetera?
+And the web stuff and the letters that came in from academics and the question, Doctor Squyres, isn't this close to plagiarism? What about Hoagland's paper, et cetera, et cetera?
 
 [01:25:29] Richard C. Hoagland:  
 I in deep in the halls of NASA has known Europa is stunningly important and interesting for the entire lifetime of these proposals. They just didn't learn about it on April 9th when the world got to see the excitement. This has been bubbling, pun intended, beneath the ice for months and months and months for years. All right. So the idea that this set of proposals was not tailored to take full advantage of the most extraordinarily interesting suspicions and to advance the story. 
