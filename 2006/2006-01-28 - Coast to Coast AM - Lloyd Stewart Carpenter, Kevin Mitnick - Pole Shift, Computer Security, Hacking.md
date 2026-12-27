@@ -1481,7 +1481,7 @@ Right.
 Well, I mean in cities, I was recently in Washington, D.C., and it's like anywhere in this like five five square blocks, they had like public wireless internet. So basically, what they're doing is they're making internet available wirelessly to anybody in the area, but even with WEP, with their software out there, because of the weaknesses of that protocol, anybody with a laptop in the right software, it just takes 20 minutes to crack the key.
 
 [01:51:16] Art Bell:  
-Oh my gracious! Five to twenty minutes. So all these wireless hot points are sort of hotspots are sort of a magnet for modern computer pickpockets. Only now it's easier, and the pickpocket doesn't have to actually put his hand anywhere near the guy's pocket, so to speak.
+Oh my gracious! 5 to 20 minutes. So all these wireless hot points are sort of hotspots are sort of a magnet for modern computer pickpockets. Only now it's easier, and the pickpocket doesn't have to actually put his hand anywhere near the guy's pocket, so to speak.
 
 [01:51:38] Kevin Mitnick:  
 Right, and you have to think about like a lot of businesses. I was recently at my doctor's office, and I turned on my computer and Windows has a thing called the Wireless Zero Configuration Utility. So what happens is if it sees a wireless access point and your card is you know and it's scanning and finds one, pops up and says, "Oh, I found a wireless network. Do you want to connect?"

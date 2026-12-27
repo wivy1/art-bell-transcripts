@@ -2184,7 +2184,7 @@ Well, there would be positive things. For example, right now, I don't think peop
 They don't think they're going to be around to worry about.
 
 [02:40:08] Art Bell:  
-Being honest, yeah. To be really brutally honest, most people know damn well they're not going to be here in a hundred years. So, who the hell cares? And
+Being honest, yeah. To be really brutally honest, most people know damn well they're not going to be here in 100 years. So, who the hell cares? And
 
 [02:40:15] Ronald Klatz:  
 When do people become philosophical? They become philosophical after the age of 35 or 40.

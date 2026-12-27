@@ -104,7 +104,7 @@ Hello.
 Hello.
 
 [00:31:24] Caller 3 (Paul):  
-Yeah, I'm Paul from Columbia. Thirty years-
+Yeah, I'm Paul from Columbia. 30 years-
 
 [00:31:28] Art Bell:  
 Columbia, what? South Carolina?

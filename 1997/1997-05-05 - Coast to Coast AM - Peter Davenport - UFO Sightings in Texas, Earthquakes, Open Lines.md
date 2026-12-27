@@ -3135,7 +3135,7 @@ We have no.
 It failed.
 
 [02:40:32] Art Bell:  
-We have no model that will sufficiently tell us what's going on with Mother Earth right now and our environment, and so we have no way of knowing. But I think anybody with a clear head and ten seconds to think about things quietly will realize that we are headed for a big disaster here.
+We have no model that will sufficiently tell us what's going on with Mother Earth right now and our environment, and so we have no way of knowing. But I think anybody with a clear head and 10 seconds to think about things quietly will realize that we are headed for a big disaster here.
 
 [02:40:50] Caller 51:  
 Yeah, and it doesn't matter what your other issues are. You know, whether it's gun control or feminism or what. If you don't clean up the earth, you're not going to be alive.

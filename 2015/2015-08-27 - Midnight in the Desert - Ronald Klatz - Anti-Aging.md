@@ -374,7 +374,7 @@ It's not L.A.
 What? What? What is it? All right, I don't know that.
 
 [00:30:56] Ronald Klatz:  
-How about Bergen County, New Jersey? The Bergen County women. If you're a woman living in Bergen County, chances are you're Asian. Chances are you are college educated. Chances are you have a management degree, a job in management, and that you follow a anti-aging lifestyle or a Chinese traditional Chinese medicine lifestyle of advanced prevention. And that has led to a life expectancy for the Asian County Ladies, and this has been published by Harvard University and by the State of New Jersey, of a life expectancy of ninety-one and a half years of age. That's for women.
+How about Bergen County, New Jersey? The Bergen County women. If you're a woman living in Bergen County, chances are you're Asian. Chances are you are college educated. Chances are you have a management degree, a job in management, and that you follow a anti-aging lifestyle or a Chinese traditional Chinese medicine lifestyle of advanced prevention. And that has led to a life expectancy for the Asian County Ladies, and this has been published by Harvard University and by the State of New Jersey, of a life expectancy of 91.5 years of age. That's for women.
 
 [00:31:43] Art Bell:  
 All right.

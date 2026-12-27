@@ -328,7 +328,7 @@ Oh my God!
 Really.
 
 [00:46:01] Art Bell:  
-At the exact time, twenty years-
+At the exact time, 20 years-
 
 [00:46:04] Caller 2 (Pat):  
 Yes.

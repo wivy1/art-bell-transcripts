@@ -756,7 +756,7 @@ I'm retired now, that's why I can talk about it.
 How about you, doctor?
 
 [01:23:43] R. Leo Sprinkle:  
-I'll be seventy in August.
+I'll be 70 in August.
 
 [01:23:45] Caller 1:  
 Well, see that.

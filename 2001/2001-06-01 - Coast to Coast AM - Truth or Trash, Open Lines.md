@@ -3202,7 +3202,7 @@ One carat. It never came out, and my parents kept checking every time I went to 
 I'm sure they did. Oh my god,
 
 [02:04:28] Caller 70 (Vic):  
-Nightmare! It never came out. Well, about six years ago, yeah, ten years.
+Nightmare! It never came out. Well, about 6 years ago, yeah, 10 years.
 
 [02:04:34] Art Bell:  
 There's more.

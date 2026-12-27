@@ -2075,7 +2075,7 @@ I would suggest if you have money in a credit union, understand that it's tied t
 Hmm.
 
 [02:36:14] Andrew Gause:  
-If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or thirty-year.
+If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in 30-year bonds or 30-year.
 
 [02:36:29] Caller 11:  
 Right. So what? What are you saying that for a small, very small? For I own my own home. Does that matter?

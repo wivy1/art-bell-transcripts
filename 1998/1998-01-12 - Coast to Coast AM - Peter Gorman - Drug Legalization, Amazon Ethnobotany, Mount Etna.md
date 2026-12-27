@@ -353,7 +353,7 @@ Of someone who, for instance, maybe I've got sisters and they don't even know wh
 Sure.
 
 [00:38:24] Peter Gorman:  
-So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, thirty years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were 30 years ago. What we're doing doesn't work, at all. Anything has to be-
+So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, 30 years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were 30 years ago. What we're doing doesn't work, at all. Anything has to be-
 
 [00:38:57] Art Bell:  
 Better. Better.
