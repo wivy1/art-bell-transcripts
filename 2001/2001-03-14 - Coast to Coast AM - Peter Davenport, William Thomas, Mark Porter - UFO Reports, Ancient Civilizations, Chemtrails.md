@@ -1082,55 +1082,55 @@ Yeah, it kind of does. And let's see, what else was I going to ask? Oh, well, I 
 [02:17:44] William Thomas:  
 This would be very inert, actually, and as far as my engineer could say, would cause no harm to the engine or no danger at all. Of course, your main danger as a fueler is breathing the ethylene dibromide carcinogens and the some dozen benzene products in that fuel. We have many reports of fuelers in the Air Force and civil aviation becoming ill from the fuel additives.
 
-[02:18:04] Caller 8:  
+[02:18:04] Caller 7 (Red):  
 Okay. Well, I appreciate your time.
 
 [02:18:07] Art Bell:  
 All right. Thank you very much for the call and take care. First-time caller line, you're on the air with William Thomas. Hi.
 
-[02:18:13] Caller 9 (Crazy Lou):  
+[02:18:13] Caller 8 (Crazy Lou):  
 Hi, Art. Hi, Will. This is Crazy Lou in Cleveland, Ohio.
 
 [02:18:15] Art Bell:  
 Yes, sir.
 
-[02:18:16] Caller 9 (Crazy Lou):  
+[02:18:16] Caller 8 (Crazy Lou):  
 Just want to ask a couple quick questions. This is related to the aluminum. Okay, are you familiar with studies, especially around the poles, where they're in dark for a certain time of the year, about sunlight and depression, that kind of thing?
 
 [02:18:34] William Thomas:  
 The SAD syndrome.
 
-[02:18:36] Caller 9 (Crazy Lou):  
+[02:18:36] Caller 8 (Crazy Lou):  
 Yeah.
 
 [02:18:36] William Thomas:  
 Sure.
 
-[02:18:37] Caller 9 (Crazy Lou):  
+[02:18:37] Caller 8 (Crazy Lou):  
 Okay. Would blocking the transmission of sunlight? I mean, could that play into society's degradation, the school shootings? Has there been any kind of studies to that?
 
 [02:18:51] William Thomas:  
 I don't believe so. We're talking perhaps a 1% decrease, something that would not be noticeable to the humans physiologically. However, I am extremely concerned that if underline if aluminum and or barium or other chemicals are being sprayed into the atmosphere in the quantities suggested by the international panel on climate change, which calls for 10 million tons of this stuff to be sprayed, these chemicals will enhance the conduction of electromagnetic radiation.
 
-[02:19:28] Caller 9 (Crazy Lou):  
+[02:19:28] Caller 8 (Crazy Lou):  
 I was gonna ask that next.
 
 [02:19:30] William Thomas:  
 And now you're into mood effects, disorientation, cognitive impairment, things like that. Not only from HAARP, which we're all concerned about, the big transmitter up in Alaska, which is infrequently turned on at very high levels for tests and then shut down again. I'm even more concerned about the electromagnetic smog emanating from cities all over North America and around the Northern Hemisphere.
 
-[02:20:01] Caller 9 (Crazy Lou):  
+[02:20:01] Caller 8 (Crazy Lou):  
 Right.
 
 [02:20:01] William Thomas:  
 And this smog is the single biggest pollutant on this planet. And if it's interacting with chemicals in the atmosphere, I'm very concerned at human health and mental effects.
 
-[02:20:15] Caller 9 (Crazy Lou):  
+[02:20:15] Caller 8 (Crazy Lou):  
 With this aluminum being so small, what are the chances of it actually reaching the earth and acting as a as an irritant to lungs, causing the flu-like symptoms? I guess you could call it.
 
 [02:20:32] William Thomas:  
 would think that it would actually be quite small. The Hughes patent says that the aluminum ought to stay in the atmosphere for up to a year because it is so light. But again, my Alcoa engineer says actually it would come down quite quickly. It would probably not affect most of us because it would be dispersed, as you can appreciate, over a wide area. However, people who are immune compromised, people who have multiple chemical sensitivities, people suffering from asthma and allergies, which is a large percentage of the population, might be particularly sensitive to this aluminum. I believe that there's something else going on here, and in fact, we are seeing the primary culprit for the fatigue, the disorientation, the drowsiness, abdominal pain, diarrhea, swelling of the joints and muscles. These are all symptoms, not only of aluminum poisoning, but more particularly of fungal infection. And I believe that there is a fungal component, an inadvertent, unintended fungal component to the chemtrail spraying.
 
-[02:21:48] Caller 9 (Crazy Lou):  
+[02:21:48] Caller 8 (Crazy Lou):  
 Is there any evidence linking like the biohazard material and the aluminum, or are they totally separate? Do you think?
 
 [02:21:57] William Thomas:  
@@ -1157,55 +1157,55 @@ Well, it's more than athlete's foot. We have Aspergillus, Penicillium and Fusari
 [02:23:34] Art Bell:  
 I know. I don't even want to hear it. A wild card line. You're on the air with William Thomas. Hello.
 
-[02:23:40] Caller 10:  
+[02:23:40] Caller 9:  
 Hello.
 
 [02:23:41] Art Bell:  
 Yes, sir.
 
-[02:23:41] Caller 10:  
+[02:23:41] Caller 9:  
 Oh yeah. I heard you talking earlier about the Senate knowing about a lot of this.
 
 [02:23:50] Art Bell:  
 Congress, congressional testimony. Yes. Exactly. About about the American public having been exposed. Test dummies.
 
-[02:23:57] Caller 10:  
+[02:23:57] Caller 9:  
 Right.
 
 [02:23:57] Art Bell:  
 That's right.
 
-[02:23:58] Caller 10:  
+[02:23:58] Caller 9:  
 Well, I have that book sitting in front of me. I ordered it through Joyce Riley, Captain Joyce Riley from the Air Force, and it's a 300-page report. And the things in this book would make your head spin. Of the things that we have been tested.
 
 [02:24:14] Art Bell:  
 I know.
 
-[02:24:14] Caller 10:  
+[02:24:14] Caller 9:  
 Upon.
 
 [02:24:14] Art Bell:  
 I know. I know. I mean, people say, and I was one of them. The U.S. would never do anything like that to its own people. Sad truth is, they have.
 
-[02:24:24] Caller 10:  
+[02:24:24] Caller 9:  
 They sure have.
 
 [02:24:25] Art Bell:  
 So it makes what we're hearing right now not really so out of bounds and wild, does it?
 
-[02:24:31] Caller 10:  
+[02:24:31] Caller 9:  
 No, it doesn't. This is. I was ridiculed for talking about things like this, so I'm like, okay, I'm really going to find out about this. I ordered the Senate subcommittee report. Yeah. On biological testing involving human subjects by the Department of Defense.
 
 [02:24:46] Art Bell:  
 I know.
 
-[02:24:47] Caller 10:  
+[02:24:47] Caller 9:  
 And I wanted to get the history of this before I started babbling on about it. So the thing I find very interesting is is one of the biggest pharmaceutical companies in the world, which is Merck Pharmaceutical, is linked in with the Department of Defense, Pfizer, tons of pharmaceutical companies.
 
 [02:25:07] Art Bell:  
 What a surprise!
 
-[02:25:08] Caller 10:  
+[02:25:08] Caller 9:  
 Yeah, exactly. So, if people, your very intelligent listeners out there, which I'm hugely impressed with all the time, should find out the histories of these things, they do exist. And like I said, I got it from Joyce Riley from her website.
 
 [02:25:25] Art Bell:  
@@ -1223,43 +1223,43 @@ greatly enhance.
 [02:27:26] Art Bell:  
 But you know, Will, we don't have anything to worry about because we all know that American scientists and the scientists around the world would never, never do anything without telling all of us first. Another light moment. East of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:27:43] Caller 11 (John):  
+[02:27:43] Caller 10 (John):  
 Good morning, Art. Good morning, Will.
 
 [02:27:45] William Thomas:  
 Morning.
 
-[02:27:46] Caller 11 (John):  
+[02:27:46] Caller 10 (John):  
 My name is John. I'm in Jacksonville, Florida.
 
 [02:27:49] Art Bell:  
 Jacksonville, Florida. Okay.
 
-[02:27:50] Caller 11 (John):  
+[02:27:50] Caller 10 (John):  
 I first off, Art, I'd like to say I saw you on the Today Show. I loved what you did with your book and Matt. A lot of us out here been praying for you and your family.
 
 [02:28:01] Art Bell:  
 Thank you.
 
-[02:28:02] Caller 11 (John):  
+[02:28:02] Caller 10 (John):  
 Will, uh, my stepfather was a flight training instructor, Pensacola NAS. I've been around military bases all my life. I have never ever seen any kind of trails like these trails until they started happening a few years ago.
 
 [02:28:21] Art Bell:  
 I take it you have seen them by now, right?
 
-[02:28:24] Caller 11 (John):  
+[02:28:24] Caller 10 (John):  
 Yes, sir. I see them over Jacksonville all the time. They're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
 
 [02:28:53] Art Bell:  
 Chaff. Chaff. Yes, radar chaff
 
-[02:28:56] Caller 11 (John):  
+[02:28:56] Caller 10 (John):  
 to drop and confuse incoming missiles.
 
 [02:28:58] Art Bell:  
 That's right.
 
-[02:28:59] Caller 11 (John):  
+[02:28:59] Caller 10 (John):  
 And I was just wondering if, if this aluminum powder, if there's some way they could be using it to test some sort of space-based tracking system, or some sort of radar tracking system that's ground-based.
 
 [02:29:10] Art Bell:  
@@ -1328,19 +1328,19 @@ Probing the Chemtrails Conundrum."
 [02:34:38] Art Bell:  
 All right. So you've got a book. You've got a video. You can order either one or both at 1-800-898-0284. Now that's a daytime number, probably nine to five, something like that. That's it. 1-800-898-0284. All right, back to the phone lines. West of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:34:58] Caller 12 (Mark):  
+[02:34:58] Caller 11 (Mark):  
 Good morning, Art. Good morning, Will. My name is Mark, and I'm in Newport, Oregon.
 
 [02:35:01] Art Bell:  
 Yes, sir.
 
-[02:35:01] Caller 12 (Mark):  
+[02:35:01] Caller 11 (Mark):  
 I wanted to say something before I ask my question, and I'll get off the line and listen to the answer. I just wanted to. I'm kind of shocked at what Bush is going back on and taking care of the pollution, and I urge everybody to get up tomorrow morning and call whoever and do something about it, your congressman or whatever, and just keep on that. My question is, I'm not a scientist, but I'm wondering if the aluminum could just be part of the equation, and if it can be manipulated by, say, Harp or anything else, and be part of a scenario, since it took a lot more than one thing to mess up the planet.
 
 [02:35:29] Art Bell:  
 All right, Will.
 
-[02:35:32] Caller 12 (Mark):  
+[02:35:32] Caller 11 (Mark):  
 Of course,
 
 [02:35:33] William Thomas:  
@@ -1355,79 +1355,79 @@ Oh, absolutely. I've interviewed Dr. Bernard Eastlund and have examined his pate
 [02:37:14] Art Bell:  
 People say you're crazy as a loon, but you're not because the Russians actually offered to produce a cyclone to put out the fires in Southeast Asia. They said they'd do one for free, and after that, they charge for it. I mean, they really did do that. That's the truth. People tend to not believe this sort of thing, and and our president. Read my lips. No new energy. All right. First-time caller line. You're on the air with William Thomas. Hello. Hello.
 
-[02:37:40] Caller 13 (Rick):  
+[02:37:40] Caller 12 (Rick):  
 Hello, Art.
 
 [02:37:41] Art Bell:  
 Yes. Yes. On the air. On the air.
 
-[02:37:42] Caller 13 (Rick):  
+[02:37:42] Caller 12 (Rick):  
 Good morning, Art and Will. This is Rick from Yakima, Washington. Watched and witnessed the tic-tac-toe here over our skies many of times, but I've got another quick little story for you, and my soften the blow for what President Bush is doing on the carbon monoxide right now. My brother-in-law is a Ford mechanic taking an EPA test for emissions control here in the state of Washington, which they are going to eventually here make us all do throughout the entire state. His instructor was telling them about knock gas. Have you ever heard of that, Art?
 
 [02:38:24] Art Bell:  
 Not gas?
 
-[02:38:25] Caller 13 (Rick):  
+[02:38:25] Caller 12 (Rick):  
 Knock gas.
 
 [02:38:26] Art Bell:  
 No.
 
-[02:38:27] Caller 13 (Rick):  
+[02:38:27] Caller 12 (Rick):  
 Knock gas is produced by clean burning engines. The cleaner the engine, the more the knock gas produced. It's also produced by diesel truck motors when they overheat by climbing mountain passes. This instructor told my brother-in-law that knock gas is a hundred times worse than carbon monoxide, and what knock gas is doing is causing asthma in children and older Americans.
 
 [02:38:55] Art Bell:  
 Do you know there's an epidemic of asthma now?
 
-[02:38:57] Caller 13 (Rick):  
+[02:38:57] Caller 12 (Rick):  
 I do. I've been listening to the radio programs and TV here lately. I'm so glad I had an opportunity to call and tell you this. They he told my brother-in-law that in this class that they have monitors for knock gas in Spokane, Washington, and Vancouver, Washington, not gas. The problem with it is it settles in at under 1,500-foot level, and it is not activated and dangerous until it is hit by sunlight. And that's my little story, Art. If I could get your email address, my brother-in-law said he would email this information to you.
 
 [02:39:37] Art Bell:  
 All right, sure, simple. Art Bell at mindspring.com.
 
-[02:39:40] Caller 13 (Rick):  
+[02:39:40] Caller 12 (Rick):  
 Mindspring.
 
 [02:39:41] Art Bell:  
 Mm-hmm. Art Bell, A-R-T-B-E-L-L, lowercase at mindspring.com. That's it. All right.
 
-[02:39:48] Caller 13 (Rick):  
+[02:39:48] Caller 12 (Rick):  
 Thank you, Art.
 
 [02:39:49] Art Bell:  
 All right, thank you very much, and take care. Wildcard line, you're on the air with William Thomas. Good morning.
 
-[02:39:54] Caller 14 (Tim):  
+[02:39:54] Caller 13 (Tim):  
 Good morning, gentlemen. Art, William, uh, Learjet Tim from Cold Lake, Alberta, the airbase.
 
 [02:39:59] Art Bell:  
 Yes.
 
-[02:40:00] Caller 14 (Tim):  
+[02:40:00] Caller 13 (Tim):  
 20 years of living on Canadian airbases. Well, I landed in Tribute Bay in my ultralight back in the '80s. Flew across from Comox, Cumberland,
 
 [02:40:09] William Thomas:  
 Sure.
 
-[02:40:10] Caller 14 (Tim):  
+[02:40:10] Caller 13 (Tim):  
 and landed on Tribute. What a beautiful beach! But what I want to get out here. My question is: It's interesting about this aluminum. I hadn't heard that before in these contrails out here in the prairies in Alberta. Haven't seen any. There's a lot of KC-10s and 135s that go through here. You know all the exercises we have with Maple Flag, huge joint, two months a year,
 
-[02:40:30] Caller 15:  
-right?
+[02:40:30] William Thomas:  
+Right.
 
-[02:40:30] Caller 14 (Tim):  
-Spring. But I'm wondering. There's another issue on the West Coast, and it's dear to the heart of politicians and law enforcement in the United States, and it's the marijuana that is grown in British Columbia in huge amounts that's making across the border and
+[02:40:30] Caller 13 (Tim):  
+Spring. But I'm wondering. There's another issue on the West Coast, and it's dear to the heart of politicians and law enforcement in the United States, and it's the marijuana that is grown in British Columbia in huge amounts that's making across the border and being distributed.
 
 [02:40:46] Art Bell:  
-aware of that. How does it relate to what we're talking about?
+Yeah, we're aware of that. How does it relate to what we're talking about?
 
-[02:40:50] Caller 14 (Tim):  
+[02:40:50] Caller 13 (Tim):  
 Well, are they spraying? I'm just wondering. Are they spraying? Is this drug spraying that's going on the West Coast?
 
 [02:40:54] Art Bell:  
 Oh,
 
-[02:40:55] Caller 14 (Tim):  
+[02:40:55] Caller 13 (Tim):  
 Because it seems like the contrails there are more than anywhere else.
 
 [02:40:58] Art Bell:  
@@ -1437,13 +1437,19 @@ All right. Well, the problem with that theory is that the spraying appears to be
 Yes. And again, drug spraying, as we see down in South America, that's a low-level spray application. The U.S. Air Force has C-130s equipped to do this, and that's very low-level, concentrated spray. So I don't believe that this is
 
 [02:41:22] Art Bell:  
-Not at all
+Not at all.
 
 [02:41:22] William Thomas:  
-drug spraying from 25,000 feet.
+drug spraying
+
+[02:41:23] Art Bell:  
+Yeah.
+
+[02:41:23] William Thomas:  
+from 25,000 feet.
 
 [02:41:24] Art Bell:  
-Right. Right. Not. Not at all like contrails. Not.
+Right. Right. Not. Not at all like chemtrails. Not even-
 
 [02:41:26] William Thomas:  
 And also, sir, we have recent reports and very compelling photographs coming in from Edmonton.
@@ -1451,43 +1457,43 @@ And also, sir, we have recent reports and very compelling photographs coming in 
 [02:41:33] Art Bell:  
 All right, east of the Rockies. You're on the air with William Thomas. Hello.
 
-[02:41:37] Caller 16 (John):  
+[02:41:37] Caller 14 (John):  
 Hello, Art and Will.
 
 [02:41:38] Art Bell:  
 Hi.
 
-[02:41:39] Caller 16 (John):  
+[02:41:39] Caller 14 (John):  
 How y'all doing? My name is John. I'm calling from Birmingham.
 
 [02:41:42] Art Bell:  
 Yes, John.
 
-[02:41:42] Caller 16 (John):  
+[02:41:42] Caller 14 (John):  
 And I was I have a sort of a two-part call. One was a little information. It may not be that big a deal, but here in Birmingham during the Gulf War and prior to that, there was a Phantom unit at our airport, and then shortly after the Gulf War, it was converted to be a tanker unit. And there's also a Hayes aircraft place where they repair those tankers here at our airport. And I've seen the Kim trails as well myself here, and I just didn't know if that would be information that would be useful or not. And the second part of my call was a question. My wife has a medical problem where she gets very, very dizzy and mentally disoriented, and it's gotten so bad that she's had to cut back the amount that she works drastically. She gets very dizzy; she can't walk well. We've gone to the neurologist about this repeatedly. They can't figure out what it is. We've, you know, tried cutting things out of our diet and all kinds of things, and they've done all kind of tests and can't find it. And Will mentioned that dizziness was one of the symptoms, and disorientation was some of the things that had been noted in relation to this phenomenon. And I was going to ask for maybe, possibly, some more information regarding that.
 
 [02:43:04] William Thomas:  
 Certainly. First, the tanker that you mentioned-were they painted the usual camouflage or gray?
 
-[02:43:11] Caller 16 (John):  
+[02:43:11] Caller 14 (John):  
 No, they're like white or almost white.
 
 [02:43:14] William Thomas:  
 Really?
 
-[02:43:15] Caller 16 (John):  
+[02:43:15] Caller 14 (John):  
 Yes.
 
 [02:43:17] William Thomas:  
 I would dearly love to see some photographs of those aircraft on the ground.
 
-[02:43:20] Caller 16 (John):  
+[02:43:20] Caller 14 (John):  
 Well, I've seen them when you drive to our airport. You can-they have a fence, but it doesn't completely block your view. You can see them in where they're working in them. That's what they look like.
 
 [02:43:30] Art Bell:  
 Well, if are-are you able to get close enough to get photographs
 
-[02:43:36] Caller 16 (John):  
+[02:43:36] Caller 14 (John):  
 through the fence? It's possible. It's possible. And the other thing, why I thought that might be important information to y'all, because I believe I heard Will earlier say something that it seemed that they may have been concentrating the sprays more on the weekends, and since the unit here, you know, is a National Guard unit, I thought you know that might tie in.
 
 [02:43:59] William Thomas:  
@@ -1496,13 +1502,13 @@ Yeah, white is not a military designation for standard military designation for 
 [02:44:17] Art Bell:  
 They might chase you around, but that's the worst of it. Yeah, they don't like people pointing cameras through fences at military installations, but you have every right really to do that if it's something you're able to do without you know breaking the law. West of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:44:35] Caller 17 (Lee):  
+[02:44:35] Caller 15 (Lee):  
 Hello, it's Lee East of Seattle.
 
 [02:44:37] Art Bell:  
 Yes, sir.
 
-[02:44:37] Caller 17 (Lee):  
+[02:44:37] Caller 15 (Lee):  
 I just wanted to talk about the medical effects, and I think it's very likely he's onto something here with these metalized particles, and whether or not they might all be aluminum or some other metalized particle. If they're very small, also we were discussing them being sprayed at maybe twenty-five, thirty thousand feet. This is well within the mixing zone of you know 60,000-foot thunderstorms. So regardless of how small these are, they would come down into the weather zone if that's the case, and we would be breathing them at some point. And I think we should consider the fact that you know mesothelioma and these other lung diseases caused by very small particulates that cause lung cancer. This type of particle inhaled into the lung, if it's this small, could very easily, I think, cause something like that also.
 
 [02:45:25] William Thomas:  
@@ -1598,13 +1604,13 @@ I'm not sure we can change minds. We certainly need to get this into the public 
 [02:58:07] Art Bell:  
 Yeah, the hard evidence. I agree with you. All right, back to the phones. First-time caller line, you're on the air with William Thomas. Hi.
 
-[02:58:14] Caller 18 (Ray):  
+[02:58:14] Caller 16 (Ray):  
 Yes, this is Ray in Houston.
 
 [02:58:16] Art Bell:  
 Hello, Ray.
 
-[02:58:16] Caller 18 (Ray):  
+[02:58:16] Caller 16 (Ray):  
 And I had a quick question. If the chemtrails are as extensive as it sounds to me, like they are, what would be the extent of their nighttime spraying, where you wouldn't be able to see it as easily? If they're really trying to cover this up, and they're not admitting to it. Why would they not spray at night?
 
 [02:58:37] Art Bell:  
@@ -1616,37 +1622,37 @@ Increasingly there at night. Again, if this is a an act of desperation, they're 
 [02:59:35] Art Bell:  
 There you are.
 
-[02:59:36] Caller 18 (Ray):  
+[02:59:36] Caller 16 (Ray):  
 Okay. Thanks a lot.
 
 [02:59:37] Art Bell:  
 You're welcome. Wildcard line, you're on the air with William Thomas. Good morning. Hello. Hello.
 
-[02:59:44] Caller 19 (Jeff):  
+[02:59:44] Caller 17 (Jeff):  
 Hello.
 
 [02:59:45] Art Bell:  
 Yes.
 
-[02:59:45] Caller 19 (Jeff):  
+[02:59:45] Caller 17 (Jeff):  
 Yeah, it's Jeff in Midland, Texas.
 
 [02:59:47] Art Bell:  
 Yes, Jeff.
 
-[02:59:48] Caller 19 (Jeff):  
+[02:59:48] Caller 17 (Jeff):  
 Yes. Good to talk to you again.
 
 [02:59:50] Art Bell:  
 And you.
 
-[02:59:51] Caller 19 (Jeff):  
+[02:59:51] Caller 17 (Jeff):  
 Yeah, of course. I've noticed a couple of things lately. About a few weeks ago, I noticed three aircraft flying not at the high flyer level, you know, above 30,000 feet, but lower, but they weren't flying abreast. They were flying at sort of a wedge angle, and putting down chemtrails, and I thought that was kind of bizarre, and kind of passed it off. Oh well, and then on this last Sunday, I believe the 11th, I think, I had- we had the crisscross pattern, giant chessboard pattern. I came out of the Barnes and Nobles. I was over there doing my usual research for free, you know, which I'm sure they don't like, but, and I came out and I noticed this really bizarre looking sky, and it was a big giant chessboard pattern, and I thought, well, this is really strange, and it had weird colors to it. It was almost like a sort of refractive type pattern to it. Behind it was a beautiful blue sky, and then below it, which I would guess would probably be about 10,000 feet or so, maybe it was the stationary pattern that was spreading out, but it stayed the course. You know, as far as being a grid pattern. And then after listening tonight, I- it really struck me. It struck me hard. The second, I mean, that's the third thing about- you mentioned- somebody mentioned white planes, and there has been this white 737 that has been flying around here for the past three years. I don't know what it's doing. Not a commercial airliner. It's creepy looking.
 
 [03:01:38] Art Bell:  
 You know, I'd say take pictures. Darn it!
 
-[03:01:41] Caller 19 (Jeff):  
+[03:01:41] Caller 17 (Jeff):  
 Yeah, I would like to do that. This thing just pops out of nowhere, and it's a white. It does have call letters on it, but it's not marked. It's just a pure white 737, which I find really bizarre.
 
 [03:01:55] Art Bell:  
@@ -1658,13 +1664,13 @@ Not the 737, but the white spotter type airplanes are, as your caller says, popp
 [03:02:34] Art Bell:  
 All right, caller.
 
-[03:02:34] Caller 19 (Jeff):  
+[03:02:34] Caller 17 (Jeff):  
 I agree, definitely.
 
 [03:02:36] Art Bell:  
 All right, I'll try to get some. One more thing. Yes. When you're doing your in quotes research at Barnes and Noble, how many times a day do you have to say just browsing?
 
-[03:02:45] Caller 19 (Jeff):  
+[03:02:45] Caller 17 (Jeff):  
 I don't. I never have to say that. I can go in there and I can run through the entire magazine rack and then go back to the you know cookbook section and have a heyday.
 
 [03:02:55] Art Bell:  
@@ -1682,31 +1688,31 @@ West of the Rockies. Call toll-free 1-800-618-8255.
 [03:03:09] Art Bell:  
 Michael, I'm going to have to take that out. We have one pretty important rule.
 
-[03:03:15] Caller 20 (Michael):  
+[03:03:15] Caller 18 (Michael):  
 Okay, don't hang up on me, please.
 
 [03:03:16] Art Bell:  
 No, I'm not hanging up on you. I'm just saying we have an important rule on the show. You can only use your first name.
 
-[03:03:21] Caller 20 (Michael):  
+[03:03:21] Caller 18 (Michael):  
 Okay, it's Michael from Philadelphia in the Flame Thrower Talk Radio 1210.
 
 [03:03:26] Art Bell:  
 That's it.
 
-[03:03:26] Caller 20 (Michael):  
+[03:03:26] Caller 18 (Michael):  
 I've got a list of everything, and I'm going to run through it. And here it goes: bright white trails against a blue sky, perfect weather, and then they go to fanning out, and then they drop as a perfect weather all at once, and all the local air traffic is grounded because I'm in Philadelphia. You see it drop into Philadelphia Airport, and then all of a sudden, these big black and people have called them other colors, but big black. They lay the trail, and then the spotter planes, which are like corporate, high-end corporate types, go in and kind of survey the area, and then you get high-end Air Force. And I have pictures of zeros and X's where these high ends like mark certain areas,
 
 [03:04:13] Art Bell:  
 Right?
 
-[03:04:13] Caller 20 (Michael):  
+[03:04:13] Caller 18 (Michael):  
 And then they these big blacks respray, and then the whites like have sensors or something, and then they kind of like you didn't do enough here, you didn't do enough there, and it all comes at once. But it's perfect weather, whether it's midday, no wind, perfect blue sky, or late evening. And one time we're coming from the Jersey Turnpike south, they all started heading from the north, and they go to Dover Military Base, and they end down there. And I've got pictures on disc, and I turned them into disc type with negatives. I've got them right here. They need to be re-enhanced, but everything you finally, Mr. Thomas. Yeah. God bless you. I have been the proverbial whack job in my family, and telling people this. Yeah. When I am in front, I'm out in a grocery store parking lot taking pictures in Cherry Hill of all of this, and I have it. But the perfect, it's bright white trails. They fall, and then the white spotters, and then the jets, the Air Force type F somethings come in and actually put zeros and X's in the air, and then the big blacks come back through. And as I was sitting at the Cherry Hill Mall, they all start diving down to land in Philadelphia, and then all the regular air traffic comes back up to the air. You see regular air traffic drop, then the big ones come up. They drop, and then air traffic comes back up.
 
 [03:05:40] Art Bell:  
 So in other words, you're saying you see spotter planes, sort of, kind of like in Nam, where they lay down smoke and then you lay down the heavy fire. That they're marking the spot, and then the larger planes are laying it down.
 
-[03:05:51] Caller 20 (Michael):  
+[03:05:51] Caller 18 (Michael):  
 Right, and then but up in the air, there's I'm telling you, Art and Mr. Thomas, they literally these high-end agile aircraft, the Air Force big S kinds, who can make a quick X and a zero in the air and get out of dodge, and then the big planes come by, and then the spot and the previous caller with the 10,000-foot, the spotters even go down to 5,000 feet, and you see these big these trails turn into big wafting kind of like drifting fans, and then they fall.
 
 [03:06:25] Art Bell:  
@@ -1730,49 +1736,49 @@ It is. You know, I used to have a life myself before this story.
 [03:07:04] Art Bell:  
 I bet you did. West of the Rockies, you're on the air with a man who has no life but knows about chemtrails. Will Thomas, hello.
 
-[03:07:13] Caller 21:  
+[03:07:13] Caller 19:  
 How you guys doing tonight?
 
 [03:07:14] Art Bell:  
 Okay,
 
-[03:07:15] Caller 21:  
+[03:07:15] Caller 19:  
 Great, good. I just want to give you a little bit of background. I've been following this for a couple of years since they flew over my area, and I immediately recognized them, what they were, from Art's website. So I drove to the top of the nearest mountain and got as many still photos as I could. And within the next day, I was immediately violently ill, really sick, dizzy, upper respiratory, coughing.
 
 [03:07:40] Art Bell:  
 Yep,
 
-[03:07:40] Caller 21:  
+[03:07:40] Caller 19:  
 That was just vicious. But since then, I've been chasing these guys and tracking them down, and I've followed them to at least one Air Force base in the United States. I've taken hours of videotape, and I need to know how I can get this to you.
 
 [03:07:55] William Thomas:  
 Oh boy, a videotape of aircraft on the ground.
 
-[03:07:59] Caller 21:  
+[03:07:59] Caller 19:  
 I've got videotape of the base where they've been landing, taking off. I found them in the air.
 
 [03:08:03] William Thomas:  
 Are you on email, sir?
 
-[03:08:05] Caller 21:  
+[03:08:05] Caller 19:  
 I do have email, yes, but I don't have.
 
 [03:08:06] William Thomas:  
 You can contact me by email, and I'll set you up with an express address.
 
-[03:08:09] Caller 21:  
+[03:08:09] Caller 19:  
 Okay.
 
 [03:08:10] William Thomas:  
 Will Thomas at Telus, T-E-L-U-S, dot net.
 
-[03:08:16] Caller 21:  
+[03:08:16] Caller 19:  
 Okay.
 
 [03:08:18] William Thomas:  
 And also, or you can reach me through my website as well, and that would be fabulous.
 
-[03:08:23] Caller 21:  
+[03:08:23] Caller 19:  
 Okay, about the night spraying. If they're refracting sunlight in the daytime with this chemical, what do you suppose is- they're spraying at night? I mean, I know it hangs around for up to seven hours at times.
 
 [03:08:35] Art Bell:  
@@ -1781,7 +1787,7 @@ Oh no, same thing. It actually, Will, I believe you said that the fellow you tal
 [03:08:47] William Thomas:  
 Well, actually, the patent called for a year, but the Alcoa aluminum engineer, the former engineer, said it would come down quite quickly. He thought. Now, the nighttime spraying. Remember, the Welsbach patent talks about not just reflecting sunlight, as Edward Teller called for in his address to the 1998 International Conference on Planetary Emergencies when he was saying we had to take this drastic measure. But the Welsbach patent calls for my video explains this graphically through animation. It transmutes heat trapped near the surface of the Earth into far infrared frequencies and allows it to escape or radiate into space. So by spraying this at night, where we have this greater heat differential, I surmise that it would, if this worked, in fact, as theory suggests, actually help radiate heat away from the planet at night,
 
-[03:09:45] Caller 21:  
+[03:09:45] Caller 19:  
 As opposed to the reverse of an albedo reflection in the daytime.
 
 [03:09:48] William Thomas:  
@@ -1814,109 +1820,109 @@ Okay.
 [03:14:24] Art Bell:  
 And lots of people want to talk to you, so here we go. First-time caller line. You're on the air with William Thomas of Chemtrail fame.
 
-[03:14:34] Caller 22 (Larry):  
+[03:14:34] Caller 20 (Larry):  
 Hi, this is Larry from California.
 
 [03:14:35] Art Bell:  
 Hi, Larry.
 
-[03:14:36] Caller 22 (Larry):  
+[03:14:36] Caller 20 (Larry):  
 How are you doing? I'm an avionics tech, and I actually work on KC-135s.
 
 [03:14:40] Art Bell:  
 No kidding.
 
-[03:14:41] Caller 22 (Larry):  
+[03:14:41] Caller 20 (Larry):  
 Yeah, for the government as a civilian. The only thing I have a question for your guest is that, see, when we fill our airplanes up with gas, we're filling them up with the same air fuel we're putting on our 38s and 39s and 15s. And also the KC-135. You know, is he talking about the R models or the E models type of aircraft? Because if he's talking about the old E models, they have the J-57s. Fifty sevens, and they do leave a really trail in the air. I'm just wondering if he knows which.
 
 [03:15:12] William Thomas:  
 I wouldn't know the model designation. We've positively ID'd the aircraft because we've matched our videotape with the official U.S. photographs. Couldn't give you the model.
 
-[03:15:21] Caller 22 (Larry):  
+[03:15:21] Caller 20 (Larry):  
 Yeah, because there's like 10 different models of KCs, and I was just wondering if anyone one certain model or not. And the fact that they pass the gas to other airplanes, I mean that's their job.
 
 [03:15:31] William Thomas:  
 Yep.
 
-[03:15:32] Caller 22 (Larry):  
+[03:15:32] Caller 20 (Larry):  
 And they do it out of their own tanks. In other words, they burn the tank, the gas out of the same tanks they pass to the other airplanes. So is these chemicals getting into like the sixteens and the fifties when they pass it to them?
 
 [03:15:45] William Thomas:  
 That's actually these aircraft are spraying chemicals in what U.S. Air Force weather force specialists call aerial obscuration, and they're not refueling any fighter planes on these particular missions. Now I have a letter from Major Gregory Barlow down in Washington State, stating emphatically that our tankers, our being the U.S. Air Force tankers, do not make contrails. Why? Because they fly too low to refuel tactical fighters. They don't fly at the higher altitudes. So he is saying their tankers don't make contrails, and I am saying we have hundreds of photographs and miles of videotape of tankers making some kind of trail. If not a contrail, it must be something else.
 
-[03:16:31] Caller 22 (Larry):  
+[03:16:31] Caller 20 (Larry):  
 Well, when I fly them, because I fly them when we go, you know, go places. Yeah, we're up to 35,000 feet and above.
 
 [03:16:37] William Thomas:  
 Are you refueling at that altitude?
 
-[03:16:39] Caller 22 (Larry):  
+[03:16:39] Caller 20 (Larry):  
 No, we're not refueling at that altitude normally. Normally, they come down, they get in a track, and I think they refuel about 15,000.
 
 [03:16:47] William Thomas:  
 That sounds right.
 
-[03:16:48] Caller 22 (Larry):  
+[03:16:48] Caller 20 (Larry):  
 That's about right. But okay, I just was wondering if you knew what model type.
 
 [03:16:53] William Thomas:  
 No, not specifically.
 
-[03:16:54] Caller 22 (Larry):  
+[03:16:54] Caller 20 (Larry):  
 Different models.
 
 [03:16:55] Art Bell:  
 Appreciate your call.
 
-[03:16:56] Caller 22 (Larry):  
+[03:16:56] Caller 20 (Larry):  
 All right, thank you.
 
 [03:16:57] Art Bell:  
 Thank you and take care. Wildcard line, you're on the air with William Thomas. Good morning.
 
-[03:17:01] Caller 23 (Dave):  
+[03:17:01] Caller 21 (Dave):  
 Hi, good morning, y'all. Dave from San Jose, listening on KSFO.
 
 [03:17:05] Art Bell:  
 Indeed, mighty KSFO.
 
-[03:17:07] Caller 23 (Dave):  
+[03:17:07] Caller 21 (Dave):  
 Yeah, and beat- please beat KGO, please.
 
 [03:17:09] Art Bell:  
 Well, you know, I'm glad you said something about that because-
 
-[03:17:13] Caller 23 (Dave):  
+[03:17:13] Caller 21 (Dave):  
 I can't take those.
 
 [03:17:14] Art Bell:  
 Because we are positioned right now to womp KGO, and of course KGO is a fine station. Nothing wrong with KGO. They're the sister station, but we're going to kick their sister station butts.
 
-[03:17:29] Caller 23 (Dave):  
+[03:17:29] Caller 21 (Dave):  
 You don't know how much I appreciate that, and I won't mention the other guests. Anyway, who's on the same time as you are?
 
 [03:17:35] Art Bell:  
 Ah, tell Ray I said. Anyway, do you have a question?
 
-[03:17:38] Caller 23 (Dave):  
+[03:17:38] Caller 21 (Dave):  
 Yeah, I certainly do. Will, about the USA Today article. Even if you would have been mentioned or quoted precisely in that article, if you read obviously you've read the article, the first seven words are a new conspiracy that's sweeping the internet. Right there, you were dead. You got it. They killed you. No matter which way you would have been put, otherwise in the article, you were dead. You also mentioned that, and Art did too, about the people in Germany saying that they're saying the same things as you said about the Allies. But you really said it earlier in the program: it's happening at a NATO level. Your words, not mine. And now I want to get to a certain point. This time that we're living in, we're looking at climate change, and maybe your eyes are going to roll back here. And maybe I'm wildly speculating, but we have this climate change going. We have a very strange economic time going. The Middle East is whoever gives the go signal there, that will explode. Plus, Kosovo, plus the Russians, and on and on. Plus, you also have UFOs because you're going to this conspiracy conference, I'm sure that there will be UFO and abduction and that type of thing happening. Can these things possibly be compartmentalized, or do you see a linkage between the chemtrails and all of this activity, looping back into being one thing, and the chemtrails being a part of this whole? Does that make sense?
 
 [03:19:16] William Thomas:  
 Oh, I'm not sure I completely follow you. Certainly, in terms of cover-up of real intentions and real operations, there is a linkage across the board, as Art noted earlier. We have the same type of denial and official cover ups going on. As far as all of us inhabiting a spaceship, facing these perils, yes, every all of these factors are linked in the sense of threat and opportunity for change.
 
-[03:19:47] Caller 23 (Dave):  
+[03:19:47] Caller 21 (Dave):  
 Okay, that's what I was thinking because I was wondering if the chemtrail was just one thread of this, of all these other seemingly unrelated events that are by coincidence happening right at this moment. Like I say, the economics and everything else.
 
 [03:20:05] William Thomas:  
 Right. Let me take another quick shot at it. Sure. I've been on this story for over two years, and it's been very frustrating. And I'm delighted tonight to have had a breakthrough and an admission of military component. I've stuck with this story because I believe firmly that when the chemtrail operation is finally exposed publicly, a lot of other devious government plots, if you will, are going to come unraveled at the same time. It's going to take down quite a bit of secrecy around other projects.
 
-[03:20:38] Caller 23 (Dave):  
+[03:20:38] Caller 21 (Dave):  
 Okay, thank you, Will, and God bless you. Good luck to you.
 
 [03:20:41] Art Bell:  
 All right, my friend. Thank you very much for the call. East of the Rockies, you're on the air with William Thomas. Hello.
 
-[03:20:46] Caller 24:  
+[03:20:46] Caller 22:  
 Hi, William. My question. I'm from Lone Star, South Carolina. My question has to deal with pulse detonation contrails. I was wondering if you've had any sightings of any contrails lately at all with the pulse detonation. I'm just wondering your view. Could this technology also be pulse detonation in a nuclear sense, also maybe utilizing a quite rapid succession of pulses, getting some rapid aerial type of maneuvers involved with something like that. I'll just sit back and listen to what you got to say.
 
 [03:21:20] William Thomas:  
@@ -1925,31 +1931,31 @@ I've certainly seen photographs. I believe you're talking of the dashed line app
 [03:22:04] Art Bell:  
 All right, running short on time. East of the Rockies, you're on the air with William Thomas. Good morning.
 
-[03:22:10] Caller 25 (UFO):  
+[03:22:10] Caller 23 (UFO):  
 Good morning. I'll make it quick. I know the truck noise is annoying.
 
 [03:22:15] Art Bell:  
 You're in a truck?
 
-[03:22:16] Caller 25 (UFO):  
+[03:22:16] Caller 23 (UFO):  
 Yes.
 
 [03:22:16] Art Bell:  
 And where is your truck?
 
-[03:22:18] Caller 25 (UFO):  
+[03:22:18] Caller 23 (UFO):  
 Southwest Virginia.
 
 [03:22:19] Art Bell:  
 All right.
 
-[03:22:20] Caller 25 (UFO):  
+[03:22:20] Caller 23 (UFO):  
 Call sign UFO.
 
 [03:22:22] Art Bell:  
 Yes, sir.
 
-[03:22:23] Caller 25 (UFO):  
+[03:22:23] Caller 23 (UFO):  
 Could the human bodies absorb this aluminum over time and make us more susceptible to the psychological frequencies that HAARP is reputed to be able to transmit?
 
 [03:22:37] Art Bell:  
@@ -1961,19 +1967,19 @@ First answer: Yes, absolutely. This is cumulative in human tissue and brain tiss
 [03:23:34] Art Bell:  
 Boy, all right. West of the Rockies, you're on the air with William Thomas. Hello.
 
-[03:23:39] Caller 26:  
+[03:23:39] Caller 24:  
 Hello. I'm on.
 
 [03:23:41] Art Bell:  
 You're on.
 
-[03:23:42] Caller 26:  
+[03:23:42] Caller 24:  
 Okay, I've been wanting to get a hold of you. I'm up in Northeast Washington, north of Spokane. We do have the spraying at night. We live in a canyon that goes north-south, and normally there weren't any planes up here until they started spraying. Our skies have been white as much as not. Summer of '99, we had snow every month of the year on one of the high passes up here. June, four inches in July, two or three inches in August, September, October-the whole year-it was the only year they've ever had with snow every month. But the next summer we had fires up here. JP-8 is flammable. Suddenly we had nice blue skies, no spraying. And the other thing I'm curious about-I heard them talking on your HAARP program the other night about creating holes in the ozone that would cause the lower atmosphere to go up and fill a hole. Would that cause a weather high that would sit over us since those fires? Because we had those high big enough to suck the clouds from the Mexico monsoons down in Arizona clear up here. Right. We didn't have any rain from them because the moisture wasn't there. But we were so darn dry last summer with all those fires, and now we've had a high sit on us all winter long. We had highs from October until just a week or so ago. The high was 30. The lows were down in the teens and the zeros. No snow, two or three inches here, three or four inches there. We haven't had enough snow to shake a stick at, but we have been dang near freezing to death with the high sitting over us. And the weather would come in on the coast and go up into Canada north of us, and go down the Bitterroots in Montana, or it would go down the coast to California. And it seems like we have had a high sitting here for dang near a year. But as a result, we've got extremely low water in the Roosevelt. Dam behind. They've been putting a foot of water a day over Grand Coulee Dam, and we're down lower than we've been in 70 years. Apple crops and everything else could take a loss because of it. You can pay people not to raise wheat or peas or whatever, but apple crops have to be watered or they die. And it just seems like there's too much going on to call it all coincidence. And why Northeast Washington, where there's usually more water than anywhere in the country? One of your guests commented that the safest place if you want water was between Glacier National Park and Vancouver, Canada. We've had a drought for over a year.
 
 [03:26:15] Art Bell:  
 I think one of the answers is it's everywhere now.
 
-[03:26:18] Caller 26:  
+[03:26:18] Caller 24:  
 I know. All right. All right. Well, thank you very much. I appreciate you being on. I've got your book and your tape, and I support what you're doing.
 
 [03:26:26] Art Bell:  
@@ -1985,97 +1991,97 @@ Well, thank you very much. And of course, what your caller has described is a ra
 [03:27:16] Art Bell:  
 I am with you there, the old Mother Nature thing. First-time caller line, you're on the air with William Thomas. Cheerio.
 
-[03:27:23] Caller 27:  
+[03:27:23] Caller 25:  
 Hello.
 
 [03:27:24] Art Bell:  
 Hello.
 
-[03:27:24] Caller 27:  
+[03:27:24] Caller 25:  
 This is me. Okay. I thank you for taking my call. I'm calling from Southern California.
 
 [03:27:30] Art Bell:  
 All right.
 
-[03:27:31] Caller 27:  
+[03:27:31] Caller 25:  
 And it was either February 21st or February 22nd. We had a beautiful blue sky for a change, and somebody used it for a chalkboard up there. And a few days later, my son suddenly came down quite ill, fever of 104. Currently, he's been into the doctor every day for the last 10 days, and he is currently peeling from his feet and from his hands. Do you have any comments or suggestions? I have contacted the county health department as of yesterday.
 
 [03:28:05] William Thomas:  
 Well, we are, and I myself have encountered severe rashes and itching. People are reporting sores on their faces. I don't have a good handle on how widespread that is. I'm very concerned by your report of actual peeling skin. I know that William Wallace's animals took sick, and the skin peeled off one of his dogs, and the dog died.
 
-[03:28:31] Caller 27:  
+[03:28:31] Caller 25:  
 None of the tests are coming back. All the tests are showing negative for meningitis, strep, everything, and the doctors are baffled, but they're not doing anything. And I'm just wondering, what are the long-term implications of this?
 
 [03:28:49] William Thomas:  
 Ooh, again, it seems to be you know everyone's individual. I've written on health for years, and everyone's immune system is different. Our genetic disposition, age, gender, things like that. Children are especially susceptible, of course, as are the elderly. And all I can do is urge listeners to take care of your family and yourselves, boost your immune systems with supplements, watch your diet, don't eat foods dusted with pesticides derived from chemical warfare, love the heck out of each other. That's one of the best immune boosters going. Sure. And just you know, take care to stay strong and, for God's sake, stay away from vaccines.
 
-[03:29:37] Caller 27:  
+[03:29:37] Caller 25:  
 Well, I've posted on Art's website, so there's some information there. If you'd like more, let me know.
 
 [03:29:43] Art Bell:  
 All right, good.
 
-[03:29:44] Caller 27:  
+[03:29:44] Caller 25:  
 And thank you very much for all your research, both of you.
 
 [03:29:47] Art Bell:  
 All right, you take care.
 
-[03:29:48] Caller 27:  
+[03:29:48] Caller 25:  
 You too.
 
 [03:29:48] Art Bell:  
 Good night. Wildcard line, you're on the air with William Thomas.
 
-[03:29:52] Caller 28 (Vicki):  
+[03:29:52] Caller 26 (Vicki):  
 Hello.
 
 [03:29:52] Art Bell:  
 Hello.
 
-[03:29:53] Caller 28 (Vicki):  
+[03:29:53] Caller 26 (Vicki):  
 Hi, Will. I think your research is wonderful. This is Vicki in Hawaii, and Art, I really got to talk to you about the UFO situation. I emailed you those.
 
 [03:30:04] Art Bell:  
 Okay, that would be another time, though.
 
-[03:30:05] Caller 28 (Vicki):  
+[03:30:05] Caller 26 (Vicki):  
 No, Art. Wait. It's related to the contrails.
 
 [03:30:08] Art Bell:  
 Okay, go.
 
-[03:30:10] Caller 28 (Vicki):  
+[03:30:10] Caller 26 (Vicki):  
 Will, there is a major cover-up going on by the military, but it's because the contrails are being produced by UFOs. That's what those white planes are.
 
 [03:30:19] Art Bell:  
 I don't think so. They're. I mean, unless they're disguising themselves as airplanes, they certainly appear to be airplanes.
 
-[03:30:25] Caller 28 (Vicki):  
+[03:30:25] Caller 26 (Vicki):  
 I'm telling you, they are. Get out your binoculars.
 
 [03:30:26] Art Bell:  
 Well, I'm. I'm telling you, they appear to be airplanes.
 
-[03:30:28] Caller 28 (Vicki):  
+[03:30:28] Caller 26 (Vicki):  
 But the next time one comes by, look behind it. Look above it.
 
 [03:30:33] Art Bell:  
 I will get out my binoculars and take a look. I actually did see one UFO in the contrail of an airplane here in the desert.
 
-[03:30:39] Caller 28 (Vicki):  
+[03:30:39] Caller 26 (Vicki):  
 I'm not talking about one UFO. I'm talking about hundreds of them, and for the last three days.
 
 [03:30:43] Art Bell:  
 Okay. Okay. I will keep my eye on them. I promise you, we'll see. East of the Rockies, you're on the air with William Thomas. Not a lot of time. Hello.
 
-[03:30:50] Caller 29 (Pat):  
+[03:30:50] Caller 27 (Pat):  
 Hello.
 
 [03:30:51] Art Bell:  
 Where are you?
 
-[03:30:51] Caller 29 (Pat):  
+[03:30:51] Caller 27 (Pat):  
 I'm Pat in Fort Worth. My husband had a dream that they were spraying the sky. When they got through, it was all cloudy. I actually heard a friend of mine, a meteorologist, say the other day, "Well, here's some contrails someone sent in, and then the sky got all cloudy." But I wanted to say that the Lord told me to take vitamin C last year, and I've been doing it. And the government came out and said it's bad for you, so it's gone down in price. It's helped me, but I haven't been sick in a year. I looked up one day, and one of those contrails was so low, it's almost like you could touch it, and I was sick for months. So I have not been sick in a year, and I go along with that. Boost your immune system. There's something going on there.
 
 [03:31:33] Art Bell:  
