@@ -1153,7 +1153,7 @@ Yes.
 Tetrahedral?
 
 [01:50:45] Dr. Rod Lewis:  
-That's part of it. Tetrahedral physics is one aspect. Chaos theory, nonlinear dynamics, a lot of theories based on David Bohm, the holographic universe, the book that was written by Michael. Excuse me, it's Michael Talbot. And we're beginning quantum physics. It has to do with quantum and tetrahedral physics.
+That's part of it. Tetrahedral physics is one aspect. Chaos theory, nonlinear dynamics, a lot of theories based on David Bohm, The Holographic Universe, the book that was written by Michael. Excuse me, it's Michael Talbot. And we're beginning quantum physics. It has to do with quantum and tetrahedral physics.
 
 [01:51:07] Art Bell:  
 All right, I've got a fax here, unsigned. Not surprising. Dear Mr. Bell and Guest, I worked on the remote sensing project at UCSD, where they were working, looking at the neural networks to operate jet fighting equipment. Does that sound like a project you've heard about?
@@ -1315,7 +1315,7 @@ Where are you, caller?
 Scottsdale, Arizona.
 
 [01:59:00] Art Bell:  
-All right, good. We did a whole show on HAARP the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about HAARP, Doctor?
+All right, good. We did a whole show on HAARP the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This HAARP." So, what do you know about HAARP, Doctor?
 
 [01:59:13] Dr. Rod Lewis:  
 I know quite a bit about it. In fact, I've spoken with Doctor Begich. We discussed it. He's very conversant, very well versed in HAARP. He knows considerably more than I do. He's probably the leading expert. But we did a issue on HAARP back in January. We were one of the first publications to come out with very comprehensive information about HAARP. It's a very interesting project, and we're not sure what to make out of it. We don't really know the reason that it exists, other than to say we are quite concerned. Again, they may be dealing with things that they don't know what the long-term impact. Anytime you start messing with the weather and heating the ionosphere, there may be some things unexpectedly that may happen.

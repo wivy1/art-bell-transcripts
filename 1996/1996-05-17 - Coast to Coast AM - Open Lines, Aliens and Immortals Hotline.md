@@ -277,7 +277,7 @@ Well, you don't know who Brad Steiger is.
 Movie actor?
 
 [00:31:34] Art Bell:  
-No, author. He's written over 200 books. One of the most recent was the awful thing in the attic.
+No, author. He's written over 200 books. One of the most recent was The Awful Thing in the Attic.
 
 [00:31:41] Caller 4:  
 Never heard of it.

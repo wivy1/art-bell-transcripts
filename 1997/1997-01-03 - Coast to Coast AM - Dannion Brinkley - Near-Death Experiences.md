@@ -2799,7 +2799,7 @@ Life after life.
 Versus life after life, because you said it's another life experience and it's like a contradiction, is my first question. Another one is about Hillary Clinton in China.
 
 [03:47:30] Dannion Brinkley:  
-Okay. Okay. Well, first, life after life is Raymond's book and a near death experience because if I was dead, I would not have come back. Most of the time in my lectures, I call it a near life experience because I was this close to being alive on that side, more alive than I ever was on this side.
+Okay. Okay. Well, first, Life After Life is Raymond's book and a near death experience because if I was dead, I would not have come back. Most of the time in my lectures, I call it a near life experience because I was this close to being alive on that side, more alive than I ever was on this side.
 
 [03:47:50] Caller 19:  
 Okay. Now your predictions within the next two to three years expansion. Does that have anything to do with your health? And do you practice healing of the body?

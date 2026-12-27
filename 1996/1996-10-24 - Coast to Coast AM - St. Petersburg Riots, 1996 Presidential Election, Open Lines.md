@@ -1324,7 +1324,7 @@ Let me turn this up. You know, concerning the Pope statement, was that supposed 
 This this dear lady was today.
 
 [01:18:19] Caller 21:  
-Okay, let me turn this up. You will hear Art a lot of contradictory statements to church teaching these days. It's a sign of apostasy in the church. You know, Michael Brown. You remember Michael Brown? You had from the final hour, he wrote that book.
+Okay, let me turn this up. You will hear Art a lot of contradictory statements to church teaching these days. It's a sign of apostasy in the church. You know, Michael Brown. You remember Michael Brown? You had from The Final Hour, he wrote that book.
 
 [01:18:33] Art Bell:  
 Yes.

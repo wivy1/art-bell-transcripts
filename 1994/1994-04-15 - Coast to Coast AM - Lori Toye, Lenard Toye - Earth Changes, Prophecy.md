@@ -1920,7 +1920,7 @@ And I'm not calling to burn her at the stake.
 Thank you. That's it's hot here.
 
 [01:55:23] Caller 22:  
-I didn't hear the first hour because we don't get that in Seattle, but I have read the holographic universe and thought it was fabulous.
+I didn't hear the first hour because we don't get that in Seattle, but I have read The Holographic Universe and thought it was fabulous.
 
 [01:55:30] Art Bell:  
 All right, the first hour was particularly interesting. Well, I did, and ma'am, you will get that. Yeah. Yeah, you'll still get it this morning.
