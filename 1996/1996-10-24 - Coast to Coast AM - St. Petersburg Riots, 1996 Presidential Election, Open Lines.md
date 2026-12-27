@@ -3449,7 +3449,7 @@ Well, I've been hearing stories about amphibians dying off for unexplained reaso
 Oh well, that's true.
 
 [02:41:06] Caller 49:  
-Having you?
+Haven't you?
 
 [02:41:07] Art Bell:  
 Oh yes.
@@ -3467,16 +3467,22 @@ Well, no, but I mean, which do you think is the more serious phenomenon, extinct
 I would say both are serious. If if it's you,
 
 [02:41:22] Caller 49:  
-Probably unrelated, or perhaps
+Probably unrelated, or perhaps not.
 
 [02:41:26] Art Bell:  
-Not.
+Perhaps not.
 
-[02:41:26] Caller 49:  
-Perhaps not. But I'm surprised that none of your callers have mentioned. I mean, I don't really study the phenomenon, but I watch CNN Headline News fairly frequently. And for the past three or four days, they've had a quote expert on that has ascribed this phenomenon to the presence of a parasite. Yes, and sir,
+[02:41:27] Caller 49:  
+But I'm surprised that none of your callers have mentioned. I mean, I don't really study the phenomenon, but I watch CNN Headline News fairly frequently. And for the past three or four days, they've had a quote expert on that has ascribed this phenomenon to the presence of a-
 
-[02:41:54] Art Bell:  
-Sir, are you, sir, sir?
+[02:41:51] Art Bell:  
+Parasite.
+
+[02:41:51] Caller 49:  
+Parasite that-
+
+[02:41:52] Art Bell:  
+Yes, and, and it's- Sir, sir, are you- Sir? Sir?
 
 [02:41:56] Caller 49:  
 Yes.
@@ -3488,18 +3494,25 @@ Can you hear me?
 I I can barely hear you.
 
 [02:41:58] Art Bell:  
-Could you pause again for a second, please. Sure. All right. If you look at more recent stories, you will find that the top scientists in the field are saying the parasite is was a good shot, but does not account for what's going on.
+Could you pause again for a second, please?
+
+[02:42:00] Caller 49:  
+Sure.
+
+[02:42:01] Art Bell:  
+All right. If you'll look at more recent stories, you will find that the top scientists in the field are saying the parasite is was a good shot, but does not account for what's going on.
 
 [02:42:12] Caller 49:  
-Okay, I heard you say that, and I was wondering what what the basis of these
-
-[02:42:23] Caller 49:  
-Scientists are, because it's easy
-
-To say, well, scientists speculate that. And I mean, I have an open mind on this, but.
+Okay, I heard you say that, and I was wondering what what the basis of these scientists are, because it's easy to say, well, scientists speculate that. And I mean, I have an open mind on this, but.
 
 [02:42:26] Art Bell:  
-All right. The article that I've got in front of me, if you can hear me, is by the Associated Press. Okay. It's entitled "Scientists Skeptical About Parasites in Deformed Frogs."
+All right. The article that I've got in front of me, if you can hear me, is by the Associated Press.
+
+[02:42:32] Caller 49:  
+Okay.
+
+[02:42:33] Art Bell:  
+It's entitled "Scientists Skeptical About Parasites in Deformed Frogs."
 
 [02:42:36] Caller 49:  
 Okay.

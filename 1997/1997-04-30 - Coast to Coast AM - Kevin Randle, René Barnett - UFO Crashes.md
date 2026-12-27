@@ -1420,16 +1420,19 @@ I, I actually, I spoke to Keyhoe twice.
 You did?
 
 [01:50:49] Kevin Randle:  
-Met him in person once and spoke to him on the telephone one time 20 years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
+Met him in person once and spoke to him on the telephone one time 20 years ago, when he had- he- his, his career was in the decline. And a number of the people from NICAP are still around. Dick Hall, for example, the Fund for UFO Research is still out running around loose in Maryland or Virginia.
 
 [01:51:10] Art Bell:  
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?
 
 [01:51:16] Kevin Randle:  
-If you're looking for someone from that era, we've lost an awful lot of those people. I mean, the Lorenzons would have been good, although I I they they hid some information that they should have shared with the public. I Dick Hall might be an interesting guest, although he and and he was from that era and worked with those people at ICAP, so he might be a very interesting guest.
+If you're looking for someone from that era, we've lost an awful lot of those people. I mean, the Lorenzons would have been good, although I I they they hid some information that they should have shared with the public. I Dick Hall might be an interesting guest, although he and and he was from that era and worked with those people at NICAP, so he might be a very interesting guest.
 
 [01:51:42] Art Bell:  
-All right, I'm not sure he can do three hours.
+Mm-hmm. All right.
+
+[01:51:43] Kevin Randle:  
+I'm not sure he can do three hours.
 
 [01:51:45] Art Bell:  
 Well, wildcard line, you're on the air with Kevin Randle, who can do three hours. Hello.

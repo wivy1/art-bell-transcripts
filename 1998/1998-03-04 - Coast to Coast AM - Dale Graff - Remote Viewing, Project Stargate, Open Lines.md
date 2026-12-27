@@ -1124,13 +1124,25 @@ I agree with you, Dale.
 I'm talking about college level physics.
 
 [01:28:49] Art Bell:  
-I understand. We're at the top of the hour, so relax. You've got a good long break here, and we'll get back to you. Dale Graff is my guest. He coined the name a Stargate project. We'll be right back.
+I understand. We're at the top of the hour, so relax. You've got a good long break here, and we'll
+
+[01:28:54] Dale Graff:  
+Okay.
+
+[01:28:54] Art Bell:  
+get back to you. Dale Graff is my guest. He coined the name, uh, Stargate, Project Stargate. We'll be right back.
 
 [01:30:29] Art Bell:  
 Once again, here I am. Dale Graff is my guest. Who is Dale Graff? He coined the term Stargate, Operation Stargate, and we're going to ask him about how all of this got public. Shortly, there was a program, a Nightline show, devoted entirely to this subject. The ability to see at a great distance or even through time. Objects, people, things, impressions. It's a kind of a sensing. It's PSI. It's whatever you want to call it. But whatever it is, it does work. And I don't know if you call him the father of remote viewing, Ingo Swann. Who you would really call the father of remote viewing? But here's the guy who coined the term and was on Nightline. And I'm going to ask him about. I'm really, really curious how something like this suddenly, like that, gets made public, and how Nightline grabs it and does a whole show on it. I'm really curious about
 
 [01:35:04] Art Bell:  
-All right, Dale Graff was the leading researcher and expert in the Defense Department in the area of parapsychological phenomena. That's a that's quite a line. He was DoA. He was DIA. DoD DoA. Sorry about that, Dale. DoD and DIA, A Department of Defense, Department of Intelligence, Defense Intelligence Agency, actually. And by the way, the man you're listening to, Dale Graff, is going to be on ABC's Good Morning America on Tuesday, March 10th. This is the fifth. He's going to be on Good Morning America, March 10th. So if you want to see Dale, that's going to be your opportunity. So the major media is obviously still very interested in Stargate, in remote viewing generally. Dale, you're back on the air now, and I want to ask you this. Okay. How did the Nightline program coalesce? How I mean, what a shock for America it was one night. There's Ted Koppel. There you are. There's others, and America is being told its government, for 20 years, has been dabbling in psychic phenomena.
+All right, Dale Graff was the leading researcher and expert in the Defense Department in the area of parapsychological phenomena. That's a that's quite a line. He was DoA. He was DIA. DoD DoA. Sorry about that, Dale. DoD and DIA, A Department of Defense, Department of Intelligence, Defense Intelligence Agency, actually. And by the way, the man you're listening to, Dale Graff, is going to be on ABC's Good Morning America on Tuesday, March 10th. This is the fifth. He's going to be on Good Morning America, March 10th. So if you want to see Dale, that's going to be your opportunity. So the major media is obviously still very interested in Stargate, in remote viewing generally. Dale, you're back on the air now, and I want to ask you this.
+
+[01:36:00] Dale Graff:  
+Okay.
+
+[01:36:01] Art Bell:  
+How did the Nightline program coalesce? How I mean, what a shock for America it was one night. There's Ted Koppel. There you are. There's others, and America is being told its government, for 20 years, has been dabbling in psychic phenomena.
 
 [01:36:23] Dale Graff:  
 Oh yeah, that was quite a shock. It was a shock for me too.

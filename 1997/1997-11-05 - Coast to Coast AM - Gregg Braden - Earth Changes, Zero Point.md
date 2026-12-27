@@ -1415,7 +1415,13 @@ I am in Idaho Falls, Idaho.
 All right, go right ahead.
 
 [02:02:22] Caller 3:  
-First of all, I love the show, the tonight show. Unfortunately, I was unable to catch the first, I don't know, three hours of it because something else had come up. Okay. I probably had a weird little question. What kind of effect will this have on magnetic things such as like computers, disk drives, videotapes, audiotapes, stuff like that?
+First of all, I love the show, tonight's show. Unfortunately, I was unable to catch the first, I don't know, three hours of it because something else had come up, but-
+
+[02:02:31] Art Bell:  
+Okay.
+
+[02:02:33] Caller 3:  
+I probably had a weird little question. What kind of effect will this have on magnetic things such as like computers, disk drives, videotapes, audiotapes, stuff like that?
 
 [02:02:48] Gregg Braden:  
 Well, you probably have enough information now from this show to answer that for yourself. Any technology based in magnetics and the requirement of magnetics, the presence of magnetics to move electrons through the circuits, that technology will probably not be valid during the time of this null zone. And you know the interesting thing, our outer technology, Art, the ancients tell us mirrors and mimics our inner technology, and you know the capacitance, the resistance that we build on our machines, that's us in our in ourselves.

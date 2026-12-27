@@ -2200,7 +2200,7 @@ John, I had emailed you a couple times in the last month. We've had, I guess, a 
 Cool.
 
 [01:40:59] Caller 10 (Clark):  
-And I had a couple questions for you, and a couple just broad statements, I guess, that I was hoping you could make a couple comments on. I'm just going to catch my breath here. I guess I wanted to allude, especially to the last caller who was talking about spinning things, which is directly kind of what I've been working on, somewhat like I guess you had been about 20 years back in isolation, somewhat. Is that easy to do in Canada when it's freezing crafty? What was interesting is I guess the aspect of the Philadelphia experiment and some of the spinning antennas that they had, such as the delta antenna, which is actually.
+And I had a couple questions for you, and a couple just broad statements, I guess, that I was hoping you could make a couple comments on. I'm just going to catch my breath here. I guess I wanted to allude, especially to the last caller who was talking about spinning things, which is directly kind of what I've been working on, somewhat like I guess you had been about 20 years back in isolation, somewhat, as that's easy to do in Canada when it's freezing for half the year. What was interesting is I guess the aspect of the Philadelphia experiment and some of the spinning antennas that they had, such as the delta antenna, which is actually.
 
 [01:41:46] John Hutchison:  
 Oh yeah,

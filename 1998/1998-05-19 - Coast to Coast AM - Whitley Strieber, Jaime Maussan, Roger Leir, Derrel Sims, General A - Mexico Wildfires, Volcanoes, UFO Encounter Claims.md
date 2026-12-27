@@ -1035,10 +1035,22 @@ So that defines it, and that protects it, and that puts a veil on it, and there'
 My God!
 
 [01:58:27] General A:  
-It's not whether you're being authorized or otherwise. It's let's say common knowledge among those who should know about it, and that's all. It's important. The public's not going to believe it.
+It's not whether you're being authorized or otherwise. It's let's say common knowledge among those who should know about it, and that's all that's important. The public's not going to believe it.
 
 [01:58:38] Art Bell:  
-You know what? You're probably right. I mentioned the Brookings report a little while ago. Yes. I'm talking to somebody who has the resources, the money, to do another Brookings report. It has now been 30 years since the last one. My feeling is, if we did one, it would come out about the way the first one did. A lot of people say, "Look, 30 years have passed. We can take it now. Tell me, I can take it." But the answer is, and you're saying, "No, not much has changed."
+You know what? You're probably right. And I mentioned the Brookings report a little while ago.
+
+[01:58:44] General A:  
+Yes.
+
+[01:58:44] Art Bell:  
+I'm talking to somebody who has the resources, the money, to do another Brookings report. It has now been 30 years since the last one. My feeling is, if we did one, it would come out about the way the first one did. A lot of people say, "Look, 30 years have passed."
+
+[01:59:00] General A:  
+That's right.
+
+[01:59:00] Art Bell:  
+"We can take it now. Tell me, I can take it." But the answer is, and you're saying, "No, not much has changed."
 
 [01:59:08] General A:  
 I would say you're absolutely right. Art, you hit it right on the head.

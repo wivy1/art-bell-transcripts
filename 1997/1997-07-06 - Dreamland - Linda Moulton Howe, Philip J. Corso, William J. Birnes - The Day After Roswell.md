@@ -95,10 +95,19 @@ Okay.
 And that was. And then I asked him this question now, a very important question. As we were walking out, I told sergeant, "Where did it come from?" He said, "Well, we talked. I talked to the drivers. There was two men in each car, two soldiers in these truck. There were five trucks total, and he said that it came from some airfield in Fort Riley. They said and they're heading for Wright-Patterson Air Force Base, and that was all he said. It came from Roswell or the base here, and said an Air Force, an Army Air Force base in New Mexico, and that was all he told me.
 
 [00:19:50] Art Bell:  
-Okay, 1947, All right,
+Okay.
+
+[00:19:51] Linda Moulton Howe:  
+1947.
+
+[00:19:52] Philip J. Corso:  
+1947.
+
+[00:19:53] Art Bell:  
+'47, all right.
 
 [00:19:54] Philip J. Corso:  
-It was. I think we could about two weeks after it happened here, and not long I was assigned there about a month before it in Fort Riley,
+It was, I'd say, a week or about two weeks after it happened here, and not long I was assigned there about a month before it in Fort Riley,
 
 [00:20:05] Art Bell:  
 And this was in a veterinary office.
@@ -110,22 +119,31 @@ So we had veterinarians, and that's a logical place to keep some of this.
 Sure, sure, and so you just after that experience, you just sort of filed it away for future reference.
 
 [00:20:20] Philip J. Corso:  
-Yes, sir. Because the intelligence process is collect, evaluate, corroborate, and then come forward with your report. Yeah, that's exactly what I did. I didn't know what it was, so I put it in the back of my head. And here's Linda back.
+Yes, sir. Because the intelligence process is collect, evaluate, corroborate, and then come forward with your report.
+
+[00:20:28] Art Bell:  
+Yeah.
+
+[00:20:28] Philip J. Corso:  
+That's exactly what I did. I didn't know what it was, so I put it in the back of my head. And here's Linda back.
+
+[00:20:34] Art Bell:  
+All right.
 
 [00:20:35] Linda Moulton Howe:  
-All right, Art.
+Art?
 
 [00:20:35] Art Bell:  
 Yes.
 
 [00:20:36] Linda Moulton Howe:  
-I just want the help because the timelines here we need to stay on top of. That was 1947.
+I just want to help because the timelines here we need to stay on top of. That was 1947.
 
 [00:20:41] Art Bell:  
-Right.
+'47. Right.
 
 [00:20:42] Linda Moulton Howe:  
-And I'm just going to for just a moment give some background that Colonel Philip Corso was a two army intelligence officer who served on General MacArthur's staff in Korea, and later on President Dwight D. Eisenhower's National Security Council as a lieutenant colonel. During his 21-year military career, he was honored with 19 medals, decorations, and ribbons for meritorious service. He retired from the Army in 1963 after three extraordinary years from 1960 to 1963, working directly with Lieutenant General Arthur Trudeau in the Pentagon concerning this whole issue. Now, from '47 to 1960, Colonel Corso had had that one experience of seeing this extraterrestrial biological entity at Fort Riley on its way to Wright-Patterson. Now let's jump to 1960. And for a moment, what I'd like to do is turn the phone.
+And I'm just going to for just a moment give some background that Colonel Philip Corso was a key Army intelligence officer who served on General MacArthur's staff in Korea, and later on President Dwight D. Eisenhower's National Security Council as a lieutenant colonel. During his 21-year military career, he was honored with 19 medals, decorations, and ribbons for meritorious service. He retired from the Army in 1963 after three extraordinary years from 1960 to 1963, working directly with Lieutenant General Arthur Trudeau in the Pentagon concerning this whole issue. Now, from '47 to 1960, Colonel Corso had had that one experience of seeing this extraterrestrial biological entity at Fort Riley on its way to Wright-Patterson. Now let's jump to 1960. And for a moment, what I'd like to do is turn the phone.
 
 [00:21:49] Art Bell:  
 Linda, we're right at the bottom of the hour, and
