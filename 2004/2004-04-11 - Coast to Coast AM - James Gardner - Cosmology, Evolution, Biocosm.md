@@ -1913,7 +1913,13 @@ Yes, but you know, if this were common, and even ruling out those who would blow
 There ought to be.
 
 [02:28:50] Art Bell:  
-Look at all those stars. Look at all those planets going around those stars. They ought to be quite a few of them. Yep. And we should be in contact by now.
+Look at all those stars. Look at all those planets going around those stars. They ought to be quite a few of them.
+
+[02:28:57] James Gardner:  
+Yep.
+
+[02:28:58] Art Bell:  
+And we should be in contact by now.
 
 [02:28:59] James Gardner:  
 Well, that's- it is a mystery, I must say. And I don't. I don't know that. And if we ultimately do not succeed in the SETI research, I think that's a very serious blow to my theory.

@@ -2503,7 +2503,19 @@ Hundreds, yeah.
 Hundreds of years. So I would assume, which I probably shouldn't do, that on the other side, time is a different thing. We measure time here, but I kind of doubt it's measured over there as we measure here. Is it?
 
 [03:12:16] Ronnie Rennae Foster:  
-Oh, you're so right. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
+Oh, you're so right. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure.
+
+[03:12:32] Art Bell:  
+Right.
+
+[03:12:33] Ronnie Rennae Foster:  
+And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess.
+
+[03:12:57] Art Bell:  
+Mm-hmm.
+
+[03:12:58] Ronnie Rennae Foster:  
+And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
 
 [03:13:05] Art Bell:  
 Well, that's good because if I'm going to be stuck hundreds of years somewhere, I don't want to be looking at a clock.

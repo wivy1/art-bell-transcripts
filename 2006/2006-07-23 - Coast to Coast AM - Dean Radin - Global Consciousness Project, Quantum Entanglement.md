@@ -1274,10 +1274,22 @@ Yeah, I'm good with electronics and the rest. Sometimes I seem it seems like at 
 Doing a stint fixing TVs way back when, in my apprenticeship, I had guys that say, "Well, what's wrong with this TV?" and he wouldn't know. And I'd kind of just walk by to go outside and have a smoke, and I just kind of, "Oh, look at this!" And about half an hour later, he'd be cursing and swearing because that was exactly the problem.
 
 [02:26:13] Art Bell:  
-Okay. Yeah. Ah, I the moment he said that the cold fusion thing popped into my mind, Doctor. Mm. Ah, they really had a problem with that. The people, it seems, that really wanted it to work got results. The people who were in doubt or very skeptical all bombed out.
+Okay. Yeah. Ah, I the moment he said that the cold fusion thing popped into my mind, Doctor.
+
+[02:26:20] Dean Radin:  
+Mm.
+
+[02:26:22] Art Bell:  
+Ah, they really had a problem with that. The people, it seems, that really wanted it to work got results. The people who were in doubt or very skeptical all bombed out.
 
 [02:26:32] Dean Radin:  
-Mm. Well, if the research on mind matter interaction effects is true, and I believe it is true, it suggests that intention plays a role in any experiment, every experiment. So, in the case of having machines work and not work, there's this famous anecdote about Wolfgang Pauli, the famous quantum physicist, who was known as being one of the top theorists in the world, but he had a reputation that whenever he came near a laboratory, no experiment would work; things would break. Uh huh. And so there's both people who have the equivalent of a green thumb, and people who have the equivalent of a black thumb when it comes to equipment. And in this case, the caller apparently had a green thumb.
+Mm. Well, if the research on mind matter interaction effects is true, and I believe it is true, it suggests that intention plays a role in any experiment, every experiment. So, in the case of having machines work and not work, there's this famous anecdote about Wolfgang Pauli, the famous quantum physicist, who was known as being one of the top theorists in the world, but he had a reputation that whenever he came near a laboratory, no experiment would work; things would break.
+
+[02:27:10] Art Bell:  
+Uh huh.
+
+[02:27:11] Dean Radin:  
+And so there's both people who have the equivalent of a green thumb, and people who have the equivalent of a black thumb when it comes to equipment. And in this case, the caller apparently had a green thumb.
 
 [02:27:22] Art Bell:  
 Uh huh. No, that's so true. It really is true. Something we don't understand, but your field may impart an understanding in all of this soon enough. East of the Rockies, you're on the air with Doctor Dean Radin and Art Bell. Good morning.

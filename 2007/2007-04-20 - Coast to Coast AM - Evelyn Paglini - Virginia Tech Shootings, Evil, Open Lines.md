@@ -341,16 +341,22 @@ Yes, sir. Art, on your LED flashlight, I have a tiny single cell one that I buy 
 No, you're absolutely right. They're amazing, and LEDs are amazing. LEDs have finally come of age. In fact, you're about to see a product pretty soon that is going to replace conventional light bulbs and run at just a teeny weeny fraction. It's going to be as bright as regular light bulb, and it's going to run at a teeny weeny fraction of the power that a regular light bulb runs on. Now, I know we've got some stuff now, but what you're about to see, and I can't talk more about it right now, is just going to knock that right in the butt. So-
 
 [00:46:11] Caller 2:  
-Okay. Now, on being a radio person, a ham, I would appreciate if you would review some of these that are really ingenious, where they have an electronic circuit that keeps the current down when the battery's new, and then cuts in when as the battery gets old.
+Okay. Now, on being a radio person, a ham, I would appreciate if you would review some of these that are really ingenious, where they have an electronic circuit that keeps the current down when the battery's new, and then -
+
+[00:46:25] Art Bell:  
+That's right.
+
+[00:46:25] Caller 2:  
+Cuts in when as the battery gets old.
 
 [00:46:27] Art Bell:  
 Yeah, how do you know about that?
 
 [00:46:29] Caller 2:  
-Yeah, and no, sir.
+Yeah, and -
 
 [00:46:30] Art Bell:  
-How did you? How did? How did you know about those circuits?
+No, sir. How did you? How did? How did you know about those circuits?
 
 [00:46:33] Caller 2:  
 Well, I, for example, when they bought sold them at half price in the drugstore, I got a lantern that has 10 such lights. But if I get that close to my radio at night, it does affect the radio. And what I'd like you to do is help we people, even though it's all DC, there's no AC. You know, it's not plugged into the wall.
@@ -359,7 +365,13 @@ Well, I, for example, when they bought sold them at half price in the drugstore,
 Right.
 
 [00:46:53] Caller 2:  
-And is the is there's a knob on the side of it that you can turn the light volume up and down, just like electric blanket. That's right. And my electric blanket does the same thing. It goes tick tick tick on my radio. If you'd like to be a real service to we ordinary people in the boondocks, allow somebody to put the noise suppression circuits in these things. I could do it, but I can't do it from the boondocks.
+And is the is there's a knob on the side of it that you can turn the light volume up and down, just like electric blanket.
+
+[00:47:02] Art Bell:  
+That's right.
+
+[00:47:03] Caller 2:  
+And my electric blanket does the same thing. It goes tick tick tick on my radio. If you'd like to be a real service to we ordinary people in the boondocks, allow somebody to put the noise suppression circuits in these things. I could do it, but I can't do it from the boondocks.
 
 [00:47:17] Art Bell:  
 Okay, all right, that's a very good idea. And what he's talking about is a unique circuit. That LEDs are really interesting, and of course, the one thing you want to do is limit the current when the LED is new, and that's exactly what these circuits do. They limit the current when there's plenty of current, and then they allow the battery significantly longer life. It's really quite amazing what they're doing. And again, I can't talk about some of the products that I know that are coming very shortly. You'll be hearing about them, but they're amazing, and they just take a tiny, tiny fraction of the current that say a normal light bulb would take, and they produce every bit as much light as a 60- or a 100-watt light bulb. These things are coming, and they're coming very soon. And I can't talk a whole lot more about it. But they do have some innovative current control circuits that end up doubling or tripling the life of a battery for any given LED light. It's quite amazing what they're doing. On the international line, you are on the air. Hi.

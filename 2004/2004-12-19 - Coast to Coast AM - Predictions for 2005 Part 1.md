@@ -3341,7 +3341,13 @@ Oh, really?
 Yeah.
 
 [02:47:08] Art Bell:  
-What? What? In what manner is because of what is he the last pope? Do you know that?
+What? What? In what manner is -
+
+[02:47:12] Caller 60 (Eric):  
+I -
+
+[02:47:12] Art Bell:  
+Because of what is he the last pope? Do you know that?
 
 [02:47:15] Caller 60 (Eric):  
 I think maybe there's going to be drastic changes to make it more modernized or more liberalized or something, and it's just going to change. Or I'm not exactly sure, but I don't see the Catholic Church remaining as it is now.

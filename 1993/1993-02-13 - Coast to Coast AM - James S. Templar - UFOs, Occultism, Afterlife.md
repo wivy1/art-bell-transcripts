@@ -2087,22 +2087,28 @@ Christian calendar, is that what you're talking about?
 Well, it's your calendar, also, isn't it?
 
 [01:55:18] James S. Templar:  
-Well, it's a Roman calendar, so the idea is that, of course, the days of the week are named after the Nordic gods. Oh, did you know that?
+Well, it's a Roman calendar, so the idea is that, of course, the days of the week are named after the Nordic gods.
 
 [01:55:23] Caller 39 (Bill):  
+Oh, okay.
+
+[01:55:24] James S. Templar:  
+Did you know that?
+
+[01:55:25] Caller 39 (Bill):  
 No, I didn't.
 
 [01:55:26] James S. Templar:  
 I wouldn't think you would.
 
 [01:55:27] Caller 39 (Bill):  
-Okay, but it's it is 1,993 years after Christ, after the divine, correct? After some supposing mythology book states.
+Okay, but it's it is 1,993 years after Christ, after the divine, correct?
 
-[01:55:37] James S. Templar:  
-Well,
+[01:55:34] James S. Templar:  
+After some supposing mythology book states.
 
-[01:55:38] Caller 39 (Bill):  
-What does BC stand for then?
+[01:55:37] Caller 39 (Bill):  
+Well, what does BC stand for then?
 
 [01:55:40] James S. Templar:  
 I don't need a history lesson. What's the point of this? You obviously have your belief systems. If you're happy with them, keep them. I don't think you should shove it down everybody else's throat or murder people in Yugoslavia for it.

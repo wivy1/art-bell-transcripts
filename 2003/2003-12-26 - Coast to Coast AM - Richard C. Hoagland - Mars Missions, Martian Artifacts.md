@@ -2273,10 +2273,16 @@ Okay. Okay. The question is, have you ever heard any of the parallels between th
 What about the Nephilim?
 
 [02:16:54] Caller 2:  
-That somehow that these creatures from the heavens have something to do with the construction on Mars.
+That somehow that these creatures from the heavens have something to do with the construction on Mars, and -
 
 [02:17:01] Richard C. Hoagland:  
-That's exactly David Flynn's position. Uh-huh. And you know, if you want to see his full thesis, you know, you can get the video, but he makes a very interesting case that the size. I mean, look, the Nephilim were supposed to be giants, right?
+That's exactly David Flynn's position.
+
+[02:17:04] Caller 2:  
+Uh-huh.
+
+[02:17:05] Richard C. Hoagland:  
+And you know, if you want to see his full thesis, you know, you can get the video, but he makes a very interesting case that the size. I mean, look, the Nephilim were supposed to be giants, right?
 
 [02:17:17] Art Bell:  
 But if that was true, Richard, then we would not be Martians. If the Nephilim did everything that's on Mars, then we would not be Martians.

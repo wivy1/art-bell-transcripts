@@ -691,13 +691,43 @@ Okay, I'll rush through the rest of this then. I'm driving on Upper Manhattan, g
 Right.
 
 [00:40:44] Caller 5 (Robert):  
-I looked. I glanced in. I had a Pinto. I glanced in the rearview mirror, and there I see my father, your father, who died two years before, with a look of urgency on his face, leaning forward with his hands on the back of my bucket seat. Suddenly, there's a bang. The car careens out of control, and just like you see in the movies, time seems to slow down as it as the car flies. Now, if any of you know Manhattan, down the center island at 74th Street, there's this big concrete pillar like they have in Paris where they post community notices. I know the ones. Okay, my car smashed into that pillar. Front of the car was smashed in. Passenger side was bent to a 45-degree angle. And we didn't know at the time Pintos were supposed to explode in flame when hit from the rear. That's right. Which it didn't. At the point of impact, my bucket seat flew back, and I was lying down. When the dust settled, and I managed to extricate myself from what was left of my car, I saw the damage. I walked around and assessed the damage. The clip on the back of the bucket seat had broken, so I was lying down. I the car was totaled, so I opened the glove box to take out the various documents in there.
+I looked. I glanced in. I had a Pinto. I glanced in the rearview mirror, and there I see my father,
+
+[00:40:50] Art Bell:  
+Your father.
+
+[00:40:50] Caller 5 (Robert):  
+Who died two years before, with a look of urgency on his face, leaning forward with his hands on the back of my bucket seat. Suddenly, there's a bang. The car careens out of control, and just like you see in the movies, time seems to slow down-
+
+[00:41:04] Art Bell:  
+Oh, sure.
+
+[00:41:05] Caller 5 (Robert):  
+As it as the car flies. Now, if any of you know Manhattan, down the center island at 74th Street, there's this big concrete pillar like they have in Paris where they post community notices.
+
+[00:41:15] Art Bell:  
+I know the ones.
+
+[00:41:15] Caller 5 (Robert):  
+Okay, my car smashed into that pillar. Front of the car was smashed in. Passenger side was bent to a 45-degree angle.
+
+[00:41:23] Art Bell:  
+Mm-hmm.
+
+[00:41:24] Caller 5 (Robert):  
+And we didn't know at the time Pintos were supposed to explode in flame when hit from the rear.
+
+[00:41:27] Art Bell:  
+That's right.
+
+[00:41:27] Caller 5 (Robert):  
+Which it didn't. At the point of impact, my bucket seat flew back, and I was lying down. When the dust settled, and I managed to extricate myself from what was left of my car, I saw the damage. I walked around and assessed the damage. The clip on the back of the bucket seat had broken, so I was lying down. I the car was totaled, so I opened the glove box to take out the various documents in there.
 
 [00:41:53] Art Bell:  
-Just about out of time.
+Just about out of time. Yes.
 
 [00:41:54] Caller 5 (Robert):  
-Yes. A dollar bill that my father had given me when he was alive for luck to keep in the glove box was gone.
+Well, a dollar bill that my father had given me when he was alive for luck to keep in the glove box was gone.
 
 [00:41:59] Art Bell:  
 Take care, my friend, and thank you. And have a good life. From the high desert, this is Ghost to Ghost AM.
