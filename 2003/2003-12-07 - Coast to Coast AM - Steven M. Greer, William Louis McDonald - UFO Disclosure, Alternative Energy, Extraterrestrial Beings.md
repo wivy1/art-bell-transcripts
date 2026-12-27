@@ -1469,19 +1469,34 @@ We're dealing with space Bedouins who probably originated there and who have spa
 All right, wild card line. You're on the air with Bill McDonald. Hi.
 
 [02:28:05] Caller 6 (Dan):  
-Good morning, Art. Good morning, Bill. Hi. My name is Dan, and I'm calling from Arizona. And in a somewhat friendly way, I'd like to take your guest to task here this morning.
+Good morning, Art. Good morning, Bill.
+
+[02:28:06] Art Bell:  
+Hi.
+
+[02:28:07] Caller 6 (Dan):  
+My name is Dan, and I'm calling from Arizona. And in a somewhat friendly way, I'd like to take your guest to task here this morning.
 
 [02:28:14] Art Bell:  
 Let's rock.
 
 [02:28:16] Caller 6 (Dan):  
-Let's do it. First of all, Bill, you and I know each other. I haven't talked to you for a while, but your ex girlfriend and my ex wife used to run UFO groups in Southern California. I think I know who you are.
+Well-
 
-[02:28:29] William Louis McDonald:  
-Uh-huh.
+[02:28:16] William Louis McDonald:  
+Let's do it.
+
+[02:28:18] Caller 6 (Dan):  
+First of all, Bill, you and I know each other. Haven't talked to you for a while, but your ex girlfriend and my ex wife used to run UFO groups in Southern California. I think you know who I am.
+
+[02:28:27] William Louis McDonald:  
+I know who you are.
+
+[02:28:29] Art Bell:  
+Aha!
 
 [02:28:30] Caller 6 (Dan):  
-Reason that I want to take you to task, Bill, you're a knowledgeable guy. I can't take that away from you, but I do have to make one comment first, and then I've got another point I'd like to make about the aliens. The point I want to make is I remember when you were at the Orange County UFO meeting, doing your very first presentation on forensic investigation and so on. In fact, I still have a video of that, and there was speculation brought up, or wanting some speculation brought up as to what could have brought the Roswell craft down. Now I remember your dad was there that night, and I happened to have brought up well the possibility of 200 million volts of electricity from lightning hitting the craft could have possibly interrupted the guidance system, either that or high-powered radar. And I thought you guys were going to throw me out of the room because I didn't have any quote unquote forensic evidence to prove that, and that it was just completely ludicrous for me to come up with any kind of an idea such as that. And I'm listening tonight, and it sounds like you're agreeing with me now. And I thought you guys were going to throw me out of the room that night.
+The reason that I want to take you to task, Bill, you're a knowledgeable guy. I can't take that away from you, but I do have to make one comment first, and then I've got another point I'd like to make about the aliens. The point I want to make is I remember when you were at the Orange County UFO meeting, doing your very first presentation on forensic investigation and so on. In fact, I still have a video of that, and there was speculation brought up, or wanting some speculation brought up as to what could have brought the Roswell craft down. Now I remember your dad was there that night, and I happened to have brought up well the possibility of 200 million volts of electricity from lightning hitting the craft could have possibly interrupted the guidance system, either that or high-powered radar. And I thought you guys were going to throw me out of the room because I didn't have any quote unquote forensic evidence to prove that, and that it was just completely ludicrous for me to come up with any kind of an idea such as that. And I'm listening tonight, and it sounds like you're agreeing with me now. And I thought you guys were going to throw me out of the room that night.
 
 [02:29:28] William Louis McDonald:  
 Well, let me respond to that. First of all, I don't know why I came across that way. I happen to respect you a lot. Second of all, let me be the first one to apologize to you because it's lightning is the most likely thing. My father and I had long discussions about radar, and as radar, and Art knows this because he's into radio.

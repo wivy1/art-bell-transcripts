@@ -798,7 +798,7 @@ Can I read you a document that we just found out of the National Archives?
 Absolutely.
 
 [02:10:05] James Fox:  
-It came directly out of Project Blue Book. This is really neat because it shows kind of a level of panic that was going on internally during this whole fiasco, and that is, you know, a lot of times when you have these very unambiguous UFO encounters, especially with someone as credible as a police officer, the Air Force, according to Dr. J. Allen Hynek, who was the scientific advisor to Project Blue Book, later in years he gave interviews to saying that the Air Force would jump handsprings to prevent the news media from, but this got out ahead of time, and the Air Force was unable to put the lid on it. This is a letter, and I'll read it directly. It came from it's to the night Wright Patterson Air Force Base in Ohio to RUCD something headquarters, and it says numerous inquiries concerning Air Force investigation and evaluation of the recent UFO sighting at Socorro, New Mexico, 24th April, continue to be received from news media, from the office of the president, and members of Congress. This headquarters is unable to respond properly pending receipt of your conclusions. Request appropriate action be taken immediately to ensure that reports of personnel assigned to investigate and evaluate the sighting be completed and forwarded immediately. And then BT. So basically, what they're saying is, what do we tell these people?
+It came directly out of Project Blue Book. This is really neat because it shows kind of a level of panic that was going on internally during this whole fiasco, and that is, you know, a lot of times when you have these very unambiguous UFO encounters, especially with someone as credible as a police officer, the Air Force, according to Dr. J. Allen Hynek, who was the scientific advisor to Project Blue Book, later in years he gave interviews to saying that the Air Force would jump handsprings to prevent the news media from, but this got out ahead of time, and the Air Force was unable to put the lid on it. This is a letter, and I'll read it directly. It came from- it's to Wright-Patterson Air Force Base in Ohio to RUCD something headquarters, and it says numerous inquiries concerning Air Force investigation and evaluation of the recent UFO sighting at Socorro, New Mexico, 24th April, continue to be received from news media, from the office of the president, and members of Congress. This headquarters is unable to respond properly pending receipt of your conclusions. Request appropriate action be taken immediately to ensure that reports of personnel assigned to investigate and evaluate the sighting be completed and forwarded immediately. And then BT. So basically, what they're saying is, what do we tell these people?
 
 [02:11:37] Art Bell:  
 Yeah.
@@ -1298,28 +1298,34 @@ It seems that you know in the town that they were talking about that it seems li
 All right. Well, it's entirely possible. Look, we don't have any way of absolutely verifying that there's any connection between one thing and another thing. We can only leave that to you. You listen to the descriptions given at these various locations around the world, and if you don't begin to see the similarities between the cases, then I don't know what to say about you. Florida brings Greg. Hello.
 
 [02:55:43] Caller 9 (Greg):  
-Yeah. Hi. Good evening, guys. My question relates to this control issue, basically. As far as I'm concerned, I don't even think that we really even know our own human history. And if we were to find out that, say, we were a seeded civilization from somewhere else or whatever, wouldn't that be a welcome fact to everyone? As opposed to,
+Yeah. Hi. Good evening, guys. My question relates to this control issue, basically. As far as I'm concerned, I don't even think that we really even know our own human history. And if we were to find out that, say, we were a seeded civilization from somewhere else or whatever, wouldn't that be a welcome fact to everyone? As opposed to, you know-
 
 [02:56:08] Art Bell:  
-You really mean that?
+Do you really mean that?
 
 [02:56:10] Caller 9 (Greg):  
-Yes, I do.
+Yes, I do. I'm serious.
 
 [02:56:11] Art Bell:  
-As opposed to, you mean Adam and Eve and.
+As opposed to, you mean-
+
+[02:56:13] Tobias McGriff:  
+You didn't grow up in Alabama, did you?
+
+[02:56:13] Art Bell:  
+Adam and Eve and-
 
 [02:56:15] Caller 9 (Greg):  
-Yeah, as opposed to all the stories and all the nonsense that we're taught. I mean, we're not even taught the real history.
+Yeah, as opposed to all the stories and all the nonsense that we're taught. I mean, we're not even taught the real history of our own country, yeah.
 
 [02:56:23] Art Bell:  
 Nonsense. Now listen, whoa, whoa, whoa, whoa, whoa! You're way down there in Florida with all those Northeast people, right?
 
 [02:56:30] Caller 9 (Greg):  
-Well, North Northeast. I'm in the southern part of Florida, but I was born in.
+Well, Northeast. I'm in the southern part of Florida, but I was born in the Northeast.
 
 [02:56:34] Art Bell:  
-No, no, no, no! You're in Florida with all those Northeast people that have retired down there.
+No, no, no, no, no! You're in Florida with all those Northeast people that have retired down there.
 
 [02:56:39] Caller 9 (Greg):  
 Probably.

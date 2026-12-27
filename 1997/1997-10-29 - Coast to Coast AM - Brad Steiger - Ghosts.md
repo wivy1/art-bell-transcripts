@@ -134,7 +134,43 @@ Sure. So there are so many different categories. Do you think they all stem from
 Well, I have fun trying. I again I think it's at least both, Art. I think that there are entities that, in other words, let me rephrase that. I think there is an unseen world, and I think there are negatives that maybe, and all I never use this word evil, but again, if that upsets people, will just say disruptive entities or negative entities that some people call demons, and then I think there are certainly there's a symbiotic relationship. There is no question. Ghosts, spirits need us. They need us which to communicate. We're talking. We're not talking about ghosts now. That memory pattern that we were talking about, the theory that you like and that I like for most of it, but when you get into spirits, the entities, then they need us in order to fulfill their communication. But that's where people really have to be careful.
 
 [00:15:39] Art Bell:  
-All right, I want to interject something here. I had a young lady on the air the other night who really shocked me, who really scared me. Her name, and we interviewed her for four hours straight. Her name was Patsy, and she called herself harlot. She's a real devil worshipper. I mean, hails Satan. Sure. She came from a background where her ex-husband had murdered her five-year-old. She was very comfortable with the fact, Brad, that she was going to hell when she dies. As she embraced it, she looks forward to it. And toward the end of the program, Brad, I asked her, "Well, if you're certain and comfortable with the fact that you're going to go to hell eternally, burning forever, whatever hell turns out to be, what about your five year old who surely was an innocent, murdered, and is in heaven. You will not be with your five-year-old. And she paused, and she said, "No, that's absolutely wrong. Because before my child died, I took steps to ensure that my child would be in hell with Satan." That's scary.
+All right, I want to interject something here. I had a young lady on the air the other night who really shocked me, who really scared me. Her name, and we interviewed her for four hours straight. Her name was Patsy, and she called herself Harlot. She's a real devil worshipper.
+
+[00:15:59] Brad Steiger:  
+Mm-hmm.
+
+[00:15:59] Art Bell:  
+I mean-
+
+[00:16:00] Brad Steiger:  
+Mm-hmm.
+
+[00:16:00] Art Bell:  
+"Hail Satan."
+
+[00:16:02] Brad Steiger:  
+Sure.
+
+[00:16:03] Art Bell:  
+She came from a background where her ex-husband had murdered her five-year-old.
+
+[00:16:09] Brad Steiger:  
+Mm-hmm.
+
+[00:16:09] Art Bell:  
+She was very comfortable with the fact, Brad, that she was going to hell when she dies.
+
+[00:16:13] Brad Steiger:  
+Mm-hmm.
+
+[00:16:13] Art Bell:  
+As she embraced it, she looks forward to it. And toward the end of the program, Brad, I asked her, "Well, if you're certain and comfortable with the fact that you're going to go to hell eternally, burning forever, whatever hell turns out to be, what about your five-year-old who surely was an innocent, murdered, and is in heaven? You will not be with your five-year-old." And she paused, and she said, "No, that's absolutely wrong. Because before my child died, I took steps to ensure that my child would be in hell with Satan."
+
+[00:16:46] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[00:16:48] Art Bell:  
+That's scary.
 
 [00:16:49] Brad Steiger:  
 That's scary. Now, those people, in my opinion, have become afflicted by what I call spiritual parasites, soul parasites, entities that have somehow attached. That's why, again, I sound like an old fogey to so many young people because I am so strict against alcohol abuse, drug abuse, because it's when all those barriers are lowered. That just go ahead and call it possession, but certainly invasion of these spirit entities can occur.
@@ -446,7 +482,13 @@ Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the ho
 And speaking of the Kingdom of Nye, there's a pretty good photograph up there on the website live studio cam right now. That fits the Kingdom of Nye. My guest Brad Steiger, and he'll be right back right now. All the lines are humming, of course, and we will get to the phones in due course. Brad Steiger is my guest, and here is a question for you, Brad. Dear Art, it says, "Is there a person with a very active imagination and life, and yet I've never experienced a ghost experience, a spiritual manifestation of some sort? Are there any public places that Brad might suggest where some sort of entity would likely drop by. Failing that, what could I offer as an invitation? That's from Ian in Tucson.
 
 [00:56:29] Brad Steiger:  
-Well, so often I get quite the other query. Of course, how do I get rid of it? That's right. There are people who are ghost magnets, you know, who seem to attract them. I'm just not the kind of person who believes in forcing these kinds of experiences. I know it is no consolation to someone who probably would secretly like an experience to say it will happen when the time is right. But as annoying as that might be to people, I really have to stand by that. I don't believe in putting yourself to where you might not be able to handle it. I think so often of the police officer who was with me, and when we saw a ghost materializing, he had given me such a bad time all day about believing in ghosts and so forth that I'm afraid I was began to materialize.
+Well, so often I get quite the other query. Of course, how do I get rid of it?
+
+[00:56:35] Art Bell:  
+That's right.
+
+[00:56:36] Brad Steiger:  
+There are people who are ghost magnets, you know, who seem to attract them. I'm just not the kind of person who believes in forcing these kinds of experiences. I know it is no consolation to someone who probably would secretly like an experience to say it will happen when the time is right. But as annoying as that might be to people, I really have to stand by that. I don't believe in putting yourself to where you might not be able to handle it. I think so often of the police officer who was with me, and when we saw a ghost materializing, he had given me such a bad time all day about believing in ghosts and so forth that I'm afraid I was a li- began to materialize because he-
 
 [00:57:24] Art Bell:  
 Maybe you ought to tell that whole story.
@@ -1811,16 +1853,22 @@ No. No.
 All right, listen, we're way out of time, so give us, if you would, two things: one, your address again, and then the 800 number for any books.
 
 [03:06:36] Brad Steiger:  
-Thank you, Art. The 800 number, which you can order any of our books, is 800-862-2923. And we would love to hear from you in terms of your experiences. Please, though, send a stamps self addressed envelope because we just get hundreds of pieces of mail here, and that's post office box four three four, Forest City. That's Forest, like a group of trees. Forest City, Iowa, 50436.
+Thank you, Art. The 800 number, which you can order any of our books, is 800-862-2923. And we would love to hear from you in terms of your experiences. Please, though, send a stamped, self-addressed envelope because we just get hundreds of pieces of mail here, and that's post office box four three four, Forest City. That's Forest, like a group of trees. Forest City, Iowa, 50436.
 
 [03:07:10] Art Bell:  
-I guess for those who are writing, do do the address once more.
+I guess for those who are writing, do the address once more.
 
 [03:07:15] Brad Steiger:  
 Post office box 434, Forest City, Iowa, 50436.
 
 [03:07:23] Art Bell:  
-What a wonderful show, Brad. As always, it just zipped right on by. Five hours gone. Bye. We will of course do it again. It's been one of the best. Thank you, my friend.
+What a wonderful show, Brad. As always, it just zipped right on by. Five hours gone.
+
+[03:07:29] Brad Steiger:  
+Boy.
+
+[03:07:29] Art Bell:  
+We will of course do it again. It's been one of the best. Thank you, my friend.
 
 [03:07:33] Brad Steiger:  
 Well, thank you. Sherry said to say hello to both of you.
