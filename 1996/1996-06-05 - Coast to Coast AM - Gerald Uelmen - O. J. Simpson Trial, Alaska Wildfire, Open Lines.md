@@ -2685,10 +2685,10 @@ All righty.
 All right, take care. Personally, I think keeping the seed in a lead-lined box sounds good to me. But you know what's on the way right now? Winging its way from Seattle, the demon seed. What am I going to do with The seed that ate Nevada, that ate Pahrump, and then Nevada, then Las Vegas, and then there'll be no stopping it. First-time caller line, you're on the air. Hello.
 
 [02:58:55] Caller 42:  
-Hello, R.
+Hello, Art?
 
 [02:58:56] Art Bell:  
-Yes,
+Yes.
 
 [02:58:57] Caller 42:  
 I have a question about the internet.

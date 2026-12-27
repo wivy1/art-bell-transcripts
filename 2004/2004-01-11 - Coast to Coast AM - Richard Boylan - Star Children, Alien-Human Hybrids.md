@@ -588,7 +588,7 @@ And at that time, I think it went up to around 350 or something. Explosions that
 Well, I don't know, but I am watching the current solar conditions, and I got a little fast blast a while ago about somebody having sighted an asteroid or something or another headed toward the sun. And there is one particular sunspot pointed just about virtually right at Earth right now, and there would be if it should go off and produce a big flare, a possibility of Earth getting pretty well zapped with our magnetic south pole looking with the polarity looking south right now. Earth would be fairly vulnerable. West of the Rockies, you're on the air. Hello.
 
 [00:37:23] Caller 10 (Chris):  
-Hi, all right. How you doing?
+Hi, Art. How you doing?
 
 [00:37:24] Art Bell:  
 I'm doing well.

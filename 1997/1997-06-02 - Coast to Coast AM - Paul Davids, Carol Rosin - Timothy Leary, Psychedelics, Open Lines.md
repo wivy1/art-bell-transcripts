@@ -863,25 +863,31 @@ Do you know her?
 I know of Carol Rosin.
 
 [01:22:43] Art Bell:  
-All right. Well, Rosen, meet her now. Carol, are you there?
+All right.
+
+[01:22:44] Paul Davids:  
+Yes.
+
+[01:22:44] Art Bell:  
+Well, Rosin, meet her now. Carol, are you there?
 
 [01:22:47] Carol Rosin:  
 Yes, I am.
 
 [01:22:48] Art Bell:  
-All right. You're on the air with Paul Davids.
+All right. You're on the air with Paul Davids. And-
 
 [01:22:49] Carol Rosin:  
 Hi, Paul.
 
 [01:22:50] Paul Davids:  
-Hi, Carol. Timothy spoke of you many times. Thank you.
+Hi, Carol. Timothy spoke of you many times.
 
 [01:22:55] Carol Rosin:  
-Me too.
+Thank you. Me too.
 
 [01:22:56] Paul Davids:  
-I want to say that I don't know if she's related in any way, but Leah Rosen actually reviewed our film in the current issue of People magazine, and there's a disagreement between People magazine and Entertainment Weekly. People magazine, ends by saying those with weak stomachs should know beforehand that the movie shows Leary's actual beheading immediately following his death. Whereas Entertainment Weekly says that this image shown at the end of the film would be all the more queasy were it not, in fact, a hoax. They say a bit of hucksterism to top even Leary's. One has to admit, though, he says that what makes it so egregiously clever is the way it completes the myth of Timothy Leary, whose quest for surreal inner truth was really an obsession with his own head. I thought that was cute. I don't agree that Tim's search for truth was limited to being an obsession with his own head. But I want to make the point that I have not claimed. I do not claim that what you will see at the end of the film is factual. But I am not going to state the contrary either. I will state that Timothy and I discussed it, how it would be presented in the film. He's even written to me about this in the foreword of one of his books.
+And I want to say that I don't know if she's related in any way, but Leah Rosen actually reviewed our film in the current issue of People magazine, and there's a disagreement between People magazine and Entertainment Weekly. People magazine, ends by saying those with weak stomachs should know beforehand that the movie shows Leary's actual beheading immediately following his death. Whereas Entertainment Weekly says that this image shown at the end of the film would be all the more queasy were it not, in fact, a hoax. They say a bit of hucksterism to top even Leary's. One has to admit, though, he says that what makes it so egregiously clever is the way it completes the myth of Timothy Leary, whose quest for surreal inner truth was really an obsession with his own head. I thought that was cute. I don't agree that Tim's search for truth was limited to being an obsession with his own head. But I want to make the point that I have not claimed. I do not claim that what you will see at the end of the film is factual. But I am not going to state the contrary either. I will state that Timothy and I discussed it, how it would be presented in the film. He's even written to me about this in the foreword of one of his books.
 
 [01:24:32] Art Bell:  
 All right, Carol. I want to.

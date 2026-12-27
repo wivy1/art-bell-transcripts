@@ -2744,19 +2744,25 @@ Hey, Mister Bell.
 Hey, Mister Caller.
 
 [02:39:38] Caller 26:  
-Talking about your time machine. Hey, whatever happened to Mad Man Markham?
+Talking about your time machine. Hey, whatever happened to Mad Mad Marcum?
 
 [02:39:42] Art Bell:  
-Well, see, now there's another reason that I'm thinking really hard about this. Good question. Whatever happened to Mad Man Markham? He's been gone, gone, gone for about a year.
+Well, see, now there's another reason that I'm thinking really hard about this. Good question. Whatever happened to Mad Man Marcum? He's been gone, gone, gone for about a year.
 
 [02:39:53] Caller 26:  
-That was a boy. I got such a kick out of that.
+That was a- boy, I got such a kick out of that.
 
 [02:39:56] Art Bell:  
-Well,
+Well, I'm glad.
 
 [02:39:56] Caller 26:  
-I'm glad. That guy rigged up how many transformers and had arcs and things going and threw a cat through there.
+That guy, what, rigged up how many transformers and had arcs and things going
+
+[02:40:01] Art Bell:  
+Oh, I know.
+
+[02:40:01] Caller 26:  
+and threw a cat through there.
 
 [02:40:02] Art Bell:  
 I know.

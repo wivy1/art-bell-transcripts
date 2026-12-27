@@ -2061,7 +2061,7 @@ Mitch, the Magic Christian, calling you from Ventura, California.
 Uh-huh.
 
 [02:50:34] Caller 24 (Mitch, the Magic Christian):  
-Yeah, I just wanted to drop my two cents in on this Christian versus it seems to be shaping up Christian versus the lion of Terence McKenna. Terence is a monster, and I mean that in my lexicon. That's high praise. He's right up there in the troika with Richard C. Hoagland and Standale, as far as I'm concerned. He's awesome.
+Yeah, I just wanted to drop my two cents in on this Christian versus it seems to be shaping up Christian versus the lion of Terence McKenna. Terence is a monster, and I mean that in my lexicon. That's high praise. He's right up there in the troika with Richard C. Hoagland and Stan Deyo, as far as I'm concerned. He's awesome.
 
 [02:50:58] Art Bell:  
 Yeah.

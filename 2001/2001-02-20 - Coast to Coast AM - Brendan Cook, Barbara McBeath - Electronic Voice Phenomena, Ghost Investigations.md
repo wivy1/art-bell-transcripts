@@ -2264,7 +2264,7 @@ Yes, yes, and we're aware that there are possibilities of things that might exis
 No doubt. East of the Rockies, you're on the air with the GIS Group. Hi there.
 
 [02:02:07] Caller 6 (Shannon):  
-Hi, all right. This is Shannon from Knoxville.
+Hi, Art. This is Shannon from Knoxville.
 
 [02:02:08] Art Bell:  
 Yes, sir.
