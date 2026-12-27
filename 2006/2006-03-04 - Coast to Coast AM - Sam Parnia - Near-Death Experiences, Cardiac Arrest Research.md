@@ -338,7 +338,7 @@ That would account for it.
 Yes.
 
 [00:29:33] Art Bell:  
-A. Well, so you know, having you is indeed a valuable thing as well. So having you here is very valuable. Tell us then.
+Eh. Well, so you know, having you is indeed a valuable thing as well. So having you here is very valuable. Tell us then.
 
 [00:29:44] Caller 5 (Commander Ashtar):  
 My pleasure.
@@ -360,6 +360,9 @@ What what it is you're doing here. What is your mission? Why are you here? And h
 
 [00:29:54] Caller 5 (Commander Ashtar):  
 Thank you for asking.
+
+[00:29:55] Art Bell:  
+Hmm.
 
 [00:29:55] Caller 5 (Commander Ashtar):  
 My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past 6.4 million years by the members of the human race.

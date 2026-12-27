@@ -888,13 +888,13 @@ Yeah, that's why my Wright-Patt person. And then we had not only thousands of ho
 Okay. What Air Force office does counter intel work?
 
 [01:04:24] Robert Collins:  
-That would be Rick's old office, Air Force Office of Special Investigations, PJ. We call them the pajama gang affectionately,
+That would be Rick's old office, Air Force Office of Special Investigations, PJ. We call them the pajama gang affectionately.
 
 [01:04:33] Art Bell:  
-And
+Uh-huh.
 
 [01:04:33] Robert Collins:  
-They're the ones that run all the counterintelligence. They protect all the black programs for the Air Force. They have an office right here at Wright-Patterson. They have an office there in the Pentagon, and I think they might have an office at Kirtland, or they may maybe they used to, but I don't know if they still do.
+And they're the ones that run all the counterintelligence. They protect all the black programs for the Air Force. They have an office right here at Wright-Patterson. They have an office there in the Pentagon, and I think they might have an office at Kirtland, or they may maybe they used to, but I don't know if they still do.
 
 [01:04:50] Art Bell:  
 Where are you actually located right now?
@@ -918,19 +918,19 @@ Close to Nevada.
 Do you think your phones are still tapped?
 
 [01:05:02] Robert Collins:  
-As of 2003, there were still phone taps on this phone line as of 2003. So we just assume they're phone taps on. Mm-hmm.
+As of 2003, there were still phone taps on this phone line as of 2003. So we just assume there're phone taps on.
 
-[01:05:15] Art Bell:  
-All right. When they yanked his clearance, they must have you know pulled him in, and he had to stand in front of somebody, and something happened, right?
+[01:05:14] Art Bell:  
+Mm-hmm. All right. When they yanked his clearance, they must have you know pulled him in, and he had to stand in front of somebody, and something happened, right?
 
 [01:05:27] Robert Collins:  
-Yes, but I didn't get those details. I know when I posted that preliminary Wright-Patt report back in '96, they sent him on a to Florida on a vacation for two weeks.
+Yes, but I didn't get those details. I know when I posted that preliminary Wright-Patt report back in '96, they sent him to Florida on a vacation for two weeks.
 
 [01:05:40] Art Bell:  
-Uh-huh. Okay. What
+Uh-huh. Okay. What-
 
 [01:05:45] Robert Collins:  
-He, he doesn't tell me everything, but I learn enough things that you can get a good picture of what's going on.
+And he doesn't tell me everything, but I learn enough things that you can get a good picture of what's going on.
 
 [01:05:57] Art Bell:  
 Uh-huh. The Aeronautical Systems Center (ASC) at Wright-Patt does what? They, they, they oversee, as you mentioned, the black programs, right?

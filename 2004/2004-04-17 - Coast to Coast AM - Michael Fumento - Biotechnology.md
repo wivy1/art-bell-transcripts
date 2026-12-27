@@ -839,7 +839,13 @@ Oh, Michael! Michael, I read a story the other day about a mouse, and I bet you 
 I haven't heard about that one, but there was a famous mouse called the Methuselah mouse. It's amazing how many creatures now have been named Methuselah this and Methuselah that after the person in Genesis thought to live over 900 years. And I haven't seen that kind of life extension, but I've seen that which would essentially be the equivalent of human beings living to be about 150 years old.
 
 [01:20:59] Art Bell:  
-Well, that's impressive by itself, but I think this went past that, and so I mean, Michael. Eventually, they are going to find the key. They're going to find the right gene to bend, or whatever they do to it, or they're going to find a way these to stop these telomeres, this ticking clock, from doing its in. It seems like we're getting very close to some discovery like that.
+Well, that's impressive-
+
+[01:21:01] Michael Fumento:  
+Yeah.
+
+[01:21:01] Art Bell:  
+By itself, but I think this went past that, and so I mean, Michael. Eventually, they are going to find the key. They're going to find the right gene to bend, or whatever they do to it, or they're going to find a way to stop these telomeres, this ticking clock, from doing us in. It seems like we're getting very close to some discovery like that.
 
 [01:21:24] Michael Fumento:  
 No, you're absolutely right. And the reason we know is because all of these eight different techniques that I told you about, and it might be up to ten or twelve by now, they all work in a different way. Now we know with all medicines, with all therapies, most of them don't most of them don't pan out, right? But when you have eight, when you have ten, when you have twelve, when you have more new ones coming, you know, being experimented with every year, that tells you one is eventually going to succeed, and then another is going to succeed, and another is going to succeed, and some of these are very far along. And the result, I'm convinced that there will be, within 10 years, an FDA-approved genetic therapy of some sort, whether it's extending telomeres or whether it's doing something else to our genetic makeup, that will have, in fact, a dramatic effect on human lifespan that will take us well beyond 120 years, and it'll be available again within 10 years.
