@@ -1453,7 +1453,7 @@ And that was something that I predicted last February in the newsletter.
 All right. They also ask about not only about hurricanes, so there's more coming, but
 
 [02:13:22] Sean David Morton:  
-There's there should be four more of those four- Yeah, I would manage to say that three of them would be you know an error of one, but three of them at least would be a force four to five. You know, once again, they're getting larger and larger and larger coming out of that pit area in the lower part of Africa.
+There's there should be four more of those four- Yeah, I would manage to say that three of them would be you know an error of one, but three of them at least would be a force 4 to 5. You know, once again, they're getting larger and larger and larger coming out of that pit area in the lower part of Africa.
 
 [02:13:45] Art Bell:  
 Yeah, that's it, Sean. Tell them what they want to hear. All right, now Mount Pelée in Martinique.
