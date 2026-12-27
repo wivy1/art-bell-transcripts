@@ -1554,7 +1554,7 @@ No,
 Where the path loss has done it in.
 
 [02:47:56] Seth Shostak:  
-Well, only for any given set of equipment. You can always build bigger antennas. Look, I've worked this out, and if they were, you know, like a, well, say, 60 light years away, this is very rough now, but it's approximately right. You would have to cover an area the size of the state of Ohio with rooftop Yagi antennas, whatever, you know, just television antennas, and then you could pick something up at sixty. You could pick up "I Love Lucy" at 60 light years away. Okay. Now that's a big project. You're not going to do that, but maybe if you're aliens, you don't mind doing that.
+Well, only for any given set of equipment. You can always build bigger antennas. Look, I've worked this out, and if they were, you know, like a, well, say, 60 light years away, this is very rough now, but it's approximately right. You would have to cover an area the size of the state of Ohio with rooftop Yagi antennas, whatever, you know, just television antennas, and then you could pick something up at 60. You could pick up "I Love Lucy" at 60 light years away. Okay. Now that's a big project. You're not going to do that, but maybe if you're aliens, you don't mind doing that.
 
 [02:48:29] Art Bell:  
 Okay, we've got a caller. Dark Matter, you're on the air. Hi.

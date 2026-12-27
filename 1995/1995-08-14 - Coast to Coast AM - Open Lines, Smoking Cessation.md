@@ -584,7 +584,7 @@ Yeah. Can you believe that?
 [00:50:43] Art Bell:  
 No. Thank you very much for the call.
 
-And then there was this earlier, and it seems to have been confirmed by another listener. Art, I heard at 7:00 a.m. today that in an early-morning routine traffic stop in Lansing, Michigan, they found six men in black clothes in a van loaded with dynamite. They were not the Michigan militia, the report stated. Betty, Salem, Oregon. Thank you, Betty. Six guys dressed in black with dynamite. Now, what do you think they were up to? Wildcard line, you're on the air.
+And then there was this earlier, and it seems to have been confirmed by another listener. "Art, I heard at 7:00 a.m. today that in an early-morning routine traffic stop in Lansing, Michigan, they found six men in black clothes in a van loaded with dynamite. They were not the Michigan militia, the report stated." Betty, Salem, Oregon. Thank you, Betty. Six guys dressed in black with dynamite. Now, what do you think they were up to? Wildcard line, you're on the air.
 
 [00:51:28] Caller 9 (Eric):  
 Hi, Art.

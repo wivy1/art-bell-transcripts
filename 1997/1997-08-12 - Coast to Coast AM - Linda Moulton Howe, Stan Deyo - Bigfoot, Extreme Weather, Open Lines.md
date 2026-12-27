@@ -1370,7 +1370,7 @@ I mean, I can imagine your voice suddenly changing. Hey, beginning to relate whe
 I would. I'll tell you what. I would love to be regressed on the air.
 
 [01:43:09] Art Bell:  
-All right. Well. All right. I'll bear that in mind. Thank you very much for the call. If I can find somebody who's capable of doing that, that would be kind of a kick, wouldn't it? Hello, Art. When I saw the movie Contact today, what an eye opener! The first scene that started from a Earth sunrise and traveled out to who knows where in the vast universe. The scene evoked such an emotional response in me. I just wasn't ready for it. I'm still trying to figure out all the questions and emotions I felt watching the movie. People need to ask the greater questions that were hidden in the movie. I agree. And I liked Contact a lot. I want my own copy of Contact. I might even want to go back and see it again. And I'm not the kind of person, even though I collect movies, and I do, I rarely watch them twice. Contact is one I must see again. I loved it. East of the Rockies, you're on the air. Hi. Hello there.
+All right. Well. All right. I'll bear that in mind. Thank you very much for the call. If I can find somebody who's capable of doing that, that would be kind of a kick, wouldn't it? "Hello, Art. When I saw the movie Contact today, what an eye opener! The first scene that started from a Earth sunrise and traveled out to who knows where in the vast universe. The scene evoked such an emotional response in me. I just wasn't ready for it. I'm still trying to figure out all the questions and emotions I felt watching the movie. People need to ask the greater questions that were hidden in the movie." I agree. And I liked Contact a lot. I want my own copy of Contact. I might even want to go back and see it again. And I'm not the kind of person, even though I collect movies, and I do, I rarely watch them twice. Contact is one I must see again. I loved it. East of the Rockies, you're on the air. Hi. Hello there.
 
 [01:44:12] Caller 15:  
 Hello.
@@ -3353,7 +3353,7 @@ Oh, okay.
 Okay, stay right there. We'll be right back.
 
 [03:13:24] Art Bell:  
-From Mike in El Cajon, California, Art, I've got some bad news and good news. The bad news is aliens have invaded Earth. The good news is they eat politicians. Well, I want to get my interview first, and then they can have their way with them. As far as I'm concerned.
+From Mike in El Cajon, California, "Art, I've got some bad news and good news. The bad news is aliens have invaded Earth. The good news is they eat politicians." Well, I want to get my interview first, and then they can have their way with them. As far as I'm concerned.
 
 [03:15:19] Art Bell:  
 All right, sir, you're back on the air again. Hello there. Yes. Hello. Yes, you're back on the air.

@@ -89,7 +89,7 @@ Yeah, had a bunch of rain the last two weeks.
 What do you think the temperature was where I am here today?
 
 [00:15:09] Caller 2:  
-Fahrenheit, I wouldn't even know because I'll make a guess. Seventy-nine.
+Fahrenheit, I wouldn't even know because I'll make a guess. 79.
 
 [00:15:16] Art Bell:  
 It was 106.

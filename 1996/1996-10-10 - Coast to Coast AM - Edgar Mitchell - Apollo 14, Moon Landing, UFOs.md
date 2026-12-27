@@ -761,7 +761,7 @@ Well, I don't have any doubt about that. It's nature's way of keeping us from hu
 Could it be, Doctor, that the physical manner that you traveled to the moon with-how many millions of pounds of thrust did the Saturn develop? I forget. Yeah,
 
 [01:06:15] Edgar Mitchell:  
-A little over seven million.
+A little over 7 million.
 
 [01:06:16] Art Bell:  
 7,000,000 pounds of thrust. It was quite a sight to see, and I never did get to Florida. I wish I'd gone down and take a look at one going up. I hear it was just a

@@ -902,7 +902,7 @@ Well, ethanol, yes. But the problem is that we, if we were to try to run all of 
 So we're reaching peak productivity out of the ground, peak productivity out of oil, at a time when we're adding people on the planet at a scary rate.
 
 [01:33:09] Richard Heinberg:  
-That's right. We passed six billion in 1998, and just since 1998, we've added about 400 million, just shy of 400 million, and that's not far from the population of North America. So we've added basically another North America just since 1998. But of course, I'm sure we haven't added the support infrastructure of North America or the resources equivalent to North America.
+That's right. We passed 6 billion in 1998, and just since 1998, we've added about 400 million, just shy of 400 million, and that's not far from the population of North America. So we've added basically another North America just since 1998. But of course, I'm sure we haven't added the support infrastructure of North America or the resources equivalent to North America.
 
 [01:33:34] Art Bell:  
 All right. You know, I've done a few things. I mean, I do drive the metros. I became energy self-sufficient, Richard, by putting up a lot of solar panels and wind generators and that kind of thing.

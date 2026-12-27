@@ -1669,7 +1669,7 @@ Well, I don't know.
 And but anyway, my prediction, and I don't know what you term as short term.
 
 [01:46:22] Art Bell:  
-Well, I mean, you know, not. I was thinking 18 months. Eighteen. Well, that's short enough. Okay.
+Well, I mean, you know, not. I was thinking 18 months. 18. Well, that's short enough. Okay.
 
 [01:46:28] Caller 24 (John):  
 I think in the next 18 months we're going to see a coup in the Palestinian Authority.

@@ -769,7 +769,7 @@ Guy, I want to thank you for coming on the program and be safe. Keep an eye out.
 That's nice talking with you, Art.
 
 [00:50:19] Art Bell:  
-Guy, thank you. And we'll be right back with Whitley Strieber. Two one from Mike in Seattle. Art, I suggest anyone who is threatened with any violent act should go as public as possible and contact all their neighbors. Set up 24-hour surveillance of their home from surrounding vantage points and catch these low-life S.O.B.s in the act. This type of terrorist threat can't and shouldn't be tolerated by free Americans. I absolutely agree with that. And Whitley, I know you have some comment on. Oh
+Guy, thank you. And we'll be right back with Whitley Strieber. Two one from Mike in Seattle. "Art, I suggest anyone who is threatened with any violent act should go as public as possible and contact all their neighbors. Set up 24-hour surveillance of their home from surrounding vantage points and catch these low-life S.O.B.s in the act. This type of terrorist threat can't and shouldn't be tolerated by free Americans." I absolutely agree with that. And Whitley, I know you have some comment on. Oh
 
 [00:50:52] Whitley Strieber:  
 Yes,

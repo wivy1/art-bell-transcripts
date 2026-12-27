@@ -1682,7 +1682,7 @@ Pardon me.
 He said that's the Muslim figure.
 
 [02:40:49] Caller 12 (Michael):  
-Okay, well, that's the Muslim figure, but he used it one time as though it was his own. So I think he must lean in that direction. But anyway, whether it's 1.2 billion or two billion, if we take that figure and we assume that what he says is correct about Osama bin Laden and those who think like him,
+Okay, well, that's the Muslim figure, but he used it one time as though it was his own. So I think he must lean in that direction. But anyway, whether it's 1.2 billion or 2 billion, if we take that figure and we assume that what he says is correct about Osama bin Laden and those who think like him,
 
 [02:41:14] Art Bell:  
 Yes,

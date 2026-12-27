@@ -2826,7 +2826,7 @@ So anyway, that that's you like that information. Don't come to California if yo
 [02:35:25] Art Bell:  
 Yeah. All right. Thank you.
 
-All right. Or this, hi Art. I think this smoking ban in Mesa will make a good test for the U.S. Supreme Court. Yeah, me too. Dave in La Mesa, California.
+All right. Or this, "Hi Art. I think this smoking ban in Mesa will make a good test for the U.S. Supreme Court." Yeah, me too. Dave in La Mesa, California.
 
 Me too. I mean, this is basic freedom. When you're talking about sidewalk outside, then you're talking about basic freedom. As far as I'm concerned, you know, this shouldn't be anybody's business. Mesa, you screwed up. I can understand inside public buildings, okay. Even restaurants, if you want to get crazy, okay. But outside on the sidewalk, in the city.
 

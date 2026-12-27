@@ -722,7 +722,7 @@ That's fascinating. I didn't know the body had that capability.
 Absolutely, absolutely. At that time, we released the highest levels ever recorded, over 1,000 times normal levels of these hormones.
 
 [00:55:46] Art Bell:  
-Isn't that something? A thousand times normal.
+Isn't that something? 1,000 times normal.
 
 [00:55:49] Sam Parnia:  
 Absolutely. Yes. Yes.

@@ -148,7 +148,7 @@ It is, and I've got some information just in from USGS, the Alaska Information C
 
 And then combined with the USGS report that I have, also calling that and a 6.2 earthquake in New Zealand, probably an aftershock. Northern Peru today 5.7, and the California-Nevada border 3.7. In Las Vegas they had a mild one, 3.3 and 2.2. Make that two very mild ones.
 
-Then this fax. Good evening, Art. Please take a moment to welcome KYOS Merced, California, back to carrying Dreamland live, and thanks for listening to their listeners. Yes, indeed. Thanks for listening to your listeners. KYOS back live with us on Sunday evenings.
+Then this fax. "Good evening, Art. Please take a moment to welcome KYOS Merced, California, back to carrying Dreamland live, and thanks for listening to their listeners." Yes, indeed. Thanks for listening to your listeners. KYOS back live with us on Sunday evenings.
 
 Now, now, back to Dr. Goldberg. Bruce, you there?
 

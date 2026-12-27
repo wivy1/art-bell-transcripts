@@ -343,7 +343,7 @@ All right. Well, we're not supposed to allow that, but when it occurs just like 
 Hello. I'm calling here from work. I'm glad that I got in. We I had to call in when Mr. Strieber was on about the weather because up here in northern Arizona, I actually live in Snowflake, and that's about 6,000 feet. And it's interesting because the last night of the year on the 31st, it was like 6 degrees, which is normal. And then the following day, the same time on New Year's Day, it's about four in the morning. It was 40 degrees.
 
 [00:36:41] Art Bell:  
-Forty. Do they still talk about the Great Abduction there in Snowflake?
+40. Do they still talk about the Great Abduction there in Snowflake?
 
 [00:36:46] Caller 8 (Jared):  
 I know about it. My uncle was one of the deputies on the case.

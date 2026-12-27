@@ -1158,7 +1158,7 @@ Sure,
 But are they retrievable?
 
 [01:55:21] Art Bell:  
-One more for you, and then back to the phones. This is from my board operator at KIDO in Boise, Idaho. Art, please ask Brian if there is any truth to the rumor that Walt Disney was frozen.
+One more for you, and then back to the phones. This is from my board operator at KIDO in Boise, Idaho. "Art, please ask Brian if there is any truth to the rumor that Walt Disney was frozen."
 
 [01:55:38] Brian Shock:  
 Well, no, there is no truth to that rumor. Walt Disney, as far as we can tell, was cremated after his death in 1966, and his ashes reside in the family vault in Forest Lawn in Los Angeles.

@@ -578,7 +578,7 @@ Yeah. Whoa!
 There they go.
 
 [00:41:10] Art Bell:  
-Yeah, there they go. Now somebody writes and asks, Art, can you please ask Teresa how a hybrid wolf dog is for a pet?
+Yeah, there they go. Now somebody writes and asks, "Art, can you please ask Teresa how a hybrid wolf dog is for a pet?"
 
 [00:41:21] Teresa Martino:  
 You know, I can't say that I really. I try not to be judgmental on anyone because life is too complex to do that. But to be honest with you, I have my hesitation about having them as pets.

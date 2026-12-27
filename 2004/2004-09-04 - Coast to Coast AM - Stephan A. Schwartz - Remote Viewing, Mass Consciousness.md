@@ -1499,7 +1499,7 @@ All right. Here's a straight on question for you. Exactly how good is remote vie
 You should expect to see in an average remote viewing, just sort of over a period of time. You should expect to see about 75 to 85% of the material be evaluated as correct or partially correct.
 
 [01:40:49] Art Bell:  
-Seventy-five or eighty.
+75 or 80.
 
 [01:40:51] Stephan A. Schwartz:  
 It is possible under controlled conditions to produce a 95% probability of accuracy.

@@ -1742,7 +1742,7 @@ Well, how long have you been listening tonight?
 Pretty much the whole time. Pretty much the whole time.
 
 [02:33:54] Art Bell:  
-All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price. Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
+All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. "Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price." Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
 
 [02:34:32] Caller 14:  
 I'm 26.

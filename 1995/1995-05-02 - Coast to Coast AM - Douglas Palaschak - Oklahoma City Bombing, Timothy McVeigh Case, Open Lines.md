@@ -1541,7 +1541,7 @@ Yes, I was.
 Well, if you had been in a war, you would probably have been ordered to kill innocent people along with the other people if, for example, you drop a bomb. Bombs are not target specific.
 
 [01:24:08] Art Bell:  
-All right. Here are a couple of facts that have come in. Then we'll go back to the lines. Hi, Art, something has bothered me from the beginning of the case. Why would someone who has just blown up a federal building and killed about 150 people be taken into custody so easily? I think anyone who had committed such a terrible crime would not allow a lone patrolman to stop and arrest him. Does the attorney have any comments on this?
+All right. Here are a couple of facts that have come in. Then we'll go back to the lines. "Hi, Art, something has bothered me from the beginning of the case. Why would someone who has just blown up a federal building and killed about 150 people be taken into custody so easily? I think anyone who had committed such a terrible crime would not allow a lone patrolman to stop and arrest him. Does the attorney have any comments on this?"
 
 [01:24:33] Douglas Palaschak:  
 Yes, I do. My comment at the very beginning was nobody's proved McVeigh did anything. As far as legally, he is innocent until somebody brings in some evidence. So that of course is the first defense.

@@ -560,7 +560,7 @@ Well, let me finish.
 Okay.
 
 [01:19:29] Caller 3 (Art):  
-The probability of that happening, just that one protein randomly forming over- I've given 10 billion years as the limit for what could have evolved, having each earth. I filled. I put ten Earths around each star that Carl Sagan says exists, which he says was 10 to the 22nd power, and put ten Earths around each star. Filled each Earth's oceans with amino acids instead of water, which are they have. Our Earth has about 10 to the 46th power water molecules in the oceans, and had all of these amino acids combine every second over 10 billion years into proteins exactly 100 amino acids long, and the chances of this one just one protein, not an entire ecosystem or the body itself, to randomly form is one over 10 to the 43rd power, which is zero.
+The probability of that happening, just that one protein randomly forming over- I've given 10 billion years as the limit for what could have evolved, having each earth. I filled. I put 10 Earths around each star that Carl Sagan says exists, which he says was 10 to the 22nd power, and put 10 Earths around each star. Filled each Earth's oceans with amino acids instead of water, which are they have. Our Earth has about 10 to the 46th power water molecules in the oceans, and had all of these amino acids combine every second over 10 billion years into proteins exactly 100 amino acids long, and the chances of this one just one protein, not an entire ecosystem or the body itself, to randomly form is one over 10 to the 43rd power, which is zero.
 
 [01:20:38] Art Bell:  
 Okay.

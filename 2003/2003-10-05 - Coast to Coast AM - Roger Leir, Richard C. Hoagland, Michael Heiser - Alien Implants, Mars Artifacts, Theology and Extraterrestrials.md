@@ -836,7 +836,7 @@ Well, we have a lot of atmosphere, and so pre-dawn on Earth is not like pre-dawn
 Much darker and roughly 100 times darker.
 
 [00:58:24] Art Bell:  
-A hundred times, okay.
+100 times, okay.
 
 [00:58:26] Richard C. Hoagland:  
 Well, because the atmosphere is 100 times less dense.

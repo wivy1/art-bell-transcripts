@@ -256,7 +256,7 @@ If you take a steak or ground round and put it on your kitchen counter and leave
 No.
 
 [00:26:49] Lorraine Day:  
-Probably not. But that's what happens in your body. Your body temperature is 98.6, almost a hundred, and it takes three days for that meat to get through your digestive tract during that period of time it putrefies and puts out all sorts of toxins. You absorb those toxins into your body and it makes you sick.
+Probably not. But that's what happens in your body. Your body temperature is 98.6, almost 100, and it takes three days for that meat to get through your digestive tract during that period of time it putrefies and puts out all sorts of toxins. You absorb those toxins into your body and it makes you sick.
 
 [00:27:12] Art Bell:  
 So let's backtrack. You had the tumor removed. You began immediately to change your diet.

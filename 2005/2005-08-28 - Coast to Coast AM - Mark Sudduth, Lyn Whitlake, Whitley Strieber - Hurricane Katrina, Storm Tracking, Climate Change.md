@@ -935,7 +935,7 @@ Oh yes, I would imagine it's everything's closed, isn't it? In other words, ever
 Gas prices are up 20¢ in Chicago.
 
 [01:20:34] Art Bell:  
-Twenty? Did you say 20¢?
+20? Did you say 20¢?
 
 [01:20:37] Caller 2:  
 On the market.

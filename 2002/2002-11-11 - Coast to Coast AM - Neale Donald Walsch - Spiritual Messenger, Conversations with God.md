@@ -1356,7 +1356,7 @@ Daytona.
 Okay, great.
 
 [03:35:43] Caller 12:  
-Great show. Hey, you know, I was raised in a religion where I was told there's only one way to heaven, and that always bothered me because you know I'm thinking 250 million minus four billion, and that hell's going to be like a really crowded place, you know, and I met somebody a while back that gave me another way of looking at things, and it really it really kind of opened up my mind. Yet at the same time, it didn't change my view of my religion, which is what I think religion is so scared of.
+Great show. Hey, you know, I was raised in a religion where I was told there's only one way to heaven, and that always bothered me because you know I'm thinking 250 million minus 4 billion, and that hell's going to be like a really crowded place, you know, and I met somebody a while back that gave me another way of looking at things, and it really it really kind of opened up my mind. Yet at the same time, it didn't change my view of my religion, which is what I think religion is so scared of.
 
 And that's the first one is just a silly one, but it's like you know Benedict Arnold in America is considered a traitor. You know that's the worst thing you can be called. But in England, they have like Benedict Arnold Day. He's like a hero because he did good for his country. You know, a different way of looking at things. And also the other thing that he said to me was, if you look at life sort of as a mountain, and the top of the mountain is heaven.
 

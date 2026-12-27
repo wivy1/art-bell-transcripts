@@ -2439,7 +2439,7 @@ That it is, my friend, and coming up in a moment, I've got a surprise from Perth
 I did.
 
 [02:02:53] Art Bell:  
-Yeah. I admitted. Let me read part of what Stan said. Art, we have given you the nickname the Artichoke. You see, artichokes have lots of barbs on the outside, but when you butter them up and look behind the barbs, you find a tender heart. So that's a semi-flame, I guess.
+Yeah. I admitted. Let me read part of what Stan said. "Art, we have given you the nickname the Artichoke. You see, artichokes have lots of barbs on the outside, but when you butter them up and look behind the barbs, you find a tender heart." So that's a semi-flame, I guess.
 
 [02:03:10] Stan Deyo:  
 Yeah.

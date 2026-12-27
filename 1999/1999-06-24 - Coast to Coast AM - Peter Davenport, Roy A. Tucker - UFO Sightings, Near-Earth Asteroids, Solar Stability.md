@@ -783,7 +783,7 @@ To give your audience an idea of numbers and such, consider that the very fainte
 Oh, it's really bright here.
 
 [00:47:41] Roy A. Tucker:  
-Yeah, that is considered to be minus four or thereabouts. And the way it works, each step of a magnitude corresponds to the fifth root of one hundred, or about 2.514, as I recall. So every five magnitudes corresponds to a factor of a hundred.
+Yeah, that is considered to be minus four or thereabouts. And the way it works, each step of a magnitude corresponds to the fifth root of 100, or about 2.514, as I recall. So every five magnitudes corresponds to a factor of 100.
 
 [00:47:58] Art Bell:  
 Wow.
@@ -801,7 +801,7 @@ Yeah, I think the. I'm not an expert in seismology. I think the way the Richter 
 Right.
 
 [00:48:33] Roy A. Tucker:  
-The eye responds to light logarithmically, sort of like and the magnitude scale was developed by a English astronomer by the name of Pogson about 100 years ago, and is basically for visual estimates. And he was sort of trying to get an idea of you know star A is approximately twice as bright as star B. And the way it worked out when they started developing photoelectric photometry in the early part of this century, it turned out that the magnitudes were turning out to be about 2.5, or they're about a factor of 2.5 per magnitude. So to make the mathematics work out nice and neatly, they just call it the fifth root of one hundred, or 2.514.
+The eye responds to light logarithmically, sort of like and the magnitude scale was developed by a English astronomer by the name of Pogson about 100 years ago, and is basically for visual estimates. And he was sort of trying to get an idea of you know star A is approximately twice as bright as star B. And the way it worked out when they started developing photoelectric photometry in the early part of this century, it turned out that the magnitudes were turning out to be about 2.5, or they're about a factor of 2.5 per magnitude. So to make the mathematics work out nice and neatly, they just call it the fifth root of 100, or 2.514.
 
 [00:49:14] Art Bell:  
 Okay. All right. So how do you see these things?

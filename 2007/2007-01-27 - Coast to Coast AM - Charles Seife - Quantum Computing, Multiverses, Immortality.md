@@ -845,7 +845,7 @@ I'm fairly confident of that. Of that, of course, there are people who think tha
 By the way, speaking of the universe, you know, the child asks, "How high is the sky?" And we keep getting different answers to that question. During my lifetime, the universe has expanded by billions of years. It was thought to be I can't remember, Charles, x number of billion years old when I was young, and I know that now it's been extended by several billion years just in my lifetime. Now, so we keep discovering pulsars, and things further out, and it keeps getting bigger. So, how can we make such an error about how old we are?
 
 [01:34:43] Charles Seife:  
-Ah, yes. This was one of the issues: is that if you asked just a few years ago, people didn't know within several billion years how old the universe was. I mean, some would say 10 billion, some would say 15 billion. That has changed dramatically in the past few years because of some really great experiments. Right now, we know that it's not 10 to 15 billion, but it's 13.7 billion, plus or minus a hundred million or so.
+Ah, yes. This was one of the issues: is that if you asked just a few years ago, people didn't know within several billion years how old the universe was. I mean, some would say 10 billion, some would say 15 billion. That has changed dramatically in the past few years because of some really great experiments. Right now, we know that it's not 10 to 15 billion, but it's 13.7 billion, plus or minus 100 million or so.
 
 [01:35:11] Art Bell:  
 Now, this is according right to the most distant object? We're measuring this by saying, "Okay, the most distant object we can see is such and such."

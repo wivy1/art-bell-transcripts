@@ -614,7 +614,7 @@ And I was wondering if that could be linked to taking the power of the world. If
 Well, I don't know. I guess it could be. I appreciate the call and the comment. We did indeed have a guest who said something exactly like that. All right, Robert. What I would like to do is concentrate as much as we're able on the phones and see what people have to say. See how carefully they are listening. So when we come back, we'll do exactly that. My guest is Native American, Robert Morning Sky, half Hopi, half Apache.
 
 [01:31:29] Art Bell:  
-Briefly, here's a question from Linda, in Riverside, California. Art, could you please have Robert Morning Sky tell the audience the name or names of his books and the publisher? I don't even know whether you've written anything, Robert. Have you?
+Briefly, here's a question from Linda, in Riverside, California. "Art, could you please have Robert Morning Sky tell the audience the name or names of his books and the publisher?" I don't even know whether you've written anything, Robert. Have you?
 
 [01:31:44] Robert Morning Sky:  
 Yes, I have. I've written four books, and we have a series of audio tapes we've released, and several videos of some of the appearances that we have made in the past. So we do have plenty of material available. As a matter of fact, we're issuing a brand new audio tape every week, updates on the new material and some of the events that are coming.

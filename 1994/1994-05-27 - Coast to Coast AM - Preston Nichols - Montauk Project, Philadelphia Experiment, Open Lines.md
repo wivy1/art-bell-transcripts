@@ -815,7 +815,7 @@ Raging away on a Saturday morning. Good morning, everybody. Those of you just jo
 Yep.
 
 [00:45:45] Art Bell:  
-Good. I've got a number of questions for you, Preston. Faxed in, and then we'll get to the telephones. Art, I would like to ask Preston whether there is a possibility that the occurrences at Amityville, New York, could somehow be related to the Montauk Project. I got this thought while reading his book, Montauk Revisited. That's your book.
+Good. I've got a number of questions for you, Preston. Faxed in, and then we'll get to the telephones. "Art, I would like to ask Preston whether there is a possibility that the occurrences at Amityville, New York, could somehow be related to the Montauk Project. I got this thought while reading his book, Montauk Revisited." That's your book.
 
 [00:46:04] Preston Nichols:  
 Yep. You mean the Amityville Horror?

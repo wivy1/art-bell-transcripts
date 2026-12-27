@@ -1334,7 +1334,7 @@ And I have this feeling that if we are to be saved in terms of information flow 
 Yeah, if you can learn to discriminate, it's a great place to go. That's it. It's a- it's full of information, but it's always hard to tell what's for real and what's not. That's one of the problems with it. But I think people are getting rapidly more sophisticated about that.
 
 [02:23:37] Art Bell:  
-Brian in Fort Wayne, Indiana, writes the following: Re dummies. Hi Art, the recent news release of dummies being dropped from weather balloons to test parachute drops is too absurd. It can only be disinformation, a disinformation campaign to shed light on the initial cover-up, and I can't imagine how anybody contemplating the release of such a story could regard it in any other way. Whitley, can you?
+Brian in Fort Wayne, Indiana, writes the following: "Re dummies. Hi Art, the recent news release of dummies being dropped from weather balloons to test parachute drops is too absurd. It can only be disinformation, a disinformation campaign to shed light on the initial cover-up, and I can't imagine how anybody contemplating the release of such a story could regard it in any other way." Whitley, can you?
 
 [02:24:05] Whitley Strieber:  
 No, I, as I said before, I thought that it seems hard to believe that they're going to release this, and yet if you read this month's Popular Science, which has a story on Roswell, it certainly suggests that they're they think that it was some kind of a of an exotic aircraft, the connected with something called Project Paperclip. Again, an aircraft designed by these two people, the Horten brothers.

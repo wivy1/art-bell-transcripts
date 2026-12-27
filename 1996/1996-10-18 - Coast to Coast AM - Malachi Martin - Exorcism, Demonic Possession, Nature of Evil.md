@@ -940,7 +940,7 @@ All right. I have a lady who would like to speak to you. She sent me a fax, Doct
 Yes.
 
 [02:07:56] Art Bell:  
-Art, please help me. If I'm not possessed, then I'm being harassed, tormented, used, abused, sodomized. All of it. I believe my mother promised me to her evil spirit. My family is an old American family. I was I converted to Judaism 30 years ago, and she sounded so much like somebody you described that I thought I would bring her on the air for a moment. Her name is Eva. Eva, are you there?
+"Art, please help me. If I'm not possessed, then I'm being harassed, tormented, used, abused, sodomized. All of it. I believe my mother promised me to her evil spirit. My family is an old American family. I was I converted to Judaism 30 years ago," and she sounded so much like somebody you described that I thought I would bring her on the air for a moment. Her name is Eva. Eva, are you there?
 
 [02:08:25] Caller 1 (Eva):  
 Yes.

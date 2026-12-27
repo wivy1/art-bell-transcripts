@@ -557,7 +557,7 @@ And there was a low cloud cover. Excuse me, I'm a little nervous. I'm speaking f
 Yes.
 
 [00:37:23] Caller 10:  
-And the light to my right stops, and it's a helicopter, And your huge triangular shape with three lights underneath goes right underneath it. With the light shining, it's going about thirty. I would say like seem like 30 miles an hour.
+And the light to my right stops, and it's a helicopter, And your huge triangular shape with three lights underneath goes right underneath it. With the light shining, it's going about 30. I would say like seem like 30 miles an hour.
 
 [00:37:41] Art Bell:  
 Very, very much like what I saw.
