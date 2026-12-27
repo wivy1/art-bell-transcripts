@@ -702,19 +702,55 @@ There should be, shouldn't there?
 But there- sure, there- but see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email, my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can trigger the spiritual function and activate it.
 
 [01:11:48] Art Bell:  
-What bothers me about your whole thesis is that it makes sense, and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions. I'm not, I'm not a churchgoer. I don't go to church on Sunday, and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and I am a spiritual person. And I believe
+What bothers me about your whole thesis is
+
+[01:11:52] Matthew Alper:  
+Mm-hmm.
+
+[01:11:54] Art Bell:  
+that it makes sense,
+
+[01:11:55] Matthew Alper:  
+Mm-hmm.
+
+[01:11:55] Art Bell:  
+and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions.
+
+[01:12:07] Matthew Alper:  
+Mm-hmm.
+
+[01:12:07] Art Bell:  
+I'm not, I'm not a churchgoer. I don't go to church on Sunday,
+
+[01:12:10] Matthew Alper:  
+Mm-hmm. Mm-hmm.
+
+[01:12:11] Art Bell:  
+and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and
+
+[01:12:15] Matthew Alper:  
+Mm-hmm.
+
+[01:12:16] Art Bell:  
+I am a spiritual person. And I have-
 
 [01:12:18] Matthew Alper:  
-In us. And you believe in a soul?
+And you believe in a s- and you believe in a soul?
 
 [01:12:19] Art Bell:  
-Yes, sir, I do. I believe, and I believe that we have a soul that exists after physical death. I believe that very strongly.
+Yes, sir, I do. I believe-
+
+[01:12:21] Matthew Alper:  
+Okay, let me-
+
+[01:12:21] Art Bell:  
+and I believe that we have a soul that exists after physical death. I believe that very strongly.
 
 [01:12:26] Matthew Alper:  
-Okay. Well, one of the things I'd like to eventually discuss later on is I sent you that the neurophysiology of the soul, and this is a new addition to the book where I discuss actually the parts of the brain responsible for self identity. Well,
+Okay. Well, one of the things I'd like to eventually discuss later on is I sent you that the neurophysiology of the soul, and this is a new addition to the book where I discuss actually the parts of the brain responsible for self identity.
 
 [01:12:44] Art Bell:  
-Explain explain it.
+Well, explain it.
 
 [01:12:46] Matthew Alper:  
 Okay. Well, there's all this research. I mean, this is the cognitive sciences are very new, so this stuff is all coming out like now.

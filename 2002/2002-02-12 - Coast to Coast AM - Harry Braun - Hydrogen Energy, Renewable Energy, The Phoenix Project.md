@@ -1556,16 +1556,22 @@ That's a lot of money.
 It is a lot of money. And we spend billions on medical costs because we have millions of people live in cities like Los Angeles and Houston, and their kids grow up breathing this terrible air.
 
 [01:33:44] Art Bell:  
-I know. Listen, you don't have to sell me, Harry.
+I know.
+
+[01:33:45] Harry Braun:  
+And-
+
+[01:33:45] Art Bell:  
+Listen, you don't have to sell me, Harry.
 
 [01:33:46] Harry Braun:  
-I'm just saying that if you're
+I'm just saying that if-
 
 [01:33:47] Art Bell:  
-On your side, I'm just.
+I'm on your side. I'm just, since you-
 
 [01:33:48] Harry Braun:  
-If you translate those medical costs into the price of gasoline, it wouldn't be $1 a gallon. It's we subsidize gasoline, and that's why we're addicted to it because our tax policy.
+If you translate those medical costs into the price of gasoline, it wouldn't be $1 a gallon. It's we subsidize gasoline, and that's why we're addicted to it because our tax policy subsidiz-
 
 [01:34:01] Art Bell:  
 Okay, let's try this question, Harry.
@@ -1574,7 +1580,13 @@ Okay, let's try this question, Harry.
 Okay.
 
 [01:34:04] Art Bell:  
-If we had the program you envision going right now, and we bought the equivalent of a gallon of gasoline, we bought a gallon of hydrogen or its equivalent. Mm-hmm. What would the price be?
+If we had the program you envision going right now, and we bought the equivalent of a gallon of gasoline, we bought a gallon of hydrogen or its equivalent.
+
+[01:34:15] Harry Braun:  
+Mm-hmm.
+
+[01:34:16] Art Bell:  
+What would the price be?
 
 [01:34:17] Harry Braun:  
 About $2 per equivalent gallon of gasoline.
@@ -1582,11 +1594,17 @@ About $2 per equivalent gallon of gasoline.
 [01:34:20] Art Bell:  
 About $2, huh?
 
-[01:34:25] Harry Braun:  
-Mm-hmm. And I can tell you also that the price of hydrogen will always be getting cheaper in the future, whereas the price of gasoline will always be getting more expensive.
+[01:34:22] Harry Braun:  
+Mm-hmm.
 
-[01:34:34] Art Bell:  
-Yes,
+[01:34:24] Art Bell:  
+Hmm.
+
+[01:34:25] Harry Braun:  
+And I can tell you also that the price of hydrogen will always be getting cheaper in the future, whereas the price of gasoline will always be getting more expensive.
+
+[01:34:33] Art Bell:  
+Will always be getting more expensive, yes.
 
 [01:34:36] Harry Braun:  
 Because one's running out and one isn't.

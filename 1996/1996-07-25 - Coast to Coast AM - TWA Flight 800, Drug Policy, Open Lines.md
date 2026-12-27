@@ -2319,25 +2319,43 @@ But she wasn't elected. Now, if Elizabeth is nominated as a qualified person to 
 Then she'll be elected. I know, but but but the same thing would be tossed in their face.
 
 [01:59:43] Caller 29 (Josie):  
-Well, okay, so let's say she he appoints Christine Whitman or somebody. But in any case, he does have wisdom. He would be wonderful as a he's not slick. He's not out there in front of cameras and doing all that. But he would do the work. That's the point. I don't
+Well, okay, so let's say she he appoints Christine Whitman or somebody. But in any case, he does have wisdom. He would be wonderful as a he's not slick. He's not out there in front of cameras and doing all that. But he would do the work. That's the point.
+
+[01:59:57] Art Bell:  
+I don't-
+
+[01:59:57] Caller 29 (Josie):  
+Mm-hmm.
 
 [01:59:57] Art Bell:  
 I don't disagree with you.
 
 [01:59:58] Caller 29 (Josie):  
-And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the Justice Department and so
+And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the
+
+[02:00:07] Art Bell:  
+Yep.
+
+[02:00:07] Caller 29 (Josie):  
+Justice Department and so on, and the-
 
 [02:00:09] Art Bell:  
-On. Again, I surely don't disagree with you. So if
+Again, I surely don't disagree with you, but-
 
 [02:00:11] Caller 29 (Josie):  
-We vote for Harry Browne, we're going to just essentially be voting for Bill Clinton. That's who's going to end up getting in.
+So if we vote for Harry Browne, we're going to just essentially be voting for Bill Clinton. That's who's going to end up getting in.
 
 [02:00:18] Art Bell:  
-I and I think pretty much agree with you.
+I-
+
+[02:00:19] Caller 29 (Josie):  
+And I think Dole needs every
+
+[02:00:20] Art Bell:  
+pretty much agree with you.
 
 [02:00:21] Caller 29 (Josie):  
-Vote we can get because the you know liberal media does what they do. But my idea on drugs is this: that we have centers in our cities and towns where the addicts can go and get their drugs of choice. But it must be consumed on the premises. The centers should be staffed by psychologically trained people who-
+vote we can get because the you know liberal media does what they do. But my idea on drugs is this: that we have centers in our cities and towns where the addicts can go and get their drugs of choice. But it must be consumed on the premises. The centers should be staffed by psychologically trained people who-
 
 [02:00:41] Art Bell:  
 Let me, let me tell you. I'm going to tell you why that wouldn't work.

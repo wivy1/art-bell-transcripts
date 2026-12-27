@@ -1088,19 +1088,25 @@ Check your local listings.
 I did check it and I couldn't see anything that looked familiar or looked like it might be that.
 
 [01:33:14] Art Bell:  
-Well, maybe they didn't have an opportunity to get it in the TV listings. I don't know.
+Well, maybe they didn't have an opportunity to get it in the TV listings.
+
+[01:33:17] Caller 14:  
+And, uh-
+
+[01:33:17] Art Bell:  
+I don't know.
 
 [01:33:18] Caller 14:  
-You you don't know whether
+You you don't know whether it-
 
 [01:33:19] Art Bell:  
-It. It'll be Monday the 28th, though, and so just start rolling a VCR and let it roll.
+It'll, it'll be Monday the 28th, though, and so just start rolling a VCR and let it roll.
 
 [01:33:25] Caller 14:  
-Okay. And also, that lady that you were talking to about how cute the little girl was
+Okay. And also, that lady that you were talking to about how cute the little girl was on-
 
 [01:33:33] Art Bell:  
-On. On the MCI commercial.
+On the MCI commercial.
 
 [01:33:34] Caller 14:  
 Yeah, I think she needs to lighten up a little bit. She's so serious about her job, and I don't see anything wrong with saying those little girls are cute at all. And I know back when I was young.
@@ -1109,13 +1115,19 @@ Yeah, I think she needs to lighten up a little bit. She's so serious about her j
 Well, I know Crystal will hate it, but my comment was not with regard to her job performance.
 
 [01:33:52] Caller 14:  
-No, no, and I think that El, back when I was young, why there were a lot of things like that that were flirting in,
+No, no, and I think that El, back when I was young, why there were a lot of things like that that were flirting in, and-
 
 [01:34:01] Art Bell:  
-And. Yeah, I know. These days, though, ma'am, those are the things that make up lawsuits. You see.
+Yeah, I know. These days, though, ma'am, those are the things that make up lawsuits. You see.
 
 [01:34:05] Caller 14:  
-I know. I know, and it was quite a compliment to be flirted. And it's too bad that we've lost that.
+I know. I know, and-
+
+[01:34:07] Art Bell:  
+Can't stand it.
+
+[01:34:07] Caller 14:  
+And it was quite a compliment to be flirted at. And it's too bad that we've lost that.
 
 [01:34:16] Art Bell:  
 We have lost that, and that's why you and I are going to die, and leave the planet to the people who will sue each other for even staring at one another.
