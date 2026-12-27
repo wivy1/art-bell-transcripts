@@ -449,28 +449,52 @@ That's true.
 I don't mean to be so rough on you here, but
 
 [00:43:31] Elaine Stevens:  
-Well, no, that's okay. I worked with a woman one time, really a woman that was lying in a hospital bed, and she had had one foot amputated, and the other foot was next, and the her she was a smoker, and her physician said, "You have got to stop, right? Because that creates a problem with blood flow,
+Well, no, that's okay. I worked with a woman one time, really a woman that was lying in a hospital bed, and she had had one foot amputated, and the other foot was next, and the her she was a smoker.
+
+[00:43:46] Art Bell:  
+Uh-huh.
+
+[00:43:46] Elaine Stevens:  
+And her physician said, "You have got to stop."
+
+[00:43:49] Art Bell:  
+Right.
+
+[00:43:49] Elaine Stevens:  
+"Because that creates a problem with the blood flow."
 
 [00:43:51] Art Bell:  
-Right?
+Right.
 
 [00:43:51] Elaine Stevens:  
-It constricts veins."
+"It constricts veins."
 
 [00:43:52] Art Bell:  
-I know. And she
+I know. I'm sure it does.
 
 [00:43:53] Elaine Stevens:  
-Even with that motivation, I mean, we, we're, we're talking about a woman with one foot missing and another about to be chopped off.
+And she- even with that motivation, I mean, we, we're, we're talking about a woman with one foot missing and another about to be chopped off.
 
 [00:44:00] Art Bell:  
 Still, she smoked,
 
 [00:44:01] Elaine Stevens:  
-And still she smoked. I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh," I said, "if you would like, I would be happy to bring my equipment to the hospital."
+And still she smoked.
+
+[00:44:02] Art Bell:  
+Mm-hmm.
+
+[00:44:03] Elaine Stevens:  
+I went into the my daughter happened to be a patient in the hospital at the time, also, and she said to her, "Oh, my mom can help you," and I went in, of course, to see my child, and and she said, "Mama, you know this woman's having a problem. They're going to cut and blow." And I said, "Oh," I said, "if you would like, I would be happy to bring my equipment to the hospital,"
 
 [00:44:23] Art Bell:  
-All right, Elaine, we'll have. We've got to hold the story right there.
+All right, Elaine, we'll have-
+
+[00:44:24] Elaine Stevens:  
+"and do a session."
+
+[00:44:25] Art Bell:  
+We've got to hold the story right there.
 
 [00:44:26] Elaine Stevens:  
 Okay,

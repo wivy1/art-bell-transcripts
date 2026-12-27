@@ -745,10 +745,10 @@ So then, if they already have us by the number, is it really an awful thing if w
 Probably not, but it still-I think it would make it just that much easier. You know, it would kind of catch some of the people that are out there on the fringes, maybe.
 
 [00:56:35] Art Bell:  
-Ah, there's no question about it. Thank you, sir, for the call. That's Kansas, Dorothy Country, Wizard of Oz Country. I will always so think of Kansas, and most people do. And I bet it annoys the tar out of the people who live in Kansas. But isn't that what you think of when you think of Kansas? Dorothy clicking her heels. It is. It is neat country. Nice tall wheat, endless wheat fields. It's very interesting country. On the wild card line, you're on the air. Good morning,
+Ah, there's no question about it. Thank you, sir, for the call. That's Kansas, Dorothy Country, Wizard of Oz Country. I will always so think of Kansas, and most people do. And I bet it annoys the tar out of the people who live in Kansas. But isn't that what you think of when you think of Kansas? Dorothy clicking her heels. It is. It is neat country. Nice tall wheat, endless wheat fields. It's very interesting country. On the wild card line, you're on the air. Hello.
 
 [00:57:08] Caller 9:  
-Art Phoenix.
+Good morning, Art. Phoenix.
 
 [00:57:09] Art Bell:  
 Yes, sir. KFYI.
@@ -1598,10 +1598,16 @@ You know there is procedures in place. You know, without for the police to be ab
 Well, why is it not reasonable? In other words, if your son, your 13-year-old, say, is caught with a gun marching down the street, why isn't it reasonable they would check the house to see if there are more guns?
 
 [01:41:07] Caller 20 (Craig):  
-Well, because you know, why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if your phone with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
+Well, because you know, why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if you're found with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
 
 [01:41:29] Art Bell:  
-Well, not if you allow them in. In other words, it seems reasonable to me. The police would go to the home and say, "Look, right, you know, your son had a gun. Is would you mind if we search?" And I suppose.
+Well, not if you allow them in. In other words, it seems reasonable to me. The police would go to the home and say, "Look,"
+
+[01:41:35] Caller 20 (Craig):  
+Oh, right.
+
+[01:41:36] Art Bell:  
+"You know, your son had a gun. Is would you mind if we search?" And I suppose.
 
 [01:41:40] Caller 20 (Craig):  
 Well, in that yes, in that case, I can see that is reasonable. But
@@ -1610,7 +1616,7 @@ Well, in that yes, in that case, I can see that is reasonable. But
 Well, that is what they're doing.
 
 [01:41:44] Caller 20 (Craig):  
-The people are saying no, and then if the parents are saying no, and then they're saying they're going to put them on a list. That that seems unreasonable to me.
+If the people are saying no, and then if the parents are saying no, and then they're saying they're going to put them on a list. That that seems unreasonable to me.
 
 [01:41:53] Art Bell:  
 Well, put them on a list to be watched again, I don't think it's unreasonable. I'm sorry, but I really don't think so. I mean, they'd be watching the house to see if any more guns come from it.
@@ -1714,7 +1720,13 @@ Well, you know, I agreed with what you were saying with regard to Haiti, I mean 
 Yeah, that's I think that's really stupid. We're going to just ruin another economy that's teetering anyway. If we're going to do this, and we might as well do it. And if we're going to do it, we ought to do it with enough force to do it without getting a lot of people hurt and get it done quickly. Having said that, I'm not in favor of doing it.
 
 [01:46:17] Caller 21 (Tony):  
-Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but that's not to say that we should do it. I mean, that's just a different question.
+Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean-
+
+[01:46:30] Art Bell:  
+That's right.
+
+[01:46:30] Caller 21 (Tony):  
+But that's not to say that we should do it. I mean, that's just a different question.
 
 [01:46:34] Art Bell:  
 It is.
