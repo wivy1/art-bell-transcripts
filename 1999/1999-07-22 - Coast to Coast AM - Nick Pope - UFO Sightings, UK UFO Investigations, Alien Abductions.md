@@ -220,7 +220,7 @@ So we do not have projected energy weapons in orbit. Is that a definitive statem
 My statement was that I do not believe a projected energy weapon could be tested or would be tested, rather by making a pattern on a crop field. I'm not saying that we don't have these things, and it's very interesting looking at some of the things going on at White Sands at the moment. That there are various anti-missile systems, both missiles and indeed lasers, being tested.
 
 [00:25:37] Art Bell:  
-Nick, have you ever seen the controversial footage from STS-80, the shuttle flight STS 80?
+Nick, have you ever seen the controversial footage from STS-80, the shuttle flight STS-80?
 
 [00:25:45] Nick Pope:  
 Yes, I have.

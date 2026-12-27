@@ -573,7 +573,7 @@ Theoretically, Nick, how large an area would that electromagnetic pulse on the o
 It would be wide using HAARP as it's configured. However, what we found under the Department of Energy, in fact, we cited in our new book, is a new technology. And this particular technology, a Department of Energy, which used to be the Atomic Energy Commission way back when, but this is where a lot of these new technologies are being developed. And one of the things that they have come up with, and there's a patent that's actually held in their name, is to be able to concentrate electromagnetic energy into a compact blob, almost like a plasma ball blob. It could be pictured, in fact, within the patent itself. It says it could be pictured like a photon torpedo right out of Star Trek. But when they shoot these, they're traveling at just under the speed of light.
 
 [00:53:31] Art Bell:  
-Nick, Nick, Nick, have you seen STS 50 footage?
+Nick, Nick, Nick, have you seen STS-50 footage?
 
 [00:53:36] Nicholas J. Begich:  
 I don't think so.
@@ -585,7 +585,7 @@ You haven't.
 I don't think so.
 
 [00:53:41] Art Bell:  
-You really need to see it, Nick. Shows what appears to be a plasma. Actually, it's the STS 50 shuttle mission, and the ground controller had control of a camera on the outside of the-
+You really need to see it, Nick. Shows what appears to be a plasma. Actually, it's the STS-50 shuttle mission, and the ground controller had control of a camera on the outside of the-
 
 [00:53:54] Nicholas J. Begich:  
 Okay, I know which what you're talking about.

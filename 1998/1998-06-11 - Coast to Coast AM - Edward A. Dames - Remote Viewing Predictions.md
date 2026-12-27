@@ -1214,7 +1214,7 @@ Well, I'm kind of like one of those walking dead but he is exactly right, isn't 
 Ya. Remember, also, that we are not finished products. You think in terms of insects, we're just a larval state. The Imago, or the finished product, is something else. We can look down, as remote viewers, in a spiritual sense, if you back off and look at this world, you can see a lot of glowing lights. There are some bright ones and there are some dim ones, too. I'll tell you a little secret when we come back after the hour about a light that left this planet and what it means to the rest of us.
 
 [03:59:24] Art Bell:  
-Okay. Stay right there. Now let me think about this, a light that left the Earth. You know what I'm going to guess at? I'm going to register my guess, right now. We'll find out if I'm right when we come back. STS80! I saw a light that left the Earth in the STS80 footage.
+Okay. Stay right there. Now let me think about this, a light that left the Earth. You know what I'm going to guess at? I'm going to register my guess, right now. We'll find out if I'm right when we come back. STS-80! I saw a light that left the Earth in the STS-80 footage.
 
 [04:00:00] Art Bell:  
 Once again, Major Ed Dames. Major Dames, a light from Earth?
@@ -1274,7 +1274,7 @@ The people on the surface and the living things and animals all have a glow of t
 Wow!
 
 [04:07:22] Edward A. Dames:  
-When that light left the planet, and I'm not talking about STS80, when that light left the planet, it was like an invitation for all hell to break loose and for Mr. Toad's Wild Ride to start. That was the death of Mother Teresa. Mother Teresa was one of the brightest lights on this planet. As a remote viewer, you could look back at this planet from a distance, in the way that I just told you, clearing away all the matter and all the grossness of the world, and look only at the spiritual nature of the world, at the spirits, that was a very bright spirit. That spirit was holding back a lot of things and, when it left, it triggered a lot of events, a lot of events, indeed.
+When that light left the planet, and I'm not talking about STS-80, when that light left the planet, it was like an invitation for all hell to break loose and for Mr. Toad's Wild Ride to start. That was the death of Mother Teresa. Mother Teresa was one of the brightest lights on this planet. As a remote viewer, you could look back at this planet from a distance, in the way that I just told you, clearing away all the matter and all the grossness of the world, and look only at the spiritual nature of the world, at the spirits, that was a very bright spirit. That spirit was holding back a lot of things and, when it left, it triggered a lot of events, a lot of events, indeed.
 
 [04:09:10] Art Bell:  
 I didn't want to hear that.
