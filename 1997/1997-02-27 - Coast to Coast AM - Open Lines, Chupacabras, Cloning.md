@@ -44,7 +44,7 @@ And they was talking about volcanoes and Mammoth Lake.
 Yes.
 
 [00:27:01] Caller 1 (Brenda):  
-And I'm not going to get radio.
+And, hang on, let me get radio.
 
 [00:27:04] Art Bell:  
 Been a couple of 3.5-point earthquakes in the Mammoth area.

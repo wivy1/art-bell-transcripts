@@ -1532,10 +1532,22 @@ Great.
 Sunglasses?
 
 [01:59:18] Art Bell:  
-Well, okay. It sounds like Men in Black, but you say they weren't dressed in black, right?
+Well, okay.
+
+[01:59:19] Caller 16 (Linda):  
+Hey.
+
+[01:59:19] Art Bell:  
+It sounds like Men in Black, but you say they weren't dressed in black, right?
 
 [01:59:22] Caller 16 (Linda):  
-No, they were not dressed in black, but their air of authority to leave that area immediately. And since then, we've gone up there, and that area did not look like it did then.
+No, they were not dressed in black, but their air of authority to leave that area immediately.
+
+[01:59:30] Art Bell:  
+I understand.
+
+[01:59:30] Caller 16 (Linda):  
+And since then, we've gone up there, and that area did not look like it did then.
 
 [01:59:35] Art Bell:  
 All right. Well, I appreciate the story. I'm not sure that's exactly a Men in Black story.

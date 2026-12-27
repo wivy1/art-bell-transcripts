@@ -1577,13 +1577,22 @@ Yeah. And the front of it is a crown, and on each side is a thing that is a litt
 Does it?
 
 [02:19:09] Caller 20:  
-Oh, I mean, it's. I was drinking the beer, and I listen to you regularly. I think you get great show, and I'm drinking the beer, and I look at it and go, Oh my god!
+Oh, I mean, it's. I was drinking the beer, and I listen to you regularly. I think you get great show, and I'm drinking the beer, and I look at it and go, "Oh my God!"
 
 [02:19:16] Art Bell:  
-There it is, right on my beer bottle. Yeah, that's it.
+There it is, right on my beer bottle.
 
-[02:19:20] Art Bell:  
-Well, thank you for your show. Thank you for your call. West of the Rockies, you're on the air. Hello.
+[02:19:18] Caller 20:  
+Look at it. Yeah, that's it.
+
+[02:19:19] Art Bell:  
+Uh-huh.
+
+[02:19:20] Caller 20:  
+Well, thank you for your show.
+
+[02:19:22] Art Bell:  
+Thank you for your call. West of the Rockies, you're on the air. Hello.
 
 [02:19:26] Caller 21:  
 Good morning, Mr. Bell. How are you?
