@@ -1791,10 +1791,10 @@ And they stole it.
 Well, I've never seen it again.
 
 [02:24:30] Art Bell:  
-All right, the evidence that I now possess in my hands-the the photographs, the negatives, all of that-how was that retrieved?
+All right, the evidence that I now possess in my hands-the photographs, the negatives, all of that-how was that retrieved?
 
 [02:24:39] Jonathan Reed:  
-Well, as I said earlier, we split everything into different lots.
+Well, as I said earlier, we split everything I had up into different lots.
 
 [02:24:46] Art Bell:  
 Wise move.

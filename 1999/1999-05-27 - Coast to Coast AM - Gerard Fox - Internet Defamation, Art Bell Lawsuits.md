@@ -307,7 +307,13 @@ You have to have- Although many of my clients, it starts out that way. You have 
 
 The third cause of action for intentional infliction of emotional distress, and I want to pause here. There are people who are listening who are going to search for the answer to the question we're putting forth tonight. That answer is not far from your reach, and when you get that answer, I suspect that you will weigh in with an opinion that supports this third cause of action. A cause of action for intentional infliction of emotional distress is designed for a situation where a person knows that they are going to do something to you which is not justified, not appropriate under the law, with the intent, the absolute intent, to inflict distress, embarrassment, humiliation, anguish into your life, and that's what that third cause of action relates to.
 
-The fourth is tortious interference with contract and conspiracy to tortiously interfere with contract. And here, the gravamen of the claim is something many of your listeners may be able to relate to, which is because you have to spend more time than you'd probably like to speaking with me, policing this horrible situation, and dealing with the absolutely crushing reality of how this impacts your family and your reputation in your community. This has interfered, I think it's fair to say, Art, with your ability to do something you truly love.
+The fourth is tortious interference with contract and conspiracy to tortiously interfere with contract. And here, the gravamen of the claim is something many of your listeners may be able to relate to, which is because you have to spend more time than you'd probably like to speaking with me, policing this horrible situation, and dealing with the absolutely crushing reality of how this impacts your family and your reputation in your community.
+
+[00:50:50] Art Bell:  
+Mm-hmm.
+
+[00:50:51] Gerard Fox:  
+This has interfered, I think it's fair to say, Art, with your ability to do something you truly love.
 
 [00:50:56] Art Bell:  
 Very fair to say.
