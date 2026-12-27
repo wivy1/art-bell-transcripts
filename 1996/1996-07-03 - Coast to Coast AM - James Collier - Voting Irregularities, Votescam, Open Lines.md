@@ -1789,10 +1789,10 @@ Well, I think that he agreed with the first caller until he found out more about
 Well, you had two precinct callers call in.
 
 [01:26:48] James Collier:  
-No, no, the lady in Houston didn't know anything. I said, "Go videotaping."
+No, no, the lady in Houston didn't know anything. I said, "Go videotape the election."
 
 [01:26:51] Caller 12:  
-No, no, it was Two men.
+Wasn't no lady, it was two men.
 
 [01:26:55] James Collier:  
 Right, I can't help that. But I mean, what's your point?

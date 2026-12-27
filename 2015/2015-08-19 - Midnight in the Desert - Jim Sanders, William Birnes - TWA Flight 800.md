@@ -1460,13 +1460,16 @@ Okay. Oh, look, I'm 64 years young, and I remember this very, very, very well. L
 Yes.
 
 [01:55:28] Caller 16 (Sushi Dog):  
-I believe James used to be the FBI director in the past. I may be wrong on that. The other thing is, is that that submarine had a crew, and I'm wondering since it was not commissioned yet, therefore the submarine was not technically there. But can you file a FOIA for the crew of that submarine? And if so, I wonder why nobody from the sub, the crew, has come out, or maybe that person may come out after this has been exposed. But my biggest beef is James Kallstrom, and I knew this guy was lying like a dirty rug on the floor when he was trying to explain way the accident.
+I believe James used to be the FBI director in the past. I may be wrong on that. The other thing is, is that that submarine had a crew, and I'm wondering since it was not commissioned yet, therefore the submarine was not technically there. But can you file a FOIA for the crew of that submarine? And if so, I wonder why nobody from the sub, the crew, has come out, or maybe that person may come out after this has been exposed. But my biggest beef is James Kallstrom, and I knew this guy was lying like a dirty rug on the floor when he was trying to explain away the accident.
 
 [01:56:17] Art Bell:  
-Okay, all
+Okay, all right.
+
+[01:56:18] Jim Sanders:  
+It was-
 
 [01:56:18] William Birnes:  
-Right. Let me just jump in with one thing. Right after the accident, there was a provision for whistleblowers in the military to come forward to tell their stories. Right after the accident, the Clinton administration basically extinguished that whistleblower status for members of the military. As to the other part of the question about people on the sub, Jim knows that story.
+Well, let me just jump in with one thing. Right after the accident, there was a provision for whistleblowers in the military to come forward to tell their stories. Right after the accident, the Clinton administration basically extinguished that whistleblower status for members of the military. As to the other part of the question about people on the sub, Jim knows that story.
 
 [01:56:48] Art Bell:  
 Also, you know, we've got a break coming up, but it begs an even bigger question: If this happened, if we shot down one of our own civilian aircraft, and then tried to cover it all up. The size of the secret and the number of people that were involved would be absolutely enormous. I'm sure you agree with that, right?

@@ -1804,10 +1804,16 @@ And they think that there may be some life, perhaps.
 Indeed, we've just had a spacecraft go by Europa, as well as the other moons, and the photographs have not repeat have not been released for whatever reason.
 
 [02:46:59] Caller 22:  
-Well, when you were talking about the time, something just struck me. I remember, isn't it, Arthur C. Clarke? Did he not have one of his movies, two thousand and ten, in which this the planet which they were to leave alone was Europa? That's correct. Have access to all. That's all right. You may
+Well, when you were talking about the time, something just struck me. I remember, isn't it, Arthur C. Clarke? Did he not have one of his movies, two thousand and ten, in which this the planet which they were to leave alone was Europa?
+
+[02:47:15] Art Bell:  
+That's correct.
+
+[02:47:15] Caller 22:  
+It says you have access to all-
 
 [02:47:17] Art Bell:  
-Go anywhere else, but do not touch Europa.
+That's right. You may go anywhere else, but do not touch Europa.
 
 [02:47:20] Caller 22:  
 Isn't that beautiful? Isn't that amazing?
