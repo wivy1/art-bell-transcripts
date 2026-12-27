@@ -2324,7 +2324,7 @@ Ah, I wouldn't tell you that.
 Okay, don't tell me that.
 
 [01:55:51] Art Bell:  
-All right. Somebody on our in our chat room listening to you on KARN nine twenty in Little Rock, Arkansas. I make all of my coworkers listen to you at the Arkansas Democrat Gazette, the home of Bill Clinton. That's what it says. West of the Rockies, you're on the air. Hello.
+All right. Somebody on our in our chat room listening to you on KARN 920 in Little Rock, Arkansas. I make all of my coworkers listen to you at the Arkansas Democrat Gazette, the home of Bill Clinton. That's what it says. West of the Rockies, you're on the air. Hello.
 
 [01:56:10] Caller 9:  
 Hey, how's it going?

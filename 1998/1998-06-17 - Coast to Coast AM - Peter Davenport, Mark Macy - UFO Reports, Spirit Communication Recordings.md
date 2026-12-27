@@ -662,7 +662,7 @@ Have a nice night, Art. Love you so.
 Give. Viagra at work. Viagra at- My God, you people do have a sense of humor, don't you? We'll be right back, probably. So
 
 [00:48:16] Joe Born:  
-The top stories now from KOMO, News Talk One Thousand. KOMO, Seattle News. I'm Joe Born. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
+The top stories now from KOMO, News Talk 1000. KOMO, Seattle News. I'm Joe Born. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
 
 [00:48:40] Vic Ratner:  
 Joe Camel wins. That's the way an angry Democrat, Tom Harkin, put it. Just as annoyed, Republican leader Trent Lott told his colleagues the original noble cause, in his words, of reducing teen smoking, had gotten lost as all sorts of other provisions were tacked on to the bill.

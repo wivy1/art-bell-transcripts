@@ -1089,7 +1089,7 @@ This is Tony Miner, program director of Hot Talk 570 KVI in Seattle. Art, you ar
 This is Randall Bloomquist at WBT in Charlotte, North Carolina. Happy birthday, Art! You're the king of overnight talk in the southeast.
 
 [01:28:24] Rich Carey (recording):  
-Art, Rich Carey here, Five Seventy Wins WHNZ in Tampa Bay, Florida. My friend, I don't know if you live on the edge, but your show is right on it. Thanks for great radio and happy birthday.
+Art, Rich Carey here, 570 Wins WHNZ in Tampa Bay, Florida. My friend, I don't know if you live on the edge, but your show is right on it. Thanks for great radio and happy birthday.
 
 [01:28:36] Keith Rowland (recording):  
 And we dig your gig. Happy birthday, Art, from Keith, your webmaster. May you have a million hits a day and no visits from the government.

@@ -414,7 +414,7 @@ I'm calling from Murfreesboro, Tennessee.
 Yes, sir.
 
 [00:48:26] Caller 7 (David):  
-Okay, my name is David, and I'm I want to let you know that we appreciate you down here, and we want to thank WWTN ninety nine seven for broadcasting you.
+Okay, my name is David, and I'm I want to let you know that we appreciate you down here, and we want to thank WWTN 99.7 for broadcasting you.
 
 [00:48:35] Art Bell:  
 Well, that's very kind of you. They are a big radio station.

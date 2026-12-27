@@ -248,7 +248,7 @@ Yes.
 Ah.
 
 [00:20:01] Caller 5:  
-The big eighty nine WLS.
+The big 89 WLS.
 
 [00:20:04] Art Bell:  
 What a monster!

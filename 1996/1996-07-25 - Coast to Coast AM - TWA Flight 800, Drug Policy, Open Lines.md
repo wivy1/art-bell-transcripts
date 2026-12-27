@@ -3543,7 +3543,7 @@ You know, I wasn't going to say that part. All right, look, I've got to go.
 Okay, nice talking to you.
 
 [02:41:52] Art Bell:  
-Take care, Portland. I mean, KEX at eleven ninety. Come on, folks, fifty thousand watts. Fifty thousand watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling.
+Take care, Portland. I mean, KEX at 1190. Come on, folks, fifty thousand watts. Fifty thousand watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling.
 
 [02:42:15] Unknown Speaker 1 (recording):  
 First-time callers, area 702-727-1222.

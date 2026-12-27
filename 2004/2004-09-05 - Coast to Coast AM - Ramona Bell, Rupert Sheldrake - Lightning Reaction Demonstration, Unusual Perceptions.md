@@ -58,7 +58,7 @@ Hey, Art, how you doing today?
 Doing okay, sir.
 
 [00:26:35] Caller 2 (Stephen):  
-Fantastic. This is Stephen calling. Listen to you on WDAK News Talk five forty.
+Fantastic. This is Stephen calling. Listen to you on WDAK News Talk 540.
 
 [00:26:40] Art Bell:  
 Yes, sir.
