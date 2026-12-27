@@ -343,7 +343,7 @@ Okay, but I'm just hey. I just want to tell you about the contrails that you blo
 Yes.
 
 [00:40:50] Caller 8 (Richard):  
-Ah yes, about November seventeenth or around there last year, there were several aircraft flying overhead around Phoenix and Tempe area. That you could tell they're flying directly overhead over Metro Phoenix, and then they went east over Tempe and Mesa areas.
+Ah yes, about November 17th or around there last year, there were several aircraft flying overhead around Phoenix and Tempe area. That you could tell they're flying directly overhead over Metro Phoenix, and then they went east over Tempe and Mesa areas.
 
 [00:41:09] Art Bell:  
 And what did they do?

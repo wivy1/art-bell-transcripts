@@ -248,13 +248,13 @@ Right.
 And sometimes maybe five or ten before an earthquake. Oh, it went to a hundred. And they thought, oh, that can't be the damn machine and kicking the machine. I guess the equipment. Well, that afternoon they had the 8.5 great Alaskan quake on the day of the full moon. And there's still many scientists that think, oh, that was coincidence. And that really grates me when you get the evidence and you turn your back on it. It's just foolish.
 
 [00:17:00] Art Bell:  
-Your prediction is for the twenty fourth through the third, your window. Yeah. Does Jack Coles' make a similar?
+Your prediction is for the 24th through the 3rd, your window. Yeah. Does Jack Coles' make a similar?
 
 [00:17:08] Jim Berkland:  
-Eleventh through the fifteenth is his window.
+11th through the 15th is his window.
 
 [00:17:11] Art Bell:  
-Eleventh through the fifteenth.
+11th through the 15th.
 
 [00:17:13] Jim Berkland:  
 Yeah.

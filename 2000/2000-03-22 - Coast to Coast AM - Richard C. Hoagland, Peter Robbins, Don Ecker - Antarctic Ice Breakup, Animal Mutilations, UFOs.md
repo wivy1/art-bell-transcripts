@@ -8,7 +8,7 @@
 Years, he is a winner of the Angstrom Science Award, Science Medal, actually. Here he is. Lot going on tonight, Richard.
 
 [00:00:14] Richard C. Hoagland:  
-It sure is, and the irony of irony, of course, is the last Thursday I was on your show, and we talked about tonight, the twenty-second, as the night or the day that the Mars Observer, Mars Surveyor spacecraft, would fly directly over Cydonia and could get perhaps the best picture of any in the last 20-some years.
+It sure is, and the irony of irony, of course, is the last Thursday I was on your show, and we talked about tonight, the 22nd, as the night or the day that the Mars Observer, Mars Surveyor spacecraft, would fly directly over Cydonia and could get perhaps the best picture of any in the last 20-some years.
 
 [00:00:31] Art Bell:  
 And of course, Mr. Malin, responding to Dan Goldin's urgings because of all our faxes, took lots of pictures. Right?

@@ -217,7 +217,7 @@ I've done this call that I listen to your show for the last three years now. I'm
 Way up in Nova Scotia.
 
 [00:09:15] Caller 3:  
-Way up in Nova Scotia. Three, one of the reasons I called. I can ask a question. I look at your website, but the one thing I couldn't find on there was a replay from the Swissair back from September second. Can I get that somehow?
+Way up in Nova Scotia. Three, one of the reasons I called. I can ask a question. I look at your website, but the one thing I couldn't find on there was a replay from the Swissair back from September 2nd. Can I get that somehow?
 
 [00:09:30] Art Bell:  
 Ah, yes, you may. Let's see. Any guest appearance that we have is chronicled and available on tape by calling 1-800-917-4278, 917-4278. Yes, sir.

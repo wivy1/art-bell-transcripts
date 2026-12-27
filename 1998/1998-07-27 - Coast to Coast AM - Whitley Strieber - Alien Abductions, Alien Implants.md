@@ -1393,7 +1393,7 @@ Not every encounter you've had. You've had a recent one, haven't you?
 Well, I'm going to try to talk about it later tonight. It happened on June the 6th.
 
 [01:17:56] Art Bell:  
-June six.
+June 6.
 
 [01:17:56] Whitley Strieber:  
 And it was the- it was really the ultimate encounter. I mean, it was. I was totally, completely conscious and awake when it happened.

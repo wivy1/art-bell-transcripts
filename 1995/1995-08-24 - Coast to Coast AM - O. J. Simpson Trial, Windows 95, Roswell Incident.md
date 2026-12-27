@@ -2364,7 +2364,7 @@ Well, that's what the story is,
 Right? And they're supposed to have them on display over there on the 28th of this month.
 
 [02:31:19] Art Bell:  
-Well, that would be something to see, and maybe after the broadcast on the twenty eighth, why a lot more people are going to want to see it, wouldn't you think?
+Well, that would be something to see, and maybe after the broadcast on the 28th, why a lot more people are going to want to see it, wouldn't you think?
 
 [02:31:28] Caller 33:  
 I would think so. Mm hmm. But the trip is not too bad. $375 from Denver will take you to everything.

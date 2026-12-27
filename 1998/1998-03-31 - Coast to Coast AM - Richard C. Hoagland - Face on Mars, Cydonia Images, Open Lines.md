@@ -32,7 +32,7 @@ I never really heard much else about it.
 Ah, yes, I believe it's coming up June 6th.
 
 [00:24:07] Caller 1:  
-June sixth?
+June 6th?
 
 [00:24:07] Art Bell:  
 And it's spearheaded by troublemaker Norio Hayakawa.
@@ -386,7 +386,7 @@ Good morning, Art. Good morning, everyone.
 Ah, it's great to have you on again, and particularly now because, boy, big news, huh? What is today? Today is.
 
 [00:44:02] Richard C. Hoagland:  
-Well, it's April one.
+Well, it's April 1.
 
 [00:44:03] Art Bell:  
 Yeah, yeah. Some parts of the country,
@@ -545,7 +545,7 @@ So so you've got me puzzled now, Richard. Make your announcement, damn it! I can
 At this point in time, I would have great hesitation in thinking that it would be honest. Now, one of my reasons, and this is the little deep water we got into the other night. By the way, let me say something. All right, I received a number of faxes scolding you for our interview the other night, and I want to say that Art Bell is my friend. Art Bell is a valued colleague. Art Bell has done what no other journalist or interviewer or radio personality has done for this investigation over the last 15 years. You have become, Art, the program of record. Like Geraldo claimed, he was the program record for the OJ. You have become the program of record of the Cydonia investigation.
 
 [00:59:22] Art Bell:  
-I suppose so, Richard. I don't. We're at a break point here. I don't mind getting scolded. I get scolded all the time. It's just part of the job. No problem. Anyway, it's coming soon, folks. April 6th, we should have the first picture. April 14th, number two, and then April 23rd. Posted on the twenty fourth, we should have the final Cydonia image of the face on Mars.
+I suppose so, Richard. I don't. We're at a break point here. I don't mind getting scolded. I get scolded all the time. It's just part of the job. No problem. Anyway, it's coming soon, folks. April 6th, we should have the first picture. April 14th, number two, and then April 23rd. Posted on the 24th, we should have the final Cydonia image of the face on Mars.
 
 [01:00:31] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
@@ -2114,7 +2114,7 @@ We are celebrating. This is going to be one heck of a birthday because we are ce
 Oh, that's great! I heard about that the other day.
 
 [03:08:18] Richard C. Hoagland:  
-On the twenty fifth. Now look at this, all right? Look at how NASA has done this. Malin has conspired to take the last set of pictures and post them the day before my birthday, on the twenty fourth. All right, which means we'll have something to talk about.
+On the 25th. Now look at this, all right? Look at how NASA has done this. Malin has conspired to take the last set of pictures and post them the day before my birthday, on the 24th. All right, which means we'll have something to talk about.
 
 [03:08:34] Art Bell:  
 Well, which either means he loves or hates you. Which do you think?

@@ -1661,7 +1661,7 @@ Yes.
 True.
 
 [01:35:39] Candice DeLong:  
-Yes. Yes. You know, like any other organization, and the bureaucracy. You know, people interview me. I've probably had 200-plus interviews since April 19th when the book first came out in Great Britain, and then here in America, May first.
+Yes. Yes. You know, like any other organization, and the bureaucracy. You know, people interview me. I've probably had 200-plus interviews since April 19th when the book first came out in Great Britain, and then here in America, May 1st.
 
 [01:35:56] Art Bell:  
 Aren't you tired of it all?

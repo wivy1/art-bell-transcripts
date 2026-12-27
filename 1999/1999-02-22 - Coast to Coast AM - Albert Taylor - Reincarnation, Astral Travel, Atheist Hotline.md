@@ -3199,10 +3199,10 @@ It's in Boulder, Colorado.
 Boulder, Colorado,
 
 [02:45:03] Albert Taylor:  
-March twelfth through the fourteenth.
+March 12th through the 14th.
 
 [02:45:05] Art Bell:  
-Twelfth through the fourteenth.
+12th through the 14th.
 
 [02:45:06] Albert Taylor:  
 William Buhlman, Patricia Leva, myself, and I believe even Robert Bob Peterson has signed on, who's written another book, a book on out-of-body experiences. So there'll be four of us there, and that's a ton of information.

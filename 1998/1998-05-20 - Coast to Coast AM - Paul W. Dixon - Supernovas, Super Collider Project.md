@@ -1721,7 +1721,7 @@ All right. Just to let you know, too, your commercial about Father's Day.
 Yes.
 
 [02:25:59] Caller 20 (Rand):  
-It's the twenty-first of June, not the fourteenth.
+It's the 21st of June, not the 14th.
 
 [02:26:01] Art Bell:  
 Is that right?

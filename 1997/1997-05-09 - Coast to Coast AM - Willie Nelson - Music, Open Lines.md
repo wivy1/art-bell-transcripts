@@ -808,10 +808,10 @@ All right, go ahead.
 I wanted to know when you have your next Farm Aid.
 
 [00:51:09] Willie Nelson:  
-Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
+Farm aid, farm aid will be October the 4th in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October 4th.
 
 [00:51:24] Art Bell:  
-And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and Greece and all those kinds of places.
+And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October 1st. I'm taking off for Egypt and Greece and all those kinds of places.
 
 [00:51:34] Willie Nelson:  
 I understand.
@@ -1779,7 +1779,7 @@ Well,
 I wanted you to talk a little bit about. I assume there is probably another farm aid coming up.
 
 [01:25:07] Willie Nelson:  
-Yeah, we mentioned the date earlier, but I'm glad to mention it again. It's October the fourth in Irving Stadium, just outside of Dallas.
+Yeah, we mentioned the date earlier, but I'm glad to mention it again. It's October the 4th in Irving Stadium, just outside of Dallas.
 
 [01:25:14] Caller 13:  
 And who all's appearing with you there?

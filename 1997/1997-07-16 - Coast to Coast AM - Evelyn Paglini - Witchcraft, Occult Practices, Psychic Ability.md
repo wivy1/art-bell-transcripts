@@ -1972,7 +1972,7 @@ Dr. Paglini, we have a big event that's being referred to that's supposed to hap
 Are there sacred days and times?
 
 [02:59:41] Evelyn Paglini:  
-We have just begun to open the door to so many wonderful things that are going to be discovered. So many insights of ancient wisdom that are going to be displayed before us. Some will shock us. Some will shock us into reality. And yes, there is going to be many days that are in the months to come, including the twentieth of this month, that are going to hurl us into the future.
+We have just begun to open the door to so many wonderful things that are going to be discovered. So many insights of ancient wisdom that are going to be displayed before us. Some will shock us. Some will shock us into reality. And yes, there is going to be many days that are in the months to come, including the 20th of this month, that are going to hurl us into the future.
 
 [03:00:12] Art Bell:  
 All right. Well, that'll give them something to think about for a while. The discussion is about the craft. If you have questions, we've got 30 more minutes. We shall return.

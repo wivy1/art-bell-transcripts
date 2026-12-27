@@ -386,7 +386,7 @@ Oh, it's a marvelous thing! It's simply marvelous, and Rome has some aura which 
 Oh, indeed, I will let you know. I'll be in Rome. Actually, I believe October 2nd.
 
 [00:44:14] Malachi Martin:  
-October two.
+October 2.
 
 [00:44:15] Art Bell:  
 Well, no, that's wrong. Now, let me get back to you on that. Yeah, actually, it's at the end of October.
@@ -641,7 +641,7 @@ That's right.
 Actually, are truthfully, I'll be 76 on July 23.
 
 [01:02:56] Art Bell:  
-On the twenty third. Oh my! When I talked to your secretary, the other day, she said you were at the time we talked at an exorcism.
+On the 23rd. Oh my! When I talked to your secretary, the other day, she said you were at the time we talked at an exorcism.
 
 [01:03:10] Malachi Martin:  
 That's right.

@@ -1337,7 +1337,7 @@ Yeah, Richard Sauder, who's been a guest of both you and George over the years, 
 They had a wonderful, wonderful recent movie. I thought it was wonderful, called The Core, science fiction. I bet you've seen it.
 
 [02:22:05] William Louis McDonald:  
-No, but my wife bought it for me for Christmas, and I'm not allowed to see it, Art, until December twenty.
+No, but my wife bought it for me for Christmas, and I'm not allowed to see it, Art, until December 20.
 
 [02:22:11] Art Bell:  
 Oh, for heaven's sakes!

@@ -704,7 +704,7 @@ So, bottom line, it could happen again.
 It could happen again, and in my book, Visions, my latest book, I even mentioned that that's a credible case for our eventually leaving the planet Earth. Is simply too dangerous. You mentioned with Ben Carl Sagan, who passed away, to build space colonies. Not, of course, in my lifetime. It costs too much money. But as the cost of space travel starts to drop, in fact, many of your listeners may eventually take a ride in outer space.
 
 [00:54:48] Art Bell:  
-Are you aware, by the way, that there was a memo the ninth of last month that came from NASA? Excuse me, the ninth of this month, which said there will be not one penny spent on manned missions that any further than Earth orbit. Now, Dan Goldin then came back about a day or two later and said, "Not true," but he did not detail any plans for any missions with men to go anywhere. Period.
+Are you aware, by the way, that there was a memo the 9th of last month that came from NASA? Excuse me, the 9th of this month, which said there will be not one penny spent on manned missions that any further than Earth orbit. Now, Dan Goldin then came back about a day or two later and said, "Not true," but he did not detail any plans for any missions with men to go anywhere. Period.
 
 [00:55:17] Michio Kaku:  
 Yeah, I saw that memo. It was in the New York Times.

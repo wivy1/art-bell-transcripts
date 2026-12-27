@@ -1755,7 +1755,7 @@ The horse symbol in ancient Celtic mythology, stretching back through to Egypt, 
 Yes.
 
 [01:48:01] Richard C. Hoagland:  
-The two catch points where we could get hit by something that's very unpleasant are between now and the 15th of November, peaking somewhere around the sixth, which is Friday night, and then between June 24th and August, early August, and early August, June-August 1999, of course, is the period in the sky of the orbit where SOHO was looking when it was taken out.
+The two catch points where we could get hit by something that's very unpleasant are between now and the 15th of November, peaking somewhere around the 6th, which is Friday night, and then between June 24th and August, early August, and early August, June-August 1999, of course, is the period in the sky of the orbit where SOHO was looking when it was taken out.
 
 [01:48:28] Art Bell:  
 All right, Richard, hold tight for a moment. Let's get a couple more calls in here. Wildcard line, you're on the air with Richard C. Hoagland. Hi.

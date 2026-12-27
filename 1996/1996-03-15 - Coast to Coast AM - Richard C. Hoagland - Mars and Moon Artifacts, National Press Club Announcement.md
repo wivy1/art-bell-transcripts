@@ -903,7 +903,7 @@ On the twenty first.
 It's on the equinox, isn't it?
 
 [01:09:01] Richard C. Hoagland:  
-It's on the equinox. That, in fact, is an accident. All right, I will tell you very nakedly why I put it on the twenty first. Because you do press conferences in Washington to get the attention of the world press
+It's on the equinox. That, in fact, is an accident. All right, I will tell you very nakedly why I put it on the 21st. Because you do press conferences in Washington to get the attention of the world press
 
 [01:09:12] Art Bell:  
 Naturally
@@ -1236,7 +1236,7 @@ Yeah, we freaked out, and the policy people said, "Holy fill in the blank."
 Yep.
 
 [01:33:03] Richard C. Hoagland:  
-This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March twenty-one at 9 a.m.
+This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March 21 at 9 a.m.
 
 [01:33:44] Art Bell:  
 What do you think will happen to these people after they stand and tell what they're going to tell?
@@ -1484,7 +1484,7 @@ All right. Well, has there been any result? Or will you?
 There has been no response.
 
 [01:49:49] Art Bell:  
-You won't know until the twenty-first.
+You won't know until the 21st.
 
 [01:49:51] Richard C. Hoagland:  
 Well, we won't know until Monday morning.

@@ -1814,10 +1814,10 @@ How many are we seeing versus how many are submitted?
 Well, I'm beginning to get quite a few from amateur astronomers now that it's close. I mean, I can go out with a pair of binoculars and to me it looks like one hunk of comet.
 
 [02:08:48] Richard C. Hoagland:  
-All right. Well, but to the naked, in other words, do you have to have really good seeing? Do you have to have really great desert viewing? Because is this close in around the nucleus? Which it would be. In other words, what's missing from this data is the scale of the pictures and the size in miles or in arc seconds or whatever of the individual fragments and how far apart they are. So maybe not every telescope can at that moment have seen it, but as it gets closer, remember, closest approach to Earth is on the twenty-second.
+All right. Well, but to the naked, in other words, do you have to have really good seeing? Do you have to have really great desert viewing? Because is this close in around the nucleus? Which it would be. In other words, what's missing from this data is the scale of the pictures and the size in miles or in arc seconds or whatever of the individual fragments and how far apart they are. So maybe not every telescope can at that moment have seen it, but as it gets closer, remember, closest approach to Earth is on the 22nd.
 
 [02:09:19] Art Bell:  
-Right. Twenty-second, twenty-third. Right.
+Right. 22nd, 23rd. Right.
 
 [02:09:20] Richard C. Hoagland:  
 To Earth, that's in a couple of days. So now, this week and next week, we should get our best views, and this fragmentation will get better. They can never come back together. All right. So it can only get better. If it's fragmenting, it will be obvious to everybody another week.

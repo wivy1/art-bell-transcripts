@@ -137,7 +137,7 @@ May I say something?
 Yes, you may. Go ahead, Richard.
 
 [00:08:59] Richard C. Hoagland:  
-When I got into this, it was specifically because you and I had a conversation the night or two after you came back, and you asked me-I think it was in the early evening-what I thought of this BBC story. And because of my background at NASA and the Hayden Planetarium and with Cronkite and all that, and the fact that I had more than a passing acquaintance with astronomy and SETI and Frank Drake, and I have known each other for years, et cetera, et cetera, I said this is pretty interesting. Why don't we? If you want to do something, why don't we do something from my perspective? And you said, okay. And that night, Friday night, the twenty-ninth, I think, was the twenty-ninth or twenty-eighth of October, was the first time that I was brought into this by Art Bell. And all I did was a show, which basically put down some numbers and did some speculation about the fact that the signal was not ostensibly at 1420, but at 1450, 1453, I think, and did a back of the envelope calculation and speculated freely, admitting that we did so, that maybe it wasn't an interstellar SETI signal in the classic sense, but might be coming from a probe heading in this direction.
+When I got into this, it was specifically because you and I had a conversation the night or two after you came back, and you asked me-I think it was in the early evening-what I thought of this BBC story. And because of my background at NASA and the Hayden Planetarium and with Cronkite and all that, and the fact that I had more than a passing acquaintance with astronomy and SETI and Frank Drake, and I have known each other for years, et cetera, et cetera, I said this is pretty interesting. Why don't we? If you want to do something, why don't we do something from my perspective? And you said, okay. And that night, Friday night, the 29th, I think, was the 29th or 28th of October, was the first time that I was brought into this by Art Bell. And all I did was a show, which basically put down some numbers and did some speculation about the fact that the signal was not ostensibly at 1420, but at 1450, 1453, I think, and did a back of the envelope calculation and speculated freely, admitting that we did so, that maybe it wasn't an interstellar SETI signal in the classic sense, but might be coming from a probe heading in this direction.
 
 [00:10:06] Art Bell:  
 Correct.
@@ -1091,7 +1091,7 @@ Yeah.
 How did you calculate what the landing date would be, please?
 
 [00:47:26] Richard C. Hoagland:  
-On your show and on our website, I have said over and over again since last June, we had a contact in the Pentagon who tried to get me to pay attention to an ostensible ET landing somewhere on the West Coast. Eventually, by the fall, the date came out as December the seventh.
+On your show and on our website, I have said over and over again since last June, we had a contact in the Pentagon who tried to get me to pay attention to an ostensible ET landing somewhere on the West Coast. Eventually, by the fall, the date came out as December the 7th.
 
 [00:47:46] Paul Dore:  
 Based on the signal,
@@ -2616,7 +2616,7 @@ And well, a couple other things. There were, I wrote or co-wrote several of the 
 Right.
 
 [02:01:59] Michael Bara:  
-And he mentioned that his name was not in quotes in that piece, and that that was published or put on the web, I think November second or November third, back when we all were under the possibility or the impression that Paul Dore was a real person. Correct.
+And he mentioned that his name was not in quotes in that piece, and that that was published or put on the web, I think November 2nd or November 3rd, back when we all were under the possibility or the impression that Paul Dore was a real person. Correct.
 
 [02:02:14] Art Bell:  
 Yes.
@@ -2803,7 +2803,7 @@ Yeah,
 Yes.
 
 [02:18:11] Michael Bara:  
-And he, you know, got a series of phone calls and eventually was given the information that there would be this landing on December the seventh, and so that was kind of interesting. There was a couple pieces there. Then during the attacks on Iraq back, not Iraq, but yeah, it was actually Iraq and Sudan, I think in August, where we did some bombing because of the fact that these events all fit in with this alignment, this celestial alignment pattern that Richard has started looking at, and that I started helping him with, and that other people like David Jinks and some other websites have done, because it all fits this pattern. You know, I guess Richard decided it would be interesting to reverse some of these stuff from the press conferences, and he reversed William Cohen. And in that, the Oates found a reversal that said, "Bring in NASA with December 7." So again, there was this reversal speech pattern that pointed to the 7th of December. So this was this is actually the third point now, two of them that would be reversals that were pointing to this particular date.
+And he, you know, got a series of phone calls and eventually was given the information that there would be this landing on December the 7th, and so that was kind of interesting. There was a couple pieces there. Then during the attacks on Iraq back, not Iraq, but yeah, it was actually Iraq and Sudan, I think in August, where we did some bombing because of the fact that these events all fit in with this alignment, this celestial alignment pattern that Richard has started looking at, and that I started helping him with, and that other people like David Jinks and some other websites have done, because it all fits this pattern. You know, I guess Richard decided it would be interesting to reverse some of these stuff from the press conferences, and he reversed William Cohen. And in that, the Oates found a reversal that said, "Bring in NASA with December 7." So again, there was this reversal speech pattern that pointed to the 7th of December. So this was this is actually the third point now, two of them that would be reversals that were pointing to this particular date.
 
 [02:19:22] Art Bell:  
 Right.
@@ -2812,7 +2812,7 @@ Right.
 Yeah.
 
 [02:19:23] Richard C. Hoagland:  
-And at this point, I was still in conversation with David. In fact, I went out to visit him in the latter part of the summer, and I was so excited because he had just found this reversal on Cohen, and I revealed to him for the first time in person in his living room that I had had a source who, prior to this, had pinpointed the seventh of December. So I said, "Look, look at all your December reversals." He said he was getting them from other people, other clients that he works with. He didn't quite understand the gestalt. I said, "We've got to focus on this. Something big is going to go down. It may not be what they're telling us, but it's something. Pay attention."
+And at this point, I was still in conversation with David. In fact, I went out to visit him in the latter part of the summer, and I was so excited because he had just found this reversal on Cohen, and I revealed to him for the first time in person in his living room that I had had a source who, prior to this, had pinpointed the 7th of December. So I said, "Look, look at all your December reversals." He said he was getting them from other people, other clients that he works with. He didn't quite understand the gestalt. I said, "We've got to focus on this. Something big is going to go down. It may not be what they're telling us, but it's something. Pay attention."
 
 [02:20:03] Michael Bara:  
 So now there's some debate as to what this reversal actually says. David continues to insist that it's bring in NASA with December's with the s on the end of the word December seventh, and so does the host of another national radio talk show that I emailed and argued with about it. But I listened to it, and I clearly did not hear any S on December, implying that we were talking about a date, December the seventh, and not just something seven somethings in December.
@@ -2836,7 +2836,7 @@ Well, in the course of the same sentence or the same speech, the same phrases th
 I recall that. Yes,
 
 [02:21:27] Michael Bara:  
-And there were a few others in there, and these were found by another researcher who sent them to Oates, who then played them on his Saturday Night Radio Show. As I begin, you know, I listened to some of David's appearances with other guests on this other show, and they were really attacking Richard, really attacking Enterprise, and you know, really distorting everything that had been presented, both in print and on your show, Art, in order to make their case. And I really got infuriated, and I you know asked for time on the air to respond, and I was you know basically turned down. So the claim that was put back there that we've been offered chances to go on this other show is not correct at all. But anyway, in the course of that, I begin to think, well, there's this other guy out here. Maybe I should get in touch with him because I'm not really trusting what I'm hearing from David anymore. So when Paul Dore made an appearance on this program back on December the eighth, I emailed this other researcher and asked him-
+And there were a few others in there, and these were found by another researcher who sent them to Oates, who then played them on his Saturday Night Radio Show. As I begin, you know, I listened to some of David's appearances with other guests on this other show, and they were really attacking Richard, really attacking Enterprise, and you know, really distorting everything that had been presented, both in print and on your show, Art, in order to make their case. And I really got infuriated, and I you know asked for time on the air to respond, and I was you know basically turned down. So the claim that was put back there that we've been offered chances to go on this other show is not correct at all. But anyway, in the course of that, I begin to think, well, there's this other guy out here. Maybe I should get in touch with him because I'm not really trusting what I'm hearing from David anymore. So when Paul Dore made an appearance on this program back on December the 8th, I emailed this other researcher and asked him-
 
 [02:22:29] Richard C. Hoagland:  
 We can use his name. He's given us permission to use his name.

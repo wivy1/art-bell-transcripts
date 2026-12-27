@@ -11,7 +11,7 @@ From the High Desert and the great American Southwest, I bid you all good evenin
 Here is Richard C. Hoagland, advisor to NASA, to Walter Cronkite, and winner of the Angstrom Medal for science and so much more. Richard, what about that? What about that big fight within NASA to include your picture, Sir Arthur C. Clarke?
 
 [00:04:21] Richard C. Hoagland:  
-Darn, you actually heard about that, huh? A little later in this hour, we're going to get to another email that my friend Arthur Clarke has been sending you. This one was sent, I guess, Saturday on the seventh to the team that just launched the Mars Odyssey back to Mars. And there's some very interesting stuff contained in that email, which everybody's going to want to hear about. But first, let's talk about this picture. It's too bad that most people don't have computers yet.
+Darn, you actually heard about that, huh? A little later in this hour, we're going to get to another email that my friend Arthur Clarke has been sending you. This one was sent, I guess, Saturday on the 7th to the team that just launched the Mars Odyssey back to Mars. And there's some very interesting stuff contained in that email, which everybody's going to want to hear about. But first, let's talk about this picture. It's too bad that most people don't have computers yet.
 
 [00:04:48] Art Bell:  
 Just before we do, Richard, last night's program, the program I did here. Yes. Anybody who left that program early last night was out of their minds.
@@ -167,7 +167,7 @@ Well, that's what we're supposed to have.
 Supposed to be untampered with completely, right?
 
 [00:12:33] Richard C. Hoagland:  
-Yep, yep. So, but let me tell you what really happened. The pictures were taken around midnight on the fifth, just after midnight on April 5th,
+Yep, yep. So, but let me tell you what really happened. The pictures were taken around midnight on the 5th, just after midnight on April 5th,
 
 [00:12:45] Art Bell:  
 Okay,

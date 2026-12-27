@@ -75,7 +75,7 @@ As far as one of the strangest and kind of funny things also was when Richard Ho
 Yeah.
 
 [00:14:41] Caller 1 (Vince):  
-You remember they had that that Magic Comes Back commercial they played on March thirteenth, the day of the. I think the Old Navy stores are playing it up myself.
+You remember they had that that Magic Comes Back commercial they played on March 13th, the day of the. I think the Old Navy stores are playing it up myself.
 
 [00:14:50] Art Bell:  
 Because they really they continue to do things that are right up the Hoagland alley. All the sales they have, it's there's some big mystery about the Old Navy stores. I don't know if it's what Richard Hoagland says, but there is something there. It's weird.
@@ -87,7 +87,7 @@ It is. It's so weird, and it's kind of funny. But you know the timing-that the d
 I know.
 
 [00:15:12] Caller 1 (Vince):  
-That was March thirteenth. That the Phoenix UFO incident.
+That was March 13th. That the Phoenix UFO incident.
 
 [00:15:15] Art Bell:  
 Well, either there's something serious there, or they've got a grand sense of humor, and they're playing along.

@@ -551,7 +551,7 @@ I can't imagine something that could light it up at 25 or 30 feet, much less a m
 You don't want to imagine that because whatever is lighting that up is also irradiating you and everything else. And I can't imagine. I have no idea what happened to you, Ted, but it was big and mysterious. And I'm sure you guys are kind of on edge now, aren't you?
 
 [00:38:40] Ted Randall:  
-Very much on edge. You know, this is not the first power surge that we've taken. And in talking to our local power company, they've been as much puzzled by surges like this where we've lost motherboards and on a clear day. And the other thing that was odd was that someone sent me an email, and I can't find this thing, but it's a graph of some sort, and the measurements came from someplace in Alaska, I believe, something to do with HAARP. But this thing shows a pulse on a graph on the sixth. It shows a pulse on the seventh and one on the- on Monday, I believe.
+Very much on edge. You know, this is not the first power surge that we've taken. And in talking to our local power company, they've been as much puzzled by surges like this where we've lost motherboards and on a clear day. And the other thing that was odd was that someone sent me an email, and I can't find this thing, but it's a graph of some sort, and the measurements came from someplace in Alaska, I believe, something to do with HAARP. But this thing shows a pulse on a graph on the 6th. It shows a pulse on the 7th and one on the- on Monday, I believe.
 
 [00:39:20] Art Bell:  
 So in other words, you're a little suspicious of HAARP too.

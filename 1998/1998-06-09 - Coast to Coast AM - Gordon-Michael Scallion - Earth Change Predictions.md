@@ -433,7 +433,7 @@ There's a window here of about three months, and in June, which we've just enter
 When did you write this in the newsletter?
 
 [01:00:34] Gordon-Michael Scallion:  
-The predictions for over a year ago for this particular time period for the, you know, so in January of the year, in December of the last year, I made predictions about May eight. Okay, that's all. But very specifically, when I started talking about July, that would have been written around May second. On May second. And then it goes to a printer on the thirteenth of May, so the copyright date is the thirteenth. When I lose my hands on the printer, has it on the press? That's the official copyright date.
+The predictions for over a year ago for this particular time period for the, you know, so in January of the year, in December of the last year, I made predictions about May 8. Okay, that's all. But very specifically, when I started talking about July, that would have been written around May 2nd. On May 2nd. And then it goes to a printer on the 13th of May, so the copyright date is the 13th. When I lose my hands on the printer, has it on the press? That's the official copyright date.
 
 [01:01:07] Art Bell:  
 Now all these things have already manifested. I mean, we're in the middle of them right now.

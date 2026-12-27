@@ -1043,7 +1043,7 @@ See, that was my calculation. I did that about 15 years ago.
 Really?
 
 [01:12:44] Jim Berkland:  
-And hadn't heard anybody else come up with it, but I put it on my website, and I've talked about a section on El Nino and past earthquakes. I feel so strongly that by this end of this summer, we're going to have at least one six plus magnitude quake in California, based on all of these factors. This is a year in which we're having four cases of perigean spring tides, where the closest approach of the month of the moon is on the same day as the new or full moon. In this case, it's the new moon, and that's coming up on the twenty-sixth.
+And hadn't heard anybody else come up with it, but I put it on my website, and I've talked about a section on El Nino and past earthquakes. I feel so strongly that by this end of this summer, we're going to have at least one six plus magnitude quake in California, based on all of these factors. This is a year in which we're having four cases of perigean spring tides, where the closest approach of the month of the moon is on the same day as the new or full moon. In this case, it's the new moon, and that's coming up on the 26th.
 
 [01:13:17] Art Bell:  
 Got an article here from the Washington Post. You know what the headline is? It says fault runs through downtown L.A.

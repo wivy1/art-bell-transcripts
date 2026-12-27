@@ -239,7 +239,7 @@ Yeah,
 I never thought about that red spot that Indian girls. It's true. Now, we're not going to have time for it because we're coming to the bottom of the hour. But one very special reason I had you on tonight is because we are we're at a very strange moment, aren't we?
 
 [00:18:27] Jim Berkland:  
-The window's about to open. The best seismic window of the year. If you're looking best, if you're looking on behalf of earthquakes, you know. But the most, the clearest seismic window of the year, we're having the blue moon on the thirtieth,
+The window's about to open. The best seismic window of the year. If you're looking best, if you're looking on behalf of earthquakes, you know. But the most, the clearest seismic window of the year, we're having the blue moon on the 30th,
 
 [00:18:42] Art Bell:  
 Yes,
@@ -1143,7 +1143,7 @@ And that's within the next- well-
 Well-
 
 [01:10:27] Art Bell:  
-Through July six.
+Through July 6.
 
 [01:10:28] Jim Berkland:  
 Eight days, yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for 5 years. So, in that book, he described the strongest tidal force that in this 600-year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, "Jim, haven't you heard of coincidence?" And I said, "yes, I've also heard of corroborative evidence."
@@ -3735,7 +3735,7 @@ Oh.
 Oh, and then by then we're going to be- we're going to have, what, a full moon?
 
 [03:19:07] Jim Berkland:  
-Yeah, the full moon is on the thirtieth, and it'll be the highest tides on the first.
+Yeah, the full moon is on the 30th, and it'll be the highest tides on the 1st.
 
 [03:19:13] Art Bell:  
 So.
