@@ -418,7 +418,7 @@ Sure.
 And if you can see those as polarities, then you kind of get an understanding of what is going on now. It's like the sun and the earth and our planet and our solar system are moving through the heavens, literally meeting destiny. You know, it's a cycle. It is a cycle, and cycles will happen whether we're on the planet or not on the planet.
 
 [00:59:29] Art Bell:  
-That's all.
+That's right.
 
 [00:59:29] Gordon-Michael Scallion:  
 However, we can either add to the cycle or we can take away from the cycle. We have an input into the cycle of how it performs.
@@ -433,13 +433,31 @@ The things that I saw leading up to July were probably just as important as July
 Okay.
 
 [00:59:57] Gordon-Michael Scallion:  
-There's a window here of about three months, and in June, which we've just entered into, the things that I have stated in my newsletter was that we would begin... We would, you know, like tornadoes would occur, and of course, you know.
+There's a window here of about three months, and in June, which we've just entered into, the things that I have stated in my newsletter was that we would begin to see volcanoes come alive. We would start to see more weather erraticness, even though the reports would be that El Nino is, you know, is moving through its cycle.
+
+[01:00:21] Art Bell:  
+Hmm.
+
+[01:00:22] Gordon-Michael Scallion:  
+And we would still see this massive weather pattern changes, and we would see winds everywhere. We would, you know, like tornadoes would occur, and of course, you know.
 
 [01:00:32] Art Bell:  
 When did you write this in the newsletter?
 
 [01:00:34] Gordon-Michael Scallion:  
-The predictions for over a year ago for this particular time period for the, you know, so in January of the year, in December of the last year, I made predictions about May 8. Okay, that's all. But very specifically, when I started talking about July, that would have been written around May 2nd. On May 2nd. And then it goes to a printer on the 13th of May, so the copyright date is the 13th. When I lose my hands on the printer, has it on the press? That's the official copyright date.
+The predictions for over a year ago for this particular time period for the, you know, so in January of the year, in December of last year, I made predictions about '98.
+
+[01:00:47] Art Bell:  
+Okay, that's what I-
+
+[01:00:47] Gordon-Michael Scallion:  
+But very specifically, when I started talking about July, that would have been written around May 2nd.
+
+[01:00:55] Art Bell:  
+On May 2nd.
+
+[01:00:56] Gordon-Michael Scallion:  
+And then it goes to a printer on the 13th of May, so the copyright date is the 13th. When it leaves my hands and the printer has it on the press, that's the official copyright date.
 
 [01:01:07] Art Bell:  
 Now all these things have already manifested. I mean, we're in the middle of them right now.
