@@ -122,7 +122,13 @@ I would never threaten you.
 You were threatening me.
 
 [00:01:31] Art Bell:  
-I never threaten you. I just [unclear].
+I never threaten.
+
+[00:01:32] Caller 1 (J. C.):  
+[unclear] to be a guest on your show.
+
+[00:01:33] Art Bell:  
+I just do.
 
 [00:01:33] Caller 1 (J. C.):  
 I am a messenger of the new revelations from the Lord. I am the one who receives the anointing of the new commandments, and you break you break all of them every night. Hear me. You you you are a fornicator and a destroyer, a murderer of America's morals. You are and that woman, the idolatry now.

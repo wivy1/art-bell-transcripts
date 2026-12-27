@@ -203,13 +203,46 @@ All right. Well, actually, I'm just moving to step the file on that one. While I
 Legitimised,
 
 [00:26:36] David John Oates:  
-Legitimised, and that with that Department of Labour approval, which we got a few weeks ago, is a few months ago, just really puts us in the forefront. So I'm very pleased about that. And on that note, I just wanted to mention that, and we'll start with a classic reversal of all time. I always start my programs with this one, and you know which one I'm going to play. Neil Armstrong taking his first steps onto the moon. Yes. Obviously, a very emotional moment for Neil Armstrong. And seeing reverse speech occurs primarily in emotional situations, it's not surprising to hear a reversal here. Let me run it in reverse, and he says, "Man will spacewalk." Man will spacewalk. And we'll do it again. Man will
+Legitimised, and that with that Department of Labour approval, which we got a few weeks ago, is a few months ago, just really puts us in the forefront. So I'm very pleased about that. And on that note, I just wanted to mention that, and we'll start with a classic reversal of all time. I always start my programs with this one, and you know which one I'm going to play. Neil Armstrong taking his first steps onto the moon.
+
+[00:26:59] Art Bell:  
+Yes.
+
+[00:27:01] Neil Armstrong (recording):  
+That's one small step for man, one giant leap for mankind.
+
+[00:27:09] David John Oates:  
+And obviously, a very emotional moment for Neil Armstrong.
+
+[00:27:13] Art Bell:  
+Sure.
+
+[00:27:13] David John Oates:  
+And seeing reverse speech occurs primarily in emotional situations, it's not surprising to hear a reversal here. Let me run it in reverse, and he says, "Man will spacewalk."
+
+[00:27:24] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[00:27:26] David John Oates:  
+And we'll do it again.
+
+[00:27:28] Neil Armstrong (reversed recording):  
+Man will spacewalk.
 
 [00:27:30] Art Bell:  
-Spacewalk.
+Clear as can be.
 
-[00:27:30] David John Oates:  
-Clear as can be, clear as day. And we'll just run it forward, then immediately reverse it. It's one small step for man. Man will spacewalk. Yeah, and you know, as he steps onto the moon, he's that's that he is obviously thinking we will continue to move forwards into space. Man will spacewalk, which is indeed exactly what has happened.
+[00:27:31] David John Oates:  
+Clear as day. And we'll just run it forward, then immediately reverse it.
+
+[00:27:35] Neil Armstrong (recording):  
+That's one small step for man.
+
+[00:27:38] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[00:27:40] David John Oates:  
+Yeah, and you know, as he steps onto the moon, he's that's that he is obviously thinking we will continue to move forwards into space. Man will spacewalk, which is indeed exactly what has happened.
 
 [00:27:53] Art Bell:  
 Yes, of course.
@@ -218,34 +251,55 @@ Yes, of course.
 And here's another well-known one that I don't think I've played on your program for a while. It's a classic example of reverse speech once again. It's obviously a very highly emotional situation, and this is a live commentary of JFK's assassination in Dallas, Texas.
 
 [00:28:10] Unknown Speaker 1 (recording):  
-Up the hill at this time, stand by. Just a moment, please. Something has happened in the motorcade. We stand by, please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
+Up the hill at this time, stand by. Just a moment, please. Something has happened in the motorcade route. Stand by, please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
 
 [00:28:24] David John Oates:  
 And the reversal occurs right at the precise point where he realizes the shooting has occurred. And I'm just going to isolate that section and play that for you now.
 
 [00:28:32] Unknown Speaker 1 (recording):  
-Boston Hospital, there has been shooting.
+Parkland Hospital, there has been a shooting.
 
 [00:28:34] David John Oates:  
 Let me run that backwards. Then he says in reverse, "He's shot bad. Hold it. Try and look up," which is his immediate thought at the time he's been shot. Stop everything. Look around where the shots come from. Here we go.
 
+[00:28:52] Unknown Speaker 1 (reversed recording):  
+He shot bad, hold it, fall enough.
+
 [00:28:55] Art Bell:  
-Shot bad.
+God, that's-
+
+[00:28:55] Unknown Speaker 1 (reversed recording):  
+He shot bad, hold it, fall enough.
 
 [00:28:58] David John Oates:  
-Hold it. Sorry, I interrupted you.
+Sorry, I interrupted you.
 
 [00:28:59] Art Bell:  
-No, no, no. You did not. I said that's absolutely amazing, and that's again there could not be a more emotional moment for a reporter.
+No, no, no. You did not. I said that's absolutely amazing, and that's again there could not be a more emotional moment
+
+[00:29:09] David John Oates:  
+No.
+
+[00:29:09] Art Bell:  
+for a reporter.
 
 [00:29:10] David John Oates:  
-And once again, look at the direct congruent nature there. Even that one incident alone, you have to say there's something to this. I mean, right at the point that he shot, we hear this reversal. He shot bad, hold it, try and look up, and I presume he's looking around for the shots and he's thinking, look up, where are they coming from? And I'll run that forwards and backwards.
+And once again, look at the direct congruent nature there. Even that one incident alone, you have to say there's something to this. I mean, right at the point that he's shot, we hear this reversal. "He's shot bad, hold it, try and look up," and I presume he's looking around for the shots and he's thinking, "Look, look up. Where are they coming from?" And I'll run that forwards and backwards.
 
 [00:29:38] Unknown Speaker 1 (recording):  
-Hospital, there's a shoot. He shot bad, hold it, fall enough.
+Parkland Hospital, there has been a shoot-
+
+[00:29:41] Unknown Speaker 1 (reversed recording):  
+He shot bad, hold it, fall enough.
 
 [00:29:44] David John Oates:  
-I mean, just a classic, very very clear reversal.
+I mean, just a
+
+[00:29:45] Art Bell:  
+Yeah.
+
+[00:29:45] David John Oates:  
+classic, very very clear reversal.
 
 [00:29:47] Art Bell:  
 Absolutely,

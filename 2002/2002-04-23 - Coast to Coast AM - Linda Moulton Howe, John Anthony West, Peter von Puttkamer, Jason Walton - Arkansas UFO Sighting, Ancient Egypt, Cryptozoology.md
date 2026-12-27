@@ -360,10 +360,10 @@ Well, of course it's for real. Why would I want to lie about something like this
 Because you're satanic.
 
 [00:25:47] Caller 2 (Deborah) (recording):  
-That's right.
+That's right. Hello!
 
-[00:25:48] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say it. Well, they're all satanic.
+[00:25:51] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [00:26:00] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
@@ -387,13 +387,13 @@ Are you serious?
 Yeah, I weave little A's and B's into the anatomy.
 
 [00:26:26] Art Bell (recording):  
-So there are people walking around with my initials in their anatomy and their crown of bridge.
+So there are people walking around with my initials in their-
 
-[00:26:32] Caller 3 (recording):  
-Yeah.
+[00:26:30] Caller 3 (recording):  
+In their anatomy and their crown and bridge, yeah.
 
 [00:26:32] Art Bell (recording):  
-How many of these things do you?
+How many, uh, how many of these things do you-
 
 [00:26:35] Caller 3 (recording):  
 Oh, I've done thousands.
@@ -1423,7 +1423,13 @@ So let's think about this. If it was a military base and a military experiment, 
 Yeah, I mean that's possible. I mean, we did talk, you know, we talked to the people at Arecibo, and we talked to the people at in the national park, you know, and of course they're very adamant of there not being such a creature there.
 
 [02:08:33] Art Bell:  
-Oh, I'm sure they are. Seth Shostak, who's down at Arecibo frequently, would be the first to tell you what a bunch of bunk.
+Oh, I'm sure they are.
+
+[02:08:35] Peter von Puttkamer:  
+Yes.
+
+[02:08:35] Art Bell:  
+Seth Shostak, who's down at Arecibo frequently, would be the first to tell you what a bunch of bunk.
 
 [02:08:41] Peter von Puttkamer:  
 Yeah.
@@ -1713,10 +1719,10 @@ Well, of course it's for real. Why would I want to lie about something like this
 Because you're satanic.
 
 [02:25:49] Caller 2 (Deborah) (recording):  
-That's right.
+That's right. Hello!
 
-[02:25:50] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people that say, "Well, they're all satanic."
+[02:25:53] Art Bell (recording):  
+The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [02:26:02] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Anyone for a dentist?
@@ -1740,13 +1746,13 @@ Are you serious?
 Yeah, I weave little A's and B's into the anatomy.
 
 [02:26:28] Art Bell (recording):  
-So there are people walking around with my initials in their anatomy and their crown of bridge.
+So there are people walking around with my initials in their-
 
-[02:26:34] Caller 3 (recording):  
-Yeah.
+[02:26:32] Caller 3 (recording):  
+In their anatomy and their crown and bridge, yeah.
 
 [02:26:34] Art Bell (recording):  
-How many of these things do you?
+How many, uh, how many of these things do you-
 
 [02:26:37] Caller 3 (recording):  
 Oh, I've done thousands.
