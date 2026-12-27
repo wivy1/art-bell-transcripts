@@ -109,10 +109,16 @@ Way to go!
 Yeah. So they went down and recovered it. Our website paid for DNA analysis, which is underway right now at one of the world's leading labs. And in three to four weeks, we should get the first set of results, and we will see whether or not this is a canine.
 
 [00:12:49] Art Bell:  
-What do you think we have on our hands here? I mean, it has canine characteristics, but well, it
+What do you think we have on our hands here? I mean-
+
+[00:12:52] Whitley Strieber:  
+Well, I'm-
+
+[00:12:53] Art Bell:  
+It has canine characteristics, but it's-
 
 [00:12:57] Whitley Strieber:  
-Doesn't. It doesn't. There's something about it.
+Well, it doesn't. It doesn't. There's something about it.
 
 [00:12:58] Art Bell:  
 Yeah. Oh, I'll say. Looking at the skull, there certainly is.
@@ -124,7 +130,7 @@ Well, you look at the teeth.
 Yeah, I am.
 
 [00:13:04] Whitley Strieber:  
-What you're looking at is really quite remarkable. The chief biologist at the San Antonio Zoo has seen the skull. The rancher has taken him the skull, and they immediately thought the same thing our biologist did that this is a canine skull of some kind. But these teeth are not only not canine; they're not even mammalian.
+And what you're looking at is really quite remarkable. The chief biologist at the San Antonio Zoo has seen the skull. The rancher has taken him the skull, and they immediately thought the same thing our biologist did that this is a canine skull of some kind. But these teeth are not only not canine; they're not even mammalian.
 
 [00:13:29] Art Bell:  
 I take it, Whitley, that the sample you provided is-I mean, it's deteriorated, obviously, but it's going to be very good, fresh, relatively fresh DNA, right?

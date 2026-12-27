@@ -221,22 +221,28 @@ Yeah
 Had a what the end result was they back then they carried these multi megaton gravity bombs and a couple of them got loose and went down they have what they call permissive action links they're basically a safety device that are built into each weapon at least the United States has and they have to be triggered sequentially in order for the bomb to go off there's usually like a series of say six or seven and on one of the bombs there was only one left all the others had been triggered so we would have had probably you know we would have had millions of tons of explosive power going off there the fallout would have gone all the way to New York City it probably would have killed most of the people in the North Carolina.
 
 [00:33:00] Art Bell:  
-So one more five-volt little signal, and it would have been as you describe,
+So one more five-volt little signal, and it would have been as you describe.
 
 [00:33:07] Steven Starr:  
-Right? And you know, there's other accidents that we don't know
+Right. And you know, there's other accidents that we don't know about, but there's-
 
 [00:33:11] Art Bell:  
-About. Well, before we leave that one, I what I heard was that they retrieved one of those weapons, and one of them they didn't.
+Well, before we leave that one, I- what I heard was that they retrieved one of those weapons-
+
+[00:33:16] Steven Starr:  
+Mm-hmm.
+
+[00:33:17] Art Bell:  
+And one of them they didn't.
 
 [00:33:21] Steven Starr:  
-There actually is one that is in the ocean off the coast, and I don't really find that very reassuring.
+There actually is one that is in the ocean off the coast, and I don't really find that very reassuring, you know.
 
 [00:33:30] Art Bell:  
-You know, if
+No, no.
 
 [00:33:31] Steven Starr:  
-You if you know about World War One, they're still digging up artillery shells that they're corroded on the outside, but they're fine on the inside. So I don't know, you know, but I mean, there are nuclear bombs scattered around the bottom of the ocean. There have been some that have fallen off aircraft carriers off the coast of Japan. That rolled off the deck. You know, it's a hell of a mess, really.
+If you, if you know about World War One, they're still digging up artillery shells that they're corroded on the outside, but they're fine on the inside. So I don't know, you know, but I mean, there are nuclear bombs scattered around the bottom of the ocean. There have been some that have fallen off aircraft carriers off the coast of Japan. That rolled off the deck. You know, it's a hell of a mess, really.
 
 [00:33:56] Art Bell:  
 Yes. All right. So we have hydrogen bombs now, and these are the ones. Well, for example, like the B-83, right? That would be a hydrogen bomb with yields up to what 1.3 million tons.

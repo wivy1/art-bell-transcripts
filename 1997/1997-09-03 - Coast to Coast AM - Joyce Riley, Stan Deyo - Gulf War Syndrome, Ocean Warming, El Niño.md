@@ -1262,19 +1262,31 @@ I was wanting to know if the big one they so call would that mess up the New Mad
 I don't know. It's a- it's a- it actually it's a kind of an interesting question, Stan. Is there a sympathetic reaction if the big one should occur in California, as he suggested, would or could there be a sympathetic reaction on other major fault lines elsewhere?
 
 [02:12:52] Stan Deyo:  
-I most certainly would think so. I would be more prone to say that the reaction would be around the Ring of Fire, which is directly connected by a you know fault line around the Pacific. Just looking at the seismic hazard map here of the United States, I don't see a major connection between any of those fault lines in California over to the New Madrid. However, there, if you look at the map, you'll see a little bit of there's a very weak seismic potential acceleration coming from Arizona, northern Arizona, and a tiny little band across the top of Texas, across Oklahoma, and over into the New Madrid area. But I would say I would be I would thinking more that like Japan or the Aleutians or even over in New Guinea, five or six days after the big one would be affected rather than just the New Madrid. However, something that big could fool us all. It could shake it, and if the New Madrid was ready to go, it might just be the trigger that does it. So I think it rather quickly if it
+I most certainly would think so. I would be more prone to say that the reaction would be around the Ring of Fire, which is directly connected by a you know fault line around the Pacific. Just looking at the seismic hazard map here of the United States, I don't see a major connection between any of those fault lines in California over to the New Madrid. However, there, if you look at the map, you'll see a little bit of there's a very weak seismic potential acceleration coming from Arizona, northern Arizona, and a tiny little band across the top of Texas, across Oklahoma, and over into the New Madrid area. But I would say I would be I would thinking more that like Japan or the Aleutians or even over in New Guinea, five or six days after the big one would be affected rather than just the New Madrid. However, something that big could fool us all. It could shake it, and if the New Madrid was ready to go, it might just be the trigger that does it. So-
+
+[02:13:57] Art Bell:  
+Mm-hmm. Oh-
+
+[02:13:58] Stan Deyo:  
+I'd say it would do it rather quickly if it did.
 
 [02:14:00] Art Bell:  
-Did. One other question, and this may sound weird, but I have sort of noticed over a lot of a long period of time a relationship between the sun's activity and geologic activity. There are also people who believe there is a relationship between a great deal of rain and geologic activity. Any thoughts?
+One other question, and this may sound weird, but I have sort of noticed over a lot of a long period of time a relationship between the sun's activity and geologic activity. There are also people who believe there is a relationship between a great deal of rain and geologic activity. Any thoughts?
 
 [02:14:23] Stan Deyo:  
 They relate rain to geologic activity.
 
 [02:14:26] Art Bell:  
-A great deal of rain, yes. I'm not one of those. I look towards sun activity and relate that, but it may
+A great deal of rain, yes.
+
+[02:14:29] Stan Deyo:  
+Um-
+
+[02:14:30] Art Bell:  
+I'm not one of those. I look towards sun activity and relate that, but I'm just-
 
 [02:14:35] Stan Deyo:  
-Be somehow indirectly related to the sun as well with the rain. I don't know, Art. I suppose it could be that if you have rain and rain clouds, you would have cooling over an area, and depending upon how sudden and violent that cooling was, according to Japanese figures, you might change the weight of the air on one side of the fault or the other and trigger it that way. But I wouldn't think that it would always occur that way.
+It may be somehow indirectly related to the sun as well with the rain. I don't know, Art. I suppose it could be that if you have rain and rain clouds, you would have cooling over an area, and depending upon how sudden and violent that cooling was, according to Japanese figures, you might change the weight of the air on one side of the fault or the other and trigger it that way. But I wouldn't think that it would always occur that way.
 
 [02:15:03] Art Bell:  
 All right, first-time caller line. You're on the air with Stan Deyo in Perth, Australia. Good morning.

@@ -758,13 +758,19 @@ Now, what that implies-
 Isn't it? Now, what that implies is that, in consonance with Brookings, if not you guys, let's take the astronauts out of the equation for a minute, because as I said at the top of the show, there are absolutely physical models in which you could have landed in the middle of this stuff and not seen it. I really firmly believe that. So let's take you out of the equation. If there were people in NASA who knew there were interesting things there, and they were specifically looking for further information, and the landing sites were chosen so they could get it, maybe without your knowledge, from the films, from the seismic data, whatever. The administrator with this language can classify all of that, and Golden to this day, does not have to tell us unless Bill Clinton says, "Dan, we want to finally now go public."
 
 [01:13:09] Edgar Mitchell:  
-In principle, I think you may be right, if that language that you've just read.
+In principle, I think you may be right, if that language that you've just read-
 
 [01:13:15] Richard C. Hoagland:  
-It's
+It's on the web.
 
 [01:13:15] Edgar Mitchell:  
-On the left. Dan, however, in practice, that simply is not the way it happened. That isn't the way sites were selected. That isn't the way missions were chosen. That sort of knowledge that you're talking about might have existed, simply didn't exist. How it have existed in the first place, simply didn't exist. It didn't operate. So what we're getting awfully close to in this discussion is some more of the great conspiracy theories, which we hear a lot of floating around the country at this point, which simply don't hold water. They should be looked at. I don't want to dismiss them totally out of hand. Yes, there are people within government who might hold that point of view, but very frankly, in this particular area, in going to the moon during the Apollo program, during the entire NASA program, that sort of conspiracy and that sort of cover-up simply did not have it. those rules. All right, we didn't. However,
+Still stands. However, in practice, that simply is not the way it happened. That isn't the way sites were selected. That isn't the way missions were chosen. That sort of knowledge that you're talking about might have existed, simply didn't exist. How it have existed in the first place, simply didn't exist. It didn't operate. So what we're getting awfully close to in this discussion is some more of the great conspiracy theories, which we hear a lot of floating around the country at this point, which simply don't hold water. They should be looked at. I don't want to dismiss them totally out of hand. Yes, there are people within government who might hold that point of view, but very frankly, in this particular area, in going to the moon during the Apollo program, during the entire NASA program, that sort of conspiracy and that sort of cover-up simply did not have it. those rules.
+
+[01:14:15] Art Bell:  
+All right, I've got-
+
+[01:14:16] Edgar Mitchell:  
+We didn't, however.
 
 [01:14:16] Art Bell:  
 Gentlemen, I've got to break in. We've got one more hour. If you can both give us one more hour-

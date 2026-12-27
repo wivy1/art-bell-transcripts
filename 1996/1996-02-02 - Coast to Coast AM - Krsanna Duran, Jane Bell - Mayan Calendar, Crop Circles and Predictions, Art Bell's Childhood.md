@@ -2871,14 +2871,17 @@ Where it's very, very cold.
 [02:35:18] Caller 35 (Ken):  
 Oh yeah, definitely. This is the coldest I've ever remember in my 32 years. But anyway, the main question I had to ask was, no matter how many women you ever have, who's your number one gal in your life? Would it be mom?
 
+[02:35:37] Art Bell:  
+Well-
+
 [02:35:37] Jane Bell:  
-That's not a fair question. No,
+That's not a fair question.
 
 [02:35:39] Art Bell:  
-That is not a fair
+No, that is not a fair question.
 
 [02:35:40] Jane Bell:  
-Question. His wife. I haven't even spoken about his wife Mona, but and I met her for the first time when I came out here. She is his partner. She's the power behind the throne. She keeps things going smoothly for him.
+His wife. I haven't even spoken about his wife Mona, but and I met her for the first time when I came out here. She is his partner. She's the power behind the throne. She keeps things going smoothly for him.
 
 [02:35:54] Art Bell:  
 She sure does.

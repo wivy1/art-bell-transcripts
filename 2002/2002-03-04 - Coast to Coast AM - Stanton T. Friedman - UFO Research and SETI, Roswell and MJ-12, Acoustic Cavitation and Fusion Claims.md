@@ -1928,13 +1928,19 @@ Maybe you should have them on, Art, as guests.
 But I haven't seen anything more than paperwork. Have you, Joe?
 
 [02:17:30] Caller 6 (Joe):  
-No, but I'm going to try and get.
+No, but I'm going to try and get-
 
 [02:17:31] Art Bell:  
-That's a big problem. It's hardly even. I appreciate it. It's always good to get video. But I, you know, I just there is an awful
+See, that's a big problem.
+
+[02:17:32] Caller 6 (Joe):  
+The video.
+
+[02:17:33] Art Bell:  
+It's hardly even- I appreciate it. It's always good to get video. But I, you know, I just- There are so many-
 
 [02:17:38] Stanton T. Friedman:  
-Lot of these guys around. Art,
+There's an awful lot of these guys around, Art.
 
 [02:17:40] Art Bell:  
 So many claims of free energy. This free energy that, or we've got this, or we've got that. A million miles per gallon, and it's all fine. And maybe one of them will turn out to be true, but I've yet to see one. That's my problem. I've yet to really see one that works. A lot of paper and words flying around. West of the Rockies, you're on the air with Stanton Friedman. Hello.

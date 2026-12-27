@@ -29,10 +29,10 @@ Really?
 Yeah. It's not going to grow. Comets don't. Comets don't grow, sir. Turn your radio off, please.
 
 [00:22:36] Caller 1:  
-All right, hang
+All right, hang on.
 
 [00:22:37] Art Bell:  
-On. Yeah, everybody's got to do that. When you first get on the air, click the radio off the minute you hear me answer the phone. Let's put his line down. Now, where's he going?
+Yeah, everybody's got to do that. When you first get on the air, click the radio off the minute you hear me answer the phone. Let's put his line down. Now, where's he going?
 
 [00:22:49] Caller 1:  
 No, Art.

@@ -3633,7 +3633,13 @@ Yo, Bob.
 Yes. As you're talking about you know light and the effect of it, you know the photon theory of light is there. You know it's always been a question about that whether or not there's a conflict to the electromagnetic theory and photon theory. But you know, we'll call it Bob's effect. But if you take a microbalance and out to the electronic microbalance and out to the fifth place on empty pans, light will attract the pan, either pan, either up or down. And
 
 [03:04:54] Art Bell:  
-Wish I knew you're talking about there. Well, have no idea.
+Wish I knew you're talking about there.
+
+[03:04:56] Caller 54 (Bob):  
+Well-
+
+[03:04:57] Art Bell:  
+I have no idea.
 
 [03:04:58] Caller 54 (Bob):  
 Okay. Well, anyway, maybe some of your listeners could.
@@ -3648,34 +3654,40 @@ Could get into that. But you know, on this white explosion, you know, had a heat
 Right.
 
 [03:05:09] Caller 54 (Bob):  
-There's a lot of them around in the world. The terrorists have been. You
+There's a lot of them around in the world. The terrorists have been-
 
 [03:05:12] Art Bell:  
-Better believe it.
+You better believe it.
 
 [03:05:13] Caller 54 (Bob):  
-Getting them around, but anyway, a white explosion. If you had an engine instantly disintegrate, what it would do would tear those fuel bladders all to heck, aren't?
+Getting them around, but anyway, a white explosion. If you had an engine instantly disintegrate, what it would do would tear those fuel bladders all to heck, Art, and-
 
 [03:05:22] Art Bell:  
-Right.
+That's right.
 
 [03:05:22] Caller 54 (Bob):  
-You'd get a white explosion. Now think in three D here. Now you get a white explosion when the fuel bladders went, and then you would get. Oh,
+You'd get a white explosion. Now think in three D here. Now you get a white explosion when the fuel bladders went, and then you would get-
 
 [03:05:30] Art Bell:  
-I can
+Oh, I can- No-
 
 [03:05:30] Caller 54 (Bob):  
-Ignited. You'd get a ball of fire.
+They ignited, you'd get a ball of fire.
 
 [03:05:32] Art Bell:  
-That's right. Three D wise, I can easily visualize that.
+That's right.
+
+[03:05:33] Caller 54 (Bob):  
+Now, three D wise-
+
+[03:05:33] Art Bell:  
+No, I can easily visualize that.
 
 [03:05:35] Caller 54 (Bob):  
-Okay, three D wise. Okay, because the plane is traveling at maximum stress on its members because those engines are going full bore as it's gaining altitude. That's
+Okay, three D wise. Okay, because the plane is traveling at maximum stress on its members because those engines are going full bore as it's gaining altitude.
 
 [03:05:45] Art Bell:  
-Right. She's climbing up.
+That's right. She's climbing up.
 
 [03:05:46] Caller 54 (Bob):  
 That's right. But anyway, the fuel explosion just a little bit behind the aircraft, but the aircraft is also getting sprayed with engine veins, and of course, under maximum stress, and your thing starts to break up, and of course the slipstream would continue to tear it to pieces real quick.
