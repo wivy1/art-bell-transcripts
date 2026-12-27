@@ -2081,10 +2081,16 @@ Having a show like this is really splendid because once people discover what cou
 Just wait till we ask tomorrow night how you think the world will end.
 
 [02:41:17] Caller 15:  
-Yeah, one of the concerns that I have is that with poor knowledge of what might happen and happening within our lifetime, we might be facing solutions we have to create now, and that would be alternative community building. I was wondering if that has been one of the factors that you
+Yeah, one of the concerns that I have is that with poor knowledge of what might happen and happening within our lifetime, we might be facing solutions we have to create now, and that would be alternative community building. I was wondering if that has been one of the factors that-
 
 [02:41:34] Art Bell:  
-Mean like sealed? Yeah, you mean like sealed bubble cities?
+You mean like sealed-
+
+[02:41:35] Caller 15:  
+Mr. Felix has addressed.
+
+[02:41:36] Art Bell:  
+Yeah, you mean like sealed bubble cities? That kind of thing?
 
 [02:41:40] Caller 15:  
 Well, we've frequently talked about how it'll affect people personally, but not how we can create communities that can counterpose against an ice age.

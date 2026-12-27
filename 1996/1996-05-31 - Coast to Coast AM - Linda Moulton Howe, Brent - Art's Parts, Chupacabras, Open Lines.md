@@ -1915,10 +1915,16 @@ And I think his wife said that too.
 Yes.
 
 [02:42:54] Caller 27:  
-Well, anyway, did you know that you were going to be a part of
+Well, anyway, did you know that you were going to be a part of that?
 
-[02:42:58] Art Bell:  
-That? I don't know that I am. This whole thing is driving me nuts. Maybe I am. I mean, you know, who knows, sir? Maybe I am. You're absolutely right. Thank you. You're listening to the CBC Radio Network.
+[02:43:01] Art Bell:  
+I don't know that I am.
+
+[02:43:03] Caller 27:  
+Well-
+
+[02:43:03] Art Bell:  
+This whole thing is driving me nuts. Maybe I am. I mean, you know, who knows, sir? Maybe I am. You're absolutely right. Thank you. You're listening to the CBC Radio Network.
 
 [02:43:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

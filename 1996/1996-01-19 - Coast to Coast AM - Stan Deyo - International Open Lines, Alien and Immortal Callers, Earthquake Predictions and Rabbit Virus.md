@@ -980,22 +980,34 @@ Did you hear about that one?
 No, no. But I hear about similar things all the time. Not singular sightings. Way, way to the south of you, past us in Mexico, hundreds of thousands of people are seeing UFOs on a daily basis. And so, you know, there's something going on.
 
 [01:14:29] Caller 8:  
-No, and most definitely. Like I'm out here. Like it's 40 below. I'm here. Like I come out to the cabin on the weekends. I don't have a TV. I just have the Zenith radio. And I bought that just to listen to hockey games. Like I listen to Detroit Red Wings, St. Louis Blues hockey games, or whatever. In my spare time, and yourself, of course. And it's a good radio to have.
+No, and most definitely. Like I'm out here. Like it's 40 below. I'm here. Like I come out to the cabin on the weekends. I don't have a TV. I just have the Zenith radio. And I bought that just to listen to hockey games. Like I listen to Detroit Red Wings, St. Louis Blues hockey games, or whatever.
 
-[01:14:52] Art Bell:  
-Aren't they?
+[01:14:47] Art Bell:  
+Hmm.
+
+[01:14:48] Caller 8:  
+In my spare time, and yourself, of course. And-
+
+[01:14:50] Art Bell:  
+Mm-hmm.
 
 [01:14:52] Caller 8:  
-I hear about this new one you have. I can't see it being better than the Zenith.
+It's a good radio to have.
+
+[01:14:53] Art Bell:  
+Art Bell, hockey.
+
+[01:14:53] Caller 8:  
+Like, I hear about this new one you have. I can't see it being better than the Zenith.
 
 [01:14:56] Art Bell:  
 It is.
 
 [01:14:57] Caller 8:  
-It is,
+It is, eh?
 
 [01:14:58] Art Bell:  
-Eh? Well, sure. There's been a lot of advance since the day of the Zenith, sir.
+Well, sure. There's been a lot of advance since the day of the Zenith, sir.
 
 [01:15:02] Caller 8:  
 Yeah.

@@ -307,19 +307,25 @@ Yeah. I believe that China.
 I mean, do I have to keep saying yeah? So you know, I'm here, right? China. China will.
 
 [00:25:45] Caller 4:  
-I believe that the People's Republic of China will take more. They will bow down to public pressure for more democratic system of government. As you see, you know, I consulted the I Ching, so I kind of cheated there. But anyway, it's my belief as well that I believe that the government of China will bow down to more a democ. I don't say I'm not saying there will be necessarily a democracy as we know it in contemporary days, but I believe that it will start to go more that way as well as.
+I believe that the People's Republic of China will take more. They will bow down to public pressure for more democratic system of government. As you see, you know, I consulted the I Ching, so I kind of cheated there. But anyway, it's my belief as well that I believe that the government of China will bow down to more a democ. I don't say I'm not saying there will be necessarily a democracy as we know it in Canada and the States, but I believe that it will start to go more that way as well as-
 
 [00:26:13] Art Bell:  
-You know what? I think the chances of that are like a snowball in hell, as Doctor Laura would say.
+You know what I think the chances of that are?
 
-[00:26:18] Caller 4:  
+[00:26:16] Caller 4:  
+Like a snowball in hell, as Doctor Laura would say.
+
+[00:26:19] Art Bell:  
 Does she say that?
 
-[00:26:21] Art Bell:  
-She says that. Pretty brassy for Doctor Laura.
+[00:26:20] Caller 4:  
+She says that.
 
-[00:26:23] Caller 4:  
-Yeah, about pretty. Does she get kind of rude sometimes? But I like her. Met her?
+[00:26:22] Art Bell:  
+Pretty brassy for Doctor Laura. Yeah, about-
+
+[00:26:24] Caller 4:  
+She gets pretty- Doesn't she get kind of rude sometimes? But I like her. Met her?
 
 [00:26:28] Art Bell:  
 No, she's as a matter of- Let's see, have I met her? No, I have not ever met her.

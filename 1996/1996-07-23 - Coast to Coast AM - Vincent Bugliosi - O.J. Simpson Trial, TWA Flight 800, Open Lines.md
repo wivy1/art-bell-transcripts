@@ -2304,10 +2304,10 @@ Yes.
 But it's the eyes.
 
 [02:40:08] Art Bell:  
-Oh, it's the eyes. Because
+Oh, it's the eyes. Those-
 
 [02:40:09] Caller 27:  
-it's not like they're plastic. You don't tell the difference.
+Because it's not like they're plastic. You don't tell the difference.
 
 [02:40:11] Art Bell:  
 Dead black eyes. Oh.
@@ -2316,7 +2316,7 @@ Dead black eyes. Oh.
 The first time I looked at it, I just kind of went oh, and I flinched. And I showed it to a friend online at lunch, and she flinched, and we're kind of like, you don't want to look at it, but you do.
 
 [02:40:22] Art Bell:  
-Well, what? Yeah, that's right. So what you do is you print up a copy on a color printer, and you take it and show it to your friends at lunch.
+Well, what- Yeah, that's right. So what you do is you print up a copy on a color printer, and you take it and show it to your friends at lunch.
 
 [02:40:28] Caller 27:  
 Mhm. Mhm. It's just it-it's the strangest thing, and you know that these things are just popping up all over the place.

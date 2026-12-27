@@ -1682,10 +1682,16 @@ Well, you're saying, in other words, that a million people wrote to you.
 Not a million, no. But I have shaved my fingers, the thing, six times now.
 
 [03:07:47] Art Bell:  
-Well, so do you want more mail, or
+Well, so do you want more mail, or do you-
 
 [03:07:49] Red Elk:  
-No, no, no, no, no, no? No, you don't. No, I got a website, and I'm getting it on the website now, and I'm trying to answer the mail on the website.
+No, no, no, no, no, no!
+
+[03:07:51] Art Bell:  
+No, you don't.
+
+[03:07:51] Red Elk:  
+Oh, gosh, heavens no. I got a website, and I'm getting it on the website now, and I'm trying to answer the mail on the website.
 
 [03:07:58] Art Bell:  
 I see.

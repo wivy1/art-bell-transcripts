@@ -3233,19 +3233,37 @@ Yeah. I wanted to talk to you off the air about the thing in Wilmington sometime
 Well, I can't talk to you off the air. Look. Why don't you just tell everybody?
 
 [02:40:49] Caller 37:  
-Well, it's gonna take about 15, 20 minutes. Why about the what do you know about? Sorry, in Wilmington. I understand. In Wilmington.
+Well, it's gonna take about 15, 20 minutes.
+
+[02:40:54] Art Bell:  
+Well, all right.
+
+[02:40:54] Caller 37:  
+About the-
+
+[02:40:55] Art Bell:  
+What do you know about-
+
+[02:40:56] Caller 37:  
+Car in Wilmington.
+
+[02:40:57] Art Bell:  
+I understand.
+
+[02:40:57] Caller 37:  
+In Wilmington.
 
 [02:40:58] Art Bell:  
-What do you are
+What do you kn- Are you now in Wilmington?
 
-[02:40:59] Caller 37:  
-You now in Wilmington? No, I used
+[02:41:00] Caller 37:  
+No, I used to-
 
 [02:41:01] Art Bell:  
-To live there.
+You used to live there. All right.
 
 [02:41:02] Caller 37:  
-All right. And I have a lot of friends and family in the military that know some things that have told me, hinted a few things. You know.
+And I have a lot of friends and family in the military that know some things that have told me, hinted a few things. You know.
 
 [02:41:11] Art Bell:  
 Well, all we know is there was a UFO sighting or several near Wilmington. That I've got reports that a mid-'50s car fell out of the sky in Wilmington. Literally fell out of the sky. Is that what you know to be true?

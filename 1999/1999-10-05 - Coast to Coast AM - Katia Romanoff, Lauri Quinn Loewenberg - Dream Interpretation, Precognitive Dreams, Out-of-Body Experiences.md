@@ -207,10 +207,16 @@ Anything there with
 No.
 
 [00:35:14] Caller 3:  
-Would the movement of it is would be the main thing that suggested that it may be something alien or
+So would the movement of it is- would be the main thing that suggested that it may be something alien or-
 
 [00:35:22] Art Bell:  
-About 30 miles an hour? I would guess completely silent,
+About 30 miles an hour,
+
+[00:35:24] Caller 3:  
+Yeah.
+
+[00:35:24] Art Bell:  
+I would guess. Completely silent.
 
 [00:35:27] Caller 3:  
 Moving like a blimp, except not like a blimp. Very like it was on rails, moving slowly.
