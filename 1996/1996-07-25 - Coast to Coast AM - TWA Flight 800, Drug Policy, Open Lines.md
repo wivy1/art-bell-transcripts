@@ -3159,7 +3159,7 @@ Yes, sir.
 Before I ask you my question, I'd like to tell you that I did get it. Your-
 
 [02:27:53] Art Bell:  
-No, no, no. Don't you give it away until, until the first hour of the Richard Hoagland show. Nobody's allowed to give it away.
+No, no, no. Don't you give it away until the first hour of the Richard Hoagland show. Nobody's allowed to give it away.
 
 [02:28:00] Caller 38 (Morty):  
 Oh, certainly. I understand that, and you also don't want to know how you did it either. But I just want to say that-
