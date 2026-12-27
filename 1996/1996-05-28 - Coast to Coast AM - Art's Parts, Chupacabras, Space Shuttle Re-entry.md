@@ -1673,16 +1673,28 @@ No, it doesn't.
 I mean, what you have with liberalism here? You have these people who call themselves liberal.
 
 [01:37:14] Art Bell:  
-Give me an example. Give me all right. Oh, wait. Give me an example of a liberal you admire.
+Give me an example.
+
+[01:37:14] Caller 28 (David):  
+For example...
+
+[01:37:15] Art Bell:  
+Give me... All right. Oh, wait. Give me an example of a liberal you admire.
 
 [01:37:20] Caller 28 (David):  
-Liberal, I admire.
+Liberal I admire?
 
 [01:37:22] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [01:37:24] Caller 28 (David):  
-Myself, I don't really admire any of the people that call themselves liberal. None of them. People that I that I admire.
+Myself. I don't really admire any of the people that call themselves liberal.
+
+[01:37:30] Art Bell:  
+None of them?
+
+[01:37:30] Caller 28 (David):  
+The people that I, that I'd admire.
 
 [01:37:31] Art Bell:  
 Then why would you want to identify with a word that describes that ideology if you can't name so much as one person you admire who says they're liberal?

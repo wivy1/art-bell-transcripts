@@ -283,8 +283,11 @@ All right.
 [00:26:20] John Kirby:  
 And the first conversation, the first question was, how did you end up at Roswell Army Airfield, and how did you become the public relations officer?
 
-[00:26:30] Walter Haut (recording):  
-All right. Well, take you back a long way. Out of high school, I went to work for our Donley and Sons Company. Stayed with them for a little while, and I worked for Western Electric. And then I went into the military, became an aviation cadet, spent a year playing that game, and got my commission. And after my commission, I also went through navigation school during that period of time. Came around to El Mexico and went to Bombardier school. After that, I was assigned to a crew and we did a lot of different things, getting ready to go overseas. Went overseas as on Saipan for almost a year, flew 35 missions against Japan. I received a Distinguished Flying Cross, four Air Medals, Purple Heart. After that was over, I came back to the states and figured, well, the rest of my life would be spent nice and peacefully. And I wasn't back in the states for About a couple of months, and I went back to Quadra Line. I dropped the blast gauge instruments into the atomic explosion on Able Day. Came back to Roswell, or other, you know. Came back to Roswell. I liked it here. Resigned my regular commission, and have been here ever since. I was an insurance agent, a real estate broker, art dealer, just a little bit of everything. Had a lot of fun doing most of it, and retired a number of years ago, and just do what I want now.
+[00:26:29] Art Bell:  
+All right.
+
+[00:26:32] Walter Haut (recording):  
+Well, take you back a long way. Out of high school, I went to work for our Donley and Sons Company. Stayed with them for a little while, and I worked for Western Electric. And then I went into the military, became an aviation cadet, spent a year playing that game, and got my commission. And after my commission, I also went through navigation school during that period of time. Came around to El Mexico and went to Bombardier school. After that, I was assigned to a crew and we did a lot of different things, getting ready to go overseas. Went overseas as on Saipan for almost a year, flew 35 missions against Japan. I received a Distinguished Flying Cross, four Air Medals, Purple Heart. After that was over, I came back to the states and figured, well, the rest of my life would be spent nice and peacefully. And I wasn't back in the states for About a couple of months, and I went back to Quadra Line. I dropped the blast gauge instruments into the atomic explosion on Able Day. Came back to Roswell, or other, you know. Came back to Roswell. I liked it here. Resigned my regular commission, and have been here ever since. I was an insurance agent, a real estate broker, art dealer, just a little bit of everything. Had a lot of fun doing most of it, and retired a number of years ago, and just do what I want now.
 
 [00:28:27] John Kirby (recording):  
 Now, after you came back to Roswell and worked at the base, what was your role there?
@@ -298,20 +301,20 @@ Now, how did you become a public relations officer? Did you happen to know the b
 [00:28:52] Walter Haut (recording):  
 When we were on Quad Line, I got a call to report to Colonel Blanchard. I went in to see him, and he said, "Art, what do you know about public relations?" I said, "Nothing, sir." He said, "Well, Lord, you're the public relations officer for the air attack unit."
 
-[00:29:08] John Kirby:  
+[00:29:08] John Kirby (recording):  
 Trial by fire.
 
 [00:29:10] Art Bell:  
 Trial by fire.
 
 [00:29:14] John Kirby:  
-Well, Art, that gives an idea of the
+Well, Art, that gives you an idea of the quality of the people
 
 [00:29:15] Art Bell:  
-What we need is a little more audio. Now I had to boost that all the way up. Okay,
+Okay, John, what we need is a little more audio. Now I had to boost that all the way up.
 
 [00:29:21] John Kirby:  
-I'll do that for you.
+Okay, I'll do that for you.
 
 [00:29:22] Art Bell:  
 But if you can give us more audio, it'd be good.
@@ -896,10 +899,13 @@ Now, one thing I asked him, Art, was a final question: How did this affect your 
 Sure.
 
 [01:18:00] John Kirby:  
-I asked him what happened afterward to his dad. Here's what he said: How do you think that affected your dad and affected your dad's career?
+I asked him what happened afterward to his dad. Here's what he said.
+
+[01:18:06] John Kirby (recording):  
+How do you think that affected your dad and affected your dad's career?
 
 [01:18:07] Jesse Marcel Jr. (recording):  
-Well, you know, I don't think it affected him or his career very much. You know, as far as that not being able to tell the difference between a radar balloon and a self flanking sensor, he did have training in radar school, which I'm sure he recognized the different types of radar targets. The Roland target is for sure, which is what the mobile balloon carried. So he did not confuse what he saw with a radar target, and I can tell you right now, what I saw was not a radar target either, because I you know enough about that to tell that. And but as far as causing problems for his career, it did not cause any problems for the career because actually he was promoted a short time after that.
+Well, you know, I don't think it affected him or his career very much. You know, as far as that not being able to tell the difference between a radar balloon and a flying saucer, he did have training in radar school, which I'm sure he recognized the different types of radar targets. The Roland target is for sure, which is what the Mogul balloon carried. So he did not confuse what he saw with a radar target, and I can tell you right now, what I saw was not a radar target either, because I you know enough about that to tell that. And but as far as causing problems for his career, it did not cause any problems for the career because actually he was promoted a short time after that.
 
 [01:18:48] John Kirby (recording):  
 Did he ever give you any more details about the crash or the debris afterwards?

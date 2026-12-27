@@ -1938,17 +1938,23 @@ I'm well aware.
 [03:03:05] Caller 18:  
 He gets out of the truck and he goes towards the back, and he's waiting for him to come behind. Or think maybe the guy might come running up there and say, "You know, thanks, and we need some help." And he was, he said that she was a young-looking girl. So he went to the back of his truck, and he looked and he waited and he waited for him to come, and they never came to the back of his truck. He waited for about five more minutes, and they never showed up. But they were walking the same way as he was, going west towards Hannibal, Missouri.
 
+[03:03:30] Art Bell:  
+And they...
+
+[03:03:31] Caller 18:  
+He gets back... What's that?
+
 [03:03:31] Art Bell:  
-And they what? They do they watch and disappeared.
+And they what? They, do they what? Just disappeared?
 
 [03:03:33] Caller 18:  
-Oh, that's where I'm coming to. He gets back in his truck, he gets on his CB, and he says, "Hey, anybody see that couple walking over there on the side of the road?" And a guy on the CB goes, "I said, yeah, said, yeah, yeah, I see them. They're right over here. Well, where? I don't see them. They were right behind me. I stopped right in front. He says, they're over here. They're walking east. He says, what do you mean they're walking east? I just, they were just right behind me going west. He says, no, they're over here. They're walking east. And he's like, well, now how did they get across the road, across the interstate that fast? And why are they walking back and you know why are they going back east when they were coming west before?
+Oh, that's where I'm coming to. He gets back in his truck, he gets on his CB, and he says, "Hey, anybody see that couple walking over there on the side of the road?" And a guy on the CB comes back, says, "Yeah. Yeah, I see them. They're right over here." Says, "Well, where? I don't see them. They were right behind me. I stopped right in front." He says, "They're over here. They're walking east." He says, "What do you mean they're walking east? I just, they were just right behind me going west." He says, "No, they're over here. They're walking east." And he's like, "Well, now how did they get across the road, across the interstate that fast? And why are they walking back and, you know, why are they going back east when they were coming west before?"
 
 [03:04:09] Art Bell:  
 Right.
 
 [03:04:09] Caller 18:  
-And your car was back there on the westbound side.
+And their car was back there on the westbound side.
 
 [03:04:11] Art Bell:  
 Right.
