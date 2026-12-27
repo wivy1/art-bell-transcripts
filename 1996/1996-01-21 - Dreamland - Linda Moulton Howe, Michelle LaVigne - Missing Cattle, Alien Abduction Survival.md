@@ -688,7 +688,7 @@ Well, actually, I was pre-screened by several people before I even met John.
 I'll bet.
 
 [00:46:17] Michelle LaVigne:  
-I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy?
+I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of 51. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy?
 
 [00:46:56] Art Bell:  
 Sure.

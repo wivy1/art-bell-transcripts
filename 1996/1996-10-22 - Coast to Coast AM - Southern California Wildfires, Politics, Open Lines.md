@@ -3312,7 +3312,7 @@ Sure.
 Footage. I think it's about 1,600 square feet.
 
 [02:16:57] Caller 45:  
-Sixteen hundred, and you got all that, and you got what now? A good thirty. You missed your computer too. You got a clock on your computer, right?
+Sixteen hundred, and you got all that, and you got what now? A good 30. You missed your computer too. You got a clock on your computer, right?
 
 [02:17:06] Art Bell:  
 Sir, I have clocks on everything.

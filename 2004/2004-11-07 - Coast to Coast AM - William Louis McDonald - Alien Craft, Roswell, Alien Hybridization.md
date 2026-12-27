@@ -1354,7 +1354,7 @@ Not exactly. The spacecraft appear to be the most carefully grown woven metal la
 But you did allude to the fact that the biological- yeah, the occupants were in effect the ship, part of the ship, right? So-
 
 [02:01:39] William Louis McDonald:  
-The occupants, whether you've got one or three or five or seven or thirteen or whatever, they function as multiple brain nodes within the vehicle.
+The occupants, whether you've got 1 or 3 or 5 or 7 or 13 or whatever, they function as multiple brain nodes within the vehicle.
 
 [02:01:53] Art Bell:  
 So they're part of it.

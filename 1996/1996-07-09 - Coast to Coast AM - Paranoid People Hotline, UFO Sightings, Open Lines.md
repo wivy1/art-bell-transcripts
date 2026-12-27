@@ -4192,7 +4192,7 @@ So they charged them with having 16 guns.
 16 guns plus, he had two that were whole.
 
 [02:53:42] Art Bell:  
-I find that a little hard. So that'd be a total of eighteen, right?
+I find that a little hard. So that'd be a total of 18, right?
 
 [02:53:45] Caller 54 (Valerie):  
 Yeah, yeah. I didn't believe him at first either until he brought in another friend of his and verified it.

@@ -956,7 +956,7 @@ Me.
 I'm this west from Northern Michigan right now. I just wanted to ask your guest what his ideas, his thoughts are on other dimensions, higher dimensions, and which is something that really cannot be proved, actually. And if he does believe in a god, does he not believe? Does he or does he not believe if it's like a multi-dimensional being, which in itself means that it cannot be proved?
 
 [02:31:53] Art Bell:  
-All right, let's start with the dimensions. Theoretical physics right now thinks there may be eleven. What do you think?
+All right, let's start with the dimensions. Theoretical physics right now thinks there may be 11. What do you think?
 
 [02:32:00] Michael Heiser:  
 I don't see any reason to deny that there would be, you know, more than all these dimensions. I mean, you know, the caller's right. I mean, you don't, you can't, you know, you can't necessarily prove these things. Again, they're postulates, and there are ways you can sort of attack the problem that make it more or less coherent. But I mean, I don't see anything problematic about it. I mean, who, who ultimately knows? You know, yeah. If, if, if there is a God, that God, that deity, could by definition exist outside our time and space and intrude upon our time and space. You know, come and go, all that sort of thing. I don't have any problem with those suggestions by the world of physics, you know, theoretical physics.

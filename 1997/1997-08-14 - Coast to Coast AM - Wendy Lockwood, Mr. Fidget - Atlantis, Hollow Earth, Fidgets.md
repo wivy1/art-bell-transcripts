@@ -3054,13 +3054,13 @@ Yep, yep. She drove, you know, 30 miles to come say hi to the Fidget guy. I was 
 Are you out of fidgets, by the way?
 
 [02:34:22] Mr. Fidget:  
-Yeah, I left the house with twenty and passed them all out. They're gone. I gave like ten away while I was sitting here. And there's a fellow just showed up and he probably like a fidget, but I just don't have any darn fidgets. And I got to tell you, it's embarrassing for me. This happens, you know, just about once a week where somebody will walk up and say, "Hey, fidget guy, hey, fidget guy, show this guy a fidget." And I'll be like, "I'm so sorry."
+Yeah, I left the house with 20 and passed them all out. They're gone. I gave like 10 away while I was sitting here. And there's a fellow just showed up and he probably like a fidget, but I just don't have any darn fidgets. And I got to tell you, it's embarrassing for me. This happens, you know, just about once a week where somebody will walk up and say, "Hey, fidget guy, hey, fidget guy, show this guy a fidget." And I'll be like, "I'm so sorry."
 
 [02:34:43] Caller 19 (Rich):  
 Ah, you're all out of them, then, huh?
 
 [02:34:44] Mr. Fidget:  
-Well, for the moment, I've got about you know thousands of them at home, but I just don't have any with me. I only go out with about twenty each night because they're heavy. You know, they accumulate weight.
+Well, for the moment, I've got about you know thousands of them at home, but I just don't have any with me. I only go out with about 20 each night because they're heavy. You know, they accumulate weight.
 
 [02:34:54] Art Bell:  
 And yeah, I can attest to that. 20 fidgets would be pretty hefty.
