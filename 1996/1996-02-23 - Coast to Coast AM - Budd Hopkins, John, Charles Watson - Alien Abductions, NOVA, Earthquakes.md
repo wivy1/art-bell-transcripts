@@ -1701,16 +1701,28 @@ He has described the manner in which he sees these things to my audience.
 Yeah.
 
 [02:22:46] Art Bell:  
-And it is very personal. You're right. You know, the television screen thing, where the one brighter than the other, or he can see them as if he's backed off from Earth. Right. See geologic events occurring.
+And it is very personal. You're right. You know, the television screen thing, where the one brighter than the other, or he can see them as if he's backed off from Earth.
 
-[02:22:59] Charles Watson:  
-He's become very personal.
+[02:22:57] Charles Watson:  
+Right.
 
-[02:23:00] Art Bell:  
-Yeah, he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
+[02:22:58] Art Bell:  
+See geologic events occurring. He's become very personal.
 
-[02:23:22] Charles Watson:  
-That's right. Geologic or geographic regions. He's done a lot of work on how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was really taking him over. I mean, it was really causing him some physical distress.
+[02:23:02] Charles Watson:  
+Yeah, he's talked about seeing water flowing underground, seeing ground shaking violently, seeing different colors, seeing regions, seeing a newspaper blow by and grabbing it.
+
+[02:23:17] Art Bell:  
+Mm-hmm.
+
+[02:23:18] Charles Watson:  
+Trying to grab it, trying to look for signs of date, time.
+
+[02:23:22] Art Bell:  
+That's right.
+
+[02:23:23] Charles Watson:  
+Geologic or geographic regions. He's done a lot of work on how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was really taking him over. I mean, it was really causing him some physical distress.
 
 [02:23:49] Art Bell:  
 Yes. Oh, yes.
