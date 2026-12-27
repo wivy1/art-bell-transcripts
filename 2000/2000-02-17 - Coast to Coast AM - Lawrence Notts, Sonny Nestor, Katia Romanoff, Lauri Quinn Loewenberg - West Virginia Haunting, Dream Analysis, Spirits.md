@@ -1832,7 +1832,7 @@ Yes, we talked about this the last time we were on, and I really believe there's
 That's what I am a mouthpiece.
 
 [01:51:59] Katia Romanoff:  
-Nightly contact with the other side with art.
+Nightly contact with the other side with Art.
 
 [01:52:05] Art Bell:  
 But but you see, not not really. I mean, well, in other words, I have been because I examine this because I have my own real honest curiosity about it. I've interviewed countless people, all kinds of areas of the paranormal, everything you can imagine in the paranormal world. I've interviewed, I've talked to these people, I've listened to them, I've listened to their stories, and. now it's getting me. I can only presume that my mind has begun to open to these things, and so they are now coming to me, and it's pretty weird.

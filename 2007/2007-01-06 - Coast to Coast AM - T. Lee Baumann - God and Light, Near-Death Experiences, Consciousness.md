@@ -726,7 +726,7 @@ I will do that.
 Been going on for years, so so there's something outside of time with respect to human consciousness itself, which I guess would key into what you're saying with light being outside of the time spectrum.
 
 [01:12:25] T. Lee Baumann:  
-Exactly, and art. There is something I would like to say to you and the listeners out there. I want you to understand. I am not the type of person that feels at this point in my life that I have all the answers. I am still learning, and you know my books do offer an explanation for a higher being in the universe, but I do want everyone to understand I am still learning, and I by no means do have all the answers. I have found some very interesting relationships between physical light and attributes that we have ascribed to God throughout the millennia, and I think there is a significant connection. But I do not have all the answers, so
+Exactly, and Art. There is something I would like to say to you and the listeners out there. I want you to understand. I am not the type of person that feels at this point in my life that I have all the answers. I am still learning, and you know my books do offer an explanation for a higher being in the universe, but I do want everyone to understand I am still learning, and I by no means do have all the answers. I have found some very interesting relationships between physical light and attributes that we have ascribed to God throughout the millennia, and I think there is a significant connection. But I do not have all the answers, so
 
 [01:13:14] Art Bell:  
 None of us do.
