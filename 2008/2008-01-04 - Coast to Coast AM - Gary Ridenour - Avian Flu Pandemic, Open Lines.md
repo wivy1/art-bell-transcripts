@@ -1130,7 +1130,7 @@ During the war.
 Yeah,
 
 [01:35:48] Gary C. Ridenour:  
-You know, and in the meantime, the Germans lost so many people from the flu that they suddenly in 19 late 1918 turned around and looked back to Germany and Wow, we don't have any recruits. We've lost a whole lot of people that make all the weapons and bullets and things for us. They're gone. We got to find a way of, you know, suing for peace because we're out of the war." So they went ahead with the armistice and then the treaty of Versailles.
+You know, and in the meantime, the Germans lost so many people from the flu that they suddenly in 19 late 1918 turned around and looked back to Germany and "Wow, we don't have any recruits. We've lost a whole lot of people that make all the weapons and bullets and things for us. They're gone. We got to find a way of, you know, suing for peace because we're out of the war." So they went ahead with the armistice and then the treaty of Versailles.
 
 [01:36:20] Art Bell:  
 What kind of quarantines do you imagine we would see if we begin to see the real human-to-human transmission? Obviously, the whole world is going to be concerned, and they're going to take pretty draconian steps, I would think, very quickly.

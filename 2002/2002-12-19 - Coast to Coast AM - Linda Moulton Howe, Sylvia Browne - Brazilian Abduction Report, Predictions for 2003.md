@@ -1070,7 +1070,7 @@ Okay.
 Let's talk a little bit about continuing to talk about death. You, what is predetermined death time? I don't know. For example, I'm not sure, Sylvia, that I would want to know when I'm going to die. But it is eminently possible to know exactly when you're going to die, is it not?
 
 [01:31:21] Sylvia Browne:  
-Sure. The amazing thing is we all have five exit points. Now you could say to me, why do we have five? But if I had seven, you'd say why seven?" I said the same thing. We all have five times in which we could go, but usually the final time is that's it. You know, it's like a near-death experience, and you decided not to go. But at the end of it, then you finally do go. I mean, that's
+Sure. The amazing thing is we all have five exit points. Now you could say to me, "why do we have five?" But if I had seven, you'd say, "why seven?" I said the same thing. We all have five times in which we could go, but usually the final time is that's it. You know, it's like a near-death experience, and you decided not to go. But at the end of it, then you finally do go. I mean, that's
 
 [01:31:47] Art Bell:  
 So we don't even get as many as cats.

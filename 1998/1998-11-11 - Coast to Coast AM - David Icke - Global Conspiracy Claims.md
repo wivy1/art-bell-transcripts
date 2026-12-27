@@ -1277,7 +1277,7 @@ Well, or hit on the head.
 Or hit on the head, right!
 
 [01:46:09] Jonathan Reed:  
-But it was alive and that is about the time when other things started happening. Which eventually, I lost control of, of the body."
+But it was alive and that is about the time when other things started happening. Which eventually, I lost control of, of the body.
 
 [01:46:28] Art Bell:  
 Okay, how did the body come up missing, when did you suddenly realize it was missing, what circumstances can you tell us about?

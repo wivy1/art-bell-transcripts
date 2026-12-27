@@ -2188,7 +2188,7 @@ North of Seattle.
 Yes, sir.
 
 [01:53:42] Caller 23:  
-A long time ago, when I was about 11 years old, one of my mom's friends' son was killed on Halloween, and then a couple months go on from that, then all of a sudden my mom gets connected with this one lady that plays with Ouija boards, and she said, oh, could I ask a question?"
+A long time ago, when I was about 11 years old, one of my mom's friends' son was killed on Halloween, and then a couple months go on from that, then all of a sudden my mom gets connected with this one lady that plays with Ouija boards, and she said, "oh, could I ask a question?"
 
 [01:54:02] Art Bell:  
 Huh.

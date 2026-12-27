@@ -2055,7 +2055,7 @@ So my thinking is that we really have no working experience with the side effect
 Well, apparently, apparently we're about to get some.
 
 [02:36:59] Caller 23 (Eric):  
-Yeah, good dose of it. But another comment too. I remember I mentioned you before about the show called Red Lies" about the Russians doing their research on biological warfare weaponry.
+Yeah, good dose of it. But another comment too. I remember I mentioned you before about the show called "Red Lies" about the Russians doing their research on biological warfare weaponry.
 
 [02:37:09] Art Bell:  
 Yes,

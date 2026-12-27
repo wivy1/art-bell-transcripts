@@ -1295,7 +1295,7 @@ Yeah, we had again some very vivid regressions, not of Larry, but of other peopl
 The not-so-amazing Randi.
 
 [01:54:20] Brian L. Weiss:  
-Not so amazing, and so he clearly he hadn't read anything either, hadn't prepared, and I asked Larry King, why did you bring someone out who has no credentials? He just makes smoke for rock bands. That's all I knew about Randi at the time. And he does like that kind of effect, and he's a magician. I said, this is a serious subject we're talking about. Why do you trivialize it by bringing this kind of person out?"
+Not so amazing, and so he clearly he hadn't read anything either, hadn't prepared, and I asked Larry King, why did you bring someone out who has no credentials? He just makes smoke for rock bands. That's all I knew about Randi at the time. And he does like that kind of effect, and he's a magician. I said, "this is a serious subject we're talking about. Why do you trivialize it by bringing this kind of person out?"
 
 [01:54:49] Art Bell:  
 Good.

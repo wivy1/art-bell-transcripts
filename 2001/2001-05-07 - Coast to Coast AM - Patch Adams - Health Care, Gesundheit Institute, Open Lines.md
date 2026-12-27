@@ -3380,7 +3380,7 @@ Right. So, so what happens is I go in, the bird keeps not moving, and I'm saying
 You ask the bird if it was God or Jesus.
 
 [03:24:15] Caller 34:  
-Right. And you know, being half crazed with pain for two years, I walk back in the house, and I got my mother to come out in the front. This and the bird wouldn't leave. She says, "My God, I've never seen a white bird here," and she's lived in California her entire life."
+Right. And you know, being half crazed with pain for two years, I walk back in the house, and I got my mother to come out in the front. This and the bird wouldn't leave. She says, "My God, I've never seen a white bird here," and she's lived in California her entire life.
 
 [03:24:34] Art Bell:  
 Did you throw any? Did you like throw any rocks at it?

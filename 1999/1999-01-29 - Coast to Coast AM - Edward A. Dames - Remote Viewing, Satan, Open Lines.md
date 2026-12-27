@@ -2147,7 +2147,7 @@ Can I say that? All right.
 You may.
 
 [04:04:46] Caller 8:  
-All right. Now I'm throwing down the gauntlet here. I'm gonna leave you guys with maybe a disclaimer. I say it's time that Major Dames and Peter Gersten go head to head with Walter Bowart, the author of Operation Mind Control, and Alex Constantine, the author of Virtual Government, subtitled CIA Mind Control Operations in America," which has some very interesting things to say about both of you, but mostly Major Dames. From pages 68 to 130, I'm saying. Well, all right, the audio,
+All right. Now I'm throwing down the gauntlet here. I'm gonna leave you guys with maybe a disclaimer. I say it's time that Major Dames and Peter Gersten go head to head with Walter Bowart, the author of Operation Mind Control, and Alex Constantine, the author of Virtual Government, subtitled "CIA Mind Control Operations in America," which has some very interesting things to say about both of you, but mostly Major Dames. From pages 68 to 130, I'm saying. Well, all right, the audio,
 
 [04:05:26] Art Bell:  
 Sir, hold it, sir, hold it, sir. I will hang up on you if you don't be silent for a moment. Okay, wait, be silent, or I'll hang up. I'm warning you. Remember when? I'm counting to three. One.

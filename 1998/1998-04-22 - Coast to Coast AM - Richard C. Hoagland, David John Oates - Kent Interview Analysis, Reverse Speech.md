@@ -311,7 +311,7 @@ He said, "Well, they're really after him because he took some pages out of a log
 Oh shoot!
 
 [00:25:21] Richard C. Hoagland:  
-It was a little stronger. And then he said he started telling me he completely changed. He said, You know," he said, "I I've got to tell you know, I work for and he named an agency that he ostensibly worked for, and he said this is part of the disinformation campaign, and it is targeted at Bell, all right."
+It was a little stronger. And then he said he started telling me he completely changed. He said, "You know," he said, "I I've got to tell you know, I work for and he named an agency that he ostensibly worked for, and he said this is part of the disinformation campaign, and it is targeted at Bell, all right."
 
 [00:25:47] Art Bell:  
 Well, that's silly.

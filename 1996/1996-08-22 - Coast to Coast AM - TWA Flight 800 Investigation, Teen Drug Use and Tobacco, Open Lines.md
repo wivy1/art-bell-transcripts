@@ -1843,7 +1843,7 @@ Okay. I work over in Nizhny Novgorod, just east of the Obriv River. It's about h
 I'm not surprised.
 
 [02:21:12] Caller 26 (Bob):  
-And the Russians are still producing nuclear submarines. Last year, the British Navy turned back three of them. They sold two of them to Colonel Gaddafi there in Libya, and one to Hussein. And the UN forced them back in the port. They weren't armed with nuclear weapons, but they were nuclear submarines. And I think that the shootdown was probably the Russian mafia just trying to prove a point that they could do it, because nobody's claiming credit for it. It's kind of like you know we can do this, and everybody says, yeah, right. And they say, well, we'll show you. We'll give you one free, and the next one's going to cost you."
+And the Russians are still producing nuclear submarines. Last year, the British Navy turned back three of them. They sold two of them to Colonel Gaddafi there in Libya, and one to Hussein. And the UN forced them back in the port. They weren't armed with nuclear weapons, but they were nuclear submarines. And I think that the shootdown was probably the Russian mafia just trying to prove a point that they could do it, because nobody's claiming credit for it. It's kind of like you know we can do this, and everybody says, "yeah, right." And they say, "well, we'll show you. We'll give you one free, and the next one's going to cost you."
 
 [02:21:48] Art Bell:  
 But well, anything's possible. The Russian mafia wouldn't have been my first choice. However, it may well be that the Russian mafia could have sold a weapon of this sort to somebody who wanted to do something like that.

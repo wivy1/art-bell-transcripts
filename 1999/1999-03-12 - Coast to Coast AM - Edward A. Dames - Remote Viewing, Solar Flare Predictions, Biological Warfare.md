@@ -1217,7 +1217,7 @@ Oh, I've never. I didn't know. I wondered if you did a program on this or not.
 Yes. Oh yes, three of them.
 
 [01:27:33] Edward A. Dames:  
-Well, I saw a picture on the internet of these things, and I thought, man, you know, if you're going to pull a hoax, at least do a sophisticated job. This is really hokey," and that's what I thought, and I. But I looked at these things. I said, "Wow, wouldn't it be something if a whole new life form had just passed us by, and it looked like this?"
+Well, I saw a picture on the internet of these things, and I thought, "man, you know, if you're going to pull a hoax, at least do a sophisticated job. This is really hokey," and that's what I thought, and I. But I looked at these things. I said, "Wow, wouldn't it be something if a whole new life form had just passed us by, and it looked like this?"
 
 [01:27:56] Art Bell:  
 Right.
