@@ -1708,13 +1708,19 @@ That's right, and Mike is an independent contractor.
 Now they've set up. Goldin and Company have set up the contracts with Malin. So basically, Malin is his own czar.
 
 [02:15:11] Art Bell:  
-Well, then
+Well, then Malin. Make it Malin.
 
 [02:15:11] Richard C. Hoagland:  
-Malin, he's not answerable in terms of his contract to anybody at the agency up to six months or a year.
+He's not answerable in terms of his contract to anybody at the agency up to six months or a year.
 
 [02:15:18] Art Bell:  
-No, but the American people certainly would like to know that he's answerable to good science, wouldn't they? Yeah, of course they would. Okay, well then a good good debate on the science of this. In other words, if Mr. Malin has answers that argue well with what Tom has said, I would like to hear them. If there is another place on Mars that is more interesting for any reason whatsoever to go to scientifically, then I would like to hear what that reason is.
+No, but the American people certainly would like to know that he's answerable to good science, wouldn't they?
+
+[02:15:24] Richard C. Hoagland:  
+Yeah, of course they would.
+
+[02:15:25] Art Bell:  
+Okay, well then a good good debate on the science of this. In other words, if Mr. Malin has answers that argue well with what Tom has said, I would like to hear them. If there is another place on Mars that is more interesting for any reason whatsoever to go to scientifically, then I would like to hear what that reason is.
 
 [02:15:46] Richard C. Hoagland:  
 But you see, this is a false question. It's not about either or. It's not do Cydonia or do nothing. You can do both. We're not being unreasonable. McDaniel, Stan McDaniel, in his list of criteria for prioritizing, you know, Cydonia and the face and the pyramids and all that, has not made unreasonable claims about bumping this up to the most important target. We would just like it to be in like the top five or the top ten. 

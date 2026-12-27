@@ -554,34 +554,67 @@ No, no, it's not him.
 It's not? Who is it?
 
 [01:07:35] Richard C. Hoagland:  
-It is his employer.
+No, it is his employer.
 
 [01:07:37] Art Bell:  
 His employer?
 
 [01:07:38] Richard C. Hoagland:  
-Yeah, his employer in the video company in Beverly Hills. I see. It is not the former member of the cult. He is involved in a legal controversy over who owns the website.
+Yeah, his employer in the video company in Beverly Hills.
 
-[01:07:51] Richard C. Hoagland:  
-Heaven's Gate company. Heaven's not Heaven's Gate. The other one, Higher Source.
+[01:07:42] Art Bell:  
+I see.
+
+[01:07:43] Richard C. Hoagland:  
+It is not the former member of the cult. He is involved in a legal controversy over who owns the website.
+
+[01:07:51] Art Bell:  
+Heaven's Gate?
+
+[01:07:52] Richard C. Hoagland:  
+Company. Heaven's- not Heaven's Gate. The other one, Higher Source.
 
 [01:07:57] Art Bell:  
-Higher Source.
+Higher Source. Okay.
 
 [01:07:59] Richard C. Hoagland:  
 Which was the web development company side of the operation. In fact, this group, which was very nomadic, and in their 20 years, you know, begged for food and begged for clothes and whatever, suddenly became extremely well financed at the end, and when you actually looked at their balance sheet, you know, at the website design.
 
 [01:08:25] Art Bell:  
-Well, they had sold a something they had constructed in Texas or somewhere New Mexico. It was New Mexico.
+Well, they had sold a something they had constructed in Texas or somewhere, New Mexico, I forget.
 
-[01:08:32] Richard C. Hoagland:  
-New Mexico. All right. Well, they suddenly moved to San Diego, to one of the wealthiest communities on Earth.
+[01:08:31] Richard C. Hoagland:  
+It was New Mexico.
+
+[01:08:32] Art Bell:  
+New Mexico.
+
+[01:08:33] Richard C. Hoagland:  
+All right. Well, they suddenly moved to San Diego, to one of the wealthiest communities-
+
+[01:08:38] Art Bell:  
+Yes.
+
+[01:08:38] Richard C. Hoagland:  
+On Earth.
 
 [01:08:39] Art Bell:  
-Right. Right.
+Right.
+
+[01:08:39] Richard C. Hoagland:  
+All right?
+
+[01:08:39] Art Bell:  
+Right.
 
 [01:08:40] Richard C. Hoagland:  
-Right. Where their event, their passing, their whatever, would cause the greatest impact. I mean, if this group of people had done what everyone thinks they did in the middle of nowhere in New Mexico, it would have been a 30-second read on you know on Dan Rather. Think so? There would never have been the kind of press. But the fact that it took place in a plush, posh suburb of San Diego.
+Where their event, their passing, their whatever, would cause the greatest impact. I mean, if this group of people had done what everyone thinks they did in the middle of nowhere in New Mexico, it would have been a 30-second read on you know on Dan Rather.
+
+[01:09:01] Art Bell:  
+Think so?
+
+[01:09:02] Richard C. Hoagland:  
+There would never have been the kind of press. But the fact that it took place in a plush, posh suburb of San Diego.
 
 [01:09:09] Art Bell:  
 Did you know, Richard, that in America, 30,800 people in the last year measured committed suicide?

@@ -2003,13 +2003,19 @@ I'm pretty much called the same thing. It seems like if I want to go with a blac
 Mm-hmm.
 
 [02:14:27] Caller 29:  
-And if I want to go with a white guy, I get criticized by the blacks. Yep. blacks. I'm kind of stuck between two worlds.
+And if I want to go with a white guy, I get criticized by the blacks.
+
+[02:14:31] Art Bell:  
+Yep.
+
+[02:14:32] Caller 29:  
+I'm kind of stuck between two worlds.
 
 [02:14:34] Art Bell:  
 I sympathize with you. However, I guess you've got to take the position that you are autonomous, and they can go straight to hell. You know, as far as I'm concerned, that's the way I feel about those people. They don't like it. They call me a race traitor. They can go straight to hell. I don't care about them.
 
 [02:14:59] Caller 29:  
-Well, maybe we do agree on.
+Well, maybe we do agree on something.
 
 [02:15:00] Art Bell:  
 You know, they're part of the problem, as far as I'm concerned.

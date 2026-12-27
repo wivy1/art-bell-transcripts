@@ -484,7 +484,13 @@ There are about 100 million households in the United States, which means you've 
 Okay.
 
 [00:46:26] Gary North:  
-That's why this is scary. That's the tremendous responsibility here. The average household income is somewhere between $35,000 and $40,000, probably close to $37,000. Okay. That is, if you're going to look at that, over $500 a week. So if the American Red Cross says people should get a few days' income, presumably that's something less than a week. That's let's say five days, four days, something like that.
+That's why this is scary. That's the tremendous responsibility here. The average household income is somewhere between $35,000 and $40,000, probably close to $37,000.
+
+[00:46:40] Art Bell:  
+Okay.
+
+[00:46:42] Gary North:  
+That is, if you're going to look at that, over $500 a week. So if the American Red Cross says people should get a few days' income, presumably that's something less than a week. That's let's say five days, four days, something like that.
 
 [00:47:00] Art Bell:  
 Sure.

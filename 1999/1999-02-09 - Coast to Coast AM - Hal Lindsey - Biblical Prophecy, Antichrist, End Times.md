@@ -3314,13 +3314,22 @@ Right.
 But there is a definite person because he's judged at the end.
 
 [03:15:15] Caller 22 (Dave):  
-Right. Correct. I believe it leads up to that, but there's got to be. You know, I see. You know, Satan is the- you know, the author of lies, the author of confusion.
+Right. Correct. I believe it leads up to that, but there's got to be. You know, I see. You know, Satan is the- you know, the author of lies, the author of confusion, that-
 
 [03:15:25] Hal Lindsey:  
-That. And you're correct. You're correct that there is a spirit of Antichrist that's here.
+And you're correct.
+
+[03:15:26] Caller 22 (Dave):  
+Mm-hmm.
+
+[03:15:27] Hal Lindsey:  
+You're correct that there is, there is a spirit of Antichrist that's here.
 
 [03:15:31] Art Bell:  
 You might just think of it this way: most things of which we conceive have come to pass.
+
+[03:15:36] Caller 22 (Dave):  
+Mm-hmm.
 
 [03:15:36] Hal Lindsey:  
 Right. Exactly.

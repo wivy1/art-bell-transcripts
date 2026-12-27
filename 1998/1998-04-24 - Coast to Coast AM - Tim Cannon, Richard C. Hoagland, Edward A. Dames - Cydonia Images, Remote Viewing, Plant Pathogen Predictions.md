@@ -587,7 +587,13 @@ Yeah, I just read some of it. There's nothing to lose. They have got to eat, and
 So then, if the talks were to begin to break down suddenly, that would be a signal that you could be hours or days from something horrible.
 
 [01:08:00] Edward A. Dames:  
-I think we're already hours and days from something horrible. Really? And I think we're the scenario that we know that the scenario will start as a ground war. How fast it will escalate to the use of a nuclear weapon, I don't know, but that it will be next, and that's what we stand by.
+I think we're already hours and days from something horrible.
+
+[01:08:04] Art Bell:  
+Really?
+
+[01:08:04] Edward A. Dames:  
+And I think we're- The scenario that- We know that the scenario will start as a ground war. How fast it will escalate to the use of a nuclear weapon, I don't know, but that it will be next, and that's what we stand by.
 
 [01:08:18] Art Bell:  
 All right, have you targeted North Korea to know that they possess nuclear devices?

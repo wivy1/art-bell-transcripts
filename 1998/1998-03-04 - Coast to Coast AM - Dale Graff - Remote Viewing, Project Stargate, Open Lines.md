@@ -1205,13 +1205,25 @@ No, absolutely not. And this is where some of the people that are being very ope
 Dale, how were people recruited?
 
 [01:43:11] Dale Graff:  
-How were they recruited? Yes. This varied. Early on, it was somewhat systematic in the sense that a certain army group that passed down some questionnaires and used some kind of test procedure narrowed down possibilities, and these people were then put through tests. So there was a formal approach, a relatively formal approach at that time. And again, I'm talking about the in-house, the Stargate and his earlier counterparts.
+How were they recruited?
+
+[01:43:13] Art Bell:  
+Yes.
+
+[01:43:13] Dale Graff:  
+This varied. Early on, it was somewhat systematic in the sense that a certain army group that passed out some questionnaires and used some kind of test procedure narrowed down possibilities.
+
+[01:43:29] Art Bell:  
+Uh-huh.
+
+[01:43:30] Dale Graff:  
+And these people were then put through tests. So there was a formal approach, a relatively formal approach at that time. And again, I'm talking about the in-house, the Stargate and its earlier counterparts.
 
 [01:43:40] Art Bell:  
-Did you adopt the parapsychological double-blind testing procedures? I presume people went through that.
+Did you adopt the parapsychological double-blind testing procedure? Is that- I presume people went through that.
 
 [01:43:50] Dale Graff:  
-Yeah. Once they were identified, then the test that went through the protocols. Here I use that word. The procedures that were generally in use at that time at the Stanford Research Institute. So put them through the test to make sure that there was nothing that we were misleading or anything like that nature. And those that did well then moved forward.
+Yeah. Once they were identified, then the test that went through were the protocols. Here I use that word. The procedures that were generally in use at that time at the Stanford Research Institute. So put them through the test to make sure that there was nothing that we were misleading or anything like that nature. And those that did well then moved forward.
 
 [01:44:11] Art Bell:  
 I see.
@@ -2663,10 +2675,16 @@ You're talking about synchronicity. You said remote viewing, right? I don't thin
 I see, but with remote viewing itself, there's no direct connection with C.G. Jung.
 
 [03:28:01] Dale Graff:  
-Not as no, not with not that term, and not with Jung. I see. If you want to take this into a more basic psi linkup, yeah, there is a connection. But you know, I'm going back in history here. Remote viewing came much later.
+Not as no, not with not that term, and not with Jung.
+
+[03:28:06] Caller 23 (Brad):  
+I see.
+
+[03:28:06] Dale Graff:  
+If you want to take this into a more basic psi linkup, yeah, there is a connection. But you know, I'm going back in history here. Remote viewing came much later, the term.
 
 [03:28:16] Caller 23 (Brad):  
-The term. I see.
+I see.
 
 [03:28:16] Dale Graff:  
 Yeah, there's a generic connection, but Jung didn't start that one off.

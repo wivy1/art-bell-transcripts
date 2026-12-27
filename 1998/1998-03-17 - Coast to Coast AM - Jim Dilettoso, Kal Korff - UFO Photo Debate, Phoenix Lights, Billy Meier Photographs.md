@@ -1361,25 +1361,37 @@ Of course not.
 Well, who's the confederate then?
 
 [01:48:28] Jim Dilettoso:  
-Ken Dinwiddie was a worker. I am claiming that Ken Dinwiddie was a worker at the facility where Chuck Masters, the founder chairman of the company, and Wayne Hepler, the general assigned and loaned us a quality, fine gentleman, the man you talked to. Yes, and to allow us to for that afternoon.
+Ken Dinwiddie was a worker. I am claiming that Ken Dinwiddie was a worker at the facility where Chuck Masters, the founder chairman of the company, and Wayne Hepler, the general manager, assigned and loaned us a quality, fine gentleman, the man you talked to.
+
+[01:48:54] Kal Korff:  
+Yes, and the man-
+
+[01:48:54] Jim Dilettoso:  
+To allow us to, for that afternoon-
 
 [01:49:00] Kal Korff:  
-Fine, but
+Fine, but the- this, this-
 
 [01:49:01] Jim Dilettoso:  
-This their systems, and you knew, Kal. Jim knew that.
+Use their systems. And you knew, Kal.
+
+[01:49:04] Kal Korff:  
+Jim-
+
+[01:49:05] Jim Dilettoso:  
+You knew that. In fact-
 
 [01:49:05] Kal Korff:  
-Jim, why don't you address what's in the book if you haven't read it again?
+Jim, why don't you address what's in the book if you haven't read it again? Unless you're-
 
 [01:49:09] Jim Dilettoso:  
 No, Kal, I'm talking about our book.
 
 [01:49:12] Kal Korff:  
-Jim, or you need to look at what did what he says.
+Jim, or you need to look at what Dinwiddie says.
 
-[01:49:15] Jim Dilettoso:  
-But it never says nowhere in any of our and I am second tier or third tier in any of our contentions do we claim that De Anza did testing? Only you claim that, and you found one lone confederate who would collaborate with your misuse of the English language.
+[01:49:12] Jim Dilettoso:  
+Our book, which I am not involved in publishing, but it never says nowhere in any of our and I am second tier or third tier in any of our contentions do we claim that De Anza did testing? Only you claim that, and you found one lone confederate who would collaborate with your misuse of the English language.
 
 [01:49:43] Kal Korff:  
 Who's this confederate, Dinwiddie? He's the one that said that you made the stuff up.

@@ -2120,7 +2120,13 @@ Ah, yes, sir. He just said it helped him get away from things. But you know, I h
 I do, sir.
 
 [01:46:47] Caller 17:  
-That's the town I'm from, and you know the talking about the man in black crawling around on the bridge. Oh yeah, yep. The Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a fidget, and yeah, I saw it.
+That's the town I'm from, and you know the talking about the man in black crawling around on the bridge.
+
+[01:46:55] Art Bell:  
+Oh yeah, yep, yep.
+
+[01:46:55] Caller 17:  
+And the Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a fidget, and yeah, I saw it.
 
 [01:47:12] Art Bell:  
 You're kind of giving me the heebie-jeebies because frankly I didn't believe him.
@@ -2147,13 +2153,19 @@ All right, do me a big favor, will you?
 Yes.
 
 [01:47:58] Art Bell:  
-You know, they have these truckers networks around, and I'm trying to explain to people that we have more truckers listening to us by a long shot than any of these truckers networks? Uh huh. So, first of all, do you believe that's generally true?
+You know, they have these truckers networks around, and I'm trying to explain to people that we have more truckers listening to us by a long shot than any of these truckers networks?
+
+[01:48:08] Caller 17:  
+Uh-huh.
+
+[01:48:09] Art Bell:  
+So, first of all, do you believe that's generally true?
 
 [01:48:13] Caller 17:  
-What? The about the fidget? No,
+What? The- about the fidget? Or the truckers?
 
 [01:48:15] Art Bell:  
-No, no, no. The truckers.
+No, no, no, no. The truckers.
 
 [01:48:17] Caller 17:  
 Yes. Yeah, I do.
@@ -2168,7 +2180,7 @@ Yes, I do.
 So it's like when you talk to other people on CB and stuff.
 
 [01:48:23] Caller 17:  
-Huh.
+Uh-huh.
 
 [01:48:23] Art Bell:  
 They're not. They're not listening to the truckers' networks.
@@ -2312,7 +2324,13 @@ And so, I mean, what did I have to lose? I've always wanted to know. I mean, I r
 All right. What is a general description, job description of what you do?
 
 [01:53:59] Caller 19:  
-Well, you know, I listened to some of the other people you had had on about the hierarchy and this and that, and we are basically out there.
+Well, you know, I listened to some of the other people you had had on about the hierarchy and-
+
+[01:54:06] Art Bell:  
+Yes.
+
+[01:54:06] Caller 19:  
+This and that, and we are basically out there.
 
 [01:54:12] Art Bell:  
 Yes.

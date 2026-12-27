@@ -338,7 +338,19 @@ Oh yeah, well, I think there probably is a need for certain technological aspect
 All right, we'll try this one. I would charge, for example, that such a revelation, when understood, would inevitably result in a very deep erosion, fairly quick erosion of nationalism.
 
 [00:47:59] Steven M. Greer:  
-Well, it may change nationalism. I don't believe that it will necessarily change a certain sane degree of patriotic qualities. I mean, you know, my family in North Carolina fought in the American Revolution; were one of the original founders of the United States, and I consider myself a very patriotic and proud American. My uncle designed the lunar module that landed on the moon. You know, I feel very strongly about this country, but I also love the Earth, the whole world, and I regard the world as our first homeland. And I think another perspective will be added to this, and that is that we'll begin to view ourselves as sentient life forms, and that we are one of many intelligent life forms in the universe. And I don't believe that that has to detract from the sense that we can be proud of being Americans any more than being an American means that I don't enjoy living in the Blue Ridge Mountains of North Carolina. You see what I'm saying? Of course. It's not a zero sum game. Now, will it ameliorate or at least temperize some of the extremes of nationalism that have been very destructive in the 20th century? Yes. Yes, I think it will. But I see again, I think that's a positive thing and not a negative.
+Well, it may change nationalism. I don't believe that it will necessarily change a certain sane degree of patriotic qualities. I mean, you know, my family in North Carolina fought in the American Revolution; were one of the original founders of the United States, and I consider myself a very patriotic and proud American. My uncle designed the lunar module that landed on the moon. You know, I feel very strongly about this country, but I also love the Earth, the whole world, and I regard the world as our first homeland. And I think another perspective will be added to this, and that is that we'll begin to view ourselves as sentient life forms, and that we are one of many intelligent life forms in the universe. And I don't believe that that has to detract from the sense that we can be proud of being Americans any more than being an American means that I don't enjoy living in the Blue Ridge Mountains of North Carolina. You see what I'm saying?
+
+[00:48:57] Art Bell:  
+Of course.
+
+[00:48:57] Steven M. Greer:  
+So it's not a zero sum game. Now, will it ameliorate or at least temperize some of the extremes of nationalism that have been very destructive in the 20th century?
+
+[00:49:08] Art Bell:  
+Yes.
+
+[00:49:08] Steven M. Greer:  
+Yes, I think it will. But I see again, I think that's a positive thing and not a negative.
 
 [00:49:12] Art Bell:  
 All right. Fair enough. Let us discuss the nature of, if you wouldn't mind, what we know about, excuse the quotes, them. End quote. In other words, the nature of who they are and what they want, and what the interaction will be will dictate, of course, Where we go with dealing with them. So, who are they?
