@@ -166,7 +166,7 @@ Yes, sir.
 Hey, I'm gonna be moving to Colorado Springs. I was wondering what radio station I can hear you on out there.
 
 [00:31:24] Art Bell:  
-Well, I can tell you in a moment. All right. Let me see. Colorado, Colorado Springs. How about KVOR, thirteen hundred on the AM dial in Colorado Springs?
+Well, I can tell you in a moment. All right. Let me see. Colorado, Colorado Springs. How about KVOR, 1300 on the AM dial in Colorado Springs?
 
 [00:31:38] Caller 2 (Russ):  
 Sounds good.

@@ -1585,7 +1585,7 @@ Have you ever spoken with a James Lloyd? He's had a prayer vigil over the air ab
 No, I'm sorry. Run that one by me again. He has had a prayer vigil about speaking with me?
 
 [02:13:58] Caller 6 (Clyde):  
-Yes, as amazing as may seem, again another shortwave broadcast. I don't know, hundred thousand watts or so around the world.
+Yes, as amazing as may seem, again another shortwave broadcast. I don't know, 100,000 watts or so around the world.
 
 [02:14:08] Art Bell:  
 That's a new one on me. He should he should I guess pray and also act on his own and pick up the phone and call me. That's great, Eric. All right, thank you very much for the call. West of the Rockies, you're on the air with Major Ed Dames. Hello.

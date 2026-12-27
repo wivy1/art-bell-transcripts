@@ -1262,7 +1262,7 @@ Right.
 Why?
 
 [01:50:35] David B. Sereda:  
-I believe for two reasons. One, they are looking at information in light waves that are too low in frequency. Longer or lower frequency waves, as they travel through space, they collide and share information with other long-standing waves, and they get distorted. And we only have the ability right now, as you know, in radio, to look at information inside of light waves, which is what radio is, in the you know gigahertz or billion hertz range. We haven't even hit a trillion hertz, and we certainly haven't hit a quadrillion hertz.
+I believe for two reasons. One, they are looking at information in light waves that are too low in frequency. Longer or lower frequency waves, as they travel through space, they collide and share information with other long-standing waves, and they get distorted. And we only have the ability right now, as you know, in radio, to look at information inside of light waves, which is what radio is, in the you know gigahertz or billion hertz range. We haven't even hit 1 trillion hertz, and we certainly haven't hit 1 quadrillion hertz.
 
 [01:51:10] Art Bell:  
 So you think we're just not looking high enough?

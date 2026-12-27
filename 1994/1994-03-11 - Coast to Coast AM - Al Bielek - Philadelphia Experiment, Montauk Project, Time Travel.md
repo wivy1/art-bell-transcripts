@@ -1415,7 +1415,7 @@ Oh, very good.
 Oh
 
 [01:47:25] Al Bielek:  
-Yes, that's a good tube at that time. Any case, the banks started wavering. Then we started to get electrical arcing internally in the control room. Now there was no high voltage equipment in the control room, and yet we were having the equivalent of a hundred thousand volt plus arcovers. And it got worse.
+Yes, that's a good tube at that time. Any case, the banks started wavering. Then we started to get electrical arcing internally in the control room. Now there was no high voltage equipment in the control room, and yet we were having the equivalent of 100,000 volt plus arcovers. And it got worse.
 
 So we couldn't raise no one on the radio. Seemed to be working, but there was no response. We then had a transmitter linked directly to the transmitter, as well as a receiver in the control room.
 

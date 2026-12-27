@@ -1390,7 +1390,7 @@ Yeah, I can't believe the progress you've made. And then-
 Yeah.
 
 [00:49:49] Art Bell:  
-And then to the main unit, you're going to be applying three million volts.
+And then to the main unit, you're going to be applying 3 million volts.
 
 [00:49:54] Mike Marcum:  
 Yeah.

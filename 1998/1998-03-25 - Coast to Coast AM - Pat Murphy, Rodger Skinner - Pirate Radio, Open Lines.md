@@ -89,7 +89,7 @@ Thank you so much. Can I ask you one more question, please?
 Sure, sure.
 
 [00:05:24] Caller 1 (Dave):  
-You remember old Wolfman Jack that used to broadcast out the old Rio at hundred thousand watts?
+You remember old Wolfman Jack that used to broadcast out the old Rio at 100,000 watts?
 
 [00:05:28] Art Bell:  
 Look, I did a show with Wolfman.

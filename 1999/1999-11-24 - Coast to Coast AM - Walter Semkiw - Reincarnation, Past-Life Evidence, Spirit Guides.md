@@ -1614,7 +1614,7 @@ Yeah. My name is Daryl.
 Hi, Daryl. Where are you?
 
 [02:18:26] Caller 7 (Daryl):  
-I am in Memphis, listening on six hundred AM in Memphis, Tennessee.
+I am in Memphis, listening on 600 AM in Memphis, Tennessee.
 
 [02:18:31] Art Bell:  
 All right. Fire away.

@@ -1551,7 +1551,7 @@ That's based on the five frames of video that you see in still, repeated all ove
 Yes.
 
 [02:51:32] Ben Chertoff:  
-I'll tell you what you have in there. Of course, the nature of security cameras like that to save data and to save space on whatever recording device you're using, it's not a full motion video, so you've got, you know, I don't know how many frames per second that was, but it's you know less than fewer than thirty frames a second, probably closer to ten or maybe even fewer than that. So you have this one shot of a blurred completely because of course it's not a fast shutter, so you've got this blur on the screen. You barely see what it is, whether it's a plane, whether it's a 757, whether it's an F-16. I think there is by far enough empirical evidence to say that that is, in fact, a 767.
+I'll tell you what you have in there. Of course, the nature of security cameras like that to save data and to save space on whatever recording device you're using, it's not a full motion video, so you've got, you know, I don't know how many frames per second that was, but it's you know less than fewer than 30 frames a second, probably closer to ten or maybe even fewer than that. So you have this one shot of a blurred completely because of course it's not a fast shutter, so you've got this blur on the screen. You barely see what it is, whether it's a plane, whether it's a 757, whether it's an F-16. I think there is by far enough empirical evidence to say that that is, in fact, a 767.
 
 [02:52:19] Art Bell:  
 Well, besides, it wasn't F-16 parts in pieces or a missile from an F-16
