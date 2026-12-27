@@ -490,7 +490,7 @@ And they were able to via the internet link them together, take the data back to
 Right.
 
 [01:05:04] Richard C. Hoagland:  
-And they came up with about one in a hundred chance for that experiment that the effect they were seeing was pure chance,
+And they came up with about 1 in 100 chance for that experiment that the effect they were seeing was pure chance,
 
 [01:05:14] Art Bell:  
 Purely random, or associated with the Diana thing.

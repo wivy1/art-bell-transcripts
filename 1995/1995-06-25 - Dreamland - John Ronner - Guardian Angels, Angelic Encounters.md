@@ -375,7 +375,7 @@ So you've examined lots and lots and lots of cases of apparent intervention by a
 Back now to John Ronner. Subject: Angels. John, what would you say is the best case?
 
 [00:40:37] John Ronner:  
-Well, I tried to list a few candidates here. I took this particular story for the new book. In fact, I titled the book "The Angels of Cokeville" after this. Cokeville is a small town in Wyoming, a ranching community. Back in 1986, a psychotic genius by the name of David Gary Young, he had an IQ of about 180. To give you an idea of what we're talking about here in terms of intellect, an IQ of 130 is one in a hundred, and IQ of 140 is one in a thousand. And Young had an IQ of 180, but unfortunately, he was a warped genius. He built a bomb that took up an entire shopping cart, rolled it into an elementary school in Cokeville, and took the entire school hostage, about 150 kids plus about 10 or 15 adults.
+Well, I tried to list a few candidates here. I took this particular story for the new book. In fact, I titled the book "The Angels of Cokeville" after this. Cokeville is a small town in Wyoming, a ranching community. Back in 1986, a psychotic genius by the name of David Gary Young, he had an IQ of about 180. To give you an idea of what we're talking about here in terms of intellect, an IQ of 130 is 1 in 100, and IQ of 140 is 1 in 1,000. And Young had an IQ of 180, but unfortunately, he was a warped genius. He built a bomb that took up an entire shopping cart, rolled it into an elementary school in Cokeville, and took the entire school hostage, about 150 kids plus about 10 or 15 adults.
 
 [00:41:21] Art Bell:  
 My goodness!

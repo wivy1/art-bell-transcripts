@@ -206,7 +206,7 @@ A week ago.
 Okay.
 
 [00:22:22] Karl Grossman:  
-Right. At $1.3 billion, and again, it makes the chances of a Titan IV. I mean, you're talking about real odds, not what the numbers NASA wants to make up at one in twelve. And shows the folks who are upset about, including myself, concerned about the Cassini launch being dangerous were quite right. Anyway-
+Right. At $1.3 billion, and again, it makes the chances of a Titan IV. I mean, you're talking about real odds, not what the numbers NASA wants to make up at 1 in 12. And shows the folks who are upset about, including myself, concerned about the Cassini launch being dangerous were quite right. Anyway-
 
 [00:22:43] Art Bell:  
 Well, it sure as hell did blow up. We all know it was very expensive. Some serious kind of defense satellite. As a matter of fact, I think the Secretary of Defense came out and made a statement that, as a result of the loss of the satellite, the explosion of the Titan, that U.S. national security would not be compromised. Whatever in the world he said that, I don't know. It makes one wonder why you've got to launch something so expensive if it isn't going to make any difference to our national security if it isn't there. However, having said that, let's have you read, if you wouldn't mind, the text of this answering machine message.

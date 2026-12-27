@@ -719,13 +719,13 @@ Oh, okay. You just mentioned jobs outsourcing, companies outsourcing jobs again.
 Well, again, I think you have to look at the big picture. And if you go back since 1986, we've lost 15 million manufacturing jobs in the U.S. We've lost 2.7 million manufacturing jobs just in the last 3 years, and that's against the backdrop of interest rates being the lowest in 45 years. So companies are continuing to move offshore. When I was young, 25% of the workforce worked in manufacturing. Now we have approximately 10% of the workforce working in manufacturing. So we have literally dismantled our manufacturing base in this country.
 
 [01:01:43] Art Bell:  
-There's something to think about. Did you say now we have one in ten working in manufacturing?
+There's something to think about. Did you say now we have 1 in 10 working in manufacturing?
 
 [01:01:50] Joseph Meyer:  
 No, we have about 10% of the workforce currently employed in manufacturing.
 
 [01:01:56] Art Bell:  
-Well, that'd be one in ten of workers.
+Well, that'd be 1 in 10 of workers.
 
 [01:01:58] Joseph Meyer:  
 Yes, and in the 1950s and early 1960s, we had 25% of the workforce employed in manufacturing.

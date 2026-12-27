@@ -1154,7 +1154,7 @@ With a radio signal, as you know from the fact that you can broadcast so effecti
 Right.
 
 [01:45:08] Lawrence M. Krauss:  
-You know, which is less than the chance of one in a hundred million of detecting life on Earth when you know what to look at. And we don't even know where to look or what to listen for. So it's a huge long shot to even communicate, much less travel to the Earth.
+You know, which is less than the chance of 1 in 100 million of detecting life on Earth when you know what to look at. And we don't even know where to look or what to listen for. So it's a huge long shot to even communicate, much less travel to the Earth.
 
 [01:45:23] Art Bell:  
 Well, as you know, the SETI group was looking very near mostly the hydrogen frequency. Now SETI has begun to move toward optical SETI.
@@ -1376,7 +1376,7 @@ Well, the nice thing about it is it doesn't—well, it takes patience, but it do
 Yeah, I know, but by the time you're the size for Frank's telescope, you don't have 10 years.
 
 [02:08:14] Lawrence M. Krauss:  
-Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of one in a million of getting hit. And so, you know -
+Well, you actually for most of these objects you probably do. If you if but what you only have 10 years if you get all of them that's the point. For any given object, it's unlikely it will hit us within 10 years. But if you want to be certain that you're safe and that you're not missing anything, you have to scan the whole sky, and that's what an amateur can't do, because you have to have a network that constantly scans the whole sky, and therefore you have to have a coordinated network of lots of amateurs, if you wish, or a bunch of professionals. And so people have said we should have a coordinated deep space network, and it's not that expensive, and I and it's happening, and I think it's obviously useful that it happened. But the good news is the likelihood is extremely extremely small because the average impact time is 100 million years, and that means in any given century you've got a chance of 1 in 1 million of getting hit. And so, you know -
 
 [02:09:12] Art Bell:  
 That's pretty - well, those are good odds for us, but cosmically they're pretty bad odds.

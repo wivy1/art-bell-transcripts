@@ -1301,7 +1301,7 @@ Right. So we're kept blind to that.
 Sure.
 
 [01:38:55] Gary E. Schwartz:  
-But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be one in five or 20%.
+But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be 1 in 5 or 20%.
 
 [01:39:11] Art Bell:  
 Sure.

@@ -1108,7 +1108,7 @@ Yes. Sheep brains. In fact, there's a disease similar to this encephalopathy in 
 Yes.
 
 [01:53:34] Philip M. Tierno:  
-Gets its name because when sheep come down with this mad sheep disease, if you want to use the term loosely, they tend to get very itchy and they rub their back on trees and they scrape their back, and so that's why they coined the term "scrapie" for that. It's a very interesting disease. We used to refer to it, and it can occur one in a million cases as CJD disease. You might have heard that disease, Creutzfeldt-Jakob disease.
+Gets its name because when sheep come down with this mad sheep disease, if you want to use the term loosely, they tend to get very itchy and they rub their back on trees and they scrape their back, and so that's why they coined the term "scrapie" for that. It's a very interesting disease. We used to refer to it, and it can occur 1 in 1 million cases as CJD disease. You might have heard that disease, Creutzfeldt-Jakob disease.
 
 [01:54:11] Art Bell:  
 I have, yes.
@@ -1312,7 +1312,7 @@ Correct. And we select for strains, of course, that would be resistant if a pati
 Well, I hope we're really smarter. But I mean, suppose one of them actually evolves sufficiently to tackle this multi-headed approach. I mean, what are you going to end up with then?
 
 [02:20:05] Philip M. Tierno:  
-Well, no, it's unlikely because, let's say by mutation, you have a one in a million cell divisions of bacteria that would give rise to a mutant that would be resistant. If you have two methods of injuring a cell, that would be double the mutation rate: one times ten to the twelfth. That's one with twelve zeros after it. Number of cell divisions that would have to occur before you develop resistance to both drugs. With three, it's one times ten to the eighteenth. With four, it's one times ten to the twenty-fourth, and on and on.
+Well, no, it's unlikely because, let's say by mutation, you have a 1 in 1 million cell divisions of bacteria that would give rise to a mutant that would be resistant. If you have two methods of injuring a cell, that would be double the mutation rate: one times ten to the twelfth. That's one with twelve zeros after it. Number of cell divisions that would have to occur before you develop resistance to both drugs. With three, it's one times ten to the eighteenth. With four, it's one times ten to the twenty-fourth, and on and on.
 
 [02:20:41] Art Bell:  
 But every now and then, someone hits the $100 million lottery.

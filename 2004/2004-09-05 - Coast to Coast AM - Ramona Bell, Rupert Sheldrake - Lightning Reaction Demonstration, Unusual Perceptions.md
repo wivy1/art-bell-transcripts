@@ -874,7 +874,7 @@ Yeah. Well, I've got a very simple experiment to test for that. Again, I describ
 Or you think of somebody and they email you. Same thing, I guess.
 
 [01:40:35] Rupert Sheldrake:  
-That's the same thing. I've just written a paper on that based on hundreds of tests. How the tests work, in brief, is that we have four potential telephoners or emailers. So if you were the subject, you'd name four people it might happen with. You'd sit at home with a landline telephone, no caller ID system. You'd be videotaped continuously. I'd pick one of the four callers at random by throwing a die or from a random number generator. Tell them to call you. You the phone would ring. You'd know the phone was ringing from one of these four people, and before you pick it up, you have to guess which one it is. So you're right or you're wrong, and if you're if you were just guessing, pure chance, you'd have a one in four or 25% success rate.
+That's the same thing. I've just written a paper on that based on hundreds of tests. How the tests work, in brief, is that we have four potential telephoners or emailers. So if you were the subject, you'd name four people it might happen with. You'd sit at home with a landline telephone, no caller ID system. You'd be videotaped continuously. I'd pick one of the four callers at random by throwing a die or from a random number generator. Tell them to call you. You the phone would ring. You'd know the phone was ringing from one of these four people, and before you pick it up, you have to guess which one it is. So you're right or you're wrong, and if you're if you were just guessing, pure chance, you'd have a 1 in 4 or 25% success rate.
 
 [01:41:23] Art Bell:  
 However,

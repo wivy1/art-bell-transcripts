@@ -497,7 +497,7 @@ Yeah, an adult physician I think would have to answer that question better than 
 What would be a child's chance?
 
 [00:39:44] Melvin Morse:  
-A child's chance would be, you know, in the sort of one in a hundred or one in ten range. You know, when we looked at cardiac arrests, even in a hospital setting, by and large, most of them did not have a good outcome.
+A child's chance would be, you know, in the sort of 1 in 100 or 1 in 10 range. You know, when we looked at cardiac arrests, even in a hospital setting, by and large, most of them did not have a good outcome.
 
 [00:39:57] Art Bell:  
 So then the movie Flatliners was just full of it.

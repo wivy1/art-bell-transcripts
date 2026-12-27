@@ -617,13 +617,13 @@ No, I didn't.
 Yeah. Look, don't believe me. Go check out the Library of Congress. It's all in the records. In the congressional testimonies of Challenger, it's all right there. Wonder why y'all didn't hear about this.
 
 [00:50:47] Art Bell:  
-Well, I know that before the Challenger disaster, they were saying the odds of a Challenger disaster of it blowing up was about one in a hundred thousand.
+Well, I know that before the Challenger disaster, they were saying the odds of a Challenger disaster of it blowing up was about 1 in 100,000.
 
 [00:50:57] David Adair:  
 Who said that? Probably NASA.
 
 [00:50:59] Art Bell:  
-Then of course it had to be revised to one in twenty-five.
+Then of course it had to be revised to 1 in 25.
 
 [00:51:06] David Adair:  
 And it's not funny. I lost two friends on that thing I've known since I was 17 years old. Also, I'm the national spokesperson for the Ron McNair Challenger Foundation in Atlanta, Georgia.
