@@ -874,7 +874,7 @@ Yeah. Oh, yeah. That's history.
 Well, anyway, love your program. It's a blast. Keeps me up all night, but it's great.
 
 [01:06:49] Art Bell:  
-Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 38.90. Let's make it 38.90 this time, shall we? 3.890 in the 75-meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First-time caller line. You're on the air. Hi.
+Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 3890. Let's make it 3890 this time, shall we? 3.890 in the 75-meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First-time caller line. You're on the air. Hi.
 
 [01:07:34] Caller 19 (Guy):  
 Art. How are you?
@@ -2410,10 +2410,10 @@ Oh man! All right. Well, thank you for the call. Imagine that crushing! There's 
 Yeah, finally got through. Wow. Let me turn on my stereo real quick.
 
 [02:32:38] Art Bell:  
-Oh, by all means, do that. And tell us also where you are. All
+Oh, by all means, do that. And tell us also where you are.
 
 [02:32:45] Caller 47:  
-right.
+All right.
 
 [02:32:45] Art Bell:  
 Where are you, sir?
@@ -2677,22 +2677,22 @@ Listen, Art, I need to tell you something. I have been watching late-night TV fo
 Oh, that's right.
 
 [02:43:23] Caller 49:  
-We're
+And I-
 
 [02:43:23] Art Bell:  
-On in Sedona, aren't we?
+We're on in Sedona, aren't we?
 
 [02:43:24] Caller 49:  
-Oh yes, and I have found something ten times better than anything they can put on the tube, but that's your program. You are just fantastic.
+Oh yes, and I have found something ten times better than anything they can put on the tube, and that's your program. You are just fantastic.
 
 [02:43:31] Art Bell:  
-Thank you. I appreciate. All
+Thank you. I appreciate the-
 
 [02:43:32] Caller 49:  
-Right, all right. You keep It up.
+All right, Art. You keep it up.
 
 [02:43:33] Art Bell:  
-Take care of the other. We're on in Sedona, Sedona, Arizona, home of the Hummers. It's where people go. It's a very mystical place. Sedona. I was. I've been meaning to solicit calls from Sedona, and I'm glad he made it through and reminded me that we're on in Sedona. We're going on in a bunch of new stations. I've got a bunch of new affiliates to be announcing next week. You know, I try again. I try not to think a lot about that because when I think about new radio stations, it makes me nervous. You know, it's better not to think about a lot of people out there. It makes you nervous, or it does me anyway. West of the Rockies, you're on the air. Hello. Hello, hello.
+Take care. The- we're on in Sedona! Sedona, Arizona, home of the Hummers. It's where people go. It's a very mystical place. Sedona. I was. I've been meaning to solicit calls from Sedona, and I'm glad he made it through and reminded me that we're on in Sedona. We're going on in a bunch of new stations. I've got a bunch of new affiliates to be announcing next week. You know, I try again. I try not to think a lot about that because when I think about new radio stations, it makes me nervous. You know, it's better not to think about a lot of people out there. It makes you nervous, or it does me anyway. West of the Rockies, you're on the air. Hello. Hello, hello.
 
 [02:44:15] Caller 50:  
 Hello. Okay, I forgot about that momentary delay. Well, I suppose I'm abled somewhat by the lack of sleep.
@@ -3159,7 +3159,7 @@ Figures.
 I wondered if he saw any relationship between it.
 
 [03:03:34] Art Bell:  
-I don't know. Ask him that question in a fax. Yeah, that's his number. One, uh, area code 201, 271-1703. Boy, that better be right. Listen, when I get off the air here, I'm going to go check. I'm not going to guarantee I'll get on short wave, but I'm going to go check 3890 three point eight nine zero. If 3890, if 75 meters sounds like it's alive, and conditions are half decent. I'm going to get on 38.90 now. If conditions sound lousy, I won't. So we'll see. If conditions sound lousy, I'll put it off. I'll do it tomorrow morning. Tomorrow morning really would be a better morning to do it, wouldn't it? Well, I'll check it. But if it sounds lousy, it'll be tomorrow morning. Saturday morning's a better time to do something like that. East of the Rockies, you're on the air. Hi.
+I don't know. Ask him that question in a fax. Yeah, that's his number. One, uh, area code 201, 271-1703. Boy, that better be right. Listen, when I get off the air here, I'm going to go check. I'm not going to guarantee I'll get on short wave, but I'm going to go check 3890, 3.890. If 3890's- if 75 meters sounds like it's alive and conditions are half decent, I'm going to get on 3890. Now, if conditions sound lousy, I won't. So we'll see. If conditions sound lousy, I'll put it off. I'll do it tomorrow morning. Tomorrow morning really would be a better morning to do it, wouldn't it? Well, I'll check it. But if it sounds lousy, it'll be tomorrow morning. Saturday morning's a better time to do something like that. East of the Rockies, you're on the air. Hi.
 
 [03:04:28] Caller 56 (Keith):  
 Good Morning, Art.

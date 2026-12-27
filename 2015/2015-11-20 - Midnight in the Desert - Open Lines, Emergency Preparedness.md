@@ -262,10 +262,16 @@ Right, right. But the- I talked to him shortly before he passed, and there was q
 Very sad, and I don't know of anybody on the horizon to replace him. He, you know, he removed things from people, and I don't know of any other doctor doing that right now. I'm not saying there isn't somebody, but if there's an implant and you want it out, I'm not, you know, I don't know who to send you to now. So he's right about that. Doctor Leir is a tremendous loss. Who else is out there removing implants and treating them the right way? In other words, if it's really an implant, let's think about this. The average doctor is going to throw it in, you know, in the trash, bio trash, and nobody's ever going to look at it. Let's go to our prepper line. Dip our hand in, see what we get. Hello.
 
 [00:29:25] Caller 4:  
-Hi. I guess you could say I've been kind of inadvertently a prepper since I was a little kid, but I've gotten it more focused recently. But really quickly, if I can make a quick comment before I go into that,
+Hi. I guess you could say I've been kind of inadvertently a prepper since I was a little kid, but I've gotten it more focused recently. But really quickly, if I can make a quick comment before I go into that-
 
 [00:29:37] Art Bell:  
-What is it? I don't under. Wait a minute. I do want to go into that. I don't understand what an inadvertent prepper is. Is that like those people you see on TV that get buried by their possessions in their house?
+What is it?
+
+[00:29:39] Caller 4:  
+Oh.
+
+[00:29:39] Art Bell:  
+I don't under- wait a minute. I do want to go into that. I don't understand what an inadvertent prepper is. Is that like those people you see on TV that get buried by their possessions in their house?
 
 [00:29:52] Caller 4:  
 No, more kind of the opposite. I was raised, kind of off the land almost. Raised like out of a tent or out of a camper, most of my life, and pretty much lived off the land for little segments of my childhood. Sometimes hardly eating anything from the store, but mostly just plants where I live.
@@ -292,7 +298,13 @@ They're just doing their usual singing. I don't know if this is any better. I ha
 If they made that sound around me, it'd be more like what doves do when they die. Anyway, go ahead. I sidetracked you.
 
 [00:30:48] Caller 4:  
-But yeah, in living off the land, I learned to learn what plants in the area were edible and what plants were used for what purposes. Right, and just basic things like how to get water, make water traps, and find shelter and stuff like that, and be able to take long hikes in the desert.
+But yeah, in living off the land, I learned to learn what plants in the area were edible and what plants were used for what purposes.
+
+[00:31:00] Art Bell:  
+Right.
+
+[00:31:01] Caller 4:  
+And just basic things like how to get water, make water traps, and find shelter and stuff like that, and be able to take long hikes in the desert.
 
 [00:31:15] Art Bell:  
 Your mom and dad really had you making water traps.
@@ -1225,10 +1237,10 @@ That's true. You can get ARs that are piston operated now too. That basically op
 Sure.
 
 [01:27:21] Caller 16:  
-Do
+Um-
 
 [01:27:22] Art Bell:  
-You expect? Do you expect something alike? You know, like a zombie apocalypse or something?
+Do you expect- do you expect something, uh, like, you know, like a zombie apocalypse or something?
 
 [01:27:28] Caller 16:  
 Yeah, we are headed down to a convergence coming up in the next two years. I think you know a lot of people, you know, say Planet X. What are you crazy? It's not there. Everything else is smoke and mirrors to keep you occupied, so you don't know about what's coming.
