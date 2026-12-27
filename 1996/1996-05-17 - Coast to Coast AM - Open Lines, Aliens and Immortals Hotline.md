@@ -1947,22 +1947,22 @@ I wouldn't make that choice because I would assume as long as I have life, I hav
 Aha. Well, that's it. The point of it is that it's interesting the way that question is answered, depending on where one lives in the world.
 
 [01:41:55] Art Bell:  
-Well, one lives in America. That's me, anyway. Yeah,
+Well, one lives in America. That's me, anyway. So-
 
 [01:41:58] Caller 27 (Chuck):  
-Exactly.
+Yeah, exactly.
 
 [01:41:59] Art Bell:  
 As long as I have life, I have choice.
 
 [01:42:02] Caller 27 (Chuck):  
-Well, then perhaps that's what's going on with the Freedman. I'm. I personally think.
+Well, then perhaps that's what's going on with the Freemen. I'm- I personally think that-
 
 [01:42:08] Art Bell:  
-I think this latest news about the Freedman is very concerning. How I take it, you are sympathetic. No,
+I think this latest news about the Freemen is very concerning. How- I take it you are sympathetic.
 
 [01:42:14] Caller 27 (Chuck):  
-I no, I am not.
+No, I- no, I am not.
 
 [01:42:15] Art Bell:  
 You're not.
@@ -1983,7 +1983,7 @@ Well, it's very, very disturbing. If they're holding people against their will, 
 Well, it is a real problem. I think that. I think they're really just crybabies who want want money, and I think it's nothing more than that. I think they're crying about people taking stuff away from them. Oh, boo hoo! Oh, the Federal Reserve, etc.
 
 [01:42:52] Art Bell:  
-Yeah, I know. All right, thank you. I don't go along with that. I have people call me constantly and say, "Well, the Freemons are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemons can do it. That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
+Yeah, I know. All right, thank you. I don't go along with that. I have people call me constantly and say, "Well, the Freemen are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemen can do it." That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 28 (Mark):  
 Hey, how's it going?

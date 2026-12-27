@@ -2255,7 +2255,7 @@ Oh, it's still available, I believe. Yes.
 Yeah, because Frank Edwards started talking about this in the late '40s, and he got me interested in it. And then I lived in Los Angeles. Ray Briem got me interested in Nikolai Tesla.
 
 [03:03:12] Art Bell:  
-Oh, Ray talked about that kind of thing for years. And you're sure I know Ray well.
+Oh, Ray talked about that kind of thing for years and years. Sure, I know Ray well.
 
 [03:03:16] Caller 17:  
 KLAC. Hey, you play some bumper music. I want to ask you about it. It's called "Love's All Right" by a young woman. What's the name of that CD? It's a beautiful.

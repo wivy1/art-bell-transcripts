@@ -554,13 +554,31 @@ Sure.
 And therein lies a lot of the mysteries why so many people have had experiences with these visitors within the conscious state where they have seen an object as our groups have done, and through directed thought, that object has interacted, moved here, moved there, blinked back and forth. Now this all sounds very far out to people who don't begin to think about what the nature of our material universe is. And I, you know, Ed Mitchell and I discuss this. I really feel that the entire material universe is simultaneously a conscious and knowing universe, and that it has this interactivity that is profoundly deep and on the level of thought and conscious existence. And I think that any civilization that is communicating through interstellar distances will have to have discovered this.
 
 [01:18:45] Art Bell:  
-Well, Edward Mitchell, as you know, believes that this is occurring. I interviewed Gordon Cooper the other night, Doctor.
+Well, Edgar Mitchell, as you know, believes that this is occurring. I interviewed Gordon Cooper the other night, Doctor.
 
 [01:18:53] Steven M. Greer:  
 Yes.
 
 [01:18:54] Art Bell:  
-And he related his experiences chasing UFOs over Germany. Right. He related his experience in California when something with a sort of a tripod. I'm sure you've heard the story that had a tripod landed, and he had the negatives in his hand, and they were whisked off to Washington, right, never to be seen again. The incident at Edwards is what I speak of, and he confirmed all of that on the air. And so here are two of our major U.S. astronauts saying, "Hey, folks, attention! We-they're here."
+And he related his experiences chasing UFOs over Germany.
+
+[01:19:00] Steven M. Greer:  
+Right.
+
+[01:19:00] Art Bell:  
+He related his experience in California when something with a sort of a tripod. I'm sure you've heard the story that had a tripod landed, and he had the negatives in his hand, and they were whisked off to Washington,
+
+[01:19:16] Steven M. Greer:  
+Right.
+
+[01:19:16] Art Bell:  
+Never to be seen again. The incident at Edwards is-
+
+[01:19:19] Steven M. Greer:  
+Sure.
+
+[01:19:19] Art Bell:  
+What I speak of, and he confirmed all of that on the air. And so here are two of our major U.S. astronauts saying, "Hey, folks, attention! We-they're here."
 
 [01:19:30] Steven M. Greer:  
 Right, exactly, and the Soviet cosmonauts are telling us the same thing, and we have film footage of them telling us the same thing. Back in '95, we organized a meeting in California where there were colonels and generals from the Soviet Union as well as military witnesses. Ed Mitchell was there, where these accounts kept coming out, and at the same time, this sort of what Dr. J. Allen Hynek called this high strangeness factor was also coming out. And what we're trying to do at CSETI is to put together a an integrated theory where you don't have to say, well, look, these things are either interdimensional or they're extraterrestrial. It's quite obvious from our experiences out in the field, and we've spent thousands and thousands and thousands of hours out under the stars researching this, that is both. That is both material, but it also goes beyond material sciences into an area which clearly has some involvement with consciousness and thought.

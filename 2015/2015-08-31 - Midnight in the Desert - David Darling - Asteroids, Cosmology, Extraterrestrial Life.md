@@ -1076,7 +1076,13 @@ Hi, Art. How you doing?
 Just fine, sir.
 
 [01:54:13] Caller 11:  
-Good. Good. Hi, Doctor. I've got a couple good questions for you. Now we've been talking about because I know that Doctor. Let's see, Professor Stephen Hawkins. Correct. He's looking for extraterrestrial life as we speak. I guess him and a bunch of scientists are forking out hundreds of thousands of dollars to find this life. Now, my question to you: Let's just say, what if... Let's say they find this life? Who is going to be the representative of the world or the Earth, planet Earth, to talk to them, because you know, like South America, Europe, there they can sit there and say, "Yes, this is this life does exist." The United States, they say, our government says, "Oh, it doesn't exist." So you know, our government is going to hide this information from us.
+Good. Good. Hi, Doctor. I've got a couple good-
+
+[01:54:16] David Darling:  
+Hi.
+
+[01:54:16] Caller 11:  
+Questions for you. Now we've been talking about because I know that Doctor. Let me see, Professor Stephen Hawkins. Correct. He's looking for extraterrestrial life as we speak. I guess him and a bunch of scientists are forking out hundreds of thousands of dollars to find this life. Now, my question to you: Let's just say, what if... Let's say they find this life? Who is going to be the representative of the world or the Earth, planet Earth, to talk to them, because you know, like South America, Europe, there they can sit there and say, "Yes, this is this life does exist." The United States, they say, our government says, "Oh, it doesn't exist." So you know, our government is going to hide this information from us.
 
 [01:55:06] Art Bell:  
 Well, let me turn it around on you, caller. If you were to pick somebody to represent humanity, who would you pick?

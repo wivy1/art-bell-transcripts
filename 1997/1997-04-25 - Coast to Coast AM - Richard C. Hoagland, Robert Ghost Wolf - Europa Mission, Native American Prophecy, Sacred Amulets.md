@@ -746,11 +746,10 @@ Absolutely, the whole. I would like the word to get out, and there's more behind
 [01:13:10] Art Bell:  
 You did, and it is absolutely beautiful. It's an original manuscript of Last Cry, and I really thank you for it. It's beautiful.
 
-[01:13:18] Art Bell:  
 What is Last Cry? Why did you come up? What does that title mean?
 
 [01:13:22] Robert Ghost Wolf:  
-Last Cry was a word that was given out to me as I was assembling all the information for the book, which basically is over four years by the Hopi, by the Hopi Synod, which is the High Hopi elders, the spiritual elders.
+Last Cry was a word that was given out to me as I was assembling all the information for the book, which basically is over four years by the Hopi, by the Hopi Sinom, which is the High Hopi elders, the spiritual elders.
 
 [01:13:38] Art Bell:  
 Right.
