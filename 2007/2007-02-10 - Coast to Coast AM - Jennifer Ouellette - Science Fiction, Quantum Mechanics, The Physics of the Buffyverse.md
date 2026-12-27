@@ -1522,13 +1522,13 @@ But it's real, so that means that there are things out there that are not just e
 Nine eight hertz. Thank you. In other words, not everything can be explained by some sort of science.
 
 [01:56:56] Jennifer Ouellette:  
-I think it can. Maybe not. Maybe not the science we have today, but I'm not backing down on that. No,
+I think it can. Maybe not. Maybe not the science we have today, but I'm not backing down on that.
 
 [01:57:03] Art Bell:  
-No, huh?
+No, no, huh? Well-
 
 [01:57:04] Jennifer Ouellette:  
-Well, I actually, I was a late convert to science, but I think it's a really great way of looking at the world because it does insist, you know, on testing and reproducibility and things like that. Because the human brain, we're pretty good at fooling ourselves. I'm really good at wishful thinking. I'm really good at tricking myself into thinking something must be true because I want it to be true. And science keeps me honest.
+I actually, I was a late convert to science, but I think it's a really great way of looking at the world because it does insist, you know, on testing and reproducibility and things like that. Because the human brain, we're pretty good at fooling ourselves. I'm really good at wishful thinking. I'm really good at tricking myself into thinking something must be true because I want it to be true. And science keeps me honest.
 
 [01:57:30] Art Bell:  
 Mm-hmm. It's just that science is so cocksure about things, and you know, I just know that some of these other things are true. And one day you're gonna-I mean, every day, Jennifer, I see stories, AP stories, and so forth. Some scientist saying we previously thought so such and such was true, but today science learned that well, so and so is true. So they're backing down all the time.

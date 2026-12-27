@@ -2083,13 +2083,19 @@ I wanted to ask your guest first again, how old is he?
 Forty-seven.
 
 [02:23:17] Caller 14:  
-How? Forty-seven. Forty-seven. The woman from Loveland, I really agreed with.
+How?
+
+[02:23:18] Emmanuel McLittle:  
+Forty-seven.
+
+[02:23:19] Caller 14:  
+Forty-seven. The woman from Loveland, I really agreed with.
 
 [02:23:25] Emmanuel McLittle:  
-Yeah.
+Yeah?
 
 [02:23:25] Caller 14:  
-She talked to you for a while about some of the things that she's from an area, and we have had a very conspicuous thing go on here, and it has had some things to do with color over the last decade. I really think that you, sir, are on the right track. You stand the right ground. You even wield the right sword, but you are hacking at the wrong pieces.
+She talked to you for a while about some of the things that... She's from an area, and we have had a very conspicuous thing go on here, and it has had some things to do with color over the last decade. I really think that you, sir, are on the right track. You stand the right ground. You even wield the right sword, but you are hacking at the wrong pieces.
 
 [02:23:51] Emmanuel McLittle:  
 Yeah.

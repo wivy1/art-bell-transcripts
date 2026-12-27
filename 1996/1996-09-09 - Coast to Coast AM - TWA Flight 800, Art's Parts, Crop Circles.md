@@ -1107,19 +1107,19 @@ But I got one negative from Lunar Orbiter 3, and it's a remarkable negative.
 What do you see in it?
 
 [01:10:56] Caller 13 (Steve):  
-There is an S crater. Remember, I mentioned that to Richard when he was on last time.
+There is an S crater. Remember I mentioned that to Richard when he was on last time?
 
 [01:11:00] Art Bell:  
-Yeah, I do. And
+Yeah, I do. Mm-hmm.
 
 [01:11:01] Caller 13 (Steve):  
-It sticks out. Just it's just unbelievably anomalous. It's just unbelievable. And I got four. Well, actually, I've got four or five negatives.
+And it sticks out just- It's just unbelievably anomalous. It's just unbelievable. And I got four. Well, actually, I've got four or five negatives.
 
 [01:11:12] Art Bell:  
 What is anomalous about it? It's an S-shaped crater.
 
 [01:11:16] Caller 13 (Steve):  
-It there's an S in the middle of the crater.
+It- There's an S in the middle of the crater.
 
 [01:11:19] Art Bell:  
 You mean like a Superman symbol?
@@ -1131,7 +1131,7 @@ Yes. Well, no, no, no, no. It's just like a line that was drawn, an S, a perfect
 Perfect, huh?
 
 [01:11:30] Caller 13 (Steve):  
-A perfect S. And I ordered two frames from Apollo eight, one from Apollo ten, and two from Apollo fourteen. And I'm sending these negatives down to Texas to a really good lab. And I'm having about twenty eight by tens blown up of these. Really, I got some of this stuff from you know Steckling's book.
+A perfect S. And I ordered two frames from Apollo eight, one from Apollo ten, and two from Apollo fourteen. And I'm sending these negatives down to Texas to a really good lab. And I'm having about twenty 8-by-10s blown up of these. Really, I got some of this stuff from you know Steckling's book.
 
 [01:11:51] Art Bell:  
 Well, I'll tell you what, Steve. Again, if you get an 8 by 10, fire it off to me, and I'll scan it, get it up to the website.
