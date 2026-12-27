@@ -220,13 +220,25 @@ A first-time caller. I was introduced to your enlightening program by actually a
 Oh yes.
 
 [00:38:28] Caller 7:  
-On the UFO study, and and just wanted to let you know how grateful I am for your broadcast. I wanted to ask you: Have you ever touched upon the subject of bovine spongiform encephalitis, or commonly known as mad cow disease?
+On the UFO study, and just wanted to let you know how grateful I am for your broadcast. I wanted to ask you: Have you ever touched upon the subject of bovine spongiform encephalitis, or commonly known as mad cow disease?
 
 [00:38:45] Art Bell:  
-I certainly have, and as a matter of fact, they've got a show. My friend Whitley Strieber, I think, coming up this next weekend has a show which actually asks the question: Is Alzheimer's actually mad cow disease. There's very little difference, you know, right, in the two. And I wonder if that could be true. Colm Kelleher, I think, is going to be the guest, and he would seem to suggest that it could be that that Alzheimer's is the same thing as mad cow. Mad cow is Alzheimer's,
+I certainly have, and as a matter of fact, they've got a show. My friend Whitley Strieber, I think, coming up this next weekend has a show which actually asks the question: Is Alzheimer's actually mad cow disease?
+
+[00:39:02] Caller 7:  
+Mm-hmm.
+
+[00:39:02] Art Bell:  
+There's very little difference, you know-
+
+[00:39:05] Caller 7:  
+Right.
+
+[00:39:06] Art Bell:  
+In the two. And I wonder if that could be true. Colm Kelleher, I think, is going to be the guest, and he would seem to suggest that it could be that that Alzheimer's is the same thing as mad cow. Mad cow is Alzheimer's.
 
 [00:39:19] Caller 7:  
-Right? It could be a variant. And if I could share with you my concern, from what I understand, mad cow disease is caused by a brand new infectious agent called a prion.
+Right. It could be a variant. And if I could share with you my concern, from what I understand, mad cow disease is caused by a brand new infectious agent called a prion.
 
 [00:39:32] Art Bell:  
 Right.

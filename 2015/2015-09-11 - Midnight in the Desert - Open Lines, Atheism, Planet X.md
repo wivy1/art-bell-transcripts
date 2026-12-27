@@ -1744,10 +1744,10 @@ And then there is these born-again, no, sorry, these New Age people that are get
 No, wait a minute. Earlier, you said you were confused.
 
 [01:24:04] Caller 21 (Michael):  
-Now he doesn't want to go anywhere. I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a big thing. That but but
+Now he doesn't want to go anywhere. I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a big thing that comes in-
 
 [01:24:23] Art Bell:  
-The question is, is that commonality God, or is it just you know living here on Earth? I think that's a fair question to ask. All right, let's continue. See where we go. Actually, we've got somebody else overseas, so let's try that. Looks like Stephen. Hello, Stephen.
+But, but the question is, is that commonality God, or is it just you know living here on Earth? I think that's a fair question to ask. All right, let's continue. See where we go. Actually, we've got somebody else overseas, so let's try that. Looks like Stephen. Hello, Stephen.
 
 [01:24:45] Caller 22 (Stephen):  
 Hello.
@@ -1756,13 +1756,13 @@ Hello.
 Yes, hello, Stephen.
 
 [01:24:47] Caller 22 (Stephen):  
-Yeah, I'm turning off my.
+Yeah, I'm turning off my-
 
 [01:24:49] Art Bell:  
 That's good.
 
 [01:24:50] Caller 22 (Stephen):  
-Device.
+Device. There we-
 
 [01:24:51] Art Bell:  
 Thank you.
@@ -1783,16 +1783,22 @@ Okay.
 And I think it's germane to this topic because I decided to take one month and stay where it's almost 9,000 feet above sea level.
 
 [01:25:12] Art Bell:  
-And you're doing that because you think this month is something.
+And you're doing that because you think this month is-
 
-[01:25:17] Caller 22 (Stephen):  
-Yeah.
+[01:25:16] Caller 22 (Stephen):  
+Something. Yeah.
 
 [01:25:17] Art Bell:  
 Something.
 
 [01:25:19] Caller 22 (Stephen):  
-Yeah. Something. Yeah.
+Yeah. Something. And-
+
+[01:25:20] Art Bell:  
+Um.
+
+[01:25:21] Caller 22 (Stephen):  
+Yeah. Yeah, definitely.
 
 [01:25:22] Art Bell:  
 So you're ten, like ten thousand feet up above Mexico City.
