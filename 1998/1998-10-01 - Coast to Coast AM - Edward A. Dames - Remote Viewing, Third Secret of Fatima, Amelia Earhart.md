@@ -991,8 +991,11 @@ I don't know, but I think that's in Revelations. In fact, all the rest of what w
 [01:12:17] Art Bell:  
 Well, there's a lot of people out there, me included, who know, unknowing, that something's coming, as likely this as anything else. Well, I warned you, and I will now warn you again. Those things you're going to hear tonight may well be disturbing. If you are disturbed by them, turn your radio off. Get the kids out of the room. From the high desert, this is Coast to Coast.
 
-[01:14:20] Unknown Speaker 1 (recording):  
-The weekday evening broadcast lineup for KNCO News Talk 83 starts off with the Roy Ruff show from six to seven Monday through Thursday. Denis Peirce's long-running fishing show airs live Friday night from six to seven and repeats on tape from six to seven in the morning Saturdays. You'll hear Bruce Williams from seven to ten weekday evenings. Overnight with Art Bell's Coast to Coast begins at 10 p.m. So enjoy your weekday evenings and overnights with Roy Ruff, Denis Peirce, Bruce Williams, and Art Bell on KNCO News Talk 83. KNCO Grass Valley, a service of Nevada County Broadcasters, in our twentieth year. KNCO News Talk 83.
+[01:14:20] Unknown Speaker 1:  
+The weekday evening broadcast lineup for KNCO News Talk 83 starts off with the Roy Ruff show from six to seven Monday through Thursday. Denis Peirce's long-running fishing show airs live Friday night from six to seven and repeats on tape from six to seven in the morning Saturdays. You'll hear Bruce Williams from seven to ten weekday evenings. Overnight with Art Bell's Coast to Coast begins at 10 p.m. So enjoy your weekday evenings and overnights with Roy Ruff, Denis Peirce, Bruce Williams, and Art Bell on KNCO News Talk 83.
+
+[01:14:50] Unknown Speaker 2:  
+KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of broadcast excellence. KNCO News Talk 83.
 
 [01:14:59] Dorothy McIntyre:  
 From ABC News, I'm Dorothy McIntyre. Red Cross volunteers are working around the clock in Nicaragua.
@@ -1012,7 +1015,7 @@ His personal life, yeah, he probably kind of did tell a fib.
 [01:16:22] Jim Ryan:  
 But it's a fib that Barry Machinsky of Santa Clarita, California, is willing to overlook. Others, though, are not so quick to forgive.
 
-[01:16:29] Unknown Speaker 2:  
+[01:16:29] Unknown Speaker 3:  
 I think he kind of defiles the office of the president, I think.
 
 [01:16:32] Jim Ryan:  
@@ -1033,8 +1036,8 @@ Bicycle activists in the beach town of Santa Cruz have devised a rather creative
 [01:19:57] Dorothy McIntyre:  
 I'm Dorothy McIntyre, ABC News.
 
-[01:20:02] Unknown Speaker 3 (recording):  
-KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of excellence. KNCO News Talk 83.
+[01:20:02] Unknown Speaker 2:  
+KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of broadcast excellence. KNCO News Talk 83.
 
 [01:21:56] Art Bell:  
 Sounds like a remote viewing session. Anyway, on the eve of our trip to South Africa, in the morning our house sitters get here and we make our way toward the airplane. Somebody sends me the following: Dateline Johannesburg, from Reuters. A South African man killed an enraged leopard using only an old screwdriver after the animal attacked villagers near the country's massive Kruger National Park. Oh, great! A police spokesman said, "I've never heard of an incident like it in my life." The man, 49 years of age, was driving an open pickup truck loaded with eight passengers when the leopard sprang from the bush. The man, Tinos Mkansi, I can't pronounce that correctly, said, quote, "I almost had a heart attack. The bloody animal leapt onto my windshield as I came to a halt next to the road. It then jumped onto the back of the pickup truck, right in the middle of my passengers." He said the leopard immediately seized one of the passengers, Lawrence, and I can't pronounce his last name. And he had to move fast. "I knew," he said, "I had to act quickly or Lawrence was dead. I couldn't find any weapon except the screwdriver, so I used it to stab the leopard from behind. I had to stab it repeatedly in the neck and ribs before it finally collapsed and died." Whoever sent this, too bad there's not a fax header here so I can thank you. I'll tell you. We'll be right back with Ed Dames. I have some good news and bad news from my friends at Golden Eagle.
@@ -1217,8 +1220,8 @@ Yes, I know. That is what is something perhaps akin to that because we have done
 [01:39:12] Art Bell:  
 All right, Ed, hold on. We're at the bottom of the hour. We're going to shortly take calls. If you have a question for Ed Dames, come on ahead. You can tell what kind of night it is. I guess it's a good way to go out on the way down, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Yeah, I haven't heard it all yet.
 
-[01:39:51] Unknown Speaker 3 (recording):  
-KNCO Grass Valley, a service of Nevada County Broadcasters. In our twentieth year. KNCO News Talk 83.
+[01:40:14] Unknown Speaker 2:  
+KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of broadcast excellence. KNCO News Talk 83.
 
 [01:41:32] Art Bell:  
 I never step on that one. The sixth seal. And I looked. And when he broke the sixth seal, there was a great earthquake, and the sun became black as sackcloth made of hair. And the whole moon became like blood, and the stars fell to earth, and the sky was split apart like a scroll, and every mountain and island were moved out of its place, and the kings of the earth and every man, rich and poor, hid themselves in the caves and among the rocks of the earth. We're about to go back to Ed Dames, but there is this. "Art, the problem you, Ed, are discussing about the plant pathogen- It's already occurring in Angola. You can confirm this with the UNDP, whatever that is, United Nations, something or another. I'm sure. I've worked in Angola since 1990, and I can tell you that this unidentified plant pathogen has become an enormous problem with the agricultural community in the last six months." Hadn't heard that one before, Ed?
