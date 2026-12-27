@@ -131,7 +131,13 @@ Oh. Oh, bigger. Okay. Well, in other words, the heart, freed from the gravity fi
 It's pumping real hard, and it causes the pressure to rise a little bit, which has never really been a problem for any of the astronauts, because normally they're in such good health when they go. But on the serious side, there will be some drawbacks. But for people who are visiting space for short term like that, it won't be a problem for you, like calcium leaking out of your joints, or your heart going into atrophy doesn't have gravity field to resist it for a short term, one or two weeks, you wouldn't even be bothered by any of that.
 
 [00:13:42] Art Bell:  
-You know, I always thought that maybe even more fun than zero g would be fun, but I get I'm subject to being seasick. And I understand you have the feeling of falling in zero g.
+You know, I always thought that maybe even more fun than zero g- Zero g would be fun, but I get- I'm subject to being seasick.
+
+[00:13:52] David Adair:  
+Mm-hmm.
+
+[00:13:53] Art Bell:  
+And I understand you have the feeling of falling in zero g.
 
 [00:13:56] David Adair:  
 Now what happens? Yeah, your inner equilibrium gets out of kilter up there because it doesn't have the gravity field to center itself on which one.
@@ -842,10 +848,16 @@ Right. Well, my father worked for Lee Petty. Then Lee Richard wasn't even old en
 Big, right?
 
 [00:57:18] David Adair:  
-Big block V8s. So I could overhaul these things in a day, from block up. So if you ever looked at a NASCAR shop, machine shop, and a NASA rocket shop, there is no difference. They have the exact same machines: the press, the rolls, the lathes, the shears. The materials that we have in the NASCAR shop are stainless steel, titanium, aircraft words,
+Big block V8s. So I could overhaul these things in a day, from block up. So if you ever looked at a NASCAR shop, machine shop, and a NASA rocket shop, there is no difference. They have the exact same machines: the press, the rolls, the lathes, the shears. The materials that we have in the NASCAR shop are stainless steel, titanium, aircraft aluminum.
 
 [00:57:46] Art Bell:  
-You had all the right materials. You had all the right engines.
+So in other words, you had all the right materials.
+
+[00:57:49] David Adair:  
+Right.
+
+[00:57:49] Art Bell:  
+You had all the right machines.
 
 [00:57:50] David Adair:  
 The fuels are even the same. Drag racers use liquid hydrogen, liquid oxygen, methane, nitro.
@@ -1640,10 +1652,10 @@ And the first thing that really struck me is the alloys, the materials made out 
 Of course.
 
 [01:47:08] David Adair:  
-The man that does it is H.R. Giger, and that is the kind of look-
+The man that does it is H.R. Giger, and that is the kind of look this thing had.
 
 [01:47:17] Art Bell:  
-Give us a visual idea of what shape it was or what it looked like?
+Can you give us a visual idea of what shape it was or what it looked like?
 
 [01:47:22] David Adair:  
 Yeah, think of two octopuses facing each other with all their tentacles interwound with each other like they're having sex.
@@ -1658,13 +1670,13 @@ And that's what it looked like.
 I've never seen octopuses.
 
 [01:47:37] David Adair:  
-Two big round spheres.
+Like two big round spheres.
 
 [01:47:38] Art Bell:  
 I can imagine.
 
 [01:47:39] David Adair:  
-All this tremendous piping, pipe ducting all through it. What that was, mine was similar in nature, but boy, this thing was so radically different. Those I would assume were more like twin particle accelerators, which they would accelerate the mass and then they would. The thing had a figure eight pattern to it, so it looked like they were converging the power into a figure eight pattern, which would make a lot of sense. It would give you an infinity loop, and then now that infinity loop would allow you to create the electromagnetic fields you need, and be a great way to sustain it. Which, quite frankly, that was a great day for me because I was like showing you a test, the answers to the test, and I went, "Cool, this will work." So then I asked, I had to ask him. I said, "I thought, hey guys, if we have this engine, you know, we're about to launch Apollo 14. It's 1971, and I said, 'Why are we using liquid fuel engines when you guys got this thing? You know,' and they go, 'Well, it's still pretty much experimental, son, and you can tell by the damage it's had. We're having some problems with it, and we- that's true. And we brought you in here. We'd like to have your opinion on it. And I went, well, where's the guys that built the thing? Well, they're not here right now. They're on vacation.
+With all this tremendous piping, pipe ducting all through it. What that was, mine was similar in nature, but boy, this thing was so radically different. Those I would assume were more like twin particle accelerators, which they would accelerate the mass and then they would. The thing had a figure eight pattern to it, so it looked like they were converging the power into a figure eight pattern, which would make a lot of sense. It would give you an infinity loop, and then now that infinity loop would allow you to create the electromagnetic fields you need, and be a great way to sustain it. Which, quite frankly, that was a great day for me because I was like showing you a test, the answers to the test, and I went, "Cool, this will work." So then I asked, I had to ask him. I said, "I thought, hey guys, if we have this engine, you know, we're about to launch Apollo 14. It's 1971, and I said, 'Why are we using liquid fuel engines when you guys got this thing? You know,' and they go, 'Well, it's still pretty much experimental, son, and you can tell by the damage it's had. We're having some problems with it, and we- that's true. And we brought you in here. We'd like to have your opinion on it. And I went, well, where's the guys that built the thing? Well, they're not here right now. They're on vacation.
 
 [01:49:00] Art Bell:  
 Yeah, right.
@@ -3014,10 +3026,16 @@ Mine's in her room. I'm 47, and approximately 12 years ago, I. I better shut the
 You know, I'm not going to go further with that, except to say this. Most of the astronauts, the majority of astronauts, have had, you know, whether or not you believe the story he just told, have had severe marital, mental, and just about every kind of breakdown type trouble you can imagine. David, you got any idea why that might be?
 
 [02:59:28] David Adair:  
-Yeah, for some of these men, it's pretty obvious. They hammer at a goal, where this becomes their only goal in life and their career, which is the pinnacle for them to be able to like fly to the moon and back. Well, when they come back, it's such an emotional letdown personally because what do you do to top that? And it leaves them hanging, and a lot of them were just not mentally and emotionally set.
+Yeah, for some of these men, it's pretty obvious. They hammer at a goal, where this becomes their only goal in life and their career, which is the pinnacle for them to be able to like fly to the moon and back. Well, when they come back, it's such an emotional letdown personally because what do you do to top that? And it leaves them hanging, and a lot of them were just not mentally and emotionally set for that.
 
 [02:59:49] Art Bell:  
-Well, that is one scenario. Another is that they became aware of things that they could not talk about, and that kind of thing eats you alive.
+Well, that is one scenario. Another is that they became aware of things-
+
+[02:59:54] David Adair:  
+Well-
+
+[02:59:55] Art Bell:  
+That they could not talk about, and that kind of thing eats you alive.
 
 [02:59:59] David Adair:  
 There hasn't been anyone that's been in space that has not had some kind of personal, spiritual.
