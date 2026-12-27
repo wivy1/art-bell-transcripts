@@ -248,10 +248,28 @@ Yeah, well maybe if they changed the procedure, far as no more drop boxes, every
 That's one of- I'll tell you something. That's one of the type things that we're going to be talking about tonight with Nick Begich. This whole privacy thing.
 
 [00:24:27] Caller 6 (Eric):  
-You know, with the 9/11, when they, when 9/11 happened, and everybody was blaming the government for not seeing this terrorist attack coming. I think that's why you have the every now and then this is the third disclosure, where they're saying, "America, be careful, because something is going to happen." Yes, like a disclaimer now.
+You know, with the 9/11, when they, when 9/11 happened, and everybody was blaming the government for not seeing this terrorist attack coming. I think that's why you have the every now and then this is the third disclosure, where they're saying, "America, be careful, because something is going to happen."
+
+[00:24:50] Art Bell:  
+Yes, the-
+
+[00:24:50] Caller 6 (Eric):  
+Like a disclaimer now.
 
 [00:24:51] Art Bell:  
-The third, yeah, it's like a disclaimer, actually. Yes, very much like that.
+The third, yeah, it's like a disclaimer, actually.
+
+[00:24:54] Caller 6 (Eric):  
+Yeah.
+
+[00:24:54] Art Bell:  
+Yes.
+
+[00:24:54] Caller 6 (Eric):  
+Yep, yep.
+
+[00:24:54] Art Bell:  
+Very much like that.
 
 [00:24:55] Caller 6 (Eric):  
 So they won't be able to say, "We didn't tell you."
@@ -260,7 +278,19 @@ So they won't be able to say, "We didn't tell you."
 Mm-hmm.
 
 [00:24:58] Caller 6 (Eric):  
-You know. Yep. Also, you know, Art, you were saying that you think man has been here for a very long time. Very long time.
+You know.
+
+[00:24:59] Art Bell:  
+Yep.
+
+[00:24:59] Caller 6 (Eric):  
+Also, you know, Art, you were saying that you think man has been here for a-
+
+[00:25:03] Art Bell:  
+Very long time.
+
+[00:25:04] Caller 6 (Eric):  
+Very long time.
 
 [00:25:05] Art Bell:  
 Yes.
@@ -269,7 +299,13 @@ Yes.
 You know, I brought up like to Barbara Simpson one time. I was telling her I believe that that could be an answer to how man built the pyramids.
 
 [00:25:16] Art Bell:  
-Oh, of course it could. Dinosaurs help. Yeah, with the dinosaurs help. I think the evidence is clearly, very clearly mounting for anybody who really wants to look at it, and I understand there are a lot of people who don't. You know that man has been here for a very, very long time and had technologies that we don't have today. We've gone down a different sort of path, a linear technological path, and you know our science is sort of straight ahead in one direction with physics as we understand them. And it may be there was a whole different set of physics that allowed people in a different time, a different era, to do things that we do now in a different way, maybe a better way, maybe not as good. Who knows? West of the Rockies, you are on the air. Hello.
+Oh, of course it could.
+
+[00:25:18] Caller 6 (Eric):  
+With a dinosaur's help.
+
+[00:25:19] Art Bell:  
+Yeah. Oh, with the dinosaurs' help. I think the evidence is clearly, very clearly mounting for anybody who really wants to look at it, and I understand there are a lot of people who don't. You know that man has been here for a very, very long time and had technologies that we don't have today. We've gone down a different sort of path, a linear technological path, and you know our science is sort of straight ahead in one direction with physics as we understand them. And it may be there was a whole different set of physics that allowed people in a different time, a different era, to do things that we do now in a different way, maybe a better way, maybe not as good. Who knows? West of the Rockies, you are on the air. Hello.
 
 [00:26:08] Caller 7 (Gary):  
 Hello, Art. This is Gary out of Seattle on KOMO.

@@ -841,13 +841,37 @@ So this is a case where, if it wasn't for the clairvoyant description of meta ne
 All right. Also, this, and I'm really, really interested in this. Toward the end of your book, you have a drawing. I, of course, Joe McMoneagle is a remote viewer. I've interviewed him any number of times here on the program, and we've talked many times about not just remote viewing, but remote influencing. Now, I guess right now we think of a single mind as I don't know, not that strong an influence on anything. Perhaps able to influence a non-random computer or something like that, but that's about it. Not as you pointed out earlier. Pointed out earlier, move you know to move mountains or something like that. However, there is a drawing of a mind amplification device, and now can you explain what such a device? Do you believe it to be possible? And if so, can you explain how it might work? How it might be constructed?
 
 [01:50:02] Dean Radin:  
-Well, this is part of a long-term project on looking at the role of intention in the behavior of physical systems. And if it turns out that mind and matter are actually connected in some way, which I believe the evidence suggests it is. Then, then conceivably, it should be able to be possible to use that to do various tasks. I mean, like the - a silly task would be to create a psychic garage door opener. But nevertheless, a task like that, where you have the you have a intention operated switch. Mm-hmm. So, what kind of a physical system would become the detector of this intention? And by the way, it only makes sense if it can somehow be tuned to an individual, because otherwise everybody would be opening your garage door.
+Well, this is part of a long-term project on looking at the role of intention in the behavior of physical systems. And if it turns out that mind and matter are actually connected in some way, which I believe the evidence suggests it is.
+
+[01:50:18] Art Bell:  
+Mm-hmm.
+
+[01:50:20] Dean Radin:  
+Then, then conceivably, it should be able to be possible to use that to do various tasks. I mean, like the - a silly task would be to create a psychic garage door opener.
+
+[01:50:34] Art Bell:  
+Hmm.
+
+[01:50:35] Dean Radin:  
+But nevertheless, a task like that, where you have the you have a intention operated switch.
+
+[01:50:41] Art Bell:  
+Mm-hmm.
+
+[01:50:42] Dean Radin:  
+So, what kind of a physical system would become the detector of this intention? And by the way, it only makes sense if it can somehow be tuned to an individual, because otherwise everybody would be opening your garage door.
 
 [01:50:55] Art Bell:  
 That's right.
 
 [01:50:56] Dean Radin:  
-In addition, it also it has to be able to discriminate between a frivolous thought and a thought in which you really mean it, so it has to be some degree of intelligence in terms of the detector of the intention. So I didn't know how to build one of these, and I had the opportunity to work with Joe for about a year, in which, as you may know, the way that Joe works is he doesn't want to know anything in advance because otherwise it'll tend to bias what he says. So I simply targeted him on future technologies that did this. A future technology, not too far in the future, because I wouldn't understand it, but more like prototypes of working intention switches that I wanted him to then draw, and so he did this. He, I have a large file full of drawings and descriptions of technologies which are in the near-term future, in which these intention switches are being made.
+In addition, it also it has to be able to discriminate between a frivolous thought and a thought in which you really mean it, so it has to be some degree of intelligence in terms of the detector of the intention. So I didn't know how to build one of these, and I had the opportunity to work with Joe for about a year, in which, as you may know, the way that Joe works is he doesn't want to know anything in advance because otherwise it'll tend to bias what he says.
+
+[01:51:28] Art Bell:  
+Right.
+
+[01:51:28] Dean Radin:  
+So I simply targeted him on future technologies that did this. A future technology, not too far in the future, because I wouldn't understand it, but more like prototypes of working intention switches that I wanted him to then draw, and so he did this. He, I have a large file full of drawings and descriptions of technologies which are in the near-term future, in which these intention switches are being made.
 
 [01:52:05] Art Bell:  
 All right, that would require not only a discerning receiver to activate a switch. It would also require perhaps some kind of amplification device, or what we would think of as a transmitter, to aid the brain in transmitting a stronger signal. Yes?

@@ -468,10 +468,10 @@ How you doing?
 Good. We didn't get to hear you last night because they turned the power off at 10 o'clock.
 
 [00:29:24] Art Bell:  
-Oh.
+Oh. Well, they have to do-
 
-[00:29:24] Caller 11 (Joe B):  
-Well, 11 o'clock. But now we're- now you're on at 9 o'clock.
+[00:29:25] Caller 11 (Joe B):  
+11 o'clock. But now we're- now you're on at 9 o'clock.
 
 [00:29:28] Art Bell:  
 Well, that's good.
@@ -489,7 +489,13 @@ Yes.
 So I'm an evening show. Cool.
 
 [00:29:39] Caller 11 (Joe B):  
-Evening show. Yep. So did you get the calendar I sent you?
+Evening show.
+
+[00:29:41] Art Bell:  
+Yep.
+
+[00:29:42] Caller 11 (Joe B):  
+So did you get the calendar I sent you?
 
 [00:29:47] Art Bell:  
 What was on it?

@@ -1593,22 +1593,52 @@ Right.
 Well, that's a common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession, and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
 
 [02:19:04] Art Bell:  
-That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name. He's a well-known author. Yes. And he believes firmly in guardian angels, but the one caution that he gave out is never pray to your guardian angel.
+That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name.
+
+[02:19:10] Malachi Martin:  
+Ah.
+
+[02:19:10] Art Bell:  
+He's a well-known author.
+
+[02:19:12] Malachi Martin:  
+Yes.
+
+[02:19:12] Art Bell:  
+And he believes firmly in guardian angels, but the one caution that he gave out is never pray to your guardian angel.
 
 [02:19:19] Malachi Martin:  
-I know. Well, there are those of us who pray continually to our angels. I don't know why Rod really forbids that? It's against all the practice in the Catholic Church. You don't pray to them as God. You pray to them as an angel, especially consigned to take care of you. But I'd love to hear Rod's reason for that. I really would. Ah,
+I know. Well, there are those of us who pray continually to our angels. I don't know why Rod really forbids that? It's against all the practice in the Catholic Church. You don't pray to them as God. You pray to them as an angel, especially consigned to take care of you. But I'd love to hear Rod's reason for that. I really would.
 
 [02:19:47] Art Bell:  
-Mr. Brad Steiger. People confuse him with Rod Steiger. Brad Steiger.
+Ah, actually Brad, Brad Steiger.
+
+[02:19:49] Malachi Martin:  
+Eh?
+
+[02:19:49] Art Bell:  
+People confuse him with Rod Steiger.
+
+[02:19:51] Malachi Martin:  
+Oh.
+
+[02:19:51] Art Bell:  
+It's Brad, Brad Steiger.
 
 [02:19:52] Malachi Martin:  
-It's Brad Steiger. Uh-huh. I'd like. I'd like to know why he would say that.
+It's Brad Steiger.
+
+[02:19:53] Art Bell:  
+Uh-huh.
+
+[02:19:53] Malachi Martin:  
+I'd like. I'd like to know why he would say that.
 
 [02:19:56] Art Bell:  
-Well, now that you've brought it up, I think that I'll get the two of you together and we'll find out. Good idea.
+Well, now that you've brought it up, I think that I'll get the two of you together and we'll find out.
 
-[02:20:04] Malachi Martin:  
-I look forward to that.
+[02:20:03] Malachi Martin:  
+Good idea. I look forward to that.
 
 [02:20:05] Art Bell:  
 All right, Father Martin. Stretch, run, stand by. We're at the bottom of the hour. We'll be right back. I'm Art Bell, and this is Coast to Coast

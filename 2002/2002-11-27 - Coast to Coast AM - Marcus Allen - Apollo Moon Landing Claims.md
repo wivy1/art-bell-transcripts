@@ -1891,7 +1891,13 @@ Around the time of Apollo.
 Right.
 
 [01:58:42] Marcus Allen:  
-Those unmanned craft had little gadgets on them to drill into the lunar surface and bring back, in fact, a total of 300 grams. Yep. Regolith, which is the sort of surface material on the moon, they returned 300 grams of material from the moon. So one can say, with a degree of certainty, that material from the moon has been returned to the Earth. So what has examined? I say most of these scientific establishments received only a few grams of material.
+Those unmanned craft had little gadgets on them to drill into the lunar surface and bring back, in fact, a total-
+
+[01:58:49] Art Bell:  
+Samples.
+
+[01:58:50] Marcus Allen:  
+Of 300 grams. Yep. Regolith, which is the sort of surface material on the moon, they returned 300 grams of material from the moon. So one can say, with a degree of certainty, that material from the moon has been returned to the Earth. So what has examined? I say most of these scientific establishments received only a few grams of material.
 
 [01:59:18] Art Bell:  
 Do you know if the samples the Russians submitted for study exhibited roughly the same characteristics as that which we claimed we brought back from the moon?

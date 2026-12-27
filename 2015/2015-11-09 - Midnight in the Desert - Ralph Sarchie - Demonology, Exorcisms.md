@@ -980,10 +980,22 @@ First-time caller line in Tucson. Hi.
 Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
 
 [01:44:17] Ralph Sarchie:  
-He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that. I don't know, Father, do you pray the Rosary every day?
+He's using methods to that that human weakness. You know when you focus on a certain sound, you try to sleep, you can't do it. My suggestion to you would be, if you haven't done already, is to offer this suffering that you're going through right now, because it's keeping you from getting close to Jesus. Offer the suffering up to the Blessed Mother to give to her Son to use in any manner that he wants. And when you turn a suffering from the devil into a grace, he flees from that. Can't stay around that.
+
+[01:44:57] Art Bell:  
+Right.
+
+[01:44:57] Ralph Sarchie:  
+I don't know, Father, do you pray the Rosary every day?
 
 [01:44:59] Art Bell:  
-I'm sorry, he's gone. He got disconnected. Not by eye.
+I'm sorry, he's gone. He got disconnected.
+
+[01:45:01] Ralph Sarchie:  
+Ah, jeez.
+
+[01:45:02] Art Bell:  
+Not by eye.
 
 [01:45:03] Ralph Sarchie:  
 I hope he gets back. I hope he finds me on Facebook and gets back to me.
@@ -992,13 +1004,22 @@ I hope he gets back. I hope he finds me on Facebook and gets back to me.
 I hope so. I tried to pick up this person on Skype before, and they weren't there. Let's see if they are now. Hello. Going once, going twice, and once again gone. And I won't pick that one up again. Okay. Let's go to Bloomington, I believe, Illinois. Is that right?
 
 [01:45:28] Caller 8:  
-You got it. Yep. Good evening, Art. Good evening, Ralph.
+You got it. Yep. Good evening, Art.
+
+[01:45:29] Art Bell:  
+Hey there. Good-
+
+[01:45:30] Caller 8:  
+Good evening, Ralph.
 
 [01:45:30] Art Bell:  
 Good evening.
 
-[01:45:31] Caller 8:  
-Good evening. Hi there. My question is actually quite simple. I would love to hear a really scary demon story from you. Something that either shook your faith or convinced you that the devil is an extant, real life, malevolent entity that exercises influence on humankind, and I can take my answer off the air.
+[01:45:31] Ralph Sarchie:  
+Good evening.
+
+[01:45:32] Caller 8:  
+Hi there. My question is actually quite simple. I would love to hear a really scary demon story from you. Something that either shook your faith or convinced you that the devil is an extant, real life, malevolent entity that exercises influence on humankind, and I can take my answer off the air.
 
 [01:45:57] Art Bell:  
 All right, go ahead, Ralph. If you have such a story, feel free to tell it.
