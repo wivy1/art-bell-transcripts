@@ -2101,7 +2101,25 @@ Yes, Dan in Virginia. How are you doing?
 Fantastic. Did you know yesterday that the capital, the U.S. capital, was exorcised?
 
 [01:42:52] Art Bell:  
-Ah, yes, I heard that. Yes, I know that an exorcist went there, and I believe pointed a sword up toward the steps in a symbolic exorcism. And then, after the ceremony, he declared he failed. I bet I didn't hear. Yeah, he declared he failed, and you can't imagine that one simple ceremony, particularly on the steps of the Capitol, could cleanse all that is wrong there.
+Ah, yes, I heard that. Yes.
+
+[01:42:55] Caller 28 (Dan):  
+Yeah.
+
+[01:42:55] Art Bell:  
+I know that an exorcist went there, and I believe pointed a sword up toward the steps
+
+[01:43:01] Caller 28 (Dan):  
+Yeah.
+
+[01:43:01] Art Bell:  
+In a symbolic exorcism. And then, after the ceremony, he declared he failed.
+
+[01:43:09] Caller 28 (Dan):  
+I bet I didn't hear.
+
+[01:43:11] Art Bell:  
+Yeah, he declared he failed, and you can't imagine that one simple ceremony, particularly on the steps of the Capitol, could cleanse all that is wrong there.
 
 [01:43:20] Caller 28 (Dan):  
 Oh, I agree with that.
@@ -2113,13 +2131,31 @@ That's too many devils drive out all at once.
 I just thought it was incredible they even put it on the news.
 
 [01:43:27] Art Bell:  
-They did. Yeah. Yeah, it was one of those items they put on the news, and I thought how appropriate and honest that he would say he failed.
+They did.
+
+[01:43:28] Caller 28 (Dan):  
+Yeah.
+
+[01:43:29] Art Bell:  
+Yeah, it was one of those items they put on the news, and I thought how appropriate and honest that he would say he failed.
 
 [01:43:37] Caller 28 (Dan):  
-I agree. All right. Also, check with Stan Deyo on the earthquake and the bombs. All right. Okay.
+I agree.
+
+[01:43:38] Art Bell:  
+All right.
+
+[01:43:38] Caller 28 (Dan):  
+Also, check with Stan Deyo on the earthquake and the bombs.
+
+[01:43:44] Art Bell:  
+All right.
+
+[01:43:45] Caller 28 (Dan):  
+Okay, thanks.
 
 [01:43:46] Art Bell:  
-Thanks. All right. Thank you. Stan Deyo has a view on the earthquake and the bombs, huh? Guess I ought to do that. I'm Art Bell, and this is Coast to Coast AM.
+All right. Thank you. Stan Deyo has a view on the earthquake and the bombs, huh? Guess I ought to do that. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:45:20] Art Bell:  
 It well may be the Antichrist is located outside the country, right? Or he may be right here. So if the Antichrist is outside the country, then he needs to call me on the international line. You know, I never, I didn't, forgot about that. How could I have let that slip? The Antichrist could be in Canada. May well be in Canada. Antichrist could be in Australia, New Zealand, British Isles, Switzerland, anywhere, right? So I'll have to take Antichrist calls on the international line as well, which of course is available to you right now. You get the AT&T operator in whatever country you're in, Transylvania, and call 800-893-0903, and you'll get through. It's free call from anywhere in the world.

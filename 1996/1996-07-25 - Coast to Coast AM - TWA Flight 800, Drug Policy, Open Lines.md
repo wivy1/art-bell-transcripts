@@ -1276,7 +1276,25 @@ Sorry, I don't have a problem with that.
 But
 
 [01:16:58] Art Bell:  
-In the airline industry, it ought to be zero tolerance. Look, look, wait a minute. Okay. If if if I'm next week, I'm flying in a 747, right? Right. Let's say that one of my engines goes out, and let's say that we're going to make a crash landing somewhere, or we're going to go down in the sea. I'd just soon not have you drunk on your butt. I'd rather have you trying to help me get into the life raft and that sort of thing.
+In the airline industry, it ought to be zero tolerance. Look-
+
+[01:17:00] Caller 16:  
+If I were-
+
+[01:17:00] Art Bell:  
+Yeah, look, wait a minute now.
+
+[01:17:02] Caller 16:  
+Okay.
+
+[01:17:02] Art Bell:  
+If if if I'm next week, I'm flying in a 747, right?
+
+[01:17:05] Caller 16:  
+Right.
+
+[01:17:05] Art Bell:  
+Let's say that one of my engines goes out, and let's say that we're going to make a crash landing somewhere, or we're going to go down in the sea. I'd just soon not have you drunk on your butt. I'd rather have you trying to help me get into the life raft and that sort of thing.
 
 [01:17:23] Caller 16:  
 It's true, but it's not really a problem. And they've taken the chance of the whole policing of ourselves out of the, you know, our hands.
@@ -1285,22 +1303,31 @@ It's true, but it's not really a problem. And they've taken the chance of the wh
 Well, maybe because they found that wasn't working.
 
 [01:17:35] Caller 16:  
-Well, but the thing is, though, if I'm subjected to random drug and alcohol testing, why isn't the Clinton White House? None of the staffers were subjected to the FBI screen, which includes a drug screen. And why does Michael Irvin only get penalized five games, you know, for football? Yeah, which is more important, a football player or a flight attendant?
+Well, but the thing is, though, if I'm subjected to random drug and alcohol testing, why isn't the Clinton White House? None of the staffers were subjected to the FBI screen, which includes a drug screen. And why does Michael Irvin only get penalized five games, you know, for football?
+
+[01:17:53] Art Bell:  
+Yeah.
+
+[01:17:53] Caller 16:  
+You know, which is more important, a football player or a flight attendant?
 
 [01:17:56] Art Bell:  
 Flight attendant.
 
 [01:17:58] Caller 16:  
-Okay. How about a politician? I would love to see Teddy Kennedy randomly alcohol test.
+Okay. How about a politician? I would love to see Teddy Kennedy randomly-
+
+[01:18:00] Art Bell:  
+That's a-
+
+[01:18:01] Caller 16:  
+Alcohol test.
 
 [01:18:02] Art Bell:  
 That's yeah, that's a closer call. I appreciate your call. It's a closer call. You might suggest that politicians, by law, should be clear-headed when they're making decisions that affect the people of this country. That might be fair. But still, compared to a flight attendant or pilot or co-pilot or whatever, there's very little, actually, no contest there. East of the Rockies, you're on the air. Hi.
 
-[01:18:38] Caller 16:  
-Yeah,
-
 [01:18:38] Caller 17:  
-Tarrant.
+Yes, Art?
 
 [01:18:39] Art Bell:  
 Hello there.
@@ -1330,7 +1357,13 @@ And somehow it sounded like he said something that made you nervous, which you d
 Really? What was that?
 
 [01:18:59] Caller 17:  
-Well, one thing. After he mentioned his results on remote viewing regarding the Genesis story and Adam and Eve. Oh yes. You continually interrupted him every time he wanted to talk about anything of any substance.
+Well, one thing. After he mentioned his results on remote viewing regarding the Genesis story and Adam and Eve.
+
+[01:19:09] Art Bell:  
+Oh yes.
+
+[01:19:09] Caller 17:  
+You continually interrupted him every time he wanted to talk about anything of any substance.
 
 [01:19:17] Art Bell:  
 Well, how much of the program did you hear?
@@ -1345,9 +1378,13 @@ So how much of the program did you hear?
 I heard it until 5 o'clock.
 
 [01:19:30] Art Bell:  
-5 o'clock. All right. That would be 2 o'clock here. All right. That answers the question. And I'm going to tell you right now why I did what I did and what happened after you stopped listening. Okay. Now stop.
+5 o'clock. All right. That would be 2 o'clock here. All right. That answers the question. And I'm going to tell you right now why I did what I did and what happened after you stopped listening. Okay?
 
-Yeah, I understand that. Now when I'm on vacation, they're going to replay the last part of the segment of the Dr. Brown interview, the 2 hours that you missed. Okay.
+[01:19:45] Caller 17:  
+Because that's when it goes off the air.
+
+[01:19:45] Art Bell:  
+Now stop. Yeah, I understand that. Now when I'm on vacation, they're going to replay the last part of the segment of the Dr. Brown interview, the 2 hours that you missed. Okay.
 
 [01:19:58] Caller 17:  
 Mm-hmm.

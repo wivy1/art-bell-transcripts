@@ -3035,13 +3035,10 @@ Okay, you're more than welcome to do that. I believe anyone you talk to will tel
 Don't talk to me like some stupid idiot. I know what I'm talking about, and you don't know what you're talking about.
 
 [01:58:06] Unknown Speaker 20 (recording):  
-Okay, sir.
+Okay, sir. Well, um-
 
-[01:58:06] Caller 15 (recording):  
-Well.
-
-[01:58:09] Caller 15 (recording):  
-I just try to be nice to people. You shouldn't be nasty. You should be cooperative.
+[01:58:08] Caller 15 (recording):  
+And you should learn to be nice to people. You shouldn't be nasty. You should be cooperative.
 
 [01:58:13] Unknown Speaker 20 (recording):  
 I can't help you if I don't know how, sir.
@@ -3053,16 +3050,13 @@ Listen, don't talk to me that way. I'm a human being. I'm a person, and you don'
 Sir.
 
 [01:58:30] Caller 15 (recording):  
-Supervisor. I don't have to tell you why I want to talk to your supervisor. Who the hell do you think you are? You've got so many orders.
+Supervisor. I don't have to tell you why I want to talk to your supervisor. Who the hell do you think you are? You got some nerve!
 
 [01:58:40] Unknown Speaker 20 (recording):  
 Well, I apologize if I upset you, sir.
 
-[01:58:43] Caller 15 (recording):  
-Well,
-
 [01:58:43] Art Bell:  
-Yeah. You see, that is probably somebody who just installed a new operating system.
+Well, yeah. You see, that is probably somebody who just installed a new operating system.
 
 [01:58:50] Caller 16 (recording):  
 It was fine. And then I put.
@@ -3071,28 +3065,34 @@ It was fine. And then I put.
 Hey, ma'am, it's okay.
 
 [01:58:55] Caller 16 (recording):  
-No, it's not. I just failed my midterm because of the stupid machine. God, into a life saver. I was in a stupid mood, letting people hear this.
-
-[01:58:59] Unknown Speaker 21 (recording):  
-Okay.
-
-[01:59:01] Caller 16 (recording):  
-I can't get my computer to put anything but this one stupid paper. I can't.
+No, it's not because I just failed my midterm because of the stupid machine. God, into a life saver. Or because of stupid me letting people use it. Okay, I can't get my computer to print anything but this one stupid paper. I can't find-
 
 [01:59:13] Art Bell:  
-Okay. No, wait a minute. This one does require your understanding what you're hearing. I can see. This is a computer tech call from this woman who's obviously very upset. Now you might understand why when you find out she lost all of her data when her computer crashed. Now this is not so funny. I mean you could lose work that you've been working on for months or something like that. Here it is again.
+Okay. No, wait a minute. This one does require your understanding what you're hearing. I can see. This is a computer tech call from this woman who's obviously very upset. Now you might understand why when you find out she lost all of her data when her computer crashed. Now this is not so funny. I mean you could lose work that you've been working on for months or something like that. Here it is again. Now listen.
 
 [01:59:36] Caller 16 (recording):  
-Now it's fine. And then I put.
+It was fine. And then I put.
 
 [01:59:41] Unknown Speaker 21 (recording):  
 Hey, ma'am, it's okay.
 
 [01:59:42] Caller 16 (recording):  
-No, it's not because I just failed my midterm because of stupid me. God, into a life saver. I was a stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to shut down properly because it keeps saying there's a print monitor problem. And then this thing shows up. It's got all these button bar, button bar, button bar, button bar things on it. And I can't get that to shut down. And when that's on, all it does is continue to print the same paper over and over. And I can't even—
+No, it's not because I just failed my midterm because of the stupid machine. God, into a life saver. Or because of stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to
+
+[02:00:04] Unknown Speaker 21 (recording):  
+Okay.
+
+[02:00:04] Caller 16 (recording):  
+Shut down properly
+
+[02:00:06] Unknown Speaker 21 (recording):  
+Okay.
+
+[02:00:06] Caller 16 (recording):  
+Because it keeps saying there's a print monitor problem. And then this thing shows up. It's got all these button bar, button bar, button bar, button bar things on it. And I can't get that to shut down. And when that's on, all it does is continue to print the same paper over and over. And I can't even—
 
 [02:00:23] Unknown Speaker 21 (recording):  
-Okay, ma'am.
+Okay. Okay, ma'am.
 
 [02:00:24] Caller 16 (recording):  
 What?
