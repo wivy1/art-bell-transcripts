@@ -2411,7 +2411,7 @@ I'll never forget what I saw.
 And you're not suffering, you know, from some delusion or it wasn't a dream?
 
 [02:17:38] Caller 21 (Diane):  
-No, no, no. And when I was back in the park, I just walked quietly home, not shaken, but just something that had happened to me. And then, in the 20 years of having out-of-body experiences, I realized
+No, no, no. And when I was back in the park, I just walked quietly home, not shaken, but just something that had happened to me. And then, in the 20 years of having out-of-body experiences, I realized the mystery of
 
 [02:17:54] Art Bell:  
 That you had had one.

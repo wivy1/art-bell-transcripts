@@ -2347,10 +2347,16 @@ Well, you know that's another scenario. King of Terror is not just global warmin
 Right, right. Yeah, I was just curious because you know I've listened to people's speculations prior to and after, and that sort of seemed to fit the time frame. And I was just wondering about that. Thanks.
 
 [03:25:14] Art Bell:  
-All right, you bet. On the other hand, if you have a large portion of the world looking at the sky at a phenomenal event, that is to say, the eclipse of our sun, was phenomenal. You're going to have a number of people who are going to see really what seem to be anomalous things because people don't look at the sky very frequently. Trust me, if you spend a couple hours a day out there looking at the sky, you're going to see a lot of strange stuff. Especially if you live out near where I live. So
+All right, you bet. On the other hand, if you have a large portion of the world looking at the sky at a phenomenal event, that is to say, the eclipse of our sun, was phenomenal. You're going to have a number of people who are going to see really what seem to be anomalous things because people don't look at the sky very frequently. Trust me, if you spend a couple hours a day out there looking at the sky, you're going to see a lot of strange stuff.
+
+[03:25:45] John Hogue:  
+It's true.
+
+[03:25:46] Art Bell:  
+Especially if you live out near where I live. So-
 
 [03:25:49] John Hogue:  
-even in Seattle, there's some amazing stuff.
+Well, even in Seattle, there's some amazing stuff.
 
 [03:25:52] Art Bell:  
 Oh, I know.

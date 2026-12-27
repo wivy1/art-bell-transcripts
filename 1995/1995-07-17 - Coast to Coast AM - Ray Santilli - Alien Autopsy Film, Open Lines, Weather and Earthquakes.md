@@ -2436,10 +2436,10 @@ Yes.
 And the host was asking him what he thought would be the outcome of Bosnia and so forth. And this fellow, who's very famous, said, "I'm not sure yet what policy the Clintons will adopt." Now, I happened to tape that show, so I know I wasn't in the Twilight Zone. And he is too well-versed; he's been around for quite a few years. He would have said the Clinton administration. He said the Clintons, as in two presidents, and I thought it was very interesting.
 
 [02:15:47] Art Bell:  
-No, no. Maybe
+No, no.
 
 [02:15:48] Caller 32:  
-We should listen to that again.
+Maybe we should listen to that again.
 
 The final thing is this: you talk often about the quickening.
 

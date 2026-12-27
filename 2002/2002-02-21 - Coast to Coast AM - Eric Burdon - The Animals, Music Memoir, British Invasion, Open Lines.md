@@ -572,10 +572,10 @@ Okay.
 I remember hearing you talk about some really, really great pizza sauce.
 
 [00:32:51] Art Bell:  
-Oh yes. Found
+Oh yes.
 
 [00:32:52] Caller 7:  
-A long time ago.
+You found a long time ago?
 
 [00:32:53] Art Bell:  
 Oh yes, it's called Pizza Punch. Yes.
@@ -584,10 +584,10 @@ Oh yes, it's called Pizza Punch. Yes.
 Yeah.
 
 [00:32:56] Art Bell:  
-Well,
+Uh-huh.
 
 [00:32:56] Caller 7:  
-I was wondering when you're gonna when you might start marketing that stuff so the rest of us can try it.
+Well, I was wondering when you're gonna when you might start marketing that stuff so the rest of us can try it.
 
 [00:33:01] Art Bell:  
 Oh, I don't know. You know, we just it's one of those things that's been sort of on the back burner. It's an incredible. We discovered it in France, little Italian restaurant in Paris. My wife and I. My wife is really, really good at deciding what's in things, and they had the ingredients of this in the bottle, and she just sat there and slowly identified the ingredients. Came back home, made it. By God, she nailed it right on the head. It's the most incredible stuff on a pizza you've ever tasted. We took it. We made some just for fun and took it to a local pizza parlor, and they went berserk over it, totally berserk. And then we sort of just backed away for a while. We've had so much other stuff going on in our life that we haven't pursued it. But that doesn't mean we won't someday. So the answer is, I don't know right now. I can't tell you. We've got so much else going on that it'd be hard to fit in. But maybe we'll get there.

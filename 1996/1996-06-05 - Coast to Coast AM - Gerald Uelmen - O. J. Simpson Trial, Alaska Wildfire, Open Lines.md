@@ -1137,13 +1137,13 @@ In Anchorage, yeah.
 Yes, sir.
 
 [01:51:35] Caller 16:  
-Pretty scarier. I wouldn't advise anyone who's making any travel plans to come up here.
+Pretty scary here. I wouldn't advise anyone who's making any travel plans to come up here.
 
 [01:51:40] Art Bell:  
-Well, it doesn't sound like its normal self. No, it's it's
+Well, it doesn't sound like its normal self.
 
 [01:51:44] Caller 16:  
-The winds. If the winds die down, which doesn't look like, it's pretty unbelievable.
+No, it's- well, it's the winds. If the winds die down, which doesn't look like, it's pretty unbelievable.
 
 [01:51:50] Art Bell:  
 Well, what's really scary is it's so early in the season.
@@ -1158,15 +1158,19 @@ I mean, without rain, what's it going to be like mid August?
 Right, it's not going to get any rain. It's the winds are too high and it's just it's blowing it out. It's almost uncontrollable. They don't know what to do.
 
 [01:52:08] Art Bell:  
-That's what I'm hearing. Uncontrollable, and
+That's what I'm hearing. Uncontrollable.
 
 [01:52:10] Caller 16:  
-They've got scare in their voices, and that's not good.
+And they've got scare in their voices, and that's not good.
 
-One more thing.
+[01:52:14] Art Bell:  
+God. What-
+
+[01:52:15] Caller 16:  
+One more thing, Art.
 
 [01:52:16] Art Bell:  
-Wait, what is the forecast now? Do you know?
+What- wait, what is the forecast now? Do you know?
 
 [01:52:19] Caller 16:  
 Forecast is they say the winds might die down in a couple days, but right now they're not.

@@ -2047,10 +2047,10 @@ All right, let me do this. If somebody will send me a photograph of it, be assur
 Oh, okay.
 
 [02:41:15] Art Bell:  
-All right, will
+All right.
 
 [02:41:16] Caller 17 (Scott):  
-Be great.
+That would be great.
 
 [02:41:16] Art Bell:  
 And they will if I make the request. If somebody has it, they'll send it to me. Thank you very much, and I'll look forward to getting that photograph. West of the Rockies, you're on the air with Doctor Levison. Hi.

@@ -1489,13 +1489,19 @@ All right, there you are.
 It is. Only I did try one more time about five years ago, and I even picked another one of his books. I thought, well, well.
 
 [01:37:53] Art Bell:  
-And then, all right. So look, we gotta go, but same
+And then, all right. So look, we gotta go, but-
 
 [01:37:55] Caller 25 (Velma):  
-Thing happens.
+And the same thing happens.
 
 [01:37:56] Art Bell:  
-I understand. So the answer is, Velma, it's absolutely true. Absolute truth. Well, the panel got you. They said it was true. You told it too well. We'll be right back.
+I understand. So the answer is, Velma, it's absolutely true.
+
+[01:37:59] Caller 25 (Velma):  
+Absolute truth.
+
+[01:38:00] Art Bell:  
+Well, the panel got you. They said it was true. You told it too well. We'll be right back.
 
 [01:38:46] Art Bell:  
 This is a big favor from Jim in Honolulu, Honolulu. After a quick review of all the SatTrac orbital predictions for the Tethered Satellite System TSS, Florida is the best place to observe on Thursday, March 7th, today. The best pass over Florida should be at 5:53 a.m. and last for about 10 minutes. Here are some details if you're interested. From Jacksonville, Florida, 32 degrees, 32.3 above the horizon at the peak. Miami will be 87.1 above at the peak, and Orlando 46.7 at the peak. Note that in Miami, it will be directly overhead at about 5:58 a.m. Eastern Standard Time. A pair of binoculars makes it even more interesting. Art, I've seen this thing, and it's worth missing breakfast for just a glimpse. Hope to hear the impressions of some of your lucky Florida listeners. And now to our Truth or Trash line. Hello there.

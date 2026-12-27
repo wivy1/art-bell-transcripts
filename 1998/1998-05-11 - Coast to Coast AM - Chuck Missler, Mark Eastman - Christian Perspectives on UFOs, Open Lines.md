@@ -1369,10 +1369,13 @@ Yeah, I am not 100% convinced either way. I've had an awful lot of people that h
 But doesn't the whole concept, your concept of DNA deterioration, work pretty well with the concept of abduction?
 
 [01:48:58] Mark Eastman:  
-Well, we yes, in fact, we talk about that extensively, and Chuck has made some startling discoveries in the Book of Genesis, chapter 6, that give gave us some disturbing, very disturbing insights on what may be going on. We may be seeing the return of the days of Noah, where interdimensional beings in the days of Noah tweaked with the DNA of modern of mankind and produced hybrid beings.
+Well, we yes, in fact, we talk about that extensively, and Chuck has made some startling discoveries in the Book of Genesis, chapter 6, that give gave us some disturbing, very disturbing insights on what may be going on. We may be seeing the return of the days of Noah, where interdimensional beings in the days of Noah tweaked with the DNA of modern of mankind and produced hybrid beings then.
 
 [01:49:27] Art Bell:  
-Then yes, but at that time, is it not written that it was done in the physical? In other words,
+Yes, but at that time, is it not written that it was done in the physical? In other words,
+
+[01:49:33] Mark Eastman:  
+Yes.
 
 [01:49:33] Chuck Missler:  
 Yes, I believe
@@ -1380,14 +1383,20 @@ Yes, I believe
 [01:49:34] Art Bell:  
 That what we then called angels,
 
-[01:49:36] Chuck Missler:  
-Yes, yeah, Art
+[01:49:36] Mark Eastman:  
+Yes.
+
+[01:49:37] Chuck Missler:  
+Yeah, Art
 
 [01:49:37] Art Bell:  
 Interacted on a physical level with Earth women.
 
+[01:49:41] Mark Eastman:  
+Yes.
+
 [01:49:41] Chuck Missler:  
-Yes, certainly so, and I think, Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis 6 and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
+Apparently so, and I think, Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis 6 and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
 
 [01:50:37] Art Bell:  
 Yeah.

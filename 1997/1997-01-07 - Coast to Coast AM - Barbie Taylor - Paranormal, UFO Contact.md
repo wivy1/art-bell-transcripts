@@ -725,13 +725,25 @@ Yes, yeah.
 Okay.
 
 [01:00:15] Caller 4 (Floyd Holmes):  
-When I got home, okay, I lived in two places in St. Louis. Okay, one was in a place called Dago Hill, and the other place was down in Cherokee area. Okay, the latter place, which was Cherokee, the Cherokee house was sitting up on Dago Hill, and I, it's like I'm sitting there scratching my head. You know what's going on? I couldn't figure it out. It wasn't quite clicking. A few, you know, a few people were, you know, doing things that, you know, real out-of-the-ordinary stuff, and just couldn't figure out. Anyway, as things went on, my boss gave me a trip to Canada, okay, to the Thousand Islands. I thought this was even getting weirder, like you know, out
+When I got home, okay, I lived in two places in St. Louis. Okay, one was in a place called Dago Hill, and the other place was down in Cherokee area. Okay, the latter place, which was Cherokee, the Cherokee house was sitting up on Dago Hill, and I, it's like I'm sitting there scratching my head. You know what's going on? I couldn't figure it out. It wasn't quite clicking. A few, you know, a few people were, you know, doing things that, you know, real out-of-the-ordinary stuff, and just couldn't figure out. Anyway, as things went on, my boss gave me a trip to Canada, okay, to the Thousand Islands. I thought this was even getting weirder, like you know-
 
 [01:01:15] Art Bell:  
-Of character for my boss. Yes. I understand.
+Out of character for my boss.
+
+[01:01:17] Caller 4 (Floyd Holmes):  
+Yes.
+
+[01:01:18] Art Bell:  
+I understand.
 
 [01:01:19] Caller 4 (Floyd Holmes):  
-And so, me and my friend went to the Thousand Islands. And we arrived on the island that had the castle on it, and took the tour. Somehow I got separated from my friend, and I was down in like a loading dock area. And from around, from a distance, I saw this vehicle. Now the other guy mentioned a truck, and this was a truck, and it was heading right for me.
+And so, me and my friend went to the Thousand Islands.
+
+[01:01:25] Art Bell:  
+Right.
+
+[01:01:25] Caller 4 (Floyd Holmes):  
+And we arrived on the island that had the castle on it, and took the tour. Somehow I got separated from my friend, and I was down in like a loading dock area. And from around, from a distance, I saw this vehicle. Now the other guy mentioned a truck, and this was a truck, and it was heading right for me.
 
 [01:01:52] Art Bell:  
 Yeah.

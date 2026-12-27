@@ -3041,10 +3041,10 @@ Right. So in his own way, Rush is a policy wonk on the right as much as Mr. Clin
 Make for a hell of a fight.
 
 [02:43:17] Art Bell:  
-Ah, would it be worth the price of admission? Just
+Ah, wouldn't it? Would it be- it'd be worth the price of admission. Just like-
 
 [02:43:20] Caller 41 (Mike):  
-Like probably even better than Newt Gingrich.
+Probably even better than Newt Gingrich.
 
 [02:43:22] Art Bell:  
 That's that was on the tip of my tongue. Wonderful, sir. Thank you.
