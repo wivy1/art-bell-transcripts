@@ -328,7 +328,13 @@ Immediately seeing him hit the ground.
 You thought he was dead?
 
 [00:13:21] Mike Rogers:  
-Well, he looked dead flying through the air, and he sure looked dead when he hit the ground on his back. He didn't- didn't even flinch, didn't make a motion when he hit the ground. Stuff rolled up around him, and we were- we were headed down the road.
+Well, he looked dead flying through the air, and he sure looked dead when he hit the ground on his back. He didn't- didn't even flinch, didn't make a motion when he hit the ground.
+
+[00:13:29] Art Bell:  
+Okay, so-
+
+[00:13:29] Mike Rogers:  
+Stuff rolled up around him, and we were- we were headed down the road.
 
 [00:13:33] Art Bell:  
 I can imagine you were, and you say it was almost immediate. You didn't want to end up like you thought he was.
@@ -345,11 +351,14 @@ If they could have actually taken footage of that truck going down the road, it 
 [00:13:56] Art Bell:  
 Wow.
 
+[00:13:57] Mike Rogers:  
+Yeah.
+
 [00:13:58] Art Bell:  
 And then- then careening is the right word, hitting things.
 
 [00:14:00] Mike Rogers:  
-Oh, yeah.
+Oh, yeah. Mm-hmm.
 
 [00:14:01] Art Bell:  
 Oh really?

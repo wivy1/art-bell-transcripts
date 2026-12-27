@@ -247,11 +247,15 @@ There is a big move in Washington now. Republican move primarily for a balanced 
 I think it's going to be at the end of the day a frustrating fight. I don't think it's going to make it this time, but I do hope that the advocates of the balanced budget amendment put with it something that I think would help attract support, certainly from the American public, and that is couple it with something they proposed last year, and that is a tax limitation amendment. That if you have this balanced budget amendment, you want to be sure that the Washington politicians don't use it as an excuse to raise your taxes. So have a provision in there that you need three fifths or two thirds of a vote of Congress to raise your taxes. That way, if they have the balanced budget amendment, they're going to look at the spending side rather than trying to take more money out of your pocket.
 
 [00:25:30] Art Bell (recording):  
-Where would the Social Security business come into play here? In other words, presently we're using those funds in effect to mask the size of the deficit.
+Where would the Social Security business come into play here? In other words, presently we're using those funds in effect to mask the size of the deficit, aren't we?
 
 [00:25:40] Steve Forbes (recording):  
 You bet.
 
+[00:25:41] Art Bell (recording):  
+Uh-huh.
+
+[00:25:42] Steve Forbes (recording):  
 Well, this is where they have to be very careful on how they do what they call the enabling legislation. That is translating an amendment into real law, because as you know, Washington the way it keeps its books is a way that no private corporation would be allowed to do. They take those Social Security monies, and if they have a surplus, which with the baby boomer generation you have it for a few years, and they immediately go out and spend it and give the trust fund these IOUs with interest rates that are below market, the subsidy of the debt. That's why the national debt always goes up more than the budget deficit by a factor of almost two to one. Because that money is borrowed, that is not real revenues. So they counted as revenues and then they counted as borrowings. It's a wacky way to do it.
 
 [00:26:34] Art Bell (recording):  
@@ -1674,19 +1678,22 @@ All right.
 I used to live a catty corner and a on the other side of the block from where Nicole and Ron were murdered, and I was there that night. But my mom had passed away. I don't know a couple years before that, but I was still very depressed about it. And I saw two vehicles leave the scene. One was the white Bronco, and you know, and I followed them. I saw them across the street.
 
 [01:24:31] Art Bell:  
-Evon, come on now. If you'd done all this, you should have been in contact with.
+Evon, come on now. If you'd done all this, you should have been in contact with-
 
 [01:24:35] Caller 23 (David):  
 I have.
 
 [01:24:36] Art Bell:  
-Yeah.
+You have? Who-
 
 [01:24:36] Caller 23 (David):  
-I'm a lousy witness because of my memory problems at that time, being depressed.
+But I'm a lousy witness because of my memory problem at that time, being depressed.
 
 [01:24:42] Art Bell:  
 Uh huh.
+
+[01:24:43] Caller 23 (David):  
+I-
 
 [01:24:43] Art Bell:  
 So they didn't want to use you.
@@ -1694,20 +1701,59 @@ So they didn't want to use you.
 [01:24:45] Caller 23 (David):  
 That's right.
 
+[01:24:46] Art Bell:  
+Hmm.
+
+[01:24:47] Caller 23 (David):  
+Anyway-
+
 [01:24:47] Art Bell:  
-Anyway, you could have turned the case.
+Gee, you could have turned the case.
 
 [01:24:49] Caller 23 (David):  
-I definitely could have, but I was just so depressed that I just. Anyway, I'm glad that your mom is around. I'm glad and I'm glad for that. And I did have one quick question for her. All right. I appreciate they get that off my chest too. What? Or what? What? When did he first show interest in radio? Oh.
+I definitely could have, but I was just so depressed that I just. Anyway, I'm glad that your mom is around. I'm glad and I'm glad for that. And I did have one quick question for her.
+
+[01:24:59] Art Bell:  
+All right.
+
+[01:25:00] Caller 23 (David):  
+I appreciate they get that off my chest too.
+
+[01:25:02] Art Bell:  
+Go ahead.
+
+[01:25:04] Caller 23 (David):  
+What? Or what? What? When did he first show interest in radio?
+
+[01:25:08] Jane Bell:  
+Oh.
 
 [01:25:08] Art Bell:  
 All right.
 
 [01:25:09] Jane Bell:  
-When did he first show interest? Oh, it goes way back. I could go back to three years old when he was fooling around with my electrical appliances, cutting the plugs off and so forth. But his first real interest was ham radio. Started at about twelve. In the twelve.
+When did he first show interest?
+
+[01:25:11] Art Bell:  
+Interest. Yeah, that's right.
+
+[01:25:12] Jane Bell:  
+Oh, it goes way back. I could go back to three years old when he was fooling around with my electrical appliances, cutting the plugs off and so forth.
+
+[01:25:21] Art Bell:  
+Mm-hmm.
+
+[01:25:22] Jane Bell:  
+But his first real interest was ham radio. Started at about twelve, didn't it? Twelve?
 
 [01:25:28] Art Bell:  
-About 12. I think you drove me to Philadelphia, where I took my first ham test.
+About 12. I think you drove me-
+
+[01:25:30] Jane Bell:  
+To Philadelphia.
+
+[01:25:31] Art Bell:  
+To Philadelphia, where I took my first ham test, right?
 
 [01:25:32] Jane Bell:  
 That's right, and he went on from there until he finally got his general license. And I don't know what after that.
@@ -1718,17 +1764,26 @@ Advanced.
 [01:25:39] Jane Bell:  
 Advanced.
 
-[01:25:41] Art Bell:  
-So I've been a ham all those years, consistently. Yeah,
+[01:25:40] Art Bell:  
+Yeah. Mm-hmm. So I've been a ham all those years, consistently. Have held a license.
 
 [01:25:45] Jane Bell:  
-You still are.
+Yeah. You still are.
 
 [01:25:46] Art Bell:  
-Yeah. I really did do a lot of strange things when I was young. I electrified people and blew things up. West of the Rockies, you're on the air with Art Bell and Ma Bell.
+Yeah. I really did do a lot of strange things when I was young. I electrified people and blew things up. West of the Rockies, you're on the air with Art Bell and Ma Bell. Hello.
 
 [01:25:58] Caller 24:  
-Hello. Oh, hello, Mrs. Bell. Hi, Art. Hi. Hi. If your son hadn't been Art and he had been O.J. or President Clinton, would you still love him?
+Oh, hello, Mrs. Bell. Hi, Art.
+
+[01:26:01] Art Bell:  
+Hi.
+
+[01:26:01] Jane Bell:  
+Hi.
+
+[01:26:02] Caller 24:  
+If your son hadn't been Art and he had been O.J. or President Clinton, would you still love him?
 
 [01:26:11] Jane Bell:  
 Of course. Doesn't a mother always love her child? I think so. I mean, I can't speak for all the mothers in the world, but
@@ -1794,7 +1849,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:30:19] Art Bell:  
-Exactly what it is. Good morning, everybody. I'm Art Bell. The O.J. Simpson civil trial results are in, and the verdict is pay up. The rest of the verdict will be considered beginning Thursday. That's the big news. President's State of the Union address. I don't know how big the news is there. Not too much comment on it. My mom is here, and for the next half hour, we are going to continue to take questions from the audience from my mom. That'd be Ma Bell, I guess. So we'll get back to that in a moment. All right. Well, my mom is here. Her real name is Jane, by the way, but everybody calls her Ma Bell, and so we'll call her Ma Bell. And here's a fax. Dear Art and Ma. Please, please, please, let's not talk about the O.J. civil trial any more than we have to. I have a question for your mom. Art idiots. What is the funniest thing your son ever did around the household? See, can they ask minor questions, non-embarrassing questions? No. So what is the funniest thing I ever did around the house?
+Exactly what it is. Good morning, everybody. I'm Art Bell. The O.J. Simpson civil trial results are in, and the verdict is pay up. The rest of the verdict will be considered beginning Thursday. That's the big news. President's State of the Union address. I don't know how big the news is there. Not too much comment on it. My mom is here, and for the next half hour, we are going to continue to take questions from the audience from my mom. That'd be Ma Bell, I guess. So we'll get back to that in a moment. All right. Well, my mom is here. Her real name is Jane, by the way, but everybody calls her Ma Bell, and so we'll call her Ma Bell. And here's a fax. "Dear Art and Ma. Please, please, please, let's not talk about the O.J. civil trial any more than we have to. I have a question for your mom, Art." Idiots. "What is the funniest thing your son ever did around the household?" See, can they ask minor questions, non-embarrassing questions? No. So what is the funniest thing I ever did around the house?
 
 [01:31:28] Jane Bell:  
 Well, there were lots of them, but one thing I remember was when you were about two years old, and I put you down for your nap in the afternoon, and put the hook on the door because you had a tendency to climb out of your crib and take off.
