@@ -1376,7 +1376,13 @@ Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different tim
 He was an inmate?
 
 [01:53:54] Unknown Speaker 1 (recording):  
-Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times. And he talks about the dungeon.
+Yeah.
+
+[01:53:55] Art Bell:  
+God.
+
+[01:53:55] Unknown Speaker 1 (recording):  
+Four different times, and he talks about the dungeon. So we know that. Four different times. And he talks about the dungeon. So we know-
 
 [01:54:02] Art Bell:  
 Oh, God, that's awful.

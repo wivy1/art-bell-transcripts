@@ -218,10 +218,10 @@ I saw it vividly. I saw what happened to my mobile home where I was living.
 What did happen to it?
 
 [00:14:00] Caller 1 (Reba) (recording):  
-It was destroyed. It was destroyed.
+It was destroyed. It was destroyed. And-
 
 [00:14:02] Art Bell (recording):  
-And far more mobile pieces.
+Far more mobile pieces.
 
 [00:14:03] Caller 1 (Reba) (recording):  
 There wasn't. It was flat. I mean, it went down a hill and it was flat. And the funny thing was that when they disconnected my mobile home from the foundation,
@@ -230,10 +230,10 @@ There wasn't. It was flat. I mean, it went down a hill and it was flat. And the 
 Yes.
 
 [00:14:17] Caller 1 (Reba) (recording):  
-That very night, there was a five-point quake in Auburn, and my mobile home slid back and forth on the bricks, you know, the big the bricks that are underneath it.
+That very night, there was a five-point quake in Auburn, and my mobile home slid back and forth on the bricks, you know, the big the bricks that are underneath it, support.
 
 [00:14:31] Art Bell (recording):  
-Yes, yes, yes.
+Yes, yes. Mm-hmm.
 
 [00:14:31] Caller 1 (Reba) (recording):  
 Scared the living daylights out of us so bad we didn't spend the night in the house. And but no, that is what I saw, and I've seen it over and over, and every time I see it, every year that goes by, it's like I'm closer to the leaf on the alder trees, and it's like I couldn't be any closer now than if I became the leaf. So, and I do believe that it's possible that Popo is involved in this. All I know is that what is it? We will feel it all the way over here.
@@ -245,10 +245,16 @@ Well, that might be enough for me.
 So,
 
 [00:15:07] Art Bell (recording):  
-I think I'd probably get out myself.
+I think I'd probably-
 
 [00:15:09] Caller 1 (Reba) (recording):  
-It was serious. Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.
+It was serious.
+
+[00:15:10] Art Bell (recording):  
+Get out myself.
+
+[00:15:11] Caller 1 (Reba) (recording):  
+Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.
 
 [00:15:22] Art Bell (recording):  
 And you now believe it to be very close.
