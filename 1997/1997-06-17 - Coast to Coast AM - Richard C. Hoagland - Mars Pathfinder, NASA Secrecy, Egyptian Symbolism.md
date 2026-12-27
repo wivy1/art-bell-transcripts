@@ -2048,16 +2048,58 @@ Well, you are presupposing though that though you won't tell it, though you can'
 There's no magic here. They'll use the thrusters. All right.
 
 [02:41:02] Art Bell:  
-I understand. My question is, what will the cover story be? Okay, I don't care how they do it. What you're saying is they will do it. The method, I don't care. You're saying they will do it.
+I understand.
+
+[02:41:03] Richard C. Hoagland:  
+The question is-
+
+[02:41:03] Art Bell:  
+No, I don't-
+
+[02:41:04] Richard C. Hoagland:  
+what will the cover story be?
+
+[02:41:05] Art Bell:  
+Okay, I don't care how they do it. What you're saying is they will do it. The method, I don't care. You're saying they will do it.
 
 [02:41:11] Richard C. Hoagland:  
-If this pattern is as robust as, and when you said opinion, no, this is not opinion. Look, I have run these numbers, these landing site calculations, past the people who got us to the moon, who are willing to stand front and center and be identified. They're not. They don't want to be anonymous. They want to be identified out there so their colleagues can analyze this data from a data point of view. They're the ones that affirm to me that for this pattern to be repeated over and over again, it can't be accidental.
+If this pattern is as robust as, and when you said opinion, no, this is not opinion. Look, I have run these numbers, these landing site
+
+[02:41:19] Art Bell:  
+Yep.
+
+[02:41:19] Richard C. Hoagland:  
+calculations, past the people who got us to the moon,
+
+[02:41:23] Art Bell:  
+Mm-hmm.
+
+[02:41:23] Richard C. Hoagland:  
+who are willing to stand front and center and be identified. They're not. They don't want to be anonymous. They want to be identified out there so their colleagues can analyze this data from a data point of view. They're the ones that affirm to me that for this pattern to be repeated over and over and over and over and over again,
+
+[02:41:41] Art Bell:  
+Mm-hmm.
+
+[02:41:41] Richard C. Hoagland:  
+it can't be accidental.
 
 [02:41:42] Art Bell:  
-Yes, there are a lot of rocks that make up your yellow brick road, and you're a long way down it right now.
+Yes, there are-
+
+[02:41:43] Richard C. Hoagland:  
+It had to have been intentional.
+
+[02:41:43] Art Bell:  
+there are a lot of rocks that make up your yellow brick road, and you're a long way down it right now.
 
 [02:41:48] Richard C. Hoagland:  
-Yep. And the next conclusion is if this has any projective meaning, they're not going to miss the biggie, which is what it's all pointing toward, which is at some point, this story has to come to a catharsis. There has to be a climax. There has to be a point to 30, 40 years of weirdness and skullduggery and sneaking around in the bushes and not telling people the truth while taking billions and billions from their pockets. That may be this summer with a seminal event, which would be if this thing lands at Cydonia, and we get to see it on television, and the ones that want to hide it don't succeed. Then a whole new era, a whole new day, a new phoenix will be born, that will begin a transformation of Homo sapiens on this planet and a reconnection with an awful lot of mystery that currently most people aren't even aware of.
+Yep. Yep.
+
+[02:41:49] Art Bell:  
+And-
+
+[02:41:50] Richard C. Hoagland:  
+And the next conclusion is if this has any projective meaning, they're not going to miss the biggie, which is what it's all pointing toward, which is at some point, this story has to come to a catharsis. There has to be a climax. There has to be a point to 30, 40 years of weirdness and skullduggery and sneaking around in the bushes and not telling people the truth while taking billions and billions from their pockets. That may be this summer with a seminal event, which would be if this thing lands at Cydonia, and we get to see it on television, and the ones that want to hide it don't succeed. Then a whole new era, a whole new day, a new phoenix will be born, that will begin a transformation of Homo sapiens on this planet and a reconnection with an awful lot of mystery that currently most people aren't even aware of.
 
 [02:42:49] Art Bell:  
 Richard?

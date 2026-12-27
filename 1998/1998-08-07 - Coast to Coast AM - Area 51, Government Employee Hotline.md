@@ -910,10 +910,22 @@ I was involved in the general day-to-day operations through the base ops, schedu
 Really?
 
 [00:37:58] Caller 7 (Fred):  
-Yeah. Qualifying for using the airspace of the box, the of course, the Nellis Air Force Base. If something people don't usually notice about that was, we actually controlled the airspace on the whole
+Yeah. Qualifying for using the airspace of the box, the of course, the Nellis Air Force Base. If something people don't usually notice about that was, we actually controlled the airspace on the whole range.
 
 [00:38:15] Art Bell:  
-Well aware of that. How much airspace actually is controlled above Area 51?
+Oh, I'm well aware of that.
+
+[00:38:17] Caller 7 (Fred):  
+Okay, and-
+
+[00:38:17] Art Bell:  
+How much-
+
+[00:38:18] Caller 7 (Fred):  
+and then when-
+
+[00:38:18] Art Bell:  
+How much airspace actually is controlled above Area 51?
 
 [00:38:22] Caller 7 (Fred):  
 You know that's difficult to say, but you know the box we're talking about was 10 by 10, 10 miles by 10 miles.
@@ -964,10 +976,34 @@ No, absolutely not. There's there was one facility, a small bunker out there, ab
 Are there three large hangars at Area 51?
 
 [00:41:39] Caller 7 (Fred):  
-There are. There's one huge hangar. There are a couple other small ones there, smaller than that. But generally speaking, the hangars are nothing bigger than what you could put a average jet fighter in, or something of that size.
+There are. There's one huge hangar.
+
+[00:41:45] Art Bell:  
+Mm-hmm.
+
+[00:41:46] Caller 7 (Fred):  
+There are a couple other small ones there, smaller than that. But generally speaking, the hangars are nothing bigger than what you could put a average jet fighter in,
+
+[00:41:58] Art Bell:  
+Mm-hmm.
+
+[00:41:58] Caller 7 (Fred):  
+or something of that size.
 
 [00:42:00] Art Bell:  
-You're in Las Vegas, just over the hill from me. You know exactly where I am in Pahrump, right?
+All right. You're in Las Vegas,
+
+[00:42:03] Caller 7 (Fred):  
+Mm-hmm.
+
+[00:42:03] Art Bell:  
+just over the hill from me. You know exactly where I am
+
+[00:42:05] Caller 7 (Fred):  
+Sure.
+
+[00:42:05] Art Bell:  
+in Pahrump, right?
 
 [00:42:06] Caller 7 (Fred):  
 Oh, exactly.

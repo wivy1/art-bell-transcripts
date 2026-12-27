@@ -89,7 +89,7 @@ Exactly, when I first enlisted. Okay. A lot of people have asked me since the st
 Well, I remember the recruiters. Now the recruiters would, of course, give you a battery of tests and determine that you were qualified to go into the service, and then would give you a battery of tests to determine what you would best be suited for.
 
 [00:10:09] Dan Sherman:  
-Well, actually, my test scores I qualified for every job the Air Force had at the time, and so I was going into another career field, and I really can't remember what that career field was at the time. But I just wanted to go in the military. I didn't care, you know, actually specifically in the Air Force because earlier on in my childhood I knew an SR-71 was really familiar with, and he very much was very encouraging to go into the military or go into the Air Force. So anyway, ever since I was a child, I wanted to go in the Air Force. So the paperwork got kind of messed up, and I did actually go into the security police career field. But then there were some influencing factors throughout my security police stay that led me to the electronic intelligence career field, and then it just kind of progressed from there.
+Well, actually, my test scores I qualified for every job the Air Force had at the time, and so I was going into another career field, and I really can't remember what that career field was at the time. But I just wanted to go in the military. I didn't care, you know, actually specifically in the Air Force because earlier on in my childhood I knew an SR-71 pilot who I was really familiar with, and he very much was very encouraging to go into the military or go into the Air Force. So anyway, ever since I was a child, I wanted to go in the Air Force. So the paperwork got kind of messed up, and I did actually go into the security police career field. But then there were some influencing factors throughout my security police stay that led me to the electronic intelligence career field, and then it just kind of progressed from there.
 
 [00:10:59] Art Bell:  
 Well, that is exactly how it happens. Then when I went in to the Air Force specifically wanted to go into the Air Force, had a deep electronics background, and qualified in every way except for little test, they would give you regarding color blindness. I've got a slight bit of color blindness, and that ruled me out for electronics. So I ended up being a medic in the Air Force. So I'm well familiar with how it kind of gets screwed up at the beginning. There, thank you very much.
@@ -245,22 +245,28 @@ As it was explained to me, there many thousands of people who were genetically m
 So, in other words, you had been genetically managed at some point in your life prior to going into the Air Force. Is that correct?
 
 [00:22:09] Dan Sherman:  
-Oh yeah, actually, let me finish that. I guess the genetic experimentation began in 1960. My mother had been, or that's what he said anyway. He said my mother was abducted in I can't remember the initial abduction. I think it was 61, something like that, and then when the actual genetic manipulation or genetic management phase started in 1963, they actually took my mother again and while I was in the womb, genetically managed my DNA.
+Oh yeah, actually, let me finish that. I guess the genetic experimentation began in 1960. My mother had been, or that's what he said anyway. He said my mother was abducted in- I can't remember the initial abduction. I think it was 1960 or '61, something like that, and then when the actual genetic manipulation or genetic management phase started in 1963, they actually took my mother again and while I was in the womb, genetically managed my DNA.
 
 [00:22:49] Art Bell:  
 How old are you now?
 
 [00:22:51] Dan Sherman:  
-I'm 33. 33. I was born in '64, and they said the genetic management happened early on in my conception.
+I'm 33.
+
+[00:22:52] Art Bell:  
+33.
+
+[00:22:54] Dan Sherman:  
+I was born in '64, and they said the genetic management happened early on in my conception.
 
 [00:23:00] Art Bell:  
 All right, your mother was abducted in 1961, right?
 
 [00:23:03] Dan Sherman:  
-Something like that, yeah.
+Something like that, yeah. '60, '61.
 
-[00:23:09] Art Bell:  
-60\. Okay. Does your mother is your mother still alive, Dan?
+[00:23:06] Art Bell:  
+Okay. Does your mother- Is your mother still alive, Dan?
 
 [00:23:11] Dan Sherman:  
 Yes, I knew that question was coming. That question always comes around. Yes, she is actually, and I know the next question is: Have you discussed this with you? Right. Her.
@@ -590,16 +596,40 @@ Yes, sir. Yeah, that was.
 I've only intuitively communicated with well, other than the computer, which I have absolutely no idea how that happened. But yes, only. Actually, I've had two alien contacts. One at my first base, and one at the second base.
 
 [00:50:32] Art Bell:  
-Did you have anybody? Did you have a handler? Did you have a yeah a contact at this base?
+Did you have anybody? Did you have a handler? Did you have a-
+
+[00:50:36] Dan Sherman:  
+Yeah.
+
+[00:50:37] Art Bell:  
+A contact at-
+
+[00:50:37] Dan Sherman:  
+Yeah.
+
+[00:50:38] Art Bell:  
+This base?
 
 [00:50:38] Dan Sherman:  
-Yeah, I had a commander at each base. What I called my PPD commander. PPD. I had one. The one that at the NSA school that I went to, he obviously was my first one, and he during one of our meetings he said that I would be handed off to my next one. In person or vocally, but I would be handed off to the next one, and I wasn't to discuss with anybody else, obviously. So during the when I got to my first contact base, excuse me, I was I received a phone call from the first captain, and he told me that to hang up the phone, and I would receive a call within about 30 seconds of my next commander from my next commander.
+Yeah, I had a commander at each base. What I called my PPD commander.
 
-[00:51:32] Art Bell:  
-Okay,
+[00:50:44] Art Bell:  
+PPD.
+
+[00:50:45] Dan Sherman:  
+I had one. The one that at the NSA school that I went to, he obviously was my first one, and he during one of our meetings he said that I would be handed off to my next one. It could be either in person or vocally, but I would be handed off to the next one, and I wasn't to discuss with anybody else, obviously. So during the- When I got to my first contact base, excuse me.
+
+[00:51:17] Art Bell:  
+Mm-hmm.
+
+[00:51:18] Dan Sherman:  
+I was- I received a phone call from the first captain, and he told me that to hang up the phone, and I would receive a call within about 30 seconds of my next commander- From my next commander.
+
+[00:51:31] Art Bell:  
+Mm-hmm. Okay.
 
 [00:51:33] Dan Sherman:  
-So I did, and I went down to meet him at the compound. I kind of figured that's who it would be because it was a very small organization, and so. And I had another one too at my next base. And you were the only people, incidentally, that I ever contact, that I ever talked to or discussed with, or had any knowledge of within the program.
+So I did, and I went down to meet him at the compound. I kind of figured that's who it would be because it was a very small organization, and so I met him. And I had another one too at my next base. And you were the only people, incidentally, that I ever contact, that I ever talked to or discussed with, or had any knowledge of within the program.
 
 [00:51:59] Art Bell:  
 All right, here's something that I'm not quite grasping. If the objective of this program was to continue communications worldwide, in the event of one would imagine nuclear holocaust or EMP or whatever would prevent electromagnetic communication and continue communication, then why wouldn't they have you communicating with other genetically manipulated human beings as opposed aliens,
