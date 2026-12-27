@@ -460,10 +460,22 @@ Well, look. Check me if I'm wrong here, but that's what everybody's telling me. 
 Yeah, it's you know it might take almost too much investigating for them, and that's they don't like to work too hard.
 
 [00:29:31] Art Bell:  
-Oh no, I think it might have geopolitical implications. That well, there I said it.
+Oh no, I think it might have geopolitical implications that- Well,
+
+[00:29:35] Caller 6 (Doug):  
+That-
+
+[00:29:35] Art Bell:  
+there I said it.
 
 [00:29:37] Caller 6 (Doug):  
-That's too. I was wondering if you might have spoken to Jim Berkland. Isn't he the geologist that? Yep. Right.
+That too. I was wondering if you might have spoken to Jim Berkland. Isn't he the geologist that-
+
+[00:29:45] Art Bell:  
+Yep.
+
+[00:29:46] Caller 6 (Doug):  
+Right.
 
 [00:29:47] Art Bell:  
 Jim has not commented on it, although I would welcome his comments on it. Most geologists are afraid to make such a suggestion. Maybe Jim Berkland, in his retired "who cares what I say" kind of mode, might tell us exactly.
@@ -538,10 +550,10 @@ I mean, Christ-that was a man, right?
 Yes.
 
 [00:33:47] Art Bell:  
-So, wouldn't it make sense that the antichrist would be a woman?
+So, wouldn't it make sense that the antichrist would be-
 
 [00:33:52] Caller 7:  
-Well, I don't know. Since you've been talking about it the last couple of nights, I decided to do a little bit of reading on it, and I was very surprised because I've heard a lot of people and different religions talk about the end of Christ and predict it in the end of the age and everything. But when I turn to a Strong's concordance, antichrist is only listed four times, and it's not even in the Book of Revelations. It's in the Book of First and Second John, and it's used as just as like a group of people that just don't profess Christ came in the flesh as the Son of God. So,
+A woman? Well, I don't know. Since you've been talking about it the last couple of nights, I decided to do a little bit of reading on it, and I was very surprised because I've heard a lot of people and different religions talk about the end of Christ and predict it in the end of the age and everything. But when I turn to a Strong's concordance, antichrist is only listed four times, and it's not even in the Book of Revelations. It's in the Book of First and Second John, and it's used as just as like a group of people that just don't profess Christ came in the flesh as the Son of God. So,
 
 [00:34:26] Art Bell:  
 As antichrist? Well, in that case, it's going to be a hot, busy night. What do you? If the Antichrist is alive right now, what do you think she's doing?

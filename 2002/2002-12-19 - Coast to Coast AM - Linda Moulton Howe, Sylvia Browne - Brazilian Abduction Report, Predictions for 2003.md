@@ -1595,16 +1595,40 @@ You've changed my life so much. You've helped me with God, and actually, there's
 Oh, I'm so glad. And it's people like you that keep me going. If it wasn't for that, I wouldn't keep going.
 
 [02:10:18] Caller 1 (Sean):  
-Well, thanks for choosing to come down in this life and doing all the crazy ass stuff that you did. That's true. But well, I called. My main purpose was about my guides. I've been doing meditation.
+Well, thanks for choosing to come down in this life and doing all the crazy ass stuff that you did.
+
+[02:10:24] Sylvia Browne:  
+That's true.
+
+[02:10:26] Caller 1 (Sean):  
+But why I called was, my main purpose was about my guides. I've been doing meditation.
 
 [02:10:31] Sylvia Browne:  
-Yeah, that's what I was talking about. You have a very, very, very strong guide by the name of Samuel. Mm-hmm. Yes, and he's with you all the time.
+Yeah, that's what I was talking about. You have a very, very, very strong guide by the name of Samuel.
+
+[02:10:39] Caller 1 (Sean):  
+Mm-hmm.
+
+[02:10:39] Sylvia Browne:  
+Yes, and he's
+
+[02:10:41] Caller 1 (Sean):  
+What-
+
+[02:10:41] Sylvia Browne:  
+with you all the time.
 
 [02:10:42] Caller 1 (Sean):  
 Okay, great. How many guides do I have?
 
 [02:10:45] Sylvia Browne:  
-You have one guide and four angels. Okay. So you're pretty loaded, and that also gives me a very good indication that you are really rising above everything and becoming more spiritual. Because isn't that what our Lord said? That was that's what the Gnostic belief is. That I have is everybody seeks after their own truth. If you seek, you'll find. If you knock, it'll be opened unto you.
+You have one guide and four angels.
+
+[02:10:48] Caller 1 (Sean):  
+Okay.
+
+[02:10:48] Sylvia Browne:  
+So you're pretty loaded, and that also gives me a very good indication that you are really rising above everything and becoming more spiritual. Because isn't that what our Lord said? That was that's what the Gnostic belief is. That I have is everybody seeks after their own truth. If you seek, you'll find. If you knock, it'll be opened unto you.
 
 [02:11:08] Caller 1 (Sean):  
 Well, just like your book that's coming out here about contacting your spirit guides.

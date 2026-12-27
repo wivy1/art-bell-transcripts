@@ -2274,8 +2274,26 @@ Yeah, I'm here too. I'm just waiting. Okay. Well, the new thing is is GHB, which
 [03:11:54] Art Bell:  
 Why is it called the date rape drug? I mean, what does it do?
 
-[03:12:41] Ronald Klatz:  
-Well, if you take it and in very large quantities, like tablespoon quantities, yes, with alcohol, it does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them. I see, but it's very hard to mask the unpleasant flavor of this particular substance, and it's and literally an average individual would have to take a tablespoon or more in alcohol. But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted by act of Congress has reclassified this substance as controlled, a controlled substance.
+[03:12:00] Ronald Klatz:  
+Well, if you take it and in very large quantities, like tablespoon quantities,
+
+[03:12:06] Art Bell:  
+Yes.
+
+[03:12:06] Ronald Klatz:  
+with alcohol, it does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff
+
+[03:12:19] Art Bell:  
+I see.
+
+[03:12:19] Ronald Klatz:  
+to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them.
+
+[03:12:26] Art Bell:  
+I see.
+
+[03:12:26] Ronald Klatz:  
+But it's very hard to mask the unpleasant flavor of this particular substance, and it's and literally an average individual would have to take a tablespoon or more in alcohol. But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted it by act of Congress has reclassified this substance as a controlled, a controlled substance.
 
 [03:13:00] Art Bell:  
 Wow, I never did know the story behind that. West of the Rockies, you're on the air with Doctor Klatz and Doctor Howard.
