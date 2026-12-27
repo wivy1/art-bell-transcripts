@@ -1267,7 +1267,13 @@ Yes.
 They- that they are not subject to the laws of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
-That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
+That's a very good point, caller.
+
+[01:39:36] Charles Duke:  
+That is correct.
+
+[01:39:37] Art Bell:  
+And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
 Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.

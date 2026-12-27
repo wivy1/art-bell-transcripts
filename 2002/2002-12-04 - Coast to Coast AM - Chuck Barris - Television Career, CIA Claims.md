@@ -1832,7 +1832,13 @@ Yeah, but we never fixed an act. I mean, we took the act as it came and we said,
 So, because they had to establish the act. But once the forty-second time was up, those guys hit those gongs quickly, and we thought they would.
 
 [01:54:59] Art Bell:  
-In 30 Seconds to Fame, I think they gave the contestant who wins $25,000. In the Dating Game and some of your other games, you didn't give great giant prizes, and when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
+In 30 Seconds to Fame, I think they gave the contestant who wins $25,000. In the Dating Game and some of your other games, you didn't give great giant prizes.
+
+[01:55:09] Chuck Barris:  
+No, yeah.
+
+[01:55:10] Art Bell:  
+And when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
 
 [01:55:21] Chuck Barris:  
 Well, for instance, you take the Newlywed Game. If we'd have raised the ante above a washing machine or a refrigerator, newlyweds would have killed each other. They would have had. They would have been, you know, literally manslaughter on a stage. I mean, if we put a little yacht up there, a little sailboat or a new car-

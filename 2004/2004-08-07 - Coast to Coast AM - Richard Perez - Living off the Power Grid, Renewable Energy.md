@@ -2241,7 +2241,7 @@ Good evening, gentlemen. Thank you very much for taking my call.
 Sure.
 
 [02:39:47] Caller 17:  
-First off, your plane, Coy, is oil over on the June after dark. But at any rate, the cost of oil. I work on a research vessel, and to fuel that thing up, what, $100,000 Canadian had to go. Military vessels, the number of fleets out there running on diesel fuel, the you know on a severely tapped oil system that is you know.
+Jeez, first off, you're playing coy. Is oil over on the June After Dark? But at any rate, the cost of oil. I work on a research vessel, and to fuel that thing up, what, $100,000 Canadian at a go. Military vessels, the number of fleets out there running on diesel fuel, the you know on a severely tapped oil system that is you know.
 
 [02:40:21] Art Bell:  
 Yes.
@@ -2274,7 +2274,7 @@ Okay.
 And now I'm looking to try and manufacture my own. I've heard in India and in China.
 
 [02:40:53] Art Bell:  
-Try and manufacture your own one. Fuel.
+Try and manufacture your own what? Fuel?
 
 [02:40:55] Caller 17:  
 Biodiesel, basically.
@@ -2295,7 +2295,13 @@ Easy to do. You just take a bunch of oil, and this can be used oil, like French 
 Yeah.
 
 [02:41:10] Richard Perez:  
-And you heat it up, and you put a little sodium hydroxide-that's lye in there-and then you warm it up. It breaks up the long fatty chains into shorter chains. This is something you can do in your garage. We've got instructions on how to do this in Home Power.
+And you heat it up, and you put a little sodium hydroxide-that's lye in there-and then you warm it up. It breaks up the long fatty chains into shorter chains. This is something you can do in your garage.
+
+[02:41:26] Art Bell:  
+Really?
+
+[02:41:26] Richard Perez:  
+We've got instructions on how to do this in Home Power.
 
 [02:41:29] Art Bell:  
 Oh, great!
@@ -2313,7 +2319,7 @@ That's ready to use, and the only change you're going to notice in your diesel i
 How happy are people who are using that kind of lash-up?
 
 [02:41:51] Richard Perez:  
-Oh, extremely happy. So much so that commercially made biodiesel is available in three filling stations during in the local valley around here.
+Oh, extremely happy. So much so that commercially made biodiesel is available in three filling stations during- in the local valley around us here.
 
 [02:42:02] Art Bell:  
 No kid, really?
@@ -2322,7 +2328,25 @@ No kid, really?
 Yes, and it costs a bit more than regular diesel. Why? I have no idea. Maybe because it's new.
 
 [02:42:11] Art Bell:  
-But you're telling me now. I've got a an RV. It's a diesel RV, and so I could go fill up somewhere on this stuff and smell like a big rolling French fry. Yeah, you're telling me. Yeah, and it wouldn't harm my diesel engine. No. Well, that kind of sounds like fun.
+But you're telling me now. I've got a an RV. It's a diesel RV, and so I could go fill up somewhere on this stuff and smell like a big rolling French fry?
+
+[02:42:21] Richard Perez:  
+Yeah.
+
+[02:42:22] Art Bell:  
+You're telling me?
+
+[02:42:22] Richard Perez:  
+Yeah.
+
+[02:42:23] Art Bell:  
+And it wouldn't harm my diesel engine?
+
+[02:42:24] Richard Perez:  
+No.
+
+[02:42:26] Art Bell:  
+Well, that kind of sounds like fun!
 
 [02:42:28] Richard Perez:  
 It's easily doable.

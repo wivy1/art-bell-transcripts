@@ -551,7 +551,13 @@ Yeah, it really is.
 I mean to tell you.
 
 [00:27:49] Art Bell:  
-that these things were indigenous to the area where you found them, or they were brought from other parts of the world at a time when they could not have been. That's what I said. I just I can't work this out in my mind, guys.
+that these things were indigenous to the area where you found them, or they were brought from other parts of the world at a time when they could not have been?
+
+[00:27:59] Dannion Brinkley:  
+That's what I say.
+
+[00:28:00] Art Bell:  
+I just- I can't, I can't work this out in my mind, guys.
 
 [00:28:03] Robert Ghost Wolf:  
 They weren't just loose pieces laying around. They were actually part of the structure.
