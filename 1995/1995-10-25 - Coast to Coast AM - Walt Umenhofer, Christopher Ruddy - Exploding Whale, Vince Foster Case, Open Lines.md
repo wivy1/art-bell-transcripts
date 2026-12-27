@@ -1989,10 +1989,28 @@ Let's try this out on you, okay? Just to challenge your little theory here. If G
 Okay.
 
 [02:27:48] Art Bell:  
-Uh huh. And the American people were appalled after Dan Rather's interview with God. Uh huh. What do you figure the poll would turn out? You know, was it God? Wasn't it God? Is it real? Is it not real? Probably about fifty-fifty, something like that.
+Uh huh. And the American people were polled after Dan Rather's interview with God.
+
+[02:27:56] Caller 22 (Kiwi):  
+Uh huh.
+
+[02:27:57] Art Bell:  
+What do you figure the poll would turn out? You know, was it God? Wasn't it God? Is it real? Is it not real? Probably about fifty-fifty, something like that.
 
 [02:28:07] Caller 22 (Kiwi):  
-Well, at best. At best. According to everything I've read about the Bible, and if and according to what's what's what you've given us as far as information about the different things from Richard Holmgren and such things like that.
+Well-
+
+[02:28:07] Art Bell:  
+At best.
+
+[02:28:08] Caller 22 (Kiwi):  
+I, I'm-
+
+[02:28:09] Art Bell:  
+At best.
+
+[02:28:10] Caller 22 (Kiwi):  
+According to everything I've read about the Bible, and if and according to what's what's what you've given us as far as information about the different things from Richard Holmgren and such things like that.
 
 [02:28:26] Art Bell:  
 Yes.

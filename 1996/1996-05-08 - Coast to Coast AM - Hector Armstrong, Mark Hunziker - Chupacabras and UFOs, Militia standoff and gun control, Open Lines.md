@@ -119,7 +119,19 @@ Well, I wouldn't want to meet one.
 Definitely.
 
 [00:13:57] Art Bell:  
-Another theory that some people have forwarded. There's a story running today about how many thousands of people in the U.S. are dying because of pollution. Uh huh. And there have been a million science fiction movies done about creepy crawly things that come out of swamps, which, by the way, you've got quite a few of down there on Puerto Rico, I guess. Uh huh. And could it be some reaction to toxicity released by man? Could that have caused, do you suppose, some kind of mutation?
+Another theory that some people have forwarded. There's a story running today about how many thousands of people in the U.S. are dying because of pollution.
+
+[00:14:06] Hector Armstrong:  
+Uh huh.
+
+[00:14:07] Art Bell:  
+And there have been a million science fiction movies done about creepy crawly things that come out of swamps, which, by the way, you've got quite a few of down there on Puerto Rico, I guess.
+
+[00:14:17] Hector Armstrong:  
+Uh huh.
+
+[00:14:18] Art Bell:  
+And could it be some reaction to toxicity released by man? Could that have caused, do you suppose, some kind of mutation?
 
 [00:14:29] Hector Armstrong:  
 That is possible. I mean, however, that would mean that the mutation would have happened over. I mean, over a while because mutations don't usually happen like overnight. And
@@ -149,7 +161,22 @@ If they should find this thing, Hector, would you think they should try and tran
 Personally, I mean, I would definitely not. I mean, I would definitely study it because due to what it does and what it is, I think it presents a very interesting. It's a very interesting chance to like learn something new. I mean, that's putting it mildly. This is something that is new and should be studied. And if it poses a threat, then I guess people will deal with that when the time comes. But I mean, it since it's only been attacking animals, I don't think it justifies annihilating it for now.
 
 [00:16:47] Art Bell:  
-Yeah. Okay. Look, sucking blood or sucking all the blood from a victim is a either bat or vampire like thing. Uh huh. And could this be a variation of a bat?
+Yeah. Okay. Look, sucking blood-
+
+[00:16:50] Hector Armstrong:  
+Uh huh.
+
+[00:16:51] Art Bell:  
+Or sucking all the blood from a victim is a either bat or vampire like thing.
+
+[00:16:57] Hector Armstrong:  
+Uh huh.
+
+[00:16:58] Art Bell:  
+And could this be a variation of a bat?
+
+[00:17:04] Hector Armstrong:  
+Um-
 
 [00:17:05] Art Bell:  
 There are blood-sucking bats, right?
