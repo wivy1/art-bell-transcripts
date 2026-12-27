@@ -1313,10 +1313,10 @@ Absolutely.
 All right. So the matter of a fusion reaction is coming out the same specific impulse. Its orifice. It's how fast the matter moving in hydrogen reaction. 186,756.54 miles per second, called speed of light. In just a couple minutes, that ship will equal the velocity of the exiting thrust, which means we have light-speed capability. June 20th, 1971.
 
 [01:51:01] Art Bell:  
-So
+Huh.
 
 [01:51:03] David Adair:  
-Pisslin is gone, and we get back up to the hangar. Rudolph asks what happened. Guard said, "Well, he said it was a fuel leak." Well, Rudolph just walks. Show you on Sharpie. He walks over, looks at me. He's looking at me real close, and he grabs my hand, looks at it, sees grease. He knows, and I went, "Oh." Rudolph looks me right in the eyes, cold blue eyes, and he goes, "You will be here for the rest of your natural life." Lock him up, and they did.
+So Pisslin is gone, and we get back up to the hangar. Rudolph asks what happened. Guard said, "Well, he said it was a fuel leak." Well, Rudolph just walks. Show you how sharp he is. He walks over and looks at me. He's looking at me real close, and he grabs my hand, looks at it, sees grease. He knows, and I went, "Oh." Rudolph looks me right in the eyes, cold blue eyes, and he goes, "You will be here for the rest of your natural life." Lock him up, and they did.
 
 [01:51:34] Art Bell:  
 They locked you up.

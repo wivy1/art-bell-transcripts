@@ -101,9 +101,9 @@ He may be aware and may have been aware of an individual who did what Colonel Co
 Which had not come out at all until July of '97. So he was provoked by hearing pieces of other information that he knew were true from his experience.
 
 [00:24:58] Jack Shulman (recording):  
-According to him, he felt that there was a lot of misinformation based on speculation and a lack of verifiable information in the public sector. And he felt that if he was going to, I think the good expression was if he was going to make any difference at all to the situation, he felt he had to reveal the facts in his possession and was concerned about the time it would take him to put together any form of publication, such as a book, an article, or go and contact the world press because in fact it would probably be drowned out by all the alternative 1990.
+According to him, he felt that there was a lot of misinformation based on speculation and a lack of verifiable information in the public sector. And he felt that if he was going to, I think the good expression was if he was going to make any difference at all to the situation, he felt he had to reveal the facts in his possession and was concerned about the time it would take him to put together any form of publication, such as a book, an article, or go and contact the world press because in fact it would probably be drowned out by all the alternative voices being raised at the time back in the June, July time period.
 
-[00:25:33] Linda Moulton Howe (recording):  
+[00:25:38] Linda Moulton Howe (recording):  
 Okay, so this is the consultant's story. Has he ever indicated to you if he had any knowledge of which crash site, because there have been many, and which specific date that the particular technology, extraterrestrial technology, at the base of the semiconductor industry, which craft at which location it was removed from?
 
 [00:26:01] Jack Shulman (recording):  
@@ -137,25 +137,37 @@ You know, interestingly, you're bringing- bringing a memory back of something th
 What platform is it?
 
 [00:30:14] Jack Shulman (recording):  
-I believe it belongs to a special operations group attached to the electronic space. Electronic communications and command and control military space-specific missions and military space-specific assets. I, for one, can tell you that the consultant in this particular situation does not, even though he does have very, very, very high security clearance, not have any restrictions on his ability to discuss this matter. Simply because the information did not come into his possession as a direct result of his efforts on behalf of the federal government. So, in essence, he sort of missed that particular aspect of the so-called Official Secrets Act. Hmm. So... Security Clearance Act, because we have this information directly from people involved and participants in this project, and it has not been as a result of his employment by the federal government, so he's entitled to discuss it to the extent that he wishes. He is, I think, however, concerned about causing harm or damage to any individuals involved in it because the whole matter is so unusual that it almost needs to be dealt with at this point in a historical, backward-looking perspective, as if it were a special or unique situation involving things that our laws and our legislation and our Congress and our people did not have any real preparation for dealing with. And then along, of course, came the folks that had dealt with Colonel Corso and brought
+I believe it belongs to a special operations group attached to the electronic space. Electronic communications and command and control military space-specific missions and military space-specific assets. I, for one, can tell you that the consultant in this particular situation does not, even though he does have very, very, very high security clearance, not have any restrictions on his ability to discuss this matter. Simply because the information did not come into his possession as a direct result of his efforts on behalf of the federal government. So, in essence, he sort of missed that particular aspect of the so-called Official Secrets Act.
 
-[00:31:29] Linda Moulton Howe (recording):  
-You did not know about Colonel Corso's book or work at all?
+[00:30:59] Linda Moulton Howe (recording):  
+Hmm. So-
+
+[00:31:02] Jack Shulman (recording):  
+Top Security Clearance Act, because we have this information directly from people involved and participants in this project, and it has not been as a result of his employment by the federal government, so he's entitled to discuss it to the extent that he wishes. He is, I think, however, concerned about causing harm or damage to any individuals involved in it because the whole matter is so unusual that it almost needs to be dealt with at this point in a historical, backward-looking perspective, as if it were a special or unique situation involving things that our laws and our legislation and our Congress and our people did not have any real preparation for dealing with. And then along, of course, came the folks that had dealt with Colonel Corso and brought Colonel Corso's facts to light to us and to me. And at that particular point, I became flattened, because all this stuff, pardon my expression, stuff, all this stuff is new to me.
+
+[00:31:51] Linda Moulton Howe (recording):  
+And you did not-
+
+[00:31:52] Jack Shulman (recording):  
+I was floored. I said, "Colonel Corso? Who's Colonel Cor-" And then I looked at it.
+
+[00:31:56] Linda Moulton Howe (recording):  
+So you did not know about Colonel Corso's book or work at all?
 
 [00:32:00] Jack Shulman (recording):  
-No, I personally did not.
+No, uh-uh. I personally did not.
 
 [00:32:02] Linda Moulton Howe (recording):  
-And in your own
+And in your own web-
 
 [00:32:05] Jack Shulman (recording):  
-Website, talking to the consultant, he never mentioned Colonel Corso to me.
+In fact, in talking to the consultant, he never mentioned Colonel Corso to me.
 
 [00:32:08] Linda Moulton Howe (recording):  
 Right.
 
 [00:32:09] Jack Shulman (recording):  
-In fact, I've questioned him since, and he is trying to get a hold of the book to read it at this point.
+Never. In fact, I've questioned him since, and he is trying to get a hold of the book to read it at this point.
 
 [00:32:13] Linda Moulton Howe (recording):  
 And let me read a quote The Day After Roswell by retired Colonel Philip J. Corso. He's referring to General Arthur Trudeau, who was a colleague of Eisenhower's and describes in the book was his boss in the Pentagon in this effort to get extraterrestrial technology into the hands of defense contractors to back engineer. Quote: General Trudeau also had relationships with the army contractors who were developing new weapon systems for the military within one part of the company, while another part was harvesting some of the same technology for consumer product development. And when he says company, he's referring to a list of companies that General Trudeau had as places they would place extraterrestrial technology, and then the colonel lists these. These were Bell Labs is the first mention. IBM, Monsanto, Dow, General Electric, and Hughes Aircraft.
@@ -179,7 +191,13 @@ I believe he suggested to me that there was in fact other materials in use withi
 Is what you're suggesting is the hull?
 
 [00:35:35] Jack Shulman (recording):  
-Including some forms of metals that are similar to some- to iridium, magnesium. I think we mentioned something very similar to uranium, but they did not have the, um, the weight or the radiant characteristics of uranium. So they can- what the gentleman told me that the as radiant analyzing materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a triangular wedge of some sort. With no physical attributes, just like almost smooth. No seams, no openings. Can buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the moon.
+Including some forms of metals that are similar to some- to iridium, magnesium. I think we mentioned something very similar to uranium, but they did not have the, um, the weight or the radiant characteristics of uranium.
+
+[00:35:54] Linda Moulton Howe (recording):  
+So they can-
+
+[00:35:55] Jack Shulman (recording):  
+From what the gentleman told me, that the experts who've analyzed the materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the moon.
 
 [00:36:28] Linda Moulton Howe (recording):  
 And that relates to the phrase arranged in a microscopic array, much more complicated than even now we humans have ever been able to assemble.
@@ -199,11 +217,17 @@ They're shaped predominantly triangular, however with a curled delta top to bott
 [00:38:12] Linda Moulton Howe:  
 The consultant also told Shulman that the extraterrestrial craft referred to as REL One was torn apart and surrounded by debris in New Mexico. The size estimate of that craft was approximately 40 feet. REL Two was allegedly larger, about 76 feet in diameter, and was discovered completely intact, about 12 to 15 miles from REL One. That distance was a correction. This morning, when Shulman earlier had said on the earlier interview maybe a half a mile away, this morning he talked directly with the consultant and asked him to make drawings of the craft shape and fax them to me. One is a left profile that looks like an elongated, sort of tapered oval from the left side, and the front of the craft is like the wide end, perhaps of something in the swoop back. What you're going to see on the web page looks a little bit like the heel of a man's shoe. This might be the wider end, or what some people might say would be the wider end of a triangle. But these are really more delta-shaped crafts. Now, last night after my broadcast of this story on Dreamland, I received a fax from a listener with a phone number of an eyewitness who allegedly has seen an extraterrestrial craft. I called the number and talked with Devin Ryan in California. Mister Ryan was six years old in 1961 when his father, a physicist named Willard Philip Ryan, took Devin on a business trip to Nellis Air Force Base in Nevada. Ryan told me his father worked at Seabrook, a NASA facility near Galveston, Texas, and had shown his son photographs of extraterrestrial beings and spacecraft. On the Nellis Air Force Base trip, Devin Ryan said he saw a craft and three bodies that appeared to be dead. I asked him what the craft's shape was.
 
-[00:40:24] Devin Ryan (recording):  
+[00:40:27] Devin Ryan (recording):  
 Triangular shape.
 
-[00:40:24] Linda Moulton Howe (recording):  
-Okay, so this was a you give me any estimate in feet?
+[00:40:29] Linda Moulton Howe (recording):  
+Okay, so this was a triangular-
+
+[00:40:31] Devin Ryan (recording):  
+Wedge of some sort. With no, no physical attributes, just like almost smooth. No seams, no openings.
+
+[00:40:43] Linda Moulton Howe (recording):  
+Can you give me any estimate in feet?
 
 [00:40:44] Devin Ryan (recording):  
 Thirty five, thirty eight.
@@ -269,7 +293,7 @@ Had been brought there. All right, we're going to have to hold it right there. F
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell.
 
 [00:43:23] Art Bell:  
-And that's it. And here I am once again. Now we're going to go back to Linda Moulton Howe, and we're going to finish report, the eyewitness report she had of this wedge-shaped craft seen way back when in 1947. Linda, you're back on the air once again.
+And that's it. And here I am once again. Now we're going to go back to Linda Moulton Howe, and we're going to finish the report, the eyewitness report she had of this wedge-shaped craft seen way back when in 1947. Linda, you're back on the air once again.
 
 [00:43:39] Linda Moulton Howe:  
 Okay, Art. This is now a 1961 eyewitness report.
@@ -283,23 +307,32 @@ The implication is that this was occurring, meaning that a craft had come down s
 [00:44:19] Art Bell:  
 All right.
 
-[00:44:26] Devin Ryan (recording):  
-Brought to Area 51. I don't know from where. I don't know if it is this even.
+[00:44:26] Linda Moulton Howe (recording):  
+Brought to Area 51.
+
+[00:44:28] Devin Ryan (recording):  
+And I don't know from where. I don't know if he even knew.
 
 [00:44:32] Linda Moulton Howe (recording):  
 Did your father have you go with him to Area 51 specifically because he knew that he was going to be seeing this wedge shaped vehicle and he wanted you to see it?
 
-[00:44:45] Devin Ryan (recording):  
+[00:44:42] Devin Ryan (recording):  
 He took me everywhere.
 
 [00:44:46] Linda Moulton Howe (recording):  
 And nobody, no security, no one minded that you were with him?
 
 [00:44:49] Devin Ryan (recording):  
-Yeah. There were a few circumstances. There were a few times when I wasn't allowed. Know, wherever he wanted to. Had a very high security clearance.
+No. There were a few circumstances. There were a few times when I wasn't allowed.
+
+[00:44:55] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:44:56] Devin Ryan (recording):  
+But generally he came and went, you know, wherever he wanted to.
 
 [00:45:03] Linda Moulton Howe (recording):  
-And when you were at Area 51, and you saw this yourself, did they have a live being there with them?
+He had a very high security clearance. And when you were at Area 51, and you saw this yourself, did they have a live being there with them?
 
 [00:45:13] Devin Ryan (recording):  
 No, no. There were three bags. One was completely burned beyond recognition. You could tell it was formed, but you couldn't tell what it was. The other two had one. The other one had a very, very large chest cavity laceration of some sort, almost all the way through its body. And the third one was intact. And I think that they thought that it was still alive, because that was the one that they were worried about. That was the one that I first saw that was transparent looking and they put it into some sort of container and put it into a plane, and it disappeared.
@@ -308,7 +341,7 @@ No, no. There were three bags. One was completely burned beyond recognition. You
 Can you tell me what you personally saw?
 
 [00:46:00] Devin Ryan (recording):  
-What I saw, they were transparent. I mean, I could literally see veins under nose and no ears. The eyes were closed, so they were just slits. You know what? They looked Oriental. Now that I think about it, their heads were a little bit bigger. In the cranial section, in the back. It's not quite like they draw the greys. I've never seen anything like that. Very frail, very thin. I would approximate the size of an average Japanese person. You know, between 4'11 and 5'4 or 5'5, but very frail, very frailly built.
+What I saw, they looked transparent. I mean, I could literally see veins under the surface of the skin. So not much real color. Not much of a mouth, no noticeable nose and no ears. And the eyes were closed, so they were just slits. You know what? They looked Oriental. Now that I think about it, their heads were a little bit bigger. In the cranial section, in the back. It's not quite like they draw the greys. I've never seen anything like that. Very frail, very thin. I would approximate the size of an average Japanese person. You know, between 4'11 and 5'4 or 5'5, but very frail, very frailly built.
 
 [00:46:53] Linda Moulton Howe (recording):  
 Could you see arms?
