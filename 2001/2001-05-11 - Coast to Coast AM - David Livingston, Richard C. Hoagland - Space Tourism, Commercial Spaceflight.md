@@ -112,7 +112,7 @@ Well, the news that's really not come out as much. That I mean, there has some n
 [00:26:46] Art Bell:  
 All right, I'll tell you what. Let's do this. You, if you would please, email me the information and the contacts, and I will proceed from there. Okay. And by the way, over the weekend, you might want to email me at `aol.com`. Apparently, MindSpring is having some trouble with their servers, and so I suspect that today I did not get the email that I should have from you all. They're working feverishly to get that problem solved, but over the weekend you might go ahead and use Art Bell at `aol.com`, and I'm sure by Monday we'll be restored on MindSpring. West of the Rockies, you're on the air.
 
-[00:27:27] Caller 3 (James):  
+[00:27:27] Art Bell:  
 Hello. Hello.
 
 [00:27:30] Caller 3 (James):  

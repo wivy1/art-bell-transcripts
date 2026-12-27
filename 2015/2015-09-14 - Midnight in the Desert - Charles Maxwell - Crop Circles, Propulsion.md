@@ -1645,7 +1645,10 @@ I do. Thank you very much, Nikola, and I'm glad you called to kind of back him u
 Okay, let's go to the phones, I guess. You're on the air. Hi.
 
 [02:05:13] Caller 17:  
-Hello. Hello.
+Hello.
+
+[02:05:14] Art Bell:  
+Hello.
 
 [02:05:15] Caller 17:  
 Yes, I was taken by the guest that you had tonight. There were certain questions I had for him about the particular crop circle that he has on his trailer, but I'm not able to ask him directly, so there's no point in bringing that up. But it did lead lead into.

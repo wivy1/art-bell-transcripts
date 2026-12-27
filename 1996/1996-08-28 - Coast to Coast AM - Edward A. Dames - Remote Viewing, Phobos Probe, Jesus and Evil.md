@@ -730,11 +730,17 @@ It is the end of secrets.
 [01:02:23] Art Bell:  
 First-time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
 
-[01:02:36] Caller 6 (Mike):  
+[01:02:36] Art Bell:  
 Hi.
 
 [01:02:37] Caller 6 (Mike):  
-Hello. Hello. Yes, my name is Mike. I'm calling from Reading, Pennsylvania.
+Hello.
+
+[01:02:37] Art Bell:  
+Hello.
+
+[01:02:38] Caller 6 (Mike):  
+Yes, my name is Mike. I'm calling from Reading, Pennsylvania.
 
 [01:02:41] Art Bell:  
 Yes, Sir.

@@ -275,13 +275,22 @@ I'm still I'm working on. I have to tell you, by the way, Art, that I just got N
 Kind of you.
 
 [00:23:21] Art Bell:  
-All right, there are a lot of your fans or fans of Dark Skies that would like to speak with you, so let us go and do that. On the Wildcard line, you're on the air with Bryce Zabel. Hi,
+All right, there are a lot of your fans or fans of Dark Skies that would like to speak with you, so let us go and do that. On the Wildcard line, you're on the air with Bryce Zabel. Hi.
 
 [00:23:31] Caller 1 (Jeff):  
 Bryce. Art.
 
 [00:23:32] Caller 1 (Jeff):  
-Hi. Hi. This is Jeff from Spokane. I talked to you last time you were on, Art. I think it was back in October or so.
+Hi.
+
+[00:23:32] Art Bell:  
+Hi.
+
+[00:23:32] Bryce Zabel:  
+Hi.
+
+[00:23:32] Caller 1 (Jeff):  
+This is Jeff from Spokane. I talked to you last time you were on, Art. I think it was back in October or so.
 
 [00:23:38] Bryce Zabel:  
 Terrific. Well, I'm still here.

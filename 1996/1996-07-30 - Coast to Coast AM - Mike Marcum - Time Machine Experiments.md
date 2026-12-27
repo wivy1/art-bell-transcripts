@@ -2117,7 +2117,10 @@ Well, thank you, Art.
 All right. Thank you very much, sir. You. Bye. All right. Bye. A first-time caller line. You're on the air with Madman Marcum.
 
 [01:14:11] Caller 8 (Lee):  
-Hello. Hello.
+Hello.
+
+[01:14:11] Art Bell:  
+Hello.
 
 [01:14:12] Caller 8 (Lee):  
 Yes. This is Lee from Kansas City.
