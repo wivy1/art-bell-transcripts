@@ -1783,16 +1783,52 @@ I don't want to tell you my name and where I'm at. I'm investigating an incident
 All right.
 
 [03:04:53] Caller 5:  
-In Area 51. Oh. And I think you guys will be very interested in this. The death of John Denver was very unfortunate, and it got me to investigating this because he was flying a Long-EZ aircraft. That's correct. Which is a Burt Rutan design, and subsequently Burt Rutan sent one of those out there.
+In Area 51.
+
+[03:04:56] Art Bell:  
+Oh.
+
+[03:04:56] Caller 5:  
+And I think you guys will be very interested in this. The death of John Denver was very unfortunate, and it got me to investigating this because he was flying a Long-EZ aircraft.
+
+[03:05:08] Art Bell:  
+That's correct, yeah.
+
+[03:05:08] Caller 5:  
+Which is a Burt Rutan design, and subsequently Burt Rutan sent one of those out there for-
 
 [03:05:12] Art Bell:  
 Well, they called it experimental.
 
 [03:05:14] Caller 5:  
-Well, they always are. They're you know under the Aircraft Experimental Aircraft Association, but they've been out for many, many years. Yes, yes. Very tried and true. But as you remember, there was a fellow by the name of Jimmy Joe, and he. Yes. I went back and listened to that tape. Yes. And apparently, okay, he was taken down in Area 51. He was flying a Long-EZ that he had claimed he had beefed up and overstressed. That's a fact. Right. So this thing, kind of plane that John Denver had just purchased, and apparently John Denver had also overstressed a couple other aircraft, and in one high performance aircraft, had had a crash. Apparently, that he had survived. But so I got to checking on this and found some people in Texas, from Texas that happens to know a Jimmy Joe. I won't say his last name. They've asked me not to. But the history on this fellow, he hasn't shown up. He was flying out of Guam during the Vietnam era, and as you know, they have an Andersen Air Force Base over there. Prior to that, he worked for Ling-Temco-Vought in Grand Prairie, Texas.
+Well, they always are. They're you know under the Aircraft Experimental Aircraft Association, but they've been out for many, many years.
+
+[03:05:21] Art Bell:  
+Yes, yes.
+
+[03:05:21] Caller 5:  
+And they're very tried and true. But-
+
+[03:05:22] Art Bell:  
+Yes.
+
+[03:05:23] Caller 5:  
+As you remember, there was a fellow by the name of Jimmy Joe, and he- I went back and listened to that tape.
+
+[03:05:29] Art Bell:  
+Yes.
+
+[03:05:29] Caller 5:  
+And apparently, okay, he was taken down in Area 51. He was flying a Long-EZ that he had claimed he had beefed up and overstressed.
+
+[03:05:37] Art Bell:  
+That's a fact, actually.
+
+[03:05:38] Caller 5:  
+Right. So this same kind of plane that John Denver had just purchased, and apparently John Denver had also overstressed a couple other aircraft, and in one high performance aircraft, had had a crash. Apparently, that he had survived. But so I got to checking on this and found some people in Texas, from Texas that happens to know a Jimmy Joe. I won't say his last name. They've asked me not to. But the history on this fellow, he hasn't shown up. He was flying out of Guam during the Vietnam era, and as you know, they have an Andersen Air Force Base over there. Prior to that, he worked for Ling-Temco-Vought in Grand Prairie, Texas, building the F-8 Crusader.
 
 [03:06:15] Art Bell:  
-All right, listen to me. So I'm stop. I'm stopping you, caller. Here, what I want you to do is to contact Steve Bassett privately. And anyway, we're toward the end of the show. So Steve, how do people contact you again, please?
+All right, listen to me. So I'm stop- I'm stopping you cold here. What I want you to do is to contact Steve Bassett privately. And anyway, we're toward the end of the show. So Steve, how do people contact you again, please?
 
 [03:06:30] Stephen Bassett:  
 The most straightforward way would be email, which is. But let me give you two. Email would be paradigmrg at aol dot com, and they can call me. Okay. Can I give out a number? Is this a bad idea?

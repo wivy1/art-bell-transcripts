@@ -2336,7 +2336,19 @@ Okay. Yeah. Okay. That's right. Then it says the ten to fifteen magnitude that w
 That would be in a second great round of quakes.
 
 [02:31:51] Caller 35:  
-Right, and then and then after that they would could go back to Nebraska or something. Yeah. The coastline go back there. Yep. Nothing but mountains in California after that. Then. You know the islands sticking up out of the. Pretty major stuff.
+Right, and then and then after that they would could go back to Nebraska or something.
+
+[02:31:56] Art Bell:  
+Yeah.
+
+[02:31:56] Caller 35:  
+The coastline'll go back there.
+
+[02:31:58] Art Bell:  
+Yep.
+
+[02:32:00] Caller 35:  
+Nothing but mountains in California after that, then. You know the islands sticking up out of the. Pretty major stuff.
 
 [02:32:07] Art Bell:  
 Pretty major.

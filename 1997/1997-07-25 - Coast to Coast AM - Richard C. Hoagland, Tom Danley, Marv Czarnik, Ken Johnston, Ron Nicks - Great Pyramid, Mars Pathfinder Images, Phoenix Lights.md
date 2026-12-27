@@ -1730,21 +1730,69 @@ I mean, he made a he made an offhand comment about, well, you know, I guess mayb
 Well, he pointed out two very interesting weirdnesses and made jokes. One was when he referred to the brilliant rock on the upper left.
 
 [02:14:32] Ron Nicks:  
-Yes, yes.
+Yes.
+
+[02:14:32] Art Bell:  
+Yes.
 
 [02:14:33] Richard C. Hoagland:  
-Which he said, if it is a rock, right? Then like, well, what else can it be? My strong suspicion I'm going to lay right out here is that Peter Smith knows exactly what's going on, and he's playing a head game. And what he's doing is dangling so that we rise to the bait. We make a big fuss about this. We do our analysis. We bring people like Ron on who say this lineation is not natural. It's not faulting. It's not cross-bedding. It's none of the standard geology, and then we impel millions of people to demand of the space agency that they send Sojourner over there to get better ground truth, and therefore they can say when they find what we're claiming is there, oh, we didn't know it was there. The American people demanded we do it, and we did it, and look what happened.
+Which he said, if it is a rock-
+
+[02:14:36] Ron Nicks:  
+Right.
+
+[02:14:36] Richard C. Hoagland:  
+Then like, well, what else can it be? My strong suspicion I'm going to lay right out here is that Peter Smith knows exactly what's going on, and he's playing a head game. And what he's doing is dangling so that we rise to the bait. We make a big fuss about this. We do our analysis. We bring people like Ron on who say this lineation is not natural. It's not faulting. It's not cross-bedding. It's none of the standard geology, and then we impel millions of people to demand of the space agency that they send Sojourner over there to get better ground truth, and therefore they can say when they find what we're claiming is there, oh, we didn't know it was there. The American people demanded we do it, and we did it, and look what happened.
 
 [02:15:22] Art Bell:  
-All right, Ron. Let us discuss what we can see. All right, we can complain that they didn't show. Yeah, whatever. But let's talk about what is here. What the hell is that in the top photograph to the left that appears to be a discontinuity of your favorite? Uh huh. A white pyramid-shaped to my eye, something or another sticking way up where it ought not be. What the hell is that?
+All right, Ron. Let us discuss what we can see.
+
+[02:15:26] Ron Nicks:  
+All right.
+
+[02:15:26] Art Bell:  
+We can complain that they didn't show. Yeah, whatever. But let's talk about what is here. What the hell is that in the top photograph to the left that appears to be a discontinuity, your favorite word?
+
+[02:15:42] Ron Nicks:  
+Uh huh.
+
+[02:15:43] Art Bell:  
+A white pyramid-
+
+[02:15:45] Ron Nicks:  
+Right.
+
+[02:15:45] Art Bell:  
+Pyramid-shaped,
+
+[02:15:47] Ron Nicks:  
+Yes.
+
+[02:15:47] Art Bell:  
+To my eye, something or another sticking way up where it ought not be. What the hell is that?
 
 [02:15:52] Ron Nicks:  
 I wish I could have it right in front of me. I'm not configured so I can talk on the phone and look at the computer at the same time, Art. But Richard, is that possibly what we conjectured might be a type of a capstone type stuff?
 
 [02:16:05] Richard C. Hoagland:  
-Yeah, exactly. That's a piece. That's a fragment of the covering.
+Yeah, exactly. That's a piece.
+
+[02:16:06] Ron Nicks:  
+Yeah.
+
+[02:16:07] Richard C. Hoagland:  
+That's a fragment of the covering.
+
+[02:16:08] Ron Nicks:  
+Yeah.
 
 [02:16:08] Art Bell:  
+It looks-
+
+[02:16:08] Richard C. Hoagland:  
+In the model-
+
+[02:16:09] Art Bell:  
 It looks like what would be a capstone.
 
 [02:16:10] Richard C. Hoagland:  

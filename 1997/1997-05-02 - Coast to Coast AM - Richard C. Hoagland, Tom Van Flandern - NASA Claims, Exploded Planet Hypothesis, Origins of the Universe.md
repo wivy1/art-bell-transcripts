@@ -1758,28 +1758,49 @@ All right.
 That's right. It's because we're both following a process, or we're trying to. And what we're simply asking NASA to do is follow a process.
 
 [02:18:35] Art Bell:  
-All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're afraid that I'll have to sit here, and you'll say, "Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it, and you're hiding that from the American public,
+All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're afraid that I'll have to sit here, and you'll say, "Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it-"
+
+[02:18:58] Richard C. Hoagland:  
+Wait, wait, wait, wait, wait.
+
+[02:18:59] Art Bell:  
+"And you're hiding that from the American public-"
+
+[02:19:00] Richard C. Hoagland:  
+Let me stop you there.
 
 [02:19:01] Art Bell:  
-Aren't you?"
+"Aren't you?"
 
 [02:19:02] Richard C. Hoagland:  
 Art, I've never said NASA has anything like that.
 
 [02:19:05] Art Bell:  
-Well, that no,
+Well, that-
 
 [02:19:05] Richard C. Hoagland:  
-No, I did not.
+No, no, I did not.
 
 [02:19:06] Art Bell:  
-That that we human beings have it. All
+That, that-
+
+[02:19:07] Richard C. Hoagland:  
+I have very specifically-
+
+[02:19:07] Art Bell:  
+We human beings have it. All right?
 
 [02:19:09] Richard C. Hoagland:  
-Right, I have said that we have a compartmentalized government that, for the last thirty plus years, has been devoted to an extraordinary effort at national security, and has developed programs and technology totally unknown to most of the community.
+I have said that we have a compartmentalized government that, for the last thirty plus years, has been devoted to an extraordinary effort at national security, and has developed programs and technology totally unknown to most of the community.
 
 [02:19:24] Art Bell:  
-Yeah, but Richard, if that existed, NASA would have to be aware of it, wouldn't they? Why? Well, because they've taken pictures of it.
+Yeah, but Richard, if that existed, NASA would have to be aware of it, wouldn't they?
+
+[02:19:27] Richard C. Hoagland:  
+Why?
+
+[02:19:28] Art Bell:  
+Well, because they've taken pictures of it.
 
 [02:19:31] Richard C. Hoagland:  
 Some in NASA would have to be aware of it.

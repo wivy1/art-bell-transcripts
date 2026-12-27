@@ -1173,13 +1173,19 @@ Okay, well, I was just you know I want to clarify that for the audience and ever
 I wish that everybody had your clear vision on that.
 
 [03:11:43] Caller 7:  
-Well, thank you, and I'm gonna hang up and let you go ahead and you can go into that a little bit more in some way. All right.
+Well, thank you, and I'm gonna hang up and let you go ahead and-
+
+[03:11:47] Robert Ghost Wolf:  
+Thank you.
+
+[03:11:48] Caller 7:  
+You can go into that a little bit more in some way.
 
 [03:11:50] Art Bell:  
-Well, yeah, it's a clear, simple way to say it: spiritual love. If there was more of that and less of what just happened in Jerusalem, we'd be on a different track, wouldn't
+All right. Well, yeah, it's a clear, simple way to say it: spiritual love. If there was more of that and less of what just happened in Jerusalem, we'd be on a different track, wouldn't we?
 
 [03:12:05] Robert Ghost Wolf:  
-We? Absolutely, you know, we're focusing on the difference rather than the commonality, aren't we? And you know, spiritual love. Well, what is spiritual love? And we spend our whole lives going down these many pathways. And God knows how many movies and books they wrote about it. And in reality, you can find the essence of spiritual love in a relationship. You know, I'm sure that when you look into Ramona's eyes, you know the secret.
+Absolutely, you know, we're focusing on the difference rather than the commonality, aren't we? And you know, spiritual love. Well, what is spiritual love? And we spend our whole lives going down these many pathways. And God knows how many movies and books they wrote about it. And in reality, you can find the essence of spiritual love in a relationship. You know, I'm sure that when you look into Ramona's eyes, you know the secret.
 
 [03:12:28] Art Bell:  
 Yes, I do.

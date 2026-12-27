@@ -698,7 +698,19 @@ Absolutely.
 Absolutely. It seems to me like it's all coming from the same totality of a non-locality, which is- right?
 
 [01:28:52] Ingo Swann:  
-That's right. So that these are called non-locality experiments, and you know, what's his name? Oh, I can't think of his name at this late date. I'm getting old, you know. Dean Radin, are you thinking of? Hi, Dean Radin. No, I'm talking about- well, anyhow, I'll find his book here, and I'll give you the name in a second. But yeah, you, Mr. Bell, you have the completely right idea, and if everything's connected, then you find that insignificant surges within everything that's interconnected. That well, it's like in Star Wars, there's the Force out there, and there can be ripples in the Force, right?
+That's right. So that these are called non-locality experiments, and you know, what's his name? Oh, I can't think of his name at this late date. I'm getting old, you know.
+
+[01:29:08] Art Bell:  
+Dean Radin, is that who you're thinking of?
+
+[01:29:09] Ingo Swann:  
+Huh?
+
+[01:29:10] Art Bell:  
+Dean Radin, is that who you're-
+
+[01:29:11] Ingo Swann:  
+No, I'm talking about- well, anyhow, I'll find his book here, and I'll give you the name in a second. But yeah, you, Mr. Bell, you have the completely right idea, and if everything's connected, then you find that insignificant surges within everything that's interconnected. That well, it's like in Star Wars, there's the Force out there, and there can be ripples in the Force, right?
 
 [01:29:42] Art Bell:  
 Oh yes, yes,

@@ -2141,10 +2141,28 @@ Yeah, and I can relate to scaring people away with your gifts, because I do psyc
 And it's just that, sir, whether it's you or James or whoever it might be, Dannion, it's that a person who is not used to this is really made extremely uncomfortable by it. It's kind of like being in the presence of Superman, who can look through your clothes and you know all whatever. In other words, you almost feel as though your privacy is being violated. That's pretty close. That's pretty close, and that's a very uncomfortable feeling. And so I'm sure a lot of people who have been around you, James, feel about that way.
 
 [02:20:15] James Van Praagh:  
-I have an advantage, Art. I have an advantage, and you know it's very true that when you're intuitive, you can see people for who they really are. Now, spirit also discusses when you know when we pass over, you see one another for exactly who you are on your spiritual evolution. You cannot hide your thoughts; thoughts are as clear as a day. You are nude standing in front of people, and they, yep, they see you for your character. You are wearing, you know, they talk about robes that you wear or clothes that you wear. Yes, in spirit, it represents who you are as a character, what your character is like, and that's what is people know you for who you are. It's not how much money you have, it's not your success or power over people as it is in this life. It's the character of your soul, and people see you for exactly your own.
+I have an advantage, Art. I have an advantage, and you know it's very true that when you're intuitive, you can see people for who they really are. Now, spirit also discusses when you know when we pass over, you see one another for exactly who you are on your spiritual evolution. You cannot hide your thoughts; thoughts are as clear as a day. You are nude standing in front of people, and they-
+
+[02:20:37] Art Bell:  
+I knew it.
+
+[02:20:38] James Van Praagh:  
+Yep, they see you for your character. You are wearing, you know, they talk about robes that you wear or clothes that you wear-
+
+[02:20:43] Art Bell:  
+Yes.
+
+[02:20:43] James Van Praagh:  
+In spirit.
+
+[02:20:44] Art Bell:  
+Yes.
+
+[02:20:44] James Van Praagh:  
+It represents who you are as a character, what your character is like, and that's what it is. People know you for who you are. It's not how much money you have, it's not your success or power over people as it is in this life. It's the character of your soul, and people see you for exactly who you are.
 
 [02:20:58] Art Bell:  
-Okay, so think about that. We're all going to be spiritual nudists.
+Okay, everybody, so think about that. We're all going to be spiritual nudists.
 
 [02:21:02] James Van Praagh:  
 That's right. I should mention also, Art, he mentioned psychometry, and I do that in the book. I mentioned that too. What psychometry is for those who don't know it, as like I said earlier, everything is energy, and when you wear something like a ring or earrings or you have keys or everything, it, but your energy goes onto that object. So when you hand that object to someone else, they can feel that energy and describe to you who you are, what's going on with you, and so forth. So that's what psychometry is.
