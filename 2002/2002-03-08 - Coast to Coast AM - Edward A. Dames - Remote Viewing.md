@@ -1597,7 +1597,7 @@ No, I have some dive gear.
 Do you? Dive gear, huh? Oh, dive gear. Let's all think about Ed's diving gear.
 
 [02:06:02] Edward A. Dames:  
-I'm a free diver, so I'm down at about 50 feet, swimming with the manta rays, which look about as alien as you can be every every day, and so I'm a breath hold diver.
+I'm a free diver, so I'm down at about 50 feet, swimming with the manta rays, which look about as alien as you can be every day, and so I'm a breath hold diver.
 
 [02:06:10] Art Bell:  
 Okay, nobody out there. Nobody out there should think about Ed's diving gear. God, Ed. All right, I you know this hour I really would like to let some people talk to you. You've got some interesting projects. The one that's killing me is Jupiter. I hope you can get that one on pretty soon. That's

@@ -848,7 +848,7 @@ And
 That would be your expectation. If you're a Catholic, you would think that you're going to go and you know your faith is going to be fulfilled, right?
 
 [01:10:33] Bruce Moen:  
-Yes, and I would say that that any any belief held by a group, such as a religion, that describes an afterlife environment like a heaven,
+Yes, and I would say that that any belief held by a group, such as a religion, that describes an afterlife environment like a heaven,
 
 [01:10:44] Art Bell:  
 Right,
@@ -965,7 +965,7 @@ Oh, those are those certainly exist there also.
 Oh, they do.
 
 [01:15:56] Bruce Moen:  
-Oh, yes. There are many, many of these belief system territories. Any any belief system held by a group can create a reality in this area of our afterlife. We're talking about the second area.
+Oh, yes. There are many, many of these belief system territories. Any belief system held by a group can create a reality in this area of our afterlife. We're talking about the second area.
 
 [01:16:10] Art Bell:  
 And and could your sentence to hell, let's say Thief's Hell, be eternal?
@@ -1232,7 +1232,7 @@ Oh, what have I learned from them? Well,
 Yes, when you encounter something that's never been human, how what kind of communication takes place? I'm very curious.
 
 [01:32:05] Bruce Moen:  
-Well, it depends on whether we're talking about beings from other other systems that are like our physical world, you know, the ones you might call aliens,
+Well, it depends on whether we're talking about beings from other systems that are like our physical world, you know, the ones you might call aliens,
 
 [01:32:16] Art Bell:  
 Right?

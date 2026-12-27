@@ -1311,7 +1311,7 @@ I'm from Toronto.
 Toronto. All right.
 
 [02:03:32] Caller 10 (Gord):  
-Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my my career, but I the the thing I really wanted to mention was I've been on top of this West Nile thing since September 3rd. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
+Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in metallurgy, geology, and mineralogy. From my career, but I the the thing I really wanted to mention was I've been on top of this West Nile thing since September 3rd. I saw it as a something really fishy, and I started investigating it. And I thought I was the only one was on it until I heard Will tonight.
 
 [02:04:00] Art Bell:  
 Right.

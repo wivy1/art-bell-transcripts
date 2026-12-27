@@ -2441,7 +2441,7 @@ I’m calling from WGST 640 AM in Atlanta.
 Atlanta, Georgia.
 
 [02:54:20] Caller 16:  
-Oh, yes. Yes, sir. And earlier it was 105.7. Your Your affiliate that turned you on the FM.
+Oh, yes. Yes, sir. And earlier it was 105.7. Your affiliate that turned you on the FM.
 
 [02:54:30] Art Bell:  
 That's right. We're now actually in several spots on the FM dial in Atlanta, and the whole idea was to get covered all over Atlanta, and apparently we have succeeded.

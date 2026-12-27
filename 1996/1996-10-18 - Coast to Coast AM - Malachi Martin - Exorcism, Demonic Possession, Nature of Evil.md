@@ -1339,7 +1339,7 @@ Very dangerous.
 Very dangerous.
 
 [02:35:24] Malachi Martin:  
-Very dangerous. Any any truck with that, and you're into what they call you're onto the middle plateau, and that's a very dangerous situation.
+Very dangerous. Any truck with that, and you're into what they call you're onto the middle plateau, and that's a very dangerous situation.
 
 [02:35:32] Art Bell:  
 Doctor, three days of darkness.

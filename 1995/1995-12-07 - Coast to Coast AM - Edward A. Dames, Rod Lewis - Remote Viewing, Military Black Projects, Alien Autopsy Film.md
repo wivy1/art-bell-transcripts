@@ -1594,7 +1594,7 @@ And, yeah, the essence of it was there was an advanced civilization called the K
 Yes,
 
 [02:20:48] Dr. Rod Lewis:  
-With their their consciousness.
+With their consciousness.
 
 [02:20:50] Art Bell:  
 Unfortunately,

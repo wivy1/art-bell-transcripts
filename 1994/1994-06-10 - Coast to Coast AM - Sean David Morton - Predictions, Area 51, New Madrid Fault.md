@@ -1732,7 +1732,7 @@ If you look in the book of Enoch, it's in chapters sixty,
 sixty-nine of the of the book of Enoch, and Semiaza was in fact the leader of the fallen angels. You're absolutely correct.
 
 [02:13:57] Caller 12:  
-Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious rightist. Okay, this this is a book that's uncanonized, but according to this this treatise was sealed up in the desert until the end times, and this angel was the angel who led the original revolt of the angels, if you will, and the angels coupling with man, the beginning of the giants, the fields, and the film?
+Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious rightist. Okay, this this is a book that's uncanonized, but according to this treatise was sealed up in the desert until the end times, and this angel was the angel who led the original revolt of the angels, if you will, and the angels coupling with man, the beginning of the giants, the fields, and the film?
 
 [02:14:25] Sean David Morton:  
 He was the leader of the sons, the fallen sons of God. You're exactly right.

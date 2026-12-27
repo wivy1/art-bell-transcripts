@@ -113,7 +113,7 @@ Yes, yes, sir.
 Claiming that we had a sharper picture but we degraded it.
 
 [00:14:45] Ray Villard:  
-Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other other astronomers, and they represent
+Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other astronomers, and they represent
 
 [00:15:09] Ray Villard:  
 Hubble at its peak performance.

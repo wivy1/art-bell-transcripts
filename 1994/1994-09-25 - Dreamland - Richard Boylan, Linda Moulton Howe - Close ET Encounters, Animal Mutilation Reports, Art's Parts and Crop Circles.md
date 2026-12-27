@@ -359,7 +359,7 @@ Yeah. Well, I do not mean he was elected to office, but he very closely works wi
 Ah, yes.
 
 [00:37:00] Richard Boylan:  
-Ah, that's probably vague enough for to be safe. So all all cross sections of life, people who've got everything to lose and nothing to gain from telling the false stories.
+Ah, that's probably vague enough for to be safe. So all cross sections of life, people who've got everything to lose and nothing to gain from telling the false stories.
 
 First of all, they're coming to a psychologist. Some of them have expressed, and all of them probably hold in their heart the fear that, you know, I might just slip a butterfly net over them and haul them off to the mental hospital for telling such tall tales. But they nevertheless courageously tell it as it is.
 

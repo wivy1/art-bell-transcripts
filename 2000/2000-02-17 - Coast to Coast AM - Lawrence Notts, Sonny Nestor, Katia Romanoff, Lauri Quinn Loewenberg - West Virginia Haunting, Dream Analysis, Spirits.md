@@ -1691,7 +1691,7 @@ Complex.
 I see. I see. I see. Yeah, that could be. So what you're really, but the all important point is you're saying reincarnation was once viewed as real as any part of the Bible.
 
 [01:46:18] Katia Romanoff:  
-Oh, yes, all all great religions, the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
+Oh, yes, all great religions, the major religions on the planet, believe in reincarnation or transmigration of souls. Transmigration. The Hasidic Jews, the Kabbalah and Jewish mysticism teaches reincarnation, as well as early Christianity, and of course Hinduism and Buddhism. Very strong tenets there.
 
 [01:46:41] Art Bell:  
 Okay.

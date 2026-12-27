@@ -1521,7 +1521,7 @@ Why do I think?
 Yes, sir.
 
 [01:04:24] Caller 20 (Ed):  
-I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and NBC, I think they have a very big bias. And I know there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
+I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and NBC, I think they have a very big bias. And I know there's all kinds of newspapers and there's all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
 
 [01:05:04] Art Bell:  
 That is true,

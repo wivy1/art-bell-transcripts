@@ -934,7 +934,7 @@ And what you see is a situation where there is a being behind a like a glass. Th
 Yes,
 
 [01:02:21] Whitley Strieber:  
-A long, thin face with a small mouth that's prognathous a little bit. It's a little bit extended, and it has vertical folds in it. The being sits there motionless for a few moments, and then it begins to wobble in a peculiar manner, with its head sort of wobbling to one side. And material is seen, but not very well, on the video issuing from below its eyes and in its its mouth, and as it organic
+A long, thin face with a small mouth that's prognathous a little bit. It's a little bit extended, and it has vertical folds in it. The being sits there motionless for a few moments, and then it begins to wobble in a peculiar manner, with its head sort of wobbling to one side. And material is seen, but not very well, on the video issuing from below its eyes and in its mouth, and as it organic
 
 [01:03:02] Art Bell:  
 Organic material

@@ -1284,7 +1284,7 @@ Hi, Art. This is Brian up in Tacoma, Washington.
 Hello, Brian.
 
 [01:33:28] Caller 16 (Brian):  
-Hi. I'm just curious. This material they found at Roswell. Did it have a radar cross section? I'm an air traffic controller. Have been for 10 years, and I look at Mount Rainier every every night, and I've never seen anything. Nothing weird out of the ordinary. And I don't know any other controllers that have.
+Hi. I'm just curious. This material they found at Roswell. Did it have a radar cross section? I'm an air traffic controller. Have been for 10 years, and I look at Mount Rainier every night, and I've never seen anything. Nothing weird out of the ordinary. And I don't know any other controllers that have.
 
 [01:33:47] Kevin Randle:  
 I can go the same direction. I was an Army helicopter pilot. I don't know anybody as an Army helicopter pilot who saw anything out of the ordinary. Although, to be perfectly honest, we did chase a black helicopter in Cambodia once. But I don't think has any relevance to the black helicopters we were talking about.

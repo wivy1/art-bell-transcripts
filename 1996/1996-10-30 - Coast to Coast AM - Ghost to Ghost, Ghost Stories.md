@@ -3544,7 +3544,7 @@ Oh, wait, wait, wait, wait! What was clawing at the door?
 [02:55:28] Caller 40 (Brad):  
 My wife was. She jumped. She woke up, was screaming, jumped out of bed, ran to the door of our hotel room, and was clawing at the door on her knees, trying to get out of the room, just just screaming, trying to get out of this room. And I brought her up, and she said she came to, and there was something standing over the bed, looking down at her, and this was just a couple of moments later. And I did my best to calm her down, and she went back to sleep almost immediately, like almost like if you were talking to someone who had been walking in their sleep.
 
-And in the morning we spoke, and I had the distinct feeling that I had seen this lady dancing. That her her familiar or whatever it was she used to do her act had seen me and followed me back to the room, and the second I'd fallen asleep, this thing had hovered over my wife, woken her up, and just
+And in the morning we spoke, and I had the distinct feeling that I had seen this lady dancing. That her familiar or whatever it was she used to do her act had seen me and followed me back to the room, and the second I'd fallen asleep, this thing had hovered over my wife, woken her up, and just
 
 [02:56:21] Art Bell:  
 That is truly frightening.

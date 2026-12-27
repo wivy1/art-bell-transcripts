@@ -3155,7 +3155,7 @@ killed one butterfly and changed all history.
 Yeah,
 
 [03:12:11] Caller 33 (Mike):  
-My my theory is don't change time. You want to go back in antique? You want to go back and watch certain historical events where you don't think you'll get caught by the time police? Great, do that. Like go see a Shakespearean play, premiere of Hamlet, things like that, where you don't really mess with anything.
+My theory is don't change time. You want to go back in antique? You want to go back and watch certain historical events where you don't think you'll get caught by the time police? Great, do that. Like go see a Shakespearean play, premiere of Hamlet, things like that, where you don't really mess with anything.
 
 [03:12:32] Art Bell:  
 You got to think bigger, sir.

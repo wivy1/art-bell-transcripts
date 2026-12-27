@@ -1486,7 +1486,7 @@ It didn't happen like that with me. I wasn't the brother-in-law he called. Again
 Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
 
 [01:15:14] Mike Rogers:  
-Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
+Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this process of being analyzed by doctors and hypnotists and psychotherapists and every expert that they could throw at him.
 
 I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 

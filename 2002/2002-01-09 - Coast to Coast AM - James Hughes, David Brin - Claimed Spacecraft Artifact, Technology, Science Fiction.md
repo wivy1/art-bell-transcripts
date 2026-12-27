@@ -226,7 +226,7 @@ Yeah.
 Oh, yeah. Today is a much more common.
 
 [00:16:50] Art Bell:  
-Huh. All right. What about any any measurements of radiation of any sort from the?
+Huh. All right. What about any measurements of radiation of any sort from the?
 
 [00:16:57] James Hughes:  
 I I measured radiation and I got nothing. But there's also one thing I should tell you is that we also had it analyzed by EMSL in Collingswood, New Jersey, and EMSL said it was pure antimony.

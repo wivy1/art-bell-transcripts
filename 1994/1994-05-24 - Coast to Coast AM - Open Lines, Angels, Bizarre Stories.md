@@ -1029,7 +1029,7 @@ Yeah, I think we are. I think all the major religions, if you study religion at 
 Yes,
 
 [01:10:20] Caller 12 (Bryce):  
-And Buddhism has the same kind of things, and American Indians have the same kind of things. I think you know all all the traditional religions point to that that kind of de evolution. I don't think evolution's ever been proven. The one thing that people people seem to be getting into. Well, the one guy that wrote the book Genesis Revisited.
+And Buddhism has the same kind of things, and American Indians have the same kind of things. I think you know all the traditional religions point to that that kind of de evolution. I don't think evolution's ever been proven. The one thing that people people seem to be getting into. Well, the one guy that wrote the book Genesis Revisited.
 
 [01:10:44] Art Bell:  
 Well, that's kind of depressing. I mean, we're getting dumber. We're getting less civilized. We're getting less, and that's depressing.
@@ -1958,7 +1958,7 @@ Well, actually, I didn't, and that's why I called, because I had to work. And I 
 Well, it ranged all the way from World War One to present day, and it gave many. It was a two-hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
 
 [01:55:32] Caller 24:  
-It sounds a lot like about about this book too. Each each individual story. So.
+It sounds a lot like about about this book too. Each individual story. So.
 
 [01:55:42] Art Bell:  
 Well, I.

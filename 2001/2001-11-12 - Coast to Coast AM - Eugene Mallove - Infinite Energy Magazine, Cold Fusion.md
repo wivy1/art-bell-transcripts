@@ -275,7 +275,7 @@ Well, anyway, I'd like to comment on the crash that happened today in New York. 
 I am not.
 
 [00:30:25] Caller 7 (Mike):  
-This program was discussing EMI, electromagnetic interference, electric, something like that. Anyway, the point was is that they were drawing the same conclusions about the a majority of the major plane crashes happening from JFK and one of the ones that they were discussing was American 800. I get a few years back. Anyway, this this EMI is the what the military uses in their communication systems with subs and other high tech communication.
+This program was discussing EMI, electromagnetic interference, electric, something like that. Anyway, the point was is that they were drawing the same conclusions about the a majority of the major plane crashes happening from JFK and one of the ones that they were discussing was American 800. I get a few years back. Anyway, this EMI is the what the military uses in their communication systems with subs and other high tech communication.
 
 [00:31:04] George Noory:  
 Okay.

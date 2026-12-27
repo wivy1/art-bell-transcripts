@@ -2008,7 +2008,7 @@ In other words, their total philosophy is wrong.
 Let me, Charlie, Charlie, Charlie, slow up a second. Let me read you something. I want your reaction to this. Just sit there for a second. There was a story that began breaking last night out of Los Angeles. It involved some people, two men. It was thought last night, two Latino men, early last night, who broke into a Hollywood Hills mortuary. They first reported, as I said, they were two Latinos. Now, KMPC reported in the last hour that one is named Gonzalez, obviously of Latino extraction. The other looks dark, but his name actually is Brandon Christopher. Brandon Christopher, the grand nephew of Warren Christopher, the Secretary of State. It is alleged these two broke into the Hollywood Hills mortuary, stole some computers and related equipment, but before they left, they had sex with two of the dead bodies. One woman in a casket was 45 years old. The other in the preparation room on the table was 75 years old. And there is no law against having sex with the dead in California. Now, how do you deal with that story, Charles?
 
 [02:45:31] Caller 22 (Charlie Liberal):  
-Well, it's a terrible story. Although human beings have been doing weird things for thousands of years, and I'm sure humans have been having some humans have been having sex with other other dead people. But I would say that if you look at, we've gone forward in some areas. For example, we don't practice slavery anymore. And unfortunately, we've gone backwards in some areas. That's true. But I don't think you can garner up all this and say that the end of the world is coming.
+Well, it's a terrible story. Although human beings have been doing weird things for thousands of years, and I'm sure humans have been having some humans have been having sex with other dead people. But I would say that if you look at, we've gone forward in some areas. For example, we don't practice slavery anymore. And unfortunately, we've gone backwards in some areas. That's true. But I don't think you can garner up all this and say that the end of the world is coming.
 
 [02:45:59] Art Bell:  
 I'm not saying that. I'm saying I'm just observing. Or this story, Charles, also in this morning, in the Sacramento Bee, about a six and seven-year-old, a six-year-old and seven-year-old were in a fight over a Barbie doll. These these gals, girls, little girls. One said, "I'm going to kill you." Went into the other room, got a steak knife, Charlie, and plunged it into the back of the other girl.
@@ -2161,7 +2161,7 @@ No, no figs. No figs. But just the signs of the time.
 Signs do seem evident, don't they?
 
 [03:00:05] Caller 24 (Craig):  
-Yes. And I wanted to talk to you about your your quickening about the time you come up with that,
+Yes. And I wanted to talk to you about your quickening about the time you come up with that,
 
 [03:00:14] Art Bell:  
 Imagine this, sir. Imagine this, that there really is no God, and that we are just sinking into a social abyss which has no end, and that is the true hell.

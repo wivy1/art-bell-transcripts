@@ -1826,7 +1826,7 @@ You have what's known as updrafts.
 Updrafts.
 
 [02:20:50] Caller 10:  
-Okay. Any any pilot knows this. Cumulus clouds and on the east coast are usually generated on the west coast.
+Okay. Any pilot knows this. Cumulus clouds and on the east coast are usually generated on the west coast.
 
 [02:20:56] Art Bell:  
 Oh yes. Okay. Yes. Sure. From heating, you would have yes. Of course you would.
@@ -2450,7 +2450,7 @@ Well, that's true.
 Use it every day. It's great.
 
 [02:49:14] Caller 18 (Russell):  
-This this junk of mine.
+This junk of mine.
 
 [02:49:16] Art Bell:  
 Yes.

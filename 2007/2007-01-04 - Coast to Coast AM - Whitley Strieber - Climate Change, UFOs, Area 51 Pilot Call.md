@@ -1070,7 +1070,7 @@ Yeah, I'm sorry, I missed the cue at the bottom of the hour. I
 That's all right.
 
 [02:18:26] Whitley Strieber:  
-I was talking about an FAA notice about phantom signals occurring on accident collision avoidance equipment in planes, and they were referring primarily to Lindbergh Field in San Diego, and saying that the that interestingly enough that the source of them was unknown, because the naval ships that might have been the source of these things that were in the harbor had their the transponders that could have caused this turned off, and of course no one makes any any claim whatsoever about this about it being about what else might be causing this, but you have to think that now maybe maybe maybe they're out there trying to land and it didn't work in San Diego, so they tried Chicago.
+I was talking about an FAA notice about phantom signals occurring on accident collision avoidance equipment in planes, and they were referring primarily to Lindbergh Field in San Diego, and saying that the that interestingly enough that the source of them was unknown, because the naval ships that might have been the source of these things that were in the harbor had their the transponders that could have caused this turned off, and of course no one makes any claim whatsoever about this about it being about what else might be causing this, but you have to think that now maybe maybe maybe they're out there trying to land and it didn't work in San Diego, so they tried Chicago.
 
 [02:19:24] Art Bell:  
 Let's go all the way to the other side of the world, Shane in Melbourne, Australia.

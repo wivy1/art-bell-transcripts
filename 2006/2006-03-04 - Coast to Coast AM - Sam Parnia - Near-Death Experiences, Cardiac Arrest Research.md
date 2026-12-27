@@ -1598,7 +1598,7 @@ Yes and no. I mean, I'm very much researching specifically what happens to peopl
 Yes.
 
 [02:16:43] Sam Parnia:  
-So it's a very specific clinical scenario. Although, once you expand out into the implications this would have for understanding the nature of human consciousness, then of course you know all all experiences would fit into it because we simply don't know how they arise and how they relate to the brain.
+So it's a very specific clinical scenario. Although, once you expand out into the implications this would have for understanding the nature of human consciousness, then of course you know all experiences would fit into it because we simply don't know how they arise and how they relate to the brain.
 
 [02:16:59] Art Bell:  
 No, we sure don't. And if the answer ultimately to the question is that consciousness does survive, then the kind of thing that that lady just described, it could happen. It could be part of the yes answer. First-time caller line, you're on the air with Doctor Parnia. Good morning.

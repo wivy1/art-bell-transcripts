@@ -916,7 +916,7 @@ You know, this is one ride in time that we're all on this this ride of life, and
 Well, they're doing pretty good already. They had a billion. It's a billion-dollar baby, Viagra.
 
 [01:28:23] Art Bell:  
-Yeah. So, so really, any any drug that had a substantial jump like Viagra, which you assure me really does work, right?
+Yeah. So, so really, any drug that had a substantial jump like Viagra, which you assure me really does work, right?
 
 [01:28:32] Ronald Klatz:  
 Well, I've used it myself, Art, and all I can say is, well, it's like being a teenager again. I mean, I don't want to endorse Viagra on your show, but well,

@@ -666,7 +666,7 @@ So I mean, that's but the thing is, I'm assuming that he's going to ignore the g
 Well, I wish him luck. I'll tell you. I'll tell you that because you know it would be a piece of history. It's a heck of a project. I mean, my hats off to anybody that tries it because it's a tough deal.
 
 [00:57:40] Art Bell:  
-Well, I mean, let's face it. People have done these things, you know, in defiance of authorities, previously people have climbed buildings and done all all kind of stunts, right?
+Well, I mean, let's face it. People have done these things, you know, in defiance of authorities, previously people have climbed buildings and done all kind of stunts, right?
 
 [00:57:50] Ky Michaelson:  
 Yeah, I've been I've been there, done that,

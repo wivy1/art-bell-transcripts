@@ -1651,7 +1651,7 @@ Well, that's probably true.
 And that's that's where.
 
 [02:15:14] Ronald Klatz:  
-Well, then we're going to have to leave the planet, and hopefully, you know, your your Mr. Hoagland and others of his bent are going to have to come across-
+Well, then we're going to have to leave the planet, and hopefully, you know, your Mr. Hoagland and others of his bent are going to have to come across-
 
 [02:15:24] Art Bell:  
 Get us out of here, huh?

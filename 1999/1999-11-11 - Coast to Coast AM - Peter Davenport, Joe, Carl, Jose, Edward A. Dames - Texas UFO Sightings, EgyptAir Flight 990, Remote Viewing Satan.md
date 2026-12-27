@@ -307,7 +307,7 @@ Large areas like that all over the United States, especially the western half.
 We know. I'm out here, so you just give them clear airspace, is what you do
 
 [00:24:59] Joe:  
-In those areas. Yeah, other, but if they're out like this aircraft, I guess it was was we should have known he was there. There's no way that's allowed under any any rules at all.
+In those areas. Yeah, other, but if they're out like this aircraft, I guess it was was we should have known he was there. There's no way that's allowed under any rules at all.
 
 [00:25:17] Art Bell:  
 Again, don't answer this if it's classified. But we all know that we have stealth aircraft, stealth jets. Ah, it is possible, is it not, that if it were a military stealth aircraft, aside from not assigning some sort of transponder, so you know where they are, your other radar would not have picked them up, would it? Or would it have?

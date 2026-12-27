@@ -503,7 +503,7 @@ They're gone.
 They're gone.
 
 [00:31:42] Art Bell:  
-And this goes on virtually every every night. I mean, something can be heard almost every night, or what?
+And this goes on virtually every night. I mean, something can be heard almost every night, or what?
 
 [00:31:49] Harry Helms:  
 Primarily on weekends, say from Friday and Saturday nights, especially after midnight in the east.

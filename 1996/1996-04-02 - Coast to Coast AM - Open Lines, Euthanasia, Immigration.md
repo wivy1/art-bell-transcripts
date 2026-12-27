@@ -2126,7 +2126,7 @@ Well, what did you ask him? You asked him for one example in which you did not u
 Yeah, that's right.
 
 [02:20:13] Caller 25 (Andy):  
-You know, and this seems to be all too common that people seem to be thoroughly tied up in their their not necessarily religious convictions, but-
+You know, and this seems to be all too common that people seem to be thoroughly tied up in their not necessarily religious convictions, but-
 
 [02:20:22] Art Bell:  
 Almost, almost, it's almost a religion, and they've attached the name patriot to it. Now, if the name patriot was not attached to it, what would you otherwise call it? Simple lawlessness. That's that's what. Just simple lawlessness.

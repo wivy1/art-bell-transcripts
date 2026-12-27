@@ -2490,7 +2490,7 @@ Well, I just I don't know the whole point behind. I mean, what are they trying t
 I don't know. I think I can only imagine, in my mind, that the motive is to begin a race war. To to even though white churches have also burned per capita, if you think about it, there's only 14% blacks in America, and there's more black churches than white that are burned. So per capita, you'd have to burn about 300 white churches to burn the same number. And so obviously, it is racially motivated, and I think it's to begin a race war.
 
 [01:53:35] Caller 36:  
-Well, I don't think that they will be successful in that because I really don't think that any any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
+Well, I don't think that they will be successful in that because I really don't think that any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
 
 [01:53:50] Art Bell:  
 Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First-time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.

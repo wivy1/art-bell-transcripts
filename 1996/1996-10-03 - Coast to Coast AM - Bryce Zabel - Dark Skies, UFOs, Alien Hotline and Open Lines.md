@@ -62,7 +62,7 @@ And I kind of got into that TV journalism thing, did local news in Oregon and Ar
 No kidding.
 
 [00:11:02] Bryce Zabel:  
-Yeah, that was kind of a kick because at the time I gave up an anchor job in Arizona where it was kind of an insecure thing to give it all up and move to LA for this this CNN, which nobody knew even knew what it stood for. They called us the Chicken Noodle Network when we first got here.
+Yeah, that was kind of a kick because at the time I gave up an anchor job in Arizona where it was kind of an insecure thing to give it all up and move to LA for this CNN, which nobody knew even knew what it stood for. They called us the Chicken Noodle Network when we first got here.
 
 [00:11:19] Art Bell:  
 That's right.

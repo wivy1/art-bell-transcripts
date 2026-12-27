@@ -2462,7 +2462,7 @@ Well, you're sounding good anyway. Okay.
 All right.
 
 [02:33:06] Caller 29 (John):  
-Listen, have you heard anything about the white helicopters and the UN equipment being in some of the parks? I'm thinking California, where they have declared them UN sites or something like that. Some some kind of UN tree hugger kind of area there, where they you know where the environmentalists have.
+Listen, have you heard anything about the white helicopters and the UN equipment being in some of the parks? I'm thinking California, where they have declared them UN sites or something like that. Some kind of UN tree hugger kind of area there, where they you know where the environmentalists have.
 
 [02:33:27] Art Bell:  
 Well, yes, I've heard something about that.

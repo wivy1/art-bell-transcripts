@@ -1337,7 +1337,7 @@ Sounds like a part of a chronic fatigue picture, which is associated with Epstei
 Right. I know I did some research on that as far as that goes. Do they have any information on whether Epstein Barr virus is present, the actual virus present before someone is diagnosed with the lymphoma?
 
 [01:42:27] Leonard G. Horowitz:  
-Yes, that is. That's what their theory was as early as the late '50s already, and I think that that has been the association that's written up in all all the medical textbooks.
+Yes, that is. That's what their theory was as early as the late '50s already, and I think that that has been the association that's written up in all the medical textbooks.
 
 [01:42:40] Caller 7:  
 Okay.

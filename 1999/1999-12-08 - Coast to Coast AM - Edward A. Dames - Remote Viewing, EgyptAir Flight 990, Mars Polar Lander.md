@@ -689,7 +689,7 @@ I don't think that's the right question. I think the right the right question is
 Are there too many of us?
 
 [00:58:43] Edward A. Dames:  
-In other words, is the quick answer, of course, would be yes. The stress, you know, and any any ecology one on one student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
+In other words, is the quick answer, of course, would be yes. The stress, you know, and any ecology one on one student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
 
 [00:59:03] Art Bell:  
 Well, everybody knows about the experiment where they put a bunch of rats together and they end up cannibalizing each other and fighting and being very destructive. And we're not all that different. They pack us into cities. The world has a lot of space, but we're not utilizing it. We're generally packing people into very small spaces, very close together. And it seems like we're getting close to the point that the Earth will not support what we're doing. And I've never thought of it as sort of a vengeful God, raining some terror retribution down upon us, but rather a simple balance that the Earth will seek. In other words, something is out of balance, and we have assisted greatly in getting it out of balance, and it will strike back as a natural returning the balance kind of thing. Does that make sense uh

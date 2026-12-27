@@ -1763,7 +1763,7 @@ Mm-hmm.
 Well, I'll leave it at that. A first-time caller line. You're on the air.
 
 [02:03:01] Caller 19:  
-Yeah, what I'm saying is that any any check, regardless of what's put on the front of the check, don't mean nothing.
+Yeah, what I'm saying is that any check, regardless of what's put on the front of the check, don't mean nothing.
 
 [02:03:09] Caller 19:  
 But what you put above where they sign, that's what's binding.

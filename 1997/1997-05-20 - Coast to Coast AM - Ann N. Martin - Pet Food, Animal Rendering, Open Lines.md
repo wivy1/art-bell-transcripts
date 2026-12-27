@@ -673,7 +673,7 @@ I have 15 years experience in the meat and rendering industry, and while basical
 Well, in other words, they don't take cats and dogs, fur and all tags, and toss them in.
 
 [00:47:53] Caller 1 (Ruel):  
-Right. They pull all all metal off of the objects, ain't off of the animals. If there's tags or anything like that, that's all removed, and then they skin all the animals first.
+Right. They pull all metal off of the objects, ain't off of the animals. If there's tags or anything like that, that's all removed, and then they skin all the animals first.
 
 [00:48:05] Art Bell:  
 Is it possible, sir, that the rendering plant practices differ?

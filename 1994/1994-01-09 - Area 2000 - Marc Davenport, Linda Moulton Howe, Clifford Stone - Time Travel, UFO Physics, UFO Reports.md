@@ -288,7 +288,7 @@ That's right.
 Have you become convinced that that is what UFOs are, in total or part?
 
 [00:25:16] Marc Davenport:  
-I believe that UFOs represent a widespread a lot of different phenomena. I don't think that it's any any one particular phenomenon that we're seeing here, I think we're seeing a very complex grouping of lots of different phenomena.
+I believe that UFOs represent a widespread a lot of different phenomena. I don't think that it's any one particular phenomenon that we're seeing here, I think we're seeing a very complex grouping of lots of different phenomena.
 
 But I think that after you separate out the hoaxes and the hallucinations and the misperceptions of common objects like airplanes and weather balloons and so forth, I think you're left with a lot of reports of things that we have trouble explaining. And I think that many of these are probably craft that are piloted and that utilize a some sort of a generator or some sort of machine or possibly even this maybe even done telekinetically, you know, with the mind. But somehow or other, these people are able to warp spacetime in much the same way that a black hole might warp spacetime, and that's how they arrive here from other places-not only other, other planets, but possibly other stars, other galaxies, other dimensions that coexist with ours, including even our own future or in our own past.
 
@@ -763,7 +763,7 @@ There have been other cases where people have been subjected to extreme heat. Th
 
 There have been cases where even gamma rays currently have been detected. Some of the gun camera film aboard the Air Force planes that chased these things, even though they never opened the shutters on those gun cameras, all the film was fogged inside. Wow.
 
-So all all frequencies of radiation have been detected. Now, how do they do that? Do they have some kind of transmitter in there that transmits all frequencies, and if so, why? So I think this is probably what we're seeing: some kind of a Doppler effect coming through that field.
+So all frequencies of radiation have been detected. Now, how do they do that? Do they have some kind of transmitter in there that transmits all frequencies, and if so, why? So I think this is probably what we're seeing: some kind of a Doppler effect coming through that field.
 
 [01:13:40] Art Bell:  
 Well, a large magnetic field, a very large and powerful magnetic field, would probably radiate on most frequencies, wouldn't it?

@@ -1490,7 +1490,7 @@ Well, at the expense of repetitiveness, why?
 Why? Because,
 
 [01:38:41] Rama P. Coomaraswamy:  
-In a sense, there is a hierarchy in spiritual matters, and while God Himself, in Himself, may not have any sexual characteristics as such, certainly in His his son, our Lord Jesus Christ, he is male, and he is the ideal priest. If you like, he's the priest of priests.
+In a sense, there is a hierarchy in spiritual matters, and while God Himself, in Himself, may not have any sexual characteristics as such, certainly in His son, our Lord Jesus Christ, he is male, and he is the ideal priest. If you like, he's the priest of priests.
 
 [01:39:11] Art Bell:  
 Right.

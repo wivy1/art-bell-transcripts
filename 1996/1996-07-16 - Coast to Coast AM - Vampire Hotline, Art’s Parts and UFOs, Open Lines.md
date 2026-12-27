@@ -979,7 +979,7 @@ Milwaukee, Wisconsin.
 Milwaukee. You think you've got vampires in Milwaukee?
 
 [01:19:12] Caller 14:  
-Well, some some nights we think we do.
+Well, some nights we think we do.
 
 [01:19:17] Art Bell:  
 Thanks for the call. I want to hear from Louisville. This is a very strange story. Maybe my wife will come up with a vampire for me on in the ParaScope room. First-time caller line. No, wrong vampire line. You're on the air.

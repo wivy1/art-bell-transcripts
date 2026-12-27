@@ -917,7 +917,7 @@ And I want to get on Charlie's case a little bit too, if I could.
 Oh, I'm always open for that.
 
 [01:43:06] Caller 8 (Duke):  
-First thing I want to say is that boy, you can really tell that that Pat has him scared. He's got all all the liberals scared, and I was actually informed probably about a week ago that this news was going to come out this week by on a local talk show by one of our representatives down there in Washington.
+First thing I want to say is that boy, you can really tell that that Pat has him scared. He's got all the liberals scared, and I was actually informed probably about a week ago that this news was going to come out this week by on a local talk show by one of our representatives down there in Washington.
 
 [01:43:24] Art Bell:  
 Look, I'm telling you, it's only the beginning. Oh, sure. Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.

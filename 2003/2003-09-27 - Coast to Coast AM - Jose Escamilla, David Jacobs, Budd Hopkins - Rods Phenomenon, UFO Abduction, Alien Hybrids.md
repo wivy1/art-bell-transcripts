@@ -770,7 +770,7 @@ Right. Actually, the way that you what you do to get yourself abducted is you ha
 So in other words, it's all in the family.
 
 [01:28:15] David Jacobs:  
-It's all in the family, right? It's intergenerational, and that's the one thing that all all abductees have in common. But let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
+It's all in the family, right? It's intergenerational, and that's the one thing that all abductees have in common. But let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
 
 [01:28:39] Art Bell:  
 That may well be.
