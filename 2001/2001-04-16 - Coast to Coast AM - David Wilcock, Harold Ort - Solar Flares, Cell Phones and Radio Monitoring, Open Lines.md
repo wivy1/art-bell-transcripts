@@ -839,7 +839,7 @@ Now, do you- are you anti-PalmPilot as you are anti-cell phone?
 No, because they don't make as much noise. I mean, you know, they can, but no, the people I find they're generally inattentive to others around them, which be it good or bad. Nevertheless,
 
 [00:56:10] Art Bell:  
-Actually, what I'm seeing now is that at the latest show in Las Vegas, they showed a combo Palm Pilot cell phone.
+Actually, what I'm seeing now is that at the latest show in Las Vegas, they showed a combo PalmPilot cell phone.
 
 [00:56:17] Harold Ort:  
 Yes. See, I'm doubly screwed again. You see, so it's got everything. You can watch TV. You can page your mother-in-law. You can call her if you wish. Unbelievable. Yeah. So, yeah, we're definitely light years ahead of where we were just five years ago, Art. Seriously. So,

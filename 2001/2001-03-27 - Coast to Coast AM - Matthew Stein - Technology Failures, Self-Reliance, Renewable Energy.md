@@ -2375,7 +2375,7 @@ Well, yeah, of course.
 Good. Thanks.
 
 [02:37:00] Art Bell:  
-All right, you're very welcome. Yes, I've had that MindSpring account, and I continue to have it. The one thing I don't understand is if you send mail to Art Bell at Earthlink, it's not going to get to me. It goes off into the ether somewhere. But if you send it to me at my MindSpring account that they set up for me, it still gets there. Confusing, interesting, huh? West of the Rockies, you're on the air. Hello.
+All right, you're very welcome. Yes, I've had that MindSpring account, and I continue to have it. The one thing I don't understand is if you send mail to Art Bell at EarthLink, it's not going to get to me. It goes off into the ether somewhere. But if you send it to me at my MindSpring account that they set up for me, it still gets there. Confusing, interesting, huh? West of the Rockies, you're on the air. Hello.
 
 [02:37:26] Caller 19 (Keith):  
 Hello, Art. Keith from Salton Sea Beach.
