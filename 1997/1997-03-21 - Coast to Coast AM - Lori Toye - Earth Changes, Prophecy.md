@@ -884,13 +884,19 @@ Right now it was literally our move to Arizona. That was a lot for us to take on
 All right, Lori. But if your power goes out, your water stops, food production grinds to a halt, the stores would empty within days. What have you done?
 
 [01:16:48] Lori Toye:  
-Well, one thing that I do know is that I have a vast amount of knowledge of how to grow my own food. I've done that before in the past, and can do that again. I do encourage people now, this preliminary stage, because I think we're still in the early warning system is going off right now, to think about where they would live, for instance, if they did live in a coastal community, and I think that that is something that no one can tell you where to go. I think that you have to know where to go. For instance, there are people who call into our office all the time. Are you know, and they say, well, you know, we really accept what you're doing. We accept the prophecies. We know the times the changes are coming, but our inner guidance is telling us that we must stay here. That our work is here for now. And you know, it's funny.
+Well, one thing that I do know is that I have a vast amount of knowledge of how to grow my own food. I've done that before in the past, and can do that again. I do encourage people now, this preliminary stage, because I think we're still in the early warning system is going off right now, to think about where they would live, for instance, if they did live in a coastal community, and I think that that is something that no one can tell you where to go. I think that you have to know where to go. For instance, there are people who call into our office all the time, Art, you know, and they say, well, you know, we really accept what you're doing. We accept the prophecies. We know the times the changes are coming, but our inner guidance is telling us that we must stay here. That our work is here for now. And-
 
 [01:17:39] Art Bell:  
-I was about to ask you about that. In other words, can you imagine a scenario somebody coming to you and saying, "Look, I live in L.A. I believe what you say is going to occur, and I'm staying. And I'm staying.
+You know, it's funny. I was about to ask you about that. In other words, can you imagine a scenario somebody coming to you and saying, "Look, I live in L.A. I believe what you say is going to occur-"
+
+[01:17:50] Lori Toye:  
+"And I'm staying."
+
+[01:17:51] Art Bell:  
+"And I'm staying."
 
 [01:17:53] Lori Toye:  
-I I say, boy, what tremendous courage that individual has to have that knowledge and to know that they're staying there. Very often they say they're staying there because they have a sense that they will survive and they want to help in some capacity, or they want to help up to a point when they may no longer be their physical form.
+I say, boy, what tremendous courage that individual has to have that knowledge and to know that they're staying there. Very often they say they're staying there because they have a sense that they will survive and they want to help in some capacity, or they want to help up to a point when they may no longer be there in physical form.
 
 [01:18:12] Art Bell:  
 But yeah, or in other words, they may simply accept that that is what is coming for them.

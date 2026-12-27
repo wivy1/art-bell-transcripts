@@ -1317,31 +1317,49 @@ I also heard Mir after the show. We'll talk to Sean about that in a moment. Go a
 Okay, Sean, I read in a book by James Laver, written in 1942, called Nostradamus or the Future Foretold, in which, by the way, he accurately describes the end of World War II, which is what impressed me. He said that Nostradamus says that on July 7, 1999, my prophecy will be fulfilled, and he says this is the only major date that Nostradamus gave, and it seemed to be associated with some sort of you know overall major prophecy. Do you have any idea what he was talking about? What this was about?
 
 [02:38:01] Sean David Morton:  
-Yeah, it was the it's the destruction of New York City. Yeah, I guess that would be pretty major. Yeah, and he gives and actually Nostradamus only gives seventh. He doesn't specifically say the seventh day, but he says July of 1999. 1999, he talks about the new city at the 45th parallel is attacked by from the sky by somebody he calls the King of Terror, and has some it has a lot to do. My interpretation of it is that it's a some kind of nuclear attack via a submarine. Something sneaks up on the coast and lobs a bomb onto New York. Actually, New York City is successfully defended during the first attack, but the electromagnetic pulse actually wipes out all the banking records and all the computer records and causes a pretty substantial mass evacuation of New York. But as I was saying in my predictions, that I think that we're going to have a full-scale war sometime by late 1998, and that July of 1997 to be a some kind of sneak attack, I think, by the Islamic Jihad.
+Yeah, it was the it's the destruction of New York City.
+
+[02:38:05] Caller 3:  
+Yeah, I guess that would be pretty major.
+
+[02:38:07] Sean David Morton:  
+Yeah, and he gives and actually Nostradamus only gives seventh. He doesn't specifically say the seventh day, but he says July of 1999. 1999, he talks about the new city at the 45th parallel is attacked by from the sky by somebody he calls the King of Terror, and has some it has a lot to do. My interpretation of it is that it's a some kind of nuclear attack via a submarine. Something sneaks up on the coast and lobs a bomb onto New York. Actually, New York City is successfully defended during the first attack, but the electromagnetic pulse actually wipes out all the banking records and all the computer records and causes a pretty substantial mass evacuation of New York. But as I was saying in my predictions, that I think that we're going to have a full-scale war sometime by late 1998, and that July of 1997 is going to be some kind of sneak attack, I think, by the Islamic Jihad.
 
 [02:39:04] Art Bell:  
 Or '98 is really shaping up as a lousy year.
 
 [02:39:07] Sean David Morton:  
-No, it's going to be a you know it's once again it's the year it's a it's a numerologically it's a nine year it's
+No, it's going to be a- you know, once again, it's the year- numerologically, it's a nine year. It's the nine- it's the year of initiation.
 
 [02:39:13] Art Bell:  
-The nine it's the year of initiation. Okay, let me tell you something that I know is going on right now. I can only talk about parts of what I know, and I'm really sorry about that, but I have promised some people. Sean, there's trouble on Mir. Four of five oxygen systems are down. The wrong kind of gases are building up. A couple of cosmonauts reportedly nearly lost their lives. They're in a life-threatening situation. The Russians cannot get back up to get them. The word is that NASA has been appealed to by the Russians to get a shuttle up there. Is a brewing disaster on Mir that's not being reported. Any thoughts?
+Okay, let me tell you something that I know is going on right now. I can only talk about parts of what I know, and I'm really sorry about that, but I have promised some people. Sean, there's trouble on Mir. Four of five oxygen systems are down. The wrong kind of gases are building up. A couple of cosmonauts reportedly nearly lost their lives. They're in a life-threatening situation. The Russians cannot get back up to get them. The word is that NASA has been appealed to by the Russians to get a shuttle up. There is a brewing disaster on Mir that's not being reported. Any thoughts?
 
 [02:39:56] Sean David Morton:  
-Well, I've heard about the oxygen problems that they've had on the news. I mean, you know, the problem is that Mir, our biggest problem with docking with the Mir is that it's just it's so antiquated. I mean, it's just. I remember talking to the astronauts that docked with the Soyuz.
+Well, I've heard about the oxygen problems that they've had on the news. I mean, you know, the problem is that Mir, our biggest problem with docking with the Mir is that it's just it's so antiquated. I mean, it's just. I remember talking to the astronauts that docked with the Soyuz,
 
 [02:40:10] Art Bell:  
 Yes.
 
 [02:40:11] Sean David Morton:  
-Who said that the Russian technology is a piece of junk? I mean, it's just garbage. And our biggest problem with going up there is we're literally putting our people and our astronauts at risk.
+who said that the Russian technology is a piece of junk. I mean, it's just garbage. And our biggest problem
+
+[02:40:17] Art Bell:  
+I know.
+
+[02:40:18] Sean David Morton:  
+with going up there is we're literally putting our people and our astronauts at risk.
 
 [02:40:21] Art Bell:  
-I realize I've heard the exact same thing. It's junk.
+I realize I've heard the exact same thing.
 
 [02:40:24] Sean David Morton:  
-Yeah, I mean it's junk. 20, 30 years behind anything the United States has. You know, all I can say is that I was under the impression that we have another shuttle mission that was supposed to be going up in another couple of weeks, but I I don't really have.
+It's junk.
+
+[02:40:24] Art Bell:  
+Yeah, that it's junk.
+
+[02:40:24] Sean David Morton:  
+I mean, it's 20, 30 years behind anything the United States has. You know, all I can say is that I was under the impression that we have another shuttle mission that was supposed to be going up in another couple of weeks, but I I don't really have.
 
 [02:40:39] Art Bell:  
 I was just wondering whether you had any sense that there's a lot going on, or that it is so much more serious than we are being told.
@@ -1356,10 +1374,31 @@ Exactly right. All right, east of the Rockies, you're on the air with Sean David
 This is Jim, and I'm from Chicago.
 
 [02:41:15] Art Bell:  
+Hi, Jim.
+
+[02:41:16] Sean David Morton:  
 Hi, Jim, how's it going in Chicago?
 
 [02:41:17] Caller 4 (Jim):  
-Oh, it's pretty good. Good, just getting a little colder again. This is a question, and please don't hang up on me because I can't hear you on the radio anymore. All right. this is about to let's deal a little bit, but there's this thing that I have a problem with when it comes to issues of paranormal prophecy, etc. Okay. And Sean, obviously you're very familiar with the Old Testament and all that. this issue of quote unquote forbidden knowledge and things that were that we could find out about, but we're supposedly meant not supposed to. And I just wondered if you had struggled with this at all, and what your take was on all that.
+Oh, it's pretty good.
+
+[02:41:19] Sean David Morton:  
+Good.
+
+[02:41:19] Caller 4 (Jim):  
+Just getting a little colder again. This is a question, and please don't hang up on me because I can't hear you on the radio anymore now.
+
+[02:41:27] Art Bell:  
+All right.
+
+[02:41:29] Caller 4 (Jim):  
+This is out of left field a little bit, but there's this thing that I have a problem with when it comes to issues of paranormal, prophecy, etc.
+
+[02:41:37] Art Bell:  
+Okay.
+
+[02:41:38] Caller 4 (Jim):  
+And Sean, obviously you're very familiar with the Old Testament and all that. this issue of quote unquote forbidden knowledge and things that were that we could find out about, but we're supposedly meant not supposed to. And I just wondered if you had struggled with this at all, and what your take was on all that.
 
 [02:41:58] Sean David Morton:  
 One of the reasons why in the Old Testament they were called prophets is because the word prophet actually meant teacher or singer of righteousness. The reason for that was because they the prophets used to have a backup band. And in the Middle East, these literally have sort of singers and dancers and people hitting timpani instruments as the laws and the words were actually being spoken. The reason prophets predicted the future the way that they did was because they were trying to teach the laws of creation, very much like I was talking about with the that everything was in multiplicatives of seven. You were supposed to do certain things, and a prophet actually was predicting the future by telling people that if you don't if you if you do A, B and C, then then X, Y, Z is going to follow. Does that make sense?
@@ -1374,13 +1413,19 @@ Oh, okay, I'm sorry.
 No, he's here.
 
 [02:42:48] Sean David Morton:  
-Does it? I might have cut him off there.
+Okay.
+
+[02:42:49] Art Bell:  
+Does it?
+
+[02:42:49] Sean David Morton:  
+I might have cut him off there.
 
 [02:42:50] Art Bell:  
-No, no, no, no.
+No, no, no.
 
 [02:42:51] Caller 4 (Jim):  
-I'm here. I'm just listening.
+No, I'm here. I'm just listening.
 
 [02:42:52] Sean David Morton:  
 Okay, the point behind prophecy was to show them that if you disobeyed the laws of creation, if you disobeyed certain moral laws and codes, that there were inevitable results. That they were in essence talking about the laws laws of karma, and that they could predict what was going to occur in the future by showing people what had happened in the past. And of course, the best example of this was Jonah, who went into the city of Nineveh, which was doomed by Yahweh. And specifically, Jonah then preached to the people, and the people changed their ways and repented and prayed and meditated, and the city was not destroyed. And of course Jonah was made. He was made like the king of the town because people listened to what it is he had to say. Now the forbidden knowledge that I think you're talking about is like I used to do personal psychic readings for people, and I don't do them anymore. Specifically because I do think that that that's the kind of knowledge. You know, it all gets obsessed with people that all they want to know about is is sex and money. I used to work on a psychic hotline for a while, and that's all anybody recalled about was sex and money. And I got so sick of talking about it because I was having visions that had more to do with the planets and more to do with all of mankind in general. That I got tired of dealing with the petty trivia of what was going on. So I mean, I do wrestle it as far far as forbidden knowledge goes, but at the same time, I also think that by biblically every single one of the prophets gave warnings of various things that were going to happen. One so that the faithful, the faithful could prepare, and another one so maybe those that were sort of on the edge might listen and change their ways and possibly avert the catastrophe.
@@ -1488,7 +1533,13 @@ Yeah, it sure seems to be.
 I kept that hit me between the eyes when you said that tonight.
 
 [02:51:58] Sean David Morton:  
-Well, and also when you figure too that the theory is is that Jesus was actually born between seven B C and two B C. The Great Pyramid of Giza actually puts the birth of the central messianic figure at September twenty seventh of two B C. All right here. So that's why 1998. Technically, late 1998 is the beginning of the next millennium.
+Well, and also when you figure too that the theory is is that Jesus was actually born between seven B C and two B C. The Great Pyramid of Giza actually puts the birth of the central messianic figure at September twenty seventh of two B C.
+
+[02:52:15] Art Bell:  
+All right, here-
+
+[02:52:15] Sean David Morton:  
+So that's why 1998. Technically, late 1998 is the beginning of the next millennium.
 
 [02:52:20] Art Bell:  
 Here's the facts you'll be interested in. Aren't your guest predictions about the breakup of the U.S. in pieces are indeed uncanny? Three years ago, I took a road trip across the U.S. and especially the Western states, there was a new form of border crossing called port of entry, implemented at state lines. There were often signs advertising various militia groups, adopting sections of interstate highway for clean up and advertising private military academies as a substitute for the public schools. A radio program in St. Louis openly advocated a right wing revolution. I expect the border guards to ask for my papers any day now. Is that where it's going?
