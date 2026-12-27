@@ -1046,16 +1046,16 @@ I'm there,
 And you'll see another one of the very prominently displayed type of people who were involved in this cave, which were obviously a very black race.
 
 [01:15:41] Art Bell:  
-Well, it's a black stone. I guess it represents.
+Well, it's a black stone. I guess it represents-
 
 [01:15:45] Glenn Kimball:  
-You not see the face on there?
+Can you not see the face on there?
 
 [01:15:47] Art Bell:  
 I can.
 
 [01:15:48] Glenn Kimball:  
-You can.
+You can?
 
 [01:15:49] Art Bell:  
 I can.
@@ -1733,34 +1733,34 @@ Yes, he did. It was his mother's collection, and he's a very fine, polite, kind,
 Okay. When do you plan? What are you going to? Are you going to go down there with dynamite and blow this thing open? Are you going to go down there with big heavy machinery? You going to start digging by hand? How are you going to try and get into this cave?
 
 [01:49:30] Glenn Kimball:  
-We're going to put on kid gloves. Do this right. We're going to drill a hole to make sure that we have access to the appropriate corridor. Take a lipstick camera picture of the interior to make sure that we've got it centered properly. And we're going to carefully dig a. Since we cannot use the original door, we are really going to be coming through the side of the cave. Huh. Now, if you go back up to the map, let me show you what I'm talking about here.
+We're going to put on kid gloves. Do this right. We're going to drill a hole to make sure that we have access to the appropriate corridor. Take a lipstick camera picture of the interior to make sure that we've got it centered properly. And we're going to carefully dig a- Since we cannot use the original door, we are really going to be coming through the side of the cave.
+
+[01:49:54] Art Bell:  
+Uh-huh.
+
+[01:49:54] Glenn Kimball:  
+Now, if you go back up to the map, let me show you what I'm talking about here.
 
 [01:49:57] Art Bell:  
-All right.
-
-[01:49:57] Glenn Kimball:  
-The map.
-
-[01:49:59] Art Bell:  
-Let's see. Where was the map?
+All right. The map. Let's see. Where was the map?
 
 [01:50:01] Glenn Kimball:  
-It's just below.
+It's just above-
 
 [01:50:01] Art Bell:  
-Okay, here it is.
+Oh, here it is. Okay, here it is.
 
 [01:50:02] Glenn Kimball:  
-Just below the
+Just below the-
 
 [01:50:03] Art Bell:  
-Yeah,
+Yeah, yeah.
 
 [01:50:03] Glenn Kimball:  
-Yeah guy.
+Guy.
 
 [01:50:04] Art Bell:  
-Yeah.
+Yeah, I'm there.
 
 [01:50:04] Glenn Kimball:  
 Now you saw where the door was on the left, and you go up that long stretch until the V inverts again.
@@ -1769,13 +1769,22 @@ Now you saw where the door was on the left, and you go up that long stretch unti
 Right.
 
 [01:50:11] Glenn Kimball:  
-We have the top gold piece there. We come down. There are four caverns filled with golden things. There, we keep coming down to where there's a dark area.
+We have the top gold piece there. We come down. There are four caverns filled with golden things there. We keep-
+
+[01:50:20] Art Bell:  
+Uh-huh.
+
+[01:50:20] Glenn Kimball:  
+Coming down to where there's a dark area.
 
 [01:50:22] Art Bell:  
-I see that. Yes. And there's an arrow.
+I see that. Yes. What is-
+
+[01:50:23] Glenn Kimball:  
+And there's an arrow.
 
 [01:50:26] Glenn Kimball:  
-You see the arrow pointing left.
+You see the arrow pointing left?
 
 [01:50:28] Art Bell:  
 I do. Yes.

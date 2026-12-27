@@ -33,9 +33,6 @@ Forty-eight hours on CBS tonight. Very, very interesting. It seems in the easter
 
 All right, let me see. I guess I've got to stop here for a moment and take care of a couple of things. Let me do that first. Let me tell you that as a talk show host, I do a lot of research. I call it homework. That's, I guess, that's a leftover from my school days. Homework. It is my homework, and it occurs before the program. Easiest part of the program, by the way, is when I get on the air to do it. The homework part is the hard part. All right, we're going to break here at the bottom of the hour. The stations will accomplish whatever they do at the bottom of the hour, and we'll be right back. I've got more. Then open lines, live talk radio throughout the night time, right here, unscreened, unpredictable, but fun.
 
-[00:21:45] Unknown Speaker 1:  
-Oh.
-
 [00:22:40] Art Bell:  
 Okay, we've got a lot to do. A couple of more little tidbits for you here. I've got several good faxes. This one just hot off the machine, dear Art. I am a deputy sheriff, and I've been so for almost eight years. Today I lost my first drunk driving case out of the more than 125 DUI arrests I've made. It should have been a slam dunk case, but the jury decided to believe the defendant's wife instead of two deputies. As a deputy, I've never lied to anyone, planted evidence, taken a bribe, or covered up for another deputy. Likewise, I've never seen another deputy or officer do any of these things. I think these things do happen, but only on a small scale when compared to the amount of law enforcement activity that goes on in our country. I can't begin to count how many times in the last two years I've had to listen to slobbering drunks in the back of my patrol car say things like, "Are you going to beat me like Rodney King?" Or, "I bet you thought Waco was a good thing, huh, cop?" Lately, the comparisons have been with Mark Fuhrman. I sincerely pray the public does not lose their faith and confidence in their police officers based on a few dishonest cops. We will all be the losers, except for the criminals. Thanks for letting me vent, Art. I hate that term. He says here, Scott, up in Oregon. That's an interesting, kind of an interesting fax because I knew it was going on. I knew the whole Rodney King thing and Ruby Ridge and Waco, and now the Fuhrman deal reflects on every cop in this country. And I, it's sad. It's terribly sad, and I don't even know what say about it. They're the ones getting the headlines. You know, all the good busts, all the good arrests, all the bad guys taken off the street. We're lucky if we ever read about that.
 
@@ -111,11 +108,8 @@ Well, fair enough. I just think you know maybe we ought to give him a chance. Ma
 [00:29:18] Art Bell:  
 Well, the country is going to do that, and maybe he will modify some of them to some degree. He's what came out third in Iowa, I believe.
 
-[00:29:27] Unknown Speaker 2:  
-Yeah.
-
 [00:29:27] Caller 1 (Tony):  
-Well, I don't know. He just seems like he's got a lot of good ideas, and he seems real. You know what I mean?
+Yeah. Well, I don't know. He just seems like he's got a lot of good ideas, and he seems real. You know what I mean?
 
 [00:29:33] Art Bell:  
 He is real. Oh, that's absolutely one thing true about Pat Buchanan. Thank you very much. He's real. What he says, he means. There's no doubt about it. Pat Buchanan is an ideologically pure person, and I admire him for that. What I'm trying to do right now is Pat. Pat, by the way, has one other stone about his neck. He's done Crossfire and programs like it for so long now that he has made pretty radical, you know, statements from time to time that would be immediately categorized and dredged up on a regular basis by the Clinton campaign if Pat was the Republican candidate. The California governor, I think, came in 1% in Iowa. He's not a contender. I cannot imagine a California, the California governor, taking anything at a Republican convention, which is going to tend to be kind of right wing, as all conventions are anyway. Bob Dole, I don't believe, can beat Bill Clinton. Phil Gramm, I do not believe, can beat Bill Clinton. So, I'm stuck. I'm not excited right now about anybody. Just me. Maybe that'll change, but for now, Lamar Alexander certainly has not caught fire. Nobody's really caught fire. And I think what Iowa said was that guess what, folks, Bob Dole is not nearly as strong as everybody said. Least the networks. I always knew he wasn't. And Phil Gramm did well not because Phil Gramm is strong, but because Bob Dole's weak, so what did Iowa say? Well, it said basically what I'm saying. Nobody's too excited, really, about anybody.
@@ -491,12 +485,9 @@ And Art Bell, I agree that no one in the Republican Party has caught fire. Consi
 Dear Art, with the revelation of the Fuhrman tapes, the Simpson trial will fail. In the district attorney's attempt at conviction, it's an all too obvious conclusion. After the people, taxpayers of L.A. and former detective Fuhrman are done enriching the wallets of Mr. Cochran, Bailey, and of course Mr. Simpson. What happened in the civil lawsuit of Rodney King versus the City of Los Angeles will be seen to be a nuisance suit. By the way, the cost will be the potential lost income of Mr. Simpson's commercial value for the rest of his natural life. You know that could be true. Everybody talks about the potential civil liabilities on all sides of this, but have they thought about a real acquittal? And then Mr. Simpson's civil position-in other words, he could go after the city, couldn't he? I would suppose, if it is a complete acquittal. Dooberry, Dooberry, huh? In Texas, dear Art, I'm up and running. It was relatively easy as compared to the beta version, meaning Windows ninety-five. A little tip before you install: is take out all of your TSR programs from memory, change your swaps settings to temporary. They already are. You shouldn't have any problem with installation after that. Glad to hear about Dreamland coming to WOAI Land on Sundays, and indeed it is. This Art, I think from Houston, Texas, checking through the N A R T S H directory. I found no listing for you under talk broadcasters or CBC under syndicators. Have you and CBC been approached for membership? No, you know, you see, it's an interesting thing that we have done with this program, and we are going to continue to do it this way. A lot of the talk show hosts out there go running from convention to convention. They're at every NAB convention. They go shooting off to appear before C-SPAN. They join all these various organizations. I am not a joiner, so we don't do that. We just keep trucking and doing what we're doing, and it's working just fine. Thank you very much. So we're not joiners, and that's name of that too.
 
 [01:12:56] Art Bell:  
-First-time caller line, you're on the air.
+First-time caller line, you're on the air. Hi.
 
-[01:12:58] Unknown Speaker 3:  
-Hi.
-
-[01:13:00] Unknown Speaker 4:  
+[01:13:00] Caller 8:  
 Hi.
 
 [01:13:00] Art Bell:  
@@ -617,13 +608,19 @@ I've got a request. You don't do that again.
 All right, I'm sorry.
 
 [01:17:53] Art Bell:  
-Okay, so now you. You know
+Okay, so now you-
 
 [01:17:54] Caller 9:  
-The girl you were talking about that sticks her head out from AT&T and the AT&T commercial.
+You know the girl you were talking about that sticks her head out for AT&T on that-
+
+[01:17:58] Art Bell:  
+From-
+
+[01:17:58] Caller 9:  
+AT&T commercial?
 
 [01:17:59] Art Bell:  
-No, it is an MCI commercial.
+No, no, it is an MCI commercial, sir.
 
 [01:18:01] Caller 9:  
 For an MCI commercial.
@@ -641,10 +638,10 @@ No.
 Uncle Buck.
 
 [01:18:09] Art Bell:  
-I never saw Uncle Buck, so I don't know.
+I never saw Uncle Buck, so I don't-
 
 [01:18:10] Caller 9:  
-You see it. You'll see her. She's the oldest daughter.
+If you see it, you'll see her. She's the oldest daughter.
 
 [01:18:15] Art Bell:  
 My, I'm sorry. I never even heard of the movie.
@@ -656,16 +653,22 @@ With John Candy.
 Is it an old movie?
 
 [01:18:19] Caller 9:  
-No. It
+No, in the last five, six years. It's a comedy with John Candy.
 
-[01:18:20] Caller 9:  
-Was last five, six years. It's a comedy with John Candy.
+[01:18:24] Art Bell:  
+Okay.
 
-[01:18:24] Caller 9:  
-Okay. Okay. Well, anyway, she's played OJ.
+[01:18:25] Caller 9:  
+Okay. Then I have another question for you on OJ.
 
-[01:18:27] Art Bell:  
-Well, before we leave her. Okay. Is she cute or what?
+[01:18:26] Art Bell:  
+Well, anyway, she's- Well, before we leave her-
+
+[01:18:29] Caller 9:  
+Okay.
+
+[01:18:29] Art Bell:  
+Is she cute or what?
 
 [01:18:30] Caller 9:  
 Oh yeah, she's a sweetheart.
@@ -674,13 +677,19 @@ Oh yeah, she's a sweetheart.
 Yeah, right.
 
 [01:18:33] Caller 9:  
-She's a little sweetheart. She's a sweetheart in the movie.
+She's a little sweetheart and she's a sweetheart in the movie.
 
 [01:18:35] Art Bell:  
-I see. Okay. Well, then I'm going to have to go look up Uncle Buck, I guess. All right. So with
+I see. Okay. Well, then I'm going to have to go look up Uncle Buck, I guess. All right. So-
 
 [01:18:39] Caller 9:  
-John Candy, she's got the cutest smile you've ever seen.
+With John Candy.
+
+[01:18:40] Art Bell:  
+All right.
+
+[01:18:40] Caller 9:  
+She's got the cutest smile you've ever seen.
 
 [01:18:42] Art Bell:  
 Yep. All right. Now on to
@@ -689,10 +698,10 @@ Yep. All right. Now on to
 OJ.
 
 [01:18:45] Art Bell:  
-OJ. Okay. Let me
+OJ.
 
-[01:18:48] Caller 9:  
-If that ends up in a hung jury and they go to retry him, if the state elects to,
+[01:18:46] Caller 9:  
+Okay. Let me ask you something. If he gets- if that ends up in a hung jury and they go to retry him, if the state elects to,
 
 [01:18:55] Art Bell:  
 Gil Garcetti has said if it's hung and it's even one juror, he'll retry.

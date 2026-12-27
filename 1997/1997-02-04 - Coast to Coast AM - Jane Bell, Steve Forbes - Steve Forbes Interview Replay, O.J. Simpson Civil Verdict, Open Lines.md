@@ -3486,7 +3486,13 @@ Is GQ magazine free?
 No. No, I read it in the library.
 
 [02:26:16] Art Bell:  
-I understand. One interesting thing. What I'm saying is, do they sell *GQ* magazine or do they give it away?
+I understand that, but I mean-
+
+[02:26:17] Caller 54 (Richard):  
+But one interesting thing-
+
+[02:26:18] Art Bell:  
+What I'm saying is, do they sell *GQ* magazine or do they give it away?
 
 [02:26:21] Caller 54 (Richard):  
 Oh, oh no, they sell it.
@@ -3513,16 +3519,22 @@ Yeah. Yeah.
 No, really?
 
 [02:26:37] Caller 54 (Richard):  
-Yes.
+Yes. Yeah.
 
 [02:26:38] Art Bell:  
-Yeah. I'm going- well, of course she's a very beautiful woman.
+I'm going- well, of course she's a very beautiful woman.
 
 [02:26:41] Caller 54 (Richard):  
-Yeah, I've met her. I- she's very, very attractive.
+Yeah, I've met her. I- she's very, very attractive woman.
 
 [02:26:44] Art Bell:  
-Very attractive. Oh yes. No, I'm going to ask her about that.
+Very attractive. Oh yes.
+
+[02:26:45] Caller 54 (Richard):  
+I-
+
+[02:26:45] Art Bell:  
+No, I'm going to ask her about that.
 
 [02:26:47] Caller 54 (Richard):  
 I was wondering if you could get her Miss America swimsuit picture on your website.
@@ -3531,10 +3543,10 @@ I was wondering if you could get her Miss America swimsuit picture on your websi
 I will ask her.
 
 [02:26:54] Caller 54 (Richard):  
-I.
+I- Great. I think your audience would-
 
 [02:26:54] Art Bell:  
-You bet. You bet. I'll ask her next time I talk to her.
+You bet. I- you bet I'll ask her next time I talk to her. Linda-
 
 [02:26:58] Caller 54 (Richard):  
 Your audience would love to see it.
@@ -3543,13 +3555,19 @@ Your audience would love to see it.
 Well, me too. All right, I'll ask. Thank you. You've got to be kidding. You've got to be kidding. Linda Howe was in the Miss America pageant. What, representing Pennsylvania? Cool. I will definitely ask her, and if she has a swimsuit photograph or some memorabilia from that time, sure we'll put it up there. East of the Rockies, you're on the air. Hello.
 
 [02:27:28] Caller 55:  
-How are you doing, Alex?
+How you doing, Art?
 
 [02:27:29] Art Bell:  
-I'm doing great. Yes.
+I'm doing great.
+
+[02:27:29] Caller 55:  
+Art?
+
+[02:27:30] Art Bell:  
+Yes.
 
 [02:27:30] Caller 55:  
-The UFO you saw, was it silent?
+That UFO you saw, was it silent?
 
 [02:27:33] Art Bell:  
 Absolutely, yes.
