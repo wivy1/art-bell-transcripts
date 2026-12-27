@@ -392,7 +392,7 @@ I think what you hold in your hand is probably 149.
 Shadow World.
 
 [00:34:26] Art Bell:  
-Shadow World. What do you mean by Shadow world?
+Shadow World. What do you mean by Shadow World?
 
 [00:34:31] Brad Steiger:  
 Well, over the years, I started pursuing paranormal quite young and professionally in the 1950s.
@@ -401,7 +401,7 @@ Well, over the years, I started pursuing paranormal quite young and professional
 Actually, it pursued you.
 
 [00:34:42] Brad Steiger:  
-Yeah, that's true. That's true. No, you're absolutely right. You're absolutely right. But then I started pursuing back, and going to different houses and apartment houses and office buildings and so forth for over 45 years now. In shadow world, I've collected what to me were some of the most baffling, intriguing, eerie, spooky, and yet somehow inspiring stories. In many cases, but I have come to the conclusion that whether we're talking about other dimensions, and I think we are, that the shadow world, as I call it, is just at the edge of our world, and we can cross into that world sometimes when we're in altered states, but sometimes for the many people when they least expect it, they suddenly have encountered something that previously was beyond their ken, beyond their definition, beyond their reality, beyond their world, and they have stepped into shadow world. Now, the entities there, again, I think we have a mixed bag. Now, some people have said, "Now, Brad, you're the one that you never categorize. You say, as we do in The Source, that you know it could all be one gray source." And it could.
+Yeah, that's true. That's true. No, you're absolutely right. You're absolutely right. But then I started pursuing back, and going to different houses and apartment houses and office buildings and so forth for over 45 years now. In Shadow World, I've collected what to me were some of the most baffling, intriguing, eerie, spooky, and yet somehow inspiring stories. In many cases, but I have come to the conclusion that whether we're talking about other dimensions, and I think we are, that the shadow world, as I call it, is just at the edge of our world, and we can cross into that world sometimes when we're in altered states, but sometimes for the many people when they least expect it, they suddenly have encountered something that previously was beyond their ken, beyond their definition, beyond their reality, beyond their world, and they have stepped into shadow world. Now, the entities there, again, I think we have a mixed bag. Now, some people have said, "Now, Brad, you're the one that you never categorize. You say, as we do in The Source, that you know it could all be one gray source." And it could.
 
 [00:36:11] Art Bell:  
 Sure.
@@ -611,7 +611,7 @@ Yeah, yeah, manifestations that the bed bursting into flames. Yeah, truly, it's 
 No, no, no, no, no, no, not funny. You're right,
 
 [00:58:00] Brad Steiger:  
-Especially the young man, you know, who for months, darling, I'm saving it for our wedding night, and then the bed, the covers burst into flame, and the walls and so forth. So again, it has to do with psychokinetic energy. On one level, nothing at all to do with entities, but then also, if there is a haunting residue involved, the two can just create incredible chaos. If you have a haunting situation, and then you have a youngster entering puberty and all this psychokinetic energy bursting, wow! You can have, and I've been called by police departments around the country. You know, the and they usually run their course in a week or so, but sometimes they maintain for several weeks. In the shadow world, I have like a diary of a poltergeist where a woman is keeping account each day of the manifestations and so forth.
+Especially the young man, you know, who for months, darling, I'm saving it for our wedding night, and then the bed, the covers burst into flame, and the walls and so forth. So again, it has to do with psychokinetic energy. On one level, nothing at all to do with entities, but then also, if there is a haunting residue involved, the two can just create incredible chaos. If you have a haunting situation, and then you have a youngster entering puberty and all this psychokinetic energy bursting, wow! You can have, and I've been called by police departments around the country. You know, the and they usually run their course in a week or so, but sometimes they maintain for several weeks. In the Shadow World, I have like a diary of a poltergeist where a woman is keeping account each day of the manifestations and so forth.
 
 [00:59:14] Art Bell:  
 I'll tell you a little secret. I hear from because obviously they're on the late shift and they're driving around in patrol cars. Police have long, boring stretches interspersed with terrifying seconds. And during those long, boring stretches, they get an opportunity to listen to this program. And so I get a lot of feedback from law enforcement people.
@@ -2117,13 +2117,13 @@ Right. And I- Well, your guide, your guardian angel, your guide, whatever you wa
 Right.
 
 [02:34:28] Brad Steiger:  
-Would have worked, but the 23rd Psalm is wonderful, and the symbol of your father-the symbol, I mean-all that came, and I would say that was your guide intervening. Now, in shadow world,
+Would have worked, but the 23rd Psalm is wonderful, and the symbol of your father-the symbol, I mean-all that came, and I would say that was your guide intervening. Now, in Shadow World,
 
 [02:34:39] Art Bell:  
 Not really her father.
 
 [02:34:41] Brad Steiger:  
-You don't. Not really her father, but the symbol, the emblem of her, and again, the World War II helmet. Put on the helmet of righteousness. Put on the armor of righteousness. Again, that was a symbol that would that banished that. In shadow world, I have a number of exercises, prayers, how to cleanse your house for renewed strength and energy, and so forth for people who find themselves in that kind of position.
+You don't. Not really her father, but the symbol, the emblem of her, and again, the World War II helmet. Put on the helmet of righteousness. Put on the armor of righteousness. Again, that was a symbol that would that banished that. In Shadow World, I have a number of exercises, prayers, how to cleanse your house for renewed strength and energy, and so forth for people who find themselves in that kind of position.
 
 [02:35:09] Art Bell:  
 All right. Well, there's a good reason to buy the book. First-time caller line, you're on the air with Brad Steiger and Art Bell. Good morning.

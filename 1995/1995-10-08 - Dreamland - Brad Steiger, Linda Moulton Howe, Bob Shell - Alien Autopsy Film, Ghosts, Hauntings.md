@@ -1201,7 +1201,7 @@ And they want to ask for?
 They want to ask for The Awful Thing in the Attic.
 
 [01:30:04] Art Bell:  
-Huh? You know, how come you decided to call that instead of the awful thing in the basement? Everybody knows that bad things are usually in the basement.
+Huh? You know, how come you decided to call that instead of The Awful Thing in the Basement? Everybody knows that bad things are usually in the basement.
 
 [01:30:13] Brad Steiger:  
 Yes, but in a house in architecture, what is the attic? What does that represent? The mind. So the basement is the earthy part where maybe demons exist, but the demons that exist in the mind might be even more fierce than those that exist in the basement.

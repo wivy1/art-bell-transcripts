@@ -151,7 +151,7 @@ I spent a lot of this last hurricane season plastered in front of CNN and Fox an
 Yeah, I think we're only seeing the we're only scratching the beginning of this. It's going to get much worse before it gets old, before it calms down again.
 
 [00:17:53] Art Bell:  
-Ah, and perhaps not in our lifetimes. All right, thank you very much. So a big big hurricane in August. Yes, that's something to be concerned about. The coming year in weather, I think it will top 2005, and that's saying quite a bit. Again, though, I wonder how many of you sort of join me in the fascination of sitting down in front of the television and watching these monsters form, and the speed with which some of them formed. I mean, literally in hours, some of them went from Cat One to Cat Five in just a few hours. It really was eerie. First-time caller line, you are on the air. Hello. Hello. Yes.
+Ah, and perhaps not in our lifetimes. All right, thank you very much. So a big big hurricane in August. Yes, that's something to be concerned about. The coming year in weather, I think it will top 2005, and that's saying quite a bit. Again, though, I wonder how many of you sort of join me in the fascination of sitting down in front of the television and watching these monsters form, and the speed with which some of them formed. I mean, literally in hours, some of them went from Cat 1 to Cat 5 in just a few hours. It really was eerie. First-time caller line, you are on the air. Hello. Hello. Yes.
 
 [00:18:38] Caller 4:  
 Yes, I have a prediction. Calling from Minneapolis, Minnesota.
@@ -595,7 +595,7 @@ Oh, really? Cat 3 in the Carolinas, huh?
 Yeah.
 
 [00:37:17] Art Bell:  
-Okay. I would say that's very, very possible, and that wouldn't be that big a deal. I mean, Cat Threes hit all the time, so.
+Okay. I would say that's very, very possible, and that wouldn't be that big a deal. I mean, Cat 3s hit all the time, so.
 
 [00:37:30] Caller 12 (Preston):  
 Yeah, that's true. I think it'll probably be around September, maybe October.

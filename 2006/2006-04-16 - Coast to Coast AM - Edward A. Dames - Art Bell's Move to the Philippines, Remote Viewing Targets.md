@@ -881,7 +881,7 @@ Well, when things like that happen, people tend to say, "Where were the remote v
 We've discussed that over the years on your show. We have to actually look in a certain direction to see things coming. We and we it's not omnidimensional all the time. We have to be able look specifically at something. The next earthquake, let's say, in next earthquake with a massive loss of life or heavy damage in North America.
 
 [01:07:44] Art Bell:  
-All right. Well, look, here would be an easy one for you. The next time we get a major Cat four or five hurricane that's in the Gulf somewhere, why don't you put together a team? I mean, you've got two or three days once it's in the southern part of the Gulf before it's going to strike any specific land. Nobody knows really two or three days out where the hell it's going to hit. They have sort of general projections and that are very wide. Why don't you put together a team and call it?
+All right. Well, look, here would be an easy one for you. The next time we get a major Cat 4 or 5 hurricane that's in the Gulf somewhere, why don't you put together a team? I mean, you've got two or three days once it's in the southern part of the Gulf before it's going to strike any specific land. Nobody knows really two or three days out where the hell it's going to hit. They have sort of general projections and that are very wide. Why don't you put together a team and call it?
 
 [01:08:10] Edward A. Dames:  
 Actually, that's quite a doable thing. I've never thought about doing anything like that because I'm like a kid in the candy store right now with all the things I want to do with the discovery, but that's eminently doable.
