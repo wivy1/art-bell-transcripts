@@ -1652,7 +1652,7 @@ Ah, in South Georgia. We're getting some feeder bands off this thing right now.
 I see.
 
 [02:28:19] Caller 6 (Ed):  
-Ah, you know, some rains coming up outside. I'm sure it's from the same storm. But at any rate, I had I just heard him say the other guy, 35,000 people in the dome.
+Ah, you know, some rain's coming up outside. I'm sure it's from the same storm. But at any rate, I had I just heard him say the other guy, 35,000 people in the dome.
 
 [02:28:28] Art Bell:  
 Yes.

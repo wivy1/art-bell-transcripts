@@ -395,7 +395,7 @@ Yeah, loud and clear. And kept me company on a lot of drives between L.A. and La
 So when did it finally occur to you? Oh, that's who he is.
 
 [00:47:56] Kent Walker:  
-The voice. The minute I start searching for the dial, in my car, the lights broken on the radio, so I got to search pretty hard. So the voice was very distinctive, and feel like I know you.
+The voice. The minute I start searching for the dial, in my car, the light's broken on the radio, so I got to search pretty hard. So the voice was very distinctive, and feel like I know you.
 
 [00:48:09] Art Bell:  
 Wonderful. Okay, well that'll make the interview maybe all the easier. Yeah. This is really some book that you've written here, Son of a Grifter.

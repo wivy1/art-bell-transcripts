@@ -1706,7 +1706,7 @@ Battle Creek, Michigan.
 Okay.
 
 [02:42:43] Caller 15 (Bud):  
-Radio stations WBCK, I guess 930.
+Radio station's WBCK, I guess 930.
 
 [02:42:47] Art Bell:  
 Yes, sir.

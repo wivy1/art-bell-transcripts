@@ -582,7 +582,7 @@ That's right, and I'm not going to be standing underneath that thing. I'll be wa
 Yeah,
 
 [00:31:28] Caller 5 (Ronald):  
-Yeah. My numbers from North Hollywood. That's where I started. Then I lived in the Valley a little bit. I lived in Hollywood. I lived in East LA, which if you're a Gringo, do not do. And now I'm in Northridge.
+Yeah. My number's from North Hollywood. That's where I started. Then I lived in the Valley a little bit. I lived in Hollywood. I lived in East LA, which if you're a Gringo, do not do. And now I'm in Northridge.
 
 [00:31:38] Art Bell:  
 You know, okay. Well, I mean, you're dead anyway. You know, on the 23rd.

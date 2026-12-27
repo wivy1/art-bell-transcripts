@@ -742,7 +742,7 @@ Mm-hmm.
 But that clogs the arteries.
 
 [00:50:13] Caller 10 (Terrence):  
-Well, the research came out the last couple of months that says really salt's good food. Salts benevolent, a necessary nutrient.
+Well, the research came out the last couple of months that says really salt's good food. Salt's benevolent, a necessary nutrient.
 
 [00:50:20] Art Bell:  
 Right up there with ketchup.

@@ -173,7 +173,7 @@ No, we don't actually. I think that this the only speakers in the observing room
 How can you do that? I mean, to rely on computers completely. Normally, a human being, if you listen to a signal, for example, I can listen to a signal and I can tell you well, that's RTTY, or that's high speed data, or, you know, you can listen to a signal and pretty much know what you're hearing. So once you get a suspicious signal, why not take a listen?
 
 [00:13:24] Seth Shostak:  
-Well, you know, it sounds right, but it doesn't, in fact, sound right if you do it, because when you're listening to your radio, your radio is able to respond to changes in the signal that are happening in you know less than a thousandth of a second. I mean that's what sounds all about. It's something that's changing thousands of times a second, right?
+Well, you know, it sounds right, but it doesn't, in fact, sound right if you do it, because when you're listening to your radio, your radio is able to respond to changes in the signal that are happening in you know less than a thousandth of a second. I mean that's what sound's all about. It's something that's changing thousands of times a second, right?
 
 [00:13:45] Art Bell:  
 Okay.
