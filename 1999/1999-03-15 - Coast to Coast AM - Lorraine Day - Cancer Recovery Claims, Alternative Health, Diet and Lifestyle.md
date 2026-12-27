@@ -1738,7 +1738,13 @@ Good morning, Art.
 Good morning. I can barely hear you, so you're going to have to yell at us a little.
 
 [02:21:41] Caller 17:  
-Good morning, Art. Good morning, Dr. Day. I'm calling from Pittsburgh, Pennsylvania. Pennsylvania.
+Good morning, Art. Good morning, Dr. Day.
+
+[02:21:43] Lorraine Day:  
+Good morning.
+
+[02:21:43] Caller 17:  
+I'm calling from Pittsburgh, Pennsylvania.
 
 [02:21:45] Art Bell:  
 Yes, ma'am.
@@ -1750,31 +1756,40 @@ Thank you for taking my call.
 Sure.
 
 [02:21:48] Caller 17:  
-I would like to know if the doctor has any special advice for somebody with hepatic conjunctivitis, because pharmaceutical medication hasn't helped at all.
+I would like to know if the doctor has any special advice for somebody with herpatic conjivitis, because pharmaceutical medication hasn't helped it at all.
 
 [02:21:57] Lorraine Day:  
 I can't hear what you say. Hepatic what?
 
 [02:22:00] Caller 17:  
-Conjunctivitis.
+Conjivitis.
 
 [02:22:02] Lorraine Day:  
 Can you spell it because I can't hear it?
 
 [02:22:06] Art Bell:  
+Can you sp-
+
+[02:22:07] Caller 17:  
+Herp-
+
+[02:22:07] Art Bell:  
 Can you spell that?
 
 [02:22:08] Caller 17:  
-What conjunctivitis?
+What, conjivitis?
 
 [02:22:10] Lorraine Day:  
 Cholangitis?
 
-[02:22:11] Art Bell:  
-Conjunctivitis. Conjunctivitis. She's saying eye.
+[02:22:11] Caller 17:  
+Conjivitis.
+
+[02:22:13] Art Bell:  
+Conjivitis, she's saying. I-
 
 [02:22:15] Lorraine Day:  
-I can you spell the word because I've not heard of any such word. There's hepatic cholangitis. C h o l a n g I t I s. What are your symptoms?
+Can you spell the word? Because I've not heard of any such word. There's hepatic cholangitis. C H O L A N G I T I S. What are your symptoms?
 
 [02:22:26] Caller 17:  
 It's an ulceration of the eye.
@@ -1804,19 +1819,22 @@ Okay, because hepatic. Are you saying herpetic?
 Yes, herpetic.
 
 [02:22:55] Lorraine Day:  
-Herpetic. Oh, because hepatic means liver.
+Oh, herpetic. Oh, because hepatic means liver.
 
 [02:22:57] Caller 17:  
 It's H E R P E.
 
-[02:22:59] Lorraine Day:  
-You have herpes of the eye.
+[02:22:57] Lorraine Day:  
+Herpetic. You have herpes of the eye.
 
 [02:23:00] Caller 17:  
 Yes.
 
 [02:23:01] Lorraine Day:  
 Okay. All right. Again, herpes is a virus which is the result of an immune system that is not functioning properly. What you need to do is start rebuilding your immune system, and you do that by a change in your diet and lifestyle, because there is no. See, antibiotics do not work on viruses. Antiviral medication all have side effects, and they do not destroy the herpes virus. So all you're doing is trying to knock it down a little bit. What you have to do is rebuild your body so your body can fight the infection.
+
+[02:23:40] Caller 17:  
+Mm-hmm.
 
 [02:23:41] Art Bell:  
 All right. So all the advice that you've heard earlier tonight.
@@ -1827,8 +1845,11 @@ That's right.
 [02:23:45] Art Bell:  
 Applies.
 
-[02:23:45] Lorraine Day:  
-Applicable to this and all. That's correct. That's correct.
+[02:23:45] Caller 17:  
+Applicable to this and all that?
+
+[02:23:47] Lorraine Day:  
+That's correct. That's correct.
 
 [02:23:49] Caller 17:  
 Because the pharmaceutics haven't helped it in any way, shape, or form.

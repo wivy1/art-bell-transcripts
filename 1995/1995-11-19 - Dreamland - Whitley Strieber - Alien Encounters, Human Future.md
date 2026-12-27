@@ -736,30 +736,63 @@ All right. Well, we'll leave it there.
 They wouldn't tell me why.
 
 [01:03:12] Art Bell:  
-Wildcard line, you're on the air with Whitley Strieber.
+Wildcard line, you're on the air with Whitley Strieber. Hi.
 
 [01:03:15] Caller 2:  
-Hi. Yeah. Hi, Art. Hi, Whitley. All right, Whitley. I wanted to ask you if you've ever looked at the connection between the psychedelic experience and UFO contact or alien abduction.
+Yeah. Hi, Art. Hi, Whitley.
+
+[01:03:17] Whitley Strieber:  
+Hi.
+
+[01:03:18] Caller 2:  
+Whitley, I wanted to ask you if you've ever looked at the connection between the psychedelic experience and UFO contact or alien abduction.
 
 [01:03:29] Art Bell:  
 All right, that's not a bad question. Where are you, please?
 
 [01:03:32] Caller 2:  
-In California. California. Let me tell you the reason I'm asking this is because I've done a lot of work with psychedelics, you know, for my own spiritual development and to improve my intelligence and so on, and I've noticed, especially with the tripping psychedelics such as psilocybin mushrooms, DMT, and so on. This is a motif that comes up very frequently: is the motif of the little man with big eyes. Often there's some.
+In California.
+
+[01:03:33] Art Bell:  
+California. All right.
+
+[01:03:34] Caller 2:  
+Let me tell you the reason I'm asking this
+
+[01:03:35] Art Bell:  
+All right.
+
+[01:03:36] Caller 2:  
+is because I've done a lot of work with psychedelics, you know, for my own spiritual development and to improve my intelligence and so on, and I've noticed, especially with the tryptamine psychedelics such as psilocybin mushrooms, DMT, and so on. This is a motif that comes up very frequently: is the motif of the little man with big eyes. Often there's some high-tech -
 
 [01:03:59] Art Bell:  
-All right,
+All right, all right, sir.
 
-[01:04:00] Art Bell:  
-All right, sir.
+All right, we've got it.
 
-All right, we've got it. We've got it. Believe me, we've got the question. Are chemicals?
+[01:04:02] Whitley Strieber:  
+Yeah.
+
+[01:04:02] Art Bell:  
+We've got it. Believe me, we've got the question. Are chemicals
 
 [01:04:06] Whitley Strieber:  
-Yeah. One pass. Terence McKenna told me the same thing that this listener is telling me that psilocybin brought this motif up, and it's interesting. I mean, I think that there's definitely an interdimensional aspect of this thing, and that there's something about the way the it's almost like a vibratory level in the body that apparently these drugs can change. Some of them can change this, and you begin to be able to look into other worlds. But you can do that without the drugs, I think. But they are-they are a path. I mean, we're not. No, I-I don't know what they're a path into. Whether they're a path into memory, or they're a path into really an ability to look into another world, or not. Well, they are
+Yeah.
+
+[01:04:07] Art Bell:  
+one path?
+
+[01:04:08] Whitley Strieber:  
+Terence McKenna told me the same thing that this listener is telling me that psilocybin brought this motif up, and it's interesting. I mean, I think that there's definitely an interdimensional aspect of this thing, and that there's something about the way the it's almost like a vibratory level in the body that apparently these drugs can change. Some of them can change this, and you begin to be able to look into other worlds. But you can do that without the drugs, I think.
+
+[01:04:40] Art Bell:  
+But they are-they are a path. Well, I mean, we're not -
+
+[01:04:43] Whitley Strieber:  
+No, I-I don't know what they're a path into. Whether they're a path into memory, or they're a path into really an ability to look into another world, or not.
 
 [01:04:54] Art Bell:  
-An altered state.
+Well, they are an altered state.
 
 [01:04:56] Whitley Strieber:  
 Or an altered state. I do know one thing: that that the whole way this country deals with drugs is nuts. It's crazy. We're in loony land when it comes to that. We have not figured out how to deal with these substances. But these substances are so powerful, and many of them are so new, or so new to this society, that it's not surprising that we don't deal very well with it yet.

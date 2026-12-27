@@ -353,19 +353,61 @@ Yeah, yeah, indeed.
 You know, poor society. All they have is primitive antennas and staging, and they don't even know how to live. And they must be living their lives through this box.
 
 [00:41:38] Art Bell:  
-They would conclude, sir, that we kill each other at an astounding rate. I mean, how many people are killed on TV?
+They would conclude, sir, that we kill each other at an astounding
+
+[00:41:42] Caller 7 (Louis):  
+Oh!
+
+[00:41:42] Art Bell:  
+rate. I mean,
+
+[00:41:44] Caller 7 (Louis):  
+Oh!
+
+[00:41:44] Art Bell:  
+I mean, how many people are killed on TV?
 
 [00:41:46] Caller 7 (Louis):  
-Oh my God! Yeah, thousands. They would assume billions. Yeah, see, they genocide.
+Oh my God! Yeah, thousands.
+
+[00:41:48] Art Bell:  
+They would assume -
+
+[00:41:49] Caller 7 (Louis):  
+Millions!
+
+[00:41:49] Art Bell:  
+That, yeah, see, they would -
+
+[00:41:50] Caller 7 (Louis):  
+Genocide!
 
 [00:41:51] Art Bell:  
-That's right. They'd look at that and say, "Look at what those people do to each other."
+That's right. They'd look at that
+
+[00:41:53] Caller 7 (Louis):  
+Ooh!
+
+[00:41:53] Art Bell:  
+and they'd say, "Look at what those people do to each other."
 
 [00:41:55] Caller 7 (Louis):  
 Oh my God!
 
 [00:41:56] Art Bell:  
-We got to wipe this out. This petri dish has got to be clean. And listen, I gotta go. Okay, all right. Thank you. You too. Take care. All right. Coming up in the next hour, Dr. Michio Kaku, truly one of the greatest theoretical physicists in the world. It will be quite a treat, believe me. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+We got to wipe this out. This petri dish has got to be clean. And listen, I gotta go.
+
+[00:42:00] Caller 7 (Louis):  
+Okay, Art.
+
+[00:42:01] Art Bell:  
+All right. Thank you.
+
+[00:42:01] Caller 7 (Louis):  
+Hey, have a good night.
+
+[00:42:02] Art Bell:  
+You too. Take care. All right. Coming up in the next hour, Dr. Michio Kaku, truly one of the greatest theoretical physicists in the world. It will be quite a treat, believe me. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:42:24] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505. 1-888-727-5505.

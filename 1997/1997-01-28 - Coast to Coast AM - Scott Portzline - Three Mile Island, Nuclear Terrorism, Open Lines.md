@@ -782,22 +782,34 @@ Mm-hmm. West of the Rockies, you're on the air with Scott Portzline. Hi.
 Hi, Art. This is Lenny from Burlington.
 
 [01:14:20] Art Bell:  
-Yes, sir. Burlington,
+Yes, sir. Burlington, Vermont or-
 
-[01:14:22] Caller 6 (Lenny):  
-Vermont or California, Washington. Washington. Yeah, I talked to you once before about Pax River used to work in a nuclear power plant.
+[01:14:23] Caller 6 (Lenny):  
+No, uh-
+
+[01:14:24] Art Bell:  
+California?
+
+[01:14:24] Caller 6 (Lenny):  
+Washington.
+
+[01:14:25] Art Bell:  
+Washington.
+
+[01:14:26] Caller 6 (Lenny):  
+Yeah, I talked to you once before about Pax River. Used to work in a nuclear power plant.
 
 [01:14:30] Art Bell:  
 Yes, Sir.
 
 [01:14:32] Caller 6 (Lenny):  
-Your man obviously doesn't know anything about nuclear power plants. All right.
+Your man obviously doesn't know anything about nuclear power plants.
 
 [01:14:36] Art Bell:  
-How so?
+All right. How so?
 
 [01:14:38] Caller 6 (Lenny):  
-Simple fact is most of them are underground. Most of the plant is underground. They're not the containment structure will definitely withstand a 747. Oh, excuse me, get my breath here.
+Simple fact is most of them are underground. Most of the plant is underground. They're not- the containment structure will definitely withstand a 747. Oh, excuse me, get my breath here.
 
 [01:14:52] Art Bell:  
 I think that's what he said.

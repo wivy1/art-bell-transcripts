@@ -215,7 +215,7 @@ Yes, indeed. Thank you very much. I've always thought that sort of a secret soci
 Hi, Art.
 
 [00:24:54] Art Bell:  
-Hi. Where are you, Prentel?
+Hi. Where are you, pray tell?
 
 [00:24:56] Caller 4:  
 I'm in Barrie, Ontario.
@@ -224,10 +224,10 @@ I'm in Barrie, Ontario.
 Oh, Ontario, Canada. Okay.
 
 [00:25:00] Caller 4:  
-Yep.
+Yep. Sorry.
 
 [00:25:01] Art Bell:  
-Sorry. Yes, sir. Would you like to make an official prediction?
+Yes, sir. Would you like to make an official prediction?
 
 [00:25:04] Caller 4:  
 Sure would.

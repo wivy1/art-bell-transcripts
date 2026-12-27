@@ -861,10 +861,10 @@ Your will or the part of God inside of you is much stronger than those stars. Ho
 All right. East of the Rockies, you're on the air with Dr. Turi. Where are you calling from, please?
 
 [00:53:51] Caller 9:  
-Toledo,
+Dorset, Ohio.
 
 [00:53:52] Art Bell:  
-Ohio. Ohio. All right. Go ahead.
+Ohio. All right. Go ahead.
 
 [00:53:55] Caller 9:  
 First, I have a question for the doctor.
@@ -882,7 +882,7 @@ I've been so far. I'd say 100% accurate, and I'm not afraid to say it because I 
 He does. It's true.
 
 [00:54:09] Caller 9:  
-Okay, and another one. How will O.J. Simpson be? Will he- will the jury- jury, guilty or not guilty?
+Okay, and another one. How will O.J. Simpson be? Will he- will the jury choose him guilty or not guilty?
 
 [00:54:17] Art Bell:  
 Well, that- yeah, that's an interesting-
