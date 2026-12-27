@@ -716,10 +716,22 @@ Yeah, and there's an additional percentage which I would find hard at the moment
 Gotcha,
 
 [00:48:03] Richard Boylan:  
-And decide they've had an alien encounter, as they might say it. And once you move those folks aside, there's still a probably a solid 80% of the folks I've dealt with that whose accounts stand up in rigorous kinds of tests of whether they're all
+And decide they've had an alien encounter, as they might say it.
+
+[00:48:09] Art Bell:  
+And that-
+
+[00:48:09] Richard Boylan:  
+And once you move those folks aside, there's still a probably a solid 80% of the folks
+
+[00:48:14] Art Bell:  
+Huh.
+
+[00:48:14] Richard Boylan:  
+I've dealt with that whose accounts stand up in rigorous kinds of tests of whether they're-
 
 [00:48:24] Art Bell:  
-Right,
+All right.
 
 [00:48:25] Richard Boylan:  
 The truth.

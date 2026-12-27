@@ -283,7 +283,19 @@ It would be nice if between now and his execution, and there will be a considera
 Yes, I do, Art.
 
 [00:33:14] Art Bell:  
-So if he wants to come clean, fine. If not, then, as far as I'm concerned, he can go straight to hell. Let's see. Let me some comments on the live studio cam. Great, awesome, Edward in Laguna Hills. Let's see, from Dan in Nashville. Yup, just as I suspected, you're ugly, Art. You cannot teach people that killing is wrong by killing. Uh huh. So I don't know if he really thinks I'm ugly or he thinks my opinion is ugly. I guess it doesn't matter. Dear Art, I'm shocked. A tech hound like you and your computer is only 133 megahertz. You should have a 200 MMX. Barry in Arizona. Hey Barry, there's no way to keep up. I got a question for you, Barry. Why don't you have a 233 or a 266? Huh, Barry? They're already out. I like my 133. I'm happy. Thanks for the great camera views, Art. You look great. Blah blah blah. Santa Maria, California. And from my good friend Dan in Quincy, Illinois, who always tells me I'm going to hell. He says, "Dear Art, if McVeigh goes straight to hell, what's the first question you're going to ask him when you die?" I don't know, Dan. We'll get together and ask him together. How's that? Ah, west of the Rockies. You're on the air. Hello. Hello. Going once. Hello. Yes. Turn your radio off, please.
+So if he wants to come clean, fine. If not, then, as far as I'm concerned, he can go straight to hell. Let's see. Let me some comments on the live studio cam. Great, awesome, Edward in Laguna Hills. Let's see, from Dan in Nashville. Yup, just as I suspected, you're ugly, Art. You cannot teach people that killing is wrong by killing. Uh huh. So I don't know if he really thinks I'm ugly or he thinks my opinion is ugly. I guess it doesn't matter. Dear Art, I'm shocked. A tech hound like you and your computer is only 133 megahertz. You should have a 200 MMX. Barry in Arizona. Hey Barry, there's no way to keep up. I got a question for you, Barry. Why don't you have a 233 or a 266? Huh, Barry? They're already out. I like my 133. I'm happy. Thanks for the great camera views, Art. You look great. Blah blah blah. Santa Maria, California. And from my good friend Dan in Quincy, Illinois, who always tells me I'm going to hell. He says, "Dear Art, if McVeigh goes straight to hell, what's the first question you're going to ask him when you die?" I don't know, Dan. We'll get together and ask him together. How's that? Ah, west of the Rockies. You're on the air. Hello. Hello. Going once.
+
+[00:34:53] Caller 6:  
+Hello?
+
+[00:34:54] Art Bell:  
+Yes. Turn your radio off,
+
+[00:34:55] Caller 6:  
+Yeah.
+
+[00:34:55] Art Bell:  
+Please.
 
 [00:34:57] Caller 6:  
 Ah, yes. You're talking about the, you know, the Timothy McVeigh thing. I'm calling from Las Vegas.
@@ -292,7 +304,13 @@ Ah, yes. You're talking about the, you know, the Timothy McVeigh thing. I'm call
 Yes, sir.
 
 [00:35:04] Caller 6:  
-The thing about the whole situation is, you're never going to know the whole truth. Nothing but the truth. But he was found guilty on ten counts. Eleven. Oh, eleven counts. Okay. So, whatever happens, going to happen. But then they say there was a comment about the federal. I see he'll get like a federal sentencing for the death or whatever the outcome is.
+The thing about the whole situation is, you're never going to know the whole truth. Nothing but the truth. But he was found guilty on 10 counts.
+
+[00:35:13] Art Bell:  
+11.
+
+[00:35:13] Caller 6:  
+And- oh, 11 counts. Okay. So, whatever happens, going to happen. But didn't they say there was a comment about the federal. I see he'll get like a federal sentencing for the death or whatever the outcome is.
 
 [00:35:29] Art Bell:  
 Yes, it will be a federal execution.
@@ -310,7 +328,13 @@ But on the other point, they did say that they can try him for the local killing
 That is correct. The state has already indicated they will pursue murder as well. Now, when it gets right down to who pulls the switch on McVeigh, and it's a contest between the state and the feds. I have no idea what happens at that point.
 
 [00:36:03] Caller 6:  
-So all it is, it's just going to be a big waiting game until we find out for sure. Yep. One quick note. Do you take Discovery Magazine?
+So all it is, it's just going to be a big waiting game until we find out for sure.
+
+[00:36:07] Art Bell:  
+Yep.
+
+[00:36:09] Caller 6:  
+One quick note. Do you take Discovery Magazine?
 
 [00:36:12] Art Bell:  
 I do actually.
@@ -337,7 +361,7 @@ I did. Yes.
 I wonder if Richard Hoagland seen that.
 
 [00:36:32] Art Bell:  
-I'm sure that just like people, you know, everybody does with me, they would surely have sent him that. So yes. And I and by the way, while we're at it, I had a long talk with Richard Hoagland today too. My God, there's some heavy, heavy stuff going on. Aren't the camera feed is great? It's touches like that that keep you in the top five. Well, I don't know about that. I do like though doing things different, and new, and this is definitely one of them. It was pretty neat when we had one on one, but to be able to deliver a live anyway every 45 seconds high quality photograph to a large segment of the audience is kind of neat. Really is kind of neat, and this is a brand new technology with regard to the quality of the information being passed. And by the way, the 133 megahertz is quite up to the job, sir. Barry, it's like fighting about a Ford and a Chevy. East of the Rockies, you're on the air. Hi.
+I'm sure that just like people, you know, everybody does with me, they would surely have sent him that. So yes. And I and by the way, while we're at it, I had a long talk with Richard Hoagland today too. My God, there's some heavy, heavy stuff going on. "Art, the camera feed is great. It's touches like that that keep you in the top five." Well, I don't know about that. I do like though doing things different, and new, and this is definitely one of them. It was pretty neat when we had one on one, but to be able to deliver a live anyway every 45 seconds high quality photograph to a large segment of the audience is kind of neat. Really is kind of neat, and this is a brand new technology with regard to the quality of the information being passed. And by the way, the 133 megahertz is quite up to the job, sir. Barry, it's like fighting about a Ford and a Chevy. East of the Rockies, you're on the air. Hi.
 
 [00:37:40] Caller 7:  
 Good morning, Art.
@@ -611,19 +635,25 @@ I just read the news story end of last week. I've got the news story. They're do
 I can believe that, and I don't want to sound facetious, and I say this, but would you believe that the Japanese are also cloning Timothy Leary, or would you think it's somebody else that's taking on that project? Why do you think Congress is so quick to want to pass a law against cloning a human individual?
 
 [01:07:04] Art Bell:  
-All right, look, before you answer, or as much as you can, the question about the head. Yes. He also had his blood, which contains the DNA structure.
+All right, look, before you answer, or as much as you can, the question about the head.
+
+[01:07:09] Paul Davids:  
+Yes.
+
+[01:07:10] Art Bell:  
+He also had his blood, which contains the DNA structure.
 
 [01:07:15] Paul Davids:  
 Yes.
 
 [01:07:15] Art Bell:  
-Of Tim Leary, sent to what twenty?
+Of Tim Leary, sent to, what, 20? Twen-
 
 [01:07:20] Paul Davids:  
-Many, many vials. In the film, he targets the number at fifty vials.
+Many, many vials. In the film, he targets the number at 50 vials.
 
 [01:07:26] Art Bell:  
-Fifty.
+50?
 
 [01:07:27] Paul Davids:  
 Yeah. To different countries, you see, because politics enters in here. Tim was a rebel whose views brought about the ire of the establishment and political authorities in many countries. And so, if you send your blood to certain countries where the politics are not favorable to you, and the authorities find out about it, they'll destroy the experiment. So you want to spread it out to many different countries. So if in 49 countries they've destroyed your biological remains, there might be one country left where your biological material can endure, and you could be cloned. So he thought of it in those terms: the possibility of cloning, or you could clone directly from the brain cells, the brain matter.
