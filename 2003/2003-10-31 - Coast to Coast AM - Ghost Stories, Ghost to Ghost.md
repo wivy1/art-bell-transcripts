@@ -2215,7 +2215,7 @@ And I said, "Oh, great! I thought that was super. I have my chance." And she tol
 A normal reaction, I think.
 
 [02:15:32] Caller 23 (Joan):  
-The night we were there, my friend's giant, six-foot-four-inch brother had slept out on the porch because the house was really crowded, and he came running in the middle of the night, terrified, because of all the boot stamping out on the porch. There were all these loud footprints. So the other aspect of this was that in the winter time, when neither she nor her family members are there, there is one permanent family just on the other side of some bushes. You know, two house, the length of a normal two house away. So it's maybe fifty, maybe a hundred feet away.
+The night we were there, my friend's giant, six-foot-four-inch brother had slept out on the porch because the house was really crowded, and he came running in the middle of the night, terrified, because of all the boot stamping out on the porch. There were all these loud footprints. So the other aspect of this was that in the winter time, when neither she nor her family members are there, there is one permanent family just on the other side of some bushes. You know, two house, the length of a normal two house away. So it's maybe 50, maybe 100 feet away.
 
 [02:16:13] Art Bell:  
 Right.

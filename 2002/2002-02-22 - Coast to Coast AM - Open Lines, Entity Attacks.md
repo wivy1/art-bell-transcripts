@@ -223,7 +223,7 @@ It scared the heck out of me.
 You're really, really sure of what you saw?
 
 [00:31:43] Caller 4 (Frank):  
-Art, I have never forgotten it. It was 3 years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads.
+Art, I have never forgotten it. It was 3 years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe 20 something miles from that area, because I would constantly go up there and pick up loads.
 
 [00:32:01] Art Bell:  
 Yeah.

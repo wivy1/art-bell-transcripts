@@ -851,7 +851,7 @@ We might.
 So my attitude is think big, look at the big picture. You have to jumpstart this, and this is precisely where a billionaire can make a difference. He made a difference with the X Prize. Now the commercialization of outer space is not out of the question, and he could make a difference with regards to making contact or eavesdropping on conversations of ET in outer space. It's not out of the question anymore.
 
 [01:28:42] Art Bell:  
-What are the odds that a transmission, an incidental transmission, or many incidental transmissions? I mean, let's take Earth as a case. The electromagnetic radiation that we emit right now at all kinds of frequencies, microwave and otherwise. What are the odds that would make it out ten, twenty, fifty, a hundred, a thousand light years? In other words, well, actually, it couldn't be that many light years. It could only be, I guess, back to as in contact the first German transmission, perhaps.
+What are the odds that a transmission, an incidental transmission, or many incidental transmissions? I mean, let's take Earth as a case. The electromagnetic radiation that we emit right now at all kinds of frequencies, microwave and otherwise. What are the odds that would make it out 10, 20, 50, 100, 1,000 light years? In other words, well, actually, it couldn't be that many light years. It could only be, I guess, back to as in contact the first German transmission, perhaps.
 
 [01:29:21] Michio Kaku:  
 Yeah, well, assuming that these civilizations are old, and assuming that they've been you know broadcasting at the electromagnetic spectrum for a while.

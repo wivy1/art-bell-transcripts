@@ -1163,7 +1163,7 @@ I did.
 And what happened?
 
 [02:09:50] Red Elk:  
-It stopped leaking. I drove all the way home on an empty tank, some forty-seven and a half miles, with said empty on my gauge.
+It stopped leaking. I drove all the way home on an empty tank, some 47.5 miles, with said empty on my gauge.
 
 [02:10:00] Art Bell:  
 Very impressive.

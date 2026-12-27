@@ -550,7 +550,7 @@ Not necessarily intended to go up, but rather to cover communities.
 But some of that radiation will tangentially graze the Earth and continue out into space.
 
 [01:01:41] Art Bell:  
-It absolutely will. But would that be recognizable as anything, ten or twenty or a hundred light years out?
+It absolutely will. But would that be recognizable as anything, 10 or 20 or 100 light years out?
 
 [01:01:48] H. Paul Shuch:  
 Well, truthfully, Art, not while we're talking, because when we're talking, when we're modulating that FM radio, it's generating its power, it's distributing its power all over the spectrum over a 200 kilohertz bandwidth in many, many sidebands. But when I stop to take a breath, those sidebands stop, and all the power for a very brief interval shows up on one frequency on the carrier, and that's our best chance for interstellar detection.

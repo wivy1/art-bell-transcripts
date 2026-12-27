@@ -334,7 +334,7 @@ North of where I live. You've got to you've got to understand that was it close 
 Oh yeah, just north of where I am.
 
 [00:33:32] Art Bell:  
-I mean, that's an amazing story. The guy was at I don't know forty some thousand feet, lost both engines, and actually managed to glide a seven six seven, which ought to be more like a rock.
+I mean, that's an amazing story. The guy was at I don't know 40 some thousand feet, lost both engines, and actually managed to glide a seven six seven, which ought to be more like a rock.
 
 [00:33:44] Caller 4 (Eric):  
 Oh yeah,

@@ -977,7 +977,7 @@ It is affectionately referred to as the Son of Blackbird or SR-72. It is an unma
 Okay.
 
 [01:37:51] Charles R. Smith:  
-Very stealthy, extremely fast and high-flying. It will exceed the capabilities of the SR-71 by a generational context. It is lightweight, quite capable of flying well out to three thousand plus miles.
+Very stealthy, extremely fast and high-flying. It will exceed the capabilities of the SR-71 by a generational context. It is lightweight, quite capable of flying well out to 3,000 plus miles.
 
 [01:38:09] Art Bell:  
 Okay. They call it Son of Blackbird.

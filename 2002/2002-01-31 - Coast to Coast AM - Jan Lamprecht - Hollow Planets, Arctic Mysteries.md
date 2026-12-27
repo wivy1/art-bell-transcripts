@@ -633,7 +633,7 @@ Right. Let me tell you something about that guy. That guy. That guy has this who
 Well, they do, yes.
 
 [01:19:46] Jan Lamprecht:  
-Now the next thing is consider this: the Earth is dashing through space at sixty something thousand miles an hour. If you have two objects moving through space at very high speed, what is the chance that those objects will meet and strike? That the one, that the small object will strike the big object in the polar regions, versus the chance that the small object will strike the big object at the equator. The logic is, if you had to do a bit of maths and a bit of thinking, you will realise that the greater part of the Earth's volume is more likely to strike the comet than the polar regions, because they are moving in a. Remember, all orbits are more or less elliptical.
+Now the next thing is consider this: the Earth is dashing through space at 60 something thousand miles an hour. If you have two objects moving through space at very high speed, what is the chance that those objects will meet and strike? That the one, that the small object will strike the big object in the polar regions, versus the chance that the small object will strike the big object at the equator. The logic is, if you had to do a bit of maths and a bit of thinking, you will realise that the greater part of the Earth's volume is more likely to strike the comet than the polar regions, because they are moving in a. Remember, all orbits are more or less elliptical.
 
 [01:20:34] Art Bell:  
 Right. Of course.

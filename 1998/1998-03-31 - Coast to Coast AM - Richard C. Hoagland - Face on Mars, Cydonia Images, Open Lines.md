@@ -674,7 +674,7 @@ Was half a football field in size, 150 feet.
 One has the one pixel
 
 [01:12:03] Richard C. Hoagland:  
-In these pictures. If he goes right over the object and is looking straight down, and he's one hundred and six miles away, which is not going to happen.
+In these pictures. If he goes right over the object and is looking straight down, and he's 106 miles away, which is not going to happen.
 
 [01:12:11] Art Bell:  
 Right.

@@ -481,7 +481,7 @@ This is Charles, deep in the heart of Willie and Waylon country.
 Hey, Charles.
 
 [00:47:31] Caller 6 (Charles):  
-I had a an incident happen to me in the late '70s. I'd had a few premonitions as a teenager coming up, but I lived in an old farmhouse on fifty-something acres south of La Grange. And I'd get up in the mornings and had one of those big claw-footed bathtubs. I'd get in there and you know lay in there and try to wake up, get ready to go to work.
+I had a an incident happen to me in the late '70s. I'd had a few premonitions as a teenager coming up, but I lived in an old farmhouse on 50-something acres south of La Grange. And I'd get up in the mornings and had one of those big claw-footed bathtubs. I'd get in there and you know lay in there and try to wake up, get ready to go to work.
 
 [00:47:55] Art Bell:  
 Sure.

@@ -402,7 +402,7 @@ In the thunderstorm itself, of what my research and verified by other researcher
 Right.
 
 [00:42:10] David Pares:  
-But in both of these instances, these guys are going down in through the freezing level, and popping out. You know, in Bruce's case, a hundred plus miles away, and the only other explanation at this point is we have tremendous amounts of energy. We've got these tripole fields existing within the cloud structures, and these aircraft are being displaced downrange, and Alcubierre's theory parallels the exact statements that were made by Bruce, in particular, of what transpired during this time period, what happened after that, and those other descriptions of the aircraft instruments going offline on that.
+But in both of these instances, these guys are going down in through the freezing level, and popping out. You know, in Bruce's case, 100 plus miles away, and the only other explanation at this point is we have tremendous amounts of energy. We've got these tripole fields existing within the cloud structures, and these aircraft are being displaced downrange, and Alcubierre's theory parallels the exact statements that were made by Bruce, in particular, of what transpired during this time period, what happened after that, and those other descriptions of the aircraft instruments going offline on that.
 
 [00:42:56] Art Bell:  
 Okay, so in each case of this, you've described several. I'm sure reports are made, the truth is told, it's considered and probably discounted, discounted, rejected one way or the other. I'm sure.

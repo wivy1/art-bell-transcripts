@@ -1665,7 +1665,7 @@ A lake under the Sphinx. Well, there is. There is, in fact, water. Under that.
 Water is probably the power source for this, as near as I can tell. In addition to the golden water, appears the locations where this has been installed, and the lake is called the Lake of Fire, the Lake of Frequency Vibration.
 
 [01:59:05] Art Bell:  
-Well, look, I can tell you, there's water there. I there is a center in the walkway pyramids. There's a door you can open that leads straight down about a hundred and some odd feet. And when you get down there, there's water.
+Well, look, I can tell you, there's water there. I there is a center in the walkway pyramids. There's a door you can open that leads straight down about 100 and some odd feet. And when you get down there, there's water.
 
 [01:59:26] Caller 8 (Gina):  
 There's water in the pit now.

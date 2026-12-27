@@ -1186,7 +1186,7 @@ Yeah, that would you know really hurt my business or something. And I looked at 
 Really.
 
 [01:35:43] Alan Vaughan:  
-And more recently, I felt that it would be like centered maybe like a hundred or so miles east of Los Angeles, but so strong that it would actually cause more damage here than the Northridge quake did a few years ago.
+And more recently, I felt that it would be like centered maybe like 100 or so miles east of Los Angeles, but so strong that it would actually cause more damage here than the Northridge quake did a few years ago.
 
 [01:36:04] Art Bell:  
 And do you actually predict magnitudes?

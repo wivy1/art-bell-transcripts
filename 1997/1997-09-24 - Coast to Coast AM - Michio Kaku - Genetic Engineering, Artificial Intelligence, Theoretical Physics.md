@@ -1733,7 +1733,7 @@ Yes, but I can shake the bag up and down continuously, and the pellets will danc
 Oh, I see.
 
 [02:29:35] Michio Kaku:  
-Well, people have tried to produce what are called rail guns, and the military is very much interested in this, using electricity instead of chemicals. You see, if you have a chemical gun, you're limited by the speed of sound. Shock waves don't go much faster than the speed of sound, which is about 700 miles an hour. So bullets don't go much more than maybe a thousand or so miles per hour because they're based on chemical shock waves. Electricity travels at the speed of light. So if you could have a rail gun, a gun that looks like a rail, and send electricity along the rail, and then that electricity then drags a piece of metal along with it, then you could conceivably launch an object that will go tens of thousands of miles per hour into orbit.
+Well, people have tried to produce what are called rail guns, and the military is very much interested in this, using electricity instead of chemicals. You see, if you have a chemical gun, you're limited by the speed of sound. Shock waves don't go much faster than the speed of sound, which is about 700 miles an hour. So bullets don't go much more than maybe 1,000 or so miles per hour because they're based on chemical shock waves. Electricity travels at the speed of light. So if you could have a rail gun, a gun that looks like a rail, and send electricity along the rail, and then that electricity then drags a piece of metal along with it, then you could conceivably launch an object that will go tens of thousands of miles per hour into orbit.
 
 [02:30:21] Art Bell:  
 All right, Doctor. We're short on time this hour. I want to get your email. What is your email address?

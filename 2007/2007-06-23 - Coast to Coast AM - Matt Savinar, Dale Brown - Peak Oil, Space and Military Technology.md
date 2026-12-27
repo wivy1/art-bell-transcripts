@@ -383,7 +383,7 @@ Obviously, no. I think there's parts of the world that will be akin to the seven
 And you don't want to tell us where that is.
 
 [00:38:32] Matt Savinar:  
-No, because for one thing, because what'll happen? People assume I'm the expert, and you'll have people moving there, and I could be totally wrong. I say look for rainfall. You want fresh water. You want to be away from nuclear targets. Arable soil and preferably a low pop you know population density of under of less than fifty per square mile.
+No, because for one thing, because what'll happen? People assume I'm the expert, and you'll have people moving there, and I could be totally wrong. I say look for rainfall. You want fresh water. You want to be away from nuclear targets. Arable soil and preferably a low pop you know population density of under of less than 50 per square mile.
 
 [00:38:51] Art Bell:  
 Interesting.

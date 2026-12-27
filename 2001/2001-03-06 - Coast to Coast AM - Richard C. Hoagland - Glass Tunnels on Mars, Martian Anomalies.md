@@ -577,7 +577,7 @@ He says there is already a groundswell of evidence for engineered structures on 
 The Cydonia tunnel, it might be called.
 
 [00:34:21] Richard C. Hoagland:  
-Yeah. Well, this is off Cydonia. It's about a hundred or so miles away.
+Yeah. Well, this is off Cydonia. It's about 100 or so miles away.
 
 [00:34:24] Art Bell:  
 Well, but how do you know it doesn't go underground, get all the way there?

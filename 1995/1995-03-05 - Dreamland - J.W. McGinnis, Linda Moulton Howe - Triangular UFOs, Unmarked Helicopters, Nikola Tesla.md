@@ -264,7 +264,7 @@ And then north of Colorado Springs, about 26 miles along one of these foothills,
 Okay.
 
 [00:26:58] J.W. McGinnis:  
-On the top of one of these foothills, set up a bank of 250 50-watt bulbs, and then twenty-five some miles away down here at Colorado Springs, he waits till night. He fires up his magnifying transmitter, and he injects a tremendous amount of voltage into the ground plane. Art, once he did this, he created a pressurized field here.
+On the top of one of these foothills, set up a bank of 250 50-watt bulbs, and then 25 some miles away down here at Colorado Springs, he waits till night. He fires up his magnifying transmitter, and he injects a tremendous amount of voltage into the ground plane. Art, once he did this, he created a pressurized field here.
 
 [00:27:23] Art Bell:  
 What is that?

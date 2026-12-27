@@ -173,7 +173,7 @@ Yeah. Yeah. What do you think that might be doing? I mean, there's a lot of jets
 Well, I think what's possible, Art, is that it in fact could be depleting ozone because ethylene dibromide in fact could react with ozone, O3, and in fact deplete the ozone, such as chlorofluorocarbons, which were banned for the same thing.
 
 [00:19:13] Art Bell:  
-Uh-huh. Now do jets when they leave the residue with this in it, what happens to it? Does it fall to ground or does they're at what you said altitude, thirty some odd thousand feet, or does some of it like CFCs rise to the ozone layer, and where is the ozone layer anyway?
+Uh-huh. Now do jets when they leave the residue with this in it, what happens to it? Does it fall to ground or does they're at what you said altitude, 30 some odd thousand feet, or does some of it like CFCs rise to the ozone layer, and where is the ozone layer anyway?
 
 [00:19:34] Mike Castle:  
 It's above 31,000 feet.

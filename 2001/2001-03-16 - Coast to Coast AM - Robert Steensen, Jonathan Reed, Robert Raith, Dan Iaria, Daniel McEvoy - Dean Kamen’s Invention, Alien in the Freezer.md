@@ -284,7 +284,7 @@ Absolutely, this is what's so good about it is you have two axles stacked on top
 Right?
 
 [00:46:07] Robert Steensen:  
-They could squeeze into a very narrow area because you're only working with a tire that's 9 inches wide. You're not dealing with a large wheelchair with a large, you know, eighteen, twenty, you know, inch wheelbase.
+They could squeeze into a very narrow area because you're only working with a tire that's 9 inches wide. You're not dealing with a large wheelchair with a large, you know, 18, 20, you know, inch wheelbase.
 
 [00:46:18] Art Bell:  
 My God.

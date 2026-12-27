@@ -3266,7 +3266,7 @@ What?
 There's an area possibly in and around there called Devil's Playground.
 
 [03:01:29] Art Bell:  
-Well, instead of orange spheres, if he saw a pair of red eyes coming at him, man, what would you do? Twenty some miles away from any road, where there'd be humanity, that'd be it. You'd be gone. You'd be devil's food.
+Well, instead of orange spheres, if he saw a pair of red eyes coming at him, man, what would you do? 20 some miles away from any road, where there'd be humanity, that'd be it. You'd be gone. You'd be devil's food.
 
 [03:01:47] Caller 16 (Chris):  
 All right.

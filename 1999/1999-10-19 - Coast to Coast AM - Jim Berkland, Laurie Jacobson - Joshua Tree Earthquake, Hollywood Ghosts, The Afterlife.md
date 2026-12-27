@@ -33,7 +33,7 @@ Yeah.
 Because I knew if it were that way, they would really be in bad shape up there.
 
 [00:09:57] Art Bell:  
-Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like twenty some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You imagine what-
+Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like 20 some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You imagine what-
 
 [00:10:24] Jim Berkland:  
 Oh, sure. Well, the Anchorage Tower went down in the Good Friday earthquake in Alaska.

@@ -606,7 +606,7 @@ The same kind of navigation is what got the astronauts to the moon. Everybody, f
 Absolutely.
 
 [00:41:11] Richard C. Hoagland:  
-Remember the quotes from Borman and Lovell and Anders on Apollo 8 when they were told by Mission Control, "We'll lose you over the hill at ten nineteen thirty-seven and three tenths of a second," and at ten nineteen thirty-seven and three tenths, bingo, the radios go dead, and Lovell turns to Anders and says, "Boy, they're damn good," and their lives depended on it because if they had been twelve and a half miles too low, they would have crashed into the moon. End of Apollo program.
+Remember the quotes from Borman and Lovell and Anders on Apollo 8 when they were told by Mission Control, "We'll lose you over the hill at ten nineteen thirty-seven and three tenths of a second," and at ten nineteen thirty-seven and three tenths, bingo, the radios go dead, and Lovell turns to Anders and says, "Boy, they're damn good," and their lives depended on it because if they had been 12.5 miles too low, they would have crashed into the moon. End of Apollo program.
 
 [00:41:37] Art Bell:  
 All right, end of this hour. Now, again, folks, send email and mass send email to www dot Universal Pictures. You can spell all that. Universal Pictures all run together dot com. Comment when it asks you what movie, write in the face on Mars and tell them you want this movie produced, and I really want this movie produced. What a surprise from you tonight, Richard. Thanks for your overview on what happened or what didn't happen. I don't know what to say. We'll do a show next week.

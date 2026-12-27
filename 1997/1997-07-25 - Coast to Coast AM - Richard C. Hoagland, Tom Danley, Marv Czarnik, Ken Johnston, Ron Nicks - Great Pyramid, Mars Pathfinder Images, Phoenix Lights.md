@@ -305,7 +305,7 @@ That's correct.
 Then it keeps going another how many feet?
 
 [00:32:29] Tom Danley:  
-Oh, to the end, probably thirty more feet.
+Oh, to the end, probably 30 more feet.
 
 [00:32:31] Richard C. Hoagland:  
 And then there's another room.

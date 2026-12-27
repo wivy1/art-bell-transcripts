@@ -2297,7 +2297,7 @@ No, that atom is 13.7 billion years ago for the light that I'm receiving tonight
 Okay.
 
 [02:33:21] John Dvorak:  
-And as that light's traveling to me, the whole you, that the whole universe is expanding, and so the and so that atom has moved out another thirty some billion light years.
+And as that light's traveling to me, the whole you, that the whole universe is expanding, and so the and so that atom has moved out another 30 some billion light years.
 
 [02:33:31] Art Bell:  
 Okay, I guess. Okay, I'm going to have to meditate on that. I just don't grasp it. Sedalia, Missouri. No idea. Thank you. North Hollywood, you're on the air. It says North Hollywood. Hello. Going once, going twice, gone to Portland, Oregon. You're on the air. Hi.

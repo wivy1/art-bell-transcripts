@@ -602,7 +602,7 @@ All right, look. You just said something. We have to follow up right away. Yes, 
 Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't want to. And
 
 [01:31:03] Art Bell:  
-And again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of nine thousand plus feet.
+And again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of 9,000 plus feet.
 
 [01:31:11] Peter von Puttkamer:  
 That's right.
@@ -734,7 +734,7 @@ Right?
 And we got some funding from Canada Outdoor Life Network. Where, by the way, for the Canadian listeners, on October the 17th, it's going to air on Outdoor Life Network.
 
 [01:40:01] Art Bell:  
-There you go. All right, Peter, stay right where you are, and when we come back, we'll talk about whatever it is that Peter found that might indicate extraterrestrial life, and that might be just a place that you'd find something like that. From Manila, the Philippines, I'm Art Bell. A two-hour high-definition trip to a lost world at the top of a plateau, nine thousand plus feet in Venezuela. Not something I'd do, but something I certainly am going to want to see. It's coming up on Animal Animal Planet at about 8 p.m. Peter von Puttkamer is my guest, and he tells us while he was there, he found something of such interest that there's going to be a return expedition funded at least in part by NASA. That's coming right up.
+There you go. All right, Peter, stay right where you are, and when we come back, we'll talk about whatever it is that Peter found that might indicate extraterrestrial life, and that might be just a place that you'd find something like that. From Manila, the Philippines, I'm Art Bell. A two-hour high-definition trip to a lost world at the top of a plateau, 9,000 plus feet in Venezuela. Not something I'd do, but something I certainly am going to want to see. It's coming up on Animal Animal Planet at about 8 p.m. Peter von Puttkamer is my guest, and he tells us while he was there, he found something of such interest that there's going to be a return expedition funded at least in part by NASA. That's coming right up.
 
 Peter, NASA has a pretty tight budget these days, to put it mildly. So whatever it was you found had to be awfully interesting for them to pony up any money at all. Tell us about it.
 

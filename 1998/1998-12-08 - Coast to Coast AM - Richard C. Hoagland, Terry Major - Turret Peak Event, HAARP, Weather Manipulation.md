@@ -421,7 +421,7 @@ So one of those appears to go under Turret Peak, and we said there may be someth
 Yeah.
 
 [00:29:39] Richard C. Hoagland:  
-And froze it in an instant in time that allowed the Sky Harbor radar to paint it from the side, from a hundred and some miles away as this beautiful ring, half the width of the state, centered exactly over Turret Peak.
+And froze it in an instant in time that allowed the Sky Harbor radar to paint it from the side, from 100 and some miles away as this beautiful ring, half the width of the state, centered exactly over Turret Peak.
 
 [00:29:51] Art Bell:  
 Terry,

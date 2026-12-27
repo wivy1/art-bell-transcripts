@@ -587,7 +587,7 @@ In about 10 billion years, it's going to be a hostile takeover. Andromeda is muc
 Yeah, but weren't they talking about a smaller galaxy that is in very close Proximity now to ours, that's about to collide with ours. I heard the other day somewhere there was a smaller galaxy.
 
 [00:45:53] Michio Kaku:  
-There are smaller globular clusters and smaller things, but Andromeda is a big one. It's about two million or so light years away, and it's gigantic, and it's much bigger than our puny Milky Way galaxy.
+There are smaller globular clusters and smaller things, but Andromeda is a big one. It's about 2 million or so light years away, and it's gigantic, and it's much bigger than our puny Milky Way galaxy.
 
 [00:46:04] Art Bell:  
 So what's liable to happen when we collide with it?

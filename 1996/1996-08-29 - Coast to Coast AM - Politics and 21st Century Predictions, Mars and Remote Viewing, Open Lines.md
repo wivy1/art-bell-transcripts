@@ -2835,7 +2835,7 @@ Man, I went through Dawson Creek several times when I drove the Alcan.
 Right. Right. Now my grandfather was part of the one of the loggers that was clearing right away for that.
 
 [02:54:22] Art Bell:  
-No kidding. I drove the Alcan. Went about fifteen hundred of the miles were gravel. Yeah. And the only really cool time to drive that road was winter when it was covered with snow.
+No kidding. I drove the Alcan. Went about 1,500 of the miles were gravel. Yeah. And the only really cool time to drive that road was winter when it was covered with snow.
 
 [02:54:33] Caller 52 (Earl):  
 Uh huh. Smoother road, so.
