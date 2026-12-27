@@ -396,7 +396,13 @@ That's what, and I agree with you. That is what does change the entire image. Li
 I don't know why. You're so right, ma'am. Thank you very much. You can make shanks. You can cut throats. You can even just have people with enough strength to break necks, and you can sit back in the back of the plane breaking the necks of stewardesses until somebody comes, and then you rush the cockpit. So I don't, for one second, think taking steak knives away from first-class passengers and not allowing pocket knives on airplanes. Maybe it's an okay idea, but it's not going to change anything. Perhaps making the doors absolutely impenetrable from the rear of the plane, the cockpit doors, that might have some effect. Getting sky marshals on planes might have some beneficial effect. But as they always do, they're you know I just think they're not coming at this quite the right way. But they have to be seen doing something, so they're doing something. East of the Rockies, you're on the air. Hello.
 
 [00:30:02] Caller 9 (Mike):  
-Hello, this is Mike from Cleveland.
+Hello, Art.
+
+[00:30:03] Art Bell:  
+Hi.
+
+[00:30:03] Caller 9 (Mike):  
+This is Mike from Cleveland.
 
 [00:30:04] Art Bell:  
 Yes, sir.
@@ -408,16 +414,22 @@ I was just watching the CNN program because I watch it a lot.
 Yeah.
 
 [00:30:09] Caller 9 (Mike):  
-And I said to myself, what did they gain by blowing up the twin towers of the Pentagon? I mean, they we can't make. That was the World Trade Center and the Pentagon.
+And I said to myself, what did they gain by blowing up the twin towers of the Pentagon? I mean, they- we can't make a-
+
+[00:30:16] Art Bell:  
+That was the World Trade Center and the Pentagon, you mean.
+
+[00:30:17] Caller 9 (Mike):  
+...Blowing up.
 
 [00:30:18] Art Bell:  
 You mean the World Trade Center and the Pentagon?
 
 [00:30:20] Caller 9 (Mike):  
-Yes.
+Well, World Trade Center, yes.
 
-[00:30:23] Art Bell:  
-I've been pondering the same thought because normally you would expect a claim of credit and you know a demand for some sort of change in our national policy toward you know the Middle East or whatever.
+[00:30:21] Art Bell:  
+Yeah. Mm-hmm. I've been pondering the same thought because normally you would expect a claim of credit and you know a demand for some sort of change in our national policy toward you know the Middle East or whatever.
 
 [00:30:36] Caller 9 (Mike):  
 Yep.

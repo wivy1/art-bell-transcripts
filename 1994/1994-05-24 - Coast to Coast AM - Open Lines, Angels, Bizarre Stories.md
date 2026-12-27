@@ -1107,7 +1107,7 @@ You know, and it gets so big that it starts thinking for itself.
 Yes, one of the great ones was the Forbin Project.
 
 [01:14:34] Caller 13:  
-Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it demolishes its creator?
+Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between the government, the big computer, and the creator, the states of America. And the big, big race is, can the states of America unplug it before it demolishes its creator?
 
 [01:14:54] Art Bell:  
 I'm not sure that it's a process that can be reversed. You know, it sounds good, unplug it. But the way civilization is going right now, and the social structure appears to be breaking down, I'm not sure the answer is that there's a way to stop it. Now I'm the one who's dishing out the depression. Thank you very much for the call.

@@ -41,7 +41,13 @@ All right, Linda, we're not going to have time to get into that report before we
 He is. Let's see. He was a teenager in the mid 1960s, and so today he is in his what, 50, 51?
 
 [00:20:48] Art Bell:  
-All right, so about 49. All right, 49, 50, 51, somewhere in there. All right,
+All right, so about 50.
+
+[00:20:49] Linda Moulton Howe:  
+49.
+
+[00:20:50] Art Bell:  
+All right, 49, 50, 51, somewhere in there. All right, very-
 
 [00:20:53] Linda Moulton Howe:  
 The consultant I believe is older.
@@ -50,7 +56,7 @@ The consultant I believe is older.
 Well, that's what I'm asking about the consultant.
 
 [00:20:58] Linda Moulton Howe:  
-Right. The consultant, Jack Shulman, is. I thought you were asking about the consultant.
+Right. The consultant, Jack Shulman, is- I thought you were asking about- The consultant is older.
 
 [00:21:03] Art Bell:  
 No, no, no, no. I'm asking about the consultant, Linda.

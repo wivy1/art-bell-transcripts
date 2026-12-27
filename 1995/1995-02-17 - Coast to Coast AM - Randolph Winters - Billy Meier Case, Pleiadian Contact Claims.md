@@ -34,10 +34,22 @@ I've got you. All right. So anyway, thank you for that explanation. I was very c
 Billy would have been about, what, 35 then.
 
 [00:01:38] Art Bell:  
-35, right? These are when the contacts resumed.
+35, right?
+
+[00:01:38] Randolph Winters:  
+37, yeah.
+
+[00:01:39] Art Bell:  
+These are when the contacts resumed.
 
 [00:01:41] Randolph Winters:  
-Yeah, he's got his family started, and he's standing there, and he's got his little camera out, and they're telling him that they've decided they want him to start taking photos, and they want him to seek publicity. They want him to tell his story to the newspapers and magazines and draw attention to himself. That I think they just really wanted to see, you know, what was going to happen. It was kind of like an experiment for them. Well, Billy does. He shoots a couple of rolls of film, and she says, "Well, I'll be back every week. I'll send you telepathic messages. We'll get together. I'll answer your questions. You can take more photos, and let's play it by ear and see how things go."
+Yeah.
+
+[00:01:41] Art Bell:  
+And-
+
+[00:01:41] Randolph Winters:  
+He's got his family started, and he's standing there, and he's got his little camera out, and they're telling him that they've decided they want him to start taking photos, and they want him to seek publicity. They want him to tell his story to the newspapers and magazines and draw attention to himself. That I think they just really wanted to see, you know, what was going to happen. It was kind of like an experiment for them. Well, Billy does. He shoots a couple of rolls of film, and she says, "Well, I'll be back every week. I'll send you telepathic messages. We'll get together. I'll answer your questions. You can take more photos, and let's play it by ear and see how things go."
 
 [00:02:18] Art Bell:  
 So he started taking pictures of everything in sight. And by the way, I have a whole bunch of his early photographs that you, the ones you've sent me. At no point did he take any pictures of the people that he was contacting?
