@@ -308,12 +308,16 @@ According to the Hopi elders that I work with, and according to what I've gotten
 Boy, that's what everybody says. Now I don't mean that lightly. I interview a lot of people who do prophecy, Gordon-Michael Scallion, and others. And even though the roads may seem at times different, the schedules are about the same, and the end effect about the same. So many people saying roughly the same thing, and now you.
 
 [00:31:59] Robert Ghost Wolf:  
-Well, we don't have to look at it as doom and gloom. We simply look at it as change. If we look at it as change, when the child grows up and has to leave the home, there's a tremendous change in the whole nucleus of the home, and attitudes must adjust, and people's way of life must adjust. And so, what we're talking about with the Earth would probably be better called a rebirthing than a doom and gloom. What we're talking about in less than five years is that yes, the social structures, the mechanical structures, the infrastructure of our social system has to collapse because it's out of control. It's just it's already out of control.
+Well, we don't have to look at it as doom and gloom. We simply look at it as change. If we look at it as change, when the child grows up and has to leave the home, there's a tremendous change in the whole nucleus of the home, and attitudes must adjust, and people's way of life must adjust. And so, what we're talking about with the Earth would probably be better called a rebirthing than a doom and gloom. What we're talking about in less than five years is that yes, the social structures, the mechanical structures, the infrastructure of our social system has to collapse because it's out of control. It's just it's already out of control. And-
 
 [00:32:42] Art Bell:  
-People will send me sometimes, Robert. The definition of quickening. Quickening. One definition of it is a birthing. The first feeling a mother has as the child moves within that first moment of that fluttering feeling of movement. That's a good metaphor.
+People will send me sometimes, Robert, the definition of quickening. Quickening. One definition of it is a birthing. The first feeling a mother has as the child moves within. That first moment of that fluttering feeling of movement. Quick-
 
-Yes. good metaphor. Yes, so there there will be change. Now, you say you need not be doom and gloom, but with this change, if we don't change and we allow whatever is coming to go ahead and come, there will be many people who will not physically, at any rate, make it to the other side. Is that correct?
+[00:32:59] Robert Ghost Wolf:  
+That's a good metaphor.
+
+[00:33:00] Art Bell:  
+Yes. So there there will be change. Now, you say you need not be doom and gloom, but with this change, if we don't change and we allow whatever is coming to go ahead and come, there will be many people who will not physically, at any rate, make it to the other side. Is that correct?
 
 [00:33:18] Robert Ghost Wolf:  
 That's correct. There's a situation going on relating to something that we now call a phenomenon that actually it's not. The government's been aware of it since 1962. It has to do with the orbit of our solar system. This is very much related in the Mayan calendars, and where we understood the cycles of the universe, not just the cycles of the four seasons, and essentially we are now moving into this photon belt, and the photon belt, very simply put, is simply light. It's light. It's white light. And what that's doing, the intensity of that, is causing an expansion of the molecular structure of things, which is why we're sensing a quickening. It's also got a tremendous gravitational pull. The Earth, just a few short years ago, was basically hurling through space at 8,000 miles an hour. At the present velocity, you could estimate that by the year 2010, we'll be moving somewhere around 200,000 miles an hour.

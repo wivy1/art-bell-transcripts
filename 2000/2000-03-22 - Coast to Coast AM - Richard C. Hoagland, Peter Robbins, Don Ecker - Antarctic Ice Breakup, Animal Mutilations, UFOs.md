@@ -332,7 +332,19 @@ That was a rumor that we had heard also, and again, not having seen the carcasse
 Okay, but the late news is that today they have found more.
 
 [00:19:20] Caller 1 (Stephanie Nutt):  
-Correct. Eighteen. Eighteen. Eighteen calves. They are not mutilated, reportedly. Uh huh. They were dumped in the same general vicinity of Central Oregon, and what was odd to me about this, Art, is that these were Holstein calves, which are a dairy breed of calf, and this is primarily a beef cattle ranching area. So there weren't any dairy farms really nearby that it would seem logical that calves that had died during calving season would have ended up in this mass grave, so to speak. And the other unusual thing was that there was a pig with these latest calves.
+Correct. 18.
+
+[00:19:22] Art Bell:  
+18?
+
+[00:19:23] Caller 1 (Stephanie Nutt):  
+18 calves. They are not mutilated, reportedly.
+
+[00:19:27] Art Bell:  
+Uh-huh.
+
+[00:19:28] Caller 1 (Stephanie Nutt):  
+They were dumped in the same general vicinity of Central Oregon, and what was odd to me about this, Art, is that these were Holstein calves, which are a dairy breed of calf, and this is primarily a beef cattle ranching area. So there weren't any dairy farms really nearby that it would seem logical that calves that had died during calving season would have ended up in this mass grave, so to speak. And the other unusual thing was that there was a pig with these latest calves.
 
 [00:19:56] Art Bell:  
 What?
@@ -341,10 +353,10 @@ What?
 There was a pig.
 
 [00:19:58] Art Bell:  
-Pig.
+A pig.
 
 [00:19:58] Caller 1 (Stephanie Nutt):  
-Yes, sir. And what the significance of the pig was, no one seems to know.
+Mm-hmm. Yes, sir. And what the significance of the pig was, no one seems to know.
 
 [00:20:04] Art Bell:  
 Well, that's why a lot of us think there might be a gag order because no one seems to know the facts here. It's really other than you know, as you are presenting them to me now, for which I am very grateful. The details seem lacking.
