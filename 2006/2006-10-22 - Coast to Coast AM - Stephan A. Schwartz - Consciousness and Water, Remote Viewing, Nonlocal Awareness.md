@@ -1050,7 +1050,7 @@ And that spewed sulfur particles into the atmosphere and caused a reduction of t
 All right, Stephan, hold it right there. We're at the bottom of the hour. Preposterous, possibly, but so are the magnitude of the problems. I'm Art Bell, coming to you from a country where they turn back time.
 
 [02:19:23] Art Bell:  
-Hi, everybody. Stephan Schwartz is my guest, and what a program this has been. It's been all about water. You wouldn't think it'd be hot stuff, as they say, but it certainly has been, hasn't it? Hey, listen, if you would like to contact me, there's a way to do that. Thanks to the internet. I'm Art Bell at `mindspring.com`. That's A R T B E L L at mindspring. M I N D S P R I N G `mindspring.com`, or well, conversely, Art Bell at `aol.com`. Both of them will work. Mindspring has slightly larger capacity for messages, so I suggest that one. Stephan Schwartz has a book you might want to read. All about it, as they say. We'll talk about that in a moment.
+Hi, everybody. Stephan Schwartz is my guest, and what a program this has been. It's been all about water. You wouldn't think it'd be hot stuff, as they say, but it certainly has been, hasn't it? Hey, listen, if you would like to contact me, there's a way to do that. Thanks to the internet. I'm Art Bell at `mindspring.com`. That's A R T B E L L at mindspring. M I N D S P R I N G `mindspring.com`, or well, conversely, Art Bell at `aol.com`. Both of them will work. MindSpring has slightly larger capacity for messages, so I suggest that one. Stephan Schwartz has a book you might want to read. All about it, as they say. We'll talk about that in a moment.
 
 [02:20:31] Art Bell:  
 Once again, Stephan Schwartz. Stephan, you have a book out right now, right?

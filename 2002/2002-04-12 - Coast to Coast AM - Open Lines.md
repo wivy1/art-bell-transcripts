@@ -320,10 +320,10 @@ Okay. And where would I send that to you?
 `artbell@mindspring.com`.
 
 [00:33:35] Caller 4 (Desiree):  
-Mindspring. Okay.
+MindSpring. Okay.
 
 [00:33:36] Art Bell:  
-Or `artbell@aol.com`. Doesn't matter. But my, try Mindspring first.
+Or `artbell@aol.com`. Doesn't matter. But my, try MindSpring first.
 
 [00:33:42] Caller 4 (Desiree):  
 Okay.

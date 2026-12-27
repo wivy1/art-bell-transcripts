@@ -491,7 +491,7 @@ Well, it's good enough that you can actually see the solid orbs.
 Oh my! All right. And do you have the ability to get these photographs to me? Can you scan them? Can you, in some way, get them to me?
 
 [00:28:34] Caller 8:  
-Yes, I can. I can email them to your email address, either at the AOL or the Mindspring.
+Yes, I can. I can email them to your email address, either at the AOL or the MindSpring.
 
 [00:28:39] Art Bell:  
 Please do that post haste. How long have you? How long have you been hanging on? Well, obviously, this entire time. Have you sent these photographs elsewhere?

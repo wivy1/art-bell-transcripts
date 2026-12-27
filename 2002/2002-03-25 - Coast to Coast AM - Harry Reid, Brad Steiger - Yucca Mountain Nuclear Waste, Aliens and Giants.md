@@ -1958,7 +1958,7 @@ That's under Coral Castle answer.
 Oh, all right. You got it?
 
 [02:28:25] Caller 5 (John):  
-Under your Mindspring. Your mind-
+Under your MindSpring. Your mind-
 
 [02:28:27] Art Bell:  
 My mind `artbell@mindspring.com`.
