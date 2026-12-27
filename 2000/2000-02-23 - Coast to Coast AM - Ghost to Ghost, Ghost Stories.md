@@ -262,7 +262,7 @@ Well, I do believe my mother is still around because we. When my aunt came in on
 Yes.
 
 [00:34:22] Caller 2 (Mary Ann):  
-And my aunt said to me, Marian, can't you smell that? And I said, "It smells like spaghetti sauce." She said, "It's your mother. It's your mother cooking sauce."
+And my aunt said to me, "Marian, can't you smell that?" And I said, "It smells like spaghetti sauce." She said, "It's your mother. It's your mother cooking sauce."
 
 [00:34:31] Art Bell:  
 And do you still live in that house?
@@ -1768,7 +1768,7 @@ So I start asking him questions. How long have you worked here? He tells me his 
 Yes.
 
 [01:37:01] Caller 14:  
-And and I say, why do you like to be a mortician? And he tells me he feels it an honor to be the last one to deal with the person and treat him with respect and you know, real sweet stuff.
+And and I say, "why do you like to be a mortician?" And he tells me he feels it an honor to be the last one to deal with the person and treat him with respect and you know, real sweet stuff.
 
 [01:37:13] Art Bell:  
 Whatever career highs one would get from this.

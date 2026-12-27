@@ -818,7 +818,7 @@ And contacted an editor yesterday,
 Right?
 
 [01:21:46] Richard C. Hoagland:  
-And asked point blank, why did you run the story?
+And asked point blank, "why did you run the story?"
 
 [01:21:48] Art Bell:  
 Right.

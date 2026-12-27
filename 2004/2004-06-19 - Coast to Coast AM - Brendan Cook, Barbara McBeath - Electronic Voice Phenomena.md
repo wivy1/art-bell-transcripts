@@ -1416,7 +1416,7 @@ No.
 Except what she means.
 
 [01:44:14] Brendan Cook:  
-Well, and actually, the reason I was saying "I can hear it from back here" was Barry had asked me, you know, can you hear that whirring sound in the background? And we were in this theater, and we could not figure out where the sound was coming from. And we never did figure out where that sound was coming from, but it sounded almost like a fan was turned on.
+Well, and actually, the reason I was saying "I can hear it from back here" was Barry had asked me, "you know, can you hear that whirring sound in the background?" And we were in this theater, and we could not figure out where the sound was coming from. And we never did figure out where that sound was coming from, but it sounded almost like a fan was turned on.
 
 [01:44:38] Art Bell:  
 We're about to go back to a graveyard. Now, I know the things you have said, but you do keep going back to graveyards into the place of the dead. And one of the things that is very disturbing to me is that I would not, I really rather not hang around where my old, rotting, worm-infested body is slowly rotting away, and I can't imagine why spirits would wish to hang by their bodies. Do you have any thoughts on that?

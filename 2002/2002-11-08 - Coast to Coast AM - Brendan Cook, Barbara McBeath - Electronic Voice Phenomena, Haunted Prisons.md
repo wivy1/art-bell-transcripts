@@ -2027,7 +2027,7 @@ That's correct.
 I mean, so you wouldn't manifest something that would be seeing something that you're not. That's incredible. All right, number twenty.
 
 [02:15:34] Brendan Cook:  
-All right, this one was recorded by GIS member Jenny. It was inside of a mausoleum, and the voice just simply-it's an old woman that says, "Plastic eyes," or at least what sounds like an old woman. What's interesting is after this, Barbara had called the mortician at this mausoleum and asked them, you know, does plastic eyes have any meaning to you? And they had said that actually it did. That they used plastic eyes to prepare the bodies.
+All right, this one was recorded by GIS member Jenny. It was inside of a mausoleum, and the voice just simply-it's an old woman that says, "Plastic eyes," or at least what sounds like an old woman. What's interesting is after this, Barbara had called the mortician at this mausoleum and asked them, "you know, does plastic eyes have any meaning to you?" And they had said that actually it did. That they used plastic eyes to prepare the bodies.
 
 [02:16:05] Art Bell:  
 You know, it's a funny thing. Since we did the show where you first presented this, I can't remember. I saw Law and Order or some series like that where they did a story about morticians, and one of the things was plastic eyes. And you know, when I saw that, a chill went down my spine because I remembered this particular EVP. And indeed,

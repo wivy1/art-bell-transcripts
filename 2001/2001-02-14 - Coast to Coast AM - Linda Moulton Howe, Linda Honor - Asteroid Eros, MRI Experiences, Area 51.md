@@ -131,7 +131,7 @@ It would be great if NEAR could get up on little wheels now and roll around, but
 Linda, she said affirmatively that it was a failed planet. That asteroids are failed planets. Now,
 
 [00:17:01] Linda Moulton Howe:  
-I think what she meant was in answer to my question, because I had actually asked her in another part of the interview, is it possible that the asteroid belt was a planet or a planetary body that had been hit and been fractured?
+I think what she meant was in answer to my question, because I had actually asked her in another part of the interview, "is it possible that the asteroid belt was a planet or a planetary body that had been hit and been fractured?"
 
 [00:17:17] Art Bell:  
 She seemed very sure not.

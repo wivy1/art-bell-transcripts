@@ -2756,7 +2756,7 @@ Yeah, yeah. I saw him again when I was 15, and my dad walked up the stairs, and 
 Yes.
 
 [02:19:48] Caller 34 (Adriana):  
-And he said, "I just saw that watching you from around the corner, but it wasn't blue; it was black." And that, I mean, from my understanding, black a black figure is not good whatsoever. And so I asked him, you know, well, what happened when he when you saw him? And he said that he darted off into my bedroom.
+And he said, "I just saw that watching you from around the corner, but it wasn't blue; it was black." And that, I mean, from my understanding, black a black figure is not good whatsoever. And so I asked him, "you know, well, what happened when he when you saw him?" And he said that he darted off into my bedroom.
 
 [02:20:06] Art Bell:  
 Freaky.

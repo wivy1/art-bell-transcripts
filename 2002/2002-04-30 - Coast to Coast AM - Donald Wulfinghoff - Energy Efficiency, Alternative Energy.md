@@ -602,7 +602,7 @@ Yes, it would.
 Really good. Half or even a third. Oh my, that's gigantic. And that's for existing homes. All right. Well, let's bore in on that one then, because, and then we'll talk about new homes. But not everybody's. Most people don't have one. They've got whatever they got right now.
 
 [01:04:32] Donald Wulfinghoff:  
-Okay. Let's back away and have a little perspective first of all. Had someone ask me recently, should I save energy by unplugging my appliances? And the answer is no. Don't bother with stuff like that. What we need to start out with is a sense of perspective. The biggest energy users in your house and in apartments are heating and cooling. So that's where you want to concentrate your effort.
+Okay. Let's back away and have a little perspective first of all. Had someone ask me recently, "should I save energy by unplugging my appliances?" And the answer is no. Don't bother with stuff like that. What we need to start out with is a sense of perspective. The biggest energy users in your house and in apartments are heating and cooling. So that's where you want to concentrate your effort.
 
 [01:04:56] Art Bell:  
 Right.

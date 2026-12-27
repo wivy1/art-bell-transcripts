@@ -281,7 +281,7 @@ Yeah, he's not into that. He's- but you can ask him a question. Say, "Billy, you
 Maybe you can give me the short version, Randolph. That's a really good question. How was the universe created?
 
 [00:21:41] Randolph Winters:  
-Oh gee, well, I did ask that, and we were sitting in the kitchen and whenever he starts to talk on the radio there in the kitchen, everybody at the house there keeps stacks of paper there on the radio, and when Billy's in the mood to talk, you want to take a lot of notes. So I asked him that question one day: What is a universe? And he proceeded to start explaining to me, and I started grabbing paper and drawing pictures and taking notes. And we spent the whole afternoon going over it. And in effect- and we can talk more about this as we go on. But my question was, was mostly about, "What is a universe?" Is it a physical thing, or is this just our imagination, or what the heck is it?
+Oh gee, well, I did ask that, and we were sitting in the kitchen and whenever he starts to talk on the radio there in the kitchen, everybody at the house there keeps stacks of paper there on the radio, and when Billy's in the mood to talk, you want to take a lot of notes. So I asked him that question one day: "What is a universe?" And he proceeded to start explaining to me, and I started grabbing paper and drawing pictures and taking notes. And we spent the whole afternoon going over it. And in effect- and we can talk more about this as we go on. But my question was, was mostly about, "What is a universe?" Is it a physical thing, or is this just our imagination, or what the heck is it?
 
 [00:22:23] Art Bell:  
 Good question.

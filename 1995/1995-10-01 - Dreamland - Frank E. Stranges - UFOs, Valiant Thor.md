@@ -1070,7 +1070,7 @@ Well, no. He said, "I'm flabbergasted!"
 I'm flabbergasted too.
 
 [01:13:55] Frank E. Stranges:  
-You know what he did? He called some of the contacts at the Pentagon and they asked him the same question that they asked Barry Goldwater and that was, what is your need to know?
+You know what he did? He called some of the contacts at the Pentagon and they asked him the same question that they asked Barry Goldwater and that was, "what is your need to know?"
 
 [01:14:14] Art Bell:  
 You know what? I've got Barry Goldwater on tape, maybe you heard me play it a couple weeks ago. I don't know if you listen to this show. But I've got Barry Goldwater on tape right here saying he asked General LeMay about Wright-Patt and what was there and he wanted to see it and General LeMay cussed him out and said don't you ever ask me that again. And I've got that in Barry Goldwater's own words!

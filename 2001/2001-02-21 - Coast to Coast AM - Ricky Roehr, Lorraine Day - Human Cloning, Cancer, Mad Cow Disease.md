@@ -1612,7 +1612,7 @@ No, no, for people. And half of the prison is vegetarian. Now, when the man buil
 Yeah.
 
 [01:56:46] Lorraine Day:  
-And so when he built the prison, he wanted to have the whole prison vegetarian. They said absolutely not. State of California said no. And he said, well, how about half of it and just let the prisoners choose? And they said no prisoner in the whole state would ever want to go to a vegetarian prisoner? Prisoners love their meat, so they said. But finally, they said, "We'll let you do it." Well, now he has had the prison open for, I guess, five or six or seven years, and not only is the vegetarian side full, but there is a waiting list from the other side of the prison waiting to get on the vegetarian side, and a waiting list from the entire state of California from other prisons waiting to get there. And you know why?
+And so when he built the prison, he wanted to have the whole prison vegetarian. They said absolutely not. State of California said no. And he said, "well, how about half of it and just let the prisoners choose?" And they said no prisoner in the whole state would ever want to go to a vegetarian prisoner? Prisoners love their meat, so they said. But finally, they said, "We'll let you do it." Well, now he has had the prison open for, I guess, five or six or seven years, and not only is the vegetarian side full, but there is a waiting list from the other side of the prison waiting to get on the vegetarian side, and a waiting list from the entire state of California from other prisons waiting to get there. And you know why?
 
 [01:57:27] Art Bell:  
 I'll bet you the vegetarian side's more docile, aren't they?

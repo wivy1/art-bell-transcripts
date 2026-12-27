@@ -3497,7 +3497,7 @@ And he closed my hand.
 Yes.
 
 [02:43:26] Mel Waters:  
-He just told me, put that away. So he said, put that away. So I just I you know put in my pocket, and sat around talking with his family, and someone said, aren't you going to look at what you know the great grandfather gave you?
+He just told me, put that away. So he said, put that away. So I just I you know put in my pocket, and sat around talking with his family, and someone said, "aren't you going to look at what you know the great grandfather gave you?"
 
 [02:43:47] Art Bell:  
 Uh-huh.

@@ -2479,7 +2479,7 @@ I will. And oh, I wanted to tell you one other thing that happened. In it was ye
 Yes.
 
 [02:36:12] Caller 41 (Kate):  
-Stopped, went to the right. Stop. And stopped, went to the right, and then went down behind Mount Lassen, and I thought, oh man, I'm seeing things. And then my little boy, who I thought was asleep, went, oh mom, did you see that spaceship go down behind the mountain? And so I thought, oh well, you know, we drove around trying to locate it, and then I went home. I thought, oh better left.
+Stopped, went to the right. Stop. And stopped, went to the right, and then went down behind Mount Lassen, and I thought, oh man, I'm seeing things. And then my little boy, who I thought was asleep, went, "oh mom, did you see that spaceship go down behind the mountain?" And so I thought, oh well, you know, we drove around trying to locate it, and then I went home. I thought, oh better left.
 
 [02:36:35] Art Bell:  
 You get to somebody who can help you out, then you call me.

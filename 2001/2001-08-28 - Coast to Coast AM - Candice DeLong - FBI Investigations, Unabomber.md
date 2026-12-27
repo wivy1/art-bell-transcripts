@@ -1247,7 +1247,7 @@ Yeah. And so once they do that, you can't talk about the case.
 Right.
 
 [01:14:42] Candice DeLong:  
-And so you know, we built a fire and said, this was a log cabin with no heat. I mean, the only heat was the source of the heat was you know any anything we could get going in the stove. And we sat there and we chatted. And I said, well, you know, what's it like living off the land? And he proceeded to tell me what it was like and how to how he ate and how he grew his own vegetables and how to cook turnips on an open stove and carrots, and, you know, I let him drone on. It was like being on a bad date. It was just, it was kind of gruesome. I, you know, his hands were handcuffed behind him you know, behind the chair.
+And so you know, we built a fire and said, this was a log cabin with no heat. I mean, the only heat was the source of the heat was you know any anything we could get going in the stove. And we sat there and we chatted. And I said, "well, you know, what's it like living off the land?" And he proceeded to tell me what it was like and how to how he ate and how he grew his own vegetables and how to cook turnips on an open stove and carrots, and, you know, I let him drone on. It was like being on a bad date. It was just, it was kind of gruesome. I, you know, his hands were handcuffed behind him you know, behind the chair.
 
 [01:15:22] Art Bell:  
 Well, he knew what was there, so he knew the jig was up.

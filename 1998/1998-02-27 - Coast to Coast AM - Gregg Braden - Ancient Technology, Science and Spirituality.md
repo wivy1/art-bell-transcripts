@@ -308,7 +308,7 @@ Was that an accurate quote?
 It was not accurate. We were just there. We came home in December, and to the best of my knowledge, when we left, it had not been opened. Although I believe we're very close.
 
 [00:25:55] Art Bell:  
-I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, Doctor Hawass, what evidence is there that at one time this may have been Atlantis? And his answer, in good, strong Egyptian-accented voice, was, "Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
+I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, "Doctor Hawass, what evidence is there that at one time this may have been Atlantis?" And his answer, in good, strong Egyptian-accented voice, was, "Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
 
 [00:26:28] Gregg Braden:  
 You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over 50,000 years old, which incidentally is the same age that the Hall of Records, the continuous record of human history, over 50,000 years. Or if,
