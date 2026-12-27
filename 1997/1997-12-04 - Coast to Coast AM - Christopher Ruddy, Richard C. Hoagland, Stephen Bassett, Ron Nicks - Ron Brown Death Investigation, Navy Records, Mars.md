@@ -1087,7 +1087,13 @@ All right, this is a big story. Now, how do we direct the press? Steve, would yo
 Well, anybody, you know, my anybody wants to contact me on this in the press. Okay, hello, press out there. You want a Pulitzer Prize? Give me a call. I mean, you get in touch with my email, `paradigmrg@aol.com`. But let me make a point about the press. Art, I mentioned this before. Let me follow up something I talked to you before. Look, two major dailies in this country. I have been in contact with, fairly high level, guarding a full out meeting with the representatives of the witness pool, private, behind the scenes, no risks, no nonsense, so they can have an informed body of information to make a decision about major investigative journalism. Both of these papers are standing pat right now, and it's irritating me because the media is constantly doing this on a range of issues now, and but I'll tell you, the pressure is going to remain on them, and one of these papers is going to move pretty soon.
 
 [02:26:21] Art Bell:  
-Well, look, only a matter of time. Look, Steve, we've got the New York Times listening right now, the L.A. Times, the Biggies, the Chicago Sun-Times. They're all listening. Again-
+Well, look-
+
+[02:26:21] Stephen Bassett:  
+Only a matter of time.
+
+[02:26:22] Art Bell:  
+Look, look, Steve, we've got the New York Times listening right now, the L.A. Times, the Biggies, the Chicago Sun-Times. They're all listening. Again-
 
 [02:26:30] Richard C. Hoagland:  
 There's a major story-

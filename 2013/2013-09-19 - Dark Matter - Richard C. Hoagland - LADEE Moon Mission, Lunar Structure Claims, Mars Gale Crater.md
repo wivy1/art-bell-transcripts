@@ -272,20 +272,35 @@ So then they started taking pictures, and what they noticed immediately on sever
 [00:20:18] Art Bell:  
 Okay, so so that I understand, this is a lunar sunset, basically, right?
 
+[00:20:22] Richard C. Hoagland:  
+After-
+
 [00:20:22] Art Bell:  
-After sunset.
+Or after sunset?
 
 [00:20:23] Richard C. Hoagland:  
 After lunar sunset.
 
-[00:20:25] Art Bell:  
-Okay, all right, got it.
+[00:20:24] Art Bell:  
+After. After. Okay.
 
 [00:20:26] Richard C. Hoagland:  
-Like half hour to an hour,
+Like-
+
+[00:20:26] Art Bell:  
+All right, got it.
+
+[00:20:26] Richard C. Hoagland:  
+Like a half hour
+
+[00:20:27] Art Bell:  
+So far.
+
+[00:20:27] Richard C. Hoagland:  
+To an hour.
 
 [00:20:28] Art Bell:  
-Right?
+Right.
 
 [00:20:28] Richard C. Hoagland:  
 And above the brilliant beading along the horizon, and you see those little jagged dark things sticking up.

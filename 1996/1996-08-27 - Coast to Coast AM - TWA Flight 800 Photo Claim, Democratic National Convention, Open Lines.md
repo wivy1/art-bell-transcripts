@@ -94,25 +94,25 @@ A van.
 Where are you?
 
 [00:31:12] Caller 2:  
-I'm in Palm
+I'm in Palm Springs.
 
 [00:31:15] Art Bell:  
-Springs. Palm Springs. Okay.
+Palm Springs. Okay.
 
 [00:31:18] Caller 2:  
-Of the first things I noticed about the increased press, given the Democratic convention, was that when the Republican convention was going on, they continued to state that there was no news, that nothing was going on, that the whole event, you know, could have been staged because nothing was happening.
+One of the first things I noticed about the increased press, given the Democratic convention, was that when the Republican convention was going on, they continued to state that there was no news, that nothing was going on, that the whole event, you know, could have been staged because nothing was happening.
 
 [00:31:39] Art Bell:  
 Well, it was staged. That's true. Thank you. It was staged. What I wanted to know was, I wasn't, of course, in the country during that time. While I got news of the convention, what I did not get was a sense of how the media was covering it, and I still don't have that. Now, again, watching NBC News last night, other than the stock market report, I guess as far as they're concerned, nothing else happened in the world, but the Democrats' convention, or was about to happen. You know, they were anticipating it, and here's a little taste of what so and so is going to say, and so and so is going to say. But they spent a full 30 minutes on that and welfare reform, and all related to the convention. 30 minutes, beginning to end, like nothing else happened. So, for those of you who were here during the Republican convention, did we get equal treatment? West of the Rockies, you're on the air. Hello.
 
 [00:32:39] Caller 3 (Joe):  
-How are you, Art? Well,
+How are you, Art?
 
 [00:32:41] Art Bell:  
-I'm
+Well, I'm okay.
 
-[00:32:41] Caller 3 (Joe):  
-Okay. Hey, did you hear the story? My name's Joe. I'm in Supplement, Oregon.
+[00:32:43] Caller 3 (Joe):  
+Hey, did you hear the story? My name's Joe. I'm in Sutherlin, Oregon.
 
 [00:32:46] Art Bell:  
 Yes, sir.
@@ -997,19 +997,55 @@ And then they returned back to their home base, picked up some crew members, and
 Right.
 
 [01:33:57] Caller 19 (Marv):  
-And you know I haven't heard anything more about this. We keep talking about the two that were on the plane, you know, on the airliner, that military pilots that saw it. Yeah, there were two in the air that actually went to the site.
+And you know I haven't heard anything more about this. We keep talking about the two that were on the plane, you know, on the airliner, that military pilots that saw it.
+
+[01:34:06] Art Bell:  
+Yeah.
+
+[01:34:06] Caller 19 (Marv):  
+There were two in the air that actually went to the site.
 
 [01:34:09] Art Bell:  
-Mm-hmm. But they didn't make any. Yeah, but they didn't make any statements about something rising toward Flight 800. The reason the military guys are important is a) they're trained observers. Hold on. B) they ought to know the difference between a missile and whatever else. You know, they deal with missiles, so they know what a missile looks like. Oh, sure. So that impressed me.
+Mm-hmm. But they-
+
+[01:34:11] Caller 19 (Marv):  
+And I'm wondering-
+
+[01:34:11] Art Bell:  
+They didn't make any- Yeah, but they didn't make any statements about something rising toward Flight 800. The reason the military guys are important is a) they're trained observers.
+
+[01:34:21] Caller 19 (Marv):  
+Uh-huh.
+
+[01:34:22] Art Bell:  
+B) They ought to know the difference between a missile and whatever else. You know, they deal with missiles, so they know what a missile looks like.
+
+[01:34:30] Caller 19 (Marv):  
+Oh, sure.
+
+[01:34:30] Art Bell:  
+And I-
+
+[01:34:30] Caller 19 (Marv):  
+Uh-huh.
+
+[01:34:31] Art Bell:  
+So that impressed me.
 
 [01:34:32] Caller 19 (Marv):  
 Yeah. Well, see that these these were two other two military pilots that they did not see the missile. It's true, but they did see the white flash, and then a few seconds later saw the fireball.
 
 [01:34:41] Art Bell:  
-Correct. Well, all right. There
+Correct.
 
 [01:34:42] Caller 19 (Marv):  
-Were two explosions that occurred.
+So-
+
+[01:34:42] Art Bell:  
+Well, all right. The-
+
+[01:34:43] Caller 19 (Marv):  
+There were two explosions that occurred.
 
 [01:34:44] Art Bell:  
 Well, yes, that's right. But the first white flash was whatever caused the initial explosion-the impact of a missile, a bomb, exploding fuel tank, main tank, whatever-the second flash at a lower altitude was the apparent ignition of the main body of the jet fuel, and it would burn and produce about that color and a fireball of that sort. So I consider that to be an accurate rendering of what was seen, but not to answer the question about what did the ugly deed. And I think there's significant evidence pointing toward the possibility of some kind of missile. That's why I'm telling you-you have got to get up and take a look at that photograph. First-time caller line. You're on the air.

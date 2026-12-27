@@ -545,22 +545,43 @@ One of the problem. This is Joe. One of the problems you might run into in remot
 That's right.
 
 [00:58:36] Joseph McMoneagle:  
-So you open a bucket of worms where you have to be willing to then take on and defend whatever you said against the anthropologists, theologians, and revisionists. Exactly.
+So you open a bucket of worms where you have to be willing to then take on and defend whatever you said against the anthropologists, theologians,
 
-[00:58:50] Art Bell:  
-Ed Dames has said, and I wish to ask you all about this, that there is in the next few years a point past which he really cannot see. He sees some large event which he can't quite discern, which he describes as possibly spiritual event of some sort, a massive spiritual event. Have any of you seen or sensed this?
+[00:58:46] Art Bell:  
+And revisionists.
+
+[00:58:48] Joseph McMoneagle:  
+Exactly.
+
+[00:58:49] Art Bell:  
+Mm-hmm. Ed Dames has said, and I wish to ask you all about this, that there is in the next few years a point past which he really cannot see. He sees some large event which he can't quite discern, which he describes as possibly spiritual event of some sort, a massive spiritual event. Have any of you seen or sensed this?
 
 [00:59:17] Paul H. Smith:  
-This is Paul. Of course, being as close as we are to the turn of the millennium, just like the last time the millennium came around, there's a lot of hysteria almost, and I think they, in fact, they use the word hysteria when they talk about it historically, about cataclysms and all that sort of thing. I'm not saying it is fall prey to that, but it's certainly something to be concerned about. A lot of people are talking about end times, and you know, the Book of Revelations, you know, has all kinds of things in it that people seem to be seeing happening now. I'm not going to say those things aren't going to happen, but we have to be especially cautious when we deal, first of all, in future, because there are a lot of technical problems with remote viewing future, and second of all, dealing with very emotional laden issues such as you know end times, coming cataclysms, and things like
+This is Paul. Of course, being as close as we are to the turn of the millennium, just like the last time the millennium came around, there's a lot of hysteria almost, and I think they, in fact, they use the word hysteria when they talk about it historically, about cataclysms and all that sort of thing. I'm not saying Ed has fallen prey to that, but it's certainly something to be concerned about. A lot of people are talking about end times, and you know, the Book of Revelations, you know, has all kinds of things in it that people seem to be seeing happening now. I'm not going to say those things aren't going to happen, but we have to be especially cautious when we deal, first of all, in future, because there are a lot of technical problems with remote viewing future, and second of all, dealing with very emotional laden issues such as you know end times, coming cataclysms, and things like that.
 
-[01:00:13] Art Bell:  
-That. I'm not. I'm not sure that's an answer to the question. Is there a point past which? Oh well,
+[01:00:14] Lyn Buchanan:  
+Uh, this-
+
+[01:00:15] Art Bell:  
+I'm not- I'm not sure that's an answer to the question. Is there a point past which-
 
 [01:00:18] Paul H. Smith:  
-Okay. I'm sorry. I have not experienced that. All right. And and nobody I've talked to has had that experience that Ed is claiming. Right. Doesn't mean he's wrong, but I myself am rather dubious. Oh,
+Oh, well, okay. I'm sorry. I have not experienced that.
 
-[01:00:32] Lyn Buchanan:  
-This is Lyn. I heard that you know by the year 2000 the entire British Isles will be wiped clean of life and so forth, and that sort of surprised me because I had done a session for a series of sessions for a company, and it involved looking into the year 2005. And at that time, it was generally life as usual in the British Isles.
+[01:00:22] Art Bell:  
+All right.
+
+[01:00:22] Paul H. Smith:  
+And and nobody I've talked to has had that experience that Ed is claiming.
+
+[01:00:27] Art Bell:  
+Right.
+
+[01:00:28] Paul H. Smith:  
+Doesn't mean he's wrong, but I myself am rather dubious.
+
+[01:00:31] Lyn Buchanan:  
+Uh, this is Lyn. I heard that you know by the year 2000 the entire British Isles will be wiped clean of life and so forth, and that sort of surprised me because I had done a session for a series of sessions for a company, and it involved looking into the year 2005. And at that time, it was generally life as usual in the British Isles.
 
 [01:01:07] Art Bell:  
 All right, there are some real-world things going on, Lyn, that I would like to ask you and the other two about. Frogs, indicator species, are beginning to grow extra limbs. They're becoming deformed. They're becoming multicolored in various ways. All kinds of things: a deformed fish. We are beginning to see changes in our ecology. Do any of you that have been able to look into the future see where this ecological problem is going?
