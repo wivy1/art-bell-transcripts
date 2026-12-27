@@ -805,25 +805,64 @@ Yes, I can. Oh, yeah, no, sir, I can.
 Oh, you can't disconnect that.
 
 [00:37:12] Art Bell:  
-This war is not. No, no, no, no.
+No, no, no. This war is not-
+
+[00:37:14] Caller 8 (Robert):  
+You're afraid of the truth, Art.
+
+[00:37:15] Art Bell:  
+No, no, no, no.
 
 [00:37:15] Caller 8 (Robert):  
-You're afraid of the truth.
+Afraid of the truth.
+
+[00:37:16] Art Bell:  
+You, you, you're, you're-
 
 [00:37:17] Caller 8 (Robert):  
-You know, you want to go out of.
+I know you want to go to out of-
 
 [00:37:17] Art Bell:  
-Sir, sir, sir, sir, you are the one bending history here, brother. We had our war. We left.
+Sir.
+
+[00:37:17] Caller 8 (Robert):  
+I know you want to go to Star Wars-
+
+[00:37:18] Art Bell:  
+Sir, sir, sir, sir.
+
+[00:37:19] Caller 8 (Robert):  
+But come on.
+
+[00:37:19] Art Bell:  
+You are the one bending history here, brother.
+
+[00:37:21] Caller 8 (Robert):  
+How?
+
+[00:37:22] Art Bell:  
+We had our war. We left.
 
 [00:37:24] Caller 8 (Robert):  
 No, no.
 
 [00:37:24] Art Bell:  
-We won. We kicked them out of Kuwait. We did exactly what we said we did.
+We won.
+
+[00:37:25] Caller 8 (Robert):  
+Art. Art, just a second.
+
+[00:37:25] Art Bell:  
+We kicked them out of Kuwait.
+
+[00:37:26] Caller 8 (Robert):  
+Art. Art. Art, just listen to-
+
+[00:37:26] Art Bell:  
+We did exactly what we said we did.
 
 [00:37:28] Caller 8 (Robert):  
-You're forgetting a component, and there was a component why we left.
+Art, you've forgotten a- You're forgetting a component, and there was a component why we left.
 
 [00:37:33] Art Bell:  
 And that was?
