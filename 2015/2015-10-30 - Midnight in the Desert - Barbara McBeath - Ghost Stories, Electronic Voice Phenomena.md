@@ -1710,7 +1710,7 @@ And I experienced little things with Jesse, but he really got me one night when 
 Nobody is there. So as the footsteps go, there's nobody there.
 
 [01:44:38] Caller 8 (Daniel):  
-Yeah. So they do this, and we sort of pass it off at first. We go back to talking. So then it happens two, three more times until I kid you not, we're done. We are so we're in two college kids in the middle of a dark theater, and we say we're out of here. Screw this. I mean we're out.
+Yeah. So they do this, and we sort of pass it off at first. We go back to talking. So then it happens two, three more times until, I kid you not, we're done. We are so we're in two college kids in the middle of a dark theater, and we say we're out of here. Screw this. I mean we're out.
 
 [01:44:55] Art Bell:  
 I'd have been out the first time, maybe the second time. First time, I guess you could put it off to something, but when there are footsteps going right past you that you should be seeing something attached to them, and you don't, twice would be not nice.

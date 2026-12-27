@@ -145,7 +145,7 @@ Yeah, oh sure. Well, you know what? Yours is probably on file somewhere too. I m
 Yeah, well, Art, I guess you're in part of the club.
 
 [00:18:27] Art Bell:  
-I bet I am. I read something the other day that I thought was kind of interesting. Did you know? This is just a stupid, obscure fact that in the case of nuclear war, they had gone to believe it or not, Arthur Godfrey, who recorded an end of the world thing to be played to the American people in case you know we were about to all die.
+I bet I am. I read something the other day that I thought was kind of interesting. Did you know? This is just a stupid, obscure fact that in the case of nuclear war, they had gone to, believe it or not, Arthur Godfrey, who recorded an end of the world thing to be played to the American people in case you know we were about to all die.
 
 [00:18:55] Tess Gerritsen:  
 I did not know that.

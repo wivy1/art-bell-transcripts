@@ -1751,7 +1751,7 @@ I can. I've been listening to you for an awfully long time. I can remember when 
 KLIF in Dallas, yes.
 
 [02:38:35] Caller 21 (Jim):  
-I am so tickled to be able to get through tonight. It's believe it or not, the first time I tried because I've got something to say to Stanton Friedman that I hope. Okay?
+I am so tickled to be able to get through tonight. It's, believe it or not, the first time I tried because I've got something to say to Stanton Friedman that I hope. Okay?
 
 [02:38:45] Stanton Friedman:  
 Give it a shot.

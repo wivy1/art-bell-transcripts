@@ -605,7 +605,7 @@ Gentlemen, hold tight. We're at a break, short one, albeit but a break. I'm Art 
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:59] Art Bell:  
-Not yet, not yet. Don't call yet. We've got a lot to do on the show. Ron Morehead, who is a author, adventurer, and renowned researcher, Bigfoot researcher, is with us, as well as Scott Nelson, who is believe it or not a crypto linguist. This guy has a lot of experience with the U.S. Navy. Went to the U.S. Navy's cryptologic voice transcription school, Russian and Spanish, and on and on and on. Knows about language and says that's what we're hearing here is language, right?
+Not yet, not yet. Don't call yet. We've got a lot to do on the show. Ron Morehead, who is a author, adventurer, and renowned researcher, Bigfoot researcher, is with us, as well as Scott Nelson, who is, believe it or not, a crypto linguist. This guy has a lot of experience with the U.S. Navy. Went to the U.S. Navy's cryptologic voice transcription school, Russian and Spanish, and on and on and on. Knows about language and says that's what we're hearing here is language, right?
 
 [00:53:38] Scott Nelson:  
 Yeah, absolutely.

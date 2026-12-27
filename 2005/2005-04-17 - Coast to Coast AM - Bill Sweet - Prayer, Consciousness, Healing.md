@@ -1757,7 +1757,7 @@ And Art and the theme of going for it. I had a custom T-shirt made for a big fes
 Yeah. Okay. Bill, your turn.
 
 [02:43:07] Bill Sweet:  
-I think that I just saw the Manchurian Candidate, and I'll tell you, I think people could be have people work on them, and people do do things. Wait till you see this article that I just read in U.S. News and World Report. The things people were made to do, and they didn't even know they were doing it. This article makes the argument that we don't even choose the person we marry; it's all done through the unconscious mind, strongly having to do with the believe it or not, the sense of smell. Huh? It's unbelievable.
+I think that I just saw the Manchurian Candidate, and I'll tell you, I think people could be have people work on them, and people do do things. Wait till you see this article that I just read in U.S. News and World Report. The things people were made to do, and they didn't even know they were doing it. This article makes the argument that we don't even choose the person we marry; it's all done through the unconscious mind, strongly having to do with the, believe it or not, the sense of smell. Huh? It's unbelievable.
 
 Not only that, Art. This is really interesting. Recent research that just got into the magazine in Time, I guess. Schizophrenia, we think it has to do with all kinds of other things. They think schizophrenia has to do with smell. They almost all schizophrenics have a bad or no sense of smell, and they're not picking up social cues, and is distorting everything in their lives.
 

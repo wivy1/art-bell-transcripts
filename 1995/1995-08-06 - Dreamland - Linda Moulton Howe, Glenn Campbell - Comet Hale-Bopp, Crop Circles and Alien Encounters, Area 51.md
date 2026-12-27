@@ -995,7 +995,7 @@ Hi, this is Brendan from Scottsdale, Arizona.
 Okay, turn your radio off, Brendan. Okay. And go ahead.
 
 [01:18:03] Caller 4 (Brendan):  
-I'm believe it or not, I'm working on the S-4 UFO as we speak, and I'm kind of curious as far as I almost, I really don't want to question.
+I'm, believe it or not, I'm working on the S-4 UFO as we speak, and I'm kind of curious as far as I almost, I really don't want to question.
 
 [01:18:11] Art Bell:  
 Wait, wait a minute, wait a minute. You mean the model of it?

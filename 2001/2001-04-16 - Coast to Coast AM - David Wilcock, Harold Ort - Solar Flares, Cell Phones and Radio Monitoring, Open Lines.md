@@ -1949,7 +1949,7 @@ Yeah, we do.
 I, in my lifetime, maybe way back, we had some mega flares, but they are very infrequent. And then Sunday, this last, as in yesterday, depending on the time zone, we had another mega flare. Fortunately, not fired at Earth. However, Harold, if one of these had been directed at Earth, a likelihood eventually, it could have virtually destroyed our satellites.
 
 [01:56:48] Harold Ort:  
-Yes, satellites. You'd have even believe it or not, even high flying planes. You get a lot more radiation. They say it's not dangerous, but what are they going to say, it is? It certainly is dangerous.
+Yes, satellites. You'd have even, believe it or not, even high flying planes. You get a lot more radiation. They say it's not dangerous, but what are they going to say, it is? It certainly is dangerous.
 
 [01:56:58] Art Bell:  
 Well, if you look, actually, if you look at the, I think it's the NOAA or NASA site that rates these things. They say that during an extreme flare, of the kinds we've been having here lately, if you were on an airliner going cross-country, you would get the equivalent of 100 chest X-rays.

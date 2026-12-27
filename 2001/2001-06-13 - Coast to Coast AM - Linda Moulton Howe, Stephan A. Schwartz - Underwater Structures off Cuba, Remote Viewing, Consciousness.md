@@ -2044,7 +2044,7 @@ No, I'm not I'm not looking to write a book. I've my wife has told me that I sho
 Well, what has become of this young man? Is he still in a government program somewhere?
 
 [02:46:46] Caller 12 (Steve):  
-No, he's believe it or not, he's highly successful in the stock market.
+No, he's, believe it or not, he's highly successful in the stock market.
 
 [02:46:51] Art Bell:  
 Does he?
@@ -2158,7 +2158,7 @@ Pretty much, yeah.
 All right, so now he's made zillions in the market.
 
 [02:49:28] Caller 12 (Steve):  
-He believe it or not, he has never really profited from his, I guess you can say he's yeah from his ability. He's profited greatly in his own aspirations and what he does, but he has never utilized that outside the military.
+He, believe it or not, he has never really profited from his, I guess you can say he's yeah from his ability. He's profited greatly in his own aspirations and what he does, but he has never utilized that outside the military.
 
 [02:49:45] Art Bell:  
 Well, you're right. I find that a little difficult to believe.

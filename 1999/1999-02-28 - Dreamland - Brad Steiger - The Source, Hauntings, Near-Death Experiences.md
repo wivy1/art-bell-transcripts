@@ -705,7 +705,7 @@ Well, then, here's my puzzlement. You've had a near-death experience. Sarah had 
 But you were you served as the means that Sarah's experience, my experience, Dannion's experience, others' experiences are being shared. Once again, my friend, you're the conduit, and you don't have to have a near-death experience because you are now a part of Sarah's experience and my experience and Dannion's experience. You are a part of that. You just said it will never leave you. That was why Sarah told the story. That was why, because as I said, it now becomes a part of all of us. It becomes part of the common experience of everyone who heard her story.
 
 [01:34:17] Art Bell:  
-Well, I guess then, let me not ask about myself because I'll accept what you just said, or for that matter, my listeners. But what about the millions and millions of people out there who believe it or not don't listen to this program. Don't get exposed to this kind of material. Don't have NDEs. Never have the opportunity to see what could be or might be. Live their life, and just pass away. They have never had the same opportunity for corrective action, mid course correction, that somebody who's had an NDE has.
+Well, I guess then, let me not ask about myself because I'll accept what you just said, or for that matter, my listeners. But what about the millions and millions of people out there who, believe it or not, don't listen to this program. Don't get exposed to this kind of material. Don't have NDEs. Never have the opportunity to see what could be or might be. Live their life, and just pass away. They have never had the same opportunity for corrective action, mid course correction, that somebody who's had an NDE has.
 
 [01:34:55] Brad Steiger:  
 That's an unanswerable.

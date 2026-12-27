@@ -410,7 +410,7 @@ Well, that's right. Actually, that's quite right.
 Well, we don't have buddies on the moon. We're debating about buddies on Mars lately, by the way. Have you heard some of the things that Arthur C. Clarke has been saying?
 
 [00:27:21] Seth Shostak:  
-Well, I actually believe it or not, I had a very short conversation with Arthur C. Clarke about two weeks ago.
+Well, I actually, believe it or not, I had a very short conversation with Arthur C. Clarke about two weeks ago.
 
 [00:27:26] Art Bell:  
 Oh, you did.
