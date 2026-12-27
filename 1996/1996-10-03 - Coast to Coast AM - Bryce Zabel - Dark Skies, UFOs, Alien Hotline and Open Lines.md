@@ -1244,7 +1244,7 @@ No, that's exactly right. Some people are appalled by it, and it was slightly ap
 In a very good way, though.
 
 [01:25:23] Art Bell:  
-Yeah. Some people are appalled by the fact that you used it, had to have a monster. But personally, I like monsters, Dear Art: I'd like to know: Is there any plan to work the Alien Autopsy film into Dark Skies at some point?
+Yeah. Some people are appalled by the fact that you used it, had to have a monster. But personally, I like monsters. "Dear Art: I'd like to know: Is there any plan to work the Alien Autopsy film into Dark Skies at some point?"
 
 [01:25:37] Bryce Zabel:  
 Well, I'll tell you one thing, Art. We like to look at our series as kind of the Mobius strip of reality. It keeps turning in on itself.

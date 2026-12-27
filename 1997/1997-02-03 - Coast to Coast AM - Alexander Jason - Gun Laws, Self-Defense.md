@@ -1354,7 +1354,7 @@ Oh, I know. I know him for 20 years or something like that.
 You've known Evan Marshall for 20 years?
 
 [01:49:37] Alexander Jason:  
-Yes, I think so. Twenty, maybe longer. Everything is a hoax. His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.
+Yes, I think so. 20, maybe longer. Everything is a hoax. His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.
 
 [01:49:59] Art Bell:  
 What is the controversy here? Is it velocity versus the argument we're having right now?

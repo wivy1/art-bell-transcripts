@@ -776,7 +776,7 @@ It's a great deal on some great books, but don't wait. Order now for Christmas a
 Okay.
 
 [01:27:17] Art Bell:  
-Dear Art Bell, according to Christian doctrine, there will be seven years of tribulation divided into two halves before the return of Christ. Christ made it emphatically clear in the Bible that no one would know the day or hour of the second coming. However, he said nothing about the year or the month. Can you please ask Robert if his data shows something unusual, intriguing, occurring in the middle of the year 2003?
+"Dear Art Bell, according to Christian doctrine, there will be seven years of tribulation divided into two halves before the return of Christ. Christ made it emphatically clear in the Bible that no one would know the day or hour of the second coming. However, he said nothing about the year or the month. Can you please ask Robert if his data shows something unusual, intriguing, occurring in the middle of the year 2003?"
 
 [01:27:45] Robert Ghost Wolf:  
 The way I would have to answer that is this is 2003 that we're going into, and there are some very intriguing things that'll happen. Yes, the data does show, and it can be correlated, and we will put it up on the website eventually if we can get it all working. Yeah. Where we will show based on this information where it's coming from, and then it can be calculated by people themselves, you know.

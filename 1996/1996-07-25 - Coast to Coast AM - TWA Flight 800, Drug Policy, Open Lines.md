@@ -4062,7 +4062,7 @@ Oh, that's terrible, sir.
 Well, what can I tell you, Art? I enjoy your program. I've been a big fan of archaeology and the unknown for years and years. I will continue to listen to your show. Keep up the good work, and Godspeed on your trip.
 
 [03:00:28] Art Bell:  
-Thank you, my friend. Take care. What we try to do is ask the questions and deal with the things that I guess everybody wants to deal with. So, there you are, dear Art. I would like to hear your opinion on Prime Star versus Dish. Well, I've seen them all. I like Dish. Period. I mean, to me, it's a walk away, easy choice. Again, Crane handles those. We haven't really begun. What we're doing. Well, I don't even want to talk about it a lot. But if you want to ask Crane about Dish, ask him. West of the Rockies, you're on the air. Hi.
+Thank you, my friend. Take care. What we try to do is ask the questions and deal with the things that I guess everybody wants to deal with. So, there you are. "Dear Art. I would like to hear your opinion on Prime Star versus Dish." Well, I've seen them all. I like Dish. Period. I mean, to me, it's a walk away, easy choice. Again, Crane handles those. We haven't really begun. What we're doing. Well, I don't even want to talk about it a lot. But if you want to ask Crane about Dish, ask him. West of the Rockies, you're on the air. Hi.
 
 [03:01:13] Caller 49 (Sean):  
 Art Bell, this is Sean in Albuquerque.

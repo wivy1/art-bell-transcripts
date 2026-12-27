@@ -1354,7 +1354,7 @@ Huh. So that might be an okay idea.
 Yeah, but I don't know if I'll get the same results as with that or with a rod.
 
 [00:48:32] Art Bell:  
-All right. On this, dear Art, when Madman Marcum mentioned using seven rings of 24 electromagnets, I was reminded of Bob Lazar's description of the drive units on UFOs he allegedly studied, although I believe he said they were using 48 sectors per ring instead of 24. That's Ron in Birmingham, Alabama. Have you heard about Bob Lazar's? Do you know the guy?
+All right. On this, "Dear Art, when Madman Marcum mentioned using seven rings of 24 electromagnets, I was reminded of Bob Lazar's description of the drive units on UFOs he allegedly studied, although I believe he said they were using 48 sectors per ring instead of 24." That's Ron in Birmingham, Alabama. Have you heard about Bob Lazar's? Do you know the guy?
 
 [00:49:00] Mike Marcum:  
 I heard his name from somewhere.

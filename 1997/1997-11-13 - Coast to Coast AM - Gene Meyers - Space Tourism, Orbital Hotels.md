@@ -593,7 +593,7 @@ So it'd be a pretty spectacular sight. That if you remember the first couple of 
 Mm.
 
 [01:10:28] Gene Meyers:  
-To shell out, but they spend 8 billion a year on advertising worldwide. Eight billion.
+To shell out, but they spend 8 billion a year on advertising worldwide. 8 billion.
 
 [01:10:34] Art Bell:  
 All right. Now, in case people think that you have pie in the sky, this you have actually already gone to some cruise companies, haven't you? Carnival, Princess, Royal Caribbean, and they're showing some interest. They want to know what the public thinks of the idea.

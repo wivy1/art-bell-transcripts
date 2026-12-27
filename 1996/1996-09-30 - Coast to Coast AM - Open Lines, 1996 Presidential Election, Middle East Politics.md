@@ -1219,7 +1219,7 @@ Right. I'll see what contact information I have. Okay.
 Okay. Thank you, Art.
 
 [01:21:32] Art Bell:  
-Yes, sir. Take care. That's Steve in South Dakota. Dear Art, is it possible that Neanderthal man became what we now know of as Bigfoot? God, what a good question. Of course, that's possible. Is it possible that Neanderthal man, if it is a separate species, which is what Reuters is reporting this morning, I'll read that article again, maybe after the top of the hour. The vestiges of that could still be here and and known as Bigfoot. Of course, that's possible. Good thinking. That's Bill up at KEX Land. Very good, Bill. West of the Rockies, you're on the air. Hi.
+Yes, sir. Take care. That's Steve in South Dakota. "Dear Art, is it possible that Neanderthal man became what we now know of as Bigfoot?" God, what a good question. Of course, that's possible. Is it possible that Neanderthal man, if it is a separate species, which is what Reuters is reporting this morning, I'll read that article again, maybe after the top of the hour. The vestiges of that could still be here and and known as Bigfoot. Of course, that's possible. Good thinking. That's Bill up at KEX Land. Very good, Bill. West of the Rockies, you're on the air. Hi.
 
 [01:22:12] Caller 19:  
 So, what was what were they saying before that we were descended from Neanderthal man?

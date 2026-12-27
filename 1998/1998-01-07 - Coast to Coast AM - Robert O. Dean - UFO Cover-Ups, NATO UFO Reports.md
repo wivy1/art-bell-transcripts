@@ -1634,7 +1634,7 @@ I guess that is the sixty-four billion dollar question.
 Exactly, who makes those decisions? Who's spending all that black money?
 
 [01:30:01] Art Bell:  
-Oh, Robert, hold on. We're at the bottom of the hour, and when we get back, we've got to really dive into the phones. All right, all right, all right. Stay right there, Robert O. Dean. It's been a couple of items. All right, from Portland, Oregon. Dear Art, ask Robert to please expand on what he read in the NATO documents on UFOs called the assessment.
+Oh, Robert, hold on. We're at the bottom of the hour, and when we get back, we've got to really dive into the phones. All right, all right, all right. Stay right there, Robert O. Dean. It's been a couple of items. All right, from Portland, Oregon. "Dear Art, ask Robert to please expand on what he read in the NATO documents on UFOs called the assessment."
 
 [01:30:31] Robert O. Dean:  
 Well, how much time do we have left?

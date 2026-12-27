@@ -1719,7 +1719,7 @@ I went down there and worked my behind off and got it out of there. Now, is ther
 [01:49:25] Art Bell:  
 I think- I think that what you need to do, thank you very much, is call Bruce Williams. He gives that kind of advice. I wouldn't have the slightest idea. I'm sorry, I don't give out that kind of advice. You need to be an attorney or something or another. I don't know what it would take to get it titled. 
 
-Dear Art, I cannot imagine why anyone would want to get married. Period. I tried it. I didn't like it. But if gay people want to marry, they should have the same right of choice as any other citizen to equate gay marriages with extreme or bizarre behaviors, is a reach. That's from liberal Sue in Illinois. A lot of liberal calls been coming from Illinois this morning. Interesting. West of the Rockies, you're on the air. Hi.
+"Dear Art, I cannot imagine why anyone would want to get married. Period. I tried it. I didn't like it. But if gay people want to marry, they should have the same right of choice as any other citizen to equate gay marriages with extreme or bizarre behaviors, is a reach." That's from liberal Sue in Illinois. A lot of liberal calls been coming from Illinois this morning. Interesting. West of the Rockies, you're on the air. Hi.
 
 [01:50:11] Caller 20 (Scott):  
 Yeah. Is there a chance I could ask Art Bell a question?

@@ -422,7 +422,7 @@ Yeah, I've been trying to get through to him, but I was wondering if he had any 
 No, this is the first I've heard of this, Tony. Because usually I hear about things that occur in Vegas very quickly.
 
 [00:39:33] Caller 5 (Tony):  
-Very bizarre. There was about 14 gray circular objects that cruised over. I was sitting in the jacuzzi, and they were moving horizontally. It looked like they were about 1,700 feet up, and we're cruising at about eight hundred. I estimated, guess about 800 miles an hour.
+Very bizarre. There was about 14 gray circular objects that cruised over. I was sitting in the jacuzzi, and they were moving horizontally. It looked like they were about 1,700 feet up, and we're cruising at about 800. I estimated, guess about 800 miles an hour.
 
 [00:39:51] Art Bell:  
 All right.

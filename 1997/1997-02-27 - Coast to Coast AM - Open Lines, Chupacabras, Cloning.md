@@ -2911,7 +2911,7 @@ This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, hom
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:12] Art Bell:  
-Once again, here I am. Top of the morning, everybody. Back now to Austin, Texas, and I just got another fax from Austin. It's from Ken and Susan in Austin. Today, go home. And it says, Dear Art, fire ants, killer bees, and now chupacabras. What's next? Have you had fire ants and killer bees down there?
+Once again, here I am. Top of the morning, everybody. Back now to Austin, Texas, and I just got another fax from Austin. It's from Ken and Susan in Austin. Today, go home. And it says, "Dear Art, fire ants, killer bees, and now chupacabras. What's next?" Have you had fire ants and killer bees down there?
 
 [02:37:35] Caller 64 (JJ):  
 I have never seen any myself. Of course, I'm kind of new to the area.

@@ -1171,7 +1171,7 @@ Important man he was.
 Well, yes, you want to put it like that, but let's leave it at that, Emma. But I'll be praying for you. That's a promise.
 
 [02:14:45] Art Bell:  
-All right, Doctor, I just got the following, and maybe you can tell me the kind of person that this came from. Dear Art, your present conversation with the priest is not without dangerous complications and consequences. I don't have to tell you just how many minds are listening to you on the radio. Minds that can be in turmoil. Minds unknowledgeable of the subject and the danger. I beg you to end this conversation without delay. This is somebody who is afraid of what they're hearing.
+All right, Doctor, I just got the following, and maybe you can tell me the kind of person that this came from. "Dear Art, your present conversation with the priest is not without dangerous complications and consequences. I don't have to tell you just how many minds are listening to you on the radio. Minds that can be in turmoil. Minds unknowledgeable of the subject and the danger. I beg you to end this conversation without delay." This is somebody who is afraid of what they're hearing.
 
 [02:15:18] Malachi Martin:  
 Yes, I can imagine that it would to certain minds represent a danger. But I, it can suggest things to people, and I'm sorry if it does. There's no suggestive ness in what you're saying or what I'm saying, but the outlining of a reality in our lives, the presence of evil is surely something that we must admit and acknowledge, and not be blind. So I appreciate their fears, but I think they're ill-founded.

@@ -1944,7 +1944,7 @@ Right.
 And that, but they, but also have the right to open their hearts and minds to other people have their opinions.
 
 [02:23:13] Art Bell:  
-That's what I do here. I open it to everything. Now, here's one on your side. Dear Art, Dannion is so reassuring. His broad mind brings more common sense than some may realize. Mr. Lindsey is a warm and compassionate man, but after listening to him last night and then Mr. Brinkley tonight, for me, it's like going from a hot barren desert to a body of peaceful waters. From Robin.
+That's what I do here. I open it to everything. Now, here's one on your side. "Dear Art, Dannion is so reassuring. His broad mind brings more common sense than some may realize. Mr. Lindsey is a warm and compassionate man, but after listening to him last night and then Mr. Brinkley tonight, for me, it's like going from a hot barren desert to a body of peaceful waters." From Robin.
 
 [02:23:36] Dannion Brinkley:  
 That's wonderful.

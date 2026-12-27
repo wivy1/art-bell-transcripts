@@ -1740,7 +1740,7 @@ That's right. All right, thank you.
 All right, have a good one.
 
 [01:55:29] Art Bell:  
-Take care, dear Art. Tuesday night, I took my astronomy class outside to look through the telescope. While we were out there, among the people who stopped by to see what we were doing, was a member of the campus police force, who told me that they had just come from the other side of the campus, where they had been called to investigate some people fighting with swords. So maybe we really do need sword control, Ron in Birmingham, Alabama. We were talking about swords earlier. On guard, you know, going into a Seven Eleven with a sword. You're a—candy or your life, swab. West of the Rockies, you're on the air.
+Take care. "Dear Art. Tuesday night, I took my astronomy class outside to look through the telescope. While we were out there, among the people who stopped by to see what we were doing, was a member of the campus police force, who told me that they had just come from the other side of the campus, where they had been called to investigate some people fighting with swords. So maybe we really do need sword control." Ron in Birmingham, Alabama. We were talking about swords earlier. On guard, you know, going into a Seven Eleven with a sword. You're a—candy or your life, swab. West of the Rockies, you're on the air.
 
 [01:56:11] Art Bell:  
 Oh, never mind. Okay, first-time caller line, you're on the air.

@@ -3574,7 +3574,7 @@ It's a lot.
 Let's see, an ounce of gold is worth something short of $400 right now, right?
 
 [02:28:26] Caller 93 (Seth):  
-That's right. Times sixteen.
+That's right. Times 16.
 
 [02:28:28] Art Bell:  
 Times 6.2.

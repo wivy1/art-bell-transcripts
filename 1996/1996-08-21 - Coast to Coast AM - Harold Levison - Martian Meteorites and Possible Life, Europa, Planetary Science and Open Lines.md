@@ -1243,7 +1243,7 @@ Back now to Dr. Levison, who has been kind enough to be with us. I know it's get
 That's right.
 
 [01:51:32] Art Bell:  
-So we'll try and wrap it up in this half hour if we can. Here's a question, dear Art. Ask the doctor if he thinks chlorophyll is on Europa, like in the movie 2010. Also, what does he think of the possibility of life on the moon Titan? That's from Salt Lake.
+So we'll try and wrap it up in this half hour if we can. Here's a question, "Dear Art. Ask the doctor if he thinks chlorophyll is on Europa, like in the movie 2010. Also, what does he think of the possibility of life on the moon Titan?" That's from Salt Lake.
 
 [01:51:51] Harold Levison:  
 Titan. I'll answer the second part first.

@@ -149,7 +149,7 @@ Very much like the microwave energy comes from a microwave oven that cooks food,
 Exactly. Exactly. Only in this case, it'll be like 1 billion times more intense.
 
 [00:12:04] Art Bell:  
-Uh huh. A billion times.
+Uh huh. 1 billion times.
 
 [00:12:07] David Kagan:  
 Yes, sir. Up in space, it will be well over 1 billion times more intense than the interior of a microwave oven set on high.

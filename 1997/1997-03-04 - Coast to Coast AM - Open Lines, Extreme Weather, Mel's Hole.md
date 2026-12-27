@@ -3099,13 +3099,13 @@ Well, what time? You got to specify a time of day.
 Oh, the afternoon, two.
 
 [02:16:54] Art Bell:  
-It might get up to seventy.
+It might get up to 70.
 
 [02:16:55] Caller 45:  
 Oh, that's not too bad.
 
 [02:16:57] Art Bell:  
-That's plus seventy for you.
+That's plus 70 for you.
 
 [02:16:59] Caller 45:  
 Oh yeah, plus 70 Fahrenheit. Well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And

@@ -1608,7 +1608,7 @@ I have one more to add to that list.
 What would that be?
 
 [01:58:10] Caller 22:  
-Okay. Increased speed limit from fifty-five to eighty-five.
+Okay. Increased speed limit from 55 to 85.
 
 [01:58:14] Art Bell:  
 85 miles per hour.

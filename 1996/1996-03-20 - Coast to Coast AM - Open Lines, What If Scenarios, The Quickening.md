@@ -1204,7 +1204,7 @@ That's what you get your job for.
 [01:43:48] Art Bell:  
 Thank you, Mister. That's a good point. Hired to talk, born to talk. So now I don't think anybody's done those numbers, but now that you've said it, somebody will.
 
-Dear Art, what if Bill Clinton ever exhales? Al Gore, what if Al Gore ever gets an original thought or even a personality? What if Hillary Clinton ever tells the truth? What if we ever find an honest politician? Wow, that's from Nora down in San Diego. Thanks, Nora.
+"Dear Art, what if Bill Clinton ever exhales? Al Gore, what if Al Gore ever gets an original thought or even a personality? What if Hillary Clinton ever tells the truth? What if we ever find an honest politician?" Wow, that's from Nora down in San Diego. Thanks, Nora.
 
 [01:44:23] Art Bell:  
 East of the Rockies, you're on the air. Hi.
@@ -3399,7 +3399,7 @@ Well, they say there has been nothing brighter since the 1600s, I believe.
 Yeah.
 
 [03:12:47] Art Bell:  
-So it's not going to happen again soon. I've got to cut out on you, sir. Got one thing I've got to do very, very quickly. From liberal Sue in Illinois. Dear Art, as usual, Charlie Liberal is right on. Liberals have got to start speaking out with power, passion, and fire. I do just that in my monthly bulletin. No more Miss Nice Gal for me. Time for Rush to step aside. It's my turn now. Liberal Sue, Illinois. Yes. It's been a while since Liberal Sue managed to get through, hasn't it? West of the Rockies, you're on the air. Hello. No, you're not. First-time caller line. You're on the air. Good morning. Hello. Hello. Hi.
+So it's not going to happen again soon. I've got to cut out on you, sir. Got one thing I've got to do very, very quickly. From liberal Sue in Illinois. "Dear Art, as usual, Charlie Liberal is right on. Liberals have got to start speaking out with power, passion, and fire. I do just that in my monthly bulletin. No more Miss Nice Gal for me. Time for Rush to step aside. It's my turn now." Liberal Sue, Illinois. Yes. It's been a while since Liberal Sue managed to get through, hasn't it? West of the Rockies, you're on the air. Hello. No, you're not. First-time caller line. You're on the air. Good morning. Hello. Hello. Hi.
 
 [03:13:43] Caller 47:  
 Howdy. Is this Art Bell?

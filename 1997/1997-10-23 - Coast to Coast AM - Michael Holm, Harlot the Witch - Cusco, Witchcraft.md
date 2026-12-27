@@ -1805,7 +1805,7 @@ I buy what you're saying. That you believe that, and that that is your firm beli
 Thank you.
 
 [02:43:43] Art Bell:  
-Fax two follows it up. Dear Art, okay, I believe she knows and accepts that she is on the path to hell and eternal damnation. Who in their right mind would choose pain? Pain hurts. Pain is not comfortable, especially for eternity. That is the only part I just don't understand. From Steve in Stateline, Nevada.
+Fax two follows it up. "Dear Art, okay, I believe she knows and accepts that she is on the path to hell and eternal damnation. Who in their right mind would choose pain? Pain hurts. Pain is not comfortable, especially for eternity. That is the only part I just don't understand." From Steve in Stateline, Nevada.
 
 [02:44:11] Harlot the Witch:  
 Steve, you're close to me. I love pain. I inflict pain on my own body, and it motivates me well. I have many scars on my arm. Each scar represents an act carried out against my victim, Mr. Bell. I would rather be tormented. I would rather burn and feel that the favorite that that heat, to have my body have done horrible things done to it in the kingdom of hell, than to step one foot, or even give God a blink to enter His kingdom. I hope that when I go before Him, that when those books are opened, my greatest dream come true is when they open that lamb's book of life that they call it. I am not found there. I wish not to be, and I will not be. And you brought up a question yourself, Art, that I am very glad you were going to ask me why. Correct? Why I would choose to live this way?

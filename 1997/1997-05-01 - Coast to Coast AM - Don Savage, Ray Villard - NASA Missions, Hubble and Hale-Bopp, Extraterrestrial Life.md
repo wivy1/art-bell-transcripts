@@ -416,7 +416,7 @@ Right.
 And we at that moment we took pictures, and we could resolve. Well, each pixel was 13 miles across.
 
 [00:56:15] Art Bell:  
-Thirteen?
+13?
 
 [00:56:16] Ray Villard:  
 Yeah.
