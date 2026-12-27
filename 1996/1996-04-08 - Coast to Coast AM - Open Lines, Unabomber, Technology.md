@@ -716,7 +716,7 @@ Let me turn down the dish here, just a second.
 The dish.
 
 [01:12:08] Caller 11 (Murph):  
-Listening to you on satellite at F one channel five.
+Listening to you on satellite at F1 channel 5.
 
 [01:12:12] Art Bell:  
 That's where we are.

@@ -2904,7 +2904,7 @@ Yeah. Good. I did.
 Good. There you were.
 
 [02:20:16] Art Bell:  
-We're on F one transponder five, 5.8 wideband audio. Yeah. And then WWTN in Nashville also has us up on C five, but I forget where.
+We're on F1 transponder 5, 5.8 wideband audio. Yeah. And then WWTN in Nashville also has us up on C5, but I forget where.
 
 [02:20:27] Caller 39 (Kay):  
 Mm-hmm.

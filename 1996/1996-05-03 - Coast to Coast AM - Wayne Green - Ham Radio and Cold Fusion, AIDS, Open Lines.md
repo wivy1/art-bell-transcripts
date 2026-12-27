@@ -4315,13 +4315,13 @@ Yes.
 Okay. What bird? What transponder?
 
 [03:04:50] Art Bell:  
-All right, satellite F one or C one. F one
+All right, satellite F1 or C1. F1
 
 [03:04:54] Caller 33 (Mike):  
-Or C one.
+Or C1.
 
 [03:04:55] Art Bell:  
-Yeah, whatever you want to call it, they call it. And transponder number five, 5.8 wideband audio, and that's in the clear. Okay. All right.
+Yeah, whatever you want to call it, they call it. And transponder number 5, 5.8 wideband audio, and that's in the clear. Okay. All right.
 
 [03:05:06] Caller 33 (Mike):  
 Thank you very much, Art.

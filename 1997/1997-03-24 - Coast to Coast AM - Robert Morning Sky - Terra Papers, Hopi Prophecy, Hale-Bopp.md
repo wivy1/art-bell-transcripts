@@ -1891,7 +1891,7 @@ Well then, the question is meaningless.
 Well, I could get one now.
 
 [02:48:52] Art Bell:  
-Okay, we're on satellite F one, transponder five.
+Okay, we're on satellite F1, transponder 5.
 
 [02:48:58] Caller 23:  
 Yeah.
