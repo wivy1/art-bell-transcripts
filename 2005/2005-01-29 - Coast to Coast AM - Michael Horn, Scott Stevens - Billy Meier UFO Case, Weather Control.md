@@ -1151,7 +1151,7 @@ That's on the left-hand side. It's the one, two, three, fourth link down. Satell
 Oh, okay, got it. Satellite under phenomena. Okay. Satellite imagery, and I am there.
 
 [01:33:23] Scott Stevens:  
-And we load many different examples. I think I've got about twelve of them on this page, and I'm looking at the eighth and ninth ones down.
+And we load many different examples. I think I've got about 12 of them on this page, and I'm looking at the eighth and ninth ones down.
 
 [01:33:31] Art Bell:  
 One, two, three, four, five, six, seven, eight.

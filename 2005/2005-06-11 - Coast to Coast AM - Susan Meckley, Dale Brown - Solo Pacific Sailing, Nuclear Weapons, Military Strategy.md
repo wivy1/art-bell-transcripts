@@ -706,7 +706,7 @@ I'm not sure if it's that automatic. I have to sell every book, and I go out the
 All right. Well, we have so much we can talk about. You indeed used to be in B-52s, and I was Air Force, but I was a medic, and I was in a hospital, and so I didn't experience what you have a B-52s, F-111s. But with regard to the B-52, it's a legendary aircraft. We still they fly now, right?
 
 [00:41:18] Dale Brown:  
-Yeah, they sure do. We have about sixty of them in the active inventory. They're all B-52Hs, but the youngest one was built in was it rolled off the assembly line in 1963.
+Yeah, they sure do. We have about 60 of them in the active inventory. They're all B-52Hs, but the youngest one was built in was it rolled off the assembly line in 1963.
 
 [00:41:33] Art Bell:  
 Wow,

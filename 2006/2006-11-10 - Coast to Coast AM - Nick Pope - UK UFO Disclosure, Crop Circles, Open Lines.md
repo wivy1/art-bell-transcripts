@@ -882,7 +882,7 @@ Who is that? Who wants us dead?
 The leadership of Al Qaeda has said it again and again.
 
 [01:53:19] Caller 7:  
-And how many are that compared to the number of Iraqis that we have killed? I mean, there may be. Let's say that there is a thousand of those terrorists who say that they want Americans dead. Why do you think they want us dead? And it doesn't mean they want our buildings or anything.
+And how many are that compared to the number of Iraqis that we have killed? I mean, there may be. Let's say that there is 1,000 of those terrorists who say that they want Americans dead. Why do you think they want us dead? And it doesn't mean they want our buildings or anything.
 
 [01:53:37] Art Bell:  
 They've told us. What I'm trying to point out to you is, sir, they have told us. They have not said it's because of American policy in the Middle East. They have not said it's because of America's support of Israel. They have not said any of that. They've said, "Convert or die."

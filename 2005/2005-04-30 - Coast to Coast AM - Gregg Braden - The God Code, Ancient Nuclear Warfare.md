@@ -530,7 +530,7 @@ Oh, this is all new stuff now.
 Yeah.
 
 [00:41:52] Art Bell:  
-No, we were running at pathetically small speeds. I'm talking about a time when Commodore was king. I'm talking about a time when a one gigabyte hard drive was unheard of. But I had eleven of them. A whole gigabyte! My God! I think it was a couple thousand bucks per drive. Oh my! How times have changed, eh? East of the Rockies, you're on the air. Hello.
+No, we were running at pathetically small speeds. I'm talking about a time when Commodore was king. I'm talking about a time when a one gigabyte hard drive was unheard of. But I had 11 of them. A whole gigabyte! My God! I think it was a couple thousand bucks per drive. Oh my! How times have changed, eh? East of the Rockies, you're on the air. Hello.
 
 [00:42:20] Caller 11 (Jeff):  
 Hi, Art. This is Jeff from Birmingham.

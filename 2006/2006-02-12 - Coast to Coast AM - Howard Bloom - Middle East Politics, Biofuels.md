@@ -2119,7 +2119,7 @@ Well, the energy from Niagara Falls has been traveling thousands of miles for a 
 I shouldn't have said certainly. You could. I don't know how many it would take, but with the current distribution system in mind, it could certainly be done. So, you think that's valid comment?
 
 [02:12:23] Howard Bloom:  
-I think it's a valid comment. We need to check it out. It might take five of them. It might take fifteen of them. But it's a step in the right direction.
+I think it's a valid comment. We need to check it out. It might take five of them. It might take 15 of them. But it's a step in the right direction.
 
 [02:12:31] Art Bell:  
 Big one, too.

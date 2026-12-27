@@ -1145,7 +1145,7 @@ That's right. That's correct.
 So,
 
 [01:46:05] Whitley Strieber:  
-And yes, it would be expensive, but what do we - we have to make some choices here. We are going to see. We are in the middle of a climate change situation. Sudden climate change is occurring. It's taking place right now. Methane is outgassing in massive quantities in Siberia because the tundra in Siberia is melting much faster because it goes farther south than the tundra in Alaska. The permafrost is melting. We see that the great columns of cold water that used to drop down south of Greenland that were driving the Gulf Stream. There were twelve of them. Now there are only three, and they're not moving very strongly. We see the Greenland glaciers are turning into torrents of water. We see less ice cover in the North Polar region than at any time in history.
+And yes, it would be expensive, but what do we - we have to make some choices here. We are going to see. We are in the middle of a climate change situation. Sudden climate change is occurring. It's taking place right now. Methane is outgassing in massive quantities in Siberia because the tundra in Siberia is melting much faster because it goes farther south than the tundra in Alaska. The permafrost is melting. We see that the great columns of cold water that used to drop down south of Greenland that were driving the Gulf Stream. There were 12 of them. Now there are only three, and they're not moving very strongly. We see the Greenland glaciers are turning into torrents of water. We see less ice cover in the North Polar region than at any time in history.
 
 [01:47:07] Whitley Strieber:  
 Right now.

@@ -155,7 +155,7 @@ Sir, you're going to have to raise your voice a little bit,
 Mark Lane. Mark Lane, who was one of the major researchers into evidence of CIA involvement in the Kennedy assassination, wondered why he had been bashed by the media, and he finally, after a lot of suits, got his Freedom Information Act file from the CIA. And it turns out that the director of plans of the CIA had been ordering all of its agents and all of its assets throughout the media to discredit him, and he even gave them the types of talking points they should use. And among them were that he was a conspiracy nut, he was just in it for the money, that any newspaper would be glad to have this because it would be such a Jimmy Olsen type of scoop. They would never cover this up. Exactly the kinds of cliches I heard from your guest last night from Popular Mechanics, and I also
 
 [00:16:33] Art Bell:  
-No, no, wait a minute. The guest last night, sir, only commented on scientifically investigated items, sixteen of them, in fact.
+No, no, wait a minute. The guest last night, sir, only commented on scientifically investigated items, 16 of them, in fact.
 
 [00:16:42] Caller 5:  
 Well, that's not true, Bart. Because

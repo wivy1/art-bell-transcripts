@@ -621,7 +621,7 @@ Well, I just finished while I'm reading the Al Qaeda Connection. Have you ever h
 I've heard of it. I have not yet read it.
 
 [01:16:58] Caller 14 (Ken):  
-Well, I'd advise everybody to read it. If it's as true as this guy says it is, then I'd advise them to read it. It'll change their minds about dealing with terror, and it'll give them some resolve anyway. It claims they have nuclear weapons. They have labs set up to service them. That they're planning simultaneous takeouts of U.S. cities, twelve of them. You know, with these.
+Well, I'd advise everybody to read it. If it's as true as this guy says it is, then I'd advise them to read it. It'll change their minds about dealing with terror, and it'll give them some resolve anyway. It claims they have nuclear weapons. They have labs set up to service them. That they're planning simultaneous takeouts of U.S. cities, 12 of them. You know, with these.
 
 [01:17:27] Art Bell:  
 Well, Ken, if they don't have them yet, even if that's not yet absolutely true, we all know they're going to have them. They're going to lay their hands on either nuclear devices or some sort of biological weapon that would be a weapon of mass destruction. And does anybody out there, including you, doubt for one second that if they had them, they'd use them?

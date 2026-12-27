@@ -767,7 +767,7 @@ You can't if you're if you're if you're in an in in an ocean current, flowing in
 Speaking of interesting times, Whitley, is there any relationship between the weather changes, perhaps what's going on with the sun, and the geologic shakeups we're going through? I mean, we just had an earthquake in Taiwan. It took out every single fiber cable, and most of Asia suddenly went dark, information-wise and telephone-wise. I mean, it just cut everything off. Is there any relationship to the geologic activity?
 
 [01:37:28] Whitley Strieber:  
-Well, there could be. A couple of years ago, I believe it was two years ago, Japan was hit by a real daisy chain of typhoons, just one after another, nineteen or twenty of them in a row.
+Well, there could be. A couple of years ago, I believe it was two years ago, Japan was hit by a real daisy chain of typhoons, just one after another, 19 or 20 of them in a row.
 
 [01:37:41] Art Bell:  
 Right,

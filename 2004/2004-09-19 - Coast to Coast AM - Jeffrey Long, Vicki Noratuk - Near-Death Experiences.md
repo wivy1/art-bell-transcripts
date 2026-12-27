@@ -101,7 +101,7 @@ Oh, well, there may be more signs than that. Did you hear about all the earthqua
 No, not recently. I haven't.
 
 [00:18:32] Art Bell:  
-Well, try the last 48 hours and about three hundred and fifty of them. I'd say something big might be about to happen or not.
+Well, try the last 48 hours and about 350 of them. I'd say something big might be about to happen or not.
 
 [00:18:40] Caller 2 (Dan):  
 I would agree. I would agree. If you don't mind, one more.

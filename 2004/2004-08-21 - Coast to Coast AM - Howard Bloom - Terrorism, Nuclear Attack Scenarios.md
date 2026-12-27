@@ -185,7 +185,7 @@ And good evening, everybody, and very glad to get through. And here's an idea fo
 Well, what are they? If they're here, what are they doing?
 
 [00:33:28] Caller 3 (Mary):  
-Well, short background. Yesterday, okay, I'm 59 years old. Okay, yesterday I started having what can be called TIA, which is what transient or something or other ischemic attack. In other words, it's sort of like a mini stroke, but not really kind of thing, you know. Anyway, up to about fifteen of them yesterday, and really going through it again today. And I had to go do a jewelry deal with a friend of mine, so I went out there. And on the bus, I'm having like four of them before I get there.
+Well, short background. Yesterday, okay, I'm 59 years old. Okay, yesterday I started having what can be called TIA, which is what transient or something or other ischemic attack. In other words, it's sort of like a mini stroke, but not really kind of thing, you know. Anyway, up to about 15 of them yesterday, and really going through it again today. And I had to go do a jewelry deal with a friend of mine, so I went out there. And on the bus, I'm having like four of them before I get there.
 
 [00:34:03] Art Bell:  
 Where do the angels come in?
