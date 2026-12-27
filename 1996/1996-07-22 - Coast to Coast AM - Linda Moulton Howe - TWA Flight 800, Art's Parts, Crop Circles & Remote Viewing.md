@@ -227,40 +227,67 @@ Yeah.
 And maybe these are things young people can think about.
 
 [00:25:50] Art Bell:  
-It won't help them, but it'll be fun for them.
+It won't help them, but it'll be fun for them to listen.
 
 [00:25:51] Caller 3:  
 Well, it'll help them if they take it to heart. I wish I wish I knew that when you make a mistake, it's not the end of your life.
 
 [00:25:58] Art Bell:  
-That
+Mm-hmm.
 
 [00:25:59] Caller 3:  
-You whether you make one mistake or 20, just keep going.
+That you- whether you make one mistake or 20, just keep going.
 
 [00:26:03] Art Bell:  
 Right.
 
 [00:26:03] Caller 3:  
-Don't give up. No, you're right. And keep learning. Learn learn to love to learn and find what you're interested in and keep learning about it. But the thing I thing I wanted to talk to you about is
+Don't give up.
+
+[00:26:04] Art Bell:  
+No, you're right.
+
+[00:26:04] Caller 3:  
+And keep learning. Learn learn to love to learn and find what you're interested in and keep learning about it. But the thing I thing I wanted to talk to you about is
 
 [00:26:15] Art Bell:  
-While all of that is very sage advice, it is as my mom used to say, in one ear and out the other.
+While all of that is very sage advice.
+
+[00:26:19] Caller 3:  
+It is.
+
+[00:26:19] Art Bell:  
+As my mom used to say, in one ear and out the other.
 
 [00:26:22] Caller 3:  
-It's universal. Well, you know, if it hits the right person at the right time, maybe they'll benefit from it. It's universally applicable. Yes. There's a little science note I had for you. I heard you say something a few weeks ago that caught my ear. You said something about there was a scientific study that shows that DNA only degrades and it never gets better.
+It's universal. Well, you know,
+
+[00:26:24] Art Bell:  
+Guaranteed.
+
+[00:26:25] Caller 3:  
+If it hits the right person at the right time, maybe they'll benefit from it. And it's universally applicable.
+
+[00:26:33] Art Bell:  
+Yes.
+
+[00:26:33] Caller 3:  
+There's a little science note I had for you. I heard you say something a few weeks ago that caught my ear. You said something about there was a scientific study that shows that DNA only degrades and it never gets better.
 
 [00:26:51] Art Bell:  
 That's right.
 
 [00:26:52] Caller 3:  
-Okay, that's not true. Okay. What? All
+Okay, that's not true. It's pretty well kno-
 
-[00:26:56] Unknown Speaker 1:  
-Right.
+[00:26:55] Art Bell:  
+Okay, what- what-
 
-[00:26:57] Art Bell:  
-Sir, wait a minute.
+[00:26:56] Caller 3:  
+Now, if you- if you-
+
+[00:26:56] Art Bell:  
+All right, sir, sir, wait a minute.
 
 [00:26:58] Caller 3:  
 Yeah.
@@ -275,7 +302,13 @@ My source is the current knowledge about genetics. What what I'm not you you wou
 Give me one example.
 
 [00:27:35] Caller 3:  
-Sometimes in DNA replication in meiosis and mitosis, if there's incorrect replication, in other words, if one of the strands is misspelled, a it'll be clipped out. I know. That strand will be clipped out, and a
+Sometimes in DNA replication in meiosis and mitosis, if there's incorrect replication, in other words, if one of the strands is misspelled, a it'll be clipped out.
+
+[00:27:51] Art Bell:  
+I know.
+
+[00:27:52] Caller 3:  
+That strand will be clipped out, and a correctly spelled-
 
 [00:27:54] Art Bell:  
 I know. I know of no such example, and people with genetic birth defects don't cure; they remain.
@@ -579,7 +612,7 @@ That's right. That's right. So oh, that's a good comparison. Very good, sir. I a
 [00:39:20] Art Bell:  
 Dangerous, but it's still nice out here.
 
-[00:39:51] Unknown Speaker 2:  
+[00:39:51] Unknown Speaker 1:  
 This is CBC.
 
 [00:40:17] Ross Mitchell (recording):  
@@ -600,7 +633,7 @@ All right.
 [00:42:51] Linda Moulton Howe (recording):  
 The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about 80% of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about 10% each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
 
-[00:43:28] Unknown Speaker 3 (recording):  
+[00:43:28] Art Bell (recording):  
 Mm-hmm.
 
 [00:43:29] Linda Moulton Howe (recording):  
@@ -835,13 +868,10 @@ Could you play that when I hang up?
 Well, I just played it last hour.
 
 [00:58:27] Caller 9 (Jason):  
-Okay,
-
-[00:58:28] Art Bell:  
-We'll play it soon enough.
+Okay. Well, play it soon enough.
 
 [00:58:29] Art Bell:  
-Well, the other hand, I can be talked into almost anything, Jason.
+Well, on the other hand, I can be talked into almost anything, Jason.
 
 [00:58:34] Caller 9 (Jason):  
 Bye.
@@ -853,7 +883,7 @@ Thanks.
 Thanks. Bye.
 
 [00:58:35] Art Bell:  
-See you later. That's Jason in Hollywood. I just I fell in love with that song. I don't know why. If you get a chance to see ninety ninety nine, twelve monkeys, by all means see it. It's a movie you have to watch more than once. Or should I guess watch more than once? It is true. I love that. Sure, Jason. Why not? I'm easy. Here you go. One more time. I'm Art Bell.
+See you later. That's Jason in Hollywood. I just I fell in love with that song. I don't know why. If you get a chance to see ninety- ninety-nine, 12 Monkeys, by all means see it. It's a movie you have to watch more than once. Or should I guess watch more than once? It is true. I love that. Sure, Jason. Why not? I'm easy. Here you go. One more time. I'm Art Bell.
 
 [00:59:59] Art Bell:  
 Remember, none of us are gonna get out of this alive. Isn't that the way it's put? We'll be right back.
@@ -1661,10 +1691,10 @@ What?
 Oh, I know. I forgot what I was going to say. That's just great.
 
 [01:32:33] Art Bell:  
-Okay. Well, see, you're not a psychic vampire then. A psychic vampire would have a better memory. A psychic vampire would not have blanked out at that moment. East of the Rockies, you're on the air. Good
+Okay. Well, see, you're not a psychic vampire then. A psychic vampire would have a better memory. A psychic vampire would not have blanked out at that moment. East of the Rockies, you're on the air.
 
 [01:32:44] Caller 22 (Jim):  
-Morning, Art.
+Good morning, Art.
 
 [01:32:45] Art Bell:  
 Good morning to you. Where are you?
@@ -3720,31 +3750,76 @@ Hey, how you doing?
 I'm okay.
 
 [02:51:03] Caller 48:  
-Okay. Let's get right to it.
+Okay. Let's get right to it. Okay. I called you about six weeks ago,
 
-[02:51:06] Art Bell:  
-Okay.
+[02:51:11] Art Bell:  
+Uh-huh.
 
-[02:51:06] Caller 48:  
-I called you about six weeks ago, and I was trying to tell you about this thing they had on Discovery Channel, where they were showing their promos, and they showed the landing of the moon, and I could see the two domes. The very next day, they pulled that commercial off. Okay. Well, they must have heard you. They heard us. Okay. On the twelve monkeys. Yes. Okay. At the very end.
+[02:51:12] Caller 48:  
+And I was trying to tell you about this thing they had on Discovery Channel, where they were showing their promos, and they showed the landing of the moon, and I could see the two domes. The very next day, they pulled that commercial off. Okay.
+
+[02:51:27] Art Bell:  
+Well, they must have heard you.
+
+[02:51:28] Caller 48:  
+They heard us.
+
+[02:51:29] Art Bell:  
+Yeah.
+
+[02:51:30] Caller 48:  
+Okay. On the 12 Monkeys?
+
+[02:51:32] Art Bell:  
+Yes.
+
+[02:51:33] Caller 48:  
+Okay. At the very end scene-
 
 [02:51:35] Art Bell:  
-Now, don't you dare! I'm not going to give it away.
+I- now, don't you dare tell-
+
+[02:51:36] Caller 48:  
+I'm not going to give it away.
 
 [02:51:37] Art Bell:  
-I know. I I know at the end scene, but you see that there are people who imagine that means that they would change it that it never happened, and that's wrong. That's wrong because if you go in earlier into the movie, the whole idea was to be able to go back and get something that would prevent a mutation. It wasn't going to prevent the occurrence of the death of those people. Right. It was going to that they were going to be able to fix it so that in the latter years they could come back up to the surface of the earth.
+I know. I I know at the end scene, but you see that there are people who imagine that means that they would change it that it never happened, and that's wrong. That's wrong because if you go in earlier into the movie, the whole idea was to be able to go back and get something that would prevent a mutation. It wasn't going to prevent the occurrence of the death of those people.
+
+[02:52:03] Caller 48:  
+Right.
+
+[02:52:04] Art Bell:  
+It was going to- that they were going to be able to fix it so that in the latter years they could come back up to the surface of the earth.
 
 [02:52:11] Caller 48:  
-Right, but that's why this that song by Satchmo. Oh, I know. Is perfect for what that lady says. I know. It it just fits in so perfect because
+Right, but that's why this- that song by Satchmo
+
+[02:52:16] Art Bell:  
+Oh, I know.
+
+[02:52:17] Caller 48:  
+Is perfect for what
+
+[02:52:19] Art Bell:  
+I know.
+
+[02:52:19] Caller 48:  
+That lady says.
+
+[02:52:20] Art Bell:  
+I know.
+
+[02:52:21] Caller 48:  
+It's- it just fits in so perfect because-
 
 [02:52:22] Art Bell:  
 I know.
 
 [02:52:23] Caller 48:  
-Okay. Okay. The one thing, if I could have my knowledge and and what I know twenty years
+Okay. Yeah. Okay. The one thing, if I could have my knowledge and and what I know twenty years ago,
 
 [02:52:30] Art Bell:  
-Ago, twenty years, yes,
+Twenty years, yes.
 
 [02:52:31] Caller 48:  
 Definitely stay away from drugs, and totally give my life to Christ.
@@ -3756,9 +3831,13 @@ Well, there you are.
 There you go.
 
 [02:52:39] Art Bell:  
-Thank you for the call, sir. God bless America.
+Thank you for the call, sir.
 
-Take care, indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. And if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
+[02:52:40] Caller 48:  
+God bless America.
+
+[02:52:41] Art Bell:  
+Take care. Indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. And if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
 
 [02:54:35] Art Bell:  
 Ah, this is too much. Wait till you hear this.
@@ -4247,10 +4326,16 @@ Medford.
 Yes, Vince.
 
 [03:13:12] Caller 58 (Vince):  
-Is our bell?
+Is Art Bell?
 
 [03:13:13] Art Bell:  
-Okay, yeah. Nobody else here, Vince.
+Uh...
+
+[03:13:14] Caller 58 (Vince):  
+Okay, yeah, yeah.
+
+[03:13:14] Art Bell:  
+Nobody else here, Vince.
 
 [03:13:15] Caller 58 (Vince):  
 I just, on the subject of Charles Manson.
