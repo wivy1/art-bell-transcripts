@@ -1262,16 +1262,22 @@ Yeah, and, Art, if I could, in the original web bot work, we did get some direct
 In Las Vegas.
 
 [01:15:20] George Ure:  
-In Las Vegas, so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened? Yeah, and we're both sitting back going, "Wow, cool."
+In Las Vegas, so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened?"
+
+[01:15:45] Art Bell:  
+Yeah.
+
+[01:15:46] George Ure:  
+And we're both sitting back going, "Wow, cool."
 
 [01:15:49] Clif High:  
-Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.
+Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well devastated.
 
 [01:16:01] Art Bell:  
-I'm so sorry, but how? And
+I'm so sorry, but how?
 
 [01:16:06] Clif High:  
-I wish I'd known, you know. But of course, would anybody have done anything if someone wild-eyed showed up and said, "Hey, look at this."
+And I wish I'd known, you know. But of course, would anybody have done anything if someone wild-eyed showed up and said, "Hey, look at this."
 
 [01:16:12] Art Bell:  
 Okay, how much information did you have about the incident itself?

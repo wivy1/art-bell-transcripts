@@ -599,7 +599,13 @@ Well, what he did was follow my recommendation, and he went back in Malin's own 
 Yes,
 
 [00:45:50] Richard C. Hoagland:  
-And he found an image on orbit thirty eight zero zero three dot jpg, right? Which had the same streaks, and he then spent. He must have spent like a day matching meticulously the geometry of the scan of this earlier picture with the geometry of the scan of the Cydonia shot.
+And he found an image on orbit 30, 8003.jpg.
+
+[00:45:58] Art Bell:  
+Right.
+
+[00:45:59] Richard C. Hoagland:  
+Which had the same streaks, and he then spent. He must have spent like a day matching meticulously the geometry of the scan of this earlier picture with the geometry of the scan of the Cydonia shot.
 
 [00:46:14] Art Bell:  
 Right.

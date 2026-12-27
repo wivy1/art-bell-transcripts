@@ -2690,7 +2690,43 @@ I just know that the activity increases a lot, and you know, so do the shadow pe
 Okay,
 
 [01:54:59] Dallas Thompson:  
-Okay. Actually, I work with a friend of mine. We do construction on the side. He was doing a project, working on a fence in his backyard. A fellow by the name of Brett. They came to me as I arrived. Said we scoured the area. There are no insects, no wasp or bees in the area. We need to build the fence. I said, "Are you guys sure? Positive? We searched the area three, four times. We've killed dozens of them. The area is clear. So, as the guy is telling me that, I look out the periphery of my corner of my eye, I see a wasp nest which is about the size of a softball above his head. And I say, "Are you sure about this? Have you looked above your head and saw the wasps that are up there?" You know, he looked at me dumbfounded. There's no wasp up there. I've you know cleared the area. And I said, "Well, why don't you look?" Sure enough, there's a wasp nest up there.
+Okay. Actually, I work with a friend of mine. We do construction on the side. He was doing a project, working on a fence in his backyard.
+
+[01:55:07] Art Bell:  
+Mm-hmm.
+
+[01:55:07] Dallas Thompson:  
+A fellow by the name of Brett.
+
+[01:55:09] Art Bell:  
+Mm-hmm.
+
+[01:55:11] Dallas Thompson:  
+They came to me as I arrived. Said, "We scoured the area. There are no insects, no wasp or bees in the area. We need to build the fence." I said, "Are you guys sure?" "Positive. We searched the area three, four times."
+
+[01:55:24] Art Bell:  
+Mm-hmm.
+
+[01:55:24] Dallas Thompson:  
+"We've killed dozens of them."
+
+[01:55:26] Art Bell:  
+Mm-hmm.
+
+[01:55:26] Dallas Thompson:  
+"The area is clear." So, as the guy is telling me that, I look out the periphery of my corner of my eye, I see a wasp nest which is about the size of a softball above his head.
+
+[01:55:38] Art Bell:  
+Mm-hmm.
+
+[01:55:38] Dallas Thompson:  
+And I say, "Are you sure about this? Have you looked above your head and saw the wasps that are up there?" You know, he looked at me dumbfounded. "There's no wasp up there. I've you know cleared the area." And I said, "Well, why don't you look?"
+
+[01:55:49] Art Bell:  
+Mm-hmm.
+
+[01:55:50] Dallas Thompson:  
+Sure enough, there's a wasp nest up there.
 
 [01:55:52] Art Bell:  
 Yeah.

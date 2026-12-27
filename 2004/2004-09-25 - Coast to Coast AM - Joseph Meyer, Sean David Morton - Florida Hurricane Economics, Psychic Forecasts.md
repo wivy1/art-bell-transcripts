@@ -1540,7 +1540,13 @@ I remember something about that.
 At this particular site specifically. They found DNA, blood, tissue samples of Osama bin Laden.
 
 [02:06:19] Art Bell:  
-But if they did, why wouldn't they announce that? Tell the world they've.
+But if they did, why wouldn't they announce that?
+
+[02:06:21] Sean David Morton:  
+Yeah.
+
+[02:06:21] Art Bell:  
+Tell the world they've killed-
 
 [02:06:22] Sean David Morton:  
 Once again, I asked. I asked an intelligence operative, a very, very high guy in the NSA, you know, who's a pal of Clinton's, who was a close associate of George Tenet.
@@ -1549,10 +1555,16 @@ Once again, I asked. I asked an intelligence operative, a very, very high guy in
 Yes.
 
 [02:06:30] Sean David Morton:  
-And you know, he gave me because he heard me on the radio talk about this and said, "Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly. And I'll just give you the rest of what he said. We had him cornered in a safe house outside of Khost, we sent a Delta Force strike team in. He managed to escape via a series of tunnels underneath the house itself. They blew the house up, which then killed this strike team, which was one of the reasons this led to the decision to actually blow up the house that Osama bin Laden's son, I think, was Uday, was actually in. Was it Uday or? I remember getting them confused.
+And you know, he gave me because he heard me on the radio talk about this and said, "Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly." And I'll just give you the rest of what he said. "We had him cornered in a safe house outside of Khost, we sent a Delta Force strike team in. He managed to escape via a series of tunnels underneath the house itself. They blew the house up, which then killed this strike team," which was one of the reasons this led to the decision to actually blow up the house that Osama bin Laden's son, I think, was Uday, was actually in. Is it Uday or Qusay?
+
+[02:07:05] Art Bell:  
+I remember when-
+
+[02:07:06] Sean David Morton:  
+I get them confused.
 
 [02:07:06] Art Bell:  
-Yes,
+Yes.
 
 [02:07:07] Sean David Morton:  
 Because George Tenet wanted them alive, and Donald Rumsfeld said the presidential directive is dead or alive, and we don't want them escaping the same way that bin Laden did. And their intelligence then told them that from the wounds that were inflicted on the 5th of February, that bin Laden had then died in late April, early part of May.
