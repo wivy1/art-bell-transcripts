@@ -2918,7 +2918,7 @@ The point was that they could have them in operation within six weeks. No, you'r
 And you mean 60,000?
 
 [02:26:58] Caller 18 (D):  
-60,000 horsepower. That turns into about 45 megawatts each. That's serious amount of power. And from what I understand, the shortage of power they've got is only one and a half to five megawatts.
+60,000 horsepower. That turns into about 45 megawatts each. That's serious amount of power. And from what I understand, the shortage of power they've got is only 1.5 to 5 megawatts.
 
 [02:27:11] Art Bell:  
 Well, it depends on. There have been different shortages on different days.

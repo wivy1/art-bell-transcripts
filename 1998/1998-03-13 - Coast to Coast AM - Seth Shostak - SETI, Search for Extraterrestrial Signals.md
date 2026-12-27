@@ -1325,7 +1325,7 @@ Other than some deep space probes and so on. Now, if you're looking, you'd be lo
 You're talking about UHF frequencies.
 
 [01:36:03] Caller 2:  
-Yeah, more in the UHF, at least below a thousand meg.
+Yeah, more in the UHF, at least below 1,000 meg.
 
 [01:36:06] Art Bell:  
 All right, Seth.

@@ -887,7 +887,7 @@ Would be so perfect.
 It would be a complete change of the current way of looking at how these engines run. But let me walk a little bit further, if I may. I mean, right now we're looking at hybrid cars, and hybrid cars are kind of a combination between traditional combustion engines and using batteries. And when the car slows down or brakes, you actually capture that energy and then refeed that back into the batteries and so on, which is, I think, a very good idea. I think this is a very good intermediate step. So let's talk about batteries for a moment. The battery technology world is also going to be changed by nanotechnology because, once again, you can have a much higher charge density, and a much longer lifetime, if you will, for the materials. Now this is still a few years away.
 
 [01:12:17] Art Bell:  
-But but again, I want to stop you. Let's say we had a nano battery, a one and a half volt flashlight size nano battery.
+But but again, I want to stop you. Let's say we had a nano battery, a 1.5 volt flashlight size nano battery.
 
 [01:12:26] Charles Ostman:  
 It may not be a flashlight size, but you know something a lot smaller than your garden variety batteries are now.

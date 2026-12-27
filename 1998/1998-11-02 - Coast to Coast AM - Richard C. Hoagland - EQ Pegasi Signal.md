@@ -107,7 +107,7 @@ A number, in itself, kind of intriguing. So I made the projection that if this w
 Right.
 
 [00:10:47] Richard C. Hoagland:  
-So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the 1st of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
+So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the 1st of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about 1.5 megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
 
 [00:11:17] Art Bell:  
 You know-
@@ -203,7 +203,7 @@ Yeah, I hear that too. It's been going on ever since we started this whole SETI 
 Yeah. Good morning, out there, guys.
 
 [00:15:07] Richard C. Hoagland:  
-Yeah, I wish they'd get the recorders in line. Anyway, so where we are now is that we've got a primary discoverer. We've got two separate confirmations from literally on opposite sides of the planet. The second confirmation shows that in two days the frequency has decreased by about one to one and a half megahertz, which plots out to zero on the first week in December. We're not doing badly, are we?
+Yeah, I wish they'd get the recorders in line. Anyway, so where we are now is that we've got a primary discoverer. We've got two separate confirmations from literally on opposite sides of the planet. The second confirmation shows that in two days the frequency has decreased by about 1 to 1.5 megahertz, which plots out to zero on the first week in December. We're not doing badly, are we?
 
 [00:15:34] Art Bell:  
 Well, I'm not sure what we're doing now. It may be- You may recall that, was it Effelsberg? Is that correct in Germany?

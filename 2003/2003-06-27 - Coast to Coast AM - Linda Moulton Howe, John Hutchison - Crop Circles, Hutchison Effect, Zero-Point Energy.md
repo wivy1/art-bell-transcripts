@@ -1063,7 +1063,7 @@ The Max Planck Institute in Germany, and also some other groups around the world
 How big is the device?
 
 [01:22:04] John Hutchison:  
-About a. I would say they're maximum about a D-size battery, and they put out anywhere from one half electron volt to one point seven, but their energy factor is not that great. That's where you need to go into.
+About a. I would say they're maximum about a D-size battery, and they put out anywhere from 0.5 electron volt to 1.7, but their energy factor is not that great. That's where you need to go into.
 
 [01:22:19] Art Bell:  
 You mean current capability? Is that what you're talking about?

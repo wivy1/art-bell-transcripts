@@ -1755,7 +1755,7 @@ And in this case, we would be using a number of mirrors to reflect and aim each 
 That's remarkable, and you really imagine transfer of sufficient amounts of power. Give me an idea to power a city, two cities, ten cities, states, what?
 
 [02:29:50] Charles Shults III:  
-With our first collectors, we'll probably go for between one to five billion watts of power, and that's enough to power a couple of good sized cities. On later versions, or as the thing grows, we'd be moving up to thirty, fifty, a hundred gigawatts, and there's nothing that limits the technology to that. We literally could go into the trillions of watts very easily. Wow! I would envision that eventually we would replace almost all fossil fuels on Earth and use radiant power from space.
+With our first collectors, we'll probably go for between 1 to 5 billion watts of power, and that's enough to power a couple of good sized cities. On later versions, or as the thing grows, we'd be moving up to 30, 50, 100 gigawatts, and there's nothing that limits the technology to that. We literally could go into the trillions of watts very easily. Wow! I would envision that eventually we would replace almost all fossil fuels on Earth and use radiant power from space.
 
 [02:30:18] Art Bell:  
 Got it. All right, hold it right there, Sir Charles. Eventually, replace it all with that technology. Think about it.

@@ -92,7 +92,7 @@ Whereas we're talking a real full-up fission reactor, which would generate, you 
 You mean like a reactor here on Earth for power?
 
 [00:10:28] Richard C. Hoagland:  
-Exactly. Except reactors here on Earth are like tens of megawatts or you know a thousand megs, and the ones in space would be a few megawatts. It's basically the size of the reactor. The bigger the reactor, the more power.
+Exactly. Except reactors here on Earth are like tens of megawatts or you know 1,000 megs, and the ones in space would be a few megawatts. It's basically the size of the reactor. The bigger the reactor, the more power.
 
 [00:10:39] Art Bell:  
 Sure.
