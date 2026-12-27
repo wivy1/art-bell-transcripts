@@ -392,7 +392,7 @@ Yeah.
 I mean, really, when you think about it, intellectually, they would have far superior technology. So, men, if they were smarter, would be as scared as the females apparently are.
 
 [00:28:54] Colm Kelleher:  
-Well, yeah, it's well, it's also interesting. In the first question we asked was, you know, if there was an ET landed, who would you choose to make first contact? 8% of men said religious leaders they would choose, but 13% of women said they would choose the religious leaders, and that's another statistically significant- That's actually a very statistically significant difference, and we found- so far we found 49 really interesting trends that are embedded within these data, and that's really only a first-generation take on the numbers. But I think this is actually a demographic goldmine.
+Well, yeah, it's well, it's also interesting. In the first question we asked was, "you know, if there was an ET landed, who would you choose to make first contact?" 8% of men said religious leaders they would choose, but 13% of women said they would choose the religious leaders, and that's another statistically significant- That's actually a very statistically significant difference, and we found- so far we found 49 really interesting trends that are embedded within these data, and that's really only a first-generation take on the numbers. But I think this is actually a demographic goldmine.
 
 [00:29:37] Art Bell:  
 Oh, it is. Yeah, it is, and we're far from done. I guess 20% said first contact. They would choose to make first contact with the military.

@@ -597,7 +597,7 @@ But we're actively listening for it. We're listening for these lower fidelity, t
 All right, fine. Let's try another. Yet another. All right. Are these all at the antique store?
 
 [00:54:34] Patrick Burns:  
-Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, do you ever get actual vocalizations of an actual voice? We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here.
+Yeah, yeah. Those so far, those last two were at the antique shop. This one, quite simply, is nothing more than creepy cackling female laughter that you'll hear, and you want to talk. We were mentioning a little while ago. You had said how the EVPs come through as breathy, whispery voices, and people ask, "do you ever get actual vocalizations of an actual voice?" We do. It's much more rare, but it does happen. This is an example of a vocalization. You're going to hear a very very hearty female laughter coming through on this recording. So we'll go ahead and cue it up here.
 
 [00:55:21] Patrick Burns (recording):  
 18th at 11:05 p.m. Standing outside 432 Abercorn. Who wants to sleep?

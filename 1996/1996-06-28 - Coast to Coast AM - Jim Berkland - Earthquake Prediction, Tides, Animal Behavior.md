@@ -716,7 +716,7 @@ That? The stitches, yes, they were serious about that one.
 Was there any reason to believe that any anything like that could actually be done?
 
 [00:39:51] Jim Berkland:  
-Well, from a from an engineering standpoint, I've always been asked, what's the difference between what an engineer does and what a geologist does? And I said, well, I brought it down to this: that a geologist goes out into the hills and listens to the rocks, an engineer goes out into the hills and tells the rocks what to do.
+Well, from a from an engineering standpoint, I've always been asked, "what's the difference between what an engineer does and what a geologist does?" And I said, "well, I brought it down to this: that a geologist goes out into the hills and listens to the rocks, an engineer goes out into the hills and tells the rocks what to do."
 
 [00:40:12] Art Bell:  
 All right. Well, when we come back after the top of the hour, we're going to be on the air, as you must know, there in the Bay Area.

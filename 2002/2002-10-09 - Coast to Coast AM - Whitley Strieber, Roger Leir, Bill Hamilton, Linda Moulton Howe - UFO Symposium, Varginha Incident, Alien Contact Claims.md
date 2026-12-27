@@ -1592,7 +1592,7 @@ What a story!
 Yeah, what a story indeed.
 
 [02:19:44] Whitley Strieber:  
-You know, I want to, at this point, bring up the book, my new book, Lilith's Dream, because it's extremely relevant at this point. It is about a long journey through time, on behalf of the evolution of mankind. It is a dark and terrible journey taken by the Nordics that he alluded to, but as this begins to unfold more and more. We will learn more and more about its relationship to time, because the closer we come to an ability to move through time, the more this will focus, and the mysteries of close encounter will become clearer. So, people ask me, why do you write books, fiction like Lilith's Dream? Now, the reason is there is no other way to communicate the emotional impact that this has except through fiction now.
+You know, I want to, at this point, bring up the book, my new book, Lilith's Dream, because it's extremely relevant at this point. It is about a long journey through time, on behalf of the evolution of mankind. It is a dark and terrible journey taken by the Nordics that he alluded to, but as this begins to unfold more and more. We will learn more and more about its relationship to time, because the closer we come to an ability to move through time, the more this will focus, and the mysteries of close encounter will become clearer. So, people ask me, "why do you write books, fiction like Lilith's Dream?" Now, the reason is there is no other way to communicate the emotional impact that this has except through fiction now.
 
 [02:20:55] Art Bell:  
 So really, you're telling everybody as they read your new book, or for that matter, other books that you've written, you should read more into it.

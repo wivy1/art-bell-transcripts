@@ -1142,7 +1142,7 @@ That's right. And they forget, of course, that I have a lot of mail corresponden
 Science Applications International Corporation.
 
 [01:33:20] John Hutchison:  
-I have all this stuff printed out. It comes to almost 2 inches of material, and it seems to go in waves. And I get, you know, they say, well, can you send us videos? So I'll send videos to the Air Force Division of the Pentagon. I don't want to mention names in case I get hit on the head
+I have all this stuff printed out. It comes to almost 2 inches of material, and it seems to go in waves. And I get, you know, they say, "well, can you send us videos?" So I'll send videos to the Air Force Division of the Pentagon. I don't want to mention names in case I get hit on the head
 
 [01:33:35] Art Bell:  
 Because yeah, I don't want you hit on the head.

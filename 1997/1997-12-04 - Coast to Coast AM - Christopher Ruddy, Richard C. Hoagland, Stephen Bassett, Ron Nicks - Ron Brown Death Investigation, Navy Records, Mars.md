@@ -134,7 +134,7 @@ Well, yes and no. Cogswell says he doesn't know if it took place before the cras
 Oh my God!
 
 [00:17:34] Christopher Ruddy:  
-But again, you know, and people say, well, how can that happen in a plane crash? Let's remember something: there were several people on that plane with handguns.
+But again, you know, and people say, "well, how can that happen in a plane crash?" Let's remember something: there were several people on that plane with handguns.
 
 [00:17:41] Art Bell:  
 Well, I was about to ask you who was on that plane.

@@ -1337,7 +1337,7 @@ Statue of Liberty. Yeah. If you imagine that we have lines going from the North 
 I knew it was magnificent,
 
 [01:57:31] Richard C. Hoagland:  
-The biggest party ever thrown. But it was the wrong date. The millennium, as we know, was 2000 to 2001, not 1999 to 2000. And no wiggling the figures can make a fact wrong or right. The numbers are the numbers. So I kept asking myself, why do they want to have this huge planetary party on the wrong night, a year ahead of when it should be taken care of? It turned out very simply that that was the night for the only time. Get this, David, in galactic history, when Sirius crossed the meridian, the ancient Giza meridian, precisely at midnight. Huh. From then on, it is to the east of the meridian, and it was to the west before. So that was like a dividing line.
+The biggest party ever thrown. But it was the wrong date. The millennium, as we know, was 2000 to 2001, not 1999 to 2000. And no wiggling the figures can make a fact wrong or right. The numbers are the numbers. So I kept asking myself, "why do they want to have this huge planetary party on the wrong night, a year ahead of when it should be taken care of?" It turned out very simply that that was the night for the only time. Get this, David, in galactic history, when Sirius crossed the meridian, the ancient Giza meridian, precisely at midnight. Huh. From then on, it is to the east of the meridian, and it was to the west before. So that was like a dividing line.
 
 [01:58:19] Art Bell:  
 I know this has great meaning for you, Richard.

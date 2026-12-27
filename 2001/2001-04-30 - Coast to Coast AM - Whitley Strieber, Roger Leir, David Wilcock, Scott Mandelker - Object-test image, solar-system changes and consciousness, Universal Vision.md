@@ -32,7 +32,7 @@ Yes, Whitley, you want?
 No, you go ahead. Tell us as much as you can.
 
 [00:08:53] Roger Leir:  
-This has been authenticated to have come from New Mexico, from a UFO crash site in 1947. We've been asked, is it from Roswell? And the truth of that is that we don't know.
+This has been authenticated to have come from New Mexico, from a UFO crash site in 1947. We've been asked, "is it from Roswell?" And the truth of that is that we don't know.
 
 [00:09:08] Art Bell:  
 Okay, how do we know it was a UFO crash?

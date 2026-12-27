@@ -2001,7 +2001,7 @@ Yeah.
 What drives you to do this?
 
 [03:17:47] Peter Davenport:  
-Yeah, when serious ufologists get together, who are honest with themselves and with each other, they ask themselves that question: Why do we do it?
+Yeah, when serious ufologists get together, who are honest with themselves and with each other, they ask themselves that question: "Why do we do it?"
 
 [03:18:01] Art Bell:  
 Right,

@@ -1139,7 +1139,7 @@ Well, my only read on it is, like I said earlier, we live in an oil-based econom
 It certainly would. But I mean, what about the other side? The amount of greenhouse gases that are being emitted in the process of burning this oil, and you know, the fact that the North Pole and South Pole are starting to melt on us, and new seas are being created. The weather is changing. You know, these little matters that are staring mankind right in the face.
 
 [01:30:37] James McCanney:  
-Not to mention, we're burning the oxygen we need to breathe. You know, I mean, yeah, all of these things. You know, just we cannot keep doing this. The thing people have asked me: wouldn't there be some problem with draining the ionosphere? And if you look at the total amount of power, now you have to understand this is not a static amount of power up there. It's being continually replenished by the solar wind electric field, which we live in, which is so enormous.
+Not to mention, we're burning the oxygen we need to breathe. You know, I mean, yeah, all of these things. You know, just we cannot keep doing this. The thing people have asked me: "wouldn't there be some problem with draining the ionosphere?" And if you look at the total amount of power, now you have to understand this is not a static amount of power up there. It's being continually replenished by the solar wind electric field, which we live in, which is so enormous.
 
 [01:31:10] Art Bell:  
 Is there actually any way to demonstrate or even project how much power might be available? And yes, could we drain the ionosphere? You're in the middle of answering that one, but is there any way to even imagine the amount of power that could be reasonably taken from the ionosphere without damage?

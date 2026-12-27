@@ -237,7 +237,7 @@ Yeah. Yes, you cannot skip one. There's 31 of them, and if you skip one, you get
 I saw people go through more torture than I've ever seen before for voluntary torture. That is voluntary torture.
 
 [00:15:04] Jennifer LaVoie:  
-Sure. Did you notice everybody's feet? I mean, that had to have been the worst part. I mean, you're and people were asking me, is that how your feet looked? And I'm like, yes. You know, we all had trench foot. You're basically how to explain it to somebody is imagine yourself sitting in a bathtub for seven days and not getting out of the bathtub. That's how your body looks. I mean, that's how our feet look. They we constantly wet. As soon as they dry out, five minutes later they're soaking wet again. So and then you know you get the blisters and I mean the feet were horrible.
+Sure. Did you notice everybody's feet? I mean, that had to have been the worst part. I mean, you're and people were asking me, "is that how your feet looked?" And I'm like, "yes." You know, we all had trench foot. You're basically how to explain it to somebody is imagine yourself sitting in a bathtub for seven days and not getting out of the bathtub. That's how your body looks. I mean, that's how our feet look. They we constantly wet. As soon as they dry out, five minutes later they're soaking wet again. So and then you know you get the blisters and I mean the feet were horrible.
 
 [00:15:38] Kalin Olson:  
 Yeah. And just knowing that you have three more days to go, four more days to go, walking on those feet.

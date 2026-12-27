@@ -1135,7 +1135,7 @@ To now more.
 Well, now and the future. In other words, stuff that has not yet happened, but nevertheless is being warned about is warned the right word?
 
 [01:42:02] Michael Horn:  
-Yeah, I think it is. It's a simple, accurate word. It's kind of like we're being nudged. Hey, folks, if you want to wake up, because their thing is, if we want to destroy ourselves, no one's going to come and there's not going to be a liftoff. No one's coming to save us. We own our consequences of our own actions. So let me give you something that seemed to be, you know, because a lot of people say, well, why don't they help us with these things? Here's something they told Meier in '94 about mad cow disease, and they said that these BSE pathogens cannot be destroyed through the temperature methods that we're currently using. That we actually have to look at temperatures that are anywhere between 1,228 degrees Fahrenheit and 1,768 degrees.
+Yeah, I think it is. It's a simple, accurate word. It's kind of like we're being nudged. Hey, folks, if you want to wake up, because their thing is, if we want to destroy ourselves, no one's going to come and there's not going to be a liftoff. No one's coming to save us. We own our consequences of our own actions. So let me give you something that seemed to be, you know, because a lot of people say, "well, why don't they help us with these things?" Here's something they told Meier in '94 about mad cow disease, and they said that these BSE pathogens cannot be destroyed through the temperature methods that we're currently using. That we actually have to look at temperatures that are anywhere between 1,228 degrees Fahrenheit and 1,768 degrees.
 
 [01:42:48] Art Bell:  
 Well, that is help then.

@@ -1021,7 +1021,7 @@ Huh.
 How did I guess? How did you modify your paradigm in that haunting that in that haunted house as you described?
 
 [02:11:41] Brad Steiger:  
-Oh, as I thank you for if I didn't bring make that clear. Thank you for bringing it up. I had at that point totally intellectualized the concept of hauntings, and I had really become kind of Mr. Super skeptic. That and so many of the hauntings, you know, were squirrels in the attic or water pipes clunking, and from time to time there would seem to be a genuine phenomenon, and that seemed to just open up a whole new venue for me. That you know, hey, there's something really going on. There are energies. There is an unseen world, and again, the other question. Some people ask me, you know, how do you how did you correlate this or make this comfortable with your belief structure?
+Oh, as I thank you for if I didn't bring make that clear. Thank you for bringing it up. I had at that point totally intellectualized the concept of hauntings, and I had really become kind of Mr. Super skeptic. That and so many of the hauntings, you know, were squirrels in the attic or water pipes clunking, and from time to time there would seem to be a genuine phenomenon, and that seemed to just open up a whole new venue for me. That you know, hey, there's something really going on. There are energies. There is an unseen world, and again, the other question. Some people ask me, "you know, how do you how did you correlate this or make this comfortable with your belief structure?"
 
 [02:12:27] Art Bell:  
 Right.

@@ -1184,7 +1184,7 @@ I was there and I had a tour. I went the same places you did, pretty much. But I
 Yes.
 
 [01:58:39] Art Bell:  
-And he has a really hardcore view, and he says the Egyptians built the pyramids, and there's quite a bit of evidence to indicate they did. But the place where Zahi stops is when you ask him, well, Zahi, how did they do it? And he goes, "Ah, but Art, that is the mystery, isn't it?" Yes. So he doesn't have the slightest idea, nor does anybody else.
+And he has a really hardcore view, and he says the Egyptians built the pyramids, and there's quite a bit of evidence to indicate they did. But the place where Zahi stops is when you ask him, "well, Zahi, how did they do it?" And he goes, "Ah, but Art, that is the mystery, isn't it?" Yes. So he doesn't have the slightest idea, nor does anybody else.
 
 [01:59:01] Stuart Wilde:  
 Yes, I know. So he controls the whole of the plateau, so he's the one that says, Hey, we'll send a robot up the tunnel at the top of the Queen's Chamber. We won't, you know, we'll dig up underneath the pool of the pyramid, or we won't.

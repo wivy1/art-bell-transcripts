@@ -743,7 +743,7 @@ Right, and you know I was in Russia about a year and a half ago, and I visited t
 Yes,
 
 [01:16:02] Michio Kaku:  
-And they tell me they're frightened, you know, because they're broke, they got no money, they can't feed their kids, and they asked me for a job. They said, does the City University of New York have job openings? Because they want to leave, and these are people who design warheads. These are top Russian bomb designers, and if a rogue country comes in saying, hey, we got a few million bucks for you, we can put you in a dacha someplace with a mansion, a swimming pool,
+And they tell me they're frightened, you know, because they're broke, they got no money, they can't feed their kids, and they asked me for a job. They said, "does the City University of New York have job openings?" Because they want to leave, and these are people who design warheads. These are top Russian bomb designers, and if a rogue country comes in saying, hey, we got a few million bucks for you, we can put you in a dacha someplace with a mansion, a swimming pool,
 
 [01:16:30] Art Bell:  
 Family.

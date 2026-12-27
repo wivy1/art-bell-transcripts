@@ -726,7 +726,7 @@ Mm-hmm.
 [01:05:38] Caller 2:  
 I'm going back now, more than 50 years, when I was about seven years old, and there was a phenomenon that happened then that was followed by some strange things later on. But basically, what it was, I was, I remember, I was alone in the living room. I was about six or seven, and it was there was a Christmas tree with presents around it, and this is a memory that persisted all my life.
 
-A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very, very extremely vivid recollection. You know.
+A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, "did this really happen?" And there's nothing to say that it didn't. You know, it seems to be a very, very extremely vivid recollection. You know.
 
 [01:06:37] Budd Hopkins:  
 Well, now the two situations here, you could have had an experience which we tend to associate with UFO experiences, conceivably even abductions, but there's also the phenomenon known as ball lightning. Do you know anything about what the weather was doing at the time, or whether this thing made any noise?

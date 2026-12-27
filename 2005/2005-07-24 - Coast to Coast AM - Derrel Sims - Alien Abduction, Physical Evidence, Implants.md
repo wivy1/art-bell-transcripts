@@ -1424,7 +1424,7 @@ Exactly.
 Derrel, when you think really hard, or not so hard, about all we've been discussing, these are really extraordinary claims you're making. The latest having to do with your military record and the CIA.
 
 [01:34:28] Derrel Sims:  
-I get people that, from time to time, ask me, you know, how in the world could you be in the CIA if you were in the army? It's real simple.
+I get people that, from time to time, ask me, "you know, how in the world could you be in the CIA if you were in the army?" It's real simple.
 
 [01:34:36] Art Bell:  
 Well, actually, you've told us.

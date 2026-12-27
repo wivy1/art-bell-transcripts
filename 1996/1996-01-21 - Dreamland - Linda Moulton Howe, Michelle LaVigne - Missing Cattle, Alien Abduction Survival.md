@@ -511,7 +511,7 @@ But there are other pieces to this puzzle. Pieces that I have no concept of unde
 I know.
 
 [00:37:08] Michelle LaVigne:  
-Okay. Especially abductees. They say, God, if they're doing that to cattle, could they do that to me? Okay.
+Okay. Especially abductees. They say, "God, if they're doing that to cattle, could they do that to me?" Okay.
 
 [00:37:12] Art Bell:  
 Have they ever?

@@ -1964,7 +1964,7 @@ There's your hell. Yeah. I guess. Being bored for all eternity.
 Doing the same thing again and again and again.
 
 [03:02:08] Charles T. Tart:  
-Yeah. Sometimes you know people say, well, if there is survival, what's the best way to prepare for it? And I think the things that make you a kinder, more intelligent, more compassionate, more spiritual person in life are probably the best possible things.
+Yeah. Sometimes you know people say, "well, if there is survival, what's the best way to prepare for it?" And I think the things that make you a kinder, more intelligent, more compassionate, more spiritual person in life are probably the best possible things.
 
 [03:02:22] Art Bell:  
 Well, one thing's for sure. A big, big bank account isn't going to help you prepare for it.

@@ -1556,7 +1556,7 @@ Well, I would say it never happened. What do you mean it stopped? It never happe
 But I thought you might at least consider this a small step in your direction, in a way. I mean, even though he's saying, look, evolution really did happen, it's not happening now. I mean, that is indeed a little step in your direction from what most would say.
 
 [01:36:59] Kent Hovind:  
-It is. You know, I do a lot of debates, and I'll ask him, you know, why don't we see evolution happening? And they'll say, well, because it happens so slowly.
+It is. You know, I do a lot of debates, and I'll ask him, "you know, why don't we see evolution happening?" And they'll say, "well, because it happens so slowly."
 
 [01:37:06] Art Bell:  
 Slowly, yeah.

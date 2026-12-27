@@ -1446,7 +1446,7 @@ Let me leap to the end of the chase here. The guest of the therapist, who's a we
 I can offer no argument to this, and if people don't find this strange and really strange, then they're not listening. That's all I can say. I have no argument. It's weird.
 
 [01:31:33] Richard C. Hoagland:  
-Yeah, Art, they say to me. Well, why haven't we been back to the moon for 40 years? Well, duh.
+Yeah, Art, they say to me. "Well, why haven't we been back to the moon for 40 years?" Well, duh.
 
 [01:31:39] Art Bell:  
 I say that
@@ -1992,7 +1992,7 @@ When the Minotaur rockets lighted up, obviously, if it's a real picture, he jump
 Using hyperdimensional measuring techniques. Richard, how far is this frog from the camera?
 
 [02:08:23] Richard C. Hoagland:  
-Actually, that's a very good question. There's a lot of blogs and websites that have actually been working this out, and they think he may have been far enough away to survive the launch. Close, in other words, he's much closer to the camera than he is to the launch pad. And they used angles and geometry and trig and all that. My question is, NASA made a big deal about this. Whenever NASA makes a big deal about anything, I get very curious, and I ask myself, what is the subliminal subtext? What's the real message? And my speculation was symbolically out of the frying pan into the fire.
+Actually, that's a very good question. There's a lot of blogs and websites that have actually been working this out, and they think he may have been far enough away to survive the launch. Close, in other words, he's much closer to the camera than he is to the launch pad. And they used angles and geometry and trig and all that. My question is, NASA made a big deal about this. Whenever NASA makes a big deal about anything, I get very curious, and I ask myself, "what is the subliminal subtext? What's the real message?" And my speculation was symbolically out of the frying pan into the fire.
 
 [02:09:02] Art Bell:  
 To the fire, Richard. I love you. Okay,

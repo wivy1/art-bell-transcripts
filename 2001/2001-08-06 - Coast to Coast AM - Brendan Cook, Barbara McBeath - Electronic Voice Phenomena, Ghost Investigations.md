@@ -2180,7 +2180,7 @@ I see.
 I mean, they are two completely separate entities.
 
 [02:16:06] Barbara McBeath:  
-We always ask it. You know, have you ever performed a séance here or fooled with the Ouija board?
+We always ask it. "You know, have you ever performed a séance here or fooled with the Ouija board?"
 
 [02:16:15] Art Bell:  
 In other words, you don't want anything to do with that.

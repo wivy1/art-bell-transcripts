@@ -2071,7 +2071,7 @@ I am here, Art.
 All right. There are some people with questions. Do you have anything else you want to say?
 
 [02:08:48] Mel Waters:  
-Just that. You know, just after beginning to explore this thing here, you know, with the help of your audience and, you know, further questioning on, you know, people, you know, that live around in my area here, asking them, you know, really, do you remember anything strange about the hole in particular?
+Just that. You know, just after beginning to explore this thing here, you know, with the help of your audience and, you know, further questioning on, you know, people, you know, that live around in my area here, asking them, "you know, really, do you remember anything strange about the hole in particular?"
 
 [02:09:12] Art Bell:  
 Well, I would say a resurrected dog would be pretty good.

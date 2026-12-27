@@ -880,7 +880,7 @@ And obviously there's some value to the souls. I worked in prisons for a long ti
 Yes.
 
 [01:01:51] Gregory Little:  
-And yeah, I think and there are people that there's a saying out of the Bible. It's actually in Proverbs and it's misery loves company. That's actually out of Proverbs and I think that evil likes to create more of itself because misery loves company. And people ask me all the time, why do they do this? And I say the best answer I know is the simplest, and it is misery loves company. These are miserable people, many of whom cannot escape their trap, and the only thing left for them is to bring everybody else into the same trap.
+And yeah, I think and there are people that there's a saying out of the Bible. It's actually in Proverbs and it's misery loves company. That's actually out of Proverbs and I think that evil likes to create more of itself because misery loves company. And people ask me all the time, "why do they do this?" And I say the best answer I know is the simplest, and it is misery loves company. These are miserable people, many of whom cannot escape their trap, and the only thing left for them is to bring everybody else into the same trap.
 
 [01:02:24] Art Bell:  
 Fascinating, really. You know, in many ways, I mean, you're saying everything that would support what a fundamentalist says, short of saying what a fundamentalist says.

@@ -403,7 +403,7 @@ Yes.
 They have been used. In fact, we have gotten the information on MK Ultra, the use of BZ, the use of LSD on Vietnam veterans while they were fighting. They gave them a dose of BZ or LSD to see what would happen. Then they had continuous flashbacks, and they were relegated to the emotionally ill category when they were in fact a result of an experiment.
 
 [00:54:34] Art Bell:  
-Well, I've had a number of people speak about MK Ultra, and inevitably, Joyce, you ask them, well, if they were doing that then, and admit that now, then, what do you suppose they're doing now? And most people say, "Oh, nothing." They really learned their lesson. Why, they're not experimenting anymore. I think that's bull.
+Well, I've had a number of people speak about MK Ultra, and inevitably, Joyce, you ask them, "well, if they were doing that then, and admit that now, then, what do you suppose they're doing now?" And most people say, "Oh, nothing." They really learned their lesson. Why, they're not experimenting anymore. I think that's bull.
 
 [00:54:55] Joyce Riley:  
 Well, unfortunately, the Department of Defense did not have a religious experience in 1977 and stop these projects. They are going on. In fact, I got information from the Army War College, dated 1994, that talks about this so-called behavior modification program that will have to be instituted to shape people's beliefs and change their minds. It talks about the takeover of a country prior to war, and it is entitled "The Revolution in Military Affairs and Conflict Short of War." Right out of the Army War College, Carlisle Barracks, Pennsylvania.

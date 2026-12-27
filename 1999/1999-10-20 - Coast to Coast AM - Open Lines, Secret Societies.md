@@ -1082,7 +1082,7 @@ Ah, I was told this by my father, who was a 32nd-degree Mason and a Shriner.
 And you don't think your dad would?
 
 [01:05:12] Caller 7:  
-No, I wouldn't expect my father to lie, and he volunteered this information because I asked him the same thing you were asking. You know, how secret is it? And he says, "Really, it's not." But we take an obligation, as, what do they call it, an oath or an obligation? And I assume when you give your word, you mean to keep it. That's right.
+No, I wouldn't expect my father to lie, and he volunteered this information because I asked him the same thing you were asking. "You know, how secret is it?" And he says, "Really, it's not." But we take an obligation, as, what do they call it, an oath or an obligation? And I assume when you give your word, you mean to keep it. That's right.
 
 [01:05:38] Art Bell:  
 Well,

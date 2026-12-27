@@ -704,7 +704,7 @@ Well, let me first tell you about why it's at the moon. It comes from the sun, a
 That's why it's not here. Okay.
 
 [01:05:03] Charles Proser:  
-The moon has neither a magnetosphere or an atmosphere, so it has washed over the moon since the beginning of the solar system, the moon dust, or the regolith, is what it's called, is very sharp, crystalline structure. It has been trapped in there to a depth of like 8 feet. When and I was going back to the moon rocks. So Gerald Kulcinski and the other people at the university in doing the research and saying, we believe this fusion is possible. We don't have a good fuel. We can't find any helium-3. Then suddenly they realized that the Apollo astronauts had brought back moon rocks. So they went down. They flew down to the Johnson Space Center. They walked in. They talked to the scientists about the moon rocks, and they said, you know, do they have any trace of helium-3?
+The moon has neither a magnetosphere or an atmosphere, so it has washed over the moon since the beginning of the solar system, the moon dust, or the regolith, is what it's called, is very sharp, crystalline structure. It has been trapped in there to a depth of like 8 feet. When and I was going back to the moon rocks. So Gerald Kulcinski and the other people at the university in doing the research and saying, we believe this fusion is possible. We don't have a good fuel. We can't find any helium-3. Then suddenly they realized that the Apollo astronauts had brought back moon rocks. So they went down. They flew down to the Johnson Space Center. They walked in. They talked to the scientists about the moon rocks, and they said, "you know, do they have any trace of helium-3?"
 
 [01:06:04] Art Bell:  
 Yes.

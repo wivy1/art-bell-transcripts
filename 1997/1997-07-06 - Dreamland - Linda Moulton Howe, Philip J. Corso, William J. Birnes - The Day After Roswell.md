@@ -1124,7 +1124,7 @@ First thing, when he explained, I had an oath with a gentleman, an honorable, ho
 Huh.
 
 [02:19:10] Philip J. Corso:  
-I'm criticized by my own son. Family said, 35 years you didn't tell us. Should I tell you I had an oath? Then one day my grandchildren asked me. Said, Grandpa, what'd you do during the war? I figured I better start putting this on paper and at least leave them a legacy. From that, as writing my experiences, it evolved to what we have now, and that's how it came about, and that's really a story, a very simple story.
+I'm criticized by my own son. Family said, 35 years you didn't tell us. Should I tell you I had an oath? Then one day my grandchildren asked me. Said, "Grandpa, what'd you do during the war?" I figured I better start putting this on paper and at least leave them a legacy. From that, as writing my experiences, it evolved to what we have now, and that's how it came about, and that's really a story, a very simple story.
 
 [02:19:35] Art Bell:  
 But this is-
