@@ -602,7 +602,7 @@ These powers are associated with that part of the brain which is the most evolut
 Cooperative.
 
 [00:54:39] Neil Slade:  
-Cooperative behaviors. Many times people say, well, you know, if you've got precognition, Why don't you go pick the lotto numbers and win a million dollars?
+Cooperative behaviors. Many times people say, "well, you know, if you've got precognition, Why don't you go pick the lotto numbers and win a million dollars?"
 
 [00:54:49] Art Bell:  
 It's a really good question. Now, in my case, I couldn't repeat it. I, it's never happened again. Maybe it never will in my life. I don't know. But if I could apply that power, then yeah, why not? You know, call it up at will and pick the lotto winner. Sure.

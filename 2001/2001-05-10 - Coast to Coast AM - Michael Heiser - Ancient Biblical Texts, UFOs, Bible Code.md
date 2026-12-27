@@ -2564,7 +2564,7 @@ Okay. I thought, wow, I can't believe this. I've got to relate this to you. And 
 Well, so there's one thing you were dead wrong on.
 
 [03:24:36] Caller 22:  
-Yes, I was. Now, as soon as you came back on the air again, I'm like, okay, great. One night, I've got to get through and relate the story, and I, the thought hit me. It happened. I heard your voice like three, literally two or three seconds right after I had that thought about the synchronicity. You said, you know, did you ever think about synchronicity?
+Yes, I was. Now, as soon as you came back on the air again, I'm like, okay, great. One night, I've got to get through and relate the story, and I, the thought hit me. It happened. I heard your voice like three, literally two or three seconds right after I had that thought about the synchronicity. You said, "you know, did you ever think about synchronicity?"
 
 [03:24:57] Art Bell:  
 That's synchronistic. All right. All right. Wait, wait,

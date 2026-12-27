@@ -1301,7 +1301,7 @@ I think so. I think our body is. Now we're getting into something a little bit m
 Well, hell, I think cats have souls, so you know. They probably do. They probably have souls.
 
 [02:00:39] Robert W. Morgan:  
-I would assume that they do because again, we would be so arrogant, wouldn't we, if we say, oh, we're special because of this and that and other thing.
+I would assume that they do because again, we would be so arrogant, wouldn't we, if we say, "oh, we're special because of this and that and other thing."
 
 [02:00:47] Art Bell:  
 Well, they protect. They're very family oriented, aren't they?

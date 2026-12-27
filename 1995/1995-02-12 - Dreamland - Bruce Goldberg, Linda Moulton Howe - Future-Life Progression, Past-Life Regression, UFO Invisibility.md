@@ -403,7 +403,7 @@ I talked to somebody the other day, doctor, who said we're talking about falling
 [00:41:52] Bruce Goldberg:  
 Well, he had- now, see, now that you you now change the terminology. Now he had a lucid dream, which means that you now know that you're dreaming, which really changes the rules now. The lucid dream is actually almost a somnambulistic or very deep level hypnotic trance. Is really what you're doing when you're doing that.
 
-But now he's changing the rules. See, most people, if you talk about their dreams of falling, they never splat. They simply they wake up beforehand. Either they wake up yelling and screaming, or they just wake up and they say, you know, that was kind of pleasant, but I really wish I wasn't falling.
+But now he's changing the rules. See, most people, if you talk about their dreams of falling, they never splat. They simply they wake up beforehand. Either they wake up yelling and screaming, or they just wake up and they say, "you know, that was kind of pleasant, but I really wish I wasn't falling."
 
 [00:42:19] Art Bell:  
 With a start, I usually wake up with kind of a start.

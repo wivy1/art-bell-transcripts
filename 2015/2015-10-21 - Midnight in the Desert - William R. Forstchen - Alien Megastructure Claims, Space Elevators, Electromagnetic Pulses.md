@@ -623,7 +623,7 @@ They were kind of sticking to 90 minutes, weren't they? But
 Remember, the targets that were going to be hit are also moving in Earth orbit as well, at different points. But nevertheless, I love the movie, and I think it would help generate interest again in the space program.
 
 [01:02:36] Art Bell:  
-Well, you know, this first story I read tonight that may definitely get the program on the move again. If we really think there's somebody else out there, Professor, I think that just might fire up the American people to the point that they say, you know what, we better do it, and we better do it first.
+Well, you know, this first story I read tonight that may definitely get the program on the move again. If we really think there's somebody else out there, Professor, I think that just might fire up the American people to the point that they say, "you know what, we better do it, and we better do it first."
 
 [01:02:58] William R. Forstchen:  
 Recall in the '50s with all the talk about flying saucers and everything else, and then the Russians putting up Sputnik. That was a major drive for people to be looking up and saying, you know, we got to get up there too. Yes. And when Apollo shut down, I was such a fan of the movie 2001. We're talking about looking 30 years in the future because of the movie Back to the Future and State Today. But back when 2001 came out, I assumed, hey, by the time I get to be 50, that's what we're going to be doing. We're going to be on the moon. We're going to be going as far as Saturn.

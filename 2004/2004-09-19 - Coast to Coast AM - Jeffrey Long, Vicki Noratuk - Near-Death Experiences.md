@@ -2027,7 +2027,7 @@ Plato's conclusions, he felt that that was just basically that it was a departur
 But then all that time went by before Doctor Moody suddenly, when the light bulb went on, and he began writing about this and collecting the stories.
 
 [02:30:08] Jeffrey Long:  
-Yeah, and that's interesting. Even though these things, and actually in medieval times, there were quite a few near-death experiences documented too. But nobody did what Raymond Moody did. He, instead of having just rare, you know, isolated near-death experience reports where you would hear it and you'd go, well, I, you know, I don't know what that means.
+Yeah, and that's interesting. Even though these things, and actually in medieval times, there were quite a few near-death experiences documented too. But nobody did what Raymond Moody did. He, instead of having just rare, you know, isolated near-death experience reports where you would hear it and you'd go, "well, I, you know, I don't know what that means."
 
 [02:30:24] Art Bell:  
 Yes.

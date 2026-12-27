@@ -120,7 +120,7 @@ Well, we were getting ready to go to another island, and one morning, and we got
 So, in other words, this taxi driver drove you right into the trap.
 
 [00:19:58] Greg Williams:  
-Yeah, people always ask me, do you think he did it on purpose? I know he didn't do it on purpose. I knew he did it by mistake. He did. He was not working with them because he was killed later on when they took us by speedboat,
+Yeah, people always ask me, "do you think he did it on purpose?" I know he didn't do it on purpose. I knew he did it by mistake. He did. He was not working with them because he was killed later on when they took us by speedboat,
 
 [00:20:11] Art Bell:  
 So he took. They took not only you two, but the cab driver as well.

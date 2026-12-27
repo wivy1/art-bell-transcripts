@@ -2368,7 +2368,7 @@ That was it. I appreciate the response.
 All right, thank you very much for the call. So in other words, any stock certificate or CD or anything that you've got, you've really got to have some paper trail on it. You better have some paper trail on it.
 
 [02:34:41] Gary North:  
-You have to. And my attitude is, people say, well, what should I do with my money? Well, I've got lists that are posted on that document I made for your listeners. Basic preparedness lists of things you can buy.
+You have to. And my attitude is, people say, "well, what should I do with my money?" Well, I've got lists that are posted on that document I made for your listeners. Basic preparedness lists of things you can buy.
 
 [02:34:57] Art Bell:  
 All right.

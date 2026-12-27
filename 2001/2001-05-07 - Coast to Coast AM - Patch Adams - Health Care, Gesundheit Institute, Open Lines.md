@@ -407,7 +407,7 @@ Wrong. I mean, I'm not the judge here. You know, I. What I'm, yeah, what I'm get
 Yes, but all I'm getting at here is people
 
 [00:34:36] Patch Adams:  
-Who are unhealthy and are rich. They want, even the middle class, they say, I want the best.
+Who are unhealthy and are rich. They want, even the middle class, they say, "I want the best."
 
 [00:34:45] Art Bell:  
 Okay.

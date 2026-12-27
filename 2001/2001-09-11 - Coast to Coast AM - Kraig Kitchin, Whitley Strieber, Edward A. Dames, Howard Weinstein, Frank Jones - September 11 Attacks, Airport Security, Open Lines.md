@@ -807,7 +807,7 @@ In shock, sir.
 My name is Theo. I'd rather not say where I am calling from. Here in the east, but I do have some. I am psychic, and I do have some information I'd like to share with you quickly, if you.
 
 [01:00:15] Art Bell:  
-I think a lot of the people would say, if you were psychic, why didn't you share with us this was going to happen?
+I think a lot of the people would say, "if you were psychic, why didn't you share with us this was going to happen?"
 
 [01:00:21] Caller 12 (Theo):  
 Actually, I do have a major view that is. I feel like I have to tell. Friday, I believe there will be subway explosions, and I believe the government will retaliate us late Saturday night, Sunday morning. This is going to be a very long process.

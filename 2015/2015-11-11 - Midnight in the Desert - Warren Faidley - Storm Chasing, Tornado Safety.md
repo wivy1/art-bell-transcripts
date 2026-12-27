@@ -680,7 +680,7 @@ Whole area.
 Wait, who's telling you this? Is it the people who work there?
 
 [01:31:10] Caller 4:  
-My husband. No, my husband's family. They say, oh well, the heat is heating up the atmosphere, and it's less likely we'll get hit with something big because the heat will push the cold air away from this area.
+My husband. No, my husband's family. They say, "oh well, the heat is heating up the atmosphere, and it's less likely we'll get hit with something big because the heat will push the cold air away from this area."
 
 [01:31:27] Art Bell:  
 Warren,

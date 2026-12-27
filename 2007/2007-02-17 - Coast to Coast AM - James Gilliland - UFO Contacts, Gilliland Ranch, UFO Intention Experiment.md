@@ -649,7 +649,7 @@ Yeah, on your site.
 Okay.
 
 [01:06:30] James Gilliland:  
-One of the, you know, plasma ships, you know, similar to the ones Carlos Diaz is taking down in Mexico. And I just got back from a trip to Mexico, and there, you know, when you go down there, you talk about UFOs, and they go, what's the big deal?
+One of the, you know, plasma ships, you know, similar to the ones Carlos Diaz is taking down in Mexico. And I just got back from a trip to Mexico, and there, you know, when you go down there, you talk about UFOs, and they go, "what's the big deal?"
 
 [01:06:45] Art Bell:  
 I know.

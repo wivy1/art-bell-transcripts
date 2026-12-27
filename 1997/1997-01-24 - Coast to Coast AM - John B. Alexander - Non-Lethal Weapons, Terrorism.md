@@ -1096,7 +1096,7 @@ But the kinds of things you probably don't know are you know how good is it and 
 Huh.
 
 [02:10:08] John B. Alexander:  
-But I think in most cases you'd say, well, I knew that all along.
+But I think in most cases you'd say, "well, I knew that all along."
 
 [02:10:15] Art Bell:  
 All right. If our government here's another question for you. If our government had something, some technology, it could use in case we had a national crisis, anarchy of some sort, and that information was classified, would you feel that people had a right to know that, or would you feel the government would rightfully keep that information to itself?

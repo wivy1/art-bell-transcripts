@@ -2633,7 +2633,7 @@ Really, really,
 Yeah, possibly.
 
 [02:41:42] James A. Peters:  
-We don't know. You know, this is twofold too, because one thing is that the largest single biomass on this planet is insects, and people go, well, why don't you see rods or where's evidence of their carcasses and stuff like that? Well, consider that the single largest biomass is attributed to arthropods on this planet, and we hardly notice them as it is, but at the same time, being the single largest biomass, they could possibly be a food source for rods.
+We don't know. You know, this is twofold too, because one thing is that the largest single biomass on this planet is insects, and people go, "well, why don't you see rods or where's evidence of their carcasses and stuff like that?" Well, consider that the single largest biomass is attributed to arthropods on this planet, and we hardly notice them as it is, but at the same time, being the single largest biomass, they could possibly be a food source for rods.
 
 [02:42:05] Art Bell:  
 Have we any video evidence yet of a rod consuming anything?

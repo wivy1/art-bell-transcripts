@@ -1891,7 +1891,7 @@ This doesn't sound too sunny.
 Well, it depends. It's sort of like if you're either going to go and fall off of a cliff, right? Or you can build a bridge and cross over safely. And the difference is going to be like there may be significant decisions and great changes, but it depends on the people's attitudes.
 
 [01:34:22] Art Bell:  
-Well, yeah, but your prediction is one of those things where if nothing happens, you can go, we took the right road.
+Well, yeah, but your prediction is one of those things where if nothing happens, you can go, "we took the right road."
 
 [01:34:30] Caller 26 (Susan):  
 Uh-huh. Well, that's because, well, for example, like for changes, it could be things that are above us, like atmosphere, weather, space, anything, or things that are on the ground, even.

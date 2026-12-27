@@ -554,7 +554,7 @@ So I'm going to need to have that person say to me, you know, because listen, pe
 Okay,
 
 [01:04:51] Ralph Sarchie:  
-But if there's any time that that person says, you know what, I really don't want to do this anymore, then I'll stop.
+But if there's any time that that person says, "you know what, I really don't want to do this anymore," then I'll stop.
 
 [01:05:01] Art Bell:  
 Well, I guess you have to make sure that you're talking to the real person, right? When they say that,

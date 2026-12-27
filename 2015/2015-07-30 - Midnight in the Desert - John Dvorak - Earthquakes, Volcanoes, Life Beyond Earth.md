@@ -879,7 +879,7 @@ Of people who were there, it was how could we have been so stupid? It was so obv
 Well, yeah. If you tell people a mountain's going to explode, they're going to get really upset. No doubt about it.
 
 [01:02:02] John Dvorak:  
-That's right. But if you say it may not be for a year, they say, well, then why can't I go to work?
+That's right. But if you say it may not be for a year, they say, "well, then why can't I go to work?"
 
 [01:02:08] Art Bell:  
 And yet apparently it

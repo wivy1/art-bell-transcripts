@@ -212,7 +212,7 @@ So the whole notion that that life intelligent life can exist only on a planet o
 Egotistical, really.
 
 [00:23:02] Zecharia Sitchin:  
-Yeah, because we are really an insignificant Earth is an insignificant speck of dust in universal terms, and therefore when we ask each other, when people ask me, do you believe in God? I mean, first you have to define God. But in universal terms, of course I believe. I believe that as the Sumerians believe, and in a way I'm a descendant of the Sumerians because Abraham was a Sumerian who migrated to Canaan, and I'm one of his descendants.
+Yeah, because we are really an insignificant Earth is an insignificant speck of dust in universal terms, and therefore when we ask each other, when people ask me, "do you believe in God?" I mean, first you have to define God. But in universal terms, of course I believe. I believe that as the Sumerians believe, and in a way I'm a descendant of the Sumerians because Abraham was a Sumerian who migrated to Canaan, and I'm one of his descendants.
 
 [00:23:39] Art Bell:  
 However, you do believe that our creators-I'll just use that word-may be God with a small G.

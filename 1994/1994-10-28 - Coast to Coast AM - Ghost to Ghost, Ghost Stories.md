@@ -916,7 +916,7 @@ And as I sat there and stared at it and just could not move, it slowly turned to
 And as it faced me, I was just so scared. I just- I closed my eyes and opened my eyes, and it was gone. And now-
 
 [01:05:00] Art Bell:  
-I'm curious. At that moment, you closed your eyes and opened them, and it was gone. A lot of people would say to themselves, you know, that means I was imagining it.
+I'm curious. At that moment, you closed your eyes and opened them, and it was gone. A lot of people would say to themselves, "you know, that means I was imagining it."
 
 [01:05:09] Caller 13:  
 Right. I, I, well, nothing like that had ever happened to me before. You know, I no traumas in my life to do anything like that. And when it turned to me, it fully was a matter of five or seven seconds. As it turned, I was watching it turn towards me, and it turned towards me, and it was gone. And I just sat there, you know, curled right next to the TV's until my parents came home. It had just gotten dark, and I just sat there for, you know, 20 minutes or so, just not moving, just shaking.

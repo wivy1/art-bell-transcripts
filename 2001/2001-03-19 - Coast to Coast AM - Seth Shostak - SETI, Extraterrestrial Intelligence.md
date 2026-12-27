@@ -215,7 +215,7 @@ go by.
 Oh yeah.
 
 [00:15:28] Seth Shostak:  
-And there's all sorts of stuff, and you know, people say, well, I mean, you know, what about the secret military satellites? Well, they're going by too.
+And there's all sorts of stuff, and you know, people say, "well, I mean, you know, what about the secret military satellites?" Well, they're going by too.
 
 [00:15:36] Art Bell:  
 Those- Those too, yes.
@@ -626,7 +626,7 @@ Yes, you got to lead it like you lead a duck, right?
 All right. So somebody would almost have to want to be signaling us. They would almost have to want that, or signal our star system, right?
 
 [00:38:31] Seth Shostak:  
-Yeah, I think you're right. Either that, or they say, well, look, you know, why don't we just ping the nearest 1,000 or 10,000 stars?
+Yeah, I think you're right. Either that, or they say, "well, look, you know, why don't we just ping the nearest 1,000 or 10,000 stars?"
 
 [00:38:38] Art Bell:  
 Well, you've been looking for what? 45 years, did you say?

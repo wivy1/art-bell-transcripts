@@ -83,7 +83,7 @@ So you're going to encourage a million people to give it all up and go to Hollyw
 No, it really doesn't, and you know I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
 
 [00:12:37] Art Bell:  
-When you guys walked in the door at NBC and they said, okay, what have you got? And you said, well, we've got this thing on UFOs.
+When you guys walked in the door at NBC and they said, "okay, what have you got?" And you said, "well, we've got this thing on UFOs."
 
 [00:12:43] Bryce Zabel:  
 Sure.
