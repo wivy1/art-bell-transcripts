@@ -2675,7 +2675,10 @@ Art, this is Jerry. How you doing?
 Fine, Jerry.
 
 [02:42:43] Caller 9 (Jerry):  
-I'd like to say hi to Jose and James, how you doing?
+I'd like to say hi to Jose and James.
+
+[02:42:46] Jose Escamilla:  
+How you doing?
 
 [02:42:46] James A. Peters:  
 How you doing, bud?
@@ -2687,57 +2690,126 @@ All right. Listen, I hadn't got a chance to see your website pictures yet.
 Well, you okay? Too bad.
 
 [02:42:53] Caller 9 (Jerry):  
-But I believe I know what you're talking about here with these rods. Okay. I don't know if you're familiar with the name Charles Hickson, Art.
+But I believe I know what you're talking about here with these rods.
+
+[02:42:56] James A. Peters:  
+Okay.
+
+[02:42:58] Caller 9 (Jerry):  
+I don't know if you're familiar with the name Charles Hickson, Art.
 
 [02:43:01] Art Bell:  
 No.
 
 [02:43:02] Caller 9 (Jerry):  
-Okay. He supposedly he said he had an experience with UFO down here in Pascagoula.
+Okay, he-
 
-[02:43:07] Art Bell:  
+[02:43:02] Jose Escamilla:  
+Charles Hickson.
+
+[02:43:03] Caller 9 (Jerry):  
+Supposedly he said he had an experience with UFO down here in Pascagoula.
+
+[02:43:07] Jose Escamilla:  
 Yes, I remember Charles Hickson.
 
 [02:43:09] Caller 9 (Jerry):  
-Okay. I remember seeing him on a Geraldo thing. Right. Well, a few years back, him and I used to be real good fishing buddies.
+Okay.
 
-[02:43:16] Art Bell:  
+[02:43:10] Jose Escamilla:  
+I remember seeing him on a Geraldo thing.
+
+[02:43:12] Caller 9 (Jerry):  
+Right. Well, a few years back, him and I used to be real good fishing buddies.
+
+[02:43:16] Jose Escamilla:  
 Is he still living?
 
 [02:43:18] Caller 9 (Jerry):  
-No, he's not. God rest his soul. Anyway, we used to do a lot of fishing down here in the bayous, and he's the one that introduced me to these rods.
+No, he's not.
 
-[02:43:26] Art Bell:  
-Really.
+[02:43:19] Jose Escamilla:  
+Oh, God rest his soul.
+
+[02:43:20] Caller 9 (Jerry):  
+Anyway, we used to do a lot of fishing down here in the bayous, and he's the one that introduced me to these rods.
+
+[02:43:26] Jose Escamilla:  
+Really?
 
 [02:43:28] Caller 9 (Jerry):  
-I just wanted to confirm, or I think I'm going to confirm what you said, that they eat insects, because when we would see these, and I heard you say you had a four-foot rod on your website.
+I just wanted to confirm, or I think I'm going to confirm what you said,
+
+[02:43:31] James A. Peters:  
+Mm-hmm.
+
+[02:43:32] Caller 9 (Jerry):  
+that they eat insects.
+
+[02:43:33] James A. Peters:  
+Oh, good.
+
+[02:43:33] Caller 9 (Jerry):  
+Because when we would see these, and I heard you say you had a four-foot rod
+
+[02:43:37] James A. Peters:  
+Mm-hmm.
+
+[02:43:38] Caller 9 (Jerry):  
+on your website?
+
+[02:43:39] Jose Escamilla:  
+Yep.
 
 [02:43:40] Art Bell:  
 Yep.
 
 [02:43:40] Caller 9 (Jerry):  
-Yep. We've never seen anything that large down here. The biggest ones we've seen was maybe 6 inches long at the most, and they all seem to come from the swamp area, and so we-
+We've never seen anything that large down here. The biggest ones we've seen was maybe 6 inches long
+
+[02:43:48] Jose Escamilla:  
+Uh-huh.
+
+[02:43:48] Caller 9 (Jerry):  
+at the most, and they all seem to come from the swamp area, and so we-
 
 [02:43:54] Art Bell:  
 It's interesting.
 
 [02:43:56] Caller 9 (Jerry):  
-We assumed they would feed on the larvae.
+We assumed they would feed on the larvae
 
 [02:43:59] Art Bell:  
-How did you see them? How did you see them, sir?
+How did you-
+
+[02:43:59] Caller 9 (Jerry):  
+of the mosquitoes.
+
+[02:44:00] Art Bell:  
+How did you see them, sir?
 
 [02:44:02] Caller 9 (Jerry):  
-Well, straight on.
+Well, we'd-
 
 [02:44:03] Art Bell:  
-I mean, you saw them straight on when you were fishing,
+Straight on? I mean, you saw them straight on when you were fishing, or what?
 
 [02:44:04] Caller 9 (Jerry):  
-Or what? No, they would approach us. They wouldn't get too close. Of course, I had a cat. I don't know if had anything to do with he liked to go fishing with us, but the rods they would come in like packs of five, maybe five to eight.
+No, they would approach us. They wouldn't get too close.
 
-[02:44:19] Art Bell:  
+[02:44:09] James A. Peters:  
+Mm-hmm.
+
+[02:44:09] Caller 9 (Jerry):  
+Of course, I had a cat. I don't know if had anything to do with it. He liked to go fishing with us.
+
+[02:44:14] Art Bell:  
+Mm-hmm.
+
+[02:44:14] Caller 9 (Jerry):  
+But the rods they would come in like packs of five, maybe five to eight.
+
+[02:44:19] Jose Escamilla:  
 Were they in the water or off the water?
 
 [02:44:20] Caller 9 (Jerry):  
@@ -2780,7 +2852,13 @@ I'd like for you to stay in contact with us if you could email us or you know.
 Right, that was Skyfish, you said.
 
 [02:44:47] Art Bell:  
-Right, it's Skyfish at `pacbell.net`.
+Right, it's-
+
+[02:44:48] Jose Escamilla:  
+Skyfish at `pacbell.net`.
+
+[02:44:49] Art Bell:  
+Skyfish at `pacbell.net`.
 
 [02:44:50] Caller 9 (Jerry):  
 `pacbell.net`.
@@ -2792,9 +2870,15 @@ Yes, sir.
 All right, I got you. And, Art, appreciate your show, buddy.
 
 [02:44:56] Art Bell:  
-All right, thank you very much for calling. Take care.
+All right, thank you very much for calling.
 
-[02:44:58] Caller 9 (Jerry):  
+[02:44:57] Jose Escamilla:  
+Yeah, stay in touch.
+
+[02:44:58] Art Bell:  
+Take care.
+
+[02:44:58] James A. Peters:  
 Thank you.
 
 [02:44:59] Art Bell:  

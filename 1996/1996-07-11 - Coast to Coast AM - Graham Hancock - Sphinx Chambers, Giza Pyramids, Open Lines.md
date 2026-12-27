@@ -1241,7 +1241,7 @@ Fine. I've been enjoying your program tonight. Do you know that a friend of your
 No, I did not know that.
 
 [02:17:02] Caller 18 (Dora):  
-And I believe every word he said and any thing you want to know in the minutest detail, he has explained. Gordon-Michael Scallion.
+And I believe every word he said and anything you want to know in the minutest detail, he has explained. Gordon-Michael Scallion.
 
 [02:17:13] Art Bell:  
 Oh yes. Oh yes. Oh yes. Thank you. That's why I have the article. Did you fax that article to me?

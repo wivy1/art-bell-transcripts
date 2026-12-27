@@ -125,7 +125,7 @@ All right, hold tight. We're at the bottom of the hour. Oh, that's pretty cool. 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator, have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:29:25] Art Bell:  
-Actually, I can't think of any thing in the entire world that would be more convincing than building a UFO, even a scale model UFO that flew. I mean, does it get better than that for the media? The answer is absolutely no. If he can do that, then maybe disclosure is just about here. Yeah, I'd say that's off into the category of a headline of kinds. No doubt about it. He's going to build his own UFO. Or, yeah, I guess actually, dramatically, you could not possibly demonstrate it, you know, in a more graphic way. That would do the trick for me.
+Actually, I can't think of anything in the entire world that would be more convincing than building a UFO, even a scale model UFO that flew. I mean, does it get better than that for the media? The answer is absolutely no. If he can do that, then maybe disclosure is just about here. Yeah, I'd say that's off into the category of a headline of kinds. No doubt about it. He's going to build his own UFO. Or, yeah, I guess actually, dramatically, you could not possibly demonstrate it, you know, in a more graphic way. That would do the trick for me.
 
 [00:32:14] Art Bell:  
 Doctor Greer, welcome back.

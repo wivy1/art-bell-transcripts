@@ -577,13 +577,31 @@ And they were really pressured to find some solutions. And they didn't care at t
 So that the potential sacrifice of the few for the benefit of the many was an easy choice to make.
 
 [00:39:15] Al Bielek:  
-Exactly, it's a wartime choice, and that was what they were concerned with. Well, the test date was set for March '42, and Tesla realized that it was contingent upon him to make a decision as to whether he's going to go ahead with the test and sacrifice probably some sailors, or
+Exactly, it's a wartime choice, and that was what they were concerned with. Well, the test date was set for March '42, and Tesla realized that it was contingent upon him to make a decision as to whether he's going to go ahead with the test and sacrifice probably some sailors,
 
 [00:39:34] Art Bell:  
-Do you think sabotage the test? Yeah, do you think he or sabotage the test? Do you think that he knew that he would be sending men to their death?
+Did he-
+
+[00:39:35] Al Bielek:  
+or
+
+[00:39:35] Art Bell:  
+Do you think he-
+
+[00:39:36] Al Bielek:  
+sabotage the test.
+
+[00:39:37] Art Bell:  
+Yeah, do you think he- or sabotage the test.
+
+[00:39:39] Al Bielek:  
+Yes.
+
+[00:39:40] Art Bell:  
+Do you think that he knew that he would be sending men to their death?
 
 [00:39:45] Al Bielek:  
-And he refused to do it. Consequently, he sabotaged the test. It failed, and he bowed out, saying the test was a failure.
+Yes. And he refused to do it. Consequently, he sabotaged the test. It failed, and he bowed out, saying the test was a failure.
 
 [00:39:53] Art Bell:  
 Do you know how he sabotaged it?

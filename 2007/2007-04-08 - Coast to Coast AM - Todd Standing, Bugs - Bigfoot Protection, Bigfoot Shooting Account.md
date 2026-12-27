@@ -1132,7 +1132,7 @@ Good. How? Hi. I have a question. Apparently, in nineteen in the late '50s, ther
 Yep.
 
 [01:43:59] Caller 13 (Carol):  
-And in '59, apparently they found some feces which were analyzed by Bernard Heuvelmans, a big biologist, who said that since each animal has its own parasites, they're species specific, that and this host animal was an equally unknown animal. Have you do you know about this, and have you ever found any thing that you could analyze?
+And in '59, apparently they found some feces which were analyzed by Bernard Heuvelmans, a big biologist, who said that since each animal has its own parasites, they're species specific, that and this host animal was an equally unknown animal. Have you do you know about this, and have you ever found anything that you could analyze?
 
 [01:44:23] Todd Standing:  
 Yeah, I know about it. Hair has been DNA analyzed by Harvard, who has some sort of unknown species that was from China, which is most likely the Yeti.

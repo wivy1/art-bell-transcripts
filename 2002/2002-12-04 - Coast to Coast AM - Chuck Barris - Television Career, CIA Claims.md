@@ -26,7 +26,13 @@ Just a girl from Nevada.
 Who has a story.
 
 [00:04:11] Art Bell:  
-Okay. I want to tell you a little story. Thank you. Very quickly, as you know, I'm in Nevada too. I'm in Pahrump, Nevada.
+Okay. I want to tell you a little story.
+
+[00:04:17] Caller 1 (Paulette):  
+Thank you.
+
+[00:04:18] Art Bell:  
+Very quickly, as you know, I'm in Nevada too. I'm in Pahrump, Nevada.
 
 [00:04:22] Caller 1 (Paulette):  
 Yes, I do.
@@ -35,22 +41,28 @@ Yes, I do.
 Did you know that Pahrump, Nevada, as part of Nye County, has legal brothels?
 
 [00:04:27] Caller 1 (Paulette):  
-Oh yes, sir, I do.
+Oh yes, sir, I do. I live in Vegas.
 
 [00:04:28] Art Bell:  
-You did know? I think. I think a lot of the country knows that there are people who have fun at our expense here in Pahrump. And you know what they call young Pahrumpian women?
+You did know that? I think- I think a lot of the country knows that. There are people who have fun at our expense here in Pahrump. And you know what they call young Pahrumpian women?
 
 [00:04:40] Caller 1 (Paulette):  
 What would that be?
 
 [00:04:41] Art Bell:  
-Brothel sprouts. Ah, isn't that awful?
-
-[00:04:48] Caller 1 (Paulette):  
 Brothel sprouts.
 
-[00:04:49] Art Bell:  
-Oh God, of course it's not true.
+[00:04:44] Caller 1 (Paulette):  
+Ah!
+
+[00:04:44] Art Bell:  
+Isn't that aw-
+
+[00:04:45] Caller 1 (Paulette):  
+Ah!
+
+[00:04:46] Art Bell:  
+Isn't that awful? Brothel sprouts. Oh God, of course it's not true.
 
 [00:04:51] Caller 1 (Paulette):  
 Well, that's pretty cute. Pretty cute. It's a nice way to put it, isn't it?
