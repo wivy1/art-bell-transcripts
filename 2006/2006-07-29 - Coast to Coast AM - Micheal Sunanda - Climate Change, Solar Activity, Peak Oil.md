@@ -711,7 +711,7 @@ And Thomas Gold was a brilliant scientist who had these radical theories on a fe
 Okay. Well, I absolutely have an open mind, Michael. I really do have an open mind. So if you have some sort of scientific proof that these oil wells really are refilling, I'm listening.
 
 [01:32:52] Micheal Sunanda:  
-Okay. I'm not saying that the oil wells are refilling. I'm looking at the possibility that Earth is making oil in various places, and we need a comprehensive analysis of this from the people who are out in the field, and we need it honest. And I don't believe the oil industry is ever going to give us an honest answer. The most honesty I've heard is through the coast to coast.
+Okay. I'm not saying that the oil wells are refilling. I'm looking at the possibility that Earth is making oil in various places, and we need a comprehensive analysis of this from the people who are out in the field, and we need it honest. And I don't believe the oil industry is ever going to give us an honest answer. The most honesty I've heard is through the Coast to Coast.
 
 [01:33:17] Art Bell:  
 Well, I might agree with you on that point. I think that the oil industry is no doubt. I mean, they're a profit motivated industry, obviously, so they take advantage of what's a you know even if it's just a perceived shortage, Michael. They're going to take advantage of that and charge us more. There's no question about that. I have no doubt about that in my mind. It's just this peak oil thing, and whether we really are pumping the second harder to get half of the oil out of the ground, or whether there is virtually a limitless supply - that's a pretty big difference there.
