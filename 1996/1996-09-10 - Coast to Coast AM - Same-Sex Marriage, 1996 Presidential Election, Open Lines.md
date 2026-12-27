@@ -9,11 +9,8 @@ From the high desert and the great American Southwest, I bid you all good evenin
 [00:19:40] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
-[00:20:05] Unknown Speaker 1:  
-Hey,
-
 [00:20:10] Art Bell:  
-Good morning out there, everybody. Bit of music? I think so. I like it. I'm stuck on it. Hey, listen, we better get this straight. I've got conflicting information on what's going on in Japan right now. Earlier in the evening, the news services, CNN included, reported a 6.6 earthquake. A later bit of news that I've got from Reuters suggests a 6.9 earthquake. And I just got this this fax in the last break. Art, a 6.9 earthquake hit Tokyo, Japan, 10 minutes ago. Mitch in Seattle. So we've got to get this straight. Have there been two earthquakes, 6.6 and 6.9, near Tokyo? If that is true, if that is true, if there's a 6.9, and I can't say that I can verify this, following a 6.6, there could be some damage in Tokyo. So I'm not really sure what the deal is, and we'll wait till we hear. If you've heard a late report, I would appreciate any update. I've got a little conflicting news here. Ex-Senator Barry Goldwater suffered a stroke. He is in the hospital in Phoenix, and I wish him well. I understand that he has suffered no major consequences as a result of this. They believe, and I wish him well. And Senator Goldwater is somebody I have wanted to interview. I wanted to interview the senator for the longest time. So, if you're laying there in your hospital bed, Senator, if you ever get a chance, I sure would like to interview you. Art, consider this: How does the audience feel about this? We have here in the Madison High or the Madison area an openly bisexual man who teaches high school. Do you think his job ought to be guaranteed in view of this? Many gay rights folks here say yes. It is stuff like this that leads me to homeschooling, Mike. Well, I don't know. That's a close call in school, and the part about being openly bisexual-that's could be a potential problem, I suppose. But I, you know, looking at what the Senate did today, I don't agree with the second part. If somebody who is openly gay, wearing it on their sleeve, that sort of thing. Then I could understand, depending on the job, that it might have an effect on the job, and then of course it is a consideration in dismissal. I think that's fair, but as a general course of events, if somebody's private sexual life somehow comes to the attention of somebody else, I don't think that's cause to lose a job, and I don't think you ought to be able to get fired for that. So it depends on circumstances, frankly, but it's a close call. Oscar winner Jodie Foster has landed an out-of-this-world role. Believe it or not, Jodie Foster will play an astronomer who first hears intelligent radio signals from outer space. The movie is an adaptation of Contact, astronomer Carl Sagan's novel about detection of extraterrestrial life. Wow, that sounds like Arrival or a you know a version of Arrival, and so that should be interesting. Have you noticed how they just keep coming? This genre of movie they just keep coming, as though they are preparing us for something. Again, speaking of that, I you don't want to miss Courtney Brown Thursday night, Friday morning, Doctor Courtney Brown. That should be interesting, and then the weekend will kick off with Richard C. Hoagland on anti-gravity. Also, very interesting. First-time caller line, you're on the air. Hi.
+Hey, good morning out there, everybody. Bit of music? I think so. I like it. I'm stuck on it. Hey, listen, we better get this straight. I've got conflicting information on what's going on in Japan right now. Earlier in the evening, the news services, CNN included, reported a 6.6 earthquake. A later bit of news that I've got from Reuters suggests a 6.9 earthquake. And I just got this this fax in the last break. Art, a 6.9 earthquake hit Tokyo, Japan, 10 minutes ago. Mitch in Seattle. So we've got to get this straight. Have there been two earthquakes, 6.6 and 6.9, near Tokyo? If that is true, if that is true, if there's a 6.9, and I can't say that I can verify this, following a 6.6, there could be some damage in Tokyo. So I'm not really sure what the deal is, and we'll wait till we hear. If you've heard a late report, I would appreciate any update. I've got a little conflicting news here. Ex-Senator Barry Goldwater suffered a stroke. He is in the hospital in Phoenix, and I wish him well. I understand that he has suffered no major consequences as a result of this. They believe, and I wish him well. And Senator Goldwater is somebody I have wanted to interview. I wanted to interview the senator for the longest time. So, if you're laying there in your hospital bed, Senator, if you ever get a chance, I sure would like to interview you. Art, consider this: How does the audience feel about this? We have here in the Madison High or the Madison area an openly bisexual man who teaches high school. Do you think his job ought to be guaranteed in view of this? Many gay rights folks here say yes. It is stuff like this that leads me to homeschooling, Mike. Well, I don't know. That's a close call in school, and the part about being openly bisexual-that's could be a potential problem, I suppose. But I, you know, looking at what the Senate did today, I don't agree with the second part. If somebody who is openly gay, wearing it on their sleeve, that sort of thing. Then I could understand, depending on the job, that it might have an effect on the job, and then of course it is a consideration in dismissal. I think that's fair, but as a general course of events, if somebody's private sexual life somehow comes to the attention of somebody else, I don't think that's cause to lose a job, and I don't think you ought to be able to get fired for that. So it depends on circumstances, frankly, but it's a close call. Oscar winner Jodie Foster has landed an out-of-this-world role. Believe it or not, Jodie Foster will play an astronomer who first hears intelligent radio signals from outer space. The movie is an adaptation of Contact, astronomer Carl Sagan's novel about detection of extraterrestrial life. Wow, that sounds like Arrival or a you know a version of Arrival, and so that should be interesting. Have you noticed how they just keep coming? This genre of movie they just keep coming, as though they are preparing us for something. Again, speaking of that, I you don't want to miss Courtney Brown Thursday night, Friday morning, Doctor Courtney Brown. That should be interesting, and then the weekend will kick off with Richard C. Hoagland on anti-gravity. Also, very interesting. First-time caller line, you're on the air. Hi.
 
 [00:25:00] Caller 1 (Stu):  
 Hello.
@@ -1239,7 +1236,7 @@ Now.
 [01:40:57] Art Bell:  
 Now I want you to listen to the words here. This was said yesterday to be anti-family values. My wife pointed out earlier. If you listen to what she says, she says boyfriend, not husband. I repeat again. This is from my wife. She says boyfriend, not husband.
 
-[01:41:20] Unknown Speaker 2 (recording):  
+[01:41:20] Unknown Speaker 1 (recording):  
 I don't care about my boyfriend, the boy whose name is Victorino. I don't want him, can't stand him. He was no good, so I. Now come on. What was I supposed to do? He was out of town, and his two friends were so fine.
 
 [01:41:38] Art Bell:  
@@ -1642,7 +1639,7 @@ Well, and I appreciate your dilemma, and I think that it's wonderful that so man
 Well, they ought to be.
 
 [02:21:37] Caller 24:  
-Well, it's a tough question. I mean, I was thinking about it on the break about how difficult it is because people want to understand something, and there are certain experiences in life. I think that unless you've walked a mile in that person's shoes, they're impossible to understand. One would be a woman's time of the month. I can never possibly understand that experience. I can take another woman's-
+Well, it's a tough question. I mean, I was thinking about it on the break about how difficult it is because people want to understand something, and there are certain experiences in life. I think that unless you've walked a mile in that person's shoes, they're impossible to understand. One would be a woman's time of the month. I can never possibly understand that experience. I can take another wom- a woman's-
 
 [02:22:04] Art Bell:  
 I agree with you on that one.
@@ -1669,13 +1666,13 @@ Yeah.
 Another one would be, say, the experience an alcoholic has.
 
 [02:22:14] Art Bell:  
-I, you know, with regard to the woman's time of month, I have that. It's always been one of the great puzzlements to me, and I've arranged in my thinking from they use it as an excuse to go crazy once a month, meaning there isn't really a basic cause for it all. To it is absolutely a totally inescapable, truly medical condition over which they have no control whatsoever. Perhaps ought to be tied in chairs for several days until they're sane again.
+I, you know, with regard to the woman's time of month, I have that. It's always been one of the great puzzlements to me, and I've ranged in my thinking from they use it as an excuse to go crazy once a month, meaning there isn't really a basic cause for it all. To it is absolutely a totally inescapable, truly medical condition over which they have no control whatsoever. Perhaps ought to be tied in chairs for several days until they're sane again.
 
 [02:22:50] Caller 24:  
-Oh, you're going to have the women calling you about
+Oh, you're going to have the women calling you about that now.
 
 [02:22:52] Art Bell:  
-That. Yeah, well, that's all right. They know I'm. They know I'm right.
+Yeah, well, that's all right. They know I'm- they know I'm right.
 
 [02:22:54] Caller 24:  
 But my point being is is that I tend towards your second belief, which is is that it's absolutely legitimate what they're talking about. It's absolutely real. It's just because I'm male, I cannot know that experience, and I if I can't see it, know it. Then sometimes I don't believe it exists.
@@ -1684,16 +1681,28 @@ But my point being is is that I tend towards your second belief, which is is tha
 Right.
 
 [02:23:12] Caller 24:  
-Well, the same thing I think heterosexuals feel about homosexuals is they they just must be lying, or it just can't possibly exist. No, it's a good analogy.
+Well, the same thing I think heterosexuals feel about homosexuals is they they just must be lying, or it just can't possibly exist-
+
+[02:23:20] Art Bell:  
+No, it's a- it's a good analogy.
+
+[02:23:20] Caller 24:  
+Because they don't feel that way.
 
 [02:23:21] Art Bell:  
 Ah, that's a good analogy.
 
 [02:23:22] Caller 24:  
-They they don't they don't know that experience. They cannot know that experience. And you made the point to say that I don't think gay marriages would promote homosexuality. I do not think kicking and screaming you could tie a heterosexual down and make them gay. That's
+They they don't they don't know that experience. They cannot know that experience. And you made the point to say that I don't think gay marriages would promote homosexuality. I do not-
+
+[02:23:32] Art Bell:  
+Nah.
+
+[02:23:32] Caller 24:  
+Think kicking and screaming you could tie a heterosexual down and make them gay.
 
 [02:23:36] Art Bell:  
-Exactly right. That's exactly right. Thank you very, very much for the call. It was a good one. No, that's that's I'm sure that's true. I have no problem with that at all. I can relate to that very easily because to me personally, personally, homosexuality is repugnant. And you know, if anybody lays another guy lays a hand on my knee, look out. You know, I mean, protect your chin because one's coming your way. I don't want anything to do with that. But he's right. I mean, I don't understand it any more than I understand what a woman goes through at her time of the month. Nor will I ever. Nor, perhaps, do I wish to understand. Oh man! Back again to the first-time caller line. You're on the air. Hello.
+That's exactly right. That's exactly right. Thank you very, very much for the call. It was a good one. No, that's that's I'm sure that's true. I have no problem with that at all. I can relate to that very easily because to me personally, personally, homosexuality is repugnant. And you know, if anybody lays another guy lays a hand on my knee, look out. You know, I mean, protect your chin because one's coming your way. I don't want anything to do with that. But he's right. I mean, I don't understand it any more than I understand what a woman goes through at her time of the month. Nor will I ever. Nor, perhaps, do I wish to understand. Oh man! Back again to the first-time caller line. You're on the air. Hello.
 
 [02:24:28] Caller 25 (Lou):  
 Oh hi.
@@ -2644,7 +2653,13 @@ Hello. I want to talk to the Art Bell.
 Well,
 
 [03:12:05] Caller 38 (George):  
-I'm just kidding. I know your art. How you doing, Art?
+I'm just kidding. I know you're Art.
+
+[03:12:07] Art Bell:  
+Oh, good.
+
+[03:12:08] Caller 38 (George):  
+How you doing, Art?
 
 [03:12:08] Art Bell:  
 I'm doing all right.
