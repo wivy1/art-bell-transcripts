@@ -1642,7 +1642,7 @@ Yeah, we we started.
 Why do you want to start there?
 
 [01:31:44] Caller 13:  
-Well, we started challenging the devil that if he if he were real.
+Well, we started challenging the devil that if he were real.
 
 [01:31:50] Art Bell:  
 Yeah.

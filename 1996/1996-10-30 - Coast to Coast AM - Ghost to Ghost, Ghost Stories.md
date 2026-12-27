@@ -2290,7 +2290,7 @@ And one day, I went over to his house, and he was. I walked through the door, an
 Just gone.
 
 [02:00:37] Caller 25:  
-Just I didn't see him disappear. He couldn't have left. I was standing in the doorway, and it was just very, very strange. We got you know a real cold chill, and I asked him what he was talking about, and he said that they were talking about things that this guy had done in his life. And I said, well, where did he come from? And he said he was just in the house.
+Just I didn't see him disappear. He couldn't have left. I was standing in the doorway, and it was just very, very strange. We got you know a real cold chill, and I asked him what he was talking about, and he said that they were talking about things that this guy had done in his life. And I said, "well, where did he come from?" And he said he was just in the house.
 
 [02:01:07] Art Bell:  
 You know, you're the second call like that tonight. There was a lady who called also about a young boy who just appeared and talked with her, and she didn't think anything that strange of it at the time, which surprised me. And this sounds just like that.

@@ -212,7 +212,7 @@ It's our property. Yeah.
 Huh. How long have you been working on this?
 
 [00:10:59] Mel Waters:  
-Well, we've been out there for a couple years. I about four years now. But this project here with letting down the line, that's only been since last summer here. And it's just you know, I said, well, how come this thing isn't filling up?
+Well, we've been out there for a couple years. I about four years now. But this project here with letting down the line, that's only been since last summer here. And it's just you know, I said, "well, how come this thing isn't filling up?"
 
 [00:11:14] Art Bell:  
 Well, sure.

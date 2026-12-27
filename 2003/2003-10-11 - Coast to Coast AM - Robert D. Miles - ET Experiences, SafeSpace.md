@@ -654,7 +654,7 @@ She, so she said to me that. She wanted me to go to a briefing.
 A briefing.
 
 [00:59:31] Robert D. Miles:  
-A briefing. And that I said, well, you know, why are you here?
+A briefing. And that I said, "well, you know, why are you here?"
 
 [00:59:38] Art Bell:  
 Right.

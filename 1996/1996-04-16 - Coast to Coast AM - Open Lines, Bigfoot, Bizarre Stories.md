@@ -3194,7 +3194,7 @@ The only thing that bothers me about the deal is they say they were there huntin
 Well, it would depend on how you thought about it. In other words, that was not a creature for which bounty was offered.
 
 [03:06:59] Caller 49:  
-Well, but still, I mean, he said in his in his letter, he said that
+Well, but still, I mean, he said in his letter, he said that
 
 [03:07:05] Art Bell:  
 Let's see, coyotes were bringing $50 to $100 each, bobcats seven hundred and fifty or more. On good nights, you could average $400 or $500. So that's a significant earning for a night.

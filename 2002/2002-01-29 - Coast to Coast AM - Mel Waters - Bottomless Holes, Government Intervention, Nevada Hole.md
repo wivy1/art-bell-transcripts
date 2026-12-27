@@ -2003,7 +2003,7 @@ Well, well, they were aware of thing too,
 All right.
 
 [01:36:35] Mel Waters:  
-And so I says, can you in your gathering and in your research and your studies have you found this specific variety? And I said because this was the variety that grew by the property, and that's where I ended up at the second hole, is because they took me directly to not for the hole in particular.
+And so I says, "can you in your gathering and in your research and your studies have you found this specific variety?" And I said because this was the variety that grew by the property, and that's where I ended up at the second hole, is because they took me directly to not for the hole in particular.
 
 [01:37:01] Art Bell:  
 Well, then it's obvious to me that they knew your reputation. Right. They knew the whole story of the hole and the real motivation for inviting you down there, aside from the herbs and the rest of it, was that they had a hole of their own.

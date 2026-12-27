@@ -621,7 +621,7 @@ And he told me that this young lady named Kelly had died, and I knew the area wh
 You just knew it.
 
 [00:56:23] Caller 10 (Mark):  
-I just knew it, and we were kind of kicking around, and I we saw one of the sheriff's deputies' car go up there, and I went and flagged him down and asked him if he had been working the night she got killed, and he said yes, and I told him that she was a friend of mine, and I said to him, I know this is going to sound morbid, but what side of her body did the truck impact her on? He told me that the initial strike hit her on the right side, fracturing her pelvis. She flipped up over the truck and landed on her head and was killed immediately.
+I just knew it, and we were kind of kicking around, and I we saw one of the sheriff's deputies' car go up there, and I went and flagged him down and asked him if he had been working the night she got killed, and he said yes, and I told him that she was a friend of mine, and I said to him, "I know this is going to sound morbid, but what side of her body did the truck impact her on?" He told me that the initial strike hit her on the right side, fracturing her pelvis. She flipped up over the truck and landed on her head and was killed immediately.
 
 Now, this was within five minutes. This was the night before that I fell over. This was in five minutes of that time that the time of death was pronounced. And my belief is that she said came to me and said goodbye, and it was just it was just too weird.
 

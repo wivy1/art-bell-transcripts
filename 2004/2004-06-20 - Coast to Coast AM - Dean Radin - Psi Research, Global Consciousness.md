@@ -94,7 +94,7 @@ Well, one vision I can tell you about is one where I was transported into the fu
 Right.
 
 [00:13:55] Caller 1 (Daniel):  
-So he told me it was called Starburst 2020, and that means 72 years after Starburst was their civilization. So I asked him, what does Starburst mean?
+So he told me it was called Starburst 2020, and that means 72 years after Starburst was their civilization. So I asked him, "what does Starburst mean?"
 
 [00:14:11] Art Bell:  
 Right.

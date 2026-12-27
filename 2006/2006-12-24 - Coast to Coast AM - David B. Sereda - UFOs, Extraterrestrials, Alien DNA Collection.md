@@ -787,7 +787,7 @@ At Sycamore Canyon, this huge crescent moon-shaped, green, luminous UFO came out
 Well, that's exactly what it was-a greenish-white crescent-and it moved at a 20-degree angle rapidly and silently. You know, careening into Sycamore Canyon. There's no sound, but you remember the cloud cover was coming in, so it brightened up that whole field to the west-a greenish-white color. The whole cloud just lit up. Yeah.
 
 [01:44:48] David B. Sereda:  
-And then all of a sudden, we hear this these thumping blades of a of a you know massive blackhawk helicopter, I would presume. And we're in the middle of nowhere. I mean, we're way out there. We're not near any towns, and right after the UFO sighting, you hear the helicopters coming.
+And then all of a sudden, we hear this these thumping blades of a you know massive blackhawk helicopter, I would presume. And we're in the middle of nowhere. I mean, we're way out there. We're not near any towns, and right after the UFO sighting, you hear the helicopters coming.
 
 [01:45:04] Art Bell:  
 Well, it's always very interesting to have two eyewitnesses on at the same time. Blair, do you have a good question?

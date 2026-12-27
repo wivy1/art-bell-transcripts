@@ -1298,7 +1298,7 @@ Well, I said, number one, what's a financial chairman do?
 Yes.
 
 [01:19:53] George Green:  
-And the other thing I said, who is going to be the next president? Because they didn't tell me right offhand.
+And the other thing I said, "who is going to be the next president?" Because they didn't tell me right offhand.
 
 [01:20:00] Art Bell:  
 Uh-huh.

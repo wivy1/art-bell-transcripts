@@ -1071,13 +1071,13 @@ And really nothing much above it. Yes, that can be done.
 Holy moly!
 
 [01:34:33] Ronald Klatz:  
-Yeah, that can be done right now. And so we could essentially be growing new, you know, essentially new bodies for ourselves, and just do a head transplant. Now, if you were to do a head transplant at the at the nipple line, okay?
+Yeah, that can be done right now. And so we could essentially be growing new, you know, essentially new bodies for ourselves, and just do a head transplant. Now, if you were to do a head transplant at the nipple line, okay?
 
 [01:34:47] Art Bell:  
 At the what line? I'm sorry.
 
 [01:34:48] Ronald Klatz:  
-At the at the line of the nipples.
+At the line of the nipples.
 
 [01:34:50] Art Bell:  
 Yes.

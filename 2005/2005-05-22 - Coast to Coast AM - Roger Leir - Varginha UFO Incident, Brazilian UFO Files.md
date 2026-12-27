@@ -1657,7 +1657,7 @@ So he watched it, and he said in a 24-hour period everything healed, including t
 Okay. So right now we have a healthy, healed alien, and soon we have a dead alien. I mean, how do we get from there to there?
 
 [02:20:28] Roger Leir:  
-Okay. I said, what condition was the alien in when, or the being in when he left the hospital facility with a military guard? And he very specifically said to me he was in satisfactory medical condition. Now that, Art, is a very specific medical term. You talk about any dignitary or actor, actress that's reported in a hospital, and they tell you what condition. It's critical. It's satisfactory. Et cetera, et cetera.
+Okay. I said, "what condition was the alien in when, or the being in when he left the hospital facility with a military guard?" And he very specifically said to me he was in satisfactory medical condition. Now that, Art, is a very specific medical term. You talk about any dignitary or actor, actress that's reported in a hospital, and they tell you what condition. It's critical. It's satisfactory. Et cetera, et cetera.
 
 [02:20:58] Art Bell:  
 Right.

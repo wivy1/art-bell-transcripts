@@ -3133,7 +3133,7 @@ I don't know either, but I mean I was so scared. Like I said, I was only 14, and
 That was it. That was enough for you, huh? That
 
 [02:34:10] Caller 29 (Connie):  
-I when I seen that, and then upstairs it was raining, and my mom said, Did you guys close the upstairs window in the apartment upstairs?
+I when I seen that, and then upstairs it was raining, and my mom said, "Did you guys close the upstairs window in the apartment upstairs?"
 
 [02:34:19] Art Bell:  
 Yes.

@@ -329,7 +329,7 @@ It has two copper handles. We are in the process now of trying to find out what 
 Exactly. What do you hope to find? You are going to attempt then to breach the door found by Gantenbrink? What do you imagine you might find?
 
 [00:24:07] Zahi Hawass:  
-You know, I really do not. I cannot really answer this question until we'll take the photograph to see what's behind this door. And I hope that in this coming May in the cruise, I could have in my hand the information to tell everyone about that because I really believe that you know when Dannion Brinkley came to see me in Egypt and I met him for the first time, and I said, Dannion, what do you want to see here?
+You know, I really do not. I cannot really answer this question until we'll take the photograph to see what's behind this door. And I hope that in this coming May in the cruise, I could have in my hand the information to tell everyone about that because I really believe that you know when Dannion Brinkley came to see me in Egypt and I met him for the first time, and I said, "Dannion, what do you want to see here?"
 
 [00:24:34] Art Bell:  
 Yes,

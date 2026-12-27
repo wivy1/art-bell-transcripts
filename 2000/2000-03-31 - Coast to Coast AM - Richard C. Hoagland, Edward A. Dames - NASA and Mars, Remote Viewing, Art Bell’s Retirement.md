@@ -634,7 +634,7 @@ So you're sure?
 Yeah, I am sure. Remember now, things have changed. We don't do wet operations in the government anymore. We may farm that out to other organizations.
 
 [01:17:37] Art Bell:  
-I'm very glad you mentioned wet operations because another subject I covered with Ingo last night that you and I have talked about is remote influencing or psychokinesis. I don't know which word you want to use, remote influencing, I suppose. But we got right down to it last night, and I pinned down Ingo, and I said, Ingo, would it be possible to burst a blood vein in the head of that twerp over there in Iraq? And he said yes, it would.
+I'm very glad you mentioned wet operations because another subject I covered with Ingo last night that you and I have talked about is remote influencing or psychokinesis. I don't know which word you want to use, remote influencing, I suppose. But we got right down to it last night, and I pinned down Ingo, and I said, "Ingo, would it be possible to burst a blood vein in the head of that twerp over there in Iraq?" And he said yes, it would.
 
 [01:18:12] Ed Dames:  
 We spent a lot of time on this. A lot of time trying to work this problem. If we could have burst a blood vein into Saddam Hussein's head, we would have done it long ago.

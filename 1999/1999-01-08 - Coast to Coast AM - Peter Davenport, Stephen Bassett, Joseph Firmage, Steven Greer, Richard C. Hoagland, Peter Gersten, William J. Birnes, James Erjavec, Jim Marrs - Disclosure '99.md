@@ -1625,7 +1625,7 @@ That whole story was buried by the New York Times. Period.
 Well, the problem is, of course, that when you do that, even though people like you, Steve, raise hell about it, it has an immediate chilling effect across the board.
 
 [03:16:27] Stephen Bassett:  
-I talked to other journalists and I said, why don't you all speak up for these people? And you know and they kind of look kind of sheepish.
+I talked to other journalists and I said, "why don't you all speak up for these people?" And you know and they kind of look kind of sheepish.
 
 [03:16:34] Art Bell:  
 Well, yeah, it's kind of like, hey, I've got a family.

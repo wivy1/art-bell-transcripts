@@ -2096,7 +2096,7 @@ The next step, of course, would be, hey, want to take a tourist flight to the mo
 Well, sure, it'd be just a loop around the moon.
 
 [02:50:21] Richard C. Hoagland:  
-Max Faget, who was the designer of the Mercury capsule and the Gemini capsule, told me in an auditorium we were sitting in the back, looking at something, you know, waiting for something to start. And I said to him one day, I said, Max, could we take the shuttle to the moon? And I mean, here's a really bright guy, right?
+Max Faget, who was the designer of the Mercury capsule and the Gemini capsule, told me in an auditorium we were sitting in the back, looking at something, you know, waiting for something to start. And I said to him one day, I said, "Max, could we take the shuttle to the moon?" And I mean, here's a really bright guy, right?
 
 [02:50:42] Art Bell:  
 Yes.

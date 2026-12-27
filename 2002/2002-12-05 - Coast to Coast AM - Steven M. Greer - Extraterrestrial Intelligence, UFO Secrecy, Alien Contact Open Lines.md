@@ -78,7 +78,7 @@ And he read every one of those books, and we sat at the table, and he asked ques
 So you knew what you were dealing with.
 
 [00:12:20] Caller 1 (Ronald):  
-Yes, I knew who I was dealing with because I figured it out right off the bat. Okay. I walked up to him, and I had my nose about 18 inches from his, and I says, Mister, what planet are you from?
+Yes, I knew who I was dealing with because I figured it out right off the bat. Okay. I walked up to him, and I had my nose about 18 inches from his, and I says, "Mister, what planet are you from?"
 
 [00:12:37] Art Bell:  
 He answered, the Pleiades.

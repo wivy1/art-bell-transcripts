@@ -707,7 +707,7 @@ There would have to be some retraining, I suppose.
 Yes,
 
 [01:30:31] Art Bell:  
-With a with a border patrol.
+With a border patrol.
 
 [01:30:33] Dale Brown:  
 Absolutely, but we've done it on a very limited basis. We use National Guard forces to help the Coast Guard, the Customs Service. That we use them to inspect containers coming in from overseas, we do use them, but on a very limited basis. We need to have a national commitment to use the National Guard specifically to secure the borders of the United States. With that kind of manpower, we have, so we have almost 1 million troops available. If we use to the National Guard, the Air National Guard, and the Army National Guard, we have a very large force available to be able to do that. Even if they were deployed on a very part-time basis, we still have several thousand troops available to secure the borders. We could do it. We could do the mission if we have the national will to do it,

@@ -439,7 +439,7 @@ Yeah, well, but the thing with this particular one is they knew exactly what I w
 Well, then, how in heaven's name did you get as far as the upside down forks?
 
 [00:50:47] Philip Gardiner:  
-Well, maybe they. I actually asked the same question. I said, you know, if this is all so secret, why are you actually sitting here telling me these things now, full well who I am?
+Well, maybe they. I actually asked the same question. I said, "you know, if this is all so secret, why are you actually sitting here telling me these things now, full well who I am?"
 
 [00:50:56] Art Bell:  
 Yes.
@@ -1042,7 +1042,7 @@ Well, I asked if are you an angel, and they said yes. I said, are you an alien? 
 Okay.
 
 [01:46:17] Caller 10 (Ronnie):  
-I said, what are you here for? And they said to help me.
+I said, "what are you here for?" And they said to help me.
 
 [01:46:21] Art Bell:  
 And have they really done that?

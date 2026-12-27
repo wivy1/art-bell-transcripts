@@ -476,7 +476,7 @@ But he has on his frame cap, and not with the grommet out. Most pilots in those 
 Yes.
 
 [01:06:46] J. Bond Johnson:  
-The Charles C. Charles kind of gay blades. But here was General Ramey, very crisp in his uniform, with his frame cap intact, his ribbons on, his formal, dressy, classy uniform. He comes in, and I said, General, could I you know pose you here, or could I get you to kneel down there and examine this material? And he did. And that's what I can remember. When he picked up a big piece of it didn't bend or anything. He didn't you know it was just it was like cardboard at that point.
+The Charles C. Charles kind of gay blades. But here was General Ramey, very crisp in his uniform, with his frame cap intact, his ribbons on, his formal, dressy, classy uniform. He comes in, and I said, "General, could I you know pose you here, or could I get you to kneel down there and examine this material?" And he did. And that's what I can remember. When he picked up a big piece of it didn't bend or anything. He didn't you know it was just it was like cardboard at that point.
 
 [01:07:21] Art Bell:  
 Mm-hmm.

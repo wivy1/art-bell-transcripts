@@ -663,7 +663,7 @@ And he's walking by, and I said to myself, Oh my God, it's that guy! It's that g
 Okay, so finally there was somebody. Oh, good.
 
 [02:15:56] Jim Sparks:  
-Yeah, yeah, yeah, yeah. And then to watch him walk by. He stops, and the camera's rocking back and forth. And I'm gonna, you know, when the camera rocks back and forth, because he takes a stop, because obviously he sees me, and it occurs to him I must know this person. And he turns around and walks up to me, and he says, Do I know you? And guess what I said? No.
+Yeah, yeah, yeah, yeah. And then to watch him walk by. He stops, and the camera's rocking back and forth. And I'm gonna, you know, when the camera rocks back and forth, because he takes a stop, because obviously he sees me, and it occurs to him I must know this person. And he turns around and walks up to me, and he says, "Do I know you?" And guess what I said? No.
 
 [02:16:23] Art Bell:  
 Really?

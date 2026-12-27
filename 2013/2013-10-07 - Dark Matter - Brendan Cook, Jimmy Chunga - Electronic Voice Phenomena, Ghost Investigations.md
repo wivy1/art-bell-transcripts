@@ -1016,7 +1016,7 @@ Yeah. First of all, by number, I don't think that many children die compared to 
 And that's the thing.
 
 [01:18:20] Jimmy Chunga:  
-Well, you know, you think about child mortality through history in America, child mortality is not what it used to be. But you know, back in the in the you know 16, 17, 1800s here on this continent, child mortality was considerably higher. Just because we're hearing a child's voice doesn't mean it's you know of a recently deceased child. It could be you know that child could be, you know, could have died hundreds of years ago.
+Well, you know, you think about child mortality through history in America, child mortality is not what it used to be. But you know, back in the you know 16, 17, 1800s here on this continent, child mortality was considerably higher. Just because we're hearing a child's voice doesn't mean it's you know of a recently deceased child. It could be you know that child could be, you know, could have died hundreds of years ago.
 
 [01:18:49] Art Bell:  
 It's true. The ghost phenomena, gentlemen, is it local? I ask this because what we're hearing, obviously, is English. One would imagine that you know children and adults are dying all over the world. You don't have to imagine that. You know that. So we're not hearing French, German, Spanish, Chinese.

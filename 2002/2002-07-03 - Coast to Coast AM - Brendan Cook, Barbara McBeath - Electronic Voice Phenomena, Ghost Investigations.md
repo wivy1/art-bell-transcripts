@@ -1322,7 +1322,7 @@ Well, I'll tell you, the first really, really strong, clear EVP that we recorded
 Understand? Yes.
 
 [01:25:23] Brendan Cook:  
-And I talk I talked with everybody and asked them, did Barry just say anything?
+And I talk I talked with everybody and asked them, "did Barry just say anything?"
 
 [01:25:28] Art Bell:  
 Well, the next, listen to me now. The next thing, obviously, to try is to get an interactive response.

@@ -2698,7 +2698,7 @@ And I was just curious. With all the traveling that Art does, I'm surprised that
 Well, he lived a gypsy life for a long time. He was going from one radio job to another, climbing the ladder to where he is right now, and I always lived on the East Coast in a climate that he detests. So our paths just didn't cross. I was busy and he was busy and.
 
 [02:31:15] Art Bell:  
-It is true. She's right. I led a very gypsy-like existence. It is the nature of those who are in radio. And she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, it went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
+It is true. She's right. I led a very gypsy-like existence. It is the nature of those who are in radio. And she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, it went up to 60 today and the sun was shining, and I said, "you know, why don't you sell that place back there and move out here?" And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
 
 [02:31:41] Jane Bell:  
 And where the real estate market is so limp that I couldn't sell my house if I wanted to.

@@ -341,7 +341,7 @@ Well, yeah, it's always hard to you know predict the future. In that say, when y
 Wow.
 
 [00:47:49] Kevin FitzGerald:  
-You know, I think would even be better than sort of regrowing something in a in a you know dish or something and then putting it in. But the idea of being, of course, that at some point in time, as we developed, we grew a lung, and so obviously the genetic commands on how to do that are there.
+You know, I think would even be better than sort of regrowing something in a you know dish or something and then putting it in. But the idea of being, of course, that at some point in time, as we developed, we grew a lung, and so obviously the genetic commands on how to do that are there.
 
 [00:48:09] Art Bell:  
 So somewhere there is a genetic switch that, if thrown, says grow lung.
