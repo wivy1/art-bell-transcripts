@@ -489,11 +489,8 @@ I, you know, I would bet you that there's a lot more that going on than you woul
 [00:57:50] Art Bell:  
 Like what?
 
-[00:57:51] Unknown Speaker 1:  
-Oh, oh -
-
-[00:57:52] Don McAlvany:  
-Well, well, let me let me let me say this. I changed my mind. I'm not going to send them one newsletter. If they call in the agent number, I'm going to send them two. It's another one that's very important, very important. And I don't know if you've seen it already, but I did it in July. It's called Escaping the Socialist Juggernaut in America Towards Greater Self-Sufficiency.
+[00:57:51] Don McAlvany:  
+Oh, oh, well, well, let me, let me, let me say this. I changed my mind. I'm not going to send them one newsletter. If they call in the 800 number, I'm going to send them two. It's another one that's very important, very important. And I don't know if you've seen it already, but I did it in July. It's called Escaping the Socialist Juggernaut in America Towards Greater Self-Sufficiency.
 
 [00:58:08] Art Bell:  
 Yes.
@@ -564,10 +561,13 @@ I think you ought to have a cottage business, find a second source of income. I 
 I think you want to, you want, you want to develop alternate sources of information. Programs like yours, newsletters like mine. Look, there's a lot of good hard money conservative patriotic newsletters out there. You want to take three or four or five, not just mine. There's some other good ones out there Ron Paul's got a great one and Mark Nesman's got one called Low Profile. There's some really good newsletters out there. Okay, community, let me, let me - those, those are some financial self-sufficiency ideas. Basically, be liquid. Avoid long government bonds, corporate bonds, municipal bonds. Avoid the stock market. Avoid equity mutual funds exception maybe gold stocks or gold stock mutual funds. They did great last year. They were up about 100%. Not much this year. I think they'll be okay the next couple of years.
 
 [01:04:35] Art Bell:  
-Alternative energy. I suppose all the rest of it. Whatever you can do to become independent. Don, look, we got a we've got a break here at the bottom of the hour. Hold on just a sec. All right. Don McAlvany is my guest, author of the McAlvany Intelligence Advisor. There's a lot of information being dispensed at the moment. More in about four moments. This is -
+Alternative energy. I suppose all the rest of it. Whatever you can do to become independent. Don, look, we got a we've got a break here at the bottom of the hour. Hold on just a sec. All right?
 
-[01:05:29] Unknown Speaker 2:  
-This is the -
+[01:04:53] Don McAlvany:  
+Mm-hmm.
+
+[01:04:54] Art Bell:  
+Don McAlvany is my guest, author of the McAlvany Intelligence Advisor. There's a lot of information being dispensed at the moment. More in about four moments. This is CBC.
 
 [01:05:29] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now, here again is Art.
@@ -700,8 +700,8 @@ They were murdered. It was something on the level of that the Nazis would do, an
 
 This is why, and I don't know, I don't know if I said this earlier in the program, or maybe I said it to you off the air. I think I said it earlier in the program. Don't count off. Don't count Bill Clinton out for being reelected in 1996.
 
-[01:23:55] Unknown Speaker 3:  
-I don't
+[01:23:55] Art Bell:  
+I don't. I don't.
 
 [01:23:56] Don McAlvany:  
 Because they can with all the mendacity that the thinking people in your audience and hopefully they read my newsletter. Know that we know that they can cover that up. That they, if they control the levers of power in the press.
@@ -790,19 +790,19 @@ Yeah, I see a lot of faxes like that, and I think that some end up being accurat
 
 Let me tell you why it's not off the wall, though. Whether this particular communiqué is accurate, conceptually it's not off the wall. We know that they went in for warrantless searches in the public housing projects in Chicago earlier this year.
 
-[01:34:01] Unknown Speaker 4:  
+[01:34:01] Art Bell:  
 That's right.
 
 [01:34:02] Don McAlvany:  
-And then bragged about it on MTV.
+And Bill Clinton then bragged about it on MTV and said,
 
-[01:34:03] Unknown Speaker 4:  
+[01:34:03] Art Bell:  
 That's right.
 
 [01:34:03] Don McAlvany:  
-Do a lot more of that.
+"We'll do a lot more of that."
 
-[01:34:04] Unknown Speaker 4:  
+[01:34:04] Art Bell:  
 That's it.
 
 [01:34:05] Don McAlvany:  
@@ -1059,12 +1059,15 @@ Jack is doing a dynamite job on trying to wake up police around the country. You
 All right, good, Don. On the wild card line, you're on the air with Don McAlvany. Good morning.
 
 [02:03:56] Caller 5:  
-Well, hello, Don.
+Well, hello, Don?
 
-[02:03:58] Unknown Speaker 5:  
+[02:03:58] Don McAlvany:  
 Yes.
 
-[02:03:58] Unknown Speaker 6:  
+[02:03:58] Caller 5:  
+Art?
+
+[02:03:58] Art Bell:  
 Yes.
 
 [02:03:59] Caller 5:  

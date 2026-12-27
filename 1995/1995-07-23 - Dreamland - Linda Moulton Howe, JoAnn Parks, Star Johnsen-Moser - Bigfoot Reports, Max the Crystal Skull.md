@@ -956,13 +956,22 @@ I'm in Destrehan, Louisiana.
 All right. Well, you're on the air.
 
 [00:59:53] Caller 11:  
-Wonderful. I'm calling tonight about the skull.
+Wonderful. I'm calling tonight about the skull?
 
-[00:59:59] Unknown Speaker 1:  
+[00:59:59] Art Bell:  
 Yes.
 
+[00:59:59] Unknown Speaker 1:  
+Uh-huh.
+
 [01:00:01] Caller 11:  
-What I wanted to ask is, I was doing some research, and the question that Star had Star said that the skull had held some secrets, and that it had keys to the mysteries and opened doors of chambers. And I did some research about masons, and they're associated with skull and crossbones and Egyptology. Mhm. And then Egypt, you know, Egyptology is associated with pyramids and chambers. So I was wondering if this skull had any relation to this type of thought.
+And what I wanted to ask is, I was doing some research, and the question that Star had Star said that the skull had held some secrets, and that it had keys to the mysteries and opened doors of chambers. And I did some research about masons, and they're associated with skull and crossbones and Egyptology?
+
+[01:00:20] JoAnn Parks:  
+Mm-hmm.
+
+[01:00:21] Caller 11:  
+And then Egypt, you know, Egyptology is associated with pyramids and chambers. So I was wondering if this skull had any relation to this type of thought.
 
 [01:00:30] Art Bell:  
 All right.
@@ -971,13 +980,19 @@ All right.
 Well, when we take photographs, research photographs of the skull, you can see various images in it. You can see pyramids, there are several pyramids under its nose that goes back inside. You can see something that looks like Bigfoot. You can see underwater scenes, inner earth scenes. You can see extraterrestrial that sits in its eye. You can see UFOs.
 
 [01:00:54] Art Bell:  
-Matter of fact, in the photograph I've got here, you can see a couple of things. I'm and maybe the more the you stare, the more you see. I'm not sure. Exactly. But it is odd.
+Matter of fact, in the photograph I've got here, you can see a couple of things. I'm and maybe the more the you stare, the more you see. I'm not sure.
+
+[01:01:02] JoAnn Parks:  
+Exactly.
+
+[01:01:03] Art Bell:  
+But it is odd.
 
 [01:01:04] JoAnn Parks:  
 Yes, it will come in and out. It's like the rock has picked up sound and, like I said, an image and vibration occurring around it in time, and it's programmed there. And for various people, viewing it can be intuitive when they sit and touch the skull. They will, it's like a flashback. They will pick up these images off of it.
 
 [01:01:20] Art Bell:  
-Strange.
+Strange. All right.
 
 [01:01:20] Star Johnsen-Moser:  
 One of the things that's really interesting, as I mentioned, I was just down in the Yucatán, and I noticed that Max's nose indenture is shaped exactly like the Mayan arches in the sacred sites.

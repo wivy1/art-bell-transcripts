@@ -348,7 +348,7 @@ Well, it would not be particularly impressive on the ground anyway. You've got t
 [00:35:12] Caller 5 (James):  
 Okay.
 
-[00:35:12] Unknown Speaker 1:  
+[00:35:12] Art Bell:  
 Okay.
 
 [00:35:13] Caller 5 (James):  
@@ -1287,19 +1287,22 @@ Did you?
 No.
 
 [01:16:36] Art Bell:  
-No.
+No?
 
-[01:16:36] Unknown Speaker 2:  
-No.
-
-[01:16:37] Caller 15 (Antonio):  
-Said I was actually.
+[01:16:36] Caller 15 (Antonio):  
+No. Said I was actually-
 
 [01:16:38] Art Bell:  
-So they planted the cocaine on you.
+So they, they planted the cocaine on you.
 
 [01:16:40] Caller 15 (Antonio):  
-They did. They planted it. Why? To set me up.
+They did. They planted it.
+
+[01:16:42] Art Bell:  
+Why?
+
+[01:16:42] Caller 15 (Antonio):  
+To set me up.
 
 [01:16:43] Art Bell:  
 For because of what?
@@ -1314,7 +1317,7 @@ I thought you said it was the '60s.
 Well, this is late '60s, early seventies.
 
 [01:16:54] Art Bell:  
-All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dumb doesn't like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
+All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dime a dozen like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
 
 [01:17:25] Caller 16:  
 Hello.
@@ -1635,19 +1638,16 @@ Yes.
 On that story about the guy who had these figurines carved by native North American Indians.
 
 [01:42:33] Art Bell:  
-Oh, the heads,
-
-[01:42:34] Unknown Speaker 3:  
-Yeah.
+Oh, the heads, yeah.
 
 [01:42:35] Caller 21:  
 Yeah. Well, how did native North American Indians in those days know what a gorilla or a baboon looked like?
 
 [01:42:40] Art Bell:  
-Well, I don't know. I guess that's part of the whole thing. Well,
+Well, I don't know. I guess that's part of the whole thing. I mean-
 
 [01:42:43] Caller 21:  
-I'm just saying.
+Well, I'm, I'm just saying, you know.
 
 [01:42:44] Art Bell:  
 You answer that, and you answer a lot. Thank you, thank you very much for the call. Heads. He said he didn't display them. I don't blame him. You imagine somebody coming over to your house and here's all these heads. East of the Rockies, you're on the air. Hi.
