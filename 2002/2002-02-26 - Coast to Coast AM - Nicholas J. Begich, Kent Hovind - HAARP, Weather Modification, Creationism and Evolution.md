@@ -1364,16 +1364,28 @@ This is Larry from Cape Cod, Massachusetts.
 Yes, Larry.
 
 [01:26:33] Caller 6 (Larry):  
-WXTK. Yes. 95.1 FM.
+WXTK.
+
+[01:26:35] Art Bell:  
+Yes, sir.
+
+[01:26:35] Caller 6 (Larry):  
+95.1 FM.
 
 [01:26:37] Art Bell:  
-95.1.
+95.1?
 
 [01:26:38] Caller 6 (Larry):  
-FM. Yes, sir. Yes, sir. We listen to you just about every night. Always on these kind of topics. Okay.
+FM.
+
+[01:26:40] Art Bell:  
+Yes, sir.
+
+[01:26:40] Caller 6 (Larry):  
+Yes, sir. We listen to you just about every night. Always on these kind of topics.
 
 [01:26:43] Art Bell:  
-Okay. Fire away.
+Okay, okay. Fire away.
 
 [01:26:45] Caller 6 (Larry):  
 Hello, Mr. Doctor Hovind, I should say.
@@ -1382,7 +1394,13 @@ Hello, Mr. Doctor Hovind, I should say.
 Yes, sir. Hello. How you doing?
 
 [01:26:49] Caller 6 (Larry):  
-You're a graduate, and I'm going to school. Hey, great. At a little bit far. Art will let me mention the school's name.
+You're a graduate, and I'm going to school.
+
+[01:26:51] Kent Hovind:  
+Hey, great.
+
+[01:26:51] Caller 6 (Larry):  
+Same place. I don't know if Art will let me mention the school's name.
 
 [01:26:56] Art Bell:  
 Yeah, you will.
@@ -1393,14 +1411,23 @@ Okay, would be Patriot University.
 [01:26:59] Art Bell:  
 Okay.
 
-[01:26:59] Caller 6 (Larry):  
-Great.
+[01:26:59] Kent Hovind:  
+Oh, great. Great.
+
+[01:27:00] Caller 6 (Larry):  
+And I have-
 
 [01:27:00] Art Bell:  
-Same place, Doctor Hovind went.
+All right. Same place Doctor Hovind went.
+
+[01:27:02] Kent Hovind:  
+Yep.
 
 [01:27:03] Caller 6 (Larry):  
-Yes, he studied two degrees. I really enjoyed it.
+Yes, he studied two degrees there.
+
+[01:27:04] Kent Hovind:  
+I really enjoyed it.
 
 [01:27:05] Art Bell:  
 All right, so obviously you're a comrade in arms here.

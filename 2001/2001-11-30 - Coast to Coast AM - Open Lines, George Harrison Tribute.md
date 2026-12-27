@@ -241,19 +241,25 @@ Oh gosh, Ryan here.
 Ryan, where are you?
 
 [00:28:14] Caller 6 (Ryan):  
-I'm sorry. How am I? I am yourself. I know you're good. I'm glad you're fine.
+I'm sorry. How am I? I am. Yourself? I know you're good. I'm here.
 
-[00:28:19] Art Bell:  
-No, I was asking where are you.
+[00:28:18] Art Bell:  
+I'm glad you're fine. No, I was asking where are you.
 
 [00:28:20] Caller 6 (Ryan):  
-Oh, I am here in Kansas City, here on 710 KCMO. Right. Must admit to being an avid listener. I've missed a few of your shows, I confess, and I'm wondering what we've discussed about Ginger, what we've heard about her.
+Oh, I am here in Kansas City, hearing you on 710 KCMO.
+
+[00:28:25] Art Bell:  
+Right.
+
+[00:28:26] Caller 6 (Ryan):  
+Must admit to being an avid listener. I've missed a few of your shows, I confess, and I'm wondering what we've discussed about Ginger, what we've heard about her.
 
 [00:28:35] Art Bell:  
 Oh, Ginger! Well, that's a female name, but it doesn't mean it's a female. Whatever the hell it is.
 
 [00:28:41] Caller 6 (Ryan):  
-No, sir. I've I'm under the impression that it's anti-gravity. I was fascinated by your program and something I heard on NPR as well. Are you in agreement with that?
+No, sir. I'm under the impression that it's anti-gravity. I was fascinated by your program and something I heard on NPR as well. Are you in agreement with that?
 
 [00:28:51] Art Bell:  
 No, I would lay you money. It is not anti-gravity.
@@ -2233,7 +2239,13 @@ Oh yeah,
 Be careful here.
 
 [02:13:23] Caller 32 (Charles):  
-By the way, this is Charles. I'm driving across Oklahoma, listening to you on 1200 WOAI. Oh yes. Okay, but the second question is: Well, there hasn't been that many UFO sightings. Do you think they're just waiting, sitting back, and seeing what's going to happen with what happened on 9/11?
+By the way, this is Charles. I'm driving across Oklahoma, listening to you on 1200 WOAI.
+
+[02:13:30] Art Bell:  
+Oh yes.
+
+[02:13:31] Caller 32 (Charles):  
+Okay, but the second question is: Well, there hasn't been that many UFO sightings. Do you think they're just waiting, sitting back, and seeing what's going to happen with what happened on 9/11?
 
 [02:13:42] Art Bell:  
 You're actually wrong about the UFO sightings, and we kind of talked a little bit about this last night. There have been, in fact, there's been a lot of UFO sightings. In fact, right here in Pahrump, Nevada, where I am, there have been many, many recent UFO sightings. It's just that since 9/11, nothing else has been in the news, save this program, and even we devoted a very great deal of time, of course, after 9/11, to the whole thing, and continue to some degree. But it's you know it wiped everything off the news everything, and as I explained last night, UFO stories even big ones tend to be not the lead items on newscasts, right? In fact, a lot of times they're kickers. So you know, UFOs have been wiped so far off the news slate that you just don't hear about them. But trust me when I tell you, the reports have not diminished. In fact, perhaps the contrary. East of the Rockies, you're on the air.

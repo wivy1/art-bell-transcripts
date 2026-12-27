@@ -1440,7 +1440,13 @@ Okay. Let's see. I'm calling through KOGO.
 Yes.
 
 [01:42:29] Caller 19:  
-KOGO. Right. And you're talking about the person that was jumping off the bridge. They had a couple incidents here where that happened.
+KOGO.
+
+[01:42:30] Art Bell:  
+Right.
+
+[01:42:30] Caller 19:  
+And you're talking about the person that was jumping off the bridge. They had a couple incidents here where that happened.
 
 [01:42:35] Art Bell:  
 Yes.

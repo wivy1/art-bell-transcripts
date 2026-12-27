@@ -1392,19 +1392,73 @@ I did, sir. I'm a 55-year-old retired TVA worker.
 Oh, TVA worker.
 
 [02:16:12] Caller 2:  
-Yes, sir. I've been with I was with them for about 21 years.
+Yes, sir. I was with them for about 21 years.
 
 [02:16:17] Art Bell:  
-Okay, maybe you can help bring some light to what my guest said. And Ted Randall said that he thinks there's something going on at that stalled TVA nuke site,
+Okay, maybe-
+
+[02:16:19] Caller 2:  
+And-
+
+[02:16:19] Art Bell:  
+Maybe you can help bring some light to what my guest said. And Ted Randall said that he thinks there's something going on at that stalled TVA nuke site,
 
 [02:16:31] Caller 2:  
-Most definitely, sir. Most definitely. What is happening at the site where I work at now? I've been listening to you for about a year. I just recently acquired the Chicago station, 890 WLS. Yes, sir. Before I was listening on FM, but now for some reason we can't get it. But anyway, I've been working this job security. I'm a security guard, also, and they're in present building a school, and I'm about I'm within seeing distance of the largest plant, fossil burning plant, in the state of Tennessee, and I've been witnessing some sort of a phenomenon coming to this plant on and off for the last eight months.
+Most definitely, sir. Most definitely. What is happening at the site where I work at now? I've been listening to you for about a year. I just recently acquired the Chicago station, 890.
+
+[02:16:44] Art Bell:  
+WLS?
+
+[02:16:45] Caller 2:  
+Yes, sir. Before I was listening on FM, but now for some reason we can't get it. But anyway, I've been working this job security. I'm a security guard, also.
+
+[02:16:57] Art Bell:  
+Uh-huh.
+
+[02:16:57] Caller 2:  
+And they're in present building a school, and I'm within seeing distance of the largest plant, fossil burning plant, in the state of Tennessee.
+
+[02:17:10] Art Bell:  
+Mm-hmm.
+
+[02:17:11] Caller 2:  
+And I've been witnessing some sort of a phenomenon coming to this plant on and off for the last eight months.
 
 [02:17:23] Art Bell:  
 What kind of phenomena?
 
 [02:17:25] Caller 2:  
-It turns the sky orange when it comes in, and there are craft above me spraying this chemtrail you talk about. They're spraying some sort of a mist, and when it settles in around the two largest stacks in the United States, the only other two like them are in Switzerland. I helped build both of these. Anyway, when this mist settles in around the plant, you can still see the red lights on top of these 1,000 feet stacks, smoke stacks, and this orange light is in behind this mist. It's a gigantic something. I don't know what it is. It makes no sound whatsoever, but it comes in, and the hair on your arm from the magnetism from this thing. I think it's. I think it's sucking up the surface charge off of the gigantic two turbines that are over at the plant. I think it's sucking up the surface charge off of that and utilizing that static electricity, the magnetic field, to generate its own power. Do you understand what I mean?
+It turns the sky orange when it comes in, and there are craft above me spraying this chemtrail you talk about.
+
+[02:17:38] Art Bell:  
+Mm-hmm.
+
+[02:17:38] Caller 2:  
+They're spraying some sort of a mist, and when it settles in around the two largest stacks in the United States, the only other two like them are in Switzerland. I helped build both of these. Anyway, when this mist settles in around the plant,
+
+[02:17:53] Art Bell:  
+Mm-hmm.
+
+[02:17:53] Caller 2:  
+You can still see the red lights on top of these 1,000 feet stacks, smoke stacks, and this orange light is in behind this mist. It's a gigantic something. I don't know what it is. It makes no sound whatsoever,
+
+[02:18:09] Art Bell:  
+Mm.
+
+[02:18:09] Caller 2:  
+But it comes in, and the hair on your arm from the magnetism from this thing.
+
+[02:18:14] Art Bell:  
+Mm-hmm.
+
+[02:18:14] Caller 2:  
+I think it's sucking up the surface charge off of the gigantic two turbines that are over at the plant.
+
+[02:18:21] Art Bell:  
+Mm-hmm.
+
+[02:18:21] Caller 2:  
+I think it's sucking up the surface charge off of that and utilizing that static electricity, the magnetic field, to generate its own power. Do you understand what I mean?
 
 [02:18:31] Art Bell:  
 Yes, I do.

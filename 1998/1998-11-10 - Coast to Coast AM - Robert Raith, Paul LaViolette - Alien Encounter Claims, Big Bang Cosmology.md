@@ -1305,13 +1305,19 @@ Well, I don't have very high opinion of Stephen Hawking's theories, as you might
 But like, is mainstream science now beginning to move in that direction?
 
 [02:24:03] Paul LaViolette:  
-I think that they are trying to get away from the big bang theory, so they come up with these alternatives. Yeah, it's if you look at one one paper I wrote, it's in my book Beyond the Big Bang, summarized, you know, for a general audience. I disproven the big bang theory in 1986, showing that the data fit closer the idea of light losing energy as it travels through space rather than expansion. You know, in other words, the redshift not being due to expansion, yes, but due to tired light effect, as they call it. You find on four different cosmology tests the tired light model fits closer to the data, so that pretty much knocks the legs out from under big bang theory.
+I think that they are trying to get away from the big bang theory, so they come up with these alternatives. Yeah, it's if you look at one one paper I wrote, it's in my book Beyond the Big Bang, summarized, you know, for a general audience. I've disproven the big bang theory in 1986, showing that the data fit closer the idea of light losing energy as it travels through space rather than expansion. You know, in other words, the redshift not being due to expansion-
+
+[02:24:41] Art Bell:  
+Yes.
+
+[02:24:41] Paul LaViolette:  
+But due to tired light effect, as they call it. You find on four different cosmology tests the tired light model fits closer to the data, so that pretty much knocks the legs out from under big bang theory.
 
 [02:24:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. LaViolette. Hi.
 
 [02:25:00] Caller 3 (Bob):  
-All right.
+Art?
 
 [02:25:00] Art Bell:  
 Yes.
@@ -1323,7 +1329,19 @@ It's a pleasure talking with you. As I listen to some of these questions you're 
 Lubbock, Texas. All right.
 
 [02:25:11] Caller 3 (Bob):  
-Yes, sir, on KFYO. Yes, sir. I'm trying to conceptualize this gamma wave, cataclysmic wave. Yeah. I'm trying to conceptualize. Is this something that is like orbiting around our galaxy, or is this something that our solar system is orbiting through? I mean, have you gotten to orbit?
+Yes, sir, on KFYO.
+
+[02:25:13] Art Bell:  
+Yes, sir?
+
+[02:25:14] Caller 3 (Bob):  
+I'm trying to conceptualize this gamma wave, cataclysmic wave.
+
+[02:25:21] Paul LaViolette:  
+Superwave? Yeah.
+
+[02:25:23] Caller 3 (Bob):  
+I'm trying to conceptualize. Is this something that is like orbiting around our galaxy, or is this something that our solar system is orbiting through? I mean, have you gotten to orbit, or-
 
 [02:25:32] Paul LaViolette:  
 Don't mix this up with the photon belt. That's misinformation that's being put out there by people that are channeling. Okay. What this involves is an outburst of cosmic rays from the center of our galaxy. It's traveling radially outward. An intense volley of radiation, cosmic rays, X-rays, gamma rays, and so it forms in a way a shell. Imagine it lasts for somewhere between several hundred and 1,000 years. So it's going to be that thick, you know, in terms of light years.
