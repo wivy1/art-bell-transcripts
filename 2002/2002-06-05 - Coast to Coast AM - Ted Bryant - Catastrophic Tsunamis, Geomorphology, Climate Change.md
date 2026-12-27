@@ -1333,13 +1333,19 @@ I'm in Omaha, Nebraska.
 Yes, sir. Out in the middle of country.
 
 [02:30:37] Caller 10:  
-Yeah, yeah, great Midwest. But actually, I have a question for your guest. I was thinking about this. I know the fault line over in California is pretty unstable, and I was kind of wondering if a large piece of space debris, say a comet or the size of the asteroids that hit the Yucatan Peninsula, if that was to hit the Pacific Ocean, could that then set off the fault line and maybe?
+Yeah, yeah, great Midwest. But actually, I have a question for your guest. I was thinking about this. I know the fault line over in California is pretty unstable, and I was kind of wondering if a large piece of space debris, say a comet or the size of the asteroids that hit the Yucatan Peninsula, if that was to hit the Pacific Ocean, could that then set off the fault line and maybe-
 
 [02:31:07] Art Bell:  
-Oh, that's an also-
+Oh, that's an awfully-
 
 [02:31:08] Caller 10:  
-California slide off into the ocean.
+Make California-
+
+[02:31:09] Art Bell:  
+Yeah, that-
+
+[02:31:09] Caller 10:  
+Slide off into the ocean?
 
 [02:31:10] Art Bell:  
 Yeah, that's a really good question. I don't know about breaking off and falling in the ocean, but there is the San Andreas Fault and associated faults with it in California, which everybody worries all the time about here on the West Coast. Ted and he brings up an interesting point. You would think an impact, whether it would be on land or water, in that area would have a good chance, wouldn't it, of setting a fault of that size off?
@@ -1348,10 +1354,22 @@ Yeah, that's a really good question. I don't know about breaking off and falling
 We think of the Yucatan Peninsula comet that came in 65 million years ago,
 
 [02:31:40] Art Bell:  
-Right?
+Right.
 
 [02:31:41] Ted Bryant:  
-On a set up enormous earthquake, and we talk about things on the Richter scale, and Lisbon was about nine, about the biggest that we've ever conceived of in historical times. We think that the Yucatan hit was up in you know ten, eleven, and these things are going up on a log scale. We've got legends in Australia. One, the Aborigines described perfectly a comet coming in, and it was in a debris. It just wasn't a single object, but they talked about the whole ground shaking. And it's obvious that when these objects hit, and they don't have to be that big, that they can generate earthquakes. And if you've got this type of impact or debris impacting in an area like the San Andreas Fault, what do you need to trigger an earthquake? I don't think you're going to split half of California into the ocean, but you would certainly have the possibility of secondary effects like setting off and triggering an earthquake.
+On a- set up an enormous earthquake, and we talk about things on the Richter scale, and Lisbon was about nine, about the biggest that we've ever conceived of in historical times.
+
+[02:31:53] Art Bell:  
+Mm-hmm.
+
+[02:31:54] Ted Bryant:  
+We think that the Yucatan hit was up in you know ten, eleven, and these things are going up on a log scale. We've got legends in Australia. One, the Aborigines described perfectly a comet coming in, and it was in a debris. It just wasn't a single object, but they talked about the whole ground shaking.
+
+[02:32:16] Art Bell:  
+Hmm.
+
+[02:32:17] Ted Bryant:  
+And it's obvious that when these objects hit, and they don't have to be that big, that they can generate earthquakes. And if you've got this type of impact or debris impacting in an area like the San Andreas Fault, what do you need to trigger an earthquake? I don't think you're going to split half of California into the ocean, but you would certainly have the possibility of secondary effects like setting off and triggering an earthquake.
 
 [02:32:42] Art Bell:  
 All right, you might like to know, Ted, that on my website right now we've got links to not one but three of your books, actually. I guess that they're over on `amazon.com`. So people who have enjoyed listening tonight might want to look into the following books: Climate Process and Change. That's one book. Another is Natural Hazards, and the third book is Tsunami: The Underrated Hazard. So actually, Ted, we've got links on my website to all of your books.
