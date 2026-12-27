@@ -899,13 +899,25 @@ Hello, Art. How are you?
 Well, reasonably well. Where are you, sir?
 
 [01:21:48] Caller 4 (Mark):  
-My name is Mark, and I'm in Stanley, Washington. Hi, Mark. I'll try to make this brief. I've actually got a question and then a
+My name is Mark, and I'm in Spanaway, Washington.
+
+[01:21:50] Art Bell:  
+Hi, Mark.
+
+[01:21:51] Caller 4 (Mark):  
+I'll try to make this brief. I've actually got a question and then a comment.
 
 [01:21:54] Art Bell:  
-Comment. All right. First,
+All right.
 
 [01:21:55] Caller 4 (Mark):  
-I'd like to say I think your show is a godsend, and Joyce, I commend you on your courage and your tenacity for you know getting into this, holding, and getting the word out. Thank you. I have a question about the voicemail number you gave.
+First, I'd like to say I think your show is a godsend, and Joyce, I commend you on your courage and your tenacity for, you know, getting into this whole thing and getting the word out.
+
+[01:22:06] Joyce Riley:  
+Thank you.
+
+[01:22:06] Caller 4 (Mark):  
+I have a question about the voicemail number you gave.
 
 [01:22:09] Joyce Riley:  
 Yeah.
@@ -917,16 +929,34 @@ I have a brother-in-law who served in the armed forces, and he was over in the G
 It tells them to please send a letter with where they were stationed and their symptoms to the address, and I'd like to give that address out real quick, so people don't have to call the voicemail.
 
 [01:22:33] Art Bell:  
-All right, that's fine. Caller, you ready to copy? Yes, I am. Thank you. All right, go ahead, Joyce.
+All right, that's fine. Caller, you ready to copy?
+
+[01:22:36] Caller 4 (Mark):  
+Yes, I am. Thank you.
+
+[01:22:37] Art Bell:  
+All right.
+
+[01:22:37] Joyce Riley:  
+Okay.
+
+[01:22:37] Art Bell:  
+Go ahead, Joyce.
 
 [01:22:38] Joyce Riley:  
-Gulf War, thirty-five oh six, Highway Six South, number one seventeen, Sugar Sugar Land, S U G A R L A N D, Sugar Land, Texas, seven seven four seven eight dash four four zero one.
+Gulf War, 3506 Highway 6 South, number 117,
+
+[01:22:48] Art Bell:  
+Ok-
+
+[01:22:48] Joyce Riley:  
+Sugar, Sugar Land, S U G A R L A N D, Sugar Land, Texas, 77478-4401.
 
 [01:23:01] Art Bell:  
 All right, you're gonna have to do that again slowly.
 
 [01:23:03] Joyce Riley:  
-Okay, it's Gulf War thirty-five oh six, Highway Six South, number one one seven, Sugar Land, Texas, seven seven four seven eight dash four four zero one.
+Okay, it's Gulf War, 3506 Highway 6 South, number 117, Sugar Land, Texas, 77478-4401.
 
 [01:23:22] Art Bell:  
 All right, and what you want from them? Might as well say it right now. Is when they were there. You want their symptoms? You want to know what unit they were in? Anything else?
@@ -1445,13 +1475,13 @@ Yes, it is.
 All right. Here's the deal, folks. As I understand it, that videotape is available to Gulf War vets free of charge. You can also get that videotape for what, Joyce? A donation, a specific amount? What's the deal?
 
 [01:53:14] Joyce Riley:  
-Well, we'd like to get $20 to pay for all the shipping and everything of the video. If you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four zero one.
+Well, we'd like to get $20 to pay for all the shipping and everything of the video. If you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War, 3506 Highway 6 South, number 117, Sugar Land, Texas, 77478-4401.
 
 [01:53:40] Art Bell:  
-One more one more time, please. Experience tells me do it
+One more, one more time, please. Experience tells me do it again.
 
 [01:53:43] Joyce Riley:  
-Again. Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four four zero one.
+Gulf War, 3506 Highway 6 South, number 117, Sugar Land, Texas, 77478-4401.
 
 [01:54:01] Art Bell:  
 And the voicemail, which is presently full, and it's going to be completely out of hand tomorrow, Joyce. So you better get somebody on it. We will give out the voicemail number.
