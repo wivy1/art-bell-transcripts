@@ -1871,10 +1871,22 @@ You talking about David Blaine?
 I am.
 
 [02:13:24] Art Bell:  
-Yeah, I'm still you know honestly puzzled over the photograph. I've seen a demonstration of how people think it's faked, but I
+Yeah, I'm still you know honestly puzzled over the photograph. I've seen a demonstration of how people think it's faked, but-
 
 [02:13:34] Red Elk:  
-Think my friend, you could lift up and you can roll right underneath him. Yeah. So you think this? The one thing this man's got going for him for these abilities is his innocence. He is not heady over what he does, and that he had that childlike mind to learn this. And this is not the only thing he's learned. He's good. I would call him a great medicine man.
+I think, my friend,
+
+[02:13:35] Art Bell:  
+It-
+
+[02:13:35] Red Elk:  
+He could lift up and you can roll right underneath him.
+
+[02:13:40] Art Bell:  
+Yeah. So you think he's-
+
+[02:13:41] Red Elk:  
+I tell you this. The one thing this man's got going for him for these abilities is his innocence. He is not heady over what he does, and that's- he had that childlike mind to learn this. And this is not the only thing he's learned. He's good. I would call him a great medicine man.
 
 [02:14:01] Art Bell:  
 Well, the whole Peter Pan story supports a childlike mind.

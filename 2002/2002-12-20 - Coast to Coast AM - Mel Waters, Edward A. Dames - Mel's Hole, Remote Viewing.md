@@ -1978,22 +1978,34 @@ The person is not alive. It's a life form that's broken.
 Oh, isn't that interesting?
 
 [02:00:54] Edward A. Dames:  
-Yeah, it's just one of many things we teach in the workshop.
+Yeah, it's just one of many things we teach in the workshop. We teach it in the Mindazzle kit.
 
 [02:00:56] Art Bell:  
 So then determination that a person is dead is a relatively easy thing, quick thing to do.
 
 [02:01:02] Edward A. Dames:  
-Yes, very, very easy, very easy indeed. Yeah, sometimes it's sad. I mean, you know, when you're looking for a
+Yes, very, very easy, very easy indeed. Yeah, sometimes it's sad. I mean, you know, when you're looking for a loved one.
 
 [02:01:07] Art Bell:  
-Lot, many times. Yeah.
+Sure, many times.
+
+[02:01:08] Edward A. Dames:  
+Yeah.
+
+[02:01:08] Art Bell:  
+Yeah.
 
 [02:01:10] Edward A. Dames:  
-Can I give you these order numbers?
+Can I give you these order numbers for-
 
 [02:01:11] Art Bell:  
-Oh, of course. So for Mindazzle, which I have, it's exceptionally well professionally produced. It's really cool and it's a lot of fun. And or for the very serious workshops, are the numbers good? Are they? They're different.
+Oh, of course. So for Mindazzle, which I have, it's exceptionally well professionally produced. It's really cool and it's a lot of fun. And or for the very serious workshops, are the numbers-
+
+[02:01:25] Edward A. Dames:  
+They're different.
+
+[02:01:25] Art Bell:  
+Good? Are they- they're different?
 
 [02:01:27] Edward A. Dames:  
 Yeah.

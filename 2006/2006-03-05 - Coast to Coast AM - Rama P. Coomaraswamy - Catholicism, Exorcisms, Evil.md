@@ -272,10 +272,10 @@ All right, so good to talk to you. Thanks for taking my call, Professor here in 
 Yes, sir.
 
 [00:21:56] Caller 5:  
-I wanted to refresh your memory about a few things. Last week with Aaron Donahue revealing that remote viewing was done with Luciferian help and demonic help. I just wanted to point out to you all those years ago when you first started interviewing Malachi Martin. The year would have been 1996. I remember where I was standing in my kitchen when Malachi Martin revealed that he had been called to the Pentagon on one of your interviews. He said that they had called him. Yes, he knew about remote viewing. They had called him to the Pentagon many times to do exorcisms from what some of those chaps had got from their demonic interaction. Well, do
+I wanted to refresh your memory about a few things. Last week with Aaron Donahue revealing that remote viewing was done with Luciferian help and demonic help. I just wanted to point out to you all those years ago when you first started interviewing Malachi Martin. The year would have been 1996. I remember where I was standing in my kitchen when Malachi Martin revealed that he had been called to the Pentagon on one of your interviews. He said that they had called him. Yes, he knew about remote viewing. They had called him to the Pentagon many times to do exorcisms from what some of those chaps had got from their demonic interaction. You recall this?
 
 [00:22:31] Art Bell:  
-You do you recall the well? I don't want to say debate, but discussion we had between Major Ed Dames and Malachi and Father Martin.
+Well, do you- do you recall the, well, I don't want to say debate, but discussion we had between Major Ed Dames and Malachi and Father Martin.
 
 [00:22:39] Caller 5:  
 Well, my cat just opened the door. He is so smart, Art. You know, I don't like cats, but I'm listening to you all those years about cats. I've got a cat that can open doors. He can close doors. He'll sit down and give you his paw, and he'll talk to you.
@@ -293,16 +293,22 @@ This one, this little guy, changed my attitude a lot.
 If I could turn up my mic volume a little bit, you'd hear my cats batting their heads against the door right now. I'm going to have to give in soon.
 
 [00:23:05] Caller 5:  
-Well, he was crying out there, but he pushed the door open. Bless his heart, he got in. And
+Well, he was crying out there, but he pushed the door open. Bless his heart, he got in. And anyway-
 
 [00:23:10] Art Bell:  
 Yeah, cats don't like closed doors.
 
 [00:23:12] Caller 5:  
-I'm going to send you a video of all the things he can do, he does so many things. I've rolled a ball to him, and he rolls it back to me sometimes. And he's fickle, you know. It depends on if he's in the mood. If he's in the mood, if he's in the mood, he'll come up to me and he wants me to open all the drawers and all the doors so he can show me he can close them. If he's
+Well, I'm going to send you a video of all the things he can do, he does so many things. Art, I've rolled a ball to him, and he rolls it back to me sometimes. And he's fickle, you know. It depends on if he's in the mood.
+
+[00:23:22] Art Bell:  
+Oh, yeah.
+
+[00:23:22] Caller 5:  
+If he's in the mood, if he's in the mood, he'll come up to me and he wants me to open all the drawers and all the doors so he can show me he can close them. If he's in the mood.
 
 [00:23:29] Art Bell:  
-In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
+Yeah. I fully- listen, I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 6:  
 Hello, Art. What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
