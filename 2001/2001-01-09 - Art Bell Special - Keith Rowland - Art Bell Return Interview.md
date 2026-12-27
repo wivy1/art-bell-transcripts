@@ -251,7 +251,7 @@ Well, as I think I may have mentioned, or if I didn't, we lost New York, Los Ang
 Ah, big powerhouse.
 
 [00:14:03] Art Bell:  
-That's right. Big station in Los Angeles, and they'll carry the show ten to three. I can tell you that we will, in fact, be on the day I come back in Chicago.
+That's right. Big station in Los Angeles, and they'll carry the show 10 to 3. I can tell you that we will, in fact, be on the day I come back in Chicago.
 
 [00:14:14] Keith Rowland:  
 Very good.

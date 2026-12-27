@@ -2554,7 +2554,7 @@ Our mission is oh it's manyfold. We're trying to incorporate the idea that the q
 Well, I hope everybody will take the opportunity to fly to your website and take a look at what you're doing. You've been a great guest. It's been an extremely enjoyable evening, and two hours ago, free information. My goodness. The number is 1-888-825-2773. Is that a 24-hour number, Michael, or just during the day, or when should people call it?
 
 [03:12:27] Michael Theroux:  
-Basically, our hours are nine to five, but there is an answering machine, so it's 24 hours.
+Basically, our hours are 9 to 5, but there is an answering machine, so it's 24 hours.
 
 [03:12:33] Art Bell:  
 24 hours. Okay. Well, it has been a real pleasure having you with us tonight, and we will have you back again, Michael.

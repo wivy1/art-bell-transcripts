@@ -653,7 +653,7 @@ Hello, Art. Hello there.
 Yes. Hello.
 
 [01:30:32] Caller 14:  
-Hi. Pleasure to talk to you tonight on Ghost to Ghost. I was working in a funeral home back in the late '70s. I was a teenager working part time after school, and worked six to midnight every night. I was there at night with a lady that was a licensed embalmer. I'll call her Dorothy. We had one body in the prep room that night, and he was a biker of some repute in the local area, supposedly into Satanism and other unsavory things.
+Hi. Pleasure to talk to you tonight on Ghost to Ghost. I was working in a funeral home back in the late '70s. I was a teenager working part time after school, and worked 6 to midnight every night. I was there at night with a lady that was a licensed embalmer. I'll call her Dorothy. We had one body in the prep room that night, and he was a biker of some repute in the local area, supposedly into Satanism and other unsavory things.
 
 [01:31:10] Art Bell:  
 Great.

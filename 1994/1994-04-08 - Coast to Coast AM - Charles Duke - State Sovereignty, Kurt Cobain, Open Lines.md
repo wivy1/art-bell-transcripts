@@ -2030,7 +2030,7 @@ Well, let's see.
 Same time.
 
 [02:23:02] Art Bell:  
-Boy, you and your questions here. KPAY. looks as though they carry it seven to ten as well.
+Boy, you and your questions here. KPAY. looks as though they carry it 7 to 10 as well.
 
 [02:23:08] Caller 27:  
 Right on. Questions, because I've been storing them up for a long time.

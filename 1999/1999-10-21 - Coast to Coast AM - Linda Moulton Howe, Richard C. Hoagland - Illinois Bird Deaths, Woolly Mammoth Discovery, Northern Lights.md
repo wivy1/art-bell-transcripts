@@ -494,10 +494,10 @@ Okay.
 There is also another rumor, underlined rumor, that the president intends to address the nation on December 31st at 11:50 p.m. Now, got to wonder what he might say.
 
 [00:29:43] Richard C. Hoagland:  
-Ten minutes to midnight.
+10 minutes to midnight.
 
 [00:29:44] Art Bell:  
-Yeah, ten of midnight. Anyway, what do you think it all means?
+Yeah, 10 of midnight. Anyway, what do you think it all means?
 
 [00:29:47] Richard C. Hoagland:  
 Well, obviously we don't know. We are looking for clues. We are looking for sources. We're looking for confirmation of some kind of event that appears to be coming out of the shadowy dark. Now, our NSC source weeks ago, as we started intensively trying to track through what he knew and who was talking to him, mentioned October 17th as a critical day in this run-up to November 7th. He said that November 17th, a major set of events would be set in motion. One scenario was that there would actually be something that would precipitate the, how should I say, questioning of certain people who are not friendly to official government positions on some of these issues.

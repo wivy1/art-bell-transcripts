@@ -1927,7 +1927,7 @@ And before I talk about the main thing, I just want to erase a myth that America
 May I ask you a question? What time? What time does CFUN begin the program now?
 
 [01:56:14] Caller 26 (Mark):  
-They carry it from eleven till four.
+They carry it from 11 till 4.
 
 [01:56:18] Art Bell:  
 Wow!

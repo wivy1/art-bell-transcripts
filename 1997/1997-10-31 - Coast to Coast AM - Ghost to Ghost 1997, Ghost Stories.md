@@ -229,7 +229,7 @@ Yeah, basically, basically.
 I think I've got the picture.
 
 [00:39:52] Caller 4 (Eric):  
-Typical bachelor pad. Yeah. I worked late nights predominantly, but one night it was Halloween night in, like I said, seventy seven or seventy eight. I worked in the evening from four to twelve, and when I got home, now these guys, you know, the other three guys had been sort of dabbling in the occult. They'd been they'd gotten a bunch of books on demonology and stuff.
+Typical bachelor pad. Yeah. I worked late nights predominantly, but one night it was Halloween night in, like I said, seventy seven or seventy eight. I worked in the evening from 4 to 12, and when I got home, now these guys, you know, the other three guys had been sort of dabbling in the occult. They'd been they'd gotten a bunch of books on demonology and stuff.
 
 [00:40:22] Art Bell:  
 Oh my!

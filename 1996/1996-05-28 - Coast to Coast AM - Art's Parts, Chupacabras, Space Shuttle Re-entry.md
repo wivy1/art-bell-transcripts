@@ -1987,7 +1987,7 @@ Thank you, and I will. You can bet I'll pass it on to her.
 All right.
 
 [01:49:36] Art Bell:  
-All right. Okay. Take care. She was on the air Sunday night this last, from ten to eleven, and did a very good job. It's very hard. I can tell you, from being off for three days, that it takes me a little while to acclimate back into doing the show again. Try being off for three or four months and come in and do a talk show. Ooh, that's hard. That's very hard. And she came in here and did it all by herself. Had a blast. First-time caller line. You're on the air. Hi.
+All right. Okay. Take care. She was on the air Sunday night this last, from 10 to 11, and did a very good job. It's very hard. I can tell you, from being off for three days, that it takes me a little while to acclimate back into doing the show again. Try being off for three or four months and come in and do a talk show. Ooh, that's hard. That's very hard. And she came in here and did it all by herself. Had a blast. First-time caller line. You're on the air. Hi.
 
 [01:50:10] Caller 33:  
 Hi, Art.

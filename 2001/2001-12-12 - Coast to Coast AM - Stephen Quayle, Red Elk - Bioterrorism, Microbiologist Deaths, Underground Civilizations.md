@@ -1100,7 +1100,7 @@ Oh yes.
 What do you mean, "Oh yes"?
 
 [01:17:33] Red Elk:  
-Well, my friend, I woke up. I was literally dressed and up at ten minutes of one this morning. I haven't been to sleep since. I've been ordered to tell many, many things. And.
+Well, my friend, I woke up. I was literally dressed and up at 10 minutes of 1 this morning. I haven't been to sleep since. I've been ordered to tell many, many things. And.
 
 [01:17:47] Art Bell:  
 But do you realize what you're risking? I mean, if what you're saying is real.

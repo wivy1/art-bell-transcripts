@@ -3261,7 +3261,7 @@ That's Route Two Hundred Two. Oh, I see. And I have a building called Seventy No
 Peterborough, New Hampshire, zip code 03458, and the two 800 numbers that are relevant. The easy one to remember is 1-800-274-7373, and the other is 1-800-677-8838.
 
 [02:59:47] Wayne Green:  
-Right, those are nine to five numbers, Eastern Time.
+Right, those are 9 to 5 numbers, Eastern Time.
 
 [02:59:49] Art Bell:  
 Eastern Time.

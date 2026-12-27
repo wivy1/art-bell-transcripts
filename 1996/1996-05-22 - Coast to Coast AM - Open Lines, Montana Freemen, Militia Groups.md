@@ -112,7 +112,7 @@ Oh, you certainly do that, and I love that Sunday night show there. What is Drea
 Dreamland.
 
 [00:26:15] Caller 2:  
-Yes. Yes. We get that from I think between eleven and twelve in the evening. Then of course we pick you up between two and five every morning. We get a brief broadcast of some show on Saturdays, but yeah, you're number one as far as I'm concerned. And how's your cat, by the way?
+Yes. Yes. We get that from I think between eleven and twelve in the evening. Then of course we pick you up between 2 and 5 every morning. We get a brief broadcast of some show on Saturdays, but yeah, you're number one as far as I'm concerned. And how's your cat, by the way?
 
 [00:26:38] Art Bell:  
 Comet.

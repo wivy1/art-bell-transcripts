@@ -2691,7 +2691,7 @@ All right. On that note, vessels, all of you, containers. We are going to have t
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:47:18] Art Bell:  
-It certainly is, and I thought a bit of the Dreamland theme might be appropriate. We do that shows Sunday evening seven to ten. Topics always just like this. One of these days we're going to snag John for Dreamland as well. John Lear is my guest, pilot, IFO investigator in sort of semi-retirement now. Back to him in a moment.
+It certainly is, and I thought a bit of the Dreamland theme might be appropriate. We do that shows Sunday evening 7 to 10. Topics always just like this. One of these days we're going to snag John for Dreamland as well. John Lear is my guest, pilot, IFO investigator in sort of semi-retirement now. Back to him in a moment.
 
 All right, John Lear is my guest. Back now to John and your questions. John, are you there?
 

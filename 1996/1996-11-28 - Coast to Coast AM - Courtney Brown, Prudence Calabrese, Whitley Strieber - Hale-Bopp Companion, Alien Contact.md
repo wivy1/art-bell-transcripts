@@ -1806,7 +1806,7 @@ But, do it at some time in that immediate time period. And do this meditation. I
 So that no matter what you believe, kind of like prayer, whatever happens, it sure won't hurt.
 
 [02:47:17] Whitley Strieber:  
-Right, and I would always, as I do in my meditations, always begin and end with a prayer to declare yourself to God as to what side you want. But this is a powerful tool; it's effective. And don't forget, every night at that hour, do it. Incidentally, if people want to ask me further questions about any of this stuff, I'm available on my website. It's `www.strieber.com`, and there's a bulletin board in there where they can leave questions for me. And this week at eleven o'clock every night, I will be in open chat for one hour, from eleven until twelve.
+Right, and I would always, as I do in my meditations, always begin and end with a prayer to declare yourself to God as to what side you want. But this is a powerful tool; it's effective. And don't forget, every night at that hour, do it. Incidentally, if people want to ask me further questions about any of this stuff, I'm available on my website. It's `www.strieber.com`, and there's a bulletin board in there where they can leave questions for me. And this week at eleven o'clock every night, I will be in open chat for one hour, from 11 until 12.
 
 [02:48:01] Art Bell:  
 There are going to be people, Whitley, who are going to need, literally need, counseling.

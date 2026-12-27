@@ -3568,7 +3568,7 @@ You know what, Art? You said to be out there 15 minutes to four.
 Yep.
 
 [02:46:27] Caller 35 (Ron):  
-I got out there at 10 minutes. I live in Stockton. I got out there ten minutes to four. All I seen was the white streak.
+I got out there at 10 minutes. I live in Stockton. I got out there 10 minutes to 4. All I seen was the white streak.
 
 [02:46:33] Art Bell:  
 Oh,

@@ -1961,10 +1961,10 @@ Well, there is security at the large hotels and out at the pyramids, but most of
 Well, that's what I'm hearing from everybody. That everybody is being indeed very friendly. What time is it there now?
 
 [02:35:18] Caller 24 (Danae):  
-Right now it's five minutes till twelve noon.
+Right now it's 5 minutes till 12 noon.
 
 [02:35:23] Art Bell:  
-Twelve? We really are upside down.
+12? We really are upside down.
 
 [02:35:26] Caller 24 (Danae):  
 Yes.
