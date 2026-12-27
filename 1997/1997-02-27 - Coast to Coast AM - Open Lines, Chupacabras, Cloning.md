@@ -4063,7 +4063,7 @@ You're beginning to drift on me, sir.
 Yeah, I am. I was completely caught off guard.
 
 [03:17:27] Art Bell:  
-All right, well I've got to run. Thank you, and I'll leave your name at the front desk. Will you somehow picture him at the controls of a seven forty-seven?
+All right, well I've got to run. Thank you, and I'll leave your name at the front desk. Will you somehow picture him at the controls of a 747?
 
 [03:17:43] Art Bell:  
 All right, we've got a break here at the bottom of the hour, and we'll be right back from the High Desert, where it's finally dry again. Did a lot of raining yesterday. This is the American CBC Radio Network.

@@ -47,7 +47,7 @@ All right, I take it in Stargate, all the targets were of a military or national
 All of the real. This is Lyn. All of the real world targets and the tasked targets were. Now we also had practice targets that we used just to keep up proficiency and to try out new things and make sure that we didn't get rusty.
 
 [00:13:07] Art Bell:  
-Okay, kind of kind of like the military out flying out following seven twenty sevens or seven forty sevens over the Atlantic.
+Okay, kind of kind of like the military out flying out following 727s or 747s over the Atlantic.
 
 [00:13:17] Lyn Buchanan:  
 Well, you could say that. Actually, the best thing we found to ever work with was pictures cut out of National Geographic magazines, sealed in envelopes, and you describe what's in the picture. Describe what's at the site.

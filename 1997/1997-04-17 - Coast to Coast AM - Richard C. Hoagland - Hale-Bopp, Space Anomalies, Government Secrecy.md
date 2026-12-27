@@ -728,13 +728,13 @@ Don't metaphorize. Simply read the language.
 Okay. The language indicates that they are going to transcend human physical presence.
 
 [01:19:07] Richard C. Hoagland:  
-Well, most people can't get on a spaceship tonight. All right, I can buy a ticket for a seven forty-seven and go to London.
+Well, most people can't get on a spaceship tonight. All right, I can buy a ticket for a 747 and go to London.
 
 [01:19:12] Art Bell:  
 Yeah.
 
 [01:19:13] Richard C. Hoagland:  
-But because the generals have the car keys to our own, you know, rather remarkable vehicles, I can't get access to them. I know they exist. I've seen the video. I know the physics exists, but I can't get to them. So if I were to discuss leaving the Earth, and you didn't know, of my background and what I've been doing, and the investigation, and all that we've discovered, you could obviously think that I was off my rocker, that I was planning to do something tragic or preemptory or whatever. When in fact, I'm discussing with you a mundane reality. To me, is as boring as getting on a seven forty seven.
+But because the generals have the car keys to our own, you know, rather remarkable vehicles, I can't get access to them. I know they exist. I've seen the video. I know the physics exists, but I can't get to them. So if I were to discuss leaving the Earth, and you didn't know, of my background and what I've been doing, and the investigation, and all that we've discovered, you could obviously think that I was off my rocker, that I was planning to do something tragic or preemptory or whatever. When in fact, I'm discussing with you a mundane reality. To me, is as boring as getting on a 747.
 
 [01:19:52] Art Bell:  
 Well, yeah, but
@@ -818,7 +818,7 @@ And it is quite possible, not at all beyond their own possibility, that one of t
 Oh, absolutely! I don't.
 
 [01:24:19] Richard C. Hoagland:  
-Because you had put so much on the ground in terms of the discussion around what was or what not hiding behind the comet. In terms of that on the website, you could interpret that in a somewhat different way. If I know there are spacecraft, all right, and they're not from here, and it's not a theory, it's not a rumor. I know that because I know there's seven forty sevens. All right. It doesn't matter whether there's one behind that cloud or one sitting at Laguardia or whatever. Right. There will be one along when I am told it will be there. So I would interpret from their perspective, and I'm again taking them at their word from 20 years of documentation, which my source has provided me some interesting perspectives on. They really believed, developing over this two decade period, that there would come a time when physically, you know, those in this class would be physically removed.
+Because you had put so much on the ground in terms of the discussion around what was or what not hiding behind the comet. In terms of that on the website, you could interpret that in a somewhat different way. If I know there are spacecraft, all right, and they're not from here, and it's not a theory, it's not a rumor. I know that because I know there's 747s. All right. It doesn't matter whether there's one behind that cloud or one sitting at Laguardia or whatever. Right. There will be one along when I am told it will be there. So I would interpret from their perspective, and I'm again taking them at their word from 20 years of documentation, which my source has provided me some interesting perspectives on. They really believed, developing over this two decade period, that there would come a time when physically, you know, those in this class would be physically removed.
 
 [01:25:23] Art Bell:  
 Yeah, but where was it written that they had to extinguish physical lives? That that does a job.

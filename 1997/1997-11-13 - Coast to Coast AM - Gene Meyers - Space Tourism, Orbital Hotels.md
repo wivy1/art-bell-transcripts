@@ -752,7 +752,7 @@ Okay, well, this is an idea that was originally developed almost 25 years ago wh
 Oh, that's just little noise from all the rain. Yeah. Blame it on damn El Niño noise.
 
 [01:28:16] Gene Meyers:  
-That a dozen of these tanks, which are about the size of a seven forty seven, could be joined together. Joined together, almost welded into a circle. It's breaking up pretty badly here.
+That a dozen of these tanks, which are about the size of a 747, could be joined together. Joined together, almost welded into a circle. It's breaking up pretty badly here.
 
 [01:28:32] Art Bell:  
 Yes, it is.

@@ -1757,10 +1757,10 @@ Yeah, it was like a piece of gold.
 Oh right, yes, he found he literally found a gold plate in the crop circle that had the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
-Oh okay, and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess part of the parade was some military planes flying overhead, and then the Air Force One, and I guess it showed that it was a seven forty-seven.
+Oh okay, and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess part of the parade was some military planes flying overhead, and then the Air Force One, and I guess it showed that it was a 747.
 
 [01:49:03] Bryce Zabel:  
-I believe we said it was a seven zero seven.
+I believe we said it was a 707.
 
 [01:49:05] Caller 15 (Al):  
 Oh, I might be wrong, but
@@ -1769,10 +1769,10 @@ Oh, I might be wrong, but
 I so and I was led to believe that's accurate. I think that is accurate.
 
 [01:49:12] Art Bell:  
-Seven zero seven.
+707.
 
 [01:49:13] Caller 15 (Al):  
-Seven zero seven is accurate. Yeah.
+707 is accurate. Yeah.
 
 [01:49:14] Bryce Zabel:  
 Yeah, that's what we said.
