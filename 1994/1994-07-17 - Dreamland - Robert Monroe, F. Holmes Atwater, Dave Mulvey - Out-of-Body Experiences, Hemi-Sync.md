@@ -284,10 +284,10 @@ The Hemi-Sync stage, in other words, Hemi-Sync. Yes.
 Hemi, as in hemisphere of the brain, I take.
 
 [00:30:05] Robert Monroe:  
-That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat. Yes. It puts, say, 100Hz signal in one ear, which you can hear, and 104Hz signal in the other ear, and the brain has to synthesize that 4Hz differential. That's what a binaural beat is.
+That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat. Yes. It puts, say, 100 Hz signal in one ear, which you can hear, and 104 Hz signal in the other ear, and the brain has to synthesize that 4 Hz differential. That's what a binaural beat is.
 
 [00:30:39] Art Bell:  
-So you end up with a 4Hz that the brain itself hears?
+So you end up with a 4 Hz that the brain itself hears?
 
 [00:30:44] Robert Monroe:  
 Yeah, the brain itself has to synthesize that by that synchronization of the hemispheres, because one signal is in one ear and the other signal is in the opposite ear, and the net differential.
@@ -299,7 +299,7 @@ Yes.
 And I said we didn't invent that. It's just the actual waveforms are the ones that we put together.
 
 [00:31:04] Art Bell:  
-Okay, then is it the 4Hz signal that the brain hears that actually enables or assists in attaining the state you're talking about?
+Okay, then is it the 4 Hz signal that the brain hears that actually enables or assists in attaining the state you're talking about?
 
 [00:31:14] Robert Monroe:  
 Yeah, it's a combination. We now use multiple combinations thereof, but that's how we first began by getting these very simple combination patterns going, and in terms of where that got is quite a interesting story, but bring you up through the years to give you an idea of where we are now. We have a 20-channel EEG system and an isolation booth where we have got a great deal of the RF out of it, and we use that in an awful lot of research. And I'll turn you over to Skip Atwater and let him talk a little bit about research patterns that will help.

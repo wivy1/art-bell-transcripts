@@ -883,7 +883,7 @@ What do you think would happen? Anybody want to guess?
 It's no telling what would happen. A lot of light, a lot of energy, certainly a lot of. It would be like a powerhouse.
 
 [00:58:01] Art Bell:  
-Mm-hmm. Better than a 100MHz Pentium, huh?
+Mm-hmm. Better than a 100 MHz Pentium, huh?
 
 [00:58:05] JoAnn Parks:  
 Probably.
