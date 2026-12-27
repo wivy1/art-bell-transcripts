@@ -1566,127 +1566,133 @@ Yeah, quite a cabin. All right, thank you very much for the call, sir, and have 
 [02:31:14] Art Bell:  
 First-time caller line, you're on the air. Hi.
 
-[02:31:17] Caller 25:  
+[02:31:17] Caller 25 (Sixma):  
 Oh, hi. Hi, Mr. Bell. My name is Sixma, and I'm from Berkeley, California. I just was really fascinated by your program with Mr. Graham Hancock.
 
 [02:31:28] Art Bell:  
 Yes.
 
-[02:31:29] Caller 25:  
-And I was just-did he talk about the Dogon?
+[02:31:29] Caller 25 (Sixma):  
+And I was just- did he talk about the Dogons?
 
 [02:31:32] Art Bell:  
 Not to my knowledge.
 
-[02:31:33] Caller 25:  
-Okay. Do you know who the Dogon are?
+[02:31:33] Caller 25 (Sixma):  
+Okay. Do you know who the Dogons are?
 
 [02:31:35] Art Bell:  
-Not to no.
+Not to m- no, I don't.
 
-[02:31:36] Caller 25:  
+[02:31:36] Caller 25 (Sixma):  
 Oh, okay. They're a tribe of—in west—in the West African nation of Mali, and they have like profound information about the star systems. Like they knew about the double star system of Sirius, like the little tiny dwarf star and the main, the big, the big, the big Sirius star. They knew about that long before it was discovered.
 
 [02:31:55] Art Bell:  
 Yes.
 
-[02:31:56] Caller 25:  
+[02:31:56] Caller 25 (Sixma):  
 And I just thought, like maybe they might have insight into like ancient Egyptian like rites and stuff like that. I don't know if you had you know any kind of like ideas about that, but I guess you don't.
 
 [02:32:07] Art Bell:  
 No, I'm sorry, I don't. I—Graham Hancock, I am not. I hear a cat in the background.
 
-[02:32:13] Caller 25:  
+[02:32:13] Caller 25 (Sixma):  
 Oh yeah, he's my two cats.
 
 [02:32:15] Art Bell:  
 Your two cats. Hey, do you hear that story I read about the cat a little while ago?
 
-[02:32:19] Caller 25:  
+[02:32:19] Caller 25 (Sixma):  
 Yeah, I'm really happy that they were able to save the cat.
 
 [02:32:22] Art Bell:  
 Now that's an amazing thing. That to me is absolutely amazing.
 
-[02:32:26] Caller 25:  
+[02:32:26] Caller 25 (Sixma):  
 Yeah, I know. I'm telling you, cats are a lot smarter than people think.
 
 [02:32:31] Art Bell:  
 Even though Graham said it wasn't true, I really love that line that I had earlier. I don't know if you heard it, but it said, "The ancient Egyptians worshipped cats as gods. Cats, cats have never forgotten this."
 
-[02:32:45] Caller 25:  
-Oh yeah, I believe it. Hey,
+[02:32:45] Caller 25 (Sixma):  
+Oh yeah, I believe it.
 
 [02:32:48] Art Bell:  
-listen. I rarely do this, but do me a favor.
+Hey, listen. I rarely do this, but do me a favor.
 
-[02:32:52] Caller 25:  
+[02:32:52] Caller 25 (Sixma):  
 Sure.
 
 [02:32:52] Art Bell:  
 Turn your radio up.
 
-[02:32:54] Caller 25:  
+[02:32:54] Caller 25 (Sixma):  
 Turn my radio up?
 
 [02:32:55] Art Bell:  
 Yep.
 
-[02:32:56] Caller 25:  
+[02:32:56] Caller 25 (Sixma):  
 Okay. Can you hold on?
 
 [02:32:56] Art Bell:  
 Yeah, I can hold.
 
-[02:32:58] Caller 25:  
+[02:32:58] Caller 25 (Sixma):  
 Okay, hold on.
 
 [02:32:58] Art Bell:  
 I'll wait. It's my eternal cat experiment. I love this. I want her to. We'll hear it beginning to echo here in a moment. Six seconds in the past. Talk radio is always six seconds in past. Protect the career of—
 
-[02:33:15] Caller 25:  
+[02:33:15] Caller 25 (Sixma):  
 Hello?
 
 [02:33:15] Art Bell:  
 Hello there.
 
-[02:33:16] Caller 25:  
-Hi. Okay. Loud enough?
+[02:33:16] Caller 25 (Sixma):  
+Hi.
+
+[02:33:17] Art Bell:  
+Okay.
+
+[02:33:17] Caller 25 (Sixma):  
+Is that loud enough?
 
 [02:33:18] Art Bell:  
-Is it up?
+Is it- is it up?
 
-[02:33:19] Caller 25:  
+[02:33:19] Caller 25 (Sixma):  
 Yeah.
 
 [02:33:20] Art Bell:  
 All right, hold on. I'm going to do something here. What I want to do is I want you to note your cat's reaction. Are you ready?
 
-[02:33:26] Caller 25:  
+[02:33:26] Caller 25 (Sixma):  
 Okay.
 
 [02:33:26] Art Bell:  
 Okay, here we go. All right, now it's going to be about six seconds, and then it's going to air. I want to see what they do. Here we go.
 
-[02:33:36] Caller 25:  
+[02:33:36] Caller 25 (Sixma):  
 We're just sitting here.
 
 [02:33:38] Art Bell:  
 Yeah.
 
-[02:33:41] Caller 25:  
+[02:33:41] Caller 25 (Sixma):  
 Oh, that's so funny. Now my older cat just like turned her head, but she's like not really fazed.
 
 [02:33:49] Art Bell:  
 Some cats, some cats, it doesn't faze them a bit. Other cats absolutely go berserk. I'm convinced that is the cat, the sound that every cat knows of a cat having its tail stepped on.
 
-[02:34:01] Caller 25:  
-Oh yeah, yeah, that's what she sounds like when you. Well, I not try not to, but like whenever that accident does happen.
+[02:34:01] Caller 25 (Sixma):  
+Oh yeah, yeah, that's what she sounds like when you- Well, I mean, not- try not to, but like whenever that accident does happen.
 
 [02:34:08] Art Bell:  
-Yeah, right on that. All right, listen. Thank you, dear.
+Yeah, every now and then. All right, listen. Thank you, dear.
 
-[02:34:12] Caller 25:  
+[02:34:12] Caller 25 (Sixma):  
 Okay, you're welcome. I appreciate talking to you.
 
 [02:34:14] Art Bell:  

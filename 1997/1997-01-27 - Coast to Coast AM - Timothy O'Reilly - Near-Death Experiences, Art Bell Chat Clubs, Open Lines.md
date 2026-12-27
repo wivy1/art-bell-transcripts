@@ -101,22 +101,28 @@ Yes, Mary. She was giving birth. She describes she had an emergency cesarean sec
 All right. So they all say the same thing, Timothy, roughly, or are the stories different?
 
 [00:15:49] Timothy O'Reilly:  
-Oh, the stories are different. Each one has a different experience over there. Seeing-wise, like I said, Catherine saw her grandfather. He came into it with open arms. Mary met these other beings, other people. Alan didn't see anybody he knew, but they all have the same feeling. This is this feeling of warmth. This feeling of, as John described it, a perfect place to be. A place where there's no self-consciousness, filled with this, engulfed in this unconditional love. This warm love. They- no, no anxiety. Why
+Oh, the stories are different. Each one has a different experience over there. Seeing-wise, like I said, Catherine saw her grandfather. He came into it with open arms. Mary met these other beings, other people. Alan didn't see anybody he knew, but they all have the same feeling. This is this feeling of warmth. This feeling of, as John described it, a perfect place to be. A place where there's no self-consciousness, filled with this, engulfed in this unconditional love. This warm love. They- no, no anxiety. To me-
 
 [00:16:36] Art Bell:  
-Would
+Why would-
 
 [00:16:36] Timothy O'Reilly:  
-Kevin?
+Like heaven.
 
 [00:16:37] Art Bell:  
-Uh-huh. Do these- did these people say they had any choice in the matter? In other words, here you are in this perfect place, and yet they left. They came back to a painful whatever.
+Uh-huh. Do these- did these people say they had any choice in the matter? In other words, here you are in this-
+
+[00:16:43] Timothy O'Reilly:  
+Yeah, I understand.
+
+[00:16:44] Art Bell:  
+In this perfect place, and yet they left. They came back to a painful whatever.
 
 [00:16:50] Timothy O'Reilly:  
-Right.
+Right. I understand.
 
-[00:16:50] Art Bell:  
-I understand. Were they given a choice?
+[00:16:51] Art Bell:  
+Were they given a choice?
 
 [00:16:53] Timothy O'Reilly:  
 Only one was actually given a choice. Helena. She had two children. I believe they were in their, but, adolescence. She said she could have stayed or she could have went back, but she said any decision would have been okay. If she would have stayed, it would have been okay. If she would have went back, but she did. While she was there, she did see her two children. She says they were kind of like floating by in a cloud, and she also saw her ex-husband. And then she said there was some kind of- some type of dialogue, and the dialogue on the other side is usually telepathic. It's thoughts. So you meet another being; it's not- they don't open their mouth.
@@ -569,34 +575,58 @@ Anyhow, I have three things I'd like to mention. One, have you heard about an as
 No.
 
 [01:12:05] Caller 3:  
-Yeah, I just heard that today. I didn't hear. I just heard a little news clip on it, and I thought, isn't that intriguing? Especially after listening to Richard Hoagland on the 20th of December.
+Yeah, I just heard that today. I didn't hear. I just heard a little news clip on it, and I thought, isn't that intriguing?
+
+[01:12:14] Art Bell:  
+Well, it is.
+
+[01:12:14] Caller 3:  
+Especially after listening to Richard Hoagland on the 20th of December.
 
 [01:12:19] Art Bell:  
 Yes.
 
 [01:12:20] Caller 3:  
-That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill and was really in a similar situation that Boris Yeltsin was in. Would our
+That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill and was really in a similar situation that Boris Yeltsin was in. Would-
 
 [01:12:43] Art Bell:  
-Vice president would take over?
+Our vice president would take over.
 
 [01:12:45] Caller 3:  
-He would. He would be. He'd be taking. He'd take over right away.
+He would. He'd take over right away.
 
 [01:12:47] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [01:12:48] Caller 3:  
 Now, doesn't Russia have a vice president as well? I thought they did.
 
 [01:12:55] Art Bell:  
-But what they have in Russia that we don't have, sir, they have a lot of coup attempts. Coup attempts. Oh yeah. And there's every possibility that it would go to a very much hardliner, and that the entire political direction of Russia would suddenly change, and why while we are busily, I'll use the word co-opting, for NATO, the countries that once were satellite nations of the Soviet Union, there would be great immediate opposition, to that, and I think we'd be right back into the Cold War.
+But what they have in Russia that we don't have, sir, they have a lot of coup attempts. Coup d'état.
+
+[01:13:00] Caller 3:  
+Oh yeah.
+
+[01:13:01] Art Bell:  
+And there's every possibility that it would go to a very much hardliner, and that the entire political direction of Russia would suddenly change, and while we are busily, I'll use the word co-opting, for NATO, the countries that once were satellite nations of the Soviet Union, there would be great immediate opposition, to that, and I think we'd be right back into the Cold War.
 
 [01:13:29] Caller 3:  
 I certainly hope not. And here's one thing I've been thinking about. I've thought about this for years.
 
 [01:13:34] Art Bell:  
-Well, before you get to that point, may I ask you a question? Your country has decided to open relations with Cuba.
+Well, before you get to that point-
+
+[01:13:35] Caller 3:  
+Oh yeah.
+
+[01:13:35] Art Bell:  
+May I ask you a question? Your-
+
+[01:13:37] Caller 3:  
+Sure.
+
+[01:13:37] Art Bell:  
+Your country has decided to open relations with Cuba.
 
 [01:13:41] Caller 3:  
 Yeah.
@@ -611,10 +641,34 @@ This has been the way ever since we've had supreme socialism here as well.
 I see. All right. Well, then, in that case, I need not ask any more. What else were you going to say?
 
 [01:13:59] Caller 3:  
-Anyhow, I think they've had sympathy towards the Cubans because they go, well, they got to have at least one friend in the world other than Russia. Anyhow, Hong Kong. Yeah. What's wrong side about it? Why don't the people there take a vote and go independent? Now this would take a lot of cojones on the Western- yeah, sure would- nations to say, "Look, we're standing behind Hong Kong. China, don't do nothing."
+Anyhow, I think they've had sympathy towards the Cubans because they go, well, they got to have at least one friend in the world other than Russia. Anyhow, Hong Kong.
+
+[01:14:11] Art Bell:  
+Yes.
+
+[01:14:11] Caller 3:  
+What's wrong side about it? Why don't the people there take a vote and go independent? Now this would take a lot of cojones on the Western-
+
+[01:14:23] Art Bell:  
+Yeah, sure would.
+
+[01:14:24] Caller 3:  
+Nations to say, "Look, we're standing behind Hong Kong. China, don't do nothing."
 
 [01:14:30] Art Bell:  
-Don't do nothing. Well, the last look, hey sir, the last time we even had a mild little disagreement with them with regard to Taiwan, they were talking about what we ought to be concerned about is a nuclear detonation in L.A. So I would say thank you very much for the call. I would say at this point breaching the agreement, and of course mainland China has a solid agreement to have Hong Kong back, you know, to get it back from the British, and if the West were to suddenly say sorry, no deal, then I really would think that a nuclear detonation in L.A. and other West Coast cities might be something to genuinely be concerned about. No, I don't think there's going to be any great standing of the West with cojones to tell China to forget it. They're going to get Hong Kong, and there is nothing we can do about it. Nothing Madeleine Albright can do about it. Nothing the U.S. can do about it. I don't even think we can mildly influence what they will do. East of the Rockies, you're on the air. Hi.
+Don't do nothing.
+
+[01:14:31] Caller 3:  
+United States-
+
+[01:14:32] Art Bell:  
+Yeah, well, the last- look, hey sir.
+
+[01:14:34] Caller 3:  
+Yeah.
+
+[01:14:34] Art Bell:  
+The last time we even had a mild little disagreement with them with regard to Taiwan, they were talking about what we ought to be concerned about is a nuclear detonation in L.A. So I would say thank you very much for the call. I would say at this point breaching the agreement, and of course mainland China has a solid agreement to have Hong Kong back, you know, to get it back from the British, and if the West were to suddenly say sorry, no deal, then I really would think that a nuclear detonation in L.A. and other West Coast cities might be something to genuinely be concerned about. No, I don't think there's going to be any great standing of the West with cojones to tell China to forget it. They're going to get Hong Kong, and there is nothing we can do about it. Nothing Madeleine Albright can do about it. Nothing the U.S. can do about it. I don't even think we can mildly influence what they will do. East of the Rockies, you're on the air. Hi.
 
 [01:15:46] Caller 4 (Bill):  
 All right. How are you?
@@ -1421,9 +1475,6 @@ But bringing up that, there was something I read about some government documents
 
 [02:02:55] Art Bell:  
 Oh, that was John Lear. I thank you. That was John Lear. I interviewed John Lear. Vessels. For what? Maybe for what they measured in 1907. Question is, why haven't there been more medical studies? Why didn't this rather thorough medical study, though a brief or small as compared to what you might do today, why hasn't there been a follow-up? I want a follow-up. How about you? You can read that article now. It is a long-lost article, but it's as real as can be. At `www.artbell.com`, I'm telling you, get up there and read it. By the way, it hasn't happened, well, about a year, a little over a year since my mom has been here, and she's coming out to visit. She'll be here Wednesday, and it may well be that on Friday I will do as I did last time, and I'll put her on the air, expecting the worst, not from her, but questions from the audience. The audience seemed to really enjoy it last time, and she really is a very articulate. And she's coming to visit. She'll be here with me for a period of time, a couple of weeks perhaps, and so I thought, oh, toward the end of the week, maybe around Friday, if I can talk her into it, we'll get her on the air. The ex-Marine DI, that's drill instructor, my mom. So that'll be fun. We've got guests lined up between now and the end of the week, and it's going to be a fascinating week indeed. Tomorrow night, well, you remember the drummer from In-A-Gadda-Da-Vida? Tomorrow night, his sister and his father. He's missing. Wait till you hear the story. That's tomorrow night.
-
-[02:05:55] Unknown Speaker 1:  
-Still playing around, boy, that's just fine. Let's get excited, we just can't hide it. No, no, no.
 
 [02:06:20] Art Bell:  
 Once again, here I am, and the reaction is beginning to come in. I will share some of it with you. This amazing article, this medical study on weight loss at the instant of death. Do you believe it? I suggest you go read. I've always got to pause, little reverence for this kind of piano playing.
