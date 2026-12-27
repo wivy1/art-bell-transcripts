@@ -233,13 +233,13 @@ Yes, I have been having a really. I mean, my life has been really weird. I mean,
 Unbreakable.
 
 [00:28:08] Caller 4:  
-Yeah, and like in '95, I went through some hard times. Got you know, divorced, and I tried icing myself, which is stupid to do. You know, I was just.
+Yeah, and like in '95, I went through some hard times. Got you know, divorced, and I tried icing myself, which is stupid to do. You know, I was just-
 
 [00:28:15] Art Bell:  
 You tried to kill yourself?
 
 [00:28:16] Caller 4:  
-Yes, sir.
+Yes, sir, I did.
 
 [00:28:16] Art Bell:  
 And you didn't succeed.
@@ -248,16 +248,28 @@ And you didn't succeed.
 No, I didn't.
 
 [00:28:19] Art Bell:  
-Hey, this is Unbreakable all the way.
+Hey, this is Unbreakable all the way. Just like-
 
 [00:28:21] Caller 4:  
-Just I took twenty-five. I took a bottle of twenty-five, like sleeping tablets. Yeah. Drink a fifth of booze.
+I took twenty-five. I took a bottle of twenty-five, like sleeping tablets.
+
+[00:28:26] Art Bell:  
+Yeah.
+
+[00:28:26] Caller 4:  
+And drank a fifth of booze.
 
 [00:28:27] Art Bell:  
 Yeah.
 
 [00:28:27] Caller 4:  
-And I should have been dead. And. I woke up in the woods where I parked my car at, outside my car with my car door wide open.
+And I should have been dead.
+
+[00:28:29] Art Bell:  
+And?
+
+[00:28:30] Caller 4:  
+I woke up in the woods where I parked my car at, outside my car with my car door wide open.
 
 [00:28:35] Art Bell:  
 Oh man!
