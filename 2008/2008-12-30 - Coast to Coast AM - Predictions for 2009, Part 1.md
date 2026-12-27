@@ -935,7 +935,7 @@ I made a slip there. Last year, I told you I was on a nine straight consecutive 
 Yes.
 
 [01:07:18] Caller 18 (Keith):  
-Yeah, and a year before I predicted an actress murdered, who was Adrienne Shelly. A year before that, I picked race wars. So before I can go ten for ten, my last year's prediction was number 57.
+Yeah, and a year before I predicted an actress murdered, who was Adrienne Shelly. A year before that, I picked race wars. So before I can go 10 for 10, my last year's prediction was number 57.
 
 [01:07:32] Art Bell:  
 Now let me look at it. Okay, fifty-seven, fifty-seven. All right, that would be more school shootings.
@@ -971,7 +971,7 @@ Yeah, yeah.
 What are you predicting for '09?
 
 [01:08:21] Caller 18 (Keith):  
-Well, this is another bad one, Art. Of course. I don't. I'm sorry. This hopefully, well, not hopefully, it'd be bad, I guess. But that would put me at eleven for eleven, and I know this to be a fact. And the way you look around the world, I don't know how this would be measured. This is going to be the year of the homicide.
+Well, this is another bad one, Art. Of course. I don't. I'm sorry. This hopefully, well, not hopefully, it'd be bad, I guess. But that would put me at 11 for 11, and I know this to be a fact. And the way you look around the world, I don't know how this would be measured. This is going to be the year of the homicide.
 
 [01:08:43] Art Bell:  
 Year of the homicide.

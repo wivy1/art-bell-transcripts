@@ -2910,7 +2910,7 @@ This is Keith in Hamilton, Ontario.
 Hi, Keith.
 
 [02:30:53] Caller 59 (Keith):  
-Hello. I don't know if you remember me last year telling me, telling you my streak of eight for eight correct predictions in your show. And they're not all, you know, your average ones. Hurricanes predicted to have murdered actress, disease, race wars. I have to say, I hit a grand slam last year, number eighty-four.
+Hello. I don't know if you remember me last year telling me, telling you my streak of 8 for 8 correct predictions in your show. And they're not all, you know, your average ones. Hurricanes predicted to have murdered actress, disease, race wars. I have to say, I hit a grand slam last year, number eighty-four.
 
 [02:31:16] Art Bell:  
 Let me look. I haven't, of course, yet come upon number 84, but let me see. 84 was another wrestling fatality. Oh my God! Yeah, you did. That's a big ding, ding, ding, ding. Of course.
