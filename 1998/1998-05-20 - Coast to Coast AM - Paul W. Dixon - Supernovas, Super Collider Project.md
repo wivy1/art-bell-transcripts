@@ -1517,13 +1517,19 @@ It's worth a try.
 Ask them to do it.
 
 [02:17:21] Art Bell:  
-I bet they will. Well, we'll be monitoring over 48 hours now, so we'll see. Okay. Thank you.
+I bet they will. Well, we'll be monitoring over 48 hours now, so we'll see.
+
+[02:17:25] Caller 18 (Carol):  
+Okay.
+
+[02:17:26] Art Bell:  
+Thank you.
 
 [02:17:26] Caller 18 (Carol):  
 Thanks.
 
 [02:17:27] Art Bell:  
-Take care. Lots of people out there with shortwave radios who can hear that frequency. East of the Rockies, you're on the air. Thank you. Hello.
+Take care. Lots of people out there with shortwave radios who can hear that frequency. East of the Rockies, you're on the air. Hello.
 
 [02:17:34] Caller 19 (Brett):  
 Hello, Art Bell.

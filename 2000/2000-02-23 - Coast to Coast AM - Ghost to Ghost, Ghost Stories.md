@@ -864,13 +864,22 @@ He was on his way back from. It was his first flight. He'd been training for yea
 Right.
 
 [01:01:23] Caller 6 (Tony):  
-This was seven hundred and seven s were just new at that time. Right. And it was his first flight on a seven hundred and he was flying from Africa back into Kennedy, and the plane was hit by lightning and blew up.
+This was- 707s were just new at that time.
+
+[01:01:27] Art Bell:  
+Right.
+
+[01:01:28] Caller 6 (Tony):  
+And it was his first flight on a 707 and he was flying from Africa back into Kennedy, and the plane was hit by lightning and blew up.
 
 [01:01:38] Art Bell:  
 Wow.
 
+[01:01:39] Caller 6 (Tony):  
+Yeah.
+
 [01:01:39] Art Bell:  
-Yeah. All right, all right. That's triple witching. Thank you very much for the call and the stories. Yikes. Oh my God. You know, if you, you know, a little car ran under a couch like that story he told, and you would do just as he did, you'd lift up the little thing to look under the couch and see a foot. Notice I didn't say human foot. And then have the cojones to reach under there and grab this cold. What did he say? Scaly sucker, kind of scaly, cold, and touch it and feel it under the couch, a foot. West of the Rockies, you're on the air. Hello.
+All right, all right. That's triple witching. Thank you very much for the call and the stories. Yikes. Oh my God. You know, if you, you know, a little car ran under a couch like that story he told, and you would do just as he did, you'd lift up the little thing to look under the couch and see a foot. Notice I didn't say human foot. And then have the cojones to reach under there and grab this cold. What did he say? Scaly sucker, kind of scaly, cold, and touch it and feel it under the couch, a foot. West of the Rockies, you're on the air. Hello.
 
 [01:02:31] Caller 7 (Ken):  
 Hi, Art.

@@ -1802,7 +1802,10 @@ Well, you couldn't exactly call that a hit.
 No, I wouldn't call that a hit. But I tried to call earlier. I told the guys, the man in white.
 
 [01:34:15] Art Bell:  
-Oh, I no man
+Oh, I- no, man-
+
+[01:34:16] Caller 12 (Wotakashe):  
+Remember that?
 
 [01:34:17] Art Bell:  
 Man in black.
@@ -1943,10 +1946,10 @@ Yeah, probably stuff like humans die soon.
 Yeah.
 
 [01:39:42] Art Bell:  
-All right, I get the idea. Thank you very much. Reversing a sentient computer, you would want to listen carefully to what a sentient computer would say. Forwards first, wouldn't you? Imagine reversing a sentient computer. Things like humans die soon. Too many humans, or perhaps it would be more metaphoric. Who knows? East of the Rockies, you're on the air.
+All right, I get the idea. Thank you very much. Reversing a sentient computer, you would want to listen carefully to what a sentient computer would say. Forwards first, wouldn't you? Imagine reversing a sentient computer. Things like humans die soon. Too many humans, or perhaps it would be more metaphoric. Who knows? East of the Rockies, you're on the air. Hi.
 
 [01:40:15] Caller 15 (Mark):  
-Hi. Hi, Mr. Bell. This is Mark down in San Antonio.
+Hi, Mr. Bell. This is Mark down in San Antonio.
 
 [01:40:18] Art Bell:  
 Yes, sir.

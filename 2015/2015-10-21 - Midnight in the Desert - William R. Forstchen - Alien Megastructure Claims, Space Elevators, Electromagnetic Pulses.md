@@ -995,7 +995,25 @@ Okay. Well, as you remember, I mentioned earlier in the show that it seems to me
 In my novel, One Second After, towards the end of the book, we finally have some outside information come into the town of Black Mountain, North Carolina, and my main character says, "Okay, who started all this?"
 
 [01:30:41] Art Bell:  
-Professor, listen, I am sorry. No, you got issues. No, I no. We've got a break.
+Professor, listen, I am sorry.
+
+[01:30:43] William R. Forstchen:  
+No, you've got-
+
+[01:30:43] Art Bell:  
+We ha-
+
+[01:30:43] William R. Forstchen:  
+You got issues.
+
+[01:30:44] Art Bell:  
+No, I-
+
+[01:30:45] William R. Forstchen:  
+Yeah.
+
+[01:30:45] Art Bell:  
+No, we've got a break.
 
 [01:30:47] William R. Forstchen:  
 Oh, okay.
