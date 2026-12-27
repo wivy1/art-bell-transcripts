@@ -1008,25 +1008,40 @@ Well, he's got a multitude of viruses that the medical community can't do anythi
 All right. Good.
 
 [01:34:04] Dannion Brinkley:  
-The first thing that I would do is there's the National Institute for Health Office of Alternative Medicine, who are doing research in those kinds of programs. You can call your congressman and get the NIH OAM. There is another place that you can look. That it's a it's a magazine by call Alternative Therapies. That the editor is Dr. Larry Dossey, who is one of the best. And
+The first thing that I would do is there's the National Institute for Health Office of Alternative Medicine, who are doing research in those kinds of programs. You can call your congressman and get the NIH OAM. There is another place that you can look. That it's a magazine by - called Alternative Therapies. That the editor is Dr. Larry Dossey, who is one of the best. And
 
 [01:34:30] Art Bell:  
-Well, if my understanding of the Kennedy-Kassebaum bill is correct, then that you're going to be put in jail if you do it.
+Well, if my understanding of the Kennedy-Kassebaum bill is correct, then that would -
+
+[01:34:34] Dannion Brinkley:  
+Oh, you're going to be put in jail if you do it.
 
 [01:34:36] Art Bell:  
-Yeah, but but you just said there was an NIH Office of Alternative Medicine. What happens to that office?
+Yeah, but you just said there was an NIH -
+
+[01:34:39] Dannion Brinkley:  
+Office of Alternative Medicine.
+
+[01:34:40] Art Bell:  
+What happens to that office?
 
 [01:34:41] Dannion Brinkley:  
-They're trying to close it now with all their heart, mind, and soul. That's one of the things I like. Why I wanted to be on your show so that people would call and write their congressman and tell them that they support two things more than they support anything else that those fools are doing up there, and that's the guarantee to freedom, the Access to Medical Treatment Act of 1995, right? Which is the one that I believe, without question, the most important single piece of legislation that will come in our lifetime. The other thing is to be alerted to the fact that House Bill three one o three one one was voted on, and it literally-I'll read to you what it says.
+They're trying to close it now with all their heart, mind, and soul. That's one of the things I like to - why I wanted to be on your show so that people would call and write their congressman and tell them that they support two things more than they support anything else that those fools are doing up there, and that's the guarantee to freedom, the Access to Medical Treatment Act of 1995.
+
+[01:35:01] Art Bell:  
+Right.
+
+[01:35:02] Dannion Brinkley:  
+Which is the one that I believe, without question, the most important single piece of legislation that will come in our lifetime. The other thing is to be alerted to the fact that House Bill three one oh three one one was voted on, and it literally-I'll read to you what it says.
 
 [01:35:21] Art Bell:  
-What? What is the number again? Three o three.
+What? What is the number again? Three oh three?
 
 [01:35:24] Dannion Brinkley:  
-House Bill thirty one o three one one, and that what is being debated today. They voted on it last Thursday. If everyone would call their congressman and senator and tell them that they are totally opposed to this, this is what it says. It is a. It will make it a criminal act for both the physician and his patient to practice alternative medicines not covered by approved medical establishments. That's taking vitamins, aren't
+House Bill thirty-one oh three one one, and that - what is being debated today, they voted on it last Thursday. If everyone would call their congressman and senator and tell them that they are totally opposed to this, this is what it says. It is a - it will make it a criminal act for both the physician and his patient to practice alternative medicines not covered by approved medical establishment. That's taking vitamins, Art.
 
 [01:35:52] Art Bell:  
-They're out of their minds?
+They're out of their minds.
 
 [01:35:53] Dannion Brinkley:  
 Well, you know what? If we are out of our minds, if we don't call our congressman Tomorrow and our senator, because the House passed it unanimously. As long as there is alternative therapeutic practices in place and we have access to them, they can never control our healthcare, which is what they're after. How you control the people, and if everyone reads the Save by the Light, the chip technology that will be implanted. That technology is being advanced to a point where a new deal with the Veterans Administration called Tricare is issuing medical cards with computer with chips in it that contain your entire medical history.
