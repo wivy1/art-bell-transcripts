@@ -2260,13 +2260,13 @@ Even so, a best case, the speed of light, more or less, keeps us near home, does
 If our current understanding of physics is right.
 
 [02:54:05] Art Bell:  
-That's a good place, I guess, to leave it hanging. If I guess there is a possibility, it may turn out not to be. It
+That's a good place, I guess, to leave it hanging. If. I guess there is a possibility it may turn out not to be?
 
 [02:54:12] Harold Levison:  
-You never know.
+It- you never know, right?
 
 [02:54:13] Art Bell:  
-Right?
+That's right.
 
 [02:54:14] Harold Levison:  
 100 years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,

@@ -779,19 +779,61 @@ And they're very simple. They're available in kit form. They're even available f
 Right.
 
 [00:53:59] Wayne Green:  
-And what you do is you have a very small electrode made with, say, a piece of number ten wire, with a little flannel wrapped around it and tied with a thread, and it's you know maybe an eighth of an inch in diameter and an inch long. And you strap this to your wrist and soak it in salt water first, and use a an elastic wristband and stick it under there and turn up the voltage until you feel it throbbing. And the two arteries are about three quarters of an inch apart on your wrist as you look at the palm of your hand. Right, and you can feel them there. And when you get the electrodes just right, you feel it going thump thump thump is reversed, and it reverses the voltage about four times a second. So, so it's constantly reversing the polarity. Yeah, and you run that about an hour a day, and it seems to, from all the reports, clean the heck out of the blood and get rid of any fungus, any yeast infections, viruses, microbes, etc. They're lurking in there.
+And what you do is you have a very small electrode made with, say, a piece of number ten wire, with a little flannel wrapped around it and tied with a thread, and it's you know maybe an eighth of an inch in diameter and an inch long. And you strap this to your wrist and soak it in salt water first, and use an elastic wristband and stick it under there.
+
+[00:54:28] Art Bell:  
+Sure.
+
+[00:54:28] Wayne Green:  
+And then turn up the voltage until you feel it throbbing. And the two arteries are about three quarters of an inch apart on your wrist as you look at the palm of your hand.
+
+[00:54:38] Art Bell:  
+Right.
+
+[00:54:39] Wayne Green:  
+And you can feel them there. And when you get the electrodes just right, you feel it going thump thump thump thump as the voltage is reversed, and it reverses the voltage about four times a second. So-
+
+[00:54:55] Art Bell:  
+So it's constantly reversing the polarity.
+
+[00:54:57] Wayne Green:  
+Yeah, and you run that about an hour a day, and it seems to, from all the reports, clean the heck out of the blood and get rid of any fungus, any yeast infections, viruses, microbes, etc. They're lurking in there.
 
 [00:55:14] Art Bell:  
-All right, you've been you've had this out now for quite some time. How much anecdotal evidence is there? In other words, how much response have you had from people regarding whether it worked? And be honest, how much of you had saying it didn't do a thing?
+All right, you've been- you've had this out now for quite some time.
+
+[00:55:18] Wayne Green:  
+Mm-hmm.
+
+[00:55:19] Art Bell:  
+How much anecdotal evidence is there? In other words, how much response have you had from people regarding whether it worked? And be honest, how much have you had saying it didn't do a thing?
 
 [00:55:33] Wayne Green:  
-I have not had. I don't recall anybody saying it hasn't done anything for them. The worst that happens is people say they feel a lot healthier. But anecdotally, as I said, I've had letters about cancer, quite a number of them, and that was an unexpected bonus. I believe that what's happening there is that the improvement of the immune system fights off the cancer, not the not the current in the blood itself. And we all know that the body is forming little cancers constantly, and unless we knock down the immune system, the immune system takes care of them. That's what it's there for. So by rebuilding it, we're able to reverse a lot of those. All right.
+I have not had. I don't recall anybody saying it hasn't done anything for them. The worst that happens is people say they feel a lot healthier.
+
+[00:55:45] Art Bell:  
+Hmm.
+
+[00:55:45] Wayne Green:  
+But anecdotally, as I said, I've had letters about cancer, quite a number of them, and that was an unexpected bonus. I believe that what's happening there is that the improvement of the immune system fights off the cancer, not the current in the blood itself.
+
+[00:56:06] Art Bell:  
+Mm-hmm.
+
+[00:56:07] Wayne Green:  
+And we all know that the body is forming little cancers constantly, and unless we knock down the immune system, the immune system takes care of them. That's what it's there for.
+
+[00:56:22] Art Bell:  
+Um-
+
+[00:56:22] Wayne Green:  
+So by rebuilding it, we're able to reverse a lot of those.
 
 [00:56:28] Art Bell:  
-There's also a pair of body evidence right now, Wayne, suggests that there is a sort of a genetic trigger that when you get to a certain age, some little genetic switch gets thrown, and come what may, you are going to contract some form of
+All right. There's also a pair of body evidence right now, Wayne, suggests that there is a sort of a genetic trigger that when you get to a certain age, some little genetic switch gets thrown, and come what may, you are going to contract some form of cancer.
 
 [00:56:47] Wayne Green:  
-Cancer. I don't think so. I think that again, it requires a weakened immune system, and of course, we're busy weakening that with Big Macs and fries and with aspartame and root canals and all kinds of things, we put poisons in our system, and we have stress, which knocks down the immune system, et cetera.
+I don't think so. I think that again, it requires a weakened immune system, and of course, we're busy weakening that with Big Macs and fries and with aspartame and root canals and all kinds of things, we put poisons in our system, and we have stress, which knocks down the immune system, et cetera.
 
 [00:57:11] Art Bell:  
 Yes. Well, but what does the body do? I mean, you go to the - let's say you go to the dentist, and you've got a tooth that is in trouble. The dentist will tell you, "We've got to save that tooth."

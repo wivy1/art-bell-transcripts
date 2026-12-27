@@ -730,13 +730,31 @@ I worried all the way.
 What do you...
 
 [00:45:56] Art Bell:  
-I worried all the way. You know, you discussed the responsibility. I worry all the time about the responsibility. As a matter of fact, I don't think that somebody in my position should have as much influence as I can have. I it worries me all the time.
+I worried all the way. You know, you discussed the responsibility. I worry all the time about the responsibility. As a matter of fact, I don't think that somebody in my position should have as much influence as I can have. It worries me all the time.
 
 [00:46:11] Malachi Martin:  
-I know. Well, I'm sure all the other eminent men in various fields say the same thing. And I, without breaking confidences, and you speak about me as having worked with two popes, and I did. I've worked with very eminent men, and behind the scenes, the best of them used to shed tears over their weaknesses, really, and over their fears. Yeah, and then straighten the hump in their shoulders as they say and march ahead.
+I know. Well, I'm sure all the other eminent men in various fields say the same thing. And I, without breaking confidences, and you speak about me as having worked with two popes, and I did. I've worked with very eminent men, and behind the scenes, the best of them used to shed tears over their weaknesses.
+
+[00:46:37] Art Bell:  
+Really?
+
+[00:46:37] Malachi Martin:  
+And over their fears. Yeah, and then straighten the hump in their shoulders as they say and march ahead.
 
 [00:46:44] Art Bell:  
-That's it, all right. That's it, all right. Yep. Let me read you this from the UK news. This just came in today from the United Kingdom news. Yep. It appears that some of those who have passed over to the spirit world are unwilling to be kept from the pleasures of the flesh. Listen to this. A Blackpool woman called a priest, two psychics, and a Mormon missionary to try to rid her of a ghost that she claimed regularly sexually attacked her. The attacks began in 1994 when she felt something climbing into bed with her, she claimed it pulled off the towel she was wearing about her head and said it was going to make love to her. Then she felt a "vile" sensation "like tiny needles trying to pierce my skin". What does that sound like to you?
+That's it, all right. That's it, all right.
+
+[00:46:46] Malachi Martin:  
+Yep.
+
+[00:46:46] Art Bell:  
+Let me read you this from the UK news. This just came in today from the United Kingdom news.
+
+[00:46:51] Malachi Martin:  
+Yep.
+
+[00:46:51] Art Bell:  
+It appears that some of those who have passed over to the spirit world are unwilling to be kept from the pleasures of the flesh. Listen to this. A Blackpool woman called a priest, two psychics, and a Mormon missionary to try to rid her of a ghost that she claimed regularly sexually attacked her. The attacks began in 1994 when she felt something climbing into bed with her, she claimed it pulled off the towel she was wearing about her head and said it was going to make love to her. Then she felt a, quote, "vile," end quote, sensation, quote, "like tiny needles trying to pierce my skin," end quote. What does that sound like to you?
 
 [00:47:39] Malachi Martin:  
 Well, I'll tell you. Coincidentally, coincidentally, I'm dealing with at least two cases of people, one male, one female, who are assaulted, mainly in bed, and the assault is never pleasant, but it is sexual. And there's no doubt about it. There's demonic activity around them, and they've let themselves in for it.
