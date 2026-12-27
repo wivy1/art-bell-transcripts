@@ -3588,7 +3588,7 @@ Well, I was just going to ask inquire about them and see if they know any more t
 I mean, just hearing this makes me want to tell you guys to set up a chupacabra checkpoint.
 
 [03:01:09] Caller 55 (Johnny):  
-Anyways, I wanted to talk a little bit today too about the ruling in Arkansas down there. I really don't think it's going to affect the president that much. He's got a twenty point lead over Dole right now, and I don't know as far as Hillary. I don't know if they want to have the baby now, you know, now that they're going to be-I think Bill's going to be reelected myself,
+Anyways, I wanted to talk a little bit today too about the ruling in Arkansas down there. I really don't think it's going to affect the president that much. He's got a 20-point lead over Dole right now, and I don't know as far as Hillary. I don't know if they want to have the baby now, you know, now that they're going to be-I think Bill's going to be reelected myself,
 
 [03:01:35] Art Bell:  
 With or without the baby.

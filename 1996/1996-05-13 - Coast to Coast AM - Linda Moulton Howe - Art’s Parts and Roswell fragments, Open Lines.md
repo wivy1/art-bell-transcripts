@@ -764,7 +764,7 @@ Oh, that's true. Well, that's right. If, in other words, if he simply, you know 
 Well, he's going to sign it, and he's not going to lose one homosexual vote because the homosexuals understand what the Republicans are up to, trying to create a wedge between that constituency, and it's not going to happen because they're certainly not going to vote for Bob Dole, because if he vote for Bob Dole, we're going to end up in a hole. But anyhow, that's another issue. But as far as you said, this election is not going to be exciting. I disagree with you. It's going to be very exciting because Clinton's going to win. And as a Democrat, I...
 
 [01:04:23] Art Bell:  
-He probably is going to win. He's got a twenty to thirty point lead right now. That'll be whittled down as a natural course of events, but yes, unless something radical occurs, I think he will win.
+He probably is going to win. He's got a 20- to 30-point lead right now. That'll be whittled down as a natural course of events, but yes, unless something radical occurs, I think he will win.
 
 [01:04:35] Caller 18 (Doc Democrat):  
 Well, what surprises me is that, as you know, Clinton has a huge gender gap.
