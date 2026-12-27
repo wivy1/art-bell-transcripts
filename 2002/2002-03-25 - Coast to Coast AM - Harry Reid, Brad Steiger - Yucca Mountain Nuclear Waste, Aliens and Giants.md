@@ -1007,7 +1007,19 @@ Right.
 Would these be more genetically close to what once was than are the rest of this, or what?
 
 [01:41:16] Brad Steiger:  
-Well, again, that topic is dealt with in the special. There is the genetic giant, and then what? There's that. Well, I hate to say disease, but it's in a sense a disease. There's, you know, the acromegaly. The people grow 9 feet tall, but you know they really they have trouble walking. Their internal organs are usually not in very good shape. Right. And they're really not well, and they, you know, God bless them. Generally, don't live much beyond thirty or so, thirty-five, forty. Some of course have, but they suffer, and they're walking around with canes and crutches. Then we do have the seven footers. I think it's interesting, you know, when I was young, my friends who were six foot five and six foot six didn't go out for sports because it was just decreed anyone that tall was too clumsy. He was he wasn't coordinated. So the center of the basketball team, you know, if he was six one, he was you know
+Well, again, that topic is dealt with in the special. There is the genetic giant, and then what? There's that. Well, I hate to say disease, but it's in a sense a disease. There's, you know, the acromegaly. The people grow 9 feet tall, but you know they really they have trouble walking. Their internal organs are usually not in very good shape.
+
+[01:41:44] Art Bell:  
+Right.
+
+[01:41:45] Brad Steiger:  
+And they're really not well, and they, you know, God bless them. Generally, don't live much beyond thirty or so, thirty-five, forty. Some of course have, but they suffer, and they're walking around with canes and crutches. Then we do have the seven footers. I think it's interesting, you know, when I was young, my friends who were six foot five and six foot six didn't go out for sports because it was just decreed anyone that tall was too clumsy.
+
+[01:42:16] Art Bell:  
+Yeah.
+
+[01:42:16] Brad Steiger:  
+He was- he wasn't coordinated. So the center of the basketball team, you know, if he was six one, he was you know
 
 [01:42:24] Art Bell:  
 Sure.
@@ -1817,10 +1829,16 @@ So next time you go to the doctor, show him. Okay. And ask him.
 Ask him.
 
 [02:20:03] Art Bell:  
-I'd be very interested in the response. In the meantime, if you would send along that photograph. First-time caller on the line. You're on the air with Brad Steiger and Art Bell. Good morning.
+I'd be very interested in the response. In the meantime, if you would send along that photograph. First-time caller line. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:20:12] Caller 4 (Bob):  
-Good morning, Art. Good morning, Brad. Hi. Hi. I'm Bob. I'm listening to your WLS out of Chicago.
+Good morning, Art. Good morning, Brad.
+
+[02:20:14] Brad Steiger:  
+Hi.
+
+[02:20:15] Caller 4 (Bob):  
+Hi. I'm Bob. I'm listening to your WLS out of Chicago.
 
 [02:20:18] Art Bell:  
 Hey, Bob.
@@ -2051,16 +2069,16 @@ I'll tell you what I'm going to do. I'm going to email this to Keith, my webmast
 Count the magnets and count all the way around, and it matches half of exactly what that guy was doing in Canada. That's what was really amazing.
 
 [02:31:29] Art Bell:  
-Uh huh. Okay, let's see. I'm going to send this.
+Uh huh. Okay, let's see. I'm going to send this to my-
 
 [02:31:31] Caller 5 (John):  
-Just on the same track as what that guy's doing.
+It's on the same track as what that guy's doing.
 
 [02:31:34] Art Bell:  
-Okay. I'm going to this is. Have you ever seen these?
+Okay. I'm going to this is. Have you ever seen these photogra-
 
 [02:31:38] Caller 5 (John):  
-Trying to build this thing.
+I'm dying to build this thing, too.
 
 [02:31:40] Art Bell:  
 Yeah, I understand. Have you seen the photographs that this man is talking about, Brad?
@@ -2072,19 +2090,31 @@ No, no.
 You haven't.
 
 [02:31:47] Caller 5 (John):  
-I have. See, he also has the most other experiments that he was working on, like homemade light bulbs.
+I have. See, he also has a bunch of other experiments that he was working on, like homemade light bulbs.
 
 [02:31:52] Art Bell:  
 Right.
 
 [02:31:52] Caller 5 (John):  
-And there wasn't a whole lot there, but very long long wires that I noticed in the photograph ran to those tripods, and the top tops of those tripods are to that big tower. You say? Yeah, that towers is main. That's where he did all his stuff.
+And there wasn't a whole lot there, but very long, long wires that I noticed in the photograph ran to those tripods, and the tops of those tripods are boxed in.
+
+[02:32:02] Brad Steiger:  
+To that big tower, you say?
+
+[02:32:04] Caller 5 (John):  
+Yeah, that tower is his main- That's where he did all his stuff.
 
 [02:32:08] Brad Steiger:  
-Did I say we just saw a documentary? Probably two weeks ago.
+Did I say we just saw a documentary? Probably two weeks ago on-
 
 [02:32:10] Caller 5 (John):  
-You go there right now. You could go there to Homestead. You can go there right now. Mean, you can go, and it's there right now. It's sitting right there. Nobody talks about it. I can't believe it. I've been dying to tell people about it.
+You go there right now.
+
+[02:32:11] Brad Steiger:  
+Fascinating.
+
+[02:32:12] Caller 5 (John):  
+You could go there to Homestead. You can go there right now. I mean, you can go, and it's there right now. It's sitting right there. Nobody talks about it. I can't believe it. I've been dying to tell people about it.
 
 [02:32:23] Art Bell:  
 All right. Well, I'll tell you what. As we speak, it's winging its way toward my webmaster right now. I just did that as the two of you were chatting.

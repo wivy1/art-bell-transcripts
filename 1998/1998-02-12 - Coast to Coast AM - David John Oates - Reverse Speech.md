@@ -2177,37 +2177,79 @@ And here's another one of a similar note. Actually, it's good we've got this hal
 Really, all of reverse speech is amazing and dangerous, and all the things that we've talked about.
 
 [01:57:50] David John Oates:  
-All of the above. Absolutely. Here is me in session work with a client, and I've said several times on your program, you know, I use this in therapy quite a lot. We just get stunning success using this in therapy. It goes right to the root cause of someone's psychosis or problem, and normally just one half an hour tape recording. So, but this one is showing communication. Claire had come to me to give up cigarette smoking, and halfway through the interview, I'm trying to find out how long she's been smoking. Yeah.
+All of the above. Absolutely. Here is me in session work with a client, and I've said several times on your program, you know, I use this in therapy quite a lot. We just get stunning success using this in therapy. It goes right to the root cause of someone's psychosis or problem, and normally just one half an hour tape recording. So-
+
+[01:58:12] Art Bell:  
+All right.
+
+[01:58:12] David John Oates:  
+But this one is showing communication. Claire had come to me to give up cigarette smoking, and halfway through the interview, I'm trying to find out how long she's been smoking for.
+
+[01:58:21] Claire (recording):  
+Yeah.
 
 [01:58:22] David John Oates (recording):  
 How long have you been smoking?
 
-[01:58:25] Claire (recording):  
+[01:58:23] Claire (recording):  
 Since I was 17.
 
-[01:58:28] David John Oates (recording):  
-And you're?
+[01:58:24] David John Oates (recording):  
+And you're, uh-
 
-[01:58:28] Claire (recording):  
+[01:58:26] Claire (recording):  
 I'm 47.
 
 [01:58:28] David John Oates:  
-And you notice I started to ask the question and your ah, and then I didn't finish it.
+And you notice I started to ask the question, "And you're, uh-" and then I didn't finish it.
 
 [01:58:33] Art Bell:  
 Right.
 
 [01:58:33] David John Oates:  
-And here's that half asked sentence again. Oops. Gee whiz! Now my computer's dropping out again. And your ah. And backwards I say how old. Ah oin. Okay.
+And here's that half asked sentence again. Oops. Gee whiz! Now my computer's dropping out again.
+
+[01:58:40] David John Oates (recording):  
+And you're, uh-
+
+[01:58:42] David John Oates:  
+And backwards I say, "How old?"
+
+[01:58:45] David John Oates (recording):  
+Ah oin.
+
+[01:58:46] David John Oates:  
+Okay?
 
 [01:58:47] Art Bell:  
-Okay. Ah oin. How old straight out?
+Okay.
+
+[01:58:48] David John Oates (recording):  
+Ah oin.
+
+[01:58:49] Art Bell:  
+How old, straight out?
 
 [01:58:51] David John Oates:  
-Exactly right. And here's that whole thing again, played forwards, reversal, superimposed. Yeah. How old? How long have you been smoking? Since I was seventeen. And your ah.
+Exactly right. And here's that whole thing again, played forwards, reversal, superimposed.
+
+[01:58:56] Claire (recording):  
+Yeah.
+
+[01:58:56] David John Oates (recording):  
+How- how long have you been smoking?
+
+[01:58:58] Claire (recording):  
+Since I was 17.
+
+[01:58:59] David John Oates (recording):  
+And you're, uh- Ah oin.
+
+[01:59:01] Claire (recording):  
+I'm forty-s-
 
 [01:59:03] Art Bell:  
-Ah oin. I'm forty. Ha ha ha ha.
+Ha ha ha ha.
 
 [01:59:04] David John Oates:  
 Quite amazing.

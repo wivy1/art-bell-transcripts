@@ -1661,16 +1661,28 @@ I see. So your ice, you had test ice on the surface.
 Yeah.
 
 [01:05:39] Art Bell:  
-To see how that was melting. Oh, I got you. I got you.
+To see how that is melting.
+
+[01:05:40] Mel Waters:  
+The two bags of-
+
+[01:05:40] Art Bell:  
+Oh, I gotcha. I gotcha. I gotcha. Okay.
 
 [01:05:41] Mel Waters:  
-Of you know, your garden variety convenience store ice, right? That you buy anywhere, and nothing magic about it or anything like that.
+Of, you know, your garden variety convenience store ice-
 
-[01:05:49] Art Bell:  
+[01:05:45] Art Bell:  
 Right.
 
+[01:05:45] Mel Waters:  
+That you buy anywhere, and nothing magic about it or anything like that.
+
+[01:05:49] Art Bell:  
+Right. Right.
+
 [01:05:49] Mel Waters:  
-And so we lowered it down there. We waited for ice to melt on the surface there, and it got about half melted, you know. So it was sitting a bowl of in a bucket of water with a few bits of ice floating around. We brought it up, and the ice in the bucket did not melt.
+And so we lowered it down there. We waited for ice to melt on the surface there, and it got about half melty, you know. So it was sitting a bowl of- in a bucket of water with a few bits of ice floating around. We brought it up, and the ice in the bucket did not melt.
 
 [01:06:05] Art Bell:  
 It didn't melt.
@@ -1943,7 +1955,19 @@ And so then it would be a pothole, right?
 Well, I guess it could be that. That I hadn't thought of it that way, but he wanted to do that, and one guy wanted to be lowered into the hole himself.
 
 [01:16:52] Art Bell:  
-Ah, well, now you see, in the hour preceding your, I heard that. Oh, did you? Two people who would actually like to be lowered into such a hole. Now I know that you believed in the powers of the hole in Washington to the degree that in the original agreement, now voided, I suppose, you were to be upon your death buried by being dropped into the hole, right?
+Ah, well, now you see, in the hour preceding your appearance-
+
+[01:16:55] Mel Waters:  
+I heard that.
+
+[01:16:56] Art Bell:  
+Oh, did you?
+
+[01:16:57] Mel Waters:  
+I heard that.
+
+[01:16:57] Art Bell:  
+Two people who would actually like to be lowered into such a hole. Now I know that you believed in the powers of the hole in Washington to the degree that in the original agreement, now voided, I suppose, you were to be upon your death buried by being dropped into the hole, right?
 
 [01:17:18] Mel Waters:  
 How I wanted my remains to be dealt with. Yes.
@@ -1955,7 +1979,19 @@ Now that apparently is not going to happen because of subsequent events.
 Oh, I've got another place to go now.
 
 [01:17:29] Art Bell:  
-Would you really want? Yes. Would you really want to be? I suppose with some ceremony, dropped into the hole.
+Would you really want-
+
+[01:17:30] Mel Waters:  
+Nevada.
+
+[01:17:31] Art Bell:  
+Yes. Would you really want to be, I suppose, with some-
+
+[01:17:37] Mel Waters:  
+When I'm gone?
+
+[01:17:37] Art Bell:  
+With some ceremony, dropped into the hole?
 
 [01:17:39] Mel Waters:  
 Hey, you know, just give me a decent. I don't know what it is when you put someone in a hole. Is that interred or?

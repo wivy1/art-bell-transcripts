@@ -575,10 +575,16 @@ So that's how you know they're in the area.
 Yeah, everything just stops. I mean, they know it is around, so they're staying as still as possible.
 
 [00:18:12] Art Bell:  
-And
+Mm-hmm.
 
 [00:18:13] Dan Doty:  
-I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. How did you get so close? He said, "Well, I just covered myself in snow and brush. So they couldn't see me."
+And I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. How did you get so close? He said, "Well, I just covered myself in snow and brush."
+
+[00:18:23] Art Bell:  
+Yeah, that-
+
+[00:18:23] Dan Doty:  
+"So they couldn't see me."
 
 [00:18:24] Art Bell:  
 That's-I mean-that's classic. I want to thank you, Dan. And if you listen on the radio, you're about to hear a guy named Bugs.

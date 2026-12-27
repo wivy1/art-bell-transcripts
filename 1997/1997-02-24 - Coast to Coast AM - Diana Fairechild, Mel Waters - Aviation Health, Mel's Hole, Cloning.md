@@ -2829,20 +2829,50 @@ All right, well I appreciate the call, thank you. I did call Mel, folks. That's 
 [02:44:05] Caller 24:  
 Finally, I got through. Hello, Art. Hello, Mel. How are you?
 
+[02:44:08] Mel Waters:  
+Hello.
+
 [02:44:09] Art Bell:  
 Okay.
 
 [02:44:10] Caller 24:  
-Mel. Yes. Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now. I'm sure. I'm absolutely certain. And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
+Mel?
+
+[02:44:11] Mel Waters:  
+Yes.
+
+[02:44:12] Caller 24:  
+Now with this hole and these people who are on your land, you have to understand they are listening to this radio program right now.
+
+[02:44:21] Art Bell:  
+I'm sure.
+
+[02:44:21] Mel Waters:  
+I'm absolutely certain of it.
+
+[02:44:23] Caller 24:  
+And you also have to understand these are military spooks. They are doing whatever they're doing right now, and anything that you do through the standard channels, like you know, getting a lawyer or anything along those lines is going to serve only as a delay tactic. I would suggest to you that you do some research. If it was a plane crash, there has there is radar coverage of that area. I'm certain.
 
 [02:44:50] Mel Waters:  
 Oh, yeah, yeah, yeah.
 
 [02:44:51] Caller 24:  
-There would be a record of it somewhere. Well, unless if the if it's if it's an air if it's an airplane crash, where's the NTSB?
+There would be a record of it somewhere.
+
+[02:44:54] Art Bell:  
+Well, unless-
+
+[02:44:56] Caller 24:  
+If it's an airplane crash, where's the NTSB?
 
 [02:45:01] Art Bell:  
-Well, sir, wait a minute. Hold on, hold on. Look, I live out here in Nevada, and I can tell you because there's been some experimental planes that have crashed out here, and a it does not get into the media. B the military cordons off the entire area, and trust me, you don't get anywhere near it. I know personally that's true.
+Well, in-
+
+[02:45:01] Caller 24:  
+If it's-
+
+[02:45:02] Art Bell:  
+Sir, wait a minute. Hold on, hold on. Look, I live out here in Nevada, and I can tell you because there's been some experimental planes that have crashed out here, and a it does not get into the media. B the military cordons off the entire area, and trust me, you don't get anywhere near it. I know personally that's true.
 
 [02:45:19] Caller 24:  
 All you need to do is contact one of the aircraft, one of the air traffic controllers for the area, and find out if there's any record of anything in that area at that time. You can also find out. I mean, if it's an air crash, where's the NTSB? If it has anything to do with drugs, where's the DEA or the drug task force for that area, whatever it might be called? If there is anything to do with anything else, as far as the geological properties of the area, you can find all this information out from USGS. You can get satellite photos and infrared. You can get anything you want.

@@ -632,7 +632,25 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [00:44:49] Travis Walton:  
-Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished, and moved forward and it increased, and I-
+
+[00:45:46] Art Bell:  
+Oh.
+
+[00:45:46] Travis Walton:  
+Quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came- became.
+
+[00:45:52] Art Bell:  
+Uh-huh.
+
+[00:45:52] Travis Walton:  
+And I saw these points of light all around me, on the floor, walls, ceiling, resembling stars.
+
+[00:46:00] Art Bell:  
+Wow.
+
+[00:46:00] Travis Walton:  
+And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where I was at. You know, I didn't know. But
 
 [00:46:13] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?

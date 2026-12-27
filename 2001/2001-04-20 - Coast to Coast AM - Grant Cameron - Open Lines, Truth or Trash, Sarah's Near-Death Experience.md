@@ -1493,10 +1493,16 @@ All right. Well, let's finish it. You came out of this second room where people 
 Yes.
 
 [01:29:50] Art Bell (recording):  
-In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time. So let's-
+In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time, said, "Let's get out of here."
 
 [01:30:00] Caller 6 (Sarah) (recording):  
-No, I just felt a great deal of compassion for these people again because it seemed again like they were choosing this state, like they didn't have any idea that this was not what they had to be at all. But unfortunately, they didn't have any idea of that. All they knew is that this is what it was, and just to see all these different human beings just passing each other by like ships in the night and having no idea that anybody else was there was just so isolating and lonely.
+No, I just felt a great deal of compassion for these people again because it seemed again like they were choosing this state.
+
+[01:30:07] Art Bell (recording):  
+Yeah.
+
+[01:30:07] Caller 6 (Sarah) (recording):  
+Like they didn't have any idea that this was not what they had to be at all. But unfortunately, they didn't have any idea of that. All they knew is that this is what it was, and just to see all these different human beings just passing each other by like ships in the night and having no idea that anybody else was there was just so isolating and lonely.
 
 [01:30:29] Art Bell (recording):  
 Were- other than that, those creatures which more than noticed you, came after you- did anybody in any one of these rooms, were they aware you were there, do you think?
@@ -1700,7 +1706,13 @@ It would be a- it'd be wonderful to say that happened-
 But you don't know that to be true.
 
 [01:41:48] Caller 6 (Sarah) (recording):  
-I can't honestly say that. All I can honestly say is that I know they lost me, and I know that this experience was obviously extended over a long period of time because it- because three days had passed before I returned to my body, and by then my parents were there, and I don't remember actually if I communicated much to them at all about it. I know I told my close circle of friends, but again I met with a great deal of kind of skepticism. And again, everyone was kind of humoring me because I was so injured, so I really shut up about it, and I shut up about it really until I came here to Las Vegas and found the little advertisement that Trish had put in one of the papers saying that she had a support group that she was creating for people with near-death experience, and I thought, okay, I'm going to go and I'm going to talk to other people who've had this experience, and then I'm not going to feel so alone and frightened and strange.
+But I can't honestly say that.
+
+[01:41:50] Art Bell (recording):  
+Sure.
+
+[01:41:50] Caller 6 (Sarah) (recording):  
+All I can honestly say is that I know they lost me, and I know that this experience was obviously extended over a long period of time because it- because three days had passed before I returned to my body, and by then my parents were there, and I don't remember actually if I communicated much to them at all about it. I know I told my close circle of friends, but again I met with a great deal of kind of skepticism. And again, everyone was kind of humoring me because I was so injured, so I really shut up about it, and I shut up about it really until I came here to Las Vegas and found the little advertisement that Trish had put in one of the papers saying that she had a support group that she was creating for people with near-death experience, and I thought, okay, I'm going to go and I'm going to talk to other people who've had this experience, and then I'm not going to feel so alone and frightened and strange.
 
 [01:42:55] Art Bell (recording):  
 Have you met in the group or anywhere else anybody who has who had the experience you had?

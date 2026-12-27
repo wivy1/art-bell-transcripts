@@ -1214,28 +1214,91 @@ Please let me hear the reversal. A couple.
 Okay. They scanned We and that reversal we had an I argument over. You're quite right. And in point of fact, someone posted on my bulletin board last night and said this is scammed, not scammed.
 
 [01:36:59] Art Bell:  
-Yeah, I've got to agree. Oh my.
+Yeah, I've got to agree. Oh my goodness.
 
 [01:37:01] David John Oates:  
-Okay. This. This. Yeah. And the next reversal says we're involved with Cydonia. We're involved with Cydonia. Very modest Cydonia. Very modest Cydonia. Very modest Cydonia. You hearing that one, okay?
+Okay.
+
+[01:37:01] Don Savage (recording):  
+This. This.
+
+[01:37:04] Art Bell:  
+Yep.
+
+[01:37:04] David John Oates:  
+And the next reversal says we're involved with Cydonia. We're involved with Cydonia.
+
+[01:37:11] Don Savage (recording):  
+Very modest Cydonia. Very modest Cydonia. Very modest Cydonia.
+
+[01:37:17] David John Oates:  
+You hearing that one okay too?
 
 [01:37:18] Art Bell:  
-Oh hell yes, we're involved with Cydonia. My God, that's congruent.
+Oh hell yes.
+
+[01:37:19] David John Oates:  
+Yeah.
+
+[01:37:19] Art Bell:  
+We're involved with Cydonia. My God, that's congruent.
 
 [01:37:23] David John Oates:  
-Absolutely, they're far more heavily involved. Very modest Cydonia than what they're even telling us. Know, they've. I want to know what the ray gun reversal means. Quite frankly, I want to know why they're involved with Cydonia. I want to know what this next reversal means, which I'm pulling up right now. Are you listening, Richard? Okay, here we go. Talking about the face on Mars.
+Absolutely, they're far more heavily involved-
+
+[01:37:26] Don Savage (recording):  
+Very modest Cydonia.
+
+[01:37:28] David John Oates:  
+Than what they're even telling us. You know, they've- I want to know what the ray gun reversal means. Quite frankly, I want to know why they're involved with Cydonia. I want to know what this next reversal means, which I'm pulling up right now.
+
+[01:37:48] Art Bell:  
+Are you listening, Richard?
+
+[01:37:50] David John Oates:  
+Okay, here we go. Talking about the face on Mars.
 
 [01:37:53] Ray Villard (recording):  
-This feature that looks like a face, I believe, is about a mile across. Okay, and it's way below Hubble's resolution. We're the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
+This feature that looks like a face, I believe, is about a mile across.
+
+[01:37:58] Art Bell (recording):  
+Okay.
+
+[01:37:58] Ray Villard (recording):  
+And it's way below Hubble's resolution. We're- the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:38:09] David John Oates:  
-Okay, first reversal is fascinating. With the next one's a significant one, but I'll play the first one first. It says that's this one, I want to know what this means. We're riding a shielded vessel. Reverse one shielded vessel. God. Reverse one shielded vessel.
+Okay, first reversal is fascinating. With the next one's a significant one, but I'll play the first one first. It says, "That's divine."
+
+[01:38:16] Ray Villard (recording):  
+That's divine. That's divine.
+
+[01:38:21] David John Oates:  
+Okay, speaks for itself. Now this one, I want to know what this means. We're riding a shielded vessel.
+
+[01:38:28] Ray Villard (recording):  
+Reverse one shielded vessel.
+
+[01:38:30] Art Bell:  
+God.
+
+[01:38:31] Ray Villard (recording):  
+Reverse one shielded vessel.
 
 [01:38:33] Art Bell:  
-Oh my God. What does that mean?
+Oh my God.
 
-[01:38:35] David John Oates:  
-We're riding a shielded vessel. Absolutely correct. Reverse one shielded vessel. Reverse one shielded vessel.
+[01:38:34] David John Oates:  
+What does that mean?
+
+[01:38:35] Art Bell:  
+We're riding a shielded vessel.
+
+[01:38:38] David John Oates:  
+Absolutely correct.
+
+[01:38:40] Ray Villard (recording):  
+Reverse one shielded vessel. Reverse one shielded vessel.
 
 [01:38:45] Art Bell:  
 Oh my God.
