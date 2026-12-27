@@ -1738,7 +1738,7 @@ I remember somebody called you earlier in the night about somebody who had anoth
 Oh yes.
 
 [02:37:04] Caller 21 (Phil):  
-His name was Lee. Chagell, I think it was.
+His name was Lee Chagell, I think it was.
 
 [02:37:08] Art Bell:  
 Lee Chagell. Yes, I've interviewed Lee Chagell. Yeah,

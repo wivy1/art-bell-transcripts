@@ -1753,7 +1753,7 @@ It's named for a guy named Mohorovičić. He was a Croatian seismologist. But I 
 Yeah.
 
 [01:51:04] Mel Waters:  
-Through this discontinuity. move faster than they do through the rest of the Earth? They like speed up.
+Through this discontinuity move faster than they do through the rest of the Earth? They like speed up.
 
 [01:51:13] Art Bell:  
 Okay.

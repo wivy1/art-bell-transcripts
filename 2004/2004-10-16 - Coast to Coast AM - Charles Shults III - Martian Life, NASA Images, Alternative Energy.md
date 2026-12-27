@@ -58,7 +58,7 @@ That is correct. Yes.
 Do you think that's what we're dealing with here, or just something else new?
 
 [00:16:07] Caller 1:  
-I think it's something new. As I said, the encounter I had, it was not aggressive, did not seem threatening. We do run goats here, and I haven't had any problems, even with coyotes or we've heard some big cats last year, also in the area. And I just one thing I wanted to note is I. done a little bit of research locally and found that there's just up State Highway 105 on the Trinity River, just say 10 miles west of us. There's been two Bigfoot sightings this year.
+I think it's something new. As I said, the encounter I had, it was not aggressive, did not seem threatening. We do run goats here, and I haven't had any problems, even with coyotes or we've heard some big cats last year, also in the area. And I just one thing I wanted to note is I done a little bit of research locally and found that there's just up State Highway 105 on the Trinity River, just say 10 miles west of us. There's been two Bigfoot sightings this year.
 
 [00:16:44] Art Bell:  
 Well, I'll tell you, Texas. All right, thank you very much. Texas really is a place where a lot of this stuff goes on. I've just been handed a note that Richard Strieber, who's Whitley's brother, called, and apparently Anne is in stable condition. And they're not sure, but it could be a possible diabetic reaction of some sort. It says Whit will call when he's able to. So that is the latest. Richard Strieber saying that it may be some sort of diabetic reaction, and as of right now, Anne is stable. So thank God for that, and please extend those prayers a little bit. A wild card line, you're on the air. Hello.

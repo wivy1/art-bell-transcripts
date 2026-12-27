@@ -1040,7 +1040,7 @@ I see them often out there. No, I'm not out there very often. But a lot of peopl
 There are a lot of reports in the Southwest USA. Whether that's because there's more activity out there, whether it's because the sighting conditions are better, that's hard to know. But yes, there are many people in Nevada who report UFO sightings.
 
 [01:36:30] Caller 2 (Colin):  
-I see. I was wondering because me and my mother watch you listen to your show very often, and we seem to see every now and then a weird object in the sky above, and it does come to display a. spacecraft of some kind, but we can't really see if it's a UFO or one of our ships. Sometimes.
+I see. I was wondering because me and my mother watch you listen to your show very often, and we seem to see every now and then a weird object in the sky above, and it does come to display a spacecraft of some kind, but we can't really see if it's a UFO or one of our ships. Sometimes.
 
 [01:36:52] Art Bell:  
 All right, thank you, Colin. It is true, Doctor. Here in the desert, we have a very, very high count of sightings. I mean, we just have all kinds of sightings.

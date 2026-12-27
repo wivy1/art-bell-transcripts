@@ -1319,4 +1319,4 @@ I knew that. All right, listen, my friend, you have been just fabulous. What an 
 Thank you, sir.
 
 [03:28:26] Art Bell:  
-Good night. There you have it, Charles. Faddis and his book Kaffa. Never had four hours with an CIA guy before. This was really something. From the high desert, the great American Southwest. Good night. Midnight
+Good night. There you have it, Charles Faddis and his book Kaffa. Never had four hours with an CIA guy before. This was really something. From the high desert, the great American Southwest. Good night. Midnight

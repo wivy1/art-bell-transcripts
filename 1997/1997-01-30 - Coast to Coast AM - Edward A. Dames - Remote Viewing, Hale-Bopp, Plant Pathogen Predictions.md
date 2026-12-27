@@ -1738,7 +1738,7 @@ I'm still awake. I have a couple of administrative notes. One with regard to the
 Yes.
 
 [02:23:07] Ed Dames:  
-What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO. the Deputy Director for Operations, for two years, and he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
+What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO, the Deputy Director for Operations, for two years, and he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
 
 [02:24:02] Art Bell:  
 How many of your students come to you as skeptics?

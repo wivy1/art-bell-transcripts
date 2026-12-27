@@ -1160,7 +1160,7 @@ I called you last week when you had Patsy on.
 Oh yes.
 
 [02:15:17] Caller 13:  
-And I asked her to. Help me make a deal with the devil. You remember me?
+And I asked her to help me make a deal with the devil. You remember me?
 
 [02:15:21] Art Bell:  
 I remember you. Yes, I. I remember thinking at the time. This guy has lost his mind. Why would you want to make a deal anyway?
