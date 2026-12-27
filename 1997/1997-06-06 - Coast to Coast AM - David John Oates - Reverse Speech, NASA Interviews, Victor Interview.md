@@ -2548,35 +2548,98 @@ I really couldn't answer that question. I'd just be guessing. I can only go with
 [02:52:33] Caller 4:  
 Yeah, I would say he is. When this happened to him, was it in the year of 1994 that he became lost by chance?
 
-[02:52:40] Art Bell:  
-I don't know. Okay, these are yeah, these are questions that are would more properly be asked of Victor, should he be here, which he is not. First-time caller line, you're on the air with David Oates. Hi. Hello there. Oh, we missed him. Wildcard line, you're on the air with David Oates. Good morning. Good morning.
+[02:52:42] David John Oates:  
+I don't know.
 
-[02:53:00] Caller 5 (Dan):  
-Good morning, sir. Yes, my name's Dan in Virginia. Uh huh. And two things. Did you have a chance to do the reversal on the questions to the NASA officials concerning Hale-Bopp because that was a major part of the original program?
+[02:52:43] Art Bell:  
+Okay, these are- yeah, these are questions that are- would more properly be asked of Victor, should he be here, which he is not. First-time caller line, you're on the air with David Oates. Hi. Hello there. Oh, we missed him. Wildcard line, you're on the air with David Oates. Good morning.
+
+[02:52:59] Caller 5 (Dan):  
+Good morning.
+
+[02:53:00] David John Oates:  
+Good morning, sir.
+
+[02:53:01] Caller 5 (Dan):  
+Yes, my name's Dan in Virginia.
+
+[02:53:03] David John Oates:  
+Uh-huh.
+
+[02:53:03] Caller 5 (Dan):  
+And two things. Did you have a chance to do the reversal on the questions to the NASA officials concerning Hale-Bopp because that was a major part of the original program?
 
 [02:53:13] David John Oates:  
-Well, they would. They talked about the Hubble spacecraft viewing Hale-Bopp. Exactly. Yeah, there wasn't a great deal of reversals on that section, quite frankly. And I really can't recall what I found. I remember there were some there, but they weren't clear enough for me to quote. And I really can't recall what they were. They did not contain much information. I do remember that there was nothing there that jumped out.
+Well, they would. They talked about the Hubble spacecraft viewing Hale-Bopp.
+
+[02:53:19] Caller 5 (Dan):  
+Exactly.
+
+[02:53:20] David John Oates:  
+Yeah, there wasn't a great deal of reversals on that section, quite frankly. And I really can't recall what I found. I remember there were some there, but they weren't clear enough for me to quote. And I really can't recall what they were. They did not contain much information. I do remember that there was nothing there that jumped out.
 
 [02:53:40] Art Bell:  
 You can be pretty sure that through the process of going through the reversals, sir, you heard the ones that stood out and were significant.
 
 [02:53:46] David John Oates:  
-Right. If I didn't play them, they weren't significant information. Oh, okay.
+Right.
 
-[02:53:50] Caller 5 (Dan):  
-The second question was. We was talking about nuking. We talking about belt, right? About nuking one, and you know, in the prophecies it talks about, especially in the Bible, about an asteroid that's going to hit the Earth. That's right. And I'm just wondering if this thing's already on the way, and they're watching it.
+[02:53:47] Caller 5 (Dan):  
+Okay.
+
+[02:53:48] David John Oates:  
+If I didn't play them, they weren't significant information.
+
+[02:53:51] Caller 5 (Dan):  
+Oh, okay. The second question was- we was talking about nuking, when you're talking about the asteroid belt-
+
+[02:54:01] David John Oates:  
+Right.
+
+[02:54:01] Caller 5 (Dan):  
+about nuking one, and you know, in the prophecies it talks about, especially in the Bible, about an asteroid that's going to hit the Earth.
+
+[02:54:10] Art Bell:  
+That's right.
+
+[02:54:10] Caller 5 (Dan):  
+And-
+
+[02:54:11] David John Oates:  
+Right.
+
+[02:54:11] Caller 5 (Dan):  
+I'm just wondering if this thing's already on the way, and they're watching it.
 
 [02:54:16] David John Oates:  
-Well, I think they're definitely searching for it. The Earth, or they're all saying it's out there. You know, certainly speaks for that, and they're looking for what for some asteroid that could threaten the Earth. One sure. And I'm very familiar with biblical prophecy. So being raised as a preacher's kid, oh yes, I know all about it. And actually, the one prophecy I like to quote is that Jesus said in the last days every secret hidden in the heart of man will be shouted from the highest mountain tops and I think that's part of the mission of reverse speech just to get my little religious plug in there.
+Well, I think they're definitely searching for it. The reversal "They're all saying it's out there," you know, certainly speaks for that, and they're looking- they're looking for what- for some asteroid that could threaten the Earth. So, sure. And I'm very familiar with biblical prophecy. So being raised as a preacher's kid, oh yes, I know all about it. And actually, the one prophecy I like to quote is that Jesus said in the last days every secret hidden in the heart of man will be shouted from the highest mountain tops and I think that's part of the mission of reverse speech just to get my little religious plug in there.
 
 [02:54:56] Caller 5 (Dan):  
-Well, you're doing a great job and I'm really, really fascinated with the program tonight. It's just mind blowing. You know, it's. You're doing a great job too. I'm, you know, I just can't thank you enough for. This is like what this program is like a key that's opened a door and I can just see what's going to happen from this point on.
+Uh-huh. Well, you're doing a great job and I'm-
+
+[02:54:58] David John Oates:  
+Oh, thank you.
+
+[02:54:59] Caller 5 (Dan):  
+really, really fascinated with the program tonight. It's just mind blowing. You know, it's- Art, you're doing a great job too. I'm, you know, I just can't thank you enough for. This is like what this program is like a key that's opened a door and I can just see what's going to happen from this point on.
 
 [02:55:18] Art Bell:  
-I agree with you, sir. Thank you very much for the call. Thank you.
+I agree with you, sir.
 
-[02:55:21] David John Oates:  
-Take care. Yeah, and on that point out, I did figure this was going to be a very significant broadcast and I think it's out to be such.
+[02:55:20] David John Oates:  
+Yeah.
+
+[02:55:20] Art Bell:  
+Thank you very much for the call.
+
+[02:55:21] Caller 5 (Dan):  
+Thank you.
+
+[02:55:22] Art Bell:  
+Take care.
+
+[02:55:22] David John Oates:  
+Yeah, and on that point, Art, I did figure this was going to be a very significant broadcast and I think it's turning out to be such.
 
 [02:55:30] Art Bell:  
 I certainly agree. Let's see, east of the Rockies. You're on the air with David Oates. Hi.

@@ -1904,13 +1904,25 @@ I'm student of many of the ancient traditions of the different cultures you've b
 With lost time,
 
 [02:35:39] Art Bell:  
-Lost time. There are people who claim abduction and missing time, lost time. Right. With all sorts of phenomena, as long as we've got you, why not? There are all kinds of phenomena that we can't account for that people study. Ufologists look into it. Things flying around in our skies, things we cannot explain. Any take on all of that?
+Lost time. There are people who claim abduction and missing time, lost time.
+
+[02:35:45] Gregg Braden:  
+Right.
+
+[02:35:46] Art Bell:  
+With all sorts of phenomena, as long as we've got you, why not? There are all kinds of phenomena that we can't account for that people study. Ufologists look into it. Things flying around in our skies, things we cannot explain. Any take on all of that?
 
 [02:36:01] Gregg Braden:  
 Well, certainly, at all. I think very few questions we could have, Art, that wouldn't tie into it tonight. The lost time we measure time through our bodies by the way we perceive those pulses from the Earth, and in the absence of those pulses, that I believe that's what accounts for that lost time phenomenon. The time is relative. When we're out of the fields of that 7.8 hertz, what do we use as our reference? How do we account for time?
 
 [02:36:28] Art Bell:  
-All reference is gone. Right. Gotcha. First-time caller line. You're on the air with Gregg Braden. Good morning.
+All reference is gone.
+
+[02:36:30] Gregg Braden:  
+Right.
+
+[02:36:31] Art Bell:  
+Gotcha. First-time caller line. You're on the air with Gregg Braden. Good morning.
 
 [02:36:35] Caller 12 (Frank):  
 Yes, Art. This is Frank from Lima.
@@ -1919,7 +1931,19 @@ Yes, Art. This is Frank from Lima.
 Hello, Frank.
 
 [02:36:38] Caller 12 (Frank):  
-Great show tonight. Wanted to relate something that I've been thinking in terms of all the changes that are taking place and pose a question. When they look through the geological site or history of a lot of different species, the species just die out suddenly. Yep. And when there's new species that come into play, I mean, the case in point recently of course with the Neanderthals, there's no direct link between them and us.
+Great show tonight.
+
+[02:36:39] Art Bell:  
+Well, thank you.
+
+[02:36:40] Caller 12 (Frank):  
+Wanted to relate something that I've been thinking in terms of all the changes that are taking place and pose a question. When they look through the geological site or history of a lot of different species, the species just die out suddenly.
+
+[02:36:55] Art Bell:  
+Yep.
+
+[02:36:56] Caller 12 (Frank):  
+And when there's new species that come into play, I mean, the case in point recently of course with the Neanderthals, there's no direct link between them and us.
 
 [02:37:05] Art Bell:  
 I know. What a shock.

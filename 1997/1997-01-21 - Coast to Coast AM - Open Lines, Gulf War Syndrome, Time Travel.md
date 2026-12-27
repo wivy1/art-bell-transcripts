@@ -4368,13 +4368,13 @@ A little quirky at times, but I imagine you feel the same way.
 Intentionally that way, actually.
 
 [02:51:35] Caller 62:  
-Oh, I see. I'm a big skeptic, really. I don't haven't been a.
+Oh, I see. I'm a big skeptic, really. I don't- haven't been a-
 
 [02:51:42] Art Bell:  
 What are you skeptical of?
 
 [02:51:43] Caller 62:  
-Oh, all of the fringe stuff, you know, from the UFOs. To more specifically, I'm more interested in the political.
+Oh, all of the fringe stuff, you know, from the UFOs to- more specifically, I'm more interested in the political-
 
 [02:51:52] Art Bell:  
 Do you believe in God?

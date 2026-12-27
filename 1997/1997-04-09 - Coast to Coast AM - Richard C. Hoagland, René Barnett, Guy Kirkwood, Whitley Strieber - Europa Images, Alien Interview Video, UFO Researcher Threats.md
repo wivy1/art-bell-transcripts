@@ -841,13 +841,25 @@ And
 But that's now that was one part of the thing. The other part of it is at the same time we were finding five-gallon cans of gasoline in the basement of our house, opened next to the oil burner or the gas burner. And I was finding these in the morning after we would find them when the alarm system had been on all night and we'd been in the house. I complained to the state police and was visited by someone from the criminal investigation division. And we were told that, in all frankness, we were not-they couldn't really protect us because we were too far from the state police barracks, and we were very vulnerable. And it was clear that if this gasoline had caught on fire while we were in the house, our chances of escaping were small.
 
 [00:55:58] Art Bell:  
-Yeah, it would have burned. It would have accelerated and burned very
+Yeah, it would have burned. It would have accelerated and burned very-
 
 [00:56:01] Whitley Strieber:  
-Very fast. And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. And the system had set out an alarm. It would be about 20 or 25 minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will attest to the fact that their actions made no sense in terms of getting their loan paid.
+Very fast.
+
+[00:56:02] Art Bell:  
+Yeah.
+
+[00:56:02] Whitley Strieber:  
+And the other thing was that that even if the alarm system had not been tampered with, is obviously whoever was coming in could get right past it. And the system had set out an alarm. It would be about 20 or 25 minutes before the police could get there, too much time. So whatever was happening back in those days, it was quite clear. One thing was very clear: someone wanted us out of that cabin. Who was powerful enough, I think, to affect the activities of that bank? Because any of the attorneys involved will attest to the fact that their actions made no sense in terms of getting their loan paid.
 
 [00:56:45] Art Bell:  
-Well, that would seem to argue, though, with your earlier assessment of their capabilities. In other words, on the one hand, they ought to be able to get crisscross directories. They ought to have no problem finding their way to David Oates' house or anybody else's house, if they want to. Yes. But on the other hand, they can influence a bank to accelerate a loan to ruin somebody.
+Well, that would seem to argue, though, with your earlier assessment of their capabilities. In other words, on the one hand, they ought to be able to get crisscross directories. They ought to have no problem finding their way to David Oates' house or anybody else's house, if they want to.
+
+[00:57:02] Whitley Strieber:  
+Yes.
+
+[00:57:03] Art Bell:  
+But on the other hand, they can influence a bank to accelerate a loan to ruin somebody.
 
 [00:57:07] Whitley Strieber:  
 Well, if the two things are all, if the things are all connected, it's hard to know whether they're connected or not. Because in a case like mine, I mean, the amount of persecution that I've received over the years has been extraordinary, and from many, many different sources. At one point, an Italian reporter from Italian magazine called me and asked me to give a comment about the fact that I was being persecuted by a religious group called Opus Dei, which I'd never even heard of.
@@ -856,10 +868,10 @@ Well, if the two things are all, if the things are all connected, it's hard to k
 I've never heard of them either.
 
 [00:57:39] Whitley Strieber:  
-Well, it's some kind of Catholic conservative group. Oh, very allegedly. I mean, I have no proof of this. Was was influencing my Italian publisher Rizzoli to cease to publish my books, which they did do. They did cease to publish it. In fact, they even bought and paid for one of the communion-related books and did not actually publish it. Oh,
+Well, it's some kind of Catholic conservative group. Oh, very allegedly. I mean, I have no proof of this. Was was influencing my Italian publisher Rizzoli to cease to publish my books, which they did do. They did cease to publish it. In fact, they even bought and paid for one of the communion-related books and did not actually publish it.
 
 [00:57:58] Art Bell:  
-Really?
+Oh, really?
 
 [00:57:58] Whitley Strieber:  
 Yeah, absolutely. And I sold it a second time to another publisher who published it very successfully.
