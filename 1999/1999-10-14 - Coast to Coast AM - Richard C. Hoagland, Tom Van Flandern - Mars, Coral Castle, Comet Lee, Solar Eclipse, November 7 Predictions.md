@@ -68,7 +68,7 @@ Or, discredit us.
 Or, discredit.
 
 [03:06:01] Art Bell:  
-Right. But, you know, it eventually became so rampant on the internet, that I had to report on the rumors. I just simply had to, and so I did. And I've not gone farther than that. And you're present conclusion is: you don't know.
+Right. But, you know, it eventually became so rampant on the internet, that I had to report on the rumors. I just simply had to, and so I did. And I've not gone farther than that. And your present conclusion is: you don't know.
 
 [03:06:19] Richard C. Hoagland:  
 I do not know. But, we are avidly pursuing this. It is a definite priority. It's -- the stakes are serious. I can tell you that, you know, we've reached into the Pentagon, we've reached into the Clinton White House press conference this afternoon. We've left no stone unturned. And there are elements of this that unfortunately seem to be more substantial than just a rumor. Now, we have Tom with us, so I'd like to run through a couple of things with Tom.

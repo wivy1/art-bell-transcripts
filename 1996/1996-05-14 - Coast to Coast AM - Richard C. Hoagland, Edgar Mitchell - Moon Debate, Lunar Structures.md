@@ -1049,7 +1049,7 @@ That's how we found Brookings.
 That's good detective work.
 
 [01:33:08] Richard C. Hoagland:  
-All right. Let's go back to Roswell because the other thing that you're assignment of an increasing probability that it really happened indicates is that travel between stars, visits by E.T. is much more likely than we would have ever imagined under any previous scenario.
+All right. Let's go back to Roswell because the other thing that your assignment of an increasing probability that it really happened indicates is that travel between stars, visits by E.T. is much more likely than we would have ever imagined under any previous scenario.
 
 [01:33:26] Edgar Mitchell:  
 Oh. Absolutely. I think the modern evidence permits that to happen pretty well.

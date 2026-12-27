@@ -3844,7 +3844,7 @@ I've been listening to you since around November. My ex-wife's husband turned me
 Your ex-wife's husband?
 
 [02:41:37] Caller 49 (John):  
-Yeah. We get along great. I mean, you know, it's still family. My son lives with them. He's about the same age as yours. But main reason I tried I'm at work. Main reason I tried to get a hold of you is you're quickening. Have you ever noticed the on the beginning of *Highlander*? It has you know like a screen with writing, and it mentions the quickening.
+Yeah. We get along great. I mean, you know, it's still family. My son lives with them. He's about the same age as yours. But main reason I tried I'm at work. Main reason I tried to get a hold of you is your quickening. Have you ever noticed the on the beginning of *Highlander*? It has you know like a screen with writing, and it mentions the quickening.
 
 [02:42:04] Art Bell:  
 I never did watch the *Highlander*.
