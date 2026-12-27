@@ -928,7 +928,7 @@ But at any moment, a government can say, "All right, clean slate. We are going t
 Present trends noted. Are we, in your opinion, headed to the end of this century? You gave two possibilities: one that we go over and we learn and we progress and we prosper, and the other that we fall down and fail at the last moment. What would you have to predict right now?
 
 [01:18:15] Michael Lindemann:  
-Truth is, it's a toss up. All my indicators are that it is absolutely a toss-up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
+Truth is, it's a toss-up. All my indicators are that it is absolutely a toss-up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
 
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
