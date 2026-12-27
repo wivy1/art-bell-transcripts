@@ -2397,10 +2397,16 @@ The turn of the century, there was a huge Eskimo, nearly seven feet tall. He sai
 
 This was a famous shaman. Turn of the century, the Great Nome Gold Rush. The army came to try to keep order. They had a law that no witchcraft could be practiced. Well, this huge shaman showed up outside of Nome, and a troop of soldiers went out with a captain to arrest him because he was preaching revolt warning the people, the Eskimo against the coming white man. He said, "You cannot do anything to me. I have powers greater than you." And he had a man take a spear and stabbed him to prove it. Spit on his hands, rubbed his side, and there was no scar. And the captain almost went nuts, but he arrested him.
 
-They put him on a boat to take the shaman to Seattle for trial, and a storm immediately came up and was about to sink the boat. And they looked, the shaman instead of being in the brig was sitting on the stern, looking back at the land. Well, they put him back in the brig. A few minutes later, he was back on the deck. The captain went berserk, and the sailors turned the boat around and put the shaman back ashore near Nome. And I'm sure Tell me now, you know about the track. He is still here. Oh,
+They put him on a boat to take the shaman to Seattle for trial, and a storm immediately came up and was about to sink the boat. And they looked, the shaman instead of being in the brig was sitting on the stern, looking back at the land. Well, they put him back in the brig. A few minutes later, he was back on the deck. The captain went berserk, and the sailors turned the boat around and put the shaman back ashore near Nome. And-
+
+[02:48:44] Art Bell:  
+I'm sure.
+
+[02:48:44] Caller 40:  
+He told me, "Now you know about the track. He is still here." In '61.
 
 [02:48:50] Art Bell:  
-That's a great story. Those great stories. Thank you for the call.
+Oh, that's a great story. Those great stories. Thank you for the call.
 
 [02:48:54] Caller 40:  
 Good evening.
@@ -2439,12 +2445,16 @@ Yeah, they thought one of us was doing it or something.
 I see. Well, I appreciate the information. I find it a little unsettling, though.
 
 [02:49:59] Caller 41 (Mark):  
-Yeah.
-
-Okay, just want to let you know.
+Yeah. Okay, just want to let you know.
 
 [02:50:00] Art Bell:  
-Thank you, Mark. Okay, bye-bye. Bye. That's a board operator there in Bakersfield. Well, that unsettles me a little. Line two, you're on the air.
+Thank you, Mark.
+
+[02:50:01] Caller 41 (Mark):  
+Okay, bye-bye.
+
+[02:50:02] Art Bell:  
+Bye. That's a board operator there in Bakersfield. Well, that unsettles me a little. Line two, you're on the air.
 
 [02:50:11] Caller 42:  
 How are you doing, Art?

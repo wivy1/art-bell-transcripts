@@ -2283,22 +2283,28 @@ Could convert anything.
 Well, that's right. That the whole point is is even these punks on the streets, they're not using them fully automatic. They're just going out there. They've got something that looks cool because it's black, and like the Uzis, I mean, for God's sake, my hunting rifle has more power and more range than any other Uzis.
 
 [02:02:24] Caller 29:  
-But it it does not have it's the ease that is the problem with. But
+But it, it does not have- It's the ease that is the problem with it.
 
 [02:02:29] Caller 30:  
-None of these kids are killing anybody on full automatic. These gun battles aren't full automatic battles.
+But none of these kids are killing anybody on full automatic. These gun battles aren't full automatic battles.
 
 [02:02:36] Caller 29:  
 Well, first off, for any kind of gun battle, you don't need an assault weapon anyway.
 
 [02:02:39] Caller 30:  
-Well, that's right. Any police officer will tell you. Why ban something that gun collectors like simply because criminals like them because they're pretty?
+Well, that's right.
+
+[02:02:40] Caller 29:  
+Any police officer will tell you-
+
+[02:02:41] Caller 30:  
+But why ban something that gun collectors like simply because criminals like them because they're pretty?
 
 [02:02:49] Caller 29:  
-Well,
+Well, listen-
 
 [02:02:49] Caller 30:  
-Listen. I mean, if criminals all liked .30-06s with oak finish and hand engraved and tooled exteriors with leather butt plates, does that mean we're now going to have a ban on .30-06s because the criminals think that's their weapon of choice?
+I mean, if criminals all liked .30-06s with oak finish and hand engraved and tooled exteriors with leather butt plates, does that mean we're now going to have a ban on .30-06s because the criminals think that's their weapon of choice?
 
 [02:03:08] Caller 29:  
 Well, if the
@@ -2319,7 +2325,7 @@ Control.
 It is illegal. It is already illegal for criminals to use weapons.
 
 [02:03:25] Caller 29:  
-It's
+It's ille-
 
 [02:03:25] Caller 30:  
 Of any type in the commission of any crime. It is not illegal, however, for me to go out shooting, for me to go out target practicing, for me to go out hunting. And yes, by the way, an AR-15 is a nice hunting weapon.

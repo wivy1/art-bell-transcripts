@@ -1389,19 +1389,34 @@ Yes. Yes.
 Okay. So that is where you're connecting into the astral energies, the emotional energies, and you're actually able to focus on the being that created the act by using some Article that identifies them with the person that was had the act gone to.
 
 [01:16:35] Art Bell:  
-All right, Doctor. That's one example.
+All right, Doctor.
+
+[01:16:36] Fred Bell:  
+That's one example.
 
 [01:16:37] Art Bell:  
-All right, Doctor Fred Bell, Wildcard Line One. You're on the air.
+All right.
+
+[01:16:37] Fred Bell:  
+Yeah.
+
+[01:16:38] Art Bell:  
+Doctor Fred Bell.
+
+[01:16:39] Fred Bell:  
+Yeah.
+
+[01:16:39] Art Bell:  
+Wildcard Line One. You're on the air.
 
 [01:16:42] Caller 6:  
 Yes. Am I three?
 
 [01:16:44] Art Bell:  
-First-time caller line, actually. Yes. Yeah. First
+The first-time caller line, actually. Yep.
 
-[01:16:46] Caller 6:  
-Time caller.
+[01:16:45] Caller 6:  
+Yeah, first-time caller.
 
 [01:16:46] Art Bell:  
 Yes. Yes. Yes.
@@ -1419,10 +1434,10 @@ And and I was wondering if he could explain, you know, what propulsion he was ta
 All right.
 
 [01:17:20] Fred Bell:  
-Yeah. Well, there's several different ones. Some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed.
+Yeah. Well, there's several different ones. Some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed. Okay?
 
 [01:17:30] Art Bell:  
-Okay.
+Mm-hmm.
 
 [01:17:31] Fred Bell:  
 There's one ship that flies. An associate of mine was in it. He works. It was as a codename. He works for the CIA, and he was in it wearing a zero G suit, meaning you know it was developed by the Navy SEALs, where they go down like 5,000 feet underwater and they breathe a liquid in their lungs, so their lungs don't collapse.
