@@ -1832,26 +1832,26 @@ Just a recent report, not two weeks ago.
 [01:52:30] Art Bell:  
 Unimaginable, unimaginable, unsupportable. If that were to happen, that's like the end.
 
-[01:52:40] Ronald Klatz:  
-It is right now.
+[01:52:39] Ronald Klatz:  
+Well, it's unsupportable as it is right now. It's-
 
 [01:52:41] Art Bell:  
-It's the end of the world.
+Like the end of the world.
 
 [01:52:42] Ronald Klatz:  
-When I was growing up, the incidence of autism was one in ten thousand.
+When I was growing up, the incidence of autism was 1 in 10,000.
 
 [01:52:47] Art Bell:  
 Right.
 
 [01:52:49] Ronald Klatz:  
-In the Amish, it's still one in ten thousand, but in the general public, it's like one in sixty.
+In the Amish, it's still 1 in 10,000, but in the general public, it's like 1 in 60-
 
 [01:52:54] Art Bell:  
 Sounds like the end of the world.
 
 [01:52:56] Ronald Klatz:  
-Eight.
+68.
 
 [01:52:57] Art Bell:  
 That's like the end of the world.

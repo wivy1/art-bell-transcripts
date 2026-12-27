@@ -572,16 +572,43 @@ And he talks about those halls of knowledge being found at this time.
 And what I like about Robert, Art, no matter what people are always saying, native tradition gave it to him because he learned the right to protect it. He came to me. He didn't go pushing it off to everybody to make a movie or make himself great. He kept it sacred. He came to me. I looked and I keep it quiet. I'm going to help. Try to verify it from my way. I went to Egypt, I came back, and I learned about the- putting the capstone on. And he's never done anything to try to glorify himself. Does it almost broke. He's protecting a sacred site.
 
 [00:29:01] Art Bell:  
-This is not a sacred indigenous American native site, is it? Well, where is it, Robert? I don't know.
+This is not a sacred indigenous American native site, is it?
 
-[00:29:11] Robert Ghost Wolf:  
+[00:29:07] Dannion Brinkley:  
+Well, go ahead. I don't know.
+
+[00:29:10] Art Bell:  
+Or is it?
+
+[00:29:11] Dannion Brinkley:  
+No, Robert, I don't know.
+
+[00:29:13] Robert Ghost Wolf:  
 No, this is not. This is much older.
 
 [00:29:16] Art Bell:  
 This is-
 
 [00:29:17] Robert Ghost Wolf:  
-You know, the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path, the way for humans to learn the native tradition, nature between the elements it can mean with nature, and they're always talking about their ancestors, that the what they will come back, their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time, the old ones, the old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle-
+You know, the stories of the native people. When we understand what's been being said for 500 years, and we move into something that I and a few other people refer to as the Red Heart Path.
+
+[00:29:32] Dannion Brinkley:  
+The way for humans to learn the native tradition, nature between the elements, to commune with nature.
+
+[00:29:41] Robert Ghost Wolf:  
+And they're always talking about their ancestors, that the what they will come back.
+
+[00:29:46] Art Bell:  
+Right.
+
+[00:29:46] Robert Ghost Wolf:  
+Their ancestors coming back, the ones will come back, our ancestors will come back, and this particular time-
+
+[00:29:50] Art Bell:  
+The ancient ones, the old ones.
+
+[00:29:52] Robert Ghost Wolf:  
+The old ones will come back, and in this particular time, you go to Yucatan, you go to Belize, you go to Peru, you go up to Colorado. You go into places, even in Montana. You go. Well, who did these? And they always refer to them as the old ones. And it's an incredible knowledge, incredible science, incredible mathematics involved in all of these things, and they all had to do with calculations. This is something that Richard and I fought so hard for to try to explain what we could find out from that Miami Circle-
 
 [00:30:20] Art Bell:  
 Yes.
