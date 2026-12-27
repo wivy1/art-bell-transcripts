@@ -1204,13 +1204,13 @@ Indeed, it is. My guest Dorian Weisel. He is about a quarter mile from the Kilau
 All right, a fax for Dorian, Art. The conversation is incredible. Please ask about the following faults, which opened during the Landers quake: Eureka Peak, Burnt Mountain, Johnson Valley. These all run parallel with the San Andreas, about 45 miles east of that particular fault. Next, will the Pinto Mountain Fault play in the division of Earth and Water? This fault runs east-west, parallel with the Joshua Tree National Park. Art, this is what I felt when I faxed you about well water rising. I believe the next phenomena we will see here locally is the heating of well water. What about the geothermal facility is running from Lone Pine to Imperial Valley? What about all of that, Dorian?
 
 [01:33:37] Dorian Weisel:  
-The faults that he's talking about are where the Earth is spreading in relationship to the movement of the San Andreas fault. If you remember, during the Landers earthquake, there was an earthquake that followed just thereafter that was referred to as the Big Bear earthquake.
+The faults that he's talking about are where the Earth is spreading in relationship to the movement of the San Andreas Fault. If you remember, during the Landers earthquake, there was an earthquake that followed just thereafter that was referred to as the Big Bear earthquake.
 
 [01:33:53] Art Bell:  
 Yes. Oh, yes, I recall that.
 
 [01:33:54] Dorian Weisel:  
-And that fault was essentially 90 degrees to the fault, the fissure that I'm talking about having opened up, or almost, in a sense, creating a triangle between that a north running crack and the San Andreas fault. And essentially, you can imagine how the earth would has it trying to stretch, have to create break up in because it's rigid, having to break up into these sections that are definitely in response to a bigger picture, i.e., these giant plates moving.
+And that fault was essentially 90 degrees to the fault, the fissure that I'm talking about having opened up, or almost, in a sense, creating a triangle between that a north running crack and the San Andreas Fault. And essentially, you can imagine how the earth would has it trying to stretch, have to create break up in because it's rigid, having to break up into these sections that are definitely in response to a bigger picture, i.e., these giant plates moving.
 
 [01:34:32] Art Bell:  
 Okay, again, back to the bigger picture. What dropped my jaw so hard was Scallion said, "Watch Etna and Vesuvius." Well, I got a newspaper article from Europe saying there have been many, many quakes suddenly under Etna as well. And on the CBS piece Sunday a week ago, they said they have now called for a voluntary evacuation of the area around Vesuvius, where there, you know, twenty-five- in 79 A.D. I think 25,000 died.

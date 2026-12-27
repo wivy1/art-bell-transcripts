@@ -2435,13 +2435,13 @@ I would more likely think that the guard is not familiar with modern telecommuni
 Maybe the items that were brought for the moon, because somehow they were taken from here and stored there until such time as they could be brought back. That raises another important possibility. I, you know,
 
 [03:04:02] Richard C. Hoagland:  
-I don't mind theorizing on this. No, no, no. I think you're onto something here. If there is, all right, let me back up. In the Egyptian text art, there is a clear connection between the Giza plateau and the moon, between the keeper of the pyramid, Pharaoh, who was a moon god. All right, there are all kinds of texts relating that complex of pyramids to the moon itself. We know now that there are artifacts on the moon. At least from investigation, we know. We know that we went to the moon according to a certain ancient Egyptian plan.
+I don't mind theorizing on this. No, no, no. I think you're onto something here. If there is, all right, let me back up. In the Egyptian text art, there is a clear connection between the Giza Plateau and the moon, between the keeper of the pyramid, Pharaoh, who was a moon god. All right, there are all kinds of texts relating that complex of pyramids to the moon itself. We know now that there are artifacts on the moon. At least from investigation, we know. We know that we went to the moon according to a certain ancient Egyptian plan.
 
 [03:04:36] Art Bell:  
 Yes.
 
 [03:04:36] Richard C. Hoagland:  
-It's conceivable that John Kennedy's vision, part of a Masonic tradition, impelled forward a space agency in secret designs to go and retrieve things that were specifically forecast would be found in certain places in archives that were buried thousands of years ago under the Giza plateau or in the pyramid itself.
+It's conceivable that John Kennedy's vision, part of a Masonic tradition, impelled forward a space agency in secret designs to go and retrieve things that were specifically forecast would be found in certain places in archives that were buried thousands of years ago under the Giza Plateau or in the pyramid itself.
 
 [03:05:00] Art Bell:  
 Well, I hear the argument, Richard, that what is at Giza belongs to the world. I don't necessarily agree with that argument. I would, in a larger sense, maybe it is true, but in fact, Egypt is a sovereign nation. Now, if Egypt, acting on its own, wanted to do archaeology, I guess they would have that right, and we might sit back and grumble and mumble and say, "Come on, folks, this is of concern to the entire world," and we might have some reason to be doing that. But basically, they're a sovereign nation; they can do what they want. If, however, somebody is acting independently, and our nation, America, is influencing our man, or the way you've described him, Ahiawas, to do something secretly for us, then that needs to be exposed, and that's what I think this is all about.
@@ -2471,7 +2471,7 @@ We seem to be seeing a model of a high-tech complex being looted by agents of a 
 No, it is not. And if it is true, it needs to be exposed, and that is what we're doing this morning. And so, people who sit out there and say, "Well, I stayed up to listen to you know evidence that Egyptians are digging in the pyramids," come on, they need to understand the profound place that this is really going, and what's driving all of this. And I think now, if they're still listening, they understand.
 
 [03:09:36] Richard C. Hoagland:  
-So the thing that I'm concerned with is we're coming up on a key date because of the computer, because of our ability to map the stars and to find these configurations and this thread through the moon landings, the Mars landings, the sighting over Phoenix, over the Giza plateau, all coming to a climax on June 20th, 1997,
+So the thing that I'm concerned with is we're coming up on a key date because of the computer, because of our ability to map the stars and to find these configurations and this thread through the moon landings, the Mars landings, the sighting over Phoenix, over the Giza Plateau, all coming to a climax on June 20th, 1997,
 
 [03:10:03] Art Bell:  
 July, you mean July?
@@ -2501,7 +2501,7 @@ All right, Bauval and Hancock been informed of what you two know?
 I've invited them to go with me, and they were going to go, and then they backed out several times back. Of let's say, took five, four trips last year, and in the February trip, I invited them, but then Robert Bauval didn't want to be a part of it, and it's his theory, and his theory won't stand up to scientific right ascension declination scrutiny of meridian passages, the sequence of Rigel and
 
 [03:14:02] Richard C. Hoagland:  
-Larry. Let me cut in here and try to simplify it just a little bit. What Bauval has laid out in his book is a very interesting idea that the three main pyramids on the Giza plateau correspond to the belt stars in the constellation of Orion, I.e. Osiris. What Larry has been doing quietly for about 18 years is trying to find independently, even earlier, all the other stars in the Osiris Orion constellation, as marked by aging, crumbling little bits of pyramidal architecture in the desert sands of Egypt.
+Larry. Let me cut in here and try to simplify it just a little bit. What Bauval has laid out in his book is a very interesting idea that the three main pyramids on the Giza Plateau correspond to the belt stars in the constellation of Orion, I.e. Osiris. What Larry has been doing quietly for about 18 years is trying to find independently, even earlier, all the other stars in the Osiris Orion constellation, as marked by aging, crumbling little bits of pyramidal architecture in the desert sands of Egypt.
 
 [03:14:38] Larry Hunter:  
 At the surface level.

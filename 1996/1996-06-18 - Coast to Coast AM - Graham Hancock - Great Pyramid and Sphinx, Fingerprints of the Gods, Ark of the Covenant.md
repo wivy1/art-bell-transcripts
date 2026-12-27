@@ -493,7 +493,7 @@ They were a place of initiation. They were a place of preparation. They were a p
 Yes,
 
 [01:09:25] Graham Hancock:  
-Then the individual would face what they called the second death. And this was the ultimate end, never, ever to live again, never to come back, never to have the opportunity to perfect oneself, but simply to be annihilated and never live again. On the other hand, if life had been lived well, and if the spirit were equipped, then it would pass on into eternity, or at any rate, be reborn and have an opportunity to live and learn those lessons again. And the system of monuments on the Giza plateau, we have no doubt, we set out the evidence in depth in the Message of the Sphinx. But the system of monuments on the Giza plateau was built to reflect the skies of 10,500 BC, to reflect the Duat region of the sky, to be a place of preparation and initiation, and to encapsulate and encode the knowledge of divine origin and the meaning of life that the gods brought to Egypt, as all the ancient Egyptian texts tell us.
+Then the individual would face what they called the second death. And this was the ultimate end, never, ever to live again, never to come back, never to have the opportunity to perfect oneself, but simply to be annihilated and never live again. On the other hand, if life had been lived well, and if the spirit were equipped, then it would pass on into eternity, or at any rate, be reborn and have an opportunity to live and learn those lessons again. And the system of monuments on the Giza Plateau, we have no doubt, we set out the evidence in depth in the Message of the Sphinx. But the system of monuments on the Giza Plateau was built to reflect the skies of 10,500 BC, to reflect the Duat region of the sky, to be a place of preparation and initiation, and to encapsulate and encode the knowledge of divine origin and the meaning of life that the gods brought to Egypt, as all the ancient Egyptian texts tell us.
 
 [01:10:23] Art Bell:  
 How far are the Egyptians going to let us go? The electronics is going to go over there and look as hard as it can look. What about us going in?
@@ -797,7 +797,7 @@ At the Giza site and at the and in the issue of the monuments of Mars, but also 
 If you were to have to hazard a guess regarding Mars and the pyramids and the Sphinx and all the rest of it. What is your best guess? In other words, are the aliens us?
 
 [01:48:44] Graham Hancock:  
-Well, I'm quite certain that the monuments on the Giza plateau are us. This is the work of human beings, and this is the work designed to carry a great human knowledge and a great human secret. I do believe that these monuments are the legacy of a lost human civilization which knew things that we don't know and which understood the mystery of life far better than we do.
+Well, I'm quite certain that the monuments on the Giza Plateau are us. This is the work of human beings, and this is the work designed to carry a great human knowledge and a great human secret. I do believe that these monuments are the legacy of a lost human civilization which knew things that we don't know and which understood the mystery of life far better than we do.
 
 [01:49:07] Art Bell:  
 Yes, designed by and built by humans.

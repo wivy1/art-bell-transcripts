@@ -1061,7 +1061,7 @@ Elysian Park Fault. We've known about it for years. We didn't know how active it
 Yeah, the Washington Post, Jim, says the fault could generate an earthquake of magnitude 6.5 to 6.8. This is from the Washington Post now. If that were to occur in Los Angeles, what would it do?
 
 [01:14:01] Jim Berkland:  
-Well, it would certainly be worse than the World Series earthquake, which was some 60 miles away from San Francisco. And in fact, the Elysian Park Fault and the intersects with the Newport-Inglewood Fault. Newport-Inglewood Fault, which gave us the Long Beach quake in 1933, on the day of the eclipse of the moon, it was March 10th, and it was described, discussed in that all that wild movie about the volcano erupting in Los Angeles. They described the Elysian Park fault and the Newport-Inglewood Fault, but the idea of a volcano erupting is totally out of the picture. No, no, no, worry about that. But a big earthquake is something else.
+Well, it would certainly be worse than the World Series earthquake, which was some 60 miles away from San Francisco. And in fact, the Elysian Park Fault and the intersects with the Newport-Inglewood Fault. Newport-Inglewood Fault, which gave us the Long Beach quake in 1933, on the day of the eclipse of the moon, it was March 10th, and it was described, discussed in that all that wild movie about the volcano erupting in Los Angeles. They described the Elysian Park Fault and the Newport-Inglewood Fault, but the idea of a volcano erupting is totally out of the picture. No, no, no, worry about that. But a big earthquake is something else.
 
 [01:14:42] Art Bell:  
 On many days in L.A., it wouldn't be noticed.

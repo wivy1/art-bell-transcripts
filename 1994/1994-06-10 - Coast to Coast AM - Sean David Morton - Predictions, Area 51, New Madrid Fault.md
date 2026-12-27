@@ -472,7 +472,7 @@ Because the quake was so far down, you're not now talking about just slip strike
 Oh boy!
 
 [00:46:58] Sean David Morton:  
-And so a quake that's that far down and relates directly to the also the continental plate, the North American platelet, is very, very dangerous, and it's very dangerous primarily because of the New Madrid fault. Now Now, just to give you a sort of a very, very brief scientific lesson on how the geology of this whole thing works.
+And so a quake that's that far down and relates directly to the also the continental plate, the North American platelet, is very, very dangerous, and it's very dangerous primarily because of the New Madrid Fault. Now Now, just to give you a sort of a very, very brief scientific lesson on how the geology of this whole thing works.
 
 [00:47:21] Art Bell:  
 By all means.
@@ -504,7 +504,7 @@ In certain points, it did. Yes, as a matter of fact, because the landmass began 
 Wow.
 
 [00:50:05] Sean David Morton:  
-What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the 10th of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid fault, and the that quake in Bolivia was actually felt as far up as Canada. Why? Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid fault. So that tells you that the New Madrid fault is basically ready for a major release of energy. And I think that that release of energy is going to possibly come at some point this summer, possibly within the next 90 to 120 days.
+What you're seeing now, and specifically with the last lunar eclipse that we had, with that lunar eclipse basically eclipsing the United States and then centering over the whole midwestern part of the United States, as you've seen, as of the 10th of May, not only an activation in the fault lines in California, but also a major activation in the New Madrid Fault, and the that quake in Bolivia was actually felt as far up as Canada. Why? Because it rocked that platelet on the eastern seaboard, running up through the Midwest. It went all the way up through the New Madrid fault. So that tells you that the New Madrid Fault is basically ready for a major release of energy. And I think that that release of energy is going to possibly come at some point this summer, possibly within the next 90 to 120 days.
 
 [00:50:52] Art Bell:  
 Brother, remember you've got a lot of people in St. Louis listening to you right now, and all across that fault line.
@@ -768,7 +768,7 @@ Yeah.
 Well, okay, Sean, I've got a question.
 
 [01:13:57] Art Bell:  
-All right, all right, we'll get to it in just one second, sir. Sean, you're talking to somebody sitting on top of the New Madrid fault.
+All right, all right, we'll get to it in just one second, sir. Sean, you're talking to somebody sitting on top of the New Madrid Fault.
 
 [01:14:04] Sean David Morton:  
 Yes.
@@ -777,7 +777,7 @@ Yes.
 What advice would you give him?
 
 [01:14:07] Sean David Morton:  
-You guys are going to have some problems this summer because the New Madrid fault closer closer to the Texas Texas and Mississippi is, in my opinion getting ready to release a great deal of energy. I think you're probably going to see it by you're going to see a substantial eruption by as late as August. You're looking at quakes. You need to look at quakes in the Southern California area as precursors to the New Madrid fault because the Southern California quakes and specifically the quakes in California as they begin to rattle send this energy across the United States across the continental platelet, which then builds up more and more and more pressure for that one huge fall to begin to ripple and rupture. And as the quakes in California get worse, the continent itself is actually going to be rocking back and forth.
+You guys are going to have some problems this summer because the New Madrid Fault closer closer to the Texas Texas and Mississippi is, in my opinion getting ready to release a great deal of energy. I think you're probably going to see it by you're going to see a substantial eruption by as late as August. You're looking at quakes. You need to look at quakes in the Southern California area as precursors to the New Madrid Fault because the Southern California quakes and specifically the quakes in California as they begin to rattle send this energy across the United States across the continental platelet, which then builds up more and more and more pressure for that one huge fall to begin to ripple and rupture. And as the quakes in California get worse, the continent itself is actually going to be rocking back and forth.
 
 [01:14:55] Art Bell:  
 All right, caller, you had a point. You or a question?
@@ -938,7 +938,7 @@ I didn't. No, I don't. I didn't have anything to do with Vance's predictions at 
 [01:29:22] Sean David Morton:  
 Vance and I were getting very much the same things. Vance had some access to some very high level military information, which I needed for some research that I was doing, and I wrote the book basically in an interview format with Vance.
 
-Now, as far as the 50 predictions that he's put out, they did predict a massive earthquake in Southern California in late 1993, and of course they well missed that prediction by 17 days, which is close enough for a spitting contest, as they say. They did back in 1990 predict the Gulf War. They did predict the that the major gun laws would be passed in 1994, so they've been. You know, I mean, they keep coming true one by one. And of course, the next thing that Vance was seeing, that I was seeing, a lot of other people are seeing, is the is a major eruption of Mount Rainier, as far as the New Madrid fault going. As I said, you have to watch as far as the New Madrid fault goes. I mean, let me give you a list of what I see happening, and this is a specifically since we're talking about these predictions.
+Now, as far as the 50 predictions that he's put out, they did predict a massive earthquake in Southern California in late 1993, and of course they well missed that prediction by 17 days, which is close enough for a spitting contest, as they say. They did back in 1990 predict the Gulf War. They did predict the that the major gun laws would be passed in 1994, so they've been. You know, I mean, they keep coming true one by one. And of course, the next thing that Vance was seeing, that I was seeing, a lot of other people are seeing, is the is a major eruption of Mount Rainier, as far as the New Madrid Fault going. As I said, you have to watch as far as the New Madrid Fault goes. I mean, let me give you a list of what I see happening, and this is a specifically since we're talking about these predictions.
 
 First off, only God knows when most of this stuff is actually going to happen. What I see is that I see I see chains of events, and I see that when one thing happens, that a number of other things other things occur.
 
@@ -2655,7 +2655,7 @@ They're very rare. They're very rare. That's a long way down under the mantle. A
 So something 400 miles deep is truly fundamental.
 
 [03:14:30] Sean David Morton:  
-Yeah, and something that means something's happening, and because that edge is beginning to go, it's basically probably going to work its way up once again into the Midwest because that that fault line is directly connected to the New Madrid fault.
+Yeah, and something that means something's happening, and because that edge is beginning to go, it's basically probably going to work its way up once again into the Midwest because that that fault line is directly connected to the New Madrid Fault.
 
 [03:14:43] Art Bell:  
 All right, on the wild card line, you're on the air with Sean Morton. Hello.

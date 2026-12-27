@@ -1458,7 +1458,7 @@ Yeah.
 We worked with the state of Utah, and you know there's a fault that runs through Utah and up into Colorado.
 
 [01:29:14] Jim Berkland:  
-Wasatch fault is really probably the most hazardous fault in the United States.
+Wasatch Fault is really probably the most hazardous fault in the United States.
 
 [01:29:18] Caller 5:  
 Really, that's what I was going to ask you because I know during our training and during certain times of the year, we were always taught that the longer a fault stays, it builds up tension. The longer the wait, the bigger
@@ -1560,7 +1560,7 @@ Hi, it's Diana in Los Angeles, hi. Art, you do wonderfully incisive programs abo
 Northridge quake.
 
 [01:34:32] Caller 6 (Diana):  
-Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printout, and the printout showed that actually we don't have to worry about the San Andreas fault. We've already been through the big one.
+Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printout, and the printout showed that actually we don't have to worry about the San Andreas Fault. We've already been through the big one.
 
 [01:34:47] Jim Berkland:  
 Ha ha ha.
