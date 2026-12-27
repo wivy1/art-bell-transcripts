@@ -338,7 +338,7 @@ I would as long as it doesn't lead to a larger nuclear war. But you know, you mi
 What about the radiation, professor?
 
 [00:46:10] Steven Starr:  
-Well, radiation is a something that you know. It's funny because we don't. I don't talk about it quite so much with because once you can kill everybody with the climatic consequences with you know cold where you can't grow food, but radiation is a big. That's sort of it's almost you can do a whole show on that. It depends on what gets targeted in a nuclear war. You know, our nuclear power plants now-we have over a hundred in the United States-and on site they store about, you know, 5 to 10 sets of used fuel rods that they've been removed over the cores.
+Well, radiation is a something that you know. It's funny because we don't. I don't talk about it quite so much with because once you can kill everybody with the climatic consequences with you know cold where you can't grow food, but radiation is a big. That's sort of it's almost you can do a whole show on that. It depends on what gets targeted in a nuclear war. You know, our nuclear power plants now-we have over 100 in the United States-and on site they store about, you know, 5 to 10 sets of used fuel rods that they've been removed over the cores.
 
 [00:46:45] Art Bell:  
 Yes.

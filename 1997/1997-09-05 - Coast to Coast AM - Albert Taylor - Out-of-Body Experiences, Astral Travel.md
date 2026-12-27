@@ -2051,7 +2051,7 @@ Okay, it's 1-800-220-2289. And I'd like to remind anybody again, in 10 of the bo
 So there's no condition to this; it's just sitting in there, huh?
 
 [03:01:45] Albert Taylor:  
-It's just in there. There's just ten out of whatever. It's just in there, so you get it and look at the dust cover, and there it'll be.
+It's just in there. There's just 10 out of whatever. It's just in there, so you get it and look at the dust cover, and there it'll be.
 
 [03:01:53] Art Bell:  
 That's cool. That's like buying a Coke and finding something in the bottle top.
