@@ -1139,7 +1139,7 @@ Wouldn't you also want to examine the field area with a magnetometer?
 Sure. I can think of all kinds of neat experiments, but that is going to be for the guys and gals out there are bright and curious and not fettered by what can happen or not happen, and who will simply do the experiments.
 
 [02:37:58] Caller 9:  
-Going back to something you said earlier. I have a technical background so I have been following along pretty well, but I wasn't quite about sure the correlations you are making between Arts Parts and the experiment in Finland other than there are some similarities because Art's material is layered and it contains bismuth, but supposedly it needs to have 2 million volts applied to become a so-called lifting body and negate gravity
+Going back to something you said earlier. I have a technical background so I have been following along pretty well, but I wasn't quite about sure the correlations you are making between Art's Parts and the experiment in Finland other than there are some similarities because Art's material is layered and it contains bismuth, but supposedly it needs to have 2 million volts applied to become a so-called lifting body and negate gravity
 
 [02:38:27] Art Bell:  
 I have heard one million

@@ -1498,13 +1498,13 @@ I doesn't surprise me.
 Well, in case anybody out there is interested, patent number four million six hundred eighty-six thousand four hundred eight.
 
 [01:54:25] Art Bell:  
-For a harp.
+For a HAARP.
 
 [01:54:26] Caller 8 (Spectrum):  
 Yeah, yeah.
 
 [01:54:27] Art Bell:  
-So that means I couldn't go into my backyard and make my own little harp.
+So that means I couldn't go into my backyard and make my own little HAARP.
 
 [01:54:31] Caller 8 (Spectrum):  
 No, it was designed by ARCO.

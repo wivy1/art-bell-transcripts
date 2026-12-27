@@ -2859,7 +2859,7 @@ Hi, Mr. Bill.
 Yes.
 
 [02:29:57] Caller 35:  
-Oh, I want. I wanted to talk to you about Bellingham and the Kim Trails,
+Oh, I want. I wanted to talk to you about Bellingham and the chemtrails,
 
 [02:30:02] Art Bell:  
 Bellingham,
@@ -2886,7 +2886,7 @@ Yes.
 And I do enjoy your programs, and keep up the good work.
 
 [02:30:36] Art Bell:  
-Thank you so very much. I don't know what to make of Kim Trails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. Buzz of the Rockies, you're on the air.
+Thank you so very much. I don't know what to make of chemtrails. We may have William Thomas on tonight if we can make connections. We've kind of arranged for it, and he's got some very shocking things, which are embargoed until we do the program. So I can't talk about it. But tomorrow night, with a little bit of luck, we'll connect with William Thomas. He was supposed to send me his phone number, and he didn't. Buzz of the Rockies, you're on the air.
 
 [02:31:04] Caller 36 (Craig):  
 Hi. Hi, Art. This is Craig Craig in Missoula.
