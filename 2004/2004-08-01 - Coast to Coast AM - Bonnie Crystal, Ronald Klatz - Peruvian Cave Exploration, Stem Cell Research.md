@@ -198,13 +198,19 @@ That's right, and it was a long step for them because it would take them about 1
 Yeah. Well, as you're hanging on a rope that's going down vertically into the unknown, what are you thinking about?
 
 [00:19:52] Bonnie Crystal:  
-Well, I'm hoping that the rope doesn't braid against the rock up there near the top and then break.
+Well, I'm hoping that the rope doesn't abrade against the rock up there near the top and then break.
 
 [00:19:57] Art Bell:  
 That would be that'd be on my mind.
 
 [00:20:00] Bonnie Crystal:  
-But other than that, I'm thinking, well, what is this like down there in the bottom of? You know, when I reach the bottom, what am I going to find? Is it? Yes. I'm looking into the dark, and my headlamp can only go so far, and I'm sliding down this rope, and it may take me 15 or 20 minutes to get to the bottom of the rope, going pretty fast.
+But other than that, I'm thinking, well, what is this like down there in the bottom of? You know, when I reach the bottom, what am I going to find? Is it-
+
+[00:20:09] Art Bell:  
+Yes.
+
+[00:20:09] Bonnie Crystal:  
+You know, I'm looking into the dark, and my headlamp can only go so far, and I'm sliding down this rope, and it may take me 15 or 20 minutes to get to the bottom of the rope, going pretty fast.
 
 [00:20:21] Art Bell:  
 And you mean no matter how you shine your light in the down direction, you don't see it hitting anything at all?

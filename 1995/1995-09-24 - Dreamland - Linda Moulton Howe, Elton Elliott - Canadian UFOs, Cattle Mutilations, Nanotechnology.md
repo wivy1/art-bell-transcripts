@@ -803,13 +803,13 @@ I am challenged all over the place by this. Yes, indeed, I am. Absolutely, and I
 All right, east of the Rockies, you're on the air with Elton Elliott. Hello.
 
 [01:00:51] Caller 8 (Owen):  
-Hi, I'm Extend Dreamland. This is Owen in Princeton, Minnesota.
+Hi, Art. Extend Dreamland. This is Owen in Princeton, Minnesota.
 
 [01:00:54] Art Bell:  
 Hi, Owen.
 
 [01:00:56] Caller 8 (Owen):  
-It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
+It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right in my thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
 No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if not life, certainly at least living space. I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere or globe of humanity spreading outward into the galaxy.

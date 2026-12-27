@@ -178,7 +178,13 @@ Yeah. This is Brett calling from Ohio.
 Yes, sir.
 
 [00:24:24] Caller 4 (Brett):  
-And I, gosh, I almost forgot what I wanted to talk to you about. Uh huh. First thing I wanted to talk about was a guy on a shortwave program. I heard a couple weeks ago or a couple nights ago said that there is a part of the Bible that he believes refers to Hale-Bopp will be bringing a level of higher consciousness to all people on this planet, and his name is Stuart Best, and I think he'd be a real good guest to have on your show.
+And I, gosh, I almost forgot what I wanted to talk to you about.
+
+[00:24:27] Art Bell:  
+Uh-huh.
+
+[00:24:28] Caller 4 (Brett):  
+First thing I wanted to talk to you about was a guy on a shortwave program. I heard a couple weeks ago or a couple nights ago said that there is a part of the Bible that he believes refers to Hale-Bopp will be bringing a level of higher consciousness to all people on this planet, and his name is Stuart Best, and I think he'd be a real good guest to have on your show.
 
 [00:24:58] Art Bell:  
 Maybe he means adrenaline. When that sucker starts to get big, boy, she'll be flowing.

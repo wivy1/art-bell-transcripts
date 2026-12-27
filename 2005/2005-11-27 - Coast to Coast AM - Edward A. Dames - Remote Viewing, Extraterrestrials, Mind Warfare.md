@@ -636,10 +636,16 @@ Because it would have taken all our time. That's not what I want to do.
 But you're saying since the program, two people glommed onto this area you're talking about and have filed actual claims.
 
 [00:49:42] Edward A. Dames:  
-Yes, yes. So now what? What? What? My whole team is doing, and they're very upset that I just pulled them off of this target to go after Al Abu Musab al-Zarqawi, which we just sent information to Task Force 626.
+Yes, yes. So now what, what, what my whole team is doing, and they're very upset that I just pulled them off of this target to go after Al Abu Musab al-Zarqawi, which we just sent information to Task Force 626.
 
 [00:49:58] Art Bell:  
-I can't imagine why they'd be upset, Zarqawi. Gold bars. Zarqawi. It's gold bars.
+I can't imagine why they'd be upset. Zarqawi. Gold bars.
+
+[00:50:03] Edward A. Dames:  
+Yeah.
+
+[00:50:03] Art Bell:  
+Zarqawi. It's gold bars.
 
 [00:50:04] Edward A. Dames:  
 This one it looks like a Black Bart robbery that we're on to an actual strongbox, and I have two team members who already went on the recon, matched our photographs, our sketches to the area. So we're going back en masse as a team to find this gold, and that'll be right after my clinic in January 20, 21st, 22nd in Nevada, in Las Vegas. So we're looking at probably the first week of February as an entire team to go on site for this strong box. So I apologize it's taken so long. Mostly just mistakes, lessons learned in the field.

@@ -269,10 +269,16 @@ And I certainly believe it.
 Thank you.
 
 [00:19:00] Art Bell:  
-All right, somebody sends the following facts. It's a good one. Given that you can only transform energy, James, and not destroy it, what do you understand the different and various forms of energy to be? Are there states or forms of energy which cannot be changed, or once changed, cannot be unchanged? What exactly is so special about our human form of energy?
+All right, somebody sends the following fax. It's a good one. Given that you can only transform energy, James, and not destroy it, what do you understand the different and various forms of energy to be? Are there states or forms of energy which cannot be changed, or once changed, cannot be unchanged? What exactly is so special about our human form of energy?
 
 [00:19:26] James Van Praagh:  
-Wow, well, there's a lot of many questions there, aren't there? Yes, there are. So I can only say what I know, and I'm not a scientist, but I will. Well, I my belief is that there are different forms of energy, and what is energy? What is energy? First of all, it's basically energy is or molecules that are vibrating or moving at a certain rate of speed. That's energy. I believe there's various frequencies, which means that the molecules move or vibrate at a much quicker space rate, rather or a much slower rate. Okay. I believe our physical world will vibrate at a certain level. I do believe there are levels lower than ours or slower than ours, and I believe there are those that are faster, and I believe there are some other dimensions, even like we talked earlier, and even I know on your show you often talk about other life systems, other life forms, so forth.
+Wow, well, there's a lot of many questions there, aren't there?
+
+[00:19:29] Art Bell:  
+Yes, there are.
+
+[00:19:31] James Van Praagh:  
+So I can only say what I know, and I'm not a scientist, but I will. Well, I my belief is that there are different forms of energy, and what is energy? What is energy? First of all, it's basically energy is or molecules that are vibrating or moving at a certain rate of speed. That's energy. I believe there's various frequencies, which means that the molecules move or vibrate at a much quicker space rate, rather or a much slower rate. Okay. I believe our physical world will vibrate at a certain level. I do believe there are levels lower than ours or slower than ours, and I believe there are those that are faster, and I believe there are some other dimensions, even like we talked earlier, and even I know on your show you often talk about other life systems, other life forms, so forth.
 
 [00:20:14] Art Bell:  
 Yes. Yes. Oh, yes.

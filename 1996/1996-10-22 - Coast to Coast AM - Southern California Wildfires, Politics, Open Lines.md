@@ -2268,7 +2268,13 @@ Okay. Well, is that going to come out of state though, or is that going to be fe
 Good question. Ah, if it's a federal mandate, of course that has not stopped the feds before. The feds mandate things all the time. The states have to end up paying for. So I don't have that answer.
 
 [01:33:35] Caller 32 (Jim):  
-Exactly. Number two, with all these testings, it's going to overload the labs that are currently out there. Mm-hmm. Number three, there's a vast, vast amount of people who are either suspended or unlicensed at this time, and it's just overloading the system as it is.
+Exactly. Number two, with all these testings, it's going to overload the labs that are currently out there.
+
+[01:33:44] Art Bell:  
+Mm-hmm.
+
+[01:33:46] Caller 32 (Jim):  
+Number three, there's a vast, vast amount of people who are either suspended or unlicensed at this time, and it's just overloading the system as it is.
 
 [01:33:58] Art Bell:  
 Just as a matter of interest, I asked a lady this earlier, and I'll ask you too. If they were to test everybody who got a driver's license, how many people, percentage-wise, do you think would be taken off the road?

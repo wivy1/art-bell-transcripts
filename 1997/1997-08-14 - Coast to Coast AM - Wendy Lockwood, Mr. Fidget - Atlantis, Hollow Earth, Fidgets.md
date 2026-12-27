@@ -224,10 +224,34 @@ Absolutely, I've been there.
 You've been there.
 
 [00:18:42] Wendy Lockwood:  
-Yes, I have. Okay. Natural projection. I consider that as real as more real than this life. Yes, I've seen it. It's a beautiful place. The Northern Lights are the lights from the inner sun, and from Northern Shambhala, the great holy. We don't call it Holy City. The religions call it Holy City.
+Mm-hmm. Yes, I have.
+
+[00:18:44] Art Bell:  
+Okay.
+
+[00:18:44] Wendy Lockwood:  
+In astral projection. I consider that as real as more real than this life.
+
+[00:18:52] Art Bell:  
+More-
+
+[00:18:52] Wendy Lockwood:  
+Yes, I've seen it. It's a beautiful place. The Northern Lights are the lights from the inner sun, and from Northern Shambhala, the great holy. We don't call it Holy City. The religions call it Holy City.
 
 [00:19:04] Art Bell:  
-Well, Northern Lights are Earth lights, aren't they? Yes, they are. They surely are. There's no question about that.
+Well, Northern Lights are Earth lights, aren't they?
+
+[00:19:07] Wendy Lockwood:  
+Yes, they are.
+
+[00:19:07] Art Bell:  
+They surely are.
+
+[00:19:08] Wendy Lockwood:  
+They are.
+
+[00:19:08] Art Bell:  
+There's no question about that.
 
 [00:19:09] Wendy Lockwood:  
 They are the lights, and that's one thing that scientists will eventually learn. And then, if you recall, Admiral Byrd flew into the inner earth, and his account of

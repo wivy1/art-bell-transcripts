@@ -1639,22 +1639,52 @@ You know, let me give you-
 Going to dinner with your CEO is completely inappropriate.
 
 [02:13:02] Rosalie Osias:  
-Oh please! You know, stop telling women-
+Oh please!
+
+[02:13:03] Caller 13 (Cindy):  
+It is.
+
+[02:13:03] Rosalie Osias:  
+You know, stop telling women what to do.
 
 [02:13:04] Caller 13 (Cindy):  
-Now, if you go with a group, that's different. But if a CEO asks you out, I'd run. Unless, or associate in the office, you know what he's wanting. You know, yeah. So it's obvious.
+Now, if you go with a group, that's different. But if a CEO asks you out-
+
+[02:13:09] Rosalie Osias:  
+I'd run.
+
+[02:13:09] Caller 13 (Cindy):  
+A lesser associate in the office, you know what he's wanting. You know.
+
+[02:13:14] Rosalie Osias:  
+Yeah, so?
+
+[02:13:15] Caller 13 (Cindy):  
+It's obvious.
 
 [02:13:16] Rosalie Osias:  
 It doesn't mean you've got to give him anything, but it does mean that you have an opportunity to talk to the CEO and let him know how smart you are.
 
 [02:13:24] Caller 13 (Cindy):  
-That could be done in the office. Can't women do that anymore?
+That could be done in the office.
+
+[02:13:25] Rosalie Osias:  
+How about that? Can't women do that anymore?
+
+[02:13:28] Caller 13 (Cindy):  
+Sure they can, but that can be done in the office.
 
 [02:13:28] Rosalie Osias:  
-What do you think? Why did you go out to dinner?
+What do you think, that once you go out to dinner you've got to sleep?
 
 [02:13:31] Caller 13 (Cindy):  
-You've got to sleep. Why do you need? Why do you need to lead people on? What? Why? Why do you need to lead him on and let him think?
+Why do you need- Oh. Why do you need to lead people on?
+
+[02:13:34] Rosalie Osias:  
+That's what you're really saying. What?
+
+[02:13:36] Caller 13 (Cindy):  
+Why? Why do you need to lead him on and let him think?
 
 [02:13:40] Rosalie Osias:  
 Why? Because it's the only way I'm going to get his attention. Otherwise, he's going to get the man moved up, not me.

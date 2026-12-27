@@ -1705,7 +1705,13 @@ It's kind of like music theory, where what you want is is harmonics that are ple
 I see. What about like Hawaii? Why is that longitude so special? Why isn't there like Hawaii volcanoes all across the planet?
 
 [01:46:23] Richard C. Hoagland:  
-Excellent question. And we don't probably have time for a really detailed answer. It has to do with the ideal versus the real. When you used to study physics in high school, they would they give you these classic problems. You know, Newton's first law, second law, third law. Then they would introduce you to a frictionless table with little hockey puck sliding around on liquid CO2 to simulate a frictionless environment in weightlessness. Well, it kind of approached it, but it wasn't ideal. It was an approximation. The problem is that planets, real worlds, are not ideal. They're approximations, and so instead of having a ring of activity at 19.5, the activity tends to cluster at one point at one longitude. And in our epoch, in our era, that longitude is under Hawaii. That's a kind of a simple explanation. It has to do with fluid physics. I see. In the real world.
+Excellent question. And we don't probably have time for a really detailed answer. It has to do with the ideal versus the real. When you used to study physics in high school, they would they give you these classic problems. You know, Newton's first law, second law, third law. Then they would introduce you to a frictionless table with little hockey puck sliding around on liquid CO2 to simulate a frictionless environment in weightlessness. Well, it kind of approached it, but it wasn't ideal. It was an approximation. The problem is that planets, real worlds, are not ideal. They're approximations, and so instead of having a ring of activity at 19.5, the activity tends to cluster at one point at one longitude. And in our epoch, in our era, that longitude is under Hawaii. That's a kind of a simple explanation. It has to do with fluid physics.
+
+[01:47:23] Caller 3:  
+I see.
+
+[01:47:24] Richard C. Hoagland:  
+In the real world.
 
 [01:47:26] Caller 3:  
 Could the spin or the rate of the spin of the planet affect that hyperdimensional physics or energy?

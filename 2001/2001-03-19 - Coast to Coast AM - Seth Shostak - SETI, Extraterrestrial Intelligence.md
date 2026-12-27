@@ -2372,7 +2372,13 @@ It was these aliens who were unhappy about you know these SETI experiments, and 
 Well, it would be somewhat disappointing, wouldn't it, Seth, if the answer to our careful listening was a blue beam and of destruction and Arecibo just crumbled to the ground?
 
 [02:26:18] Seth Shostak:  
-Yeah, I was thinking maybe it'd be a good excuse to build a new telescope, actually. But one should keep in mind, and of course, I know you know you're well aware of this. But listening, you know, doesn't tell the aliens anything. I mean, they don't know that we're listening. So just as you know, you don't know who's got you tuned in. That's true. In Dubuque, Iowa.
+Yeah, I was thinking maybe it'd be a good excuse to build a new telescope, actually. But one should keep in mind, and of course, I know you know you're well aware of this. But listening, you know, doesn't tell the aliens anything. I mean, they don't know that we're listening. So just as you know, you don't know who's got you tuned in-
+
+[02:26:39] Art Bell:  
+That's true.
+
+[02:26:39] Seth Shostak:  
+In Dubuque, Iowa. So-
 
 [02:26:40] Art Bell:  
 That's absolutely true.
