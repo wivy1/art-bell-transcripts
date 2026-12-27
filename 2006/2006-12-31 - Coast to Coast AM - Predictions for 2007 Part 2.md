@@ -276,7 +276,7 @@ It's mathematical. It's absolutely universal. So that's a pretty cool prediction
 My pleasure.
 
 [00:25:28] Art Bell:  
-All right. Take care. That, by the way, is recorded as number fifty-eight wildcard line in Michigan. This would be Les.
+All right. Take care. That, by the way, is recorded as number fifty-eight. Wildcard line in Michigan. This would be Les.
 
 [00:25:36] Caller 7 (Les):  
 Well, good evening, Art. I was just sitting here trying to figure out if I've actually been listening to you for 20 years, and I think it might be that long.
@@ -719,7 +719,7 @@ Okay, again, let me ask again: Did they bury him with great treasure?
 Yes, they did, as far as everybody can tell. Yes, he was, and there's different reasons as to why he died. He may have died falling off a horse, or during a hunt, or during an attack on the Western Xia Chinese. And it's not known, but it is pretty much known that that this area that was formally kept secret under the Soviets and even before that was kept as a restricted area amongst the Mongol people. The trail of crumbs is certainly leading to that area, and I think something's going to happen this year.
 
 [00:49:21] Art Bell:  
-Got it, and it's officially recorded as prediction number sixty-seven to the fourth wild card line. John in Wisconsin, you're on the air.
+Got it, and it's officially recorded as prediction number sixty-seven. To the fourth wild card line. John in Wisconsin, you're on the air.
 
 [00:49:31] Caller 16 (John):  
 Hi, Art. How you doing? How are you doing?

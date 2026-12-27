@@ -341,7 +341,7 @@ Well, like every other story that we have not had time to pay attention to, it's
 An embarrassing brawl. They didn't know how to cover up.
 
 [00:31:58] Art Bell:  
-And if anybody in the Antarctic would wish to send me an email, they listen to the program down there, and correct me. Why go right ahead? Until then, that's what I'm going to believe with the evidence I've seen has occurred.
+And if anybody in the Antarctic would wish to send me an email, they listen to the program down there, and correct me, why, go right ahead. Until then, that's what I'm going to believe with the evidence I've seen has occurred.
 
 [00:32:12] Caller 6:  
 Okay, that sounds plausible.

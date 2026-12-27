@@ -2368,7 +2368,7 @@ You're not supposed to say that. Do you have an important sentence for me?
 No.
 
 [02:12:44] Art Bell:  
-Okay. Well, thank you then. Hello, you're on the air. No, hello, you're hello, you're on the air.
+Okay. Well, thank you then. Hello, you're on the air. No, hello, you're- hello, you're on the air.
 
 [02:12:53] Caller 36:  
 Hey, I just wanted to say before you go to bed tonight, everybody just go huge shout out to DM Talk on Twitter.

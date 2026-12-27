@@ -3610,7 +3610,7 @@ I can't really hear you. Oh,
 Sorry. This is Lee in San Antonio. Yes. I want to ask you, how do I get you after WOAI goes off in San Antonio?
 
 [02:34:40] Art Bell:  
-Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has RealAudio if you've got a computer west of the Rockies. You're on the air.
+Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has RealAudio if you've got a computer. West of the Rockies, you're on the air.
 
 [02:34:52] Caller 111 (Hal):  
 Hi, this is Hal from pound Art Bell. I'm just on the IRC. I'm just wishing you a happy birthday from us down there.

@@ -4102,7 +4102,7 @@ Uh huh. Turned around, went back the other way.
 Oh yeah, real fast.
 
 [02:56:03] Art Bell:  
-I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there east of the Rockies. You're on the air. Hi.
+I'm sure. All right, thank you very much. Another Bigfoot story. I that's what I do. Turn around, go the other way. Particularly if I saw no footprints, would be enough. I'd be out of there. East of the Rockies, you're on the air. Hi.
 
 [02:56:19] Caller 31 (Val):  
 Yes, good morning, Art.

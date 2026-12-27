@@ -781,7 +781,7 @@ Yeah, I understand.
 My personal experience has always been that boards and things have tended to be conservative. Having said that, I acknowledge. I mean, you'd be naive if you didn't say there have been abuses.
 
 [01:36:13] Art Bell:  
-All right, wild card line. We're on the air with you're on the air actually with Dr. John Alexander in Las Vegas. Hello.
+All right, wild card line. We're on the air with- you're on the air actually with Dr. John Alexander in Las Vegas. Hello.
 
 [01:36:19] Caller 3 (Will):  
 Good morning, Dr. Alexander and Art.

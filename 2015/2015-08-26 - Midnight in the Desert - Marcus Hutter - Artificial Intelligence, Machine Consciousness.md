@@ -1078,7 +1078,7 @@ Haven't seen many signs of that outcry yet.
 No, me neither. There's you know, there's always you know some information leaks. People complain a little bit. It goes to the newspaper, and then it's forgotten the next day.
 
 [01:56:21] Art Bell:  
-All right, let's go back to Skype and say Billy hello.
+All right, let's go back to Skype and say, Billy, hello.
 
 [01:56:26] Caller 6 (Billy):  
 Hello, Art Bell.

@@ -3037,7 +3037,7 @@ Don't let go. We'll be right back.
 Talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [02:19:34] Art Bell:  
-Remember, remember, remember. We're holding that line open for people listening to WABC in New York and anybody in Lima, Ohio. Got anybody from Lima, Ohio yet? That's east of the Rockies. Line at 1-800-825-5033. Incredible as it may seem, we appear to have the Area 51 cut off caller back on the line. Are you there?
+Remember, remember, remember. We're holding that line open for people listening to WABC in New York and anybody in Lima, Ohio. Got anybody from Lima, Ohio yet? That's east of the Rockies line at 1-800-825-5033. Incredible as it may seem, we appear to have the Area 51 cut off caller back on the line. Are you there?
 
 [02:20:01] Caller 21:  
 Yeah, I'm. I was thinking off break. I'm really really sorry about what I did to you.

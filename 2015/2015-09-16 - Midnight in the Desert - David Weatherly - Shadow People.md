@@ -1258,7 +1258,7 @@ Yeah, and I noticed that tonight. It's very curious. But across the board, when 
 And they seem to be on the increase. Or people just want to talk about them more. I'm not sure what it is, but just everything is jammed with people.
 
 [02:12:59] Art Bell:  
-Robert on Skype hello.
+Robert on Skype, hello.
 
 [02:13:02] Caller 14 (Robert):  
 Hey, how you doing?

@@ -1964,7 +1964,7 @@ That. Yeah, I think I would have too. I utilize dream catchers as well.
 Yes, I got one more quick experience to try to tell you about. I've had a lot of them at Honolulu Airport. I worked in Hawaii for a while. Even had friends who worked who I worked with and held down out there while working. And there's an instance where I worked. I was working at an apartment complex doing security in Hawaii, and I broke the sink, the handle to the sink, when I was on duty on this first night on my post out there, and the handle broke up into a whole bunch of pieces in my hand, and I was walking around that same building later that night, and I could feel something weird already over there just to begin with. I'm walking down. I'm looking down on the floor, one of the hallways. I'm walking through, and right there, smack dab in the middle of the floor, is a handle, just like the one I was that fits on that sink that I broke. So I didn't have to make an instant report or write it up or anything. I just put the handle on the sink and said, "Thank you, gave me this."
 
 [02:44:41] Art Bell:  
-And went on your way. Yeah, got it. All right. Well, I'm not sure what to make of that one. Providence, some kind of Providence International Line. You're on the air. Hello.
+And went on your way. Yeah, got it. All right. Well, I'm not sure what to make of that one. Providence, some kind of Providence. International Line, you're on the air. Hello.
 
 [02:44:50] Caller 28 (Dimas):  
 Hey, how you doing?

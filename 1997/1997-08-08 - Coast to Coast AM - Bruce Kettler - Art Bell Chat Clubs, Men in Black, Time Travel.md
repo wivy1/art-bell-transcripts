@@ -4055,7 +4055,7 @@ There's no way you can prove that you have free will.
 Well, I can prove that if I go back in time, I can manipulate other people's free will.
 
 [03:08:20] Art Bell:  
-You're on the you are on the air with me right now. How do you know that was not absolutely destined? How do you know you of free will made the choice to call me?
+You're on the- you are on the air with me right now. How do you know that was not absolutely destined? How do you know you of free will made the choice to call me?
 
 [03:08:30] Caller 32 (Bill):  
 How do I know that?

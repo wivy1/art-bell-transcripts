@@ -218,7 +218,7 @@ He was disappeared.
 All right. Well, there are many people who think that Sasquatch has a paranormal aspect to it. That this animal, whatever it is, does have some sort of paranormal, and that's the only way you can explain what, for example, that gentleman just said-that he was there one second and virtually disappeared the next second. So it's possible, perhaps he came through some sort of stargate. We'll be talking about that tonight. Good morning. I'm Art Bell. Here I am. I want to remind everybody that tentatively, Airyn is going to give birth to Asia Rayne Bell June 1st, probably about noon or noon 30, something like that, 12 or 12:30 in the afternoon. Now that's the plan, but God, I guess, has his own way. In fact, Paul in Marina, California, reminds me. Carl Sandburg said, "A baby is God's opinion that the world should go on." And I guess I kind of look at it that way too. You have a lot of ups and downs in life. Some of us very severe ups and downs. And all you can do when you get down is look and think and proceed forward as best you can. There's one other option, but it's not a really good one. So life must go on, and I agree with Mr. Sandburg. A baby is God's opinion. The world should go on, and so be it. We'll be right back.
 
 [00:21:37] Art Bell:  
-Remember, when I answer the phone, tell you you're on the air. Reach over and turn that radio off right away. Let's go east of the Rockies, and I'll say you're on the air.
+Remember, when I answer the phone, tell you you're on the air, reach over and turn that radio off right away. Let's go east of the Rockies, and I'll say you're on the air.
 
 [00:21:47] Caller 4 (Tony):  
 Hi, Art. This is Tony.

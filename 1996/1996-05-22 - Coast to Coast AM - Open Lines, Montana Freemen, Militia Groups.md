@@ -181,7 +181,7 @@ The extraterrestrial highway.
 Yes, isn't that interesting?
 
 [00:30:12] Art Bell:  
-Oh yes, that's right up past me. Thank you, dear. The test site is just across from me in Area 51. Oh yes, all of that's true. Yes, I love artichokes. A lot of people think you can't grow things in the desert. Wrong. We have wonderful water, groundwater for growing. We have wonderful temperatures and a great deal of sun, so that during a large portion of the year you can grow things. And believe me, we are doing that. Oh well, I should say my wife is west of the Rockies. You're on the air. Hi.
+Oh yes, that's right up past me. Thank you, dear. The test site is just across from me in Area 51. Oh yes, all of that's true. Yes, I love artichokes. A lot of people think you can't grow things in the desert. Wrong. We have wonderful water, groundwater for growing. We have wonderful temperatures and a great deal of sun, so that during a large portion of the year you can grow things. And believe me, we are doing that. Oh well, I should say my wife is. West of the Rockies, you're on the air. Hi.
 
 [00:30:50] Caller 4 (Dan):  
 Hi. This is Dan from Moses Lake.
