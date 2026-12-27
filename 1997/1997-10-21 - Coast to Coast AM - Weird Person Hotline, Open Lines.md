@@ -4282,7 +4282,7 @@ And I just wanted to know, you know, the night you do that Halloween thing that 
 It's going to be again this year. It'll be on a Thursday night, Friday morning.
 
 [03:11:26] Caller 35 (Paul):  
-Yeah, and I was thinking that it'd be cool to have Glenn Grant on your show that night.
+Yeah, and I was thinking that it'd be cool to have Glen Grant on your show that night.
 
 [03:11:32] Art Bell:  
 Well, I never have a guest on Ghost to Ghost.
@@ -4291,7 +4291,31 @@ Well, I never have a guest on Ghost to Ghost.
 Or maybe the night before.
 
 [03:11:37] Art Bell:  
-Yeah, something like that, maybe. I will do a few ghost-related programs prior prior to the official Ghost to Ghost show. But the Ghost to Ghost show is always caller-driven only. Okay. But I'll consider it beforehand. Okay. All right. Okay. Thank you. All right. Thank you for the call.
+Yeah, something like that, maybe. I will do a few ghost-related programs prior-
+
+[03:11:42] Caller 35 (Paul):  
+Yeah, I guess, too.
+
+[03:11:43] Art Bell:  
+Prior to the official Ghost to Ghost show. But the Ghost to Ghost show is always caller-driven only.
+
+[03:11:48] Caller 35 (Paul):  
+Okay.
+
+[03:11:49] Art Bell:  
+But I'll consider it beforehand.
+
+[03:11:52] Caller 35 (Paul):  
+Okay.
+
+[03:11:53] Art Bell:  
+All right?
+
+[03:11:54] Caller 35 (Paul):  
+Okay, thank you, Art.
+
+[03:11:54] Art Bell:  
+All right. Thank you for the call.
 
 [03:11:58] Art Bell:  
 You're on the air, hi.

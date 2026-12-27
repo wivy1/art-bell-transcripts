@@ -86,12 +86,18 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 You've got to wonder if the wind is not just about to blow and our cradle is not just about to rock. Anyway, stay right where you are. Open lines, straight ahead. And into the night we go, east of the Rockies. You're on the air. Hello.
 
 [00:22:36] Caller 2 (Jenny):  
-Hi, all right. This is Jenny in St. Petersburg.
+Hi, Art. This is Jenny in St. Petersburg.
 
 [00:22:39] Art Bell:  
-Jenny.
+Jenny?
 
 [00:22:40] Caller 2 (Jenny):  
+Mm-hmm.
+
+[00:22:41] Art Bell:  
+Huh.
+
+[00:22:41] Caller 2 (Jenny):  
 How are you?
 
 [00:22:42] Art Bell:  

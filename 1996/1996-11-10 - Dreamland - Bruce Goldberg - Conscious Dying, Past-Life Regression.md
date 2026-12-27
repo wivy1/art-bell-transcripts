@@ -1340,7 +1340,7 @@ It's called a dissociated state. It's very common.
 All right, got you. Back to the lines we go. First-time caller line, your turn with Dr. Bruce Goldberg. Hi.
 
 [01:08:46] Caller 5 (Randy):  
-Hi, all right.
+Hi, Art.
 
 [01:08:47] Art Bell:  
 Hi, where are you, sir?
@@ -1355,7 +1355,13 @@ All right.
 Hi, Randy.
 
 [01:08:52] Caller 5 (Randy):  
-Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out-of-body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
+Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out-of-body experience-
+
+[01:08:59] Bruce Goldberg:  
+Mm-hmm.
+
+[01:08:59] Caller 5 (Randy):  
+And never been able to, but when I go to bed, quite real often, I have that sleep paralysis.
 
 [01:09:07] Bruce Goldberg:  
 Okay, you're describing now. This is now what's going on here. But the problem, I'm sure that one of your goals, Randy, is that you'd like to do this during the day and not just before going to bed.

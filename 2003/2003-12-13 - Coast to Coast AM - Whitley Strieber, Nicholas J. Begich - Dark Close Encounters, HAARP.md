@@ -1430,19 +1430,46 @@ It was a little bit of a subliminal. He pulled the ad and everything. He said, "
 Okay, here we go. First-time caller line, you're on the air with Dr. Nick Begich. Good morning.
 
 [02:34:28] Caller 5 (Joan):  
-Good morning. It's so good to talk to you, Art, and also thank you very much for having Dr. Babich on. He's very knowledgeable, and these points that are being raised are points that need to be raised. I wish this were in the daytime where more people would be hearing it. Anyway, going back to the question of the tether. Oh, this is Joan calling from Cleveland, Ohio. Yes, and it's WTAM 1100.
+Good morning. It's so good to talk to you, Art, and also thank you very much for having Dr. Babich on. He's very knowledgeable, and-
+
+[02:34:36] Art Bell:  
+Indeed.
+
+[02:34:37] Caller 5 (Joan):  
+These points that are being raised are points that need to be raised. I wish this were in the daytime where more people would be hearing it. Anyway, going back to the question of the tether. Oh, this is Joan calling from Cleveland.
+
+[02:34:49] Art Bell:  
+Okay.
+
+[02:34:49] Caller 5 (Joan):  
+Cleveland, Ohio.
+
+[02:34:50] Art Bell:  
+Yes.
+
+[02:34:50] Caller 5 (Joan):  
+And it's WTAM-
+
+[02:34:52] Art Bell:  
+Of course, yes.
+
+[02:34:52] Caller 5 (Joan):  
+1100.
 
 [02:34:53] Art Bell:  
 You bet.
 
 [02:34:54] Caller 5 (Joan):  
-Anyway, there's a there's an electric field that extends out from the Earth, as I'm sure Dr. Begich knows. Am I pronouncing the name right?
+Anyway, there's an electric field that extends out from the Earth, as I'm sure Dr. Babich knows. Am I pronouncing the name right? Is it Begich?
 
 [02:35:04] Nick Begich:  
 It's Begich, actually.
 
+[02:35:05] Art Bell:  
+Begich.
+
 [02:35:05] Caller 5 (Joan):  
-Begich. Okay, thank you. And it's about a 150 volts per meter. So if you go far enough out, I don't know how long the tether was, but as it cut through, it would seem to me that would be the source of the energy. Remember, you were talking about that a little earlier.
+Okay, thank you. And it's about a 150 volts per meter. So if you go far enough out, I don't know how long the tether was, but as it cut through, it would seem to me that would be the source of the energy. Remember, you were talking about that a little earlier.
 
 [02:35:23] Nick Begich:  
 The ionosphere is fed from essentially the energy of the sun striking the magnetosphere, and the interaction of solar energy and the magnetic field lines create that energy that's there. And so the energy that's there is huge. I mean, it's well acknowledged that there's tremendous energy potentials available in the ionosphere. The problem has always been, at least you know, well, not even a problem, just a question has been raised: Can you tap it? And that was where HAARP began with Senator Stevens again saying, "Hey, we've got this thing right out of Jules Verne. We can tap the energy of the aurora electrojet and fuel the planet," and at the same time, you've got a few years later a tether experiment where they're actually trying to tap that energy, and they get the surprise of their lives when they find out there's a heck of a lot more happening there than they even anticipated. And this is again why it's so important to not move too fast in these areas. Here they are having unexpected results almost every time they enter into these experiments, and if you don't have an expectation that is lining up with the experiment, you need to pull back a little bit and recognize that maybe we're missing a few chapters of the book before we get to the final one. And that's what's happened. It's again, you know, I don't criticize scientists for being enthusiastic about their fields because everybody is. The question is exercising caution when the amount of impact we can have now has global implications, not just local implications.

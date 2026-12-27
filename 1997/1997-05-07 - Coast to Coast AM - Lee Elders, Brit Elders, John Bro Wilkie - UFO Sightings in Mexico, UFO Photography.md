@@ -101,7 +101,13 @@ All right, now it must have grabbed you that the moment was there. In other word
 Oh, most definitely. We were hoping to see something. Unfortunately, we didn't. There was so much ash and so many clouds above the volcano itself, we couldn't see a thing. However, in Mexico City, we understand that they had a big sighting. There were three orangish spheres that came in, looking like a triangle, and then they split off and they went in separate directions. And that took place over Mexico City on the night of the 24th.
 
 [00:10:19] Art Bell:  
-All right. A lot of people in America, particularly my new affiliates, Europe, now where we have almost 360 affiliates, have never heard either one of you nor the story of what's going on in Mexico, and most Americans have no idea what's going on in Mexico. That's one of the reasons we talked to Jaime Malsan extensively, so we could get a sense of credibility for what's going on there that we don't know about here. Can you give everybody an idea of the dimensions of the activity down there?
+All right. A lot of people in America, particularly my new affiliates, Europe, now where we have almost 360 affiliates, have never heard either one of you nor the story of what's going on in Mexico, and most Americans have no idea what's going on in Mexico. That's one of the reasons we talked to Jaime Maussan extensively, so we could get a sense of credibility for what's going on there-
+
+[00:10:46] Brit Elders:  
+Right.
+
+[00:10:46] Art Bell:  
+That we don't know about here. Can you give everybody an idea of the dimensions of the activity down there?
 
 [00:10:55] Brit Elders:  
 It's literally a phenomena unto itself. It's been going on since July 11, 1991. It began during the total solar eclipse. At that time, the eclipse just darkened Mexico City at midday. People with video camcorders from four different cities, 17 different people, not knowing each other, took video of a hockey puck-shaped craft hovering over their cities in daylight during the eclipse and after the eclipse.
@@ -143,7 +149,7 @@ So, this really does make some sense, and I'm beginning to become more than just
 Well, we to date, Art, we have classified over 12 different shapes and types of unknowns over Mexico. This is over a six-year period. We have hat shape, we have hockey puck shape, we have cigar shape, and on and on and on. We have domes. We have flying saucer with low domes, no domes, high domes. You name it. I mean, there seems to be a conference going on over Mexico City right now over Mexico.
 
 [00:14:37] Art Bell:  
-I am told, to the degree, and a lot of Americans are going to believe this, but Jaime Melson confirmed that a lot of Mexicans. There's so much of it going on, they have become rather ho-humish about it. Is that true?
+I am told, to the degree, and a lot of Americans are going to believe this, but Jaime Maussan confirmed that a lot of Mexicans. There's so much of it going on, they have become rather ho-humish about it. Is that true?
 
 [00:14:51] Brit Elders:  
 Oh, this is very true. It's in a way, it's sort of unfortunate, but they take it for granted now because they've seen so many. On January 1st, 1993, Mexico City came to a standstill, literally, where people got out of their cars on Reforma and leaned on the hood to watch UFOs over the city.
