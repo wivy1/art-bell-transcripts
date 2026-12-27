@@ -302,7 +302,7 @@ Do you think this is alien technology that we have acquired from them through so
 [00:28:34] Sean David Morton:  
 Well, it's certainly it's certainly possible. I, I, you know, I hate to comment on it because I don't know. I can tell you that the sources that I've had from guys that were guards, from guys that had actually been people at the facility, have said that they have seen alien beings at the facility.
 
-It is it is kind of well, it's kind of weird because I mean I won't mention him by name, but one very famous scientist who came out of the facility. It's sort of unusual to see how his story has kind of changed from the beginning because my documentary team interviewed him in February of '90, where Joe Randazzo and Richard Koshansky interviewed him.
+It is kind of well, it's kind of weird because I mean I won't mention him by name, but one very famous scientist who came out of the facility. It's sort of unusual to see how his story has kind of changed from the beginning because my documentary team interviewed him in February of '90, where Joe Randazzo and Richard Koshansky interviewed him.
 
 [00:29:14] Art Bell:  
 Go ahead and name them.

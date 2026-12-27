@@ -1641,7 +1641,7 @@ I think that began with Moody's work that come out, Life After Life, with his ne
 Dr. Raymond Moody.
 
 [00:54:08] William Buhlman:  
-Yes, who's a wonderful man, and he did a great service to humanity by breaking the mold and starting to talk about these subjects. And he brought a lot of credibility to the topic because he was a he was a medical he was a physician, and people started to take this stuff seriously. And then from then on, there was quite a few books, including my own, come out in '96, which, thank goodness, now's and it's it did well and's in eight languages.
+Yes, who's a wonderful man, and he did a great service to humanity by breaking the mold and starting to talk about these subjects. And he brought a lot of credibility to the topic because he was a medical he was a physician, and people started to take this stuff seriously. And then from then on, there was quite a few books, including my own, come out in '96, which, thank goodness, now's and it's it did well and's in eight languages.
 
 [00:54:37] Art Bell:  
 Okay, so this is a still though it's a relatively new recognized phenomenon. Is that fair to say?

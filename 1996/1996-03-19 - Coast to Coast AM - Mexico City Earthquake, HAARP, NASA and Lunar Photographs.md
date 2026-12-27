@@ -2452,7 +2452,7 @@ Historical content will be changed, and for that matter, Marxism, Freudianism, D
 You're exactly right. It's all challenged, and Hoagland is myopic when it comes to imagining society accepting these changes without great turmoil.
 
 [02:23:01] Caller 38 (Elizabeth):  
-Well, one last thing: there is there's a there's a silver lining here, which is that we will get our own culture back. We will get classical culture back because classical cultural, you know, the classical cosmology could not it couldn't breathe.
+Well, one last thing: there is there's a silver lining here, which is that we will get our own culture back. We will get classical culture back because classical cultural, you know, the classical cosmology could not it couldn't breathe.
 
 [02:23:15] Art Bell:  
 Well, if we do, Elizabeth, it's like the phoenix; it'll come from the ashes.

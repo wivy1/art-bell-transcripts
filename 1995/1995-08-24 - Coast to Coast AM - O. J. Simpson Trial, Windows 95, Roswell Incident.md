@@ -2008,7 +2008,7 @@ Hello.
 Hello.
 
 [02:17:04] Caller 28:  
-This is this is Sioux Falls, Dakota.
+This is Sioux Falls, Dakota.
 
 [02:17:06] Art Bell:  
 KSOO. Yes.

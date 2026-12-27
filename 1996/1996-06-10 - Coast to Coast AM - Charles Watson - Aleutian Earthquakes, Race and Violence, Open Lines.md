@@ -2186,7 +2186,7 @@ You know, it's you know, you see it at the grocery store. You see it when you're
 Ah, I have to absolutely agree with you. I guess it's learned. And I just, what I really want to know is what has changed. What? Why is it increasing? We really need to find out about that.
 
 [02:05:02] Caller 21:  
-Yeah, that's boy. That's that's a that's a really good question. I really loved your first hour guest. I'd like to be on one of those eight number eight earthquakes with him.
+Yeah, that's boy. That's that's a really good question. I really loved your first hour guest. I'd like to be on one of those eight number eight earthquakes with him.
 
 [02:05:16] Art Bell:  
 Number eight. Oh, you mean you'd go stand there too?

@@ -1396,7 +1396,7 @@ There was an offer from a gentleman in Japan.
 Oh, who is this?
 
 [01:53:34] Robert Raith:  
-This is this is Robert Raith.
+This is Robert Raith.
 
 [01:53:36] Art Bell:  
 Okay, Robert,
