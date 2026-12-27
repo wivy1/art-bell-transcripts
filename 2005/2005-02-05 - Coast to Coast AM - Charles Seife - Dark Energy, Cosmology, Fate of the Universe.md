@@ -1602,7 +1602,7 @@ It just can't be. That would be an end to their science is nothing but a series 
 That's right. And a couple of years ago, a colleague of mine, John Horgan, wrote a book called The End of Science, where he said, in essence, that science, in some ways, was butting up against the unknowable.
 
 [02:08:14] Art Bell:  
-The end of science.
+The End of Science.
 
 [02:08:15] Charles Seife:  
 Yeah, it was a very interesting book. I don't agree with all of what he said. In fact, I think that the revolution in cosmology is brand new science. That this dark energy is something that is way new. But he raises some very, very interesting points.

@@ -484,7 +484,7 @@ Sounds good. Before we do that, why don't I give people the eight hundred number
 Sure.
 
 [00:56:53] Richard Sauder:  
-The title of my book is Underground Bases and Tunnels: What Is the Government Trying to Hide? You may refer to it as underground bases and tunnels. The number is 1-800-497-6646. That's 1-800-497-6646. And it might be added, there are 50 pages of photographs and illustrations in the book. I have a lot of illustrations, diagrams, photos that you will find absolutely fascinating. I guarantee you. And I think in the next edition of the book, I will have even more.
+The title of my book is Underground Bases and Tunnels: What Is the Government Trying to Hide? You may refer to it as Underground Bases and Tunnels. The number is 1-800-497-6646. That's 1-800-497-6646. And it might be added, there are 50 pages of photographs and illustrations in the book. I have a lot of illustrations, diagrams, photos that you will find absolutely fascinating. I guarantee you. And I think in the next edition of the book, I will have even more.
 
 I also have plenty of footnotes and documentation in the back of the book for those who want to delve more deeply into this and follow the paper trail for themselves. There is one to be followed and to be delved into and the documentation I provide will start you on your way.
 

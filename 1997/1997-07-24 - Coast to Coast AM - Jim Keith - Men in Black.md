@@ -290,7 +290,7 @@ You know, if I may, Art, could I be real mercenary here and give a number where 
 Of course.
 
 [00:39:38] Jim Keith:  
-Okay. Okay. It's a casebook on the Men in Black, and it costs $14.95.
+Okay. Okay. It's a Casebook on the Men in Black, and it costs $14.95.
 
 [00:39:42] Art Bell:  
 Oh, is that all?

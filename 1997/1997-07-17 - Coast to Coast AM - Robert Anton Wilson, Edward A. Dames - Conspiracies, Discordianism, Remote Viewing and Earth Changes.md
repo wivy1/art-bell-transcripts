@@ -395,7 +395,7 @@ Yeah, there you are. I'm sure they will, though, and I'm sure that once they do,
 That's the subtitle. The title is Everything Is Under Control.
 
 [00:38:29] Art Bell:  
-Everything is under control.
+Everything Is Under Control.
 
 [00:38:31] Robert Anton Wilson:  
 But that won't be out till next year.
@@ -773,7 +773,7 @@ Sure.
 Go ahead, Robert.
 
 [00:58:06] Robert Anton Wilson:  
-I've been talking about several of my books. I mentioned the Inquisition, the Illuminatus, and the one I'm working on. Everything is under control. I mentioned Wilhelm Reich in Hell. I would also like to mention the three Cosmic Trigger books: The Final Secret of the Illuminati, Down to Earth, and My Life After Death. Those three are all about my investigations of secret societies and occult conspiracies, and the reports of my own death and art forgers and hoaxsters and the difficulty of telling when you're dealing with a hoax and when you're dealing with a miracle. And I'm very. Those are my thing. I think those are my three favorite books, the three Cosmic Trigger volumes.
+I've been talking about several of my books. I mentioned the Inquisition, the Illuminatus, and the one I'm working on. Everything Is Under Control. I mentioned Wilhelm Reich in Hell. I would also like to mention the three Cosmic Trigger books: The Final Secret of the Illuminati, Down to Earth, and My Life After Death. Those three are all about my investigations of secret societies and occult conspiracies, and the reports of my own death and art forgers and hoaxsters and the difficulty of telling when you're dealing with a hoax and when you're dealing with a miracle. And I'm very. Those are my thing. I think those are my three favorite books, the three Cosmic Trigger volumes.
 
 [00:58:53] Art Bell:  
 Are there any? You said delineating between a hoax and a miracle. Are there any anything any things that you can cite as probably genuinely miracles?

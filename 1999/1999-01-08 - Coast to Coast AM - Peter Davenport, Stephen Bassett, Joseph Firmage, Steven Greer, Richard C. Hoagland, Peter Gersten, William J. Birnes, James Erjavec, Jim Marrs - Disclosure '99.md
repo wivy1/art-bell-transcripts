@@ -1112,7 +1112,7 @@ That's it. Watch the skies. Watch, keep your eyes on the skies. All right, that'
 
 Top of the morning, everybody. We'll be joined in a moment by James Erjavec and we've got a number of questions about him and for him. He joins Bill Birnes and he joins of course Stephen Bassett as we continue with what we call Disclosure '99. Trying to catch you up on what's happened and what's coming in the current year in the UFO community. I'm Art Bell.
 
-All right, James Erjavec. Now, James is an environmental geologist, a specialist in mapping and computer graphics, a member of the SPSR group, the Society for Planetary SETI Research. He contributed papers to the Case for the Face on the structures being studied in the Cydonia region of Mars. He now joins William Birnes, Bill Birnes, and Stephen Bassett. Gentlemen, welcome back.
+All right, James Erjavec. Now, James is an environmental geologist, a specialist in mapping and computer graphics, a member of the SPSR group, the Society for Planetary SETI Research. He contributed papers to The Case for the Face on the structures being studied in the Cydonia region of Mars. He now joins William Birnes, Bill Birnes, and Stephen Bassett. Gentlemen, welcome back.
 
 [02:19:51] Stephen Bassett:  
 Good morning, Art.
@@ -1275,7 +1275,7 @@ In the next half hour, Jim Marrs will join us. This is Coast to Coast AM.
 
 In a moment, we're joined by Jim Marrs. Jim is the author of Alien Agenda, investigating the alien presence among us, which examined the entire field and the alleged cover-up by the U.S. government. Prior to that, he penned Crossfire, a bestseller on the Kennedy assassination. So Jim Marrs will join James Erjavec and of course Stephen Bassett in Washington D.C. All of that coming up in a moment.
 
-All right, back now to my guest Stephen Bassett in Washington, James Erjavec, who is involved with the Society for Planetary SETI Research and the Case for the Face, and now Jim Marrs, author of Alien Agenda. Gentlemen, welcome back to the program. Stephen, I think what would be fun this final hour is to just hear you guys' kibitz.
+All right, back now to my guest Stephen Bassett in Washington, James Erjavec, who is involved with the Society for Planetary SETI Research and The Case for the Face, and now Jim Marrs, author of Alien Agenda. Gentlemen, welcome back to the program. Stephen, I think what would be fun this final hour is to just hear you guys' kibitz.
 
 [02:38:55] Stephen Bassett:  
 Okay.
@@ -1471,7 +1471,7 @@ But you were because you begin paying on it right away, and you're paying on it 
 Well, that's how the whole nation runs. That's right, Jim. No question about that. James Erjavec, it has been certainly a pleasure having you on. And would you like to plug The Case for the Face or anything else as we leave this segment?
 
 [02:56:12] James Erjavec:  
-Okay, yeah, case for the face one more time. Available at Amazon.com. It's worth the read. I mean, and there are other papers on various other websites that you know have papers that can add to what we've already got in the Case for the Face. I mean, the research continues.
+Okay, yeah, Case for the Face one more time. Available at Amazon.com. It's worth the read. I mean, and there are other papers on various other websites that you know have papers that can add to what we've already got in The Case for the Face. I mean, the research continues.
 
 [02:56:28] Art Bell:  
 All right, James. Well, it's been a pleasure. Thank you so very much. And again, everybody, links are there for everybody, including James Erjavec. James, thank you.
