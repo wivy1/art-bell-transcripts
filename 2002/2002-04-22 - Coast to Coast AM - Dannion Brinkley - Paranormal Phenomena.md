@@ -558,25 +558,43 @@ Enormous pain, Art, enormous pain.
 Anything? Were you able to be conscious of anything at all other than you know the pain and what had just happened to you? In other words, was your consciousness rolling anywhere else? Like, hey, I'm dying.
 
 [00:33:37] Dannion Brinkley:  
-No, it was trying to analyze the situation. Whenever I thought it was an incoming one on one or 155 millimeter or mortar. You know, when you hear it incoming, you never think about being struck by lightning. Yeah,
+No, it was trying to analyze the situation. Whenever- I thought it was an incoming 101 or 155 millimeter or a mortar. You know, when you hear an incoming, you never think about being struck by lightning.
 
 [00:33:49] Art Bell:  
-That's right. Sure, you wouldn't think about it. No, right.
+Yeah.
+
+[00:33:49] Dannion Brinkley:  
+I-
+
+[00:33:50] Art Bell:  
+That's right. Sure, you wouldn't think about it.
+
+[00:33:51] Dannion Brinkley:  
+No, my-
+
+[00:33:52] Art Bell:  
+You're right.
 
 [00:33:52] Dannion Brinkley:  
-My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons-grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm missing that blue gray place, the place that now, after the third near-death experience, I know a ton of more things about it.
+My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons-grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't- I'm just in that blue-gray place, the place that now, after the third near-death experience, I know a ton of more things about it now.
 
 [00:34:33] Art Bell:  
-So then you weren't viewing your own body, you weren't viewing the. No,
+So then you weren't viewing your own body. You weren't-
+
+[00:34:36] Dannion Brinkley:  
+No.
+
+[00:34:36] Art Bell:  
+Viewing the-
 
 [00:34:37] Dannion Brinkley:  
-I don't know where it was, blue-gray, dark, and it had this tingling sensation like static electricity.
+I don't know where I- It was blue-gray, dark, and it had this tingling sensation like static electricity.
 
 [00:34:43] Art Bell:  
 Was it like you were floating?
 
 [00:34:45] Dannion Brinkley:  
-Oh yes, absolutely floating. I mean, totally a total different point. Then all of a sudden, I opened my eyes and Sandy straddled across me, and she must have she cleared my air passages because she just finished like a week and a half before that, or two weeks before that, of course, in resuscitation.
+Oh yes, absolutely floating. I mean, totally a total different point. Then all of a sudden, I opened my eyes and Sandy straddled across me, and she must have- she'd cleared my air passages because she just finished like a week and a half before that, or two weeks before that, a course in resuscitation.
 
 [00:35:05] Art Bell:  
 Lucky for you.
