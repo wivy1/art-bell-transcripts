@@ -451,10 +451,16 @@ That's right. And I've recently been involved for the past year helping somebody
 Yeah. Okay. What about this? What about the other side of remote viewing, the one we only sort of touched on at the beginning of the show, and that's when I said it may turn out to be the most powerful force in the universe. You know, I did these series of experiments. We've talked about it before. They shocked me. They surprised me. They even scared me a little bit. Let's talk for a second about remote influencing. Now, that would be the ability to cause somebody to either believe something or to do something from a remote location, is there anything to that presently? Is it being researched? Is it going to be possible or not?
 
 [01:11:27] Russell Targ:  
-It is being researched because the most interesting part of remote influencing is the ability to do distant healing, and there's now very strong evidence, largely from my initiated by my daughter Elisabeth Targ, who's a psychiatrist, who showed that people from all over the country could pray for her AIDS patients. Sixty AIDS patients, three of them were receiving prayers or good wishes or ministrations from healers or energy healers or spiritual healers from all over the country, and 30 of them received no such prayers. And it turned out the 30 men were all. Everyone's very sick, but the 30 men in the prayed-for group had much better outcomes, fewer opportunistic illnesses, fewer trips to the hospital, better self-report, and so forth. This was published in the Western Medical Journal, and similar work has now been done successfully funded by the National Institutes of Health.
+It is being researched because the most interesting part of remote influencing is the ability to do distant healing, and there's now very strong evidence, largely from my- initiated by my daughter Elisabeth Targ, who's a psychiatrist, who showed that people from all over the country could pray for her AIDS patients. She had 60 AIDS patients. Three of them were receiving prayers or good wishes or ministrations from healers or energy healers or spiritual healers from all over the country, and 30 of them received no such prayers. And it turned out the 30 men who were all- everyone's very sick, but the 30 men in the prayed-for group had much better outcomes, fewer opportunistic illnesses, fewer trips to the hospital, better self-report, and so forth. This was published in the Western Medical Journal, and similar work has now been done successfully funded by the National Institutes of Health.
 
 [01:12:33] Art Bell:  
-All right, but there is also similar work going on. Excuse me, is there not with regard to simple prayer? In other words, people praying as they would normally pray in church for people who have an illness in the hospital, that sort of thing, with very similar and positive results. Correct?
+All right, but-
+
+[01:12:33] Russell Targ:  
+So the-
+
+[01:12:34] Art Bell:  
+But there is also similar work going on. Excuse me, is there not with regard to simple prayer? In other words, people praying as they would normally pray in church for people who have an illness in the hospital, that sort of thing, with very similar and positive results. Correct?
 
 [01:12:49] Russell Targ:  
 Yes, they are. But it works better if you have experienced people praying for you. Then so-called congregational prayer is not so successful. If you have a whole church full of people ask to pray for a whole group of people that they don't know, that is much less efficacious than having individual experienced men and women praying for people whose picture they have, where they can focus their attention. That works very well, and there's a lot of data on that that's been published on the efficacy of distant healing.
