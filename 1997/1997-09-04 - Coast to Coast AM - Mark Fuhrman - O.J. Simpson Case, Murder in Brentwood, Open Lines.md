@@ -932,7 +932,7 @@ Yeah, but once that had been laid out the way it was, they had an obligation to 
 I think you're right. I think the obligation started with Marcia Clark trying to apologize for having to prosecute O.J. Simpson or opening statements. I think at that point her mindset, whether it was obvious or not, it surely is now.
 
 [01:50:36] Art Bell:  
-All right, east of the Rockies, you're on the air with Mark Fuhrman. Good morning. Hello. I guess you're not west of the Rockies. You're on the air with Mark Fuhrman. Good morning.
+All right, east of the Rockies, you're on the air with Mark Fuhrman. Good morning. Hello. I guess you're not. West of the Rockies, you're on the air with Mark Fuhrman. Good morning.
 
 [01:50:47] Caller 3 (Jack):  
 Yeah, good morning. My name is Jack, and I'm on the Oregon coast.

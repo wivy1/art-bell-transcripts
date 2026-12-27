@@ -740,7 +740,7 @@ There probably would. Thank you very much. Men in Black. It's funny, I'm hearing
 Hi, Art.
 
 [01:07:07] Art Bell:  
-Hello. Hello there. No, I guess not east of the Rockies. You're on the air. Good morning. Hello. Going once. Going twice. Gone. West of the Rockies. You're on the air.
+Hello. Hello there. No, I guess not. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. West of the Rockies. You're on the air.
 
 [01:07:22] Caller 12:  
 Hello.

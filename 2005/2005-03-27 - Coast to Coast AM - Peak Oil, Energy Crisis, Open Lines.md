@@ -1530,7 +1530,7 @@ Well, what is the way to get out of it?
 Well, I would imagine that the research in the Stanford pods show us that we're going to have to basically create a miracle. And so, when you were interviewing Doctor Eaton, you had a couple callers call in that said that orcas had the ability to heal, like with autistic children.
 
 [01:45:32] Art Bell:  
-Yeah, you know, I should say I remember now all of that the orcas and all the rest of it. I think it's all wonderful and warm and fuzzy feeling, but I don't think that it really addresses the question we're dealing with here, and I don't think the orcas are going to save the world for us, nor make the decisions about petroleum and wars and all the rest of that for us. So, as interesting as Doctor Eaton was to listen to with respect to that subject, I think that it's completely separate from this international line. You're on the air. Hello.
+Yeah, you know, I should say I remember now all of that the orcas and all the rest of it. I think it's all wonderful and warm and fuzzy feeling, but I don't think that it really addresses the question we're dealing with here, and I don't think the orcas are going to save the world for us, nor make the decisions about petroleum and wars and all the rest of that for us. So, as interesting as Doctor Eaton was to listen to with respect to that subject, I think that it's completely separate from this. International line, you're on the air. Hello.
 
 [01:46:09] Caller 20:  
 Yes. Hi. I'm calling from Montreal.

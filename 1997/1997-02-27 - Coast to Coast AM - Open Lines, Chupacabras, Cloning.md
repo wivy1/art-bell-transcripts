@@ -1740,7 +1740,7 @@ Oh,
 I know. Because that's all that these people seem to understand is violence. Because I hear some of them calling at night and saying what all they would do to some people in a justice system who has proven it's not fair and it's so faulty. It's a shame that half of the people in there are probably in there on the false pretender.
 
 [01:50:39] Art Bell:  
-Well, there's a new line of thinking. Nuclear weapons not for a foreign use, but for domestic use. Nuclear weapons for domestic policy enforcement. That that really is new. I'm going to have think about that wild card line. You're on the air. Hello.
+Well, there's a new line of thinking. Nuclear weapons not for a foreign use, but for domestic use. Nuclear weapons for domestic policy enforcement. That that really is new. I'm going to have think about that. Wild card line, you're on the air. Hello.
 
 [01:51:02] Caller 36:  
 Hey, Art.
@@ -3865,7 +3865,7 @@ Yeah, and I remember that. And also in 1978, I remember the John Birch Society. 
 My wife was Taylor Caldwell, and of course she called them up and raised the dickens.
 
 [03:10:04] Art Bell:  
-Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server west of the Rockies. You're on the air. Hello.
+Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server. West of the Rockies, you're on the air. Hello.
 
 [03:11:12] Caller 81:  
 Yes. Hey, how you doing tonight?

@@ -2900,7 +2900,7 @@ Thank you, ma'am. There is a lot of apathy, isn't there? Let somebody else do it
 Well, I'm trying to tell people that you're not, and there are ways of doing it.
 
 [02:42:42] Art Bell:  
-All right. That opens one line in Las Vegas in the metropolitan area: 383-8255 wildcard line three. You're on the air with James Templar in Las Vegas. Good morning.
+All right. That opens one line in Las Vegas in the metropolitan area: 383-8255. Wildcard line three. You're on the air with James Templar in Las Vegas. Good morning.
 
 [02:42:54] Caller 55:  
 Yes, I'm calling from Seattle.

@@ -707,7 +707,7 @@ All right,
 All right, Arthur.
 
 [00:59:52] Art Bell:  
-Thank you. No, I'm not an expert on comets, so I'm sure somebody in the audience is. No, I don't know how fast it is going, but it's definitely trucking right along west of the Rockies. You're on the air. Hi,
+Thank you. No, I'm not an expert on comets, so I'm sure somebody in the audience is. No, I don't know how fast it is going, but it's definitely trucking right along. West of the Rockies, you're on the air. Hi,
 
 [01:00:04] Caller 3:  
 Turning down the radio. Okay, good morning, Art.

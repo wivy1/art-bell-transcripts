@@ -1796,7 +1796,7 @@ Ed, let me read this to you and ask you this question. It's one that's going to 
 Absolutely, of course, because my mind is a far weaker mind than an angel of that degree. So, of course, it's a possibility. Am I personally afraid that it happened? No, I'm not. But is it possible? Yes, of course.
 
 [03:35:13] Art Bell:  
-Interesting, you would acknowledge that west of the Rockies. You're on the air with Major Ed Dames. Hi.
+Interesting, you would acknowledge that. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [03:35:17] Caller 4:  
 Hi. I don't know if I understand technical remote viewing very well, but it seems to me that it's not as specific as I was expecting it to be. From listening to your show for at least two years, it seems like he was saying a lot of things that I've heard on your show before, and anybody with half of an insight, it seems like that they know these things are coming. But it seems like if he can go to these different places or view these places, why isn't it more specific?

@@ -1584,7 +1584,7 @@ How is it we helped?
 I was just so lonely up there, you know. I was up there, and I heard helicopters and stuff coming after me, and you know I hiked down there as fast as I could, but without listening to you, I probably couldn't have made it.
 
 [01:45:43] Art Bell:  
-Well, we're glad we helped you make it through the experience, and that you came back to tell us about it. I don't recommend that to anybody. There is a security force up there, and they don't like people. They don't like people coming around west of the Rockies. You're on the air.
+Well, we're glad we helped you make it through the experience, and that you came back to tell us about it. I don't recommend that to anybody. There is a security force up there, and they don't like people. They don't like people coming around. West of the Rockies, you're on the air.
 
 [01:46:00] Caller 29:  
 Oh, Art. Hello. This election's so important because of the judges and stuff that that Clinton would put in there. And then other thing that PD thirteen. No one can really get a copy of it. We don't know what's in it. There might be things that gives the president so much power that it would make the Constitution and the Bill of Rights void.

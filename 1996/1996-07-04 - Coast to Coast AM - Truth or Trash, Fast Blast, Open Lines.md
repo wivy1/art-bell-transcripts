@@ -2046,7 +2046,7 @@ Trash. All right. That's one and one. Wild card line, you're on the air. Mickey 
 It is trash.
 
 [01:32:58] Art Bell:  
-Trash. All right. That's two trash. It's another one I sort of hope is east of the Rockies. You're on the air. Mickey Rooney story: Truth or Trash?
+Trash. All right. That's two trash. It's another one I sort of hope is. East of the Rockies, you're on the air. Mickey Rooney story: Truth or Trash?
 
 [01:33:07] Caller 60:  
 I'm going to say trash because I don't think Mickey Rooney could reach the toilet.
@@ -3625,7 +3625,7 @@ Stuffed it in the book. Yeah, I know, but the question was, a lot of people then
 A lot of people could.
 
 [02:29:50] Art Bell:  
-A lot of people could. All right, hold on, we've got one more here if you get trashed again that'll be it for you east of the Rockies you're on the air truth or trash
+A lot of people could. All right, hold on, we've got one more here. If you get trashed again, that'll be it for you. East of the Rockies, you're on the air. Truth or trash?
 
 [02:29:58] Caller 96:  
 I think he's read like too many Louis L'Amour books. I think he's a good fiction writer, but I basically think it's—trash.

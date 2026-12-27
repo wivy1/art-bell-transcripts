@@ -175,7 +175,7 @@ All right.
 Thanks, Art.
 
 [00:17:08] Art Bell:  
-Later. Wildcard line. You would have been on the air east of the Rockies. You're on the air. Hello.
+Later. Wildcard line. You would have been on the air. East of the Rockies, you're on the air. Hello.
 
 [00:17:16] Caller 4:  
 Hello.

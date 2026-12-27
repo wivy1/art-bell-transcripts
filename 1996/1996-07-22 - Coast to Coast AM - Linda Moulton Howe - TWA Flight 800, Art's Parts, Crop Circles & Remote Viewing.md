@@ -1012,7 +1012,7 @@ Hey, yes.
 This is sure, from Sacramento.
 
 [01:08:45] Art Bell:  
-Well, I guess he he hung himself up. That happens. People get nervous, you know, and they get on the air and they press the wrong button. I can only imagine the fist pounding that must go on after that wild card line, you're on the air. Hi.
+Well, I guess he he hung himself up. That happens. People get nervous, you know, and they get on the air and they press the wrong button. I can only imagine the fist pounding that must go on after that. Wild card line, you're on the air. Hi.
 
 [01:09:02] Caller 14:  
 Hi.

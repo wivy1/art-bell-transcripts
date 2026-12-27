@@ -3645,7 +3645,7 @@ And additionally, that all talk show hosts be locked into a soundproof room once
 
 Failing all of that, I would threaten to detonate the nuclear device under my neighbor's mutt, as he spread eagle'd himself, to leave lumps behind that would knock a bear off a gut wagon. There you are, from Lotus Land North, Bob. 
 
-West of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. First-time caller line. You would have been on the air, but you're a dial tone wild card line. You're on the air. Hi. Hello there.
+West of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. First-time caller line. You would have been on the air, but you're a dial tone. Wild card line, you're on the air. Hi. Hello there.
 
 [02:21:34] Caller 48 (Dave):  
 Hello.

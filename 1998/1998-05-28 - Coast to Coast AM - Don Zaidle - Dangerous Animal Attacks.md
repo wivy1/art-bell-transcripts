@@ -1607,7 +1607,7 @@ Sure,
 And then you've also got some human victims, and it all kind of melts together to create the chupacabra legend.
 
 [01:57:57] Art Bell:  
-All right, wild card, no west of the Rockies. You're on the air with Don Zaidle. Hi.
+All right, wild card, no, west of the Rockies, you're on the air with Don Zaidle. Hi.
 
 [01:58:02] Caller 8:  
 Good morning, Art. Good morning, Don.

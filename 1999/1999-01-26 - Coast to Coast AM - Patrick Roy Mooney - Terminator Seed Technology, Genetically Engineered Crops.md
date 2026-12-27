@@ -1701,7 +1701,7 @@ Postal code
 Does the same kind of thing, but it's obviously different. It's R3L, run three laps, 1J4. I'll jog four.
 
 [02:07:45] Art Bell:  
-All right. Time for one more. I think West. No wild card line. You're on the air. Hello.
+All right. Time for one more. I think West. No, wild card line, you're on the air. Hello.
 
 [02:07:50] Caller 17 (Becky):  
 This - is this me?

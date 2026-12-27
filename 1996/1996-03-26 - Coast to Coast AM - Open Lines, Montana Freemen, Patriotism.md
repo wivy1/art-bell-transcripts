@@ -1825,7 +1825,7 @@ God, how sad.
 Oh boy, some people have no sense of humor whatsoever. None whatsoever.
 
 [02:03:21] Art Bell:  
-Here again, I am Wildcard Line. You're on the air. Good morning.
+Here again, I am. Wildcard Line, you're on the air. Good morning.
 
 [02:03:26] Caller 23:  
 Good morning, Art. How are you?

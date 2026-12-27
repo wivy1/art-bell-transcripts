@@ -2076,7 +2076,7 @@ Really that connected with me. That's kind of what it was like.
 And it happens a lot. It makes a lot of sense. And you can, and that's great that she see when she's zoning out like that. You can do that through meditation or anything. You can achieve an altered state in almost any kind of condition. It just depends on how well you're able to clear your mind.
 
 [01:58:39] Art Bell:  
-All right, west of the Rockies, you're on the air with Dr. Taylor. Hello, hello, hello. Oh, I didn't push the button. Sorry. Now I have west of the Rockies. You're on the air now.
+All right, west of the Rockies, you're on the air with Dr. Taylor. Hello, hello, hello. Oh, I didn't push the button. Sorry. Now I have. West of the Rockies, you're on the air now.
 
 [01:58:50] Caller 12:  
 Hello?

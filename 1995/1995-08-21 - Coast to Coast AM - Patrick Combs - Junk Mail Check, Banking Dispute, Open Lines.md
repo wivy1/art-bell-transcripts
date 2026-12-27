@@ -1285,7 +1285,7 @@ Might be. Might be the subject for a hell of a book.
 It might be.
 
 [01:35:15] Art Bell:  
-I mean, the battle east of the Rockies. You're on the air with Patrick Combs.
+I mean, the battle. East of the Rockies, you're on the air with Patrick Combs.
 
 [01:35:19] Caller 11 (Troy):  
 Hi, this is Troy. I'm calling from Fort Myers, Florida.
@@ -1607,7 +1607,7 @@ As a human being.
 As a human being,
 
 [01:55:42] Art Bell:  
-Not just an ATM. Yeah. Yeah. All right. You're on the air, Coast to Coast AM with Patrick Combs. Where are you, please? No, you're not west of the Rockies. You're on the air with Patrick Combs. Hello.
+Not just an ATM. Yeah. Yeah. All right. You're on the air, Coast to Coast AM with Patrick Combs. Where are you, please? No, you're not. West of the Rockies, you're on the air with Patrick Combs. Hello.
 
 [01:55:56] Caller 15:  
 Hello.

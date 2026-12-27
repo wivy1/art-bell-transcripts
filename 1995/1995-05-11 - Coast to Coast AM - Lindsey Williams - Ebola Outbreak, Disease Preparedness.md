@@ -1285,7 +1285,7 @@ It's the same as flying on an airliner, and 80% of the air is recirculated. A pe
 [02:14:01] Art Bell:  
 All right, we'll be right back.
 
-All right, east of the Rockies, you're on the air with Lindsey Williams. Hello. Hello there. No, you're not west of the Rockies. You're on the air with Lindsey Williams. Hello.
+All right, east of the Rockies, you're on the air with Lindsey Williams. Hello. Hello there. No, you're not. West of the Rockies, you're on the air with Lindsey Williams. Hello.
 
 [02:14:21] Caller 6 (Michael):  
 Hello, Michael from KOGO Land.

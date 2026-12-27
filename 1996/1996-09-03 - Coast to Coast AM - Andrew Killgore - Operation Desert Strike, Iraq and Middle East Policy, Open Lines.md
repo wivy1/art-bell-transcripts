@@ -560,7 +560,7 @@ So a person of incredible ruthlessness.
 A kind of madman, really. Although with a certain obviously ability to surround himself with this kind of security, where he has dominated a nation of 20 million people now for how many years has he been there? Well, he's been more or less a dominant force for 25 years.
 
 [00:55:50] Art Bell:  
-Well, sure, lots of U.S. presidents have gone gone, and Saddam's remained in place west of the Rockies. You're on the air with Ambassador Andrew Killgore. Hi, where are you?
+Well, sure, lots of U.S. presidents have gone gone, and Saddam's remained in place. West of the Rockies, you're on the air with Ambassador Andrew Killgore. Hi, where are you?
 
 [00:55:58] Caller 3 (Dave):  
 I'm Dave from Lake Elsinore, California.

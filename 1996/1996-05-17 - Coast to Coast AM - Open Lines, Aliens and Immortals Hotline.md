@@ -1201,7 +1201,7 @@ All right.
 I think it's a good idea, though.
 
 [01:05:32] Art Bell:  
-All right, I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list west of the Rockies? You're on the air. Hello.
+All right, I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list? West of the Rockies, you're on the air. Hello.
 
 [01:06:16] Caller 17:  
 Hello there.

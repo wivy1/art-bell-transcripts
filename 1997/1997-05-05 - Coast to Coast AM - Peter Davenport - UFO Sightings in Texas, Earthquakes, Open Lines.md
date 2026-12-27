@@ -421,7 +421,7 @@ Well, that is in the hands of the police now, and until it comes out of the hand
 Right. Okay.
 
 [00:35:28] Art Bell:  
-All right. So the moment we get anything on that, you'll get it west of the Rockies. You're on the air. Hi. Hello there. Going once, going twice, gone. First-time caller line. You're on the air. Good morning.
+All right. So the moment we get anything on that, you'll get it. West of the Rockies, you're on the air. Hi. Hello there. Going once, going twice, gone. First-time caller line. You're on the air. Good morning.
 
 [00:35:41] Caller 7 (Daniel):  
 Hello, Art. This is Daniel from Ventura, California.
@@ -4347,7 +4347,7 @@ All right.
 Thanks for your time.
 
 [03:20:55] Art Bell:  
-Thank you, and take care. And that is the story on dark skies east of the Rockies. You're on the air. Hi.
+Thank you, and take care. And that is the story on dark skies. East of the Rockies, you're on the air. Hi.
 
 [03:21:02] Caller 69 (Devin):  
 Morning, Art. This is Devin in Nebraska. Yes, sir. Ah, just got the rebroadcast of Mr. Hoagland and Dr. Van Flandern last night.

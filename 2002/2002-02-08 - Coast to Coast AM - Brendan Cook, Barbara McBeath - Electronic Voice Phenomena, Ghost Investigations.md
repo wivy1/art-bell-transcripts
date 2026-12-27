@@ -1795,7 +1795,7 @@ Oh wow! How frequently can you correlate? Go back and correlate something record
 To be honest, I really do not know. My guess would be maybe 30% of the time there's an actual correlation that we can, you know, physically see comparing the EVP to the EMF detector.
 
 [02:14:33] Art Bell:  
-Fascinating. All right, wildcard line. You're on the air with GIS. Hello. Hello. Oh no, I didn't push the button. Now I have wildcard line. Now you're on the air. Sorry about that.
+Fascinating. All right, wildcard line. You're on the air with GIS. Hello. Hello. Oh no, I didn't push the button. Now I have. Wildcard line, now you're on the air. Sorry about that.
 
 [02:14:45] Caller 8:  
 I'm on the air.

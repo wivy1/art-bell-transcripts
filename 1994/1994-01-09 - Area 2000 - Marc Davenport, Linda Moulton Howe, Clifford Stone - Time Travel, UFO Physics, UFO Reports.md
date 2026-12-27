@@ -996,7 +996,7 @@ Marc, I would like to open my phone lines, if you wouldn't mind. We don't have a
 Oh yes, I'd be glad to.
 
 [01:34:25] Art Bell:  
-All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, toll free outside the state 1-800-338-8255, wildcard lines area codes 702-385-7214 and first-time callers 702-385-7213 wildcard line three. Good evening, you're on the air with Marc Davenport.
+All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, toll free outside the state 1-800-338-8255, wildcard lines area codes 702-385-7214 and first-time callers 702-385-7213. Wildcard line three. Good evening, you're on the air with Marc Davenport.
 
 [01:34:50] Caller 1 (Fritz):  
 Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet, but it seems to me you've done your homework. You mentioned David Froning, time travel, and contactee. Now let's go to the best source of that. What do you think of the Billy Meier contact case? I'm sure you have your mind expanded on this case. What is your opinion?

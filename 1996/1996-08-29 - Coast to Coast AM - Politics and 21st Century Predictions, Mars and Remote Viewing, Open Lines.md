@@ -1314,7 +1314,7 @@ But even here, fast food, big, big supermarkets, and all the rest of it is on th
 Right, it's coming. You bet.
 
 [01:29:28] Art Bell:  
-Ha ha. All right, thank you very much. It all began with an innocent stoplight. I mean, we didn't even have a stoplight in Pahrump. Now we're about the fastest building city in the country, or close. Nevada is the fastest growing nation, state in the nation, and Pahrump has the highest growth rate in Nevada. So, if we are not the fastest growing, we are close to it. We there's just construction going on everywhere wild card line, you're on the air. Hi.
+Ha ha. All right, thank you very much. It all began with an innocent stoplight. I mean, we didn't even have a stoplight in Pahrump. Now we're about the fastest building city in the country, or close. Nevada is the fastest growing nation, state in the nation, and Pahrump has the highest growth rate in Nevada. So, if we are not the fastest growing, we are close to it. We there's just construction going on everywhere. Wild card line, you're on the air. Hi.
 
 [01:30:08] Caller 28 (Sandy):  
 Hi. Oh, wrong way on the radio. Hi, Art. This is Sandy from Phoenix. Yes. Yeah, I was listening to President's speech about this bridge he's going to build to the village.

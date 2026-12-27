@@ -422,7 +422,7 @@ In other words, I'm asking whether your company can be proactive in preventing s
 We would prosecute a mission like that the same way that we did in the military. We would look for a an Achilles heel in a defense system, an opening similar to a radar hole or something like that. For instance, I've already talked about the idea that perhaps this so-called zone, this defensive zone, this air defense interrogation zone, has boundaries, and we could perhaps land a lander on the outskirts of those boundaries and go overland into the area and observe it from the ground. Perhaps these objects, I'm speculating now, only react to inbound vehicles coming in from space. There is already some evidence that leads us to believe that might be true, although we're not certain. That's the kind of thing we would investigate before putting a report out to an agency that was responsible for building something to those technical characteristics parameters.
 
 [00:40:19] Art Bell:  
-All right, let's go to the phones. We promised the audience we would. I know they've got a million questions west of the Rockies. You're on the air with Major Ed Dames.
+All right, let's go to the phones. We promised the audience we would. I know they've got a million questions. West of the Rockies, you're on the air with Major Ed Dames.
 
 [00:40:27] Caller 1 (Scott):  
 Hi. Hi. This is Scott from Graham, Washington.

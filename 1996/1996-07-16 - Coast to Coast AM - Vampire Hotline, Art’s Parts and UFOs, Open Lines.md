@@ -1735,7 +1735,7 @@ I wouldn't be out there.
 I hear you. All right. Appreciate.
 
 [01:47:09] Art Bell:  
-Thank you. So there you go, folks. There is something going on in Nashville. Well, ladies, are you walking out late at night, Nashville now, or are you taking a little extra protection with you west of the Rockies? You're on the air.
+Thank you. So there you go, folks. There is something going on in Nashville. Well, ladies, are you walking out late at night, Nashville now, or are you taking a little extra protection with you? West of the Rockies, you're on the air.
 
 [01:47:28] Caller 20:  
 Hi.

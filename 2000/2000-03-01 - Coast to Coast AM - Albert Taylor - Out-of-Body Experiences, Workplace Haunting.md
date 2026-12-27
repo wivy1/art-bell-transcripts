@@ -536,7 +536,7 @@ Now, if everything that happened to him had happened to you, and you were in the
 Oh, I'd have quit before. I mean, the first first chance I had. I mean...
 
 [00:39:06] Art Bell:  
-So that would mean that tonight he's got special danger because he's considering, you know, telling the boss that's it. I don't want to wake up crushed or whatever. Wake up crushed. Reminds me of a James Bond movie, you know, where somebody's tied down and the drill motor is slowly coming down toward the eyeball, right? I don't know exactly if it was James Bond, but James Bondish wild card line. You're on the air. Hi.
+So that would mean that tonight he's got special danger because he's considering, you know, telling the boss that's it. I don't want to wake up crushed or whatever. Wake up crushed. Reminds me of a James Bond movie, you know, where somebody's tied down and the drill motor is slowly coming down toward the eyeball, right? I don't know exactly if it was James Bond, but James Bondish. Wild card line, you're on the air. Hi.
 
 [00:39:38] Caller 4 (Fritz):  
 Hello, dear Art. This is Fritz.

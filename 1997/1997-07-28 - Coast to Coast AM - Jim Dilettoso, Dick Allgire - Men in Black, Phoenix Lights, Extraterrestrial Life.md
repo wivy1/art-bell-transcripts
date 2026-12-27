@@ -2649,7 +2649,7 @@ Do you really?
 Yeah. So it must be part of the country, I guess. Different sections of the country.
 
 [02:45:10] Art Bell:  
-Maybe that's right. I don't know. Anyway, thank you for the suggestion. He's exactly right. The Sign and the Seal by Graham Hancock would be one avenue, one expert to talk to. And we generally get to talk to Graham when he gets in country west of the Rockies. You're on the air. Hi.
+Maybe that's right. I don't know. Anyway, thank you for the suggestion. He's exactly right. The Sign and the Seal by Graham Hancock would be one avenue, one expert to talk to. And we generally get to talk to Graham when he gets in country. West of the Rockies, you're on the air. Hi.
 
 [02:45:27] Caller 34 (Rand):  
 Hi. It's Rand. Moved from Henderson to Boulder City now. So.

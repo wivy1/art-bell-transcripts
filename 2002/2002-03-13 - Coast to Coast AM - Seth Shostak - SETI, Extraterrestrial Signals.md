@@ -127,7 +127,7 @@ Yeah, and you know how stupid I was. I did it several times, figuring I just did
 Yeah,
 
 [00:29:09] Art Bell:  
-Really stupid. I appreciate the call, sir. Thank you. We used to go. My grandmother's name was E. She was so named because E. Well, I named her actually. As you would go down in Connecticut to my grandma's house, you would go down this incredible hill, and you know I was a little baby at the time. And when we'd go down the hill, I go E, and so she got her name E. Well, we would visit my grandmother at times when there would be hurricanes coming, and my next thought at flight concerned taking an umbrella and running down the street in front of about a 40 or 45 mile an hour wind. Now that also worked sort of. It would pick you up off the ground and deposit you on your rear end, but for a second you had the feeling of flight east of the Rockies, you're on the air. Hello.
+Really stupid. I appreciate the call, sir. Thank you. We used to go. My grandmother's name was E. She was so named because E. Well, I named her actually. As you would go down in Connecticut to my grandma's house, you would go down this incredible hill, and you know I was a little baby at the time. And when we'd go down the hill, I go E, and so she got her name E. Well, we would visit my grandmother at times when there would be hurricanes coming, and my next thought at flight concerned taking an umbrella and running down the street in front of about a 40 or 45 mile an hour wind. Now that also worked sort of. It would pick you up off the ground and deposit you on your rear end, but for a second you had the feeling of flight. East of the Rockies, you're on the air. Hello.
 
 [00:30:03] Caller 3:  
 Hey, Art, how are you doing?

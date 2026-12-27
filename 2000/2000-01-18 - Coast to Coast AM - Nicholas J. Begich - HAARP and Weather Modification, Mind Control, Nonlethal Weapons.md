@@ -1167,7 +1167,7 @@ All right, again, folks. The book is Earth Rising: The Revolution Toward a Thous
 Any time, 24 hours. It's a it's up and running. All right. You can also go to our website, which is linked to yours tonight.
 
 [02:19:25] Art Bell:  
-Right, of course. We always do that. But the phone number for the book is the important one 1-888-690-1277 West of the Rockies. You're on the air with Doctor Nick Begich. Hello.
+Right, of course. We always do that. But the phone number for the book is the important one 1-888-690-1277. West of the Rockies, you're on the air with Doctor Nick Begich. Hello.
 
 [02:19:38] Caller 9 (Patrick):  
 Hey, Art, how's it going? All right. Hey, this is Patrick from the Word Eyes to See, the band Word Eyes to See. The

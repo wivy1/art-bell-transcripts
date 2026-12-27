@@ -2091,7 +2091,7 @@ Indeed,
 You know what I have heard though is that we can use cloning to prolong the human lifespan because we could be cloning organ replacements for ourselves that our tissues wouldn't reject.
 
 [02:49:52] Art Bell:  
-Well, that's the thought, but it's just another case though of you know how sometimes the best laid plans of mice, men, and sheep cloners. I'm just I somehow I'm not really surprised. I'm going to have to find out more about it. I just just now got the story west of the Rockies. You're on the air with Dr. Mishlove. Hello.
+Well, that's the thought, but it's just another case though of you know how sometimes the best laid plans of mice, men, and sheep cloners. I'm just I somehow I'm not really surprised. I'm going to have to find out more about it. I just just now got the story. West of the Rockies, you're on the air with Dr. Mishlove. Hello.
 
 [02:50:16] Caller 8:  
 Thank thank you. You got me.

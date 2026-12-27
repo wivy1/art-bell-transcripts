@@ -488,7 +488,7 @@ Well, you know, so far I've been unable to get a union representative to call or
 It sort of does because I don't think that they'll stand up for it on you know in the public except for in their negotiations.
 
 [00:45:01] Art Bell:  
-All right. Well, look, I appreciate the call, sir. Thank you, and I issue the call once again. I'm trying to air all sides, and so if you are a union rep for the Teamsters and have something to say about this, fax me. And everybody else, lay off the faxes for a while, will you please? I want to get a union rep on the air. My fax number is area code 702-727-8499 wildcard line. You're on the air.
+All right. Well, look, I appreciate the call, sir. Thank you, and I issue the call once again. I'm trying to air all sides, and so if you are a union rep for the Teamsters and have something to say about this, fax me. And everybody else, lay off the faxes for a while, will you please? I want to get a union rep on the air. My fax number is area code 702-727-8499. Wildcard line, you're on the air.
 
 [00:45:32] Caller 3:  
 Yeah, I'm the previous wildcard.
