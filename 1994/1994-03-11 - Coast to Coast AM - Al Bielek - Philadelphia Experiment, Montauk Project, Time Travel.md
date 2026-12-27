@@ -1210,7 +1210,7 @@ So the ship was built with those specifications. It came down the ways in Septem
 Wow.
 
 [01:30:01] Al Bielek:  
-The entire equipment was run on its own separate power system from ship's power. They ran in a special diesel electric generator about eight megawatts output, which was a lot of output.
+The entire equipment was run on its own separate power system from ship's power. They ran in a special diesel electric generator about 8 megawatts output, which was a lot of output.
 
 [01:30:11] Art Bell:  
 That's a big generator.
@@ -1259,7 +1259,7 @@ Now we've got about three minutes before the break at the bottom of the hour. Go
 Okay. With the continuing work on this, as we learned when we mentioned particularly about Tesla's name to von Neumann, he became very irate. But von Neumann himself became convinced in a short period of time that there was a potential for problems on the human element. He decided to up the power. First of all, it was a pulsed approach, 10% duty cycle,
 
 [01:33:30] Al Bielek:  
-And he decided to up the power. The transmitters, which RF transmitters, which had been half a megawatt output, he upped the boosters to two megawatts each.
+And he decided to up the power. The transmitters, which RF transmitters, which had been half a megawatt output, he upped the boosters to 2 megawatts each.
 
 [01:33:39] Art Bell:  
 Holy mackerel! He quadrupled it.

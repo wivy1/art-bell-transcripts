@@ -1535,7 +1535,7 @@ Per square centimeter.
 Yeah.
 
 [00:55:25] Charles Shults III:  
-And that same sort of metal shield in the door of your microwave blocks out that five watt per square centimeter intensity,
+And that same sort of metal shield in the door of your microwave blocks out that 5 watt per square centimeter intensity,
 
 [00:55:31] Art Bell:  
 Right?
