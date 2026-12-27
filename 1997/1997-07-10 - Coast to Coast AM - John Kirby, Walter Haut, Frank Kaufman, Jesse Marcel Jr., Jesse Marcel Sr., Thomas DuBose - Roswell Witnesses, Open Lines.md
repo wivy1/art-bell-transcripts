@@ -2339,10 +2339,10 @@ Yes, sir.
 Sir, I just like to confirm a report that a man called you up either last night or night before, saying that Richard C. Hoagland was on another TV show.
 
 [02:43:19] Art Bell:  
-Well, another radio program, I believe. Yes, it was
+Well, another radio program, I believe.
 
 [02:43:21] Caller 19 (RTJ):  
-The Gil Gross show, and he did confirm that the lander was on Mars, and he-
+Yes, it was the Gil Gross show, and he did confirm that the lander was on Mars, and he-
 
 [02:43:27] Art Bell:  
 Well, the only problem with that is that I talked to Richard after that show.
@@ -2360,10 +2360,16 @@ I can't believe he said that to you.
 Well, he did.
 
 [02:43:40] Caller 19 (RTJ):  
-Well, on the news, he said he was po'd and that he was mad because it was on Mars. No, he said it was on Mars.
+Well, on the news, he said he was po'd and that he was mad because it was on Mars, but-
+
+[02:43:47] Art Bell:  
+No, he said-
+
+[02:43:48] Caller 19 (RTJ):  
+It was on Mars.
 
 [02:43:48] Art Bell:  
-He said if I asked him about that, as you might imagine, when I talked to him, and he said if it's there, then he's po'd
+He said if- I asked him about that, as you might imagine, when I talked to him, and he said if it's there, then he's po'd
 
 [02:43:58] Caller 19 (RTJ):  
 He might have said that to you. That's not what he said on the radio program.

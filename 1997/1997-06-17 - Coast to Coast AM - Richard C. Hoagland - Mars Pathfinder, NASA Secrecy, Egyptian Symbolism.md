@@ -1637,7 +1637,13 @@ One was the Senate Foreign Relations Committee, which is where I first encounter
 Okay.
 
 [02:04:54] Richard C. Hoagland:  
-The other area it was used in was by one of the major intelligence agencies of the United States government, and I got this from a key agent in one of those agencies. Now, this is a background that I've had in terms of perspective on this that most of the people who listen to you, and most of the people who've been commenting in our conference over at Enterprise, have not until this evening had, and it was for that reason that I requested when I talked with David Oates, we talked a few days ago. I asked him to prepare a summary statement of his research, which of course is independent of the Senate and independent of the intelligence community. That's correct. And put it on our website, and I have now linked on our website to his website and to the complete transcript of the conversation, the interview that you conducted with Villard and with Savage. In those backward reversals, which are Jungian archetypal subconscious communications. And we can get into how they might work in a couple of minutes. But let me hit the punchline here first. There are some extremely revealing statements which are very, very prescient of the analysis of Pathfinder that I have just laid out.
+The other area it was used in was by one of the major intelligence agencies of the United States government, and I got this from a key agent in one of those agencies. Now, this is a background that I've had in terms of perspective on this that most of the people who listen to you, and most of the people who've been commenting in our conference over at Enterprise, have not until this evening had, and it was for that reason that I requested when I talked with David Oates, we talked a few days ago. I asked him to prepare a summary statement of his research, which of course is independent of the Senate and independent of the intelligence community.
+
+[02:05:38] Art Bell:  
+That's correct.
+
+[02:05:39] Richard C. Hoagland:  
+And put it on our website, and I have now linked on our website to his website and to the complete transcript of the conversation, the interview that you conducted with Villard and with Savage. In those backward reversals, which are Jungian archetypal subconscious communications. And we can get into how they might work in a couple of minutes. But let me hit the punchline here first. There are some extremely revealing statements which are very, very prescient of the analysis of Pathfinder that I have just laid out.
 
 [02:06:15] Art Bell:  
 Which ones specifically hit you?
@@ -1649,13 +1655,25 @@ Let me read you one of them. All right.
 Yes.
 
 [02:06:20] Richard C. Hoagland:  
-You had asked, and I'm going to scan down. I have it here in the computer. I'm on Oates' site right now. You had asked a question relating to taking pictures with Surveyor of Cydonia.
+You had asked, and I'm going to scan down. I have it here in the computer. I'm on Oates' site right now. You had asked a question relating to taking pictures with Surveyor-
+
+[02:06:31] Art Bell:  
+Yes.
+
+[02:06:32] Richard C. Hoagland:  
+Of Cydonia.
 
 [02:06:33] Art Bell:  
 Yes.
 
 [02:06:33] Richard C. Hoagland:  
-And Villard said, "We'll tell everybody in advance. The problem is meaning the orbit. The problem is we don't know now when we're going to be able to do that because it's impossible to predict how the orbit is going to be established, and the reversal said inaugural, new wine. One point of view, send them off with that. Well, new wine is another metaphor for Phoenix, rebirth from the ashes of the old. What would be a more stunning rebirth from the old than to finally lay out Cydonia in the new, completely transform the current equation? Now that's one comment from that rather long and lengthy interview, which had all kinds of interesting tidbits. But the overall gestalt to me was that the agenda that those two spokespersons were enunciating on your show that night, was a distinct variance with the inner knowledge and workings of the real program that they are privy to. Now we have to ask the question: How much do they really know?
+And Villard said, "We'll tell everybody in advance. The problem is-" meaning the orbit. "The problem is we don't know now when we're going to be able to do that because it's impossible to predict how the orbit is going to be established." And the reversal said, "Inaugural. New wine. One point of view, send them off with that."
+
+[02:06:55] Art Bell:  
+Mm-hmm.
+
+[02:06:57] Richard C. Hoagland:  
+Well, new wine is another metaphor for Phoenix, rebirth from the ashes of the old. What would be a more stunning rebirth from the old than to finally lay out Cydonia in the new, completely transform the current equation? Now that's one comment from that rather long and lengthy interview, which had all kinds of interesting tidbits. But the overall gestalt to me was that the agenda that those two spokespersons were enunciating on your show that night, was a distinct variance with the inner knowledge and workings of the real program that they are privy to. Now we have to ask the question: How much do they really know?
 
 [02:07:42] Art Bell:  
 Are you surprised, or were you surprised that, listening to the reversals, they were obviously aware of the larger agenda? I mean, after all, we're talking about a couple of PR guys here.
@@ -1667,7 +1685,13 @@ Yeah, I was not surprised. Let me tell you what I think we ought to caution ever
 Right.
 
 [02:08:13] Richard C. Hoagland:  
-Savage is a PR guy for headquarters, and Villard was for the Space Telescope Institute. Right. Their job is to get out front, like the president's press secretary, and say something. The less they know, the better. Because if you're going to tell the lie, you gotta kind of half believe the lie.
+Savage is a PR guy for headquarters, and Villard was for the Space Telescope Institute.
+
+[02:08:18] Art Bell:  
+Right.
+
+[02:08:19] Richard C. Hoagland:  
+Their job is to get out front, like the president's press secretary, and say something. The less they know, the better. Because if you're going to tell the lie, you gotta kind of half believe the lie.
 
 [02:08:33] Art Bell:  
 Correct.

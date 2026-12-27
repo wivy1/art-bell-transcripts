@@ -1627,7 +1627,13 @@ All right, it's a pretty interesting question, actually. What about it? Can arti
 You know, ultimately, you're the master of your own destiny, and to put an empowerment into an object, there's no real empowerment that's put into an object. It more or less is the use of the object. It's how it was used. It reflects the entity and the living soul that conducted whatever action they took with that. To turn around and say that we're looking at a picture and it's doing things. Well, well, maybe the concern or the focus should be on what memories it's waking up in you. And a lot of times we tend to think that when we're getting these emotional understandings coming up within us, we're dealing with unknown factors about ourselves. And I think that we can let our fantasy run away a little bit. Not that we have to learn to look at these things with a little little clarity. There's the spiritual world is really very cognizant. It's very it's very understandable. It's not vague.
 
 [03:22:17] Art Bell:  
-All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Let me kill the radio. Kill that radio and tell us where you're calling from.
+All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
+
+[03:22:21] Caller 6 (Mike):  
+Let me kill the radio.
+
+[03:22:22] Art Bell:  
+Kill that radio and tell us where you're calling from.
 
 [03:22:25] Caller 6 (Mike):  
 This is Mike from Portage, Indiana.
@@ -1636,7 +1642,19 @@ This is Mike from Portage, Indiana.
 All right.
 
 [03:22:29] Caller 6 (Mike):  
-First off, I'd like to say that I did some personal experimentation with lucid dreaming and astro projection, and found that both of them shared the same major technique, which is basically it all comes down to vibrations, which I thought was interesting considering what you guys were talking about. You bet. And second, I missed the beginning of your guys of this show tonight, so I didn't know if you mentioned the pyramids that were recently talked about in China.
+First off, I'd like to say that I did some personal experimentation with lucid dreaming and astro projection, and found that both of them shared the same major technique, which is basically it all comes down to vibrations, which I thought was interesting considering what you guys were talking about.
+
+[03:22:51] Art Bell:  
+You bet.
+
+[03:22:53] Caller 6 (Mike):  
+And second, I missed the beginning of your guys- of this show tonight.
+
+[03:22:57] Art Bell:  
+Mm-hmm.
+
+[03:22:58] Caller 6 (Mike):  
+So I didn't know if you mentioned the pyramids that were recently talked about in China.
 
 [03:23:06] Art Bell:  
 Pyramids here are all over the world. Robert, hold on, and caller, hold on. Pyramids we're finding now are all over our world. Now you tell me. You explain to me how it is that in such ancient times, different continents and areas could communicate to the degree that they would build identical structures. When you can explain that, then maybe you can explain a lot.

@@ -1274,34 +1274,70 @@ Well, my history probably goes way back to that famous day of July the 4th, 1947
 Well, I agree with that today.
 
 [02:05:29] Dr. Roger Leir:  
-So he left an impression on me that lasted for many, many years. And then I've always been interested in astronomy, and I have a pilot's license. I do fly. I have a cousin who went into psychology and then became a professor at the University of Connecticut. And lo and behold, he went into a very unusual field, which is a near-death experience. Right. His name is Dr. Kenneth Ring.
+So he left an impression on me that lasted for many, many years. And then I've always been interested in astronomy, and I have a pilot's license. I do fly. I have a cousin who went into psychology and then became a professor at the University of Connecticut. And lo and behold, he went into a very unusual field, which is a near-death experience.
+
+[02:05:57] Art Bell:  
+Right.
+
+[02:05:57] Dr. Roger Leir:  
+His name is Dr. Kenneth Ring.
 
 [02:05:59] Art Bell:  
 Oh yes. I know the name.
 
-[02:06:01] Whitley Strieber:  
-Yeah, Dr. My first guest, Doctor Ring, has been at our cabin in upstate New York, and his one of his books, The Omega Project, was the first one that that I believe that studied the close encounter witnesses in comparison to other people like near-death experiencers. He's also a remarkable scientist in this field.
+[02:06:01] Dr. Roger Leir:  
+Yes.
+
+[02:06:02] Whitley Strieber:  
+Doc-
+
+[02:06:02] Dr. Roger Leir:  
+My first cousin.
+
+[02:06:04] Whitley Strieber:  
+Doctor Ring has been at our cabin in upstate New York, and his one of his books, The Omega Project, was the first one that that I believe that studied the close encounter witnesses in comparison to other people like near-death experiencers. He's also a remarkable scientist in this field.
 
 [02:06:26] Art Bell:  
 There are a lot of people, of course, who believe the NDEs or near-death experiences, and a lot of ufology is mixed together. And I think I may be one of those people. I haven't made up my mind about that yet. But, Doctor, somebody at some point, I mean, here you are in a regular practice, even though you had earlier experience, must have approached you about an implant.
 
 [02:06:50] Dr. Roger Leir:  
-Well, it turned out that I was covering a UFO conference in the capacity of an investigative reporter for a MUFON periodical called the Vortex. Uh huh. And at that conference, I met a very world famous 27-year researcher in the abduction phenomenon by the name of Derrel Sims.
+Well, it turned out that I was covering a UFO conference in the capacity of an investigative reporter for a MUFON periodical called the Vortex.
+
+[02:07:01] Art Bell:  
+Uh huh.
+
+[02:07:02] Dr. Roger Leir:  
+And at that conference, I met a very world famous 27-year researcher in the abduction phenomenon by the name of Derrel Sims.
 
 [02:07:13] Art Bell:  
 Oh yes.
 
-[02:07:14] Dr. Roger Leir:  
-You're welcome. I guess you all know who Daryl is. He's probably been on your program before.
+[02:07:15] Whitley Strieber:  
+Yeah, remarkable man.
+
+[02:07:15] Dr. Roger Leir:  
+And I guess you all know who Derrel is. He's probably been on your program before.
 
 [02:07:20] Art Bell:  
 Yes.
 
 [02:07:21] Dr. Roger Leir:  
-So Derrel showed me some X-rays, which happened to be his feet, and that was kind of interesting because that happened my specialty, and in these X-rays were two demonstrable what appeared to be metallic foreign bodies. He asked me my opinion, and I looked at them and said, "Well, when did the patient have her foot surgery?" Because to me, they were not very remarkable. They appeared possibly as common, ordinary surgical fixation devices that we use in the foot. So his reply was, "Well, the patient has never had a surgery," and I had my doubts whether that was true. And he said to me, "If you'd like to review the patient's medical records, here I have them." With that, he reached into this giant suitcase that he carries around with him and hands me a large package of medical material. He should take this to your room and look at it. So I did, and fairly well convinced me that there was at least nothing there to show that this patient ever had a surgery. So I next day I gave him back the records and I just sort of a casual remark. I said, Well, why don't you have them taken out, see what they are, and that will just simply clear up the mystery. Sure. So he looked at me and he said, Well, the patient would be more than willing to do that, but she doesn't have any medical insurance and she can't afford the surgery. So I thought for a minute and I said, Well, I'll tell you what, would she be willing to come to California. He had explained that she was in Texas, and he said, "Yes, I think she would." And I said, "Well, if she would come to California, I'll be happy to do the surgery without charge." And he looked at me and he says, "Do you really mean that?" And I said, "Well, yes, I do." So he invited me to attend one of his lectures, and I did. And at that point, he had asked for a volunteer to pick up the tab for airfare. By the time the lecture was finished, there was a volunteer. The airfare was going to be taken care of, and we talked on the phone over the next few weeks. And he asked me if I could do another case, which was well.
+So Derrel showed me some X-rays, which happened to be of feet, and that was kind of interesting because that happened to be my specialty, and in these X-rays were two demonstrable what appeared to be metallic foreign bodies. He asked me my opinion, and I looked at them and said, "Well, when did the patient have her foot surgery?" Because to me, they were not very remarkable. They appeared possibly as common, ordinary surgical fixation devices that we use in the foot. So his reply was, "Well, the patient has never had a surgery," and I had my doubts whether that was true. And he said to me, "If you'd like to review the patient's medical records, here I have them." With that, he reached into this giant suitcase that he carries around with him and hands me a large package of medical material, and he said, "Take this to your room and look at it." So I did, and fairly well convinced me that there was at least nothing there to show that this patient ever had a surgery. So I next day I gave him back the records and I just sort of a casual remark. I said, Well, why don't you have them taken out, see what they are, and that will just simply clear up the mystery.
+
+[02:08:44] Art Bell:  
+Sure.
+
+[02:08:45] Dr. Roger Leir:  
+So he looked at me and he said, Well, the patient would be more than willing to do that, but she doesn't have any medical insurance and she can't afford the surgery. So I thought for a minute and I said, Well, I'll tell you what, would she be willing to come to California. He had explained that she was in Texas, and he said, "Yes, I think she would." And I said, "Well, if she would come to California, I'll be happy to do the surgery without charge." And he looked at me and he says, "Do you really mean that?" And I said, "Well, yes, I do." So he invited me to attend one of his lectures, and I did. And at that point, he had asked for a volunteer to pick up the tab for airfare. By the time the lecture was finished, there was a volunteer. The airfare was going to be taken care of, and we talked on the phone over the next few weeks. And he asked me if I could do another case, which was-
 
 [02:09:44] Art Bell:  
-Let me stop you, Doctor and answer. Was there a history involved with this Texas patient that would indicate possibly an abduction or something that had occurred that related to what might have been in this patient's foot that made it interesting beyond the fact that the patient might have stepped on something or something at some point?
+Well, let me stop you, Doctor, and ask-
+
+[02:09:45] Dr. Roger Leir:  
+Sure.
+
+[02:09:46] Art Bell:  
+Was there a history involved with this Texas patient that would indicate possibly an abduction or something that had occurred that related to what might have been in this patient's foot that made it interesting beyond the fact that the patient might have stepped on something or something at some point?
 
 [02:10:03] Dr. Roger Leir:  
 Yes, very definitely. Derrel had investigated over 250 cases, and this was one of the more interesting ones with a possible implant in the body.
@@ -1553,7 +1589,19 @@ That's a very good question, Art. And I'm glad you brought that up because it's 
 Of course.
 
 [02:47:08] Dr. Roger Leir:  
-So your main concern is to get this thing sent into a laboratory, and you're interested is basically two things: Is it going to cause any damage to the patient? And is it benign or is it malignant? And is it out? Right. And then if it comes back, the worst way it comes back, we don't care what happens to it; it's gone, throw it away. So you can just imagine across the land, across the world, how many things have been thrown away of interest. And I may be guilty.
+So your main concern is to get this thing sent into a laboratory, and you're interested is basically two things: Is it going to cause any damage to the patient?
+
+[02:47:18] Art Bell:  
+Right.
+
+[02:47:18] Dr. Roger Leir:  
+And is it benign or is it malignant? And is it out?
+
+[02:47:25] Art Bell:  
+Right.
+
+[02:47:25] Dr. Roger Leir:  
+And then if it comes back, the way it comes back, we don't care what happens to it; it's gone, throw it away. So you can just imagine across the land, across the world, how many things have been thrown away of interest. And I may be guilty.
 
 [02:47:43] Art Bell:  
 In other words, it's anomalous; it's something anomalous. But from the physician's point of view or the surgeon's, it's benign, and so it was some anomalous material. They don't care; it's benign, thank God. It's not cancer, and you're done.
