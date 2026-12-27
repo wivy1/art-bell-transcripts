@@ -1439,7 +1439,25 @@ That's right. That's why the speed of light in glass is the speed of light divid
 Wait a minute, I thought you just said I missed this. It slows it. In other words, I can understand the concept. The glass or water would slow the speed of light. But what do you mean, faster?
 
 [02:28:14] Michio Kaku:  
-Yeah, you cannot go faster than light in a vacuum. And when light goes between atoms of glass, it slows down. There's a time delay with that molecule, and then it then goes after a nuclear war is your the radiation is traveling faster than the speed of light.
+Yeah, you cannot go faster than light in a vacuum. And when light goes between atoms of glass, it slows down. There's a time delay with that molecule.
+
+[02:28:28] Art Bell:  
+Right.
+
+[02:28:28] Michio Kaku:  
+And then it then goes at the speed of light to the next molecule of glass. So the speed of light in glass is slower than the speed of light in a vacuum. It's possible to go faster than the speed of light in glass. It's possible to go faster than the speed of light in water. That creates a shock wave.
+
+[02:28:49] Art Bell:  
+Right.
+
+[02:28:50] Michio Kaku:  
+Uh, airplanes that go faster than the speed of sound create a sonic boom.
+
+[02:28:54] Art Bell:  
+Right.
+
+[02:28:54] Michio Kaku:  
+You can create a light boom, not a sonic boom, but an optical boom in water. That's called Cherenkov radiation. People talk about glowing in the dark. The reason why you glow in the dark after a nuclear war is because your- the radiation is traveling faster than the speed of light.
 
 [02:29:20] Art Bell:  
 Ah, so again, we're talking about slower would produce a red shift, faster would produce a blue shift, yes?
