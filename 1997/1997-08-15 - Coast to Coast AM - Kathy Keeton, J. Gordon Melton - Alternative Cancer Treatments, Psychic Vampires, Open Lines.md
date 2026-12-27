@@ -3445,7 +3445,7 @@ What about the first guy?
 Yeah, I believe him.
 
 [02:39:59] Art Bell:  
-Really? The one who said that you know, cyclically every twenty-seven, twenty-eight days, he's got to feed.
+Really? The one who said that you know, cyclically every 27, 28 days, he's got to feed.
 
 [02:40:05] Caller 29:  
 Well, plus when he said he was down south in the swamps.

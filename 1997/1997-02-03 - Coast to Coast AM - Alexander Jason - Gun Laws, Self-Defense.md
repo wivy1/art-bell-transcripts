@@ -2040,10 +2040,10 @@ Yeah.
 So you have both hands in close proximity to the gun. You have gunshot residue perhaps on both hands. You have, you just can't tell. So sometimes that happens. I'm sure it does. But could I plan one? Oh gosh, I have to wear a decontamination suit. I mean, you wouldn't believe that. Well, you saw some of the stuff from the OJ trials. Sure. The depth of forensic science now, when they really go to town and collect everything properly and analyze it properly, you have a hard time getting away with something.
 
 [02:33:53] Art Bell:  
-Awful lot of difference. Awful lot of difference between now and a hundred years ago,
+Awful lot of difference. Awful lot of difference between now and 100 years ago,
 
 [02:33:57] Alexander Jason:  
-Or even fifteen years ago, ten years ago. Think of DNA. I mean, good grief! Look at this.
+Or even 15 years ago, 10 years ago. Think of DNA. I mean, good grief! Look at this.
 
 [02:34:03] Art Bell:  
 Amazing. It is amazing. You're right. West of the Rockies, you're on the air with Alex Jason in San Francisco. Hello.

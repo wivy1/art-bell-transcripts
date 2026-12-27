@@ -2108,7 +2108,7 @@ Do you happen to recall, Father Martin?
 Yes.
 
 [02:46:09] Art Bell:  
-Do you remember what he said about seven to ten days or so, something in the skies? Watch for it.
+Do you remember what he said about 7 to 10 days or so, something in the skies? Watch for it.
 
 [02:46:14] Caller 26:  
 Correct. And I don't know if that's it because, quite simply, it could have been that part of that flare that we're supposed to go through from the sun.

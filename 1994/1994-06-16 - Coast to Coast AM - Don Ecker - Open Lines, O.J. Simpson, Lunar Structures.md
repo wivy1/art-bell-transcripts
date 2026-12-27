@@ -387,7 +387,7 @@ Ah, thank you.
 Okay. Good night.
 
 [00:36:24] Art Bell:  
-Good night. Ten minutes- nine minutes and 25 seconds. 48, I'll never see it again.
+Good night. 10 minutes- 9 minutes and 25 seconds. 48, I'll never see it again.
 
 Last year, it was really weird. Last year, last year I thought I was going to be 49, and I spent the better part of the day being depressed that I was about to be 49. And while I was driving into Las Vegas, those were the days when I was driving into Las Vegas to do the show there, I did a little math. I said to myself, "Oh, God, I'm not going to be 49. I'm just going to be 48." That cheered me right up.
 

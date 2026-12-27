@@ -1153,7 +1153,7 @@ These are people who appear to those who have had UFO experiences, perhaps the d
 All right. We've heard much about the men in black, Mr. Friedman. What do you know about them?
 
 [01:40:17] Stanton Friedman:  
-Well, I had a men in black experience. I think that the notion has been way overstated by a man named John Keel who made a big deal about men in black experiences. But in all my years of listening to people tell me about their sightings, and I've been interested for thirty, what thirty-five years, and lecturing for twenty-six, so I hear a lot of stories. I think I've had two legitimate Men in Black stories, and I don't know who these guys are.
+Well, I had a men in black experience. I think that the notion has been way overstated by a man named John Keel who made a big deal about men in black experiences. But in all my years of listening to people tell me about their sightings, and I've been interested for 30, what 35 years, and lecturing for 26, so I hear a lot of stories. I think I've had two legitimate Men in Black stories, and I don't know who these guys are.
 
 My story, which some people would play up into something big, I was at a conference in Oklahoma City. People heard me the first day of Saturday. They called where I was staying, asked if they could take me out to lunch the next day. I said fine. They show up in a big black Cadillac, and they were all wearing black suits. And we had a very pleasant lunch, and it turns out they always rent black Cadillacs, they always wear black suits, and they took me back, and nothing happened of any strangeness at all.
 

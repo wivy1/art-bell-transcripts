@@ -436,7 +436,7 @@ Yes, for well, again, I don't want to specify too specifically because it will t
 Okay. Okay. Good. Then you flew. So next question is, how long had that alien, do you know, been on the base before they filmed that segment of which you have a portion?
 
 [00:48:22] Victor:  
-Approximately ten. No, I'm sorry. Twenty months. It was brought in late 1989, and the tape was from January of 1991.
+Approximately 10. No, I'm sorry. 20 months. It was brought in late 1989, and the tape was from January of 1991.
 
 [00:48:43] Art Bell:  
 Okay. Do you know how we got our hands on this alien? Was it as a result of a crash, or a landing, or do you have any history at all?

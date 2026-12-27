@@ -2282,7 +2282,7 @@ Yes, both in Stockholm and in Oslo, over a week ago, they had an unseasonal cold
 Right.
 
 [01:55:57] Caller 30 (Tom):  
-But now it's just been absolutely desirable for the last two weeks, and I think, or last week or ten days, and I think you're going to enjoy it. Well, I called just to wish you a good trip and a bon voyage. When do you leave?
+But now it's just been absolutely desirable for the last two weeks, and I think, or last week or 10 days, and I think you're going to enjoy it. Well, I called just to wish you a good trip and a bon voyage. When do you leave?
 
 [01:56:08] Art Bell:  
 I leave on. Let me see here. I believe August second. I think that's right. August second.

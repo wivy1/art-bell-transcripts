@@ -154,7 +154,7 @@ That's a wonderful movie.
 Wonderful movie. Is it anything like that? Do you suppose?
 
 [00:18:47] David Scott:  
-Well, "Defending Your Life." Albert Brooks was great in that movie. That movie- Albert Brooks is killed, and he is brought to Judgment City, and he is forced to sit there in what he felt was a judgment session, reviewing areas of his life. And in that movie, he was seeing something like nine or ten hours of his life, or days of his life, where they determined the amount of fear that he just demonstrated throughout his life.
+Well, "Defending Your Life." Albert Brooks was great in that movie. That movie- Albert Brooks is killed, and he is brought to Judgment City, and he is forced to sit there in what he felt was a judgment session, reviewing areas of his life. And in that movie, he was seeing something like 9 or 10 hours of his life, or days of his life, where they determined the amount of fear that he just demonstrated throughout his life.
 
 [00:19:25] Art Bell:  
 That's right.

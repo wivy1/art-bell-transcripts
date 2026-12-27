@@ -815,7 +815,7 @@ Well, yes, and of course, let me read two articles that I just pulled out here, 
 Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the plague eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said 24 to 48 hours. He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
 
 [01:13:49] Art Bell:  
-Now, could that, whatever it is, mutate to the degree that an antibiotic would not be affected- effective in twenty-four hours or a hundred?
+Now, could that, whatever it is, mutate to the degree that an antibiotic would not be affected- effective in 24 hours or 100?
 
 [01:14:01] Lindsey Williams:  
 Oh, positively! In fact, in Fortune magazine, and it's quite interesting that a magazine like this would carry a medical article. But it was September 1993, I believe it was. It called a- “Killer Microbes.” Bacteria have developed a scary resistance to antibiotics, spawning deadly infections doctors sometimes can't treat. We could go on and on and on with periodicals that have said these things are mutating.

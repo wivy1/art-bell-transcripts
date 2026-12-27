@@ -1979,7 +1979,7 @@ All right.
 I'm in the position that Ron is. Look, we have a model here. We have a scientific model. We've done incredible amounts of work at Cydonia.
 
 [02:27:36] Art Bell:  
-Okay, Richard, as you would say, I wasn't quite finished. Okay. And we go back to even an earlier conversation with the gentleman we had on, and there was missed a ten minute missed period of time, missed communication that these two gentlemen, both former NASA people, contend is absolutely impossible to have missed. Let me
+Okay, Richard, as you would say, I wasn't quite finished. Okay. And we go back to even an earlier conversation with the gentleman we had on, and there was missed a 10 minute missed period of time, missed communication that these two gentlemen, both former NASA people, contend is absolutely impossible to have missed. Let me
 
 [02:27:57] Richard C. Hoagland:  
 Let me stop you there.

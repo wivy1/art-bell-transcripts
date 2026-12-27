@@ -1079,10 +1079,10 @@ Hello, Art. How are you doing this evening? Hi, Budd.
 Hi there.
 
 [01:52:25] Caller 4:  
-You know, I've read Intruders and what is that like a twelve-year-old book?
+You know, I've read Intruders and what is that like a 12-year-old book?
 
 [01:52:30] Budd Hopkins:  
-Ah, ten.
+Ah, 10.
 
 [01:52:32] Caller 4:  
 Well, it's a great book. It's a great book, and I appreciate your writing. And I agree on you with a lot of points about abduction. However, I don't necessarily believe in it to this day, even though I think your books are extremely interesting. But I did want to ask you. You know, first of all, I don't quite follow you on the genetics part. I don't think they're interested in our genetics. This is just a personal view. If they are there, indeed, I think they're long since passed on that genetics technology and probably no interest in that whatsoever. But I would like to ask you. I'm scared of UFOs personally. I've seen twelve of them that were some were extremely close and very unheartening, or disheartening, and at the same time, I'm more scared of what comes after it-the helicopters, the military contingencies. And what's your opinion on? Do you think we really have anything nailed as far as the UFO, the ET syndrome, or do you think we're just not in cahoots at all to this day? And

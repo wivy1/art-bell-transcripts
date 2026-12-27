@@ -3629,7 +3629,7 @@ Yep.
 Including the analysis of the film and all that. Is there anything new? Are you going to do something on that soon, or
 
 [02:49:14] Art Bell:  
-The minute there's anything new on it, I will do it. They have analyzed not just leader, but some of the, a few frames of actual film, and there is no question about the fact that that film was used. Then there is no question about the fact that that film, if it had not been used, would not have been viable later on, unless it had been kept in some specially frozen state for gazillions of years, you know, fifty years, whatever. And I am not defending the Alien autopsy film as genuine because I don't know what to be. I'm just saying that nobody has blown a sufficiently large hole in it yet for me to say it is a fraud. West of the Rockies, you're on the air. Hi.
+The minute there's anything new on it, I will do it. They have analyzed not just leader, but some of the, a few frames of actual film, and there is no question about the fact that that film was used. Then there is no question about the fact that that film, if it had not been used, would not have been viable later on, unless it had been kept in some specially frozen state for gazillions of years, you know, 50 years, whatever. And I am not defending the Alien autopsy film as genuine because I don't know what to be. I'm just saying that nobody has blown a sufficiently large hole in it yet for me to say it is a fraud. West of the Rockies, you're on the air. Hi.
 
 [02:50:08] Caller 26 (Ed):  
 Hello, Art. This is Ed in Phoenix.
