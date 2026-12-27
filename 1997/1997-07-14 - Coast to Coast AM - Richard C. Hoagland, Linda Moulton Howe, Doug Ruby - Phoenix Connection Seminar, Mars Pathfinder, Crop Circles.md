@@ -125,7 +125,7 @@ Frances Barwood is here and has a very strong following here in Phoenix, and wha
 Yes. Yes.
 
 [00:20:45] Richard C. Hoagland:  
-The angle of flight to the meridian, to the north-south line, was according to Bill also 19 and a half degrees. So whatever was flying the lights apparently is aware of the NASA slash Masonic slash Tetrahedral slash Hyperdimensional slash Cydonia pattern.
+The angle of flight to the meridian, to the north-south line, was according to Bill also 19.5 degrees. So whatever was flying the lights apparently is aware of the NASA slash Masonic slash Tetrahedral slash Hyperdimensional slash Cydonia pattern.
 
 [00:21:08] Art Bell:  
 All right. Slash hello, Frances.

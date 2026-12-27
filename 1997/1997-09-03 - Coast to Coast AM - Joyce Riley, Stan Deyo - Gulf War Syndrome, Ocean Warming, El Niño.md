@@ -1442,7 +1442,7 @@ I had heard of the work, and I do agree. I think that what we're going through i
 Right.
 
 [02:22:09] Stan Deyo:  
-Will it slide clear off, destroy the equilibrium in our 23 and a half degree tilt, and straighten us up?
+Will it slide clear off, destroy the equilibrium in our 23.5 degree tilt, and straighten us up?
 
 [02:22:15] Caller 9 (John):  
 Yeah, that was one of the possibilities down the line. But more, what he saw was the warming of the planet just created these hot cold situations where the cold would come in sooner. Yeah, you know, eventually the our summers would shorten, and as the moisture was generated, it created cloud cover, which eventually created an albedo effect, which actually reflects, ended up reflecting more heat away from our planet than the CO2 was building up, and then we'd swing into a glacial period. And he just felt like we were at the end of that period right now, that 15,000 years of good weather, and he saw it as a long-term thing, basically based to demineralization of our land mass, where the minerals have depleted off our planet so much that they've washed away literally from the last glacial period when the rocks were crushed that the CO2 just ended up building up, and he pointed to all of the problems of mankind to this demineralized condition, all our problems with people, overpopulation, sickness, disease, problems growing things, and it was a really unified theory, an ecological unified theory. And I was just wondering if you'd read his books or if you really knew in depth of what this man was about.

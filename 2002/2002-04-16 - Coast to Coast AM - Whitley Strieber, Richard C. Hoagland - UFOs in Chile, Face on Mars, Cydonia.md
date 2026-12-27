@@ -1958,7 +1958,7 @@ And it is if you draw a line between the apex of the pyramid and the midpoint be
 It's nineteen point
 
 [02:15:16] Richard C. Hoagland:  
-Nineteen and a half degrees to that line is this tetrahedral ruin. Now what people need to know who have not heard me in a while is that if you put a tetrahedron in a sphere, the points will touch three of them anyway at nineteen and a half degrees above or below the equator of a spinning sphere. So what we have here is a mathematical redundancy. That Sagan, if he was still with us, would have if he really got into the nitty-gritty. Before he had died, he was beginning to get intrigued with Cydonia. In his last book, he said we should take new pictures. If he'd stuck around for the end game, he would have been part of this discussion on, I believe, our side because he was an honest broker when it came to remarkable data.
+19.5 degrees to that line is this tetrahedral ruin. Now what people need to know who have not heard me in a while is that if you put a tetrahedron in a sphere, the points will touch three of them anyway at 19.5 degrees above or below the equator of a spinning sphere. So what we have here is a mathematical redundancy. That Sagan, if he was still with us, would have if he really got into the nitty-gritty. Before he had died, he was beginning to get intrigued with Cydonia. In his last book, he said we should take new pictures. If he'd stuck around for the end game, he would have been part of this discussion on, I believe, our side because he was an honest broker when it came to remarkable data.
 
 [02:16:01] Art Bell:  
 Now we're not at the end game yet.
@@ -2132,7 +2132,7 @@ And what we're seeing now is that this 3D thing, this pyramid, this massive pyra
 Sure.
 
 [02:22:17] Richard C. Hoagland:  
-The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last 20 years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
+The new platform. If you look at the angles there, one of the new angles with the buttress is 19.5 degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last 20 years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
 
 [02:23:09] Art Bell:  
 All right, Richard.

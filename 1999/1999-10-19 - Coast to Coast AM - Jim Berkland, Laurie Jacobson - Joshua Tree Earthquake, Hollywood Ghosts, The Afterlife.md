@@ -408,7 +408,7 @@ Yeah, that was the one down in South America on the March the 31st of 1906. So, 
 All right. What about the Bay Area, the Bay Area, and north towards Seattle in this, toward between now and the end of the year?
 
 [00:29:27] Jim Berkland:  
-Well, I think we're due for a pretty good jolt here. I think that five magnitude quake at Bolinas on the San Andreas was a foreshock, just as in 1988 on June 27th we had a five and a half on the dead portion of the San Andreas on the peninsula. Immediately, the USGS jumped in and issued a three-day warning for a bigger quake, and they put all emergency personnel on alert, and all this and nothing happened. And then two years later on August 8th, a similar quake in the similar place east of San, west of San Jose, and again a three-day warning for a bigger quake, and everybody's put on alert, and nothing happened for two months. When the, and then the World Series quake happened. But they have actually made at least a dozen predictions that I know about, and they haven't hit one.
+Well, I think we're due for a pretty good jolt here. I think that five magnitude quake at Bolinas on the San Andreas was a foreshock, just as in 1988 on June 27th we had a 5.5 on the dead portion of the San Andreas on the peninsula. Immediately, the USGS jumped in and issued a three-day warning for a bigger quake, and they put all emergency personnel on alert, and all this and nothing happened. And then two years later on August 8th, a similar quake in the similar place east of San, west of San Jose, and again a three-day warning for a bigger quake, and everybody's put on alert, and nothing happened for two months. When the, and then the World Series quake happened. But they have actually made at least a dozen predictions that I know about, and they haven't hit one.
 
 [00:30:17] Art Bell:  
 Of course, a good friend of mine is Bob Crane in Fortuna, California, and he monitors what goes on very carefully. And when a long period of time goes by, and there are not a lot of minor little shakers around him, he gets real worried.
@@ -2892,7 +2892,7 @@ I felt one in Anchorage that was about, and I can estimate it fairly good becaus
 Sure.
 
 [03:28:52] Caller 21:  
-So, like, it got to the point where I could estimate them, and it was about five and a half. And but it went on for 45 seconds, and it was very shallow. So it, you know, it really felt like an earthquake, and it just went on and on and on. And you know, a lot of these real deadly ones go on for 45 seconds. So I.
+So, like, it got to the point where I could estimate them, and it was about 5.5. And but it went on for 45 seconds, and it was very shallow. So it, you know, it really felt like an earthquake, and it just went on and on and on. And you know, a lot of these real deadly ones go on for 45 seconds. So I.
 
 [03:29:08] Art Bell:  
 Well, we. I remember always waiting. Of course, I was in radio in Anchorage at KENI, which is my affiliate up there now, and we always were immediately on the phone to the Palmer Observatory. Remember that? They'd always tell us what the magnitude was.

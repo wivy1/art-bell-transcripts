@@ -220,7 +220,7 @@ If I could give an illustration.
 Well, you may go ahead.
 
 [00:18:36] John Dvorak:  
-From about 1840, you know, when the first records are kept. So, from about 1840 to 1906, there were about 15 magnitude five and a half or larger earthquakes in California. That's 15 over a period of about 70 years. The next 70 years, there was only one, and in the last 35 years, I think there's been five, and so it was really quiet throughout most of the 20th century. And we are getting an increase of magnitude five and a half and larger earthquakes, but we still aren't up to the sevens and eights.
+From about 1840, you know, when the first records are kept. So, from about 1840 to 1906, there were about 15 magnitude 5.5 or larger earthquakes in California. That's 15 over a period of about 70 years. The next 70 years, there was only one, and in the last 35 years, I think there's been five, and so it was really quiet throughout most of the 20th century. And we are getting an increase of magnitude 5.5 and larger earthquakes, but we still aren't up to the sevens and eights.
 
 [00:19:27] Art Bell:  
 And even worse, I guess. Is it possible? Oh, again, the movie. Is it? What is the largest earthquake possible?

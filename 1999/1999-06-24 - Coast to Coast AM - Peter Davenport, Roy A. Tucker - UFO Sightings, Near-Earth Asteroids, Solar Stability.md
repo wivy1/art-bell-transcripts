@@ -1860,7 +1860,7 @@ In the solar system.
 Yes.
 
 [02:11:12] Roy A. Tucker:  
-And one of the surprising suggestions was that because of a resonance between the motion of Saturn and the motion of the Earth's poles, the precession and such, he projected that it was possible that in about 2 billion years, the tilt of the Earth's axis to its orbit, which is now about 23 and a half degrees and explains our seasons, would suddenly increase to about 60 degrees. We would have extraordinary seasons, simply because of the exchange of energy between various motions of Saturn in its orbit and the Earth's motion.
+And one of the surprising suggestions was that because of a resonance between the motion of Saturn and the motion of the Earth's poles, the precession and such, he projected that it was possible that in about 2 billion years, the tilt of the Earth's axis to its orbit, which is now about 23.5 degrees and explains our seasons, would suddenly increase to about 60 degrees. We would have extraordinary seasons, simply because of the exchange of energy between various motions of Saturn in its orbit and the Earth's motion.
 
 [02:11:56] Art Bell:  
 All right, so that is though explainable with conventional orbital mechanics?

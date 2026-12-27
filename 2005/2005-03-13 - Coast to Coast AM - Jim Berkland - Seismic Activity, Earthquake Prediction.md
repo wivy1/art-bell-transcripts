@@ -889,13 +889,13 @@ There's a similar ring around much of the Mediterranean, and it's related to pla
 Yes.
 
 [01:01:49] Jim Berkland:  
-Well, here down in Owen in Mammoth Lakes, within a week there were three quakes of over six and a half magnitude. And then when the big earthquake hit Landers in 1992, down your way.
+Well, here down in Owen in Mammoth Lakes, within a week there were three quakes of over 6.5 magnitude. And then when the big earthquake hit Landers in 1992, down your way.
 
 [01:02:03] Art Bell:  
 Right.
 
 [01:02:04] Jim Berkland:  
-There was a rash of quakes at Mammoth Lakes and up at Lassen and up at Yellowstone, small ones, but there was a five and a half in western Utah and another five and a half down your way. We're down by the deposit nuclear repository site, where there wasn't supposed to be any five magnitude quakes.
+There was a rash of quakes at Mammoth Lakes and up at Lassen and up at Yellowstone, small ones, but there was a 5.5 in western Utah and another 5.5 down your way. We're down by the deposit nuclear repository site, where there wasn't supposed to be any five magnitude quakes.
 
 [01:02:25] Art Bell:  
 Yes. Have they? By the way, have they noticed that?
@@ -1009,7 +1009,7 @@ So I certainly encourage people to document these things. There's no one thing. 
 Well, does everything that's going on right now-the emails I'm getting, the activity on your website-does it add up to anything that makes sense?
 
 [01:12:59] Jim Berkland:  
-Well, several things. Back in 1984, I predicted we were going to have a six magnitude quake or better in Santa Clara County because of the record rainfall that we had in 1983. The record we broke in San Jose was 1889. Well, on April 24th of 1890, we had a six and a half magnitude quake.
+Well, several things. Back in 1984, I predicted we were going to have a six magnitude quake or better in Santa Clara County because of the record rainfall that we had in 1983. The record we broke in San Jose was 1889. Well, on April 24th of 1890, we had a 6.5 magnitude quake.
 
 [01:13:25] Art Bell:  
 Yes, sir.
@@ -1645,7 +1645,7 @@ Oh well, that was a huge political decision.
 Yes, I bet.
 
 [02:04:54] Jim Berkland:  
-It happened in 1966. There were a pair of five and a half magnitude quakes at Parkfield, and I was in Coalinga and got jostled by both of them. In fact, I was writing a letter to my wife to be at the time.
+It happened in 1966. There were a pair of 5.5 magnitude quakes at Parkfield, and I was in Coalinga and got jostled by both of them. In fact, I was writing a letter to my wife to be at the time.
 
 [02:05:07] Art Bell:  
 Yes.

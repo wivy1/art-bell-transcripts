@@ -1244,7 +1244,7 @@ This thing is sitting on, and the inset in the lower left corner is from the Vik
 Okay.
 
 [01:13:55] Richard C. Hoagland:  
-The image resolution here is about one and a half meters per pixel, and the three strips were put together by Keith Laney. Remember Keith Laney?
+The image resolution here is about 1.5 meters per pixel, and the three strips were put together by Keith Laney. Remember Keith Laney?
 
 [01:14:06] Art Bell:  
 Sure.

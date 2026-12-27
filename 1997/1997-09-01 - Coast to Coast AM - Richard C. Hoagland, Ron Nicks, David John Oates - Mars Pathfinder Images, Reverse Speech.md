@@ -1133,7 +1133,7 @@ In Ron's backyard, this is the most amazing thing, and the thing we need to do, 
 What you're suggesting, Richard, is that we landed in an area that you're calling a junkyard, which is evidence with remnants of a previous technological civilization. Is that fair statement?
 
 [01:36:37] Richard C. Hoagland:  
-It looks to be the suburbs of an ancient city complex, a second complex like located at 19.5 degrees north latitude, key important latitude on Mars, at about 22 and a half degrees west of Cydonia, which is another important number, and we'll describe that in a little bit more detail later in the evening. We began to suspect, all right, that we were in something really interesting. When, as you know, a few weeks ago, I called you and I pointed your attention to the so-called super resolution view.
+It looks to be the suburbs of an ancient city complex, a second complex like located at 19.5 degrees north latitude, key important latitude on Mars, at about 22.5 degrees west of Cydonia, which is another important number, and we'll describe that in a little bit more detail later in the evening. We began to suspect, all right, that we were in something really interesting. When, as you know, a few weeks ago, I called you and I pointed your attention to the so-called super resolution view.
 
 [01:37:17] Art Bell:  
 Yes.

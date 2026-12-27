@@ -1448,7 +1448,7 @@ Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a con
 I'm sure compared to the South Pole, most things are. What was the biggest fear down there?
 
 [02:45:22] Caller 6:  
-For getting injured, one of the guys, for instance, on the IceCube drill rigs, we drilled with hot water using car wash heaters at 100 degrees C at 1,000 psi, and one of the guys, a Swedish man, Sven, got hung up in one of the hoses, and the drill rig had gone into free fall, and the you know you have to not grab a hold of things, and his reaction was to grab a hold of it, and he got pulled up onto the rig, and slammed against the top of the rig instead of free fall. Thank God he didn't free fall into this you know meter diameter hole that went down two and a half kilometers and into the ice.
+For getting injured, one of the guys, for instance, on the IceCube drill rigs, we drilled with hot water using car wash heaters at 100 degrees C at 1,000 psi, and one of the guys, a Swedish man, Sven, got hung up in one of the hoses, and the drill rig had gone into free fall, and the you know you have to not grab a hold of things, and his reaction was to grab a hold of it, and he got pulled up onto the rig, and slammed against the top of the rig instead of free fall. Thank God he didn't free fall into this you know meter diameter hole that went down 2.5 kilometers and into the ice.
 
 [02:46:11] Art Bell:  
 That must have been some adventure. That's all I can say.

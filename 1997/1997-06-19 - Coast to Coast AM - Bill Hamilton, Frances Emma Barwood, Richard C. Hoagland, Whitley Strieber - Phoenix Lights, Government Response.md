@@ -578,7 +578,7 @@ Well, I ran the twentieth, and this is why I ran the twentieth, because everythi
 Yes, sir.
 
 [01:01:31] Richard C. Hoagland:  
-The shape of the spacecraft is tetrahedral. They left Earth when Mars was at 19 and a half degrees above the horizon.
+The shape of the spacecraft is tetrahedral. They left Earth when Mars was at 19.5 degrees above the horizon.
 
 [01:01:37] Art Bell:  
 Okay.

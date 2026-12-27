@@ -2155,7 +2155,7 @@ Right.
 Is there a 19.5 latitude or measurement or something in that connection with where Mars is in this particular area that you've been talking about?
 
 [01:52:31] Richard C. Hoagland:  
-No, Ukert lies about seven and a half north and about one and a half east in the current lunar mapping coordinate system. It wasn't the latitude; it was this huge symbol. Ukert is an 18-mile diameter circular feature. We call it a crater. But at high noon, at full moon, when the sun is directly overhead, the bottom of Ukert has a stunning, perfect equilateral triangle. And Ukert is the closest crater at some times to the Earth. It's almost at the sub-Earth point. In other words, you draw a line between the center of the Earth and the center of the Moon, and it has to go through or very close to Ukert.
+No, Ukert lies about 7.5 north and about 1.5 east in the current lunar mapping coordinate system. It wasn't the latitude; it was this huge symbol. Ukert is an 18-mile diameter circular feature. We call it a crater. But at high noon, at full moon, when the sun is directly overhead, the bottom of Ukert has a stunning, perfect equilateral triangle. And Ukert is the closest crater at some times to the Earth. It's almost at the sub-Earth point. In other words, you draw a line between the center of the Earth and the center of the Moon, and it has to go through or very close to Ukert.
 
 The idea that in the middle of the lunar disk, with a telescope, you can see a symbol that is the essence of our decoding of the monuments of Mars and the whole physics. That was just too irresistible not to pursue, and of course that resulted in us finding what we've now found.
 

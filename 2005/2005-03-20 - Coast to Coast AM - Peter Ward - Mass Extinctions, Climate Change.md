@@ -2459,7 +2459,7 @@ Yeah. Not many places have a moon like ours.
 And actually, it's required for life in some ways, right?
 
 [02:47:01] Peter Ward:  
-Oh yeah, it does an awful lot. Well, it certainly gives us the tides. Tides are really highly involved, but there may be even more subtle and more interesting things. If the moon were not there, the Earth would be flopping around on its axis. We would not be in this 23 and a half degrees. We would be changing all over. So, the tropics becomes the Arctic, and the Arctic becomes the tropics. Mars does that, and the Earth would too without the Moon.
+Oh yeah, it does an awful lot. Well, it certainly gives us the tides. Tides are really highly involved, but there may be even more subtle and more interesting things. If the moon were not there, the Earth would be flopping around on its axis. We would not be in this 23.5 degrees. We would be changing all over. So, the tropics becomes the Arctic, and the Arctic becomes the tropics. Mars does that, and the Earth would too without the Moon.
 
 [02:47:25] Art Bell:  
 So, when everything was new, there were a lot of rogue things whisking about to hit us. But now we're a little bit older, and most of them have either hit or not. Is that fair to say?
