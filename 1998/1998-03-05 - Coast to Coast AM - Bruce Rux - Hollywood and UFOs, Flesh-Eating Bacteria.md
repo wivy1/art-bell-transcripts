@@ -2640,13 +2640,31 @@ Hey, good evening, Art. Good evening, Bruce. This is a professor here in Columbu
 Does it somehow relate to what we're talking about?
 
 [02:18:59] Caller 24:  
-Oh yeah. All right. Big time. Now, Art, you know I'm the caller that speculated on the Phoenix lights being holograms. You just mentioned that earlier.
+Oh yeah.
+
+[02:19:00] Art Bell:  
+All right.
+
+[02:19:00] Caller 24:  
+And big time.
+
+[02:19:01] Art Bell:  
+Go ahead.
+
+[02:19:02] Caller 24:  
+Now, Art, you know I'm the caller that speculated on the Phoenix lights being holograms. You just mentioned that earlier.
 
 [02:19:07] Art Bell:  
-Yes, I did.
+That's right. Yes, I did.
 
 [02:19:08] Caller 24:  
-When you had Lan Lamphere on. Yep. Well, here's how it starts. I'm told at seven o'clock there's going to be a meeting with a bunch of police forces, state, local, municipal, county, and at the meeting my watch stops at seven o'clock. I just relayed this to Stan. It's real interesting. The more you discuss something, the more aspects of it you reveal to yourself. So I go to the meeting and it's kind of like mandatory. They're stopping cars, making people get out. They've got to make this announcement.
+When you had Lan Lamphere on.
+
+[02:19:10] Art Bell:  
+Yep.
+
+[02:19:10] Caller 24:  
+Well, here's how it starts. I'm told at seven o'clock there's going to be a meeting with a bunch of police forces, state, local, municipal, county, and at the meeting my watch stops at seven o'clock. I just relayed this to Stan. It's real interesting. The more you discuss something, the more aspects of it you reveal to yourself. So I go to the meeting and it's kind of like mandatory. They're stopping cars, making people get out. They've got to make this announcement.
 
 [02:19:37] Art Bell:  
 It was not. It was not at an Old Navy store, was it?

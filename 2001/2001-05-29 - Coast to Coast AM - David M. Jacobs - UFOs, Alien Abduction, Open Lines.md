@@ -662,7 +662,19 @@ Right. And that doesn't mean that they won't get up at three o'clock in the morn
 Oh my.
 
 [01:13:59] David M. Jacobs:  
-Or just not turn it on. Decide. Oh, I don't need that camera tonight. When do I need that for? Oh, I just I'll be fine. I we just won't turn it on. Uh huh. Followed by an event, you know. Of course. And it doesn't mean that they're not going to be abducted during the day and or watching television earlier that evening, when you know there is no video camera trained on them, so so it's extremely limited. But at the same time, it gives them a sense of protection. At least it gives them a sense of some sort of control, no matter how small, and it allows them to sleep easier, and it gives them a more peaceful feeling. In a sense,
+Or just not turn it on. Decide. Oh, I don't need that camera tonight. What do I need that for? Oh, I just- I'll be fine. I just won't turn it on.
+
+[01:14:06] Art Bell:  
+Uh huh.
+
+[01:14:07] David M. Jacobs:  
+Followed by an event, you know.
+
+[01:14:08] Art Bell:  
+Of course.
+
+[01:14:09] David M. Jacobs:  
+And it doesn't mean that they're not going to be abducted during the day and or watching television earlier that evening, when you know there is no video camera trained on them, so so it's extremely limited. But at the same time, it gives them a sense of protection. At least it gives them a sense of some sort of control, no matter how small, and it allows them to sleep easier, and it gives them a more peaceful feeling. In a sense,
 
 [01:14:36] Art Bell:  
 All right. That's the macrocosm of the single patient. And what about the bigger picture, doctor? I mean, if what you're saying is true, there's an invasion underway right now.

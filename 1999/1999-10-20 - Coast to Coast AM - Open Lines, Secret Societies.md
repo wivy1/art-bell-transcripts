@@ -91,7 +91,13 @@ Yeah, all it needs to do is wobble a little bit, I guess, huh?
 Exactly.
 
 [00:26:39] Art Bell:  
-Is St. Thomas battening down the hatches? That's true. That you are.
+Is St. Thomas battening down the hatches?
+
+[00:26:43] Caller 1:  
+That's true.
+
+[00:26:43] Art Bell:  
+That you are.
 
 [00:26:44] Caller 1:  
 Oh yeah, everybody's boarded up. I'm sitting inside, all boarded up on every window, and you do what you best you can and just wait it out. See what the you know see what the cards are dealt.

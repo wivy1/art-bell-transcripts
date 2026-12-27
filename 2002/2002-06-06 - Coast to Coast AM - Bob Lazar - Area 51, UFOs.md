@@ -1052,7 +1052,7 @@ Well, I mean, for example, the car had shaken apart during you know maximum thru
 Yeah, but it didn't.
 
 [00:54:39] Art Bell:  
-What? Right? It didn't. But it bent itself up pretty well, huh?
+Well, right, it didn't. But it bent itself up pretty well, huh?
 
 [00:54:43] Bob Lazar:  
 Yeah, that was kind of expected.

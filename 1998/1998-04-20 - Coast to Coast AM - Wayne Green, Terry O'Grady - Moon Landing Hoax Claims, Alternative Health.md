@@ -845,7 +845,13 @@ And we loaded five. I think it was five crates of rocks and about two or three h
 That's what Wayne said. Five crates, didn't you say that, Wayne?
 
 [00:43:12] Wayne Green:  
-I said about 800 pounds is what my informant told me. Yeah. That they picked up down there, and it was addressed to NASA.
+I said about 800 pounds is what my informant told me.
+
+[00:43:15] Terry O'Grady:  
+Yeah.
+
+[00:43:16] Wayne Green:  
+That they picked up down there, and it was addressed to NASA.
 
 [00:43:21] Terry O'Grady:  
 Yeah, my wife is from Christchurch, New Zealand, Barbara Coulter, and she can remember us talking about hauling rocks back to the states.
@@ -854,13 +860,31 @@ Yeah, my wife is from Christchurch, New Zealand, Barbara Coulter, and she can re
 Nobody, I mean, didn't somebody at the time wonder why you were doing that?
 
 [00:43:35] Terry O'Grady:  
-No, it was a lot of scientific things going on down there. We had Van Allen on the ship, and von Braun was on it at one time. So it was just a, it was a big scientific expedition. Oh my! It was science. As an aside, I don't know if Wayne knows this, but the Navy stood down from Antarctic operations about a month ago, and they turned it over to the New York Air National Guard.
+No, it was a lot of scientific things going on down there. We had Van Allen on the ship, and von Braun was on it at one time. So it was just a, it was a big scientific expedition.
+
+[00:43:46] Art Bell:  
+Oh my!
+
+[00:43:46] Terry O'Grady:  
+It was science. As an aside, I don't know if Wayne knows this, but the Navy stood down from Antarctic operations about a month ago, and they turned it over to the New York Air National Guard.
 
 [00:44:00] Wayne Green:  
 No, I didn't know that.
 
 [00:44:01] Terry O'Grady:  
-At the same time, they announced they were building a new base at the South Pole for $265 million. So there's something going on down there. Yep. Well, we hauled the rock. There's no doubt about that.
+At the same time, they announced they were building a new base at the South Pole for $265 million.
+
+[00:44:07] Wayne Green:  
+Hmm.
+
+[00:44:08] Terry O'Grady:  
+So there's something going on down there.
+
+[00:44:10] Wayne Green:  
+Yep.
+
+[00:44:11] Terry O'Grady:  
+Well, we hauled the rock. There's no doubt about that.
 
 [00:44:14] Wayne Green:  
 I used to be able to talk to the South Pole on ham radio.
@@ -869,7 +893,10 @@ I used to be able to talk to the South Pole on ham radio.
 So did I, Terry. Terry, I appreciate your coming on the air and telling us this.
 
 [00:44:24] Terry O'Grady:  
-I'm glad to chip in, Wayne. I believe the book. Thank you.
+I'm glad to chip in. Wayne, I believe the book.
+
+[00:44:27] Wayne Green:  
+Thank you.
 
 [00:44:28] Art Bell:  
 All right, take care. I still don't know that I do, but that is an astounding thing. So they did bring back 800 pounds of rocks. No doubt about that. I guess holy mackerel, Wayne. Could we really have? I mean, if we didn't go to the moon, then everything we know is a damn lie.
