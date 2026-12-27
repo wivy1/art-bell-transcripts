@@ -1253,8 +1253,32 @@ I know.
 [01:02:55] Wayne Green:  
 Okay, and I have another book that I just put out. It's a collection of my 1998 editorials, and it runs 92 pages. And I'll be glad to send you a copy, and you'll see just what I've been writing for the last four months. And I'm almost ready to put out the second issue for the next four months. I'm that far ahead.
 
+[01:03:16] Art Bell:  
+Hmm.
+
+[01:03:17] Wayne Green:  
+I have a booklet.
+
 [01:03:17] Art Bell:  
-All I'm saying is that if I were to read, say, two or three books that documented why we didn't go to the moon, I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some facts as I receive. Look, here's one. Here's one. Art, we never send people to the moon? Ridiculous! Of course we did. The stars will be washed out by the exceptional brightness due to the lack of a significant atmosphere of the foreground objects, basic photography, air is required to make dust garbage. Dust is simply small particles of rock. The gap between the particles of dust on Earth is filled with air and filled with nothing on the Moon. The gaps are there because the dust does not fit together like a jigsaw puzzle piece. If the Moon started out as solid rock, which it did not, hits by meteorites would make the rock into dust and larger pieces. The proof that the dust was being kicked up was in a near vacuum is because the dust fell to the ground at nearly the same speed as the astronaut did. If there were air around when they filmed them, the dust would have taken more time to settle. Faked the jumping on a trampoline, and that was one monstrous trampoline. I recall watching one of the astronauts skipping across lunar scape using very little muscle. Observed the lack of bounce of the arms. So, in other words, Wayne, I could go on.
+All I'm saying is-
+
+[01:03:20] Wayne Green:  
+Yeah.
+
+[01:03:20] Art Bell:  
+That if I were to read, say, two or three books that documented why we didn't go to the moon-
+
+[01:03:25] Wayne Green:  
+Mm-hmm.
+
+[01:03:26] Art Bell:  
+I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some facts as I receive. Look, here's one.
+
+[01:03:35] Wayne Green:  
+Mm-hmm.
+
+[01:03:35] Art Bell:  
+Here's one. Art, we never send people to the moon? Ridiculous! Of course we did. The stars will be washed out by the exceptional brightness due to the lack of a significant atmosphere of the foreground objects, basic photography, air is required to make dust garbage. Dust is simply small particles of rock. The gap between the particles of dust on Earth is filled with air and filled with nothing on the Moon. The gaps are there because the dust does not fit together like a jigsaw puzzle piece. If the Moon started out as solid rock, which it did not, hits by meteorites would make the rock into dust and larger pieces. The proof that the dust was being kicked up was in a near vacuum is because the dust fell to the ground at nearly the same speed as the astronaut did. If there were air around when they filmed them, the dust would have taken more time to settle. Faked the jumping on a trampoline, and that was one monstrous trampoline. I recall watching one of the astronauts skipping across lunar scape using very little muscle. Observed the lack of bounce of the arms. So, in other words, Wayne, I could go on.
 
 [01:04:49] Wayne Green:  
 Yep.

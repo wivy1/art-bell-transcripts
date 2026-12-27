@@ -1174,7 +1174,13 @@ UFO shots.
 So, what have you done with all of this documentation?
 
 [00:48:52] Caller 8:  
-You know, I don't know what happened to the book. I'm sure that my brother looked through it. I don't know what my dad did with the book, and your show has just brought this book back. Boy, I sure would like to lay my hands on it. I'm telling you, it would be an amazing piece of paper, and I don't know that you know if anybody else has.
+You know, I don't know what happened to the book. I'm sure that my brother looked through it. I don't know what my dad did with the book, and your show has just brought this book back to me.
+
+[00:49:05] Art Bell:  
+Boy, I sure would like to lay my hands on it.
+
+[00:49:07] Caller 8:  
+I'm telling you, it would be an amazing piece of paper, and I don't know that you know if anybody else has.
 
 [00:49:13] Art Bell:  
 Is your dad still alive?
@@ -1183,19 +1189,37 @@ Is your dad still alive?
 My dad is still alive.
 
 [00:49:16] Art Bell:  
-Why don't you go to him and ask him?
+Why don't you go to him?
 
-[00:49:19] Caller 8:  
-You're doggone right. Yeah.
+[00:49:18] Caller 8:  
+And ask him.
+
+[00:49:19] Art Bell:  
+You're doggone right.
+
+[00:49:20] Caller 8:  
+Yeah.
 
 [00:49:20] Art Bell:  
-And if he still has that book, you and I need to talk privately. You think you could arrange that?
+And if he still has that book, you and I need to talk privately.
+
+[00:49:26] Caller 8:  
+Mm-hmm.
+
+[00:49:28] Art Bell:  
+You think you could arrange that?
 
 [00:49:30] Caller 8:  
 I will. I will call him and ask him if-
 
 [00:49:32] Art Bell:  
-All right. If you can lay your hands on it, you either fax me or write me, or email me or get to me somehow privately, and we'll set something up. All right?
+All right. If you can lay your hands on it-
+
+[00:49:34] Caller 8:  
+Mm-hmm.
+
+[00:49:35] Art Bell:  
+You either fax me or write me, or email me or get to me somehow privately, and we'll set something up. All right?
 
 [00:49:43] Caller 8:  
 Okay.

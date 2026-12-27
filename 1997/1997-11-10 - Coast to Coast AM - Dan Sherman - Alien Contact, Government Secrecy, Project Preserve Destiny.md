@@ -959,10 +959,16 @@ I've been out since April of '95.
 April of '95. What are you doing now aside from writing this book?
 
 [01:23:54] Dan Sherman:  
-Well, I'm attempting to go to school. I want to get a computer science degree.
+Well, I'm attempting to go to school. I want to get a computer science degree, finish school.
 
 [01:23:59] Art Bell:  
-Makes sense. All right. I would like to allow the audience to ask you some questions. There are elements of your story, Dan. I'll tell you up front that seem very logical, and I understand how they would proceed with this kind of training. And there are elements of your story, perhaps because you can't tell us the whole story, that that are hard to buy.
+Makes sense.
+
+[01:24:00] Dan Sherman:  
+Mm-hmm.
+
+[01:24:01] Art Bell:  
+All right. I would like to allow the audience to ask you some questions. There are elements of your story, Dan. I'll tell you up front that seem very logical, and I understand how they would proceed with this kind of training. And there are elements of your story, perhaps because you can't tell us the whole story, that that are hard to buy.
 
 [01:24:25] Dan Sherman:  
 Yeah, I understand that, and that was one of the difficulties in coming out with the story. And of course, that's what the military likes: is that you can't get credibility sometimes because you have to hide some of the other things, and it just helps them out. That's all.

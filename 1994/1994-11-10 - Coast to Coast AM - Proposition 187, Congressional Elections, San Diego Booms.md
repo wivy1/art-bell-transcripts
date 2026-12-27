@@ -318,7 +318,7 @@ Absolutely, and I think in two years from now, Oregon will probably have the sam
 Well, I hope it doesn't have to come to that.
 
 [00:35:52] Caller 4 (Tim):  
-Well, here's another concern.
+Well, here's another concern I have.
 
 [00:35:53] Art Bell:  
 I mean, if it gets to the point where the states have got to do their own international border-crossing policing, then what do we need the feds for at all?

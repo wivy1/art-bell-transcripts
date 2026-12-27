@@ -1437,7 +1437,7 @@ Yes, Art. Very glad to get through. I've been listening to you since '94, I gues
 The Western mind cannot grasp, Robert, how anybody is convinced to do that. We just cannot in the West imagine that.
 
 [02:36:08] Robert Young Pelton:  
-Well, it's quite easy. I mean, typically a suicide bomber prepares himself by praying and sort of-I won't say chanting, but basically reciting the Koran. He shaves, he dresses in white, he says goodbye to his family. He is instructed on how to detonate the device or the car, and then he is instructed on where to go and what to look for. Typically, these guys, as they blow themselves up, because when I was in Baghdad doing this, you could you actually tell the people that were suicide bombers because they were sort of in a trance, they were fixated, and once they detonated this button, of course, they never knew what hit
+Well, it's quite easy. I mean, typically a suicide bomber prepares himself by praying and sort of-I won't say chanting, but basically reciting the Koran. He shaves, he dresses in white, he says goodbye to his family. He is instructed on how to detonate the device or the car, and then he is instructed on where to go and what to look for. Typically, these guys, as they blow themselves up, because when I was in Baghdad doing this, you could you actually tell the people that were suicide bombers because they were sort of in a trance, they were fixated, and once they detonated this button, of course, they never knew what hit them.
 
 [02:36:45] Art Bell:  
 Okay, I suppose let's go all the way to Canada and Vancouver. You're on the air with Robert Young Pelton. Hi.

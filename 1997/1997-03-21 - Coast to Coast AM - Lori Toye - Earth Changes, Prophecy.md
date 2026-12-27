@@ -1943,16 +1943,22 @@ And that's why I think you know God has seen to it at this time that the message
 Yeah, yeah, exactly right. East of the Rockies, you're on the air with Lori Toye. Hi.
 
 [02:14:22] Caller 15 (Raj):  
-Yes, I Raj from River Forest, Illinois. I was wondering if there was any direct relationship between her five centralized electromagnetic areas and ancient ruins. And one that comes to mind, she mentioned Southern Illinois. I believe, paging through a book, I've seen Monk's Mound.
+Yes, hi. Raj from River Forest, Illinois. I was wondering if there was any direct relationship between her five centralized electromagnetic areas and ancient ruins. And one that comes to mind, she mentioned Southern Illinois. I believe, paging through a book, I've seen Monk's Mound.
 
 [02:14:44] Art Bell:  
-Oh, I know exactly where he's coming from, Lori. In other words, and call it correct. You stop me if I'm wrong, but ancient ruins. In other words, there are many.
+Oh, I know exactly where he's coming from, Lori. In other words, and caller, correct- you stop me if I'm wrong, but ancient ruins. In other words, there are many-
 
 [02:14:54] Lori Toye:  
-You've got it. Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring
+Ancient cities of other times, maybe?
+
+[02:14:56] Art Bell:  
+You've got it.
+
+[02:14:58] Lori Toye:  
+Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring that.
 
 [02:15:39] Caller 15 (Raj):  
-That, that may have been the book that I was paging through, and I noticed that, and it just clicked together what you had mentioned in that area, and I felt that because of the energy created, possibly by in in those ruined areas.
+That may have been the book that I was paging through, and I noticed that, and it just clicked together what you had mentioned in that area, and I felt that because of the energy created, possibly by in in those ruined areas.
 
 [02:15:58] Lori Toye:  
 Yeah, that's really interesting. I've never thought of it that way, but it's probable. I mean, there is a lot of energy that's built up from past civilizations, and then one wonders, you know, where that energy goes. It kind of lays out a whole other way of thinking. You know, after the times it changes, and many, many eons from now, I wonder if there'll be energy from Washington D.C. or New York City.

@@ -2168,7 +2168,7 @@ Operators are standing by. All right. Well, anything during the program tonight 
 No, no. I just let's drop by and let's go have a drink in Pahrump one of these nights. I'm I have a workshop coming up in Vegas in June, and how about I take you out for a drink?
 
 [02:48:58] Art Bell:  
-Well, that sounds like fun.
+Well, that sounds like fun, actually.
 
 [02:49:00] Edward A. Dames:  
 Or Ramona, if you're a stick in the mud.

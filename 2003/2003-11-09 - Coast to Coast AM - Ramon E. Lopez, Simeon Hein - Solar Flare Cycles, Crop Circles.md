@@ -1719,16 +1719,28 @@ Yes.
 This is a very non-trivial point. I mean, whether these things are man-made or not, right?
 
 [02:15:25] Simeon Hein:  
-It's an important point, and of course, not everyone's going to agree with my point of view on it. Of course, not everyone has been out with the circle makers at night like I have, and other researchers have been out with the circle makers. And I think if you're scientific, at least you know we live in a modern era where we're open to looking at new types of data, right? Types of information. I think it's healthy to be open-minded. I didn't call my book Opening Minds for nothing. I think if you look at the evidence,
+It's an important point, and of course, not everyone's going to agree with my point of view on it. Of course, not everyone has been out with the circle makers at night like I have, and other researchers have been out with the circle makers. And I think if you're scientific, at least you know we live in a modern era where we're open to looking at new types of data, right?
+
+[02:15:41] Art Bell:  
+Mm-hmm.
+
+[02:15:41] Simeon Hein:  
+Types of information. I think it's healthy to be open-minded. I didn't call my book Opening Minds for nothing. I think if you look at the evidence,
 
 [02:15:51] Art Bell:  
-Hold on one second, Doctor. Doctor, Mr. Glickman, Michael. Hello, Michael. You know, I had, Mr. Glickman. Yes, hello, Michael Glickman. All right, hold on, Michael. It's Art Bell. All right, can I put you on the air for a sec, Michael? Is it okay to put you on the air for a second?
+Hold on one second, Doctor.
 
-[02:16:18] Michael Glickman:  
-Yes, I'll give you a minute. Go ahead.
+[02:15:52] Simeon Hein:  
+Yeah, go ahead.
 
-[02:16:20] Art Bell:  
-All right, all right. I'm going to put him on hold. I'm going to do this. I mean, this is a very non-trivial point. It's important. Yeah, for you to be coming on the program and saying, look, even the biggest, most intricate, and I've looked at these from you know the aerial shots here, sitting in front of the audience, and I've told this audience, and I still really say it now. I can't believe that humans could do it. It's just, it's beyond my comprehension that humans could have done some of these. Yes, sure, granted, some of them, but it would have, in my opinion, have taken an army of people to produce some of these. And so, I don't know if this is going to work, but I'm going to try and put Michael Glickman on here. Michael, are you there? He's not there yet.
+[02:15:52] Art Bell:  
+Doctor, Mr. Glickman, Michael? Hello, Michael. You know, I had, Mr. Glickman. Yes, hello, Michael Glickman. All right, hold on, Michael. It's Art Bell. All right, can I put you on the air for a sec, Michael? Is it okay to put you on the air for a second? Yes, I'll give you a minute. Go ahead. All right, all right. I'm going to put him on hold. I'm going to do this. I mean, this is a very non-trivial point.
+
+[02:16:26] Simeon Hein:  
+It's important.
+
+[02:16:27] Art Bell:  
+Yeah, for you to be coming on the program and saying, look, even the biggest, most intricate, and I've looked at these from you know the aerial shots here, sitting in front of the audience, and I've told this audience, and I still really say it now. I can't believe that humans could do it. It's just, it's beyond my comprehension that humans could have done some of these. Yes, sure, granted, some of them, but it would have, in my opinion, have taken an army of people to produce some of these. And so, I don't know if this is going to work, but I'm going to try and put Michael Glickman on here. Michael, are you there? He's not there yet.
 
 [02:17:13] Simeon Hein:  
 Any, anyway. No, people obviously disagree about this, and it's a very emotional issue.
@@ -1758,7 +1770,13 @@ Well, let's see. It's like morning back there in England, right?
 Yeah, yeah.
 
 [02:18:03] Art Bell:  
-So, see, now you're on the air, and you're on the air with Dr. Simeon Hein,
+So, see, now you're on the air.
+
+[02:18:04] Michael Glickman:  
+Yeah.
+
+[02:18:04] Art Bell:  
+And you're on the air with Dr. Simeon Hein,
 
 [02:18:08] Michael Glickman:  
 A doctor of sociology, I think.
