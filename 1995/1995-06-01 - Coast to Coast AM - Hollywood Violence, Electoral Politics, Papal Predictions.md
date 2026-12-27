@@ -1149,7 +1149,13 @@ Hello.
 Ah.
 
 [01:46:39] Art Bell:  
-All right. Now, do you know why you're stumbling and you don't know what to say? It's because you have your radio on. Do the wild thing. It's 702-727-1295. No, no, no, no, no, no, no, no. We're not allowed to use last names on the air,
+All right. Now, do you know why you're stumbling and you don't know what to say? It's because you have your radio on.
+
+[01:46:44] Art Bell:  
+Do the wild thing. It's 702-727-1295.
+
+[01:46:49] Art Bell:  
+No, no, no, no, no, no, no, no. No. We're not allowed to use last names on the air.
 
 [01:46:55] Caller 20 (Poindexter):  
 Oh, okay.
