@@ -4175,17 +4175,23 @@ That's right.
 [02:56:50] Art Bell (recording):  
 And then when I have to sit down and I have to write the check, I'm really angry for a while.
 
-[02:56:52] Caller 55 (Bob) (recording):  
+[02:56:54] Caller 55 (Bob) (recording):  
 Oh yeah.
 
-[02:56:53] Art Bell (recording):  
+[02:56:54] Art Bell (recording):  
 And then I forget.
 
-[02:56:54] Caller 55 (Bob) (recording):  
+[02:56:55] Caller 55 (Bob) (recording):  
 Yeah. It just makes too much sense. It'll never happen.
 
-[02:56:57] Art Bell (recording):  
-That's correct. They're not. They're not fools.
+[02:56:59] Art Bell (recording):  
+That's correct. They're not-
+
+[02:56:59] Caller 55 (Bob) (recording):  
+Yeah.
+
+[02:57:00] Art Bell (recording):  
+They're not fools.
 
 [02:57:00] Caller 55 (Bob) (recording):  
 Yeah.

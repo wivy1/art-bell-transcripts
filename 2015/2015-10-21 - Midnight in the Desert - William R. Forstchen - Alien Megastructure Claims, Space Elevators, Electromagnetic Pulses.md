@@ -638,7 +638,7 @@ Yeah.
 It might take a story like this to get confirmed, to get us on the move again. Would take something at that level, I think, to do it, because otherwise, short of your pillar to the sky, economically, there are not reasons enough, in their opinion, to do it.
 
 [01:03:58] William R. Forstchen:  
-One of the main factors I wrote in the Pillar to the Sky was it solves the energy crisis once and for all, because once you got the pillar, what's the product you can ship back down, put out solar panels, collect energy, and then you have them hardwired. One of the beauties of some of the carbon nanotubing we're looking at is they're super; they can be super conductive as well.
+One of the main factors I wrote in the Pillar to the Sky was it solves the energy crisis once and for all, because once you got the pillar, what's the product you can ship back down? Put out solar panels, collect energy, and then you have them hardwired. One of the beauties of some of the carbon nanotubing we're looking at is they're super- they can be superconductive as well.
 
 [01:04:23] Art Bell:  
 Ooh, really?
@@ -647,7 +647,13 @@ Ooh, really?
 Yes.
 
 [01:04:25] Art Bell:  
-So in other words, the energy you collect, you could then send to Earth with virtually no loss.
+So in other words,
+
+[01:04:26] William R. Forstchen:  
+Yes.
+
+[01:04:27] Art Bell:  
+The energy you collect, you could then send to Earth with virtually no loss.
 
 [01:04:34] William R. Forstchen:  
 We see talk all the time about the idea of putting up solar panels. In fact, just about a week ago, didn't the Japanese talk about orbiting, putting them around the moon or something? No environmental group on this planet is going to stand still for massive microwave beaming or laser beaming of energy back down to the Earth's surface.
