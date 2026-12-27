@@ -717,7 +717,7 @@ No, I didn't even vote in the primary.
 Okay, you're going to the general.
 
 [00:57:31] Caller 9:  
-I've voted twice since I've gotten.
+I've only voted twice since I've gotten-
 
 [00:57:33] Art Bell:  
 You are going to the general, though, right?
@@ -726,7 +726,7 @@ You are going to the general, though, right?
 Going to? Oh yeah, yes. Oh, absolutely.
 
 [00:57:39] Art Bell:  
-All right.
+Okay. All right.
 
 [00:57:39] Caller 9:  
 Yeah, at this point. But I think it's exciting. I think what we're seeing is that the people are that sick of everything, and that they are they're waking up, they're slowly waking up and saying, just like the movie Network, you know, I'm they're opening the windows and saying, I can't stand it, and you know, I'm not going to take it anymore.

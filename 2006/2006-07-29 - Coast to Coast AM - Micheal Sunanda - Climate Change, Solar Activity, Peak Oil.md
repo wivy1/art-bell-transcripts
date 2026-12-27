@@ -1083,7 +1083,13 @@ I wanted to talk to you about the future Fatima type miracle at Garabandal, Spai
 Okay, hold it for a second. Just explain to me how you know this.
 
 [02:13:46] Caller 19 (Stephen):  
-It's a Catholic apparition site. The Virgin Mary appeared there from 1961 to 1965. She gave two messages to the world. Joseph Lomangino of New York was blinded in 1946 by a exploding tire, and he upon falling asleep, he was given a vision of a future miracle up in the heavens. I see. And
+It's a Catholic apparition site. The Virgin Mary appeared there from 1961 to 1965. She gave two messages to the world. Joseph Lomangino, a New Yorker, was blinded in 1946 by a exploding tire, and he upon falling asleep, he was given a vision of a future miracle up in the heavens.
+
+[02:14:07] Art Bell:  
+I see.
+
+[02:14:08] Caller 19 (Stephen):  
+And-
 
 [02:14:08] Art Bell:  
 I see. Okay, so you know this is going to occur. We certainly will watch for it and see if it does occur. I've read a great deal about these miracles, and of course Fatima as well. And believe me, I don't dismiss them at all. In fact, actually, I can't go so far as to say I have faith that they are real. I'll say I hope they are real. East of the Rockies, you're on the air.

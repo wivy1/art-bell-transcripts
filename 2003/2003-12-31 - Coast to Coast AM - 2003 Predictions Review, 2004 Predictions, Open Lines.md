@@ -3472,10 +3472,16 @@ Yeah, I predict that they're going to find a way to take the cancer that has a k
 All right. Well, wild as what he just said sounds, it is possible that I suppose if they discover what sets the length of the telomeres, then and then they conquer cancer, that they will have conquered at least possibly the answer to human beings' ultimate longevity, maybe into living forever. That's where you'd be if you did that. First-time caller line, you're on the air. Hi.
 
 [02:36:59] Caller 60 (Lenny):  
-Hello, what? Hello. I can't believe I got through.
+Hello, Art!
+
+[02:37:00] Art Bell:  
+Hello.
+
+[02:37:00] Caller 60 (Lenny):  
+I can't believe I got through.
 
 [02:37:02] Art Bell:  
-But yet, here you are.
+Yeah, but yet, here you are.
 
 [02:37:03] Caller 60 (Lenny):  
 Okay, this is Lenny from Waterford Works, New Jersey. Listen to 1210 WPHT out of Philly.
@@ -3505,7 +3511,13 @@ Yes.
 That they're going to see like 3 miles into the surface. They're going to find that ancient civilization up there.
 
 [02:37:39] Art Bell:  
-Well, that certainly will shake things up, won't it? Really? Huh. How will you react?
+Well, that certainly will shake things up, won't it? Really?
+
+[02:37:46] Caller 60 (Lenny):  
+Uh-huh.
+
+[02:37:47] Art Bell:  
+How will you react?
 
 [02:37:51] Caller 60 (Lenny):  
 I kind of expect it.

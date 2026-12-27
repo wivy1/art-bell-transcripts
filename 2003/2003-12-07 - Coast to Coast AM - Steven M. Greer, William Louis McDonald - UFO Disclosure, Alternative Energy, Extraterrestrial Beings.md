@@ -485,7 +485,13 @@ I just feel sorry for Colonel Weaver. Don't you?
 Well, yes.
 
 [01:03:00] William Louis McDonald:  
-I feel sorry for Colonel Weaver, because he's put in the same position that Jesse Marcel's dad was put in. Yep. He had to be the good soldier. He had to take the fall for the sake of the story, for the sake of duty. And Colonel Weaver is a good soldier. Let's not short him on that. He's a good soldier.
+I feel sorry for Colonel Weaver, because he's put in the same position that Jesse Marcel's dad was put in.
+
+[01:03:07] Art Bell:  
+Yep.
+
+[01:03:08] William Louis McDonald:  
+He had to be the good soldier. He had to take the fall for the sake of the story, for the sake of duty. And Colonel Weaver is a good soldier. Let's not short him on that. He's a good soldier.
 
 [01:03:21] Art Bell:  
 Well, you see, national security then, even now, carries a lot of weight. And if people tell you that you have to keep your mouth shut for the sake of national security, why kneel down and show them this, you know, hunk of aluminum foil or whatever? Then, and you know, you can talk about it and say, I'd say, ah, baloney. I'm telling them the truth. Well, no, you're a military guy and you do what you're ordered to do, and besides, it seems like the right thing to do. All right, Bill, hold on for a minute. We're at the bottom of the hour, right?

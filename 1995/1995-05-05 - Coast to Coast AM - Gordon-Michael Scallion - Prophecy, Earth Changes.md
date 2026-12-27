@@ -1485,10 +1485,16 @@ Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you wou
 Question. Gordon. Please ask Gordon: After the geologic fall of the West Coast and then really the rest of the country, what will be the major military world power? Will there be one? And also, and this is very important. Contamination. We've got stockpiles of chemical, biological, and nuclear weapons. Other countries do as well. What will happen to all of this stuff?
 
 [02:18:17] Gordon-Michael Scallion:  
-Unfortunately, the things that we've done to the earth and the things that we have misused are going to come back to haunt us. On the nuclear issue, first, I do do see some. I see. I've been forecasting another tragedy, nuclear disaster in this country, in within the next couple of years.
+Unfortunately, the things that we've done to the earth and the things that we have misused are going to come back to haunt us. On the nuclear issue, first, I do see some. I see. I've been forecasting another tragedy, nuclear disaster in this country, in within the next couple of years.
 
 [02:18:40] Art Bell:  
-Do you? Can you? Can excuse me. Can you tell us where?
+Do you know-
+
+[02:18:41] Gordon-Michael Scallion:  
+And that-
+
+[02:18:41] Art Bell:  
+Can you- Can- Excuse me. Can you tell us where?
 
 [02:18:44] Gordon-Michael Scallion:  
 I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I knew from the vision was that it was somewhere east of the Rockies.

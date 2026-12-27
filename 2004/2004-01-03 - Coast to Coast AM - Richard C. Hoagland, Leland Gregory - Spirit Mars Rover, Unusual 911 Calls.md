@@ -4039,22 +4039,43 @@ Sure.
 Because I'm working on a new book called Idiots at Work, and it's going to be about you know stupid people that you work with. So if you have stories of stupid bosses or stupid coworkers, just go to `realwacky.com` and
 
 [02:30:20] Art Bell:  
-Now do these.
+Now do these have-
+
+[02:30:20] Leland Gregory:  
+Email me.
 
 [02:30:21] Art Bell:  
-Do these have to be audio, or can can they? No. It could be material for a book.
+Do these have to be audio, or can they be-
+
+[02:30:24] Leland Gregory:  
+No.
+
+[02:30:24] Art Bell:  
+It could be material for a book?
 
 [02:30:26] Leland Gregory:  
-Sure. Yeah. If people want to send me stories of stupid things that has happened to them at work, stupid things their bosses have recommended or asked them to do, stupid coworkers. That's like I said. That's the next book that I'm working on.
+Sure. Yeah. If people want to send me stories of
+
+[02:30:29] Art Bell:  
+Huh.
+
+[02:30:29] Leland Gregory:  
+Stupid things that has happened to them at work, stupid things their bosses have recommended or asked them to do, stupid coworkers. That's like I said. That's the next book that I'm working on.
 
 [02:30:39] Art Bell:  
-Well,
+Well, there's a-
 
 [02:30:40] Leland Gregory:  
-There's be out next year.
+Which'll be out next year.
 
 [02:30:41] Art Bell:  
-The workplace is a big part of our lives, so lots of stupidity occurs there.
+The workplace is a big part of our lives,
+
+[02:30:43] Leland Gregory:  
+Yeah.
+
+[02:30:44] Art Bell:  
+So lots of stupidity occurs there.
 
 [02:30:46] Leland Gregory:  
 Hopefully, if someone's got anything for me, I would be glad to take it. Just go to realwacky dot com and go scroll down to the bottom of the page where it says press information. Click for click on Leland.

@@ -1787,25 +1787,43 @@ Which is malicious code. It's basically used to spy on people. And you install i
 Right.
 
 [02:04:24] Kevin Mitnick:  
-It doesn't detect it because they won't put a signature in for that because they can get sued by SpectorSoft because it's a legitimate commercial company. So a lot of these antivirus vendors will not detect commercially available keystroke loggers. So what do the bad guys do? They go out and they, you know, go to like Rite Aid. They get a prepaid credit card and they just order the product. So now they have it, or they use a stolen credit card and they get the product and they install it on the target's computer. So how do you find this stuff? One of the best programs that I found, and I think you could get like a, you could use it for 30 days for free, is SpyCop.
+It doesn't detect it because they won't put a signature in for that because they can get sued by SpectorSoft because it's a legitimate commercial company. So a lot of these antivirus vendors will not detect commercially available keystroke loggers. So what do the bad guys do? They go out and they, you know, go to like Rite Aid. They get a prepaid credit card and they just order the product. So now they have it, or they use a stolen credit card and they get the product and they install it on the target's computer. So how do you find this stuff? One of the best programs that I found, and I think you could get like a, you could use it for 30 days for free,
+
+[02:05:03] Art Bell:  
+Mm-hmm.
+
+[02:05:03] Kevin Mitnick:  
+Is SpyCop.
 
 [02:05:05] Art Bell:  
-SpyCop. S p y c o
+SpyCop, huh?
 
 [02:05:06] Kevin Mitnick:  
-P. And now that's like like after the fact checking. What it does is it scans through your hard drive and it looks for spyware. But that's after the fact, after it's been installed.
+S-P-Y-C-O-P. And now that's like after the fact checking. What it does is it scans through your hard drive and it looks for spyware. But that's after the fact,
+
+[02:05:15] Art Bell:  
+Well, still-
+
+[02:05:15] Kevin Mitnick:  
+After it's been installed.
 
 [02:05:16] Art Bell:  
-Better later than never,
+Better later than never.
 
 [02:05:17] Kevin Mitnick:  
-Right? But then there's another utility that I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
+Right. But then there's another utility that I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
 
 [02:05:41] Art Bell:  
-And one obvious giant sign to any user would be that their computer starts sort of getting sluggish and slower and slower and slower, and you might not even notice it as these data miners dig in and they're using more and more packets. And even if it's all fairly benign and is being used for ad marketing or whatever. It still slows down your computer,
+And one obvious giant sign to any user would be that their computer starts sort of getting sluggish and slower and slower and slower, and you might not even notice it as these data miners dig in and they're using more and more packets. And even if it's all fairly benign and is being used for ad marketing or whatever. It still-
+
+[02:06:03] Kevin Mitnick:  
+Yeah, it's still taking up... cycles.
+
+[02:06:03] Art Bell:  
+Slows down your computer, right?
 
 [02:06:05] Kevin Mitnick:  
-Right? Exactly. And then that brings you know us to the last thing, was the adware. SpyCop just looks for the really malicious keystroke loggers. But then you got the the all the advertising garbage that's out there, and that's where programs like Ad-Aware are pretty good at going through your registry and looking for any telltale signs of this type of stuff.
+Exactly. And then that brings you know us to the last thing, was the adware. SpyCop just looks for the really malicious keystroke loggers. But then you got the the all the advertising garbage that's out there, and that's where programs like Ad-Aware are pretty good at going through your registry and looking for any telltale signs of this type of stuff.
 
 [02:06:27] Art Bell:  
 This is very important, folks, because most of it, many of us, I shouldn't say most of us. I'm going to include myself in this group, though. I don't see how I could legitimately live and do the work I do without computers. I know the answer is I don't use the damn things. Well, that's not so easy in modern America, is it, Kevin?
@@ -1826,7 +1844,13 @@ Right?
 Through my screeners and producers to be able to prepare for my show, because how can you do a show on the internet without without having you know without being able to look at it?
 
 [02:07:27] Art Bell:  
-So what you were just not allowed to put your fingers on the keyboard. Yeah, that's right. You could talk to somebody else and have them do it.
+So what, you were just not allowed to put your fingers on the keyboard?
+
+[02:07:31] Kevin Mitnick:  
+Yeah, that's right.
+
+[02:07:32] Art Bell:  
+But you could talk to somebody else and have them do it?
 
 [02:07:35] Kevin Mitnick:  
 Exactly.
@@ -1835,10 +1859,10 @@ Exactly.
 Wow. Did did they know? Did did your screeners and your producers know what they were doing for you?
 
 [02:07:44] Kevin Mitnick:  
-Maybe no. Yes. Did they did they ever
+Maybe. No, yeah, of course they did. I don't know.
 
-[02:07:50] Art Bell:  
-Stop and ask, Kevin? I'm not violating violating anything by doing this, am I?
+[02:07:49] Art Bell:  
+Did they ever stop and ask, "Kevin, I'm not violating anything by doing this, am I?"
 
 [02:07:55] Kevin Mitnick:  
 No, they never did because it was it was very, yeah. A lot of a lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it was-

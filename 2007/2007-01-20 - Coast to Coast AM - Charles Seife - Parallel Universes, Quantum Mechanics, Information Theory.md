@@ -946,20 +946,23 @@ Yes.
 [02:19:29] Caller 10 (Ann):  
 I was trying to find his. It was a wonderful interview, and zero is a number.
 
-[02:19:35] Art Bell:  
+[02:19:35] Charles Seife:  
 Absolutely.
 
 [02:19:36] Caller 10 (Ann):  
-So remember, he said, "I am equals zero." If we can accept that, and then move it up to nine, it was a fascinating interview. And Charles, just the fact that you brought that up.
-
-[02:19:48] Art Bell:  
-Wow.
+So remember, he said, "I am equals zero." If we can accept that, and then move it up to nine, it was a fascinating interview. And Charles, just the fact that you brought that up. Wow.
 
 [02:19:49] Art Bell:  
-I believe I think he thought nine was a key. Correct.
+I believe I think he thought nine was a key, correct?
 
 [02:19:52] Caller 10 (Ann):  
-Yes, that was the. Yes. You go up to nine.
+Yes, that was the steps.
+
+[02:19:53] Art Bell:  
+Yes.
+
+[02:19:54] Caller 10 (Ann):  
+You go up to nine.
 
 [02:19:55] Art Bell:  
 Yes.
@@ -971,13 +974,46 @@ Zero to nine, and it was fascinating. In fact, I'm looking to see my notes, and 
 Anyway-
 
 [02:20:04] Caller 10 (Ann):  
-But I wrote down his name. Parallel universes. Two comments. Scripture says that we're sitting, even as I'm talking to you right now. I'm sitting where, although I don't believe you said you don't believe, right? We're sitting in heavenly places right now, in Messiah Yeshua, and Yahweh gives us that information in Scripture. Hallelujah! So I believe you. There are parallel universes because Scripture says so, and apparently you're on a track too. And I hope you can get on next weekend. Now, my second comment, Charles, is what you were saying about sab, shab taziv, shab. Hello.
+But I wrote down his name. Parallel universes. Two comments. Scripture says that we're sitting, even as I'm talking to you right now.
+
+[02:20:14] Charles Seife:  
+Mm-hmm.
+
+[02:20:15] Caller 10 (Ann):  
+I'm sitting where, although I don't believe you said you don't believe, right? We're sitting in heavenly places right now, in Messiah Yeshua,
+
+[02:20:24] Charles Seife:  
+Mm-hmm.
+
+[02:20:24] Caller 10 (Ann):  
+And Yahweh gives us that information in Scripture. Hallelujah!
+
+[02:20:31] Charles Seife:  
+Well-
+
+[02:20:31] Caller 10 (Ann):  
+So I believe you. There are parallel universes because Scripture says so, and apparently you're on a track too. And I hope you can get on next weekend. Now, my second comment, Charles, is what you were saying about sab, shab taziv, shab. Hello.
 
 [02:20:53] Charles Seife:  
-Hello.
+Hello. Yeah.
 
 [02:20:54] Caller 10 (Ann):  
-Yeah. Yeah. Sabbatai Zevi. Well, that Messiah, he announced his messiahship on June 18th, 1666. Remember that?
+Yeah. Sabbatai Zevi.
+
+[02:20:56] Charles Seife:  
+Mm-hmm.
+
+[02:20:56] Caller 10 (Ann):  
+Well, that Messiah, he announced his messiahship on June 18th, 1666.
+
+[02:21:05] Art Bell:  
+Hmm.
+
+[02:21:05] Charles Seife:  
+Mm-hmm.
+
+[02:21:06] Caller 10 (Ann):  
+Remember that?
 
 [02:21:06] Charles Seife:  
 Yeah.
@@ -986,7 +1022,13 @@ Yeah.
 And his ideas are motivating the people in power in Israel today. They want to get rid of the Torah observant Jews, and they want to have a religion based on the exact opposite of Yahweh's intentions. That's what's motivating. It's called the Frankist vision, but it started with Sabbi, and I just wanted to bring that out when you mentioned him, I was going, wow, I've got to get on the phone.
 
 [02:21:38] Charles Seife:  
-Well, it's interesting you bring up the Torah in particular. Yeah. If you look at if look at the Kabbalistic teachings, the idea is that the universe is really an emanation of the Torah. That the letters which create the Torah, the information within the Torah, is what creates the universe, the fabric of the universe.
+Well, it's interesting you bring up the Torah in particular.
+
+[02:21:41] Caller 10 (Ann):  
+Yeah.
+
+[02:21:41] Charles Seife:  
+If you look at the Kabbalistic teachings, the idea is that the universe is really an emanation of the Torah. That the letters which create the Torah, the information within the Torah, is what creates the universe, the fabric of the universe.
 
 [02:21:57] Caller 10 (Ann):  
 Yes, I agree.
