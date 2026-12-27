@@ -2110,7 +2110,7 @@ I mean, are you still?
 No, no, no, no. I've moved out of that place. And the computer. The computer's in storage. All I have is the printout of what what I have. Right now. And we-
 
 [01:49:29] Art Bell:  
-You know, the, the, the sequel to what you just told me would be, you die.
+You know, the sequel to what you just told me would be, you die.
 
 [01:49:34] Caller 16:  
 Oh no no no! I got

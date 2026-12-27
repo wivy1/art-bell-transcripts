@@ -3951,7 +3951,7 @@ Yes,
 Ask them how you get out of the real time timeline, and and get get so you can look back or forward. I can do it in real time sometimes.
 
 [03:00:19] Art Bell:  
-Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I don't know the discipline in doing that, but I it would be good to ask.
+Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. The image is even fainter yet. So I don't know the discipline in doing that, but I it would be good to ask.
 
 [03:00:35] Caller 51:  
 Okay, because if I choose the target real careful, I can make the jump, but I haven't been able to figure out how to do it outside of real time.

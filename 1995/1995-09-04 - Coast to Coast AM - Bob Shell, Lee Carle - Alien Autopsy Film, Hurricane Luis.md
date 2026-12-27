@@ -1460,7 +1460,7 @@ Yeah.
 All right. Then this. "Dear Art, It has been suggested that if there are genitalia, they are female. It's been suggested that one of the masses taken from her abdomen may have been a amniotic sac. The body looked pregnant to me. I'm confused that no one else has suggested pregnancy."
 
 [01:27:47] Bob Shell:  
-The, the, the creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The puffed-up abdomen is apparently just postmortem bloated.
+The creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The puffed-up abdomen is apparently just postmortem bloated.
 
 [01:28:19] Art Bell:  
 Okay, you saw the, or you've talked to people who have seen the first autopsy, the one nobody else has seen. Were they bloated in a similar way? Because you, you said the answer is no. No. Oh my.

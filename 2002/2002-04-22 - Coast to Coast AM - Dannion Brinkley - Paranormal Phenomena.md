@@ -3285,7 +3285,7 @@ Yes.
 Huh.
 
 [03:19:59] Caller 20 (Cindy):  
-Yes, and you weren't able to do the The mind reading.
+Yes, and you weren't able to do the mind reading.
 
 [03:20:03] Dannion Brinkley:  
 That's right. Because it was so loud.

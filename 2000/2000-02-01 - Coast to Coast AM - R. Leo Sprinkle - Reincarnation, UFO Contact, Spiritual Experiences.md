@@ -843,7 +843,7 @@ Oh yeah.
 You know, if the average person is thrust into this kind of situation, they probably question their sanity and a lot of other really nasty things. Oh,
 
 [01:27:35] R. Leo Sprinkle:  
-I've had so many people say to me, "Do you think these experiences happen?" And I said, "Well, I don't know whether it's true for you, but other people have these kind of experiences." Oh, they said, "I wish you'd tell me I'm crazy, 'cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
+I've had so many people say to me, "Do you think these experiences happen?" And I said, "Well, I don't know whether it's true for you, but other people have these kind of experiences." Oh, they said, "I wish you'd tell me I'm crazy, 'cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
 
 [01:28:07] Art Bell:  
 Our wild card line, you're on the air with Professor Sprinkle. I'm Art Bell. Hi.

@@ -1148,7 +1148,7 @@ I remember that.
 Okay, when it did, I'm told reliably that they heard geologic vibrations that went on for hours and hours, which could only mean that there's something below the Moon's surface that we don't know about.
 
 [01:47:40] Richard Sauder:  
-Yeah, well, it seems that the, the Clementine infrared photograph penetrated the surface, and that indeed I saw Hoagland's presentation in Los Angeles last month, and it seems that there may be level after level after level of artificial construction going down and down and down on the Moon.
+Yeah, well, it seems that the Clementine infrared photograph penetrated the surface, and that indeed I saw Hoagland's presentation in Los Angeles last month, and it seems that there may be level after level after level of artificial construction going down and down and down on the Moon.
 
 And if that's the case, then the military and NASA certainly know about it, and they are covering all of that up completely, or at least to the extent they can. And it's a great shame because it would be the story of this or any century. And we deserve to know. After all, it's our tax dollars that pay for these space probes.
 
