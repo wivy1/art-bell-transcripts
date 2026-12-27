@@ -674,18 +674,18 @@ Right.
 Well, there were some people at NASA who basically said, when they were going through that desperate week, "Let's just reboot the computer."
 
 [00:42:56] Art Bell:  
-And
+Mm-hmm.
 
 [00:42:57] Richard C. Hoagland:  
-I now have the transcripts, day by day, of the meetings at which these things were discussed. This was sent to me from some folks inside.
+And I now have the transcripts, day by day, of the meetings at which these things were discussed. This was sent to me from some folks inside.
 
 And it took them an awful long time to decide to reboot the primary computer. I mean, when you got a $1 billion mission on the line and you're not hearing from it because you told it to turn off the radio, which is what they did, which is also the first time in NASA history that any spacecraft has ever been told at the at the at the height of a key mission event, turn off the radio,
 
 [00:43:26] Art Bell:  
-Don't talk
+Why did they-
 
 [00:43:27] Richard C. Hoagland:  
-To us.
+Don't talk to us.
 
 [00:43:27] Art Bell:  
 Why did they do that?

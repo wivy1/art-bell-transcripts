@@ -770,10 +770,22 @@ All right. Good question. What is a neutron pulse and what will it do?
 A neutron pulse is the result of an exploding supernova or the destruction of a star, a neutron star? The pulse is the radiation that emanates from the destruction of the star, and it emanates throughout space.
 
 [00:39:14] Art Bell:  
-Kind of, kind of like a rock thrown in the middle of a pond. Does that help you, caller?
+Kind of, kind of like a rock thrown in the middle of a pond.
+
+[00:39:17] Lee Shargel:  
+Right.
+
+[00:39:17] Art Bell:  
+Does that help you, caller?
 
 [00:39:18] Caller 9:  
-No. Does it emanate on a specific vibrational pattern?
+No.
+
+[00:39:19] Art Bell:  
+No?
+
+[00:39:19] Caller 9:  
+Does it emanate on a specific vibrational pattern?
 
 [00:39:23] Lee Shargel:  
 On a vibrational pattern?
@@ -782,10 +794,10 @@ On a vibrational pattern?
 Yes. Does it vibrate specifically like certain frequencies of radio waves?
 
 [00:39:30] Lee Shargel:  
-I have
+I-
 
 [00:39:30] Caller 9:  
-A noticeable pattern.
+Does it have a noticeable pattern?
 
 [00:39:32] Lee Shargel:  
 Yes, it does have a noticeable pattern.

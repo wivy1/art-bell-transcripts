@@ -70,10 +70,16 @@ If he if he will survive, he'll I don't know because he has. It seems to me that
 So you think it's more likely that the forces that would like to take Yeltsin out will kill the general?
 
 [00:13:08] Luba Brezhneva:  
-It can be, of course, because the right now you know money talks, and the people with money, rich people, wealthy people, are very powerful right now. As
+It can be, of course, because the right now you know money talks, and the people with money, rich people, wealthy people, are very powerful right now.
 
 [00:13:20] Art Bell:  
-You know, I am going to Moscow in early August. I am determined to go, but it is well. let me just ask you: How bad is it?
+As you know, I am going to Moscow in early August. I am determined to go.
+
+[00:13:28] Luba Brezhneva:  
+Yes.
+
+[00:13:28] Art Bell:  
+But it is- Well, let me just ask you: How bad is it?
 
 [00:13:36] Luba Brezhneva:  
 Is there in Russia?
@@ -2014,19 +2020,37 @@ It's going to happen, and also there's one other thing that's going to change th
 Well, that would be now. There, I agree with you. I have said right along. The only way that Bill Clinton is going to be whooped is if Bill Clinton whoops Bill Clinton, and that could happen.
 
 [02:41:50] Caller 30:  
-It's already happening, including with the FBI files, with Whitewater, with what Hillary's been doing, with everybody who's been connected with Bill Clinton and all his close cronies, the only the only people who have been close to Bill Clinton that hasn't left.
+It's already happening, including with the FBI files, with Whitewater, with what Hillary's been doing, with everybody who's been connected with Bill Clinton and all his close cronies, the only the only people who have been close to Bill Clinton
+
+[02:42:08] Art Bell:  
+Well, you know-
+
+[02:42:08] Caller 30:  
+that hasn't left.
 
 [02:42:09] Art Bell:  
-Yeah, you know what you got to worry about here, though. It's the timing of it. That's what he's waiting for. But if all of that comes down heavily, which it may, because it's beginning to speed up substantially before the election, then you've got a Bill Clinton who is not going to run for re-election, and you've got
+Yeah, you know what you got to worry about here, though. It's the timing of it. If that-
 
-[02:42:28] Caller 30:  
-A different candidate. Have you ever wondered why Bill Clinton hasn't declared his candidacy yet?
+[02:42:13] Caller 30:  
+That's what he's waiting for.
+
+[02:42:14] Art Bell:  
+Yeah, but if all of that comes down heavily, which it may, because it's beginning to speed up substantially before the election, then you've got a Bill Clinton who is not going to run for re-election, and you've got a different candidate.
+
+[02:42:29] Caller 30:  
+Have you ever wondered why Bill Clinton hasn't declared his candidacy yet?
 
 [02:42:33] Art Bell:  
 Ah, yes, I mentioned it just the other morning, as a matter of fact.
 
 [02:42:37] Caller 30:  
-And and they see they they asked him like a month or two ago.
+And-
+
+[02:42:37] Art Bell:  
+And-
+
+[02:42:38] Caller 30:  
+And they see they they asked him like a month or two ago.
 
 [02:42:41] Art Bell:  
 I look, I agree with you. I've got to run. It's possible. What you are suggesting is possible. No, I don't think he would resign from office. There would be a statement about Bill Clinton simply not wanting four more years, or some other reason, you know, health reasons. You know, who knows what they're going to say? It would be something like that, and Mr. Clinton would not run again. That could happen, and I suppose man holds his options open. Interesting scenario, but you've got to worry about the timing because he would no doubt allow enough time for another candidate to be in place, and then you've still got a race. So I don't know. We'll see. Anyway, interesting, and I shall continue to follow it. And who knows? Maybe there's reason for hope. I'll keep looking. For now, good night, America.

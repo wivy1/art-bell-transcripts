@@ -386,11 +386,9 @@ Thank you very much, Art. Thank you for having me. It's a pleasure.
 It is a pleasure. It is. It is indeed. And you did say, did you not, doctor, that remote viewing you thought was nitroglycerin for the soul?
 
 [00:37:50] Malachi Martin:  
-Yes, understood in that sense. Yes, I did regard as nitroglycerin for the soul in the sense that it has the potential for a path of explosion in the human
+Yes, understood in that sense. Yes, I did regard it as nitroglycerin for the soul in the sense that it has the potential for a powerful explosion in the human soul.
 
 [00:38:02] Art Bell:  
-Soul.
-
 All right. With that in mind, here is a man who did remote viewing for the U.S. military and now does it in civilian life for a company, his company called PSI TECH, and he has been a guest on this program many times. Here is Major Ed Dames. Major, welcome to the program.
 
 [00:38:20] Edward A. Dames:  
