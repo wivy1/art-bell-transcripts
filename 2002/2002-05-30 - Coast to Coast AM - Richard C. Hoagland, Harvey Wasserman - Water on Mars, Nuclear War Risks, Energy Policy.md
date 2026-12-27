@@ -413,10 +413,16 @@ And then the next day, I got calls from Fox and NBC and CNN. I was on Talkback L
 I missed you.
 
 [00:23:22] Richard C. Hoagland:  
-I held up. We have it on tape. I will. I will send you a tape part. It's kind of cute because they didn't want me to get into Cydonia, so I had this photograph prepared, and I'm in New York, and Susan Rook is in Washington, and I held up the face on Mars,
+I held up - we have it on tape. I will - I will send you a tape, Art. It's kind of cute -
+
+[00:23:27] Art Bell:  
+Thank - thank you.
+
+[00:23:27] Richard C. Hoagland:  
+Because they didn't want me to get into Cydonia, so I had this photograph prepared, and I'm in New York, and Susan Rook is in Washington, and I held up the face on Mars, the big -
 
 [00:23:36] Art Bell:  
-The big
+Yeah.
 
 [00:23:37] Richard C. Hoagland:  
 16 by 20 print that I had mounted.
@@ -425,13 +431,19 @@ The big
 Yes.
 
 [00:23:40] Richard C. Hoagland:  
-And I pointed to it and I said, "Don't you think we ought to be talking about this today? Because the implication is, if you had little guys, maybe you had enough time to evolve big guys.
+And I pointed to it and I said, "Don't you think we ought to be talking about this today? Because the implication is, if you had little guys, maybe you had enough time to evolve big guys?"
 
 [00:23:49] Art Bell:  
 Did they put the camera on it?
 
 [00:23:51] Richard C. Hoagland:  
-Oh, they had to. Yeah. Yeah. No, I made my point, and lots of people saw it all over the country, all over the world.
+Oh, they had to.
+
+[00:23:52] Art Bell:  
+Yeah.
+
+[00:23:53] Richard C. Hoagland:  
+Yeah. No, I made my point, and lots of people saw it all over the country, all over the world.
 
 [00:23:56] Art Bell:  
 Good.

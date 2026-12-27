@@ -2623,13 +2623,22 @@ Okay. Because you -
 For me, God is something that you read less about, talk less about, and live.
 
 [02:52:20] Caller 22:  
-Okay.
+Okay. Because -
 
-[02:52:21] Caller 22:  
-Because you're I I I'm interpreting you. Do you hear him coming from Emanuel?
+[02:52:21] Emmanuel McLittle:  
+You ever hear him speak to you?
+
+[02:52:23] Caller 22:  
+I, I, I'm interpreting your conversation -
+
+[02:52:24] Emmanuel McLittle:  
+You - could you ever hear him, hear him speak to you?
+
+[02:52:26] Caller 22:  
+Coming from -
 
 [02:52:27] Art Bell:  
-Let let let him finish.
+Emmanuel, let let let him finish.
 
 [02:52:28] Caller 22:  
 I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we are all connected in some way in life. And

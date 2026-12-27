@@ -1266,7 +1266,7 @@ How can I get some of my books to you? You need to read some. They're not long b
 But Wayne, you know books are like belly buttons.
 
 [01:02:36] Wayne Green:  
-I know, but my guide to books. It's you're crazy if you haven't read. You at least ought to look through and see the reviews of the books. Colonel Corso's book is in there. Now you're asking about night vision.
+I know, but my guide to books that you're crazy if you haven't read, you at least ought to look through and see the reviews of the books. Colonel Corso's book is in there. Now you're asking about night vision.
 
 [01:02:47] Art Bell:  
 I've read Colonel Corso's book.
@@ -1611,13 +1611,13 @@ Because as far as I know, I have never seen anybody else write this anywhere, an
 All right. So you've got that. You've got your list of books, and if people want all of this, how do they get it? What do they do? What does it cost?
 
 [01:21:45] Wayne Green:  
-List of my stuff is costs a self-addressed stamped envelope.
+The list of my stuff is - costs a self-addressed stamped envelope.
 
 [01:21:50] Art Bell:  
-That's it.
+That's it?
 
 [01:21:51] Wayne Green:  
-That's it. And the guide, the book that you're crazy if you haven't read, is a 36-page guide. That's five bucks, and that helps me buy more books. I spend that money right away.
+That's it. And the guide to books that you're crazy if you haven't read is a 36-page guide. That's five bucks, and that helps me buy more books. I spend that money right away.
 
 [01:22:05] Art Bell:  
 All right. What is the address? The magical address.
@@ -1653,19 +1653,37 @@ Oh sure, and a very friendly post office.
 So, anyway, let's hit it again. It's Wayne Green, Hancock, New Hampshire. 03449. No, I didn't mean that. Even though we'll hit that again, I meant there's two things. One is send a self-addressed stamped envelope, right? No more, and you will return what?
 
 [01:22:53] Wayne Green:  
-And I will send them a list of Wayne Green stuff. And don't please don't make it a little tiny envelope. No number, folks. List of my stuff runs about 22 pages.
+And I will send them a list of Wayne Green stuff. And don't please don't make it a little tiny envelope.
+
+[01:23:04] Art Bell:  
+No, number ten, folks.
+
+[01:23:05] Wayne Green:  
+The list of my stuff runs about 22 pages.
 
 [01:23:07] Art Bell:  
-Oh my God, legal size, and then right, all right, all right, and that's for nothing more than that. You'll send that.
+Oh my God, legal size, and then -
+
+[01:23:09] Wayne Green:  
+Right.
+
+[01:23:09] Art Bell:  
+All right, all right, and that's - for nothing more than that you'll send that?
 
 [01:23:14] Wayne Green:  
-That's right, 20 pages,
+That's right.
 
 [01:23:15] Art Bell:  
-And then if they want the list of books, you're crazy if you don't read that. Five bucks, five bucks.
+22 pages. And then if they want the list of books you're crazy if you don't read, that's five bucks.
+
+[01:23:19] Wayne Green:  
+That's five bucks.
+
+[01:23:20] Art Bell:  
+Five bucks.
 
 [01:23:20] Wayne Green:  
-And I have a guide to help here, which goes into all of the books that I've read on that subject, and I think will help anybody get over almost any illness.
+And I have a guide to health here, which goes into all of the books that I've read on that subject, and I think will help anybody get over almost any illness.
 
 [01:23:33] Art Bell:  
 And isn't there like a PO box or something?
@@ -1983,9 +2001,16 @@ All right, Wayne, hold on. It's the bottom of the hour, and I promise we're goin
 Talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:38:08] Art Bell:  
-Well, all right. Ken in San Diego writes, "Hi, Art. If your world would crumble by hearing that we did not indeed go to the moon. Could it be possible the Brookings Institute report on the UFO issue is indeed correct?" Well, Ken, I don't know if my world would crumble, but what it would mean is that the that everything that we have thought to be true, everything that we have thought we understood about our country, democracy, the Constitution, would be trash. And I don't know that my world would crumble, but there would be a lot within me that would crumble. To be honest with you, and they could not lie about something like that without consecutively about everything they've told us, that would follow from that point. And I remember I watched on TV as we allegedly walked on the moon, right? So would my world crumble? Well, yeah, I guess part of it might, you know. Anyway, Wayne Green, back in a moment.
+Well, all right. Ken in San Diego writes, "Hi, Art. If your world would crumble by hearing that we did not indeed go to the moon. Could it be possible the Brookings Institute report on the UFO issue is indeed correct?" Well, Ken, I don't know if my world would crumble, but what it would mean is that the that everything that we have thought to be true, everything that we have thought we understood about our country, democracy, the Constitution, would be trash. And I don't know that my world would crumble, but there would be a lot within me that would crumble. To be honest with you, and they could not lie about something like that without lying consecutively about everything they've told us, that would follow from that point. And I remember I watched on TV as we allegedly walked on the moon, right? So would my world crumble? Well, yeah, I guess part of it might, you know. Anyway, Wayne Green, back in a moment.
 
-Well, all right, back now to Wayne Green, and I want to give you Wayne Green's address if I can find. Yeah, here it is, Wayne Green, Hancock, New Hampshire. That's H A N C O K Hancock, New Hampshire, zip code 03449. Send the guy a number ten, you know legal size envelope with a stamp on it, and he'll send you back Wayne Green stuff. Or larger, or larger. Even a manila envelope might be nice, huh?
+[01:39:28] Art Bell:  
+Well, all right, back now to Wayne Green, and I want to give you Wayne Green's address if I can find it. Yeah, here it is, Wayne Green, Hancock, New Hampshire. That's H A N C O C K, Hancock, New Hampshire, zip code 03449. Send the guy a number ten, you know legal size envelope with a stamp on it, and he'll send you back Wayne Green stuff. Whatever -
+
+[01:39:52] Wayne Green:  
+Or larger.
+
+[01:39:53] Art Bell:  
+Or larger. Even a manila envelope might be nice, huh?
 
 [01:39:57] Wayne Green:  
 Sure.
@@ -1997,7 +2022,7 @@ All right.
 My booklets are all 6 by 9. So.
 
 [01:40:01] Art Bell:  
-And if you want a list of all the books, you're crazy. If you don't read plus more, that's five bucks.
+And if you want a list of all the books you're crazy if you don't read, plus more, that's five bucks.
 
 [01:40:05] Wayne Green:  
 Right. You mentioned the Constitution.
@@ -2006,7 +2031,19 @@ Right. You mentioned the Constitution.
 I did, didn't I?
 
 [01:40:10] Wayne Green:  
-That's already been trashed. Well, you know that. You know, like these contacts is. The Constitution says nothing, whatever about that.
+That's already been trashed. And you know -
+
+[01:40:14] Art Bell:  
+Well -
+
+[01:40:15] Wayne Green:  
+You know that. You know, like the -
+
+[01:40:18] Art Bell:  
+Well, I, I -
+
+[01:40:18] Wayne Green:  
+Income tax is - the Constitution says nothing whatever about that.
 
 [01:40:23] Art Bell:  
 Well, the Sixteenth Amendment people will tell you was not ratified.

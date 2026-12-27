@@ -881,13 +881,19 @@ Usually online, you do that through a password. But the problem is, is with all 
 But again, do you know what percentage they consider to be tolerable and what in fact they are paying-that's probably very secret.
 
 [01:18:04] Kevin Mitnick:  
-Not really. No. I mean, I think one financial, very large financial institution claimed that their fraud losses-I think so far for the year were around three million.
+Not really.
+
+[01:18:05] Art Bell:  
+No?
+
+[01:18:06] Kevin Mitnick:  
+I mean, I think one financial, very large financial institution claimed that their fraud losses-I think so far for the year were around 3 million.
 
 [01:18:15] Art Bell:  
 Huh. Actually, that's not that much.
 
 [01:18:17] Kevin Mitnick:  
-No. No, it's a-it isn't. And if it costs ten billion to deploy a stronger form of authentication that their customers could use,
+No. No, it's a-it isn't. And if it costs 10 billion to deploy a stronger form of authentication that their customers could use,
 
 [01:18:25] Art Bell:  
 Then it's not going to be worth it.
@@ -896,7 +902,7 @@ Then it's not going to be worth it.
 It's not going to be worth it, so they just simply accept it, and that's it.
 
 [01:18:30] Art Bell:  
-Huh. So as long as the identity thefts don't become thieves, don't become too greedy, they're going to get away with it.
+Huh. So as long as the identity thefts don't become - thieves, don't become too greedy, they're going to get away with it.
 
 [01:18:41] Kevin Mitnick:  
 Well, they spread it out over several different victims.

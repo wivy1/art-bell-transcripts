@@ -179,7 +179,7 @@ Yeah.
 Obviously, you know the screw had to have gone somewhere. I mean, did you even begin to theorize and think, well, where in the hell did that thing go?
 
 [00:17:30] Michael Marcum:  
-Yeah. I mean, at first I think maybe I just made it invisible, but then thought, well, if it was just invisible, I'd still hear it hit the table. See, this thing, this whole contraption was basically sitting on a makeshift table, four-by-eight sheet plywood.
+Yeah. I mean, at first I think maybe I just made it invisible, but then thought, well, if it was just invisible, I'd still hear it hit the table. See, this thing, this whole contraption was basically sitting on a makeshift table, 4-by-8 sheet plywood.
 
 [00:17:43] Art Bell:  
 Right.
@@ -191,7 +191,13 @@ So
 Even invisible is cool, right?
 
 [00:17:47] Michael Marcum:  
-Yeah. I mean, they can actually do that these days with metamaterials, but not in 1995. So that'd been a major discovery anyway. So
+Yeah. I mean -
+
+[00:17:49] Art Bell:  
+So -
+
+[00:17:49] Michael Marcum:  
+They can actually do that these days with metamaterials, but not in 1995. So that'd been a major discovery anyway. So
 
 [00:17:55] Art Bell:  
 Sure. So either way, it's cool. Time travel, disappearing, becoming invisible, going to a different spot-all of it is cool, and you can't account for it with any known science that I'm aware of. So anyway, you decided you needed bigger, and stronger, and more powerful everything.
