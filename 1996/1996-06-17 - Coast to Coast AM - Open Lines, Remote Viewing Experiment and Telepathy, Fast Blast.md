@@ -3268,7 +3268,7 @@ This is Sandman in Seattle. How you doing?
 I'm fine.
 
 [02:23:34] Caller 83 (Sandman):  
-Hey, a few weeks ago I sent a little book off to you. Called Pandora's Clock.
+Hey, a few weeks ago I sent a little book off to you called Pandora's Clock.
 
 [02:23:39] Art Bell:  
 Oh, I've got it. I've got it. I'm reading it. No, I am reading it.
