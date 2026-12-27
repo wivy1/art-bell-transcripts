@@ -2768,16 +2768,22 @@ Just to limit it, as opposed to people that are currently alive.
 It's really hard.
 
 [03:10:58] Caller 36 (Jeff):  
-Hey, I'll listen to
+Hey, I'll listen to you off the air.
 
 [03:10:59] Art Bell:  
-You here. You know, you're gonna yeah, you're gonna have to later.
+I'm- you know, you're gonna-
+
+[03:10:59] Caller 36 (Jeff):  
+You wanna answer-
+
+[03:11:00] Art Bell:  
+Yeah, you're gonna have to-
 
 [03:11:01] Caller 36 (Jeff):  
-Feel free.
+Answer that later, feel free.
 
 [03:11:01] Art Bell:  
-You're gonna have to give me some time on.
+You're gonna have to give me some time on that one.
 
 [03:11:03] Caller 36 (Jeff):  
 Hey, no problem.
@@ -2789,7 +2795,13 @@ Can you do that?
 You betcha.
 
 [03:11:06] Art Bell:  
-All right. Thank you. You bet. Take care. Now you're gonna have to give me a little bit. Five dead people. Be hard enough to come up with five alive people, dead people. Boy, all right. Let's see. I think I've got something that I've got to do here. Not exactly sure what it is. Well, that's what you get for throwing away your log. I know I'm a little bit behind. I let me see. Okay, old talk to the network. What is it that I'm missing? Okay, thank you. Can take care of that right away. Okay, east of the Rockies. Your turn. You're on the air. Good morning.
+All right. Thank you.
+
+[03:11:08] Caller 36 (Jeff):  
+You bet.
+
+[03:11:08] Art Bell:  
+Take care. Now you're gonna have to give me a little bit. Five dead people. Be hard enough to come up with five alive people, dead people. Boy, all right. Let's see. I think I've got something that I've got to do here. Not exactly sure what it is. Well, that's what you get for throwing away your log. I know I'm a little bit behind. I let me see. Okay, old talk to the network. What is it that I'm missing? Okay, thank you. Can take care of that right away. Okay, east of the Rockies. Your turn. You're on the air. Good morning.
 
 [03:11:44] Caller 37 (Ron):  
 Good morning, Art. This is Ron in Sioux Falls. Listen to the Crystal Award-winning KWSN Sioux Falls Talk Radio with an attitude.

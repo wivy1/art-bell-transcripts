@@ -1099,7 +1099,13 @@ If it weren't for the Malin reversals, I would take this press release as eviden
 All right. I guess that's your cue, David.
 
 [01:16:30] David John Oates:  
-Okay, well I'm going to go through these reversals one by one. I have about ten of them to play, and I'm going to get Richard to help me with interpretation. Go right ahead, because he's far more knowledgeable than I am. Here's the first one.
+Okay, well I'm going to go through these reversals one by one. I have about ten of them to play, and I'm going to get Richard to help me with the interpretations.
+
+[01:16:38] Art Bell:  
+Go right ahead.
+
+[01:16:39] David John Oates:  
+Because he's far more knowledgeable than I am. Here's the first one.
 
 [01:16:42] Michael Malin (recording):  
 When the spacecraft is in its far or most of the orbit, it's pointed towards the sun. What we do is we try to take a picture as the spacecraft goes from that orientation where the camera is looking backwards to the orientation where the spacecraft is looking at the sun.
@@ -2703,7 +2709,13 @@ Hi. Hey, Art. It's Mike from Florida. How are you doing?
 I'm fine.
 
 [02:41:39] Caller 10 (Mike):  
-Great. I talked to you the other night. I didn't get the chance to mention that I saw the picture of Comet. Is it a he? Yep. He's beautiful.
+Great. I talked to you the other night. I didn't get the chance to mention that I saw the picture of Comet, and he- is it a he?
+
+[02:41:45] Art Bell:  
+Yep.
+
+[02:41:45] Caller 10 (Mike):  
+He's beautiful.
 
 [02:41:47] Art Bell:  
 Ah, he is pretty, isn't he?
