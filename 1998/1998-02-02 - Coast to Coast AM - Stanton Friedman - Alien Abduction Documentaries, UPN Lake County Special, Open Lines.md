@@ -1406,7 +1406,7 @@ Yes, no question. All right.
 The first of all is Gabriel and I. Plants. I've heard of certain plants that eat up nuclear waste. Is that true?
 
 [02:04:47] Stanton Friedman:  
-That is interesting. There are fascinating things that happen with plants. If you look to the Pacific Islands where we tested growth, would you believe? And so, biological control of nuclear waste is something that's being looked at. There are trees that will take up, you know, bad stuff, so to speak. If you see to do anything about that, growing the right stuff there can it in the plants. Yes.
+That is interesting. There are fascinating things that happen with plants. If you look to the Pacific Islands where we tested growth, would you believe? And so, biological control of nuclear waste is something that's being looked at. There are trees that will take up, you know, bad stuff, so to speak. If you see to do anything about that, growing the right stuff there can concentrate it in the plants. Yes.
 
 [02:05:18] Art Bell:  
 All right. What about cold fusion? They had a demonstration on ABC's Good Morning America, and they showed this cold fusion process that degraded nuclear materials at such an accelerated rate that you could sit and watch the needle just go down.

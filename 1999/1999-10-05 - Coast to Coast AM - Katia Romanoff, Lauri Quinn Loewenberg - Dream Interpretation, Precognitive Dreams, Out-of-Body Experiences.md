@@ -1207,86 +1207,152 @@ Check it out.
 [01:42:50] Art Bell:  
 All right. Now you ladies have columns where?
 
+[01:42:53] Katia Romanoff:  
+All over.
+
 [01:42:53] Lauri Quinn Loewenberg:  
-All over. Okay. We have quite a few around the country. I'll mention a few.
+Okay. We have quite a few around the country. I'll mention a few.
 
 [01:42:58] Art Bell:  
 All right.
 
 [01:42:58] Lauri Quinn Loewenberg:  
-In the Buffalo, New York area, you can find us in the Artvoice. In Greenville, South Carolina, you can find us in Creative Loafing. In Memphis, you can find us in the Memphis Flyer. Mm-hmm. In Clarksville, Tennessee, you can find us in Our City. In Chattanooga, you can find us in In Sync. And there is a New Age magazine called Sedona Journal of Emergence, which I believe you can find in your local New Age store all over the country, and we're in that as well.
+In the Buffalo, New York area, you can find us in the Artvoice. In Greenville, South Carolina, you can find us in Creative Loafing. In Memphis, you can find us in the Memphis Flyer.
+
+[01:43:11] Art Bell:  
+Mm-hmm.
+
+[01:43:11] Katia Romanoff:  
+Mm-hmm.
+
+[01:43:11] Lauri Quinn Loewenberg:  
+In Clarksville, Tennessee, you can find us in Our City. In Chattanooga, you can find us in In Sync. And there is a New Age magazine called Sedona Journal of Emergence,
+
+[01:43:23] Katia Romanoff:  
+Yeah, don't forget Sedona.
+
+[01:43:23] Lauri Quinn Loewenberg:  
+Which I believe you can find in your local New Age store all over the country, and we're in that as well.
 
 [01:43:28] Art Bell:  
-All right. So you're in a lot of publications around the country,
+All right. So you're in a lot of publications around the country.
+
+[01:43:30] Lauri Quinn Loewenberg:  
+Yes.
 
 [01:43:30] Katia Romanoff:  
-And you can always find the column on the website, though. If you can't, if one of those newspapers, we're in a lot of alternative newspapers. We don't like the mainstream press. So you can find us on the net, `www.thedreamzone.com`. Don't forget the z.
+And you can always find the column on the website, though. If you can't, if one of those newspapers, we're in a lot of alternative newspapers. We don't like the mainstream press. So you can find us on the net, `www.thedreamzone.com`. Don't forget the "the."
+
+[01:43:46] Art Bell:  
+You're-
 
 [01:43:46] Lauri Quinn Loewenberg:  
-You're many publishers out there if you're looking for something new and interesting for your paper. We're cheap.
+Any publishers out there, if you're looking for something new and interesting for your paper.
+
+[01:43:51] Katia Romanoff:  
+We're cheap.
 
 [01:43:52] Art Bell:  
-All right, all right. Here comes another one. East of the Rockies, you are on the air with Dr. Katia and Lauri Loewenberg.
+All right, all right. Here comes another one. East of the Rockies, you are on the air with Dr. Katia and Lauri Loewenberg. Hi.
 
-[01:43:59] Caller 6 (Eric):  
-Hi.
-
-[01:44:00] Art Bell:  
-Hi, Eric.
+[01:44:00] Caller 6:  
+Hi, Art.
 
 [01:44:02] Art Bell:  
 Where are you, sir?
 
-[01:44:04] Caller 6 (Eric):  
+[01:44:04] Caller 6:  
 I'm listening to you on CJBK in London, Ontario.
 
 [01:44:07] Art Bell:  
 Okay.
 
-[01:44:08] Caller 6 (Eric):  
-And I just wanted to say I've just been-I just got turned on to your show within the last couple of months by a friend of mine, and since then you keep me up for as long as I can stay awake every single night, much to my employer's demise.
+[01:44:08] Caller 6:  
+And I just wanted to say I've just been-I just got turned on to your show within the last couple of months by a friend of mine, and since then you keep me up for as long as I can stay awake every single night, much to my employer's demise. But I-
 
-[01:44:20] Art Bell:  
-But I'm not your employer who's going to demise. It's going to be you if you don't get to work.
+[01:44:21] Art Bell:  
+Well, it's not your employer who's going to demise. It's going to be you if you don't get to work.
 
-[01:44:25] Caller 6 (Eric):  
-I've been getting to work. I've just been tired sometimes. But when I do sleep, I've been having this dream, and I've been having it for a few years now. It happens from time to time. I have this dream that I'm a bird. Yes, I'm flying, but it's not me flying. I am a bird.
+[01:44:25] Caller 6:  
+I've been getting to work. I've just been tired sometimes.
+
+[01:44:29] Art Bell:  
+Okay.
+
+[01:44:30] Caller 6:  
+But when I do sleep, I've been having this dream, and I've been having it for a few years now. It happens from time to time. I have this dream that I'm a bird. Yes, I'm flying, but it's not me flying. I am a bird.
 
 [01:44:45] Art Bell:  
-You are right. Yeah.
+You are a bird.
 
-[01:44:47] Caller 6 (Eric):  
-So I'm flying around above the birds.
+[01:44:45] Caller 6:  
+Right?
+
+[01:44:46] Art Bell:  
+Yeah.
+
+[01:44:47] Caller 6:  
+So I'm flying around above the canopy.
 
 [01:44:49] Art Bell:  
 I mean, are you a bird in every way?
 
-[01:44:51] Caller 6 (Eric):  
+[01:44:51] Caller 6:  
 Yeah.
 
 [01:44:52] Art Bell:  
 Do you eat worms?
 
-[01:44:53] Caller 6 (Eric):  
-Look down at my. I can look down at my feathers. No, no, no. On my wings.
+[01:44:53] Caller 6:  
+I can look down at my-I can look down at my feathers.
+
+[01:44:56] Art Bell:  
+No, no, no.
+
+[01:44:56] Caller 6:  
+On my wings.
 
 [01:44:57] Art Bell:  
 Oh, so you have feathers. Do you eat worms?
 
-[01:45:02] Caller 6 (Eric):  
+[01:45:02] Caller 6:  
 I eat mice.
 
 [01:45:03] Art Bell:  
-You eat mice? Really?
+You eat mice?
+
+[01:45:04] Lauri Quinn Loewenberg:  
+Really?
 
 [01:45:05] Katia Romanoff:  
-He's a raptor bird.
+Oh, he's a raptor bird.
+
+[01:45:05] Caller 6:  
+Yeah.
 
 [01:45:06] Art Bell:  
-Oh my! Yeah, a raptor. You're a raptor. Uh huh. This is serious, sir.
+Oh my! Yeah, a raptor.
 
-[01:45:14] Caller 6 (Eric):  
-This thing is. This thing is that every now and then it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy. And then I start, then I realize again. Wait a minute! I'm not in the jungle. I'm in bed, and at this point, I usually wake up.
+[01:45:08] Lauri Quinn Loewenberg:  
+Carnivore.
+
+[01:45:08] Art Bell:  
+You're a raptor. Uh huh. This is-
+
+[01:45:10] Caller 6:  
+And-
+
+[01:45:11] Art Bell:  
+This is serious, sir. Proceed.
+
+[01:45:12] Caller 6:  
+The thing is-The thing is that every now and-like, it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy.
+
+[01:45:25] Art Bell:  
+Mm.
+
+[01:45:26] Caller 6:  
+And then I start, then I realize again. Wait a minute! I'm not in the jungle. I'm in bed, and at this point, I usually wake up.
 
 [01:45:34] Lauri Quinn Loewenberg:  
 Oh, I think this dream is bringing you down to earth. You may be flying high in some area of your life or some attitude, and also in a powerful, possibly even aggressive way, being that you are a carnivore, and you have that realization. Wait, I'm merely human. I can't fly. The dream must be bringing you back down to earth. What do you think, Katia?
@@ -1298,7 +1364,13 @@ Well, whenever we're flying and then we start to plunge to lose altitude, it can
 Yeah, but this guy's a predator.
 
 [01:46:25] Katia Romanoff:  
-Yeah, and birds symbolize spiritual freedom, freedom from material ties, and a predatory bird eating-you know-we're all life eats. Okay, we eat. What has to die to feed all of us? Sometimes it sucks. Just because he's a raptor and he's drinking the blood of small rodents doesn't mean he's any different from the rest of us.
+Yeah, and birds symbolize spiritual freedom, freedom from material ties, and a predatory bird eating-you know-we're all life eats. Okay, we eat. What has to die to feed all of us? Just because-
+
+[01:46:42] Art Bell:  
+Sometimes it sucks.
+
+[01:46:45] Katia Romanoff:  
+Just because he's a raptor and he's drinking the blood of small rodents doesn't mean he's any different from the rest of us.
 
 [01:46:53] Art Bell:  
 Oh yeah, I've never had a dream like that.
@@ -1307,40 +1379,40 @@ Oh yeah, I've never had a dream like that.
 No eating worms. Yeah, you were worried whether he was eating those worms or not.
 
 [01:47:01] Art Bell:  
-Well, I wondered how much of a bird he was, and so I asked, and we got more of an answer than I frankly expected.
+Well, I wondered how much of a bird he was, and so I asked, and we got more of an answer than I frankly expected. So-
 
-[01:47:10] Caller 6 (Eric):  
-So listen, you guys were also talking about precognitive dreams.
+[01:47:11] Caller 6:  
+Listen, you guys were also talking about precognitive dreams.
 
 [01:47:14] Art Bell:  
 That's right.
 
-[01:47:15] Caller 6 (Eric):  
+[01:47:15] Caller 6:  
 I'll just mention this one and get off your line.
 
 [01:47:17] Art Bell:  
 All right.
 
-[01:47:17] Caller 6 (Eric):  
+[01:47:17] Caller 6:  
 My grandfather. I had a conversation in a dream with my grandfather the very night he died.
 
 [01:47:24] Art Bell:  
 Wow.
 
-[01:47:25] Caller 6 (Eric):  
+[01:47:25] Caller 6:  
 And found out the next day.
 
 [01:47:27] Art Bell:  
 Okay. Well, I've heard a lot of stuff like that.
 
-[01:47:29] Caller 6 (Eric):  
+[01:47:29] Caller 6:  
 He actually said goodbye to me and apologized for not recognizing me. I was just young, and he had Alzheimer's.
 
 [01:47:35] Art Bell:  
 Oh, that's remarkable.
 
-[01:47:36] Caller 6 (Eric):  
-Kind of upset me when I didn't.
+[01:47:36] Caller 6:  
+Kind of upset me when I didn't recognize him.
 
 [01:47:38] Katia Romanoff:  
 Oh yeah. You should report that one. Write that one down.

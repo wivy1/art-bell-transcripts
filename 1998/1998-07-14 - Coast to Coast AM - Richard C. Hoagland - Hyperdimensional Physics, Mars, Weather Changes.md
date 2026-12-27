@@ -952,7 +952,13 @@ Oh, you're going to show STS-80 there.
 No, STS-80.
 
 [01:08:34] Art Bell:  
-Really? Yep. You've been torturing us with that film now for about a year and a half.
+Really?
+
+[01:08:35] Richard C. Hoagland:  
+Yep.
+
+[01:08:36] Art Bell:  
+You've been torturing us with that film now for about a year and a half.
 
 [01:08:41] Richard C. Hoagland:  
 Well, I'm kind of trying to be careful, and we showed it at the University of New Mexico a couple weeks ago.
@@ -967,7 +973,13 @@ Well, Whitley Strieber gave you a very accurate report.
 Oh, yes.
 
 [01:08:54] Richard C. Hoagland:  
-He was blown away. No, when he was here, you know, when I took him to dinner,
+He was blown away.
+
+[01:08:55] Art Bell:  
+Yeah.
+
+[01:08:55] Richard C. Hoagland:  
+When he was here, you know, when I took him to dinner,
 
 [01:08:57] Art Bell:  
 Everybody is. I was too.
@@ -979,7 +991,13 @@ I gave him a copy and I said, "Go away and look at it." Well, he did, and he wen
 I know
 
 [01:09:04] Richard C. Hoagland:  
-The kind of thing to gush about. Now, coming back to Frances, the reason it's important that people turn out and support her at this dinner is: a, she needs money; she needs money for signs, she needs money for campaign stuff, you know, the usual stuff. Sure. But more important is if you want to see a reason why she should be elected. Remember, the Secretary of State of the state of Arizona is a heartbeat away from the governorship.
+The kind of thing to gush about. Now, coming back to Frances, the reason it's important that people turn out and support her at this dinner is: a, she needs money; she needs money for signs, she needs money for campaign stuff, you know, the usual stuff.
+
+[01:09:16] Art Bell:  
+Yeah. Sure.
+
+[01:09:18] Richard C. Hoagland:  
+But more important is if you want to see a reason why she should be elected. Remember, the Secretary of State of the state of Arizona is a heartbeat away from the governorship.
 
 [01:09:28] Art Bell:  
 Right.

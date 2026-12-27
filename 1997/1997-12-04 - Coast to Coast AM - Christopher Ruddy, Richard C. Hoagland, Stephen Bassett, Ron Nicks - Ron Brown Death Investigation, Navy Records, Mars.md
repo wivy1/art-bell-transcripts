@@ -1264,13 +1264,31 @@ Well, square like stacked shoeboxes or bricks. Okay. Orthogonal things at vertic
 Rectangular.
 
 [02:35:54] Ron Nicks:  
-That's correct. And the second thing is the similarities between the two peaks center around an understanding of these orthogonal structures that are present in both features, but they're present in an anomalous arrangement. I mean, you can see them stacked. They're complex, but they're not random. They're not chaotic. And there's a symmetry to them. If you recall our first conversation, Eric, we talked about the south peak, which is the pointy one. That there was a break in slope there, and yet you could see the angle of that hill continue below that break in slope. Yes. Even on the very first images. Well, in the high-resolution images that came out on the 4th of November, the reason for that is strikingly clear. You can see what looks like a series blocks that are stair step type blocks, like looking at the edge of the Great Pyramid at Giza. Well, it's very much like that. But we'll get before I jump to make that leap of faith as to what it what might be.
+That's correct. And the second thing is the similarities between the two peaks center around an understanding of these orthogonal structures that are present in both features, but they're present in an anomalous arrangement. I mean, you can see them stacked. They're complex, but they're not random. They're not chaotic. And there's a symmetry to them. If you'll recall our first conversation, Art, we talked about the south peak, which is the pointy one. That there was a break in slope there, and yet you could see the angle of that hill continue below that break in slope.
+
+[02:36:34] Art Bell:  
+Yes.
+
+[02:36:35] Ron Nicks:  
+Even on the very first images. Well, in the high-resolution images that came out on the 4th of November, the reason for that is strikingly clear. You can see what looks like a series of blocks that are stair step type blocks.
+
+[02:36:48] Richard C. Hoagland:  
+Like looking at the edge of the Great Pyramid at Giza, Art.
+
+[02:36:51] Ron Nicks:  
+Well, it's very much like that.
+
+[02:36:52] Art Bell:  
+Hmm.
+
+[02:36:53] Ron Nicks:  
+But we'll get- before I jump to make that leap of faith as to what it might be.
 
 [02:36:59] Richard C. Hoagland:  
-Well, that's the analog
+Well, that's the analog I'm using.
 
 [02:37:01] Ron Nicks:  
-Analogy. That's correct. That would be the analog. That's right. But I'm looking for trying to find natural ways to explain these things. On Earth, we have conical hills. That's not that big a deal. They tend to be shaped by erosion. We find on Earth a lot of the features that you see geomorphologically. For example, a butte or a mesa. What is it? Well, it's flat on top, got some vertical sides to it, the orthogonal structure again. And if you look at the components of that, you will go up, and sure enough, you'll find some horizontal beds and perhaps some vertical joint sets that are creating that shape, that orthogonal shape,
+That's correct. That would be the analog. That's right. But I'm looking for trying to find natural ways to explain these things. On Earth, we have conical hills. That's not that big a deal. They tend to be shaped by erosion. We find on Earth a lot of the features that you see geomorphologically. For example, a butte or a mesa. What is it? Well, it's flat on top, got some vertical sides to it, the orthogonal structure again. And if you look at the components of that, you will go up, and sure enough, you'll find some horizontal beds and perhaps some vertical joint sets that are creating that shape, that orthogonal shape,
 
 [02:37:43] Richard C. Hoagland:  
 Which are all around me tonight here in New Mexico.

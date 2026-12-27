@@ -2582,7 +2582,13 @@ Yeah, good morning, Art Bell.
 Hi.
 
 [02:57:30] Caller 1:  
-The answer to the asteroid due in 2028. Yes. Can be found in the Book of Revelation, chapter 8, verse 8.
+The answer to the asteroid due in 2028-
+
+[02:57:34] Art Bell:  
+Yes.
+
+[02:57:35] Caller 1:  
+Can be found in the Book of Revelation, chapter 8, verse 8.
 
 [02:57:39] Art Bell:  
 Does it happen to say by how much it's going to miss, or does it say it's going to hit?
