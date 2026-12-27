@@ -542,7 +542,13 @@ Well, it goes on to give us each of those statements. What you're reading now, t
 I understand.
 
 [00:49:19] Dannion Brinkley:  
-On the front cover of Time magazine about three months ago, it had a women's army of Iranian women training in Iraq to attack Iran. Yep. And these women were dressed in black, Islamic, and they were going to go fight the Iranian government for the rights because of what the Afghans are going through right now and what's happening to women there.
+On the front cover of Time magazine about three months ago, it had a women's army of Iranian women training in Iraq to attack Iran.
+
+[00:49:31] Art Bell:  
+Yep.
+
+[00:49:31] Dannion Brinkley:  
+And these women were dressed in black, Islamic, and they were going to go fight the Iranian government for the rights because of what the Afghanistans are going through right now and what's happening to women there.
 
 [00:49:44] Art Bell:  
 I saw an army of women in black robes and veils marching through a European city.
@@ -1338,37 +1344,145 @@ Listen to me. Listen to me. Find something that you get up for each day worth eq
 Right.
 
 [02:04:16] Dannion Brinkley:  
-I work hard. I mean, like everybody listening, but I also care about people dying alone. I'm a hospice volunteer. Yes. And I wake up every morning that no one will die alone as I put everything I do in living and taking care of my health, and we're trying to put my heart back together. I know it works because I'm still alive.
+I work hard.
+
+[02:04:17] Caller 1:  
+Uh-huh.
+
+[02:04:17] Dannion Brinkley:  
+I mean, like everybody listening, but I also care about people dying alone. I'm a hospice volunteer.
+
+[02:04:23] Caller 1:  
+Yes.
+
+[02:04:24] Dannion Brinkley:  
+And I wake up every morning that no one will die alone as I put everything I do in living and taking care of my health, and-
+
+[02:04:32] Caller 1:  
+Right.
+
+[02:04:33] Dannion Brinkley:  
+Trying to put my heart back together. I know it works because I'm still alive.
 
 [02:04:37] Caller 1:  
 Yeah.
 
 [02:04:38] Dannion Brinkley:  
-I know it works because I find a whole new reason and a whole new system of perceptions. When it's I'm as I'm getting, I'm doing the same thing in my spiritual self as I'm doing in my physical self, and I'm using my mind and my heart to make the proper decisions and plan for each day. Mm-hmm. So what you do is you start there.
+I know it works because I find a whole new reason and a whole new system of perceptions. When it's I'm as I'm getting, I'm doing the same thing in my spiritual self as I'm doing in my physical self, and I'm using my mind and my heart to make the proper decisions and plan for each day.
+
+[02:04:57] Caller 1:  
+Mm-hmm.
+
+[02:04:57] Dannion Brinkley:  
+So what you do is you start there.
 
 [02:04:59] Caller 1:  
 A new discipline.
 
 [02:05:01] Dannion Brinkley:  
-No, not a.
+No, not a-
 
 [02:05:01] Caller 1:  
+Kind of thing.
+
+[02:05:02] Dannion Brinkley:  
+Not so much-
+
+[02:05:02] Caller 1:  
 I've always tried to help people ever since.
 
 [02:05:04] Dannion Brinkley:  
-Well,
+Well, here's what-
 
 [02:05:04] Caller 1:  
-Here's the main thing that I got when I got my life review was the instruction to always be kind. Well, I didn't. They seem so important.
+The main thing that I got when I got my life review was the instruction to always be kind.
+
+[02:05:12] Dannion Brinkley:  
+Well, I didn't-
+
+[02:05:13] Caller 1:  
+They seem so important.
 
 [02:05:14] Dannion Brinkley:  
-It's a good thing they didn't show that to me. I'd be depressed all of the time. Oh gosh! But what you learn from the near-death experience and constantly in violation. Yep. But what the near-death experience teaches is just what you're talking about. The near-death experience. When you have a panoramic life review, or you just study people's panoramic life reviews. I was watching where James Redfield put a section in his new book The Celestine Vision about the panoramic life review as the most significant part of the near-death experience. Well, it is that because when you hear people listen to how that works, that you not only see your life pass before you watch it like you're a friend of yours going through stuff that you can do nothing about. You become every person. Then by being doing for the what appears to be being a good nice person, like I'll say me doing hospice, I know I'm going to be those people that I help. I know I'm going to feel the joy of when I go in that room, just like when you go to find something to care about. If it's I do, I choose hospice and I support hospice. But you can be a big brother, you can be a friend to people, you can deliver meals on wheels. I mean, and these are not something you're doing because you're a nice guy. It's a it's something that you can do that automatically sets in focus a system that you learn from the near-death experience. That is true. That you can start using and it will work.
+It's a good thing they didn't show that to me, or I'd be depressed all of the time.
 
-[02:06:49] Caller 1:  
-All right. Well, I appreciate, of course. Thank you.
+[02:05:21] Caller 1:  
+Oh, God!
 
-[02:06:52] Art Bell:  
-And Dannion, I to me, having a panoramic life review that includes feeling what others have felt from you, is the most terrifying thing I could even imagine.
+[02:05:21] Dannion Brinkley:  
+So what you learn from the near-death experience-
+
+[02:05:24] Art Bell:  
+And constantly in violation.
+
+[02:05:28] Dannion Brinkley:  
+Yep. But what the near-death experience teaches is just what you're talking about.
+
+[02:05:34] Caller 1:  
+Mm-hmm.
+
+[02:05:34] Dannion Brinkley:  
+The near-death experience. When you have a panoramic life review, or you just study people's panoramic life reviews.
+
+[02:05:41] Caller 1:  
+Mm-hmm.
+
+[02:05:41] Dannion Brinkley:  
+I was watching where James Redfield put a section in his new book The Celestine Vision about the panoramic life review as the most significant part of the near-death experience. Well, it is that.
+
+[02:05:54] Caller 1:  
+Yeah.
+
+[02:05:54] Dannion Brinkley:  
+Because when you hear people listen to how that works, that you not only see your life pass before you, you watch it like you're a friend of yours going through stuff that you can do nothing about.
+
+[02:06:06] Caller 1:  
+Right.
+
+[02:06:06] Dannion Brinkley:  
+And you become every person.
+
+[02:06:07] Caller 1:  
+Mm-hmm.
+
+[02:06:08] Dannion Brinkley:  
+Then by being doing for the what appears to be being a good nice person, like I'll say me doing hospice, I know I'm going to be those people that I help.
+
+[02:06:19] Caller 1:  
+Mm-hmm.
+
+[02:06:19] Dannion Brinkley:  
+I know I'm going to feel the joy of when I go in that room.
+
+[02:06:22] Caller 1:  
+Right.
+
+[02:06:22] Dannion Brinkley:  
+Just like when you go to find something to care about. If it's I do, I choose hospice and I support hospice. But you can be a big brother, you can be a friend to people, you can deliver meals on wheels.
+
+[02:06:34] Caller 1:  
+Yeah.
+
+[02:06:34] Dannion Brinkley:  
+I mean, and these are not something you're doing because you're a nice guy. It's something that you can do that automatically sets in focus a system.
+
+[02:06:43] Art Bell:  
+Yeah.
+
+[02:06:43] Caller 1:  
+Right.
+
+[02:06:44] Dannion Brinkley:  
+That you learn from the near-death experience. That is true. That you can start using and it will work.
+
+[02:06:49] Art Bell:  
+All right.
+
+[02:06:50] Caller 1:  
+Right.
+
+[02:06:50] Art Bell:  
+Well, I appreciate it, caller. Thank you. And Dannion, I to me, having a panoramic life review that includes feeling what others have felt from you, is the most terrifying thing I could even imagine.
 
 [02:07:08] Dannion Brinkley:  
 Well, I've run through it three times, Art.

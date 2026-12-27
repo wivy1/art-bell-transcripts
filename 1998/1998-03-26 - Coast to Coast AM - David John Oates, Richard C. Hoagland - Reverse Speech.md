@@ -161,7 +161,25 @@ I still maintain I will serve you with life. Clear, David. Not.
 Okay. Well, that's fine. But I guess the point I'm saying is I'm illustrating that here we have reverse speech itself saying that it can help us with our life, and I really do believe that. What reverse speech at its deepest levels taps into what is commonly known as the collective unconscious, the storehouse of knowledge that we all have buried deep inside of us. And just imagine the opportunity to touch that deeper spiritual, even sacred part of it.
 
 [00:14:02] Art Bell:  
-All right, David. Here's the only thing that I worry about. Yep. That either consciously or unconsciously, I mean, for example, you just told us you did 100 hours of work to come up with the reversals we're going to hear tonight. Yep. Okay, 100 hours. That's a long time.
+All right, David. Here's the only thing that I worry about.
+
+[00:14:05] David John Oates:  
+Yep.
+
+[00:14:06] Art Bell:  
+That either consciously or unconsciously, I mean, for example, you just told us you did 100 hours of work-
+
+[00:14:12] David John Oates:  
+Yep.
+
+[00:14:12] Art Bell:  
+To come up with the reversals we're going to hear tonight.
+
+[00:14:15] David John Oates:  
+Yep.
+
+[00:14:15] Art Bell:  
+Okay, 100 hours. That's a long time.
 
 [00:14:18] David John Oates:  
 Yes, it is.
@@ -176,13 +194,43 @@ Yep.
 And it may well be, and I've had a sense that you don't particularly like this president.
 
 [00:14:30] David John Oates:  
-Well, I a place I have not liked him. That is correct.
+Well, I-
+
+[00:14:33] Art Bell:  
+Fair? Is that fair?
+
+[00:14:33] David John Oates:  
+Of late I have not liked him. That is correct.
 
 [00:14:35] Art Bell:  
-Yeah. Okay, it comes through loud and clear. Yep. Now, could you take the Kathleen Willey material and come up either with a series of reversals that would show her to be absolutely telling the truth, or find another series of reversals? She talked for a long time. Yeah. That would show that she was a lying.
+Yeah.
+
+[00:14:35] David John Oates:  
+Yes.
+
+[00:14:36] Art Bell:  
+Okay, it comes through loud and clear.
+
+[00:14:38] David John Oates:  
+Yep.
+
+[00:14:38] Art Bell:  
+Now, could you take the Kathleen Willey material and come up either with a series of reversals that would show her to be absolutely telling the truth, or find another series of reversals? She talked for a long time.
+
+[00:14:56] David John Oates:  
+Yeah.
+
+[00:14:56] Art Bell:  
+That would show that she was, uh, lying?
 
 [00:14:58] David John Oates:  
-I do not believe that that is possible. I believe what is there is what is there, and we've done this in class time and time and time again. We've had different students go out and analyze the same tape from a variety of cross sections of opinions and perspectives, and come back with the same conclusions, the same analysis. All right. I do agree that it is possible, like with any skill or any technique, to let your own bias come into your analysis, and I would be a fool to say that wasn't so.
+I do not believe that that is possible. I believe what is there is what is there, and we've done this in class time and time and time again. We've had different students go out and analyze the same tape from a variety of cross sections of opinions and perspectives, and come back with the same conclusions, the same analysis.
+
+[00:15:20] Art Bell:  
+All right.
+
+[00:15:21] David John Oates:  
+I do agree that it is possible, like with any skill or any technique, to let your own bias come into your analysis, and I would be a fool to say that wasn't so.
 
 [00:15:34] Art Bell:  
 Okay. Well, how sure are you that that is not happening to you?
@@ -1336,22 +1384,85 @@ There was a specific reference in the Pathfinder reversals that we did on the pr
 Yes.
 
 [01:24:10] Richard C. Hoagland:  
-To the goddess going to meet the God. Do you have that one handy? Do you accept the goddess? Do you have that one handy?
+To the goddess.
+
+[01:24:11] David John Oates:  
+Going to meet the God. Oh-
+
+[01:24:14] Richard C. Hoagland:  
+Do you have that one handy?
+
+[01:24:14] David John Oates:  
+Do you accept the goddess? Sorry?
+
+[01:24:16] Richard C. Hoagland:  
+Do you have that one handy?
 
 [01:24:16] David John Oates:  
-I can pull that up real quick, and then I want to play the really we've got two very significant reversals to play after that. All right. I'm pulling this one up right now.
+I can pull that up real quick, and then I want to play the really we've got two very-
+
+[01:24:21] Art Bell:  
+Okay.
+
+[01:24:22] David John Oates:  
+Significant reversals-
+
+[01:24:22] Art Bell:  
+All right.
+
+[01:24:23] David John Oates:  
+To play after that. Let me-
+
+[01:24:23] Art Bell:  
+All right.
+
+[01:24:24] David John Oates:  
+I'm pulling this one up right now.
 
 [01:24:26] Art Bell:  
 I was hoping for a yes or no answer, Richard.
 
 [01:24:28] David John Oates:  
-All right. This is a reversal Richard's talking about. Let's just run a small section forward. That contains a set of basically discrete motion commands. Now this is a very unusual reversal in a scientific context. Did you accept the goddess? Is back in the.
+All right. This is a reversal Richard's talking about. Let's just run a small section forward.
 
-[01:24:49] Michael Malin (reversed recording):  
+[01:24:34] Unknown Speaker 3 (recording):  
+That contains a set of basically discrete motion commands.
+
+[01:24:39] David John Oates:  
+Now this is a very unusual reversal in a scientific context. Did you accept the goddess?
+
+[01:24:45] Unknown Speaker 3 (reversed recording):  
 Did you accept the goddess? Did you accept the goddess?
 
+[01:24:49] David John Oates:  
+This is back in the-
+
+[01:24:49] Unknown Speaker 3 (reversed recording):  
+Did you accept the goddess?
+
+[01:24:50] Art Bell:  
+Did you accept the goddess?
+
+[01:24:52] David John Oates:  
+Did you accept the goddess?
+
+[01:24:53] Art Bell:  
+All right.
+
 [01:24:53] David John Oates:  
-Now let me run you another reversal now on Malin. That's a very very similar theme, and I'm just talking a little bit while I pull this one up. And the overall theme with all these Mars missions that I have done is this undercurrent of a spiritual mission in this whole thing, and this reversal is remarkable. Well, the thing I normally tell them is I'll certainly give it a try, but I can't guarantee that I'm going to get a picture of it. Now this reversal says going to meet your new father in the light. Notice the whole religious spiritual context behind this. Going to meet your new father in the light.
+Now let me run you another reversal now on Malin. That's a very very similar theme, and I'm just talking a little bit while I pull this one up. And the overall theme with all these Mars missions that I have done is this undercurrent of a spiritual mission in this whole thing, and this reversal is remarkable.
+
+[01:25:14] Michael Malin (recording):  
+Well, there's two things. The thing I normally tell them is I'll certainly give it a try, but I can't guarantee that I'm going to get a picture of it.
+
+[01:25:23] David John Oates:  
+Now this reversal says going to meet your new father in the light. Notice the whole religious spiritual context behind this.
+
+[01:25:31] Art Bell:  
+Mm-hmm.
+
+[01:25:31] David John Oates:  
+Going to meet your new father in the light.
 
 [01:25:33] Michael Malin (reversed recording):  
 Did ever heal his father in the light? Did ever heal his father in the light? Did ever heal his father in the light?
@@ -1363,7 +1474,13 @@ You got that?
 I got it all right. I'm just not as good at connecting the metaphors as apparently the two of you are, Richard.
 
 [01:25:47] Richard C. Hoagland:  
-Okay, let me stop here for a second. In forward speech, he's talking about he's going to try to get a picture of the face. Yep. But he cannot guarantee he will get a picture.
+Okay, let me stop here for a second. In forward speech, he's talking about he's going to try to get a picture of the face.
+
+[01:25:55] David John Oates:  
+Yep.
+
+[01:25:55] Richard C. Hoagland:  
+But he cannot guarantee he will get a picture.
 
 [01:25:57] Art Bell:  
 Right.
@@ -1741,10 +1858,10 @@ And I stand by that statement. I stand by it. In other words, I'm asking you tha
 Which one are we talking about?
 
 [01:42:59] Art Bell:  
-The Villard statement about Cydonia. Oh oh
+The Villard statement about Cydonia.
 
-[01:43:04] David John Oates:  
-Sure.
+[01:43:03] David John Oates:  
+Oh, oh, sure. I understand.
 
 [01:43:04] Art Bell:  
 Now see that's the kind of thing I can sink my teeth into, and let's see what the audience thinks.
@@ -1767,14 +1884,17 @@ Here we go.
 [01:43:35] Don Savage (recording):  
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing too.
 
+[01:43:47] Art Bell:  
+Okay.
+
 [01:43:47] David John Oates:  
-Kind of neat things about the face of Mars, and back was very clearly we're involved with Cydonia.
+It's kind of a neat things about the face of Mars, and backwards very clearly we're involved with Cydonia.
 
 [01:43:53] Don Savage (reversed recording):  
-Very loud to Cydonia.
+Very loud to Cydonia. Very loud to Cydonia. Very loud to Cydonia.
 
-[01:43:54] Art Bell:  
-Very loud to Cydonia. Very loud to Cydonia. Now that's what causes my light bulb to go off.
+[01:43:59] Art Bell:  
+Now that's what causes my light bulb to go off.
 
 [01:44:01] Richard C. Hoagland:  
 Right. Well, the difference is you're dealing with technicians, PR people, versus a priest, a high priest. Malin isn't somebody they just brought in off the street. Malin has been involved in this all his professional life, going back through Caltech with other people that he was undergraduate student under, et cetera, et cetera.
@@ -1834,28 +1954,55 @@ I'm not doing that either.
 When you say you don't know, it must be taken in the context of all the other data, the celestial material, the other references to the goddess, her ships, you know. Now go to the next one, all right, David?
 
 [01:45:48] David John Oates:  
-Which one are we talking about? I actually have to target the pictures. One after the nail. Oh, okay, right. Just give me a little bit of time. These are in two separate sub subdirectories. They are okay. All right.
+Which one are we talking about?
+
+[01:45:50] Richard C. Hoagland:  
+"I actually have to target the pictures." One after the Nile.
+
+[01:45:54] David John Oates:  
+Oh, okay, right. Just give me a little bit of time. These are in two separate subdirectories. Here they are. Okay.
+
+[01:46:00] Art Bell:  
+All right.
 
 [01:46:00] Richard C. Hoagland:  
 This is the one that gives me a little hope that we've got something to work with here.
 
 [01:46:04] David John Oates:  
-Oh, now this is the one that we I actually rang you about, and I told Richard on the phone yesterday they're going to make some sort of announcement. They're going to go public with this. Okay, this is the one you're talking about, right? Yep, that's the one. This was before the announcement was made today.
+Oh, now this is the one that we I actually rang you about, and I told Richard on the phone yesterday they're going to make some sort of announcement. They're going to go public with this. Okay, this is the one you're talking about, right?
+
+[01:46:16] Richard C. Hoagland:  
+Yep, that's the one.
+
+[01:46:16] David John Oates:  
+Okay. This is before the announcement was made today.
 
 [01:46:19] Art Bell:  
 All right.
 
+[01:46:19] Linda (recording):  
+Well, let's say-
+
 [01:46:19] Michael Malin (recording):  
-That I got the picture, or that you see, I actually have to target the pictures. So I say, hey, look, we're going to. It looks like the ground track is going over the face. Okay, put that target in.
+You mean that I, that I got the picture?
+
+[01:46:21] Linda (recording):  
+No.
+
+[01:46:21] Michael Malin (recording):  
+Or that I- You see, I actually have to target the pictures. So I say, hey, look, we're going to. It looks like the ground track is going over the face. Okay, put that target in. Okay.
 
 [01:46:31] David John Oates:  
-Okay. Now we got two reversals. First one says they shifted the rocket.
+Now we got two reversals. First one says they shifted the rocket.
 
 [01:46:35] Michael Malin (reversed recording):  
 That's my. Just a little, but it goes slowly.
 
 [01:46:37] David John Oates:  
-I'm sorry, I deleted that one. We're going to do with this one. I found. Who heard? They shifted the rocket. By the way, you didn't hear it because it wasn't there. Okay, this one. The reverse actually says I found the vessel. Better go public. That's my. Just a little, but it goes slowly. That's my. Just a little, but it goes slowly.
+I'm sorry, I deleted that one. We're going to do with this one. I found- Who heard "they shifted the rocket," by the way? You didn't hear it because it wasn't there. Okay, this one. The reverse actually says I found the vessel. Better go public.
+
+[01:46:52] Michael Malin (reversed recording):  
+That's my. Just a little, but it goes slowly. That's my. Just a little, but it goes slowly.
 
 [01:46:56] Art Bell:  
 I hear that.

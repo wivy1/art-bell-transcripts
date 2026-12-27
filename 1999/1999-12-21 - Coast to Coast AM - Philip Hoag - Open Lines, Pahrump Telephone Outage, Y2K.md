@@ -179,13 +179,37 @@ Yeah, I understand. You know, we've had one since Sunday.
 Oh, I know it's been wicked, real bad.
 
 [00:11:36] Caller 2:  
-And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening, looking at the fireworks, looking north. All of a sudden, from the direction of Wheeler Pass Road.
+And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening.
+
+[00:11:51] Art Bell:  
+Hmm.
+
+[00:11:52] Caller 2:  
+Looking at the fireworks.
+
+[00:11:53] Art Bell:  
+Hmm.
+
+[00:11:54] Caller 2:  
+Looking north. All of a sudden, from the direction of Wheeler Pass Road.
 
 [00:12:01] Art Bell:  
 Up toward Las Vegas, in other words.
 
 [00:12:02] Caller 2:  
-Yes. Wheeler Pass Road, looking east. I saw like a green particle beam. Yep. That went over to the Nopah.
+Yes.
+
+[00:12:02] Art Bell:  
+Yeah.
+
+[00:12:03] Caller 2:  
+Wheeler Pass Road, looking east. I saw like a green particle beam.
+
+[00:12:11] Art Bell:  
+Yep.
+
+[00:12:12] Caller 2:  
+That went over to the Nopah.
 
 [00:12:13] Art Bell:  
 Yeah, I've seen it.
