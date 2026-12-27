@@ -320,16 +320,34 @@ Well, I'll call them that for now. You know what the next CME, for instance, wha
 How big is the spike associated with the flares?
 
 [00:31:02] Edward A. Dames:  
-Art, it's not just that there's a series of flares. There is one or two that we have called the kill shot. They are very big. They, in fact, they're so big they were foreseen more than 2,000 years ago in biblical prophecy in terms of the seven seal events, the Revelation. We talked about this before. That's what we're looking at: really serious environmental damage with the loss of atmosphere of lives.
+Art, it's not just that there's a series of flares. There is one or two that we have called the kill shot. They are very big. They, in fact, they're so big they were foreseen more than 2,000 years ago in biblical prophecy in terms of the seven seal events, the Revelation. We talked about this before. That's what we're looking at: really serious environmental damage with the loss of atmosphere and loss of lives.
 
 [00:31:32] Art Bell:  
-All right, so you've determined it's that serious. When you say loss of atmosphere, that's really serious.
+All right, so you've determined it's that serious. When you say loss of atmosphere-
 
-[00:31:39] Edward A. Dames:  
-I mean, I'm saying penetration of ionizing radiation right down through the stratosphere, and that is very serious. Yes. So, Y two the reason that we did not pick up on these Y2K problems was because, and this is fairly imminent now, a series of very energetic events on the sun that will preempt the Y2K problem by causing so much electrical damage to both satellites and to power grids. That's why we never got the Y2K problem.
+[00:31:38] Edward A. Dames:  
+You see-
 
-[00:32:13] Art Bell:  
-And electronic equipment generally would electronic equipment on Earth conceivably be affected? Not just electrical grids with long lines. That's bad enough, but I mean actual electronic equipment on Earth.
+[00:31:39] Art Bell:  
+That's really serious. I mean, that is-
+
+[00:31:40] Edward A. Dames:  
+I'm saying penetration of ionizing radiation right down through the stratosphere, and that is very serious. Yes. So, the reason that we did not pick up on these Y2K problems was because, and this is fairly imminent now, a series of very energetic events on the sun-
+
+[00:32:00] Art Bell:  
+Mm-hmm.
+
+[00:32:00] Edward A. Dames:  
+That will preempt the Y2K problem by causing so much electrical damage to both satellites and to power grids.
+
+[00:32:11] Art Bell:  
+And-
+
+[00:32:11] Edward A. Dames:  
+That's why we never got the Y2K problem.
+
+[00:32:14] Art Bell:  
+And electronic equipment generally. Would electronic equipment on Earth conceivably be affected? Not just electrical grids with long lines. That's bad enough, but I mean actual electronic equipment on Earth.
 
 [00:32:29] Edward A. Dames:  
 I'm not sure yet. I am not sure. I would be speculating. So we'll turn our attention toward that, looking at the series of impacts, the series of solar events, how much damage they will do, and where they will do the damage.
@@ -1301,7 +1319,7 @@ In Mexico. Oh yes, turns out looks like this plasma ball that is flitting back a
 Yes.
 
 [01:34:03] Edward A. Dames:  
-They can poke that through time, space, to a world that they're choosing, and this is standard technology. They can see us, Art, but we can't discern them very readily, and that's the trick. And that is what we found at Project Starman. PSI TECH had identified a place that other civilizations were very attracted to, here in the Hawaiian Islands, very attracted to, and we knew that by. In fact we used a lot of the profits from tape sales to buy equipment to set up after having done the remote viewing to learn how to attract the attention of these other races. We did attract their attention, but we can't see them like they see us, and that is the discovery. We need to illuminate them with the proper energy. We need to shine a flashlight of a certain spectra on them, and when we do, we can see them also. And when we do that, that's when communication can begin. So, for instance, at a certain location in the field that we know they come to, it's about 10 kilometers away from where we have originally Now they are there, and we have to illuminate them. And what we plan to do is to do things like take a diorama of the local universe, let's say our solar system and the neighboring bright stars, and allow them to point out where they are from, which direction, which system, those kinds of things. Of course, if they have the technology to do what they're doing, they probably will come up with a better way to communicate. But this is a first step, and it's a very important one because this is a reflection, it's a projection, and we need to provide the screens and these kinds of screens, a little platform fact, the way it looks in the field, and we will have scientists here in about six months.
+They can poke that through time, space, to a world that they're choosing, and this is standard technology. They can see us, Art, but we can't discern them very readily, and that's the trick. And that is what we found at Project Starman. PSI TECH had identified a place that other civilizations were very attracted to, here in the Hawaiian Islands, very attracted to, and we knew that by. In fact we used a lot of the profits from tape sales to buy equipment to set up after having done the remote viewing to learn how to attract the attention of these other races. We did attract their attention, but we can't see them like they see us, and that is the discovery. We need to illuminate them with the proper energy. We need to shine a flashlight of a certain spectra on them, and when we do, we can see them also. And when we do that, that's when communication can begin. So, for instance, at a certain location in the field that we know they come to, it's about 10 kilometers away from where we have originally set up now. They're there, and we have to illuminate them. And what we plan to do is to do things like take a diorama of the local universe, let's say our solar system and the neighboring bright stars, and allow them to point out where they are from, which direction, which system, those kinds of things. Of course, if they have the technology to do what they're doing, they probably will come up with a better way to communicate. But this is a first step, and it's a very important one because this is a reflection, it's a projection, and we need to provide the screen. And these kinds of screens, a little platform essentially. In fact, the way it looks in the field, and we will have scientists here in about six months.
 
 [01:36:04] Art Bell:  
 Yes, sir.

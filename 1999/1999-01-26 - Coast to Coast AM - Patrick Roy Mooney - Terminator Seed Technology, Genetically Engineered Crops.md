@@ -2524,31 +2524,49 @@ At what times is this person available for interviews? I mean, what if I were to
 Possibly. Possibly. I don't. It's probably like two or three in the morning here now.
 
 [02:59:52] Art Bell:  
-Yeah. Well, does he leave his cell phone on all the time?
+Yeah. Well, does he leave his cell phone on all the time? Well, he-
 
-[02:59:55] Caller 27 (Matt):  
-Well, well, he has a voicemail, and he's with Red Cloud Thunder. Is the name of the group that are tree sitters.
+[02:59:57] Caller 27 (Matt):  
+Well, he has a voicemail, and he's with Red Cloud Thunder is the name of the group that are tree sitters.
 
 [03:00:05] Art Bell:  
-I would love to talk to somebody here, 202 feet in the air. I'll tell you what you do. Either email me.
+I would love to talk to somebody-
+
+[03:00:08] Caller 27 (Matt):  
+Here in Eugene-
+
+[03:00:08] Art Bell:  
+Two hundred-
+
+[03:00:09] Caller 27 (Matt):  
+And-
+
+[03:00:09] Art Bell:  
+202 feet in the air. I'll tell you what you do. Either-
+
+[03:00:12] Caller 27 (Matt):  
+Okay.
+
+[03:00:13] Art Bell:  
+Either email me, or-
 
 [03:00:14] Caller 27 (Matt):  
-I can't do that because I don't own a computer.
+I can't do that because I don't own a computer. I don't even-
 
-[03:00:16] Art Bell:  
+[03:00:17] Art Bell:  
 All right, then. How about a fax machine?
 
 [03:00:18] Caller 27 (Matt):  
-No. Well, I could do that through other sources. I mean, I can get to a fax machine. That's not a problem,
+No. Well, I could do that through other sources. I mean, I can get to a fax machine. That's not a problem.
 
 [03:00:25] Art Bell:  
-Boy.
+Boy. All right.
 
 [03:00:26] Caller 27 (Matt):  
 But I would love to give you his number.
 
 [03:00:28] Art Bell:  
-Hold on a minute. I want the number, so I'm going to arrange something to get the number here. All right?
+All right, hold on a minute. I want the number, so I'm going to arrange something to get the number here. All right?
 
 [03:00:33] Caller 27 (Matt):  
 Okay.
