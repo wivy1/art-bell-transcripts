@@ -284,7 +284,7 @@ It was thousands, all right, thousands of square miles. Now, based on that piece
 All right, this is a very important point, Richard. While we have you, Doctor Van Flandern, does your very strong quote an assessment of the face depend in any way on your hypothesis regarding what would have been the parent planet to Mars. In other words, if we eliminate that hypothesis altogether, do you still, your words still stand regarding the face?
 
 [00:55:48] Tom Van Flandern:  
-Yes, they do. In fact, that's omitted from that probability calculation completely. As I mentioned, the additional factors that come from the exploded planet hypothesis include the evidence that the face is on the equator, that it's correctly oriented, that it can be viewed meaningfully from the other planet. These things are also very unlikely to occur by chance, and are of an a priori nature, and they would add a couple more factors of ten to the improbability of this all happening by chance.
+Yes, they do. In fact, that's omitted from that probability calculation completely. As I mentioned, the additional factors that come from the exploded planet hypothesis include the evidence that the face is on the equator, that it's correctly oriented, that it can be viewed meaningfully from the other planet. These things are also very unlikely to occur by chance, and are of an a priori nature, and they would add a couple more factors of 10 to the improbability of this all happening by chance.
 
 [00:56:30] Art Bell:  
 So we're at the ten or a hundred billion to one level.

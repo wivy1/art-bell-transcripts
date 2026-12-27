@@ -580,7 +580,7 @@ I agree. I mean, UFO incidents, in terms of evidence, in terms of you know peopl
 Of course.
 
 [01:31:00] Nick Pope:  
-And as I say, the assessment, in fact, was that they were higher than background by a factor of about eight to ten. So, although the levels were not high enough to pose any danger to the personnel, they were significant in scientific terms.
+And as I say, the assessment, in fact, was that they were higher than background by a factor of about 8 to 10. So, although the levels were not high enough to pose any danger to the personnel, they were significant in scientific terms.
 
 [01:31:16] Art Bell:  
 Was there any end way that this was attempted to be explained away?

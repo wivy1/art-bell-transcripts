@@ -1074,7 +1074,7 @@ Well, probably about 10 light-years across.
 Oh my God!
 
 [01:57:04] Michio Kaku:  
-We are talking about something that'll stretch across star systems, and its final acceleration may be inside the asteroid belts, where stations inside the asteroid belt concentrate the energy in a circle, and then slam all this energy at a single point, reaching the Planck energy. The Planck energy is a quadrillion times larger than that that'll be attained next year in Geneva, Switzerland, with the Large Hadron Collider.
+We are talking about something that'll stretch across star systems, and its final acceleration may be inside the asteroid belts, where stations inside the asteroid belt concentrate the energy in a circle, and then slam all this energy at a single point, reaching the Planck energy. The Planck energy is 1 quadrillion times larger than that that'll be attained next year in Geneva, Switzerland, with the Large Hadron Collider.
 
 [01:57:31] Art Bell:  
 Right.

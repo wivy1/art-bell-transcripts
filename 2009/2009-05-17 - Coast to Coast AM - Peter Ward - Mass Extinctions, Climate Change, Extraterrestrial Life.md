@@ -1144,7 +1144,7 @@ And nine out of ten of these weather stations have been encroached upon by airpo
 All right. Well, let's go back to your first point about males. Say that again, please.
 
 [02:25:54] Caller 15 (Steve):  
-Yeah. If every male after their first child was required to have a vasectomy, either by stick or carrot, the population of the world would drop down to less than a billion in two generations. But no one will do it for the simple fact that nobody wants their army to be cut by a factor of ten.
+Yeah. If every male after their first child was required to have a vasectomy, either by stick or carrot, the population of the world would drop down to less than a billion in two generations. But no one will do it for the simple fact that nobody wants their army to be cut by a factor of 10.
 
 [02:26:11] Art Bell:  
 Okay, Professor. Comments on any or all of that?

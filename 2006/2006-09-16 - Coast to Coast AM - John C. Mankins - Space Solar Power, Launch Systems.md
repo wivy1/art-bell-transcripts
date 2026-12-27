@@ -734,7 +734,7 @@ Yeah. It's there were some nice studies done a number of years ago with existing
 Right?
 
 [01:35:15] John C. Mankins:  
-That can reduce your improve your mean time between failures by a factor of ten.
+That can reduce your improve your mean time between failures by a factor of 10.
 
 [01:35:21] Art Bell:  
 Wow,

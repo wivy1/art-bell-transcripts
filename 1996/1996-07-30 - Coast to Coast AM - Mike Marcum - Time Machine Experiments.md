@@ -1947,7 +1947,7 @@ Six of the dimensions curled in upon themselves, and we were left with four that
 So you're trying to suggest you cannot generate enough energy.
 
 [01:08:54] Caller 4 (Mark):  
-Well, what most physicists say now, in order to explore hyperspace or time, you need to generate an amount of energy called the Planck energy, or 10 to the 19 billion electron volts, which is about one quadrillion times larger than energies currently available in our accelerators.
+Well, what most physicists say now, in order to explore hyperspace or time, you need to generate an amount of energy called the Planck energy, or 10 to the 19 billion electron volts, which is about 1 quadrillion times larger than energies currently available in our accelerators.
 
 [01:09:15] Art Bell:  
 All right. Well, I appreciate that suggestion, but there are, in fact, indications. If you look at the Philadelphia experiment, if you look at Lazar's work, there are indications that it can be done with much lower voltage if other factors are involved, like this large rotating magnetic field that Madman is talking about. Right, Madman?

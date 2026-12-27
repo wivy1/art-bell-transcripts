@@ -795,7 +795,7 @@ Now there's about 10 magnitudes between the very faintest thing you can see, six
 So then, from point to point, it's a tougher, much larger magnitude scale than, say, the Richter scale for earthquakes.
 
 [00:48:22] Roy A. Tucker:  
-Yeah, I think the. I'm not an expert in seismology. I think the way the Richter scale works is that every number on the magnitude scale corresponds approximately to a factor of ten.
+Yeah, I think the. I'm not an expert in seismology. I think the way the Richter scale works is that every number on the magnitude scale corresponds approximately to a factor of 10.
 
 [00:48:32] Art Bell:  
 Right.

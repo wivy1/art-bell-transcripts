@@ -1022,7 +1022,7 @@ Okay, we took there were four target experiments, and one target experiment mean
 Right.
 
 [00:54:57] William A. Tiller:  
-So the first one was to take highly purified water in equilibrium with air, and the imprint intention was to increase the pH of the water by one full pH unit. Now, in terms of how big is one pH unit? That's a factor of ten of the hydrogen ion concentration. But if you take a human body, we all have a pH level in us. If you move a half a pH point on one side, as you go up, let's say.
+So the first one was to take highly purified water in equilibrium with air, and the imprint intention was to increase the pH of the water by one full pH unit. Now, in terms of how big is one pH unit? That's a factor of 10 of the hydrogen ion concentration. But if you take a human body, we all have a pH level in us. If you move a half a pH point on one side, as you go up, let's say.
 
 [00:55:28] Art Bell:  
 Yes.

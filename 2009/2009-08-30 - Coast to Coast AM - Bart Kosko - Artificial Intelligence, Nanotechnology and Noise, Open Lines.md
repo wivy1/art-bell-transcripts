@@ -343,7 +343,7 @@ It says it's an empirical trend that the number of circuits or logic switches in
 Wow!
 
 [00:49:52] Bart Kosko:  
-Year in and year out. And the thing there, Art, is most of us think more naturally about things increasing in a linear way, not doubling every two years. And so, in a decade, things increase 30-fold. In 20 years, 1,000-fold. In 40 years, that's more than a million-fold, as opposed just to a 40-fold increase or a 10-fold increase.
+Year in and year out. And the thing there, Art, is most of us think more naturally about things increasing in a linear way, not doubling every two years. And so, in a decade, things increase 30-fold. In 20 years, 1,000-fold. In 40 years, that's more than 1 million-fold, as opposed just to a 40-fold increase or a 10-fold increase.
 
 [00:50:11] Art Bell:  
 So you think it can hold for another 10 years?

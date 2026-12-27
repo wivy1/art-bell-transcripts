@@ -1387,7 +1387,7 @@ It dropped dramatically, 16 days. I mean, you know, normally with the kind of cu
 No, no, no, no. What I'm asking here is the entire period of observation. How long has this been going on now? Have you ever seen anything like it before? I'm trying to get a sense of...
 
 [01:33:37] Dean Radin:  
-Ah, so it's gone 1,300 days since August 2000. No, there is there is no other time of such a dramatic drop, and in fact, there's a way to statistically test how often would you see something like this by chance, and we've applied that test to this, and the odds are five thousand to one of seeing this sort of drop in this three and a half year data.
+Ah, so it's gone 1,300 days since August 2000. No, there is there is no other time of such a dramatic drop, and in fact, there's a way to statistically test how often would you see something like this by chance, and we've applied that test to this, and the odds are 5,000 to 1 of seeing this sort of drop in this three and a half year data.
 
 [01:34:01] Art Bell:  
 All right. All right.

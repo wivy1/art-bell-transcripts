@@ -907,7 +907,7 @@ Right. Well, that's kind of the state of the art for amateur radio astronomy tod
 Really?
 
 [01:35:22] H. Paul Shuch:  
-That's our progress. You see, we're making up in digital signal processing power, in computer horsepower, what we lack in antenna capture area, and today's computers, today's home computers are incredible. You know, I have sitting on my desk right now an old, ancient 486, and it outperforms by a factor of a thousand the computers that NASA used to put men on the moon. Only we're not trying to go to the moon. We're trying to reach much further out. And these computers, even the cruddy old computers that we've replaced with our Pentiums, do a wonderful job of sifting through the cosmic static, looking for patterns that the human ear or eye could not detect.
+That's our progress. You see, we're making up in digital signal processing power, in computer horsepower, what we lack in antenna capture area, and today's computers, today's home computers are incredible. You know, I have sitting on my desk right now an old, ancient 486, and it outperforms by a factor of 1,000 the computers that NASA used to put men on the moon. Only we're not trying to go to the moon. We're trying to reach much further out. And these computers, even the cruddy old computers that we've replaced with our Pentiums, do a wonderful job of sifting through the cosmic static, looking for patterns that the human ear or eye could not detect.
 
 [01:36:00] Art Bell:  
 Well, we are presently, Doctor, doing a three-month experiment in sending moving video over the web.

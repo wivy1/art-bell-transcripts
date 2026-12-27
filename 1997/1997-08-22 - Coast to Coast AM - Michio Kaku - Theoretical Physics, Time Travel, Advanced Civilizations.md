@@ -1848,7 +1848,7 @@ Take it or leave it, right? East of the Rockies, you're on the air with Dr. Kaku
 Hi, Harrisburg, Pennsylvania. Yes, sir. Dr. Kaku, explain your analysis of the damaged nuclear reactor at Three Mile Island and how it can go critical again or even melt down.
 
 [03:10:52] Michio Kaku:  
-Yeah, people don't realize that accidents that happen sometimes just keep on going. Like Chernobyl, for example, the reactor actually goes critical when it rains. It went critical last year. I was shocked when the Reuters news wire service carried the story, but there it was. Rainwater will slow down neutrons, and slow neutrons can fission more than fast neutrons, which is you know the opposite of common sense. So when it rains, water seeps into the core at Chernobyl, reflects the neutrons, slows them down, and the chain reaction starts up again. And radiation levels soared by a factor of ten.
+Yeah, people don't realize that accidents that happen sometimes just keep on going. Like Chernobyl, for example, the reactor actually goes critical when it rains. It went critical last year. I was shocked when the Reuters news wire service carried the story, but there it was. Rainwater will slow down neutrons, and slow neutrons can fission more than fast neutrons, which is you know the opposite of common sense. So when it rains, water seeps into the core at Chernobyl, reflects the neutrons, slows them down, and the chain reaction starts up again. And radiation levels soared by a factor of 10.
 
 [03:11:33] Art Bell:  
 Oh my!

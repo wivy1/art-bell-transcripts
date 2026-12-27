@@ -764,7 +764,7 @@ And when it does that, it can release energy, and that's what atomic fission is 
 In terms of kilotonnage or megatonnage or destructive capability, how do we measure the difference between the two kinds of explosions?
 
 [01:08:22] Brian Greene:  
-Yeah, I'm not really an expert, but I believe that you have an increase of energy output by at least, say, a factor of thousand when you're talking about atomic to hydrogen bombs. So,
+Yeah, I'm not really an expert, but I believe that you have an increase of energy output by at least, say, a factor of 1,000 when you're talking about atomic to hydrogen bombs. So,
 
 [01:08:35] Art Bell:  
 Really?

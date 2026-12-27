@@ -1130,7 +1130,7 @@ And one of them will keep still, and the other one we will accelerate at a high 
 By percentage, how much difference would we notice from our perspective, percentage wise?
 
 [01:43:06] Paul J. Steinhardt:  
-It could. The closer you get to the speed of light, the bigger the factor of difference. So you can get a fact- Imagine a factor of ten, hundred, thousand.
+It could. The closer you get to the speed of light, the bigger the factor of difference. So you can get a fact- Imagine a factor of 10, 100, 1,000.
 
 [01:43:18] Art Bell:  
 Wow.
