@@ -268,25 +268,43 @@ And we would also leave behind the reduction of intensity due to pollen, dust, h
 I'm sorry. Who was answering that in what we just heard?
 
 [00:56:21] Stephen Rorke:  
-That was Armstrong and Collins. Armstrong first, Collins second.
+That was Armstrong and Collins.
+
+[00:56:23] Art Bell:  
+Armstrong.
+
+[00:56:23] Stephen Rorke:  
+Armstrong first,
+
+[00:56:24] Art Bell:  
+Armstrong, Collins.
+
+[00:56:24] Stephen Rorke:  
+Collins second.
 
 [00:56:26] Art Bell:  
 My God!
 
 [00:56:27] Stephen Rorke:  
-And the question was asked by Sir Patrick Moore in a press conference.
+And the question was asked by Sir Patrick Moore in a press conference. That was a-
 
 [00:56:32] Art Bell:  
-That I don't remember seeing stars. That's unbelievable.
+"I don't remember seeing stars." That's unbelievable.
 
 [00:56:36] Stephen Rorke:  
-It really is. Yeah. And the source for that, by the way, in case people think I'm finding this here, there, or everywhere, the source for that was the Apollo 11 post flight press conference from Rene's files, labeled August of 1969. This is an indication, by the way, when Rene said in his book NASA Mooned America when he said they said this and here's the source. You know, he would have the book. He would have the video of the press conference. This was not a man dealing in hearsay. To be fair to his thesis, no matter what people may think about its validity.
+It really is. And-
+
+[00:56:36] Art Bell:  
+Unbelievable. Yeah.
+
+[00:56:37] Stephen Rorke:  
+And the source for that, by the way, in case people think I'm finding this here, there, or everywhere, the source for that was the Apollo 11 post flight press conference from Rene's files, labeled August of 1969. This is an indication, by the way, when Rene said in his book NASA Mooned America when he said they said this and here's the source. You know, he would have the book. He would have the video of the press conference. This was not a man dealing in hearsay. To be fair to his thesis, no matter what people may think about its validity.
 
 [00:57:13] Art Bell:  
-No, listen, that's very fair. That's how could they not see stars? You know, I always thought the stars were not in the photographs because obviously the cameras. I mean, anybody who's been outside trying to take pictures of stars knows full well that unless you really do a time exposure, you know, you open the aperture and everything, you're not going to get them. You just don't get them. Any light at all will overwhelm the camera, and you're not going to get something as faint as a star, but to hear an astronaut say, "Yeah, didn't perceive them at all."
+No, listen, that's very fair. That's- How could they not see stars? You know, I always thought the stars were not in the photographs because obviously the cameras. I mean, anybody who's been outside trying to take pictures of stars knows full well that unless you really do a time exposure, you know, you open the aperture and everything, you're not going to get them. You just don't get them. Any light at all will overwhelm the camera, and you're not going to get something as faint as a star, but to hear an astronaut say-
 
-[00:57:50] Stephen Rorke:  
-And this, by the way, is not only in contrast to what professional astronomers would have assured us, but Michael Melvill from a documentary called "Space Tourists." They, I'll remind folks, the Apollo One crew claimed they couldn't see stars on the daylight side of the Moon, and yet in 2004, when one of the first space tourists, Michael Melvill, became the first commercial astronaut aboard SpaceShipOne, he had no problem seeing the stars on the daylight side of the Earth, which, by the way, would have albedo and brightness greater than that of the surface of the Moon. So it's incongruous to say the least, and it seems that from the first Mercury shot, according to Rene, each and every astronaut has been compromised by the stars. These very same stars are clearly visible by test pilots who flew high altitude rocket planes in the 1950s. So a very incongruous record, and this to say nothing of some of the earliest NASA photo fakery, also in NASA Mooned America by Rene and presented on Coast to Coast AM in the photos gallery. We have a zero g and a spacewalk flight compared side by side. It's clearly the same photo which has been retouched, and yet NASA calls them two separate photo numbers and two separate activities.
+[00:57:49] Stephen Rorke:  
+Yeah, didn't perceive them at all. And this, by the way, is not only in contrast to what professional astronomers would have assured us, but Michael Melvill from a documentary called "Space Tourists." They- I'll remind folks, the Apollo 1 crew claimed they couldn't see stars on the daylight side of the Moon, and yet in 2004, when one of the first space tourists, Michael Melvill, became the first commercial astronaut aboard SpaceShipOne, he had no problem seeing the stars on the daylight side of the Earth, which, by the way, would have albedo and brightness greater than that of the surface of the Moon. So it's incongruous to say the least, and it seems that from the first Mercury shot, according to Rene, each and every astronaut has been compromised by the stars. These very same stars are clearly visible by test pilots who flew high altitude rocket planes in the 1950s. So a very incongruous record, and this to say nothing of some of the earliest NASA photo fakery, also in NASA Mooned America by Rene and presented on Coast to Coast AM in the photos gallery. We have a zero g and a spacewalk flight compared side by side. It's clearly the same photo which has been retouched, and yet NASA calls them two separate photo numbers and two separate activities.
 
 [00:59:20] Art Bell:  
 Yeah, I know about that controversy, but to hear Armstrong say what he just said is-we're at a break, Dr. Rorke, and my mouth's hanging open over that one. It's the mouth of Art Bell. My God, the stars! Remember that line, the stars. My guest is Dr. Stephen Rorke, and we are talking about whether or not America ever went to the moon. It's a fascinating discussion. What I'm going to do is I'm going to occupy Dr. Rorke this for this break, this 30 minutes, with some of the audio I know he's got and some additional discussion. At the top of the hour, we're going to open the lines and let all of you hit all the fine points that I know you have. And again, I know there are many of you out there who really believe we didn't go to the moon. Many of you are my friends who believe that and believe it very strongly. So I want to give you a voice, and that'll be coming at the top of the hour. Right now, we'll take a break and be right back with Doctor Rorke.

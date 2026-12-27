@@ -410,10 +410,10 @@ Yes.
 On that show, they had like seven flying saucers going over Mount Rainier.
 
 [00:23:47] Art Bell:  
-Ah, I'm not sure I remember that. I certainly remember you asked for it.
+Ah, I'm not sure I remember that. I certainly remember You Asked for It.
 
 [00:23:51] Caller 5 (Bob):  
-Anyway, what they had is they had the gun film out of F eighty five s. You know, tailing these flying saucers across Mount Rainier.
+Anyway, what they had is they had the gun film out of F-85s. You know, tailing these flying saucers across Mount Rainier.
 
 [00:24:02] Art Bell:  
 Oh, okay.
@@ -428,7 +428,7 @@ Nobody's ever brought this up. I vaguely recall something about objects over Rai
 Well, I think if somebody would try to get back in the archives of that show, you know, you'd have something there that you're looking for.
 
 [00:24:34] Art Bell:  
-All right. I appreciate the call. Thank you. Sure. I remember You Asked for It. Me. I am 52 years old, and I recall that show well. I watched it faithfully every week, as we all did, with a lot of other shows. Wildcard line, you're on the air.
+All right. I appreciate the call. Thank you. Sure. I remember You Asked for It. Dates me. I am 52 years old, and I recall that show well. I watched it faithfully every week, as we all did, with a lot of other shows. Wildcard line, you're on the air.
 
 [00:24:52] Caller 6:  
 Hi. KQMS, Redding, California. Morning. I'm sorry I called you pointy headed yesterday.
