@@ -1084,7 +1084,7 @@ And there's an extremely interesting little postscript about that. I could talk 
 No, no, no, go on, go ahead.
 
 [01:02:47] Nick Pope:  
-Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
+Well, I launched a full investigation. Of course, I enlisted the Defence Intelligence Staff here in the UK who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
 
 So this thing had come back, you know, 3 years later on exactly the same night.
 
@@ -1194,7 +1194,7 @@ I would not say no comment. No, I would answer your question and say, to the abs
 Did you ever have a feeling when you were doing your job, heading up essentially Blue Book in Britain, that you were being a patsy, Nick? Did you ever have that feeling that you were just sort of a, you know, a store dressing that you were there to do what we think Blue Book did, which was to just sort of wash the whole thing away? Did you ever feel like you were being assigned to do that, Nick?
 
 [01:10:16] Nick Pope:  
-I didn't because I was receiving military reports as well as public reports, and I worked very, very closely with the defence intelligence staff and the sorts of people who conspiracy theorists here say must have been doing the real UFO job. Well, in fact, we were in and out of each other's offices all the time.
+I didn't because I was receiving military reports as well as public reports, and I worked very, very closely with the Defence Intelligence Staff and the sorts of people who conspiracy theorists here say must have been doing the real UFO job. Well, in fact, we were in and out of each other's offices all the time.
 
 [01:10:38] Art Bell:  
 Is there any? Let's talk about the triangle for a second.
@@ -1419,7 +1419,7 @@ So these were the sort of security law enforcement cops, basically.
 Yes. I mean, this something of this magnitude obviously can't be just brushed away. Did they actually do radiation readings?
 
 [01:23:01] Nick Pope:  
-They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had come down. Now, these readings were then sent to the Ministry of Defence, and again the defence intelligence staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The defence intelligence staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
+They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had come down. Now, these readings were then sent to the Ministry of Defence, and again the Defence Intelligence Staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The Defence Intelligence Staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
 
 [01:24:04] Art Bell:  
 Sure, of course it is. Since you know the details of the story, one obvious question is: when you see something of this magnitude, you see a craft on the ground. My God, don't you immediately call in the cavalry?
@@ -1849,7 +1849,7 @@ Yeah, that's entirely correct. Yes, there are various things that I can't go int
 Correct. There's no implication through that. I assume you were never briefed at any time during your tenure about the existence or even the possibility of extraterrestrial intelligence outside of our Earth, through physical or tangible or communicative evidence.
 
 [01:56:24] Nick Pope:  
-No, I never had a briefing that said we know these things are real. I never was shown any artifact and was told this came from a craft. Now, I did have a briefing where certainly some people in the defence intelligence staff spoke quite openly about the possibilities of these things being extraterrestrial, but they didn't. That briefing was not given from a point of view of we know, but it was more a speculative look. What else could it be with some of these things.
+No, I never had a briefing that said we know these things are real. I never was shown any artifact and was told this came from a craft. Now, I did have a briefing where certainly some people in the Defence Intelligence Staff spoke quite openly about the possibilities of these things being extraterrestrial, but they didn't. That briefing was not given from a point of view of we know, but it was more a speculative look. What else could it be with some of these things.
 
 [01:57:00] Art Bell:  
 Well, you said there was somebody in your position previous to yourself, right?

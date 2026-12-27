@@ -25,7 +25,7 @@ Oh yes, indeed. Dark in Concord, New Hampshire.
 But this is a very, very timely interview in that finally tomorrow morning, a national network is going to show the nation something that has over unity gain is that correct?
 
 [00:10:57] Eugene Mallove:  
-Yes, they will profile, as you said, the technology of a company that is one of the companies working in cold fusion, clean energy technologies. They have a prototype water heating unit, and can't quite buy it at Kmart yet. But there will be national television. By the way, they have to be absolutely clear about this and accurate. Back in February 7, 1996, on both Good Morning America and Nightline, they also profiled the same company with their earlier technology. They also did Pons and Fleischmann, but here we have a more advanced stage of development that, as long as schedules go according to plan, should appear on Good Morning America this June 11th.
+Yes, they will profile, as you said, the technology of a company that is one of the companies working in cold fusion, Clean Energy Technologies. They have a prototype water heating unit, and can't quite buy it at Kmart yet. But there will be national television. By the way, they have to be absolutely clear about this and accurate. Back in February 7, 1996, on both Good Morning America and Nightline, they also profiled the same company with their earlier technology. They also did Pons and Fleischmann, but here we have a more advanced stage of development that, as long as schedules go according to plan, should appear on Good Morning America this June 11th.
 
 [00:11:51] Art Bell:  
 This is not the Patterson technology, is it?

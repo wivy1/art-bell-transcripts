@@ -3238,7 +3238,7 @@ But he's advocating it in a sense. When when
 No. He said if it were up to him or something.
 
 [03:06:16] Art Bell:  
-Well, all right, but all right. Forget about McDonald's. Let's just take McDonald's out of it and say that he did not say that because he really didn't exactly, but he felt it. You know, he did. And when I went back and I asked him about certain animal liberation front actions, he said, "Yeah." Now that's arson, baby. When you burn down, when you burn down a lab, whether the animals are out of it or not, when you burn down a lab, that is arson.
+Well, all right, but all right. Forget about McDonald's. Let's just take McDonald's out of it and say that he did not say that because he really didn't exactly, but he felt it. You know, he did. And when I went back and I asked him about certain Animal Liberation Front actions, he said, "Yeah." Now that's arson, baby. When you burn down, when you burn down a lab, whether the animals are out of it or not, when you burn down a lab, that is arson.
 
 [03:06:47] Caller 16:  
 I agree with you there, but let me-

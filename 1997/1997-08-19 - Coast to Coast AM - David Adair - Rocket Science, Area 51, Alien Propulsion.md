@@ -2018,7 +2018,7 @@ Which dealt with the shadows. Did you ever see one of those shows?
 I've seen some of the episodes, but I don't know the shadow that that you're referring.
 
 [02:37:30] Caller 7:  
-Okay, the shadows were ships that attacked them that looked like they were alive. And if you can ever see those episodes, because it'd be in rerun, but they had some kind of sentient thing that was operating them. Anyway, space above and beyond that was a similar thing where the aliens were ships that were like alive. In fact, in space above and beyond, they got in the ship and the ship went crazy because it couldn't think like they thought.
+Okay, the shadows were ships that attacked them that looked like they were alive. And if you can ever see those episodes, because it'd be in rerun, but they had some kind of sentient thing that was operating them. Anyway, Space Above and Beyond that was a similar thing where the aliens were ships that were like alive. In fact, in Space Above and Beyond, they got in the ship and the ship went crazy because it couldn't think like they thought.
 
 [02:37:59] David Adair:  
 Yeah, they control the thing. They stuck their arms in the walls or something.

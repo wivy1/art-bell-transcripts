@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the Organized Crime Bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -383,7 +383,7 @@ And and a few other famous. His most recent one is he was Kathy Willett, the lad
 Remember that. Yeah, I remember that.
 
 [00:25:05] James Collier:  
-Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he talked to the FBI and organized crime bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
+Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he talked to the FBI and Organized Crime Bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
 
 [00:25:26] Art Bell:  
 Right.

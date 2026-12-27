@@ -374,7 +374,7 @@ Oh yes, Dr. Brandenburg.
 Yes.
 
 [00:45:39] Art Bell:  
-You have been on NASA's technical advisory committee of technology.
+You have been on NASA's Technical Advisory Committee of Technology.
 
 [00:45:44] John Brandenburg:  
 Yes, several years ago.
