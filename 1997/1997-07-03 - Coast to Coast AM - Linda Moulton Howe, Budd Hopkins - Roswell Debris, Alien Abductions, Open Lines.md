@@ -495,13 +495,19 @@ What is a foo fighter?
 Uh-huh.
 
 [01:09:28] Budd Hopkins:  
-Okay. Well, during World War II, both in the Pacific Theater and the European Theater, American pilots reported these objects coming up near their planes that ranged in size and being quite small, maybe a you know a foot or two across all the way up to very, very large discs. Sometimes they seem to be light. Sometimes they seem to be solid objects, especially at daytime. These things would almost attach themselves to the wing tips of the planes and fly along and then zoom away. And there was a comic strip at the time called Smokey Stover. And one of the sayings in the comic strip was, "Where there's smoke, there's foo," which F E U, the French word for fire. So these things were somehow called foo fighters, and that was spelled F O, usually instead of the French spelling.
+Okay. Well, during World War II, both in the Pacific Theater and the European Theater, American pilots reported these objects coming up near their planes that ranged in size and being quite small, maybe a you know a foot or two across all the way up to very, very large discs. Sometimes they seem to be light. Sometimes they seem to be solid objects, especially at daytime. These things would almost attach themselves to the wing tips of the planes and fly along and then zoom away. And there was a comic strip at the time called Smokey Stover. And one of the sayings in the comic strip was, "Where there's smoke, there's foo," which F E U, the French word for fire. So these things were somehow called foo fighters, and
+
+[01:10:17] Art Bell:  
+I see.
+
+[01:10:18] Budd Hopkins:  
+that was spelled F O O, usually instead of the French spelling.
 
 [01:10:23] Art Bell:  
 So that was the explanation for flying discs then.
 
 [01:10:27] Budd Hopkins:  
-Then exactly, we saw them in a military context, and incidentally, one a couple of things popped into mind from things you mentioned, Art, about this case that I've written about and witnessed. And one is a woman witness on the Brooklyn Bridge, when her car stopped, the engine died, the lights went out, as it as happened to several other cars, and she said, when this thing lit up and she saw these little figures, they looked like little balls from a distance, rolling out of a window, twelve stories up, and then being lifted up into the craft and rotating lights around the craft. She said, you know, but it was so real, it looked fake, and I thought they're making a movie down there. I'm watching a movie being made. She thought this was Steven Spielberg or something.
+Then exactly, we saw them in a military context, and incidentally, one a couple of things popped into mind from things you mentioned, Art, about this case that I've written about and witnessed. And one is a woman witness on the Brooklyn Bridge, when her car stopped, the engine died, the lights went out, as happened to several other cars, and she said, when this thing lit up and she saw these little figures, they looked like little balls from a distance, rolling out of a window, twelve stories up, and then being lifted up into the craft and rotating lights around the craft. She said, you know, but it was so real, it looked fake, and I thought they're making a movie down there. I'm watching a movie being made. She thought this was Steven Spielberg or something.
 
 [01:11:16] Art Bell:  
 What about the woman herself?

@@ -287,7 +287,7 @@ That's true.
 There is no doubt in my mind that bodies were recovered at Roswell. Once we have that in our possession, once we know what's going on based on that, then subsequent cases are not nearly as important, other than their corroborative value. I think this list is put together much in the same way I put together the chronology for a History of UFO Crashes, in that I accepted all the information, looked at all the information, and put it in the book whether I believed it to be accurate or not, because I felt we ought to put that much information out. There's always a possibility I was I had made a mistake. I might think that a case is a hoax or a misidentification, and in fact be wrong about that. So I thought it sort of using the Len Stringfield idea that let's put as much information out there as we can, and maybe it'll key a memory or it'll key something from someone else, and we'll put the whole thing together for us.
 
 [00:20:14] Art Bell:  
-All right. for us. All right. Well, there are two famous now pieces of video. One, the Roswell autopsy, supposed, and the latest being the supposed interrogation of an alien at Area 51, which, by the way, ran on Strange Universe as well. I'm not going to ask you, René, because it's just too tempting to try to get to the top ten, and I know you don't want to give them all away because you got a show to do tomorrow night.
+All right. Well, there are two famous now pieces of video. One, the Roswell autopsy, supposed, and the latest being the supposed interrogation of an alien at Area 51, which, by the way, ran on Strange Universe as well. I'm not going to ask you, René, because it's just too tempting to try to get to the top ten, and I know you don't want to give them all away because you got a show to do tomorrow night.
 
 [00:20:43] René Barnett:  
 Right.
@@ -613,7 +613,19 @@ And isn't that their job? And if they're not going up to look at it, then we bet
 All right. You wrote the History of UFO Crashes. What did you do in the Randle Report, the new book that went beyond that, or that differed from that?
 
 [00:50:55] Kevin Randle:  
-Well, the Randle Report is looking at UFO investigations in the 1990s and how it how UFO investigations operate in the 1990s, and that is how we bring in the Shag Harbour crash from 1967, for example. The investigation by ufologists began in the 1990s, and I think Chris Dyle says that he was inspired by the unsolved mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Moulton Howe. She may not be competent to analyze the metal, but she's the arts part. But she's certainly competent to find the proper authorities to analyze that metal. Sure, sure. And that and that's well. That's one of the things that we've learned in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
+Well, the Randle Report is looking at UFO investigations in the 1990s and how UFO investigations operate in the 1990s, and that is how we bring in the Shag Harbour crash for 1967, for example.
+
+[00:51:10] Art Bell:  
+Ah.
+
+[00:51:10] Kevin Randle:  
+The investigation by ufologists began in the 1990s, and I think Chris Styles says that he was inspired by the Unsolved Mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Howe. She may not be competent to analyze the metal, but she's- the Art's Parts- but she's certainly competent to find the proper authorities to analyze that metal.
+
+[00:52:20] Art Bell:  
+Sure, sure.
+
+[00:52:21] Kevin Randle:  
+And that's one of the things that we've learned in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
 
 [00:52:33] Art Bell:  
 Yeah, but what's driving me nuts is they've done the analysis of Art's Parts, and we know enough. I mean, we've been underway with this for over a year now. It went to Carnegie, it re-radiated, and I forget. I'd have to get the report. 60 times the amount of radiation that should have been coming from it. They at Carnegie in Washington, they've documented that for us. We paid for it, and nobody has been able to duplicate it. Nobody understands it. It's absolutely anomalous. But where have we gone with it? I mean, why hasn't somebody come and said, "My God, you've got something here, some hard physical evidence. It really is but they haven't.
