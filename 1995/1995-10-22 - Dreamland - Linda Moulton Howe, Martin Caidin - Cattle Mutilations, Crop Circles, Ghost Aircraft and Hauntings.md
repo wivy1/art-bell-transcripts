@@ -524,7 +524,7 @@ Now, when they took the ten bodies out of the airplane, it burst into flames wit
 Now, maybe this will take you out of your field, or maybe not. But when you relate these kind of stories about things that have occurred in the air, do you think that odd things like this are more frequent in the world of aviation than they are here on the ground? Because we get a million ghost stories every year. I mean, is it something that just is occurring everywhere, or more frequent in aviation?
 
 [00:53:32] Martin Caidin:  
-It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500. Maybe 500 times, 497 were absolutely calm. The other three were hell on wheels. We came the last time we did this was in a Consolidated PBY Catalina flying boat. We flew a B7. We flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and weather had been perfect all this time.
+It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500 times. 497 were absolutely calm. The other three were hell on wheels. We came- the last time we did this was in a Consolidated PBY Catalina flying boat. We flew a B-seven- we flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and weather had been perfect all this time.
 
 [00:54:42] Art Bell:  
 Yellow,
@@ -937,7 +937,7 @@ Oh, that seems so impossible, and yet you're affirming it.
 I'm confirming it completely. It's just like a B-17 of North Africa that killed the pilot of a German Messerschmitt 109. The pilot was stuck on the controls. The airplane crashed into the B-17. The wing of the German fighter cut the B-17 in half. We have photographs of the airplane still in the air, flying, and you can see daylight through a long jagged tear in the back of the airplane. It turned out that when the airplane flew home, that the tail gunner, frightened for his life, climbed up forward. The airplane got back to its own field and landed. And when it stopped, it broke in half because the only thing that held that airplane together was that one locked door.
 
 [01:22:30] Art Bell:  
-That just seems absolutely impossible.
+That just seems absolutely impossible, but I-
 
 [01:22:32] Martin Caidin:  
 But we've got the photographs of the airplane in the air.
@@ -946,7 +946,7 @@ But we've got the photographs of the airplane in the air.
 I understand.
 
 [01:22:36] Martin Caidin:  
-So the story you got from the man with that fax is 100 true.
+So the story you got from the man with that fax is 100% true.
 
 [01:22:39] Art Bell:  
 All right. I didn't expect that answer, but there you go. All right. I will skip and make this little short. It's from Paul, who flew Boeing 737s, 1,000 hours in the air all around the country. He says, "I'm sure you are well aware there are very few reports from airlines regarding flying saucers and such UFOs, anything we cannot identify. If there's so much of this activity out there, why is it that we professional pilots see so darn little of it and report even less?"

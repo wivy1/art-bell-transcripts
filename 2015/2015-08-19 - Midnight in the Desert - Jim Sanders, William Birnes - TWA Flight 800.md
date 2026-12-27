@@ -887,7 +887,13 @@ Okay, are you now ready?
 Yeah.
 
 [01:17:45] Art Bell:  
-All right, let's do it. We think we are. All right, Bill Birnes, Jim Sanders, and somebody on Skype named Scott.
+All right, let's do it.
+
+[01:17:46] Jim Sanders:  
+We think we are.
+
+[01:17:47] Art Bell:  
+All right, Bill Birnes, Jim Sanders, and somebody on Skype named Scott.
 
 [01:17:53] Caller 1 (Scott):  
 Hello, Art. How am I coming in?
@@ -896,10 +902,40 @@ Hello, Art. How am I coming in?
 Fine, fine. Go right ahead.
 
 [01:17:57] Caller 1 (Scott):  
-All right, great. I just want to tell you that for everybody that is on, that's listening to you, and they do tweets. Also, they wish that you had a fourth hour. Well, I maybe. Oh, I'm sorry, Art, but maybe Phil Hendry could do the fourth hour if you didn't want to do it.
+All right, great. I just want to tell you that for everybody that is on, that's listening to you, and they do tweets. Also, they wish that you had a fourth hour.
+
+[01:18:09] Art Bell:  
+Well, I-
+
+[01:18:09] Caller 1 (Scott):  
+Maybe-
+
+[01:18:10] Art Bell:  
+I have-
+
+[01:18:10] Caller 1 (Scott):  
+Maybe- oh, I'm sorry, Art, but maybe Phil Hendrie could do the fourth hour-
+
+[01:18:15] Art Bell:  
+Yeah.
+
+[01:18:15] Caller 1 (Scott):  
+If you didn't want to do it.
 
 [01:18:16] Art Bell:  
-Yes, maybe he could. You know, I know a lot of people have a question. Yes, go ahead.
+Yes, maybe he could. You know, I-
+
+[01:18:19] Caller 1 (Scott):  
+Well, I have a-
+
+[01:18:19] Art Bell:  
+I know a lot of people want four hours.
+
+[01:18:20] Caller 1 (Scott):  
+I have a- I have a quick question.
+
+[01:18:22] Art Bell:  
+Yes, go ahead.
 
 [01:18:24] Caller 1 (Scott):  
 Just well, I'm very glad to talk to both of your guests. I was wondering, from 1996 to the year 2001, do both of your guests do they believe that the United States technology has advanced so much that 2001, you know, the 9/11, the bombings and the crashings into the buildings were those because advanced technology from the year 1996 to 2001.
@@ -914,10 +950,10 @@ Well, it's simply just they were able to cover up in 1996,
 Right?
 
 [01:19:13] Caller 1 (Scott):  
-But in 2001, it was most obvious. Listening to your two guests, well, I've listened to them previously on other media, but have
+But in 2001, it was most obvious. Listening to your two guests, well, I've listened to them previously on other media, but-
 
 [01:19:27] Art Bell:  
-You seen the video?
+Have you seen the video?
 
 [01:19:29] Caller 1 (Scott):  
 Oh, absolutely, and it's obvious. You know, all of it is obvious.
@@ -1289,7 +1325,19 @@ Yeah. Let me talk. First of all, I'm native from Bakersfield. Graduated from E.B
 What I'm talking about, having spent 35 years at all the big TV networks, you can pixelize a video in an original video. What I'm seeing on the site is an additive, a different stream. Either the camera operator had a dirty tape and was the previous story, but the pixelization has nothing to do with that original image. It's something else.
 
 [01:37:18] Art Bell:  
-All right. Well, Christie is on the computer saying, "Art, your caller's wrong. I live video production and post production for 20 years now. Your last caller saying let me finish let me finish let me finish I'll just turn you down and finish your last caller saying the distorted pixels are a second source is wrong. Now now I'm finished.
+All right. Well, Christie is on the computer saying, "Art, your caller's wrong. I live video production and post production for 20 years now. Your last caller saying-"
+
+[01:37:31] Caller 8:  
+... 20 years now...
+
+[01:37:31] Art Bell:  
+"Saying-" Let me finish. Let me- let me finish. Let me finish or I'll just turn you down and finish. "Your last caller saying the distorted pixels are a second source is wrong."
+
+[01:37:45] Caller 8:  
+How do you figure?
+
+[01:37:45] Art Bell:  
+Now, now I'm finished.
 
 [01:37:47] Caller 8:  
 I see a little Hawaiian girl.
