@@ -140,10 +140,16 @@ Now back to Brian Shock, and Brian, welcome back.
 Yes.
 
 [00:26:02] Art Bell:  
-Let us finish up with the spiritual aspect of this. I would not really expect you to have any answers to these questions, but if somebody can come back after 100 years, would you dare to suggest that means that they really never went anywhere at all when they died? That what they are-the cells, they are the memories, the neurons that fire in their brain-that you would reanimate-that's what they are, and it would suggest to many people that when you're dead. You want to venture into that territory?
+Let us finish up with the spiritual aspect of this. I would not really expect you to have any answers to these questions, but if somebody can come back after 100 years, would you dare to suggest that means that they really never went anywhere at all when they died? That what they are-the cells, they are the memories, the neurons that fire in their brain-that you would reanimate-that's what they are, and it would suggest to many people that when you're dead, you're dead. You want to venture into that territory?
 
 [00:26:49] Brian Shock:  
-Well, I'll venture into the territory personally speaking. Okay, I wouldn't want to speak for our members, and I wouldn't want to necessarily speak for the organization on this matter, but I'd have to say that from my studies, from my experience, yes, it seems to me that we are physical beings; that the important parts of us are encoded in the neurons in our brains, are objects of matter and energy rather than a spiritual element. But again, that's just me. I happen to feel this way, and everyone is welcome to disagree with me.
+Well, I'll venture into the territory personally speaking.
+
+[00:26:53] Art Bell:  
+Okay.
+
+[00:26:54] Brian Shock:  
+I wouldn't want to speak for our members, and I wouldn't want to necessarily speak for the organization on this matter, but I'd have to say that from my studies, from my experience, yes, it seems to me that we are physical beings; that the important parts of us are encoded in the neurons in our brains, are objects of matter and energy rather than a spiritual element. But again, that's just me. I happen to feel this way, and everyone is welcome to disagree with me.
 
 [00:27:32] Art Bell:  
 Well, I'm sure they will. Anyway, we'll leave that now and tackle some other aspects of this. When you do what you're talking about, having done your brain or your body being frozen with cryonics, you in essence are traveling in time. Let us say that you're correct, and I think you might be. The way things are going with cloning and all the rest of it, we're making incredible advances. Let's say you come back in 100 years. Effectively, that's time travel.
@@ -809,10 +815,10 @@ I clearly recognized it because I have a copy myself.
 Oh, that's great. But yeah, we try to help the media whenever possible. We understand that television shows and films are going to portray cryonics in the most entertaining way they can. That's their job to be entertaining, and if we can make it any more accurate, certainly we're happy to do that. But we don't feel really bad if they go off and do something like Mister Freeze in Batman and Robin, which incidentally I talked to Schumacher Productions, the art department, on that about that as well. And as far as I can tell, they didn't use any of my advice at all.
 
 [01:24:47] Caller 3:  
-I'm wondering, other than the other aspects that don't have to do with the actual science and technology of cryonics was the for those who may have seen it was the depiction of the dewars in the X-Files accurate? Do would you say? Would you call it technically correct?
+I'm wondering, other than the other aspects that don't have to do with the actual science and technology of cryonics, was the depic- for those who may have seen it, was the depiction of the dewars in the X-Files accurate, do- would you say? Was it- would you call it technically correct?
 
 [01:25:01] Brian Shock:  
-Let me see. I've actually talked to the X-Files on two or three occasions. I remember one show early on. I haven't watched it all that much recently, but in the first season, I think they did a show on cryonics. They weren't terribly accurate, although I sort of admired them. I thought they looked very good, quite useful. Actually, our dewars are much larger, I believe, than what they had. We need to conserve liquid nitrogen as much as possible, and so we try to keep the patients as compact container as we can, so it's like four people per dewar, and so in that sense they didn't look terribly accurate. Although as large steel cylinders, I guess they were.
+Let me see. They've- I've actually talked to the X-Files on two or three occasions. I remember one show early on. I haven't watched it all that much recently, but in the first season, I think they did a show on cryonics. They weren't terribly accurate, although I sort of admired them. I thought they looked very good, quite useful. Actually, our dewars are much larger, I believe, than what they had. We need to conserve liquid nitrogen as much as possible, and so we try to keep the patients as compact container as we can, so it's like four people per dewar, and so in that sense they didn't look terribly accurate. Although as large steel cylinders, I guess they were.
 
 [01:25:50] Caller 3:  
 Finally, other than Doctor Leary, without violating the confidentiality of your patients, is there anyone a public figure whose endorsement's been given to cryonics? You know, someone who says yes, I'm going to do this. I know Durk Pearson and Sandy Shaw got a big push out of the fact that Clint Eastwood announced he was using their life extension supplement some years ago. I was wondering if someone had made a similar announcement or was wanting to make a similar announcement with regard to Alcor or some other cryonics.
