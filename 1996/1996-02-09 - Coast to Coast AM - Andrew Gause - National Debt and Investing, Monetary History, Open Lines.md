@@ -44,7 +44,7 @@ So people are doing both at the same time. They're jumping into the market becau
 Well, basically, what's going on, Art, is we don't have a closed sum game, and the reason for the run-up in gold and the reason for the run-up in the stock market is all this fresh money that came into the market as a result of Treasury Secretary Rubin's shenanigan by taking the money from the civil service trust funds and converting it into instant money. If one
 
 [00:05:17] Art Bell:  
-Is that legal,
+Is that legal?
 
 [00:05:18] Andrew Gause:  
 Well, yes,

@@ -1286,7 +1286,7 @@ Yeah.
 All right. Now this was the place that I- this is me as honest as I know how to be. This was the place where I felt, and as this being came closer to me, I have, after 25 years, I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
 
 [01:32:43] Art Bell:  
-But we can't picture love. But you can't. I mean, we understand the emotion, love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms,
+But we can't picture love. But you can't. I mean, we understand the emotion, love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
 
 [01:33:00] Dannion Brinkley:  
 Yeah. When you see your baby walk for the first step,

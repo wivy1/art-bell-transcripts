@@ -1064,7 +1064,7 @@ Okay, Stan, I've got a question. If these temperatures in the ocean, which are t
 Well, Pacific is a big place.
 
 [02:01:26] Art Bell:  
-All right. What is the largest difference that you observe right now,
+All right. What is the largest difference that you observe right now?
 
 [02:01:31] Stan Deyo:  
 I think at the moment around 11 to 12 degrees Fahrenheit. But it goes off the scale in some places, so we have no idea how far over the scale it went.

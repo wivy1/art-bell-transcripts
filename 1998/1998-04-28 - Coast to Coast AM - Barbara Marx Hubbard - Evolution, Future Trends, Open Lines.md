@@ -38,7 +38,7 @@ Our Cousin Brucie. 77 WABC. Remember that?
 Well, I'm not sure about that one.
 
 [00:05:03] Art Bell:  
-It's ingrained in my brain. Anyway, welcome to the program. You are, I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist,
+It's ingrained in my brain. Anyway, welcome to the program. You are, I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist?
 
 [00:05:16] Barbara Marx Hubbard:  
 Yes, yes, that's right. You know, well, for me, futurism is just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there? So it's a basic human consciousness, really.

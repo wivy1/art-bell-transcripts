@@ -2156,7 +2156,7 @@ So it's a last resort.
 Yes, it is.
 
 [02:23:11] Art Bell:  
-Is this the opinion that you find when you talk to other people there in Missoula,
+Is this the opinion that you find when you talk to other people there in Missoula?
 
 [02:23:15] Caller 18 (Bill):  
 Absolutely.

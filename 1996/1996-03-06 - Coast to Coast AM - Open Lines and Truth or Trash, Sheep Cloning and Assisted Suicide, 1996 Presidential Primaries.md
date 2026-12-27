@@ -2017,7 +2017,7 @@ Hey Pookie, tired of the same old "let's trash the government and the politician
 Yes.
 
 [02:01:16] Art Bell:  
-All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us,
+All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us?
 
 [02:01:25] Caller 44:  
 I think it's true. There's too much terror in her voice not to be.

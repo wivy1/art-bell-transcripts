@@ -737,7 +737,7 @@ Wow.
 Yeah. So that is
 
 [01:35:45] Art Bell:  
-Is it your impression that this individual simply used what happened with the World Trade Center and the Pentagon and all the rest of it as a catalyst with reference to a time to act, or had it already been planned for about that time,
+Is it your impression that this individual simply used what happened with the World Trade Center and the Pentagon and all the rest of it as a catalyst with reference to a time to act, or had it already been planned for about that time?
 
 [01:36:01] Edward A. Dames:  
 I think the aforementioned, the first point, that he used it as a target of opportunity. He had the stuff, he had the anthrax, and was waiting for an excuse to use it, and saw that as a cover, a possible decoy, and to take some of the attention that would ordinarily be drawn to a singular act like that that was now spread out all over the place because the authorities were searching for so many things.

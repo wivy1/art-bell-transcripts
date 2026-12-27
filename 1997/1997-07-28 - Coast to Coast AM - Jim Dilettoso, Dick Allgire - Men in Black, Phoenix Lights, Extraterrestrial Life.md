@@ -2724,7 +2724,7 @@ Hi. I was. I'm a ham radio operator out here.
 All right for you.
 
 [02:47:11] Caller 35 (John):  
-And I was wondering, do you listen to these guys out on 75 meters on 3894.5,
+And I was wondering, do you listen to these guys out on 75 meters on 3894.5?
 
 [02:47:16] Art Bell:  
 3894.5. Oh, there's a bunch of them down there. 3894.5.
