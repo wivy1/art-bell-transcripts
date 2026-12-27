@@ -410,7 +410,7 @@ Listening to you at the moment on KTRH.
 Yes, sir.
 
 [00:34:31] Caller 9 (Steve):  
-I am almost fifty, and a couple weeks ago, finally had my very first ghost experience.
+I am almost 50, and a couple weeks ago, finally had my very first ghost experience.
 
 [00:34:40] Art Bell:  
 Huh. What happened?

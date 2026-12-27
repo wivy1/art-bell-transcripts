@@ -800,10 +800,10 @@ And is this gentleman that wrote the letter? Is he? Is he where you can call him
 Well, no, he left me a pager number, and I called that pager number a few hours ago and left my private number. And I'm waiting to hear from this man. And when I do, if I can talk him into it, obviously I'm going to arrange to try to get him on the air. And I hope that what's going on out there is not as frightening as he suggests that it is. But it wouldn't surprise me. I, you know, there was a day. How old are you, Merle?
 
 [01:28:06] Merle Haggard:  
-I'm sixty. I'll be sixty-one.
+I'm 60. I'll be 61.
 
 [01:28:08] Art Bell:  
-All right. Well, I'm going to be fifty-three pretty soon. But and you would even more than me remember this when we were young. Even though we didn't know everything our government did, we were innocent, and we believed them for the most part. I mean, I used to believe the FBI when they'd come out. I believed the FBI when they'd say something.
+All right. Well, I'm going to be 53 pretty soon. But and you would even more than me remember this when we were young. Even though we didn't know everything our government did, we were innocent, and we believed them for the most part. I mean, I used to believe the FBI when they'd come out. I believed the FBI when they'd say something.
 
 [01:28:30] Merle Haggard:  
 Their integrity was above reproach.

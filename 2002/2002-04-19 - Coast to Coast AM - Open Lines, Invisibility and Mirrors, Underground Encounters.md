@@ -1782,7 +1782,7 @@ And I never realized that other people had this thing happen to them about you k
 Oh.
 
 [01:50:15] Caller 22 (Trace):  
-The first time it happened to me, I was twelve, and you know the old-fashioned dressing tables.
+The first time it happened to me, I was 12, and you know the old-fashioned dressing tables.
 
 [01:50:20] Art Bell:  
 Oh, sure.

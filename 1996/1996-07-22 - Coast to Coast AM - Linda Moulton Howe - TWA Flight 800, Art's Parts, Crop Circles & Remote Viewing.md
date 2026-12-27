@@ -3797,7 +3797,7 @@ Yes, I did.
 Incredible.
 
 [02:57:45] Caller 49:  
-But I do have this to say about him: that well, my father is now sixty-one, and when he was a teenager, he was in, well, he was in a school for boys, and because he joined the Arkansas National Guard, and got away with it for about eight months before he got caught, and then he got caught and went to Gibault School for Boys. Well, when he was there, I've heard this story several times from my dad. One of his fellow, I guess, inmates was Charles Manson, and as a teenager, he always had a dictionary, and he was reading that book from, I guess, front to back. He was always studying the dictionary.
+But I do have this to say about him: that well, my father is now 61, and when he was a teenager, he was in, well, he was in a school for boys, and because he joined the Arkansas National Guard, and got away with it for about eight months before he got caught, and then he got caught and went to Gibault School for Boys. Well, when he was there, I've heard this story several times from my dad. One of his fellow, I guess, inmates was Charles Manson, and as a teenager, he always had a dictionary, and he was reading that book from, I guess, front to back. He was always studying the dictionary.
 
 [02:58:42] Art Bell:  
 Yes. What is your? What is the point?

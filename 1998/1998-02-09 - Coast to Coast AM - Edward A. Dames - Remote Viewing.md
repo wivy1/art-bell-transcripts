@@ -1148,7 +1148,7 @@ And second one is, what kind of role, if any, in your opinion, does prayer take 
 All right, the last, first, really good question: prayer. I remember one time we had you on the air with Father Malachi Martin, and we talked a lot about spiritual things and remote viewing. Ed, how does prayer enter into it?
 
 [01:48:16] Ed Dames:  
-Well, it acts as a switch if one is well connected. That it is very effective. I mentioned often before that I'm a firm believer in angels because if you remote view them, that idea you get a plethora of data. The way, let me answer it this way: I'm almost fifty, and I don't know how much longer I'll have to live. I haven't remote viewed my own death. There's certain things I want to do, but one of the search terms that I decided to use one day was the idea of a divine will.
+Well, it acts as a switch if one is well connected. That it is very effective. I mentioned often before that I'm a firm believer in angels because if you remote view them, that idea you get a plethora of data. The way, let me answer it this way: I'm almost 50, and I don't know how much longer I'll have to live. I haven't remote viewed my own death. There's certain things I want to do, but one of the search terms that I decided to use one day was the idea of a divine will.
 
 [01:49:00] Art Bell:  
 Divine will.

@@ -1888,7 +1888,7 @@ Oh, I was heartbroken.
 Oh, that-that you know that-that could truly scar a 16-year-old for life.
 
 [01:26:41] Caller 21:  
-Well, I'm thirty now, and I've survived it. I'm married happily, and-
+Well, I'm 30 now, and I've survived it. I'm married happily, and-
 
 [01:26:46] Art Bell:  
 You told your husband about this?
@@ -3187,10 +3187,10 @@ Yeah. So hours go by and he won't let me out of the chair. And I see a picture o
 How old were you?
 
 [02:21:29] Caller 35 (Kathy):  
-I was about thirty-eight.
+I was about 38.
 
 [02:21:32] Art Bell:  
-Thirty-eight. All right.
+38. All right.
 
 [02:21:34] Caller 35 (Kathy):  
 And so I sit in the chair all night, and in the morning, he never-he appears to be asleep, but obviously he's never asleep because if I move, he's right on top of it, and he says, "Don't get up, don't move."

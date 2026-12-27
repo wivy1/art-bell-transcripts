@@ -1757,10 +1757,10 @@ I was in the ninth grade, and I was doing a report on poltergeists, and one nigh
 Well, let's see. You were in ninth grade. You were how old?
 
 [01:30:26] Caller 2 (Michelle):  
-Grade nine. So I was what, fifteen, sixteen,
+Grade nine. So I was what, 15, 16,
 
 [01:30:29] Art Bell:  
-Fourteen, fifteen?
+14, 15?
 
 [01:30:30] Caller 2 (Michelle):  
 Yeah.

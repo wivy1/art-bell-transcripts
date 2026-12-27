@@ -149,10 +149,10 @@ My youngest was five.
 Five.
 
 [00:13:33] Lori Toye:  
-And she's fourteen now.
+And she's 14 now.
 
 [00:13:35] Art Bell:  
-Fourteen now. Well, okay. Well, so that she wouldn't have had much to say about it at the time, or thought too much about it, I'm sure. What about your husband?
+14 now. Well, okay. Well, so that she wouldn't have had much to say about it at the time, or thought too much about it, I'm sure. What about your husband?
 
 [00:13:41] Lori Toye:  
 I wasn't married at the time.
@@ -1037,7 +1037,7 @@ They know the truth.
 They know the truth, and they'll stand up for what they believe, and they don't care what you say. If they don't agree with you, they're more than happy to tell you that they have a lot more chutzpah than we ever had.
 
 [01:31:38] Art Bell:  
-At seventeen, I was a hormone on two legs.
+At 17, I was a hormone on two legs.
 
 [01:31:41] Caller 4:  
 Right, but these kids aren't all like that. They're very knowledgeable, and they already see through the illusion of authorities. Oh, definitely. If they think you're wrong, even though they know they're going to lose the car keys, they'll tell you're wrong. I don't believe that. I don't go along with that. You're wrong, and I wouldn't even try doing that.

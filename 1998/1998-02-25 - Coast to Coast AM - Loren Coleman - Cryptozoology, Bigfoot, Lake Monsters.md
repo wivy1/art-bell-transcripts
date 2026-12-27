@@ -1424,7 +1424,7 @@ Oh, I see. All right.
 I got you. All right.
 
 [01:34:51] Caller 12 (Martha):  
-Okay. So I went outside and, not knowing what people look like, I picked berries. And these were what I think they are vegetarians, and these were plum bushes, wild plum bushes. And at that time there was hardly any food. I'm seventy-seven. That's when I was about 10 years old.
+Okay. So I went outside and, not knowing what people look like, I picked berries. And these were what I think they are vegetarians, and these were plum bushes, wild plum bushes. And at that time there was hardly any food. I'm 77. That's when I was about 10 years old.
 
 [01:35:17] Art Bell:  
 Yes, ma'am.

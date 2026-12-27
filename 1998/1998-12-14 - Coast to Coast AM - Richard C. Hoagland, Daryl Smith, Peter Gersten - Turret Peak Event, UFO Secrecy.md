@@ -698,7 +698,7 @@ A little bit about myself. I'm a double Pisces. My sun and moon are in Pisces. I
 Uh huh.
 
 [00:43:13] Peter Gersten:  
-Both my parents are dead. I have two children. One is twelve, and one is twenty seven. He's doing his second year residency in Indianapolis. I got involved in UFOs professionally in 1977 when I represented Ground Saucer Watch in a lawsuit against the Central Intelligence Agency for UFO documents.
+Both my parents are dead. I have two children. One is 12, and one is 27. He's doing his second year residency in Indianapolis. I got involved in UFOs professionally in 1977 when I represented Ground Saucer Watch in a lawsuit against the Central Intelligence Agency for UFO documents.
 
 [00:43:36] Art Bell:  
 Well, actually, you're rushing ahead a little bit. In other words, the audience did not know you are a trial attorney of some sort.
@@ -1749,7 +1749,7 @@ Yeah, it's not. I got. It's funny because I had to do two non-UFO updates on Sun
 Ah.
 
 [01:55:09] Peter Gersten:  
-She's only twelve. Because she publishes an online magazine called a Girls World Design, and she has over 2,000 subscribers, and she's only twelve. So I asked everybody to vote for her, since she was nominated. And you, and this is an interesting story because the manager, the executive of the company that has the website emailed me this morning that she was very upset because in the box when you vote for my daughter you have to write comments why. Some of my members had written, "I am voting for her so I won't be abducted by ETs." I'm voting for her so that ETs won't move into my neighborhood and cause the real estate values to decrease.
+She's only 12. Because she publishes an online magazine called a Girls World Design, and she has over 2,000 subscribers, and she's only 12. So I asked everybody to vote for her, since she was nominated. And you, and this is an interesting story because the manager, the executive of the company that has the website emailed me this morning that she was very upset because in the box when you vote for my daughter you have to write comments why. Some of my members had written, "I am voting for her so I won't be abducted by ETs." I'm voting for her so that ETs won't move into my neighborhood and cause the real estate values to decrease.
 
 [01:55:53] Art Bell:  
 I see. Well, most politicians don't much care how they get their votes.

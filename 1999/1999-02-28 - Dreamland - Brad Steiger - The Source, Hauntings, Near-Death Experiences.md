@@ -852,7 +852,7 @@ Both in the basement and in the garage. This girl was under great stress because
 Yes.
 
 [01:48:16] Brad Steiger:  
-And again, that could certainly because she was only probably sixteen, I would think.
+And again, that could certainly because she was only probably 16, I would think.
 
 [01:48:24] Art Bell:  
 All right, Brad, hold it right there. We are once again at the top of the hour. Brad Steiger is my guest. Yikes! This is Dreamland.

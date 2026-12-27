@@ -222,7 +222,7 @@ Okay. Last night, I had a dream. I had the same dream four times in a row, the e
 I wouldn't even go to a movie that many times.
 
 [00:29:24] Caller 3 (Greg):  
-I know it was strange. You know, I'm forty. This has never happened to me before. So what was it? Okay, but after four times, I still can't recall the real exact details. Maybe if I was writing them down,
+I know it was strange. You know, I'm 40. This has never happened to me before. So what was it? Okay, but after four times, I still can't recall the real exact details. Maybe if I was writing them down,
 
 [00:29:38] Art Bell:  
 Well, but there's two ways to do it. One is to write it down, and the other is to do what I've been doing. I probably should have been writing it down, but instead I tell my wife right away all the details, and you know, reciting that out loud causes me to remember it.

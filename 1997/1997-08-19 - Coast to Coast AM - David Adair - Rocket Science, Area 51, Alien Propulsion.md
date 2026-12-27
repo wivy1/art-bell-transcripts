@@ -68,7 +68,7 @@ Liquid hydrogen, liquid oxygen.
 Oh, you had it all.
 
 [00:13:18] David Adair:  
-Oh, it was all there, and I'd work during the day and help my dad, and I would. By time I was twelve, I could overhaul a four twenty six Chrysler Hemi by myself in about three and a half hours. That's pretty fast, but-
+Oh, it was all there, and I'd work during the day and help my dad, and I would. By time I was 12, I could overhaul a four twenty six Chrysler Hemi by myself in about three and a half hours. That's pretty fast, but-
 
 [00:13:31] Art Bell:  
 Yes.

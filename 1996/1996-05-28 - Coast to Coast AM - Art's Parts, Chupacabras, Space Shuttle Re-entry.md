@@ -214,7 +214,7 @@ Ah, a splinter. They've been in a group.
 I guess it would be schism, really.
 
 [00:30:07] Caller 3 (Steve):  
-Yeah, they have all been excommunicated. You know, we know the LDS Church or whatever spinoff they would call that, but they believe that a woman is a woman at fourteen or at twelve, and then a man is a man at fourteen and the marrying age.
+Yeah, they have all been excommunicated. You know, we know the LDS Church or whatever spinoff they would call that, but they believe that a woman is a woman at 14 or at 12, and then a man is a man at 14 and the marrying age.
 
 [00:30:29] Art Bell:  
 All right. Well, tell us what happened when you went to Montana. Were you able to get in? Were you able to see them? What did the FBI say? What happened?

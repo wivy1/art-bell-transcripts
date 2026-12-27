@@ -11,7 +11,7 @@ Charles T. Tart, PhD, the first holder of the Bigelow Chair of Consciousness Stu
 It's a pleasure to be here, Art.
 
 [00:02:40] Art Bell:  
-I never got to the colleges that you did, but I was a ham at twelve, and I had my first class at thirteen, and I'm still a ham, active by the way. Are you?
+I never got to the colleges that you did, but I was a ham at 12, and I had my first class at 13, and I'm still a ham, active by the way. Are you?
 
 [00:02:51] Charles T. Tart:  
 No, I'm not active anymore. I've been too busy to have time to talk, unfortunately.

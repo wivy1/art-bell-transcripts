@@ -2943,7 +2943,7 @@ Let me ask you this, ma'am.
 Okay.
 
 [02:29:50] Mr. Fidget:  
-If you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were ten, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were sixteen. You spent 10 years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
+If you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were 10, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were 16. You spent 10 years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
 
 [02:30:10] Caller 18 (Marcia):  
 Oh, I tell you what. Ah, that almost describes my husband's life.

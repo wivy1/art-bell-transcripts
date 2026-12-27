@@ -935,7 +935,7 @@ And I'd like to ask your guest a question. Well, first of all, I want to say you
 Okay.
 
 [01:27:49] Caller 3 (Wanda):  
-I own my own home, and I've been one of these people that was very diligent to make sure I paid all my bills and I don't owe anyone anything. And I would like to ask what Mr. North's advice would be for a person who I'm fifty, and I own my own home, I don't owe anyone anything, and I have a very limited cash flow.
+I own my own home, and I've been one of these people that was very diligent to make sure I paid all my bills and I don't owe anyone anything. And I would like to ask what Mr. North's advice would be for a person who I'm 50, and I own my own home, I don't owe anyone anything, and I have a very limited cash flow.
 
 [01:28:14] Art Bell:  
 Okay.

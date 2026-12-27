@@ -1807,10 +1807,10 @@ Yeah, it was bone or cartilage or something. It was kind of neat. That that you 
 You're right. You are weird. Now, how old are you now?
 
 [01:40:21] Caller 16:  
-I'm thirty-seven.
+I'm 37.
 
 [01:40:22] Art Bell:  
-Thirty-seven. Now, when did how long were you eating rocks?
+37. Now, when did how long were you eating rocks?
 
 [01:40:27] Caller 16:  
 Well, I stopped. My mother made me stop after a while, but I would say for about a week or so.

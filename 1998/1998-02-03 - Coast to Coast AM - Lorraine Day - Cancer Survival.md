@@ -146,7 +146,7 @@ Right.
 And I lead a very, very, very stressful life. Just for my own comfort. Are there some people who virtually thrive on stress? In other words, for them, it is actually a healthy thing that contributes to their overall health, and does not end up killing them.
 
 [00:14:03] Lorraine Day:  
-No. There is not. No. There are no exemptions. There are no exemptions. Our bodies were not meant to stand this kind of stress. I thought I was invulnerable. I laughed at other people who couldn't work like I did. I was wrong. I hit the wall. Sooner or later, anybody who lives that kind of life will hit the wall. Now, depending on how well your early life was, in fact, how well you ate and all of that, you may last longer. I lasted till I was about fifty-three until I hit the wall. But the point is, you were sooner or later, you're going to hit the wall. You abuse your body. If you take your car out, I don't care how good your car is. If you drive it 120 miles, 12 hours, 120 miles an hour, 12 hours every day with no maintenance, sooner or later, it will stop.
+No. There is not. No. There are no exemptions. There are no exemptions. Our bodies were not meant to stand this kind of stress. I thought I was invulnerable. I laughed at other people who couldn't work like I did. I was wrong. I hit the wall. Sooner or later, anybody who lives that kind of life will hit the wall. Now, depending on how well your early life was, in fact, how well you ate and all of that, you may last longer. I lasted till I was about 53 until I hit the wall. But the point is, you were sooner or later, you're going to hit the wall. You abuse your body. If you take your car out, I don't care how good your car is. If you drive it 120 miles, 12 hours, 120 miles an hour, 12 hours every day with no maintenance, sooner or later, it will stop.
 
 [00:15:01] Art Bell:  
 For sure.
@@ -562,7 +562,7 @@ I just wanted to make a comment to Doctor Day. For one, congratulations on your 
 Thank you.
 
 [00:47:01] Caller 3 (Jim):  
-And number two, I agree totally with what you're saying about grains and green leafy foods and all that. Because my grandfather, which he is passed away now, but had a similar, how shall we say, illness to where he was paralyzed, and the hospital told him that he will probably never walk again. And this was when I was a young boy; I was probably nine or ten at the time. And he came home, and six months later, he was back out in his garden growing his food. Okay, because he grew most of the food that he ate.
+And number two, I agree totally with what you're saying about grains and green leafy foods and all that. Because my grandfather, which he is passed away now, but had a similar, how shall we say, illness to where he was paralyzed, and the hospital told him that he will probably never walk again. And this was when I was a young boy; I was probably 9 or 10 at the time. And he came home, and six months later, he was back out in his garden growing his food. Okay, because he grew most of the food that he ate.
 
 [00:47:32] Lorraine Day:  
 Right.

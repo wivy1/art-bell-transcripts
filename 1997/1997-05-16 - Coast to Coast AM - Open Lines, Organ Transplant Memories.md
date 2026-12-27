@@ -1863,13 +1863,13 @@ Sir.
 How old are you?
 
 [01:54:53] Caller 23 (Lee):  
-I'm sixty-three.
+I'm 63.
 
 [01:54:54] Art Bell:  
-Sixty-three, and how long?
+63, and how long?
 
 [01:54:56] Caller 23 (Lee):  
-How long? I'm going on sixty-three.
+How long? I'm going on 63.
 
 [01:54:57] Art Bell:  
 And how long have you been a fisherman?

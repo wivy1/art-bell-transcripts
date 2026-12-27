@@ -350,16 +350,16 @@ Good evening.
 Oh, welcome. You. May I ask, Doctor, how old were you when you took these photographs? When you went to General Ramey's office?
 
 [00:52:52] J. Bond Johnson:  
-Twenty-one. 21 years of age. Yes.
+21. 21 years of age. Yes.
 
 [00:52:54] Art Bell:  
 In your present age?
 
 [00:52:54] J. Bond Johnson:  
-I'm seventy-one.
+I'm 71.
 
 [00:52:58] Art Bell:  
-Seventy-one. Exactly. Okay. Jaime, I think I'd like to let you lead the good doctor through an explanation of what occurred.
+71. Exactly. Okay. Jaime, I think I'd like to let you lead the good doctor through an explanation of what occurred.
 
 [00:53:05] Jaime Shandera:  
 All right. One of the things I did when I first talked to Bond was I had him go through for me how the newspaper operated, so I got into the mix of the day, and so we could clarify more correctly the timeframes. One of the problems I've always found is when people, for many, many years past, would say, "Well, something happened exactly at four o'clock." Well, jeez, how do you remember all these years it was four o'clock? What was it that made you remember that? And Bond remembered it was roughly four o'clock when he was told to go over there. So as we traced through the time frame, we take him get to the base, how long he was at the base, and how long it took him to get back, and so forth. Everything corroborated because the day shift was gone, and so forth. But Bond, why don't you pick up from here and say what happened? What did the city editor say to you, and what was the purpose of you going over there?

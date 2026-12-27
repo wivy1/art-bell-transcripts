@@ -614,13 +614,13 @@ All my life.
 How old are you now?
 
 [00:47:14] Stanislav Lunev:  
-Very old. Fifty-two.
+Very old. 52.
 
 [00:47:16] Art Bell:  
-Thanks a lot. Fifty-two, and I'm fifty-three. Stan, I'm fifty-three. So, what do you mean, very old?
+Thanks a lot. 52, and I'm 53. Stan, I'm 53. So, what do you mean, very old?
 
 [00:47:25] Stanislav Lunev:  
-Fifty-two? After fifty, usually it's very old. You know my favorite joke? If after 50 years old somebody wake up morning and doesn't have any pain, it means you are already dead.
+52? After 50, usually it's very old. You know my favorite joke? If after 50 years old somebody wake up morning and doesn't have any pain, it means you are already dead.
 
 [00:47:49] Art Bell:  
 Yeah, you're probably right. So you lived all your life in Russia. What part of Russia were you born in?

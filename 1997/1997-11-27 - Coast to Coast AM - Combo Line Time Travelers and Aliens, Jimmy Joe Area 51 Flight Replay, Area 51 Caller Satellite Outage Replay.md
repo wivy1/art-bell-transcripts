@@ -2413,16 +2413,16 @@ Exactly. Exactly. It's something's been really weighing heavy on me for a while.
 How many years have you been doing this kind of work?
 
 [01:49:51] Caller 20:  
-About sixteen.
+About 16.
 
 [01:49:53] Art Bell:  
 How old are you now?
 
 [01:49:54] Caller 20:  
-I'm forty-two.
+I'm 42.
 
 [01:49:55] Art Bell:  
-Forty-two. Well, you're in. Have a family?
+42. Well, you're in. Have a family?
 
 [01:49:59] Caller 20:  
 No.

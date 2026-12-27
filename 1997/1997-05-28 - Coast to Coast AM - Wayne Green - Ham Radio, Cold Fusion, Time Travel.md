@@ -3866,7 +3866,7 @@ I listen in the daytime. I listen to that program. Their daytime health informat
 Right.
 
 [03:17:13] Caller 17 (Lawrence):  
-They had people calling with success stories. One lady years ago, when she became a teenager at fourteen, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of 14. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
+They had people calling with success stories. One lady years ago, when she became a teenager at 14, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of 14. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
 
 [03:17:55] Wayne Green:  
 Is that right? Oh, they've revoked Doctor Huggins in Colorado Springs, who's the one of the leaders in this. But he's got a list of dentists that you can go to. Oh, what? Who secretly have the amalgam removed?

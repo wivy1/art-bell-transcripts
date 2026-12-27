@@ -50,7 +50,7 @@ Yeah, I got started real early on. My mother was into having me take piano lesso
 Some music just grabbed you and never, I guess, never let go.
 
 [00:05:22] Gordon Lightfoot:  
-No, I really, I was wanting to make my living at it. I think by the time I was about ten, I'm sure of that.
+No, I really, I was wanting to make my living at it. I think by the time I was about 10, I'm sure of that.
 
 [00:05:31] Art Bell:  
 Your music to me-and I guess everybody judges it their own way, but it has a definite sort of spiritual or mystical leaning to it, and that must obviously that has to come from your life.
@@ -622,10 +622,10 @@ Because the Soviet system was corrupt, and we had nothing facing us except pover
 When you left the Soviet Union, how old were you?
 
 [00:45:24] Paul Stonehill:  
-I was thirteen.
+I was 13.
 
 [00:45:26] Art Bell:  
-Thirteen. They sent me, you know, the little press release with your information on it. On the left, it says Paul Stonehill, and on the right, it says something in Russian that I can't read.
+13. They sent me, you know, the little press release with your information on it. On the left, it says Paul Stonehill, and on the right, it says something in Russian that I can't read.
 
 [00:45:37] Paul Stonehill:  
 Well, what it is is my how my name would sound in Russian.

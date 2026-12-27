@@ -2983,10 +2983,10 @@ Really good. Well, I am the big AC, the SOP himself. I never knew it.
 You never knew it. I mean, how old are you now? How old are you?
 
 [02:21:46] Caller 25:  
-Well, I'm about fifty-seven.
+Well, I'm about 57.
 
 [02:21:47] Art Bell:  
-Fifty-seven, and you never knew it until when?
+57, and you never knew it until when?
 
 [02:21:51] Caller 25:  
 Till a really kind minister in Salt Lake City pointed it out, and I fell in love with a gal in his congregation.

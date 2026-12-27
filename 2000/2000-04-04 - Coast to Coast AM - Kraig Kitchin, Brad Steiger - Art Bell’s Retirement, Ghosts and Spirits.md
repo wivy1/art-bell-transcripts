@@ -2474,13 +2474,13 @@ Well, even now, she really is interested in ghosts and spirits and all that kind
 How old is he now?
 
 [02:56:55] Caller 18 (Jamie):  
-She's twelve.
+She's 12.
 
 [02:56:56] Brad Steiger:  
 Yeah,
 
 [02:56:56] Caller 18 (Jamie):  
-She's twelve, and she feels somehow left out that that she hears all these stories from.
+She's 12, and she feels somehow left out that that she hears all these stories from.
 
 [02:57:02] Brad Steiger:  
 No, no, no! Don't. Let it come naturally.

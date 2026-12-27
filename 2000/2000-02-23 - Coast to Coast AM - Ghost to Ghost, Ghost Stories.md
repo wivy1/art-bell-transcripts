@@ -753,7 +753,7 @@ And there was the voice, as clear as a bell. Nobody. Nobody. Just a voice. Just 
 Oh man.
 
 [00:57:54] Caller 6 (Tony):  
-Then another time, at a friend's house, I was probably about fourteen.
+Then another time, at a friend's house, I was probably about 14.
 
 [00:58:00] Art Bell:  
 Well, wait a minute. Did the voice just stop when the music stopped? When did? How did it stop?
@@ -771,7 +771,7 @@ Well, no, not really, because there was weird things happening all the time. Foo
 Anyway, you were going to say another another time.
 
 [00:58:26] Caller 6 (Tony):  
-I was about fourteen, and we were at a friend's house, and he was into car models and I was, and we were sitting on the floor rolling a car back and forth to each other, and I was sitting on the floor, and my back was against a couch, and he rolled the car to me and I missed it, it went under the couch, I lifted the, like a little skirt thing on the bottom of the couch,
+I was about 14, and we were at a friend's house, and he was into car models and I was, and we were sitting on the floor rolling a car back and forth to each other, and I was sitting on the floor, and my back was against a couch, and he rolled the car to me and I missed it, it went under the couch, I lifted the, like a little skirt thing on the bottom of the couch,
 
 [00:58:50] Art Bell:  
 Sure,
@@ -912,10 +912,10 @@ Yes, and it's a lot of similarities with my daughter. The first time she told me
 How old is your daughter? Was your daughter at that time?
 
 [01:03:29] Caller 7 (Ken):  
-She was eleven at the time.
+She was 11 at the time.
 
 [01:03:31] Art Bell:  
-Eleven.
+11.
 
 [01:03:32] Caller 7 (Ken):  
 Yes.
@@ -984,7 +984,7 @@ It's still going on.
 It's still going on.
 
 [01:04:49] Caller 7 (Ken):  
-Yes, is she's fifteen now, and every now and then she'll tell me, "Oh, I talked to grandma today."
+Yes, is she's 15 now, and every now and then she'll tell me, "Oh, I talked to grandma today."
 
 [01:05:00] Art Bell:  
 It's matter-of-factly.
@@ -1690,13 +1690,13 @@ No, no, no. And believe me, there was some white faced people left my apartment.
 Out of curiosity, how old were you guys about then?
 
 [01:33:45] Caller 13:  
-Oh, about nineteen.
+Oh, about 19.
 
 [01:33:47] Art Bell:  
-About nineteen.
+About 19.
 
 [01:33:48] Caller 13:  
-Yeah, yeah. I was freshman at the university, and I'm sixty two now, and I will always remember that.
+Yeah, yeah. I was freshman at the university, and I'm 62 now, and I will always remember that.
 
 [01:33:58] Art Bell:  
 Of course, you will.

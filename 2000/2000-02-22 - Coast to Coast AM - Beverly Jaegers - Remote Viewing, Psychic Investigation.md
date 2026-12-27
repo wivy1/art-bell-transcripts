@@ -1795,7 +1795,7 @@ And my guest is Beverly Jaegers of the United States PSI Squad in St. Louis. We'
 All right, here we go again. I don't think you get this question all that frequently, Beverly. Most people I've talked to consider this to be a blessing. But here's a young lady asking, "How do you get rid of it?" And if I may, young lady, how did you acquire it?
 
 [01:39:41] Caller 4 (Kathy):  
-Basically, I've had it most of my life. I'm sixty. Thank you for that, Art.
+Basically, I've had it most of my life. I'm 60. Thank you for that, Art.
 
 [01:39:47] Art Bell:  
 All right.

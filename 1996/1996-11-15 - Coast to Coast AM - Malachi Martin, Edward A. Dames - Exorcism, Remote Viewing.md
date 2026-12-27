@@ -2334,7 +2334,7 @@ All right, thank you, my friend. Doctor, hold on, we've got another hour ahead o
 Sure we have, Art. If you're okay, I'm okay.
 
 [02:28:47] Art Bell:  
-Well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
+Well, you know, at 51, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
 
 [02:28:54] Malachi Martin:  
 Oh, listen, here I'll tell you why I do it, Art. First of all, I know I'm in the hands of a master. I'm not flattering you. I'm telling you the truth. There's nobody like you in this profession. Number one, number two, this is a chance to speak to my fellow human beings.

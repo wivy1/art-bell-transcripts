@@ -2189,7 +2189,7 @@ Talk about anything, okay.
 Yeah.
 
 [03:03:07] Caller 19:  
-I have two daughters by two different marriages, and one's in their forties, and the other one is in her thirties now. Anyway, the first one, the first daughter, she's forty, forty-some. She had a fear ever since she was a little girl. She always seemed to be afraid of everything. And then we found out later when she could talk that she couldn't stand to have closet doors open.
+I have two daughters by two different marriages, and one's in their forties, and the other one is in her thirties now. Anyway, the first one, the first daughter, she's 40, 40-some. She had a fear ever since she was a little girl. She always seemed to be afraid of everything. And then we found out later when she could talk that she couldn't stand to have closet doors open.
 
 [03:03:33] Art Bell:  
 Oh, I can't either.

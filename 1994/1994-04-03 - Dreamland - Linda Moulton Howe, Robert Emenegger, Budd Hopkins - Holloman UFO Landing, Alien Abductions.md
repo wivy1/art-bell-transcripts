@@ -1378,7 +1378,7 @@ Seattle, yes.
 [01:38:02] Caller 13:  
 Budd. Mm-hmm. Yes, hi, Budd. Listen, I've been trying to discuss this situation for a long time, and I tried calling that number out in Arizona, and they would never return my call. Here's what happened: the night that all of the lights went out on the East Coast, I think it was like '65 or '66. Well, that afternoon, while I was with my parent, my mother, we were driving in West Covina, California, and I would say I saw a flying saucer.
 
-This thing was about, I'd say, it was between seven and eight thousand feet. I was amazed at the time because I was a young fellow, about fifteen. I saw three or four jet planes following it, and I noticed that they fired what I thought was a missile, and the thing exploded. And it was headed eastbound. This would have been toward the Pomona area.
+This thing was about, I'd say, it was between seven and eight thousand feet. I was amazed at the time because I was a young fellow, about 15. I saw three or four jet planes following it, and I noticed that they fired what I thought was a missile, and the thing exploded. And it was headed eastbound. This would have been toward the Pomona area.
 
 And that night, as I say, all of the lights went out on the East Coast. The lights also went out in the San Gabriel Valley of California around 8:30 that night.
 

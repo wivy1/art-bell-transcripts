@@ -417,10 +417,10 @@ I'm just outside of South Bend, Indiana.
 South Bend, Indiana. All right. How old are you now, Peter? May I ask?
 
 [00:48:51] Peter Novak:  
-I'm forty.
+I'm 40.
 
 [00:48:52] Art Bell:  
-You're forty. All right. How old? How long ago did you lose your wife?
+You're 40. All right. How old? How long ago did you lose your wife?
 
 [00:48:59] Peter Novak:  
 In 1985.

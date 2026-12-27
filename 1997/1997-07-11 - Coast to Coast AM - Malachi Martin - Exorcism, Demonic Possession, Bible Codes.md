@@ -464,7 +464,7 @@ No, it's a very good question. There's this art, and to whom this happened will 
 Never,
 
 [00:50:42] Malachi Martin:  
-Never. I haven't seen them. I'm only seventy-six.
+Never. I haven't seen them. I'm only 76.
 
 [00:50:44] Art Bell:  
 So it is-it is not, sir-the classic possession that we all recall from the exorcist. Not that, but a more perfect…

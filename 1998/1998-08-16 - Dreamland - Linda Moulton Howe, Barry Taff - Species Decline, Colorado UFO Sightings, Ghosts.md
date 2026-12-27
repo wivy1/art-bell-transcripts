@@ -362,7 +362,7 @@ But what happened was I was in, I think I was in upper division college, and I h
 What age were you then?
 
 [00:40:24] Barry Taff:  
-I was twenty, I think twenty-one.
+I was 20, I think 21.
 
 [00:40:27] Art Bell:  
 Okay, so by this time you were really wanting to know what the hell was going on with you,

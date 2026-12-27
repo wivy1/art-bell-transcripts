@@ -142,7 +142,7 @@ Of course.
 This is something that's been ongoing all my life. I have very good reason to believe it's happened ever since I was a child.
 
 [00:24:29] Art Bell:  
-You see, this is already a commonality. The last man said the same thing, and he was nearly what sixty?
+You see, this is already a commonality. The last man said the same thing, and he was nearly what 60?
 
 [00:24:36] Caller 2 (Max):  
 Right. Right.

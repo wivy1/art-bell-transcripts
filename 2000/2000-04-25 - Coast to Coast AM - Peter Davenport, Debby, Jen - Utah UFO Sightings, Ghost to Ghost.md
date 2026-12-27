@@ -1907,7 +1907,7 @@ Well, about the end of last summer, some friends of mine and I were spending the
 Sure.
 
 [01:48:33] Caller 13 (Stephen):  
-And it was about the middle of the night, and the youngest of us, who was probably about ten at the time, decided he wanted to get a Coke, and all the lights in the church except for the classroom that we were in were turned off, and so I, being the oldest, was volunteered into going to get the Coke.
+And it was about the middle of the night, and the youngest of us, who was probably about 10 at the time, decided he wanted to get a Coke, and all the lights in the church except for the classroom that we were in were turned off, and so I, being the oldest, was volunteered into going to get the Coke.
 
 [01:48:51] Art Bell:  
 Of course.

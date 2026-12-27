@@ -211,7 +211,7 @@ You know, rain would have been bad enough. Mm hmm. But this was off colored rain
 I can. Oh, by the way, also another funny thing that I have to tell you, and then I will let somebody else have the thrill of talking to you. And believe me, I've longed for just calling up and being able to talk to you for a second or two, when there was no rush on getting off or whatever. So I guess this is my birthday present for this weekend. I guess as I turn the big five zero.
 
 [00:41:00] Art Bell:  
-Oh, you're turning fifty.
+Oh, you're turning 50.
 
 [00:41:03] Caller 3 (Barry):  
 The funny thing about it was the night that you did have Jane Seymour on before you went to

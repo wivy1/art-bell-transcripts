@@ -236,10 +236,10 @@ Keep after me.
 I think we're all right, Father. How old are you now?
 
 [00:24:10] Malachi Martin:  
-I am seventy-six.
+I am 76.
 
 [00:24:12] Art Bell:  
-Seventy-six.
+76.
 
 [00:24:13] Malachi Martin:  
 Yes.

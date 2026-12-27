@@ -830,7 +830,7 @@ Now in her mind, she was panicking, and she's saying, "But I can't afford. I can
 Which was the reason that she was doing this botched abortion on herself in the first place, I presume, right?
 
 [01:07:11] Tricia McGill:  
-Yeah. Well, there was more to it. She actually had a married boyfriend. She didn't know he was married at the time. She was only nineteen.
+Yeah. Well, there was more to it. She actually had a married boyfriend. She didn't know he was married at the time. She was only 19.
 
 [01:07:19] Art Bell:  
 So that even adds to it. Okay.

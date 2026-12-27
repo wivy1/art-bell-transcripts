@@ -1376,7 +1376,7 @@ How are you? Good show tonight.
 Thank you.
 
 [02:12:51] Caller 6:  
-I used to when I was a kid. I was pretty skeptical about this kind of stuff. You know, UFOs at ain't no such thing. But one summer night, we're just when I was eighteen, right out of high school, old friend and I were, you know, doing what you know teenagers do. You know, getting into mischief.
+I used to when I was a kid. I was pretty skeptical about this kind of stuff. You know, UFOs at ain't no such thing. But one summer night, we're just when I was 18, right out of high school, old friend and I were, you know, doing what you know teenagers do. You know, getting into mischief.
 
 [02:13:10] Art Bell:  
 Sure.

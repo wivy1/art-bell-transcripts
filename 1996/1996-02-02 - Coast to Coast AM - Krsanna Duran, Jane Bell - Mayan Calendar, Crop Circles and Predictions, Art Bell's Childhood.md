@@ -4375,7 +4375,7 @@ Oh, jeez. All right.
 He has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're- Oh, I'm not talking-
 
 [03:18:12] Art Bell:  
-The electronics are everywhere. But he asked about when I was a child or when I was young. Thirteen, twelve, thirteen.
+The electronics are everywhere. But he asked about when I was a child or when I was young. 13, 12, 13.
 
 [03:18:17] Jane Bell:  
 What, when you first became interested in elect-

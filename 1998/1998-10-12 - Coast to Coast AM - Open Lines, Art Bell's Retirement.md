@@ -585,7 +585,7 @@ I'm calling regarding your trip to South Africa.
 Yes.
 
 [00:41:44] Caller 6:  
-I was born there, sir, and left at thirteen.
+I was born there, sir, and left at 13.
 
 [00:41:47] Art Bell:  
 You were born where?

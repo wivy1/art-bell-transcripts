@@ -646,7 +646,7 @@ Yeah. I mean, I've had somebody point out to me, kind of tongue in cheek, you kn
 Yes, he did.
 
 [00:48:27] Alan Hale:  
-Yeah. Now the fact that he was ninety something may or may not have had anything to do with that. But
+Yeah. Now the fact that he was 90 something may or may not have had anything to do with that. But
 
 [00:48:33] Art Bell:  
 That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies. So, what about somebody way down in Australia?

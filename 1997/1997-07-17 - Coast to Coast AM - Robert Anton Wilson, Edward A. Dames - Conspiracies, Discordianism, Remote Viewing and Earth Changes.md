@@ -293,7 +293,7 @@ Uh huh. Or they might even get us to the position with regard to health where we
 Well, I know a lot of people think that's a distinct possibility.
 
 [00:30:17] Art Bell:  
-The problem for me with that is that if they achieve it in 30 years, I'll be eighty-two, and I'm not sure I want to be frozen there.
+The problem for me with that is that if they achieve it in 30 years, I'll be 82, and I'm not sure I want to be frozen there.
 
 [00:30:25] Robert Anton Wilson:  
 Well, if you want to follow this line of thought, if we get to the point where we can stop aging, then we're very obviously the next step. When we understand that much, the next step will be to start reversing it.
@@ -302,7 +302,7 @@ Well, if you want to follow this line of thought, if we get to the point where w
 Well, that might be all right.
 
 [00:30:39] Robert Anton Wilson:  
-So at eighty-three, you'll be younger than you are at fifty-three.
+So at 83, you'll be younger than you are at 53.
 
 [00:30:42] Art Bell:  
 Mm-hmm. That might be all right.

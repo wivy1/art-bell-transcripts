@@ -743,7 +743,7 @@ Yeah, I've got it set just in case you would have called. So.
 All right. First, then tell us a little bit of history about what we're going to hear. When did you get this? How did you get it? What happened?
 
 [01:09:21] Caller 6 (Sandy):  
-Well, it's been about 10 years ago, and we lived in a house. My daughter was eleven or twelve at the time, and kind of so nervous.
+Well, it's been about 10 years ago, and we lived in a house. My daughter was 11 or 12 at the time, and kind of so nervous.
 
 [01:09:33] Art Bell:  
 Just relax.

@@ -1675,13 +1675,13 @@ Hey. Yes, Father Martin. I am feeling that my a good friend of mine, his son, I 
 No, he doesn't sound crazy at all. What age is the boy?
 
 [01:38:11] Caller 4 (Alex):  
-He's about ten.
+He's about 10.
 
 [01:38:13] Malachi Martin:  
 Ah.
 
 [01:38:14] Caller 4 (Alex):  
-And you know when kids are about ten, you know how they have like invisible play friends and stuff like that.
+And you know when kids are about 10, you know how they have like invisible play friends and stuff like that.
 
 [01:38:18] Malachi Martin:  
 Sure.

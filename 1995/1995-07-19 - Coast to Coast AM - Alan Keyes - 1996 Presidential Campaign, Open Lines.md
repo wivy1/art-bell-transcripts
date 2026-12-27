@@ -583,7 +583,7 @@ But they couldn't bring the job in under the price, which results in efficiency.
 [01:08:00] Art Bell:  
 All right. Well, send that in a letter to the president. Actually, it sounds to me like something he'd like. You know, I'm sure that would sound good to him.
 
-Briefly, oh God, that was incredible. On Waco, there was a lot of sound and fury and some substance yesterday in hearings. I must say, I have been affected by what I heard yesterday. Now you'll recall, and I've said a million times that the children that came out of Waco alive, who were examined by psychiatrists and the whole battery of people they had look at them, said that no, they were not molested, they were not mistreated. But yesterday came a 14-year-old girl testifying that, at ten, she was indeed sexually molested by David Koresh. Does this justify the raid and the manner of the raid and all the rest of it on the compound? No. Does it give me pause for thought with regard to the way I've thought of Koresh? Yes, it does. A 10-year-old girl. 10-year-old girl. What kind of religion demands a 10-year-old girl giving up her virginity to the leader? Wasn't he always reading from the Bible? Which Bible was that?
+Briefly, oh God, that was incredible. On Waco, there was a lot of sound and fury and some substance yesterday in hearings. I must say, I have been affected by what I heard yesterday. Now you'll recall, and I've said a million times that the children that came out of Waco alive, who were examined by psychiatrists and the whole battery of people they had look at them, said that no, they were not molested, they were not mistreated. But yesterday came a 14-year-old girl testifying that, at 10, she was indeed sexually molested by David Koresh. Does this justify the raid and the manner of the raid and all the rest of it on the compound? No. Does it give me pause for thought with regard to the way I've thought of Koresh? Yes, it does. A 10-year-old girl. 10-year-old girl. What kind of religion demands a 10-year-old girl giving up her virginity to the leader? Wasn't he always reading from the Bible? Which Bible was that?
 
 First-time caller line. You're on the air. Good morning.
 
@@ -1995,7 +1995,7 @@ Well, that's a fair assessment, and yours. I don't know if I agree with it.
 Thank you, Mike.
 
 [02:26:27] Art Bell:  
-Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little 14-year-old talking about a rape at ten. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.
+Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little 14-year-old talking about a rape at 10. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.
 
 But while I watched it, it affected me, and it affected the way I think about Koresh, because I'll say it again. Previously, despite what Janet Reno's had to say, the testimony really was that Janet Reno was full of it, and there was not child molestation, that sort of thing, going on. Well, maybe there was, and no matter how you look at it, you've got to admit they made some points. Not in justification of going in there with gas and killing everybody. Doesn't justify that, but it justifies concern, if true.
 
@@ -2664,10 +2664,10 @@ And
 How how old are you, Joe?
 
 [02:55:02] Caller 30 (Old Joe):  
-Oh God, my bones hurt. I'm old, but I'm just barely fifty-nine.
+Oh God, my bones hurt. I'm old, but I'm just barely 59.
 
 [02:55:06] Art Bell:  
-Fifty-nine. You're not old, Joe.
+59. You're not old, Joe.
 
 [02:55:07] Caller 30 (Old Joe):  
 I know. I'm going over the hump this fall.
