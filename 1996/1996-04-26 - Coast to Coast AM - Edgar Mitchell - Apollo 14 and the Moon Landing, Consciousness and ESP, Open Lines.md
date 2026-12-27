@@ -876,7 +876,7 @@ I'd love to hear the answer to that one. Thank you very much. 30 years. We did i
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:17] Art Bell:  
-Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo fourteen astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. Art, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
+Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo 14 astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. Art, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
 
 [01:05:19] Caller 19:  
 Oh, good morning.
@@ -1318,7 +1318,7 @@ Okay, sir. That is definitely the worry. Now we've got to break it off there. He
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:28:00] Art Bell:  
-It is indeed. Good morning, everybody. Doctor Edgar Mitchell, Apollo fourteen astronaut, with us in a moment.  One correction to the Associated Press article I had: the baby, the baby that is now in critical condition, was beaten by the six-year-old. is in. Was not at home alone. As a matter of fact, there was a babysitter there, according to late news. Not the best supervision, but not left alone. All right. Now we go to Florida, and that's where Dr. Edgar Mitchell is. Dr. Mitchell, welcome to the program.
+It is indeed. Good morning, everybody. Doctor Edgar Mitchell, Apollo 14 astronaut, with us in a moment.  One correction to the Associated Press article I had: the baby, the baby that is now in critical condition, was beaten by the six-year-old. is in. Was not at home alone. As a matter of fact, there was a babysitter there, according to late news. Not the best supervision, but not left alone. All right. Now we go to Florida, and that's where Dr. Edgar Mitchell is. Dr. Mitchell, welcome to the program.
 
 [01:29:58] Edgar Mitchell:  
 Well, good morning, Art.
@@ -1608,7 +1608,7 @@ All right, Doctor, stay right there. Take a break. It'll be about four or five m
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:50:58] Art Bell:  
-Once again, here I am. Good morning, everybody. Back to Apollo fourteen astronaut Doctor Edgar Mitchell in a moment.  All right, back now to Florida and my guest, Doctor Edgar Mitchell, Apollo 14 astronaut. Doctor, this question does not relate to you because of the nature of your crew on Apollo 14, so don't take it that way. But one day, if America is to ever, or any nation on this globe, I guess, is ever to launch a spacecraft to elsewhere, truly to elsewhere, beyond our system, in what will be a very long spaceflight, there may have to be generations, literally, of people to accomplish that fact, unless we can start moving a lot faster than light. Toward that end, I would think that NASA would have, but wouldn't talk about, a great interest in whether it would be possible to procreate in space, or the nature of procreation, and that leads to whether there's ever been sex in space, and we talked about that one night. And you seem like person to ask. Do you think there has been?
+Once again, here I am. Good morning, everybody. Back to Apollo 14 astronaut Doctor Edgar Mitchell in a moment.  All right, back now to Florida and my guest, Doctor Edgar Mitchell, Apollo 14 astronaut. Doctor, this question does not relate to you because of the nature of your crew on Apollo 14, so don't take it that way. But one day, if America is to ever, or any nation on this globe, I guess, is ever to launch a spacecraft to elsewhere, truly to elsewhere, beyond our system, in what will be a very long spaceflight, there may have to be generations, literally, of people to accomplish that fact, unless we can start moving a lot faster than light. Toward that end, I would think that NASA would have, but wouldn't talk about, a great interest in whether it would be possible to procreate in space, or the nature of procreation, and that leads to whether there's ever been sex in space, and we talked about that one night. And you seem like person to ask. Do you think there has been?
 
 [01:55:05] Edgar Mitchell:  
 I can't answer that from definitive knowledge.
@@ -2056,7 +2056,7 @@ Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:28] Art Bell:  
-Here again, I am. My guest is Apollo fourteen astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July 20th, 1994. There are great, quote, “There are great ideas undiscovered. Breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor, was what Neil Armstrong said, and that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
+Here again, I am. My guest is Apollo 14 astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July 20th, 1994. There are great, quote, “There are great ideas undiscovered. Breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor, was what Neil Armstrong said, and that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
 
 [02:40:27] Edgar Mitchell:  
 Yeah, we do have a way. The way we organize information in our mind brain, we have a way of protecting ourselves from shocking ideas, and if we want to be ultra ultra cautious, We just let shocking new ideas kind of float over our heads and we don't buy into them.
@@ -2274,7 +2274,7 @@ So go get some tea, and we'll hold you another hour. My guest is Apollo 14 astro
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:01:13] Art Bell:  
-It is indeed. By the way, if you'd like to get a copy of this morning's program with Apollo fourteen astronaut Dr. Edgar Mitchell, you can do so by calling 1-800-917-4278. That's 1-800-917-4278.  All right, now back to Doctor Edgar Mitchell and Doctor. I presume you've got some tea in hand.
+It is indeed. By the way, if you'd like to get a copy of this morning's program with Apollo 14 astronaut Dr. Edgar Mitchell, you can do so by calling 1-800-917-4278. That's 1-800-917-4278.  All right, now back to Doctor Edgar Mitchell and Doctor. I presume you've got some tea in hand.
 
 [03:03:33] Edgar Mitchell:  
 Yes, I have my herbal tea and I'm ready to go.
@@ -2483,10 +2483,10 @@ Well, I'm not sure "frantic" is the right word. It was high pressure, intense, a
 So we were just hours ahead of death all the time. These guys could have expired any time the next two or three hours. We were solving problems that were just just warding off the ultimate destiny by hours.
 
 [03:20:21] Art Bell:  
-If Apollo thirteen had ended in disaster instead of a miracle, virtually. Would fourteen have flown?
+If Apollo 13 had ended in disaster instead of a miracle, virtually. Would 14 have flown?
 
 [03:20:29] Edgar Mitchell:  
-That's a good question. I don't know that it would have totally killed the program at that point, but it would certainly have been a major setback. Had we on Apollo fourteen also messed up and not had a good mission, I think that would have definitely killed the program.
+That's a good question. I don't know that it would have totally killed the program at that point, but it would certainly have been a major setback. Had we on Apollo 14 also messed up and not had a good mission, I think that would have definitely killed the program.
 
 [03:20:44] Art Bell:  
 All right, west of the Rockies, you're on the air with Doctor Edgar Mitchell. Good morning.

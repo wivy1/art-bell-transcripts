@@ -893,7 +893,7 @@ This is because I don't have any experience with that particular evidence, and t
 And here's the paradox that Art is bringing up. Here, here is the paradox that Art is bringing up, and it's a very eloquent point, Art, and I'm impressed that you would you know put all this together. The main argument against the Mars data or the moon data for as long now 13 years we've been looking at this has been basically the Purcell claim you know God's quarantine regulations the idea that we are limited to speed of light travel the Earth in this solar system is four light years from the nearest star probably hundreds of light years from the nearest inhabitable star.
 
 [01:23:39] Art Bell:  
-Richard, I'm sorry. Richard, I'm sorry. I've got to break in we're at the bottom of the hour so Mark we'll break this up, put a bookmark there and we'll be right back all right Richard C. Hoagland Dr Edgar Mitchell Apollo fourteen astronaut back in a moment to get a taped copy of this program you call 1-800-917-4278. We'll be right back.
+Richard, I'm sorry. Richard, I'm sorry. I've got to break in we're at the bottom of the hour so Mark we'll break this up, put a bookmark there and we'll be right back all right Richard C. Hoagland Dr Edgar Mitchell Apollo 14 astronaut back in a moment to get a taped copy of this program you call 1-800-917-4278. We'll be right back.
 
 [01:24:04] Art Bell:  
 Now. Richard, you were developing a-

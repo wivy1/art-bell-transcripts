@@ -1430,7 +1430,7 @@ Yeah.
 And unfortunately, you know, I went in and I said, "Oh, baloney! What a bunch of crap this is!"
 
 [01:31:19] Art Bell:  
-Now, look, I interviewed Edgar Mitchell, Apollo fourteen astronaut, the other day. He'd be very upset about this,
+Now, look, I interviewed Edgar Mitchell, Apollo 14 astronaut, the other day. He'd be very upset about this,
 
 [01:31:25] Wayne Green:  
 Right? Well, I would think he would be.

@@ -1298,7 +1298,7 @@ So since he Bucky invented it, I'd go with geodesic.
 All right, even though Dr. Mitchell's been to the moon and I haven't, and he's got a Ph.D. and I don't. I was a friend of Bucky's.
 
 [01:24:29] Art Bell:  
-Well, it may be just a matter of where you live, and you know, a little bit of an accent here and there. I don't think anything worth picking over. We did two interviews with Edgar Mitchell, the Apollo fourteen astronaut, Edgar Mitchell, and they were fascinating. We will have him on again. As a matter of fact, I talked to Dr. Mitchell a few days ago, and he is now studying new photographs sent to him by Richard Hoagland. So there may be a Hoagland-Mitchell discussion slash debate part two not very far away. It's obvious to me that Dr. Mitchell, though mystified, is absolutely intrigued and looking honestly at the photographs.
+Well, it may be just a matter of where you live, and you know, a little bit of an accent here and there. I don't think anything worth picking over. We did two interviews with Edgar Mitchell, the Apollo 14 astronaut, Edgar Mitchell, and they were fascinating. We will have him on again. As a matter of fact, I talked to Dr. Mitchell a few days ago, and he is now studying new photographs sent to him by Richard Hoagland. So there may be a Hoagland-Mitchell discussion slash debate part two not very far away. It's obvious to me that Dr. Mitchell, though mystified, is absolutely intrigued and looking honestly at the photographs.
 
 [01:25:17] Ross Mitchell:  
 This is CBC.
