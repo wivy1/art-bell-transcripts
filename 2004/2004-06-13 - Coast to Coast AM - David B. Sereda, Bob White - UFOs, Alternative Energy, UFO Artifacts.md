@@ -818,7 +818,13 @@ And you kept it to yourself. I take it.
 Yes.
 
 [00:32:33] Art Bell:  
-Okay, so so there's where we leave Jan in the wind. Right. So Jan's out there somewhere.
+Okay, so so there's where we leave Jan in the wind.
+
+[00:32:38] Bob White:  
+Right.
+
+[00:32:38] Art Bell:  
+So Jan's out there somewhere.
 
 [00:32:39] Bob White:  
 Yes.

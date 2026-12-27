@@ -554,10 +554,16 @@ Okay,
 Hi, Jim, it's Dick Hoagland.
 
 [00:44:35] Jim Berkland:  
-Greetings, Richard. It's been a while.
+Greetings, Richard.
+
+[00:44:36] Richard C. Hoagland:  
+It's been a while.
+
+[00:44:38] Jim Berkland:  
+Yes.
 
 [00:44:38] Richard C. Hoagland:  
-Yeah, since the wilds of Cody.
+Since the wilds of Cody.
 
 [00:44:40] Art Bell:  
 Well, he's been saying some rather supportive things for you this morning, Richard.
@@ -665,10 +671,13 @@ It starts at fifty, ends at ninety two.
 I think Keith Rowland would back that up.
 
 [00:48:46] Richard C. Hoagland:  
-Absolutely, absolutely. So what you have here is lousy grayscale information, so you can't see anything. You have lousy resolution compared to what the camera can give us, so you can't detect anything. And it's not a raw image. Every press release JPL has put out around the world claiming this is a raw image is an absolute fabrication because you can't get a 1024 raw image out of a 2048 raw scan orbiting Mars. I love it.
+Absolutely, absolutely. So what you have here is lousy grayscale information, so you can't see anything. You have lousy resolution compared to what the camera can give us, so you can't detect anything. And it's not a raw image. Every press release JPL has put out around the world claiming this is a raw image is an absolute fabrication because you can't get a 1024 raw image out of a 2048 raw scan orbiting Mars.
+
+[00:49:15] Jim Berkland:  
+I love it.
 
 [00:49:16] Art Bell:  
-My God. My God, Richard, this is a smoking gun. You're saying now. Let me be very clear about this. Let's go over it again. You're saying that camera delivers 2048 eight normally pixels is that right?
+My God. My God, Richard, this is a smoking gun. You're saying now. Let me be very clear about this. Let's go over it again. You're saying that camera delivers 2048 normally, pixels. Is that correct?
 
 [00:49:32] Richard C. Hoagland:  
 On Malin's own website, on the camera specs, I have a color photograph. I have his own specs listed. I have the detector array circled in a red box. Yes. It's got two modes. It's got a wide angle scan, which has another set of detectors, and the narrow angle scan.
