@@ -1737,19 +1737,31 @@ Yeah, like the guy that called earlier, the constant deja vu thing.
 Yes.
 
 [01:31:29] Caller 20:  
-That's started happening to me, like about two months ago, and it-I mean, I got deja vu, just like any normal person, my whole life here and there, you know. Every once in a great while, maybe once every couple months or something, but the last about two months, it started happening. Like I was getting it like once a week or so, and then it's been increasing and increasing to where it's happening like twenty to thirty times a day.
+That's started happening to me, like about two months ago, and it- I mean, I got deja vu, just like any normal person, my whole life here and there, you know. Every once in a great while, maybe once every couple months or something, but the last about two months, it started happening. Like I was getting it like once a week or so, and then it's been increasing and increasing to where it's happening like 20 to 30 times a day.
 
 [01:32:01] Art Bell:  
-Twenty or thirty times a wow. Okay.
+20 or 30 times a-
+
+[01:32:02] Caller 20:  
+Like-
+
+[01:32:03] Art Bell:  
+Wow. Okay.
 
 [01:32:05] Caller 20:  
 Yeah.
 
 [01:32:06] Art Bell:  
-Well, maybe you are slipping away.
+Well, maybe you-
+
+[01:32:07] Caller 20:  
+And it-
+
+[01:32:07] Art Bell:  
+are slipping away.
 
 [01:32:11] Caller 20:  
-Yeah, I don't know. It's really weird, and doctor. I went to the doctor and told them about it, and they just kind of laughed at me.
+Yeah, I don't know. It's really weird, and doctor- I went to the doctor and told them about it, and they just kind of laughed at me.
 
 [01:32:20] Art Bell:  
 They laughed at you?

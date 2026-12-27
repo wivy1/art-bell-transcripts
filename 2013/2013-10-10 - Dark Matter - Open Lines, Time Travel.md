@@ -1071,19 +1071,37 @@ Listen, I've heard. I've heard. Maybe you can tell me. I've heard there's going 
 Yeah, they did that back in I believe Reagan days too. But I think it was some guy just kind of barking up a tree and hoping to have some followers. There might be a few hundred, but I doubt it's going to be a big jam like they participate. I mean, the price of fuel, the price of a truck. I can't afford to take a day off, you know, as it is. So why would you want to do that?
 
 [01:12:46] Art Bell:  
-I know that you guys were getting the hell squeezed out of you, and it was just getting rougher and rougher and rougher. So you're saying you have to be in that truck working it virtually every day,
+I know that you guys were getting the hell squeezed out of you, and it was just getting rougher and rougher and rougher. So you're saying you have to be in that truck working it virtually every day?
 
 [01:12:58] Caller 20 (Bill):  
-Right? With the new hours of regulations they just passed this last year, is outrageous. I mean, they're forcing now. You know we're only allowed to work 14 hours in a day. We're only allowed to drive 11, and anywhere in a consistent 8-hour period, I have to take a 30-minute break. I'm forced to do that, and a 34-hour out would give me a 70-hour clock again because we work as a 70 and eight hour clock with the company I work for, and I'm only allowed to do one of those every 168 hours, which is very tough.
+Right. With the new hours of regulations they just passed this last year, is outrageous. I mean, they're forcing now. You know we're only allowed to work 14 hours in a day. We're only allowed to drive 11, and anywhere in a consistent 8-hour period, I have to take a 30-minute break. I'm forced to do that, and I-
+
+[01:13:18] Art Bell:  
+Wow.
+
+[01:13:19] Caller 20 (Bill):  
+A 34-hour out would give me a 70-hour clock again because we work as a 70 and 8-hour clock with the company I work for, and I'm only allowed to do one of those every 168 hours, which is very tough.
 
 [01:13:35] Art Bell:  
-I've got a question. I've got a question. In the old days, people used to bend the regulations. Truckers, you know, would make up one log and make up another log and stuff like that. Is that still going on?
+I've got a question. I've got a question.
+
+[01:13:38] Caller 20 (Bill):  
+Yes.
+
+[01:13:39] Art Bell:  
+In the old days, people used to bend the regulations. Truckers, you know, would make up one log and make up another log and stuff like that. Is that still going on?
 
 [01:13:50] Caller 20 (Bill):  
-It is, but in today's technology, those were called comic books. You know, we're running on electronic logbooks, and they're really neat because most of the law enforcement, when they ask you for your logbook, you tell them what's in there on the dashboard of my truck. We're running an electronic onboard computer, and they don't want to have nothing to do with it. They just look at it. Oh, that's interesting.
+It is, but in today's technology, those were called comic books, you know.
 
-[01:14:12] Art Bell:  
-Okay, all right. Thank you very much. Yeah, of course. You know, this is a cool deal for truckers because you know you're sailing through the night. You're working a lot of hours, and you can only listen to music so long before. And it's good for a while, actually. But then after a while, to stay awake, you really need something like this talk radio, and it will keep you awake. You're on the air on Dark Matter. Hi.
+[01:13:55] Art Bell:  
+Yeah.
+
+[01:13:55] Caller 20 (Bill):  
+We're running on electronic logbooks, and they're really neat because most of the law enforcement, when they ask you for your logbook, you tell them what's in there on the dashboard of my truck. We're running an electronic onboard computer, and they don't want to have nothing to do with it. They just look at it. Oh, that's interesting. Okay.
+
+[01:14:14] Art Bell:  
+All right. Thank you very much. Yeah, of course. You know, this is a cool deal for truckers because you know you're sailing through the night. You're working a lot of hours, and you can only listen to music so long before. And it's good for a while, actually. But then after a while, to stay awake, you really need something like this talk radio, and it will keep you awake. You're on the air on Dark Matter. Hi.
 
 [01:14:45] Caller 21:  
 Hello.

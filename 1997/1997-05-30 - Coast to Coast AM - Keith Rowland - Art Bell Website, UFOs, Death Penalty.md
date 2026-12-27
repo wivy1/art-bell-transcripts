@@ -1148,10 +1148,10 @@ Right.
 To continuously send images up to our web server, and then we'll be able to do that. So.
 
 [01:22:42] Art Bell:  
-So in other words, that would mean people would be able to go up to the website and see a picture that would be
+So in other words, that would mean people would be able to go up to the website and see a picture that would be-
 
 [01:22:49] Keith Rowland:  
-Yeah maybe a five to fifteen second thirty second delayed image of what's going on over there. Sure. Why not?
+Maybe a- yeah, maybe a 5- to 15-second, 30-second delayed image of what's going on over there. Sure. Why not?
 
 [01:22:55] Art Bell:  
 All right.
