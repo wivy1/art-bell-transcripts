@@ -49,19 +49,19 @@ The 65 times business.
 Right.
 
 [00:04:14] Art Bell:  
-About business.
+About bismuth.
 
-[00:04:15] Linda Moulton Howe:  
-Magnesium
+[00:04:16] Linda Moulton Howe:  
+Yeah. The ion, magnesium ion.
 
-[00:04:15] Art Bell:  
-Ion. The ion
+[00:04:20] Art Bell:  
+The ion radiation.
 
-[00:04:17] Linda Moulton Howe:  
-Radiation. Of the ion magnesium. Yes,
+[00:04:21] Linda Moulton Howe:  
+Of the ion magnesium.
 
-[00:04:24] Art Bell:  
-And Richard Hoagland said, "Art, quickly go investigate the crystalline structure," he said. "What you have is a diamagnetic material, and you might just find that if you put about a million volts to it, it's going to rise up off the kitchen table."
+[00:04:23] Art Bell:  
+Yes. And Richard Hoagland said, "Art, quickly go investigate the crystalline structure," he said. "What you have is a diamagnetic material, and you might just find that if you put about a million volts to it, it's going to rise up off the kitchen table."
 
 [00:04:42] Linda Moulton Howe:  
 Which you and I have heard before from other sources.

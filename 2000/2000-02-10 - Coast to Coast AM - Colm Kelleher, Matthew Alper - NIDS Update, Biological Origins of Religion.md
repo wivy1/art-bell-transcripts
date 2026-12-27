@@ -687,10 +687,10 @@ And his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Gradua
 Sure.
 
 [01:10:12] Matthew Alper:  
-And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there are a number of cases of this. As a matter of fact, are
+And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there are a number of cases of this. As a matter of fact, a friend of mine-
 
 [01:10:44] Art Bell:  
-There are there any cases going the other way?
+Are there, are there any cases going the other way?
 
 [01:10:47] Matthew Alper:  
 Honestly, that I've never heard of.
@@ -699,7 +699,7 @@ Honestly, that I've never heard of.
 There should be, shouldn't there?
 
 [01:10:49] Matthew Alper:  
-Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email, my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can trigger the spiritual function and activate it.
+But there- sure, there- but see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email, my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can trigger the spiritual function and activate it.
 
 [01:11:48] Art Bell:  
 What bothers me about your whole thesis is that it makes sense, and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions. I'm not, I'm not a churchgoer. I don't go to church on Sunday, and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and I am a spiritual person. And I believe
@@ -2036,16 +2036,16 @@ Except for his naturalistic metaphysic, which makes sense of everything.
 Right,
 
 [02:34:45] Caller 6:  
-It is ultimate to him, and he is casting that naturalistic metaphysic on all things. He's making sense of the universe, of man, of our assumptions, of all human beings, of the doctrine of man.
+It is ultimate to him, and he is casting that naturalistic metaphysic on all things. He's making sense of the universe, of man, of core assumptions, of all human beings, of the doctrine of man,
 
 [02:34:57] Matthew Alper:  
-Let
+Let me tell you, it's this, it's this-
 
 [02:34:57] Caller 6:  
-Me tell you, it's everything according to that naturalistic metaphysic. Let
+God, making sense of everything according to that naturalistic metaphysic that he imposes.
 
 [02:35:00] Matthew Alper:  
-Me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to religious you know language, and that there are parts of the brain that, if stimulated, which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
+Well, let me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to religious you know language, and that there are parts of the brain that, if stimulated, which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
 
 [02:36:01] Art Bell:  
 And it's the same great unseen power that got us through Y2K. So when you throw your switch, it still goes on, Matthew.

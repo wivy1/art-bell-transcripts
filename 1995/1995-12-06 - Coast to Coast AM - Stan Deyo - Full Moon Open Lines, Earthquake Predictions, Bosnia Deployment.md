@@ -841,7 +841,7 @@ And as you're well aware, also, I think what Schwartzkopf says is true: that the
 That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael New had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
 
 [01:15:03] Caller 15:  
-Hey, Arnold. Pope calling you from Fairfax, California. I need to turn my radio down just for half a second.
+Hey, Art. Pope calling you from Fairfax, California. I need to turn my radio down just for half a second.
 
 [01:15:08] Art Bell:  
 Turn it off, actually.
@@ -850,10 +850,16 @@ Turn it off, actually.
 Okay, we'll do.
 
 [01:15:10] Art Bell:  
-All right. Everybody, remember to do that when you in fact. Hi there. It's
+All right. Everybody, remember to do that when you, in fact-
 
-[01:15:14] Caller 15:  
-Been a while. Okay. I got two items for you this morning. The first is: Is it true with Newt's reform of Medicare that? Well, I'm a 33-year-old of moderate income, and I understand under his plan I would be liable if my parent ever became indigent in a nursing home.
+[01:15:13] Caller 15:  
+Hi there. It's been a while.
+
+[01:15:15] Art Bell:  
+Okay.
+
+[01:15:15] Caller 15:  
+And I got two items for you this morning. The first is: Is it true with Newt's reform of Medicare that- Well, I'm a 33-year-old of moderate income, and I understand under his plan I would be liable if my parent ever became indigent in a nursing home.
 
 [01:15:38] Art Bell:  
 No, I had not heard that.

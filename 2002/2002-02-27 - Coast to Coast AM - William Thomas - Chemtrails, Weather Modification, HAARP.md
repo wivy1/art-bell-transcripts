@@ -403,7 +403,13 @@ The diameter.
 Yeah.
 
 [00:35:52] Art Bell:  
-Seems to me it's 24, 25. Oh, that would be the circumference. 24, 25,000 miles. So what? 12,000 miles, roughly, something like that.
+Seems to me it's 24, 25. Oh, that would be the circumference. 24, 25,000 miles. So what? 12,000 miles-
+
+[00:36:01] Caller 5 (Jack):  
+Yeah.
+
+[00:36:01] Art Bell:  
+Roughly, something like that.
 
 [00:36:02] Caller 5 (Jack):  
 Okay, because I was just wondering, the guy was talking about the core samples and all,

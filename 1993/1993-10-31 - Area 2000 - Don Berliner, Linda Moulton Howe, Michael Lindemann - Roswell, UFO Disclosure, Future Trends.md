@@ -644,16 +644,16 @@ And I'd like to ask you, Art, when you'll be having your guest back on, who spok
 Okay. Thank you. I'll answer the first question. Al Bielek will be back on. I don't yet know when. I had him on my syndicated program in the early morning some time ago, and we'll have him on again. Your turn, Don.
 
 [01:00:09] Don Berliner:  
-Female
+Uh.
 
 [01:00:13] Art Bell:  
-Alien.
+Female alien.
 
 [01:00:13] Don Berliner:  
 I'm losing my mind.
 
 [01:00:14] Art Bell:  
-Female aliens.
+Female aliens. Have you-
 
 [01:00:15] Don Berliner:  
 Female alien. Sure, sure. Yeah, yeah. Quite a few reports of female aliens. Some of the reports indicate that the witness didn't know why he or she considers them female. They, but was convinced they were female. But in some cases they were female shaped. Other cases, it wasn't clear why they seemed to be female, but that certainly is part of it.

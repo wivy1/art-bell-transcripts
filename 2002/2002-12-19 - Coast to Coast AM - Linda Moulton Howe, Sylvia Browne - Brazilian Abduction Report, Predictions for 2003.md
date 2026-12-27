@@ -785,22 +785,34 @@ Oh, it'd be the wrong place, definitely.
 You know, I think they're trying to approach it systematically, silently, and little at a time because people-not all people, but some people-are so ignorant, you know, that they would know if they did see a spaceship, they'd probably try to shoot it out of the sky rather than see what somebody had to say.
 
 [01:11:14] Art Bell:  
-There many who think we shoot at them now. In fact, yes, I
+There are many who think we shoot at them now. In fact, there's some-
 
 [01:11:17] Sylvia Browne:  
-Think I think that's absolutely true.
+Yes, I think, I think that's absolutely true.
 
 [01:11:19] Art Bell:  
-Some amount of evidence we are shooting at them, Sylvia, which seems like not a great
+Some amount of evidence we are shooting at them, Sylvia, which seems like not a great idea.
 
 [01:11:24] Sylvia Browne:  
-Not a great thing to do. The people that could, like I said, if they have power enough to get here, for God's sake, they certainly have the power to radiate the hell out of us.
+Not a great thing to do-
+
+[01:11:26] Art Bell:  
+Yeah.
+
+[01:11:26] Sylvia Browne:  
+To people that could, like I said, if they have power enough to get here, for God's sake, they certainly have the power to radiate the hell out of us.
 
 [01:11:34] Art Bell:  
-Yeah, at the very least. But if they're so powerful, you know, of course, the question is why not step in?
+Yeah, at the very least.
+
+[01:11:36] Sylvia Browne:  
+Mm-hmm.
+
+[01:11:37] Art Bell:  
+But if they're so powerful, you know, of course, the question is why not step in?
 
 [01:11:41] Sylvia Browne:  
-I think there will be a time when they're going to make themselves known. I really believe. Here we go again. I think they walk among us. I really do.
+I think there will be a time when they're going to make themselves known. I really believe. And here we go again. I think they walk among us. I really do.
 
 [01:11:50] Art Bell:  
 You believe they're here now?

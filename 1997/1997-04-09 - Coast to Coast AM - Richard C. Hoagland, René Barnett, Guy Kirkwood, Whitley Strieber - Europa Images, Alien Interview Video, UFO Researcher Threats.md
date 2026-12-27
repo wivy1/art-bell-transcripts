@@ -130,10 +130,10 @@ You know, there's been rumors flying around for a few months about this. About t
 Right?
 
 [00:11:17] René Barnett:  
-And I had several conversations with people in the UFO field who had heard about this videotape. Managed to track down the people who were in possession of some of this tape, and have been working with them or working on them, I should say, for as I said, about several, probably about five months now. To oh, it
+And I had several conversations with people in the UFO field who had heard about this videotape. Managed to track down the people who were in possession of some of this tape, and have been working with them or working on them, I should say, for as I said, about several, probably about five months now to-
 
 [00:11:48] Art Bell:  
-Was who's got it? Call here, call there, track down this rumor, track down that rumor.
+Oh, it was "Who's got it?" Call here, call there, track down this rumor, track down that rumor.
 
 [00:11:53] René Barnett:  
 Absolutely.
@@ -142,25 +142,31 @@ Absolutely.
 All right, I would like to stop you for one second, Keith, my webmaster, Keith. If you're listening, please under latest news and items, if you would put a link to the still photograph from this video, if you could get that up there, would be very helpful for anybody going to the website. We do have a still photograph from the video that you finally got your hands on, and I guess it was somebody from Rocket Video. Is that correct?
 
 [00:12:20] René Barnett:  
-Rocket Pictures in Beverly
+Rocket Pictures in Beverly Hills.
 
 [00:12:21] Art Bell:  
-Hills. Pictures. All
+Pictures. All right.
 
-[00:12:21] René Barnett:  
-Right. Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable. And what they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
+[00:12:22] René Barnett:  
+Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable. And what they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
 
 [00:13:11] Art Bell:  
 How long is the actual footage?
 
 [00:13:15] René Barnett:  
-Now, the actual footage that the gentleman has, I'm not sure how long. The Rocket Pictures people have obtained just about three minutes, just shy of three minutes.
+Now, the actual footage that the gentleman has, I'm not sure how long. The Rocket Pictures people have obtained just about three minutes, just shy of three minutes of video.
 
 [00:13:26] Art Bell:  
-All right, about three minutes. That's all I've really heard there is. Now, maybe there's more. There
+All right, about three minutes. That's all I've really heard there is. Now, maybe there's more, but-
 
 [00:13:30] René Barnett:  
-Is more. There is more. Supposedly more, but this is what they have to work with.
+There is more. There is more.
+
+[00:13:32] Art Bell:  
+Oh, there is more.
+
+[00:13:33] René Barnett:  
+Supposedly more, but this is what they have to work with.
 
 [00:13:37] Art Bell:  
 Huh.

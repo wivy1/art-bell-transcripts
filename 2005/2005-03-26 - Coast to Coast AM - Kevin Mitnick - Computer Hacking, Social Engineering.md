@@ -1148,30 +1148,66 @@ I'm getting a lot of requests via Fast Blast. You know, I have the computer thin
 I don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
 
 [01:30:57] Art Bell:  
-Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: Ask Kevin Art, would you please about Wi-Fi hacking and war driving and accessing unsecured networks? Very popular these days. I must tell you, Kevin, I have friends who war drive. so all those
+Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: Ask Kevin Art, would you please about Wi-Fi hacking and war driving and accessing unsecured networks? Very popular these days. I must tell you, Kevin, I have friends who war drive. So-
 
 [01:31:28] Kevin Mitnick:  
-Amateur radio operators.
+All those amateur radio operators.
 
 [01:31:32] Art Bell:  
-I shall not name any names, but but war driving. Let's explain a little bit what he means by that. Which, please, what is sure, sure?
+I shall not name any names, but but war driving. Let's explain a little bit what he means by that. Would you please? What is-
+
+[01:31:39] Kevin Mitnick:  
+Sure, sure.
+
+[01:31:40] Art Bell:  
+War driving?
 
 [01:31:40] Kevin Mitnick:  
-Well, I mean with the ubiquitous wireless connectivity these days, especially with 802.11, which is 802.11b. That's like the protocol that's used like at Starbucks if you're using T-Mobile. Well, most of these most consumers these days are going to their local electronics shop and they're installing wireless access points at their homes. Businesses are doing the same. And what war driving does? It's simply driving around the neighborhood. And in some types, in some cases, it's called ward walking, where you walk with your laptop, like if you're in Manhattan, and you identify businesses and people that have open wireless networks. There are
+Well, I mean with the ubiquitous wireless connectivity these days, especially with 802.11, which is 802.11b. That's like the protocol that's used like at Starbucks if you're using T-Mobile. Well, most of these most consumers these days are going to their local electronics shop and they're installing wireless access points at their homes. Businesses are doing the same. And what war driving does? It's simply driving around the neighborhood. And in some types, in some cases, it's called ward walking, where you walk with your laptop, like if you're in Manhattan-
+
+[01:32:18] Art Bell:  
+Mm.
+
+[01:32:18] Kevin Mitnick:  
+And you identify businesses and people that have open wireless networks.
 
 [01:32:24] Art Bell:  
-There are literally tens of thousands, hundreds of thousands, millions. What
+There are-
+
+[01:32:25] Kevin Mitnick:  
+There are literally-
+
+[01:32:26] Art Bell:  
+What, tens of thousands, hundreds of thousands-
+
+[01:32:27] Kevin Mitnick:  
+Oh!
+
+[01:32:28] Art Bell:  
+Millions, what?
 
 [01:32:29] Kevin Mitnick:  
-I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I've been traveling all around the world doing speeches on security, and in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their network, and it's pretty scary. And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your data. And
+I would say, hundreds of thousands.
+
+[01:32:31] Art Bell:  
+Hundreds of thousands.
+
+[01:32:31] Kevin Mitnick:  
+I mean, and we're not talking just in the United States, Art. I've been traveling all around the world doing speeches on security, and in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their network, and it's pretty scary. And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your data. And
 
 [01:33:19] Art Bell:  
-Is 128-bit encryption safe? No,
+Is 128-bit encryption safe or not?
 
 [01:33:23] Kevin Mitnick:  
-Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a program called Etherial or Ethereal was another way of saying it.
+No, not using WEP because of the-
 
-[01:33:46] Unknown Speaker 3:  
+[01:33:24] Art Bell:  
+No?
+
+[01:33:24] Kevin Mitnick:  
+No, because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a program called Etherial or Ethereal was another way of saying it.
+
+[01:33:46] Art Bell:  
 Yes.
 
 [01:33:47] Kevin Mitnick:  

@@ -545,25 +545,25 @@ Yes.
 Why did Lieutenant Curso seem to skirt the subject of time travel?
 
 [00:37:53] Art Bell:  
-Lieutenant Colonel
+Lieutenant Colonel.
 
 [00:37:54] Caller 7 (Orrin):  
 Curso. Yeah.
 
 [00:37:55] Art Bell:  
-Lieutenant Colonel
+Lieutenant Colonel.
 
 [00:37:56] Caller 7 (Orrin):  
-Colonel
+Lieutenant Colonel Curso.
 
 [00:37:57] Art Bell:  
-Curso. No. Stop and listen. Lieutenant Colonel Corso.
+No. Stop and listen. Lieutenant Colonel Corso.
 
 [00:38:02] Caller 7 (Orrin):  
-Corso,
+Corso, pardon me.
 
 [00:38:03] Art Bell:  
-Pardon me. Why did he skirt the question about time travel?
+There you go. Why did he skirt the question about time travel?
 
 [00:38:06] Caller 7 (Orrin):  
 Yeah,

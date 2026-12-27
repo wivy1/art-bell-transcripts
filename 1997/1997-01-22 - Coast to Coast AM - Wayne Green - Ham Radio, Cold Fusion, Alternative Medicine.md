@@ -2376,13 +2376,13 @@ Right, so they're going to have to pay more. That's all.
 Yeah.
 
 [02:24:21] Wayne Green:  
-But, you know, a couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and getting poisoned. All
+But, you know, a couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and getting poisoned.
 
 [02:24:28] Art Bell:  
-Right, where? So, what route do you suggest for them if they want to buy one of these machines?
+All right. Where- So, what route do you suggest for them if they want to buy one of these machines? How do they do that?
 
 [02:24:35] Wayne Green:  
-What they need to do is get in touch with me, and I'll give them an 800 number to call.
+Well, what they need to do is get in touch with me, and I'll give them an 800 number to call.
 
 [02:24:39] Art Bell:  
 All right, all right, that's good. And the way to get in touch with you, I don't want to be terribly redundant here, but if not, the network's going to get swamped with your numbers. So, let's give out your 800 numbers, please.

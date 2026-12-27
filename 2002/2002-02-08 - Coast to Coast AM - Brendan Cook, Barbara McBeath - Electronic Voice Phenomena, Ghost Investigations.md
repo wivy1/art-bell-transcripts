@@ -1714,16 +1714,16 @@ During the news break, I was listening to the news and USA Radio News, and they 
 All right, this hour I would like to do what we really haven't had much time to do in the past. Brendan Cook and Barbara McBeath do very, very, very interesting work. Well, or it's a hobby, I suppose. You all have to support yourselves, so you probably have jobs or something or another, right?
 
 [02:10:38] Barbara McBeath:  
-Yes, we work to support our
+Yes, we work to support our-
 
 [02:10:42] Art Bell:  
-Hobby
+Hobby?
 
 [02:10:43] Barbara McBeath:  
-Habit.
+Habit here.
 
 [02:10:44] Art Bell:  
-Habit is it? Is that how you would now describe it? A habit?
+Habit. Is it- Is that how you would now describe it? A habit?
 
 [02:10:47] Barbara McBeath:  
 No, it's a it's really serious research, and we would love to have the opportunity to go to some locations around the world that have reported haunting activity, some of the most haunted ones that are known. But since we are funding ourselves, we probably will not ever have a chance to. But you know, it's a serious research for us, and we put in as much time into this as we do our regular jobs.
