@@ -697,15 +697,27 @@ A viral, not a bacterial. A viral.
 Now this is of contrails tested over Australia, then?
 
 [01:27:31] Stan Deyo:  
-No, this is in the States that they're doing. Now we've had one test near you know the deep space tracking telescope or you know radio telescope at or just outside Tamworth in New South Wales. Well, about 40 or 50 miles from there, there's a small town that had a reported fall about six months ago after the contrails. Other than that, we haven't had any other reports in the cities in Australia that we know of. Anyway, we're still checking, but I'm sure with the network we've got here, we'd heard very rapidly. The point I'm trying to get to is this. Now, well, first of all, that one report coming from that friend of ours who had it analyzed. This material had to fall through the atmosphere. It was contaminated by the time it got to the ground. Right. So, in his case, the viral compound could have been something out of the air, or he could have had it on his fingers if he didn't bottle it properly, even though they said they did. So, I wouldn't get too excited about that.
+No, this is in the States that they're doing. Now we've had one test near you know the deep space tracking telescope or you know radio telescope at or just outside Tamworth in New South Wales. Well, about 40 or 50 miles from there, there's a small town that had a reported fall about six months ago after the contrails. Other than that, we haven't had any other reports in the cities in Australia that we know of. Anyway, we're still checking, but I'm sure with the network we've got here, we'd have heard very rapidly. The point I'm trying to get to is this. Now, well, first of all, that one report coming from that friend of ours who had it analyzed. This material had to fall through the atmosphere. It was contaminated by the time it got to the ground.
 
-What has happened today in the news is of interest to me in that if it is biological warfare, it would probably be coming from the Middle East from somebody connected to Saddam Hussein. So today, March the 1st, your time, a guy named Frank Ricciardone, who has just been appointed U.S. special representative for transition in Iraq, made a public statement in Turkey, which was quoted by the Milliyet newspaper, saying that there will be a military coup and overthrow Saddam Hussein. It will come suddenly and without warning, and he will be overthrown by his own military. Now, why is he saying that? Because this jeopardizes the Turkish and the Kurdish negotiations that he's over there for by making this open statement. But it's a threat to Saddam to watch his backside and perhaps try to confuse him. While back over in the United States, meantime, you're saying why would they take this risk? What do we have with the contrails? We have some chemistry that's coming down and making people sick. Not everyone, but a percentage of the population. Is it something our government is doing to prepare us for biological warfare, or is it bio warfare by some element inside our government,
+[01:28:19] Art Bell:  
+Right.
+
+[01:28:19] Stan Deyo:  
+So, in his case, the viral compound could have been something out of the air, or he could have had it on his fingers if he didn't bottle it properly, even though they said they did. So, I wouldn't get too excited about that.
+
+What has happened today in the news is of interest to me in that if it is biological warfare, it would probably be coming from the Middle East from somebody connected to Saddam Hussein. So today, March the 1st, your time, a guy named Frank Ricciardone, who has just been appointed U.S. special representative for transition in Iraq, made a public statement in Turkey, which was quoted by the Milliyet newspaper, saying that there will be a military coup and overthrow Saddam Hussein. It will come suddenly and without warning, and he will be overthrown by his own military. Now, why is he saying that? Because this jeopardizes the Turkish and the Kurdish negotiations that he's over there for by making this open statement. But it's a threat to Saddam to watch his backside and perhaps try to confuse him. While back over in the United States, meantime, you're saying why would they take this risk? What do we have with the contrails? We have some chemistry that's coming down and making people sick. Not everyone, but a percentage of the population.
+
+[01:29:40] Art Bell:  
+Mm-hmm.
+
+[01:29:41] Stan Deyo:  
+Is it something our government is doing to prepare us for biological warfare, or is it bio warfare by some element inside our government?
 
 [01:29:48] Art Bell:  
 Or is it testing? Yeah, essentially biological warfare testing.
 
 [01:29:54] Stan Deyo:  
-Well,
+Well, I-
 
 [01:29:55] Art Bell:  
 Now I had thought myself, Stan, that we might be in the middle of some sort of mass secret inoculation program, because frequently when people are inoculated against this or that for a period, they get sick.

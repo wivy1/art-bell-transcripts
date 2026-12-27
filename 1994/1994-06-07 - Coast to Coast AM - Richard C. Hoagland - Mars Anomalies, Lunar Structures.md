@@ -245,7 +245,7 @@ Good. Quick question. I know you've had it before. Came in by fax, Richard. Woul
 Technically, it's not really possible. Mars is literally too far away. If you do the numbers, you know the size of the Hubble mirror is about 100 inches, about 95 inches. You know we're 50 million miles from Mars at this opposition, you do the standard numbers you find in any astronomy textbook, and what you find is that the face is about one pixel, one picture element across. You have got to go to Mars to get data.
 
 [00:22:44] Art Bell:  
-Got to go? Yeah, I can understand that. One pixel is just nothing at all to work with.
+Got to go. Yeah, I can understand that. One pixel is just nothing at all to work with.
 
 [00:22:49] Richard C. Hoagland:  
 Nope.

@@ -60,22 +60,58 @@ Exactly. We have a deal. At least my part of the contract reads almost like Orso
 This is going to be some movie.
 
 [00:04:40] Richard C. Hoagland:  
-It really is. We are having so much fun. We're putting the finishing touches on the script. Paul is in Hollywood. Poor guy. Tonight he had to go to a Golden Globe party, and there's one tomorrow night, and the next night. And if I was actually supposed to be in Hollywood working with him, really,
+It really is. We are having so much fun. We're putting the finishing touches on the script. Paul is in Hollywood. Poor guy. Tonight he had to go to a Golden Globe party, and there's one tomorrow night, and the next night. And if- I was actually supposed to be in Hollywood working with him, you know.
 
 [00:04:59] Art Bell:  
-You know, Richard, do you know how totally not my thing that is? Exactly, I have to get dressed up.
+Really?
+
+[00:05:00] Richard C. Hoagland:  
+Ah, yes.
+
+[00:05:00] Art Bell:  
+You know, Richard, do you know how totally not my thing that is?
+
+[00:05:03] Richard C. Hoagland:  
+Exactly.
+
+[00:05:03] Art Bell:  
+That you have to get dressed up and-
 
 [00:05:05] Richard C. Hoagland:  
 Oh God, yes.
 
 [00:05:06] Art Bell:  
-You know, in a tux, and then proceed to this automatic sort of procession. Oh man, I hate that kind of stuff, Richard. I
+You know, in a tux,
+
+[00:05:08] Richard C. Hoagland:  
+Mm.
+
+[00:05:08] Art Bell:  
+and then proceed to this automatic sort of procession. Oh man, I hate-
+
+[00:05:12] Richard C. Hoagland:  
+Well, there-
+
+[00:05:13] Art Bell:  
+that kind of stuff, Richard. I hate it.
 
 [00:05:14] Richard C. Hoagland:  
 There is a timing.
 
 [00:05:15] Art Bell:  
-You know, it's between not going to the opera. You know, going to the opera. Put a gun in my head.
+You know,
+
+[00:05:15] Richard C. Hoagland:  
+I mean-
+
+[00:05:15] Art Bell:  
+it's between that and going to the opera. You know, if I- going to the opera.
+
+[00:05:19] Richard C. Hoagland:  
+You know-
+
+[00:05:20] Art Bell:  
+Put a gun to my head.
 
 [00:05:20] Richard C. Hoagland:  
 I could, you know, I could do it for a little while to meet certain people. But right now, I'm in this creative mode where we're, you know, I literally worked 24 hours around the clock yesterday.

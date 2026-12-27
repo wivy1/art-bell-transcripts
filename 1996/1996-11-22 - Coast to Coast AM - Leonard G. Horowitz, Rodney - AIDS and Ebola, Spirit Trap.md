@@ -1116,22 +1116,28 @@ Well, it's a good question, Doctor. How far has it come? In other words, if you 
 It's probably close to that, if not there.
 
 [01:26:04] Art Bell:  
-Close to that, if not there. So, if somebody were to ask you if you're going to get a job, Doctor, and they wanted a hair sample, would you provide
+Close to that, if not there. So, if somebody were to ask you if you're going to get a job, Doctor, and they wanted a hair sample, would you provide it?
 
 [01:26:13] Leonard G. Horowitz:  
-Yeah, well, a blood sample. This is why many of the military personnel are very concerned about giving blood. You bet. Not certain that the hair. It's possible that they could probably test chemicals in the hair. Is probably you get more information on chemical toxicity or substance abuse from hair samples. But I think if you really want information about the human genome, you want to get some blood.
+Yeah, well, a blood sample. This is why many of the military personnel are very concerned about giving blood.
+
+[01:26:21] Art Bell:  
+You bet.
+
+[01:26:21] Leonard G. Horowitz:  
+I'm not certain that the hair- It's possible that they could probably test chemicals in the hair. Is probably you get more information on chemical toxicity or substance abuse from hair samples. But I think if you really want information about the human genome, you want to get some blood.
 
 [01:26:35] Art Bell:  
-You want blood? Well, I had heard that hair roots are a rich reservoir of DNA.
+You want blood. Well, I had heard that hair roots are a rich reservoir of DNA.
 
 [01:26:41] Leonard G. Horowitz:  
 Yeah, that's very plausible, and I don't doubt that what you are saying could be very, very possible.
 
 [01:26:47] Art Bell:  
-All right, wildcard line. You are on the air with Doctor Leonard Horowitz. Welcome. Oh,
+All right, wildcard line. You're on the air with Doctor Len Horowitz. Welcome.
 
 [01:26:50] Caller 4 (Bill):  
-Hi. I am Bill from Youngstown, Ohio.
+Oh, hi, Art. Bill from Youngstown, Ohio.
 
 [01:26:52] Art Bell:  
 Yes, sir.
@@ -3469,19 +3475,31 @@ No, I'm a factory worker, as a matter of fact.
 All right, there's your answer.
 
 [02:49:48] Caller 24:  
-Okay. What about taking a picture through that night scope? Do you
+Okay. What about taking a picture through that night scope?
+
+[02:49:51] Rodney:  
+Mm.
 
 [02:49:52] Art Bell:  
-Have a night scope?
+Do you have a night scope?
 
 [02:49:52] Rodney:  
 I have no night scope.
 
 [02:49:54] Art Bell:  
-Then have a night scope.
+Doesn't have a night scope.
 
 [02:49:55] Caller 24:  
-Well, you better get that picture and then send that to Art Bell right away, so we can get it, get it, take a good look. Otherwise, Rodney, I think you're the fellow who's talking that rolled up dog poopy, and you better go out and get yourself another phone. Right. Okay.
+Well, you better get that picture and then send that to Art Bell right away, so we can-
+
+[02:49:59] Rodney:  
+Right.
+
+[02:49:59] Caller 24:  
+get it, get it, take a good look. Otherwise, Rodney, I think you're the fellow who's talking that rolled up dog poopy, and you better go out and get yourself another phone.
+
+[02:50:06] Rodney:  
+Right. Okay.
 
 [02:50:07] Art Bell:  
 All right. Thank you. All right. Now I've got several pieces of advice by fax. My fax machine is going absolutely crackers here. Aren't? What are some things that Everett has predicted? Aside from the air disaster, which we've already documented for you as true, what else did he predict?

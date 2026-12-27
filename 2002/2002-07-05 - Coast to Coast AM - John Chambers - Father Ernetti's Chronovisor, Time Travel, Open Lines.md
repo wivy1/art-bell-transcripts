@@ -1685,7 +1685,7 @@ I tell you no more than what I'm telling you now. But most of the people that ha
 Yeah.
 
 [02:00:19] Caller 15 (Robert):  
-So the vast majority, what you are asking, the vast majority of people that have gone through those portals, probably like the two people that you said who were working on these things, where they would have gotten the energy and the parts, because time is a third dimension concept; it does not exist in any other dimension.
+So the vast majority, what you are asking, the vast majority of people that have gone through those portals, probably like the two people that you said who were working on these things, where they would have gotten the energy and the parts, because time is a third dimension concept; it does not exist in any other dimension except the third.
 
 [02:00:39] Art Bell:  
 Well, I don't know how long you've been listening to my program, but Mad Man Marcum was, in fact modulating the field he created with a laser. Did you know that?
@@ -1694,10 +1694,10 @@ Well, I don't know how long you've been listening to my program, but Mad Man Mar
 Yes, and I heard that tonight.
 
 [02:00:53] Art Bell:  
-Oh, you did know that.
+Oh. Oh, you did know that.
 
 [02:00:54] Caller 15 (Robert):  
-What you are? Well, see, the concepts they do have the physics because all of this was based on the work of Tesla, who was by far ahead of his time. Most of his writings that were confiscated later on have never been seen.
+What you are- Well, see, the concepts, they do have the physics because all of this was based on the work of Tesla, who was by far ahead of his time. Most of his writings that were confiscated later on have never been seen.
 
 [02:01:10] Art Bell:  
 That's right.

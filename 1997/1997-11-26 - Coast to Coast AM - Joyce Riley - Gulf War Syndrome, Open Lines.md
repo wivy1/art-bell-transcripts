@@ -241,17 +241,17 @@ I have something floating around in behind my left ear that showed up when I was
 [00:29:29] Art Bell:  
 Well, you talk to Whitley, and he points you toward a doctor who will take a look at it, or you go to your local doctor and have an X-ray or an MRI or something.
 
-[00:29:41] Caller 2 (Jessie):  
-Laughs at me, and he won't take an X-ray of it. But this thing is back there; it's got a mole on it. I can feel it moving around. There's two of them side by side, right behind the left ear.
+[00:29:40] Caller 2 (Jessie):  
+No, the local doctor just laughs at me, and he won't take an X-ray of it. But this thing is back there; it's got a mole on it. I can feel it moving around. There's two of them side by side, right behind the left ear.
 
-[00:29:50] Art Bell:  
-Demand an X-ray.
+[00:29:48] Art Bell:  
+Demand. Demand. Demand an X-ray.
 
 [00:29:51] Caller 2 (Jessie):  
-Oh yeah, right. With the Canadian health system, you don't have the right to demand.
+Oh yeah, right. With the Canadian health system, you don't have the right to demand. You do what you're told.
 
 [00:29:54] Art Bell:  
-Oh, that's right. You live in Canada. Well, he'll drive down here to where you pay for things, and they'll do it.
+Oh, that's right. You live in Canada. Well, hell, drive down here to where you pay for things, and they'll do it.
 
 [00:30:00] Caller 2 (Jessie):  
 14 hours to get across the border? I don't think so, Art.
