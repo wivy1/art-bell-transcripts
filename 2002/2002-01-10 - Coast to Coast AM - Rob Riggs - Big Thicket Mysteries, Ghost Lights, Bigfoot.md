@@ -1325,7 +1325,13 @@ Why not? Here's a pretty interesting question.
 Yeah, why not?
 
 [01:20:22] Art Bell:  
-If you were in the area of the formation, the kind of formation you've got a photograph of, and you had the opportunity
+If you were in the area of the formation, the kind of formation you've got a photograph of,
+
+[01:20:29] Rob Riggs:  
+Mm-hmm.
+
+[01:20:30] Art Bell:  
+And you had the opportunity
 
 [01:20:32] Rob Riggs:  
 To jump through it?
@@ -1340,7 +1346,13 @@ Would you do it?
 I asked first.
 
 [01:20:38] Rob Riggs:  
-Well, that's a good question. Huh.
+Well, that's a good question.
+
+[01:20:43] Art Bell:  
+Uh-huh.
+
+[01:20:43] Rob Riggs:  
+Uh-
 
 [01:20:45] Art Bell:  
 Yes, it is.

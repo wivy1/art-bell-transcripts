@@ -288,10 +288,34 @@ And for the most part, yes.
 Really, is it a look? Is it a what? I mean, I'd like to know how to recognize vampire.
 
 [00:11:21] Morgan:  
-It's more of a spiritual vibe that someone gives off, and when you sense that, you can then draw into that and get to know the person better. And as time goes on, you find out if they would be interested
+It's more of a spiritual vibe that someone gives off, and when you sense that, you can then draw into that and get to know the person better.
+
+[00:11:34] Art Bell:  
+Mm-hmm.
+
+[00:11:35] Morgan:  
+And as time goes on, you find out if they would be interested
 
 [00:11:39] Art Bell:  
-In joining, making a donation, all of the above. You know, it's hard for. Do you understand? It's hard for most, probably Americans sitting here listening, to believe that there really are vampires. I mean, it really will come as a shock to a lot of people. I mean, it's just sort of the thing of myth and movie. But it's real.
+In joining, making a donation, all of the above.
+
+[00:11:41] Morgan:  
+Mm-hmm.
+
+[00:11:42] Art Bell:  
+Huh?
+
+[00:11:42] Morgan:  
+Mm-hmm.
+
+[00:11:43] Art Bell:  
+You know? It's hard for- Do you understand? It's hard for most, probably Americans sitting here listening, to believe that there really are vampires. I mean, it really will come as a shock to a lot of people. I mean, it's just sort of the thing of myth and movie.
+
+[00:12:00] Morgan:  
+Mm-hmm.
+
+[00:12:00] Art Bell:  
+But it's real, huh?
 
 [00:12:01] Morgan:  
 Oh yes, and this is a worldwide phenomenon. I've so learned. In New York City, there's thousands. In Atlanta, there's several thousand.

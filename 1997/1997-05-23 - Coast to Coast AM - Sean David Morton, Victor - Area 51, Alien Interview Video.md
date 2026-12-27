@@ -994,13 +994,19 @@ Oh, are we going away for several minutes?
 Several minutes, yes.
 
 [01:37:21] Victor:  
-Well, possibly I'll stay a little longer, but I must-
+Well, possibly I'll stay a little longer, but I-
+
+[01:37:23] Art Bell:  
+Good.
+
+[01:37:23] Victor:  
+I must, the-
 
 [01:37:24] Art Bell:  
-The good. You're doing very well. I understand. We'll try
+Good. You're doing very well. I understand. We'll try and-
 
 [01:37:26] Victor:  
-And well. My feeling is that this is perhaps my last public statement.
+Well, my feeling is that this is perhaps my last public statement, so-
 
 [01:37:31] Art Bell:  
 I understand. So we should make it a good one. Stay right there, my guests, Victor and Sean David Morton. I'm Art Bell.

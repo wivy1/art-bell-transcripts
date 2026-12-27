@@ -2592,19 +2592,19 @@ Makes you want to think what else is-
 However, I think they ought to check the fingerprints. The FBI ought to dust them quick.
 
 [02:18:41] Caller 26:  
-Before more fingerprints would certainly on there suddenly pop on there.
+Before more fingerprints which shouldn't be on there suddenly pop on there?
 
 [02:18:45] Art Bell:  
-Well, yeah,
+Well, yeah.
 
 [02:18:46] Caller 26:  
-Yeah,
+Yeah.
 
 [02:18:47] Art Bell:  
-I agree
+That's right.
 
 [02:18:47] Caller 26:  
-With that.
+I agree with that.
 
 [02:18:48] Art Bell:  
 I mean, they said now from what I've heard, thank you. They said they sent the papers back to the FBI, right? So presumably these papers are in FBI hands right now, and absolutely they ought to go over them and look and see whose fingerprints they find. If all they find is a low-level military guy, then fine. If they find other fingerprints, then it could be a bit of a problem. West of the Rockies, you're on the air.

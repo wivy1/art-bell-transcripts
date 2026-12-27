@@ -3285,10 +3285,10 @@ Oh God, bless you, Art.
 I'm simply old enough not to give a damn anymore. All right, thank you very much. We're so short on time. First-time caller line, you're on the air with Dr. Jonathan Reed and Robert Raith. Hello.
 
 [03:32:19] Caller 7 (Brooks):  
-Oh, my name is Brooks again from Vaughn, Washington, and I'm
+Oh, my name is Brooks again from Vaughn, Washington, and I'm sorry for-
 
 [03:32:22] Art Bell:  
-Sorry. Brooks, we're only allowed. I'm sorry, we're only allowed to take one call per customer per night. East of the Rockies, you're on the air. Hi.
+Brooks, we're only allowed- I'm sorry, we're only allowed to take one call per customer per night. East of the Rockies, you're on the air. Hi.
 
 [03:32:29] Caller 10 (Buck):  
 Yeah, hello, Art. This is Buck from Virginia.
