@@ -200,13 +200,25 @@ So you go into the- you're really frustrated. You're thinking about this person 
 Mm-hmm.
 
 [00:21:13] Blanche Barton:  
-And you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad, bad things to happen to them, and you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal, you know.
+And you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad, bad things to happen to them, and you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out.
+
+[00:21:29] Art Bell:  
+Mm.
+
+[00:21:29] Blanche Barton:  
+It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal, you know.
 
 [00:21:37] Art Bell:  
 As far as you're concerned.
 
 [00:21:39] Blanche Barton:  
-You've spoken to the universe. It's going to happen. Whatever's supposed to happen will happen. So next week, you go into work, and this schmo has been promoted and moved to Hawaii. So did your curse work? Well, you don't have to deal with him anymore, do you? So, and maybe he'll get caught in a wonderful storm in Hawaii, and maybe his life will be terrible.
+You've spoken to the universe. It's going to happen. Whatever's supposed to happen will happen. So next week, you go into work, and this schmo has been promoted and moved to Hawaii. So did your curse work? Well, you don't have to deal with him anymore, do you? So, and maybe he'll get caught in a wonderful storm in Hawaii.
+
+[00:22:00] Art Bell:  
+Oh, yeah, yeah, yeah, yeah, yeah.
+
+[00:22:00] Blanche Barton:  
+And maybe his life will be terrible.
 
 [00:22:02] Art Bell:  
 So maybe you go in next week, and he was hit by a Mack truck. Now has about 35 broken bones and is in traction in the hospital.

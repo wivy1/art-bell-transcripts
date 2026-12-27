@@ -2489,10 +2489,22 @@ Yeah. Yes, KOGO land, Art. About three weeks ago, old Charlie Schumer was on the
 Yeah.
 
 [02:54:16] Caller 25:  
-And he mentioned a chemical called methylene chloride. Right. So I called my brother, the chemist, and the statement that Schumer was making - that he said, "Well, you know, people are accusing us of using flammable liquids in there," and he says, "As a matter of fact, methylene chloride would be a flame retardant."
+And he mentioned a chemical called methylene chloride.
+
+[02:54:20] Art Bell:  
+Right.
+
+[02:54:20] Caller 25:  
+So I called my brother, the chemist, and the statement that Schumer was making - that he said, "Well, you know, people are accusing us of using flammable liquids in there," and he says, "As a matter of fact, methylene chloride would be a flame retardant."
 
 [02:54:38] Art Bell:  
-Well, well, only only if it's pooled on the ground. If it's in aerosol form, in other words, a mist in the air. It's highly flammable.
+Well-
+
+[02:54:39] Caller 25:  
+Well, see-
+
+[02:54:39] Art Bell:  
+Only, only if it's pooled on the ground. If it's in aerosol form, in other words, a mist in the air. It's highly flammable.
 
 [02:54:47] Caller 25:  
 Yeah, and here's the fine point of the thing. When I talked to my brother, the chemist, he said, "Well, look," he says, "anything that displaces air could be termed a flame retardant. You could have pure nitrogen in there, and of course, you would asphyxiate on that." And he says, "In certain conditions," and he says it depends on what they're using it for, "as a solvent or possibly as a carrier of the gas." But the thing, you know, but this is how they try to twist things around, you know, as far as when they try to.

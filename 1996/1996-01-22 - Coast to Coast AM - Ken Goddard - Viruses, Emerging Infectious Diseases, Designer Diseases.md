@@ -280,28 +280,58 @@ I know the experience all too well.
 Oh, really?
 
 [00:12:07] Ken Goddard:  
-Oh, yeah. Do
+Oh, yeah.
 
 [00:12:08] Art Bell:  
-Do listeners? You mean they get? The
+Do listeners? You mean they get-
 
 [00:12:11] Ken Goddard:  
-The author's dream is to be surrounded by hundreds of copies of your books, and you have this illusion that people will be climbing over each other and grab the last one. I was able in a in a shopping mall when the first time I did it, surrounded by all those books, and for a half hour, no one would come near me until finally a small [unclear] what I was doing up there, if I was really a writer. Bless her little soul, I talked to her for two minutes, encouraged her to be a writer, and adults finally came towards me. I learned to bring somebody with me to talk to.
+The author's dream is to be surrounded by hundreds of copies of your books, and you have this illusion that people will be climbing over each other and grab the last one.
+
+[00:12:19] Art Bell:  
+Yeah.
+
+[00:12:20] Ken Goddard:  
+I was able in a in a shopping mall one of the first times I did it, surrounded by all those books, and for a half hour, no one would come near me until finally-
+
+[00:12:27] Art Bell:  
+Really?
+
+[00:12:27] Ken Goddard:  
+a small [unclear] what I was doing up there, if I was really a writer. And bless her little soul, I talked to her for two minutes-
+
+[00:12:35] Art Bell:  
+Oh.
+
+[00:12:35] Ken Goddard:  
+encouraged her to be a writer, and adults finally came towards me. I learned to bring somebody with me to talk to.
 
 [00:12:42] Art Bell:  
-I see. Well, I'll bring my little entourage. I'll bring my wife. She'll be there, and my wife. A few days. You won't put up with it anymore. Hi, mine may not. Well, this is gonna be my only only time I'm ever doing it. All right, let's try one more quick call here for the bottom of the hour. First-time caller line. You're on the air with Ken Goddard. Hi. Hi
+I see. Well, I'll bring my little entourage. I'll bring my wife. She'll be there, and my publisher'll be there.
+
+[00:12:47] Ken Goddard:  
+My wife, she won't put up with it anymore.
+
+[00:12:51] Art Bell:  
+Mine may not. Well, this is gonna be my only only time I'm ever doing it. All right, let's try one more quick call here for the bottom of the hour. First-time caller line. You're on the air with Ken Goddard. Hi.
 
 [00:12:59] Caller 4:  
-There, Bill Boy. You're a hard guy to get through to. Well,
+Hi there, Bill Boy. You're a hard guy to get through to.
 
 [00:13:02] Art Bell:  
-You got me anyway. Where are you?
+Well, you got me anyway. Where are you?
 
 [00:13:04] Caller 4:  
-Okay, I'm in Springfield, Oregon. Yes, sir. And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe 5% or less is is what all of these conspiracy theorists are relating to. But by golly, I am glad you are down there because you guys are doing ballistics all these poachers and everything,
+Okay, I'm in Springfield, Oregon.
+
+[00:13:06] Art Bell:  
+Yes, sir.
+
+[00:13:06] Caller 4:  
+And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe 5% or less is is what all of these conspiracy theorists are relating to. But by golly, I am glad you are down there because you guys are doing ballistics on all these poachers and everything, because for every one-
 
 [00:13:31] Ken Goddard:  
-Because we help the local folks around here.
+I should explain, we help the local folks around here.
 
 [00:13:33] Art Bell:  
 Wait a minute, sir. Wait a minute. He's explaining.

@@ -289,7 +289,13 @@ Okay. So someone at work is really working against you. Someone is telling the b
 Yes.
 
 [00:35:48] Blanche Barton (recorded August 13, 2015):  
-So you go into the- you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out.
+So you go into the- you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry.
+
+[00:35:54] Art Bell (recorded August 13, 2015):  
+Mm-hmm.
+
+[00:35:54] Blanche Barton (recorded August 13, 2015):  
+And you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out.
 
 [00:36:10] Art Bell (recorded August 13, 2015):  
 Mm.
