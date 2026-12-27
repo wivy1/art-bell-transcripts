@@ -1013,13 +1013,13 @@ Well, if it's a field strength meter, you're gulping the whole spectrum simultan
 Well, that's right,
 
 [01:53:08] Roger Tolces:  
-And then you never really know what part of the spectrum, and they are very susceptible to structural. You have metal in the structure, a lot of times you've got these frequency resonances where the structure itself will reemit. That's the other thing about people that have these kind of problems. With first thing we do is we get them off mattresses that have springs in them, because you know if you are laying on a mattress that has springs that are all tied together by metal ties, it's like laying on an antenna that would be the size of a battleship antenna.
+And then you never really know what part of the spectrum, and they are very susceptible to structural - you know, if you have metal in the structure, a lot of times you've got these frequency resonances where the structure itself will reemit. That's the other thing about people that have these kind of problems. With first thing we do is we get them off mattresses that have springs in them, because you know if you are laying on a mattress that has springs that are all tied together by metal ties, it's like laying on an antenna that would be the size of a battleship antenna.
 
 [01:53:40] Art Bell:  
 Well, I suppose I mean that presumes though that you have an extremely high level source of RF, you know, in the immediate in your rather immediate area.
 
 [01:53:51] Roger Tolces:  
-Well, the thing about it is that for people that have electrical hypersensitivity, they only have to lay on something that can regenerate of that size and up just by the metal there, and the interesting thing is, I approached one of the mattress manufacturers, and I said, "Do you guys ever figure out the resonance?" And the guy sent me back this gigantic paper on the formulas of resonance of these of the inner core of the.
+Well, the thing about it is that for people that have electrical hypersensitivity, they only have to lay on something that can regenerate of that size and amplify it up just by the metal there, and the interesting thing is, I approached one of the mattress manufacturers, and I said, "Do you guys ever figure out the resonance?" And the guy sent me back this gigantic paper on the formulas of resonance of these of the inner core of the.
 
 [01:54:14] Art Bell:  
 On the mattresses, really.

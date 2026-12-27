@@ -822,10 +822,16 @@ Yes, for some of them it is.
 Or a good, I don't know, a good surprise, bad surprise, hard to tell. Some of them are probably saying, "Sheesh, I knew I was dying. I actually had come to terms with it. What the hell is this?"
 
 [01:05:46] Laurie Jacobson:  
-Yes. Why can I, you know, why can I still hear and see and not be seen? It can be a very frustrating thing. It happens to a lot of children who don't understand about death, who haven't even reached, you know, an age where their parents explained.
+Yes. Why can I, you know, why can I still hear and see and not be seen? It can be a very frustrating thing. It happens to a lot of children who don't understand about death, who haven't even reached, you know, an age where their parents explained heaven and hell to them.
 
 [01:06:04] Art Bell:  
-Yeah, I was going to say, what about the children that hadn't, and we were beginning to touch on them, hadn't even experienced life yet? The ones who haven't even talked yet. What can possibly occur to them?
+Yeah, I was going to say, what about the children that hadn't, and we were beginning to touch on them, hadn't even experienced life yet? The ones who haven't even talked yet. What can -
+
+[01:06:13] Laurie Jacobson:  
+I know.
+
+[01:06:13] Art Bell:  
+What can possibly occur to them?
 
 [01:06:16] Laurie Jacobson:  
 Well, you know, I heard a story. A woman had a near-death experience. I think she died on the operating table and she was brought back to life. But while she was "quote dead" end quote, she saw her mother, she saw her grandmother, she saw all these people who had passed on, and there was this adolescent who looked at her and said, "What are you doing here?" And instinctively, she knew it was a child she hadn't had yet.
@@ -834,7 +840,31 @@ Well, you know, I heard a story. A woman had a near-death experience. I think sh
 Ooh!
 
 [01:06:53] Laurie Jacobson:  
-And sent her rushing back to that table. So that was kind of that. You know, that was kind of an odd story. And we were talking about Sharon Tate and the fact that she was murdered when she was eight and a half months pregnant. Yes. I mean, that child. For all intents and purposes was living at eight and a half months. It could have, he could have been born. I mean, he was fully formed, and so I believe his spirit also was fully formed.
+And, whew, sent her rushing back to that table.
+
+[01:06:57] Art Bell:  
+"Whew" is right.
+
+[01:06:57] Laurie Jacobson:  
+So that was kind of that. You know, that was kind of an odd story. And we were talking about Sharon Tate.
+
+[01:07:04] Art Bell:  
+Yes. Yes.
+
+[01:07:04] Laurie Jacobson:  
+And the fact that she was murdered when she was eight and a half months -
+
+[01:07:09] Art Bell:  
+Yes.
+
+[01:07:09] Laurie Jacobson:  
+Pregnant. I mean, that child, it, for all intents and purposes, was living at eight and a half months. It could have, he could have been born. I mean, he was fully formed, and -
+
+[01:07:21] Art Bell:  
+Yes.
+
+[01:07:21] Laurie Jacobson:  
+So I believe his spirit also was fully formed.
 
 [01:07:26] Art Bell:  
 Well, there are great arguments that rage about that, of course. But I would tend to agree with you. I don't know when a spirit is inculcated into a child in the womb, but I think sometimes prior to that. So yeah, I mean, that's a spirit that never experiences the world beyond the womb, and what can we know about its fate?

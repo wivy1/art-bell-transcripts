@@ -32,7 +32,13 @@ Yes, I was wondering if you drew your title from that.
 Yeah, it was essentially the same concept. Above Top Secret meant the black programs. You know, he-I guess his name was Goodall or Good something. He talked about that were classified above the top secret realm. Well, actually, there's another level, and it's called above black. Or in the military, we called it the gray programs. So above black means gray program.
 
 [00:06:15] Art Bell:  
-What is it? What is a gray? In other words, a black program implies secret, right? A black program is like is a secret budget. I think of a secret budget or something like that.
+What is it? What is a gray? In other words, a black program implies secret, right?
+
+[00:06:22] Dan Sherman:  
+A black program is what?
+
+[00:06:24] Art Bell:  
+Is a secret budget. I think of a secret budget or something like that.
 
 [00:06:28] Dan Sherman:  
 Yeah.
@@ -41,7 +47,7 @@ Yeah.
 When I think of black,
 
 [00:06:29] Dan Sherman:  
-Yeah, a black project is a project that is hidden from not only the public's view but most of the government as well. And top secret is only hidden from you know need to know basis the a certain degree the government, but a lot of people in the government know about it because they have you know a need to know. Whereas a gray program, there are very, very, very few people who have a need to know and therefore don't know.
+Yeah, a black project is a project that is hidden from not only the public's view but most of the government as well. And top secret is only hidden from, you know, need-to-know basis, the public and, to a certain degree, the government, but a lot of people in the government know about it because they have you know a need to know. Whereas a gray program, there are very, very, very few people who have a need to know and therefore don't know.
 
 [00:07:00] Art Bell:  
 Would that include the nation's highest officials?
