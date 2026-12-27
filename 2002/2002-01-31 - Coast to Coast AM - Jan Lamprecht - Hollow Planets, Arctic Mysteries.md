@@ -534,7 +534,7 @@ My guess would be, if they are removing things from that, then it must all be in
 Yes.
 
 [01:06:02] Jan Lamprecht:  
-You will see that there is a link there to the popular science article. And if you want to have a look at that, that was written in 1923 in Popular Science. It was written by Commander Green, and it's the incredible, incredible story that maybe the Vikings who used to live in Greenland, the climate changed, it got colder, and maybe they moved to Crocker Land.
+You will see that there is a link there to the Popular Science article. And if you want to have a look at that, that was written in 1923 in Popular Science. It was written by Commander Green, and it's the incredible, incredible story that maybe the Vikings who used to live in Greenland, the climate changed, it got colder, and maybe they moved to Crocker Land.
 
 [01:06:34] Art Bell:  
 Let me ask you a question that probably you can't answer, but you could try. You know, you make the assumption that our government would be well aware, or perhaps many governments would be aware of what is there, someplace there. What motivation would they have for keeping this secret for probably a very, very long time now? Why keep it secret?

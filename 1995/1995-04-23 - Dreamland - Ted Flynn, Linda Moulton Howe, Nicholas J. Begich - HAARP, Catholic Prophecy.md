@@ -800,7 +800,7 @@ Well, it is. Ted, I'm going to make you say it. How do they? The name of your bo
 [01:09:50] Ted Flynn:  
 There is an organization who is the distributor, who is actually right next to me in the building. But it's an organization called Signs of the Times. That is actually the name also of their quarterly magazine. It's actually one that my wife runs and she prints on a quarterly basis, and it's about 65, 70 pages per quarter of an essence, trying to stay up with a lot of this phenomena around the world.
 
-The name of the organization is Signs of the Times. It's 109 Executive Drive, Suite D, as in David, Sterling, Virginia, 20166, with the phone being area code 703-742-3939, and the fax. The last four digits are 0808. So again, that signs of the times. 109 Executive Drive, Suite D, Sterling, Virginia, 20166, 742-3939.
+The name of the organization is Signs of the Times. It's 109 Executive Drive, Suite D, as in David, Sterling, Virginia, 20166, with the phone being area code 703-742-3939, and the fax. The last four digits are 0808. So again, that Signs of the Times. 109 Executive Drive, Suite D, Sterling, Virginia, 20166, 742-3939.
 
 [01:11:00] Art Bell:  
 All right. Now, is when is that telephone manned?
