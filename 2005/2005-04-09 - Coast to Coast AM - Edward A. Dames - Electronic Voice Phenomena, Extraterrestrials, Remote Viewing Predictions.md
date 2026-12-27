@@ -481,7 +481,7 @@ Okay. Now the reason that this one is easier to do than in this case, we're look
 Okay.
 
 [00:57:10] Edward A. Dames:  
-In the case of the earthquake in March, which took over a thousand lives, thousand souls, and that, by the way, is really our M.O. in this. That event was very difficult to pin down because we're looking at an underwater, undersea event. We're actually sketching the shelves moving.
+In the case of the earthquake in March, which took over 1,000 lives, 1,000 souls, and that, by the way, is really our M.O. in this. That event was very difficult to pin down because we're looking at an underwater, undersea event. We're actually sketching the shelves moving.
 
 [00:57:32] Art Bell:  
 Right.
