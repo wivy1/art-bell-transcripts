@@ -3667,7 +3667,19 @@ Okay, so you missed my
 Which is about an hour, I believe, after you started.
 
 [02:57:10] Richard C. Hoagland:  
-Yeah, you missed my discussion. The Brookings report. What we have found is a NASA study that was commissioned very early in NASA's history, a few months after it was formed in '58, which basically told the agency that if they discovered artifacts or evidence of ETs, they should hush them up because if they didn't, they might destroy civilization. Exactly. So we've had this ticking logical time bomb at the heart of the edifice. So we have a whole bunch of honest, visionary, dedicated people, and deep inside, they're serving a structure which basically can't fulfill their dreams because if it does, they've been told they will destroy that which they hold most dear.
+Yeah, you missed my discussion. The Brookings report. What we have found is a NASA study that was commissioned very early in NASA's history, a few months after it was formed in '58, which basically told the agency that if they discovered artifacts or evidence of ETs, they should hush them up because if they didn't, they might destroy civilization.
+
+[02:57:31] Caller 10 (Kevin):  
+Exactly. Exac-
+
+[02:57:32] Richard C. Hoagland:  
+So we've had this ticking logical time bomb at the heart of the edifice.
+
+[02:57:37] Caller 10 (Kevin):  
+So what my-
+
+[02:57:37] Richard C. Hoagland:  
+We have a whole bunch of honest, visionary, dedicated people, and deep inside, they're serving a structure which basically can't fulfill their dreams because if it does, they've been told they will destroy that which they hold most dear.
 
 [02:57:50] Art Bell:  
 All right, caller, one comment.
