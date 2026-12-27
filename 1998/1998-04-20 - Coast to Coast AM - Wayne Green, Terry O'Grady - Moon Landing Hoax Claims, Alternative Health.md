@@ -536,19 +536,19 @@ Well, no. What he said was that he didn't remember his emotions when he was ther
 Yeah. Another thing that René pointed out that I thought was interesting was the number of astronauts that died strangely just before the moon trips, with five of them dying in their own planes in one year.
 
 [00:29:46] Art Bell:  
-Well, are you convinced, or is it like 98%, 99%,
+Well, are you convinced, or is it like 98%, 99%?
 
 [00:29:52] Wayne Green:  
-Right up in there? Yep. It would take a lot to unconvince me. I've read the books that these people have written, that the astronauts have written, and they almost don't say anything about the moon. It's all about the preparation and their lives and so forth. And they have almost nothing to say about the moon.
+Right up in there. Yep. It would take a lot to unconvince me. I've read the books that these people have written, that the astronauts have written, and they almost don't say anything about the moon. It's all about the preparation and their lives and so forth. And they have almost nothing to say about the moon.
 
 [00:30:11] Art Bell:  
-That is true. That really is true. And when you ask them in person about the moon, they're very. And as a matter of fact, we had a debate between Ed Mitchell and Richard C. Hoagland.
+That is true. That really is true. And when you ask them in person about the moon, they're very. And as a matter of fact, we had a debate between Ed Mitchell and Richard Hoagland.
 
 [00:30:25] Wayne Green:  
-Right. Yeah,
+Right. Yeah, I heard that.
 
 [00:30:27] Art Bell:  
-I heard that. You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, "Well, I'll keep an open mind on the subject." You'd say, "Hey, you're full of you know what." I was there, buddy, and there was no such thing.
+You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, "Well, I'll keep an open mind on the subject." You'd say, "Hey, you're full of you know what." I was there, buddy, and there was no such thing.
 
 [00:31:05] Wayne Green:  
 Sure,

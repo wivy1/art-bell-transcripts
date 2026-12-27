@@ -974,16 +974,40 @@ You said you think maybe ninety.
 Yeah, my grandmother.
 
 [01:05:41] Art Bell:  
-Okay, it sounds like he's got he's okay busy.
+Okay, it sounds like he's got- he's-
+
+[01:05:43] Caller 10:  
+Okay.
+
+[01:05:43] Art Bell:  
+Busy.
 
 [01:05:44] Caller 10:  
-Yeah, I'm here.
+Yeah, I'm here, Art.
 
 [01:05:44] Art Bell:  
-All right. All right. Okay. You said out of that 65%.
+All right.
+
+[01:05:46] Caller 10:  
+Okay.
+
+[01:05:46] Art Bell:  
+You said out of that 65%.
 
 [01:05:48] Caller 10:  
-Yeah, I think in about 90% of that sixty are part timers who only been there maybe a couple years and only plan on being there a couple of more years. So what the company wants is those people to vote on these contracts which don't apply to them. I see. Because they will not be there.
+Yeah, I think in about 90% of that sixty are part timers who only been there maybe a couple years and only plan on being there a couple of more years. So what the company wants-
+
+[01:06:04] Art Bell:  
+Huh.
+
+[01:06:05] Caller 10:  
+Is those people to vote on these contracts which don't apply to them.
+
+[01:06:11] Art Bell:  
+I see.
+
+[01:06:12] Caller 10:  
+Because they will not be there.
 
 [01:06:13] Art Bell:  
 All right. Well, that's a very good point, Byron. Do you think that is probably accurate? That a lot of them really don't care because they're not shooting for the long haul anyway. So they're liable to vote to go back to work. Is that part of the fear of a vote?

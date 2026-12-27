@@ -2251,7 +2251,13 @@ I guess he must be retired because I can't imagine he has any time left to actua
 You call him sheriff? That's right. Okay, I know who you mean, of course.
 
 [02:16:40] Art Bell:  
-Yeah, and he's just everywhere now. Yeah. And these shows are full of. For an hour, you get car chases, police chases, and you see some of the most horrendous crashes where people are maimed, sometimes killed, and it's all done ostensibly. You know, we're getting the bad guys. But what's the real thing that they're selling? They're selling the car running off the road, going into a ditch, disintegrating, hitting a train, some giant explosion, people getting hurt. The lady's right.
+Yeah, and he's just everywhere now.
+
+[02:16:43] Burt Kearns:  
+Yeah.
+
+[02:16:43] Art Bell:  
+And these shows are full of- For an hour, you get car chases, police chases, and you see some of the most horrendous crashes where people are maimed, sometimes killed, and it's all done ostensibly. You know, we're getting the bad guys. But what's the real thing that they're selling? They're selling the car running off the road, going into a ditch, disintegrating, hitting a train, some giant explosion, people getting hurt. The lady's right.
 
 [02:17:17] Burt Kearns:  
 Most definitely. And one thing these shows do is they desensitize you to the reality. These car crash shows, these chase shows, they add sound effects. They if you listen, every time there's a crash, it's the same clattering. It's the same sound every time a car hits.

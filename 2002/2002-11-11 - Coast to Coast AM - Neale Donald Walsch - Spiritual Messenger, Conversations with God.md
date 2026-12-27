@@ -167,10 +167,16 @@ And I'm trying to find a spot to pull over, which up there in the South Plains i
 And I bet it rains so hard it actually hurts when it hits your skin.
 
 [00:22:01] Caller 2 (Tom):  
-Yes, and it's it. Well, the truck I had the windows up completely, and I was getting drenched inside the truck. That's how hard it was raining. It was coming from the left side, then it comes from straight on, then from the right side. And I got, I just kept on going. I was heavy. I was 80,000 pounds in a tanker. I just kept on going. First truck stop, I little fuel stop. I pull over, and Highway Patrol's out there, and they said, "Where'd you come from?" I said, "Back east." He says, "You know, there's a tornado on the ground there." I said, "I think I was in it."
+Yes, and it's it. Well, the truck I had the windows up completely, and I was getting drenched inside the truck. That's how hard it was raining. It was coming from the left side, then it comes from straight on, then from the right side. And I got, I just kept on going. I was heavy. I was 80,000 pounds in a tanker. I just kept on going. First truck stop, I little fuel stop. I pull over, and Highway Patrol's out there, and they said, "Where'd you come from?" I said, "Back east." He says, "You know, there's a tornado on the ground there." I says, "I think I was in it."
 
 [00:22:31] George Noory:  
-You probably were. You probably were. Did you? But it was so dark, you really couldn't see the thing, could you?
+You probably were.
+
+[00:22:33] Caller 2 (Tom):  
+And, uh-
+
+[00:22:33] George Noory:  
+You probably were. Did you- But it was so dark, you really couldn't see the thing, could you?
 
 [00:22:37] Caller 2 (Tom):  
 Couldn't see anything. I mean, it was raining so hard. I just tried to stay in the middle of the road, and you know they said get out of your vehicle, but I think I would have been worse off if I got out of the vehicle.

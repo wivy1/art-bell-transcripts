@@ -1364,13 +1364,37 @@ Well, you know, it's interesting if you consider the reactions of the three men 
 Yes.
 
 [01:22:30] Robert Zimmerman:  
-And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in 60 minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50% chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left Earth orbit, they could not have survived.
+And what we don't realize is that he was also on Apollo 8. Had the same thing happened on Apollo 8 that happened to him on Apollo 13, he would have been dead in 60 minutes. It was a much more risky mission, Apollo 8. They actually thought they had about a 50% chance of failure. It didn't have the lunar modules, so if something had gone wrong as they left-
+
+[01:22:49] Art Bell:  
+Were they-
+
+[01:22:49] Robert Zimmerman:  
+Earth orbit, they could not have survived. They would have died.
 
 [01:22:51] Art Bell:  
-Were they told a 50% chance of failure?
+Were they told a 50% chance of s-
 
 [01:22:55] Robert Zimmerman:  
-That's right. Were they told? That's right. That shocked me too. Everyone at NASA believed it was about a 50-50 chance of success. They went anyway. Wow. Their wives told them they had to go. They all asked their wives, and they said, "Yeah, you got to do this. It's for the nation, for the world." Now, in retrospect, we now know the odds were probably better because Apollo-the Apollo systems-is a really good system. But nonetheless, it was very risky. Jim Lovell told me to him, God is you know, there's the spiritual stuff, but to him, you know, it doesn't matter if you go to the moon or go to Earth. He's everywhere, and it's going to be the same. So he really didn't change spiritually. He just felt, you know, this is I wanted to go to space. I was always wanted to be a spaceman to explore.
+Yes, that's right.
+
+[01:22:55] Art Bell:  
+Were they really?
+
+[01:22:55] Robert Zimmerman:  
+Well, that's right. That shocked me too. Everyone at NASA believed it was about a 50-50 chance of success.
+
+[01:23:01] Art Bell:  
+Wow.
+
+[01:23:01] Robert Zimmerman:  
+They went anyway.
+
+[01:23:03] Art Bell:  
+Wow.
+
+[01:23:03] Robert Zimmerman:  
+So their wives told them they had to go. They all asked their wives, and they said, "Yeah, you got to do this. It's for the nation, for the world." Now, in retrospect, we now know the odds were probably better because Apollo-the Apollo systems-is a really good system. But nonetheless, it was very risky. Jim Lovell told me to him, God is you know, there's the spiritual stuff, but to him, you know, it doesn't matter if you go to the moon or go to Earth. He's everywhere, and it's going to be the same. So he really didn't change spiritually. He just felt, you know, this is I wanted to go to space. I was always wanted to be a spaceman to explore, explore new worlds. And he did it.
 
 [01:23:32] Art Bell:  
 Did you find that to be- Did you find that to be generally true also of the others?

@@ -302,7 +302,13 @@ I have a joystick, and that's really everything. Really, no foot pedals. You hav
 All right, this is a vertical takeoff and landing craft. Now, in the picture of the M400, it's not obvious to the layman how the vertical part of it takes place. These look like I don't know jet engines, sort of.
 
 [00:36:46] Paul Moller:  
-They do, don't they? Yes. Well, the ducts, these nacelles. Most of the technology in this business comes from France. That's a little confusing, but the nacelles, the ducts, so to speak, rotate through a small angle of about 30 to 45 degrees, and then the exit from the ducts is deflected downwards another 45 degrees, and that gets you the that gets the air flowing vertically. And then as you go forward, the ducts then go back to the horizontal direction. And as you go even faster, then the vanes pull up and they go into the horizontal direction. So you convert from diverting the thrust, not very different from the jump jet, the Harrier jump jet.
+They do, don't they? Yes.
+
+[00:36:47] Art Bell:  
+Yes.
+
+[00:36:47] Paul Moller:  
+Well, the ducts, these nacelles. Most of the technology in this business comes from France. That's a little confusing, but the nacelles, the ducts, so to speak, rotate through a small angle of about 30 to 45 degrees, and then the exit from the ducts is deflected downwards another 45 degrees, and that gets you the that gets the air flowing vertically. And then as you go forward, the ducts then go back to the horizontal direction. And as you go even faster, then the vanes pull up and they go into the horizontal direction. So you convert from diverting the thrust, not very different from the jump jet, the Harrier jump jet.
 
 [00:37:25] Art Bell:  
 Well, I was going to ask if this technology was developed from the Harrier.
