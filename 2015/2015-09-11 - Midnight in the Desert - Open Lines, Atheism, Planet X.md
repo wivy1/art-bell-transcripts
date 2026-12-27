@@ -819,7 +819,13 @@ Yes, hello. Do you think we're about to get hit by Planet X?
 Actually, I don't know. I kind of want to know whether the other person thinks we're going to get hit by Planet X. I'm not really sure on that. I kind of want to know their position.
 
 [00:41:05] Art Bell:  
-Okay, see, this is my Planet X line. Only if you believe we're about to be crushed by Planet X should you call that number. Okay. All right. Thank you. All right. So that number is five seven five Eric. That's five seven five two zero eight seven seven eight seven. If you think we're about to get crushed by Planet X, I'm almost done with this anyway because I don't think anybody has any evidence other than YouTube, which, well, YouTube is. You can find anything up there. The one thing I did learn tonight that I thought was interesting was that the telescope that they're using, the Catholic Church has put in in Arizona is called Lucifer. Do you know that, caller?
+Okay, see, this is my Planet X line. Only if you believe we're about to be crushed by Planet X should you call that number. Okay?
+
+[00:41:15] Caller 9:  
+Mm.
+
+[00:41:16] Art Bell:  
+All right. Thank you. All right. So that number is 575, area code. That's 575-208-7787. If you think we're about to get crushed by Planet X, I'm almost done with this anyway because I don't think anybody has any evidence other than YouTube, which, well, YouTube is. You can find anything up there. The one thing I did learn tonight that I thought was interesting was that the telescope that they're using, the Catholic Church has put in in Arizona is called Lucifer. Do you know that, caller?
 
 [00:41:54] Caller 8:  
 I believe it.

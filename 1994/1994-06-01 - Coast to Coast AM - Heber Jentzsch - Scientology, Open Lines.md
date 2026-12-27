@@ -1444,7 +1444,19 @@ What's there?
 There's a hotel there called the St. James Hotel. It's a hotel that's been in existence for about 150 years.
 
 [02:03:06] Art Bell:  
-Oh, we've got one here. It's called the Mizpah up up northern Nevada. Uh huh. Yep. It's haunted too, they say.
+Oh, we've got one here. It's called the Mizpah up-
+
+[02:03:09] Caller 22 (Mike):  
+Uh-huh.
+
+[02:03:10] Art Bell:  
+Up northern Nevada.
+
+[02:03:11] Caller 22 (Mike):  
+Uh-huh. Yep.
+
+[02:03:12] Art Bell:  
+It's haunted too, they say.
 
 [02:03:13] Caller 22 (Mike):  
 Well,

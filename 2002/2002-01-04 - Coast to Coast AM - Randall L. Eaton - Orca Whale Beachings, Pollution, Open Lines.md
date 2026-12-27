@@ -1612,10 +1612,34 @@ I'm sorry. I'm sorry. Okay. Yeah, I am a Bible believing Christian, and I just w
 Thank you.
 
 [01:55:26] Caller 22:  
-Basically, I was introduced to your show, you know, out of ignorance, having discussions with people about UFOs and vehicles of the Bible and demons, and directed to your show. Found out that it wasn't just a bunch of UFO green man stuff that you include. You include so much information. Yes. You glean so much info from so many different areas. Of course. That it's so so very important to get this information out to people so people can understand what's going on in the world. Oh no, but I don't understand that people have to listen to the show.
+Basically, I was introduced to your show, you know, out of ignorance, having discussions with people about UFOs and vehicles of the Bible and demons, and directed to your show. Found out that it wasn't just a bunch of UFO green man stuff that you include.
 
-[01:55:57] Art Bell:  
-Right. And a lot of people, you know, they don't. Anyway, listen, we're at a break, and I'm going to have to go here. If you were the devil, what would you do?
+[01:55:42] Art Bell:  
+Oh, no.
+
+[01:55:43] Caller 22:  
+You include so much information.
+
+[01:55:45] Art Bell:  
+Oh, yes.
+
+[01:55:45] Caller 22:  
+And you glean so much info from so many different areas.
+
+[01:55:48] Art Bell:  
+Of course.
+
+[01:55:49] Caller 22:  
+That it's so so very important to get this information out to people so people can understand what's going on in the world, so on and so forth.
+
+[01:55:54] Art Bell:  
+Well, I know, but I mean, to understand that, people have to listen to the show.
+
+[01:55:57] Caller 22:  
+Right.
+
+[01:55:58] Art Bell:  
+And a lot of people, you know, they don't. Anyway, listen, we're at a break, and I'm going to have to go here. If you were the devil, what would you do?
 
 [01:56:05] Caller 22:  
 If I was the devil, I guess I would do exactly what it is prophesied that I would do, and that's come to Earth, pretend to be Jesus, and get the world to follow me.

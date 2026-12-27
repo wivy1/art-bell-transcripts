@@ -1850,13 +1850,37 @@ I was born and raised in the South and have a strong reason to believe that my f
 Oh, I'm not laughing at it. I'm disgusted by it.
 
 [01:49:04] Caller 18:  
-But it's you know it's. I'm
+But it's, you know, it's-
 
 [01:49:06] Art Bell:  
-Disgusted by it. I mean, how can you how can you believe whites to be all supreme and then at the same time be a good Christian? It doesn't make sense to me. I don't understand it. We right.
+I'm disgusted by it.
+
+[01:49:07] Caller 18:  
+Yeah.
+
+[01:49:07] Art Bell:  
+I mean, how can you how can you believe whites to be all supreme and then at the same time be a good Christian? Or-
+
+[01:49:16] Caller 18:  
+It doesn't make sense to me. I don't understand it.
+
+[01:49:19] Art Bell:  
+We- right.
 
 [01:49:19] Caller 18:  
-But in between the church bombings in Birmingham in '67, I think it was. I've forgotten the year. My father almost threw me out of the house because I had the audacity to be disturbed that children were killed in church. Really? I mean, he was so so pleased with what had happened and so upset with me.
+But in between the church bombings in Birmingham in '67, I think it was. I've forgotten the year. My father almost threw me out of the house because I had the audacity to be disturbed that children were killed in church.
+
+[01:49:36] Art Bell:  
+Really?
+
+[01:49:36] Caller 18:  
+I mean, he was so so pleased with what had happened.
+
+[01:49:40] Art Bell:  
+Really?
+
+[01:49:40] Caller 18:  
+And so upset with me.
 
 [01:49:40] Art Bell:  
 Oh my God!

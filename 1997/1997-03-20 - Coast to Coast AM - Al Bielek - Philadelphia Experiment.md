@@ -1135,16 +1135,16 @@ The okay, and so you began to see a glow about them.
 And a flickering of the level of illumination coming from the heaters. And then the next thing that happens in the control room, we start to get high, what appeared to be high voltage arc over, and there was no high voltage equipment in the control room. So,
 
 [01:17:09] Art Bell:  
-Well, do you remember offhand 6L6? Of course, by its designation, took six volts of filament. Six
+Well, do you remember offhand 6L6? Of course, by its designation, took six volts of filament.
 
 [01:17:17] Al Bielek:  
-Point three volts.
+Six point three volts heater voltage.
 
 [01:17:18] Art Bell:  
-Six point three. That's right. And three thousand of them used a hell of a lot of current. Amen.
+Six point three. That's right. And three thousand of them used a hell of a lot of current.
 
-[01:17:25] Al Bielek:  
-A lot of current.
+[01:17:23] Al Bielek:  
+Amen. A lot of current.
 
 [01:17:27] Art Bell:  
 So you began to notice this glow, and then an arc.
