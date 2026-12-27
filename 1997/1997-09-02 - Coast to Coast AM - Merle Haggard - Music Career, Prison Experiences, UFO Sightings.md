@@ -1274,36 +1274,84 @@ You need something like some sort of a light laxative also. Otherwise, once you 
 So, how much of that do you drink per day?
 
 [02:01:23] Merle Haggard:  
-Well, yeah, we were really night on this when we were talking about a while ago we were doing a glass of that every 30 minutes and a glass of water along with it
+Well, you- We were-
+
+[02:01:26] Caller 1 (Melissa):  
+Mm-hmm.
+
+[02:01:26] Merle Haggard:  
+Willie and I, on this, when we were talking about a while ago, we were doing a glass of that every 30 minutes and a glass of water along with it.
 
 [02:01:35] Caller 1 (Melissa):  
-Oh my god oh my gosh! Oh my gosh! Wow! Well, no wonder
+Oh my gosh! Oh my gosh! Wow! Well, no wonder, all the creativity.
 
 [02:01:40] Merle Haggard:  
-I was crazy. We just got stronger and stronger, and our minds got clearer and clearer.
+We just got stronger and stronger, and our minds got clearer and clearer.
 
 [02:01:46] Caller 1 (Melissa):  
-Wow!
+Wow! Everything was clear.
 
 [02:01:47] Merle Haggard:  
-Everything was clear. Yeah, really, it's amazing the high that you acquire from it. We were told about the sixth day there's like a some sort of adrenal sac that hangs at the base of your skull No. If you're wiping the health food and all that sort of thing. Oh, yes. Well, have her get you the correct laxative to go along with this recipe. And it tastes very good, by the way. And it's, you are not going to sleep. It's like, cayenne pepper is a healer, also it's an upper, and it lowers your blood pressure. And the composure is unbelievable. something to brace in case of emergencies. Oh my gosh! Well, he's busted, you know, and he said I'd never felt anything like it in his life. He said it was the greatest high. You'd ever.
+Yeah, really.
+
+[02:01:48] Caller 1 (Melissa):  
+Mm.
+
+[02:01:49] Merle Haggard:  
+It's amazing, the high that you acquire from it. And-
+
+[02:01:55] Caller 1 (Melissa):  
+That is a-
+
+[02:01:55] Merle Haggard:  
+We were told about the sixth day there's like some sort of adrenaline sac that hangs at the base of your skull or something that breaks in case of emergencies, you know?
+
+[02:02:07] Caller 1 (Melissa):  
+Oh my gosh!
+
+[02:02:08] Merle Haggard:  
+Well, his busted, you know, and he said he'd never felt anything like it in his life. He said it was the greatest high or any experience he'd ever-
 
 [02:02:18] Caller 1 (Melissa):  
-My God, where did that come from? What source was this?
+My gosh.
+
+[02:02:18] Merle Haggard:  
+Had.
+
+[02:02:19] Caller 1 (Melissa):  
+Where did that come from? What source was this?
 
 [02:02:22] Art Bell:  
-Yeah, that's a good question. What do you think? You're starving to death. I think. No, no, no, no, no. Where did you guys hear about this in the first place? Who came up with this idea?
+Yeah, that's a good question. Where do you-
+
+[02:02:23] Merle Haggard:  
+That's your body thinking you're starving to death, I think.
+
+[02:02:25] Art Bell:  
+No, no, no, no, no. Where did you guys hear about this in the first place? Who came up with this idea?
 
 [02:02:31] Merle Haggard:  
-I heard about it through Willie, and someone said it was it's from the Bible that it was recommended by Christ as a method of fasting. It has the lemon as a cleans as a cleanser, and the sugar is like glucose.
+I heard about it through Willie, and someone said it was- It's from the Bible, that it was recommended by Christ as a method of fasting. It has the lemons as a cleans- as a cleanser, and the sugar is like glucose.
 
 [02:02:52] Art Bell:  
 Sure.
 
 [02:02:52] Merle Haggard:  
-And you're provided with all the nutrients that you need, and then you take this salix. Can explain it clearer.
+And you're provided with all the nutrients that you need, and then you take this laxative. And you start to live off of-
 
-[02:03:28] Art Bell:  
+[02:03:04] Art Bell:  
+Your own-
+
+[02:03:05] Merle Haggard:  
+All the things you've, uh, all the- stored up in your body that you really didn't need all these years, and you begin to cleanse yourself. And it's amazing what- how it makes you feel.
+
+[02:03:17] Art Bell:  
+Would you still do that again?
+
+[02:03:20] Merle Haggard:  
+Oh, absolutely. With no hesitation. It's, uh- And it's, uh- It does something to your mind. I mean, your mind is just- It's cleaner. That's all I can- The only way I can explain it. And clearer.
+
+[02:03:34] Art Bell:  
 I wonder if I could do that and go on the air every night.
 
 [02:03:37] Merle Haggard:  
@@ -1313,19 +1361,25 @@ Absolutely, you could do it.
 You think so?
 
 [02:03:39] Merle Haggard:  
-Absolutely, and you have a.
+Absolutely, and you have a-
 
 [02:03:41] Art Bell:  
-Would they discern that I was getting even weirder than usual, or
+Would they discern that I was getting even weirder than usual, or-
 
 [02:03:44] Merle Haggard:  
-Wanted to go play golf the second, the third day, the fourth day, you'd have to play great. I mean, you have total concentration and all that sort of thing, and separation of thought.
+No, I- Is your wife into health food and all that sort of thing?
+
+[02:03:49] Art Bell:  
+Oh, yes.
+
+[02:03:50] Merle Haggard:  
+Well, have her get you the correct laxative to go along with this recipe. And it tastes very good, by the way. And it's- You will not go to sleep. It's like, if you- Cayenne pepper is a healer. Also, it's an upper, and it lowers your blood pressure. And the composure is unbelievable. I mean, if you wanted to go play golf the second or third day, or fourth day, you'd have to play great. I mean, you have total concentration and all that sort of thing, and separation of thought.
 
 [02:04:33] Art Bell:  
-So then, it's not like speed. It's not like coffee or speed or something. Oh no!
+So then, it's not like speed. It's not like coffee or speed or something like that.
 
 [02:04:38] Merle Haggard:  
-No, it's in fact it's in some ways the very opposite of that. It's strength and composure and control of meditation,
+Oh, no. No, it's- In fact, it's in some ways the very opposite of that. It's strength and composure and control of meditation,
 
 [02:04:53] Art Bell:  
 Clarity. Yeah, and that's really intriguing.
@@ -1850,16 +1904,25 @@ I doubt that. I realize that it was a it was my it was like going to the army fo
 I that's right. And for some, it was military. I went in the Air Force, and I remember being down at Lackland Air Force Base in basic training with a first sergeant screaming and yelling in my face. And I remember lying in the bunk in those early days of basic training, saying to myself, "Oh my God, what have I done to myself? Have I lost my mind? I need I got to get out of here." And you grow up quick. You grow up quick.
 
 [02:35:56] Merle Haggard:  
-There's a period from you change from
+There's a period from- You change from a teenager to a man and, uh, or to a young man, and-
+
+[02:36:08] Art Bell:  
+Yeah, there is.
 
 [02:36:08] Merle Haggard:  
-Yeah, there is, and it's done in different ways. You know, everybody's different, and so my mine came that way. And a lot of them was very military. You know, the reform schools in California were militarily conducted, and so I got I know how to march. No, that's the.
+And it's done in different ways. You know, everybody's different, and it so happened mine came that way. And a lot of it was very military. You know, the reform schools in California were militarily conducted, and so I got- I know how to march and all that stuff.
 
 [02:36:36] Art Bell:  
 All right. Well, I'm going to try to. Oh, there is one more thing. I'm getting a lot of calls. It's inevitable since you talked about it, Art. I missed the recipe that you were talking about-the cayenne recipe-and so, in order to prevent my having to answer this question for the next year and a half, would you one more time? Although, listen, folks, we must, for the sake of our own tails, say you should go and see your doctor before you ever endeavor to do something like this. Having said that, what is the recipe that you used?
 
 [02:37:12] Merle Haggard:  
-You take a lemon, you cut it in half, and if it's a juicy lemon, you try to get about a quarter, a little more, a quarter of an inch of lemon in the bottom of a eight-ounce drinking just stir it up. You drank that, and you drank another glass of water, a matching glass of water with that. lemon in the bottom of an 8-ounce drinking glass. And you take a teaspoon of cayenne pepper, preferably fresh cayenne pepper, and the same amount of pure maple syrup as you had with the lemon. We'll call it one part lemon, one part maple syrup, about a quarter of an inch or an inch of each. Then you put it up in water and you
+You take a lemon, you cut it in half, and if it's a juicy lemon, you try to get about a quarter, a little more, a quarter of an inch of lemon in the bottom of a 8-ounce drinking glass. And you take a teaspoon of cayenne pepper, preferably fresh cayenne pepper, and the same amount of pure maple syrup as you had with the lemon. We'll call it one part lemon, one part maple syrup, about a quarter of an inch-
+
+[02:37:51] Art Bell:  
+Right.
+
+[02:37:51] Merle Haggard:  
+A quarter of an inch of each. Then you fill it up with water and you just stir it up. You drank that, and you drank another glass of water, a matching glass of water with that.
 
 [02:38:03] Art Bell:  
 You need it actually.
@@ -2201,10 +2264,40 @@ Okay.
 My comment is that you know you were talking about putting feeling in your songs. Am I wrong in thinking that part of that has to do with the way you grew up? I came from an abusive family myself, and I think because of that, I tend to feel things more intensely. And it seems like that comes through in the music from the vintage that you and Willie Nelson and Freddie Fender and all of those good old boys put in their music. Am I right?
 
 [03:01:34] Merle Haggard:  
-Yeah, there's definitely a missing element in the music today, for whatever reason may be it the lack of an interesting childhood or the lack of a hard childhood or whatever. There is a lack of there is a missing element there, and I don't know what to say about it. You know, I think probably there's some people out there that have that sort of music to offer, but we're not hearing because we're into some sort of sameness that has to do with computers and culture of the music anymore at all. Yeah.
+Yeah, there's definitely a missing element in the music today, for whatever reason may- Be it the lack of an interesting childhood or the lack of a hard childhood or whatever. There is a lack of- There is a missing element there, and I don't know what to say about it. You know, I think probably there's some people out there that have that sort of music to offer.
 
-[03:02:40] Caller 12 (Becky):  
-Well, my question for you is about Willie Nelson. Years ago, and I mean years ago, when I first heard Willie Nelson sing just over the radio, I got the impression that he was just an honest, open, down to earth, kind of nice guy. That he'd be real fun to sit across from a table with over coffee and just converse.
+[03:02:06] Caller 12 (Becky):  
+Mm-hmm.
+
+[03:02:07] Merle Haggard:  
+But we're not hearing because we're into some sort of sameness that has to do with computers. And people are making decisions about music that don't have any ear.
+
+[03:02:20] Caller 12 (Becky):  
+Right. And the simplicity seems to be gone these days.
+
+[03:02:22] Merle Haggard:  
+Well, it's made- And the decisions are made like, you know, they don't make decisions on who operates on you. The doctor doesn't make the decision. The insurance man does.
+
+[03:02:32] Caller 12 (Becky):  
+Yes, that's true.
+
+[03:02:34] Merle Haggard:  
+It's kind of like that. And-
+
+[03:02:35] Caller 12 (Becky):  
+Yeah.
+
+[03:02:35] Merle Haggard:  
+It's- There's a target that they're after, and they're not interested in the culture of the music anymore-
+
+[03:02:44] Caller 12 (Becky):  
+Mm-hmm.
+
+[03:02:45] Merle Haggard:  
+At all.
+
+[03:02:46] Caller 12 (Becky):  
+Yeah. Well, my question for you is about Willie Nelson. Years ago, and I mean years ago, when I first heard Willie Nelson sing just over the radio, I got the impression that he was just an honest, open, down to earth, kind of nice guy. That he'd be real fun to sit across from a table with over coffee and just converse.
 
 [03:03:07] Merle Haggard:  
 Yeah.
