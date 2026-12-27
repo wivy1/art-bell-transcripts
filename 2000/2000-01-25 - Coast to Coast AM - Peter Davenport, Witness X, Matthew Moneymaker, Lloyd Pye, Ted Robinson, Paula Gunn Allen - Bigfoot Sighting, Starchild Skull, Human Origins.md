@@ -950,13 +950,37 @@ Yeah, it's now running slow because people have followed along with me, and so n
 All right, so all those years ago, down in southern Mexico, we've got this teenage girl who goes into a cave and finds a human skeleton with an arm coming up out of the dirt? We saw at the back of the cave, grasping the arm of the human skeleton. The skeleton beneath the dirt is exhumed by this young girl. The remains of it are brought back and put into a basket, all the bones. There's an ensuing flood, rainstorm. All the bones are washed away except for the skulls, the human skull and the alien skull. They make it to this country. Lloyd Pye gets his hands on them not very long ago. We're about to find out more about this skull. Like an idiot, I directed you all to that website to the point where I've killed it. So if everybody would please back away from that website, obviously it can't handle the traffic right now. We'll try and get Keith in, and we'll get copies of the photographs, and we'll post them up on my website during the course of the show, so you can get through. But we've got to be able to get through ourselves to do that. So back off. Let Keith get some photos. We've got more bandwidth. We'll get them up for everybody to see. But right now, I can't move in that site.
 
 [01:09:19] Art Bell:  
-Well, all right. So we are left with, and yes, I am notified by Keith that we now have the photograph up adjacent to Lloyd Pye's name. I think, and so you'll be able to view it there. We've got enough bandwidth. His website just went kaboom. So, Lloyd, we've got it up for the masses to see now. I hope that's all right. That's fine. Your website stopped dead.
+Well, all right. So we are left with, and yes, I am notified by Keith that we now have the photograph up adjacent to Lloyd Pye's name. I think, and so you'll be able to view it there. We've got enough bandwidth. His website just went kaboom. So, Lloyd, we've got it up for the masses to see now.
+
+[01:09:40] Lloyd Pye:  
+Good.
+
+[01:09:40] Art Bell:  
+I hope that's all right.
+
+[01:09:41] Lloyd Pye:  
+That's fine.
+
+[01:09:42] Art Bell:  
+Your website stopped dead.
 
 [01:09:44] Lloyd Pye:  
 Well, I can imagine that you probably have a lot of hits at one time.
 
 [01:09:47] Art Bell:  
-Yeah, we have a lot. We have a lot of hits. All right, so we've got. Particularly, interest obviously is not the human skull, but the skull of what you call the Starchild, what seems to be physically a gray. It has
+Yeah, we have a lot. We have a lot of hits. All right, so we've got. Particularly, interest obviously is not the human skull, but the skull of what you call the Starchild,
+
+[01:09:57] Lloyd Pye:  
+Right.
+
+[01:09:57] Art Bell:  
+What seems to be physically a gray.
+
+[01:10:01] Lloyd Pye:  
+It has-
+
+[01:10:01] Art Bell:  
+Now-
 
 [01:10:01] Lloyd Pye:  
 All of the physical characteristics one would assume a gray would have. Yes,
@@ -983,10 +1007,16 @@ And.
 900 years old.
 
 [01:10:21] Lloyd Pye:  
-900. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this art, We assumed, we just assumed that it would have been within the last 300 years. The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines. It made sense. We get back the report though, finally, and it's 900 years. So if in fact the city was
+900. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this, Art, we assumed, we just assumed that it would have been within the last 300 years. The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines.
+
+[01:10:51] Art Bell:  
+Yeah.
+
+[01:10:52] Lloyd Pye:  
+It made sense. We get back the report though, finally, and it's 900 years. So if in fact the lady was correct-
 
 [01:10:59] Art Bell:  
-Wrecked, hold it, Lloyd. That report dated it by what means?
+And that- hold it. Hold it, Lloyd. That report dated it by what means?
 
 [01:11:03] Lloyd Pye:  
 Well, the we took carbon-14.
@@ -998,25 +1028,43 @@ Carbon, all right, thanks.
 Carbon-14.
 
 [01:11:07] Art Bell:  
-That's what I wanted to know. Carbon-14. Carbon-14. 900 years.
+That's what I wanted to know. Carbon-14.
+
+[01:11:08] Lloyd Pye:  
+Yeah. Carbon-14.
+
+[01:11:09] Art Bell:  
+So 900 years old.
+
+[01:11:10] Lloyd Pye:  
+And so we-
+
+[01:11:10] Art Bell:  
+900 years.
 
 [01:11:11] Lloyd Pye:  
-900 years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, 900 years is the result.
+Yeah, so we- 900 plus or minus 40. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, 900 years is the result.
 
 [01:11:36] Art Bell:  
-Everybody's gods wants got gold and silver,
+Everybody's gods wants gold and silver.
 
 [01:11:39] Lloyd Pye:  
-Right? Those those gods did for sure. Excuse me, Aztecs, Incas, both.
+Right.
+
+[01:11:39] Art Bell:  
+Hmm.
+
+[01:11:40] Lloyd Pye:  
+Those gods did for sure. Excuse me, Aztecs, Incas, both.
 
 [01:11:46] Art Bell:  
-Well, even the early Christian. Remember the gold. Well,
+Well, even the early Christian. Remember the gold-
 
 [01:11:49] Lloyd Pye:  
-Everybody, yeah. Gold is gold is the
+Well, everybody, yeah. Gold is the lodestone by which we-
 
 [01:11:51] Art Bell:  
-Goldstone. Gold is godly, I guess. Yeah,
+Gold is godly, I guess.
 
 [01:11:54] Lloyd Pye:  
 Yeah, gods want gold.

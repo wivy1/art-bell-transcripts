@@ -1591,7 +1591,7 @@ How are you?
 Okay.
 
 [02:19:05] Caller 7:  
-Question for James: In your first book, I bought your book pamphlet back in January, and actually, I talked to George Noory at the end of February and asked when he was going to have you on. He said he never heard of you, and you're on a couple weeks later, so it's good to hear you on art on Saturday morning.
+Question for James: In your first book, I bought your book pamphlet back in January, and actually, I talked to George Noory at the end of February and asked when he was going to have you on, and he said he never heard of you, and you're on a couple weeks later, so it's good to hear you on, Art, on Saturday morning.
 
 [02:19:27] Art Bell:  
 Happy to be here, sir.
@@ -1600,10 +1600,16 @@ Happy to be here, sir.
 The oil and petroleum. I read in your book, you said that comes from outer space.
 
 [02:19:37] James McCanney:  
-Yes,
+Yes.
 
 [02:19:38] Art Bell:  
-You did. You did, James. You said that.
+You did.
+
+[02:19:39] James McCanney:  
+Yes.
+
+[02:19:39] Art Bell:  
+You did. James, you said that?
 
 [02:19:41] James McCanney:  
 Yes, and for example, you know the standard story is that the oil is a residue from fern forests that grew millions of years ago

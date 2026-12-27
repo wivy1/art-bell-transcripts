@@ -1576,8 +1576,23 @@ Sorry about that. Some technical gremlin. Sorry again this time. Pleasure to spe
 [02:12:30] Art Bell:  
 Oh, it's a really, really, really good question. In other words, do you fear for your lives, gentlemen?
 
+[02:12:39] Art Bell:  
+Hmm?
+
 [02:12:40] Jim Sanders:  
-I don't think so. No. Seventy. I'm 70 years old. You're 70 years old. Bill's seventy-two or three years old. We've been through this, and Bill got run over too. He just didn't get indicted.
+I don't think so.
+
+[02:12:42] Art Bell:  
+No?
+
+[02:12:42] Jim Sanders:  
+I'm 70. I'm 70 years old. You're 70 years old.
+
+[02:12:45] Art Bell:  
+Yeah.
+
+[02:12:46] Jim Sanders:  
+Bill's seventy-two or three years old. We've been through this, and Bill got run over too. He just didn't get indicted.
 
 [02:12:55] William Birnes:  
 No, no, no. The FBI subpoenaed me, but look. After I have to tell you, after what I went through on UFO hunters with guys following us around and threats, and what happened in Europe when we were filming the Nazi UFO episode. After that, I'm really not afraid anymore.
@@ -1586,7 +1601,7 @@ No, no, no. The FBI subpoenaed me, but look. After I have to tell you, after wha
 Well,
 
 [02:13:16] Jim Sanders:  
-Just get used to it. Absolutely, you get used to it over the years.
+You just get used to it. Absolutely, you get used to it over the years.
 
 [02:13:21] William Birnes:  
 Unbelievable. We had some border guard tracking us because we were so close to the border when we were in Poland, and he was threatening us. We had a CIA guy who was tracking us wherever we went. I mean, I'm just-we had the NSA shut down one of our episodes, so I'm really not that worried anymore.
