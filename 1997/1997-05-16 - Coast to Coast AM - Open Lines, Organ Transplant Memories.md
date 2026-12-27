@@ -2456,13 +2456,13 @@ I don't think there's any excuse for thinking the woman's life is in danger.
 Oh yes, there is.
 
 [02:25:10] Caller 29 (Amos):  
-I don't think there's one out of a thousand. Well,
+I don't think there's 1 out of 1,000. Well,
 
 [02:25:13] Art Bell:  
-If it's if it's one out of a thousand,
+If it's if it's 1 out of 1,000,
 
 [02:25:15] Caller 29 (Amos):  
-You shouldn't have a doctor determine the other nine hundred ninety-nine. They're going to be killed and murdered.
+You shouldn't have a doctor determine the other 999. They're going to be killed and murdered.
 
 [02:25:20] Art Bell:  
 I don't disagree with you.
@@ -2501,7 +2501,7 @@ All right, all right, sir.
 I would like to offer to be on the program some night.
 
 [02:26:17] Art Bell:  
-Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's one in a thousand, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
+Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's 1 in 1,000, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
 
 [02:28:10] Caller 30 (Ten):  
 KQMS, Redding, California.
