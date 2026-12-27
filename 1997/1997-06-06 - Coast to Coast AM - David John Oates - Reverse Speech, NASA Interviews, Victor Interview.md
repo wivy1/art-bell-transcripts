@@ -2360,7 +2360,10 @@ All right, let's keep moving. Wild card line, you're on the air with David Oates
 Good morning, Mr. Bell. This is Robert in the San Joaquin Valley, California.
 
 [02:47:28] Art Bell:  
-Hi there, Robert.
+Hi there.
+
+[02:47:28] David John Oates:  
+Hi, Robert.
 
 [02:47:28] Caller 2 (Robert):  
 Good morning, Mr. Oates.
@@ -2377,14 +2380,29 @@ Well, thank you.
 [02:47:33] Caller 2 (Robert):  
 I have one important question, but first, I'd like to say, sir, that it's really good what you're doing because you're searching for the truth, also, and many of us really truly appreciate what you're doing.
 
-[02:47:45] Art Bell:  
-Well, thank you. How were you impacted, Robert, by the NASA reversals? They were. I don't want to put words in your mouth. I what did you think of those?
+[02:47:45] David John Oates:  
+Well, thank you.
+
+[02:47:46] Art Bell:  
+How were you impacted, Robert, by the NASA reversals? They were- I don't want to put words in your mouth. What did you think of those?
 
 [02:47:56] Caller 2 (Robert):  
-I was involved, Mr. Mr. Bell, in NASA with companies that were subcontractors throughout Los Angeles, and I saw and heard many things through the years. It appalls me. I don't believe them. This fax that you received about taking care, Mr. Bell, and this Victor. I just want to say, whoever that Victor is, we, the people of America, along with Mr. Bell, we made Adolf Hitler angry. Also, there's too many lies and there's too much cover up. It keeps us in the dark. We never used to be this way. I think it's appalling, seriously. And I think we need to somehow unite. We need answers. But my question, Mr. Oates, is about this production company that Victor went to. Yes. Have you had a chance to listen to his interviews with that production company? And if not, can you get a hold of them to reverse speech them as
+I was involved, Mr. Bell, in NASA with companies that were subcontractors throughout Los Angeles, and I saw and heard many things through the years. It appalls me. I don't believe them. This fax that you received about taking care, Mr. Bell, and this Victor. I just want to say, whoever that Victor is, we, the people of America, along with Mr. Bell, we made Adolf Hitler angry. Also, there's too many lies and there's too much cover up. It keeps us in the dark. We never used to be this way. I think it's appalling, seriously. And I think we need to somehow unite. We need answers. But my question, Mr. Oates, is about this production company that Victor went to.
 
-[02:48:55] David John Oates:  
-Well? Well, no, I have not listened to them. The only material I have is the tape of the interview with Art Bell. I would love to get a hold of them. I'll be very happy to do that. That could be important.
+[02:48:46] David John Oates:  
+Yes.
+
+[02:48:47] Caller 2 (Robert):  
+Have you had a chance to listen to his interviews with that production company? And if not, can you get a hold of them to reverse speech them as well?
+
+[02:48:56] David John Oates:  
+Right. Well, no, I have not listened to them. The only material I have is the tape of the interview with Art Bell. I would love to get a hold of them. I'll be very happy to do that.
+
+[02:49:07] Caller 2 (Robert):  
+That could be important.
+
+[02:49:07] David John Oates:  
+Yeah.
 
 [02:49:07] Caller 2 (Robert):  
 Thank you, sir.

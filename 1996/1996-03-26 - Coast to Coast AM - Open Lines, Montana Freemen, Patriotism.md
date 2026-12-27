@@ -1337,10 +1337,10 @@ Yes.
 Okay. What can you tell us?
 
 [01:38:53] Caller 19:  
-Well, first of all, you probably understand that I have to put out a dis a disclaimer on what I say, just for my own interest, and then I'll tell you what's going on. Do you understand about
+Well, first of all, you probably understand that I have to put out a disclaimer on what I say, just for my own interest, and then I'll tell you what's going on. Do you understand about that?
 
 [01:39:04] Art Bell:  
-That? What disclaimer is that?
+What disclaimer is that?
 
 [01:39:06] Caller 19:  
 Well, a disclaimer is saying that somewhere along the line in my life I've lied, and so that whatever I say tonight it can't come back on me, you know, from the government or something. But since I've already done that, we can go ahead. Where would you like me to start? With actually what happened in the courtroom today?

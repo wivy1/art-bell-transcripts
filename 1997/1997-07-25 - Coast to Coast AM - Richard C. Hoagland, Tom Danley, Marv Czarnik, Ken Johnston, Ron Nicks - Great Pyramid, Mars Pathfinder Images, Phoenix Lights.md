@@ -425,13 +425,34 @@ Tell them, Tom, what happened when you got his guy in there?
 Well, we were accompanied by a person they call an inspector, who was in charge of security for that area at the time. And when we came out that night, I told him that I had found this cave, and I had to explain it to him a couple times because he was kind of disbelieving, and asked me to draw a map, so I did. And then the next day, next evening, we were there. He borrowed one of our miner's lights and climbed up inside there to look for himself. And sure enough, he saw exactly what I was talking about. He works for, I think he's one level isolated from Zahi. In other words, his boss reports to Zahi, and he was, you know, going to report it. So I presume he did.
 
 [00:41:13] Art Bell:  
-But we don't know the results of that. Right. Also, Richard, we're at the end of an hour here. What do you want to do?
+But we don't know the results of that.
+
+[00:41:16] Tom Danley:  
+That's right.
+
+[00:41:17] Richard C. Hoagland:  
+It also-
+
+[00:41:17] Art Bell:  
+All right, Richard,
+
+[00:41:18] Tom Danley:  
+Well, great.
+
+[00:41:18] Art Bell:  
+We're at the end of an hour here. What do you want to do?
 
 [00:41:20] Richard C. Hoagland:  
 Let's hold Tom for a few minutes after the news because I want to clear up a couple of points.
 
 [00:41:25] Art Bell:  
-All right, good enough. Both of you hold on, Tom Danley and Richard C. Hoagland, presently our guests, and we are discussing what's going on in Egypt, trying to figure out what's really going on on the plateau. I'm Art Bell, and from the high desert, perhaps not quite as high as Richard's. This is the CBC Radio Network, the Talk Station, AM fifteen hundred KSTP. So you can listen. A personal 24-hour toll-free helpline and much more. I invite you to listen. In fact, I challenge some of you to listen to Dreamland Sunday nights at nine on AM fifteen hundred KSTP.
+All right, good enough. Both of you hold on, Tom Danley and Richard C. Hoagland, presently our guests, and we are discussing what's going on in Egypt, trying to figure out what's really going on on the plateau. I'm Art Bell, and from the high desert, perhaps not quite as high as Richard's. This is the CBC Radio Network.
+
+[00:41:54] Unknown Speaker 1 (recording):  
+The talk station, AM 1500 KSTP.
+
+[00:42:01] Art Bell (recording):  
+So you can listen. A personal 24-hour toll-free helpline and much more. I invite you to listen. In fact, I challenge some of you to listen to Dreamland Sunday nights at nine on AM 1500 KSTP.
 
 [00:42:17] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2657,10 +2678,16 @@ He's gone, so he can't answer that. But I would say probably not.
 Well, the point is that what I'm recommending is we test. Golombek, the project scientist, was asked by our CNN friends the other afternoon on Tuesday, whether they had gotten everything in the novel emission, and he said they had. All right, that means now that this rover and this lander are free to do exciting, cutting-edge, frontier things, like go to this pyramid and see if it's really rooms and structure and lawn furniture and ancient computers and all that junk, and test the idea.
 
 [03:01:55] Art Bell:  
-Well, I'm going to say Richard Ronnicks impressed me. I, you know, and I came back at him several times, and he stood his ground, and he is a very credentialed geologist, so I'm impressed.
+Well, I've got to say, Richard, Ron Nicks impressed me. I, you know, and I came back at him several times, and he stood his ground, and he is a very credentialed geologist, so I'm impressed.
 
 [03:02:08] Richard C. Hoagland:  
-And there will be others. I guarantee you, when people of Ron's caliber look at these, they will have the same problems with a natural model that he has, that I have, because they are bizarre pictures. And the more you know about the way mechanisms for flow and deposition and layering and cross bedding and all that are supposed to work, the more questions that reasonable scientists will have who were not bought.
+And there will be others. I guarantee you, when people of Ron's caliber look at these, they will have the same problems with a natural model that he has, that I have, because they are bizarre pictures. And the more you know about the way mechanisms for flow and deposition and layering and cross bedding and all that are supposed to work,
+
+[03:02:30] Art Bell:  
+Mm-hmm.
+
+[03:02:30] Richard C. Hoagland:  
+The more questions that reasonable scientists will have who were not bought and paid for by you-know-who.
 
 [03:02:35] Art Bell:  
 Okay, Richard, if we get more geologists backing up Mr. Nicks, then I would be happy to begin laying the pressure on the media to ask the right questions. No problem with that at all. We're at the bottom of the hour. We're going to take a break and we'll be right back.
