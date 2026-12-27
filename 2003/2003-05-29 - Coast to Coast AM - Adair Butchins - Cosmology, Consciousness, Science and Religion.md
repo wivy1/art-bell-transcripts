@@ -295,28 +295,40 @@ I am tickled pink to talk to you. I'd like to talk to you about the Pan Am flyin
 You want to save them for what? Historical reasons.
 
 [00:40:12] Caller 4 (Ron):  
-Yes, sir. But they can be rebuilt again. The engines and the sites need to have historical designations, and we need to save a little bit of history. San Diego's harbor is just incredible. We have the largest aviation history anywhere in the country, yet it's been forgotten. 20 years before the Wright brothers, John J. Montgomery was flying gliders. From 20 years before the Wright brothers, up to 3,000 feet. But the San Diego's harbor is incredible. I know you've been here, and the seaplane ramp and the Coast Guard station go back.
+Yes, sir. But they can be rebuilt again. The engines and the sites need to have historical designations, and we need to save a little bit of history. San Diego's harbor is just incredible. We have the largest aviation history anywhere in the country, yet it's been forgotten. 20 years before the Wright brothers, John J. Montgomery was flying gliders. From
+
+[00:40:38] Art Bell:  
+Mm.
+
+[00:40:38] Caller 4 (Ron):  
+20 years before the Wright brothers,
+
+[00:40:39] Art Bell:  
+Mm-hmm.
+
+[00:40:40] Caller 4 (Ron):  
+up to 3,000 feet. But the San Diego's harbor is incredible. I know you've been here, and the seaplane ramp and the Coast Guard station go back.
 
 [00:40:47] Art Bell:  
 No, it's beautiful. It's a beautiful place.
 
 [00:40:48] Caller 4 (Ron):  
-Yes, it is.
+Yes, sir, it is.
 
 [00:40:48] Art Bell:  
 All the way around, sure.
 
 [00:40:50] Caller 4 (Ron):  
-But anyway, my question to you is: Would you study the data if I sent it through see see the CC radio people? Would you study the data and would you study the faxes and?
+But anyway, my question to you is: Would you study the data if I sent it through C- C- the CCRadio people? Would you study the data and would you study the faxes and?
 
 [00:41:01] Art Bell:  
-That'll be the C. Crane Company. Well, I mean, but you've got to understand that I'm only on here. You know, in terms of you're obviously seeking coverage and support. Well, you're talking to a retired guy.
+That'll be the C. Crane Company. Well, I mean, but you've got to understand that I'm only on here. You know, in terms of you're obviously seeking coverage and support. Well, you're talking to a retired guy. Right? I mean, pretty, pretty much.
 
 [00:41:12] Caller 4 (Ron):  
 I understand it, but I know your heart is, and I know you're in love with aviation.
 
 [00:41:14] Art Bell:  
-Well, that's true.
+Well, that's true. I am.
 
 [00:41:15] Caller 4 (Ron):  
 The harbor here is incredible. It's being taken over. They're going to fill it up with hotels, and the sad thing is the children of San Diego not loving all the history.
@@ -727,7 +739,7 @@ Yes. You write about a final fireball or the universal heat death. What in the w
 Well, the thing is that we've mentioned the fact that the universe seems to be expanding forever. So
 
 [01:19:21] Art Bell:  
-We did. Yeah.
+Mm. We did. Yeah.
 
 [01:19:22] Adair Butchins:  
 It doesn't seem that we're going to have the big crunch or the big fireball. That has been mentioned as a way of ending the sort of universe and reconciling it to religion. But according to religion, it's not just that. It's supposed to be us only. We're supposed to. The earth is supposed to change, and we are all. The dead are supposed to raise themselves. And it seems that it's not really a very good analogy. Not really. Now, the universal heat death means that as the universe expands,
@@ -903,10 +915,10 @@ We're talking about consciousness in the first hour a little bit, and I heard so
 Well, first of all, we could understand the universe. Well, it would be able to understand the universe much better if there wasn't such a thing as consciousness. The stars would shine, and all the laws of physics would take place, and everything would happen without any life or consciousness, and it would be much easier to understand. The only problem, of course, is that we wouldn't be here to understand it.
 
 [01:36:37] Art Bell:  
-So
+Um.
 
-[01:36:39] Adair Butchins:  
-Consciousness is the most amazing.
+[01:36:38] Adair Butchins:  
+So consciousness is the most amazing thi-
 
 [01:36:42] Art Bell:  
 Define consciousness for me. What is consciousness, Adair?
@@ -915,13 +927,19 @@ Define consciousness for me. What is consciousness, Adair?
 Well, this is the subject of many arguments. What is consciousness?
 
 [01:36:56] Art Bell:  
-Is it self-awareness? In other words, well,
+Is it self-awareness? In other words-
 
 [01:36:59] Adair Butchins:  
-That's part of it. But what we have here is we have various schools of thought. Now, one school of thought.
+Well, that's part of it. But what we have here is we have various schools of thought. Now, one school of thought.
 
 [01:37:12] Art Bell:  
-You are a presenter of various schools of thought, aren't you? Yeah.
+You are a presenter of various schools of thought, aren't you?
+
+[01:37:16] Adair Butchins:  
+Yeah.
+
+[01:37:16] Art Bell:  
+That's the-
 
 [01:37:16] Adair Butchins:  
 Do you want to know what I think?
@@ -1492,13 +1510,25 @@ That's right. Yes.
 Is that correct? But at the same time, you don't believe in the power of prayer.
 
 [02:27:40] Adair Butchins:  
-That's quite right. I wouldn't say I believe exact. I postulated an idea of a parallel universe, but no, I don't think any real results.
+That's quite right. I wouldn't say I believe exact. I postulated an idea of a parallel universe, but no, I don't think any
+
+[02:27:52] Caller 7:  
+See-
+
+[02:27:52] Adair Butchins:  
+real results.
 
 [02:27:53] Art Bell:  
 Oh boy, are you about to get an example? Okay, ma'am.
 
 [02:27:55] Caller 7:  
-No, no, no, not an example. I'm not going to give an example, but I'm going to ask a question: Is the human body basically water and electricity and carbon?
+No, no, no,
+
+[02:27:56] Art Bell:  
+No?
+
+[02:27:56] Caller 7:  
+not an example. I'm not going to give an example, but I'm going to ask a question: Is the human body basically water and electricity and carbon?
 
 [02:28:04] Adair Butchins:  
 That is basically what the human body is constructed of. But we have this consciousness, which is incredibly interesting and amazing.
@@ -1690,7 +1720,13 @@ Well, yes, that's a good lead-in to my third question, which is if we can observ
 One would from the observations. One would suspect that there is an infinite number of light years that we can't yet. But every second we can. This is only in principle. This is not real observing with telescopes because there are too many factors limiting our observation. But in principle, we can see as far as light has travelled from the Big Bang, and every second is travelling another 186,000 miles.
 
 [02:38:07] Art Bell:  
-Adair, here's one for you. Yep. In Arizona, a very good place to observe the cosmos from Arizona's thin air, kind of like here in Nevada. And so, mountaintops in Arizona are great places to put large observatories. And in fact, the Catholic Church from Rome pushed right past all kinds of environmental mountains and molehills and bureaucracy and red tape. And by God, the Catholics got themselves an observatory in Arizona that you just couldn't believe. What do you think the Catholics are down in Arizona looking for, Adair?
+Adair, here's one for you.
+
+[02:38:10] Adair Butchins:  
+Yep.
+
+[02:38:12] Art Bell:  
+In Arizona, a very good place to observe the cosmos from Arizona's thin air, kind of like here in Nevada. And so, mountaintops in Arizona are great places to put large observatories. And in fact, the Catholic Church from Rome pushed right past all kinds of environmental mountains and molehills and bureaucracy and red tape. And by God, the Catholics got themselves an observatory in Arizona that you just couldn't believe. What do you think the Catholics are down in Arizona looking for, Adair?
 
 [02:38:50] Adair Butchins:  
 I think they are looking for the science, the study of the universe. They're looking for galaxies. They're looking for stars, they're examining astrophysics. I think they're doing the same as all other scientists.
@@ -1761,22 +1797,61 @@ Escape velocity.
 I don't think heaven, in the particular sense that the scripture puts it, actually exists. As a matter of fact, C.S. Lewis wrote a book in which he quoted the Russians saying that they've been into space and they haven't met God or seen heaven.
 
 [02:41:51] Art Bell:  
-Let's get right down to a hard question, Adair. Yeah. What about the human soul? Do you think there is something that we traditionally understand to be the human soul? I would rather imagine you don't think that, do you?
+Let's get right down to a hard question, Adair.
+
+[02:41:54] Adair Butchins:  
+Yeah.
+
+[02:41:55] Art Bell:  
+What about the human soul? Do you think there is something that we traditionally understand to be the human soul? I would rather imagine you don't think that, do you?
 
 [02:42:05] Adair Butchins:  
-Well, so far there's been no. Generally, biologists don't believe it. Richard Dawkins certainly doesn't believe there's a human soul. But on the other hand, we have the mystery of consciousness and identity.
+Well, so far there's been no. Generally, biologists don't believe it. Richard Dawkins certainly doesn't believe there's a human soul.
+
+[02:42:14] Art Bell:  
+Mm-hmm.
+
+[02:42:15] Adair Butchins:  
+But on the other hand, we have the mystery of consciousness and identity.
+
+[02:42:19] Art Bell:  
+Mm-hmm.
 
 [02:42:19] Adair Butchins:  
-No one understands that. Also, people have had various ideas, but no one really understands that. Now, Stannard considered that the human soul developed evolutionary with the human being. Now, I couldn't think of any survival value for the human soul, but then I thought, well, free will, for instance, seems to have come from an evolutionary point of view. I mean, presumably insects don't have free will; they just react to various events. But as you go up the intelligence ladder with animals, you become more and more free will because free will becomes very useful both to the victim and the predator.
+No one understands that. Also, people have had various ideas, but no one really understands that. Now, Stannard considered that the human soul developed evolutionary with the human being. Now, I couldn't think of any survival value for the human soul, but then I thought, well, free will, for instance, seems to have come from an evolutionary point of view. I mean, presumably insects don't have free will; they just react
+
+[02:42:52] Art Bell:  
+Mm.
+
+[02:42:53] Adair Butchins:  
+to various events. But as you go up the intelligence ladder with animals, you become more and more free will because free will becomes very useful both to the victim and the predator.
 
 [02:43:09] Art Bell:  
-To the degree, actually, that in some mammals, particularly those that we keep as house pets, for example, there appears to be so much free will and identity that one might as easily assign the concept of a soul, if that's what it is, to an animal as one does to a human.
+To the degree, actually, that in some mammals, particularly those that we keep as house pets, for example, there appears to be so much free will and identity that one might as easily assign the concept of a soul, if that's what it is,
+
+[02:43:25] Adair Butchins:  
+Oh, yes.
+
+[02:43:25] Art Bell:  
+to an animal as one does to a human.
 
 [02:43:27] Adair Butchins:  
-Yes, that's right. Stannard considers it evolutionary, but it could, of course, if the soul does exist, it could easily have evolved in concert with free will. Because I cannot believe that with with without there's no free will, there's no soul as far as I can see. You're just reacting to events. But as free will has come into being evolutionary, it is possible, as Stannard says, that a soul could have evolved with it. Now, I'm not stating that, but it is a possibility, and I respect people that accept that.
+Yes, that's right. Stannard considers it evolutionary, but it could, of course, if the soul does exist, it could easily have evolved in concert with free will.
+
+[02:43:41] Art Bell:  
+Mm.
+
+[02:43:41] Adair Butchins:  
+Because I cannot believe that with- without- there's no free will, there's no soul as far as I can see. You're just reacting to events. But as free will has come into being evolutionary, it is possible, as Stannard says, that a soul could have evolved with it. Now, I'm not stating that, but it is a possibility, and I respect people that accept that.
 
 [02:44:09] Art Bell:  
-All right, we're almost out of time. Let me squeeze one more in here. Hello there, on the wild card line, you're on the air with Adair Butchins and Art Bell. Not a lot of time here.
+All right,
+
+[02:44:10] Adair Butchins:  
+I would love-
+
+[02:44:10] Art Bell:  
+we're almost out of time. Let me squeeze one more in here. Hello there, on the wild card line, you're on the air with Adair Butchins and Art Bell. Not a lot of time here.
 
 [02:44:19] Caller 11 (Steve):  
 Hi, this is Steve in Santa Fe, Missouri.
