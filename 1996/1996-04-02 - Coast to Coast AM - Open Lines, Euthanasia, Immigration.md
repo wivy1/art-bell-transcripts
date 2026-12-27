@@ -1046,7 +1046,31 @@ Well, let's test you a little bit. Let's say I'm an alien, the lead-I'm, I'm the
 It would be very devastating to a lot of people.
 
 [01:10:00] Art Bell:  
-Or if I came down and regarded you as a potato chip, you wouldn't be real happy about it, right? Nope. So there are various possibilities. If I came down and I said, "We're from planet-we're from the Pleiades, and we've been watching you for a long time. We've been around for thousands more years than you have, and we're just here to say hi." Even that would be extremely disturbing. So the Brookings Report, in my opinion, is probably correct.
+Or if I came down and regarded you as a potato chip, you wouldn't be real happy about it, right?
+
+[01:10:05] Caller 13 (Tom):  
+Nope.
+
+[01:10:07] Art Bell:  
+So there are various possibilities.
+
+[01:10:10] Caller 13 (Tom):  
+Mm-hmm.
+
+[01:10:11] Art Bell:  
+If I came down and I said, "We're from planet-we're from the Pleiades,"
+
+[01:10:17] Caller 13 (Tom):  
+Mm-hmm.
+
+[01:10:18] Art Bell:  
+"and we've been watching you for a long time. We've been around for thousands more years than you have, and we're just here to say hi." Even that would be extremely disturbing. So the Brookings Report, in my opinion,
+
+[01:10:32] Caller 13 (Tom):  
+Mm-hmm.
+
+[01:10:32] Art Bell:  
+is probably correct.
 
 [01:10:33] Caller 13 (Tom):  
 Yeah, I totally agree with you on that.
@@ -1072,10 +1096,16 @@ What?
 Well, we'd probably, if we didn't want to frighten frighten them too bad, we'd probably abduct them every now and then.
 
 [01:12:13] Art Bell:  
-Just have a snack every now.
+Just have a snack every now and then.
 
 [01:12:15] Caller 14:  
-Yeah. You really have an interesting program. It really is thought-provoking. It's kind of hard to get through to, though.
+Yeah.
+
+[01:12:15] Art Bell:  
+Mm-hmm.
+
+[01:12:18] Caller 14:  
+You really have an interesting program. It really is thought-provoking. You're kind of hard to get through to, though.
 
 [01:12:23] Art Bell:  
 Well, where are you?

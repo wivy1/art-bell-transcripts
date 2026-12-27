@@ -1039,10 +1039,10 @@ I've been trying to really been wanting to tell you this. I we don't I don't hav
 Right.
 
 [01:35:59] Caller 20 (Deborah):  
-And they showed I can't remember which channel it was on. I think it was channel four, but they showed this amateur film of that missile hitting the plane. And the picture that the lady took was just a picture of it before it struck the plane. This was an amateur film, and it showed the whole
+And they showed I can't remember which channel it was on. I think it was channel four, but they showed this amateur film of that missile hitting the plane. And the picture that the lady took was just a picture of it before it struck the plane. This was an amateur film, and it showed the whole thing.
 
 [01:36:20] Art Bell:  
-Certainly have not seen that. Now, what I have seen are demonstrations of a shoulder-fired missile. In fact, Hard Copy did that during the body of their story, and the missile fires and takes down an airplane. I wonder if that's what you might have seen.
+Well, I certainly have not seen that. Now, what I have seen are demonstrations of a shoulder-fired missile. In fact, Hard Copy did that during the body of their story, and the missile fires and takes down an airplane. I wonder if that's what you might have seen.
 
 [01:36:39] Caller 20 (Deborah):  
 Well, I don't know. I was just watching the news, and they showed it hitting the plane, and they showed people watching it. So I just took it for granted that that was the real thing.
