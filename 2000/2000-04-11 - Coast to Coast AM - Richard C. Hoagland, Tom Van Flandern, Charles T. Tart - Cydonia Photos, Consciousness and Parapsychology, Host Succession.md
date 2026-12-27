@@ -2336,7 +2336,10 @@ Well, only because you just told us in the last hour. I thought I'd bring up the
 Ah,
 
 [03:47:28] Caller 4 (Michael):  
-I've had a bunch of them myself, but I would rather hear your guests than your callers, including me. So, Doctor Tart, Herr Professor, what do you have to say about synchronicity? And I'm all for synchronicity.
+I've had a bunch of them myself, but I would rather hear your guests than your callers, including me. So, Doctor Tart, Herr Professor, what do you have to say about synchronicity? And I'm all ears.
+
+[03:47:42] Charles T. Tart:  
+I'm all for synchronicity.
 
 [03:47:43] Art Bell:  
 That was a favorite topic, as a matter of fact, of the late Terence McKenna, synchronicity. He talked a lot about that.
