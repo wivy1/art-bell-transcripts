@@ -536,7 +536,7 @@ Yep, cyanogen, and they were even selling submarine rides and telling people to 
 All right, number nine.
 
 [00:49:59] Richard C. Hoagland:  
-Number nine is a close-up of Comet Hartley two, taken by a NASA spacecraft that was repurposed from colliding with a comet Tempel a few years ago. The comet spacecraft was renamed EPOXI, having nothing to do with the glue, no, no.
+Number nine is a close-up of Comet Hartley 2, taken by a NASA spacecraft that was repurposed from colliding with a comet Tempel a few years ago. The comet spacecraft was renamed EPOXI, having nothing to do with the glue, no, no.
 
 [00:50:18] Art Bell:  
 What a name, though.
@@ -554,7 +554,7 @@ Really? Did they take a picture?
 No.
 
 [00:50:40] Richard C. Hoagland:  
-Oh darn! They should send me a picture. Anyway, so number nine is a close-up taken by the EPOXI spacecraft of the nucleus of Hartley two in several different spectral filters, showing basically elements coming off the comet. The blue one is the water vapor distribution. The red one is the dust. That's infrared, by the way. That's why it's glowing so brightly. The green is CO2. The kind of whitish one is ice, just scattering of sunlight from ice coming off. Because comets are supposed to be mostly water, which sublimes in a vacuum. That's their natural model. But the interesting question about this betrayal by NASA is why are the elements segregated to various regions on this little tiny object? And we're talking something that's about a mile across, kind of an elongated, you know, mile long football. And there's no way that a comet forming through accretion in a vacuum back in the solar system formation days, billions of years ago, could segregate elements to various layers. In other words, you wouldn't have the oxygen forming first, then you wouldn't have the CO2 around it, and et cetera, like an onion.
+Oh darn! They should send me a picture. Anyway, so number nine is a close-up taken by the EPOXI spacecraft of the nucleus of Hartley 2 in several different spectral filters, showing basically elements coming off the comet. The blue one is the water vapor distribution. The red one is the dust. That's infrared, by the way. That's why it's glowing so brightly. The green is CO2. The kind of whitish one is ice, just scattering of sunlight from ice coming off. Because comets are supposed to be mostly water, which sublimes in a vacuum. That's their natural model. But the interesting question about this betrayal by NASA is why are the elements segregated to various regions on this little tiny object? And we're talking something that's about a mile across, kind of an elongated, you know, mile long football. And there's no way that a comet forming through accretion in a vacuum back in the solar system formation days, billions of years ago, could segregate elements to various layers. In other words, you wouldn't have the oxygen forming first, then you wouldn't have the CO2 around it, and et cetera, like an onion.
 
 [00:51:52] Art Bell:  
 All right. I have a quick question, Richard, and this is important. I think I've seen a picture of ISON taken recently that shows something out in front of it, just barely in front of it. What is that?

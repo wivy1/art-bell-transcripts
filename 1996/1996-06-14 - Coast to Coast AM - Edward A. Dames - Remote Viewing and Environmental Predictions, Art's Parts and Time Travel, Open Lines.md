@@ -899,7 +899,7 @@ We take them off from one place and we land them somewhere else, just like we us
 Huh. Fascinating.
 
 [01:37:30] Edward A. Dames:  
-But we keep wanting to believe that. Meanwhile, there's something else happening. By the way, my company is working on a report that we'll put out on our website about Lalande two one one eight five. The star has a solar system.
+But we keep wanting to believe that. Meanwhile, there's something else happening. By the way, my company is working on a report that we'll put out on our website about Lalande 21185. The star has a solar system.
 
 [01:37:46] Art Bell:  
 Yes,
