@@ -519,19 +519,31 @@ Only when I hit the jump.
 The jump?
 
 [00:51:39] Ky Michaelson:  
-Yeah. Well, yeah. See, because we built a little curve into the hill that we went off of, you know.
+Yeah. Well, yeah. See, because we built a little curve into the hill that we went off of. But, um, yeah, you know.
 
 [00:51:46] Art Bell:  
 In other words, you were going down a hill.
 
 [00:51:48] Ky Michaelson:  
-Oh yeah,
+Oh, oh yeah! Downhill and pedaling.
 
 [00:51:49] Art Bell:  
-Downhill and pedaling. And then so then then at some great rate of speed, you sort of went over a lift, launching yourself. Yep. Young boy. Uh huh. And
+And then so then then at some great rate of speed, you sort of went over a lift, launching yourself.
+
+[00:51:56] Ky Michaelson:  
+Yep.
+
+[00:51:58] Art Bell:  
+Uh huh.
+
+[00:51:58] Ky Michaelson:  
+Young boy.
+
+[00:51:59] Art Bell:  
+Uh huh.
 
 [00:52:00] Ky Michaelson:  
-My mom bought me a or I got a chemistry set from Santa Claus, and that started the whole deal. And I eventually learned how to make black powder.
+And my mom bought me a or I got a chemistry set from Santa Claus, and that started the whole deal. And I eventually learned how to make black powder.
 
 [00:52:10] Art Bell:  
 You know, I thought *October Sky* was maybe one of the best movies I've ever seen in my life. I mean, it was really just a superb, superb, inspiring movie. God, it was a great movie, and you really built the rockets.

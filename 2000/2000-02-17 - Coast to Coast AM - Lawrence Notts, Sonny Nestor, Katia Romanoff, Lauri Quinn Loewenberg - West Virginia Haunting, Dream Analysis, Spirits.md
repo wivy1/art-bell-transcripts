@@ -704,13 +704,13 @@ I'm very doubtful.
 So you think it just might have been coincidence?
 
 [00:36:15] Lawrence Notts:  
-Yeah, I think that was coincidence. Their their main their main gig is to distress you till you can't sleep. During the day they don't mess with you, and whenever you try to lay down and get some rest of the night, that's that's when they start to.
+Yeah, I think that was coincidence. Their their main their main gig is to distress you till you can't sleep. During the day they don't mess with you, and whenever you try to lay down and get some rest of the night, that's that's when they start to-
 
 [00:36:33] Art Bell:  
-Yeah, what they're doing
+Yeah, what they're doing, and then, uh-
 
 [00:36:34] Lawrence Notts:  
-Then. Problems, and I I've got so I don't go to bed until after so three o'clock, go after the monkey business is over with, and then then I sleep, and then the next day, it's got my life turned to half a turn out of on the clock.
+Problems, and I I've got so I don't go to bed until after so three o'clock, go after the monkey business is over with, and then then I sleep, and then the next day, it's got my life turned to half a turn out of on the clock.
 
 [00:36:52] Art Bell:  
 Boy, Lawrence, I, I just I I don't know if I could I I could go through what you're going through. It's still happening. Does it happen every day, every other day, once a week?

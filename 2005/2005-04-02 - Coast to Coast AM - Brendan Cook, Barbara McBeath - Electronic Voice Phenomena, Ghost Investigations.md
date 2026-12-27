@@ -2067,7 +2067,7 @@ Yep.
 Wow, I don't get that. I get just a much shorter. We'll see what the audience has to say. All right, we have one more, number fifteen. Let's go ahead and get to that before the bottom of the hour here.
 
 [02:29:37] Brendan Cook:  
-All right. Now, this one, I was actually testing the sound card and the microphone on the laptop, and you'll hear me say to Roger, "Hey, Rog," and then he says, "Yes," and I say, "Say something. Just talk for a second." Then you hear Roger say, "Hello," and then you'll hear me say, "Do it again," and then Roger says, "Hello again," and then I say, "Okay," and then you hear what sounds like a woman saying, "I was working," and then I finish up saying, "Thank you."
+All right. Now, this one, I was actually testing the sound card and the microphone on the laptop, and you'll hear me say to Roger, "Hey, Rog," and then he says, "Yes," and I say, "Say something. Just talk for a second." Then you hear Roger say, "Hello," and then you'll hear me say, "Do it again," and then Roger says "Hello" again, and then I say, "Okay," and then you hear what sounds like a woman saying, "I was working," and then I finish up saying, "Thank you."
 
 [02:30:07] Art Bell:  
 All right, here we go.
@@ -2079,7 +2079,7 @@ Hey, Rog.
 Yes.
 
 [02:30:10] Brendan Cook (recording):  
-Say something. Just talk.
+Say something. Just talk for a second.
 
 [02:30:12] Roger McBeath (recording):  
 Hello.
@@ -2090,21 +2090,22 @@ Do it again.
 [02:30:14] Roger McBeath (recording):  
 Hello.
 
-[02:30:21] Brendan Cook (recording):  
+[02:30:16] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 17 (recording):  
+[02:30:17] Unknown Speaker 17 (recording):  
 I was working.
 
-[02:30:22] Unknown Speaker 17 (recording):  
-Uh huh.
+[02:30:18] Art Bell:  
+Uh-uh.
 
-[02:30:22] Brendan Cook (recording):  
+[02:30:19] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 17 (recording):  
-Huh.
+[02:30:21] Art Bell:  
+Uh-huh.
 
+[02:30:22] Unknown Speaker 17 (recording):  
 I was working.
 
 [02:30:25] Unknown Speaker 17 (recording):  
@@ -2120,7 +2121,7 @@ Hey, Rog.
 Yes.
 
 [02:30:36] Brendan Cook (recording):  
-Say something. Just talk.
+Say something. Just talk for a second.
 
 [02:30:37] Roger McBeath (recording):  
 Hello.
@@ -2513,7 +2514,7 @@ Hey, Rog.
 Yes.
 
 [02:48:00] Brendan Cook (recording):  
-Say something. Just talk.
+Say something. Just talk for a second.
 
 [02:48:02] Roger McBeath (recording):  
 Hello.
@@ -2527,11 +2528,17 @@ Hello.
 [02:48:06] Brendan Cook (recording):  
 Okay.
 
+[02:48:08] Unknown Speaker 17 (recording):  
+I was working.
+
 [02:48:09] Brendan Cook (recording):  
 Thank you.
 
-[02:48:09] Unknown Speaker 17 (recording):  
-Okay. Okay.
+[02:48:13] Unknown Speaker 17 (recording):  
+I was working.
+
+[02:48:16] Unknown Speaker 17 (recording):  
+I was working.
 
 [02:48:18] Caller 12 (Laurie):  
 I mean, That sounded a bit different that time because I'm on the phone, I guess.
