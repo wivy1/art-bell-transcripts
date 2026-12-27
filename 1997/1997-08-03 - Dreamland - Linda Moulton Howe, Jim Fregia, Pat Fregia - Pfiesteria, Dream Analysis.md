@@ -23,7 +23,7 @@ The Air Force side, right, which was without doubt a paint. What do they call it
 So here we go again.
 
 [00:08:34] Linda Moulton Howe:  
-Yeah. Now, rather than acknowledge the existence of top secret flights, the CIA claims the Air Force decided to put out false cover stories such as ice crystals and temperature inversions, and I would add the Blue Book report. The CIA report makes this statement: "Quote, over half of all UFO reports from the late 1950s through the 1960s were accounted for by manned reconnaissance flights over the United States. Unquote. But the CIA does not explain what the other 50% of unidentified flying objects were.
+Yeah. Now, rather than acknowledge the existence of top secret flights, the CIA claims the Air Force decided to put out false cover stories such as ice crystals and temperature inversions, and I would add the Blue Book report. The CIA report makes this statement: "Quote, over half of all UFO reports from the late 1950s through the 1960s were accounted for by manned reconnaissance flights over the United States." Unquote. But the CIA does not explain what the other 50% of unidentified flying objects were.
 
 [00:09:09] Art Bell:  
 Darn.
