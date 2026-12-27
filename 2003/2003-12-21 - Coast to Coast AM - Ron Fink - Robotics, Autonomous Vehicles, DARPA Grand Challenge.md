@@ -152,22 +152,22 @@ At about, I'm sorry, 90 degrees from.
 Oh, I do see that. I do see it.
 
 [00:08:37] Caller 1 (Thomas):  
-You do?
+See that?
 
 [00:08:37] Art Bell:  
 Yes. Yes, I do.
 
 [00:08:38] Caller 1 (Thomas):  
-What that is? I don't know if it's a ladder to get up on top of the craft.
+I'm not sure what that is. I don't know if it's a ladder to get up on top of the craft-
 
 [00:08:41] Art Bell:  
-Don't either.
+I don't either.
 
 [00:08:42] Caller 1 (Thomas):  
-Or what it is?
+Or what it is.
 
 [00:08:44] Art Bell:  
-I mean, this is a flying saucer on the ground. Give me a break. It is just a flying saucer on the ground, and you know, it looks like. I wouldn't exactly call that a road. I don't know what it's like a path.
+I mean, this is a flying saucer on the ground. Give me a break. It is just a flying saucer on the ground, and you know, it looks like. I wouldn't exactly call that a road. I don't know what- it's like a path.
 
 [00:08:57] Caller 1 (Thomas):  
 Exactly, it looks like a path through the desert,
@@ -893,25 +893,61 @@ Were you by yourself?
 Yeah, I was by myself. It was 4:20 in the morning. It was a very clear night.
 
 [00:38:34] Art Bell:  
-All right. So obviously, if a TV got hold of it, then they must have had footage or got word of it. Some or did they?
+All right. So obviously, if a TV got hold of it, then they must have had footage or got word of it some- or did they just-
 
 [00:38:40] Caller 8:  
-No. This. This. A lady had report. Another teacher. A teacher had reported it. No one was awake at four twenty. I'm sure very few people probably have seen it. It came back in the original place and then it disappeared. It came back, and what is amazing, it started getting light out about five o'clock at night. I had my binoculars. I zoomed in on it and had you know green, different blue, green lights going around it, and I zeroed in on it, and it started getting light out, so I could actually saw the shape of the ship was octagon. It looked like it was octagon, and I could it was and I could see the silvery like you know like the regular jet aircraft type of color to it, and it was it just boom. I just I had it zeroed right in at five o'clock in the morning, and then it just it got so light out that it was getting hard to see it, but I could zeroed in for a while, and then it just it took off.
+No, this- a lady had report- another teacher- A teacher had reported it. No one was awake at four twenty. I'm sure very few people probably have seen it. It came back in the original place and then it disappeared. It came back, and what is amazing, it started getting light out about five o'clock at night. I had my binoculars. I zoomed in on it and had you know green, different blue, green lights going around it, and I zeroed in on it, and it started getting light out, so I could actually saw the shape of the ship was octagon.
+
+[00:39:13] Art Bell:  
+Wow.
+
+[00:39:13] Caller 8:  
+It looked like it was octagon, and I could it was and I could see the silvery like you know like the regular jet aircraft type of color to it, and it was it just boom. I just I had it zeroed right in at five o'clock in the morning, and then it just it got so light out that it was getting hard to see it, but I could zeroed in for a while, and then it just- it took off.
 
 [00:39:32] Art Bell:  
-So clearly, you think you saw a craft from another world.
+Yeah. Do you-
+
+[00:39:32] Caller 8:  
+That was it.
+
+[00:39:33] Art Bell:  
+So clearly, you think you saw a craft-
+
+[00:39:36] Caller 8:  
+Oh, I know I did, yeah.
+
+[00:39:36] Art Bell:  
+From another world.
 
 [00:39:39] Caller 8:  
-I don't, you know, I don't know if it was experimental. I don't know if it was from another world, but I'll tell you what, I've never seen anything from this planet do.
+I don't, you know, I don't know if it was experimental. I don't know if it was from another world, but I'll tell you what-
+
+[00:39:44] Art Bell:  
+That's a good answer.
+
+[00:39:44] Caller 8:  
+That thing did things I've never seen anything from this planet do. I know that.
 
 [00:39:47] Art Bell:  
 Yeah, that's a good answer. That's the same one I gave. I saw a triangular craft, very, very throw-a-rock kind of close. You know, no question about what it was, but at the end of it, I said, "Yeah, it could have been one of ours."
 
 [00:40:00] Caller 8:  
-Yeah, well, this thing was octagon though. It was actually octagon. I could see it very.
+Yeah, well-
+
+[00:40:00] Art Bell:  
+But-
+
+[00:40:00] Caller 8:  
+This thing was octagon though. It was actually octagon. I could see it very-
 
 [00:40:05] Art Bell:  
-How would you? Yeah. How would you describe its movements, or was it flying, or was it floating?
+How would you-
+
+[00:40:06] Caller 8:  
+And it was-
+
+[00:40:06] Art Bell:  
+Yeah. How would you describe its movements, or was it flying, or was it floating?
 
 [00:40:11] Caller 8:  
 You know, the thing is, there was no sound at all, and it was just like it was just sitting up there for the longest time. I had a 40-minute show, literally a 40-minute show, and it was sitting there mostly in one spot,
@@ -1929,7 +1965,19 @@ Yes,
 Then it is immediately shut down. And in the qualification runs, the black box concept is tested in a variety of ways to make sure that no matter what happens, that vehicle will shut down in a safe manner. And if it does not shut down in a safe manner, it isn't allowed into the race.
 
 [01:23:41] Art Bell:  
-Huh? Well, wouldn't the prospect of somebody who's unaware of the race, for example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause societal problems right there. It would for me if I looked over and good lord, there's no one in there.
+Huh? Well, wouldn't the prospect of somebody who's unaware of the race, for example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause-
+
+[01:23:53] Ron Fink:  
+No.
+
+[01:23:54] Art Bell:  
+Societal problems right there.
+
+[01:23:56] Ron Fink:  
+It would.
+
+[01:23:57] Art Bell:  
+Would for me if I looked over and good lord, there's no one in there.
 
 [01:24:00] Ron Fink:  
 The intent is not to have it anywhere near regular drivers.
@@ -2082,10 +2130,16 @@ You're using your own vehicles.
 Yes. So we're mounting camera arrays and driving them and analyzing the results, and we're running that camera array into the decision process of the computer system and having the computer system make choices. And the more data we can feed it, the faster it learns.
 
 [01:32:48] Art Bell:  
-Have you told your insurance company you're doing this?
+Have you told your insurance company you're doing this? No?
 
 [01:32:51] Ron Fink:  
-The insurance company said that they won't insure us if we enter one of the vehicles in a race.
+The insurance company said that we can't-
+
+[01:32:55] Art Bell:  
+Oh.
+
+[01:32:55] Ron Fink:  
+They won't insure us if we enter one of the vehicles in a race.
 
 [01:32:58] Art Bell:  
 Oh, what a surprise! But I mean, what about testing?
