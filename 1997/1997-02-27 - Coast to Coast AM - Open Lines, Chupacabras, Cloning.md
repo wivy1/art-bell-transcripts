@@ -970,9 +970,19 @@ Yeah.
 Well, when I get my clone, I'm going to have myself downloaded, so I'll have a few more years to go. How's that?
 
 [01:21:37] Art Bell:  
-Well, I would say that it would be murder, because because you're the one dying.
+Well, I would say that it would be murder. Because... because you-
 
-Yeah, that's right.
+[01:21:45] Caller 13 (Mike):  
+I'm the one dying.
+
+[01:21:47] Art Bell:  
+You're the one dying. Yeah, that's right.
+
+[01:21:48] Caller 13 (Mike):  
+If I die-
+
+[01:21:48] Art Bell:  
+That's right.
 
 [01:21:48] Caller 13 (Mike):  
 My chip goes into him.
@@ -987,10 +997,10 @@ I thought it was going to be like a fountain of youth.
 Well, oh, it would be.
 
 [01:22:07] Caller 13 (Mike):  
-He would never. But it
+He would never be my age.
 
 [01:22:08] Art Bell:  
-Would be, but at the clone's expense.
+But it would be, but at the clone's expense.
 
 [01:22:11] Caller 13 (Mike):  
 It'd be more like a son, you know. He'd never be exactly like me as far as age goes. So each time I clone down.

@@ -3354,20 +3354,20 @@ Okay, Mark, hold tight. All right, and that's exactly what we're going to do. We
 [03:23:58] Unknown Speaker 6 (recording):  
 Coast to Coast AM with Art Bell, where the minds of millions meet.
 
-[03:24:02] Unknown Speaker 7 (recording):  
-Do you ever consider taking one of your own spoons and putting it up in front of the webcam?
+[03:24:02] Caller 32 (Anthony) (recording):  
+Do you ever consider taking one of your own spoons and putting it up in front of the web camera?
 
 [03:24:07] Art Bell (recording):  
 Yes.
 
-[03:24:07] Unknown Speaker 7 (recording):  
-And then you, at a certain time, having everybody watching that moment, concentrate and try to bend it.
+[03:24:07] Caller 32 (Anthony) (recording):  
+And then, you know, at a certain time, having everybody watching that moment, concentrate and try to bend it.
 
 [03:24:11] Art Bell (recording):  
-I am now holding my spoon up to the webcam, and I want millions of you out there right now to concentrate on bending the spoon.
+I am now holding my spoon up to the webcam, and I want millions of you out there right now to concentrate on bending this spoon.
 
 [03:24:23] Art Bell (recording):  
-I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky.
+I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now, I expect- that is not what I expected. This is- I don't know. This is kind of freaky.
 
 [03:24:56] Unknown Speaker 6 (recording):  
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
@@ -3375,61 +3375,67 @@ Coast to Coast AM with Art Bell. If it's important to you, it's important to him
 [03:25:01] Art Bell (recording):  
 You must really like enclosed spaces.
 
-[03:25:03] Caller 32 (recording):  
+[03:25:03] Caller 33 (recording):  
 Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [03:25:07] Art Bell (recording):  
 People, they don't think about these things, but yeah, you could go out and buy a coffin
 
-[03:25:12] Caller 32 (recording):  
-And just
+[03:25:12] Caller 33 (recording):  
+And just sort of-
 
 [03:25:13] Art Bell (recording):  
-Sort of and try to get used to sleeping. Oh, that's right. You know,
+And try to get used to it.
+
+[03:25:14] Caller 33 (recording):  
+Sleeping.
+
+[03:25:15] Art Bell (recording):  
+You know, yeah. Oh, that's right.
+
+[03:25:16] Caller 33 (recording):  
+You know.
 
 [03:25:16] Art Bell (recording):  
-Spend a
+Spend a little recreational time in your coffin.
 
-[03:25:17] Art Bell (recording):  
-Little recreational time in your coffin.
-
-[03:25:19] Caller 32 (recording):  
+[03:25:19] Caller 33 (recording):  
 Put the door down.
 
 [03:25:19] Art Bell (recording):  
 You know, when you had the urge. Every now and then.
 
-[03:25:22] Caller 32 (recording):  
+[03:25:22] Caller 33 (recording):  
 Yeah, but see, I want sound in there.
 
 [03:25:23] Art Bell (recording):  
 Coffins are generally quiet.
 
-[03:25:25] Caller 32 (recording):  
+[03:25:25] Caller 33 (recording):  
 Well, but that doesn't go together, so I decided to be cremated instead, because it's too quiet.
 
 [03:25:31] Art Bell (recording):  
 Well, there's a kind of sound with cremation too.
 
-[03:25:33] Caller 32 (recording):  
+[03:25:33] Caller 33 (recording):  
 You mean like the sizzle? Like the frying?
 
 [03:25:35] Art Bell (recording):  
 Like, listen.
 
-[03:25:40] Caller 32 (recording):  
+[03:25:40] Caller 33 (recording):  
 Yep. I don't know if I like that sound.
 
 [03:25:43] Art Bell (recording):  
 Well-
 
-[03:25:43] Caller 32 (recording):  
+[03:25:43] Caller 33 (recording):  
 Oh.
 
 [03:25:44] Art Bell (recording):  
 Well, you'll find out.
 
-[03:25:46] Caller 32 (recording):  
+[03:25:46] Caller 33 (recording):  
 I guess it'll, it'll last. Well, you know how they cook you for several hours. I might get used to it and like it.
 
 [03:25:56] Unknown Speaker 6 (recording):  
@@ -3507,55 +3513,55 @@ Well, this kind of talk radio, you just never know what's going to happen, and t
 [03:32:09] Art Bell:  
 Again, back into the wild night, and I mean wild. East of the Rockies, you're on the air. Hello.
 
-[03:32:27] Caller 33:  
+[03:32:27] Caller 34:  
 Hi, Art.
 
 [03:32:28] Art Bell:  
 Hi.
 
-[03:32:29] Caller 33:  
+[03:32:29] Caller 34:  
 How are you tonight?
 
 [03:32:30] Art Bell:  
 I'm well. I'm okay. Fascinated.
 
-[03:32:32] Caller 33:  
+[03:32:32] Caller 34:  
 Good. I've got well one quick little note I have is on your invisibility thing. Perhaps what you're doing with the cop was opposite invisibility.
 
 [03:32:40] Art Bell:  
 Where you actually
 
-[03:32:42] Caller 33:  
+[03:32:42] Caller 34:  
 Drew attention to yourself instead of making yourself invisible.
 
 [03:32:45] Art Bell:  
 Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop. Yeah, he's doing this. Come on, I mean, but I mean, you're literally just crawling past him, but and so he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
 
-[03:33:05] Caller 33:  
+[03:33:05] Caller 34:  
 Yeah, as a little boy, you know. But I do have a quick invisibility story for you. Oh. Yeah, about well, I guess it's about 10 years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
 
 [03:33:31] Art Bell:  
 Yeah.
 
-[03:33:31] Caller 33:  
+[03:33:31] Caller 34:  
 And we see him sneak into her backyard.
 
 [03:33:33] Art Bell:  
 Oh,
 
-[03:33:34] Caller 33:  
+[03:33:34] Caller 34:  
 Great! Right next door.
 
 [03:33:35] Art Bell:  
 Yeah.
 
-[03:33:35] Caller 33:  
+[03:33:35] Caller 34:  
 And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
 
 [03:34:03] Art Bell:  
 This may have been angelic intervention.
 
-[03:34:05] Caller 33:  
+[03:34:05] Caller 34:  
 Yeah, it might have been.
 
 It might have been.
@@ -3563,205 +3569,205 @@ It might have been.
 [03:34:09] Art Bell:  
 But he really, he really couldn't see you.
 
-[03:34:11] Caller 33:  
+[03:34:11] Caller 34:  
 No, absolutely not. And we joke about it even to this day, and we're still amazed at the fact that you know he never spotted myself or her.
 
 [03:34:19] Art Bell:  
 You know, it's
 
-[03:34:19] Caller 33:  
+[03:34:19] Caller 34:  
 Like he looked right through us, and we weren't even there.
 
 [03:34:22] Art Bell:  
 That's really weird, and you you knew he was looking for the two of you.
 
-[03:34:26] Caller 33:  
+[03:34:26] Caller 34:  
 Well, he was looking for her mainly, yeah, and he was like peeping in their back window and stuff. And he had gotten down off of there, and we were like, honest to gosh, we were like 4 feet away from each other, eye to eye, and nothing.
 
 [03:34:39] Art Bell:  
 It may have had to do with intent.
 
-[03:34:42] Caller 33:  
+[03:34:42] Caller 34:  
 Ah, maybe so. He was so focused-
 
 [03:34:44] Art Bell:  
 Your intent.
 
-[03:34:46] Caller 33:  
+[03:34:46] Caller 34:  
 Oh, either that or he was so focused on on on, you know-
 
 [03:34:50] Art Bell:  
 On her that he couldn't see you?
 
-[03:34:52] Caller 33:  
+[03:34:52] Caller 34:  
 Well, yeah, but boy, how can you miss somebody 4 feet away? You know, call you by name and look eye to eye. You know.
 
 [03:34:57] Art Bell:  
 It's a good story.
 
-[03:34:58] Caller 33:  
+[03:34:58] Caller 34:  
 So you know, another thing with the cops too is the fact that I seem to- that lady brings up a good point about that, that I've, you know, knock on wood.
 
 [03:35:05] Art Bell:  
 Oh, you too?
 
-[03:35:07] Caller 33:  
+[03:35:07] Caller 34:  
 Yeah, yeah. I can't tell you how many times I've been zooming down the highway, 70, 80 miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky.
 
 [03:35:22] Art Bell:  
 Well, some of the above are possible, but on a regular basis. And then the other interesting thing you'll recall she said was, if she didn't notice it, in other words, if it escaped her attention, if she didn't have the opportunity to concentrate or create this condition, then she has been caught.
 
-[03:35:42] Caller 33:  
+[03:35:42] Caller 34:  
 That's true. I can also seem to sense radar whenever it's around for some strange reason.
 
 [03:35:46] Art Bell:  
 Really?
 
-[03:35:47] Caller 33:  
+[03:35:47] Caller 34:  
 It's like a sixth sense.
 
 [03:35:48] Art Bell:  
 Oh, I can do that.
 
-[03:35:49] Caller 33:  
+[03:35:49] Caller 34:  
 Can you do that?
 
 [03:35:49] Art Bell:  
 But, but I- Yeah, but I have the Valentine One radar detectors.
 
-[03:35:52] Caller 33:  
+[03:35:52] Caller 34:  
 No! I don't have that luck.
 
 [03:35:55] Art Bell:  
 Thank you very much.
 
-[03:35:56] Caller 33:  
+[03:35:56] Caller 34:  
 Hi, thanks, Art.
 
 [03:35:57] Art Bell:  
 Take care. That's. I had to resort to that, you know, radar detectors. Those are really good ones, and they can see way past the horizon. So I can't personally detect it, but I you know I do that with the machine very well, very handily. West of the Rockies, you're on the air. Hello.
 
-[03:36:17] Caller 34:  
+[03:36:17] Caller 35:  
 Good morning, Mr. Bell.
 
 [03:36:18] Art Bell:  
 Good morning, sir. Where are you?
 
-[03:36:20] Caller 34:  
+[03:36:20] Caller 35:  
 I'm in North Hollywood. I happened to call in late last last Friday's program.
 
 [03:36:25] Art Bell:  
 Oh, really? And here you are again.
 
-[03:36:27] Caller 34:  
+[03:36:27] Caller 35:  
 Yes, I've been listening to the tonight's program. I just wanted to make a distinction for your listeners. My experience is not intentional because I moved in to this house where the previous owners had left the mirror, so I'm not wanting to see these things that that are happening in front of the mirror. The other
 
 [03:36:47] Art Bell:  
 Things. Wait, wait, what kind of things?
 
-[03:36:49] Caller 34:  
+[03:36:49] Caller 35:  
 Well, I had mentioned where, like, I had been cleaning the mirror with a cloth, and I have to. The thing is, is I had to move the mirrors because I had two of them. Remember, I had mentioned where I had two on opposing walls.
 
 [03:37:00] Art Bell:  
 Yes, I do.
 
-[03:37:01] Caller 34:  
+[03:37:01] Caller 35:  
 Okay, so and last week I decided I had enough, so I just basically moved one mirror so it wasn't facing the other.
 
 [03:37:07] Art Bell:  
 Right.
 
-[03:37:08] Caller 34:  
+[03:37:08] Caller 35:  
 Once I've done that, I've started to hear whistling, and whistling. My dogs are sometimes growling before I can hear it. Maybe somebody's pissed
 
 [03:37:21] Art Bell:  
 That you moved the mirror.
 
-[03:37:23] Caller 34:  
+[03:37:23] Caller 35:  
 Well, I think that to make a distinction, also that some mirrors, I would think some people would have to realize that some of these, not all mirrors, but I believe that some mirrors, it's almost like I don't even want to be undressed in front of it. It's like you're being watched. It's like it's not.
 
 [03:37:42] Art Bell:  
 Maybe you are being watched.
 
-[03:37:44] Caller 34:  
+[03:37:44] Caller 35:  
 Well, it's it could be
 
 [03:37:46] Art Bell:  
 Like that instinct is very strong. You know when there's somebody in the room with you. That's one of the senses that humans share with animals. We know when there's somebody near us. We can sense
 
-[03:37:58] Caller 34:  
+[03:37:58] Caller 35:  
 It. Right. The other thing I wanted to mention was that I think that the same thing can occur with reflections in a pond or in a lake because I've also had experience when I was a kid when I was in front of a lake and saw two figures behind me, but I couldn't see them because it was like in the in nighttime shadows.
 
 [03:38:16] Art Bell:  
 Well, of course you're correct. There have been stories, haven't there, of reflections in the water.
 
-[03:38:23] Caller 34:  
+[03:38:23] Caller 35:  
 Right. So I think that the reflection part of it, aspect that, like, with the mirror, can also occur in bodies of water. Even
 
 [03:38:31] Art Bell:  
 A swimming pool makes absolute sense. Even a swimming pool. It makes absolute sense to me, sir. Yeah. So the answer is the reflectivity. The or you could call it feedback. It's feedback, right?
 
-[03:38:44] Caller 34:  
+[03:38:44] Caller 35:  
 Right. And not everyone is willing to experience these things. Some of it's like, if the mirror wasn't that heavy, I just would pick it up and put it in the closet. But I'd have to get somebody to help me do that. It's just a very heavy old mirror. But now at the point I'm ready to do that. It's just put it in storage and cover it because the whistling that I'm hearing is evidently emanating from the mirror, and it's like at the odd hours of beyond twelve midnight. And yeah, I could go to sleep early, and then I in the middle of the night will hear some type of whistling, very faint whistlings. But the dogs will begin to growl first; they'll hear it before I do.
 
 [03:39:22] Art Bell:  
 That's not good.
 
-[03:39:23] Caller 34:  
+[03:39:23] Caller 35:  
 No, it is. Dogs
 
 [03:39:24] Art Bell:  
 Growling. You know, dogs know something evil this way comes, and they don't growl for no reason.
 
-[03:39:30] Caller 34:  
+[03:39:30] Caller 35:  
 And I hear the whistling, but it's like
 
 [03:39:32] Art Bell:  
 If I were you, I'd be sending the mirror to Cincinnati.
 
-[03:39:37] Caller 34:  
+[03:39:37] Caller 35:  
 Probably, or finding someone to buy it for me because it's such a really nice one. But
 
 [03:39:41] Art Bell:  
 Well, oh sure, sell somebody else your problem.
 
-[03:39:44] Caller 34:  
+[03:39:44] Caller 35:  
 So not everyone that's experiencing these things are intentionally sitting in front of a mirror wanting things to happen or
 
 [03:39:50] Art Bell:  
 See. Your point is well made, and it kind of cozies up very well with this lady's research, Donna Higbee, that I've been reading about tonight. I'm going to obviously try and pursue her as a guest, but she's doing deep research in these areas, and in almost every case, she has cited and documented. It's all been involuntary.
 
-[03:40:12] Caller 34:  
+[03:40:12] Caller 35:  
 Right.
 
 [03:40:14] Art Bell:  
 So, your story sounds right. Telling you, Cincinnati.
 
-[03:40:18] Caller 34:  
+[03:40:18] Caller 35:  
 When are you going to have Evelyn Paglini again?
 
 [03:40:20] Art Bell:  
 Oh, I'll have her soon. I Evelyn always comes back.
 
-[03:40:24] Caller 34:  
+[03:40:24] Caller 35:  
 I look forward to hearing from you.
 
 [03:40:25] Art Bell:  
 All right, sir. Take care. First-time caller line. You're on the air,
 
-[03:40:30] Caller 35:  
+[03:40:30] Caller 36:  
 Mr. Bell.
 
 [03:40:30] Art Bell:  
 Yes, that would be me.
 
-[03:40:33] Caller 35:  
+[03:40:33] Caller 36:  
 Thank you very much. I love your show.
 
 [03:40:35] Art Bell:  
 Thank you.
 
-[03:40:35] Caller 35:  
+[03:40:35] Caller 36:  
 Amazing.
 
 Actually, those pele rocks from the islands-you got to send those back too.
@@ -3769,34 +3775,34 @@ Actually, those pele rocks from the islands-you got to send those back too.
 [03:40:41] Art Bell:  
 Oh, what rocks
 
-[03:40:42] Caller 35:  
+[03:40:42] Caller 36:  
 Now? The lava rocks from Hawaii.
 
 [03:40:44] Art Bell:  
 Oh, yeah. I'm told that you cannot take them off the island if you do bad, very, very bad luck.
 
-[03:40:53] Caller 35:  
+[03:40:53] Caller 36:  
 Yeah, I actually had a friend bring me one once, and-
 
 [03:40:56] Art Bell:  
 What kind of friend is that?
 
-[03:40:57] Caller 35:  
+[03:40:57] Caller 36:  
 He thought he was going to bring me back a tiki idol, but that's not my story actually. But he brought me this rock.
 
 [03:41:05] Art Bell:  
 Okay, go ahead then.
 
-[03:41:06] Caller 35:  
+[03:41:06] Caller 36:  
 But I was actually in Honolulu, and that's where the story takes place. I was due to fly back to the mainland about two days. And some friends and I decided to jump to Maui real quick, and we got there. And pretty much, I wasn't keeping an eye on the bank account. So when we got back to the Maui airport to fly back, so I could catch my flight, my credit card was maxed out.
 
-[03:41:33] Caller 35:  
+[03:41:33] Caller 36:  
 So I just read this book called The Bourne Identity, and I thought I'd just shadow someone onto the plane, and so I tried it. I was feeling pretty bold.
 
 [03:41:44] Art Bell:  
 You just sort of got behind somebody and walked,
 
-[03:41:49] Caller 35:  
+[03:41:49] Caller 36:  
 Right?
 
 [03:41:50] Art Bell:  
@@ -3805,55 +3811,55 @@ And tried to fall into his shadow.
 [03:41:52] Art Bell:  
 Yeah, I hear you. And what happened?
 
-[03:41:55] Caller 35:  
+[03:41:55] Caller 36:  
 Well, I actually stepped a little out of place, and I saw the stewardess, and how she saw me.
 
 [03:42:03] Art Bell:  
 But you had almost made it.
 
-[03:42:05] Caller 35:  
+[03:42:05] Caller 36:  
 I did, Mack, and I made it onto the plane.
 
 [03:42:08] Art Bell:  
 You made it onto the plane.
 
-[03:42:11] Caller 35:  
+[03:42:11] Caller 36:  
 Yes. And I was, I couldn't believe what happened. You know, I was just sitting there in the seat. I just picked the seat. You know, and just sat down. Like, whoa! I can't believe I just did that.
 
 [03:42:22] Art Bell:  
 Boy, that takes that takes real, a real gigantic, monstrous con. He's.
 
-[03:42:28] Caller 35:  
+[03:42:28] Caller 36:  
 Well, I was a crazy skier back in those days, so it was fun. You know.
 
 [03:42:33] Art Bell:  
 Yeah, you know, if you were to do something like that these days, you would be interviewed for hours by the FBI, CIA. Yeah. Oh, listen. Do you think?
 
-[03:42:46] Caller 35:  
+[03:42:46] Caller 36:  
 What's that? I'm sorry.
 
 [03:42:47] Art Bell:  
 Do you think you became virtually invisible?
 
-[03:42:51] Caller 35:  
+[03:42:51] Caller 36:  
 I truly do. It felt like I was, you know.
 
 [03:42:54] Art Bell:  
 Have you ever tried it again or anything like that?
 
-[03:42:58] Caller 35:  
+[03:42:58] Caller 36:  
 No, it'd have to be the right circumstance.
 
 [03:43:01] Art Bell:  
 That's incredible. That's really incredible. So you successfully boarded a plane, took a flight, found a seat.
 
-[03:43:10] Caller 35:  
+[03:43:10] Caller 36:  
 I landed before my friends, too.
 
 [03:43:14] Art Bell:  
 Incredible. All right, I appreciate the story, sir.
 
-[03:43:18] Caller 35:  
+[03:43:18] Caller 36:  
 Thank you very much.
 
 [03:43:18] Art Bell:  
@@ -3862,163 +3868,163 @@ Thank you. Take care. Oh wow! Can you imagine that? You just you get behind some
 [03:43:41] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[03:43:43] Caller 36 (Tom):  
+[03:43:43] Caller 37 (Tom):  
 Hi, Art. This is Tom from Philly, outside Philly. WPHT, the big talker, 1210 AM.
 
 [03:43:52] Art Bell:  
 That's right.
 
-[03:43:54] Caller 36 (Tom):  
+[03:43:54] Caller 37 (Tom):  
 A couple quick hits.
 
 [03:43:55] Art Bell:  
 All right.
 
-[03:43:56] Caller 36 (Tom):  
+[03:43:56] Caller 37 (Tom):  
 First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him on. I have had an interest in mirrors for years, and every book I read, I will index it myself.
 
 [03:44:24] Art Bell:  
 Well, you've heard a multitude of stories tonight. Some of them sounded absolutely straight on to me.
 
-[03:44:34] Caller 36 (Tom):  
+[03:44:34] Caller 37 (Tom):  
 Let me read you one quote from Colin Wilson.
 
 [03:44:36] Art Bell:  
 Okay.
 
-[03:44:37] Caller 36 (Tom):  
+[03:44:37] Caller 37 (Tom):  
 How is it possible for people to go through life without seriously thinking of certain questions? The answer is again disturbing because the thoughts are tied down too much to familiar things. And then he gets into you realize this if you try to think about some fairly simple abstract problem, such as why a mirror reverses your left and right sides, but not your head and feet. The mind tries to grasp the problem, then skids like a car on ice. It's as if some gravitational force pulls your mind back to the near and now, and then the ground pulls us back where we jump when we jump. Another thing that he said was: suppose I'm looking at myself in a full-length mirror while on the other side of the room another person watches me.
 
 [03:45:30] Art Bell:  
 Yes.
 
-[03:45:31] Caller 36 (Tom):  
+[03:45:31] Caller 37 (Tom):  
 I look at myself and say that is me. Then I experience a momentary dizziness and suddenly find I am now looking out from beyond behind the eyes of the other person, while the former me, in quotes, stands on the other side of the room, room looking in a mirror. What would this experience teach me? Clearly, that I was mistaken to say that is me. For the "real me," in quotes, is something that is transferable from one body to another. And then the final thing from Colin Wilson. He's talking about Kaspar Hauser, the person who appeared from nowhere, and he's talking about a mysterious letter. If it was written in mirror writing, was it because Kaspar wrote it with his left hand, looking in a mirror, in order to disguise his writing? It is a well-known fact that it is easy to train the left hand to write backward using a mirror.
 
 [03:46:33] Art Bell:  
 That is true.
 
-[03:46:34] Caller 36 (Tom):  
+[03:46:34] Caller 37 (Tom):  
 So I just wanted to lay that on you because I think that you have to delve deeper, as I'm sure you're going to, into the whole mirror phenomenon.
 
 [03:46:43] Art Bell:  
 It sure looks that way.
 
-[03:46:44] Caller 36 (Tom):  
+[03:46:44] Caller 37 (Tom):  
 And I'm going to start getting my edited books out for you.
 
 [03:46:49] Art Bell:  
 All right. Thank you, my friend, and take care. West of the Rockies, you are on the air. Hello.
 
-[03:46:55] Caller 37:  
+[03:46:55] Caller 38:  
 Hi. Is it me, Art?
 
 [03:46:56] Art Bell:  
 It is. Well, only you know that for certain. But it sounds like you. Yes.
 
-[03:47:00] Caller 37:  
+[03:47:00] Caller 38:  
 Hi, Art.
 
 [03:47:00] Art Bell:  
 Hi.
 
-[03:47:01] Caller 37:  
+[03:47:01] Caller 38:  
 I've called to give you a mirror story.
 
 [03:47:03] Art Bell:  
 Okay. Fire away.
 
-[03:47:04] Caller 37:  
+[03:47:04] Caller 38:  
 Well, about 18 years ago, I had a dream, and I had a dream where there was a woman in the dream, and I felt very connected to her, and I reached out and I touched her. Now I'm not going to go into the dream because that's not really the story. But about two months ago, I was doing stuff in the bathroom and I looked in the mirror and all of a sudden I recognized the woman
 
 [03:47:28] Art Bell:  
 From the dream.
 
-[03:47:28] Caller 37:  
+[03:47:28] Caller 38:  
 From the dream, but the woman was actually me from 18 years ago. I mean, well, now I now I look like that woman. I don't know if I'm making myself clear. I actually dreamt about myself at the age I am now.
 
 [03:47:44] Art Bell:  
 And and what? Wait, at what age did you have the dream?
 
-[03:47:48] Caller 37:  
+[03:47:48] Caller 38:  
 I was about 26, I think, at the time.
 
 [03:47:51] Art Bell:  
 And you are now?
 
-[03:47:52] Caller 37:  
+[03:47:52] Caller 38:  
 I'm almost 40.
 
 [03:47:54] Art Bell:  
 And you're almost 40. So at 20 at 26, you saw yourself.
 
-[03:47:59] Caller 37:  
+[03:47:59] Caller 38:  
 In a dream.
 
 [03:48:00] Art Bell:  
 In a dream, as forty,
 
-[03:48:03] Caller 37:  
+[03:48:03] Caller 38:  
 As forty,
 
 [03:48:04] Art Bell:  
 And then later in the mirror,
 
-[03:48:06] Caller 37:  
+[03:48:06] Caller 38:  
 Right? I saw myself. Well, I looked and I recognized the woman from the dream, and it was me. So the strange thing was, as I reached out to touch the mirror, I was so fascinated by this realization. And when I touched the mirror, I actually saw the younger me.
 
 [03:48:22] Art Bell:  
 That is so freaky.
 
-[03:48:24] Caller 37:  
+[03:48:24] Caller 38:  
 So the vision that I saw, or the reflection in the mirror at the time that I touched it two months ago, was the young me.
 
 [03:48:31] Art Bell:  
 God, well, I've got to ask. I mean, how did you take all this? I mean, just in stride, or did the hairs on the back of your neck?
 
-[03:48:37] Caller 37:  
+[03:48:37] Caller 38:  
 Oh, it was actually very big. I began to cry, and I actually had a memory that I couldn't remember in the dream. The dream was very impactful when I had it, and it had a lot of meaning for me. But there was bits of it I couldn't remember, and there was a piece that came back to me.
 
 [03:48:53] Art Bell:  
 Did you, at the time of the dream, understand, or only when you saw it in the mirror?
 
-[03:48:59] Caller 37:  
+[03:48:59] Caller 38:  
 Only when I saw it in the mirror. I didn't know it was me at the time. I knew I had a strong connection to her. You know, the woman in the dream was, well, that that gets very personal. It's she was very she was very bound, and I do feel kind of bound in my life, stuck in my life right now. And so, I saw myself in the place that I am on an emotional feeling level.
 
 [03:49:23] Art Bell:  
 Boy, I hate to say it, but that's really creepy.
 
-[03:49:25] Caller 37:  
+[03:49:25] Caller 38:  
 Well, well, you know, it might be really creepy, but at the same time, it was very impactful. It was very impactful two months ago. Me coming to this realization that I did see myself as being where I am today, which was very interesting.
 
 [03:49:40] Art Bell:  
 Do you would you want to see another vision of yourself, ah, say an equal distant time from now, or would you be afraid of that?
 
-[03:49:53] Caller 37:  
+[03:49:53] Caller 38:  
 I don't think I would be afraid of that. I mean, I wasn't afraid of it at the time. So, like I said, Art, at that time, I had no idea it was me. I felt connected to me. You also have to understand at the time I was blonde, and when I grew up until the age of about twenty-six, I had long blonde hair, and then I cut off all my hair. And
 
 [03:50:11] Art Bell:  
 Why do women do that?
 
-[03:50:12] Caller 37:  
+[03:50:12] Caller 38:  
 I don't know why we do that, but I did, and it's grown back dark. So the woman in the dream was dark headed, and I didn't have any connection to that. But you know, so not until just a couple of months ago did I go, "Wow, that-that was me."
 
 [03:50:28] Art Bell:  
 So you-you actually went from a a true blonde,
 
-[03:50:32] Caller 37:  
+[03:50:32] Caller 38:  
 True blonde. You know, I was platinum. I was platinum, and then I, yeah, I'm dark. Well, you know, it's not really, really brown, but it's pretty brown now. Yeah. Matter of fact, I still have this relationship to myself that I'm a blonde, but I'm not. I'm not blonde anymore.
 
 [03:50:52] Art Bell:  
 There's still some blondness inside of you. Once a blonde, always a blonde. Somewhere down there.
 
-[03:50:58] Caller 37:  
+[03:50:58] Caller 38:  
 Well, thanks for letting me share, Art.
 
 [03:50:58] Art Bell:  
 Well, listen, thanks for sharing.
 
-[03:51:00] Caller 37:  
+[03:51:00] Caller 38:  
 Bye.
 
 [03:51:00] Art Bell:  
