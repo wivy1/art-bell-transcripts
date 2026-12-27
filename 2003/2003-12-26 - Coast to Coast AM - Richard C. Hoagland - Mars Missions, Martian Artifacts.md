@@ -47,7 +47,13 @@ Yes,
 I can seriously empathize with that conversation because you really feel like you want to die when you have this stuff.
 
 [00:08:29] Art Bell:  
-Well, here's a here's one of the things that I don't understand. They have you know the shot you can the flu shot you can take. Yep. But if you look closely, they say, well, the flu shot does not affect this year's flu.
+Well, here's a here's one of the things that I don't understand. They have you know the shot you can the flu shot you can take.
+
+[00:08:37] Richard C. Hoagland:  
+Yep.
+
+[00:08:37] Art Bell:  
+But if you look closely, they say, well, the flu shot does not affect this year's flu.
 
 [00:08:43] Richard C. Hoagland:  
 Does that make sense?

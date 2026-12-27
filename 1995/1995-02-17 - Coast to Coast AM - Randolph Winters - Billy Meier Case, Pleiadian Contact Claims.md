@@ -1046,7 +1046,19 @@ All right, there was a recent story. It was either Sightings or 20/20, or a fair
 No, it's not. It may have been accidental, or I don't know why they would have done that. But -
 
 [01:25:16] Art Bell:  
-I believe that after the incident, the Russians tore apart all the control panels, all of the launch sequence computers, and found absolutely, of course, nothing. Mm hmm. And that one scared me. That that is not a friendly act. So -
+I believe that after the incident, the Russians tore apart all the control panels,
+
+[01:25:22] Randolph Winters:  
+Mm-hmm.
+
+[01:25:22] Art Bell:  
+All of the launch sequence computers, and found absolutely, of course, nothing.
+
+[01:25:30] Randolph Winters:  
+Mm hmm.
+
+[01:25:31] Art Bell:  
+And that one scared me. That that is not a friendly act. So -
 
 [01:25:35] Randolph Winters:  
 No, it's not.

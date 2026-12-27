@@ -536,7 +536,13 @@ What about the National Press Club ballroom business on the 9th at 9 a.m.? Would
 Well, actually, that may be counterproductive. I do think anyone with connections to specific media figures should contact us through our website so that our media firm can facilitate their participation. However, I would say that many people who are in larger cities that may have stringers in the D.C. press corps that they should contact their local CBS, ABC, NBC, or major newspapers such as the *Los Angeles Times*, the *New York Times*, the other major papers in Chicago and other cities who I know have bureaus here in Washington, then they should encourage them to come to the press conference and to look into this matter. That this is not a joke; it's very serious, and these are people coming forward and are willing to go on the record with their testimony.
 
 [01:32:08] Art Bell:  
-Doctor, as you know, serious investigators in nearby fields of investigation have been ambushed before. Talk show hosts have been ambushed before with regard to disinformation. Yep. And I'm wondering if you're at all concerned about that, or you feel that everybody who's coming forward has been sufficiently vetted so that there's no fear of that, or is there always a little fear?
+Doctor, as you know, serious investigators in nearby fields of investigation have been ambushed before. Talk show hosts have been ambushed before with regard to disinformation.
+
+[01:32:23] Steven M. Greer:  
+Yep.
+
+[01:32:24] Art Bell:  
+And I'm wondering if you're at all concerned about that, or you feel that everybody who's coming forward has been sufficiently vetted so that there's no fear of that, or is there always a little fear?
 
 [01:32:34] Steven M. Greer:  
 Well, there's always some concern of that. And the analogy I use, I mean, we have done this on a very limited budget. We have not been able to spend $50,000 in investigations on each person to be sure.

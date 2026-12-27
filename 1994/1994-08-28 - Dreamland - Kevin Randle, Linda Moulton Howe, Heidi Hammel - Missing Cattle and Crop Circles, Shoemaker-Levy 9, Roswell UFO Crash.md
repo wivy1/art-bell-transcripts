@@ -405,7 +405,13 @@ So nobody knew that that group was at Wright Pat.
 The group was not at Wright Pat. They were at Fort Belvoir, Virginia, in the Washington, D.C., area. They came into Wright-Patterson. He provided them with a Wright-Patterson Air Force airplane. He said they would come in civilian clothes on commercial airliners and then go out investigate the UFOs. So if you had a smart, smart-aleck reporter who tried to trace these guys back, he could trace them back to Wright-Patterson, home of Project Blue Book, and everybody's happy.
 
 [00:33:27] Art Bell:  
-And that's where it would stop. All right, hold on just a moment, Kevin Randle. We'll be right back to you. Yep. All right. Let us do a little of the original stuff and tell everybody because there may be some out there who don't know. Back in 1947, what were the sequence of events roughly? What happened?
+And that's where it would stop. All right, hold on just a moment, Kevin Randle. We'll be right back to you.
+
+[00:33:32] Kevin Randle:  
+Yep.
+
+[00:33:33] Art Bell:  
+All right. Let us do a little of the original stuff and tell everybody because there may be some out there who don't know. Back in 1947, what were the sequence of events roughly? What happened?
 
 [00:33:47] Kevin Randle:  
 What we believe happened, based again on eyewitness testimony, on the evening of July 4th, 1947, between 11:17 and 11:27 p.m., the object crashed just north of Roswell, New Mexico. Next day, the military is out there. They've cordoned the area and are picking up the craft and the bodies. Major Edwin Easley, the provost marshal of the 509th Bomb Group, told me it was an extraterrestrial spacecraft. Steve MacKenzie told me that the object was heel-shaped, that there were five bodies. Louis Rickett told me that the object was heel-shaped and that some of the metal was extremely thin, but he couldn't bend it. That they couldn't do anything to cut it. They recovered the craft. They recovered the bodies. Took them to the Roswell Army Airfield. On the evening of July 5th, I'm sorry, July 5th, morning of July 6th, two airplanes left Roswell carrying the bodies. One went to Andrews Army Airfield, Andrews Air Force Base in Washington D.C., so top-level people in the government could see the bodies. The other one went to Wright-Patterson Wright Field. At the time, they didn't put all the bodies on one airplane in case one of them crashed.
