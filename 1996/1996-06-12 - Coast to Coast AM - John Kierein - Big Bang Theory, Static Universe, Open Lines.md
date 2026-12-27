@@ -357,7 +357,7 @@ All right.
 Yes.
 
 [00:51:00] Caller 1:  
-I was wondering. Actually, I wasn't going to ask John a question. I wanted to ask you a question about a guest that you had had on that you said you were going to have back on, and it was the man, the major who worked for SciTech.
+I was wondering. Actually, I wasn't going to ask John a question. I wanted to ask you a question about a guest that you had had on that you said you were going to have back on, and it was the man, the major who worked for Psi Tech.
 
 [00:51:15] Art Bell:  
 Major Dames will be on Friday night, Saturday morning.

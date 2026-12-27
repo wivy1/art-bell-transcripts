@@ -1181,7 +1181,7 @@ I, as far as this is Lyn, as far as learning to connect, to get a conscious conn
 All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
 
 [02:02:08] Paul H. Smith:  
-Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were sketches that I had made in the course of my sessions.
+Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for PSI TECH, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were sketches that I had made in the course of my sessions.
 
 [02:02:31] Art Bell:  
 Oh, they were. Oh, that was of the the. I think it was a fuel pump assembly or some
@@ -1838,7 +1838,7 @@ Hi, Kate.
 Hi. I'd like to ask Mr. Buchanan if remote viewing has any application to solving problems such as a cure for cancer or an alternative to say fossil fuel, or does it have to always revolve around an event or person?
 
 [02:39:07] Lyn Buchanan:  
-No. Excuse me. In fact, Ed has done quite a bit of work in future technologies, and that is going to a future time, doing a remote viewing session on the solution to some present-day problem, and bringing back some information. I have also done some freelance work for SciTech and years ago, and in fact, we did several of these future technology type sessions and extremely interesting.
+No. Excuse me. In fact, Ed has done quite a bit of work in future technologies, and that is going to a future time, doing a remote viewing session on the solution to some present-day problem, and bringing back some information. I have also done some freelance work for PSI TECH and years ago, and in fact, we did several of these future technology type sessions and extremely interesting.
 
 [02:39:49] Caller 6 (Kate):  
 Yeah, they have to though deal with things that people did though, right? I mean, you can't just like go right into the problem, the mathematical problem, or have you tried that?
