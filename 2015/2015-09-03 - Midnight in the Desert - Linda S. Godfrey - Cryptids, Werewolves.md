@@ -113,12 +113,15 @@ Yes.
 And you saw a file marked "werewolf"?
 
 [00:19:33] Linda S. Godfrey:  
-He pulled it out. Yes, he had it marked werewolf, and inside were the contact information and notes that he'd been taking from people that were calling him and saying, "I saw this thing out on Bray Road, or nearby it. I don't know what it was, but you know, and it was doing various things. One woman saw it kind of squatting, kneeling by the side of the road, holding some kind of maggoty roadkill, like maybe a dead raccoon. She thought, in its upturned palms, which is not the way that you see canines sitting and eating things, and it was huge.
+He pulled it out. Yes, he had it marked werewolf, and inside were the contact information and notes that he'd been taking from people that were calling him and saying, "I saw this thing out on Bray Road, or nearby it. I don't know what it was, but you know, and it was doing various things. One woman saw it kind of squatting, kneeling by the side of the road, holding some kind of maggoty roadkill, like maybe a dead raccoon. She thought, in its upturned palms, which is not the way that you see canines sitting and eating things.
 
 [00:20:06] Art Bell:  
 Right.
 
-[00:20:07] Unknown Speaker 1:  
+[00:20:06] Linda S. Godfrey:  
+And it was huge.
+
+[00:20:07] Art Bell:  
 Right.
 
 [00:20:07] Linda S. Godfrey:  
@@ -869,9 +872,21 @@ That's exactly what it looked like, and it was really terrifying. It was running
 That's something else that I hear. Yep, they for some reason I've got a whole chapter on this in my new book. There are a certain number of them that seem to be very attracted to cars. They'll run straight into them. They'll run alongside them. They'll run right behind them, and it's very unlike normal animals, other than like farm dogs, you know, that chase a car. But it seems like there's some other agenda, and it just terrifies people. And don't worry, you're not the only person. I've never had anybody really say that they just stopped when it was in the-
 
 [01:31:45] Art Bell:  
-All right, hold on, hold on. Both of you, ma'am. Hold it, hold it. Both of you, hold on. Okay.
+All right, listen. I'm gonna-
 
-[01:31:50] Unknown Speaker 2:  
+[01:31:45] Caller 4 (Abby):  
+I knew not to stop.
+
+[01:31:46] Art Bell:  
+Hold on, hold on.
+
+[01:31:47] Caller 4 (Abby):  
+I knew not to stop.
+
+[01:31:47] Art Bell:  
+Both of you, ma'am. Hold it, hold it. Both of you, hold on. Okay?
+
+[01:31:50] Unknown Speaker 1:  
 Okay.
 
 [01:31:51] Art Bell:  
@@ -1229,13 +1244,19 @@ Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, 
 And that's Asia.
 
 [01:58:57] Art Bell:  
-All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls. I'm very
+All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls.
 
-[01:59:12] Unknown Speaker 3:  
-Great.
+[01:59:10] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:59:11] Art Bell:  
+I'm-
+
+[01:59:12] Linda S. Godfrey:  
+Very great. Mm-hmm.
 
 [01:59:12] Art Bell:  
-I'm very impressed with everybody.
+Very impressed with everybody.
 
 [01:59:16] Art Bell:  
 Let's go to Nathan. Nathan, you're on with Linda. Hi.
@@ -1469,34 +1490,67 @@ People talk about why there is no bodies for Bigfoot or the dog men.
 That's right.
 
 [02:11:53] Caller 12 (AR):  
-I've considered the thought that possibly they're intelligent enough that they don't leave bodies behind to be found. They either bury them
+I've considered the thought that possibly they're intelligent enough that they don't leave bodies behind to be found. They either bury them-
 
 [02:12:00] Linda S. Godfrey:  
-Before,
+I've heard that before.
 
-[02:12:01] Unknown Speaker 4:  
-Yeah,
+[02:12:01] Art Bell:  
+Yeah.
 
-[02:12:02] Unknown Speaker 2:  
-Yeah,
+[02:12:01] Linda S. Godfrey:  
+Mm-hmm.
+
+[02:12:02] Art Bell:  
+Yeah.
 
 [02:12:02] Caller 12 (AR):  
-Them, possibly eat them. I just wonder what the guests thought about that possibility or theory.
+Hide them, possibly eat them. I just wonder what the guests thought about that possibility or theory.
 
 [02:12:09] Linda S. Godfrey:  
 Well, I've heard that suggested before, and there's another thing too concerning the dogman. Now, let's say you've got a dead Bigfoot. You find that lying there, this eight nine foot tall like thing, and you know you've got something really weird. You find a giant dogman of the type that's usually called into me, and you would probably just say, "Wow, that's a really weird, kind of weird looking big dead wolf." You know, you wouldn't think as much of it. I do believe that these things are seen and may be seen, and people don't know what they have. With the Bigfoot, people do believe. I've often heard it said that they think they probably take them and bury them, or just you know remove them. My Native American friends say they go to their world before or as they you know if they are going to expire, that's where they go and do it, and that's why we don't find the bodies from the Bigfoot. I don't know how to prove either one, but I think I think you know if you're going along with the partly physical, partly but fully physical, partly but fully otherworldly creature, well then it makes great sense that they would go to some lengths to remove themselves, and then other people also say, pardon.
 
 [02:13:22] Caller 12 (AR):  
-I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the bear
+I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the chair I'm sitting in.
 
-[02:13:30] Unknown Speaker 5:  
-On set. Right, right. They and that. I was to say
+[02:13:30] Linda S. Godfrey:  
+Right.
 
-[02:13:34] Unknown Speaker 5:  
+[02:13:31] Caller 12 (AR):  
+But-
+
+[02:13:31] Linda S. Godfrey:  
+Right. They- and that's-
+
+[02:13:32] Caller 12 (AR):  
+I was gonna say, anyone that goes in-
+
+[02:13:34] Linda S. Godfrey:  
 In it. Right.
 
+[02:13:37] Art Bell:  
+Anyone-
+
 [02:13:37] Caller 12 (AR):  
-Anyone that goes into the woods knows you won't find a complete body. You'll find bones or scraps of fur. Sure. You're not going to find a complete skeleton of anything.
+Anyone that goes into the woods knows you won't find a complete body. You'll find bones or-
+
+[02:13:42] Art Bell:  
+Sure.
+
+[02:13:42] Linda S. Godfrey:  
+Right.
+
+[02:13:42] Caller 12 (AR):  
+Scraps of fur, or-
+
+[02:13:43] Art Bell:  
+Sure.
+
+[02:13:44] Caller 12 (AR):  
+You're not going to find a complete skeleton of anything.
+
+[02:13:44] Linda S. Godfrey:  
+Especially apex predators.
 
 [02:13:46] Art Bell:  
 All right.

@@ -122,16 +122,28 @@ Oh, I think we're talking miles here, and tens of miles. Pierre Tech, who is one
 Okay, now we're getting we're pinning it down here, so we know we're in agreement to what we're talking about.
 
 [00:14:59] Edgar Mitchell:  
-Then you're suggesting that there are the remnants of a structure that is surrounding that area, is that correct? That is, millions of
+Then you're suggesting that there are the remnants of a structure that is surrounding that area, is that correct?
+
+[00:15:07] Richard C. Hoagland:  
+Mm-hmm. Mm-hmm.
+
+[00:15:08] Edgar Mitchell:  
+That is, millions of miles away.
 
 [00:15:12] Richard C. Hoagland:  
-Miles
+And miles away.
 
 [00:15:13] Edgar Mitchell:  
-Away, and miles away, and miles away. And does it at some point touch the lunar surface? Are we still talking about something in the lunar quote atmosphere, the lunar environment that's above the surface?
+And miles away. And does it at some point touch the lunar surface? Are we still talking about something in the lunar quote atmosphere, the lunar environment that's above the surface?
 
 [00:15:27] Richard C. Hoagland:  
-No, it touches the lunar surface. And if you look in the photographs, nine three zero one C or CC, I remember how I coded these.
+No, it touches the lunar surface.
+
+[00:15:28] Edgar Mitchell:  
+Some point.
+
+[00:15:28] Richard C. Hoagland:  
+And if you look in the photographs, nine three zero one C or CC, I remember how I coded these.
 
 [00:15:37] Edgar Mitchell:  
 Yep.
@@ -185,16 +197,22 @@ Yes, it should.
 And if it's a dome of some sort, I mean that's what comes to mind as I hear your description here.
 
 [00:16:57] Richard C. Hoagland:  
-Think Bucky Fuller. Okay,
+Think Bucky Fuller.
 
 [00:16:59] Edgar Mitchell:  
-Think
+Okay.
 
 [00:16:59] Richard C. Hoagland:  
-Shattered Bucky Fuller, nested inside.
+Think shattered Bucky Fuller.
 
 [00:17:01] Edgar Mitchell:  
-All right. Somehow we had to get inside of it.
+All right.
+
+[00:17:02] Richard C. Hoagland:  
+Nested inside.
+
+[00:17:03] Edgar Mitchell:  
+Somehow we had to get inside of it.
 
 [00:17:04] Richard C. Hoagland:  
 That's right.
@@ -305,7 +323,7 @@ Okay, let's paint some a picture. Let me paint a picture here for a couple of mi
 South of the bright-ray crater Copernicus.
 
 [00:32:39] Edgar Mitchell:  
-Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a little bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
+Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a little bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
 
 [00:33:27] Richard C. Hoagland:  
 The area of the physical investigation?
@@ -416,16 +434,34 @@ Well, no way. It is consistent with the moon. It doesn't have to be explained by
 Wait a minute, wait a minute. You're misleading here. Let's keep our data separate. The ringing is consistent with many, many other properties of the moon, also, not just a structure above the surface.
 
 [00:45:22] Richard C. Hoagland:  
-Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Latham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours.
+Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like a cat chasing its tail.
+
+[00:45:30] Edgar Mitchell:  
+Okay, you're- fine, but let's not push our data too far, which is what I accuse you of doing here.
+
+[00:45:35] Richard C. Hoagland:  
+On the Earth, when you have seismic impacts, I had lots of discussions with Latham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours.
 
 [00:46:14] Edgar Mitchell:  
-Okay, and the moon also has no liquid on it to speak of. It has a very tiny core. It's virtually a solid substance.
+Okay, and the moon also has no liquid on it to speak of. It has a very, very tiny core.
+
+[00:46:22] Richard C. Hoagland:  
+That was the model. That was part of the...
+
+[00:46:23] Edgar Mitchell:  
+It's virtually a solid substance.
 
 [00:46:24] Richard C. Hoagland:  
-Yep, and the explanation, the conventional explanation was that you have this regolith, this mass of debris going down hundreds of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
+Yep, and the explanation...
 
-[00:46:49] Unknown Speaker 1:  
-Okay,
+[00:46:26] Edgar Mitchell:  
+And that's consistent.
+
+[00:46:27] Richard C. Hoagland:  
+The conventional explanation was that you have this regolith, this mass of debris going down hundreds of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
+
+[00:46:49] Edgar Mitchell:  
+Okay.
 
 [00:46:50] Richard C. Hoagland:  
 I can show you other geology papers, including one from up here at Columbia, from a colleague of Latham's, who basically said in his paper, and I've got the papers, that one other explanation is a high quality ceramic. Now that's one whisker away from saying glass, and unfortunately he's no longer with us. He he he he
@@ -656,19 +692,43 @@ Let me make another couple of points here from the Act. Further down on this pag
 That may be true, Richard. I don't have any problem with the fact that it's written in a record.
 
 [01:09:49] Richard C. Hoagland:  
-What I'm saying is that the act itself provides, in law, the mechanism for the administrator, for whom you work, for whom you sign documents. All right, to restrict dissemination of this information if it ever came to pass. Now, the problem I'm having is that you know we're all lawful individuals. We all presume we operate under the law. If this, in fact, was a reality, then sitting on the radio this morning, you could not, in conscience with what you had signed, admit to the presence of remarkable anomalies there, in consonance with the administrator's classification. Well, he is
+What I'm saying is that the act itself provides, in law, the mechanism for the administrator, for whom you work, for whom you sign documents. All right, to restrict dissemination of this information if it ever came to pass. Now, the problem I'm having is that you know we're all lawful individuals. We all presume we operate under the law. If this, in fact, was a reality, then sitting on the radio this morning, you could not, in conscience with what you had signed, admit to the presence of remarkable anomalies there, in consonance with the administrator's classification, if that ever came to pass.
 
 [01:10:33] Edgar Mitchell:  
-Putting it way out of context. Let's say that at the time that was done, it was undoubtedly considered a prudent policy to write such a thing into effect. In practice, what has happened, however, is that I know of no administrators since that time who have really considered, as far as operating as crews and people on the job doing it, had utterly no effect on us whatso ever. All
+No, you're stretching it way out of context. Let's say that at the time that was done, it was undoubtedly considered a prudent policy to write such a thing into effect.
+
+[01:10:46] Richard C. Hoagland:  
+Uh-huh.
+
+[01:10:47] Edgar Mitchell:  
+In practice, what has happened, however, is that I know of no administrators since that time who have really considered, as far as operating as crews and people on the job doing it, had utterly no effect on us whatso ever.
 
 [01:11:05] Richard C. Hoagland:  
-Right, there's one
+All right, there's one final answer.
 
 [01:11:06] Edgar Mitchell:  
-Final answer. And I have signed nothing that suggests that I am aware of that or that I am required to be circumspect in what I say. It simply doesn't exist. Okay, that is a bit of theoretical structure in 40 years that has virtually no practical bearing on what we're talking about.
+And I have signed nothing that suggests that I am aware of that or that I am required to be circumspect in what I say. It simply doesn't exist.
+
+[01:11:20] Richard C. Hoagland:  
+Okay, I am quoting...
+
+[01:11:20] Edgar Mitchell:  
+That is a bit of theoretical structure...
+
+[01:11:23] Richard C. Hoagland:  
+Ed, I am quoting...
+
+[01:11:23] Edgar Mitchell:  
+In 40 years that has virtually no practical bearing on what we're talking about.
 
 [01:11:29] Richard C. Hoagland:  
-I am quoting from the law, the enabling legislation. That's enabling on page on page 11 in section I. It says the administration, meaning NASA, shall be considered a defense agency of the United States. Now we always operated on the assumption. When I was with CBS, I absolutely would have sworn on a stack of Bibles and Korans that NASA was the civilian agency for space exploration in the government of the United States. Literally a few days ago, when I read this carefully, I was stunned to see in the language, the actual act says that NASA shall be considered a defense agency of the United States.
+I am quoting from the law, the enabling legislation.
+
+[01:11:33] Edgar Mitchell:  
+That's enabling.
+
+[01:11:34] Richard C. Hoagland:  
+On page on page 11 in section I. It says the administration, meaning NASA, shall be considered a defense agency of the United States. Now we always operated on the assumption. When I was with CBS, I absolutely would have sworn on a stack of Bibles and Korans that NASA was the civilian agency for space exploration in the government of the United States. Literally a few days ago, when I read this carefully, I was stunned to see in the language, the actual act says that NASA shall be considered a defense agency of the United States.
 
 [01:12:14] Richard C. Hoagland:  
 Now, what that implies-

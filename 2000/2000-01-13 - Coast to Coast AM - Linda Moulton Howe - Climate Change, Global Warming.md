@@ -721,13 +721,10 @@ Well, I think the United States right now is the driving technological force.
 [01:25:24] Art Bell:  
 Right. So if we achieved climate control, and the climate continued to get out of hand, as it appears to be.
 
-I think it's reasonable to ask: if rain was needed, do you think Bangladesh would get it, or we would get
-
-[01:25:43] Art Bell:  
-It? If if drier weather was needed, do you think Bangladesh would get it, or we would get
+I think it's reasonable to ask: if rain was needed, do you think Bangladesh would get it, or we would get it? If drier weather was needed, do you think Bangladesh would get it, or we would get it?
 
 [01:25:48] Linda Moulton Howe:  
-It? That is another part of the interview with Dr. Wigley. We actually talked about those very questions: how difficult it is when you're dealing with an entire global problem, and that you have all of the various nations that would have some need. If Europe becomes colder, and the United States becomes warmer, you've got two basic competing kinds of weather, you might say, weather patterns.
+That is another part of the interview with Dr. Wigley. We actually talked about those very questions: how difficult it is when you're dealing with an entire global problem, and that you have all of the various nations that would have some need. If Europe becomes colder, and the United States becomes warmer, you've got two basic competing kinds of weather, you might say, weather patterns.
 
 [01:26:19] Art Bell:  
 There are nations, Linda, that would consider taking their valuable weather, dependent agricultural dependent weather, away as an act of war.
@@ -763,10 +760,16 @@ Probably not. Interestingly enough, though, some a company is actually beginning
 But it's gone the opposite way. I mean, we had the big gas crisis; everybody freaked out. Japan made small cars; a lot of people bought them. Then somehow, it got okay again, and we began building big cars again.
 
 [01:32:19] Linda Moulton Howe:  
-Which is why it would be so. It seems to me it would make so much sense if somebody like Al Gore, who has written about global warming long before anybody running for president, used this as a time to make all of these issues clear, and he might actually make some headway. But he, like all the others, have remained silent
+Which is why it would be so. It seems to me it would make so much sense if somebody like Al Gore, who has written about global warming long before anybody running for president, used this as a time to make all of these issues clear, and he might actually make some headway. But he, like all the others, have remained silent on this.
 
 [01:32:40] Art Bell:  
-On. Well, but in his case, he at one time was not silent, so his silence now is very telling. And what it's telling me is that to discuss this or to or to it's a political death sentence.
+Well, but in his case, he at one time was not silent, so his silence now is very telling. And what it's telling me is that to discuss this-
+
+[01:32:50] Linda Moulton Howe:  
+Is not politically acceptable.
+
+[01:32:50] Art Bell:  
+Or to- or to- it's a political death sentence.
 
 [01:32:55] Linda Moulton Howe:  
 Yes, but as Doctor Wigley said, it matters because the Earth is its own large machine, and forces are at work. Climate change is upon us. It's going to continue to evolve, regardless of what we do. As you heard Dr. Baker say, it takes you're talking about a 300-year arc on carbon dioxide to go into the atmosphere and come out. 300-year arc.

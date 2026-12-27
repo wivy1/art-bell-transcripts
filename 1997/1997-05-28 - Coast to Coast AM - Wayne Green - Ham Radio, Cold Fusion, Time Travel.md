@@ -1156,13 +1156,25 @@ Yes.
 I'd try the bioelectrifier immediately. The Ebola. Let's put the bioelectrifier on it. Well, so I have a booklet that explains all this history and gives circuit diagrams for building it.
 
 [01:13:24] Art Bell:  
-Right. I want a little information now. At least when was the first time you and I did a program? It's got to have been a year and a half or so.
+Right. I want a little information now.
+
+[01:13:27] Wayne Green:  
+Right.
+
+[01:13:27] Art Bell:  
+At least when was the first time you and I did a program? It's got to have been a year and a half or so.
 
 [01:13:32] Wayne Green:  
-How about that? Yeah.
+Oh, about that, yeah.
 
 [01:13:34] Art Bell:  
-We talked then about the bioelectrifier, and I should imagine that because of this program, what you've done in 73 and so forth and so on, then an awful lot of people with AIDS and other maladies have tried the bioelectrifier. What are the results?
+We talked then about the bioelectrifier.
+
+[01:13:37] Wayne Green:  
+Mm-hmm.
+
+[01:13:37] Art Bell:  
+And I should imagine that because of this program, what you've done in 73 and so forth and so on, then an awful lot of people with AIDS and other maladies have tried the bioelectrifier. What are the results?
 
 [01:13:55] Wayne Green:  
 The results that I've heard and that I've seen have been absolutely. I haven't not heard of any failure yet. Let's put it that way. I've heard of a lot of successes, and I've heard of no failures.

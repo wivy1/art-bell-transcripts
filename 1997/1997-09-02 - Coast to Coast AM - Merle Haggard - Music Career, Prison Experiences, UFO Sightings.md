@@ -236,7 +236,7 @@ Yeah, I know right where you're at.
 It doesn't rain a lot out here.
 
 [00:24:17] Merle Haggard:  
-I live in Palo Cedro just like due west, but straight over the mountain, over Area 51, and come right at 270 270 degrees from where you're at, you'll land on top of a house as you get over the mountains going west towards the ocean.
+I live in Palo Cedro just like due west, but straight over the mountain, over Area 51, and come right at 270, 270 degrees from where you're at, you'll land on top of our house soon as you get over the mountains going west towards the ocean there.
 
 [00:24:34] Art Bell:  
 You're not far then. Well, there's something going on with our weather, Merle.
@@ -284,22 +284,46 @@ I think that happened. I really believe it happened.
 And I think it's foolish to imagine that we've just been around once. I think that civilizations probably have come and gone, and that the Earth has been here a long time. But you know, somehow, and I'm you know, I'm really not a an all-fired environmentalist, but I'm also not blind to what's going on. And it's easy to see that we're undergoing. I mean, fish dying by the millions off the coast with this new hard. They're closing waters in Maryland. We can't go swimming because of this new Pfiesteria thing. And the Antarctic has cellular changes, not just cellular, but DNA changes in small animals. And our weather is changing. It's all headed toward an event, and I'm really curious. I wonder what it's going to be.
 
 [00:28:07] Merle Haggard:  
-I think the most valuable thing on Earth very soon is going to be water. I mean, something. You know, like you're talking about that that deal you sell there, the storage, the put away for the rainy day thing.
+I think the most valuable thing on Earth very soon is going to be water. I mean, something. You know, like you're talking about that that deal you sell there, the storage, the put away for the-
+
+[00:28:24] Art Bell:  
+Yep.
+
+[00:28:24] Merle Haggard:  
+Rainy day thing.
 
 [00:28:25] Art Bell:  
 That's right.
 
 [00:28:26] Merle Haggard:  
-The biggest problem is going to be getting water. You know, good water. I agree with you. It's amazing what's happened to water. They're selling water It's becoming very, very valuable.
+The biggest problem is going to be getting water. You know, good water.
 
-[00:28:51] Art Bell:  
-Yes, we have even though we're in the desert, we have one of the largest underground aquifers in the country. It's good water below the desert here.
+[00:28:31] Art Bell:  
+I agree with you.
+
+[00:28:32] Merle Haggard:  
+You know, it's amazing what's happened to water. They're selling water in Oregon to people in Los Angeles. They're shipping it down to California in several different ways. It's possible for me, I have creek frontage up there in Northern California, to actually sell my water rights to somebody in Los Angeles.
+
+[00:28:55] Art Bell:  
+Is that right?
+
+[00:28:58] Merle Haggard:  
+It's becoming very, very valuable.
+
+[00:29:00] Art Bell:  
+Yes, we have, even though we're in the desert, we have one of the largest underground aquifers in the country. It's good water below the desert here. Not-
 
 [00:29:10] Merle Haggard:  
 People don't realize that.
 
 [00:29:12] Art Bell:  
-Well, yes, they do. Las Vegas realizes it, and they're trying to get our water.
+Well, yes, they do. Las Vegas realizes it.
+
+[00:29:15] Merle Haggard:  
+Yeah.
+
+[00:29:15] Art Bell:  
+And they're trying to get our water.
 
 [00:29:18] Merle Haggard:  
 Yeah.
@@ -710,10 +734,16 @@ Yeah, that's great. The what I was the point I was driving to a while ago, or to
 And if you want to hear something even more chilling, you probably heard it if you listen to the program. I've done shows with a whole number of remote viewers, and the majority of them say there is a point just about where you're talking about there, past which they cannot see, and they say there is some sort of event that's going to occur, and they can't see past it, and that bothers me a bit.
 
 [01:15:32] Merle Haggard:  
-Yeah, that's and all of these people with these strange powers are all agreeing upon the same sort of a wall or time blockage. Is kind of disturbing, and it
+Yeah, that's and all of these people with these strange powers are all agreeing upon the same sort of a wall or time blockage there is kind of disturbing, and-
 
 [01:15:50] Art Bell:  
-Is. And maybe that's when the button gets mashed. Yeah, I have no idea. I just know that the next few years are really going to be interesting years. Listen, we'll come right back to this after the top of the hour. I've got one question for you from a listener here, which I thought was kind of intriguing. He's asking, "Why did you like to drive your '56 Ford on the railroad tracks?" Did you do that?
+It is. And maybe that's when the button gets mashed.
+
+[01:15:53] Merle Haggard:  
+Yeah.
+
+[01:15:54] Art Bell:  
+I have no idea. I just know that the next few years are really going to be interesting years. Listen, we'll come right back to this after the top of the hour. I've got one question for you from a listener here, which I thought was kind of intriguing. He's asking, "Why did you like to drive your '56 Ford on the railroad tracks?" Did you do that?
 
 [01:16:24] Merle Haggard:  
 Yeah, out of all you know the notoriety that I've acclaimed through music and all that, I built a model railroad and built a railroad car with that had railroad wheels that came down to the track like a like the officials use on the railroad track.
@@ -1931,10 +1961,16 @@ If he's predicting it to be. It's that, but it's much more than that. It's it ha
 Yeah, you know, so that's certainly true.
 
 [02:46:45] Art Bell:  
-So that's just part of it. I mean, that's you know, that's part of what went into the book-a very small part, but it's all mixed together to try to show that we are headed toward some sort of event at a rather climactic event.
+So that's just part of it. I mean, that's you know, that's part of what went into the book-a very small part, but it's all mixed together to try to show that we are headed toward some sort of event at a rather-
+
+[02:46:56] Merle Haggard:  
+Climactic event.
+
+[02:46:57] Art Bell:  
+Climactic event, yes, sir.
 
 [02:46:59] Merle Haggard:  
-Climactic event, yes, sir. It's a there's almost every religion and all of the things that the Vatican claims to know. Of wormwood. Are you aware of the?
+It's a- there's almost every religion and all of the things that the Vatican claims to know, there's a supposed- the knowledge of Wormwood. Are you aware of the-
 
 [02:47:22] Art Bell:  
 Oh, I am, Merle.
@@ -1949,13 +1985,13 @@ You know the Vatican. The Vatican muscled their way onto Mount Graham in Arizona
 Hell, I think they're watching for a big star.
 
 [02:47:56] Art Bell:  
-Yeah. Well, you know, there's.
+Yeah. Well, you know, there's-
 
 [02:47:58] Merle Haggard:  
-You're right. They call them?
+A meteorite, or- what do they call them? One of those big rocks.
 
 [02:48:03] Art Bell:  
-One of those big rocks. One of those big rocks. Yeah, I agree with you. Maybe a big rock that could even potentially poison the waters. One never knows.
+One of those big rocks. Yeah, I agree with you. Maybe a big rock that could even potentially poison the waters. One never knows.
 
 [02:48:12] Merle Haggard:  
 Well, they're training. They're in the process, but for some reason the government has taken on the task of training several hundred cities in America over the next four years for the in the event of germ warfare or chemical warfare as to what to do. I guess you know the thing would be to invest in masks. You know.
