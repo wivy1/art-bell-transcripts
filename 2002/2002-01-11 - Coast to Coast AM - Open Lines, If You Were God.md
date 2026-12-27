@@ -489,7 +489,7 @@ Exactly.
 That's interesting. In other words, every all technological things would just suddenly vanish.
 
 [00:34:26] Caller 9:  
-Well, if you've noticed over the you know over the last 60 years of heavy industry, we've more or less destroyed this planet.
+Well, if you've noticed, you know, over the last 60 years of heavy industry, we've more or less destroyed this planet.
 
 [00:34:35] Art Bell:  
 Well, you know there would be mass suicides. People would be jumping off of cliffs because there wouldn't be any skyscrapers. But they find cliffs, they jump off those, and people wouldn't be able to take it without technology.

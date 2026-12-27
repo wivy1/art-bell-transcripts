@@ -35,7 +35,7 @@ But the whole joy of just listening to Zecharia-the analogy-the analogy that you
 The box. Well, we'll get to the boxes of knowledge. That's kind of rushing the story a little, but yeah, you're right. Of course. Where are you now? Are you at home?
 
 [00:07:13] Dannion Brinkley:  
-I'm sitting in Aiken, South Carolina, at the you know at the desk in my rocket ship, the chair that I always sit in when I think through and when we're interviewing.
+I'm sitting in Aiken, South Carolina, you know, at the desk in my rocket ship, the chair that I always sit in when I think through and when we're interviewing.
 
 [00:07:23] Art Bell:  
 Yeah, all right.

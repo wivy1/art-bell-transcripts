@@ -892,7 +892,7 @@ Yeah, it just doesn't.
 But you do believe that there are people with specific gifts for this?
 
 [01:49:59] Paul F. Eno:  
-Well, sure. I mean, maybe you play the piano better than I do. If it were not a human trait, I mean, we would never have known. Our ancestors would never have known that the you know that the mastodon was about to charge from somewhere behind them, and our race never would have survived. You understand what I'm saying? The feeling of being watched. The feeling that something's not right about this situation or about this person. It's something we all have, and it's psychic. If you whatever word you want to call it, instinct. It's something we all have, and we kind of have to have. And we were talking about instinct before. I think we have to pay attention to it, or we're in trouble.
+Well, sure. I mean, maybe you play the piano better than I do. If it were not a human trait, I mean, we would never have known. Our ancestors would never have known, you know, that the mastodon was about to charge from somewhere behind them, and our race never would have survived. You understand what I'm saying? The feeling of being watched. The feeling that something's not right about this situation or about this person. It's something we all have, and it's psychic. If you whatever word you want to call it, instinct. It's something we all have, and we kind of have to have. And we were talking about instinct before. I think we have to pay attention to it, or we're in trouble.
 
 [01:50:33] Art Bell:  
 Oh, that's right.

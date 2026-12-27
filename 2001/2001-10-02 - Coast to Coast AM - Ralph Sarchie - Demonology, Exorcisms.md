@@ -503,7 +503,7 @@ Yeah. What's New York like now? Have things begun to resemble anything approachi
 Well, the work crews down there are doing a fantastic job. They're really, really working around the clock, seven days a week, we have firemen and police officers coming from all over the country. It's pretty amazing to see the Los Angeles County Police Department walk by with their rescue efforts. And the one thing that I noticed the most is the outpouring of support and love from the people in New York City. They're actually feeding us, clothing us, giving us places to sleep. It's the support is something that I've never seen.
 
 [00:38:48] Art Bell:  
-I guess in a way that is kind of what I was asking about. In other words, you're out on the street on a you know on a daily basis when you're working when you don't have the night off. What are people like? Do you notice a difference in people since September 11th?
+I guess in a way that is kind of what I was asking about. In other words, you're out on the street, you know, on a daily basis when you're working when you don't have the night off. What are people like? Do you notice a difference in people since September 11th?
 
 [00:39:02] Ralph Sarchie:  
 Definitely. It's hard to describe. Basically, when we would drive by an RMPs, let's face it, we're not the most well liked people out there most of the time. But when we drive through the streets, we actually have people waving, telling us that they really appreciate it. You know, that God bless you, the whole nine yards. It's really something. It's such a change in the climate of the city. Very very provocative.

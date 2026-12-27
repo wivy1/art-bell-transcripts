@@ -378,7 +378,7 @@ Yes. I had. I mean, I was in high school. I had a long hair like up to my hips. 
 And you believe that was the touch of aswang?
 
 [00:34:21] Caller 6 (Naina):  
-It's not. It's like witchcraft. Like somebody wants to inflict pain on you. Like they're jealous of your you know of your hair or anything.
+It's not. It's like witchcraft. Like somebody wants to inflict pain on you. Like they're jealous, you know, of your hair or anything.
 
 [00:34:31] Art Bell:  
 Yes.

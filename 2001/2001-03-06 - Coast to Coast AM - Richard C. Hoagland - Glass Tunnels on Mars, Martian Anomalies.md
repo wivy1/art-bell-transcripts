@@ -292,7 +292,7 @@ I know, but they always lie. I mean, that's what government politicians do. They
 But shouldn't we try to correct that? Sure, letting them get away with it.
 
 [00:21:25] Art Bell:  
-Sure, but short of you know, short of an earthquake, it's like trying to get the Mississippi going the other way. But sure, yeah, we should try.
+Sure, but, you know, short of an earthquake, it's like trying to get the Mississippi going the other way. But sure, yeah, we should try.
 
 [00:21:31] Richard C. Hoagland:  
 The first step is to have an accounting for honesty, and I think this little ploy, having people like Arthur and now John Glenn come out and say these things, I mean, Glenn's is frankly much more damning than Arthur because he basically said the bosses told us to shut up.

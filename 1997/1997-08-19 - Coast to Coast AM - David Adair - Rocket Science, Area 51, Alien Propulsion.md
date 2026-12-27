@@ -1550,7 +1550,7 @@ Right.
 How is your life?
 
 [02:08:40] David Adair:  
-Actually, it's pretty successful in the three D world. I work as a technology transfer consultant. I have for the last 20 years, and on a couple homes, I've done well. And I've never ever had a incident with the you know with the military or the government or anything. After that, it's like sometimes, like a dream, you just store it away and forget about it. One thing that is parallel with you and I, the Air Force in 1971 gave me the most outstanding field of engineering sciences from the Air Force, and I won that in 1971. And you can check that out. That's interesting. You and I kind of run the same parallel in those areas in the science fairs. And I went to the national and international arena with that rocket.
+Actually, it's pretty successful in the three D world. I work as a technology transfer consultant. I have for the last 20 years, and on a couple homes, I've done well. And I've never ever had a incident, you know, with the military or the government or anything. After that, it's like sometimes, like a dream, you just store it away and forget about it. One thing that is parallel with you and I, the Air Force in 1971 gave me the most outstanding field of engineering sciences from the Air Force, and I won that in 1971. And you can check that out. That's interesting. You and I kind of run the same parallel in those areas in the science fairs. And I went to the national and international arena with that rocket.
 
 [02:09:27] Art Bell:  
 Well, you're blowing a lot of people away this morning. I'll tell you that. Wildcard line, you're on the air with David Adair. Good morning.

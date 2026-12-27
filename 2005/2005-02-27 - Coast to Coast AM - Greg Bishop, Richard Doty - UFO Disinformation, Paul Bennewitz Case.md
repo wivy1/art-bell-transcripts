@@ -989,7 +989,7 @@ In fact, when you land at the Albuquerque airport, you fly right over it.
 Okay. So the Air Force did what?
 
 [00:54:36] Greg Bishop:  
-The Air Force called him in. They called him into a meeting. Eventually, actually, first they had a this person we're going to talk to go out to his house, and try and figure out what it was he was seeing, what possibly he had seen, and what he might be doing with it. And based on that information, they called him in for a meeting at the Air Force base with a few of the you know of the brass and the intelligence people and other people who are doing work on the base.
+The Air Force called him in. They called him into a meeting. Eventually, actually, first they had a this person we're going to talk to go out to his house, and try and figure out what it was he was seeing, what possibly he had seen, and what he might be doing with it. And based on that information, they called him in for a meeting at the Air Force base with a few, you know, of the brass and the intelligence people and other people who are doing work on the base.
 
 [00:55:05] Art Bell:  
 Oh, you see, now normally this would seem like a pretty far out story.

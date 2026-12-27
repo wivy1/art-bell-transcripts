@@ -59,7 +59,7 @@ Okay, so the bulk of the hurricane is pretty far to your east yet, but you're pr
 Yes, we are.
 
 [00:06:58] Art Bell:  
-All right, Joe. The reason I had you on is perhaps a little early in view of what's ongoing in Florida at the moment because it's all unfolding and it looks like it's going to head right up the state if the you know if the path holds. But with the other hurricanes plus what's going on right now, Joe, what's happening economically in Florida?
+All right, Joe. The reason I had you on is perhaps a little early in view of what's ongoing in Florida at the moment because it's all unfolding and it looks like it's going to head right up the state, you know, if the path holds. But with the other hurricanes plus what's going on right now, Joe, what's happening economically in Florida?
 
 [00:07:18] Joseph Meyer:  
 Art, we've been devastated economically. The tourist industry in Florida is a $50 billion a year industry, and this is the first time since 1886 that we've had four hurricanes back to back.

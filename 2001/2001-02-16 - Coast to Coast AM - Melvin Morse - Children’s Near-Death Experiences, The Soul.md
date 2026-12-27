@@ -2453,7 +2453,7 @@ Yeah, and what did he say?
 Timothy Leary too.
 
 [02:46:56] Melvin Morse:  
-Yeah. Well, Timothy Leary, of course, would think of this as a you know as a transforming experience. So, you know, I don't really know whether it's the same experience because, like I said, nobody has systematically studied it.
+Yeah. Well, Timothy Leary, of course, would think of this, you know, as a transforming experience. So, you know, I don't really know whether it's the same experience because, like I said, nobody has systematically studied it.
 
 [02:47:11] Art Bell:  
 Well, they don't talk about it because that one's against the law. So, anyway, east of the Rockies, you're on the air with Dr. Morse. Hi.

@@ -1289,7 +1289,7 @@ They built this huge barrier between Germany and France, thinking that would pro
 So we're destabilizing our own future.
 
 [02:16:02] Michio Kaku:  
-Well, that's right. I think we've spent enough on nuclear weapons. I think now is the time to enrich our schools to create this age of Aquarius that we could have if we you know if we rise to become a Type 1 civilization rather than reaching for Cold War weaponry, thinking that we're going to fight a nuclear war against North Korea, which I think is silly. The North Koreans can barely feed themselves. Why do we have to you know fight this war with North Korea?
+Well, that's right. I think we've spent enough on nuclear weapons. I think now is the time to enrich our schools to create this age of Aquarius that we could have, you know, if we rise to become a Type 1 civilization rather than reaching for Cold War weaponry, thinking that we're going to fight a nuclear war against North Korea, which I think is silly. The North Koreans can barely feed themselves. Why do we have to you know fight this war with North Korea?
 
 [02:16:30] Art Bell:  
 Oh, I'm not so worried about the North Koreans. The South Koreans should be worried about the North Koreans, but I am a little concerned about the old Soviet Union and China, and we should be concerned, but not to the degree you say that we should build something that would provide what you consider to be a false protection.

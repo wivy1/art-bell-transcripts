@@ -341,7 +341,7 @@ Yeah, I used to do all kinds of stuff. Jefferson Starship, Emmylou Harris.
 Everybody understands the word vibes. I mean, you meet somebody and you get sort of an immediate
 
 [00:30:07] Mark Smith:  
-Absolutely, absolutely. I mean, you're aware of the aura all the time. The only thing that we've done, I guess, you know, as we have become adults, is that we've kind of put aside this natural ability to see auras in a you know in a normal setting. I think children, you know, they talk about children and animals being instantly attracted or repelled by certain individuals.
+Absolutely, absolutely. I mean, you're aware of the aura all the time. The only thing that we've done, I guess, you know, as we have become adults, is that we've kind of put aside this natural ability to see auras, you know, in a normal setting. I think children, you know, they talk about children and animals being instantly attracted or repelled by certain individuals.
 
 [00:30:37] Art Bell:  
 Absolutely,

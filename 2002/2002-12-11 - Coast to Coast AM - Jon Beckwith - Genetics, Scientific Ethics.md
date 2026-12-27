@@ -272,7 +272,7 @@ It wouldn't bother me at all. I mean, you know, the United States of North Ameri
 Yeah, I would find it a little strange to look down the corner and see a Canadian, you know, maple leaf guy there, but whatever would have to be so that we might survive, so be it.
 
 [00:37:35] Caller 5 (Steve):  
-Yeah, but Maple Leaf, it's a you know it's a symbol of a friendly, friendly nation.
+Yeah, but Maple Leaf, you know, it's a symbol of a friendly, friendly nation.
 
 [00:37:41] Art Bell:  
 I understand.
