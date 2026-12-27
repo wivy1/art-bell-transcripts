@@ -1471,7 +1471,13 @@ There's nothing to be scared of.
 Oh.
 
 [01:43:41] Joseph A. Resnick:  
-No, absolutely not. No, theoretically, it's all theoretical.
+No, absolutely not.
+
+[01:43:42] Art Bell:  
+No.
+
+[01:43:43] Joseph A. Resnick:  
+It's all theoretical. It's all theoretical at this point.
 
 [01:43:44] Art Bell:  
 Learn to love the bomb, right? You know, Mark in Juneau, Alaska, I get questions on my computer as we go. You know, these are very curious people. He says, "Hey, Art, if HAARP can fry an ICBM, what would it do to a reentering space shuttle?"
@@ -1483,7 +1489,16 @@ Probably do the same thing if they had it set up to do such a thing. But why wou
 Yeah.
 
 [01:44:09] Art Bell:  
-Right. Why would they? Indeed. So theorize that the third HAARP, the third finger of HAARP, is in fact existing, but you can't see it. You believe that? In other words, you need three. You're telling me for the steerage we've been talking about. So, so you pretty well believe this third one does exist.
+Right. Why would they? Indeed. So you guys theorize that the third HAARP, the third finger of HAARP, is in fact existing, but you can't see it. You believe that? In other words, you need three. You're telling me for the steerage we've been talking about. So-
+
+[01:44:31] Guy Cramer:  
+Yes.
+
+[01:44:31] Joseph A. Resnick:  
+Yeah.
+
+[01:44:31] Art Bell:  
+So you pretty well believe this third one does exist.
 
 [01:44:34] Joseph A. Resnick:  
 I defer that question to Guy.

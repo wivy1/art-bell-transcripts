@@ -595,13 +595,16 @@ In a malaise, yes, indeed, a malaise. And we're not fixing things. We're not bui
 No. But then I would, you know, as an educator, I'd rather educate people and occasionally enlighten them, so that what the country does is what the electorate wants to do. I don't want to drag people. I don't want to. You'll not see me hitting politicians over the head, no matter what they say, because they're representing an electorate, so if they say something, and even if it's like scientifically illiterate, and they're gaining votes, that means they're being supported by people who resonate with that science illiteracy. And so, as an educator, it's my duty, I think, to alert people of things they might not have known that they should know before they make judgments, before they formulate opinions, before they vote. And then, if after I tell them what I think they need to know, and they still want to vote for the person, fine. It's a free democracy. That's how it's supposed to work. But I fear that many people are simply unaware of what perhaps they need to know to make informed decisions about this, the 21st century.
 
 [01:08:15] Art Bell:  
-I wouldn't even if somebody said, "Well, okay, who do I vote for?" So I get exploration. I get money to NASA. You know, we begin moving ahead. There ain't no such candidate. So
+I wouldn't even if somebody said, "Well, okay, who do I vote for?" So I get exploration. I get money to NASA. You know, we begin moving ahead. There ain't no such candidate. See, that's the-
 
 [01:08:29] Neil deGrasse Tyson:  
-That's the people came closest to that candidate was Newt Gingrich back in was it '08?
+You know who came closest to that candidate was Newt Gingrich back in was it '08?
 
 [01:08:37] Art Bell:  
 Oh, the moon stuff.
+
+[01:08:38] Neil deGrasse Tyson:  
+He was talking moon-
 
 [01:08:39] Neil deGrasse Tyson:  
 Yeah, he was talking, and people made fun of him. And I'm thinking, and I'm not. You know, I know him. We've met a few times, but I wouldn't count myself among his great supporters or anything. So, nonetheless, he says, "Let's have moon bases." People mock him for that, and I can tell you that, given the state of technology, for him to suggest moon bases is not as crazy as President Kennedy saying, "Let's walk on the moon," at a time when we had no spaceship at all. Think about so. Think about what, how big a step that was for Kennedy to say, "Let's put a man on the moon before the decade is out." Not as big a step as saying, "Let's put moon bases on the moon." Now that we already have a space program.
@@ -610,7 +613,13 @@ Yeah, he was talking, and people made fun of him. And I'm thinking, and I'm not.
 All right, question for you: Are moon bases actually sustainable? Could we do it? Is it just a matter of money?
 
 [01:09:31] Neil deGrasse Tyson:  
-No. So moon bases-you'd have to-it's an outpost, so you'd have to. Yes. You need a supply chain. You're not going to grow anything on the moon.
+No. So moon bases-you'd have to-it's an outpost, so you'd have to-
+
+[01:09:34] Art Bell:  
+Yes.
+
+[01:09:35] Neil deGrasse Tyson:  
+You need a supply chain. You're not going to grow anything on the moon.
 
 [01:09:37] Art Bell:  
 That's what I meant.

@@ -614,10 +614,22 @@ And quantum physics says that upon the happening of the quantum event.
 Yes.
 
 [01:06:44] M. R. Franks:  
-In other words, the random number generator, if you would. Yep. The cat splits into two. There are two cats and two boxes. One is alive. One is dead.
+In other words, the random number generator, if you would.
+
+[01:06:47] Art Bell:  
+Yep.
+
+[01:06:47] M. R. Franks:  
+The cat splits into two.
+
+[01:06:51] Art Bell:  
+And it could either-
+
+[01:06:51] M. R. Franks:  
+There are two cats and two boxes. One is alive. One is dead.
 
 [01:06:55] Art Bell:  
-Got you. Yes.
+One's dead. Got you. Yes.
 
 [01:06:56] M. R. Franks:  
 And only when the experimenter looks into the box does reality collapse in, or reality frees itself, and then at that time we know what the reality is. That's classic quantum physics.
