@@ -1823,7 +1823,7 @@ All right. Well, I have a prediction for the year 2001.
 Yes.
 
 [03:12:44] Caller 7:  
-Okay. It's Hewlett Packard's Internet glasses will replace the cellular phone as the largest cause of traffic accidents.
+Okay. It's Hewlett-Packard's Internet glasses will replace the cellular phone as the largest cause of traffic accidents.
 
 [03:12:52] Art Bell:  
 You don't honestly believe that HP's glasses or anybody else's glasses of that sort are going to be allowed to be worn while driving, do you?
@@ -1838,7 +1838,7 @@ What have you heard about these, by the way? I mean, how cool is it going to be?
 Well, actually, I don't know if they're on the market right now, but I think they're. I think they're. I have no idea. I haven't really heard that much about them. I just heard about them. You know.
 
 [03:13:25] Art Bell:  
-All right. I appreciate your call, Hewlett Packard. There are a number of companies that are coming out. I hadn't heard about HP, but with glasses that allow virtual reality viewing, some of the technology that's on the way is just absolutely astounding. Now, cell phones are bad enough, but try and imagine people immersed in a virtual reality situation while they're driving down the highway. Ridiculous, you say? Perhaps, but so is a lot of what goes on. East of the Rockies, you're on the air. Hi.
+All right. I appreciate your call, Hewlett-Packard. There are a number of companies that are coming out. I hadn't heard about HP, but with glasses that allow virtual reality viewing, some of the technology that's on the way is just absolutely astounding. Now, cell phones are bad enough, but try and imagine people immersed in a virtual reality situation while they're driving down the highway. Ridiculous, you say? Perhaps, but so is a lot of what goes on. East of the Rockies, you're on the air. Hi.
 
 [03:13:57] Caller 8 (Bruce):  
 Hi. Yeah. My prediction for 2001. I'm Bruce from Columbia, Missouri.
