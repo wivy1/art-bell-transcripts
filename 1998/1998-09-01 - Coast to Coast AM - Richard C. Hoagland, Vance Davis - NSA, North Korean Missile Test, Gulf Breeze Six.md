@@ -902,13 +902,31 @@ Dames said somebody would be in jail. Let me tell you why that's not happening.
 Okay.
 
 [00:51:41] Richard C. Hoagland:  
-And it has to do with what happened to Flight 800, TWA 800. Around 800, as you know, I got pulled into this by people calling me. Very similar to what's happened the last few days, giving me information, stories from military sources, from FAA sources, from pilot sources, from Boeing engineer sources, and my conclusion, even before you found Commander Donaldson, was that that aircraft was shot down with a missile. But why then would everyone go along with a cover up from the FBI to the White House to the Navy to the you know an NTSB et cetera et cetera? Because if there is an internal war, Art, between factions of this government and everybody's enemy is the public. You know they may have enemies among themselves, but the greater enemy is the public because the public, if they get awakened, can bring a stop to it. Then it's in everyone's interest not to tip the scales too far to reveal the presence of the war. If you start arresting people and putting them in Leavenworth and having trials for leakages of information, you basically tip your hand that there is an internal civil war going on.
+And it has to do with what happened to Flight 800, TWA 800. Around 800, as you know, I got pulled into this by people calling me. Very similar to what's happened the last few days, giving me information, stories from military sources, from FAA sources, from pilot sources, from Boeing engineer sources, and my conclusion, even before you found Commander Donaldson, was that that aircraft was shot down with a missile.
+
+[00:52:09] Art Bell:  
+Mm-hmm.
+
+[00:52:10] Richard C. Hoagland:  
+But why then would everyone go along with a cover up from the FBI to the White House to the Navy to the, you know, NTSB, et cetera, et cetera?
+
+[00:52:22] Art Bell:  
+Mm-hmm.
+
+[00:52:23] Richard C. Hoagland:  
+Because if there is an internal war, Art, between factions of this government and everybody's enemy is the public. You know they may have enemies among themselves, but the greater enemy is the public because the public, if they get awakened, can bring a stop to it. Then it's in everyone's interest not to tip the scales too far to reveal the presence of the war. If you start arresting people and putting them in Leavenworth and having trials for leakages of information, you basically tip your hand that there is an internal civil war going on.
 
 [00:52:57] Art Bell:  
-Well, you validate the information in the army.
+Well, you validate the information in the eyes of the public.
 
 [00:52:59] Richard C. Hoagland:  
-And then you validate the information, and then for the same reason that Vance and Company were let go with honorable discharges, when by all rights they should have been made absolute example of what you do not do when you are serving God and
+And then you validate the information.
+
+[00:53:02] Art Bell:  
+Exactly.
+
+[00:53:02] Richard C. Hoagland:  
+And then for the same reason that Vance and Company were let go with honorable discharges, when by all rights they should have been made absolute example of what you do not do when you are serving God and
 
 [00:53:15] Art Bell:  
 No, absolutely. Big rocks into little rocks at Leavenworth. Yep.
@@ -1216,19 +1234,40 @@ No, that is actually CNN.
 No, no, I believe it. And if I were the Japanese, I damn well want to get them too. All right. Now here's somebody who supports you. Vance Davis is telling you the truth. I have had a secret clearance since '52. As part of our clearance, we were required to read the Communist white paper that in '54 was read into the Congressional record by a senator. My copy's been sent to my son, so I can't give you the numbers, dates, and names tonight. The plan and schedule was all there, just like Vance is telling it. That's one. Now here comes a rough one. Art, the Gulf Breeze Six, and that's what you were called, Vance. You were one of the six, right?
 
 [01:14:19] Vance Davis:  
-The Pensacola News Journal.
+The Pensacola News Journal, yes.
 
 [01:14:21] Art Bell:  
-Yes, called you the Gulf Breeze Six were given honorable discharges after they handed over 1,500 pages of notes. These pages contain predictions that were made in seven sessions using a Ouija board. Clearly, with all due respect, Vance, he is not as credible as Major Dames. For Richard to prop up Vance as a reliable source is questionable. Let me either one of you.
+Yeah, called you the Gulf Breeze Six were given honorable discharges after they handed over 1,500 pages of notes. These pages contain predictions that were made in seven sessions using a Ouija board. Clearly, with all due respect, Vance, he is not as credible as Major Dames. For Richard to prop up Vance as a reliable source is questionable.
+
+[01:14:50] Vance Davis:  
+Can I-
+
+[01:14:50] Richard C. Hoagland:  
+Let me-
+
+[01:14:51] Art Bell:  
+Either one of you can-
 
 [01:14:52] Richard C. Hoagland:  
-May I hit that frig on the head? Yep. If we are dealing with an unconventional physics that allows us to transcend space and time, and view events halfway around the world. Russian submarines, all the interesting skulduggery that Ed and his colleagues were involved in, and the people at SRI before, and Hal Puthoff before that, and Vance after that. Then why are we limiting the abnormal and forbidding us to consider that Ouija boards are also another technological tool of this hyperdimensional physics? In other words, once you have crossed the Rubicon,
+May I hit that straight on the head?
 
-[01:15:29] Vance Davis:  
+[01:14:54] Art Bell:  
+Yep.
+
+[01:14:54] Richard C. Hoagland:  
+If we are dealing with an unconventional physics that allows us to transcend space and time, and view events halfway around the world. Russian submarines, all the interesting skulduggery that Ed and his colleagues were involved in, and the people at SRI before, and Hal Puthoff before that, and Vance after that. Then why are we limiting the abnormal and forbidding us to consider that Ouija boards are also another technological tool of this hyperdimensional physics? In other words, once you have crossed the Rubicon,
+
+[01:15:29] Art Bell:  
 You know me. I'll go for anything.
 
 [01:15:31] Richard C. Hoagland:  
-All bets are off, and we must assess the data in terms of its intrinsic value, not in terms of a prejudice as to its source.
+All bets are off, and we must-
+
+[01:15:33] Art Bell:  
+Okay.
+
+[01:15:33] Richard C. Hoagland:  
+Assess the data in terms of its intrinsic value, not in terms of a prejudice as to its source.
 
 [01:15:40] Vance Davis:  
 Now, let me make a comment there on top of that, Richard. The Ouija board was a tool to focus the information that the body was receiving, not the other way around. The Ouija board received nothing. It was the body, my body, with Ken Beason sitting on the other side, receiving information in our brain, translating it, putting it onto the board. The board received nothing.

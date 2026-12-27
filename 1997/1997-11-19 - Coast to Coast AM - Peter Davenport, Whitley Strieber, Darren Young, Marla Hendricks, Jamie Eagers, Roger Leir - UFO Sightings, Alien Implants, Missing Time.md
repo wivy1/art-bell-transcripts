@@ -368,10 +368,28 @@ Glad to be here, Art.
 Whitley, rattle off if you would the books that you have authored, beginning, of course, with Communion.
 
 [00:50:25] Whitley Strieber:  
-Communion. Its sequel, Transformation, then Majestic about the Roswell incident, Breakthrough, then the Secret School about my childhood, and out right now is The Communion Letters, 100 letters taken from the thousands that have come into the Communion Foundation over the years. And I just found out the comic book Beyond Communion is out in the comic book stores. No, can't wait. Which is great. It's a really neat comic book from Caliber Comics, coming out in May or before, is Confirmation: The Hard Evidence of Aliens Among Us. That among other things is going to prove that the cover-up is real, and is going to take this whole controversy to another level.
+Communion. Its sequel, Transformation, then Majestic about the Roswell incident, Breakthrough, then the Secret School about my childhood, and out right now is The Communion Letters, 100 letters taken from the thousands that have come into the Communion Foundation over the years. And I just found out the comic book Beyond Communion is out in the comic book stores as of last week.
+
+[00:50:56] Art Bell:  
+No kidding.
+
+[00:50:58] Whitley Strieber:  
+Which is great. It's a really neat comic book from Caliber Comics. Coming out in May or before, is Confirmation: The Hard Evidence of Aliens Among Us. That among other things is going to prove that the cover-up is real, and is going to take this whole controversy to another level.
 
 [00:51:22] Art Bell:  
-I remember last week you used the word a ghettoized that a ufology has been ghettoized, and so you're all about deghettoizing it.
+Well, I remember last week you used the word "ghettoized," that ufology-
+
+[00:51:28] Whitley Strieber:  
+Right.
+
+[00:51:29] Art Bell:  
+Has been ghettoized.
+
+[00:51:30] Whitley Strieber:  
+Ghettoized.
+
+[00:51:30] Art Bell:  
+And so you're all about deghettoizing it.
 
 [00:51:33] Whitley Strieber:  
 We're coming out of the ghetto. They can't keep us in it anymore. We've got too much on our side.

@@ -1064,10 +1064,16 @@ Consider replacing it. The federal government has tightened up considerably on s
 Really? So how much more efficient can you buy now? How much better is it?
 
 [01:12:02] Richard Perez:  
-Well, you can get a- if you follow the ENERGY STAR guidelines, you can get a 19-cubic-foot refrigerator-freezer that'll consume about 1.3 to 1.4 kilowatt-hours of electricity a day, and this is approximately a third of units made five to six years ago were consuming.
+Well, you can get a- if you follow the ENERGY STAR guidelines, you can get a 19-cubic-foot refrigerator-freezer that'll consume about 1.3 to 1.4 kilowatt-hours of electricity a day, and this is approximately a third of-
+
+[01:12:19] Art Bell:  
+Wow!
+
+[01:12:20] Richard Perez:  
+What units made five to six years ago were consuming.
 
 [01:12:23] Art Bell:  
-Wow! Wow! My refrigerator is definitely that old. No kidding.
+Wow! My refrigerator is definitely that old. No kidding.
 
 [01:12:29] Richard Perez:  
 Yes, and we're not talking specialty models. You know, in the off-grid community, we've been using these specialty refrigerators for a long time, and they were very expensive, approximately three to thousand dollars.
