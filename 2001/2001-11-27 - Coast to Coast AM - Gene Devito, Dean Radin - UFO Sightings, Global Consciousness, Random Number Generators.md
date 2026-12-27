@@ -1937,7 +1937,13 @@ Well, before I answer that, I think it's important to keep in mind that the prog
 Right.
 
 [02:27:46] Dean Radin:  
-And in that mode, the answer might be yes. That, in terms of its current reliability for true operational missions, perhaps it's not quite developed enough yet. Mm-hmm. I mean, that's the answer. That would be the way I would reinterpret their response. I don't happen to agree with that. I think that it actually is very useful, and there's an enormous amount of still classified data suggesting that it is. Somebody knows that it is, in fact, useful.
+And in that mode, the answer might be yes. That, in terms of its current reliability for true operational missions, perhaps it's not quite developed enough yet.
+
+[02:27:59] Art Bell:  
+Mm-hmm.
+
+[02:28:01] Dean Radin:  
+I mean, that's the answer. That would be the way I would reinterpret their response. I don't happen to agree with that. I think that it actually is very useful, and there's an enormous amount of still classified data suggesting that it is. Somebody knows that it is, in fact, useful.
 
 [02:28:16] Art Bell:  
 Mm-hmm. Well, again, my question was, if that is true, then is it not reasonable to assume that at some level, officially, it still is going on?

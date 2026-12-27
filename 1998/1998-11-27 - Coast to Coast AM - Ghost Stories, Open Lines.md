@@ -463,7 +463,19 @@ The perception I got was that it was kind of glowing like a glow stick. You know
 Yes.
 
 [00:37:00] Caller 5 (Mike):  
-Okay. Well, it scared me so bad. All I did was close my eyes. Whatever it is, it's going to go away. I'm closing my eyes. That's it. Mm-hmm. Woke up in the morning. My wife and I finished our time on Kauai. Went to Oahu. And driving from the airport over the Pali to the other side, I told her on the Pali. I said, "You know what, Babe? Last night there was something in our room." And she turned to me, and the chicken skin started. That's when you get the goosebumps.
+Okay. Well, it scared me so bad. All I did was close my eyes. Whatever it is, it's going to go away. I'm closing my eyes. That's it.
+
+[00:37:09] Art Bell:  
+Mm-hmm.
+
+[00:37:10] Caller 5 (Mike):  
+Woke up in the morning. My wife and I finished our time on Kauai. Went to Oahu. And driving from the airport over the Pali to the other side-
+
+[00:37:23] Art Bell:  
+Mm-hmm.
+
+[00:37:24] Caller 5 (Mike):  
+I told her on the Pali. I said, "You know what, Babe? Last night there was something in our room." And she turned to me, and the chicken skin started. That's when you get the goosebumps.
 
 [00:37:39] Art Bell:  
 So they call it in Hawaii, chicken skin.

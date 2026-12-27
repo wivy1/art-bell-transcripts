@@ -2179,7 +2179,19 @@ Yeah, and he's very- Well, he's very serious. Anyone who's read his book, he's v
 Oh yeah
 
 [02:10:27] Caller 31 (Paul):  
-Scared about this phenomenon of abduction and what it means. Yes. And so I'd like to. Well, anything that the public. I think it's something to be taken seriously. Betty and Barney Hill seem to be a serious people. You know.
+Scared about this phenomenon of abduction and-
+
+[02:10:31] Art Bell:  
+Oh yes.
+
+[02:10:31] Caller 31 (Paul):  
+What it means.
+
+[02:10:32] Art Bell:  
+Yes.
+
+[02:10:33] Caller 31 (Paul):  
+And so I'd like to. Well, anything that the public. I think it's something to be taken seriously. Betty and Barney Hill seem to be a serious people. You know.
 
 [02:10:45] Art Bell:  
 I talked to Betty Hill about a month ago.
@@ -2191,7 +2203,19 @@ Oh.
 And I'm eventually going to have Betty on. She's she doesn't stay up late. She'd really like to tell her story on the show, and I'd really like to have her do it. So I keep checking back with her, and she's a really nice lady, and she really wants to come on. It's just a matter of staying up.
 
 [02:11:07] Caller 31 (Paul):  
-That would be great. That would be fantastic. Yep. Yep. She's out there. Robert Ghost Wolf was another great guest.
+That would be great.
+
+[02:11:08] Art Bell:  
+Yep.
+
+[02:11:08] Caller 31 (Paul):  
+That would be fantastic.
+
+[02:11:09] Art Bell:  
+Yep. Yep. She's out there.
+
+[02:11:10] Caller 31 (Paul):  
+Also, Robert Ghost Wolf was another great guest.
 
 [02:11:15] Art Bell:  
 Yes, sir.

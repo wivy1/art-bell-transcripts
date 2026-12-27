@@ -1908,7 +1908,19 @@ Good morning, Art. Good morning, Robert. This is Tom in Duluth, Minnesota.
 Hi, Tom.
 
 [03:47:45] Caller 12 (Tom):  
-Brief comment. A couple quick, quick questions. Up here in northern Minnesota, we're sitting today in mid sixty weather. Beautiful, the nicest weather we had, and I watched on television Amarillo, Texas getting four inches of snow. Yep. Fourth week in April. Yep. I'd like to ask Robert. He's got their opinion on pets, animals, ESP we've seen demonstrated lately.
+Brief comment. A couple quick, quick questions. Up here in northern Minnesota, we're sitting today in mid sixty weather. Beautiful, the nicest weather we had, and I watched on television Amarillo, Texas getting four inches of snow.
+
+[03:47:58] Art Bell:  
+Yep.
+
+[03:47:59] Caller 12 (Tom):  
+Fourth week in April.
+
+[03:48:00] Art Bell:  
+Yep.
+
+[03:48:02] Caller 12 (Tom):  
+I'd like to ask Robert his thoughts or opinion on pets, animals, the ESP we've seen demonstrated lately.
 
 [03:48:10] Art Bell:  
 Oh, that's a very good question. That really is a good question. Let's ask about that. There have been, Robert, a lot of demonstrations, good hard science, indicating that animals seem to have ESP. There was a recent example in Portland when an elephant died. The elephants would have had no way to know this. One elephant died. It was a few days ago, and at the exact moment of death, all of the elephants reacted dramatically. I mean, a great mourning went up. There could have been no way they would have known. What do you think? What do you know about animals?

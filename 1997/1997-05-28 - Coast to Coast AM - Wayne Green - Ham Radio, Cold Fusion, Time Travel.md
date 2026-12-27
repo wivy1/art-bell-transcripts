@@ -1648,10 +1648,34 @@ Somebody said that to me not long ago, and I said, okay, what about polio?
 Mm-hmm. And if you read the books in my guide here, you'll find that there are more cases of polio that have come from the shots than from anything else.
 
 [01:38:42] Art Bell:  
-Well, does that jive with the number of polio cases we had before the vaccine versus today's count? Yep, it does. Yep. Okay, I didn't think that was so. East of the Rockies, you're on the air with Wayne Green. Hello.
+Well, does that jive with the number of polio cases we had before the vaccine versus today's count?
+
+[01:38:50] Wayne Green:  
+Yep.
+
+[01:38:52] Art Bell:  
+It does?
+
+[01:38:52] Wayne Green:  
+Yep.
+
+[01:38:55] Art Bell:  
+Okay, I didn't think that was so. East of the-
+
+[01:38:57] Wayne Green:  
+Yeah.
+
+[01:38:57] Art Bell:  
+Rockies, you're on the air with Wayne Green. Hello.
 
 [01:38:59] Caller 2 (Andy):  
-Hi, Art and Mr. Green. This is Andy in Oklahoma City. Hello. Well, one concrete, one esoteric thing I want to get your guest comments on real quick.
+Hi, Art and Mr. Green. This is Andy in Oklahoma City.
+
+[01:39:04] Art Bell:  
+Hello.
+
+[01:39:06] Caller 2 (Andy):  
+Well, one concrete, one esoteric thing I want to get your guest comments on real quick.
 
 [01:39:11] Art Bell:  
 All right, go ahead.
@@ -2672,7 +2696,13 @@ Um, uh, the problem we have. The when the government was set up, they envisioned
 Yep.
 
 [02:21:16] Wayne Green:  
-And we have a professional legislature. Yep. We have people whose number one interest is getting reelected.
+And we have a professional legislature.
+
+[02:21:19] Art Bell:  
+Yep.
+
+[02:21:20] Wayne Green:  
+We have people whose number one interest is getting reelected.
 
 [02:21:25] Art Bell:  
 Let's put it another way: we have a corrupted legislature.

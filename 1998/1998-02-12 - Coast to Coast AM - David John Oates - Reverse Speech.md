@@ -557,7 +557,13 @@ Oh yeah, I did. I would love to do reversals on that one if she actually takes t
 Me too. Me too.
 
 [00:36:15] David John Oates:  
-Penthouse material, I think. Yep. Okay, the next reversal is Penthouse material.
+Penthouse material, I think.
+
+[00:36:17] Art Bell:  
+Yep.
+
+[00:36:18] David John Oates:  
+Okay, the next reversal is Penthouse material.
 
 [00:36:21] Bill Clinton (recording):  
 It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence.
@@ -2102,10 +2108,43 @@ Right. Yeah. And the one I'm pulling up right now, she's actually talking about 
 He walked into this room, and I swear to God, I saw him, and like everybody else in the room was just washed away in this kind of soft focus filter, kind of like when Maria saw Tony at the dance. Now you have to realize at this time he was talking to a girl who thought that Mount Rushmore was a natural phenomenon.
 
 [01:53:32] David John Oates:  
-Quite amazing. Then she says, "This is also a long sentence too." The wonderful shine was a warm show. I'm with love. The world moved me. In other words, he shone. It was warm and fuzzy. I'm with love. The world moved me. The wonderful shine was a warm show. I'm with love. The world moved me. Yep. The wonderful shine was a warm show. I'm with love. The world moved me. And what for? The love,
+Quite amazing. Then she says (this is also a long sentence too), "The wonderful shine was a warm show. I'm with love. The world moved me." In other words, he shone. It was warm and fuzzy.
 
-[01:54:05] Art Bell:  
-Caring, compassion, yep, all of it there in both directions.
+[01:53:47] Art Bell:  
+Yeah.
+
+[01:53:47] David John Oates:  
+I'm with love. The world moved me.
+
+[01:53:50] Cher (recording):  
+The wonderful shine was a warm show. I'm with love. The world moved me.
+
+[01:53:54] Art Bell:  
+Yep.
+
+[01:53:55] Cher (recording):  
+The wonderful shine was a warm show. I'm with love. The world moved me.
+
+[01:53:59] David John Oates:  
+And once more.
+
+[01:54:00] Cher (recording):  
+The wonderful shine was a warm show. I'm with love. The world moved me.
+
+[01:54:04] Art Bell:  
+Yeah.
+
+[01:54:04] David John Oates:  
+Yeah.
+
+[01:54:04] Art Bell:  
+The love, caring, compassion,
+
+[01:54:06] David John Oates:  
+Yep.
+
+[01:54:07] Art Bell:  
+All of it there in both directions.
 
 [01:54:09] David John Oates:  
 Yeah, absolutely correct. And you know, I like these long reversals if for nothing else. There's no way you can explain that.
@@ -2396,16 +2435,40 @@ That was it.
 That was it. We broke up and very nasty.
 
 [02:02:11] Art Bell:  
-All right, a word of warning then for the general public, David. We're at the end of time here, our time anyway, and so.
+All right, a word of warning then for the general public,
+
+[02:02:14] David John Oates:  
+Yeah.
+
+[02:02:14] Art Bell:  
+David. We're at the end of time here, our time anyway, and-
+
+[02:02:17] David John Oates:  
+Okay.
+
+[02:02:18] Art Bell:  
+So-
 
 [02:02:18] David John Oates:  
-Well, let me get my 800 number.
+Well, let me get my 800 num-
 
 [02:02:20] Art Bell:  
 Please.
 
 [02:02:21] David John Oates:  
-Number out for tape reversal machines. Yep. For related materials, the number is. 1-800-669-5789, 1-800-669-5789. One thing we're really trying to promote now is the whole training program in this. We desperately need people trained in this skill and this technology. We have correspondence programs available and home study courses. If you want to learn how to do this for yourself, just call the office. The staff will be there as of tomorrow morning. 1-800-669-5789.
+Number out.
+
+[02:02:22] Art Bell:  
+For tape reversal machines?
+
+[02:02:24] David John Oates:  
+Yep.
+
+[02:02:25] Art Bell:  
+For related materials, the number is?
+
+[02:02:28] David John Oates:  
+1-800-669-5789, 800-669-5789. One thing we're really trying to promote now is the whole training program in this. We desperately need people trained in this skill and this technology. We have correspondence programs available and home study courses. If you want to learn how to do this for yourself, just call the office. The staff will be there as of tomorrow morning. 1-800-669-5789.
 
 [02:02:58] Art Bell:  
 All right. Moreover, his website has all of this stuff and so very much more. And you can get to it through my website at `www.artbell.com`. Just a fly up there, look for David's name, click on it. It'll take you right over to his website, or go directly to `www.reversespeech.com`. How's that, David?
