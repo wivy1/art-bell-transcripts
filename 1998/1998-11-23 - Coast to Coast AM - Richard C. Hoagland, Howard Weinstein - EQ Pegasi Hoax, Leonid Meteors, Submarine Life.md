@@ -2999,7 +2999,7 @@ Well, you would-you might damage it if you hit her head-on. You would probably d
 Obviously.
 
 [02:43:33] Howard Weinstein:  
-And this the fellow, this gentleman mentioned the Tullibee as he said, was with the quietest submarine at one, was the quietest submarine in the fleet at one time. He mentioned that she was 2,500 tons. Well, the boats that I served on the Sturgeon class attack 637 standard, we were about 4,200 tons. So about twice the size of that boat, and our boats were now there were two types of 637s: the short hull and the long hull. The short hulls were six - were 292 feet long, and the Tullibee was 272. He mentioned, and then the long hull 637s were 302, I think it was ten or twelve feet longer. I think it was 302 feet long for extra electronic devices that was carried on board the long hull submarines.
+And this the fellow, this gentleman mentioned the Tullibee as he said, was with the quietest submarine at one, was the quietest submarine in the fleet at one time. He mentioned that she was 2,500 tons. Well, the boats that I served on the Sturgeon class attack 637 standard, we were about 4,200 tons. So about twice the size of that boat, and our boats were now there were two types of 637s: the short hull and the long hull. The short hulls were six - were 292 feet long, and the Tullibee was 272. He mentioned, and then the long hull 637s were 302, I think it was 10 or 12 feet longer. I think it was 302 feet long for extra electronic devices that was carried on board the long hull submarines.
 
 [02:44:28] Art Bell:  
 East of the Rockies, you're on the air with Howard Weinstein. Hi.

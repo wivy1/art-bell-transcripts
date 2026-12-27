@@ -719,10 +719,10 @@ Yes, of a sort, and they the situation in the DMT flash seems to be of the natur
 How repeatedly, Terence?
 
 [01:50:17] Terence McKenna:  
-Well, probably in my life, thirty, forty times.
+Well, probably in my life, 30, 40 times.
 
 [01:50:21] Art Bell:  
-Thirty or forty times. All right. Now that that is a very important question. Thirty or forty times. So we're speaking to a man of serious experience. Has it ever differed radically from what you described?
+30 or 40 times. All right. Now that that is a very important question. 30 or 40 times. So we're speaking to a man of serious experience. Has it ever differed radically from what you described?
 
 [01:50:34] Terence McKenna:  
 No. I've talked to other people about their experiences, and I can tell that every person's experiences are different, but filtered through a kind of archetype. I would say the archetype of the circus. The DMT world is a world of clowns and explosions of falling anvils, but also a world of eros, of the tiny, the lady in the tiny spangled costume hanging by her teeth, working without nets. It's you know the thing in the bottle and the bearded lady and all that just off the main ring. It's and of course every child worth their salt wants to run away with the circus. What it seems to represent is a rupture of plane. This is Mircea Eliade's phrase: a rupture of ordinary plane, and a pouring forth of some kind of primal trickster-like energy. Sometimes the trip reminds me of a Bugs Bunny cartoon running backward in six dimensions.

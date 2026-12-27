@@ -1931,7 +1931,7 @@ Yeah, that's where they keep the history of you know all the crash retrievals an
 Was Bob Lazar? Did he read that government Bible?
 
 [02:37:52] John Lear:  
-Oh, he. I don't know whether he read that. He was giving you know about a hundred or so of briefings, and they were you know anywhere from two to ten pages long, and just an overview of you know all kinds of different things.
+Oh, he. I don't know whether he read that. He was giving you know about a hundred or so of briefings, and they were you know anywhere from 2 to 10 pages long, and just an overview of you know all kinds of different things.
 
 [02:38:06] Art Bell:  
 Okay. Wildcard line, you are on the air with John Lear. Hi.

@@ -1162,7 +1162,7 @@ Am saying that I took two days of calls, and that's all we got.
 I can't listen to your show every day. All I know is what I'm hearing. Well,
 
 [01:21:31] Art Bell:  
-What I'm telling you is, I took two days of calls. All right, must have been fifty, maybe sixty calls from Montana. Not one of them supported the Freemen.
+What I'm telling you is, I took two days of calls. All right, must have been 50, maybe 60 calls from Montana. Not one of them supported the Freemen.
 
 [01:21:43] Caller 20 (Mike):  
 Well.

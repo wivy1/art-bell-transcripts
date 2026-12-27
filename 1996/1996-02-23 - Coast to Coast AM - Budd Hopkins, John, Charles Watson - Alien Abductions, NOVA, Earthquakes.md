@@ -165,7 +165,7 @@ But I do think that there is a very human built-in device which says I don't wan
 All right, John, what did you?
 
 [00:27:30] John Velez:  
-Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. I am never afraid on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe forty five, forty feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
+Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. I am never afraid on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe 45, 40 feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
 
 [00:28:10] Art Bell:  
 All right, what did you look Back up? What did you see exactly?

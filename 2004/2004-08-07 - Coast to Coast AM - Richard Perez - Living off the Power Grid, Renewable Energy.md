@@ -1122,10 +1122,10 @@ And if you're in a summer cooling area where you're running air conditioning and
 Yes, and I think we should catch people up on something, Richard. Some time ago, gee, just a few years ago, incandescent, or rather, the newer lighting, was very-it was kind of rare, and they were oddly shaped, weird bulbs. Well, people should go back to the stores in their area and look because now they're producing these incredible new bulbs that they well, they just screw in like any other bulb. They're made more conventionally looking now than they used to be. They're shorter, stubbier, easier to put in all over the place, and they're amazing because oh, say a what a 60-watt bulb might burn 18 watts in electricity instead of 60. It's amazing, and plus you can put your hand on it. It's cool. Plus it lasts how much longer, Richard?
 
 [01:14:27] Richard Perez:  
-Oh, seven to ten times longer.
+Oh, 7 to 10 times longer.
 
 [01:14:29] Art Bell:  
-Seven to ten times longer.
+7 to 10 times longer.
 
 [01:14:32] Richard Perez:  
 Yeah, and these things are not expensive anymore. When they first came out, they were you know

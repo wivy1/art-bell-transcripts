@@ -674,7 +674,7 @@ Oh my, absolutely.
 Yes.
 
 [01:34:48] John Lear:  
-Yeah, he's the 65 external corrections, and that the aliens referred to us as containers, and that was in the briefing. Now remember, when he went to work there, every day he would be taken into this room, and he said there was, you know, a hundred or so briefings in small packets, small, you know, each one was stapled, and it had you know maybe ten or fifteen pages, and a number of pages would be stapled together at the back. In other words, his clearance hadn't progressed to the point where he could read the whole briefing, but he could read a little bit of it.
+Yeah, he's the 65 external corrections, and that the aliens referred to us as containers, and that was in the briefing. Now remember, when he went to work there, every day he would be taken into this room, and he said there was, you know, a hundred or so briefings in small packets, small, you know, each one was stapled, and it had you know maybe 10 or 15 pages, and a number of pages would be stapled together at the back. In other words, his clearance hadn't progressed to the point where he could read the whole briefing, but he could read a little bit of it.
 
 [01:35:20] Art Bell:  
 Well, this must be the core, or might be the core issue that drives everything. That is who we are. I mean, all of these different alien races interested in us. Now, you know, we're something, but we're. It doesn't seem like we're that much, unless our souls have value.

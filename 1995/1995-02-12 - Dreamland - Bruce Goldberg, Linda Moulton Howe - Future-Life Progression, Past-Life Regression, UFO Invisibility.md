@@ -217,7 +217,7 @@ Sure.
 [00:24:15] Bruce Goldberg:  
 Most people they don't have that. What they do is they just unfortunately get hit by this gloom and doom.
 
-We were talking a little bit before the show about how back. I remember I was doing a radio interview here in Los Angeles on KFI radio, big radio station out here, and I was regressing and progressing the host of the show into the future. And she went to the 23rd century. That was a great great show. But what happened was that she was very nervous during that show because that was November of 1991, and the following month, this seismologist at Caltech predicted a major major earthquake in the Midwest, the Mississippi River Valley, covering like about ten to twelve states. It was supposed to be the worst earthquake in the world's history.
+We were talking a little bit before the show about how back. I remember I was doing a radio interview here in Los Angeles on KFI radio, big radio station out here, and I was regressing and progressing the host of the show into the future. And she went to the 23rd century. That was a great great show. But what happened was that she was very nervous during that show because that was November of 1991, and the following month, this seismologist at Caltech predicted a major major earthquake in the Midwest, the Mississippi River Valley, covering like about 10 to 12 states. It was supposed to be the worst earthquake in the world's history.
 
 [00:24:50] Art Bell:  
 I remember it, yeah.

@@ -406,7 +406,7 @@ Good, evil and you know they justify everything from rape and murder to theft. I
 Oh, be my guest.
 
 [00:50:13] Jack Ashcraft:  
-Coming from the biblical worldview, then I also have to say that the homosexual agenda, which goes far beyond asking for mere rights to, in some cases, forced participation in the lifestyle to one degree or another-that is indicative of what Scripture tells us would happen. And conversely, let's point the finger at the church as well. Churches not doing what they should do. In my opinion, no one should go hungry or homeless who lives within five, ten miles of a church. Now, if you think about how many churches we have in just the United States, we wouldn't need a welfare state if the church would simply fulfill Christ's command to love our neighbor as ourselves. Feed them, clothe them.
+Coming from the biblical worldview, then I also have to say that the homosexual agenda, which goes far beyond asking for mere rights to, in some cases, forced participation in the lifestyle to one degree or another-that is indicative of what Scripture tells us would happen. And conversely, let's point the finger at the church as well. Churches not doing what they should do. In my opinion, no one should go hungry or homeless who lives within 5, 10 miles of a church. Now, if you think about how many churches we have in just the United States, we wouldn't need a welfare state if the church would simply fulfill Christ's command to love our neighbor as ourselves. Feed them, clothe them.
 
 [00:51:16] Art Bell:  
 Well, the church, from the Vatican on down, certainly has plenty of money, don't they?

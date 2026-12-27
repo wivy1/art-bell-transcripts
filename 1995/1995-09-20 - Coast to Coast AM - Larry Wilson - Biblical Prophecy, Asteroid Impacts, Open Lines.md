@@ -1966,7 +1966,7 @@ But the people were devastated.
 Yep.
 
 [02:38:48] Caller 21:  
-Fifteen, twenty countries ganging up on one country, Mr. Bell.
+15, 20 countries ganging up on one country, Mr. Bell.
 
 [02:38:51] Art Bell:  
 All right, thank you. I've got a couple things to say about that. I did see the 60 Minutes piece on Saddam Hussein, his double, and was-is it Saddam's son and his double? And they told the story of the son who goes out and roams the streets of Baghdad for women. And when he finds a woman that he likes, as in the case of a honeymoon couple, he, according to that program, has the husband beaten or shot, takes the wife away to his hotel room and rapes her, and then instructs his goons to go out and run her over with a car. Now I sat and I watched that and I thought, my God. Debauchery at its greatest. But how does that differ marginally from this story we're getting from Los Angeles this morning? Does anybody want to comment on that? Horrified as I was at what I saw Sunday, is it really any more horrible than what is going on right here, right now? Do we separate ourselves from Iraq that easily and say they're so bad, we're so good? Are we? Or is it a universal quickening? Stay right there. We'll be right back.

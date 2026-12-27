@@ -483,7 +483,7 @@ Hi, Art.
 Neal, I was sort of just ruminating a little bit prior to the break here about I don't know if it was the Bible or whether these are simply old stories that have been passed on, but didn't somebody tell stories of giants?
 
 [01:02:12] Neal Adams:  
-No, the stories do exist in the Bible. A second subject that I'm very interested in. But if you think that the Earth grew, for example, six to twelve inches a year in diameter, that's a pretty slow growth. We're talking about hundreds of millions of years, so I don't think that gravity would cause that. We do have giants, I think, in wrestling and other areas, and in movies,
+No, the stories do exist in the Bible. A second subject that I'm very interested in. But if you think that the Earth grew, for example, 6 to 12 inches a year in diameter, that's a pretty slow growth. We're talking about hundreds of millions of years, so I don't think that gravity would cause that. We do have giants, I think, in wrestling and other areas, and in movies,
 
 [01:02:36] Art Bell:  
 The NFL as well. Yes,

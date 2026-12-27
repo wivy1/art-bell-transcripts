@@ -752,7 +752,7 @@ By the way, even CNN was using the word tetrahedral all day.
 Isn't it nice when you suddenly come into your own?
 
 [01:33:55] Art Bell:  
-Yeah, John Holliman. I heard tetrahedral no less than about eight or ten times.
+Yeah, John Holliman. I heard tetrahedral no less than about 8 or 10 times.
 
 [01:34:00] Richard C. Hoagland:  
 Well, John has an entire bookcase filled with our materials, so it's very appropriate that he would do that. Look, let me get to the heart of the matter here. I've had an extraordinarily schizophrenic day because part of me, a large part of me, wants with everyone else to celebrate the joy and the human experience and the courage and the tenacity of all of these wonderful engineers and technicians and scientists who we saw hugging each other, and I mean Donna Shirley actually cried on CNN when this thing landed. And there's no doubt in my mind that these people, 1,000%, believe they pulled off another technological miracle for the good old USA. And I have been there. I mean, remember, I was Cronkite's science advisor. I was at JPL in that same auditorium in 1976 at dawn, sitting in the front row between Roddenberry and Eric Burgess and a whole bunch of other people around me, experiencing the extraordinary history of the first landing, the unmanned Viking back in 1976 on the dawn of July 20, 1976. So I know the emotions, and I could resonate with the feeling, even far away from Pasadena, of these people doing it one more time.

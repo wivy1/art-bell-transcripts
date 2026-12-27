@@ -975,7 +975,7 @@ And I believe it was this system. And what's interesting about that is when you 
 Right.
 
 [01:56:24] Nicholas J. Begich:  
-So here you have the ability to set up these facilities across the North Slope, and these gas fields. These aren't like oil fields in some parts of the world that pump out, you know, a twenty-five, fifty barrels of oil a day and a little bit of natural gas. These are pumping out thousands of barrels of oil per well per day, and many, many, many cubic feet of natural gas potential that's being reinjected in the field. So one gas well could generate the kind of gas necessary to produce the electricity to produce this kind of effect, and they're small enough. In other words,
+So here you have the ability to set up these facilities across the North Slope, and these gas fields. These aren't like oil fields in some parts of the world that pump out, you know, a 25, 50 barrels of oil a day and a little bit of natural gas. These are pumping out thousands of barrels of oil per well per day, and many, many, many cubic feet of natural gas potential that's being reinjected in the field. So one gas well could generate the kind of gas necessary to produce the electricity to produce this kind of effect, and they're small enough. In other words,
 
 [01:57:01] Art Bell:  
 They've got the natural resources to drive the generators to produce the power they need to do what they're about to do.

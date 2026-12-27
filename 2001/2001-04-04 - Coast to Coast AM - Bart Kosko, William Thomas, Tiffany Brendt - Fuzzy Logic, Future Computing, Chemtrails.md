@@ -2195,7 +2195,7 @@ It's a tricky question. I mean, there's always the issue of external effects and
 I specialize in tricky questions.
 
 [02:16:56] Bart Kosko:  
-That's good. That's good. But to first order, this is still an issue of somebody's reproduction. So you want to make anybody who creates one or fifty children fully legally responsible in a family court kind of way for those offspring. The trouble with any new technology is possible, like the mass manufacturing of medicines, to make a mistake and cause great harm. The law has dealt with that through product liability, and in extreme cases, what are called ultra hazardous activities through strict liability. And I suspect for quite a while, any kind of cloning efforts that proceed will be under the legal banner of strict liability.
+That's good. That's good. But to first order, this is still an issue of somebody's reproduction. So you want to make anybody who creates 1 or 50 children fully legally responsible in a family court kind of way for those offspring. The trouble with any new technology is possible, like the mass manufacturing of medicines, to make a mistake and cause great harm. The law has dealt with that through product liability, and in extreme cases, what are called ultra hazardous activities through strict liability. And I suspect for quite a while, any kind of cloning efforts that proceed will be under the legal banner of strict liability.
 
 [02:17:32] Art Bell:  
 Well, yes, but you're saying we're going to get some of this exotic stuff by 2020, 2030. That's not that far away.

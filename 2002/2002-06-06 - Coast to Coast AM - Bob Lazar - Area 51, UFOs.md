@@ -101,7 +101,7 @@ Yes.
 Did Dannion see anything?
 
 [00:22:34] Caller 2 (Joel):  
-As soon as everybody started, well, not everybody. As soon as five or ten people started seeing things.
+As soon as everybody started, well, not everybody. As soon as 5 or 10 people started seeing things.
 
 [00:22:41] Art Bell:  
 Yeah.
@@ -1004,7 +1004,7 @@ Two thousand
 For a 1,600-pound car. That was
 
 [00:53:40] Art Bell:  
-Yeah. Oh, yeah. So in other words, you're already moving at like what fifty, sixty miles an hour when you let go.
+Yeah. Oh, yeah. So in other words, you're already moving at like what 50, 60 miles an hour when you let go.
 
 [00:53:47] Bob Lazar:  
 Yeah, exactly.

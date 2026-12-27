@@ -1151,7 +1151,7 @@ And I was touching her hair and massaging it and rolling it up, and she says, "J
 Right.
 
 [01:17:26] Joseph DeLouise:  
-So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started to appear on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at that." And believe it or not, everything I was talking about was, you know materializing. So one day, after about ten or fifteen shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
+So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started to appear on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at that." And believe it or not, everything I was talking about was, you know materializing. So one day, after about 10 or 15 shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
 
 [01:18:15] Art Bell:  
 Right.

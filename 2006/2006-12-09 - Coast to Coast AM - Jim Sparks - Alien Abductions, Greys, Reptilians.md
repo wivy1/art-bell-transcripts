@@ -503,7 +503,7 @@ I know.
 Well, for what he was.
 
 [00:57:51] Art Bell:  
-I did. I did a good solid twelve, thirteen interviews with John Mack, Jim, so I know him very. I knew him very well.
+I did. I did a good solid 12, 13 interviews with John Mack, Jim, so I know him very. I knew him very well.
 
 [00:57:57] Jim Sparks:  
 Well, I got pretty close with him too. I was really lucky, but what John enjoyed with myself was the fact that the experiences were conscious. He was writing Passport to the Cosmos at the time. I was able to fill in some gaps where people you know don't have the memory or they don't retain the memory because none of the experiences did come from regression. Although I think regression is good, but in my case it never was necessary, and so a relationship flowered at that point.
@@ -1023,7 +1023,7 @@ Sure.
 Listen, so many things I want to get to. For example, I'm being pummeled. I get have a little computer in front of me with my own little screen, and they get to ask me questions. They want to know. We certainly describe the Greys in quite a bit of detail. I'd like to do the reptilians if we could the same way. As much as you can tell me about the physical characteristics, differences. Tell me about the reptilians.
 
 [02:20:25] Jim Sparks:  
-Yeah, there's different species of them, and there's one type that are just huge. They're nine, ten feet tall.
+Yeah, there's different species of them, and there's one type that are just huge. They're 9, 10 feet tall.
 
 [02:20:40] Art Bell:  
 Oh,

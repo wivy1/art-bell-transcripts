@@ -1711,7 +1711,7 @@ So then we can't talk about those; they're lost.
 Right, they've been copied and copied and copied. And what I'm saying is that's a wrong assumption to assume that the Dead Sea Scrolls is more accurate.
 
 [03:19:46] Art Bell:  
-What bothers me is that the whole Bible itself, if I heard correctly, was constructed by the divine inspiration of humans, about forty of them at least. Right. True. And the only difference, what is the difference between now and then? I mean, as I told them, gee, I've got people sending me the divine word of God all the time. So you know, I don't mean to be flippant here, but why couldn't there have been thirty or forty people then, as now, who claimed to have the divine word of God? How do we know it's divine?
+What bothers me is that the whole Bible itself, if I heard correctly, was constructed by the divine inspiration of humans, about forty of them at least. Right. True. And the only difference, what is the difference between now and then? I mean, as I told them, gee, I've got people sending me the divine word of God all the time. So you know, I don't mean to be flippant here, but why couldn't there have been 30 or 40 people then, as now, who claimed to have the divine word of God? How do we know it's divine?
 
 [03:20:25] Caller 2 (Dennis):  
 I tell you, Art, it's tough. Right. The only way I know is from the experience I've had of having a spiritual experience with God, through actually being born again.

@@ -1040,7 +1040,7 @@ Art, I have a I had a dream about a year ago, and I wanted to present it to you 
 All right, go ahead.
 
 [01:39:32] Caller 7:  
-Okay, it's regarding the dolphins and the dolphin and whale thing, but there's also okay. There was a there was like a great light above the ocean, and the out on the ocean was very rough, and up from the ocean was coming the spirits of dolphins and whales, which were going up into the light. At the same time, there were military planes going up into this light, and they were being turned back and were coming back down toward Earth. One of the planes came around and settled into like a tree. The top was off of it, and there were like twelve, thirteen men inside. One being Bush, one being Clinton. So, I guess my question-this was like a year ago, so I don't really know what my question is. It's just
+Okay, it's regarding the dolphins and the dolphin and whale thing, but there's also okay. There was a there was like a great light above the ocean, and the out on the ocean was very rough, and up from the ocean was coming the spirits of dolphins and whales, which were going up into the light. At the same time, there were military planes going up into this light, and they were being turned back and were coming back down toward Earth. One of the planes came around and settled into like a tree. The top was off of it, and there were like 12, 13 men inside. One being Bush, one being Clinton. So, I guess my question-this was like a year ago, so I don't really know what my question is. It's just
 
 [01:40:17] Art Bell:  
 All right. So that's your dream, Ed. You say Joni is going to take on as a project. What's going on with the dolphins and the whales?

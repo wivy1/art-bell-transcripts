@@ -809,7 +809,7 @@ Well, we can torture test our computers over there.
 There you go.
 
 [00:56:27] Seth Shostak:  
-Yeah, well, there is this document now. It's called a Declaration of Principles for you know following the detection of a extraterrestrial signal. I'm sure I'm leaving out ten or twenty words there. And it's you know this is not a legal document. I mean, there's no body of law behind this or anything like that. It's just a about a five or six page document that all the people who are doing sort of professional SETI experiments have signed on to and said, yeah, okay, this seems reasonable to us, and we'll do what it says here. Now, if you read through all that thing, what you find is that most of it is concerned with how you confirm the signal, how you make sure that it's not just a University of Nevada undergraduate prank or something like that.
+Yeah, well, there is this document now. It's called a Declaration of Principles for you know following the detection of a extraterrestrial signal. I'm sure I'm leaving out 10 or 20 words there. And it's you know this is not a legal document. I mean, there's no body of law behind this or anything like that. It's just a about a five or six page document that all the people who are doing sort of professional SETI experiments have signed on to and said, yeah, okay, this seems reasonable to us, and we'll do what it says here. Now, if you read through all that thing, what you find is that most of it is concerned with how you confirm the signal, how you make sure that it's not just a University of Nevada undergraduate prank or something like that.
 
 [00:57:08] Art Bell:  
 Gotcha.

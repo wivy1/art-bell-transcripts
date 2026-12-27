@@ -644,7 +644,7 @@ I think that they would detonate those several hundred miles high. Several. They
 Yes, sir.
 
 [01:23:39] Steven Starr:  
-I've talked to him about it. He said that you know one high altitude nuclear detonation over the East Coast of the United States could knock out like 60 nuclear power plants. And what would happen was that the reactors would melt down, and then also the spent fuel pools that I'd mentioned earlier that have five to ten times more radioactivity, long-lived radioactivity than the cores do, they would boil off once the cooling stops. The water heats up and will boil. And when it gets down to the point where the rods are exposed to steam or air, then those rods will rupture. And if they've been removed recently enough from the reactor core, they'll burn.
+I've talked to him about it. He said that you know one high altitude nuclear detonation over the East Coast of the United States could knock out like 60 nuclear power plants. And what would happen was that the reactors would melt down, and then also the spent fuel pools that I'd mentioned earlier that have 5 to 10 times more radioactivity, long-lived radioactivity than the cores do, they would boil off once the cooling stops. The water heats up and will boil. And when it gets down to the point where the rods are exposed to steam or air, then those rods will rupture. And if they've been removed recently enough from the reactor core, they'll burn.
 
 [01:24:17] Art Bell:  
 Right.

@@ -1545,7 +1545,7 @@ And you lose, and you're sent to the hospital, and you don't feel a thing, but y
 And I suppose there was no help for those people. Moreover, no doubt the scientists wanted to study what would happen to them.
 
 [02:37:44] Michio Kaku:  
-That's right. Just think about it. One month after Nagasaki was exploded, here was a controlled experiment. No blast, no heat. It was just pure neutrons that ripped through Harry Daghlian and Louis Slotin in 1945 to 1946. A controlled experiment. They were hit with roughly 2,000 to 5,000 rads of radiation. Again, about you know five to ten times the amount necessary to kill you.
+That's right. Just think about it. One month after Nagasaki was exploded, here was a controlled experiment. No blast, no heat. It was just pure neutrons that ripped through Harry Daghlian and Louis Slotin in 1945 to 1946. A controlled experiment. They were hit with roughly 2,000 to 5,000 rads of radiation. Again, about you know 5 to 10 times the amount necessary to kill you.
 
 [02:38:09] Art Bell:  
 And you're basically mush.

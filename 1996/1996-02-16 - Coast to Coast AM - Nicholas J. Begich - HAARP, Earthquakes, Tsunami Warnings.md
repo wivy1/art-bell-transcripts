@@ -270,7 +270,7 @@ I don't want to get too. I don't want to get too technical. We have a slight lay
 That's right, and so and they have this huge spread of capability, and you know these are the things that we're concerned with because when we matched we had that radio engineer match off that International Red Cross document I referenced earlier showing biological effects, computer bit error effects, and melting circuitry effects as an example. The HAARP's capability is has all of those capabilities. Now it may not be in its specific authorized range at this particular time, but that's just for this particular set of tests. All of those things are subject to revision. The tool can do it.
 
 [00:57:47] Art Bell:  
-All right, doctor, hold it right there. We're at the bottom of the hour. We're going to break here. I'm getting lots of confirmation of the quake, ladies and gentlemen. I've probably got twenty, thirty faxes in on it so far. It is real. We'll be back.
+All right, doctor, hold it right there. We're at the bottom of the hour. We're going to break here. I'm getting lots of confirmation of the quake, ladies and gentlemen. I've probably got 20, 30 faxes in on it so far. It is real. We'll be back.
 
 [00:58:01] Ross Mitchell:  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It is.

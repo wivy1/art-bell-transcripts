@@ -242,7 +242,7 @@ And the calming effect that it does for the patients and the cancers that they h
 Well, there is that, and its anti-nausea factor allegedly. There are those who argue with that, say there are better drugs for anti-nausea, but yes, it works.
 
 [00:24:56] Caller 5 (JD):  
-Well, it's God's gift to the earth, and I'm also bringing up these issues. Besides that, about hemp ethanol, they can produce eight to ten times more ethanol than corn can produce, and they say that the pulp factor-if you do one acre of trees per acre-that a one acre of hemp can do four times the amount of pulp.
+Well, it's God's gift to the earth, and I'm also bringing up these issues. Besides that, about hemp ethanol, they can produce 8 to 10 times more ethanol than corn can produce, and they say that the pulp factor-if you do one acre of trees per acre-that a one acre of hemp can do four times the amount of pulp.
 
 [00:25:18] Art Bell:  
 Oh, sir, the Wall Street Journal did a very comprehensive article on hemp, and if we would be allowed to grow hemp and for all its uses in the U.S., it would bring a hundred. I'm sorry, $500 billion in revenue to the U.S. government. That's $500 billion, my friend.
@@ -1127,7 +1127,7 @@ Mm-hmm.
 We try to do the same thing, in this regard, and so it's almost as if the unseen universe does the heavy lifting.
 
 [01:02:10] Art Bell:  
-Apparently, so it. I don't want to break into this, but I did experiments on the air using millions of minds. I did this quite some time ago, and it did seem to have a tremendous effect on weather systems. I'm just not going to go into the whole story right now, but we did these experiments, and I realized the power of consciousness. It hit me like a brick. Not quick enough because I did about ten or eleven experiments before it hit me, but it did hit me. And then I started looking at what Princeton is doing, and now comes you, Professor, with more really serious, hard evidence.
+Apparently, so it. I don't want to break into this, but I did experiments on the air using millions of minds. I did this quite some time ago, and it did seem to have a tremendous effect on weather systems. I'm just not going to go into the whole story right now, but we did these experiments, and I realized the power of consciousness. It hit me like a brick. Not quick enough because I did about 10 or 11 experiments before it hit me, but it did hit me. And then I started looking at what Princeton is doing, and now comes you, Professor, with more really serious, hard evidence.
 
 [01:02:54] William A. Tiller:  
 Right, and I should add one thing to the tail end of the statistical experiments with the biological systems, and we found that the statistical probability, the p-value, was better than 0.001, which means that there was less than one part in a thousand chance that it occurred as a random phenomenon. So it was- These are very robust experimental results. And the if you ask yourself, well, what does this tell us? Of course, the first thing it tells us is that the unstated assumption of conventional establishment science

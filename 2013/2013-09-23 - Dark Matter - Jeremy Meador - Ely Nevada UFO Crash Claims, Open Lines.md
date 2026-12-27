@@ -416,7 +416,7 @@ And these two objects are coming towards each other, and the next thing you know
 Wow! This is really full of surprises, Jeremy.
 
 [00:50:04] Jeremy Meador:  
-Yeah, Project Blue Book actually has about ten or fifteen pages on this specific incident.
+Yeah, Project Blue Book actually has about 10 or 15 pages on this specific incident.
 
 [00:50:10] Art Bell:  
 Okay,

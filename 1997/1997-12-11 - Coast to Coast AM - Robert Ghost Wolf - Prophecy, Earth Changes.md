@@ -683,7 +683,7 @@ It'd be many, many, many times brighter.
 Many magnitudes brighter?
 
 [01:13:05] Robert Ghost Wolf:  
-Many, many, maybe like five, ten times brighter because you're seeing the reflection of both stars, especially as they're merging. Right. Okay. Because we said, well, I know that there's theories that this was a UFO, but if it was a UFO, then how could the wise men have known months before and traveled by camel and donkey and everything else to get to this point?
+Many, many, maybe like 5, 10 times brighter because you're seeing the reflection of both stars, especially as they're merging. Right. Okay. Because we said, well, I know that there's theories that this was a UFO, but if it was a UFO, then how could the wise men have known months before and traveled by camel and donkey and everything else to get to this point?
 
 [01:13:27] Art Bell:  
 How could they have made the prediction?

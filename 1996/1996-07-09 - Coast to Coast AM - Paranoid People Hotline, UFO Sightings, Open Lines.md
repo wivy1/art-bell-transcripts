@@ -2892,7 +2892,7 @@ Well, I'm not either. Plus, I know the lines are very long. The weather is hot. 
 There you go.
 
 [02:08:23] Art Bell:  
-Now, would that be a cool place to watch ID four at about forty-five, fifty thousand feet? Thank you very much for the call. Okay, West of the Rockies, you're on the air.
+Now, would that be a cool place to watch ID four at about 45, 50 thousand feet? Thank you very much for the call. Okay, West of the Rockies, you're on the air.
 
 [02:08:35] Caller 37 (Ed):  
 Ah, well, this is West of the Rockies.

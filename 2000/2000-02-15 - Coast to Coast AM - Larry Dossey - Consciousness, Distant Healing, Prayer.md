@@ -599,7 +599,7 @@ I think this has been shown beyond any doubt. There is a huge body of data looki
 Yes.
 
 [01:06:48] Larry Dossey:  
-And in every study that's ever been done in the Western world, except one study I know of, these studies show that the death rate in the surviving spouse during the first year of bereavement goes up two to twelve times the what it is for the married age-matched population.
+And in every study that's ever been done in the Western world, except one study I know of, these studies show that the death rate in the surviving spouse during the first year of bereavement goes up 2 to 12 times the what it is for the married age-matched population.
 
 [01:07:05] Art Bell:  
 Wow.

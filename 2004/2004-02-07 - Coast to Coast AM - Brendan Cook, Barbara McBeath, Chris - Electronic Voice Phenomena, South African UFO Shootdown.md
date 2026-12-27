@@ -1709,7 +1709,7 @@ Oh, I believe it is pretty strong because we have done this, and you know we've 
 Yes.
 
 [01:37:55] Brendan Cook:  
-And we'll get ten or fifteen people coming up to us going, "No, it says this. I know for a fact it says this."
+And we'll get 10 or 15 people coming up to us going, "No, it says this. I know for a fact it says this."
 
 [01:38:01] Art Bell:  
 Right.

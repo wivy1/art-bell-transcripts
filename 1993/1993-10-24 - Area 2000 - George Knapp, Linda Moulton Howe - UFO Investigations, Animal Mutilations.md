@@ -996,7 +996,7 @@ We're calling from Riverside, California. Good evening, Mr. Bell and Mr. Knapp.
 Good evening.
 
 [01:26:43] Caller 11:  
-I want to just say thank you for having a show like this. I think more information should be brought out to the general public. And I have a question for Mr. Knapp. In all my readings and study that I've done on this subject. I probably started on the Betty and Barney Hill situation or met abduction, but back in the '50s, and worked my way recently through about twenty-five, thirty books in the last two years.
+I want to just say thank you for having a show like this. I think more information should be brought out to the general public. And I have a question for Mr. Knapp. In all my readings and study that I've done on this subject. I probably started on the Betty and Barney Hill situation or met abduction, but back in the '50s, and worked my way recently through about 25, 30 books in the last two years.
 
 However, the question is getting back to the human spirit and the soul. What I've gathered is that they've asked a lot of abductees that the one of the things they admire about the human race is our individuality. Could you comment on that, Mr. Knapp?
 

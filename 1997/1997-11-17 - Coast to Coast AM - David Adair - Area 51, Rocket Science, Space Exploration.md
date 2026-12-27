@@ -2297,7 +2297,7 @@ Saw it hovering, saw it moving slowly.
 That's right. You've got it.
 
 [02:27:12] Caller 7 (Sal):  
-And saw ten or twelve objects.
+And saw 10 or 12 objects.
 
 [02:27:14] Art Bell:  
 Thousands. Thousands of people, sir. That's right. All right. Thank you very much for the call. David.

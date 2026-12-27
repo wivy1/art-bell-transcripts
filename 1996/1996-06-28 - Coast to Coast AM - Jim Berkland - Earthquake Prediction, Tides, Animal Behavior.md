@@ -834,7 +834,7 @@ All right, let me tell you what I've got here. I first of all, I wasn't going to
 Boy!
 
 [00:53:59] Art Bell:  
-And I've got already twenty, twenty-five faxes here. Here's Ron from Birmingham. Woke up with a horrible headache. Oh
+And I've got already 20, 25 faxes here. Here's Ron from Birmingham. Woke up with a horrible headache. Oh
 
 [00:54:05] Jim Berkland:  
 Boy!

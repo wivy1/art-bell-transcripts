@@ -2286,7 +2286,7 @@ And maybe something catastrophic happened back then. Maybe, maybe it actually is
 Yeah, maybe. The question is, what would you do?
 
 [02:09:13] Caller 29 (Charlie):  
-Well, I have 40 acres out in the Fernley area. Forty, forty acres. Yeah.
+Well, I have 40 acres out in the Fernley area. 40, 40 acres. Yeah.
 
 [02:09:20] Art Bell:  
 Wow. So you could let a lot of people on, huh?

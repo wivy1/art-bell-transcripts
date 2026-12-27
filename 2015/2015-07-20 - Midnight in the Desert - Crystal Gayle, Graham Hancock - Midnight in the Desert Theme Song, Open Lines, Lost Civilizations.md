@@ -101,7 +101,7 @@ You know, some have said through the years, "Cut it." Some have said no. But you
 I had no idea you had Cherokee.
 
 [00:09:58] Crystal Gayle:  
-I cut from nine to twelve inches off a year.
+I cut from 9 to 12 inches off a year.
 
 [00:10:00] Art Bell:  
 Nine to twelve?
@@ -119,7 +119,7 @@ Yeah. When I started stepping on it, I said that's too long. So that's when I cu
 So nine to twelve is like how much it grows in a year?
 
 [00:10:20] Crystal Gayle:  
-Yeah, you know, I think the normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from nine to twelve inches.
+Yeah, you know, I think the normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from 9 to 12 inches.
 
 [00:10:34] Art Bell:  
 Well, it's absolutely gorgeous, and I think that's why when you appear somewhere, they frequently get television shots or you know photo shots of you from the rear to show your hair.

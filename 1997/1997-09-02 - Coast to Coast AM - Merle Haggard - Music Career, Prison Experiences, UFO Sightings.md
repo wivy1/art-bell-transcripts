@@ -980,7 +980,7 @@ And you know when you're talking about $12 million-
 A lot of money.
 
 [01:42:41] Merle Haggard:  
-You know the cowboys don't make that much money, you know. That's a lot of money to me. We're talking about back when twelve million was still twelve million, you know, like ten, twelve years ago.
+You know the cowboys don't make that much money, you know. That's a lot of money to me. We're talking about back when twelve million was still twelve million, you know, like 10, 12 years ago.
 
 [01:42:54] Art Bell:  
 It's still twelve million to me.

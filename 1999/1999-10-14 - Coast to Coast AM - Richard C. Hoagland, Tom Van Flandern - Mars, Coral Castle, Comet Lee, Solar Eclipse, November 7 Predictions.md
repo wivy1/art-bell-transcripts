@@ -155,7 +155,7 @@ That, you would agree with that, Tom?
 Yes.
 
 [03:12:16] Richard C. Hoagland:  
-Ok. The objects that we're talking about are on the order of maybe fifty, sixty meters, tops. They're not big, mile-size things. They're less than half a football field.
+Ok. The objects that we're talking about are on the order of maybe 50, 60 meters, tops. They're not big, mile-size things. They're less than half a football field.
 
 [03:12:28] Art Bell:  
 Then how have we seen them?

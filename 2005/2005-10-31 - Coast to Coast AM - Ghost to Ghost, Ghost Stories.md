@@ -202,7 +202,7 @@ Until after this experience.
 Huh.
 
 [00:14:29] Caller 3 (Glenn):  
-And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought of dogs out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's 10 yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe 10, 20 yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
+And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought of dogs out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a 10, 12 yard drop to the creek. The creek's 10 yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe 10, 20 yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
 
 [00:15:24] Art Bell:  
 I ought to be seeing whatever this is. Yes.
@@ -262,7 +262,7 @@ Running is good.
 Yeah. Okay.
 
 [00:17:51] Caller 3 (Glenn):  
-And just as I got to the point where I would go up this hill, ten, twelve foot shadow, red beady eyes, stepped up from the bank and was standing right.
+And just as I got to the point where I would go up this hill, 10, 12 foot shadow, red beady eyes, stepped up from the bank and was standing right.
 
 [00:18:01] Art Bell:  
 God, I hate red eyes.
@@ -277,7 +277,7 @@ I mean, of all the, so how 10 feet?
 Ten or twelve.
 
 [00:18:08] Art Bell:  
-Ten or twelve feet, and red eyes.
+10 or 12 feet, and red eyes.
 
 [00:18:10] Caller 3 (Glenn):  
 Huge.

@@ -1149,7 +1149,7 @@ Well, actually, what it was is I just moved down here, and a friend of mine from
 Yeah, I know. And
 
 [01:11:21] Caller 1 (Dean):  
-Literally, this girl from probably a state of a party about thirty or forty people. For some reason, we just kind of hooked into each other and started talking.
+Literally, this girl from probably a state of a party about 30 or 40 people. For some reason, we just kind of hooked into each other and started talking.
 
 [01:11:29] Unknown Speaker 4:  
 It has,
@@ -2014,7 +2014,7 @@ Okay. Antichrist on the road to or from your home. Boom, boom. Then it says, "Di
 Give me another one.
 
 [01:46:11] Caller 16:  
-It mentions down here. I've come to. I got like seventeen, eighteen pages of material. And the gist of it comes out that it's telling me about this character that it calls Vernon, that is on its way, And he's a very evil character, and that we're supposed to watch for a half moon symbol.
+It mentions down here. I've come to. I got like 17, 18 pages of material. And the gist of it comes out that it's telling me about this character that it calls Vernon, that is on its way, And he's a very evil character, and that we're supposed to watch for a half moon symbol.
 
 [01:46:38] Art Bell:  
 Have you considered cutting and running and screaming?

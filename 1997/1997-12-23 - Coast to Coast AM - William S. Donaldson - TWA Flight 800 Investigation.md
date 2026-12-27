@@ -158,7 +158,7 @@ All right. Now, it's almost laughable. When I got to the data on the flight data
 Now wait a minute. We're talking about now the flight data recorder. All right. Now, well, the last line was lined out.
 
 [00:25:50] William S. Donaldson:  
-Right. What they did, I mean, you can see the aircraft performance and all kinds of things. It shows the altitude readout. It shows the attitude of the airplane. It shows all about fifteen or twenty items. And as the aircraft goes along, every second there's a data block recorded in all these different categories.
+Right. What they did, I mean, you can see the aircraft performance and all kinds of things. It shows the altitude readout. It shows the attitude of the airplane. It shows all about 15 or 20 items. And as the aircraft goes along, every second there's a data block recorded in all these different categories.
 
 [00:26:14] Art Bell:  
 Gotcha.
