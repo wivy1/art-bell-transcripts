@@ -1076,7 +1076,7 @@ All right, I've got some people that would like to talk to you, but I've got als
 Yes.
 
 [01:21:14] Art Bell:  
-Here's one from Sunnyvale, California, named Bruce, who says, "You know, maybe I've watched too many X-Files movies series. Maybe I'm too cynical. But could Al's memory be the result of hallucinations brought on by drugs or other artificial influence, unknowingly given to him?
+Here's one from Sunnyvale, California, named Bruce, who says, "You know, maybe I've watched too many X-Files movies series. Maybe I'm too cynical. But could Al's memory be the result of hallucinations brought on by drugs or other artificial influence, unknowingly given to him?"
 
 [01:21:35] Al Bielek:  
 Well, it's a good question and a fair question. The answer to that is no. A, I've never been on drugs, the booze, and the tar, isn't that sort of thing? Number two, a number of people have identified me as Ed Cameron. One was, I said, the same Mister Allen Bachelor, who, on a conference call quite some years ago in '91, never having met him personally, on a conference call because he knew a lot about the Philadelphia Experiment and Preston Nichols set it up, he identified me eventually as Ed Cameron from my voice.

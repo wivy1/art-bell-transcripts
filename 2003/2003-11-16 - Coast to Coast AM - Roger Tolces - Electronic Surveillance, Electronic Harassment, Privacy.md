@@ -826,7 +826,7 @@ My guest is Roger Tolces, and he's in the business of bugs. If not planting them
 Yeah, you want to take a minute and talk about some computer stuff that just happened here at this PI convention?
 
 [01:07:09] Art Bell:  
-I do, but I have a computer-related question, and I was going to hesitate to ask it because I didn't know whether you covered that or not. But may I ask it? Vicky B. says, "Hey Art, please ask your guests. For about five months now, my ZoneAlarm was reporting constant port scans from an IP address assigned to the Department of Defense. Should I be concerned?
+I do, but I have a computer-related question, and I was going to hesitate to ask it because I didn't know whether you covered that or not. But may I ask it? Vicky B. says, "Hey Art, please ask your guests. For about five months now, my ZoneAlarm was reporting constant port scans from an IP address assigned to the Department of Defense. Should I be concerned?"
 
 [01:07:33] Roger Tolces:  
 The big white yes.

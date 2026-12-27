@@ -1145,7 +1145,7 @@ Yes.
 And gets restructured, and and that's that got Clif thinking. Gee, there's more to this technology than picking the all time high of Microsoft within three weeks.
 
 [01:00:41] Art Bell:  
-Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, "Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
+Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, "Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this?" When was that?
 
 [01:01:20] Clif High:  
 That was really in June. Some things started changing.

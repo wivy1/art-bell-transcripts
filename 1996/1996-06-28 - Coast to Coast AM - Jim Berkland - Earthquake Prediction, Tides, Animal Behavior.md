@@ -56,7 +56,7 @@ Really? And so you told him you explained.
 Oh sure, yeah, that was the only reason he stopped.
 
 [00:07:22] Art Bell:  
-All right, look, a couple of days ago, this is no kidding because I read it on the air, so it's documented in my tape replays. I began to get faxes from people, Jim, saying, "Hey, Art, have you noticed people being on edge? Have you noticed people being weirded out in the last couple of days? We're building towards something. Other people sending faxes saying the hair on the back of my neck is standing up. People are beginning to feel something, Jim's, you know, like something is upon us.
+All right, look, a couple of days ago, this is no kidding because I read it on the air, so it's documented in my tape replays. I began to get faxes from people, Jim, saying, "Hey, Art, have you noticed people being on edge? Have you noticed people being weirded out in the last couple of days? We're building towards something." Other people sending faxes saying the hair on the back of my neck is standing up. People are beginning to feel something, Jim's, you know, like something is upon us.
 
 [00:07:50] Jim Berkland:  
 This is similar to reports I've had many times in the past, and I have getting, I have been getting half a dozen in the last week. I think there is something to it. I had my own transient, an ocular transient. We get the zigzag lines, almost like I had my own seismogram inside my head, and lost visual acuity there for about 20 minutes. I had before. I've never related it to earthquakes before, but I'm going to pay attention to what happens in the next few days. Very much so.

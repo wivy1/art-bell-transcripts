@@ -479,7 +479,7 @@ Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the ho
 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages.
 
 [00:54:31] Art Bell:  
-And speaking of the Kingdom of Nye, there's a pretty good photograph up there on the website live studio cam right now. That fits the Kingdom of Nye. My guest Brad Steiger, and he'll be right back right now. All the lines are humming, of course, and we will get to the phones in due course. Brad Steiger is my guest, and here is a question for you, Brad. Dear Art, it says, "Is there a person with a very active imagination and life, and yet I've never experienced a ghost experience, a spiritual manifestation of some sort? Are there any public places that Brad might suggest where some sort of entity would likely drop by. Failing that, what could I offer as an invitation? That's from Ian in Tucson.
+And speaking of the Kingdom of Nye, there's a pretty good photograph up there on the website live studio cam right now. That fits the Kingdom of Nye. My guest Brad Steiger, and he'll be right back right now. All the lines are humming, of course, and we will get to the phones in due course. Brad Steiger is my guest, and here is a question for you, Brad. Dear Art, it says, "Is there a person with a very active imagination and life, and yet I've never experienced a ghost experience, a spiritual manifestation of some sort? Are there any public places that Brad might suggest where some sort of entity would likely drop by. Failing that, what could I offer as an invitation?" That's from Ian in Tucson.
 
 [00:56:29] Brad Steiger:  
 Well, so often I get quite the other query. Of course, how do I get rid of it?

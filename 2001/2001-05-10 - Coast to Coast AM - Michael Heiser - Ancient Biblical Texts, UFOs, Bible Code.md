@@ -1835,7 +1835,7 @@ Oh, I bet they are.
 Yeah. So, Art, I appreciate it, and if you know, if you keep us updated on that,
 
 [02:55:02] Art Bell:  
-I will do that. We'll have Richard C. Hoagland on tomorrow night with Mr. Livingston, and we're going to be talking about space tourism. But if there is any update to get on the Antarctic, we'll certainly get it. I don't know what to tell you about what's going on down there. I, as I said, I got this blistering letter or email that I let I read from the lady in the Antarctic. By the way, she wrote back and she said, "Oh my, was I surprised that you read my email on the air. Of course, I sent her an answer, and I said, "Look, I would really appreciate any real information you can give me, and I'd be glad to broadcast that as well as your blistering letter." And to date, I've received no answer. A wild card line, you're on the air. Hello.
+I will do that. We'll have Richard C. Hoagland on tomorrow night with Mr. Livingston, and we're going to be talking about space tourism. But if there is any update to get on the Antarctic, we'll certainly get it. I don't know what to tell you about what's going on down there. I, as I said, I got this blistering letter or email that I let I read from the lady in the Antarctic. By the way, she wrote back and she said, "Oh my, was I surprised that you read my email on the air." Of course, I sent her an answer, and I said, "Look, I would really appreciate any real information you can give me, and I'd be glad to broadcast that as well as your blistering letter." And to date, I've received no answer. A wild card line, you're on the air. Hello.
 
 [02:55:51] Caller 16:  
 Yes, sir. Art Bell.

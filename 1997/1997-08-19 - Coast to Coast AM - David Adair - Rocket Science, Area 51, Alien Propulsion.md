@@ -515,7 +515,7 @@ Fascinating. All right, hold tight, we're at the top of the hour, and we will be
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:41:46] Art Bell:  
-Good morning everybody. We're talking about space and we're just getting started. My guest is David Adair. He's a rocket scientist. We'll get back to him in a moment. It says, "No art, don't do it. Art rockets that blew up, broken bones, hang gliding. Don't try ultralights. Take it from an ex rocket builder. I used FFG grade gunpowder. An ex hang glider pilot. I flew ultralight products in Pacific Windcraft and ex ultralight pilot. With your record art, you will kill yourself. Have fun. Stay away from the trees and remember, ultralight engines love to quit working at very inappropriate times. Yeah, but I want to fly. Really, really, really want to fly. Here once again is David Adair. David. Hi.
+Good morning everybody. We're talking about space and we're just getting started. My guest is David Adair. He's a rocket scientist. We'll get back to him in a moment. It says, "No art, don't do it. Art rockets that blew up, broken bones, hang gliding. Don't try ultralights. Take it from an ex rocket builder. I used FFG grade gunpowder. An ex hang glider pilot. I flew ultralight products in Pacific Windcraft and ex ultralight pilot. With your record art, you will kill yourself. Have fun. Stay away from the trees and remember, ultralight engines love to quit working at very inappropriate times." Yeah, but I want to fly. Really, really, really want to fly. Here once again is David Adair. David. Hi.
 
 [00:42:45] David Adair:  
 Hey, Art.

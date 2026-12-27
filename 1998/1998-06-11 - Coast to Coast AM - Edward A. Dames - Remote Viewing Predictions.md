@@ -1373,7 +1373,7 @@ Hello. My name is Karen. I'm from Johnson City, Illinois. I have a theory. I'm n
 I think that those effects would be so minute compared to the Earth-Sun linkage that it would be infinitesimal compared to the Earth-Sun linkage.
 
 [04:19:35] Art Bell:  
-Somebody writes a pretty good question for you, here, before I go back to the phones and it is, "Ed, what should the average person, like myself, do in time of a major solar event. You know, people like Major Dames may have the money and resources to pack up and go live in a lava tube somewhere, with fresh water, but what about the typical middle class worker, in my case, a student, who is unable to just pack up and move off to some safe place with fresh water. Any suggestions?
+Somebody writes a pretty good question for you, here, before I go back to the phones and it is, "Ed, what should the average person, like myself, do in time of a major solar event. You know, people like Major Dames may have the money and resources to pack up and go live in a lava tube somewhere, with fresh water, but what about the typical middle class worker, in my case, a student, who is unable to just pack up and move off to some safe place with fresh water. Any suggestions?"
 
 [04:20:53] Edward A. Dames:  
 Yes! Anything that's deep: basements, very deep basements, mines, subway tunnels, any other tunnels like that. Take the water with you, water particularly because you'll need to be in there anywhere from, you know, I'm speculating, from two days to a week at a time and then you'll be able to pop back up.

@@ -982,7 +982,7 @@ Back now to Pat. Pat, are you there?
 Right here.
 
 [01:33:34] Art Bell:  
-Okay, I would like to let a couple of people who, you know, whenever we discuss this subject, Pat, I get a lot of very angry faxes saying, "Oh my God, you've bought into this whole UN business about the ozone, and it's such a lie. The American people are being lied to. It's the liberals trying to change our industrial nation into something else. And I'd like to give a couple of those people, if they want to, an opportunity to ask you a question or to challenge you.
+Okay, I would like to let a couple of people who, you know, whenever we discuss this subject, Pat, I get a lot of very angry faxes saying, "Oh my God, you've bought into this whole UN business about the ozone, and it's such a lie. The American people are being lied to. It's the liberals trying to change our industrial nation into something else." And I'd like to give a couple of those people, if they want to, an opportunity to ask you a question or to challenge you.
 
 [01:34:06] Pat:  
 Absolutely, bring them on.
