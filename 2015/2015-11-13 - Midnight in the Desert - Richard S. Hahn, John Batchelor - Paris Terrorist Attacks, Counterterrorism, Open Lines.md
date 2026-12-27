@@ -1309,19 +1309,49 @@ Prisons?
 Not one person. Not one person will jump that wall to get into our country.
 
 [01:48:05] Art Bell:  
-I thought you were going to go for a moat, maybe with you know fish.
+I thought you were going to go for a moat, maybe with-
+
+[01:48:08] Caller 15 (Spike):  
+No.
+
+[01:48:08] Art Bell:  
+You know, fish.
 
 [01:48:09] Caller 15 (Spike):  
-We taking we taking get rid of Gitmo.
+We take and-
+
+[01:48:11] Art Bell:  
+Piranha.
+
+[01:48:11] Caller 15 (Spike):  
+We take and get rid of Gitmo.
 
 [01:48:13] Art Bell:  
-I see. Well, Gitmo's on the way out anyway. You know, the president is slowly bringing all the Gitmo prisoners up into the U.S.
+I see. Well, Gitmo's on the way out anyway, you know.
+
+[01:48:15] Caller 15 (Spike):  
+Put ... inside ... walls.
+
+[01:48:17] Art Bell:  
+The president is slowly bringing all the Gitmo prisoners up into the U.S.
 
 [01:48:21] Caller 15 (Spike):  
-Yeah, well, take them and put them in the put them inside the wall, and they won't have anywhere to go. And we clean the we close the country, close it.
+Yeah, well, take them and put them inside the wall, and they won't have anywhere to go. And we clean the- We close the country. Close it.
 
 [01:48:34] Art Bell:  
-Well, France just closed. Shut the doors. It amazes me. Clean the country. I hear you. I've never heard of a country like France closing its borders. I guess it happens, but boy, that's pretty rare.
+Well, France just closed, you know.
+
+[01:48:35] Caller 15 (Spike):  
+Shut the doors.
+
+[01:48:37] Art Bell:  
+It amazed me. I-
+
+[01:48:37] Caller 15 (Spike):  
+Clean the country up.
+
+[01:48:39] Art Bell:  
+Yeah, I hear you. I've never heard of a country like France closing its borders. I guess it happens, but boy, that's pretty rare.
 
 [01:48:46] Caller 15 (Spike):  
 I'm not talking about France. I'm talking about the U.S. of A.

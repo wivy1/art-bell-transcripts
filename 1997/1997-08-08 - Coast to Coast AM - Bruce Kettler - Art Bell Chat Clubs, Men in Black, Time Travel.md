@@ -3149,46 +3149,52 @@ Well, no, Art, I have to disagree because it's never that we're depressed. It's 
 Yes,
 
 [02:27:01] Caller 22 (Dave):  
-There you know there were a few people that worked with us who they didn't joke around about it, but they were a little lighter. And he just gave him a look. And I mean, you're working with something that is passed on now. I'm not the type of person who believes that you know when you die, that's it.
+There you know there were a few people that worked with us who they didn't joke around about it, but they were a little lighter. And he just gave him a look. And I mean, you're working with something that is passed on now. I'm not the type of person who believes that you know when you die, that's it. But-
 
 [02:27:19] Art Bell:  
-But I'm not either.
+I'm not either.
 
 [02:27:19] Caller 22 (Dave):  
-I this I mean it was definitely this is
+I- This- I mean, it was definitely- This is, you know-
 
 [02:27:22] Art Bell:  
-that that
+That, that- The bod-
 
 [02:27:23] Caller 22 (Dave):  
-the body is not a shell,
+The body is not a shell.
 
 [02:27:24] Art Bell:  
-but that may be it for the body. In other words, or but
+But that may be it for the body. In other words, or-
 
 [02:27:28] Caller 22 (Dave):  
-this this is this is what represents the person. That's the thing that lots of people have to understand.
+But this is what represents the person. That's the thing that lots of people have to understand.
 
 [02:27:33] Art Bell:  
 I would change that to “it is what represented that person.”
 
 [02:27:36] Caller 22 (Dave):  
-Represented the person,
+Represented the person, yeah.
 
 [02:27:37] Art Bell:  
 Yeah.
 
 [02:27:38] Caller 22 (Dave):  
-But there is something that I didn't want to talk to you about that I had left in the email.
+But there is something that I did want to talk to you about that I had left in the email.
 
 [02:27:42] Art Bell:  
 Sure,
 
 [02:27:42] Caller 22 (Dave):  
-And that is that you had had some people on before that were talking about a change in weight
+And that is that you had had some people on before that were talking about a change in weight-
 
 [02:27:48] Art Bell:  
-at the moment of death. Actually, not just talking about. I finally encountered a doctor who sent me a legitimate, real study from I think it was 1907 or so. I've got it here somewhere, and they did very careful scientific measurements and absolutely proved there was a three-quarter ounce change in weight, which could not be accounted for by body bodily fluids, gases, or anything else at the instant of death.
+At the moment of death.
+
+[02:27:49] Caller 22 (Dave):  
+At the time of death.
+
+[02:27:50] Art Bell:  
+Actually, not just talking about. I finally encountered a doctor who sent me a legitimate, real study from I think it was 1907 or so. I've got it here somewhere, and they did very careful scientific measurements and absolutely proved there was a three-quarter ounce change in weight, which could not be accounted for by body bodily fluids, gases, or anything else at the instant of death.
 
 [02:28:23] Caller 22 (Dave):  
 Well, Art, I can tell you that they still do that today. It's
