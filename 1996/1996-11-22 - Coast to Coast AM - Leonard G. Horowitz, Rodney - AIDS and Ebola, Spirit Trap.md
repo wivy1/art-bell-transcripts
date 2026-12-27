@@ -101,13 +101,19 @@ Okay. So, do you remember his brother Ted Strecker had obtained through the Free
 That's correct. Yes.
 
 [00:09:18] Leonard G. Horowitz:  
-Okay. That was the document that drove Dr. Acker crazy. And when I found that document, I lived in denial for about eight months. I could not believe that this was a legitimate document.
+Okay. That was the document that drove Dr. Acker crazy. And when I found that document, I lived in denial, Art, for about eight months. I could not believe that this was a legitimate document.
 
 [00:09:30] Art Bell:  
-And
+Mm-hmm.
 
 [00:09:30] Leonard G. Horowitz:  
-Then after I was done the Deadly Innocence investigation, I finally curiosity got the better of me. I went back into Harvard's Countway Library where I did most of my postdoctoral research, and I began to dig. And what I did in my latest book, Emerging Viruses, AIDS, and Ebola, is I tracked that money. I tracked that document. That document is legitimate. I show you exactly where, out of the congressional record, it was pulled and made it made classified. I then show you where the money went. The money went to Litton Biometrics Research Laboratories, a subsidiary of the mega military weapons contracting firm Litton Industries. And I show you exactly what they did to take these this money and create numerous AIDS-like and Ebola-like viruses. I show you who did this, when they did it, how they did it, virtually every step of the way. And because most people can't imagine it, I literally reprinted the government contracts under which these types of viruses were developed, including how much the bioengineers were paid.
+And then after I was done the Deadly Innocence investigation, I finally curiosity got the better of me. I went back into Harvard's Countway Library where I did most of my postdoctoral research, and I began to dig. And what I did in my latest book, Emerging Viruses, AIDS, and Ebola, is I tracked that money. I tracked that document. That document is legitimate. I show you exactly where, out of the congressional record, it was pulled and made it made classified. I then show you where the money went. The money went to Litton Bionetics Research Laboratories, a subsidiary of the mega military weapons contracting firm Litton Industries.
+
+[00:10:14] Art Bell:  
+Mm-hmm.
+
+[00:10:15] Leonard G. Horowitz:  
+And I show you exactly what they did to take these this money and create numerous AIDS-like and Ebola-like viruses. I show you who did this, when they did it, how they did it, virtually every step of the way. And because most people can't imagine it, I literally reprinted the government contracts under which these types of viruses were developed, including how much the bioengineers were paid.
 
 [00:10:35] Art Bell:  
 Doctor, backtracking for just one second, I've never heard. How did Doctor Acker get infected?
@@ -119,28 +125,46 @@ He got infected. I believe 1985. He was had a sex partner who was HIV positive, 
 I see. Fascinating. Let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
 
 [00:11:38] Leonard G. Horowitz:  
-Well, what that means is that's exactly what I learned. What they did to the monkeys is they, and when I say they, I'm talking about now the famed or infamous Dr. Robert Gallo, the alleged discoverer of the AIDS virus
+Well, what that means is that's exactly what I learned. What they did to the monkeys is they, and when I say they, I'm talking about now the famed or infamous Dr. Robert Gallo,
+
+[00:11:50] Art Bell:  
+Mm-hmm.
+
+[00:11:51] Leonard G. Horowitz:  
+the alleged discoverer of the AIDS virus in 1984.
 
 [00:11:53] Art Bell:  
-In 1984. Yes.
+Yes.
 
 [00:11:53] Leonard G. Horowitz:  
-And co-investigators Robert King Herrera, Adamson, Stringer, Yang, as well as John Landon at Lytton Biometrics Research Laboratories, they took monkeys, various types of monkeys, rhesus monkeys, wooly monkeys, and they took monkey viruses like SB40, Simian Virus 40, which was the 40th monkey virus ever discovered, and other monkey viruses which were humanly benign, or at least considered at that time to be humanly benign. Although we now know, and we have evidence to suggest that people who said that they caused cancer were defunded and demoted and demoralized. But at any rate, they took these monkeys' viruses, and they recombined them with virtually every animal cancer virus under the sun. They recombine them, for example, with feline leukemia virus RNA, chicken leukemia sarcoma virus RNA, that caused immune suppression, wasting, and death. The cat leukemia caused a laundry list of symptoms, virtually identical to what AIDS patients suffer from.
+And co-investigators Robert King and Herrera, Adamson, Stringer, Yang, as well as John Landon at Litton Bionetics Research Laboratories, they took monkeys, various types of monkeys, rhesus monkeys, wooly monkeys, and they took monkey viruses like SB40, Simian Virus 40, which was the 40th monkey virus ever discovered,
+
+[00:12:17] Art Bell:  
+Mm-hmm.
+
+[00:12:18] Leonard G. Horowitz:  
+and other monkey viruses which were humanly benign, or at least considered at that time to be humanly benign. Although we now know, and we have evidence to suggest that people who said that they caused cancer were defunded and demoted and demoralized. But at any rate, they took these monkeys' viruses, and they recombined them with virtually every animal cancer virus under the sun. They recombine them, for example, with feline leukemia virus RNA, chicken leukemia sarcoma virus RNA, that caused immune suppression, wasting, and death. The cat leukemia caused a laundry list of symptoms, virtually identical to what AIDS patients suffer from.
 
 [00:12:59] Art Bell:  
 What were they ostensibly trying to do? I mean, surely they were not trying to create something horrible, even if it ended up that way. The purpose of their research, stated at least, must have been something positive.
 
 [00:13:12] Leonard G. Horowitz:  
-Yes, indeed. I would say that 98% of the people, in fact, even Dr. Robert Galer, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published any at all thought that it would have gotten out accidentally or by intent. But what they were doing, they were under four different types of contracts. The first, as I mentioned, was Department of Defense biological weapons development. They believed that the Russians were going to get ahead of us, and for national security reasons, they developed these types of viruses for germ warfare.
+Yes, indeed. I would say that 98% of the people, in fact, even Dr. Robert Galer, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published had he at all thought that it would have gotten out accidentally or by intent.
+
+[00:13:33] Art Bell:  
+Mm-hmm.
+
+[00:13:34] Leonard G. Horowitz:  
+But what they were doing, they were under four different types of contracts. The first, as I mentioned, was Department of Defense biological weapons development. They believed that the Russians were going to get ahead of us, and for national security reasons, they developed these types of viruses for germ warfare.
 
 [00:13:47] Art Bell:  
 Can't have an AIDS gap, huh?
 
 [00:13:48] Leonard G. Horowitz:  
-Right, exactly. And when I tell you who ordered these viruses, you're going to be like appalled. You know, it'll be unbelievable. We'll go into the social political background. I hope we have time
+Right, exactly. And when I tell you who ordered these viruses, you're going to be like appalled. You know, it'll be unbelievable. We'll go into the social political background. I hope we have time for that.
 
 [00:14:01] Art Bell:  
-For that. Oh yes.
+Oh yes.
 
 [00:14:01] Leonard G. Horowitz:  
 But then they were also developing these viruses because for the National Cancer Institute, number one, they were still interested in evaluating. in in evaluating the cancer virus cancer theory, it still was not determined determined definitively that cancer viruses cause cancer in humans. They knew this to be true for animals, and so during the 1960s, during what was called the special virus cancer program.
@@ -173,10 +197,10 @@ There's no doubt in my mind. As a matter of fact, I was privileged to be the fir
 How did it get loose?
 
 [00:15:40] Leonard G. Horowitz:  
-Most plausibly during the 1974 experimental hepatitis B vaccine that was administered simultaneously to 200,000 human subjects in New York City and Central Africa. In New York City, the subjects were Willowbrook State School mentally retarded children, gay men in New York City, and blacks in Central Africa, Eastern Zaire, Northwest
+Most plausibly during the 1974 experimental hepatitis B vaccine that was administered simultaneously to 200,000 human subjects in New York City and Central Africa. In New York City, the subjects were Willowbrook State School mentally retarded children, gay men in New York City, and blacks in Central Africa, Eastern Zaire, Northwest Uganda.
 
 [00:16:09] Art Bell:  
-Uganda. Mm-hmm. So, that you're saying it really it did get out by accident.
+Mm-hmm. So, that you're saying it really it did get out by accident.
 
 [00:16:16] Leonard G. Horowitz:  
 I'm no, I can't conclude that. Here's I conclude that that it's highly plausible. First of all, this is what I conclude. I conclude they're definitely not natural. These are undoubtedly laboratory creations, and I cite all the evidence. And the evidence is overpowering and overwhelming. It's obvious to anybody who looks, gives it a fair shake.
@@ -236,10 +260,10 @@ Really?
 Yeah.
 
 [00:20:03] Art Bell:  
-I interviewed Dr. Deutsberg.
+I interviewed Dr. Duesberg.
 
 [00:20:06] Leonard G. Horowitz:  
-Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS.
+Yeah. Well, see, Dr. Duesberg, I can tell you some fascinating things about Dr. Duesberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with Litton Bionetics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS.
 
 [00:20:51] Art Bell:  
 Do you agree with him?
@@ -987,7 +1011,13 @@ That's a good question. I mean, all right, we're going to talk about the hot zon
 Well, yes. I want to get as many calls as I can in. Okay,
 
 [01:19:50] Leonard G. Horowitz:  
-Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Lytton Biodynamics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in a bowl of viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pirate and a black co-pirate, and if the two had guns or knives, they would have killed each other. Again, you have all these themes are very, very subtle. What did you have last week? Texaco, not letting black people into bathrooms. Why do you think these are constantly coming out? It's because there is an agenda. The media is largely controlled.
+Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Litton Bionetics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in Ebola viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pilot and a black co-pilot,
+
+[01:21:05] Art Bell:  
+Sure.
+
+[01:21:05] Leonard G. Horowitz:  
+and if the two had guns or knives, they would have killed each other. Again, you have all these themes are very, very subtle. What did you have last week? Texaco, not letting black people into bathrooms. Why do you think these are constantly coming out? It's because there is an agenda. The media is largely controlled.
 
 [01:21:27] Art Bell:  
 Is it controlled or is it just a sort of a herd instinct type thing? In other words, I think a lot of the media has become lazy, and they just rip and read these days, and they are reading what is being given to them.

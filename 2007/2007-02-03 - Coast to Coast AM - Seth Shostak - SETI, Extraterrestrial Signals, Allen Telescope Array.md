@@ -36,13 +36,19 @@ Okay. Well, if people have not heard of him before, he's probably the most well-
 Yeah, I would say Edgar Cayce is probably the most well-known.
 
 [00:15:32] Caller 1 (David):  
-Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January 3rd, is my little brother's birthday, and I was talking to him.
+Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January 3rd, is my little brother's birthday, and I was talking to somebody that-
 
 [00:15:54] Art Bell:  
-And that mean. And what does all that mean?
+And that mean- and what does all that mean?
 
 [00:15:56] Caller 1 (David):  
-Well, that's what I'm getting into right now. I was talking to somebody that knows a little bit more than I do about the whole subject of astrology and zodiacs and things like that. And there she was explaining to me that Pisces is the 12th zodiac, which I didn't know exactly how that worked. But she said that when you're a Pisces, you have been each zodiac through one life already, and I want to know what you know about that. I've been looking on the internet, I just can't seem to find what I'm looking for.
+Well, that's what I'm getting into right now. I was talking
+
+[00:15:58] Art Bell:  
+Okay.
+
+[00:15:59] Caller 1 (David):  
+to somebody that knows a little bit more than I do about the whole subject of astrology and zodiacs and things like that. And there she was explaining to me that Pisces is the 12th zodiac, which I didn't know exactly how that worked. But she said that when you're a Pisces, you have been each zodiac through one life already, and I want to know what you know about that. I've been looking on the internet, I just can't seem to find what I'm looking for.
 
 [00:16:23] Art Bell:  
 I'm not clear on what you're looking for.

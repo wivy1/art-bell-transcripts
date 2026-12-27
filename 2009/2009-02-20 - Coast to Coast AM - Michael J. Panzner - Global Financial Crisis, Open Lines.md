@@ -400,7 +400,13 @@ Yes, the win side is I still have a lot of that from the Y2K, and I still have p
 You probably are. Good for you. If things get really rough, sir, really rough, how do you think the American people will behave?
 
 [00:38:58] Caller 7 (Tommy):  
-Badly, very badly. Just like they normally do when there's a local disaster.
+Badly, very badly.
+
+[00:39:01] Art Bell:  
+Yeah.
+
+[00:39:01] Caller 7 (Tommy):  
+Just like they normally do when there's a local disaster. They start-
 
 [00:39:06] Art Bell:  
 I had a friend the other day. I won't name him, who went and tried to buy a gun, a Glock, and he actually was successful. But they said they had, I forget, thousands and thousands on back order, and so across the nation, people are buying guns in a volume they never have previously. So, I guess they see something coming.

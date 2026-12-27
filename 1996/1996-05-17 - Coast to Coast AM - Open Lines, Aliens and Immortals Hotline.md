@@ -988,16 +988,16 @@ If there's intelligent life out there, you know they'll be listening.
 I think KFAB on a regular basis goes right over the pole.
 
 [00:57:34] Caller 14 (John):  
-That's right. Hey, I can't believe I'm talking to you. The reason why I'm calling is you wanted somebody to call and confirm that Bob Freeman.
+That's right. Hey, I can't believe I'm talking to you. The reason why I'm calling is you wanted somebody to call and confirm that about the Freemen.
 
 [00:57:43] Art Bell:  
 Oh yes.
 
 [00:57:44] Caller 14 (John):  
-And I did hear it on CBS News an hour ago, and it is true. And they're also talking about there's children there that. In
+And I did hear it on CBS News an hour ago, and it is true. And they're also talking about there's children there that-
 
 [00:57:58] Art Bell:  
-Bo Gritz said this.
+And Bo Gritz said this?
 
 [00:58:00] Caller 14 (John):  
 What's that?
@@ -1021,7 +1021,7 @@ Well, we've got a whole different situation on our hands. If that's true,
 Yeah. So I don't know how this is going to turn out. It's almost like you know, what are we going to do? Just sit out here and wait for them? But they don't want it to be another Waco.
 
 [00:58:46] Art Bell:  
-No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First-time caller line, you're on the air. Hi.
+No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime. At Waco, no matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Gritz, then I would be more inclined to believe it. Not because I'm a Bo Gritz follower or fan necessarily, but because Bo Gritz would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it gives it, in a sense, more credibility. And I hope that it's not true. If it is, it really, really does change things. First-time caller line, you're on the air. Hi.
 
 [01:00:08] Caller 15 (Laurie):  
 Hi, Art.
