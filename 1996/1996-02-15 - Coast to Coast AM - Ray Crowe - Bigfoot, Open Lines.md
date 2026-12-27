@@ -688,7 +688,7 @@ Yes.
 Great, and what? And-
 
 [01:26:17] Art Bell:  
-And then I'll let, of course, Doctor Begich go ahead and expand for those who haven't heard it. A lot of people out there on what Harp is.
+And then I'll let, of course, Doctor Begich go ahead and expand for those who haven't heard it. A lot of people out there on what HAARP is.
 
 [01:26:23] Caller 4 (John):  
 Great. Well, Art, I sure enjoy your show, and thanks for taking my call.

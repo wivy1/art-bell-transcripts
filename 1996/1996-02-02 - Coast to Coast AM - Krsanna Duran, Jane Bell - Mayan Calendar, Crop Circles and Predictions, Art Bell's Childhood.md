@@ -1483,7 +1483,7 @@ I'm doing all right. Just want to say hi to all my buddies out there.
 Okay.
 
 [01:54:08] Caller 8 (Spectrum):  
-The harp project.
+The HAARP project.
 
 [01:54:09] Art Bell:  
 Yes.
@@ -1555,7 +1555,7 @@ Yeah, this is Dave in Arkansas.
 Hello, Dave.
 
 [01:55:12] Caller 9 (Dave):  
-I guess someone just answered my question. I was a little curious if maybe Harp was owned by the petroleum company, and they're creating the cold weather to drive up the heating oil prices to make a bundle, but I guess so.
+I guess someone just answered my question. I was a little curious if maybe HAARP was owned by the petroleum company, and they're creating the cold weather to drive up the heating oil prices to make a bundle, but I guess so.
 
 [01:55:24] Art Bell:  
 Well, apparently so. I guess everybody's going to think that, and if I were to say no, it's not true, they would say, "Oh, yes, it is."

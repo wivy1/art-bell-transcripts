@@ -1580,10 +1580,10 @@ I was. I'm a fairly new listener.
 Yes, sir.
 
 [01:45:43] Caller 19:  
-I just started listening to you the past couple weeks, and I really enjoy your show. I listen to every day I go to work. Thank you. I wanted. I was curious because I heard you mention HARP a couple times. What is HARP?
+I just started listening to you the past couple weeks, and I really enjoy your show. I listen to every day I go to work. Thank you. I wanted. I was curious because I heard you mention HAARP a couple times. What is HAARP?
 
 [01:45:54] Art Bell:  
-It is a special government project underway in Alaska to actually heat the ionosphere with two stated goals: to improve communications, ha ha ha, and to map underground bunkers and tunnels. That's HARP.
+It is a special government project underway in Alaska to actually heat the ionosphere with two stated goals: to improve communications, ha ha ha, and to map underground bunkers and tunnels. That's HAARP.
 
 [01:46:14] Caller 19:  
 Okay, I was kind of curious about that.
@@ -2162,7 +2162,7 @@ Are you pulling my leg?
 Yes.
 
 [02:11:13] Caller 28:  
-Okay. Good. I have some questions about. First of all, caller here. Well, on my radio, just earlier asked about HARP. Yes, is that an acronym?
+Okay. Good. I have some questions about. First of all, caller here. Well, on my radio, just earlier asked about HAARP. Yes, is that an acronym?
 
 [02:11:29] Art Bell:  
 Yes, it is.
@@ -2621,7 +2621,7 @@ Just bought the book, The Art of Talk. Read it, liked it, and keep up the good w
 Thank you, my friend. Take care. Well, it was a good, bluntly honest book. The repercussions for me for writing that book are going to continue forever. Tell you right now. So many people, so unhappy with me. But let me give you a piece of advice. They say that everybody's got one good book in them. Isn't that what they say? The old expression. Well, that was my one good book. But if you ever get a chance to write yours, do yourself a favor. And I went into a great quandary about my book. How should I write it? Should I tell the truth or should I sort of gloss over some things? Let's put it that way. And I decided I was going to tell the truth, nothing but the truth, and some people totally, utterly freaked out. You know, I'm not an angel. I wrote the truth, and as a matter of fact, one lady, I think I told you this last week. One lady sent my book back to me, and she said this would never stay on a Christian's coffee table. Well, it's the only one that anybody ever sent back, and then somebody said, why don't you donate it to the local public library? And I think that's exactly what I'm going to do. I'm going to donate it to the Pahrump Library. That's what. As a matter of fact, maybe we'll get that done in the next couple of days. Get it over there to the library. But she did send it back. Now, look, if you want a copy of my book, you can get it, and/or my audio book. I did the voice for my own audio book. It was like I had to relive the whole thing. The number to call to order the book, you can get it on the internet. Actually, order it there, or call 1-800-864-7991. It is called The Art of Talk, and you really will enjoy it. 1-800-864-7991. Just prepare yourself for the absolute truth. That's all. Be shocked, not. It's the bottom of the hour. We're going to break here. We'll be right back with more.
 
 [02:30:33] Art Bell:  
-Good morning, everybody. I'm Art Bell, and by the way, if you can hear us way out there somewhere, we do have an international number up and running and available for you. I could find that number, what you do is you get hold of the AT&T operator in whatever country you happen to be in. And why can't I ever find what I want to find? I keep losing things. Well, anyway, I'll dig it out. We do have an international line. I just don't happen to have the number handy because I've got so much stuff up here. Ah, here it is. You get hold of the AT&T USA direct access number for your country, and then call us. Dial that, and then call 800-893-0903, that's 800-893-0903. And HARP, the acronym HARP is High Frequency Active Oral Research Project. Thank you. But you know, when you think about it, it is not a hyphenated. High frequency is not a hyphenated word. Therefore, it ought to be actually the HF A A R P. Huh? HF A A R P. But that sounds more like a senior citizens organization. West of the Rockies, you're on the air. Hello.
+Good morning, everybody. I'm Art Bell, and by the way, if you can hear us way out there somewhere, we do have an international number up and running and available for you. I could find that number, what you do is you get hold of the AT&T operator in whatever country you happen to be in. And why can't I ever find what I want to find? I keep losing things. Well, anyway, I'll dig it out. We do have an international line. I just don't happen to have the number handy because I've got so much stuff up here. Ah, here it is. You get hold of the AT&T USA direct access number for your country, and then call us. Dial that, and then call 800-893-0903, that's 800-893-0903. And HAARP, the acronym HAARP is High Frequency Active Oral Research Project. Thank you. But you know, when you think about it, it is not a hyphenated. High frequency is not a hyphenated word. Therefore, it ought to be actually the HF A A R P. Huh? HF A A R P. But that sounds more like a senior citizens organization. West of the Rockies, you're on the air. Hello.
 
 [02:32:08] Caller 34:  
 Hi. All right. I had a couple comments about the technology and how you've been talking. People have been thinking of it as evil.

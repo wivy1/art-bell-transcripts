@@ -1285,13 +1285,13 @@ Hi, Art. This is a killer show tonight.
 Glad you're enjoying it.
 
 [01:58:40] Caller 10:  
-Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and harp. Is it a person to stop these changes, or to accelerate them, or what?
+Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and HAARP. Is it a person to stop these changes, or to accelerate them, or what?
 
 [01:58:51] Art Bell:  
-It is a good question. Where are you? Well, we devoted a whole issue to our. Hold on a second, Doctor. Where are you, caller? Scottsdale, Arizona. All right, good. We did a whole show on harp the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about harp, Doctor?
+It is a good question. Where are you? Well, we devoted a whole issue to our. Hold on a second, Doctor. Where are you, caller? Scottsdale, Arizona. All right, good. We did a whole show on HAARP the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about HAARP, Doctor?
 
 [01:59:13] Dr. Rod Lewis:  
-I know quite a bit about it. In fact, I've spoken with Doctor Begich. We discussed it. He's very conversant, very well versed in harp. He knows considerably more than I do. He's probably the leading expert. But we did a issue on harp back in January. We were one of the first publications to come out with very comprehensive information about Harp. It's a very interesting project, and we're not sure what to make out of it. We don't really know the reason that it exists, other than to say we are quite concerned. Again, they may be dealing with things that they don't know what the long-term impact. Anytime you start messing with the weather and heating the ionosphere, there may be some things unexpectedly that may happen.
+I know quite a bit about it. In fact, I've spoken with Doctor Begich. We discussed it. He's very conversant, very well versed in HAARP. He knows considerably more than I do. He's probably the leading expert. But we did a issue on HAARP back in January. We were one of the first publications to come out with very comprehensive information about HAARP. It's a very interesting project, and we're not sure what to make out of it. We don't really know the reason that it exists, other than to say we are quite concerned. Again, they may be dealing with things that they don't know what the long-term impact. Anytime you start messing with the weather and heating the ionosphere, there may be some things unexpectedly that may happen.
 
 [02:00:00] Art Bell:  
 Well, are they doing that? Are they messing, as you put it, with the weather?

@@ -2555,7 +2555,7 @@ Yeah, yeah, I know.
 So that's basically it.
 
 [02:53:10] Art Bell:  
-All right, sir. Thank you very much. Dr. Nick Begich has been on my program many times in the past discussing Harp, and I suppose it's about time we got an update. Wildcard line, you're on the air. Hi.
+All right, sir. Thank you very much. Dr. Nick Begich has been on my program many times in the past discussing HAARP, and I suppose it's about time we got an update. Wildcard line, you're on the air. Hi.
 
 [02:53:23] Caller 23 (Randy):  
 Good morning, Art. This is Randy from Mountlake Terrace, Washington.

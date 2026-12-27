@@ -1520,7 +1520,7 @@ Great.
 So,
 
 [01:50:34] Art Bell:  
-Okay, thank you very much for the call. Sure, I've heard of it. As I say, and I now repeat, we did a four-hour interview with Doctor Nick Begich on harp. We'll be right back. East of the Rockies, you're on the air.
+Okay, thank you very much for the call. Sure, I've heard of it. As I say, and I now repeat, we did a four-hour interview with Doctor Nick Begich on HAARP. We'll be right back. East of the Rockies, you're on the air.
 
 [01:50:54] Caller 26:  
 Yes. Good morning, Mister Bell.

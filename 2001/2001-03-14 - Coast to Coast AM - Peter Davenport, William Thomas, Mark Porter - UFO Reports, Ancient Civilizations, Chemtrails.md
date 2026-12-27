@@ -1335,7 +1335,7 @@ Good morning, Art. Good morning, Will. My name is Mark, and I'm in Newport, Oreg
 Yes, sir.
 
 [02:35:01] Caller 11 (Mark):  
-I wanted to say something before I ask my question, and I'll get off the line and listen to the answer. I just wanted to. I'm kind of shocked at what Bush is going back on and taking care of the pollution, and I urge everybody to get up tomorrow morning and call whoever and do something about it, your congressman or whatever, and just keep on that. My question is, I'm not a scientist, but I'm wondering if the aluminum could just be part of the equation, and if it can be manipulated by, say, Harp or anything else, and be part of a scenario, since it took a lot more than one thing to mess up the planet.
+I wanted to say something before I ask my question, and I'll get off the line and listen to the answer. I just wanted to. I'm kind of shocked at what Bush is going back on and taking care of the pollution, and I urge everybody to get up tomorrow morning and call whoever and do something about it, your congressman or whatever, and just keep on that. My question is, I'm not a scientist, but I'm wondering if the aluminum could just be part of the equation, and if it can be manipulated by, say, HAARP or anything else, and be part of a scenario, since it took a lot more than one thing to mess up the planet.
 
 [02:35:29] Art Bell:  
 All right, Will.
