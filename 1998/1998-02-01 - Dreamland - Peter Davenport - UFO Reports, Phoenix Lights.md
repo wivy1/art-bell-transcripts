@@ -80,10 +80,16 @@ That'll be fine.
 Listen, give me a little clue about what you were talking about with respect to Phoenix.
 
 [00:05:38] Peter Davenport:  
-Yeah. It's very important when analyzing anything to have sort of a broad scope of what's going on elsewhere that possibly may be related to the primary incident. There were certain things that it took us months to discover that perhaps were taking place across the United States in the reconnaissance forces, with regard to Cheyenne Mountain, and the security level or the level of military preparedness that may have been declared that night, one of the things I'm going to do is request of our listeners: Are you
+Yeah. It's very important when analyzing anything to have sort of a broad scope of what's going on elsewhere that possibly may be related to the primary incident. There were certain things that it took us months to discover that perhaps were taking place across the United States in the reconnaissance forces, also with regard to Cheyenne Mountain,
+
+[00:06:03] Art Bell:  
+Cheyenne Mountain.
+
+[00:06:04] Peter Davenport:  
+And the security level or the level of military preparedness that may have been declared that night, one of the things I'm going to do is request of our listeners
 
 [00:06:15] Art Bell:  
-Talking about the DEFCON level?
+Are you talking about the DEFCON level?
 
 [00:06:17] Peter Davenport:  
 The DEFCON level, the defense condition. It is our belief that
@@ -119,7 +125,7 @@ Okay.
 The third incident of interest, and we have not been able to confirm this either, but it comes to us from what appears to be a reliable source, is that U.S. military forces were put on an elevated state of military readiness on the night of the 13th of March, 1997. That was the same night, of course, that the sightings occurred over Arizona.
 
 [00:11:02] Art Bell:  
-In elevated state of alert.
+An elevated state of alert.
 
 [00:11:03] Peter Davenport:  
 Not only an elevated state of alert, but it is reported to us unconfirmed again that they went from a normal DEFCON five, defense condition five, which is normal peacetime state of alert to a DEFCON three state of readiness.
@@ -185,7 +191,7 @@ There is another Cheyenne Mountain story that broke. Oh, I don't know, a month o
 I have. I've seen it on the internet, Art.
 
 [00:15:12] Art Bell:  
-There you are. There you are. So that would be another one that I would like to have confirmed. If anybody has any information about that at all, I would have them contact you, and we will give that number out here shortly. So, the Cheyenne Mountain went to a higher DEFCON status. Is the story? What a coincidence, Peter.
+There you are. There you are. So that would be another one that I would like to have confirmed. If anybody has any information about that at all, I would have them contact you, and we will give that number out here shortly. So, the Cheyenne Mountain went to a higher DEFCON status, is the story. What a coincidence, Peter.
 
 [00:15:32] Peter Davenport:  
 Well, those are the first three of four coincidences. The fourth one is what I consider to be the bone crusher. If in fact it's true, and again I say I am. This is surmise on my part, but the same night that the incident occurred over Arizona, 13th of March, we're talking about again, was the very night that President Clinton injured his knee to the degree that he required extensive surgery the next morning.
@@ -955,22 +961,232 @@ Bye.
 All right. There you go, ladies and gentlemen. That has never been heard in totality before, and as I said at the beginning, I think that it pretty well speaks for itself. So I will have no further comment, and you can absorb it. Hopefully, you got to record it. There is one other little item that I would like to play for you. You heard earlier tonight. You heard Peter suggest that the Air Force does not put up aircraft to go chase UFOs. That may not be totally correct, and I offer you the following that was sent to me to be able to play on the air, and I did once before. The following comes is a recording, again a raw recording, from Edwards Air Force Base in California. It was a night they were seeing things. Listen carefully.
 
 [00:54:49] Edwards Tape (recording):  
-When you first set, I used to see a blue light, and are you coming from north to south? North to south, right. North to south. This time from Edwards, right. They blinking red. I have another red light and green light combination in sight, moving very rapidly over the. I see it this time. I'm going to check with my radar to see if they have any movement there. Phoenix, sir. S R Lads here. Have you all had any reports of unknown flying objects over there? No, we haven't. Okay, I was wondering. We supposedly are having quite an invasion over here. What area? Our area? Ah, no, it's over around Victorville, Edwards. Then. I was wondering if any of your sites or any of your bunches over there called anything in. Yeah. Okay, fine. Thank you much. Right. Four of them at B. Yes, sir. Three on the bottom side, two up. Yes, sir. Counting that, there's four all together, sir. Two in a line, and there's three in a line. Yeah. The three in a line was on Westford. Another one was on. Okay, so up parallel with the right. Yeah. Is that what you're saying? Yeah, that's one. We use two antennas. Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the other beach? Yes. No, he came from the other beach. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're making them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder. I decided for me. Aircraft navigation lights do? Oh, yeah. It Well, definitely isn't for me.
+When you first set, I used to see a blue light.
+
+[00:54:54] Unknown Speaker 15 (recording):  
+And are you coming from north to south?
+
+[00:54:57] Unknown Speaker 16 (recording):  
+North to south?
+
+[00:54:58] Unknown Speaker 15 (recording):  
+Right.
+
+[00:54:59] Unknown Speaker 16 (recording):  
+North to south at this time from Edwards?
+
+[00:55:01] Unknown Speaker 15 (recording):  
+Right.
+
+[00:55:01] Unknown Speaker 16 (recording):  
+They blinking red?
+
+[00:55:04] Unknown Speaker 17 (recording):  
+I have another red light and green light combination in sight, moving very rapidly over the. I see it this time. I'm going to check with my radar to see if they have any movement there.
+
+[00:55:20] Unknown Speaker 18 (recording):  
+Phoenix, sir.
+
+[00:55:21] Unknown Speaker 19 (recording):  
+S R Lads here. Say, have you all had any reports of unknown flying objects over there?
+
+[00:55:28] Unknown Speaker 18 (recording):  
+No, we haven't.
+
+[00:55:28] Unknown Speaker 19 (recording):  
+Okay, I was wondering. We supposedly are having quite an invasion over here.
+
+[00:55:34] Unknown Speaker 18 (recording):  
+What area? Our area?
+
+[00:55:35] Unknown Speaker 19 (recording):  
+Ah, no, it's over around Victorville and Edwards there. I was wondering if any of your sites or any of your bunches over there called anything in.
+
+[00:55:44] Unknown Speaker 18 (recording):  
+No. Uh-uh.
+
+[00:55:45] Unknown Speaker 19 (recording):  
+Okay, fine. Thank you much.
+
+[00:55:47] Unknown Speaker 18 (recording):  
+Right.
+
+[00:55:47] Unknown Speaker 19 (recording):  
+Right.
+
+[00:55:49] Unknown Speaker 20 (recording):  
+Four of them at B.
+
+[00:55:51] Unknown Speaker 21 (recording):  
+Yes, sir.
+
+[00:55:52] Unknown Speaker 20 (recording):  
+Three on the bottom side, two up.
+
+[00:55:55] Unknown Speaker 21 (recording):  
+Yes, sir. Counting that, well, there's four all together.
+
+[00:55:58] Unknown Speaker 20 (recording):  
+Right.
+
+[00:55:58] Unknown Speaker 21 (recording):  
+There's two in a line, and there's three in a line.
+
+[00:56:01] Unknown Speaker 20 (recording):  
+Yeah.
+
+[00:56:01] Unknown Speaker 21 (recording):  
+The three in a line would run westward.
+
+[00:56:05] Unknown Speaker 20 (recording):  
+Uh-huh.
+
+[00:56:05] Unknown Speaker 21 (recording):  
+And the other one would run
+
+[00:56:06] Unknown Speaker 20 (recording):  
+Okay.
+
+[00:56:06] Unknown Speaker 21 (recording):  
+almost up parallel with the bright one.
+
+[00:56:09] Unknown Speaker 20 (recording):  
+Yeah.
+
+[00:56:09] Unknown Speaker 21 (recording):  
+Right. Is that what you're saying?
+
+[00:56:10] Unknown Speaker 20 (recording):  
+Yeah, that's one.
+
+[00:56:13] Edwards Tape (recording):  
+Will you do us a favor? Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the other beach? Yes. No, he came from the northeast. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're painting them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder.
+
+[00:57:06] Unknown Speaker 22 (recording):  
+Say, describe it for me.
+
+[00:57:07] Unknown Speaker 23 (recording):  
+Yeah, okay. It appears, I looked at it through the glasses, and at first appearance it looked just like a star.
+
+[00:57:15] Unknown Speaker 22 (recording):  
+Yeah.
+
+[00:57:16] Unknown Speaker 23 (recording):  
+And then it started, it was white, white and green. It's flashing white and green. And on what appears might be the bottom, I mean, it's not intermittent flashing.
+
+[00:57:32] Unknown Speaker 22 (recording):  
+I see. In other words, the light fades in and out, huh, rather than an abrupt flash?
+
+[00:57:36] Unknown Speaker 23 (recording):  
+It's just not flashing similar to what aircraft anti-collision lights do.
+
+[00:57:43] Unknown Speaker 22 (recording):  
+Oh, yeah.
+
+[00:57:44] Unknown Speaker 23 (recording):  
+It well, definitely isn't for me.
 
 [00:57:47] Art Bell:  
 Will they send an interceptor? Listen carefully.
 
-[00:57:51] Edwards Tape (recording):  
-It looks like they're half minutes around here. Let's see if we can dig up something. And it's definitely changed its color from white to red, or white to green, and red. I haven't checked it. It appears to move a lot closer to us. I haven't checked it with a glance. Is it getting brighter? Well, it appears to be quite a bit brighter. That's hard to tell sitting in a lighted room looking out a window at track on them, Kilo One Five Seven. They're heading west. They're this time approximately twenty miles west of Edwards at eleven five. There was a. We talked to center. They didn't have anything on it, but heading west through at 14 grand, and he had no joy on the center query. The bird. Let's see, I'm holding him now with the bird that flew through the area 50 miles west of Edwards. 50 west. Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO research back at Edwards is being very. The lieutenant is the UFO responsible officer in bed, three miles away. First sergeant, should tell you that he doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request? Edwards is saying he has no capability. Space ops going out and looking. We're painting lots there, and everybody's seeing. So, do you think we'll ever shake this lieutenant out of the pad and space ops see if he wants to request we go up, take a look? I've got some objects standing over Edwards at 11-5. Edwards is observing them from the ground. Two towers observing them and we're kind of on height and radar. They're flashing light green and red. Edwards is observing them. And we have a track on Kilo 157. They're heading west. At It might be. Well, they haven't raised him yet. They haven't called him. Well, I told him to hold off until I talk to you. Uh huh. The sergeant's reluctant to call him until he feels like he needs to, because it'll be three o'clock in the morning. Yeah. If he has such extreme everything on them. I think it'd be worthwhile if you give me a call. Yeah, that's my feeling too. Right. And then if he, probably in that area, you know, if he should request a scramble, we'd probably take one of the guardbirds. I'll do this up, I think. Yeah, that should be okay. Yeah. Right. All right,
+[00:57:51] Unknown Speaker 22 (recording):  
+It looks like they're half minutes around here. Let's see if we can dig up something.
+
+[00:57:55] Unknown Speaker 23 (recording):  
+And it's definitely changed its color from white to red, or white to green, and red.
+
+[00:58:01] Unknown Speaker 22 (recording):  
+Yeah, the red flash is strong enough to block out the rest of it to the naked eye, so it appears to be white, green to red. Can you get any form out of this thing, what it looks like?
+
+[00:58:12] Unknown Speaker 23 (recording):  
+I haven't checked it. It appears to move a lot closer to us since I checked it with the glasses.
+
+[00:58:19] Unknown Speaker 22 (recording):  
+Is it getting brighter or dimmer or what?
+
+[00:58:20] Unknown Speaker 23 (recording):  
+Pardon?
+
+[00:58:21] Unknown Speaker 22 (recording):  
+Is it getting brighter?
+
+[00:58:22] Unknown Speaker 23 (recording):  
+Well, it appears to be quite a bit brighter.
+
+[00:58:24] Unknown Speaker 22 (recording):  
+Yeah.
+
+[00:58:25] Unknown Speaker 23 (recording):  
+It's hard to tell sitting in a lighted room looking out a window at it.
+
+[00:58:39] Unknown Speaker 24 (recording):  
+I've got some objects painting over Edwards at 11-5. Edwards is observing them from the ground. Two towers observing them and we're carrying them on height and radar. They're flashing white, green and red. And we have a track on them, Kilo One Five Seven. They're heading west. They're this time approximately twenty miles west of Edwards at eleven five. There was a. We talked to center. They didn't have anything on it, but heading west through at 14 grand, and he had no joy on them. Center queried the bird. Let's see, I'm holding him now with the bird that flew through the area 50 miles west of Edwards.
+
+[00:59:29] Unknown Speaker 25 (recording):  
+50 west.
+
+[00:59:30] Unknown Speaker 24 (recording):  
+Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO research back at Edwards is being very. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request? Edwards is saying he has no capability. Space ops going out and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
+
+[01:00:27] Unknown Speaker 25 (recording):  
+It might be. Well, they haven't raised him yet, huh? They haven't called him?
+
+[01:00:32] Unknown Speaker 24 (recording):  
+Well, I told them to hold off until I talk to you.
+
+[01:00:35] Unknown Speaker 25 (recording):  
+Uh-huh.
+
+[01:00:36] Unknown Speaker 24 (recording):  
+The sergeant's reluctant to call him until he feels like he needs to, because it'll be three o'clock in the morning.
+
+[01:00:42] Unknown Speaker 25 (recording):  
+Yeah. If you have such a good paint and everything on them, I think it'd be worthwhile if you give him a call.
+
+[01:00:48] Unknown Speaker 24 (recording):  
+Yeah, that's my feeling too.
+
+[01:00:49] Unknown Speaker 25 (recording):  
+Right.
+
+[01:00:50] Unknown Speaker 24 (recording):  
+And then if he
+
+[01:00:51] Unknown Speaker 25 (recording):  
+Probably in that area, you know.
+
+[01:00:53] Unknown Speaker 24 (recording):  
+If he should request a scramble, we'd probably take one of the guardbirds. I'll do this up, I think.
+
+[01:01:02] Unknown Speaker 25 (recording):  
+Yeah, that should be okay.
+
+[01:01:03] Unknown Speaker 24 (recording):  
+Yeah.
+
+[01:01:04] Unknown Speaker 25 (recording):  
+Right.
+
+[01:01:04] Unknown Speaker 24 (recording):  
+Okay.
 
 [01:01:06] Art Bell:  
-There you are.
+All right, there you are.
 
-[01:01:07] Edwards Tape (recording):  
-All I'm giving you is special thirteen for an ace card. Okay, let's put special thirteen on one five seven. One five seven. All right, sir.
+[01:01:07] Unknown Speaker 26 (recording):  
+All I'm giving you is special thirteen for an ace card.
+
+[01:01:13] Unknown Speaker 27 (recording):  
+Okay, let's put special thirteen on one five seven. One five seven.
+
+[01:01:20] Unknown Speaker 26 (recording):  
+Okay, sir.
+
+[01:01:21] Unknown Speaker 27 (recording):  
+Right. Thank you.
 
 [01:01:24] Art Bell:  
-Right. Thank you. And so they scrambled and went up and took a look, and that's what occurred at Edwards. So if you have any question in your mind about whether or not the Air Force does respond to things that it sees when it paints them with radar, there you are. All right. Well, that has been quite an hour, and I hope many of you out there who are skeptical are sitting there at the moment, sort of shaking your head side to side in a bit of wonderment. Once again, from Seattle, Washington, here is Peter Davenport. Peter.
+And so they scrambled and went up and took a look, and that's what occurred at Edwards. So if you have any question in your mind about whether or not the Air Force does respond to things that it sees when it paints them with radar, there you are. All right. Well, that has been quite an hour, and I hope many of you out there who are skeptical are sitting there at the moment, sort of shaking your head side to side in a bit of wonderment. Once again, from Seattle, Washington, here is Peter Davenport. Peter.
 
 [01:01:58] Peter Davenport:  
 Hi, Art.
@@ -1051,25 +1267,25 @@ Okay.
 [01:09:44] Peter Davenport (recording):  
 What'd you see?
 
-[01:09:45] Unknown Speaker 15 (recording):  
+[01:09:45] Unknown Speaker 28 (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:35] Unknown Speaker 15 (recording):  
+[01:10:35] Unknown Speaker 28 (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:57] Unknown Speaker 15 (recording):  
+[01:10:57] Unknown Speaker 28 (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
 [01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
-[01:11:14] Unknown Speaker 15 (recording):  
+[01:11:14] Unknown Speaker 28 (recording):  
 Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball, and then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
@@ -1165,13 +1381,13 @@ Why don't I play a short one? A lot of people think that these UFOs do not appea
 [01:21:42] Art Bell:  
 All right.
 
-[01:21:43] Unknown Speaker 16 (recording):  
+[01:21:43] Unknown Speaker 29 (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
 [01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
-[01:22:14] Unknown Speaker 16 (recording):  
+[01:22:14] Unknown Speaker 29 (recording):  
 And they were dull lights. They were about maybe orange, yellow, but very dull, almost like a rust color. And they weren't flashing, and it was just kind of going, moving very slow across the sky. And it was going towards, I would say, maybe not east. Well, well, I would say east. It was just kind of moving really slow, and then it kind of went over this golf course that was just built around my area, and it's a really well, very illuminated golf course. And when it got to the lights, it just kind of disappeared. I couldn't see the lights anymore.
 
 [01:22:49] Peter Davenport:  
@@ -1205,7 +1421,7 @@ It's the National UFO Reporting Center, PO Box 45623. Next line is University St
 I understand. Once again, the National UFO Reporting Center, PO Box 45623, University Station, Seattle, Washington. And what's the zip code, please?
 
 [01:25:28] Peter Davenport:  
-The zip code is one four five,
+The zip code is 98145.
 
 [01:25:31] Art Bell:  
 98145\. Very good. All right, hold tight, Peter. We're at the bottom of the hour. We're going to come back if you have any more tape reports. We'll get those out and then go to the phones. How's that?
@@ -1222,7 +1438,7 @@ You from Jerry Glass, the State Section Director of MUFON in Riverside County, C
 Okay.
 
 [01:25:59] Art Bell:  
-He says, "Let me say on the outset, Peter Davenport buys the official story, but many within MUFON do not." On April ninth, Dr. Steven Greer was holding hearings in Washington, D.C. An A-10 was missing. Heaven's Gate debacle was taking place. Cheyenne Mountain was closed down. At the same time, an airliner traveling from Alaska to San Francisco spotted a gigantic UFO. It was sighted from the ground. A GOES-9 satellite picked up and photographed a UFO purported to be 25 miles in length. The satellite photo later said to be a computer glitch. However, it was picked up on the satellite's five different sensors, including heat seeking. Therefore, it could not have been an illusion. Best regards, Jerry Glass, State Section Director, MUFON, Riverside County, California.
+He says, "Let me say on the outset, Peter Davenport buys the official story, but many within MUFON do not. On April ninth, Dr. Steven Greer was holding hearings in Washington, D.C. An A-10 was missing. Heaven's Gate debacle was taking place. Cheyenne Mountain was closed down. At the same time, an airliner traveling from Alaska to San Francisco spotted a gigantic UFO. It was sighted from the ground. A GOES-9 satellite picked up and photographed a UFO purported to be 25 miles in length. The satellite photo later said to be a computer glitch. However, it was picked up on the satellite's five different sensors, including heat seeking. Therefore, it could not have been an illusion. Best regards, Jerry Glass, State Section Director, MUFON, Riverside County, California."
 
 [01:26:52] Peter Davenport:  
 Yeah, it's an interesting comment, and I would probably agree with a lot of what he says. I believe at this stage, Art, that the news that we broke over your program may have been in error on the GOES-9 satellite. I talked to the very engineer who built the satellite, who was quite familiar with the data telemetry system, and I am satisfied tentatively that that engineer knew exactly what he was talking about. And he, we stand corrected by what he has shared with us. It looks as though that was a data drop when the system does not send telemetry accurately because of a check in the system. It just drops that data, and it is my belief at this stage, without proof, that what we reported over Coast to Coast that night was probably an error, but it was based on four or five solid pieces of evidence with regard to sightings off the coast of California, a missing TR-1 or a U-2 reconnaissance aircraft. Whether that's confirmed or not, I don't know, but I don't believe one was lost. I'm not sure, but yeah, he makes the writer of that fax makes some very good points. There was a lot going on back in that time.
@@ -1239,73 +1455,73 @@ All right.
 [01:29:14] Peter Davenport (recording):  
 What happened?
 
-[01:29:16] Unknown Speaker 17 (recording):  
+[01:29:16] Unknown Speaker 30 (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
 [01:29:26] Peter Davenport (recording):  
 Mhm.
 
-[01:29:26] Unknown Speaker 17 (recording):  
+[01:29:26] Unknown Speaker 30 (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
 [01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
-[01:29:35] Unknown Speaker 17 (recording):  
+[01:29:35] Unknown Speaker 30 (recording):  
 It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
 
-[01:29:46] Unknown Speaker 17 (recording):  
+[01:29:46] Unknown Speaker 30 (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
 [01:29:53] Peter Davenport (recording):  
 Mhm.
 
-[01:29:53] Unknown Speaker 17 (recording):  
+[01:29:53] Unknown Speaker 30 (recording):  
 Like the brightest I'd seen.
 
 [01:29:55] Peter Davenport (recording):  
 Mhm.
 
-[01:29:56] Unknown Speaker 17 (recording):  
+[01:29:56] Unknown Speaker 30 (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:06] Unknown Speaker 17 (recording):  
+[01:30:06] Unknown Speaker 30 (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?
 
-[01:30:46] Unknown Speaker 17 (recording):  
+[01:30:46] Unknown Speaker 30 (recording):  
 You ever go to a rock and roll concert?
 
 [01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
-[01:30:51] Unknown Speaker 17 (recording):  
+[01:30:51] Unknown Speaker 30 (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
 [01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
-[01:30:59] Unknown Speaker 17 (recording):  
+[01:30:59] Unknown Speaker 30 (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
 [01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
-[01:31:11] Unknown Speaker 17 (recording):  
+[01:31:11] Unknown Speaker 30 (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.
 
-[01:31:58] Unknown Speaker 17 (recording):  
+[01:31:58] Unknown Speaker 30 (recording):  
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  
