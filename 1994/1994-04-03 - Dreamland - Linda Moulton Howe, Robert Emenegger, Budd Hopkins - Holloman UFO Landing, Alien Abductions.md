@@ -1670,43 +1670,64 @@ Sacramento, but I they won't publish or they won't broadcast your stations. I go
 All right.
 
 [01:51:36] Caller 16:  
-Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a form letter back. And I tried to give him as many details as I could. They found three bodies in this. About all this craft was about 20, 25 feet diameter. The people were about 36 inches high.
+Two questions. A question to Budd Hopkins. I wrote him a letter a couple years ago about a crash of a UFO in Jacksonville near the Naval Air Station in 1964. And he had so many letters coming in that he sent me a form letter back. And I tried to give him as many details as I could.
 
-[01:52:06] Caller 16:  
-That's about it.
+[01:51:54] Budd Hopkins:  
+Mm-hmm.
 
-[01:52:08] Budd Hopkins:  
-And were you involved in this personally, or is it all?
+[01:51:55] Caller 16:  
+They found three bodies in this, about- Oh, this craft was about 20, 25 feet diameter. The people were about 36 inches high. That's about it.
+
+[01:52:07] Budd Hopkins:  
+Mm-hmm. And were you involved in this personally, or is it all-
 
 [01:52:09] Caller 16:  
-No, I was stopped on the highway. They had all kinds of police fire, everybody, the navy, and I went to the naval base next day. I was interviewing the people there.
+No, I was stopped on the highway. They had all kinds of police, fire, everybody,
 
-[01:52:19] Budd Hopkins:  
-And now, I you certainly wrote to me rather than to some other organization.
+[01:52:14] Budd Hopkins:  
+Yeah.
+
+[01:52:14] Caller 16:  
+the Navy, and I went to the naval base next day. I was interviewing the people there, and-
+
+[01:52:18] Budd Hopkins:  
+Yeah. Now, I- Are you certain you wrote to me rather than to some other organization?
 
 [01:52:22] Caller 16:  
-You got, but I wrote to you.
+Yeah, but I wrote to you.
 
 [01:52:24] Budd Hopkins:  
-You did okay. Well, I
+You did. Okay.
 
 [01:52:25] Caller 16:  
-Wrote to Stan Friedman too.
+Well, I wrote to Stan Friedman too.
 
 [01:52:26] Budd Hopkins:  
-Yeah, well, I'll have to look into it in my files. I—would you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
+Yeah, well, I'll have to look into it in my files.
+
+[01:52:30] Caller 16:  
+I just-
+
+[01:52:30] Budd Hopkins:  
+Would you ever send me a postcard with your name and address and explain it so I can then look up your letter?
+
+[01:52:35] Caller 16:  
+Yeah.
+
+[01:52:36] Budd Hopkins:  
+Okay?
 
 [01:52:36] Art Bell:  
-All right. Do that, caller. Send him.
+All right. Do that, caller. Send him a postcard.
 
 [01:52:38] Budd Hopkins:  
-Thank you very much, and I'm sorry. I hope that I, you know, didn't just drop this one. Okay.
+Thank you very much, and I'm sorry. I hope that I, you know, didn't just drop this one. Okay. Thank you very much, sir.
 
 [01:52:43] Art Bell:  
-Thank you very much, sir. Is it hard to handle the amount of mail that you get, Budd?
+Is it hard to handle the amount of mail that you get, Budd?
 
 [01:52:46] Budd Hopkins:  
-Oh, it's extraordinary, and it's you know I'm still getting. I figure even though the books have been out for quite a while, Intruders Missing Time, I'm still getting probably two new cases, potential cases a day.
+Oh, it's extraordinary, and it's- You know, I'm still getting- I figure even though the books have been out for quite a while, Intruders, Missing Time, I'm still getting probably two new cases, potential cases a day.
 
 [01:52:58] Art Bell:  
 Oh, brother.

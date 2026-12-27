@@ -959,7 +959,7 @@ Well, the new owners, after about a year—oh, six months or a year—contacted 
 Oh.
 
 [00:48:31] Caller 4 (Jean):  
-Because there was somewhat odd things happening. And we went over there, and it was a young couple, and the father in law was helping with the renovations because it was an old house. It needed a lot of work.
+Because there was somewhat odd things happening. And we went over there, and it was a young couple, and the father, father-in-law was helping with the renovations because it was an old house. It needed a lot of work.
 
 [00:48:44] Art Bell:  
 How did they even find you?

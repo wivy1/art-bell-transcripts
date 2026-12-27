@@ -2516,10 +2516,10 @@ Well, in other words, that whatever happens or doesn't happen in your life happe
 True.
 
 [02:51:17] Art Bell:  
-And that there's no going back in the sense of correcting what you did that was wrong.
+And that there's no going back in the sense of correcting what you did that was wrong. And what you're-
 
 [02:51:24] Tricia McGill:  
-Not in this life. After you die, you can't come back and correct it. What you do, though, are and this is based again on everything I've been able to piece together after 20 years of studying this is you do go on to higher forms of learning, and you get the whole picture when you're in the.
+Not in this Earth life. After you die, you can't come back and correct it. What you do, though, Art, and this is based again on everything I've been able to piece together after 20 years of studying this, is you do go on to higher forms of learning, and you get the whole picture when you're in the afterlife.
 
 [02:51:43] Art Bell:  
 So we should think of it as postgraduate school, huh?
@@ -2531,10 +2531,7 @@ Absolutely.
 All right. Wildcard line, you're on the air. Hello.
 
 [02:51:50] Caller 3 (Pete):  
-Hello.
-
-[02:51:51] Caller 3 (Pete):  
-This is Pete from Cleveland, Ohio.
+Hello. This is Pete from Cleveland, Ohio.
 
 [02:51:52] Art Bell:  
 Cleveland. Okay. You're not very loud. You're going to have to yell into that phone for us.
@@ -2552,16 +2549,37 @@ Okay. Yeah. My OBE experience is kind of like yours. I had no sleep paralysis or
 Did you have a question about it?
 
 [02:52:16] Caller 3 (Pete):  
-Oh yeah, I had a question. I had a bird's eye view, and I had a question about that X drug. Yes. Would it have anything to do with the drug from Haiti?
+Oh yeah, I had a question. I had a bird's eye view, and I had a question about that X drug.
+
+[02:52:22] Art Bell:  
+Yes.
+
+[02:52:23] Caller 3 (Pete):  
+Would it have anything to do with a drug from Haiti?
+
+[02:52:27] Tricia McGill:  
+The what?
 
 [02:52:27] Art Bell:  
 No. Look. Look. I told you, and I-he said a drug from Haiti. Look, I'm telling this audience again, and I don't know how I can be any more specific. We're not going to play 20 questions about this drug. We're not going to tell you what the drug is. Don't ask us what the drug is, and don't play 20 questions because you won't be around long if you do. We're not going to do that tonight. Period. West of the Rockies, you're on the air. Good morning.
 
+[02:52:55] Caller 4 (Kathy):  
+Hello.
+
+[02:52:55] Art Bell:  
+Hello.
+
 [02:52:57] Caller 4 (Kathy):  
-Hello. Hello. Something deep. Have I got Art?
+Something deep. Have I got Art?
 
 [02:52:59] Art Bell:  
-Yes. Okay. You're on the air.
+Yes.
+
+[02:53:00] Caller 4 (Kathy):  
+Okay.
+
+[02:53:00] Art Bell:  
+You're on the air.
 
 [02:53:01] Caller 4 (Kathy):  
 This is Kathy. I'm listening on KFYI Phoenix, Arizona.
