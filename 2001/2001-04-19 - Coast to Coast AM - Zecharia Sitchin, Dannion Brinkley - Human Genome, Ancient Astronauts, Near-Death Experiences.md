@@ -722,7 +722,7 @@ Right, and threw me in the air, suspended me in the air, and slammed me down on 
 And you caught fire, right?
 
 [00:54:09] Dannion Brinkley:  
-Well, they estimated that it was 180,000 volts that had passed through that line. The amperage they couldn't tell, but a strike of bolt of lightning can go from one volt to 50,000 volts with 100,000 amperes in 1.2 seconds.
+Well, they estimated that it was 180,000 volts that had passed through that line. The amperage they couldn't tell, but a strike of bolt of lightning can go from 1 volt to 50,000 volts with 100,000 amperes in 1.2 seconds.
 
 [00:54:28] Art Bell:  
 Well, there were enough amperes. If it welded after going through your body, if it welded nails to the floor nails or to the floor,

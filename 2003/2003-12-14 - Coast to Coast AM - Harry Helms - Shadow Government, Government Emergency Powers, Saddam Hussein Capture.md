@@ -1031,7 +1031,7 @@ Freedom is not always orderly nor neat. There's going to be always a certain mes
 Y'all, that's a good answer. Do you think any such proposal has a chance of really making it through, Harry?
 
 [00:59:44] Harry Helms:  
-In all honesty, it would be extremely dubious. I think perhaps something that would be maybe we could get the power limit for FM raised from one milli- 100 milliwatts to maybe one watt, or something that that of that nature, but I think at this stage, being realistic, I think the odds are quite long that the FCC would do such a thing.
+In all honesty, it would be extremely dubious. I think perhaps something that would be maybe we could get the power limit for FM raised from one milli- 100 milliwatts to maybe 1 watt, or something that that of that nature, but I think at this stage, being realistic, I think the odds are quite long that the FCC would do such a thing.
 
 [01:00:11] Art Bell:  
 There are mysterious sounds on the shortwave bands, Harry. Lately, on the 40-meter ham band, there has been a 100-kilohertz-wide sound. I don't know if you did you ever hear me play that on the air?

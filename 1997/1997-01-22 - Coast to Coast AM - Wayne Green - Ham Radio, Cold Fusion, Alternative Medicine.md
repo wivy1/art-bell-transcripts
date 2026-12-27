@@ -1079,7 +1079,7 @@ Okay, where we stand, and I was just checking with some of the people in the fie
 Are you convinced it's real, Wayne?
 
 [01:10:17] Wayne Green:  
-Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water. demonstrated that with one watt of power input, he's able to get 1,000 watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
+Well, his cell that he's selling, which has microspheres of plastic coated with palladium and coated with nickel, and then he uses plain water. demonstrated that with 1 watt of power input, he's able to get 1,000 watts of heat out of that on a sustained basis, and be able to start and stop it at will. So, how does that sound to you, Art?
 
 [01:10:46] Art Bell:  
 Sounds real.
@@ -2319,10 +2319,10 @@ Hi. I'm Mike from San Antonio, Texas.
 Yes, sir.
 
 [02:17:29] Caller 12 (Mike):  
-Back in January of 1959, Martin Marietta Corporation had a an electric system for nuclear auxiliary power. These polonium-210 these in transit satellites, and they produce 2,900 watt hours of electricity over 280 days. The thing was only four and three quarter inches diameter and five and a half inches high. Now they also use something called strontium titanate melting point was beyond 3,000 degrees Fahrenheit. Now, serious, you mentioned Mr. Green mentioned a guy in Japan. He had something that was used one watt that was.
+Back in January of 1959, Martin Marietta Corporation had a an electric system for nuclear auxiliary power. These polonium-210 these in transit satellites, and they produce 2,900 watt hours of electricity over 280 days. The thing was only four and three quarter inches diameter and five and a half inches high. Now they also use something called strontium titanate melting point was beyond 3,000 degrees Fahrenheit. Now, serious, you mentioned Mr. Green mentioned a guy in Japan. He had something that was used 1 watt that was.
 
 [02:18:12] Wayne Green:  
-Well, that's America. That's Jim Patterson down in Sarasota, Florida. And it's known as Clean Energy Technology Incorporated, CETI. And they put on demonstration at the Power Show in Los Angeles, a unit that was required one watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
+Well, that's America. That's Jim Patterson down in Sarasota, Florida. And it's known as Clean Energy Technology Incorporated, CETI. And they put on demonstration at the Power Show in Los Angeles, a unit that was required 1 watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
 
 [02:18:39] Caller 12 (Mike):  
 Oh, but what about the guy in Japan?

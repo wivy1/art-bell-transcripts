@@ -602,7 +602,7 @@ Okay, you're talking about Tesla stuff.
 Well, some of it's Tesla technology. Keely, John Keely was right around the same time. Reich, Rife, you know, all these researchers were all working around the same time.
 
 [00:44:17] Art Bell:  
-I know of no technology of the type that you just talked about that's actually being used, a power derived from the earth or from the atmosphere that generates 12 volts or one volt for that matter. Right.
+I know of no technology of the type that you just talked about that's actually being used, a power derived from the earth or from the atmosphere that generates 12 volts or 1 volt for that matter. Right.
 
 [00:44:31] Gregg Braden:  
 The problem with the voltage is easy; it's the amperage that's the challenge, and that's where the Tesla coils and things like that.

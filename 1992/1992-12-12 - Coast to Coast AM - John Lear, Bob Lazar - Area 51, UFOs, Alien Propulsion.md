@@ -2469,7 +2469,7 @@ All right.
 Incredibly interesting show tonight.
 
 [03:24:13] Caller 25:  
-Thank you, and, and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like one volt going in and the machine would produce like 1.5 or two volts or 10 volts or whatever.
+Thank you, and, and as well as Mr. Lear and Mr. Lazar. The question I have, and this might have- I hope somebody can answer it. There's a gentleman named Joseph Newman who lived somewhere in Mississippi. About, I think this was about 15 years ago, when he invented some sort of a machine that- and now I'm not quite as scientifically oriented, but to the best of my knowledge, you could put in something like 1 volt going in and the machine would produce like 1.5 or 2 volts or 10 volts or whatever.
 
 [03:24:54] Art Bell:  
 Hadn't he gone on Johnny Carson or something?
