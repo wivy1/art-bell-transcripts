@@ -2245,7 +2245,31 @@ Hi, Dorian.
 Hi.
 
 [02:39:43] Caller 21 (Rick):  
-I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
+I'm here in Portland, sitting just a few tens of feet above sea level,
+
+[02:39:48] Dorian Weisel:  
+Uh-huh.
+
+[02:39:49] Caller 21 (Rick):  
+While you're comfortably at 4,000 feet.
+
+[02:39:51] Dorian Weisel:  
+Got it.
+
+[02:39:53] Caller 21 (Rick):  
+With the melting icebergs.
+
+[02:39:56] Dorian Weisel:  
+Yep.
+
+[02:39:57] Caller 21 (Rick):  
+From a little while back.
+
+[02:39:59] Dorian Weisel:  
+Yeah.
+
+[02:39:59] Caller 21 (Rick):  
+Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
 
 [02:40:17] Dorian Weisel:  
 Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who at the same time want to conjure this up and think about it and justify it with scientific data, you know, I really suggest going on the net because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.

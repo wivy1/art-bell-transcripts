@@ -74,7 +74,13 @@ But most of it burns up in the higher atmosphere, and you don't know about it. E
 If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this. To stop it, do we have the?
 
 [00:24:54] Jerry Pournelle:  
-If you mean, no, we do not. We, if you mean, could we have the ability in the sense that could we do something that would now that would let us be able to do it in a reasonably near future? Yes, but we don't have any strategic defense. We don't have any. It surprises most people in this country that we have no missile defenses. As an example.
+If you mean, no, we do not. We, if you mean, could we have the ability in the sense that could we do something that would now that would let us be able to do it in a reasonably near future? Yes.
+
+[00:25:08] Art Bell:  
+Mm-hmm.
+
+[00:25:08] Jerry Pournelle:  
+But we don't have any strategic defense. We don't have any. It surprises most people in this country that we have no missile defenses. As an example.
 
 [00:25:18] Art Bell:  
 To speak of, we don't, do we?
@@ -83,40 +89,52 @@ To speak of, we don't, do we?
 We have none. Zero. If we knew that a missile had been launched from Libya to land in New York City, or the Chinese recently said that if we interfered with their operations in Taiwan, that we really wouldn't want to do that because Los Angeles is more important to us than Taiwan.
 
 [00:25:41] Art Bell:  
-And
+And you're in-
 
 [00:25:42] Jerry Pournelle:  
-You're in now. The official that said that has since disavowed it. But if we saw a missile launch from China at Los Angeles, all you could do is run, and you'd have about 20 minutes.
+Now, the-
+
+[00:25:43] Art Bell:  
+You're in-
+
+[00:25:44] Jerry Pournelle:  
+Official that said that has since disavowed it. But if we saw a missile launch from China at Los Angeles, all you could do is run, and you'd have about 20 minutes.
 
 [00:25:54] Art Bell:  
-So we
+So you wou-
 
 [00:25:54] Jerry Pournelle:  
-Couldn't shoot it down. We have nothing to shoot it down
+We couldn't shoot it down. We have nothing to shoot it down with.
 
 [00:25:56] Art Bell:  
-With. So you wouldn't run that far.
+So you wouldn't run that far.
 
 [00:25:58] Jerry Pournelle:  
-You wouldn't go that far. That doesn't mean we couldn't do it.
+You wouldn't go that far.
+
+[00:25:59] Art Bell:  
+Mm-hmm.
+
+[00:26:01] Jerry Pournelle:  
+That doesn't mean we couldn't do it.
 
 [00:26:02] Art Bell:  
-Okay, now
+Okay, now-
 
 [00:26:03] Jerry Pournelle:  
-How to do these things? It's just that we don't deploy them.
+We know how to do these things. It's just that we don't deploy them.
 
 [00:26:06] Art Bell:  
-All right. Well, what about something that would be coming at us that we would have some days or even weeks warning
+All right. Well, what about something that would be coming at us that we would have some days or even weeks warning about?
 
 [00:26:12] Jerry Pournelle:  
-About? Days or weeks doesn't do it. It would take a couple of years to develop the capabilities to get to space fast. Basically,
+Days or weeks doesn't do it. It would take a couple of years to develop the capabilities to get to space fast, basically.
 
 [00:26:22] Art Bell:  
-You know,
+Um-
 
 [00:26:23] Jerry Pournelle:  
-If you had a crash program and you threw everything at it and you try to do it, who knows? I, I, I, I am sort of an unofficial advisor to NASA on a lot of things, and I know something about our capabilities. And if you just went all out for everything, you might get something up there. You, you, what you're trying to do, of course, is to get enough explosive force at the center of gravity of whatever's coming at you to aim it in a slightly different direction.
+You know, if you had a crash program and you threw everything at it and you try to do it, who knows? I, I, I, I am sort of an unofficial advisor to NASA on a lot of things, and I know something about our capabilities. And if you just went all out for everything, you might get something up there. You, you, what you're trying to do, of course, is to get enough explosive force at the center of gravity of whatever's coming at you to aim it in a slightly different direction.
 
 [00:26:56] Art Bell:  
 Well, if it was an iron, a piece of iron.
