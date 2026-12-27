@@ -220,19 +220,34 @@ Yes. I'm a University of Texas student, and a couple of my friends just came ins
 Are you talking about now?
 
 [00:18:06] Caller 3 (Philip):  
-I'm talking. I'm talking about no, not now, sir. Earlier on tonight. All
+I'm talking. I'm talking about no, not now, sir. Earlier on tonight.
 
 [00:18:10] Art Bell:  
-Right.
+All right.
+
+[00:18:11] Peter Davenport:  
+Mm-hmm.
 
 [00:18:11] Caller 3 (Philip):  
-And they came in and explained it, and of course we didn't believe them. And I was just listening to your show, and I heard the reports. Yeah. I just called in, and you know.
+And they came in and explained it, and of course we didn't believe them. And I was just listening to your show, and I heard the reports.
+
+[00:18:19] Peter Davenport:  
+Yeah.
+
+[00:18:19] Caller 3 (Philip):  
+So I just called in, and you know.
 
 [00:18:21] Peter Davenport:  
-Yeah. This is not
+Yeah.
 
 [00:18:22] Caller 3 (Philip):  
-See something.
+Just to say-
+
+[00:18:22] Peter Davenport:  
+This is not-
+
+[00:18:22] Caller 3 (Philip):  
+They did see something.
 
 [00:18:23] Peter Davenport:  
 This is not dissimilar to what happened over North and South Carolina last night. Art, we got a call from the National Weather Service, and shortly after that, we took a call from three young people who were sitting in a pickup truck and saw an object go streaking across the sky. That sighting is complicated by the fact that the 5th of May is the peak of a certain meteor shower, the name of which I've forgotten. So we don't know what happened there, but the people who saw it reported that it was strobing, apparently at a regular pace. There was a similar sighting up over the San Juan Islands here in the state of Washington in the Straits of Juan de Fuca just about a week ago, and it was a dramatic one. Young couple sitting out on the edge of an island, and they saw a huge object with a stripe of purple light that was shooting out the back of it, almost covered the entire sky. The fellow who saw it is a craftsman. He's now building a model of the object and is going to send us a drawing and a perhaps a photograph of his model.
@@ -745,10 +760,22 @@ I know.
 Or, or wait for it to.
 
 [00:55:20] Art Bell:  
-I know. My moment of panic is usually when it's right at the very worst, and I'm ready. You know, you're sitting there trying to make up your mind whether to get out or not. That's right, to run or not. And I used to do a show on the island of Okinawa, where we would have frequent earthquakes, and sometimes very big earthquakes. And we had a radio station there. We had a microphone, an old the broadcast people will know, an old RCA ribbon microphone, and it was held right in front of the announcer by three wires that would go all the way up to the ceiling in a tripod kind of arrangement. And one day when I was on the air, we had an earthquake. I tell you, it was so bad, Cindy. That microphone went forward and hit the wall and came back toward me, and I had to duck, or I would have lost all my teeth. And that's how bad it was. And I went down to the floor and just sat there. And it was getting bigger and bigger and bigger and kept rolling and kept rolling. Things started to fall off all over the place. Scared the academy. Yeah.
+I know. My moment of panic is usually when it's right at the very worst, and I'm ready. You know, you're sitting there trying to make up your mind-
+
+[00:55:29] Caller 14 (Cindy):  
+Whether to get out or not.
+
+[00:55:30] Art Bell:  
+That's right, to run or not. And I used to do a show on the island of Okinawa, where we would have frequent earthquakes, and sometimes very big earthquakes. And we had a radio station there. We had a microphone, an old the broadcast people will know, an old RCA ribbon microphone, and it was held right in front of the announcer by three wires that would go all the way up to the ceiling in a tripod kind of arrangement. And one day when I was on the air, we had an earthquake. I tell you, it was so bad, Cindy. That microphone went forward and hit the wall and came back toward me, and I had to duck, or I would have lost all my teeth. And that's how bad it was. And I went down to the floor and just sat there. And it was getting bigger and bigger and bigger and kept rolling and kept rolling. Things started to fall off all over the place. Scared the heck out of me. Yeah.
 
 [00:56:28] Caller 14 (Cindy):  
-Well, I have a little parakeet, and he was or she was kind of acting weird. And she does this periodically anyway. But she was flying around the cage and smacking into the cage, and then all of a sudden just got real quiet. How and right right after that we had the earthquake.
+Well, I have a little parakeet, and he was or she was kind of acting weird. And she does this periodically anyway. But she was flying around the cage and smacking into the cage, and then all of a sudden just sat real quiet.
+
+[00:56:40] Art Bell:  
+How- how-
+
+[00:56:40] Caller 14 (Cindy):  
+And right, right after that we had the earthquake.
 
 [00:56:43] Art Bell:  
 Yeah. How? Oh, I was going to say, how much warning did your parakeet give you?
@@ -757,10 +784,10 @@ Yeah. How? Oh, I was going to say, how much warning did your parakeet give you?
 A couple seconds.
 
 [00:56:48] Art Bell:  
-A couple of seconds. Yes.
+A couple of seconds.
 
-[00:56:50] Caller 14 (Cindy):  
-But then sometimes it'll get so eerily quiet with all the animals. I've heard this before. I've never had animals that have done it, but they get real quiet. Everything gets real quiet. Birds outside. Everything gets real quiet, and then you can have an earthquake.
+[00:56:49] Caller 14 (Cindy):  
+Yeah. But then sometimes it'll get so eerily quiet with all the animals. I've heard this before. I've never had animals that have done it, but they get real quiet. Everything gets real quiet. Birds outside. Everything gets real quiet, and then you can have an earthquake.
 
 [00:57:02] Art Bell:  
 I appreciate the call.
@@ -1360,22 +1387,64 @@ I would guess.
 All right. Well, I appreciate that report, and maybe something landed out between Las Vegas and in the Barstow area. Shades of Mars Attacks. I broadcast from a little town called Pahrump, Nevada, and you may recall if if you have not yet seen it, it soon will be available in video stores. If not yet, Mars Attacks. Of course, attacked my little town, Pahrump, Nevada. Very small town here. I mean, well, not very small. When I first moved here, we were about 7,000. I think we're about 20,000 now. But in the beginning of Mars Attacks, when they came down, they wiped out. Actually, a bunch of people out in the desert, some bleachers, waiting for the Martians to land, and they totally wiped them out. You may recall, east of the Rockies, you're on the air. Hi,
 
 [01:19:33] Caller 27 (Ed):  
-Hello, Art. I'm down here in Cookeville, Tennessee. Name is Ed. Got you on 1210, loud and clear, like a local station. Wow, and it's really loud and clear. We're better, better than your FM up here in Nashville. Well, I kid you not. That's amazing. Got your book, The Quickening. Oh, you got the book. I've almost read it entirely. And well, I got to tell you, Art, when the son of Marines will write something like this, the Republic is in trouble.
+Hello, Art. I'm down here in Cookeville, Tennessee. Name is Ed. Got you on 1210, loud and clear, like a local station.
+
+[01:19:40] Art Bell:  
+Wow!
+
+[01:19:41] Caller 27 (Ed):  
+And it's really loud and clear.
+
+[01:19:43] Art Bell:  
+Um, we're-
+
+[01:19:45] Caller 27 (Ed):  
+Better, better than your FM up here in Nashville.
+
+[01:19:48] Art Bell:  
+Well-
+
+[01:19:49] Caller 27 (Ed):  
+I kid you not.
+
+[01:19:49] Art Bell:  
+That's amazing.
+
+[01:19:51] Caller 27 (Ed):  
+Got your book, The Quickening.
+
+[01:19:53] Art Bell:  
+Oh, you got the book.
+
+[01:19:54] Caller 27 (Ed):  
+I've almost read it entirely.
+
+[01:19:55] Art Bell:  
+And?
+
+[01:19:57] Caller 27 (Ed):  
+Well, I got to tell you, Art, when the son of Marines will write something like this, the Republic is in trouble.
 
 [01:20:04] Art Bell:  
-You think so? Well, the Republic, sir, I've got news for you, is in trouble.
+You think so, huh? Well, the Republic, sir, I've got news for you, is in trouble.
 
 [01:20:09] Caller 27 (Ed):  
-Oh no, it is, and I agree with a lot that you wrote about. That's that. Of course, is not why I called. It's not why I called. I did call because of Richard Hoagland, and I have attended a Richard Hoagland seminar in Boulder several years ago in the month of February. I think it was ninety-five. Yes. And I think one thing that we need to realize as Americans, we need to realize who we are. We think we're free men and women, but we really and truly are the slaves of a civilian and military industrial complex.
+Oh no, it is, and I agree with a lot that you wrote about. That's- that, of course, is not why I called. I did call because of Richard Hoagland, and I have attended a Richard Hoagland seminar in Boulder several years ago in the month of February. I think it was ninety-five.
+
+[01:20:29] Art Bell:  
+Yes.
+
+[01:20:30] Caller 27 (Ed):  
+And I think one thing that we need to realize as Americans, we need to realize who we are. We think we're free men and women, but we really and truly are the slaves of a civilian and military industrial complex.
 
 [01:20:47] Art Bell:  
 You know, I actually disagree with that.
 
 [01:20:50] Caller 27 (Ed):  
-Well, we're only going to know what Uncle Sam wants you to know, and you're
+Well, we're only going to know what Uncle Sam wants you to know, and you're only-
 
 [01:20:54] Art Bell:  
-Only no. You can know what you're able to find out. Look, listen, listen on the air. You can know what you're able to find out. I don't know how you define freedom, but to me, freedom is the ability to seek information. Remember the old Soviet Union. Remember the old Iron Bloc. There, you were not free to seek information. Here, you are. As a matter of fact, if anything, your freedom is abridged by too much information, and it's really not abridged in a sense. So your complaint, I reject your complaint, sir. We have, if anything, too much information, and it's very difficult to sift through and pick out the truth from you know the wheat from the chaff and all that kind of baloney, that's the hard part about living in America. Not that you don't hear the truth, but that you don't know it when you hear it, because there is so much information out there. So, I reject that. I am nobody's slave. I'm not under anybody's control, and I know a lot of people. And even I joke about the CIA and all the rest of that, but nobody controls what I'm doing. Nobody controls what I'm saying. I sit here and say what I want to say every night, and there is no limit on the news. You know me; we'll put just about anything on the air. So, I reject that. We are not slaves. West of the Rockies, you're on the air.
+No, you're- no, you can know what you're able to find out. Look, listen, listen on the air. You can know what you're able to find out. I don't know how you define freedom, but to me, freedom is the ability to seek information. Remember the old Soviet Union. Remember the old Iron Bloc. There, you were not free to seek information. Here, you are. As a matter of fact, if anything, your freedom is abridged by too much information, and it's really not abridged in a sense. So your complaint, I reject your complaint, sir. We have, if anything, too much information, and it's very difficult to sift through and pick out the truth from you know the wheat from the chaff and all that kind of baloney, that's the hard part about living in America. Not that you don't hear the truth, but that you don't know it when you hear it, because there is so much information out there. So, I reject that. I am nobody's slave. I'm not under anybody's control, and I know a lot of people. And even I joke about the CIA and all the rest of that, but nobody controls what I'm doing. Nobody controls what I'm saying. I sit here and say what I want to say every night, and there is no limit on the news. You know me; we'll put just about anything on the air. So, I reject that. We are not slaves. West of the Rockies, you're on the air.
 
 [01:22:23] Caller 28:  
 Art Bell.
@@ -3540,7 +3609,19 @@ Well, it's a chemical additive.
 Yeah.
 
 [02:53:57] Caller 59:  
-This MTBE, and there's been protest against it, you know. And when allergy season, like, is up, allergies is going on. When people leave the state where MTBE isn't used, their allergy seems to clear up, and when they come back into California, it starts back up again. It's also believed able to cause ulcers. You know this the state of Alaska, up in Alaska,
+This MTBE, and there's been protest against it, you know. And when allergy season, like, is up, allergies is going on. When people leave the state where MTBE isn't used, their allergy seems to clear up.
+
+[02:54:15] Art Bell:  
+Mm-hmm.
+
+[02:54:15] Caller 59:  
+And when they come back into California, it starts back up again.
+
+[02:54:18] Art Bell:  
+Mm-hmm.
+
+[02:54:19] Caller 59:  
+It's also believed able to cause ulcers. You know, this MTBE. In the state of Alaska, up in Alaska,
 
 [02:54:28] Art Bell:  
 Yes,
@@ -3699,19 +3780,73 @@ Oh well, I emailed you because I've been trying to get through and couldn't get 
 Yes, sir. You're through now.
 
 [03:00:16] Caller 62:  
-All right. Calling from Kentucky. Yes, sir. And I had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by Naisbitt? Yes, sir. 15 or 20 years ago. Yes, I do. He said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
+All right. Calling from Kentucky.
+
+[03:00:18] Art Bell:  
+Yes, sir.
+
+[03:00:19] Caller 62:  
+And I had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by-
+
+[03:00:29] Art Bell:  
+Yes.
+
+[03:00:29] Caller 62:  
+Naisbitt?
+
+[03:00:30] Art Bell:  
+Yes, sir.
+
+[03:00:31] Caller 62:  
+15 or 20 years ago?
+
+[03:00:32] Art Bell:  
+Yes, I do.
+
+[03:00:33] Caller 62:  
+He said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
 
 [03:00:53] Art Bell:  
-There are some who counter react in that way. You're right, but I think that there is a race on, and that it's being lost in terms of those who counter react in that way, and more and more people are becoming immersed in and lost in technology from television, even to what I do here, radio, the internet, cellular capability, and on and on and on. I could go. Sure. And so I think that I think it's a race, and I think that Mother Earth is losing it right now.
+There are some who counter react in that way. You're right, but I think that there is a race on, and that it's being lost in terms of those who counter react in that way, and more and more people are becoming immersed in and lost in technology from television, even to what I do here, radio, the internet, cellular capability, and on and on and on I could go.
+
+[03:01:19] Caller 62:  
+Sure.
+
+[03:01:20] Art Bell:  
+And so I think that I think it's a race, and I think that Mother Earth is losing it right now.
 
 [03:01:27] Caller 62:  
-Well, the one thing that I wanted to mention to you was about a sister planet, Jupiter. You remember the Galileo probe that was sent a year or so ago to rendezvous? I sure do. And sent that down. Do you know where it is now, or what's happened to it recently? It is still working. Still orbiting. It's orbiting one of the Galilean moons. I
+Well, the one thing that I wanted to mention to you was about a sister planet, Jupiter.
+
+[03:01:32] Art Bell:  
+Mm-hmm.
+
+[03:01:33] Caller 62:  
+You remember the Galileo probe that was sent a year or so ago to rendezvous?
+
+[03:01:37] Art Bell:  
+I sure do.
+
+[03:01:37] Caller 62:  
+And sent that down. Do you know where it is now, or what's happened to it recently?
+
+[03:01:42] Art Bell:  
+It is still working.
+
+[03:01:44] Caller 62:  
+Still orb- it's orbiting one of the Galilean moons, I think.
 
 [03:01:47] Art Bell:  
-Think. And it's going to take an occasional look at Europa. Oh, we talked quite a bit about that last week, as a matter of well.
+And it's going to take an occasional look at Europa. Oh, we talked quite a bit about that last week, as a matter of fact.
 
 [03:01:53] Caller 62:  
-But what I was, what I wanted to ask, and see you can shoot this down, or if it has any credence at all. But there were two plutonium electrical generators on board. That's correct. There are about 40 some pounds of plutonium on each.
+Well, but what I was- what I wanted to ask and see if you can shoot this down, or if it has any credence at all. But there were two plutonium electrical generators on board.
+
+[03:02:05] Art Bell:  
+That's correct.
+
+[03:02:05] Caller 62:  
+There are about 40 some pounds of plutonium on each.
 
 [03:02:08] Art Bell:  
 That is correct.
@@ -3720,7 +3855,13 @@ That is correct.
 And you know, Jupiter is a huge planet that's just a little bit smaller than a brown dwarf star.
 
 [03:02:14] Art Bell:  
-I know. I know the theory, right? That it will become a sun when we plunge this plutonium into the atmosphere.
+I know. I know the-
+
+[03:02:15] Caller 62:  
+Right.
+
+[03:02:16] Art Bell:  
+Theory, right? That it will become a sun when we plunge this plutonium into the atmosphere.
 
 [03:02:20] Caller 62:  
 Well, I'm just wondering if the high pressure could crush the plutonium to a critical mass and cause a fission explosion
@@ -3732,28 +3873,34 @@ And ignite Jupiter.
 Well, yeah,
 
 [03:02:31] Art Bell:  
-à la Arthur C. Clarke,
+à la Arthur C. Clarke.
 
 [03:02:33] Caller 62:  
-Right? Is it possible?
+Um-
+
+[03:02:33] Art Bell:  
+Right?
+
+[03:02:34] Caller 62:  
+Um, is it possible?
 
 [03:02:38] Art Bell:  
-Anything's possible. I don't think it's very probable. I think Jupiter would probably eat that up like a
+Anything's possible. I don't think it's very probable. I think Jupiter would probably eat that up like-
 
 [03:02:45] Caller 62:  
-Tempest in a teapot,
+A tempest in a teapot.
 
 [03:02:46] Art Bell:  
 Like spitting in the wind.
 
 [03:02:48] Caller 62:  
-Well, what? But when? When will those? The probe actually? How long will it stay in orbit? Well,
+Well, what- but when, when will those- the probe actually- how long will it stay in orbit, or-
 
 [03:02:56] Art Bell:  
-You'll know when it comes down. I mean, you know, it'll be a second sun up there. Guess
+Well, you'll know when it comes down. I mean, you know, it'll be a second sun up there.
 
 [03:03:02] Caller 62:  
-So.
+I guess so.
 
 [03:03:02] Art Bell:  
 All right, sir. Thank you. I don't know when it is designed. When it finally comes down, I do not know. Yeah, that's that's what Arthur C. Clarke. Remember two thousand one. Remember that something wonderful west of the Rockies. You're on the air. Hi.
@@ -3957,16 +4104,28 @@ Oh, okay. I never caught that.
 Oh, yes, that was on the air. We had that on the air, but you can't catch everything.
 
 [03:14:50] Caller 65 (Tony):  
-No, I can't catch everything. Buffalo, New York radio station. I guess you're coming here, right? Where? Buffalo, New York.
+No, I can't catch everything. Buffalo, New York radio station. I guess you're coming here, right?
+
+[03:14:56] Art Bell:  
+Where?
+
+[03:14:57] Caller 65 (Tony):  
+Buffalo, New York?
 
 [03:14:59] Art Bell:  
 Now.
 
 [03:14:59] Caller 65 (Tony):  
-Did I hear you say you were going to be on the air here
+Did I hear you say-
 
-[03:15:01] Art Bell:  
-Soon? I don't think I said that.
+[03:15:00] Art Bell:  
+How did-
+
+[03:15:00] Caller 65 (Tony):  
+You were going to be on the air here soon?
+
+[03:15:03] Art Bell:  
+Um, I don't think I said that, but-
 
 [03:15:05] Caller 65 (Tony):  
 Oh, I thought you had.
@@ -3975,28 +4134,28 @@ Oh, I thought you had.
 But as a matter of fact, yes, we're coming to Buffalo.
 
 [03:15:11] Caller 65 (Tony):  
-I know you can't tell me what station, but can you tell us about
+I know you can't tell me what station, but can you tell us about when?
 
-[03:15:14] Art Bell:  
-When? the next couple of weeks.
+[03:15:16] Art Bell:  
+Um, the next couple of weeks.
 
 [03:15:19] Caller 65 (Tony):  
-Oh, great.
+Oh, great. Okay.
 
-[03:15:19] Art Bell:  
-Okay. Okay.
+[03:15:20] Art Bell:  
+Okay.
 
 [03:15:20] Caller 65 (Tony):  
 I
 
 [03:15:21] Art Bell:  
-I don't know how you people find these things out. I don't think I said I was. Yeah,
+I don't know how you people find these things out. I don't think I said I was going to-
 
 [03:15:24] Caller 65 (Tony):  
-You mentioned it a week or two ago.
+Yeah, you mentioned it a week or two ago.
 
 [03:15:25] Art Bell:  
-I did.
+I did?
 
 [03:15:26] Caller 65 (Tony):  
 Yeah, I think you had a lady from Buffalo on.
