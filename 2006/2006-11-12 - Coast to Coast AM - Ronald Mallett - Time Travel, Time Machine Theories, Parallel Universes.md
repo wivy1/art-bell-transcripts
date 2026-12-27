@@ -236,10 +236,10 @@ Well, I suppose that's a concern, but there's a zillion ways on the internet the
 I also think that our Greyhound bus stations are severely vulnerable. Like if you go to a Greyhound station, there's maybe like one security guard there, and there's no metal detectors at all.
 
 [00:36:30] Art Bell:  
-Right. Well, it's interesting to wonder why the United States has not yet begun to suffer what they do in the Middle East and Europe, and that is, you know, people strapping bombs on that kind of thing, we haven't had it yet, and yeah,
+Right. Well, it's interesting to wonder why the United States has not yet begun to suffer what they do in the Middle East and Europe, and that is, you know, people strapping bombs on, that kind of thing. We haven't had it yet, and you gotta wonder why.
 
 [00:36:46] Caller 7 (Scott):  
-That's about to say a lot of it. It just hasn't happened yet to get someone to go, "Hey, we need to fix that."
+Yeah, that's about to say a lot of it. It just hasn't happened yet to get someone to go, "Hey, we need to fix that."
 
 [00:36:53] Art Bell:  
 Well, there you go. So he thinks our buses need more security. I don't know. You can picture the U.S. is finally becoming sort of an armed camp of security. It's very much like that. We were talking about that yesterday on the program. It you don't feel it as much, but as an American, you certainly notice it here in the Philippines. Nearly every business has a guard, even restaurants. Now, these guys carry what amounts to sawed-off shotguns, and they double as door openers and greeters, and they're very nice and very pleasant, but it is my understanding they definitely know how to use the weapon they hold, and I just don't know that Americans would want the U.S. to turn into that some kind of armed camp where you see it's also in the Middle East. Go to Israel, and you will see more guns than you'll see in a whole lifetime in one day in Israel. Well, to some degree, it's like that here. Not everybody carries one openly, but you see armed guards virtually everywhere. And one of the great things about the U.S. has always been you don't have that, and I don't think we want that. Whether ultimately it can be avoided or not is another question. West of the Rockies, you're on the air, Mike in Utah.

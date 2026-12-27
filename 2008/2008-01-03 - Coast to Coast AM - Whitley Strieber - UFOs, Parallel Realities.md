@@ -128,13 +128,25 @@ Okay.
 And the chemical trails that we've been following down here in Southwest Florida for the past three months have taken kind of a turn for different sort of chemical spills. We've been following these things, taking pictures of them, and it's hard to explain.
 
 [00:18:42] Art Bell:  
-Have you done any research in terms of the make the chemical makeup of the contrails?
+Have you done any research in terms of the chemical makeup of the chemtrails?
 
 [00:18:49] Caller 2 (Larry):  
-Well, a friend of mine who's been in the military talked to someone else who's been in the military in the Air Force, and he says that part of the chemical spill is beryllium, a heavy metal.
+Well, a friend of mine who's been in the military talked to someone else who's been in the military in the Air Force.
+
+[00:18:56] Art Bell:  
+Mm.
+
+[00:18:56] Caller 2 (Larry):  
+And he says that part of the chemical spill is beryllium, a heavy metal.
 
 [00:19:02] Art Bell:  
-Yeah, yeah. There was an article in an Idaho paper, sir, that was the most definitive list of things, and they found all kinds of awful things: viruses and human blood, and oh God, it went on and on. I don't. I think it was the Idaho. I have to. I'm sorry, I can't recall exactly right now.
+Yeah, yeah.
+
+[00:19:03] Caller 2 (Larry):  
+And-
+
+[00:19:03] Art Bell:  
+There was an article in an Idaho paper, sir, that was the most definitive list of things, and they found all kinds of awful things: viruses and human blood, and oh God, it went on and on. I don't. I think it was the Idaho. I have to. I'm sorry, I can't recall exactly right now.
 
 [00:19:23] Caller 2 (Larry):  
 It was. Yeah, it was an Idaho newspaper. I remember.
@@ -143,7 +155,7 @@ It was. Yeah, it was an Idaho newspaper. I remember.
 Right.
 
 [00:19:28] Caller 2 (Larry):  
-But the list, I couldn't tell you what it all-
+But the list, I couldn't tell you what it all entailed.
 
 [00:19:31] Art Bell:  
 Right. Well, you know that's what we need. We need hard evidence like that. We need more analysis of what's in these things.
