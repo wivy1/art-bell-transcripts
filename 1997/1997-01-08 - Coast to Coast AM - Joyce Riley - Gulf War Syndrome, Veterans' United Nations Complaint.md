@@ -564,7 +564,7 @@ And are you beginning to get more press inquiries?
 Yes, yes. In fact, I just came back from Odessa, Texas, where I met with the German 60 Minutes people who are doing a full-blown story on this in Germany. You know the Germans did not provide any troops during the war, and by the way, they had vehicles like you cannot imagine that were in. They did provide vehicles though, and they did not take one of their vehicles back. They left them all in the sand over there. Thought that was kind of interesting.
 
 [01:16:53] Art Bell:  
-It is wild card line. You're on the air with Joyce Riley. Hi. Hello.
+It is. Wild card line, you're on the air with Joyce Riley. Hi. Hello?
 
 [01:16:59] Caller 2:  
 Oh, hello.
@@ -573,13 +573,16 @@ Oh, hello.
 Yes, hi.
 
 [01:17:00] Caller 2:  
-Hi. I was wondering if Miss Riley's had heard of it's called MCS, which is multiple chemical sensitivity or chemical A.
+Hi. I was wondering if Miss Riley's had heard of- it's called MCS, which is multiple chemical sensitivity or chemical AIDS.
 
 [01:17:12] Art Bell:  
-Ah, yes. In other words, people who are to or reactive to almost every artificial chemical out there, Joyce.
+Ah, yes. In other words, people who are sensitive to or reactive to almost every artificial chemical out there. Joyce?
+
+[01:17:21] Caller 2:  
+True.
 
 [01:17:21] Joyce Riley:  
-True. Yes. What we're finding is that the ones that are most affected by MCS or multiple chemical sensitivity are the Gulf War veterans that were really deep in the area of the chemical explosions. Those that were affected by the organophosphates tend to be most severely affected. There is one I know, one guy that I know that is, I believe he's 30 years old now, and he has to live in a room that the room is papered with aluminum foil. He is too sensitive to everything, and we're not talking about an imaginary type thing. We're talking about an anaphylaxis or going into respiratory arrest when they're affected with these chemicals. It's destroyed their immune systems, so yes, we're seeing it. We're not seeing it among the spouses. We're seeing it, or the people that maybe have been affected by the mycoplasma until the latter stages. But it's primarily those that were involved in the chemical arena.
+Yes. What we're finding is that the ones that are most affected by MCS or multiple chemical sensitivity are the Gulf War veterans that were really deep in the area of the chemical explosions. Those that were affected by the organophosphates tend to be most severely affected. There is one I know, one guy that I know that is, I believe he's 30 years old now, and he has to live in a room that the room is papered with aluminum foil. He is too sensitive to everything, and we're not talking about an imaginary type thing. We're talking about an anaphylaxis or going into respiratory arrest when they're affected with these chemicals. It's destroyed their immune systems, so yes, we're seeing it. We're not seeing it among the spouses. We're seeing it, or the people that maybe have been affected by the mycoplasma until the latter stages. But it's primarily those that were involved in the chemical arena.
 
 [01:18:12] Art Bell:  
 Joyce, war is never going to be the same, is it?

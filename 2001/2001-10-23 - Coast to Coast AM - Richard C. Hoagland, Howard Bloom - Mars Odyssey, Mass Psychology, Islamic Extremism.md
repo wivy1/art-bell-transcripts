@@ -764,7 +764,13 @@ Into these concentric loops, and discovering that there's an invisible set of co
 Yeah, would appear as though I have stumbled into something, along with other people, I'm sure. You know, it is happening concurrently, I guess, elsewhere, but maybe you can ad- In fact, Howard, maybe you can even advise on this. The results in the early experiments we did in years past were astounding. I mean, weather-changing stuff and healing and all the rest of it. And now this. It's obviously, at least in my opinion, absolutely real. The study you just quoted bolsters it even further. The question is, what is it? How is it working? And is it potentially dangerous? These are all questions that I've got to answer personally before I proceed with it.
 
 [01:01:46] Howard Bloom:  
-I don't. I don't think it's dangerous. Look, whenever we try to tap into mass human emotions, whenever we try to tap into the mass human mood and mass perceptions, we have to watch out for something. It's very possible we're tapping the gods and other people. By the gods, I, an atheist, mean the passions.
+I don't. I don't think it's dangerous. Look, whenever we try to tap into mass human emotions, whenever we try to tap into the mass human mood and mass perceptions,
+
+[01:01:58] Art Bell:  
+Mm-hmm.
+
+[01:01:59] Howard Bloom:  
+We have to watch out for something. It's very possible we're tapping the gods and other people. By the gods, I, an atheist, mean the passions.
 
 [01:02:07] Art Bell:  
 You are an atheist.
@@ -776,10 +782,16 @@ Yes.
 Uh-huh.
 
 [01:02:10] Howard Bloom:  
-I mean the passions and the deepest innate instincts in other human beings, and we are synchronizing them. And we have to watch out. The easiest way to synchronize a group, the easiest way to create a synchronized mass mood, is to find an enemy, to demonize it, and to organize everybody against that enemy. That's what Osama bin Laden is attempting to do right now with the United States. He's trying to galvanize all of the Islamic world, Ummah, the Ummah, the people, the overarching. But
+I mean the passions and the deepest innate instincts in other human beings, and we are synchronizing them. And we have to watch out. The easiest way to synchronize a group, the easiest way to create a synchronized mass mood, is to find an enemy, to demonize it, and to organize everybody against that enemy. That's what Osama bin Laden is attempting to do right now with the United States. He's trying to galvanize all of the Islamic world, Ummah, the Ummah, the people, the overarching super organism.
 
 [01:02:38] Art Bell:  
-But Howard, I'm going to pick a hole in your theory right now, and that is that you mention Osama, I would mention Hitler. The power that we're talking about tonight, you know, fits into what they have done as well as what I and others have done.
+But, but, but Howard, I'm going to pick a hole in your theory right now.
+
+[01:02:42] Howard Bloom:  
+Go ahead.
+
+[01:02:43] Art Bell:  
+And that is that you mention Osama, I would mention Hitler. The power that we're talking about tonight, you know, fits into what they have done as well as what I and others have done.
 
 [01:02:53] Howard Bloom:  
 Exactly.

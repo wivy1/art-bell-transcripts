@@ -624,7 +624,7 @@ No, not at all.
 [01:00:12] Art Bell:  
 All right, so we're going to come back and talk about Hale-Bopp in a moment, and we'll issue another warning because it's going to get a little grim here. This is CBC.
 
-[01:00:21] Ross Mitchell:  
+[01:00:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:01:15] Art Bell:  
@@ -2137,22 +2137,40 @@ Sir, sir,
 I did not say that we can influence thought patterns.
 
 [02:42:27] Art Bell:  
-Ah, that's right, you didn't. People think they hear things. I have found Ed. So we'll just leave it right there. You cannot affect another. You can, you might enter another's mind, but if
+Ah, that's right, you didn't. People think they hear things. I have found, Ed. So we'll just leave it right there. You cannot affect another's-
+
+[02:42:40] Ed Dames:  
+If, if-
+
+[02:42:40] Art Bell:  
+You can, you might enter another's mind, but you-
 
 [02:42:42] Ed Dames:  
-This gentleman wants to write me, I can give our PO box number two.
+If this gentleman wants to write me, I can give our PO box number too.
 
 [02:42:46] Art Bell:  
-All right, we will do that. Following the break here at the top of the hour. Okay. All right, Ed Dames is my guest. I'm Art Bell. We'll be right back.
+All right, we will do that following the break here at the top of the hour.
 
-[02:43:39] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network. It
+[02:42:50] Ed Dames:  
+Okay.
+
+[02:42:51] Art Bell:  
+All right, Ed Dames is my guest. I'm Art Bell. We'll be right back.
+
+[02:43:39] Ross Mitchell (recording):  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:44:01] Art Bell:  
-Is. All right. From Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
+It is. All right. Here from Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
 
 [02:44:36] Ed Dames:  
-That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
+That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you talk about a quickening,
+
+[02:44:44] Art Bell:  
+Mm-hmm.
+
+[02:44:44] Ed Dames:  
+There's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
 
 [02:45:13] Art Bell:  
 All right, first-time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
