@@ -4553,7 +4553,13 @@ Or I pray to the book every day myself. I don't know. It's you know it's one of 
 Well, I've checked it out on the internet, and that's about the extent of what I've seen. And it's pretty detailed, and all these levels. And let me say that I've checked out your website from beginning to end, every word.
 
 [03:17:41] Art Bell:  
-Now we have got a cool website. If you guys over the weekend want something to do, go check out our website. It's `www.artbell.com`, right? And that chupacabra is something else. Oh, it really is. And that chupacabra, by the way, is going to be in our newsletter this coming newsletter. So a lot of people have not seen it. Are going to get to see its absolute ugliness. Listen, you're down in New Orleans.
+Now we have got a cool website. If you guys over the weekend want something to do, go check out our website. It's `www.artbell.com`, right?
+
+[03:17:52] Caller 48 (Mike):  
+And that chupacabra is something else.
+
+[03:17:54] Art Bell:  
+Oh, it really is. And that chupacabra, by the way, is going to be in our newsletter this coming newsletter. So a lot of people who have not seen it are going to get to see its absolute ugliness. Listen, you're down in New Orleans?
 
 [03:18:05] Caller 48 (Mike):  
 Yes, sir.

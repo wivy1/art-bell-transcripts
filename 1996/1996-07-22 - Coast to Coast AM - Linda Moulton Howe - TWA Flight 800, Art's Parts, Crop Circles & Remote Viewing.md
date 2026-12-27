@@ -4203,16 +4203,40 @@ Got an awesome story for you.
 All right.
 
 [03:07:43] Caller 55 (Nathan):  
-Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural roads, lots of curves and stuff. My wife's nephew, five years old at the time, lived with his family, riding on a big old curve back at the foot of the hillside, and a lot of coal was hauled out of there in ten-wheel and eighteen-wheel trucks. Okay, the child had been waking up in the middle of night, coming to his parents and telling them there was a little girl in his bedroom, and they kept saying, "Oh, don't worry about it. You know, there's nobody in there. You're just having a dream or whatnot. And countless times he kept doing this. They never heeded it, never checked. Just you know, telling me he's having a nightmare and going back to bed.
+Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural roads, lots of curves and stuff.
+
+[03:07:50] Art Bell:  
+Mm.
+
+[03:07:51] Caller 55 (Nathan):  
+My wife's nephew, five years old at the time, lived with his family right in a big old curve back at the foot of the hillside, and a lot of coal was hauled out of there in ten-wheel and eighteen-wheel trucks. Okay, the child had been waking up in the middle of night, coming to his parents and telling them there was a little girl in his bedroom, and they kept saying, "Oh, don't worry about it. You know, there's nobody in there. You're just having a dream," or whatnot. And countless times he kept doing this. They never heeded to it, never checked. Just, you know, tell him he was having a nightmare and go on back to bed.
 
 [03:08:25] Art Bell:  
-Yes,
+Yes, sir.
 
 [03:08:26] Caller 55 (Nathan):  
-Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, "The little girl told me I better come sleep with you." And she said, "Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, 10 minutes later, a coal truck skipped off the curve, crashed right through his bedroom, and did about $10,000 worth of damage to their house.
+Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, "The little girl told me I better come sleep with you." And she said, "Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, 10 minutes later, a coal truck skipped off the curve, crashed right through his bedroom,
+
+[03:08:56] Art Bell:  
+My God.
+
+[03:08:56] Caller 55 (Nathan):  
+and did about $10,000 worth of damage to their house.
 
 [03:08:59] Art Bell:  
-Oh my God. I believe these things do occur. There's no question about it. It's precognition. It's a guardian angel. It's whatever you want to call it, but it does happen. Yeah, it does. And anybody who denies it is just flat out wrong. Absolutely. I appreciate your call, sir. Bristol, Tennessee. These warnings do occur. Some people will say it was my guardian angel. Some will simply call it precognition or a psychic insight. Whatever you want to call it, I don't care. These things do occur. It has happened to me one time. That's all. My whole life, once. But there was no question about it. It wasn't an iffy situation. I knew. I saw an event, and I knew an event was coming before it occurred. In fact, it was like the only way I can describe the feeling was it was like waves washing over me, irresistible, strong, and they continued to get stronger until the event occurred. I mean, waves just washing over me, one after another after another, telling me this was about to happen. I've told this story a few times on the air. One of these days, I'll tell it again. But these things do occur. You put whatever name on them you want. Wild card line, you're on the air.
+Oh my God. I believe these things do occur. There's no question about it. It's precognition. It's a guardian angel. It's whatever you want to call it, but it does happen.
+
+[03:09:13] Caller 55 (Nathan):  
+Yes, it does.
+
+[03:09:13] Art Bell:  
+And anybody who denies it is just flat out wrong.
+
+[03:09:18] Caller 55 (Nathan):  
+Absolutely.
+
+[03:09:19] Art Bell:  
+I appreciate your call, sir. Bristol, Tennessee. These warnings do occur. Some people will say it was my guardian angel. Some will simply call it precognition or a psychic insight. Whatever you want to call it, I don't care. These things do occur. It has happened to me one time. That's all. My whole life, once. But there was no question about it. It wasn't an iffy situation. I knew. I saw an event, and I knew an event was coming before it occurred. In fact, it was like the only way I can describe the feeling was it was like waves washing over me, irresistible, strong, and they continued to get stronger until the event occurred. I mean, waves just washing over me, one after another after another, telling me this was about to happen. I've told this story a few times on the air. One of these days, I'll tell it again. But these things do occur. You put whatever name on them you want. Wild card line, you're on the air.
 
 [03:10:28] Caller 56 (Josh):  
 Hello, Mr. Bell.

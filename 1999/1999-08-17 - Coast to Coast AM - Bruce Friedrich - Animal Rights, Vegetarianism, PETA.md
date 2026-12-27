@@ -1753,7 +1753,13 @@ And that again, that pollutes our groundwater. It erodes our topsoil. Environmen
 Well, actually, the way we do it, I agree with you. In North Carolina, they've got a real problem with pigs and all the runoff into the ocean and the terrible things that's producing in the estuaries and all the rest of it.
 
 [01:46:07] Bruce Friedrich:  
-And dairy cows in California have completely destroyed one of our best freshwater aquifers. Has been rendered completely undrinkable as a result of dairy cows.
+And dairy cows in California
+
+[01:46:09] Art Bell:  
+I'm with you there.
+
+[01:46:09] Bruce Friedrich:  
+have completely destroyed-one of our best freshwater aquifers has been rendered completely undrinkable as a result of dairy cow production.
 
 [01:46:16] Art Bell:  
 All right, so if I were to bring you, Bruce, have you ever had Kobe beef, Bruce?

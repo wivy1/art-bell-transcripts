@@ -1184,22 +1184,40 @@ Yeah, I you know I'd like to believe that they would be friendly and everything,
 Oh, I don't know. I'd say it's an even shot.
 
 [01:14:58] Caller 16 (Kevin):  
-Yeah.
+Yeah, well-
 
 [01:14:59] Art Bell:  
-Either they're on the one hand going to be friendly or they're going to regard us as. humans,
+Either they're on the one hand going to be friendly or they're going to regard us as, uh... Mm.
 
 [01:15:05] Caller 16 (Kevin):  
-There's there's friendly ones and there's distrusting mischievous ones, you know.
+Just like humans, there's friendly ones and there's distrusting, mischievous ones, you know.
 
 [01:15:12] Art Bell:  
-Well, maybe they'll regard us as food. Nah. Yum yum yum. I'm not too worried about that, but you think you would not be a tasty morsel?
+Well, maybe they'll regard us as food.
+
+[01:15:17] Caller 16 (Kevin):  
+Nah.
+
+[01:15:17] Art Bell:  
+Yum yum yum.
+
+[01:15:18] Caller 16 (Kevin):  
+I'm not too worried about that, but-
+
+[01:15:21] Art Bell:  
+You think you would not be a tasty morsel?
 
 [01:15:26] Caller 16 (Kevin):  
 I don't think so. I've heard human flesh tastes sweet to those that have tried it, but yeah. You haven't heard that?
 
 [01:15:33] Art Bell:  
-No. No, I've never I've never heard the word sweet used.
+No.
+
+[01:15:35] Caller 16 (Kevin):  
+Yeah.
+
+[01:15:36] Art Bell:  
+No, I've never heard the word sweet used.
 
 [01:15:38] Caller 16 (Kevin):  
 Yeah, well,
