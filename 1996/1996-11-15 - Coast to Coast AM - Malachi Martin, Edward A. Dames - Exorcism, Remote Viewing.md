@@ -1452,7 +1452,13 @@ Well, I'll tell you, if life goes on as it's going at the present moment. I do n
 Rome doesn't take a lot of polls, does it?
 
 [01:47:18] Malachi Martin:  
-Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls. They've got a man in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he is continually taking polls on all these questions.
+Well, actually, Rome does, but pretends it doesn't.
+
+[01:47:21] Art Bell:  
+I see.
+
+[01:47:22] Malachi Martin:  
+Yes, they take polls. They've got a man in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he is continually taking polls on all these questions.
 
 [01:47:35] Art Bell:  
 Really, Rome's pollster.

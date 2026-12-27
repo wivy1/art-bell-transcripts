@@ -620,10 +620,16 @@ I had considered becoming one. I came real close. I wish now. I may still do it.
 You've seen the photographs, caller?
 
 [00:59:10] Caller 1 (Frank):  
-Okay. Yes, I have them on my web. I see them all in Ken's and his room where he has a lot of electronic equipment. I see. Looks like his grandfather and his grandmother there. Yeah. And also, I guess that was that 18 or 12 feet tall with all that equipment and things in there.
+Okay. Yes, I have them on my web. I see them all in Ken's and his room where he has a lot of electronic equipment. I see his- looks like his grandfather and his grandmother there.
 
-[00:59:25] John Shepherd:  
-And yes, that's correct. About 18 feet 6 inches tall. That room has modular flooring and steel frame floors that you can adjust or remove entire sections of, so you can accommodate such large equipment.
+[00:59:19] Art Bell:  
+Yeah.
+
+[00:59:20] Caller 1 (Frank):  
+And also, I guess that was that 18 or so feet tall with all that equipment and things in there, and-
+
+[00:59:27] John Shepherd:  
+Yes, that's correct. About 18 feet 6 inches tall. That room has modular flooring and steel frame floors that you can adjust or remove entire sections of, so you can accommodate such large equipment.
 
 [00:59:39] Caller 1 (Frank):  
 And then I see the high-voltage part of it, that part there too, that goes up to the antennas.
