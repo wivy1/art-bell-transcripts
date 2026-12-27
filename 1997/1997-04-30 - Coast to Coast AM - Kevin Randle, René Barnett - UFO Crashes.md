@@ -491,16 +491,16 @@ The problem you run into in today's environment with photographs, frankly, is an
 Ah, while that's true, this you might take a look. Do you have access to the web?
 
 [00:42:42] Kevin Randle:  
-Oh, I looked. I looked at your site this evening when I was waiting to come on the show.
+Oh, I looked. I looked at your website this evening when I was waiting to come on the show.
 
 [00:42:47] Art Bell:  
-Good, good. Did you see the picture with the helicopter and the?
+Good, good, good. Did you see the picture with the helicopter and the saucer?
 
 [00:42:50] Kevin Randle:  
-I didn't. I didn't go that deep into it. All
+I didn't. I didn't go that deep into it.
 
 [00:42:52] Art Bell:  
-Right.
+All right. All right.
 
 [00:42:52] Kevin Randle:  
 I'll go take another look tomorrow.
@@ -509,16 +509,31 @@ I'll go take another look tomorrow.
 All right. The reason I say this is because I was sent the original 35-millimeter photograph. I scanned that in myself.
 
 [00:43:01] Kevin Randle:  
-Well, but what I'm saying is it's so easy to even create a negative in today's environment. Yes. That that it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.
+Well, but what I'm saying is it's so easy to even create a negative in today's environment-
+
+[00:43:07] Art Bell:  
+Yes.
+
+[00:43:08] Kevin Randle:  
+That it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.
 
 [00:43:15] Art Bell:  
-Okay, so then photographic evidence, whether it's a still photograph or even video, video, no matter how good it is, it's not going to be accepted.
+Okay, so then photographic evidence, whether it's a still photograph or even video-
+
+[00:43:19] Kevin Randle:  
+Video.
+
+[00:43:20] Art Bell:  
+No matter how good it is, it's not going to be accepted.
 
 [00:43:23] Kevin Randle:  
-I in today's environment, we've got a real problem with that, and in fact, I just saw something somewhere on the web today talking about a video toaster for under $10,000. Now I know when they originally came out, they were $500,000 or more.
+I- In today's environment, yeah, we've got a real problem with that, and in fact, I just saw something somewhere on the web today talking about a video toaster for under $10,000. Now I know when they originally came out, they were $500,000 or more.
+
+[00:43:39] Art Bell:  
+A video toaster?
 
 [00:43:41] Kevin Randle:  
-A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if you've got video tape of a flying saucer or an object, you've got to have a photographer who has impeccable credentials or multiple witnesses. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
+It's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if you've got video tape of a flying saucer or an object, you've got to have a photographer who has impeccable credentials or multiple witnesses. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
 
 [00:44:26] Art Bell:  
 All right. All right.
@@ -526,13 +541,37 @@ All right. All right.
 What about Phoenix? Phoenix is a good example of that. Sightings over Phoenix were seen by thousands, and they've got videotape as well. Where does that investigation stand?
 
 [00:44:39] Kevin Randle:  
-My understanding is they're still in the process of investigating it because it's a fairly recent activity, and you have to take a look at the whole body of evidence that is available from that. And if you've got, as I say, videotape from two or three cameras from two or two or three sources, and you have people who are credible people, such as you and I. I mean, you wouldn't be out there faking a video of a flying saucer, neither would I. No, we don't have a history of creating those sorts of hoaxes, if you will. Then, then you begin to assemble some very credible evidence. But I think the point that we need to take a look at, and you allude to it, so another sighting of lights in the sky, or even a daylight disc, isn't going to help us. If we start building the cases from a scientific standpoint and looking at the evidence very, very carefully, and taking the witness testimony and asking all the questions that should be asked, not just the ones we want to hear the answers for, and put together a solid body of evidence. Even if we do not have a bit of metal, we're still going to be able to put together some very credible cases. And when those opportunities to collect the bits of metal have come about, the scientific community have ignored them. Chris Styles and Don Ledger in Nova Scotia have just spent the last couple of years investigating the Shag Harbour case from October of 1967.
+My understanding is they're still in the process of investigating it because it's a fairly recent activity, and you have to take a look at the whole body of evidence that is available from that. And if you've got, as I say, videotape from two or three cameras from two or three sources, and you have people who are credible people, such as you and I. I mean, you wouldn't be out there faking a video of a flying saucer.
+
+[00:45:07] Art Bell:  
+No.
+
+[00:45:07] Kevin Randle:  
+Neither would I.
+
+[00:45:08] Art Bell:  
+No.
+
+[00:45:09] Kevin Randle:  
+We don't have a history of creating those sorts of hoaxes, if you will. Then, then you begin to assemble some very credible evidence. But I think the point that we need to take a look at, and you allude to it, so another sighting of lights in the sky, or even a daylight disc, isn't going to help us. If we start building the cases from a scientific standpoint and looking at the evidence very, very carefully, and taking the witness testimony and asking all the questions that should be asked, not just the ones we want to hear the answers for, and put together a solid body of evidence. Even if we do not have a bit of metal, we're still going to be able to put together some very credible cases. And when those opportunities to collect the bits of metal have come about, the scientific community have ignored them. Chris Styles and Don Ledger in Nova Scotia have just spent the last couple of years investigating the Shag Harbour case from October of 1967.
 
 [00:46:14] Art Bell:  
 I don't know about that.
 
 [00:46:15] Kevin Randle:  
-I was going to explain. Okay. The an object apparently either fell into the into Shag Harbour or dove into Shag Harbour to avoid something. The Canadian government attempted to find out what fell into it. They were Shag Harbor. They were accompanied by Americans, and there's even an indication that the Soviets were involved in some fashion, trying to get in there to look what was going on. Really? What's so important about this case is it happened in October of 1967. This is when the Condon Committee was out investigating UFOs for the United States Air Force. $550,000 of our tax money they're spending to investigate UFOs. Here is the perfect example of a case that could produce very good physical evidence. The Condon Committee called up into Canada, made a couple of phone calls, thought that just some teenagers saw some lights in the sky and didn't follow up on it at all. And Chris Styles and Don Ledger have spent a great deal of time following up and gathering documentation, realizing here was an opportunity for the Condon Committee to do exactly what they were supposed to be doing: a scientific analysis of a UFO sighting, and they just blew it off.
+I was going to explain.
+
+[00:46:16] Art Bell:  
+Okay.
+
+[00:46:17] Kevin Randle:  
+An object apparently either fell into Shag Harbour or dove into Shag Harbour to avoid something. The Canadian government attempted to find out what fell into it. They were- Fell into Shag Harbour. They were accompanied by Americans, and there's even an indication that the Soviets were involved in some fashion, trying to get in there to look what was going on.
+
+[00:46:39] Art Bell:  
+Really?
+
+[00:46:40] Kevin Randle:  
+What's so important about this case is it happened in October of 1967. This is when the Condon Committee was out investigating UFOs for the United States Air Force. $550,000 of our tax money they're spending to investigate UFOs. Here is the perfect example of a case that could produce very good physical evidence. The Condon Committee called up into Canada, made a couple of phone calls, thought that just some teenagers saw some lights in the sky and didn't follow up on it at all. And Chris Styles and Don Ledger have spent a great deal of time following up and gathering documentation, realizing here was an opportunity for the Condon Committee to do exactly what they were supposed to be doing: a scientific analysis of a UFO sighting, and they just blew it off.
 
 [00:47:27] Art Bell:  
 All right, whether it's the Condon Committee or Blue Book or any of the other investigations that have occurred, have there been, in your opinion, any really legitimate investigations conducted? And by that I mean by some official source, government or otherwise, whatever.
@@ -1731,30 +1770,40 @@ Yeah, I'm curious. How do you people in Roswell feel about all this attention on
 Well, I could only speak for myself. It's half good, half bad. I mean, you go around other cities and people ask you where you're from, and they associate you with aliens.
 
 [02:16:15] Art Bell:  
-And you say Roswell, and they say ETS.
+And you say Roswell, and they say ETs, yeah.
 
-[02:16:17] Kevin Randle:  
-Yeah, I can actually go you one better than that. I was sending a letter to Jesse Marcel Jr. and I went to the local post office to post it, and the and the the woman working behind the counter said, "Is this the guy that saw the flying saucer? I said, well, yes, it actually is. Do you know him?
+[02:16:17] Caller 17:  
+That's exactly right.
 
-[02:16:35] Caller 17:  
-Yes, I actually do.
+[02:16:18] Kevin Randle:  
+I can actually go you one better than that. I was sending a letter to Jesse Marcel Jr. and I went to the local post office to post it, and the woman working behind the counter said, "Is this the guy that saw the flying saucer?" I said, "Well, yes, it actually is." "Do you know him?" "Yes, I actually do."
 
+[02:16:37] Caller 17:  
 I have a short story for you guys, real quick.
 
 [02:16:39] Art Bell:  
 All right.
 
 [02:16:39] Caller 17:  
-A friend of mine went into a local health food store a couple of weeks ago, and he said he saw this lady pull up behind him with Texas license plate. Well, he got out, went inside the store. The lady got out, followed him in, and while my friend was looking around at for whatever he wanted to buy, he heard the lady go up to the cash, the lady at the cash register say, "where's the best place to see aliens? Well, you know, in Roswell, there.
+A friend of mine went into a local health food store a couple of weeks ago, and he said he saw this lady pull up behind him with Texas license plate. Well, he got out, went inside the store. The lady got out, followed him in, and while my friend was looking around at for whatever he wanted to buy, he heard the lady go up to the cash, the lady at the cash register say, "Where's the best place to see aliens?" So, you know.
+
+[02:17:09] Art Bell:  
+In Roswell there?
 
 [02:17:10] Caller 17:  
-Yeah, yeah. Well, the best place is the concession. Well,
+Yeah, yeah. It's-
+
+[02:17:12] Kevin Randle:  
+Well, the best place-
+
+[02:17:13] Caller 17:  
+A big misconception.
 
 [02:17:14] Art Bell:  
-Believe me,
+Well, believe me, we-
 
 [02:17:15] Caller 17:  
-Old green men run around here all the time.
+People think there's little green men run around here all the time.
 
 [02:17:17] Art Bell:  
 I hear you. I live in Pahrump, adjacent to or not far from Area 51, and we get the same questions all the time. And there are some good answers to it, by the way. All right, listen, Kevin. We're at the bottom of the hour. Hang tight. We'll be right back to you. My guest is Kevin Randle. The subject: ufology. I'm Art Bell, and this, of course, is CBC.
