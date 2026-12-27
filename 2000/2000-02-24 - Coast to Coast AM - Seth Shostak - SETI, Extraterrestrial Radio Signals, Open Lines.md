@@ -2429,7 +2429,7 @@ So they have to, you know, they look at one patch of sky for a second or two, an
 That's right.
 
 [02:47:00] Seth Shostak:  
-So that's a big win. So they have all these data, and these data then are shipped back to Berkeley, and then the SETI home team, the team Art Bell, you know, they download some of this data, they crunch away, they find some signals. There have been millions of signals that have been found in this project so far, millions. Okay, those data, those signals that have been found, of course, are all being archived there back at Berkeley. Now, what do you do with them aside from filling up somebody's hard disk with them? Well, what they have to do is they have to wait until, by chance, the receiver here happens to run across that same patch of sky again.
+So that's a big win. So they have all these data, and these data then are shipped back to Berkeley, and then the SETI@home team, the team Art Bell, you know, they download some of this data, they crunch away, they find some signals. There have been millions of signals that have been found in this project so far, millions. Okay, those data, those signals that have been found, of course, are all being archived there back at Berkeley. Now, what do you do with them aside from filling up somebody's hard disk with them? Well, what they have to do is they have to wait until, by chance, the receiver here happens to run across that same patch of sky again.
 
 [02:47:39] Art Bell:  
 So for the computer, it's a giant collation job.

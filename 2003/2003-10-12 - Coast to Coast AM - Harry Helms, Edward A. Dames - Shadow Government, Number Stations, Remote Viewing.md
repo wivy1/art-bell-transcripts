@@ -2379,13 +2379,19 @@ Ed, we're at the end of the program. Very quickly, what would you like to promo?
 Yeah, `remoteviewing2003.com`. We'll get it for you.
 
 [02:48:16] Art Bell:  
-In other words, go to that website, and whatever you've got coming up is on there, including Mind Dazzle. They can find out about that and so forth. They can
+In other words, go to that website, and whatever you've got coming up is on there.
+
+[02:48:20] Edward A. Dames:  
+It is.
+
+[02:48:20] Art Bell:  
+Including Mind Dazzle. They can find out about that and so forth.
 
 [02:48:23] Edward A. Dames:  
-Read your teacher's `mind.com` or read your parents' `mind.com`. I would encourage all of the parents. Well,
+They can read your- `readyourteachersmind.com` or `readyourparentsmind.com`. I would encourage all of the parents-
 
 [02:48:30] Art Bell:  
-How about read your child's `mind.com`?
+Well, how about `readyourchildsmind.com`?
 
 [02:48:33] Edward A. Dames:  
 No, no, no. We have to leave the kids alone.
@@ -2424,7 +2430,7 @@ One no one eight six six.
 Eight six six. Sorry about that. That's one
 
 [02:49:24] Edward A. Dames:  
-Zero seven.
+Six zero seven.
 
 [02:49:25] Art Bell:  
 Six zero seven.
@@ -2436,7 +2442,7 @@ Eight four three nine.
 Eight four three nine.
 
 [02:49:29] Edward A. Dames:  
-The last seven years, I've said it at least twice. I'll say it again. Welcome back, Art.
+In the last seven years, I've said it at least twice. I'll say it again. Welcome back, Art.
 
 [02:49:34] Art Bell:  
 You have said that a few times, haven't you?

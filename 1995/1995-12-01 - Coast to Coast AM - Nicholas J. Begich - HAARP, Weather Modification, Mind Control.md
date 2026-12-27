@@ -1304,31 +1304,79 @@ Maui, Hawaii.
 Maui, Hawaii. Okay.
 
 [02:11:36] Caller 13 (Tim):  
-Yeah. My name is Tim. Doctor, I've got a couple questions for you. Of course, I don't know if you folks remember or not, but when the Daily Briefing Officer came out at the end of the air war and when they were ready to start the ground war in the Middle East war, the Daily Briefing Officer stated that now we're going to turn on the psyops. He caught himself very quickly, began to change his approach of what he was saying, and it of course was very mysterious that they all just surrendered after they were dug in and entrenched for a long time. But that's not my
+Yeah. My name is Tim. Doctor, I've got a couple questions for you. Of course, I don't know if you folks remember or not, but when the Daily Briefing Officer came out at the end of the air war and when they were ready to start the ground war in the Middle East war, the Daily Briefing Officer stated that now we're going to turn on the psyops. He caught himself very quickly, began to change his approach of what he was saying, and it of course was very mysterious that they all just surrendered after they were dug in and entrenched for a long time. But that's not my question.
 
 [02:12:04] Art Bell:  
-Question. It is a good point though.
+True. It is a good point though.
 
 [02:12:06] Caller 13 (Tim):  
-Yeah, and that that can be documented. By the way, that is on tape. We're down here in Hawaii. I'm electromagnetic engineer, and we've been keyed into this thing since about March or April. I've read your not your book, but I've read your article in the Tesla, Extraordinary Science, and gotten some additional information. I've also read the Eastlund patents completely, and I understand them of course. And the thing is, is that we're hearing here, actually hearing, and I'd say it's 4 out of 10 people are hearing a very high frequency pitched sound. In my mind, I used to work in the studios. It sounds like it's about anywhere from 14 to 16 k, meaning as far as kilohertz are concerned, an audible frequency. Excuse me. But the thing that we're finding is is that when we take a regular audio spectrum analyzer, we're not able to at all identify this frequency in terms of any amplitude over normal base ambient amplitude of all sounds.
+Yeah.
+
+[02:12:07] Nicholas J. Begich:  
+Very good point.
+
+[02:12:08] Caller 13 (Tim):  
+And that that can be documented. By the way, that is on tape. We're down here in Hawaii. I'm electromagnetic engineer, and we've been keyed into this thing since about March or April. I've read your not your book, but I've read your article in the Tesla, Extraordinary Science, and gotten some additional information. I've also read the Eastlund patents completely, and I understand them of course. And the thing is, is that we're hearing here, actually hearing, and I'd say it's 4 out of 10 people are hearing a very high frequency pitched sound. In my mind, I used to work in the studios. It sounds like it's about anywhere from 14 to 16 k, meaning as far as kilohertz are concerned, an audible frequency. Excuse me. But the thing that we're finding is is that when we take a regular audio spectrum analyzer, we're not able to at all identify this frequency in terms of any amplitude over normal base ambient amplitude of all sounds.
 
 [02:13:01] Art Bell:  
 Let me stop you and ask you throughout the Hawaiian Islands on Maui, how widespread?
 
 [02:13:07] Caller 13 (Tim):  
-It's everywhere. We can even go down into deep gulches and ravines where there is absolutely no RF. And by the way, we have a 14 gigahertz spectrum analyzer. We're trying to get a 50 ku ka band spectrum analyzer amp so that we can see if this is a much higher frequency. But we were able to take an automobile radar unit, which will detect Ka band, which is between 43 and 50 some gigahertz. Right. And we were able to find certain carrier waves, but they were coming off the top of the crater here. I think you're familiar with Maui, sir, and or I believe you're going to come here shortly. Anyway, the tests that we've done virtually everywhere, not only on this island but on other islands, with the spectrum analyzer and with other various detector devices, have literally evaded us as to the source of what we're hearing. And there are far too many people here who are in fact hearing it for it to be simply anomalous. And in my hearing, I worked in studios in Los Angeles for years, and I keyed and tuned up my ears to hear very slight nuances of sound changes, and the bottom line here is is that this is so loud at night when the actual ambient noise level or noise floor of the environment that I live in, and Maui is a very quiet place. We don't have a lot of traffic and things here. That sometimes I find myself literally waking in the middle of the night. I've also had myself during the middle of the day literally go into brain lock, literally where I have had no ability to understand who I was, where I was, and I was in my own house. I was going to the refrigerator, as it turned out, and it lasted for 10 seconds. And I shook it off, meaning I shook my head and I go, "What in the world is going on here?" But it was very strange. We also periodically, in surveying people, have found that people have had strange pains in their side of their head on the left side, a pain that periodically maybe only happens once a month, but the pressure and the pain of it is so great that you literally feel like you're going to drop to the floor.
+It's everywhere. We can even go down into deep gulches and ravines where there is absolutely no RF. And by the way, we have a 15- 14 gigahertz spectrum analyzer. We're trying to get a 50 Ku- Ka band spectrum analyzer amp so that we can see if this is a much higher frequency. But we were able to take an automobile radar unit, which will detect Ka band, which is between 43 and 50 some gigahertz.
+
+[02:13:34] Art Bell:  
+Right.
+
+[02:13:35] Caller 13 (Tim):  
+And we were able to find certain carrier waves, but they were coming off the top of the crater here. I think you're familiar with Maui, sir.
+
+[02:13:43] Nicholas J. Begich:  
+Right.
+
+[02:13:43] Caller 13 (Tim):  
+And, or I believe you're going to come here shortly. Anyway-
+
+[02:13:45] Nicholas J. Begich:  
+Right, I am.
+
+[02:13:47] Caller 13 (Tim):  
+The tests that we've done virtually everywhere, not only on this island but on other islands, with the spectrum analyzer and with other various detector devices, have literally evaded us as to the source of what we're hearing. And there are far too many people here who are in fact hearing it for it to be simply anomalous. And in my hearing, I worked in studios in Los Angeles for years, and I keyed and tuned up my ears to hear very slight nuances of sound changes, and the bottom line here is is that this is so loud at night when the actual ambient noise level or noise floor of the environment that I live in, and Maui is a very quiet place. We don't have a lot of traffic and things here. That sometimes I find myself literally waking in the middle of the night. I've also had myself during the middle of the day literally go into brain lock, literally where I have had no ability to understand who I was, where I was, and I was in my own house. I was going to the refrigerator, as it turned out, and it lasted for 10 seconds. And I shook it off, meaning I shook my head and I go, "What in the world is going on here?" But it was very strange. We also periodically, in surveying people, have found that people have had strange pains in their side of their head on the left side, a pain that periodically maybe only happens once a month, but the pressure and the pain of it is so great that you literally feel like you're going to drop to the floor.
 
 [02:15:10] Art Bell:  
-All right,
+All right. Well, that's-
 
 [02:15:10] Caller 13 (Tim):  
-Yeah. I would just like to think that in studying how they're projecting this pattern, this beam, many times I think they may be testing it out over the ocean, possibly or on a grid line or flux line over the ocean, and I think that something is going on here on a full-time basis. All right, all right, sir. They're also building a particle accelerator on top of the crater
+And-
+
+[02:15:11] Nicholas J. Begich:  
+Okay-
+
+[02:15:12] Caller 13 (Tim):  
+So I would just like to know-
+
+[02:15:12] Art Bell:  
+That's-
+
+[02:15:13] Caller 13 (Tim):  
+I think that in studying how they're projecting this pattern, this beam, many times I think they may be testing it out over the ocean, possibly or on a grid line or flux line over the ocean, and I think that something is going on here on a full-time basis.
+
+[02:15:26] Art Bell:  
+All right, all right, sir.
+
+[02:15:27] Caller 13 (Tim):  
+They're also building a particle accelerator on top of the crater here.
 
 [02:15:29] Art Bell:  
-Here. All right, thank you. That's from Maui. That's quite a story.
+All right, thank you. That's from Maui. That's quite a story.
 
 [02:15:32] Nicholas J. Begich:  
-If I can respond to that, I've heard rumor that there is a small RF transmitter being used on Maui. I'll be there sometime in early March to lecture, but when you talk about the impact on individuals, and because you're technically oriented, there's a patent that you should look up. It's number three three nine three two seven nine, and it was issued to Patrick Flanagan on July 16th, 1968. And what it is is it's for a device called a neurophone that was also written up in the September 14th, 1962, copy of Life magazine. And the neurophone is a device that takes sound, digitizes that sound, and then inputs it through any nerve ending where it ends up in the brain. So it sounds like you're hearing something, but it's done with an electromagnetic digitized transmission. And when he first invented this device, it was in the early '50s, or excuse me, the late '50s. And he applied for patent, and it took him seven years to finally get that patent. And what happened is the patent office denied it, said it'd never work. He took the device in, asked if there was a deaf employee or someone deaf on the staff that they could test this with. They had one, a deaf person came in. They hooked him up to the neurophone for the first time in 15 years. The guy could hear. They immediately opened the case file, granted him the patent. Subsequently, he then applied a month later for a second patent that he had developed working in a Navy project on dolphin speech through Tufts University. That was an even finer sound quality. I mean, very fine sound quality. Immediately upon filing, the United States Navy seized it under a national security order for six years and locked it up. And that technology has been around a long time. And I was in-I was with Patrick two weeks ago and tried one of these neurophones. Yes, and it works as advertised. You hook it up. I hooked it up to my thumbs, and there are two electrodes with capacitors. It took Tchaikovsky, ran the sound through the conditioner, which was the neurophone, into the electrodes, and it was like when you imagine a piece of music in your head, forget concentrating on it and crank the volume up ten notches, and that's what you get in a neurophone. And he's mentioned, and this technology is mentioned in our book as sort of an indicator of what has the U.S. government done since 1967, when they originally seized that patent? What have they done to develop that technology, and could they have developed it wireless? And we don't know the answer to that, but we do know the technology existed then. In fact, that that technology and the other things that Patrick has developed over the years is the subject of a forthcoming book. It's our next project that's coming out sometime in the spring.
+If I can respond to that, I've heard rumor that there is a small RF transmitter being used on Maui. I'll be there sometime in early March to lecture, but when you talk about the impact on individuals, and because you're technically oriented, there's a patent that you should look up. It's number three three nine three two seven nine, and it was issued to Patrick Flanagan on July 16th, 1968. And what it is is it's for a device called a neurophone that was also written up in the September 14th, 1962, copy of Life magazine. And the neurophone is a device that takes sound, digitizes that sound, and then inputs it through any nerve ending where it ends up in the brain. So it sounds like you're hearing something, but it's done with an electromagnetic digitized transmission. And when he first invented this device, it was in the early '50s, or excuse me, the late '50s. And he applied for patent, and it took him seven years to finally get that patent. And what happened is the patent office denied it, said it'd never work. He took the device in, asked if there was a deaf employee or someone deaf on the staff that they could test this with. They had one, a deaf person came in. They hooked him up to the neurophone for the first time in 15 years. The guy could hear. They immediately opened the case file, granted him the patent. Subsequently, he then applied a month later for a second patent that he had developed working in a Navy project on dolphin speech through Tufts University. That was an even finer sound quality. I mean, very fine sound quality. Immediately upon filing, the United States Navy seized it under a national security order for six years and locked it up. And that technology has been around a long time. And I was in-I was with Patrick two weeks ago and tried one of these neurophones.
+
+[02:17:28] Art Bell:  
+Yes.
+
+[02:17:29] Nicholas J. Begich:  
+And it works as advertised. You hook it up. I hooked it up to my thumbs, and there are two electrodes with capacitors. It took Tchaikovsky, ran the sound through the conditioner, which was the neurophone, into the electrodes, and it was like when you imagine a piece of music in your head, forget concentrating on it and crank the volume up ten notches, and that's what you get in a neurophone. And he's mentioned, and this technology is mentioned in our book as sort of an indicator of what has the U.S. government done since 1967, when they originally seized that patent? What have they done to develop that technology, and could they have developed it wireless? And we don't know the answer to that, but we do know the technology existed then. In fact, that that technology and the other things that Patrick has developed over the years is the subject of a forthcoming book. It's our next project that's coming out sometime in the spring.
 
 [02:18:19] Art Bell:  
 All right, East of the Rockies, you're on the air with Dr. Nick Begich. Hi.
