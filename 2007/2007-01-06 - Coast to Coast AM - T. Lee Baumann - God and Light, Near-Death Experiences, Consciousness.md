@@ -436,9 +436,9 @@ What made you decide to write a book?
 Well, it was quite serendipitous. What happened back in the 1970s, and this was when I was actively practicing. I considered myself a religious skeptic, and I developed an interest because of Raymond Moody, who was another physician and philosopher who came out with the first book, first published book on the near-death experience. Obviously, being a physician, that interest interested me. I, both my wife, who was also a physician, and myself, found ourselves unfortunately resuscitating people, and we always wondered, you know, what exactly was going on during the resuscitative process. We had a good idea what was going on from the medical and physiologic standpoint, but from the spiritual standpoint, of course, you learn absolutely nothing. And I guess that's because there's really nothing to learn. Nothing can be proven from that standpoint.
 
 [00:44:31] Art Bell:  
-Well, no, no, no. But there there are things to learn. I mean,
+Well, no, no, no. But there there are things to learn. I mean-
 
-[00:44:34] Art Bell:  
+[00:44:34] T. Lee Baumann:  
 There are.
 
 [00:44:35] Art Bell:  

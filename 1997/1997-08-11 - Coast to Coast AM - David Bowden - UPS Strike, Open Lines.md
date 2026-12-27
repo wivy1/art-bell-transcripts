@@ -1214,31 +1214,37 @@ Well, yeah,
 See that's see our center is a little bit different than your center.
 
 [01:12:43] Caller 12:  
-Well, I don't know. Two two months and a year. I mean, you know, yeah, we haven't hired any new guys in two months. But
+Well, I don't know. Two two months and a year. I mean, you know, yeah, we haven't hired any new guys in two months. But I'm just saying-
 
 [01:12:48] Caller 8 (Byron P. Moore):  
-And see, you've been lucky because you've only worked there for three years and you got hired on full time.
+And see, you've been lucky because you've only worked there, what, three years and you got hired on full time?
 
 [01:12:53] Caller 12:  
-Yeah, but it's a small center too.
+Yeah, but it's a small center too. There's only five thirty drivers.
 
-[01:12:54] Caller 8 (Byron P. Moore):  
-There's only five thirty drivers. See, ours is a bigger center. See, ours is the largest part in the Rocky Mountain region. And see, they there's people that have been waiting there for seven years that haven't been you know become full-time drivers.
+[01:12:55] Caller 8 (Byron P. Moore):  
+Well, and see, ours- See, ours is a bigger center. See, ours is the largest part in the Rocky Mountain region. And see, they there's people that have been waiting there for seven years that haven't been you know become full-time drivers.
 
 [01:13:08] Caller 12:  
-Well,
+Well, I'm- Yeah.
 
 [01:13:08] Caller 8 (Byron P. Moore):  
-Yeah. See, your center is a little different from ours.
+See, your center is a little different from ours.
 
 [01:13:10] Caller 12:  
-I'm sure it is. I'm sure there's a lot of differences depending on how big your center is. Yeah. A gentleman called earlier, and was this is some of the things that I'm experiencing with the picket and the picket line and such. We're getting a lot of basically, I don't know how to put it. They're playing pretty dirty. The union is okay. And I didn't particularly I don't particularly support everything that the union is going after. Okay, I got-
+I'm sure it is. I'm sure there's a lot of differences depending on how big your center is.
+
+[01:13:14] Caller 8 (Byron P. Moore):  
+Yeah.
+
+[01:13:14] Caller 12:  
+But a gentleman called earlier, and then, and it was- This is some of the things that I'm experiencing with the picket and the picket line and such. We're getting a lot of basically, I don't know how to put it. They're playing pretty dirty, the union is. Okay? And I didn't particularly I don't particularly support everything that the union is going after. Okay, I got a-
 
 [01:13:35] Art Bell:  
 What do you mean when you say the union is playing dirty? What do you mean?
 
 [01:13:37] Caller 12:  
-Well, okay, I'll give you an example. You know, I get a phone call the other day telling me that if I don't go picket, that I'm going to be fined. Okay, well, I did not sign that strike authorization. All right. Now I don't feel like if I didn't sign it, I shouldn't have to go down there and picket. And then if and if I don't, they're going to find me. All right. Now I feel like when it comes right down to it, you know, my wife doesn't work, and I've got a brand new six-month-old baby. Okay, I'm very limited as far as how long I can go without this without working. All right. So I feel like my loyalty first comes to my family. All right. And at this point, the way things are going with the union, I'm losing my loyalty to the union. All right, and my family's coming first. And if it comes right down to it, I'm gonna go to work. All right, now
+Well, okay, I'll give you an example. You know, I get a phone call the other day telling me that if I don't go picket, that I'm going to be fined. Okay, well, I did not sign that strike authorization. All right. Now I don't feel like if I didn't sign it, I shouldn't have to go down there and picket. And then if and if I don't, they're going to fine me. All right. Now I feel like when it comes right down to it, you know, my wife doesn't work, and I've got a brand new six-month-old baby. Okay, I'm very limited as far as how long I can go without this without working. All right. So I feel like my loyalty first comes to my family. All right. And at this point, the way things are going with the union, I'm losing my loyalty to the union. All right, and my family's coming first. And if it comes right down to it, I'm gonna go to work. All right, now
 
 [01:14:23] Art Bell:  
 For UPS.
@@ -1256,10 +1262,10 @@ Well, you know, look, there are some people that didn't even take time to even r
 I'll tell you what.
 
 [01:14:58] Caller 8 (Byron P. Moore):  
-I mean,
+I mean, that's the only thing I can say to you. You should get involved.
 
 [01:14:59] Caller 12:  
-Anybody as involved as I can possibly be. Okay, I've been involved as the next guy. I've been looking at the internet, both sides of it. I've been looking at both sides of the fence. All right. Now the union, what was it in July? They told us what was on the table. Okay, and they said now vote on it. Okay. Now a month has gone by, and there's been three different offers on the table since then. Okay, and the offer, the latest offer that they put out, you have to admit, is a great offer. It's a better. They got a better pension plan. They got a higher. They got one of the best raises in the history of the company. They got bonuses. They got all these kind of things that you know. How can you complain about something like that?
+I've been about as involved as I can possibly be. Okay, I've been involved as the next guy. I've been looking at the internet, both sides of it. I've been looking at both sides of the fence. All right. Now the union, what was it in July? They told us what was on the table. Okay, and they said now vote on it. Okay. Now a month has gone by, and there's been three different offers on the table since then. Okay, and the offer, the latest offer that they put out, you have to admit, is a great offer. It's a better. They got a better pension plan. They got a higher. They got one of the best raises in the history of the company. They got bonuses. They got all these kind of things that you know. How can you complain about something like that?
 
 [01:15:37] Art Bell:  
 Is it time, Byron, for another vote?
