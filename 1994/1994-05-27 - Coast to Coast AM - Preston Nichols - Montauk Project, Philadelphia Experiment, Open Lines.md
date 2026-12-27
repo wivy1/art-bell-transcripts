@@ -437,7 +437,7 @@ Yes, yes, you can.
 Huh?
 
 [00:26:18] Preston Nichols:  
-They go from either zero being in our reality or ninety degrees out being in the imaginary reality. That point, the object is gone.
+They go from either zero being in our reality or 90 degrees out being in the imaginary reality. That point, the object is gone.
 
 [00:26:21] Art Bell:  
 Where is the object?

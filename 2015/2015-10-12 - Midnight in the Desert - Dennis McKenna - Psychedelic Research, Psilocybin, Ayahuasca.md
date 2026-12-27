@@ -1543,13 +1543,13 @@ All right. First of all, thank you very much for your show. It's a wonderful sho
 40 years.
 
 [02:22:50] Art Bell:  
-Forty years, caller, forty years.
+40 years, caller, 40 years.
 
 [02:22:52] Caller 12:  
 Yes, four years. Can you?
 
 [02:22:54] Art Bell:  
-No, no, caller, forty years, forty.
+No, no, caller, 40 years, forty.
 
 [02:22:57] Caller 12:  
 Oh, forty. I'm sorry. Forty. If it's appropriate, can you explain to us your doses and how often you've taken it, and your mission, so that we might understand. I'm not sure this is the appropriate thing to ask you, but you're such a great communicator. Maybe you could share with us your journey to understand what it is and why you're doing it. I'll get off. Great show, Art.

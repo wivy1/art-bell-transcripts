@@ -742,7 +742,7 @@ Echo-
 because it was the one that had 10 missiles go down.
 
 [00:41:52] Art Bell:  
-What are the odds of ten missiles?
+What are the odds of 10 missiles?
 
 [00:41:54] Robert Kaminski:  
 Impossible.

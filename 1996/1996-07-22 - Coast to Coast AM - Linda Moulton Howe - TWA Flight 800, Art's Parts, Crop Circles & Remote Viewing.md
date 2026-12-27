@@ -1961,7 +1961,7 @@ I'm sorry, it's got to be 20 years. So tell us about your pre-birth experience.
 Pre-birth experience.
 
 [01:46:35] Art Bell:  
-I'm kidding. All right, 10 years. Ten years.
+I'm kidding. All right, 10 years. 10 years.
 
 [01:46:37] Caller 26:  
 If I had 10 years or say 12 years to go back, I would probably tell my father to invest in a video games.

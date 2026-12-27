@@ -4189,7 +4189,7 @@ Well, let's see. With the 16 pieces, he had 16 pieces scattered on the table.
 So they charged them with having 16 guns.
 
 [02:53:38] Caller 54 (Valerie):  
-Sixteen guns plus, he had two that were whole.
+16 guns plus, he had two that were whole.
 
 [02:53:42] Art Bell:  
 I find that a little hard. So that'd be a total of eighteen, right?

@@ -2165,7 +2165,7 @@ Well, if you've got a good receiver, it's got an RF gain control on it, so turn 
 That's true. That's true. Okay.
 
 [02:11:51] Art Bell:  
-All right. Thanks, sir. In the meantime, get cracking on the code and good luck to you. The way, by the way, to get to 13 words per minute, which is required for the general class license, is not to begin at five words per minute. Actually, begin at thirteen words a minute, and you will think it's impossible at first. But your brain actually has an easier time assimilating thirteen words per minute eventually than it does getting five words a minute, and then slowly trying to work your way to thirteen. You will then reach mental blocks which some people cannot surpass. So actually, begin at thirteen and stay at thirteen, and you've got a better chance. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air.
+All right. Thanks, sir. In the meantime, get cracking on the code and good luck to you. The way, by the way, to get to 13 words per minute, which is required for the general class license, is not to begin at five words per minute. Actually, begin at 13 words a minute, and you will think it's impossible at first. But your brain actually has an easier time assimilating 13 words per minute eventually than it does getting five words a minute, and then slowly trying to work your way to thirteen. You will then reach mental blocks which some people cannot surpass. So actually, begin at thirteen and stay at thirteen, and you've got a better chance. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air.
 
 [02:12:39] Caller 11 (Maya):  
 Hello. Hello.

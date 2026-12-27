@@ -3911,7 +3911,7 @@ Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs 
 Art, to my knowledge, that happened only once to us. Now, it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had 10 missiles go down.
 
 [03:26:34] Art Bell:  
-What are the odds of ten missiles?
+What are the odds of 10 missiles?
 
 [03:26:35] Bob Kaminski:  
 Impossible.

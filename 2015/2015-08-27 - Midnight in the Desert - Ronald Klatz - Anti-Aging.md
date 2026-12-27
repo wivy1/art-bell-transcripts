@@ -344,7 +344,7 @@ Ninety nine.
 Okay.
 
 [00:29:46] Ronald Klatz:  
-Yeah. And life expectancy in the United States at that time was about pushing eighty years of age. Now it's excuse me, it was like 78 years of age. Now it's like just over 80 years of age, and in Monaco, which has the highest per capita number of anti-aging physicians in the world, it also has the highest per capita number of millionaires, interestingly enough. So I guess you have to have some money for anti-aging, unfortunately. But life expectancy is now pushing 91 years of age. But Monaco, interestingly, doesn't have the highest life expectancy. The place that has the highest life expectancy on the planet right now is you ready, Art?
+Yeah. And life expectancy in the United States at that time was about pushing 80 years of age. Now it's excuse me, it was like 78 years of age. Now it's like just over 80 years of age, and in Monaco, which has the highest per capita number of anti-aging physicians in the world, it also has the highest per capita number of millionaires, interestingly enough. So I guess you have to have some money for anti-aging, unfortunately. But life expectancy is now pushing 91 years of age. But Monaco, interestingly, doesn't have the highest life expectancy. The place that has the highest life expectancy on the planet right now is you ready, Art?
 
 [00:30:37] Art Bell:  
 Okinawa.
