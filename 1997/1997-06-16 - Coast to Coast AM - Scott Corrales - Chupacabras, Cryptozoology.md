@@ -500,7 +500,7 @@ Well, as we get reports of microbial life in rocks from Mars, the likelihood of 
 Scott Corrales is my guest. He knows about the chupacabra and other mysteries. That is the title of his book, and we're going to talk to him a little more about the chupacabra here in a moment.
 
 [00:46:21] Art Bell:  
-Is there a creature, a winged creature, capable of attacking animals? And we do have hundreds, if not thousands, of bodies of animals, with get this, not just the blood, but in many cases all the internal organs, sort of sucked out of them through a little hole in their neck. That is what the chupacabra is said to be able to do. My guest is Scott Corrales. He wrote a book called Chupacabras and Other Mysteries. And Scott, are you there?
+Is there a creature, a winged creature, capable of attacking animals? And we do have hundreds, if not thousands, of bodies of animals, with, get this, not just the blood, but in many cases all the internal organs, sort of sucked out of them through a little hole in their neck. That is what the chupacabra is said to be able to do. My guest is Scott Corrales. He wrote a book called Chupacabras and Other Mysteries. And Scott, are you there?
 
 [00:47:01] Scott Corrales:  
 I certainly am.
@@ -512,7 +512,13 @@ All right. Has anybody ever recorded the sound of a chupacabra?
 Not to the best of my knowledge, but I understand that it's supposed to be an absolutely positively blood curdling sound.
 
 [00:47:15] Art Bell:  
-Mm-hmm. All right, I have what is considered to be, by most of the people in the field, the legitimate recorded sound of a Bigfoot, and I'm going to play that for you right now. Listen carefully to this because, you know, it is a sound. It could be a chupacabra, it could be a Bigfoot, it could be a chupacabra, it could be they're from the same family. Anyway, here it is. Well, there it is. You wouldn't want to meet that in the middle of the night in the middle of the forest. No way. Certainly not. Now, that's a pretty horrible sound. Is that what people describe?
+Mm-hmm. All right, I have what is considered to be, by most of the people in the field, the legitimate recorded sound of a Bigfoot, and I'm going to play that for you right now. Listen carefully to this because, you know, it is a sound. It could be a chupacabra, it could be a Bigfoot, it could be a chupacabra, it could be they're from the same family. Anyway, here it is. Well, there it is. You wouldn't want to meet that in the middle of the night in the middle of the forest. No way.
+
+[00:48:04] Scott Corrales:  
+Certainly not.
+
+[00:48:05] Art Bell:  
+Ah, now, that's a pretty horrible sound. Is that what people describe?
 
 [00:48:12] Scott Corrales:  
 Ah, I would say that's pretty blood curdling and awful to me. So I think it could be close. However, you now mention Bigfoot. There have been Bigfoot sightings in Puerto Rico as well.
