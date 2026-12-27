@@ -2289,7 +2289,7 @@ Z Q.
 W M Z Q.
 
 [02:20:52] Art Bell:  
-Right, thirteen ninety on the dial in Washington D.C.
+Right, 1390 on the dial in Washington D.C.
 
 [02:20:54] Caller 34 (Art):  
 Thirteen ninety one three nine zero.

@@ -2936,7 +2936,7 @@ Yeah, all right, Art.
 All right, stay right there. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning.
 
 [04:07:40] Unknown Speaker 4:  
-The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather station. KOMO news time 2:29.
+The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather station. KOMO News Time 2:29.
 
 [04:07:51] Eric Kirschner:  
 Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing an eight-month-old boy returned home to her home country a short time ago. She's currently on her way to her hometown. She says she'll hold a news conference later today. President Clinton is expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peacekeeper Richard Holbrooke to take over as UN ambassador. Strikes continue at two General Motors plants in Flint, Michigan. Negotiators for GM and the United Auto Workers have been meeting over the past few days, but have apparently made no progress. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award will be put to good use.
