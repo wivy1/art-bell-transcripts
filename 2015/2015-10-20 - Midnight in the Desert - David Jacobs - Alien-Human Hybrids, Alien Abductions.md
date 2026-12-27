@@ -1069,7 +1069,13 @@ Okay. So the religious angle of it, Professor, the mark of the beast, three sixe
 Right. Well, you know, this happens to people who are religious, people who are not religious, people who are ministers, people who aren't ministers, people around the world who have no idea what the mark of the beast is, or and not only that, but these the aliens themselves do not know religion. They don't understand it. They don't get it. Nor do they know music. They don't get music either. They don't understand it. Or all sorts of things that you would think would just they would know automatically, but in fact they have to sort of learn what it is. And so I don't think it has any biblical implications. I think it's an entirely alien phenomenon.
 
 [02:00:37] Art Bell:  
-Well, maybe, but you know, if they don't know music, I feel sorry for them. That is it's losing a lot. Mike on Skype, very quickly.
+Well, maybe, but you know, if they don't know music, I feel sorry for them. That is-
+
+[02:00:42] David Jacobs:  
+That's right.
+
+[02:00:42] Art Bell:  
+It's losing a lot. Mike on Skype, very quickly.
 
 [02:00:45] Art Bell:  
 Hello.

@@ -2472,7 +2472,7 @@ It's very torturing.
 [03:06:42] Art Bell:  
 First-time caller line, you're on the air with Michael Theroux and Art Bell.
 
-[03:06:45] Caller 16 (Dave):  
+[03:06:45] Art Bell:  
 Hi. Hello, hello.
 
 [03:06:48] Caller 16 (Dave):  
@@ -2482,7 +2482,7 @@ Hello, hello.
 Yes, you're-
 
 [03:06:49] Caller 16 (Dave):  
-Hello, I'm Dave and Art and Mike. It's an honor to talk to you guys.
+Hello, hello, I'm Dave and Art and Mike. It's an honor to talk to you guys.
 
 [03:06:55] Art Bell:  
 Where are you, Dave?
