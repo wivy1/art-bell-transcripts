@@ -680,7 +680,13 @@ I love it.
 My God. My God, Richard, this is a smoking gun. You're saying now. Let me be very clear about this. Let's go over it again. You're saying that camera delivers 2048 normally, pixels. Is that correct?
 
 [00:49:32] Richard C. Hoagland:  
-On Malin's own website, on the camera specs, I have a color photograph. I have his own specs listed. I have the detector array circled in a red box. Yes. It's got two modes. It's got a wide angle scan, which has another set of detectors, and the narrow angle scan.
+On Malin's own website, on the camera specs, I have a color photograph. I have his own specs listed. I have the detector array circled in a red box.
+
+[00:49:42] Art Bell:  
+Yes.
+
+[00:49:43] Richard C. Hoagland:  
+It's got two modes. It's got a wide angle scan, which has another set of detectors, and the narrow angle scan.
 
 [00:49:48] Art Bell:  
 Yes, sir.

@@ -772,10 +772,16 @@ That's right.
 I'm referring to Gulf Breeze and other cases. So therefore these are very impressive evidence. What's most impressive, though-
 
 [01:22:27] Art Bell:  
-All right, I am going to listen, Doctor. I'm going to get you copies of some very impressive photographs. Clear 35-millimeter photographs.
+All right, I am going to- Listen, Doctor. I'm going to get you copies of some very impressive-
+
+[01:22:32] Bruce Goldberg:  
+Please!
+
+[01:22:33] Art Bell:  
+photographs. Clear 35-millimeter photographs.
 
 [01:22:36] Bruce Goldberg:  
-I would I would absolutely love to see them.
+I would absolutely love to see them.
 
 [01:22:37] Art Bell:  
 All right, good. On the toll-free line, you're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
