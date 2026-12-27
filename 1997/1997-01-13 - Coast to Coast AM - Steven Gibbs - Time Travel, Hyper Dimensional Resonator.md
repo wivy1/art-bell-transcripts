@@ -781,10 +781,10 @@ Yes.
 Now there is a man in Chicago who bought one of these machines, and he's gone. He's gone. You've sold 100 machines.
 
 [00:40:01] Steven Gibbs:  
-Over a hundred.
+Over 100.
 
 [00:40:02] Art Bell:  
-Over a hundred. How many of those people do you think are just gone?
+Over 100. How many of those people do you think are just gone?
 
 [00:40:09] Steven Gibbs:  
 Oh boy.

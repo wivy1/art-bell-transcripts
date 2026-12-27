@@ -1373,7 +1373,7 @@ Oh yes. Well, she says, what's the question? I said, how would you like to play?
 I understand that,
 
 [01:55:35] Derrel Sims:  
-But the point is that it's those are six things that that seem to me they seem to be interested in. There may be a hundred.
+But the point is that it's those are six things that that seem to me they seem to be interested in. There may be 100.
 
 [01:55:43] Art Bell:  
 What about the genetic and reproductive angles?

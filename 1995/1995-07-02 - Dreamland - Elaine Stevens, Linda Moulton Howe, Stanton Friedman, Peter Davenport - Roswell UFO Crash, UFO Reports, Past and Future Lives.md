@@ -1166,10 +1166,10 @@ It's a schoolhouse. Toward the eventual goal of perfection. Yes. All right. Now,
 It's a long way from that point.
 
 [01:25:33] Art Bell:  
-Well, your first, the first question he gave you was a good one, and that is, there's a lot of people. A caller, how many? Five, six billion people.
+Well, your first, the first question he gave you was a good one, and that is, there's a lot of people. A caller, how many? 5, 6 billion people.
 
 [01:25:42] Caller 3:  
-Yeah, roughly six billion,
+Yeah, roughly 6 billion,
 
 [01:25:44] Art Bell:  
 I would assume. So there are new people here all the time. More people. If there are no new souls, then obviously the question is, where are these souls coming from?

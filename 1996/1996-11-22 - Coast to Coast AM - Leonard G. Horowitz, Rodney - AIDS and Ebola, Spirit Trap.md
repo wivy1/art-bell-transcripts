@@ -1316,7 +1316,7 @@ Okay, now that's not the worst. Here's the problem: you read the insert, package
 Well, I don't know. We're about 260 million total. Of that number, I don't know how many are children.
 
 [01:39:11] Leonard G. Horowitz:  
-Well, let's figure conservatively twenty to thirty. I know there's about fifty, but let's give these people the benefit of the doubt. Let's say there's 20 to 30 million children,
+Well, let's figure conservatively 20 to 30. I know there's about 50, but let's give these people the benefit of the doubt. Let's say there's 20 to 30 million children,
 
 [01:39:19] Art Bell:  
 Right,

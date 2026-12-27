@@ -257,7 +257,7 @@ Well, that should be something to stay away from.
 Oh, I'm going.
 
 [00:28:16] Art Bell:  
-Two hundred? Did you say 200,000 motorcyclists?
+200? Did you say 200,000 motorcyclists?
 
 [00:28:19] Caller 3 (Jeff):  
 That's the estimate. Yes.

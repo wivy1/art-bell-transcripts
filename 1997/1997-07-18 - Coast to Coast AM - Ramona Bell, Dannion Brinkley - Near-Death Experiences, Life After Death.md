@@ -1492,7 +1492,7 @@ Oh, I do know it was not the end place. I mean, I went through what I would cons
 Right.
 
 [03:16:06] Dannion Brinkley:  
-Anomalies that happen to people. But I have no doubt that that wasn't the end. I was aware, you know, when you think about it, I was aware of four levels, and I was a I went through four, but I was aware that there were a couple of more. I've heard seven. I've heard ten. I've heard seventeen. I've heard forty-four.
+Anomalies that happen to people. But I have no doubt that that wasn't the end. I was aware, you know, when you think about it, I was aware of four levels, and I was a I went through four, but I was aware that there were a couple of more. I've heard 7. I've heard 10. I've heard 17. I've heard 44.
 
 [03:16:27] Art Bell:  
 Yeah.

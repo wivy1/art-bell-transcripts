@@ -47,10 +47,10 @@ Right? Can we back up a little bit, Joyce? What is our status? Forget Iraq for a
 We had agreed in the 1972 Geneva Convention regulations not to stockpile, experiment, or sell weapons of mass destruction, and that would be weapons such as biological weapons, anthrax, botulinum. To name just two of them. So we agreed. The problem is now we have done it. Now, just previously, you mentioned the chemical alarms, and I want to address that because that's incredibly important. There were 14,000 chemical alarms that went off during the Gulf War. You would be surprised to know how many of those the United States government said were malfunctions. Would you like to make a guess?
 
 [00:08:16] Art Bell:  
-Fourteen thousand.
+14,000.
 
 [00:08:17] Joyce Riley:  
-Fourteen thousand.
+14,000.
 
 [00:08:19] Art Bell:  
 Yeah, they said they were all falses. That's
