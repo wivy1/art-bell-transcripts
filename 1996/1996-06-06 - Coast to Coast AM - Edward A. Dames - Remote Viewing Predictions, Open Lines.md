@@ -1013,7 +1013,7 @@ I'll tell you what that interview-it-it sort of makes me want to cash in my 401(
 Yeah.
 
 [01:17:27] Caller 12 (Chris):  
-I was interested. I just read a book by Adrian Gilbert about the Mayan prophecies, and they were talking about the fact that every six to five thousand years there's a cycle that that ends. And there's been four previous to this one, and this one's going to end in 2012. I'm sure you've heard some of that.
+I was interested. I just read a book by Adrian Gilbert about the Mayan prophecies, and they were talking about the fact that every six to five thousand years there's a cycle that ends. And there's been four previous to this one, and this one's going to end in 2012. I'm sure you've heard some of that.
 
 [01:17:45] Art Bell:  
 Oh, I have.

@@ -182,13 +182,19 @@ And he had to be at least seven two.
 Yeah.
 
 [00:11:07] Art Bell:  
-All right. Human features, a hair. He he
+All right. Human features, hair?
 
-[00:11:14] Witness X:  
-Looked he looked felt like a big ape, you know.
+[00:11:13] Witness X:  
+He- he looked- he looked about like a big ape, you know.
 
 [00:11:22] Witness X:  
-His hair was probably 3 to 4 inches long. It was a beautiful, beautiful hair. It was grayish brown color. I haven't seen that color on a another animal, you know, in the wild. I just.
+His hair was probably-
+
+[00:11:22] Art Bell:  
+Would you- would you-
+
+[00:11:23] Witness X:  
+3 to 4 inches long. It was a beautiful, beautiful hair. It was grayish brown color. I haven't seen that color on another animal, you know, in the wild. I just-
 
 [00:11:40] Art Bell:  
 Ah, right. Is was it exactly like an ape that we would see in the zoo, or were there differences?

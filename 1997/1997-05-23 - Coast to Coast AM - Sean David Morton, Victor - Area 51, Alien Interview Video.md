@@ -538,19 +538,31 @@ Yeah.
 But your words about it go a long way toward backing it up or causing people to become very skeptical. May I ask you, Victor, why the room was kept so dark? Is it because of the large eyes and the sensitivity to light?
 
 [01:02:12] Victor:  
-This is the official explanation for the darkness of the room, but you'll note that the alien himself is bathed in light. The room that's dark, and I frankly don't have an adequate explanation for this.
+This is the official explanation for the darkness of the room, but you'll note that the alien himself is bathed in light. It's the room that's dark, and I frankly don't have an adequate explanation for this.
 
 [01:02:32] Art Bell:  
-All right, the alien in the second photograph with the doctor present, whose face I understand has been erased. I'm sorry. With the doctor present in the second-
+All right, the alien in the second photograph with the doctor present, whose face I understand has been erased.
+
+[01:02:39] Victor:  
+I'm sorry?
+
+[01:02:40] Art Bell:  
+With the doctor present in the second-
 
 [01:02:42] Victor:  
-So who told you their face had been erased?
+Who, who told you-
+
+[01:02:43] Sean David Morton:  
+They're wearing surg-
+
+[01:02:44] Victor:  
+Their face had been erased?
 
 [01:02:46] Art Bell:  
-Well, it looks as though it has been. I'm sorry.
+Well, it looks as though it has been.
 
-[01:02:50] Victor:  
-Which figure are you referring to?
+[01:02:49] Victor:  
+I'm sorry, which figure are you referring to?
 
 [01:02:52] Art Bell:  
 I'm referring to an apparent physician who has his finger, a gloved finger-
@@ -574,13 +586,16 @@ In fact, the images are a bit degraded from the VHS copy.
 I'm sure they are. Sure.
 
 [01:03:17] Victor:  
-The telepath in the left foreground is so dark that a number of people have missed him. In fact, Rocket just sent the video to be analyzed by some computer whiz in Phoenix, Arizona.
+The telepath in the left foreground is so dark that a number of people have missed him. In fact, Rocket just sent the video to be analyzed by some computer whiz in Phoenix, Phoenix, Arizona.
 
-[01:03:31] Sean David Morton:  
-We sent it to Doctor Jim Dilettoso, and sure.
+[01:03:37] Art Bell:  
+Uh-huh.
+
+[01:03:37] Sean David Morton:  
+We sent it to Doctor Jim Dilettoso in Phoe-
 
 [01:03:39] Victor:  
-Ah yes, well there he is. Phoenix, yes. Ah, analyzed the footage. Made a number. I made a number of odd statements. But one thing he commented on the three human individuals in the video. There are four. Apparently, he did not even see the person on the left, which I find bizarre.
+Ah yes, well there he is. Phoenix, yes. Ah, he analyzed the footage, made a number of- I- made a number of odd statements. But one thing he commented on the three human individuals in the video. There are four. Apparently, he did not even see the person on the left, which I find bizarre.
 
 [01:04:07] Art Bell:  
 Okay, we'll take a look now. Now the doctor or the physician, whatever we've got here, with his finger in the alien's mouth in the second photograph. The alien was apparently having some sort of seizure and was frothing. Did this? Was this a dying alien? Did this alien die?

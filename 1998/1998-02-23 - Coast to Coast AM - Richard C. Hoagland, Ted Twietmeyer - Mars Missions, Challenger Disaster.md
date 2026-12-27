@@ -353,10 +353,22 @@ That's right.
 Which will vary from coming up on it to right over it to then over on the other side of it. Is that correct?
 
 [00:19:59] Richard C. Hoagland:  
-Yeah. The problem is that at the lowest point you're doing your aerobraking. So what Malin has done with a vast number of very dedicated and clever people at NASA is got this duty cycle where they basically have the spacecraft oriented for the aerobraking phase. They then, when they get back up a little bit, like maybe at 200 miles, they switch the spacecraft around so the camera is pointing down, and they take over for a few minutes, between 25 and maybe six minutes, a strip of pictures, put it in the memory, and then when the spacecraft climbs back up to the high point, they dump the memory through the radio down to the ground station on the earth, several million miles away.
+Yeah. The problem is that at the lowest point you're doing your aerobraking. So what Malin has done with a vast number of very dedicated and clever people at NASA is got this duty cycle where they basically have the spacecraft oriented for the aerobraking phase. They then, when they get back up a little bit, like maybe at 200 miles-
+
+[00:20:18] Art Bell:  
+Yeah.
+
+[00:20:19] Richard C. Hoagland:  
+They switch the spacecraft around so the camera is pointing down, and they take over for a few minutes, between 25 and maybe six minutes, a strip of pictures, put it in the memory, and then when the spacecraft climbs back up to the high point, they dump the memory through the radio down to the ground station on the earth, several million miles away.
 
 [00:20:36] Art Bell:  
-I'm curious, Richard, whose decision it was to begin doing the imaging when they said, no, it'll be a year. Michael Malin. Michael Malin is the one who decided that.
+I'm curious, Richard, whose decision it was to begin doing the imaging when they said it- "No, it'll be a year." Who- who-
+
+[00:20:44] Richard C. Hoagland:  
+Michael Malin.
+
+[00:20:45] Art Bell:  
+Michael Malin is the one who decided that.
 
 [00:20:47] Richard C. Hoagland:  
 So we're getting spectacular images caught kind of on the fly in the non-circular orbit, and everything's worked well up until the announcement that Dr. Malin made a few days ago,
