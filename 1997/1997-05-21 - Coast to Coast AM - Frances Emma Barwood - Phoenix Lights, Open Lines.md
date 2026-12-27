@@ -1357,7 +1357,7 @@ She is. She being a-
 All right. Second. Second instruction is turn your radio off, please.
 
 [01:37:37] Caller 11:  
-Okay. Her being a officer, she took an oath to obey the orders above her and to obey the uniform code of military justice.
+Okay. Her being a officer, she took an oath to obey the orders above her and to obey the Uniform Code of Military Justice.
 
 [01:37:48] Art Bell:  
 Correct.

@@ -134,7 +134,7 @@ It's a fig leaf. It's for people desperately trying to stay on the paper with so
 Of course.
 
 [00:11:15] Richard C. Hoagland:  
-With unmanned probes, the scenario that Johnson, you know, the manned spacecraft center, could go to Mars without an enormous tripling or quadrupling or tenfold increase in JPL's budget for a flotilla of unmanned robots to make sure it was safe before the Marshall and the Armstrong went.
+With unmanned probes, the scenario that Johnson, you know, the Manned Spacecraft Center, could go to Mars without an enormous tripling or quadrupling or tenfold increase in JPL's budget for a flotilla of unmanned robots to make sure it was safe before the Marshall and the Armstrong went.
 
 [00:11:36] Art Bell:  
 Yeah, let me ask a question.

@@ -783,7 +783,7 @@ Well, I was working in areas that bridged mind-body medicine, which is sort of m
 So in a way, then you were already slipping out of the mainstream a little bit anyway.
 
 [00:49:15] Gary E. Schwartz:  
-Absolutely. In fact, when we had created this human energy systems laboratory, it was really going from my background, actually in electrical engineering, and taking it into contemporary science. In fact, we always talk about that. I do work on using mainstream methods to address frontier questions, but addressing the question of life after life, of course, was way off the mark from where I had been before.
+Absolutely. In fact, when we had created this Human Energy Systems Laboratory, it was really going from my background, actually in electrical engineering, and taking it into contemporary science. In fact, we always talk about that. I do work on using mainstream methods to address frontier questions, but addressing the question of life after life, of course, was way off the mark from where I had been before.
 
 [00:49:41] Art Bell:  
 Way way off. It is, however, the in my opinion, the biggest question that all of us have. Period. I mean, that's it. It's the big one. What could be bigger than that? I mean, even aliens.

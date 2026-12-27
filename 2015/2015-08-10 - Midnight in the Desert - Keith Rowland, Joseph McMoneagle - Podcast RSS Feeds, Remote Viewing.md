@@ -384,10 +384,10 @@ The U.S. Army,
 The U.S. Army, okay,
 
 [00:33:07] Joseph McMoneagle:  
-Yeah, U.S. Army intelligence was sponsoring it under INSCOM.
+Yeah, U.S. Army Intelligence was sponsoring it under INSCOM.
 
 [00:33:13] Art Bell:  
-Okay, so where from there? I mean, you worked for the army for a while, I guess. After the
+Okay, so where from there? I mean, you worked for the Army for a while, I guess. After the
 
 [00:33:24] Joseph McMoneagle:  
 Well, actually, we never got past the third month of training in our 3-year project. And we had the Iran Tehran problem.

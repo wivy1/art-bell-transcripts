@@ -584,7 +584,7 @@ Well, if I begin to get reports of something really weird going on, I can always
 Well, the thing I would watch for is what do they see in Cornwall? Now, NASA has a ship in the Baltic, where they're going to be uplinking live video. The reason they're in the Baltic and not in England is because the chances of better weather are increased as you go further east.
 
 [00:34:30] Art Bell:  
-Oh, so I can put my C-band satellite over on the NASA Select channel?
+Oh, so I can put my C-band satellite over on the NASA Select Channel?
 
 [00:34:34] Richard C. Hoagland:  
 Mm-hmm.
