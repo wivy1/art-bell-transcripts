@@ -1778,7 +1778,7 @@ Yes, I'm calling from Toronto.
 Okay.
 
 [01:39:15] Caller 13 (Marlena):  
-And what I'm thinking, Kathleen and Art, the events that have been happening lately are putting fear into people, which the negative side I believe feeds on. So I think people are going back to basics. They're going back to praying. They're going back to God. And one of the things about your show, Art, it's really needed because you're getting the truth out to a lot of people where a lot of media's are not.
+And what I'm thinking, Kathleen and Art, the events that have been happening lately are putting fear into people, which the negative side I believe feeds on. So I think people are going back to basics. They're going back to praying. They're going back to God. And one of the things about your show, Art, it's really needed because you're getting the truth out to a lot of people where a lot of medias are not.
 
 [01:39:40] Art Bell:  
 I, you know, I would not claim what is on my show to be the unadulterated truth, no reflection on you at all, Kathleen. I mean, on any night, ever. I just, I'm an alternative kind of source

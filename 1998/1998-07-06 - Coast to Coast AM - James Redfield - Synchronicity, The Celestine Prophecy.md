@@ -2528,7 +2528,7 @@ But a couple of things you have to remember. First of all, it's always a full mo
 No.
 
 [03:03:40] Caller 32 (Stu):  
-Right now the stupid's are in the majority, which accounts for Mayor Rimsza being in office. Helps to account for Senator McCain.
+Right now the stupids are in the majority, which accounts for Mayor Rimsza being in office. Helps to account for Senator McCain.
 
 [03:03:49] Art Bell:  
 Ah, oh, you even throw in Senator McCain, huh?

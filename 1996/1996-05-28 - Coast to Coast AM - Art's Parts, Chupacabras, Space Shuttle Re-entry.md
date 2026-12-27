@@ -3094,7 +3094,7 @@ All right, all right, fine. This may and may not be true in some cases, and I'm 
 Well, I can prove it.
 
 [02:40:14] Art Bell:  
-But one one things one things for damn sure. If the government, I said one things for damn sure. This is where you're supposed to keep listening. If the job is turned over to the government, it's going to be a whole lot more screwed up.
+But one one things one thing's for damn sure. If the government, I said one thing's for damn sure. This is where you're supposed to keep listening. If the job is turned over to the government, it's going to be a whole lot more screwed up.
 
 [02:40:28] Caller 48:  
 Well, I don't see any difference now? It's all dirty money.
