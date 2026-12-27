@@ -932,7 +932,7 @@ And you really need a lot of tonal inflections in voices to find reversals. But 
 You get more from emotion, don't you?
 
 [00:39:35] David John Oates:  
-Oh, most definitely, emotion and casual conversation, as and the increase is very very dramatic in the emotion, you will get reversals once every two or three seconds. And but when you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain.
+Oh, most definitely, emotion and casual conversation, as and the increase is very very dramatic in the emotion, you will get reversals once every two or three seconds. And- but where you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain.
 
 [00:39:57] Art Bell:  
 Then you don't get so many reversals. All right, David, hold on. We're at the top of the hour. You've got a good break here, and we'll be right back. David John Oates and reverse speech tonight. This is Coast to Coast.
@@ -2507,8 +2507,14 @@ And I remember them from that night, but hearing this now really gives me the he
 [01:55:23] David John Oates:  
 Yeah, yeah. And here's another one on you.
 
-[01:55:29] Art Bell:  
-And then at the very end, this is all stuff you didn't hear. Right. It was kind of a scream and a screech and a cutoff.
+[01:55:29] Art Bell (recording):  
+And then at the very end, this is all stuff you didn't hear.
+
+[01:55:34] Mike (recording):  
+Right.
+
+[01:55:35] Art Bell (recording):  
+It was a kind of a scream and a screech and a cutoff.
 
 [01:55:39] David John Oates:  
 And you say, and did we fuss?

@@ -1228,7 +1228,7 @@ But reversal says she was before. She's saying she was active in the churches, b
 [01:21:21] Harlot (recording):  
 He's in the war room, what we call the black room, right now.
 
-[01:21:25] David John Oates:  
+[01:21:25] Art Bell (recording):  
 The black room.
 
 [01:21:26] Harlot (recording):  

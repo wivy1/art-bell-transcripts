@@ -869,7 +869,7 @@ To lay seeds, to lay a foundation of evil. I take great pleasure in creating hav
 Ah, I just shivered. You have hitchhiked across the country, spreading evil in what form, Harlot?
 
 [01:33:40] Harlot the Witch:  
-Lust, adultery, fornication. I take great pleasure in destroying a family. I take great pleasure in, like I did right here, take a Mormon out of his home and put him in my lair, grabbed him, sucked him in. He lost a child and a wife, and he's living with me now. And I take great pleasure in having him lay on my unholy sheets by me every night.
+Lust, adultery, fornication. I take great pleasure in destroying a family. I take great pleasure in, like I did right here, take a Mormon out of his home and put him in my lair, grabbed him, sucked him in. He lost a child and a wife, and he's living with me now. And I take great pleasure in having him lay on my unholy sheets by me every night. Hail Satan.
 
 [01:34:10] Art Bell:  
 Is he hearing this?
@@ -881,7 +881,7 @@ He's in the war room, what we call the black room, right now.
 The black room.
 
 [01:34:17] Harlot the Witch:  
-That's where we practice unholy arts. Right, as a matter of fact, my entire coven is here.
+Mm-hmm. That's where we practice unholy arts. My- as a matter of fact, my entire coven is here.
 
 [01:34:29] Art Bell:  
 Across America, Harlot, how many covens like the one that you have there exist? Do you believe?

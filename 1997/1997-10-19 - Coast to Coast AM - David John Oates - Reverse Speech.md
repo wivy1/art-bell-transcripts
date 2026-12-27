@@ -881,10 +881,10 @@ Oh boy, what a question! We've actually been being approached by a couple of bui
 Uh-huh.
 
 [00:30:04] David John Oates:  
-I live in an extremely risky occupation,
+I live in an extremely risky occupation, and-
 
 [00:30:09] Art Bell:  
-And you do. It's true, you do.
+You do. It's true, you do.
 
 [00:30:10] David John Oates:  
 Yeah, I didn't really take it seriously when I first came out with this. I kind of thought a lot of it was just conspiratorial or paranoia mentality, and I've, you know, well, not only have we had the fire, but my office has been broken into several times, and we've been followed, and it's just it's extremely bizarre some of the things that have happened to us since we've gone public with this.
@@ -917,10 +917,10 @@ And you really need a lot of tonal inflections in voices to find the reversals. 
 You get more from emotion, don't you?
 
 [00:31:53] David John Oates:  
-Oh, most definitely, emotion and casual conversation. As and the increase is very very dramatic in emotion. You will get reversals once every two or three seconds. And but where you get the public prepared script, particularly if someone is reading or they're very monotone. The left brain. Then you don't get so many reversals.
+Oh, most definitely, emotion and casual conversation. As and the increase is very very dramatic in emotion. You will get reversals once every two or three seconds. And but where you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain-
 
-[00:32:18] Art Bell:  
-All right, David, hold on. We're at the top of the.
+[00:32:17] Art Bell:  
+Then you don't get so many reversals. All right, David, hold on. We're at the top of the.
 
 He's all the way up in Alaska now. I'm gonna go, David. I'm gonna leave it up to you. I know what the categories are, but oh, I'll tell you what. I've got a couple questions. Then I'll let you go where you want. Okay. Art, would you please ask David? This is Bob in Norco, California. If more than one person used the same sentence, word for word, would the reversal be the same?
 
@@ -1216,13 +1216,19 @@ In a sense. And the mother and father had only broken up a couple months beforeh
 Just barely, but you know, I could just barely hear it forward. So I'm hearing it as well in reverse as I heard it forward.
 
 [00:43:16] David John Oates:  
-Okay, well let's go to perhaps one a little bit clearer then. And this is my daughter in the bathtub. She's trying to pick up a cup, and I played you this one before, and she can't pick it up, and she reaches out to me for help, and we'll run this forward now. And back, what she says, David, help me.
+Okay, well let's go to perhaps one a little bit clearer then. And this is my daughter in the bathtub. She's trying to pick up a cup, and I played you this one before, and she can't pick it up, and she reaches out to me for help, and we'll run this forward now. And backwards she says, "David, help me."
 
 [00:43:46] Unknown Speaker 2 (recording):  
 David, help me.
 
 [00:43:54] Art Bell:  
-Oh, that's very clear. She says, David, help me. David, I'm convinced. She says, David again at the end.
+Oh, that's very clear. She says, "David, help me, David."
+
+[00:43:58] David John Oates:  
+Yeah.
+
+[00:43:59] Art Bell:  
+I'm convinced she says "David" again at the end.
 
 [00:44:00] David John Oates:  
 Right, and that's an exceptionally clear reversal. And let's look at the one. This is a kid whose pants is fallen down and broken, and Dad is bringing him a new pair of pants and we're running it forwards now.
@@ -1240,7 +1246,7 @@ Not crying.
 Yeah, you're a very you're a not crying baby. You're a happy baby. You're a baby whose pants are going to stay up.
 
 [00:44:31] David John Oates:  
-And the right. And the baby says it broke, mommy.
+And the- right. And the baby says, "It broke, mommy."
 
 [00:44:40] Art Bell:  
 Oh,
