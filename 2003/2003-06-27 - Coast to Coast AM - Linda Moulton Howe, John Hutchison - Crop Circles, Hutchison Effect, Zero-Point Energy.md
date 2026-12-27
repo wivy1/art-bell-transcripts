@@ -1780,7 +1780,7 @@ Well, I don't know. That kind of a toy that would measure that kind of thing is 
 Well, got to get it out there somehow.
 
 [01:55:03] Art Bell:  
-Yeah. So you actually then plan to make and manufacture a turn over to somebody to be manufactured this toy.
+Yeah. So you actually then plan to make and manufacture or turn over to somebody to be manufactured this toy?
 
 [01:55:10] John Hutchison:  
 Yep. Guaranteed.
@@ -1789,7 +1789,7 @@ Yep. Guaranteed.
 When do you think you're going to have such thing on the market, John?
 
 [01:55:14] John Hutchison:  
-Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, "Oh, can it power a house?" I'm thinking, "Oh, not one of these problems again. Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build.
+Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, "Oh, can it power a house?" I'm thinking, "Oh, not one of these problems again." Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build-
 
 [01:55:42] Art Bell:  
 But if it's any part of the basic technology that would lead to that, then that's still a pretty big deal, huh?

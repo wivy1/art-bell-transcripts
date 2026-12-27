@@ -1657,7 +1657,7 @@ We take precautions. We do a lot of work to protect ourselves. We call on higher
 You bet.
 
 [01:46:54] Caller 15:  
-And you know that was the ultimate hope, but at least just to kind of document what happened that night. The first half of the evening, we spoke to several different entities, and we did have the recorder in operation, and the play back that first half of the tape, and we don't get any EVP, but we do get you know at least the room noise and the human side of the conversation. Take a short break, and after that short break, we call on Mr. Dillinger, and about 5, 10 seconds after we begin our work, something enters the room claiming to be John Dillinger. We speak to him for about a half hour, 45 minutes.
+And you know that was the ultimate hope, but at least just to kind of document what happened that night. The first half of the evening, we spoke to several different entities, and we did have the recorder in operation, and the- played back that first half of the tape, and we don't get any EVP, but we do get you know at least the room noise and the human side of the conversation. Take a short break, and after that short break, we call on Mr. Dillinger, and about 5, 10 seconds after we begin our work, something enters the room claiming to be John Dillinger. We speak to him for about a half hour, 45 minutes.
 
 [01:47:38] Art Bell:  
 Now, when you say you speak to him via Ouija board?
