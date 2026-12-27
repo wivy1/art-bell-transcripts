@@ -2009,25 +2009,43 @@ Galactic Federation.
 Well, that's what I call it.
 
 [02:39:33] Art Bell:  
-All right, fine. On the wild card line, you're on the air with Sean Morton.
-
-[02:39:38] Art Bell:  
-Hi.
+All right, fine. On the wild card line, you're on the air with Sean Morton. Hi.
 
 [02:39:38] Caller 15 (Carol):  
-Hi, Sean. This is Carol, and I'm in Phoenix, KFI, KFYI. Hi. Hi. Just a real quick thing. That earthquake they had in Idaho was on the seventh, and it was a 5.0. Okay. Secondly, I don't know. Most people aren't even aware of this, but you know Krakatoa has been erupting again. Actually, you know it's the new island that was formed after Krakatoa when it's actually now called. Anak Krakatoa, Child of Krakatoa.
+Hi, Sean. This is Carol, and I'm in Phoenix, KFI, KFYI.
+
+[02:39:44] Sean David Morton:  
+Hi, Carol.
+
+[02:39:45] Caller 15 (Carol):  
+Hi.
+
+[02:39:46] Sean David Morton:  
+Hi.
+
+[02:39:47] Caller 15 (Carol):  
+Just a real quick thing. That earthquake they had in Idaho was on the seventh, and it was a 5.0.
+
+[02:39:53] Sean David Morton:  
+Okay.
+
+[02:39:54] Caller 15 (Carol):  
+Secondly, I don't know. Most people aren't even aware of this, but you know Krakatoa has been erupting again. Actually, you know it's the new island that was formed after Krakatoa when it's actually now called Anak Krakatoa, Child of Krakatoa.
 
 [02:40:09] Sean David Morton:  
-Right. There was a well. There was just a what was it a 7.4 quake. Once again, it's very hard again because they've thrown out the Richter scale.
+Right. There was a well. There was just a what was it a 7.4 quake. Once again, it's very hard again because they've thrown out the Richter scale. So everything-
 
 [02:40:18] Caller 15 (Carol):  
 Yeah, I know.
 
 [02:40:19] Sean David Morton:  
-Everything is like almost a full point lower.
+Everything is like almost a full point lower-
+
+[02:40:22] Caller 15 (Carol):  
+Exactly.
 
 [02:40:22] Sean David Morton:  
-Exactly. Than the old Richter scale was. The surface wave sensor put the quake at a 7.2, which created a tidal wave, which killed, I think, about 150 people on the island near Java. Yes, Krakatoa is active again. Mount Taal is very active.
+Than the old Richter scale was. The surface wave sensor put the quake at a 7.2, which created a tidal wave, which killed, I think, about 150 people on the island near Java. Yes, Krakatoa is active again. Mount Taal is very active.
 
 These volcanoes are important because they're linchpin points of certain prophecies. For example, when Mount Vesuvius blows in Rome, that is a the opening chime for many of the major wars that are going to happen in Europe.
 

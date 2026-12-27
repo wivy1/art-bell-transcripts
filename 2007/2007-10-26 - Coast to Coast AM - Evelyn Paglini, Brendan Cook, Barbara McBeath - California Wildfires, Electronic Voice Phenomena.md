@@ -2801,11 +2801,20 @@ The majority of them are very short, maybe one word.
 [02:32:09] Art Bell:  
 Okay, so the longer ones are very unusual.
 
-[02:32:12] Unknown Speaker 19:  
-Yeah,
+[02:32:12] Barbara McBeath:  
+Yeah.
+
+[02:32:12] Brendan Cook:  
+Exactly.
 
 [02:32:13] Art Bell:  
-Exactly. All right, Rob is in a truck somewhere in Ohio. You're on with the GIS.
+Mm-hmm.
+
+[02:32:13] Brendan Cook:  
+Exactly.
+
+[02:32:13] Art Bell:  
+All right, Rob is in a truck somewhere in Ohio. You're on with the GIS.
 
 [02:32:18] Caller 19 (Rob):  
 Trucking through the night. Art, God bless you and your new family, sir.
@@ -2814,13 +2823,31 @@ Trucking through the night. Art, God bless you and your new family, sir.
 Thank you.
 
 [02:32:22] Caller 19 (Rob):  
-Us truck drivers want to thank you for keeping us alive and awake at night to the thousands of miles. What I wanted to ask the GIS: Did they check in the mausoleums to see if there was any kids entombed in there?
+Us truck drivers want to thank you for keeping us alive and awake at night to the thousands of miles.
+
+[02:32:29] Art Bell:  
+Sure.
+
+[02:32:29] Caller 19 (Rob):  
+What I wanted to ask the GIS: Did they check in the mausoleums to see if there was any kids entombed in there?
+
+[02:32:37] Art Bell:  
+Mm.
+
+[02:32:37] Brendan Cook:  
+Oh, there are.
 
 [02:32:37] Barbara McBeath:  
-Oh, there are. There are. There are many children. In fact, right at the when you go down into the basement on the first landing, there is a wall that's. There's nothing there but children.
+Oh, there are. There are many children. In fact, right at the when you go down into the basement on the first landing, there is a wall that's. There's nothing there but children.
+
+[02:32:51] Art Bell:  
+Right.
 
 [02:32:52] Caller 19 (Rob):  
-Oh, that's scary. What's up with the water too? We never used to hear water. Yeah.
+Oh, that's scary. What's up with the water too? We never used to hear water.
+
+[02:32:57] Brendan Cook:  
+Yeah, the-
 
 [02:32:57] Barbara McBeath:  
 I know. That's what's so unusual about that one because the building has no water source.
@@ -2829,19 +2856,43 @@ I know. That's what's so unusual about that one because the building has no wate
 I just wanted to tell Art thanks. You two are in the top ten. You and Evelyn is two of my top ten. Thank you. You made my whole world tonight.
 
 [02:33:15] Art Bell:  
-You take care, my friend, and thank you. Be safe on the highway. East of the Rockies, you're on the air with the GIS.
+You take care, my friend, and-
+
+[02:33:17] Barbara McBeath:  
+Thank you.
+
+[02:33:17] Art Bell:  
+Be safe on the highway. East of the Rockies, you're on the air with the GIS. Good morning.
 
 [02:33:22] Caller 20 (Gay):  
-Good morning. Hi, this is Gay.
+Hi.
+
+[02:33:23] Art Bell:  
+Hi.
+
+[02:33:23] Caller 20 (Gay):  
+This is Gay.
 
 [02:33:24] Art Bell:  
 Hi, Gay.
 
 [02:33:25] Caller 20 (Gay):  
-I'm calling from Columbia, Missouri. Okay. And I would like to ask if you ever do any follow-up on any of the stories behind the voices.
+I'm calling from Columbia, Missouri.
 
-[02:33:35] Barbara McBeath:  
-Yes, as much as possible.
+[02:33:27] Art Bell:  
+Okay.
+
+[02:33:28] Caller 20 (Gay):  
+And I would like to ask if you ever do any follow-up on any of the stories behind the voices.
+
+[02:33:35] Brendan Cook:  
+Yes.
+
+[02:33:36] Caller 20 (Gay):  
+Like, like Gabe?
+
+[02:33:36] Barbara McBeath:  
+As much as possible.
 
 [02:33:37] Caller 20 (Gay):  
 Huh?
@@ -2850,7 +2901,13 @@ Huh?
 As much as possible. Yes, we do.
 
 [02:33:40] Caller 20 (Gay):  
-Do you? Have you ever written a book or anything that tells the behind the scenes stuff?
+Do you? Have you ever written a book or anything that tells-
+
+[02:33:43] Barbara McBeath:  
+No.
+
+[02:33:43] Caller 20 (Gay):  
+The behind the scenes stuff?
 
 [02:33:45] Barbara McBeath:  
 No.
@@ -2859,30 +2916,84 @@ No.
 That would be so interesting.
 
 [02:33:48] Art Bell:  
-Well, I haven't done that because you know that it would compromise them in the sense that they would then be in a position of making money. Right, and I'm sure it's very, very tempting to want to do that. But the fact that they don't make any money, they don't sell books, they don't sell anything for that matter that I'm aware of.
+Well, they haven't done that because you know that it would compromise them in the sense that they would then be in a position of making money.
+
+[02:33:58] Brendan Cook:  
+Right.
+
+[02:33:59] Art Bell:  
+And I'm sure it's-
+
+[02:33:59] Caller 20 (Gay):  
+Oh.
+
+[02:34:00] Art Bell:  
+Very, very tempting to want to do that. But the fact that they don't make any money, they don't sell books, they don't sell anything for that matter that I'm aware of.
+
+[02:34:08] Barbara McBeath:  
+No.
 
 [02:34:08] Brendan Cook:  
-No, no, we present everything that we do as free on our website. You can go there, listen to all the voices that we've recorded, all the videos. We're in the process of doing a forum so people can share their own EVPs, and you know, it's we want to make it as open to everybody as possible.
+No, we present everything that we do as free on our website. You can go there, listen to all the voices that we've recorded, all the videos.
+
+[02:34:18] Caller 20 (Gay):  
+Mm-hmm.
+
+[02:34:19] Brendan Cook:  
+We're in the process of doing a forum so people can share their own EVPs, and you know, it's we want to make it as open to everybody as possible.
 
 [02:34:27] Barbara McBeath:  
+This isn't-
+
+[02:34:27] Caller 20 (Gay):  
+Well, I think you're great.
+
+[02:34:28] Barbara McBeath:  
 This isn't our purpose to make money, so.
 
 [02:34:30] Caller 20 (Gay):  
-Well, I didn't mean for making money. I just thought, you know, it'd be on your website. Do you do follow up? Is that would that be kosher?
+Well, I didn't mean for making money. I just thought, you know, it'd be-
+
+[02:34:33] Brendan Cook:  
+Right.
+
+[02:34:33] Caller 20 (Gay):  
+On your website. Do you do follow up? Is that would that be kosher?
 
 [02:34:38] Brendan Cook:  
-Oh yeah,
+Oh yeah.
+
+[02:34:38] Caller 20 (Gay):  
+Okay.
+
+[02:34:38] Brendan Cook:  
+Yeah, yeah.
+
+[02:34:38] Barbara McBeath:  
+Yeah.
 
 [02:34:39] Brendan Cook:  
-Yeah, yeah. And we post, you know, the investigations that we do. We post on the website as much history as we can about the place that we're investigating. Okay. So.
+And we post, you know, the investigations that we do. We post on the website as much history as we can about the place that we're investigating.
+
+[02:34:47] Caller 20 (Gay):  
+Okay.
+
+[02:34:48] Brendan Cook:  
+So.
 
 [02:34:49] Caller 20 (Gay):  
 That's what I wanted to know. You guys are great. Thanks so much.
 
 [02:34:51] Art Bell:  
-Right. Thank you. And I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
+Right. Thank you.
 
-[02:35:02] Unknown Speaker 20:  
+[02:34:52] Caller 20 (Gay):  
+God bless.
+
+[02:34:53] Art Bell:  
+And I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
+
+[02:35:02] Barbara McBeath:  
 We could.
 
 [02:35:03] Art Bell:  
@@ -2894,7 +3005,7 @@ Thank you.
 [02:35:13] Art Bell:  
 And I want to thank you both. And who knows, some months down the line, I'm sure we'll get back together again and do this again. But in the meantime, thank you all so very much.
 
-[02:35:23] Barbara McBeath:  
+[02:35:23] Brendan Cook:  
 Thank you.
 
 [02:35:24] Art Bell:  

@@ -3092,13 +3092,19 @@ I'm calling in from Seattle.
 Well, you're still not too loud. Yell at me.
 
 [02:51:25] Caller 30:  
-Okay, I'll yell at you. Say, I'm calling from Seattle. Yeah. Can you hear me?
+Okay, I'll yell at you.
+
+[02:51:27] Art Bell:  
+Say, "I'm calling from Seattle!"
+
+[02:51:29] Caller 30:  
+Yeah. Can you hear me?
 
 [02:51:31] Art Bell:  
-Yes, I hear you.
+Yes, yes, I hear you.
 
 [02:51:33] Caller 30:  
-Okay. I'm calling. Have you ever heard of the Orion?
+Oh, okay. I'm calling. Have you ever heard of the Orion?
 
 [02:51:39] Art Bell:  
 Well, of course.
@@ -3107,7 +3113,7 @@ Well, of course.
 The Orion is a race of people.
 
 [02:51:44] Art Bell:  
-Oh, I see.
+Oh, oh, I see.
 
 [02:51:45] Caller 30:  
 Well, I guess you would call it the race of people.
