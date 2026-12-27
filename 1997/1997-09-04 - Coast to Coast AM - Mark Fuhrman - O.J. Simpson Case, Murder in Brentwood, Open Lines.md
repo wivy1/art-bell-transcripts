@@ -47,22 +47,22 @@ Murder in Brentwood is the book, and I'm sure we'll talk about it in detail. How
 To the day.
 
 [00:06:52] Art Bell:  
-To the
+To the day?
 
 [00:06:52] Mark Fuhrman:  
-Day to the minute.
+To the minute.
 
 [00:06:53] Art Bell:  
 Really?
 
 [00:06:54] Mark Fuhrman:  
-Oh yeah. I always said that I would retire at twenty years and twenty seconds. And not because I didn't love the job. I just figured that you know you do your time, you learn something, and then you move to so you have another career in front. I figured I had another 20 years as a
+Oh yeah. I always said that I would retire at twenty years and twenty seconds. And not because I didn't love the job. I just figured that you know you do your time, you learn something, and then you move to it, so you have another career in front of you. I figured I had another 20 years as a-
 
 [00:07:14] Art Bell:  
-Sure
+Sure.
 
 [00:07:14] Mark Fuhrman:  
-A private investigator for maybe a corporation or insurance company.
+As a private investigator for maybe a corporation or insurance company.
 
 [00:07:19] Art Bell:  
 How much of it was for LAPD?
@@ -353,13 +353,19 @@ It's protective.
 Oh yeah, it's you know another one. I saw a friend of mine, a motor officer, that was he was running radar on this road by the beach, and I passed him and he didn't see. I had my girlfriend's car, and I saw him. So I said, "No, I'm going to be late for work. No, I can't help it." So I turn around and I go about 80 miles an hour down the road, and I see him jump on the bike. And God, he's just scrambling around, throwing his radar guns. And I just pull over. He comes up and he looks at me and he goes, "Oh, damn! Why'd you do this to me?" You know, I mean, this is just this is what cops do to each other constantly, and it's the same thing in the fire department. It's the same thing, bartenders. It's the same thing in insurance sales, and they all have their way, their little sense of humor that only they know.
 
 [00:41:12] Art Bell:  
-Yeah, and a lot of people criticize that, but it does go on. Again, I've got one for you. As a dispatcher, I used to drive back to Castroville every night from Monterey, and I'm pretty heavy. I'm pretty heavy footed myself. Anyway, I got stopped, and I was being a nice guy. I just went through the routine. He wrote up the ticket, and I showed him my license, and all of a sudden he recognized my name and started all sorts of invective against me. And he said, "Are you out of your mind? Letting me write this ticket? Why did you do that? I'm not doing that. Do you realize your boss determines my workload? Get out of here and don't ever do it again." Yep. Yep,
+Yeah, and a lot of people criticize that, but it does go on. Again, I've got one for you. As a dispatcher, I used to drive back to Castroville every night from Monterey, and I'm pretty heavy. I'm pretty heavy footed myself. Anyway, I got stopped, and I was being a nice guy. I just went through the routine. He wrote up the ticket, and I showed him my license, and all of a sudden he recognized my name and started all sorts of invective against me. And he said, "Are you out of your mind? Letting me write this ticket? Why did you do that? I'm not doing that. Do you realize your boss determines my workload? Get out of here and don't ever do it again."
 
-[00:42:01] Mark Fuhrman:  
-Been there.
+[00:41:59] Mark Fuhrman:  
+Yep. Yep, been there.
 
 [00:42:02] Art Bell:  
-Yeah, you're such a good career to end in such a difficult way for you. We'll get to that, but before we do, I want to ask you about the New York thing, the plunger business, the Haitian Johnny Cochran. You know, was taking this one up fifty-three million dollars, I think, may be involved or more. I don't know. Johnny who? Jumped right on that one. I think. Anyway, big deal in New York. How do you react that?
+Yeah, you're- Such a good career to end in such a difficult way for you. We'll get to that, but before we do, I want to ask you about the New York thing, the plunger business, the Haitian. Johnnie Cochran, you know, has taken this one up. Fifty-three million dollars, I think, may be involved or more. I don't know.
+
+[00:42:27] Mark Fuhrman:  
+Johnnie who?
+
+[00:42:33] Art Bell:  
+Jumped right on that one, I think. Anyway, big deal in New York. How do you react that?
 
 [00:42:38] Mark Fuhrman:  
 Well, first I'll say, of course Johnnie Cochran did it. He knows that Johnnie Cochran will make this only a racial issue. He'll make it such a racial issue that they'll never want to go to trial. He throws his hat in the ring, throws a couple press conferences, and makes himself a cool five to ten million dollars because they're going to settle out of court. They'd never want this to go to trial.
@@ -899,7 +905,25 @@ I'm in Twin Falls, Idaho.
 Okay, not far from Mark.
 
 [01:46:07] Caller 2:  
-No, it's not. We're down in the southeastern end, and he's way up in the northern end. And to qualify myself, I was born and raised in North Florida, South Georgia. I don't think Mr. Fuhrman is a racist by any means, and I would have one question for him on that subject. It my attention in the very distant past that there was a black man that was charged with a crime, and this is the reason I'm saying he's not a racist. But Mr. Fuhrman was one of the men that went out of his way. I can't remember the name. This is a very curious. But Mr. Fuhrman went out of his way to prove that this black man was innocent, and I think that in itself stands to say that Mr. Fuhrman is not a racist, regardless if he decided to live up at some point. I don't care. The fact that he went out of his way to help a black man.
+No, it's not. We're down in the southeastern end, and he's way up in the northern end. And to qualify myself, I was born and raised in North Florida, South Georgia. I don't think Mr. Fuhrman is a racist by any means.
+
+[01:46:24] Mark Fuhrman:  
+Thank you for that.
+
+[01:46:24] Caller 2:  
+And I would have one question for him-
+
+[01:46:26] Art Bell:  
+Okay.
+
+[01:46:27] Caller 2:  
+On that subject. It has come to my attention in the very distant past that there was a black man that was charged with a crime, and this is the reason I'm saying he's not a racist. But Mr. Fuhrman was one of the men that went out of his way. I can't remember the name of the gentleman.
+
+[01:46:51] Mark Fuhrman:  
+His name was Eric Harris.
+
+[01:46:53] Caller 2:  
+But Mr. Fuhrman went out of his way to prove that this black man was innocent, and I think that in itself stands to say that Mr. Fuhrman is not a racist, regardless if he decided to live up at Sandpoint. I don't care. The fact that he went out of his way to help a black man.
 
 [01:47:19] Art Bell:  
 All right, well that brings up a really good topic, Mark. Might as well cover this. Again, I told you I dispatched in Monterey County and Seaside was my particular duty. And Seaside was a rough town. It's a rough town. It's got a high percentage black population. There's a lot of crime there, really a lot of crime, and it's a really thin blue line because if you're out there on the street and you're seeing black crime all the time, pretty soon you begin to associate black with crime. Now, how do you prevent yourself from going over the line? And your natural disgust with the amount of crime going on and who's committing it becoming racism, because that does happen to a lot of cops.
@@ -1376,7 +1400,25 @@ Well, you know, we have to look. Who sets the wheels in motion? I'm going to giv
 All right.
 
 [02:34:53] Mark Fuhrman:  
-In the second search warrant on June 28th, we go back to search for what? Black sweats. A knife. Evidence of a knife. Yeah. Any blood? Didn't we already find the black sweats? Yep. Didn't we already find and open an empty knife box?
+In the second search warrant on June 28th, we go back to search for what? Black sweats?
+
+[02:35:02] Art Bell:  
+A knife, wasn't it?
+
+[02:35:03] Mark Fuhrman:  
+Evidence of a knife?
+
+[02:35:04] Art Bell:  
+Yeah.
+
+[02:35:05] Mark Fuhrman:  
+Any blood? Didn't we already find the black sweats?
+
+[02:35:11] Art Bell:  
+Yep.
+
+[02:35:12] Mark Fuhrman:  
+Didn't we already find an open and empty knife box?
 
 [02:35:15] Art Bell:  
 Empty. Yes.
@@ -1586,10 +1628,10 @@ Know the feeling. I had a question. Just your opinion on your interview with Mar
 Yes.
 
 [02:59:52] Caller 9:  
-Do you think basically that trial, the criminal trial involving Mr. Simpson, was basically he was declared not guilty in part for the simple fact that the powers that be that were involved in that trial were very apprehensive about the fact that they were going to have a repeat of the Rodney King trial, where they had rioting in Los Angeles. My understanding from people that lived in that area, they were very concerned. They said they were afraid that they were going to have something that would make the riots follow the Rodney King.
+Do you think basically that trial, the criminal trial involving Mr. Simpson, was basically he was declared not guilty in part for the simple fact that the powers that be that were involved in that trial were very apprehensive about the fact that they were going to have a repeat of the results of the Rodney King trial, where they had rioting in Los Angeles. My understanding from people that lived in that area, they were very concerned. They said they were afraid that they were going to have something that would make the riots following the Rodney King-
 
 [03:00:27] Art Bell:  
-Well, are you asking? Do I think the prosecution did not present a full case because of that? Is that what you're asking?
+Well, are you asking, do I think the prosecution did not present a full case because of that? Is that what you're asking?
 
 [03:00:35] Caller 9:  
 I would say in a roundabout way. Sure, take it from that angle if you would.
@@ -2180,7 +2222,7 @@ And I used to be on the James Wayman show, and I talk about UFOs, and they calle
 Oh yes.
 
 [03:45:20] Caller 15 (Jerry):  
-So we have a lot in common. I enjoy your show. I don't always believe everything I hear, but it's still.
+So we have a lot in common. I enjoy your show. I don't always believe everything I hear, but it's still-
 
 [03:45:26] Art Bell:  
 Well, either do I.
@@ -2195,13 +2237,31 @@ Okay, KXTK is our Des Moines affiliate.
 Yeah.
 
 [03:45:35] Art Bell:  
-Nine forty on the dial, ten ten thousand watts, big time.
+Nine forty on the dial. Ten thou-
+
+[03:45:36] Caller 15 (Jerry):  
+Uh-huh.
+
+[03:45:37] Art Bell:  
+Ten thousand watts, big time.
 
 [03:45:38] Caller 15 (Jerry):  
 Yes. And I tried to get your book at Borders Bookstore, Hardy Har.
 
 [03:45:44] Art Bell:  
-Really? Yes, they're all sold out. Well, hound them, hound them.
+Really?
+
+[03:45:45] Caller 15 (Jerry):  
+Yes.
+
+[03:45:46] Art Bell:  
+Well-
+
+[03:45:46] Caller 15 (Jerry):  
+They're all sold out.
+
+[03:45:47] Art Bell:  
+Well, hound them, hound them.
 
 [03:45:50] Caller 15 (Jerry):  
 Oh, I, you know, they said, well, we can order it, so I'm going to do that. But no, I, they said it's very popular. They knew exactly what I was talking about. I didn't think they would. And I thought, you know, oh, not Des Moines. They wouldn't know this. Yeah, right. They did. They said, oh yes. They says we're all sold out. They says we'll have to special order it for you. How many copies do you think you've sold so far?
