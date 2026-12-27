@@ -1379,7 +1379,13 @@ Right.
 I doubt it's the case now.
 
 [02:30:42] Caller 15:  
-No, I appreciate that. I appreciate you guys are bringing us back into reality. Oh, one quick thing before I get to my question is that that Ebola story from 10/4. The reason why that thing got killed is because when they brought that story out, if you track it down, the next story that followed from the CDC and from other information, the government sources said, "Oh no, that happens all the time this at this time of year around the border."
+No, I-
+
+[02:30:42] Stephen Quayle:  
+Yeah, I agree with that.
+
+[02:30:43] Caller 15:  
+I appreciate you guys are bringing us back into reality. Oh, one quick thing before I get to my question is that that Ebola story from 10/4. The reason why that thing got killed is because when they brought that story out, if you track it down, the next story that followed from the CDC and from other information, the government sources said, "Oh no, that happens all the time this at this time of year around the border."
 
 [02:31:07] Art Bell:  
 Really?
