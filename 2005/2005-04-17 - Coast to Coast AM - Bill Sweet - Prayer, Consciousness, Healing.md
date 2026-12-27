@@ -510,7 +510,7 @@ Well, I can't recall ever else in my career when I walked into something as powe
 The egg, egg experiment. Yeah.
 
 [01:04:52] Art Bell:  
-All right, brother. Hold on. We'll get right back to you. What you're going to hear is going to be a tale of a story of the Klingbeils, what they did, and the tragic end they came to from the high desert. I'm Art Bell.
+All right, brother. Hold on. We'll get right back to you. What you're going to hear is going to be a tale of a story of the Klingbeils, what they did, and the tragic end they came to. From the high desert, I'm Art Bell.
 
 [01:05:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

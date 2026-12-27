@@ -1125,7 +1125,7 @@ Well, this is too many children already. Now, any idea why we hear so many child
 You know, I think a lot of it's because they haven't had time to comprehend what death is. I mean, a lot. And if you notice, a lot of these children are young. I mean, very young to the point where they definitely wouldn't have the concept of death.
 
 [01:25:40] Art Bell:  
-It's a very good point. Stay right where you are. Barbara McBeath and Brendan Cook are my guests from the High Desert in the middle of the night. You're listening to the Voices of the Dead.
+It's a very good point. Stay right where you are. Barbara McBeath and Brendan Cook are my guests. From the High Desert in the middle of the night, you're listening to the Voices of the Dead.
 
 [01:27:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

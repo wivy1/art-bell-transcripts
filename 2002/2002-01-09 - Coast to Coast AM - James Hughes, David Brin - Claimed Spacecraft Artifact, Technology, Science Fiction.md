@@ -1114,7 +1114,7 @@ United flight. Was it UAL? All right.
 Yeah.
 
 [00:59:04] Art Bell:  
-Right. Anyway, we'll talk about that when we get back. An amazing, amazing, amazing story. Flight ninety three. And it's the best part of America I've seen in a long, long time. My guest is David Brin. We're going to cover all kinds of ground. So tell me, would you like a kiln person from the high desert? I'm Art Bell, and this is Coast to Coast AM.
+Right. Anyway, we'll talk about that when we get back. An amazing, amazing, amazing story. Flight ninety three. And it's the best part of America I've seen in a long, long time. My guest is David Brin. We're going to cover all kinds of ground. So tell me, would you like a kiln person? From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [00:59:34] Art Bell:  
 Well, I'm trying to reach Keith Rowland because I've got the link. I've got the Florida Today article, and in it there's a picture of James Hughes, the man we interviewed in the first hour, holding his nine million dollar baby. Keith is at the Consumer Electronics Show, so if I can get hold of him, we'll get that link up pronto. We can all take a look. And when you see James, you will, I think, understand that he looks exactly like he sounds, but the item he's holding is certainly extremely interesting. So we'll work on that for you. We will get that link up. I promise. In a moment, David Brin will be right back.

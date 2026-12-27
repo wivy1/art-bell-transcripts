@@ -1683,7 +1683,7 @@ Really?
 We. I mean, everything that we heard in email and reviews, you know, message board posts on our website was just so horrible. I just decided, you know, this technically really doesn't have anything to do with EVP, so why go see it?
 
 [02:10:33] Art Bell:  
-Wow! All right, hold it right there, Brendan Cook, Barbara McBeath, two of the five GIS members who do this as a non-profit operation in Utah from the high desert, middle of the night, darkness where we operate best. I'm Art Bell.
+Wow! All right, hold it right there, Brendan Cook, Barbara McBeath, two of the five GIS members who do this as a non-profit operation in Utah. From the high desert, middle of the night, darkness where we operate best, I'm Art Bell.
 
 [02:11:52] Jigsaw (recording):  
 Em down in a spin. I gave
