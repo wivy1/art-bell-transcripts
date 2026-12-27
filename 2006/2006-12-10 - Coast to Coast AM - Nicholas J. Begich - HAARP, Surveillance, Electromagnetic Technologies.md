@@ -694,13 +694,19 @@ All right,
 Doctor, hold it right there. We're really up against the clock. This is coast. We'll be right. Rocking away in the nighttime. Hi, everybody, or is it the daytime? Doesn't really matter. Coast to coast to coast to coast across the oceans. We're with you. Doctor Nick Begich is my guest, and we've covered a very great deal of territory from HAARP, its history, and well, I guess its current unknown history, to electromagnetic radiation, the ability of people to listen to you on your cell phone, and so much more. It is a very different world out there, isn't it? We'll continue with you and the good doctor in a moment. Once again, here is Doctor Nick Begich and Doctor without delay. A lot of people are waiting. Here we go. East of the Rockies. It's Dave in Dearborn, Michigan.
 
 [02:20:40] Caller 13 (Dave):  
-Hi, how you doing? Not to plug a book or anything, but back in the summer, I read Spychips, and toward the end of the book, one of the last chapters, they had actually printed a patent application filed with the U.S. Patent Office. Someone had actually filed this for what he called a deep a deep organ implant chip capable of delivering a electric shock by remote for someone who quote moved out of their areas, and also that would be able to record and transmit your conversation. This book also stated that they that the corporations pushing this technology have created a computer program that can create up to 800 million trillion, if I recall this right, unique numbers, kind of like an unbreakable
+Hi, how you doing? Not to plug a book or anything, but back in the summer, I read Spychips, and toward the end of the book, one of the last chapters, they had actually printed a patent application filed with the U.S. Patent Office. Someone had actually filed this for what he called a deep a deep organ implant chip capable of delivering a electric shock by remote for someone who quote moved out of their areas, and also that would be able to record and transmit your conversation. This book also stated that they that the corporations pushing this technology have created a computer program that can create up to 800 million trillion, if I recall this right, unique numbers, kind of like-
 
 [02:21:36] Art Bell:  
-Code, right?
+An unbreakable code.
 
-[02:21:38] Caller 13 (Dave):  
-And
+[02:21:36] Caller 13 (Dave):  
+UPC code.
+
+[02:21:37] Art Bell:  
+Yeah.
+
+[02:21:37] Caller 13 (Dave):  
+Right. And they can-
 
 [02:21:38] Art Bell:  
 Yeah, I think I've got the idea where you could keep a person in a virtual jail, and if they walk past a certain point, zap. doctor. Doctor Begich.

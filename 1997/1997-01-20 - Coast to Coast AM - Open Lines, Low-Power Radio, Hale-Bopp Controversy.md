@@ -2163,7 +2163,13 @@ Well, there's a thing for all the inventors out there right now. I mean, let's c
 Well, I guess the original stuff was really bad because it was just like you know water, liquid, and it flowed that easily. And of course, it hardened immediately. So you're doomed. All right, sir. Thank you very much for the call. I've tried, and I love superglue. I mean, I use it for a variety of things. Super glue is wonderful. Except, it is not possible to use it without gluing yourself. Then you're sitting there going, huh? Wring it off, huh? Acetone, sure, but I mean, then you know it's pretty rough on your skin. First-time caller line, you're on the air. Hi.
 
 [01:56:17] Caller 29:  
-Hello, Art. How are you today? All right. Or this morning.
+Hello, Art. How are you today?
+
+[01:56:18] Art Bell:  
+All right.
+
+[01:56:19] Caller 29:  
+Or this morning.
 
 [01:56:20] Art Bell:  
 Reasonably well, sir.

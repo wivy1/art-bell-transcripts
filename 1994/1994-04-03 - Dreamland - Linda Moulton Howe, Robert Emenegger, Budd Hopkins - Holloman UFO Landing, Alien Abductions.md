@@ -1598,22 +1598,68 @@ A very weird time loss, and I think the whole town experienced the same thing, A
 [01:47:12] Art Bell:  
 The whole town?
 
-[01:47:14] Art Bell:  
+[01:47:14] Budd Hopkins:  
 Well, tell us about it.
 
 [01:47:15] Caller 15:  
-Okay, I was leaving. I live on the Olympic Peninsula, Gig Harbor. I was going to my summer home up by Canada, at Twin Lakes in Colville. Mm-hmm. And in a town called Ephrata, which is across the Columbia River, I hit a stoplight and I was stopped there. I was the first car in line. There were no cars behind me.
+Okay, I was leaving. I live on the Olympic Peninsula, Gig Harbor. I was going to my summer home up by Canada, at Twin Lakes in Colville.
 
+[01:47:25] Budd Hopkins:  
+Mm-hmm.
+
+[01:47:26] Caller 15:  
+And in a town called Ephrata, which is across the Columbia River, I hit a stoplight and I was stopped there. I was the first car in line.
+
+[01:47:39] Budd Hopkins:  
+Mm-hmm.
+
+[01:47:40] Caller 15:  
+There were no cars behind me.
+
+[01:47:42] Budd Hopkins:  
+Mm-hmm.
+
+[01:47:44] Caller 15:  
 A very odd thing. It was about 110 degrees out, middle of summer, very hot area.
 
-[01:47:50] Unknown Speaker 1:  
+[01:47:50] Budd Hopkins:  
 Mm-hmm.
 
 [01:47:50] Caller 15:  
-Someone in a full jumpsuit, kind of a bright orange jumpsuit, was crossing the road. Mm-hmm. And I mean, the whole thing was very unusual. Basically, I had what I felt was a time lapse, a blank out. When I came back to, there were about 30 cars behind me. No one was honking any horns. Everyone seemed to witness the same thing. And the person was gone. The light was green. No one was upset. Everyone seemed very content. And I found it highly unusual.
+Someone in a full jumpsuit, kind of a bright orange jumpsuit, was crossing the road.
+
+[01:47:56] Budd Hopkins:  
+Mm-hmm.
+
+[01:47:57] Caller 15:  
+And I mean, the whole thing was very unusual.
+
+[01:48:00] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:04] Caller 15:  
+Basically, I had what I felt was a time lapse, a blank out.
+
+[01:48:09] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:11] Caller 15:  
+When I came back to, there were about 30 cars behind me. No one was honking any horns. Everyone seemed to witness the same thing.
+
+[01:48:20] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:21] Caller 15:  
+And the person was gone. The light was green. No one was upset. Everyone seemed very content.
+
+[01:48:28] Budd Hopkins:  
+Mm-hmm.
+
+[01:48:28] Caller 15:  
+And I found it highly unusual.
 
 [01:48:30] Budd Hopkins:  
-Well, absolutely. Were the cars on the opposite side coming towards you? Stop too.
+Well, absolutely. Were the cars on the opposite side coming towards you stopped too?
 
 [01:48:35] Caller 15:  
 There were no cars on the other side at all.
@@ -1622,19 +1668,31 @@ There were no cars on the other side at all.
 But 30 on your side, which is.
 
 [01:48:40] Caller 15:  
-Yeah, it was like a city block backed up behind me. But nothing coming towards you. Pardon? And
+Yeah, it was like a city block backed up behind me. But no one was honking the horn or anything.
+
+[01:48:44] Budd Hopkins:  
+And nothing- and nothing coming towards you.
+
+[01:48:46] Caller 15:  
+Pardon?
 
 [01:48:47] Budd Hopkins:  
-Nothing coming towards you. That's very odd.
+And nothing coming towards you. That's very odd.
 
 [01:48:49] Caller 15:  
-Yeah, exactly. Exactly.
+Yeah, exactly. Exactly. I mean, the whole thing-
 
 [01:48:50] Budd Hopkins:  
-Tell me about the man in the orange jumpsuit. How did he move? And did he look normal and so forth?
+Now, tell me about the man in the orange jumpsuit. How did he move? And did he look normal and so forth? What did you-
 
 [01:48:56] Caller 15:  
-He was walking apparently like a normal human being. Uh huh. And I'm telling you, I've never seen anything like this. I have no explanation for what happened.
+He was walking apparently like a normal human being.
+
+[01:49:00] Budd Hopkins:  
+Uh huh.
+
+[01:49:01] Caller 15:  
+And I'm telling you, I've never seen anything like this. I have no explanation for what happened.
 
 [01:49:08] Budd Hopkins:  
 Well, I would like to hear from you about that, sir. If you could write to me at the address that I'm sure Art will give again, I would like to follow up on this because we have cases like this which involve quite a few cars.

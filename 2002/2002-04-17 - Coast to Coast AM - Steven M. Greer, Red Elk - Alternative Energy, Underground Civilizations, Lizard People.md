@@ -2354,13 +2354,25 @@ Well, who can argue with that? Call him love, as a Christian, I think that's pre
 Oh yeah.
 
 [03:47:27] Caller 6 (Marcus):  
-And the anxiety for me is very high. And you seem to have much more peace than I do. That's for sure. Can you give me any?
+And the anxiety for me is very high. And you seem to have much more peace than I do. That's for sure. Can you give me any-
 
 [03:47:36] Red Elk:  
-Any time we get there.
+Hint how to get there?
 
 [03:47:37] Caller 6 (Marcus):  
-Yeah, yeah. A little hints or some helpful information for me, please.
+Yeah, yeah.
+
+[03:47:38] Red Elk:  
+Sure. See nothing-
+
+[03:47:39] Caller 6 (Marcus):  
+A little hints or-
+
+[03:47:40] Red Elk:  
+Sorry, go ahead.
+
+[03:47:40] Caller 6 (Marcus):  
+Some helpful information for me, please.
 
 [03:47:42] Red Elk:  
 See nothing as accidents. There are no accidents. It's all planned. See nothing, nothing as bad. Even your baby getting raped and ripped, and that's bad. But in the long run, it brings people. It gets rid of the chaff in the wheat, and it brings some of that real, real weak, weak wheat upstanding tall. In the long run, there's a reason for everything.
