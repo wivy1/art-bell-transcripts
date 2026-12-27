@@ -1844,7 +1844,7 @@ No kidding.
 Yeah, I said no, and he took him six months to convince me to do your show, October five and a half years ago. But Robert has asked me to remote view those two individuals, and we haven't. We remote viewed the Antichrist, however, which was fascinating to us, and I've talked about that on earlier shows.
 
 [03:36:20] Caller 11 (Ariel):  
-Yes, it was also very fascinating.
+Yes, it was also very fascinating. What about -
 
 [03:36:22] Edward A. Dames:  
 I'm sorry, the false prophet was the what was very fascinating.
@@ -1856,10 +1856,10 @@ Which was the television?
 The false prophet was not was a machine. It turned out to be something without a soul, and we were assuming it was human, and it turns out to be the thing that convinces everybody to follow the Antichrist.
 
 [03:36:38] Art Bell:  
-Television. It's television.
+Television.
 
-[03:36:41] Edward A. Dames:  
-So I mean, how would you three 2,500 years ago describe television in terms that 2,500 years ago it would be very difficult to be like a you know a Neanderthal attempting to describe a Cadillac when he couldn't even conceive of a screw.
+[03:36:39] Edward A. Dames:  
+It's television. So I mean, how would you three - 2,500 years ago describe television in terms of - that 2,500 years ago it would be very difficult. It'd be like a, you know, a Neanderthal attempting to describe a Cadillac when he couldn't even conceive of a screw or a bolt.
 
 [03:36:55] Art Bell:  
 Yeah, it's really funny when you first said I said that I thought oh man, but then I started. The more I thought about it, the more I thought about it, the more I thought about it, it started to make sense, Ed.

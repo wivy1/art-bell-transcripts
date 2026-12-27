@@ -199,7 +199,7 @@ So we will be with Genesis II flying. We will be in constant communication five 
 Five hours a day, and so the more stations you have around the globe, the more communications you have. Obviously.
 
 [00:28:24] Robert Bigelow:  
-Yeah, and that's crucial. We're looking to try to have maybe a couple of dozen eventually, about 24 stations, but I we're at least anticipating adding two as a minimum per year, maybe three per year between now and 2010. And 2010, you know, is a date in which we intend to launch Sundancer, which is intended to be an occupiable module. And by that time, we should have in the order of perhaps 10 10 stations at least, and that's not too bad.
+Yeah, and that's crucial. We're looking to try to have maybe a couple of dozen eventually, about 24 stations, but I we're at least anticipating adding two as a minimum per year, maybe three per year between now and 2010. And 2010, you know, is a date in which we intend to launch Sundancer, which is intended to be an occupiable module. And by that time, we should have in the order of perhaps 10 - 10 stations at least, and that's not too bad.
 
 [00:28:58] Art Bell:  
 Wow.
@@ -208,7 +208,7 @@ Wow.
 You know, we'll-
 
 [00:28:59] Art Bell:  
-Not bad at all.
+Wow. Not bad at all.
 
 [00:29:00] Robert Bigelow:  
 Yeah, yeah, we'll be in fair communication.

@@ -2255,13 +2255,25 @@ So no, it's Doctor Christensen. I mean, he has been talking to us through email 
 So basically, they're charging that Keith Laney, you Keith, made all this up.
 
 [01:35:22] Richard C. Hoagland:  
-Not they added that Noel Gorelick tonight.
+Not they.
+
+[01:35:23] Art Bell:  
+Added that -
+
+[01:35:23] Richard C. Hoagland:  
+Noel Gorelick tonight -
 
 [01:35:25] Art Bell:  
 Well,
 
 [01:35:25] Richard C. Hoagland:  
-Charging, but will not come on air and charge this.
+Is charging.
+
+[01:35:26] Art Bell:  
+And -
+
+[01:35:26] Richard C. Hoagland:  
+But will not come on air and charge this. Will not defend his position.
 
 [01:35:29] Art Bell:  
 And somebody calling himself that, or somebody in that chat room, hears that it's just a big problem, Richard.

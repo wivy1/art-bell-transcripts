@@ -173,7 +173,7 @@ Yeah. Concerning immigration.
 I would assume so. No, I'm not. But go ahead.
 
 [00:24:30] Caller 6:  
-1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately... There were over four million, they assumed at that time, where in less than 15 months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called an ITIN?
+1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately... There were over four million, they assumed at that time, where in less than 15 months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called ITIN, I-T-I-N?
 
 [00:25:17] Art Bell:  
 No.
@@ -185,10 +185,28 @@ Individual taxpayers identification numbers.
 Well, I know what those are. Yes.
 
 [00:25:22] Caller 6:  
-Yeah, the IRS is giving those out to people who can't get Social Security numbers. It was something signed into law by President Mr. Clinton, 1996, a 10-year period from '96 to 2006, over 10 million of those identification numbers were given out. Approximately 8 million point 8.2 million of them went to illegal immigrants. Now, Homeland Security is responsible at this time for finding, you know, doing their job, which they're not doing very good at finding them and deporting them. The IRS refuses to give them the names of these individuals, claiming that it's against federal law. Which I think is the most absurd thing you can ever think about. Just one more last thing.
+Yeah, the IRS is giving those out to people who can't get Social Security numbers.
+
+[00:25:27] Art Bell:  
+Mm-hmm.
+
+[00:25:28] Caller 6:  
+It was something signed into law by President Mr. Clinton, 1996, a 10-year period from '96 to 2006, over 10 million of those identification numbers were given out.
+
+[00:25:41] Art Bell:  
+Mm-hmm.
+
+[00:25:42] Caller 6:  
+Approximately 8 million point - 8.2 million of - went to illegal immigrants. Now, Homeland Security is responsible at this time for finding, you know, doing their job, which they're not doing very good at finding them and deporting them. The IRS refuses to give them the names of these individuals, claiming that it's against federal law. Which I think is the most absurd thing you can ever think about. Just one more last thing.
 
 [00:26:12] Art Bell:  
-Well, all right. One more last thing. Well, no, before you get to one more last thing, if they're here and if they're earning money,
+Well, all right.
+
+[00:26:13] Caller 6:  
+One more last thing.
+
+[00:26:14] Art Bell:  
+Well, no, before you get to one more last thing, if they're here and if they're earning money,
 
 [00:26:22] Caller 6:  
 Right.
