@@ -47,7 +47,7 @@ They are, and they are refusing to give any of the more lurid details of the mot
 Why do you think that, Father?
 
 [00:05:25] Malachi Martin:  
-Well, it's also you're asking me why I think it's a good idea in general because it doesn't evoke the copycat syndrome. These things do because about three hundred year, two hundred years ago, they stopped doing exorcisms in public, precisely because it evoked the copycat syndrome in people, imitators.
+Well, it's also you're asking me why I think it's a good idea in general because it doesn't evoke the copycat syndrome. These things do because about 300 year, 200 years ago, they stopped doing exorcisms in public, precisely because it evoked the copycat syndrome in people, imitators.
 
 [00:05:52] Art Bell:  
 Well, you have told me many times since you have done so many exorcisms that there is real, very serious, very real danger. Is it not possible? It's got to be possible that that in his work, in some way, in the middle of some exorcism or as part of one an ongoing one, or you know, who knows?

@@ -677,7 +677,7 @@ Yeah, they ought to see it. In fact, every living human being should see this.
 Yeah.
 
 [00:49:21] Art Bell:  
-Until you see it, you don't really understand. I mean, when you begin reading things like, "Well, maybe a human could live in that area," she's riding through in another 900 years, maybe, and then maybe in another what, eighty some odd thousand years, eighty-five thousand years, eighty-five thousand years, it'll be habitable again.
+Until you see it, you don't really understand. I mean, when you begin reading things like, "Well, maybe a human could live in that area," she's riding through in another 900 years, maybe, and then maybe in another what, 80 some odd thousand years, 85,000 years, 85,000 years, it'll be habitable again.
 
 [00:49:38] Caller 1 (Richard):  
 Yeah.

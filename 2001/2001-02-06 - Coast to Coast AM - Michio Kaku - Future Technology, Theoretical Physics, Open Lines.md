@@ -2069,7 +2069,7 @@ Well, it's hard to say. I think if you were to get 100 scientists, maybe like 1 
 That's big.
 
 [02:49:05] Michio Kaku:  
-And that ocean was probably stable for perhaps a good fraction of a billion years or so. We don't know for sure. And that's sufficient time to get DNA off the ground.
+And that ocean was probably stable for perhaps a good fraction of 1 billion years or so. We don't know for sure. And that's sufficient time to get DNA off the ground.
 
 [02:49:15] Art Bell:  
 All right, Doctor. We are approaching the last hour of the program, and I always want to give- I always do give all my guests the opportunity, you know, if they have a big day coming up the next day, to bail out now or to carry forth for another hour.

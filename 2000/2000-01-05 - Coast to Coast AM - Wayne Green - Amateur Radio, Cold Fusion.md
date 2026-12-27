@@ -2225,7 +2225,7 @@ By getting his immune system back in strength, so that it rebuilt his body.
 How?
 
 [02:13:14] Wayne Green:  
-Oh, simple. Number one, stop putting poisons in your body. Number two, give your body the nutrition that it was designed to handle over a million years, and give it plenty of pure water, sunlight.
+Oh, simple. Number one, stop putting poisons in your body. Number two, give your body the nutrition that it was designed to handle over 1 million years, and give it plenty of pure water, sunlight.
 
 [02:13:31] Art Bell:  
 Water is good.

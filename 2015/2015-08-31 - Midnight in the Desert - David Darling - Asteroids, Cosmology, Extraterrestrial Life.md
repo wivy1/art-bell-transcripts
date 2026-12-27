@@ -839,7 +839,7 @@ Yeah,
 Yeah. Number. I got the number. I could give it to you, but
 
 [01:39:50] David Darling:  
-I don't know. Obviously, in the billions, but I. I have no idea. It depends what you'd mean by when do you start counting from ten thousand years ago, hundred thousand, a million. I don't know.
+I don't know. Obviously, in the billions, but I. I have no idea. It depends what you'd mean by when do you start counting from 10,000 years ago, 100,000, 1 million. I don't know.
 
 [01:40:00] Art Bell:  
 Good point.

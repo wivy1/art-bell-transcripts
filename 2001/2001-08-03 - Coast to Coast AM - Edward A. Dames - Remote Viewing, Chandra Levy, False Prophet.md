@@ -105,7 +105,7 @@ I love it. Do that. Thanks, guys. Okay.
 God bless, Art.
 
 [00:24:12] Art Bell:  
-Right. That's Kathy, back in Woodbridge, New Jersey. So, yeah, I am. I am looking a little younger, I think, despite my back, which is about a hundred years old, maybe 150. The rest of me seems to be pretty well preserved. I say I don't know why. Maybe it's HGH. Certainly, I probably ought to give credit where credit is due. Anyway, back to the lines. West of the Rockies, you're on the air. Hello.
+Right. That's Kathy, back in Woodbridge, New Jersey. So, yeah, I am. I am looking a little younger, I think, despite my back, which is about 100 years old, maybe 150. The rest of me seems to be pretty well preserved. I say I don't know why. Maybe it's HGH. Certainly, I probably ought to give credit where credit is due. Anyway, back to the lines. West of the Rockies, you're on the air. Hello.
 
 [00:24:46] Caller 3 (Steve):  
 Yeah, Stephen, Phoenix.

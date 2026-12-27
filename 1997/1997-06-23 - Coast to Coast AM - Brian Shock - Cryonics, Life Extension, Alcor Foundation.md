@@ -2438,7 +2438,7 @@ Right, listening on KOMO, out of Seattle.
 All right.
 
 [03:06:20] Caller 26 (Dave):  
-I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up a hundred years from now, and it just made me think that, you know, if we had somebody from 100 or 200 years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
+I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up 100 years from now, and it just made me think that, you know, if we had somebody from 100 or 200 years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
 
 [03:06:48] Art Bell:  
 Yeah, they'd probably wake up, take good look around, say, "What the hell's the matter with you people?"

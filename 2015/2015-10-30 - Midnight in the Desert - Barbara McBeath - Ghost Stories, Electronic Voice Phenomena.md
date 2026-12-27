@@ -389,7 +389,7 @@ A coffin. A coffin.
 A coffin. Oh my God!
 
 [00:33:22] Caller 2 (Ed):  
-This was the you know inner city in New Jersey. Homes were from the mid to late 1800s, early 1900s. So you know there was a small backyard. So long story short, with that ended up being a toddler. They looked into it, the authorities. When it was done, back to a hundred years, hundred or so years ago, it was done properly. Nobody knew it was there. Fast forward about six -
+This was the you know inner city in New Jersey. Homes were from the mid to late 1800s, early 1900s. So you know there was a small backyard. So long story short, with that ended up being a toddler. They looked into it, the authorities. When it was done, back to 100 years, 100 or so years ago, it was done properly. Nobody knew it was there. Fast forward about six -
 
 [00:33:47] Art Bell:  
 Not what I want to find when I go digging in my backyard.
@@ -932,7 +932,7 @@ You got the good guts for these kinds of stories, don't you?
 Okay. Go ahead. Yeah.
 
 [01:02:12] Caller 5 (Wendy):  
-After all these years, anyway. So he finally, the landlord does, you know, okay or crazy, but I'll go and I'll look around, I'll check everything. So sure enough, a hundred plus, you know how hot it gets out there, right? Regularly, and it's an old house, hundred plus years old, not quite a hundred years old, but it was pushing a hundred years old. Lots of little hacks everywhere to make it in the depression, so people could rent it as an apartment all over the place, right? So it's probably cheapy-parted, if you will. If you guys, if anyone knows what that means, still. But so he goes up to the attic, and it's over 110 degrees in the attic, and there's a sure enough, there's a faulty water heater up there.
+After all these years, anyway. So he finally, the landlord does, you know, okay or crazy, but I'll go and I'll look around, I'll check everything. So sure enough, a hundred plus, you know how hot it gets out there, right? Regularly, and it's an old house, 100 plus years old, not quite 100 years old, but it was pushing 100 years old. Lots of little hacks everywhere to make it in the depression, so people could rent it as an apartment all over the place, right? So it's probably cheapy-parted, if you will. If you guys, if anyone knows what that means, still. But so he goes up to the attic, and it's over 110 degrees in the attic, and there's a sure enough, there's a faulty water heater up there.
 
 [01:02:51] Art Bell:  
 Oh Lord!

@@ -697,7 +697,7 @@ That's right. I live in Manhattan, Upper Manhattan.
 Doctor, as a young priest, how did you first? What was your first exorcism, and how was what was your reaction to it?
 
 [01:31:59] Malachi Martin:  
-Well, my first exorcism was in Cairo, Egypt, and I was a young priest, and I was an archaeologist. I was lying in my belly or my back in caves on the Sinai Peninsula, copying inscriptions, inscriptions dating from about the time of Abraham, about 1600 or 1700 BC. That's about what three thousand years ago, more than three thousand. Long time ago, yes. And exorcism was going on, and I didn't know it when I came back down by plane and checked into Cairo because I came down every couple of weeks to get a bath and to eat properly.
+Well, my first exorcism was in Cairo, Egypt, and I was a young priest, and I was an archaeologist. I was lying in my belly or my back in caves on the Sinai Peninsula, copying inscriptions, inscriptions dating from about the time of Abraham, about 1600 or 1700 BC. That's about what 3,000 years ago, more than 3,000. Long time ago, yes. And exorcism was going on, and I didn't know it when I came back down by plane and checked into Cairo because I came down every couple of weeks to get a bath and to eat properly.
 
 [01:32:36] Art Bell:  
 Yes.

@@ -2749,7 +2749,7 @@ Oh.
 I couldn't find a worthy opponent for Matt. I mean, what would you have asked him?
 
 [02:07:45] Caller 31 (Jarek):  
-Yes, I would say this. Take a look at a house, for example. Now, is it possible that the house was designed and made all by itself, even if you waited for like one billion years? I guess it's not.
+Yes, I would say this. Take a look at a house, for example. Now, is it possible that the house was designed and made all by itself, even if you waited for like 1 billion years? I guess it's not.
 
 [02:07:58] Art Bell:  
 What house?

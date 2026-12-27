@@ -1025,7 +1025,7 @@ Where would you park it?
 That's right. Doug in Hollywood, Hollywood, California, I presume, west of the Rockies. You're on the air.
 
 [01:29:52] Caller 15 (Doug):  
-Yes, that's me. It's an honor to be on your show, Art, and it's an honor to be able to ask you a question, Mr. Ward. I have your book, *The Life and Death of Planet Earth*, and what I wanted to ask you is, how do you know that this particular episode of global warming is not part of a cycle that we've noticed over the last oh, let's say, I think it was about five every five hundred years ago, or excuse me, five hundred years or so, we notice global cooling as from around eleven hundred to the sixteen hundreds when the Earth cooled down significantly, and then we had the Little Ice Age, and then after that, the Earth has been warming up again, and that appears to be a cycle. So I'm, I wanted to ask you about that.
+Yes, that's me. It's an honor to be on your show, Art, and it's an honor to be able to ask you a question, Mr. Ward. I have your book, *The Life and Death of Planet Earth*, and what I wanted to ask you is, how do you know that this particular episode of global warming is not part of a cycle that we've noticed over the last oh, let's say, I think it was about five every 500 years ago, or excuse me, 500 years or so, we notice global cooling as from around eleven hundred to the sixteen hundreds when the Earth cooled down significantly, and then we had the Little Ice Age, and then after that, the Earth has been warming up again, and that appears to be a cycle. So I'm, I wanted to ask you about that.
 
 [01:30:42] Peter Ward:  
 Yeah, that's a really great question, and that's one of the you hear all types of criticism to the whole global warming and carbon dioxide.

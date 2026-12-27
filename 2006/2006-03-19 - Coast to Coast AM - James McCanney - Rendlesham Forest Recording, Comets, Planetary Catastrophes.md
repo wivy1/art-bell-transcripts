@@ -960,7 +960,7 @@ Brimstone and fire came in. This is in all of the old texts, in the legends, and
 Could be, could be part of what somebody would call, no doubt, a cycle.
 
 [01:08:09] James McCanney:  
-Right, and these are not frequent events. So if somebody says, "Well, is it going to happen and soon?" Unless you see one of these coming, then there's no way to predict if it'll be this week or in a hundred years or yeah,
+Right, and these are not frequent events. So if somebody says, "Well, is it going to happen and soon?" Unless you see one of these coming, then there's no way to predict if it'll be this week or in 100 years or yeah,
 
 [01:08:26] Art Bell:  
 There really isn't. But you know what, James, I feel like biblical weather is coming.

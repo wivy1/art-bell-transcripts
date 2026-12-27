@@ -2816,7 +2816,7 @@ That's correct.
 I was going to suggest perhaps they would put you on the rack and stretch you. They did those things in those days. And
 
 [02:10:24] Caller 20 (Christopher):  
-as a matter of fact, the rack probably, a tool of the Inquisition, wouldn't have been built for a thousand years or more.
+as a matter of fact, the rack probably, a tool of the Inquisition, wouldn't have been built for 1,000 years or more.
 
 [02:10:33] Art Bell:  
 I'm sorry, my timeline was off. All right, so there you were, tall and out of place.

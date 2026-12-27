@@ -4056,7 +4056,7 @@ Oh, I know. We have waste that will be.
 I know.
 
 [03:16:29] Art Bell:  
-I think they said some of it for tens of thousands or the better part of a hundred thousand years.
+I think they said some of it for tens of thousands or the better part of 100,000 years.
 
 [03:16:34] Caller 66 (Mary):  
 Right, and I wish they would find, you know, wish they would think these things out.

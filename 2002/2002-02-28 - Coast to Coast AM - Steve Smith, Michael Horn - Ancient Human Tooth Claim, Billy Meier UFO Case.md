@@ -416,7 +416,7 @@ So, I kind of look at it this way: we have speculation and we have facts. Specul
 Oh, the tooth. You heard that, yeah?
 
 [00:42:48] Michael Horn:  
-I heard that. Yes. And it's fascinating. He's got an, and now there's speculation about it. He's got an artifact in his hand, but we have to find out more. You suggested DNA testing. He said I can't do carbon dating because it only goes back so far, and from every indication, this goes back tens of millions of years, maybe a hundred million years, which violates everything we know, right?
+I heard that. Yes. And it's fascinating. He's got an, and now there's speculation about it. He's got an artifact in his hand, but we have to find out more. You suggested DNA testing. He said I can't do carbon dating because it only goes back so far, and from every indication, this goes back tens of millions of years, maybe 100 million years, which violates everything we know, right?
 
 [00:43:08] Art Bell:  
 It certainly does.

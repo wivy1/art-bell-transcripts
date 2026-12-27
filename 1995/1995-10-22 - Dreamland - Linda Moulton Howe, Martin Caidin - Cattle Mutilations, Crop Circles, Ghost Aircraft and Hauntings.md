@@ -949,7 +949,7 @@ I understand.
 So the story you got from the man with that fax is 100 true.
 
 [01:22:39] Art Bell:  
-All right. I didn't expect that answer, but there you go. All right. I will skip and make this little short. It's from Paul, who flew Boeing 737s, a thousand hours in the air all around the country. He says, "I'm sure you are well aware there are very few reports from airlines regarding flying saucers and such UFOs, anything we cannot identify. If there's so much of this activity out there, why is it that we professional pilots see so darn little of it and report even less?
+All right. I didn't expect that answer, but there you go. All right. I will skip and make this little short. It's from Paul, who flew Boeing 737s, 1,000 hours in the air all around the country. He says, "I'm sure you are well aware there are very few reports from airlines regarding flying saucers and such UFOs, anything we cannot identify. If there's so much of this activity out there, why is it that we professional pilots see so darn little of it and report even less?
 
 [01:23:14] Martin Caidin:  
 Because I don't believe for a moment that there is that much activity. I spend a hell of a lot of time in the air. Most of which I never saw anything that we either couldn't identify, or that was too far away to identify. The word UFO means unidentified flying object. How people can claim to identify an unidentified object is beyond me. So now you have all these people who have little experience, and they're very honest, and they're very active, but they don't have the experience of studying an object in the air, judging its height, its altitude, and other factors about its performance. And right away they say UFO, which is the only thing they know to say.

@@ -827,7 +827,7 @@ When we have a second unit of substance, conceptually, we just introduce it with
 Yes.
 
 [01:55:18] Tom Van Flandern:  
-There is now a difference that occurs because, while there are two units of substance and they're apart. Agree. Can't even know about each other's existence. But if they came into contact, they could. So there are two distinguishable conditions: apart and together. And so now suddenly we have the possibility of change in this universe-a distinguishable change that could occur conceptually. But if the if two units of substance are apart and then together and apart again and together again, you can't tell if the interval between contacts is a microsecond or a billion years or
+There is now a difference that occurs because, while there are two units of substance and they're apart. Agree. Can't even know about each other's existence. But if they came into contact, they could. So there are two distinguishable conditions: apart and together. And so now suddenly we have the possibility of change in this universe-a distinguishable change that could occur conceptually. But if the if two units of substance are apart and then together and apart again and together again, you can't tell if the interval between contacts is a microsecond or 1 billion years or
 
 [01:56:09] Art Bell:  
 Yes.
