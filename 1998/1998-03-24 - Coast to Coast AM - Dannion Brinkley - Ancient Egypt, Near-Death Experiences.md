@@ -1222,7 +1222,7 @@ I had four healthy children.
 No.
 
 [01:31:55] Art Bell:  
-11-year-olds never did that kind of thing. I don't care what people say. We didn't get stories like this when you and I were eleven. Period.
+11-year-olds never did that kind of thing. I don't care what people say. We didn't get stories like this when you and I were 11. Period.
 
 [01:32:06] Caller 13 (Joanne):  
 Yes, and we had good mothers and dads.

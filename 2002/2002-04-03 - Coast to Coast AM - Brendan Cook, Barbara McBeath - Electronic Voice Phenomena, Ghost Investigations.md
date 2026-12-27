@@ -1877,7 +1877,7 @@ It varies so much. I mean, there can be times.
 I'm sure they come in clusters, but what I mean is, if you were to average it all out, how many hours are you two or you many actually in GIS sitting down listening to tapes, and if you had to average it out, are you hearing one an hour, one every two hours, one every ten hours, twelve, one every week, what?
 
 [02:25:38] Barbara McBeath:  
-Oh, we probably spend. We can spend 8 to 10 hours a day listening through our tapes, and we will probably get an average of probably twenty out of the tapes that we listen to. But we are not able to use them all for the show.
+Oh, we probably spend. We can spend 8 to 10 hours a day listening through our tapes, and we will probably get an average of probably 20 out of the tapes that we listen to. But we are not able to use them all for the show.
 
 [02:26:01] Art Bell:  
 Because they're not that legible.
@@ -1886,7 +1886,7 @@ Because they're not that legible.
 Right.
 
 [02:26:04] Art Bell:  
-We want. Well, yeah, but that's pretty encouraging. In other words, if people are out there thinking about trying this right now themselves, I'd say that's pretty encouraging. That would be one hard day's work, say, and you might expect to get fifteen or twenty, or maybe if you're not good at recognizing them, even ten. But even ten, I would think, for a first experiment, for somebody out there, would be a pretty doggone good yield.
+We want. Well, yeah, but that's pretty encouraging. In other words, if people are out there thinking about trying this right now themselves, I'd say that's pretty encouraging. That would be one hard day's work, say, and you might expect to get 15 or 20, or maybe if you're not good at recognizing them, even 10. But even 10, I would think, for a first experiment, for somebody out there, would be a pretty doggone good yield.
 
 [02:26:28] Barbara McBeath:  
 Well, that's the combination of more than one person listening. Oh, you know, we're sitting here, all of us listening to our tapes,
@@ -1895,13 +1895,13 @@ Well, that's the combination of more than one person listening. Oh, you know, we
 Three different recorders, actually.
 
 [02:26:40] Art Bell:  
-Oh, so then somebody might yield, let's say, then they might yield ten in three days of man hour works.
+Oh, so then somebody might yield, let's say, then they might yield 10 in three days of man hour works.
 
 [02:26:48] Brendan Cook:  
 Yeah, that sounds correct.
 
 [02:26:49] Art Bell:  
-Yeah. Uh huh. Well, even that's pretty good for somebody who would like to start out an experiment to expect to get as many as say ten in three days of hard work. That would be enough to start you thinking. If you want to prove this to yourself, and an awful lot of you have, because I get all these emails saying, "Oh my God, Art, I tried it and it worked." You can't imagine how many of those I get.
+Yeah. Uh huh. Well, even that's pretty good for somebody who would like to start out an experiment to expect to get as many as say 10 in three days of hard work. That would be enough to start you thinking. If you want to prove this to yourself, and an awful lot of you have, because I get all these emails saying, "Oh my God, Art, I tried it and it worked." You can't imagine how many of those I get.
 
 [02:27:14] Barbara McBeath:  
 Yes, I. I we get a lot of those too, where they've you know written to us and told us that.

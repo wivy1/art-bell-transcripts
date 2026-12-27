@@ -690,7 +690,7 @@ I see. Anyway, you've been photographing, it says, UFOs since 1971, and you have
 Right.
 
 [01:01:44] Art Bell:  
-That's a lot of UFOs for any. I have seen two in my entire lifetime, and you've got photographs of two thousand.
+That's a lot of UFOs for any. I have seen two in my entire lifetime, and you've got photographs of 2,000.
 
 [01:01:53] Ellen Crystall:  
 Yep.

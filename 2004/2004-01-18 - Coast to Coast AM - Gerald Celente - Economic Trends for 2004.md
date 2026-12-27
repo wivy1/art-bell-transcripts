@@ -1232,13 +1232,13 @@ Right. So I'm putting together the Club Zizi band, and I'm opening a place calle
 What about TV? Where do you see that going?
 
 [01:39:18] Gerald Celente:  
-I mean, you know, this is a tough one because you know there are studies coming out, Nielsen and others, showing that there's a decline in viewership among key demographic audiences-that so-called, you know, eighteen to thirty-five.
+I mean, you know, this is a tough one because you know there are studies coming out, Nielsen and others, showing that there's a decline in viewership among key demographic audiences-that so-called, you know, 18 to 35.
 
 [01:39:31] Art Bell:  
 You mean across the board?
 
 [01:39:32] Gerald Celente:  
-No, the eighteen to thirty-five.
+No, the 18 to 35.
 
 [01:39:34] Art Bell:  
 No, no, no. I meant across the board in terms of just turning off the TV. Yes. Is that what you're talking about?

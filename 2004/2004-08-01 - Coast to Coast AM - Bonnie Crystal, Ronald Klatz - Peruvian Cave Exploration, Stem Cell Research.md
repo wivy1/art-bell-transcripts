@@ -2326,10 +2326,10 @@ So you may be able to get your heart overhauled at age 50, and who cares whether
 We seem on the absolute edge of so much, so much.
 
 [02:48:26] Ronald Klatz:  
-Well, you are absolutely correct, Art. This is a fantastic time to be alive, and anti-aging really is that bridge, that biotechnological bridge to potential, practical immortality, and by that I mean lifespan in excess of a hundred. You know, 20 years ago, 30 years ago, talking about living to be one hundred was, you know, was complete lunacy. Nobody made it that long. I mean, that was mythical, wasn't it?
+Well, you are absolutely correct, Art. This is a fantastic time to be alive, and anti-aging really is that bridge, that biotechnological bridge to potential, practical immortality, and by that I mean lifespan in excess of 100. You know, 20 years ago, 30 years ago, talking about living to be 100 was, you know, was complete lunacy. Nobody made it that long. I mean, that was mythical, wasn't it?
 
 [02:48:56] Art Bell:  
-It sort of still is. I mean, they do make it. We see them getting celebrated on network morning shows. One hundred, one hundred, hundred. So some people are making it.
+It sort of still is. I mean, they do make it. We see them getting celebrated on network morning shows. 100, 100, 100. So some people are making it.
 
 [02:49:06] Ronald Klatz:  
 Well, there's over 100,000 Americans now age 100 and beyond.
@@ -2344,7 +2344,7 @@ Yeah, 100,000.
 That's incredible. 100,000 people, 100 or older.
 
 [02:49:17] Ronald Klatz:  
-Right. So forget about a hundred. But let's look at people who are ninety. There are plenty of athletes who are still ninety. People who are running, who are you know, who are fully functional, who are taking enjoying life to the fullest. My mom is my mom's in her mid-eighties. My uncle's is 85. They have a full and complete life right now. 50 years ago, that was unheard of.
+Right. So forget about 100. But let's look at people who are 90. There are plenty of athletes who are still 90. People who are running, who are you know, who are fully functional, who are taking enjoying life to the fullest. My mom is my mom's in her mid-eighties. My uncle's is 85. They have a full and complete life right now. 50 years ago, that was unheard of.
 
 [02:49:42] Art Bell:  
 Well, then it could come very quickly. Do you sort of wonder when the big blast will be? I mean, when something really gigantic will get discovered?
