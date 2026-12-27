@@ -599,7 +599,7 @@ You know he's not a Muslim. No, you know he's not. See that that's where you wal
 He can't even prove who he is.
 
 [01:03:27] Art Bell:  
-Well, sure he can. He's got a birth certificate and he showed it to everybody. That's why do people go over the line? You know, I voted for this president first time around, and I am very, very disappointed in his apparent. Apparent. What's the right way to phrase this? Lack of interest in foreign policy as it affects our national security. But no, I don't think he's a Muslim. I think he's ineffective. That's perhaps more of an insult. I mean, that's kind of like saying if you're a talk show host, well, you're boring. There isn't any greater insult than boring. You can be a lot of things, but you can't be boring. What a night, huh? Let's go here. Hello, in New Jersey, you are on the air.
+Well, sure he can. He's got a birth certificate and he showed it to everybody. That's prob- Why do people go over the line? You know, I voted for this president first time around, and I am very, very disappointed in his apparent. Apparent. What's the right way to phrase this? Lack of interest in foreign policy as it affects our national security. But no, I don't think he's a Muslim. I think he's ineffective. That's perhaps more of an insult. I mean, that's kind of like saying if you're a talk show host, well, you're boring. There isn't any greater insult than boring. You can be a lot of things, but you can't be boring. What a night, huh? Let's go here. Hello, in New Jersey, you are on the air.
 
 [01:04:26] Caller 2 (Ed):  
 Hey, this is Ed from New Jersey. How are you this evening, sir?

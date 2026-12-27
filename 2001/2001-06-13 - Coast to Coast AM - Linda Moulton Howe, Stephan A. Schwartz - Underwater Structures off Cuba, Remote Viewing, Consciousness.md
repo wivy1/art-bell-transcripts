@@ -3199,13 +3199,19 @@ Well, that's honorable. It really is.
 No, that's just the deal I made. I mean, I absolutely promised, and so I mean that's that.
 
 [03:34:59] Caller 28:  
-Well, I'm just saying that if there were any investigations of the burial site, if Dr. Morgan or anyone else went out there, I don't think the outcome would be any different than, you know, as far as the authorities are concerned, than it should be just given the fact that he came to you and he identified himself and said he committed these acts. You know, the truth is I don't think the authorities would act on it either way because you know you're listened to by millions.
+Well, I'm just saying that if there were any investigations of the burial site, if Dr. Morgan or anyone else went out there, I don't think the outcome would be any different than, you know, as far as the authorities are concerned, than it should be just given the fact that he came to you and he identified himself and said he committed these acts. You know, the truth is I don't think the authorities would act on it either way because you know you're listened to by millions of people.
 
 [03:35:28] Art Bell:  
-Well, I will tell you where I believe, and I do believe this. If we dug up bones or remains, at that point, believe me, somehow the authorities would become very involved. At that point,
+Well, I will tell you where I believe, and I do believe this. If we dug up bones or remains, at that point, believe me, somehow the authorities would become very involved. At-
 
 [03:35:41] Caller 28:  
-Yeah, yeah, yeah. But I also think that there would be a great effort on your part and Dr. Morgan's and others to make sure there are scientists out there to say, "Okay, hey, look, Mr. Policeman, this is not a human skull."
+At that point, yeah.
+
+[03:35:42] Art Bell:  
+Yeah.
+
+[03:35:43] Caller 28:  
+Yeah. But I also think that there would be a great effort on your part and Dr. Morgan's and others to make sure there are scientists out there to say, "Okay, hey, look, Mr. Policeman, this is not a human skull."
 
 [03:35:56] Art Bell:  
 Yeah, if that's the way it turned out.

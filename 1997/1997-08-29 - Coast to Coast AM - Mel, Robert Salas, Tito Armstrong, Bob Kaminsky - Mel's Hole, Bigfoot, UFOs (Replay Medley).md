@@ -323,13 +323,25 @@ Well, there may be, but we have not identified specifically where it is.
 Well, there aren't, as far as I could tell, too many big holes like that around, and so at least the people in my neck of the woods are familiar with it, and you know, I kind of almost expected to see a small party of people.
 
 [00:14:45] Art Bell:  
-Well, there may be. Now, I mean, you know, come daylight, there may be. But remember, folks, this is private property. This is Mel's home. This
+Well, there may be. Now, I mean, you know, come daylight, there may be.
+
+[00:14:49] Mel Waters:  
+Yeah.
+
+[00:14:50] Art Bell:  
+But remember, folks, this is private property. This is Mel's home.
 
 [00:14:53] Mel Waters:  
-Is it is posted too.
+This is pri- It is posted too.
 
 [00:14:54] Art Bell:  
-Oh, it is. All right. Well, there are. So without knowing exactly where it is, I wouldn't look for that to occur, but there is going to be substantial curiosity about it now, Mel.
+Oh, it is. All right.
+
+[00:14:56] Mel Waters:  
+It- yeah.
+
+[00:14:56] Art Bell:  
+Well, there you are. So without knowing exactly where it is, I wouldn't look for that to occur, but there is going to be substantial curiosity about it now, Mel.
 
 [00:15:04] Mel Waters:  
 Well, you know, I think I've, you know, let you know as much as I know about it. I certainly want to find out more. I'm mostly curious. I was mostly curious about the depth of it. I mean, how deep is the deepest hole anyone has ever found?
@@ -877,11 +889,14 @@ Yeah.
 [00:28:12] Caller 7:  
 Okay, have you ever felt a tug on the line, and if you did, what would you do?
 
-[00:28:16] Mel Waters:  
-Well, I don't have a hook on it. There's just a large. There's a 1-pound weight.
+[00:28:18] Art Bell:  
+Run like hell.
+
+[00:28:18] Mel Waters:  
+Well, I don't have a hook on it. There's just a large- there's a 1-pound weight.
 
 [00:28:21] Art Bell:  
-Yeah, but she's saying if something obviously was pulling on that line,
+Yeah, but she's saying if something obviously was pulling on that line-
 
 [00:28:27] Mel Waters:  
 What would I do?
@@ -889,8 +904,23 @@ What would I do?
 [00:28:29] Art Bell:  
 Yeah.
 
-[00:28:32] Mel Waters:  
-What I I'd run, yeah. I'd seal that damn thing up and I'd never get near it again. Yeah, I put the lid down on it at that point there and say, that's it. The dump is closed.
+[00:28:30] Caller 7:  
+What'd you do?
+
+[00:28:31] Mel Waters:  
+I-
+
+[00:28:33] Art Bell:  
+I'd run.
+
+[00:28:34] Mel Waters:  
+Yeah. Yeah, that-
+
+[00:28:34] Art Bell:  
+I'd seal that damn thing up and I'd never get near it again.
+
+[00:28:37] Mel Waters:  
+Yeah, I put the lid down on it at that point there and say, that's it. The dump is closed.
 
 [00:28:42] Caller 7:  
 And at any point, did you ever pull up the weight and look at it?
@@ -1502,13 +1532,13 @@ I think this old boy's gonna head up here for me.
 I wouldn't be surprised.
 
 [01:02:20] Caller 12 (Jimmy Joe):  
-Oh, he's gonna be up here right directly because he's in F-16, sure as hell. He's coming to hold on here.
+Oh, he's gonna be up here right directly because he's in F-16, sure as hell. He's coming- hold on here.
 
 [01:02:28] Art Bell:  
 I would advise you to turn your-
 
 [01:02:30] Caller 12 (Jimmy Joe):  
-Come on, baby. We can do this.
+Hold on in here. We can do this.
 
 [01:02:32] Art Bell:  
 I would advise you to turn on your radio.
@@ -3542,7 +3572,7 @@ They were seeing some very strange lights, and they didn't believe they were air
 That would get your attention.
 
 [02:50:09] Robert Salas:  
-Yes, it was hovering there. It was glowing red. Told me it was somewhat disc-shaped, but he had a hard time getting a definite outline of the object. But it was very frightening. One of the guards, either in approach approaching it or trying to get away from it, was injured.
+Yes, it was hovering there. It was glowing red. He later told me it was somewhat disc-shaped, but he had a hard time getting a definite outline of the object. But it was very frightening. One of the guards, either in approaching it or trying to get away from it, was injured.
 
 [02:50:35] Art Bell:  
 Oh.
@@ -3551,10 +3581,16 @@ Oh.
 And had to be helicoptered out.
 
 [02:50:39] Art Bell:  
-Oh. And injured in what way? Just
+Oh.
+
+[02:50:43] Robert Salas:  
+And-
+
+[02:50:43] Art Bell:  
+Injured in what way? Just-
 
 [02:50:46] Robert Salas:  
-I you know I'm having a difficult time remembering exactly what his injury was, but it was relatively a minor injury. It was either a slight burn or a cut or something like that. But I guess it was serious enough where they had to get him back to the base hospital.
+I- you know, I'm having a difficult time remembering exactly what his injury was, but it was relatively a minor injury. It was either a slight burn or a cut or something like that. But I guess it was serious enough where they had to get him back to the base hospital.
 
 [02:51:04] Art Bell:  
 Do you know how he got that injury? In other words, as a direct result of this object, or did he bump into something?
@@ -3683,19 +3719,49 @@ In time, how close was the Echo Flight incident to what you experienced?
 They both happened the same morning.
 
 [03:01:26] Art Bell:  
-The same morning. Yes. After this was all over, and you got to debriefing, yes. What did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
+The same morning?
+
+[03:01:27] Robert Salas:  
+Yes.
+
+[03:01:31] Art Bell:  
+After this was all over, and you got to debriefing-
+
+[03:01:35] Robert Salas:  
+Yes.
+
+[03:01:36] Art Bell:  
+What did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [03:01:47] Robert Salas:  
-Yes, it was classified. The. By the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons, and that would not have, and that would not have been an exercise. I mean, we would not have deliberately been unable to launch 10 of our nuclear missiles just for some exercise. So, and we were never, we never, we were never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. By the way, when we debriefed to our commander, he was just as shocked as we are- we were at the incident. So I know it was not an exercise of any kind. We lost to alert at least 15 weapons, and that would not have been an exercise. I mean, we would not have deliberately been unable to launch 10 of our nuclear missiles just for some exercise. So, and we were never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [03:02:41] Art Bell:  
 So the great cone of silence descended after your debriefing.
 
 [03:02:45] Robert Salas:  
-Yes,
+Yes.
 
 [03:02:47] Art Bell:  
-And you were told you simply could never talk about it. Or right. The United States has always maintained that UFOs are no threat to national security. Simple as that. As a matter of fact, that's how they closed out Project Blue Book with that statement. Right. You know, whatever they are, they're not a threat to national security.
+And you were told you simply could never talk about it, or-
+
+[03:02:50] Robert Salas:  
+Right.
+
+[03:02:54] Art Bell:  
+The United States has always maintained that UFOs are no threat to national security. Simple as that. As a matter of fact, that's how they closed out Project Blue Book
+
+[03:03:04] Robert Salas:  
+Right.
+
+[03:03:04] Art Bell:  
+With that statement.
+
+[03:03:05] Robert Salas:  
+Right.
+
+[03:03:06] Art Bell:  
+You know, whatever they are, they're not a threat to national security.
 
 [03:03:08] Robert Salas:  
 Right.
@@ -3974,13 +4040,25 @@ He was the one that sent the projects up and told us what to do.
 Right.
 
 [03:28:41] Bob Kaminski:  
-He called me and says, "Bob, stop everything you're doing." I says, "Stop everything." What do you mean? He says, "Just stop it." I said, "Just don't do any more." I says, "Well, do we have to submit a final report?" He says, "No, no final report." Now this is very strange because every time you spend government money on an engineering report, you have to send in a report of what you did.
+He called me and says, "Bob, stop everything you're doing." I says, "Stop everything." What do you mean? He says, "Just stop it." I said, "Just don't do any more." I says, "Well, do we have to submit a final report?" He says, "No, no final report." Now this is very strange because every time you spend government money
 
-[03:29:04] Art Bell:  
+[03:29:01] Art Bell:  
 You bet.
 
+[03:29:01] Bob Kaminski:  
+On an engineering report, you have to send in a report of what you did.
+
+[03:29:04] Art Bell:  
+You bet. And they-
+
 [03:29:06] Bob Kaminski:  
-In this case, they said stop. No report. They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those 10 birds.
+In this case-
+
+[03:29:07] Art Bell:  
+They said stop. No report.
+
+[03:29:08] Bob Kaminski:  
+They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those 10 birds.
 
 [03:29:22] Art Bell:  
 Holy smokes!
