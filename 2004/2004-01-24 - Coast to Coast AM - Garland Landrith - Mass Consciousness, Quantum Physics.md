@@ -1584,7 +1584,7 @@ They found a small but very significant effect on. With, I think it was done in 
 Yes.
 
 [01:41:04] Garland Landrith:  
-And they and so they hooked them up. See what their bodies can tell better what the you know what's happening rather than you know just trying to guess. And when they hooked them up to GSR machines, again the results went off the roof, like one chance in ten thousand or something like this.
+And they and so they hooked them up. See what their bodies can tell better what the you know what's happening rather than you know just trying to guess. And when they hooked them up to GSR machines, again the results went off the roof, like 1 chance in 10,000 or something like this.
 
 [01:41:19] Art Bell:  
 Incredible.

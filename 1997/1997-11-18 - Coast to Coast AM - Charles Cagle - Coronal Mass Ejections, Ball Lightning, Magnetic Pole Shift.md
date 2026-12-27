@@ -746,13 +746,13 @@ Am I on?
 Yeah. Oh yeah.
 
 [01:00:59] Charles Cagle:  
-Oh yeah. Well, well, that's true, and I think that's they're starting to wise up. And let me make a real quick correction. I said 54,000 to one. If there was a CME that was 800,000 miles in diameter, the chances of it hitting the Earth are about 730 to one.
+Oh yeah. Well, well, that's true, and I think that's they're starting to wise up. And let me make a real quick correction. I said 54,000 to 1. If there was a CME that was 800,000 miles in diameter, the chances of it hitting the Earth are about 730 to 1.
 
 [01:01:17] Art Bell:  
 And yet, more more than should do.
 
 [01:01:19] Charles Cagle:  
-Yeah. If it's just going along the equatorial plane, if it were to go omnidirectionally from the Sun, any direction, then it's about 260,225 to one.
+Yeah. If it's just going along the equatorial plane, if it were to go omnidirectionally from the Sun, any direction, then it's about 260,225 to 1.
 
 [01:01:28] Art Bell:  
 All right. Science knows that there have been in the Earth's history many pole reversals, and I don't know exactly how they establish this. I guess they look at layers of the Earth and drill in core samples and so forth, and so they know that there have been many pole reversals. What occurs? Can you tell me what you believe occurs if the poles were to reverse tomorrow? What would happen?

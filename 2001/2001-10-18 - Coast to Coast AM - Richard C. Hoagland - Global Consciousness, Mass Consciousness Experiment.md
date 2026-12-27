@@ -532,7 +532,7 @@ Ah, that's the negative affirmation, because it started four to five hours befor
 Four to five hours it began, and it was a through the roof kind of charting.
 
 [01:07:09] Richard C. Hoagland:  
-It went through the roof at the moment of the first impact, and then there were spikes during the whole next several hours, up down, up down. But the overall probabilities were around, I think, 10,000 to one against this being a random correlation.
+It went through the roof at the moment of the first impact, and then there were spikes during the whole next several hours, up down, up down. But the overall probabilities were around, I think, 10,000 to 1 against this being a random correlation.
 
 [01:07:26] Art Bell:  
 Wow.
