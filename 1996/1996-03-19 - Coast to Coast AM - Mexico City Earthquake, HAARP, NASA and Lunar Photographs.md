@@ -2542,16 +2542,40 @@ But that song, huh?
 Yeah, I like it a lot.
 
 [02:32:52] Art Bell:  
-I know, I agree, and it was in Pulp Fiction. Exactly right. Yeah. Well, actually, sir, we're on 255 radio. five radio stations all over the country. So there's a bunch of people out there.
+I know, I agree, and it was in Pulp Fiction. Exactly right.
+
+[02:32:56] Caller 39:  
+Yeah.
+
+[02:32:56] Art Bell:  
+Well, actually, sir, we're on 255 radio stations all over the country.
+
+[02:33:03] Caller 39:  
+Wow. Okay.
+
+[02:33:04] Art Bell:  
+So there's a bunch of people out there.
 
 [02:33:05] Caller 39:  
-Yeah, yeah. But I'm well.
+Yeah, yeah.
 
-[02:33:09] Art Bell:  
-Thank you. Thank you for the call.
+[02:33:06] Art Bell:  
+All right?
+
+[02:33:07] Caller 39:  
+But I'm- Well, thank you.
+
+[02:33:10] Art Bell:  
+Thank you for the call.
 
 [02:33:12] Art Bell:  
-Obviously new to talk radio and new to this program. That's fine. Glad to have you. I guess we catch people for all kinds of strange reasons, and they're all fine with me. West of the Rockies, you're on the air. Hi. Good morning. Good morning.
+Obviously new to talk radio and new to this program. That's fine. Glad to have you. I guess we catch people for all kinds of strange reasons, and they're all fine with me. West of the Rockies, you're on the air. Hi.
+
+[02:33:28] Caller 40:  
+Good morning.
+
+[02:33:29] Art Bell:  
+Good morning.
 
 [02:33:30] Caller 40:  
 Finally got through.

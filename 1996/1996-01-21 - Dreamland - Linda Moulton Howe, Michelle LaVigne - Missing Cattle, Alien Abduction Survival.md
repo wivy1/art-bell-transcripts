@@ -1057,10 +1057,13 @@ Tone deaf. There we go. Yeah.
 It's a good point, and it's a good point, and I guess you wouldn't really have any way of knowing for sure whether you had it right.
 
 [01:10:14] Michelle LaVigne:  
-Right. You know, going a half tone up, a half tone down from it. But really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test. test this particular
+Right. You know, going a half tone up, a half tone down from it. But really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test-
+
+[01:10:30] Art Bell:  
+I'm sure.
 
 [01:10:31] Michelle LaVigne:  
-Theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.
+This particular theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.
 
 [01:10:36] Art Bell:  
 All right, all right. Let's go west of the Rockies. You're on the air with Michelle LaVigne. Hello.

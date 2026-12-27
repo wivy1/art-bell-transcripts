@@ -373,21 +373,26 @@ Yes, we actually do that. My trainees, I train 20 people a year in this in-betwe
 Well, I want to know.
 
 [00:44:06] Edward A. Dames:  
-I have some preliminary results, but it will cost you one of those Art Bell watches. How's that for epic? It
+I have some preliminary results, but it will cost you one of those Art Bell watches. How's that for epic?
 
 [00:44:13] Art Bell:  
-Can easily be
+It can easily be arranged.
 
-[00:44:14] Edward A. Dames:  
-Arranged. kidding. Actually, let me tell you what I assumed that we were dealing with. And when my students are trained, they are not told what their targets are. They're trained in the blind. Their unconscious is trained to do the work. It's similar to flying a plane at night. You have to rely on your instruments, and you really can't. If you do not know how to read those instruments, the analogy here is if you do not know understand the structure of remote viewing, you're going to slip off the target.
+[00:44:15] Edward A. Dames:  
+Only kidding. Actually, let me tell you what I assumed that we were dealing with. And when my students are trained, they are not told what their targets are. They're trained in the blind. Their unconscious is trained to do the work. It's similar to flying a plane at night. You have to rely on your instruments, and you really can't. If you do not know how to read those instruments, the analogy here is if you do not know understand the structure of remote viewing, you're going to slip off the target.
 
-Trainees are not allowed to graduate until they can get it right every single time. So, as advanced training targets day six or seven, I slipped a few trainees Art's Parts. When we do this, I've never seen those parts on your webpage. So I simply, I actually called them that and pieces, metallic pieces, and I called them in italics. Art's Parts. The collective unconscious can do the rest. We know that it can. but some interesting results. I assumed as a former project officer for very secret projects, both aerospace and metallurgical, that we were probably dealing with scrap parts,
+Trainees are not allowed to graduate until they can get it right every single time. So, as advanced training targets day six or seven, I slipped a few trainees Art's Parts. When we do this, I've never seen those parts on your webpage. So I simply, I actually called them that and pieces, metallic pieces, and I called them in italics. Art's Parts. The collective unconscious can do the rest. We know that it can. but some interesting results. I assumed as a former project officer for very secret projects, both aerospace and metallurgical, that we were probably dealing with scrap parts.
 
-[00:45:31] Edward A. Dames:  
-Right?
+[00:45:31] Art Bell:  
+Right.
 
+[00:45:32] Edward A. Dames:  
 Scrap electronic parts or something like that.
 
+[00:45:35] Art Bell:  
+Mm-hmm.
+
+[00:45:35] Edward A. Dames:  
 As project manager, I had many scientists working for me, university professors and industrialists, and they would be making things that I needed on the battlefield in space or somewhere else. And I'd bring pieces of those back to my office. All of us who were in positions similar to I had things like this, gugas and doodads, on our office. Sometimes we'd even bring them home, unless they were radioactive. And many times these projects failed. If a corporation, say the Alcoa Corporation, had a classified contract with the government to build something, to make some new sheet metal, and that didn't work out right because it was penetrated by a tungsten bullet or something like that, then this metal became scrap. I felt that that's what you were dealing with. Another case, something that's interesting to point out: the Russians, the former Soviets, their metallurgy was sometimes far superior to metallurgy,
 
 [00:46:30] Edward A. Dames:  
@@ -1113,10 +1118,10 @@ Are there a lot of people who don't make it through?
 Only a few. Only a few, and those are the ones that lack one of the aforementioned.
 
 [01:50:43] Art Bell:  
-Mm-hmm. Are
+Mm-hmm. Are there-
 
-[01:50:45] Edward A. Dames:  
-There? We need stable people. They have to be emotionally stable. They're going to be undergoing some. One, it'll start off as, "Oh my God!" on day two or three. This really works to the point where they perceive things that they may wish they've never seen.
+[01:50:46] Edward A. Dames:  
+We need stable people. They have to be emotionally stable. They're going to be undergoing some. One, it'll start off as, "Oh my God!" on day two or three. This really works to the point where they perceive things that they may wish they've never seen.
 
 [01:51:01] Art Bell:  
 May wish they'd never seen. Is it? Is it? What do we know about the nature of the threat of the future, Major? Knowing some of the things that you know, can we change them? And if we can, should we?
@@ -1948,19 +1953,19 @@ And of course, we've talked about new world order.
 Yes, we have.
 
 [02:33:44] Caller 9 (Jerry):  
-And I'm a little bit nervous, but do
+And I'm a little bit nervous, but-
 
 [02:33:46] Art Bell:  
-You think it'll be the new white world order?
+Do you think it'll be the new white world order?
 
 [02:33:48] Caller 9 (Jerry):  
-No, I don't think
+No, I don't think so.
 
 [02:33:52] Art Bell:  
-So. Oh,
+Oh, okay.
 
-[02:33:52] Caller 9 (Jerry):  
-Okay. But what I want to point out is, it seems like we got different groups in the world that seem to be above the rest of the population, and white supremacy is one. And these guys, like the Council on Foreign Relations, that wants this new world order, they seem to be above the regular population. And
+[02:33:53] Caller 9 (Jerry):  
+But what I want to point out is, it seems like we got different groups in the world that seem to be above the rest of the population, and white supremacy is one. And these guys, like the Council on Foreign Relations, that wants this new world order, they seem to be above the regular population. And
 
 [02:34:12] Art Bell:  
 They're only above us if you render them so. I mean, it sounds to me like you are suggesting they are above us. The white supremacists are above us. They're not above us, sir. They're hardly even at shoe level. Well, that's the way I feel about it. So not in my mind they're not. Maybe yours, not mine.
@@ -2139,16 +2144,22 @@ And
 Would you want to know if he was right?
 
 [02:40:24] Art Bell:  
-It's like asking if I want to know when I'm going to die, and I'm not. Well, you don't. I don't. I don't. I don't necessarily think that I would want to know.
+It's like asking if I want to know when I'm going to die, and I'm not-
+
+[02:40:28] Caller 13 (Larry):  
+Well, you don't have to know that.
+
+[02:40:29] Art Bell:  
+I don't. I don't. I don't necessarily think that I would want to know.
 
 [02:40:32] Caller 13 (Larry):  
 Well, I think you have millions of listeners who would want to know, and you can prove it to us.
 
 [02:40:38] Art Bell:  
-Well, then, then let them know. I'm not sure I want to. I, as you heard after the show, I go into sort of a brain protective mode, and I start to try to reset myself, and so yeah, I probably don't want to
+Well, then, then let them know. I'm not sure I want to. I, as you heard after the show, I go into sort of a brain protective mode, and I start to try to reset myself, and so yeah, I probably don't want to know.
 
 [02:40:53] Caller 13 (Larry):  
-Know. Well, it sure would help us out if you learned remote viewing and just told us if it worked. If we knew it worked, then all of us would know that everything else that he said was true.
+Well, it sure would help us out if you learned remote viewing and just told us if it worked. If we knew it worked, then all of us would know that everything else that he said was true.
 
 [02:41:03] Art Bell:  
 Well,
