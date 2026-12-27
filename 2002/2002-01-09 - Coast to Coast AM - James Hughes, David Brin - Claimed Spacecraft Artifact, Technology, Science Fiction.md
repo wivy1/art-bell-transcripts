@@ -2552,10 +2552,19 @@ Well, I got a question and maybe kind of a comment. You mentioned earlier about 
 As the cameras get better, they get further out. He said, yes.
 
 [02:38:13] Caller 7 (Craig):  
-My question is, he doesn't really believe, or you don't believe that we have been technically contacted by aliens. What's the possibility of us being the first? Someone or something has to have been the first somewhere. Right. Maybe that might be the reason why we're always trying to search for our God or our gods or whatever.
+My question is, he doesn't really believe, or you don't believe that we have been technically contacted by aliens. What's the possibility of us being the first? Someone or something has to have been the first somewhere.
+
+[02:38:32] David Brin:  
+Well, I-
+
+[02:38:32] Caller 7 (Craig):  
+Maybe that might be the reason why we're always trying to search for our God or our gods or whatever.
+
+[02:38:39] Art Bell:  
+Mm-hmm.
 
 [02:38:39] David Brin:  
-I think that's an utterly fascinating subject, an utterly fascinating possibility. Two of my short stories, one of which won a Hugo Award, if toot my own horn, but that's just just to you know give it some credibility there. Deal with the notion that maybe we might be the lonely ones,
+I think that's an utterly fascinating subject, an utterly fascinating possibility. Two of my short stories, one of which won a Hugo Award-if, to toot my own horn, but that's just to, you know, give it some credibility there-deal with the notion that maybe we might be the lonely ones,
 
 [02:38:58] Art Bell:  
 All alone.

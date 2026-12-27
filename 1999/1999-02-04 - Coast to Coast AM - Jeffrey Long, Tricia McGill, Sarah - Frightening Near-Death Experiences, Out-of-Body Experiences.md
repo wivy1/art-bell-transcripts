@@ -2234,7 +2234,7 @@ And I was always standing up these steps, and I was like frozen. These two great
 Yep.
 
 [02:30:48] Caller 5:  
-And there was a great big like a void there. And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when ever speak, the center would speak. These other beings around it would speak too. They were called well. It was I was told that they were called the seven thunders, or the seven perfect pearls. Okay.
+And there was a great big like a void there. And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when it would speak, the center would speak, these other beings around it would speak too. They were called well. It was I was told that they were called the seven thunders, or the seven perfect pearls. Okay.
 
 [02:31:27] Tricia McGill:  
 The what?

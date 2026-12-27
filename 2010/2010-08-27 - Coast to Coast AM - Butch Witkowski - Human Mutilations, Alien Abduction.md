@@ -602,7 +602,7 @@ Exactly. I mean, they could just round up cattle day and night if they want to d
 They could raise their own.
 
 [01:19:53] Butch Witkowski:  
-And we've had cattle mutilations as early or well, the last reports that I got were in April and May of this year, and both in Colorado. One was found near a riverbed, a cow where her udders were removed, and I here the inner throat, the whole
+And we've had cattle mutilations as early or well, the last reports that I got were in April and May of this year, and both in Colorado. One was found near a riverbed, a cow where her udders were removed, an eye, the ear, the inner throat, the whole bit.
 
 [01:20:08] Art Bell:  
 Butch, hold tight. I'm sorry, we're at a break point. We've got a break right here. Butch Witkowski is my guest. I'm Art Bell. From Manila in the Philippines, land of 7,007 islands. It's a lot of islands. I'm Art Bell, filling in for George Noory, and we're discussing something of a very, very sensitive topic. Actually, human abduction and mutilation, and it's not frequently that we talk about this subject. It's difficult to discuss at best, and I want to caution you. You know, if there are children in the room, ought not be at this hour. Back in the U.S., it might not be a good idea to include them. This is the stuff of nightmares, to be sure. So, caution, please. Remember, I've got email. If you want to connect with me, I'm `artbell@mindspring.com`. That's A R T B E L L, lowercase at mindspring dot com. And love to hear from you. I'm doing my very best to answer all I can. You know, we were discussing earlier in the show if you encounter a UFO, run like hell.
