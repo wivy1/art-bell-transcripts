@@ -1142,7 +1142,7 @@ Yeah, I called you a couple weeks ago. You know, brought up the subject of HAARP
 Okay, well, here's the man to ask.
 
 [02:40:48] Caller 12 (Chris):  
-Yes. One of the things that I understood was that the HAARP was running in the multiple terawatts, not in the hundreds of billions of watts. You know, but more like thousand times that. And that, you know, basically, I mean, with those sort of wattages, it's going to do a lot more than you know some of the small things that they claim it to be doing. You know. Anyway, what's your comment on that?
+Yes. One of the things that I understood was that the HAARP was running in the multiple terawatts, not in the hundreds of billions of watts. You know, but more like 1,000 times that. And that, you know, basically, I mean, with those sort of wattages, it's going to do a lot more than you know some of the small things that they claim it to be doing. You know. Anyway, what's your comment on that?
 
 [02:41:09] Nicholas J. Begich:  
 Well, you know, we- all I can do is quote from the literature, which is their literature, and

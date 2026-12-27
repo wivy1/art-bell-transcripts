@@ -1416,7 +1416,7 @@ Well, I tried myself to minimize the fear by putting it in perspective with resp
 Well, we cannot let that paralyze us.
 
 [02:17:21] Art Bell:  
-Absolutely not. No, no, no. Even if it was ten times bigger than it is now, which it might be, that would still be in scale tiny compared to other maladies we suffer.
+Absolutely not. No, no, no. Even if it was 10 times bigger than it is now, which it might be, that would still be in scale tiny compared to other maladies we suffer.
 
 [02:17:31] Richard C. Hoagland:  
 What I find is extraordinary, and this is going to be a political comment. I'm going to probably piss some people off tonight before we get off the air because I want to have my say on a number of things. And as you know, I'm not a, you know, as what's his name said, a potted plant. I have my ideas.

@@ -2029,13 +2029,13 @@ Right.
 You know, with socks and stuff.
 
 [01:54:05] Richard C. Hoagland:  
-So it was probably maybe what would you say ten times brighter than it normally would be.
+So it was probably maybe what would you say 10 times brighter than it normally would be.
 
 [01:54:09] Art Bell:  
 Yeah, real shockingly bright.
 
 [01:54:12] Richard C. Hoagland:  
-Well, the light is proportional to the radioactive decay, so the number of fissions per second per minute was probably a factor of ten greater. So the half-life was reduced by a factor of 10. You got to find this piece. It's a real important piece, and I don't think Zahi's going to let us go back and get any others.
+Well, the light is proportional to the radioactive decay, so the number of fissions per second per minute was probably a factor of 10 greater. So the half-life was reduced by a factor of 10. You got to find this piece. It's a real important piece, and I don't think Zahi's going to let us go back and get any others.
 
 [01:54:33] Art Bell:  
 Not a chance.

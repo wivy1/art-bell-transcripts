@@ -2879,7 +2879,7 @@ Yes, I like to think of it as a tenfold, because
 Other people call it karma. Whatever.
 
 [02:38:27] Caller 31 (Margie):  
-Yeah, you could say that, but see, if you can imagine doing something bad towards somebody, and it coming back at you ten times as strong, you wouldn't want to do that, would you?
+Yeah, you could say that, but see, if you can imagine doing something bad towards somebody, and it coming back at you 10 times as strong, you wouldn't want to do that, would you?
 
 [02:38:41] Art Bell:  
 There have been moments.
@@ -2915,16 +2915,16 @@ Yep. So there's one time when.
 So karma will get me, I'm sure.
 
 [02:39:45] Caller 31 (Margie):  
-To give an example, there's one time that some money was stolen out of my purse. This other person laughed about it. They lost ten times as much out of their wallet at a swap meet.
+To give an example, there's one time that some money was stolen out of my purse. This other person laughed about it. They lost 10 times as much out of their wallet at a swap meet.
 
 [02:40:00] Art Bell:  
 Times three.
 
 [02:40:01] Caller 31 (Margie):  
-No, this one was ten times.
+No, this one was 10 times.
 
 [02:40:02] Art Bell:  
-They lost ten times as much, you mean?
+They lost 10 times as much, you mean?
 
 [02:40:05] Caller 31 (Margie):  
 But see, the thing is that I was-I didn't take part in that. I just said, "Okay, he'll pay for it some time or another," you know. And happened the second time, the same person laughed about something that happened to me, and something worse happened to him. I says, "Remember the time that you laughed about me about the money?" And then this last time? Don't do that anymore. You're hurting yourself.
