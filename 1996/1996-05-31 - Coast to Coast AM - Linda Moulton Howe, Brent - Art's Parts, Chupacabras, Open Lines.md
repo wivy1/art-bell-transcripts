@@ -1175,7 +1175,7 @@ But during that, you also came up with a 1.86 for something, and I'm not sure wh
 I'll go back over the part which is that each of those little squares weighed 160 milligrams.
 
 [01:46:40] Caller 11 (Bob):  
-I mean, the reason I asked that is is because one eighty six is like one eighty six thousand miles per second, like the speed of light, the speed of sound, and it's like pi. But there
+I mean, the reason I asked that is is because one eighty six is like 186,000 miles per second, like the speed of light, the speed of sound, and it's like pi. But there
 
 [01:46:52] Linda Moulton Howe:  
 There is no number in my report that is 1.86.
@@ -1265,7 +1265,7 @@ Right, right. We talked about the Ubatuba, Brazil-
 Exactly.
 
 [01:50:00] Linda Moulton Howe:  
-That they found that there was a discrepancy in the density of that mag- that was magnesium. And if their calculations were correct, or at least Paul Hill's analysis, that they were dealing with, believe it was magnesium twenty-six
+That they found that there was a discrepancy in the density of that mag- that was magnesium. And if their calculations were correct, or at least Paul Hill's analysis, that they were dealing with, believe it was magnesium-26
 
 [01:50:17] Art Bell:  
 Mm-hmm.
