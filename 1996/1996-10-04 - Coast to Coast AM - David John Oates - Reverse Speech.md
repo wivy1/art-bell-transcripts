@@ -2061,13 +2061,13 @@ And That'll Break somebody down.
 Yes, it will. I see it in my office every single day. That's one of the reasons I have such great success with therapy. It's it's
 
 [01:42:06] Art Bell:  
-It's very sobering, is what it is. David, hold on. And when we come back, I want to let the audience ask you a few questions. I think
+It's very sobering, is what it is. David, hold on. And when we come back, I want to let the audience ask you a few questions.
 
 [01:42:16] David John Oates:  
-That's probably very appropriate at this
+I think that's probably very appropriate at this time.
 
 [01:42:17] Art Bell:  
-Time. I think it is too. Stay right there. David John Oates is my guest. Special kind of presence to them.
+I think it is too. Stay right there. David John Oates is my guest. Special kind of presence to them.
 
 [01:42:28] David John Oates:  
 Yes, they do.
