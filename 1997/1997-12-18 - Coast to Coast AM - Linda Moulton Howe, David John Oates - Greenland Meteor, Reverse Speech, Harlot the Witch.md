@@ -842,25 +842,82 @@ Yeah, this next one is interesting. Talk about the quickening, and this will qui
 Appreciate you, sir. And when I first tuned into your show, and I remember well when you began talking, and you begin talking about things that you call the quickening. Oh, how right you are!
 
 [01:03:50] David John Oates:  
-Okay, I'm going to play. There's two reversals here. I'm going to play them first, and then I'll. I want to talk briefly about what I think they mean. All right. A little bit unusual. The first one says the mirror sweet. Mirror sweet. Mirror sweet. Mirror sweet. Do you hear that one? Okay.
+Okay, I'm going to play. There's two reversals here. I'm going to play them first, and then I'll. I want to talk briefly about what I think they mean.
+
+[01:03:56] Art Bell:  
+All right.
+
+[01:03:56] David John Oates:  
+A little bit unusual. The first one says the mirror sweet.
+
+[01:04:00] Harlot (reversed recording):  
+Mirror sweet. Mirror sweet. Mirror sweet.
+
+[01:04:04] David John Oates:  
+Do you hear that one okay?
 
 [01:04:05] Art Bell:  
 Yes, but I don't know what it means.
 
 [01:04:06] David John Oates:  
-No, we'll play the next one, then I'll discuss it. The next one says, "Bring the world a mirror. Bring the world a mirror.
+No, we'll play the next one, then I'll discuss it. The next one says, "Bring the world a mirror."
+
+[01:04:14] Harlot (reversed recording):  
+Bring the world a mirror. Bring the world a mirror. Bring the world a mirror.
 
 [01:04:19] Art Bell:  
-Bring the world a mirror. Bring the world a mirror. That one I heard.
+Bring the world a mirror. That one I heard.
 
 [01:04:21] David John Oates:  
-Yeah. Now reverse speech talks a lot about mirrors and reflections, and literally one of the deeper themes of reverse speech is that the world in which we live is really a reflection of who we are. Yes. And I've read your book, The Quickening, and you talk about the acceleration of the events and where society is heading. Of course. Of course. And literally, that is a mirror for who we are, as we are quickening and increasing.
+Yeah. Now reverse speech talks a lot about mirrors and reflections, and literally one of the deeper themes of reverse speech is that the world in which we live is really a reflection of who we are.
+
+[01:04:41] Art Bell:  
+Yes.
+
+[01:04:41] David John Oates:  
+And I've read your book, The Quickening, and you talk about the acceleration of the events and where society is
+
+[01:04:50] Art Bell:  
+Of course.
+
+[01:04:50] David John Oates:  
+Heading.
+
+[01:04:50] Art Bell:  
+Of course.
+
+[01:04:51] David John Oates:  
+And literally, that is a mirror for who we are, as we are quickening and increasing.
 
 [01:04:59] Art Bell:  
 Yes.
 
 [01:04:59] David John Oates:  
-She says the mirror sweet. She likes this. She likes this quickening that that is occurring, and it's a glorification of it. Let me run it again. Mirror sweet, mirror sweet, and she wants it to continue, bring the world a mirror. Bring the world a mirror. Bring the world a mirror. Okay. Yep. Okay. Does that make sense now with that explanation? I sadly so. Yes. Yeah, and it's really a glorification of all of that. And this next reversal, I can only describe it as blasphemy in the ultimate sense. And I ran this one by you off the air this afternoon, if you remember. I rang you.
+She says the mirror sweet. She likes this. She likes this quickening that that is occurring, and it's a glorification of it. Let me run it again.
+
+[01:05:12] Harlot (reversed recording):  
+Mirror sweet, mirror sweet.
+
+[01:05:14] David John Oates:  
+And she wants it to continue, bring the world a mirror.
+
+[01:05:17] Harlot (reversed recording):  
+Bring the world a mirror. Bring the world a mirror.
+
+[01:05:20] David John Oates:  
+Okay?
+
+[01:05:20] Art Bell:  
+Yep. Yep. Okay.
+
+[01:05:21] David John Oates:  
+Does that make sense now with that explanation? I, um...
+
+[01:05:24] Art Bell:  
+Sadly so, yes.
+
+[01:05:25] David John Oates:  
+Yeah, and it's really a glorification of all of that. And this next reversal, I can only describe it as blasphemy in the ultimate sense. And I ran this one by you off the air this afternoon, if you remember. I rang you.
 
 [01:05:39] Art Bell:  
 I did, and it's okay.

@@ -656,10 +656,22 @@ Well, those of you who've read my brother's book, True Hallucinations, will be f
 Horrible actually.
 
 [00:53:10] Dennis McKenna:  
-And I very much appreciate the support that came from many of your listeners. Really, there's really no way to thank so many people. But while we were struggling with Terence's illness and his family, you know, we always knew that we weren't alone. That many people love Terence so much, and we could feel that support.
+And I very much appreciate the support that came from many of your listeners. Really, there's really no way to thank so many people. But while we were struggling with Terence's illness and his family, you know, we always knew that we weren't alone. That many people
+
+[00:53:31] Art Bell:  
+Never.
+
+[00:53:31] Dennis McKenna:  
+Love Terence so much, and we could feel that support.
 
 [00:53:35] Art Bell:  
-Terence had a brain tumor. For those who don't know, and you know, Dennis, I interviewed Terence very much toward the end. Right. And his philosophic, he was so good with it. His philosophical approach to the possibility that he might die was incredible. I had him on the air, and he talked about it. He talked about it, and boy, did he have it together?
+Terence had a brain tumor. For those who don't know, and you know, Dennis, I interviewed Terence very much toward the end.
+
+[00:53:43] Dennis McKenna:  
+Right.
+
+[00:53:43] Art Bell:  
+And his philosophic, he was so good with it. His philosophical approach to the possibility that he might die was incredible. I had him on the air, and he talked about it. He talked about it, and boy, did he have it together?
 
 [00:54:00] Dennis McKenna:  
 Yes, he had it together. He had it together, and as he said in a couple of interviews, you know, if the use of these plants and working with these shamanic states doesn't prepare you for what lies beyond, I don't know what does, and I think that's true. I think that you know a lot of his experiences in life, you know, led up to that, so there were no real surprises, and you know, in the latter stages, he was. I think he was very much ready to take control of the starship and let it take him where it would. And but I did want to you know express my gratitude to so many of your listeners that were, you know, part of that struggle.
@@ -929,7 +941,13 @@ My guest is Dr. Dennis McKenna, and we are talking about drugs. We're talking ab
 Thank you.
 
 [01:26:54] Art Bell:  
-I have a question for you that you cannot, you certainly don't have to answer. You can consider it, not answer it. I spoke with Dr. Timothy Leary before he passed away, briefly, and had set up an interview. And of course, there wasn't enough life left, and we never made it. Although he was very comfortable to the very end, he had a big cylinder next to him. Is a long story. Anyway, when I interviewed Terence, I asked Terence something that I had heard about Dr. Leary, and that was that out there somewhere, buried or secreted away, in a place that might still be found, it is said, and has been said for years, there are 20,000 hits of blue Sandoz LSD. And Terence chuckled a little and didn't exactly say he knew where they were, but he didn't say he didn't know where they were. He didn't know where they were. You don't think he knew?
+I have a question for you that you cannot, you certainly don't have to answer. You can consider it, not answer it. I spoke with Dr. Timothy Leary before he passed away, briefly, and had set up an interview. And of course, there wasn't enough life left, and we never made it. Although he was very comfortable to the very end, he had a big cylinder next to him. Is a long story. Anyway, when I interviewed Terence, I asked Terence something that I had heard about Dr. Leary, and that was that out there somewhere, buried or secreted away, in a place that might still be found, it is said, and has been said for years, there are 20,000 hits of blue Sandoz LSD. And Terence chuckled a little and didn't exactly say he knew where they were, but he didn't say he didn't know where they were.
+
+[01:27:59] Dennis McKenna:  
+He didn't know where they were.
+
+[01:28:01] Art Bell:  
+You don't think he knew?
 
 [01:28:02] Dennis McKenna:  
 Of course not.
@@ -947,13 +965,13 @@ An urban legend. You really think so?
 I do.
 
 [01:28:09] Art Bell:  
-You don't think Timothy socked him away somewhere, huh?
+You don't think Timothy socked 'em away somewhere, huh?
 
 [01:28:12] Dennis McKenna:  
 Well, I don't know. Maybe he did.
 
 [01:28:14] Art Bell:  
-Maybe he did. Right.
+Maybe he did. Right. Okay.
 
 [01:28:15] Dennis McKenna:  
 I hope they're cold anyway, or they won't be much good.

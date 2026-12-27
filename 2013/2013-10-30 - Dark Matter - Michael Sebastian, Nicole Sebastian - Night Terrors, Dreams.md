@@ -154,10 +154,34 @@ Correct.
 And yet, I know that as we continue the interview, you're going to be talking about intrusions by others into dreams. We're going to even be talking about the possibility of death during a dream. We're going to be talking about entities. So, if we're going to be talking about those things, how can you be sure that night terrors always come from within?
 
 [00:25:15] Nicole Sebastian:  
-Well, because even if something, let's say there's an intrusion, you know, a psychic intrusion, dream intrusion type thing, we're still fully responsible because we allowed it to occur by remaining open and allowing something to enter our state of consciousness, so it goes back to we are fully responsible once again. But there's techniques that can prevent this, that can protect us, and so we don't have to experience such negativity. And we'll get into all.
+Well, Art, because even if something, let's say there's an intrusion, you know, a psychic intrusion, dream intrusion-
 
-[00:25:51] Art Bell:  
-Yes, okay. Let's talk a little about children under five. My daughter is now six, and she's had some pretty bad dreams, but not what I would describe as night terrors. Is it particularly common for children under five to have these?
+[00:25:21] Art Bell:  
+Yes.
+
+[00:25:22] Nicole Sebastian:  
+Type thing.
+
+[00:25:23] Art Bell:  
+Yes.
+
+[00:25:24] Nicole Sebastian:  
+We're still fully responsible because we allowed it to occur by remaining open and allowing something to enter our state of consciousness.
+
+[00:25:35] Art Bell:  
+Wow.
+
+[00:25:35] Nicole Sebastian:  
+So it goes back to we are fully responsible once again.
+
+[00:25:40] Art Bell:  
+That's-
+
+[00:25:40] Nicole Sebastian:  
+But there's techniques. There's techniques that can prevent this, that can protect us, and so we don't have to experience such negativity. And we'll get into all-
+
+[00:25:48] Art Bell:  
+HU. Yes, okay. Let's talk a little about children under five. My daughter is now six, and she's had some pretty bad dreams, but not what I would describe as night terrors. Is it particularly common for children under five to have these?
 
 [00:26:08] Nicole Sebastian:  
 Absolutely, and there's a valid reason why. And you know, children under the age of five remember and recall their past lives, and often when a child under the age of five is having a nightmare or night terror, the child is recalling an actual past life experience.
@@ -349,10 +373,16 @@ Boy! This HU really covers a lot of territory.
 I promise, Art. One magic word for real. Yeah, it does the trick.
 
 [00:47:59] Michael Sebastian:  
-As a vibration, our auric field is an electromagnetic field, as you know, and we get unfortunately we get a weakened auric field, or we get holes punched in our auric field, having to do with the influences of our daily life. What would punch a hole in an auric field? Being too close to EMFs, electromagnetic fields, sitting at a computer 8 hours a day, you can bet, you can bet, you have a weakened auric field. Sitting
+As a vibration, our auric field is an electromagnetic field, as you know, and we get unfortunately we get a weakened auric field, or we get holes punched in our auric field, having to do with the influences of our daily life. What would punch a hole in an auric field? Being too close to EMFs, electromagnetic fields, sitting at a computer 8 hours a day, you can bet, you can bet, you have a weakened auric field. Sitting in front of-
 
 [00:48:30] Art Bell:  
-In front of my, if that's true, then my auric field looks like a screen door. I mean, I'm a ham radio operator. I run high power equipment. I'm in. I've got right now. I've got three computers in front of me, two computers in front, one to the side. I've got a little radio. I talk to my friends on right there. In other words, I've got electromagnetic fields galore.
+Well, then my- if that's true, then my auric field looks like a screen door. I mean, I'm a ham radio operator. I run high power equipment. I'm in. I've got-
+
+[00:48:39] Michael Sebastian:  
+Oh my God.
+
+[00:48:39] Art Bell:  
+Right now I've got three computers in front of me, two computers in front, one to the side. I've got a little radio. I talk to my friends on right there. In other words, I've got electromagnetic fields galore.
 
 [00:48:52] Michael Sebastian:  
 See that's a sign or a synchronicity right there. We're talking to you right now, so you can plug the holes in that auric field of yours with the HU technique.

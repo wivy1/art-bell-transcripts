@@ -281,16 +281,28 @@ When you look to motive, now, so you've got reason to be suspicious with regard 
 Right. And
 
 [00:34:45] Art Bell:  
-And we've the evidence was destroyed as you pointed out. And then we've got fragments in the brain as well. Now, if this is not enough to get a body exhumed and open, reopen an investigation or get a special prosecutor going, then it's a different country than I thought it was even today. As
+And we've the evidence was destroyed as you pointed out. And then we've got fragments in the brain as well. Now, if this is not enough to get a body exhumed and open, reopen an investigation or get a special prosecutor going, then it's a different country than I thought it was even today.
 
 [00:35:05] Christopher Ruddy:  
-Strong as I believe my evidence in the Vince Foster case is, this is even stronger because I have the photos and X rays that show. Yes, sir. For example, Colonel Gormley, who did the examination and says it wasn't a bullet hole, he says that the bullet didn't go through the skull. Well, I have the X-ray that shows it did go through. He didn't know, I guess, that that that was available. I have the photo, which you have now.
+As strong as I believe my evidence in the Vince Foster case is, this is even stronger because I have the photos and X rays that show.
+
+[00:35:13] Art Bell:  
+Yes. Yes, sir.
+
+[00:35:14] Christopher Ruddy:  
+For example, Colonel Gormley, who did the examination and says it wasn't a bullet hole, he says that the bullet didn't go through the skull. Well, I have the X-ray that shows it did go through. He didn't know, I guess, that that that was available. I have the photo, which you have now.
 
 [00:35:30] Art Bell:  
-You're treading on very dangerous ground. The best, the best, yeah.
+You're treading on very dangerous ground. The best-
+
+[00:35:33] Christopher Ruddy:  
+Well, thanks for remind-
+
+[00:35:34] Art Bell:  
+The best, yeah.
 
 [00:35:34] Christopher Ruddy:  
-For reminding me of
+Thanks for reminding me of that.
 
 [00:35:35] Art Bell:  
 The best way to do this, of course, is to do what you're doing and be as public as you can.
@@ -332,7 +344,13 @@ The one portable ground beacon that the airport had was missing, was stolen just
 What a terrible coincidence!
 
 [00:38:03] Christopher Ruddy:  
-So, I mean, there's more than enough to raise all sorts of questions. That I think people say, "Oh, well, it's conspiracy mongering." Are you implying that the president killed Bill Clinton? I'm implying nothing. I'm saying, Ground Zero. You have a body of a cabinet official with an apparent gunshot wound. That's what they described it as. Yep. They should have done an autopsy and they didn't.
+So, I mean, there's more than enough to raise all sorts of questions. That I think people say, "Oh, well, it's conspiracy mongering." Are you implying that the president killed Bill Clinton? I'm implying nothing. I'm saying, Ground Zero. You have a body of a cabinet official with an apparent gunshot wound. That's what they described it as.
+
+[00:38:23] Art Bell:  
+Yep.
+
+[00:38:23] Christopher Ruddy:  
+They should have done an autopsy and they didn't.
 
 [00:38:29] Art Bell:  
 That's just beyond my ability to comprehend that they would not do an autopsy. Anything suspicious, particularly in a very high-level case like this, would automatically trigger an autopsy. But it didn't.
@@ -485,7 +503,7 @@ Technical snag. Technical snag. All right, hold that thought, and we'll be right
 To Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell,
 
 [01:04:13] Art Bell:  
-And Richard C. Hoagland presently is my guest. There's going to be much more to come tonight, and a lot to unfold. So turn the radio up, get comfortable, get ready, because we're going to fill your head with a lot. Hey, anybody out there have their own star? I do. I've got my own star, my private star: Oprah Winfrey, Tom Cruise, Nicole Kidman, Brooke Shields, Alec Baldwin, Madonna, even Madonna's new baby, Gregory Hines, Princess Diana. Well, you can get your own star, a real star, one of the ones you see at night when you have clear skies. If you've got them, for a mere $45, you can have a star named after anybody you want. You call the International Star Registry now. Please write this number down. I'm answering so much email about this. It's 1-800-282-3333, 1-800-282-3333. Will send a beautiful, full-color parchment certificate of record, sky chart, and a fascinating booklet on astronomy to you. And I'm telling you, the full parchment certificate is astoundingly. I put it on my camera one night here. It's a it's gigantic. Now, so you might know, the new star name is entered in the registry's book and recorded with the U.S. Copyright Office. For more information, call take this number down, folks. 1-800-282-3333. You can actually give a star for Christmas, and I'm still curious and I'm going to call them maybe tomorrow and find out what happens if your star should happen to go supernova. Do you get your money back if you want it, or do you simply become very famous because your star is then exploded, causing great publicity? I don't know. We'll find out. If you everywhere. By the way, to update you, Miami police now say that the unidentified woman's body did not fall from a plane. A woman initially believed to have fallen to her death from an airplane or something actually tumbled from an apartment balcony, but investigators are not sure if it was an accident, murder, still unidentified woman in black was found Tuesday by residents of an apartment building near Miami's Biscayne Bay after they heard a loud bang. Police initially said the nature of her injuries, which were awful, and the fact they could not find anyone in the apartment building who knew her, led them to believe she might have fallen from an aircraft. So that investigation is ongoing, and we will keep you updated. Once again, Richard C. Hoagland from the mountains of New Mexico near Albuquerque, where I bet there might even be snow on the ground by now.
+And Richard C. Hoagland presently is my guest. There's going to be much more to come tonight, and a lot to unfold. So turn the radio up, get comfortable, get ready, because we're going to fill your head with a lot. Hey, anybody out there have their own star? I do. I've got my own star, my private star: Oprah Winfrey, Tom Cruise, Nicole Kidman, Brooke Shields, Alec Baldwin, Madonna, even Madonna's new baby, Gregory Hines, Princess Diana. Well, you can get your own star, a real star, one of the ones you see at night when you have clear skies. If you've got them, for a mere $45, you can have a star named after anybody you want. You call the International Star Registry now. Please write this number down. I'm answering so much email about this. It's 1-800-282-3333, 1-800-282-3333. Will send a beautiful, full-color parchment certificate of record, sky chart, and a fascinating booklet on astronomy to you. And I'm telling you, the full parchment certificate is astoundingly. I put it on my camera one night here. It's a it's gigantic. Now, so you might know, the new star name is entered in the registry's book and recorded with the U.S. Copyright Office. For more information, call take this number down, folks. 1-800-282-3333. You can actually give a star for Christmas, and I'm still curious and I'm going to call them maybe tomorrow and find out what happens if your star should happen to go supernova. Do you get your money back if you want it, or do you simply become very famous because your star is then exploded, causing great publicity? I don't know. We'll find out. If you everywhere. By the way, to update you, Miami police now say that the unidentified woman's body did not fall from a plane. A woman initially believed to have fallen to her death from an airplane or something actually tumbled from an apartment balcony, but investigators are not sure if it was an accident, murder, or suicide. The body of the still unidentified woman in black was found Tuesday by residents of an apartment building near Miami's Biscayne Bay after they heard a loud bang. Police initially said the nature of her injuries, which were awful, and the fact they could not find anyone in the apartment building who knew her, led them to believe she might have fallen from an aircraft. So that investigation is ongoing, and we will keep you updated. Once again, Richard C. Hoagland from the mountains of New Mexico near Albuquerque, where I bet there might even be snow on the ground by now.
 
 [01:07:22] Richard C. Hoagland:  
 Every time you have rain, we have snow.
@@ -868,7 +886,19 @@ Well, this is the next point that's come out of this that needs to be disseminat
 Stephen, Stephen, may I interrupt? Absolutely. You said things can go from classified to destroyed. Yeah. To destroyed. Yeah. Now, I could understand that unclassified documents on a regular basis would be reviewed, and there would be some destruction of records that are no longer relevant in any way to anything. But classified documents, you would think, because they were classified, there would be a particularly stringent procedure regarding their dissemination or destruction.
 
 [01:59:49] Stephen Bassett:  
-Well, Art, guess what? In my earlier appearances, now we discussed at length the issue of the massive secrecy classification government that's built up during this Cold War period of we generate billions of documents. We archive 2%, and I mean, we actually 2% actually is considered significant. And then that's having disposed, be disposed of, and because we have we are classification, security, secret happy, we classify so much stuff that it's even conceivable that we could actually run through some elaborate process of classification to declassification to public availability. Hell, we can't even get the Nixon tapes. What has been 20 years? Sure, those things will be coming out to our grandchildren,
+Well, Art, guess what? In my earlier appearances, now we discussed at length the issue of the massive secrecy classification government that's built up during this Cold War period of 50 years.
+
+[01:59:59] Art Bell:  
+Mm-hmm.
+
+[02:00:00] Stephen Bassett:  
+We generate billions of documents. We archive 2%, and I mean, we actually 2% actually is considered significant. And then that's having disposed, be disposed of, and because we have we are classification, security, secret happy, we classify so much stuff that it's even conceivable that we could actually run through some elaborate process of classification to declassification to public availability. Hell, we can't even get the Nixon tapes. What has it been, 20 years?
+
+[02:00:30] Art Bell:  
+Sure.
+
+[02:00:31] Stephen Bassett:  
+Those things will be coming out to our grandchildren,
 
 [02:00:33] Richard C. Hoagland:  
 Or the autopsy of John Kennedy,
@@ -1108,7 +1138,19 @@ That's correct. In the very beginning, a great deal of skepticism about this. I 
 Sure, sure.
 
 [02:31:20] Ron Nicks:  
-And even in trying to do that, I began to find questions, especially if you tend step back and take a look at some of these things in a more abstract way. And what do I mean by that? You mentioned earlier something about a New York Times article talking about, you know, now softening us up. There may have been life there, or it may have been an atmosphere, or maybe more lush at some time in the past on Mars. Correct. Well, you know, if you kind of look at it, what I mean by looking at it abstract, if you kind of look at that as a geologist, you could say, well, that's not news. That sort of thing you could have come up with decades ago. The planet's red. What causes that? Well, on Earth, what typically causes that is oxidation of iron. Well, keywords oxidation. Oxygen is a pretty corrosive agent. Where's the oxygen? There any up there now to speak of. It certainly wouldn't support us. So, golly, sometime in the past there might have been. There might have been some oxygen up there, maybe a lot of it. Indeed. Okay. So the question is, well, where do we have red stuff here, and what is it? Well, our Triassic or Mesozoic red beds, at times when this land was much more lush and wet than it is now, at least in the desert Southwest. Golly, there they are. Like I said, that's the abstracting, as opposed to getting down to the nitty gritty and discussing some particular detail of the chemistry of a particular rock. I approach it from a little different angle, and in general, that's an example of the way I look at these things. In my looking, I have come a path of more and more and more being convinced that I'm looking at something for which I have no natural analog,
+And even in trying to do that, I began to find questions, especially if you tend step back and take a look at some of these things in a more abstract way. And what do I mean by that? You mentioned earlier something about a New York Times article talking about, you know, now softening us up. There may have been life there, or it may have been an atmosphere, or maybe more lush at some time in the past on Mars.
+
+[02:31:49] Art Bell:  
+Correct.
+
+[02:31:50] Ron Nicks:  
+Well, you know, if you kind of look at it, what I mean by looking at it abstract, if you kind of look at that as a geologist, you could say, well, that's not news. That sort of thing you could have come up with decades ago. The planet's red. What causes that? Well, on Earth, what typically causes that is oxidation of iron. Well, keywords oxidation. Oxygen is a pretty corrosive agent. Where's the oxygen? There isn't any up there now to speak of. It certainly wouldn't support us. So, golly, sometime in the past there might have been. There might have been some oxygen up there, maybe a lot of it.
+
+[02:32:24] Art Bell:  
+Indeed.
+
+[02:32:25] Ron Nicks:  
+Okay. So the question is, well, where do we have red stuff here, and what is it? Well, our Triassic or Mesozoic red beds, at times when this land was much more lush and wet than it is now, at least in the desert Southwest. Golly, there they are. Like I said, that's the abstracting, as opposed to getting down to the nitty gritty and discussing some particular detail of the chemistry of a particular rock. I approach it from a little different angle, and in general, that's an example of the way I look at these things. In my looking, I have come a path of more and more and more being convinced that I'm looking at something for which I have no natural analog,
 
 [02:33:12] Art Bell:  
 Your honor.
@@ -1249,7 +1291,7 @@ All right, which is available through my site.
 Right, absolutely.
 
 [02:46:39] Art Bell:  
-All right, gentlemen, hold on. We will do in some markets a final hour. My guests are Richard C. Hoagland and geologist Ron Nicks. If you have interest in following up on what you've just heard, go to my website and find Ron Nicks' name or Richard C. Hoagland's name. Particularly if you're a geologist, somebody willing to assist in a fascinating project, and contact them by all means. That is at somebody's findings, not necessarily endeavoring to simply tear it apart, but a critical look. So we invite you to do that. My website is `www.artbell.com`. Be patient, it's kind of loaded this morning. This is Coast to Coast AM.
+All right, gentlemen, hold on. We will do in some markets a final hour. My guests are Richard C. Hoagland and geologist Ron Nicks. If you have interest in following up on what you've just heard, go to my website and find Ron Nicks' name or Richard C. Hoagland's name. Particularly if you're a geologist, somebody willing to assist in a fascinating project, and contact them by all means. That is science. Science is a critical look at somebody's findings, not necessarily endeavoring to simply tear it apart, but a critical look. So we invite you to do that. My website is `www.artbell.com`. Be patient, it's kind of loaded this morning. This is Coast to Coast AM.
 
 [02:47:50] Art Bell (recording):  
 For the Twin Cities and beyond, I'm Art Bell, live on AM 1500 KSTP.
@@ -1351,9 +1393,9 @@ The FAA sent out those directives.
 I sure did.
 
 [03:01:21] Richard C. Hoagland:  
-You are being listened to and watched very carefully, which is why it's important that we continue to expand the knowledge pool
+You are being listened to and watched very carefully, which is why it's important that we continue to expand the knowledge pool on this show.
 
-[03:01:29] Art Bell:  
+[03:01:32] Art Bell:  
 Well, I do agree, Richard. I'm just surprised that finally, and for a change, maybe we've become large enough that they are listening. It's good news, and it's good news really for you and people like Ron Nicks as well.
 
 [03:01:46] Richard C. Hoagland:  

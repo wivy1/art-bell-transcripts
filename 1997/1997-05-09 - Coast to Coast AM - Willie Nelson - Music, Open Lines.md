@@ -709,10 +709,10 @@ Hello.
 Hello. Roseburg, Oregon.
 
 [00:49:41] Art Bell:  
-Oregon. All right. Go ahead,
+Oregon. All right. Go ahead.
 
 [00:49:43] Caller 1:  
-Willie.
+Hey, Willie.
 
 [00:49:43] Willie Nelson:  
 Hey.
@@ -724,10 +724,22 @@ Hey. My wife and I saw you in Eugene back in 1986.
 Oh yeah.
 
 [00:49:49] Caller 1:  
-You played at McArthur Court. Yeah. You haven't been back since.
+You played at McArthur Court.
+
+[00:49:49] Willie Nelson:  
+Yeah.
+
+[00:49:49] Caller 1:  
+You haven't been back since.
 
 [00:49:52] Willie Nelson:  
-No. I used to. I used to live in Eugene. My mother lived there, and I went to visit her there.
+No. I used to.
+
+[00:49:52] Caller 1:  
+Miss you.
+
+[00:49:53] Willie Nelson:  
+I used to live in Eugene. My mother lived there, and I went to visit her there.
 
 [00:49:59] Caller 1:  
 Right. I think she. I think your mother died about a year later, up in Olympia, Washington, or something.
@@ -742,7 +754,13 @@ Pardon.
 And Glead, right across, right across Portland, up there.
 
 [00:50:13] Caller 1:  
-Yeah. Somewhere up up north there, yeah. But you haven't been back since, and we really miss you.
+Yeah. Somewhere up up north there.
+
+[00:50:15] Willie Nelson:  
+Yeah.
+
+[00:50:15] Caller 1:  
+But you haven't been back since, and we really miss you.
 
 [00:50:18] Willie Nelson:  
 Up close to Yakima.
@@ -754,31 +772,40 @@ Yeah.
 Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle.
 
 [00:50:31] Caller 1:  
-Yeah, I think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
+Yeah, I think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not too adapt to really getting into big time operator operating music, you know.
 
-[00:50:48] Caller 1:  
+[00:50:41] Willie Nelson:  
+Yeah.
+
+[00:50:41] Caller 1:  
+But anyway, we had really enjoyed the concert, and Joni, say hi to Willie.
+
+[00:50:48] Caller 2 (Joni):  
 Hi, Willie.
 
 [00:50:49] Willie Nelson:  
-Hi, Johnny. How are you doing?
+Hi, Joni. How are you doing?
+
+[00:50:50] Caller 2 (Joni):  
+Pretty good. How are you?
 
 [00:50:50] Caller 1:  
-Hi. How are you?
-
-[00:50:52] Caller 1:  
-We talked to you, Willie, at the behind the concert.
+In fact, we talked to you, Willie, at the behind the concert.
 
 [00:50:55] Willie Nelson:  
 Yeah.
 
 [00:50:56] Caller 1:  
-We we we were so shook up. You know, all we could say is we love you, Willie. And I took your photograph. But I wanted to say something.
+We we we were so shook up. You know, all we could say is we love you, Willie. And I took your photograph. But anyway...
+
+[00:51:02] Caller 2 (Joni):  
+Yeah, I wanted to say something.
 
 [00:51:04] Art Bell:  
 All right, go ahead.
 
-[00:51:05] Caller 1:  
-I wanted to know when you have your next farm aid.
+[00:51:05] Caller 2 (Joni):  
+I wanted to know when you have your next Farm Aid.
 
 [00:51:09] Willie Nelson:  
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
@@ -798,25 +825,25 @@ Well, I got a few days off, and I'm planning on, you know, heading to my hideout
 [00:51:53] Art Bell:  
 Yeah, that's good. Everybody's got to have a hideout. East of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[00:51:59] Caller 2 (Gary Unger):  
+[00:51:59] Caller 3 (Gary Unger):  
 Hello. Hello. Yeah, Willie.
 
 [00:52:02] Willie Nelson:  
 Yes, sir.
 
-[00:52:03] Caller 2 (Gary Unger):  
+[00:52:03] Caller 3 (Gary Unger):  
 Willie, this is Gary Unger, the real writer of "Born in USA," almost titled "God Bless USA." A very important question for you, and we love you here in Clinton, Iowa.
 
 [00:52:10] Willie Nelson:  
 Yes, sir.
 
-[00:52:12] Caller 2 (Gary Unger):  
+[00:52:12] Caller 3 (Gary Unger):  
 Okay, how do you audition for Farm Aid? If you've been singing like 25 years.
 
 [00:52:18] Willie Nelson:  
 Well, if you want to send a tape of what you do to Farm Aid, Cambridge, Massachusetts, in care of Carolyn Mugar.
 
-[00:52:28] Caller 2 (Gary Unger):  
+[00:52:28] Caller 3 (Gary Unger):  
 Okay, Cambridge, Massachusetts. Okay. Do you have a zip code?
 
 [00:52:33] Willie Nelson:  
@@ -825,13 +852,13 @@ Probably. I don't know what it is.
 [00:52:35] Art Bell:  
 It'll get. It'll get there. Or what you do is go to the post office, and they got a book. You look up a town, they'll give you the zip code.
 
-[00:52:41] Caller 2 (Gary Unger):  
+[00:52:41] Caller 3 (Gary Unger):  
 Okay, Cambridge, Massachusetts. Farm aid, right?
 
 [00:52:44] Art Bell:  
 Yep.
 
-[00:52:44] Caller 2 (Gary Unger):  
+[00:52:44] Caller 3 (Gary Unger):  
 Okay. Thank you very much, Willie. It's really nice talking to you.
 
 [00:52:47] Willie Nelson:  
@@ -840,19 +867,19 @@ Thank you. Good luck.
 [00:52:50] Art Bell:  
 Wildcard line, you're on the air with Willie Nelson, who's in New Jersey. Hello.
 
-[00:52:53] Caller 3 (Robert):  
+[00:52:53] Caller 4 (Robert):  
 Hello, Mr. Bell. This is Robert.
 
 [00:52:55] Art Bell:  
 Where are you, Robert?
 
-[00:52:56] Caller 3 (Robert):  
+[00:52:56] Caller 4 (Robert):  
 I'm in the San Joaquin Valley, listening on KFRE, sir.
 
 [00:52:59] Art Bell:  
 All right.
 
-[00:53:01] Caller 3 (Robert):  
+[00:53:01] Caller 4 (Robert):  
 Willie. Hey. Hey. How you doing?
 
 What a thrill!
@@ -860,25 +887,25 @@ What a thrill!
 [00:53:05] Willie Nelson:  
 Thank you.
 
-[00:53:05] Caller 3 (Robert):  
+[00:53:05] Caller 4 (Robert):  
 I got two important questions to ask you for me.
 
 [00:53:08] Willie Nelson:  
 Yes, sir.
 
-[00:53:09] Caller 3 (Robert):  
+[00:53:09] Caller 4 (Robert):  
 But first of all, let me just say this to you: If we lived back in the days of horses, I would have been proud to ride with you.
 
 [00:53:15] Willie Nelson:  
 Yes, sir. I hear you. Same to you.
 
-[00:53:18] Caller 3 (Robert):  
+[00:53:18] Caller 4 (Robert):  
 My first question, out here in California, Fresno, you know, we had Garth Brooks here. We would sure love to see you here again.
 
 [00:53:26] Willie Nelson:  
 Well, I'd like to come through there.
 
-[00:53:27] Caller 3 (Robert):  
+[00:53:27] Caller 4 (Robert):  
 Oh, I hope you do, sir. My second question for your millions of fans: please consider being up on the big screen again. We'd love to see you on the screen.
 
 [00:53:38] Art Bell:  
@@ -887,7 +914,7 @@ Oh yeah.
 [00:53:39] Willie Nelson:  
 Well, there's a movie now that since you brought it up, there's a movie coming out at the end of this month called "Gone Fishin'" with me and Joe Pesci and Danny Glover.
 
-[00:53:48] Caller 3 (Robert):  
+[00:53:48] Caller 4 (Robert):  
 Oh, that's great, Willie.
 
 [00:53:49] Art Bell:  
@@ -917,65 +944,62 @@ Well, it happens both ways, you know. And some, if I get a chance to really work
 [00:55:52] Art Bell:  
 Yeah, and it's a surprise. Yeah. First-time caller line, you're on the air with Willie Nelson. Where are you, please?
 
-[00:55:58] Caller 4 (Dave):  
+[00:55:58] Caller 5 (Dave):  
 Yeah, I'm Dave, and I'm in Long Beach, California.
 
 [00:56:00] Art Bell:  
 Hi, Dave.
 
-[00:56:01] Caller 4 (Dave):  
+[00:56:01] Caller 5 (Dave):  
 And I got a little story to relate to Willie, plus a question I'd like to ask him when I'm done.
 
 [00:56:07] Art Bell:  
 All right.
 
-[00:56:08] Caller 4 (Dave):  
+[00:56:08] Caller 5 (Dave):  
 I went to see you one time when you played in Laughlin, Nevada.
 
 [00:56:13] Willie Nelson:  
 Yeah.
 
-[00:56:13] Caller 4 (Dave):  
+[00:56:13] Caller 5 (Dave):  
 And my mother and I went over to see you, and we really enjoyed the show.
 
 [00:56:18] Willie Nelson:  
 Thank you.
 
-[00:56:19] Caller 4 (Dave):  
+[00:56:19] Caller 5 (Dave):  
 But before we went in to see the show, you had like a life-size cutout poster of you standing in the lobby, and so I was taking a picture of my mother standing beside your poster. And some other lady came by and decided that I was you, and she wanted a picture of me with her. So my mother gladly took the camera and took a picture of me and her for her.
 
 [00:56:45] Art Bell:  
 Did you autograph it?
 
-[00:56:45] Caller 4 (Dave):  
-And yes, but I autographed it, David Mead. But I don't think she read it. She just closed the book and ran off with a happy smile on her face. And I guess she was happy when she got home and read the autograph. That's
+[00:56:45] Caller 5 (Dave):  
+And yes, but I autographed it, David Mead. But I don't think she read it. She just closed the book and ran off with a happy smile on her face. And I guess she was happy when she got home and read the autograph.
 
-[00:56:58] Willie Nelson:  
-Funny.
+[00:56:57] Willie Nelson:  
+That's funny.
 
-[00:56:58] Caller 4 (Dave):  
+[00:56:58] Caller 5 (Dave):  
 And my other question for you was, how do I get a job driving your tour bus?
 
 [00:57:04] Art Bell:  
 Now, there's a threatening little remark for a guy who listens to my program.
 
 [00:57:09] Willie Nelson:  
-Yeah, well, you know, the driver of this bus is a guy named Gator, and first of all, you'd have to you'd have to whip
+Yeah, well, you know, the driver of this bus is a guy named Gator, and first of all, you'd have to you'd have to whip him.
 
-[00:57:20] Caller 4 (Dave):  
-Him.
+[00:57:19] Caller 5 (Dave):  
+Yeah, I-
 
-[00:57:20] Willie Nelson:  
-His job.
+[00:57:19] Willie Nelson:  
+Get his job.
 
-[00:57:21] Caller 4 (Dave):  
-I'd have to wait till he wasn't hungry. Willie,
+[00:57:21] Caller 5 (Dave):  
+I'd have to wait till he wasn't hungry.
 
-[00:57:26] Willie Nelson:  
-The the
-
-[00:57:29] Art Bell:  
-Other people who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
+[00:57:26] Art Bell:  
+Willie, the the other people who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
 
 [00:57:42] Willie Nelson:  
 Oh yeah, yeah. It's a very gypsy you know, lifestyle, and you have to love that.
@@ -1061,25 +1085,25 @@ You like Amsterdam?
 [01:01:12] Art Bell:  
 Yes, beautiful, absolutely beautiful. West of the Rockies, you're on the air with Willie Nelson. How are you doing?
 
-[01:01:18] Caller 5 (Daryl):  
+[01:01:18] Caller 6 (Daryl):  
 Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. You've got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson?
 
 [01:01:54] Willie Nelson:  
 Yeah, I know Woody. He's a good friend.
 
-[01:01:55] Caller 5 (Daryl):  
+[01:01:55] Caller 6 (Daryl):  
 Oh man, he is such a great guy too. You know, Woody Harrelson, you, I put you guys right up there with Mark Twain, man. I am so proud of you, and I will. I mean, when I see an eagle, I'm thinking about Willie Nelson.
 
 [01:02:08] Willie Nelson:  
 All right.
 
-[01:02:09] Caller 5 (Daryl):  
+[01:02:09] Caller 6 (Daryl):  
 Now, oh man, we put on a little festival over here in Seattle. We gathers about 60,000 people a year. It's called the Seattle Hempfest,
 
 [01:02:18] Willie Nelson:  
 Right?
 
-[01:02:19] Caller 5 (Daryl):  
+[01:02:19] Caller 6 (Daryl):  
 And if you get a chance, I'd like you to take a look at those pictures on the internet. They're easy to find. Just type in Seattle Hempfest on any search engine. You'll find them. And we would really, really love to just have your support in spirit, or if you could send an email or a message to us around the Seattle Hempfest. We're going to have it in August. Oh man! I mean -
 
 [01:02:40] Art Bell:  
@@ -1088,7 +1112,7 @@ Be a lot of help.
 [01:02:41] Willie Nelson:  
 Well, I tell you for sure, you've got my best wishes with you all the way, and my spirit is there. You know, no matter whether I get a message to you on the email or not. I mean, you know how I feel about the issue, and I'm with you all the way.
 
-[01:02:56] Caller 5 (Daryl):  
+[01:02:56] Caller 6 (Daryl):  
 Thank you so much, and Art Bell, yes, sir. Please, please get him on again and again and again. All right. And more Hempsters, please, too. Woody Harrelson, all the rest.
 
 [01:03:05] Art Bell:  
@@ -1130,73 +1154,73 @@ Sure, I do. Well, you know, a lot of my friends and relatives are in there.
 [01:04:51] Art Bell:  
 Yeah. All right, first-time caller line. You're on the air with Willie Nelson. Hi.
 
-[01:04:56] Caller 6 (Brian):  
+[01:04:56] Caller 7 (Brian):  
 Hello.
 
 [01:04:57] Art Bell:  
 Hello.
 
-[01:04:57] Caller 6 (Brian):  
+[01:04:57] Caller 7 (Brian):  
 Hello.
 
 [01:04:58] Art Bell:  
 Yes, sir. Where are you?
 
-[01:04:59] Caller 6 (Brian):  
+[01:04:59] Caller 7 (Brian):  
 Nelson. It's a pleasure to talk to both of you guys.
 
 [01:05:01] Art Bell:  
 Yeah. Okay. Where are you, sir?
 
-[01:05:03] Caller 6 (Brian):  
+[01:05:03] Caller 7 (Brian):  
 I'm fantastic. I'm from St. Paul, Minnesota.
 
 [01:05:05] Art Bell:  
 All right.
 
-[01:05:06] Caller 6 (Brian):  
+[01:05:06] Caller 7 (Brian):  
 Art, I've got your book. I haven't had a chance to finish it yet, but it's fantastic.
 
 [01:05:12] Art Bell:  
 Thank you.
 
-[01:05:13] Caller 6 (Brian):  
+[01:05:13] Caller 7 (Brian):  
 Willie, we have a mutual friend.
 
 [01:05:16] Willie Nelson:  
 Yeah,
 
-[01:05:17] Caller 6 (Brian):  
+[01:05:17] Caller 7 (Brian):  
 I'm from St. Paul, Minnesota. I'll give you his initials, JP. Okay. You know who I'm talking about?
 
 [01:05:24] Willie Nelson:  
 I'm pretty sure I do.
 
-[01:05:25] Caller 6 (Brian):  
+[01:05:25] Caller 7 (Brian):  
 Your movie, Redheaded Stranger, when you shot the man off the back of the horse that the man stole-that's my friend.
 
 [01:05:34] Willie Nelson:  
 All right.
 
-[01:05:34] Caller 6 (Brian):  
+[01:05:34] Caller 7 (Brian):  
 You know what I'm talking about?
 
 [01:05:35] Willie Nelson:  
 Yes, sir.
 
-[01:05:36] Caller 6 (Brian):  
+[01:05:36] Caller 7 (Brian):  
 All right. Would you give him a message for me? Get a hold of Brian in St. Paul. It's been a long time.
 
 [01:05:43] Willie Nelson:  
 If I run across him,
 
-[01:05:44] Caller 6 (Brian):  
+[01:05:44] Caller 7 (Brian):  
 Okay. I first-I first was introduced to you. I'm the youngest of eight, and my sister had the Red Headed Stranger album, and I just recently got that again on CD, I'd love for you to come to St. Paul for a concert, so you could sign that for me. And if you happen to come out here and bring Jeff with you, I throw a hell of a barbecue, and you're more than welcome to come on over.
 
 [01:06:13] Willie Nelson:  
 Well, see, now you're just gonna use his initials. Now you used his name already.
 
-[01:06:16] Caller 6 (Brian):  
+[01:06:16] Caller 7 (Brian):  
 I didn't use his last name, did I?
 
 [01:06:22] Willie Nelson:  
@@ -1205,7 +1229,7 @@ We know who you're talking about, don't we?
 [01:06:24] Willie Nelson:  
 Yeah, we do.
 
-[01:06:25] Caller 6 (Brian):  
+[01:06:25] Caller 7 (Brian):  
 Okay.
 
 [01:06:25] Art Bell:  
@@ -1247,25 +1271,25 @@ Well, I hopefully will sing forever. I don't really like want to think about qui
 [01:08:25] Art Bell:  
 Yeah, it is. East of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[01:08:29] Caller 7:  
+[01:08:29] Caller 8:  
 Good morning.
 
 [01:08:30] Willie Nelson:  
 Morning.
 
-[01:08:31] Caller 7:  
+[01:08:31] Caller 8:  
 Hear me okay?
 
 [01:08:31] Art Bell:  
 I hear you fine, sir. Where are you?
 
-[01:08:33] Caller 7:  
+[01:08:33] Caller 8:  
 I'm in Bradenton, Florida.
 
 [01:08:34] Art Bell:  
 All right.
 
-[01:08:36] Caller 7:  
+[01:08:36] Caller 8:  
 Well, as one who is obsessed with talk radio, I'd like to ask Mr. Nelson something regarding pot. I'm not personally a pot smoker, but could we try having an experimental state where they allow pot legally, and before we go total U.S.
 
 [01:08:56] Willie Nelson:  
@@ -1277,19 +1301,19 @@ Well, so so far it looks to me like California is no crazier than it normally is
 [01:09:26] Willie Nelson:  
 Yeah, it's hard to see the change,
 
-[01:09:28] Caller 7:  
+[01:09:28] Caller 8:  
 Willie.
 
 [01:09:30] Willie Nelson:  
 Yeah,
 
-[01:09:30] Caller 7:  
+[01:09:30] Caller 8:  
 Willie.
 
 [01:09:31] Willie Nelson:  
 Yeah.
 
-[01:09:31] Caller 7:  
+[01:09:31] Caller 8:  
 You don't think the bottom would fall right out of the market for pot if they allowed it nationwide, do you?
 
 [01:09:39] Art Bell:  
@@ -1346,7 +1370,7 @@ I think I've been around a few times.
 [01:11:58] Art Bell:  
 Yep. Yeah, I do too. West of the Rockies, you're on the air with the guy who's been around a few times, Willie. Willie Nelson.
 
-[01:12:07] Caller 8 (Tony):  
+[01:12:07] Caller 9 (Tony):  
 Hi. Hi, this is Tony in Palm Desert.
 
 [01:12:09] Art Bell:  
@@ -1355,19 +1379,19 @@ Hi, Tony.
 [01:12:10] Willie Nelson:  
 Hey, Tony.
 
-[01:12:11] Caller 8 (Tony):  
+[01:12:11] Caller 9 (Tony):  
 Well, I called Willie because my wife wanted me to call and have you say hi to Bobby because she loves your sister.
 
 [01:12:17] Willie Nelson:  
 Hey, Bobby's sitting over here listening. I'll tell her that someone says hi.
 
-[01:12:21] Caller 8 (Tony):  
+[01:12:21] Caller 9 (Tony):  
 And we've seen you every time you come out here to the desert because we've been longtime fans of yours.
 
 [01:12:27] Willie Nelson:  
 Thank you very much.
 
-[01:12:28] Caller 8 (Tony):  
+[01:12:28] Caller 9 (Tony):  
 And my 86-year-old mother has picked out two songs that were to play at her funeral that you've done very well.
 
 [01:12:36] Art Bell:  
@@ -1379,7 +1403,7 @@ Which songs are those?
 [01:12:39] Art Bell:  
 Yeah.
 
-[01:12:39] Caller 8 (Tony):  
+[01:12:39] Caller 9 (Tony):  
 “Wind Beneath My Wings”. Yeah. “Angel Flying Too Close to the Ground”.
 
 [01:12:43] Willie Nelson:  
@@ -1394,10 +1418,10 @@ Well,
 [01:13:11] Willie Nelson:  
 I agree with you. I don't think you're supposed to think about it. We've got a saying that we like to use out here. Is fortunately we're not in control.
 
-[01:13:19] Caller 8 (Tony):  
+[01:13:19] Caller 9 (Tony):  
 You.
 
-[01:13:20] Caller 8 (Tony):  
+[01:13:20] Caller 9 (Tony):  
 Oh.
 
 [01:13:22] Willie Nelson:  
@@ -1412,13 +1436,13 @@ Oh yeah, yeah. We're probably as close as blood relatives can get. We played mus
 [01:13:38] Art Bell:  
 East of the Rockies, you're on the air with Willie Nelson. Top of the morning to you. Where are you, please?
 
-[01:13:43] Caller 9 (Rob):  
+[01:13:43] Caller 10 (Rob):  
 I'm Rob in Springfield.
 
 [01:13:44] Art Bell:  
 Springfield, Ohio.
 
-[01:13:46] Caller 9 (Rob):  
+[01:13:46] Caller 10 (Rob):  
 Ohio.
 
 [01:13:47] Art Bell:  
@@ -1427,19 +1451,19 @@ Yeah, there's quite a few Springfields, aren't there?
 [01:13:48] Art Bell:  
 There are, yes.
 
-[01:13:50] Caller 9 (Rob):  
+[01:13:50] Caller 10 (Rob):  
 Mister Nelson.
 
 [01:13:51] Willie Nelson:  
 Hello there.
 
-[01:13:52] Caller 9 (Rob):  
+[01:13:52] Caller 10 (Rob):  
 It's a pleasure to speak to you and honor. I'm interested in the songwriting, and I was wondering if there's anything you could tell me about a place where I could send any songs or anything about how much it would cost to get copyrights done and all that stuff.
 
 [01:14:08] Willie Nelson:  
 I honestly don't have any information on where to send songs. I don't have a publishing company, so I really couldn't help you there. There are some good publishing companies around, but I really couldn't give you a name. I'm sorry.
 
-[01:14:24] Caller 9 (Rob):  
+[01:14:24] Caller 10 (Rob):  
 Would there be any? I know this is there's no way this is possible, but if I could send you something, a little poem that I write.
 
 [01:14:32] Willie Nelson:  
@@ -1484,43 +1508,43 @@ It's just a few disturbed people.
 [01:15:16] Art Bell:  
 All right, first yes, few disturbed people. First-time caller line, you're on the air with Willie Nelson. Well, you would have been, but you're a dial tone. West of the Rockies, you're on the air with Willie Nelson. Hi.
 
-[01:15:29] Caller 10:  
+[01:15:29] Caller 11:  
 Yeah, Willie, I think it's great on your farm aid you do for the farmers and everything.
 
 [01:15:33] Willie Nelson:  
 Yes, sir. Thank you.
 
-[01:15:34] Caller 10:  
+[01:15:34] Caller 11:  
 I really do. It's really a wonderful thing there.
 
 [01:15:38] Art Bell:  
 Where are you, sir?
 
-[01:15:39] Caller 10:  
+[01:15:39] Caller 11:  
 I'm in San Francisco.
 
 [01:15:40] Art Bell:  
 Okay.
 
-[01:15:40] Caller 10:  
+[01:15:40] Caller 11:  
 Oh, Art.
 
 [01:15:41] Art Bell:  
 Yes, sir.
 
-[01:15:41] Caller 10:  
+[01:15:41] Caller 11:  
 I want to make. You know, I said the 28th of this month. It's twenty eighth of next month.
 
 [01:15:46] Art Bell:  
 For what?
 
-[01:15:47] Caller 10:  
+[01:15:47] Caller 11:  
 June, huh? The Sacramento deal, you know, against the MTBE.
 
 [01:15:52] Art Bell:  
 Oh yes, yes, yes. Yeah,
 
-[01:15:53] Caller 10:  
+[01:15:53] Caller 11:  
 You know the stuff that's been getting into the groundwater, poisoning the water and stuff.
 
 [01:15:57] Art Bell:  
@@ -1598,13 +1622,13 @@ Yeah, a whole lot of it, and it's and don't get-I don't want it to go away. I li
 [01:19:56] Art Bell:  
 Yeah, I feel exactly exactly the same way about it. First-time caller line, you're on the air with Willie Nelson. Good morning.
 
-[01:20:05] Caller 11 (Cindy):  
+[01:20:05] Caller 12 (Cindy):  
 Good morning, Art.
 
 [01:20:06] Art Bell:  
 Hi.
 
-[01:20:07] Caller 11 (Cindy):  
+[01:20:07] Caller 12 (Cindy):  
 Hi, my name's Cindy, and I just can't believe I've got my two favorite men on the radio at the same time.
 
 [01:20:12] Art Bell:  
@@ -1613,19 +1637,19 @@ How are you doing?
 [01:20:14] Art Bell:  
 Well, good morning to you, Temptation.
 
-[01:20:16] Caller 11 (Cindy):  
+[01:20:16] Caller 12 (Cindy):  
 Oh, thanks so much. Listen, I wanted to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing "Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
 
 [01:20:36] Willie Nelson:  
 We'll kick it off.
 
-[01:20:37] Caller 11 (Cindy):  
+[01:20:37] Caller 12 (Cindy):  
 Okay.
 
 [01:20:38] Willie Nelson:  
 Amazing grace,
 
-[01:20:39] Caller 11 (Cindy):  
+[01:20:39] Caller 12 (Cindy):  
 How sweet
 
 [01:20:54] Willie Nelson:  
@@ -1634,7 +1658,7 @@ The sound that saved a wretch like me.
 [01:21:21] Art Bell:  
 You did it.
 
-[01:21:22] Caller 11 (Cindy):  
+[01:21:22] Caller 12 (Cindy):  
 He made a dream come true. Thank you so much. And I gotta tell you, I believe that music can help heal the planet.
 
 [01:21:30] Art Bell:  
@@ -1718,13 +1742,13 @@ It's a great song.
 [01:24:21] Art Bell:  
 All right. Was the Rockies? You're on the air with Willie Nelson. Good morning.
 
-[01:24:25] Caller 12:  
+[01:24:25] Caller 13:  
 Good morning. Good morning, Willie.
 
 [01:24:27] Willie Nelson:  
 Good morning.
 
-[01:24:28] Caller 12:  
+[01:24:28] Caller 13:  
 I wanted to say how much I enjoyed your appearance on the cartoon show King of the Hill.
 
 [01:24:33] Art Bell:  
@@ -1733,44 +1757,41 @@ Thank you.
 [01:24:33] Willie Nelson:  
 Thank you.
 
-[01:24:35] Caller 12:  
+[01:24:35] Caller 13:  
 I was there and saw you at the very first farm aid in Champaign, Illinois, all those years ago. I believe it was 1981. First
 
 [01:24:45] Willie Nelson:  
 First farm aid I believe was eighty. What David? Eighty four. First farm aid.
 
-[01:24:53] Caller 12:  
+[01:24:53] Caller 13:  
 The first farm aid was what?
 
 [01:24:53] Willie Nelson:  
 Eighty five.
 
-[01:24:54] Caller 12:  
+[01:24:54] Caller 13:  
 Oh wow! Well, it sounds like my short-term memory is going.
 
 [01:24:58] Willie Nelson:  
 Well,
 
-[01:24:58] Caller 12:  
+[01:24:58] Caller 13:  
 I wanted you to talk a little bit about. I assume there is probably another farm aid coming up.
 
 [01:25:07] Willie Nelson:  
 Yeah, we mentioned the date earlier, but I'm glad to mention it again. It's October the fourth in Irving Stadium, just outside of Dallas.
 
-[01:25:14] Caller 12:  
+[01:25:14] Caller 13:  
 And who all's appearing with you there?
 
 [01:25:17] Willie Nelson:  
 Well, there'll be the regulars: me and John Mellencamp and Neil Young and John Conley, and then whoever else we can, you know, get to come there. And we usually have thirty, forty, fifty acts that are glad to come because everybody knows the problems and the situation, and everybody's eager to help. We've never had any problem getting people to play Farm Aid.
 
-[01:25:40] Caller 12:  
+[01:25:40] Caller 13:  
 Great. Well, good luck to you. And I was going to ask you, what was it like doing that show, King of the Hill? And I'll hang up and let somebody else talk to you too, if you want to comment on that.
 
-[01:25:52] Willie Nelson:  
-All
-
 [01:25:52] Art Bell:  
-Right. A lot of people want to ask about King of the Hill.
+All right. A lot of people want to ask about King of the Hill.
 
 [01:25:55] Willie Nelson:  
 Well, that was a great show. First of all, I didn't know that there was such a show until I was on it. You know, so the first time the first show that I saw was the one that I was on. Those guys are hilarious. Have you seen the show, Art?
@@ -1784,13 +1805,13 @@ It is a funny show.
 [01:26:13] Art Bell:  
 Well, a lot of people, yeah, a lot of people seem absolutely entranced. All right, hold on. We're at the bottom of the hour. Don't hang up. We'll okay. We'll be back. Willie Nelson is my guest.
 
-[01:26:29] Caller 13:  
+[01:26:29] Caller 14:  
 Falls and I must be the number one Willie fan.
 
 [01:26:31] Willie Nelson:  
 All right.
 
-[01:26:32] Caller 13:  
+[01:26:32] Caller 14:  
 I just thought I'd let you know that, and I can't believe I'm actually talking to you.
 
 [01:26:36] Willie Nelson:  
@@ -1802,19 +1823,19 @@ Thank you.
 [01:26:38] Art Bell:  
 Well, record this and play it back in your log house.
 
-[01:26:41] Caller 13:  
+[01:26:41] Caller 14:  
 Oh, I'm going to. I am recording it. But I wanted to ask you one little question. How come is it that all of your, what I think is your very best music, never became big hits?
 
 [01:26:55] Art Bell:  
 Well, that's subjective question, but it's a fair question. Like.
 
-[01:27:00] Caller 13:  
+[01:27:00] Caller 14:  
 The sound in your mind is my favorite one.
 
 [01:27:03] Willie Nelson:  
 Well, you know there was a lot of records that I made back in those years that sort of got lost in the shuffle. The sound in your mind was one. Yesterday's wine was one. It came out many years ago. Now it's been reissued, but a lot of those records that a dozen or more that I felt like had well, you get a dozen albums, 10 songs an album. There's a hundred songs there that just got lost. So
 
-[01:27:28] Caller 13:  
+[01:27:28] Caller 14:  
 Oh, they did, and those to me are the best ones.
 
 [01:27:32] Art Bell:  
@@ -1832,13 +1853,13 @@ It's the evolution of the spirit. This album it was written over a 17-year perio
 [01:28:28] Art Bell:  
 All right. West of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[01:28:33] Caller 14 (Marcus):  
+[01:28:33] Caller 15 (Marcus):  
 Good morning, Art. This is Marcus here, Pistol Packin' Bacon in Portland. How are you, gentlemen, doing?
 
 [01:28:39] Willie Nelson:  
 Fine. Hello there,
 
-[01:28:40] Caller 14 (Marcus):  
+[01:28:40] Caller 15 (Marcus):  
 Heidi.
 
 Well, I had the opportunity, Willie, and Art. I just wanted to say may the God and Goddess bless you both for the work that you've done in the cause of human freedom. There are a few things in my canon that are as important. No, I'll amend that. The cause of freedom is the most holy thing that I can conceive of in the realm of human experience, and I think you both have done yeoman service in that cause, and everybody knows it. And long may your flags fly.
@@ -1849,19 +1870,19 @@ Well, thank you.
 [01:29:08] Art Bell:  
 Thank you.
 
-[01:29:08] Caller 14 (Marcus):  
+[01:29:08] Caller 15 (Marcus):  
 That being said, Willie, I also wanted to thank you again for a piece of work you did in a movie called The Electric Horseman.
 
 [01:29:16] Willie Nelson:  
 Oh, yes, sir. Thank you.
 
-[01:29:18] Caller 14 (Marcus):  
+[01:29:18] Caller 15 (Marcus):  
 That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
 
 [01:30:18] Willie Nelson:  
 Thank you very much.
 
-[01:30:19] Caller 14 (Marcus):  
+[01:30:19] Caller 15 (Marcus):  
 What What is your sense of the pulse of America? Where do you think we are as a people? Where do you get the feeling that we're going?
 
 [01:30:27] Art Bell:  
@@ -1885,19 +1906,19 @@ Well, you know, we've had a few guys around. All politicians haven't been bad. I
 [01:31:59] Art Bell:  
 That's exactly what Barry Goldwater did. First-time caller line, you're on the air with Willie Nelson. Hello. Hello there. Oh, whoops! I didn't push the button, so that's not going to work. First-time caller line. Now you're on the air. I think.
 
-[01:32:12] Caller 15:  
+[01:32:12] Caller 16:  
 Yeah, I was calling earlier about the idea I had to run by you.
 
 [01:32:17] Art Bell:  
 You're on the air with Willie Nelson, so you know there's no point running an idea just by me. Do you have a question for Willie?
 
-[01:32:23] Caller 15:  
+[01:32:23] Caller 16:  
 No, I have a question for both of you.
 
 [01:32:25] Art Bell:  
 All right, fire away.
 
-[01:32:26] Caller 15:  
+[01:32:26] Caller 16:  
 Actually, I was thinking about all the prophecies that, like, in the Bible and several other prophecies that talk about like natural disasters towards the end.
 
 [01:32:38] Art Bell:  
@@ -1921,25 +1942,25 @@ Yeah, and actually, the media is way behind in giving it to us.
 [01:34:21] Art Bell:  
 That's right. That's exactly right. All right, west of the Rockies, you're on the air with Willie Nelson. Good morning. Where are you, please?
 
-[01:34:28] Caller 16 (Marsha):  
+[01:34:28] Caller 17 (Marsha):  
 Hi, I'm from Lake County. My name's Marsha, and hi, Willie.
 
 [01:34:32] Willie Nelson:  
 Hi.
 
-[01:34:32] Caller 16 (Marsha):  
+[01:34:32] Caller 17 (Marsha):  
 I'm glad to hear that you did a reggae album.
 
 [01:34:36] Willie Nelson:  
 Yeah.
 
-[01:34:38] Caller 16 (Marsha):  
+[01:34:38] Caller 17 (Marsha):  
 It's really different from your from what you've done before, but recently my husband and I, my whole family, have changed over from country western to reggae because it is really a family orientated and love and full of brotherhood. And as you know, right now that all we've got now is our family and our friends.
 
 [01:35:01] Willie Nelson:  
 Well, you know, let me tell you a story about where reggae music came from, and this is a story that the reggae musicians that I recorded this album with told me that many years ago, when they first listened to music over the radio out of Jamaica, they would listen to these different stations, and they would hear this country music, and they couldn't hear the rhythms because there weren't any drums back in those days anyway. So they put their own rhythms to the country music, and that's where the original Jamaica songs came from. The original reggae songs come from. They were getting the messages, the spiritual messages of the country music songs that are not there today. What you're what you've been looking for in country music today is the reason you went to reggae is because you're looking for that one thing that you don't hear in country music anymore.
 
-[01:35:51] Caller 16 (Marsha):  
+[01:35:51] Caller 17 (Marsha):  
 Yeah, yeah, and you're totally right on that aspect, Willie. I think
 
 [01:35:57] Willie Nelson:  
@@ -1966,25 +1987,25 @@ All right.
 [01:36:36] Art Bell:  
 All right. Willie Nelson is my guest, and we'll just keep going. How about that? This is CBC. Don't hang up, Willie.
 
-[01:36:44] Caller 17:  
+[01:36:44] Caller 18:  
 From that time, a few including you and I was wondering if you have any that you're willing to tell on the air.
 
 [01:36:51] Willie Nelson:  
 Well, of course, I remember Bobbie Nugent. Still, you know, I run into him occasionally. He and Kris Kristofferson and some more guys hung out together in New York, and I run into him back in the '70s, I guess it was. And he's a good songwriter, good picker. I think he's in California now.
 
-[01:37:12] Caller 17:  
+[01:37:12] Caller 18:  
 Mm-hmm.
 
 [01:37:12] Willie Nelson:  
 And what was your first question?
 
-[01:37:12] Caller 17:  
+[01:37:12] Caller 18:  
 What about the Supersuckers?
 
 [01:37:14] Art Bell:  
 What was your first question, hon?
 
-[01:37:15] Caller 17:  
+[01:37:15] Caller 18:  
 About the Supersuckers? He's been doing some recordings of them.
 
 [01:37:19] Willie Nelson:  
@@ -2028,37 +2049,37 @@ No, the alternative is an impossible situation. You can't win. Look at Waco. Loo
 [01:40:04] Art Bell:  
 Yeah, I agree with you. East of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[01:40:08] Caller 18 (Jeff):  
+[01:40:08] Caller 19 (Jeff):  
 All right, this is Jeff from Milwaukee, Wisconsin. WTMJ six twenty.
 
 [01:40:13] Art Bell:  
 Yes, sir.
 
-[01:40:14] Caller 18 (Jeff):  
+[01:40:14] Caller 19 (Jeff):  
 Willie, I didn't even realize that your recordings went all the way back in 1962.
 
 [01:40:19] Willie Nelson:  
 Yes, sir.
 
-[01:40:20] Caller 18 (Jeff):  
+[01:40:20] Caller 19 (Jeff):  
 Yeah. What was your first album?
 
 [01:40:22] Willie Nelson:  
 It was called And Then I Wrote. It was on Liberty Records.
 
-[01:40:27] Caller 18 (Jeff):  
+[01:40:27] Caller 19 (Jeff):  
 Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. Hey, I didn't get a chance to check out any of the Farm Aid. Yeah. But my hometown and you guys played their Farm Aid IV, Indianapolis. Yes, sir. And I got lucky. I happened to get the whole thing on videotape.
 
 [01:40:47] Willie Nelson:  
 Great.
 
-[01:40:47] Caller 18 (Jeff):  
+[01:40:47] Caller 19 (Jeff):  
 Yeah, it was just fantastic. It was a fantastic show from beginning to end. I'm not a big country fan, but I like some of the bands that some of the country and western bands that were playing there. It was pretty cool. I have a strange Willie Nelson story to tell you real quick. When I first got here to Milwaukee back in '85, and I had already moved here by the time you guys came to Indianapolis. I was didn't have a place to live. Went to a mission. I was wearing a Willie Nelson T-shirt, and it just was a black T-shirt. This guy just had a drawing of your face on the front of it. And I needed a place to stay, and the pastors, as well, you know, I gotta blah blah blah. I gotta, you know, stay, you know, listen to the sermon and all this, you know, and all, you know, and you gotta be up by six o'clock in the morning, you know. And he looks at my shirt. He says, "But you gotta do that. So you gotta change your shirt because Willie Nelson doesn't do the work of the Lord." And it just struck me kind of strange. And it was like, " Cause
 
 [01:41:49] Art Bell:  
 Willie Nelson doesn't do the work of the Lord."
 
-[01:41:51] Caller 18 (Jeff):  
+[01:41:51] Caller 19 (Jeff):  
 That's what the guy told me. That's what the pastor told me. And he wouldn't let me stay there overnight.
 
 [01:41:56] Art Bell:  
@@ -2067,7 +2088,7 @@ Now, where do you suppose a pastor might have got an idea like that, Willie?
 [01:41:59] Willie Nelson:  
 I don't know. Are you serious?
 
-[01:42:04] Caller 18 (Jeff):  
+[01:42:04] Caller 19 (Jeff):  
 Oh no, I'm serious. I can. It happened in '85 when I first moved to town.
 
 [01:42:08] Willie Nelson:  
@@ -2100,61 +2121,61 @@ Yeah, yeah. It's really not a lot of acting involved in those kind of parts, rea
 [01:43:09] Art Bell:  
 Yeah, that's what I thought. First-time caller line, you're on the air with Willie Nelson. Good morning.
 
-[01:43:14] Caller 19 (Gary):  
+[01:43:14] Caller 20 (Gary):  
 Yeah, this is Gary from Richland, Washington.
 
 [01:43:16] Art Bell:  
 Yes, sir.
 
-[01:43:17] Caller 19 (Gary):  
+[01:43:17] Caller 20 (Gary):  
 And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
-[01:44:10] Caller 19 (Gary):  
+[01:44:10] Caller 20 (Gary):  
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
 
 [01:44:20] Willie Nelson:  
 Well, yeah, she's a great writer, and she's there in Austin. She's an old friend. She'll be playing the picnic again this year too.
 
-[01:44:26] Caller 19 (Gary):  
+[01:44:26] Caller 20 (Gary):  
 But man, I'd love to go down that picnic.
 
 [01:44:29] Willie Nelson:  
 And Billy Joe Shaver, I mean, to me, he's still a young, a young writer. You know, back when with all this stuff about country music was going on, I knew I was in trouble when I heard those people say, "Well, I wish they'd play some of them old guys again, like George Strait and Randy Travis."
 
-[01:44:44] Caller 19 (Gary):  
+[01:44:44] Caller 20 (Gary):  
 Correct. Well, thank you, Willie. It's been a great pleasure.
 
 [01:44:46] Art Bell:  
 Same here. Thank you very much. Wildcard line, you're on the air with Willie Nelson. Good morning.
 
-[01:44:51] Caller 20:  
+[01:44:51] Caller 21:  
 Good morning. I'm so glad I got through.
 
 [01:44:53] Art Bell:  
 Where are you, sir?
 
-[01:44:54] Caller 20:  
+[01:44:54] Caller 21:  
 I'm in Eastern Indiana.
 
 [01:44:56] Art Bell:  
 Okay.
 
-[01:44:57] Caller 20:  
+[01:44:57] Caller 21:  
 Okay. Two things. First, one is a request, and the other is a comment.
 
 [01:45:02] Art Bell:  
 Right. This
 
-[01:45:03] Caller 20:  
+[01:45:03] Caller 21:  
 Sunday's Mother's Day, and my mother is a tremendous fan of Mr. Nelson, and I was wondering if he would be willing to give her an audio autograph.
 
 [01:45:14] Art Bell:  
 All right. What's your mother's name?
 
-[01:45:15] Caller 20:  
+[01:45:15] Caller 21:  
 Jean.
 
 [01:45:16] Art Bell:  
@@ -2175,7 +2196,7 @@ Jean. Jean. Jean. Yep. Yes.
 [01:45:21] Willie Nelson:  
 Well, happy Mother's Day, Jean.
 
-[01:45:23] Caller 20:  
+[01:45:23] Caller 21:  
 That is wonderful. Her and she and my wife make me believe in God. They're wonderful women. So thank you very much.
 
 [01:45:33] Art Bell:  
@@ -2187,7 +2208,7 @@ Well, no. Well, I I couldn't be in a church every Sunday. I hadn't gone to churc
 [01:45:58] Art Bell:  
 All right. That's fair enough. When I come back, I want to ask you a really tough question. And so stand by and don't go to sleep and don't hang up and we'll be right back from the high desert near Area 51, so called Dreamland. I'm Art Bell, and this is CBC
 
-[01:46:21] Caller 21:  
+[01:46:21] Caller 22:  
 RCA going to release one of their Essential series on your sides from back then.
 
 [01:46:27] Art Bell:  
@@ -2256,19 +2277,19 @@ Well, they feed on that.
 [01:49:33] Art Bell:  
 It's a strange psychology, isn't it? West of the Rockies, you're on the air with Willie Nelson. Hi.
 
-[01:49:39] Caller 22 (Martin):  
+[01:49:39] Caller 23 (Martin):  
 Hi, Art, and hi, Willie. How you both doing?
 
 [01:49:42] Art Bell:  
 Fine.
 
-[01:49:43] Caller 22 (Martin):  
+[01:49:43] Caller 23 (Martin):  
 This is for Willie and for Art, sort of. Willie, there's a guest who you've done farm aid, and there's a guest who Art has on a show weekly called Linda Moulton Howe. She studies cattle mutilations and crop circles.
 
 [01:49:56] Art Bell:  
 Oh yeah.
 
-[01:49:57] Caller 22 (Martin):  
+[01:49:57] Caller 23 (Martin):  
 And I was wondering if you would consider. She's also former Miss Idaho, but would you consider doing a crop circle cattle mutilation aid? And this is Martin in Oceanside.
 
 [01:50:07] Art Bell:  
@@ -2298,13 +2319,13 @@ Yeah. Well, maybe you're right. They're trying to communicate in some way.
 [01:51:41] Art Bell:  
 Yeah, maybe they are. West of the Rockies, you're on the air with Willie Nelson. Good morning.
 
-[01:51:44] Caller 23 (J.C.):  
+[01:51:44] Caller 24 (J.C.):  
 Yes, yes, it would figure that you would have on your program a dope smoking, tax dodging, government hating hippie. That would figure for you, one who has murdered not 39 but now 43 people, who you sent to their dooms by watching a comet.
 
 [01:52:00] Art Bell:  
 Willie, this is a fellow named J.C. fancies himself to be a preacher.
 
-[01:52:04] Caller 23 (J.C.):  
+[01:52:04] Caller 24 (J.C.):  
 Country and western, but you give it a bad name. How about someone like Hank Williams, who sings good songs about the heartland?
 
 [01:52:13] Art Bell:  
@@ -2313,25 +2334,25 @@ This is J.C. fancies himself to be a preacher, Willie.
 [01:52:17] Willie Nelson:  
 Oh, he's doing great.
 
-[01:52:19] Caller 23 (J.C.):  
+[01:52:19] Caller 24 (J.C.):  
 We have administered the new revelation from the Lord, and you are against the Lord's work, just like the gentleman who told the gentleman with the T-shirt that he has to take that off, that he was causing disruption among those who are there to follow the true faith, and Art Bell, you know
 
 [01:52:33] Art Bell:  
 Willie, he thinks I am the Antichrist.
 
-[01:52:34] Caller 23 (J.C.):  
+[01:52:34] Caller 24 (J.C.):  
 Well, you've murdered- Your body count's piling up. You can't say that you're-
 
 [01:52:38] Willie Nelson:  
 You mean you're not?
 
-[01:52:38] Caller 23 (J.C.):  
+[01:52:38] Caller 24 (J.C.):  
 This decency and morality-
 
 [01:52:40] Art Bell:  
 He's, he's talking about the Heaven's Gate suicides.
 
-[01:52:43] Caller 23 (J.C.):  
+[01:52:43] Caller 24 (J.C.):  
 And you're trying to dodge that.
 
 [01:52:43] Art Bell:  
@@ -2340,19 +2361,19 @@ Blaming that on me.
 [01:52:45] Willie Nelson:  
 Oh.
 
-[01:52:45] Caller 23 (J.C.):  
+[01:52:45] Caller 24 (J.C.):  
 You're trying to dodge that.
 
 [01:52:46] Willie Nelson:  
 I- You know, I, I didn't know whether you did it or not, Art.
 
-[01:52:50] Caller 23 (J.C.):  
+[01:52:50] Caller 24 (J.C.):  
 I just revealed that you were at the-
 
 [01:52:52] Art Bell:  
 J.C., J.C.
 
-[01:52:53] Caller 23 (J.C.):  
+[01:52:53] Caller 24 (J.C.):  
 What do you want?
 
 [01:52:54] Art Bell:  
@@ -2364,19 +2385,19 @@ They say you left your motor running.
 [01:52:56] Art Bell:  
 Yeah,
 
-[01:52:57] Caller 23 (J.C.):  
+[01:52:57] Caller 24 (J.C.):  
 No.
 
 [01:52:57] Art Bell:  
 Be calm, JC.
 
-[01:52:58] Caller 23 (J.C.):  
+[01:52:58] Caller 24 (J.C.):  
 Yeah, I'm. Well, I am calm.
 
 [01:53:01] Art Bell:  
 No, you're not. You're never calm.
 
-[01:53:02] Caller 23 (J.C.):  
+[01:53:02] Caller 24 (J.C.):  
 Well, yes, I am. Are you trying to say that I have a problem? No, I don't. I have a problem with the fact that you bring on subversives onto your program. We're trying to say that the government
 
 [01:53:13] Art Bell:  
@@ -2394,19 +2415,19 @@ Am I a proud subversive? Hell
 [01:53:38] Art Bell:  
 Yeah! Yeah, I know. That's the way I feel about it too. First-time caller, you're on. You're on the air with Willie Nelson. Hello there.
 
-[01:53:48] Caller 24:  
+[01:53:48] Caller 25:  
 Hello.
 
 [01:53:49] Art Bell:  
 Yes, hi. Where are you?
 
-[01:53:50] Caller 24:  
+[01:53:50] Caller 25:  
 I'm Sacramento.
 
 [01:53:52] Art Bell:  
 Sacramento. All right. Well, let's hear how you follow that last act.
 
-[01:53:56] Caller 24:  
+[01:53:56] Caller 25:  
 That was really pretty funny. I mean, that guy should never be on the air.
 
 [01:54:05] Art Bell:  
@@ -2415,19 +2436,19 @@ Well, if he hadn't been, though, we wouldn't have got that laugh.
 [01:54:08] Art Bell:  
 That's right.
 
-[01:54:09] Caller 24:  
+[01:54:09] Caller 25:  
 That's true. And hey, Art.
 
 [01:54:14] Art Bell:  
 Yes.
 
-[01:54:15] Caller 24:  
+[01:54:15] Caller 25:  
 I wanted to ask you: Have you ever heard of a man named Irwin Schiff?
 
 [01:54:19] Art Bell:  
 Yes, I have.
 
-[01:54:19] Caller 24:  
+[01:54:19] Caller 25:  
 You have?
 
 [01:54:20] Art Bell:  
@@ -2439,19 +2460,19 @@ I'm afraid I haven't.
 [01:54:23] Art Bell:  
 Oh, you haven't? Oh, he's he's it's all about the IRS, right, caller?
 
-[01:54:27] Caller 24:  
+[01:54:27] Caller 25:  
 Yes.
 
 [01:54:27] Art Bell:  
 Yeah, this is somebody who I think has Irwin been behind bars over the IRS thing? I think he has.
 
-[01:54:35] Caller 24:  
+[01:54:35] Caller 25:  
 Yes, yes, he has.
 
 [01:54:36] Art Bell:  
 Yeah.
 
-[01:54:36] Caller 24:  
+[01:54:36] Caller 25:  
 And and and that was a mistake.
 
 [01:54:39] Art Bell:  
@@ -2502,31 +2523,31 @@ Yeah.
 [01:57:17] Art Bell:  
 Wildcard line, you're on the air with Willie Nelson. Hi.
 
-[01:57:20] Caller 25 (Don):  
+[01:57:20] Caller 26 (Don):  
 Hi, Art.
 
 [01:57:21] Art Bell:  
 Hello.
 
-[01:57:21] Caller 25 (Don):  
+[01:57:21] Caller 26 (Don):  
 Don in Denver.
 
 [01:57:23] Art Bell:  
 Yeah. Hi, Don.
 
-[01:57:24] Caller 25 (Don):  
+[01:57:24] Caller 26 (Don):  
 I got a couple of questions for Willie.
 
 [01:57:26] Art Bell:  
 Sure.
 
-[01:57:26] Caller 25 (Don):  
+[01:57:26] Caller 26 (Don):  
 If you're not a legend in your own time, how come they named a highway after you down there in Texas? Which one was it?
 
 [01:57:35] Willie Nelson:  
 Oh, there was a. It's the highway that runs through Abbott, Texas. Really, it's the highway is closed now. They moved that highway, and now there's an interstate out the edge of town.
 
-[01:57:48] Caller 25 (Don):  
+[01:57:48] Caller 26 (Don):  
 Oh, there is.
 
 [01:57:49] Willie Nelson:  
@@ -2538,13 +2559,13 @@ They named a highway after you.
 [01:57:52] Willie Nelson:  
 Yeah.
 
-[01:57:54] Caller 25 (Don):  
+[01:57:54] Caller 26 (Don):  
 Yeah. If he's not a legend, what is you know? And
 
 [01:57:57] Willie Nelson:  
 It's the road. What's great about it is the road that I used to run up and down is when I was a kid, and I still go back there now and hang out on the road and and just have a big time just knowing that hey, think that
 
-[01:58:10] Caller 25 (Don):  
+[01:58:10] Caller 26 (Don):  
 It's Willie Nelson Highway. Okay, and the other question was I don't know if it was a rumor or not, but I heard something about you at the White House or something taking a little break to go up and have a smoke on the roof or something.
 
 [01:58:22] Art Bell:  
@@ -2552,7 +2573,7 @@ Ah, that's that is. I heard about that.
 
 Yeah, that's a rumor.
 
-[01:58:25] Caller 25 (Don):  
+[01:58:25] Caller 26 (Don):  
 Is it a rumor or was it true?
 
 [01:58:28] Willie Nelson:  
@@ -2561,13 +2582,13 @@ You know, it's… I can't remember for sure,
 [01:58:30] Art Bell:  
 Short-term memory loss on the subject.
 
-[01:58:32] Caller 25 (Don):  
+[01:58:32] Caller 26 (Don):  
 Okay, and one more question: Is there any chance you could squeeze art in your next movie? There. Yeah,
 
 [01:58:40] Willie Nelson:  
 I'd love to.
 
-[01:58:41] Caller 25 (Don):  
+[01:58:41] Caller 26 (Don):  
 He needs more exposure. Don't. I
 
 [01:58:44] Art Bell:  
@@ -2591,7 +2612,7 @@ Yeah,
 [01:59:46] Art Bell:  
 I mean, it's like they don't take no. They just keep coming back. And well, how about if we do this, or how about if we do that, or we can make it easy on you. And oh man, they just keep coming. East of the Rockies, you're on the air with Willie Nelson. Hi.
 
-[02:00:00] Caller 26:  
+[02:00:00] Caller 27:  
 Good morning, Art and Willie.
 
 [02:00:02] Willie Nelson:  
@@ -2600,19 +2621,19 @@ Good morning.
 [02:00:03] Art Bell:  
 Morning. Where are you?
 
-[02:00:04] Caller 26:  
+[02:00:04] Caller 27:  
 I'm in Central Texas.
 
 [02:00:05] Art Bell:  
 All right.
 
-[02:00:06] Caller 26:  
+[02:00:06] Caller 27:  
 My question is, I know golf is one of Willie Nelson's favorite pastimes, and my question is, who was the most fun person he ever played with, and who was the best golfer he ever played with?
 
 [02:00:22] Willie Nelson:  
 Okay. Lee Trevino, I guess, is the one of the best golfers that I ever played with, and one of the most fun guys that I ever played with.
 
-[02:00:35] Caller 26:  
+[02:00:35] Caller 27:  
 He seems to have a good sense of humor.
 
 [02:00:37] Willie Nelson:  
@@ -2669,7 +2690,7 @@ All right. That would be great. I'd love to do this.
 [02:01:26] Art Bell:  
 All right. Good.
 
-[02:01:28] Caller 26:  
+[02:01:28] Caller 27:  
 Ask about is Johnny Gimble, and I have never heard a person that could make a violin swing in a Western band like he can when he's played with you.
 
 [02:01:42] Willie Nelson:  
@@ -2699,25 +2720,25 @@ Island Records.
 [02:02:03] Art Bell:  
 Whoops, would have been West of the Rockies. You're on the air with Willie Nelson. Hi.
 
-[02:02:06] Caller 27:  
+[02:02:06] Caller 28:  
 Yes. Good morning, Trey. Good morning, Willie. And
 
 [02:02:09] Willie Nelson:  
 Hello there.
 
-[02:02:09] Caller 27:  
+[02:02:09] Caller 28:  
 And happy Mother's Day to Ma Bell out in Long Island.
 
 [02:02:12] Art Bell:  
 Ah, that's my mom in Long Island.
 
-[02:02:13] Caller 27:  
+[02:02:13] Caller 28:  
 A big hug to both of you, and a warm smile.
 
 [02:02:16] Willie Nelson:  
 Thank you.
 
-[02:02:17] Caller 27:  
+[02:02:17] Caller 28:  
 Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and I was really glad to know you from that.
 
 [02:02:38] Art Bell:  
@@ -2741,19 +2762,19 @@ Well, you know, it's as soon as the guys hit hit the stage area, well, everybody
 [02:04:29] Art Bell:  
 So, yeah, that's nice. People in my little town are good about that too. A lot of them know where I am, but they don't say. And you know, they just don't say. West of the Rockies, you're on the air with Willie Nelson. Hi.
 
-[02:04:41] Caller 28:  
+[02:04:41] Caller 29:  
 Good morning, everybody.
 
 [02:04:42] Art Bell:  
 Good morning.
 
-[02:04:43] Caller 28:  
+[02:04:43] Caller 29:  
 Yeah, Art, I was surprised a couple breaks ago you played "What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
 
 [02:04:50] Art Bell:  
 I love that song.
 
-[02:04:52] Caller 28:  
+[02:04:52] Caller 29:  
 Yeah, wish you would have played that tonight. My question to Willie was if he's reviving that song at all since it's becoming popular once again because his rendition is quite original as well.
 
 [02:05:04] Art Bell:  
@@ -2786,7 +2807,7 @@ It's a more of a natural thing.
 [02:06:26] Art Bell:  
 Yeah, it is natural. That's right. East of the Rockies, you're on the air with Willie Nelson in a marathon now. Hi.
 
-[02:06:32] Caller 29 (Mike):  
+[02:06:32] Caller 30 (Mike):  
 Yeah, Willie, I'm calling from Somerset, Kentucky. Hey, this is Mike. Are you coming to Renfro Valley anytime soon?
 
 [02:06:40] Willie Nelson:  
@@ -2795,43 +2816,43 @@ Well, I'd like to. Is that still going strong?
 [02:06:42] Willie Nelson:  
 Yeah, it's yeah, it's done pretty good.
 
-[02:06:45] Caller 29 (Mike):  
+[02:06:45] Caller 30 (Mike):  
 Had a question to ask you. Do you ever do anything with David Allan Coe anymore?
 
 [02:06:50] Willie Nelson:  
 I haven't seen him in a while. I think last time I saw him was the Fourth of July picnic.
 
-[02:06:56] Caller 29 (Mike):  
+[02:06:56] Caller 30 (Mike):  
 Oh, really?
 
 [02:06:56] Willie Nelson:  
 Last year. I don't know what he's into these days.
 
-[02:07:00] Caller 29 (Mike):  
+[02:07:00] Caller 30 (Mike):  
 Really, I have a lot of his old, your old albums, his old albums, and I think the songs you've done with him are great.
 
 [02:07:07] Willie Nelson:  
 Thanks. Yeah,
 
-[02:07:08] Caller 29 (Mike):  
+[02:07:08] Caller 30 (Mike):  
 He's
 
 [02:07:08] Willie Nelson:  
 He's got a lot of talent.
 
-[02:07:10] Caller 29 (Mike):  
+[02:07:10] Caller 30 (Mike):  
 Yeah. Is he still recording?
 
 [02:07:13] Willie Nelson:  
 I guess so. I think he is. I'm not really sure. I hadn't talked to him in about a year.
 
-[02:07:16] Caller 29 (Mike):  
+[02:07:16] Caller 30 (Mike):  
 Well, Willie, I appreciate it. I hope you get around to Renfro Valley.
 
 [02:07:21] Willie Nelson:  
 I hope so too. Tell them hello up there.
 
-[02:07:22] Caller 29 (Mike):  
+[02:07:22] Caller 30 (Mike):  
 Okay, sure will.
 
 [02:07:24] Art Bell:  
@@ -2843,7 +2864,7 @@ Yeah.
 [02:07:27] Art Bell:  
 A lot of places. West of the Rockies. You're on the air with Willie Nelson. Good morning.
 
-[02:07:31] Caller 30:  
+[02:07:31] Caller 31:  
 Hey, glad I'm glad I made it through here. Let me kill my radio. Okay. Hey, Art. Hi, Willie. How you guys doing?
 
 [02:07:37] Willie Nelson:  
@@ -2852,19 +2873,19 @@ All right.
 [02:07:37] Art Bell:  
 All right.
 
-[02:07:38] Caller 30:  
+[02:07:38] Caller 31:  
 Hey, I just wanted to ask Willie and actually thank him. How did he and he touched on it earlier? How did he and Julio Iglesias ever get together? Because they seem to be just diametrically opposed to each other.
 
 [02:07:50] Art Bell:  
 I know. I thought the same thing.
 
-[02:07:53] Caller 30:  
+[02:07:53] Caller 31:  
 Julio Iglesias is the international playboy, you know, and Willie Nelson is the down home country boy. It just it just seemed like a
 
 [02:08:03] Art Bell:  
 Well, I was going to say he was a national the national playboy, if you know. So maybe that's
 
-[02:08:08] Caller 30:  
+[02:08:08] Caller 31:  
 Oh yeah, but anyway, it's kind of funny. The whole thing is, you know, I'm in the military, and every now and then, you know, you get called to do talent shows. You know, for your Christmas party, you know, we can't afford professional entertainment usually, so you just get a bunch of guys from the outfit. You know, go on, act crazy, and you know, there's your show, right? Well, I always usually win because I do the Julio Iglesias and the Willie Nelson song, and I kind of like end my act with it. It was kind of funny, though. I just wanted to hear from Willie how he got together with Julio and who originally had the idea.
 
 [02:08:44] Art Bell:  

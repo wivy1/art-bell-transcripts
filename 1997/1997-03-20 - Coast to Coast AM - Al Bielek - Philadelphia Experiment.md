@@ -1015,7 +1015,13 @@ Well, at this point, the Navy is saying they don't care about optical invisibili
 The only thing they did was to reduce somewhat the angle of advance or the angle of phase shift in the time field. Now this gets into very complex math, but basically we were shifting the time field phase-wise. In the first test, about 60 degrees, which gave us optical invisibility, but the ship was still physically here in our domain. You relax it slightly, you can see the ship through a very strange haze, but it is still radar invisible at about a 45-degree phase shift.
 
 [01:11:58] Art Bell:  
-So in other words, radar invisibility would occur with this field prior to optical invisibility. Correct. I've got you. I've got you. All right. So 12 August comes. Now you've got the Eldridge with how many people aboard?
+So in other words, radar invisibility would occur with this field prior to optical invisibility.
+
+[01:12:04] Al Bielek:  
+Correct.
+
+[01:12:05] Art Bell:  
+I've got you. I've got you. All right. So 12 August comes. Now you've got the Eldridge with how many people aboard?
 
 [01:12:12] Al Bielek:  
 The same number. It was about 25.
@@ -1740,10 +1746,16 @@ This is Charles from KCMO territory in Kansas City, Missouri.
 Kansas City, yes, sir. You have a question?
 
 [01:55:49] Caller 3 (Charles):  
-I used to do. Well, first the comment and then the question. The comment is that the frog was flying in a magnetic field. Just all
+Yes, I do. Well, first a comment and then a question. The comment is that the frog was flying in a magnetic field. Just-
 
 [01:55:59] Art Bell:  
-Right. So you're not. That's a totally different subject. Well, a totally different subject. West of the Rockies, you're on the air with Al Bielek. Good morning.
+All right, sir. You're not. That's a totally different subject.
+
+[01:56:04] Caller 3 (Charles):  
+Well-
+
+[01:56:04] Art Bell:  
+A totally different subject. West of the Rockies, you're on the air with Al Bielek. Good morning.
 
 [01:56:09] Caller 4:  
 Morning.

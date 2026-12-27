@@ -799,7 +799,13 @@ I'm familiar with this concern because it has been explored here in Alaska. And 
 Yes.
 
 [01:41:42] Nicholas J. Begich:  
-Will it make those flaps move when they're when they when and limit the pilot from being able to control them? Exactly. And what the Air Force has done is the answer is yes, it can. And the Air Force here in Alaska, when they set the system up, set up a radar that supposedly is supposed to capture anyone coming into the area and shut the transmitter off if they get too close.
+Will it make those flaps move when they're when they when and limit the pilot from being able to control them?
+
+[01:41:47] Art Bell:  
+Exactly. Exactly.
+
+[01:41:49] Nicholas J. Begich:  
+And what the Air Force has done is the answer is yes, it can. And the Air Force here in Alaska, when they set the system up, set up a radar that supposedly is supposed to capture anyone coming into the area and shut the transmitter off if they get too close.
 
 [01:42:03] Art Bell:  
 Ah, okay.
@@ -1379,7 +1385,7 @@ He was terrific. But you know what my request is? Could you, you know, the lady 
 Yes.
 
 [02:29:42] Caller 17:  
-Could you leave a line open for like 20 minutes and let people call up that may think they have health effects from the testing of art, maybe? And
+Could you leave a line open for like 20 minutes and let people call up that may think they have health effects from the testing of HAARP, maybe? And
 
 [02:29:50] Art Bell:  
 Well, the lines are the lines are yes, thank you. The lines are all open for that, and if you think that is the case, and you know, it's funny thing, I recall the gentleman who said, "Art, do you remember that two week period of time? People were just out on the razor's edge, and everybody was reacting the same way." And you bet, I remember. I remember feeling the effect myself. So sure, I remember, and the lines are open for all of that or anything else. East of the Rockies, you're on the air. Hi. Hello. No, you're not. West of the Rockies, you're on the air. Good morning.

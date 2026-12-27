@@ -297,13 +297,37 @@ Exactly. From outer space.
 Anyway, they are absolutely incredible photographs. All right, photograph number 2, taken in '95, again by the same plianting contact. Yep. The interesting thing here is, first of all, am I seeing many UFOs in this, or am I seeing one in travel? I can't quite figure that out. No,
 
 [00:35:58] Sean David Morton:  
-There's there's actually there's four in the photograph, and those four ships actually are each ship is a different design. You'll actually see that the first two crafts that you saw in the first photograph are the crafts on the right and the left, and then another very well. There's another variation, and then actually the most interesting craft is the one that's on the far left. Now, when these he lived or he just moved just recently, but he lived on the top story of a condo off a golf course in Miami Beach, and these Pleiadian crafts would literally open the invisibility screens long enough for him to take these photographs. And in that particular particular photo, what you see across the photo is he's crouching down, taking the photograph up through the railing of his patio in order to get these four ships in perspective. Now he's got dozens of photographs of whole V-shaped flankses of ships. That well, he's actually got this on video as well of a fleet of craft, and then a helicopter starts coming in. His house is just ringed by these weird black helicopters that keep coming around every time he's having a contact, and then you can see the phases of this whole flanks of ships actually just disappearing right before your eyes. We did a piece on Adrain for Strange Universe, and one of the most fascinating pieces of video footage that we had was of an actual craft where the invisibility field turns on right in front of you, and the craft literally disappears right before your eyes. So what you're seeing in that photo is you're seeing four different phases of Pleiadian technology. Now the one on the far left, and the reason it's the most interesting is that he says that that sort of short, stumpy craft was actually built apparently by the Germans in the 1910s and '20s. All
+There's there's actually there's four in the photograph, and those four ships actually are each ship is a different design. You'll actually see that the first two crafts that you saw in the first photograph are the crafts on the right and the left, and then another very well. There's another variation, and then actually the most interesting craft is the one that's on the far left. Now, when these he lived or he just moved just recently, but he lived on the top story of a condo off a golf course in Miami Beach, and these Pleiadian crafts would literally open the invisibility screens long enough for him to take these photographs. And in that particular particular photo, what you see across the photo is he's crouching down, taking the photograph up through the railing of his patio in order to get these four ships in perspective. Now he's got dozens of photographs of whole V-shaped flankses of ships. That well, he's actually got this on video as well of a fleet of craft, and then a helicopter starts coming in. His house is just ringed by these weird black helicopters that keep coming around every time he's having a contact, and then you can see the phases of this whole flanks of ships actually just disappearing right before your eyes. We did a piece on Adrain for Strange Universe, and one of the most fascinating pieces of video footage that we had was of an actual craft where the invisibility field turns on right in front of you, and the craft literally disappears right before your eyes. So what you're seeing in that photo is you're seeing four different phases of Pleiadian technology. Now the one on the far left, and the reason it's the most interesting is that he says that that sort of short, stumpy craft was actually built apparently by the Germans in the 1910s and '20s.
 
 [00:37:46] Art Bell:  
-Right, the one on the very far left is barely is barely in the photograph at all.
+All right, the one on the very far left
+
+[00:37:49] Sean David Morton:  
+As you're looking at it.
+
+[00:37:49] Art Bell:  
+Is barely, is barely in the photograph at all.
 
 [00:37:52] Sean David Morton:  
-Yes, it's the one that looks like a Volkswagen. yeah, that one. He said that that what was going on, and this has been a big mystery for me because I was always very curious as to because you know I was a NASA brat. My dad was a public relations director for NASA. We had you know unrepentant Nazi German scientists you know who were running our space program would come over to our house with the SS symbol still on the collar and these you know long leather coats, and I would say, gee, where'd you get the neat coat, Mister? And they'd say, the Führer gave me this coat, young man, and the finest man never lives in the Führer. And these are the guys who were running our space program. I always wondered about the flying saucer technology, the electromagnetic stuff, and how it all fit in with this whole theory of German UFOs, and if Hitler was developing this technology, where did it go? I mean, why didn't he use it to you know win the war or kill more people or invade America or whatever?
+Yes, it's the one that looks like a Volkswagen.
+
+[00:37:55] Art Bell:  
+Yeah.
+
+[00:37:56] Sean David Morton:  
+That one. He said that that what was going on, and this has been a big mystery for me because I was always very curious as to because you know I was a NASA brat. My dad was a public relations director for NASA. We had you know unrepentant Nazi German scientists you know who were running our space program, who would come over to our house with the SS symbols still on the collar and these you know long leather coats.
+
+[00:38:20] Art Bell:  
+Really?
+
+[00:38:20] Sean David Morton:  
+And I would say, gee, where'd you get the neat coat, Mister? And they'd say, the Führer gave me this coat, young man, and a finer man never lived than the Führer. And these are the guys who were running our space program. I always wondered
+
+[00:38:31] Art Bell:  
+Huh.
+
+[00:38:32] Sean David Morton:  
+About the flying saucer technology, the electromagnetic stuff, and how it all fit in with this whole theory of German UFOs, and if Hitler was developing this technology, where did it go? I mean, why didn't he use it to you know win the war or kill more people or invade America or whatever?
 
 [00:38:48] Art Bell:  
 That would be the biggest question.
@@ -708,19 +732,19 @@ Just what you've been talking about tonight is that we were talking about the re
 What hours?
 
 [01:10:31] Sean David Morton:  
-Anytime. It's a service that'll have the information about how to get the newsletter and the subscription rates and all that. For people that want to subscribe, it's $50 a year for a twelve issue subscription. It is. It make checks out to PRI, which is the Prophecy Research Institute. We publish the Delphi Associates newsletter, and mail any checks that you might have to two two zero seven Hermosa Avenue. That's two two zero seven Hermosa Avenue, H E R M O S A, and that's in Hermosa Beach, California nine zero two five four. Once again, the phone number is 310-217-7579. And for those of you listeners that that want to get the newsletter about Adrain, it's an issue called The Man Who Fell to Earth. You can order the the volume 3, which is the back issues of the newsletters. We've got all the issues, all very handsomely bound, so anybody can go all the way back to issue 1 when I started doing this, all the way back in 1993, all the way up to the present. All right. So thank thank you for letting me make the plug there.
+Anytime. It's a service that'll have the information about how to get the newsletter and the subscription rates and all that. For people that want to subscribe, it's $50 a year for a twelve issue subscription. It is. It make checks out to PRI, which is the Prophecy Research Institute. We publish the Delphi Associates newsletter, and mail any checks that you might have to two two zero seven Hermosa Avenue. That's two two zero seven Hermosa Avenue, H E R M O S A, and that's in Hermosa Beach, California nine zero two five four. Once again, the phone number is 310-217-7579. And for those of you listeners that that want to get the newsletter about Adrain, it's an issue called The Man Who Fell to Earth. You can order the the volume 3, which is the back issues of the newsletters. We've got all the issues, all very handsomely bound, so anybody can go all the way back to issue 1 when I started doing this, all the way back in 1993, all the way up to the present.
+
+[01:11:28] Art Bell:  
+All right.
+
+[01:11:29] Sean David Morton:  
+So thank thank you for letting me make the plug there.
 
 [01:11:30] Art Bell:  
-Absolutely. Melissa in Las Vegas says, "Dara, thank you for bringing Sean on the show. Ask him to talk about his experience when he spent the night in the Great Pyramid." Oh
+Absolutely. Melissa in Las Vegas says, "Dear Art, thank you for bringing Sean on the show. Ask him to talk about his experience when he spent the night in the Great Pyramid."
 
 [01:11:41] Sean David Morton:  
-Goodness. Well,
-
-[01:11:42] Art Bell:  
-That was
-
-[01:11:42] Sean David Morton:  
-A long time ago. I when I was when I was a kid, my stepfather had an import export business, and we were the first wave of Americans actually into Egypt after Nasser died and Sadat took over and began to turn away from Russia and open up to the West. So those were the days when really Cairo was great. You could run up and down the pyramid. There were still fakirs and holy men who knew all the mysteries of where things were and understood. I mean, I literally had this old Hebrew holy man take me through the pyramid when I was about 15 years old and show me all the prophecies and all of the masonry of the pyramids and what all the angles meant. And on three separate occasions, a buddy of mine from school, his brother was one of the guards up on the Giza plateau, and he, we wanted to spend the night in the pyramid. So the first night he let us in, and we ran around and we heard a lot of very strange noises, and there were some odd things going on, and we first thought that his brother had snuck back in just to scare us. The second time we went in there, we were so terrified that we were literally hanging on the gate, screaming for people to let us out. And the third time, I actually spent the night in the sarcophagus, and I had a vision of this being, the Anubis, this huge seven-foot-tall copper skinned dog headed man who pointed at me and literally took me in this vision that I had through the pyramid to show me not only and it was very strange because he took me through these different spheres that were different colors and had different like animals and angels and demons all through the spheres and it took me almost another 20 years to figure out that what he was showing me was the layout of the Hebrew Kabbalah and how the Kabbalah actually related to all of the time codings and the prophecies and the stars that that all directly coincide with the Great Pyramid and a large number of the prophecies and predictions that the pyramid is talking about are literally coming up in the next three years.
+Oh goodness. Oh. Well, that was a long time ago. I when I was when I was a kid, my stepfather had an import export business, and we were the first wave of Americans actually into Egypt after Nasser died and Sadat took over and began to turn away from Russia and open up to the West. So those were the days when really Cairo was great. You could run up and down the pyramid. There were still fakirs and holy men who knew all the mysteries of where things were and understood. I mean, I literally had this old Hebrew holy man take me through the pyramid when I was about 15 years old and show me all the prophecies and all of the masonry of the pyramids and what all the angles meant. And on three separate occasions, a buddy of mine from school, his brother was one of the guards up on the Giza plateau, and he, we wanted to spend the night in the pyramid. So the first night he let us in, and we ran around and we heard a lot of very strange noises, and there were some odd things going on, and we first thought that his brother had snuck back in just to scare us. The second time we went in there, we were so terrified that we were literally hanging on the gate, screaming for people to let us out. And the third time, I actually spent the night in the sarcophagus, and I had a vision of this being, the Anubis, this huge seven-foot-tall copper skinned dog headed man who pointed at me and literally took me in this vision that I had through the pyramid to show me not only and it was very strange because he took me through these different spheres that were different colors and had different like animals and angels and demons all through the spheres and it took me almost another 20 years to figure out that what he was showing me was the layout of the Hebrew Kabbalah and how the Kabbalah actually related to all of the time codings and the prophecies and the stars that that all directly coincide with the Great Pyramid and a large number of the prophecies and predictions that the pyramid is talking about are literally coming up in the next three years.
 
 [01:13:43] Art Bell:  
 Sean, what is the purpose of the pyramids?
@@ -1344,16 +1368,22 @@ There you go. All right, Sean, hold tight. When we come back, we are going to gi
 Back now to Sean David Morton. Sean, I promised everybody, and therefore I must deliver your newsletter. By now, a lot of people are going to want it. Tell them in detail, please, how to get your newsletter.
 
 [02:46:52] Sean David Morton:  
-Okay. Once again, it's real easy. It's the Delphi Associates newsletter. For $50, you get twelve issues a year. They're all 12 pages a piece. The newsletter, so it's a good deal. You can call for the information if you like. 310-217-7579. That's 310-217-7579, and all the information will be on the voicemail. If you like, please send $50 to PRI. That's the Prophecy Research Institute, and we're located at twenty two zero seven Hermosa Avenue, H E R M O S A, and that is in Hermosa Beach, California, and the zip code is nine zero two five four. So that's Prophecy Research Institute, two two zero seven Hermosa Avenue, Hermosa Beach, California, nine zero two five four. Or you can call the hotline, which is 310-217-7579. All
+Okay. Once again, it's real easy. It's the Delphi Associates newsletter. For $50, you get twelve issues a year. They're all 12 pages a piece. The newsletter, so it's a good deal. You can call for the information if you like. 310-217-7579. That's 310-217-7579, and all the information will be on the voicemail. If you like, please send $50 to PRI. That's the Prophecy Research Institute, and we're located at twenty two zero seven Hermosa Avenue, H E R M O S A, and that is in Hermosa Beach, California, and the zip code is nine zero two five four. So that's Prophecy Research Institute, two two zero seven Hermosa Avenue, Hermosa Beach, California, nine zero two five four. Or you can call the hotline, which is 310-217-7579.
 
 [02:47:48] Art Bell:  
-Right, I want to ask you a hard question. How long has your newsletter been published?
+All right, I want to ask you a hard question. How long has your newsletter been published?
 
 [02:47:55] Sean David Morton:  
 Since in February, March of 1993.
 
 [02:47:58] Art Bell:  
-Of '93. Yes. All right. That's good because a lot of newsletters, Sean, start up and people subscribe, and six months later they're out of business.
+Of '93?
+
+[02:47:59] Sean David Morton:  
+Yes.
+
+[02:47:59] Art Bell:  
+All right. That's good because a lot of newsletters, Sean, start up and people subscribe, and six months later they're out of business.
 
 [02:48:07] Sean David Morton:  
 Not this one.

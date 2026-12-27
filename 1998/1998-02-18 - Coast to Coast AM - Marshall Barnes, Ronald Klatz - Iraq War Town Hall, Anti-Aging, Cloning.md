@@ -308,19 +308,25 @@ I thought that when I called you, Art, I thought that they were going to lose co
 Marshall, since you're so involved with this, let me ask you a speculative question. The Secretary General of the UN, as you know, is sort of making this last-ditch mission to Baghdad to talk to Saddam. Is it your impression that this is just going through the motions, and we're going to war, or do you think there is a very real possibility that he'll come back with some kind of solution?
 
 [00:33:53] Marshall Barnes:  
-There may be he may come back with some kind of solution. Madeleine Albright though, and Sandy Berger, we kept hinting at it's got to be practically everything we want though. But this is one thing I will remind you is that before I remember early in the Clinton administration, we looked like we were going to go to war against Korea, and we looked like we were going to go to war against Haiti. I mean, we didn't invade Haiti, but it was like it wasn't really a war. I mean, we just kind of went in there. But and then but at the last minute, people came in and kind of like Tate, you know, cooled things out, and we didn't really do that. And so this may be one of the situations where maybe the UN Secretary General can actually accomplish something, maybe. But see, I don't know. After what happened on Columbus Day, Saddam may just laugh at the whole thing, so and just kind of like blow him off.
+There may be he may come back with some kind of solution. Madeleine Albright though, and Sandy Berger, we kept hinting at it's got to be practically everything we want though. But this is one thing I will remind you is that before I remember early in the Clinton administration, we looked like we were going to go to war against Korea, and we looked like we were going to go to war against Haiti, although we did invade Haiti, but it was like it wasn't really a war. I mean, we just kind of went in there. But and then but at the last minute, people came in and kind of like Tate, you know, cooled things out, and we didn't really do that. And so this may be one of the situations where maybe the UN Secretary General can actually accomplish something, maybe. But see, I don't know. After what happened on Columbus today, Saddam may just laugh at the whole thing, so and just kind of like blow him off.
 
 [00:34:44] Art Bell:  
-You're calling it. You're calling it Columbus Day.
+You're calling it. You're calling it Columbus Day?
 
 [00:34:47] Marshall Barnes:  
-Yeah. No, I said after what happened in Columbus.
+Yeah. No, I didn't say- I said, I said after what happened in Columbus today.
 
 [00:34:51] Art Bell:  
-Oh, I see. I've got you.
+Oh, I see. I've got you. Okay.
 
 [00:34:52] Marshall Barnes:  
-Okay. Yeah. Well, after what happened in Columbus Day, Saddam may just kind of blow off the UN Secretary General, and you know, and feel like he doesn't really have to worry about it. But what he should realize is that, you know, Clinton's going to. If Clinton really wants to go ahead and do this and attack Iraq, he'll do it. But I'll tell you something else. A lot of people were afraid of what might happen. If he did do it in terms of other kinds of things that might go into action, like a chain reaction kind of a thing in response to that, like counter terrorism attacks against the United States. Yes. Would any other countries maybe come to Saddam's aid? You know those kind of things. And so, you know, there was a lot of questions about how good of a alliance or coalition do we have this time? Because there's a lot of reports that none of the countries over there near Iraq wanted to do it.
+Yeah. Well, after what happened in Columbus today, Saddam may just kind of blow off the UN Secretary General, and you know, and feel like he doesn't really have to worry about it. But what he should realize is that, you know, Clinton's going to. If Clinton really wants to go ahead and do this and attack Iraq, he'll do it. But I'll tell you something else. A lot of people were afraid of what might happen. If he did do it in terms of other kinds of things that might go into action, like a chain reaction kind of a thing in response to that, like counter terrorism attacks against the United States.
+
+[00:35:30] Art Bell:  
+Yes.
+
+[00:35:31] Marshall Barnes:  
+Would any other countries maybe come to Saddam's aid? You know those kind of things. And so, you know, there was a lot of questions about how good of a alliance or coalition do we have this time? Because there's a lot of reports that none of the countries over there near Iraq wanted to do it.
 
 [00:35:48] Art Bell:  
 Even Qatar has turned us down.

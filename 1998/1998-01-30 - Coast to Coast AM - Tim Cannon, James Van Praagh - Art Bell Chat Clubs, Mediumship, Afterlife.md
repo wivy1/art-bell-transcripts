@@ -734,16 +734,22 @@ All right. You talked about suicide. What about? This is really a hard one. What
 I that I again I hate to refer to it. Why don't I hate? But I refer to that in my book because people have asked me that. But capital punishment.
 
 [00:46:16] Art Bell:  
-Sure. It's not. It's not suicide, or is it?
+Sure. It's not.
+
+[00:46:18] James Van Praagh:  
+And-
+
+[00:46:18] Art Bell:  
+It's not suicide, or is it?
 
 [00:46:20] James Van Praagh:  
-Well, you know, every life should be treated with every life should be treated with love and
+Well, you know, every life should be treated with every life should be treated with love and-
 
-[00:46:28] James Van Praagh:  
-Respect and all that.
+[00:46:28] Art Bell:  
+Respect and all that, yes.
 
 [00:46:29] James Van Praagh:  
-Yes. You bet it should. First of all, we're unleashing an individual. Let's say they're upset that they're going to be dead, which mostly them they would.
+You bet it should. First of all, we're unleashing an individual. Let's say they're upset that they're going to be dead, which mostly them they would.
 
 [00:46:38] Art Bell:  
 Yeah.
