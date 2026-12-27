@@ -1432,7 +1432,7 @@ Protecting your own, which is what I was alluding to earlier. That you know, com
 I've always done that.
 
 [01:25:39] John A. Nolan:  
-Well, not everybody does, you know. And I mean, I'm not here hawking shredders at your local office depot or anything like that. But
+Well, not everybody does, you know. And I mean, I'm not here hawking shredders at your local Office Depot or anything like that. But
 
 [01:25:46] Art Bell:  
 It's a good idea. We could sell a shredder, and I bet we'd. If I had a shredder to offer tonight, I bet I'd sell a zillion of them.

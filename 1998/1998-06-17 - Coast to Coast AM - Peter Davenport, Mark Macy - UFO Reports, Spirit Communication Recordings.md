@@ -176,7 +176,7 @@ Well, it's about time you got Mark Macy on. I sent you a tape a year and a half 
 Well, thank you, Fritz. You're a hero.
 
 [00:31:39] Caller 2 (Fritz):  
-Well, Time Stream. Ask him about Time Stream. What you folks gonna hear tonight is gonna marvel your brains. It's gonna be that in five years you're gonna go to the radio shack buy all the equipment and get in touch with the other side.
+Well, Time Stream. Ask him about Time Stream. What you folks gonna hear tonight is gonna marvel your brains. It's gonna be that in five years you're gonna go to the Radio Shack buy all the equipment and get in touch with the other side.
 
 [00:31:51] Art Bell:  
 Well, it's you know he played me enough on the phone, and I just said you can stop there. This is really interesting. Let's do a program. So.
