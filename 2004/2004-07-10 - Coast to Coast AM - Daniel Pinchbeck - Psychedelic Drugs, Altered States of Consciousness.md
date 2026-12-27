@@ -1937,10 +1937,10 @@ I don't know. I mean, I don't know.
 Honest answer?
 
 [02:49:46] Daniel Pinchbeck:  
-Yeah, maybe twenty, twenty-five. I mean, I'm not, you know, as psychonauts go, I'm not like a huge, you know, exploring machine. I mean, I, you know, I.
+Yeah, maybe 20, 25. I mean, I'm not, you know, as psychonauts go, I'm not like a huge, you know, exploring machine. I mean, I, you know, I.
 
 [02:49:58] Art Bell:  
-Nor are you a virgin, though. I mean, twenty, twenty-five. That's.
+Nor are you a virgin, though. I mean, 20, 25. That's.
 
 [02:50:02] Daniel Pinchbeck:  
 Yeah, something like that.

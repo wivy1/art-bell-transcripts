@@ -137,10 +137,10 @@ Oh yes.
 And-
 
 [00:13:46] Art Bell:  
-How- how did you come up with the- I, I mean, from twelve million to a hundred and something million. How do you make that jump?
+How- how did you come up with the- I, I mean, from 12 million to 100 and something million. How do you make that jump?
 
 [00:13:52] Stephen Quayle:  
-Well, you make that jump when you figure out that the first twelve million number was pretty much based on assuming that there was a 10% usage of weapons.
+Well, you make that jump when you figure out that the first 12 million number was pretty much based on assuming that there was a 10% usage of weapons.
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -179,13 +179,13 @@ Wouldn't it be lower tech to have a surface burst? In other words, go off when y
 Oh yeah, and also you could put that in the back of a pickup and get you know somebody to drive it into town. You know, see that's what people forget. The same thing with ships. You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
 
 [00:15:43] Art Bell:  
-No, then what about the old mutual assured destruction? And indeed, a hundred million dead or better-that's mutual assured destruction, suicidal. They are no matter who launches first, they're not going to be able to win and decapitate the other side. The other side is going to be able to react. There's going to be an exchange, and it is utter, absolute suicide. And by the way, I've seen articles saying that after it's all over, the U.S. would have to go in and clean it all up.
+No, then what about the old mutual assured destruction? And indeed, 100 million dead or better-that's mutual assured destruction, suicidal. They are no matter who launches first, they're not going to be able to win and decapitate the other side. The other side is going to be able to react. There's going to be an exchange, and it is utter, absolute suicide. And by the way, I've seen articles saying that after it's all over, the U.S. would have to go in and clean it all up.
 
 [00:16:11] Stephen Quayle:  
 Well, India doesn't believe it's mutual assured destruction. And for the record, Russia never operated under that principle. Although they never launched on us, there they felt that a nuclear war-I'm saying they felt that it was survivable. That's the Chinese's current statement too in their what are called their white papers. China makes no bones about it. They believe they will basically fight a nuclear war with the United States, and that they will survive.
 
 [00:16:35] Art Bell:  
-Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and a hundred million died, would that be enough for the world to say, "Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
+Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and 100 million died, would that be enough for the world to say, "Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
 
 [00:16:52] Stephen Quayle:  
 I'll tell you why. Because you still have the guy with 10 sheep, and the guy with five sheep, and the guy with 10 sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genies out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-that's

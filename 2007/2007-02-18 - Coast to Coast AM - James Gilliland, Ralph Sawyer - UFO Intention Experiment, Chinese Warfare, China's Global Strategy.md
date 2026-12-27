@@ -1227,10 +1227,10 @@ Yes.
 I had the same thing happen to me when I was seven, and back in 1975. And that's one of the, I think it's an abduction story that happened to me and my sister. You know, I lost time for like a good 12 hours. You know, I'm here in Las Vegas. You know, and that's when the town wasn't very much incorporated, right? Wasn't that large city?
 
 [02:11:02] Art Bell:  
-Yes, I think Las Vegas is now approaching two million, right?
+Yes, I think Las Vegas is now approaching 2 million, right?
 
 [02:11:06] Caller 22:  
-Oh yeah, two million. I'm like I'm over the hump from Pahrump from you. You know, I drive out there to escape the madness of all the pot the populace here.
+Oh yeah, 2 million. I'm like I'm over the hump from Pahrump from you. You know, I drive out there to escape the madness of all the pot the populace here.
 
 [02:11:13] Art Bell:  
 When you get tired of it, send me your toaster, buddy. All right, west of the Rockies, you're on the air.

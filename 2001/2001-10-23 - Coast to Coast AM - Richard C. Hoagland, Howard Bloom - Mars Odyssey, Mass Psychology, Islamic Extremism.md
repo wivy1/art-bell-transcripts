@@ -1073,13 +1073,13 @@ We have to. You implied it before when you talked about complacency. There's an 
 Here's the problem I see, though, Howard. They said it the other day, and I'm paraphrasing, but I'm close. They said We in Islam look forward to dying, as you Americans look forward to living.
 
 [01:42:51] Howard Bloom:  
-That's right. You know they have the vision of paradise. Yeah. If you manage, first of all, if you go down as a martyr, the basic definition of a martyr is somebody who goes down taking out five infidels. And should you be fortunate enough to kill five infidels and then be killed, you go directly to paradise. You do not pass go. You get seventy virgins, and that's.
+That's right. You know they have the vision of paradise. Yeah. If you manage, first of all, if you go down as a martyr, the basic definition of a martyr is somebody who goes down taking out five infidels. And should you be fortunate enough to kill five infidels and then be killed, you go directly to paradise. You do not pass go. You get 70 virgins, and that's.
 
 [01:43:15] Art Bell:  
-You get seventy virgins.
+You get 70 virgins.
 
 [01:43:16] Howard Bloom:  
-Seventy virgins on the spot.
+70 virgins on the spot.
 
 [01:43:18] Art Bell:  
 Now this is the first time I've had any understanding at all for their attitude.
@@ -1091,13 +1091,13 @@ Well, you know that in these strict fundamentalist Islamic societies, men are se
 Oh yeah.
 
 [01:43:39] Howard Bloom:  
-If you offer a 16-year-old or a 26-year-old who's never had access to women who can't even see their faces, seventy virgins on the spot and all of their glorious naked-
+If you offer a 16-year-old or a 26-year-old who's never had access to women who can't even see their faces, 70 virgins on the spot and all of their glorious naked-
 
 [01:43:50] Art Bell:  
 That's a big offer.
 
 [01:43:51] Howard Bloom:  
-Yes, it's a very big offer. Seventy virgins. And if normal life is nothing, I mean,
+Yes, it's a very big offer. 70 virgins. And if normal life is nothing, I mean,
 
 [01:43:55] Art Bell:  
 You have just taught me something. I had no idea. I mean, I had no idea. I thought it was just paradise. Now I didn't exactly know what paradise was. Our paradise doesn't sound like that at all.
@@ -1106,7 +1106,7 @@ You have just taught me something. I had no idea. I mean, I had no idea. I thoug
 No, their paradise is a good deal more lusty.
 
 [01:44:08] Art Bell:  
-We have angels, and we're more cerebral, and we're not physical at all. But in their paradise, they get seventy virgins.
+We have angels, and we're more cerebral, and we're not physical at all. But in their paradise, they get 70 virgins.
 
 [01:44:15] Howard Bloom:  
 That's right.
@@ -1258,7 +1258,7 @@ If not, live for it.
 Well, this is-you know-this is something. This attitude. I mean, I will die. I will die as a warrior and go to heaven.
 
 [01:56:06] Art Bell:  
-My God, seventy virgins.
+My God, 70 virgins.
 
 [01:56:07] Howard Bloom:  
 Well, there's a phrase that goes way, way back. Two phrases that go way, way back in Islamic history. They go back almost 1,400 years, and they are Dar al-Islam and Dar al-Harb. Now, Dar al-Islam means the world of Islam or the world of peace. They're synonymous. Dar al-Harb,
@@ -1369,7 +1369,7 @@ It would be very neat, especially. Well, see, we do have. We are trying to line 
 Oh yeah.
 
 [02:06:21] Howard Bloom:  
-The fundamentalists in his country have been almost ripe. Have been almost ready to take over the country for quite a long time. There are 10,000 madrassas, religious schools, in Pakistan. Those madrassas are called factories, murder factories, because they raise kids with an interpretation of the Koran that tells them the only thing you have to look forward to, and you can look forward to with enormous eagerness, is when you finally get old enough to hold a Kalashnikov in your hand and go into battle and go into martyrdom. In other words, take out five of the enemy, and as a consequence, through your death, go directly to you know what-seventy virgins, et cetera. The number of these people is about to overwhelm the number of people in Pakistan who, again, are the silent-the silenced. They shouldn't be called the silent majority; they are the silenced majority. They've had all of the vocal cords of their spokesman cut, literally sliced.
+The fundamentalists in his country have been almost ripe. Have been almost ready to take over the country for quite a long time. There are 10,000 madrassas, religious schools, in Pakistan. Those madrassas are called factories, murder factories, because they raise kids with an interpretation of the Koran that tells them the only thing you have to look forward to, and you can look forward to with enormous eagerness, is when you finally get old enough to hold a Kalashnikov in your hand and go into battle and go into martyrdom. In other words, take out five of the enemy, and as a consequence, through your death, go directly to you know what-70 virgins, et cetera. The number of these people is about to overwhelm the number of people in Pakistan who, again, are the silent-the silenced. They shouldn't be called the silent majority; they are the silenced majority. They've had all of the vocal cords of their spokesman cut, literally sliced.
 
 [02:07:25] Art Bell:  
 See, we just don't have that kind of will.
@@ -1630,13 +1630,13 @@ All right, good. Because I want to take some calls. So hold it right there. All 
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:24:18] Art Bell:  
-Howard Bloom is a great guest, so we've got to get down in the trenches and think outside of the box. All right, then that seals it. Friday night, Saturday morning, the topic on the program shall be, for all of you, think out of the box. How do we win this war? It's a good question, and it's going. I'm telling you, it's going to get some wild answers. Now, I'm thinking of it myself. Ah. Now they're offering seventy virgins. Suppose we would offer 85 virgins, like of the Virgin Annie, right? How about that? That's out of that's far enough out of the probably too far out of the box, right? In other words, the Christian world couldn't offer 85 virgins. Well, I suppose we could offer them, but we couldn't deliver. I wonder if we could so change Christianity that we would offer 85 virgins on the other side. I don't think so. I'm not so sure we can get that far out of the box. Well, listen, Coast to Coast would like to welcome a new sponsor, Optical. They're sort of a semi-new sponsor now. They're offering two of the best telescopes in the world at the best price in the world. And all my life, I really have wanted to offer a really honkin' telescope to the average person at a really good price. That's what they've done here. These are gigantic telescopes. I'm serious. They're gigantic, six inch diameter and eight inch diameter. And when you look at it you know you feel like you've got an observatory there, and you really do. This is deep space stuff, folks. I really mean it. Distant galaxies, Mars, our planets, the moons around those planets. Literally walking inside the craters on the moon. You know, really serious stuff. The six-inch diameter is $299. The eight inch, and there are not many of those left, is or would be $399. So if you would like to travel into space from the safety of your own backyard, if you would like to teach your children and open their eyes to the wonderment of all that is beyond us, here's your chance. The number is 1-877-633-8235. That's 877-633-8235. They're on the web, like everybody else, at `forthenightsky.com`. That's F-O-R, not the number four. `forthenightsky.com`, or again their number in the morning. This is really worth spending the money on. You know is eight seven seven toll free number 877-633-8235. Now, how would you like to actually get younger? First, feel younger, and then as the months go on with human growth hormone, begin to actually look younger. And in fact, you are getting younger. That's what this is all about. You'll begin to see less wrinkling of your skin. It'll smooth back out again. Your internal organs will begin to regenerate. You'll have a better cholesterol profile, better exercise, better sex, better life, because you're actually getting younger. That's what human growth hormone does, but Ultimate HGH causes you to manufacture more of your own human growth hormone. You are safe. Same stuff, though. Same effects. Want to read about it? We'll include a $20 book with your first order of HGH, free of charge. It's about if you want to try it's about $33 a month. And I'll tell you, if you believe that it does half of what they claim it does, and it does. Boy, is it worth the money? It's Great American Products, and it's real. And the number is 1-800-557-4627. Once again, 1-800-557-4627. Once again, here is Howard Bloom. Hi, Howard.
+Howard Bloom is a great guest, so we've got to get down in the trenches and think outside of the box. All right, then that seals it. Friday night, Saturday morning, the topic on the program shall be, for all of you, think out of the box. How do we win this war? It's a good question, and it's going. I'm telling you, it's going to get some wild answers. Now, I'm thinking of it myself. Ah. Now they're offering 70 virgins. Suppose we would offer 85 virgins, like of the Virgin Annie, right? How about that? That's out of that's far enough out of the probably too far out of the box, right? In other words, the Christian world couldn't offer 85 virgins. Well, I suppose we could offer them, but we couldn't deliver. I wonder if we could so change Christianity that we would offer 85 virgins on the other side. I don't think so. I'm not so sure we can get that far out of the box. Well, listen, Coast to Coast would like to welcome a new sponsor, Optical. They're sort of a semi-new sponsor now. They're offering two of the best telescopes in the world at the best price in the world. And all my life, I really have wanted to offer a really honkin' telescope to the average person at a really good price. That's what they've done here. These are gigantic telescopes. I'm serious. They're gigantic, six inch diameter and eight inch diameter. And when you look at it you know you feel like you've got an observatory there, and you really do. This is deep space stuff, folks. I really mean it. Distant galaxies, Mars, our planets, the moons around those planets. Literally walking inside the craters on the moon. You know, really serious stuff. The six-inch diameter is $299. The eight inch, and there are not many of those left, is or would be $399. So if you would like to travel into space from the safety of your own backyard, if you would like to teach your children and open their eyes to the wonderment of all that is beyond us, here's your chance. The number is 1-877-633-8235. That's 877-633-8235. They're on the web, like everybody else, at `forthenightsky.com`. That's F-O-R, not the number four. `forthenightsky.com`, or again their number in the morning. This is really worth spending the money on. You know is eight seven seven toll free number 877-633-8235. Now, how would you like to actually get younger? First, feel younger, and then as the months go on with human growth hormone, begin to actually look younger. And in fact, you are getting younger. That's what this is all about. You'll begin to see less wrinkling of your skin. It'll smooth back out again. Your internal organs will begin to regenerate. You'll have a better cholesterol profile, better exercise, better sex, better life, because you're actually getting younger. That's what human growth hormone does, but Ultimate HGH causes you to manufacture more of your own human growth hormone. You are safe. Same stuff, though. Same effects. Want to read about it? We'll include a $20 book with your first order of HGH, free of charge. It's about if you want to try it's about $33 a month. And I'll tell you, if you believe that it does half of what they claim it does, and it does. Boy, is it worth the money? It's Great American Products, and it's real. And the number is 1-800-557-4627. Once again, 1-800-557-4627. Once again, here is Howard Bloom. Hi, Howard.
 
 [02:28:39] Howard Bloom:  
 Hi, Art.
 
 [02:28:41] Art Bell:  
-I mean that's pretty far out of the box, huh? Eighty-five virgins, and we really we couldn't do that.
+I mean that's pretty far out of the box, huh? 85 virgins, and we really we couldn't do that.
 
 [02:28:46] Howard Bloom:  
 Well, you were you brought up something which I think is very important, and it's this feeling of enormous frustration and resignation over the fact that, or discouragement,
