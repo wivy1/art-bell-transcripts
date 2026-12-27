@@ -1100,10 +1100,22 @@ Oh no, I think it's a good one. I've been saying that for a long time.
 I, my people, I am a result of a group of people who blindly accepted the benevolence and assumed that they were all here for our own benefit. So please let us be cautious. Let us be careful. Let us not go in. As you would not accept everybody who shows up your door, you would not welcome them in and open your life up to them. Let us please, with caution.
 
 [02:06:40] Art Bell:  
-Well, remember the white guys who showed up on the East Coast. There you go, and their unidentified floating objects. card line, you're on the air with Robert Morning Sky. Hello.
+Well, remember the white guys who showed up on the East Coast.
+
+[02:06:43] Robert Morning Sky:  
+There you go, and their unidentified floating objects.
+
+[02:06:46] Art Bell:  
+Wildcard line, you're on the air with Robert Morning Sky. Hello.
 
 [02:06:49] Caller 9:  
-Hello there, Mr. Morning Sky, and much admiration for you and Mr. Bell. Thank you, sir. Last week on Art Bell show, he was interviewing Richard Hoagland, and Ed Dames sent in a fax, and I believe he said that he thought that this comet would split in two.
+Hello there, Mr. Morning Sky, and much admiration for you and Mr. Bell.
+
+[02:06:56] Robert Morning Sky:  
+Thank you, sir.
+
+[02:06:57] Caller 9:  
+Last week on Art Bell show, he was interviewing Richard Hoagland, and Ed Dames sent in a fax, and I believe he said that he thought that this comet would split in two.
 
 [02:07:10] Art Bell:  
 Yes.

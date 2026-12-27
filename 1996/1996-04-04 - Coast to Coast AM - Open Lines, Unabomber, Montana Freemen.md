@@ -317,87 +317,93 @@ You think as time goes on, the danger of it turning out poorly increases?
 Yes. And the reason is, I don't think our government or any of our foreign policy people, when we're dealing with other countries, puts themselves in the other person's position enough. It's one thing to understand philosophy; it's another thing to vision yourself sitting in their spot. What would you do? And if I were the Freemen, I'd be plotting away number one to not lose any political points when this ends, no matter what, and then worry about my own survival second. You know, they want to win the public opinion battle first, and the longer this goes on, the more they're going to have to become martyrs.
 
 [00:38:18] Art Bell:  
-All right. Well, I appreciate your call, but their actions may preclude any possibility of their generally winning the public's approval. And by that, I mean the so-called Freemen have taken actions that I think have already pretty much condemned them in the eyes of the public and precluded support, even from militia groups around the country. I think everybody stood back from this one, took a fair look at what was going on, and said, "Hey, this is not Waco. This is not Ruby Ridge. This is a very different situation, and I and I I do believe that people listen to a couple or three days of calls that we took the pains to get here from people in Montana trying to find out the unscreened truth for you about you know what's going on there, and I think it had an effect on our international line. You're on the air. Good morning.
+All right. Well, I appreciate your call, but their actions may preclude any possibility of their generally winning the public's approval. And by that, I mean the so-called Freemen have taken actions that I think have already pretty much condemned them in the eyes of the public and precluded support, even from militia groups around the country. I think everybody stood back from this one, took a fair look at what was going on, and said, "Hey, this is not Waco. This is not Ruby Ridge. This is a very different situation, and I and I I do believe that people listen to a couple or three days of calls that we took the pains to get here from people in Montana trying to find out the unscreened truth for you about you know what's going on there, and I think it had an effect. On our international line, you're on the air. Good morning.
 
-[00:39:24] Caller 6 (Miss Yang):  
-Good morning. This is no, I should say good afternoon. This is Miss Yang calling from Shenzhen, China.
+[00:39:24] Caller 6 (Yang):  
+Good morning. This is- no, I should say good afternoon. This is Yang calling from Shenzhen, China.
 
 [00:39:30] Art Bell:  
 From Shenzhen?
 
-[00:39:31] Caller 6 (Miss Yang):  
+[00:39:31] Caller 6 (Yang):  
 Hello.
 
 [00:39:32] Art Bell:  
 Yes. Hello. From Shenzhen, China.
 
-[00:39:34] Caller 6 (Miss Yang):  
+[00:39:34] Caller 6 (Yang):  
 Yes.
 
 [00:39:35] Art Bell:  
 Oh my. Welcome. Welcome to the program.
 
-[00:39:38] Caller 6 (Miss Yang):  
+[00:39:38] Caller 6 (Yang):  
 Yeah, I learned this from a friend of mine in Sacramento.
 
 [00:39:41] Art Bell:  
 Yes.
 
-[00:39:42] Caller 6 (Miss Yang):  
-And she told me that that the host is Art Bell. Art Bell.
+[00:39:42] Caller 6 (Yang):  
+And she told me that the host is Art Bell. Are you Art Bell?
 
 [00:39:48] Art Bell:  
 Yes, my name is Art Bell, and you are now on the air all over America and the world.
 
-[00:39:53] Caller 6 (Miss Yang):  
+[00:39:53] Caller 6 (Yang):  
 Oh, yeah. That's that's the this is the chance I'm going to be a star. I'm a star, right?
 
 [00:39:59] Art Bell:  
 You are a star now. Yes. What would you like to say to the world?
 
-[00:40:02] Caller 6 (Miss Yang):  
+[00:40:02] Caller 6 (Yang):  
 Wow. I don't know. I just have no idea. No idea at all about your radio station. But the first thing I like to say is I like to say hello to my friend in Sacramento. Her name is Beth.
 
 [00:40:18] Art Bell:  
 Okay.
 
-[00:40:19] Caller 6 (Miss Yang):  
+[00:40:19] Caller 6 (Yang):  
 She's located in Citrus Heights.
 
 [00:40:20] Art Bell:  
 Yes, you said hello to Beth in Sacramento.
 
-[00:40:23] Caller 6 (Miss Yang):  
+[00:40:23] Caller 6 (Yang):  
 Yeah, Beth in Sacramento, Citrus Heights.
 
 [00:40:26] Art Bell:  
 I also, you know, I was in your city about one year ago.
 
-[00:40:31] Caller 6 (Miss Yang):  
+[00:40:31] Caller 6 (Yang):  
 Oh, I heard that because my friend wrote me a letter, and she told me that you are in the last year, right?
 
 [00:40:39] Art Bell:  
 Yes.
 
-[00:40:40] Caller 6 (Miss Yang):  
+[00:40:40] Caller 6 (Yang):  
 Oh, I just-I think you still have some very, very fresh memory of my city, and just like the memory I have of your city.
 
 [00:40:50] Art Bell:  
 Ah yes, your city was amazing. So many trucks, so much economic activity going on.
 
-[00:40:58] Caller 6 (Miss Yang):  
+[00:40:58] Caller 6 (Yang):  
 Ah ha! You know, when I was in Sacramento, and that was some years ago, I was-I was at school there, and I was at a conjunction of the streets, and I was counting the cars. There was cars going,
 
 [00:41:16] Art Bell:  
-My friend. Listen to me. Listen to me for a moment. I have a break for the news. Will you call me back after the news? And
+Listen, my friend. Listen to me.
 
-[00:41:24] Caller 6 (Miss Yang):  
-How long will that be?
+[00:41:18] Caller 6 (Yang):  
+Uh-huh?
+
+[00:41:19] Art Bell:  
+Oh, listen to me for a moment. I have a break for the news. Will you call me back after the news?
+
+[00:41:24] Caller 6 (Yang):  
+And how long will that be?
 
 [00:41:25] Art Bell:  
 About five minutes.
 
-[00:41:27] Caller 6 (Miss Yang):  
+[00:41:27] Caller 6 (Yang):  
 Okay.
 
 [00:41:28] Art Bell:  

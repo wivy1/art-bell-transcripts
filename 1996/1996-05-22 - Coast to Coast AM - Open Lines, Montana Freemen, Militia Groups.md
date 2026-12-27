@@ -292,10 +292,16 @@ Local level. We've got it's a rural county where we live here, very small town, 
 Yes, sir.
 
 [00:34:45] Caller 5 (Harold):  
-And they're trying to copy from the big cities. They're putting every kind of regulation on anything and everything you can't. So they got a zoning commission. You can't build what you want to build on your own property till they until they okay it. Then you got to have a permit then to do it, and then you got to have your property perked tested for a septic tank and all that, and they got to inspect all that.
+And they're trying to copy from the big cities. They're putting every kind of regulation on anything and everything you can't. So they got a zoning commission. You can't build what you want to build on your own property till they until they okay it. Then you got to have a permit then to do it, and then you got to have your property perc-tested for a septic tank and all that,
 
 [00:35:14] Art Bell:  
-But you know there are reasons for that. other words, sir, when you, for example, let's take both instances, all right? Protest. Let's say that you're going to have a septic tank. A community, in its own interest, lays down rules that this man complained about, and people are frustrated by them. But really, now, do you want to drink groundwater contaminated with somebody else's fecal matter? I don't think so. I don't think so anyway. I certainly don't. And so you've got to pay attention to how many of these ground dispersing septic tanks you want to have, and the test is to ensure that you are not consuming wastes, human wastes that have gone through the ground. So, see, to me that makes sense. It's not outrageous. It's for the public health. Now, I know governments go too far. Some covenants and restrictions go too far, and they make people angry. We worry about one little turtle. Turtle lands is in the wrong place on your land. You're a cook, man. You paid for that land, and now you can't use it. So there's some insanity going on. I understand that frustration, and government has gone too far. But the people who are now getting to the point where they're going to pick up guns are dead wrong, dead wrong, in a literal and probably literal and certainly metaphorical sense. West of the Rockies, you're on the air.
+I know.
+
+[00:35:14] Caller 5 (Harold):  
+And they got to inspect all that.
+
+[00:35:14] Art Bell:  
+But you know there are reasons for that. In other words, sir, when you, for example, let's take both instances, all right? Perc test. Let's say that you're going to have a septic tank. A community, in its own interest, lays down rules that this man complained about, and people are frustrated by them. But really, now, do you want to drink groundwater contaminated with somebody else's fecal matter? I don't think so. I don't think so anyway. I certainly don't. And so you've got to pay attention to how many of these ground dispersing septic tanks you want to have, and the test is to ensure that you are not consuming wastes, human wastes that have gone through the ground. So, see, to me that makes sense. It's not outrageous. It's for the public health. Now, I know governments go too far. Some covenants and restrictions go too far, and they make people angry. We worry about one little turtle. Turtle lands is in the wrong place on your land. You're a cook, man. You paid for that land, and now you can't use it. So there's some insanity going on. I understand that frustration, and government has gone too far. But the people who are now getting to the point where they're going to pick up guns are dead wrong, dead wrong, in a literal and probably literal and certainly metaphorical sense. West of the Rockies, you're on the air.
 
 [00:37:14] Caller 6:  
 Hey.

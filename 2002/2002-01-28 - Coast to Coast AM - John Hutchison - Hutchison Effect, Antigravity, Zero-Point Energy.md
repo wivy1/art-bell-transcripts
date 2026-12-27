@@ -371,7 +371,13 @@ We just put out X band radar at oh maybe roughly ten to, as I recall, a hundred 
 Good Lord, you had a whole soup of things, electromagnetic and otherwise, going on in there.
 
 [00:16:06] John Hutchison:  
-Quite a bit. I had at least in equipment weight from that time period by the moving company, twenty-two tons of stuff. Well, that's twenty-two tons. Twenty-two tons. I peaked up at that level. Had so many different other, also other experiments running too.
+Quite a bit. I had at least in equipment weight from that time period by the moving company, twenty-two tons of stuff. Well, that's-
+
+[00:16:16] Art Bell:  
+Twenty-two tons?
+
+[00:16:18] John Hutchison:  
+Twenty-two tons. I peaked up at that level. Had so many different other, also other experiments running too.
 
 [00:16:26] Art Bell:  
 John, if I might ask, equipment of this magnitude would take some amount of financing to put together.

@@ -1699,10 +1699,10 @@ No, actually, actually, let me tell you, it's not true. It's going the other way
 Tell that to the black landscaper from New Orleans, or the man in our community here who lost his airplane, totally innocent. Tell all. Tell that to the man in Malibu who lost his life.
 
 [02:13:28] Art Bell:  
-Ah, you mean the drug raid? Yeah. well,
+Ah, you mean the drug raid? Yeah. Well,
 
 [02:13:30] Caller 24 (BJ):  
-We we cannot trust.
+Yeah, we cannot trust.
 
 [02:13:32] Art Bell:  
 Citing, but yeah, but citing a couple of aberrant, terrible things that occurred don't make the argument to stop all laws against drugs. I mean, please, please, police make, sir, police make mistakes. All right, in the enforcement of all kinds of laws, they're human; they make mistakes. But citing a couple of aberrant things does not make a case for getting rid of the laws.

@@ -899,16 +899,28 @@ Right, right. But what I could see, it was huge.
 Any details you were able to make out at all? Was it just a giant empty room?
 
 [00:35:56] Deek Richards:  
-No, well, no, it wasn't empty. I mean, there was plainly machinery in there, some kind of machinery. That's what I'm saying is that there was some kind of machinery in there. All right. Yeah, I'm lost for my vocabulary again.
+No, well, no, it wasn't empty. I mean, there was plainly machinery in there, some kind of machinery. That's what I'm saying is that there was some kind of machinery in there.
+
+[00:36:07] Art Bell:  
+All right.
+
+[00:36:07] Deek Richards:  
+Yeah, I'm lost for my vocabulary again. And-
 
 [00:36:10] Art Bell:  
-And that's all right. So,
+That's all right. So, machinery.
 
 [00:36:12] Deek Richards:  
-No grinding gears or anything like that. But it was just- it looked like just an engine room, just an engine room with a face on it. Okay. What I'm talking about, by the face, about a bulkhead, maybe. There you go. A bulkhead.
+No grinding gears or anything like that. But it was just- it looked like just an engine room.
+
+[00:36:19] Art Bell:  
+Okay.
+
+[00:36:19] Deek Richards:  
+Just an engine room with a face on it. Okay. What I'm talking about, by the face, about a bulkhead, maybe. There you go. A bulkhead.
 
 [00:36:29] Art Bell:  
-A bulkhead. All right.
+Right. A bulkhead. All right.
 
 [00:36:30] Deek Richards:  
 Right. Okay. And then at the edge of the bulkhead, there was this machinery. Okay. And it was like I've never seen nothing like this before in my whole entire life. I mean, you know, it didn't resemble a 454 Chevy. I'm trying to keep my sense of humor here.

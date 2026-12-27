@@ -1772,7 +1772,13 @@ Yes, I have.
 Wow.
 
 [01:53:52] Caller 8:  
-It was in San Antonio. And? And it's on the south side of on the south side of San Antonio and the.
+It was in San Antonio.
+
+[01:53:53] Art Bell:  
+And?
+
+[01:53:54] Caller 8:  
+And it's on the south side of San Antonio in the, um, predominantly Hispanic district.
 
 [01:53:57] Art Bell:  
 Yeah. Okay, but what about how about ma'am? How about the handprints?
