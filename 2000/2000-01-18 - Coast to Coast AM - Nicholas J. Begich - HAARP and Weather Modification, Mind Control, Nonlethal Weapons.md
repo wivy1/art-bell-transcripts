@@ -130,13 +130,19 @@ I know Nick is a good friend of the doctor. I know the doctor also, and he has b
 With respect to what project?
 
 [00:17:33] Caller 2 (Robert):  
-To a major breakthrough with health. All right. Yeah. All
+To a major breakthrough with health, and-
+
+[00:17:38] Art Bell:  
+All right.
+
+[00:17:39] Caller 2 (Robert):  
+Yeah.
 
 [00:17:40] Art Bell:  
-Right. We'll ask him about it. Thank you. All
+All right. We'll ask him about it. Thank you.
 
 [00:17:41] Caller 2 (Robert):  
-Right.
+All right.
 
 [00:17:42] Art Bell:  
 Take care. All right. Bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.

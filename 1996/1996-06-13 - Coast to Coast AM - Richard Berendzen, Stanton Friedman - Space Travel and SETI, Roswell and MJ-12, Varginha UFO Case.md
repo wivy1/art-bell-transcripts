@@ -2111,13 +2111,25 @@ All right. Does all that help you?
 That sure did, and I'm hoping to get my hands on this, and if I can possibly get it, do some translation into English on it, also make it available to other people.
 
 [03:10:51] Art Bell:  
-I would love that. You get it to me, we'll get it on the website. All right. Certainly
+I would love that.
+
+[03:10:51] Stanton Friedman:  
+Okay.
+
+[03:10:52] Art Bell:  
+You get it to me, we'll get it on the website. All right?
 
 [03:10:54] Caller 9:  
-Will. Thank you, Art. Great. Good
+Certainly will. Thank you, Art.
 
-[03:10:55] Art Bell:  
-Evening. Right. Thank you. West of the Rockies, you're on the air with Stanton Friedman. Hello.
+[03:10:55] Stanton Friedman:  
+Great.
+
+[03:10:55] Caller 9:  
+Good evening.
+
+[03:10:56] Art Bell:  
+Right. Thank you. West of the Rockies, you're on the air with Stanton Friedman. Hello.
 
 [03:11:00] Caller 10 (Doug):  
 Hello, Art. I tell you what, this is fate that I actually got through to you. I've called so many times. This is Doug.

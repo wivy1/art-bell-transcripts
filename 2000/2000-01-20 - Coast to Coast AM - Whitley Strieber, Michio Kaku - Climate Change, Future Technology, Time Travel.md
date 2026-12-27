@@ -305,23 +305,26 @@ And for a while, the traffic from China got pretty sparse. But I mean, they're e
 [00:26:43] Michio Kaku:  
 They did not succeed. And the same thing in France, by the way. You know, my book hit hit hit Paris just a few months ago, and the French wanted to keep the internet out of France because there were too many English webpages around.
 
+[00:26:56] Art Bell:  
+Yeah, figures.
+
 [00:26:56] Michio Kaku:  
 But then they realized that they're going to be poor in the 21st century without the internet. Now they say that let us create French web pages to compete with English web pages, right?
 
 [00:27:07] Art Bell:  
-Yeah,
+Yeah, that's the French all right.
 
 [00:27:08] Michio Kaku:  
-That's a French
-
-[00:27:08] Art Bell:  
-Going
-
-[00:27:09] Michio Kaku:  
-On.
+There's a lot of scurrying going on.
 
 [00:27:09] Art Bell:  
-Some things never change. Right. French have always been that way.
+Some things never change.
+
+[00:27:11] Michio Kaku:  
+Right.
+
+[00:27:11] Art Bell:  
+French have always been that way.
 
 [00:27:12] Michio Kaku:  
 Right, but you see, prosperity in the future is going to be linked to the internet. All scientists are on the internet. All engineers, all technicians, we're all wired up because of course, we created it, the internet to begin with, right? 
@@ -1444,10 +1447,10 @@ Determine wars on the basis of storms. You bet. But global warming is such a hum
 Ah, well, very gradually.
 
 [01:51:59] Michio Kaku:  
-Very
+Very gradually.
 
 [01:51:59] Art Bell:  
-Gradually. What do you actually think the odds are of our moving to these other sources of energy before the last of the oil commercially viable is brought from the ground?
+What do you actually think the odds are of our moving to these other sources of energy before the last of the oil commercially viable is brought from the ground?
 
 [01:52:12] Michio Kaku:  
 Okay. Well, first of all, we're never going to run out of oil, but the price of oil will simply rise as we run out of easily accessible oil.

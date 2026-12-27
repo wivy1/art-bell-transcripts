@@ -2643,31 +2643,34 @@ If they were to completely make tobacco in America illegal, and it was an illega
 It would considerably tear this town apart where I'm living at, because at least the majority, if not more than half of this town, is basically raised or gets a lot of money from tobacco.
 
 [02:22:16] Art Bell:  
-And
+Mm-hmm.
 
 [02:22:18] Caller 37 (Jim):  
-That's
-
-[02:22:19] Caller 37 (Jim):  
-All I can say about that. As far as Clinton, he's getting carried away. He's going too far to the extreme, and he needs to change his policies because about fall last year, that's when they burned the first lady, or at least a mannequin of the first lady in this town.
+And that's all I can say about that. As far as Clinton, he's getting carried away. He's going too far to the extreme, and he needs to change his policies because about fall last year, that's when they burned the first lady, or at least a mannequin of the first lady in this town.
 
 [02:22:37] Art Bell:  
-Burned
+Burned her-
 
 [02:22:38] Caller 37 (Jim):  
-Her, burned
+They didn't like it too-
 
 [02:22:39] Art Bell:  
-Her in effigy.
+Burned her in effigy.
 
 [02:22:40] Caller 37 (Jim):  
 Right. There you go.
 
 [02:22:41] Art Bell:  
-So the Clintons are not real popular right now in Kentucky. No,
+So the Clintons are not real popular right now in Kentucky.
 
 [02:22:46] Caller 37 (Jim):  
-They're not. As far as Kentucky, you know, and as I'm a registered Democrat, I registered Democrat when I turned 18.
+No, they're not.
+
+[02:22:47] Art Bell:  
+Mm-hmm.
+
+[02:22:49] Caller 37 (Jim):  
+As far as Kentucky, you know, and as I'm a registered Democrat, I registered Democrat when I turned 18.
 
 [02:22:55] Art Bell:  
 Ah,

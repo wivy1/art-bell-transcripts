@@ -1634,16 +1634,22 @@ Going back now to my guests, gentlemen. I think that based on what we've just he
 Yes, that'd be fine with me. I would. I'd be interested. The problem is you have to pick which part of NASA and what they're responsible for. The only guy who's really responsible for everything is Dan Goldin.
 
 [02:13:12] Art Bell:  
-Well, then let's invite Dan
+Well, then let's invite Dan Goldin.
 
 [02:13:14] Richard C. Hoagland:  
-Goldin. All right. Now, Dan Goldin has said on the record at the Freedom Foundation that Cydonia is going to be re-imaged if they can, because of public interest.
+All right. Now, Dan Goldin has said on the record at the Freedom Foundation that Cydonia is going to be re-imaged if they can, because of public interest.
 
 [02:13:24] Art Bell:  
 Yes.
 
 [02:13:24] Richard C. Hoagland:  
-If our audience out there tonight really wants Dan Goldin on your show, addressing this audience with all the reasons that he thinks it should be done and what he's doing to make sure it's going to happen.
+If our audience out there tonight really wants Dan Goldin on your show,
+
+[02:13:31] Art Bell:  
+Mm-hmm.
+
+[02:13:31] Richard C. Hoagland:  
+addressing this audience with all the reasons that he thinks it should be done and what he's doing to make sure it's going to happen.
 
 [02:13:39] Art Bell:  
 Here goes his fax
@@ -1655,19 +1661,31 @@ Machine again. Exactly, they should fax him at.
 Shall we give out the number?
 
 [02:13:45] Art Bell:  
-Oh yeah, sure. It's a. I should tell everybody it's a public fax machine, so don't don't you
+Oh yeah, sure.
+
+[02:13:46] Richard C. Hoagland:  
+All right.
+
+[02:13:46] Art Bell:  
+It's a- I should tell everybody it's a public fax machine, so don't don't you
 
 [02:13:50] Richard C. Hoagland:  
-For it. You paid for it. You are paying for the fax paper.
+For it. You paid for it.
+
+[02:13:51] Art Bell:  
+Right.
+
+[02:13:51] Richard C. Hoagland:  
+You even are paying for the fax paper.
 
 [02:13:52] Art Bell:  
 Right.
 
 [02:13:53] Richard C. Hoagland:  
-202-358-2810. All
+202-358-2810.
 
 [02:13:58] Art Bell:  
-Right, I'll give it again, Richard. He said because of the public interest. The debate that I would like to have here with you, reason fellows, is not public interest, but scientific reasoning, and in other words, a reason, scientifically. Forget the public interest. The face looks cool. Everybody wants to know more about it, whether it's real or artificial, whatever. But I asked Tom Van Flandern a little while ago: Is there any place more interesting on Mars to go to or to look at? And he said no. So that's a scientific answer. It has nothing to do right now with public interest. It's science. So if we have a debate, let's have it about science with Dan Goldin. Does that make sense?
+All right, I'll give it again, Richard. He said because of the public interest. The debate that I would like to have here with you, reason fellows, is not public interest, but scientific reasoning, and in other words, a very compelling reason, scientifically. Forget the public interest. The face looks cool. Everybody wants to know more about it, whether it's real or artificial, whatever. But I asked Tom Van Flandern a little while ago: Is there any place more interesting on Mars to go to or to look at? And he said no. So that's a scientific answer. It has nothing to do right now with public interest. It's science. So if we have a debate, let's have it about science with Dan Goldin. Does that make sense?
 
 [02:14:44] Richard C. Hoagland:  
 Well, the person to then have that debate with, and Tom, again, correct me if I'm wrong, would be Michael Malin. Mike Malin is the sole arbiter of where that camera is pointed and what it prioritizes and what data is acquired.

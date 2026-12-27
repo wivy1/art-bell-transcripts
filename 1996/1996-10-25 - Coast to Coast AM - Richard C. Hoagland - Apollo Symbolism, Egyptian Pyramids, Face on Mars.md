@@ -1751,19 +1751,31 @@ How is anybody going to be caught unless there's a presence there?
 There will be.
 
 [01:54:40] Art Bell:  
-Well, maybe there will be. Look at your invitation. It's in tatters. It's absolutely -
+Well, maybe there will be. Look at your invitation. It's in
+
+[01:54:43] Richard C. Hoagland:  
+No, no, no.
+
+[01:54:43] Art Bell:  
+tatters. It's absolutely -
 
 [01:54:44] Richard C. Hoagland:  
-It's not my invitation. I don't have to be there. Remember, we have sources everywhere,
+It's not my invitation. I don't have to be there, remember? We have sources everywhere.
 
 [01:54:49] Art Bell:  
-Even
+Well,
 
 [01:54:49] Richard C. Hoagland:  
-Egypt.
+Even in Egypt.
 
 [01:54:50] Art Bell:  
-Well, I'll tell you, I'll tell you, and the audience at the same time that the information out of Giza, and I have more than just you, is shut down. There's no talking coming out of Giza right now.
+Well, I'll tell you,
+
+[01:54:50] Richard C. Hoagland:  
+Enough said.
+
+[01:54:51] Art Bell:  
+I'll tell you, and the audience at the same time that the information out of Giza, and I have more than just you, is shut down. There's no talking coming out of Giza right now.
 
 [01:55:05] Richard C. Hoagland:  
 Anyway,

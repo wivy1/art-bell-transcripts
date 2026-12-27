@@ -943,28 +943,34 @@ Well, no, I'm saying, how do you perceive them in this other in your spiritual r
 Well,
 
 [01:17:01] Caller 7 (Ron):  
-As you're in your, I call the subspace. Okay, all
+As you're in your- I call the subspace.
 
 [01:17:03] Michael Newton:  
-Right, let's talk about that for a minute, Ron. People who are in a soul state are able to assume any shape, form they wish. It's incredible. I describe this in the book as to why people assume certain bodies that they particularly like in certain lives, and if they meet someone from an existence that's just ended, they will assume the appearance of that person. So they're all recognizable, Ron. But even if they didn't, the mental telepathy that exists up there is instantaneous. You can look at a light form and you know immediately who that is. You don't need them to be in a physical form to tell that. But there's a lot of joyfulness in the spirit world. There's a lot of humor, and people often assume, you know, physical features that they had in their previous lives in order to entertain each other. So it's a fun thing to talk to people about Ron, but you have no fears of missing someone that you've known before when you're in a spiritual state.
+Okay. All right, let's talk about that for a minute, Ron. People who are in a soul state are able to assume any shape, form they wish. It's incredible. I describe this in the book as to why people assume certain bodies that they particularly like in certain lives, and if they meet someone from an existence that's just ended, they will assume the appearance of that person. So they're all recognizable, Ron. But even if they didn't, the mental telepathy that exists up there is instantaneous. You can look at a light form and you know immediately who that is. You don't need them to be in a physical form to tell that. But there's a lot of joyfulness in the spirit world. There's a lot of humor, and people often assume, you know, physical features that they had in their previous lives in order to entertain each other. So it's a fun thing to talk to people about Ron, but you have no fears of missing someone that you've known before when you're in a spiritual state.
 
 [01:18:05] Art Bell:  
-I am pleased to hear that in the spirit world there is humor. If there isn't, I'm in big trouble. I'll tell you that right now. Where do you go from here? You've written Journey of Souls. It's available now. One eight hundred the Moon is the number to get it. Are you going to write another book? Are you
+I am pleased to hear that in the spirit world there is humor. If there isn't, I'm in big trouble. I'll tell you that right now. Where do you go from here? You've written Journey of Souls. It's available now. One eight hundred the Moon is the number to get it. Are you going to write another book? Are you gonna-
 
 [01:18:21] Michael Newton:  
-Well? You know, for a long time I said Art that I would never do another book, and I frankly will never. I mean, I've done my my legacy is here. I've written the foundational work on what goes on between lives. What I may do is is a wrap up in the next year or two of book that that covers some of the issues that I've covered maybe here tonight on your show in a little more detail than what I've covered in the book, but so there may be another book, but there'll never be a third one. I can tell you that.
+Well, you know, for a long time I said Art that I would never do another book, and I frankly will never. I mean, I've done my my legacy is here. I've written the foundational work on what goes on between lives. What I may do is is a wrap up in the next year or two of book that that covers some of the issues that I've covered maybe here tonight on your show in a little more detail than what I've covered in the book, but so there may be another book, but there'll never be a third one. I can tell you that.
 
 [01:18:53] Art Bell:  
-Well, I'll tell you something. I wrote a book too, and I said I will never ever write another book. It's like having a baby or something. Oh
+Well, I'll tell you something. I wrote a book too, and I said I will never ever write another book. It's like having a baby or something.
 
 [01:19:00] Michael Newton:  
-Yeah,
+Oh yeah.
 
 [01:19:00] Art Bell:  
-God, it's painful. But but then eventually the mind begins to come around. It's sort of a strange thing, and who knows? Anyway, doctor, it has been such a pleasure. We're out of time. For me too. You've been a great guest, and I'm sure you'll sell a gazillion books, my friend. You take care, and thanks
+God, it's painful. But but then eventually the mind begins to come around. It's sort of a strange thing, and who knows? Anyway, doctor, it has been such a pleasure. We're out of time.
+
+[01:19:10] Michael Newton:  
+For me too.
+
+[01:19:11] Art Bell:  
+You've been a great guest, and I'm sure you'll sell a gazillion books, my friend. You take care, and we'll-
 
 [01:19:17] Michael Newton:  
-So much for having me on your show, Art.
+Thanks so much for having me on your show, Art.
 
 [01:19:19] Art Bell:  
 Be assured of one thing: we will, at some future date, have you back.
