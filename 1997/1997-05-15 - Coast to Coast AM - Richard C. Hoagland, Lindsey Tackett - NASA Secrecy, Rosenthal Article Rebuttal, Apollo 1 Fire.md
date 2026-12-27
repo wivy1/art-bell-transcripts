@@ -1070,7 +1070,7 @@ That's right. That's that's
 Exactly in this case because sometimes of the excruciating experience I put your audience through. There's an awful lot of people in America who know exactly and remember exactly what I say, what I believe, what I distrust, what I suspect, what I will not put confidentiality. In other words, I try to stick to the facts. This article is such a blatant contradiction of the experience of your audience in terms of our discussions that it really does make a wonderful test case for the biases. Even if we didn't have Lindsey Tackett's reporting, that in fact Mr. Rosenthal is not only free with his opinions, he is proud of his opinions in his reporting. This is very strange.
 
 [01:41:00] Art Bell:  
-No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. "Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo One, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is CBC.
+No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. "Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo 1, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is CBC.
 
 Attend to the letter I already read. A letter, I guess, a news article by Mrs. Grissom, and then I've got a letter for Richard, and we'll go back to the Rosenthal piece.
 
@@ -1087,7 +1087,7 @@ Back to Richard C. Hoagland in Manhattan, where as usual it's getting pretty lat
 Well, but remember, it's not me making it; it's Betty Grissom.
 
 [01:45:08] Art Bell:  
-Well, no, Betty Grissom did not say that, Richard. She said that the investigation of the Apollo One fire was "quote a cover up from the very beginning." End quote. Now that doesn't say it was murder.
+Well, no, Betty Grissom did not say that, Richard. She said that the investigation of the Apollo 1 fire was "quote a cover up from the very beginning." End quote. Now that doesn't say it was murder.
 
 [01:45:20] Richard C. Hoagland:  
 Well, wait a minute. What are they covering up?
@@ -1159,7 +1159,7 @@ All right. Okay. For thousands of years, we've been using the sky as our first c
 Yes, we've covered this.
 
 [01:48:33] Richard C. Hoagland:  
-Based on this clock. Well, but what that is is an incredible indictment of a plan to this. Accidents don't happen according to plan, Art. is a plan. So when I found the Apollo fire occurred exactly according to this plan, for me that's almost all they had to write. It means that somebody, according to this ritual pattern, wanted those men to die, not because they had it in for those men, but because if those men died in a tragic way, the politics in the Congress were so fragile that the entire Apollo program would have died. Like years later, it almost died again during the almost tragedy of Apollo thirteen.
+Based on this clock. Well, but what that is is an incredible indictment of a plan to this. Accidents don't happen according to plan, Art. is a plan. So when I found the Apollo fire occurred exactly according to this plan, for me that's almost all they had to write. It means that somebody, according to this ritual pattern, wanted those men to die, not because they had it in for those men, but because if those men died in a tragic way, the politics in the Congress were so fragile that the entire Apollo program would have died. Like years later, it almost died again during the almost tragedy of Apollo 13.
 
 [01:49:22] Art Bell:  
 All right, but that's anecdotal, Richard. I mean, well,
@@ -1216,7 +1216,7 @@ And his spacecraft sank; it filled with water and sank. The helicopter couldn't 
 Right, but back to the fire. So
 
 [01:53:46] Richard C. Hoagland:  
-The inference in the report on Apollo One was that Gus Grissom again had screwed the pooch.
+The inference in the report on Apollo 1 was that Gus Grissom again had screwed the pooch.
 
 [01:53:53] Art Bell:  
 Oh, that's screwed up.
@@ -1585,7 +1585,7 @@ Politics over safety.
 That's right. Now let me tell you this: the Challenger does not fit the pattern. All right.
 
 [02:10:39] Richard C. Hoagland:  
-Apollo one does.
+Apollo 1 does.
 
 [02:10:40] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland.
@@ -1783,7 +1783,7 @@ Let me let me say one thing, Art.
 Sure.
 
 [02:21:51] Richard C. Hoagland:  
-I know this is a very controversial discussion we're having regarding the Apollo One.
+I know this is a very controversial discussion we're having regarding the Apollo 1.
 
 [02:21:57] Art Bell:  
 It is, yes.
@@ -1809,10 +1809,10 @@ This is Curtis from San Diego.
 Yes, Curtis.
 
 [02:25:06] Caller 9 (Curtis):  
-It's amazing. Everything that comes out of ears and his mouth is just right on the nail, right on the head about everything. And it's you've got to understand, though, it's not just about Apollo One. It's a lot deeper than that. When our leaders, this country, start lying to us, and like the Kennedy assassination, that's all a cover-up. The Apollo's probably a cover-up, and many things other than those kind of things, but I'm telling you, when leaders of a country that's supposed to be under God start lying to us folks, and then it develops a big secrecy, and it's a sin, turns into a bigger sin, turns into a bigger sin, and it's gone on for 35, 40 years now, and it's I think that you mark my word, I know because the truth always prevails in the end, and you mark my word today that it's all going to come out, and us as American folks, we're getting smarter as we get older, you know, as time goes on, we get smarter, and we know it might be my children, but it might be my generation that's going to bring everything out, and I'm not going to be 85 years old when those Kennedy things are unsealed. I want to know now. I deserve to know.
+It's amazing. Everything that comes out of ears and his mouth is just right on the nail, right on the head about everything. And it's you've got to understand, though, it's not just about Apollo 1. It's a lot deeper than that. When our leaders, this country, start lying to us, and like the Kennedy assassination, that's all a cover-up. The Apollo's probably a cover-up, and many things other than those kind of things, but I'm telling you, when leaders of a country that's supposed to be under God start lying to us folks, and then it develops a big secrecy, and it's a sin, turns into a bigger sin, turns into a bigger sin, and it's gone on for 35, 40 years now, and it's I think that you mark my word, I know because the truth always prevails in the end, and you mark my word today that it's all going to come out, and us as American folks, we're getting smarter as we get older, you know, as time goes on, we get smarter, and we know it might be my children, but it might be my generation that's going to bring everything out, and I'm not going to be 85 years old when those Kennedy things are unsealed. I want to know now. I deserve to know.
 
 [02:26:18] Art Bell:  
-All right. I appreciate the call, Richard. Going back to the Apollo One situation, based on what you've said, I would have used the accusatory word of negligence. I would have said that sounds like negligence. To make the leap to murder requires a leap to accept.
+All right. I appreciate the call, Richard. Going back to the Apollo 1 situation, based on what you've said, I would have used the accusatory word of negligence. I would have said that sounds like negligence. To make the leap to murder requires a leap to accept.
 
 [02:26:43] Richard C. Hoagland:  
 Art, you're forgetting the timeline. We have clock. We have a celestial clock, which is as predictive.

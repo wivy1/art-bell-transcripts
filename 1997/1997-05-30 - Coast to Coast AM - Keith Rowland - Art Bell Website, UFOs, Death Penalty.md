@@ -1625,7 +1625,7 @@ With the Giza on the helmet.
 Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, "What? What is your impression of Richard?" I said, "Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, "Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true, and it's happened again and again and again. So, it never ceases to amaze me, Eric. Yeah.
 
 [01:44:40] Caller 31 (Eric):  
-You know, when he was on the program about 10 days ago, he talked about the Apollo One astronauts. He claimed that they have the evidence that they were murdered by NASA.
+You know, when he was on the program about 10 days ago, he talked about the Apollo 1 astronauts. He claimed that they have the evidence that they were murdered by NASA.
 
 [01:44:50] Art Bell:  
 I don't know that he claimed to exactly have all the evidence. He said he's beginning to believe that may have been the case, and I know more than I can say with regard to this issue right now, and I'm going to leave it to Richard to update the audience. Okay.
@@ -1643,7 +1643,7 @@ Can I make a comment, though, about that?
 Say whatever you want.
 
 [01:45:22] Caller 31 (Eric):  
-You know, I really thought that was a kind of a harrowing and frightening show when he was talking about that Apollo One mishap.
+You know, I really thought that was a kind of a harrowing and frightening show when he was talking about that Apollo 1 mishap.
 
 [01:45:28] Art Bell:  
 Yes.
@@ -1652,7 +1652,7 @@ Yes.
 And the implications, in my mind, is that you know, it seems like maybe Richard is implying that there are some sick sickos or sick minds behind the scenes, you know, who maybe run NASA. And my thoughts are, well, if these people are running NASA, what the heck? What the heck else are they running?
 
 [01:45:47] Art Bell:  
-Well, that. Thank you. That's of course exactly what Richard is saying, and there will be more to be said about the Apollo One situation, and Richard Hoagland is going to be the one to say it. It's just that it will be when the time is right, and that time is not this moment. And I do know more than I am saying, but I have promised to wait until the appropriate time, and that's really all I want to say. East of the Rockies, you're on the air. Hi.
+Well, that. Thank you. That's of course exactly what Richard is saying, and there will be more to be said about the Apollo 1 situation, and Richard Hoagland is going to be the one to say it. It's just that it will be when the time is right, and that time is not this moment. And I do know more than I am saying, but I have promised to wait until the appropriate time, and that's really all I want to say. East of the Rockies, you're on the air. Hi.
 
 [01:46:17] Caller 32:  
 Yes. Hey, Art Bell.
