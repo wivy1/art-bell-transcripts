@@ -2346,10 +2346,16 @@ What kind of? May I ask what kind of scream it was, or what what it sounded like
 Well, on your other show, we did play that scream because in later days, after that point, I actually recorded that scream on tape.
 
 [02:48:23] Art Bell:  
-Yeah, I know. It
+Yeah, I know. It's -
 
 [02:48:24] Jonathan Reed:  
-Was just, I mean, like a banshee type scream. In fact, the scream was so loud and so strong it almost made me feel like it was pushing the air against my chest.
+It was, it was just, I mean, like a banshee type scream. In fact, the scream was so loud -
+
+[02:48:31] Art Bell (recording):  
+When did you hear that scream?
+
+[02:48:31] Jonathan Reed:  
+And so strong it almost made me feel like it was pushing the air against my chest.
 
 [02:48:35] Art Bell:  
 Mm-hmm.
@@ -2366,23 +2372,23 @@ A few hours had gone by, and I had called Gary back.
 [02:48:46] Art Bell:  
 I'm trying to play some of this. Hold on just one second.
 
-[02:48:48] Jonathan Reed (recording):  
-Calm me down.
+[02:48:47] Jonathan Reed (recording):  
+And he had calmed me down
 
 [02:48:49] Art Bell:  
 This is from a previous show.
 
-[02:48:51] Jonathan Reed (recording):  
-Practically around the ceiling.
+[02:48:50] Jonathan Reed (recording):  
+From crawling practically around the ceiling.
 
 [02:48:56] Art Bell:  
 We may get it.
 
 [02:48:56] Jonathan Reed (recording):  
-We both went out to to look again. To look again.
+We both went out to look again.
 
-[02:49:01] Art Bell:  
-Consistent story.
+[02:49:00] Art Bell:  
+To look again. Consistent story.
 
 [02:49:02] Jonathan Reed (recording):  
 And I figured, you know, you know, we we went out and looked. We did the same thing. I opened the freezer so that I could know that I was not imagining this.

@@ -1641,16 +1641,22 @@ I'll tell you why. I'll tell you why. I find the universe so much more interesti
 Yeah. Right. Okay. Do you think that the United States possesses anti-gravitic technology?
 
 [01:37:46] David Brin:  
-Let me tell you why I don't believe any of that stuff. Well,
+Let me tell you why I don't believe any of that stuff.
 
 [01:37:48] Art Bell:  
-But just if you would.
+Well, but just if you would.
 
 [01:37:50] David Brin:  
-No, I no. I don't believe
+No, I- no, I don't believe that.
 
 [01:37:51] Art Bell:  
-That. I don't believe that. Then I want Roswell. Okay. Good. Good. Good. Good. Good. You don't believe in Area 51?
+You don't believe that. Okay, then I want to-
+
+[01:37:52] David Brin:  
+And I don't believe in Roswell. I don't believe in Area 51.
+
+[01:37:54] Art Bell:  
+Okay. Good. Good. Good. Good. Good. You don't believe in Area 51?
 
 [01:37:57] David Brin:  
 No, I don't believe in the flying saucer aspect.

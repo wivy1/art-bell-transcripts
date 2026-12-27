@@ -1634,22 +1634,28 @@ You know, what really annoys me?
 What
 
 [03:32:01] Art Bell:  
-Clinton is selling stuff at an unheard of pace to countries around the world, who you know are going to use these weapons, and he's trying to take our damn guns away. Well, that really ticks me off.
+Clinton is selling stuff at an unheard of pace to countries around the world, who you know are going to use these weapons, and he's trying to take our damn guns away.
+
+[03:32:14] Caller 7:  
+Well -
+
+[03:32:14] Art Bell:  
+That really ticks me off.
 
 [03:32:16] Caller 7:  
-I know, and it
+I know, and it -
 
 [03:32:17] Art Bell:  
-What a double standard. It's
+What a double standard.
 
 [03:32:18] Caller 7:  
-just it's they it it won't work. What they're trying to cure, they're trying to you know they're trying to cure something that they're going at about it at the wrong way, the wrong end. You know, it's how do you change 250 million people's hearts? You know, and that's really the problem. It truly is. It's an inner spiritual problem. It's a sickness. Now, people in the on the alternative spiritual,
+Is just, it's, they, it won't work. What they're trying to cure, they're trying to you know they're trying to cure something that they're going at about it at the wrong way, the wrong end. You know, it's how do you change 250 million people's hearts? You know, and that's really the problem. It truly is. It's an inner spiritual problem. It's a sickness. Now, people in the on the alternative spiritual,
 
 [03:32:44] Art Bell:  
-I have an answer for you. Just asked.
+I have an answer for - you just asked.
 
 [03:32:46] Caller 7:  
-I did.
+I did?
 
 [03:32:47] Art Bell:  
 How do you change two hundred and fifty, actually sixty million hearts?

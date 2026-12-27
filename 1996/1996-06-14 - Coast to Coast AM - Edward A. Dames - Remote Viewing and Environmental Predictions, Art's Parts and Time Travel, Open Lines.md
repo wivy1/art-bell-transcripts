@@ -529,10 +529,10 @@ We have not looked at anything that we have not looked at the situation beyond t
 How far off is it?
 
 [00:59:22] Edward A. Dames:  
-Oh, it looks like it's within the next several years. We're coming up real close. One of the things that Syntek is doing now is establishing milestones along a timeline, so that when one event occurs, people will know that what the next one is and the time between them, so that they can prepare. Prepare meaning take your babies off the cow's milk, start digging under the ground because the heavy winds are coming, move from one area to another because you'll have no fresh water. Those kind
+Oh, it looks like it's within the next several years. We're coming up real close. One of the things that Syntek is doing now is establishing milestones along a timeline, so that when one event occurs, people will know that what the next one is and the time between them, so that they can prepare. Prepare meaning take your babies off the cow's milk, start digging under the ground because the heavy winds are coming, move from one area to another because you'll have no fresh water. Those kind of things.
 
 [00:59:51] Art Bell:  
-Of things. I guess you can look right to the future and left to the past. Is it possible? The past, of course, is known. It's a known quantity. So I would think that as you look into the past with your trainees, with your residents, you can calibrate what you do to the left, can't you?
+Uh-huh. I guess you can look right to the future and left to the past. Is it possible? The past, of course, is known. It's a known quantity. So I would think that as you look into the past with your trainees, with your residents, you can calibrate what you do to the left, can't you?
 
 [01:00:16] Edward A. Dames:  
 We can we can get distances and yeah we can get distances in time for unknowns for instance if you give me something and you don't know what where it was what time it was fabricated what era or age we can establish.
@@ -574,10 +574,10 @@ Oh, you know what's interesting? You should mention that because another news st
 Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to produce vaccines fast enough. They're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
 
 [01:06:38] Art Bell:  
-Have we already have we overused antibiotics? Is that the problem, or is there another profound change that's coming, even even beyond that problem? As
+Have we already have we overused antibiotics? Is that the problem, or is there another profound change that's coming, even even beyond that problem?
 
 [01:06:52] Edward A. Dames:  
-Far as we know in the company, it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in the last few millennia.
+As far as we know in the company, it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in the last few millennia.
 
 [01:07:33] Art Bell:  
 So you're saying that what is occurring to our upper stratosphere atmosphere is like a cancer that once begun is going to eat everything alive before it's done.
@@ -1274,10 +1274,10 @@ Yep. Well, I grew up here. Had to go to L.A. for work after school, but then I c
 Well, that would be where you live, I guess. It's still is it still fairly rural or has it really changed? I mean, does do you have fast food all over the place and that kind of stuff now?
 
 [02:05:42] Caller 1 (Dan):  
-Well, the way it's worked out is that Kihei, the area where I'm in, is the fastest growing area in the state. But yes, it is pretty rural. By
+Well, the way it's worked out is that Kihei, the area where I'm in, is the fastest growing area in the state. But yes, it is pretty rural.
 
 [02:05:53] Art Bell:  
-The way, your phone is terrible.
+By the way, your phone is terrible.
 
 [02:05:55] Caller 1 (Dan):  
 Hang on one second, please. I've got. All right, I think this is a little bit better.
