@@ -1686,33 +1686,39 @@ All right?
 All right. Thank you so very much.
 
 [02:07:41] Art Bell:  
-Take care, and I'll look forward to those of you who get the catalog, and call me up and tell me I should get one myself. You really ought to send me one for having him on. I should have mentioned that. Be cool to have on your - you know, even if you don't get the machine, just the catalog on your coffee table. Imagine that. Time travel catalog out there with National Geographic. East of the Rockies, you're on air.
+Take care, and I'll look forward to those of you who get the catalog, and call me up and tell me I should get one myself. You really ought to send me one for having him on. I should have mentioned that. Be cool to have on your - you know, even if you don't get the machine, just the catalog on your coffee table. Imagine that. Time travel catalog out there with National Geographic. East of the Rockies, you're on the air.
 
-[02:08:10] Caller 16:  
-Yes, sir. there. This is Katz in Kansas City, Missouri, and I have the theory that there are times when death is a blessing.
+[02:08:10] Caller 16 (Pat):  
+Yes, Art. There- this is Pat from Kansas City, Missouri, and I have the theory that there are times when death is a blessing.
 
 [02:08:21] Art Bell:  
 Oh, there are times. What?
 
-[02:08:22] Caller 16:  
+[02:08:22] Caller 16 (Pat):  
 Death is a blessing.
 
 [02:08:25] Art Bell:  
+Death is a blessing?
+
+[02:08:26] Caller 16 (Pat):  
 Death is a blessing.
 
-[02:08:26] Caller 16:  
-Death is a blessing. Right. Well, I'm. If that's the kind of world I have to live in.
+[02:08:27] Art Bell:  
+Right. Well, I'd-
+
+[02:08:28] Caller 16 (Pat):  
+I mean, if that's the kind of world I have to live in.
 
 [02:08:31] Art Bell:  
 Yeah.
 
-[02:08:32] Caller 16:  
+[02:08:32] Caller 16 (Pat):  
 I would rather be dead.
 
 [02:08:33] Art Bell:  
 Well, you know, there's a lot of people with that attitude. That's cool. I mean, just go out. You know, if they give you 30 minutes warning, there's incoming. You go out and you look at the sky, greet your maker, and wait for the flash. I mean, cool.
 
-[02:08:48] Caller 16:  
+[02:08:48] Caller 16 (Pat):  
 Well, that was my thought.
 
 [02:08:49] Art Bell:  

@@ -393,10 +393,10 @@ I've been to his gravesite outside Paris in the suburbs of Paris.
 Sure was.
 
 [00:53:33] Art Bell:  
-Uh huh. Okay, well that's a that's I guess a good one. If you get to see somebody like that, Jim Morrison, of course. How can you really be sure? How can you really be sure? I mean, did he stop? Did he tell you that he really was Jim Morrison? Produce ID showing he was Jim Morrison? Sing you a little song or what? Okay, let's go to my home state, Nevada, and I think her name is Array Array Array
+Uh huh. Okay, well that's a that's I guess a good one. If you get to see somebody like that, Jim Morrison, of course. How can you really be sure? How can you really be sure? I mean, did he stop? Did he tell you that he really was Jim Morrison? Produce ID showing he was Jim Morrison? Sing you a little song or what? Okay, let's go to my home state, Nevada, and I think her name is Array? Array?
 
 [00:54:05] Caller 9:  
-Al.
+Array Al.
 
 [00:54:06] Art Bell:  
 Okay, welcome.
@@ -984,7 +984,13 @@ Yeah. Well, my wife and I-I'm sorry to say that we lived together for like maybe
 Well, that's about all I guess we can ask. I don't know. The Lord has His own way of doing things, and the fact that Ramona was taken from me, there's just no answer for it, and there are no words of consolation when you lose your mate. Many people will try and provide words of consolation, and the only ones that really have any meaning and are true are number one that the only thing that's going to help is time, and number two, something that I did not pay attention to myself, and I just got lucky. Are don't make any important decisions if you lose somebody that close to you for that many years, don't make any important decisions right away. And number two, the only thing, no words are going to help. Everybody's going to say something, and it's all going to be meaningless, except that time will help, and time will be the only thing that will help. West of the Rockies, in Tucson, Arizona, you're on the air.
 
 [01:57:24] Caller 21:  
-Hi, Art. This is Tapi in Tucson, Arizona. I was a young widow too at 35, and I've never heard any more truer words than those. But I wanted to tell you the best day of my life. It happened when I was five years old. I was born in Indiana, grew up in Indiana, and my grandparents, well, one set of them had a house on a lake called Big Lake, and me and my older sister were ice skating, and I fell through the ice, and I, I, you know, in the wintertime we were all bundled up, so it just it was even worse because you can't move, and my sister kept trying to grab me, and she was screaming, and the ice kept breaking under her feet, and she kept you know, backing up and backing up on her ice skates. It made it very difficult.
+Hi, Art.
+
+[01:57:25] Art Bell:  
+Hi.
+
+[01:57:25] Caller 21:  
+This is Tapi in Tucson, Arizona. I was a young widow too at 35, and I've never heard any more truer words than those. But I wanted to tell you the best day of my life. It happened when I was five years old. I was born in Indiana, grew up in Indiana, and my grandparents, well, one set of them had a house on a lake called Big Lake, and me and my older sister were ice skating, and I fell through the ice, and I, I, you know, in the wintertime we were all bundled up, so it just it was even worse because you can't move, and my sister kept trying to grab me, and she was screaming, and the ice kept breaking under her feet, and she kept you know, backing up and backing up on her ice skates. It made it very difficult.
 
 [01:58:16] Art Bell:  
 Right.
@@ -1010,8 +1016,8 @@ I'm told that these kinds of experiences can make you intuitive. Perhaps instead
 [01:59:04] Caller 21:  
 That yeah, might be true. I'm I've had out-of-body experiences when I was younger, and clear through to when I was a teenager, and you know, and then I stopped listening as an adult, and then I become more aware and start listening, like you said, when you know something bad or you feel something bad's going to happen, you just follow that voice, that inner voice, and go with it.
 
-[01:59:29] Art Bell:  
-All right, thank you very, very much for the call. And again, the lesson is driven home. Listen to that feeling, that little naggy feeling that's trying to tell you that hey, something's going to go wrong today. Next time you have a feeling like that, listen to it, act upon it, and let me know what happens. I'm Art Bell.
+[01:59:28] Art Bell:  
+Okay. All right, thank you very, very much for the call. And again, the lesson is driven home. Listen to that feeling, that little naggy feeling that's trying to tell you that hey, something's going to go wrong today. Next time you have a feeling like that, listen to it, act upon it, and let me know what happens. I'm Art Bell.
 
 [01:59:51] Art Bell:  
 Good day, everybody. It is approaching Christmas. We're on the weekend slide toward Christmas, no doubt about it. I'm Art Bell here in the Philippines, Christmas is celebrated plus plus plus. It is virtually everywhere. Great to be with you. Open lines. Anything you want to talk about, of course, is fair game. But we're doing best and worst days of your life, inspired by the Dean Koontz book called Life Expectancy, that I highly recommend to all of you out there. In a moment, we continue. Intuition one oh one. Listen to yourself. You're telling yourself something very, very important. All right, let's go here and say, Mark in California, you're on the air.
