@@ -485,7 +485,7 @@ Yeah. And so, what I wanted to do on this trip, and I would say my grandest adve
 Good for you! I love high definition. It's one thing I'm missing terribly over here. High definition is an absolute new world into whatever is being shot. It's just wonderful.
 
 [01:16:39] Peter von Puttkamer:  
-Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
+Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like 40, 30, 40 feet across, it still looks amazing. And no,
 
 [01:16:57] Art Bell:  
 Well, Peter, I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?

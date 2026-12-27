@@ -871,7 +871,7 @@ Well, we know, for example, there would be some things that would be that could 
 Right. How far away is that about?
 
 [01:08:45] Art Bell:  
-I can't remember. It's it might be thirty, forty, fifty light years. I don't know. I don't remember it. But you you know something
+I can't remember. It's it might be 30, 40, 50 light years. I don't know. I don't remember it. But you you know something
 
 [01:08:53] Caller 1:  
 That yeah. But how could people? How could people? And something like that. Guest you had on last night, I believe it was. It was talking about those spacecrafts that were so small that you have to say be half the size as we are. How could they travel in space?

@@ -131,7 +131,7 @@ Yeah, I was just wondering, something that your caller just said that wanted me 
 That's correct. Yes.
 
 [00:18:56] Caller 3:  
-There was a number of calls, let's say thirty, forty, or fifty calls that were made from those phones.
+There was a number of calls, let's say 30, 40, or 50 calls that were made from those phones.
 
 [00:19:01] Art Bell:  
 So I heard, yes.

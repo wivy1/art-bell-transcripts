@@ -494,7 +494,7 @@ Yeah, absolutely, absolutely. I think that anybody who is sensitive, that we all
 And you had no idea why?
 
 [00:55:23] Gordon-Michael Scallion:  
-Well, I did. I realized after that it was part of the karma of the person. It would only happen, you know, maybe one in ten or twelve times, where I just wouldn't get enough details about it. And then, as time would go on, I would later learn that, you know, it was part of their experience. We would all like to be 100% accurate. We would all like to see everything and see all the details. And sometimes we're only given bits and pieces of it.
+Well, I did. I realized after that it was part of the karma of the person. It would only happen, you know, maybe 1 in 10 or 12 times, where I just wouldn't get enough details about it. And then, as time would go on, I would later learn that, you know, it was part of their experience. We would all like to be 100% accurate. We would all like to see everything and see all the details. And sometimes we're only given bits and pieces of it.
 
 [00:55:52] Art Bell:  
 Well, now you've got the 9/11 event that has occurred, and now we do face a very uncertain future. I mean, we're on the brink of war, in all probability.

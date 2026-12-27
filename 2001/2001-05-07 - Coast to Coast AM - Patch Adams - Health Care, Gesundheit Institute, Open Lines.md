@@ -2156,7 +2156,7 @@ And I'm very familiar with cloud formations, atmosphere, and how that all works,
 Right.
 
 [02:29:43] Caller 17 (Dave):  
-And the cloud he was referring to is just a normal cycle of a cloud. He was saying that he would watch a small puffy one form, and then if he looks at it, he can concentrate, and then they will go away. But that is about a normal cycle for any cloud of that type to be anywhere from five to fifteen, twenty minutes long, and then it'll just dissipate.
+And the cloud he was referring to is just a normal cycle of a cloud. He was saying that he would watch a small puffy one form, and then if he looks at it, he can concentrate, and then they will go away. But that is about a normal cycle for any cloud of that type to be anywhere from 5 to 15, 20 minutes long, and then it'll just dissipate.
 
 [02:30:05] Art Bell:  
 Well, except that you can look at an awful lot of the other ones that are not dissipating, while you are able to affect the one that, in fact, you are causing to dissipate. I disagree with you. I've tried it myself, and it works. And I've concentrated on all of the other clouds at the same time, so we disagree. Yeah.

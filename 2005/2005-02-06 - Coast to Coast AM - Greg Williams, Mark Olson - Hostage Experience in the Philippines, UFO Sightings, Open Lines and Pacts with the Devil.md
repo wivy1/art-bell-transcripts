@@ -900,7 +900,7 @@ So what happened? I meet him. First of all, what was strange was I had a compuls
 That's a big radio telescope, 300 feet in diameter.
 
 [01:12:07] Caller 3 (Bill):  
-Yes, and he says, "Let's go down to Green Bank and take a look at it." So we get down there, and we started heading off into the woods, having no idea. And have many antennas down there. They're like six, seven, eight, ten stories high. Some of these things.
+Yes, and he says, "Let's go down to Green Bank and take a look at it." So we get down there, and we started heading off into the woods, having no idea. And have many antennas down there. They're like 6, 7, 8, 10 stories high. Some of these things.
 
 [01:12:25] Art Bell:  
 Yes, sir.

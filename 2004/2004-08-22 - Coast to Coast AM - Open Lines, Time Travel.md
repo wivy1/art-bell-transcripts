@@ -410,7 +410,7 @@ Yeah, and I know that I'm a cat lover, just like I know you are.
 Ah, yes. Four of the furry beasts.
 
 [01:00:46] Caller 6 (Dennis):  
-I know it, but and I think this story might have something to do with why I like cats so much. I was probably about eight or nine years old, and being as a young kid, I was a horror movie freak. Well, we had this big cat. His name was Smokey, and when I say big cat, I mean I'd say probably about eight or eight to ten pounds. I mean, it was a big, big male cat.
+I know it, but and I think this story might have something to do with why I like cats so much. I was probably about eight or nine years old, and being as a young kid, I was a horror movie freak. Well, we had this big cat. His name was Smokey, and when I say big cat, I mean I'd say probably about 8 or 8 to 10 pounds. I mean, it was a big, big male cat.
 
 [01:01:09] Art Bell:  
 Yeah.

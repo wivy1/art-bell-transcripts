@@ -637,7 +637,7 @@ That's right.
 National Weather Service said they could find nothing in the weather to explain the lights.
 
 [00:46:45] Colm A. Kelleher:  
-Yeah, the only thing that we're missing from the weather data, and we're trying to collect it right now, is the wind speed and direction of the wind in that area. Just in case that there is a trivial explanation to this, but we did have a message from the police chief in Carteret, New Jersey, who said that about seven of his officers scattered around had actually seen this these objects, and other reports we've seen, we're talking about seventy-five, seventy to seventy-five cars that were parked on New Jersey Turnpike looking at these objects.
+Yeah, the only thing that we're missing from the weather data, and we're trying to collect it right now, is the wind speed and direction of the wind in that area. Just in case that there is a trivial explanation to this, but we did have a message from the police chief in Carteret, New Jersey, who said that about seven of his officers scattered around had actually seen this these objects, and other reports we've seen, we're talking about 75, 70 to 75 cars that were parked on New Jersey Turnpike looking at these objects.
 
 [00:47:23] Art Bell:  
 Yeah, it says some drivers even pulled off the New Jersey Turnpike for a better look.

@@ -680,7 +680,7 @@ I raised this a number of years ago, and it's like embrittlement in the metal co
 Huh.
 
 [01:30:42] John C. Mankins:  
-You over time, the radiation just causes dislocations in the crystalline structure, and with these carbon nanotubes, you've got an object that's fifty, sixty, seventy thousand kilometers long, and it's all in the radiation environment in space, and it's all under enormous strain because of the tension. There are some other approaches which are all on the ground that involve actually catapults, maglev catapults, that are
+You over time, the radiation just causes dislocations in the crystalline structure, and with these carbon nanotubes, you've got an object that's 50, 60, 70 thousand kilometers long, and it's all in the radiation environment in space, and it's all under enormous strain because of the tension. There are some other approaches which are all on the ground that involve actually catapults, maglev catapults, that are
 
 [01:31:10] Art Bell:  
 Tell me about that.

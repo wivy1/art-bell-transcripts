@@ -1016,7 +1016,7 @@ That's when I was interviewing him for the book, and I wrote the book '98, '99.
 All right, these photographs depict him in his shop, working on the craft. The craft, and this thing is pretty doggone big. Actually, it's not gigantic, but it's pretty doggone big. How big? How? What would you say would be the diameter of this thing?
 
 [01:17:36] Paul Coulbeck:  
-Well, of those rings, I'd say the diameter of those are about ten, eight, nine, ten feet somewhere in there.
+Well, of those rings, I'd say the diameter of those are about 10, 8, 9, 10 feet somewhere in there.
 
 [01:17:44] Art Bell:  
 And what are these rings made out of?

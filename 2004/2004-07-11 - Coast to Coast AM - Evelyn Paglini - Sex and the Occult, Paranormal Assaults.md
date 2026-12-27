@@ -1431,7 +1431,7 @@ I've noticed of late, because always for tens of thousands of years you have had
 Yes.
 
 [01:45:48] Evelyn Paglini:  
-But I have noticed in the last ten, eight, ten years, an upswing in practitioners who are using any means, including astral projection, in order to sexually molest other people.
+But I have noticed in the last 10, 8, 10 years, an upswing in practitioners who are using any means, including astral projection, in order to sexually molest other people.
 
 [01:46:03] Art Bell:  
 Wow. So it's like there's this entire world out there, Evelyn. Hold on. It's like there's this whole world out there, a sub world that we don't really know about, but it may affect us in an instant. May be affecting you or someone you know right now. A whole sub world.

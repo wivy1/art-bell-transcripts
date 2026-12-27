@@ -491,7 +491,7 @@ And that's been the subject of you know *Mysteries of Time and Space*, which cam
 Okay, what's the giants, huh? What's the best evidence for this kind of claim?
 
 [00:49:16] Brad Steiger:  
-Skeletal remains all over the world of entities seven to twelve to eighteen feet tall, found in when they're digging mines, when they're digging wells, when they're digging walls, they've been found all over the world. All over the world.
+Skeletal remains all over the world of entities 7 to 12 to 18 feet tall, found in when they're digging mines, when they're digging wells, when they're digging walls, they've been found all over the world. All over the world.
 
 [00:49:36] Art Bell:  
 Bipedal.

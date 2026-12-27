@@ -1805,7 +1805,7 @@ Right.
 When do you expect they'll rip the cap off?
 
 [02:29:08] Richard Heinberg:  
-Well, it depends on the particular well. Now, you know, maybe when oil gets up to $40 a gallon, well, that's or $40 a barrel rather, that might be the trigger that would enable that particular well to be produced. But we may be talking about a well that would only produce you know five, ten, twenty barrels a day. You know there are a lot, thousands, literally thousands of wells in the U.S. that only produce a few barrels a day.
+Well, it depends on the particular well. Now, you know, maybe when oil gets up to $40 a gallon, well, that's or $40 a barrel rather, that might be the trigger that would enable that particular well to be produced. But we may be talking about a well that would only produce you know 5, 10, 20 barrels a day. You know there are a lot, thousands, literally thousands of wells in the U.S. that only produce a few barrels a day.
 
 [02:29:37] Art Bell:  
 Boy, I'll tell you, Richard, your message is pretty chilling. It really is. I mean, when you begin to consider the implications for not just this country but the whole world.
