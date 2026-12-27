@@ -152,7 +152,7 @@ And about 7:15 to 7:25 this evening.
 It was 7- It was actually 7:36, my friend.
 
 [00:36:28] Caller 4 (Josh):  
-Seven thirty-six.
+7:36.
 
 [00:36:28] Art Bell:  
 Yeah.

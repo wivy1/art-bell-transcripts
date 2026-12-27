@@ -172,7 +172,7 @@ At 9 o'clock the next morning, apparently an awful lot of people around the coun
 You bet.
 
 [00:13:56] Richard C. Hoagland:  
-And we weren't there. They, without prompting, then picked up their telephones and dialed C-SPAN in Washington. And at ten thirty, I'm standing at the podium, and I notice this camera crew come galloping through the door, setting up their cameras. It was C-SPAN.
+And we weren't there. They, without prompting, then picked up their telephones and dialed C-SPAN in Washington. And at 10:30, I'm standing at the podium, and I notice this camera crew come galloping through the door, setting up their cameras. It was C-SPAN.
 
 [00:14:13] Art Bell:  
 Yes.

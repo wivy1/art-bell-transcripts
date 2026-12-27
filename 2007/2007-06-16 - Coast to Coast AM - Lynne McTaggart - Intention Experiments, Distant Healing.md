@@ -1246,7 +1246,7 @@ Morning, Art. It's a pleasure to speak to you today.
 Thank you.
 
 [02:02:07] Caller 9 (James):  
-I had a question about intent with your guest. I know that there's a big group growing right now to try and do some healing here on July 17th at eleven eleven Greenwich Mean Time.
+I had a question about intent with your guest. I know that there's a big group growing right now to try and do some healing here on July 17th at 11:11 Greenwich Mean Time.
 
 [02:02:20] Lynne McTaggart:  
 Yeah.
