@@ -674,7 +674,7 @@ Correct.
 The only individual that has been mentioned inadvertently, and it was not by my choice, was the night that we had the interesting discussion with Graham Hancock and Robert Bauval and they were in Delaware, and I was here and you were there, and they mentioned Farouk El-Baz as a former NASA employee involved with the site selection for the Apollo landings. And I did not want to single out Dr. El-Baz, and they insisted on mentioning him by name. But that's the only time that I have ever mentioned any individual. So what I can't understand is why Harry Rosenthal has it in for me personally.
 
 [01:08:57] Lindsey Tackett:  
-Because Richard, you're close to something big.
+Because, Richard, you're close to something big.
 
 [01:09:00] Richard C. Hoagland:  
 Your opinion.

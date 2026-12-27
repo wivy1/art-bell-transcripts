@@ -415,7 +415,7 @@ No, it isn't. And I'm willing to say this much: I'm not. I'm not willing to, I t
 Well, I mean, you're always going to get a period of like after any emancipatory act where people go crazy. I mean, you could compare that to. I imagine the first week that weed was legal in Colorado, there was a lot of people that were throwing up.
 
 [00:43:02] Art Bell:  
-Actually, I just did a show on that Neil, and nothing at all bad happened in Colorado. In fact, the crime rate actually has gone down.
+Actually, I just did a show on that, Neil, and nothing at all bad happened in Colorado. In fact, the crime rate actually has gone down.
 
 [00:43:14] Neil Sanders:  
 No, no, no. What I mean is, you'll have a bit of a blowout, like when something suddenly becomes available, like when you go off a diet or something like that.

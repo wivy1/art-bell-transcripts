@@ -1762,7 +1762,7 @@ And they said there was nothing wrong. And what was strange then was when I was 
 Fantastic. Fantastic.
 
 [02:11:07] Art Bell:  
-Now I've done that. But my God, that Albert, that really brings a question to mind.
+Now I've done that. But my God, that, Albert, that really brings a question to mind.
 
 [02:11:13] Albert Taylor:  
 And I've heard that exact same thing happening before too.

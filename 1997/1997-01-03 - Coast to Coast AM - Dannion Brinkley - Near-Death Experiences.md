@@ -2682,7 +2682,7 @@ All right.
 If he stands his ground, then we, the people who are the recipients of these alternatives and compatible therapies, will stand behind them, and we will vote whoever it is out of office who supports that. And we'll get people in there who understand this. This is where we are. This is what Art's show does, and this gives us a chance to speak in a forum. We may be like Spiro Agnew said, the silent majority, but we're not silent anymore because these are our friends.
 
 [03:43:10] Art Bell:  
-Well, maybe Dannion, they will find the next time they ask for our vote, we'll be asleep at their switch.
+Well, maybe, Dannion, they will find the next time they ask for our vote, we'll be asleep at their switch.
 
 [03:43:18] Dannion Brinkley:  
 And maybe we ought to go and give them two or three chemo treatments, just for the hell of it. Let them come home, the hair fall out, and puke, and see if they want a joint, not sit up and be intellectual and be a general fighting some kind of war. It's alright to fight drugs and cocaine smugglers and heroin and all that kind of crap. But wait a minute, this is something that grows naturally.

@@ -1034,7 +1034,7 @@ That's right.
 And once again, all the new prejudices are out rearing their ugly heads.
 
 [01:24:43] Art Bell:  
-That Pamela, Earth women are supposed to be for Earth men.
+That, Pamela, Earth women are supposed to be for Earth men.
 
 [01:24:48] Pamela Stonebrooke:  
 Well, you know

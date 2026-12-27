@@ -890,7 +890,7 @@ As I guess, all that we perceive, all that we see around us. That was the concep
 Well, did you know that our human sensing systems, that's all of them. That's just not the five physical ones, but all of our sensing systems that are now known to exist through the science of studying receptors. Which is, I'm going to talk about this down in Austin, by the way. All our sensing systems are sending about 10 million information bits to our brain every second, but only 40 of these get into the cortex, where consciousness is formed, and we form our consciousness about what is perceivable within the cortex. And we're only doing 40 bits per second out of all these 10 million that are coming into us. There's a book that came out in Europe a little while ago and finally got to the United States. Called it has kind of a strange title. It's called The User Illusion by a guy named Tor Nørretranders, and in this book he is reporting up to date on everything that's known about how consciousness is formed. If information doesn't get into our cortex, we will not perceive it.
 
 [01:52:35] Art Bell:  
-So, in other words, then Ingo, does that mean that we only perceive a very tiny, by percentage, a tiny bit of what we might be able to perceive?
+So, in other words, then, Ingo, does that mean that we only perceive a very tiny, by percentage, a tiny bit of what we might be able to perceive?
 
 [01:52:49] Ingo Swann:  
 Right.

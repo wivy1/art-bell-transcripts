@@ -2709,7 +2709,7 @@ Meaning what?
 Meaning they have means of projecting electronic beams, if you will, from Huachuca to San Diego, and they send things and do things back and forth. It's a secret, top secret, always has been.
 
 [02:56:13] Art Bell:  
-Okay. Well, then I'm afraid sir, neither one of us has heard about it, so we cannot comment. It's very secret. First-time caller line, you're on the air. Hi.
+Okay. Well, then I'm afraid, sir, neither one of us has heard about it, so we cannot comment. It's very secret. First-time caller line, you're on the air. Hi.
 
 [02:56:24] Caller 19:  
 Hi. I'm calling regarding what Willow called and was talking about.

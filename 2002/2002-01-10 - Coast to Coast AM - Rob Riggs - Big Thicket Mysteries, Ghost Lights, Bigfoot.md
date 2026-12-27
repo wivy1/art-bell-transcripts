@@ -1661,7 +1661,7 @@ Yes. That's where I was when I heard the thing howling was near Sour Lake.
 Oh man, it was the first I've heard of it, and I'm just real surprised to hear about my part of the world being on the radio.
 
 [01:40:54] Art Bell:  
-Well, it is sir, and your part of the world is responding big time. Here's a very interesting fast blast on computer. It's Wade in Huntsville, Texas, wherever that is. He says, "I've got two dogs, and they just totally went into fright when you played that Bigfoot sound. I live in the East Texas woods." So it's East Texas, I guess.
+Well, it is, sir, and your part of the world is responding big time. Here's a very interesting fast blast on computer. It's Wade in Huntsville, Texas, wherever that is. He says, "I've got two dogs, and they just totally went into fright when you played that Bigfoot sound. I live in the East Texas woods." So it's East Texas, I guess.
 
 [01:41:18] Rob Riggs:  
 Yeah, that's near Conroe.

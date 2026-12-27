@@ -638,7 +638,7 @@ Oh, you didn't. No, you didn't. I simply wanted you to understand that many peop
 Yes.
 
 [01:05:10] Art Bell:  
-Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello. Hello. Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello.
+Okay, good. On the first-time caller line, you're on the air with Moira Timms. Hi. Hello. Hello. Are you there? Guess not. East of the Rockies, you're on the air with Moira Timms. Hi. Well, what am I doing wrong here? Is there anybody there? No, I guess, Moira, I may be doing something wrong here. Let me try one more here. West of the Rockies, you're on the air with Moira Timms. Hello.
 
 [01:05:38] Caller 1:  
 Hello, Art.

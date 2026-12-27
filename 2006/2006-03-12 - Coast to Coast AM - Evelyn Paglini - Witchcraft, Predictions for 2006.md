@@ -2657,7 +2657,7 @@ But what I'm getting at is, it worked for you.
 It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I've had angels come to me and show me.
 
 [02:22:18] Art Bell:  
-Okay, so then Evelyn, she should, as that gentleman, enlarge on what she has already developed, right?
+Okay, so then, Evelyn, she should, as that gentleman, enlarge on what she has already developed, right?
 
 [02:22:26] Evelyn Paglini:  
 Absolutely. And when anybody is doing a cleansing of their home, they must understand that they are going to feel the pressure from the spirit not wanting to release itself. So as they make their way from room to room, they must, in the end, make sure that they leave either a window cracked open or a door ajar in the last part of the house that they are cleansing in order for that spirit to have an escape. But they will feel the pressure as they move from room to room as they are doing the cleansing, and I'm sure she did.

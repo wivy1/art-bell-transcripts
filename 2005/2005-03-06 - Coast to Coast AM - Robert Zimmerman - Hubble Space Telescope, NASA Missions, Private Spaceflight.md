@@ -1832,7 +1832,7 @@ What about the commercialization?
 You know, freedom once again, freedom. You know, America used to be proud of the fact that we were a little bit garish and commercial and innovative and creative and so what if you had a little bit of billboard here and there? It said that was showed productivity and excitement and creativity, and you know, I don't worry about that so much, and I think it's a mistake to worry about that so much. And the Russians don't, you know. Once again, a good example: the Russians want to make a living at doing this, and so when they went private, one of the very first things they did is start to sell billboards on their rockets.
 
 [02:25:48] Art Bell:  
-Okay, then Robert, if somebody figured out how to float a Coca-Cola sign so that it was like a neon sign in the sky,
+Okay, then, Robert, if somebody figured out how to float a Coca-Cola sign so that it was like a neon sign in the sky,
 
 [02:26:00] Robert Zimmerman:  
 Yeah.

@@ -1127,7 +1127,7 @@ Really?
 I'm actually not familiar with the theory of walk-ins.
 
 [02:09:19] Art Bell:  
-He's not, but I can tell you, he doesn't believe in it. He doesn't believe in any of the stuff that we discuss in great detail on this program, because Julia, it's not repeatable. It's not provable, and there are people who can have. Okay, Julia, you have out-of-body experiences, right?
+He's not, but I can tell you, he doesn't believe in it. He doesn't believe in any of the stuff that we discuss in great detail on this program, because, Julia, it's not repeatable. It's not provable, and there are people who can have. Okay, Julia, you have out-of-body experiences, right?
 
 [02:09:38] Caller 9 (Julia):  
 Yes.

@@ -2450,7 +2450,7 @@ I'm sorry. I'm Scott, Orange County, California.
 Okay. Greg and Richard are listening.
 
 [02:30:12] Caller 19 (Scott):  
-Okay, Richard. You know, I admire Mr. Bell and this radio format because he seeks the truth. Okay. You sir are on the other side of the coin. You are a liar and a thief. You stole Paul's life and ruined it. You are a mindless, soulless drone. And as long as the government keeps employing these mindless, soulless drones, it will continue to have these conspiracies.
+Okay, Richard. You know, I admire Mr. Bell and this radio format because he seeks the truth. Okay. You, sir, are on the other side of the coin. You are a liar and a thief. You stole Paul's life and ruined it. You are a mindless, soulless drone. And as long as the government keeps employing these mindless, soulless drones, it will continue to have these conspiracies.
 
 [02:30:37] Art Bell:  
 That was mindless, soulless drone, right?

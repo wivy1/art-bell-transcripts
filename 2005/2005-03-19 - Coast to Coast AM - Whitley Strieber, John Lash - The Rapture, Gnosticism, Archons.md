@@ -1129,7 +1129,7 @@ But they're driven to be able to do it.
 But they're driven to do it anyway. For me, you know, one of the things that was most enlightening when I, after I made the Archon alien connection, and then I started to read a lot of Jacques Vallée, and at one point I think it's in Messengers of Deception, Jacques Vallée says, "The way to a man's belief is through absurdity," and that really struck me as a very revealing comment because, from what I can make out of the alien behavior, alien Archon behavior, it's really quite absurd, and I think that -
 
 [01:47:21] Art Bell:  
-Well, maybe John, but if the motive of the aliens is explained as their envy for us, right, they're wanting to essentially replace us or even become us,
+Well, maybe, John, but if the motive of the aliens is explained as their envy for us, right, they're wanting to essentially replace us or even become us,
 
 [01:47:34] John Lash:  
 Right.

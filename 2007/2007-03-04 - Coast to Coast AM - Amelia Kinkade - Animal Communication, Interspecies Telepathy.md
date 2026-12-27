@@ -1483,7 +1483,7 @@ Or you know, even the dog. I've had a service dog before, and I'll tell you this
 How beautiful!
 
 [02:28:48] Art Bell:  
-Well, I guess Amelia, somebody in her condition, if they could learn to do what you do,
+Well, I guess, Amelia, somebody in her condition, if they could learn to do what you do,
 
 [02:28:55] Amelia Kinkade:  
 Yeah,

@@ -835,7 +835,7 @@ Yeah.
 You mean the underlying geometry of the Abbey?
 
 [02:17:06] Art Bell:  
-Yes, and you know she's on to something in a way because Freddy, there's a definite relationship mathematically, with of course music as well as crop circles. So I don't know. She could be on to something there. I don't know if it's particularly connected to any one group, but music is mathematical. There's no question about it.
+Yes, and you know she's on to something in a way because, Freddy, there's a definite relationship mathematically, with of course music as well as crop circles. So I don't know. She could be on to something there. I don't know if it's particularly connected to any one group, but music is mathematical. There's no question about it.
 
 [02:17:32] Freddy Silva:  
 Absolutely, and in fact, it's a very good question because it does begin to demonstrate that anybody who works on a creative level, where the information comes from, and you know, there's so much information out there to prove that whenever we're working with an intuitive level of information, whether you're a painter, a musician, or just daydreaming, that information you basically drift off. Part of your soul drifts off into another level of reality where you are extracting information from an astral reference library, and that's where the ideas come from, and that's where we sort of meet the circle makers, so to speak. And that's where our ancestors also were able to do the same thing. They extrapolated the laws of the universe into which they hardwired into places like Stonehenge, and now we're finding the same information mathematically, musically, geometrically, in the crop circles as well. So it all comes full circle.

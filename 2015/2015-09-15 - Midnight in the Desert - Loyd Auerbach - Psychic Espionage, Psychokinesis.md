@@ -974,7 +974,7 @@ Yes, sir.
 Eighty-five kilohertz, getting a good signal tonight. Sorry, we lost them right then because I had a really good question for him.
 
 [01:28:56] Art Bell:  
-Really good. Okay, I will. I sir, I will write it down.
+Really good. Okay, I will. I, sir, I will write it down.
 
 [01:29:01] Caller 4 (Plasmon Polariton):  
 Well, it's a little complicated, but basically, I called you before one time when you were talking about these dark shadows. We built a box that would allow 3D visualizations, which would interact with your brainwaves, and I took this to the Richmond, Virginia Department of Ophthalmology at the Medical College.

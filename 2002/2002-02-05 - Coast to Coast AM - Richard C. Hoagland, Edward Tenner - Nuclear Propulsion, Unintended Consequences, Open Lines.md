@@ -257,7 +257,7 @@ Why do you think? Why do you think it would be a secret mission? Why not a fully
 Well, I was saying what the situation was 10 years ago. What is going on now is that we don't yet have the carrot. In other words, in this current budget situation, you know, with the war and all that and other priorities, they can't come right out and say, "I don't think we're going to go to Mars with men and women." There has not been that key reason yet. That's where the Odyssey retargeting and prioritization of Cydonia comes in, because the way this is ultimately going to work, I think, and I think my colleagues would agree, is that you find something incredibly important on Mars, you got to send men and women to go find out about, but of course you wouldn't have any way to get there.
 
 [00:19:47] Art Bell:  
-That Richard, that's the only way we're going to go to Mars. If they announce some major discovery that just fires up humanity, and by God, we've got to know about it, it's going to have to be something like signs of a prior civilization.
+That, Richard, that's the only way we're going to go to Mars. If they announce some major discovery that just fires up humanity, and by God, we've got to know about it, it's going to have to be something like signs of a prior civilization.
 
 [00:20:04] Richard C. Hoagland:  
 Gosh, what an idea!

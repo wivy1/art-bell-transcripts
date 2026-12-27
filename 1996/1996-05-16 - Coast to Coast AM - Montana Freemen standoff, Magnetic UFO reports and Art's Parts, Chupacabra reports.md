@@ -1901,7 +1901,7 @@ First-time caller line, you're on the air.
 Yes, I'm calling with a comment regarding the death.
 
 [02:17:40] Art Bell:  
-All right, if you would sir, get close to your phone and yell at us because you're very weak.
+All right, if you would, sir, get close to your phone and yell at us because you're very weak.
 
 [02:17:44] Caller 34 (Patrick):  
 Oh, okay. Can you hear me now?

@@ -1784,7 +1784,7 @@ Now let's go back to you know David's issue here, which is how do we crack the g
 But instead, they're going to, according to David, renovate the shuttle.
 
 [02:28:56] Richard C. Hoagland:  
-Exactly. So this is where the private initiative comes in, because David, what, how did we get to a public transportation system, a global airliner system from Lindbergh? Well, what were the steps? And I'm thinking of the prizes in particular.
+Exactly. So this is where the private initiative comes in, because, David, what, how did we get to a public transportation system, a global airliner system from Lindbergh? Well, what were the steps? And I'm thinking of the prizes in particular.
 
 [02:29:13] David Livingston:  
 They had well, obviously the Kelly Air Mail Act in '25, but there were a lot of aviation prizes and contests, and of course,

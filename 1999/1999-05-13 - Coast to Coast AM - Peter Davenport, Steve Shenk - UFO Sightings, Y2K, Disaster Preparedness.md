@@ -555,7 +555,7 @@ Right.
 With a little bit of understanding, at least it's my perception, and I'm in no way really knowledgeable about the subject. It's my perception that if people will apprise themselves, in other words, forewarned is forearmed, and just understand how fallout works, how radiation works, that literally they can, by just a little bit of knowledge, a little bit of preparation, a little bit of understanding, turn the statistics around so that 80% would survive and 20% would be lost.
 
 [00:56:09] Art Bell:  
-Could that really be done? Because Steve, you would have radiation with half-lives going out a long, long way. Even though the initial radiation would lessen within perhaps a couple of weeks, even there would be a long-term killer situation. I mean, I read On the Beach and oh,
+Could that really be done? Because, Steve, you would have radiation with half-lives going out a long, long way. Even though the initial radiation would lessen within perhaps a couple of weeks, even there would be a long-term killer situation. I mean, I read On the Beach and oh,
 
 [00:56:29] Steve Shenk:  
 I know.

@@ -782,7 +782,7 @@ Yeah.
 Watching these two nations poised on the brink of nuclear madness on a finite world where there are other guys that have nuclear weapons: South Africa, the Israelis, us, you know, the Soviet Union or Russia.
 
 [00:38:14] Art Bell:  
-I think Richard, they have a different attitude about it than we do.
+I think, Richard, they have a different attitude about it than we do.
 
 [00:38:18] Richard C. Hoagland:  
 They do, and I'll tell you what occurred to me. There is an eerie, almost cyclic, almost metaphysical aspect to this. Have you ever read the Bhagavad Gita?

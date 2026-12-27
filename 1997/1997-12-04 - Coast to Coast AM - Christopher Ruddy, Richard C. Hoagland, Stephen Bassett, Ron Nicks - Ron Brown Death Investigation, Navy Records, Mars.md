@@ -973,7 +973,7 @@ Gradually or suddenly.
 Well, he is saying that that March of 1999 is kind of D-Day. That's that he's gone on record and said that's you know, and it's a very honest, open position, and he has good credentials to have from his own perspectives.
 
 [02:10:59] Art Bell:  
-Maybe Richard, maybe we ought to ask him why he believes that.
+Maybe, Richard, maybe we ought to ask him why he believes that.
 
 [02:11:03] Stephen Bassett:  
 Well, let's clarify. I'm not saying that there is a D-Day, but rather I believe that the process that's going on in D.C. What I'm seeing, I don't think can continue beyond March without arriving at that point.

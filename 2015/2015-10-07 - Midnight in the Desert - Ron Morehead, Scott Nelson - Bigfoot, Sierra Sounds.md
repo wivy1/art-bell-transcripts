@@ -539,7 +539,7 @@ Yes,
 But it's so loud, especially when they're close to you.
 
 [00:49:11] Art Bell:  
-Now my comment would be, whatever it represents, I don't want to see it. Now Scott, listening to that after hearing other sounds of Bigfoot, what do you think?
+Now my comment would be, whatever it represents, I don't want to see it. Now, Scott, listening to that after hearing other sounds of Bigfoot, what do you think?
 
 [00:49:23] Scott Nelson:  
 Well, the resonance is certainly consistent with the Sierra creatures. It sounds legitimate to me.

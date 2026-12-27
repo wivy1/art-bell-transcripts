@@ -681,7 +681,7 @@ It's, I believe, our future, and I sure would like to see more money and more ef
 Well, I'm not an expert in the in quantum cryptography or in quantum computing, but I do know that certainly the U.S. government and most of the major computer manufacturers are very heavily investing in the next generation of computers, which are going to be quantum computers. And the reason why is because a quantum computer can operate at thousands to millions of times faster than current technologies. They compute not simply zeros and ones, but in effect they compute the whole range of possible answers all at once, because they're working on wave-like structures rather than particle-like structures. So.
 
 [01:29:30] Art Bell:  
-So a quantum computer, then Dean, would be able to, for example, give me an idea of the difference in what a quantum computer would do versus the fastest we've got at the moment.
+So a quantum computer, then, Dean, would be able to, for example, give me an idea of the difference in what a quantum computer would do versus the fastest we've got at the moment.
 
 [01:29:44] Dean Radin:  
 I actually have a quote somewhere in my book. I won't look it up at the moment, but it's something like a desktop quantum computer would be able to outcalculate every existing computer on the planet, just one.

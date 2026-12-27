@@ -212,7 +212,7 @@ Okay, all right, well, that's perfectly reasonable to say, Linda, and I'm sure y
 Well, it's odd that anybody from whether it's from any religious box or those fundamentalists in the southeastern United States, that if they feel a closeness to a divine God and Christ, why in the world would meeting nonhumans that didn't affect their relationship to the cosmos?
 
 [00:53:09] Art Bell:  
-Well, because Linda, to them, the word is the word. There is but one God. Period.
+Well, because, Linda, to them, the word is the word. There is but one God. Period.
 
 [00:53:17] Linda Moulton Howe:  
 And others not believing in that God shouldn't have any impact on them.

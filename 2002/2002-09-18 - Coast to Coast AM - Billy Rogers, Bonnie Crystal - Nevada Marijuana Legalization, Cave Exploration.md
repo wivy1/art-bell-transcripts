@@ -2277,7 +2277,7 @@ And we go back there. We return to be part of it, and it seems like it just seem
 It's fascinating, and it's a it's an unknown, and it's a frontier, and it will continue to be a frontier, probably as long as outer space is, because it is so difficult to get down very far underground. And we are continually finding new caves and finding new areas. And if there is evidence of old civilizations, it's very likely that we will find some of that in caves. And it's like a time machine going down there.
 
 [02:44:41] Art Bell:  
-But if that occurred, if you find that Bonnie, you would turn that to science, and it might be years before the rest of us would know about it. And there would be solid reasons for that, right?
+But if that occurred, if you find that, Bonnie, you would turn that to science, and it might be years before the rest of us would know about it. And there would be solid reasons for that, right?
 
 [02:44:52] Bonnie Crystal:  
 Absolutely.

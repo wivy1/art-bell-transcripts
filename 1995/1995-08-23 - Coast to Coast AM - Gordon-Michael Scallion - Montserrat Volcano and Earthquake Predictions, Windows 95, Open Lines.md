@@ -2699,7 +2699,7 @@ All right now now you're beginning you're beginning
 This is great this is wonderful
 
 [03:09:59] Art Bell:  
-Sir you're repeating yourself
+Sir, you're repeating yourself
 
 [03:10:00] Caller 44:  
 I know I'm sorry about that but I mean it it is amazing with the PowerPCs because people always said that the Macintoshes weren't good because they didn't have the speed that the IBMs had, but with the PowerPCs, they do have the speed now. In fact, they've got beyond the speed. I think the newest ones they're 132 megahertz.

@@ -1790,7 +1790,7 @@ Well, the president
 Because the mother's life is in jeopardy.
 
 [01:55:48] Art Bell:  
-Right, right. Understand, the president, the president sir, is still saying he's going to veto the measure.
+Right, right. Understand, the president, the president, sir, is still saying he's going to veto the measure.
 
 [01:55:55] Caller 16 (Billy):  
 And well, I just want to let you know that they did change that bill so that the doctor can abort the fetus if the mother's life is in danger during a delivery.

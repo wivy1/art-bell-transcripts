@@ -307,7 +307,7 @@ Plane is flying over the Earth as a fixed frame of reference, which is indeed ro
 There's no relative motion relative to the spin of the Earth. So you're arguing that objects traveling in opposite directions don't have a higher relative difference in speed than objects traveling in the same direction?
 
 [00:22:08] Josh Grindlay:  
-No, because Jon, look, you're getting mixed up here. No, the plane takes off from New York. It is on a spinning platform, and whether it's going east or west, it always has that angular velocity that it had when it left the airport.
+No, because, Jon, look, you're getting mixed up here. No, the plane takes off from New York. It is on a spinning platform, and whether it's going east or west, it always has that angular velocity that it had when it left the airport.
 
 [00:22:24] Jon the Morgile:  
 Always, always,

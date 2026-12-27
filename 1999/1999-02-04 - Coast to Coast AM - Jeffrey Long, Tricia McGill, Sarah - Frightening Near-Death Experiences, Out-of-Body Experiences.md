@@ -868,7 +868,7 @@ Or maybe you were familiar with it.
 Pardon me.
 
 [00:53:58] Tricia McGill:  
-Could it be possible that Sarah, you were familiar with it because you'd been there before?
+Could it be possible that, Sarah, you were familiar with it because you'd been there before?
 
 [00:54:04] Sarah:  
 That's very possible. I have no idea. All I know is that it had a strange fascination to me in its horror in its horrible way.

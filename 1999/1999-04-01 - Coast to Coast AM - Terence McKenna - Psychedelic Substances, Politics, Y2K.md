@@ -54,7 +54,7 @@ Now we're throwing, of course, these cruise missiles. Firing these cruise missil
 Well, and remember, ground troops couldn't make a difference in Vietnam either. Yes, I think aerial bombing - how many times in the 20th century are we going to learn that it's insufficient and it's a very weak-kneed approach if you're talking about all-out war with fascists?
 
 [00:14:53] Art Bell:  
-And then Terence, also, even if we did bomb them, which I suppose is conceivable, to the point where they said, "Okay, we'll talk about peace," and then we move peacekeepers. We're peacemakers now, not peacekeepers. But we finally get peacekeepers in there. There is no exit strategy at all. Look at Bosnia. They said we'd be there for a year and then a year and a half and then on and on and on. We'd never get out. And when we do finally leave, they will resume the same thing they were doing.
+And then, Terence, also, even if we did bomb them, which I suppose is conceivable, to the point where they said, "Okay, we'll talk about peace," and then we move peacekeepers. We're peacemakers now, not peacekeepers. But we finally get peacekeepers in there. There is no exit strategy at all. Look at Bosnia. They said we'd be there for a year and then a year and a half and then on and on and on. We'd never get out. And when we do finally leave, they will resume the same thing they were doing.
 
 [00:15:27] Terence McKenna:  
 Yes, well, NATO seems to have become the kind of military arm of the world corporate state that many people feared.

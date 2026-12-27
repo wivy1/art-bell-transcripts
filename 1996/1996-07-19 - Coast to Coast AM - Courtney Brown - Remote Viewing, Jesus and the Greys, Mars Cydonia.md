@@ -1374,7 +1374,7 @@ Now listen. We have Martians out there with about a hundred and fifty year techn
 Nurseries, oh my god -- hold it right --
 
 [02:25:07] Art Bell:  
-Doctor, Doctor you must hold. It's a good cliffhanger anyway. Stay right where you are.
+Doctor, Doctor, you must hold. It's a good cliffhanger anyway. Stay right where you are.
 
 [02:25:13] Courtney Brown:  
 I'll be here.
@@ -1431,7 +1431,7 @@ Well there was SKS48.
 There's all types of problems like that. Now, with Mars, there's a similar thing, there's an internal rule in NASA saying that there's no live coverage before it goes through security clearance, of anything that they discover on Mars. So, you know, NASA knows that there's something going on, in fact, in Cosmic Voyage, in the chapter about the Mars Observer probe that was taken out, uh, I actually cite a New York Times article, and, you know, and in that front section of the New York Times they actually, when Mars observer uh, _was_ taken out, uh, some of the people in NASA started to talk openly, and in that New York Times article it actually describes, it actually quotes some of the people uh saying "Look, that place is a jinxed place," we're actually talking about, uh.
 
 [02:33:36] Art Bell:  
-Doctor I remember when the Mars Observer was destroyed. And I can't recall the source, I'm so sorry, but there was something about an object, or something, that was just briefly seen, or sensed --
+Doctor, I remember when the Mars Observer was destroyed. And I can't recall the source, I'm so sorry, but there was something about an object, or something, that was just briefly seen, or sensed --
 
 [02:33:49] Courtney Brown:  
 No. You're thinking now about the Phoebos probe that the Russians sent out. And what happened was the uh, they took out that probe as well, and what happened was, the last photo that came from the Phoebos probe was of a, basically a very highly lighted ET ship approaching the craft at high speed.

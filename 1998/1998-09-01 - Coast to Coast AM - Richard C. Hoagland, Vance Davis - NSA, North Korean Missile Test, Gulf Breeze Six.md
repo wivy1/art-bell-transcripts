@@ -881,7 +881,7 @@ Well, they probably still do.
 In some cases, they do. It's a matter that even they've lost a touch of that, and of course we have the great turns of stories and how they try to bend things and throw things. We have it in within the UFO community just as bad. It's human nature to do that.
 
 [00:49:41] Art Bell:  
-Well, then Vance, the following assumption can be made, and that is that the only way you're able to say on my radio program tonight what you're saying, the only way you're able to say that is because they want it said, which makes you an agent of disinformation, or of a partial truth, or even a truth that they, in quotes, want out. Is that a correct assessment, Richard?
+Well, then, Vance, the following assumption can be made, and that is that the only way you're able to say on my radio program tonight what you're saying, the only way you're able to say that is because they want it said, which makes you an agent of disinformation, or of a partial truth, or even a truth that they, in quotes, want out. Is that a correct assessment, Richard?
 
 [00:50:13] Richard C. Hoagland:  
 That is a very correct assumption and assessment, Art. Art, let me take a stab at this. All right. I mean, obviously, I do not consider myself a fool. I have spent with my colleagues 15 years against very considerable odds trying to get one agency, NASA, to be held accountable for a set of extraordinary images with stunning implications taken 20 years ago.

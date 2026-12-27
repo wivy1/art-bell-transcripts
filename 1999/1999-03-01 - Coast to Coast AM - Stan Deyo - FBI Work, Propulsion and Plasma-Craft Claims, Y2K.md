@@ -1542,7 +1542,7 @@ Uh huh.
 And then they actually occurred.
 
 [02:32:50] Art Bell:  
-Well, I think that Stan, you've had a number of dreams, haven't you? That you have considered to be prophecy that have come true or mostly true.
+Well, I think that, Stan, you've had a number of dreams, haven't you? That you have considered to be prophecy that have come true or mostly true.
 
 [02:32:59] Stan Deyo:  
 Oh yeah, the ones that are still hanging out are the most recent ones to do with only with Lake Taupo over in New Zealand. But you certainly know the difference between a normal dream and one of these things when it grabs you. You don't forget it.

@@ -1292,7 +1292,7 @@ When you say the evidence, what do you mean?
 Photographic evidence. I had different, and some of the evidence which Art has. I had some other video tape of the creature in the garage moving, alive, which I no longer have.
 
 [01:48:21] Art Bell:  
-You know Doctor, you're lucky to be alive! Did you ever attempt to remove this creature's clothing?
+You know, Doctor, you're lucky to be alive! Did you ever attempt to remove this creature's clothing?
 
 [01:48:35] Jonathan Reed:  
 During the second examination which I made with my friend, we went over the body very, very carefully and I documented everything. We photographed it.

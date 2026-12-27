@@ -1259,7 +1259,7 @@ Oh, you mean what to call Mr. Clinton's foray into Getting arms to the Bosnians.
 Yes, well, I thought that was the beginning of the end. So we should put an end to some of these things. Why don't you call it the End Gate?
 
 [01:15:55] Art Bell:  
-End Gate. Well, because Leonard, there are going to be gates for as long as you and I are alive. There is not going to be an end gate.
+End Gate. Well, because, Leonard, there are going to be gates for as long as you and I are alive. There is not going to be an end gate.
 
 [01:16:04] Caller 17 (Leonard):  
 You know what? You know what to do about that cat.

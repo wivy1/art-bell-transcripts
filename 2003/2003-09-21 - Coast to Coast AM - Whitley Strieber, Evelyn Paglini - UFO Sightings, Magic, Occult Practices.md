@@ -2326,7 +2326,7 @@ I say this tongue in cheek all the time. I'm a recovering Catholic and a born ag
 Doors, yes.
 
 [02:34:40] Caller 8 (Michael):  
-And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away. Right, it's understood, I believe, that one should burn the board.
+And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that, Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away. Right, it's understood, I believe, that one should burn the board.
 
 [02:35:24] Evelyn Paglini:  
 Absolutely.

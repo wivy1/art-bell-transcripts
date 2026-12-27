@@ -3220,7 +3220,7 @@ Good morning. This is Alma from Perth Amboy, New Jersey, listening to you on 145
 All right.
 
 [04:17:12] Caller 27 (Alma):  
-All right. Now Sylvia, what kind of required is there any reading I can do on developing psychic abilities that would help?
+All right. Now, Sylvia, what kind of required is there any reading I can do on developing psychic abilities that would help?
 
 [04:17:23] Sylvia Browne:  
 I think yeah, you can read a lot, but I think it's very much like Art was saying just a few minutes ago. I think it's going with that gut level feeling, as minimal as that sounds, because it's that's very large. Listening to the inner voice and acting on it. The more you do that, it's like a muscle that you keep exercising, and then being brave enough to say it or do it.

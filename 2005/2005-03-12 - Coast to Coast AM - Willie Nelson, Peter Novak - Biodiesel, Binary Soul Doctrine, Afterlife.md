@@ -1825,7 +1825,7 @@ Oh, sorry about that. Well, anyway, I heard you were saying something like someb
 Yes.
 
 [02:25:34] Caller 14 (Brandy):  
-And then Peter, you said that's like the sour grapes situation, and I'm kind of wondering if maybe the Eastern people believe to choose light for reincarnation for a second chance of being better in a different life because maybe they know they've screwed up and they're too afraid of judgment quite yet, and maybe they think that because there is the opinion to go to, or I'm sorry, because there is an option to go both ways instead of just one way that maybe they're just not quite ready for judgment, and maybe the Western thinks that we should choose the dark way for a chance of final judgment and hopes to get into heaven even if they're even if they've had a less than perfect life, and hoping that they would have forgiveness from Jesus.
+And then, Peter, you said that's like the sour grapes situation, and I'm kind of wondering if maybe the Eastern people believe to choose light for reincarnation for a second chance of being better in a different life because maybe they know they've screwed up and they're too afraid of judgment quite yet, and maybe they think that because there is the opinion to go to, or I'm sorry, because there is an option to go both ways instead of just one way that maybe they're just not quite ready for judgment, and maybe the Western thinks that we should choose the dark way for a chance of final judgment and hopes to get into heaven even if they're even if they've had a less than perfect life, and hoping that they would have forgiveness from Jesus.
 
 [02:26:21] Art Bell:  
 Peter?

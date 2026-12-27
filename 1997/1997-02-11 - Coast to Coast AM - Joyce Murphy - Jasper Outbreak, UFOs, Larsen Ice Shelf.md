@@ -3137,7 +3137,7 @@ Alrighty. And one last thing. I was just speculating. They sent up the space shu
 The Hubble.
 
 [02:35:12] Caller 35:  
-Yep. Just thought that might be interesting sir. Pure speculation, but I don't know exactly what they were upgrading it to do.
+Yep. Just thought that might be interesting, sir. Pure speculation, but I don't know exactly what they were upgrading it to do.
 
 [02:35:21] Art Bell:  
 Oh, probably to see comets better.

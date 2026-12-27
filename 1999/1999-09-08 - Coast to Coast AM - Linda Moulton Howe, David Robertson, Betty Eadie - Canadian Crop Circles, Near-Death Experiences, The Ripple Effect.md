@@ -273,7 +273,7 @@ Yeah, we, but we haven't got the things developed yet. We took them to the thing
 All right. In the meantime, on my website, I do have the diagram Linda sent, and I - when I first looked at it, I mean, it's like modern art. I said it earlier. To me, it looks like almost a formation or an alignment of planets.
 
 [00:36:41] Linda Moulton Howe:  
-Well, and the other interesting thing, Art, following up the observation earlier about remoteness. This is the very first time that I know that anything in the fractal category has been in North America. We've had pictograms in Canada and we've had pictograms in the United States, but we've never had a let's call it a three-armed Julia set sort of theme like this one now up in Neilburg, and I think David, you could talk to us about how difficult it would be for anybody to know that formation was there. Here, you guys who were working right there didn't know it was there till you went right over.
+Well, and the other interesting thing, Art, following up the observation earlier about remoteness. This is the very first time that I know that anything in the fractal category has been in North America. We've had pictograms in Canada and we've had pictograms in the United States, but we've never had a let's call it a three-armed Julia set sort of theme like this one now up in Neilburg, and I think, David, you could talk to us about how difficult it would be for anybody to know that formation was there. Here, you guys who were working right there didn't know it was there till you went right over.
 
 [00:37:27] Art Bell:  
 Let's try this one, Linda. Since we actually have David, a farmer, on the line, the farmer. David, could you go out and in your own field and create this?

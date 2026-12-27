@@ -513,7 +513,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [00:47:26] Art Bell:  
 From Provo, Utah, my guest is David H. Scott, and he's here talking about the world unseen. I guess it's another book title, but indeed it is the world unseen. But I guess you can know about it, and we're talking about it, and we'll talk more about it with David in just a moment. First, 800-
 
-Going back now to our guest, David Scott, and I think David, you will be interested in this fax that just arrived for the two of us. A statement for you and Mr. Scott. This comes from Eric in San Francisco. "My mother recently passed away with cancer, and she was definitely conscious right up until the last minute. Was not on any medications, and she kept saying, quote, 'They're trying to get me to come across the ridge,' and she would say, quote, 'But I'm not ready yet.' End quote. She left this world so peacefully with a smile on her face that I definitely believe she saw something much better beyond our plane of reality."
+Going back now to our guest, David Scott, and I think, David, you will be interested in this fax that just arrived for the two of us. A statement for you and Mr. Scott. This comes from Eric in San Francisco. "My mother recently passed away with cancer, and she was definitely conscious right up until the last minute. Was not on any medications, and she kept saying, quote, 'They're trying to get me to come across the ridge,' and she would say, quote, 'But I'm not ready yet.' End quote. She left this world so peacefully with a smile on her face that I definitely believe she saw something much better beyond our plane of reality."
 
 What do you think of that one, David?
 

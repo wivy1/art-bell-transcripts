@@ -1469,7 +1469,7 @@ If you'll bear with me, I'll say it briefly, and then you can comment on this. L
 All right, Bill. Well, Doctor,
 
 [02:23:41] Janis Amatuzio:  
-I think that's fascinating. I think there's-I think Bill, there's some very, what I think are real elements of truth in what you say. But you know, more than anything else, we don't know. I think we may come to some more and more scientific conclusions, but it takes us right to the edge of the mystery. I just don't think we know.
+I think that's fascinating. I think there's-I think, Bill, there's some very, what I think are real elements of truth in what you say. But you know, more than anything else, we don't know. I think we may come to some more and more scientific conclusions, but it takes us right to the edge of the mystery. I just don't think we know.
 
 [02:24:04] Art Bell:  
 I too find myself more in agreement with him than disagreement, and I don't know about religion. I'm respectful of it as you are, but I don't know about it. What I do seem to know more about is this increasing amount of evidence that there simply is something that goes on, and I'm not sure. You know, I will get a million emails saying, "Fool! Of course you go on. It's God, you know." And so that's all right. That's fine. I it may well be, and I hope that's true. Doctor, do you have an email address? And be cautious here.

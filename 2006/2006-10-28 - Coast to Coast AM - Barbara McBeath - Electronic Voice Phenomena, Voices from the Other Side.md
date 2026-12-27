@@ -831,7 +831,7 @@ Boy, all right, here it comes.
 This is where over here, where Roger got grabbed.
 
 [01:20:26] Art Bell:  
-Oh boy! Oh, now Barbara, that's sad.
+Oh boy! Oh, now, Barbara, that's sad.
 
 [01:20:29] Barbara McBeath:  
 That's

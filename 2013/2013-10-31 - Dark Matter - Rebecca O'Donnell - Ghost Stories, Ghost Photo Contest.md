@@ -340,7 +340,7 @@ Yeah.
 She stopped, and that classic fight or flight kicked in, and she got mad. She was angry. She was scared, but she was angry. So she threw it in reverse and she rushed back to the point where the creature was, and nothing was there. It was just a sapling, and she had that. She had a cold sweat, and she was just sitting there. The car was idling, and all the lights turned on at once. And
 
 [00:30:42] Art Bell:  
-Well, you sir have a wife with cojones. Let me tell you,
+Well, you, sir, have a wife with cojones. Let me tell you,
 
 [00:30:47] Caller 3 (Jason):  
 She's the bravest woman I know.

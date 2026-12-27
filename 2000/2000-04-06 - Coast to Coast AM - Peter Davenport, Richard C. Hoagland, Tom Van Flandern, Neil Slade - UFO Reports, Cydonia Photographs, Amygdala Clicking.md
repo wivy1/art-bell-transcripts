@@ -1393,7 +1393,7 @@ You mean like an actual click?
 An actual auditory sound.
 
 [01:11:47] Art Bell:  
-I've had head sounds. Now Neil, by that I mean an occasional kind of a buzzing sound that you know is internal, not external.
+I've had head sounds. Now, Neil, by that I mean an occasional kind of a buzzing sound that you know is internal, not external.
 
 [01:11:57] Neil Slade:  
 Yeah, I'm not talking about something caused by the inner ear. I'm talking about a perception of sound that's caused directly by the transmission of neurochemicals over the synapses. It's an internal electrical chemical stimulus that your brain interprets as a sound.

@@ -1047,7 +1047,7 @@ Oh yeah.
 And we have the other cases that seem indisputably to be physical, real events that occurred with multiple, multiple witnesses. So how in heaven's name do we separate the two? I guess that is the job.
 
 [01:12:41] Caller 2 (Emily):  
-Yes, and also that Ann, you mentioned the Celtic folk and or the fairy folk and the gods of old. I'd like to hear a little more, if I could, and then I'll hang up, of your opinion of the fact that is- has it- have the myths masked the aliens or has the aliens masked the myths?
+Yes, and also that, Ann, you mentioned the Celtic folk and or the fairy folk and the gods of old. I'd like to hear a little more, if I could, and then I'll hang up, of your opinion of the fact that is- has it- have the myths masked the aliens or has the aliens masked the myths?
 
 [01:13:01] Art Bell:  
 That's a good question, Ann.

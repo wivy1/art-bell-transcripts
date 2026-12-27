@@ -555,7 +555,7 @@ It surely is.
 We're going to see where there's hatred in the world and where there's love in the world, and
 
 [00:59:57] Art Bell:  
-Yes. And how sir, how we react to this is going to define who we are.
+Yes. And how, sir, how we react to this is going to define who we are.
 
 [01:00:04] Caller 8 (Quentin):  
 Exactly, and I think that the biggest defense we have is to choose love at every turn, because, you know, if we match that hatred, then we're just contributing more of that to the world.

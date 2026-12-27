@@ -1188,7 +1188,7 @@ Whitley, is it your opinion that they, in quotes, want the door open?
 Well, I think they're here. I could never speculate about what their motives may be. I can't even speculate about that. All I can say is they're around, and they seem to be, especially in the past couple of years, really around a lot, and in a lot of unusual, new ways. Like that thing that's up on your website, up on Coast's website, of that strange sort of smoke trail that was taped over Canada, that's an example of the kind of odd sort of phenomenon that keeps being reported from all around the world. All kinds of not that particular phenomenon, but other weird things seem to be happening. That like there are constantly now. I get photographs of holes in clouds where there'll be a cloud cover with a big round hole in it.
 
 [01:55:56] Art Bell:  
-What is that about? Maybe Whitley, they're concerned about that door opening as well, and maybe that's why they don't. As so many people have said, it that's why they don't land on the White House lawn.
+What is that about? Maybe, Whitley, they're concerned about that door opening as well, and maybe that's why they don't. As so many people have said, it that's why they don't land on the White House lawn.
 
 [01:56:07] Whitley Strieber:  
 Maybe it's true. Maybe that maybe they realize that if the door did open, it would ruin us in a particular sense.

@@ -1384,7 +1384,7 @@ Or I like to have this for you to review, please. You know, something obviously 
 It is. It is. It's also an environment where there's a lot of potential legal liabilities where people can drive into things that they don't see, so you have a big lawsuit on your hands. But I really, as from a sociological standpoint, I can't really. It's difficult, really, for me to understand that. I mean, when I invented it,
 
 [01:40:10] Art Bell:  
-Not for me, because Ray, we've always been able to depend on at least a few things here on Earth, and one of them is you can believe what you see. Usually, in other words, if you're standing somewhere and you're looking at a building or a city off in the distance, or I don't know, whatever. That's one of the things you can take to the bank: what you see with your own eyes, and if that's not going to be true any longer, that's going to change a basic tenet of life, right?
+Not for me, because, Ray, we've always been able to depend on at least a few things here on Earth, and one of them is you can believe what you see. Usually, in other words, if you're standing somewhere and you're looking at a building or a city off in the distance, or I don't know, whatever. That's one of the things you can take to the bank: what you see with your own eyes, and if that's not going to be true any longer, that's going to change a basic tenet of life, right?
 
 [01:40:40] Ray Alden:  
 I think I can make an analogy with the computer. People can enhance photos and things like that in such a way that it's difficult to detect what is reality.

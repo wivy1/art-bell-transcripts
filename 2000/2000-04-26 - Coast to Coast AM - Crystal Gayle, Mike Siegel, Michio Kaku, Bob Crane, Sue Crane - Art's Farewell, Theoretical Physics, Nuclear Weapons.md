@@ -1042,7 +1042,7 @@ Which possibility would surprise you more?
 I think what would surprise me more if we're the only one. If we are the only one, that would really surprise me. As Arthur C. Clarke said, either we are alone or we are not alone. Either proposition is frightening.
 
 [01:50:31] Art Bell:  
-Yes, it is. Would it change, Professor your views about creation and the possibility of the God of the Bible? Would it change any of that for you if we did make a determination that hey, we're it?
+Yes, it is. Would it change, Professor, your views about creation and the possibility of the God of the Bible? Would it change any of that for you if we did make a determination that hey, we're it?
 
 [01:50:52] Michio Kaku:  
 If we were the only ones in the universe, that would be quite scary. It'd be frightening, in fact, because we are ripping apart our planet, polluting it, degrading the oceans, degrading the atmosphere, and if we're the only ones, and we are the cradle of intelligent life for the Milky Way galaxy, and here we are, you know, flushing it down the toilet. That's very depressing. So I would like to believe that there are other star systems out there that could have Type 1 civilizations that are mature, that that have solved the greenhouse effect, that have solved nuclear weapons. They've attained planetary status. They are Type 1. I would love to believe that there are stable, mature Type 1 civilizations out there that have negotiated all these barriers. Because if we're the only one, it's pretty scary. You know, it's pretty scary to be the only one, and to have the cradle of intelligent life, and then to mess it up.

@@ -2008,7 +2008,7 @@ Or we?
 [02:02:47] Art Bell:  
 No. You know. You know what that guy was doing. I'm going to tell you what he was doing, so that you know. I blew him off the air. He was talking about assassination. You're a fool, sir. You're a damn fool. I don't know what's the matter with you, but that's no way to get rid of a president. And then he was talking about the vice president as well.
 
-You sir are a damn fool, and you don't understand what this country is about. You don't understand what just happened on Tuesday, and what you're going to get, sir, is is the end of America as you know it. Is that maybe that's what you want? Well, I'm not putting that kind of thing on the air. I'm not putting you on the air. Don't call me anymore. You call somebody else's program. Not here. Not with that kind of crap. On the first-time caller line, you're on the air.
+You, sir, are a damn fool, and you don't understand what this country is about. You don't understand what just happened on Tuesday, and what you're going to get, sir, is is the end of America as you know it. Is that maybe that's what you want? Well, I'm not putting that kind of thing on the air. I'm not putting you on the air. Don't call me anymore. You call somebody else's program. Not here. Not with that kind of crap. On the first-time caller line, you're on the air.
 
 [02:03:50] Caller 35:  
 Yes. Good morning, Art.
