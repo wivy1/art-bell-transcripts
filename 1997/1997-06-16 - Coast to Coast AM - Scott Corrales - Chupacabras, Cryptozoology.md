@@ -329,21 +329,33 @@ Radiation, thalidomide, all kinds of nasty things have been tested there. So, it
 Well, what do we gain by cloning, Scott?
 
 [00:30:19] Scott Corrales:  
-Well, I guess cloning-you know-to digress here would be probably a good way of someday being able to clone certain organs to reproduce organs for people who need transplants, et cetera. However, there has been talk, and certainly the book Chupacabras does mention this. A gentleman who claimed to have seen Chupacabras in Arizona or New Mexico, right?
+Well, I guess cloning-you know-to digress here would be probably a good way of someday being able to clone certain organs to reproduce organs for people who need transplants, et cetera. However, there has been talk, and certainly the book Chupacabras does mention this. A gentleman who claimed to have seen Chupacabras in Arizona or New Mexico-
 
 [00:30:45] Art Bell:  
-1950s. Or in the 50s? 50s.
+That's right.
+
+[00:30:45] Scott Corrales:  
+In the 1950s.
+
+[00:30:46] Art Bell:  
+Oh, in the '50s?
 
 [00:30:48] Scott Corrales:  
-That's correct.
+In the '50s, that's correct.
 
 [00:30:49] Art Bell:  
 In the '50s.
 
 [00:30:49] Scott Corrales:  
-In the '50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the "quote unquote" cargo manifest of a crashed UFO, and
+In the '50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the "quote unquote" cargo manifest of a crashed UFO, and-
 
-[00:31:03] Art Bell:  
+[00:31:04] Art Bell:  
+Mm-hmm.
+
+[00:31:05] Scott Corrales:  
+That-
+
+[00:31:05] Art Bell:  
 See, here we go again. Now, you're kind of jumping around here with regard to the UFO connection.
 
 [00:31:12] Scott Corrales:  

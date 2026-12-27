@@ -1039,7 +1039,7 @@ Don't-
 Well, I had always heard figures like 60% or better, sometimes better, of the people that are in jail are in jail because of drug-related crimes. Now, the president said specifically that even youth crime is down, but youth drug use is up. So, to me, if that be true, then then the connection that everybody says is absolute between crime and drugs can't be true. I'm just confused.
 
 [01:14:26] Caller 22 (Scott):  
-Maybe it has something to do with the particular type of drug. Like maybe more addictive ones.
+Maybe it has something to do with the particular type of drugs. Like maybe more addictive ones.
 
 [01:14:30] Art Bell:  
 Well, the use of crack, the use of crack in the last year is up 166%. Heroin by slightly less.
