@@ -1880,16 +1880,46 @@ Hello.
 Yes, you're on the air.
 
 [02:14:30] Caller 27 (Dorothy):  
-Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile Three Mile Island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would be the first step in getting action.
+Oh, I wanted to ask you. I tell you, I- that this is Dorothy from Calif- Wil- Wilseyville, California.
+
+[02:14:40] Art Bell:  
+Yes.
+
+[02:14:41] Caller 27 (Dorothy):  
+And the- what I see in this here three mile Three Mile Island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would be the first step in getting action.
 
 [02:15:15] Art Bell:  
-Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please. Turn your. Hi there. Hi. Hang on, let me
+Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi.
+
+[02:16:14] Caller 28:  
+Hello?
+
+[02:16:14] Art Bell:  
+Hello?
+
+[02:16:15] Caller 28:  
+Hello?
+
+[02:16:16] Art Bell:  
+Hello?
+
+[02:16:17] Caller 28:  
+Hello?
+
+[02:16:18] Art Bell:  
+Turn your radio off, please.
+
+[02:16:20] Caller 28:  
+Turn your radio off. Hi there.
+
+[02:16:22] Art Bell:  
+Hi.
 
 [02:16:23] Caller 28:  
-Turn you off.
+Hang on, let me turn the radio off.
 
 [02:16:25] Art Bell:  
-I've got something wrong with this phone line. There, I'm going to move on. That's a bad phone line. Wildcard line, you're on the air.
+Oh, he's got something wrong with his phone line there. I'm going to move on. That's a bad phone line. Wildcard line, you're on the air.
 
 [02:16:34] Caller 29:  
 KQED, Southern California.

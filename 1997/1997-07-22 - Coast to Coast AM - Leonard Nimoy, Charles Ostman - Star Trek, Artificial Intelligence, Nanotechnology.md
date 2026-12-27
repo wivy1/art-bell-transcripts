@@ -1238,10 +1238,34 @@ Wrong use of technology.
 Yes, what do you think such a machine would do?
 
 [01:20:19] Caller 13 (Cyrus):  
-Probably, most likely, not being at odds with us, rather than putting the ideas that you know it would be a bad thing on it. Perhaps it would see the beauty of the human race and point out to us quite simply: you are destroying yourselves through the wrong use of technology. Your fundamental beliefs of physics, science, medicine, everything are wrong from the get go.
+Probably, most likely, not being at odds with us, rather than putting the ideas that you know it would be a bad thing on it. Perhaps it would see the beauty of the human race and point out to us quite simply: you are destroying yourselves through the wrong use of technology.
+
+[01:20:35] Art Bell:  
+Mm-hmm.
+
+[01:20:35] Caller 13 (Cyrus):  
+Your fundamental beliefs of physics, science,
+
+[01:20:38] Art Bell:  
+Yes.
+
+[01:20:38] Caller 13 (Cyrus):  
+Medicine, everything are wrong
+
+[01:20:40] Art Bell:  
+Yes.
+
+[01:20:40] Caller 13 (Cyrus):  
+From the get go.
 
 [01:20:41] Art Bell:  
 Yes. All right. Suppose it said all that, and still we plow forth. At some point, it would make a decision in our behalf, one that we might not necessarily be all that pleased about.
+
+[01:20:55] Caller 13 (Cyrus):  
+Mm-hmm.
+
+[01:20:56] Art Bell:  
+Mm-hmm.
 
 [01:20:57] Caller 13 (Cyrus):  
 Well, that's one view. I think it could be a beautiful thing. I think it could point out the inherent untruths of our reality-
