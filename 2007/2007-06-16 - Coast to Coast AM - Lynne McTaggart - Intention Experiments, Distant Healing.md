@@ -1704,7 +1704,13 @@ That's a great idea with hypnotists too. I mean, certainly hypnosis is another f
 Okay, let's see. Let's try Wade in Minnesota. All the way up in Minnesota, you're on with Lynne McTaggart.
 
 [02:32:56] Caller 19 (Wade):  
-Hello. Hi. I'd kind of like to connect two things and ask what both of you think about whether or not, if everyone were to learn how to communicate with their minds, would we run out of bandwidth like the cell phones?
+Hello.
+
+[02:32:56] Art Bell:  
+Hi.
+
+[02:32:57] Caller 19 (Wade):  
+I'd kind of like to connect two things and ask what both of you think about whether or not, if everyone were to learn how to communicate with their minds, would we run out of bandwidth like the cell phones?
 
 [02:33:13] Lynne McTaggart:  
 What a question! You know, we can't tell until we try that. But I mean, scientifically, it would suggest not because if we are communicating, as I think we are, if we're sending and receiving all the time through light emissions, and we're sending and receiving through quantum waves and through the zero point field and through the field, then you know, waves have an infinite capacity for getting and sending information, and so I would say no.

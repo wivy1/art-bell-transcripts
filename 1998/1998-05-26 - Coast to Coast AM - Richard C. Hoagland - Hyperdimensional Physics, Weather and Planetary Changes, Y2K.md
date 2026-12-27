@@ -995,10 +995,10 @@ And he mentioned a rather remarkable correlation that nobody has a theoretical f
 Well, I've tracked for years earthquakes and the solar cycle, and I think I've found connections indeed between eruptions on the sun, magnetic storms, and earthquakes. I've been fooling with that for years, but I don't know of any hard science that says it's true.
 
 [01:12:15] Richard C. Hoagland:  
-Well, there is, and that's what we're correlating. What's going to appear in the sequel to the Monuments of Mars, which is going to be called the Heritage of Mars. This is kind of a preview show tonight because the numbers are there, the papers are there. It's a very time-consuming and laborious process to comb through thousands of scientific papers and find one here and one there that didn't get a lot of notoriety or a lot of attention that basically was ignored. But in fact, has data which is part of the bigger picture, the bigger model. There's another component of this we have to understand, and that is that the hyper-dimensional model predicts very firmly that there have to be at least one or two more planets out beyond Pluto which we have not yet found. You know that Dr. Van Flandern was participant in a study at the Naval Observatory when he was there in an effort to find an extra-Plutonian planet,
+Well, there is, and that's what we're correlating. What's going to appear in the sequel to the Monuments of Mars, which is going to be called the Heritage of Mars. This is kind of a preview show tonight because the numbers are there, the papers are there. It's a very time-consuming and laborious process to comb through thousands of scientific papers and find one here and one there that didn't get a lot of notoriety or a lot of attention that basically was ignored. But in fact, has data which is part of the bigger picture, the bigger model. There's another component of this we have to understand, and that is that the hyper-dimensional model predicts very firmly that there have to be at least one or two more planets out beyond Pluto which we have not yet found. You know that Dr. Van Flandern was participant in a study at the Naval Observatory when he was there in an effort to find an extra-Plutonian planet. Planet X, right?
 
 [01:13:08] Art Bell:  
-Planet X, right? Yeah, yeah. Richard, I want to understand something here before we move on. This is important. We're saying that these sun cycles account for the activity in earthquakes, volcanism, ocean temperatures, that sort of thing. We're coupling it, right?
+Yeah, yeah. Richard, I want to understand something here before we move on. This is important. We're saying that these sun cycles account for the activity in earthquakes, volcanism, ocean temperatures, that sort of thing. We're coupling it, right?
 
 [01:13:25] Richard C. Hoagland:  
 Yeah, well, that's what we're trying to do here. There are short-term cycles and there are long-term cycles. There was a gentleman named Dewey who was a he was an economist. He was picked by Hoover in the 1930s to basically figure out why the American economy was going to hell in a handbasket, and eventually Dewey went on to found an institute associated with the University of Pittsburgh called the Foundation for the Study of Cycles. And his work, a tremendous body of work, was donated to Enterprise a few years ago by his descendants, who have now moved. I forget they were at the University of. They were in Irvine, associated with the University of Southern California, and I think now they're back east, associated with Princeton.
@@ -1013,7 +1013,7 @@ Well, not recorded history, but what Dewey and his colleagues were able to do go
 Well, they do core sampling for that.
 
 [01:14:52] Richard C. Hoagland:  
-That's another way of doing it. All right. And what Dewey and his guys did was they looked at all kinds of cycles, and they found that the Earth is subjected in all different phenomena, ranging from geology to meteorology to living systems to cyclic changes that and be in phase or in counter phase, but totally unrelated to the phenomena in question. In other words, you have migrations of lemming, all right, and you have bushels of wheat grown in Kansas. And what they found is that there was a correlation, and this is published in Dewey's classic book, which was so-called Cycles. You find wonderful graphic correlation for people who love you know graphs and tables between things that you would in no way at all think are connected. So of course the mainstream says this is just voodoo and you're just doing numerology.
+That's another way of doing it. All right. And what Dewey and his guys did was they looked at all kinds of cycles, and they found that the Earth is subjected in all different phenomena, ranging from geology to meteorology to living systems to cyclic changes that appear to turn and be in phase or in counter phase, but totally unrelated to the phenomena in question. In other words, you have migrations of lemming, all right, and you have bushels of wheat grown in Kansas. And what they found is that there was a correlation, and this is published in Dewey's classic book, which was so-called Cycles. You find wonderful graphic correlation for people who love you know graphs and tables between things that you would in no way at all think are connected. So of course the mainstream says this is just voodoo and you're just doing numerology.
 
 [01:15:50] Art Bell:  
 Yeah,
@@ -1880,31 +1880,67 @@ Yes. The anti-gravity.
 Yes. He has put 1 million bucks of his own money into anti-gravity research, and we are supposed to have a conversation this coming week relating to the hyper-dimensional model.
 
 [02:08:47] Art Bell:  
-Should be very interesting.
+Should be very interesting. Look, I-
 
 [02:08:48] Richard C. Hoagland:  
-Look, I will obviously let you guys know.
+It will be, and I will obviously let you guys know.
 
 [02:08:50] Art Bell:  
-All right, let me get some calls in here. All right. Yep. All right. First-time caller line. You're on the air with Richard C. Hoagland. Hi. Hi.
+All right, let me get some calls in here, all right?
+
+[02:08:52] Richard C. Hoagland:  
+Yep.
+
+[02:08:53] Art Bell:  
+All right. First-time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [02:08:58] Caller 2 (Tim):  
-Hi, Art. This is Tim from Phoenix.
+Hi. Hi, Art. This is Tim from Phoenix.
 
 [02:08:59] Art Bell:  
 Hi, Tim.
 
 [02:09:00] Caller 2 (Tim):  
-Yeah, I sent you faxes a couple of times, and it was during the daytime when your show wasn't running. I don't know how that, how it piles up. I'm sure you get millions, but you have no idea. At any rate, sent in some Xeroxes from Carl Sagan's hardback version of his Cosmos series. Yes, does that ring a bell?
+Yeah, I sent you a fax a couple of times that I- it was during the daytime when your show wasn't running. I don't know how that, how it piles up. I'm sure you get millions, but-
+
+[02:09:09] Art Bell:  
+You have no idea.
+
+[02:09:10] Caller 2 (Tim):  
+At any rate, I had sent in some Xeroxes from Carl Sagan's hardback version of his Cosmos series.
+
+[02:09:18] Art Bell:  
+Yes.
+
+[02:09:19] Caller 2 (Tim):  
+Does that ring a bell?
 
 [02:09:21] Art Bell:  
-Vaguely.
+Vaguely. Yes, yes, yes.
 
-[02:09:21] Caller 2 (Tim):  
-Yes, yes, yes. Okay, okay. What, what, what? Well, there's two photographs from the Mariner 9 mission from the early '70s, and I remember hearing something about you know pictures from Mariner that showed some anomalies of Mars, and I've never heard them referenced. And the only time I'd ever actually seen them was in Carl Sagan's book, and he cryptically just includes them in the text without any further reference in the actual copy or in the actual TV series. And it shows two places outside of Cydonia that have some anomalous markings. For instance, there's one from the Tharsis Plateau that shows like a thirty perfect twenty five degree angle of what looks like I don't know it looks like a double line no crossing zone marking from the highway and also it's got three sided pyramids from a part of Mars called Elysium and I've never heard any follow up I don't know if these photographs are some tucked away in a dusty old file nobody
+[02:09:22] Caller 2 (Tim):  
+Okay.
+
+[02:09:23] Art Bell:  
+Okay, what, what, what?
+
+[02:09:24] Caller 2 (Tim):  
+Well, there's two photographs from the Mariner 9 mission from the early '70s, and I remember hearing something about you know pictures from Mariner that showed some anomalies of Mars, and I've never heard them referenced. And the only time I'd ever actually seen them was in Carl Sagan's book, and he cryptically just includes them in the text without any further reference in the actual copy or in the actual TV series. And it shows two places outside of Cydonia that have some anomalous markings. For instance, there's one from the Tharsis Plateau that shows like a thirty- perfect 25-degree angle of what looks like, I don't know, it looks like a double-line no-crossing zone marking from the highway. And also it's got three-sided pyramids from a part of Mars called Elysium, and I've never heard any follow-up. I don't know if these photographs are some tucked away in a dusty old file. Nobody-
 
 [02:10:22] Art Bell:  
-All right, well, let's see if Richard can comment on it. Do you know about this, Richard?
+All right, well,
+
+[02:10:22] Caller 2 (Tim):  
+Remembers them.
+
+[02:10:23] Art Bell:  
+Let's see if Richard can comment on it.
+
+[02:10:24] Caller 2 (Tim):  
+Okay.
+
+[02:10:24] Art Bell:  
+Do you know about this, Richard?
 
 [02:10:25] Richard C. Hoagland:  
 Yes, of course.
