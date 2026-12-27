@@ -1213,10 +1213,10 @@ Yeah. Well, with most of us. But one thing that you said just a few minutes ago 
 Huh. Yeah. And I thought that call illustrated it very well. I mean, the caller was suggesting, in effect, that the only reason people from Montana didn't call on the side of the Freemen is because their call would be traced and there'd be FBI guys in front of their house. Now, I-that's a pretty accurate quote.
 
 [01:26:12] Caller 21:  
-Okay. Now, what? Now, what? What is? What do you believe is the reason that they're hold up in Montana?
+Okay. Now, what? Now, what? What is? What do you believe is the reason that they're holed up in Montana?
 
 [01:26:19] Art Bell:  
-Well, I think they're hold up because they don't want their farms repoed. They're hold up because they don't have any money. They're hold up because somebody has convinced them that they can pluck money out of the air by issuing liens, you know, their own law, law unto themselves, and you got guns and you hold people off, and that's how you operate. That's exactly what they're doing.
+Well, I think they're holed up because they don't want their farms repoed. They're holed up because they don't have any money. They're holed up because somebody has convinced them that they can pluck money out of the air by issuing liens, you know, their own law, law unto themselves, and you got guns and you hold people off, and that's how you operate. That's exactly what they're doing.
 
 [01:26:50] Caller 21:  
 Okay, now let me ask you a question.
