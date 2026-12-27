@@ -254,19 +254,19 @@ All right. I remember how Peter Pan got out his window. How'd you get out? How d
 Well, generally there's usually a beam of light coming from the craft and I can't say that I remember this every single time I'm picked up, but I do remember it quite often. The craft is usually somewhere around the area. The beam of light that comes into the room attaches to the craft, and when you step into the beam of light, you just sort of float towards it, and you float relatively quickly. You pass through solid objects, and I know that's hard to believe, but you just pass right through walls and windows, and you appear in the craft, standing on a piece of the floor seems to close up underneath you.
 
 [00:22:19] Art Bell:  
-You know, you listen to Linda Moulton Howe, I'm sure, who was on the air prior to yourself,
+You know, you listen to Linda Moulton Howe, I'm sure, who was on the air prior to yourself.
 
-[00:22:26] Unknown Speaker 1:  
-Right?
+[00:22:26] Michelle LaVigne:  
+Right.
 
 [00:22:26] Art Bell:  
-And there have been a million reports of cattle mutilations, deductions,
+And there have been a million reports of cattle mutilations, 'ductions.
 
 [00:22:32] Michelle LaVigne:  
-And
+Mm-hmm.
 
 [00:22:33] Art Bell:  
-In almost every case, I mean, there have literally been hundreds of witnesses to cows going up in beams of light. So, maybe whether it's a person or a cow or whatever else they want, those reports seem fairly consistent. You know, the beam of light for transportation,
+And in almost every case, I mean, there have literally been hundreds of witnesses to cows going up in beams of light. So, maybe whether it's a person or a cow or whatever else they want, those reports seem fairly consistent. You know, the beam of light for transportation,
 
 [00:22:53] Michelle LaVigne:  
 Right?
@@ -612,7 +612,7 @@ Yeah. Okay. What is all right? So I am not a victim.
 [00:42:18] Michelle LaVigne:  
 Okay. So and then the next thing you have to do is you have to first you have to start understanding that your emotions are going to run in cycles, okay. And you have to start understanding your cycles of emotions. You have. I'm trying to nutshell this for you very quickly.
 
-[00:42:32] Unknown Speaker 1:  
+[00:42:32] Art Bell:  
 Sure.
 
 [00:42:33] Michelle LaVigne:  
@@ -684,8 +684,8 @@ So, you went to him and told him about all of this. I'm sure. And he did what? D
 [00:46:11] Michelle LaVigne:  
 Well, actually, I was pre-screened by several people before I even met John.
 
-[00:46:16] Unknown Speaker 1:  
-Oh, bad.
+[00:46:16] Art Bell:  
+I'll bet.
 
 [00:46:17] Michelle LaVigne:  
 I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy?
@@ -1332,11 +1332,8 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 2:  
-Naked
-
-[01:26:04] Art Bell:  
-And sensual.
+[01:26:03] Art Bell:  
+Naked and sensual.
 
 [01:26:06] Michelle LaVigne:  
 Right, exactly. A lot of times, abductees do find clothing or have clothing. Where I hate to say issue to them, but they a lot of times people who are in this environment are wearing sort of these kind of one piece mu type long t shirt type things.

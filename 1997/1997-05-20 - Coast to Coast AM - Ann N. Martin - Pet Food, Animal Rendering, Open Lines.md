@@ -594,9 +594,6 @@ Yes.
 [00:40:31] Art Bell:  
 All right. Good. Stay right there, then. My guest is Ann Martin, and she has authored a book that is not yet out, about to be out, called "Food Pets Die For." And when we come back after the top of the hour, we will briefly recap and then go to the telephones.
 
-[00:41:39] Unknown Speaker 1:  
-Ann
-
 [00:42:32] Art Bell:  
 Get your kids out of the room. We're into a topic here that is going to disgust you. It's going to make you emotional. It may make you cry, or maybe it won't. I don't know, but it's a rough way to go. My guest is Ann Martin. Her book, not yet published, is Food Pets Die For. It will be available in September. If you could stand to read it, in a moment we'll tell you what it's all about, and we will take some calls. So, stand by for that, and we'll kind of recap what it's all about as Los Angeles and San Francisco join at this hour. My guest is Ann Martin. The subject is one of the roughest ones you're ever going to hear. I know a lot of you probably won't believe this. Ann has authored a book called Food Pets Die for, and she means that quite literally. And Los Angeles and San Francisco have joined at this hour. And she's Ann is in London, Ontario, in Canada. And the fact of the matter is, here in America, and there in Canada, and across most of the rest of the world, the animals that we have as pets-dogs, cats-whether they're taken to a vet and euthanized, or out of some animal shelters, not all roadkill-all of these things are taken to something called rendering plants, where they are dumped with their fur complete and their bodies complete, along with the metal tags or whatever else, into this horrible, god-forsaken mixture of whatever goo it is that's turned into pet food. Is that roughly correct, Ann?
 

@@ -417,19 +417,19 @@ And but their story is very interesting, and I think I'll illustrate it with a s
 Really?
 
 [00:48:00] Edward A. Dames:  
-Yes, I like that. Yeah, it's about 11 or 12 years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien, must be right. Automatically,
+Yes, I like that. Yeah, it's about 11 or 12 years out there. In fact, we can even become aware of the actual scientists that are working on that today. How's that for a paradox problem? This is a series of vehicles that the military team that I ran started to perceive about 1984, 85. We started to gain information on these things. Now, essentially, let me let me put this put make sure that this picture is set in your listeners' minds. A group of scientists about 10 years from now, perhaps less, happen to test a prototype design which is spinning, and this is very important. I'll get back to this in a moment of some of the physics of how this happened. This device, instead of going up and out into space, disappears, and it flies about 200 miles from its test point in the Southwest Desert, and crashes about 50 years earlier in the desert. Now, the people that find this about 1950, the individuals that find it, cordoning off the area, and this was not a Roswell crash, by the way. Roswell was alien. This was not. I'll get to that some other time. They find this these pieces, and they automatically assume because it's probably four generations of technology ahead of anything they had in 1950 that it's alien. Must be, right?
 
-[00:49:25] Unknown Speaker 1:  
-Sure.
+[00:49:23] Art Bell:  
+Sure. Automatically. Sure.
 
 [00:49:26] Edward A. Dames:  
 So they hold on to it until one day somebody notices that a design is a certain scientist is submitting to the patent office matches this, so it must be alien, right?
 
 [00:49:36] Art Bell:  
-The
+Huh.
 
 [00:49:37] Edward A. Dames:  
-Metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have said as much. But they're not here yet. It slipped back.
+The metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have said as much. But they're not here yet. It slipped back.
 
 [00:50:00] Art Bell:  
 Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
@@ -956,10 +956,13 @@ So there's a sort of dead zone to you.
 There is a broken chain of custody in tracking one's personality essence, if you would, but our minds slip off. That's a very interesting phenomenon.
 
 [01:41:03] Art Bell:  
-It is. Major, hold on, we're at the bottom of the hour. Stay right there. PSI TECH, Major Ed Dames.
+It is. Major, hold on.
 
-[01:41:18] Unknown Speaker 2:  
-Yo, hey yo.
+[01:41:05] Edward A. Dames:  
+Okay.
+
+[01:41:05] Art Bell:  
+We're at the bottom of the hour. Stay right there. PSI TECH's Major Ed Dames.
 
 [01:41:58] Art Bell:  
 Welcome to the program, those of you who join at this hour, anything is possible tonight. Anything at all. Who knows? But then again, that's kind of the way I like it. Back now to Major Ed Dames. Major, you've affirmed we have a soul, and that when we die, you kind of lose track of it, as in a reentry period. And then it may be-is it your view that it is recycled, or do you have any thoughts on what occurs?
@@ -1553,19 +1556,13 @@ Let me ask you a question. Bill
 Bill Clinton can beat Bill Clinton.
 
 [02:18:02] Caller 3 (Charlie):  
-Let me ask you a question. If you don't think Bob Dole can beat Bill Clinton, then why the heck do you want to damage this president, knowing that you got to live with him for another four years? This
+Let me ask you a question. If you don't think Bob Dole can beat Bill Clinton, then why the heck do you want to damage this president, knowing that you got to live with him for another four years? You should be backing this president.
 
-[02:18:11] Caller 3 (Charlie):  
-President,
+[02:18:11] Art Bell:  
+This president? Look, I could not possibly do so well as what Mr. Clinton is doing himself right now. This is, this is, self-inflicted.
 
-[02:18:13] Art Bell:  
-Look, I could not possibly do so well as what Mr. Clinton is doing himself right now. This is, this is, self-inflicted.
-
-[02:18:22] Unknown Speaker 3:  
-Yeah.
-
-[02:18:23] Caller 3 (Charlie):  
-Well, let me say, let me say lastly, let me say lastly on that.
+[02:18:22] Caller 3 (Charlie):  
+Yeah. Well, let me say, let me say lastly, let me say lastly on that.
 
 [02:18:27] Art Bell:  
 Is this your last gasp?
@@ -2105,13 +2102,19 @@ I couldn't believe it when I tuned in. It was Mike Reagan.
 Michael Reagan. Maybe maybe there's some cosmic justice.
 
 [02:38:42] Caller 12:  
-Well, you know, it's kind of a character for that station. I'm not going to mention which one, but I was really surprised because some guy was talking to I think George Putnam and mentioned you know he said that so and so he didn't use a polite term. He said on that other station.
+Well, you know, it's kind of a character for that station. I'm not going to mention which one, but I was really surprised because some guy was talking to I think George Putnam
 
-[02:38:59] Unknown Speaker 4:  
-Yeah. it
+[02:38:52] Art Bell:  
+Uh-huh.
 
-[02:39:00] Caller 12:  
-Was funny. He just disappeared. I mean, it's like not too many people called in talked about it. It's just like poof, he was gone.
+[02:38:53] Caller 12:  
+And mentioned you know he said that so and so he didn't use a polite term. He said on that other station.
+
+[02:38:59] Art Bell:  
+Yeah.
+
+[02:38:59] Caller 12:  
+And it was funny. He just disappeared. I mean, it's like not too many people called in talked about it. It's just like poof, he was gone.
 
 [02:39:07] Art Bell:  
 Well, that's perhaps because there weren't many people there on a normal basis. If you know what I mean. Just think of it as Gabe's horn blowing for Tom in L.A. Across the valleys. All right. Listen, thank you very much. I appreciate that information. I had no idea who replaced him. First-time caller line, you're on the air. Hello.
