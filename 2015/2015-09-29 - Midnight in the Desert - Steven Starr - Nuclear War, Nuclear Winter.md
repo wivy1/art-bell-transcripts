@@ -197,7 +197,7 @@ So, in other words, that's actually not then a completely accurate description o
 Right. You know, there's an article on my website by Professor Lynn Eden called "City on Fire." She points out that the actually the U.S. military has significantly underestimated the destructive capabilities of their own nuclear weapons because they don't really consider thermal effects or the effects of fire, which I was describing earlier,
 
 [00:30:01] Art Bell:  
-Yeah.
+Yes.
 
 [00:30:01] Steven Starr:  
 But the you asked about the explosive power, so it's 15,000 tons of TNT, and when that's detonated, it will ignite an area, ignite fires simultaneously over an area of about three to five square miles, and that's opposed to the modern. They call them strategic nuclear weapons. These are the weapons that are possessed by the five recognized nuclear weapon states. But the smallest, I hate to use the word small, but the smallest yield of or explosive power of a strategic weapon is 100,000 tons of TNT, and they the U.S. ICBMs usually have somewhere between 300,000 tons of TNT to 475,000 tons of TNT. The Russian ones are generally a little bit bigger. They're about 800,000 tons of TNT. Our bombers, our nuclear bombers, have can carry a nuclear gravity bomb, the B-83, that has 1.3 million tons of TNT explosive power.
@@ -422,13 +422,37 @@ It can have a- it causes other diseases besides radiation, besides leukemia and 
 Oh yes.
 
 [00:54:11] Steven Starr:  
-And the about 25% of Belarus was seriously contaminated, and the most predominant radioisotope is cesium-137, and it gets into everything. I got like even the wood when they burn firewood for heating and cooking, it turns their chimneys into like small nuclear reactors, you know. And but the children there are really sick. Only less than 10% of the children in these contaminated areas are considered to be healthy. And the study that I got translated was done over a 9-year period. They examined 100,000 children, and they did thousands of human tissue samples done from autopsies of children and infants that had died in these areas. And they found that the cesium concentrates in the endocrine tissues as well as the heart, the pancreas, the spleen, and this led to all sorts of problems like heart attacks, stroke, hypertension. They call Chernobyl heart is something that these kids have that if they don't have an operation, they die. My goodness. So, so this, but you know, after the scientists made this presentation, he went home and he presented to the parliament in Belarus. He went home. The police came and kicked his door in. They arrested him. They went to his medical institute and destroyed all his archived slides and samples from nine years' worth of research, and they put them in a prison camp for six years. So this information hasn't been made public. You know, I presented it at the New York Academy of Medicine about a year, a little over a year ago. And but you know, it's if you go to the EPA website and you look at CZ-137, they say it's uniformly distributed in the body. Well, that's not true. But you know, again, the nuclear industry has so much influence and power that they, you know, they dispute all this, of course, and they say the sort of doses that these children are exposed to pose no threat to human health. So there's a real fundamental argument going on here. But these are the health physicists that are trained by the nuclear industry, they have their own safety standards they develop, and these health physicists actually aren't doctors; they have no really training in medicine. But they dispute what the scientists and doctors are saying.
+And the about 25% of Belarus was seriously contaminated, and the most predominant radioisotope is cesium-137, and it gets into everything. I got like even the wood when they burn firewood for heating and cooking, it turns their chimneys into like small nuclear reactors, you know. And but the children there are really sick. Only less than 10% of the children in these contaminated areas are considered to be healthy. And the study that I got translated was done over a 9-year period. They examined 100,000 children, and they did thousands of human tissue samples done from autopsies of children and infants that had died in these areas. And they found that the cesium concentrates in the endocrine tissues as well as the heart, the pancreas, the spleen, and this led to all sorts of problems like heart attacks, stroke, hypertension. They call Chernobyl heart is something that these kids have that if they don't have an operation, they die.
+
+[00:55:11] Art Bell:  
+My goodness.
+
+[00:55:12] Steven Starr:  
+And so, so this, but you know, after the scientists made this presentation, he went home and he presented to the parliament in Belarus. He went home. The police came and kicked his door in. They arrested him. They went to his medical institute and destroyed all his archived slides and samples from nine years' worth of research, and they put him in a prison camp for six years. So this information hasn't been made public. You know, I presented it at the New York Academy of Medicine about a year, a little over a year ago. And but you know, it's if you go to the EPA website and you look at cesium-137, they say it's uniformly distributed in the body. Well, that's not true. But you know, again, the nuclear industry has so much influence and power that they, you know, they dispute all this, of course, and they say the sort of doses that these children are exposed to pose no threat to human health. So there's a real fundamental argument going on here. But these are the health physicists that are trained by the nuclear industry, they have their own safety standards they develop, and these health physicists actually aren't doctors; they have no really training in medicine. But they dispute what the scientists and doctors are saying.
 
 [00:56:24] Art Bell:  
-I see. Well, the recent nuclear accident in Japan, I believe there was some one hundred and thirty-seven distributed to some fairly wide degree.
+I see. Well, the recent nuclear accident in Japan-
+
+[00:56:28] Steven Starr:  
+Yes, Fukushima.
+
+[00:56:28] Art Bell:  
+I believe there was some 137 distributed to some fairly-
+
+[00:56:33] Steven Starr:  
+Right.
+
+[00:56:34] Art Bell:  
+wide degree.
 
 [00:56:35] Steven Starr:  
-Right. That was what my presentation at the New York Academy of Medicine was about: was the massive contamination of Japan with cesium-137.
+Right. That was what my presentation at the New York Academy of Medicine was about: was the-
+
+[00:56:39] Art Bell:  
+I see.
+
+[00:56:40] Steven Starr:  
+the massive contamination of Japan with cesium-137.
 
 [00:56:43] Art Bell:  
 What are going to be the effects downline of that?
@@ -536,13 +560,13 @@ Mm-hmm. So you know, I don't know. You know, I've never tried to offer like poli
 Professor. We just had a big brouhaha about Iran. Now, do you have any knowledge about how close Iran is? I mean, the Israelis say one thing; we perhaps say another. Iran says another. I wonder how close they really are to a nuclear weapon.
 
 [01:08:31] Steven Starr:  
-Well, you know, when you talk about building a nuclear weapon, there's a number of things that people don't usually appreciate. When you enrich uranium, which means that you're increasing the concentration of the isotope U-235, because that's only you know about seven tenths of 1% normal in the normal existing uranium. When you get up to a 20% enrichment, you actually can create. It's called weapons usable. You can make a weapon from that, but it's so big you couldn't make it into a bomb or put it on a missile. It's not what they call deliverable. So the process of weaponization of getting higher enrichments is how you move to make you know a weapon or a warhead that you could put on a missile. I think that the impression I got that is that Iran was fairly close to getting like a 20% enrichment on a lot of their uranium. But I don't you know I after that it's just you read one report or another like you said you don't really know. All right.
+Well, you know, when you talk about building a nuclear weapon, there's a number of things that people don't usually appreciate. When you enrich uranium, which means that you're increasing the concentration of the isotope U-235, because that's only you know about seven tenths of 1% normal in the normal existing uranium. When you get up to a 20% enrichment, you actually can create. It's called weapons usable. You can make a weapon from that, but it's so big you couldn't make it into a bomb or put it on a missile. It's not what they call deliverable. So the process of weaponization of getting higher enrichments is how you move to make you know a weapon or a warhead that you could put on a missile. I think that the impression I got that is that Iran was fairly close to getting like a 20% enrichment on a lot of their uranium. But I don't you know I after that it's just you read one report or another like you said you don't really know. I have no special information.
 
 [01:09:33] Art Bell:  
-I heard they might have 1,000 centrifuges going, something like that.
+All right. I heard they might have 1,000 centrifuges going, something like that.
 
 [01:09:39] Steven Starr:  
-Yes. Well, they create a cascade of centrifuges in order to separate uranium-235 from 238, it's the same element, so you can't use a chemical process. So they make it into a gas, uranium hexafluoride, and then they spin the gas in a centrifuge, and so over time, the heavier isotope will sink further towards the bottom, and the lighter will rise to the top. And then they actually send this through a series of thousands of centrifuges. So by the time it gets towards the last ones, it's actually getting enough of an enrichment or a concentration of the U-235 that it can be extracted. You know, so that's there are other ways to do it, but that's been the way that I think that Iran has approached it.
+Mm-hmm. Yes. Well, they create a cascade of centrifuges in order to separate uranium-235 from 238, it's the same element, so you can't use a chemical process. So they make it into a gas, uranium hexafluoride, and then they spin the gas in a centrifuge, and so over time, the heavier isotope will sink further towards the bottom, and the lighter will rise to the top. And then they actually send this through a series of thousands of centrifuges. So by the time it gets towards the last ones, it's actually getting enough of an enrichment or a concentration of the U-235 that it can be extracted. You know, so that's there are other ways to do it, but that's been the way that I think that Iran has approached it.
 
 [01:10:24] Art Bell:  
 I have interviewed any number of theoretical physicists, like Dr. Michio Kaku, sure you've heard that name?
@@ -842,37 +866,85 @@ And you know, if you actually, if we have a war where they bomb all the nuclear 
 That is our modern problem. We have ISIS, which, by the way, is in the midst of trying to get hold of a nuclear weapon. We have North Korea. They both seem like very, by our standards, completely irrational groups that want to bring on Armageddon.
 
 [01:44:53] Steven Starr:  
-Right, and you know, I think the real issue I see is that everything is wired so you know when we had the Cuban Missile Crisis that you mentioned earlier, we didn't have launch-ready nuclear weapons at that time, and all these things hooked up that we could launch, you know, 2,000 strategic warheads in a matter of you know less than 15 minutes. But we do now, and that's things can happen so fast. You put these forces in Europe on Russia's border, and a jet plane can overfly, and a you know a missile can go off, and things can happen quickly. And you know, both the U.S. and Russia have operated on what they call the counterforce military doctrine for decades. And what that does is it tasks the military to destroy the other side in the event of war. The military is mission is to destroy the other side's nuclear forces before they can be used to destroy you. So so once war starts, all the calculations change. Then you get into the fog of war, and then what happens? It's too fast. Everything's hooked up. So by you know what, the last thing we needed to do was to keep you know pounding our chests and threatening. And there's but I and I don't see any simple way around it except by just getting you know let's cut to the chase. Get to some leader to come out and say, look, if we have a war, we're all going to die, and we really need to talk about this. You know, and explain it in a way so that yes,
+Right, and you know, I think the real issue I see is that everything is wired so you know when we had the Cuban Missile Crisis that you mentioned earlier, we didn't have launch-ready nuclear weapons at that time, and all these things hooked up that we could launch, you know, 2,000 strategic warheads in a matter of you know less than 15 minutes. But we do now, and that's things can happen so fast. You put these forces in Europe on Russia's border, and a jet plane can overfly, and a you know a missile can go off, and things can happen quickly. And you know, both the U.S. and Russia have operated on what they call the counterforce military doctrine for decades. And what that does is it tasks the military to destroy the other side in the event of war. The military is mission is to destroy the other side's nuclear forces before they can be used to destroy you. So so once war starts, all the calculations change. Then you get into the fog of war, and then what happens? It's too fast. Everything's hooked up. So by you know what, the last thing we needed to do was to keep you know pounding our chests and threatening. And there's but I and I don't see any simple way around it except by just getting you know let's cut to the chase. Get to some leader to come out and say, look, if we have a war, we're all going to die, and we really need to talk about this. You know, and explain it in a way so that it's-
 
-[01:46:16] Art Bell:  
-But that that's the rational approach, and it would work with rational nations.
+[01:46:15] Art Bell:  
+Again, you- Yes, but that that's the rational approach, and it would work with rational nations.
 
 [01:46:21] Steven Starr:  
-But well, you know, I really am referring. My concern is with the U.S. and Russian strategic arsenals because they've got fifteen out of the sixteen thousand weapons on the planet, and you know it might. Who knows? You know, I admit a lot of people say, "Yeah, yeah, right." You know, wishful thinking. But I don't really know any other way to approach this. I don't have a political solution to every problem. I don't think it's you have to. You have to get above that. You have to have some kind of like trump card, and to me, this is it. It's like, well, if we have a war, everybody dies. It's mutual assured destruction is really self assured destruction. Even with our successful first strike, we're going to die. So, what do we do about it?
+Mm-hmm.
+
+[01:46:22] Art Bell:  
+But not-
+
+[01:46:23] Steven Starr:  
+Right. Well, you know, I really am referring. My concern is with the U.S. and Russian strategic arsenals because they've got fifteen out of the sixteen thousand weapons on the planet, and you know it might. Who knows? You know, I admit a lot of people say, "Yeah, yeah, right." You know, wishful thinking. But I don't really know any other way to approach this. I don't have a political solution to every problem. I don't think it's you have to. You have to get above that. You have to have some kind of like trump card, and to me, this is it. It's like, well, if we have a war, everybody dies. It's mutual assured destruction is really self assured destruction. Even with our successful first strike, we're going to die. So, what do we do about it?
 
 [01:47:06] Art Bell:  
-I don't know. I guess the only winning way is not to play. Right. Remember that line. I think was Good Evening, Professor Faulkner. Hello. A strange game. The only winning move is not to play.
+I don't know. I guess the only winning way is not to play.
+
+[01:47:12] Steven Starr:  
+Right.
+
+[01:47:13] Art Bell:  
+Remember that line? I think it was-
+
+[01:47:15] Steven Starr:  
+Yeah.
+
+[01:47:15] Art Bell:  
+Good Evening, Professor Faulkner. Hello. A strange game. The only winning move is not to play.
 
 [01:47:20] Steven Starr:  
-That was. I remember that. Is that War Games movie? Right. That's right.
+That was. I remember that. Is that War Games movie, right?
+
+[01:47:23] Art Bell:  
+Yeah, that's right.
+
+[01:47:23] Steven Starr:  
+Isn't that it?
 
 [01:47:24] Art Bell:  
 That's correct. Yes. Let's very quickly Omaha, Nebraska. By the way, you'd be one of the first to go there in Omaha.
 
 [01:47:32] Caller 1:  
-Thank you very much. I think you're probably right. That kind of leads into my comment that you're both referring to. About 15, 20 years ago, we had a governor Frank Morrison, who was our governor at the time of the missile crisis, and I had the opportunity to visit with him basically on his deathbed, and we talked and visited about a lot of things. I asked him what some of the most noteworthy or some scary things that happened that you recall as a governor and he related that he was he came within one day of completely quarantining the state during a missile crisis. Really, and anyway, there's a it's documented. I mean, I've seen.
+Thank you very much. I think you're probably right. That kind of leads into my comment that you're both referring to. About 15, 20 years ago, we had a governor Frank Morrison, who was our governor at the time of the missile crisis, and I had the opportunity to visit with him basically on his deathbed, and we talked and visited about a lot of things. I asked him what some of the most noteworthy or some scary things that happened that you recall as a governor and he related that he was he came within one day of completely quarantining the state during a missile crisis.
+
+[01:48:11] Art Bell:  
+Really?
+
+[01:48:11] Caller 1:  
+And anyway, there's a it's documented. I mean, I've seen.
 
 [01:48:15] Art Bell:  
-What would the purpose of quarantine have been in that
+What would the purpose of quarantine have been in that case?
 
 [01:48:19] Caller 1:  
-Case? Well, basically because of all the testing that was done in Nevada and the airstream that was carrying all the fallout this way, and anyway, that was kind of.
+Well, basically because of all the testing that was done in Nevada and the airstream that was carrying all the-
+
+[01:48:26] Art Bell:  
+Yes.
+
+[01:48:27] Caller 1:  
+all the fallout this way, and anyway, that was kind of one-
 
 [01:48:32] Art Bell:  
 Oh, I see. You're talking back the above ground testing days here in Nevada.
 
 [01:48:36] Caller 1:  
-Yes, yes, yes. And there was, I know, there's been tests of you know the effects in the state of you know cancer and related things because of that. So, anyway, that was just one comment to make. The other thing I wanted to ask your guest. By the way, this is a phenomenal interview tonight. Thank you, Art, and your guest. But he's from the University of Missouri, correct?
+Yeah.
+
+[01:48:36] Art Bell:  
+Yes.
+
+[01:48:37] Caller 1:  
+Yes.
+
+[01:48:37] Art Bell:  
+Mm-hmm.
+
+[01:48:38] Caller 1:  
+Yes. And there was, I know, there's been tests of you know the effects in the state of you know cancer and related things because of that. So, anyway, that was just one comment to make. The other thing I wanted to ask your guest. By the way, this is a phenomenal interview tonight. Thank you, Art, and your guest. But he's from the University of Missouri, correct?
 
 [01:49:03] Steven Starr:  
 Yes, sir.
