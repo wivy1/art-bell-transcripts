@@ -1605,7 +1605,7 @@ Hi, Art. This is Martin in Seattle, KOMO Country.
 Yes, Martin.
 
 [02:28:57] Caller 7 (Martin):  
-My question for Mr. Scallion has to do with possible correlations with other futurist type organizations out there. I know that you've interviewed Lori Toye and had her map of the future of America, and also you've stated that you wanted to interview Elizabeth Claire Prophet and the prophecies that are coming through her.
+My question for Mr. Scallion has to do with possible correlations with other futurist type organizations out there. I know that you've interviewed Lori Toye and had her map of the future of America, and also you've stated that you wanted to interview Elizabeth Clare Prophet and the prophecies that are coming through her.
 
 [02:29:14] Art Bell:  
 Yes.

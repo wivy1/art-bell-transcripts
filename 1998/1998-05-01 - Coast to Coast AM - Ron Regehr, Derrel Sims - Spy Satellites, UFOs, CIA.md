@@ -1135,7 +1135,7 @@ Well, don't take this as personal criticism. I mean, you're an entertaining guy.
 You can personally criticize me all you want. Go ahead.
 
 [00:53:46] Caller 14:  
-I think you should change your show a little bit. So, rather than having such dominance by guys like Stephen Gibbs or Mark McCandlish, who not only know nothing, but insult our intelligence by throwing around a little bit of scientific jargon here and there? You should explore the true wonder of real science by real scientists. You should have guys like Michio Kaku and Stephen Weinberg.
+I think you should change your show a little bit. So, rather than having such dominance by guys like Steven Gibbs or Mark McCandlish, who not only know nothing, but insult our intelligence by throwing around a little bit of scientific jargon here and there? You should explore the true wonder of real science by real scientists. You should have guys like Michio Kaku and Stephen Weinberg.
 
 [00:54:13] Art Bell:  
 I have, I have, I have Michio all the time.

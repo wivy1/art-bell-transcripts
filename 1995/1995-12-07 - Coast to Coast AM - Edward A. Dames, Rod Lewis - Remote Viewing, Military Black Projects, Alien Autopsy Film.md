@@ -862,7 +862,7 @@ And, uh, what Mr. Dames has been involved in, we had been tracking for the last 
 Right,
 
 [01:28:43] Dr. Rod Lewis:  
-And we did get some attention. It wasn't widely recognized and published as it is now, but Tokyo Broadcasting did a complete series. They were doing a television show based loosely on Howard Blum's book out there, which he referred to a group of people called the Aviary, and oddly enough, Dale Graf being one of them. But to make a long story short, we picked up on this story and developed it and learned some very interesting things. And generally, what's being said, how this Project Stargate is being characterized, is fairly accurate. Although there were many things that, for obvious reasons, Mr. Dames had left out that we have knowledge of.
+And we did get some attention. It wasn't widely recognized and published as it is now, but Tokyo Broadcasting did a complete series. They were doing a television show based loosely on Howard Blum's book out there, which he referred to a group of people called the Aviary, and oddly enough, Dale Graff being one of them. But to make a long story short, we picked up on this story and developed it and learned some very interesting things. And generally, what's being said, how this Project Stargate is being characterized, is fairly accurate. Although there were many things that, for obvious reasons, Mr. Dames had left out that we have knowledge of.
 
 [01:29:31] Art Bell:  
 That you know about.
@@ -1066,7 +1066,7 @@ Hal Puthoff-
 Mm-hmm.
 
 [01:43:38] Dr. Rod Lewis:  
-Which is Owl, Dale Graf, which is Raven, Jack Verona, which we don't know what his bird name is. Richard Doty, that's a familiar name from Linda Moulton Howe. He met- he's with AFOSI-
+Which is Owl, Dale Graff, which is Raven, Jack Verona, which we don't know what his bird name is. Richard Doty, that's a familiar name from Linda Moulton Howe. He met- he's with AFOSI-
 
 [01:43:49] Art Bell:  
 Mm-hmm.

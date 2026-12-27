@@ -666,9 +666,9 @@ Hi, Art.
 Hi.
 
 [01:04:35] Linda Moulton Howe:  
-This week I have been in Denver, Colorado, for the Colorado County Sheriffs Association's annual meeting. The association asked Dr. John Altschuler, a pathologist and hematologist, to present data from our 1994 animal mutilation research grant that we've been doing for the last almost 12 months.
+This week I have been in Denver, Colorado, for the Colorado County Sheriffs Association's annual meeting. The association asked Dr. John Altshuler, a pathologist and hematologist, to present data from our 1994 animal mutilation research grant that we've been doing for the last almost 12 months.
 
-Dr. Altschuler and I are now preparing a written summary of our 1994 work, which clearly has shown in several unusual animal deaths, including two buffalo in Colorado, that disease and predators were not the culprits.
+Dr. Altshuler and I are now preparing a written summary of our 1994 work, which clearly has shown in several unusual animal deaths, including two buffalo in Colorado, that disease and predators were not the culprits.
 
 In approximately one quarter to one third of the cases this year and in previous years, we have been able to see that the excisions reveal cooked hemoglobin, meaning the tissue was cut with high heat.
 
@@ -678,7 +678,7 @@ As I've reported before on Dreamland, we also showed the sheriff several tissue 
 Yes.
 
 [01:05:49] Linda Moulton Howe:  
-The sheriffs themselves said that it was one of the best demonstrations that they had seen because when you can feel tissue that it feels like plastic versus normal raw hide, you know that something unusual has happened, and when Dr. Altschuler looks at these hard tissues under a microscope, the cellular changes are consistent with the presence of high heat.
+The sheriffs themselves said that it was one of the best demonstrations that they had seen because when you can feel tissue that it feels like plastic versus normal raw hide, you know that something unusual has happened, and when Dr. Altshuler looks at these hard tissues under a microscope, the cellular changes are consistent with the presence of high heat.
 
 Another finding from our research was to confirm that biochemical and biophysical changes in pasture grass under or near mutilated animals has shown the impact of some kind of an energy field. I have interviewed Dr. W. C. Levengood, the Michigan biophysicist in the past, who has examined the plants and has concluded, even from current cases this year, that an intense energy field is involved at the mutilation sites, which suggests an advanced technology.
 

@@ -426,7 +426,7 @@ Well, we definitely chase them. Witness the story over over our capital just a w
 Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and there's an Area 51 in the Soviet Union where they have five damned UFOs that they've been reverse engineering. And
 
 [00:35:06] Art Bell:  
-Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Stephen Greer says.
+Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Steven Greer says.
 
 [00:35:30] Caller 2:  
 But that's exactly right, and we're pretty much ahead of everybody else in UFO investigation. Field since World War II, we've been documenting with the Foo Fighters and you know the so-called Gremlins.
