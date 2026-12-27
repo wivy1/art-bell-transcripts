@@ -1988,7 +1988,7 @@ Hey.
 Hey.
 
 [02:12:14] Caller 21:  
-Wanted to get in a plug for Satellite Two because if it weren't for Satellite, I wouldn't be able to hear you right now.
+Wanted to get in a plug for satellite, too, because if it weren't for satellite, I wouldn't be able to hear you right now.
 
 [02:12:20] Art Bell:  
 You're in where? Where are you?
@@ -1997,7 +1997,10 @@ You're in where? Where are you?
 Gainesville, Georgia.
 
 [02:12:22] Art Bell:  
-Gainesville, Georgia. WDUN.
+Gainesville, Georgia.
+
+[02:12:23] Caller 21:  
+WDUN.
 
 [02:12:24] Art Bell:  
 Oh yeah.
@@ -2018,7 +2021,13 @@ Well, that's very kind. Yeah, we're on. I should tell people that I guess we're 
 Oh well, they've changed it back to C1 now.
 
 [02:12:40] Art Bell:  
-C1 F1 a satellite band, any other name, and transponder number five and 5.8 audio. So there you are, everybody. So we're glad you have still got us. Do you have a story?
+C1, F1, a ro- a satellite by any other name, and transponder number five-
+
+[02:12:46] Caller 21:  
+Mm-hmm.
+
+[02:12:47] Art Bell:  
+And 5.8 audio. So there you are, everybody. So we're glad you have still got us. Do you have a story?
 
 [02:12:56] Caller 21:  
 Yes, I do. In fact, I've got... It's... I'm not sure just where to start because this. The situation started with Ouija board as you were talking about earlier,
@@ -2610,13 +2619,19 @@ And just like I said, I've been enjoying your ghost stories and everything. And 
 Yes, sir.
 
 [02:38:01] Caller 26:  
-And we've had a I don't know whether to give you the Coast Guard's official version or our official version of some of the stuff we had seen.
+And we've had a I don't know whether to give you the Coast Guard's official version or our official version of some of the stuff we had seen back then.
 
 [02:38:11] Art Bell:  
 You tell me what you know.
 
 [02:38:13] Caller 26:  
-Okay, this was nineteen eighty 1983, right there. We had several experiences of seeing what we termed as ghost ships, and it would never show up on the radar, but we would hear it from you know small boats, 41 footers and stuff, of seeing different like glowing three-masted-type schooner-type ships. I guess what you would maybe call old pirate type ship, old you know,
+Okay, this was 1980, 1983, right there. We had several experiences of seeing what we termed as ghost ships, and it would never show up on the radar, but we would hear it from you know small boats, 41 footers and stuff, of seeing different like glowing three-masted-type schooner-type ships.
+
+[02:38:40] Art Bell:  
+Yeah.
+
+[02:38:40] Caller 26:  
+I guess what you would maybe call old pirate type ship, old you know,
 
 [02:38:45] Art Bell:  
 Sure,

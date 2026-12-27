@@ -1493,7 +1493,19 @@ Well, where she comes from, if she's connected to the original ones, they're a v
 Her answer to the guns was, you know, we do have a Second Amendment. We have the right to protect ourselves. That seemed like a pretty mainstream answer to me.
 
 [02:00:53] Caller 14 (Sherman):  
-Yes, exactly. No problem with that. As I said, I was I grew up in the area where the original well, as far as I understood, the original group was started, and so we were familiar with some of their activities. In fact, I talked to some of the oh, Mr. Ballard's daughter, who was the founder of it. But I did want to make one comment though, and then I'll let you go. I just her comment about judge not lest you be judged is really actually judge not lest you be not judged, and and that's the exact opposite of the intent.
+Yes, exactly. No problem with that. As I said, I was I grew up in the area where the original well, as far as I understood, the original group was started, and so we were familiar with some of their activities. In fact, I talked to some of the oh, Mr. Ballard's daughter, who was the founder of it. But I did want to make one comment though, and then I'll let you go. I just- Her comment about "Judge not lest you be judged" is-
+
+[02:01:18] Art Bell:  
+Yes.
+
+[02:01:18] Caller 14 (Sherman):  
+Really actually "Judge not lest you be not judged," and-
+
+[02:01:21] Art Bell:  
+Right.
+
+[02:01:21] Caller 14 (Sherman):  
+And that's the exact opposite of the intent.
 
 [02:01:25] Art Bell:  
 All right.
@@ -1859,10 +1871,16 @@ And before I ask it, I got to say the guy that just called in that gave the anal
 Yes.
 
 [02:25:59] Caller 21 (JJ):  
-That was beautiful. I've been looking for that analogy for years. Like I told you earlier, I grew up in a mainstream, non-denominational Christian home. All
+That was beautiful. I've been looking for that analogy for years. Like I told you earlier, I grew up in a mainstream, non-denominal Christian home, and-
 
 [02:26:10] Art Bell:  
-Right. We got to do this quick, JJ. Okay. Would looking for your soulmate, should you just ignore everybody else? Well, all right. What she said, JJ, was when looking for your soulmate, don't go out there and physically search. What she said was, build within yourself, and there will be a light around you. And when you meet your soulmate, there will be no question about it. She said, I believe in love at first sight. And by the way, JJ, so do I. You'll know. Trust me, you won't have to ask questions. You will simply know in all of your being. We'll be back.
+All right. We've got to do this quick, JJ.
+
+[02:26:12] Caller 21 (JJ):  
+Okay. Would- When looking for your soulmate, should you just ignore everybody else?
+
+[02:26:20] Art Bell:  
+Well, all right. What she said, JJ, was when looking for your soulmate, don't go out there and physically search. What she said was, build within yourself, and there will be a light around you. And when you meet your soulmate, there will be no question about it. She said, I believe in love at first sight. And by the way, JJ, so do I. You'll know. Trust me, you won't have to ask questions. You will simply know in all of your being. We'll be back.
 
 [02:28:22] Art Bell:  
 It is, and it is a wonderful world, isn't it? I've got some unforgettable quotes for you here in a moment. Anti-smoking spokesperson Brooke Shields once said, "Quote: Smoking kills, and if you're killed, you've lost a very important part of your life." Former Vice President Dan Quayle once said, "We're ready for an unforeseen event that may or may not occur." Or the former Mayor of Chicago, Mara Daly, once said, "The police are not here to create disorder; they're here to preserve disorder." He actually said that. Ronald Reagan actually said, "If you've seen one redwood tree, you've seen them all." Ha! Of course, he had a sense of humor. First-time caller line, you're on the air. Hi.

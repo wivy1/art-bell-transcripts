@@ -1654,7 +1654,19 @@ Well, well, well.
 Yes.
 
 [02:35:49] Caller 17:  
-I first just want to let you know that I'm listening to you on this ruby little Baygen that I bought in '99 on your advice. All right. It was a wonderful purchase, and I just wanted to mention that I had lost the hookup to go to house current. So all night I have to crank that rascal. Well, you know what? It gives you the greatest workout. So I just wanted to let you know that there's two. It's a double. It's a double use instrument.
+I first just want to let you know that I'm listening to you on this ruby little Baygen that I bought in '99 on your advice.
+
+[02:35:58] Art Bell:  
+All right.
+
+[02:35:58] Caller 17:  
+And it was a wonderful purchase, and I just wanted to mention that I had lost the hookup to go to house current. So all night I have to crank that rascal.
+
+[02:36:09] Art Bell:  
+Oh.
+
+[02:36:09] Caller 17:  
+Well, you know what? It gives you the greatest workout. So I just wanted to let you know that there's two. It's a double. It's a double use instrument.
 
 [02:36:17] Art Bell:  
 It is an amazing radio, isn't it? Absolutely amazing. Where are you?
@@ -1690,19 +1702,31 @@ Well, what it amounted to was they put a little mask over your face, and then th
 That's correct. Yes.
 
 [02:37:29] Caller 17:  
-There was no way to, you know, really gauge it. So basically, I was just a tiny little sprout. I was maybe six, seven years old, and they overdosed me and they killed me.
+There was no way to, you know, really gauge it. So basically, I was just a tiny little sprout. I was maybe six, seven years old, and they overdosed me and they killed me. So-
 
-[02:37:43] Art Bell:  
-So you've got a good sense of humor about it now, I guess, after all this time.
+[02:37:44] Art Bell:  
+You've got a good sense of humor about it now, I guess, after all this time.
 
 [02:37:49] Caller 17:  
-Well, art has been a great blessing and a privilege, and so yes, I do have a real good attitude about it. They had a drape over my chest and abdomen. Abdomen. They were working on my shoulder. Well, they had set a lot of instruments and scalpels and things on this drape, basically on my chest, and all of a sudden, someone said, "We've lost her. We've lost her," and they started scrambling. Here, they've got this little tiny tot, and all of a sudden, she's gone. And so they started flinging instruments off of me, trying to get to my chest. And as they were scrambling and flinging, that one of them dropped a scalpel down onto my arm, and it stabbed into my arm. And they, you know, it was a minor problem in the big scheme of things, but it was an accident. Meanwhile, somebody else still,
+Well, Art, it's been a great blessing and a privilege, and so yes, I do have a real good attitude about it. They had a drape over my chest and abdomen. Abdomen. They were working on my shoulder. Well, they had set a lot of instruments and scalpels and things on this drape, basically on my chest, and-
+
+[02:38:11] Art Bell:  
+Right, right.
+
+[02:38:14] Caller 17:  
+All of a sudden, someone said, "We've lost her. We've lost her," and they started scrambling. Here, they've got this little tiny tot, and all of a sudden, she's gone. And so they started flinging instruments off of me, trying to get to my chest. And as they were scrambling and flinging, that one of them dropped a scalpel down onto my arm, and it stabbed into my arm. And they, you know, it was a minor problem in the big scheme of things, but it was an accident. And meanwhile, somebody else-
 
 [02:38:54] Art Bell:  
-Still, it would have been kind of annoying. I mean, if you were aware in any way, either in or out of your body, and you saw them stab you with a scalpel. Be hey,
+Still, still, it would have been kind of annoying. I mean, if you were aware in any way-
+
+[02:38:58] Caller 17:  
+Uh-huh.
+
+[02:38:59] Art Bell:  
+Either in or out of your body, and you saw them stab you with a scalpel. Be, "Hey! Hey!"
 
 [02:39:04] Caller 17:  
-Well, you know, back then I was so tiny. I had never, of course, heard of a near death back in the '50s. I don't know if it was even discussed.
+Well, you know, back then I was so tiny. I had never, of course, heard of a near death back in the '50s. I don't know if it was even discussed much.
 
 [02:39:15] Art Bell:  
 Well, what happened to you? I mean, what?
