@@ -3370,10 +3370,10 @@ Really had to fight it long and hard, and finally just the logjam broke free, an
 How old are you?
 
 [03:23:45] Caller 44 (Carrie):  
-I'm. I just turned forty.
+I'm. I just turned 40.
 
 [03:23:46] Art Bell:  
-Forty. So you must have been a prime candidate at that age.
+40. So you must have been a prime candidate at that age.
 
 [03:23:50] Caller 44 (Carrie):  
 Yeah, and I was really lucky. I had a really easy blood type. I got a match in a year, but just this last week, I met a gentleman who has been on a waiting list for five years.

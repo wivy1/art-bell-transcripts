@@ -2491,7 +2491,7 @@ Okay.
 All right. So anyway, what have you for us?
 
 [04:09:43] Caller 29:  
-Well, I was hoping you can help me with something. When I was seventeen, right before I went in the military,
+Well, I was hoping you can help me with something. When I was 17, right before I went in the military,
 
 [04:09:49] Art Bell:  
 Uh-huh.

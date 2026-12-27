@@ -3446,16 +3446,16 @@ I know where it happened, and I know where he is, but I have given my word, so.
 Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. 20-plus years, what, '73? So that's what, 26 years, 23 years. No, six now. Why did it wait this long to come out? Is that a viable question?
 
 [03:19:19] Art Bell:  
-Yeah. Well, it's a viable question, but it has a viable answer. Huh. And for me, that would be. I know that at my age, I'm fifty.
+Yeah. Well, it's a viable question, but it has a viable answer. Huh. And for me, that would be. I know that at my age, I'm 50.
 
 [03:19:27] Caller 53 (Larry):  
 Sure.
 
 [03:19:28] Art Bell:  
-I'll be fifty one in June.
+I'll be 51 in June.
 
 [03:19:30] Caller 53 (Larry):  
-I just turned forty.
+I just turned 40.
 
 [03:19:31] Art Bell:  
 Yeah. Well, there you are. Another 10 years. During the next 10 years, you'll begin to think more and more about what you've done in your life.

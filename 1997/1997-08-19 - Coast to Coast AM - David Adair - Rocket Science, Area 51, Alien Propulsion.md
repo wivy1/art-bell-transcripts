@@ -242,7 +242,7 @@ I we went to the moon.
 You think we did?
 
 [00:23:25] David Adair:  
-Well, I'm certain we did, because where I was at the time, I knew von Braun when I was twelve, because of the rockets I was building. That you know, just things evolved and newspaper stories and such, and I got to meet the man.
+Well, I'm certain we did, because where I was at the time, I knew von Braun when I was 12, because of the rockets I was building. That you know, just things evolved and newspaper stories and such, and I got to meet the man.
 
 [00:23:40] Art Bell:  
 You met von Braun?

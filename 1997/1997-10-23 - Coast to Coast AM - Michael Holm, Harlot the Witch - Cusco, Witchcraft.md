@@ -1571,10 +1571,10 @@ Mm-hmm.
 Tara. Yes. With all due respect, may I ask your age, please?
 
 [02:28:06] Caller 13 (Tara):  
-I am twenty-one.
+I am 21.
 
 [02:28:07] Harlot the Witch:  
-Twenty-one. Oh, I remember when I was twenty-one. Tara.
+21. Oh, I remember when I was 21. Tara.
 
 [02:28:11] Caller 13 (Tara):  
 Yes.

@@ -868,7 +868,7 @@ Well, maybe it means you can. I mean, if it's a midlife crisis, couldn't be a mi
 No, I don't want to live that old.
 
 [00:52:37] Art Bell:  
-All right, thanks for the call. I've wondered about that sometimes myself. How long would a person want to live? If you could, I think the answer is: if you could be in good health, and if you could be as you are, and I would pick now. I like my age. I like how old I am right now. I don't know about the rest of you, but I'm not. Even though I passed fifty, which was kind of a jolt, that's all over, and I'm very pleased with the age that I am. And if I could freeze it right now, might be okay. But otherwise, if you could say live to be two hundred, but you continued to deteriorate, that would not be a good situation at all. Not at all.
+All right, thanks for the call. I've wondered about that sometimes myself. How long would a person want to live? If you could, I think the answer is: if you could be in good health, and if you could be as you are, and I would pick now. I like my age. I like how old I am right now. I don't know about the rest of you, but I'm not. Even though I passed 50, which was kind of a jolt, that's all over, and I'm very pleased with the age that I am. And if I could freeze it right now, might be okay. But otherwise, if you could say live to be 200, but you continued to deteriorate, that would not be a good situation at all. Not at all.
 
 Well, I'll try again. On my alien line, you're on the air.
 

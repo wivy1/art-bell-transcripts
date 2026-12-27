@@ -701,7 +701,7 @@ Uh huh.
 And she talks in there about a dream that she actually recovered through regression. Uh huh. And in the dream, she her she was in utero. Her mother was five months pregnant with her and was going to have surgery for fibroid tumors. Uh huh. And while the surgery was going on, she, as a fetus, saw herself going to a farmhouse, and out in front of that farmhouse was a blonde woman, her husband, and two teenage sons. And she felt very strongly that this was her actual family, and that this family, she said, was with her throughout her mother's pregnancy. And I'm wondering, there were just some elements of your, the way you described your husband's dream, if this could be something similar that these two presences might have been people who had you know entities or whatever that had accompanied him from before birth, you know, up until he was a young you know what maybe went through puberty or something.
 
 [00:44:51] Caller 11:  
-Uh huh. Well, his mom died when he was ten. I mean, that could be
+Uh huh. Well, his mom died when he was 10. I mean, that could be
 
 [00:44:57] Trish MacGregor:  
 Could be part of it, you know.

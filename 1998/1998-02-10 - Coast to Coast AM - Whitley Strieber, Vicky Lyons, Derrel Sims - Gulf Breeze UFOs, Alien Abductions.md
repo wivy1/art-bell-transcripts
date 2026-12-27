@@ -1151,7 +1151,7 @@ As the as we begin to find out who was involved, as soon as we found out there w
 Yes.
 
 [01:41:09] Derrel Sims:  
-And you ask about implants, I can tell you about that very well because I have a conscious memory of getting mine when I was fourteen, and there was in fact in most of these cases where these people say, you know, I don't know what happened and it was okay and it was wonderful. Whenever I hypnotize these people, if we use this type of technique to get this type of memory, and you put this on video and they look at it, they were absolutely scared out of their minds.
+And you ask about implants, I can tell you about that very well because I have a conscious memory of getting mine when I was 14, and there was in fact in most of these cases where these people say, you know, I don't know what happened and it was okay and it was wonderful. Whenever I hypnotize these people, if we use this type of technique to get this type of memory, and you put this on video and they look at it, they were absolutely scared out of their minds.
 
 [01:41:33] Art Bell:  
 I'm sure that's true because

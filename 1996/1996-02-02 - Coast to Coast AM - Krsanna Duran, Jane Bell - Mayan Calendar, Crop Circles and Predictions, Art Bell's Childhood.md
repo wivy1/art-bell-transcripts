@@ -3628,7 +3628,7 @@ Art, last time I talked to you, I was so blasted nervous, I I couldn't I couldn'
 Ah.
 
 [02:54:41] Caller 46:  
-Ah. You know, every time you play that Sasquatch yell, I get the whips and jingles because I heard that in real life when I was about fourteen. And every time you play that thing, I just kind of go, yeah.
+Ah. You know, every time you play that Sasquatch yell, I get the whips and jingles because I heard that in real life when I was about 14. And every time you play that thing, I just kind of go, yeah.
 
 [02:54:56] Art Bell:  
 I know. I'd be gone in the other direction, sir. Yeah.

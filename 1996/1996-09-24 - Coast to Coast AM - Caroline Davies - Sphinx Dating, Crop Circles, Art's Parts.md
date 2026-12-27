@@ -2627,7 +2627,7 @@ I was on a cruise with my wife, Taylor Caldwell, in 1979, and we went to Giza, a
 And I don't know how long I was gone, but all I know is when I came back, I thought, gee, I gotta get out of here, and I literally floated back through the tunnel. And when I got there, they were locking the pyramid up because I felt I should get back to my wife.
 
 [02:34:16] Caller 37:  
-And my wife was a very spiritual person. She's written a book about the Atlantis way back when she was twelve, and we're planning a trip to the pyramids. Arthur, why don't you come with us?
+And my wife was a very spiritual person. She's written a book about the Atlantis way back when she was 12, and we're planning a trip to the pyramids. Arthur, why don't you come with us?
 
 [02:34:27] Art Bell:  
 Well, I'm going to the pyramids, sir, in October.

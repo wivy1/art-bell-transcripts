@@ -109,7 +109,7 @@ Yeah, well, I but we were deep out in the bush. In order to get in, you had it w
 You see, this could be the very genesis of your werewolfness.
 
 [00:14:42] Caller 2 (Jessie):  
-Well, I something happened to me when I was fourteen.
+Well, I something happened to me when I was 14.
 
 [00:14:45] Art Bell:  
 There you go.
@@ -715,7 +715,7 @@ This is true. Next shot here.
 Yes.
 
 [00:38:16] Caller 7 (Mark):  
-When I was ten, running a little lemonade stand, this guy walked up to me who I didn't see where he came from.
+When I was 10, running a little lemonade stand, this guy walked up to me who I didn't see where he came from.
 
 [00:38:23] Art Bell:  
 Yeah.

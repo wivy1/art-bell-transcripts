@@ -335,7 +335,7 @@ Absolutely.
 That's one of some fifty clues that have been used at various times by various people.
 
 [00:22:56] Art Bell:  
-All right. Well, I've never done it, but in one way, Jim, I'm a ham radio operator. I've been a ham since I was twelve, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
+All right. Well, I've never done it, but in one way, Jim, I'm a ham radio operator. I've been a ham since I was 12, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
 
 [00:23:29] Jim Berkland:  
 Yes,

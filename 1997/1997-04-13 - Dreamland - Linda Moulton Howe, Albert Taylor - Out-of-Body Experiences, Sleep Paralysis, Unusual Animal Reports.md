@@ -1954,7 +1954,7 @@ Yeah. Yeah. Well, they haven't found it yet.
 All
 
 [02:30:36] Caller 11:  
-Right. I guess I can fly over the mountains. Well, basically, what I call for is like you've had callers say that they do this on occasion. They've had experiences with it, but I've been doing it for off and on for years since I was about ten.
+Right. I guess I can fly over the mountains. Well, basically, what I call for is like you've had callers say that they do this on occasion. They've had experiences with it, but I've been doing it for off and on for years since I was about 10.
 
 [02:30:48] Albert Taylor:  
 Wonderful.

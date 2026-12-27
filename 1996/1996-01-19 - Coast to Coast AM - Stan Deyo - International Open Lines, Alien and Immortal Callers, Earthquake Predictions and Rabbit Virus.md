@@ -2489,7 +2489,7 @@ I'm not an immortal, but I was married to one for a couple of years.
 Now, how do you know that?
 
 [02:24:00] Caller 20:  
-Well, when I was about fourteen, I had a dream, or I don't know whether it was a dream or what. My father always was a carnival wannabe. So the carnival come to town, we always went. One day we went to this carnival, and there was this girl on the dais and the midway.
+Well, when I was about 14, I had a dream, or I don't know whether it was a dream or what. My father always was a carnival wannabe. So the carnival come to town, we always went. One day we went to this carnival, and there was this girl on the dais and the midway.
 
 [02:24:15] Art Bell:  
 She was she was on the what?

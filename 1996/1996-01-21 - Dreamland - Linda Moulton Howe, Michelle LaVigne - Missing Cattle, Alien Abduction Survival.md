@@ -209,7 +209,7 @@ Mm-hmm. It appears that way.
 How much are you able to recall of specifics regarding who abducted you, what kind of surroundings you were in? How it occurred? How they got you out? How they got you back? What you saw during the course of the abduction? That kind of thing.
 
 [00:18:07] Michelle LaVigne:  
-Well, actually, I was really surprised to find out when I started making connections with other abductees that I had more conscious recall than a lot of people. I'm not sure why that is. Maybe it's because I've been keeping journals of this type of stuff since I was about sixteen.
+Well, actually, I was really surprised to find out when I started making connections with other abductees that I had more conscious recall than a lot of people. I'm not sure why that is. Maybe it's because I've been keeping journals of this type of stuff since I was about 16.
 
 [00:18:22] Art Bell:  
 I know it really-it's like remembering a dream when you wake up. If you don't write it down, it's gone in an hour or less.

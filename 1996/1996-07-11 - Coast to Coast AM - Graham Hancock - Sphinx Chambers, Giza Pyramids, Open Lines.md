@@ -2431,7 +2431,7 @@ I never have gotten over that. It's true.
 Listen, do you play pinball at all?
 
 [03:11:09] Art Bell:  
-Well, I when you know when I was thirteen, I owned two pinball machines. It was my life's dream to own a pinball machine.
+Well, I when you know when I was 13, I owned two pinball machines. It was my life's dream to own a pinball machine.
 
 [03:11:19] Caller 35:  
 Right.

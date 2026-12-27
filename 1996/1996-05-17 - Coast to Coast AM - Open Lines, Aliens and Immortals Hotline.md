@@ -2382,13 +2382,13 @@ The Crow.
 Yes.
 
 [02:01:31] Art Bell:  
-At nineteen, would you not be trapped eternally by your own hormonal imbalance?
+At 19, would you not be trapped eternally by your own hormonal imbalance?
 
 [02:01:37] Caller 34 (Chris, The Crow):  
 I guess so.
 
 [02:01:40] Art Bell:  
-In other words, well, I recall when I was nineteen, and boy,
+In other words, well, I recall when I was 19, and boy,
 
 [02:01:47] Caller 34 (Chris, The Crow):  
 Well, it's kind of hard because, I mean, it's you feel differently. You feel adult. You feel

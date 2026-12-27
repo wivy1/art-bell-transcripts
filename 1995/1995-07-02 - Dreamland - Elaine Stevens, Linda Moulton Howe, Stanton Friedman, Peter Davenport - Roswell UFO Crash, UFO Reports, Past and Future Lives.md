@@ -285,7 +285,7 @@ I see, I see. Well, I'm even interested, very interested, Elaine, in how you fel
 [00:30:37] Elaine Stevens:  
 Well, the first time I ever used hypnosis was for childbirth. I have a son, Michael, and he was born with hypnosis as the anesthetic, so that was my introduction to the tool of hypnosis.
 
-And then many years later, probably when he was about ten, I read a book, and the book talked about remembering past lives while in hypnosis. And I was absolutely, incredibly blown away, and thought, "Woo! Not only can you have a baby, you can remember a past life. This is what I want to study."
+And then many years later, probably when he was about 10, I read a book, and the book talked about remembering past lives while in hypnosis. And I was absolutely, incredibly blown away, and thought, "Woo! Not only can you have a baby, you can remember a past life. This is what I want to study."
 
 [00:31:11] Art Bell:  
 Well, let me understand what hypnosis is. I recall the Lamaze. Is it the Lamaze method? I think yeah. They call it the breathing and the concentration.
