@@ -1400,13 +1400,31 @@ How's that, caller?
 That's fine.
 
 [01:40:54] Art Bell:  
-All right. Thank you very much. All right, here's a piece of email for you, Steve. Okay. Art, I'm sorry, but Steve is hard to believe. Call me a skeptic, if you will. I consider myself not to be one, really. But nevertheless, I would like to hear a prediction within the near future that would prove to be true. So, give us something near term.
+All right.
+
+[01:40:54] Caller 13:  
+Thank-
+
+[01:40:55] Art Bell:  
+Thank you very much. All right, here's a piece of email for you, Steve.
+
+[01:40:58] Caller 11 (Steve):  
+Okay.
+
+[01:41:00] Art Bell:  
+Art, I'm sorry, but Steve is hard to believe. Call me a skeptic, if you will. I consider myself not to be one, really. But nevertheless, I would like to hear a prediction within the near future that would prove to be true. So, give us something near term.
 
 [01:41:22] Caller 11 (Steve):  
 How near term?
 
 [01:41:23] Art Bell:  
-I don't know. I'm just repeating. Oh. You know.
+I don't know. I'm just repeating.
+
+[01:41:25] Caller 11 (Steve):  
+Oh. Oh.
+
+[01:41:26] Art Bell:  
+You know.
 
 [01:41:26] Caller 11 (Steve):  
 Let's see.
@@ -1418,7 +1436,25 @@ You can pick it.
 Okay. Let me see. If I had called last week, I could have told you that Clinton would testify, but we're too close to that now.
 
 [01:41:36] Art Bell:  
-We certainly are. He's already said that he would, so that wouldn't be good. Now. Now, now, I'll tell you what you could tell us. Okay. How it turns out.
+We certainly are. He's already said that he would, so that wouldn't be good.
+
+[01:41:40] Caller 11 (Steve):  
+Yeah.
+
+[01:41:41] Art Bell:  
+Now-
+
+[01:41:41] Caller 11 (Steve):  
+About the-
+
+[01:41:41] Art Bell:  
+Now, I'll tell you what you could tell us.
+
+[01:41:43] Caller 11 (Steve):  
+Okay.
+
+[01:41:44] Art Bell:  
+How it turns out.
 
 [01:41:46] Caller 11 (Steve):  
 It turns out that it doesn't really damage the presidency in any way whatsoever, and it does continue on.

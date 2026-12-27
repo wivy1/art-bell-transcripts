@@ -2609,22 +2609,34 @@ The Billy Meier Story: Spaceships of the Pleiades by Kal K. Korff.
 Thank you so much.
 
 [03:00:28] Art Bell:  
-You're welcome, and enjoy it. West of the Rockies, you're on the air. Hello. Hello.
+You're welcome, and enjoy it. West of the Rockies, you're on the air.
+
+[03:00:32] Caller 4 (Roger):  
+Hello.
+
+[03:00:33] Art Bell:  
+Hello.
 
 [03:00:34] Caller 4 (Roger):  
-Yes.
+Yes. Yes. Hello.
 
-[03:00:35] Art Bell:  
-Yes. Hello. Hello. We got that part out of the way. We're helloed.
+[03:00:36] Art Bell:  
+Hello. We got that part out of the way. We're helloed.
 
 [03:00:39] Caller 4 (Roger):  
-Yeah. You got
+Yeah. You got what now? Let's talk.
 
-[03:00:43] Art Bell:  
-What now? Let's talk. Let me. Let me try it. Let's try it like we're just beginning. Hi, west of the Rockies, you're on the air.
+[03:00:44] Art Bell:  
+Let me. Let me try it. Let's try it like we're just beginning. Hi, west of the Rockies, you're on the air.
 
 [03:00:51] Caller 4 (Roger):  
-Okay, Art. Yes. This is Roger from Chula Vista, California. I have a challenge for any of them debunkers, Don Ecker or whoever, Philip Klass or whoever. On this, Bob Lazar had a sports model craft. You know that you could buy it, Toys R Us. I have one.
+Okay. Art?
+
+[03:00:52] Art Bell:  
+Yes.
+
+[03:00:54] Caller 4 (Roger):  
+This is Roger from Chula Vista, California. I have a challenge for any of them debunkers, Don Ecker or whoever, Philip Klass or whoever. On this, Bob Lazar had a sports model craft. You know that you could buy it, Toys R Us. I have one.
 
 [03:01:16] Art Bell:  
 I have one right here.
