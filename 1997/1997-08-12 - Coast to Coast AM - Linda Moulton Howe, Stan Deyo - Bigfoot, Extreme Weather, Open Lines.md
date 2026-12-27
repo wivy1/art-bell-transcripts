@@ -284,16 +284,28 @@ No, I'm not.
 I know you're not. Well, there's a man who teaches in Crete, Nebraska.
 
 [00:41:43] Art Bell:  
-Creek.
+Crete?
 
 [00:41:44] Caller 3:  
-A college professor. Yes. His name is Richard Terrell.
+He's a college professor.
+
+[00:41:46] Art Bell:  
+Yes.
+
+[00:41:46] Caller 3:  
+His name is Richard Terrell.
 
 [00:41:47] Art Bell:  
 Yeah.
 
 [00:41:48] Caller 3:  
-And he wrote a book called "Resurrecting the Third Reich," and it's about a subject that you have avoided on your program for a long time. What that subject is-the New World Order.
+And he wrote a book called "Resurrecting the Third Reich," and it's about a subject that you have avoided on your program for a long time.
+
+[00:42:00] Art Bell:  
+What's that?
+
+[00:42:00] Caller 3:  
+That subject is the New World Order.
 
 [00:42:01] Art Bell:  
 The New World-I don't avoid it.
@@ -1031,7 +1043,13 @@ Well, what happened? And I mean, I told the story in brief the other night, and 
 Six years ago. Yep. Well, fidgets have literally made it across the face of the globe since then.
 
 [01:20:44] Caller 12 (Mr. Fidget):  
-Absolutely, yeah. Any time I meet an international traveler, if I can't convince them to make a donation to my cause for a fidget, I will absolutely give them one for free, because this is a thing that does not care where you come from or what language you speak, and we need more things like that. We need things where people have something simple and common, as opposed to something that's, as you were saying, elitist and you know, pretentious. You know, just like you know, if in order to be successful, you have to have a Mercedes Benz. Your deal gets you there, and the joy of life is the journey, not the destination. Because as soon as you get to the destination, you have to pick another journey, buddy. Right?
+Absolutely, yeah. Any time I meet an international traveler, if I can't convince them to make a donation to my cause for a fidget, I will absolutely give them one for free, because this is a thing that does not care where you come from or what language you speak, and we need more things like that. We need things where people have something simple and common, as opposed to something that's, as you were saying, elitist and you know, pretentious. You know, just like you know, if in order to be successful, you have to have a Mercedes Benz.
+
+[01:21:12] Art Bell:  
+Yeah.
+
+[01:21:12] Caller 12 (Mr. Fidget):  
+Your Geo gets you there, and the joy of life is the journey, not the destination. Because as soon as you get to the destination, you have to pick another journey, buddy. Right?
 
 [01:21:20] Art Bell:  
 I couldn't agree more. I couldn't agree more. But do you expect to become possibly rich because of fidgets? Is there a market in fidgets? Or
@@ -1340,10 +1358,10 @@ Did you take pictures?
 Unfortunately, that's what Linda asked me, and I am disabled.
 
 [01:41:57] Art Bell:  
-Oh, total bummer! I mean, there it was on your thumb. If
+Oh, total bummer! I mean, there it was on your thumb. If you could ever-
 
 [01:42:00] Caller 14 (Fred):  
-You can, I know it. I did have an individual from the Veterans Administration verify it, as I showed it to him, that it was an actual burn mark, and the line that was underneath the triangle was an actual burn, and a scratch. Well, they removed tissue.
+I know it. I did have an individual from the Veterans Administration verify it, as I showed it to him, that it was an actual burn mark, and the line that was underneath the triangle was an actual burn, and a scratch. Well, they removed tissue.
 
 [01:42:19] Art Bell:  
 What's your best guess? You were abducted.
@@ -1466,10 +1484,10 @@ And if I'm not here tomorrow night, that's going to mean, well, that I'm sometim
 Why didn't he go see what?
 
 [01:48:30] Art Bell:  
-All I got to do is make up my mind whether I want to go forwards or backwards. Which way would you think I ought to go? I'll
+All I got to do is make up my mind whether I want to go forwards or backwards. Which way would you think I ought to go?
 
 [01:48:36] Caller 16:  
-Go ahead.
+I'll go ahead.
 
 [01:48:37] Art Bell:  
 All right. I'll bear that advice in mind. How far I wonder? Maybe just a short jump. Take a look at the market. Come back.

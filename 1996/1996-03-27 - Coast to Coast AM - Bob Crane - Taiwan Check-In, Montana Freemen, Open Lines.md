@@ -329,7 +329,7 @@ Then in peculiar, it said God's peculiar treasure, Holy Scriptures. I don't know
 Yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've seen a lot of them.
 
 [00:33:10] Caller 1:  
-Okay, there's another one out of balance.
+Okay, there's another one out of Ballentine's Law Dic-
 
 [00:33:12] Art Bell:  
 Have you, sir? I've had enough definitions.
@@ -2538,7 +2538,19 @@ Yes, I'll tell you what I'm going to do.
 Okay.
 
 [02:43:59] Art Bell:  
-I'm going to take that out because you started to give me a last name there. Okay, and we're going to start fresh all over again. It's Mike from Missoula, Montana. Montana. Yes, sir. The very state in question.
+I'm going to take that out because you started to give me a last name there.
+
+[02:44:02] Caller 20 (Mike):  
+Okay.
+
+[02:44:03] Art Bell:  
+And we're going to start fresh all over again. It's Mike from Missoula, Montana.
+
+[02:44:06] Caller 20 (Mike):  
+Montana.
+
+[02:44:07] Art Bell:  
+Yes, sir. The very state in question.
 
 [02:44:09] Caller 20 (Mike):  
 Yes.

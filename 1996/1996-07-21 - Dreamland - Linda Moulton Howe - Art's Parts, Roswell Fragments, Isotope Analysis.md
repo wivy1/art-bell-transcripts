@@ -16,6 +16,10 @@ All right.
 [00:00:34] Linda Moulton Howe:  
 The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium-24, which usually makes up about 80% of normal magnesium metal, and magnesium-25 and 26, which often are about 10% each. Our sample had a little more magnesium-25 and 26, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
 
+[00:01:11] Art Bell:  
+Mm-hmm.
+
+[00:01:12] Linda Moulton Howe:  
 But there was a striking anomaly, and that was in the testing. There was the amount of ions that were emitted by our layered sample. Dr. Erik Hauri stated in his report that the bismuth magnesium gave count rates of magnesium ions, which were 65 times more than the magnesium metal standard.
 
 [00:01:35] Art Bell:  
