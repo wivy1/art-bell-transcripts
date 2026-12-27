@@ -1633,31 +1633,43 @@ Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East 
 Howard Bloom is a great guest, so we've got to get down in the trenches and think outside of the box. All right, then that seals it. Friday night, Saturday morning, the topic on the program shall be, for all of you, think out of the box. How do we win this war? It's a good question, and it's going. I'm telling you, it's going to get some wild answers. Now, I'm thinking of it myself. Ah. Now they're offering 70 virgins. Suppose we would offer 85 virgins, like of the Virgin Annie, right? How about that? That's out of that's far enough out of the probably too far out of the box, right? In other words, the Christian world couldn't offer 85 virgins. Well, I suppose we could offer them, but we couldn't deliver. I wonder if we could so change Christianity that we would offer 85 virgins on the other side. I don't think so. I'm not so sure we can get that far out of the box. Well, listen, Coast to Coast would like to welcome a new sponsor, Optical. They're sort of a semi-new sponsor now. They're offering two of the best telescopes in the world at the best price in the world. And all my life, I really have wanted to offer a really honkin' telescope to the average person at a really good price. That's what they've done here. These are gigantic telescopes. I'm serious. They're gigantic, six inch diameter and eight inch diameter. And when you look at it you know you feel like you've got an observatory there, and you really do. This is deep space stuff, folks. I really mean it. Distant galaxies, Mars, our planets, the moons around those planets. Literally walking inside the craters on the moon. You know, really serious stuff. The six-inch diameter is $299. The eight inch, and there are not many of those left, is or would be $399. So if you would like to travel into space from the safety of your own backyard, if you would like to teach your children and open their eyes to the wonderment of all that is beyond us, here's your chance. The number is 1-877-633-8235. That's 877-633-8235. They're on the web, like everybody else, at `forthenightsky.com`. That's F-O-R, not the number four. `forthenightsky.com`, or again their number in the morning. This is really worth spending the money on. You know is eight seven seven toll free number 877-633-8235. Now, how would you like to actually get younger? First, feel younger, and then as the months go on with human growth hormone, begin to actually look younger. And in fact, you are getting younger. That's what this is all about. You'll begin to see less wrinkling of your skin. It'll smooth back out again. Your internal organs will begin to regenerate. You'll have a better cholesterol profile, better exercise, better sex, better life, because you're actually getting younger. That's what human growth hormone does, but Ultimate HGH causes you to manufacture more of your own human growth hormone. You are safe. Same stuff, though. Same effects. Want to read about it? We'll include a $20 book with your first order of HGH, free of charge. It's about if you want to try it's about $33 a month. And I'll tell you, if you believe that it does half of what they claim it does, and it does. Boy, is it worth the money? It's Great American Products, and it's real. And the number is 1-800-557-4627. Once again, 1-800-557-4627. Once again, here is Howard Bloom. Hi, Howard.
 
 [02:28:39] Howard Bloom:  
-Hi, Art.
+Hi, Art. There- we were talking-
 
 [02:28:41] Art Bell:  
-I mean that's pretty far out of the box, huh? 85 virgins, and we really we couldn't do that.
+I mean that's pretty far out of the box, huh? 85 virgins, and we really, we couldn't do that, could we?
 
 [02:28:46] Howard Bloom:  
-Well, you were you brought up something which I think is very important, and it's this feeling of enormous frustration and resignation over the fact that, or discouragement,
+Well, you were- you brought up something before which I think is very important, and it's this feeling of enormous frustration and resignation over the fact that, or discouragement,
 
 [02:28:57] Art Bell:  
 Yes,
 
 [02:28:57] Howard Bloom:  
-Over the fact that we haven't gotten any further evolutionarily, or going back to the same old thing of making war and spilling blood.
+Over the fact that we haven't gotten any further evolutionarily, and we're going back to the same old thing-
+
+[02:29:02] Art Bell:  
+Yeah.
+
+[02:29:02] Howard Bloom:  
+Of making war and spilling blood.
 
 [02:29:04] Art Bell:  
-Yeah, a little bit,
+Yeah, a little bit.
 
 [02:29:05] Howard Bloom:  
-And we have no choice about this because we're up against an enemy who absolutely insists.
+And we have no choice about this because we're up against an enemy who absolutely insists-
 
 [02:29:10] Art Bell:  
-Oh, I know,
+Oh, I know.
 
 [02:29:10] Howard Bloom:  
-Spilling blood. I know, but there's something that I researched and wrote for Global Brain that I want to share with you, and it's basically the concept that we might not be able to do things instantly, we might not be able to do things in our lifetime, but if we work our asses off to make a contribution that moves us in the direction we want to go, that over the course of time, over the course of generations, many generations, we can make those dreams come true. Now, 800 years ago, I mean 800 BC, 2,800 years ago, Isaiah talked about turning swords into plowshares. The dream of peace has been with us for at least 2,800 years, almost 3,000 years,
+Spilling blood.
+
+[02:29:11] Art Bell:  
+I know.
+
+[02:29:12] Howard Bloom:  
+But there's something that I researched and wrote for Global Brain that I want to share with you, and it's basically the concept that we might not be able to do things instantly, we might not be able to do things in our lifetime, but if we work our asses off to make a contribution that moves us in the direction we want to go, that over the course of time, over the course of generations, many generations, we can make those dreams come true. Now, 800 years ago, I mean 800 BC, 2,800 years ago, Isaiah talked about turning swords into plowshares. The dream of peace has been with us for at least 2,800 years, almost 3,000 years,
 
 [02:29:56] Art Bell:  
 Almost as long as war.
