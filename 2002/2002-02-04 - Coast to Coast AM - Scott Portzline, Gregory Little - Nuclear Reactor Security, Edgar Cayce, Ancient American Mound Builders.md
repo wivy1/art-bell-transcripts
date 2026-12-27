@@ -1027,7 +1027,7 @@ It certainly is, and we're about to go to the phones. That means all of you with
 Yes, sir.
 
 [01:12:14] Art Bell:  
-All right. I cannot guarantee what lies ahead. For when we open phone lines, anything can and will happen. But I think it would be interesting to see what. Oh, there is a question before we do that from Shirley in get this Manila, the Philippines, who asks. Then it must be bad juju for anybody building on a mound site. Why did they need doorways to hell? Cheers, Shirley.
+All right. I cannot guarantee what lies ahead. For when we open phone lines, anything can and will happen. But I think it would be interesting to see what. Oh, there is a question before we do that from Shirley in, get this, Manila, the Philippines, who asks. Then it must be bad juju for anybody building on a mound site. Why did they need doorways to hell? Cheers, Shirley.
 
 [01:12:39] Gregory Little:  
 Ah, well, it wasn't a doorway for the people to move through. It's for the spirits. They could commune with spirits. Oh, back and forth. The ancestors, you know. But they
