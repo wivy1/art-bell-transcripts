@@ -35,19 +35,37 @@ We were in the car and we were getting ready to pull out of the driveway, and al
 Yeah.
 
 [00:04:59] Unknown Speaker 1 (recording):  
-And the entire sky turned really light colored blue, and all of a sudden this big white, oh yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared. It even had a sound to it. Kind of like, it kind of like, like, ding, like that. And then it just died out.
+And the entire sky turned really light colored blue, and all of a sudden this big white- oh,
+
+[00:05:05] Unknown Speaker 2 (recording):  
+Big ball?
+
+[00:05:06] Unknown Speaker 1 (recording):  
+Yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared. It even had a sound to it. Kind of like, it kind of like, like, ding, like that. And then it just died out.
 
 [00:05:19] Peter Davenport (recording):  
 Yeah, okay.
 
 [00:05:20] Unknown Speaker 1 (recording):  
-It lit up the entire sky.
+But it lit up the entire sky.
 
 [00:05:22] Peter Davenport (recording):  
 What time did this occur?
 
 [00:05:23] Unknown Speaker 1 (recording):  
-This just happened like five minutes ago. It was like 12:40 our time. About, Mom says about 10 seconds. It was going from north to south.
+This just happened like five minutes ago. It was like 12:40 our time. About-
+
+[00:05:29] Unknown Speaker 2 (recording):  
+Ten-
+
+[00:05:29] Unknown Speaker 1 (recording):  
+Mom says about 10 seconds. It was-
+
+[00:05:31] Unknown Speaker 2 (recording):  
+North to south.
+
+[00:05:32] Unknown Speaker 1 (recording):  
+It was going from north to south.
 
 [00:05:34] Peter Davenport:  
 Now that was the first call we got on this incident, the first of many.
@@ -416,9 +434,12 @@ Okay.
 And good night. Okay. There's Amy, and now Peter. Why don't you go ahead very quickly? We'll fit it all in. Go ahead. Play the cut.
 
 [00:23:57] Peter Davenport:  
-58-second cut. This is a gentleman driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are. Okay.
+58-second cut. This is a gentleman driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are.
 
-[00:24:15] Unknown Speaker 2 (recording):  
+[00:24:14] Art Bell:  
+Okay.
+
+[00:24:15] Unknown Speaker 3 (recording):  
 Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue stroboscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the top was pulsing with a very pronounced blue light. Pulse seemed to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
 
 [00:25:14] Peter Davenport:  

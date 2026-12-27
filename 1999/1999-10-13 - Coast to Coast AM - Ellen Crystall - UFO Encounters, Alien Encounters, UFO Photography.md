@@ -3393,22 +3393,28 @@ Well, each week it's progressing. It's getting worse and worse and worse. It's d
 Well, I'll tell you, I watch a lot of movies, and in a lot of movies, security guards, they're the first victims.
 
 [03:59:46] Caller 15 (Jason):  
-Well, I think I'm a victim.
+Well, I think I'm a victim, 'cause-
 
 [03:59:47] Art Bell:  
 They're eaten. They're mauled. They're torn into pieces. I mean, they're disposable.
 
 [03:59:53] Caller 15 (Jason):  
-Well, you're supposed to be giving me some good body theory.
+Well, you're supposed to be giving me some good advice here.
 
 [03:59:55] Art Bell:  
-Well, I'm supposed to try
+Well, I'm-
 
 [03:59:56] Caller 15 (Jason):  
-To scare me.
+Not supposed to try to scare me.
 
 [03:59:57] Art Bell:  
-Well, I mean, you've seen the movies. You know, they're always the first to go, and they find the body in the morning, stuffed in the closet, pieces.
+Well, I mean, you've seen the movies.
+
+[03:59:59] Caller 15 (Jason):  
+Well, I've seen-
+
+[03:59:59] Art Bell:  
+You know, they're always the first to go, and they find the body in the morning, stuffed in the closet, pieces.
 
 [04:00:06] Caller 15 (Jason):  
 Well, I hope that don't happen to me. I've got a witness too, Art.
@@ -3417,16 +3423,34 @@ Well, I hope that don't happen to me. I've got a witness too, Art.
 You've got a witness.
 
 [04:00:10] Caller 15 (Jason):  
-I've got a witness. I'm not just imagining this stuff. Another security guard here.
+I've got a witness. I'm not just imagining this stuff.
+
+[04:00:13] Art Bell:  
+Another security guard?
+
+[04:00:13] Caller 15 (Jason):  
+He's another guy works over here.
 
 [04:00:15] Art Bell:  
 Another security guard?
 
 [04:00:16] Caller 15 (Jason):  
-Yes, sir. He's a supervisor to other part of the place.
+Yes, sir. He's a supervisor at the other part of the place.
 
 [04:00:20] Art Bell:  
-Well, in most movies I've seen, they wouldn't be able to tell his parts from yours. Well, I mean, I'm just messing with you, sir. I'm just messing with you. He's really observed your pager going off, the whole thing.
+Well, in most movies I've seen, they wouldn't be able to tell his parts from yours.
+
+[04:00:24] Caller 15 (Jason):  
+Hmm. Well, I mean, um-
+
+[04:00:27] Art Bell:  
+I'm just messing with you, sir.
+
+[04:00:27] Caller 15 (Jason):  
+If you were me-
+
+[04:00:28] Art Bell:  
+I'm just messing with you. He's really observed your pager going off, the whole thing.
 
 [04:00:34] Caller 15 (Jason):  
 Right. It happened to him. As a matter of fact, he didn't believe me right away.
@@ -3435,10 +3459,16 @@ Right. It happened to him. As a matter of fact, he didn't believe me right away.
 How do you know he isn't doing this to you?
 
 [04:00:41] Caller 15 (Jason):  
-Because he's with me when the pager starts doing this.
+Because he's with me when the pager starts doing this. See?
 
 [04:00:44] Art Bell:  
-See, we'll be little time between you. When you make a page, sometimes it takes a paging service a little time to actually deliver the page.
+Yeah, but there's a little time between you-
+
+[04:00:45] Caller 15 (Jason):  
+We'll be going on tour somewhere.
+
+[04:00:46] Art Bell:  
+When you make a page, sometimes it takes a paging service a little time to actually deliver the page.
 
 [04:00:52] Caller 15 (Jason):  
 Right. Well, it's kind of instantaneous. You ask a question, it's like instantly.
