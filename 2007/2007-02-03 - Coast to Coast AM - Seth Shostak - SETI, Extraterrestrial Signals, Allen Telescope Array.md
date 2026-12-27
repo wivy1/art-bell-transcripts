@@ -959,7 +959,7 @@ Oh, our government would never cover anything up.
 Well, they certainly would, but 60 years for the most interesting science story of all time - I have to say - why are they doing that? And you know, wouldn't you want to put out this material for everybody? You know, all of academia. In any case, you know, you want to throw it out to research labs everywhere. You know, farm it out the way they farm out the moon rocks and have everybody look at it because that's the way you learn something.
 
 [01:29:10] Art Bell:  
-You want to find out about cover up? Try writing about global warming.
+You want to find out about cover-up? Try writing about global warming.
 
 [01:29:14] Seth Shostak:  
 Ah, yes, yes. There seems to be a problem there, doesn't there?

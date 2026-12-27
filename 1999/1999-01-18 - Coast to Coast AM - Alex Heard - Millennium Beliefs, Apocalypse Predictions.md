@@ -110,7 +110,7 @@ No, they're making money.
 Right.
 
 [00:05:27] Art Bell:  
-But the question is, we should watch them. I think, don't you? Very carefully, these people doing the rewriting and making all the money. You wanna sort of profile them and see if they're buying generators, buying country homes up in the mountains, and doing other things. It might be a little tip off as to what's coming.
+But the question is, we should watch them. I think, don't you? Very carefully, these people doing the rewriting and making all the money. You wanna sort of profile them and see if they're buying generators, buying country homes up in the mountains, and doing other things. It might be a little tip-off as to what's coming.
 
 [00:05:46] Alex Heard:  
 And we'll actually be having stories about that topic in the months ahead. We are trying to keep on top of that. I mean, it's obviously whether you think it's doomsday or just that it's going to be a headache. It's a real thing. Whatever ends up happening with it,

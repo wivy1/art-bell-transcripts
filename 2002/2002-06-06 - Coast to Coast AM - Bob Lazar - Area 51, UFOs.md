@@ -2426,7 +2426,7 @@ Well, there was about who piloted the craft, and they called them the kids. That
 Oh, that's pretty interesting, though. They called them the kids. Stated.
 
 [02:11:31] Bob Lazar:  
-And it and actually, it everything looked like it was a set up for a child. So maybe that's where it came from.
+And it and actually, it everything looked like it was a setup for a child. So maybe that's where it came from.
 
 [02:11:40] Art Bell:  
 Bob, how far since you have left, which is a lot of years now, do you think? Well, for example, when you were there, how much progress had actually been made in either duplicating or beginning to get a handle on how these generators operated, and the beginnings of duplication, or trying to duplicate what they were doing.

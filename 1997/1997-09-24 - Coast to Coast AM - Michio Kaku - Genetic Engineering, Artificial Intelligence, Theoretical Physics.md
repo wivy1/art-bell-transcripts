@@ -1481,7 +1481,7 @@ Well, I'm probably going to be drinking a lot of silly little drinks with umbrel
 Okay. Well, let me lay out the next 50 to 100 years with propulsion systems being worked out by NASA. And again, it's all in my book, Visions. The next generation of rocket propulsions are going to be ionic drives. Prototypes are now being built. They will probably have long haul missions between planets done by ion engines. Ion engines, like the electron gun in your TV set, shoots out electrons on one end and it propels the device in the other direction. They don't. They're not very spectacular, but they're very steady and they operate for years at a time. While booster rockets, of course, only work for about four minutes.
 
 [02:14:52] Art Bell:  
-So it's a steady build up of propulsion.
+So it's a steady buildup of propulsion.
 
 [02:14:54] Michio Kaku:  
 That's right. The tortoise wins over the hare. The hare is the booster rocket that flames out in four minutes, but once you're in space, you don't need booster rockets. The ion drive will give you a steady stream of energy for years at a time, and the ion engine is going to be used for long haul missions between star systems. Well, that and

@@ -1975,7 +1975,7 @@ Twice as nice.
 Oh yeah.
 
 [01:53:58] Art Bell:  
-All right. Well, listen, I've got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? A knock out tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you would, you have a custom baby, and if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
+All right. Well, listen, I've got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? A knockout tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you would, you have a custom baby, and if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
 
 [01:54:45] Caller 16 (John):  
 Yeah. Hi. My name is John.

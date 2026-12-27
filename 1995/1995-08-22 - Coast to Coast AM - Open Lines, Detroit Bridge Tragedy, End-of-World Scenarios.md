@@ -2058,7 +2058,7 @@ You know how you this is really going to see me reverent, but you know I believe
 I might have. You describe it.
 
 [02:19:46] Art Bell:  
-Somehow I see that except Vanna White on top of the Space Needle. I mean it's a logical follow up to what they. So this really is real, huh?
+Somehow I see that except Vanna White on top of the Space Needle. I mean it's a logical follow-up to what they. So this really is real, huh?
 
 [02:19:55] Caller 29:  
 Yeah. I at first I knew it was a wheel of fortune. I just found out tonight that it was. I all I could see was on the side was you know red, yellow, and you know other colors.

@@ -545,7 +545,7 @@ Don't bring that into the argument?
 Why do you imagine they let people like you on radio shows like this and saying these things?
 
 [01:17:40] John Lear:  
-The government, the cover up is so firmly in place now that it's not a threat to them.
+The government, the cover-up is so firmly in place now that it's not a threat to them.
 
 [01:17:47] Art Bell:  
 Doesn't matter.

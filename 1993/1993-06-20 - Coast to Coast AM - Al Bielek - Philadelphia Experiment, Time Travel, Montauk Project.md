@@ -1057,7 +1057,7 @@ Right. Why was there no? I mean, well, what about everybody else that was there?
 No, that's a good question, Al. If they actually had enough knowledge to get you and your cohorts out, why not prepare for the Japanese attack and be ready?
 
 [01:43:16] Al Bielek:  
-Because there was a complete set up ordered by Roosevelt to have an attack on the United States in order to get us into the war. That's the bottom line.
+Because there was a complete setup ordered by Roosevelt to have an attack on the United States in order to get us into the war. That's the bottom line.
 
 [01:43:23] Art Bell:  
 I've heard that one before.

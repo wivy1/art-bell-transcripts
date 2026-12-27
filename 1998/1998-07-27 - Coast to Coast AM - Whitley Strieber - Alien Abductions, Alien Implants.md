@@ -1282,7 +1282,7 @@ I was struck by that,
 Yeah, and so people seem moved toward that. Do you think, Whitley, that it's millennium madness, or do you think that people are sensing a real event that lies ahead, and instinctually they're sort of burrowing and digging in?
 
 [01:08:02] Whitley Strieber:  
-You can measure the changes. It's too obvious. The situation with the weather. Some years ago, I read a study. I mean, this was quite a number of years ago, in the late '70s, which theorized that if we began to see a temperature increases on the order of half a degree a year, we would that would mean that we were in a runaway global warming situation, a run away atmosphere, weather discontinuity, and we saw that very amount of increase last year, and the way this year is looking, it's going to be even more.
+You can measure the changes. It's too obvious. The situation with the weather. Some years ago, I read a study. I mean, this was quite a number of years ago, in the late '70s, which theorized that if we began to see a temperature increases on the order of half a degree a year, we would that would mean that we were in a runaway global warming situation, a runaway atmosphere, weather discontinuity, and we saw that very amount of increase last year, and the way this year is looking, it's going to be even more.
 
 [01:08:43] Art Bell:  
 On Friday, July 3rd, the largest eruption of Montserrat since December of '97 occurred, and I'm beginning. You know, geologists say, "Look, volcanoes cannot possibly be connected," and I think they're full of it. I mean, I look around the world right now, and they're all going at once. Now, how can that be an accident? I don't believe in that much synchronicity. Do you?

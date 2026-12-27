@@ -1966,7 +1966,7 @@ Right?
 That third eye bit, that's pretty neat because all of a sudden you can see, but your eyes are closed. But yeah, there's a. It's just quite an experience.
 
 [02:01:17] Art Bell:  
-Well, right away, seeing with your eyes closed, that would that'd be a big tip off right there.
+Well, right away, seeing with your eyes closed, that would that'd be a big tip-off right there.
 
 [02:01:24] Caller 9:  
 Yeah, well, how I always have done it, I've laid in bed and just focused on my breathing.

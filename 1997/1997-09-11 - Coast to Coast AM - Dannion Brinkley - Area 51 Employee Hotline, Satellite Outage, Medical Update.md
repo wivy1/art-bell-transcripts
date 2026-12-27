@@ -4160,7 +4160,7 @@ Ah, that would be interesting. It was kind of like he realized that he had been 
 Right.
 
 [03:04:34] Art Bell:  
-It was a kind of a scream and a screech and a cut off. Just a click.
+It was a kind of a scream and a screech and a cutoff. Just a click.
 
 [03:04:39] Caller 36 (Mike):  
 And did the other man, the mystery or the Penthouse guest in your studio, did he get to hear what you heard, or was it just like through your?

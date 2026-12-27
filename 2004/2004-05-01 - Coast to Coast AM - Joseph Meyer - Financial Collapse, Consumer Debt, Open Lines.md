@@ -1784,7 +1784,7 @@ Well, I think one of the things you would watch for is for continued weakness in
 Yes.
 
 [02:26:56] Joseph Meyer:  
-So I think that would certainly give you a tip off, along with watching what happens in the metals. We've had a pretty nasty setback in the metals in the last couple of weeks, but I still believe we're in a bull market in the precious metals, and this correction and or pullback is an excellent opportunity if you don't own the metals to step up and start buying.
+So I think that would certainly give you a tip-off, along with watching what happens in the metals. We've had a pretty nasty setback in the metals in the last couple of weeks, but I still believe we're in a bull market in the precious metals, and this correction and or pullback is an excellent opportunity if you don't own the metals to step up and start buying.
 
 [02:27:19] Art Bell:  
 Gotcha. International line, you're on the air with Joseph Meyer. Hello.

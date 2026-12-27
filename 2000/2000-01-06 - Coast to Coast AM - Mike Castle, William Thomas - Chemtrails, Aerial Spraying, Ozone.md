@@ -134,7 +134,7 @@ It filters it. It's kind of like complexes. I have. We have wells out here where
 Same idea.
 
 [00:14:47] Art Bell:  
-Exactly. I think I'm starting to get the picture here. So you're thinking that this might be. I'm going to just guess now, some sort of mass attempt at some sort of mass environmental clean up or modification.
+Exactly. I think I'm starting to get the picture here. So you're thinking that this might be. I'm going to just guess now, some sort of mass attempt at some sort of mass environmental cleanup or modification.
 
 [00:15:08] Mike Castle:  
 Yes, I believe that there is something in what man has put in. Possibly, Peter Davenport would say it might be coming from these UFOs. Who knows? But be as it may, I believe that it is coming from various types of aviation and aircraft fuels that generates compounds because of the additives in the fuels, I.e., ethylene dibromide. Right. It is in fact a metal scavenger or a metal deactivator as an additive in jet fuels, and in the case there, it's doing what it's supposed to do. Plus a number of other additives: deicers, anti-gelants, antioxidants, so on and so forth. Those are all common things. But there's a couple of them that are in, you know, JP-5, which is a military fuel.

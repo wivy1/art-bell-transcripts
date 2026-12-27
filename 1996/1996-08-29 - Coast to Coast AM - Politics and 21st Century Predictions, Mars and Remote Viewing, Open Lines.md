@@ -2077,7 +2077,7 @@ You know, I look at it a different way.
 How's that?
 
 [02:15:19] Caller 42:  
-I look at it like this, Art. If there is a massive cover up going on of something, that would be called literally what the act was a massive action.
+I look at it like this, Art. If there is a massive cover-up going on of something, that would be called literally what the act was a massive action.
 
 [02:15:30] Art Bell:  
 Yes.

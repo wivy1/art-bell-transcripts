@@ -277,7 +277,7 @@ Well, look, yes, no, that one doesn't wash here. I mean, we're talking about 230
 Oh, I agree with that.
 
 [00:32:19] Art Bell:  
-Period. I mean, not only the act itself. Thank you. Is bad enough. If it was an accident, that's horrible. But it is not as horrible as one federal agency, in effect, keeping it from another. I'm not not saying that's what's going on here, but that would be truly horrible. That would mean the end of everything that we hold and cherish as dear, and that is, I don't know, the American way. You just don't do that. If there is an accident, you're up to it. You make changes so it never happens again. You don't hide it. If you indulge a cover up, You know, then we're losing it. First-time caller line, you're on the air. Hi. No, I guess we missed you. Too bad. Wild card line, you're on the air. Good morning.
+Period. I mean, not only the act itself. Thank you. Is bad enough. If it was an accident, that's horrible. But it is not as horrible as one federal agency, in effect, keeping it from another. I'm not not saying that's what's going on here, but that would be truly horrible. That would mean the end of everything that we hold and cherish as dear, and that is, I don't know, the American way. You just don't do that. If there is an accident, you're up to it. You make changes so it never happens again. You don't hide it. If you indulge a cover-up, You know, then we're losing it. First-time caller line, you're on the air. Hi. No, I guess we missed you. Too bad. Wild card line, you're on the air. Good morning.
 
 [00:33:12] Caller 5 (James):  
 Art.

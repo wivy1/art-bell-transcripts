@@ -977,10 +977,10 @@ Of course,
 And particularly even my daughter would notice. I disappear for three weeks and come back with bandages and new scars, and a
 
 [01:51:32] Art Bell:  
-Big tip off.
+Big tip-off.
 
 [01:51:33] David Race Bannon:  
-Yeah, a big tip off. And as much as I hate to say it, there's just scars all over my body from the many occasions where, as effective as I tried to be, those we were tracking were also effective. I've spent much more time in the hospital than I care to admit.
+Yeah, a big tip-off. And as much as I hate to say it, there's just scars all over my body from the many occasions where, as effective as I tried to be, those we were tracking were also effective. I've spent much more time in the hospital than I care to admit.
 
 [01:51:51] Art Bell:  
 Actually, Doctor, you spent some time in a North Korean political prison. A North Korean political prison.

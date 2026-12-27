@@ -2561,7 +2561,7 @@ Well,
 I know you say not, I just I think they would.
 
 [02:54:38] Seth Shostak:  
-Well, that that would obviously if if if he had that sort of cover up, which as I've said, I don't think would happen. In fact, I don't think it could happen. But you know, let's say that it did happen, it would still be very perplexing for the people who were stuck with all these bits.
+Well, that that would obviously if if if he had that sort of cover-up, which as I've said, I don't think would happen. In fact, I don't think it could happen. But you know, let's say that it did happen, it would still be very perplexing for the people who were stuck with all these bits.
 
 [02:54:52] Art Bell:  
 Yeah, sure would.

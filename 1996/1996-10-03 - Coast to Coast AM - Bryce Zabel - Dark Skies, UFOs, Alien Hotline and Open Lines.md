@@ -1814,7 +1814,7 @@ Well, let me break that into two parts. Let's go back to 1947 to the original si
 All right.
 
 [01:51:01] Bryce Zabel:  
-Going back to the original sin, I think it's entirely consistent. The cover up. If you think about forty-seven, you've just fought a war with the Nazis that almost took the whole world down.
+Going back to the original sin, I think it's entirely consistent. The cover-up. If you think about forty-seven, you've just fought a war with the Nazis that almost took the whole world down.
 
 [01:51:12] Art Bell:  
 That's right.

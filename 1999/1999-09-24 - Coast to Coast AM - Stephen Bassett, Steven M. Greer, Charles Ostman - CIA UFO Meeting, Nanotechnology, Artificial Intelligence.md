@@ -158,7 +158,7 @@ Well, let's draw the bigger picture. The bigger picture is this: on January 5, 1
 That's right.
 
 [00:22:26] Stephen Bassett:  
-We discussed the executive briefings at the White House of Lindsey and Lake and Gibbons, the briefing in of Clinton by Rockefeller Lawrence Rockefeller, also Albert Gore, I believe, was briefed. Also Hillary Clinton was there at the ranch. Edgar Mitchell discussed his very firm belief that there's a UFO cover up. Colonel Corso was still alive. That was discussed. This was a major show. We and we tied this package up around, as you know, the and included Hubble, Webb Hubbell's inquiries about UFOs at Justice.
+We discussed the executive briefings at the White House of Lindsey and Lake and Gibbons, the briefing in of Clinton by Rockefeller Lawrence Rockefeller, also Albert Gore, I believe, was briefed. Also Hillary Clinton was there at the ranch. Edgar Mitchell discussed his very firm belief that there's a UFO cover-up. Colonel Corso was still alive. That was discussed. This was a major show. We and we tied this package up around, as you know, the and included Hubble, Webb Hubbell's inquiries about UFOs at Justice.
 
 [00:23:02] Art Bell:  
 Correct.

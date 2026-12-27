@@ -173,7 +173,7 @@ Well, it wasn't released then; it was released much later. Mogul was-you may rec
 Right, right, but didn't at the time they mention that there was a weather balloon and?
 
 [00:31:11] Art Bell:  
-Yeah, at the time, yes, that's right. At the time, it was well. They first said we've got a disc, flying saucer. Then, within 24 hours, it was a weather balloon, and then years later, the ultimate insult came when they. Do you remember that Air Force thing where they showed us the dummies that were dropped? God, it was a mess. It was just absolutely a laughable mess. And that came with the Mogul story, and you know the cover up that replaced the cover up story. I'm sorry. I believe what I read to you tonight. I believe this man, who kept his mouth shut all his life and left the document to be opened only at his death. I believe him. Wildcard line, you are on the air. Hello.
+Yeah, at the time, yes, that's right. At the time, it was well. They first said we've got a disc, flying saucer. Then, within 24 hours, it was a weather balloon, and then years later, the ultimate insult came when they. Do you remember that Air Force thing where they showed us the dummies that were dropped? God, it was a mess. It was just absolutely a laughable mess. And that came with the Mogul story, and you know the cover-up that replaced the cover-up story. I'm sorry. I believe what I read to you tonight. I believe this man, who kept his mouth shut all his life and left the document to be opened only at his death. I believe him. Wildcard line, you are on the air. Hello.
 
 [00:32:09] Caller 5:  
 Hey, Art.
@@ -809,7 +809,7 @@ A small number of which seem to resemble Earth. There's no good reason today, in
 Just the perpetuation of secrecy. In other words, once you've told a lie, then I suppose you know we all know how lies go. You've got-
 
 [01:33:28] Tom Carey:  
-And that's what's keeping it. We believe that's what's keeping the secret today, is or the cover up, is that the perpetuation of a lie. But back in 1947, there were good logical reasons to keep the secret. They didn't know at first. They thought it was Russian. Then they realized it wasn't Russian, and it became with the dawn of the Cold War that we have to keep this secret from the Russians. Perhaps we can exploit
+And that's what's keeping it. We believe that's what's keeping the secret today, is or the cover-up, is that the perpetuation of a lie. But back in 1947, there were good logical reasons to keep the secret. They didn't know at first. They thought it was Russian. Then they realized it wasn't Russian, and it became with the dawn of the Cold War that we have to keep this secret from the Russians. Perhaps we can exploit
 
 [01:33:53] Art Bell:  
 Okay.
@@ -1487,7 +1487,7 @@ I thought you guys would be interested, and this might be reopened now. Do you r
 That's right.
 
 [02:15:10] Tom Carey:  
-Yes, David Rudiak really going on. Yes, that was David Rudiak. Did the most work on that. Uh huh. And but it's a great story because who would have thought that the architect of the Roswell cover up, General Ramey, would provide one of the keys to unlocking the case? Because we now have computer programs that can enhance that memo that he was holding.
+Yes, David Rudiak really going on. Yes, that was David Rudiak. Did the most work on that. Uh huh. And but it's a great story because who would have thought that the architect of the Roswell cover-up, General Ramey, would provide one of the keys to unlocking the case? Because we now have computer programs that can enhance that memo that he was holding.
 
 [02:15:42] Art Bell:  
 No, he certainly could not have imagined that then.

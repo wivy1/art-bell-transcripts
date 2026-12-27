@@ -1409,7 +1409,7 @@ Yes, sir.
 Yes.
 
 [02:03:42] Caller 9:  
-I was just going to say another possible idea, of course, for cover up is that maybe there's extraterrestrial life down there, and they realize that and they don't want to admit that.
+I was just going to say another possible idea, of course, for cover-up is that maybe there's extraterrestrial life down there, and they realize that and they don't want to admit that.
 
 [02:03:53] Art Bell:  
 Well, I don't know about that, but there certainly is a lot of life that we don't understand at the bottom of the sea. As a matter of fact, Michael, recently they have discovered that there's life where there ought not be life near volcanic venting, very, very deep in the ocean. You're aware of that?

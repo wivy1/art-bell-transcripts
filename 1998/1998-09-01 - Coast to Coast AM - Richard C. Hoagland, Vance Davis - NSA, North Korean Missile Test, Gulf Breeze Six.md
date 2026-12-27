@@ -914,7 +914,7 @@ Was that that aircraft was shot down with a missile.
 Mm-hmm.
 
 [00:52:10] Richard C. Hoagland:  
-But why then would everyone go along with a cover up from the FBI to the White House to the Navy to the, you know, NTSB, et cetera, et cetera?
+But why then would everyone go along with a cover-up from the FBI to the White House to the Navy to the, you know, NTSB, et cetera, et cetera?
 
 [00:52:22] Art Bell:  
 Mm-hmm.

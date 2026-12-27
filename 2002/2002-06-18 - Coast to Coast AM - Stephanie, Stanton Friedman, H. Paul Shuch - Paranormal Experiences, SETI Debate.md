@@ -892,7 +892,7 @@ Yeah, I'm convinced indeed that planet Earth is being visited by intelligently c
 But some are.
 
 [00:46:51] Stanton Friedman:  
-Some are, and I'm further convinced that we're dealing with a cosmic Watergate. An important aspect of this problem is the fact that the best sensors, the best means for detecting strange bodies flying around in the sky, are military, and the data is born classified. So we've got a cosmic Watergate to deal with. I'm convinced also that none of the arguments against these two positions, and this is where Paul and I would disagree, of course, stand up under careful scrutiny. They all sound splendid until you look at the evidence, and then they collapse. I'm further convinced we're dealing with the biggest story of the millennium: visiting the planet Earth and cover up of the best data for more than 55 years.
+Some are, and I'm further convinced that we're dealing with a cosmic Watergate. An important aspect of this problem is the fact that the best sensors, the best means for detecting strange bodies flying around in the sky, are military, and the data is born classified. So we've got a cosmic Watergate to deal with. I'm convinced also that none of the arguments against these two positions, and this is where Paul and I would disagree, of course, stand up under careful scrutiny. They all sound splendid until you look at the evidence, and then they collapse. I'm further convinced we're dealing with the biggest story of the millennium: visiting the planet Earth and cover-up of the best data for more than 55 years.
 
 [00:47:31] Art Bell:  
 Okay, well here comes Doctor Paul Shuch, who I doubt shares those views because, of course, he has he's vested in SETI. He's part of SETI, and SETI is the search for extraterrestrial intelligence. And I've had you on, I think, before, Doctor, and of course others from SETI as well. And you believe that the way to find alien life, and you don't disagree, there might be alien life. You just think the way to find it is to search for a signal of some sort, whether it be radio or light or whatever, from a long, long way away. Is that roughly correct, Doctor?
@@ -1371,7 +1371,7 @@ I think the possibility is pretty good that we have today and had then things th
 [01:28:53] Stanton Friedman:  
 There's a difference between saying we had things that the public can't imagine and saying we had wreckage of an intelligently controlled extraterrestrial spacecraft with bodies. Yep.
 
-A very big difference. And of course, the cover up. You know, Roswell has gone to be a big name in ufology, if you will, and I'll take credit for that to some extent. They just became an all-American city, would you believe?
+A very big difference. And of course, the cover-up. You know, Roswell has gone to be a big name in ufology, if you will, and I'll take credit for that to some extent. They just became an all-American city, would you believe?
 
 [01:29:17] Stanton Friedman:  
 But only ten were named, and they're one of them. And I'll be there on the weekend, the anniversary weekend, and with thousands of other people, I guess, speaking on Saturday, the 6th of July, at the Roswell Museum.

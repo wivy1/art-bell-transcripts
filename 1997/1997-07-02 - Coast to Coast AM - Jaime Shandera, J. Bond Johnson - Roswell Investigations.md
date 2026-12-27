@@ -920,7 +920,7 @@ I'm here.
 Okay, Doctor, is there any way in the world that you could have written that story, and it somehow has time compressed or you know somehow slipped out of your mind?
 
 [01:45:19] J. Bond Johnson:  
-No, there was no reason for me to write this story because I did not even have the information when I left. It was still a live story. In other words, the cover up story had not been issued, and so I would not have had that information. That came sometime later.
+No, there was no reason for me to write this story because I did not even have the information when I left. It was still a live story. In other words, the cover-up story had not been issued, and so I would not have had that information. That came sometime later.
 
 [01:45:36] Jaime Shandera:  
 Well, Bond, let me ask you a question here. If you'd walked in that office and they said it was a weather balloon, would you have shot a picture?

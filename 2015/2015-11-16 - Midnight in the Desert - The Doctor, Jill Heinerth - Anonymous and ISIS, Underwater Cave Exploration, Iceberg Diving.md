@@ -677,7 +677,7 @@ Absolutely right. Yes.
 Yeah, but we eventually, as we continued to move south, the B-15 iceberg itself is also dynamic. You know, it was breaking pieces were breaking off of it as well, so it was spreading itself out around the Ross Sea.
 
 [00:49:55] Art Bell:  
-We're having a very slight break up in our audio, Jill. It probably has to do with we're just having a vicious windstorm here now, so it may be that it may be the internet in between. Who knows? Anyway, I'm getting 99.9% of what you're saying, and folks, if you hear a little break up, that's what's going on. We've got a big windstorm going on. So anyway, so you finally get on station, and by that, what does that mean? I mean, you snuggle up to it, or here's something I want to know: when you reached it, how far had it moved from the Ross Ice Shelf per se? Do you know?
+We're having a very slight break up in our audio, Jill. It probably has to do with we're just having a vicious windstorm here now, so it may be that it may be the internet in between. Who knows? Anyway, I'm getting 99.9% of what you're saying, and folks, if you hear a little breakup, that's what's going on. We've got a big windstorm going on. So anyway, so you finally get on station, and by that, what does that mean? I mean, you snuggle up to it, or here's something I want to know: when you reached it, how far had it moved from the Ross Ice Shelf per se? Do you know?
 
 [00:50:37] Jill Heinerth:  
 Yeah, quite a bit. So as it was breaking up, you know, at times we were even anchoring ourselves to pieces of it and moving with it, and you know, you could move, you know, even 20 or 30 miles in a in the course of a day, not feeling like you're moving at all because you're moving with the ice.

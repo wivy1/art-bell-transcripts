@@ -1582,7 +1582,13 @@ Yes.
 Hi. I don't have a whole lot of time.
 
 [01:03:38] Art Bell:  
-Well, look. Let's begin by finding out whether you're using this line properly or not.
+Well, look.
+
+[01:03:39] Caller 11:  
+Yeah.
+
+[01:03:39] Art Bell:  
+Let's begin by finding out whether you're using this line properly or not.
 
 [01:03:43] Caller 11:  
 Area 51.
@@ -1591,22 +1597,22 @@ Area 51.
 Yeah, that's right. Were you an employee, or are you now?
 
 [01:03:47] Caller 11:  
-I a former employee.
+I- a former employee.
 
 [01:03:49] Art Bell:  
 Former employee.
 
 [01:03:49] Caller 11:  
-I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
+I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh, man, I don't know where to start. They're gonna- they'll triangulate on this position really really soon.
 
 [01:04:09] Art Bell:  
 So you can't spend a lot of time on the phone. So give us something quick.
 
 [01:04:13] Caller 11:  
-Okay. Okay. What we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art,
+Okay. Okay. What we're thinking of as aliens, Art, they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they- the military- I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now, Art.
 
 [01:05:09] Art Bell:  
-But they're not doing. They're not doing anything.
+But they're not doing- they're not doing anything.
 
 [01:05:11] Caller 11:  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
@@ -1615,7 +1621,7 @@ They are not. They want the major population centers wiped out, so that the few 
 Discharged.
 
 [01:05:36] Caller 11:  
-I started getting.
+I started getting-
 
 [01:06:00] Art Bell:  
 Well, this was certainly interesting. We are now on a backup system, everybody. A backup system, and that one caller that I had on the air. I guess we were about in the middle of his transmission, his telephone call, which was one of the strangest ones I've ever had, and the entire transmitting system by satellite went down here, and we were notified we were off the air, and it would appear to be from this end, and some sort of massive transmit failure. So we are now using a backup system to be on the air, and not that I would normally believe this kind of thing, mind you, but I can't help but wonder if somebody zapped us in some way. We'll find out. East of the Rockies, you're on the air. Hello.

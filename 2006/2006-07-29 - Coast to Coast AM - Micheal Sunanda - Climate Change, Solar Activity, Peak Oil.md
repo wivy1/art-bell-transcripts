@@ -663,7 +663,7 @@ Well, I mentioned the fertility and the water supply, and the water supplies are
 You're quite right.
 
 [01:26:23] Micheal Sunanda:  
-They have been dropping. So, because we've been having this, and this relates to peak oil, because we've been having dropping water tables and more energies putting into pumping irrigation water. But if there is a cut off of electricity or oil, or you know the peak oil thing and the crash or the shortages, and they can't pump water, do you realize how devastating that would be to irrigation?
+They have been dropping. So, because we've been having this, and this relates to peak oil, because we've been having dropping water tables and more energies putting into pumping irrigation water. But if there is a cutoff of electricity or oil, or you know the peak oil thing and the crash or the shortages, and they can't pump water, do you realize how devastating that would be to irrigation?
 
 [01:26:48] Art Bell:  
 Yes, I do. And let's go ahead and stick with peak oil for a moment. So you're saying, with regard to a catastrophic occurrence in some parts of the country, the answer or the world, the answer is going to be yes, and in other parts no. So I guess you do get away with a yes and a no there. With regard to peak oil, first of all, is it real? Have we reached or are we near peak oil?

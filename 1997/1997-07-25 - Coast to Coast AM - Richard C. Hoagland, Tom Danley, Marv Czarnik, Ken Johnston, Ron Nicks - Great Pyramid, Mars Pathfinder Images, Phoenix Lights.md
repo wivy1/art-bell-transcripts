@@ -2843,7 +2843,7 @@ Well, look, they also said that the flares were designed by parachute to last fo
 And covered several hundred miles, from northwestern Arizona down to Tucson.
 
 [03:16:44] Art Bell:  
-Ah, they're vigorously in the cover up mode at the moment.
+Ah, they're vigorously in the cover-up mode at the moment.
 
 [03:16:49] Richard C. Hoagland:  
 Well, on this particular date, which I find remarkably interesting.

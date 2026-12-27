@@ -1392,7 +1392,7 @@ I'm very serious. I did a lot of research on it, out of the British Journal Scie
 All right. Well, it's pretty awful. That's all I've got to say. Well,
 
 [02:08:14] Caller 6:  
-I just think I thought this is very much of a cover up too.
+I just think I thought this is very much of a cover-up too.
 
 [02:08:18] Art Bell:  
 Well, obviously it was. They will They will claim a lack of knowledge. They will claim that why we didn't know that it was so widespread. They will say, well, we thought that it could not jump species. They will say lots of things. But it could be, and we need to pray on this one, folks. That it is not what it may be, and what it may be is AIDS or worse. For thousands and thousands and thousands of people in England, they may be about to slaughter 11 million cattle. It's just, it's a nightmare. But you know what? I'm sorry to say, it is a consistent nightmare. With so much going on today, it is indeed the quickening. We'll be back.

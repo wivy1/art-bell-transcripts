@@ -552,13 +552,13 @@ Excuses. But the fact is that the Clinton administration can get away with this 
 Exactly. So why not UFOs the same way? Let me give you an example. Representative Schiff in Albuquerque. It was front page Albuquerque News is trying to get the GAO to reopen the investigation of Roswell. And in fact, it looks like he may get it reopened.
 
 [00:47:32] Michael Lindemann:  
-Right. Schiff thinks there's a cover up. I was in Schiff's office the other day talking with his aide Mary Martinek, and Schiff, as just for his own personal attitude, doesn't really think there's a UFO involved here. What he's what he's convinced of
+Right. Schiff thinks there's a cover-up. I was in Schiff's office the other day talking with his aide Mary Martinek, and Schiff, as just for his own personal attitude, doesn't really think there's a UFO involved here. What he's what he's convinced of
 
 [00:47:48] Art Bell:  
-Is that there's a cover up.
+Is that there's a cover-up.
 
 [00:47:49] Michael Lindemann:  
-Because there's a cover up. We see cover up is becoming almost you know like politically correct stuff to go after, and I think Schiff had a lot of persuasion from his constituency. I mean, down there in Albuquerque, every second person, you know, believes in Roswell or knows somebody who knows who was there.
+Because there's a cover-up. We see cover-up is becoming almost you know like politically correct stuff to go after, and I think Schiff had a lot of persuasion from his constituency. I mean, down there in Albuquerque, every second person, you know, believes in Roswell or knows somebody who knows who was there.
 
 [00:48:09] Art Bell:  
 Sure.

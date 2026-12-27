@@ -452,7 +452,7 @@ Okay. What motivation does our government have, in your opinion, for not telling
 Well, it's difficult to put yourself inside the heads of somebody else. Let's put it this way: certain policies are initiated, and they are continued as a just as a matter of fact.
 
 [00:50:26] Art Bell:  
-Okay, that's that just tells me about the ever continuing cover up. What I want to know from you is why you think, in other words, would knowledge of extraterrestrial presence as close as the moon have too much of be too much of a social disruption? Would it disrupt our churches, our faith, our very basis for everyday living? Is that it?
+Okay, that's that just tells me about the ever continuing cover-up. What I want to know from you is why you think, in other words, would knowledge of extraterrestrial presence as close as the moon have too much of be too much of a social disruption? Would it disrupt our churches, our faith, our very basis for everyday living? Is that it?
 
 [00:50:53] Glenn Steckling:  
 Well, it would be if we wanted to remain close-minded. It depends on the type of expression that we wanted to foster, as far as ourselves as individuals and as a people. I don't believe it would necessarily have to do that, but it depends on how closely we wanted to hold on to old beliefs. Remember, for they burned Bruno at the stake for his beliefs. We believe the Earth was flat for a long time. We have come up with some peculiar habits and some peculiar ways of persecuting those who come to enlighten us a little bit, and it's not necessarily a very pleasant deal.

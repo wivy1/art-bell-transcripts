@@ -1273,7 +1273,7 @@ And thank you for having me.
 [02:36:49] Art Bell:  
 In the next half hour, Jim Marrs will join us. This is Coast to Coast AM.
 
-In a moment, we're joined by Jim Marrs. Jim is the author of Alien Agenda, investigating the alien presence among us, which examined the entire field and the alleged cover up by the U.S. government. Prior to that, he penned Crossfire, a bestseller on the Kennedy assassination. So Jim Marrs will join James Erjavec and of course Stephen Bassett in Washington D.C. All of that coming up in a moment.
+In a moment, we're joined by Jim Marrs. Jim is the author of Alien Agenda, investigating the alien presence among us, which examined the entire field and the alleged cover-up by the U.S. government. Prior to that, he penned Crossfire, a bestseller on the Kennedy assassination. So Jim Marrs will join James Erjavec and of course Stephen Bassett in Washington D.C. All of that coming up in a moment.
 
 All right, back now to my guest Stephen Bassett in Washington, James Erjavec, who is involved with the Society for Planetary SETI Research and the Case for the Face, and now Jim Marrs, author of Alien Agenda. Gentlemen, welcome back to the program. Stephen, I think what would be fun this final hour is to just hear you guys' kibitz.
 

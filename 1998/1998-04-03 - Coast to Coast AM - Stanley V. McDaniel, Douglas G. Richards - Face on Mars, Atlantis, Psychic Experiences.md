@@ -155,7 +155,7 @@ Well, you see, I don't say that I then concluded that they were suppressing the 
 Right.
 
 [00:16:44] Stanley V. McDaniel:  
-And at that point, I was bewildered and stunned. And it certainly did seem, and does seem, that it needs explanation as to why these people would be doing what they did. For the past four years, I've puzzled over that and repeatedly said that I don't understand it. I've fielded different theories or different people have provided theories. Some are from outright conspiracy or cover up,
+And at that point, I was bewildered and stunned. And it certainly did seem, and does seem, that it needs explanation as to why these people would be doing what they did. For the past four years, I've puzzled over that and repeatedly said that I don't understand it. I've fielded different theories or different people have provided theories. Some are from outright conspiracy or cover-up,
 
 [00:17:11] Art Bell:  
 Sure,

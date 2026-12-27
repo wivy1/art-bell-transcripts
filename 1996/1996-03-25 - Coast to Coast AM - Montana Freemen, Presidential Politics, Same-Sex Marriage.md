@@ -2507,7 +2507,7 @@ Well, that's that's actually that's their choice if they don't want to do that. 
 Well, I say again, though, in what in what in what measurable way is a heterosexual relationship, other than than than moral or biblically, which decides not to have offspring, how does that differ from the homosexual relationship where there is not going to be offspring?
 
 [02:27:15] Caller 29 (Mike):  
-Well, okay, if you're not going to pass on on on children, it would differ in this manner. Usually, and and and okay, let me let me back up two things. Usually, when a let's say a person comes into the office, what this this will tie in. Usually, a counselor who's been trained, you know, to spot certain things, usually finds that a homosexual, either male or female, their first tip off is not sexual preference, but emotional immaturity. Now, if someone is mature enough to relate to someone of the other sex, you know, and be able to enjoy that, and maybe not bear children, maybe they don't, for some reason, they've decided not to do that.
+Well, okay, if you're not going to pass on on on children, it would differ in this manner. Usually, and and and okay, let me let me back up two things. Usually, when a let's say a person comes into the office, what this this will tie in. Usually, a counselor who's been trained, you know, to spot certain things, usually finds that a homosexual, either male or female, their first tip-off is not sexual preference, but emotional immaturity. Now, if someone is mature enough to relate to someone of the other sex, you know, and be able to enjoy that, and maybe not bear children, maybe they don't, for some reason, they've decided not to do that.
 
 [02:28:02] Art Bell:  
 Yes.

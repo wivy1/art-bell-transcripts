@@ -1152,7 +1152,7 @@ Infrared, right, of the Waco, and it showed people shooting automatic weapons at
 Joyce?
 
 [02:12:32] Joyce Riley:  
-And I wish it didn't, but I'm afraid what we're going to find is what we have been dreading, and that it was a created situation, and that it was utilized for another purpose. I think I've heard from a lot of the survivors the same situation about the fireball. We've heard that too many times. Another thing I want to say is that there is a DPS officer in Texas somewhere who came up to me in Dallas when I was doing a program there, and showed me pictures of the Mount Carmel burning and the fire trucks being held back. They were not allowed to send them in, and that's when he knew that something had been had gone awry and there was a cover up.
+And I wish it didn't, but I'm afraid what we're going to find is what we have been dreading, and that it was a created situation, and that it was utilized for another purpose. I think I've heard from a lot of the survivors the same situation about the fireball. We've heard that too many times. Another thing I want to say is that there is a DPS officer in Texas somewhere who came up to me in Dallas when I was doing a program there, and showed me pictures of the Mount Carmel burning and the fire trucks being held back. They were not allowed to send them in, and that's when he knew that something had been had gone awry and there was a cover-up.
 
 [02:13:11] Art Bell:  
 Right.
