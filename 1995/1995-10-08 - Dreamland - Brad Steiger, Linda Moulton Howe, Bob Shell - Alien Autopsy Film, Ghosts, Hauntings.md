@@ -906,10 +906,34 @@ I think again, I started writing about abductions in the '60s, long before it wa
 Makes people angry.
 
 [01:12:11] Brad Steiger:  
-Yes. Now, of course, it's almost de rigueur. You know. That's right. I don't have too much patience with those who claim that, you know, 40 million people have been abducted. I think, certainly, that phenomenon is a very real one. I think most of the cases happen again on the mental level. I think in out-of-body type experiences, there are so many similarities between the abduction experience and some near-death experiences, for example.
+Yes. Now, of course, it's almost de rigueur. You know.
+
+[01:12:14] Art Bell:  
+That's right.
+
+[01:12:17] Brad Steiger:  
+I don't have too much patience with those who claim that, you know, 40 million people have been abducted. I think, certainly, that phenomenon is a very real one. I think most of the cases happen again on the mental level. I think in out-of-body type experiences, there are so many similarities between the abduction experience and some near-death experiences, for example.
 
 [01:12:42] Art Bell:  
-Oh, that's true. But now I'll move you from there right into the hardware phase. This is from Rick in Reno. He says, "Art, I don't know if you're aware of this, and I wasn't, but Brad co-wrote Al Bielek's book, 'The Philadelphia Experiment and Other UFO Conspiracies.' Actually, I think he probably did about 90% of the writing." And Rick would like to know how much credibility you attach to the Bielek story. I've interviewed Al Bielek. Mm-hmm. Fascinating individual. Mm-hmm. A real story of hardware and time. Yeah. So that kind of brings us full circle. What did you think of his story?
+Oh, that's true. But now I'll move you from there right into the hardware phase. This is from Rick in Reno. He says, "Art, I don't know if you're aware of this, and I wasn't, but Brad co-wrote Al Bielek's book, 'The Philadelphia Experiment and Other UFO Conspiracies.' Actually, I think he probably did about 90% of the writing." And Rick would like to know how much credibility you attach to the Bielek story. I've interviewed Al Bielek.
+
+[01:13:09] Brad Steiger:  
+Mm-hmm.
+
+[01:13:09] Art Bell:  
+Fascinating individual.
+
+[01:13:11] Brad Steiger:  
+Mm-hmm.
+
+[01:13:11] Art Bell:  
+A real story of hardware and time.
+
+[01:13:15] Brad Steiger:  
+Yeah.
+
+[01:13:15] Art Bell:  
+So that kind of brings us full circle. What did you think of his story?
 
 [01:13:21] Brad Steiger:  
 Well, I've been very honest with this. When I did, I did the Allende, Allende letters in the '60s, and I wrote a book on the Philadelphia Experiment. Then, it grew out of an article I wrote for Saga Magazine. Remember that wonderful magazine?
@@ -1044,7 +1068,13 @@ I'll get a little skin mark on one side, then I'll get it in the same place on t
 Interesting.
 
 [01:19:13] Art Bell:  
-Interesting. What physically could explain? You're not a doctor. I'm not a doctor. No. No. What could explain that?
+Interesting. What physically could explain? You're not a doctor. I'm not a doctor.
+
+[01:19:20] Brad Steiger:  
+No. No.
+
+[01:19:20] Art Bell:  
+What could explain that?
 
 [01:19:22] Brad Steiger:  
 Again, I think it is your innate desire to be in balance, and that's really the key. I guess that's maybe I didn't mean to sound pompous a minute ago when I said how seriously we should take it. But the key to all of this is, as my friend Sun Bear would say, the medicine priest, walk in balance. We have to be in balance before we approach any of these spiritual disciplines or spiritual tasks. I think you may have within you, my friend, just an innate desire to be in balance, which expresses itself even, in physical rashes.
@@ -1067,17 +1097,29 @@ Hi, Larry.
 [01:20:04] Caller 2 (Larry):  
 I just wanted to say something about those - the images, the concentric geometry.
 
+[01:20:09] Brad Steiger:  
+No,
+
 [01:20:09] Art Bell:  
-No, we're getting a lot on that. Okay, Larry, let's hear it.
+Yes.
+
+[01:20:09] Brad Steiger:  
+we're getting a lot on that. Okay, Larry, let's hear it.
 
 [01:20:11] Caller 2 (Larry):  
-Well, I've experienced something like that myself. By the way, I'm also a Seneca Indian.
+Well, I've experienced something like that myself.
+
+[01:20:14] Brad Steiger:  
+Mm-hmm.
+
+[01:20:14] Caller 2 (Larry):  
+By the way, I'm also a Seneca Indian. So-
 
 [01:20:16] Brad Steiger:  
-I see.
+I see. Okay.
 
-[01:20:17] Caller 2 (Larry):  
-Okay. But I get images like that whenever I'm in a feverish state.
+[01:20:18] Caller 2 (Larry):  
+But I get images like that whenever I'm in a feverish state.
 
 [01:20:23] Brad Steiger:  
 Uh huh.
@@ -1086,19 +1128,52 @@ Uh huh.
 And it only happens not just the fever, but when I'm, say, when I'm sleeping and feverish.
 
 [01:20:29] Brad Steiger:  
-Mm hmm.
+Mm hmm. So definitely-
 
 [01:20:30] Caller 2 (Larry):  
-So definitely.
+Yeah, I know exactly what you're talking about with those-
 
-[01:20:31] Brad Steiger:  
-I know exactly what you're talking about with those images. Isn't that something so few people have responded? And suddenly, look at the feedback we're getting tonight of people who've had that experience.
+[01:20:33] Brad Steiger:  
+Interesting.
+
+[01:20:33] Caller 2 (Larry):  
+those images. And I-
+
+[01:20:34] Brad Steiger:  
+Well, isn't that something so few people have responded? And suddenly, look at the feedback we're getting tonight
+
+[01:20:40] Art Bell:  
+That's right.
+
+[01:20:40] Brad Steiger:  
+of people who've had that experience.
+
+[01:20:41] Art Bell:  
+I-
 
 [01:20:41] Brad Steiger:  
 I really appreciate your calling, all of you.
 
 [01:20:44] Art Bell:  
-All right. I interviewed Robert Monroe of the Monroe Institute. Mr. Monroe talks of speaks of multi-levels of ascension. Mm hmm. Is that your view of things? Are there multi - multiple levels of ascension?
+All right. I interviewed Robert Monroe of the Monroe
+
+[01:20:47] Brad Steiger:  
+Mm-hmm.
+
+[01:20:47] Art Bell:  
+Institute.
+
+[01:20:48] Brad Steiger:  
+Mm-hmm.
+
+[01:20:48] Art Bell:  
+Mr. Monroe talks of speaks of multi-levels of ascension.
+
+[01:20:56] Brad Steiger:  
+Mm hmm.
+
+[01:20:57] Art Bell:  
+Is that your view of things? Are there multi - multiple levels of ascension?
 
 [01:21:06] Brad Steiger:  
 Oh boy, I think there almost have to be, Art. I've always avoided terminology like that. I try to keep everything as simple.

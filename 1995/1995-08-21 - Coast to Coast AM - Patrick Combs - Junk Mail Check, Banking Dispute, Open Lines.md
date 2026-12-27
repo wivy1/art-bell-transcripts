@@ -1131,7 +1131,13 @@ Your mother told you that.
 Mm-hmm.
 
 [01:26:05] Art Bell:  
-That's quite an attitude from a mom. Mm-hmm. So in other words, she's actually behind you.
+That's quite an attitude from a mom.
+
+[01:26:07] Patrick Combs:  
+Mm-hmm.
+
+[01:26:07] Art Bell:  
+So in other words, she's actually behind you.
 
 [01:26:10] Patrick Combs:  
 She is. She just worries for me.

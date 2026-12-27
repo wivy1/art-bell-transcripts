@@ -2093,10 +2093,22 @@ No scientific value.
 Now this is an outrage because Hubble is the only instrument in existence which could peer from Earth into the heart of this brilliant comet and could discern whether there is one object twirling on its axis or multiple objects, and as I've laid out in the last few minutes, if there are multiple objects, according to Van Platten and his calculations, it means that these objects, these comets, are formed by an extraordinary event in solar system history, et cetera, et cetera, et cetera, and the implications for astrophysics, for astronomy, geology, sociology, who we are, what's happened in the solar system, for everything, is profound. Now I cannot believe in real conscience that they're telling Tom the truth. I think they have taken this data, and it's one of those things that is being kept secret and away from the people who are paying for this mission.
 
 [02:47:59] Art Bell:  
-Okay, Richard, at the possible expense of myself going out on a limb again, there are still reports coming in of very anomalous things occurring with regard to Hale-Bopp. I sent you a couple of faxes, I think, earlier tonight about it. Mm-hmm. And because I suppose of the big hubbub, they're being buried. They're not being talked about. But there are many anomalous things about Hale-Bopp, and to imagine that they're not taking their best shot with their best facility to take a look at this and settle this very important argument.
+Okay, Richard, at the possible expense of myself going out on a limb again, there are still reports coming in of very anomalous things occurring with regard to Hale-Bopp. I sent you a couple of faxes, I think, earlier tonight about it.
+
+[02:48:16] Richard C. Hoagland:  
+Mm-hmm.
+
+[02:48:17] Art Bell:  
+And because I suppose of the big hubbub, they're being buried. They're not being talked about. But there are many anomalous things about Hale-Bopp, and to imagine that they're not taking their best shot with their best facility to take a look at this and settle this very important argument-
 
 [02:48:35] Richard C. Hoagland:  
-Well, Tom is talking with the operations director of the telescope this afternoon. For some reason, they bumped him over, you know, one receptionist to another, and he got to talk to the guy who actually designs the observations, and he admitted that they've now worked out a procedure whereby they can cheat on this close aiming toward the sun, so they didn't have to hide in the shadow of the Earth as the spacecraft would sail into the shadow and have about five minutes of clear viewing. They can look at Hale-Bopp from the day side of the Earth, meaning they could have a half an hour or three quarters of an hour observation. But they're not doing it. Now I think this is an outrage, and I'll tell you what I would like to do. I would like some of those 15 million open-minded people who follow you every night, Art, to pick up their fax machines and to put in a piece of paper and to send it to Dan Goldin at NASA headquarters. I would like NASA to know that the American taxpayer thinks this is an egregious abridgment of the normal procedure, whereby science is addressed in this country now, which is at the taxpayer's expense.
+Well, Tom-
+
+[02:48:36] Art Bell:  
+Is-
+
+[02:48:36] Richard C. Hoagland:  
+Was talking with the operations director of the telescope this afternoon. For some reason, they bumped him over, you know, one receptionist to another, and he got to talk to the guy who actually designs the observations, and he admitted that they've now worked out a procedure whereby they can cheat on this close aiming toward the sun, so they didn't have to hide in the shadow of the Earth as the spacecraft would sail into the shadow and have about five minutes of clear viewing. They can look at Hale-Bopp from the day side of the Earth, meaning they could have a half an hour or three quarters of an hour observation. But they're not doing it. Now I think this is an outrage, and I'll tell you what I would like to do. I would like some of those 15 million open-minded people who follow you every night, Art, to pick up their fax machines and to put in a piece of paper and to send it to Dan Goldin at NASA headquarters. I would like NASA to know that the American taxpayer thinks this is an egregious abridgment of the normal procedure, whereby science is addressed in this country now, which is at the taxpayer's expense.
 
 [02:49:45] Art Bell:  
 So clearly, you're saying they can image Hubble technically without risk.
@@ -2114,10 +2126,34 @@ They're not doing it. At least that's what they're saying. They're not doing. In
 So then, you think they're doing it, and we're not getting the data?
 
 [02:50:19] Richard C. Hoagland:  
-Exactly. Good. And what I would like to do is have a whole set of faxes show up on Dan Goldin's carpet, because then I can direct media people like Ted Koppel to ask Mr. Goldin why, in God's name, aren't you taking some data? And see what he says. Remember, Ted Koppel is my friend now. He thinks I'm right about something.
+Exactly.
+
+[02:50:20] Art Bell:  
+Good.
+
+[02:50:20] Richard C. Hoagland:  
+And what I would like to do is have a whole set of faxes show up on Dan Goldin's carpet, because then I can direct media people like Ted Koppel to ask Mr. Goldin why, in God's name, aren't you taking some data?
+
+[02:50:36] Art Bell:  
+Mm-hmm.
+
+[02:50:37] Richard C. Hoagland:  
+And see what he says. Remember, Ted Koppel is my friend now. He thinks-
+
+[02:50:41] Art Bell:  
+Well-
+
+[02:50:42] Richard C. Hoagland:  
+I'm right about something.
 
 [02:50:43] Art Bell:  
-Be careful. Okay. Be careful.
+Be careful here.
+
+[02:50:44] Richard C. Hoagland:  
+Okay?
+
+[02:50:44] Art Bell:  
+Be careful.
 
 [02:50:45] Richard C. Hoagland:  
 Well, look, Art, it's only good if you use it.

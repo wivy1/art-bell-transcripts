@@ -2445,10 +2445,16 @@ I know, but well.
 Well, what's the matter with that approach?
 
 [03:06:09] Caller 38:  
-Yeah.
+Yeah? Well-
 
 [03:06:10] Art Bell:  
-Beat's getting shot. Mm hmm. And when you've got women and children in there, if you're a real man, you get them out first, don't you? If you're going to fight a battle. Wouldn't Wouldn't real men, you know, the free men, wouldn't real men get the children and the women out?
+Beats getting shot.
+
+[03:06:12] Caller 38:  
+Mm hmm.
+
+[03:06:12] Art Bell:  
+And when you've got women and children in there, if you're a real man, you get them out first, don't you? If you're going to fight a battle. Wouldn't Wouldn't real men, you know, the free men, wouldn't real men get the children and the women out?
 
 [03:06:26] Caller 38:  
 Well, I mean, I heard that they had already taken one man into custody and had tortured him and everything. Did you hear that?

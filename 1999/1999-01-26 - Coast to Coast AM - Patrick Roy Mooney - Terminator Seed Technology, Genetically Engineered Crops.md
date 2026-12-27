@@ -2154,7 +2154,13 @@ I would never be without a pirate flag, my dear. Never, yes, of course I have it
 Good.
 
 [02:42:29] Art Bell:  
-I have spare pirate flags in case in case my pirate flag, of course, if it should be shredded, you've got to then dispose of it properly. Uh huh. But so I have spare ones.
+I have spare pirate flags in case in case my pirate flag, of course, if it should be shredded, you've got to then dispose of it properly.
+
+[02:42:39] Caller 24 (Jennifer):  
+Uh huh.
+
+[02:42:40] Art Bell:  
+But so I have spare ones.
 
 [02:42:41] Caller 24 (Jennifer):  
 Oh, wonderful!

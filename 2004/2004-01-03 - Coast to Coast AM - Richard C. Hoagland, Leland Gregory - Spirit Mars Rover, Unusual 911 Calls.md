@@ -1010,19 +1010,43 @@ Well, true enough, and so you wallow in the shallow end of the gene pool.
 That's me. You like that?
 
 [00:47:13] Art Bell:  
-Well, you know, with all the computer stuff, I get. You know, if you have a computer, you get. Well, I don't know. I get more messages than most people do, but I get thousands of them. Nevertheless, when the Darwin Awards come out, when all the stupid lists come out, when whenever there's a stupid criminal story, and they're pretty wild on the web.
+Well, you know, with all the computer stuff, I get. You know, if you have a computer, you get. Well, I don't know. I get more messages than most people,
+
+[00:47:20] Leland Gregory:  
+I'm sure you do.
+
+[00:47:20] Art Bell:  
+but I get thousands of them. Nevertheless, when the Darwin Awards come out, when all the stupid lists come out, when whenever there's a stupid criminal story, and they're pretty wild on the web.
 
 [00:47:31] Leland Gregory:  
 Right.
 
 [00:47:32] Art Bell:  
-I stop and I read. Mm-hmm. And I and so, why do you think? And surely you've had time to reflect on this. Why Why do you think people really love this stuff? And I'm no different. I do too. Why is it so cool?
+I stop and I read.
+
+[00:47:33] Leland Gregory:  
+Mm-hmm.
+
+[00:47:33] Art Bell:  
+And I and so, why do you think? And surely you've had time to reflect on this. Why Why do you think people really love this stuff? And I'm no different. I do too. Why is it so cool?
 
 [00:47:46] Leland Gregory:  
-I refer to it as the banana peel syndrome. We as human beings are always so rigid and tight and trying to be proper and try to do the right thing, but you see someone flip on a banana peel
+I refer to it as the banana peel syndrome. We as human beings are always so rigid and tight and trying to be proper and
+
+[00:47:55] Art Bell:  
+Right.
+
+[00:47:55] Leland Gregory:  
+try to do the right thing, but you see someone flip on a banana peel
 
 [00:47:58] Art Bell:  
-And you laugh. You laugh.
+And you laugh.
+
+[00:47:58] Leland Gregory:  
+And you laugh.
+
+[00:47:59] Art Bell:  
+You laugh.
 
 [00:47:59] Leland Gregory:  
 And that's what this is. There, it's you know, someone does something stupid, and you go, "I'm glad that wasn't me."

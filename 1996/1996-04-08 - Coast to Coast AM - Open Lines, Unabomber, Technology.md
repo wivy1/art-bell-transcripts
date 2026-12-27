@@ -2432,7 +2432,7 @@ And a lot of people don't for a second believe it.
 Anyways, I appreciate that. I just wanted to say hi and thanks again.
 
 [02:19:58] Art Bell:  
-All right, thank you. A lot of people don't believe we ever went to the moon. So there you are. It's really neat seeing Bruce of the IRC chat channel, who apparently got himself a two-way video. And this hour, for the remainder of this hour, I'm going to leave the two-way Vidian system up. Bruce looks like pretty hefty dude, actually. He's and I and I'll tell you how good it is, Bruce. I can see that you're wearing a T-shirt from the book signing. Uh-huh. Wall card line, you're on the air. Hello.
+All right, thank you. A lot of people don't believe we ever went to the moon. So there you are. It's really neat seeing Bruce of the IRC chat channel, who apparently got himself a two-way video. And this hour, for the remainder of this hour, I'm going to leave the two-way Vidian system up. Bruce looks like pretty hefty dude, actually. He's and I and I'll tell you how good it is, Bruce. I can see that you're wearing a T-shirt from the book signing. Uh-huh. Wildcard line, you're on the air. Hello.
 
 [02:20:33] Caller 31:  
 Good morning, sir.
@@ -2471,10 +2471,10 @@ And now this guy who was the first story was that he was the air traffic control
 I never heard that there was any black box found. From the very get go, they said this version of the 737 does a military version does not carry a black box.
 
 [02:21:58] Caller 31:  
-Well, see, that's nonsense because every 737 that leaves the Boeing factory, no matter where it's destined for, military, civil, whatever, has black boxes put in it before it goes out the door. Maybe
+Well, see, that's nonsense because every 737 that leaves the Boeing factory, no matter where it's destined for, military, civil, whatever, has black boxes put in it before it goes out the door.
 
 [02:22:10] Art Bell:  
-In some military models they took it out.
+Maybe in some military models they took it out.
 
 [02:22:13] Caller 31:  
 Well, this this is beginning to stink. I mean, this is beginning to smell like Vince Foster, who the Clintonistas also had knocked off.
@@ -2486,13 +2486,13 @@ Well, do you have any proof?
 Well, let's just say that when somebody shoots himself in the mouth with a pistol, the gun not only does not remain in the hand.
 
 [02:22:32] Art Bell:  
-No, now we're back talking about Vince Foster. I'm talking about.
+No, now we're back talking about Vince Foster. I'm talking about this-
 
-[02:22:35] Art Bell:  
-Oh, Ron Brown.
+[02:22:35] Caller 31:  
+Oh, Ron Brown?
 
 [02:22:36] Art Bell:  
-Yeah.
+Yeah. Mm-hmm.
 
 [02:22:37] Caller 31:  
 Well, the suicide of the guy in Yugoslavia.
@@ -2504,16 +2504,16 @@ That's not proof.
 Hey, the.
 
 [02:22:43] Art Bell:  
-No, no. I asked for proof. I mean, you make an allegation of murder, particularly against the president, which is what you're doing. And
+No, no. I asked for proof. I mean, you make an allegation of murder, particularly against the president, which is what you're doing. And-
 
 [02:22:49] Caller 31:  
 That's right.
 
 [02:22:50] Art Bell:  
-That's what I'm
+It would seem-
 
 [02:22:50] Caller 31:  
-Doing, and I'm proud to be doing it on your show.
+That's what I'm doing, and I'm proud to be doing it on your show.
 
 [02:22:53] Art Bell:  
 Well, you can do it, but it doesn't mean anything. You don't have any proof.

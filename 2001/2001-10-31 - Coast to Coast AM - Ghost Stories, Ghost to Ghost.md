@@ -2515,19 +2515,43 @@ And they're screaming, yelling, fur is flying, and they're in the room. They're 
 Yep, there you are.
 
 [02:04:56] Caller 27 (Jack):  
-After it was over, he says, "Jack, what was that? What was it?" He had ice crystals in his hair. Holy smokes! So he said, "I was trying to scream. I was trying to scream, and nothing would come out. Not a thing."
+After it was over, he says, "Jack, what was that? What was it?" He had ice crystals in his hair.
+
+[02:05:04] Art Bell:  
+Holy smokes!
+
+[02:05:05] Caller 27 (Jack):  
+So he said, "I was trying to scream. I was trying to scream, and nothing would come out. Not a thing."
 
 [02:05:12] Art Bell:  
-Did you after before you went, after this being had stopped you, and you saw it at work on your brother with the cats around, could you have gone forward at that point?
+Did you-
+
+[02:05:13] Caller 27 (Jack):  
+I woke my parents up.
+
+[02:05:13] Art Bell:  
+After- Sir, before you went, after this being had stopped you, and you saw it at work on your brother with the cats around, could you have gone forward at that point?
 
 [02:05:25] Caller 27 (Jack):  
 No, I was frozen.
 
 [02:05:26] Art Bell:  
-Frozen, yeah. Oh, I understand that too. There, stuck to the spot. Yep. And so you went to your parents.
+Frozen.
+
+[02:05:26] Caller 27 (Jack):  
+I was-
+
+[02:05:27] Art Bell:  
+Yeah. Oh, I understand that too.
+
+[02:05:27] Caller 27 (Jack):  
+I was just there, stuck to the spot.
+
+[02:05:30] Art Bell:  
+Yep. And so you went to your parents.
 
 [02:05:31] Caller 27 (Jack):  
-Run to my parents' room. There's something wrong with Dennis. There's something wrong with Dennis. Something's in there with him.
+I run to my parents' room. There's something wrong with Dennis. There's something wrong with Dennis. Something's in there with him.
 
 [02:05:36] Art Bell:  
 Right.
