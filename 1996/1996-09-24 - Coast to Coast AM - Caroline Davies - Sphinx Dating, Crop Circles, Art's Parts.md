@@ -731,7 +731,7 @@ Yeah, better be careful. You may end up taking over the you know the Art Bell sh
 Well, I don't wrestle, so that won't be hard. Thank you. East of the Rockies, you're on the air. Hello.
 
 [00:55:43] Caller 14:  
-Yeah, hey, how you doing out? Excuse me, Art. I'm sorry about that.
+Yeah, hey, how you doing, Al? Excuse me, Art. I'm sorry about that.
 
 [00:55:48] Art Bell:  
 I'm fine, Fred.
@@ -751,17 +751,14 @@ All right. To be elected, what would you promise?
 [00:55:56] Caller 14:  
 Hey, no more WWF. No more professional wrestling.
 
-[00:55:59] Art Bell:  
-Hey,
-
 [00:56:01] Caller 14:  
-I just had one kind of...
+Hey, I just had one kind of...
 
 [00:56:02] Art Bell:  
-I'm going to crush my last caller.
+That'll crush my last caller.
 
 [00:56:03] Caller 14:  
-There you go. Hey, I was just wondering about the comet. That's is that '97 the Hale-Bopp comet?
+There you go. Hey, I was just wondering about the comet. That's- is that '97, the Haley-Bopp comet?
 
 [00:56:09] Art Bell:  
 Hale-Bopp, yes.
@@ -773,7 +770,7 @@ Hale-Bopp, I'm sorry.
 Spring of '97.
 
 [00:56:13] Caller 14:  
-Spring of '97. I guess I was wondering. that I think there's a conspiracy or anything-but I was just wondering why do you think? Well, I guess from what your program-I guess I heard that you were saying that it was going to possibly like light up like half the night sky, or you should be able to see it pretty well.
+Spring of '97. I guess I was wondering, not that I think there's a conspiracy or anything, but I was just wondering why do you think? Well, I guess from what your program-I guess I heard that you were saying that it was going to possibly like light up like half the night sky, or you should be able to see it pretty well. Is that correct?
 
 [00:56:30] Art Bell:  
 Well, a quarter to a half the sky is what they're telling me.
@@ -788,7 +785,13 @@ The oil companies?
 There they go. Look out for your toes.
 
 [00:56:44] Art Bell:  
-You know what do I know? I know it will get to be news as it gets closer. I mean, the news media in America has the attention of a gnat. Yeah. If it's going to happen tomorrow or the next day, they are interested. If it's a year from now, you know.
+You know what do I know? I know it will get to be news as it gets closer. I mean, the news media in America has the attention of a gnat.
+
+[00:56:54] Caller 14:  
+Yeah.
+
+[00:56:54] Art Bell:  
+If it's going to happen tomorrow or the next day, they are interested. If it's a year from now, you know.
 
 [00:57:01] Caller 14:  
 Hey, there you go.
@@ -1361,10 +1364,7 @@ Oh my werewolf! I've had a lot. I've had a lot of email about you.
 Really?
 
 [01:15:45] Art Bell:  
-They think you're reliving some kind of video game or something. No,
-
-[01:15:51] Unknown Speaker 1:  
-Huh?
+They think you're reliving some kind of video game or something. No, huh?
 
 [01:15:52] Caller 22 (Baja):  
 Nope.
@@ -1373,9 +1373,15 @@ Nope.
 Was that a werewolf laugh?
 
 [01:15:59] Caller 22 (Baja):  
-Actually, I was.
+Actually, I was-
 
 [01:16:00] Art Bell:  
+We were talking about-
+
+[01:16:00] Caller 22 (Baja):  
+calling about-
+
+[01:16:01] Art Bell:  
 We were talking about werewolves and vampires and the fact that werewolves and vampires are not generally good friends, right?
 
 [01:16:11] Caller 22 (Baja):  
@@ -2021,10 +2027,25 @@ Hi, this is Anna, and I'm calling from Mid Missouri.
 Yes,
 
 [01:58:34] Caller 26 (Anna):  
-And I have a question. I was watching Discovery Channel just the other night, and they were talking about doing some DNA testing on mummies. And they had were looking at the DNA of the different mummies and found out that these pharaohs had very narrow gene pool. In other words, they were doing a lot of intermarriages amongst their families. And I was wondering, Caroline, if you would have an explanation for why they were doing that. Was there a separateness in their culture, or if you think that the ancient in Egypt could have descended from a celestial or extraterrestrial
+And I have a question. I was watching Discovery Channel just the other night, and they were talking about doing some DNA testing on mummies.
 
-[01:59:28] Caroline Davies:  
-Source
+[01:58:44] Caroline Davies:  
+Mm-hmm.
+
+[01:58:44] Caller 26 (Anna):  
+And they had- were looking at the DNA of the different mummies and found out that these pharaohs had very narrow gene pool. In other words, they were doing a lot of intermarriages amongst their families.
+
+[01:59:04] Caroline Davies:  
+Mm-hmm.
+
+[01:59:04] Caller 26 (Anna):  
+And I was wondering, Caroline, if you would have an explanation for why they were doing that. Was there a separateness in their culture, or if you think that the ancient in Egypt could have descended from a celestial or extraterrestrial
+
+[01:59:27] Caroline Davies:  
+Mm.
+
+[01:59:28] Caller 26 (Anna):  
+source?
 
 [01:59:28] Art Bell:  
 Origin, yeah.
@@ -2086,10 +2107,10 @@ I was a sailor, I was born upon the tide. the sea, I did a bite. I sailed a scho
 [02:03:25] Music:  
 I
 
-[02:03:29] Unknown Speaker 2:  
+[02:03:29] Unknown Speaker 1:  
 Was a dam builder across a river deep and wide, where steel and water did collide. A place called Boulder on the wild Colorado. This is CBC. They've buried me in that gray tomb that knows no sound, but I'm still around.
 
-[02:04:01] Unknown Speaker 3:  
+[02:04:01] Unknown Speaker 2:  
 Hello.
 
 [02:04:02] Ross Mitchell (recording):  
@@ -2969,19 +2990,28 @@ I don't know. I'm just. I. I'm kind of sorry for children today. If that's reall
 Yeah, it's. They just have to grow up too fast nowadays. That's the problem.
 
 [02:49:00] Art Bell:  
-Yeah, but it's six. You know, it's bad enough that. Thank you. That we hear children being tossed out of windows and gangs and all the trouble at nine or ten. At nine or ten, but six, first grade, first grade. Where is childhood? Where has childhood gone? And you know what are the repercussions ultimately for society, if we in effect remove childhood? And I think we're in the process of doing that. This is really a sick story. Now, it is interesting that my first caller, on the subject, agreed. Agreed. You know, we got to start them off at six. Let's. Well, heck, as soon as I can begin talking. You know, when they say mama, dada, we'll get. We'll start showing them little, sexual harassment orientation films. If it is not the quickening, then what is it? East of the Rockies, you're on the air. Call toll free 1-800-618-8255.
+Yeah, but it's six. You know,
+
+[02:49:03] Caller 43 (Craig):  
+Yeah.
+
+[02:49:03] Art Bell:  
+it's bad enough that- thank you- that we hear children being tossed out of windows and gangs and all the trouble at nine or ten. At nine or ten, but six, first grade, first grade. Where is childhood? Where has childhood gone? And you know what are the repercussions ultimately for society, if we in effect remove childhood? And I think we're in the process of doing that. This is really a sick story. Now, it is interesting that my first caller, on the subject, agreed. Agreed. You know, we got to start them off at six. Let's. Well, heck, soon as they can begin talking. You know, when they say mama, dada, we'll get. We'll start showing them little, sexual harassment orientation films. If it is not the quickening, then what is it? East of the Rockies, you're on the air.
+
+[02:50:00] Unknown Speaker 3 (recording):  
+Call toll free 1-800-618-8255.
 
 [02:50:06] Art Bell:  
 No, no, no, no, no last names.
 
 [02:50:08] Caller 44 (Laura):  
-Oh, my name's Laura.
+Oh, well, my name's Laura.
 
 [02:50:09] Art Bell:  
 Laura. All right, Laura.
 
 [02:50:11] Caller 44 (Laura):  
-Rock Falls, Illinois.
+From Rock Falls, Illinois.
 
 [02:50:12] Art Bell:  
 Okay, Laura. First names only, and you're in Illinois.
@@ -3005,7 +3035,13 @@ I don't think that's really too bad.
 I guess you better sit down and have a talk with her.
 
 [02:50:36] Caller 44 (Laura):  
-I do. I do. Really? Of course I do.
+I do. I do.
+
+[02:50:37] Art Bell:  
+Really?
+
+[02:50:37] Caller 44 (Laura):  
+Of course I do.
 
 [02:50:38] Art Bell:  
 Really?
@@ -3017,7 +3053,13 @@ You know. So.
 Do. What do you say to her?
 
 [02:50:42] Caller 44 (Laura):  
-Well, I tell her that it's really not socially acceptable at her age to do that. Wow. You know that it's nice to be loved and it's important to be loved, but that that's just not something you do.
+Well, I tell her that it's really not socially acceptable at her age to do that.
+
+[02:50:51] Art Bell:  
+Wow.
+
+[02:50:52] Caller 44 (Laura):  
+You know that it's nice to be loved and it's important to be loved, but that that's just not something you do.
 
 [02:51:03] Art Bell:  
 Boy, that's sad.
@@ -3027,6 +3069,9 @@ Yeah, it is. It is sad. It is. It is. But also, I want to give you my promise.
 
 [02:51:14] Art Bell:  
 Oh, yes.
+
+[02:51:15] Caller 44 (Laura):  
+I was gonna run for president.
 
 [02:51:16] Art Bell:  
 Yes, yes. What would you like to promise?
@@ -3041,7 +3086,7 @@ I promise that I will use common sense and I will not lie to the American public
 Well, that's a hell of a promise.
 
 [02:51:29] Caller 44 (Laura):  
-Yeah, isn't it, Dole?
+Yeah, isn't it though?
 
 [02:51:30] Art Bell:  
 It is. Not one person in my audience believes it, but it's a hell of a promise.
@@ -3191,7 +3236,7 @@ I look at that book in a lot of different ways, but one thing I see is the possi
 You know, though, what I found is though that it is virtually impossible to prove anything these days. It simply is. No matter what your evidence, there will be people who will say that is faked. That was suggested by somebody who did hypnotic regression. It was suggested through the kind of questioning. No matter what sort of evidence is brought forth,
 
 [02:57:09] Caller 47 (John):  
-Is
+Is-
 
 [02:57:10] Art Bell:  
 Nothing is proven.
@@ -3203,10 +3248,22 @@ Is the name Dick Sutphen familiar to you?
 I've heard it.
 
 [02:57:15] Caller 47 (John):  
-He is a man that did the first prior life regression on American television. He also does a lot of seminars.
+He is a man that did the first prior life regression on American television.
+
+[02:57:21] Art Bell:  
+Uh-huh.
+
+[02:57:21] Caller 47 (John):  
+He also does a lot of seminars.
 
 [02:57:24] Art Bell:  
-I've talked. Yes, I've had many people, sir, on this program who have done prior life regression with amazing amounts of proof. I mean, let me give you an idea of what I'm talking about. For example, people who have been regressed and have reported meetings and people that they've met and known in prior lives, and then there has been research done on what they said, and it has been documented that in fact these places, these people, these things did occur, things they could not possibly have known about. I've had a number of very well-respected physicians on this program that have done that sort of thing, and yet people still regard it as fringy and not believable. And I think we live in a day and age where virtually nothing can be conclusively proven. That too is, in its way, sad. East of the Rockies, you're on the air.
+Well, I've talked-
+
+[02:57:24] Caller 47 (John):  
+And-
+
+[02:57:24] Art Bell:  
+Yes, I've had many people, sir, on this program who have done prior life regression with amazing amounts of proof. I mean, let me give you an idea of what I'm talking about. For example, people who have been regressed and have reported meetings and people that they've met and known in prior lives, and then there has been research done on what they said, and it has been documented that in fact these places, these people, these things did occur, things they could not possibly have known about. I've had a number of very well-respected physicians on this program that have done that sort of thing, and yet people still regard it as fringy and not believable. And I think we live in a day and age where virtually nothing can be conclusively proven. That too is, in its way, sad. East of the Rockies, you're on the air.
 
 [02:58:26] Caller 48 (Keith):  
 Good morning, Art.
@@ -3233,22 +3290,25 @@ Yes. Yes. In the event that he is interested, there was a little news article I 
 Well, you never know which direction he's going to go.
 
 [02:58:59] Caller 48 (Keith):  
-Anyway, I think I agree with you. It's a sad case. It sounds to me like somebody's trying to take advantage of something to get quick money. You mean like you back here where a woman can get $2 million for spilling coffee on herself? Yeah,
+Anyway, I think I agree with you. It's a sad case. It sounds to me like somebody's trying to take advantage of something to get quick money.
+
+[02:59:07] Art Bell:  
+You mean a law- You-
+
+[02:59:08] Caller 48 (Keith):  
+Society where a woman can get $2 million for spilling coffee on herself, you know.
 
 [02:59:12] Art Bell:  
-You smell a lawsuit here someplace?
+Yeah, you smell a lawsuit here someplace?
 
 [02:59:14] Caller 48 (Keith):  
 Mm-hmm. That's what it sounds like to me.
 
 [02:59:18] Art Bell:  
-Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed a six-year-old on the cheek, and sexual harassment.
-
-[02:59:31] Unknown Speaker 4:  
-God,
+Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed a six-year-old on the cheek, and sexual harassment? God!
 
 [02:59:33] Caller 48 (Keith):  
-It's Well, I tell you this one. That's one of the sexual harassment. It's a personal thing. Rules to call it a general rule that the school. It gets back to that. How can you have a crime without a victim?
+It's- Well, let me tell you this one. That's one of them- Sexual harassment is a- it's a personal thing. Rules to call it a general rule that the school. It gets back to that. How can you have a crime without a victim?
 
 [02:59:47] Art Bell:  
 I didn't even know about sex when I was six.
@@ -3284,19 +3344,34 @@ Good morning, everybody. This is Coast to Coast AM, and we're in open lines. Com
 I have no idea what that is, but I like it. Whatever it is, west of the Rockies, you're on the air. Hi.
 
 [03:03:12] Caller 49:  
-Hello. Hello. Hi, Art. I just wanted to make a quick comment on this suit, this deal with the six-year-old.
+Hello.
+
+[03:03:13] Art Bell:  
+Hello.
+
+[03:03:14] Caller 49:  
+Hi, Art. I just wanted to make a quick comment on this suit, this deal with the six-year-old.
 
 [03:03:24] Art Bell:  
 Yeah.
 
 [03:03:24] Caller 49:  
-How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
+How's this going to affect the nursery rhymes in the future? How about something like this?
 
-[03:03:40] Unknown Speaker 5:  
-Oh my God.
+[03:03:31] Art Bell:  
+Oh no.
 
-[03:03:44] Art Bell:  
-Get lost, sir. Okay. Goodbye. He's right, though, isn't he? Somebody said this to me earlier. Going back to the subject of cats for a moment. Art, after wetting my cat's tail with water, I discovered that an applied voltage of only nine volts caused the feline to rise to over 40 centimeters. I believe a voltage far less than a million volts would enable the cat to actually reach sufficient acceleration to achieve escape velocity from Earth. That's Tim in Saint Paul, Minnesota. Ah, Tim, we're going to have to set the bureau after you. Wildcard line, you're on the air. Hello.
+[03:03:32] Caller 49:  
+Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
+
+[03:03:40] Art Bell:  
+Oh my God. Get lost, sir.
+
+[03:03:45] Caller 49:  
+Okay.
+
+[03:03:46] Art Bell:  
+Goodbye. He's right, though, isn't he? Somebody said this to me earlier. Going back to the subject of cats for a moment. Art, after wetting my cat's tail with water, I discovered that an applied voltage of only nine volts caused the feline to rise to over 40 centimeters. I believe a voltage far less than a million volts would enable the cat to actually reach sufficient acceleration to achieve escape velocity from Earth. That's Tim in Saint Paul, Minnesota. Ah, Tim, we're going to have to set the bureau after you. Wildcard line, you're on the air. Hello.
 
 [03:04:31] Caller 50 (Gerhardt):  
 Good morning, sir.
