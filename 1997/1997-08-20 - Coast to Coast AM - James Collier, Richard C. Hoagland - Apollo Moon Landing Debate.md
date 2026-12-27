@@ -233,7 +233,15 @@ Once again, here I am. Good morning, everybody. All right. Usually we call it. T
 
 Now, how did the debate that is about to ensue get started?
 
-Well, a very interesting way. James Collier wrote a book called "Vote Scam" years ago. I interviewed him about that book. It's a chilling book, indeed. But James' later work is about the moon, our moon, you know, the one that was just full here a few days ago. He says we never went there, and somebody called me. There was a caller to the show. As a matter of fact, well, got a fax from James Collier. Let me read it to you. Then you'll understand how this got started. Dear Art, I read Chris Ruddy's piece on your website. Oh yes, Chris Ruddy. It's up there on the website. You might want to read it. The Pittsburgh Tribune wrote a wonderful article on me. Anyway, he starts. I read Chris Ruddy's piece on your website, and he did his usual excellent job. As a matter of fact, I discussed it with him before he wrote it. In the Chris and I have been friends for many years. Chris wrote the first review of Votescam ever to appear. Chris also saw the in quotes "Moon Tape" and said that he was stunned. If you know Chris at all, you know he does not use hyperbole. Chris is surprised that you won't give the tape a fair airing on your show. I heard the young man who called you the other night say that he had done a voice reversal on me when I appeared on the Lou Epton show, and it showed I did indeed believe what I was saying. You agreed with him that I was sincere, but you said we believe that you believed we indeed had gone to the moon and to Mars, and that was that. One of the observations I made to Chris was that you give all points of view dignity. Why is this one verboten? Well, hairs on back line it. Go up at that verboten. Nothing's verboten here. Nothing. People have tried to explain your behavior to me as being intellectually dishonest, but I can't accept that of you. They say your love affair with Hoagland's theories are blind, blinding you from presenting my point of view. I saw Hoagland's tape and his theory that a glass city was built on the moon. And that more than puzzles me. First of all, how did they convert the silica to glass on the moon? Factories, magic. Hoagland claims a glass city was destroyed by meteorites. Why would an intelligent, advanced civilization build glass houses where God throws stones? I'd love to debate Hoagland. That would be a night to remember. Is there still room in your intellectual storehouse for dissenting opinion, or are you full up? Then the hairs came out another inch, and so of course I called James Collier immediately on the phone.
+Well, a very interesting way. James Collier wrote a book called "Votescam" years ago. I interviewed him about that book. A chilling book, indeed. But James' later work is about the moon, our moon, you know, the one that was just full here a few days ago. He says we never went there, and somebody called me. There was a caller to the show. As a matter of fact, well, I'll look. I got a fax from James Collier. Let me read it to you. Then you'll understand how this got started. "Dear Art, I read Chris Ruddy's piece on your website." Oh yes, Chris Ruddy. It's up there on the website. You might want to read it. The Pittsburgh Tribune wrote a wonderful article on me. Anyway, he starts:
+
+I read Chris Ruddy's piece on your website, and he did his usual excellent job. As a matter of fact, I discussed it with him before he wrote it. In that Chris and I have been friends for many years, Chris wrote the first review of Votescam ever to appear. Chris also saw the in quotes "Moon Tape" and said that he was stunned. If you know Chris at all, you know he does not use hyperbole. Chris is surprised that you won't give the tape a fair airing on your show. I heard the young man who called you the other night say that he had done a voice reversal on me when I appeared on the Lou Epton show, and it showed I did indeed believe what I was saying. You agreed with him that I was sincere, but you said we belie- that you believed we indeed had gone to the moon and to Mars, and that was that. Art, one of the observations I made to Chris was that you give all points of view dignity. Why is this one verboten?
+
+Well, the hairs on back my neck go up at that. Verboten? Nothing's verboten here. Nothing.
+
+People have tried to explain your behavior to me as being intellectually dishonest, but I can't accept that of you. They say your love affair with Hoagland's theories are bind- blinding you from presenting my point of view. I saw Hoagland's tape and his theory that a glass city was built on the moon. And that more than puzzles me. First of all, how did they convert the silica to glass on the moon? Factories? Magic? Hoagland claims a glass city was destroyed by meteorites. Why would an intelligent, advanced civilization build glass houses where God throws stones? I'd love to debate Hoagland. That would be a night to remember. Is there still room in your intellectual storehouse for dissenting opinion, or are you full up?
+
+Then the hairs came out another inch, and so of course I called James Collier immediately on the phone.
 
 Now I have sitting here two little red lights. One of them contains electronically James Collier. The other contains from his new digs near Albuquerque, Richard C. Hoagland, Angstrom Science Award winner, a man who worked with Walter Cronkite when we were going to the moon? Question mark. And here's what I want to do. I don't want this to be boring, and in presidential debates where one guy gets ten minutes or fifteen minutes to talk, or even five, and then the other gets five, it's boring. And so I would like to allow a reasoned interaction between these two parties. It is a not exactly a gray area, folks. We either went to the moon or we didn't. So I'm going to bring both of these gentlemen up, respectively. James Collier, where are you, James?
 
@@ -262,7 +270,13 @@ All right, gentlemen. The issue is, did we or did we not go to the moon? And aga
 All right. Well, first I want to say hello, Richard.
 
 [00:29:09] Richard C. Hoagland:  
-Hi, Jim. All right. We spoke just before I left New York as we were moving out here.
+Hi, Jim.
+
+[00:29:10] James Collier:  
+All right. I spoke to you be-
+
+[00:29:11] Richard C. Hoagland:  
+When we were- We spoke, Art, just before I left New York as we were moving out here.
 
 [00:29:16] Art Bell:  
 Okay,
@@ -274,13 +288,19 @@ I think James was in the final preparations for his book, and he and I talked, a
 James? Is your book out?
 
 [00:29:38] James Collier:  
-No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a guy.
+No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press,
 
-[00:29:54] Art Bell:  
+[00:29:50] Art Bell:  
+Right.
+
+[00:29:50] James Collier:  
+Which is the same one that did *Votescam*. And the way I got that was a guy named-
+
+[00:29:54] Richard C. Hoagland:  
 Great title, by the way.
 
 [00:29:54] James Collier:  
-Oh, thank you. My wife Phyllis figured that one out. Who's also a writer and co-writer with this on me, a guy named Ralph Rene came to me, and he's quite famous out there in America for a book called NASA Mooned America.
+Oh, thank you. My wife Phyllis figured that one out, who's also a writer and co-writer with this on me. A guy named Ralph Rene came to me, and he's quite famous out there in America for a book called NASA Mooned America.
 
 [00:30:10] Art Bell:  
 Right.
