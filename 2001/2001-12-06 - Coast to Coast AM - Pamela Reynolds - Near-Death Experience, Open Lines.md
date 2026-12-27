@@ -953,7 +953,13 @@ How about your husband?
 Ah, my husband was devastated. There was no talking to him, no dealing with him. He just walked around in circles and had no earthly idea what to do.
 
 [00:50:50] Art Bell:  
-Yeah, I. It's unimaginable the way my wife and I are as close as we are. It's unimaginable to lose her. So to have sort of notification that you're about- that's just too much. So, they did your personal doctor give you any? Well, listen, you've got- we're going to estimate you've got weeks or months or a year to live, or what did he tell you?
+Yeah, I. It's unimaginable the way my wife and I are as close as we are. It's unimaginable to lose her. So-
+
+[00:50:59] Pamela Reynolds:  
+Precisely.
+
+[00:50:59] Art Bell:  
+To have sort of notification that you're about- that's just too much. So, they did your personal doctor give you any? Well, listen, you've got- we're going to estimate you've got weeks or months or a year to live, or what did he tell you?
 
 [00:51:17] Pamela Reynolds:  
 Well, the aneurysm had already begun to rupture. We had bleeding in the brain, which was causing the loss of speech and the inability to comprehend language. And he told me in cases such as these,
@@ -1130,13 +1136,19 @@ Exactly.
 Well, you and nevertheless, though, I mean, you're balancing the possibility of another month of life against the possibility of death on the operating table, and I'm sure you and your husband talked that one over.
 
 [00:56:00] Pamela Reynolds:  
-You know, really, we didn't spend a lot of time with that because with the surgical procedure, we felt like we had an opportunity to live out the entire lifetime, so we didn't really look at it as another month of life or death on the table.
+You know, really, we didn't spend a lot of time with that because with the surgical procedure, we felt like we had an opportunity to live out the entire lifetime, so we didn't really look at it as another month of life or-
 
 [00:56:14] Art Bell:  
-No decision to make. You were just going to go for it, right?
+No, no deci-
+
+[00:56:15] Pamela Reynolds:  
+Or death on the table.
+
+[00:56:16] Art Bell:  
+No decision to make. You were just going to go for it.
 
 [00:56:18] Pamela Reynolds:  
-Exactly. But again, Dr. Spetzler is very- he's downright inspirational in his personal discipline. And I've got a great story about what really made me believe that he could do this job.
+Right. Exactly. But again, Dr. Spetzler is very- he's downright inspirational in his personal discipline. And I've got a great story about what really made me believe that he could do this job.
 
 [00:56:34] Art Bell:  
 Let's hear it.
@@ -3005,10 +3017,22 @@ Good morning.
 This is Kathy in Phoenix, Arizona, and I worked in a lowly position at the Barrow Neurological Institute between 1964 and '74.
 
 [02:18:47] Pamela Reynolds:  
-Hi, Kathy, you're family.
+Hi, Kathy.
+
+[02:18:48] Caller 14 (Kathy):  
+Hi.
+
+[02:18:49] Pamela Reynolds:  
+You're family.
 
 [02:18:50] Caller 14 (Kathy):  
-Oh, well, in a way. At the time, I'll give you a thumbnail background here to my question. At the time, I worked right next to the research lab, and someone somewhere offered a huge reward for anyone who could prove the existence of a soul. And there was much research done around the world, and there was finally a book published, and of course, no one proved anything. But it was very interesting. It was something that I would like to have you know heard more about, but never did. But my question in that respect, is when you- I didn't understand you to say that when you were out of your body, that you were actually a soul, or that you were just a conscious entity of some sort.
+Oh, well, in a way.
+
+[02:18:52] Pamela Reynolds:  
+Uh-huh.
+
+[02:18:53] Caller 14 (Kathy):  
+But at the time, I'll give you a thumbnail background here to my question. At the time, I worked right next to the research lab, and someone somewhere offered a huge reward for anyone who could prove the existence of a soul. And there was much research done around the world, and there was finally a book published, and of course, no one proved anything. But it was very interesting. It was something that I would like to have you know heard more about, but never did. But my question in that respect, is when you- I didn't understand you to say that when you were out of your body, that you were actually a soul, or that you were just a conscious entity of some sort.
 
 [02:19:46] Pamela Reynolds:  
 No, I was definitely a soul. A soul. There were some physical properties to that soul.

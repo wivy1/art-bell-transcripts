@@ -2969,8 +2969,29 @@ No, none of that stuff.
 [03:04:51] Travis Walton:  
 Well, you know what's peculiar is that in the movie credits you'll see Geiger counter man, and there is no Geiger counter man in the movie. So somewhere along the line that part was cut. For what reason I can't tell you.
 
+[03:05:04] Art Bell:  
+Do-
+
 [03:05:04] Mike Rogers:  
-Do you know? And in most films you you naturally you know you see a film based on a true story and you know that they're going to do some changes, but one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened, in this particular case, they underexaggerated. They cut out so much, you know, that was included. You know, they made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat. You know about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played things down rather than exaggerate.
+You know, and in most films you you naturally you know you see a film based on a true story and you know that they're going to do some changes, but one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened, in this particular case, they underexaggerated.
+
+[03:05:20] Travis Walton:  
+Well-
+
+[03:05:20] Mike Rogers:  
+They cut out so much, you know, that-
+
+[03:05:22] Travis Walton:  
+Positive.
+
+[03:05:22] Mike Rogers:  
+Was included. You know, they made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat. You know about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before, you know.
+
+[03:05:41] Art Bell:  
+So these were-
+
+[03:05:41] Mike Rogers:  
+They played things down rather than exaggerate things.
 
 [03:05:44] Art Bell:  
 Yeah, these these were outright falsehoods.
@@ -3231,10 +3252,10 @@ And it created an effect that was very much for the positive. In our own communi
 Sure
 
 [03:23:34] Mike Rogers:  
-You know in and around us a
+You know, in and around us.
 
 [03:23:36] Travis Walton:  
-Willingness to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's the number one thing I ask for with this book.
+A willingness to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's the number one thing I ask for with this book.
 
 [03:23:48] Art Bell:  
 How close are you to you mentioned it earlier to just saying that's it? We've told as much of the story as we know or are going to tell. We're not talking about this anymore.
