@@ -1171,9 +1171,33 @@ Yes,
 [02:04:37] Michio Kaku:  
 There's even a Type 1 culture emerging. You can go to any place on the earth and show pictures of two people instantly recognizable by anyone on the earth. They're not Bill Clinton or Hillary Clinton. They're Arnold Schwarzenegger and Madonna. My God, I mean, we're going to have bubble gum, blue jeans, rock and roll culture. That is the foundation of a Type 1 culture. So what I see is every time I open the newspaper, I see the beginnings of a Type 1 language, economy, culture, telephone system. And to me, this means that if we can hold back our rapacious, savage instincts, we could create an age of Aquarius on the Earth.
 
-So there are two trends emerging on the Earth right now. One trend is toward unification, like in Europe. One trend is toward reaching for a planetary Type 1 civilization. The other trend is toward the abyss. The other trend is toward global warming. Yes. Is toward eating up our natural resources, overpopulation, squandering of the oceans and the air, our birthrights. We're essentially dumping all this garbage in the ocean and the air. Yes. But the other side of the coin is we're sitting- seeing the birth pangs of a Type 1 civilization being born right before my eyes, and sometimes I get to see it happen. I'm privileged to see it happen in the newspapers every day - the beginnings of a Type 1 civilization being born. So if we don't blow it, if we don't really mess up the Earth with nuclear proliferation, as nuclear weapons proliferate to India and Pakistan, the oil blow of global warming, we could literally create a paradise on Earth. We certainly have enough technology in terms of computers, DNA technology to do this.
+So there are two trends emerging on the Earth right now. One trend is toward unification, like in Europe. One trend is toward reaching for a planetary Type 1 civilization. The other trend is toward the abyss.
 
-And then when I read the medical journals, then we are approaching unraveling the aging process. We may even have the possibility of one day creating nanotechnology that is atomic machines that could unleash a second industrial revolution.
+[02:05:36] Art Bell:  
+Yes.
+
+[02:05:37] Michio Kaku:  
+The other trend is toward global warming.
+
+[02:05:38] Art Bell:  
+Yes.
+
+[02:05:39] Michio Kaku:  
+Is toward eating up our natural resources, overpopulation, squandering of the oceans and the air, our birthrights. We're essentially dumping all this garbage in the ocean and the air.
+
+[02:05:51] Art Bell:  
+Yes.
+
+[02:05:52] Michio Kaku:  
+But the other side of the coin is we're sitting- seeing the birth pangs of a Type 1 civilization being born right before my eyes, and sometimes I feel privileged to see it happen. I'm privileged to see it happen in the newspapers every day - the beginnings of a Type 1 civilization being born. So if we don't blow it, if we don't really mess up the Earth with nuclear proliferation, as nuclear weapons proliferate to India and Pakistan, we don't blow it, global warming, we could literally create a paradise on Earth. We certainly have enough technology in terms of computers, DNA technology to do this.
+
+And then when I read the medical journals, then we are approaching unraveling the aging process at the genetic level.
+
+[02:06:38] Art Bell:  
+Uh-huh.
+
+[02:06:38] Michio Kaku:  
+We're approaching being able to cure many forms of cancer at the genetic level again. And we may even have the possibility of one day creating nanotechnology that is atomic machines that could unleash a second industrial revolution.
 
 [02:06:56] Art Bell:  
 Yes, yes, all of that is true. But objectively, if you look at both sides, I don't see time on our side right now.
@@ -1412,13 +1436,13 @@ So it actually slows light.
 That's right. That's why the speed of light in glass is the speed of light divided by the index of refraction, which is like 1.2, 1.3. So the speed of light in glass is slower than the speed of light in a vacuum. Because of the time delay, it absorbs light and then re then reemits light of the same nature, a fraction of a second later, and that delay time causes the light to bend in glass. That's why it's possible to go faster than the speed of light in glass and in water. You can go faster than the speed of light in glass and create a shock wave.
 
 [02:28:02] Art Bell:  
-Wait a minute, I thought you just said I missed this. It slows it. In other words, I can understand the concept. The glass or water would slow the speed of light. What do you mean?
+Wait a minute, I thought you just said I missed this. It slows it. In other words, I can understand the concept. The glass or water would slow the speed of light. But what do you mean, faster?
 
 [02:28:14] Michio Kaku:  
 Yeah, you cannot go faster than light in a vacuum. And when light goes between atoms of glass, it slows down. There's a time delay with that molecule, and then it then goes after a nuclear war is your the radiation is traveling faster than the speed of light.
 
 [02:29:20] Art Bell:  
-Ah, so again, we're talking about slower would produce a red shift, faster would produce a blue shift. Yes.
+Ah, so again, we're talking about slower would produce a red shift, faster would produce a blue shift, yes?
 
 [02:29:27] Michio Kaku:  
 Ah, well not quite. The slowing down process means that the speed of light in glass is slower than that in a vacuum, and you can exceed that speed by shooting a subatomic particle, and that creates a shock wave. And that's why radiation is colorful. That's why you had that blue glow. Have you ever been by nuclear power plants? I mean, see the nuclear fuel rods at the bottom of the pond.
