@@ -38,7 +38,7 @@ I will keep following up on this mystery. The rancher so far does not want to ta
 Sure, I'm curious, Linda, of those that you do interview or request interviews with that have had something like this happen, how many generally say, "No, I don't want to talk to you. Go away"?
 
 [00:02:50] Linda Moulton Howe:  
-It can be in some cases. If I thought over the last 14 years, maybe fifty-fifty, as many as 50% of the people that I talk to and interview say they don't want to do anything publicly.
+It can be in some cases. If I thought over the last 14 years, maybe 50-50, as many as 50% of the people that I talk to and interview say they don't want to do anything publicly.
 
 [00:03:02] Art Bell:  
 Wow. So, so then we're missing, no doubt, a lot of very good stories.

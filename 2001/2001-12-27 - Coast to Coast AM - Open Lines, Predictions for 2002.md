@@ -82,7 +82,7 @@ Yes. I hope it proves me wrong. But yeah, it's not. I have, and I close my eyes,
 Well, just for the comfort or discomfort of those listening out there, what's your record like with regard to prophetic dreams? Have they come true in the past, and if so, on what sort of regular basis?
 
 [00:28:20] Caller 1 (Broadway Bob):  
-It's been fifty-fifty, mostly small things.
+It's been 50-50, mostly small things.
 
 [00:28:25] Art Bell:  
 So this is an unusually big event.
@@ -91,10 +91,10 @@ So this is an unusually big event.
 Yes, the biggest. I'd say that I've dreamt about so far.
 
 [00:28:34] Art Bell:  
-Fifty-fifty, huh?
+50-50, huh?
 
 [00:28:35] Caller 1 (Broadway Bob):  
-Fifty-fifty.
+50-50.
 
 [00:28:36] Art Bell:  
 All right, prediction number eleven. Thank you.
@@ -1711,7 +1711,7 @@ When we're talking about the Lord. We get ticked off. He has justifiable retribu
 I'm playing cheerful songs trying to sort of get you in a mood to make cheerful predictions, but it's just not working. And if it keeps going this way, I'm going to just join you and play Barry McGuire or something. You know, I am not. Let me repeat this. I am not taking predictions by Fast Blast, and I'm getting a million of them, and I'm just not taking them. They're not going to be put down. I'm sorry. Ditto for those that are emailed. Not taking them that way. Only those made so the entire audience can hear them are the ones that I will put down on the official sheet. Now, bearing in mind that those predictions made last year were made prior to the 9/11 events, let us quickly check some more made last year. Number 19: Telepathy will increase this year. Did telepathy increase this year? I'm going to say bonk. No. I'm going to be pretty hard on these predictions. There are those who would say it did increase, but it's an argument. Number. Got these out of order. Here we go. 20. George W. Bush goes on the air and pays 2.0 or offers $2.5 trillion to buy Siberia. Bonk. Anyway, the Russians have learned that they don't make good deals with us. I mean, look what happened with Alaska. Number twenty-one: that babies will be born with higher IQs. And you know, I'm really tempted to give this. I'm going to give this one a qualified ding, ding, ding. I've had a number of guests who have cited studies showing that is indeed occurring. And then I'm not sure about this one. Dennis Rodman gets into politics. I believe that's a bonk. Maybe I'm wrong. Is he into politics somehow? Number twenty-three is another virus will be released, or there'll be a viral release in the U.S. This one is going to have to get a ding, ding, ding, ding. After all, look at what has happened. Number twenty-four that New York will sweep it in sports. Bonk! Look what happened in the Super Bowl. Number twenty-five says that Art Bell will be offered a TV show. Ding, ding, ding, ding. Not only was I offered one, but I was offered actually quite a number of them. Turn them all down. Number twenty-six is that there would be a newsworthy fiasco, something that would be life-threatening. Oh boy, you got to ding that one. 9/11 dings that one for sure. Number twenty-seven, the Antichrist returns. Now, I'm not sure what to do with this. I'm going to be tough and bonk it. The Antichrist is not known to have returned. There are many who say that the Antichrist lives now. That the Antichrist is of age now and is alive in the world, but I don't know it to be a fact. So I'm going to tentatively bonk it. And that was number twenty-seven made last year. We now continue, or in a moment, excuse me, in a moment we will continue with predictions for 2002.
 
 [01:52:57] Art Bell:  
-All right, I've reviewed 27 predictions made last year for this year at the end of last year, and you know what? I think I've been fairly tough on the people, and you all would be 11 for 27, 11 for 27. Now that's damn good. It's not good if you're talking about a fifty-fifty guess on something, but if you're talking about a specific prediction, something randomly plucked from the ether that you think is going to occur during any given year, I would say eleven for twenty-seven is almost too good. Really, almost too good. So, bearing that in mind, and bearing in mind the nature of the majority of the predictions that we've been getting so far, it could be a pretty rough year. That's all I'll say. First-time caller line, you're on the air, hi.
+All right, I've reviewed 27 predictions made last year for this year at the end of last year, and you know what? I think I've been fairly tough on the people, and you all would be 11 for 27, 11 for 27. Now that's damn good. It's not good if you're talking about a 50-50 guess on something, but if you're talking about a specific prediction, something randomly plucked from the ether that you think is going to occur during any given year, I would say 11 for 27 is almost too good. Really, almost too good. So, bearing that in mind, and bearing in mind the nature of the majority of the predictions that we've been getting so far, it could be a pretty rough year. That's all I'll say. First-time caller line, you're on the air, hi.
 
 [01:53:58] Caller 25 (Austin):  
 This is Austin in Indianapolis, listening to you on WIBC at AM 1070.

@@ -3615,7 +3615,7 @@ Well, I mean, there's a lot of things that you can virtually manufacture, and th
 You know, it's one of these things. I don't believe that it has to be exterior terrorism, but that it could be.
 
 [02:44:05] Art Bell:  
-It could be domestic. It could be homegrown. Yes, sir. Thank you. I look. I've said the same thing. I, if I had to assign a probability, I'm going to be optimistic and say seventy thirty. 70% foreign, 30% possibility of domestic. And I may be being optimistic. When I say optimistic, I want it to be foreign. And I said this with regard to the Oklahoma tragedy, the Murrah building. God help us if it's domestic. And sure enough, God help us. And if this TWA airliner was knocked down or bombed out of the sky by somebody in this country because of some sort of domestic dispute. God help us. I really mean that. I hope that's not true. Wildcard line, you're on the air. Top O'Day morning.
+It could be domestic. It could be homegrown. Yes, sir. Thank you. I look. I've said the same thing. I, if I had to assign a probability, I'm going to be optimistic and say 70-30. 70% foreign, 30% possibility of domestic. And I may be being optimistic. When I say optimistic, I want it to be foreign. And I said this with regard to the Oklahoma tragedy, the Murrah building. God help us if it's domestic. And sure enough, God help us. And if this TWA airliner was knocked down or bombed out of the sky by somebody in this country because of some sort of domestic dispute. God help us. I really mean that. I hope that's not true. Wildcard line, you're on the air. Top O'Day morning.
 
 [02:45:03] Caller 43:  
 Hi, Art.

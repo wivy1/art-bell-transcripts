@@ -415,7 +415,7 @@ Yes, sir.
 You, the other gentleman, feels it's not of this origin, yet you feel that it is some form of domestic. And my question -
 
 [00:33:11] Art Bell:  
-No, no, no, no, no, no. Let's be very careful. I think there's about a fifty-fifty, maybe sixty-forty probability in favor of it being U.S. experimental aircraft. But when I say sixty-forty, the sixty is in favor of extraterrestrial because these things do things that, sir, we just don't have yet.
+No, no, no, no, no, no. Let's be very careful. I think there's about a 50-50, maybe 60-40 probability in favor of it being U.S. experimental aircraft. But when I say 60-40, the 60 is in favor of extraterrestrial because these things do things that, sir, we just don't have yet.
 
 [00:33:36] Caller 4 (Scott):  
 Indeed. What I let's say it is not of this origin. Why always Phoenix? I mean,

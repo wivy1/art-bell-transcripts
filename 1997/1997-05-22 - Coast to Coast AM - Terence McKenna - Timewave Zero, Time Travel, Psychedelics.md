@@ -431,7 +431,7 @@ Yes, you can, but you cannot. You cannot assume that you're doing it probabilist
 So in other words, they're really relatively small, insignificant events that don't enter into the larger measurements you're making of this ebb and flow.
 
 [00:52:23] Terence McKenna:  
-Well, for instance, on a given day when the chart says novelty will be high, Certainly, somewhere in the world, someone is having a very unnovel day. It's a statistical thing, a bell curve. No reference to you, Art. Sure. But a bell curve where, when the wave is predicting high novelty, most people, most systems will experience that novelty. But of course, some will not. It's the idea that probability is ebbing and flowing. You know, when you study statistics, the first thing they teach you is when you flip a coin, the odds are fifty-fifty, heads or tails. If that were true, the coin would land on its edge every single time. That's the rarest of all results in a coin toss.
+Well, for instance, on a given day when the chart says novelty will be high, Certainly, somewhere in the world, someone is having a very unnovel day. It's a statistical thing, a bell curve. No reference to you, Art. Sure. But a bell curve where, when the wave is predicting high novelty, most people, most systems will experience that novelty. But of course, some will not. It's the idea that probability is ebbing and flowing. You know, when you study statistics, the first thing they teach you is when you flip a coin, the odds are 50-50, heads or tails. If that were true, the coin would land on its edge every single time. That's the rarest of all results in a coin toss.
 
 [00:53:15] Art Bell:  
 Indeed.
@@ -2226,7 +2226,7 @@ Hi.
 Art, I just wanted to call in because I'm a little bit troubled that all of the people seem to be calling in in favor of the your guest, who I really enjoyed earlier.
 
 [02:58:31] Art Bell:  
-Well, now I would say it's about fifty-fifty in the last hour, if you count the people who said he was the devil.
+Well, now I would say it's about 50-50 in the last hour, if you count the people who said he was the devil.
 
 [02:58:37] Caller 27:  
 Right, but I guess what concerns me is that everyone who seems to be calling in in favor of him are people who have either taken or want to take, you know, psychedelics.

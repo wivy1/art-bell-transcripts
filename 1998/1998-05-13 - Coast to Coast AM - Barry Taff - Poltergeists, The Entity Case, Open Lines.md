@@ -2714,7 +2714,7 @@ Well, all right. Well, I look. All I can say is, send me a photograph of this th
 Okay.
 
 [03:27:23] Art Bell:  
-All right. Thank you. I-I I have no comment to make on that beyond, if I get a picture and I'd lay that one out as about fifty-fifty, maybe sixty-forty against. But if I get a picture, believe me, we'll talk. And I certainly was not aware, but I would not be surprised. But they auction things off. The government more than once. In fact, I've seen sixty minutes pieces where the government auctions off. F-16s in pieces, you know that kind of thing. People put together. It's incredible, actually. West of the Rockies, you're on the air.
+All right. Thank you. I-I I have no comment to make on that beyond, if I get a picture and I'd lay that one out as about 50-50, maybe 60-40 against. But if I get a picture, believe me, we'll talk. And I certainly was not aware, but I would not be surprised. But they auction things off. The government more than once. In fact, I've seen sixty minutes pieces where the government auctions off. F-16s in pieces, you know that kind of thing. People put together. It's incredible, actually. West of the Rockies, you're on the air.
 
 [03:28:11] Caller 29 (Mike):  
 Hi, Art. This is Mike in the Pacific Northwest.
