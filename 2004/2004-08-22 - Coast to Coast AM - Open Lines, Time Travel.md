@@ -1243,7 +1243,7 @@ Well, I went out and got in the bus, and I'd never ridden in a bus in my life.
 Yes, sir.
 
 [01:53:16] Caller 18 (Chris):  
-Public bus. It was four in the morning.
+Public bus. It was 4 in the morning.
 
 [01:53:18] Art Bell:  
 Yes, sir.

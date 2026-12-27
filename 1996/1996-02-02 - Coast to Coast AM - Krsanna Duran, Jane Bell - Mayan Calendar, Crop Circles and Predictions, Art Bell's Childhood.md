@@ -3379,7 +3379,7 @@ Oh yes, Art's really got a good show there.
 All right, well listen, bless your heart, sir. You're out there in the truck most times, huh?
 
 [02:48:24] Caller 42:  
-Oh yeah, every night. Like I say, I run Chicago at night from seven to seven o'clock at night till three thirty in the morning. So.
+Oh yeah, every night. Like I say, I run Chicago at night from seven to seven o'clock at night till 3:30 in the morning. So.
 
 [02:48:30] Art Bell:  
 Oh, I see. When you say "run Chicago," that means you're back and forth between Milwaukee and Chicago.

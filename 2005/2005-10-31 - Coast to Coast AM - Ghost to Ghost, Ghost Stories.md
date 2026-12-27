@@ -2425,7 +2425,7 @@ I got one that's a little different approach, and I'm going to speed it up as qu
 All right, please.
 
 [02:21:35] Caller 30:  
-About four years ago, I was with this girl who came from a very broken home. Her mother was killed in a car accident. Her father abused her, so she was kind of off balance. And I didn't realize that she was off balance until we moved in together. But in the middle of the night, going on three, four in the morning, I had to get up and be at work at six in the morning.
+About four years ago, I was with this girl who came from a very broken home. Her mother was killed in a car accident. Her father abused her, so she was kind of off balance. And I didn't realize that she was off balance until we moved in together. But in the middle of the night, going on three, four in the morning, I had to get up and be at work at 6 in the morning.
 
 [02:21:57] Art Bell:  
 Yes.

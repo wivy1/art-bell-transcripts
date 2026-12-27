@@ -1795,7 +1795,7 @@ Oh, I don't know. I think there's probably some Canadian officials who probably 
 I bet that's right.
 
 [02:19:54] Caller 18:  
-And I'm one of the believers that that I've had an experience that that is worth sharing. Back in 1989, December, I was visited by two grays. It happened at three in the morning, and I was sleeping at the time. There was something that came through my window, and while I was sleeping, actually, I groggily felt something in the room. And as I turned over and looked to my left, there was two small beings standing next to me on my left.
+And I'm one of the believers that that I've had an experience that that is worth sharing. Back in 1989, December, I was visited by two grays. It happened at 3 in the morning, and I was sleeping at the time. There was something that came through my window, and while I was sleeping, actually, I groggily felt something in the room. And as I turned over and looked to my left, there was two small beings standing next to me on my left.
 
 [02:20:31] Art Bell:  
 You're sure this was not a dream?

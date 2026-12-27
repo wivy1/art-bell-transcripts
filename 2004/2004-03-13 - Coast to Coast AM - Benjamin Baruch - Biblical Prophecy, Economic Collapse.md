@@ -2719,7 +2719,7 @@ So this is a self-published deal.
 Actually, it was published by a very wealthy businessman. I wrote it as a manuscript, thinking I would merely give it to my friends and family. A very wealthy friend took the manuscript on vacation to Hawaii. His wife began reading it at nine o'clock.
 
 [02:43:18] Benjamin Baruch:  
-They stayed up all night and finished it at eight in the morning. And they're in their sixties. And if you can imagine a book that would keep a 60-year-old couple up pulling an all-nighter, that's this book.
+They stayed up all night and finished it at 8 in the morning. And they're in their sixties. And if you can imagine a book that would keep a 60-year-old couple up pulling an all-nighter, that's this book.
 
 [02:43:32] Art Bell:  
 Well, that's pretty unusual, all right. And I assume that it's available then through your website, right?

@@ -1538,7 +1538,7 @@ Well, I hate to admit but I catch myself doing this many times. The night of the
 Oh really?
 
 [01:46:05] Lyn Buchanan:  
-And you know, it never seems to dawn on me that we have a remote viewer in the house, and maybe I could find out why. And sure enough, I didn't. So the morning of the tenth, I started off for New York. I was supposed to get there at two in the afternoon. Because planes kept breaking down, I finally wound up on five planes that broke down in the process of getting there.
+And you know, it never seems to dawn on me that we have a remote viewer in the house, and maybe I could find out why. And sure enough, I didn't. So the morning of the tenth, I started off for New York. I was supposed to get there at 2 in the afternoon. Because planes kept breaking down, I finally wound up on five planes that broke down in the process of getting there.
 
 [01:46:33] Art Bell:  
 Five planes?

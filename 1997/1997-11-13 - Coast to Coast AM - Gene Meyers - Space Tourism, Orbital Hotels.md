@@ -1817,7 +1817,7 @@ Well, I used to work graveyard and second shift for probably 15 of the last 20 y
 Boy, me too.
 
 [03:06:42] Gene Meyers:  
-The hours. I just. I never did. The worst jobs I've ever had were the ones that paid the most, but I had to be there at seven in the morning. I killed to be able to get back on night shift after those.
+The hours. I just. I never did. The worst jobs I've ever had were the ones that paid the most, but I had to be there at 7 in the morning. I killed to be able to get back on night shift after those.
 
 [03:06:52] Art Bell:  
 Ah, exactly. So, east of the Rockies, you're on the air with Gene Meyers. Good morning.

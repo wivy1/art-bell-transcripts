@@ -2587,7 +2587,7 @@ A definite maybe.
 A definite maybe.
 
 [03:15:21] Caller 36 (Joe):  
-Well, okay. All right. Is there? Do you have a satellite dish station I can pick up after five a.m.
+Well, okay. All right. Is there? Do you have a satellite dish station I can pick up after 5 a.m.
 
 [03:15:29] Art Bell:  
 Yeah, do you have a satellite dish?

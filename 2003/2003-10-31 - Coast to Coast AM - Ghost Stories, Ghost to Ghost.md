@@ -187,7 +187,7 @@ He died on a Wednesday night.
 Yes.
 
 [00:13:27] Caller 1 (Virginia):  
-At midnight, I found him actually at one a.m. on a Thursday, he had been in the water for a couple hours. I left that Friday, and he was not identified until that Friday when the local paper had a huge article on the front page with his physical description and all that kind of you know.
+At midnight, I found him actually at 1 a.m. on a Thursday, he had been in the water for a couple hours. I left that Friday, and he was not identified until that Friday when the local paper had a huge article on the front page with his physical description and all that kind of you know.
 
 [00:13:55] Art Bell:  
 And his name was indeed Michael.

@@ -2421,7 +2421,7 @@ Let me see. It'll be on the second. It'll be on the second. So yeah, it'd be a w
 Yeah, I might be there. Might see you.
 
 [02:25:11] Art Bell:  
-All right, my friend. Okay. Thank you. I'll be in St. Louis. Let's see. I'll be in St. Louis at one. I'm sorry. Twelve fourteen in the afternoon.
+All right, my friend. Okay. Thank you. I'll be in St. Louis. Let's see. I'll be in St. Louis at one. I'm sorry. 12:14 in the afternoon.
 
 [02:25:20] Caller 36 (Mike):  
 Uh huh.
