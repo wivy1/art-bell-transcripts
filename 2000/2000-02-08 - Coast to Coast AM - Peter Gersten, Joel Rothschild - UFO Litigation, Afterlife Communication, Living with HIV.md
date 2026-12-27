@@ -272,7 +272,7 @@ That was good.
 So he didn't stop me, and he was receptive. And I even brought in Roswell. I said, "We're not looking for an object that crashed 52 years ago in a place in New Mexico," and he smiled a little bit at that. I said, "We're looking for an object that's seen almost every month, and as recently as two weeks ago, and that wasn't in my papers either. As recently as two weeks ago in Illinois.
 
 [00:24:53] Art Bell:  
-Well, you know, Peter, you've got airline pilots, seven forty-seven pilots, if you need them. You've got policemen in the state of Illinois, if you need them. You have really significant professional witnesses, and I don't see how they can stand up to that. And it almost sounds like they don't want to stand up to it.
+Well, you know, Peter, you've got airline pilots, 747 pilots, if you need them. You've got policemen in the state of Illinois, if you need them. You have really significant professional witnesses, and I don't see how they can stand up to that. And it almost sounds like they don't want to stand up to it.
 
 [00:25:22] Peter Gersten:  
 Well, you know,

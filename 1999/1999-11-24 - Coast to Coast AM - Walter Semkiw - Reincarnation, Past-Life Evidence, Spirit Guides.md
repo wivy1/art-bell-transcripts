@@ -313,34 +313,34 @@ I just wanted to comment on the EgyptAir disaster. It's quite interesting how th
 Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so we're soft pedaling everything.
 
 [00:33:01] Caller 4 (Eric):  
-But when I read that book about that free fall, about that the jet, the seven six seven that made a landing without any power.
+But when I read that book about that free fall, about that the jet, the 767 that made a landing without any power.
 
 [00:33:07] Art Bell:  
 Yes.
 
 [00:33:09] Caller 4 (Eric):  
-Reading it, it gave me some insight as to how the aircraft functions, and it indicated that without the engines, control of rudder would be next to the control surfaces would be next to impossible. Well, the
+Reading it, it gave me some insight as to how the aircraft functions, and it indicated that without the engines, control of rudder would be next to- the control surfaces would be next to impossible. At least that's the impression I got.
 
-[00:33:22] Art Bell:  
-Seven the seven six seven that actually glided to a landing up there in your country.
+[00:33:21] Art Bell:  
+Well, the seven- the 767 that actually glided to a landing up there in your country.
 
 [00:33:26] Caller 4 (Eric):  
-Yeah,
+Yeah. North of where I live.
 
-[00:33:27] Art Bell:  
-North of where I live. You've got to you've got to understand that was it close to you?
+[00:33:28] Art Bell:  
+You've got to- you've got to understand that- was it close to you?
 
 [00:33:31] Caller 4 (Eric):  
 Oh yeah, just north of where I am.
 
 [00:33:32] Art Bell:  
-I mean, that's an amazing story. The guy was at I don't know 40 some thousand feet, lost both engines, and actually managed to glide a seven six seven, which ought to be more like a rock.
+I mean, that's an amazing story. The guy was at I don't know 40 some thousand feet, lost both engines, and actually managed to glide a 767, which ought to be more like a rock,
 
 [00:33:44] Caller 4 (Eric):  
-Oh yeah,
+Oh yeah.
 
 [00:33:44] Art Bell:  
-A safe landing, and everybody lived.
+into a safe landing, and everybody lived.
 
 [00:33:47] Caller 4 (Eric):  
 Yeah,

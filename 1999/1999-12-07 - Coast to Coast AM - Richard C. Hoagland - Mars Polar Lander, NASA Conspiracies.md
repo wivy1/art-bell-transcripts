@@ -1448,7 +1448,7 @@ That is so complicated. In my opinion, based on our research for the last month,
 Egyptian military officers.
 
 [01:54:57] Richard C. Hoagland:  
-You got it. It was cut down 33 minutes after leaving JFK. But the actual physics of what happened to it, which we have been publishing in increments on the website, is most remarkable. The most remarkable thing of all, I tested this on Saturday with I'm sorry Sunday with a commercial 767 captain in my audience. He agreed with me. There is no way that aircraft could have magically climbed without engines over 2 miles from below 16,400 feet up to 24,000 feet. Something incredibly interesting happened to that vehicle, and unfortunately, all those people died because of it. And in a future program, when we have a few more facts, and we have the offer of a seven six seven simulator to Enterprise to actually check out some of our ideas,
+You got it. It was cut down 33 minutes after leaving JFK. But the actual physics of what happened to it, which we have been publishing in increments on the website, is most remarkable. The most remarkable thing of all, I tested this on Saturday with I'm sorry Sunday with a commercial 767 captain in my audience. He agreed with me. There is no way that aircraft could have magically climbed without engines over 2 miles from below 16,400 feet up to 24,000 feet. Something incredibly interesting happened to that vehicle, and unfortunately, all those people died because of it. And in a future program, when we have a few more facts, and we have the offer of a 767 simulator to Enterprise to actually check out some of our ideas,
 
 [01:55:45] Art Bell:  
 Yes,

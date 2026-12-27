@@ -1389,7 +1389,7 @@ But I don't think that all the machines will go away. I think that increasingly 
 That's true.
 
 [02:08:29] Howard Rheingold:  
-These devices have millions of parts in them, and each of these parts is vulnerable to failure. What they've done is they've simply studied what the mean time to failure is for every part in the 747, and then replace it before that mean time. So you've got a system that's very vulnerable, but there is a way of dealing with that danger and with that vulnerability, and it works remarkably well. You are in much more danger getting in your automobile and driving to the airport than you are in getting in a seven forty seven.
+These devices have millions of parts in them, and each of these parts is vulnerable to failure. What they've done is they've simply studied what the mean time to failure is for every part in the 747, and then replace it before that mean time. So you've got a system that's very vulnerable, but there is a way of dealing with that danger and with that vulnerability, and it works remarkably well. You are in much more danger getting in your automobile and driving to the airport than you are in getting in a 747.
 
 [02:09:03] Art Bell:  
 Just as a matter of interest, Howard, if they know that, right?

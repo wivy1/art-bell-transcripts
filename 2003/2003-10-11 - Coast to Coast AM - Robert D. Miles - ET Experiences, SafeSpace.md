@@ -436,7 +436,7 @@ Oh, not only do you wonder, you begin to worry because in our case, we were runn
 Right.
 
 [00:49:23] Robert D. Miles:  
-You know, of course, we had a little bit, but we were getting pretty low by the time we saw seven forty seven coming in over our head, and landing there in the clouds because the island was a little bit obscured.
+You know, of course, we had a little bit, but we were getting pretty low by the time we saw 747 coming in over our head, and landing there in the clouds because the island was a little bit obscured.
 
 So it was quite a feeling to make a landfall after making that voyage.
 

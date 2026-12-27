@@ -277,7 +277,7 @@ So in other words, yeah, they said it almost broke the sound barrier. So there's
 It was a power dive with the engines full on operating normally.
 
 [00:24:29] Art Bell:  
-Is there no way for the pilot to take a seven six seven and disable it from the computer and fly it?
+Is there no way for the pilot to take a 767 and disable it from the computer and fly it?
 
 [00:24:37] Richard C. Hoagland:  
 Well, remember you're dealing now with what are called fly-by-wire systems, meaning you don't fly them mechanically, you don't fly them with wires.
@@ -286,7 +286,7 @@ Well, remember you're dealing now with what are called fly-by-wire systems, mean
 Yeah, but some sort of essential emergency override bypassing the.
 
 [00:24:49] Richard C. Hoagland:  
-We are in the process. This is why I didn't want to really get into this too much tonight. We're in the process of investigating with those folks who know the avionics on the seven six seven. Right. Exactly the modality, how this might be done. We have additional information, and I think Mike talked to you this afternoon that indicates that there may have been an outside electronic attack on this aircraft, and we think we can substantiate that.
+We are in the process. This is why I didn't want to really get into this too much tonight. We're in the process of investigating with those folks who know the avionics on the 767. Right. Exactly the modality, how this might be done. We have additional information, and I think Mike talked to you this afternoon that indicates that there may have been an outside electronic attack on this aircraft, and we think we can substantiate that.
 
 [00:25:12] Art Bell:  
 All right, then I'll tell you what. We'll leave it there, Richard. And when you get more on that, I will expect more from you.

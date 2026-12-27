@@ -2666,7 +2666,7 @@ And probably it is just blowing apart. But you know, if you're of a sort of a an
 Uh huh. Well, obviously, he goes on to say at the end, if it could be, then it obviously puts the possibility of UFOs in certainly a different light.
 
 [03:06:21] Seth Shostak:  
-It could, as I say, there have been you know efforts to look for what you might call artifacts or sort of some sort of evidence of super duper engineering projects. I mean, a UFO is never much bigger than a seven forty-seven or something.
+It could, as I say, there have been you know efforts to look for what you might call artifacts or sort of some sort of evidence of super duper engineering projects. I mean, a UFO is never much bigger than a 747 or something.
 
 [03:06:37] Art Bell:  
 That's right,
