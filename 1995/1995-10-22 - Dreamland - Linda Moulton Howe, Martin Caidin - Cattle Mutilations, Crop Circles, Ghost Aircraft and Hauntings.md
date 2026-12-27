@@ -470,7 +470,7 @@ I got a good one for you. And the person, we have a judge, Judge Ken Bacon from 
 Yes, of course.
 
 [00:49:23] Martin Caidin:  
-It's a one eight hundred seven seven seven thirty four fifty four. Just one more time: one eight hundred, triple seven, thirty four, fifty four. That business out of the way right now.
+It's a 1-800-777-3454. Just one more time: 1-800-777-3454. That business out of the way right now.
 
 [00:49:37] Art Bell:  
 All right.
@@ -616,7 +616,7 @@ We saw a disc that was glowing during the day, and it seemed to be transparent t
 Makes sense.
 
 [01:05:14] Martin Caidin:  
-So that's why I tried that. If you want me to come back with you and do a UFO one, I will. I like once more just to tell our listeners that the number the call to call for copies of Ghosts in the Air is one eight hundred seven seven seven thirty four fifty four, and they're just about sold out on the first big printing, and they're going great guns on the rest of it.
+So that's why I tried that. If you want me to come back with you and do a UFO one, I will. I like once more just to tell our listeners that the number the call to call for copies of Ghosts in the Air is 1-800-777-3454, and they're just about sold out on the first big printing, and they're going great guns on the rest of it.
 
 [01:05:38] Art Bell:  
 Well, I can imagine why.
@@ -1321,7 +1321,7 @@ If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which featu
 All right, there you are, and we are going to now ask Martin to again. His book is Ghosts of the Air, and I'd like him to be able to give the number again. So give the number again, Martin.
 
 [01:59:52] Martin Caidin:  
-Right, that one eight hundred seven seven seven thirty four fifty four.
+Right, that 1-800-777-3454.
 
 [01:59:59] Art Bell:  
 How much? How much?

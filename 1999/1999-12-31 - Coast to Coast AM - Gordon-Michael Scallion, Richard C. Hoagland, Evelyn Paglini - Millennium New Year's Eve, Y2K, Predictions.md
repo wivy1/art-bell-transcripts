@@ -5135,7 +5135,7 @@ Yes, an ice fog.
 Uh huh. We had to call the fire station and ask.
 
 [05:03:51] Art Bell:  
-50 below zero is unreasonably cold. Why would a person, most Americans would ask, choose to live in a place where it gets to be fifty below zero?
+50 below zero is unreasonably cold. Why would a person, most Americans would ask, choose to live in a place where it gets to be 50 below zero?
 
 [05:04:01] Caller 42:  
 I don't know. I was just born here. I don't know.

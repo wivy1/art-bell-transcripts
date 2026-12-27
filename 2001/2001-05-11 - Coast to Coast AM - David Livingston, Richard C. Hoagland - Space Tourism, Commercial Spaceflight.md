@@ -1736,7 +1736,7 @@ So remember, if you're now in total darkness down there, all right? So you would
 That's right.
 
 [02:23:53] Richard C. Hoagland:  
-But if you were looking in the infrared, and the average temperature is seventy, eighty, ninety below zero, and you had something warm, it would stand out like a searchlight on the infrared satellite.
+But if you were looking in the infrared, and the average temperature is 70, 80, 90 below zero, and you had something warm, it would stand out like a searchlight on the infrared satellite.
 
 [02:24:04] Art Bell:  
 Absolutely.

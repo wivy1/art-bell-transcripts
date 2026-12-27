@@ -1219,7 +1219,7 @@ And how cold was it outside?
 Oh, minus twenty or so.
 
 [01:11:59] Art Bell:  
-Minus twenty below zero.
+Minus 20 below zero.
 
 [01:12:01] Caller 12 (Trish):  
 Celsius.

@@ -1544,13 +1544,13 @@ Wise choice.
 Yes, it's about time.
 
 [01:53:35] Art Bell:  
-What about at 30 miles now? If you take a like you know a 757 or 747 a trip to Europe, you get up pretty high and you know like I'm trying to remember now, but about 38,000, 39,000 feet, they display the temperature for you and it goes down to like. Oh, I've seen it at sixty below zero.
+What about at 30 miles now? If you take a like you know a 757 or 747 a trip to Europe, you get up pretty high and you know like I'm trying to remember now, but about 38,000, 39,000 feet, they display the temperature for you and it goes down to like. Oh, I've seen it at 60 below zero.
 
 [01:53:59] Brian Walker:  
-Oh yeah, it gets you know, and whenever I was up in the MiG, for instance, it was you know it was probably a hundred degrees.
+Oh yeah, it gets you know, and whenever I was up in the MiG, for instance, it was you know it was probably 100 degrees.
 
 [01:54:04] Art Bell:  
-Hundred below zero. Okay, well, but up at 30 miles, what's the temperature liable to be?
+100 below zero. Okay, well, but up at 30 miles, what's the temperature liable to be?
 
 [01:54:09] Brian Walker:  
 Really, really cold.
@@ -1559,10 +1559,10 @@ Really, really cold.
 Well, how really cold?
 
 [01:54:12] Brian Walker:  
-Oh, I probably in that minus hundred degree range. I mean,
+Oh, I probably in that minus 100 degree range. I mean,
 
 [01:54:17] Art Bell:  
-Hundred below zero. Okay. Well, yeah, hundred below zero. So how the question is obviously how are you going to protect yourself from 100 degrees below zero? I mean, with the wind chill factor, my God.
+100 below zero. Okay. Well, yeah, 100 below zero. So how the question is obviously how are you going to protect yourself from 100 degrees below zero? I mean, with the wind chill factor, my God.
 
 [01:54:27] Brian Walker:  
 Well, the capsule itself is a composite structure. It's a capsule. It's all composite, carbon fiber, Kevlar, epoxy, with a kind of a ceramic type paint. I don't have to worry too much. Actually, I really don't have to worry about frictional heating because there again, I'm not going to be traveling anywhere near orbital velocity. However, the duration of the flight is so short that the cumulative effect of both frictional heating or exterior temperature will not have long enough time. For instance, some of the questions I've had, like you know, am I worried about possibly the parachute freezing into a solid block? And it's like, well, no, because first of all, I won't be up long enough in those conditions, and then secondly, the heat that comes off the there's eight little rocket motors in the nose of the capsule, every 45 degrees pointing out, and they're controlled by a pretty simple gyroscopic system that just. And what happens is, instead of firing them individually each time the rocket begins to tip, there's a little lag time in the time that the gyroscope detects the movement and sends a signal to it, and then of course there can be a not real consistently perfect pulse of that rocket motor. So I'm going to actually run those rockets the entire duration; they'll be running equally, and then I will moderate them slightly whenever the rocket begins to tip.

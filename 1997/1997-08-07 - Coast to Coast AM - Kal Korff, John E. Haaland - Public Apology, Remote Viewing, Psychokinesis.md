@@ -2318,7 +2318,7 @@ Four eight eight.
 Yeah.
 
 [03:07:31] Art Bell:  
-Starting all over again: one eight eight eight, four eight eight, three two zero six.
+Starting all over again: 1-888-488-3206.
 
 [03:07:42] John E. Haaland:  
 That's right.

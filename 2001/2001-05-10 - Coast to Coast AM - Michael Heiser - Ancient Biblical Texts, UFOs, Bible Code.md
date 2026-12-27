@@ -1826,7 +1826,7 @@ No, not that I know of. But I just took, I took great interest in it. You know, 
 It is very interesting, and I would love to know what they found in those core samples, wouldn't you?
 
 [02:54:37] Caller 15 (Paul):  
-Yeah, yeah, yeah, I would. They, well, they watch it very closely, I guess. We, I know we've had several trucks go down there and pick it up, and it's all at twenty below zero. They're real particular about the temperature and everything.
+Yeah, yeah, yeah, I would. They, well, they watch it very closely, I guess. We, I know we've had several trucks go down there and pick it up, and it's all at 20 below zero. They're real particular about the temperature and everything.
 
 [02:54:55] Art Bell:  
 Oh, I bet they are.

@@ -958,7 +958,7 @@ And so
 You move them aside when you open it up.
 
 [00:56:57] Art Bell:  
-So you're telling me it'll stay at a constant fifty some odd degrees.
+So you're telling me it'll stay at a constant 50 some odd degrees.
 
 [00:57:00] Lia Marie Danks:  
 Yeah, that's the temperature in the ground. Of course, in the winter it'll be a lot colder. You probably won't need to use it, but you know there's a lot of parts of this country that don't have bitter winters, and keeping food cool and food poisoning is going to be you know an issue. I think waterborne poisoning, you know, and dysentery will be a bigger problem. But yeah, you can kill yourself with bad water, bad food, pretty easily, and you just really need to read some information about all of this.

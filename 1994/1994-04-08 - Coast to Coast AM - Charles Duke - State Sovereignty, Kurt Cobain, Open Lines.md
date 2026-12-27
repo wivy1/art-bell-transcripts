@@ -2006,7 +2006,7 @@ Let me see. However, KKOH in Reno gets it.
 What's the numbers on that?
 
 [02:22:38] Art Bell:  
-Seven eighty on the dial.
+780 on the dial.
 
 [02:22:39] Caller 27:  
 And do they take it at seven between seven and nine on Sundays?

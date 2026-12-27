@@ -2382,7 +2382,7 @@ All right.
 Can you give me your fax number?
 
 [02:04:03] Art Bell:  
-Area code seven zero two, seven two seven, eight four nine nine.
+Area code 702-727-8499.
 
 [02:04:10] Caller 21 (Mark):  
 Okay, and one other thing I wanted to say about the Roswell, Art's part.

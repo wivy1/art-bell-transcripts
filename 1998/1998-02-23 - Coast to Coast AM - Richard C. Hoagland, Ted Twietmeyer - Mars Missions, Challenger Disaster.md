@@ -659,7 +659,7 @@ Two two two, seven nine seven six.
 Okay,
 
 [00:39:30] Richard C. Hoagland:  
-John Holliman. John Holliman at CNN in Atlanta, area code four zero four, six eight one, three five seven eight.
+John Holliman. John Holliman at CNN in Atlanta, area code 404-681-3578.
 
 [00:39:41] Art Bell:  
 Okay, this is something everybody can do.

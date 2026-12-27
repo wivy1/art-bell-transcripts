@@ -2530,7 +2530,7 @@ You can either go to our website at `www.odysseylink.net`. Right. Tells you wher
 Right.
 
 [03:00:24] Jonathan Reed:  
-Or for those of you who don't have a computer, you can call one eight hundred nine zero five eighty three sixty seven.
+Or for those of you who don't have a computer, you can call 1-800-905-8367.
 
 [03:00:35] Art Bell:  
 That's 1-800-905-8367. All right, Doctor, you were shot.

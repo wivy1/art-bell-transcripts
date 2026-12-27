@@ -1280,7 +1280,7 @@ Everybody that signs up tonight, we will actually give for your first year. We'l
 One more time.
 
 [01:24:18] Sean David Morton:  
-888-452-7999. So it's triple eight four fifty two, seven triple nine.
+888-452-7999. So it's 888-452-7999.
 
 [01:24:27] Art Bell:  
 All right, is that available now?

@@ -2802,7 +2802,7 @@ Yeah, it is. You can tell it's him to the core.
 [02:58:34] Art Bell:  
 Yeah, that's it. It really is to the core. All right, sir. Thank you. No, I believe that. I used to think Charlie was actually trying to do damage to the Democrats with his rhetoric, and one might imagine that. But no, I'll tell you, it's the truth. He believes, incredibly as it may seem, what he mouths.
 
-We're going to break here at the bottom of the hour. I want one more call from a listener to KDXU in St. George, Utah, which slipped in as an affiliate, eight ninety on the dial, big signal, on the west of the Rockies line, 1-800-618-8255.
+We're going to break here at the bottom of the hour. I want one more call from a listener to KDXU in St. George, Utah, which slipped in as an affiliate, 890 on the dial, big signal, on the west of the Rockies line, 1-800-618-8255.
 
 [02:59:48] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.

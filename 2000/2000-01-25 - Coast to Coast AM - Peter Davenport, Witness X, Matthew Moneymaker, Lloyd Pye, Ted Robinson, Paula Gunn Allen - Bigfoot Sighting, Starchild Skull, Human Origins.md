@@ -518,7 +518,7 @@ I mean, I would try. Let me give you an example. For example, in Alaska, I was i
 Wow.
 
 [00:34:43] Art Bell:  
-So they would see something, but they might well regard it as a bear or something, or perhaps even a person. But search and rescue is usually in Alaska or the Yukon, looking in very desolate areas where, if there is a person out there, at risk of their lives because it's like seventy below zero or you know something like that. So you might imagine a few reports like that. Of course, you might imagine they don't report that kind of thing, too.
+So they would see something, but they might well regard it as a bear or something, or perhaps even a person. But search and rescue is usually in Alaska or the Yukon, looking in very desolate areas where, if there is a person out there, at risk of their lives because it's like 70 below zero or you know something like that. So you might imagine a few reports like that. Of course, you might imagine they don't report that kind of thing, too.
 
 [00:35:12] Matthew Moneymaker:  
 Well, let me ask you: Does the the agencies that that have that that would employ them for search and rescue, do they? You're saying they just go out looking and seeing if they can find people who need help, or they respond?

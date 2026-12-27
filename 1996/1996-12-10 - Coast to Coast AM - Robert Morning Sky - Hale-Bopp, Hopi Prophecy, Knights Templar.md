@@ -626,13 +626,13 @@ Okay, how do they get it?
 Easiest way is to give us a phone call. My family is always here. We have a message machine. Should we not be awake? Give us a call. It's area code 602-404-8050 or area code 602-404-8094. So they have two lines that they can give us the call in case either one is busy. And my daughters would be happy to send them information or give them updates on all these newest releases. I'm working right now on an audio tape on specifically the Hale-Bopp Companion, in which we try to sum up some of the prophecies that we've been talking about this evening, and we provide a transcript with the sources, reference material where they can look up some of these Hopi prophecies. They can you know take a look at them and see if they have a different decipherment and see what they can do with the information.
 
 [01:33:07] Art Bell:  
-All right, for my own good and yours, I need to give these numbers again. Correct me if I got it wrong. Area code six zero two, four zero four, eight zero five zero. That's number one, right?
+All right, for my own good and yours, I need to give these numbers again. Correct me if I got it wrong. Area code 602-404-8050. That's number one, right?
 
 [01:33:21] Robert Morning Sky:  
 That's correct.
 
 [01:33:22] Art Bell:  
-All right. Phone number two is area code six zero two, four zero four, eight zero nine four.
+All right. Phone number two is area code 602-404-8094.
 
 [01:33:31] Robert Morning Sky:  
 That's correct.

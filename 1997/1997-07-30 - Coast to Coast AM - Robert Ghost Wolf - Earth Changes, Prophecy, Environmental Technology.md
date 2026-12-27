@@ -537,7 +537,7 @@ Okay, so then they can just go right to the Wolf Lodge site.
 Yep, right from your site. They can.
 
 [01:35:47] Robert Ghost Wolf:  
-They can call us at five zero nine. Wait a minute. Five zero nine four six five one six zero six.
+They can call us at five zero nine. Wait a minute. 509-465-1606.
 
 [01:35:56] Art Bell:  
 What is the name of your manuscript?

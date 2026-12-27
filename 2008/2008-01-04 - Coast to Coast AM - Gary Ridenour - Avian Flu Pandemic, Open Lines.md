@@ -1274,7 +1274,7 @@ Well, that's why you have to be a black hole in the night. Okay. In other words,
 You personally, doctor, would you protect yourself with you know lethal weapons?
 
 [01:47:51] Gary C. Ridenour:  
-If it got down to it, if it was to save my family, I would be forced. Yes, I would do it. Our problem is that we have so many people in this country that have never even shot a BB gun in their life. Well, my sons went through scouts; they can throw tomahawk and knife, shoot bow and arrow, black powder rifles, sleep up in the mountains when it's twenty below zero. But unfortunately, the most of the U.S. population has no experience like that. And that's
+If it got down to it, if it was to save my family, I would be forced. Yes, I would do it. Our problem is that we have so many people in this country that have never even shot a BB gun in their life. Well, my sons went through scouts; they can throw tomahawk and knife, shoot bow and arrow, black powder rifles, sleep up in the mountains when it's 20 below zero. But unfortunately, the most of the U.S. population has no experience like that. And that's
 
 [01:48:22] Art Bell:  
 That brings up an interesting question: this virus would it spread more readily in warm areas than in cold areas? For example, you're up north in Nevada; it's kind of cold up there. Would that slow the spread of it?

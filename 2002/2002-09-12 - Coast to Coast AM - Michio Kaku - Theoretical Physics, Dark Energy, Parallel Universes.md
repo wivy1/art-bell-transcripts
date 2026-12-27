@@ -653,7 +653,7 @@ That's right. So he says that if you could take a microwave oven and heat the co
 Yes.
 
 [01:08:44] Michio Kaku:  
-And remember, a supernova is only one trillion or so degrees.
+And remember, a supernova is only 1 trillion or so degrees.
 
 [01:08:47] Art Bell:  
 Right.

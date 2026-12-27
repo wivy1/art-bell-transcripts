@@ -2485,7 +2485,7 @@ Anchorage, and how cold is it?
 Well, over here on the east side, it's about 22 below right now. That's without the wind.
 
 [02:23:14] Art Bell:  
-Actually twenty two below zero.
+Actually 22 below zero.
 
 [02:23:17] Caller 33:  
 Yes.

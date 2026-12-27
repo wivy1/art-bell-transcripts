@@ -715,7 +715,7 @@ Really?
 New station came in loud and clear last night.
 
 [00:54:34] Art Bell:  
-Oh yes. All right. Thank you. Six sixty on the dial in Window Rock, and I guess he was just excited to be on the air to get through. That is our station, right in the middle of the, actually in the capital of the Navajo Nation, KTNN, Window Rock, Arizona. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, go on. West of the Rockies, you're on the air. Good morning.
+Oh yes. All right. Thank you. 660 on the dial in Window Rock, and I guess he was just excited to be on the air to get through. That is our station, right in the middle of the, actually in the capital of the Navajo Nation, KTNN, Window Rock, Arizona. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, go on. West of the Rockies, you're on the air. Good morning.
 
 [00:54:59] Caller 14 (Cindy):  
 Hi, Art. This is Cindy in Anchorage. Hello. Yeah, we had a pretty good shaker today.

@@ -1749,10 +1749,10 @@ Mr. Bell, this is Dixon, Illinois. I'm listening to Sterling WSDR.
 WSDR, yes.
 
 [01:33:23] Caller 18:  
-We have twenty below zero without a winter pattern.
+We have 20 below zero without a winter pattern.
 
 [01:33:29] Art Bell:  
-Oh my gosh! Lucky you. Twenty below zero, and you know what else is beginning to happen? That's very threatening. I mean, electrical power is beginning to be threatened. Yes,
+Oh my gosh! Lucky you. 20 below zero, and you know what else is beginning to happen? That's very threatening. I mean, electrical power is beginning to be threatened. Yes,
 
 [01:33:42] Caller 18:  
 Our power is often on and out.

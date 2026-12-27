@@ -965,7 +965,7 @@ I'd like to touch three subjects real quick. First one is conversion from centig
 Okay.
 
 [00:39:32] Caller 15:  
-Very simple. All headband. Take your centigrade. Multiply times two. Add thirty. That'll give you an error factor between zero and a hundred degrees of Fahrenheit, to no more than 5 degrees.
+Very simple. All headband. Take your centigrade. Multiply times two. Add thirty. That'll give you an error factor between 0 and 100 degrees of Fahrenheit, to no more than 5 degrees.
 
 [00:39:49] Art Bell:  
 Okay. And

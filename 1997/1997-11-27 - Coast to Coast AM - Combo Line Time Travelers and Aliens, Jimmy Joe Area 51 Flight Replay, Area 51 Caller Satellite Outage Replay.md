@@ -4534,7 +4534,7 @@ Well, I recorded that original incident and I played it many times, searching fo
 So have I.
 
 [03:05:57] Caller 40:  
-And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November 7th. Yeah. My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some twenty odd, thirty odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
+And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November 7th. Yeah. My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some 20 odd, 30 odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
 
 [03:06:41] Art Bell:  
 The lovely Martha.

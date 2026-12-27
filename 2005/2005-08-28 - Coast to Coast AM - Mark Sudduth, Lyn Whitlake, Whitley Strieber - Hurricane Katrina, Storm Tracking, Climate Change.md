@@ -299,7 +299,7 @@ Oh boy, we're going to know. We're going to know. I think when the center of thi
 Right?
 
 [00:34:35] Mark Sudduth:  
-And a fifteen or so degree change in angle, and it hit Punta Gorda, changing their lives forever. So
+And a 15 or so degree change in angle, and it hit Punta Gorda, changing their lives forever. So
 
 [00:34:41] Art Bell:  
 That's correct.
