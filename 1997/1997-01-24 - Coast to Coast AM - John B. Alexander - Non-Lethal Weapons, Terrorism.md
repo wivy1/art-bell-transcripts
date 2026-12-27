@@ -1644,7 +1644,7 @@ And I had some trouble getting them, but I got the exact figures down to the pen
 Mm-hmm.
 
 [02:54:38] Caller 17:  
-And it was three trillion, two billion. And now it is five trillion, three hundred billion.
+And it was 3 trillion, 2 billion. And now it is 5 trillion, 300 billion.
 
 [02:54:48] Art Bell:  
 Do you understand the difference between the deficit and the debt?
@@ -1668,7 +1668,7 @@ You didn't hear what I said.
 Yes, I did.
 
 [02:55:19] Caller 17:  
-The beginning debt when he started, the debt has accrued two trillion since he's been in office.
+The beginning debt when he started, the debt has accrued 2 trillion since he's been in office.
 
 [02:55:26] Art Bell:  
 I understand.
@@ -1698,7 +1698,7 @@ Can I put it another way?
 You mean that’s not accurate?
 
 [02:55:55] Caller 17:  
-Well, can I put it this way? If you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue a trillion on the national debt?
+Well, can I put it this way? If you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue 1 trillion on the national debt?
 
 [02:56:10] Art Bell:  
 Go and take a look at the interest on the national debt and how that accrues, sir.

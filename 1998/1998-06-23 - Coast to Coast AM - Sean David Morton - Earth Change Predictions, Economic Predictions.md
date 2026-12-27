@@ -419,7 +419,7 @@ And we'll go back to what we're talking about. Okay, Japan, complete financial c
 Yeah, they got a lot of bad loans sitting there.
 
 [00:38:55] Sean David Morton:  
-Yeah, well, what happened was is the mob, the Japanese yakuza, borrowed about a trillion U.S. dollars from the Japanese economy and then just didn't pay it back, and that's and I mean that's a very simplified version of what was happening. But all the bad loans primarily went to organized crime, who basically just said, "Hell with you, we're not paying the money back." We talked about Clinton going to China. Okay, let's get into some Earth change stuff because this was very, very. This was primarily one of the reasons why I contacted you in the first place.
+Yeah, well, what happened was is the mob, the Japanese yakuza, borrowed about 1 trillion U.S. dollars from the Japanese economy and then just didn't pay it back, and that's and I mean that's a very simplified version of what was happening. But all the bad loans primarily went to organized crime, who basically just said, "Hell with you, we're not paying the money back." We talked about Clinton going to China. Okay, let's get into some Earth change stuff because this was very, very. This was primarily one of the reasons why I contacted you in the first place.
 
 [00:39:24] Art Bell:  
 Okay, I'm sure that you at least get reports what about what goes on my show. I have had a long series of guests that are predicting, including Hopi elders, including, Ed Dames, and oh God, I don't even want to list them all right now. Right, but they have been saying, watch July. July is going to begin a chain of events, and July is next week. So, what do you make out of that?

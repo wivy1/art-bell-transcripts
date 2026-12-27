@@ -170,7 +170,7 @@ Okay, it's about the money that people earn and put away.
 Yes.
 
 [00:19:07] Caller 4 (Andy):  
-In order to earn a dollar or create wealth, it ultimately must start by turning over the soil, digging for oil, digging out the gold, in order to create wealth. Now, the most money I ever made in a year was about twenty-five thousand Canadian, which is about twenty thousand American. And when I made that much money, I was able to eat good. I was able to go out on the weekend. I had a decent car to drive. You know, life wasn't too bad. You know, I couldn't go kangaroo hunting in Australia today and then skiing in the Swiss Alps tomorrow.
+In order to earn a dollar or create wealth, it ultimately must start by turning over the soil, digging for oil, digging out the gold, in order to create wealth. Now, the most money I ever made in a year was about 25,000 Canadian, which is about 20,000 American. And when I made that much money, I was able to eat good. I was able to go out on the weekend. I had a decent car to drive. You know, life wasn't too bad. You know, I couldn't go kangaroo hunting in Australia today and then skiing in the Swiss Alps tomorrow.
 
 [00:19:45] Art Bell:  
 I've got the idea, sir. We've got about 40 seconds.

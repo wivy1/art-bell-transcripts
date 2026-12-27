@@ -889,7 +889,7 @@ I never thought of it that way.
 Well, it just kind of works out that way. There's more politicians that are lawyers than probably everything else put together. But here, somebody comes to a country, says, "I'll deposit, you know, serious money if you will allow me to stay." Well, the bankers have their own lobbyists. The lobbyists talk to the lawyers. The lawyers talk to the politicians, and wonderful things happen.
 
 [01:03:46] Art Bell:  
-Yes. Well, now here's a question for you. You said how much money? $500 million to a billion somewhere.
+Yes. Well, now here's a question for you. You said how much money? $500 million to 1 billion somewhere.
 
 [01:03:52] Edmund Pankau:  
 Right. There's somewhere between $350 million to $1 billion plus. He's walking around with gold bars and as much as $10 million worth of diamonds.

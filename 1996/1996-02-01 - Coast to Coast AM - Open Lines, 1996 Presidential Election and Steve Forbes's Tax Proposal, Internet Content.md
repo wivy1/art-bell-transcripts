@@ -1985,10 +1985,10 @@ I actually ran some figures last night to figure out the flat tax.
 Right.
 
 [01:38:15] Caller 20 (Jim):  
-I used thirteen thousand for a married couple or couple, and $5,000 per.
+I used 13,000 for a married couple or couple, and $5,000 per.
 
 [01:38:22] Art Bell:  
-Thirteen thousand total income.
+13,000 total income.
 
 [01:38:24] Caller 20 (Jim):  
 No, thirteen as a deduction.
@@ -2113,7 +2113,7 @@ Understand that?
 Yes.
 
 [01:40:58] Caller 20 (Jim):  
-Left thirteen thousand for a married couple and $5,000 per
+Left 13,000 for a married couple and $5,000 per
 
 [01:41:02] Art Bell:  
 Child.
@@ -2125,7 +2125,7 @@ Child.
 Yes.
 
 [01:41:04] Caller 20 (Jim):  
-And if they were single, I just used $5,000. You know, for a single person, I just they got a five thousand deduction. How... you know...
+And if they were single, I just used $5,000. You know, for a single person, I just they got a 5,000 deduction. How... you know...
 
 [01:41:13] Art Bell:  
 I thought they would get a $13,000.
@@ -2134,7 +2134,7 @@ I thought they would get a $13,000.
 Pardon?
 
 [01:41:16] Art Bell:  
-Single person would get thirteen thousand, right?
+Single person would get 13,000, right?
 
 [01:41:18] Caller 20 (Jim):  
 No, five.
@@ -2143,7 +2143,7 @@ No, five.
 Single deduction for themselves and five for the children. Isn't that what you just said?
 
 [01:41:24] Caller 20 (Jim):  
-No, a married couple gets thirteen thousand.
+No, a married couple gets 13,000.
 
 [01:41:27] Art Bell:  
 Oh, I see. All right.

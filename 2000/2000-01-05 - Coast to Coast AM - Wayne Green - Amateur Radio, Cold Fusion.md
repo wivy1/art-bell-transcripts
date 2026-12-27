@@ -2189,7 +2189,7 @@ That in a narrow field, so that it's easy to advertise and promote. If you're do
 All right, I started to do this, and I want to finish. You send out a list of books. I know you've got that, and then you've got something else. What is it you're willing to send people? I think one of them is free, and one of them will cost you a buck or two or five or something.
 
 [02:11:40] Wayne Green:  
-Well, I have a catalog that lists everything and gives the basics of what I'm, you know, what I'm teaching. And I've made most of my books are $5. I should charge five hundred for them, but I have the Secret Guide to Health, and it. I have found the secret, and you've heard it too. For instance, Doctor Lorraine Day cured her cancer, and anybody who follows her routine will be able to cure their cancer.
+Well, I have a catalog that lists everything and gives the basics of what I'm, you know, what I'm teaching. And I've made most of my books are $5. I should charge 500 for them, but I have the Secret Guide to Health, and it. I have found the secret, and you've heard it too. For instance, Doctor Lorraine Day cured her cancer, and anybody who follows her routine will be able to cure their cancer.
 
 [02:12:12] Art Bell:  
 I'm not sure that's true.

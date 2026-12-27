@@ -1750,7 +1750,7 @@ Not a lot of skeptics. They come fairly objective. We get a couple of skeptics n
 All right, I've got something for you, Ed. The amazing Randi has, as you know, offered this spectacular amount of money for anybody who can prove that the kind of thing that you do is real.
 
 [02:24:35] Ed Dames:  
-Seven hundred and forty thousand odd dollars.
+740,000 odd dollars.
 
 [02:24:37] Art Bell:  
 Yeah, it's a lot of money. Yep. Why not take up his challenge?

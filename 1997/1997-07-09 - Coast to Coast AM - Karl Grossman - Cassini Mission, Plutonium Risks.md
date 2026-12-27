@@ -260,7 +260,7 @@ Yes.
 I mean, I have a little calculator right on this desk, and I try to use it. And there wasn't enough zeros on the calculator. I had to sit with a pencil like back in school. And it came to, I mean, this is NASA's own estimate of a worst-case scenario cleanup cost: $10 trillion.
 
 [00:32:48] Art Bell:  
-Ten trillion. Trillion dollars.
+10 trillion. Trillion dollars.
 
 [00:32:50] Karl Grossman:  
 Trillion dollars. But let's say the plutonium didn't spread around the entire footprint, which is you know most likely. Let's say one hundredth of the footprint, but then you're talking about $100 billion. I mean, you know, it's who's going to pay for this? And again, it to me, it comes down to

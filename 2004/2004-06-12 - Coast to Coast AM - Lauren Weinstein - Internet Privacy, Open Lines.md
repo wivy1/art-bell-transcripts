@@ -573,7 +573,7 @@ Oh, it is illegal, and they do try to act on it. But these people move around ve
 I've done that a couple times, not to catch them, just because I wanted to see what the rest of the scam looked like.
 
 [00:54:47] Lauren Weinstein:  
-Yeah, and what tends to happen is that they'll say, well, to do this, you have to supply some money to do this or that, and little by little, money-it's a thousand here, and five thousand here, and ten thousand there.
+Yeah, and what tends to happen is that they'll say, well, to do this, you have to supply some money to do this or that, and little by little, money-it's 1,000 here, and 5,000 here, and 10,000 there.
 
 [00:54:58] Art Bell:  
 How many stories are there of poor little old ladies who I guess have fallen for this and really lost a lot of money? I mean, are there a lot?

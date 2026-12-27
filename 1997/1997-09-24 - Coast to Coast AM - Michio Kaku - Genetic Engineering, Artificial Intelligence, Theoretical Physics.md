@@ -1094,7 +1094,7 @@ And Ronald Reagan really pushed hard for it, but it was canceled.
 Yes.
 
 [01:51:58] Michio Kaku:  
-Eleven billion, a beautiful $11 billion machine was canceled outside Dallas, Texas.
+11 billion, a beautiful $11 billion machine was canceled outside Dallas, Texas.
 
 [01:52:02] Art Bell:  
 What could we have done with it?

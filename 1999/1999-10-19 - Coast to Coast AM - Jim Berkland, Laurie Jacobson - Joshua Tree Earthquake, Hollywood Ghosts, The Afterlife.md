@@ -252,7 +252,7 @@ Still hasn't happened.
 All right, Jim. Hold on. We're at the bottom of the hour, and we'll be right back. Geologist Jim Berkland. When I tell you folks we rock and rolled here, believe me, there are not words that would correct that statement.
 
 [00:22:25] Art Bell:  
-Ooh, I'm reminded by a listener that two or three years ago, Dr. Bruce Goldberg and I bet $1,000 on Dreamland that there would be no earthquake of 7.0 or greater in California before the year 2012. Dr. Bruce Goldberg owes me $1,000. That'll be a thousand, Bruce.
+Ooh, I'm reminded by a listener that two or three years ago, Dr. Bruce Goldberg and I bet $1,000 on Dreamland that there would be no earthquake of 7.0 or greater in California before the year 2012. Dr. Bruce Goldberg owes me $1,000. That'll be 1,000, Bruce.
 
 [00:22:54] Art Bell:  
 I won, but I knew there would be. We'll get back to Jim Berkland. He's a geologist and he predicts earthquakes. In a moment, stay right where you are. I forgot all about that bet. I forgot all about that bet. Hey, Jim, would you have taken that bet? We were on the air, and Dr. Goldberg was talking about what he could tell about the future, and he said, “There will not be an earthquake of 7.0 or greater in California before the year 2012,” and I said, "You're crazy," and he said, "You want to bet?" And I said, "Sure." And he said, "How much?" And I said, "$1,000." And so we bet $1,000 on it. He owes me $1,000.

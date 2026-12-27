@@ -893,7 +893,7 @@ There was a geographer actually who has recited the story that was printed in th
 And I understand that we, the laymen out here, really found out about it more so the archives after the collapse of the Soviet Union in the mid '80s.
 
 [01:56:45] Stanton Friedman:  
-Well, the beginning of the research was 1978 when I first talked to Major Marcel, and the first book out, The Roswell Incident, by Charles Berlitz and William L. Moore, came out in 1980. But it didn't cause a big splash. The media noise certainly has been much more recent. The TV movie Independence Day, and you know, which only I think somebody said it covered, it cleared 700 million bucks gross, seven hundred million all over the world.
+Well, the beginning of the research was 1978 when I first talked to Major Marcel, and the first book out, The Roswell Incident, by Charles Berlitz and William L. Moore, came out in 1980. But it didn't cause a big splash. The media noise certainly has been much more recent. The TV movie Independence Day, and you know, which only I think somebody said it covered, it cleared 700 million bucks gross, 700 million all over the world.
 
 [01:57:14] Art Bell:  
 That's right.

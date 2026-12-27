@@ -906,7 +906,7 @@ The pipes… they're there… you don't need… Yeah, everything's there. Okay, 
 How much do you think the generator would cost?
 
 [01:33:18] Eugene Mallove:  
-I think in the beginning they would cost less than ten thousand, and I think eventually they would cost probably less than or approximately what a current heating system.
+I think in the beginning they would cost less than 10,000, and I think eventually they would cost probably less than or approximately what a current heating system.
 
 [01:33:36] George Noory:  
 Well, here's the thing, though. Americans might say, "Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
@@ -1571,10 +1571,10 @@ We're talking about cold fusion now, perhaps? Right,
 Right.
 
 [02:51:54] Caller 22 (Sharon):  
-The cold fusion, and you said that the units would probably come out when they ever get in production, around ten thousand.
+The cold fusion, and you said that the units would probably come out when they ever get in production, around 10,000.
 
 [02:52:04] Eugene Mallove:  
-Yeah, ten thousand or less. I would say that would be the range. That would be my guess.
+Yeah, 10,000 or less. I would say that would be the range. That would be my guess.
 
 [02:52:09] Caller 22 (Sharon):  
 Okay. What I'm kind of wondering about on that order is once we get those and they're powered by water, how much is much gallons of water is it going to take?

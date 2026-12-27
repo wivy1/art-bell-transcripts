@@ -2127,7 +2127,7 @@ Yeah.
 I got the picture, sir. So you anyway, you got away with it, huh?
 
 [02:30:30] Caller 2:  
-Actually, we had believe it or not, we only had to pay like a thousand five hundred, and we had to refund the money to the sponsors.
+Actually, we had believe it or not, we only had to pay like 1,500, and we had to refund the money to the sponsors.
 
 [02:30:36] Art Bell:  
 Ah.

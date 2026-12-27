@@ -122,7 +122,7 @@ There's a big land grab going on.
 Uh-
 
 [00:08:59] Willie Nelson:  
-And that was, that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe five thousand. The banker would give them twenty thousand, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
+And that was, that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe 5,000. The banker would give them 20,000, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
 
 [00:09:48] Art Bell:  
 Yeah, you think that was a large orchestrated movement?

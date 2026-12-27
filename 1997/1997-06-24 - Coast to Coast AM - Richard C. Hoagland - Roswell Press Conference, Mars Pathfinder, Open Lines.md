@@ -3093,7 +3093,7 @@ He's probably a little bit more credible, and I thought that may because a lot o
 Why? I mean, as far as Courtney Brown's credibility goes.
 
 [03:07:42] Caller 46:  
-Well, a lot of people are lazy, and they'll probably just get it because it's free and not want to spend a hundred or so, one hundred and fifty or so dollars for video from Ed Dames.
+Well, a lot of people are lazy, and they'll probably just get it because it's free and not want to spend 100 or so, 150 or so dollars for video from Ed Dames.
 
 [03:07:52] Art Bell:  
 Well, according to Ed Dames, Courtney Brown's protocols are flawed, and according to Courtney Brown, Courtney Brown's protocols are flawed.
