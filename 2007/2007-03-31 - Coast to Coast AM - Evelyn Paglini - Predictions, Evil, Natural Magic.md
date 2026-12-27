@@ -471,13 +471,13 @@ Right. Since you hit it so much on the head with that hurricane, let's kind of t
 Well, as far as the weather is concerned, the one thing I'm worried about, and I've been getting this a lot, and it's not just here in the state of California, even though I'm here, I am picking up devastating fires, and I'm talking about the tens of thousands of acres on fire. Not only here in the state of California, but like I said, in other states. But what's bothering me? In fact, I'd even ask your audience and those people, especially in the state of California, that maybe they can help out because I am picking up that a lot of this is going to be done by arson. And I keep getting-I'm not seeing them clearly, but I keep getting three or four men, and I only see them kneeling down, and so I can't tell a lot about them. But they have got plans, and they're not just in the state of California; they're in other states, and they are going to start major fires.
 
 [00:45:40] Art Bell:  
-Do you feel any motive? In other words, why? I've always wondered.
+Do you feel any motive? In other words, why? I've always wondered why somebody would do this.
 
 [00:45:43] Evelyn Paglini:  
 This is like, it's deliberate. It's deliberate.
 
 [00:45:46] Art Bell:  
-Oh no, I've got that, but I mean, is it just to get the attention, Evelyn? Is it some sick?
+Oh no, I've got that, but I mean, is it just to get the attention, Evelyn? Is it some sick-
 
 [00:45:53] Evelyn Paglini:  
 This is not a sicko. This is a planned operation, and I don't understand it. It's not coming in clear enough. I'm getting snapshots. I'm getting images, and it's just not giving me enough. But I've got enough to put it out there now, and that's why I'm asking the help of your audience, especially those in the state of California. But beside that, I'm also getting an awful lot of flooding, and we're going to be dealing with an awful lot of water and an awful lot of landslides. And this again is not only in the state of California, but across the nation. And I'm picking up that there's going to be anywhere between a 5.8 and a 6.2 earthquake in Northern California by the end of summer, early fall.

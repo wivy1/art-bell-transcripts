@@ -125,7 +125,7 @@ Yes.
 That figures. If there's a big heat wave, particularly in the West, every year there's been arson. We've had arson every single year, and so you're saying this is going to be worse than-
 
 [00:28:23] Evelyn Paglini:  
-This is going to be worse than I got the next 18 months because I had, like I said, a couple of groups that were doing planning. So over and above what will naturally happen because of the drought and the dryness and the lack of rain, there will be a couple of groups of people who are intentionally going to be doing this.
+This is going to be worse, and I got the next 18 months because I had, like I said, a couple of groups that were doing planning. So over and above what will naturally happen because of the drought and the dryness and the lack of rain, there will be a couple of groups of people who are intentionally going to be doing this.
 
 [00:28:42] Art Bell:  
 Does this come to you whether you want it or not?

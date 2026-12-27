@@ -194,10 +194,16 @@ Okay. So someone at work is really working against you. Someone is telling the b
 Yes.
 
 [00:21:06] Blanche Barton:  
-So you go into you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad, bad things to happen to them, and you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal.
+So you go into the- you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry.
+
+[00:21:13] Art Bell:  
+Mm-hmm.
+
+[00:21:13] Blanche Barton:  
+And you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad, bad things to happen to them, and you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal, you know.
 
 [00:21:37] Art Bell:  
-As far as you're concerned,
+As far as you're concerned.
 
 [00:21:39] Blanche Barton:  
 You've spoken to the universe. It's going to happen. Whatever's supposed to happen will happen. So next week, you go into work, and this schmo has been promoted and moved to Hawaii. So did your curse work? Well, you don't have to deal with him anymore, do you? So, and maybe he'll get caught in a wonderful storm in Hawaii, and maybe his life will be terrible.
