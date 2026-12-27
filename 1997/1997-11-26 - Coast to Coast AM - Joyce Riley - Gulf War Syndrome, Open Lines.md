@@ -446,13 +446,13 @@ Yeah.
 And he'll put your email address up there, and you can deal with your own email.
 
 [00:39:57] Caller 5 (John):  
-Yes, of course. Get a lot of stuff there. I've been listening to the past couple of shows, both on the air yesterday and to real audios. Kind of handy. And the one-foot rats. Now I own three rats.
+Yes, of course. Get a lot of stuff there. I've been listening to the past couple of shows, both on the air yesterday and to RealAudio. It's kind of handy. And the one-foot rats. Now I own three rats.
 
 [00:40:11] Art Bell:  
-No, that that's a 2-foot rat, sir. 2-foot rats.
+No, that's a 2-foot rat, sir.
 
 [00:40:13] Caller 5 (John):  
-Excuse me.
+2-foot rats. Excuse me.
 
 [00:40:14] Art Bell:  
 You own rats?
@@ -461,34 +461,58 @@ You own rats?
 I own three rats.
 
 [00:40:16] Art Bell:  
-Three rats. Well, you know why the rats? Why?
+Three rats?
 
-[00:40:20] Caller 5 (John):  
-Yep.
+[00:40:17] Caller 5 (John):  
+Well, you know-
 
-[00:40:20] Art Bell:  
+[00:40:18] Art Bell:  
 Why?
 
+[00:40:18] Caller 5 (John):  
+The rats. Why?
+
+[00:40:20] Art Bell:  
+Yep. Why?
+
 [00:40:20] Caller 5 (John):  
-Well, they're fairly nice creatures.
+Well, they're fairly nice creatures. I mean-
 
 [00:40:23] Art Bell:  
-I mean, in what way? In what way?
+In what way?
 
-[00:40:26] Caller 5 (John):  
-Well, these particular rats are very clean.
+[00:40:25] Caller 5 (John):  
+In what way? Well-
+
+[00:40:26] Art Bell:  
+Mm-hmm.
+
+[00:40:27] Caller 5 (John):  
+These particular rats are very clean.
 
 [00:40:29] Art Bell:  
-Do you give them a bath? I mean, how are they cleaned?
+Well, I mean, I- do you give them a bath? I mean, how are they cleaned?
 
 [00:40:34] Caller 5 (John):  
 Not exactly.
 
 [00:40:36] Art Bell:  
-Give me- okay. Give me some idea in the audience of what lovable aspects there are to rats.
+Give me-
+
+[00:40:38] Caller 5 (John):  
+Okay.
+
+[00:40:38] Art Bell:  
+Give me some idea in the audience of what lovable aspects there are to rats.
 
 [00:40:44] Caller 5 (John):  
-Well, the ones I have, I can say for mine. I can't say for anyone else's. Are very friendly. I mean, they don't bother anybody else. They just sort of they wander around their cages. Does they let them out?
+Well, the ones I have, I can say for mine. I can't say for anyone else's. Are very friendly. I mean, they don't bother anybody else. They just sort of they wander around their cages-
+
+[00:40:53] Art Bell:  
+Does a-
+
+[00:40:53] Caller 5 (John):  
+Sometimes I let them out.
 
 [00:40:54] Art Bell:  
 Does a rat purr?
@@ -497,7 +521,13 @@ Does a rat purr?
 Ah, no, they don't purr.
 
 [00:40:57] Art Bell:  
-No, does a rat cuddle up to you and sort of? No, no, cute rat doesn't cuddle up to you.
+No? Does a rat cuddle up to you and sort of-
+
+[00:41:02] Caller 5 (John):  
+No, they're cute.
+
+[00:41:03] Art Bell:  
+No? Rat doesn't cuddle up to you?
 
 [00:41:05] Caller 5 (John):  
 No, they're just cute.
@@ -509,25 +539,31 @@ You mean to see?
 Yeah, these are anyway.
 
 [00:41:10] Art Bell:  
-No, they're not. They're ugly like my dog. Well, I- rats are even uglier.
+No, no, they're not. They're ugly like my dog.
 
-[00:41:15] Caller 5 (John):  
-No, actually. Okay, so the rats are not something you like, I guess.
+[00:41:13] Caller 5 (John):  
+Well, I-
+
+[00:41:13] Art Bell:  
+Rats are even uglier than my dog, actually.
+
+[00:41:16] Caller 5 (John):  
+Okay, so the rats are not something you like, I guess.
 
 [00:41:19] Art Bell:  
-So then, why? Well, I'm just wanting to understand why you like rats. I mean, what are the lovable aspects?
-
-[00:41:26] Caller 5 (John):  
-They're cute.
-
-[00:41:27] Art Bell:  
-No, rats aren't cute. So they've got to have some lovable thing they do. Do they turn over on the little rat box and put their paws in the air?
+So then, why? Well, I'm just wanting to understand why you like rats. I mean, what are the lovable aspects? They're cute? No, rats aren't cute. So they've got to have some lovable thing they do. Do they turn over on the little rat backs and put their paws in the air?
 
 [00:41:35] Caller 5 (John):  
 Well, they have a wheel sort of thing, and I've made several little passageways from cage to cage. They go back and forth, and but they love their wheel, and it's just kind of interesting.
 
 [00:41:44] Art Bell:  
-Well, if you talk about the rats in Chile, 2 feet long. I don't think I want to own one of those. You could operate more than a Baygen radio with a guy who'd go round round.
+Well, if you talk about the rats in Chile, 2 feet long.
+
+[00:41:48] Caller 5 (John):  
+I don't think I want to own one of those.
+
+[00:41:50] Art Bell:  
+You could operate more than a Baygen radio with a guy who'd go round round.
 
 [00:41:53] Caller 5 (John):  
 That's a thought. That's a really good idea. You may even offer that to Baygen.

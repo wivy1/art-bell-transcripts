@@ -874,16 +874,28 @@ Not very accessible, but not beyond accessible either. It's a good question, Whi
 I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of one of his movies back in the '60s, and that's about as close as I've ever been to him.
 
 [00:52:31] Art Bell:  
-I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will. Whitley, is something entitled "Leaked Photo," HBS T Nineteen . Jpg. Okay. That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.
+I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will, Whitley, is something entitled "Leaked Photo," HBST19.jpg.
+
+[00:52:45] Whitley Strieber:  
+Okay.
+
+[00:52:45] Art Bell:  
+That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.
 
 [00:52:53] Caller 10:  
-Hi, Art. Hello. Let me apologize. I'm on a cell phone, and there's a slight chance I'm in a mountainous area. If I disappear, you'll know what happened.
+Hi, Art.
+
+[00:52:55] Art Bell:  
+Hello.
+
+[00:52:55] Caller 10:  
+Let me apologize. I'm on a cell phone, and there's a slight chance I'm in a mountainous area. If I disappear, you'll know what happened.
 
 [00:53:00] Art Bell:  
-All right. Okay.
+All right.
 
 [00:53:01] Caller 10:  
-I have a quotation I'd like to open with first, and then I have a question for Whitley. The quotation-it's actually more of a paraphrase. I can't remember the exact words, but it goes like this: All that we have of knowledge, compared to what we don't know about the universe, is like a candle in the dark. Yet it is infinitely precious, for it is all that we know and all that we have. That was a direct quotation, paraphrased slightly, from Albert Einstein. And Whitley Strieber said a little over an hour ago that scientists don't get recognition for things they discover that are unexpected, but rather they get recognition for things that are expected. He also said that when they discover things that are unexpected, instead of getting recognition, they are in danger. They lose jobs and such as that.
+Okay. I have a quotation I'd like to open with first, and then I have a question for Whitley. The quotation-it's actually more of a paraphrase. I can't remember the exact words, but it goes like this: All that we have of knowledge, compared to what we don't know about the universe, is like a candle in the dark. Yet it is infinitely precious, for it is all that we know and all that we have. That was a direct quotation, paraphrased slightly, from Albert Einstein. And Whitley Strieber said a little over an hour ago that scientists don't get recognition for things they discover that are unexpected, but rather they get recognition for things that are expected. He also said that when they discover things that are unexpected, instead of getting recognition, they are in danger. They lose jobs and such as that.
 
 [00:53:53] Art Bell:  
 That's right.

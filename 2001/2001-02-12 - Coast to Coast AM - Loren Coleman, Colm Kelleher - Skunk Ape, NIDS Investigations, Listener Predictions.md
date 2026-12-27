@@ -1835,10 +1835,16 @@ Well, will Americans get away with that kind of thing? Well, they do it anyway.
 What have you heard about these, by the way? I mean, how cool is it going to be?
 
 [03:13:13] Caller 7:  
-Well, actually, I don't know if they're on the market right now, but I think they're. I think they're. I have no idea. I haven't really heard that much about them. I just heard about them. You know.
+Well, actually, I don't know if they're on the market right now, but I think they're. I think they're. I have no idea. I haven't really heard that much about them. I just heard about them.
+
+[03:13:24] Art Bell:  
+Mm-hmm.
+
+[03:13:25] Caller 7:  
+You know.
 
 [03:13:25] Art Bell:  
-All right. I appreciate your call, Hewlett-Packard. There are a number of companies that are coming out. I hadn't heard about HP, but with glasses that allow virtual reality viewing, some of the technology that's on the way is just absolutely astounding. Now, cell phones are bad enough, but try and imagine people immersed in a virtual reality situation while they're driving down the highway. Ridiculous, you say? Perhaps, but so is a lot of what goes on. East of the Rockies, you're on the air. Hi.
+All right. I appreciate your call. Hewlett-Packard. There are a number of companies that are coming out. I hadn't heard about HP, but with glasses that allow virtual reality viewing, some of the technology that's on the way is just absolutely astounding. Now, cell phones are bad enough, but try and imagine people immersed in a virtual reality situation while they're driving down the highway. Ridiculous, you say? Perhaps, but so is a lot of what goes on. East of the Rockies, you're on the air. Hi.
 
 [03:13:57] Caller 8 (Bruce):  
 Hi. Yeah. My prediction for 2001. I'm Bruce from Columbia, Missouri.

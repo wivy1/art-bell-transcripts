@@ -19,22 +19,28 @@ This is Anthony calling from the Santa Cruz Mountains in California.
 Right, got it.
 
 [00:18:07] Caller 1 (Anthony):  
-Anyway, my aunt knows an osteopath named Bruce. So Bruce came to her house with an EMF meter, and the meter detected a very high level of energy in one of the walls.
+Anyway, my aunt knows an osteopath named Bruce.
+
+[00:18:14] Art Bell:  
+Mm.
+
+[00:18:15] Caller 1 (Anthony):  
+So Bruce came to her house with an EMF meter, and the meter detected a very high level of energy in one of the walls.
 
 [00:18:25] Art Bell:  
 Oh.
 
 [00:18:26] Caller 1 (Anthony):  
-Was just over 217 mgs.
+It was just over 217 MGs.
 
 [00:18:30] Art Bell:  
 Uh huh.
 
 [00:18:32] Caller 1 (Anthony):  
-So my aunt then called a medical intuitive in Florida. The intuitive said the energy was very smart and very negative, and had been in the wall since 1988. medical intuitive described this entity as being 8 feet tall and 10 feet wide. They said
+So my aunt then called a medical intuitive in Florida. The intuitive said the energy was very smart and very negative, and had been in the wall since 1988. The medical intuitive described this entity as being 8 feet tall and 10 feet wide. They said-
 
 [00:18:53] Art Bell:  
-In her wall.
+In her wall!
 
 [00:18:55] Caller 1 (Anthony):  
 Yeah, she said it was.
