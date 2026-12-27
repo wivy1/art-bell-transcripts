@@ -5,10 +5,16 @@
 **Topics:** Devil's Well, Washington Bottomless Pit  
 
 [00:00:00] Art Bell:  
-1,500 feet. That's a deep hole, right? But is it-
+1,500 feet. That's a deep hole.
+
+[00:00:02] Robert McCallum:  
+Right.
+
+[00:00:02] Art Bell:  
+But is it-
 
 [00:00:04] Robert McCallum:  
-Ran out of line.
+And they ran out of line.
 
 [00:00:05] Art Bell:  
 And oh, they ran out of line.
@@ -17,13 +23,25 @@ And oh, they ran out of line.
 They didn't find the bottom. They ran out of line.
 
 [00:00:09] Art Bell:  
-Oh, so then that's not the actual depth of the hole. That's just where they ran out of line.
+Oh, oh. So then that's not the actual depth of the hole.
+
+[00:00:12] Robert McCallum:  
+Right.
+
+[00:00:13] Art Bell:  
+That's just where they ran out of line.
 
 [00:00:14] Robert McCallum:  
 Right.
 
 [00:00:16] Art Bell:  
-Okay. Now there is. I don't know whether it's myth or reality, but somebody also lowered. You told me some fishing line into the hole.
+Okay. Now there is. I don't know whether it's myth or reality, but somebody also lowered, you told me, some line.
+
+[00:00:27] Robert McCallum:  
+Fishing line, yeah.
+
+[00:00:27] Art Bell:  
+Fishing line into the hole.
 
 [00:00:29] Robert McCallum:  
 Yeah. No, I don't. I don't remember the exact number, but there's lots of stories. Lots of people have gone up there with fishing poles and fishing line and things to try to find the bottom. I don't. I don't know what's the deepest anybody's gone in there, but I'm pretty much going by what I've found to be government records that people have told me about. The second survey, they went down to 1,400 feet and ran out of line.
@@ -202,8 +220,8 @@ Have you ever done anything unusual with the hole, or do you know anything more 
 [00:07:22] Robert McCallum:  
 I get an eerie feeling when I go near the hole. I don't like to stick around there too long when I go up there. So I-
 
-[00:07:29] Art Bell:  
-Do you mean it gives you the heebie-jeebies?
+[00:07:30] Art Bell:  
+You mean it gives you the heebie-jeebies?
 
 [00:07:32] Robert McCallum:  
 Yeah, it really does. Just to pull the boat up near it gives me the heebie-jeebies.
@@ -323,10 +341,22 @@ Oh, when we had Mel on, Mel thought that there was some unusual property, some s
 I think I'd just be cold for a long time.
 
 [00:11:27] Art Bell:  
-All right, Rob. All right. I sure appreciate the story, and I definitely appreciate the photograph, Rob.
+All right, Rob.
+
+[00:11:28] Robert McCallum:  
+All right.
+
+[00:11:28] Art Bell:  
+I sure appreciate the story, and I definitely appreciate the photograph, Rob.
 
 [00:11:32] Robert McCallum:  
-No problem. Thank you. You have a good night, Art.
+No problem.
+
+[00:11:33] Art Bell:  
+Thank you.
+
+[00:11:34] Robert McCallum:  
+You have a good night, Art.
 
 [00:11:35] Art Bell:  
 Right. And so there you go. That's what separates the fish stories from the real thing: photographs. And we've got one. We'll be right back.
