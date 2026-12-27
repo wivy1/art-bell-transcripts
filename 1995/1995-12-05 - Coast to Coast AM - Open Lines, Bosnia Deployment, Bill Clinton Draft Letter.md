@@ -2437,13 +2437,13 @@ They were both very exciting to me.
 Oh yes.
 
 [02:21:00] Caller 32 (Judy):  
-Gosh, so many things are happening, and I'm like you. You know, I there we I have let me start over. I go to a meeting once a month. There's a lot of people in our area who are sensitive. I hate the word psychic. I don't believe in it. I'm not a new ageer.
+Gosh, so many things are happening, and I'm like you. You know, I there we I have let me start over. I go to a meeting once a month. There's a lot of people in our area who are sensitive. I hate the word psychic. I don't believe in it. I'm not a New Ager.
 
 [02:21:21] Art Bell:  
-Sensitive,
+Sensitives, yeah, okay.
 
 [02:21:22] Caller 32 (Judy):  
-Yeah, okay. Yeah, okay. And one of the girls, there was a lecture, and one of the girls said, "No, I forgot what I was talking about. I hate it when I do that."
+Yeah, okay. And one of the girls, there was a lecture, and one of the girls said... Now I forgot what I was talking about. I hate it when I do that.
 
 [02:21:35] Art Bell:  
 It's a brain lock.
@@ -2452,10 +2452,10 @@ It's a brain lock.
 It really is, yeah. And I'm sure it's the HAARP project. I'll blame it on that. That sounds that sounds good.
 
 [02:21:42] Art Bell:  
-Yeah, someone threw a switch up there and all stopped in mid-sentence. All right, dear. Not really. I'm
+Yeah, someone threw a switch up there and all of a sudden you stopped in mid-sentence. All right, dear, listen-
 
 [02:21:47] Caller 32 (Judy):  
-Almost forty. I think that's why.
+No, really, I'm almost forty. I think that's why.
 
 [02:21:50] Art Bell:  
 Oh boy. Well, I'm fifty, so.

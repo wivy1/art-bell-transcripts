@@ -723,10 +723,16 @@ Yes, yes
 Demonstration.
 
 [01:13:17] David Pares:  
-Well, I'm very hopeful with this new 4,000-watt system that is being developed right now, and to be able to actually deploy this because this new system is going to be battery powered, we'll no longer be plugging into the circuits into the house here to run this thing.
+Well, I'm very hopeful with this new 4,000-watt system that is being developed right now-
+
+[01:13:23] Art Bell:  
+Uh-huh.
+
+[01:13:24] David Pares:  
+And to be able to actually deploy this because this new system is going to be battery powered, we'll no longer be plugging into the circuits into the house here to run this thing.
 
 [01:13:36] Art Bell:  
-Gotcha. When you say deploy, you mean what?
+Right. Gotcha. When you say deploy, you mean what?
 
 [01:13:39] David Pares:  
 I mean being deployed in the Bluebird two.
@@ -735,19 +741,19 @@ I mean being deployed in the Bluebird two.
 In an aircraft.
 
 [01:13:44] David Pares:  
-In an seven by seven foot craft. The pictures are on to the website and also onto the Facebook.
+In an- a seven-by-seven-foot craft. The pictures are on to the website and also onto the Facebook. You can see-
 
 [01:13:51] Art Bell:  
 Wouldn't it be better to do this at ground level first?
 
 [01:13:55] David Pares:  
-Well, it will have a first before we put radio control control throttles inside that we operate from outside of the craft.
+Well, it will have a- First, before we put radio control control throttles inside that we operate from outside of the craft.
 
 [01:14:06] Art Bell:  
 Right.
 
 [01:14:06] David Pares:  
-We're going to have a cable that goes up and in that we can control it. So this demonstration will be from the ground up few feet.
+We're going to have a cable that goes up and in that we can control it. So this demonstration will be from the ground up a few feet.
 
 [01:14:16] Art Bell:  
 Okay.

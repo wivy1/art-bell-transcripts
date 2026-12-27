@@ -470,10 +470,22 @@ That's right.
 And I guess you folks have thought that one through. Do you listen both ways?
 
 [00:31:28] Seth Shostak:  
-Well, old NASA program was going to use both strategies, actually, but you know we don't have enough money to do both. So we have what's called the targeted search. In other words, I mean you might look at it this way: it's sort of like trying to find life in the Sahara. You know, you're going to look at the whole thing, the whole desert, or you just going to zero in on the oases, on the assumption that there's maybe more happening there. Makes sense. So you know there are SETI experiments that sort of scan the whole sky, that just systematically sweep the whole sky, and but our experiment actually just sort of zeroes in on the oases, as it were, the nearby stars. And who's to say which strategy is the better one? Because nobody really knows where ET's hanging out.
+Well, the old NASA program was going to use both strategies, actually, but you know we don't have enough money to do both.
+
+[00:31:36] Art Bell:  
+Mm-hmm.
+
+[00:31:36] Seth Shostak:  
+So we have what's called this targeted search. In other words, I mean you might look at it this way: it's sort of like trying to find life in the Sahara. You know, you're going to look at the whole thing, the whole desert, or you just going to zero in on the oases, on the assumption that there's maybe more happening there?
+
+[00:31:51] Art Bell:  
+Makes sense.
+
+[00:31:52] Seth Shostak:  
+So you know there are SETI experiments that sort of scan the whole sky, that just systematically sweep the whole sky, and but our experiment actually just sort of zeroes in on the oases, as it were, the nearby stars. And who's to say which strategy is the better one? Because nobody really knows where ET's hanging out.
 
 [00:32:08] Art Bell:  
-Though there are people who speculate frequency wise, there are places more likely than others, and I've heard it said. I don't know why. Maybe I'm right. Maybe I'm wrong. That somewhere in the two twenty-one gigahertz range, no, two gigahertz range, there's a high likelihood. 3 and 4 gigahertz in those areas. Is there any area that more likely would accommodate a long-distance signal?
+Though there are people who speculate frequency wise, there are places more likely than others, and I've heard it said. I don't know why. Maybe I'm right. Maybe I'm wrong. That somewhere in the two... twenty-one gigahertz range- no, two gigahertz range, there's a high likelihood. 3 and 4 gigahertz in those areas. Is there any area that more likely would accommodate a long-distance signal?
 
 [00:32:38] Seth Shostak:  
 Well, Art, I hope you're right because two gigahertz is right smack in the middle of where we're looking.
