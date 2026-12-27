@@ -1117,7 +1117,7 @@ Oh, it's it. I've got to tell you candidly, the book is very controversial. Our 
 Yeah,
 
 [01:19:17] Chuck Missler:  
-Is controversial not because of the UFO background, we especially Mark has done such a thorough job at just trying to recap for the average listener the whole background. But candidly, that's pretty straightforward, solid stuff. The thing that's made the book very, very bitterly controversial is not the UFO stuff; it's the Bible stuff. Because in chapter 10, we deal very aggressively, very assertively, with the whole issue of Genesis chapter 6, and it turns out that even though we take the classic position and defend it, I think thoroughly, pastors and many, many people within the Christian community are really upset with us because they can't handle the whole idea of angels coming down and all that business. We present rather carefully and rather thoroughly the what's called what you might call the angel view of Genesis six that there were somehow some pretty strange beings that entered mankind's history to create a set of hybrids. That's in the Bible, and in fact, you really won't understand most of the Old Testament unless you recognize what's going on behind the scenes.
+Is controversial not because of the UFO background, we especially Mark has done such a thorough job at just trying to recap for the average listener the whole background. But candidly, that's pretty straightforward, solid stuff. The thing that's made the book very, very bitterly controversial is not the UFO stuff; it's the Bible stuff. Because in chapter 10, we deal very aggressively, very assertively, with the whole issue of Genesis chapter 6, and it turns out that even though we take the classic position and defend it, I think thoroughly, pastors and many, many people within the Christian community are really upset with us because they can't handle the whole idea of angels coming down and all that business. We present rather carefully and rather thoroughly the what's called what you might call the angel view of Genesis 6 that there were somehow some pretty strange beings that entered mankind's history to create a set of hybrids. That's in the Bible, and in fact, you really won't understand most of the Old Testament unless you recognize what's going on behind the scenes.
 
 [01:20:28] Art Bell:  
 Well, we were talking again before you arrived, Chuck, with Dr. Eastman about genetics, and he said that our genetic code is in effect deteriorating, and that that would occur to any race that even with error correction, genetic code would slowly sort of deteriorate, and as we know from a lot of people who have claimed to have been abducted, the experimentation seems to be related to reproductive systems and to genetics.
@@ -1363,7 +1363,7 @@ Yes, yeah, Art
 Interacted on a physical level with Earth women.
 
 [01:49:41] Chuck Missler:  
-Yes, certainly so, and I think, Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis six and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
+Yes, certainly so, and I think, Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis 6 and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
 
 [01:50:37] Art Bell:  
 Yeah.
@@ -1411,13 +1411,13 @@ I'm following the logical construction.
 Yes. Yes.
 
 [01:55:59] Mark Eastman:  
-I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter 6, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis six from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
+I think the one of the pillars upon which our book is built is an area of expertise that Chuck Missler has deals with the book of Genesis chapter 6, and I'd like to hear Chuck, for the benefit of your audience that has not had anybody really develop Genesis 6 from a Christian perspective, sort of give the overview of that and why it's relevant to UFOs and abductions.
 
 [01:56:21] Art Bell:  
 Indeed, go ahead, Chuck.
 
 [01:56:22] Chuck Missler:  
-Well, in it's interesting, of course, in Genesis six, it really lays down the background for the flood of Noah, and this is relevant to Christians because Jesus made the remark that, in terms of his second coming, as we might call it, his return, that it will be as the days of Noah. And the problem with that remark that he makes in Matthew 24 and elsewhere is that most of us have not done our homework as to what led up to the flood of Noah, and we study Genesis six carefully, and just look at what the text actually says. It's very disturbing because it indicates that as men began to multiply in the face of the earth, that there were the term in the Hebrew in the original text is benai ha Elohim. It's a term. It's translated in our Bibles as the sons of God, but it's a technical term that is consistently used throughout the Old Testament to speak of angels. And these angels, obviously fallen angels, came down and apparently somehow, and it's not explicitly laid out how, but they had they took wives of human women and had offspring.
+Well, in it's interesting, of course, in Genesis 6, it really lays down the background for the flood of Noah, and this is relevant to Christians because Jesus made the remark that, in terms of his second coming, as we might call it, his return, that it will be as the days of Noah. And the problem with that remark that he makes in Matthew 24 and elsewhere is that most of us have not done our homework as to what led up to the flood of Noah, and we study Genesis 6 carefully, and just look at what the text actually says. It's very disturbing because it indicates that as men began to multiply in the face of the earth, that there were the term in the Hebrew in the original text is benai ha Elohim. It's a term. It's translated in our Bibles as the sons of God, but it's a technical term that is consistently used throughout the Old Testament to speak of angels. And these angels, obviously fallen angels, came down and apparently somehow, and it's not explicitly laid out how, but they had they took wives of human women and had offspring.
 
 [01:57:28] Art Bell:  
 That's right.
@@ -1441,7 +1441,7 @@ It's translated giants in our English Bible for some strange reasons, and they h
 Well, not necessarily on a cosmic scale. In other words, if you do something in a petri dish that turns out all wrong, what do you do?
 
 [01:58:41] Chuck Missler:  
-Exactly right. Well, you can look at it that way. And there was nine people because he removed one of them prior to the flood, namely Enoch, and then eight people. Noah, his three sons and their four wives are preserved through this weird thing called an ark and all that. And on it goes. Now the point is the other sub a little incident in Genesis six. It says that these things occurred before the flood and also after that. And it's interesting. What I'm obviously talking about is the classical view that was held by the Jewish scholars for centuries. It's also the view that was originally held by the very early church. They took that. This is all very, very straightforward. It was a very uncomfortable position in about the third century, fourth century onward. Yep. And so they contrived a view which is called by most people the Sethite view. That well, what this really means is that it was that there were two lines: the lines of Seth and the lines of Cain, and that they were not supposed to intermarry, but they did intermarry, and that was the abuse or the inappropriate behavior. Well, it turns out the whole line of Sethite view, which is commonly taught throughout many of the much of the Christian community, is a way around this. But it has what's interesting. It has absolutely no scriptural support. It also is built on a half a dozen conjectures.
+Exactly right. Well, you can look at it that way. And there was nine people because he removed one of them prior to the flood, namely Enoch, and then eight people. Noah, his three sons and their four wives are preserved through this weird thing called an ark and all that. And on it goes. Now the point is the other sub a little incident in Genesis 6. It says that these things occurred before the flood and also after that. And it's interesting. What I'm obviously talking about is the classical view that was held by the Jewish scholars for centuries. It's also the view that was originally held by the very early church. They took that. This is all very, very straightforward. It was a very uncomfortable position in about the third century, fourth century onward. Yep. And so they contrived a view which is called by most people the Sethite view. That well, what this really means is that it was that there were two lines: the lines of Seth and the lines of Cain, and that they were not supposed to intermarry, but they did intermarry, and that was the abuse or the inappropriate behavior. Well, it turns out the whole line of Sethite view, which is commonly taught throughout many of the much of the Christian community, is a way around this. But it has what's interesting. It has absolutely no scriptural support. It also is built on a half a dozen conjectures.
 
 [01:59:58] Art Bell:  
 All right, may I ask a question?
@@ -1504,7 +1504,7 @@ Well, yeah, but according to everything you have said, I don't see how you can b
 I don't think so.
 
 [02:02:32] Mark Eastman:  
-Well, Art, we talked a little bit in Genesis six that in effect you had interdimensional beings,
+Well, Art, we talked a little bit in Genesis 6 that in effect you had interdimensional beings,
 
 [02:02:38] Art Bell:  
 Yes, sir,
@@ -1513,7 +1513,7 @@ Yes, sir,
 That came down and corrupted the human gene pool by intermingling with humanity. The offspring, these nephilim, the Bible says, were the men of renown. They were tremendously powerful. These hybrid beings, and God scrubbed the planet Earth because of this. What was really a thwarting of the genetic plan that God had.
 
 [02:02:58] Chuck Missler:  
-Well, the other issue here. One of the interesting things about the Genesis six portrayal is that we find the same portrayal buried in virtually every ancient culture on the planet Earth. Whether the Sumerians, the Babylonians, the Egyptians, the ancient Greeks, even the American Indians, all have folklore that have that somehow memorialize some kind of celestial beings that come down and interbreed with humans, creating a hybrid group,
+Well, the other issue here. One of the interesting things about the Genesis 6 portrayal is that we find the same portrayal buried in virtually every ancient culture on the planet Earth. Whether the Sumerians, the Babylonians, the Egyptians, the ancient Greeks, even the American Indians, all have folklore that have that somehow memorialize some kind of celestial beings that come down and interbreed with humans, creating a hybrid group,
 
 [02:03:31] Mark Eastman:  
 Supernatural beings. I mean, the beings are usually described as a result in these legends that the beings were you know powerful, supernatural, and in some case giants.
@@ -1807,7 +1807,7 @@ And I watch it every. I listen to it every night. I can. All right. Anyways, the
 All right. Well, it's a reasonable question, actually. There obviously is very much a fundamentalist. She's saying, in essence, look, come on, God is God, the Bible is the Bible, it is the Word. How are you guys mixing this up with aliens?
 
 [02:27:26] Chuck Missler:  
-Well, it's just what the Bible talks about in Genesis six, and also what Jesus warned us of. In fact, in warning us about them, he said he emphasized the role of deception. He both opens and closes his remarks to be careful that you're not deceived, and the whole UFO thing is very real, but it's also very much involved in attempting to see this. The Bible says a great deal. It anticipates every major scientific discovery we've made. The whole point, the whole relevance of the Bible, is its ability to describe history in advance before it happens. And so, it shouldn't surprise us that our very scenarios today, geopolitical as well as scientific, are very much the subject of the biblical focus.
+Well, it's just what the Bible talks about in Genesis 6, and also what Jesus warned us of. In fact, in warning us about them, he said he emphasized the role of deception. He both opens and closes his remarks to be careful that you're not deceived, and the whole UFO thing is very real, but it's also very much involved in attempting to see this. The Bible says a great deal. It anticipates every major scientific discovery we've made. The whole point, the whole relevance of the Bible, is its ability to describe history in advance before it happens. And so, it shouldn't surprise us that our very scenarios today, geopolitical as well as scientific, are very much the subject of the biblical focus.
 
 [02:28:10] Art Bell:  
 By the way, are the two of you aware of the Michael Drosnin effort? Yes,
@@ -1879,7 +1879,7 @@ Well, one at a time. Pause and let's hear that.
 Okay. The Nephilim were not limited before the flood. When the spies were sent into the land, they encountered the Nephilim in Deuteronomy thirteen or Numbers thirteen thirty three. Gath was a son of the Anakim, that word derivative of the nephilim, and in fact, there's a whole stream of Old Testament history that most people can't follow unless they understand that these kinds of things continued to some extent after the flood. And we deal with that in our book, Alien Encounters.
 
 [02:31:10] Mark Eastman:  
-Not only that, Art, in Genesis six, it says there were Nephilim in the land in those days, and also after that, meaning after the flood.
+Not only that, Art, in Genesis 6, it says there were Nephilim in the land in those days, and also after that, meaning after the flood.
 
 [02:31:18] Chuck Missler:  
 And there is a structure that's been discovered on the Golan Heights, called the Gilgal Rephaim, which apparently is attributed to these strange beings.
@@ -1894,7 +1894,7 @@ They’re saying that they survived the flood?
 No, I think these incidents occurred also after the flood to some degree.
 
 [02:31:40] Mark Eastman:  
-And what we believe and what we point out in our book, Alien Encounters, is is that when you look at what's going on now with the UFO phenomenon, if the abduction phenomenon is real, interdimensional beings coming into time and space, intermingling their DNA with man's DNA, and producing these hybrid offspring, that what we see today is the modern day equivalent of the activities that occurred in the days of Noah in Genesis six. And Jesus didn't say, did indeed say, "As it was in the days of Noah, so shall it be when the Son of Man comes."
+And what we believe and what we point out in our book, Alien Encounters, is is that when you look at what's going on now with the UFO phenomenon, if the abduction phenomenon is real, interdimensional beings coming into time and space, intermingling their DNA with man's DNA, and producing these hybrid offspring, that what we see today is the modern day equivalent of the activities that occurred in the days of Noah in Genesis 6. And Jesus didn't say, did indeed say, "As it was in the days of Noah, so shall it be when the Son of Man comes."
 
 [02:32:11] Art Bell:  
 All right, you had a second question, caller.
@@ -1915,10 +1915,10 @@ Well, you know, I asked Father Martin the other night when he was on, or no, a c
 And I think many people believe that it's very likely. And I think also, if we understand the text correctly, that he will either be or brag of an alien connection. And so I think the alien issue is going to become, going to emerge as a major element of the global scenario forthcoming, if we're correct. And that's why doing some homework is essential in order to recognize it as it starts.
 
 [02:33:26] Mark Eastman:  
-Art, one of the things about working with Chuck on this book is that he is really an expert in the area of the Nephilim and the Genesis six area from a biblical perspective, and Bible seems to indicate in the book of Daniel and all that Chuck, run with it that that the first of all in the ancient times the Nephilim were very prominent, and they are going to become prominent again. Chuck, tell them about Samaria and Daniel 2.
+Art, one of the things about working with Chuck on this book is that he is really an expert in the area of the Nephilim and the Genesis 6 area from a biblical perspective, and Bible seems to indicate in the book of Daniel and all that Chuck, run with it that that the first of all in the ancient times the Nephilim were very prominent, and they are going to become prominent again. Chuck, tell them about Samaria and Daniel 2.
 
 [02:33:51] Chuck Missler:  
-Well, it's interesting that in Daniel two. Well, I don't want to get to lose our audience by getting too technical on the prophecies, but if we understand Daniel two, makes it quite clear that these mixtures with the seed of men are going to be a major part of the political constituency in the final world empire. It's a very bizarre passage in Daniel 2, verse 43, for those that are familiar with Daniel. But the point is, what startled me as we got into this is this angel view of Genesis six is not just a view; it turns out to be an essential prerequisite to really understand most of the Old Testament prophecies, and has a huge impact on our perception perspective of the New Testament.
+Well, it's interesting that in Daniel 2. Well, I don't want to get to lose our audience by getting too technical on the prophecies, but if we understand Daniel 2, makes it quite clear that these mixtures with the seed of men are going to be a major part of the political constituency in the final world empire. It's a very bizarre passage in Daniel 2, verse 43, for those that are familiar with Daniel. But the point is, what startled me as we got into this is this angel view of Genesis 6 is not just a view; it turns out to be an essential prerequisite to really understand most of the Old Testament prophecies, and has a huge impact on our perception perspective of the New Testament.
 
 [02:34:34] Art Bell:  
 Well, again, again, though, gentlemen, what I see or what I come away from this with is that there was an ancient attempt to mix genetically with man that produced a nephilim that was somehow a mistake, and somebody wiped it out. And today, with the encounters that we have, abductions-
@@ -2041,7 +2041,7 @@ No, it's hard to respond because it isn't a question as such. But clearly, she's
 She seemed to be suggesting by her comments that one need not necessarily read an account to everything in the Bible. That you will know when you're doing something wrong. Period.
 
 [02:39:24] Chuck Missler:  
-Well, that gets back to the Romans one thing that we can we're held accountable even with what we just just our perception of the creation itself.
+Well, that gets back to the Romans 1 thing that we can we're held accountable even with what we just just our perception of the creation itself.
 
 [02:39:30] Art Bell:  
 Okay, there you go. First-time caller line. You are now on the air with Chuck Missler and Dr. Mark Eastman. Hello.
@@ -2266,7 +2266,7 @@ Yeah, Art. These types of genetic experiments have been going on for some time. 
 But if our conclusions about the genetic tampering and experimentation are correct, then that would be even with the science we know today, a logical progression for these dimensional beings.
 
 [03:00:02] Mark Eastman:  
-One of the disturbing things about Genesis six is that when you look at the activities of Genesis six, the intermingling, the messing up of the human genome, there's all of these stories in mythology about hybrid entities in the animal kingdom as well. And Chuck and I have pondered, you know, wondering, gee, could have could the activities that occurred back in those days really have been real, rather than mythological, and could those same activities be happening today?
+One of the disturbing things about Genesis 6 is that when you look at the activities of Genesis 6, the intermingling, the messing up of the human genome, there's all of these stories in mythology about hybrid entities in the animal kingdom as well. And Chuck and I have pondered, you know, wondering, gee, could have could the activities that occurred back in those days really have been real, rather than mythological, and could those same activities be happening today?
 
 [03:00:29] Art Bell:  
 Exactly. All right. Wildcard line, you're on the air with Chuck Missler and Dr. Mark Eastman. Hi.
