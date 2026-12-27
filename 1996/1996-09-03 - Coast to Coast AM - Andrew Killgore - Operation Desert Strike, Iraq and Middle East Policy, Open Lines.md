@@ -110,7 +110,7 @@ Well, I think that I don't think it really will weaken Saddam Hussein. The move 
 Right.
 
 [00:17:54] Andrew Killgore:  
-And I don't know how long we'll hold that. I don't think we're going to say we're going to hold it as long as Saddam Hussein is alive. I don't think we'll do that. I think there's people are uneasy a bit and feel bad about the suffering that the Iraqi people have been undergoing for all this all these years with reduced medicine, reduced food, and Saddam Hussein with a apparently an air tight security enforced by an utter ruthlessness on his part to kill anyone who fooled around with him.
+And I don't know how long we'll hold that. I don't think we're going to say we're going to hold it as long as Saddam Hussein is alive. I don't think we'll do that. I think there's people are uneasy a bit and feel bad about the suffering that the Iraqi people have been undergoing for all this all these years with reduced medicine, reduced food, and Saddam Hussein with a apparently an airtight security enforced by an utter ruthlessness on his part to kill anyone who fooled around with him.
 
 [00:18:34] Art Bell:  
 All right, are we, Ambassador? Then are we picking a fight? In other words, is this the first step to put to make him so angry that he'll strike at us so we can go back at him and literally take Baghdad. Is that what our objective is? Do you believe?

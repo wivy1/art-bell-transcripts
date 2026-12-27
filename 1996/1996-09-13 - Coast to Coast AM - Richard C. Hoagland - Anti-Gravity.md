@@ -875,7 +875,7 @@ And what we do is we set it up so we can put little air jets in, so he can give 
 Well, that's why I said, again going back to the original discussion we were having regarding the Finish experiments, that if what you're suggesting is true, then as this experiment becomes, to use your word, more elegant and complicated, somebody's liable to stumble into something awful, or wonderful. It's hard to say which.
 
 [01:55:45] Richard C. Hoagland:  
-Well, no. It's going to be wonderful. There isn't much you can do with small energy that's awful. What gets awful is when you put 2 billion bucks behind it and keep it a secret. That's when you get awful. But, let me give you the up side. I got a post in the conference a few minutes ago, where someone wanted me to consider the implications, in terms of humanity, fragmented warring, of such a stunning discovery.
+Well, no. It's going to be wonderful. There isn't much you can do with small energy that's awful. What gets awful is when you put 2 billion bucks behind it and keep it a secret. That's when you get awful. But, let me give you the upside. I got a post in the conference a few minutes ago, where someone wanted me to consider the implications, in terms of humanity, fragmented warring, of such a stunning discovery.
 
 [01:56:17] Art Bell:  
 All right. I've got the same question. Hold on. I want to lead you into it. Let me give you a couple things here. Number 1: "Richard, you're excited about the decrease in gravity. Wouldn't the increase in gravity be every bit as important. Increase in gravity could also have commercial and military use. Too much gravity and you've got a black hole."

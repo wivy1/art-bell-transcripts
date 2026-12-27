@@ -251,7 +251,7 @@ Now, if let's say, for instance, had worked, and for some, you know, in some ama
 Right. Okay. So that brings me to my point, and that is, I guess, isn't science sometimes beginning to race a little bit ahead of where it perhaps ought to be, and is science doing stuff like this that could result in some sort of tragic occurrence, not just for the individual involved, but for society at large. And if that is the case, should there not be some sort of societal discussion prior to doing it?
 
 [00:35:35] Kevin FitzGerald:  
-Right. Well, I agree, and I think that this is something that we need to do. Is is more of this discussion, not in the sense of saying we have to do it to prevent some sort of you know global or wide spread disaster that the scientists are going to engender. Because I mean, the scientists are people too, and if some widespread disaster is going to happen, it's going to happen to the scientists too. In fact, they'll probably be the first ones because they're the ones in the lab working, you know, with this material. If it is dangerous, and so they'd be the first ones to get it.
+Right. Well, I agree, and I think that this is something that we need to do. Is is more of this discussion, not in the sense of saying we have to do it to prevent some sort of you know global or widespread disaster that the scientists are going to engender. Because I mean, the scientists are people too, and if some widespread disaster is going to happen, it's going to happen to the scientists too. In fact, they'll probably be the first ones because they're the ones in the lab working, you know, with this material. If it is dangerous, and so they'd be the first ones to get it.
 
 [00:36:13] Art Bell:  
 Of course.

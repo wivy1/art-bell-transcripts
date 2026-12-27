@@ -1229,7 +1229,7 @@ Then I went and contacted my attorney. I managed to evade the press. There was a
 This was a big story. As a matter of fact, Captain, it broke nationally, really, didn't it?
 
 [01:02:07] John Draper:  
-Yeah, yeah, it was in the news. It was quite news worthy at the point. What happened was. I believe he actually, as I recall, I believe one of the reporters actually gave me a ride home.
+Yeah, yeah, it was in the news. It was quite newsworthy at the point. What happened was. I believe he actually, as I recall, I believe one of the reporters actually gave me a ride home.
 
 [01:02:23] Art Bell:  
 Oh really? No doubt, out of the goodness of his heart and desiring an interview, did you give him an interview on the way home?

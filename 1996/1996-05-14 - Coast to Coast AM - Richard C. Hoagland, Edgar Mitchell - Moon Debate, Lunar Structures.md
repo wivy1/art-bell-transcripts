@@ -701,7 +701,7 @@ No, you're stretching it way out of context. Let's say that at the time that was
 Uh-huh.
 
 [01:10:47] Edgar Mitchell:  
-In practice, what has happened, however, is that I know of no administrators since that time who have really considered, as far as operating as crews and people on the job doing it, had utterly no effect on us whatso ever.
+In practice, what has happened, however, is that I know of no administrators since that time who have really considered, as far as operating as crews and people on the job doing it, had utterly no effect on us whatsoever.
 
 [01:11:05] Richard C. Hoagland:  
 All right, there's one final answer.

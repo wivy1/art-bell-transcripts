@@ -772,7 +772,7 @@ I am so glad that I finally got through the Art Bell show to you, because you ju
 All right, do you have a question?
 
 [01:07:34] Caller 8:  
-Yes, I do. All right. I had I I mentioned archaeology. I have a two fold question. All right. The first is, have you ever heard of Josephus, the historian, the Jewish historian that lived about the time of Christ?
+Yes, I do. All right. I had I I mentioned archaeology. I have a twofold question. All right. The first is, have you ever heard of Josephus, the historian, the Jewish historian that lived about the time of Christ?
 
 [01:07:55] Robert Morning Sky:  
 Yes, I know him as Josephus. Yes, he's a contemporary and wrote a quite extensive history of the Hebrews. He was actually a general who had served with the Roman army, distinguished himself to the point where he was accorded honors, and then in his retirement he began to detail quite extensively the history of the Hebrews at that time, and he was a contemporary of Jesus at that time. Yeah.

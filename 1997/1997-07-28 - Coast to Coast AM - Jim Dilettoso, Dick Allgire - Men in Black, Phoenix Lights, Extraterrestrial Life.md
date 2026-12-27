@@ -848,7 +848,7 @@ No, it was confirmed.
 Oh, so it wasn't anything unusual.
 
 [01:02:27] Art Bell:  
-Well, it was very unusual lights because they split out and came back together again. So you know, Phoenix is kind of on a hair trigger anyway, and you get that kind of event going on in the sky and people freak. But yeah, it's confirmed as search lights.
+Well, it was very unusual lights because they split out and came back together again. So you know, Phoenix is kind of on a hair trigger anyway, and you get that kind of event going on in the sky and people freak. But yeah, it's confirmed as searchlights.
 
 [01:02:41] Caller 16 (Vince):  
 Okay, so there's nothing strange there.

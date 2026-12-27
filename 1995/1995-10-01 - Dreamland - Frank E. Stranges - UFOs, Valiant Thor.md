@@ -455,7 +455,7 @@ I'm sure at the very least.
 I pulled over to the side of the road. He got into the front seat like a normal person's supposed to and we had a chat and we have been corresponding, we have been meeting ever since and he has been giving me material for my books and our newsletters and the video tapes.
 
 [00:35:49] Art Bell:  
-Alright. What is the up shot, if you don't mind, of the message that he's trying to send to us through you?
+Alright. What is the upshot, if you don't mind, of the message that he's trying to send to us through you?
 
 [00:36:05] Frank E. Stranges:  
 Alright. The message that we've been spreading throughout the entire world is the fact that mankind should learn the basic fundamental rules of the Golden Rule which is something that's taught by every discipline and by every major religion.
