@@ -1834,13 +1834,25 @@ So the optical illusion of what we see isn't always necessarily the external str
 Of course.
 
 [02:30:18] George Zeiler:  
-Okay. In Estes Park, Colorado, in ironic enough, it was September, and that's one of the things we're looking at is the timing of when they show up in relation to astronomical position.
+Okay. In Estes Park, Colorado, and ironic enough, it was September, and that's one of the things we're looking at is the timing of when they show up in relation to astronomical position.
 
 [02:30:33] Art Bell:  
 Does there seem to be a relationship?
 
 [02:30:36] George Zeiler:  
-Sure, because the sightings run in flaps. We call them flaps. Right. They come at different periods of time, like in September when Stan saw his on the 20th, we had reports from 11 different cities seeing similar type objects, and that's the other thing that's noted is that generally the sightings run consistently with various forms and colors. But there's one in Estes Park, a whole family saw the ball of light come up and it went over their house. It was the size of the house, but it went over about 20 feet over the top of their house, and this is a daytime sighting. Mm-hmm. And they could look up underneath it, and what they described underneath was when they looked at it from the bottom was a triangle, which I found absolutely amazing. So it may be the internal structure that you're really looking up to when you're looking up vertical, you know, at a 90 or 70 or 50 degree angle. You're seeing the triangle, but when you see it at a distance, it really is a circle.
+Sure, because the sightings run in flaps. We call them flaps.
+
+[02:30:40] Art Bell:  
+Right.
+
+[02:30:41] George Zeiler:  
+They come at different periods of time, like in September when Stan saw his on the 20th, we had reports from 11 different cities seeing similar type objects, and that's the other thing that's noted is that generally the sightings run consistently with various forms and colors. But this one in Estes Park, a whole family saw the ball of light come up and it went over their house. And it was the size of the house, but it went over about 20 feet over the top of their house, and this is a daytime sighting now.
+
+[02:31:20] Art Bell:  
+Mm-mm-mm.
+
+[02:31:21] George Zeiler:  
+And they could look up underneath it, and what they described underneath was when they looked at it from the bottom was a triangle, which I found absolutely amazing. So it may be the internal structure that you're really looking up to when you're looking up vertical, you know, at a 90 or 70 or 50 degree angle. You're seeing the triangle, but when you see it at a distance, it really is a circle.
 
 [02:31:52] Art Bell:  
 Well, not this one, George. The one that my wife and I saw, as I say, was about 150 feet above us.
@@ -1849,10 +1861,10 @@ Well, not this one, George. The one that my wife and I saw, as I say, was about 
 I'm going to look at it.
 
 [02:31:59] Art Bell:  
-We saw this, George, because my wife was able to somehow sense the movement over her shoulder, and so we caught it before it even passed over us. Stopped the car, got out, and watched it as it approached, moved directly over us, and then we stood and watched it float out over the Pahrump Valley toward Area 51. And I say float, not fly, because at 30 miles an hour, there is no aerodynamic flight going on, and there's no sound going on. You could hear crickets quite a mile away. This thing was defying gravity, and it was not a balloon. I can assure you, it was not a balloon.
+Now, we saw this, George, because my wife was able to somehow sense the movement over her shoulder, and so we caught it before it even passed over us. Stopped the car, got out, and watched it as it approached, moved directly over us, and then we stood and watched it float out over the Pahrump Valley toward Area 51. And I say float, not fly, because at 30 miles an hour, there is no aerodynamic flight going on, and there's no sound going on. You could hear crickets quarter mile away. This thing was defying gravity, and it was not a balloon. I can assure you, it was not a balloon. So, what-
 
 [02:32:39] George Zeiler:  
-So it wasn't a jet propelled because combustible.
+It wasn't a jet propelled because combustible engines-
 
 [02:32:42] Art Bell:  
 No, no, it wasn't jet propelled. Nor was there any sound at all associated with its propulsion.

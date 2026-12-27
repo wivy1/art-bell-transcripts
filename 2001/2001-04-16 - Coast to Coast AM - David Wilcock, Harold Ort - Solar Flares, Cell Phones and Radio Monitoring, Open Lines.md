@@ -1955,7 +1955,13 @@ Yes, satellites. You'd have even, believe it or not, even high flying planes. Yo
 Well, if you look, actually, if you look at the, I think it's the NOAA or NASA site that rates these things. They say that during an extreme flare, of the kinds we've been having here lately, if you were on an airliner going cross-country, you would get the equivalent of 100 chest X-rays.
 
 [01:57:18] Harold Ort:  
-Yeah, I heard that. Yeah, I heard more, but 100 is- that's a conservative- They had a flare the other day, an X14. That's right. And this is- they called it- I'm looking at the NOAA release here. "Superpower regions of solar cycle 23." This came out of a major sunspot group. Sunspots, for listeners, that you know, without making it technical, sunspots are good for long-distance shortwave radio communication, whether it's ham or broadcasters. But you get a flare, poof, wipes everything out.
+Yeah, I heard that. Yeah, I heard more, but 100 is- that's a conservative- They had a flare the other day, an X14.
+
+[01:57:26] Art Bell:  
+That's right.
+
+[01:57:26] Harold Ort:  
+And this is- they called it- I'm looking at the NOAA release here. "Superpower regions of solar cycle 23." This came out of a major sunspot group. Sunspots, for listeners, that you know, without making it technical, sunspots are good for long-distance shortwave radio communication, whether it's ham or broadcasters. But you get a flare, poof, wipes everything out.
 
 [01:57:47] Art Bell:  
 That's right.

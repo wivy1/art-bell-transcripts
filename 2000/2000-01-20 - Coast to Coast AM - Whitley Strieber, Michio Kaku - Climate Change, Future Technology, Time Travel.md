@@ -148,15 +148,45 @@ You are in some ways describing a kind of a hell too, though.
 Well, in some sense, some people worried about Big Brother. I think the real worry is Little Brother.
 
 [00:16:46] Art Bell:  
-Well, that's where I was. Yeah, but what about as all of this technology becomes available and it becomes very two way? Mm-hmm. What about privacy?
+Well, that's where I was. Yeah, but what about as all of this technology becomes available,
+
+[00:16:52] Michio Kaku:  
+Mm-hmm.
+
+[00:16:52] Art Bell:  
+And it becomes very two way?
+
+[00:16:53] Michio Kaku:  
+Mm-hmm.
+
+[00:16:55] Art Bell:  
+What about privacy?
 
 [00:16:56] Michio Kaku:  
-That's why we're going to have to have software programmers develop programs to shield us from the prying eyes of Little Brother. That is our next door neighbor who's nosy and wants to know everything about his sex life and about credit card transactions. 
+That's why we're going to have to have software programmers develop programs to shield us from the prying eyes of Little Brother. That is our next door neighbor who's nosy and wants to know-
+
+[00:17:07] Art Bell:  
+Right.
+
+[00:17:07] Michio Kaku:  
+Everything about his sex life-
+
+[00:17:08] Art Bell:  
+Right.
+
+[00:17:08] Michio Kaku:  
+And about credit card transactions. 
 
 See, the marketplace is supply and demand. Right now, there is a demand to find out what your buying habits are.
 
 [00:17:16] Art Bell:  
-I mean, how do we know that when all this comes to pass, you don't put your watch down on the headboard of the bed and to find yourself on worldwide glass vision the next day?
+I mean, how do we know that when all this comes to pass, you don't put your watch down on the headboard of the bed-
+
+[00:17:23] Michio Kaku:  
+Mm-hmm.
+
+[00:17:23] Art Bell:  
+And to find yourself on worldwide glass vision the next day?
 
 [00:17:29] Michio Kaku:  
 Well, that could happen if you leave your watch your watch unaccidentally forgot to turn it off and someone accesses your watch by remote control. That's why we have to have new software written to protect privacy, so we can turn our gadgets off and we can keep prying eyes away from our credit card transactions. And no, there's not a demand for that yet. But when consumer demand picks up for that, you can be sure there's going to be thousands of software programmers writing programs to block the prying eyes of little brother.

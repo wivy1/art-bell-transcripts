@@ -1211,16 +1211,34 @@ The other one is actually the Thoth deck, which is very interesting. Just to rea
 That's right.
 
 [01:59:00] Sean David Morton:  
-Demon with the roaring mouth of fire. That's correct. And then at the top is of course the lightning bolt that comes down. But it's purification through fire, lightning, flames, war. The open mouth at the base of the card alludes to the Hebrew attribution of Peh, meaning a mouth, and the eye is the eye of Shiva. The card is designed on the form of a carbon crystal. The figures falling from the tower are made of carbon. The serpent on the right is the symbol of the active will to live, which is also on a number of the flags. I might add of various Arabic countries like Dubai, and the dove on the left is passive resignation to death, but it also means peace flying away at the destruction of this particular tower. So I sent you the graphics on both of these cards for Keith to probably put up on your site or to do with as you like. So it was just something.
+Demon with the roaring mouth of fire.
+
+[01:59:02] Art Bell:  
+That's correct.
+
+[01:59:02] Sean David Morton:  
+And then at the top is of course the lightning bolt that comes down. But it's purification through fire, lightning, flames, war. The open mouth at the base of the card alludes to the Hebrew attribution of Peh, meaning a mouth, and the eye is the eye of Shiva. The card is designed on the form of a carbon crystal. The figures falling from the tower are made of carbon. The serpent on the right is the symbol of the active will to live, which is also on a number of the flags. I might add of various Arabic countries like Dubai, and the dove on the left is passive resignation to death, but it also means peace flying away at the destruction of this particular tower. So I sent you the graphics on both of these cards for Keith to probably put up on your site or to do with as you like. So it was just something.
 
 [01:59:51] Art Bell:  
-What's in the subject of the email? You know,
+What's in the subject of the email? Do you know?
 
 [01:59:55] Sean David Morton:  
-No, I think it's just a- I think it's tarot cards from Sean. I think. Okay. Just send it to you.
+No, I think it's just a- I think it's tarot cards from Sean. I think.
+
+[02:00:01] Art Bell:  
+Okay.
+
+[02:00:01] Sean David Morton:  
+I just sent it to you-
 
 [02:00:02] Art Bell:  
-Okay, got it. Got here. It is, as a matter of fact.
+Okay, got it.
+
+[02:00:03] Sean David Morton:  
+Now.
+
+[02:00:03] Art Bell:  
+Got- here it is, as a matter of fact.
 
 [02:00:05] Sean David Morton:  
 Okay, so there you go.

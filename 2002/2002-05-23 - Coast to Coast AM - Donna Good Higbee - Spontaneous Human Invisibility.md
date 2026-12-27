@@ -1853,7 +1853,13 @@ Right. Well, maybe there's some way of using, and I don't know. I'm just throwin
 I wonder if, in that state, Kirlian would still continue to register an aura.
 
 [02:40:48] Donna Good Higbee:  
-Yes. Yeah. I don't know. I don't know. Maybe not. Maybe not. You know. Maybe not. That's right. Because I think there's also very likely a dimensional element here, because I've got a number of these that talk about time problems.
+You see, I don't know. I don't know. Maybe not. Maybe not. You know.
+
+[02:40:53] Art Bell:  
+Maybe not. That's right.
+
+[02:40:53] Donna Good Higbee:  
+Because I think there's also very likely a dimensional element here, because I've got a number of these that talk about time problems.
 
 [02:41:02] Art Bell:  
 What kind of time problem?
