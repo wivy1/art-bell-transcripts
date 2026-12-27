@@ -476,7 +476,7 @@ The series will prove that to be different because the clouds in back belie the 
 I'm going to admit it would be extremely difficult. I don't argue with you there. I just say that there are a lot of the other Meier photographs that would have been, I think.
 
 [00:48:12] Michael Horn:  
-You know, that's why my focus, frankly, isn't on the photographs. It's on the scientific corroboration for the information in the case, and that will lead us to what the major predictions that. See, I'm going to cover stuff that Meier published anywhere from one week to maybe 15 years prior to either the events occurring or the same information being promoted and published as new discoveries by terrestrial science. Okay. And I've got the documentation, and that will lead us hopefully to the major predictions for these times that he has put and that are in the book as well.
+You know, that's why my focus, frankly, isn't on the photographs. It's on the scientific corroboration for the information in the case, and that will lead us to what the major predictions that. See, I'm going to cover stuff that Meier published anywhere from 1 week to maybe 15 years prior to either the events occurring or the same information being promoted and published as new discoveries by terrestrial science. Okay. And I've got the documentation, and that will lead us hopefully to the major predictions for these times that he has put and that are in the book as well.
 
 [00:48:48] Art Bell:  
 Okay. All right. Well, I guess first you've got to lay as much as you can about the credibility of the Meier case itself, because any predictions that would be forthcoming would they have to rest on something? Reflect back on whatever credibility we can establish for what happened to Billy Meier.

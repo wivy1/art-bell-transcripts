@@ -2948,7 +2948,7 @@ Well, you know, you don't have to reincarnate. As a matter of fact, what you're 
 Right, but so you're saying that you wouldn't necessarily have to come back. You could achieve the final perfection in the astral plane somehow or another. Or you know, this question is a good one. What happens to all of those souls that have not achieved level that lets them go on instead of coming back again?
 
 [02:45:09] James S. Templar:  
-Well, you know, if you can either be destroyed, and if you have a real negative and you don't learn, there is a dump heap that supposedly where people are destroyed that have no use. Other ones can stay in a learning in the astral plane, and eventually whatever happens, we don't know if there's parallel worlds they can go to. But even if this world is destroyed at some period of time, you've got to remember you're thinking like a human. You know, a day in a hundred or thousand years in the spirit realm means nothing to them. There's no time and space frame.
+Well, you know, if you can either be destroyed, and if you have a real negative and you don't learn, there is a dump heap that supposedly where people are destroyed that have no use. Other ones can stay in a learning in the astral plane, and eventually whatever happens, we don't know if there's parallel worlds they can go to. But even if this world is destroyed at some period of time, you've got to remember you're thinking like a human. You know, a day in 100 or 1,000 years in the spirit realm means nothing to them. There's no time and space frame.
 
 [02:45:36] Art Bell:  
 But a dumping ground for souls?

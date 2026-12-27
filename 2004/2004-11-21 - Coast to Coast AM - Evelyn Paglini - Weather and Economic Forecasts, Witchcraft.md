@@ -576,7 +576,7 @@ Because I have been doing and gathering this information, as I said, the last fe
 No, no. All I'm asking is, how do you put a timeline on it? In other words, if you're, let's say, you're looking at somebody's life,
 
 [00:53:27] Evelyn Paglini:  
-I try to stay within one year, and sometimes it will push me into 18 months or two years, only because they continue to ask me another question in that arena.
+I try to stay within one year, and sometimes it will push me into 18 months or 2 years, only because they continue to ask me another question in that arena.
 
 [00:53:39] Art Bell:  
 So it does work for you. Then, in other words, if you only want to look at a year, for the most part, you get what you want. You don't get something 20 years away.
@@ -678,7 +678,7 @@ It will really confirm it.
 There certainly is a gigantic housing bubble in the West, all of California, even the neighborhood I'm in here. That every property values have been going up, skyrocketing beyond all reason, and it's a bubble, and eventually it's got to burst. And it sounds like the whole economic bubble is bursting, from what you're saying.
 
 [00:59:25] Evelyn Paglini:  
-This is what I'm seeing. Even though we have these very high prices in your state as well as in mine, you're going to notice, and I feel that this is going to be reported that homes that were selling within the 10-day to two-week period are now going to be sitting for four and five months.
+This is what I'm seeing. Even though we have these very high prices in your state as well as in mine, you're going to notice, and I feel that this is going to be reported that homes that were selling within the 10-day to 2-week period are now going to be sitting for four and five months.
 
 [00:59:44] Art Bell:  
 Oh.

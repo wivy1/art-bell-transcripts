@@ -431,7 +431,7 @@ When they work on it, we know they can come up with some pretty miraculous fixes
 What would an 11-day mission for the shuttle normally cost us?
 
 [00:45:32] Richard C. Hoagland:  
-Oh, the well, doesn't matter how long. It's just getting there. Getting the shuttle into orbit is you paid your money, so whether you spend one day or 11 days,
+Oh, the well, doesn't matter how long. It's just getting there. Getting the shuttle into orbit is you paid your money, so whether you spend 1 day or 11 days,
 
 [00:45:41] Art Bell:  
 Any idea how much?

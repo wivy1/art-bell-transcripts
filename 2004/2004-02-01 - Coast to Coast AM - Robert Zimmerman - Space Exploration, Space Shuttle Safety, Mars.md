@@ -1847,7 +1847,7 @@ No. They what they have found, and I mentioned this with Polyakov. What they hav
 Right.
 
 [02:03:11] Robert Zimmerman:  
-And what they have learned is that if you do certain exercises and certain a certain regiment of diet, but mostly exercise, and that includes anywhere from 90 minutes to two hours of exercise per day, and it's got to be specific kinds of exercises, you can reduce the bone loss pretty routinely to about 0.5% a month, which in space is tolerable for getting to and from Mars without question.
+And what they have learned is that if you do certain exercises and certain a certain regiment of diet, but mostly exercise, and that includes anywhere from 90 minutes to 2 hours of exercise per day, and it's got to be specific kinds of exercises, you can reduce the bone loss pretty routinely to about 0.5% a month, which in space is tolerable for getting to and from Mars without question.
 
 [02:03:34] Art Bell:  
 Maybe Mars, but not much beyond.

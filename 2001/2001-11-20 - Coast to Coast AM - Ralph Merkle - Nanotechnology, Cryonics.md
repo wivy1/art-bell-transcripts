@@ -1384,7 +1384,7 @@ Right.
 Now, if you don't sign up, or if it doesn't work, well, we know the outcome in that case. If you do sign up and it does work, then you will have a very long and very healthy life in a very technologically advanced future. Well, we know it will be technologically advanced because we know sure we require advanced technology to.
 
 [01:35:42] Art Bell:  
-As long as we don't blow ourselves up, I would agree with you. Yes, as long as we don't blow ourselves to smithereens with this technology, then we will indeed have an advanced world. Hundred, five hundred, a thousand years.
+As long as we don't blow ourselves up, I would agree with you. Yes, as long as we don't blow ourselves to smithereens with this technology, then we will indeed have an advanced world. 100, 500, 1,000 years.
 
 [01:35:55] Ralph Merkle:  
 Let's put it this way: pretty much by definition, if you wake up, we figured out how to deal with all of the problems. If not, you'll never wake up.

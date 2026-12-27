@@ -1583,7 +1583,7 @@ Well, it's not that easy because let me tell you, this is so so amazing. I mean,
 That's right.
 
 [01:24:51] David B. Sereda:  
-And if they don't, you don't fund these guys. You may be dry and crawling through the desert for another fifty or hundred years before another genius is born.
+And if they don't, you don't fund these guys. You may be dry and crawling through the desert for another 50 or 100 years before another genius is born.
 
 [01:25:00] Art Bell:  
 Well, you might not fund them in 2004, but you might in 2024.

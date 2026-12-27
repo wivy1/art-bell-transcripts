@@ -1290,7 +1290,7 @@ Well, then I would say, well, I guess I've been wrong, and I guess there is a Go
 Yeah.
 
 [01:50:09] Matthew Alper:  
-So it'd be a different question. Would I sign if I was told, you know, if I got the book of a soul and I got to like look into it, and it said, you know, the soul is something that will last for eternity, and you will get to keep it for all eternity, et cetera, et cetera, you know. Or I could forfeit it for the next like twenty or thirty odd years of fame and fortune. Yeah. No, of course I'd say no. I'd tell it's. I'd say it's selling just fine, thank you.
+So it'd be a different question. Would I sign if I was told, you know, if I got the book of a soul and I got to like look into it, and it said, you know, the soul is something that will last for eternity, and you will get to keep it for all eternity, et cetera, et cetera, you know. Or I could forfeit it for the next like 20 or 30 odd years of fame and fortune. Yeah. No, of course I'd say no. I'd tell it's. I'd say it's selling just fine, thank you.
 
 [01:50:36] Art Bell:  
 Would you add a chapter?

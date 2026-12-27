@@ -671,10 +671,10 @@ Well, no. In fact, we're way behind the eight ball on that one. You really hit a
 All right. What kind of notice would we have? In other words, if somebody flew over Atlanta with a crop duster and dumped a bunch of anthrax, would we within 20 minutes or a half hour be hearing bulletins everywhere that there's been an attack in Atlanta? Or what? What did you say the incubation period?
 
 [00:57:16] Craig O. Thompson:  
-Well, the incubation period is anywhere from 24 hours to as much as five days. Again, depending on how much and of course the type of strain.
+Well, the incubation period is anywhere from 24 hours to as much as 5 days. Again, depending on how much and of course the type of strain.
 
 [00:57:24] Art Bell:  
-24 hours to five days. So in 30 minutes we might not hear a bulletin, huh?
+24 hours to 5 days. So in 30 minutes we might not hear a bulletin, huh?
 
 [00:57:28] Craig O. Thompson:  
 No. As a matter of fact, most biological. You know, if we stick to biological for this particular illustration.

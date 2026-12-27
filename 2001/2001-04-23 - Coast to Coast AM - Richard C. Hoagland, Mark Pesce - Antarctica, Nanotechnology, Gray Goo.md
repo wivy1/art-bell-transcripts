@@ -2060,7 +2060,7 @@ Yeah. Oh, good to have you back. All right, Mark. I was wondering. I was at Disn
 Yes.
 
 [02:27:56] Caller 3 (Jim):  
-And on the exit, they had one that was in a bell jar, oh, maybe 20 inches or two foot high, with a woman in it, and she was in 3D, actual 3D. I mean, her arms moving and all this stuff. Somehow they projected it in there, and I was just wondering how the heck did they do that, anyway?
+And on the exit, they had one that was in a bell jar, oh, maybe 20 inches or 2 foot high, with a woman in it, and she was in 3D, actual 3D. I mean, her arms moving and all this stuff. Somehow they projected it in there, and I was just wondering how the heck did they do that, anyway?
 
 [02:28:21] Mark Pesce:  
 That's actually almost like a magician. It's all done with mirrors. That's a parabolic mirror, so it's a curved mirror, and the image is projected onto the mirror, but because of the way the light reflects back from the mirror, it resolves into an image that's in front of the mirror. So it looks as though the image is solid.
