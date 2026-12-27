@@ -98,18 +98,28 @@ A voice and a warning. Can you give us the substance of these? Do you know?
 Yes, I do. The greeting is from a civilization that's not too far from here in astronomical terms. They're approximately 27 light years from this planet. The warning is in reference to a neutron pulse that is cascading through the galaxy, and it's going to come in the vicinity of this planet. And we have to do something, and they're going to help us do it to prevent the excessive amount of radiation from penetrating our atmosphere.
 
 [00:07:19] Art Bell:  
-Wow! Just like what happened to the dinosaurs.
+Wow!
 
-This is a new take. They said that today in the news.
+[00:07:20] Lee Shargel:  
+Just like what happened to the dinosaurs.
+
+[00:07:21] Art Bell:  
+This is a new take.
+
+[00:07:21] Lee Shargel:  
+And they said that today in the news.
 
 [00:07:22] Art Bell:  
-Yeah, this is certainly a new take on everything. Now, you claim to have
+Yeah, this is certainly a new take on everything. Now, you claim to have-
 
 [00:07:27] Lee Shargel:  
-HAARP is going to play an important role in this.
+And HAARP is going to play an important role in this.
 
 [00:07:29] Art Bell:  
-What is HAARP?
+What is?
+
+[00:07:30] Lee Shargel:  
+HAARP.
 
 [00:07:31] Art Bell:  
 HAARP. Last week, you say in your fax you obtained 17 classified photos of Hale-Bopp.

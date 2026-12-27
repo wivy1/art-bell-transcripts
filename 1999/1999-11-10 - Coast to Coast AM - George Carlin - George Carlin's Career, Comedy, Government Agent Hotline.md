@@ -3034,7 +3034,13 @@ Uh-huh.
 But the way it came over didn't make any sense. And-
 
 [03:22:23] Art Bell:  
-Well, all right, then let me ask you then about something you know about the witness protection program. If somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
+Well, all right, then let me ask you then about something you know about, the witness protection program.
+
+[03:22:28] Caller 16:  
+Yes.
+
+[03:22:28] Art Bell:  
+If somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
 
 [03:22:51] Caller 16:  
 There's a value.

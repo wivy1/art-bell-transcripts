@@ -617,7 +617,13 @@ Yeah.
 And they would. And believe me, it would all happen again.
 
 [00:55:20] Caller 10:  
-Yeah, yeah. I'm afraid you're right about that. As far as the existence of Planet X, I honestly don't know if it's real or not. I'm still Debating the issue, but I have given a lot of thought, and I have been doing a lot of research on it. And one thing that sticks in my head is that I really have a problem with that 2003 date. And one of the reasons that I have that problem is because I keep thinking back to the Mayan calendar.
+Yeah, yeah. I'm afraid you're right about that. As far as the existence of Planet X, I honestly don't know if it's real or not. I'm still debating the issue.
+
+[00:55:31] Art Bell:  
+Me too.
+
+[00:55:31] Caller 10:  
+But I have given a lot of thought, and I have been doing a lot of research on it. And one thing that sticks in my head is that I really have a problem with that 2003 date. And one of the reasons that I have that problem is because I keep thinking back to the Mayan calendar.
 
 [00:55:49] Art Bell:  
 Yes.

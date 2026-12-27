@@ -596,13 +596,19 @@ Right now, Motorola tested one of the Patterson cells, and I'm very impressed wi
 So, in other words, here you have a device that, once the input power is cut off, you have an obvious, documented, continuing process underway.
 
 [01:15:43] Eugene Mallove:  
-Exactly, and there can be no mistake when you have water flowing through a hot object. If it is a trivial effect, if it was just like a hot rock placed into a water stream, the water, as any of your listeners would know, should cool the hot rock, and that should be the end of it, and the process should stop, and there should be no temperature difference between input and output. But there is a temperature difference, and this effect has been seen over and over and over again in cold fusion. This is no joke. Now, furthermore, nuclear changes have been seen. Here's where we have the evidence of the process going on. All right, there is no doubt about that.
+Exactly, and there can be no mistake when you have water flowing through a hot object. If it is a trivial effect, if it was just like a hot rock placed into a water stream, the water, as any of your listeners would know, should cool the hot rock, and that should be the end of it, and the process should stop, and there should be no temperature difference between input and output. But there is a temperature difference, and this effect has been seen over and over and over again in cold fusion. This is no joke. Now, furthermore, nuclear changes have been seen. Here's where we have the evidence of the process going on.
+
+[01:16:23] Art Bell:  
+All right.
+
+[01:16:23] Eugene Mallove:  
+There is no doubt about that.
 
 [01:16:25] Art Bell:  
 What occurs?
 
 [01:16:26] Eugene Mallove:  
-Well, a whole host of things occurred. To ask what is cold fusion is about the same as asking what is chemistry at the beginning of chemistry. If you were to say what is chemistry in the beginning of, let's say, the 19th century, you know, it would be like asking for an encyclopedia. We are seeing aren't just the tip of an iceberg. In one instance, some excellent Japanese work and American work by the naval Navy people at the Naval Surface Weapons Center in California, China Lake, they have seen helium as a production. Professor Arata in Japan, who by the way was one of their original hot fusion people, now firmly in the cold fusion camp, he has seen in recent excellent publications helium-4 produced, or that is the ordinary form of helium that you find in toy balloons, and another form of helium called helium-3, which is extremely rare on Earth. So when you see it in an experiment, you know, my God, we're producing a new element from hydrogen.
+Well, a whole host of things occurred. To ask what is cold fusion is about the same as asking what is chemistry at the beginning of chemistry. If you were to say what is chemistry in the beginning of, let's say, the 19th century, you know, it would be like asking for an encyclopedia. We are seeing, Art, just the tip of an iceberg. In one instance, some excellent Japanese work and American work by the naval Navy people at the Naval Surface Weapons Center in California, China Lake, they have seen helium as a production. Professor Arata in Japan, who by the way was one of their original hot fusion people, now firmly in the cold fusion camp, he has seen in recent excellent publications helium-4 produced, or that is the ordinary form of helium that you find in toy balloons, and another form of helium called helium-3, which is extremely rare on Earth. So when you see it in an experiment, you know, my God, we're producing a new element from hydrogen.
 
 [01:17:32] Art Bell:  
 So in other words, in the process of cold fusion, they're finding helium-3
