@@ -1072,10 +1072,10 @@ Now, now, and at infinite-energy.com is the website.
 And you can of course just go to Art Bell's website, and it'll steer you right into it in what you're doing there. Are you excited about this field?
 
 [01:57:35] Eugene Mallove:  
-I'm very excited. I have to keep keep keep that excitement up, frankly, in view of the difficulties that this field has had. Let's face it, many
+I'm very excited. I have to keep keep keep that excitement up, frankly, in view of the difficulties that this field has had. Let's face it, many of us-
 
 [01:57:46] George Noory:  
-Of us. You've had many.
+And you've had many.
 
 [01:57:47] Eugene Mallove:  
 We've had many difficulties. There isn't huge funding for it. In fact, there's very little at all. But we struggle on.
@@ -1426,10 +1426,22 @@ Adolf Hitler's nuclear program was slowed down by several years because of conta
 From the what station?
 
 [02:38:29] Caller 21 (Steve):  
-From the International Space Station, since it's rumored that you can purify sample materials to a much finer quality than we can on the Earth. Huh. And my second question is, is dark matter and things like this modern physics means of backpedaling to find ether? Yes, the way it
+From the International Space Station.
+
+[02:38:30] Eugene Mallove:  
+Oh, the space station, yes.
+
+[02:38:31] Caller 21 (Steve):  
+Since it's rumored that you can purify sample materials to a much finer quality than we can on the Earth.
+
+[02:38:38] Eugene Mallove:  
+Uh-huh.
+
+[02:38:38] Caller 21 (Steve):  
+And my second question is, is dark matter and things like this modern physics means of backpedaling to find ether? And could you-
 
 [02:38:49] Eugene Mallove:  
-Is. First of all, on the business of the potential Nazi atomic bomb, I didn't know much about their problems with purification. I mean, what was the problem?
+Yes, in a way it is. First of all, on the business of the potential Nazi atomic bomb, I didn't know much about their problems with purification. I mean, what was the problem?
 
 [02:39:01] George Noory:  
 They came close, though, didn't they?

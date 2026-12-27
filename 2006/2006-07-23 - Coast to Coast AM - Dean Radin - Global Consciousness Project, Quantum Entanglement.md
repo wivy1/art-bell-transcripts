@@ -1245,16 +1245,22 @@ Most students who are interested in this do end up in Europe. Yes.
 All right. On the international line, you're on the air with Dr. Dean Radin and Art Bell. Good morning, or whatever.
 
 [02:24:14] Caller 11:  
-Morning, Art. Morning, Dr. Radin. I did some experiments way back when for downhole tools, you know, for oil wells, and we used neutron detectors and gamma ray detectors. And it was a prototype, and I was the only one that could make it work. We were just measuring a measurement of the difference between chlorine and hydrogen using, you know, a neutron source. Every time I walked up to it, it would work. Others, it didn't work. You know, everybody else was just you know tearing their hair out because you know the thing wouldn't work. It's
+Morning, Art. Morning, Dr. Radin. I did some experiments way back when for downhole tools, you know, for oil wells, and we used neutron detectors and gamma ray detectors. And it was a prototype, and I was the only one that could make it work. We were just measuring a measurement of the difference between chlorine and hydrogen using, you know, a neutron source. Every time I walked up to it, it would work. Others, it didn't work. You know, everybody else was just you know tearing their hair out because, you know-
+
+[02:24:43] Art Bell:  
+Huh.
+
+[02:24:44] Caller 11:  
+The thing wouldn't work.
 
 [02:24:46] Dean Radin:  
-Like the opposite of Murphy's law.
+It's like the opposite of Murphy's law.
 
 [02:24:49] Caller 11:  
-No, when you stick things downhole, you're sticking it in Murphy's mother's kitchen oven. So,
+No, when you stick things downhole, you're sticking it in Murphy's mother's kitchen oven. So, and everything goes wrong.
 
 [02:24:53] Art Bell:  
-Hey, listen, I listen. How about this? How about cold fusion? Now, there's an interesting example. I think Pauling and Fleischmann - they went, ended up going to Europe, but a number of universities tried to get cold fusion to work, and in some cases, they did get it to work. But in many other cases, they didn't. And one almost has to wonder if intent didn't have something to do with the whole thing.
+Hey, listen, I listen. How about this? How about cold fusion? Now, there's an interesting example. I think Pons and Fleischmann - they went, ended up going to Europe, but a number of universities tried to get cold fusion to work, and in some cases, they did get it to work. But in many other cases, they didn't. And one almost has to wonder if intent didn't have something to do with the whole thing.
 
 [02:25:18] Caller 11:  
 Well, with the tools that we were working with, you know, we were just basically detecting different speeds of neutrons and ratios of them. But for some reason, if somebody else tried to run this tool, it wouldn't work. And as soon as I walked up to it and said, "You know, hey, what's wrong, little baby?" and bang, you know, it would work. And I had PhDs tearing their hair out.
