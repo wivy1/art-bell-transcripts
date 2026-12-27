@@ -793,8 +793,20 @@ Yeah.
 [01:12:23] Caller 2:  
 Yes, outside the house, not attempting to enter. And there is a second part to this question, and I just want you to bring this point up because I do carry a gun. I carry a 357 Magnum revolver with Black Talon, and I go to people's houses uninvited, unasked, and unwelcome for a living.
 
-[01:12:42] Art Bell:  
-Are you a burglar? Are are you a burglar? or a salesman?
+[01:12:42] Alexander Jason:  
+Are you a burglar?
+
+[01:12:43] Art Bell:  
+Are-
+
+[01:12:43] Caller 2:  
+What?
+
+[01:12:44] Art Bell:  
+Are you a burglar or a salesman?
+
+[01:12:44] Alexander Jason:  
+Or a bill collector or what?
 
 [01:12:46] Caller 2:  
 Oh no, I'm a process server.
@@ -956,7 +968,13 @@ Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter
 Good question.
 
 [01:20:04] Alexander Jason:  
-Good question. Now, generally, as I mentioned, the police. Let's say you shoot this fellow. The police in a situation like this are generally very sympathetic to you. They see that you're out of this and you're coming home from work and this is a guy who had no business getting in your car you don't know him and now let's say you shot and killed him so it's your story versus the physical evidence if the physical evidence is consistent with what you said then there's no witnesses or witnesses who agree with what you say then that's pretty much it you you can generally use deadly force to protect yourself in that situation where you're in a car alone and a guy gets in and then depending on what he says generally but well I'd say generally you're you can use a gun but you might first if if this was possible that you had the gun out and you said get out of the car and then he didn't and he moved towards you then you shot him. That would be generally justifiable. I mean, I can't talk about the laws in your state and so on, what will happen in your particular aspect. But if a woman driving alone and someone gets into the car and threatens rape, you can generally use self a gun of self defense.
+Good question. Now, generally, as I mentioned, the police. Let's say you shoot this fellow. The police in a situation like this are generally very sympathetic to you. They see that you're out of this and you're coming home from work and this is a guy who had no business getting in your car you don't know him and now let's say you shot and killed him so it's your story versus the physical evidence if the physical evidence is consistent with what you said then there's no witnesses or witnesses who agree with what you say then that's pretty much it you you can generally use deadly force to protect yourself in that situation where you're in a car alone and a guy gets in and then depending on what he says generally but well I'd say generally you're you can use a gun but you might first if if this was possible that you had the gun out and you said get out of the car and then he didn't and he moved towards you then you shot him.
+
+[01:21:00] Caller 4 (Renee):  
+Mm-hmm.
+
+[01:21:01] Alexander Jason:  
+That would be generally justifiable. I mean, I can't talk about the laws in your state and so on, what will happen in your particular aspect. But if a woman driving alone and someone gets into the car and threatens rape, you can generally use self- a gun of self-defense.
 
 [01:21:18] Caller 4 (Renee):  
 Yeah, and another thing I would be worried about there is if I didn't pull the gun and he found it later.
@@ -968,13 +986,31 @@ Yes.
 You know, if I let him move me from one area to another.
 
 [01:21:30] Alexander Jason:  
-Well, that's that's yes, you should not let him do that. And I would counsel people. I told my child, if you're walking down the street and someone pulls up in a car and pulls a gun on you and says, "Get in the car," don't get in the car. run. He probably will not shoot you because he doesn't want to attract attention, and you're gone now. He might, but if you get in the car, you can figure your chances of dying are very high. So just run, scream, and like Buddy Bird, and run and zigzag as you're running away, and that probably will will will be much better than get than getting in the car. So you're right about that.
+Well, that's that's yes, you should not let him do that. And I would counsel people. I told my child, if you're walking down the street and someone pulls up in a car and pulls a gun on you and says, "Get in the car," don't get in the car. Run.
+
+[01:21:45] Caller 4 (Renee):  
+Oh yeah.
+
+[01:21:45] Alexander Jason:  
+He probably will not shoot you because he doesn't want to attract attention, and you're gone now. He might, but if you get in the car, you can figure your chances of dying are very high.
+
+[01:21:54] Caller 4 (Renee):  
+Right.
+
+[01:21:54] Alexander Jason:  
+So just run, scream, and like Buddy Bird, and run and zigzag as you're running away, and that probably will will will be much better than get than getting in the car. So you're right about that.
 
 [01:22:05] Caller 4 (Renee):  
-Okay. Okay.
+Okay.
 
 [01:22:05] Art Bell:  
-Well, thanks a lot. Thank you very much. And it brings up another question, and that is the way the law will look at an incident of that sort in a car with a woman versus a man. A difference?
+Fascinating. All right.
+
+[01:22:06] Caller 4 (Renee):  
+Okay, well, thanks a lot.
+
+[01:22:07] Art Bell:  
+Thank you very much. And it brings up another question, and that is the way the law will look at an incident of that sort in a car with a woman versus a man. A difference?
 
 [01:22:20] Alexander Jason:  
 Yeah, there's a difference. There always is. I mean, if you're a little 85-pound old woman in a wheelchair and some big six foot foot two guy. To make things extreme, she can get away a lot more than you can. They're going to say to you, "Why didn't you run away? Why didn't you punch him or whatever you could have done?" But someone who's clearly at a disadvantage, they'll be much more sympathetic to.

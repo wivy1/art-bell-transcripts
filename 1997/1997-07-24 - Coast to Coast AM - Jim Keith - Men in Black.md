@@ -1457,7 +1457,19 @@ Judy and I stood there and watched this,
 Yes,
 
 [01:56:14] Caller 16 (Linda):  
-Horrified, and we run back into the house and told everybody what we had seen, and my dad said, "Well, he said let's go up and drive along the backside of the cemetery. The name of the street is State Street, and he said, 'See if we can see anything up there.' We drove up there, drove up and down, couldn't see anything. Went home. The next morning was it like a Saturday morning, and my husband and I used to go over and have coffee and rolls with my parents on Saturday morning. We were over there, and my dad said, 'Where does it look? Thing came down now, did you say?' And I said, 'It looked like it was the highest point in the cemetery.' And he says, 'Well, he says why don't we just drive up there in case and look around?' So my mother, my dad, I, my 21-year-old brother, and my husband, and my baby, and I went up there.
+Horrified, and we run back into the house and told everybody what we had seen, and my dad said, "Well," he said, "let's go up and drive along the backside of the cemetery."
+
+[01:56:28] Art Bell:  
+Huh.
+
+[01:56:28] Caller 16 (Linda):  
+The name of the street is State Street.
+
+[01:56:30] Art Bell:  
+Yeah.
+
+[01:56:31] Caller 16 (Linda):  
+And he said, "See if we can see anything up there." We drove up there, drove up and down, couldn't see anything. Went home. The next morning was it like a Saturday morning, and my husband and I used to go over and have coffee and rolls with my parents on Saturday morning. We were over there, and my dad said, 'Where does it look? Thing came down now, did you say?' And I said, 'It looked like it was the highest point in the cemetery.' And he says, 'Well, he says why don't we just drive up there in case and look around?' So my mother, my dad, I, my 21-year-old brother, and my husband, and my baby, and I went up there.
 
 [01:57:08] Art Bell:  
 So- carful.
