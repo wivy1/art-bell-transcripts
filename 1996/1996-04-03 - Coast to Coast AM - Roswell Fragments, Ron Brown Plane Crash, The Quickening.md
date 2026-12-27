@@ -1581,7 +1581,7 @@ Well, the RealAudio program is available for free on the internet.
 I see. So, do you have to have a special kind of modem or something in order to use all that? Or
 
 [01:48:45] Art Bell:  
-Well, just a regular old modem will do the trick. Now, it should be capable of speeds for RealAudio purposes of at least fourteen four.
+Well, just a regular old modem will do the trick. Now, it should be capable of speeds for RealAudio purposes of at least 14.4.
 
 [01:48:54] Caller 21:  
 I see.
@@ -1605,7 +1605,7 @@ Yes, they do. I'm sure.
 How does that compare, let's say, with pictures? You know, transmitting pictures. Is it about the same speed for pictures, or does it have to be a lot fast?
 
 [01:49:17] Art Bell:  
-Well, interestingly, the new product we have developed called Vidian transmits pictures and audio also at that same speed, fourteen four, over regular telephone lines, which is an amazing, astounding technology, and so people can actually call me up, and I've got a camera pointed at me, and they can see me sitting here doing my show. Just dial up and see me sitting here.
+Well, interestingly, the new product we have developed called Vidian transmits pictures and audio also at that same speed, 14.4, over regular telephone lines, which is an amazing, astounding technology, and so people can actually call me up, and I've got a camera pointed at me, and they can see me sitting here doing my show. Just dial up and see me sitting here.
 
 [01:49:42] Caller 21:  
 That's really something.

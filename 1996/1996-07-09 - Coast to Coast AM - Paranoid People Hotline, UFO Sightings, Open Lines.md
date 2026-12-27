@@ -3985,10 +3985,10 @@ This gentleman from RealAudio mentioning that they were changing your live feed?
 No.
 
 [02:48:51] Caller 52 (Sharon):  
-That was because I got dropped while you were talking to the truck driver, and then when I bring it back up, ooh, graduated to twenty-eight point eight.
+That was because I got dropped while you were talking to the truck driver, and then when I bring it back up, ooh, graduated to 28.8.
 
 [02:49:00] Art Bell:  
-You, you, oh, maybe they. Do you have a twenty-eight-eight modem?
+You, you, oh, maybe they. Do you have a 28.8 modem?
 
 [02:49:05] Caller 52 (Sharon):  
 Yes.
