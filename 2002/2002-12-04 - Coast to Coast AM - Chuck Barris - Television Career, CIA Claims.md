@@ -2135,7 +2135,13 @@ I'll tell you. And I had my own show for seven years. I thought it was pretty go
 Oh, thank you.
 
 [02:08:53] Caller 9:  
-And Mr. Barris, yes, sir. How? No. What would you suggest to an individual today, to help them find a way to get into the TV or the radio media, besides stepping out of the box, and remember the fact that there are only two places we could be in the world: one's in heaven, one's in hell. We are not in heaven, therefore, with the other place availability and the open-mindedness that is permeating our country, what would you suggest for that young person?
+And Mr. Barris?
+
+[02:08:55] Chuck Barris:  
+Yes, sir.
+
+[02:08:57] Caller 9:  
+How- no, what would you suggest to an individual today, to help them find a way to get into the TV or the radio media, besides stepping out of the box, and remember the fact that there are only two places we could be in the world: one's in heaven, one's in hell. We are not in heaven, therefore, with the other place availability and the open-mindedness that is permeating our country, what would you suggest for that young person?
 
 [02:09:31] Art Bell:  
 All right. Well, you know what? Even a better question, or a better way to ask it, is: Would you even suggest to anybody, Chuck, that they get into broadcasting, whether it be radio or television or the performing arts? What do you say to somebody like that? Do you warn them?

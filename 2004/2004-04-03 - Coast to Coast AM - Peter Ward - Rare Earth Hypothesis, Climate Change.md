@@ -1059,19 +1059,25 @@ Well, methane, as you know, comes commonly from volcanoes, even though we can't 
 A little pun there.
 
 [01:52:14] Peter Ward:  
-Well, too late for me. If it is, I didn't see a comment.
+Well, yeah, too late for me. If it is, I didn't see it coming.
 
 [01:52:19] Art Bell:  
 Yes, methane, sure, a byproduct of living organisms and volcanoes. No volcanoes. It really does look like there might be life there. It doesn't seem like, though. To be honest with you, Peter, that whatever life we might have put there with our earlier probes could have evolved quickly enough to be producing methane at those levels. Does it to you?
 
 [01:52:46] Peter Ward:  
-Viking got there in, what, '76? Yeah. Two Viking probes themselves. What if we have subterranean water and it's just a bacterium after all? You could get bacteria grow pretty darn fast. Not totally far-fetched.
+Well, Viking got there in, what, '76?
+
+[01:52:49] Art Bell:  
+Yeah.
+
+[01:52:49] Peter Ward:  
+Two Viking probes themselves. What if we have subterranean water and it's just a bacterium after all? You could get bacteria grow pretty darn fast. Not totally far-fetched.
 
 [01:53:02] Art Bell:  
 Well, this argument will never end, then, will it? This is-
 
 [01:53:06] Peter Ward:  
-That's the scary thing, Art. Let's say we get the microbes and they have DNA just like ours. There's two possibilities: either you know DNA independently evolved there, or as a cross contaminant? How would you know?
+Well, that's the scary thing, Art. Let's say we get the microbes and they have DNA just like ours. There's two possibilities: either you know DNA independently evolved there, or as a cross contaminant? How would you know?
 
 [01:53:20] Art Bell:  
 Well, you wouldn't, but except again to say, to evolve, to be sufficiently progressed to produce that kind of methane would seem unlikely in that period of time.

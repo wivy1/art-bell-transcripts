@@ -1113,19 +1113,37 @@ Would I live through it?
 Well, if you have a large enough, a massive enough object with a large enough wormhole, then you may be able to walk through it. Yeah, we've calculated the tidal forces when you walk through one of these things. It's possible that if you have enough of this matter, you could walk through it and not feel anything more than simply being on an airline flight through one of these things.
 
 [01:51:45] Art Bell:  
-Do you imagine that I might step into on the other side?
+What do you imagine that I might step into on the other side?
 
 [01:51:52] Michio Kaku:  
-Well, it depends on how you solve Einstein's equations. Einstein's equations do allow for space to be bent back in on itself, and of course, before we walk into one of these things, we should calculate the geometry of it and estimate, to our best degree of accuracy, what's on the other side.
+Well, it depends on how you solve Einstein's equations. Einstein's equations do allow for space to be bent back in on itself.
 
-[01:52:09] Art Bell:  
-Send a cat or two through, right? And then, but I mean, but let's a probe, okay? It would be traversable, so the probe could come back and send photographs, right?
-
-[01:52:20] Michio Kaku:  
+[01:52:00] Art Bell:  
 Yeah.
 
-[01:52:21] Art Bell:  
-What do you imagine, Professor, that we might see in those photographs? I mean, would we see our own world at a different time? Would we see a different world? Would it be a different dimension with a different race of people walking around? What are the possibilities?
+[01:52:00] Michio Kaku:  
+And of course, before we walk into one of these things, we should calculate the geometry of it and estimate, to our best degree of accuracy, what's on the other side.
+
+[01:52:09] Art Bell:  
+Send a cat or two through, and-
+
+[01:52:11] Michio Kaku:  
+Right. And then send a probe through it.
+
+[01:52:12] Art Bell:  
+But I mean, but let's- a probe, okay? Even a probe, but-
+
+[01:52:15] Michio Kaku:  
+It would be traversable, so the probe could come back.
+
+[01:52:17] Art Bell:  
+And send photographs. Pictures.
+
+[01:52:19] Michio Kaku:  
+And send photographs, right.
+
+[01:52:20] Art Bell:  
+Yeah. What do you imagine, Professor, that we might see in those photographs? I mean, would we see our own world at a different time? Would we see a different world? Would it be a different dimension with a different race of people walking around? What are the possibilities?
 
 [01:52:37] Michio Kaku:  
 It could just be our own universe displaced dramatically in space and time. A wormhole that simply connects our own universe with itself. Okay,

@@ -533,7 +533,19 @@ So dark matter is definitely some weird stuff.
 Wait, wait. Why would it do that?
 
 [01:16:20] Michio Kaku:  
-Because of gravity. It has no electric charge and therefore it goes right through matter as if it was a ghost. However, it does obey gravity, and so like a ball bouncing back and forth, it'll go all the way to China, stop, reverse itself, and come all the way back to well New York where I am, and oscillate between New York and China, as if the Earth weren't there. That's amazing. Dark matter is some pretty freaky stuff.
+Because of gravity. It has no electric charge and therefore it goes right through matter as if it was a ghost. However, it does obey gravity, and so like a ball bouncing back and forth, it'll go all the way to China, stop, reverse itself, and come all the way back to well New York where I am, and oscillate between New York and China, as if-
+
+[01:16:44] Art Bell:  
+Wow.
+
+[01:16:44] Michio Kaku:  
+The Earth weren't there. I mean-
+
+[01:16:46] Art Bell:  
+That's amazing.
+
+[01:16:47] Michio Kaku:  
+Dark matter is some pretty freaky stuff.
 
 [01:16:50] Art Bell:  
 Yes, it is, and it's a perfect title for this program, I thought. So, you actually think we're going to be able to create dark matter?

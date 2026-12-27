@@ -1151,7 +1151,13 @@ Yeah, you know what? That sound, as described, I don't want to see that creature
 On Skype, you're on the air, Matthew.
 
 [01:54:39] Caller 8 (Matthew):  
-Art Bell, praise the Lord, hallelujah! I finally got through. Yes. Now this woman is a very good guest, but I have to say that West Virginia has been a state since 1861, and Mothman is not from Virginia.
+Art Bell, praise the Lord, hallelujah! I finally got through.
+
+[01:54:44] Art Bell:  
+Yes.
+
+[01:54:44] Caller 8 (Matthew):  
+Now this woman is a very good guest, but I have to say that West Virginia has been a state since 1861, and Mothman is not from Virginia.
 
 [01:54:56] Art Bell:  
 Wait a minute, West Virginia.
@@ -1163,19 +1169,34 @@ Yes, West Virginia.
 And then Virginia.
 
 [01:55:01] Caller 8 (Matthew):  
-Yes. West Virginia has been a state since 1861. Oh, okay. Point Pleasant is in West Virginia, not Virginia. Okay.
+Yes. West Virginia has been a state since 1861.
+
+[01:55:07] Art Bell:  
+Oh, okay.
+
+[01:55:08] Caller 8 (Matthew):  
+Point Pleasant is in West Virginia, not Virginia.
+
+[01:55:12] Art Bell:  
+Okay.
 
 [01:55:12] Linda S. Godfrey:  
-Right. If if I thought that I said West Virginia, I may have misspoken. I'm I apologize if I did, but
+Right. If if I thought that I said West Virginia, I may have misspoken. I'm I apologize if I did, but-
 
 [01:55:17] Caller 8 (Matthew):  
-That's I
+That's-
 
 [01:55:18] Linda S. Godfrey:  
-Do. But you're entirely correct, of course. But
+I do- But you're entirely correct, of course.
+
+[01:55:19] Caller 8 (Matthew):  
+That's fine. Thanks.
+
+[01:55:21] Linda S. Godfrey:  
+And, you know, maybe-
 
 [01:55:22] Caller 8 (Matthew):  
-I'd say werewolves are very real, Mr. Bell. They are satanic influences, and these the werewolf call sounds like the cry of the unborn baby whose blood these people have been baptized in, and the mothers who never got to hold their baby. They are witches.
+But I have to say werewolves are very real, Mr. Bell. They are satanic influences, and these the werewolf call sounds like the cry of the unborn baby whose blood these people have been baptized in, and the mothers who never got to hold their baby. They are witches.
 
 [01:55:39] Art Bell:  
 Are they? You know, I have a question for you.

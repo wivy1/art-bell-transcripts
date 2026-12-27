@@ -1122,7 +1122,13 @@ If they get them too early, then they lose all interest.
 Professor, look, I'm going to bring you back here because I can't help myself. I just feel it's in you to do this. Carl Sagan had a series. If a large television network came to you and wanted you to do a series, like Carl Sagan, in which you explain the kind of things that you talk about on this program and others, is that something that you would do?
 
 [02:16:01] Michio Kaku:  
-I'd be tempted to. Yes. You know, when I was a child, it was so frustrating realizing that there were no good TV programs, there were no good textbooks. I wanted to learn about the fourth dimension. I wanted to learn about hyperspace and things, but there was nothing available to me as a kid. So I had to seek it out. So I think that if there were science specials on the level of a Cosmos series, then another generation, a whole another generation of young people could aspire to become the next Einstein.
+I'd be tempted to. Yes. You know, when I was a child, it was so frustrating realizing that there were no good TV programs, there were no good textbooks. I wanted to learn about the fourth dimension. I wanted to learn about hyperspace and things, but there was nothing available to me as a kid. So I had to seek it out. So I think that if there were science specials on the level of a Cosmos series,
+
+[02:16:25] Art Bell:  
+Yes.
+
+[02:16:26] Michio Kaku:  
+Then another generation, a whole another generation of young people could aspire to become the next Einstein.
 
 [02:16:33] Art Bell:  
 I mean, after all, that would be the mass mentoring that you could achieve, which would be a big, big mark. Who knows how many Einsteins you might set on path? And so, I'm anxious for that to occur because I think we need it.

@@ -1196,13 +1196,46 @@ We do, and I'm glad you brought that up.
 Okay, we've got it linked on our website, `coasttocoastam.com`. But I presume you- I mean, go ahead and give out your URL.
 
 [01:11:12] Brendan Cook:  
-Well, the URL is ghostpix, that's G-H-O-S-T-P-I-X, `ghostpix.com`. Now the reason I'm glad you brought that up is on the last show we did with you, we were talking about how our bandwidth for that month was going to be horrible because of doing your show, obviously. Yeah. And it was. That's right. We got a horrendous bill from it. Yeah. Yeah. But thanks to your show, we had a wonderful man contact us named Jamie Morgan, and he actually provided us with a server.
+Well, the URL is ghostpix, that's G-H-O-S-T-P-I-X, `ghostpix.com`. Now the reason I'm glad you brought that up is on the last show we did with you, we were talking about how our bandwidth for that month was going to be horrible-
+
+[01:11:28] Art Bell:  
+Yeah.
+
+[01:11:29] Brendan Cook:  
+Because of doing your show, obviously.
+
+[01:11:31] Barbara McBeath:  
+And it was.
+
+[01:11:31] Art Bell:  
+That's right.
+
+[01:11:32] Brendan Cook:  
+And we got a horrendous bill-
+
+[01:11:34] Art Bell:  
+Yeah.
+
+[01:11:34] Brendan Cook:  
+From it.
+
+[01:11:34] Art Bell:  
+Yeah.
+
+[01:11:35] Brendan Cook:  
+But thanks to your show, we had a wonderful man contact us named Jamie Morgan, and he actually provided us with a server.
 
 [01:11:46] Art Bell:  
 Oh really? And bandwidth?
 
 [01:11:48] Brendan Cook:  
-And more bandwidth than we could ever ask for. Wow. So we are now able to present pretty much as many voices and as many videos as we want. So really, I'd like to test that tonight and have as many people hit that site as they can.
+And more bandwidth than we could ever ask for. So-
+
+[01:11:51] Art Bell:  
+Wow.
+
+[01:11:51] Brendan Cook:  
+We are now able to present pretty much as many voices and as many videos as we want. So really, I'd like to test that tonight and have as many people hit that site as they can.
 
 [01:12:06] Art Bell:  
 All right, that's `www.ghostpix.com`. G-H-O-S-T-P-I-X dot com. Right?
