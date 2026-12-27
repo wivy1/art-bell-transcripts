@@ -1859,10 +1859,16 @@ No, it's more than an inference. A light doesn't heat up a cable.
 No, no, it had to be something pretty massive and draining a lot of power. So at this point, I call Larry and I said, "When is your next scheduled trip for Egypt?" And he said, "Oh, next week." And I said, "Fine, get thee to an airplane." And we proceeded to make an arrangement for videos and film cameras and all that. He got on the plane. He arrived. What was it? 10 days ago.
 
 [02:27:13] Larry Hunter:  
-I arrived on the 16th at about 4:30 there time.
+I arrived on the 16th at about 4:30 their time.
 
 [02:27:16] Richard C. Hoagland:  
-Which is the night before I did the show last week, where we talked about NASA and Egypt and Venus. And this is what Larry saw.
+Which is the day-
+
+[02:27:17] Larry Hunter:  
+If you'll let me-
+
+[02:27:18] Richard C. Hoagland:  
+The night before I did the show last week, where we talked about NASA and Egypt and Venus. And this is what Larry saw.
 
 [02:27:27] Larry Hunter:  
 All right. What we did, if I'll just try and give you a chronology here, Art,
@@ -1871,10 +1877,28 @@ All right. What we did, if I'll just try and give you a chronology here, Art,
 As quick as you can, Larry.
 
 [02:27:32] Larry Hunter:  
-Right now, I've got a fax coming to you or an email with three or more pictures of what I'm talking about right now. My person that was going to help me in this because I'm so well known over there, we had to use a third person or a second person to go in and be my eyes, so to speak, but under my direction. Well, when he first went in on the 17th, he saw a two large bags sitting on the Grand Gallery steps, directly below the hole of the Davison entrance above. He saw the two ladders of which one is relatively long and the other one extends it to make it enough distance to get to the hole. And then he saw the power cords going up, and he also saw and noticed that the video camera, which is security for the pyramid, was facing the wall. He took one piece of the rock out of the bag of which the top one had also two plastic bottles for bottled water, which were empty. The photographs photograph that I'm sending you will show you those bags sitting there on the 17th of June. One day after we arrived, going up through just to get a case of the place, and then on the next day we went back and took more pictures and got more samples from the bags that were there. These are pristine, looks to me to be Torrington limestone rocks with no dirt around them or anything like that. So then from that evidence, I called Richard immediately and informed him of the discoveries that we were encountering.
+Right now, I've got a fax coming to you or an email with three or more pictures of what I'm talking about right now. My person that was going to help me in this because I'm so well known over there, we had to use a third person or a second person to go in and be my eyes, so to speak, but under my direction. Well, when he first went in on the 17th, he saw two large bags sitting on the Grand Gallery steps, directly below the hole of the Davison entrance above. He saw the two ladders of which one is relatively long and the other one extends it to make it enough distance to get to the hole. And then he saw the power cords going up, and he also saw and noticed that the video camera, which is security for the pyramid, was facing the wall. He took one piece of the rock out of the bag of which the top one had also two plastic bottles for bottled water, which were empty. The photographs that I'm sending you will show you those bags sitting there on the 17th of June. One day after we arrived, going up-
+
+[02:28:38] Art Bell:  
+Mm.
+
+[02:28:39] Larry Hunter:  
+Through just to get a case of the place, and then on the next day we went back and took more pictures and got more samples from the bags that were there. These are pristine, looks to me to be Torrington limestone rocks with no dirt around them or anything like that. So then from that evidence, I called Richard immediately and informed him of the discoveries that we were encountering.
 
 [02:29:03] Art Bell:  
-In other words, you have proof. They're rocks, yeah. Yeah, I've got one here. You have proof, and these are the rocks that they would have somehow disgorged from their position as they dig toward this chamber secretly.
+In other words, you have proof.
+
+[02:29:06] Larry Hunter:  
+They're rocks, yes.
+
+[02:29:07] Art Bell:  
+You have-
+
+[02:29:07] Larry Hunter:  
+I've got one here in L.A.
+
+[02:29:08] Art Bell:  
+You have proof, and these are the rocks that they would have somehow disgorged from their position as they dig toward this chamber secretly.
 
 [02:29:17] Larry Hunter:  
 Right, but now the part that I was discussing with Richard is that these rocks may be the last opening before they go in.
@@ -2429,13 +2453,31 @@ The point is that the model that we have been putting forward now, ever since we
 Let me give you a theory on that, Richard. Maybe some of those items that you and your Clementine programs that you were going around the country is that you were theorizing that objects were brought back. Is it possible that those objects are what Farouk took into the Queen's room?
 
 [03:03:34] Richard C. Hoagland:  
-I would more likely think that the guard is not familiar with modern telecommunications equipment, and in fact, what was in that aluminum suitcase was what you said: a computer and a video robot, or theorize even more.
+I would more likely think that the guard is not familiar with modern telecommunications equipment, and in fact, what was in that aluminum suitcase was what you said: a computer and a video robot designed to look behind the door.
 
-[03:03:50] Larry Hunter:  
-Maybe the items that were brought for the moon, because somehow they were taken from here and stored there until such time as they could be brought back. That raises another important possibility. I, you know,
+[03:03:48] Larry Hunter:  
+Or theorize even more. Maybe the items that were brought for the moon, because somehow they were taken from here and stored there until such time as they could be brought back.
+
+[03:03:57] Richard C. Hoagland:  
+That raises another important possibility.
+
+[03:04:00] Larry Hunter:  
+I, you know, I don't mind-
+
+[03:04:01] Richard C. Hoagland:  
+All right?
+
+[03:04:02] Larry Hunter:  
+Theorizing on that also.
 
 [03:04:02] Richard C. Hoagland:  
-I don't mind theorizing on this. No, no, no. I think you're onto something here. If there is, all right, let me back up. In the Egyptian text art, there is a clear connection between the Giza Plateau and the moon, between the keeper of the pyramid, Pharaoh, who was a moon god. All right, there are all kinds of texts relating that complex of pyramids to the moon itself. We know now that there are artifacts on the moon. At least from investigation, we know. We know that we went to the moon according to a certain ancient Egyptian plan.
+No, no, no. I think you're onto something here. If there is, all right, let me back up. In the Egyptian text, Art, there is a clear connection between the Giza Plateau and the moon, between the-
+
+[03:04:16] Art Bell:  
+Yes.
+
+[03:04:17] Richard C. Hoagland:  
+Keeper of the pyramid, Thoth, who was a moon god. All right, there are all kinds of texts relating that complex of pyramids to the moon itself. We know now that there are artifacts on the moon. At least from our investigation, we know. We know that we went to the moon according to a certain ancient Egyptian plan.
 
 [03:04:36] Art Bell:  
 Yes.
@@ -2444,7 +2486,7 @@ Yes.
 It's conceivable that John Kennedy's vision, part of a Masonic tradition, impelled forward a space agency in secret designs to go and retrieve things that were specifically forecast would be found in certain places in archives that were buried thousands of years ago under the Giza Plateau or in the pyramid itself.
 
 [03:05:00] Art Bell:  
-Well, I hear the argument, Richard, that what is at Giza belongs to the world. I don't necessarily agree with that argument. I would, in a larger sense, maybe it is true, but in fact, Egypt is a sovereign nation. Now, if Egypt, acting on its own, wanted to do archaeology, I guess they would have that right, and we might sit back and grumble and mumble and say, "Come on, folks, this is of concern to the entire world," and we might have some reason to be doing that. But basically, they're a sovereign nation; they can do what they want. If, however, somebody is acting independently, and our nation, America, is influencing our man, or the way you've described him, Ahiawas, to do something secretly for us, then that needs to be exposed, and that's what I think this is all about.
+Well, I hear the argument, Richard, that what is at Giza belongs to the world. I don't necessarily agree with that argument. I would, in a larger sense, maybe it is true, but in fact, Egypt is a sovereign nation. Now, if Egypt, acting on its own, wanted to do archaeology, I guess they would have that right, and we might sit back and grumble and mumble and say, "Come on, folks, this is of concern to the entire world," and we might have some reason to be doing that. But basically, they're a sovereign nation; they can do what they want. If, however, somebody is acting independently, and our nation, America, is influencing our man, or the way you've described him, Zahi Hawass, to do something secretly for us, then that needs to be exposed, and that's what I think this is all about.
 
 [03:05:57] Richard C. Hoagland:  
 One of the key things here is the relationship Hawass and the ARE, the Cayce Foundation, the Association for Research and Enlightenment. This fall in August, I was scheduled to speak at the ARE conference in Virginia Beach, as was Dr. Hawass, as was Robert Bauval, and several other people. When I talked with John Van Auken a few weeks ago, and he informed me that he did not want me to bring a video crew and to video our presentation, I pulled out. When he informed me that basically he only wanted 270 some people in a small room in Virginia Beach to see what we had figured out, and not the rest of the world or the rest of the audience or the rest of people are interested, I said, John, thank you very kindly, but I'm not going to play. There is some kind of interesting relationship documented between ARE and Dr. Hawass and Mark Lehner and don't leave Mark Lehner out. PhD. Don't leave who out, Larry? Mark Lehner. Well, Mark Lehner is another interesting shadowy figure.

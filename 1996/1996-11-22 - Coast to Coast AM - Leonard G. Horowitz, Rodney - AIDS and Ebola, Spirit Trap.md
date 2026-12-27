@@ -2629,7 +2629,7 @@ So, in other words, you think Everett should be freed?
 Well, I do for for if Everett has never has done nothing but send good information for them.
 
 [02:26:15] Art Bell:  
-Well, now that's that's a thank you. It's a horrible phone line, sir. I'm sorry. That's an open question, though, because I don't and I can't believe that Everett would stay where he is without the Ridd Pest Model 3200 keeping him right there.
+Well, now that's that's a thank you. It's a horrible phone line, sir. I'm sorry. That's an open question, though, because I don't and I can't believe that Everett would stay where he is without the Rid Pest Model 3200 keeping him right there.
 
 [02:26:33] Rodney:  
 Right.
@@ -2779,7 +2779,7 @@ Your your laboratory,
 Right. I'll do that.
 
 [02:30:12] Art Bell:  
-The Riddbest model modified thirty two hundred s, right?
+The Rid Pest model- modified 3200s, right?
 
 [02:30:15] Rodney:  
 Right, and you'll give me the address after the show, or
@@ -2836,10 +2836,10 @@ This is Penny from Burbank.
 Hi, Penny.
 
 [02:31:35] Caller 17 (Penny):  
-And I want to know if this would be true that he could capture or stop any entity with this Red Pest 3200.
+And I want to know if this would be true that he could capture or stop any entity with this Rid Pest 3200.
 
 [02:31:46] Art Bell:  
-Well, it's not just one Red Pest 3200.
+Well, it's not just one Rid Pest 3200.
 
 [02:31:49] Caller 17 (Penny):  
 But I meant, I meant focusing them. Would they all be affected by this same ultrasonic?
@@ -3073,7 +3073,13 @@ You'd serve up some sort of eviction notice.
 Yeah.
 
 [02:37:45] Art Bell:  
-All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump. Right. And just well, but maybe not. Maybe your model 3200 rid pests are keep. In other words, the spirit could not leave with those rid pests still operative,
+All right. Well, thank you. Had you, you really should think about that, Rodney. In other words, Everett really could have jumped into your cat instead of causing your cat to jump.
+
+[02:37:56] Rodney:  
+Right.
+
+[02:37:57] Art Bell:  
+And just- well, but maybe not. Maybe your model 3200 rid pests are keep. In other words, the spirit could not leave with those rid pests still operative,
 
 [02:38:09] Rodney:  
 Um...
@@ -3103,7 +3109,19 @@ What I'm-
 I'm sure he's there voluntarily. I'm just saying he could have, if that's what he wished to do.
 
 [02:38:27] Art Bell:  
-Or maybe maybe you're going to try and get him to go, and he isn't going to go. Have you thought about that one? In other words, you could turn off the red, the ridpes, and all the rest of it, and Everett would still be there forever.
+Or maybe maybe you're going to try and get him to go, and he isn't going to go. Have you thought about that one? In other words, you could turn off the Red, the Rid Pests, and all the rest of it,
+
+[02:38:38] Rodney:  
+Uh-huh.
+
+[02:38:38] Art Bell:  
+And Everett would still be there.
+
+[02:38:40] Rodney:  
+Mm-hmm.
+
+[02:38:41] Art Bell:  
+Forever.
 
 [02:38:42] Rodney:  
 I think what we'll do is probably try to throw the switch on it sometime Sunday, and I'll let you know what happened.
@@ -3247,7 +3265,7 @@ How you doing, Art? Rodney?
 Hi.
 
 [02:41:49] Caller 22:  
-I got a couple quick things for Rodney. One is, don't be too. Some of these people are trying to scare you. Don't don't be too mad if he's if he's angry at you. Just turn your red pest back on him again. He'll run. I mean, you got the weapon right there.
+I got a couple quick things for Rodney. One is, don't be too. Some of these people are trying to scare you. Don't don't be too mad if he's if he's angry at you. Just turn your Rid Pest back on him again. He'll run. I mean, you got the weapon right there.
 
 [02:42:01] Rodney:  
 I sure do.
@@ -3286,10 +3304,10 @@ Yeah, and I could use that as a weapon. I didn't think of that.
 Oh yeah, you got the protection right there.
 
 [02:42:34] Art Bell:  
-Somehow I can see you though, just wheeling around the room with the one of the ridpads in your hand, trying to protect yourself. And I don't know about that. Yeah,
+Somehow I can see you though, just wheeling around the room with the Rid- one of the Rid Pests in your hand, trying to protect yourself. And I don't know about that.
 
 [02:42:44] Rodney:  
-I couldn't see what I was fighting against.
+Yeah, I couldn't see what I was fighting against.
 
 [02:42:45] Art Bell:  
 No, I you know I don't like that idea. All right, west of the Rockies, you're on the air with Rodney.
@@ -3436,7 +3454,7 @@ All right, listen, caller. I've got a break. I've got to go to. Do you want to h
 Yes.
 
 [02:47:33] Art Bell:  
-All right, hold on, please, Rodney. Hang in there. We'll be right back. Rodney has trapped Everett in a series of Red Pest 3200 model 3200 bug things, pest things, and he's got Everett. We're trying to figure out what to do. All right, here we go again. We have Rodney from Arkansas. If you're just joining us, Rodney has trapped Everett, who is a spirit, in sort of a lashup made up of a number, quite a number, of ridpest 3200s. He confirms that Everett is indeed in there because the temperature has maintained about a seven-degree difference with the rest of the room, and it has done this since Everett has been trapped. Everett was trapped about 30 in excess of 30 hours ago. Now, and so Rodney, there you are, and caller, you're back on the air.
+All right, hold on, please, Rodney. Hang in there. We'll be right back. Rodney has trapped Everett in a series of Red- Rid Pest 3200, model 3200 bug things, pest things, and he's got Everett. We're trying to figure out what to do. All right, here we go again. We have Rodney from Arkansas. If you're just joining us, Rodney has trapped Everett, who is a spirit, in sort of a lashup made up of a number, quite a number, of ridpest 3200s. He confirms that Everett is indeed in there because the temperature has maintained about a seven-degree difference with the rest of the room, and it has done this since Everett has been trapped. Everett was trapped about 30 in excess of 30 hours ago. Now, and so Rodney, there you are, and caller, you're back on the air.
 
 [02:48:35] Caller 24:  
 Yes, I have two serious questions to ask Rodney, but before I ask them, and I hope he's honest when he answers them, I must continue on just for a minute about the Sidoni. They are the Phoenicians. Homer called them the Phoenicians, but he mentioned that they themselves have a name for themselves, the Sidoni. And you have been talking about Sidonia on your shows every now and then. It's very interesting. In any event, they are apparently a very intelligent tribe that came up with our alphabet.
