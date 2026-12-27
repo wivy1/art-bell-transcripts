@@ -1284,7 +1284,7 @@ Looking up telephone numbers is real close.
 It is real close.
 
 [01:45:39] Art Bell:  
-We were, and that was what.
+We were, and that was what?
 
 [01:45:41] Seth Shostak:  
 As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's 1 million miles away and only 10 watts, but that's a strong enough signal for us to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.

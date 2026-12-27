@@ -1422,7 +1422,7 @@ To you on KEX.
 Yes.
 
 [01:38:37] Caller 30 (Pete):  
-Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew.
+Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew?
 
 [01:38:57] Art Bell:  
 I do recall the incident. Yes, Pete.

@@ -3569,7 +3569,7 @@ Yes, Chris.
 I have two questions for you. First one is on the Roswell incident. You had a full report at some point with a chemist was supposed to be giving his testimonial on what happened. Not on what happened. I'm sorry. On the composition of the-
 
 [02:46:37] Art Bell:  
-Are you talking about Lieutenant Colonel Philip J. Corso.
+Are you talking about Lieutenant Colonel Philip J. Corso?
 
 [02:46:40] Caller 25 (Chris):  
 No, no, no. I'm talking about the chemist who was associated with UC San Diego, who was at the conference in Roswell.

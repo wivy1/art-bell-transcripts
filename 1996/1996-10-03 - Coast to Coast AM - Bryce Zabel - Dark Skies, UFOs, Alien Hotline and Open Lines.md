@@ -377,7 +377,7 @@ Sure.
 And my feeling, and although this could change because I you know we're just getting started, I don't know how things are going to shake down, but my feeling has always been that to the people that are actually in charge of this cover-up, they probably look at Dark Skies and say, "Well, you know, it's just more adding to the mix, and for every person it causes to get riled, it'll confuse somebody else." So I suppose there is that that element to the whole thing. On the other hand, I think that any program that can gain a wide audience, or at least a very significant audience, and that challenges them to think about what really might be going on, and to discuss at the water cooler at work on Monday when they come back to work the ideas and concepts floated in, say, Dark Skies. Sure, I think that's all to the good. I'm happy to be doing that.
 
 [00:34:26] Art Bell:  
-What made you decide to begin with Roswell, just an obvious starting point.
+What made you decide to begin with Roswell, just an obvious starting point?
 
 [00:34:33] Bryce Zabel:  
 We, well, for both Brent and I, we looked at the sort of the situation and said that Roswell was pretty much the Rosetta Stone of the whole UFO movement.

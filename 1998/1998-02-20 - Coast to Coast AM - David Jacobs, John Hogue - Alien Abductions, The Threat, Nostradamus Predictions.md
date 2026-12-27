@@ -70,7 +70,7 @@ In fact, quite the opposite.
 Right. Well, when I take a step back and listen to myself talk, I can't imagine that I'm saying these things. Of course, the whole thing sounds crazy anyway. But I've got to go where the evidence leads me, you know. And as an academic, you just you have to filter out everything else that will make sense until you come to that. Won't make sense rather until you come to something that does make sense. And even though it's it sounds nonsensical on the surface.
 
 [00:08:25] Art Bell:  
-I understand, professor. So the audience might understand, particularly the ones who just joined. You have come to these conclusions as a result of your investigation of how many abduction cases.
+I understand, professor. So the audience might understand, particularly the ones who just joined. You have come to these conclusions as a result of your investigation of how many abduction cases?
 
 [00:08:39] David Jacobs:  
 Well, over 700, maybe 725, something like that.

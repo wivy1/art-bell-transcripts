@@ -1358,7 +1358,7 @@ And even alone, you adhere to that yourself.
 Oh, absolutely. Yeah, the protocols are rigorous, and there is no flexibility. You go right by the book every time, whether you're an expert or a beginner. That's what makes this work. Otherwise, it would not be usable, wouldn't be consistent. So I worked that specific search term. That is Satan. The same way you would work, you would run an internet search. I worked that about seven times before determining that I was dealing with an individual entity, a real an entity instead of an idea, and so that's what it took. So about seven hours of work on that specific search term.
 
 [02:51:32] Art Bell:  
-What should everybody out there know about Satan? What was the single most important fact or group of facts that you found in this remote viewing.
+What should everybody out there know about Satan? What was the single most important fact or group of facts that you found in this remote viewing?
 
 [02:51:47] Edward A. Dames:  
 The most important single fact was that that entity, who is not here on Earth, is still in communication with its key subordinate, who is on Earth, and that key subordinate is another angel, although not quite as bright. And that angel is the angel that we call the devil, has been referred to throughout history as the devil in many religions.

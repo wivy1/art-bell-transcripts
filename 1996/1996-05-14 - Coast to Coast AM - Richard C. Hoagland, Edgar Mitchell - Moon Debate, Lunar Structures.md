@@ -995,7 +995,7 @@ No, because you said it was a low probability event, if I can could be right on.
 No, no, no, no. You're misunderstanding me.
 
 [01:34:47] Richard C. Hoagland:  
-And what's your basis for saying it's a low probability event.
+And what's your basis for saying it's a low probability event?
 
 [01:34:51] Edgar Mitchell:  
 I'm saying, our knowledge of it is low probability of.

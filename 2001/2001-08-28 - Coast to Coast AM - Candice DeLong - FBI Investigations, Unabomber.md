@@ -2354,7 +2354,7 @@ All right. We hear about all the you know the ones that turn out well.
 Mm-hmm.
 
 [02:19:45] Art Bell:  
-We don't hear about the ones that got away, and there have got to be the ones that get away. What was the biggest case, without mentioning names, if it's important not to, that you ever worked on that you just knew damn well you had the perpetrator or the killer or whatever, and you couldn't get him or her.
+We don't hear about the ones that got away, and there have got to be the ones that get away. What was the biggest case, without mentioning names, if it's important not to, that you ever worked on that you just knew damn well you had the perpetrator or the killer or whatever, and you couldn't get him or her?
 
 [02:20:05] Candice DeLong:  
 Chapter 5 in my book, Over the Counter: The Tylenol Murderer.

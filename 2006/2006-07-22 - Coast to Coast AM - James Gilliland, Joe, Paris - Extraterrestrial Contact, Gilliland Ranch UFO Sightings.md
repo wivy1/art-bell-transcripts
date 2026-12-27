@@ -272,7 +272,7 @@ Now, let me stop you for just one second. When I interview, for example, Seth Sh
 Not at all. The information concerning UFOs has a higher you know security clearance than nuclear arms. So they've got it very, very locked down. And there's all kinds of people in NASA and SETI both that are starting to blow the whistle on this. And Steven Greer's doing some great work in this area. And you know I've heard too as well from some other sources that I know of that they've had about enough and they're about ready to blow the whistle on this whole cover-up.
 
 [00:50:46] Art Bell:  
-No kidding. You just said that the whole UFO thing is has got a higher security clearance than for example our nuclear program or nuclear whatever. Can can you actually prove that.
+No kidding. You just said that the whole UFO thing is has got a higher security clearance than for example our nuclear program or nuclear whatever. Can can you actually prove that?
 
 [00:51:01] James Gilliland:  
 Just from the sources that I've talked to, I know there is documentation. There's people like Greer, and what's the person that runs the Black Vault? He's got all kinds of documentation.

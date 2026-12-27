@@ -2240,7 +2240,7 @@ Wow. Oh, this is really something.
 This is scary. This is beautiful.
 
 [02:03:49] Art Bell:  
-And this is how far below ground.
+And this is how far below ground?
 
 [02:03:52] Glenn Kimball:  
 Oh, Art, this is only 50 feet below the ground here.

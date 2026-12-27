@@ -1517,7 +1517,7 @@ All right. Do you have a question?
 Yes. What about a beacon in the solar system that would take and retransmit a signal back to the Earth? I understand that perhaps back in the early '20s, when radio was just being invented, that they found something like that.
 
 [01:44:41] Art Bell:  
-Oh, now this man just suggested to me, if I'm interpreting correctly, he said a beacon. But Seth, wouldn't a natural extension of the SETI program be to launch something that would, in fact, set down on the moon or who knows where else, and set up a listening post that would then repeat its results to you.
+Oh, now this man just suggested to me, if I'm interpreting correctly, he said a beacon. But Seth, wouldn't a natural extension of the SETI program be to launch something that would, in fact, set down on the moon or who knows where else, and set up a listening post that would then repeat its results to you?
 
 [01:45:06] Seth Shostak:  
 Yeah, you would be in the best of all worlds, right? You would move all these antennas to the far side of the moon, where you wouldn't have all this terrestrial interference, and you'd send that data right back to us.

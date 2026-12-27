@@ -1523,7 +1523,7 @@ Well, but you know, I'm sure that ultimately we're going to find out if we're re
 You know what? I understood at the time that we began this war in Afghanistan, the time we went after them, I told the audience that we're throwing the war dice, and when you do that, you really don't know what's going to come up. And I stand by that, and I feel that still today, and that we're far from having this solved. A lot of people are beginning to relax and say, "You know, we got them." Well, we haven't got them yet, and it may well be that we are going to experience some future real terror in this country. It may not be over at all, and everybody has to imagine that might be the case. And I think most people do. So, yeah, when you know roll the dice, you could get you can come up with craps, but if on the other hand, you know that the animal, instinctual, deep part of me says if people, if you know, this is done to you and to your country, and you don't respond, then maybe you no longer deserve to stand any longer, and that is stronger than my fear of where this might lead.
 
 [02:24:19] Michael Horn:  
-We all have to individually and collectively wrestle with this one. Yep. I can I share a quick personal thing that happened to me. I'll just make it as brief as I can.
+We all have to individually and collectively wrestle with this one. Yep. I can I share a quick personal thing that happened to me? I'll just make it as brief as I can.
 
 [02:24:27] Art Bell:  
 Sure.

@@ -1556,7 +1556,7 @@ Yes, sir. I do have a question for the esteemed Professor Kaku.
 And that is?
 
 [02:31:01] Caller 12 (David Kagan):  
-This is indeed a grand honor for me, sir. Now, I've followed your scientific works, including parallel universes and string theory, for many years. Now, regarding the solar hydrogen mix you spoke about, would you include power beaming solar energy to Earth via microwaves as presently being proposed by the U.S. Pentagon, even if it means utilizing it as a space-based weapons.
+This is indeed a grand honor for me, sir. Now, I've followed your scientific works, including parallel universes and string theory, for many years. Now, regarding the solar hydrogen mix you spoke about, would you include power beaming solar energy to Earth via microwaves as presently being proposed by the U.S. Pentagon, even if it means utilizing it as a space-based weapons?
 
 [02:31:31] Art Bell:  
 Oh, I think that'll perhaps change the answer.

@@ -1154,7 +1154,7 @@ Okay,
 And the same number will get you information on both those things, Mindazzle and and the workshops, and that's 1-800-441-8547.
 
 [01:35:35] Art Bell:  
-Eight five four seven. That that number is good when.
+Eight five four seven. That that number is good when?
 
 [01:35:39] Edward A. Dames:  
 All the time. Canada and the U.S.

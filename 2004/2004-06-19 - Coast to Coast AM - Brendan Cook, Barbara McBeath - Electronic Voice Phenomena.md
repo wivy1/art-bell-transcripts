@@ -1005,7 +1005,7 @@ Uh-huh. Well, that makes sense. I guess. So you feel this child just wanted you 
 He could have been talking to other children and telling them to run.
 
 [01:18:44] Art Bell:  
-Yeah. Yeah. That could be it. How much indication is there that certainly you're aware when they're talking to you and when a remark is absolutely in response has to be in response to something you've done or said.
+Yeah. Yeah. That could be it. How much indication is there that certainly you're aware when they're talking to you and when a remark is absolutely in response has to be in response to something you've done or said?
 
 [01:19:01] Barbara McBeath:  
 Right.

@@ -1478,7 +1478,7 @@ So I think it's going to become very close, and that's the way humanity has hist
 It's true. We never move unless we have to, and it's going to become very close. It's going to be a race against time. In fact, I think over the next several decades, the next two decades, I think are going to be extremely important because the groundwork will be set. And the question is, will we cross the point of no return? That is the big question mark. If we cross the point of no return, then perhaps nothing we do can reverse some of these effects.
 
 [01:54:42] Art Bell:  
-Doctor, is there a way that anybody wanting to communicate with you can email you or ask you a question or provide input.
+Doctor, is there a way that anybody wanting to communicate with you can email you or ask you a question or provide input?
 
 [01:54:49] Michio Kaku:  
 Sure, I have a web page and an email address. Email address is m k a k u at aol dot com.
