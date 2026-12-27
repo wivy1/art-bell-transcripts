@@ -2896,13 +2896,19 @@ How much that money that that I'm paying out for food is going to the big boys, 
 I don't know, but I'll tell you how much is going out in mine.
 
 [02:37:09] Caller 32 (Socialist from Kansas City):  
-These government workers, they aren't living on the big house on the hill. They're living in the little house.
+These government workers, they aren't living on the big house on the hill. They're living in the little house, you know.
 
-[02:37:15] Caller 33 (Ben):  
-$1,800 every month with me. $1,800, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is 1,600, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
+[02:37:14] Caller 33 (Ben):  
+I gross $1,600 every month.
+
+[02:37:17] Caller 32 (Socialist from Kansas City):  
+With me.
+
+[02:37:17] Caller 33 (Ben):  
+$1,600, and do you know how much that goes to taxes out of that gross? I bring home $800, maybe $900, and my gross is 1,600, $700 of my wages go a month to taxes, and I'm just working. I'm a college student. I'm trying to earn my pay.
 
 [02:37:36] Caller 32 (Socialist from Kansas City):  
-Wait a minute. This isn't real. 700 a month. How much money do you make?
+Wait a minute. Wait a minute. This isn't real. 700 a month. How much money do you make?
 
 [02:37:44] Caller 33 (Ben):  
 Huh?

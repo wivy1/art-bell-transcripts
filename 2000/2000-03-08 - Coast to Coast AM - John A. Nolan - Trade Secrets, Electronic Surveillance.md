@@ -2630,7 +2630,13 @@ Right.
 All right. First-time caller line, you're on the air with John Nolan.
 
 [02:12:16] Caller 13:  
-Yeah, Art, St. Louis calling, big 550. Yes, sir. Telephone station.
+Yeah, Art, St. Louis calling, Big 550.
+
+[02:12:19] Art Bell:  
+Yes, sir.
+
+[02:12:19] Caller 13:  
+Telephone station.
 
 [02:12:20] Art Bell:  
 KTRS.
