@@ -958,7 +958,7 @@ That's right. That's right. I. They brought me into this crash pad apartment som
 So you refused to take your shoes off.
 
 [01:33:44] Stanley Alpert:  
-Yes, politely. You know, I was like, you know, Stanley, why don't you take off your shoes? And I said, well, thanks, you know, but I'll keep them on. You know, politely.
+Yes, politely. You know, I was like, you know, Stanley, why don't you take off your shoes? And I said, "well, thanks, you know, but I'll keep them on." You know, politely.
 
 [01:33:54] Art Bell:  
 Yeah, and I'm sure you were sitting there. What all this time went? 25 hours, I think this went on, right?

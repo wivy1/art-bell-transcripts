@@ -203,7 +203,7 @@ And people live on the base of this mountain, and there's a big giant boulder in
 I'm sorry again, please. They called it what?
 
 [00:33:58] Jeremy Meador:  
-Thumper the Rubber Man. Thumper the Rubber Man. I don't know where that name came from, but it was a robotic like creature, robotic being. She said that it was either, it was metallic looking, and she said you could see the reflection of the rocks and the trees and this being's, I guess we could, its torso, its whole body. She said that it had at least one of the arms was a pincher. I told her like Robbie the Robot, and she said, yeah, kind of like Robbie the Robot. But whatever this thing was, she said it was either walking fast or it was running. But whatever this thing was, it chased all four of these kids off the mountain, and they ran into their house. Whatever this creature was actually pacing around their house, and she said that one. What's that?
+Thumper the Rubber Man. Thumper the Rubber Man. I don't know where that name came from, but it was a robotic like creature, robotic being. She said that it was either, it was metallic looking, and she said you could see the reflection of the rocks and the trees and this being's, I guess we could, its torso, its whole body. She said that it had at least one of the arms was a pincher. I told her like Robbie the Robot, and she said, "yeah, kind of like Robbie the Robot." But whatever this thing was, she said it was either walking fast or it was running. But whatever this thing was, it chased all four of these kids off the mountain, and they ran into their house. Whatever this creature was actually pacing around their house, and she said that one. What's that?
 
 [00:34:46] Art Bell:  
 Now, is this thing large, small?

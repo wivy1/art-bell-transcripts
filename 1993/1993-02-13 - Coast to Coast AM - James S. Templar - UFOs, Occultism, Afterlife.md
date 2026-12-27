@@ -1925,7 +1925,7 @@ All right. Well, that's a good question, but it's very general question. Why don
 [01:46:32] Caller 36:  
 Okay, I was about 14 years old, and I had a paper route. I was a night type, and I was on the way home, and I had to go over this big hill. And about 200 feet before I got to this hill, there was a light that lit over above me. It was not a streetlight. This light was following me, and it scared the heck out of me. I remember crying. I remember getting to the top of the hill. I mean, being at the top of the hill, but I don't remember going all the way to the top. And you know, it bothered me for some time.
 
-And then a few years later, when I was 21 at the time or older, I heard this really strange noise, and my thoughts immediately went back to that time, and I scared me so bad I almost potted my pants. I was crying. I said, Oh no, they're back.
+And then a few years later, when I was 21 at the time or older, I heard this really strange noise, and my thoughts immediately went back to that time, and I scared me so bad I almost potted my pants. I was crying. I said, "Oh no, they're back."
 
 [01:47:32] Art Bell:  
 All right, sir. Thank you. Mr. Templar, What would you tell that gentleman? Could he now today find out if he'd been abducted? Is there a way he could check that out?

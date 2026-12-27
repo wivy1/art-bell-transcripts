@@ -51,7 +51,7 @@ And I had never been to the Queen Mary, and just had, you know, seen it in movie
 Mm-hmm.
 
 [00:11:58] Caller 1 (David):  
-And when I go into museums or things like that. I always go where you're not supposed to go. So I got her and I said, let's go over the you know the little rope railing and we went down. And down at the bottom of the boat is a swimming pool, but it was empty. And you go down the stairs and we were down there and Brenda's the type of girl that she's a doctor now and she's very scientific and never believed in God never believed in anything you couldn't see. And I had always been the kind of the psychic one, if you know what I mean. And I didn't feel a thing. And we walked down to the pool and she stopped and she said, I feel strange. I feel something weird. And I that was very strange for her to even think that, let alone say it. That's something that I would say.
+And when I go into museums or things like that. I always go where you're not supposed to go. So I got her and I said, let's go over the you know the little rope railing and we went down. And down at the bottom of the boat is a swimming pool, but it was empty. And you go down the stairs and we were down there and Brenda's the type of girl that she's a doctor now and she's very scientific and never believed in God never believed in anything you couldn't see. And I had always been the kind of the psychic one, if you know what I mean. And I didn't feel a thing. And we walked down to the pool and she stopped and she said, "I feel strange. I feel something weird." And I that was very strange for her to even think that, let alone say it. That's something that I would say.
 
 [00:12:51] Art Bell:  
 Right.

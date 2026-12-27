@@ -785,7 +785,7 @@ I can understand in a way because your mind automatically rejects what is not kn
 That's right. That's right. Sure, it does.
 
 [01:28:41] Denise:  
-It does, and I find myself as when I even when I turned, you know, it's like, oh well, that was a spaceship. What are you know, what are you talking about? I think I was sort of in shock because your mind, when you see something that you don't know how to describe it because you've never seen anything like it, your mind sort of gets numb. I know. But you know what you saw, and my doctor said, well, it could have been anything.
+It does, and I find myself as when I even when I turned, you know, it's like, oh well, that was a spaceship. What are you know, what are you talking about? I think I was sort of in shock because your mind, when you see something that you don't know how to describe it because you've never seen anything like it, your mind sort of gets numb. I know. But you know what you saw, and my doctor said, "well, it could have been anything."
 
 [01:29:07] Art Bell:  
 Oh, you told your doctor.

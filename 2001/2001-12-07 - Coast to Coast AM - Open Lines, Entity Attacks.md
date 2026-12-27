@@ -3127,7 +3127,7 @@ You don't think so?
 Well, I well, there are others who you know call out the name Jesus or something like that, but I'm not sure cussing at it would be the path I would choose. But I don't know, whatever works.
 
 [02:33:56] Caller 29 (Connie):  
-I don't know either, but I mean I was so scared. Like I said, I was only 14, and my brother lived in Iowa. And you know I just started hitchhiking out of there. I moved out. I said, Mom, I have to leave.
+I don't know either, but I mean I was so scared. Like I said, I was only 14, and my brother lived in Iowa. And you know I just started hitchhiking out of there. I moved out. I said, "Mom, I have to leave."
 
 [02:34:09] Art Bell:  
 That was it. That was enough for you, huh? That
@@ -3331,7 +3331,7 @@ The guy came back the next morning and said, "Well, if your night watchman's goi
 Ay, ay, ay.
 
 [02:41:27] Caller 30 (Shelly):  
-So Wayne put. I told him, give him Irish whiskey. He put Irish whiskey out there. It disappeared. He didn't like the way the ghost. He says, if I don't have a ghost, he's really ratty. Look, and I'm going to give him some new clothes.
+So Wayne put. I told him, "give him Irish whiskey." He put Irish whiskey out there. It disappeared. He didn't like the way the ghost. He says, if I don't have a ghost, he's really ratty. Look, and I'm going to give him some new clothes.
 
 [02:41:37] Art Bell:  
 All right, we're way short on time here.

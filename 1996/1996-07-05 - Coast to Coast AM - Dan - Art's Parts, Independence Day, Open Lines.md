@@ -1230,7 +1230,7 @@ Standing in my front yard yesterday, and one of them come rolling by in a car an
 Yeah.
 
 [01:34:03] Caller 11 (Jeremy):  
-I just kind of in half-hearted chuckle just said, No, we have no idea, but go ask the local chupacabra.
+I just kind of in half-hearted chuckle just said, "No, we have no idea, but go ask the local chupacabra."
 
 [01:34:08] Art Bell:  
 I knew it had something-

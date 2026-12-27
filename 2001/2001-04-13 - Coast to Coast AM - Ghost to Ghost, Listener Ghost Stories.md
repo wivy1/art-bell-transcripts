@@ -994,7 +994,7 @@ Like seriously, went in the room and you know that disgusting smell when hair's 
 I certainly do.
 
 [01:07:45] Caller 13 (Matt):  
-Yeah. Well, that was the smell in the room, and I'm saying, well, what are you talking about? He goes, well, I was reading my book, and all of a sudden my hair started catching on fire. So.
+Yeah. Well, that was the smell in the room, and I'm saying, "well, what are you talking about?" He goes, "well, I was reading my book, and all of a sudden my hair started catching on fire." So.
 
 [01:07:55] Art Bell:  
 Oh, that's a strong clue.

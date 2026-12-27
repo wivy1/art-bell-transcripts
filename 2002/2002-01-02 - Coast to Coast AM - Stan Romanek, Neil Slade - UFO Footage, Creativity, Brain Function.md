@@ -560,7 +560,7 @@ Somebody called up and just I never heard this voice before, but they said, "Wel
 Yeah.
 
 [00:33:49] Stan Romanek:  
-And he goes, well, if you value your existence, I would probably forget about the whole thing. At that point, I got pretty tight with the gentleman, and gentleman, any.
+And he goes, "well, if you value your existence, I would probably forget about the whole thing." At that point, I got pretty tight with the gentleman, and gentleman, any.
 
 [00:33:58] Art Bell:  
 If you value your existence.

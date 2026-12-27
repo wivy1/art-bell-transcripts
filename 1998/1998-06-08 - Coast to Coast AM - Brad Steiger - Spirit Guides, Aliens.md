@@ -305,7 +305,7 @@ I was talking to a person who gives a lot of money. He's a good zillionaire in L
 Right.
 
 [00:27:00] Art Bell:  
-And I said, well, let me tell you something. Number one, I think that we're dealing with the same thing. It's all the same thing, somehow or another. It may be extra dimensionality. It may be who knows what it is. But whatever it is, it's a single source of something we all don't yet understand. Right. And he said, I agree completely.
+And I said, well, let me tell you something. Number one, I think that we're dealing with the same thing. It's all the same thing, somehow or another. It may be extra dimensionality. It may be who knows what it is. But whatever it is, it's a single source of something we all don't yet understand. Right. And he said, "I agree completely."
 
 [00:27:22] Brad Steiger:  
 Well, that makes three of us then.

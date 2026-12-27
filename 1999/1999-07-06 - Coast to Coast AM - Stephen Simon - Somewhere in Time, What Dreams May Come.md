@@ -241,7 +241,7 @@ Oh yeah, well you know it's something that causes both- everyone involved in tha
 Really?
 
 [00:24:11] Stephen Simon:  
-And the owner of the hotel, I got the script to the owner of the hotel with a note saying, you know, please read this, and you'll see that your hotel is going to be one of the stars. And he called me and he said, yeah, we'll do this. And so it was a magical time for everybody. We all knew that it was very special. And Jane and Chris, when you when they've been interviewed over the years, have always had a very, very special place in their heart for this movie because we know the lives that it's affected. We know how many people have fallen in love through its spell, whose vows have been renewed through its spell.
+And the owner of the hotel, I got the script to the owner of the hotel with a note saying, you know, please read this, and you'll see that your hotel is going to be one of the stars. And he called me and he said, "yeah, we'll do this." And so it was a magical time for everybody. We all knew that it was very special. And Jane and Chris, when you when they've been interviewed over the years, have always had a very, very special place in their heart for this movie because we know the lives that it's affected. We know how many people have fallen in love through its spell, whose vows have been renewed through its spell.
 
 [00:24:47] Art Bell:  
 That's right.

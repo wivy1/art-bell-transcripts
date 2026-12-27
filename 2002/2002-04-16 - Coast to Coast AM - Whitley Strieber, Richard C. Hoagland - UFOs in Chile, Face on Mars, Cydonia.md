@@ -929,7 +929,7 @@ No, Alan Corbeth.
 Alan Corbeth, yes.
 
 [01:08:48] Richard C. Hoagland:  
-And I said, help.
+And I said, "help."
 
 [01:08:51] Art Bell:  
 All right, now just so you know, Richard, I'm in Nevada, right?

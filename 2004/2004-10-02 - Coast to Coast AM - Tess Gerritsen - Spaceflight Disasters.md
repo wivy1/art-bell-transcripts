@@ -1901,13 +1901,13 @@ Now I caution people who want to go on and find it that this is pre-9/11. That t
 Right.
 
 [02:16:11] Tess Gerritsen:  
-So I went to an engineer there and I said, "How do I make a shuttle crash so that the contents are not too badly smashed?" And he just sort of looked at me and he said, You know, we don't usually think of things like this.
+So I went to an engineer there and I said, "How do I make a shuttle crash so that the contents are not too badly smashed?" And he just sort of looked at me and he said, "You know, we don't usually think of things like this."
 
 [02:16:22] Art Bell:  
 I'm sure not.
 
 [02:16:24] Tess Gerritsen:  
-So I said, Well, okay, well, tell me about my scenario. These people, these astronauts, are out of commission. Can you land? Can you land the orbiter using your computers in mission control? And he said, No, we cannot. Which surprised me because I thought that everything was computerized.
+So I said, Well, okay, well, tell me about my scenario. These people, these astronauts, are out of commission. Can you land? Can you land the orbiter using your computers in mission control? And he said, "No, we cannot." Which surprised me because I thought that everything was computerized.
 
 [02:16:40] Art Bell:  
 Yeah. So I guess would be a human would have to do the following.

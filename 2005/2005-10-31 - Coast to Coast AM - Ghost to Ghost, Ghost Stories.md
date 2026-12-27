@@ -913,7 +913,7 @@ Yeah, and so I had laid down finally that morning, you know, to get some sleep, 
 Really?
 
 [00:50:41] Caller 9 (Sharon):  
-And I'm saying, oh my God! Then I knew what had happened. My mother was a real dress nut. She used to make us dresses all the time when we were young.
+And I'm saying, "oh my God!" Then I knew what had happened. My mother was a real dress nut. She used to make us dresses all the time when we were young.
 
 [00:50:49] Art Bell:  
 Yes.
