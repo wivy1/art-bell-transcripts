@@ -1633,7 +1633,7 @@ Hi, how you doing, Art?
 All right, sir. Extinguish your radio for us, please.
 
 [02:50:59] Caller 4:  
-First-time caller. Yeah, I had to kill the computer there. Got the real player playing. Okay. Ah, just a comment. I just looked at the latest update today, tonight at the SETI at Home, and you're over 10,000 officially.
+First-time caller. Yeah, I had to kill the computer there. Got the RealPlayer playing. Okay. Ah, just a comment. I just looked at the latest update today, tonight at the SETI at Home, and you're over 10,000 officially.
 
 [02:51:13] Art Bell:  
 Oh, you're kidding?

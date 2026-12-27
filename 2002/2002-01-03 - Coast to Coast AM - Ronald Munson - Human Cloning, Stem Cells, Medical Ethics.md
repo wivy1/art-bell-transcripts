@@ -374,7 +374,7 @@ Yeah, the battery's running low.
 Oh no, I'm watching it right now, hun.
 
 [00:31:17] Caller 4:  
-Okay. Well, when I went to it, I pressed, you know, the click here, and then it showed Real Player Plus, and then it gave me a message that said requested file not found. The link you followed may be outdated or inaccurate.
+Okay. Well, when I went to it, I pressed, you know, the click here, and then it showed RealPlayer Plus, and then it gave me a message that said requested file not found. The link you followed may be outdated or inaccurate.
 
 [00:31:31] Art Bell:  
 Well, now is that someone yelling? They got it.
