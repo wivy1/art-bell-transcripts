@@ -1952,7 +1952,7 @@ You understand all of this. But see,
 There are some evolved men out there that have actually done some work on themselves, and I'm thrilled.
 
 [01:57:27] Caller 4 (Bart):  
-Well, and actually, another point I was going to say, I'm also very close friends with a woman. Well, I okay, that that I won't move on that.
+Well, and actually, another point I was going to say, I'm also very good close friends with a woman. Well, I okay, that that I won't move on that.
 
 [01:57:34] Art Bell:  
 No, that's right. Look, there was a physical aspect to this, sir.
@@ -1964,7 +1964,13 @@ Excuse me.
 You can't escape that. There was a physical aspect to this.
 
 [01:57:41] Caller 4 (Bart):  
-Sure, and I don't deny. I think, but once, but I think that once the reason. I want to ask you this question before it before you very quickly respond to that. I forgot it now.
+Sure, sure. And I don't deny. I think, but once, but I think that once the reason. I want to ask you this question before it- before you-
+
+[01:57:50] Art Bell:  
+Very quickly.
+
+[01:57:51] Caller 4 (Bart):  
+respond to that. The- oh, I forgot it now.
 
 [01:57:54] Pamela Stonebrooke:  
 I think I know why you're a very active heterosexual man. You sound fabulous.
@@ -1973,19 +1979,52 @@ I think I know why you're a very active heterosexual man. You sound fabulous.
 Why is that?
 
 [01:58:00] Art Bell:  
-He actually sounds like one that would understand, doesn't he? Yeah, he does. All right, encouraging. Oh yeah. Well, we're at the top of the hour. Hold on. My guest is Pamela from the High Desert, which will answer once we hear the question. This is Coast to Coast AM.
+He actually sounds like one that would understand, doesn't he, Pamela?
+
+[01:58:03] Pamela Stonebrooke:  
+Yeah, he does.
+
+[01:58:05] Art Bell:  
+All right.
+
+[01:58:05] Pamela Stonebrooke:  
+Encouraging.
+
+[01:58:06] Art Bell:  
+Oh yeah. Well, we're at the top of the hour. Hold on. My guest is Pamela. From the High Desert, which will answer once we hear the question, this is Coast to Coast AM.
 
 [01:59:52] Art Bell:  
-Morning, everybody. Pamela is my guest. She'll be back in a moment. Pamela.
+Morning, everybody. Pamela is my guest. She'll be back in a moment.
+
+[02:00:04] Art Bell:  
+Pamela?
 
 [02:00:04] Pamela Stonebrooke:  
 Yes, I'm sorry.
 
 [02:00:06] Art Bell:  
-You know, in Area 51, the alien interview, they showed this creature, like a typical, you know, the large, yeah, the a large eyes and the very small mouth, and not like your guy at all.
+You know, in Area 51, the alien interview, they showed this creature, like a typical, you know, the large-
+
+[02:00:14] Pamela Stonebrooke:  
+Right, yeah.
+
+[02:00:15] Art Bell:  
+Yeah, the, uh, large eyes and the very small mouth, and-
+
+[02:00:18] Pamela Stonebrooke:  
+Mm.
+
+[02:00:18] Art Bell:  
+not like your guy at all.
 
 [02:00:20] Pamela Stonebrooke:  
-Well, I saw the greys as well, and I can tell you that that video looks very real to me. I haven't seen the whole video. I just saw the snips. In fact, I would love a copy of that. I'll make you a trade. I'll burn you a CD for a copy of that. Of the alien 51. I'd love to see that.
+Well, I saw the greys as well, and I can tell you that that video looks very real to me. I haven't seen the whole video. I just saw the snips. In fact, I would love a copy of that. I'll make you a trade. I'll burn you a CD for a copy of that.
+
+[02:00:35] Art Bell:  
+Of the alien 51.
+
+[02:00:37] Pamela Stonebrooke:  
+I'd love to see that.
 
 [02:00:38] Art Bell:  
 Area 51. Be all right. I think we can work something out.

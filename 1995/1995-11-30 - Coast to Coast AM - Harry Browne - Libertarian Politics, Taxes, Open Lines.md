@@ -1181,22 +1181,28 @@ Well, you know, I've got to say this. Maybe Bob Dole, you know, really believes 
 It's going to start World War III, maybe. God forbid! I hope it doesn't. But getting back to Nicaragua, you can never compare Nicaragua to the Iraq War either. That was an
 
 [02:13:33] Art Bell:  
-Right. I
+Right. I- no, I-
 
 [02:13:34] Caller 11:  
-No. I all-out war where they bombed Baghdad. Yes. American boys died, and hundreds of thousands of Iraqi died. That's what should I call the big wars that they have? Is always Europe or Asia?
+all-out war where they bombed Baghdad.
+
+[02:13:38] Art Bell:  
+Yes.
+
+[02:13:38] Caller 11:  
+American boys died, and hundreds of thousands of Iraqi died. That's an- what should I call it? The big wars that they have is always Europe or Asia.
 
 [02:13:46] Art Bell:  
-All right, all right. Thank you. I no. I look. I agree with you. They are not the same. However, it was an official U.S. government commitment to a foreign adventure, even though it although they did toy with the idea of American troops in Nicaragua, believe me, they had plans, they had maps, they were ready. But the point Mr. Browne was trying to make was whether it was Nicaragua, or Iraq, or Panama, or Somalia, or any of the other adventures. At whatever level, we ought not be involved. Now I'm not saying that's my view. I'm saying that was his view. So whether it was covertly or overtly, I think he was trying to make the point that these foreign adventures cause more trouble than they cure. West of the Rockies, you're on the air.
+All right, all right. Thank you. I- no, I- look, I agree with you. They are not the same. However, it was an official U.S. government commitment to a foreign adventure, even though it although they did toy with the idea of American troops in Nicaragua, believe me, they had plans, they had maps, they were ready. But the point Mr. Browne was trying to make was whether it was Nicaragua, or Iraq, or Panama, or Somalia, or any of the other adventures. At whatever level, we ought not be involved. Now I'm not saying that's my view. I'm saying that was his view. So whether it was covertly or overtly, I think he was trying to make the point that these foreign adventures cause more trouble than they cure. West of the Rockies, you're on the air.
 
 [02:14:41] Caller 12:  
 Hi, George. You finally answer the phone before it ran out of time. Let me get this thing turned off here.
 
 [02:14:47] Art Bell:  
-Turned off. Yes, get that turned
+Turned off. Yes, get that thing turned off.
 
 [02:14:49] Caller 12:  
-Off. Oh man, long time. I've tried the first-time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
+Oh man, long time. I've tried the first-time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
 
 [02:14:59] Art Bell:  
 You did. Where are you?

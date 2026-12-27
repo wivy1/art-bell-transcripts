@@ -1712,7 +1712,13 @@ So we'd be frying. We'd be crispy critters, and they'd be up there, legislating.
 Hi, Art. This is Anthony in Fairbanks.
 
 [02:39:05] Art Bell:  
-Hello, Anthony. Hi. How's the weather in Fairbanks? Because it sure isn't very good in Anchorage.
+Hello, Anthony.
+
+[02:39:06] Caller 14 (Anthony):  
+Hi.
+
+[02:39:06] Art Bell:  
+How's the weather in Fairbanks? Because it sure isn't very good in Anchorage.
 
 [02:39:10] Caller 14 (Anthony):  
 Yeah, it's pretty good. It's getting up into the 40s almost during the day now. It looks like spring might finally be here.
@@ -1730,7 +1736,7 @@ Okay.
 Anyway, I had a comment about the shadow people.
 
 [02:39:25] Art Bell:  
-I yeah, this is I go ahead.
+I- Yeah, this is- I- Go ahead.
 
 [02:39:28] Caller 14 (Anthony):  
 Okay, I've never personally seen any of them, but do you remember the Patrick Swayze movie Ghost?
@@ -1742,16 +1748,16 @@ Yes.
 Do you remember what came for the bad guy near the end of the movie after he had died?
 
 [02:39:40] Art Bell:  
-Yes, yes indeed.
+Yes, yes indeed. Well-
 
 [02:39:41] Caller 14 (Anthony):  
-Well, yeah, that's what brought to my-
+Yeah, that's what brought to my-
 
 [02:39:43] Art Bell:  
-There are some people who say that it's you know these are death's couriers?
+There are some people who say that it's you know these are death's couriers.
 
 [02:39:49] Caller 14 (Anthony):  
-My guess was they were shocked that you could see them while you're still alive.
+Mm-hmm. My guess was they were shocked that you could see them while you're still alive.
 
 [02:39:53] Art Bell:  
 Well, yes, indeed, and I suppose seeing one if you think they might be death's couriers that would be not good.

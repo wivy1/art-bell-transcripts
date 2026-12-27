@@ -1374,10 +1374,10 @@ He is?
 Well, he will be going in September.
 
 [02:04:05] Art Bell:  
-Right. Well, see, that's my point. Thank you. See, what we want to avoid doing is discussing something prior to, as though it were a fact, prior to any rendering of a court decision. I hope you understand. He's Wildcard Line. You're on the air.
+Right. Well, see, that's my point. Thank you. See, what we want to avoid doing is discussing something prior to, as though it were a fact, prior to any rendering of a court decision. I hope you understand. East- Wildcard line. You're on the air.
 
 [02:04:24] Caller 21 (Jerry):  
-Hi, I'm Jerry from Minneapolis.
+Hi, Art. Jerry from Minneapolis.
 
 [02:04:26] Art Bell:  
 Hi, Jerry. KSTP?
@@ -1395,16 +1395,16 @@ Say, I think there's a direct correlation between the distinction between men an
 Well, that's a whole separate category.
 
 [02:04:47] Caller 21 (Jerry):  
-But for women,
+But for women-
 
 [02:04:47] Art Bell:  
-it is true. They and I thought Vince made a pretty good point. They go in pairs.
+But it is true. They- And I thought Vince made a pretty good point. They go in pairs.
 
 [02:04:52] Caller 21 (Jerry):  
-But for women going shopping, the same thing. The point of going somewhere is just to go shopping. For a man, it's to go get something at the store and get out of there as.
+But for women going shopping, the same thing. The point of going somewhere is just to go shopping. For a man, it's to go get something at the store and get out of there as quick as possible.
 
 [02:05:01] Art Bell:  
-Get the hell out of there! As I agree with you, that's the way I shop too. But I mean, this business of going in pairs. How frequently, at any event, have you ever turned around to the guy next to you and said, "Hey, you ready to go to the bathroom?"
+Get the hell out of there as- I agree with you, that's the way I shop too. But I mean, this business of going in pairs. How frequently, at any event, have you ever turned around to the guy next to you and said, "Hey, you ready to go to the bathroom?"
 
 [02:05:13] Caller 21 (Jerry):  
 Never. But any time I double-dated, every, every single time the women went in pairs.
