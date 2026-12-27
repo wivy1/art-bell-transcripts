@@ -598,17 +598,35 @@ Ah, yes.
 [01:08:22] Michio Kaku:  
 And these are bubble universes. And Alan Guth, the physicist at MIT who proposed this idea, may eventually get the Nobel Prize if it continues to hold up with all the satellite data coming in. And the foundation of inflation is parallel universes.
 
+[01:08:39] Art Bell:  
+You-
+
+[01:08:39] Michio Kaku:  
+That is-
+
 [01:08:40] Art Bell:  
 You physicists talk 10 or 11 dimensions. Why ten or eleven? Why not five or a hundred?
 
 [01:08:46] Michio Kaku:  
-Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about 100 years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting with Matt Damon.
+Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about 100 years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century.
+
+[01:09:25] Art Bell:  
+Hmm.
+
+[01:09:26] Michio Kaku:  
+And his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting
+
+[01:09:31] Art Bell:  
+Oh, of course.
+
+[01:09:32] Michio Kaku:  
+with Matt Damon
 
 [01:09:33] Art Bell:  
 Of course, yes.
 
 [01:09:34] Michio Kaku:  
-Is the movie that tries to relive the life of Ramanujan, but what was Matt Damon really doing with all these equations? He was working out the dimensions of space-time, where we don't have these divergences and anomalies, and mathematical things which kill you.
+is the movie that tries to relive the life of Ramanujan, but what was Matt Damon really doing with all these equations? He was working out the dimensions of space-time, where we don't have these divergences and anomalies, and mathematical things which kill you.
 
 [01:09:53] Art Bell:  
 So he's got a mathematical basis to the existence of 10 or 11 universes, but beyond that, the mathematics suggests it would kill us.
