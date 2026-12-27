@@ -983,7 +983,7 @@ They've applied that to these orbital photographs taken by Viking.
 All right, Richard.
 
 [01:31:01] Richard C. Hoagland:  
-We can see the platforms of these two pyramids and their orientation, Art, and that's where the numbers come in, because they're oriented due north south. If you draw a line between the two peaks, it's due north south. Their platforms are tilted by 30 degrees off that north south line. You can see the platforms in the orbital view. That line of sight. If you follow a great circle route through that line, it goes to the north which is the next pyramid that's partially buried north of the Lander by one and a half miles, and then if you follow that great circle route around the planet over the horizon to the northeast, guess where you wind up?
+We can see the platforms of these two pyramids and their orientation, Art, and that's where the numbers come in, because they're oriented due north south. If you draw a line between the two peaks, it's due north south. Their platforms are tilted by 30 degrees off that north-south line. You can see the platforms in the orbital view. That line of sight. If you follow a great circle route through that line, it goes to the north which is the next pyramid that's partially buried north of the Lander by one and a half miles, and then if you follow that great circle route around the planet over the horizon to the northeast, guess where you wind up?
 
 [01:31:44] Art Bell:  
 Where?

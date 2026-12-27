@@ -2067,7 +2067,7 @@ They don't talk about that.
 Of course not. In Japan, a large section of the population smokes, and they have a much, much lower rate.
 
 [03:06:23] Art Bell:  
-I'm very much aware of that. Yes, and what they call smoking related deaths is another big, big issue. The number of people that they class as smoking related.
+I'm very much aware of that. Yes, and what they call smoking-related deaths is another big, big issue. The number of people that they class as smoking related.
 
 [03:06:36] Caller 26:  
 Yeah.

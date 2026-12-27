@@ -787,7 +787,7 @@ A full minute.
 It's 50 some seconds.
 
 [01:12:59] Art Bell:  
-Now this is a non trivial difference with what we were told last night by Don Savage and Ray Villard.
+Now this is a non-trivial difference with what we were told last night by Don Savage and Ray Villard.
 
 [01:13:05] Richard C. Hoagland:  
 Now again, looked at very narrowly, I can well believe that Don and Ray totally believe the NASA propaganda, because there's no reason for them to ask the question. It's so absurd to consider that NASA would hide anything. That if you're a public affairs officer and you're only told what you need to know, so you can go out and stand in front of the press and be believable. But

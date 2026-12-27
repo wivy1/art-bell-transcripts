@@ -1418,7 +1418,7 @@ Well, the book right now, the book has been out only a year, and my experience a
 Good
 
 [02:06:59] Gregg Braden:  
-Translate this message. It can be a little technical. It doesn't have to be. That's my learning. I'm still learning the language to convey the implications of what we found here. And so, in something that the average non technical person can grasp very quickly, this the documentary should be available within about two months.
+Translate this message. It can be a little technical. It doesn't have to be. That's my learning. I'm still learning the language to convey the implications of what we found here. And so, in something that the average non-technical person can grasp very quickly, this the documentary should be available within about two months.
 
 [02:07:20] Art Bell:  
 Well, that's important. All right. Look, when normally, when the NSA, for example, breaks a code, a very tough code. You know, the Crays have to go to work on it for a long time. Whatever it is these days, we do, and we break a very tough code. Then we can read the whole message quite easily. And so, my question is: now you apparently have broken the code, or at least sufficiently to get this part of the message. What's the holdup then? If you've broken the code, in quickly decoding the rest?

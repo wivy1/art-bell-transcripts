@@ -3104,7 +3104,7 @@ And how conclusive do you consider this evidence to be?
 I'm convinced that they're there. I mean, looking at the different, even the different schemes, you have them with people, you have them there in the cave setting, and you have close-ups that they're there. I mean, you can see them, and you can definitely tell that they are of the same origin.
 
 [02:55:31] Art Bell:  
-It's not a trivial matter that these men have discovered a living creature that shares the environment with us that nobody knew about before. That's a really non trivial thing.
+It's not a trivial matter that these men have discovered a living creature that shares the environment with us that nobody knew about before. That's a really non-trivial thing.
 
 [02:55:43] Caller 11:  
 Definitely not. When you look at the cliff jumper, the base jumper picture.

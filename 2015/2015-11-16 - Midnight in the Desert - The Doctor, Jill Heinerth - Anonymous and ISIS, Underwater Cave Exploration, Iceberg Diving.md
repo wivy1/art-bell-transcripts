@@ -1408,7 +1408,7 @@ Well, you know, there's this one place that just sticks in my mind. I called it 
 Right.
 
 [01:35:22] Jill Heinerth:  
-And so we go and we see him and we look in the well and we realize that this is just the doorway to a vast cave below. And although that you know surface of the well is only just a few feet across, we can look down and our voice echoes away into the darkness. So we rappel down to the water level, about 70 feet below, and it was this vast bell shaped chamber, and then water below. And looking into the clear water, I could see that literally there was like a mountain below the opening, a mountain of stuff that had come one at a time through this hole in the ceiling. And at the top of the mound were rusted buckets that maybe this guy had dropped throughout his lifetime.
+And so we go and we see him and we look in the well and we realize that this is just the doorway to a vast cave below. And although that you know surface of the well is only just a few feet across, we can look down and our voice echoes away into the darkness. So we rappel down to the water level, about 70 feet below, and it was this vast bell-shaped chamber, and then water below. And looking into the clear water, I could see that literally there was like a mountain below the opening, a mountain of stuff that had come one at a time through this hole in the ceiling. And at the top of the mound were rusted buckets that maybe this guy had dropped throughout his lifetime.
 
 [01:36:14] Art Bell:  
 Yeah.

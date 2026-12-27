@@ -1327,7 +1327,7 @@ Hi, this is Kenny P. Look, I've had a numerous encounters with apparitions that 
 I didn't get the impression when you said that that it was something demonic. I got more of the impression that it would relate more to a loved one that had passed on that you didn't get closure with that you didn't get a chance to say goodbye to.
 
 [02:09:33] Art Bell:  
-Jeffrey, widening that out a little bit, apparitions or spirits. When you're in contact with a spirit, are there times when you are totally unaware of who it is you're in contact with, or perhaps a non even a non human spirit of some sort?
+Jeffrey, widening that out a little bit, apparitions or spirits. When you're in contact with a spirit, are there times when you are totally unaware of who it is you're in contact with, or perhaps a non even a non-human spirit of some sort?
 
 [02:09:56] Jeffrey Wands:  
 I haven't had anything non human. I've had you know basically animals. I've had people. I haven't had anything alien like or anything like that. But there are points sometimes where I've had some souls play games with me where they won't exactly tell me who they are, and it usually takes a little while to clarify it, you know, and then I'm able to figure it out. But in some cases, like well, I would think I would be getting a male. It was actually a female. It was just coming across as a male.

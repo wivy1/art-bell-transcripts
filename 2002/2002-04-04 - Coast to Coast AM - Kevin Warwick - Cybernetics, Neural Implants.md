@@ -1136,7 +1136,7 @@ But so we had to substantiate that the positive points with going through these 
 Well, how did you, out of curiosity, how did you justify the jump to a human, even yourself? Well, in other words, there must have been an argument saying why aren't we doing this at the animal level? Why do you feel that you, even doing it, you know, to yourself, have to move at this high a level?
 
 [01:18:39] Kevin Warwick:  
-Well, I think there have been quite a few animal studies now with this particular type of array, but of course, with the with any animal, a non human animal that is, you don't really get the same sort of feedback. You can't really say is that hurting or how does it feel or can you move your fingers around, let's or your claws or whatever it is, and what does that feel like in terms of what are you sensing? If and hence the whole investigations are very, very restricted. You don't even know whether the animal is in pain or not. I mean, could be, and this was a big question for us.
+Well, I think there have been quite a few animal studies now with this particular type of array, but of course, with the with any animal, a non-human animal that is, you don't really get the same sort of feedback. You can't really say is that hurting or how does it feel or can you move your fingers around, let's or your claws or whatever it is, and what does that feel like in terms of what are you sensing? If and hence the whole investigations are very, very restricted. You don't even know whether the animal is in pain or not. I mean, could be, and this was a big question for us.
 
 [01:19:16] Art Bell:  
 That's true.

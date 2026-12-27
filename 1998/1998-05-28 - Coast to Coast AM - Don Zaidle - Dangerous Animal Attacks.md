@@ -1296,7 +1296,7 @@ Well, okay, that. That right there tells me that your view of animals is anthrop
 Oh, I don't.
 
 [01:28:38] Don Zaidle:  
-Yes, the fact of the matter is, anything will fight back when you attack it. I mean, hell, even a grapefruit will squirt you in the eye for all it's worth when you attack it with a spoon. But, to say that the majority of domestic animal attacks are a you know a defensive response to some sort of attack on the part of the owner, that's I'm sorry, that is just simply not the case. The it's not anybody's fault per se, except in the sense that people have a unrealistic rose colored view of animals as they have been indoctrinated, and so it's not really there. But they've been indoctrinated with that,
+Yes, the fact of the matter is, anything will fight back when you attack it. I mean, hell, even a grapefruit will squirt you in the eye for all it's worth when you attack it with a spoon. But, to say that the majority of domestic animal attacks are a you know a defensive response to some sort of attack on the part of the owner, that's I'm sorry, that is just simply not the case. The it's not anybody's fault per se, except in the sense that people have a unrealistic rose-colored view of animals as they have been indoctrinated, and so it's not really there. But they've been indoctrinated with that,
 
 [01:29:21] Art Bell:  
 Like me.

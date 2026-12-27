@@ -553,7 +553,7 @@ Hi, Art. This is Dave KSMa.
 Yes, sir.
 
 [00:52:13] Caller 8 (Dave):  
-I don't think there's anything wrong with interracial relationships. My children are interracial. They're beautiful, but as far as the issue about the same sex thing, I don't know. You know, they're not for me. You know, everybody has their own thing.
+I don't think there's anything wrong with interracial relationships. My children are interracial. They're beautiful, but as far as the issue about the same-sex thing, I don't know. You know, they're not for me. You know, everybody has their own thing.
 
 [00:52:29] Art Bell:  
 I know, but their argument is, we don't care whether it's for you. We don't. It's not a matter of it being for you. It's a matter of this is America, land of the free, home of the brave, blah blah blah, and it's for me. So who who are you to say that it shouldn't be for me? In other words, why are you legislating my life?
@@ -1774,7 +1774,7 @@ Mm-hmm.
 Hard, hard, hard.
 
 [02:26:42] Caller 25 (Lou):  
-Yeah. What is it that's so heinous about same sex relationships? Do you think, to some people?
+Yeah. What is it that's so heinous about same-sex relationships? Do you think, to some people?
 
 [02:26:50] Art Bell:  
 I think the biggest objection to it in the minds of those who do object to it is religious.
