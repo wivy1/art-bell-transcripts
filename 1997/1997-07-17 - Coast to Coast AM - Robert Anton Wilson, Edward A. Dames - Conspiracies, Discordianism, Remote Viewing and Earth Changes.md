@@ -803,7 +803,7 @@ Okay.
 All right. Robert Anton Wilson is my guest. I'm Art Bell from the High Desert, Cactus Country. This is CBC.
 
 [01:01:29] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:55] Art Bell:  
 It sure is. Good morning, everybody. Robert Anton Wilson is here. We'll get right back to him. All right, back now to Robert Anton Wilson. Robert, maybe you'd care to comment, or you wouldn't, on contemporary U.S. politics and our president. I've sort of ceased talking a lot about politics because I perceive that a lot of what they're, even most of what they're talking about, if not all, is not relevant to our lives anymore. That not too many people give a damn how Newt Gingrich pays his fine or whatever. What's your take on it?
@@ -2635,7 +2635,7 @@ Sure.
 All right. She's an anchor. She's holding on. I'm Art Bell. This is CBC.
 
 [02:58:26] Ross Mitchell (recording):  
-Call Art Bell toll free West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:58:48] Art Bell:  
 Ah, here's one of my favorite people in all the world, Crystal Gayle. Good morning, everybody. Maybe I'll make this my country music half hour. Got to go see this lady live sometime. And they are. Oh boy, are they ever! This lady is something else. This morning, Crystal. Anyway, back to this young lady in Anchorage, Alaska, and an orange, an orange, well, an orange what?

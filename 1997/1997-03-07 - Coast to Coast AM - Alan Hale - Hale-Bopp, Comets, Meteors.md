@@ -2113,7 +2113,7 @@ And found it quite educational, actually. But the other day, what struck me abou
 I'll tell you what we've got obviously more to do than we have time to do it. So hold on through the break and I'll bring you back. All right. Okay. Thanks. All right. We will be right back.
 
 [02:21:08] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:30] Art Bell:  
 It is good morning, everybody. So anybody out there with a recording of HAARP? Anybody else? Anybody out there actually apply a tape recorder to HAARP? If you did, I'm holding a line open for you, so everybody can hear it, and that special line is area code 702-727-1222. Any HAARP reports, or better yet, anybody with a tape of the HAARP transmission, and I do know what was said, but I'm not repeating it here. Actually, it was said in code. is welcome to call at area code 702-727-1222. Back we go. Now remember, I'm holding the line open just for HAARP reports, and especially for anybody with a tape. I know some of you must have taped the HAARP transmission. I want to put it on the air so everybody can hear it. the HAARP line, and I'm going to have to continue to harp upon this until I get what I want. Is area code 702-727-1222, and with the indulgence of my caller on hold, very quickly here is a HAARP report. Where are you calling from, sir?

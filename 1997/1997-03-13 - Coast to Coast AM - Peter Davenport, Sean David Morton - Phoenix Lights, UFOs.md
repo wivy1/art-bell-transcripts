@@ -109,7 +109,7 @@ That's his point. But he said he was unable to put me in touch with a duty offic
 All right. Well, maybe giving out your reporting number up there will get us some more detailed reports, or who knows, maybe somebody got a picture. So let's give out your number. Yeah,
 
 [00:19:29] Peter Davenport:  
-The UFO Hotline in Seattle is area code two zero six seven two two three thousand seven two two three thousand in Seattle, and I'll give out our new website address if I may.
+The UFO Hotline in Seattle is area code two zero six, seven two two three thousand, seven two two three thousand in Seattle, and I'll give out our new website address if I may.
 
 [00:19:43] Art Bell:  
 I didn't even know you had one.

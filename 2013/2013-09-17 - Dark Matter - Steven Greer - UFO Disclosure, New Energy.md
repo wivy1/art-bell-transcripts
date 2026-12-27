@@ -1564,7 +1564,7 @@ No, I saw something in what I think now was a high-altitude suit that the U-2 pi
 Right, but the implication is it was a human being in the suit.
 
 [03:25:04] Caller 15 (Tom):  
-Yes, yes, that's what I think now. You know, back then I did not know. I thought it was an alien craft, but as I've grown older and seen more things, and you know, human eyewitnesses accounts aren't good, but I had one. But my mind has taken me to that point now that I think it was a human being in the craft.
+Yes, yes, that's what I think now. You know, back then I did not know. I thought it was an alien craft, but as I've grown older and seen more things, and you know, human eyewitnesses' accounts aren't good, but I had one. But my mind has taken me to that point now that I think it was a human being in the craft.
 
 [03:25:28] Art Bell:  
 Well, it doesn't much matter one way or the other whether it was a human being in that craft, which is obviously secret, very, very secret, over on the other side. You know, we were talking about two governments earlier. This one would be way over in the black area, so that's really interesting. If we've developed that kind of anti-gravity technology, think about it.

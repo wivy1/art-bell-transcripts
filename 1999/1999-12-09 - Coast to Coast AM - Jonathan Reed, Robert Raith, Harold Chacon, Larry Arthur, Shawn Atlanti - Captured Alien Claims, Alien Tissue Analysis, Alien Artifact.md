@@ -2289,7 +2289,7 @@ Because it was an older freezer, it wasn't brand new.
 Right.
 
 [02:45:57] Jonathan Reed:  
-And it was kind of a scratching sound while while it was running. I could hear the freezer running, but it just was a strange, erratic sound.
+And it was kind of a scratching sound while it was running. I could hear the freezer running, but it just was a strange, erratic sound.
 
 [02:46:05] Art Bell:  
 Great. Yes.

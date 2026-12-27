@@ -32,7 +32,7 @@ Yeah, it should follow me up. In other words, if I move up the band and then dep
 Yeah, you should be able to sweep up the dial. You know, not very far, but far enough. Should just follow you up there. Should be an exact mirror image of what you do.
 
 [00:10:55] KE7BBX (recording):  
-Okay, let me try it. Hello, testing one two three four five five four three two one. I'm going to do a count. Okay, one one thousand, two one thousand, three one thousand, four one thousand. That followed me up. That's mighty weird. I'd sure like to witness it.
+Okay, let me try it. Hello, testing one, two, three, four, five, five, four, three, two, one. I'm going to do a count. Okay, one one thousand, two one thousand, three one thousand, four one thousand. That followed me up. That's mighty weird. I'd sure like to witness it.
 
 [00:11:22] Art Bell:  
 So now just one more example, and this one is way over the top. What you're about to hear is a 24-second return. I repeat, a 24-second return. If you do the math, that's about 3 million miles of travel. Impossible.

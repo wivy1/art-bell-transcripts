@@ -1468,7 +1468,7 @@ No, generally they're not. They generally are a pan-global phenomena. The closes
 All right, let me just take one quick break to say this before we continue.
 
 [02:30:53] Art Bell:  
-I'm not even going to describe the Alaska cruise to you. August 23rd, we're going to Alaska in the best, I think the best Alaskan cruise ever devised by anybody ever. If you would like to come with us, they now have a way for you to finance immediately your trip because it's on the Princess Lines. And so they have this immediate way to finance. If you're interested in coming on the trip, there are two phone numbers east of the Rockies. Call 800-633-2732. That's 1-800-633-2732 west of the Rockies. It's 1-800-848-7120. And I say this because, you know, we're about to run out of space. We're almost booked. West of the Rockies. Quickly call in the morning, 1-800-848-7120.
+I'm not even going to describe the Alaska cruise to you. August 23rd, we're going to Alaska in the best, I think the best Alaskan cruise ever devised by anybody ever. If you would like to come with us, they now have a way for you to finance immediately your trip because it's on the Princess Lines. And so they have this immediate way to finance. If you're interested in coming on the trip, there are two phone numbers. East of the Rockies, call 800-633-2732. That's 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. And I say this because, you know, we're about to run out of space. We're almost booked. West of the Rockies. Quickly call in the morning, 1-800-848-7120.
 
 [02:31:57] Art Bell:  
 Back now to the lines, first-time caller line. You're on the air with Robert Morning Sky.

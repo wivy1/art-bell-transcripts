@@ -2864,7 +2864,7 @@ By creating a cyclone.
 Yes,
 
 [02:21:49] Art Bell:  
-They claim they could create a cyclone. They said they would do it once as a demonstration for free, if if that country wanted it, and then after that they would charge for the service.
+They claim they could create a cyclone. They said they would do it once as a demonstration for free, if that country wanted it, and then after that they would charge for the service.
 
 [02:22:01] John A. Nolan:  
 Right.

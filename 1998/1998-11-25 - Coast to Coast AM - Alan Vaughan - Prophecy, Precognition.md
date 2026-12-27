@@ -1768,7 +1768,7 @@ Yep.
 While they were out, and they were terrified and powerless, and it's a very frightening experience. And I don't think you should leave the store unattended.
 
 [02:21:17] Art Bell:  
-Ah, you know that's my feeling too. But without again going into details, the one experience that I did have was I didn't invite it. I didn't know it was coming. I had no warning. None of the usual classic anything's. Just kaboom, it happened, and it happened without my willing it to occur. It's really weird.
+Ah, you know that's my feeling too. But without again going into details, the one experience that I did have was I didn't invite it. I didn't know it was coming. I had no warning. None of the usual classic anythings. Just kaboom, it happened, and it happened without my willing it to occur. It's really weird.
 
 [02:21:40] Alan Vaughan:  
 Well, I as I recall, your telling of that you were in Paris in a hotel,

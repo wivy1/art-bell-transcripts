@@ -626,7 +626,7 @@ Yeah, I guess you're right. I'm sorry, but I had done some reading, and it was a
 I've heard of No Eyes somewhere. I've got to run. I'm here at the top of the hour, and we're going to take a break, and then we're going to bring Keith Rowland on the air. Keith Rowland is a fellow who does the magic on my website. Should be a lot of fun. There's a story to be heard here. All stems from the 1st of April. I'm Art Bell, and this is CBC.
 
 [00:41:08] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 this is the CBC Radio Network
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:30] Art Bell:  
 Good morning, everybody. Open lines all night long except for this hour. This hour is going to be very special. The man who brings you my website, who does all the work on the website, which is quite considerable, Keith Rowland, is going to be my guest for this hour. Now, the first reason that we're bringing him on is to explain the April Fool's situation, the FBI involvement with the FBI in the State Department, and what happened, how it happened, and where we now stand, and whether we will all have to collectively send Keith Rowland a file and a cake. So that coming up, and then we will allow you to ask Keith Rowland questions about the website. It is a gigantic one now, indeed. So all of that coming up in a moment. All right. April 1st was a strange day on my website, and let me begin by telling you that I had no idea myself what was about to occur, and innocently, as I always do, in about the first hour or two of the program, I pulled up my website and damn near had a heart attack. As a matter of fact, I almost did have a heart attack. Keith, welcome to the program.
@@ -1145,7 +1145,7 @@ Okay, thanks.
 Thank you. All right, Keith Rowland is my guest. We're talking about the website. We'll be right back.
 
 [01:21:01] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:24] Art Bell:  
 It sure is. My guest is my webmaster Keith Rowland, the FBI's favorite webmaster. If you have any questions about the internet, specifically our website or computers in general, he's your guy. Keith Rowland, back in a moment. All right, here is a quick message or a question for Keith by email, Art, I have a suggestion for Keith in with regard to an addition to the website. Though I do not know exactly how you'd feel about it, Art, I think it'd be great if you would allow a real-time feed of a video image that would refresh at three to four minutes. The image could include your studio and allow those of us who are curious to see just how you do what you do. And that's a good question, Keith. What's going on?

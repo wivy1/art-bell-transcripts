@@ -1204,7 +1204,7 @@ Well, I think so. I think that the American Academy of Anti-Aging Medicine is pr
 That's the one I imagine. Actually, they do both. They suppress it to the general public and they use it for themselves. Now, you mentioned cryogenics, and a million people want to talk to you, and I've got to go to the phones here in a second. But cryogenics, there are companies, and I've had them on the air and interviewed them, that will either, on your clinical death, freeze your body, or freeze your head, and they will do this with an eye toward cryogenically preserving you, and then bringing you back in 100 years when whatever it was that was killing you or killed you, can be undone.
 
 [01:19:57] Ronald Klatz:  
-That's true. Now there are probably about five commercial organizations out there that are doing this right now. I believe there's over 700 people who have signed up for just one of these company's services.
+That's true. Now there are probably about five commercial organizations out there that are doing this right now. I believe there's over 700 people who have signed up for just one of these companies' services.
 
 [01:20:07] Art Bell:  
 Well, there are people out there who suggest this kind of thing is a ripoff and is just a way for these companies to make eternal incomes. Is there any real chance in your mind? Of course, they deny it completely. Is there any real chance in your mind that such a thing could be possible?

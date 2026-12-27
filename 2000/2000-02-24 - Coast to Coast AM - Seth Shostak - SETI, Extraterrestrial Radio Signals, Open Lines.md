@@ -2291,7 +2291,7 @@ Well, I'm suggesting that if we're being observed, being observed is at least a 
 Yes.
 
 [02:35:28] Art Bell:  
-If you assume that somebody could get here or somebody's could get here, we would be observed for a long time before actual contact was made.
+If you assume that somebody could get here or somebodies could get here, we would be observed for a long time before actual contact was made.
 
 [02:35:37] Seth Shostak:  
 Yes. That's certainly a possibility, and it doesn't even require that they get here, they could just and people have suggested this that that maybe they send a probe, right?

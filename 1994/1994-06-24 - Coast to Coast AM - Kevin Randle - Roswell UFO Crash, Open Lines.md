@@ -1446,7 +1446,7 @@ Falwell. Let's face it, Fal - the Reverend, and I use the term loosely.
 The Reverend.
 
 [01:47:29] Caller 20 (Charlie Liberal):  
-The Reverend Falwell. I mean, the guy's, the guy's a scuzz. The guy's a scuzz bucket. Those guys get on TV. They collect all this money. It's just like that fool who got on TV a couple years ago and said God was going to kill him if, if people didn't send in money to him. I mean, that's the level that these guys are at.
+The Reverend Falwell. I mean, the guy's, the guy's a scuzz. The guy's a scuzz bucket. Those guys get on TV. They collect all this money. It's just like that fool who got on TV a couple years ago and said God was going to kill him if people didn't send in money to him. I mean, that's the level that these guys are at.
 
 [01:47:46] Art Bell:  
 Well, I follow you. I wouldn't call him a scuzz bucket. I think that, you know, don't you worry about being eternally damned, Charles?

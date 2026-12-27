@@ -194,7 +194,7 @@ Yeah, and but it comes down to this issue of what could account for such huge de
 All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that point, we had only looked at the outside. That's when you called me and said, "Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
 
 [00:19:27] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:19:49] Art Bell:  
 Radio from the high desert in the nighttime live because this radio station cares enough to have live talk radio on. The mystery deepens. In a moment, we did a destructive test on one of the pieces. We had to know what was inside. In a moment, you'll find out. Now the mystery continues. I authorized a destructive test to be done. Linda called me and said, "How about it?" I said, "okay, fine. I got to know. We've got to know now. So let's cut it open, and and we expected to find some other metal, some other alloy that would account for this tremendous weight difference. Somebody just sent me a fax. It said, perhaps there is some detail inside that is not aluminum. That that would explain the whole thing. So we cut it open, and what happened?
@@ -496,7 +496,7 @@ Yeah,
 Hold the story, Linda, and we're going to take a break, and we've got to eventually get to the phones here. I want to let people ask questions, so stay right there. We'll be right back from the High Desert. You're listening to a fascinating Coast to Coast AM. I'm Art Bell. More in a moment.
 
 [01:01:37] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:58] Art Bell:  
 It is, and I've got a surprise for you coming up in a moment. Interesting. Guess what? I got a fax. It says, "Dear Art, I am the nuclear engineer that Linda referred to at Westinghouse Hanford Company in Richland, Washington. I've worked on many nuclear projects for the NASA, DoD, and DOE in the last 17 years. I've seen some pretty interesting stuff and physical impossibilities become realities. Art's Parts, the aluminum components demonstrating twice the normal density, sounds like another one of those physical impossibilities, which is going to kick us in the butt. And so he, supplied me with a phone number, and I am now bringing him on the air, with Linda Moulton Howe. Linda, are you there?

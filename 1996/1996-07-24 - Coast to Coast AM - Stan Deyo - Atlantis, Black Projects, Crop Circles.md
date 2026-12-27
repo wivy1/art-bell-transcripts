@@ -2871,7 +2871,7 @@ Okay. illegal narcotics. That biological and chemical warfare. That's being. Tha
 Well, that's true. So I guess, I I guess you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
 
 [02:39:36] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:39:58] Art Bell:  
 It sure is. Good morning, everybody. I'm Art Bell. East of the Rockies, you are upon the air. Hello.

@@ -2395,7 +2395,7 @@ I know you are. Right. Okay, so this will be give everybody the info again, if y
 Okay, we are going to be at the DoubleTree Inn the night that Pathfinder goes into not Pathfinder, but Mars Surveyor goes into orbit around Mars. And if you want, I'm missing my number. Do you have that number handy?
 
 [03:14:56] Art Bell:  
-Oh, I do. It's area code eight one eight. Nine five two four one nine five four one nine five.
+Oh, I do. It's area code eight one eight. Nine five two four one nine five, four one nine five.
 
 [03:15:06] Richard C. Hoagland:  
 Yes, that's an information line. If you want to help us by volunteering to kind of put people in their chairs and give them programs and copies of photographs and stuff like that, we'd certainly use some help. If you would like to take our press release and put it up on some other website, just go to Art Bell's website or the Enterprise Mission `www.enterprisemission.com` and it's there. And I just sent Keith the Howitzer picture.
