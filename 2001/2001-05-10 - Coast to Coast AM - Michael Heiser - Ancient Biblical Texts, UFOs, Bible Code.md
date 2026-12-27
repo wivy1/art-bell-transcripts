@@ -1622,10 +1622,22 @@ And that put that gives me an alibi, and the prosecution says, "No, you didn't."
 Mike,
 
 [02:38:39] Michael Heiser:  
-That preserved the reading that you want your lawyer to enforce. And it's the same thing with the text,
+That preserved the reading that you want your lawyer to enforce.
+
+[02:38:43] Art Bell:  
+Mm-hmm. Mike.
+
+[02:38:43] Michael Heiser:  
+And it's the same thing with the text.
 
 [02:38:44] Art Bell:  
-Mike. I have been fighting with my phone company for the last four months, and the reason I've been fighting with them is because they've been putting other people's calls on my bill.
+Mike.
+
+[02:38:45] Michael Heiser:  
+Mm-hmm.
+
+[02:38:46] Art Bell:  
+I have been fighting with my phone company for the last four months, and the reason I've been fighting with them is because they've been putting other people's calls on my bill.
 
 [02:38:56] Michael Heiser:  
 Oh, that's great.

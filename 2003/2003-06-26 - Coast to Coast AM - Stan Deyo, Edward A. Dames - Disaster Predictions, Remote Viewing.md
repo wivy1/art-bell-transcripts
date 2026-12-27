@@ -1297,7 +1297,7 @@ I think the Hopis are right. Many cultures are right. This is the end of the fou
 So would I. So would I. And what will presage it?
 
 [02:01:10] Edward A. Dames:  
-Extreme weather events, violent, violent weather events. Very very.
+Extreme weather events, violent, violent weather events. Very, very fast.
 
 [02:01:16] Art Bell:  
 Gee, isn't it good that we're not having that?

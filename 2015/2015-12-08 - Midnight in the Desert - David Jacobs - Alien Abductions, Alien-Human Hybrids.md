@@ -749,16 +749,34 @@ Doctor, welcome back. So many people that want to speak with you. Let's go here,
 Las Vegas. You're on the air. Hello.
 
 [01:37:30] Caller 3:  
-Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about these insect critters. Are they? What kind of insects? Could he tell us what they might look like? Are they like bees?
+Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about these insect critters. Are they? What kind of insects? Could he tell us what they might look like? Are they like bees, or praying mantises, or-
 
 [01:37:52] Art Bell:  
-Okay, it's a good question. It's a fair enough question. People try to imagine when you say insectoid. What? Go ahead, doctor.
+Okay, it's a good que- it's a fair enough question. People try to imagine when you say insectoid. What? Go ahead, doctor.
 
 [01:38:03] David Jacobs:  
-Most people describe them as looking like, sort of like praying mantises. They have a triangular-shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair of pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves, and that's it.
+Most people describe them as looking like, sort of like praying mantises. They have a triangular-shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair of pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves.
+
+[01:39:16] Art Bell:  
+Mm.
+
+[01:39:17] David Jacobs:  
+And that's it.
 
 [01:39:19] Art Bell:  
-Okay. How tall are they?
+Okay.
+
+[01:39:19] David Jacobs:  
+And-
+
+[01:39:20] Art Bell:  
+How tall are they?
+
+[01:39:21] David Jacobs:  
+So-
+
+[01:39:23] Caller 3:  
+Thank you, Art.
 
 [01:39:23] David Jacobs:  
 The ones who are the insectalins, the praying mantises, are probably the tallest, and the shortest are the short aliens at probably about three and a half feet tall. The taller aliens would maybe be four and a half to five feet tall, maybe a little bit more. The hybrids, the ones who are moving in, are I think around 5'9", right at the average.
