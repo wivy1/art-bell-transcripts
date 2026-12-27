@@ -2604,7 +2604,7 @@ Early 1967, this came out.
 Yeah.
 
 [02:11:57] Richard C. Hoagland:  
-Blue cover, gold embossed. I mean, the first cabin you got it from the U.S. Government Printing Office. You paid all of get this, 19 bucks for this priceless, priceless document.
+Blue cover, gold embossed. I mean, the first cabin you got it from the U.S. Government Printing Office. You paid all of, get this, 19 bucks for this priceless, priceless document.
 
 One of our Mars mission members tried to get a copy because he's an amateur astronomer of this same catalog in the last half year. What he got, they charged him $85 for, and guess what, Art?
 
