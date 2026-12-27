@@ -2400,7 +2400,25 @@ Talking about timelines and all the bets are off in 1999.
 Yes.
 
 [03:06:35] Caller 2 (Tim):  
-It's Tim from Cold Lake, Alberta. Nostradamus on your website, but I- Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know we've all done in the papers and whatnot. Yes. I did a search on the internet when the Learjet- remember the golf pro, when they were asphyxiated or whatever happened on the internet went to a rental guy. Still don't remember. Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge you to maybe see if you can find out where this Learjet is.
+It's Tim from Cold Lake, Alberta. Nostradamus on your website, but I- Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know, we followed that in the papers and whatnot.
+
+[03:07:04] Art Bell:  
+Yes.
+
+[03:07:05] Caller 2 (Tim):  
+I did a search on the internet when the Learjet- remember the golf pro, when they were asphyxiated or whatever happened on the internet-
+
+[03:07:13] Art Bell:  
+Yes. Yes.
+
+[03:07:13] Caller 2 (Tim):  
+Went till it ran out of gas.
+
+[03:07:14] Art Bell:  
+Still don't remember.
+
+[03:07:15] Caller 2 (Tim):  
+Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge you to maybe see if you can find out where this Learjet is.
 
 [03:07:58] Art Bell:  
 All right, Ed. You know anything about a missing Learjet?
