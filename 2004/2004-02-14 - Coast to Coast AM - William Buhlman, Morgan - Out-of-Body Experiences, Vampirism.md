@@ -2414,19 +2414,31 @@ But he was actually floating above his body, and he watched as the VC come in an
 Yes,
 
 [01:51:29] William Buhlman:  
-And and he wrote me this letter explaining how he was floating above his body, watching himself, his own body being stripped of his clothes and his boots. God, and it was only and he was observed the entire thing, and then he observed where they actually, you know, they melted back into the jungle, and he just barely survived. But I think he was only out of the. I think it was a company. He was only three survivors in this particular attack.
+And and he wrote me this letter explaining how he was floating above his body, watching himself, his own body being stripped of his clothes and his boots.
+
+[01:51:39] Art Bell:  
+God.
+
+[01:51:40] William Buhlman:  
+And it was only- And he was- He observed the entire thing, and then he observed where they actually, you know, they melted back into the jungle, and he just barely survived. But I think he was only out of the. I think it was a company. He was only three survivors in this particular attack.
 
 [01:52:00] Art Bell:  
-So
+So many things.
 
 [01:52:00] William Buhlman:  
-Many things. That was just kind of an example of the kind of things. Generally, that a lot of times they would observe the physical events that were happening around them.
+And that was just kind of an example of the kind of things generally that a lot of times they would observe the physical events that were happening around them.
 
 [01:52:09] Art Bell:  
 All right, let's pull back from that. Although recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have an OBE, and you want it to be successful, how do I do it?
 
 [01:52:29] William Buhlman:  
-Okay. The there is a lot of course, as you know, I disclose about 50 different ways. One of the most effective ways is to awaken in the middle of the night. In other words, set your alarm for about four hours.
+Okay. The there is a lot of course, as you know, I disclose about 50 different ways. One of the most effective ways
+
+[01:52:38] Art Bell:  
+Mm-hmm.
+
+[01:52:39] William Buhlman:  
+is to awaken in the middle of the night. In other words, set your alarm for about four hours.
 
 [01:52:45] Art Bell:  
 Okay.

@@ -412,7 +412,19 @@ What's locked up with their starship? This needs to be known.
 Wow, that's very clear.
 
 [00:52:36] David John Oates:  
-Oh, that's so clear. So clear. You know, my question is, as I said in your program last time, what starship? What? What are we talking about? Starship is right. Excuse me.
+Oh, that's so clear. So clear. You know, my question is, as I said in your program last time, what starship?
+
+[00:52:44] Art Bell:  
+What?
+
+[00:52:45] David John Oates:  
+What are we talking about here?
+
+[00:52:45] Art Bell:  
+Yeah, what starship is right.
+
+[00:52:47] David John Oates:  
+Excuse me?
 
 [00:52:48] Art Bell:  
 Play that in reverse one more time. Regular speed, please.
@@ -427,10 +439,28 @@ What's locked up with their starship? This needs to be known.
 You know, I have no problem with that. What's locked up with their starship? This needs to be known.
 
 [00:53:03] David John Oates:  
-Correct. And you can hear the emotional expression there too. I mean, what's locked up with the starship? It's got this questioning tone to it, and then this needs to be known. A different tone, once again, and it's very emphatic. That's a statement. You can actually hear. There's two statements. One, the first one's a question, and the second one's a statement. And actually, if I could play it once more, listen to the tone and inflection, and you can reversals have that tone. You hear those two different expressions there?
+Correct. And you can hear the emotional expression there too. I mean, what's locked up with the starship? It's got this questioning tone to it, and then this needs to be known. A different tone, once again, and it's very emphatic. That's a statement. You can actually hear. There's two statements. One, the first one's a question, and the second one's a statement. And actually, if I could play it once more, listen to the tone and inflection.
+
+[00:53:27] Art Bell:  
+Okay.
+
+[00:53:27] David John Oates:  
+And you can- Reversals have that tone.
+
+[00:53:30] Ray Villard (reversed recording):  
+What's locked up with their starship? This needs to be known.
+
+[00:53:33] David John Oates:  
+You hear those two different expressions there?
 
 [00:53:36] Art Bell:  
-Yes, very clearly. Yes, the correct inflection.
+Yes, very clearly.
+
+[00:53:37] David John Oates:  
+Yeah.
+
+[00:53:38] Art Bell:  
+Yes, the correct inflection.
 
 [00:53:41] David John Oates:  
 Right.
@@ -442,7 +472,13 @@ Ah, is there in both cases? That's really startling.
 Oh yeah, extremely startling.
 
 [00:53:46] Art Bell:  
-I mean, that's the way I would say it. This needs to be known. Right. Like they want it out. The subconscious mind wants to tell the truth.
+I mean, that's the way I would say it. This needs to be known.
+
+[00:53:51] David John Oates:  
+Right.
+
+[00:53:51] Art Bell:  
+Like they want it out. The subconscious mind wants to tell the truth.
 
 [00:53:56] David John Oates:  
 Oh, it absolutely does. One of the things I've become firmly convinced of in my many years of work with reverse speech is that we are basically at the core nature of our beings honest. We are essentially honest, and the dishonesty that has built into that has crept into our world over forever. How many centuries it's been going on is not our natural state of being. And one of the functions of reverse speech is to correct that, to make us honest in spite of ourselves. And yeah, some researchers claim that part of the reasons for dreams is to release deep unconscious to release emotional feelings and expressions that we don't normally express. And I maintain reverse speech does the same thing. It's to release the truth, and if we didn't do that, we would psychologically collapse.
@@ -457,31 +493,49 @@ Okay, so let's move on to another reversal. This is the they're talking about Hu
 That's millions of miles away. If you do a little geometry, you figure out that's way below even Hubble's resolution limits, and Hubble never truly resolved the nucleus.
 
 [00:55:12] David John Oates:  
-And in reverse, he says they've known the shield was up, and we remember the word shield came up two or three times in this transcript. Yeah,
+And in reverse, he says they've known the shield was up, and we remember the word shield came up two or three times in this transcript.
 
 [00:55:20] Art Bell:  
-The shield was up. Remember the shield was up.
+Yeah.
+
+[00:55:20] Ray Villard (reversed recording):  
+The shield was up.
+
+[00:55:22] Ray Villard (reversed recording):  
+Remember the shield was up.
 
 [00:55:24] David John Oates:  
-And there it
+And there it is.
 
 [00:55:24] Art Bell:  
-Is. There it is.
+There it is.
 
 [00:55:25] David John Oates:  
-Yeah, there it
+Yeah, there it is. Okay.
 
 [00:55:26] Art Bell:  
-Is. The shield was up. Boy, it sounds like Star Trek stuff, doesn't it?
+The shield was up. Boy, it sounds like Star Trek stuff, doesn't it?
 
 [00:55:31] David John Oates:  
-Oh yeah, it's the whole feeling I had when I did this tape. And you think that sounds like Star Trek? This reversal I'm about to play you now sent me through the roof. I'm talking about looking at Venus. As I understand it, we did this
+Oh yeah, it's the whole feeling I had when I did this tape. And you think that sounds like Star Trek? This reversal I'm about to play you now sent me through the roof. I'm talking about looking at Venus.
 
-[00:55:43] Ray Villard (recording):  
-Only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to,
+[00:55:42] Ray Villard (recording):  
+As I understand it, we did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to,
 
 [00:55:54] David John Oates:  
-And a very bizarre reversal. There's ships in Eden, buildings, and Americans there. Very precise statement. There's ships in Eden. There'll be Americans there. And once more. There's ships in Eden. There'll be Americans there. And I think that one's fairly clear too. The Americans got a slight tonal glitch on it, but still, what's Eden? Buildings and Americans? Where? It's like that. I don't claim to have the answers to a lot of these, but clearly there's a lot of there's a lot going on that we don't know anything a about. And let's look at another classic one. This is he's talking about the probability of life exists.
+And a very bizarre reversal. There's ships in Eden, buildings, and Americans there. Very precise statement.
+
+[00:56:04] Ray Villard (reversed recording):  
+There's ships in Eden. There'll be Americans there.
+
+[00:56:06] David John Oates:  
+And once more.
+
+[00:56:07] Ray Villard (reversed recording):  
+There's ships in Eden. There'll be Americans there.
+
+[00:56:10] David John Oates:  
+And I think that one's fairly clear too. The Americans got a slight tonal glitch on it, but still, what's Eden? Buildings and Americans? Where? It's like that. I don't claim to have the answers to a lot of these, but clearly there's a lot of there's a lot going on that we don't know anything a about. And let's look at another classic one. This is he's talking about the probability of life exists.
 
 [00:56:40] Don Savage (recording):  
 Certainly, if you do the math, the probability is very high, almost 100%, that there is life out there, and a very good chance that there's intelligent life somewhere out there.

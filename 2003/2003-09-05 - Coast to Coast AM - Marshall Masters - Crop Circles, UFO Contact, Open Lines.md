@@ -953,19 +953,31 @@ Hello, Steve. Yes, sir.
 How are you doing? Long-time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
 
 [01:07:32] Art Bell:  
-Well, I gave you know a few clues about that last night. I mean, I stay radio oriented. You know, Ramona and myself have a radio station here in Pahrump, Nevada. That requires no minor amount of attention. I have ham radio, and I have radio, radio, radio. So you know that and basket weaving. I
+Well, I gave you know a few clues about that last night. I mean, I stay radio oriented. You know, Ramona and myself have a radio station here in Pahrump, Nevada. That requires no minor amount of attention. I have ham radio, and I have radio, radio, radio. So you know that and basket weaving. I don't know.
 
-[01:07:48] Caller 6 (Steve):  
-Don't know. The basket, yeah. I like the baskets too. So you don't have a website anymore, though.
+[01:07:47] Caller 6 (Steve):  
+Yeah. The baskets, yeah. I like the baskets too. So you don't have a website anymore, though.
 
 [01:07:55] Art Bell:  
-Well, I kind
+Well, I-
 
 [01:07:57] Caller 6 (Steve):  
-Of keep it supposed to.
+Kind of keep us posted.
 
 [01:07:58] Art Bell:  
-You know, look, I do have a website. People that aren't in Pahrump, we have a hard time. But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So rather than give it out on the air, I'm not going to.
+You know, look, I do have a website.
+
+[01:07:59] Caller 6 (Steve):  
+People that aren't in Pahrump, we have a hard time, you know.
+
+[01:08:00] Art Bell:  
+But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So
+
+[01:08:08] Caller 6 (Steve):  
+No.
+
+[01:08:08] Art Bell:  
+rather than give it out on the air, I'm not going to.
 
 [01:08:14] Caller 6 (Steve):  
 I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, as often as you can. Thank you.
