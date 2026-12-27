@@ -587,7 +587,13 @@ Especially after listening to Richard Hoagland on the 20th of December.
 Yes.
 
 [01:12:20] Caller 3:  
-That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill and was really in a similar situation that Boris Yeltsin was in. Would-
+That was very interesting. Anyhow, the other two things is that referring to Mr. Yeltsin, I don't know how things work in the United States. Let's say Bill Clinton took gravely ill.
+
+[01:12:34] Art Bell:  
+Okay.
+
+[01:12:35] Caller 3:  
+And was really in a similar situation that Boris Yeltsin was in. Would-
 
 [01:12:43] Art Bell:  
 Our vice president would take over.

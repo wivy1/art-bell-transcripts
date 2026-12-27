@@ -2093,7 +2093,7 @@ Hi, Stuart. Hello, Art.
 Hi.
 
 [01:56:45] Caller 10:  
-I have three things that I thought, as a network distribution engineer, I could cover with you. One would be distribution. The other would be the origination of where the power sources come in the Northwest, TVA, we get power from hydroelectric plants. In the Northwest, we no longer have any nuclear power production. And the third thing would be the actual people in our facilities, anyway, who are in the know, who have been buying generators.
+I have three things that I thought, as a network distribution engineer, I could cover with you. One would be distribution. The other would be the origination of where the power sources come in the Northwest anyway, TVA, we get power from hydroelectric plants. In the Northwest, we no longer have any nuclear power production. And the third thing would be the actual people in our facilities, anyway, who are in the know, who have been buying generators.
 
 [01:57:20] Art Bell:  
 Really?
