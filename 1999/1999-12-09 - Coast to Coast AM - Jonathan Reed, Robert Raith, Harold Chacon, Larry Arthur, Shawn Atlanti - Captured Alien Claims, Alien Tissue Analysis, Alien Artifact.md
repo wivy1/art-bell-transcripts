@@ -182,13 +182,13 @@ And I was wondering, you know, if back in the 1800s we had a lot less people roa
 Right.
 
 [00:37:49] Caller 2 (Jeff):  
-And nowadays we have like they say in six billion or something plus,
+And nowadays we have, like they say, in- 6 billion or something?
 
 [00:37:52] Art Bell:  
-Yes.
+Plus, yes.
 
 [00:37:54] Caller 2 (Jeff):  
-And I was wondering how all these, where were these extra souls back 200 years ago? That you know, they say everybody has a soul.
+And I was wondering how all these- where were these extra souls back 200 years ago, that, you know, or if they say everybody has a soul?
 
 [00:38:02] Art Bell:  
 Yeah, yeah. Well, I think that you should imagine something called the guff, and the guff is where souls reside that are preparing to incarnate again, or in some cases, incarnate for the first time. And the Guff is a very resourced place, and there are many souls. So I think you might imagine that to be the answer to your question. In other words, some souls are coming here for the first time. Some are coming here after many trips. Occasionally, I would imagine some souls graduate and don't come back. But there is this place, this place called the Guff, where the souls are encapsulated until it's time for their trip.

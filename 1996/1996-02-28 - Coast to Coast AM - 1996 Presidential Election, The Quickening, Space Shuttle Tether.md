@@ -3215,7 +3215,13 @@ It's a small article, but the title says "Pig Epidemic Strikes in Remote Indones
 Pig epidemic.
 
 [02:58:42] Caller 46 (Rich):  
-Yeah, it says a respiratory disease maybe that may be spread by pigs has killed 177 people in a remote region of New Guinea.
+Yeah, it says a respiratory disease may be- that may be spread by pigs has killed 177 people in a remote-
+
+[02:58:48] Art Bell:  
+Wow.
+
+[02:58:48] Caller 46 (Rich):  
+Region of New Guinea.
 
 [02:58:49] Art Bell:  
 You're kidding.
@@ -3236,10 +3242,22 @@ Well, that's a lot of people to die. I mean, unless it was a pig stampede or som
 Yeah, so it's a little, I guess, little misinformation. And I just saw the article and was like, I'm sure you must be interested in this.
 
 [02:59:21] Art Bell:  
-I am interested in it. A pig respiratory ailment that has apparently been transferred and killed. How many again? A hundred and.
+I am interested in it.
+
+[02:59:22] Caller 46 (Rich):  
+Yeah.
+
+[02:59:22] Art Bell:  
+A pig respiratory ailment that has apparently been transferred and killed how many again? A hundred and-
 
 [02:59:29] Caller 46 (Rich):  
-Hundred and seventy-seven. That's a lot of people. Yeah, they say it causes difficulty in breathing, followed by coughing up blood and then death.
+177.
+
+[02:59:30] Art Bell:  
+That's a lot of people.
+
+[02:59:31] Caller 46 (Rich):  
+Yeah, they say it causes difficulty in breathing, followed by coughing up blood and then death.
 
 [02:59:37] Art Bell:  
 Great.
@@ -3254,7 +3272,7 @@ All right. Well, I'll sleep tighter now, sir. Thank you very much.
 Just don't get any of those, you know, pig parts, you know, going to you.
 
 [02:59:48] Art Bell:  
-Bye. Oh, that sounds pleasant. Difficulty breathing, coughing, coughing up blood, and then a terrible twitching death. Great.
+Goodbye. Oh, that sounds pleasant. Difficulty breathing, coughing, coughing up blood, and then a terrible twitching death. Great.
 
 There are a lot more viruses and things that are going on right now, and it keeps coming up. And people keep asking me, "Is something going on?" Obviously, it is. Obviously, more things are occurring at a faster pace, and I simply choose to call it the quickening. It is one word that covers all this kind of thing. Crazy, huh?
 
