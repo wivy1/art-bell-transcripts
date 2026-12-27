@@ -636,10 +636,10 @@ My question is: is why would we have it under any circumstances in such quantity
 Well, I don't know that the quantity is tremendous that would need to have. You'd only need a really, you know, viruses are so small that a few grains of the equivalent of a few grains of sand.
 
 [01:09:20] Art Bell:  
-Okay, but thousands of labs in 18 countries. That's
+Okay, but thousands of labs in 18 countries. That's still-
 
 [01:09:23] Ronald Klatz:  
-Still it's a little piece, isn't it?
+Yeah, it's a little piece, isn't it?
 
 [01:09:26] Art Bell:  
 Yeah,
@@ -651,13 +651,13 @@ It's very very troubling. You see, there's a lot of things that are very troubli
 Yes,
 
 [01:09:43] Ronald Klatz:  
-And I know you are, you know, if you're looking to the future and you're looking to a bright future, and you, you know, and you believe as I do that, you know, things get better generally all the time, and the technology just makes things better all the time. You know, whether it be your TV set or your, you know, internet connection or you know, or your healthcare, and that we're looking, all of us, at least all of us baby boomers, are looking to life expectancies of 100 years of age and beyond. You know this. You know this kind of bad news with regard to global warfare, with regard to biological warfare, with regard to infectious diseases that are coming, springing up like mushrooms after you know a summer's rain. You know, kind of you know make you scratch your head and go, what is going on here? You know. All
+And I know you are, you know, if you're looking to the future and you're looking to a bright future, and you, you know, and you believe as I do that, you know, things get better generally all the time, and the technology just makes things better all the time. You know, whether it be your TV set or your, you know, internet connection or you know, or your healthcare, and that we're looking, all of us, at least all of us baby boomers, are looking to life expectancies of 100 years of age and beyond. You know this. You know this kind of bad news with regard to global warfare, with regard to biological warfare, with regard to infectious diseases that are coming, springing up like mushrooms after you know a summer's rain. You know, kind of you know make you scratch your head and go, what is going on here? You know.
 
 [01:10:30] Art Bell:  
-Right, there are two
+All right, there are two possibilities.
 
 [01:10:31] Ronald Klatz:  
-Possibilities. One case of Ebola could ruin your entire life extension program.
+One case of Ebola could ruin your entire life extension program.
 
 [01:10:34] Art Bell:  
 There are two possibilities. One is nature, and that because the world is so populated now, and we have so much adjacency to animals, I don't know. I'm reaching here, but one possibility is nature is generating these increasingly horrid little viruses, and the other possibility, of course, is that man is taking them into the lab, sequencing them, and figuring out how to make them even more horrible, and then testing them. Which one do you lean toward?
@@ -2117,19 +2117,37 @@ Well, it depends. You know, you may not be able to get out, and if you can't get
 Have you prepared yourself to do that?
 
 [02:50:41] Ronald Klatz:  
-No, I have not. I don't see Marburg as a as an issue for us in the United States as an infectious disease risk with what's happening in Africa. But of course, if it was to become weaponized and used against the public, that's a completely different issue. In which case, God save us all.
+No, I have not. I don't see Marburg as a as an issue for us in the United States as an infectious disease risk with what's happening in Africa. But of course, if it was to become weaponized and used against the public, that's a completely different issue.
+
+[02:51:01] Art Bell:  
+Uh-huh.
+
+[02:51:02] Ronald Klatz:  
+In which case, God save us all.
 
 [02:51:04] Art Bell:  
 Right. First-time caller line. You're on the air with Dr. Klatz. Good morning.
 
 [02:51:08] Caller 9:  
-Hi. Good morning, Doctor. Good morning, Art.
+Hi.
+
+[02:51:09] Art Bell:  
+Hi.
+
+[02:51:09] Caller 9:  
+Good morning, Doctor. Good morning, Art.
 
 [02:51:10] Art Bell:  
 Hi.
 
 [02:51:11] Caller 9:  
-Hi. Just a couple quick comments and a question. Number one, I really do believe there is a cure for cancer, but the pharmaceutical industry is holding it back because it wouldn't put them under.
+Hi. Just a couple quick comments and a question. Number one, I really do believe there is a cure for cancer, but the pharmaceutical
+
+[02:51:19] Ronald Klatz:  
+I agree with you too.
+
+[02:51:20] Caller 9:  
+Industry is holding it back because it would put them under.
 
 [02:51:21] Art Bell:  
 Whoa, whoa, whoa! He just agreed with you, man.

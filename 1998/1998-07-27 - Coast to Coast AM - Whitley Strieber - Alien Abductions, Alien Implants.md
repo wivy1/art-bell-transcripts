@@ -854,7 +854,7 @@ Well,
 And so for as long as I'm able, I think that I would like to remain here, and forestall that and study the possibility of whether there really is something.
 
 [00:38:34] Caller 9 (Marianne):  
-Well, me too. I understand what you're saying, but there is kind of a peacefulness that's come over me since I've moved here, and I, I mean, like for instance, this lightning here is something else. We don't have that in Northern California.
+Well, me too. I understand what you're saying, but there is kind of a peacefulness that's come over me since I've moved here, and I mean, like for instance, this lightning here is something else. We don't have that in Northern California.
 
 [00:38:47] Art Bell:  
 Well, then you've made the right judgment. I had a wonderful picture that somebody sent me. I think it was of the Wisconsin State Building, and there was a lightning bolt striking the Wisconsin State Legislature Building, and the caption at the top was Executive Veto. We'll be right back.

@@ -105,10 +105,10 @@ Roger Morris' latest book on the Clintons on the New York Times bestseller list 
 All right, Roger Morris, back once again. Roger, before all this is over, could somebody write a book, do you suppose, or will they? Called Partners in Crime.
 
 [00:21:37] Roger Morris:  
-Well, you know that's that's being that's being said in various radio programs about this book. I think Rush Limbaugh and others have used that term. I think there's no question that both the Clintons have been guilty of legal wrongdoing in Arkansas and elsewhere. You know that this latest trial in Little Rock, leading to the conviction of Governor Jim Guy Tucker and the McDougal Susan and Jim McDougal, really made very plain that the Clintons are guilty of at least two offenses. They benefited directly and personally from fraudulently obtained federal money, and if they knowingly did that, that's a federal offense. And of course, they had their mortgage, their debt paid on Whitewater Estates by federally insured funds from a savings and loan, which again may have involved fraud, may have involved also their taking tax deductions to which they were not entitled. Those are very serious charges that I know the special prosecutor is looking at. This is no longer a matter of speculation or abstraction. These are very serious charges, and they, I think, are among the most serious ever ever made against a sitting president. All
+Well, you know that's that's being that's being said in various radio programs about this book. I think Rush Limbaugh and others have used that term. I think there's no question that both the Clintons have been guilty of legal wrongdoing in Arkansas and elsewhere. You know that this latest trial in Little Rock, leading to the conviction of Governor Jim Guy Tucker and the McDougal Susan and Jim McDougal, really made very plain that the Clintons are guilty of at least two offenses. They benefited directly and personally from fraudulently obtained federal money, and if they knowingly did that, that's a federal offense. And of course, they had their mortgage, their debt paid on Whitewater Estates by federally insured funds from a savings and loan, which again may have involved fraud, may have involved also their taking tax deductions to which they were not entitled. Those are very serious charges that I know the special prosecutor is looking at. This is no longer a matter of speculation or abstraction. These are very serious charges, and they, I think, are among the most serious ever ever made against a sitting president.
 
 [00:22:48] Art Bell:  
-Right. Well, that's quite a statement. All right. Look, with what you know about the Clintons, will they have right along carefully covered their tracks to be able to have plausible deniability? Because that tells us where this might go or might not go.
+All right. Well, that's quite a statement. All right. Look, with what you know about the Clintons, will they have right along carefully covered their tracks to be able to have plausible deniability? Because that tells us where this might go or might not go.
 
 [00:23:06] Roger Morris:  
 Well, we know that the paper trail is extremely difficult to follow. That the there are a lot of missing documents, a lot of shredded documents. That's been the pattern, of course, with this White House, the Rose firm, billing records, and all the rest that appear and disappear and appear again mysteriously. I think the Clintons have tried to erase much of the record, but I think at the same time the special prosecutor has done an amazing job at reconstructing it. So if I were the president's defense lawyers at this point, I'd be very worried about those documents that still exist.
@@ -944,19 +944,25 @@ What do you mean experience mankind? He's sucking the blood from goats and maybe
 He has an explanation for that too.
 
 [01:41:12] Art Bell:  
-What kind of experience with mankind is that? to become part of this world? You're by drinking it up, huh?
+What kind of experience with mankind is that?
+
+[01:41:15] Caller 15 (Holly):  
+To become part of this world.
+
+[01:41:18] Art Bell:  
+You're- by drinking it up, huh?
 
 [01:41:21] Caller 15 (Holly):  
 Well, there's an explanation behind it.
 
 [01:41:24] Art Bell:  
-Well, the whole thing scares me,
+Well, the whole thing scares me, and-
 
 [01:41:25] Caller 15 (Holly):  
-And it doesn't scare me because
+It doesn't scare me because I-
 
 [01:41:28] Art Bell:  
-I you're trying to tell us that Chupacabra is a nice guy or gal?
+You're trying to tell us that Chupacabra is a nice guy or gal?
 
 [01:41:32] Caller 15 (Holly):  
 He's from another galaxy.
@@ -970,17 +976,23 @@ Europa. Europa. He's got a name for it. I got it written down here. If I can fin
 [01:41:42] Art Bell:  
 Must be a very bloody place.
 
-[01:41:44] Caller 15 (Holly):  
-No,
+[01:41:46] Caller 15 (Holly):  
+No, it's not.
 
 [01:41:48] Art Bell:  
-It's not. No, it's not. All
+No, it's not. All right, well-
 
 [01:41:48] Caller 15 (Holly):  
-Right. Well, become part of this
+Become a part of this world from another galaxy is-
 
-[01:41:50] Art Bell:  
-World and another galaxy. All right. All right. All right. Hold on. Hold on. We'll be right back.
+[01:41:51] Art Bell:  
+All right.
+
+[01:41:52] Caller 15 (Holly):  
+To, uh-
+
+[01:41:52] Art Bell:  
+All right. All right. Hold on. Hold on. We'll be right back.
 
 [01:42:44] Art Bell:  
 In a moment, we're going to find out how you get to be a pro psychic. Which university gives a degree in that? And more about the chupacabra. Now, how do you get to be a pro psychic?

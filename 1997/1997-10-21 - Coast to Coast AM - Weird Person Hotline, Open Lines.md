@@ -4261,7 +4261,7 @@ Yep. There's no question about it. Thank you, dear.
 Good night.
 
 [03:10:56] Art Bell:  
-See you later. Oh, there's no question about it. I, I mean, what else do you get when you ask for weird? You get weird. Or weirder. West of the Rockies, you're on the air. Hello.
+See you later. Oh, there's no question about it. I mean, what else do you get when you ask for weird? You get weird. Or weirder. West of the Rockies, you're on the air. Hello.
 
 [03:11:09] Caller 35 (Paul):  
 Hi, Art.

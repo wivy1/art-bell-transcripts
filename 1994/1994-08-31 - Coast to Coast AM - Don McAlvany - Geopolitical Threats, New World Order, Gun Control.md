@@ -1144,7 +1144,7 @@ Thanks so much, Art.
 [02:08:44] Art Bell:  
 Take care, Don McAlvany.
 
-Don McAlvany, and boy, did he ever deliver this morning. We've been at it for three hours now, and the network's already being flooded with calls. People wanting to know how to get a tape of this program. A lot of very, very good advice given out, particularly in the first couple of hours. So, here's how to do it. You can order right now, and I, I would like to say that our tape order line has now been streamlined. You'll get your tape in just a few days. In addition, they can now take MasterCard, Visa, all that sort of thing. So, if you want a tape of this program, you can begin dialing right now.
+Don McAlvany, and boy, did he ever deliver this morning. We've been at it for three hours now, and the network's already being flooded with calls. People wanting to know how to get a tape of this program. A lot of very, very good advice given out, particularly in the first couple of hours. So, here's how to do it. You can order right now, and I would like to say that our tape order line has now been streamlined. You'll get your tape in just a few days. In addition, they can now take MasterCard, Visa, all that sort of thing. So, if you want a tape of this program, you can begin dialing right now.
 
  Area code 503-664-7966. Let me repeat that for you. I know a lot of you are scrambling to get a pencil. So write it down. In fact, now is a good time to begin calling if you want this tape. Area code 503-664-7966. And as I just mentioned to you, they will get the tape right out to you. You can order with Visa and MasterCard.
 

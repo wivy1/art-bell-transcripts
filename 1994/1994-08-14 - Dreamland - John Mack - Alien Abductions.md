@@ -278,7 +278,7 @@ All right, all right. Thank you very much. Doctor, can- have you made any determ
 [00:31:11] John Mack:  
 To me, about five kinds. But there are people that have more information about that than than I than I do. Jim Harder, for instance, in the Berkeley area, he knows you know many more types than I do. He's been studying this for 20 years.
 
-Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I, I mean, I'm not an alien demographer.
+Linda knows- has described- Linda Moulton Howe has described all kinds. I, I've- my, mine have been restricted to the, what the little grays, the more taller luminous beings, the sort of reptilian-looking ones. Sometimes praying mantis-like creatures are seen, and then various sort of more human-looking ones that work alongside the other beings on the ships. But I mean, I'm not an alien demographer.
 
 [00:31:58] Art Bell:  
 I understand. On the toll-free line, you're on the air with Dr. Mack. Hello, where are you calling from, please?

@@ -2845,7 +2845,7 @@ It takes some people. It takes hours.
 Yeah, I know. What I've been trying to tell people is that there is no hard, clear cut. Here's the way it happens every time, kind of deal, because that just isn't the way life is.
 
 [02:53:38] Caller 31 (Lynn):  
-Absolutely. And you, you know, I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
+Absolutely. And you know, I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
 
 [02:54:03] Art Bell:  
 I agree. Thank you.

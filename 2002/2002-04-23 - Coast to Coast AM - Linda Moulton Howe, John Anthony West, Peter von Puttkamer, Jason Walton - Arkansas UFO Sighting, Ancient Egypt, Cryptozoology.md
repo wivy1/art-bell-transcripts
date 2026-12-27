@@ -1992,7 +1992,7 @@ You bet.
 Another great unknown, and I don't know. It's hard to say. I guess, you know, ever since Journey to the Center of the Earth. There've been stories of alternate worlds down there, and indeed, you know, whole new forms of life. I did hear. I was investigating a story about caves in Romania, where they virtually discovered a lost world of primarily, you know, smaller, you know, reptiles and bats and what have you. But it was literally. This was about 1995, 96, and they discovered all these new species. They just cracked open this cave, and inside were all of these unknown species that had never been discovered before.
 
 [02:48:40] Art Bell:  
-Uh huh. And if you could get down far enough, you have to wonder what indeed might be down there? There, I've had a lot of stories, legit stories of extremely deep holes. Have you heard any rumors about that sort of thing? I, I mean, in a sense, you've already heard them, but I mean, really, endless apparent endless holes.
+Uh huh. And if you could get down far enough, you have to wonder what indeed might be down there? There, I've had a lot of stories, legit stories of extremely deep holes. Have you heard any rumors about that sort of thing? I mean, in a sense, you've already heard them, but I mean, really, endless apparent endless holes.
 
 [02:49:04] Peter von Puttkamer:  
 Well, I actually seem to remember hearing quite an interesting one on your show one night, which was some kind of hole where someone had been like putting miles of fish line down into it.

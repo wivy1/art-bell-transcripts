@@ -227,22 +227,22 @@ That is an incredible story. You think that's true, huh?
 Well, this lady told me, and she was very sincere, and she said it was on all the networks back there. And yeah, I believe her. Real quick, isn't Michael Scallion in New Hampshire?
 
 [00:29:09] Art Bell:  
-Ah, yes, yes. And when
+Ah, yes, yes.
 
 [00:29:10] Caller 3:  
-I heard that earthquake, I thought, gee,
+And when I heard that earthquake, I thought, gee-
 
 [00:29:13] Art Bell:  
 Yeah, it's true. You know, I hadn't thought of that. I wonder if it shook where Gordon Michael is.
 
 [00:29:17] Caller 3:  
-Yeah, good question. All
+Yeah, good question.
 
 [00:29:18] Art Bell:  
-Right, all right.
+All right, all right.
 
 [00:29:19] Caller 3:  
-We're saying goodbye.
+Well, happy birthday and goodbye.
 
 [00:29:20] Art Bell:  
 Well, thank you. See you later. Has O.J. been set free yet? The first words out of her mouth, and when she would come out of a three-month coma. Let's see. Do I believe that or not? Do I believe that or not? Well, I might. I might. There it is. I admit it is. It's been boring at times. You know, a lot of the coroner testimony over the last couple weeks has been boring, but the O.J. Simpson trial, and I'll not be ashamed to admit it, is fascinating. The twists, the turns, the emotion, the anger, the theater, the drama-every bit of it is there. 
