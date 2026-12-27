@@ -3475,10 +3475,22 @@ Anyway, they apparently were a blond, white people. They're related to the Finno
 Cool.
 
 [02:49:19] Caller 24:  
-Now, Rodney must do the following. But first, does Rodney have any stock, or is he a CEO of this Red Pest Company? And two, can he take a picture through a night vision scope? Because that way, you can pick up the temperature differences.
+Now, Rodney must do the following. But first, does Rodney have any stock, or is he a CEO of this Red Pest Company? And two, can he take a picture through a night vision scope?
+
+[02:49:33] Art Bell:  
+All right.
+
+[02:49:33] Caller 24:  
+Because that way, you can pick up
 
 [02:49:35] Art Bell:  
-Oh, hold on. Oh, that's a good, good suggestion. First of all, do you have stock in, or are you part of the Red Pest Company, Rodney?
+All right.
+
+[02:49:35] Caller 24:  
+The temperature differences.
+
+[02:49:35] Art Bell:  
+Oh, hold on. Oh, that's a good, good suggestion. First of all, do you have stock in, or are you part of the Rid Pest Company, Rodney?
 
 [02:49:42] Rodney:  
 Neither one.
