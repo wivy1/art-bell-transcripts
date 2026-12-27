@@ -2450,16 +2450,22 @@ I'm skeptical, like you.
 I know I have been.
 
 [02:56:57] Caller 40:  
-I'm going to put this thing in there, man. I'm doing fine under DOS.
+I ain't gonna put this thing in there, man. I'm doing fine under DOS and Windows 3.1.
 
 [02:57:00] Art Bell:  
-Well, I know. I know. I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking, a real advantage in bulletin board operation. So
+Well, I know. I know. I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking.
+
+[02:57:15] Caller 40:  
+Hmm.
+
+[02:57:15] Art Bell:  
+A real advantage in bulletin board operation. So-
 
 [02:57:19] Caller 40:  
-That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff.
+That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff. So I-
 
 [02:57:37] Art Bell:  
-Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of calls saying, Art, you're crazy if you don't go to Windows 95.
+Yeah, well, look, I'm with you. I'm staying with 3.11 until I get a lot of calls saying, "Art, you're crazy if you don't go to Windows 95."
 
 [02:57:45] Caller 40:  
 Yeah, I agree there.
@@ -2471,7 +2477,7 @@ So-
 Yeah, for multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
 [02:58:01] Art Bell:  
-Yeah, But you know, that's also a little like saying, it sure is fun driving my my 25-year-old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you say-
+Yeah, but you know, that's also a little like saying, "It sure is fun driving my 25-year-old Lincoln car," when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you say-
 
 [02:58:19] Caller 40:  
 You got yours backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.

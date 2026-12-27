@@ -118,19 +118,55 @@ Yes.
 And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do, right here." Put them on the counter, and he says, "This might shock you a little bit, but my nose might start to bleed." And at this point, I'm thinking, "My God, I got a psycho here." I stood back from the counter, and I'm not kidding. I got this on tape. All of a sudden, the pen started rising up off the counter. He went into this trance, and all of a sudden, these pens went up off the counter and started spinning and dropped. Okay, this freaked me out.
 
 [00:27:56] Art Bell:  
-Whoa! Now you have all of this.
+Whoa! Now you-
+
+[00:27:56] Caller 1 (Teresa):  
+Okay.
+
+[00:27:57] Art Bell:  
+You have all of this on-
 
 [00:27:57] Caller 1 (Teresa):  
-I have this on tape, Art Bell. I have this on tape. I had my customers wanting to buy the tape. My manager want to buy that. Wanted wanted me to do whatever wanted tape.
+I have this on tape, Art Bell.
+
+[00:27:59] Art Bell:  
+All right, now, well, now, now listen to me.
+
+[00:28:00] Caller 1 (Teresa):  
+I have this on tape. I had my customers wanting to buy the tape.
+
+[00:28:02] Art Bell:  
+Whoa, whoa, stop, stop. I want-
+
+[00:28:03] Caller 1 (Teresa):  
+My manager-
+
+[00:28:04] Art Bell:  
+Whoa.
+
+[00:28:04] Caller 1 (Teresa):  
+Want to buy that- wanted me to do whatever I wanted to tape-
 
 [00:28:07] Art Bell:  
-Now wait a minute. Isn't this is this devalued? Doesn't this tape belong to the store?
+Well, now wait a minute.
+
+[00:28:08] Caller 1 (Teresa):  
+I wanted to do with the tape. I said to her-
+
+[00:28:08] Art Bell:  
+Isn't this- is this- hold it. Doesn't this tape belong to the store?
 
 [00:28:12] Caller 1 (Teresa):  
 Well, yes, but I mean, like she said to me, I made a copy of the tape. I made a copy of the tape. I have a copy of this tape.
 
 [00:28:19] Art Bell:  
-Can you send me? Can you send me a copy of the tape?
+Can you send me-
+
+[00:28:19] Caller 1 (Teresa):  
+And then he took me out-
+
+[00:28:20] Art Bell:  
+Can you send me a copy of the tape?
 
 [00:28:23] Caller 1 (Teresa):  
 You want me to send you a copy of the tape?
@@ -139,10 +175,16 @@ You want me to send you a copy of the tape?
 Absolutely.
 
 [00:28:25] Caller 1 (Teresa):  
-Okay, this is just not it. Okay.
+Okay, this is just not it, okay?
 
 [00:28:27] Art Bell:  
-But but but I need a copy of that tape.
+But, but, but-
+
+[00:28:27] Caller 1 (Teresa):  
+Then he took me-
+
+[00:28:28] Art Bell:  
+Wait a minute, but I need a copy of that tape.
 
 [00:28:30] Caller 1 (Teresa):  
 Okay.
@@ -157,13 +199,43 @@ No problem.
 Listen, I want you to send this tape to my network in Oregon.
 
 [00:28:41] Caller 1 (Teresa):  
-Okay, I got a copy of the tape right here. All right.
+Okay, I got a pen and paper right here.
+
+[00:28:42] Art Bell:  
+All right.
+
+[00:28:45] Caller 1 (Teresa):  
+Do I tell you what else he did?
 
 [00:28:46] Art Bell:  
-Don't I tell you what else he did? I don't know what the address is. You heard me? Go ahead. What else did he do? Okay.
+I don't know what their address is.
+
+[00:28:47] Caller 1 (Teresa):  
+Pardon me?
+
+[00:28:48] Art Bell:  
+Go ahead. What else did he do?
 
 [00:28:49] Caller 1 (Teresa):  
-Then he said, "You want to see something really freaky?" I said, "Okay." He says, "I." And then he stepped outside the door. He said, "I can't be around anything electrical." And I'm thinking, "My God, I'm dealing with a quack." And I'm standing here, and all of a sudden, I'm not kidding. I've seen this on TV where people levitate themselves, but I'm not kidding you. This man rose like a foot off the ground. Then he came down. Then at this point, my heart's beating a thousand miles a minute, and I says to him, " him, "Where are you from? Who are you?" He had this very strong accent. He said to me, "I'm a time traveler." He said, "Have a good day, Teresa," and walked out the door. And Art, I'm about to cry here, but I swear to God, I did not have my name tag on.
+Okay. Then he said, "Do you want to see something really freaky?" I said, "Okay." He says, "I-" And then he stepped outside the door. He said, "I can't be around anything electrical." And I'm thinking, "My God, I'm dealing with a quack." And I'm standing here, and all of a sudden, I'm not kidding, Art. I've seen this on TV where people levitate themselves.
+
+[00:29:06] Art Bell:  
+Yeah.
+
+[00:29:06] Caller 1 (Teresa):  
+But I'm not kidding you. This man rose like a foot off the ground.
+
+[00:29:10] Art Bell:  
+Huh.
+
+[00:29:10] Caller 1 (Teresa):  
+Then he came down. Then at this point, my heart's beating a thousand miles a minute, and I says to him, "Where are you from? Who are you?"
+
+[00:29:17] Art Bell:  
+Yeah.
+
+[00:29:17] Caller 1 (Teresa):  
+'Cause he had this very strong accent. He said to me, "I'm a time traveler." He said, "Have a good day, Teresa," and walked out the door. And Art, I'm about to cry here, but I swear to God, I did not have my name tag on.
 
 [00:29:28] Art Bell:  
 Oh, Teresa.

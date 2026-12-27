@@ -973,13 +973,19 @@ Well, like I say, his neck was on the line there, but this happened happened jus
 Yeah, but boy, talk about-I guess if you know, you know. But you're right-he had his neck out on the line there.
 
 [00:54:16] Beverly Jaegers:  
-Another police officer was driving down the street and he scanned some boxes by the roadside, and he pulled over and investigated the boxes and he found the proceeds of a home burglary-the kind of thing that you'd expect. BCR, lady, old joy.
+Another police officer was driving down the street and he scanned some boxes by the roadside, and he pulled over and investigated the boxes and he found the proceeds of a home burglary-the kind of thing that you'd expect: VCR, radio, jewelry.
 
 [00:54:30] Art Bell:  
 Right.
 
 [00:54:31] Beverly Jaegers:  
-And then he cast around a little bit and he, in his mind, he saw a certain face. He knew the face because he had arrested this person. So he went into the station and they said, "Well, there's a burglary just happened and let's say, Sunrise Hills, and he said, "Yes, I know." And the guy you want to pick up is Sam Smith. And they said, "Well, how do you know that?" And he says, "Well, I have the proceeds that he dropped on the roadside in the back of his lawn car." They picked him up, and guess who? He was the burglar.
+And then he cast around a little bit and he, in his mind, he saw a certain face. He knew the face because he had arrested this person.
+
+[00:54:40] Art Bell:  
+Mm.
+
+[00:54:41] Beverly Jaegers:  
+So he went into the station and they said, "Well, there's a burglary just happened in, let's say, Sunrise Hills." And he said, "Yes, I know. And the guy you want to pick up is Sam Smith." And they said, "Well, how do you know that?" And he says, "Well, I have the proceeds that he dropped on the roadside in the back of the squad car." They picked him up, and guess who? He was the burglar.
 
 [00:55:08] Art Bell:  
 This is pretty wild stuff.
