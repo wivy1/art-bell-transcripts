@@ -300,7 +300,7 @@ I kept staring at the back of this person's head, this small man's head or small
 Well, then somebody would be tempted to say you had a dream.
 
 [00:24:01] Brad Steiger:  
-Someone could easily say that. If that was a dream, Art, it is the only dream I remember from my childhood. It's a dream that I remember with crystal clarity to the age of nearly sixty. It's a dream that comes back to me very often. And then of course I had this woman who was the same age as I am that I met and did not know as a child growing up because she lived in the neighboring town, and she moved to California when she was rather young, and as I say, we met in this art gallery where she had commissioned an artist to paint the being that came to her when she was a little girl in Iowa, and it was the same or, you know, similar being.
+Someone could easily say that. If that was a dream, Art, it is the only dream I remember from my childhood. It's a dream that I remember with crystal clarity to the age of nearly 60. It's a dream that comes back to me very often. And then of course I had this woman who was the same age as I am that I met and did not know as a child growing up because she lived in the neighboring town, and she moved to California when she was rather young, and as I say, we met in this art gallery where she had commissioned an artist to paint the being that came to her when she was a little girl in Iowa, and it was the same or, you know, similar being.
 
 [00:24:43] Art Bell:  
 What is it, on reflection after all these years, that you believe you saw?

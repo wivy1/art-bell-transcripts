@@ -572,7 +572,7 @@ Well, this one it's called antigenic shift. In other words, it has its structure
 So, what kills you is your own body's reaction to the virus.
 
 [00:46:09] Gary C. Ridenour:  
-Your immune system kills you. That's true, and for that reason, the death rate is highest between age twenty to forty because they have the best immune system.
+Your immune system kills you. That's true, and for that reason, the death rate is highest between age 20 to 40 because they have the best immune system.
 
 [00:46:20] Art Bell:  
 Oh my God! So those with compromised normally, you hear people with compromised immune systems, the young and the old need to get flu shots because they are the most vulnerable.
@@ -581,7 +581,7 @@ Oh my God! So those with compromised normally, you hear people with compromised 
 Well, that was true. You know, CDC last year came out and made a statement that that after 20 years of handing out the flu vaccine, they hadn't reduced the death rate for people over 55, and they said maybe we should be giving it to the children so that they won't spread it on to other people. And then they backtrack this year and said, "Down, oh, it cut down the number of people that were admitted to hospitals in a 55 and older, so we should still be giving it." So there was quite a bit of hocus pocus about you know our current vaccine. Plus, the current vaccine is always a year behind what the current virus is.
 
 [00:47:10] Art Bell:  
-Okay, that you know that doesn't make any sense to me. If the flu vaccine works, then it should cut down the numbers for people above age fifty-five or sixty-five or whatever, as it would for others, right?
+Okay, that you know that doesn't make any sense to me. If the flu vaccine works, then it should cut down the numbers for people above age 55 or 65 or whatever, as it would for others, right?
 
 [00:47:26] Gary C. Ridenour:  
 Well, that was the original theory. Was is to give it to people over the age of 55 so that this wouldn't the flu wouldn't trip off their other disease problems becoming worse and having them die.
@@ -941,7 +941,7 @@ Yeah, that's a good point.
 You know, so our waves are quite different than what we get here. But it usually comes in the regular flu virus usually comes in the winter because the mutation of the virus happens in over in Asia, which at that time of the year it's their spring. So it's their spring there, and it's our winter here, and the virus is on its way.
 
 [01:18:35] Art Bell:  
-I've always been curious about why it all seems to come out of Asia, probably Southeast Asia more than anything else. So we'll address that when we get back. We're going into a break. I'm Art Bell. This is Coast to Coast AM. Good morning. A virus that kills 60% of the people it infects between ages twenty and forty. My guess is guest is Doctor Ridenour, and we're talking about the bird flu. We'll get right back to it. I've always wondered, and I guess I really know the answer to this question, but I'll ask it, Doctor. Why Southeast Asia, China? Why do most of the flus seem to begin there?
+I've always been curious about why it all seems to come out of Asia, probably Southeast Asia more than anything else. So we'll address that when we get back. We're going into a break. I'm Art Bell. This is Coast to Coast AM. Good morning. A virus that kills 60% of the people it infects between ages 20 and 40. My guess is guest is Doctor Ridenour, and we're talking about the bird flu. We'll get right back to it. I've always wondered, and I guess I really know the answer to this question, but I'll ask it, Doctor. Why Southeast Asia, China? Why do most of the flus seem to begin there?
 
 [01:19:20] Gary C. Ridenour:  
 Well, it's because the people that live there live in close proximity to chickens and pigs, so they have chickens running through the house. They got chickens underneath their houses. They're picking chickens up and carrying them to market. They've got pigs walking around in their yard, so their contact with these infected animals is quite high. Whereas you know here, we take our chickens and pack them into these buildings, and you know and raise them in mass. And it may be that the mass, the way that we have the mass market of producing chicken, may be our downfall. That this may have actually helped to start the virus. And we were talking before about Ebola and the bird flu. Ebola is not as deadly because of the fact that Ebola doesn't have a reservoir of animals that carry the virus, whereas the bird flu right now, the reservoir is almost every bird on the planet.

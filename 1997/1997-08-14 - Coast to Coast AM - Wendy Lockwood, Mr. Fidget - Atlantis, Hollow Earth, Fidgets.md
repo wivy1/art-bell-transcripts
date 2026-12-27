@@ -2973,7 +2973,7 @@ Yeah.
 But this is far more complex than what you just described.
 
 [02:32:31] Mr. Fidget:  
-Yeah, I was just giving her the basics, you know, the first one, and what happened, Art, is as I started taking this bike chain apart, I started saving the parts, and I'll share a little secret. Between the ages of ten and thirteen, I had the joy in my life actually of living with an ex division chief from the National Bureau of Standards in Boulder, and he taught me how to fabricate. He taught me in his shop how to use a lathe, how to use a drill press, how to use the rip saw, how to
+Yeah, I was just giving her the basics, you know, the first one, and what happened, Art, is as I started taking this bike chain apart, I started saving the parts, and I'll share a little secret. Between the ages of 10 and 13, I had the joy in my life actually of living with an ex division chief from the National Bureau of Standards in Boulder, and he taught me how to fabricate. He taught me in his shop how to use a lathe, how to use a drill press, how to use the rip saw, how to
 
 [02:32:59] Art Bell:  
 National Bureau of Standards.

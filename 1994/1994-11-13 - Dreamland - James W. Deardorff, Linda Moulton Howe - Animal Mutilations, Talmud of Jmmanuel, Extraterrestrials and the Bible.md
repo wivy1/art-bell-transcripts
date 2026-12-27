@@ -1484,7 +1484,7 @@ The Talmud of Jmmanuel would indicate that the baby born in Bethlehem had his sa
 Yeah. Well, that's just happened to be what was in this document that Bill Jenkins loaned me.
 
 [01:47:53] James W. Deardorff:  
-Yeah, there's a lot of channelings that come through, and some claim that Jmmanuel wasn't a theme, and that isn't borne out by Talmud of Jmmanuel. Some would say that he married Mary Magdalene or something, and that isn't borne out by Talmud of Jmmanuel either. Although it has Jmmanuel getting married later in life, maybe at age forty or so in India, some Indian woman, and having several children, and the oldest child being the one that, after he died, carried back the writings Talmud of Jmmanuel all the way back to Palestine and circulated one copy there apparently, and buried the other one for posterity to dig up a couple thousand years later.
+Yeah, there's a lot of channelings that come through, and some claim that Jmmanuel wasn't a theme, and that isn't borne out by Talmud of Jmmanuel. Some would say that he married Mary Magdalene or something, and that isn't borne out by Talmud of Jmmanuel either. Although it has Jmmanuel getting married later in life, maybe at age 40 or so in India, some Indian woman, and having several children, and the oldest child being the one that, after he died, carried back the writings Talmud of Jmmanuel all the way back to Palestine and circulated one copy there apparently, and buried the other one for posterity to dig up a couple thousand years later.
 
 [01:48:32] Caller 17:  
 Well, I just thought it was an interesting coincidence that I had read this document many years ago.

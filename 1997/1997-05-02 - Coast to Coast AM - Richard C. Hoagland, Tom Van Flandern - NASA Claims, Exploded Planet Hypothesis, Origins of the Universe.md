@@ -2549,7 +2549,7 @@ Okay.
 I looked at the star chart tonight, and the eighth rings a bell.
 
 [03:05:22] Art Bell:  
-I think. Yeah, here it is. May 8th. May eighth is correct, sir. Do you have a question?
+I think. Yeah, here it is. May 8th. May 8th is correct, sir. Do you have a question?
 
 [03:05:28] Caller 11 (Ken):  
 No, I have a comment for you, though, Art.

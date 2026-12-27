@@ -209,7 +209,7 @@ Well, thank you. There's also a fellow out there somewhere who has just dubbed h
 Well, you know the face on Mars is actually a Discordian saint. It's Moe Howard. He's one of the great Discordian saints. His birthday was centennial was just last month, June 19th.
 
 [00:22:50] Art Bell:  
-June nineteenth.
+June 19th.
 
 [00:22:50] Robert Anton Wilson:  
 Yeah, better known as Moe Howard. That was his stage name.

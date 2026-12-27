@@ -890,7 +890,7 @@ Even to little haunted houses. I guess as kids, we had this one place called the
 Wow.
 
 [00:50:29] James Van Praagh:  
-And they weren't there physically; they were spiritually. But and I would tell my friends what I was seeing, and we went upstairs to another room, and we found all these photographs in this room, and there were people actually in very similar situations, showing them dancing at nightclubs and this sort of thing, very similar. And one of the faces on that photograph was one of the spirits that I saw in the ballroom downstairs, and that was again as a child. When I got older, I'd say I closed down, just like most of us do around the age of nine, ten, eleven. We become conditioned by society and believe in you know those sorts of things which we're taught.
+And they weren't there physically; they were spiritually. But and I would tell my friends what I was seeing, and we went upstairs to another room, and we found all these photographs in this room, and there were people actually in very similar situations, showing them dancing at nightclubs and this sort of thing, very similar. And one of the faces on that photograph was one of the spirits that I saw in the ballroom downstairs, and that was again as a child. When I got older, I'd say I closed down, just like most of us do around the age of 9, 10, 11. We become conditioned by society and believe in you know those sorts of things which we're taught.
 
 [00:51:06] Art Bell:  
 Sure.
@@ -1307,7 +1307,7 @@ To really gain back your prana, your energy that which you have depleted with th
 And do you see them as you last remember them, or as you best remember them? In what manner do you see them?
 
 [01:29:26] James Van Praagh:  
-Okay, they will appear to you as you will remember them, because that's how you can recognize them. So they will project that image to you, so you recognize them. But at the same time, we find that when people pass over, let's say the age seventy, eighty, ninety, up in years, when they get to the other side, they have the ability to go back to the prime of their life, the time that they liked the most about themselves, they loved the most, they had the strength that they had, that they enjoyed. What happens is after you've adapted over there to your new sense of where you are, there is what's called a life review, which as Dannion Brinkley talks about this as well.
+Okay, they will appear to you as you will remember them, because that's how you can recognize them. So they will project that image to you, so you recognize them. But at the same time, we find that when people pass over, let's say the age 70, 80, 90, up in years, when they get to the other side, they have the ability to go back to the prime of their life, the time that they liked the most about themselves, they loved the most, they had the strength that they had, that they enjoyed. What happens is after you've adapted over there to your new sense of where you are, there is what's called a life review, which as Dannion Brinkley talks about this as well.
 
 [01:30:03] Art Bell:  
 Oh yes.

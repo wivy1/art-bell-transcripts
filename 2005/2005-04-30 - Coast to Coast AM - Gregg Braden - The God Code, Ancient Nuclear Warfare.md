@@ -1028,7 +1028,7 @@ All right, all right. Now let's see who is this. Let me get the name up here. Ro
 There is a link. I don't know that there. It's what I would call directed.
 
 [01:33:01] Art Bell:  
-Well, in the way, in the sense that DNA perhaps directs us, for example, to come down with cancer at age fifty-eight.
+Well, in the way, in the sense that DNA perhaps directs us, for example, to come down with cancer at age 58.
 
 [01:33:13] Gregg Braden:  
 This is-

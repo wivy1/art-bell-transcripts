@@ -1139,7 +1139,7 @@ Mars Polar Lander. What happened? As you know,
 Oh really? All I've got is this story that they had a couple of signals that were so weak that they had to detect them. I guess after the fact in the data and that week.
 
 [01:56:38] Richard C. Hoagland:  
-Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January fourth, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
+Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January 4th, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
 
 You have to understand that this spacecraft, like the one before it, the Mars Orbiter, and like the Mars Surveyor, which is currently orbiting the planet successfully, carries two types of radio transmitters. It carries the official pipeline, the big pipe, the big bandwidth pipe,
 
@@ -1191,7 +1191,7 @@ Well, it turns out that this facility has been part of the Mars Orbiter Mars Pol
 Okay. Well, the UHF signal would be far less directional. Yep. By design, and it also be far weaker. Yep. Because of the physics involved. You got it. So it would be a very weak signal, indeed. Is that the signal?
 
 [02:00:10] Richard C. Hoagland:  
-That's the signal that they think they had picked up on December 18th and January fourth. Now what they had to do, and apparently the project itself didn't commission this. This was done by the enthusiasts at Stanford, because the radio telescope is actually run by my old friends at SRI International.
+That's the signal that they think they had picked up on December 18th and January 4th. Now what they had to do, and apparently the project itself didn't commission this. This was done by the enthusiasts at Stanford, because the radio telescope is actually run by my old friends at SRI International.
 
 [02:00:28] Art Bell:  
 Well, NASA officially gave up.

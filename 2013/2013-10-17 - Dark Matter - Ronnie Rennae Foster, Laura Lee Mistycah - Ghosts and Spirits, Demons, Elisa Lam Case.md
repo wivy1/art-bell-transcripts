@@ -1826,7 +1826,7 @@ I have a question. I have a six-year-old granddaughter who lately has been talki
 Well, you know, a lot of parents say it's nothing. There's nobody there, and they train their child out of being able to see such things. And I'm not sure what the right thing to do is, ladies.
 
 [02:24:31] Ronnie Rennae Foster:  
-You know, at six years old, my guess is that she's a crystal child, and some of our youngest clients have been crystal children. We had we've had a young boy starting from the age of six to about ten, and they are magnets for things. So the best thing you can do is a assume that she is talking to somebody, but b teach her how she can protect herself. We use these rocks, believe it or not, the Aulmauracite rocks. We set up grids to kind of keep out the riffraff, as they call.
+You know, at six years old, my guess is that she's a crystal child, and some of our youngest clients have been crystal children. We had we've had a young boy starting from the age of 6 to about 10, and they are magnets for things. So the best thing you can do is a assume that she is talking to somebody, but b teach her how she can protect herself. We use these rocks, believe it or not, the Aulmauracite rocks. We set up grids to kind of keep out the riffraff, as they call.
 
 [02:25:09] Art Bell:  
 Yeah, but not everybody has ET rocks.

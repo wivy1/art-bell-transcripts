@@ -2415,7 +2415,7 @@ Probably.
 Oh boy. What time? I mean, what date?
 
 [01:56:00] Art Bell:  
-April first.
+April 1st.
 
 [01:56:01] Caller 35 (Barbara):  
 April 1st. Two days from my girl's birthday.

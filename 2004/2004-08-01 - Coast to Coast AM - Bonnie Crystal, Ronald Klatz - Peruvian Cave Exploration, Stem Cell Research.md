@@ -2308,7 +2308,7 @@ Well, when we find, for example, if we were to find that heart disease was assoc
 Grow new heart vessels.
 
 [02:48:08] Ronald Klatz:  
-So you may be able to get your heart overhauled at age fifty, and who cares whether you have atherosclerosis? You'll just grow a new set of coronary arteries.
+So you may be able to get your heart overhauled at age 50, and who cares whether you have atherosclerosis? You'll just grow a new set of coronary arteries.
 
 [02:48:20] Art Bell:  
 We seem on the absolute edge of so much, so much.

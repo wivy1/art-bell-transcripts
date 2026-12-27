@@ -943,7 +943,7 @@ Okay, Chris. Welcome.
 Hello, Chris.
 
 [02:32:45] Caller 10 (Chris):  
-A couple of questions for you. First of all, I have dreams that come true pertaining to myself and my family, but ever since the North Koreans went and set off their missiles over the Sea of Japan, I have been having nothing but massive dreams every night. And in regards to current affairs, my questions are: Is what's your opinion about our government raising the maximum age to enlist into our military, which happened about three or four weeks ago, I think, to the age of thirty-eight?
+A couple of questions for you. First of all, I have dreams that come true pertaining to myself and my family, but ever since the North Koreans went and set off their missiles over the Sea of Japan, I have been having nothing but massive dreams every night. And in regards to current affairs, my questions are: Is what's your opinion about our government raising the maximum age to enlist into our military, which happened about three or four weeks ago, I think, to the age of 38?
 
 [02:33:33] Art Bell:  
 Well, the obvious response to that would be that we need more people.

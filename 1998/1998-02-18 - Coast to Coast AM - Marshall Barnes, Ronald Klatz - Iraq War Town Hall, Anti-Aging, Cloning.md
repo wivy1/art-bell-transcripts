@@ -1811,7 +1811,7 @@ Oh.
 I think that a person's you know personal history and I think a person's personal life is their business and their business alone. I'm not for that being shared with the insurance companies or with the government, but I am for the technology that allows that to be to take place because that gives the individual the opportunity to take action and prevent those diseases from occurring.
 
 [02:42:11] Art Bell:  
-How sure are you of that? In other words, if we get genetic information that somebody's going to have a failed heart at age thirty, as an example,
+How sure are you of that? In other words, if we get genetic information that somebody's going to have a failed heart at age 30, as an example,
 
 [02:42:21] Ronald Klatz:  
 Well, I don't think you can get that. I think the most you can get is that someone has a propensity towards this disease or that disease. Just as you might know if you were to do some sports testing in elementary school that one kid might be a better basketball player than another, right? You know, because he has a you know longer levers. You know, he has a you know he has stronger legs. He has a more rapid growth spurt. I mean, all you can tell with any of this is a propensity towards.

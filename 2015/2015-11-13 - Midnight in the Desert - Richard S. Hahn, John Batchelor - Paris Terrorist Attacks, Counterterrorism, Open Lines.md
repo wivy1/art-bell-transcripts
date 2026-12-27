@@ -470,7 +470,7 @@ It's an idea, and the idea is to conquer the earth to make it a global caliphate
 Absolutely
 
 [00:51:25] John Batchelor:  
-Simple idea, and it's attractive to alienated young men, tending to be between the ages of eighteen and thirty-eight, somewhere in there. Alienated by their broken cultures, by their failed states.
+Simple idea, and it's attractive to alienated young men, tending to be between the ages of 18 and 38, somewhere in there. Alienated by their broken cultures, by their failed states.
 
 [00:51:37] Art Bell:  
 Oh yes.

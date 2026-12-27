@@ -539,7 +539,7 @@ All right. Here's somebody with just a kind of a casual but interesting question
 Okay, April 13th.
 
 [00:49:58] Art Bell:  
-April thirteenth.
+April 13th.
 
 [00:49:59] Lori Toye:  
 Yeah, I was born on Friday the thirteenth.

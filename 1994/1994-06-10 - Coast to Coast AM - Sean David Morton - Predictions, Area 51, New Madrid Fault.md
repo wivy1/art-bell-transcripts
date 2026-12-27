@@ -2735,7 +2735,7 @@ I think it is. Yes, Sean. I want to tell everybody that we they will hear you ag
 Actually, I think it was the seventh. Your lovely wife told me it was August 7th.
 
 [03:18:41] Art Bell:  
-August seventh.
+August 7th.
 
 [03:18:43] Sean David Morton:  
 Yeah.

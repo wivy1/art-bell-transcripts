@@ -704,7 +704,7 @@ And just palliative care, gerontologists, at least old line, old school gerontol
 And you're also telling me, Doctor, aren't you, that there's a chance, or even today, we have the technology available to not just perhaps arrest the process or slow it down, but to actually reverse the process?
 
 [01:14:17] Ronald Klatz:  
-To reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next 30 years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
+To reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next 30 years or so, we'll have the technology to stop aging at about age 55 or 60, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
 
 [01:14:51] Art Bell:  
 You know, this is probably a stupid question, but there have been stories and fiction throughout, you know, all of mankind's ability to write about such things, of magic elixirs, of things that people may have once discovered, of people who may have lived much longer than they let on, that sort of thing, that there might be a secret thing that people in Hollywood who can afford it consume. I don't know, you know, a million rumors out there.
@@ -2187,7 +2187,7 @@ They don't think they're going to be around to worry about.
 Being honest, yeah. To be really brutally honest, most people know damn well they're not going to be here in a hundred years. So, who the hell cares? And
 
 [02:40:15] Ronald Klatz:  
-When do people become philosophical? They become philosophical after the age of thirty-five or forty.
+When do people become philosophical? They become philosophical after the age of 35 or 40.
 
 [02:40:22] Art Bell:  
 Oh, I've noticed the process well underway.

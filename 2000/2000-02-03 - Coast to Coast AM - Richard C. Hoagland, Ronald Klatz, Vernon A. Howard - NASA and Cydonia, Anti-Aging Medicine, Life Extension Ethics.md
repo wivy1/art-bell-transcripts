@@ -587,7 +587,7 @@ Just, just follow me for this train of thought for a second.
 Yes.
 
 [00:50:49] Ronald Klatz:  
-If you can accept the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
+If you can accept the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of 25 or 26. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
 
 [00:51:25] Art Bell:  
 Okay, but they were exposed to the elements. They oh, they killed each other. They. I mean, there's a million reasons why they died early.
@@ -758,7 +758,7 @@ Yes, oh yes. I mean, let's just assume for the sake of argument here that we're 
 All right.
 
 [01:07:55] Vernon A. Howard:  
-Well, oh, all right. Accordingly, we can also expect that I would say the successive phases of life-youth, middle, and old age-to be greatly protracted, and each of phase carries a different perspective, different rewards and responsibilities, and different opportunities. Thus, posing very challenging psychological and ethical problems for the individual and society. Now to mention only a few, given the greatly extended lifespan, what tasks or causes shall we devote ourselves over a vastly longer lifespan? What about this notion of full adult participation in society between the intervals of the chronological interval of age twenty-one to sixty-five? That's got to go.
+Well, oh, all right. Accordingly, we can also expect that I would say the successive phases of life-youth, middle, and old age-to be greatly protracted, and each of phase carries a different perspective, different rewards and responsibilities, and different opportunities. Thus, posing very challenging psychological and ethical problems for the individual and society. Now to mention only a few, given the greatly extended lifespan, what tasks or causes shall we devote ourselves over a vastly longer lifespan? What about this notion of full adult participation in society between the intervals of the chronological interval of age 21 to 65? That's got to go.
 
 [01:08:41] Art Bell:  
 Sure.

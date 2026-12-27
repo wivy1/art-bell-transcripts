@@ -841,7 +841,7 @@ The problem is going to be what did you fix? The unforeseen.
 Yeah, but you have to be able to see something before you can go in and make any kind of corrections in the code.
 
 [01:10:53] Art Bell:  
-I agree, and so hopefully we don't get past January first or the first working day, and everybody goes, "Oh my God, now I see."
+I agree, and so hopefully we don't get past January 1st or the first working day, and everybody goes, "Oh my God, now I see."
 
 [01:11:03] Caller 7:  
 Well, I tell you, a little maybe some of the hype actually is spreading because I was thinking to myself, you know, I certainly wouldn't want to be deployed in a ship somewhere in the middle of nowhere, just in case.

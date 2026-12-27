@@ -3026,7 +3026,7 @@ I've been a one cat person for the past 10 years.
 Uh huh.
 
 [03:13:43] Caller 30:  
-Yeah. My little Kiki is about to reach the age of fourteen.
+Yeah. My little Kiki is about to reach the age of 14.
 
 [03:13:47] Art Bell:  
 Really?

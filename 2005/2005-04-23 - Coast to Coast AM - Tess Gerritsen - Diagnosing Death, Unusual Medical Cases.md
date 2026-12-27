@@ -2186,7 +2186,7 @@ If you don't, they cause you a lot of pain and they cause a lot of crowding. And
 Uh huh. Well, what about the word? Why are they called wisdom teeth? And why must they be ripped out if they are they impart wisdom?
 
 [02:28:05] Tess Gerritsen:  
-I believe they're called wisdom teeth because they came in at the age of about eighteen adulthood when you supposedly were smart.
+I believe they're called wisdom teeth because they came in at the age of about 18 adulthood when you supposedly were smart.
 
 [02:28:13] Art Bell:  
 I've learned the origin of perhaps six new words today. East of the Rockies, you're on the air with Dr. Tess Gerritsen. Hi.

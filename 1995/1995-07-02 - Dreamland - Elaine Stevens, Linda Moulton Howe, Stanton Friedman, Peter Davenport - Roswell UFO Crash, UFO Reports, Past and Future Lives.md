@@ -137,7 +137,7 @@ Yes, I am certainly in a cat seat on the hotline here in Seattle. It is fascinat
 All right, we've only got about a minute. What's the hottest thing that's happened lately?
 
 [00:18:47] Peter Davenport:  
-I would say the hottest thing is the cluster of calls we got on the fifteenth of March, the Ides of March. Shakespeare was correct. "Beware the Ides of March." We took calls from eight states over the course of about two hours. And to cut to the chase, it appears to us that a blue-green egg-shaped ship, a ship that is covered eight states in approximately 12 minutes.
+I would say the hottest thing is the cluster of calls we got on the 15th of March, the Ides of March. Shakespeare was correct. "Beware the Ides of March." We took calls from eight states over the course of about two hours. And to cut to the chase, it appears to us that a blue-green egg-shaped ship, a ship that is covered eight states in approximately 12 minutes.
 
 [00:19:11] Art Bell:  
 Where?

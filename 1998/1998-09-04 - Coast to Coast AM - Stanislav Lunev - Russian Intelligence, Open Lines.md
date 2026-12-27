@@ -104,7 +104,7 @@ Yes, I got it. Thank you.
 Great, great. Well, I'll try to get up to Denver and see you here in about two weeks.
 
 [00:17:51] Art Bell:  
-September nineteenth.
+September 19th.
 
 [00:17:54] Caller 2 (John):  
 September 19th. Yep. Okay. Well, I'm glad you got the book, and I'd like to see you do a show on that.

@@ -1553,7 +1553,7 @@ All right, and your event is
 Thursday, September 11th, a week and a half from now.
 
 [02:08:24] Art Bell:  
-Thursday, September eleventh
+Thursday, September 11th
 
 [02:08:25] Richard C. Hoagland:  
 Begins about seven o'clock in the evening, goes to at least midnight. It's simultaneous with the party that JPL is throwing for when they put Mars Surveyor into orbit. It follows a morning demonstration being organized by a separate contingent of our folks outside of JPL, where we will have placards showing the, you know, artifacts and then the disappearance of the artifacts from the Pathfinder frames.

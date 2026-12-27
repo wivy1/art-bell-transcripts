@@ -1664,7 +1664,7 @@ I yeah, but I couldn't figure out what it was because they looked as nervous as 
 Do you ever think to do any kind of research again in the future in this?
 
 [02:17:28] David Adair:  
-Yeah, God, this thing's never left my soul. It's I can imagine this boring with it, and it's kind of like Jimmy Connors would play tennis up until about age seventeen, never play again. But yeah, in a day he wouldn't think about it.
+Yeah, God, this thing's never left my soul. It's I can imagine this boring with it, and it's kind of like Jimmy Connors would play tennis up until about age 17, never play again. But yeah, in a day he wouldn't think about it.
 
 [02:17:43] Art Bell:  
 You want to build another engine?

@@ -1699,7 +1699,7 @@ Yes.
 That's really a good question. Eight days to live. Why eight days, by the way?
 
 [02:08:06] Caller 19 (Ryan):  
-Well, eight days from now will be September twenty third.
+Well, eight days from now will be September 23rd.
 
 [02:08:11] Art Bell:  
 You think that's going to be the case?

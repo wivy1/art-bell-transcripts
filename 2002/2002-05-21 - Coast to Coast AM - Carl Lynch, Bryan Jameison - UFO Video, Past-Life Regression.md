@@ -29,7 +29,7 @@ Okay. All right. All right, Carl. When did you take this video?
 We took this video the night of January 8th.
 
 [00:21:54] Art Bell:  
-January eighth.
+January 8th.
 
 [00:21:55] Carl Lynch:  
 Right. And I think it was a Wednesday night, and we had gone to my brother's house, was checking out a wood stove, had the video camera with us.
