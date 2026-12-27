@@ -344,7 +344,7 @@ Well, some people in the agency.
 Yes.
 
 [00:24:16] Richard C. Hoagland:  
-The question is, how many of them are there of the twenty thousand, and how high does it go?
+The question is, how many of them are there of the 20,000, and how high does it go?
 
 [00:24:23] Art Bell:  
 How high does it go? Well, I'm maintaining pretty high. It's got to go pretty high to make such a have such information, A, and then act on it, B.
