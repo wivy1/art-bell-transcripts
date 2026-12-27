@@ -464,7 +464,7 @@ Yeah, I always went into a zone. Or I mean, you know, especially when you're per
 Okay. So, would you describe what you do as you have to concentrate, or in fact, you can be, as we just mentioned, sort of doing something else and thinking about something else, or concentrating on hitting a ball and do every bit as good a job?
 
 [00:35:32] Scott Flansburg:  
-Yes, and I actually seem like I go faster because I believe the key is relaxation. And if you said to me right now, Scott, I want you to list off the charts, the elements. You know, we're going to have a long conversation. But if you said forty-two times nineteen, I'm excited to answer you. I'm in a relaxed state, and so the people that I meet aren't. They're anxious as soon as they say, "Oh, I'm going to meet the human calculator. Great, I'm going to have to think about numbers." They're anxious already. Me, I'm like great. So I'm trying to just get people to at least halfway.
+Yes, and I actually seem like I go faster because I believe the key is relaxation. And if you said to me right now, Scott, I want you to list off the charts, the elements. You know, we're going to have a long conversation. But if you said 42 times 19, I'm excited to answer you. I'm in a relaxed state, and so the people that I meet aren't. They're anxious as soon as they say, "Oh, I'm going to meet the human calculator. Great, I'm going to have to think about numbers." They're anxious already. Me, I'm like great. So I'm trying to just get people to at least halfway.
 
 [00:36:05] Art Bell:  
 Gotcha. All right. Time is short, so again, if you were to send somebody to a website or recommend your book or whatever you want to do.

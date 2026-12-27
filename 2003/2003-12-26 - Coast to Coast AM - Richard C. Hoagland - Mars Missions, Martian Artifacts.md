@@ -1136,7 +1136,7 @@ Well, unless the thing was solid obsidian, which is of course a volcanic extrusi
 Yes.
 
 [01:09:28] Richard C. Hoagland:  
-And there's no evidence of volcanic activity in the Cydonia region. You can talk to our geologists if you don't believe that. This thing looks like it's burnished metal. Now, what things that look statue-like also glow like burnished metal. Artificial burnished metal statues. In other words, this is an extraordinary piece of evidence. But as with all good science, we need confirmation. So what we have asked Dr. Neukum, who is running that camera now in orbit around Mars as I speak right now, there's this amazing color stereo camera capable of giving us a color image ten times better, ten times closer, and in stereo than this picture that you're seeing on the website. And that's what's so important. Now, if you go to picture number 2, all right, this is a larger chunk of the whole image, Art.
+And there's no evidence of volcanic activity in the Cydonia region. You can talk to our geologists if you don't believe that. This thing looks like it's burnished metal. Now, what things that look statue-like also glow like burnished metal. Artificial burnished metal statues. In other words, this is an extraordinary piece of evidence. But as with all good science, we need confirmation. So what we have asked Dr. Neukum, who is running that camera now in orbit around Mars as I speak right now, there's this amazing color stereo camera capable of giving us a color image 10 times better, 10 times closer, and in stereo than this picture that you're seeing on the website. And that's what's so important. Now, if you go to picture number 2, all right, this is a larger chunk of the whole image, Art.
 
 [01:10:32] Art Bell:  
 Okay.

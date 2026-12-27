@@ -1034,7 +1034,7 @@ Yep.
 And there is this picture, this stunning scene that had been done by this set designer who was a genius, whose name I forget, of all these electrical meters. And you know what the old-fashioned ammeters look like?
 
 [01:32:07] Art Bell:  
-Times ten, times ten, times ten.
+Times 10, times 10, times 10.
 
 [01:32:08] Richard C. Hoagland:  
 Yeah, exactly. And he's-

@@ -845,7 +845,7 @@ Well, because the atmosphere is 100 times less dense.
 Right?
 
 [00:58:30] Richard C. Hoagland:  
-Now you add some dust, so maybe it's only fifty times, all right? But it's damn dark down there,
+Now you add some dust, so maybe it's only 50 times, all right? But it's damn dark down there,
 
 [00:58:37] Art Bell:  
 Right?
