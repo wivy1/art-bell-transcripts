@@ -578,7 +578,7 @@ The economy itself
 Is it? Is it that fragile? Could they bring it down?
 
 [01:02:40] Gordon-Michael Scallion:  
-Yeah, we are at the point where a terrorist attack on the country would definitely take a hit with us. But I don't think in it of itself would do it. I think it would be another piece of the domino falling. We are headed for a repeat of the 1929 time period.
+Yeah. Yeah, we are at the point where a terrorist attack on the country would definitely take a hit with us. But I don't think in it of itself would do it. I think it would be another piece of the domino falling. We are headed for a repeat of the 1929 time period.
 
 [01:03:04] Art Bell:  
 Hold on, Gordon. Gordon-Michael Scallion is my guest. A repeat of '29 from the High Desert. I'm Art Bell.

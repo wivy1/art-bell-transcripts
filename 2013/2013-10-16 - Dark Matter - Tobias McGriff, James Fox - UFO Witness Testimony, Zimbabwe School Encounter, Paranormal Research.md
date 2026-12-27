@@ -72,13 +72,25 @@ Oh, yeah, that's correct. Oh, right. This is even more important, folks. He was 
 That's accurate. Yeah, it's and it's when I was listening to the show last night, I caught the first the intro that you did, and when you used the word coincidence over and over again, the thing that kept coming to my mind was, you know, a coincidence is what you have left over when you apply a bad theory.
 
 [00:24:34] Art Bell:  
-Yeah, that's right. That's right. So you know, over there, I'm told there are no coincidences, and yet I'm sure that's how this would be explained or attempted to be explained. Anyway, I thought it was a lame move, and the fact of matter is, you had nothing to do with it. None of this should be directed toward you at all. If they want to poach guests, then I guess they're going to do it. But when they do, they're going to hear from me.
+Yeah, that's right. That's right. So you know, over there, I'm told there are no coincidences, and yet I'm sure that's how this would be explained or attempted to be explained. Anyway, I thought it was a lame move, and the fact of the matter is, you had nothing to do with it. None of this should be directed toward you at all. If they want to poach guests, then I guess they're going to do it. But when they do, they're going to hear from me.
 
 [00:24:59] Tobias McGriff:  
-Yeah, that's. It was. It was on my end. It was very few people. There were a couple of people that had suggested my parents weren't married when they conceived me, and a couple of other things. But other than that, it was. But you know, I'm a big boy. I can handle it. So it's you know it's no big deal. It was an awkward situation for me as well. So obviously. Yeah,
+Yeah, that's-
+
+[00:25:00] Art Bell:  
+And-
+
+[00:25:00] Tobias McGriff:  
+It was- on my end, it was very few people. There were a couple of people that had suggested my parents weren't married when they conceived me, and a couple of other things.
+
+[00:25:09] Art Bell:  
+Oh.
+
+[00:25:10] Tobias McGriff:  
+But other than that, it was- but you know, I'm a big boy. I can handle it. So it's you know it's no big deal. It was an awkward situation for me as well. So obviously-
 
 [00:25:20] Art Bell:  
-When you're in the public light, you've got to have a thick skin.
+Yeah, when you're in the public light, you've got to have a thick skin.
 
 [00:25:22] Tobias McGriff:  
 Yeah, you're not going to get very far if you can't take a little if you can't take some hits every now and then.

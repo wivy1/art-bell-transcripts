@@ -3342,13 +3342,10 @@ Hale-Bopp's out there right now. Northeast sky from where I am, about 20 degrees
 That's Maria. She's going to be out in Boulder City here soon too. All right, back to the phone lines, open lines west of the Rockies. You're on the air. Hello.
 
 [02:59:19] Caller 29 (Eddie):  
-Hi. How you doing? This is Eddie in Terrell, California.
-
-[02:59:22] Caller 29 (Eddie):  
-Hi,
+Hi. How you doing? This is Eddie in Turlock, California.
 
 [02:59:22] Art Bell:  
-Eddie.
+Hi, Eddie.
 
 [02:59:23] Caller 29 (Eddie):  
 Yeah, I was just saying that I'm going to stay up and see if I can see a Hale-Bopp.
@@ -3372,7 +3369,7 @@ All right, northeast sky. You can't miss it.
 All right. Well, thanks a lot.
 
 [02:59:42] Art Bell:  
-All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big mead in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
+All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big Meade in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
 
 [03:00:46] Caller 30 (JJ):  
 Hi, Art. This is JJ from Austin.
