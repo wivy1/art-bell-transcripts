@@ -364,13 +364,10 @@ Hello, Art. This is Jeff from Houston.
 Yes, sir.
 
 [00:38:54] Caller 7 (Jeff):  
-Yes. About William Pierce coming on
+Yes. About William Pierce coming on next week.
 
 [00:38:56] Art Bell:  
-Next week. Yes,
-
-[00:38:57] Unknown Speaker 1:  
-Yes.
+Yes, yes.
 
 [00:38:58] Caller 7 (Jeff):  
 You said before you were in interracial marriage, huh?
@@ -379,13 +376,13 @@ You said before you were in interracial marriage, huh?
 Yep.
 
 [00:39:01] Caller 7 (Jeff):  
-I hope he wipes you through the mud. Yeah, I used to I used listening. I used to respect you.
+I hope he wipes you through the mud. Yeah, I used to, I used to listen to you. I used to respect you.
 
 [00:39:07] Art Bell:  
-You you hope that he wipes me through the mud, and you say you used to listen to me and used to respect.
+You you hope that he wipes me through the mud, and you say you used to listen to me and used to respect me.
 
 [00:39:13] Caller 7 (Jeff):  
-Well, I still listen to you, but I used to respect.
+Well, I still listen to you, but I used to respect you.
 
 [00:39:14] Art Bell:  
 I take it that you now no longer respect me, because I have I'm in an interracial marriage. Is that correct?
@@ -406,22 +403,25 @@ Interesting. Why do you think I'm a race traitor?
 Because you have defiled your race
 
 [00:39:32] Art Bell:  
-By marrying my wife.
+By marrying my wife?
 
 [00:39:34] Caller 7 (Jeff):  
-You said she's not a your race, right?
+You said she's not of your race, right?
 
 [00:39:38] Art Bell:  
-No, my wife was born in Hawaii. She's half Filipino. She's half Puerto Rican with Chinese thrown in for good measure, and so I'm a race traitor. All right.
+No, my wife was born in Hawaii.
 
-[00:39:48] Unknown Speaker 2:  
-Well,
+[00:39:41] Caller 7 (Jeff):  
+Uh-huh.
 
-[00:39:49] Unknown Speaker 3:  
-Yeah,
+[00:39:41] Art Bell:  
+She's half Filipino. She's half Puerto Rican with some Chinese thrown in for good measure, and so I'm a race traitor. All right.
 
-[00:39:50] Art Bell:  
-I've got you.
+[00:39:48] Caller 7 (Jeff):  
+Yeah, she's not white.
+
+[00:39:48] Art Bell:  
+Well, yeah, I've got you.
 
 I think we're doomed. We'll be back.
 
@@ -1673,24 +1673,24 @@ Oh yeah, boy, it's nice to talk to you.
 Well, glad to have you. Where are you?
 
 [01:52:54] Caller 23:  
-I'm in Bedding, New Mexico.
+I'm in Deming, New Mexico.
 
 [01:52:56] Art Bell:  
 All right.
 
 [01:52:57] Caller 23:  
-Art, I'm going to suggest something that's going to tail your chupacabra into insignificance. But you're going to have to be patient and wait for it. I think there's probably going to be a limited nuclear war in the Middle East.
+Art, I'm going to suggest something that's going to tail your chupacabra into insignificance here. But you're going to have to be patient and wait for it. I think there's probably going to be a limited nuclear war in the Middle East.
 
 [01:53:12] Art Bell:  
-Oh. Oh
+Uh-oh.
 
 [01:53:13] Caller 23:  
-Yeah. Well, I study scripture and prophecy and have been for years, and I bet you it'll be before '99, and it may very well be in '97.
+Oh, yeah. Well, I study scripture and prophecy and have been for years, and I bet you it'll be before '99, and it may very well be in '97.
 
 It'll be in the winter time, and it'll be in the Sabbath day, and that'll be the beginning of this world government silliness.
 
 [01:53:29] Art Bell:  
-Jay, how do you know this?
+Okay, how do you know this?
 
 [01:53:31] Caller 23:  
 Well, it's a matter of mathematical probability. If you look at the 24th chapter of Matthew and 24 Ezekiel, the entire book of Amos, 14 Isaiah, they all talk about the beginning of sorrows being a time when whole Palestine are dissolved, and there are many, many other know, vector points to come into play here. Not the least of which is oh, going back to 1607, 390 years forward. That was Jamestown, and all these other prophecies that are mentioned in scripture. But what I would like to do-I'm about 99% certain that it will happen, and probably about 50% certain that it'll happen before the end of the century. If it does, I'll give you the rest of the story.

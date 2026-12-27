@@ -637,19 +637,25 @@ All right. Once again from East Texas, here is Elaine. Hi, Elaine.
 Hey.
 
 [00:50:25] Art Bell:  
-All right. So here comes somebody. I get these computer messages as we do the show through something called the wormhole: "Art, I don't think Elaine has Bigfoot living in her backyard. I think she's got a feral homeless man living there. It's hard to believe the story without some kind of concrete evidence. She needs someone to install wireless cams." So, what about the possibility there are almost feral humans, Elaine? Not exactly feral, but but close. And that's what he's saying. It could be some kind of homeless man living there. Is that any in any world a possibility of you know? I know you've seen a close up, so
+All right. So here comes somebody. I get these computer messages as we do the show through something called the wormhole: "Art, I don't think Elaine has Bigfoot living in her backyard. I think she's got a feral homeless man living there. It's hard to believe the story without some kind of concrete evidence. She needs someone to install wireless cams." So, what about the possibility there are almost feral humans, Elaine? Not exactly feral, but but close. And that's what he's saying. It could be some kind of homeless man living there. Is that any in any world a possibility of you know? I know you've seen it close up, so
 
-[00:51:08] Elaine:  
-For me personally, that's not in it. But other people that have never seen one, you know, they have all these different ideas about what it might be or could be. I know. I know. When you've seen one, you know. There's no more questions. It could be this. It could be that. You know. You know. And I've communicated with him when he leaves his scats around. I go up there and I can tell by what he's eating and what's going on with him just by looking at him. And I've seen healthy, healthy scats. I sold some.
+[00:51:07] Elaine:  
+Well, you know, for me personally, that's not in it. But other people that have never seen one, you know, they have all these different ideas about what it might be or could be, but...
+
+[00:51:21] Art Bell:  
+I know. I know.
+
+[00:51:22] Elaine:  
+When you've seen one, you know. There's no more questions. It could be this. It could be that. You know. You know. And I've communicated with him when he leaves his scats around. I go up there and I can tell by what he's eating and what's going on with him just by looking at him. And I've seen healthy, healthy scats. I sold some. But, you know...
 
 [00:51:49] Art Bell:  
-Excuse me.
+Excuse me?
 
 [00:51:51] Elaine:  
-Yeah.
+Yeah. You know, I...
 
 [00:51:52] Art Bell:  
-Get your scat here. Who’d you sell to? I don't want to name, but I mean.
+Get your scat here. Who’d you sell to? I don't want a name, but I mean.
 
 [00:51:58] Elaine:  
 I don't know some guy in Canada, you know. And I was willing to, if they want to run DNA, because I knew exactly what it was. But you know, people say, oh, it was an owl, it was this, it was that. But I know what it is. I see his footprints. I see his scats. I hear his growls. This is not a human being. Okay. You don't walk around in the forest at night without a light because there's snakes, there's holes, there's you know all kinds of things in the forest. It's very, very dangerous. And no, I don't care what they think. I know what he is.
@@ -817,13 +823,19 @@ I'm sorry, you lost me. You're saying that you heard some sounds in the Sierras.
 Well, no, the Sierra sounds are actually a very popular Bigfoot sound. It sounds like chatter, like samurai chatter. Have you ever heard the Bigfoot that live around your area? Have they ever made that type of kind of samurai chatter?
 
 [01:09:36] Elaine:  
-Yeah, sometimes he'll whistle, and sometimes he'll chirp, sometimes he'll quack. I hear him go quack, quack, quack, quack. You know? Really? And oh yeah, he'll quack, and you can hear him running. He's very fast, and he'll quack as he runs, and you can hear the sound traveling across the back of my field.
+Yeah, sometimes he'll whistle, and sometimes he'll chirp, sometimes he'll quack. I hear him go quack, quack, quack, quack. You know?
+
+[01:09:43] Art Bell:  
+Really?
+
+[01:09:44] Elaine:  
+And oh yeah, he'll quack, and you can hear him running. He's very fast, and he'll quack as he runs, and you can hear the sound traveling across the back of my field.
 
 [01:09:54] Caller 1 (Scott):  
-Can you gauge how fast he's running by the sound of the footsteps in the woods? He's
+Can you gauge how fast he's running by the sound of the footsteps in the woods?
 
 [01:10:03] Elaine:  
-He's very fast. He covered an acre of land in about four seconds.
+He's, he's very fast. He covered an acre of land in about four seconds.
 
 [01:10:10] Caller 1 (Scott):  
 Now, how can you tell that that that's not a native animal like a deer or a or any other native animal?
