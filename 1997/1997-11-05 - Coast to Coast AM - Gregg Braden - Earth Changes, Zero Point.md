@@ -984,7 +984,13 @@ NASA sent a team down, and this was this made front page news in the Western med
 Already underway
 
 [01:28:33] Gregg Braden:  
-Already underway in response to the ozone breakdown. Yep. To their amazement, what they discovered was not only was there not a die-off occurring, but these organisms thrive in this light. They thrive in this light. So the question comes: Why is it that some organ organisms bode well and others may not? This comes back.
+Already underway in response to the ozone breakdown.
+
+[01:28:36] Art Bell:  
+Yep.
+
+[01:28:37] Gregg Braden:  
+To their amazement, Art, what they discovered was not only was there not a die-off occurring, but these organisms thrive in this light. They thrive in this light. So the question comes: Why is it that some organ organisms bode well and others may not? This comes back now-
 
 [01:28:56] Art Bell:  
 Well, the question is: Are we going to be one of the ones that does well?

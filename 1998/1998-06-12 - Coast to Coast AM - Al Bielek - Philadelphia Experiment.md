@@ -1889,7 +1889,13 @@ In the navy, could it have been Al Bielek?
 What you could what have been Al Bielek?
 
 [01:53:47] Art Bell:  
-No, my dad. No, the person who.
+The person-
+
+[01:53:48] Caller 19 (Joe):  
+No, my dad?
+
+[01:53:49] Art Bell:  
+No, the person who-
 
 [01:53:51] Caller 19 (Joe):  
 Oh, yeah, it might have been. I don't remember his name.

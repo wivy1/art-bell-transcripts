@@ -2946,10 +2946,16 @@ And I've seen it happen here in New Mexico.
 Well, you see, we're at a somewhat of a disadvantage here.
 
 [03:31:48] Caller 12:  
-Two nights ago, there was a fireball that came down here, a fireball. Mm hmm. We got big military bases here in New Mexico, and nobody's going to come to it.
+Two nights ago, there was a fireball that came down here, a fireball.
+
+[03:31:54] Art Bell:  
+Mm hmm.
+
+[03:31:56] Caller 12:  
+We got big military bases here in New Mexico, and nobody's going to cop to it.
 
 [03:32:01] Art Bell:  
-I know. I know all about it. All right. Well, thank you. Look, that's a problem. We're in the Southwest. I'm here in Nevada. You're in now in New Mexico. Both areas are very heavily militarized. I think about 90% of Nevada's land is owned by the U.S. government. We have Area 51. We have a lot of military aircraft experimentation that we can only imagine. And so, of course, out here, a disproportionate number of sightings, I'm sure, can be attributed to the military. It's a lot harder. But when you're back in Flatbush, for example, that really is not the case. And yet, you have nevertheless a hot spot. So it's more likely that whatever it is is in ours. Is that fair, Doctor?
+I know. I know all about it. All right. Well, thank you. Look, that's a problem. We're in the Southwest. I'm here in Nevada. You're in now in New Mexico. Both areas are very heavily militarized. I think about 90% of Nevada's land is owned by the U.S. government. We have Area 51. We have a lot of military aircraft experimentation that we can only imagine. And so, of course, out here, a disproportionate number of sightings, I'm sure, can be attributed to the military. It's a lot harder. But when you're back in Flatbush, for example, that really is not the case. And yet, you have nevertheless a hot spot. So it's more likely that whatever it is isn't ours. Is that fair, Doctor?
 
 [03:32:47] Ellen Crystall:  
 Yeah. Yeah. Pine Bush, close to Flatbush.

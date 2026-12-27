@@ -791,7 +791,13 @@ Well, they're always very interested in prophecy.
 Sure, but when you go on a national radio program like this, even though I deal with a lot of material of this nature, you're then talking to a much wider body of people, many of whom have never even been exposed to prophecy before, and I wonder if you have ever noted yourself the reaction of anger in some of the mail you get or emails or whatever.
 
 [01:16:42] Lori Toye:  
-Oh yes, and that kind of comes to the territory. Yep. I've noticed when people see an I Am America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very, very early on.
+Oh yes, and that kind of comes with the territory.
+
+[01:16:46] Art Bell:  
+Yep.
+
+[01:16:48] Lori Toye:  
+I've noticed when people see an I Am America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very, very early on.
 
 [01:17:03] Art Bell:  
 Mm-hmm.

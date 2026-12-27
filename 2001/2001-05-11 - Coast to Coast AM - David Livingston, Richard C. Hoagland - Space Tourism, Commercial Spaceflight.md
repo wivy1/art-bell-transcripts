@@ -1978,14 +1978,35 @@ Maybe it is. But I mean, really, the fact that NASA has its own little domain up
 [02:45:08] David Livingston:  
 Well, and even more so coming up.
 
+[02:45:09] Richard C. Hoagland:  
+The reason-
+
 [02:45:10] Art Bell:  
-Yeah. So military-industrial complex. He was right.
+Yeah. So-
+
+[02:45:11] Richard C. Hoagland:  
+The reason-
+
+[02:45:12] Art Bell:  
+military-industrial complex. He was right.
 
 [02:45:14] Richard C. Hoagland:  
-Reasons are important. What is it that they're hiding? Let me give you an example. We've seen these shuttle videos that have come out of NASA, STS-48, STS-80. Yep. Suppose Dennis Tito, sitting next to his big panoramic window, listening to opera, with his video camera, has got some astonishing footage of UFOs from orbit. Just suppose, all right? This is a question, of course, that you're going to ask him.
+The reasons are important. What is it that they're hiding? Let me give you an example. We've seen these shuttle videos that have come out of NASA, STS-48, STS-80.
+
+[02:45:22] Art Bell:  
+Yep.
+
+[02:45:23] Richard C. Hoagland:  
+Suppose Dennis Tito, sitting next to his big panoramic window, listening to opera, with his video camera, has got some astonishing footage of UFOs from orbit. Just suppose, all right? This is a question, of course, that you're going to ask him.
 
 [02:45:41] Art Bell:  
-Well, they said about the only thing he did up there was take pictures and video. I guess a lot of it too. So who knows what he's got?
+Well, they said about the only thing he did up there was take pictures and video. I guess a lot of it too.
+
+[02:45:46] Richard C. Hoagland:  
+That's right.
+
+[02:45:47] Art Bell:  
+So who knows what he's got?
 
 [02:45:48] Richard C. Hoagland:  
 Well, during the STS-80 mission, we know that the crew, while the incredible things that I brought that video down and showed you there in Pahrump, was going on outside. Inside the astronauts, we actually have a timeline. We know what they were doing. They were screwing bolts and nuts into a big metal plate with some kind of electric drill, in the mid deck of the shuttle. Nobody was looking out the windows, and everything that was captured on those cameras was being done by remote control from Houston.

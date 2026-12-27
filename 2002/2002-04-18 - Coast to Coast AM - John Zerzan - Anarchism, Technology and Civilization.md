@@ -2249,13 +2249,31 @@ Well, the question of energy, though, if you want alternative sources of energy,
 I do,
 
 [03:48:09] John Zerzan:  
-Or any or the old sources or any sources, but for what? I mean, to run the same system. I mean, that isn't that. To me, that's the question: whether we should keep on, whether we should keep it running. There's a lot of things that should never have been done, but now we're scrambling. We'll see. We, but some people are scrambling to have the energy to keep them going. Yep. To what? Build more freeways and you know destroy more of
+Or any or the old sources or any sources, but for what? I mean, to run the same system. I mean, that isn't that. To me, that's the question: whether we should keep on, whether we should keep it running. There's a lot of things that should never have been done, but now we're scrambling.
+
+[03:48:25] Art Bell:  
+We'll see.
+
+[03:48:25] John Zerzan:  
+We, but some people are scrambling to have the energy to keep them going.
+
+[03:48:29] Art Bell:  
+Yep.
+
+[03:48:30] John Zerzan:  
+To what? Build more freeways and you know destroy more of
 
 [03:48:33] Art Bell:  
 Well, that's the difference.
 
 [03:48:35] John Zerzan:  
-Of everything all over the world. I mean, I don't want any energy for that.
+Of everything all over the world.
+
+[03:48:36] Art Bell:  
+That-
+
+[03:48:36] John Zerzan:  
+I mean, I don't want any energy for that.
 
 [03:48:37] Art Bell:  
 Yeah, that's the difference, though, between the two of us. I want technology to march forward, but I want to do it intelligently, and I think we need to start. We do need energy, I believe, but we need alternative forms of energy, friendly energy. We need green energy. We need solar panels. We need wind generation, that sort of thing. That's, I guess, my compromise, and sort of where I might meet you a little bit. But you don't even want that. You want to just sort of.
