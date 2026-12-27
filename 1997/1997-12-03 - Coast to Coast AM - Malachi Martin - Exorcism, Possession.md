@@ -1941,11 +1941,14 @@ Simple things, sure. All right, first-time caller line. You're on the air with F
 [01:48:05] Caller 6 (Ken):  
 Hello, this is Ken from Steubenville, Ohio.
 
+[01:48:08] Art Bell:  
+Hi, Ken.
+
 [01:48:08] Malachi Martin:  
-Hi, dear Ken.
+Yes, Ken.
 
 [01:48:09] Caller 6 (Ken):  
-Praise God! If I only got through to your bell after trying for months.
+Praise God! I finally got through to you, Art Bell, after trying for months.
 
 [01:48:13] Art Bell:  
 Yes, sir.

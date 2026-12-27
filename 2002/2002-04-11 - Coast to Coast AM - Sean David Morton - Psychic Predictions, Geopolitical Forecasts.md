@@ -1685,10 +1685,10 @@ We've got so much stuff that we have covered tonight. We almost haven't had time
 If you check out the website at `delphiassociates.org`, `www.delphiassociates.org`.
 
 [02:28:07] Art Bell:  
-The one we've got a link to.
+The one we've got a link to, folks.
 
 [02:28:08] Sean David Morton:  
-Yes, which you have a link on our bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're 24 hours. It's a great service. They've probably got maybe 20 people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's 888-452-7999, 888-452-7999.
+Yes, which you have a link on Art Bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're 24 hours. It's a great service. They've probably got maybe 20 people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's 888-452-7999, 888-452-7999.
 
 [02:28:42] Art Bell:  
 And that would be answered even right now.

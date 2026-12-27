@@ -200,13 +200,31 @@ And people just went berserk. They said, "No, it can't be."
 I'm sorry, it is. You see, sometimes we moderns think with a very peculiar and artificial frame of reference as regards the human role and the human mind. We're not talking. If we really are realistic, we're talking about the basic inclination of the human soul, the human spirit, and not about some informed concept.
 
 [00:18:06] Art Bell:  
-So we are making these statements based on what our own frame of reference is, not what spiritual reality is.
+So we are making these statements based on what our own frame of reference is-
+
+[00:18:12] Malachi Martin:  
+That's right, exactly.
+
+[00:18:12] Art Bell:  
+Not what spiritual reality is.
 
 [00:18:15] Malachi Martin:  
-Exactly, and it is. It's a frightening thing when you come across what we all know is called bad seed. It's a frightening it's like those two little boys in England. There were that that boy in England who killed off two of his little children. It's a frightening thing when you meet it because it's art. Art, let me try and convey it to you and your listeners. You come across this extraordinary.
+Exactly, exactly, and it is. It's a frightening thing when you come across what we all know is called bad seed. It's a frightening thing. It's like those two little boys in England that were- that boy in England who killed off two of his little-
+
+[00:18:33] Art Bell:  
+Yes.
+
+[00:18:34] Malachi Martin:  
+Children. It's a frightening thing when you meet it because it's utter- Art, let me try and convey it to you and your listeners. You come across this extraordinary-
 
 [00:18:46] Art Bell:  
-Father, I'll tell you what. We're at the bottom of the hour. Okay, why don't we wait? So why don't we wait? And this is something I would like conveyed.
+Father, I'll tell you what. We're at the bottom of the hour.
+
+[00:18:50] Malachi Martin:  
+Okay, why don't we wait?
+
+[00:18:51] Art Bell:  
+So why don't we wait? And this is something I would like conveyed.
 
 [00:18:54] Malachi Martin:  
 Sure.

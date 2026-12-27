@@ -62,10 +62,19 @@ And it's freezing rain. And I don't know what the forecast is; they're only 40% 
 Yeah, I'm definitely thinking about it. I forget what it's called. I've got it over here, and I'm going to the doctor tomorrow morning or tomorrow afternoon, I guess. So I will ask my doctor about it then.
 
 [00:23:03] Caller 2 (Fred):  
-Let me put it in perspective for you. Yes, the GAO last year, the year before, issued a report that the third leading cause of death in this country is pharmaceuticals, and last I heard, there was a report in JAMA a number of years ago that, with only the documented cases, only the reported documented cases, there was 110,000 deaths, American, in hospitals due to pharmaceutical drugs properly administered and prescribed.
+Let me put it in perspective for you.
+
+[00:23:05] Art Bell:  
+Yes.
+
+[00:23:07] Caller 2 (Fred):  
+The GAO last year, the year before, issued a report that the third leading cause of death in this country is pharmaceuticals, and last I heard, there was a report in JAMA a number of years ago that, with only the documented cases, only the reported documented cases, there was 110,000 deaths, American, in hospitals due to pharmaceutical drugs properly administered and prescribed.
+
+[00:23:36] Art Bell:  
+Hmm. Yeah.
 
 [00:23:36] Caller 2 (Fred):  
-Now, what I want you to know is, starting in high school, when I had two fractured vertebrae in my neck from the silly game of football, I don't know if they still do these head-on contact drills where the backs go one-on-two against the linemen. Well, that's how the vertebrae were fractured. Well, funny thing, I got into pipe smoking, and I found some tobacco that art everywhere I went and smoked. Everyone around me would tell me how great it smelled. It tasted great. It made me feel great. But guess what? I could smoke nonstop six hours a day, and I was doing that every chance I got. And this went on for about 18 years until I finally realized it was having an adverse effect on my health, even though I loved it. And so I did a little research, found an article in Omni magazine, January '83. Omni.
+Now, what I want you to know is, starting in high school, when I had two fractured vertebrae in my neck from the silly game of football, I don't know if they still do these head-on contact drills where the backs go one-on-two against the linemen. Well, that's how the vertebrae were fractured. Well, funny thing, I got into pipe smoking, and I found some tobacco that, Art, everywhere I went and smoked, everyone around me would tell me how great it smelled. It tasted great. It made me feel great. But guess what? I could smoke nonstop six hours a day, and I was doing that every chance I got. And this went on for about 18 years until I finally realized it was having an adverse effect on my health, even though I loved it. And so I did a little research, found an article in Omni magazine, January '83. Omni.
 
 [00:24:35] Art Bell:  
 Yes.

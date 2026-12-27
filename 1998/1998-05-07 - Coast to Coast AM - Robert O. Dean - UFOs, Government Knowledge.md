@@ -1226,16 +1226,22 @@ Four fingers.
 But what was so interesting to the British medical examiners, Art, is that these little dudes were all absolutely identical. I mean, they were absolutely identical.
 
 [01:21:09] Art Bell:  
-There was there were a dozen of them.
+There were a dozen of them?
 
 [01:21:11] Robert O. Dean:  
-I'm sorry.
+I'm sorry?
 
 [01:21:12] Art Bell:  
-How many of them? A dozen.
+How many of them? A dozen?
 
 [01:21:14] Robert O. Dean:  
-There was twelve. Twelve. Twelve.
+There was twelve.
+
+[01:21:15] Art Bell:  
+Twelve.
+
+[01:21:15] Robert O. Dean:  
+A flat twelve.
 
 [01:21:17] Art Bell:  
 And these were recovered from a craft.

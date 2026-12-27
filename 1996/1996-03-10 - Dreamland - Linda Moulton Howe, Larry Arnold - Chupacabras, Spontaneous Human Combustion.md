@@ -386,7 +386,19 @@ What about? I'll touch on it. The religious angle of this. What about those who 
 Well, actually, that has been said, indeed said by the medical community, back in the 1700s when this was a hotly debated subject. Pardon the expression, amid the medical community, there were physicians and scientists in general who said, no, the human body can't combust. They had counterparts who said, yes, it does, because well, here's the evidence. You know, how else do you explain it? In those days, it was said by those who believed that spontaneous human combustion was a reality that in most cases these victims met the wrath of God. They were visited by God's divine wrath because they were living an immoral and intemperate life, and this was God's divine retribution for their miserable lives. Now, it's an interesting scenario. We certainly can't support that scientifically today. But once again, we're dealing with biological processes, heavily intoxicated individuals, people who are obese, people who probably were depressed, and all those factors, as we suggested earlier, can set up a state of consciousness which we believe can interact with the body's physiobiological processes to engender these very bizarre thermogenic rises in their bodies.
 
 [00:44:43] Art Bell:  
-What about the good doctor? He was just an older fellow. You said he was how old? Ninety-two. Ninety-two. Had his walker here. I suppose you might conclude that he was tired of living. But that's even that's a supposition. He was he a drinker, heavy drinker? Do you know anything about the doctor that would have
+What about the good doctor? He was just an older fellow. You said he was how old?
+
+[00:44:48] Larry Arnold:  
+Ninety-two.
+
+[00:44:49] Art Bell:  
+Ninety-two. Had his walker here.
+
+[00:44:51] Larry Arnold:  
+Mm-hmm.
+
+[00:44:51] Art Bell:  
+I suppose you might conclude that he was tired of living. But even that's a supposition. Was he a drinker, heavy drinker? Do you know anything about the doctor that would have-
 
 [00:45:07] Larry Arnold:  
 Doctor Bentley? At one time, did drink alcohol. We were told, but about 15 years before his death, he had completely given up that habit. He did smoke a pipe, and initially, the people at the scene said, "Well, he must have dropped a dropped his pipe on his lap." This is this is the explanation that is tendered to get away from our conclusion that Doctor Bentley died of spontaneous human combustion. The disbelievers, the skeptics, the debunkers of SHC say, "Well, Doctor Bentley haphazardly dropped a pipe on his lap." However, as we pointed out earlier, dropping a cigarette or, in this case, a pipe in one's garment is not going to engender a temperature of 3,000 degrees Fahrenheit for 12 hours, which is what is necessary to ash and bone inside a crematorium. And crematorium conditions were clearly not present in Doctor Bentley's bathroom.

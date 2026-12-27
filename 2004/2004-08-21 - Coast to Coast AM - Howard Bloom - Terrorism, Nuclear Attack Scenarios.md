@@ -1427,7 +1427,7 @@ Not necessarily.
 Isn't it much more likely than from a Kerry administration?
 
 [02:21:25] Howard Bloom:  
-It's really hard to tell because neither of these guys are laying their cards on the table. Neither of them are giving us much insight. How many art?
+It's really hard to tell because neither of these guys are laying their cards on the table. Neither of them are giving us much insight. How many, Art?
 
 [02:21:33] Art Bell:  
 Well, that's true. I mean, Kerry has only said that he would fight a more effective war, and so it's hard to know what that means.
@@ -1457,13 +1457,19 @@ I mean, look at Pearl Harbor. Pearl Harbor actually is kind of like 9/11 in a wa
 Well, we have been told for the last 20 or 30 years that we are nothing but a consumer culture; that we are mere puppets manipulated by clever marketing men who are forcing all kinds of excess consumer goods down our throat in order to turn us into puppets of giant international corporations.
 
 [02:23:20] Art Bell:  
-But why do you think we would become such wimps? I mean, that's not the American tradition. We really are quite a warrior people, and you know we're slow to anger. But boy, when we do get angry,
+But why do you think we would become such wimps? I mean, that's not the American tradition. We really are quite a warrior people, and you know we're slow to anger. But boy, when we do get angry, we really let it fly.
 
 [02:23:30] Howard Bloom:  
-We really don't know what our own value is. We have been told we are valueless. We have been told that what we produce is worthless.
+We don't know what our own value is. We have been told we are valueless. We have been told that what we produce is worthless.
 
 [02:23:38] Art Bell:  
-But that doesn't mean we bought it. And I'm saying that after something like that, even if you took out six American cities, Howard, the American people would be pissed. I'm convinced.
+But that doesn't mean we bought it.
+
+[02:23:40] Howard Bloom:  
+Well-
+
+[02:23:40] Art Bell:  
+And I'm saying that after something like that, even if you took out six American cities, Howard, the American people would be pissed. I'm convinced.
 
 [02:23:48] Howard Bloom:  
 I would love it if the American people would come together, and I've seen them come together on several occasions.

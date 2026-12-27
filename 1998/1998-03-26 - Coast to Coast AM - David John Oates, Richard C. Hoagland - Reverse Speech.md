@@ -86,10 +86,16 @@ Okay.
 This is to kind of calibrate everybody's ears so you understand what reverse speech really is.
 
 [00:08:28] David John Oates:  
-Okay, this is reverse speech 101. What I'm going to do tonight, I'll play some of the classic ones first. I'm going to be telling you initially what you're hearing, but as the night goes on, I want to run a few bio art and see if you can hear them without me telling you.
+Okay, this is reverse speech 101. What I'm going to do tonight, I'll play some of the classic ones first. I'm going to be telling you initially what you're hearing, but as the night goes on, I want to run a few by you, Art, and see if you can hear them without me telling you.
 
 [00:08:43] Art Bell:  
-That's fine. We want to do that as well. People always wish for that.
+That's fine.
+
+[00:08:44] David John Oates:  
+So we want to do that as well.
+
+[00:08:45] Art Bell:  
+That's fine. People always wish for that.
 
 [00:08:46] David John Oates:  
 Let me just quickly cover the theory I'm proposing. I'm proposing that language is bi-level, forwards as well as backwards. It's a natural function of the human mind. As the brain constructs the sounds of speech, it puts them together in such a way that two messages are communicated simultaneously, forwards conscious, and backwards unconscious. When I'm talking about the unconscious, what does that mean? Does it mean another part of the human mind? Does it mean the soul or the spirit? Does it mean we're tapping into anything else? I'm not too sure. So I'm just proposing. My basic theory is that language is bi-level, forwards as well as backwards. So let's begin with the classic example, Neil Armstrong. This is actually the very first reversal I found in normal speech back in 1984, and here he is.
