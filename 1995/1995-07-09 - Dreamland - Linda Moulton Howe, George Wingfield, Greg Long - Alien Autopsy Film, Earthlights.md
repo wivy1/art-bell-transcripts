@@ -355,7 +355,7 @@ Right.
 [00:45:53] Greg Long:  
 So the tectonic strain theory of UFOs, which is the theory that I test in this book, was something that I took a very close look at. It's probably worth trying to explain that.
 
-The Pacific Northwest is a is an earthquake-prone part of the country. I'm sure your listeners are familiar with Mount St. Helens, Mount Rainier, Mount Adams. The whole Cascade Mountain range is a result of major volcanic activity going back eons of time, and we're on what is called the Ring of Fire. And earthquakes are prevalent up here. In fact, there's a lot of them that are beginning to occur in Oregon. There's more activity going on today than there was a few years ago.
+The Pacific Northwest is a is an earthquake-prone part of the country. I'm sure your listeners are familiar with Mount St. Helens, Mount Rainier, Mount Adams. The whole Cascade Mountain Range is a result of major volcanic activity going back eons of time, and we're on what is called the Ring of Fire. And earthquakes are prevalent up here. In fact, there's a lot of them that are beginning to occur in Oregon. There's more activity going on today than there was a few years ago.
 
 [00:46:37] Art Bell:  
 In fact, let me stop you there, Greg. I don't know if you have studied it, but I have several studies purporting to show that the number of six-point-plus earthquakes over the last many decades has increased at an alarming rate. An alarming rate. And of course, I've had Gordon-Michael Scallion on and others who have talked about the earthquake activity and what has occurred, what they have predicted, and what they what has come true. And there's a lot of activity going on. There's also a current large UFO flap going on. So.

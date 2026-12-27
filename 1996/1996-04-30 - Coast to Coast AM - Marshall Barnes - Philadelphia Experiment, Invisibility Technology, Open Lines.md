@@ -3193,7 +3193,7 @@ Okay.
 That's number one.
 
 [02:50:59] Caller 42 (Kay):  
-A few days ago, I sent you a picture of a circle around four corners. I don't know if you got it. I faxed it to you. I'm going to fax you another one today because the circle around four corners shows a zodiac on the earth, and you are Pahrump, Nevada, is right on the circle, and also Alamogordo, New Mexico, and Roswell, and the place in the desert in Arizona where we had a very important ritual this weekend to activate or stabilize the zodiac is on it.
+A few days ago, I sent you a picture of a circle around Four Corners. I don't know if you got it. I faxed it to you. I'm going to fax you another one today because the circle around Four Corners shows a zodiac on the earth, and you are Pahrump, Nevada, is right on the circle, and also Alamogordo, New Mexico, and Roswell, and the place in the desert in Arizona where we had a very important ritual this weekend to activate or stabilize the zodiac is on it.
 
 [02:51:41] Art Bell:  
 What do you think all that means?

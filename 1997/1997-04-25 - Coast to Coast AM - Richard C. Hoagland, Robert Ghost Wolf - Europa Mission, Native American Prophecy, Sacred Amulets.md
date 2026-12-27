@@ -2501,7 +2501,7 @@ An old myth that I have heard for years, and I don't know how true it is or anyt
 Mhm.
 
 [04:40:59] Caller 23 (Carol):  
-And one of the things that the old myths are is that they went to the top of the superstitions superstition mountains, which are just east of the valley,
+And one of the things that the old myths are is that they went to the top of the Superstitions Superstition Mountains, which are just east of the valley,
 
 [04:41:09] Robert Ghost Wolf:  
 Right?
