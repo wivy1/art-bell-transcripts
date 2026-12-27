@@ -1660,7 +1660,7 @@ Okay.
 Well, I was actually all right before the show. I'm not sure about now.
 
 [01:58:36] Caller 8:  
-I had a question for the doctor. Considering her where she was, and your doctor, your view on the medical field now. I mean, I work in the medical field now, but I'm not a doctor. But I'm considering maybe doing that. Would you still recommend that?
+I had a question for the doctor. Considering her where she was, and your, doctor, your view on the medical field now. I mean, I work in the medical field now, but I'm not a doctor. But I'm considering maybe doing that. Would you still recommend that?
 
 [01:58:52] Lorraine Day:  
 Going to medical school, you mean?

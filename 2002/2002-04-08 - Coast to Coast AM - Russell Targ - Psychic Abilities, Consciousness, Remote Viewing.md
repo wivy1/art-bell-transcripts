@@ -1307,7 +1307,7 @@ Very happy to hear that.
 And the meditation part is something that I'm just beginning to master a little bit, and I found that I can, I've got the ability to block things out totally, even while I'm doing something else and focus on one subject. And Jesus, the results are amazing.
 
 [02:09:10] Art Bell:  
-That is that doctor. That is the one of the benefits, isn't it? In other words, whatever task you have at hand, once you can quiet your mind, once you can become at peace with yourself, then whatever task you have at hand becomes all the easier. Single tasking becomes very easy. Your concentration level goes through the roof. Right.
+That is that, doctor. That is the one of the benefits, isn't it? In other words, whatever task you have at hand, once you can quiet your mind, once you can become at peace with yourself, then whatever task you have at hand becomes all the easier. Single tasking becomes very easy. Your concentration level goes through the roof. Right.
 
 [02:09:33] Russell Targ:  
 That's absolutely true. And the easiest way to start, before you go into meditation practice or any complicated thing, if when you wake up in the morning, instead of what you normally do, if you just wake up, open your eyes, and say thank you, if you can find a way to open your day in gratitude, it just changes your entire day, and it's shocking because we're so accustomed to worrying about all of the different things we worry about. If you just don't play that tape, just throw out that tape and open your day in gratitude. That's a very easy thing to do. You just open your eyes and remember to do that. It will just change your whole day.

@@ -1591,7 +1591,7 @@ Well, I guess.
 Well, not necessarily if it's in a part of the DNA that doesn't actually encode us. You know, it's kind of a you know
 
 [01:45:00] Art Bell:  
-Yes, but to most professor, there's only one designer.
+Yes, but to most, Professor, there's only one designer.
 
 [01:45:04] David Darling:  
 Yeah.

@@ -1370,7 +1370,7 @@ So he got that too. Machinery involved.
 Oh yeah. There's there's. I'm skipping over a lot of the overlapping stuff because it was tremendously overlapping.
 
 [02:13:24] Art Bell:  
-But this guy. Well, don't doctor, don't because that is to me what will verify what we heard just a couple hours ago.
+But this guy. Well, don't, Doctor, don't because that is to me what will verify what we heard just a couple hours ago.
 
 [02:13:32] Courtney Brown:  
 Okay, well, let's go over it then.

@@ -89,7 +89,7 @@ Give me bad manners.
 Yes, it uses the word. Let me use the word that the my conduct in writing this introduction to my book contravenes accuracy and simple manners.
 
 [00:13:32] Art Bell:  
-And simple. Now, right, I've got to stop you. Listen, I guess I've got to ask you again about the meeting itself. Simple manners. That means that that means nothing. We could be talking about dinner manners, or doctor, was there a moment during which the ex CIA director solicited your a confidentiality in that in the meeting in other words, don't go talk about this. Never.
+And simple. Now, right, I've got to stop you. Listen, I guess I've got to ask you again about the meeting itself. Simple manners. That means that that means nothing. We could be talking about dinner manners, or, doctor, was there a moment during which the ex CIA director solicited your a confidentiality in that in the meeting in other words, don't go talk about this. Never.
 
 [00:14:05] Steven M. Greer:  
 And but let me never comment on that.

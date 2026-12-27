@@ -1801,7 +1801,7 @@ Me, sir?
 Hello? Yes, you, sir.
 
 [02:36:09] Caller 18:  
-Hi, Mr. Bell, Mr. Dames. I have a question for you. Mister. Dames, are you familiar with an author? I'm probably going to murder his name, Zecharia Sitchin. Is that it?
+Hi, Mr. Bell, Mr. Dames. I have a question for you. Mister Dames, are you familiar with an author? I'm probably going to murder his name, Zecharia Sitchin. Is that it?
 
 [02:36:18] Edward A. Dames:  
 Yeah, I am. I am.

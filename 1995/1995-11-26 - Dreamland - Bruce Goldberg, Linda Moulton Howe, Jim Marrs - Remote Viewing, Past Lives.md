@@ -1447,7 +1447,7 @@ Yes, you do.
 Yes, you do. You dream for three hours a night, or you would be a corpse right now. You would be. Oh, yeah. Seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
 
 [01:47:37] Art Bell:  
-What he means, what doctor, what he means is he doesn't remember dreams.
+What he means, what, doctor, what he means is he doesn't remember dreams.
 
 [01:47:40] Bruce Goldberg:  
 You don't remember them, but you go into REM for three hours a night.

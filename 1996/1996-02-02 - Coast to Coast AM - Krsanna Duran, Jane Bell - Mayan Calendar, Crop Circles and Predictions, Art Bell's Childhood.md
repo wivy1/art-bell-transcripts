@@ -2193,7 +2193,7 @@ So
 That's well. Anyway, you're on the air with my mom. Do you have a question for my mom? It's a one-time opportunity here.
 
 [02:14:41] Caller 21:  
-Yeah. Hi, mom.
+Yeah. Hi, Mom.
 
 [02:14:42] Jane Bell:  
 Hi.
@@ -2904,7 +2904,7 @@ That's the main thing I'd like to say.
 [02:36:19] Art Bell:  
 Oh well, you sure said it, and you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
 
-Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear. Listen.
+Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, Mom, that I wanted you to hear. Listen.
 
 [02:36:51] Art Bell:  
 Wouldn't want to meet that in Long Island, would you?
