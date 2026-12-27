@@ -1048,16 +1048,16 @@ No, it wasn't. It was what I call fiction based on fact.
 That was one of the more frightening movies I'd ever seen. I thought at the time that I saw it, and I guess it is then being discovered by the people doing the kind of work the major is doing. And when they have when they looked into this collective consciousness and looked down line a little bit, they're seeing something awful.
 
 [01:42:59] Dr. Rod Lewis:  
-That's right. That's right. And in fact, there is a department within the CIA, and I can't mention the person's name. But if anybody would like to speak with me about it, I can give you the person's name. He is the Directorate of Science and Technology, and he is a member of this what we call the aviary. This is the
+That's right. That's right. And in fact, there is a department within the CIA, and I can't mention the person's name. But if anybody would like to speak with me about it, I can give you the person's name. He is the Directorate of Science and Technology, and he is a member of this what we call the aviary. This is the-
 
 [01:43:22] Art Bell:  
-What is what is that an acronym for?
+What is that an acronym for?
 
 [01:43:25] Dr. Rod Lewis:  
-Well, it's not an acronym for anything. It's we just call them the aviary because they all go by bird names. And some of the members of this group are Bruce Mackabee, and he is known as Seagull.
+Well, it's not an acronym for anything. We just call them the aviary because they all go by bird names. And some of the members of this group are Bruce Maccabee, and he is known as Seagull.
 
 [01:43:36] Art Bell:  
-I've interviewed-
+I've interviewed him.
 
 [01:43:36] Dr. Rod Lewis:  
 Hal Puthoff-

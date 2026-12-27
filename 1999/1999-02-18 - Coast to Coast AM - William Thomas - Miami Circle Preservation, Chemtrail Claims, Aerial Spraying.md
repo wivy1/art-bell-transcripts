@@ -899,7 +899,13 @@ Why they would form cobwebs, I don't know. He writes, but it doesn't seem imposs
 Well, I do know that as you point out, something in the atmosphere would act as a reflector. Ham radio operators know about that. Even meteors re-entering the atmosphere can be used as reflectors for radio signals. So that's absolutely correct.
 
 [01:30:38] William Thomas:  
-And this is interesting. Bernard Eastlund writes that heat generation occurs by adding magnetic iron oxide to the polymer. He talks about two Ohio companies that produce polymers with microwave-absorbing additives. He's mentioned specific products by name, and he says that this can be done, and it's being studied. A person I mentioned last week, a former Raytheon missile engineer, Tommy Farmer, comments that in the sample that he had analyzed, a found during microscopic examination a yellow, orange orbs or spores impregnated into the filaments of the material. He did not believe they were biological spores, and Farmer wonders if those orange, yellow orbs might be oxidizing a ferrous alloy. If so, of course it would match Bernard Eastlund's comments that this could be used to generate heat in the atmosphere.
+And this is interesting. Bernard Eastlund writes that heat generation occurs by adding magnetic iron oxide to the polymer. He talks about two Ohio companies that produce polymers with microwave-absorbing additives. He's mentioned specific products by name, and he says that this can be done, and it's being studied. A person I mentioned last week, a former Raytheon missile engineer, Tommy Farmer, comments that in the sample that he had analyzed, a chemist found during a microscopic examination a yellow-orange orbs or spores impregnated into the filaments of the material.
+
+[01:31:31] Art Bell:  
+Hmm.
+
+[01:31:31] William Thomas:  
+He did not believe they were biological spores, and Farmer wonders if those orange, yellow orbs might be oxidizing a ferrous alloy. If so, of course it would match Bernard Eastlund's comments that this could be used to generate heat in the atmosphere using HAARP.
 
 [01:31:52] Art Bell:  
 And when you generate heat, you control the weather.

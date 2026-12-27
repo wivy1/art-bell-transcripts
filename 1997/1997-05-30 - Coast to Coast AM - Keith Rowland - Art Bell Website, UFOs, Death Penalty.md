@@ -236,7 +236,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Well, once again, here I am. Now there was a widely seen UFO, unidentified flying object, all across Southern California. But we may have an explanation. The item now clarified by KGTV Channel Ten in San Diego. Art, Vandenberg Air Force Base launched a rocket this evening, and the gas was the sight seen by Southern Californians. So, thank you. That's from Chris. Thank you, Chris. Rocket gas, folks. It's rocket gas. Somebody writes, "Art, you should reconsider your stance on the death penalty." There have been more murders in the history of the world by governments than those committed by individuals. Well, be that as it may, I mean, there have been wars, yes, there have been terrible situations like Waco and Ruby Ridge. But does that make me think I should give up my support of the death penalty? That's what I say to you, sir. I say again, no. If somebody rapes, molests, kills, then they deserve to go away, and I firmly believe in that. Now, I having said that, I do not believe in torturing a person, in state torture, you know, dry sponges and electrocution and fires and that kind of baloney. No, I'm perfectly satisfied with giving them a shot and sending them on their sleepy way. No, and they'll be dealt with, or not, as the case may be, when they arrive at their destination, whichever. East of the Rockies, you're on the air. Hello.
 
 [00:22:32] Caller 4:  
-Hi, Art. A couple weeks back, you had a married couple online. They were down in Mexico looking at. Yes,
+Hi, Art. A couple weeks back, you had a married couple online. They were down in Mexico looking at-
+
+[00:22:40] Art Bell:  
+Yes.
+
+[00:22:41] Caller 4:  
+UFOs.
 
 [00:22:41] Art Bell:  
 That's right. Yes.
