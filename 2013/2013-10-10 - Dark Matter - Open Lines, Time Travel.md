@@ -882,7 +882,7 @@ Yeah,
 I know, but you would think, though, you would-wouldn't you think that, you know, I mean, cattle are used to weathering storms, right?
 
 [01:01:38] Caller 18:  
-Well, you get that cold and that-that much snow, they can't move around. They can't move around. They can't get any blood flowing. They can't get no blood flowing. They can't stay warm. They all huddle together, but they-they do freeze. I'm not-that happened in the out in the West a lot back back in the olden days. The reason I called tonight, I'm one of them lucky people. I have seen a Bigfoot, a Sasquatch.
+Well, you get that cold and that-that much snow, they can't move around. They can't move around. They can't get any blood flowing. They can't get no blood flowing. They can't stay warm. They all huddle together, but they-they do freeze. I'm not-that happened in the out in the West a lot back in the olden days. The reason I called tonight, I'm one of them lucky people. I have seen a Bigfoot, a Sasquatch.
 
 [01:02:02] Art Bell:  
 Where?

@@ -831,7 +831,7 @@ You'll have
 Money back guaranteed. No, it's a lifetime money back. It's a future life money back guarantee.
 
 [00:50:37] Art Bell:  
-All right, look, I would like to take few calls, so let's spread it around around a little bit. So, east the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
+All right, look, I would like to take few calls, so let's spread it around a little bit. So, east the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
 [00:50:44] Caller 1 (Sue):  
 Hi. Thank you for taking that call.

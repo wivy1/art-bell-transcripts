@@ -584,7 +584,7 @@ Oh gosh, yeah, they're right over my head.
 All right, then attention, West Palm Beach, outside, please, looking up, and some that look like stars, some that look like little orbs, and they're all moving.
 
 [01:08:37] Caller 7:  
-Yes, they're right right over my head right now, and there's one. See, I started. I was out here looking with my binoculars, and I can see the colors, them changing colors, because if you look at them with your regular eyes, they look like just stars twinkling. But they're real low, and I noticed that these orbs, there's a triangle-shaped one right over my head right now, and they're real low. They come real low.
+Yes, they're right over my head right now, and there's one. See, I started. I was out here looking with my binoculars, and I can see the colors, them changing colors, because if you look at them with your regular eyes, they look like just stars twinkling. But they're real low, and I noticed that these orbs, there's a triangle-shaped one right over my head right now, and they're real low. They come real low.
 
 [01:09:00] Art Bell:  
 Brother.

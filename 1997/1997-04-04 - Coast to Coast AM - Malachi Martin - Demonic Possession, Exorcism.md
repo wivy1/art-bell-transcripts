@@ -53,7 +53,7 @@ Father,
 You're quite right.
 
 [00:08:27] Art Bell:  
-At least the physical forever, Father. Would you move just away away from your phone a little bit?
+At least the physical forever, Father. Would you move just away from your phone a little bit?
 
 [00:08:31] Malachi Martin:  
 Yes, I'm puffing my P's and B's, probably.

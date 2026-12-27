@@ -822,7 +822,7 @@ Okay. And about the fire, and I just woke up.
 You just woke up, okay?
 
 [01:05:40] Caller 15 (Mike):  
-Yeah. So, but I just think that's incredible. I mean, you know, normally if you've got a fire and or or explosions, you know, that that that's it, you know. That's that that's it, you know. But now now it's become sort of a wink and a nod, you know, like geez, you know, this is how good our design is, you know. I think it's fascinating.
+Yeah. So, but I just think that's incredible. I mean, you know, normally if you've got a fire and or or explosions, you know, that that that's it, you know. That's that that's it, you know. But now it's become sort of a wink and a nod, you know, like geez, you know, this is how good our design is, you know. I think it's fascinating.
 
 [01:06:01] Art Bell:  
 Yep. Well, that makes two of us.

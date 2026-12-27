@@ -2319,7 +2319,7 @@ And I'm sitting here listening with my jaw on the floor because within the past 
 And the Christians would call him the Antichrist.
 
 [03:21:34] Caller 28:  
-Yes, that's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
+Yes, that's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
 
 [03:22:10] Art Bell:  
 Well, I will put it to you this way, sir: if something did come down, I wouldn't jump in my car and desperately try to get to L.A.

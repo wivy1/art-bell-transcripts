@@ -4123,7 +4123,7 @@ Yeah, she was. Well, when you only do it once every few months, you know, you ge
 Yeah, it's not like riding a bike.
 
 [03:23:30] Art Bell:  
-Well, not really. I mean, even my taking three days off threw me a little bit off pace, and it takes me a day or two to get back back into the groove. So you can imagine what months will do to you.
+Well, not really. I mean, even my taking three days off threw me a little bit off pace, and it takes me a day or two to get back into the groove. So you can imagine what months will do to you.
 
 [03:23:45] Caller 65:  
 Yeah, I guess so. So do you think Bob's jumping up and down now that the over the Whitewater verdict?

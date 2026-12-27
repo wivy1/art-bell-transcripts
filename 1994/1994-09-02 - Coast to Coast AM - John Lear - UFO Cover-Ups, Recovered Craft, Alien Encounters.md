@@ -1426,7 +1426,7 @@ Yeah.
 And I see things quite frequently, John, and I'm very hesitant to talk about them. Frankly, I had one major sighting of an aircraft I told you about, or a craft. I don't know if it was an aircraft. Right. Right. But I see other things, John, in the night sky, a lot. And now there are those who say that activity up here has lessened or gone away or been moved. Can you tell me anything about that?
 
 [01:50:52] John Lear:  
-Well, there certainly hasn't been a good sighting in say two years, and so there's a facility in northern Nevada where they do a lot of testing. Now, when they do UFO testing, I don't know, but there is a major facility up up there.
+Well, there certainly hasn't been a good sighting in say two years, and so there's a facility in northern Nevada where they do a lot of testing. Now, when they do UFO testing, I don't know, but there is a major facility up there.
 
 There's also an increased activity down at Holloman, which seems to be just the new secret aircraft we've got. But yeah, there definitely doesn't seem to be as much testing as there used to be. Just after Bob and I started talking about this, you used to be able to go up the test site and see all kinds of weird stuff, but there just just aren't any sightings anymore.
 

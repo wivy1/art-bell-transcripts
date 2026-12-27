@@ -2866,7 +2866,7 @@ Oh, anywhere from 200 to 400 years.
 200 to 400.
 
 [02:59:54] Mike Rogers:  
-Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right right after that, and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
+Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right after that, and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
 
 [03:00:39] Art Bell:  
 Sure.

@@ -1500,7 +1500,7 @@ What law is that?
 It's it came into effect probably in the early '90s, possibly even the '80s. And it is an extension of martial law, basically, of the Western Hemisphere. Where and this this has to do also, for example, all of the scientists within NASA have signed non-disclosure agreements. So that's why scientists at NASA, you never see them at a press conference where they just get up and freely talk. All the information comes out of a press release, which is done through centralized offices, JPL or Goddard or whoever; those are the two big ones.
 
 [02:18:47] Art Bell:  
-I did have a couple of NASA guys on the show once. They never came back, though. All right, back back to the lines. You're on the air with the Wildcard Line with James McCanney. Hello. Hello, hello, hello.
+I did have a couple of NASA guys on the show once. They never came back, though. All right, back to the lines. You're on the air with the Wildcard Line with James McCanney. Hello. Hello, hello, hello.
 
 [02:19:00] Caller 7:  
 Good morning.

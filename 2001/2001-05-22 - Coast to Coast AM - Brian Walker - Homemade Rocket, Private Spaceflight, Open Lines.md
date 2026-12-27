@@ -137,7 +137,7 @@ The problem I'm having is, and I this is what I suggested: if a terrorist bombs 
 Yes,
 
 [00:25:57] Caller 2:  
-how is it possible to go back back in time and prevent that from happening? Does the car just reconstruct itself?
+how is it possible to go back in time and prevent that from happening? Does the car just reconstruct itself?
 
 [00:26:05] Art Bell:  
 No. Ah, you would prevent it from occurring, so the car would never blow up. In other words, you would see to it that it is never placed there. Perhaps you would intervene in any number of ways. You would go defuse the bomb if you were an idiot. Probably you'd try and stop the guy from putting the bomb in there in the first place.

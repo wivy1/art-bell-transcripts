@@ -2435,7 +2435,7 @@ Yeah, it's incredible, but and the new face on Mars, which you had on your show 
 Uh huh. The new world order.
 
 [02:39:50] Caller 12:  
-Yeah. It's right right in line with that. The new world order. Maybe it's just that the forces that be are afraid of spurring some kind of neo-Luddite movement or something.
+Yeah. It's right in line with that. The new world order. Maybe it's just that the forces that be are afraid of spurring some kind of neo-Luddite movement or something.
 
 [02:40:01] Art Bell:  
 All run by shadow people.

@@ -580,7 +580,7 @@ Good. This is Ken from Arkansas.
 Right.
 
 [00:53:26] Caller 12 (Ken):  
-I had a question about the standoff up up in Montana.
+I had a question about the standoff up in Montana.
 
 [00:53:32] Art Bell:  
 Where are you, by the way, in Arkansas?

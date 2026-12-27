@@ -357,7 +357,7 @@ Okay,
 But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
-Right, right, yeah, and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
+Right, right, yeah, and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together everything.
 
 It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're like over the hill. They're looking down the slope.
 

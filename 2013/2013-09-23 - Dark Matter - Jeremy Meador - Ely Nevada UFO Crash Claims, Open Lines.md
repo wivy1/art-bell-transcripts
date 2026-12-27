@@ -191,7 +191,7 @@ Well, I'm going to give you a story real quick, Art, and then I'll get more into
 Sure.
 
 [00:31:52] Jeremy Meador:  
-Well, the most detailed account of the alien bodies there was four four children. Their ages, I think, four, six, eight, and ten. Like all two years apart. Two of them were one was a brother and one was a sister, and the other two were friends. Just like they're friends. They lived at the base of a mountain right outside a town. I don't know if they want me to give away the exact name of the mountain right right away because people are going to go out to the mountain to try to find something. I'll get into that in a little bit. Well, this mountain is literally overlooking the town of Ely.
+Well, the most detailed account of the alien bodies there was four four children. Their ages, I think, four, six, eight, and ten. Like all two years apart. Two of them were one was a brother and one was a sister, and the other two were friends. Just like they're friends. They lived at the base of a mountain right outside a town. I don't know if they want me to give away the exact name of the mountain right away because people are going to go out to the mountain to try to find something. I'll get into that in a little bit. Well, this mountain is literally overlooking the town of Ely.
 
 [00:32:29] Art Bell:  
 Okay.

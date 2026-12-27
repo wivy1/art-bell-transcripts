@@ -2129,7 +2129,7 @@ I was wondering if I don't know if you're familiar with Earthship style housing.
 I am.
 
 [02:44:05] Caller 16:  
-Yes. I was wondering if Robert knew about that kind of housing. If it was say in the southern Mount Southern Rockies, like down down down in the Four Corners area. Do you think that would survive that sort of a catastrophe?
+Yes. I was wondering if Robert knew about that kind of housing. If it was say in the southern Mount Southern Rockies, like down in the Four Corners area. Do you think that would survive that sort of a catastrophe?
 
 [02:44:24] Art Bell:  
 Well, I would think that the Southwest being relatively okay, at least perhaps so, with what Robert has said, that that kind of housing might be very efficient, right?

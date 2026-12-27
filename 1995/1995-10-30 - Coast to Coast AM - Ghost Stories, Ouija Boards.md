@@ -1715,7 +1715,7 @@ Oh yeah.
 Oh man.
 
 [02:01:31] Caller 18:  
-Oh, not that bizarre actually. We were up up in the mountains, probably 20 miles from the nearest town and 10 miles from the nearest person.
+Oh, not that bizarre actually. We were up in the mountains, probably 20 miles from the nearest town and 10 miles from the nearest person.
 
 [02:01:39] Art Bell:  
 Yes.

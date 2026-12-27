@@ -3209,7 +3209,7 @@ Yeah, Art.
 Hello.
 
 [02:34:50] Caller 46:  
-Hi. Why don't we sometime have a program where we go down down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne. Well,
+Hi. Why don't we sometime have a program where we go down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne. Well,
 
 [02:35:09] Art Bell:  
 Well, yeah, but see, dear, there's. I like everything else about Harry Browne. So, what else do you want to talk about? I would vote for the guy if it weren't for those two very important critical items.

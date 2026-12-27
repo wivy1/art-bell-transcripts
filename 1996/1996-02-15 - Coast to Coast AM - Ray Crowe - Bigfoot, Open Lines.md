@@ -1332,7 +1332,7 @@ Yeah. So you know, I'm sure Larry Pratt. You know, I'm a member of his organizat
 Normally.
 
 [02:08:54] Caller 13 (Mark):  
-But the fact is, you know, he's out there beating his drum, and there are some people who resonate with that. Whether he agrees with their positions, they certainly agree with his. And when you move around around and amongst some of these groups and some of these organizations, it is just fodder for the press.
+But the fact is, you know, he's out there beating his drum, and there are some people who resonate with that. Whether he agrees with their positions, they certainly agree with his. And when you move around and amongst some of these groups and some of these organizations, it is just fodder for the press.
 
 [02:09:13] Art Bell:  
 Yeah. Well, all right then. If guilt can be established with that kind of loose association, and I consider that mighty, mighty loose.

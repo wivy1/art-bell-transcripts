@@ -1497,7 +1497,7 @@ So he told me that that the day before in their major, it's either Dallas or Hou
 Aha!
 
 [01:44:52] Caller 19 (Janey):  
-And he's mailing it to me. The oh before before I tell you the other chupacabra thing, I want to tell you that I talked to you off the air about an earthquake in May in this area.
+And he's mailing it to me. The oh before I tell you the other chupacabra thing, I want to tell you that I talked to you off the air about an earthquake in May in this area.
 
 [01:45:02] Art Bell:  
 Yes.

@@ -89,7 +89,7 @@ Yes, yeah, he believes there's natural cycles. He just thinks that this current 
 Oh, oh well, that's still very significant. I mean, if you take a natural cycle that might go to some point that we can't define right now, and then you enhance it by half with the addition of mankind, I mean that's 50% of the process. So you've got if that's what you believe.
 
 [00:10:14] Roy Spencer:  
-Oh yeah, yeah, I'm willing to admit that there's a good chance that mankind is a significant part of the warmth that we're experiencing right right now. The big question is well, there's a number of big questions.
+Oh yeah, yeah, I'm willing to admit that there's a good chance that mankind is a significant part of the warmth that we're experiencing right now. The big question is well, there's a number of big questions.
 
 [00:10:27] Art Bell:  
 Oh, there sure are.

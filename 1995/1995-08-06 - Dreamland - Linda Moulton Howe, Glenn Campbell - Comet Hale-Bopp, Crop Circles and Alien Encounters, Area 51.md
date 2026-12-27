@@ -962,7 +962,7 @@ How's that?
 Better. Go ahead.
 
 [01:16:50] Caller 3 (Scott):  
-Yeah, I wanted to ask Glenn if there's been any kind of sightings or anything seen up up in Tonopah.
+Yeah, I wanted to ask Glenn if there's been any kind of sightings or anything seen up in Tonopah.
 
 [01:16:59] Glenn Campbell:  
 There's sightings everywhere in the West. The whole question is, how do you distinguish the good ones from the bad ones?

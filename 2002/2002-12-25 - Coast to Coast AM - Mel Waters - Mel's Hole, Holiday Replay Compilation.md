@@ -572,7 +572,7 @@ I am so proud of them because if you go now,
 So your money went to the wombats, really?
 
 [00:25:11] Mel Waters:  
-The majority of it, but right right after that, then I tried to access my money. My money wasn't there. I had sent emails to my colleagues in Australia. They said my whole facility was dismantled over there.
+The majority of it, but right after that, then I tried to access my money. My money wasn't there. I had sent emails to my colleagues in Australia. They said my whole facility was dismantled over there.
 
 [00:25:23] Art Bell:  
 Oh my god!

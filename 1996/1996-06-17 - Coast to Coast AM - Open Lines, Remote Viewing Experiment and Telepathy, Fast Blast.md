@@ -4660,7 +4660,7 @@ Large.
 Yeah.
 
 [03:01:56] Caller 190:  
-Well, I'll get one to you in the mail because I only lived up up the desert from you.
+Well, I'll get one to you in the mail because I only lived up the desert from you.
 
 [03:01:59] Art Bell:  
 I'll look forward to it. Thank you. Yeah, I'm. I don't know that I'm really. I'm not fat, but I take a large T-shirt, because they shrink down a little bit when you wash them. First-time caller line, you're on the air.

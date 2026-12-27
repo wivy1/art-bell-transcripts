@@ -1306,7 +1306,7 @@ I hadn't heard that. I heard the original charter was to heat the ionosphere, no
 Right, but weather modification was one of the. In fact, they called local weather modification one of the objectives.
 
 [02:00:33] Art Bell:  
-Well, you know, I talked to Alaskans. We're on the air all over Alaska right right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
+Well, you know, I talked to Alaskans. We're on the air all over Alaska right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
 
 [02:00:50] Dr. Rod Lewis:  
 Well, there's no doubt about it, Arthur. The world, the global weather situation is changing, and I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.

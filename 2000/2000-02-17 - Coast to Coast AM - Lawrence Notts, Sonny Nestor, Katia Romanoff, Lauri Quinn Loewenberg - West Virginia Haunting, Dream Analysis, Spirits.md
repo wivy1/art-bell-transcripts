@@ -1652,7 +1652,7 @@ Give me a minute to think about that. We're at a break point here. Let me think 
 Obviously, I'm going to get away with using all my dream bumper music here. My guests are Doctor Katia and Lauri. I'm Art Bell, and we are talking about dreams. I think they're dreams. Anyway, I think I've got a good answer, and it's coming up.
 
 [01:42:19] Art Bell:  
-Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right, here's my answer to your question. Again, I'm going to refer, believe it or not, back back to last night, to the fundamentalists that I had on because there were certain things that I really agreed with them about. You no doubt recently have heard. You asked me if my attitude on death and dying has changed, and the answer I think is no, but here is what my attitude I think is. Charles Schulz just died, the man who did Peanuts.
+Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right, here's my answer to your question. Again, I'm going to refer, believe it or not, back to last night, to the fundamentalists that I had on because there were certain things that I really agreed with them about. You no doubt recently have heard. You asked me if my attitude on death and dying has changed, and the answer I think is no, but here is what my attitude I think is. Charles Schulz just died, the man who did Peanuts.
 
 [01:42:54] Katia Romanoff:  
 Right.

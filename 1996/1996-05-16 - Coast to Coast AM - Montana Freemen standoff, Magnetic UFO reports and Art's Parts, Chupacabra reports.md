@@ -2309,7 +2309,7 @@ Well, now here's your...
 If a representative of the law of the United States comes knocking on their front door, telling them to peacefully lay down their arms and go with them, and they refuse to do so.
 
 [02:40:10] Caller 39 (Kevin):  
-Okay, but now now let me ask you this: Do you know there's a case called Ashwander versus Tennessee Valley Authority? Okay, also numerous other cases. But in that case, it says that the United States has personal property. Okay.
+Okay, but now let me ask you this: Do you know there's a case called Ashwander versus Tennessee Valley Authority? Okay, also numerous other cases. But in that case, it says that the United States has personal property. Okay.
 
 [02:40:26] Caller 40 (Matt):  
 Okay.

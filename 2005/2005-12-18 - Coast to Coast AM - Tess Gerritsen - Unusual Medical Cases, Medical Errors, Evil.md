@@ -469,7 +469,7 @@ Yeah, and he - I think he was just a drug addict.
 There's really no end of material for you for writing books, is there in this field?
 
 [00:49:54] Tess Gerritsen:  
-No, there isn't. You know, right right now, I'm doing crime thrillers, but a lot of the fiction that I write about, I base it on true crime, things that have actually happened.
+No, there isn't. You know, right now, I'm doing crime thrillers, but a lot of the fiction that I write about, I base it on true crime, things that have actually happened.
 
 [00:50:05] Art Bell:  
 I did notice you kind of did cross start down that line of crime through more crime than medicine.
