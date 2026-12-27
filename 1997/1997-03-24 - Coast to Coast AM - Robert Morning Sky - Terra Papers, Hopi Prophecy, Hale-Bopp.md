@@ -785,7 +785,7 @@ It's an extreme pleasure to talk to you, sir.
 It's a pleasure to speak to you, sir.
 
 [01:42:25] Caller 3 (Robert):  
-I agree with you a hundred percent. I feel it inside of me, and what you said about respect of women-that's how I live, taking care of this beautiful planet. I'm with you a hundred percent on that. And the two quick things I'd like to mention to you, sir. Your name is quite apropos, Morning sky, because we look to the heavens in the morning to view Hale-Bopp in the morning sky.
+I agree with you a hundred percent. I feel it inside of me, and what you said about respect of women-that's how I live, taking care of this beautiful planet. I'm with you a hundred percent on that. And the two quick things I'd like to mention to you, sir. Your name is quite apropos, Morning Sky, because we look to the heavens in the morning to view Hale-Bopp in the morning sky.
 
 [01:42:51] Art Bell:  
 That's true.

@@ -1066,7 +1066,7 @@ Back now to Major Ed Dames. Major Dames, welcome back.
 Thank you.
 
 [01:19:21] Art Bell:  
-By the way, in the first hour, I don't know whether you've listened to the program, you know, over the last week or two or whatever, but I've had Kreskin on, the amazing Kreskin, and he's made an interesting prediction that there'll be the biggest UFO sighting in this century in the Nevada desert. Of course, right above my head, no doubt. The biggest UFO sighting in the century. It will be seen by hundreds, he says. And now he's going to pin it down to the date and the time. Do you think this is a foolish thing to attempt to predict, or do you think psychically it's possible?
+By the way, in the first hour, I don't know whether you've listened to the program, you know, over the last week or two or whatever, but I've had Kreskin on, the Amazing Kreskin, and he's made an interesting prediction that there'll be the biggest UFO sighting in this century in the Nevada desert. Of course, right above my head, no doubt. The biggest UFO sighting in the century. It will be seen by hundreds, he says. And now he's going to pin it down to the date and the time. Do you think this is a foolish thing to attempt to predict, or do you think psychically it's possible?
 
 [01:20:03] Edward A. Dames:  
 I think anything is possible. I think it's foolish. Yes, I think it's foolish. huh. But who am I to say?

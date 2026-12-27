@@ -802,7 +802,7 @@ Right.
 8050.
 
 [01:15:33] Art Bell:  
-Have you yet produced a morning sky effigy that people could possibly order and burn?
+Have you yet produced a Morning Sky effigy that people could possibly order and burn?
 
 [01:15:44] Art Bell:  
 Suppose that's going to be very big.
