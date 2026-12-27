@@ -2714,7 +2714,13 @@ Eric Hoffer, The True Believer. I'm an agnostic.
 You're an agnostic.
 
 [03:28:50] Caller 25:  
-Yes, sir. Uh-huh. And I believe Eric Hoffer is right. Everybody has to have a cause.
+Yes, sir.
+
+[03:28:51] Art Bell:  
+Uh-huh.
+
+[03:28:51] Caller 25:  
+And I believe Eric Hoffer is right. Everybody has to have a cause.
 
 [03:28:56] Art Bell:  
 All right. Well, that's right. West of the Rockies, you're on the air.

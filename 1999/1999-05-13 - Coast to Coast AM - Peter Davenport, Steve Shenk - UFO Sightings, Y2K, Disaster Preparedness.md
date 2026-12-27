@@ -1061,7 +1061,13 @@ You would have food.
 I've got alternative energy. I'd even have cooling. I live near Death Valley. It gets hot here in the summer.
 
 [01:35:38] Steve Shenk:  
-Right. Mm-hmm. And given that fact, what would you need cash for?
+Right.
+
+[01:35:39] Art Bell:  
+Mm-hmm.
+
+[01:35:40] Steve Shenk:  
+And given that fact, what would you need cash for?
 
 [01:35:46] Art Bell:  
 Ah, all the things that I hadn't thought of.

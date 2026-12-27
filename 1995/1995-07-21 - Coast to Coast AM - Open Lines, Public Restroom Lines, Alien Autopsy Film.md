@@ -1177,10 +1177,22 @@ How long have you been on having the show on?
 About a decade.
 
 [01:53:35] Caller 18 (Arthur):  
-About a decade. Yep. Because there used to be other shows on here. I've just started hearing your program over the last couple of weeks.
+About a decade?
+
+[01:53:36] Art Bell:  
+Yep.
+
+[01:53:36] Caller 18 (Arthur):  
+Because there used to be other shows on here. I've just started hearing your program over the last couple of weeks here.
 
 [01:53:42] Art Bell:  
-Well, that's because we're beginning to take over. Okay. We own the night. It's a slogan. Thank you very much for the call, Traskville, Maine.
+Well, that's because we're beginning to take over.
+
+[01:53:46] Caller 18 (Arthur):  
+Okay.
+
+[01:53:46] Art Bell:  
+We own the night. It's a slogan. Thank you very much for the call, Traskville, Maine.
 
 You see, it's true. You know, a lot of people who are hearing this program are doing so nearly for the first time, because we're spreading now in the east so quickly, it's really almost frightening. It's 192 affiliates, I think, right now. We're going to be celebrating 200 very quickly, and we have become the preeminent all-night show in America, simply, truthly, and pleasantly. I like it, but I don't think about it.
 

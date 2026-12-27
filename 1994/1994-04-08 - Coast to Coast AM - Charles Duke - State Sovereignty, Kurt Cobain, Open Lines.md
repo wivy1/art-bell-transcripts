@@ -771,13 +771,25 @@ A couple questions, though, and this is a fear that, and I've been doing some re
 Right.
 
 [01:12:35] Caller 7:  
-And any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the referendum on the no special rights for gays, and was knocked down as I understand it. Our state
+And any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the referendum on the no special rights for gays, and was knocked down as I understand it. Our state passed the term-
 
 [01:12:50] Charles Duke:  
 Well, not by the U.S. Supreme Court yet.
 
 [01:12:52] Caller 7:  
-Well, in our state, has passed the term limits, and we were knocked down at the federal district level. Uh huh. They've the Endangered Species Act, of course, has made mincemeat of our timber industries. We've lost our fishing industry because of treaty interpretation. The federal same federal judge Dwyer. But anyway, I don't mean to ramble on.
+Well, and our state has passed the term limits, and we were knocked down at the federal district level.
+
+[01:12:58] Charles Duke:  
+Uh huh.
+
+[01:12:59] Caller 7:  
+They've- the Endangered Species Act, of course, has made mincemeat of our timber industries. We've lost our fishing industry because of treaty interpretation. The federal same federal judge Dwyer. But anyway, I don't-
+
+[01:13:12] Charles Duke:  
+Well-
+
+[01:13:12] Caller 7:  
+Mean to ramble on.
 
 [01:13:13] Charles Duke:  
 No, you're not rambling at all. In fact, you bring up a very legitimate point. Isn't the federal government going to bring their hired guns, the courts, in to back them up?

@@ -428,10 +428,28 @@ And it shouldn't be totally dismissed. And I mean, you know, obviously because o
 All right. Let's take a couple of calls before the top of the hour, Tito, and see what people have to say. East of the Rockies, you're on the air with Tito Armstrong about the Chupacabra. Hi.
 
 [00:35:46] Caller 1:  
-Hello, Tito. Hello. With the Chupacabra, uh huh. Do you think there's any... You talked about it like being from a manifestation of from hell or something of that...
+Hello, Tito.
+
+[00:35:47] Hector Armstrong:  
+Hello.
+
+[00:35:48] Caller 1:  
+With the Chupacabra?
+
+[00:35:51] Hector Armstrong:  
+Uh huh.
+
+[00:35:52] Caller 1:  
+Do you think there's any... You talked about it like being from a manifestation of from hell or something of that effect?
 
 [00:35:57] Art Bell:  
-No, I did. Oh, you did. Yeah, I said, well, obviously a religious person is going to think this thing, the way it looks and the way it operates, is from down under, and I don't mean Australia.
+No, I did. I-
+
+[00:35:58] Caller 1:  
+Oh, you did.
+
+[00:35:59] Art Bell:  
+Yeah, I said, well, obviously a religious person is going to think this thing, the way it looks and the way it operates, is from down under, and I don't mean Australia.
 
 [00:36:10] Caller 1:  
 Yeah. Do you think there's any correlation between that and Howard Stern and Baba Booey?
