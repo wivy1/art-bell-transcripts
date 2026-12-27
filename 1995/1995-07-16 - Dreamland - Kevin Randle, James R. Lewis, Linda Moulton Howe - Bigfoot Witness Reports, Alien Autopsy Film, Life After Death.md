@@ -738,14 +738,11 @@ Yes, and and I mean, I'm sorry.
 [00:49:58] Art Bell:  
 Gee whiz!
 
-[00:49:59] Unknown Speaker 3:  
-I'm
-
-[00:50:00] James R. Lewis:  
-A
+[00:49:59] James R. Lewis:  
+I'm in the-
 
 [00:50:01] Art Bell:  
-You know that that's on the one side, but but on the other side, Doctor.
+But you know that that's on the one side, but but on the other side, Doctor.
 
 [00:50:05] James R. Lewis:  
 Yeah.
@@ -818,7 +815,7 @@ Well, I don't. A lot of the little accoutrements of magic vary across from one c
 [00:58:22] Art Bell:  
 Okay, okay, we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
 
-[00:58:35] Unknown Speaker 4 (recording):  
+[00:58:35] Unknown Speaker 3 (recording):  
 Talk 102.
 
 [00:58:43] Jim:  
@@ -1039,7 +1036,7 @@ Well, do you know? Now this is something that's very interesting. Well, then eve
 [01:13:53] Art Bell:  
 Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out in a moment.
 
-[01:14:14] Unknown Speaker 5 (recording):  
+[01:14:14] Unknown Speaker 4 (recording):  
 Talk 102.
 
 [01:16:50] Rich Draeger (recording):  
@@ -1078,10 +1075,10 @@ No, it's for this winter. Didn't you pay attention to what I just said?
 [01:17:31] Jack Craig (recording):  
 Huh? Boy, you talking to me?
 
-[01:17:32] Unknown Speaker 6 (recording):  
+[01:17:32] Unknown Speaker 5 (recording):  
 This Monday is Coats for Kids Night as the Chiefs host Burlington. Join Talk 102, the Salvation Army, Children's Hospital of Illinois, and the Peoria Chiefs in supporting this outstanding program. Remember, bring a child's coat, new or used, to the game. Coats for Kids, proudly supported by Talk 102.
 
-[01:17:48] Unknown Speaker 7:  
+[01:17:48] Unknown Speaker 6:  
 Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 30% chance of showers and thunderstorms. We'll have an overnight low of 72 degrees. Tomorrow, a 40% chance of storms. The high on Monday is expected to be around 90, and on Tuesday, partly sunny, hot and humid with a high near 95 degrees. At 8:33, it is 80 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
 [01:18:24] Unknown Speaker 2 (recording):  
@@ -1321,10 +1318,7 @@ Probably not the easiest two and a half hours you've ever done.
 Oh, no, you're a- you're- you're a very good interviewer. I've been on radio programs where I'm discussing the cult issue because I don't believe that cults brainwash people, and I get in arguments, and those kind of shows are much more draining.
 
 [01:35:52] Art Bell:  
-Uh-huh. All right, west of the Rockies, you're on the air with Dr. Lewis.
-
-[01:35:56] Art Bell:  
-Hi.
+Uh-huh. All right, west of the Rockies, you're on the air with Dr. Lewis. Hi.
 
 [01:35:58] Caller 9 (Joanne):  
 Hi, Art. This is Joanne the witch, and Fannie A. Yeah.
@@ -1345,10 +1339,10 @@ Well, that's what they say.
 Now, now, what what does that mean?
 
 [01:36:11] Caller 9 (Joanne):  
-Well, I don't.
+Well, uh-
 
 [01:36:12] Art Bell:  
-First of all, I don't care what they say. What do you say?
+I don't- first of all, I don't care what they say. What do you say?
 
 [01:36:16] Caller 9 (Joanne):  
 Oh, well, I don't put it in terms of good and bad.
@@ -1365,8 +1359,8 @@ Of course you would.
 [01:36:27] Caller 9 (Joanne):  
 I don't think in terms of white or black.
 
-[01:36:29] Unknown Speaker 8:  
-Mm.
+[01:36:29] Art Bell:  
+Mm-hmm.
 
 [01:36:30] Caller 9 (Joanne):  
 But it's a nature-worshipping religion, and that's pretty- and pretty much the basis of it. And I'd like to thank Doctor Lewis for his very positive comments about Wicca itself.
@@ -1377,14 +1371,14 @@ You're quite welcome.
 [01:36:43] Caller 9 (Joanne):  
 And I've heard about the reincarnation, and that's a big part of Wicca, also.
 
-[01:36:52] Unknown Speaker 9:  
+[01:36:52] James R. Lewis:  
 Uh-huh.
 
 [01:36:53] Caller 9 (Joanne):  
 And how much background do you have as far as the study of witchcraft in general?
 
 [01:37:02] Art Bell:  
-Good question, Debra.
+Good question. All right.
 
 [01:37:04] James R. Lewis:  
 Have you ever heard of a fellow named by the name of Aidan Kelly?

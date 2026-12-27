@@ -496,13 +496,10 @@ Yes, I do. But I see the creator not as some big daddy up in the sky, sitting on
 Do you believe man has a soul?
 
 [00:53:51] William Pierce:  
-Depends upon how you define soul. If I
-
-[00:53:55] Unknown Speaker 1:  
-Really
+Depends upon how you define soul. If I really want to-
 
 [00:53:55] Art Bell:  
-Want this, something I'll do it for you. Something that would live beyond the physical exist beyond the physical.
+Something, something, I'll do it for you. Something that would live beyond the physical or exist beyond the physical.
 
 [00:54:03] William Pierce:  
 No, no, I don't. I don't believe in ghosts. I don't believe that I or anybody else continues to be conscious and to be able to think about things and observe what's going on after his body has been destroyed.
