@@ -1742,7 +1742,7 @@ Yeah, sure. It takes a while. Takes a while.
 Yeah, and then it got to the point where I was noticing rods that he didn't see. You know, for example, the rods entering the ocean was something I picked up that he never saw.
 
 [01:50:32] Art Bell:  
-Oh no! Listen, I understand the process. I was a 911 operator, and in that job you had to be able to take phone calls from the public. You had to control about oh I don't know as many as fifteen or twenty police cars at any given time. Know where each one is, what it's doing. You had to dispatch them, do everything. It was a lot of multitasking.
+Oh no! Listen, I understand the process. I was a 911 operator, and in that job you had to be able to take phone calls from the public. You had to control about oh I don't know as many as 15 or 20 police cars at any given time. Know where each one is, what it's doing. You had to dispatch them, do everything. It was a lot of multitasking.
 
 [01:50:57] James A. Peters:  
 Right.

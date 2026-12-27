@@ -232,7 +232,7 @@ But the rest of it is cause. The loss is caused by our body having to take huge 
 Right.
 
 [00:23:29] Lorraine Day:  
-Caffeine is a diuretic. It takes twice as much water out of your body as comes in with the drink. I was a big coffee drinker. I drank soda all the time. I was up all night, so I was drinking coffee. So I dehydrated my body. I figured out that I was 18 years behind in my water drinking. I still drink sixteen to twenty glasses of water a day.
+Caffeine is a diuretic. It takes twice as much water out of your body as comes in with the drink. I was a big coffee drinker. I drank soda all the time. I was up all night, so I was drinking coffee. So I dehydrated my body. I figured out that I was 18 years behind in my water drinking. I still drink 16 to 20 glasses of water a day.
 
 [00:23:53] Art Bell:  
 And try to catch up. And that flushes your system.
@@ -697,7 +697,7 @@ It's in a way. I mean, everything. When you see something grow in the ground, it
 All right, here's a minor complaint, aren't a problem. Eight glasses of water a day translates into a life spent in the bathroom. I've tried it. Frankly, I have better things to do with my time. I do not ingest any type of diuretic caffeine, etc. Eat any junk food or any meat. I have a perfectly healthy diet lifestyle. If she is right, how do we tolerate the constantly full bladder and disruption?
 
 [00:55:41] Lorraine Day:  
-Well, actually, when you first start drinking water, your body isn't able to handle it as well, and you will spend more time in the bathroom. But I frequently go three hours without going to the bathroom now, and I drink sixteen to twenty glasses a day. So you get more able to tolerate it as your cells that are so dehydrated take up this water. Your bladder cells seem to become more functional, so you can stand this better.
+Well, actually, when you first start drinking water, your body isn't able to handle it as well, and you will spend more time in the bathroom. But I frequently go three hours without going to the bathroom now, and I drink 16 to 20 glasses a day. So you get more able to tolerate it as your cells that are so dehydrated take up this water. Your bladder cells seem to become more functional, so you can stand this better.
 
 [00:56:10] Art Bell:  
 All right. We have more hospitals and more doctors and more dentists and more insane asylums than any country in the world, and we don't have enough. Something is radically wrong.

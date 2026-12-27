@@ -890,7 +890,7 @@ Yeah, and that's the only experience I've ever had with anything like that. But 
 All right, appreciate it. Thank you. There's just another report. There are so many of them, George. I wonder really too how many there are. We hear you know, people call this program like this, where nobody's going to laugh at them. But I would think that the great majority of UFO reports, or even abductions or experiences of that sort, would be not reported.
 
 [01:22:46] George Knapp:  
-I think the figure is nine out of ten. It's an interesting dichotomy that even ufologists will admit that nine out of ten UFO sightings are probably misidentifications of explainable phenomenon. But it's also true that nine out of ten UFOs are never reported at all, and the simple fact is that there's no one to report them to.
+I think the figure is nine out of ten. It's an interesting dichotomy that even ufologists will admit that 9 out of 10 UFO sightings are probably misidentifications of explainable phenomenon. But it's also true that 9 out of 10 UFOs are never reported at all, and the simple fact is that there's no one to report them to.
 
 Of course, UFO organizations will take those reports, but the vast majority of people, even here in America, are not part of those organizations. They wouldn't know how to contact one if they wanted to. Police agencies don't take the reports. The Air Force claims that it's stopped in 1969 taking reports. So you can call your airport and they'll keep you on the line to find out if you're a nut, but they don't take down the information. So it's just in essence, most of that information is lost forever.
 

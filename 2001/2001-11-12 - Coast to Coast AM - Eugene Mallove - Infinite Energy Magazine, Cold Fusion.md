@@ -329,7 +329,7 @@ All right. I wanted to comment on the show last night, actually.
 Okay. And that was with Ian Punnett.
 
 [00:32:48] Caller 8 (Elizabeth):  
-Yeah. I wanted to comment on the fact that I don't really think that the Catholic Church is really going to give anything that's really true to life to of the Dead Sea Scrolls, and that someone had snuck into the Vatican, and he was really fluent in like twelve to twenty languages, and he transcribed the Dead Sea Scrolls. And if your listeners aren't aware of the Essene Gospel of Peace, and there's like a whole slew of books written by Edmund Bourke. I'm going to pronounce his name wrong, but Siskil. All the scrolls have already been transcribed. It was kind of interesting hearing to what the guy said last night.
+Yeah. I wanted to comment on the fact that I don't really think that the Catholic Church is really going to give anything that's really true to life to of the Dead Sea Scrolls, and that someone had snuck into the Vatican, and he was really fluent in like 12 to 20 languages, and he transcribed the Dead Sea Scrolls. And if your listeners aren't aware of the Essene Gospel of Peace, and there's like a whole slew of books written by Edmund Bourke. I'm going to pronounce his name wrong, but Siskil. All the scrolls have already been transcribed. It was kind of interesting hearing to what the guy said last night.
 
 I should have called in, but
 

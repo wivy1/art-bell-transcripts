@@ -694,7 +694,7 @@ Yeah, one of the things that we've been looking at, and this is just a hypothesi
 Oh yes, sure.
 
 [00:50:19] Colm A. Kelleher:  
-Which are very, very similar to some of the descriptions that we've been getting. In other words, they usually manifest as twelve to fifteen lights that appear to travel in formation, and they've been seen probably four times in the last year over Rockford, Illinois. Now we did a bit of background check. In fact, quite a lot of background checking on the second, the penultimate incident that was reported, and we found that a couple of the eyewitnesses mentioned that they actually saw burning garbage bags dropping from the same area in Rockford, Illinois, where these objects were seen.
+Which are very, very similar to some of the descriptions that we've been getting. In other words, they usually manifest as 12 to 15 lights that appear to travel in formation, and they've been seen probably four times in the last year over Rockford, Illinois. Now we did a bit of background check. In fact, quite a lot of background checking on the second, the penultimate incident that was reported, and we found that a couple of the eyewitnesses mentioned that they actually saw burning garbage bags dropping from the same area in Rockford, Illinois, where these objects were seen.
 
 [00:51:03] Art Bell:  
 Burning garbage bags.

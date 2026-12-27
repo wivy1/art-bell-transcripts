@@ -523,7 +523,7 @@ We put reasonably discreet ads in some of the better adult magazines, and also o
 How's the market? I mean, are sales brisk?
 
 [00:47:42] Caller 5:  
-They're very consistent. I would say that each week we sell between fifteen and twenty-five units, and we're so confident about the quality of the product,
+They're very consistent. I would say that each week we sell between 15 and 25 units, and we're so confident about the quality of the product,
 
 [00:47:55] Art Bell:  
 Yes,
@@ -3505,7 +3505,7 @@ Yeah.
 Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said, "You've still got your radio on." I got it off. You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
 
 [02:46:36] Caller 30:  
-You know, there's a bunch of designs. There's like eight or ten designs for the as a vapor carburetor or a hundred mile carburetor. But I got one that's running on an engine. If you'd like to see it.
+You know, there's a bunch of designs. There's like 8 or 10 designs for the as a vapor carburetor or a hundred mile carburetor. But I got one that's running on an engine. If you'd like to see it.
 
 [02:46:48] Art Bell:  
 Where?

@@ -1856,7 +1856,7 @@ Issues here.
 My question still stands: Is there any area of danger, or anything you've, you know, as you've thought about it over all these years, been concerned about?
 
 [01:38:13] James Cox:  
-I've never had a rotor blown off, and incidentally, I have built fifty, sixty oscillators, right, and two dozen, almost twenty-four thrust models over the last 30 years of active investigation. And you've never, never, never once have has a rotor been thrown off the axle.
+I've never had a rotor blown off, and incidentally, I have built 50, 60 oscillators, right, and two dozen, almost twenty-four thrust models over the last 30 years of active investigation. And you've never, never, never once have has a rotor been thrown off the axle.
 
 [01:38:36] Art Bell:  
 That's a pretty good record.

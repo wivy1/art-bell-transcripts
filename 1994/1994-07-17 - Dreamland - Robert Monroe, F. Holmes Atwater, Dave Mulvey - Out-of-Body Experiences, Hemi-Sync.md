@@ -392,7 +392,7 @@ All right. The situation has kind of progressed from there, and now we are able 
 Wow, wow! Now that's quite a line of research to be following. How are you able to? And I'm really wandering around here because I don't know what I'm. I really don't know what I'm talking about. I'm so excuse the ignorance, but how are you able to map, for example, somebody with a great computer talent, or somebody who's a concert pianist, and what differences are you able to note between that individual and anybody else?
 
 [00:39:10] F. Holmes Atwater:  
-Yes, that's ongoing research. What we try to get them to do is to perform their talent while being mapped, while being recorded. We would record a baseline recording when they're not performing their particular art, and then make a recording while they're performing their art. And if we can get five, six, twelve pianists that can play the piano just exquisitely, and we notice a commonality between that pattern that differs from the general population, while they do that, then we have identified a specific state of consciousness that would enhance being a concert pianist.
+Yes, that's ongoing research. What we try to get them to do is to perform their talent while being mapped, while being recorded. We would record a baseline recording when they're not performing their particular art, and then make a recording while they're performing their art. And if we can get 5, 6, 12 pianists that can play the piano just exquisitely, and we notice a commonality between that pattern that differs from the general population, while they do that, then we have identified a specific state of consciousness that would enhance being a concert pianist.
 
 [00:39:53] Art Bell:  
 And you have documented this

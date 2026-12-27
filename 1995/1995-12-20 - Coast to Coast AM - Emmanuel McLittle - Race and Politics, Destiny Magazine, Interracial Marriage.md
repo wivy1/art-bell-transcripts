@@ -36,7 +36,7 @@ Well, I don't know why. I, I, sat as a young boy in what I didn't know at the ti
 What was your home like, life?
 
 [00:05:54] Emmanuel McLittle:  
-Very large family, twelve, fourteen brothers and sisters.
+Very large family, 12, 14 brothers and sisters.
 
 [00:05:57] Art Bell:  
 Oh my!

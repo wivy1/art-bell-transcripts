@@ -302,7 +302,7 @@ Yeah, we'll sort of bear with it for now. Hopefully,
 Yeah.
 
 [00:33:27] Art Bell:  
-Hopefully it'll be okay. At any rate, Moira, to continue, you, I have said this. I've looked at mankind sociologically because I do the news. You know, I see the news every day. I've got to study the news for what I do, and I have seen a steady, not just a decline, Moira, but an acceleration of decline in social behavior, in our economic world, in our political world. We're about to send thirty, thirty-five thousand U.S. troops over to what I consider to be hell, and it's just-it's-it's what I-I-I've as a general observer, I've called it the quickening. Events appeared to be accelerating.
+Hopefully it'll be okay. At any rate, Moira, to continue, you, I have said this. I've looked at mankind sociologically because I do the news. You know, I see the news every day. I've got to study the news for what I do, and I have seen a steady, not just a decline, Moira, but an acceleration of decline in social behavior, in our economic world, in our political world. We're about to send 30, 35 thousand U.S. troops over to what I consider to be hell, and it's just-it's-it's what I-I-I've as a general observer, I've called it the quickening. Events appeared to be accelerating.
 
 [00:34:18] Moira Timms:  
 Yes.

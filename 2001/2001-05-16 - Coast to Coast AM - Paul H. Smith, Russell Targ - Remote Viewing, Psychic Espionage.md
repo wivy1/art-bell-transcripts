@@ -525,7 +525,7 @@ So we can measure scientifically and quantify the effect, but we still have no i
 No, we'd say it's not electromagnetic energy. Physicists who think about this often go back to the idea that we're in fact not separate from one another in consciousness, that we live in a non-local world, that because distance doesn't matter that as Paul and I have done remote viewing across the room and across the world with equal efficacy. So this does not look like an energetic ability, that it does not look like energy transfer, electromagnetic waves are involved. What it looks more like is that, again, what the Buddhists would say is that in consciousness there is only one of us here, and we all reside in bodies. I have a body, and you have a body, and that makes us feel that we're separate, but in consciousness there is an aspect of us that's not separate, and it's this coherence, this non-local connection. Although it sounds like metaphysics, it's the physical description that is the very best fit for the data we have.
 
 [00:52:42] Art Bell:  
-Well, it is metaphysics to the degree that we can't quantify it, we can't prove it, right? So we're imagining this to be so. Modern theoretical physicists are talking about as many as ten or eleven different dimensions.
+Well, it is metaphysics to the degree that we can't quantify it, we can't prove it, right? So we're imagining this to be so. Modern theoretical physicists are talking about as many as 10 or 11 different dimensions.
 
 [00:52:58] Russell Targ:  
 The dimensions they talk about are dimensions used to explain string theory.

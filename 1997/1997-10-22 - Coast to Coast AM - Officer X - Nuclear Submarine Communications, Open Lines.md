@@ -485,7 +485,7 @@ If the Koreans decided they wanted to come rushing across the DMZ, and that's a 
 Yeah.
 
 [00:49:52] Art Bell:  
-I would think that with forty or fifty thousand U.S. troops in South Korea, there would be some quick thought about the use, a limited use of nuclear weapons. Of course, with some concern about China becoming involved.
+I would think that with 40 or 50 thousand U.S. troops in South Korea, there would be some quick thought about the use, a limited use of nuclear weapons. Of course, with some concern about China becoming involved.
 
 [00:50:09] Officer X:  
 Right.
@@ -553,7 +553,7 @@ I think they do. I think that you know, I think that military leaders and politi
 The one constant throughout all of history is human nature. When all the senators got together in Rome and decided they would kill Caesar. That was politics. That was men who wanted to be powerful, acting together, and basically, nothing has changed since then. You know, politics is still politics, and men still want to be powerful, and men will still do desperate things to become powerful. And people shouldn't forget that. You know, that's kind of what I'm trying to get across is that unfortunately, there you know there are people in the military who were trying to advance their own career by you know expressing these kind of outrageous theories of war because it got them noticed, it got them attention, and it helped advance their career. But if that kind of thinking grows and becomes the norm, you know, then all of a sudden, if there ever is an invasion in Korea, you know, perhaps you have a commander on the ground who, you know, thinks about using a nuclear weapon.
 
 [00:58:36] Art Bell:  
-Well, let us discuss the philosophical implications of that for a moment. I can almost understand the limited use of a nuclear weapon in that case. For example, if you had a half a million North Koreans crossing the border, probably slaughtering forty or fifty thousand Americans and untold numbers of South Koreans, it wouldn't be an easy choice. In other words, do you sacrifice those forty to fifty thousand Americans' lives, or do you use a weapon that will end a conflict right there and then, and save their lives?
+Well, let us discuss the philosophical implications of that for a moment. I can almost understand the limited use of a nuclear weapon in that case. For example, if you had a half a million North Koreans crossing the border, probably slaughtering 40 or 50 thousand Americans and untold numbers of South Koreans, it wouldn't be an easy choice. In other words, do you sacrifice those 40 to 50 thousand Americans' lives, or do you use a weapon that will end a conflict right there and then, and save their lives?
 
 [00:59:17] Officer X:  
 Right, and I mean those are kind of advanced, you know, military tactical type discussions, and obviously philosophical discussions. And that's, you know, I think every individual has to kind of figure out where they stand. You know, obviously where I stood was that I think that's ludicrous. I think that using one, unfortunately, there's another axiom, kind of like MAD, that basically says use them or lose them, and you hear that a lot in the military. In other words, if somebody launches a nuclear weapon and I don't use mine, the next nuclear weapon launched may be launched at my launch sites or at my submarine or at my whatever.

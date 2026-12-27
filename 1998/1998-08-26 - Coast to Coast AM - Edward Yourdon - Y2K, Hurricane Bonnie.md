@@ -740,7 +740,7 @@ All right. Well, then hold on because I love just hanging people up while I'm st
 This is Coast to Coast AM from the Kingdom of Nye. I'm going to change the order of things. Sure, but that's real selfish on my part. Ed, I asked you a question about cars before the break, and I guess I asked the wrong question. I said, "Will our cars start?" And so I'll ask it again and be wrong again. Will our cars start on January 1st?
 
 [01:21:12] Edward Yourdon:  
-Well, the simple answer is probably yes. But I want you to think about several other things because you face the same issue with cars as you do with any other appliance or device or product or service. The first question you need to think about is who should such a question be aimed at? Not me. I'm not going to be around on January 1st if the answer I give you turns out to be wrong. And if you think about it, there are let's say ten or twenty different automobile companies, each of whom has ten or twenty models, which they've been producing for 10 or 20 years.
+Well, the simple answer is probably yes. But I want you to think about several other things because you face the same issue with cars as you do with any other appliance or device or product or service. The first question you need to think about is who should such a question be aimed at? Not me. I'm not going to be around on January 1st if the answer I give you turns out to be wrong. And if you think about it, there are let's say 10 or 20 different automobile companies, each of whom has 10 or 20 models, which they've been producing for 10 or 20 years.
 
 [01:21:49] Art Bell:  
 Right.

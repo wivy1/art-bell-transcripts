@@ -1457,7 +1457,7 @@ There are different theories and categories for phenomena, and one suggests disc
 True.
 
 [02:26:42] Barry Taff:  
-True. And I mean, you know, when you talk about different dimensions, they're like what nine or eleven dimensions, but they're like infinite variations on a common theme, and most of them physical objects as we know them could not exist in.
+True. And I mean, you know, when you talk about different dimensions, they're like what 9 or 11 dimensions, but they're like infinite variations on a common theme, and most of them physical objects as we know them could not exist in.
 
 [02:26:55] Art Bell:  
 All right. Tomorrow night, I'm going to have a guest, a theoretical physicist named Michio Kaku, Dr. Kaku, who teaches at New York City University, and he is completely convinced there are a minimum of ten dimensions. I mean, the best minds in our nation right now are beginning to conclude that there are many dimensions. So this is beginning to be conventional thinking in a lot of circles, not really fringy stuff. And I guess that's why I'm moving toward beginning to conclude whether it's UFOs or a lot of the activity you're talking about, we are talking about dimensional, either travelers or little portals that occasionally open that account for all these weird things, or that are intentionally opened. Who knows?

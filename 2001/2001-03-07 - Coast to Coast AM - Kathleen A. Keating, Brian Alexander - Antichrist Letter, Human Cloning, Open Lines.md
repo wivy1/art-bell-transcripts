@@ -911,7 +911,7 @@ Per donation cycle.
 Wow!
 
 [00:58:55] Brian Alexander:  
-And you get, you know, five to ten eggs out of one cycle.
+And you get, you know, 5 to 10 eggs out of one cycle.
 
 [00:59:00] Art Bell:  
 Oh my gosh! Do you have anything to say about that? I mean, is cloning going to be a really big business? Apparently, it is.

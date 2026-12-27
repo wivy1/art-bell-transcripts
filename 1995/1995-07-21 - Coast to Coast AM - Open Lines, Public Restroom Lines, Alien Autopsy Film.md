@@ -1672,7 +1672,7 @@ Oh, are they?
 Oh, come on now. Would I write a book with-
 
 [02:16:53] Caller 24 (Jim):  
-I know. I a lady that lives next door to me. She got about fifteen or twenty cats.
+I know. I a lady that lives next door to me. She got about 15 or 20 cats.
 
 [02:16:58] Art Bell:  
 Yeah.

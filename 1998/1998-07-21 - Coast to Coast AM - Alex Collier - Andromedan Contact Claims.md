@@ -889,7 +889,7 @@ When you're talking about densities, are you talking about dimensions?
 Yes, sir. Yes, sir. Okay. We're saying the same thing, but we use different expressions.
 
 [01:10:29] Art Bell:  
-Okay, I just want to be sure. Doctor Kaku theorizes ten or eleven dimensions or more.
+Okay, I just want to be sure. Doctor Kaku theorizes 10 or 11 dimensions or more.
 
 [01:10:36] Alex Collier:  
 The Andromedans said that there have been eleven, and as of March 23rd, 1994, a energy frequency which contains sound and color and space started permeating from all the black holes on that date in our linear time.

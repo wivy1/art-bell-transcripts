@@ -2305,13 +2305,13 @@ Well. People need to look to the National Space Science Data Center. They need t
 Right,
 
 [01:56:44] Richard C. Hoagland:  
-In sequence. What you want ideally is to request order eight by ten negatives,
+In sequence. What you want ideally is to request order 8 by 10 negatives,
 
 [01:56:51] Art Bell:  
-Eight by ten negatives,
+8 by 10 negatives,
 
 [01:56:52] Richard C. Hoagland:  
-Eight by ten negatives. Now, computer persons pay very careful attention. You want to go to a local photographic supply facility, good photolab, photo shop. If you have a friend with a darkroom, you're in clover.
+8 by 10 negatives. Now, computer persons pay very careful attention. You want to go to a local photographic supply facility, good photolab, photo shop. If you have a friend with a darkroom, you're in clover.
 
 You want to make sectional enlargements of your negatives into very large prints. We've been using 20-by-24 print enlargements. Okay.
 

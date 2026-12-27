@@ -1036,7 +1036,7 @@ Spontaneous remission, but remember, this is an infant with an incredible immune
 Precisely, which goes back to the question of what's different between their immune system and ours. Number one, and the second thing to bring up, and I know we're going to break here.
 
 [01:14:23] Art Bell:  
-No, we're okay. I want to hear one thing, then you can continue. What about Bangkok? What about Thailand? I'm aware of these statistics. There are that about eight out of ten prostitutes are HIV positive.
+No, we're okay. I want to hear one thing, then you can continue. What about Bangkok? What about Thailand? I'm aware of these statistics. There are that about 8 out of 10 prostitutes are HIV positive.
 
 [01:14:38] Gregg Braden:  
 Right.

@@ -1783,7 +1783,7 @@ Indeed. I just thought maybe he might have heard something about it. Good story.
 Well, thank you. Yes, thank you. All right. Any final words for all the people out there who probably say this guy is a crackpot?
 
 [01:50:13] Loren Coleman:  
-Well, I think the evidence speaks for itself, and we're turning up, you know, ten to twenty new mammals a year, and we have to just keep looking.
+Well, I think the evidence speaks for itself, and we're turning up, you know, 10 to 20 new mammals a year, and we have to just keep looking.
 
 [01:50:24] Art Bell:  
 I appreciate your being here. I appreciate your expert testimony, Loren, and we'll have you back because we're always bumping into new, weird things here.

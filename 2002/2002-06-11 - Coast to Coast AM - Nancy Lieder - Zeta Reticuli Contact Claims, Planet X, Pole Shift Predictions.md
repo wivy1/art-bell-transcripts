@@ -533,7 +533,7 @@ Very huge heads. The top of the head is a little lighter than the rest of the bo
 Well, perhaps that's subjective. I mean, you have DNA, so you're probably partisan, huh?
 
 [00:49:13] Nancy Lieder:  
-Well, I've known them for a long, long time, and I'm sure. I don't know if you believe in reincarnation or not, but I'm sure that I knew before I was born that I was to have this role potentially. The Zetas have said that nineteen out of twenty contactees who have volunteered to do a service actually come through and you know make it.
+Well, I've known them for a long, long time, and I'm sure. I don't know if you believe in reincarnation or not, but I'm sure that I knew before I was born that I was to have this role potentially. The Zetas have said that 19 out of 20 contactees who have volunteered to do a service actually come through and you know make it.
 
 [00:49:35] Art Bell:  
 I actually lean toward reincarnation.

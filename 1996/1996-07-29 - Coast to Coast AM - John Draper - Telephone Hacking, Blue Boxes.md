@@ -4402,7 +4402,7 @@ Oh, found it easily.
 Yeah. Okay.
 
 [02:39:11] John Draper:  
-And so, yeah, I got myself listed in about fifteen or twenty different databases.
+And so, yeah, I got myself listed in about 15 or 20 different databases.
 
 [02:39:17] Caller 28 (Commander Keyboard):  
 Yeah. So you're the crunch man. Yeah. Right on.

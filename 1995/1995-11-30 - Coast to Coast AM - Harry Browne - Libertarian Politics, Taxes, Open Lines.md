@@ -347,7 +347,7 @@ You're absolutely right, but nine out-
 But we are losing the battle politically.
 
 [00:51:47] Art Bell:  
-You're absolutely right, but nine out of ten incumbents are returned time and time again.
+You're absolutely right, but 9 out of 10 incumbents are returned time and time again.
 
 [00:51:51] Harry Browne:  
 Yes, of course, because everything is to their advantage. They have free franking privileges. They send out re-election literature disguised as monthly reports for their constituents. They have all the largesse of the federal government to bestow upon their number one donors in their districts and so forth. Everything is in their favor, which is one reason you need term limits. But the point is that the American people recognize that government doesn't work and they are ready to cut it. But politically, we are continuing to lose because the two parties in Washington are still arguing not about how much government should be cut, but at what rate government should continue to grow?

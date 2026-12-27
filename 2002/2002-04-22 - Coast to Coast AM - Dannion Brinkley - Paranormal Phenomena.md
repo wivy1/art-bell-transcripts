@@ -3741,7 +3741,7 @@ This crap will kill you, son.
 Yeah. Well, my wife damn near died from it.
 
 [03:47:46] Dannion Brinkley:  
-Oh no, it'll kill you. And I take thirty, twenty-five, twenty, twenty-five, thirty milligrams.
+Oh no, it'll kill you. And I take 30, 25, 20, 25, 30 milligrams.
 
 [03:47:51] Caller 26 (Ed):  
 Yeah.

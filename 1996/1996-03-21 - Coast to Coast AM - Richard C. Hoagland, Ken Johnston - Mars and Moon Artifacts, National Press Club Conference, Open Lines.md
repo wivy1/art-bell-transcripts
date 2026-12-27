@@ -49,7 +49,7 @@ Wrong
 Worldwide coverage everywhere else in the world, but here people were searching frantically. C-SPAN, CNN, I guess ABC did give you some coverage.
 
 [00:05:51] Richard C. Hoagland:  
-Well, the coverage is very intriguing because you're getting a lot of conflicting reports that don't square with our reports. We had, as I said, you know there were like fifteen to sixteen, eighteen cameras, something like that. You know you couldn't see the back because of the number of cameras. C-SPAN did show up at ten thirty. C-SPAN put in an appearance.
+Well, the coverage is very intriguing because you're getting a lot of conflicting reports that don't square with our reports. We had, as I said, you know there were like 15 to 16, 18 cameras, something like that. You know you couldn't see the back because of the number of cameras. C-SPAN did show up at ten thirty. C-SPAN put in an appearance.
 
 [00:06:12] Art Bell:  
 All right. Well, I was getting all kinds of reports about C-SPAN. C-SPAN said, "Well, we didn't cover it." Then they said, "We did cover it, but we're not going to broadcast it." This is what they were telling people.

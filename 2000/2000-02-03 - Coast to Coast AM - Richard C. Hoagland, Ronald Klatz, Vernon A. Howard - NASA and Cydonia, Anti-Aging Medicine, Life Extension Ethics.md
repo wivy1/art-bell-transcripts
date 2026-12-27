@@ -98,7 +98,7 @@ That's when it was published. I've been at this for 17 years, almost 20 years. I
 All the while, NASA hissing and holding their hands in front of their eyes and-
 
 [00:07:07] Richard C. Hoagland:  
-You know where that story came from? I mean, just in case people think that's apocryphal, that is an actual bona fide story. It came to me from Dr. David Webb, who was a friend and colleague and a member of President Reagan's Space Commission in the mid 1980s. He was at a meeting on the Hill for joint Mars missions at which Sagan, and Friedman and some others were going to be testifying in front of Senator Matsunaga at one of the committee sessions, and during the break, Tom Rutenberg, who was one of our colleagues from the University of California, had the pictures with him because you know we never went anywhere without these big eleven by fourteen glossies of the Cydonia imagery.
+You know where that story came from? I mean, just in case people think that's apocryphal, that is an actual bona fide story. It came to me from Dr. David Webb, who was a friend and colleague and a member of President Reagan's Space Commission in the mid 1980s. He was at a meeting on the Hill for joint Mars missions at which Sagan, and Friedman and some others were going to be testifying in front of Senator Matsunaga at one of the committee sessions, and during the break, Tom Rutenberg, who was one of our colleagues from the University of California, had the pictures with him because you know we never went anywhere without these big 11 by 14 glossies of the Cydonia imagery.
 
 [00:07:50] Art Bell:  
 Sure.

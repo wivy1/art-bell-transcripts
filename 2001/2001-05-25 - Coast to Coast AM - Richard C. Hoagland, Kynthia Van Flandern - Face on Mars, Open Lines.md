@@ -380,7 +380,7 @@ All right, it was literally spending about at that point what 10 years working o
 Uh-huh.
 
 [00:37:49] Richard C. Hoagland:  
-And the more I looked at it, and the more I, you know, in those days we didn't have computers. Remember, this is back in the dark ages. And I remember literally sitting in a driveway in Washington D.C. in Mark's car when he prepared some very high resolution eight by fourteen or eleven by fourteen glossies for me.
+And the more I looked at it, and the more I, you know, in those days we didn't have computers. Remember, this is back in the dark ages. And I remember literally sitting in a driveway in Washington D.C. in Mark's car when he prepared some very high resolution 8 by 14 or 11 by 14 glossies for me.
 
 [00:38:09] Art Bell:  
 Right.

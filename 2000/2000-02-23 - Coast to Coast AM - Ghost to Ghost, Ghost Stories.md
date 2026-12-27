@@ -2020,7 +2020,7 @@ It mentions down here. I've come to. I got like 17, 18 pages of material. And th
 Have you considered cutting and running and screaming?
 
 [01:46:42] Caller 16:  
-Ah, actually, when it was happening, I got totally enthralled with it. I began to get more and more interested in staying on the computer for longer, longer periods, asking it direct questions and having it respond to me. I have close to seventeen, eighteen teenagers that are direct witnesses, and about five or six adults that I've allowed.
+Ah, actually, when it was happening, I got totally enthralled with it. I began to get more and more interested in staying on the computer for longer, longer periods, asking it direct questions and having it respond to me. I have close to 17, 18 teenagers that are direct witnesses, and about five or six adults that I've allowed.
 
 [01:47:04] Art Bell:  
 Good Lord, sir! Aren't you a little concerned with what you're communicating with and what it's saying?

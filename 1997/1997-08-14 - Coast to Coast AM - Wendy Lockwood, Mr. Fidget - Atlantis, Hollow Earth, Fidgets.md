@@ -791,7 +791,7 @@ Yes, one of my beliefs is that all religions are stepping stones to one God.
 That's true, and they all have the same exact roots, the same teaching roots, and that's where we're going to find truth. Is go back to the roots, and we'll find that they teach exactly the same thing. Jesus was not a Christian.
 
 [00:54:24] Caller 4 (Mickey):  
-And then I also understand. Well, yes, I also understand that there are either nine or twelve monks in Tibet that are supposed to be the prophets that know everything that there is.
+And then I also understand. Well, yes, I also understand that there are either 9 or 12 monks in Tibet that are supposed to be the prophets that know everything that there is.
 
 [00:54:36] Wendy Lockwood:  
 Well, there's a lot more than that, really.

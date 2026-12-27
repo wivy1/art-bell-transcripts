@@ -1253,7 +1253,7 @@ Almost certainly. As a matter of fact, I understand in England the same technolo
 Right.
 
 [02:01:41] Ronald Klatz:  
-The problem with women is women obviously, you know, ovulate one egg at a time, and even under the pressure of ovulatory drugs, you can only harvest maybe five or ten eggs at most at a time.
+The problem with women is women obviously, you know, ovulate one egg at a time, and even under the pressure of ovulatory drugs, you can only harvest maybe 5 or 10 eggs at most at a time.
 
 [02:01:55] Art Bell:  
 Which accounted for the seven seven year twin episode the other day.

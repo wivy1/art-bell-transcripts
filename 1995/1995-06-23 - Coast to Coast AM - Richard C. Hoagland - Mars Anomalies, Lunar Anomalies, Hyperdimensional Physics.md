@@ -3343,7 +3343,7 @@ Translation: Neil Armstrong, the first American to land on the moon, is comparin
 They repeat what they're told.
 
 [02:57:19] Richard C. Hoagland:  
-At the end of this short speech, which is only maybe twenty, thirty lines longer, he said that there are secrets, you know, on the moon for those that can remove one of truth's protective layers.
+At the end of this short speech, which is only maybe 20, 30 lines longer, he said that there are secrets, you know, on the moon for those that can remove one of truth's protective layers.
 
 [02:57:32] Art Bell:  
 That's exactly right. There are

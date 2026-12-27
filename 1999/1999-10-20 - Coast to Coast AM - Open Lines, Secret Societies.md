@@ -1238,7 +1238,7 @@ You expect, of course, because that's all they're going to get anyway.
 Right. I got you.
 
 [01:10:39] Caller 8:  
-They're not going to get any information. I mean, even their fathers and people that have, they've had five, ten generations down the line as a Mason. They're not going to get the information from the Knights Templar. They are just another society that they've got to rely on to keep the interest or to keep the infrastructure of their society alive.
+They're not going to get any information. I mean, even their fathers and people that have, they've had 5, 10 generations down the line as a Mason. They're not going to get the information from the Knights Templar. They are just another society that they've got to rely on to keep the interest or to keep the infrastructure of their society alive.
 
 [01:10:59] Art Bell:  
 Have you ever talked with anybody from the Snake or the Dragon?

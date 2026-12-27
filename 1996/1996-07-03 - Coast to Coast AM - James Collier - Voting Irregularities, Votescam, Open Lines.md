@@ -503,7 +503,7 @@ Right, and then they put these things in metal boxes, the thousand cards, and th
 Right
 
 [00:33:13] James Collier:  
-Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like twenty, thirty seals, appear on the table. And so we asked the lady in the video. We said, "Well, if if the seal's broken,
+Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like 20, 30 seals, appear on the table. And so we asked the lady in the video. We said, "Well, if if the seal's broken,
 
 [00:33:47] Art Bell:  
 Yes,
@@ -2480,7 +2480,7 @@ People lie,
 Terribly. There's a whole report in there and done by scientific a university how people lie, and then we point out the exit polls in New Hampshire where Bush against Dole, Bush was losing in in '88, 9% according to Roper and everybody else Gallup in in that election he wins it by nine points an eighteen point turnaround in six hours. Okay, what
 
 [01:53:51] Art Bell:  
-Do you think about the current polling showing Clinton somewhere between fifteen and seventeen points ahead?
+Do you think about the current polling showing Clinton somewhere between 15 and 17 points ahead?
 
 [01:53:59] James Collier:  
 I don't know because I tell you Dole is such a wuss that it's probably true. I mean, I don't think they have to rig that election, but I don't know. I have no idea. East of the one who would have won would have been Buchanan, and they know it.

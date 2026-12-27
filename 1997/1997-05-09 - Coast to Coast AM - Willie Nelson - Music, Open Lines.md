@@ -1785,7 +1785,7 @@ Yeah, we mentioned the date earlier, but I'm glad to mention it again. It's Octo
 And who all's appearing with you there?
 
 [01:25:17] Willie Nelson:  
-Well, there'll be the regulars: me and John Mellencamp and Neil Young and John Conley, and then whoever else we can, you know, get to come there. And we usually have thirty, forty, fifty acts that are glad to come because everybody knows the problems and the situation, and everybody's eager to help. We've never had any problem getting people to play Farm Aid.
+Well, there'll be the regulars: me and John Mellencamp and Neil Young and John Conley, and then whoever else we can, you know, get to come there. And we usually have 30, 40, 50 acts that are glad to come because everybody knows the problems and the situation, and everybody's eager to help. We've never had any problem getting people to play Farm Aid.
 
 [01:25:40] Caller 13:  
 Great. Well, good luck to you. And I was going to ask you, what was it like doing that show, King of the Hill? And I'll hang up and let somebody else talk to you too, if you want to comment on that.

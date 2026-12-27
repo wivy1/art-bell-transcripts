@@ -814,7 +814,7 @@ It was about the frogs.
 Frogs? What about them?
 
 [00:54:57] Caller 16 (Mark):  
-Well, we here in Oregon, they have found frogs with five and eleven legs.
+Well, we here in Oregon, they have found frogs with 5 and 11 legs.
 
 [00:55:02] Art Bell:  
 Great.
