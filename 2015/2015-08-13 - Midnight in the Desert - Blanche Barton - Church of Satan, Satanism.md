@@ -417,7 +417,7 @@ Because that wouldn't be that the it wouldn't be addressing the essential proble
 Choose active opposition. So, is it called Satanism only to choose having that opposition?
 
 [00:56:27] Blanche Barton:  
-I think it's to recognize that humans. I see Satan as a quintessentially human metaphor. He's the risk taker. He's the underdog. He's the one who triumphs, even though he's vilified. He's the solitary romantic figure, and he. That's it's a human. It's humans, not Jesus hanging on the cross and being nice to everybody. It's we've fallen from grace. Both of us, Satan and humans, have fallen from grace because of our self determination and our pride. And instead of sniveling and whining, we stumble forward by our own wit and our resourcefulness, and we create whatever life we can with the people that we love and cherish.
+I think it's to recognize that humans. I see Satan as a quintessentially human metaphor. He's the risk taker. He's the underdog. He's the one who triumphs, even though he's vilified. He's the solitary romantic figure, and he. That's it's a human. It's humans, not Jesus hanging on the cross and being nice to everybody. It's we've fallen from grace. Both of us, Satan and humans, have fallen from grace because of our self-determination and our pride. And instead of sniveling and whining, we stumble forward by our own wit and our resourcefulness, and we create whatever life we can with the people that we love and cherish.
 
 [00:57:18] Art Bell:  
 Are there sins in Satanism?

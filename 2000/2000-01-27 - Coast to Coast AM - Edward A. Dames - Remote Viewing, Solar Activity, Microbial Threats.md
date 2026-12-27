@@ -1760,7 +1760,7 @@ If if he had heard that story or that conversation and is and if he could remote
 All right. Well, let's see. With respect to God, I think that is a project you undertook, wasn't it?
 
 [02:23:00] Edward A. Dames:  
-It isn't a project per se. I used to throw it in as a ringer. A lot of my students in the in class in the professional development course, they were tested. They didn't get a graduation certificate unless they pass certain tests. And sometimes I would slip them Mickey and throw them something like that, especially if somebody was a wise alec and thought they were really good. You know, you'd want to make them make mistakes so they weren't so so you wanted to test their self confidence so they would be careful. And I would slip targets like God to them.
+It isn't a project per se. I used to throw it in as a ringer. A lot of my students in the in class in the professional development course, they were tested. They didn't get a graduation certificate unless they pass certain tests. And sometimes I would slip them Mickey and throw them something like that, especially if somebody was a wise alec and thought they were really good. You know, you'd want to make them make mistakes so they weren't so so you wanted to test their self-confidence so they would be careful. And I would slip targets like God to them.
 
 Of course, they were remote viewing. You the students are not given the target; they're just given a set of numbers, random numbers connected with a target folder. And and there is there are specific sketches archetypical sketches that remote viewers produce in response to a target God. And there are there are sets of
 

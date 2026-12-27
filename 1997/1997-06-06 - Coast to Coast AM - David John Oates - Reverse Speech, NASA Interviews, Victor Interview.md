@@ -26,7 +26,7 @@ Well, it depends. There's many different reasons. I'm actually not an expert on 
 And oh, okay. Well, so genetic.
 
 [00:06:45] David John Oates:  
-Right. In the case of my family, it was a malformed muscle on the base of the tongue, and my father had an operation in his early preaching years. Dad was a country minister, and after his first two years of giving sermons and stuttering quite severely, he finally went in and got the operation done, and it cured him immediately. I haven't gone that route. I've chosen to use my stutter as a gauge for my self confidence and the way I'm communicating and my own composure.
+Right. In the case of my family, it was a malformed muscle on the base of the tongue, and my father had an operation in his early preaching years. Dad was a country minister, and after his first two years of giving sermons and stuttering quite severely, he finally went in and got the operation done, and it cured him immediately. I haven't gone that route. I've chosen to use my stutter as a gauge for my self-confidence and the way I'm communicating and my own composure.
 
 [00:07:17] Art Bell:  
 So in other words, you know when you're confident, you know when you feel good, right? Because you're not stuttering.

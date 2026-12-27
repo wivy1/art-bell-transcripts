@@ -1517,7 +1517,7 @@ Faith.
 Mm-hmm.
 
 [01:58:21] Katia Romanoff:  
-The car is a symbol of our body. So when you dream that you are driving the car, that's actually a very good symbol because it means you're in control of your life. You're in control of your body. If we ever dream that someone else is driving us around, that's not good. That means that person is trying to take control of your life or running your life. So this is very good for your self confidence because being a person who's never driven, it would be very common. It would be expected for you to dream of being a passenger, but yet you're still dreaming of being in the driver's seat. You are in control of your life, Faith. That's very good.
+The car is a symbol of our body. So when you dream that you are driving the car, that's actually a very good symbol because it means you're in control of your life. You're in control of your body. If we ever dream that someone else is driving us around, that's not good. That means that person is trying to take control of your life or running your life. So this is very good for your self-confidence because being a person who's never driven, it would be very common. It would be expected for you to dream of being a passenger, but yet you're still dreaming of being in the driver's seat. You are in control of your life, Faith. That's very good.
 
 [01:59:00] Caller 7 (Faith):  
 Wow.

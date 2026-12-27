@@ -3308,7 +3308,7 @@ I had a comment about the Antichrist.
 Okay. He called earlier.
 
 [03:17:59] Caller 35 (Jeff):  
-I don't think so. I think the trait of the Antichrist would be to try and seduce you and kind of bloat your own self image, so that he could.
+I don't think so. I think the trait of the Antichrist would be to try and seduce you and kind of bloat your own self-image, so that he could.
 
 [03:18:15] Art Bell:  
 Well, a lot of callers do that. Doesn't work.

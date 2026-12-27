@@ -380,7 +380,7 @@ That's true. If you carry more fuel and keep burning, you definitely build up mo
 Or even if you used some sort of slow, what is it? Ion propulsion or something that would build up velocity slow but sure.
 
 [00:28:42] David Adair:  
-It all would depend on which type of propulsion system you're using. You know, velocity. You could be looking, but if you're not anywhere near light speed, which even at light speed, you're still looking at several years travel time at 186,000 miles a second. But if you're down below to where we're at, or anywhere around type engines, you're talking hundreds of years.
+It all would depend on which type of propulsion system you're using. You know, velocity. You could be looking, but if you're not anywhere near light speed, which even at light speed, you're still looking at several years' travel time at 186,000 miles a second. But if you're down below to where we're at, or anywhere around type engines, you're talking hundreds of years.
 
 [00:29:10] Art Bell:  
 Hundreds of years.

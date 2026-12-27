@@ -17,7 +17,7 @@ I'm just fine.
 Why do people say, "How are you" so readily, huh? I really mean it, how are you?
 
 [00:00:11] Art Bell:  
-Well thank you. I've taken to answering that one on the air by saying, 'Well a little pain in my left elbow. Some arthritis down my right knee', that stops them for awhile. You were raised in Yonkers, huh?
+Well thank you. I've taken to answering that one on the air by saying, 'Well a little pain in my left elbow. Some arthritis down my right knee', that stops them for a while. You were raised in Yonkers, huh?
 
 [00:00:27] Jon Voight:  
 Yes, I was, do you know anything about Yonkers?

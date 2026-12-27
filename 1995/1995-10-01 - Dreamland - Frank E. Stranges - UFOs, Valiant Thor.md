@@ -425,7 +425,7 @@ And, you had about a 30-minute chat with him?
 Yes.
 
 [00:32:44] Art Bell:  
-And then, how did that lead you to this new Aramaic translation of the Dead Sea Scrolls that you some how laid your hands on?
+And then, how did that lead you to this new Aramaic translation of the Dead Sea Scrolls that you somehow laid your hands on?
 
 [00:33:01] Frank E. Stranges:  
 Alright. He said he is leaving, he was the guest of the Pentagon at the U.S. government for 3 years ending March 16th, 1960, at which time he found himself at the same point in Alexandria, Virginia, where he first landed 3 years prior. As I mentioned before, this has been very carefully studied and is a part of the Blue Book and it's also in the declassified CIA documents.

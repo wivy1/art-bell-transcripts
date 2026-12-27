@@ -332,7 +332,7 @@ And then, you know, I- we're kind of ridiculous. If one of us is a lawyer, I mea
 Oh wait, wait a minute. Wait a minute. The book and the movie were probably had a lot of separation in between them, right?
 
 [00:32:50] Joel Martin:  
-There was about two years separation. Yes,
+There was about two years' separation. Yes,
 
 [00:32:53] Art Bell:  
 Two years. That's quite a long time. So

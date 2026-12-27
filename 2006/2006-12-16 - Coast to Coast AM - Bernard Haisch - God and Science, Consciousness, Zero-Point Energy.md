@@ -915,7 +915,7 @@ It probably does. It probably does, and I'm not all that surprised. And in fact,
 Wildcard line, Daniel in California. You're on the air with Dr. Haisch.
 
 [02:27:36] Caller 12 (Daniel):  
-Hello, Art. Hello, Dr. Haisch. I first have a suggestion for you, Art, and that is that I listened to the mass mind experiment back in the day when you did it, and I understand your fear of having the burden of directing so much intention based on something that you suggest. And I want to offer the suggestion that it is a powerful tool, and that perhaps by a democratic web site that people can elect a thought or a prayer, and everyone of your audience votes on it, and then you announce it on your show. Everyone could focus in on a democratically elected thought, and therefore you relieve you of the burden.
+Hello, Art. Hello, Dr. Haisch. I first have a suggestion for you, Art, and that is that I listened to the mass mind experiment back in the day when you did it, and I understand your fear of having the burden of directing so much intention based on something that you suggest. And I want to offer the suggestion that it is a powerful tool, and that perhaps by a democratic web site that people can elect a thought or a prayer, and every one of your audience votes on it, and then you announce it on your show. Everyone could focus in on a democratically elected thought, and therefore you relieve you of the burden.
 
 [02:28:21] Art Bell:  
 Well, if if if I thought a great vote by the unwashed, that is to say, those who don't understand it any better than I did would come up with a good idea. Then maybe that'd be all right. But I don't think anybody sufficiently understands all of this yet to begin using it.

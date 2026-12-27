@@ -289,7 +289,7 @@ No, sir.
 How did you make that work? In other words, well, I'll stop right there. How do you make it work?
 
 [00:28:44] John McAfee:  
-You know, I developed, I think, an extraordinarily high tolerance to drugs and alcohol. You know, I'm Irish and come from a family of drinkers, and drugs were easy to add on to that for myself. It was the age of drugs when I was growing up. I just managed it. You know, I always managed to pull off the jobs. Always managed to actually get ahead and get promoted, and up to the point that it all collapsed. You know, it took many years for that to happen. When it collapsed, I lost everything: my wife, my friends, my job, my self respect. It's called hitting bottom. And
+You know, I developed, I think, an extraordinarily high tolerance to drugs and alcohol. You know, I'm Irish and come from a family of drinkers, and drugs were easy to add on to that for myself. It was the age of drugs when I was growing up. I just managed it. You know, I always managed to pull off the jobs. Always managed to actually get ahead and get promoted, and up to the point that it all collapsed. You know, it took many years for that to happen. When it collapsed, I lost everything: my wife, my friends, my job, my self-respect. It's called hitting bottom. And
 
 [00:29:22] Art Bell:  
 So, in other words, you've hit bottom a couple times, few times now.
@@ -307,7 +307,7 @@ I don't think that was hitting bottom. I was perfectly confident and in my right
 Okay, well, you're right. What I meant to say is that you've lost every. You said you lost a wife and so forth and so on. I guess you hit bottom with drugs, but you did lose everything in Belize, my business, house, and money.
 
 [00:30:09] John McAfee:  
-But I did not lose my self respect or my will or anything else. I you know I'm still working and smiling and doing as I always did. You're right. I lost money and property.
+But I did not lose my self-respect or my will or anything else. I you know I'm still working and smiling and doing as I always did. You're right. I lost money and property.
 
 [00:30:22] Art Bell:  
 It sounds like you're doing what you love, and that's really what counts.

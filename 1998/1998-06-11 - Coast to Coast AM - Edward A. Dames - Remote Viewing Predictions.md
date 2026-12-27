@@ -518,7 +518,7 @@ Sure, sure. Alright, let's get a little closure, as much as we can, on the busin
 That's correct.
 
 [02:16:51] Art Bell:  
-In other words, something that will know out communications, will cause havoc, maybe knock the Internet down for awhile.
+In other words, something that will know out communications, will cause havoc, maybe knock the Internet down for a while.
 
 [02:17:03] Edward A. Dames:  
 Yes.
@@ -710,7 +710,7 @@ Anybody who learns Technical Remote Viewing could target that, anybody. They cou
 Can you look now, past this event, to the post Sun stroke world?
 
 [02:43:22] Edward A. Dames:  
-Yes. There's a number of years where things are pretty barren on lots of parts of the Earth, very barren, indeed. The ozone layer is virtually blown away and you can't go outside during the day a lot. I mentioned before that food is at a premium and so is fresh water, for awhile. There is a very special event that occurs and that is that there is another race here. There is another race and that deals with Project Starman that I've talked about before.
+Yes. There's a number of years where things are pretty barren on lots of parts of the Earth, very barren, indeed. The ozone layer is virtually blown away and you can't go outside during the day a lot. I mentioned before that food is at a premium and so is fresh water, for a while. There is a very special event that occurs and that is that there is another race here. There is another race and that deals with Project Starman that I've talked about before.
 
 [02:44:14] Art Bell:  
 Many times, yes.

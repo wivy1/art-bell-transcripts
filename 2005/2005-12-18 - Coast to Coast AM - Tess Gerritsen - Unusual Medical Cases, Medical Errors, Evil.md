@@ -1543,7 +1543,7 @@ Yes.
 Yeah.
 
 [01:55:19] Tess Gerritsen:  
-We, you know, America. Well, we're a big country, and we have a long we have a couple centuries history to have accumulated some pretty weird stories here. There's a family. It was in Kansas, and it was in the 1800s. I don't know if you've ever heard of the Bloody Benders, but it was a family that, again, killed for its livelihood.
+We, you know, America. Well, we're a big country, and we have a long we have a couple centuries' history to have accumulated some pretty weird stories here. There's a family. It was in Kansas, and it was in the 1800s. I don't know if you've ever heard of the Bloody Benders, but it was a family that, again, killed for its livelihood.
 
 [01:55:39] Art Bell:  
 No, I have not heard of them.

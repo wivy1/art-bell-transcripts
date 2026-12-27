@@ -1877,7 +1877,7 @@ We have a few more to get through here before we can take calls, and I do have a
 This one was recorded by Jenny, and we were in a cemetery and had witnessed a, we'd visually seen a ghost light in the cemetery, which is very unusual for Utah. We don't have lit, self-illuminating insects here, and this ghost light hung around us quite a long time.
 
 [02:09:35] Art Bell:  
-We don't have self-illuminating insects either. I've never heard it put quite that way. Fireflies is what I always call them. Self-illuminating insects. Remember that sounds really good. Yeah, they're not out here, much as you might think. You have them on the East Coast all over the place, and they're very normal. I've never seen one self illuminating insect ever out here, not once.
+We don't have self-illuminating insects either. I've never heard it put quite that way. Fireflies is what I always call them. Self-illuminating insects. Remember that sounds really good. Yeah, they're not out here, much as you might think. You have them on the East Coast all over the place, and they're very normal. I've never seen one self-illuminating insect ever out here, not once.
 
 [02:09:55] Barbara McBeath:  
 Not here.
