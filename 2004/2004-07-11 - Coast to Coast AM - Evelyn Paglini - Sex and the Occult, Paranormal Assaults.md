@@ -1533,10 +1533,10 @@ By your own audience at the top of the hour, open up one line and find out how m
 We're gonna we'll do that. We'll do exactly that.
 
 [01:53:09] Evelyn Paglini:  
-That's how you convince the rest of the world. See, that's what their problem is. Who do they go when this is happening to them, they're frightened, and yet they don't want to talk about it. A woman is ashamed to talk about, and a man-I mean, that's even worse. How is he going to explain that this is happening to him?
+That's how you convince the rest of the world. See, that's what their problem is. Who do they go to when this is happening to them? They're frightened, and yet they don't want to talk about it. A woman is ashamed to talk about, and a man-I mean, that's even worse. How is he going to explain that this is happening to him?
 
 [01:53:28] Art Bell:  
-How is he? That's right. Well, he's not.
+Yeah. How is he? That's right. Well, he's not.
 
 [01:53:30] Evelyn Paglini:  
 And so that's why it's secret. It's behind closed doors. It doesn't come out. People don't know about it. But by God, it's increasing, and somebody better start talking about it.

@@ -1118,7 +1118,7 @@ Really good question. Yeah. How about that, Al?
 Yeah, I mean, I and Ed were alive at the same time period, from '27 to '47. That's true. A great deal of effort was made to make sure that our paths never crossed.
 
 [01:24:52] Caller 4:  
-No, no, I'm talking about when he came into the.
+No, no, I'm talking about when he came into the-
 
 [01:24:56] Al Bielek:  
 I can barely hear you.
