@@ -161,25 +161,37 @@ Yeah, yeah, finish.
 Well, thanks to NBC, and there, and obviously, people know about the traffic jams on the Las Vegas Boulevard last night. As it turns out, at ten, at 11:03,
 
 [00:11:58] Art Bell:  
-Somebody saw some.
+Somebody saw something.
 
 [00:11:59] The Amazing Kreskin:  
 Well, not somebody saw something. Some sixty some people saw something.
 
 [00:12:03] Art Bell:  
-Actually, again,
+Actually, again-
 
 [00:12:04] The Amazing Kreskin:  
-Well, I can't finish.
+Can I- Well, if I can't finish-
 
 [00:12:06] Art Bell:  
 Yeah, you can finish.
 
 [00:12:07] The Amazing Kreskin:  
-Well, I'd like to just I'd like to finish. Sixty people saw something. No, no, it was thousands of people
+Well, I'd like to just I'd like to finish.
+
+[00:12:09] Art Bell:  
+Sixty people saw something.
+
+[00:12:09] The Amazing Kreskin:  
+Because- No, no, it was thousands of people.
 
 [00:12:12] Art Bell:  
-On TV. You mean on TV?
+On TV, you mean?
+
+[00:12:13] The Amazing Kreskin:  
+Thousands.
+
+[00:12:13] Art Bell:  
+You mean on TV?
 
 [00:12:14] The Amazing Kreskin:  
 But I'd like to finish.
@@ -188,10 +200,28 @@ But I'd like to finish.
 Go ahead.
 
 [00:12:16] The Amazing Kreskin:  
-What happened was that the prediction also stated that the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many, many times, and I told the audience in the theater. Now you understand. When we went outside, there were about 1,000 other people there who were partying and drunk and so forth. I mean, they didn't really. They were they weren't even with it. The audience.
+What happened was that the prediction also stated that the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many, many times, and I told the audience in the theater. Now you understand. When we went outside, there were about 1,000 other people there who were partying and
+
+[00:12:35] Art Bell:  
+Oh, I know.
+
+[00:12:35] The Amazing Kreskin:  
+Drunk and so forth.
+
+[00:12:36] Art Bell:  
+Yeah, I'm sure.
+
+[00:12:36] The Amazing Kreskin:  
+I mean, they didn't really. They were they weren't even with it. The audience.
 
 [00:12:39] Art Bell:  
-Actually, there were thousands. There were other locations where people gathered.
+Actually, there were thousands. There were other locations
+
+[00:12:42] The Amazing Kreskin:  
+Yes. No.
+
+[00:12:42] Art Bell:  
+Where people gathered.
 
 [00:12:42] The Amazing Kreskin:  
 But the people outside did not know what I had told the audience in the theater, and that was that this whole plan was, first of all, to show something that had worried me greatly since 9/11, how a ruthlessly a an enemy could utilize and manipulate the imagination of people's minds and use it in a very very deleterious manner.
@@ -199,7 +229,23 @@ But the people outside did not know what I had told the audience in the theater,
 [00:13:04] Art Bell:  
 Yeah, but that's what you did.
 
-That's what you did. That's what you did. You you did terrorism. You did terrorism.
+[00:13:05] The Amazing Kreskin:  
+But I'd like to finish.
+
+[00:13:06] Art Bell:  
+That's what you did.
+
+[00:13:06] The Amazing Kreskin:  
+I'd like to- I'd like-
+
+[00:13:08] Art Bell:  
+That's what you did.
+
+[00:13:08] The Amazing Kreskin:  
+I'd like to finish- Yeah, but I'd like to-
+
+[00:13:09] Art Bell:  
+You you did terrorism. You did terrorism.
 
 [00:13:11] The Amazing Kreskin:  
 Well, but I'd like to finish. I'd like to finish what happened. As I've said since Monday, from a quarter of ten to midnight was the time spectrum of this whole phenomena. At eleven o' at 11:03, as the crews were packing. Now, the suggestion I planted in the minds of the 41 people was basically something of a green light type effect. Although some people were crying because they felt noise and vibrations and so forth, but that's a very subjective phenomena.

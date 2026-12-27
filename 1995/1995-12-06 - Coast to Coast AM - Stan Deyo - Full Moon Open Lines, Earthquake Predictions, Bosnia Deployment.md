@@ -1595,40 +1595,82 @@ Well, that how on earth can anyone criticize Mr. Roosevelt? They say he should h
 Ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
 
 [01:53:43] Caller 27:  
-Ah, good morning, RKEX. Great to get through. Kind of comment on Bosnia.
+Ah, good morning, Art. KEX. Great to get through. Got a comment on Bosnia.
 
 [01:53:49] Art Bell:  
 Sure.
 
 [01:53:49] Caller 27:  
-But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they showed the graphics: 20,000 to these are Americans, 20,000 to Bosnia,
+But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician? Chelsea. I'm sorry. Anyway,
+
+[01:54:06] Art Bell:  
+That's terrible.
+
+[01:54:08] Caller 27:  
+Art, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal,
+
+[01:54:17] Art Bell:  
+Mm-hmm.
+
+[01:54:18] Caller 27:  
+And I haven't heard you talk about it. Here's what they showed, and they showed the graphics: 20,000 to these are Americans, 20,000 to Bosnia,
 
 [01:54:27] Art Bell:  
 Yes,
 
 [01:54:28] Caller 27:  
-5,000 to Croatia, and 3,000 to Hungary. I thought that was significant because it's the first time in 30 or 40 years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals 28,000, and then yesterday.
+5,000 to Croatia, and 3,000 to Hungary. I thought that was significant because it's the first time in 30 or 40 years that American, you know, NATO forces have been allowed in the former communist country.
+
+[01:54:41] Art Bell:  
+It's true.
+
+[01:54:42] Caller 27:  
+And I was startled, and then so that that equals 28,000, and then yesterday.
 
 [01:54:47] Art Bell:  
 Oh, include the carriers off the coast.
 
 [01:54:50] Caller 27:  
-Well, yesterday they said 20,000 and 18,000 in support of the 20,000 for a total. So now we're up to 38.
+Well, yesterday they said 20,000 and 18,000 in support of the 20,000
+
+[01:54:55] Art Bell:  
+Yep.
+
+[01:54:55] Caller 27:  
+For a total of- So now we're up to 38.
 
 [01:54:57] Art Bell:  
 I know we're approaching 40,000. I agree.
 
 [01:55:00] Caller 27:  
-But Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.
+But Art, what concerns me is what if North Korea, Iraq,
+
+[01:55:06] Art Bell:  
+Yep.
+
+[01:55:06] Caller 27:  
+Some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.
 
 [01:55:12] Art Bell:  
 Our military is now one third smaller than it was after Desert Storm.
 
 [01:55:17] Caller 27:  
-Well, I still say this is a disaster, but I still say that thank God for the talk radio format where we can discuss it because we're just not.
+Well, I still say this is a disaster, but I still say that thank God for the talk radio format where we can discuss it because we're just not getting-
 
 [01:55:26] Art Bell:  
-Well, we can talk about it, but I'm beginning to feel a little powerless about doing anything about it, you know. I kind of thought, well, Bob Dole, who would, you know, carry the banner, and he could have, but he didn't. No. Gingrich could have, but he hasn't. No. There will be a as soon as Bob Dole can twist enough arms, an expression of support from the Senate for this madness.
+Well, we can talk about it, but I'm beginning to feel a little powerless about doing anything about it, you know. I kind of thought, well, Bob Dole, who would, you know, carry the banner, and he could have, but he didn't.
+
+[01:55:41] Caller 27:  
+No.
+
+[01:55:42] Art Bell:  
+Gingrich could have, but he hasn't.
+
+[01:55:44] Caller 27:  
+No.
+
+[01:55:45] Art Bell:  
+There will be a as soon as Bob Dole can twist enough arms, an expression of support from the Senate for this madness.
 
 [01:55:53] Caller 27:  
 Well, I'm going to support the troops, but I am not going to, I'll never support this policy. So we'll just see what happens.
