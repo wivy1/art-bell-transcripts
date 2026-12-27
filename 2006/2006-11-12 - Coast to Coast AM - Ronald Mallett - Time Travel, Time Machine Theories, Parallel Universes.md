@@ -561,10 +561,16 @@ To the best of our knowledge, exactly. The thing is that it is possible that it 
 But professor, if you had a time machine, if you went back to prior to your father's death, you just kind of like early in your career. You couldn't really talk about it, could you?
 
 [01:28:34] Ronald Mallett:  
-Well, you mean if I went back to? Oh, yes. You mean well? That's an interesting point. What would I do? I mean, once I was there, what issues? I mean, that brings up a whole host of other things. That you know, how much would I want to become involved in that world once I got there? That's something that I would have to decide. You know, after really careful consideration, because there are these ethical questions about-
+Well, you mean if I went back to- Oh, yes. You mean- Well, that's an interesting point. What would I do? I mean, once I was there, what issues? I mean, that brings up a whole host of other things. That you know, how much would I want to become involved in that world once I got there? That's something that I would have to decide. You know, after really careful consideration, because there are these ethical questions about-
 
 [01:29:00] Art Bell:  
-Could you make a choice, Professor? Could you stay in the past and have your life there, or could you also and also could you choose to return? Could you return?
+Could you make a choice, Professor? Could you stay in the past
+
+[01:29:03] Ronald Mallett:  
+Oh, yeah.
+
+[01:29:03] Art Bell:  
+And have your life there, or could you also- And also could you choose to return? Could you return?
 
 [01:29:11] Ronald Mallett:  
 No. Once you are in that new universe, you cannot return to the old universe. You are in that universe forever, and if you use the machine again, you would end up in a new universe. So, in a sense, you would be parallel universe hopping as well as time traveling. Now, I, yeah, I have to say that. Remember, you've got this notion of parallel universes is just one possible alternative that's based in the physics of quantum mechanics. There are other possibilities that one has to consider as far as time travel is concerned, because you know you have to realize that all that we really have for ourselves is the present moment, the moment that we're in. The future is not something that has happened. So, suppose that you receive some sort of information from somewhere today. Let's say that the information said, you know, Art, I don't think it's going to be a good idea for you to take a drive tomorrow. That's all the information you got. Okay.

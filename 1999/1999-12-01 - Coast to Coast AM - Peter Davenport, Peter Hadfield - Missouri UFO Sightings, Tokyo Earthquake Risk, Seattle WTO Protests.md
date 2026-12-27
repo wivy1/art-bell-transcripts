@@ -1387,19 +1387,25 @@ I just got it. You caught me in a spider. I'm in a truck out here. You were talk
 Yeah.
 
 [02:26:46] Caller 8:  
-Halloween. I was driving east out of Oklahoma City, about 150 miles through the construction. It was raining, and at the last bridge, something came off the bridge and broke my right windshield. Needed to say I was kind of alarmed about it.
+Halloween. I was driving east out of Oklahoma City, about 150 miles through the construction. It was raining, and at the last bridge, something came off the bridge and broke my right windshield. Needless to say, I was kind of alarmed about it.
 
 [02:27:02] Art Bell:  
 Sure.
 
 [02:27:03] Caller 8:  
-So I got I'm on a cell phone now. I called 911. I think it was point seven or whatever it was seven seven over there in Oklahoma. They gave me a county sheriff. I had to sit and wait till he showed up. His first question is why don't you have your triangle down? Really? Oh yeah. Oh it gets better. And I told he said what happened. They examined, took pictures of the truck. And he had my driver's license, so he called called in a DMV report on my driver's license.
+So I'm on a cell phone now. I called 911. I think it was point seven or whatever it was seven seven over there in Oklahoma. They gave me a county sheriff. I had to sit and wait till he showed up. His first question is, "Why don't you have your triangles out?"
+
+[02:27:20] Art Bell:  
+Really?
+
+[02:27:20] Caller 8:  
+I said- Oh yeah. Oh, it gets better. And I told- He said, "What happened?" They examined, took pictures of the truck. And he had my driver's license, so he called in a DMV report on my driver's license.
 
 [02:27:35] Art Bell:  
 Right.
 
 [02:27:36] Caller 8:  
-I said you know I'm kind of confused here. I said I'm not the criminal in this case. He said well I went up there where those kids hang out and no one looked suspicious. I said Well, I got a plan. Go get one of those kids and bring them back, and I'll make him look suspicious." And he said, "Oh, we can't do that." I said, "But one of them wet." Oh, I didn't notice.
+I said you know I'm kind of confused here. I said I'm not the criminal in this case. He said well I went up there where those kids hang out and no one looked suspicious. I said, "Well, I got a plan. Go get one of those kids and bring them back, and I'll make him look suspicious." And he said, "Oh, we can't do that." I said, "Was one of them wet?" "Oh, I didn't notice."
 
 [02:27:55] Art Bell:  
 Yeah.

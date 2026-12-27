@@ -728,7 +728,13 @@ Well, then the one of the people, I guess we can call them people. I don't want 
 Name tag.
 
 [00:51:50] Phillip H. Krapf:  
-He had a name tag on. Really? And actually, from what I could see, all of the others had name tags.
+He had a name tag on.
+
+[00:51:51] Art Bell:  
+Really?
+
+[00:51:52] Phillip H. Krapf:  
+And actually, from what I could see, all of the others had name tags.
 
 [00:51:56] Art Bell:  
 All name tags.
