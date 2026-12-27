@@ -1045,13 +1045,13 @@ Because you're Satanic.
 That's right. Hello. Thank you, Art. It was a pleasure.
 
 [01:32:03] Art Bell:  
-Well, Mister, you're good humored. Thank you. Thank you very much.
+Well, at least you're good humored. Thank you. Thank you very much.
 
 [01:32:05] Caller 10 (Deborah):  
-Yes, we do believe in that.
+Oh, yes, we do believe in that. Bye now.
 
 [01:32:07] Art Bell:  
-Bye. Bye. Bye. Bye. Indeed. I guess she was serious, a satanic feminist. You know, there's a lot of people who say, "Well, they're all satanic." That was an interesting call. Now, if there are any other satanic feminists out there to confirm what this lady laughed her way through, be sure and try and get through tonight on one of the lines. As the general question persists, what would you do if you were the devil? First-time caller line, you are on the air. Hello.
+Mm, mm-hmm. Bye-bye indeed. I guess she was serious, a satanic feminist. You know, there's a lot of people who say, "Well, they're all satanic." That was an interesting call. Now, if there are any other satanic feminists out there to confirm what this lady laughed her way through, be sure and try and get through tonight on one of the lines. As the general question persists, what would you do if you were the devil? First-time caller line, you are on the air. Hello.
 
 [01:32:51] Caller 11 (Paul Reddy):  
 Yeah, Art.
@@ -1261,28 +1261,58 @@ You're in a car.
 No, I'm in a mobile home.
 
 [01:41:07] Art Bell:  
-You're in a mobile home. Well, yeah. Move away from the heater.
+You're in a mobile home. Well,
+
+[01:41:08] Caller 16:  
+Yeah.
+
+[01:41:09] Art Bell:  
+Move away from the heater.
 
 [01:41:10] Caller 16:  
-Well, it's kind of hard to. It's cold and it's I'm inside, cramped up. But I got me a CC Radio.
+Well, it's kind of hard to. It's cold and it's I'm inside, cramped up. But
+
+[01:41:15] Art Bell:  
+Mm-hmm.
+
+[01:41:15] Caller 16:  
+I got me a CC Radio.
 
 [01:41:16] Art Bell:  
 Where are you?
 
 [01:41:18] Caller 16:  
-I've been New Mexico.
+Up in New Mexico.
 
 [01:41:19] Art Bell:  
 New Mexico. Oh, Harry Potter book burning territory.
 
 [01:41:24] Caller 16:  
-Yeah, it is, and I've heard quite a bit about it. I've got me a CC, and I listen to your program off and on.
+Yeah, it is, and I've heard quite a bit about it.
+
+[01:41:27] Art Bell:  
+Mm.
+
+[01:41:27] Caller 16:  
+And I've got me a CC, and I listen to your program off and on.
 
 [01:41:31] Art Bell:  
-Mm-hmm. Good radio.
+Mm-hmm.
 
-[01:41:32] Caller 16:  
-Yes, it is. What I want to tell you is, I like your UFO programs. Uh huh. Yeah, and a while ago you were talking about some guy writing a book, you know, a little on the dark side.
+[01:41:31] Caller 16:  
+Good radio.
+
+[01:41:32] Art Bell:  
+Yes, it is.
+
+[01:41:33] Caller 16:  
+What I want to tell you is, I like your UFO programs.
+
+[01:41:37] Art Bell:  
+Uh huh.
+
+[01:41:38] Caller 16:  
+Yeah, and a while ago you were talking about some guy writing a book, you know, a little on the dark side.
 
 [01:41:46] Art Bell:  
 Oh, you know who Dean Koontz is, right?
