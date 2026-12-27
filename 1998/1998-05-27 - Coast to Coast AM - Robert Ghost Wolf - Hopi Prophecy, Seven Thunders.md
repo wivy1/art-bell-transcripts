@@ -2555,19 +2555,37 @@ Well, it may be. Certainly, there are strains caused by those alignments. There'
 One body affects another body, and but we don't have enough information on Earth yet to give a clear, precise diagnosis of exactly what it's causing. But these planets are shifting, and they're shifting their orbits. They're shifting their positions. The whole solar system is moving. So I would say, without a question of a doubt, it's affecting things here.
 
 [03:12:38] Art Bell:  
-I would agree. First-time caller line, you're on the air with Robert Ghost Wolf. Hi. Hello. Hi. Call us toll free at 1-800-618-8255. Okay, we're going to have to start again. We don't allow last names on the air, so.
+I would agree. First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
+
+[03:12:43] Caller 23 (Ron):  
+Hello.
+
+[03:12:43] Art Bell:  
+Hi.
+
+[03:12:44] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[03:12:49] Art Bell:  
+Okay, we're going to have to start again. We don't allow last names on the air, so.
 
 [03:12:53] Caller 23 (Ron):  
-Oh. I'm sorry about that.
+Oh.
 
-[03:12:56] Art Bell:  
-Again, your name is Ron, and you're in Superior, Wisconsin. We'll have to go with that.
+[03:12:54] Art Bell:  
+I'm sorry about that. Again, your name is Ron, and you're in Superior, Wisconsin. We'll have to go with that.
 
 [03:12:59] Caller 23 (Ron):  
 Yes.
 
 [03:13:00] Art Bell:  
-Okay, turn your radio off, please. Again. Okay. Go ahead.
+Okay, turn your radio off, please. Again.
+
+[03:13:02] Caller 23 (Ron):  
+Okay.
+
+[03:13:04] Art Bell:  
+Go ahead.
 
 [03:13:05] Caller 23 (Ron):  
 Yeah, this is Ron in Superior, Wisconsin.

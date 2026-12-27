@@ -1400,7 +1400,22 @@ Wow. Wow. All right. Yes, I've got that newspaper story here. All right, gals, h
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:24:34] Art Bell:  
-I live among the creatures of the night, and I like it that way. Good morning, everybody. This is Coast to Coast AM. My guests right now are Ginny Porter and Diana Burney, and they clear things. They're in the clearance business. About eighty different varieties, they say. We'll get back to them in a moment. All right, back to the spirit busters in Jacksonville, Florida. That's where you guys are, you gals, right? In Jacksonville, Florida. Correct. Okay, I want to pause for a moment. I'm going to take your pots down, and I'm going to read you a story from a police officer in Jacksonville, Florida. All right.
+I live among the creatures of the night, and I like it that way. Good morning, everybody. This is Coast to Coast AM. My guests right now are Ginny Porter and Diana Burney, and they clear things. They're in the clearance business. About eighty different varieties, they say. We'll get back to them in a moment. All right, back to the spirit busters in Jacksonville, Florida. That's where you guys are, you gals, right?
+
+[01:25:06] Ginny Porter:  
+Yes.
+
+[01:25:06] Art Bell:  
+In Jacksonville, Florida?
+
+[01:25:07] Ginny Porter:  
+Right.
+
+[01:25:07] Diana Burney:  
+Correct.
+
+[01:25:08] Art Bell:  
+Okay, I want to pause for a moment. I'm going to take your pots down, and I'm going to read you a story from a police officer in Jacksonville, Florida. All right.
 
 [01:25:15] Diana Burney:  
 Okay.
@@ -2426,7 +2441,28 @@ Oh, obviously yes.
 Unless you get hit by a global superstorm.
 
 [02:20:33] Art Bell:  
-All right, sir. I appreciate your call. East of the Rockies, you're on the air. Hi. Yeah. West of the Rockies, call toll free 1-800-618-8255. Oh, now see, I got to chop that out. I can't let you put your call letters on the air because that would identify where you live and all the rest of that. So we don't do that. You're a ham. Let's put it that way. And you're where?
+All right, sir. I appreciate your call. East of the Rockies, you're on the air. Hi.
+
+[02:20:37] Caller 16:  
+Yeah, Art.
+
+[02:20:39] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[02:20:44] Art Bell:  
+Oh, now see, I got to chop that out. I can't let you put your call letters on the air because that would identify where you live and all the rest of that. So-
+
+[02:20:54] Caller 16:  
+Oh.
+
+[02:20:55] Art Bell:  
+We don't do that. You're a ham. Let's put it-
+
+[02:20:57] Caller 16:  
+Oh.
+
+[02:20:57] Art Bell:  
+That way. And you're where?
 
 [02:20:58] Caller 16:  
 Okay, located Northwest Pennsylvania.

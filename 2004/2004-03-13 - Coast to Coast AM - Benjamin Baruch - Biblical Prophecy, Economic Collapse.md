@@ -1226,17 +1226,20 @@ Do you think you actually saw nuclear war, or do you think you saw terrorist act
 [01:20:15] Benjamin Baruch:  
 No, what I saw was probably 100-megaton-size nuclear detonations, and I also saw the fallout coming down out of the sky, and I was catching it in my hands in this vision that I had, and I described it to a friend of mine, Jeffrey Nyquist, who knows quite a bit about a lot of this stuff, and he asked me, Bill, have you ever seen fallout before? I said, No, I haven't attended any nuclear detonations. I've never seen fallout. Well, you've described it perfectly. It's thick. It's like chipped paint. It's whitish, grayish, with swirls of yellow and brown colors mixed in.
 
-[01:21:01] Benjamin Baruch:  
-This, these bombings came after I saw four.
+[01:20:59] Art Bell:  
+Hmm.
 
-[01:21:06] Art Bell:  
+[01:21:01] Benjamin Baruch:  
+And this, these bombings came after I saw four-
+
+[01:21:06] Unknown Speaker 2 (recording):  
 West of the Rockies. Call toll free 1-800-618-8255
 
 [01:21:12] Benjamin Baruch:  
 Thousand and one.
 
 [01:21:13] Art Bell:  
-What I'm going to do is omit the names of the airlines. So there's no point in giving out two major U.S. airlines. Leave it at that.
+All right. What I'm going to do is omit the names of the airlines. So there's no point in giving out two major U.S. airlines. Leave it at that, all right?
 
 [01:21:24] Benjamin Baruch:  
 The same ones that were involved in.
@@ -2098,7 +2101,7 @@ No, they're not.
 [02:08:50] Art Bell:  
 All right. When we come back, we're going to the phones, and we're going to see what people think about all this. You're a complex individual, to be sure, Benjamin. Stay right there. Very complex. On the one hand, he really knows his way around the economy, ours and the international economy, and has a pretty firm grasp on everything. On the other, he speaks to God, and God speaks back to Benjamin. When we come back, we're going to go to the phones and see what you think about all of this. In the dark, in the night, this is Coast to Coast AM, and I'm Art Bell.
 
-[02:09:35] Unknown Speaker 2:  
+[02:09:35] Unknown Speaker 3:  
 Tidal waves, volcanoes, reincarnation.
 
 [02:10:49] Ross Mitchell (recording):  

@@ -1483,11 +1483,17 @@ What's going on with the Security and Exchange Commission?
 [02:02:32] Paul Moller:  
 Oh, it's an interesting question. Unfortunately, I can't answer that question because I'm, as president of the company, I'm actually not allowed to do so. But there is an internet site if you want to look at it, and it's GeoCities. Slash, gosh, I don't have it. How do you find me? But it's. I tell you what. Call my company, and get the website that has all of the information on that because I believe the stockholders in my company are very aggressive.
 
-[02:03:05] Art Bell:  
+[02:03:05] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:03:10] Paul Moller:  
-Not on my own behalf. I'm just telling you what I understand is the case. So I suggest you call my company, get that website,
+Not on my own behalf. I'm just telling you what I understand is the case.
+
+[02:03:13] Art Bell:  
+Mm-hmm.
+
+[02:03:13] Paul Moller:  
+So I suggest you call my company, get that website because-
 
 [02:03:17] Art Bell:  
 And do the research.
