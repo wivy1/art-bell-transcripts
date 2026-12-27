@@ -371,7 +371,13 @@ You know something? I'm beginning to wonder if anybody-I haven't talked to anybo
 Well, now that I'm older, I know that that's true. But when I was a teenager, I thought that my family was the only one.
 
 [00:34:49] Art Bell:  
-The only one? Yeah. No. No. No. No.
+The only one?
+
+[00:34:50] Caller 6 (Jenny):  
+Yeah.
+
+[00:34:50] Art Bell:  
+No. No. No. No. No.
 
 [00:34:53] Caller 6 (Jenny):  
 And in fact, last week I called the Washington Police Department and told them about a vision that I had had.
@@ -2540,10 +2546,19 @@ Right, right. And then we started hearing some little screams anytime we tried t
 Mm.
 
 [02:28:57] Caller 14:  
-Pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you," and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
+Pretty much just left every time. But yeah, we got really good results. We had one say, "Yes, we have visitors," and then we got another one that says, "I can hear you."
+
+[02:29:09] Art Bell:  
+Huh.
+
+[02:29:10] Caller 14:  
+And then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
+
+[02:29:16] Barbara McBeath:  
+Yeah, do.
 
 [02:29:16] Brendan Cook:  
-You have the capability to transfer those to WAV files. We'd love to hear them.
+If you have the capability to transfer those to WAV files, we'd love to hear them.
 
 [02:29:19] Caller 14:  
 Yeah.
