@@ -112,13 +112,13 @@ And the, and-
 Is it like making a giant ball of string or something? In other words, you just keep winding and winding and winding around.
 
 [00:07:26] Michael Marcum:  
-Yeah. Well, it's, there's, like, technical things, but simply, yeah, simply put, it's like, yes, like your primary coil will have like maybe four hundred turns, or it depends on how many watts you want to make it to.
+Yeah. Well, it's, there's, like, technical things, but simply, yeah, simply put, it's like, yes, like your primary coil will have like maybe 400 turns, or it depends on how many watts you want to make it to.
 
 [00:07:40] Art Bell:  
 Right.
 
 [00:07:40] Michael Marcum:  
-Let's say it's four. Let's say it's four hundred turns in your primary, and there's say there's four thousand turns in your secondary.
+Let's say it's four. Let's say it's 400 turns in your primary, and there's say there's 4,000 turns in your secondary.
 
 [00:07:47] Art Bell:  
 Mm-hmm.
@@ -133,10 +133,10 @@ Right.
 Yeah.
 
 [00:07:51] Art Bell:  
-Right. Okay. So you- is that about what you did? Four hundred and four thousand.
+Right. Okay. So you- is that about what you did? 400 and 4,000.
 
 [00:07:57] Michael Marcum:  
-Well, the small transformer had changed a hundred. I don't know how many turns. I lost count. I never bothered to count the second. About four hundred fifty turns in the primary.
+Well, the small transformer had changed a hundred. I don't know how many turns. I lost count. I never bothered to count the second. About 450 turns in the primary.
 
 [00:08:06] Art Bell:  
 So you just kept winding.

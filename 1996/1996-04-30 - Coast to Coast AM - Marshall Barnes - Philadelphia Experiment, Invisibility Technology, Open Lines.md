@@ -3439,7 +3439,7 @@ It's a joke.
 My point is that I heard yesterday that our country consumes like 17 million barrels a day.
 
 [02:59:00] Art Bell:  
-Eighteen.
+18.
 
 [02:59:02] Caller 48:  
 And he's talking about selling off 12 million,

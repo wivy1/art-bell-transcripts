@@ -608,7 +608,7 @@ Oh, whoa! It's 24 million people packed into a valley surrounded by huge volcano
 And also, you can't eat any vegetables within a 50-mile radius of Mexico City. There's tremendous eye irritation. I experienced that every time I went into the city. I might add, Jaime's house is in the forest overlooking the city.
 
 [00:57:38] Lee Elders:  
-Huh. So we would leave every day, drop into the city from 8,500 feet down to seven thousand, I guess it is, and it's just a choking, nauseous type situation. And the last three days we were there, there was an ozone alert. They canceled. They have an automobile program where each automobile has a different color. In other words, on one day, red tags cannot be driven in the city. So they thought this might help with the pollution. But the only problem is everybody buys two or three cars there among the wealthy people, so they can drive to the city.
+Huh. So we would leave every day, drop into the city from 8,500 feet down to 7,000, I guess it is, and it's just a choking, nauseous type situation. And the last three days we were there, there was an ozone alert. They canceled. They have an automobile program where each automobile has a different color. In other words, on one day, red tags cannot be driven in the city. So they thought this might help with the pollution. But the only problem is everybody buys two or three cars there among the wealthy people, so they can drive to the city.
 
 [00:58:16] Art Bell:  
 Right.

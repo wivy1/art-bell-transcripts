@@ -351,7 +351,7 @@ Right.
 That's just over a century ago. You go back to the 1950s, 1940s. That's when the first electronic computers were here, and now we virtually carry a supercomputer around in our pocket in our smartphones. So, so that the rate of technological progress is absolutely dramatic, and if you extend that a few more centuries into the future, you know, goodness knows what we're going to be doing. What we're doing then, if we survive, is going to be like magic in terms of our technology. We are already developing brain-computer links. It's quite possible that in some way we will merge with our machines to become some kind of synthetic intelligence or combined biological and artificial intelligence. And if you project along those lines, then an advanced race out there may be more in the form of a machine than a biological species, and they may be communicating by means that we have no conception of, and not able to tap into at present.
 
 [00:54:06] Art Bell:  
-Right, right. If you had to hazard a guess, Doctor, how common do you think intelligent life might be? Let's see. Let's as far as we can see out. What is it? Almost how many billion years? Fifteen, thirteen? What is it?
+Right, right. If you had to hazard a guess, Doctor, how common do you think intelligent life might be? Let's see. Let's as far as we can see out. What is it? Almost how many billion years? 15, 13? What is it?
 
 [00:54:29] David Darling:  
 Yeah, the universe itself is about you know just over 14 billion years old. So obviously you wouldn't get life evolving right at the start, but it could be there could be life out there that is billions of years older than ourselves. Yes.

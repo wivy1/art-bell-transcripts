@@ -557,7 +557,7 @@ She was a spy.
 Ah, is this one of those things that will be locked in a vault like the Kennedy information, only to be dispensed to us after 50 years have gone by?
 
 [00:35:18] Wayne Green:  
-Well, sixty have gone by, and they still haven't released it.
+Well, 60 have gone by, and they still haven't released it.
 
 [00:35:21] Art Bell:  
 That's a good point.

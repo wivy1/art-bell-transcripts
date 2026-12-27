@@ -158,7 +158,7 @@ And if you had 500 people killed by a tornado in the Midwest, and you wanted to 
 A Chamber of Commerce type deal.
 
 [00:15:27] Jim Berkland:  
-Absolutely. Remember the Chinese in 1976 when they had an 8.1 quake at Tangshan, the Red Cross and the United Nations all guessed the city of a million had suffered about 650,000 casualties, the second greatest earthquake toll in history. The previous one was in 1556 in the same area when they lost 850,000. Well, the Chinese didn't say anything about this for about two years. Just said, "We will take care of our problems. Just don't cause any problems with our border." And then two years later, they said, "Well, it was vastly overestimated. The total death toll was 240,000. That's still a big number, but it was only about less than half of what the true total was."
+Absolutely. Remember the Chinese in 1976 when they had an 8.1 quake at Tangshan, the Red Cross and the United Nations all guessed the city of 1 million had suffered about 650,000 casualties, the second greatest earthquake toll in history. The previous one was in 1556 in the same area when they lost 850,000. Well, the Chinese didn't say anything about this for about two years. Just said, "We will take care of our problems. Just don't cause any problems with our border." And then two years later, they said, "Well, it was vastly overestimated. The total death toll was 240,000. That's still a big number, but it was only about less than half of what the true total was."
 
 [00:16:07] Art Bell:  
 But the Chinese don't have the same kind of PR problem that we do.

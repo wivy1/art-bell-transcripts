@@ -1895,7 +1895,7 @@ There are more complex, what they're called, polyhedra, many geometric forms tha
 And one of those would be 60 degrees,
 
 [02:16:48] Richard C. Hoagland:  
-Thirty, that kind of thing.
+30, that kind of thing.
 
 [02:16:51] Art Bell:  
 Okay, so one happens to fall at Helsinki, and you find that. So all right, so we've got the president and Yeltsin meeting in Helsinki.

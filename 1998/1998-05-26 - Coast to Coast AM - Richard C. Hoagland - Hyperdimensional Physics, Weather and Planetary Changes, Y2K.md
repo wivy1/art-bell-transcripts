@@ -380,7 +380,7 @@ No, it's six tenths
 Of a degree. I'm saying yeah, fine.
 
 [00:27:00] Richard C. Hoagland:  
-Which is almost 1%. That's one part in a hundred.
+Which is almost 1%. That's one part in 100.
 
 [00:27:02] Art Bell:  
 All right. Who?

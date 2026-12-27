@@ -698,7 +698,7 @@ Very dense snow. I'll tell you that.
 You were far enough north, weren't you, that the great ice storm missed you.
 
 [00:47:38] Stanton Friedman:  
-Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in 18 years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it. Wow! And people worry about that, but we did not lose power. Over 400,000 people in Maine did, and of course Quebec and Ontario had over a million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
+Well, it's interesting. It hit towns at the southern edge of New Brunswick. There were lots of power outages. We had plenty of ice. We had plenty of storm for the first time in 18 years that I've lived here. We had to have somebody shovel off the roof. There was three feet of snow over most of it. Wow! And people worry about that, but we did not lose power. Over 400,000 people in Maine did, and of course Quebec and Ontario had over 1 million. And the roads are rotten right now. Our street is one lane instead of two lanes wide. No place to put the snow. It's strange. El Nino has done its dirty work.
 
 [00:48:16] Art Bell:  
 I'll tell you, it really has, and it's clobbering California right now.

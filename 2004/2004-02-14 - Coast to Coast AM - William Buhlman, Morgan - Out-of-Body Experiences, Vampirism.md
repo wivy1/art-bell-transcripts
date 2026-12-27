@@ -1647,7 +1647,7 @@ Yes, who's a wonderful man, and he did a great service to humanity by breaking t
 Okay, so this is a still though it's a relatively new recognized phenomenon. Is that fair to say?
 
 [00:54:45] William Buhlman:  
-Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last ten, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
+Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last 10, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
 
 [00:55:00] Art Bell:  
 Do you really?

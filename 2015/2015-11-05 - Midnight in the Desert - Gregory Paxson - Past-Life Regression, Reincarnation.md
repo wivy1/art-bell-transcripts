@@ -381,7 +381,7 @@ Now this is not really what we're here to talk about.
 No, no, no. I don't. I want to hear about it. I love the idea of hypnosis. I've never been hypnotized. Many have tried, Gregory. Nobody's ever succeeded. I'm one of those people.
 
 [00:33:51] Gregory Paxson:  
-Well, there are some people like that. They're actually very rare. Out of you know a hundred first regressions with clients, about five people can't get into a past life. So that's 5%. And when they come back for the second session, usually about 5% of that group can't be regressed. So now we're down to a fraction of a percent. But there are people I have not been able to hypnotize out of all those people. But you know we're talking a very small percentage. The real question is, do you want to be hypnotized or not?
+Well, there are some people like that. They're actually very rare. Out of you know 100 first regressions with clients, about five people can't get into a past life. So that's 5%. And when they come back for the second session, usually about 5% of that group can't be regressed. So now we're down to a fraction of a percent. But there are people I have not been able to hypnotize out of all those people. But you know we're talking a very small percentage. The real question is, do you want to be hypnotized or not?
 
 [00:34:31] Art Bell:  
 At some level, yes, and at some level, no. In other words, I can't give up that much control. I just can't do it.

@@ -382,7 +382,7 @@ Well, we're actually already in the middle of a crash. I mean, we're down 10% no
 At the front edge of one, and lots of arguments ensue about the shape of the curve.
 
 [00:50:41] Art Bell:  
-Well, a lot of the economists think, look, it's 10% already. It might be fifteen, worst case twenty, and then it's going to come back.
+Well, a lot of the economists think, look, it's 10% already. It might be 15, worst case 20, and then it's going to come back.
 
 [00:50:48] Charles Ostman:  
 All right, that's that second part. I'm not too much in agreement about.

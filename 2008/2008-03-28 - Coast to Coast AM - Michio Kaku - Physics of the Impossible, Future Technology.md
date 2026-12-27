@@ -1390,13 +1390,13 @@ Well, one anomaly is attracting a lot of attention just in the last month. That'
 I was wondering when the laughter on that subject would stop, Professor. How much of a difference is there between what should have been and what we now know to be true?
 
 [02:08:14] Michio Kaku:  
-Well, when you look at these satellites, I think they analyzed five satellites that whipped around the Earth. The difference is small. You're talking about one part in maybe a million, one part in 10 million.
+Well, when you look at these satellites, I think they analyzed five satellites that whipped around the Earth. The difference is small. You're talking about one part in maybe 1 million, one part in 10 million.
 
 [02:08:24] Art Bell:  
 Right.
 
 [02:08:24] Michio Kaku:  
-However, Newton's laws of gravity are easily good to one part in like almost a billion. So we're off by a factor of 1,000 or so. So this is embarrassing, and already now physicists are beginning to write papers trying to explain the Pioneer anomaly, which is bigger than we thought. This is something that we cannot sense because, of course, gravity is invisible. There's no appreciable solar wind that could blow you know these satellites adrift. So maybe there's something that we don't know this anomaly that the Pioneer anomaly may not just be for deep space; it may be for the Earth as well.
+However, Newton's laws of gravity are easily good to one part in like almost 1 billion. So we're off by a factor of 1,000 or so. So this is embarrassing, and already now physicists are beginning to write papers trying to explain the Pioneer anomaly, which is bigger than we thought. This is something that we cannot sense because, of course, gravity is invisible. There's no appreciable solar wind that could blow you know these satellites adrift. So maybe there's something that we don't know this anomaly that the Pioneer anomaly may not just be for deep space; it may be for the Earth as well.
 
 [02:09:04] Art Bell:  
 But with respect to Pioneer, there is beginning to be quite a chasm, quite a difference, isn't there?

@@ -184,7 +184,7 @@ And I have never this show, as a matter of fact, for 10 years.
 Oh, really?
 
 [00:19:19] Art Bell:  
-Broadcasting for more like thirty. But in the last two or three years, I've begun to notice what I call a quickening of events: more earthquakes, more bad weather, more wars in scattered places, more of just about everything you can name-political events, social upheaval, all of it. Everything that's going on seems to be accelerating, and I so I just call it the quickening. It's just you know a word, but I wonder if it might fit in to those who would somehow or another end up helping us,
+Broadcasting for more like 30. But in the last two or three years, I've begun to notice what I call a quickening of events: more earthquakes, more bad weather, more wars in scattered places, more of just about everything you can name-political events, social upheaval, all of it. Everything that's going on seems to be accelerating, and I so I just call it the quickening. It's just you know a word, but I wonder if it might fit in to those who would somehow or another end up helping us,
 
 [00:20:03] John Ronner:  
 End up what?

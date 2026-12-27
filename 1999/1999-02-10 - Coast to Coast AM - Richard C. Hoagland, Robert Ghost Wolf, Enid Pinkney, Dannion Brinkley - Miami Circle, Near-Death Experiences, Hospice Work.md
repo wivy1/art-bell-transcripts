@@ -763,7 +763,7 @@ Yeah, I never, you know, I never intended to become the prophet. I never intende
 Right.
 
 [00:50:36] Dannion Brinkley:  
-And when they collapsed the old Ottoman Empire, they created the British created Jordan as a nation. It's been Palestine for 5,000 years. It's only been Jordan for about eighty.
+And when they collapsed the old Ottoman Empire, they created the British created Jordan as a nation. It's been Palestine for 5,000 years. It's only been Jordan for about 80.
 
 [00:50:50] Art Bell:  
 But what I think Lindsey was saying, Hal Lindsey was saying was that real as they seemed to you, and he didn't doubt that you went to a place and saw things. He simply was suggesting that, from his point of view, you were being fooled.

@@ -2156,7 +2156,7 @@ I've interviewed him several times. I heard you say, oh yes. And he introduced, 
 I just have to ask you, Art, are you familiar with a woman? She was a channeler, and she has been channeling messages similar to what your guest the other night was talking about, the intuitive communication process. I believe that's definitely going on with mass numbers in our population around the globe, so that when we do more than likely reach that electromagnetic zero that Gregg Braden was talking the other day, so that they can facilitate this change.
 
 [02:19:19] Art Bell:  
-Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he contends, and tomorrow night's guest is going to wind right into what he was talking about, that the Earth's magnetic field, and he can document it, is less by a factor of well, if it was a ten, a few thousand years ago, it's 1.5 now, and that we're approaching a zero point, a center point, and that eventually will simply stop. There will not be any gravity whatsoever, and then there will be a pole reversal. Are you familiar with that?
+Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he contends, and tomorrow night's guest is going to wind right into what he was talking about, that the Earth's magnetic field, and he can document it, is less by a factor of well, if it was a 10, a few thousand years ago, it's 1.5 now, and that we're approaching a zero point, a center point, and that eventually will simply stop. There will not be any gravity whatsoever, and then there will be a pole reversal. Are you familiar with that?
 
 [02:19:58] David Adair:  
 Right.

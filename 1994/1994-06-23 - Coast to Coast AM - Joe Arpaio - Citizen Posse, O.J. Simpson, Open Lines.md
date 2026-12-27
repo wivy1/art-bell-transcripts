@@ -73,7 +73,7 @@ Well, the posse has been in existence for many years. When I took office, I said
 Wow!
 
 [00:05:21] Joe Arpaio:  
-With a thousand armed posse, we went into the malls during the holidays and reduced crime there. And then just recently concluded a prostitution operation down in Phoenix on a street that's had prostitutes there for many, many years, and that's gone. And now we're going after gangs and crime in this area.
+With 1,000 armed posse, we went into the malls during the holidays and reduced crime there. And then just recently concluded a prostitution operation down in Phoenix on a street that's had prostitutes there for many, many years, and that's gone. And now we're going after gangs and crime in this area.
 
 [00:05:42] Art Bell:  
 Sheriff, who is this posse made up of? Are these regular people, and if so, what kind of training are you providing?
