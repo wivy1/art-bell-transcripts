@@ -347,13 +347,28 @@ However, let me again repeat that it was
 Never official.
 
 [00:42:35] Lyn Buchanan:  
-Never official. Well,
+Never official.
+
+[00:42:36] Art Bell:  
+Mm-hmm.
 
 [00:42:37] Joseph McMoneagle:  
-One of this is Joe. One of the problems here are is when you start talking about remote influencing of other individuals, and then you bring in and that sort of thing, ethics. One of the problems that you become very heavily embroiled in, especially within America, and especially within research, is the fact that there are human use considerations that be taken into consideration. And as soon as you have sort of formally identified someone to participate in such an experiment, you have to tell them upfront what's going
+Well, one of the - this is Joe. One of the problems here, Art, is when you start talking about remote influencing of other individuals, and then you bring in integrity and -
+
+[00:42:50] Art Bell:  
+Yes.
+
+[00:42:51] Joseph McMoneagle:  
+And that sort of thing.
+
+[00:42:52] Art Bell:  
+Oh, yes.
+
+[00:42:53] Joseph McMoneagle:  
+Ethics. One of the problems that you become very heavily embroiled in, especially within America, and especially within research, is the fact that there are human use considerations that be taken into consideration. And as soon as you have sort of formally identified someone to participate in such an experiment, and you have to tell them upfront what's going on.
 
 [00:43:16] Art Bell:  
-On. All right, gentlemen, hold tight. We'll be right back.
+All right, gentlemen, hold tight. We'll be right back.
 
 [00:44:40] Art Bell:  
 Good morning, everybody. If you are just joining us, you're not going to believe what you missed in the first hour. You may be able to catch up in this hour. My guests are from Project Stargate, the government's official remote viewing program. Lyn Buchanan, Joe McDonnical, I'll get that right, and Paul Smith. All three involved in the U.S. government's remote viewing Stargate Project. We'll get right back to them.

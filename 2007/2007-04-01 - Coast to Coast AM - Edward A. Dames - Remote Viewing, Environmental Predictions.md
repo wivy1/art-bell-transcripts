@@ -57,10 +57,10 @@ Oh, all right. Then, all right. Thank you, and take care. West of the Rockies, y
 Wow! Really? You're kidding me.
 
 [00:19:27] Art Bell:  
-No, I don't joke about such things. Well, I might, but no, you are really on the air.
+No, I don't joke about such things. Well, I might, but no, you're really on the air.
 
-[00:19:32] Caller 2 (Justin):  
-This is Justin, just outside of Payette, Idaho, somewhere, trekking along.
+[00:19:31] Caller 2 (Justin):  
+Well, good deal, sir. This is Justin, just outside of Payette, Idaho, somewhere, trucking along.
 
 [00:19:37] Art Bell:  
 Yes, sir. Yeah, I heard that.
@@ -72,16 +72,16 @@ Hey, Art, you have got to be kidding about the monkey, man! You've got to be. It
 So you think the story about the monkey with the IQ in the 60s somewhere was baloney, huh?
 
 [00:19:54] Caller 2 (Justin):  
-Yeah, it's got to be. It's
+Yeah, it's got to be. It's got -
 
 [00:19:56] Art Bell:  
 Wrong. Wrong. That comes from Whitley Strieber's Unknown Country. It's absolutely correct.
 
 [00:20:02] Caller 2 (Justin):  
-I'll be. I will be. And
+I'll be. I will be. And hey, you know, on the moon -
 
 [00:20:05] Art Bell:  
-Hey, that was not the BS story.
+So that was not the - that was not the BS story.
 
 [00:20:09] Caller 2 (Justin):  
 Huh? I am just dumbfounded. Hey, and on the moon, you know, from the point of view of a lot of the people you got on the show, that would be a particularly insidious thing for an alien culture to do-to put a base up there and observe us and mess with our gravity, our population. It'd be a lot less right now if we didn't have that.

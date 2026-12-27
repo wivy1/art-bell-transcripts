@@ -952,10 +952,13 @@ All right, first-time caller line, you're on the air with Whitley Strieber and A
 Yes. Hi. This is Marilyn calling from North Dakota.
 
 [01:03:05] Art Bell:  
-Hello, Marilyn. This
+Hello, Marilyn.
+
+[01:03:06] Whitley Strieber:  
+Hi.
 
 [01:03:06] Caller 11 (Marilyn):  
-Is a little bit off the track for Whitley, but what if we turned our world off for a week, occasionally, to get rid of this greenhouse effect we're having? The ozone problem so bad. Is that in your line at all, Whitley? Just, just think about it.
+This is a little bit off the track for Whitley, but what if we turned our world off for a week, occasionally, to get rid of this greenhouse effect we're having? The ozone problem so bad. Is that in your line at all, Whitley? Just, just think about it.
 
 [01:03:23] Whitley Strieber:  
 We, we are going to just to reply very briefly. It oddly enough, this relates to my to the book I have coming out, which I should off, I really ought to mention when I'm on the air.
