@@ -320,7 +320,7 @@ Well, I put five of those sugar cubes out there on this bench.
 Five.
 
 [00:23:52] Amarillo Slim:  
-And he said, "What? What do you mean?" I said, "Well, you see those flies." I said, "I'll bet I can tell you which one those sugar cubes, the fly lands on.
+And he said, "What? What do you mean?" I said, "Well, you see those flies." I said, "I'll bet I can tell you which one those sugar cubes, the fly lands on."
 
 [00:24:02] Art Bell:  
 Yeah.

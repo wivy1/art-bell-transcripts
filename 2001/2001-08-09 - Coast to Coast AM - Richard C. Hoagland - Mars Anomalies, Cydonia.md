@@ -1826,7 +1826,7 @@ Well, we were pretty convinced that we were looking at liquid water, and then ot
 Yes.
 
 [01:31:23] Richard C. Hoagland:  
-And he's got an incredible website, which is linked to Enterprise. You know, if you go down a little bit, where he mapped. You know, he basically looked all over and he put up images and images and images. And finally, I got together with him this past spring, and I said, "Efrain, have you made a map, a global distribution, of these images?
+And he's got an incredible website, which is linked to Enterprise. You know, if you go down a little bit, where he mapped. You know, he basically looked all over and he put up images and images and images. And finally, I got together with him this past spring, and I said, "Efrain, have you made a map, a global distribution, of these images?"
 
 [01:31:42] Art Bell:  
 Right.

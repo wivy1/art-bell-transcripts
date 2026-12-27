@@ -67,7 +67,7 @@ And when I say small, I mean really small. Anyway, you have to forgive me becaus
 Ah, don't worry about it.
 
 [00:11:51] Caller 1:  
-He was telling me about an instance. He would lay on his bed and he would say, "All the children are dead.
+He was telling me about an instance. He would lay on his bed and he would say, "All the children are dead."
 
 [00:12:00] Art Bell:  
 All the children are dead.

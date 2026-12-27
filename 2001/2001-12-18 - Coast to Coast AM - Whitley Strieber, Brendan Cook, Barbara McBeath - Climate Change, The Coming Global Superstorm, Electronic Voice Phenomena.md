@@ -1131,7 +1131,7 @@ Anybody here? Will you please talk to us?
 What? And what do you think it said there?
 
 [01:29:11] Brendan Cook:  
-I believe it says, "Do they talk good?
+I believe it says, "Do they talk good?"
 
 [01:29:15] Art Bell:  
 Do they talk good? All right, let me listen to that one more time.

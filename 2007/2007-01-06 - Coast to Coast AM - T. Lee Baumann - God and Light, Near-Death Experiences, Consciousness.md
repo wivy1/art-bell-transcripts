@@ -669,7 +669,7 @@ Yes.
 And NDEs sort of lead us down that path. of How carefully have you looked at all this?
 
 [01:04:16] T. Lee Baumann:  
-Well, NDEs do lead us down that path, and I think the work that Raymond Moody did, the Dr. Moody did, was just phenomenal. It was basically, I consider it a excellent medical study: the fact that there were so many elements which occurred repetitively and were often corroborated by some of these out-of-body experiences by people who were observed during the experience, but obviously didn't know they were being observed, and they could actually state, "Yes, I was doing this at that time." I just find are phenomenal, and I don't think they can be just negated, you know, by skeptics. I think there's a lot of credibility to these observations, and the fact that many people say, "Well, drugs cause this, or oxygen deprivation caused it.
+Well, NDEs do lead us down that path, and I think the work that Raymond Moody did, the Dr. Moody did, was just phenomenal. It was basically, I consider it a excellent medical study: the fact that there were so many elements which occurred repetitively and were often corroborated by some of these out-of-body experiences by people who were observed during the experience, but obviously didn't know they were being observed, and they could actually state, "Yes, I was doing this at that time." I just find are phenomenal, and I don't think they can be just negated, you know, by skeptics. I think there's a lot of credibility to these observations, and the fact that many people say, "Well, drugs cause this, or oxygen deprivation caused it."
 
 [01:05:17] Art Bell:  
 That's right.

@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you good evening or
 I'm here. It's my distinct pleasure to be here with you.
 
 [00:03:27] Art Bell:  
-Oh, I'm so glad to have you back. You're a lot of fun. Well, fun might not be the right word. You're very interesting to have on the air. Major, I got a fax earlier today from somebody who said, "Art exclamation point! Retired Major Ed Dames is not what he seems. I think you should ask him about connections to military intelligence operations on the air. Well, there has never been any doubt about that. But the last time we had you on, we didn't have time to go into so much of your history. But I think we ought to. This is not something you hide, is it?
+Oh, I'm so glad to have you back. You're a lot of fun. Well, fun might not be the right word. You're very interesting to have on the air. Major, I got a fax earlier today from somebody who said, "Art exclamation point! Retired Major Ed Dames is not what he seems. I think you should ask him about connections to military intelligence operations on the air." Well, there has never been any doubt about that. But the last time we had you on, we didn't have time to go into so much of your history. But I think we ought to. This is not something you hide, is it?
 
 [00:04:08] Edward A. Dames:  
 No, no, it's not. It's not at all.

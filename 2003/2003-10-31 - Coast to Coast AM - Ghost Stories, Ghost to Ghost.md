@@ -781,7 +781,7 @@ And it was just an old magazine that you know I keep in the classroom, probably 
 That's a little much.
 
 [00:46:59] Caller 6 (Cindy):  
-Well, it gets even weirder because then this student looked at me and he said, "You know, I don't know why, but I'm just compelled. I'm going to draw this for my art project." And he goes- his exact words were, "I can't even explain to you why I'm going to do this, but I'm going to draw this for you.
+Well, it gets even weirder because then this student looked at me and he said, "You know, I don't know why, but I'm just compelled. I'm going to draw this for my art project." And he goes- his exact words were, "I can't even explain to you why I'm going to do this, but I'm going to draw this for you."
 
 [00:47:16] Art Bell:  
 Yes.
@@ -871,7 +871,7 @@ And where I work is a very old building. It's over 100 years old. We celebrated 
 A young boy out of nowhere. I mean, this is a place where older people are assisted living, right? So
 
 [00:50:47] Caller 7 (Colleen):  
-Right. There shouldn't be any children. At first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, "Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control.
+Right. There shouldn't be any children. At first, I thought it was a family visiting, and this little boy was part of the family. So as I would go up to investigate this little boy who was bugging them so much, I would say, "Well, please tell me where he is, and I'll go talk to the family and see if they can keep him in better control."
 
 [00:51:03] Art Bell:  
 Sure.

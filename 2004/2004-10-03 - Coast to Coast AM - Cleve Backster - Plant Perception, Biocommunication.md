@@ -896,7 +896,7 @@ Yes, there's a Bell theorem. They seem to cite a lot in non-locality that talks 
 That's a concept I just can't grasp. How that communication is occurring outside of everything physical on this Earth and beyond?
 
 [01:02:33] Cleve Backster:  
-Well, you know, I don't grasp it either. I was so happy that the quantum physicists came along and gave me some support, because you know, people would ask me to, "Would you please define this communication?" And I'd say, "Well, as long as I've been doing the research in this field, the only way I've stayed out of trouble is not to try to explain the nature of the communication, as far as the scientific community is concerned." I said, "I can give you hundreds of high-quality observations, but once I try to give you a faulty explanation, then you throw out my good observations.
+Well, you know, I don't grasp it either. I was so happy that the quantum physicists came along and gave me some support, because you know, people would ask me to, "Would you please define this communication?" And I'd say, "Well, as long as I've been doing the research in this field, the only way I've stayed out of trouble is not to try to explain the nature of the communication, as far as the scientific community is concerned." I said, "I can give you hundreds of high-quality observations, but once I try to give you a faulty explanation, then you throw out my good observations."
 
 [01:03:04] Art Bell:  
 Well, you're absolutely cautious and correct to do that, and that's exactly what they would do because there's no good answer to that right now, is there?

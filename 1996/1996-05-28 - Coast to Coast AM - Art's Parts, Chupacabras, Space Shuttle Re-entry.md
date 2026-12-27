@@ -1583,7 +1583,7 @@ Well, they just did it.
 Oh, they did.
 
 [01:35:35] Art Bell:  
-Yeah. Remember, not long ago, they said, "Well, we lied. It was not a balloon. It was a different kind of balloon. Don't you remember that?
+Yeah. Remember, not long ago, they said, "Well, we lied. It was not a balloon. It was a different kind of balloon." Don't you remember that?
 
 [01:35:44] Caller 27:  
 Not anything. Well, I just started listening to your show, so I wasn't really up on Roswell. So
