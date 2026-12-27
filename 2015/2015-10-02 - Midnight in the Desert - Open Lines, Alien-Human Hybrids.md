@@ -945,28 +945,64 @@ Yes. And they said, "Well, how do you mate on Earth?" So we, you know, hesitantl
 Oh, sure. Look, I don't even have to ask this, but I've got to ask. When requested to do such a thing, after being taken to another planet with a bunch of aliens standing around, probably rooting you on, or what, whatever the alien equivalent of a root is, how could you, how could you do that? I mean,
 
 [00:53:04] Caller 12:  
-Well, obviously we did it for science. We did it.
+Well, Art, obviously we did it for science. We did it-
 
 [00:53:08] Art Bell:  
-Oh, really? Yeah, but not our science. It's their science.
+Oh, really? Yeah,
+
+[00:53:09] Caller 12:  
+We did it for-
+
+[00:53:10] Art Bell:  
+But not our science.
+
+[00:53:11] Caller 12:  
+No.
+
+[00:53:11] Art Bell:  
+It's their science.
 
 [00:53:12] Caller 12:  
-Oh yeah, but the thing is, they got a puzzled look on their little alien faces, and they said, "Well, where's the baby?" And we explained. We explained to them that on Earth, nine months.
+Oh yeah, but the thing is, they got a puzzled look on their little alien faces, and they said, "Well, where's the baby?" And we explained. We explained to them that on Earth-
 
 [00:53:25] Art Bell:  
 Nine months.
 
-[00:53:26] Caller 12:  
+[00:53:25] Caller 12:  
+It takes nine-
+
+[00:53:26] Art Bell:  
 Nine months.
+
+[00:53:26] Caller 12:  
+Nine months gestation.
 
 [00:53:27] Art Bell:  
 And so I'm curious, sir. Nine months later, did what happened?
 
 [00:53:32] Caller 12:  
-Well, we didn't stick around. They apparently weren't very impressed, and they kept wondering why I was kind of hurrying there toward the end. But
+Well, we didn't stick around. They apparently weren't very impressed,
+
+[00:53:36] Art Bell:  
+Oh.
+
+[00:53:36] Caller 12:  
+And they kept wondering why I was kind of hurrying there toward the end.
+
+[00:53:41] Art Bell:  
+Mm-hmm.
+
+[00:53:42] Caller 12:  
+But-
 
 [00:53:43] Art Bell:  
-So, did you have a child with this alien?
+So,
+
+[00:53:43] Caller 12:  
+That was-
+
+[00:53:44] Art Bell:  
+Did you have a child with this alien?
 
 [00:53:49] Caller 12:  
 No, it turned out I was shooting intergalactic blanks.

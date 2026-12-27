@@ -958,7 +958,13 @@ Yes, I was wondering if you could give me some information on number one, Projec
 What it was.
 
 [01:24:27] Caller 10:  
-What it was? No, I'm sorry, I didn't know they closed it.
+What it was?
+
+[01:24:28] Art Bell:  
+Yeah.
+
+[01:24:28] Caller 10:  
+No, I'm sorry, I didn't know they closed it.
 
 [01:24:30] Art Bell:  
 Oh yes.
@@ -981,10 +987,16 @@ We also know for a fact, because of the Air Force's own internal documents, that
 As for the Mothman Prophecies, I haven't read it. There's a guy named John Keel who wrote it. It's about some incredible experiences. I'm trying to remember the town, but it's a town back east, Virginia, West Virginia, somewhere like that. That was basically inundated with UFO sightings, with strange aerial phenomenon, with people reporting seeing humanoid-type figures with wings flying around. As I said, I have not read it. It certainly is well known in UFO circles, but that's about all I know about it.
 
 [01:26:27] Art Bell:  
-How's that going? All right, thanks, Jim.
+How's that, caller?
 
-[01:26:29] George Knapp:  
-Let's hope Douglas Adams wasn't right about all that.
+[01:26:28] Caller 10:  
+All right, thank you.
+
+[01:26:29] Art Bell:  
+Sure.
+
+[01:26:29] Caller 10:  
+And let's hope Douglas Adams wasn't right about all that.
 
 [01:26:31] Art Bell:  
 All right, thank you. And good evening. Out of state, you're on the air from Jackie Gaughan's Plaza Hotel with George Knapp. Where are you calling from, please?

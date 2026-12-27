@@ -791,10 +791,10 @@ Well, what about the main one in our culture? Good old heaven and hell.
 Well, you know, some people believe that Earth is the hell, and some people believe that there really isn't any at all. So I guess it comes down to your own belief system. I don't even know if it can be culture wide anymore.
 
 [00:52:02] Art Bell:  
-So you don't necessarily believe in a specific heaven and hell,
+So you don't necessarily believe in a specific heaven and hell, then?
 
 [00:52:05] Diana Burney:  
-Then? Yes, I believe there's a place where there's a God, and there's a higher power, and that's where people ultimately go.
+Yes, I believe there's a place where there's a God, and there's a higher power, and that's where people ultimately go.
 
 [00:52:14] Art Bell:  
 And then the opposite-that there is an evil.

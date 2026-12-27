@@ -1268,7 +1268,13 @@ So I take it that you grasped the opportunity with clean lungs to cast away the 
 I don't smoke as much as I used to.
 
 [03:24:33] Art Bell:  
-As much? Yeah. Well, missed opportunity. All right, to Michigan, I guess now, and John.
+As much?
+
+[03:24:35] Jim Sparks:  
+Yeah.
+
+[03:24:35] Art Bell:  
+Okay, well, missed opportunity. All right, to Michigan, I guess now, and John.
 
 [03:24:43] Caller 16 (John):  
 Yes, Art. Nice to talk to you. How are you tonight?

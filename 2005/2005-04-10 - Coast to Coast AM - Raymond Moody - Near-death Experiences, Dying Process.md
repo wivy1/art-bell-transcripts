@@ -1108,16 +1108,16 @@ All right, doctor. Here comes one of them. First-time caller line. You're on the
 Hi. Hello. I'm very honored to meet you. I've had three near-death experiences, and they've been different times. Each one, one was at three, and I had German measles, and I don't remember a whole lot about it except I came back and scared my mother to death by saying that they sent me back. You know, the next one I had was about ten, and I had an overdose of a medication, an injection, and just went whamming out of my body so fast I didn't even know what happened to me. And we were in the car. My mother had taken me to the doctor, and we were on our way home, and she was driving crazy, screaming and yelling, and looking straight through me. And I kept telling her I was all right, you know, and well, I turned around and looked where she was looking, and I was on a seat laid out. You know, that kind of popped me back into my body. And the third one happened when I was around thirty. I had hyperthyroidism, and my heart was going at about 160 at rest. And it decided to take a little vacation, and I went into the big one where you go to the light and the tunnel and the whole bit. And I thought it was crazy. I never talked about it for years because this was before Elisabeth Kübler-Ross and everybody. You know, it was really different.
 
 [02:22:25] Art Bell:  
-But what about the coming back process? I mean, do you remember why or how, instead of going forward, like I presume most do, you came back
+But what about the coming back process? I mean, do you remember why or how, instead of going forward, like I presume most do, you came back?
 
 [02:22:34] Caller 12:  
-With the light? It was just the light. It was absolutely phenomenal. It was just amazing. Word, you just don't have words.
+With the light, it was just the light. It was absolutely phenomenal. It was just amazing. Word, you just don't have words.
 
 [02:22:46] Art Bell:  
-I understand, but again, ma'am, do you remember the return process? Do you remember? Well,
+I understand, but again, ma'am, do you remember the return process? Do you remember?
 
 [02:22:51] Caller 12:  
-I remember just being back in my body on that, and that was not good.
+Well, I remember just being back in my body on that, and that was not good.
 
 [02:22:57] Art Bell:  
 Okay. Well, a lot of people I've heard say that, doctor. This return process are most people in some way notified they're going back or given a decision or what?

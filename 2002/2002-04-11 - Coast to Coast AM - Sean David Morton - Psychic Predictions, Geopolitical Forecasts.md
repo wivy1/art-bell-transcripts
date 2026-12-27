@@ -1322,7 +1322,7 @@ Well, the
 And I'm hearing that Larsen C, or is it A? Well, anyway, the next one doesn't look too stable. So, and the Navy had a story about the. You know, there's going to be an ocean at the North Pole pretty soon. They're not going to be able to hide under the ice anymore with submarines. I mean, these are serious changes going on.
 
 [01:57:32] Sean David Morton:  
-Yeah. Well, if that's if that is really, I mean, there are many people that theorize that was that may have been a location of maybe an ancient Atlantean or at least some kind of ancient civilization.
+Yeah. Well, if that's if that is really, I mean, there are many people that theorize that that was- that that may have been a location of maybe an ancient Atlantean or at least some kind of ancient civilization.
 
 [01:57:44] Art Bell:  
 Some something, yes.

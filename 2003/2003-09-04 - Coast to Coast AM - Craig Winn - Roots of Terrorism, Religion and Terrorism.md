@@ -731,10 +731,28 @@ And now I probably know more than any American about Islam.
 Right. Did you know enough about Islam at that point to understand that you were hearing perversions in the quotes?
 
 [01:15:44] Craig Winn:  
-I I did, and and unfortunately, my what I knew was that I was not hearing perversions in the quotes. What I expected to hear was.
+I did, and unfortunately, my- what I knew was that I was not hearing perversions in the quotes.
+
+[01:15:54] Art Bell:  
+Oh.
+
+[01:15:54] Craig Winn:  
+What I expected to hear was-
 
 [01:15:56] Art Bell:  
-Oh really? No, that's a very important point. You're saying that what you were quoted is no perversion, meaning, and that said, in the American press, you always you hear that everywhere. There's an Islamic specialist on. They will say, well, this is all because of perversion of belief, and so there's a big difference from what you're saying. You're saying, oh no, no, no, no, it's not a perversion in belief. This is what was written.
+Oh, oh really? Now,
+
+[01:15:57] Craig Winn:  
+Yeah.
+
+[01:15:57] Art Bell:  
+that's a very important point. You're saying that what you were quoted is no perversion, meaning, and that's said in the American press, you always- you hear that everywhere. There's an Islamic specialist on. They will say, well, this is all because of perversion of belief, and so there's a big difference from what you're saying. You're saying, oh no, no, no, no, it's not a perversion in belief.
+
+[01:16:17] Craig Winn:  
+It is-
+
+[01:16:18] Art Bell:  
+This is what was written.
 
 [01:16:20] Craig Winn:  
 There is no truth that I could convey to you and your audience more important than that one. I expected them to quote someone like Qutb, who's an Egyptian scholar who whose writings became the foundation for the Muslim Brotherhood, and was the first Islamist to do something that hadn't been done in many many centuries, which was to target non-Muslims, because the Wahhabis, for example, have always targeted good Muslims, have targeted bad Muslims, and so I expected them to quote the writings of Qutb, who's the kind of the Martin Luther of the modern Islamist jihadist movement, if you will. They did not do that. They quoted directly out of their scriptures, and they quoted them correctly. And not only did they quote them correctly. They didn't take them out of context, and they didn't cherry pick the bad ones from a sea of good ones. That's the single most important thing that I can tell you, and that is profound for many reasons. One of those reasons is that means that the president of the United States is lying to us. That means that he sent in troops to combat an enemy that he is denying the nature of. That means that the American media will propagate a lie to the American people, willfully, knowingly, and that means that we are being killed by people who believe that doing so is a service to their God.

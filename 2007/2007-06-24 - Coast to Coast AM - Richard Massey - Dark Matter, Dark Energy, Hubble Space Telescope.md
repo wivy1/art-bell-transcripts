@@ -521,7 +521,7 @@ Sadly, the practical aspects or the sort of uses of this are rather limited, jus
 It is an odd world, though, and if you can, it is an odd world, Professor. If you can bottle some dark matter for me, I guarantee you, I can sell it.
 
 [00:54:03] Richard Massey:  
-Someone would buy it, wouldn't they? Yeah.
+Someone would buy it, wouldn't they? Yeah, somewhere.
 
 [00:54:08] Art Bell:  
 Sorry again. All right. So we pretty, you pretty much obviously think that dark matter is real. Why is it important?
@@ -644,7 +644,7 @@ It is exciting, and I. How much do you think this? We were talking about the par
 So, I mean, the particle accelerators are trying to decide what dark matter might be, which is the first thing that we want to know about it. And well, the thing is that theoretical particle physicists have come up with loads of different options or different candidates for what the dark matter might be. Given that we, you know, if we say we know that it's there, we try to speculate what it might be. Then the particle physicists have come up with all this whole array of options of these different things, basically because they've had no data for a long time, and we know that it's there, but we don't know what it is. So they've had a long time to think about it, and well, the more ideas you come up with, the more research grants you get. So we really are in desperate need of some data to try and rule that sort of rule out some of the options, and that's hopefully what the particle accelerators are going to do is cut down the different possibilities that it might be.
 
 [01:07:44] Art Bell:  
-And I take it when that thing cranks up and goes, some careers will accelerate while others will collapse.
+Uh-huh. And I take it when that thing cranks up and goes, some careers will accelerate while others will collapse.
 
 [01:07:54] Richard Massey:  
 Yeah.
@@ -662,10 +662,16 @@ Well, I'm talking about the theoretical physicists who will some who will no dou
 Oh yeah, some people are going to be very happy, and some are going to have to think up different ideas.
 
 [01:08:25] Art Bell:  
-Do you believe that the accelerator will perhaps verify string theory or smash it into small particles,
+Do you believe that the accelerator will perhaps verify string theory or smash it into small particles?
 
 [01:08:38] Richard Massey:  
-Small strings? Yeah. Well, so yeah, the problem with string theory is it starts making predictions that even this accelerator can't reach. That's the main objection that everyone has against string theory. That it's very useful and it's done all sorts of things. In fact, not just in particle physics, it's had impact on various other branches of math that have spun off it, but it's very difficult to test, and that's the problem with string theory. There are sort of other questions, which or other candidates that the dark matter might be, many supersymmetric particles. So, particle physics has this nice standard model; they call it. It's this zoo of particles that sort of makes a nice complete whole, and that we think we've got everything because wherever there's something with a left hand or something with a right hand, and everything sort of matches, and there's all these symmetries, but everything's elegant so far. But there's one speculation that there's this extra symmetry in the universe, and that for everything that we know about, there's a supersymmetric partner. And this might be the candidate for what dark matter is-some extra, some exotic new particle in supersymmetry-and that might be what the dark matter is.
+Small strings, yeah.
+
+[01:08:39] Art Bell:  
+Small strings, yeah.
+
+[01:08:40] Richard Massey:  
+Well, so yeah, the problem with string theory is it starts making predictions that even this accelerator can't reach. That's the main objection that everyone has against string theory. That it's very useful and it's done all sorts of things. In fact, not just in particle physics, it's had impact on various other branches of math that have spun off it, but it's very difficult to test, and that's the problem with string theory. There are sort of other questions, which or other candidates that the dark matter might be, many supersymmetric particles. So, particle physics has this nice standard model; they call it. It's this zoo of particles that sort of makes a nice complete whole, and that we think we've got everything because wherever there's something with a left hand or something with a right hand, and everything sort of matches, and there's all these symmetries, but everything's elegant so far. But there's one speculation that there's this extra symmetry in the universe, and that for everything that we know about, there's a supersymmetric partner. And this might be the candidate for what dark matter is-some extra, some exotic new particle in supersymmetry-and that might be what the dark matter is.
 
 [01:09:55] Art Bell:  
 Are we absolutely sure that when they fire up this accelerator and they begin smashing things together, something unpleasant will not happen?
