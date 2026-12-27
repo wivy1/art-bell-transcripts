@@ -1136,7 +1136,13 @@ Coming in from the sea, the storms would be of such intensity that even people w
 Well, you don't need it. You're just a pragmatic observer. That's all you need to be.
 
 [02:14:10] Hal Lindsey:  
-Exactly. You hit it right with pragmatic. That there's enough things going on that are unique, where something has to be different. You know, may I throw a little commercial out here? Yep. I did a series of videos on the prophetic development, and the first one is called "The Late Great Twentieth Century." And then there's 1948 when the end began. There's the battle for Jerusalem, where's America and prophecy, the great global deception, and myths of the Middle East, dispelling the lies. All of these have they all contribute together? But if anyone's interested in getting really brought up on these signs, and I'm telling you, all of these were made for non-religious people. They can give me a call at 1-800-TITUS-35. That's like the general, the Roman general Titus, T-I-T-U-S, TITUS-35.
+Exactly. You hit it right with pragmatic. That there's enough things going on that are unique, where something has to be different. You know, may I throw a little commercial out here?
+
+[02:14:26] Art Bell:  
+Yep.
+
+[02:14:28] Hal Lindsey:  
+I did a series of videos on the prophetic development, and the first one is called "The Late Great Twentieth Century." And then there's 1948 when the end began. There's the battle for Jerusalem, where's America and prophecy, the great global deception, and myths of the Middle East, dispelling the lies. All of these have they all contribute together? But if anyone's interested in getting really brought up on these signs, and I'm telling you, all of these were made for non-religious people. They can give me a call at 1-800-TITUS-35. That's like the general, the Roman general Titus, T-I-T-U-S, TITUS-35.
 
 [02:15:23] Art Bell:  
 Okay.
@@ -1745,7 +1751,10 @@ Yeah, you're always asking how could you be driven to that. Well, one more thing
 Very quickly.
 
 [03:22:52] Art Bell:  
-Yeah. All right, hold tight. We're at the bottom of the hour. My guest is Hal Lindsey, and no matter how you feel about religion, if you look very carefully what's going on in the world, you've got to admit that the signs are all there. The frequency of the occurrences of the signs is increasing exponentially. It just might mean something. I'm Art Bell. right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll-free, 1-888-727-5505.
+Yeah. All right, hold tight. We're at the bottom of the hour. My guest is Hal Lindsey, and no matter how you feel about religion, if you look very carefully what's going on in the world, you've got to admit that the signs are all there. The frequency of the occurrences of the signs is increasing exponentially. It just might mean something. I'm Art Bell.
+
+[03:27:01] Art Bell (recording):  
+Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll-free, 1-888-727-5505.
 
 [03:29:21] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

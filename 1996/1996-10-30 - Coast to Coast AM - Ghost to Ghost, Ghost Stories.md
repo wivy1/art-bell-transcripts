@@ -1643,7 +1643,11 @@ Well, they're interesting, aren't they?
 [01:28:33] Caller 18 (Curtis):  
 Yes, they are. I had an experience back in the mid-'70s in a house my new wife and I had moved into. She worked days and I worked nights, so we weren't there at the same time very often. But we both started noticing things when we were there by ourselves, where there would be a vibrating noise.
 
-huh. We could never quite pinpoint it down. Didn't seem to last long enough to pinpoint it. Finally, one day I was there by myself and mid morning heard the vibrating and started walking around the house trying to pinpoint it, and it happened to be a vase sitting on a table. And I touched it. Could feel it vibrating, and as soon as I touched it, it quit. Didn't think much more about it. A few days later, the sound started again. Tracked it down to a large mirror we had on the wall, and for some reason or other, I had a real strange feeling. As far as I wasn't sure if I wanted to touch the mirror or not.
+[01:28:55] Art Bell:  
+Uh-huh.
+
+[01:28:56] Caller 18 (Curtis):  
+We could never quite pinpoint it down. Didn't seem to last long enough to pinpoint it. Finally, one day I was there by myself and mid morning heard the vibrating and started walking around the house trying to pinpoint it, and it happened to be a vase sitting on a table. And I touched it. Could feel it vibrating, and as soon as I touched it, it quit. Didn't think much more about it. A few days later, the sound started again. Tracked it down to a large mirror we had on the wall, and for some reason or other, I had a real strange feeling. As far as I wasn't sure if I wanted to touch the mirror or not.
 
 [01:29:40] Art Bell:  
 Right.
