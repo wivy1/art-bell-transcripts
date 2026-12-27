@@ -894,13 +894,13 @@ Yeah.
 Anyway, so Graham is going to be participating in the press conference. Now, ideally, in our first take on it, I wanted to have him fly with Samantha to New York to Washington and stand up there with us, and he was willing to do that. He had a conflict because he and Robert Bauval on the 21st have already planned to be at Giza at the Great Pyramid on the plateau to do some critical astronomical measurements on the equinox to test part of their model, their theory.
 
 [01:08:58] Art Bell:  
-Your press conference is
+Your press conference is on...
 
 [01:09:00] Richard C. Hoagland:  
 On the twenty first.
 
 [01:09:00] Art Bell:  
-It's on the equinox.
+It's on the equinox, isn't it?
 
 [01:09:01] Richard C. Hoagland:  
 It's on the equinox. That, in fact, is an accident. All right, I will tell you very nakedly why I put it on the twenty first. Because you do press conferences in Washington to get the attention of the world press

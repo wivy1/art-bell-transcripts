@@ -920,13 +920,22 @@ But anyway, here's another one of kids. This is at I think it's 14 months of age
 Oh, Jesus! Oh, yeah, it's quite clear.
 
 [00:55:55] David John Oates:  
-Yeah, that's quite clear. And one of the things we see in reverse speech is the young mind processing and sorting out information. This is a tree. That is mum. That is dad. I've just moved from this room to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because
+Yeah, that's quite clear. And one of the things we see in reverse speech is the young mind processing and sorting out information. This is a tree. That is mum. That is dad. I've just moved from this room to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because...
 
 [00:56:19] Art Bell:  
-Because
+It is.
 
 [00:56:20] David John Oates:  
-We can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been in fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on inside this child's mind?
+Because we can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been in fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on...
+
+[00:56:43] Art Bell:  
+Sure.
+
+[00:56:43] David John Oates:  
+Inside this child's mind?
+
+[00:56:45] Art Bell:  
+Sure.
 
 [00:56:45] David John Oates:  
 Reverse speech goes straight to it. I mean, you know exactly what they're thinking and exactly what they're feeling.

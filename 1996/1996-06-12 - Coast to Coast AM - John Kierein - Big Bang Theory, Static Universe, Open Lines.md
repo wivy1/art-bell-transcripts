@@ -2248,25 +2248,19 @@ Right.
 I see.
 
 [02:44:07] Caller 34:  
-Right. Well, what?
+Right. Okay, well, what?
 
 [02:44:11] Art Bell:  
 You must have a very liberal boss.
 
 [02:44:13] Caller 34:  
-I do. You know.
-
-[02:44:15] Art Bell:  
-He's
-
-[02:44:15] Caller 34:  
-A he's a great guy.
+I do. You know. He's a, he's a great guy.
 
 [02:44:16] Art Bell:  
-Yeah. You
+Yeah.
 
 [02:44:17] Caller 34:  
-Know, wealthy. I you know I like. You know, he's a Christian. You know. You know, some people wealthy people can be.
+You know, wealthy. I you know I like. You know, he's a Christian. You know. You know, some people wealthy people can be.
 
 [02:44:25] Art Bell:  
 Christian.
@@ -2278,22 +2272,10 @@ Christians, you know.
 How generous of you.
 
 [02:44:28] Caller 34:  
-Yeah. You accused me once before of hating rich people, and actually, I have never met a rich people or a rich person I didn't like.
-
-[02:44:37] Art Bell:  
-Dad
-
-[02:44:39] Caller 34:  
-Said truth, and like lawyers, you know, I, you know, out of all the lawyers I've met, I've yet to meet one that I didn't like.
-
-[02:44:46] Art Bell:  
-That's
-
-[02:44:47] Caller 34:  
-Really something. Well,
+Yeah. You accused me once before of hating rich people, and actually, I have never met a rich people or a rich person I didn't like. Dad said truth, and like lawyers, you know, I, you know, out of all the lawyers I've met, I've yet to meet one that I didn't like. That's really something.
 
 [02:44:48] Art Bell:  
-You know, you can't be accused of not providing comic relief.
+Well, you know, you can't be accused of not providing comic relief.
 
 [02:44:53] Caller 34:  
 Yes, sir. Well, it's been nice talking to you. I can't think of anything to attack you on tonight. You, you're just laid back. You know, you're hiding behind this chupa thing. You aren't talking politics. I wonder if that's because you're so depressed because you're losing this battle.
