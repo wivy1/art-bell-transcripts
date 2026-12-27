@@ -683,13 +683,13 @@ But I've stopped doing that. I don't see any utility in it. It's just a statisti
 Food. And how how long should a person? be independent for for how long a period of time should we prepare?
 
 [00:57:54] Edward A. Dames:  
-I don't think that's the right question. I think the right the right question is how should we prepare? Because it looks like this is something that's not going away. That that it will that crop loss will be in the picture for a very long period of time. So we have to start thinking in terms of changing our diets. As I said, milk for babies is going to become a paramount importance. You know, mothers will really need to think about where how they're going to sustain their infants sooner than you think. And in terms of diseases, opportunistic diseases are going to just spread like wildfire because the ecology is so stressed. Because Ed,
+I don't think that's the right question. I think the right the right question is how should we prepare? Because it looks like this is something that's not going away. That that it will that crop loss will be in the picture for a very long period of time. So we have to start thinking in terms of changing our diets. As I said, milk for babies is going to become a paramount importance. You know, mothers will really need to think about where how they're going to sustain their infants sooner than you think. And in terms of diseases, opportunistic diseases are going to just spread like wildfire because the ecology is so stressed. Because-
 
 [00:58:39] Art Bell:  
-Are there too many of us?
+Ed, are there too many of us? In other words, is-
 
-[00:58:43] Edward A. Dames:  
-In other words, is the quick answer, of course, would be yes. The stress, you know, and any ecology one on one student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
+[00:58:44] Edward A. Dames:  
+I think the quick answer, of course, would be yes. The stress, you know, and any Ecology 101 student will tell you what population densities are the function of stress and population densities. That's a given. But I don't know what the real answer is.
 
 [00:59:03] Art Bell:  
 Well, everybody knows about the experiment where they put a bunch of rats together and they end up cannibalizing each other and fighting and being very destructive. And we're not all that different. They pack us into cities. The world has a lot of space, but we're not utilizing it. We're generally packing people into very small spaces, very close together. And it seems like we're getting close to the point that the Earth will not support what we're doing. And I've never thought of it as sort of a vengeful God, raining some terror retribution down upon us, but rather a simple balance that the Earth will seek. In other words, something is out of balance, and we have assisted greatly in getting it out of balance, and it will strike back as a natural returning the balance kind of thing. Does that make sense uh
@@ -974,16 +974,28 @@ There's just been another, another school shooting, again and again and again an
 Recall, yes. That is that was the that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
 
 [01:15:45] Art Bell:  
-Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames.
+Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames. Hi.
 
-[01:16:23] Caller 1:  
-Hi. Hi, Art.
+[01:16:24] Caller 1:  
+Hi, Art.
 
 [01:16:25] Art Bell:  
 Oh, I can barely hear you. You're going to have to yell at us, son.
 
 [01:16:28] Caller 1:  
-Hi, Art. Hi, Major Dames. Hi. It is so good to be with you tonight, Art. I'm a big fan of your show. Thank you. And Major Dames, you are one of my favorite guests.
+Hi, Art. Hi, Major Dames.
+
+[01:16:30] Edward A. Dames:  
+Hi.
+
+[01:16:31] Caller 1:  
+It is so good to be with you tonight. Art, I'm a big fan of your show.
+
+[01:16:35] Art Bell:  
+Thank you.
+
+[01:16:35] Caller 1:  
+And Major Dames, you are one of my favorite guests.
 
 [01:16:38] Art Bell:  
 Where are you?
@@ -995,22 +1007,34 @@ I am in Grouse Creek, Utah.
 Okay.
 
 [01:16:41] Caller 1:  
-And I have really three quick questions, and then I'll hang up so you guys can continue talking. All right. Which is what I would most like to hear. All right. But first of all, Major Dames, is there a personality trait in all of your training different people or as set of characteristics that make a better viewer, make a better trainee that perhaps can intensify their adapt? All
+And I have really three quick questions, and then I'll hang up so you guys can do the talking.
+
+[01:16:47] Art Bell:  
+All right.
+
+[01:16:47] Caller 1:  
+Which is what I would most like to hear.
+
+[01:16:49] Art Bell:  
+All right.
+
+[01:16:50] Caller 1:  
+But first of all, Major Dames, is there a personality trait in all of your training different people or a set of characteristics that make a better viewer, make a better trainee that perhaps can intensify their adapt?
 
 [01:17:09] Art Bell:  
-Right. All right. That's one, two. And
+All right. All right, that's one. Two?
 
 [01:17:12] Caller 1:  
-Then I am LDS and contact. contrary to some opinion, we are not cultists, and we do believe in Jesus Christ and the things that He taught. However, are you familiar with the Book of Mormon? And he talked about looking for the Ark of the Covenant. Have you ever thought about looking for the supposed golden plates from which the Book of Mormon was translated?
+And then I am LDS, and contrary to some opinion, we are not cultists, and we do believe in Jesus Christ and the things that He taught. However, are you familiar with the Book of Mormon? And he talked about looking for the Ark of the Covenant. Have you ever thought about looking for the supposed golden plates from which the Book of Mormon was translated?
 
 [01:17:36] Art Bell:  
-Okay,
+Okay, and three?
 
 [01:17:36] Caller 1:  
-And three. And three. On a more frivolous note, supposing you had a three-year-long yearning or knowing that you are going to meet this certain person, he doesn't know you exist. Is there any way to see if what kind of odds there are in these two people?
+And three, on a more frivolous note, supposing you had a three-year-long yearning or knowing that you are going to meet this certain person, he doesn't know you exist. Is there any way to see if what kind of odds there are in these two people?
 
 [01:17:56] Art Bell:  
-That'd be your soulmate. All right, I've got him, Ed. Let's take them in order. Is there any sort of personality trait or type of person who is better suited to remote viewing? The
+That'd be your soulmate. All right, I've got him, Ed. Let's take them in order. Is there any sort of personality trait or type of person who is better suited to remote viewing?
 
 [01:18:09] Edward A. Dames:  
 The general answer is no, except the people that that do the best in training are the ones that work the hardest and have a lot of patience with themselves. So we found the people like high school and college professors, people like that who, for instance, who grade papers, stay up all night, and plug away at the same thing. They seem to do quite well in remote viewing because you have to hang in there for 45 minutes in a remote viewing session. They do well. People that work with a lot of details, like auto mechanics, or contractors who have to read blueprints and work on this detail work all day long, they do exceedingly well because they have a lot of patience. They know that they can't take any shortcuts. They've got to do the detail work bit by bit by bit. They do exceedingly well. There are no shortcuts in this work. So those personalities work well. As far as question two, no, I have never looked for, nor do I intend upon looking for the golden plate. I think as you mentioned.
