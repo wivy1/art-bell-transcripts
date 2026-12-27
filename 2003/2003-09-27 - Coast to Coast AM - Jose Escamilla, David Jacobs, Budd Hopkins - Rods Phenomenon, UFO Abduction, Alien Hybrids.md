@@ -1468,7 +1468,7 @@ And about it was like about four or five of them. They came and took me away.
 Do you remember? Do you remember in what manner they came and what manner you left? In other words, how did physically occur?
 
 [02:34:01] Caller 1 (Peggy):  
-They they came and picked me up and carried me off like you know a gang of them came and picked me carried me off and then I don't remember anything after that. The next thing I remember is being brought back by the same group and put back into bed the same way I was.
+They came and picked me up and carried me off like you know a gang of them came and picked me carried me off and then I don't remember anything after that. The next thing I remember is being brought back by the same group and put back into bed the same way I was.
 
 [02:34:21] Art Bell:  
 And you don't remember a thing that happened to you in between.

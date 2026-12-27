@@ -1018,7 +1018,7 @@ Never had a problem with asthma, Che Guevara. It always, you know, had a problem
 Yeah.
 
 [01:04:06] Caller 18:  
-Okay. So anyway, they got him down there. They they got him buttoned up and everything. And the American he tries to save the guy's life. Anyway, Bolivians say, "No, no, no, no."
+Okay. So anyway, they got him down there. They got him buttoned up and everything. And the American he tries to save the guy's life. Anyway, Bolivians say, "No, no, no, no."
 
 [01:04:18] Art Bell:  
 I sure wish I knew what you were talking about. Che was shot. I don't think he expired because of asthma. Not exactly sure where that man was headed. Anyway, I know where we're headed to the bottom of the hour. I've got a list here, by the way, of how the American media would report the end of the world. USA Today: We're dead. The Wall Street Journal: Dow Jones plummets as world ends. The National Enquirer: OJ and Nicole together again. We'll be right back.

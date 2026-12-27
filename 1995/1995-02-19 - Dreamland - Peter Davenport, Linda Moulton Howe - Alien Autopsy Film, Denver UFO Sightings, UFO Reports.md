@@ -661,7 +661,7 @@ All right. We'll get that information on the air for you. It's called "The Oh of
 Okay. All right. And then I was wondering if he listened or on Friday that they were talking about that Plato project, and I was wondering if he knew if he knew anything about what he was talking about on Friday.
 
 [00:48:25] Peter Davenport:  
-I'm afraid I I don't know. I don't know much about Plato, and I'm really not able to comment very intelligently on it.
+I'm afraid I don't know. I don't know much about Plato, and I'm really not able to comment very intelligently on it.
 
 [00:48:33] Art Bell:  
 All right. Again, this program, everybody, is kind of circling around current sighting information, or I suppose sightings that have occurred, rather than sort of a rehash of a program we may have done last week. West of the Rockies, you're on the air with Peter Davenport. Hi.

@@ -1533,7 +1533,7 @@ I that that's when I really don't know. I can see the possibility, and as a big 
 All right. Well, one thing we know there is, is time. We don't understand much of the nature of it. People speculate it could be man's invention that there really is no time other than that which we manage to discern and tick off by planets and planets going around suns and counting the time that we need. Some way to count it all.
 
 [02:03:19] Kevin Randle:  
-And and of course Einstein postulated a method of time travel, but it only moves us into the future, not exactly not moving us into the back, the past. Unless of course you go far enough into the future that you end up in the past. And so there's all sorts of speculations that go on out there. A grand
+And of course Einstein postulated a method of time travel, but it only moves us into the future, not exactly not moving us into the back, the past. Unless of course you go far enough into the future that you end up in the past. And so there's all sorts of speculations that go on out there. A grand
 
 [02:03:36] Art Bell:  
 Circle, huh?

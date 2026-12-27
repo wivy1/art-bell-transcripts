@@ -1651,7 +1651,7 @@ Everything.
 Are there many like you?
 
 [01:44:34] Caller 18 (Peter):  
-There's. It's more than you you would believe. They could be your next door neighbor. They could be a cop driving a police car.
+There's. It's more than you would believe. They could be your next door neighbor. They could be a cop driving a police car.
 
 [01:44:47] Art Bell:  
 I appreciate your call, Peter.

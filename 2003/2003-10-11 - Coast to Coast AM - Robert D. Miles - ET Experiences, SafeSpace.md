@@ -588,7 +588,7 @@ The entire stateroom was filled with it.
 Okay.
 
 [00:56:41] Robert D. Miles:  
-And and in that next instant, a beautiful woman materialized in the walkway right next to my bunk.
+And in that next instant, a beautiful woman materialized in the walkway right next to my bunk.
 
 [00:56:50] Art Bell:  
 Really.

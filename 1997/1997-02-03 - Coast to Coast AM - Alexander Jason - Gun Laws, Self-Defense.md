@@ -1058,7 +1058,7 @@ Yes. Now here's a guy who really got himself into trouble by talking. Instead of
 Sunk his case.
 
 [01:34:16] Alexander Jason:  
-So that's the kind of thing you want to avoid. And if you shoot somebody in a situation where you you had to, you don't discuss the stuff about the. You know, there was a guy last week at a bar, and he said he'd get me, and and I said, "I if he ever did anything to me, I'd get him. I knew where he lived, and this is I thought it was him. And you make you get always involved stories, and you start thinking, oh, this is some kind of a feud going on. And if the guy laying on your kitchen floor is a criminal, was known to be a criminal, or just not known to anybody, that's one thing. If he's your brother-in-law, or he's a next-door neighbor, or he's your your wife's ex-boyfriend, there's a whole different story here going on. Whole different criteria going to be used.
+So that's the kind of thing you want to avoid. And if you shoot somebody in a situation where you had to, you don't discuss the stuff about the. You know, there was a guy last week at a bar, and he said he'd get me, and and I said, "I if he ever did anything to me, I'd get him. I knew where he lived, and this is I thought it was him. And you make you get always involved stories, and you start thinking, oh, this is some kind of a feud going on. And if the guy laying on your kitchen floor is a criminal, was known to be a criminal, or just not known to anybody, that's one thing. If he's your brother-in-law, or he's a next-door neighbor, or he's your your wife's ex-boyfriend, there's a whole different story here going on. Whole different criteria going to be used.
 
 [01:34:56] Art Bell:  
 So what you say when the police arrive really is of prime importance.

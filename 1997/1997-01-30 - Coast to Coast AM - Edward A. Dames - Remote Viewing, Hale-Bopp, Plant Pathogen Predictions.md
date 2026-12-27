@@ -586,7 +586,7 @@ Well, I think that the damage. I don't know what good it would do to expose some
 Well, the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
 
 [00:58:05] Ed Dames:  
-I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I know I don't want it to be perceived as a vendetta or any degree of vindictiveness. It's just another challenge.
+I think though that it would be sort of a vindictive. I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I know I don't want it to be perceived as a vendetta or any degree of vindictiveness. It's just another challenge.
 
 [00:58:20] Art Bell:  
 I understand, but let's look at it this way: whoever did it, as you pointed out, got away with it and is still to this moment getting away with it. They're liable to do it again, Ed. Some other photograph, some other place, some other person, maybe. But they'll do it again.

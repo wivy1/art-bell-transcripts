@@ -905,7 +905,7 @@ All right, this may be a good way to launch into this hour. "Dear Art, I'm a Chr
 Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. Michael, there you are.
 
 [01:23:24] Michael H. Brown:  
-Yeah, I don't know. I really don't know anything about gemstones and all that. But it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
+Yeah, I don't know. I really don't know anything about gemstones and all that. But it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
 
 Again, this gets back to ancient pagan practices, and you know they call it New Age, but it's old age in a new bottle. It's just a rehashed occultism, and we have to be careful.
 

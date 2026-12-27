@@ -1162,7 +1162,7 @@ And that, and that, and that this is the, well, the antidote or the penicillin f
 Yes, we're very anthropocentric. We're very human-oriented thinking that we're on the top of the food chain, and that we can destroy the very the very ground that we stand on that gives us life. And this is an antidote for Earth. That's our perspective in house, an antibiotic, antibio, and is going to have a very great curative effect. It's going to take away the food supply for the disease.
 
 [01:56:44] Art Bell:  
-And and because of this barrier, that you see, out not very far before or right around 2000, you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
+And because of this barrier, that you see, out not very far before or right around 2000, you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
 
 [01:57:09] Edward A. Dames:  
 I'll say one thing, Art, and that is that our children and their children will be here with another race, and they will rebuild the planet together. There will be another race that's here after this specific event that I'm talking about, this discontinuity, and together, a la alienation, they will rebuild the planet.

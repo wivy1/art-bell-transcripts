@@ -1850,7 +1850,7 @@ I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Fiel
 You affirm though that that it is happening.
 
 [02:27:05] Edward A. Dames:  
-Yes, yeah, it it is happening, and there seems to be not if it's not an exponential increase in these abilities, a linear geometric increase in these abilities. People are becoming better and better and better, more plugged in to something. I don't know whether that's driven by a sense of urgency at the unconscious level or what, but my students are becoming better and better and better at what they do.
+Yes, yeah, it is happening, and there seems to be not if it's not an exponential increase in these abilities, a linear geometric increase in these abilities. People are becoming better and better and better, more plugged in to something. I don't know whether that's driven by a sense of urgency at the unconscious level or what, but my students are becoming better and better and better at what they do.
 
 [02:27:30] Art Bell:  
 Fascinating, Major. We're out of time, utterly out of time. As always, it has been an absolute pleasure, and I will not say goodbye, but to be continued. I'm sure we'll have you back again, my friend. Thank you.

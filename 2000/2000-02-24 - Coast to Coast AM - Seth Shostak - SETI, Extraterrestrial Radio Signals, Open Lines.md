@@ -1769,7 +1769,7 @@ Yeah, but this evidence is up in the sky. See.
 Well, sure.
 
 [01:59:29] Seth Shostak:  
-And and that means that anybody else with an antenna can go find it too.
+And that means that anybody else with an antenna can go find it too.
 
 [01:59:32] Art Bell:  
 Well, if they know where to look, I mean, you've been looking for a long time. Unless it were the big thumper that Jodie found. Darn it! It's the top of the hour again. So hold on, Doctor, Professor. We'll be right back. Professor Seth Shostak from SETI, actually at Arecibo right now, is my guest, and there's lots more to do.

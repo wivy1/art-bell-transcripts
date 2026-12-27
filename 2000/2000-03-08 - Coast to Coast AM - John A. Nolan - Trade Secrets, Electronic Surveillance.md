@@ -2268,7 +2268,7 @@ Yeah, I know-
 Stops at your doorstep and down your chimney and through your walls.
 
 [01:57:57] John A. Nolan:  
-Well, I guess one way that you can look at it is you you can be happy that it's 16 years late.
+Well, I guess one way that you can look at it is you can be happy that it's 16 years late.
 
 [01:58:04] Caller 11:  
 Oh well, you know, that's just great.

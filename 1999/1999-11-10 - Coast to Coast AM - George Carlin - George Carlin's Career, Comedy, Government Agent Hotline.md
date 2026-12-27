@@ -1345,7 +1345,7 @@ And I don't know if it's a function of age or intellect. You know, all of our in
 Yeah.
 
 [01:40:07] George Carlin:  
-And and I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
+And I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
 
 [01:40:23] Art Bell:  
 I know. Well, there's a problem with celebrity, and I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and

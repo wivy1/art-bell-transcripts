@@ -1210,7 +1210,7 @@ Can you imagine anything that would overnight topple, shift the axis of politica
 Oh, you brought it together perfectly. No, I certainly couldn't. And maybe it is the event.
 
 [01:57:24] John Hogue:  
-And and in fact, I contend in the Millennium Book of Prophecy that there's two ways of looking at all the shift of the Earth's axis prophecies. Either it's a shift, physical shift of the Earth by 40 degrees, as Ruth Montgomery's spirit guides seem to indicate, or it is a shift in consciousness.
+And in fact, I contend in the Millennium Book of Prophecy that there's two ways of looking at all the shift of the Earth's axis prophecies. Either it's a shift, physical shift of the Earth by 40 degrees, as Ruth Montgomery's spirit guides seem to indicate, or it is a shift in consciousness.
 
 And certainly, I think we're a few years away from having some understanding that there is intelligent life out there that no one can deny. I would almost say that we've been slowly prepared for it for the last 50 years, and to where when it does finally happen, we'll almost take it for granted, and that there's intelligent life out there.
 

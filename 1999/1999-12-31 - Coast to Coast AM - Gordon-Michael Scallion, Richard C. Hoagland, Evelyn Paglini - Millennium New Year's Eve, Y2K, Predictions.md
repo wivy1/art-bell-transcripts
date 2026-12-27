@@ -1800,7 +1800,7 @@ Well, but suppose there is a bigger clock. Suppose there is an absolute clock. S
 The new one. They've got-
 
 [03:08:21] Richard C. Hoagland:  
-New one, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock, and you you reset your watch
+New one, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock, and you reset your watch
 
 [03:08:35] Art Bell:  
 Yeah.

@@ -241,7 +241,7 @@ Now I have to tell you that to any astronomer who's participating in this and wh
 Well, and then there's even more evidence. Again, the so-called Hale-Bopp eyes that are on the Hale-Bopp site itself. I to best my knowledge, have not been explained. Chuck, what about you?
 
 [00:11:19] Chuck Shramek:  
-No, I've I've not heard it, and you know that was one of the first thoughts that went through my mind when I saw that thing there, because I was aware of that Hale-Bopp Eyes picture for several months. In fact, I had a link from my page to the site page,
+No, I've not heard it, and you know that was one of the first thoughts that went through my mind when I saw that thing there, because I was aware of that Hale-Bopp Eyes picture for several months. In fact, I had a link from my page to the site page,
 
 [00:11:35] Art Bell:  
 And it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.

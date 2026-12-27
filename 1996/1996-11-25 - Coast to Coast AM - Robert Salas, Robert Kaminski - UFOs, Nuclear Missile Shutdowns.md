@@ -323,7 +323,7 @@ No, that's that was extremely improbable, unusual. The system was is designed so
 Sure,
 
 [00:15:32] Robert Salas:  
-They they were not connected in that way.
+They were not connected in that way.
 
 [00:15:34] Art Bell:  
 No, that would make absolute sense.

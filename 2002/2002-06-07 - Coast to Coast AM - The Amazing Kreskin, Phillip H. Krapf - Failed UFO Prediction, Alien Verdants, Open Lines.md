@@ -2551,7 +2551,7 @@ So, in other words, give the participants new toys.
 Yeah.
 
 [02:30:44] Art Bell:  
-Well, I mean, you you know, you could make the offer, sir, but somehow, you know, I picture. Let's think. Our ambassador walking into the capital of India or Pakistan and sitting down and making this proposal. Perhaps you could tell me how you, as a salesperson and ambassador, would sell that to the, you know, the possible warring parties there.
+Well, I mean, you know, you could make the offer, sir, but somehow, you know, I picture. Let's think. Our ambassador walking into the capital of India or Pakistan and sitting down and making this proposal. Perhaps you could tell me how you, as a salesperson and ambassador, would sell that to the, you know, the possible warring parties there.
 
 [02:31:12] Caller 24:  
 Well, I guess with some of these countries, you couldn't really appeal to their sense of. No,

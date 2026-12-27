@@ -1859,7 +1859,7 @@ The basics of life.
 Oh, the basics of life. Yes.
 
 [02:28:32] Caller 10 (Ken):  
-We we base everything on water and air, right?
+We base everything on water and air, right?
 
 [02:28:38] Art Bell:  
 Ah, yes.

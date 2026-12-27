@@ -1402,7 +1402,7 @@ So I'll listen off the air. Thank you. Good night.
 Good night.
 
 [01:59:11] Robert Morning Sky:  
-Thank you again. It's always for me, and this is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very, very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I I simply can't answer.
+Thank you again. It's always for me, and this is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very, very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I simply can't answer.
 
 [01:59:34] Art Bell:  
 All right.

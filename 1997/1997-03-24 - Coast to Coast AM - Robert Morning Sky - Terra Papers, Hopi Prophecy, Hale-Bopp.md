@@ -194,7 +194,7 @@ Exactly.
 Earthly terms.
 
 [00:35:58] Robert Morning Sky:  
-Right, and and I think the analogy works quite well. You're not going to destroy the oven. You're not going to do away with the entire experiment, but you will clean out that residue. Or I want to be very careful with the word. You're going to remove that which does not contribute to the
+Right, and I think the analogy works quite well. You're not going to destroy the oven. You're not going to do away with the entire experiment, but you will clean out that residue. Or I want to be very careful with the word. You're going to remove that which does not contribute to the
 
 [00:36:17] Art Bell:  
 I-

@@ -638,7 +638,7 @@ Yeah, stolen stolen from Microsoft. And what apparently had happened is Microsof
 Sure.
 
 [00:58:07] Kevin Mitnick:  
-And and the perpetrator broke into one of those companies and released the source code on the internet. In fact, somebody was, I guess, crazy enough to actually take that source code that was distributed over the internet and sell it on his website.
+And the perpetrator broke into one of those companies and released the source code on the internet. In fact, somebody was, I guess, crazy enough to actually take that source code that was distributed over the internet and sell it on his website.
 
 [00:58:24] Art Bell:  
 Holy.

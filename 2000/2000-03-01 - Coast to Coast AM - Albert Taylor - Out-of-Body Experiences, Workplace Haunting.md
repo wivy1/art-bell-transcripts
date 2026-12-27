@@ -1650,7 +1650,7 @@ Yes, and I wouldn't want to dispute or invalidate it at all. I just would like t
 But haven't you ever wondered, in other words, that you might be dealing with an entity that has you bamboozled?
 
 [01:39:41] Albert Taylor:  
-You know, I thought about that many times, and all I can say is, well, you know, I I can say this that I have more trust in this thing that has been assisting me and been there for me than I have ever had in any single thing on this planet. I do not doubt it. I do not fear it
+You know, I thought about that many times, and all I can say is, well, you know, I can say this that I have more trust in this thing that has been assisting me and been there for me than I have ever had in any single thing on this planet. I do not doubt it. I do not fear it
 
 [01:40:05] Art Bell:  
 Because of

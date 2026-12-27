@@ -273,7 +273,7 @@ But sure, AT&T has these. I've been told of another one in correspondence I rece
 That's good.
 
 [00:35:45] Richard Sauder:  
-And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I do read it, and and I answer most of it. It is on the crackpot side. I'll be truthful, and well,
+And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I do read it, and I answer most of it. It is on the crackpot side. I'll be truthful, and well,
 
 [00:36:07] Art Bell:  
 There is an element of that in underground bases and tunnels. Now-

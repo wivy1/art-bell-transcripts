@@ -121,7 +121,7 @@ I don't recall all the symptoms of the time. I remember the panic at this stage,
 And so he put me- kept me in an end of a ward I think which was like an intensive ward. He put me in in a room, and he said, "We're just going to have to monitor you, and we're going to have to do some some tests in the morning." And he said, you know, he was trying to calm me down and saying that I don't see anything that's coming up here. And he kept asking me these the same series of questions, kept saying, "Is there anything stressful in your life now? Is there? Are you on any kind of medication? Are you on any drugs?"
 
 [00:09:18] Art Bell:  
-Well, you you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
+Well, you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
 
 [00:09:28] Gordon-Michael Scallion:  
 Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
@@ -603,7 +603,7 @@ Having said that, can you relate those golden aura areas to changes in the map?
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about 50 to 100 miles of where these lines draw, and I never could figure out you know what that variable was.
 
-And I realized more recently that it has to do with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
+And I realized more recently that it has to do with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And I would like to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
 It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see two screens again. Currently, that's not the case. Another-
 

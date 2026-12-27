@@ -624,7 +624,7 @@ Well, if you look at the if you look at a U.S. patent, the one I was referencing
 Right.
 
 [01:02:03] Nicholas J. Begich:  
-And what it describes is something that can travel hundreds, if not perhaps thousands, of miles and not diverge sufficiently as to lose significant energy and be traveling at near the speed of light. And and this is you know this is a phenomenal divergence from the conventional knowledge in terms of how energy reacts.
+And what it describes is something that can travel hundreds, if not perhaps thousands, of miles and not diverge sufficiently as to lose significant energy and be traveling at near the speed of light. And this is you know this is a phenomenal divergence from the conventional knowledge in terms of how energy reacts.
 
 [01:02:24] Art Bell:  
 Would it be as broad as a house?

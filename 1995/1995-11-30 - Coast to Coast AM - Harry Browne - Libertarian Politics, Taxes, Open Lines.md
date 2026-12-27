@@ -422,7 +422,7 @@ So you would be literally cutting their legs off.
 Yes, and the federal government has no business deciding what's right for them.
 
 [00:55:59] Art Bell:  
-And and you would have to get them to go along with that, Harry. How would you do that?
+And you would have to get them to go along with that, Harry. How would you do that?
 
 [00:56:04] Harry Browne:  
 You mean to take away this power from the politicians to be able to hold these hearings and say, "Come on up here and tell me what you're going to do for me before I give you an exemption from this new tax."
@@ -560,7 +560,7 @@ Well, you know it's funny. Everybody was afraid that Microsoft was going to cont
 That's right. Microsoft Network. Yep.
 
 [01:14:29] Harry Browne:  
-And and at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
+And at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
 
 [01:15:23] Art Bell:  
 Milk, milk, sugar. There's plenty of other examples. Oh my

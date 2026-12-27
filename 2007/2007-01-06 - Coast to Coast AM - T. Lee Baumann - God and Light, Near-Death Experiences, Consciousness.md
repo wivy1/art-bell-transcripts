@@ -1395,7 +1395,7 @@ Correct. That certainly is a concept that neither I nor probably most physicists
 Okay.
 
 [02:32:11] T. Lee Baumann:  
-You could equate that with consciousness. I think, but but that seems to be a different element from matter, from energy. It consciousness seems to be a separate concept altogether.
+You could equate that with consciousness. I think, but that seems to be a different element from matter, from energy. It consciousness seems to be a separate concept altogether.
 
 [02:32:26] Art Bell:  
 It does, but but but the implication still to me is that there has to be some sort there has to be some kind of communication.

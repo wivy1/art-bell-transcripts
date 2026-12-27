@@ -1173,7 +1173,7 @@ Oh, in the movie, of course, it showed this really weird membrane-like stuff bei
 Yeah, apparently, I just went out real quick, and the next thing I knew, I was waking up on the roadway outside the town nearest where this happened.
 
 [01:08:57] Art Bell:  
-Okay, that's something they never showed. They they showed you at a sort of a gas station store type affair, all curled up and naked, yeah, and and wet. I might add,
+Okay, that's something they never showed. They showed you at a sort of a gas station store type affair, all curled up and naked, yeah, and and wet. I might add,
 
 [01:09:11] Travis Walton:  
 So it wasn't raining and I was dressed. But you know, I looked around after the craft left and you know figured out where I was.
@@ -1710,7 +1710,7 @@ Yeah.
 The movie did a lot for it too.
 
 [01:39:26] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you amused, upset, angry?
@@ -2080,7 +2080,7 @@ So from that I knew I was in the right place.
 Sure.
 
 [02:04:06] Mike Rogers:  
-And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out of the truck yet or not. Finally we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half-hour-long search up and down and along the ridge there, and the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And and once you know putting the whole thing together, by the time we concluded the search, the best search we could right there in the immediate area, I concluded personally from that as well as the other guys there that that Travis did not leave their own foot.
+And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out of the truck yet or not. Finally we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half-hour-long search up and down and along the ridge there, and the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And once you know putting the whole thing together, by the time we concluded the search, the best search we could right there in the immediate area, I concluded personally from that as well as the other guys there that that Travis did not leave their own foot.
 
 [02:04:52] Art Bell:  
 In other words, there were no footprints going either back toward the road or in any other
@@ -2122,7 +2122,7 @@ The point is, is that they couldn't find his tracks anywhere in any of the roads
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
 
 [02:10:37] Mike Rogers:  
-Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although it had never been abducted or anything like that, never even really told us exactly what had happened to him, something had happened to him some time previous to this that made him somewhat open-minded. But he was pretty sharp anyway. He, you know, he at least took it serious to the extent that he conducted a search and didn't just say, Ah, you guys leave me alone. You know.
+Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and although it had never been abducted or anything like that, never even really told us exactly what had happened to him, something had happened to him some time previous to this that made him somewhat open-minded. But he was pretty sharp anyway. He, you know, he at least took it serious to the extent that he conducted a search and didn't just say, Ah, you guys leave me alone. You know.
 
 [02:11:14] Travis Walton:  
 Well, they said they could see, you know, the shock and the emotion in these guys' faces. You know, one of the guys was still crying, so they figured something really bad had happened, but maybe not quite what was being said.

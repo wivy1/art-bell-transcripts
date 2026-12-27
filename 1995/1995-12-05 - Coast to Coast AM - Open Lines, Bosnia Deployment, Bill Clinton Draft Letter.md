@@ -253,7 +253,7 @@ Oh, I'm sorry. I didn't know. I thought you were like holding me for a second.
 Michael, we don't have a screener. When you hear my voice, you're on the air. That's it. Yeah,
 
 [00:34:54] Caller 4 (Michael):  
-I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. It it really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
+I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. It really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
 
 [00:35:14] Art Bell:  
 What like what? I mean, what are you talking about exactly?

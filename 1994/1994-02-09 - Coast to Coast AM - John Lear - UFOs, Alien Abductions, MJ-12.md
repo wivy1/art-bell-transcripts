@@ -179,7 +179,7 @@ That's right. The other thing that I found significant that he said was that he 
 Yeah, that's probably true.
 
 [00:18:12] Art Bell:  
-You you concur with that, huh?
+You concur with that, huh?
 
 [00:18:14] John Lear:  
 Yes, I never investigated the mob, but I knew Ned Day very well, and he's the one that gave George most of his contacts.

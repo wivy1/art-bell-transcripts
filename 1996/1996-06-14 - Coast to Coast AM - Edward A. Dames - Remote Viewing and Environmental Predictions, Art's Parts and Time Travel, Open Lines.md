@@ -325,7 +325,7 @@ All right, boy, you're in a real minefield of ethical dilemma with this business
 Only business of its kind in the world. We have a monopoly on accuracy, and we're not an institute, a center, a foundation. We have to deliver, and so we're the first in the world to guarantee 100.
 
 [00:35:37] Art Bell:  
-I was about to say that you you did and do guarantee 100 accuracy. That's
+I was about to say that you did and do guarantee 100 accuracy. That's
 
 [00:35:44] Edward A. Dames:  
 Correct. But on the reports that we deliver to clients, 100 accuracy. The way we do that is to take trained remote viewers, we're rigorously trained, and we run controls, double check our work, and we run controls, and when mutually, when independently worked targets, the mutually corroborating data worked from independent viewers is the overlap of data, is what we guarantee to be 100% correct.

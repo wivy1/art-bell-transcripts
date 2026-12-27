@@ -197,7 +197,7 @@ So so that's it then. That's it. He's proposed, or you proposed that you be give
 Exactly.
 
 [00:16:23] Art Bell:  
-And and and so that's your argument right now. When does he come back? And rule on that in all likelihood, or is that simply unknown?
+And so that's your argument right now. When does he come back? And rule on that in all likelihood, or is that simply unknown?
 
 [00:16:31] Peter Gersten:  
 Well, he can rule anyway. He can come up with his own solution. He can decide on a hearing and bring in the witnesses and allow me to cross-examine them as to this search. He can give me subpoena power and allow me to take depositions from some of the officials within the Joint Chiefs of Staff and the Defense Advanced Research Projects Agency. I can renew my application to subpoena and depose Steven Greer and Peter Davenport, which he denied.

@@ -1322,7 +1322,7 @@ You have to be ready because if something pops out of the water, you've got to b
 Ed, what do you know about our ability to nail something in the boost phase? In other words, after it comes out of the sea and it's boosting, can we really nail something at that point?
 
 [01:39:04] Edward A. Dames:  
-I can't talk about that. Art, that those are all strategic operations data, and I just can't go into those details. But but it's you have to be able to know where a launch is projected first, and as long as you have, as long as you can see through the water, or you can predict where a boomer will be, you're in much better shape. But if you don't know where that boomer is, or if it's parked somewhere very quietly, the way that submarines are so wont to do these days, at the bottom of some sea trench somewhere, then you may be in trouble.
+I can't talk about that. Art, that those are all strategic operations data, and I just can't go into those details. But it's you have to be able to know where a launch is projected first, and as long as you have, as long as you can see through the water, or you can predict where a boomer will be, you're in much better shape. But if you don't know where that boomer is, or if it's parked somewhere very quietly, the way that submarines are so wont to do these days, at the bottom of some sea trench somewhere, then you may be in trouble.
 
 [01:39:45] Art Bell:  
 Well, there's, you know, the submarines, I guess, are generally always there. I mean, they cruise our coast as we cruise their coast.

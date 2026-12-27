@@ -335,7 +335,7 @@ And they said no longer will the precinct workers ever be able to open the back 
 Yes.
 
 [00:22:58] James Collier:  
-And and it'll make an imprint, and then the paper will come out a slot in the bottom, like a gum ball.
+And it'll make an imprint, and then the paper will come out a slot in the bottom, like a gum ball.
 
 [00:23:06] Art Bell:  
 Right.

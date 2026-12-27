@@ -1286,7 +1286,7 @@ Yes, I don't know if that's the case. So I don't know who the progenitors of the
 Well, to many that will make them our gods, our creators.
 
 [01:31:52] Edward A. Dames:  
-Well, and harking back to my point about Whitley, one of the things that he he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, "You have no right." I quote, unquote, "You have no right."
+Well, and harking back to my point about Whitley, one of the things that he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, "You have no right." I quote, unquote, "You have no right."
 
 [01:32:09] Art Bell:  
 Yes.

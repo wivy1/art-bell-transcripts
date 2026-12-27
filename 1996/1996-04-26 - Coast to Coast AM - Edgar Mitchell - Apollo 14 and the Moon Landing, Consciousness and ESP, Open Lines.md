@@ -2680,7 +2680,7 @@ It was what?
 I don't- it was fitful sleeping because we were anxious. We were tilted a little bit. We landed on a slope, and we had the feeling that we were tipping over. Now we knew we weren't, but the bodily feeling, the sensation, was one of tipping over. So we caught ourselves wanting to peek out the window every once in a while to make sure we weren't, and of course we weren't, and we knew that. But it was a very strange feeling. It was not not a good night's sleep at all.
 
 [03:32:36] Art Bell:  
-When you leave the Earth, doctor, and you you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?
+When you leave the Earth, doctor, and you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?
 
 [03:32:50] Edgar Mitchell:  
 The best simulation of it is underwater. If you're a scuba diver, go underwater, ballast weightless, close your eyes so you don't see which way the bubbles go, and remain motionless. That's the way it feels. Or if you happen to be a pilot, you can go up into a ballistic trajectory, and let it kind of float like a rock floating through the sky, and you'll get the same feeling.

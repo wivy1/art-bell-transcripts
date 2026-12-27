@@ -817,7 +817,7 @@ Well, the answer is, it's the only way to learn. And if you ask me, what's the r
 Crush people.
 
 [01:03:37] Walter Semkiw:  
-And all of a sudden, I realized I like crushing people, and and you know I had this whole image of myself as a sensitive, you know, guy who likes philosophy and poetry, and I'm going to be a doctor and all these nice things. Well, all of a sudden, I had to realize there's this like real potentially aggressive streak in me. I mean, I never got into fights.
+And all of a sudden, I realized I like crushing people, and you know I had this whole image of myself as a sensitive, you know, guy who likes philosophy and poetry, and I'm going to be a doctor and all these nice things. Well, all of a sudden, I had to realize there's this like real potentially aggressive streak in me. I mean, I never got into fights.
 
 [01:04:00] Art Bell:  
 Doctor, we're at the bottom of the hour. Hold on just a moment.

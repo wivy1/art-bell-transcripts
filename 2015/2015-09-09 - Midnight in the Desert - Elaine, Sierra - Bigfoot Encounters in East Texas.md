@@ -835,7 +835,7 @@ I've never seen a deer on my property, and I've never heard a deer quack.
 Do you have any wild boar or anything?
 
 [01:10:27] Elaine:  
-We have boars, but I don't. They don't run around here, and I've I've never had any. You know, I've never seen any running around.
+We have boars, but I don't. They don't run around here, and I've never had any. You know, I've never seen any running around.
 
 [01:10:37] Caller 1 (Scott):  
 Okay. Well, I'd like you to take a look at the Sierra sounds. The you know the chirping and the it's almost like samurai chatter, and try to see if it sounds like that. Like if you've ever heard any sounds like that.

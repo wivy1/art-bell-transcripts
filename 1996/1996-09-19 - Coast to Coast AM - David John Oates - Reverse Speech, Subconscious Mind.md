@@ -47,7 +47,7 @@ Yeah.
 I love ham radio.
 
 [00:07:46] David John Oates:  
-Oh yeah. Well, I've been quiet now for several years. You know, I've been Reverse Speech has taken my whole time up. I still have my rig sitting here on my desk, and one of these days I'll get my antenna back up again and and get back on the air. You know.
+Oh yeah. Well, I've been quiet now for several years. You know, I've been Reverse Speech has taken my whole time up. I still have my rig sitting here on my desk, and one of these days I'll get my antenna back up again and get back on the air. You know.
 
 [00:08:02] Art Bell:  
 Well, one of the days the sun cycle is going to improve, and it's going to be worth doing that.
