@@ -179,7 +179,7 @@ Do we hear that one okay?
 That came through fine, yeah.
 
 [00:06:32] David John Oates:  
-Okay, and we got a reversal on this, quite an amusing one. Here I am, rubber duck.
+Okay, and we got a reversal on this, quite an amusing one. "Here I am, rubber duck."
 
 [00:06:39] Mike Tyson (recording):  
 Yeah, I am rubber duck.
@@ -257,7 +257,7 @@ Can you hear that one okay?
 Yes.
 
 [00:08:41] David John Oates:  
-Yeah. Okay. And what I want to do now is run the whole lot backwards, and you'll hear those two reversals embedded amongst the gibberish. Yes, I'm not brave.
+Yeah. Okay. And what I want to do now is run the whole lot backwards, and you'll hear those two reversals embedded amongst the gibberish. "Yes, I'm not brave."
 
 [00:08:53] Art Bell:  
 Right.
@@ -305,7 +305,7 @@ Right. He's got a slight lisp forwards, and you can actually hear this lisp in r
 To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
 
 [00:10:32] David John Oates:  
-And we'll run the reversal again. Money, get our funds. I shall be rewarded.
+And we'll run the reversal again. "Money, get our funds. I shall be rewarded."
 
 [00:10:38] Mike Tyson (recording):  
 Money, get our funds. I shall be rewarded.
@@ -368,7 +368,7 @@ Correct. Exactly. Right.
 We have all been trying in our different ways to cope. It is not easy to express a sense of loss, since the initial shock is often succeeded by a mixture of other feelings.
 
 [00:12:11] David John Oates:  
-A very strange reversal to start off with. It says she needs this.
+A very strange reversal to start off with. It says, "She needs this."
 
 [00:12:15] Queen Elizabeth II (reversed recording):  
 Needs this. Needs this.
@@ -605,7 +605,7 @@ This man, this man,
 Did you hear that?
 
 [00:20:53] Art Bell:  
-Yeah. Is this man an enemy?
+Yeah. "Is this man an enemy?"
 
 [00:20:55] David John Oates:  
 Correct. And we'll do it one more time.
@@ -830,7 +830,7 @@ Okay, so we're just pulling that one up right now, and we've got two reversals h
 The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993.
 
 [00:28:57] David John Oates:  
-And the first reversal here says we had to sign it.
+And the first reversal here says, "We had to sign it."
 
 [00:29:01] Bill Clinton (recording):  
 We had to sign it
@@ -1306,7 +1306,7 @@ And again,
 I hated them.
 
 [00:46:25] Art Bell:  
-I hated them. All right, now I've heard this again and again and again and again and again on these children, this ethereal kind of wavy, odd sound. It sounds like it's coming from the Twilight Zone or something.
+"I hated them." All right, now I've heard this again and again and again and again and again on these children, this ethereal kind of wavy, odd sound. It sounds like it's coming from the Twilight Zone or something.
 
 [00:46:38] David John Oates:  
 Right.
@@ -1557,7 +1557,7 @@ Then aliens at night, you're making ill maidens share the muck.
 Is that too long for you?
 
 [00:56:08] Art Bell:  
-Well, I don't know if I heard it clearly. I heard aliens clearly.
+Well, I don't know if I heard it clearly. I heard "aliens" clearly.
 
 [00:56:10] David John Oates:  
 Yeah, then aliens at night. Let me just play that half first.
