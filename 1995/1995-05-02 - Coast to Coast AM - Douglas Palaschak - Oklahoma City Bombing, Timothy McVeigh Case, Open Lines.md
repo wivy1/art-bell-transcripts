@@ -2271,7 +2271,7 @@ I will give out the number to our bulletin board. We have all kinds of photograp
 
 Then there's probably enough pictures in there that I could say my life is almost chronicled in photographs. In there, pictures of my studio, pictures of ghosts, pictures of the Meyer saucers. There are programs, the U.S. debt program that'll keep track of the debt. A zillion programs up there. Pretty soon we're going to have Bob Crane put some photographs of his products up there too. Doesn't that sound like a pretty neat idea? So you can look before you buy. Ha ha ha! Modern telecommunications.
 
-Anyway, you can download these by calling area code 702-727-1709, 702-727-1709. When you get inside the bulletin board, down at the main menu, hit J space eleven, and that will take you to where these photographs are located. 702-727-1709, and let me see here. I let's take a quick call. West of the Rockies, you're on the air.
+Anyway, you can download these by calling area code 702-727-1709, 702-727-1709. When you get inside the bulletin board, down at the main menu, hit J space 11, and that will take you to where these photographs are located. 702-727-1709, and let me see here. I let's take a quick call. West of the Rockies, you're on the air.
 
 [02:15:11] Caller 40:  
 Yes, Mr. Bell.

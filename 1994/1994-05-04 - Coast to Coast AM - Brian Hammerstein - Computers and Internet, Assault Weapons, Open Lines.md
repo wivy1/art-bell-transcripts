@@ -322,7 +322,7 @@ Yes.
 And he asked about again about modems. When I first got into computers, and I have sort of two levels of my life in computers. I got in the old game computer by Commodore, the Commodore C64, and I actually got into programming that, Brian. And I got a modem, and I remember paying big bucks for a 300 baud modem, and boy, that was hot stuff. Now 300 baud is just well, there's hardly anybody that even accepts it anymore.
 
 [00:29:13] Brian Hammerstein:  
-If you get a PC, you're really lucky because you can get those fourteen point four super fast modems. I've seen them for $150 on a card that you just slip into the back of the machine.
+If you get a PC, you're really lucky because you can get those 14.4 super fast modems. I've seen them for $150 on a card that you just slip into the back of the machine.
 
 [00:29:25] Art Bell:  
 How did all this happen? I mean, I paid that much or more maybe for a 300 baud modem way back when, and now, I guess that's just technology, huh?

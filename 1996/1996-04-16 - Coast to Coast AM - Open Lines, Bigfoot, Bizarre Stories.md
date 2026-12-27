@@ -2351,7 +2351,7 @@ You did.
 Okay.
 
 [02:13:37] Caller 35 (Fred):  
-The overall story itself was fairly believable the way it was told. Yes, he would have been able to identify it very easily at night with that type of light and with a good quality rifle scope. I'm not aware of a nine by fifteen by fifty millimeter Weaver scope being produced, but he may have been, you know, close anyway. But the cartridges are not available in the bullet weights he was talking about, not from the factory. Would they even be able to shoot those bullet weights if they were available from a custom loader?
+The overall story itself was fairly believable the way it was told. Yes, he would have been able to identify it very easily at night with that type of light and with a good quality rifle scope. I'm not aware of a 9 by 15 by 50 millimeter Weaver scope being produced, but he may have been, you know, close anyway. But the cartridges are not available in the bullet weights he was talking about, not from the factory. Would they even be able to shoot those bullet weights if they were available from a custom loader?
 
 That's what really threw me on it immediately. I picked up on that, and then of course, as the army sniper was talking about Newton's law, you can't get around that.
 
