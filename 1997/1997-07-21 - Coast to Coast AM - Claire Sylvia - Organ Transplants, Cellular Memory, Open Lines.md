@@ -2164,22 +2164,58 @@ But she didn't—
 Oh, because I didn't fight it.
 
 [02:13:40] Caller 25:  
-Well, you didn't. You acknowledged. Yes, I understand his feelings. You embraced it, and maybe you didn't have a choice in it,
+Well, you didn't. You acknowledged-
+
+[02:13:44] Claire Sylvia:  
+Yes, I understand.
+
+[02:13:45] Caller 25:  
+His feelings. You embraced it, and-
+
+[02:13:49] Art Bell:  
+Ah.
+
+[02:13:49] Caller 25:  
+Maybe you didn't have a choice in it.
 
 [02:13:50] Claire Sylvia:  
-And that made the difference.
+Yes. And that made the difference.
 
 [02:13:51] Caller 25:  
-I would see. Thing is, if you do body work, it releases the trauma and the memories in the cells,
+But I would- See, thing is, if you do body work, it releases the trauma and the memories in the cells, right?
 
 [02:13:58] Claire Sylvia:  
-Right?
+Uh-huh.
 
 [02:13:59] Caller 25:  
-Uh huh. Okay. And what would happen? Like, Art, you've got the experience here. You can maybe help me out. If you have a tape, okay, it's got some old programs on, and you say, "I want to record the Art Bell show," and I take an old tape, but some of the old program, you know, has bled over. So I hear your program, but I hear a little bit of the interference off the old program because it didn't completely erase, and it kind of bleeds over a little. Sure. The question I have, and please, I thank you for holding on, not you know cutting me off before now, but what would happen, Claire? Do you think if the same way that we erased a magnetic tape with kind of like a bolt type eraser, you know, like a alternating frequency, which would you know basically erase the tape, if you would subject the organs to that kind of a electromagnetic field to somehow trying to erase the tape so that the tissue and the organs would become well.
+Okay. And what would happen? Like, Art, you've got the experience here. You can maybe help me out. If you have a tape, okay, it's got some old programs on, and you say, "I want to record the Art Bell show," and I take an old tape.
+
+[02:14:15] Art Bell:  
+Sure.
+
+[02:14:15] Caller 25:  
+But some of the old program, you know, has bled over. So I hear your program, but I hear a little bit of the interference off the old program because it didn't-
+
+[02:14:22] Art Bell:  
+Yes.
+
+[02:14:22] Caller 25:  
+Completely erase, and it kind of bleeds over a little bit.
+
+[02:14:25] Art Bell:  
+Sure, sure.
+
+[02:14:26] Caller 25:  
+The question I have, and please, I thank you for holding on, not you know cutting me off before now, but what would happen, Claire? Do you think if the same way that we erased a magnetic tape with kind of like a bulk-type eraser, you know, like a alternating frequency, which would you know basically erase the tape, if you would subject the organs to that kind of a electromagnetic field to somehow try and erase the tape so that the tissue and the organs would become-
 
 [02:15:01] Art Bell:  
-If you listen, yeah. If you listen carefully, caller, she said that in fact there was a process, not electromagnetic, not a machine process, but a kind of cleansing that is done of organs to release a spirit. Am I right, Claire?
+Well, if you listen-
+
+[02:15:01] Caller 25:  
+Neutral and be able-
+
+[02:15:02] Art Bell:  
+Yeah. If you listen carefully, caller, she said that in fact there was a process, not electromagnetic, not a machine process, but a kind of cleansing that is done of organs to release a spirit. Am I right, Claire?
 
 [02:15:19] Claire Sylvia:  
 Yes, Julie Motz is doing that in the operating rooms with the surgeons now. That very thing, not the electronic thing that you're talking about, but with healing techniques similar to the work that you do.
@@ -2701,7 +2737,13 @@ Well, I was thinking, Claire.
 Yes.
 
 [02:42:13] Caller 35 (Bob):  
-Yeah, I just wanted to say that you're a very strong woman and very handling the matter very well. And I remember you saying that you said you wanted to drink beer, you know, when the press was talking to you, and then you said you took a ride on the motorcycle, right?
+Yeah, I just wanted to say that you're a very strong woman and very handling the matter very well. And I remember you saying that you said you wanted to drink beer, you know, when the press was talking to you.
+
+[02:42:29] Claire Sylvia:  
+Uh-huh.
+
+[02:42:30] Caller 35 (Bob):  
+And then you said you took a ride on the motorcycle, like-
 
 [02:42:34] Claire Sylvia:  
 Right.
@@ -2710,19 +2752,28 @@ Right.
 To ritualize it.
 
 [02:42:37] Claire Sylvia:  
-Huh.
+Uh-huh.
 
 [02:42:37] Caller 35 (Bob):  
 And I was thinking maybe this sort of thing could be incorporated into as a therapy for other transplant patients.
 
 [02:42:48] Art Bell:  
-Absolutely. It's
+Absolutely.
 
 [02:42:50] Caller 35 (Bob):  
-Like a way of like, you know, acknowledging it and then letting it go, so to speak.
+It's like a way of like, you know, acknowledging it and then-
+
+[02:42:54] Claire Sylvia:  
+Huh.
+
+[02:42:54] Caller 35 (Bob):  
+Letting it go, so to speak.
 
 [02:42:55] Claire Sylvia:  
 Yeah.
+
+[02:42:56] Caller 35 (Bob):  
+And-
 
 [02:42:56] Art Bell:  
 I wonder. I wonder if, in fact, they did that, Claire. If the success rate, what is the success rate? By the way, now do you know what it is with heart lung transplants?
