@@ -386,13 +386,13 @@ Well, I think the whole ethics of war issue is an oxymoron. However, there are a
 No blinding systems.
 
 [00:49:13] John B. Alexander:  
-For instance, well, you can't maim. Some people don't know it. You know the M sixteen rifle that we brought in during the Vietnam era.
+For instance, well, you can't maim. Some people don't know it. You know the M16 rifle that we brought in during the Vietnam era.
 
 [00:49:22] Art Bell:  
 Yes.
 
 [00:49:23] John B. Alexander:  
-Before that, we had the AR fifteen, and initially, the bullet that was fired from that was barely stable, and the point was that as it would go through the air, It would start to tumble,
+Before that, we had the AR-15, and initially, the bullet that was fired from that was barely stable, and the point was that as it would go through the air, It would start to tumble,
 
 [00:49:35] Art Bell:  
 Right?

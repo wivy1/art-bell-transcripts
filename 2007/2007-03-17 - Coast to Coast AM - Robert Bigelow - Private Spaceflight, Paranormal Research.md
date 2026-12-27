@@ -691,7 +691,7 @@ I heard it suggested by someone somewhere that once you were in low Earth orbit,
 Absolutely, yeah, yeah. The gravity well is what they were referring to, and that is that once you can get to LEO, you're halfway to anywhere, and that's because the gravity, the you know that field is so important. It takes so much energy with conventional means since we don't have levitating capabilities yet. It takes a lot of energy just to get to LEO, and then you know, and then essentially you're on your way.
 
 [01:16:38] Art Bell:  
-All right. Well, you're obviously launching with conventional means, the SS18. Now, I'm sure that you have looked into every possible propulsion system that you could get your hands on, or that anybody imagined, or mentioned, or whispered about. And there is nothing out there right now, is there, Bob? Except what we've got, except the heavy power way to get to orbit.
+All right. Well, you're obviously launching with conventional means, the SS-18. Now, I'm sure that you have looked into every possible propulsion system that you could get your hands on, or that anybody imagined, or mentioned, or whispered about. And there is nothing out there right now, is there, Bob? Except what we've got, except the heavy power way to get to orbit.
 
 [01:17:09] Robert Bigelow:  
 Well, what you know, or what you speculate about, and what's actually there that you can get your hands on easily are very different things, and so you go where the line of least resistance is, right? And you go with systems that are well understood, that are available, that are economical, and yada yada yada. So you know you that's the way you approach things, and you also want you know there are a lot of different things that are offered up as even rather conventional, but new technologies that are whiz bang situations, you know, self-healing membranes and space shape-shifting structures and so forth, and they have found they have now found their way into the lexicon of our language and into the actual application of space science, wherein we used to just read about those in the UFO books 20, 30 years ago. You know, but so anyway, that aside, so even in those kinds of things, you want to be careful that you don't put them in the path of really a single fault tolerant situation. I mean, you don't you want to be very, very careful when life is at stake.
@@ -790,7 +790,7 @@ Okay, what are the odds, Bob? You're about to launch. You're going to launch nex
 Well, yeah, you can you know the never as far as the launch of the rocket, the you know the transportation device, those have flown oh gosh a huge number of times, and they have not had that many failures. They you can count them on one hand, but they've flown well over 100 times, I believe. And so the odds are in your favor in that respect that you're going to have a successful launch. Now, as far as our spacecraft is concerned, we-
 
 [01:29:36] Art Bell:  
-Before you go on, I'm very happy for you, but I'm not so happy to hear the SS18 is that reliable.
+Before you go on, I'm very happy for you, but I'm not so happy to hear the SS-18 is that reliable.
 
 [01:29:44] Robert Bigelow:  
 Right, understandably, understandably, but you know, of course, any nation is going to have something that they feel they can count on in terms of a national crisis. So in that you know, so it's kind of expected that so it is a very high. It is more reliable than the. I think it's more reliable than the shuttle is. So

@@ -1205,7 +1205,7 @@ Now, where would they be at this juncture? We have most of the land-based system
 That is an interesting question. My understanding is that a lot of the Russian subs are dry docked. Some of them remain active. I guess some of the top of the line stuff remains active for whatever reason. And that's about all I could tell you. I, you know, it's kind of information out of Russia is very scattered, and I don't know what they're doing militarily.
 
 [01:31:03] Edward A. Dames:  
-The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any means lose the strategic war. In fact, some of their military capabilities were extremely brilliant. The SS eighteen is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
+The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any means lose the strategic war. In fact, some of their military capabilities were extremely brilliant. The SS-18 is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
 
 [01:31:44] Art Bell:  
 Right.

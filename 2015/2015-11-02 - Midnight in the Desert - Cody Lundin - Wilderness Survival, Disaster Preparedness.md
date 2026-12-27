@@ -1885,7 +1885,7 @@ Cody said, "If you took the boots away from a military trained person-"
 That they'd be in pain. Yeah.
 
 [02:24:24] Caller 6:  
-Yeah, but I'm thinking if you had a full platoon, 72 guys, and you could take the boots, the M fourteen, 782 gear, the whole shooting match. I'd prefer Cody to be the sergeant in charge, but he had 72 guys. You can't take away chain of command, the understanding of such, cooperation, and the ability to obey orders.
+Yeah, but I'm thinking if you had a full platoon, 72 guys, and you could take the boots, the M14, 782 gear, the whole shooting match. I'd prefer Cody to be the sergeant in charge, but he had 72 guys. You can't take away chain of command, the understanding of such, cooperation, and the ability to obey orders.
 
 [02:24:50] Art Bell:  
 Okay, I'm not sure where you're going with this.

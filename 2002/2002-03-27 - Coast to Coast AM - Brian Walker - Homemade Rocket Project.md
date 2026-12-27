@@ -509,7 +509,7 @@ How much does it? You went up in a MiG what?
 MiG-25.
 
 [00:56:03] Art Bell:  
-MiG, oh my! What does it cost to take a ride to MiG 25?
+MiG, oh my! What does it cost to take a ride to MiG-25?
 
 [00:56:06] Brian Walker:  
 That was about $11,000.

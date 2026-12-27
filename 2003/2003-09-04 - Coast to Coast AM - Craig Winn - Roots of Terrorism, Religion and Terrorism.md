@@ -581,7 +581,7 @@ That's an entirely different experience. You know, the trigger doesn't know that
 That's right,
 
 [01:02:29] Craig Winn:  
-And very very odd. They take me finally after they change cars, they change drivers to a bunker that's in this rock building underground. We walk through a series of steel doors, guards in a collection of either M16s or AK47s all the way along, go into one final steel door down in this basement. Basement's only about five feet ten. One light, broken light bulb hanging in the middle of the room. One table with steel chairs looks like a prison interrogation room.
+And very very odd. They take me finally after they change cars, they change drivers to a bunker that's in this rock building underground. We walk through a series of steel doors, guards in a collection of either M16s or AK-47s all the way along, go into one final steel door down in this basement. Basement's only about five feet ten. One light, broken light bulb hanging in the middle of the room. One table with steel chairs looks like a prison interrogation room.
 
 [01:03:04] Art Bell:  
 Oh brother!
