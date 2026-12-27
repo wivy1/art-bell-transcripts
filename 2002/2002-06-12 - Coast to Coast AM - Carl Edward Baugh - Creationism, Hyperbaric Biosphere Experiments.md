@@ -11,7 +11,7 @@ Well, I was going to lead off with regular news this morning, but a good ham fri
 
 Headline is now showing on satellite TV: secret American spy photos. This is a lead story on Drudge, from the Guardian. European satellite TV viewers, brace yourself, folks, can watch live broadcasts of peacekeeping and anti-terrorist operations being conducted by the U.S. spy planes over the Balkans. Normally secret video links from the American spies in the sky have a serious security problem, a problem that will make it easier for terrorists to tune in to live video of U.S. intelligence activity than to get Disney cartoons or new release movies. For more than six months, six months, live pictures from manned spy aircraft and drones have been broadcast through a satellite over Brazil. The satellite Telstar 11 is a commercial TV relay. The U.S. spy plane broadcasts are not encrypted, meaning that anyone in the region with a normal satellite TV receiver can watch surveillance operations as they happen. The satellite feeds also have been connected to the internet, potentially allowing the missions to be watched from anywhere around the globe. 
 
-NATO officials, I'm jumping ahead, whose forces in the former Yugoslavia depend on the U.S. missions for intelligence, had first expressed disbelief at the reports. After inquiring, a NATO spokesman confirmed, "We're aware that this imagery is put on a communication satellite. The distribution of this material is handled by the United States, and we're content that they're following appropriate levels of security. This lapse in U.S. security was discovered last year by a British engineer and satellite enthusiast, John Locker, and he went nuts. You know, he thought the U.S. had committed a deadly error, and he tried to tell everybody about it. They didn't want to listen. They just didn't want to listen. The flights conducted by U.S. Army and Navy units and AirScan Inc., a Florida-based private military company, are used to monitor terrorists and smugglers trying to cross borders, to track down arms caches, keep watches on suspect premises. The aircraft are equipped to watch at night using infrared, and we quote we we seem to be transmitting this information potentially straight to our enemies," said one U.S. military intelligence official who was alerted to the leak. Adding, " quote I'd I'd be worried that using this information, the people we are tracking will see what we are looking at, and much more worryingly, what we are not looking at. This could let people see where our forces are and what they're doing. That's putting our boys at risk. So, in other words, it boils down to the fact that for six months, all the secret spy operations there have been on open satellite TV, washing over Europe. Holy mackerel! I know it's unbelievable, but it's from the Guardian in Great Britain, well respected, and it's a it's the number one item on on Matt Drudge's site. And I caught it just before airtime, thanks to a good friend of mine. Un unblinking, believable. Oh man! 
+NATO officials, I'm jumping ahead, whose forces in the former Yugoslavia depend on the U.S. missions for intelligence, had first expressed disbelief at the reports. After inquiring, a NATO spokesman confirmed, quote, "We're aware that this imagery is put on a communication satellite. The distribution of this material is handled by the United States, and we're content that they're following appropriate levels of security," end quote. This lapse in U.S. security was discovered last year by a British engineer and satellite enthusiast, John Locker, and he went nuts. You know, he thought the U.S. had committed a deadly error, and he tried to tell everybody about it. They didn't want to listen. They just didn't want to listen. The flights conducted by U.S. Army and Navy units and AirScan Inc., a Florida-based private military company, are used to monitor terrorists and smugglers trying to cross borders, to track down arms caches, keep watches on suspect premises. The aircraft are equipped to watch at night using infrared, and we- quote, "We seem to be transmitting this information potentially straight to our enemies," said one U.S. military intelligence official who was alerted to the leak, adding, quote, "I'd be worried that using this information, the people we are tracking will see what we are looking at, and much more worryingly, what we are not looking at. This could let people see where our forces are and what they're doing. That's putting our boys at risk." So, in other words, it boils down to the fact that for six months, all the secret spy operations there have been on open satellite TV, washing over Europe. Holy mackerel! I know it's unbelievable, but it's from the Guardian in Great Britain, well respected, and it's a it's the number one item on on Matt Drudge's site. And I caught it just before airtime, thanks to a good friend of mine. Un unblinking, believable. Oh man! 
 
 U.S. Air Force MC-130H transport plane carrying 10 people crashed on takeoff in Afghanistan Wednesday. Now we have three Americans dead. Seven others escaped with rather minor injuries. A crash, the deadliest in the Afghan campaign since seven Marines were killed in January, did not appear to have been caused by hostile fire. The jury, in its seventh day of deliberating Arthur Andersen's obstruction of justice trial, said it was deadlocked. But the judge told them, "Get back to work. Anyway, don't care if you're deadlocked, really. Go back to work." And they said, "We're not able to reach a unanimous decision." But the you know the judge said, "Try harder, I guess." 
 
@@ -575,13 +575,31 @@ Ah ha ha! So with the with the with double the density or or double the pressure
 Oh, be very lethargic to say the least. So when we double the atmospheric pressure and slightly enrich the oxygen-only slightly-most people say, "Oh, well, it's double the atmospheric pressure." You can't do that because you build up oxygen toxicity, especially if you're simultaneously doubling the atmospheric pressure.
 
 [00:55:53] Art Bell:  
-But in Jurassic Park, they were running fast.
+Yeah, but in Jurassic Park, they were running fast.
 
 [00:55:56] Carl Edward Baugh:  
-Yes, but they were under. Unfortunately, there's a lot of dreamworks going on, and I think the parent organization has the right title. Do
+Yes, but they were under- Unfortunately, there's a lot of DreamWorks
+
+[00:56:02] Art Bell:  
+Yeah, I know, I know.
+
+[00:56:02] Carl Edward Baugh:  
+Going on, and I think the parent organization has the right title.
 
 [00:56:07] Art Bell:  
-You think, Doctor? That do you think, Doctor? Excuse me. That if I mean you're out there digging up dinosaurs.
+Do you think-
+
+[00:56:08] Carl Edward Baugh:  
+But I was
+
+[00:56:08] Art Bell:  
+Do you think, Doctor, that-
+
+[00:56:08] Carl Edward Baugh:  
+Extremely intrigued.
+
+[00:56:10] Art Bell:  
+Do you think, Doctor, excuse me, that if- I mean, you're out there digging up dinosaurs.
 
 [00:56:14] Carl Edward Baugh:  
 Yes, and searching for living dinosaurs, as you read.
@@ -764,7 +782,19 @@ Before the six days began, since we know that living systems and the universal s
 No planets, no suns, no systems, no anything.
 
 [01:10:54] Carl Edward Baugh:  
-No, so so we don't have the lightning strokes and the crescendo of thunder. Yep. Yep. Everything had to be created intact. In fact,
+No, so we don't have the lightning strokes and the crescendo
+
+[01:10:59] Art Bell:  
+Yep.
+
+[01:11:00] Carl Edward Baugh:  
+Of thunder.
+
+[01:11:01] Art Bell:  
+Yep.
+
+[01:11:02] Carl Edward Baugh:  
+Everything had to be created intact. In fact,
 
 [01:11:05] Art Bell:  
 So there was no space. There was no time.

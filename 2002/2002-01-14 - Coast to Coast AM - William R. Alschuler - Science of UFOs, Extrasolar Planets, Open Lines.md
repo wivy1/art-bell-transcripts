@@ -897,20 +897,38 @@ Well, it depends what you're seeing with. With the naked eye, it's in the severa
 Millions.
 
 [00:57:42] William R. Alschuler:  
-And if you actually total up the number of stars we think are there by various techniques of estimation. Yes, you get something like 300 billion.
+And if you actually total up the number of stars we think are there by various techniques of estimation-
+
+[00:57:48] Art Bell:  
+Yes.
+
+[00:57:49] William R. Alschuler:  
+You get something like 300 billion.
 
 [00:57:51] Art Bell:  
-Three hundred billion in our stars in our
+Three hundred billion-
 
 [00:57:53] William R. Alschuler:  
-Galaxy.
+In our-
+
+[00:57:53] Art Bell:  
+Stars.
+
+[00:57:53] William R. Alschuler:  
+In our galaxy.
 
 [00:57:54] Art Bell:  
 All right, Professor, hold on. 300 billion in our galaxy-that would be stars, which are suns. The majority of which would have planets around them. Think about the numbers. I'm Art Bell. We'll be right back.
 
-Once again, Doctor Alschuler, welcome back. 300 billion suns in our galaxy. Right.
+Once again, Doctor Alschuler, welcome back. 300 billion suns in our galaxy.
 
 [00:58:19] William R. Alschuler:  
+Right.
+
+[00:58:20] Art Bell:  
+Huh.
+
+[00:58:21] William R. Alschuler:  
 And of those, a very large number are more or less like the sun. A minority are brighter and hotter. The majority are as bright as or fainter than the sun and cooler,
 
 [00:58:31] Art Bell:  

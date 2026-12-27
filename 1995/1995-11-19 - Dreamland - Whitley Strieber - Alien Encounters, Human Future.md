@@ -198,16 +198,22 @@ All right, and all of that aside, there are also very strong rumors that Iran, p
 If they haven't obtained semi-operational nuclear devices or enriched uranium in some quantities, it would be extraordinary. The Soviet system has been hemorrhaging that kind of stuff because the payment that has been offered has been so huge, and it has mostly been gold offered. Where individuals who are presently living in a very, very dismal circumstance are offered the equivalent of four or five million dollars in gold for a relatively easily smuggleable amount of enriched uranium, and I'm sure that that's been successfully done. I mean, when you look at the condition that the CIA is in and the German intelligence is in, which is also in a very poor state, those are the two primary intelligence organizations that could stop something like that. This, you see, that they're not capable of doing it, and therefore, it's happened and is happening.
 
 [00:17:44] Art Bell:  
-If a nuclear device were to detonate in an unfriendly manner, would you expect the primary target to be Jerusalem, Tel Aviv, or Washington? Well,
+If a nuclear device were to detonate in an unfriendly manner, would you expect the primary target to be Jerusalem, Tel Aviv, or Washington?
 
 [00:17:58] Whitley Strieber:  
-First of all, the detonation will be totally unexpected. It'll happen all of a sudden with absolutely no warning at all.
+Well, first of all, the detonation will be totally unexpected. It'll happen all of a sudden with absolutely no warning at all.
 
 [00:18:04] Art Bell:  
-Just
+Just like-
 
 [00:18:04] Whitley Strieber:  
-Like it, of course. By a device that's been reassembled on site.
+It-
+
+[00:18:05] Art Bell:  
+Of course.
+
+[00:18:05] Whitley Strieber:  
+It- by a device that's been reassembled on site.
 
 [00:18:08] Art Bell:  
 Yes.
@@ -452,7 +458,13 @@ That's true. All right, here comes some tough. I'm going to ask some fast questi
 Okay.
 
 [00:39:37] Art Bell:  
-You said you you'd had really were ready to have nothing more to do with UFO research, and now you seem to be back, changing your mind. Yes. Why?
+You said you you'd had really were ready to have nothing more to do with UFO research, and now you seem to be back, changing your mind.
+
+[00:39:46] Whitley Strieber:  
+Yes.
+
+[00:39:47] Art Bell:  
+Why?
 
 [00:39:48] Whitley Strieber:  
 Well, for two reasons. I backed away from this whole thing because there was so much, as far as the UFO research was, that there was so much hostility towards me in the UFO community and fear that I could not function, and therefore, I mean, there was nothing to do but back off. They were-it was unbelievable. I still don't understand quite what happened. It's over now. I mean, people aren't like that toward me anymore. They realize that I'm. I guess they've just gotten used to me. I don't know. So it's safe to be back. 
@@ -460,18 +472,24 @@ Well, for two reasons. I backed away from this whole thing because there was so 
 But the more critical thing was this: I was terribly concerned that the visitors were evil, and that they were-they were that that the human mind had to accept their presence in order for them to really penetrate our reality, and that I was a shill for these things, and I did not want that. I did not want to be someone who was opening people's minds to something that we in the end could not handle, and I just basically backed off in 1989 at a moment when things were just on the edge of really. I think there was really going to be a big, big change, and I just backed off because I was not ready for that. I did not know what would happen.
 
 [00:41:01] Art Bell:  
-Okay, you made lots of comments that insiders have approached you with unreleased information. Yeah, is that true? And can you tell us any more about it, or is it still undercover? It's
+Okay, you made lots of comments that insiders have approached you with unreleased information. Is that-
+
+[00:41:06] Whitley Strieber:  
+Yes.
+
+[00:41:07] Art Bell:  
+Is that true? And can you tell us any more about it, or is it still undercover?
 
 [00:41:11] Whitley Strieber:  
-A complicated situation. The I've been approached by lots of insiders, ranging from the leaders of different countries to people inside the various parts of the United States government that are referring to this in different ways, to congressional investigators investigating them and trying to put pressure on me to give me their names, et cetera. So it's been a long, boring thing, and I'm not very interested in it. I'm not a big, but yeah, I what I can say is this: there is a very complicated and pretty big thing in the United States that that within the government and outside of it that knows a lot about the UFO business, studies it, and has used it for for in various ways, and has a pretty unsuccessful relationship with the visitors. 
+It's a complicated situation. The- I've been approached by lots of insiders, ranging from the leaders of different countries to people inside the various parts of the United States government that are referring to this in different ways, to congressional investigators investigating them and trying to put pressure on me to give me their names, et cetera. So it's been a long, boring thing, and I'm not very interested in it. I'm not a big, but yeah, I what I can say is this: there is a very complicated and pretty big thing in the United States that that within the government and outside of it that knows a lot about the UFO business, studies it, and has used it for for in various ways, and has a pretty unsuccessful relationship with the visitors. 
 
 I'll show you how unsuccessful. If you go to places near certain military bases, like the Antelope Valley down in California near around Edwards, you will find that the ordinary people out there have horrible encounter experiences, almost exclusively. But you go to a place like the Hudson Valley where I live, and the experiences are still difficult, but they're very livable and they're very interesting by comparison. The reason is that the way the visitors around those bases and that are connected with those bases are, is very, very different from the ways that the ones that are not connected with the bases are. Because apparently, you're looking at an incredibly tough military operation around those bases, and something much more humane and much more viable out where the more ordinary people live. And what does that tell you about our government's relationship with the visitors?
 
 [00:43:00] Art Bell:  
-Well, I can't imagine a military involvement with the visitors being benign. Being
+Well, I can't imagine a military involvement with the visitors being benign.
 
 [00:43:05] Whitley Strieber:  
-What?
+Being what?
 
 [00:43:05] Art Bell:  
 Benign. In the sense,
@@ -744,19 +762,34 @@ Yeah. One pass. Terence McKenna told me the same thing that this listener is tel
 An altered state.
 
 [01:04:56] Whitley Strieber:  
-Or an altered state. I do know one thing: that that the whole way this country deals with drugs is nuts. It's crazy. We're in loony land when it comes to that. We have not figured out how to deal with these substances. But these substances are so powerful, and many of them are so new, or so new to this society, that it's not surprising that we don't deal very well with it.
+Or an altered state. I do know one thing: that that the whole way this country deals with drugs is nuts. It's crazy. We're in loony land when it comes to that. We have not figured out how to deal with these substances. But these substances are so powerful, and many of them are so new, or so new to this society, that it's not surprising that we don't deal very well with it yet.
+
+[01:05:19] Art Bell:  
+No, it-
 
 [01:05:19] Whitley Strieber:  
-Yes, give us time.
+Give us time.
 
 [01:05:20] Art Bell:  
 Yeah, hopefully, maybe in the next evolution, east of the Rockies, you're on the air with Whitley Strieber. Hi.
 
 [01:05:26] Caller 3 (Dave):  
-Hello, Art. This is Dave from Cape Coral, Florida. Cape Coral, Florida. All right. Yeah, I was wondering if your guest could tell us anything about the Philadelphia Experiment. Oh. Know something about time travel? All
+Hello, Art. This is Dave from Cape Coral, Florida.
+
+[01:05:28] Art Bell:  
+Cape Coral, Florida. All right.
+
+[01:05:30] Caller 3 (Dave):  
+Yeah, I was wondering if your guest could tell us anything about the Philadelphia Experiment. He seems-
+
+[01:05:34] Art Bell:  
+Oh.
+
+[01:05:34] Caller 3 (Dave):  
+Seems to know something about time travel.
 
 [01:05:35] Art Bell:  
-Right, Whitley. What do you know about the Philadelphia Experiment? What did something back then really happen, or do you think not?
+All right, Whitley. What do you know about the Philadelphia Experiment? What did something back then really happen, or do you think not?
 
 [01:05:42] Whitley Strieber:  
 I don't have an answer to that question as to whether or not something really happened. I do feel that that experimentation with super high intensity magnetic fields
