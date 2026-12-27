@@ -29,7 +29,7 @@ Alright. That answer would definitely qualify you for the Clinton administration
 Thank you very much! I'll go further if you'd like to.
 
 [00:00:58] Art Bell:  
-Assuming that they are unidentified, and I will concede that point, being from earth or being from elsewhere, I guess, is what I'm really asking Dr.?
+Assuming that they are unidentified, and I will concede that point, being from earth or being from elsewhere, I guess, is what I'm really asking, Dr.?
 
 [00:01:11] Frank E. Stranges:  
 Alright.
@@ -1331,7 +1331,7 @@ Yes.
 About the, um, interference by alien beings, perhaps long ago, that interfered with our DNA structure? And that, perhaps, they're back here now to re-establish that full potential that we have?
 
 [01:25:11] Art Bell:  
-Um Hm. Alright. I think if you're listening carefully, uh, that couldn't be from your perspective, could it Dr.? Or could it?
+Um Hm. Alright. I think if you're listening carefully, uh, that couldn't be from your perspective, could it, Dr.? Or could it?
 
 [01:25:23] Frank E. Stranges:  
 No. No, I haven't touched on that tonight at all.
@@ -1832,7 +1832,7 @@ Alright.
 And in the Dead Sea Scrolls he is revealed as God Incarnate.
 
 [01:59:10] Art Bell:  
-You must run into a lot of trouble, uh, Dr. with religious folk? Umm.
+You must run into a lot of trouble, uh, Dr., with religious folk? Umm.
 
 [01:59:19] Frank E. Stranges:  
 Oddly, oddly enough, only some of the leaders!

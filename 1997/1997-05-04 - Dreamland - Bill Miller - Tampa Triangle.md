@@ -1051,7 +1051,7 @@ So basically, you verify the story the captain told about the collision, and the
 Yeah, I have friends. I used to work for the Department of Transportation, and the friends that I worked for actually went out there and helped pull in many people who had passed on, and some of the people that were actually survivors that fell off the bridge. There was one incident where the a man was driving a little pickup truck, and it the roadway actually fell down onto the ship that hit the ship, and he bounced and actually survived.
 
 [01:08:11] Art Bell:  
-Good heavens! So I guess I guess Captain, a lot of people down there apparently know about this.
+Good heavens! So I guess I guess, Captain, a lot of people down there apparently know about this.
 
 [01:08:18] Bill Miller:  
 Yes, the fellow that he rode the bridge down when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.

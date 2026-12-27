@@ -1670,7 +1670,7 @@ Yeah. All right. Well, at least I wanted to touch on it. So, where would you two
 We are very close because we are both. I like to say. I like to think we're both responsible scientists. Where we differ is in how we choose to apply our resources.
 
 [01:51:51] Art Bell:  
-Doctor is Seth Shostak a responsible scientist?
+Doctor, is Seth Shostak a responsible scientist?
 
 [01:51:56] H. Paul Shuch:  
 Yes, I would say he is. Even though he and I disagree on many details of how to do research.

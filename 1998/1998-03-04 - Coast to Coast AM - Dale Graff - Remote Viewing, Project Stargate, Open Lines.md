@@ -1805,7 +1805,7 @@ West Virginia. All right. Welcome to the program.
 I wanted to ask Mister Graff some questions. I wanted to know if he had ever run across knowledge of an ASA Army Security Agency program that was similar to his. It was called War Mage, and was back in the late '60s, like '67, '68 on. That used so-called volunteer GIs and enhanced their natural psychic abilities. The use of psychotropic drugs and hypnosis. And as my understanding, this place that was run out of a place called. Vint Hill Farm in Virginia. Now, Vint Hill Farm is an ASA base that's operated by the Signal Corps. You ever heard of like
 
 [02:30:31] Art Bell:  
-What was the what was sir what was the name of the operation again?
+What was the what was, sir, what was the name of the operation again?
 
 [02:30:35] Caller 10:  
 War Mage, capital W A R space capital M A G E

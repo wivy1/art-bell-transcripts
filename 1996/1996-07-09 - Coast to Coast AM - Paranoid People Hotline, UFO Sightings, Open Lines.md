@@ -635,7 +635,7 @@ Yeah, you're.
 Why could not our beloved Creator create something somewhere else?
 
 [00:46:52] Art Bell:  
-Well, he could, and the answer is sir. The answer is he could, but the people who worship want to think that they are the only ones that were created. Right,
+Well, he could, and the answer is, sir. The answer is he could, but the people who worship want to think that they are the only ones that were created. Right,
 
 [00:47:02] Caller 9:  
 But I mean that's kind of an angle on it, sir. You know,

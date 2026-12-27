@@ -995,7 +995,7 @@ Well, I would have been certainly happier had they said it may be caused by a tr
 Right. They didn't even go into the geometric patterns that are up there.
 
 [01:50:01] Art Bell:  
-Sure. It goes to a question about Professor, scientific bias. There is an awful lot of it, isn't there? Which is connected to the chuckle factor.
+Sure. It goes to a question about, Professor, scientific bias. There is an awful lot of it, isn't there? Which is connected to the chuckle factor.
 
 [01:50:10] Albert A. Harrison:  
 Yes, I think. But this can also be true on everybody's part. That once we form an impression of something, we tend to process additional information both to bolster our initial opinion. It can be shaken, it can be changed, but my hunch is that yes, there is a bias in science against this interpretation, but there may also be a bias in some quarters against the an illusion of light interpretation.

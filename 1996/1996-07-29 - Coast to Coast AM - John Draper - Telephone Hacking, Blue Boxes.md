@@ -518,7 +518,7 @@ Oh, it hacking your mail?
 Oh yeah. You can imagine how many hackers want to hack Captain Crunch's mail.
 
 [00:38:59] Art Bell:  
-I can. yes of course so he so there was a war on well you know you're almost a public person Captain
+I can. yes of course so he so there was a war on well you know you're almost a public person, Captain
 
 [00:39:08] John Draper:  
 Yes that's precisely it and

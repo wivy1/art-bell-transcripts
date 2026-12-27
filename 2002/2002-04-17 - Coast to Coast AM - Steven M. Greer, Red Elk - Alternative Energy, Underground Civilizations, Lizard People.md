@@ -1253,7 +1253,7 @@ That's right. That's just part of what's going on, Mister Bell.
 Well, I am getting a ton of reports about some really strange stories and mirrors now.
 
 [02:16:37] Red Elk:  
-This sir is just you're just starting you're within the iceberg but still on the edge. There's so many things that are going to be happening that through this dimensional shift, through the mousetrap and the cheese, and all coming to it, it's all related. It's all mitochondrial action, and it's all for the great shift that's coming on our planet.
+This, sir, is just you're just starting you're within the iceberg but still on the edge. There's so many things that are going to be happening that through this dimensional shift, through the mousetrap and the cheese, and all coming to it, it's all related. It's all mitochondrial action, and it's all for the great shift that's coming on our planet.
 
 [02:17:04] Art Bell:  
 When people say to you that you're nuts, what do you tell them?

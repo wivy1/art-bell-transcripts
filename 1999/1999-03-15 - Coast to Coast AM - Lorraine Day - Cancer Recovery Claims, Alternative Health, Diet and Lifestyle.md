@@ -1693,7 +1693,7 @@ Heart disease. The biggest. The biggest thing in heart disease is your history, 
 No, it isn't. No, it isn't. I'm sorry, it is not.
 
 [02:16:43] Caller 16:  
-Oh, doctor Day, I'm so sorry, but history number one. When a patient or a client, whatever you want to call it, person, when they comes in, the first thing you do is get a history from them.
+Oh, Doctor Day, I'm so sorry, but history number one. When a patient or a client, whatever you want to call it, person, when they comes in, the first thing you do is get a history from them.
 
 [02:16:55] Lorraine Day:  
 No,
@@ -1924,7 +1924,7 @@ I haven't heard that.
 Why do people talk against the kind of things that are the best for the human body?
 
 [02:27:32] Art Bell:  
-Against sir, I haven't heard that. Not on this program, anyway.
+Against, sir, I haven't heard that. Not on this program, anyway.
 
 [02:27:36] Caller 19:  
 Well, what are the benefits then that Dr. Day is talking about that cayenne, for instance, will help the human body?

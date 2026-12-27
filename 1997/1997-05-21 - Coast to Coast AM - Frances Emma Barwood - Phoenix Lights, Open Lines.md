@@ -869,7 +869,7 @@ And they don't want to investigate any of those things either.
 There was another really strange thing that I thought that happened in my neck of the woods here, and that was about a half an hour after the thing floated by, just an enormous amount of helicopter activity up up here. They were flying north from my house and seemed to be landing someplace, and one flew right over my house and almost stopped.
 
 [01:00:27] Art Bell:  
-Military sir, military or civilian?
+Military, sir, military or civilian?
 
 [01:00:30] Caller 3 (Scott):  
 I have no idea. By that time it was about 9 o'clock at night, and all I could see were lights.

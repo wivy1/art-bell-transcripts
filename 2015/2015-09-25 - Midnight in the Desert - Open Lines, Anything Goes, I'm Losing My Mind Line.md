@@ -2397,7 +2397,7 @@ Oh, she definitely was. Yes.
 And the whole concept of souls being special and how souls are rare made me start to think about you know how there's 7 billion people in the world, populations continuing to climb, and just more and more youth these days. And I say youth,
 
 [01:58:50] Art Bell:  
-Maybe it's actually sir. Maybe it's cheapening souls. The fact that there are 7 billion almost doesn't that somewhat cheapen the whole thing?
+Maybe it's actually, sir. Maybe it's cheapening souls. The fact that there are 7 billion almost doesn't that somewhat cheapen the whole thing?
 
 [01:58:59] Caller 30 (Quake Guy):  
 Yeah, that's kind of what I wanted to ask you, Art.
