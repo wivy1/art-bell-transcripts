@@ -364,7 +364,7 @@ You may recall.
 Do you know what year that-
 
 [01:09:01] Steven M. Greer:  
-I believe that was ninety-five. I'd have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
+I believe that was '95. I'd have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
 
 [01:09:07] Art Bell:  
 Now, this was Mr. Rockefeller requesting the information to give to the president at a summer vacation retreat.

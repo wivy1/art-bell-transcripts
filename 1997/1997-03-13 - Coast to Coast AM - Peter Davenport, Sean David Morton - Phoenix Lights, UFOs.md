@@ -1296,7 +1296,7 @@ Okay, Sean, I read in a book by James Laver, written in 1942, called Nostradamus
 Yeah, it was the it's the destruction of New York City. Yeah, I guess that would be pretty major. Yeah, and he gives and actually Nostradamus only gives seventh. He doesn't specifically say the seventh day, but he says July of 1999. 1999, he talks about the new city at the 45th parallel is attacked by from the sky by somebody he calls the King of Terror, and has some it has a lot to do. My interpretation of it is that it's a some kind of nuclear attack via a submarine. Something sneaks up on the coast and lobs a bomb onto New York. Actually, New York City is successfully defended during the first attack, but the electromagnetic pulse actually wipes out all the banking records and all the computer records and causes a pretty substantial mass evacuation of New York. But as I was saying in my predictions, that I think that we're going to have a full-scale war sometime by late 1998, and that July of 1997 to be a some kind of sneak attack, I think, by the Islamic Jihad.
 
 [02:39:04] Art Bell:  
-Or 98 is really shaping up as a lousy year.
+Or '98 is really shaping up as a lousy year.
 
 [02:39:07] Sean David Morton:  
 No, it's going to be a you know it's once again it's the year it's a it's a numerologically it's a nine year it's

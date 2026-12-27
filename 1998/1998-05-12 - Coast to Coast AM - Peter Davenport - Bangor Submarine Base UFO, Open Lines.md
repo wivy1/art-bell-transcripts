@@ -1268,7 +1268,7 @@ Well, I was traveling from the Space Society's meeting in Arizona, coming back f
 On what date, Doctor?
 
 [01:35:18] Caller 11 (Dr. Singh):  
-Twenty second.
+22nd.
 
 [01:35:20] Art Bell:  
 April 22nd.

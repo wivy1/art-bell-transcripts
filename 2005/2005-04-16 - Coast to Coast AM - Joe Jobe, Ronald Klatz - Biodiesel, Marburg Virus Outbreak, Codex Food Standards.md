@@ -612,10 +612,10 @@ Wow!
 Wow! So what this means is that people do not have anyone who was not around in 1957 has no immunity to this stuff.
 
 [01:04:07] Art Bell:  
-Well, I remember hearing that on another program, and I wanted to ask those who were born previously to fifty seven. How many of us would likely have immunity?
+Well, I remember hearing that on another program, and I wanted to ask those who were born previously to '57. How many of us would likely have immunity?
 
 [01:04:21] Ronald Klatz:  
-People prior to fifty seven would probably, you know, there would be. Well, it's kind of hard to say. Generally, 10% of the population will come down with the influenza in any one year. But in a pandemic and an influenza outbreak that strikes a large percentage of the population as a killer virus, generally it's more than that. Maybe as much as 25% are exposed to it.
+People prior to '57 would probably, you know, there would be. Well, it's kind of hard to say. Generally, 10% of the population will come down with the influenza in any one year. But in a pandemic and an influenza outbreak that strikes a large percentage of the population as a killer virus, generally it's more than that. Maybe as much as 25% are exposed to it.
 
 [01:04:52] Art Bell:  
 Doctor, hold on. Doctor Ronald Klatz is my guest, and we're discussing once again the little things. But it's the little things that can get you. I can't fathom how they could have sent that out. I can't fathom it. Can any of you out there?

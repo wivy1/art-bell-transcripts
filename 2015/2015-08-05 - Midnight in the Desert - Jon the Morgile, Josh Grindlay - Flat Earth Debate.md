@@ -2477,7 +2477,7 @@ Well,
 I'll take my answer off the air.
 
 [02:30:32] Art Bell:  
-Okay. All right. No problem. Probably never. Well, that's not true. I won't say never. We have a restriction against playing tunes prior to 1972, unless they have been remastered, so that's the deal. So I don't want to say never because they are actually in talks so that the people who had songs that are, you know, prior to 1972 can be played and can be paid for. But right now there's no mechanism to pay for them, so we're stuck. I'm sorry, there's nothing we can do. Hopefully, the talks are underway right now. They'll get it straightened out, and then as we can play current commercial music post 72, soon we'll be able to play the stuff prior to 72. I hope that kind of answers your question. Let's go to Charlotte, something or another. Hello, on the phone.
+Okay. All right. No problem. Probably never. Well, that's not true. I won't say never. We have a restriction against playing tunes prior to 1972, unless they have been remastered, so that's the deal. So I don't want to say never because they are actually in talks so that the people who had songs that are, you know, prior to 1972 can be played and can be paid for. But right now there's no mechanism to pay for them, so we're stuck. I'm sorry, there's nothing we can do. Hopefully, the talks are underway right now. They'll get it straightened out, and then as we can play current commercial music post '72, soon we'll be able to play the stuff prior to '72. I hope that kind of answers your question. Let's go to Charlotte, something or another. Hello, on the phone.
 
 [02:31:33] Caller 15 (Calvin):  
 Hello, it's Calvin.
