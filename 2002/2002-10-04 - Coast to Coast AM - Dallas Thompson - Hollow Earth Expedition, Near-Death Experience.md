@@ -3098,7 +3098,7 @@ Me being legally blind, I'm sensitive vibrations and frequencies. I pick up on t
 Murdered. They're murdered by this negative energy.
 
 [02:08:54] Dallas Thompson:  
-Yeah, and that's what's happening to our energy grids. That's why Mother Earth is tired. She said enough is enough. And I'd like to touch on the pole too-the possible red shift and blue shift. It's not just planet X that is responsible for the shift. It's a wave, a magnetic wave. It could be coming from Eta Carinae. It could be an implosion or explosion that just as Planet X comes in our orbit, it could push it closer or another planet. When I say Planet X, I mean a planet that is mysterious. That's the thought and image that comes to my mind is Wormwood. But we are going to have a shift.
+Yeah, and that's what's happening to our energy grids. That's why Mother Earth is tired. She said enough is enough. And I'd like to touch on the pole too-the possible red shift and blue shift. It's not just Planet X that is responsible for the shift. It's a wave, a magnetic wave. It could be coming from Eta Carinae. It could be an implosion or explosion that just as Planet X comes in our orbit, it could push it closer or another planet. When I say Planet X, I mean a planet that is mysterious. That's the thought and image that comes to my mind is Wormwood. But we are going to have a shift.
 
 [02:09:32] Art Bell:  
 Well, so it's entirely possible, Dallas, that you're going to go into this hole and you're never coming back.

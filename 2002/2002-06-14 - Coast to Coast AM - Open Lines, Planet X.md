@@ -1022,7 +1022,7 @@ I've become a huge fan over the past couple years. I get the privilege of workin
 It's a way to pass time, huh?
 
 [01:10:02] Caller 13 (John):  
-Yeah, it is. It's great. One thing I haven't heard people talk about-maybe I've missed it-is there life on this planet X? You know, the-
+Yeah, it is. It's great. One thing I haven't heard people talk about-maybe I've missed it-is there life on this Planet X? You know, the-
 
 [01:10:11] Art Bell:  
 Well, if you believe Sitchin, then yes.
@@ -2913,7 +2913,7 @@ I have a little question, really quick. I'm in the United States Air Force.
 Oh.
 
 [02:30:48] Caller 36:  
-And it's funny, you know, we don't really hear much about this planet X.
+And it's funny, you know, we don't really hear much about this Planet X.
 
 [02:30:52] Art Bell:  
 You're active duty now.

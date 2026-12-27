@@ -62,16 +62,16 @@ With the heliacal rising of Sirius. Now we were projecting that in this mysterio
 All right, Larry Hunter, of course, thought there was a dig going on between the king and queen's chamber, and
 
 [00:14:26] Richard C. Hoagland:  
-Well, actually, that's not quite true. Larry has been telling us that there is a set of secret rooms lower down in the pyramid, and that what we were suspecting and what he apparently confirmed with his photographs was tunneling from above the king's chamber in an effort to go down and connect with these rooms.
+Well, actually, that's not quite true. Larry has been telling us that there is a set of secret rooms lower down in the pyramid, and that what we were suspecting and what he apparently confirmed with his photographs was tunneling from above the King's Chamber in an effort to go down and connect with these rooms.
 
 [00:14:50] Art Bell:  
 Right, Dannion Brinkley.
 
 [00:14:51] Richard C. Hoagland:  
-Tunneling began above the king's chamber in both our scenarios.
+Tunneling began above the King's Chamber in both our scenarios.
 
 [00:14:54] Art Bell:  
-Yes, Dannion Brinkley reports indeed in a discussion with Hawass, he confirmed. Zahi confirmed, they are digging, but it is all above the king's chamber, right?
+Yes, Dannion Brinkley reports indeed in a discussion with Hawass, he confirmed. Zahi confirmed, they are digging, but it is all above the King's Chamber, right?
 
 [00:15:07] Richard C. Hoagland:  
 Okay. Earlier this week, I had a call. I had two calls from Mohammed Cherady, who is the editor of El Wafd, which is the major opposition newspaper in Cairo. He and Larry Hunter, literally, you know, the old joke about bearding the lion in his den. Yes. They went to Hawass's office and they had tea. And Hawass was deferential to Cherady because he represents a significant editorial opinion in Cairo.
@@ -98,7 +98,7 @@ Exactly. The power cord, the whole thing. Yep. Well, what Hawass flatly claimed 
 Really.
 
 [00:16:19] Richard C. Hoagland:  
-The only thing he said he was doing was cleaning hieroglyphics upstairs above the king's chamber. Now this is pretty amazing because there are no hieroglyphics upstairs above the king's chamber, there are some red painted dog marks, which Howard Vyse found in 1837, which are in dispute between Egyptologists and others as to whether they were even part of the original pyramid construction. There is a major contention by Zecharia Sitchin that they are fakes, and he provides good data that they in fact were faked by Howard Vyse back in 1837. All right. So Hawass is upstairs cleaning them. Now, here's a problem. The upper level chambers are made of granite. They are composed of 70-ton blocks which have been cracked by massive earthquakes in the last several thousand years. Of granite slabs placed crosswise across the king's chamber in five relieving chambers up above. The bags of limestone that Larry and Company found, and that Mr. Danley is going to confirm in his discussion in a few minutes, would be absolutely ill-suited, if not silly, to be used to repair or to restore granite blocks. This limestone is so friable. I mean, you have a chunk of it, right?
+The only thing he said he was doing was cleaning hieroglyphics upstairs above the King's Chamber. Now this is pretty amazing because there are no hieroglyphics upstairs above the King's Chamber, there are some red painted dog marks, which Howard Vyse found in 1837, which are in dispute between Egyptologists and others as to whether they were even part of the original pyramid construction. There is a major contention by Zecharia Sitchin that they are fakes, and he provides good data that they in fact were faked by Howard Vyse back in 1837. All right. So Hawass is upstairs cleaning them. Now, here's a problem. The upper level chambers are made of granite. They are composed of 70-ton blocks which have been cracked by massive earthquakes in the last several thousand years. Of granite slabs placed crosswise across the King's Chamber in five relieving chambers up above. The bags of limestone that Larry and Company found, and that Mr. Danley is going to confirm in his discussion in a few minutes, would be absolutely ill-suited, if not silly, to be used to repair or to restore granite blocks. This limestone is so friable. I mean, you have a chunk of it, right?
 
 [00:17:39] Art Bell:  
 Yes, I do.
@@ -200,7 +200,7 @@ Well, we built space hardware using the acoustic levitation to manufacture new m
 All right. Well, now let me understand. What work took you to Giza to the pyramid? Why were you there?
 
 [00:25:45] Tom Danley:  
-Well, the same producer, Boris, called me and asked me if I could take measurements inside the pyramid of the acoustics because it has anyone who's ever been inside there is usually struck by the sound properties of especially if you're laying in the sarcophagus in the king's chamber. So he asked me to take a look at the mechanical drawings of the place and see if I could guess what I might find. So I did that analysis, and then he said, "Well, good. Get your equipment together. You're going to Egypt." So he sent me over there with a film crew, and we spent, gosh, I spent four nights in the pyramid after the all the visitors had left.
+Well, the same producer, Boris, called me and asked me if I could take measurements inside the pyramid of the acoustics because it has anyone who's ever been inside there is usually struck by the sound properties of especially if you're laying in the sarcophagus in the King's Chamber. So he asked me to take a look at the mechanical drawings of the place and see if I could guess what I might find. So I did that analysis, and then he said, "Well, good. Get your equipment together. You're going to Egypt." So he sent me over there with a film crew, and we spent, gosh, I spent four nights in the pyramid after the all the visitors had left.
 
 [00:26:45] Art Bell:  
 Oh, you poor guy.
@@ -215,7 +215,7 @@ So you probably felt a little like a modern Indiana Jones.
 Yes, particularly later when we had to place the sensors and microphones in the upper layers of the structure. It's a little bit like spelunking, except you're going up some of the time, and it's of course absolutely pitch black, so you have to wear lights on your head, you know, mining lights. And it's it was quite an adventure, I'll say that.
 
 [00:27:37] Art Bell:  
-That's for sure. All right. The major import of your being here this evening, I presume, Tom, is to tell us what you actually observed up above the king's chamber to be going on.
+That's for sure. All right. The major import of your being here this evening, I presume, Tom, is to tell us what you actually observed up above the King's Chamber to be going on.
 
 [00:27:52] Tom Danley:  
 Okay, well, that was the first place we were going to go. So to get there, you go up a long, rickety ladder and grab a hold of some ropes and crawl into a cave that's at the very top of the grand gallery. That makes a turn.
@@ -224,10 +224,10 @@ Okay, well, that was the first place we were going to go. So to get there, you g
 These images are on our website, by the way.
 
 [00:28:13] Tom Danley:  
-All right. Yeah, I saw those are good pictures too. Much better than the ones I took. Anyway, once you're in the first layer above the king's chamber, it has a ceiling that's about 3 feet high or so, maybe a little bit while the other guys were dragging the batteries and the lights and the camera up, I was looking around and saw a hole in the wall, which I had read in the Tompkins book was a robber's cave from a long time ago. Anyway, I went in there and it went in about well, the wall is about almost 3 feet thick, so it went in 3 feet and then turned.
+All right. Yeah, I saw those are good pictures too. Much better than the ones I took. Anyway, once you're in the first layer above the King's Chamber, it has a ceiling that's about 3 feet high or so, maybe a little bit while the other guys were dragging the batteries and the lights and the camera up, I was looking around and saw a hole in the wall, which I had read in the Tompkins book was a robber's cave from a long time ago. Anyway, I went in there and it went in about well, the wall is about almost 3 feet thick, so it went in 3 feet and then turned.
 
 [00:28:57] Richard C. Hoagland:  
-Now this wall is the granite wall, correct? On the south side of that first chamber, the so-called Davison's chamber above the grand gallery, above the king's chamber.
+Now this wall is the granite wall, correct? On the south side of that first chamber, the so-called Davison's chamber above the grand gallery, above the King's Chamber.
 
 [00:29:08] Tom Danley:  
 Correct. That's exactly right. All right. And it goes for maybe 8 or 10 feet, then there's sort of a small spherical cavity, almost round, that was carved in. The tunnel continued from that point, and all of it looked completely new at that from that point on.
@@ -353,7 +353,7 @@ Boy, I, you know, I don't have a clue personally. But one of the things that rea
 Well, you wouldn't think they would blindly be digging. So they're digging as a result of somebody's technical information that they see something.
 
 [00:35:15] Richard C. Hoagland:  
-That's what I believe, and I think that they are trying to find an access route to what I call this Isis chamber, which is the chamber proposed to be behind the Gantenbrink door. Now, if you look at a side view of the pyramid, and you look at the way the known rooms are spaced in it, yes, kind of a plan view looking from east to west. You've got down below the Queen's chamber, up above that the King's chamber, on the left-hand side of the diagram to the south you've got this sloping shaft at 40 degrees that goes 188 feet up, and then there's this little door, and the shaft is what eight inches wide, right, Tom?
+That's what I believe, and I think that they are trying to find an access route to what I call this Isis chamber, which is the chamber proposed to be behind the Gantenbrink door. Now, if you look at a side view of the pyramid, and you look at the way the known rooms are spaced in it, yes, kind of a plan view looking from east to west. You've got down below the Queen's chamber, up above that the King's Chamber, on the left-hand side of the diagram to the south you've got this sloping shaft at 40 degrees that goes 188 feet up, and then there's this little door, and the shaft is what eight inches wide, right, Tom?
 
 [00:35:54] Tom Danley:  
 Right.
@@ -410,7 +410,7 @@ That's incredible. Nobody would take bags of limestone up such a terrible, treac
 Yes, it really would have been a pain in the rear to move those.
 
 [00:39:37] Art Bell:  
-So somebody's doing something clandestine up above the king's chamber as of November '96.
+So somebody's doing something clandestine up above the King's Chamber as of November '96.
 
 [00:39:45] Richard C. Hoagland:  
 Now Zahi is telling Cherady and Hunter nothing is going on. Hawass is a liar. Larry, you're a liar. There's no digging. There's no tunneling. Whatever. He's telling Dannion Brinkley, I'm tunneling. I'm going to make some amazing discoveries. He's telling the English folks that he's cleaning hieroglyphics, which Mister Hawass is real. And would he please stand up, or at least stand still?

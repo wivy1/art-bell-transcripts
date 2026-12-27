@@ -1970,7 +1970,7 @@ Hello, Art and Major Ed Dames. Hi, it's Brent calling from Winnipeg.
 Yes, sir.
 
 [02:39:44] Caller 17 (Brent):  
-CJOB 680 on the dial here. Just a couple of comments, and I'll hang up and leave this to you. This planet X or Nibiru or whatever is supposed to come by once every 3,600 or 3,700 years. It just seems to me that in biblical times, if they if there were previous civilizations,
+CJOB 680 on the dial here. Just a couple of comments, and I'll hang up and leave this to you. This Planet X or Nibiru or whatever is supposed to come by once every 3,600 or 3,700 years. It just seems to me that in biblical times, if they if there were previous civilizations,
 
 [02:40:08] Art Bell:  
 Where'd he go? Where'd he go? Are you still there?

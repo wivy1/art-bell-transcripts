@@ -79,7 +79,7 @@ So, it's not going to crash us, but it's the mothership coming back to get someb
 It's not going to crush us, but it's the mothership.
 
 [00:08:12] Caller 2:  
-Yeah, what it is is the two that people have been calling Satan and God for years have actually been doing real sin on us for the past 2,000 years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this planet X.
+Yeah, what it is is the two that people have been calling Satan and God for years have actually been doing real sin on us for the past 2,000 years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this Planet X.
 
 [00:08:27] Art Bell:  
 Yeah,

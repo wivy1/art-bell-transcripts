@@ -449,7 +449,7 @@ Okay. Just as an example, the entrance that I'm looking at that is interesting. 
 That's probably of the order of half a kilometer to a kilometer in diameter.
 
 [00:25:04] Richard C. Hoagland:  
-Oh no, not the entrance on the tholus. The whole tholus itself is only a mile across. Okay. So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
+Oh no, not the entrance on the Tholus. The whole Tholus itself is only a mile across. Okay. So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
 
 [00:25:16] Art Bell:  
 Okay, well then bring it down to size for me. How big?
@@ -590,7 +590,7 @@ The domes. We haven't talked about the domes.
 Where are the domes?
 
 [00:35:47] Richard C. Hoagland:  
-They're north of the tholus. The strip that was taken between the cliff up north and the tholus, not quite long enough to get to the cliff. At the very northern part, well, maybe toward the middle part.
+They're north of the Tholus. The strip that was taken between the cliff up north and the Tholus, not quite long enough to get to the cliff. At the very northern part, well, maybe toward the middle part.
 
 [00:35:57] Art Bell:  
 I see apex tetrahedron.

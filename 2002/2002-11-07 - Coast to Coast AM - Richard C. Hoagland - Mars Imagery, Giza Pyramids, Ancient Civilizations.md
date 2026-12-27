@@ -1519,7 +1519,7 @@ So I mean, there's a whole story that goes along with this, which I'm going to p
 Yes,
 
 [01:31:31] Richard C. Hoagland:  
-And they were able to get into the pyramid by seducing their keeper away for an afternoon, and they bribed the guards and they got in. And one of them actually took pictures, and they reported back to me that what they found was a huge replastered area in the queen's chamber on the wall that was around the corner from where the holes were drilled in the passage.
+And they were able to get into the pyramid by seducing their keeper away for an afternoon, and they bribed the guards and they got in. And one of them actually took pictures, and they reported back to me that what they found was a huge replastered area in the Queen's Chamber on the wall that was around the corner from where the holes were drilled in the passage.
 
 [01:32:00] Art Bell:  
 Wow!
@@ -1531,13 +1531,13 @@ Like something big had been taken out.
 Yes,
 
 [01:32:04] Richard C. Hoagland:  
-And they replastered the wall. Furthermore, they found up in the grand gallery, which is this sloping 26-degree, seven-corbeled stair-step vault inside the pyramid, you know, incredible feat of engineering and artistry, which is directly above the end of the grand gallery is directly above the queen's chamber. They found and photographed very large steel bracings, like someone had put these massive steel bracings to keep it from falling down.
+And they replastered the wall. Furthermore, they found up in the grand gallery, which is this sloping 26-degree, seven-corbeled stair-step vault inside the pyramid, you know, incredible feat of engineering and artistry, which is directly above the end of the grand gallery is directly above the Queen's Chamber. They found and photographed very large steel bracings, like someone had put these massive steel bracings to keep it from falling down.
 
 [01:32:37] Art Bell:  
 Yes,
 
 [01:32:38] Richard C. Hoagland:  
-As someone was jackhammering into the pyramid in the bottom underneath in the queen's chamber.
+As someone was jackhammering into the pyramid in the bottom underneath in the Queen's Chamber.
 
 [01:32:44] Art Bell:  
 Yes.

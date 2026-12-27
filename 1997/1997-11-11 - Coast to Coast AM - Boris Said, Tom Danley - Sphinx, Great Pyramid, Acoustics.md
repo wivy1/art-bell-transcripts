@@ -146,7 +146,7 @@ All right.
 Which may have had a specific purpose.
 
 [00:14:40] Art Bell:  
-The part of Tom's work with regard to the pyramids that I find most interesting is that done inside the king's chamber. I agree. Tom, I got an opportunity to go over there a couple of months ago.
+The part of Tom's work with regard to the pyramids that I find most interesting is that done inside the King's Chamber. I agree. Tom, I got an opportunity to go over there a couple of months ago.
 
 [00:14:55] Tom Danley:  
 Huh.
@@ -164,7 +164,7 @@ And hummed and talked and was astounded. I guess astounding is the only word I c
 Well, there's a couple layers to that, to the answer. All right. And yes, I certainly have to agree. The acoustic effect laying in there is absolutely phenomenal. What really got me interested was when Boris called and said, "You know, when you're laying in there, you won't believe what it sounds like." And acoustically, yeah, okay, but no, it is very remarkable and unlike anything I've ever heard myself. What we found was a couple things. The there are resonances in any room due to the dimensions of the room, and that would also be true of the sarcophagus. And what we found was that when you're for a person that was laying in the sarcophagus, several of the resonances of the sarcophagus and the room happened to coincide at the same frequency. So for
 
 [00:17:05] Art Bell:  
-All right, let me stop you. How is that possible? In other words, the sarcophagus being of the size it is, and when you lie in it, of course, you have four walls about you and an open area above you to the rest of the king's chamber. Now, wouldn't the frequency, resonant frequency, be dependent on the size of the enclosure?
+All right, let me stop you. How is that possible? In other words, the sarcophagus being of the size it is, and when you lie in it, of course, you have four walls about you and an open area above you to the rest of the King's Chamber. Now, wouldn't the frequency, resonant frequency, be dependent on the size of the enclosure?
 
 [00:17:29] Tom Danley:  
 Yes, the lowest frequency that there would be resonances would be set by the absolute dimension. However, at multiples of those, in other words, we're harmonics. Yeah, harmonics exactly. So there, a room will have quite a series of resonances set by the dimensions of the room, and several of the higher order in the chamber coincide with the fundamental resonances that are in the sarcophagus. So, although the room is much larger, there are several of those resonances which overlap, and energy can be transferred from one to the other.
@@ -176,10 +176,10 @@ In other words, if but the relationship is
 Harmonic.
 
 [00:18:23] Art Bell:  
-In other words, a multiple. All right. The sarcophagus would be a multiple, I would think, higher in resonance than the rest of the king's chamber.
+In other words, a multiple. All right. The sarcophagus would be a multiple, I would think, higher in resonance than the rest of the King's Chamber.
 
 [00:18:37] Tom Danley:  
-Yes, if you looked at the spectrum of sound in the king's chamber itself, it actually starts well below audibility, and that maybe we should come back to.
+Yes, if you looked at the spectrum of sound in the King's Chamber itself, it actually starts well below audibility, and that maybe we should come back to.
 
 [00:18:48] Art Bell:  
 Well, no, let's stay with it right now. Generally, what does an average human being hear at the low and high end?
@@ -266,7 +266,7 @@ Okay.
 Thank you.
 
 [00:29:45] Art Bell:  
-Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a 6-second delay. Ha ha ha ha. And then I have about another second delay or so by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the king's chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the king's chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
+Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a 6-second delay. Ha ha ha ha. And then I have about another second delay or so by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the King's Chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the King's Chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
 
 [00:30:31] Tom Danley:  
 Yes, this was. Yeah, sure. I think it was about. We usually started around eight o'clock or nine o'clock in the evening.
@@ -353,7 +353,7 @@ That's right.
 And the idea with that is you, excuse me, present your brain with a stimulus that it just can't ignore, and you're sort of taken on a meditation ride.
 
 [00:38:51] Art Bell:  
-And so that that is in essence what occurs inside the sarcophagus, inside the king's chamber itself, is a sort of an altered state is produced even by the natural forget the Tom Danley equipment Sonics and all the rest of it by this a subtle but very interesting frequency combination.
+And so that that is in essence what occurs inside the sarcophagus, inside the King's Chamber itself, is a sort of an altered state is produced even by the natural forget the Tom Danley equipment Sonics and all the rest of it by this a subtle but very interesting frequency combination.
 
 [00:39:14] Tom Danley:  
 Yes, and the very lowest frequencies that we found are certainly in the range of your brain activity.
@@ -536,7 +536,7 @@ Sure. Well, don't forget that the pyramid is very precisely placed. It's probabl
 Tom, how carefully have you documented what sonic properties there are in the Great Pyramid, and specifically from within the sarcophagus?
 
 [01:01:49] Tom Danley:  
-Well, excuse me. I did a series of measurements that seemed appropriate at the time. I did the sarcophagus by itself, and then the king's chamber, and I also measured the air shafts in the queen's chamber, and the tape recordings that we made, those we brought home and analyzed further using a very sophisticated package called Hyperception. And so the information that we got, I think, is quite good.
+Well, excuse me. I did a series of measurements that seemed appropriate at the time. I did the sarcophagus by itself, and then the King's Chamber, and I also measured the air shafts in the queen's chamber, and the tape recordings that we made, those we brought home and analyzed further using a very sophisticated package called Hyperception. And so the information that we got, I think, is quite good.
 
 [01:02:28] Art Bell:  
 Would it be sufficient enough to duplicate the sounds in the lab?
@@ -1301,7 +1301,7 @@ I know it sounds to the audience who has never experienced it kind of touchy fee
 Well, that's the thing. I mean, people have had out-of-body experiences for real in those pyramids, and they're documented. I had one. A lot of people I know have had them, and there are things that happen to you in Egypt physically, which are unavoidable. I don't care how skeptical you are, so I wouldn't rule that out at all. And I think that the lady is quite right that it has to do with possibly changing the vibrations of our own body mind complex to the point where we become aware of some of these directions instructions passages or whatever.
 
 [02:23:25] Art Bell:  
-Boris, could it be true that what Cayce meant and what is true is what that lady said that those who would go down to that chamber and go through that tunnel, the ones who would make it would be the ones who had reached a larger understanding imparted within the pyramid within the king's chamber within perhaps even the sarcophagus?
+Boris, could it be true that what Cayce meant and what is true is what that lady said that those who would go down to that chamber and go through that tunnel, the ones who would make it would be the ones who had reached a larger understanding imparted within the pyramid within the King's Chamber within perhaps even the sarcophagus?
 
 [02:23:48] Boris Said:  
 Very possible. Very po- why not? Of course. I would, I would, I would believe that. I mean, if anything that's complicated to do, you have to learn how to do. I mean, I used to drive a bobsled. I don't learn to do that in 20 minutes. You know, you have to build yourself up to a certain awareness of a certain series of tests and things that you have to be able to overcome that not everybody can do. I don't think there's a huge big sign that says "Enter here, welcome to Atlantis." I think it's complicated to find the answer to this.
