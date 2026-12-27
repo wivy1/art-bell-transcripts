@@ -5,7 +5,7 @@
 **Topics:** Chemtrail Claims, HAARP, Gulf War  
 
 [00:00:00] Art Bell:  
-I've got message after message after message about it, and so I looked for somebody who could tell us what this is all about. I found he is William Thomas. He is an independent journalist who learned his craft on the streets of hard streets of Milwaukee, Chicago, and Woodstock during the '60s. William Thomas reported for the Environmental News Service while serving as a member of a three-man Gulf Environmental Emergency Response Team during and immediately following the Gulf War. His 30-minute Gulf War documentary, Eco War, won the 1991 U.S. Environmental Film Festival Award for the best documentary short. Segments from Eco War have aired on CNN and NBC, specializing in military operations, alternative health, and the environment. Thomas's editorial commentaries have appeared in the Globe and Mail, Toronto Star, Vancouver Sun, Times Colonist newspapers, as well as Monday, Earth Island Journal, and EcoDecision magazines. He is a frequent guest on American talk radio, as he will be tonight. He is the author of Are You Ready? Bringing the War Home: The Secret Bio War in the Gulf, Scorched Earth: The Military's War Against the Environment, Y2K Hype, Hysteria, or Cash Reality Checks. Alternative health. Forty investigations into good health and long life. He's writing and has done. He's done a lot of photography, which has appeared in more than 55 publications, translated into French, Dutch, and Japanese. He won the 1989 Western Canada Magazine Feature Awards, the 1990 Canadian Weekly Periodicals Best Feature Award, the '97 B.C. and Yukon Community Newspaper Award for Excellence in Outdoor Writing, and the '98 B.C. Outdoor Award for Best Outdoor Writing that made a difference. He lives currently and works in the Gulf Islands of British Columbia. Here is William Thomas. William, welcome to the program.
+I've got message after message after message about it, and so I looked for somebody who could tell us what this is all about, and I found him. He is William Thomas. He is an independent journalist who learned his craft on the streets of hard streets of Milwaukee, Chicago, and Woodstock during the '60s. William Thomas reported for the Environmental News Service while serving as a member of a three-man Gulf Environmental Emergency Response Team during and immediately following the Gulf War. His 30-minute Gulf War documentary, Eco War, won the 1991 U.S. Environmental Film Festival Award for the best documentary short. Segments from Eco War have aired on CNN and NBC, specializing in military operations, alternative health, and the environment. Thomas's editorial commentaries have appeared in the Globe and Mail, Toronto Star, Vancouver Sun, Times Colonist newspapers, as well as Monday, Earth Island Journal, and EcoDecision magazines. He is a frequent guest on American talk radio, as he will be tonight. He is the author of - are you ready? - Bringing the War Home: The Secret Bio War in the Gulf, Scorched Earth: The Military's War Against the Environment, Y2K Hype, Hysteria, or Cash Reality Checks. Alternative health. Forty investigations into good health and long life. He's writing and has done. He's done a lot of photography, which has appeared in more than 55 publications, translated into French, Dutch, and Japanese. He won the 1989 Western Canada Magazine Feature Awards, the 1990 Canadian Weekly Periodicals Best Feature Award, the '97 B.C. and Yukon Community Newspaper Award for Excellence in Outdoor Writing, and the '98 B.C. Outdoor Award for Best Outdoor Writing that made a difference. He lives currently and works in the Gulf Islands of British Columbia. Here is William Thomas. William, welcome to the program.
 
 [00:02:20] William Thomas:  
 Thank you, Art.
@@ -176,16 +176,40 @@ It's very hard journalistically to report on this story. For one thing, I don't 
 No, I guess I'd say this: if you were going to do something nefarious, you would certainly try and ensure that, kind of like the old remember the old invisible ink you could write a message and then about an hour later it would disappear on the paper. You would do that. I mean, you would use something that could not be verified. No, that would make Otherwise, you're going to get your butt's going to get caught.
 
 [00:24:05] William Thomas:  
-That's quite right. We might take another quick tack here, maybe not so quick, Art. But Bernard Eastlund, the original patent holder for HAARP, who I interviewed for an extensive story on HAARP on my website, Bernard Eastlund just emailed ENS to say that the experiments described by myself in the series of articles I did seem, he said, technically feasible. Now this is interesting. Eastlund went on to say that recent work on polymeric additives for microwave absorption has been done for commercial curing applications, so the polymer fibers are available. These are fibers that, unlike aluminum chaff that some people are suggesting are these cowls, can and will dissolve after a short time.
+That's quite right. We might take another quick tack here, maybe not so quick, Art. But Bernard Eastlund, the original patent holder for HAARP, who I interviewed for an extensive story on HAARP on my website, Bernard Eastlund just emailed ENS to say that the experiments described by myself in the series of articles I did seem, he said, technically feasible. Now this is interesting. Eastlund went on to say that recent work on polymeric additives for microwave absorption has been done for commercial curing applications, so the polymer fibers are available. These are fibers that, unlike aluminum chaff that some people are suggesting-
+
+[00:24:50] Art Bell:  
+Right.
+
+[00:24:50] William Thomas:  
+Are these cobwebs, can and will dissolve after a short time, after they warm up.
 
 [00:24:54] Art Bell:  
 Alright, break some of that in English for me. I got the last part of it, but the middle part.
 
 [00:25:00] William Thomas:  
-Okay. You see, Bernard is also seem to be suggesting that very exotic polymers that are now available commercially. What are polymers? Well, plastics. Okay. Plastics with unusual properties. Plastics that might elongate into long fibers when dropped out of aircraft at altitude or sprayed at altitude, drifting on the wind, that would or could evaporate within hours at ground level. Okay, now he's saying that. Why would you do this? Well, because the polymers are capable of absorbing microwaves. This is the inventor of HAARP talking. He is obviously talking about spraying polymers out of high-flying jet aircraft to absorb microwaves from the HAARP transmitter up in Gakona, Alaska. Interestingly, a lot of these cloud formations do align in characteristic Tesla or HAARP grid-like formations. Could this be a weather modification experiment? Eastlund seems to think so. The U.S. Air Force has come out with a report stating that they intend to own the weather within 30 years using HAARP and aerial seeding.
+Okay. You see, Bernard Eastlund seems to be suggesting that very exotic polymers that are now available commercially.
+
+[00:25:08] Art Bell:  
+What are polymers?
+
+[00:25:09] William Thomas:  
+Well, plastics.
+
+[00:25:12] Art Bell:  
+Okay.
+
+[00:25:12] William Thomas:  
+Plastics with unusual properties.
+
+[00:25:14] Art Bell:  
+Okay.
+
+[00:25:14] William Thomas:  
+Plastics that might elongate into long fibers when dropped out of aircraft at altitude or sprayed at altitude, drifting on the wind, that would or could evaporate within hours at ground level. Okay, now he's saying that. Why would you do this? Well, because the polymers are capable of absorbing microwaves. This is the inventor of HAARP talking. He is obviously talking about spraying polymers out of high-flying jet aircraft to absorb microwaves from the HAARP transmitter up in Gakona, Alaska. Interestingly, a lot of these cloud formations do align in characteristic Tesla or HAARP grid-like formations. Could this be a weather modification experiment? Eastlund seems to think so. The U.S. Air Force has come out with a report stating that they intend to own the weather within 30 years using HAARP and aerial seeding.
 
 [00:26:21] Art Bell:  
-What? Now, the Air Force has said they intend own the weather within 10 years.
+What? What? Now, the Air Force has said they intend own the weather within 10 years.
 
 [00:26:31] William Thomas:  
 Oh yeah,
@@ -194,13 +218,43 @@ Oh yeah,
 Using HAARP and aerial seeding.
 
 [00:26:34] William Thomas:  
-That's right. They've come out with a on their website. It's on. Who's the U.S. Air Force talking?
+That's right. They've come out with a- It's on their website.
+
+[00:26:42] Art Bell:  
+It's on-
+
+[00:26:42] William Thomas:  
+This is the U.S. Air Force talking.
 
 [00:26:43] Art Bell:  
-It's on the Air Force website. They intend own the weather.
+It's on the Air Force website.
+
+[00:26:46] William Thomas:  
+Mm-hmm.
+
+[00:26:46] Art Bell:  
+They intend own the weather.
 
 [00:26:48] William Thomas:  
-Mm-hmm. It's a paper called "Weather as a Force Multiplier: Owning the Weather in 2025." It was produced in August '96 by seven U.S. military officers. Thomas. You are Air Force talking.
+Mm-hmm. The paper's called-
+
+[00:26:50] Art Bell:  
+No, no.
+
+[00:26:50] William Thomas:  
+"Weather as a Force Multiplier: Owning the Weather in 2025."
+
+[00:26:55] Art Bell:  
+Wait a minute.
+
+[00:26:55] William Thomas:  
+It was produced in August '96 by seven U.S. military officers.
+
+[00:27:00] Art Bell:  
+Thomas. Thomas.
+
+[00:27:01] William Thomas:  
+That's your Air Force talking.
 
 [00:27:02] Art Bell:  
 Thomas, I have interviewed a number of people on the HAARP project. Dr. Begich, I've interviewed any number of times, and everybody who has debated Dr. Begich or come at him has, and the people, of course, who are responsible for HAARP deny that any goal of HAARP is weather modification.
@@ -254,13 +308,25 @@ I am,
 And I'm not. I'm not even going to give any publicity to the idiots that are promulgating this against these people because it is vitriolic, horrid little stuff trying to destroy people's reputations. And I'll leave it at that. And the people who are doing it, by the way, ought to be ashamed of themselves. But it's done for a reason, and I think somebody's getting close to something, and I think that's the reason.
 
 [00:30:07] William Thomas:  
-I think you're right, and let's take a quick jump back to the facts and look at the first of three HAARP patents awarded to this MIT. This is a name, Bernard Eastlund. Yes, so his method and apparatus for altering a region of the Earth's atmosphere, ionosphere, and/or magnetosphere. We're, we'll see. We're on August 11th, '87.
+I think you're right, and let's take a quick jump back to the facts and look at the first of three HAARP patents awarded to this MIT physicist named Bernard Eastlund-
+
+[00:30:18] Art Bell:  
+Yes, let's.
+
+[00:30:19] William Thomas:  
+For his method and apparatus for altering a region of the Earth's atmosphere, ionosphere, and/or magnetosphere. We're, we'll see. We're on August 11th, '87.
 
 [00:30:28] Art Bell:  
 All right.
 
 [00:30:29] William Thomas:  
-Commercial U.S. Patent 4,686,605. You know, this is for you, Art. This claims that directed energy beams of more than one billion watts can be used for quote patent quote altering the upper atmosphere wind patterns using plumes of atmospheric particles as a lens or focusing device. End quote to disturb weather thousands of miles away. You can get the full story on my website.
+Commercial U.S. Patent 4,686,605.
+
+[00:30:33] Art Bell:  
+Yes.
+
+[00:30:33] William Thomas:  
+Now, this is for you, Art. This claims that directed energy beams of more than one billion watts can be used for quote patent quote altering the upper atmosphere wind patterns using plumes of atmospheric particles as a lens or focusing device. End quote to disturb weather thousands of miles away. You can get the full story on my website.
 
 [00:30:56] Art Bell:  
 Oh my God! I assume that we are linked to your website.
@@ -544,22 +610,34 @@ Blown up jellyfish.
 Yes, and this woman took a sample of it, and they took it to the lab, and it had white blood cells in it, and I am not faking.
 
 [00:57:05] Art Bell:  
-You mean white blood cells? Wait, wait a minute. You mean human white blood cells?
+You mean-
 
-[00:57:10] Caller 1:  
-Yeah, yeah. I have it on tape. What? What?
+[00:57:05] Caller 1:  
+White blood cells.
 
-[00:57:13] Art Bell:  
-You have it on tape?
+[00:57:06] Art Bell:  
+Wait, wait a minute. You mean human white blood cells?
+
+[00:57:08] Caller 1:  
+Yeah, yeah. I have it on tape. And so-
+
+[00:57:12] Art Bell:  
+What? What? You have it on tape?
 
 [00:57:14] Caller 1:  
-Yes, I do. I could take it to the continuity if I want. So then, yeah. So everybody took that information like it was nothing. But I went down there with the tape, and I said, "Look, there's something going on here." The same thing happened in this little coastal town in Upper Washington. They didn't want to see it. They didn't want to know about it. And so everybody just accepted it for oh, it just wanted.
+Yes, I do. I could tape it to you. I could send it to you if I want. So then, yeah. So everybody took that information like, oh, it was nothing. But I went down there with the tape, and I said, "Look, there's something going on here." The same thing happened in this little coastal town in Upper Washington. They didn't want to see it. They didn't want to know about it. And so everybody just accepted it for, "Oh, it's just lawn additive."
 
 [00:57:35] Art Bell:  
 Well, it seems to me like you ought to get this information to William.
 
 [00:57:38] Caller 1:  
-Yes, I'll get definitely. Will also in that story, what happened was after that, this big car from Texas came to town and was looping around trying to figure out what was going on. And so this woman that three cats had died had gotten on the internet and asked all these other towns around the United States if the same thing was happening to them. And they started to email her in Texas, Nebraska, on the coast somewhere, the East Coast. All this geology coming down all these towns. I've been keeping track of all of it.
+Yes. Oh, I definitely will. Also in that story, what happened was after that, this big car from Texas came to town and was looping around trying to figure out what was going on. And so this woman that three cats had died had gotten on the internet and asked all these other towns around the United States if the same thing was happening to them. And they started to email her in Texas, Nebraska, on the coast somewhere, the East Coast. All this gel's been coming down all these towns.
+
+[00:58:10] Art Bell:  
+Right.
+
+[00:58:10] Caller 1:  
+And I've been keeping track of all of it.
 
 [00:58:11] Art Bell:  
 All right, thank you very much. And please contact William. William,
@@ -1075,7 +1153,7 @@ Okay. Yes, there are. Yeah, and that's by the way, harmonics are also a big worr
 I am. A clear analogy is a swing set, and if you push a swing, it goes higher and higher with each push, even though the input is the same. HAARP works the same way. Each pulse into the ionosphere reacts with the electrically charged ionosphere up there, like that swing. It gets to get. It moves. It swings in a higher and higher amplitude. It can get out of control. In fact, the Air Force early Air Force report said that it was looking forward to what it called a runaway effect that would only be halted when the energy stabilized at the next highest level. Sorry about that. That's the U.S. Air Force again.
 
 [01:48:41] Art Bell:  
-Yes. Here's one. Hi, Art. Are there any reports about what the spider web spraying is doing to livestock? That's a good question. Cows eat grass. What they eat comes through in the milk. Now, really out in left field, are these continuing cattle mutilations that nobody can seem to understand? If you don't want to believe that they're from ETs, you know that's a reach. Then you shouldn't believe that they are some sort of ritualistic thing because it's done with such precision that you've got to imagine. Well, I don't know what you can imagine, but you can imagine that somebody is doing environmental monitoring. Some body, some bodies That ever occurred?
+Yes. Here's one. Hi, Art. Are there any reports about what the spider web spraying is doing to livestock? That's a good question. Cows eat grass. What they eat comes through in the milk. Now, really out in left field, are these continuing cattle mutilations that nobody can seem to understand? If you don't want to believe that they're from ETs, you know that's a reach. Then you shouldn't believe that they are some sort of ritualistic thing because it's done with such precision that you've got to imagine. Well, I don't know what you can imagine, but you can imagine that somebody is doing environmental monitoring. Some body, some bodies. That ever occurred to you?
 
 [01:49:33] William Thomas:  
 Not in connection with this phenomena, and I have no reports of livestock. That's a very good point. Again, just dogs and birds.
@@ -1386,19 +1464,25 @@ Oh, Art. This is Johnny down in Phoenix.
 Yes, sir.
 
 [02:08:59] Caller 18 (Johnny):  
-I got two things. One question for your guest, but before that, I've been trying to get a hold of you since last Monday. I called you and told you that you couldn't get through to you on the 602 area code. Yes, it's still the same way.
+I got two things. One question for your guest, but before that, I've been trying to get a hold of you since last Monday. I called you and told you that you couldn't get through to you on the 602 area code?
+
+[02:09:09] Art Bell:  
+Yes.
+
+[02:09:10] Caller 18 (Johnny):  
+It's still the same way.
 
 [02:09:11] Art Bell:  
-Yes. So in other words, now I want to be clear. Phoenix is unable to get through on the 800 line.
+Yes. So in other words, now I want to be clear. Phoenix is unable to get through on the 800 line?
 
 [02:09:16] Caller 18 (Johnny):  
 That's the 602 area code, which is the Phoenix metropolitan area.
 
 [02:09:19] Art Bell:  
-I know it is.
+I know it is. Yes, and you're say-
 
 [02:09:20] Caller 18 (Johnny):  
-Yes, and you're over a couple million people here.
+There's over a couple million people here. And-
 
 [02:09:22] Art Bell:  
 I'm so terribly sorry.
@@ -1407,10 +1491,10 @@ I'm so terribly sorry.
 I notice you haven't gotten any calls from Phoenix since last Monday.
 
 [02:09:27] Art Bell:  
-Well, we'll put it down right now.
+Well, we'll put it down right now, and-
 
 [02:09:30] Caller 18 (Johnny):  
-I called the operator, and she said this is the latest information. The number you're calling, which is west of the Rockies line, is not available from this area code.
+Well, I called the operator, and she said this is the latest information. The number you're calling, which is west of the Rockies line, is not available from this area code.
 
 [02:09:39] Art Bell:  
 We will have our people on it first thing in the morning.

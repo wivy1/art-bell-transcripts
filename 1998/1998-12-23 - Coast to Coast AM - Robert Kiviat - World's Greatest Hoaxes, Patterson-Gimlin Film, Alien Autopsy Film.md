@@ -116,7 +116,7 @@ Can you prove it?
 Everything in our show that is exposed as a hoax is coming from an inside testimonial human being, like it would be at a let's say at a trial, at any kind of that forum. Okay. It's corroboration.
 
 [00:07:45] Art Bell:  
-Okay, but that's like Steven Greer, who gathers, you know, gathers - of CSETI -, who can gather together some of the best witnesses in the world
+Okay, but that's like Steven Greer, who gathers, you know, gathers - of CSETI -, who can gather together some of the best witnesses in the world-
 
 [00:07:53] Robert Kiviat:  
 Yeah, name-
@@ -125,7 +125,7 @@ Yeah, name-
 In front of congressional committees.
 
 [00:07:55] Robert Kiviat:  
-Yeah. Like who?
+Yeah. Well, like who?
 
 [00:07:57] Art Bell:  
 Oh, there's a whole- For example, Corso.
@@ -290,7 +290,7 @@ Around the world, right, Art?
 Absolutely.
 
 [00:15:39] Robert Kiviat:  
-I mean, talking about
+I mean, talking about-
 
 [00:15:40] Art Bell:  
 Yes.
@@ -320,7 +320,7 @@ And hey, he's tracking Bigfoot. Why not? If you have a film camera with you and 
 Mm-hmm.
 
 [00:17:07] Robert Kiviat:  
-Well, you know, hey, look, it's a great story. So we think we have added something very major to the Bigfoot in space. But by no means are we saying that the Bigfoot myth around other places around the world that have their own Bigfoot legends
+Well, you know, hey, look, it's a great story. So we think we have added something very major to the Bigfoot in space. But by no means are we saying that the Bigfoot myth around other places around the world that have their own Bigfoot legends-
 
 [00:17:22] Art Bell:  
 May not be so.
