@@ -158,9 +158,12 @@ It's because it's something that we done as a modern society or a modern man.
 I beg your pardon.
 
 [00:29:08] Caller 3 (Ed):  
-It's something we've done way in the past as modern man. We did it.
+It's something we've done way in the past as modern man.
 
-[00:29:14] Unknown Speaker 1:  
+[00:29:13] Art Bell:  
+We did it?
+
+[00:29:14] Caller 3 (Ed):  
 Yes.
 
 [00:29:15] Art Bell:  
@@ -1709,10 +1712,16 @@ Yes, I do. Let's just play one more from this press conference here, and then we
 Here through the cabbage patch, here and across that to a region behind or just in front of Calvin and Hobbes.
 
 [02:20:28] David John Oates:  
-And this reversal says now hidden this view. Now hidden this view. Now hidden this view. Now hidden this view. As this and the view are pretty close together, but that goes along with the white man's skull. We see it now hidden, and this is just a confirmation of that the view indeed has been hidden. And clearly from this and from a reversal I'm about to play you now, something is going on, and the images that we are seeing, according to Richard and according to these people's very own speech reversals are not what they appear to be. Here's another
+And this reversal says now hidden this view. Now hidden this view. Now hidden this view. Now hidden this view. As this and the view are pretty close together, but that goes along with the white man's skull. We see it now hidden, and this is just a confirmation of that the view indeed has been hidden. And clearly from this and from a reversal I'm about to play you now, something is going on, and the images that we are seeing, according to Richard and according to these people's very own speech reversals are not what they appear to be.
 
-[02:21:05] Unknown Speaker 2 (recording):  
-One. It also indicates that the South Polar Cap at this season has reached its maximum extent and is now beginning to sublimate.
+[02:21:04] Art Bell:  
+All right.
+
+[02:21:04] David John Oates:  
+Here's another one.
+
+[02:21:05] Unknown Speaker 1 (recording):  
+It also indicates that the South Polar Cap at this season has reached its maximum extent and is now beginning to sublimate.
 
 [02:21:14] David John Oates:  
 And this one says that's human scams. It shields them. That's human scams. It shields them. Again, that's human scams. It shields them. And you can hear the very unique waveform characteristic that these reversals have.
@@ -1751,10 +1760,10 @@ Correct. This was the day that it landed. I want you to notice the difference in
 So that's from the July 31 press.
 
 [02:26:13] David John Oates:  
-That's from the July 31 conference. That was the first ones I placed, and now we're going back in time to July the fourth and the tenth of the reversals around this topic changes, and so here watching those very carefully to what he's talking about forwards now. They talk about the images that are available, indicating there's safe areas on either side of the pedal that the rover is on to roll off onto the surface. So here we go with the
+That's from the July 31 conference. That was the first ones I placed, and now we're going back in time to July the fourth and the tenth of the reversals around this topic changes, and so here watching those very carefully to what he's talking about forwards now. They talk about the images that are available, indicating there's safe areas on either side of the pedal that the rover is on to roll off onto the surface. So here we go with the forwards.
 
-[02:26:42] Unknown Speaker 3 (recording):  
-Forwards. Our assessment done from the stereo images that were available in this image set indicate that there are safe areas on either side of this pedal for the rover to drive.
+[02:26:42] Unknown Speaker 2 (recording):  
+Our assessment done from the stereo images that were available in this image set indicate that there are safe areas on either side of this pedal for the rover to drive.
 
 [02:26:52] David John Oates:  
 Now this reversal here occurs when he's talking about the im the images, and it says simply they're Actually. I mean, oh my, oh my, they're faking it. They're faking it. I mean, it's clear as day. I mean...
@@ -1898,10 +1907,10 @@ And going back with weaponry. We missed that. Move the weapon. Hear that?
 Yes. Not as clearly, but I do hear it. Yes. Right. It's certainly there as far as I can tell.
 
 [02:37:29] David John Oates:  
-And one more on the same token. This one is also a puzzle to me, and, point of fact, I'm more puzzled about these reversals than I have been on any others. But then I've only just done very few of them, and really haven't had a chance to digest the information yet. He's talking about the mission they're going back on in 2005. In
+And one more on the same token. This one is also a puzzle to me, and, point of fact, I'm more puzzled about these reversals than I have been on any others. But then I've only just done very few of them, and really haven't had a chance to digest the information yet. He's talking about the mission they're going back on in 2005.
 
-[02:37:49] Unknown Speaker 4 (recording):  
-2005, we'll send a sample return mission. Provided the budget passes Congress, we'll send a sample return mission to bring some pieces of Mars back to Earth so we can really start to really understand Mars.
+[02:37:49] Unknown Speaker 3 (recording):  
+In 2005, we'll send a sample return mission. Provided the budget passes Congress, we'll send a sample return mission to bring some pieces of Mars back to Earth so we can really start to really understand Mars.
 
 [02:38:01] David John Oates:  
 And this reversal very much concerns me. It says you will place the missiles. You will place the missiles. You will place the missiles. The missiles. You will place the missiles.

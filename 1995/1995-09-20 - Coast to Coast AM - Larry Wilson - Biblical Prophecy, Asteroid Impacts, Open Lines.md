@@ -1443,17 +1443,14 @@ All right.
 [01:55:36] Art Bell:  
 All right.
 
-[01:55:36] Caller 12:  
-Have
+[01:55:37] Caller 12:  
+See you later, Art.
 
 [01:55:37] Art Bell:  
-A good have a good night, sir.
-
-[01:55:42] Unknown Speaker 4:  
-Yeah,
+Have a good, have a good night, sir.
 
 [01:55:45] Art Bell:  
-Well, someday I suppose it will end. I'll snap myself out of this. I suppose. You know, it's just that so much of it weaves together. That's what's bothering me. I mean, Mike, who sent me the fax, has got it right. It too much of this is weaving together. You know, we're going to do. Since we're on the subject, anyway, we're going to do a special issue of our newsletter. On the quickening. That's in the planning stages right now. Knows I've got enough material for it, don't I?
+Yeah, well, someday I suppose it will end. I'll snap myself out of this. I suppose. You know, it's just that so much of it weaves together. That's what's bothering me. I mean, Mike, who sent me the fax, has got it right. It too much of this is weaving together. You know, we're going to do. Since we're on the subject, anyway, we're going to do a special issue of our newsletter. On the quickening. That's in the planning stages right now. Knows I've got enough material for it, don't I?
 
 [01:56:53] Art Bell:  
 Well, I really just really needed this. This comes from Diane, listening to KMPC in Los Angeles, and it's a follow-up. Yesterday, yesterday, Diane sent us a story about two men who broke into a mortuary. This is really awful in Los Angeles, and stole a bunch of computers and this and that, but while they were in the mortuary, they had sex with two of the dead female bodies in the mortuary. And there is nothing to charge them with other than the break-in, I suppose, and stealing whatever they stole, because there is no law. See if you believe this: there is no law that says sex with the dead is illegal. Now, Diane is sending me a fax saying that on the half-hour news, this last half hour, KMPC reported that one of these individuals is the great nephew of a very important person here in America. And before I put this on the air, I want some verification of it elsewhere. I hope that you understand, Diane. So, you know, if somebody in L.A., please don't fax me. Call me. In fact, what I'll do is open a line for L.A. and see if I can get independent verification of this. And if I can, we'll get it on on the air right after the top of the hour news. This is the gosh darnest story I have ever seen, and here it is again, apparently still in the news in Los Angeles. So. Diane, thank you for keeping me up to date, and you've been largely on target. I've got a name here of one of these people, and you're not going to believe who he is related to. My God, what a story! So, anybody with information on this before I get it on the air, call me now from Los Angeles, please at 1-800-618-8255. I want confirmation of this, please, during the top of the hour news, the next five minutes. So I'm going to go go searching for L.A. only at 1-800-618-8255 L.A. only on that number for about five minutes. Here, we'll be right back. In most markets,
