@@ -356,22 +356,28 @@ That's correct.
 So what did you mean?
 
 [00:54:33] Robert Morning Sky:  
-All right, returning back to the prophecy, and this is an amazing prophecy. It forms the heart of the research work that my family and I've been doing. The prophecy tells us that. Let me backtrack for a moment and give you the basic of the prophecy, so you'll understand the terms that I'm going to use. All
+All right, returning back to the prophecy, and this is an amazing prophecy. It forms the heart of the research work that my family and I've been doing. The prophecy tells us that. Let me backtrack for a moment and give you the basic of the prophecy, so you'll understand the terms that I'm going to use.
 
 [00:54:51] Art Bell:  
-Right.
+All right.
 
 [00:54:51] Robert Morning Sky:  
-The prophecy begins with two brothers, the younger brother and the older brother, who are assigned a specific task by Taiaua, by the Great Spirit. The older brother is specifically told to go towards the rising star. This essentially implies the sun to most people, but I interpret it to mean in the direction of Venus and direction of the solar system. The younger brother is to remain on Earth. The younger brother will assist the good people, the Hopi people. He is responsible for making sure that he travels the entire planet. He is instructed to mark his footsteps well, and to cover the entire earth during the absence of the older brother. Now, what was the key for me in interpreting this prophecy and assigning it to events in the sky versus actual beings on earth? Were the instructions given to the older brother? He is very specifically told to go to a specific point and immediately turn around. He is not given a task at that point. He does not stop. He does not pick anything up. He simply returns. That was the first inkling I had that we were talking about an orbit, where a body goes out and immediately begins its return.
+The prophecy begins with two brothers, the younger brother and the older brother, who are assigned a specific task by Taiaua, by the Great Spirit. The older brother is specifically told to go towards the rising star. This essentially implies the sun to most people, but I interpret it to mean in the direction of Venus and direction of the solar system. The younger brother is to remain on Earth. The younger brother will assist the good people, the Hopi people. He is responsible for making sure that he travels the entire planet. He is instructed to mark his footsteps well, and to cover the entire earth during the absence of the older brother. Now, what was the key for me in interpreting this prophecy and assigning it to events in the sky versus actual beings on earth? Were the instructions given to the older brother? He is very specifically told to go to a specific point and immediately turn around. He is not given a task at that point. He does not stop. He does not pick anything up. He simply returns. That was the first inkling I had that we were talking about an orbit, where a body goes out
+
+[00:56:21] Art Bell:  
+Sure.
+
+[00:56:21] Robert Morning Sky:  
+And immediately begins its return.
 
 [00:56:23] Art Bell:  
-In the case of Comet Hale-Bopp, 4,200 years, I believe. That's
+In the case of Comet Hale-Bopp, 4,200 years, I believe.
 
 [00:56:27] Robert Morning Sky:  
-Correct. The older brother, when he begins his return from his journey, it is said that there would be a bright star that would appear in the skies above Earth, and this would be a signal, a signal that the older brother is about to make his return. This first bright star that appears over the Earth, that appears in the skies, is in this prophecy. It is the first sign. It is the first signpost. And here is something that I don't think a lot of people know. I do not violate a tradition. I am not in any way breaking any promises that I made as I was growing up. One of the aspects of prophecy, and this generally holds true in Native America as a whole. It does not always, but generally, if a sign is the opening sign, if it is the first of a of a prophet, excuse me, prophetic sign, this sign always appears in pairs. It always appears as twins. So, in other words, if this bright star were going to appear, it would appear as a double. There would be two, and essentially, what that means, I've interpreted, and I did years ago. What we would see is that one comet would appear, and sometime later, in almost the same spot, almost the same size, almost the same data behind it, would appear sometime later. So
+That's correct. The older brother, when he begins his return from his journey, it is said that there would be a bright star that would appear in the skies above Earth, and this would be a signal, a signal that the older brother is about to make his return. This first bright star that appears over the Earth, that appears in the skies, is in this prophecy. It is the first sign. It is the first signpost. And here is something that I don't think a lot of people know. I do not violate a tradition. I am not in any way breaking any promises that I made as I was growing up. One of the aspects of prophecy, and this generally holds true in Native America as a whole. It does not always, but generally, if a sign is the opening sign, if it is the first of a of a prophet, excuse me, prophetic sign, this sign always appears in pairs. It always appears as twins. So, in other words, if this bright star were going to appear, it would appear as a double. There would be two, and essentially, what that means, I've interpreted, and I did years ago. What we would see is that one comet would appear, and sometime later, in almost the same spot, almost the same size, almost the same data behind it, would appear sometime later.
 
 [00:58:06] Art Bell:  
-You're not surprised, then? You weren't surprised, I guess, or maybe you were when you heard. God, I must tell you, out here in our desert, I looked up the other night. This was before the sun was even down, and here was Hale-Bopp blazing away in the west, northwest sky. Clearly, with a white and a blue tail.
+So you're not surprised, then? You weren't surprised, I guess, or maybe you were when you heard. God, I must tell you, out here in our desert, I looked up the other night. This was before the sun was even down, and here was Hale-Bopp blazing away in the west, northwest sky. Clearly, with a white and a blue tail.
 
 [00:58:27] Robert Morning Sky:  
 Right.
@@ -1702,10 +1708,10 @@ Oh well, great. That that sounds great.
 All right, sir. Glad I was able to answer. You know, look, I don't open my mouth about something unless I've tried it, I just don't do it. You know, I don't accept advertising without trying the product, unless it is a product that I don't have a need for, and then I advertise it usually only with a guarantee. In other words, if it doesn't do what it claims it does, you get your money back. I can't use everything, but when you hear me say, I endorse this, I'm telling you I've tried it. Then I'm telling you the truth. I don't BS about that kind of thing. First-time caller line, you're on the air. Hi. Hello.
 
 [02:42:38] Caller 20:  
-Howard.
+Hello, Art?
 
 [02:42:38] Art Bell:  
-Yes. Hello. I'm going to have to hang up if you don't speak. Goodbye, Wildcard Line. You're on the air. Good morning.
+Yes. Hello. I'm going to have to hang up if you don't speak. Goodbye. Wildcard Line, you're on the air. Good morning.
 
 [02:42:50] Caller 21 (Machine Gun John):  
 Yeah, this is Machine Gun John from Bonneville, Washington.
