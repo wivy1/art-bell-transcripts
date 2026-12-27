@@ -302,16 +302,37 @@ I really reserve that for awfully special occasions, sir. There has to be there 
 Yeah.
 
 [00:32:03] Art Bell:  
-I might have used it for him. Ah, what the hell? It's me. What do you want? As so on. What do you want? What the hell are you taking my
+I might have used it for him. Ah, what the hell? It's me. What do you want?
+
+[00:32:10] Caller 4 (Red):  
+It's so aw-
+
+[00:32:11] Art Bell:  
+What do you want? What the hell are you taking up my airtime with this stuff for? Either tell me what you want or be off with you.
 
 [00:32:20] Caller 4 (Red):  
 Well, I was thinking about the Hopi elders.
 
-[00:32:33] Caller 4 (Red):  
-The Hopi elders were pretty benevolent people, but you know. It tastes good though. I was thinking maybe not all the Hopi people could be bad. If Hopis were criminals and they went to jail, would they be put in the Hopi pokey? I hope I can get some. I hope I can get some more to eat tonight. Goodbye.
+[00:32:26] Art Bell:  
+Hopi? Hopi what? Hopi elders?
 
-[00:32:52] Art Bell:  
-Wildcard line, you're on the air. Hello.
+[00:32:30] Caller 4 (Red):  
+Yes.
+
+[00:32:31] Art Bell:  
+Ah.
+
+[00:32:33] Caller 4 (Red):  
+The Hopi elders were pretty benevolent people, but you know.
+
+[00:32:36] Art Bell:  
+They tasted good, though.
+
+[00:32:39] Caller 4 (Red):  
+I was thinking maybe not all the Hopi people could be bad. If Hopis were criminals and they went to jail, would they be put in the Hopi pokey?
+
+[00:32:47] Art Bell:  
+Well, I hope I can get some- I Hopi I can get some more to eat tonight. Goodbye. Wildcard line, you're on the air. Hello.
 
 [00:32:59] Caller 5 (Bill):  
 Hi, Art. This is Bill in West Hartford, Connecticut.
@@ -1763,13 +1784,31 @@ I agree. Corporate greed is it will be the is the root to all evil.
 Well, the way to really yeah, but corporate greed. But you know, we are our whole economy is based on, you know, I'm not ashamed to say it. Large corporations and business, that's what it's based on. And if there is not a war, they will ultimately beat us at our own game.
 
 [02:18:19] Caller 13 (Steve):  
-I agree. I got one last thing.
+Mm-hmm.
+
+[02:18:20] Art Bell:  
+Well-
+
+[02:18:20] Caller 13 (Steve):  
+I agree. Art,
+
+[02:18:20] Art Bell:  
+Well-
+
+[02:18:21] Caller 13 (Steve):  
+I got one last thing.
 
 [02:18:21] Art Bell:  
 Yeah.
 
 [02:18:22] Caller 13 (Steve):  
-Can you get somebody? I haven't heard for a while since you've been back. But can you get somebody, a guest, that will talk about some of these new weapons that no, I haven't heard anybody talk about them. And I know they're out there, nano stuff like nanobots and all that type of stuff.
+Can you get somebody? I haven't heard for a while since you've been back. But can you get somebody, a guest, that will talk about some of these new weapons that no- I haven't heard anybody talk about them. And I know they're out there, nano stuff like nanobots
+
+[02:18:36] Art Bell:  
+Oh, yes. Oh, yes.
+
+[02:18:36] Caller 13 (Steve):  
+And all that type of stuff.
 
 [02:18:37] Art Bell:  
 Oh, I've talked a lot about that. I had a number of guests on nanotechnology. The last one talking a great deal about gray goo. Didn't you hear that?

@@ -1700,10 +1700,22 @@ No, really, it's a poor man's game.
 What do you mean?
 
 [01:39:08] Gabriel:  
-People do this. Me, I'm a weird bird. I don't get the rush out of killing people. I get the rush out of the complexity and the logistical ridiculousness of such an operation. Those are the things that I like. I
+People do this. Me, I'm a weird bird. I don't get the rush out of killing people. I get the rush out of the complexity and the logistical ridiculousness of such an operation. Those are the things that I like. I-
 
 [01:39:25] Art Bell:  
-Can you- all right, all right, all right. Can you take a couple of operations that are now history and without giving me specific details and names of clients or anything like that? Can you give me the details of how you executed a couple of operations?
+Can you- all right, all right, all right. Can you take a couple of operations that are now history and without giving me specific details and names of clients or anything like that? Can you-
+
+[01:39:37] Gabriel:  
+Mm-hmm.
+
+[01:39:37] Art Bell:  
+Can you give me
+
+[01:39:38] Gabriel:  
+Sure.
+
+[01:39:39] Art Bell:  
+The details of how you executed a couple of operations?
 
 [01:39:44] Gabriel:  
 Okay, there are a myriad of particular things that I do. I don't just bust people out of prisons.

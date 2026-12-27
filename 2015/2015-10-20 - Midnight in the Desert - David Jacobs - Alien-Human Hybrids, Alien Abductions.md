@@ -448,7 +448,7 @@ If they're coming back from the future, that means automatically, and I guess ma
 That's right.
 
 [01:03:40] David Jacobs:  
-Now, can you come back and kill your grandfather? The answer is no. Can you come back and well, you can. Then everything changes. You know, there's a butterfly effect. But can you come back and affect the society just by people seeing you and all that? And the answer is yes. It does affect the society. It has affected our society. It's affected every society in the world practically. But it affects it in a specific way, and it has to, and it is required to. It affects it in such a way that it automatically leads to the ultimate building of a flying saucer as the years or centuries go on, that has the ability to come back in time and visit us. And when it comes back and comes back in time and visit us. It affects us in such a way, absolutely and positively, that it leads to the building of a flying saucer in the future, maybe 100 years. I don't know what that ultimately flies back to us here in the present and changes the way in which we think about the world and this and that, and ultimately leads to the building of a flying saucer, which eventually has the ability to come. This is a loop.
+Now, can you come back and kill your grandfather? The answer is no. Can you come back and- well, you can. Then everything changes. You know, there's a butterfly effect. But can you come back and affect the society just by people seeing you and all that? And the answer is yes. It does affect the society. It has affected our society. It's affected every society in the world practically. But it affects it in a specific way, and it has to, and it is required to. It affects it in such a way that it automatically leads to the ultimate building of a flying saucer as the years or centuries go on, that has the ability to come back in time and visit us. And when it comes back and comes back in time and visit us. It affects us in such a way, absolutely and positively, that it leads to the building of a flying saucer in the future, maybe 100 years. I don't know what that ultimately flies back to us here in the present and changes the way in which we think about the world and this and that, and ultimately leads to the building of a flying saucer, which eventually has the ability to come. This is a loop.
 
 [01:04:58] Art Bell:  
 Yeah, got it.
@@ -457,7 +457,7 @@ Yeah, got it.
 You can't get out of it.
 
 [01:05:00] Art Bell:  
-I've got it.
+Yeah, I've got it.
 
 [01:05:01] David Jacobs:  
 That's the problem.

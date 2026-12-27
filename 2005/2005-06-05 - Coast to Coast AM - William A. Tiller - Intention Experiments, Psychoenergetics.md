@@ -749,7 +749,7 @@ What are they?
 Basically, it has some EEPROM memory element in it, and an oscillator or more than one oscillator, a few diodes and resistors and capacitors, but very, very low tech.
 
 [00:47:27] Art Bell:  
-What is it?
+What is it? Does it-
 
 [00:47:28] William A. Tiller:  
 In a black box.

@@ -2345,13 +2345,43 @@ Grass Valley.
 Oh, Grass Valley. Okay. Yes.
 
 [02:46:09] Caller 14 (Vixy Lee):  
-Yes. I'm facing somewhat of a similar situation, Kent, in that my mother and my brother have violently assaulted many, many, many people. The last. Yeah, me too. The last assault. I'm disabled, and the last assault, my mother put me in the hospital, and my brother and my mother put my in-service worker in the hospital, which bad enough as it is, but I cannot. And I just happened to be taking pictures, and I took pictures of assaulting my in-service worker. My brother is the size of the WWF guys. He's giant. Yeah, kickboxing champions, state champions of California and Nevada, just kicked out for being too aggressive. My question for you is, because I'm going to be really pursuing this thing in the courts. Our courts in my little county won't do this. I'm going to the attorney general.
+Yes. I'm facing somewhat of a similar situation, Kent, in that my mother and my brother have violently assaulted many, many, many people. The last-
+
+[02:46:25] Kent Walker:  
+I'm sorry to hear that.
+
+[02:46:26] Caller 14 (Vixy Lee):  
+Yeah, me too. The last assault. I'm disabled, and the last assault, my mother put me in the hospital, and my brother and my mother put my in-service worker in the hospital, which was bad enough as it is, but I cannot. And I just happened to be taking pictures, and I took pictures of them assaulting my in-service worker. My brother is the size of the WWF guys. He's-
+
+[02:46:57] Art Bell:  
+Giant.
+
+[02:46:58] Caller 14 (Vixy Lee):  
+Yeah, kickboxing champions, state champions of California and Nevada.
+
+[02:47:05] Kent Walker:  
+He's a tough guy.
+
+[02:47:05] Caller 14 (Vixy Lee):  
+Just kicked out for being too aggressive. My question for you is, because I'm going to be really pursuing this thing in the courts. Our courts in my little county won't do this. I'm going to the attorney general.
 
 [02:47:19] Art Bell:  
-We're running a lot of time here, ma'am.
+We don't have a lot of time here, ma'am, so-
 
 [02:47:20] Caller 14 (Vixy Lee):  
-Yeah. How do you handle how do you handle the emotional end of this we know you're so right. Just one day at a time. What they're doing is so wrong.
+Yeah. How do you handle- how do you handle the emotional end of this
+
+[02:47:26] Kent Walker:  
+One day at a time.
+
+[02:47:26] Caller 14 (Vixy Lee):  
+When you know you're so right,
+
+[02:47:28] Kent Walker:  
+Just one day at a time.
+
+[02:47:28] Caller 14 (Vixy Lee):  
+But what they're doing is so wrong?
 
 [02:47:28] Kent Walker:  
 Just one day at a time. You know you love them, and it's tough.
@@ -2363,22 +2393,40 @@ Yeah,
 You still do the right things. I'm not sure my situation is exactly like yours, but I do feel what you're going through.
 
 [02:47:39] Caller 14 (Vixy Lee):  
-Bad people.
+Bad people are bad people.
 
 [02:47:39] Kent Walker:  
-Bad people. You want to go through guilt. You want to go through regrets, but you know
+You want to go through guilt. You want to go through
+
+[02:47:42] Caller 14 (Vixy Lee):  
+No, no, no.
+
+[02:47:42] Kent Walker:  
+Regrets, but you know-
 
 [02:47:44] Caller 14 (Vixy Lee):  
 I know what I'm doing is right.
 
 [02:47:46] Kent Walker:  
-Just hold on to that. Just know that if you know what you're doing is right,
+Just hold on to that.
+
+[02:47:48] Caller 14 (Vixy Lee):  
+Yeah, 'cause bad is bad and good is good.
+
+[02:47:48] Kent Walker:  
+Just know that if you know what you're doing is right,
 
 [02:47:50] Caller 14 (Vixy Lee):  
 Yes,
 
 [02:47:51] Kent Walker:  
-And just realize that the only reward you might get is that it's knowing the right thing to do. Yes, that's all I can tell you.
+And just realize that the only reward you might get is that it's knowing the right thing to do.
+
+[02:47:57] Caller 14 (Vixy Lee):  
+Yes.
+
+[02:47:57] Kent Walker:  
+That's about all I can tell you.
 
 [02:47:58] Caller 14 (Vixy Lee):  
 I really appreciate that.
