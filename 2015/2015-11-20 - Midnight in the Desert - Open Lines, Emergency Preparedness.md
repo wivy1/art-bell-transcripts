@@ -775,7 +775,13 @@ A very long time. That's why the phone still has the five one three.
 Wow! All right.
 
 [01:01:38] Caller 10 (Alicia):  
-Now in Phoenix, home of the lights, much more exciting. So I want to say that first of all, I have to say hi to Byte Nine and to my husband who is sitting next to me, who is your biggest fan. He is the he's a ham radio operator, just like you.
+Now in Phoenix, home of the lights, much more exciting. So I want to say that first of all, I have to say hi to Byte Nine and to my husband who is sitting next to me, who is your biggest fan. He is the he's a ham radio operator, just like-
+
+[01:01:55] Art Bell:  
+Right.
+
+[01:01:55] Caller 10 (Alicia):  
+You.
 
 [01:01:56] Art Bell:  
 All right.
@@ -784,7 +790,13 @@ All right.
 He is the reason I'm listening to your show.
 
 [01:01:59] Art Bell:  
-Well, then you obviously have good taste. You married an amateur radio operator.
+Well, then you obviously-
+
+[01:02:00] Caller 10 (Alicia):  
+So-
+
+[01:02:00] Art Bell:  
+Have good taste. You married an amateur radio operator.
 
 [01:02:02] Caller 10 (Alicia):  
 Yes.
@@ -805,7 +817,13 @@ I feel like listening to the show has kind of opened my mind. I was a skeptic fo
 Really?
 
 [01:02:28] Caller 10 (Alicia):  
-It takes all the energy I have, and I know that I come across a wall, and I think I've got to get to the other side, and I feel myself going through this wall. It's like the most concentration you can possibly have, and so I'm wondering, just kind of throwing it out to the listeners: Is it an experience from the past? Is it an experience from the future? Is it out of body? I It's just it's the weirdest, most real thing that I've ever felt. And I know you've talked about some sleep issues before, and I have sleep paralysis and some of the other things, but this is something I feel like other people might have some wisdom on, and I just wanted to kind of throw it out there.
+It takes all the energy I have, and I know that I come across a wall, and I think I've got to get to the other side, and I feel myself going through this wall. It's like-
+
+[01:02:38] Art Bell:  
+Wow.
+
+[01:02:38] Caller 10 (Alicia):  
+The most concentration you can possibly have, and so I'm wondering, just kind of throwing it out to the listeners: Is it an experience from the past? Is it an experience from the future? Is it out of body? I It's just it's the weirdest, most real thing that I've ever felt. And I know you've talked about some sleep issues before, and I have sleep paralysis and some of the other things, but this is something I feel like other people might have some wisdom on, and I just wanted to kind of throw it out there.
 
 [01:03:05] Art Bell:  
 Well, I appreciate you're doing that, and you haven't heard about this Walmart restroom thing, right?

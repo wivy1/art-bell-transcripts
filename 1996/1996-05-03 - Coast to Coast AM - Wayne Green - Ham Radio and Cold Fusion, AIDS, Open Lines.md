@@ -1907,10 +1907,10 @@ Yes, and I don't think there's that much cement on the moon.
 Well, it has the same, you know, you don't have to.
 
 [01:46:50] Wayne Green:  
-I know there, we can put things together to do that.
+I know there, we can put things together to do that. Yes.
 
 [01:46:53] Caller 2:  
-Yes, I mean, the bag of cement, you can, like, put your fingerprint in it, and there's no moisture in there.
+I mean, the bag of cement, you can, like, put your fingerprint in it, and there's no moisture in there.
 
 [01:46:58] Wayne Green:  
 Oh, yes, there is.
@@ -1919,31 +1919,67 @@ Oh, yes, there is.
 Well, very little.
 
 [01:47:00] Wayne Green:  
-There is. How are you going to get something dry here? It's not, it's not easy. It has to be out in the desert somewhere to be really dry.
+Oh, yes, there is. How are you going to get something dry here? It's not, it's not easy. It has to be out in the desert somewhere to be really dry.
 
 [01:47:09] Caller 2:  
-Or in an airless environment and you got a you know that does a lot for separating grains of sand, you know, there's a lot of air in there. You know what I mean,
+Or in an airless environment-
+
+[01:47:10] Wayne Green:  
+And I've walked in enough deserts now.
+
+[01:47:11] Caller 2:  
+I mean, you got a- You know that does a lot for separating grains of sand, you know, there's a lot of air in there.
+
+[01:47:18] Wayne Green:  
+Mm.
+
+[01:47:18] Caller 2:  
+You know what I mean?
 
 [01:47:19] Wayne Green:  
 Right?
 
 [01:47:19] Caller 2:  
-And also, the moon dust is like very granulated, very round. It packs together very well. If it's round, it's not going to pack.
+And also, the moon dust is like very granulated, very round. It packs together very well.
+
+[01:47:29] Wayne Green:  
+If it's round, it's not going to pack.
 
 [01:47:32] Art Bell:  
 Yeah, I agree. If it's round, it's going to fill in.
 
 [01:47:35] Caller 2:  
-Okay, I see. But I just thought I'd say that you can put a fingerprint in a pile of, you know, cement powder or even like glass.
+Okay.
+
+[01:47:35] Wayne Green:  
+Right.
+
+[01:47:35] Caller 2:  
+I see. But I just thought I'd say that you can put a fingerprint in a pile of, you know, cement-
+
+[01:47:42] Wayne Green:  
+Yeah, but-
+
+[01:47:42] Caller 2:  
+Powder or even like glass.
 
 [01:47:44] Wayne Green:  
 Yeah, but what is your humidity factor?
 
 [01:47:47] Caller 2:  
-Well, you could. No, he's got
+Well, you could-
 
-[01:47:48] Wayne Green:  
-A good point. You're not. You're not working in zero humidity at 274 degrees Fahrenheit.
+[01:47:48] Art Bell:  
+No, he's got a good point.
+
+[01:47:49] Wayne Green:  
+You're not. You're not working in-
+
+[01:47:50] Caller 2:  
+So you're saying if you took all the moisture out-
+
+[01:47:50] Wayne Green:  
+In zero humidity at 274 degrees Fahrenheit.
 
 [01:47:55] Caller 2:  
 What's that?

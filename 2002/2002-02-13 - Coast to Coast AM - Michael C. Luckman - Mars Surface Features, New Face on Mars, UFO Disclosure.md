@@ -2018,7 +2018,13 @@ Was that Dune?
 Dune. D-U-N-E, Dune.
 
 [02:17:03] Michael C. Luckman:  
-Yeah, well, I haven't read it myself. Have you read what the movie was based on?
+Yeah, well, I haven't read it myself. Did you mean-
+
+[02:17:05] Caller 11 (Earl):  
+Well-
+
+[02:17:06] Michael C. Luckman:  
+That the movie was based on?
 
 [02:17:07] Art Bell:  
 Yeah, I've read it. Caller, what's the point?
@@ -2030,16 +2036,40 @@ Well, as opposed to the tunnels that were on Mars and based thereafter, I know i
 Oh, okay.
 
 [02:17:41] Caller 11 (Earl):  
-And friend or foe? I think foe because most opposites that we find, I think we're afraid of the unknown. And I most times I tend, even if it is just a gesture, the understanding of it is unknown to us, and we wind up taking an offense. And I propose they would do that too. As being friend or foe. If we ever did meet intelligent life from another planet, or are there for?
+And friend or foe? I think foe because most opposites that we find, I think we're afraid of the unknown. And I most times I tend, even if it is just a gesture, the understanding of it is unknown to us, and we wind up taking an offense. And I propose they would do that too. As being friend or foe. If we ever did meet-
+
+[02:18:05] Art Bell:  
+Well-
+
+[02:18:05] Caller 11 (Earl):  
+Intelligent life from another planet, or are there for?
 
 [02:18:09] Art Bell:  
-Well, at the very least, if we have an encounter, it might be a fifty-fifty proposition. I mean, they could end up meeting as well, or they could end up, you know, with us. As you remember the cookbook episode, right? Of
+Well, at the very least, if we have an encounter, it might be a fifty-fifty proposition. I mean, they could end up meeting as well, or they could end up, you know, with us. As you remember the cookbook episode, right? Of Twilight Zone?
 
 [02:18:23] Michael C. Luckman:  
-Well, Art, but you know, they really, I mean, yeah, I don't really think through history, there really isn't having any. They haven't taken us all, where they haven't made us their meal.
+Well, Art, but you know, they really, I mean-
+
+[02:18:26] Art Bell:  
+Well, I don't really think-
+
+[02:18:26] Michael C. Luckman:  
+In fact, if you look through history, there really isn't any. They haven't taken us over. They haven't- They haven't made us their meal.
 
 [02:18:33] Art Bell:  
-I know, I was exaggerating, but why? But it may be, as I said earlier, that Earth represents a rather prime hunk of real estate, but they really can't interfere, nor do they necessarily need to feel a need to interfere because we're constantly on the verge of destroying ourselves and leaving the real estate available.
+I know, I was exaggerating-
+
+[02:18:34] Michael C. Luckman:  
+Yeah.
+
+[02:18:34] Art Bell:  
+But-
+
+[02:18:34] Michael C. Luckman:  
+But why?
+
+[02:18:35] Art Bell:  
+But it may be, as I said earlier, that Earth represents a rather prime hunk of real estate, but they really can't interfere, nor do they necessarily need to feel a need to interfere because we're constantly on the verge of destroying ourselves and leaving the real estate available.
 
 [02:18:53] Michael C. Luckman:  
 Yeah, you're saying that they're just watching and waiting for that moment.
