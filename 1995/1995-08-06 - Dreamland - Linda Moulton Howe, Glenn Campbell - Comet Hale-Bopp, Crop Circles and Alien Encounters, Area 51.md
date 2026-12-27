@@ -317,15 +317,19 @@ Here and
 Assembled here. Yes.
 
 [00:30:27] Art Bell:  
-Right. It's now been the F-117 wing is gone. I think to New Mexico or someplace or another. And is it not fair to imagine or project that if the F-117 is now an operational aircraft, a very black project, but it's now operation. I mean, it's out there. It's like on the product off the production line and flying. Then, with the annexation of additional lands around there, that means the base is definitely still active. So they must be a generation or maybe two or more ahead of the F-117. We can only imagine what that might be. It's
+Right. It's now been the F-117 wing is gone. I think to New Mexico or someplace or another. And is it not fair to imagine or project that if the F-117 is now an operational aircraft, a very black project, but it's now operation. I mean, it's out there. It's like on the product off the production line and flying. Then, with the annexation of additional lands around there, that means the base is definitely still active. So they must be a generation or maybe two or more ahead of the F-117. We can only imagine what that might be.
 
 [00:31:06] Glenn Campbell:  
-Very hard to speculate along those lines. That they certainly we don't have any baseline information on what, for example, the traffic of workers was during this F-117 program. So it's hard to say now whether there are more workers going in there now or last.
+Well, it's very hard to speculate along those lines. That they certainly we don't have any baseline information on what, for example, the traffic of workers was during this F-117 program. So it's hard to say now whether there are more workers going in there now or less.
 
+[00:31:24] Art Bell:  
+Uh-huh.
+
+[00:31:24] Glenn Campbell:  
 Right now, I live in Las Vegas, overlooking a terminal where all of the workers fly into Groom Lake, and we see between seven and eight hundred people per day flying in and out.
 
 [00:31:35] Art Bell:  
-Well, Gene, now they're working on something.
+Well, gee, now they're working on something.
 
 [00:31:38] Glenn Campbell:  
 Indeed, they are, but whether this is one big project, say another stealth aircraft or a hypersonic aircraft, or whether it's a lot of little projects, we just don't have that information, and even

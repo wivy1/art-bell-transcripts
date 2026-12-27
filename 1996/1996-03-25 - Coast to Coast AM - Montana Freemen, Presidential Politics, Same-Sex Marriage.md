@@ -2468,16 +2468,16 @@ Okay, it's possible because you have to remember Pascal's argument. You know, wh
 Well, let's put it this way: there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.
 
 [02:20:34] Caller 27 (Chuck):  
-Precisely. Oh, and by the way, your thumb. At first, I was thinking, "All right, shut up, quit whining." Couldn't be that bad. I take it all back.
+Precisely. Oh, and by the way, your thumb. At first, I was thinking, "All right, shut up, quit whining." Couldn't be that bad. I take it all back. That looks painful.
 
 [02:20:44] Art Bell:  
-Well,
+Well, you ought to tell people.
 
-[02:20:45] Caller 27 (Chuck):  
-You
+[02:20:47] Caller 27 (Chuck):  
+Yeah.
 
-[02:20:45] Art Bell:  
-Ought to tell people. Yeah. You were on Vidian, right?
+[02:20:47] Art Bell:  
+You were on Vidian, right?
 
 [02:20:48] Caller 27 (Chuck):  
 Yeah, exactly. Just a little bit ago. Yeah, America. His thumb is munched. There's like four little bite holes. I was thinking like a little nick.
