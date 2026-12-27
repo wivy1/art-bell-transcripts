@@ -551,7 +551,13 @@ It wasn't much different at all.
 Really?
 
 [01:21:05] Dale Kaczmarek:  
-It was not much different at all. Really? Just might have been a larger mass, number one, and it was in motion. It was there, visible for I would say probably 30, 45 seconds.
+It was not much different at all.
+
+[01:21:07] Art Bell:  
+Really?
+
+[01:21:07] Dale Kaczmarek:  
+It just might have been a larger mass, number one, and it was in motion. It was there, visible for I would say probably 30, 45 seconds.
 
 [01:21:17] Art Bell:  
 Now you've got to remember this photograph, though. I you know of course I didn't see it until I saw it in the photograph.

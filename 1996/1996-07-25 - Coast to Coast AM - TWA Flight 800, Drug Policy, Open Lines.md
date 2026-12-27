@@ -3400,19 +3400,49 @@ Well, I don't know about that, but I know that in recent years, sir, I used to b
 Right.
 
 [02:33:36] Art Bell:  
-But that was back when there was a distinct fight, when there was a distinct difference, when there were distinct issues being argued. If ever got back to that, I might get interested again. But right now, I really do agree with you. There are other things in life to talk about. I just don't talk about them because it's like chasing around in a circle. You're never going to get anywhere. It's just a bunch bashing back and forth, meaningless, without forward progress toward solving any real issues. It's ridiculous. I can't stand
+But that was back when there was a distinct fight, when there was a distinct difference, when there were distinct issues being argued. If ever got back to that, I might get interested again. But right now, I really do agree with you. There are other things in life to talk about. I just don't talk about them because it's like chasing around in a circle. You're never going to get anywhere. It's just a bunch bashing back and forth, meaningless, without forward progress toward solving any real issues. It's ridiculous. I can't stand it.
 
 [02:34:07] Caller 40:  
-It. The solutions to all of the problems are exactly the same, with slightly different words. Yep. People are. They've got people fighting over abortion.
+The solutions to all of the problems are exactly the same, with slightly different words.
+
+[02:34:14] Art Bell:  
+Yep.
+
+[02:34:15] Caller 40:  
+People are. They've got people fighting over-
+
+[02:34:17] Art Bell:  
+Yep.
+
+[02:34:18] Caller 40:  
+Abortion.
 
 [02:34:18] Art Bell:  
 Yep.
 
 [02:34:19] Caller 40:  
-This, that, or the other. Yep. You're onto it. Nobody cares about NAFTA and the big things. Yep. And or they do care. It's just that we're not going to discuss them. Not really.
+This, that, or the other.
+
+[02:34:21] Art Bell:  
+Yep. You're onto it.
+
+[02:34:22] Caller 40:  
+Nobody cares about NAFTA and the big things.
+
+[02:34:24] Art Bell:  
+Yep.
+
+[02:34:25] Caller 40:  
+And or they do care. It's just that we're not going to discuss them. Not really.
 
 [02:34:28] Art Bell:  
-You're exactly right. I don't know. I'm sorry, but there's nothing else to say.
+You're exactly right.
+
+[02:34:31] Caller 40:  
+I don't know.
+
+[02:34:31] Art Bell:  
+I'm sorry, but there's nothing else to say, except-
 
 [02:34:34] Caller 40:  
 Do you think Perot offers an alternative?

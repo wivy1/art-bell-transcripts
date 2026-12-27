@@ -950,22 +950,58 @@ Okay, do explain. Dave, Wasn't it something about his? Was it his military recor
 Yeah, it was his military record, and it was his survival skills experience record, or lack thereof.
 
 [01:11:41] Art Bell:  
-Oh. Okay. Well, you would have been the one to experience the second category, to be sure. His lack of experience in survival, and was that really apparent to you? Did you have to cover up? Did you have to cover up?
+Oh. Okay. Well, you would have been the one to experience the second category, to be sure. His lack of experience in survival, and was that really apparent to you? Did you have to cover up?
+
+[01:11:58] Cody Lundin:  
+Of course.
+
+[01:11:59] Art Bell:  
+Did you have to cover up?
 
 [01:12:01] Cody Lundin:  
-You know, the Dual Survival is flawed in the get-go because being in the military doesn't make you an outdoor survival expert. You know, being in the military means you're in the military, so being a plumber doesn't make you a good electrician. There are two separate professions. So the context, which I think is important, you have the intention, you have the context of something which defines the content of something.
+You know, the Dual Survival is flawed in the get-go because being in the military doesn't make you an outdoor survival expert. You know, being in the military means you're in the military, so being a plumber doesn't make you a good electrician.
+
+[01:12:15] Art Bell:  
+That's-
+
+[01:12:15] Cody Lundin:  
+There are two separate professions. So the context, which I think is important, you have the intention,
+
+[01:12:21] Art Bell:  
+Mm-hmm.
+
+[01:12:22] Cody Lundin:  
+You have the context of something which defines the content of something.
 
 [01:12:26] Art Bell:  
 Right.
 
 [01:12:27] Cody Lundin:  
-And this is what I go through with every custom course. So when I have a client that says I want to learn survival skills, that's like saying tree to me. So what do you mean? And we go down the rabbit hole. So the show was flawed from the get-go because, you know, if you had a show called Dual Military, and one person had no military experience, how can you have a fair compare and contrast? And that's what it's supposed to be about. So I knew Dave didn't have a lot of experience. Dave's experience was he spent a year and a half making home movies in his backyard, and at that time, I had 20 years of experience with my school teaching real people in real wilderness, and we're being comparative equals in an edit room in New York City. Is that fair? No. Did I eat a lot of crow? Yes. Was I willing to do that? Yes. Why? Because I can control myself, and I knew that I could teach instead of 12 clients at a time, millions of people. I could teach. No, don't drink your pee. Don't do this. Do it this way, and it made a real difference. And I'm really, really happy I did the show because of the feedback I've gotten from fans, especially kids. One of my biggest fan bases, Art. I know you mentioned kids before we were on.
+And this is what I go through with every custom course. So when I have a client that says I want to learn survival skills, that's like saying tree to me. So what do you mean? And we go down the rabbit hole. So the show was flawed from the get-go because, you know, if you had a show called Dual Military, and one person had no military experience, how can you have a fair compare and contrast? And that's what it's supposed to be about. So I knew Dave didn't have a lot of experience. Dave's experience was he spent a year and a half making home movies in his backyard, and at that time, I had 20 years of experience with my school teaching real people in real wilderness, and we're being compared as equals in an edit room in New York City. Is that fair?
+
+[01:13:06] Art Bell:  
+No.
+
+[01:13:06] Cody Lundin:  
+No. Did I eat a lot of crow? Yes. Was I willing to do that? Yes. Why? Because I can control myself, and I knew that I could teach instead of 12 clients at a time, millions of people. I could teach. No, don't drink your pee. Don't do this. Do it this way, and it made a real difference. And I'm really, really happy I did the show because of the feedback I've gotten from fans, especially kids. One of my biggest fan bases, Art. I know you mentioned kids-
+
+[01:13:39] Art Bell:  
+Yeah.
+
+[01:13:39] Cody Lundin:  
+Before we were on the air.
 
 [01:13:40] Art Bell:  
 We have young people that listen to this show. Yes.
 
 [01:13:42] Cody Lundin:  
-Yeah, I had the most fan mail I had was from 5- to 9-year-old little girls who watched the show, and they were so turned on, and they told me how they catch frogs too, and they go barefoot, and they go hiking with their dad, and I had families call me up that would go camping for the first time because they watched the show. We had grandmothers watching the show with their grandkids. It was supposed to be a demographic of like 18- to 35-year-olds, male, of course. That's that demographic Discovery was shooting for, but it was so much more than that. And so there was a lot of crappy things that happened to me for sure, but it did a lot of good, and I'm glad I was on the show at least until the drama started, and I had a blast on season one. It was my dream job, Art, that turned into a nightmare, you know. But that was just a pure lack of leadership and a lack of integrity, which can destroy anything. And you know that you've been around the block.
+Yeah, I had the most fan mail I had was from 5- to 9-year-old little girls who watched the show, and they were so turned on, and they told me how they catch frogs too, and they go barefoot, and they go hiking with their dad, and I had families call me up that would go camping for the first time because they watched the show. We had grandmothers watching the show with their grandkids. It was supposed to be a demographic of like 18- to 35-year-olds, male, of course. That's that demographic Discovery was shooting for.
+
+[01:14:15] Art Bell:  
+Mm-hmm.
+
+[01:14:15] Cody Lundin:  
+But it was so much more than that. And so there was a lot of crappy things that happened to me for sure, but it did a lot of good, and I'm glad I was on the show at least until the drama started, and I had a blast on season one. It was my dream job, Art, that turned into a nightmare, you know. But that was just a pure lack of leadership and a lack of integrity, which can destroy anything. And you know that you've been around the block.
 
 [01:14:41] Art Bell:  
 I have.

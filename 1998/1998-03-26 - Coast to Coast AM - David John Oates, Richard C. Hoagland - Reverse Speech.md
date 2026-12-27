@@ -680,7 +680,13 @@ Yeah, I'm hearing "feel the heat" or "heal the feet." I mean, it's such a short 
 Well, I think the most important point Ken has made so far is that it could have been as easily heal the feet, in at least to my ear.
 
 [00:30:26] David John Oates:  
-So what we should do for the rest of this program is listen carefully to the consonant and the vowel sounds, and I would like the listeners to do that. Let's let those dissect these things down. You know, I'm the first person to admit that I do not have all the answers, and if some of my students are out there, They may even want to call in. Yep. And let's talk about how we do this.
+So what we should do for the rest of this program is listen carefully to the consonant and the vowel sounds, and I would like the listeners to do that. Let's let those dissect these things down. You know, I'm the first person to admit that I do not have all the answers, and if some of my students are out there, They may even want to call in.
+
+[00:30:46] Art Bell:  
+Yep.
+
+[00:30:47] David John Oates:  
+And let's talk about how we do this.
 
 [00:30:49] Art Bell:  
 All right, Ken. We don't have. All right, we don't have a lot of time left before the top of the hour. Ken, any other really important ones you want to lay on us?

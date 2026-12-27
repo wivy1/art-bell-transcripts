@@ -2896,10 +2896,28 @@ Oh yeah. Well, it actually has to do with how people treat me. You know, since I
 Well, that's absolutely reprehensible. Any child that has within its grasp the power of the earth should be treated well, princely even.
 
 [02:12:23] Caller 20 (Astor):  
-Well, I can give. Put it this way: I can make the desert bloom. Yeah. And I can make the areas green burn up and dry as I did last year. Remember when you were? I think well, it wasn't last year. Years ago, when everything in the forest started burning. Yep. Of course, more or less, there will be other occurrences. There's going to be an earthquake pretty soon, probably in the springtime through the West Coast.
+Well, I can give. Put it this way: I can make the desert bloom.
+
+[02:12:27] Art Bell:  
+Yeah.
+
+[02:12:28] Caller 20 (Astor):  
+And I can make the areas green burn up and dry as I did last year. Remember when you were? I think well, it wasn't last year. Years ago, when everything in the forest started burning.
+
+[02:12:39] Art Bell:  
+Yep.
+
+[02:12:40] Caller 20 (Astor):  
+Of course, more or less, there will be other occurrences. There's going to be an earthquake pretty soon, probably in the springtime through the West Coast.
 
 [02:12:50] Art Bell:  
-West Coast again, huh? Yeah. The West Coast is getting fed up with earthquakes.
+West Coast again, huh?
+
+[02:12:51] Caller 20 (Astor):  
+Yeah.
+
+[02:12:52] Art Bell:  
+The West Coast is getting fed up with earthquakes.
 
 [02:12:54] Caller 20 (Astor):  
 Well, it's because of I.

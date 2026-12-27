@@ -1835,7 +1835,19 @@ Art. There have been many experiments that have been done, but I want to talk ab
 Fire away.
 
 [01:42:05] Evelyn Paglini:  
-Now there are people in England that will know about this. It is documented and can certainly back me up. If you want to know, has mass consciousness ever been used? Yes. One was all of those practitioners in all of the cultures and traditions in England, in Europe, and in the U.S. In 1940, on an August night called Lammas, We, collectively, mass consciously targeted Hitler and affected change and stopped an invasion to England. The second time that it was done was in 1944 on March the 21st, the vernal equinox.
+Now there are people in England that will know about this. It is documented and can certainly back me up.
+
+[01:42:12] Art Bell:  
+Mm-hmm.
+
+[01:42:14] Evelyn Paglini:  
+If you want to know, has mass consciousness ever been used? Yes. One was all of those practitioners in all of the cultures and traditions in England, in Europe, and in the U.S. In 1940, on an August night called Lammas, We, collectively, mass consciously targeted Hitler and affected change and stopped an invasion to England. The second time that it was done-
+
+[01:43:07] Art Bell:  
+Wow.
+
+[01:43:08] Evelyn Paglini:  
+Was in 1944 on March the 21st, the vernal equinox.
 
 [01:43:15] Art Bell:  
 Yes.

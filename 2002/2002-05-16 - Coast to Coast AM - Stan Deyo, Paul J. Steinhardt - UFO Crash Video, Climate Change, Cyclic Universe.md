@@ -221,7 +221,7 @@ Yes, you do, especially if they're starting, if the strain is to the point where
 That's the majority of earthquakes.
 
 [00:18:04] Stan Deyo:  
-That's right. That's right. And so, what right now?
+That's right. That's right. And so, what right now we've got-
 
 [00:18:09] Art Bell:  
 Are you able to gauge what possible magnitude within a range?
