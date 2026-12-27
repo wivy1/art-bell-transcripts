@@ -1954,7 +1954,25 @@ Okay. Wow. I don't even know quite where to begin. Your subject is very interest
 Yes, it is.
 
 [02:35:31] Caller 11:  
-I guess I can begin. I live my life by intuition and kind of a godly knowing versus the mental, I call it. And. The mental thoughts and the many things, and it's funny that you guys bring up deception or deceivers of these people, or they could be controlling or manipulating. In biblical terms, you could call it, you know, the devil, the thoughts, sure, whatever. I've often listened to you, Mr. Bell, and I've I actually have a little a little beef with you. I hear you talking about UFOs and all of these things, but I hear also that you smoke cigarettes. I do. And you do. You you. What I'm saying is, you do what you know is wrong. Like why, and not just you, but many people. Like why would we be doing things that we know, you know, are wrong? Intuitively, we know are wrong. So.
+I guess I can begin. I live my life by intuition and kind of a godly knowing versus the mental, I call it. And the mental thoughts and the many things, and it's funny that you guys bring up deception or deceivers of these people, or they could be controlling or manipulating. In biblical terms, you could call it, you know, the devil, the thoughts.
+
+[02:35:56] Art Bell:  
+Sure.
+
+[02:35:57] Caller 11:  
+Whatever. I've often listened to you, Mr. Bell, and I've I actually have a little a little beef with you. I hear you talking about UFOs and all of these things, but I hear also that you smoke cigarettes.
+
+[02:36:14] Art Bell:  
+I do.
+
+[02:36:15] Caller 11:  
+And you do-
+
+[02:36:16] Art Bell:  
+You, you-
+
+[02:36:17] Caller 11:  
+Basically, what I'm saying is, you do what you know is wrong. Like why, and not just you, but many people. Like why would we be doing things that we know, you know, are wrong? Intuitively, we know are wrong. So.
 
 [02:36:33] Art Bell:  
 Well, because we're not perfect. The perfect one's gone.

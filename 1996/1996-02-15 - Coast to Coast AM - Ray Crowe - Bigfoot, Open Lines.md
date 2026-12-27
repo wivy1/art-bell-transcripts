@@ -1550,10 +1550,16 @@ My friend Rick just got a hold of you a little earlier.
 Yes.
 
 [02:23:03] Caller 18 (Dave):  
-Yeah, he was from Sacramento too. Listen, talk 650 here is pulling some kind of a.
+Yeah, he was from Sacramento too. Listen, Talk 650 here is pulling some kind of a infomercial.
 
 [02:23:09] Art Bell:  
-All right. Listen, you got your radio on. No. No. Okay. Good. Or else I'm hearing somebody else talk or something.
+All right. Listen, you've got your radio on?
+
+[02:23:12] Caller 18 (Dave):  
+No.
+
+[02:23:13] Art Bell:  
+No. Okay. Good. Or else I'm hearing somebody else talk or something.
 
 [02:23:16] Caller 18 (Dave):  
 No, we were listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk Six Fifty over here in Sacramento is pulling some kind of a infomercial after your break at 3 o'clock.

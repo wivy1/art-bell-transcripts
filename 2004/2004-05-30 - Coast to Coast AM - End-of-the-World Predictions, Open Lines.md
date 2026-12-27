@@ -2071,13 +2071,13 @@ Well, in Canada, we have the Calgary Flames going to the Stanley Cup Finals.
 Yeah, but to see them, you got to pay $4 a gallon.
 
 [01:44:09] Caller 28:  
-Yeah, that's not happy. But I don't think $4 a gallon is going to bring the end of the world. But you had a.
+Yeah, that's not happy. But I don't think $4 a gallon is going to bring the end of the world. But you had another-
 
 [01:44:14] Art Bell:  
-I can tell you wood down here.
+Why, I can tell you would down here.
 
 [01:44:17] Caller 28:  
-There's one more thing. You just had a caller a while ago talking about warnings and different warnings. I mean, in Revelation and just the different sort of warnings about that could bring the end of the world.
+I bet. There's one more thing. You just had a caller a while ago talking about warnings and different warnings. I mean, in Revelation and just the different sort of warnings about that could bring the end of the world.
 
 [01:44:31] Art Bell:  
 Yeah.

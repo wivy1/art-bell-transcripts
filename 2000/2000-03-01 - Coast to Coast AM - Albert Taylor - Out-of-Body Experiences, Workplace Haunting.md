@@ -2310,13 +2310,13 @@ A few, the next few weeks, my book went ballistic, and it changed my life for th
 Well, then I've got a little story for you. Okay. In the middle of the night, one night, long ago, there was a dark entity with red glowing eyes that came to me at the foot of my bed. This was before I checked my email, and it said, "I've got a deal with this guy. You got to help me out, Bill. Check your email." Then he walked right through the wall. I'm just kidding. All right, people.
 
 [02:23:29] Albert Taylor:  
-Well, I wish he hadn't told me that. That changes all of my.
+Well, I wish you hadn't told me that. That changes all of my book.
 
 [02:23:32] Art Bell:  
-Oh, that's right. Wildcard
+I, uh- That's right. Wildcard line.
 
 [02:23:34] Albert Taylor:  
-Line.
+Have to recall it now.
 
 [02:23:35] Art Bell:  
 Wildcard line. You're on the air with Dr. Albert Taylor.

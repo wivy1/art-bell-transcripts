@@ -2465,9 +2465,15 @@ Oh my goodness.
 You've been there.
 
 [02:34:53] Art Bell:  
-I well, I've been near it. Yeah. Well, you have
+I well, I've been near it. Yeah.
 
 [02:34:55] Caller 30:  
+Well, you have an open- I'm-
+
+[02:34:57] Art Bell:  
+Do you-
+
+[02:34:57] Caller 30:  
 I'm in a similar business to you. I'm a film producer and I'm a Canadian. Oh my God. Another Canadian. Oh my.
 
 [02:35:05] Art Bell:  

@@ -1019,7 +1019,25 @@ I'm not a fan of Mister. Snowden. He's a criminal. He's a traitor. You know, I'v
 All right, Mojave Valley. I think this is midnight, and you're on the air.
 
 [01:58:59] Caller 8:  
-It seems like you just asked the question I was going to. I'm sorry. That's all right. Considering national security, I wanted to ask. Considering. Hacking, sabotage, or an EMP, would our electrical grid be the most important thing to worry about with the possibility of wiping out literally millions? And like you said, setting us back to the Stone Age.
+It seems like you just asked the question I was going to.
+
+[01:59:04] Art Bell:  
+I'm sorry.
+
+[01:59:06] Caller 8:  
+That's all right. Considering national security, I wanted to ask, considering hacking, sabotage, or an EMP, wouldn't our electrical grid be the most important thing to worry about?
+
+[01:59:27] Art Bell:  
+Um.
+
+[01:59:27] Caller 8:  
+I mean, with the possibility-
+
+[01:59:29] Art Bell:  
+Yes.
+
+[01:59:29] Caller 8:  
+Of wiping out literally millions? And like you said, setting us back to the Stone Age.
 
 [01:59:35] Art Bell:  
 It really would. There you go. So I'm sorry I asked your question, but the caller's right. The electrical grid is part of that, right?

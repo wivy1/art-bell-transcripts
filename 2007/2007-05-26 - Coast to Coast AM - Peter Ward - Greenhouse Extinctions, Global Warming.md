@@ -497,10 +497,10 @@ What can you actually see? Can you see landing strips? Can you see hangars? That
 Yes, just the same way you can see at Groom Lake.
 
 [00:37:55] Art Bell:  
-Well, we'll have lots of people then looking. Have at it, folks. Be my guest, and let me know what you find. It's entirely possible we're opening something new. Who knows? Wild card line, your.
+Well, we'll have lots of people then looking. Have at it, folks. Be my guest, and let me know what you find. It's entirely possible we're opening something new. Who knows? Wild card line, you're-
 
 [00:38:07] Caller 13 (J.C.):  
-How dare you deny me the ability to debate that disgusting Dimond, Mister Bell? I called in twice, and that hussy did not allow me to get through. On your orders, no doubt. Or
+How dare you deny me the ability to debate that disgustator Dimond, Mister Bell? I called in twice, and that hussy did not allow me to get through. On your orders, no doubt. Or she-
 
 [00:38:22] Art Bell:  
 No, no, I've never ordered anybody to keep you away.
@@ -509,10 +509,16 @@ No, no, I've never ordered anybody to keep you away.
 She kept me away.
 
 [00:38:26] Art Bell:  
-Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
+Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on.
+
+[00:38:33] Caller 13 (J.C.):  
+Yes.
+
+[00:38:33] Art Bell:  
+And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
 
 [00:38:40] Caller 13 (J.C.):  
-Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you this was going to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging debauchery and gluttony among our...
+You chose not to, because I was going to shout down that disgustator with my truth, and that's beside the point anyway. Because I want to address you about your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you this was going to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging debauchery and gluttony among our...
 
 [00:39:13] Art Bell:  
 Gluttony, huh?

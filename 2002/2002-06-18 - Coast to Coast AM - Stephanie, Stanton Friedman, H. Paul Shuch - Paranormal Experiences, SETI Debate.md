@@ -2063,10 +2063,16 @@ Yes.
 Just wrote a pretty, I think, important white paper to consider, and I had him on the program last night talking about it, entitled "Cosmic Deception: Let the Citizen Beware." And boiled down, I mean, it's fascinating reading. I don't know if either one of you have yet read it.
 
 [02:18:59] Stanton Friedman:  
-Not yet. I've got it on my. I'm ready, but not yet.
+Not yet. I've got it on my- I'm ready, but not yet.
 
 [02:19:02] H. Paul Shuch:  
-No, I haven't yet had a chance to read it.
+No.
+
+[02:19:02] Art Bell:  
+Okay.
+
+[02:19:03] H. Paul Shuch:  
+I haven't yet had a chance to read it either.
 
 [02:19:04] Art Bell:  
 Here's what it boils down to. He is convinced by talking to military witnesses and people that he considers to be very credible, who had the clearances and all the rest of it, that there is in the planning stages a cosmic deception that one way or the other we possess technology that we have back engineered or saucers that we have or God knows what we have developed. You both admit we probably have, and that because we don't have a good enemy right now to keep up this $1 billion a day spending on defense, there is going to be a staged event, something so horrifying, so scary, that the world would quickly unite and the defense contractors would quickly bloat as we tried to get our space war weapons ready.
