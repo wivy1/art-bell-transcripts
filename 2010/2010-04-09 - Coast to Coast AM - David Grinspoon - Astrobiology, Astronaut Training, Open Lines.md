@@ -50,7 +50,7 @@ I love it. So you don't think the odds of something parking over Johannesburg or
 Well, it depends on how you look at it. You know, I'm sure that- I'm virtually sure that they are out there. The thing that bothers me about science fiction movies like that is that the aliens are just-they don't seem that imaginative to me. They seem like sort of minor variations on Earth creatures. And their interactions. I mean, I love that movie because of the whole allegory and the fact that you know it's always interesting when it turns around. The humans are the bad guys, and you know it was an interesting movie in terms of the plot. But I didn't think that aliens were that imaginative. They just weren't that they weren't strange enough for me. I think real aliens will be much stranger than most movie aliens.
 
 [00:16:46] Art Bell:  
-All right, well then let me hit you up with one other movie reference, and then we'll leave it. Avatar. You must have seen that, obviously.
+All right, well then let me hit you up with one other movie reference, and then we'll leave it. Avatar. You must have seen that. Obviously you've seen that.
 
 [00:16:53] David Grinspoon:  
 Of course, yeah, loved it, loved it.
@@ -59,7 +59,13 @@ Of course, yeah, loved it, loved it.
 You loved it.
 
 [00:16:57] David Grinspoon:  
-Yeah, I mean, I have some criticisms, of course, but how could you not love how beautifully rendered and beautifully imagined the world was that they created? I mean, you know, the part I didn't really like was that again the interaction with the sort of intelligent aliens, the Na'vi. I mean, they were fun in a cartoon kind of way, but they were just so human-like. They were these minor variations of humans, really. They were, and I just picture real aliens being much stranger. But what I really did love, and I thought was wonderful, was the jungle life. You know, all the strange plants and birds and animals, and just those scenes. I thought it was the most fully rendered sort of alien ecosystem I've ever seen done in a movie. You got to give-
+Yeah, I mean, I have some criticisms, of course, but how could you not love how beautifully rendered and beautifully imagined the world was that they created? I mean, you know, the part I didn't really like was that again the interaction with the sort of intelligent aliens, the Na'vi. I mean, they were fun in a cartoon kind of way, but they were just so human-like. They were these minor variations of humans, really. They were, and I just picture real aliens being much stranger. But what I really did love, and I thought was wonderful, was the jungle life. You know, all the strange plants and birds and animals, and just those scenes. I thought it was the most fully rendered sort of alien ecosystem I've ever seen done-
+
+[00:17:41] Art Bell:  
+Mm-hmm.
+
+[00:17:42] David Grinspoon:  
+In a movie. You got to give-
 
 [00:17:43] Art Bell:  
 I've got a very good friend. He's a professor over. I talk to him on ham radio almost every night over in Thailand in Bangkok, and he hated the movie. He teaches motion pictures, and he hated the movie. And he's the first person I've run into that really, just absolutely hated it. Based on the story, he found so many holes in it.
@@ -113,13 +119,13 @@ Yeah, honestly, we were. I mean, the new stadium opens up for the Twins on Monda
 I've heard about it. Yes.
 
 [00:22:45] Ian Punnett:  
-Yeah. So he's going to go over that. The exactly what happens. He wrote a book called House to House. So we'll talk about what it's like to have to go house to house and look for insurgents. Just how hard that is, and the decisions that get made right and wrong all the time. And then on Sunday night, the co-author of Vows of Silence, he's also the filmmaker of the documentary of the same name, and he says he can trace the scandal here that goes directly to John Paul II, the number of bishops and cardinals that looked the other way on the priest abuse stories, and it goes all the way up to the highest levels of the Vatican. He'll make his case coming up Saturday, Sunday night on.
+Yeah. So he's going to go over that. The exactly what happens. He wrote a book called House to House. So we'll talk about what it's like to have to go house to house and look for insurgents. Just how hard that is, and the decisions that get made right and wrong all the time. And then on Sunday night, the co-author of Vows of Silence, he's also the filmmaker of the documentary of the same name, and he says he can trace the scandal here that goes directly to John Paul II, the number of bishops and cardinals that looked the other way on the priest abuse stories, and it goes all the way up to the highest levels of the Vatican. He'll make his case coming up Saturday, Sunday night on Coast to Coast.
 
 [00:23:27] Art Bell:  
 And did you hear the breaking news from AP at the top of the hour?
 
 [00:23:30] Ian Punnett:  
-I didn't hear whether is that about the Cardinal Ratzinger story or?
+I didn't hear whether- Is that about the Cardinal Ratzinger story, or what did they say?
 
 [00:23:34] Art Bell:  
 No, no, no. Well, the future, not future. Pope Benedict apparently, this according to the Associated Press, breaking it exclusively, resisted pleas to defrock a California priest with a record of molesting children, citing concerns including the good of the universal church. That's in quotes. It's all according to a letter with his signature, which of course belies the Vatican's claim that he had no role in blocking the removal of pedophile priests during his years as head of doctrinal- of the doctrinal watchdog office. That's serious stuff.
@@ -394,13 +400,13 @@ See, I go back to Mars now. I think that it's so serious that one day, if we don
 Well, one of the advantages of you know, I think one of the arguments for human colonization of outer space and other planets, and you know, it's really in a way kind of a moral argument, is that if we become a multi planet species, it will ensure the survival of the human race, and in fact, the survival of other species too. You know, beyond the in the event of a planetary catastrophe, you know, the worst case scenario where something wipes out life on Earth, if we've propagated life beyond Earth, then we've helped Earth life, you know, and not just humans survive, and ultimately, you know, humans or some other phenomena probably will make the Earth uninhabitable. We know in the long run, Earth will become uninhabitable, whether humans do anything or not. So in the very long run, you know, if we want, if you believe that life is a good thing, and you want not just humans, but you want Earth's biosphere to survive, then you have to be an advocate of space colonization because Earth's biosphere will not survive ultimately without space colonization.
 
 [01:17:04] Art Bell:  
-Well, that's right. That's absolutely right. So, Mars is a practical possibility. I mean, we should tell everybody the truth that, you know, in terms of how quickly we can travel from here to there, it would take generations of humans.
+Well, that's right. That's absolutely right. So, Mars is a practical possibility. I mean, we should tell everybody the truth that, you know, in terms of how quickly we can travel from here to there, it would take generations of humans to travel-
 
 [01:17:24] David Grinspoon:  
-Yeah, we cannot save the bulk of humanity by moving them to Mars. It's impossible.
+Yeah, I mean, we cannot save the bulk of humanity by moving them to Mars. It's impossible.
 
-[01:17:30] Art Bell:  
-Right.
+[01:17:29] Art Bell:  
+Right. Right.
 
 [01:17:30] David Grinspoon:  
 You know, it's an insurance policy against the human race being wiped out, and it may be something that we want to do in its own right. If Mars turns out to be dead, maybe there's a value in cultivating it. But it's not like we're going to move everybody there. So we have to save Earth from the worst you know ravages of human civilization. If we want to save humanity en masse, we can't.
@@ -409,7 +415,13 @@ You know, it's an insurance policy against the human race being wiped out, and i
 I wonder if we'll do that. I mean, you know, here the controversy rages on the political right. They've already decided that the whole thing is a hoax, and so forget about it.
 
 [01:18:07] David Grinspoon:  
-Yeah, well, it'll be interesting to see how it plays out in the long run. I think that you know, I'm kind of an optimist. You know, and even in the face of count and good counter arguments, sometimes. And I think that you know, okay, in the worst case scenario, we don't know how fast. The honest scientific answer is nobody knows how fast global warming might be. In the worst case scenarios, where you know it's really fast, it will hit some tipping point and some positive feedback. It'll all happen really fast. And then we don't have the capability to modify our behavior in a way to prevent that, but in those non-worst case scenarios where we may have decades or even centuries, you know, nobody knows how fast it's all happening. I think that changes in human health are quite possible. And you know, one fact is that the oil is running out, peak oil and all that. We don't really know how fast and what hidden reserves there are, but you know, we have to change how we use energy. We don't have any choice. The fossil fuels won't last forever, so we will change that, whether it's catastrophically because of you know some bad thing we do to Earth, or whether it's more gradual and logical because we find better energy sources. I think it's up for grabs, but you know we have to change our energy use, and ultimately that is probably good news for the climate.
+Yeah, well, it'll be interesting to see how it plays out in the long run. I think that you know, I'm kind of an optimist. You know, and even in the face of good counterarguments-
+
+[01:18:22] Art Bell:  
+Hmm.
+
+[01:18:23] David Grinspoon:  
+Sometimes. And I think that you know, okay, in the worst case scenario, we don't know how fast. The honest scientific answer is nobody knows how fast global warming might be. In the worst case scenarios, where you know it's really fast, it will hit some tipping point and some positive feedback. It'll all happen really fast. And then we don't have the capability to modify our behavior in a way to prevent that, but in those non-worst case scenarios where we may have decades or even centuries, you know, nobody knows how fast it's all happening. I think that changes in human health are quite possible. And you know, one fact is that the oil is running out, peak oil and all that. We don't really know how fast and what hidden reserves there are, but you know, we have to change how we use energy. We don't have any choice. The fossil fuels won't last forever, so we will change that, whether it's catastrophically because of you know some bad thing we do to Earth, or whether it's more gradual and logical because we find better energy sources. I think it's up for grabs, but you know we have to change our energy use, and ultimately that is probably good news for the climate.
 
 [01:19:37] Art Bell:  
 We sure do have to find something fairly quickly. I would think we had a taste of some very high oil prices recently. Really, that's kind of what tipped us into this recession slash depression that we're still going through. I think oil got up around 150 bucks a barrel, something like that, and it's creeping up yet again. And we, you know, our society is so based on oil that obviously we can't stand that. So we're going to have to start doing something quickly. I would have imagined this administration would have moved very quickly to some sort of alternative energy source, but I don't see them moving that quickly, Doctor. Hold tight right there. We're going to take a break as we always have to do. The clock just keeps marching forward. Honored with Doctor David Grinspoon, my guest. I'm Art Bell in Manila, Philippines, and we're talking about well, we're talking about them. We'll be right back.
@@ -433,19 +445,13 @@ Yeah, he's got a very innovative mind, and he has really, I think, very, very cl
 Certainly does. He's a good friend of mine, and I got to tour his aerospace facility. It was pretty mind-expanding to know what's going on in the private sector is amazing. You also said that you spoke with several. I interviewed a few astronauts myself, including Dr. Edgar Mitchell, and this will strike you as well. It struck me as more than strange. Dr. Mitchell, of course, got to walk on the moon, and I asked Dr. Mitchell to sort of close his eyes. I've said this before on the show, but it's always hung with me. I said, "Would you do me a favor and just close your eyes and tell me what it? Recall it for me. Tell me what it felt like and what your emotions were when you walked on another body in space?" And you know, his answer was long in coming. There was a long pause, and he said, "You know, Art, it's a strange thing, but I don't remember." And I thought, my God, how can that be? How could you walk on the moon and not remember your emotions and not remember what it was like? And it just seemed impossible to me. But maybe it is.
 
 [01:23:50] David Grinspoon:  
-That he would, yeah, that he would have no memory is. I mean, I wonder if what he was really saying was that he just couldn't relate it, you know, that it was so such an alien experience that-
+That's interesting that he would, yeah, that he would have no memory is- I mean, I wonder if what he was really saying was that he just couldn't relate it, you know, that it was so such an alien experience that-
 
 [01:24:04] Art Bell:  
 Maybe so, maybe so.
 
 [01:24:06] David Grinspoon:  
-But a lot of several people have had profound reactions to being up there.
-
-[01:24:11] Art Bell:  
-It's easy to understand.
-
-[01:24:13] David Grinspoon:  
-Another astronaut I've gotten to know pretty well is Rusty Schweickart, who was involved in Apollo. He did not go to the moon, but he was involved in. You know, he spent a lot of time in space. He did one of the first long spacewalks, and you know, he had a very profound reaction and wrote really beautifully about being up there. And he one of the things he said was he sort of felt like he was almost a sensor for the human race, like you know, the advanced probe up there, and it was his responsibility to try to remember and try to relate that because he was sort of experiencing it for all of us. So, and that struck me as a really kind of profound sensation that he had.
+But a lot of several people have had profound reactions to being up there. It's easy to understand. Another astronaut I've gotten to know pretty well is Rusty Schweickart, who was involved in Apollo. He did not go to the moon, but he was involved in. You know, he spent a lot of time in space. He did one of the first long spacewalks, and you know, he had a very profound reaction and wrote really beautifully about being up there. And he one of the things he said was he sort of felt like he was almost a sensor for the human race, like you know, the advanced probe up there, and it was his responsibility to try to remember and try to relate that because he was sort of experiencing it for all of us. So, and that struck me as a really kind of profound sensation that he had.
 
 [01:24:55] Art Bell:  
 Well, if you're lucky, you'll get to experience it yourself.
@@ -676,13 +682,19 @@ All right. I think it's time we get back to that in relation to what's going on 
 If we could control the weather, this would be a Jim Dandy time to begin. There's no question about that. So you're suggesting that we control the weather.
 
 [01:51:01] Caller 3 (David):  
-I think we have come to the point where we are controlling the weather. If you consider what the weather was like back when he said that there was control being built for purposes of control of the weather.
+I think we have come to the point where we are controlling the weather. If you consider what the weather was like back when he said that there was control being built for purposes of control of the-
 
 [01:51:28] Art Bell:  
-Yes. All right. But we'll take it from right there, I guess. Any prospect, David? It is an interesting question. Do you think we have any chance of getting to the point where we actually can control our weather? Obviously, if we could, I think we would be right now. The Russians made some claims that they could, by satellite, create monsoons or typhoons, and offered to actually offered to do it.
+Weather.
+
+[01:51:28] Caller 3 (David):  
+Yes.
+
+[01:51:29] Art Bell:  
+Okay. All right. But we'll take it from right there, I guess. Any prospect, David? It is an interesting question. Do you think we have any chance of getting to the point where we actually can control our weather? Obviously, if we could, I think we would be right now. The Russians made some claims that they could, by satellite, create monsoons or typhoons, and offered to actually offered to do it.
 
 [01:51:58] David Grinspoon:  
-Now, there's a long history of, of course, of humans thinking that we can control things that we really can't, right? And the certainly we're affecting the weather now, and we're affecting the environment, we're affecting the climate. I think using the word control almost gives us too much credit for you know knowing. You know, there've been limited cases where you know, yeah, people have figured out how to create storms by seeding clouds, and you know, I think as far as anything like creating a typhoon or something, I think that is something that we haven't really mastered, and I don't know the whole notion of trying to control the weather. It's, I mean, climate is one thing where you're gradually changing the overall environment of a planet, but the weather, you know, it's such small scale, kind of random events, and you know, I don't really know if I want it controlled.
+Now, there's a long history of, of course, of humans thinking that we can control things that we really can't, right? And certainly we're affecting the weather now, and we're affecting the environment, we're affecting the climate. I think using the word control almost gives us too much credit for you know knowing. You know, there've been limited cases where you know, yeah, people have figured out how to create storms by seeding clouds, and you know, I think as far as anything like creating a typhoon or something, I think that is something that we haven't really mastered, and I don't know the whole notion of trying to control the weather. It's, I mean, climate is one thing where you're gradually changing the overall environment of a planet, but the weather, you know, it's such small scale, kind of random events, and you know, I don't really know if I want it controlled, you know?
 
 [01:52:55] Art Bell:  
 There are those who would suggest perhaps we better get at something like that before we consider other planets. But oh well. Good morning on the international line. You're on the air with Dr. Grinspoon.
@@ -781,7 +793,13 @@ It indeed does. Okay, my friend, thank you so much for being here, and you have 
 Okay, thanks a lot.
 
 [02:00:31] Art Bell:  
-Take care, and good night. Okay, I'm trying to think what time. Good night. What time it might be in Denver? But it's very, very early in the morning. No question about that. Or late in the morning, I guess would be the way to put it. All right, so we're going to go to open lines. Anybody who has anything, that's great. I look forward to this. I, as you know, I love unscreened open lines. So what that means is, pick up the phone and just call. Whatever's on your mind, you and I will chat about. West of the Rockies 1-800-618-8255. East of the Rockies 1-800-825-5033. And we do have quite a number of wildcard lines. Area code 818-501-4109, 4109. The international line out of the country. Get hold of your AT&T operator. Tell her you want to call 1-800-893-0903, and she will connect you. And we'll just open it up to anything and everything coming up in a moment. Well, all right. As I mentioned, we give the screener an hour off here, and simply open the lines to anything you want to talk about. You've got the numbers, and I've got the lines. So here we go. Good morning. It says here as he tries to press the button. Ah, there we go. You're on the air.
+Take care, and good night.
+
+[02:00:33] David Grinspoon:  
+Okay. Nice talking to you.
+
+[02:00:33] Art Bell:  
+I'm trying to think what time. Good night. What time it might be in Denver? But it's very, very early in the morning. No question about that. Or late in the morning, I guess would be the way to put it. All right, so we're going to go to open lines. Anybody who has anything, that's great. I look forward to this. I, as you know, I love unscreened open lines. So what that means is, pick up the phone and just call. Whatever's on your mind, you and I will chat about. West of the Rockies 1-800-618-8255. East of the Rockies 1-800-825-5033. And we do have quite a number of wildcard lines. Area code 818-501-4109, 4109. The international line out of the country. Get hold of your AT&T operator. Tell her you want to call 1-800-893-0903, and she will connect you. And we'll just open it up to anything and everything coming up in a moment. Well, all right. As I mentioned, we give the screener an hour off here, and simply open the lines to anything you want to talk about. You've got the numbers, and I've got the lines. So here we go. Good morning. It says here as he tries to press the button. Ah, there we go. You're on the air.
 
 [02:01:55] Caller 5:  
 I am?
@@ -796,13 +814,13 @@ It's the commercial.
 Well, turn your radio off. That's that. By the way, everybody, you've got to turn your radio off right away when you get on the air. Look, there's a time delay. Don't worry about it. Turn your radio off and let her rip.
 
 [02:02:10] Caller 5:  
-Can I talk to Eric?
+Can I talk to Art?
 
 [02:02:13] Art Bell:  
 Okay, you gotta really turn that radio off and proceed, sir. You're on the air. Honest to goodness.
 
 [02:02:20] Caller 5:  
-Hey, Eric. How are you doing?
+Hey, Art. How are you doing?
 
 [02:02:23] Art Bell:  
 I'm doing fine, sir.
@@ -814,13 +832,25 @@ I'm just a first-time caller. Been listening to you forever.
 Well, I haven't been here forever, but I appreciate the thought. It makes me feel a little bit-
 
 [02:02:35] Caller 5:  
-Well, no, thank you. I got my kitty sitting on my lap, and I just want to thank you for everything you've done for me.
+Well, no, thank you.
+
+[02:02:36] Art Bell:  
+Anyway-
+
+[02:02:38] Caller 5:  
+I got my kitty sitting on my lap, and I just want to thank you for everything you've done for me.
 
 [02:02:46] Art Bell:  
-You're very welcome, sir. Is there anything specifically you want to ask?
+You're very welcome, sir. Is there anything specifically you want to ask or bring up?
 
 [02:02:50] Caller 5:  
-No, I just no, no, I just wanted to say hi to you.
+No, no, I just-
+
+[02:02:51] Art Bell:  
+No?
+
+[02:02:51] Caller 5:  
+No, I just wanted to say hi to you, and-
 
 [02:02:55] Art Bell:  
 Okay, well, you give your kitty a good pat for me, and as you know, I'm a cat person. I love cats. I have spent this. This will boggle your mind. My kittens. They're not kittens anymore. What am I talking about? Though Dolly is still sort of in kittenhood. We've bounced back and forth between the United States and Southeast Asia a few times. As you know, I have spent $18,000 in cat moving. That's right, $18,000 in cat moving. Is that ridiculous or what? But I have a no cat left behind policy. West of the Rockies, you're on the air. Good morning.
