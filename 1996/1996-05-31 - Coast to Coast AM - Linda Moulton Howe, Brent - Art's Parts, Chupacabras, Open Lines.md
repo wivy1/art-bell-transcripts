@@ -1184,13 +1184,22 @@ And-
 I asked that is because one eighty six is like 186,000 miles per second, like the speed of light, the speed of sound, and it's like pi.
 
 [01:46:52] Linda Moulton Howe:  
-But there is no number in my report that is 1.86.
+But there is no number in my report that is 1.86. That's what-
 
 [01:46:56] Caller 11 (Bob):  
-That's what I thought I heard you say that.
+Okay, I thought I heard you say that.
+
+[01:46:57] Art Bell:  
+No.
 
 [01:46:57] Linda Moulton Howe:  
-No, no, there's no number that's 1.86.
+No.
+
+[01:46:58] Art Bell:  
+No.
+
+[01:46:58] Linda Moulton Howe:  
+No, there's no number that's 1.86. It is-
 
 [01:47:00] Caller 11 (Bob):  
 The other thing I might suggest is put that one of those pieces through the cyclotron down there at Columbia University, where they bombard it with nuclear and go through the material.

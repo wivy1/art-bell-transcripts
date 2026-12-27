@@ -1906,79 +1906,145 @@ Very careful environment.
 Because yes, they have pyramids there. They have ancient books that can fall to pieces merely by being handled.
 
 [02:13:49] Art Bell:  
-I understand. All right, first-time caller line. You're on the air with Dr. Martin. Hi,
+I understand. All right, first-time caller line. You're on the air with Dr. Martin. Hi.
 
-[02:13:53] Caller 2 (Eliza):  
-Dr. Martin. Yes, it's an honor and a privilege. Where are you? Japanese. I'm on my knees. Where are you? I'm in unincorporated Fort Lauderdale, Florida. Yes. I have six questions, but I'll narrow it down to four, if at all possible. I perceive the way I perceive the world is as a an apartheid and genocide corporate in America as a corporate American society, how do you perceive this being in the near future?
+[02:13:53] Caller 2 (Liza):  
+Dr. Martin.
+
+[02:13:55] Malachi Martin:  
+Yes, lady.
+
+[02:13:55] Caller 2 (Liza):  
+Art, it's an honor and a privilege.
+
+[02:13:57] Art Bell:  
+Where are you?
+
+[02:13:58] Caller 2 (Liza):  
+Japanese. I'm on my knees.
+
+[02:14:00] Art Bell:  
+Where are you?
+
+[02:14:00] Malachi Martin:  
+Don't be silly.
+
+[02:14:01] Caller 2 (Liza):  
+I'm in unincorporated Fort Lauderdale, Florida.
+
+[02:14:03] Art Bell:  
+All right.
+
+[02:14:03] Malachi Martin:  
+Yes.
+
+[02:14:04] Caller 2 (Liza):  
+I have six questions, but I'll narrow it down to four, if at all possible. I perceive the way I perceive the world is as a an apartheid and genocide corporate in America as a corporate American society, how do you perceive this being in the near future?
 
 [02:14:26] Malachi Martin:  
 Oh, I think I'll tell you what I think the structure of the near future of the world. I will not see it. I think unless God prolongs my age to 120 or something like that.
 
-[02:14:35] Caller 2 (Eliza):  
+[02:14:35] Caller 2 (Liza):  
 A prediction of it.
 
 [02:14:36] Malachi Martin:  
 The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
 
-[02:15:41] Caller 2 (Eliza):  
+[02:15:41] Caller 2 (Liza):  
 Okay.
 
 [02:15:42] Malachi Martin:  
-I think we're that stage of regional. Yeah,
+I think we're that stage of regionalism.
 
-[02:15:44] Caller 2 (Eliza):  
-I got. I, I, I got the point. Yeah, I understand it quite clearly. That, that is very factual. Absolutely. The other question is, my ability to predict, without, you know, personification of predictions,
+[02:15:44] Caller 2 (Liza):  
+Yeah, I got the point.
+
+[02:15:46] Malachi Martin:  
+Got the point?
+
+[02:15:47] Caller 2 (Liza):  
+Yeah, I understand it quite clearly. That, that is very factual. Absolutely. The other question is, my ability to predict, without, you know, personification of predictions,
 
 [02:15:59] Malachi Martin:  
 Yes,
 
-[02:16:00] Caller 2 (Eliza):  
-Like this plane that just went down. Now they're saying it was a laser. I've always, I always had the assumption. I would say, you know, that it was. Am I going into a middle plateau without checks and balances there? Well, how do I respond?
+[02:16:00] Caller 2 (Liza):  
+Like this plane that just went down. Now they're saying it was a laser. I've always, I always had the assumption. I would say, you know,
+
+[02:16:11] Malachi Martin:  
+Yes, yes.
+
+[02:16:12] Caller 2 (Liza):  
+That it was. Am I going into a middle plateau without checks and balances there, or how-
+
+[02:16:18] Malachi Martin:  
+Well-
+
+[02:16:18] Caller 2 (Liza):  
+How do I respond?
 
 [02:16:19] Malachi Martin:  
-I know. I'll tell you. My advice to you is this. My advice to you is this. If you have that ability and it comes up unbidden, do you understand me?
+I know. I'll tell you. My advice to you is this.
 
-[02:16:28] Caller 2 (Eliza):  
+[02:16:21] Caller 2 (Liza):  
+Mm-hmm.
+
+[02:16:22] Malachi Martin:  
+My advice to you is this. If you have that ability and it comes up unbidden, do you understand me?
+
+[02:16:28] Caller 2 (Liza):  
 Yeah.
 
 [02:16:28] Malachi Martin:  
 That's one thing. If you were to use it to guide your life or to guide others' lives in a very active interventionist way, then you need guidance.
 
-[02:16:40] Caller 2 (Eliza):  
+[02:16:40] Caller 2 (Liza):  
 How do I get that?
 
 [02:16:42] Malachi Martin:  
 You get a very good confessor, a very good priest, who knows his stuff, who has what they call discernment of spirits. Because, what is your first name?
 
-[02:16:53] Caller 2 (Eliza):  
-Eliza.
+[02:16:53] Caller 2 (Liza):  
+Liza.
 
 [02:16:54] Malachi Martin:  
-Eliza. Eliza. You have to. You see, it's discernment of spirits. What spirits are moving you? Once you exercise those gifts of the middle plateau, then you need somebody to say, no, that's that's the wrong instinct.
+Liza. Liza. You have to. You see, it's discernment of spirits. What spirits are moving you? Once you exercise those gifts of the middle plateau, then you need somebody to say, no, that's that's the wrong instinct.
 
-[02:17:05] Caller 2 (Eliza):  
+[02:17:05] Caller 2 (Liza):  
 Yes, because sometimes I don't know, and I get really stressed out.
 
 [02:17:08] Malachi Martin:  
 You must get a very very saintly confessor.
 
-[02:17:11] Caller 2 (Eliza):  
+[02:17:11] Caller 2 (Liza):  
 Now, mummification, you know, is like you know, after dying, it mummification. You know, it's like being mummied for you know instead of being buried in the ground. Is that a sin?
 
 [02:17:22] Malachi Martin:  
 Well, mummification. Do you are you in favor of that?
 
-[02:17:24] Caller 2 (Eliza):  
+[02:17:24] Caller 2 (Liza):  
 Yes.
 
 [02:17:25] Malachi Martin:  
-Well, there's nothing wrong with that. Okay. Technically speaking, religiously speaking, there's nothing wrong with it at all. But be very careful because it's a great gift. Can be used as we saw with the Major Ed Dames in his work, but it also can provide your undoing. But not necessarily so. It's a gift of God. You can use it for God's glory.
+Well, there's nothing wrong with that.
 
-[02:17:45] Caller 2 (Eliza):  
-Okay. I wish you peace, love, joy, and happiness. Thanks. Thank you.
+[02:17:26] Caller 2 (Liza):  
+Okay.
+
+[02:17:27] Malachi Martin:  
+Technically speaking, religiously speaking, there's nothing wrong with it at all. But be very careful because it's a great gift. Can be used as we saw with the Major Ed Dames in his work, but it also can provide your undoing. But not necessarily so. It's a gift of God. You can use it for God's glory.
+
+[02:17:45] Caller 2 (Liza):  
+Okay. I bid you peace, love, joy, and happiness. Thanks so much.
+
+[02:17:47] Malachi Martin:  
+Thank you,
+
+[02:17:48] Art Bell:  
+Thank you.
 
 [02:17:48] Malachi Martin:  
-Thank you, Eliza.
+Liza.
 
 [02:17:49] Art Bell:  
 Very interesting call.
