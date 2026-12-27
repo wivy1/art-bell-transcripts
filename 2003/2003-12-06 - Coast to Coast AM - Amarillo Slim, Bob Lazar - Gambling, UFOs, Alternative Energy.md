@@ -815,13 +815,13 @@ Do you know how they got their hands on these in the first place? I mean, how di
 I don't know. I don't know. Unfortunately, a lot of the information is compartmentalized, so nobody has no one person has the whole story about everything, and that's typically done in any government project. Absolutely. So nobody can walk away with, you know, the whole project or knowledge of everything. But yeah, I wish I had the complete picture of what was going on. Even just smaller pieces to the picture, I did have. I would be very interested in how the navigational system operated. That still kind of puzzles me, as do flight controls and things of that sort. But
 
 [00:56:01] Art Bell:  
-And propulsion, this element, what is it? One sixteen.
+And propulsion, this element, what is it? 116.
 
 [00:56:05] Bob Lazar:  
-One fifteen.
+115.
 
 [00:56:06] Art Bell:  
-Yeah. Yeah. One fifteen. Element one fifteen. Do you have any concept of how the propulsion system did what it did? I know how a you know a jet plane moves from A to B and so forth and so on. I mean, how was this element 115 used to move the craft? What kind of propulsion system is it?
+Yeah. Yeah. 115. Element 115. Do you have any concept of how the propulsion system did what it did? I know how a you know a jet plane moves from A to B and so forth and so on. I mean, how was this element 115 used to move the craft? What kind of propulsion system is it?
 
 [00:56:31] Bob Lazar:  
 It's a gravity propulsion system, something that's completely alien to us, if you don't mind me saying.
@@ -2207,7 +2207,7 @@ Yeah, I believe it was the lab for heavy ion research in Darmstadt, Germany, and
 What do we think? What do we think the properties of this element would be generally?
 
 [02:28:48] Bob Lazar:  
-Well, that's hard to predict. I mean, we certainly observed some unique properties of it. It's incredibly heavy and incredibly dense. Aside from that, it the way the reactor worked in the craft was like a small accelerator, and it constantly bombarded the one fifteen, which transmuted and immediately decayed, and that's when it produced its gravitational pulses. And as a byproduct, it produced a tremendous amount of heat. Inside this one.
+Well, that's hard to predict. I mean, we certainly observed some unique properties of it. It's incredibly heavy and incredibly dense. Aside from that, it the way the reactor worked in the craft was like a small accelerator, and it constantly bombarded the 115, which transmuted and immediately decayed, and that's when it produced its gravitational pulses. And as a byproduct, it produced a tremendous amount of heat. Inside this one.
 
 [02:29:19] Art Bell:  
 Listen. Okay. All right. We're at the bottom of the hour. Hold on. This is really good stuff. Bob Lazar is my guest. But yeah, John Lear is on my mind. The test tomorrow night for Doctor Greer.
@@ -2216,13 +2216,13 @@ Listen. Okay. All right. We're at the bottom of the hour. Hold on. This is reall
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:21] Art Bell:  
-Well, for sure, fascinating stuff. Bob Lazar, man who's had hands on with alien craft, hands on with alien propulsion, element one fifteen. That's another story that he can't quite totally talk about, nor will John Lear. In a moment, we continue with Bob. Stay right where you are. From the mountains of New Mexico, directly to you and with you right now. Here is Bob Lazar. Bob, you ready for more?
+Well, for sure, fascinating stuff. Bob Lazar, man who's had hands on with alien craft, hands on with alien propulsion, element 115. That's another story that he can't quite totally talk about, nor will John Lear. In a moment, we continue with Bob. Stay right where you are. From the mountains of New Mexico, directly to you and with you right now. Here is Bob Lazar. Bob, you ready for more?
 
 [02:31:58] Bob Lazar:  
 Sure.
 
 [02:31:59] Art Bell:  
-Yeah, these are pretty good. And you were in the middle of. I don't want to miss out on anything else you'd like to say about the propulsion system and how element one fifteen was acting in the process.
+Yeah, these are pretty good. And you were in the middle of. I don't want to miss out on anything else you'd like to say about the propulsion system and how element 115 was acting in the process.
 
 [02:32:12] Bob Lazar:  
 You know, I was on a roll at the minute, and now I can't.
@@ -2273,7 +2273,7 @@ Well, what would you jail me for? You know, we know when somebody gives away, yo
 Yeah, and something of this magnitude. Exactly. So, so I guess I would answer that caller. I mean, after all, if they charged him with something, they would simply underscore everything he said. Next question.
 
 [02:35:52] Caller 3 (Alan):  
-Okay, the next question is: Are there not simpler ways to create gravitational propulsion effects? You know, like with scalar waves, possible. I mean, we're talking element one fifteen. This whole procedure seems so exotic and so advanced. Can we not work with what we have now?
+Okay, the next question is: Are there not simpler ways to create gravitational propulsion effects? You know, like with scalar waves, possible. I mean, we're talking element 115. This whole procedure seems so exotic and so advanced. Can we not work with what we have now?
 
 [02:36:15] Bob Lazar:  
 There have not been gravitational waves produced in any other method, and there are claims as such all over the place. And people say you can do it with these mercury engines. I've heard scalar waves. I've seen you know all of that data. The bottom line is, it's not real.
