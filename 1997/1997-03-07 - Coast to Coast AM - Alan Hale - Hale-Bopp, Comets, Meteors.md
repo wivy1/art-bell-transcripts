@@ -3651,7 +3651,7 @@ That's because I'm in a big truck. But I gotta make this short. I was listening 
 I had to say this, sir, but we had better reception of HAARP than we're getting from you.
 
 [03:09:42] Caller 35:  
-Well, anyway, I could see hail bop at 7:30 yesterday evening.
+Well, anyway, I could see Hale-Bopp at 7:30 yesterday evening.
 
 [03:09:48] Art Bell:  
 Wow!
@@ -3666,7 +3666,7 @@ Right.
 Right. I saw it this yesterday evening.
 
 [03:10:01] Art Bell:  
-All right. I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see hail bop. Throw on a jacket, go take a look. Northeast, You can't miss it. First-time caller line. You're on the air. Hi,
+All right. I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see Hale-Bopp. Throw on a jacket, go take a look. Northeast, You can't miss it. First-time caller line. You're on the air. Hi,
 
 [03:10:33] Caller 36 (Eric):  
 Art.

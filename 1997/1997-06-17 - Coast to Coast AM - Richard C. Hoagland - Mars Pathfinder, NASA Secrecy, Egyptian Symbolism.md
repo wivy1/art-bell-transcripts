@@ -134,7 +134,7 @@ Absolutely.
 And the Select-A-Tenna is $52 tonight. It's almost too much.
 
 [00:15:28] Richard C. Hoagland:  
-Furthermore, in specific honor of the day that Art Bell was born, we move gently Hale Bopp out of Orion tonight.
+Furthermore, in specific honor of the day that Art Bell was born, we move gently Hale-Bopp out of Orion tonight.
 
 [00:15:39] Art Bell:  
 Really.
