@@ -1073,13 +1073,37 @@ Okay. Well, well, this, well, this one. Now, Richard Hoagland will probably like
 We certainly are very enthusiastic about exploring space and want to get back out there and certainly look forward to getting the international space station up and running and hope that that could lead to exploration of the moon and Mars.
 
 [01:28:04] David John Oates:  
-And he says in reverse, heard they had this warning. After warning. After warning.
+And he says in reverse, heard they had this warning.
+
+[01:28:09] Don Savage (recording):  
+After warning. After warning.
 
 [01:28:14] Art Bell:  
 Say that again.
 
 [01:28:14] David John Oates:  
-Heard they had this warning. And actually, the heard is not as clear as I thought it was. After warning. Yep. Yeah. After warning. And what warning? Why? They heard this warning. And okay. And here's an amusing one. This is you asked him about the Mir space station, and I was in fits of laughter when I found this one.
+Heard they had this warning. And actually, the heard is not as clear as I thought it was.
+
+[01:28:21] Don Savage (recording):  
+After warning.
+
+[01:28:23] Art Bell:  
+Yep.
+
+[01:28:23] David John Oates:  
+Yeah.
+
+[01:28:24] Don Savage (recording):  
+After warning.
+
+[01:28:26] David John Oates:  
+And what, what warning? Why?
+
+[01:28:29] Art Bell:  
+Heard they had this warning. Hmm.
+
+[01:28:30] David John Oates:  
+Yeah. And okay. And here's an amusing one. This is you asked him about the Mir space station, and I was in fits of laughter when I found this one.
 
 [01:28:43] Don Savage (recording):  
 What I've heard was they did have a couple of situations of, I think a leak in a, coolant system.

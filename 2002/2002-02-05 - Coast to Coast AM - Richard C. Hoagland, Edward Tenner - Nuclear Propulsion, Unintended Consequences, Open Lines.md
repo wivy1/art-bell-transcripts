@@ -1661,19 +1661,55 @@ Good morning, Art.
 Good morning, sir. Where are you?
 
 [01:46:39] Caller 11 (Cat):  
-This is Cat near San Francisco. Okay. Got a little problem with electricity, but before I do that, I've got a question for you. Mm-hmm. At the very beginning of the eleven o'clock hour, you played an excerpt of a little thing about Devil Woman. What is it called, and who is it by?
+This is Cat near San Francisco.
+
+[01:46:41] Art Bell:  
+Okay.
+
+[01:46:42] Caller 11 (Cat):  
+Got a little problem with electricity, but before I do that, I've got a question for you.
+
+[01:46:46] Art Bell:  
+Mm-hmm.
+
+[01:46:47] Caller 11 (Cat):  
+At the very beginning of the eleven o'clock hour, you played an excerpt of a little thing about Devil Woman. What is it called, and who is it by?
 
 [01:46:58] Art Bell:  
-It's called Devil Woman. Ah. I don't even remember who.
+It's called Devil Woman.
+
+[01:47:01] Caller 11 (Cat):  
+Ah.
+
+[01:47:02] Art Bell:  
+I don't even remember who.
 
 [01:47:04] Caller 11 (Cat):  
-Because there are two. Then there are two songs by that name. One on the Calypso line, and this one. Okay. Well, anyhow, the problem with electricity.
+Because there are two. Then there are two songs by that name.
+
+[01:47:09] Art Bell:  
+Uh-
+
+[01:47:09] Caller 11 (Cat):  
+One on the Calypso line, and this one. Okay. Well, anyhow, the problem with electricity.
 
 [01:47:15] Art Bell:  
 Yes.
 
 [01:47:15] Caller 11 (Cat):  
-Even while I was in the military, I was often plagued by a problem of batteries going flat. Mm-hmm. Used to think it was just bad batteries or lousy chargers or things like that. And then afterwards, I went to work at this large company, and we had in it these large shake tables, several of them. Mm-hmm. And we used to play cards near them, and I started noticing after I was exposed to these shake tables that I could draw six-inch arcs off my fingers.
+Even while I was in the military, I was often plagued by a problem of batteries going flat.
+
+[01:47:25] Art Bell:  
+Mm-hmm.
+
+[01:47:25] Caller 11 (Cat):  
+Used to think it was just bad batteries or lousy chargers or things like that. And then afterwards, I went to work at this large company, and we had in it these large shake tables, several of them.
+
+[01:47:38] Art Bell:  
+Mm-hmm.
+
+[01:47:39] Caller 11 (Cat):  
+And we used to play cards near them, and I started noticing after I was exposed to these shake tables that I could draw six-inch arcs off my fingers.
 
 [01:47:50] Art Bell:  
 Really?

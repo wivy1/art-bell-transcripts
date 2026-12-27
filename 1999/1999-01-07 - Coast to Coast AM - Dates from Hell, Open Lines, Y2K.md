@@ -4024,10 +4024,16 @@ No, I'm afraid that we couldn't go there. On another show, we might have been ab
 Yeah. Thanks for sparing us from that.
 
 [03:04:42] Art Bell:  
-Oh, oh, you. I could.
+Oh, oh, you just-
 
 [03:04:43] Caller 42 (Dave):  
-Yeah, I just got some visuals on it. Oh. Anyway, this is Dave from San Jose, KSFO.
+I could- Yeah, I just got some visuals on it.
+
+[03:04:45] Art Bell:  
+Oh.
+
+[03:04:46] Caller 42 (Dave):  
+Anyway, this is Dave from San Jose, KSFO.
 
 [03:04:49] Art Bell:  
 Yes.

@@ -395,7 +395,25 @@ By all means, by all means, don't take anything I say for truth until you find o
 And look, first of all, you're absolutely correct. That is exactly what's causing the mutations. They were saying that it was some sort of thing from snakes, you know, or something.
 
 [00:33:56] Caller 5:  
-Oh no, no, no. Oh, you wouldn't even believe what they tell us here in Winnipeg. We had it on the front page of our newspaper. They were saying this boy had a frog in his hand, and he was saying he's not a freak; he's my friend. And they interviewed the head of the zoology department. I believe it was either the University of Manitoba or the University of Winnipeg, one or the other. And he had said that this was just a curiosity, but it's well substantiated. In fact, going back, I believe all the way back to 1978, and tests after tests have confirmed this. I know. And what they did was they just took some what are they tadpoles, the eggs in the pond. Yep. Put a UV UVB filter over half of them.
+Oh no, no, no.
+
+[00:33:56] Art Bell:  
+That's a bunch of bull. It's UV.
+
+[00:33:57] Caller 5:  
+Oh, you wouldn't even believe what they tell us here in Winnipeg. We had it on the front page of our newspaper. They were saying this boy had a frog in his hand, and he was saying he's not a freak; he's my friend. And they interviewed the head of the zoology department. I believe it was either the University of Manitoba or the University of Winnipeg, one or the other. And he had said that this was just a curiosity, but it's well substantiated. In fact, going back, I believe all the way back to 1978, and tests after tests have confirmed this.
+
+[00:34:28] Art Bell:  
+I know.
+
+[00:34:28] Caller 5:  
+And what they did was they just took some what are they tadpoles, the eggs in the pond.
+
+[00:34:33] Art Bell:  
+Yep.
+
+[00:34:34] Caller 5:  
+Put a UV UVB filter over half of them.
 
 [00:34:36] Art Bell:  
 And not the other.

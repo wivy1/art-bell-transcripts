@@ -383,9 +383,27 @@ Yes.
 Three years. That's a long time for something this incredible. So how did that come to pass?
 
 [00:23:03] Richard C. Hoagland:  
-Well, because I gave my word to Tom Van Flandern a few days after I found them, and was wondering what the hell, you know. I mean, the question you put is absolutely accurate. There's only two possibilities: they're on Mars, or they were done on Earth. Yep. Either one is huge. The question is, how do you go forward? How do you figure it out? How do you get to the question?
+Well, because I gave my word to Tom Van Flandern a few days after I found them, and was wondering what the hell, you know. I mean, the question you put is absolutely accurate. There's only two possibilities: they're on Mars, or they were done on Earth.
+
+[00:23:14] Art Bell:  
+Yep.
+
+[00:23:15] Richard C. Hoagland:  
+Either one is huge.
+
+[00:23:17] Art Bell:  
+Yep.
+
+[00:23:17] Richard C. Hoagland:  
+The question is, how do you go forward? How do you figure it out? How do you get to-
 
 [00:23:20] Art Bell:  
+No, the question is-
+
+[00:23:22] Richard C. Hoagland:  
+the truth?
+
+[00:23:22] Art Bell:  
 The question is, why did you promise Tom?
 
 [00:23:24] Richard C. Hoagland:  
@@ -1471,11 +1489,17 @@ Computers, television sets.
 [01:49:37] Art Bell:  
 Yep. Well, monitors.
 
-[01:49:38] Thunder Strikes:  
-Sure.
+[01:49:39] Thunder Strikes:  
+Um-
 
 [01:49:39] Art Bell:  
-They're electromagnetic. It's all electromagnetic. Huh? We've got to leave. I'm sorry. We have now the first four drawings submitted by people who claim to have seen shadow people straight on. They're up on my screen right now. Oh my. Oh my. Now these are people's drawings, of course. But wow. So, if I might ask, shadow.
+Sure. They're electromagnetic. It's all electromagnetic.
+
+[01:49:41] Thunder Strikes:  
+Right.
+
+[01:49:41] Art Bell:  
+Hon, we've got to leave. I'm sorry. We have now the first four drawings submitted by people who claim to have seen shadow people straight on. They're up on my screen right now. Oh my. Oh my. Now these are people's drawings, of course. But wow. So, if I might ask, shadow.
 
 [01:50:08] Thunder Strikes:  
 I've got them here, Art.
@@ -1792,8 +1816,14 @@ Evil intention.
 [02:01:47] Art Bell:  
 Hold it right there. We'll be right back from the High Desert. This is Coast to Coast AM.
 
-[02:02:13] Caller 4:  
-Huge, dark, the blackest of black came towards me, and the weirdest thing was I- The first thought I thought is I can't believe this is Zorro. He looked just like Zorro, the shape. Yep. He had the cape and the hat, but he was just all black. And what happened to me was he came towards me and he grabbed my neck, and he kind of- he didn't push me down. I just like laid down, and I- and he had his hand, I guess, in my neck, and he was moving it around, and then he backed up, and then he just floated away. But what happened was-
+[02:02:20] Caller 4:  
+Huge, dark, the blackest of black came towards me, and the weirdest thing was I- The first thought I thought is I can't believe this is Zorro. He looked just like Zorro, the shape.
+
+[02:02:33] Thunder Strikes:  
+Yep.
+
+[02:02:33] Caller 4:  
+He had the cape and the hat, but he was just all black. And what happened to me was he came towards me and he grabbed my neck, and he kind of- he didn't push me down. I just like laid down, and I- and he had his hand, I guess, in my neck, and he was moving it around, and then he backed up, and then he just floated away. But what happened was-
 
 [02:02:59] Thunder Strikes:  
 Now this was in 1985?
@@ -1850,13 +1880,25 @@ All right, let's- Okay, Thunder. Let's have you reload. We've got more photos, a
 Yep.
 
 [02:05:57] Art Bell:  
-All right. If you've reloaded, look at the one just below that. Do you see it?
+All right. If you've reloaded, look at the one just-
+
+[02:05:59] Thunder Strikes:  
+Yep.
+
+[02:05:59] Art Bell:  
+below that. Do you see it?
 
 [02:06:00] Thunder Strikes:  
 Vicki Trout.
 
 [02:06:01] Art Bell:  
-Vicki Trout's, yes. Yes.
+Vicki Trout's, yes.
+
+[02:06:02] Thunder Strikes:  
+Yes.
+
+[02:06:03] Art Bell:  
+Um-
 
 [02:06:04] Thunder Strikes:  
 Wow.
@@ -2060,13 +2102,31 @@ Well, not only that, but some of them are-
 Hold it, hold it. Everybody, hold on. We're at the bottom of the hour. I must abide by the clock. This is Coast to Coast AM. I'm Art Bell. My guest is Thunder Strikes.
 
 [02:11:59] Caller 6:  
-When you see me in the middle of the night cleaning the place. So I was done with my job and I decided I would spend some time trying to stop the world, not do meditate, what have you. And I sat there and I just looked in the mirrors that surround the whole place until basically, for lack of better words, the world fell away. And up out of the distance came a creature that I could only really describe as a 6-foot black cricket would be the best way I could describe this creature. And Art talked earlier about creatures who beguile and want you to come with them or do something.
+When you see me in the middle of the night cleaning the place. So I was done with my job and I decided I would spend some time trying to stop the world, not do meditate, what have you. And I sat there and I just looked in the mirrors that surround the whole place until basically, for lack of better words, the world fell away. And up out of the distance came a creature that I could only really describe as a 6-foot black cricket would be the best way I could describe this creature.
+
+[02:12:30] Thunder Strikes:  
+Mm-hmm.
+
+[02:12:31] Caller 6:  
+And Art talked earlier about creatures who beguile and want you to come with them or do something.
 
 [02:12:36] Thunder Strikes:  
-Right.
+Right. Very enticing.
 
 [02:12:37] Caller 6:  
-Entirely. This creature wanted me to come with him into this strange landscape, this nothingness.
+This creature wanted me to come with him into this strange-
+
+[02:12:41] Thunder Strikes:  
+Uh-huh.
+
+[02:12:41] Caller 6:  
+landscape, this-
+
+[02:12:42] Thunder Strikes:  
+Yep.
+
+[02:12:42] Caller 6:  
+nothingness.
 
 [02:12:43] Thunder Strikes:  
 Yep.

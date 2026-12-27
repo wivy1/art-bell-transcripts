@@ -3141,13 +3141,19 @@ And what I wanted to bring up, Art, in relationship to your guest, Mr. Oates, th
 I believe in good and evil, whether they are represented by angels and devils or angels and dimensional beings or not. I'm not. I'm not. I wouldn't say I believe in it. That's pushing too far.
 
 [02:46:29] Caller 11 (Magic Christian):  
-Okay.
+Okay. Well, I am-
 
 [02:46:30] Art Bell:  
-Well, I consider it possible.
+I consider it possible.
 
 [02:46:33] Caller 11 (Magic Christian):  
-I am a Bible believing Christian. Yep. Therefore, you know I do. And the thing that I want people to keep in mind when you're talking about this reverse speech, I believe that there is something to it, but I also believe that it can be misused by demons. And here's my background for it. Do you remember the movie The Exorcist?
+I am a Bible believing Christian.
+
+[02:46:35] Art Bell:  
+Yep.
+
+[02:46:36] Caller 11 (Magic Christian):  
+Therefore, you know I do. And the thing that I wanted people to keep in mind when you're talking about this reverse speech, I believe that there is something to it, but I also believe that it can be misused by demons. And here's my background for it. Do you remember the movie The Exorcist?
 
 [02:46:54] Art Bell:  
 Sure.

@@ -746,7 +746,13 @@ All right, let's talk about something very unusual about that question of it bei
 Right.
 
 [01:15:00] Paul Davids:  
-Assisted suicide, as we know from the Kevorkian trials, is illegal, and yet the Ninth Circuit Court of Appeals overturned that for a while. Yep. It was a law in Washington State, and when it overturned it for a brief period of time, there were nine Western states where assisted suicide was legal. It was only legal until the prosecutors in the state of Washington decided to appeal that decision to the Supreme Court. That reinstated the law that had been thrown out by the Ninth Circuit's decision.
+Assisted suicide, as we know from the Kevorkian trials, is illegal, and yet the Ninth Circuit Court of Appeals overturned that for a while.
+
+[01:15:14] Art Bell:  
+Yep.
+
+[01:15:15] Paul Davids:  
+It was a law in Washington State, and when it overturned it for a brief period of time, there were nine Western states where assisted suicide was legal. It was only legal until the prosecutors in the state of Washington decided to appeal that decision to the Supreme Court. That reinstated the law that had been thrown out by the Ninth Circuit's decision.
 
 [01:15:42] Art Bell:  
 Did Tim die during that period?

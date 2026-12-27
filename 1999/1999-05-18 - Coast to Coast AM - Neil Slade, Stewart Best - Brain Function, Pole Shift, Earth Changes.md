@@ -2053,7 +2053,13 @@ Good, Stewart. Nice to speak to you.
 Nice. Thank you.
 
 [02:14:08] Caller 4 (Greg):  
-Stewart, I have two questions for you, if I might. The first is a question about a statement you made just a little while ago. Mm-hmm. Correct me if I make any mistakes in what you actually quoted, but you had said something that our school systems in the United States were attempting to separate our children from us and basically denounce our beliefs and values as parents. Could you add a little bit more to that? Because I thought that was a pretty frightening statement.
+Stewart, I have two questions for you, if I might. The first is a question about a statement you made just a little while ago.
+
+[02:14:15] Stewart Best:  
+Mm-hmm.
+
+[02:14:17] Caller 4 (Greg):  
+Correct me if I make any mistakes in what you actually quoted, but you had said something that our school systems in the United States were attempting to separate our children from us and basically denounce our beliefs and values as parents. Could you add a little bit more to that? Because I thought that was a pretty frightening statement.
 
 [02:14:38] Stewart Best:  
 Well, there are several classes that are being taught to our kids. We got into death education. They're made to lay in graves, write their obituaries. They have what they call values clarification, which in essentially is no values.

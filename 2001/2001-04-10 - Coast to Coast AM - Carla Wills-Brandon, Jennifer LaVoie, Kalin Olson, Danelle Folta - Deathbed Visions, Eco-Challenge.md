@@ -873,7 +873,13 @@ I'm totally amazed.
 All right, well, let's talk a little bit about deathbed visions. Is it an acronym for NDEs, or is a deathbed vision a separate item?
 
 [00:54:41] Carla Wills-Brandon:  
-It's a totally separate item. Uh huh. Raymond Moody talks a lot about deathbed visions, and I saw that you're going to have Dannion on tomorrow night, and he'll talk about, I mean, a near-death experience.
+It's a totally separate item.
+
+[00:54:43] Art Bell:  
+Uh huh.
+
+[00:54:44] Carla Wills-Brandon:  
+Raymond Moody talks a lot about deathbed visions, and I saw that you're going to have Dannion on tomorrow night, and he'll talk about, I mean, a near-death experience.
 
 [00:54:55] Art Bell:  
 No, Dannion's not on tomorrow night.
