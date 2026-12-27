@@ -83,19 +83,19 @@ You're right. Exactly. Okay. Well, on to my prediction.
 Yes.
 
 [00:08:48] Caller 2:  
-Well, well, my prediction is we will have a space disaster. Not so much with the shuttle, but with the Mars Reconnaissance Orbiter that's going to hit in March, and I feel that something's going to go wrong. That's what we're going to be told that something went wrong, and we're not going
+Well, well, my prediction is we will have a space disaster. Not so much with the shuttle, but with the Mars Reconnaissance Orbiter that's going to hit in March, and I feel that something's going to go wrong. That's what we're going to be told that something went wrong, and we're not going to get to see any of that.
 
 [00:09:12] Art Bell:  
-To get some kind of space disaster in '06, huh?
+Some kind of space disaster in '06, huh?
 
 [00:09:17] Caller 2:  
 Yes, having to do with the Mars mission.
 
 [00:09:20] Art Bell:  
-The Mars mission. Do you have any idea at all what kind of disaster? They have
+The Mars mission. Do you have any idea at all what kind of disaster?
 
 [00:09:25] Caller 2:  
-A reconnaissance orbiter hitting in March of 2006, so that's what I'm predicting right there.
+Well, they have a reconnaissance orbiter hitting in March of 2006, so that's what I'm predicting right there.
 
 [00:09:33] Art Bell:  
 You think it'll crash into Mars?
@@ -104,7 +104,13 @@ You think it'll crash into Mars?
 No, I think they're going to give us some excuse that something went wrong.
 
 [00:09:39] Art Bell:  
-There's been a lot of that. Oh, okay, I've got it. But there's been a lot of that with the Mars probes, very suspicious things. Now, of course, we've got the rovers, and they've been quite successful, and so perhaps that erases some of the suspicion that was attached to what was going on with the extremely unlucky missions, both on the part of the USA and the USSR to Mars. I mean, everything kept going wrong. In some cases, they thought they had photographs of something closing in on some of the probes; it ended up destroying themselves. I'll leave that in quotes. East of the Rockies, you're on the air. Hi.
+There's been a lot of that.
+
+[00:09:40] Caller 2:  
+As it's getting there.
+
+[00:09:41] Art Bell:  
+Oh, okay, I've got it. But there's been a lot of that with the Mars probes, very suspicious things. Now, of course, we've got the rovers, and they've been quite successful, and so perhaps that erases some of the suspicion that was attached to what was going on with the extremely unlucky missions, both on the part of the USA and the USSR to Mars. I mean, everything kept going wrong. In some cases, they thought they had photographs of something closing in on some of the probes; it ended up destroying themselves. I'll leave that in quotes. East of the Rockies, you're on the air. Hi.
 
 [00:10:23] Caller 3:  
 Hello.

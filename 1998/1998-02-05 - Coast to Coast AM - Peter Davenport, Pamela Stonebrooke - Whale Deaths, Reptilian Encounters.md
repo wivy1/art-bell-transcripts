@@ -512,22 +512,34 @@ Maybe like an insemination type procedure of some kind.
 Yes.
 
 [00:55:41] Pamela Stonebrooke:  
-And so it's not really physically sexual, like the reptilian interaction is. I don't believe the reptilian interaction is necessarily to create another species. However, I really don't know. I always have more.
+And so it's not really physically sexual, like the reptilian interaction is. I don't believe the reptilian interaction is necessarily to create another species. However, I really don't know. I always have more questions.
 
 [00:55:55] Art Bell:  
 Well, actually, there's a question. Do you suppose that the reptilian human interaction and your reptilian consort, that it's sexual in the same way that it's sexual between a man and a woman?
 
 [00:56:13] Pamela Stonebrooke:  
-You know, I've had
+You know, I've had-
 
 [00:56:15] Art Bell:  
-Sex. In other words, sex for the sake of sex.
+Sex. In other words, sex for the sake of sex, for one.
 
 [00:56:18] Pamela Stonebrooke:  
-Success. I think it's very possible. I mean, I've seen the reptilians described as sort of a warrior class, sort of as you know, like sort of what our soldiers would do if they walked into a foreign land. They take the women and the liquor.
+Of sex. I think-
 
-[00:56:33] Art Bell:  
-You know, that's the women and the liquor. Yep, that's it.
+[00:56:19] Art Bell:  
+Yeah.
+
+[00:56:19] Pamela Stonebrooke:  
+It's very possible. I mean, I've seen the reptilians described as sort of a warrior class, sort of as you know, like sort of what our soldiers would do if they walked into a foreign land. They take the women and the liquor.
+
+[00:56:32] Art Bell:  
+Macho.
+
+[00:56:34] Pamela Stonebrooke:  
+You know?
+
+[00:56:34] Art Bell:  
+That's- the women and the liquor. Yep, that's it.
 
 [00:56:36] Pamela Stonebrooke:  
 And I don't really know. I know that so much has happened to me since I talked to you the last time. I had an incredible regression with a wonderful woman. I don't know if you're familiar with Barbara Lamb.

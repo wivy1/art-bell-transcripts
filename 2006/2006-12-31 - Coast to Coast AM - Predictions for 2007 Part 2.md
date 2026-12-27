@@ -2208,10 +2208,10 @@ I believe that an AFC team will win the Super Bowl, and I'll go as far-I'll go a
 Okay. Okay.
 
 [02:25:23] Caller 52 (Tony):  
-And it's
+And it's-
 
 [02:25:24] Art Bell:  
-A Super Bowl.
+Win Super Bowl.
 
 [02:25:25] Caller 52 (Tony):  
 It's a 25% psychic and maybe 75% educated guess.

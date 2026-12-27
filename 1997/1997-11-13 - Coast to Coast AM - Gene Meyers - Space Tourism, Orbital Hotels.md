@@ -866,10 +866,10 @@ Right.
 So that people could sit in these seats and look out the glass, and as they looked at the earth beneath them, a map could be projected on the glass that would give them the names of the cities and the rivers and the continents and all of that beneath them.
 
 [01:37:29] Art Bell:  
-So it'd be kind of like reaching out and touching the face of God. It's
+So it'd be kind of like reaching out and touching the face of God.
 
 [01:37:33] Gene Meyers:  
-You know, in a sense, it really would. It really would. And then of course there'd be you know the magnification that the on board the station would also be available, so people could actually using kind of spy satellite technology could look down into cities and see things like the cars beneath you know going down the streets and they could get that much detail if they wanted to, or the forests in Brazil or the ice packs at the North Pole. You know, the whole they'd literally have the whole world at their feet.
+It's- you know, in a sense, it really would. It really would. And then of course there'd be you know the magnification that the on board the station would also be available, so people could actually using kind of spy satellite technology could look down into cities and see things like the cars beneath you know going down the streets and they could get that much detail if they wanted to, or the forests in Brazil or the ice packs at the North Pole. You know, the whole they'd literally have the whole world at their feet.
 
 [01:38:05] Art Bell:  
 And they wouldn't have the strict regimen at all of our astronauts who have every moment occupied doing experiments for this or that or whatever their entire lives are planned up there. You would have time to do anything you wanted. Go out and observe, as you just suggested. Your cabin would have about 200 square feet. It would be in a zero g environment. The romantic possibilities would be endless and frequent. Now, I you would go from daylight to nighttime, as I joked about earlier. What about every 90 minutes, something like that?

@@ -2403,19 +2403,19 @@ Well, first of all, I think that the absolute. I think the first thing that we n
 What does it have to do with speech?
 
 [02:35:56] Caller 33 (Monarchist):  
-Well, it has everything because you cannot simply take away a person's liberties without making providing them with a safe a safe atmosphere for
+Well, it has everything because you cannot simply take away a person's liberties without making providing them with a safe a safe atmosphere for-
 
 [02:36:04] Art Bell:  
-safe atmosphere-it would be falsely argued-would be the result. I want to know how you would clamp down on speech. Come on, spit it out.
+Well, a safe atmosphere-it would be falsely argued-would be the result. I want to know how you would clamp down on speech. Come on, spit it out.
 
 [02:36:11] Caller 33 (Monarchist):  
 Oh, okay. Here, here goes. If I were supreme monarch, I would number one arrest, for example, everyone in the ACLU, every card-carrying member of that organization, every everyone who had ever been affiliated with the Democratic Party, everyone in any subversive secret society, including the Communist Party, Socialist Party, anything like that.
 
 [02:36:33] Art Bell:  
-Yeah, even
+Yeah, even the- even-
 
 [02:36:33] Caller 33 (Monarchist):  
-the even.
+And I would make- Pardon?
 
 [02:36:34] Art Bell:  
 How about the Masons?
