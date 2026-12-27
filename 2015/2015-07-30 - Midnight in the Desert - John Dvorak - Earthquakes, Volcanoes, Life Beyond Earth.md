@@ -70,13 +70,13 @@ Both, and the reason you can't run around is the acceleration is more than one g
 Wow. Again, I guess I just object to so many movies of this kind generally destroying Las Vegas or its environs first, and here they did it again, and boy, there went the dam. But that of course was just the first step. It was the beginning of what became really horrible.
 
 [00:11:21] John Dvorak:  
-Well, that's right. And there are earthquakes out there. There is an earthquake zone that runs pretty much from Reno to Las Vegas. And it can have rather large earthquakes. Not as large as the San Andreas, but you can have magnitude seven plus earthquakes there. The latest one was about 1872.
+Well, that's right. And there are earthquakes out there. There is an earthquake zone that runs pretty much from Reno to Las Vegas. And it can have rather large earthquakes. Not as large as the San Andreas, but you can have magnitude 7 plus earthquakes there. The latest one was about 1872.
 
 [00:11:43] Art Bell:  
 Okay, maybe you can look back in records. I live in the little town called Pahrump, Nevada. We're about 65 miles west of Las Vegas and 6 miles from the California border. And a few years ago, we had a 7.3 in the desert, and let me tell you, Doctor, I've got a 100-foot radio tower over my house, and I was sure that piece of steel was going to come cutting through the house like a knife through hot butter. You know, right? It was a big earthquake, really.
 
 [00:12:15] John Dvorak:  
-Right. That was a Hector Mine earthquake that occurred out in the desert, and that was a magnitude seven plus earthquake.
+Right. That was a Hector Mine earthquake that occurred out in the desert, and that was a magnitude 7 plus earthquake.
 
 [00:12:22] Art Bell:  
 7.3.
@@ -292,7 +292,7 @@ Yes, in fact, there was a felt earthquake there just a few weeks ago.
 A did you say a felt earthquake?
 
 [00:21:40] John Dvorak:  
-Yes, it was a magnitude four.
+Yes, it was a magnitude 4.
 
 [00:21:42] Art Bell:  
 Okay.
@@ -358,7 +358,7 @@ That's right, for decades. As another example, you probably remember what happen
 Yes, I do.
 
 [00:25:24] John Dvorak:  
-Well, that was not just an isolated earthquake. That was actually part of an earthquake storm. Sumatra was very quiet in terms of earthquakes for over 100 years, and then in 2001 there was the first magnitude eight earthquake, and they have now had six, six in 14 years.
+Well, that was not just an isolated earthquake. That was actually part of an earthquake storm. Sumatra was very quiet in terms of earthquakes for over 100 years, and then in 2001 there was the first magnitude 8 earthquake, and they have now had six, six in 14 years.
 
 [00:25:49] Art Bell:  
 It was horrible. You know, the tsunami from it was horrible.
@@ -513,7 +513,7 @@ One of the largest atomic blasts was in about 1971 or so up in the Aleutians.
 Right.
 
 [00:40:52] John Dvorak:  
-And there was and it was the equivalent of like a magnitude six earthquake, and there was a and there was concern, especially in Japan, that this was going to set off a whole series of quakes, but it didn't. And so, this whole notion of triggering a big earthquake is right at the core of the science of seismology, and people continue to argue with great passion as to what is the physics of a big earthquake.
+And there was and it was the equivalent of like a magnitude 6 earthquake, and there was a and there was concern, especially in Japan, that this was going to set off a whole series of quakes, but it didn't. And so, this whole notion of triggering a big earthquake is right at the core of the science of seismology, and people continue to argue with great passion as to what is the physics of a big earthquake.
 
 [00:41:22] Art Bell:  
 Indeed, I mean, I could ask if you were to set off a nuclear weapon with a pretty big yield somewhere on the San Andreas, do you think that has a chance of triggering the whole mess?
@@ -1464,7 +1464,7 @@ Am I still there?
 Ah, you're there. She's not. She had she hung up because something big was a truck or something was coming toward her.
 
 [01:42:02] John Dvorak:  
-Oh, okay. What I want to tell her, and this is something that we spend a lot of time thrashing about. If there's an earthquake like the magnitude six at Napa,
+Oh, okay. What I want to tell her, and this is something that we spend a lot of time thrashing about. If there's an earthquake like the magnitude 6 at Napa,
 
 [01:42:15] Art Bell:  
 Right?
@@ -1482,7 +1482,7 @@ No, the only thing which we can do is give a probability of something happening.
 That's true, and it seems after earthquakes, people camp out on lawns and stuff like that for exactly that reason. They've seen so many buildings collapse, they just don't want to be inside anything.
 
 [01:43:46] John Dvorak:  
-Right, and it is best if you can if it's possible not to stay in a building during those hours. It isn't always possible, but one has to be aware of that. And even if you get a magnitude four earthquake, for the next couple of hours, you don't want to be standing on a ladder painting your house or in your car fixing it. Just do something else for the next few hours.
+Right, and it is best if you can if it's possible not to stay in a building during those hours. It isn't always possible, but one has to be aware of that. And even if you get a magnitude 4 earthquake, for the next couple of hours, you don't want to be standing on a ladder painting your house or in your car fixing it. Just do something else for the next few hours.
 
 [01:44:12] Art Bell:  
 That makes sense to me. Ladder is bad place, definitely, And I'm on and off roofs all the time, putting up antennas, doing that sort of thing. And
