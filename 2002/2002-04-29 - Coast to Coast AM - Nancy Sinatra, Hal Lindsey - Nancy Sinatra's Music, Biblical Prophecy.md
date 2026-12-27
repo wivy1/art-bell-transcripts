@@ -1889,13 +1889,34 @@ Hi, Daniel.
 Listen, I have a question for Hal Lindsey regarding the. Well, it's actually the confirmation of the covenant. What he's looking at is he's claiming covenant is made by the Antichrist. In Daniel 9:27, it's very clear this is a covenant. God is confirming with us. It's already a covenant been made that He's returning and establishing His kingdom.
 
 [03:38:30] Hal Lindsey:  
-Are you talking about the one in Daniel chapter nine verses twenty six and seven? Yes. Okay. He will confirm the covenant with many, is the way it's translated. Actually, the word it means to establish a kind of security. In other words, the covenant that is mentioned in that verse is that the Antichrist is going to guarantee their security somehow.
+Are you talking about the one in Daniel chapter nine-
+
+[03:38:32] Caller 6 (Daniel):  
+Daniel 9:27.
+
+[03:38:32] Hal Lindsey:  
+Verses twenty six and seven?
+
+[03:38:34] Caller 6 (Daniel):  
+Yes.
+
+[03:38:35] Hal Lindsey:  
+Okay. He will confirm the covenant with many, is the way it's translated. Actually, the word it means to establish a kind of security. In other words, the covenant that is mentioned in that verse is that the Antichrist is going to guarantee their security somehow.
+
+[03:38:59] Art Bell:  
+Mm.
 
 [03:38:59] Caller 6 (Daniel):  
-The whole conversation, the whole subject matter of the entire chapter is talking about the covenant that God made and is ready to re-establish to confirm. That's what all the seventy weeks is about. Well,
+The whole conversation, the whole subject matter of the entire chapter is talking about the covenant that God made and is ready to re-establish to confirm.
+
+[03:39:09] Hal Lindsey:  
+Mm-hmm.
+
+[03:39:09] Caller 6 (Daniel):  
+That's what all the seventy weeks is about. And-
 
 [03:39:13] Hal Lindsey:  
-I don't dispute you on that, but what I'm saying is the sense that the Antichrist is going to give it. He'll confirm that covenant, which will start the last seven years counting down. But the way he will confirm it is to give the Jews the sense that he's going to guarantee their security.
+Well, I don't dispute you on that, but what I'm saying is the sense that the Antichrist is going to give it. He'll confirm that covenant, which will start the last seven years counting down. But the way he will confirm it is to give the Jews the sense that he's going to guarantee their security.
 
 [03:39:33] Caller 6 (Daniel):  
 Okay, you mentioned earlier Second Thessalonians chapter 2,

@@ -148,7 +148,7 @@ It's called Final Book of Daniel.
 I see.
 
 [00:15:41] Caller 1 (Daniel):  
-It can be reset.
+It can be reached at-
 
 [00:15:43] Art Bell:  
 Well, no, I can't let you do that.
@@ -178,13 +178,13 @@ Hello.
 Hello.
 
 [00:16:09] Caller 2 (Russ):  
-All right.
+Art?
 
 [00:16:09] Art Bell:  
 Yes.
 
 [00:16:10] Caller 2 (Russ):  
-Oh, good. Okay. Now this is Russ from Long Island, New York.
+Oh, good. Okay. This is Russ from Long Island, New York.
 
 [00:16:13] Art Bell:  
 Hey, Russ.
@@ -196,10 +196,16 @@ Hi. My girlfriend called me an angel last night.
 Did she?
 
 [00:16:18] Caller 2 (Russ):  
-Yes, she did. Mm-hmm. Well, I have a story. It's called the.
+Yeah, she did.
+
+[00:16:19] Art Bell:  
+Mm-hmm.
+
+[00:16:19] Caller 2 (Russ):  
+Well, I have a story. It's called the title of-
 
 [00:16:22] Art Bell:  
-I wonder. I wonder if that's happened. How it happened to Daniel. A quick moment of passion.
+I wonder. I wonder if that's happen- how it happened to Daniel. A quick moment of passion.
 
 [00:16:27] Caller 2 (Russ):  
 I. You know, I called once before, and I told you I saw a woman disappear in an elevator. I was that guy who told you that.

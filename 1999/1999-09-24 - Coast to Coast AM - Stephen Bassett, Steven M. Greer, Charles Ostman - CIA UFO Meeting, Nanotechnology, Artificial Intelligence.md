@@ -1756,7 +1756,13 @@ Ah.
 Yeah, I'd like to talk to Art.
 
 [02:57:10] Art Bell:  
-Art Bell, you mean? Yep. Well, if he were here, he'd tell you to turn your radio off first.
+Art Bell, you mean?
+
+[02:57:11] Caller 7 (Michael):  
+Yep.
+
+[02:57:13] Art Bell:  
+Well, if he were here, he'd tell you to turn your radio off first.
 
 [02:57:16] Caller 7 (Michael):  
 Okay, I'll do that right now.

@@ -950,7 +950,13 @@ Yes, that's your dream eye. All right. You also have a fourth eye, which is behi
 Oh, I've been there, done that.
 
 [01:14:02] Thunder Strikes:  
-You bet. And we also have an eye in the palm of each hand, which has been depicted in many, many, many magical and spiritual texts. We also have an eye in the sole of both feet, and most importantly, we have our universal eye, which is in our navel, our womb. Really? And so we have 10 eyes, and we have five ears. We have an internal ear that hears when we're in the dream time. And by the way, dream time is 144 to 1 to our time, to third-dimensional time. If you put a person in dream research, like at Duke University, you measure a dream during rapid eye movement. We know they're dreaming. We record it on all the machines. We wake them up, and they tell us an event that took two weeks of time transition in their dream space.
+You bet. And we also have an eye in the palm of each hand, which has been depicted in many, many, many magical and spiritual texts. We also have an eye in the sole of both feet, and most importantly, we have our universal eye, which is in our navel, our womb.
+
+[01:14:18] Art Bell:  
+Really?
+
+[01:14:19] Thunder Strikes:  
+And so we have 10 eyes, and we have five ears. We have an internal ear that hears when we're in the dream time. And by the way, dream time is 144 to 1 to our time, to third-dimensional time. If you put a person in dream research, like at Duke University, you measure a dream during rapid eye movement. We know they're dreaming. We record it on all the machines. We wake them up, and they tell us an event that took two weeks of time transition in their dream space.
 
 [01:14:47] Art Bell:  
 Thunder, I've got emails from, for example, where not just one person, but as many as three or more, saw the same shadow person doing the same actions.
