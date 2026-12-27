@@ -707,7 +707,13 @@ She brought home this cat, and when it was when she was five years old.
 Yes.
 
 [00:38:51] Caller 11:  
-It was 14 when she was in college, or whatever. Anyway, she the cat was named Caesar. It looks just like your cat, excuse me. Yeah. And. Yeah. And anyway, Caesar, he kind of came home with his old jaw pulled out, and he, you know, he was such a bad shape that my dad went out and popped him one. That's how you did it in the old days.
+It was 14 when she was in college, or whatever. Anyway, she the cat was named Caesar. It looks just like your cat, excuse me.
+
+[00:39:01] Art Bell:  
+Yeah.
+
+[00:39:01] Caller 11:  
+And anyway, Caesar, he kind of came home with his old jaw pulled out, and he, you know, he was just in such a bad shape that my dad went out and popped him one. That's how you did it in the old days, right?
 
 [00:39:14] Art Bell:  
 Popped him one.

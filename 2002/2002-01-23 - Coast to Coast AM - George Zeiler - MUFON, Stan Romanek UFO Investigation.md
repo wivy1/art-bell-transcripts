@@ -1349,10 +1349,28 @@ Sergeant Stone.
 Clifford Stone. Yes.
 
 [01:59:08] Caller 12 (Tim):  
-Yes. And I visited with him personally in Roswell a little over a year ago, here cool last October. And it seems from what we can gather, the mutilations are being done. They're testing the animals for the contamination, mainly of the nuclear fallout. I know there's about 18 head up in Montana this year in one county, and there's sir Zeiler.
+Yes. And I visited with him personally in Roswell a little over a year ago, here cool last October. And it seems from what we can gather, the mutilations are being done. They're testing the animals for the contamination, mainly of the nuclear fallout. I know there's about 18 head up in Montana this year in one county, and there's-
+
+[01:59:34] Art Bell:  
+Sir?
+
+[01:59:35] Caller 12 (Tim):  
+Silos every-
 
 [01:59:35] Art Bell:  
-Sir, can you hold on? We've got a break coming up, and I'd like to hear what you have to say. So hold on through the break, and we'll come right back to you. I'm Art Bell. This is Coast to Coast AM.
+Sir? Sir, can you hold on? We've got a break coming up.
+
+[01:59:38] Caller 12 (Tim):  
+Okay, sure.
+
+[01:59:39] Art Bell:  
+And I'd like to hear what you have to say. So-
+
+[01:59:41] Caller 12 (Tim):  
+Sure.
+
+[01:59:41] Art Bell:  
+Hold on through the break, and we'll come right back to you. I'm Art Bell. This is Coast to Coast AM.
 
 It certainly is. George Zeiler from MUFON is here, and we're going to continue this hour with your questions. So stay right where you are. Once again from MUFON, George A. Zeiler. George, welcome back, and we've got a call holding. So please proceed, sir.
 
@@ -1609,22 +1627,58 @@ Right?
 What we can determine, and they were looking at guidance systems and accuracy.
 
 [02:22:36] Art Bell:  
-And so something circled it. There must be video that exists of this.
+Mm-hmm.
+
+[02:22:36] George Zeiler:  
+And-
+
+[02:22:37] Art Bell:  
+So something circled it. There must be video that exists of this. I've never-
 
 [02:22:41] George Zeiler:  
-I've never sure. There was large, it was like a ball of light going all the way around the nose cone of it. Huh. The actual warhead, and as it went up and out, and you know, a fairly controversial case.
+Sure. There was large, it was like a ball of light going all the way around the nose cone of it.
+
+[02:22:50] Art Bell:  
+Huh.
+
+[02:22:51] George Zeiler:  
+The actual warhead, and as it went up and out, and you know, a fairly controversial case.
 
 [02:22:57] Art Bell:  
 Was there any official explanation for it?
 
 [02:23:01] George Zeiler:  
-No. And the truth is, it's probably didn't happen, according to the Air Force. I see. So, but that's not, you know, that's not much different than saying, well, it is the Air Force doing these things, yet they send up fighter jets to chase them, and yet you never hear about that.
+No.
+
+[02:23:03] Art Bell:  
+Hmm.
+
+[02:23:04] George Zeiler:  
+And the truth is, it's probably didn't happen, according to the Air Force.
+
+[02:23:09] Art Bell:  
+I see. So-
+
+[02:23:11] George Zeiler:  
+But that's not, you know, that's not much different than saying, well, it is the Air Force doing these things, yet they send up fighter jets to chase them, and yet you never hear about that.
 
 [02:23:24] Art Bell:  
-Right.
+That's right.
 
 [02:23:26] George Zeiler:  
-So, the sightings by the pilots, there's always a swamp gas, or you know, they just happen to see aurora borealis. Mm-hmm. You know, swamp gas. These are experienced people, but yet they discount the individual to eliminate the incident, and that's part of the psyops.
+So, the sightings by the pilots, there's always a swamp gas, or you know, they just happen to see aurora borealis.
+
+[02:23:37] Art Bell:  
+Mm-hmm.
+
+[02:23:38] George Zeiler:  
+You know, and-
+
+[02:23:39] Art Bell:  
+Swamp gas.
+
+[02:23:40] George Zeiler:  
+These are experienced people, but yet they discount the individual to eliminate the incident, and that's part of the psyops. Part of-
 
 [02:23:48] Art Bell:  
 About a week or two, I asked somebody about swamp gas, and actually, I've never heard anybody report swamp gas. I've heard given as an explanation to explain almost everything, but I've never really heard a report of swamp gas. I'm not even exactly sure what swamp gas is. I guess it's something that hovers over a swamp theoretically, but I've never really heard much talk of swamp gas per se. Always just to explain something that doesn't seem at all like swamp gas.

@@ -2127,13 +2127,31 @@ Well, I would think there would be very strange meteorological conditions there,
 I really can't explain it. I mean, I know in the newspaper they had some scientific explanations for it, but as far as like just my personal experience with this lenticular cloud, I mean, at the time I was viewing it for days, I didn't know it was called a lenticular cloud, but it looked exactly the same shape as what you would think a UFO would look like, right?
 
 [02:47:01] Art Bell:  
-Sure, we get them out here too.
+Sure, sure.
+
+[02:47:02] Caller 11:  
+And-
+
+[02:47:02] Art Bell:  
+We get them out here too.
 
 [02:47:03] Caller 11:  
-You do. Yep. So, do you have any input on those?
+You do?
+
+[02:47:04] Art Bell:  
+Yep.
+
+[02:47:04] Caller 11:  
+So, do you have any input on those?
 
 [02:47:08] Art Bell:  
-No, I think it's a meteorological condition that meteorologists are very familiar with. So, it comes in high winds, particularly. We have them out here in high winds. They're very odd. They do. They can look like gigantic UFOs, but I think they're clouds.
+No, I think it's a meteorological condition that meteorologists are very familiar with. So, it comes in high winds, particularly.
+
+[02:47:18] Caller 11:  
+Mm-hmm.
+
+[02:47:18] Art Bell:  
+We have them out here in high winds. They're very odd. They do. They can look like gigantic UFOs, but I think they're clouds.
 
 [02:47:25] Caller 11:  
 Okay.

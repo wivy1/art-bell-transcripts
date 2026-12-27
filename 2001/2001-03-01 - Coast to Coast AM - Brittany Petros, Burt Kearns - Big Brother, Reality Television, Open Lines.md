@@ -1087,7 +1087,7 @@ Who did that in the name of news and also, you know, in the name of ratings as w
 How close to lying can you come?
 
 [01:09:46] Burt Kearns:  
-How close to lying?
+How close to lying? I mean-
 
 [01:09:47] Art Bell:  
 Yeah, how close to lying? That's right. That's the question. In other words, how close in telling a salacious story of some sort or another, a lot of personalities have screamed bloody murder about the quote lies and end quote that were told about them. So, in telling the story, as you insert drama and license for drama, how close to actually lying have you seen it get?
