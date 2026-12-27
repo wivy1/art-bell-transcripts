@@ -364,7 +364,7 @@ Yes,
 It doesn't sound optimistic. I guess that'd be have to be one way to put it. It doesn't sound optimistic. Yeah. They refer to the current state of affairs as what very sad or bad or whatever.
 
 [00:29:25] Phillip H. Krapf:  
-Yeah, pretty dangerous. Yeah, these are kind of perilous times, no doubt about that. I think they, you know, it's kind of hard to say what they're doing. It could be just a kind of a warning, a wake up call, or trying to shake us up because it has shaken a lot of people up. People are writing to me and telling me they're crying, they're panicking. Why have they deserted us? Why haven't they? Why don't they come down and help us out of our mess?
+Yeah, pretty dangerous. Yeah, these are kind of perilous times, no doubt about that. I think they, you know, it's kind of hard to say what they're doing. It could be just a kind of a warning, a wake-up call, or trying to shake us up because it has shaken a lot of people up. People are writing to me and telling me they're crying, they're panicking. Why have they deserted us? Why haven't they? Why don't they come down and help us out of our mess?
 
 [00:29:49] Art Bell:  
 Well, there is a big one. A lot of Americans, a lot of people, in fact, around the world think that if something catastrophic happens, like nuclear war, aliens will whoosh down prevent it at the last second, and that's a poor item to be dependent on, from my point of view.

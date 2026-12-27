@@ -2914,7 +2914,7 @@ All right. Thank you, John. What about
 Well, what's the question?
 
 [03:44:07] Art Bell:  
-Well, the question is about the possibility of a coming catastrophe. It's really a it's a it's a follow up on the question I gave you earlier.
+Well, the question is about the possibility of a coming catastrophe. It's really a it's a it's a follow-up on the question I gave you earlier.
 
 [03:44:15] John Lear:  
 I'm a terrible prophet.

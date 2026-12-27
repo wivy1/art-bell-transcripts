@@ -1583,7 +1583,7 @@ Well, it sells in every other kind of novel. Sex sells, Derrel.
 Well, the problem with this is if you're selling certain kinds of books in the field that this and the human aspect of it, where death or severe trauma occurs. That's not a very good seller. People don't want to hear that. They want to hear they're here to save the planet, fix the ozone hole, or whatever. And I'm sorry they're not here. If they were going to do that, they'd have done it thousands of years ago, and they didn't.
 
 [01:42:57] Art Bell:  
-The cosmic Maytag man who got a wake up call. Yeah, not that. So if we screw it up, we do it all on our own.
+The cosmic Maytag man who got a wake-up call. Yeah, not that. So if we screw it up, we do it all on our own.
 
 [01:43:06] Derrel Sims:  
 Exactly. Take responsibility for it.

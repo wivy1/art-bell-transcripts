@@ -380,7 +380,7 @@ Why would you imagine that to be true?
 Well, we don't know that exactly. We just don't know why it's not completely random. I personally think that there might be certain alterations that are made genetically, which allow for abduction procedures to take place. In other words, for telepathic communication to take place, that sort of thing, which I think might be the reason for it, but I really don't know. I don't have the evidence for that.
 
 [00:47:09] Art Bell:  
-It could just be genetic follow up.
+It could just be genetic follow-up.
 
 [00:47:11] David M. Jacobs:  
 It could be that. It could be that. But I think there might be a little bit more more to it, but the point is though that that in some towns which are more isolated, for example in Brazil or whatever, there'll be a lot of UFO activity and people will start saying that there's a lot of UFOs in this town in the middle of nowhere, you know. And what has happened? My guess is, and once again, I'm speculating here, but I think I'm I might be right about this. I don't know, but is that if the abduction phenomenon is intergenerational, what happens is the people who grow up in this town tend to marry into each other. They marry people down the block, and they, you know, and then they and everybody eventually becomes sort of semi-related; they're cousins and this and that, and they have large, large, large extended families. And you get a very rapid growth of abduction activity in that town, and abductees tend to see UFOs in extremely high numbers compared to non-abductees, right? And so that's where you get these little hot spots in the middle of nowhere that makes no sense otherwise.

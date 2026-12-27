@@ -1583,7 +1583,7 @@ Huh.
 And of course, something woke me up. I work nights, and I'm usually dead asleep at 6 o'clock in the morning. I don't get off at four, which is just pretty
 
 [01:52:23] Art Bell:  
-Big wake up call for people in South Carolina. You don't have a lot of earthquakes there, do you?
+Big wake-up call for people in South Carolina. You don't have a lot of earthquakes there, do you?
 
 [01:52:27] Caller 13:  
 No, but I know about two years ago I was reading that the Charleston area was ripe for a big one there. Yep, they had. Head, I forget when it was.

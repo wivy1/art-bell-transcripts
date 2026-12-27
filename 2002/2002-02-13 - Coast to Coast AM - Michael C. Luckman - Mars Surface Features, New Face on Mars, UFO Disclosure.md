@@ -617,7 +617,7 @@ Right, and there's nothing you can do to stop it. But it makes me wonder who els
 Well, some might say this sounds a little paranoid, you know.
 
 [00:38:48] Caller 8:  
-Well, I just this is the one follow up question I wanted to have is.
+Well, I just this is the one follow-up question I wanted to have is.
 
 [00:38:52] Art Bell:  
 But I mean, you do understand some people would think this is a little paranoid of you.

@@ -2336,7 +2336,7 @@ You know, Carl Jung, the great psychologist, came up with the concept of synchro
 But synchronicity is a in its true form, now as you point out, somebody who gets carried away with it is a pretty good sign that you're getting signals that are coming from more than just logical deduction.
 
 [03:49:33] Charles T. Tart:  
-Right. It's a wake up call to the bigger universe. You know, I mean I really love logic. It's a great tool, but it's only one part of being human. That's not to say that you know we must run around being illogical. But there are other kinds of intelligence than sort of verbal reasoning. There is an emotional intelligence, for instance, which we really need to develop. I know because I was an emotional idiot for most of my life. You know, and trying to substitute verbal reasoning for the intelligence of the heart is not a very good way to live.
+Right. It's a wake-up call to the bigger universe. You know, I mean I really love logic. It's a great tool, but it's only one part of being human. That's not to say that you know we must run around being illogical. But there are other kinds of intelligence than sort of verbal reasoning. There is an emotional intelligence, for instance, which we really need to develop. I know because I was an emotional idiot for most of my life. You know, and trying to substitute verbal reasoning for the intelligence of the heart is not a very good way to live.
 
 [03:50:02] Art Bell:  
 When did that change? And what changed it?

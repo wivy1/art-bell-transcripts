@@ -965,7 +965,7 @@ I do. My favorite guest of yours in 2000 or so was a guy named Michael Shermer, 
 Yes.
 
 [01:27:31] Caller 7:  
-And I'm not a total skeptic, but I kind of look at all things in a roundabout way. Now, crop circles-I've heard many people speak of them. Most everyone of them have approached them from the idea of debunking them, and then they mostly find out they can debunk about 93% of them, except the other 7% as being real. And I would kind of think, from my skepticism, that maybe there's 7% of people who can fool that person. But in this guy, in is it this guy's name is Charles? Is it?
+And I'm not a total skeptic, but I kind of look at all things in a roundabout way. Now, crop circles-I've heard many people speak of them. Most every one of them have approached them from the idea of debunking them, and then they mostly find out they can debunk about 93% of them, except the other 7% as being real. And I would kind of think, from my skepticism, that maybe there's 7% of people who can fool that person. But in this guy, in is it this guy's name is Charles? Is it?
 
 [01:28:13] Art Bell:  
 Yeah.

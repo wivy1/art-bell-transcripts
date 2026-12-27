@@ -315,7 +315,7 @@ Exactly, and I mean with what's going on between the president and the prime min
 Do you think that Americans and Canadians, I'll add Canadians, can accept the kind of reality that was in that story? That's pretty hard stuff.
 
 [00:39:42] Caller 5:  
-I absolutely do believe in that myself. I'm only 20. I'm ready for reality. I think this whole world needs a reality wake up call and maybe take a step back. I do believe the government is always hiding information. We can take that even from John F. Kennedy. They won't allow his files to open up for 75 years.
+I absolutely do believe in that myself. I'm only 20. I'm ready for reality. I think this whole world needs a reality wake-up call and maybe take a step back. I do believe the government is always hiding information. We can take that even from John F. Kennedy. They won't allow his files to open up for 75 years.
 
 [00:40:08] Caller 5:  
 Why do they have to hide things from us? Why are Why is it not only the Canadian government but the American government putting these ideas in our head that we're all five-year-olds and that we don't know how to look after ourselves? With them keep shielding us.

@@ -2412,7 +2412,7 @@ right?
 And so people have choices. So he thinks he's nailing Clinton on that, but basically what he's saying is these men keep making choices to force their wives into prostitution, and that's just crazy. And you see a prostitute on the street, you're looking at an addict. That's why they're there, not because their men are in the military.
 
 [01:43:42] Art Bell:  
-Well, they could be there for many reasons, but I don't think the military pay scale is driving military wives into the streets in any significant numbers anymore than it has in years past. Thank you very much for the call. I really do appreciate it. But do you see what I'm saying, sir, about the desensitizing?
+Well, they could be there for many reasons, but I don't think the military pay scale is driving military wives into the streets in any significant numbers any more than it has in years past. Thank you very much for the call. I really do appreciate it. But do you see what I'm saying, sir, about the desensitizing?
 
 [01:43:59] Caller 34:  
 Yes.

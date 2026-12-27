@@ -2939,7 +2939,7 @@ There's no giggle factor in this at all.
 I agree with you.
 
 [02:44:32] Richard C. Hoagland:  
-It's almost. I mean, another scenario is this was a deliberate wake up call for those who are going to pay attention, and a deniability for those that don't want to follow this trail.
+It's almost. I mean, another scenario is this was a deliberate wake-up call for those who are going to pay attention, and a deniability for those that don't want to follow this trail.
 
 [02:44:43] Caller 7 (Dave):  
 It seems like nobody wants to pay attention to this stuff anymore. 30 years ago, it was completely different. I think the political

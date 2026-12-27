@@ -2048,7 +2048,7 @@ Ah, more of a crescendo, like
 Crescendo. Okay, so again, it's something touching you ethereally. Like I've been in trance states where I've seen an animal, like a dog, like a German Shepherd, that came over and touched me on the knee. You know, something somewhere is like whacking you on the head, saying, "Wake up, bro! Wake up to yourself. You're a transdimensional angelic being. Go discover it."
 
 [02:53:13] Caller 10:  
-So it was a wake up call.
+So it was a wake-up call.
 
 [02:53:15] Stuart Wilde:  
 Three of them.

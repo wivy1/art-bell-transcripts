@@ -95,7 +95,7 @@ Every issue that that we talk about in courses in criminal law, criminal procedu
 Toward that end, was there any precedent, legal precedent established, do you think, in that trial?
 
 [00:12:26] Gerald Uelmen:  
-Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this new technology of DNA that's going to really have tremendous impact on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and realize if you're going to use this technology, you've got to gear up so that you can do it right.
+Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this new technology of DNA that's going to really have tremendous impact on the future of criminal justice. So it was really good, I think, for everyone to get a wake-up call and realize if you're going to use this technology, you've got to gear up so that you can do it right.
 
 [00:13:31] Art Bell:  
 Can you discuss? Well, are you representing O.J. Simpson in any way in the civil matter that's presently underway, wrongful death suit?
@@ -461,7 +461,7 @@ Yes.
 I think we've had rain three times, and I don't mean rain. I mean showers.
 
 [01:15:33] Art Bell:  
-So there really wasn't much of a breakup because there wasn't much to breakup.
+So there really wasn't much of a breakup because there wasn't much to break up.
 
 [01:15:37] Caller 3:  
 No, there wasn't.

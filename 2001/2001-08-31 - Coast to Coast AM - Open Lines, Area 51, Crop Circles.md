@@ -2971,7 +2971,7 @@ I can tell you, my first name is Scott, and I'm about 24 years old.
 Okay, Scott.
 
 [02:31:35] Caller 42 (Scott):  
-I didn't actually work in Area 51, but I did work in the United States Navy on an aircraft carrier. And I'll just get to the point. I was out cleaning in Midway one time, and we were cleaning up when we pulled off for medical clean up, and we found a chip that we never saw before. And when we brought it back to our aircraft carrier, I was in supply division, the supplies in charge of anything going in and off the ship at any time.
+I didn't actually work in Area 51, but I did work in the United States Navy on an aircraft carrier. And I'll just get to the point. I was out cleaning in Midway one time, and we were cleaning up when we pulled off for medical cleanup, and we found a chip that we never saw before. And when we brought it back to our aircraft carrier, I was in supply division, the supplies in charge of anything going in and off the ship at any time.
 
 [02:32:02] Art Bell:  
 Yes, sir. Yes, sir.

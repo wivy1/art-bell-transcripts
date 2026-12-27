@@ -514,7 +514,7 @@ That will be my last book. How they tried to find me and what they tried to, and
 Go right ahead.
 
 [01:10:09] David Jacobs:  
-And well, I'm not going to go into it right now, but it had to do with well, it was an email situation that they've done this with other abductees. They want the abductee to write an email to me, telling me that they don't ever want to see me again, that sort of stuff, or everything they've told me is wrong, and things like that, and not knowing that I would be doing a session on this bizarre email, for example, that I got, but and so it started that way, and there was a build up to it even beforehand, and it was the most frightening experience of my life. I must say that it frightened my whole family. Everybody was frightened because of this.
+And well, I'm not going to go into it right now, but it had to do with well, it was an email situation that they've done this with other abductees. They want the abductee to write an email to me, telling me that they don't ever want to see me again, that sort of stuff, or everything they've told me is wrong, and things like that, and not knowing that I would be doing a session on this bizarre email, for example, that I got, but and so it started that way, and there was a buildup to it even beforehand, and it was the most frightening experience of my life. I must say that it frightened my whole family. Everybody was frightened because of this.
 
 [01:10:58] Art Bell:  
 All right, I want to really understand this. You were getting threatening emails?

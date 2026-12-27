@@ -562,7 +562,7 @@ Well, it's certainly dangerous. I don't know how much they monitor them. I mean,
 Well, they do. They've got a producer, and then they've got a little medical crew. But yeah, dangerous.
 
 [00:39:11] Joe Rogan:  
-Oh, definitely, but bizarre too. You know, like why are we doing this? Like, why are we exposing people to this? Like, what is it about these silly shows that makes us so excited? And also, it's a great wake up call for people when you realize how vulnerable you actually are out alone in the woods and how difficult it is to survive.
+Oh, definitely, but bizarre too. You know, like why are we doing this? Like, why are we exposing people to this? Like, what is it about these silly shows that makes us so excited? And also, it's a great wake-up call for people when you realize how vulnerable you actually are out alone in the woods and how difficult it is to survive.
 
 [00:39:33] Art Bell:  
 Yeah, with no shoes. I mean, imagine no shoes, and you're walking on these. Oh God, it's awful.

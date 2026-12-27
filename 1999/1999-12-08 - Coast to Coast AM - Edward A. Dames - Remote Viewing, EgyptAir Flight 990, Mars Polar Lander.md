@@ -725,7 +725,7 @@ I say to them reassess the priorities in their lives.
 Yeah, that's a good thing to say to them.
 
 [01:03:09] Edward A. Dames:  
-And I think that this is you know all of this doom and gloom is not necessarily a bad thing. It might be a wake up call.
+And I think that this is you know all of this doom and gloom is not necessarily a bad thing. It might be a wake-up call.
 
 [01:03:18] Art Bell:  
 I know that's what the Hopi say too.

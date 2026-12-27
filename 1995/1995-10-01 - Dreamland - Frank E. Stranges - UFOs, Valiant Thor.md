@@ -1598,10 +1598,10 @@ Uh, this quickening that I'm talking about, how close, is this leading to, uh, y
 Yes.
 
 [01:41:50] Art Bell:  
-How do you know it's not leading to a shut down?
+How do you know it's not leading to a shutdown?
 
 [01:41:58] Frank E. Stranges:  
-No. I don't believe it's going to lead to a shut down because if you've taken the pulse of people all over the world they are reaching out for something better than what they had before. Even in their belief system. That they want to believe that God is a good God. That He's not up there like an angry man sitting in a chair with a huge horse whip. That He's here to help mankind. To appreciate him and to appreciate each other's ability.
+No. I don't believe it's going to lead to a shutdown because if you've taken the pulse of people all over the world they are reaching out for something better than what they had before. Even in their belief system. That they want to believe that God is a good God. That He's not up there like an angry man sitting in a chair with a huge horse whip. That He's here to help mankind. To appreciate him and to appreciate each other's ability.
 
 [01:42:50] Art Bell:  
 I like that. I never thought of God as having a horse whip myself.

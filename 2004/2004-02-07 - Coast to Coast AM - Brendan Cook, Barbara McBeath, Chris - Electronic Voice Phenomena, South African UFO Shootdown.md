@@ -2501,7 +2501,7 @@ How much of an attempt have you all made to discover what you can about the natu
 Oh yeah, yeah, we do quite frequently ask, "What is it like where you're at?" You know, things like that, and we have never to those kinds of questions gotten a real response. The closest we ever came was we had a woman say it's cold, and that was it. That's the only response we've ever had to that question.
 
 [02:28:27] Art Bell:  
-It's cold. Well, automatically, I don't like that. And never again. Once again, never any indication of anybody having moved on from where they were. In other words, no follow up kind of stuff where whoever you talk to is gone and someone says they're gone.
+It's cold. Well, automatically, I don't like that. And never again. Once again, never any indication of anybody having moved on from where they were. In other words, no follow-up kind of stuff where whoever you talk to is gone and someone says they're gone.
 
 [02:28:48] Brendan Cook:  
 No, no, no. But we have had cases where we would go to a location and record the same person's voice, you know, on three separate occasions, and then we would go back and never record that person again.

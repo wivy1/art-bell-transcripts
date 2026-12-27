@@ -630,7 +630,7 @@ I asked them what has happened here, what is going to happen, and give me the fu
 He told me that he had said that they would be. They were on a clean up.
 
 [01:14:03] General A:  
-There's a clean up mission to clean up that which had occurred, and they'll probably be out there within a day or two. And he said we're here on a special mission only, and we'll be gone. And the private guards or the private personnel security will return and take care of it thereafter.
+There's a cleanup mission to clean up that which had occurred, and they'll probably be out there within a day or two. And he said we're here on a special mission only, and we'll be gone. And the private guards or the private personnel security will return and take care of it thereafter.
 
 [01:14:20] Art Bell:  
 So in other words, what was dismissed on California television locally as just a meteorite reentering was no meteorite, obviously at all, but was some sort of craft.

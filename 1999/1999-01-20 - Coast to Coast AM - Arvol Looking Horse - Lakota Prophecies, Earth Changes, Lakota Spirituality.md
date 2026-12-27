@@ -1513,7 +1513,7 @@ As soon as the power came back on, I got back on. I got up on your web page, fou
 This was after the power went out.
 
 [02:13:25] Caller 18:  
-It was the power went out for about 45 minutes, and I thought it was like my wake up call because I've been listening to your show and listening to the commercials about the BayGen, and then when the lights went out, I said, "It's time to act."
+It was the power went out for about 45 minutes, and I thought it was like my wake-up call because I've been listening to your show and listening to the commercials about the BayGen, and then when the lights went out, I said, "It's time to act."
 
 [02:13:38] Art Bell:  
 I kind of wonder why it takes that for people to act. In other words, why is not my continual telling of the fact that the power is going to go out sufficient for people to act? And they wait until actually the power does go out because that's a wake-up call, all right.
@@ -1753,7 +1753,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Just over the hill, it's all there.
 
 [02:24:27] Art Bell:  
-Yeah, that's our Las Vegas. Good morning, everybody. I'm Art Bell. Kind of having a rough morning, actually. Such a good friend of mine gone. Literally, I got word a couple of minutes before I went on the air. And it's just something to really struggle with. I'm glad I had Chief Arvol Looking Horse here. Otherwise, I probably would have burdened you with talking about what I'm feeling, because I can't seem to help it. John Pyer, gone. Good friend of mine, retired FBI agent. Really a good man, family man. He leaves a wife and children, and lives across town. He was here yesterday afternoon. You know, he was vibrant, alive, well. And then, boom, he's gone. Massive heart attack. That's it. Gone. And what that should be for everybody. You don't. You know, you feel my personal loss. And a lot of you have gone through this with family and friends. It's got to be a kind of a wake up call that it's a very limited slot of time we have here, indeed limited, and you're not going to know the moment when it's over. It is an interesting life, isn't it? Wildcard line, you're on the air. Hi.
+Yeah, that's our Las Vegas. Good morning, everybody. I'm Art Bell. Kind of having a rough morning, actually. Such a good friend of mine gone. Literally, I got word a couple of minutes before I went on the air. And it's just something to really struggle with. I'm glad I had Chief Arvol Looking Horse here. Otherwise, I probably would have burdened you with talking about what I'm feeling, because I can't seem to help it. John Pyer, gone. Good friend of mine, retired FBI agent. Really a good man, family man. He leaves a wife and children, and lives across town. He was here yesterday afternoon. You know, he was vibrant, alive, well. And then, boom, he's gone. Massive heart attack. That's it. Gone. And what that should be for everybody. You don't. You know, you feel my personal loss. And a lot of you have gone through this with family and friends. It's got to be a kind of a wake-up call that it's a very limited slot of time we have here, indeed limited, and you're not going to know the moment when it's over. It is an interesting life, isn't it? Wildcard line, you're on the air. Hi.
 
 [02:25:55] Caller 21 (Paul):  
 Hello.

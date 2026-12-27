@@ -2441,7 +2441,7 @@ Veronica mentioned the World Trade Center and other things in New York, and she 
 Yes, she did.
 
 [02:08:01] Kathleen Keating:  
-And I really think that her prophecies will come to fruition. A lot of people don't believe them, but I think they got a wake up call in September.
+And I really think that her prophecies will come to fruition. A lot of people don't believe them, but I think they got a wake-up call in September.
 
 [02:08:09] Caller 27 (Val):  
 Definitely. Thank you.

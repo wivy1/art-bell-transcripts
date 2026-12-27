@@ -1075,7 +1075,7 @@ Yeah,
 But the pieces get smaller and smaller.
 
 [02:39:50] Caller 4:  
-Yeah, but can I ask a follow up? Your
+Yeah, but can I ask a follow-up? Your
 
 [02:39:53] Art Bell:  
 Go on. Follow.

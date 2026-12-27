@@ -828,7 +828,7 @@ Yeah, and say, "Well, I guess you guys didn't read it yet." So I, you know, some
 All right. Have there been any other significant claims made since the article that ought to be addressed?
 
 [01:55:07] Ben Chertoff:  
-You know, we were actually thinking of doing a follow up to this because a lot of these, a lot of the emails and letters and websites and responses said, "Well, you didn't address so and so." And our, you know, the point of our article wasn't to retell the story of 9/11. It wasn't to tell the whole story at all.
+You know, we were actually thinking of doing a follow-up to this because a lot of these, a lot of the emails and letters and websites and responses said, "Well, you didn't address so and so." And our, you know, the point of our article wasn't to retell the story of 9/11. It wasn't to tell the whole story at all.
 
 [01:55:26] Art Bell:  
 Right.

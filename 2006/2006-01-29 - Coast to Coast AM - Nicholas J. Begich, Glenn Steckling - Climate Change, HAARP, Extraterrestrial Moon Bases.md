@@ -1122,7 +1122,7 @@ From historical records that go back as far, let's say, to the 1700s, they would
 Well, there were a couple of instances, very, very well documented, Glenn, when UFOs hovered above our missile silos and disabled missiles, nuclear missiles, and then there are reports also in the Soviet Union of similar occurrences, even scarier, in which an actual countdown to launch began and couldn't be stopped. They ripped apart control boards like crazy over there. Never did find out why it happened, but put straight, they scared the hell out of both sides.
 
 [01:51:02] Glenn Steckling:  
-Yeah, well, we certainly need a little bit of scaring every so often. At least not in the sense of terror is concerned, but we need a little wake up call every so often because we're playing with forces and we're sitting on the potential to not only destroy all living things on the planet, but the planet itself. I mean, we are like petulant children playing with guns that are way too big.
+Yeah, well, we certainly need a little bit of scaring every so often. At least not in the sense of terror is concerned, but we need a little wake-up call every so often because we're playing with forces and we're sitting on the potential to not only destroy all living things on the planet, but the planet itself. I mean, we are like petulant children playing with guns that are way too big.
 
 [01:51:28] Art Bell:  
 So you think it was that? You think it was a warning?

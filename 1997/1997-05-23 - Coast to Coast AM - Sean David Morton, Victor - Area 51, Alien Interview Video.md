@@ -164,7 +164,7 @@ Seven looked like a one. Apparently looked like a seven.
 I see. All right.
 
 [00:20:29] Sean David Morton:  
-Now what's happening is that Jeff had to come back to the office to call me to get the right number. So now he's rushing back to another location. So they're going to try to call you at you know they might be a few minutes late. So we can actually talk about you know what's going on with this and I think the build up of what's going on with this video. And
+Now what's happening is that Jeff had to come back to the office to call me to get the right number. So now he's rushing back to another location. So they're going to try to call you at you know they might be a few minutes late. So we can actually talk about you know what's going on with this and I think the buildup of what's going on with this video. And
 
 [00:20:48] Art Bell:  
 All right, look, first of all, you've got to remember a lot of people in my audience do not have computers. Have not seen the photographs.

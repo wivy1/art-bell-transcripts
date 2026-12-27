@@ -1373,7 +1373,7 @@ Well, I think it's because this criterion that it has to be something which ther
 So then they might be right.
 
 [02:15:08] Paul J. Steinhardt:  
-Well, yeah, I mean, time will tell. You know, often in science, something it takes time and it takes time before evidence builds up one way or the other to make a definitive decision. In this case, I think that there have been sightings for a period of time, but there has been no build up of overwhelming evidence that that would that I think convinces my community that that's something that needs to be considered.
+Well, yeah, I mean, time will tell. You know, often in science, something it takes time and it takes time before evidence builds up one way or the other to make a definitive decision. In this case, I think that there have been sightings for a period of time, but there has been no buildup of overwhelming evidence that that would that I think convinces my community that that's something that needs to be considered.
 
 [02:15:40] Art Bell:  
 In the next cycle, can you imagine that there would be things would develop much as they have in this cycle, or would it be a completely, you know, would there be an Art Bell program in the next cycle?

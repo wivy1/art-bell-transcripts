@@ -509,7 +509,7 @@ It is, and good day to you all. Coming up now, Sir Charles Shults III. He worked
 Sir Charles Shults III, welcome back to the program.
 
 [00:46:17] Charles Shults III:  
-Well, thank you. I'm glad to be here, and I hope I can live up to your build up.
+Well, thank you. I'm glad to be here, and I hope I can live up to your buildup.
 
 [00:46:21] Art Bell:  
 Oh, you will, believe me, you will. And before we launch into Mars, I read a lot of, you know, like military action novels, you know, fiction, but based on current military technological capabilities. You know, the Dale Browns and you know, on and on and on. I just love that kind of stuff. I eat it up. And in most of these newer novels that claim to be based on currently understood technology or technology that's just around the corner, it really seems like we're headed toward robot wars. We're headed toward a time when things that fly through the air and bomb or do whatever they're going to do or just spy, it's all going to be robotic. The human being is going to be eliminated from aerial warfare if I'm reading these right. Is that where we're headed?

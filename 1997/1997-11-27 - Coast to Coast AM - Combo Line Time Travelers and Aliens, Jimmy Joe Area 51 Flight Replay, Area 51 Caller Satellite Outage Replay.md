@@ -2284,7 +2284,7 @@ Yeah.
 If that make if that makes any sense to you,
 
 [01:46:36] Art Bell:  
-Well, are you saying it's like you're a clean up guy?
+Well, are you saying it's like you're a cleanup guy?
 
 [01:46:39] Caller 20:  
 Something like that. Yeah. Yeah.
@@ -3250,7 +3250,7 @@ Okay, I have a couple of questions for you, and one is: first of all, did you be
 Yeah, let me put it to you this way: all right, I believe that it could happen.
 
 [02:28:10] Caller 26 (Nick):  
-Okay, then my follow up question is:
+Okay, then my follow-up question is:
 
 [02:28:13] Art Bell:  
 I guess unless I was a remote viewer and I had myself, you know, seen it or known it to be true, then I could give you an affirmative answer. Otherwise, I'm being absolutely honest with you when I tell you I believe it could happen, and that's as far as I can go.
