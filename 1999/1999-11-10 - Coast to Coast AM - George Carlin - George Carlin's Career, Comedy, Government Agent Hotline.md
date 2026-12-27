@@ -2653,10 +2653,10 @@ I see.
 We have a certain radius that we work out of, and
 
 [02:56:29] Art Bell:  
-In other words, Griffith Force One would respond to things. You'd say the perimeter
+In other words, Griffith Force One would respond to things in, say, the southern-
 
 [02:56:34] Caller 14:  
-Security.
+Perimeter security.
 
 [02:56:36] Art Bell:  
 Say in the southern tier of the U.S., while the other would take care of the northern tier.

@@ -1430,10 +1430,10 @@ I see.
 And I look as deep into the sky as I can, almost like Superman. It might sound funny, but that's what I do, and I telegraph the message to them.
 
 [01:22:08] Art Bell:  
-To me, it sounds like a superpower, and I was thinking of doing a superpower line one of these nights. So that'll
+To me, it sounds like a superpower, and I was thinking of doing a superpower line one of these nights. So-
 
 [01:22:15] Caller 19 (Robert):  
-Be great.
+That'll be great.
 
 [01:22:16] Art Bell:  
 Be one for you to call in on. So MacArthur Park. What time?
@@ -1658,7 +1658,13 @@ All right. Well, thank you very much for the call, and you ran overtime actually
 Hello.
 
 [01:31:03] Art Bell:  
-Hello. Do you have a scot-free story? I'm fine. Do you have a scot-free story?
+Hello. Do you have a scot-free story?
+
+[01:31:05] Caller 22 (Paul):  
+How are you, Art?
+
+[01:31:06] Art Bell:  
+I'm fine. Do you have a scot-free story?
 
 [01:31:08] Caller 22 (Paul):  
 Yes, I do, sir.

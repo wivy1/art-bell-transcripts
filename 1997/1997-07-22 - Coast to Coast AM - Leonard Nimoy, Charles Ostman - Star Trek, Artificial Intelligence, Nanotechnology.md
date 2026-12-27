@@ -2042,7 +2042,31 @@ Twin Peaks? Yeah.
 That's the only thing you see of the horizon.
 
 [02:22:26] Art Bell:  
-Yep. You know here's I've got a question for you, and I want you to think about this. Getting video from there to here is quite a complex job. Yeah. Getting audio from there to here is almost nothing bandwidth wise. Why didn't they put a microphone on that little rover? No telling what you might hear. That's my point. In other words, there is enough atmosphere there apparently to conduct sound. Sound. Yeah. So wouldn't it be really cool to be able to listen?
+Yep. You know here's I've got a question for you, and I want you to think about this. Getting video from there to here is quite a complex job.
+
+[02:22:36] Caller 16:  
+Yeah.
+
+[02:22:36] Art Bell:  
+Getting audio from there to here is almost nothing bandwidth wise. Why didn't they put a microphone on that little rover?
+
+[02:22:46] Caller 16:  
+No telling what you might hear.
+
+[02:22:49] Art Bell:  
+That's my point. In other words, there is enough atmosphere there apparently to conduct-
+
+[02:22:54] Caller 16:  
+Sound.
+
+[02:22:55] Art Bell:  
+Sound.
+
+[02:22:55] Caller 16:  
+Yeah.
+
+[02:22:56] Art Bell:  
+So wouldn't it be really cool to be able to listen?
 
 [02:23:00] Caller 16:  
 Yeah, but I keep waiting for that monster pan that they keep talking about.
@@ -2054,7 +2078,37 @@ Well, they've done pans.
 But it's not of the horizon; it's of rocks.
 
 [02:23:11] Art Bell:  
-Of rocks. Yeah. Well, so that's the answer to your question. I haven't. You know, I see it on CNN every day, and you can go to the website and see it, but it's rocks. Well, tell them, show them, show us the rest of it. So you think they're holding back? Ah, who knows? I have a feeling that even if they saw a great big green foot, they would say it's a trick of light and shadow. Well, yeah, that's what they always say, you know. Even if the very next photograph showed our little crawling machine mushed into the ground.
+Of rocks. Yeah.
+
+[02:23:12] Caller 16:  
+Right.
+
+[02:23:12] Art Bell:  
+Well, so that's the answer to your question. I haven't. You know, I see it on CNN every day, and-
+
+[02:23:19] Caller 16:  
+Yeah.
+
+[02:23:19] Art Bell:  
+You can go to the website and see it, but it's rocks.
+
+[02:23:21] Caller 16:  
+Well, tell them, show them, show us the rest of it.
+
+[02:23:25] Art Bell:  
+So you think they're holding back?
+
+[02:23:26] Caller 16:  
+Ah, who knows?
+
+[02:23:29] Art Bell:  
+I have a feeling that even if they saw a great big green foot, they would say it's a trick of light and shadow.
+
+[02:23:41] Caller 16:  
+Well, yeah, that's what they always say, you know.
+
+[02:23:44] Art Bell:  
+Even if the very next photograph showed our little crawling machine mushed into the ground.
 
 [02:23:52] Caller 16:  
 Now NASA should think. NASA really should think of this. If they show a picture of a pyramid,
@@ -2066,7 +2120,19 @@ Yes.
 My God, all the funding they would get.
 
 [02:24:03] Art Bell:  
-You mean you're not suggesting that NASA should slip one in on us, are you? No, no, I wouldn't do. I wouldn't do that. Do you think they would? I mean, if too many people start saying what I'm saying right now, why, folks? It's nothing but a bunch of red damn rocks. We got them here on Earth. Yeah, here we go. Matter of fact, here near Las Vegas, we got an area called Red Rock.
+You mean you're not suggesting that NASA should slip one in on us, are you?
+
+[02:24:08] Caller 16:  
+No, no, I wouldn't do- I wouldn't do that.
+
+[02:24:11] Art Bell:  
+Do you think they would? I mean, if too many people start saying what I'm saying right now, why, folks? It's nothing but a bunch of red damn rocks. We got them here on Earth.
+
+[02:24:21] Caller 16:  
+Yeah, no need to go.
+
+[02:24:23] Art Bell:  
+Matter of fact, here near Las Vegas, we got an area called Red Rock.
 
 [02:24:25] Caller 16:  
 Yeah.
@@ -2075,7 +2141,13 @@ Yeah.
 I tell you right now, I could take a machine out there, and you would not be able to tell the difference between what you're seeing now and Red Rock. No way. It's called Red Rock, and that's all it is.
 
 [02:24:36] Caller 16:  
-Yeah. Who wants to go see rocks? But if they show up a picture of a, you know, something interesting.
+Yeah.
+
+[02:24:36] Art Bell:  
+Red Rock.
+
+[02:24:36] Caller 16:  
+Who wants to go see rocks? But if they show up a picture of a, you know, something interesting.
 
 [02:24:43] Art Bell:  
 Well, remember, at one time, sir, Mars was covered with water, virtually a water world.

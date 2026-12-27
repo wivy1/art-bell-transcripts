@@ -1824,7 +1824,13 @@ Maybe maybe you rang the one that's charging you, Stan.
 Ah, thanks for that. That's really made my day.
 
 [01:53:54] Art Bell:  
-West of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please? Hello. Yes, sir. Where are you?
+West of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please?
+
+[01:54:00] Caller 26:  
+Hello?
+
+[01:54:00] Art Bell:  
+Yes, sir. Where are you?
 
 [01:54:01] Caller 26:  
 I'm on the Big Island in Hawaii.
@@ -1836,7 +1842,13 @@ Oh, on the Big Island.
 And we have-I think the name is Lō‘ihi. I'm out the south point of the island. There's a underwater volcano about 20 miles offshore, and we've got reports that there's been about 1,500 tremors in the last week, and the Civil Defense Director is concerned that there might be an eruption and produce a local tsunami.
 
 [01:54:37] Stan Deyo:  
-I'm looking at it now from the satellite imagery of that area and the earthquakes north of there, between south of Manoa and west of Kīlauea, there's been an awful lot of activity of quake action there as well. Is that connected to Loihi?
+I'm looking at it now from the satellite imagery of that area and the earthquakes north of there, between south of Manoa and west of Kīlauea, there's been an awful lot of activity of quake action there as well.
+
+[01:54:51] Caller 26:  
+Mm-hmm.
+
+[01:54:51] Stan Deyo:  
+Is that connected to Loihi?
 
 [01:54:53] Caller 26:  
 Yeah, that's the area. It's
@@ -1851,13 +1863,10 @@ Yeah, that's exactly what it is.
 Now, where do you live?
 
 [01:55:08] Caller 26:  
-I live in Nāʻālehu, which is the southernmost community in the USA, and it's a just about 20 miles southeast of actually Pāhala, which is about a town about 12 miles north of us. So it
-
-[01:55:28] Art Bell:  
-Says 20 miles.
+I live in Nāʻālehu, which is the southernmost community in the USA, and it's a just about 20 miles southeast of actually Pāhala, which is about a town about 12 miles north of us. So it says 20 miles.
 
 [01:55:29] Stan Deyo:  
-Where?
+North of where?
 
 [01:55:30] Art Bell:  
 So, in other words, he's. How far are you in miles, land miles, from this underwater volcano?
@@ -3519,13 +3528,13 @@ Yes, of course. Central California.
 Yes. Uh huh. Yes. All right. I guess you don't get too many phone calls here. I've been listening to you guys probably about a year and a half, and really enjoy your show.
 
 [03:01:36] Art Bell:  
-Thank you. Well, it's a matter of odds. You know, we're on approaching 280 radio stations across the country, so you're talking about millions of people, and it's a matter of odds. It's
+Thank you. Well, it's a matter of odds. You know, we're on approaching 280 radio stations across the country, so you're talking about millions of people, and it's a matter of odds.
 
 [03:01:50] Caller 52 (D Man):  
-Incredible how much you the people you pick up from all over the world. It's you guys. You must have some incredible push there on that that radio. You got there. Little oomph,
+It's incredible how much you the people you pick up from all over the world. It's you guys. You must have some incredible push there on that that radio. You got there.
 
 [03:02:01] Art Bell:  
-Yes.
+Little oomph, yes.
 
 [03:02:02] Caller 52 (D Man):  
 But one of the reasons I called due to the crop circles.
