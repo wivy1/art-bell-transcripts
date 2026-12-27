@@ -2675,7 +2675,7 @@ You know, we they would have made our careers. It would have made my career as a
 I know,
 
 [02:37:56] Caller 17 (Dave):  
-And you know, you look at the paper from excuse me, the picture from Malin's site that's on the web. I looked at your website. By the way, I'm a fan of your program. I've followed you for years. First chance that we've had to talk, and you look at that that picture, and you know that is a very natural looking thing, and I think the question is, you know, if you see a face like in the Viking data, you're perfectly entitled to it. But I mean, there's a long tradition of you know anthropomorphizing nature, and anybody who sees a face there.
+And you know, you look at the paper from, excuse me, the picture from Malin's site that's on the web. I looked at your website. By the way, I'm a fan of your program. I've followed you for years. First chance that we've had to talk, and you look at that that picture, and you know that is a very natural looking thing, and I think the question is, you know, if you see a face like in the Viking data, you're perfectly entitled to it. But I mean, there's a long tradition of you know anthropomorphizing nature, and anybody who sees a face there.
 
 [02:38:30] Art Bell:  
 Well, look in the first Viking data, I think there was an argument to be had.

@@ -38,7 +38,7 @@ You hit that one on the noggin by the way. The hurricane season was one of the g
 Yes, I do.
 
 [00:08:02] Art Bell:  
-And you said that would be the key to the beginning, and sure enough I about fell on the floor. There is, there was a CBS report on Vesuvius in which a geologist, an Italian geologist, said "she's getting ready to go". And there is a voluntary evacuation plan which nobody is paying attention to I might add, for about one half million people below Vesuvius. And then I began to get reports of tremors, serious tremors and action at Etna. And it about floored me. So I guess it about floored you?
+And you said that would be the key to the beginning, and sure enough I about fell on the floor. There is, there was a CBS report on Vesuvius in which a geologist, an Italian geologist, said "she's getting ready to go". And there is a voluntary evacuation plan which nobody is paying attention to, I might add, for about one half million people below Vesuvius. And then I began to get reports of tremors, serious tremors and action at Etna. And it about floored me. So I guess it about floored you?
 
 [00:08:40] Gordon-Michael Scallion (recording):  
 I was guided to go to Vesuvius last year. I had a series of dreams and a vision that simply said, "Go" and that "I would understand more". So I have learned that when these things happen to me I have to trust them even though I may not understand them at the time. And so I did go there and, while I was there, visions came very Technicolor. When I see in full color, very detailed color, I know that we're close, we're within two years. I've learned in doing this for 15 years that the detail and the depth of the color is kind of an indication to me of how close we are.

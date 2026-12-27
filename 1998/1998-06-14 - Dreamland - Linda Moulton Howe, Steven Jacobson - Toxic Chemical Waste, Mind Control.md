@@ -450,7 +450,7 @@ So, in effect, what the message is is that it is the appearance that is importan
 Yes,
 
 [00:46:20] Steven Jacobson:  
-And not the substance. And people can be fooled because all these books and programs, self-help programs on how to influence people and make friends. Neuro-linguistic programming, all designed to excuse me, to use manipulative means and techniques to influence other people to do as you want them to do. Any good orator, any good politician, any good minister.
+And not the substance. And people can be fooled because all these books and programs, self-help programs on how to influence people and make friends. Neuro-linguistic programming, all designed to, excuse me, to use manipulative means and techniques to influence other people to do as you want them to do. Any good orator, any good politician, any good minister.
 
 [00:46:49] Art Bell:  
 All right, but so far you've described good programming to me. In other words, any television station that does not want a believable, authoritative anchor is out of its mind because that's what you want for the news. In other words, what I'm saying is, so far, I don't see anything deep and dark and evil at work here.

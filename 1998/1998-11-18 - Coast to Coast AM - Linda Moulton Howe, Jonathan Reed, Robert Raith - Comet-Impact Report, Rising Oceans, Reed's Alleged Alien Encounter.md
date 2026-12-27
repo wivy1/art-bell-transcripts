@@ -1628,7 +1628,7 @@ The dog-
 Oh no, I get. Okay, we'll have to- I guess, Robert, you're very good at describing this. Why don't you tell this caller exactly what occurred?
 
 [02:15:13] Robert Raith:  
-A fleshy pseudopod came from the alien and wrapped itself around the excuse me the dog's head. When it retracted, part of the flesh was pulled back. The dog was bleeding. A hole appeared in the dog, and the flesh and bone and material of the animal moved like a water into a drain towards that spot, and the dog was absorbed into itself. There was nothing left to do an autopsy on.
+A fleshy pseudopod came from the alien and wrapped itself around the, excuse me, the dog's head. When it retracted, part of the flesh was pulled back. The dog was bleeding. A hole appeared in the dog, and the flesh and bone and material of the animal moved like a water into a drain towards that spot, and the dog was absorbed into itself. There was nothing left to do an autopsy on.
 
 [02:15:46] Art Bell:  
 It was there was virtually sort of a- I think didn't you say some kind of powdery substance or something?

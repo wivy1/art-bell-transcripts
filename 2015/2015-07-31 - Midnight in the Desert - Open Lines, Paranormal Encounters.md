@@ -270,7 +270,7 @@ Oh, well, that's a problem.
 That was never cooked. And at the same house, again, this is when I was very young.
 
 [00:23:29] Art Bell:  
-Well, you know, you know that excuse me, that bacon, eggs, and coffee that you smelled.
+Well, you know, you know that, excuse me, that bacon, eggs, and coffee that you smelled.
 
 [00:23:33] Caller 2 (Disconnected Seventy Six):  
 Yes.

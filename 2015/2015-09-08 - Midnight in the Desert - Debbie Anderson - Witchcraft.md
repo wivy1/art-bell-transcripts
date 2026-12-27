@@ -62,7 +62,7 @@ Back in my day, we did things different.
 Yeah, I know, off with the heads. So, so in the old tradition, then.
 
 [00:09:12] Debbie Anderson:  
-Yes. Yes, very much back to you know. As an example, Gerald Gardner started the modern neo pagan revival. He didn't write what Wiccans do or Wicca for tomorrow. He, I'm sorry, What Witches Do is actually written by Stewart Farrar, but it was Witchcraft for Tomorrow that Gerald Gardner wrote. He did not use that word Wicca to define the religion, and it was for him a religion and the structure that, as I understand It is going by the name Wicca today. Is what he called witchcraft, and I will. I'm an old timer. I will. I use the term witchcraft.
+Yes. Yes, very much back to you know. As an example, Gerald Gardner started the modern neo pagan revival. He didn't write what Wiccans do or Wicca for tomorrow. He, I'm sorry, What Witches Do is actually written by Stewart Farrar, but it was Witchcraft for Tomorrow that Gerald Gardner wrote. He did not use that word Wicca to define the religion, and it was for him a religion and the structure that, as I understand it, is going by the name Wicca today is what he called witchcraft, and I will. I'm an old timer. I will. I use the term witchcraft.
 
 [00:09:52] Art Bell:  
 Okay. All right. Now I notice. Of course, your bio reveals you are an attorney.

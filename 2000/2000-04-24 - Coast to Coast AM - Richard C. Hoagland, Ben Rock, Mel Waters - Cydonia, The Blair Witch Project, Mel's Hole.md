@@ -1457,7 +1457,7 @@ Yes, millions.
 Yes, and the people of reserve received this. It was an Indian concoction. We're just fine, and no problems whatsoever.
 
 [00:56:13] Art Bell:  
-But I mean, you have been pardon the pun, kicked in the teeth over this now, and so why do you want to keep pursuing it? I mean, if you keep going after this,
+But I mean, you have been, pardon the pun, kicked in the teeth over this now, and so why do you want to keep pursuing it? I mean, if you keep going after this,
 
 [00:56:23] Mel Waters:  
 It doesn't matter at this point in a lot of ways. I'm 68 years old,

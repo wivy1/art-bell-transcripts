@@ -513,7 +513,7 @@ Oh yeah, it was bigger than that. Like for example, if Venus were up or somethin
 Okay, pretty good size.
 
 [00:40:20] Peter Davenport:  
-For excuse me, for something to hover for 30 minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
+For, excuse me, for something to hover for 30 minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
 
 [00:40:40] Steve Cattola:  
 Yeah.

@@ -1291,7 +1291,7 @@ Yes. Yes. Yes. In fact, Jupiter is literally a small star. It produces about twi
 Although we are going to smash into Jupiter,
 
 [01:55:06] James McCanney:  
-Right, right, right. But but that little thing is I should add is not I don't believe anywhere near enough to do that type of triggering.
+Right, right, right. But but that little thing is, I should add, is not, I don't believe, anywhere near enough to do that type of triggering.
 
 [01:55:15] Art Bell:  
 Ah, that was my initial assessment too. Power, but nowhere near enough.

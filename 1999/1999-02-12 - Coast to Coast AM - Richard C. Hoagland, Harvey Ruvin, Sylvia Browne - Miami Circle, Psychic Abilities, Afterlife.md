@@ -762,7 +762,7 @@ Exactly.
 To make them quote normal.
 
 [01:14:20] Sylvia Browne:  
-Oh, I've often thought, "Art, if I had not been born into, I was born into a Lutheran, Episcopalian, Catholic, Jewish household." So, I think if I hadn't had my grandmother and this years and years of people that had been, let's call it for lack of a better word, strange, then I probably would have been carted off to something.
+Oh, I've often thought, "Art, if I had not been born into, I was born into a Lutheran, Episcopalian, Catholic, Jewish household." So, I think if I hadn't had my grandmother and this years and years of people that had been, let's call it, for lack of a better word, strange, then I probably would have been carted off to something.
 
 [01:14:43] Art Bell:  
 Well, there are two ways that it seems as though psychic ability can get to a person, and one is as it came to you through generations, and then I think with the right environment. The other way is the way it happened to Dannion, a miserable son of a gun of an individual who one day gets struck by lightning and is dead for 20 minutes, certifiably dead, and then comes back to life. And that happened to him, and I've seen his talent, and he's actually, Sylvia, not easy to be around. He's so talented that he gives you the heebie-jeebies to be around.

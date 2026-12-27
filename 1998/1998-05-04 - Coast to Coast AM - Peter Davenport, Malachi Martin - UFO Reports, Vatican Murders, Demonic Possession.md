@@ -17,7 +17,7 @@ Good morning, Art, and how are you?
 I am very well, better than the news. I want to tackle right away, Father, a couple of breaking kind of news stories. One, I started getting messages that a an exorcist, one that you may know, was very brutally murdered in America. What do you know about that, Father?
 
 [00:01:44] Malachi Martin:  
-Yes, the one man we're both thinking of. His name was Alfred Kunz, and he was a parish priest in Dane, which is a parish in Ohio. In Milwaukee, in pardon me, in Wisconsin.
+Yes, the one man we're both thinking of. His name was Alfred Kunz, and he was a parish priest in Dane, which is a parish in Ohio. In Milwaukee, in, pardon me, in Wisconsin.
 
 [00:02:03] Art Bell:  
 Wisconsin, all right.

@@ -551,7 +551,7 @@ Yeah, I have to confess, I felt I personally felt like there were a number of mi
 Like war?
 
 [01:17:41] John C. Mankins:  
-Well, like war, or like let's suppose there was God forbid a pandemic or let's suppose there was just any number of issues.
+Well, like war, or like let's suppose there was, God forbid, a pandemic or let's suppose there was just any number of issues.
 
 [01:17:50] Art Bell:  
 Mm-hmm. All right, so NASA's kind of in limbo at the moment. There are, however, these what I think you call space cowboys out there. Richard Branson, Virgin Galactic, a very good friend of mine, Bob Bigelow. He is a good friend of mine. Has just launched and has another launch coming up shortly, and he wants to put a hotel up in space. Now, if you want to develop your idea, are you better off going to the U.S. government or are you better off going to the Bob Bigelows out there?

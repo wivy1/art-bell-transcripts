@@ -2710,7 +2710,7 @@ She said that, yes.
 She did, and then the second form of hell was that.
 
 [03:18:35] Art Bell:  
-And with excuse me, with a clear implication that those people were keeping themselves there.
+And with, excuse me, with a clear implication that those people were keeping themselves there.
 
 [03:18:42] Caller 17 (Patricia McGill):  
 That's right, by their own mindset.

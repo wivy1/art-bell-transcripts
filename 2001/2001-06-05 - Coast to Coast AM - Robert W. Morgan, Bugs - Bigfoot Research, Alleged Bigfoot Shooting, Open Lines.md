@@ -667,7 +667,7 @@ It fell into a creek.
 No, not at this point. And just as it was crossing the creek, we hit it again.
 
 [00:55:07] Robert W. Morgan:  
-Now was excuse me, was it running on four legs or two?
+Now was, excuse me, was it running on four legs or two?
 
 [00:55:10] Bugs:  
 It's running on two legs, just like a human being. And I mean, it was

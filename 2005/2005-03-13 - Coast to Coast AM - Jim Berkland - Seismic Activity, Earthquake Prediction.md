@@ -514,7 +514,7 @@ You know, so they're already using that in Iraq now. But see, mostly the IEDs in
 Huh.
 
 [00:39:04] Caller 11:  
-You see, and that's in the if I'm not mistaken, that's in the 800 megahertz range. Is that correct?
+You see, and that's in the, if I'm not mistaken, that's in the 800 megahertz range. Is that correct?
 
 [00:39:10] Art Bell:  
 Well, late 800, 900 meg.

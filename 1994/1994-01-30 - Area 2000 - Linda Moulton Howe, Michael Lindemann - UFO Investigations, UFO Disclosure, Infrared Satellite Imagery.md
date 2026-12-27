@@ -697,7 +697,7 @@ He would have that kind.
 Okay, what I'm trying to get to is where is this held? Do you think
 
 [00:59:01] Michael Lindemann:  
-It is held in compartments throughout the intelligence and of the army, or the pardon me, the military intelligence and the civilian intelligence community? But it is so highly compartmentalized that I do not believe more than a handful of people in this country really have direct access to all the information.
+It is held in compartments throughout the intelligence and of the army, or the, pardon me, the military intelligence and the civilian intelligence community? But it is so highly compartmentalized that I do not believe more than a handful of people in this country really have direct access to all the information.
 
 We instituted in the wake of World War II a new kind of institutional secrecy: the compartmentalization of top secret material, so that need to know became a kind of lock and key mechanism.
 

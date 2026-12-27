@@ -1488,7 +1488,7 @@ So he could just go in. It's `nickpope.net`. It's as simple as that, and the Ren
 Okay, all right. So this thing actually came down, and then its relative size was small. How big?
 
 [01:21:27] Nick Pope:  
-Pretty small. Nothing like the craft that we were talking about in the previous hour. This thing was probably no more than maybe four or five feet across, and maybe 9 or 10 feet tall. Kind of almost like dare I say, a lunar landing module, something like that,
+Pretty small. Nothing like the craft that we were talking about in the previous hour. This thing was probably no more than maybe four or five feet across, and maybe 9 or 10 feet tall. Kind of almost like, dare I say, a lunar landing module, something like that,
 
 [01:21:49] Art Bell:  
 Or perhaps a robotic craft of some sort.

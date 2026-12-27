@@ -80,7 +80,7 @@ So much of the UFO reporting seems to, when you listen to the stories, as I just
 Yeah, look at the abduction stories. What the UFO investigators don't like to tell you is, people's dead. The dead show up with aliens all the time. We don't have any idea of what this thing is.
 
 [00:09:17] Art Bell:  
-Boy, there you go. The excuse me, the dead show up with aliens. Is that what you just said?
+Boy, there you go. The, excuse me, the dead show up with aliens. Is that what you just said?
 
 [00:09:22] Whitley Strieber:  
 Let me tell you a story.
