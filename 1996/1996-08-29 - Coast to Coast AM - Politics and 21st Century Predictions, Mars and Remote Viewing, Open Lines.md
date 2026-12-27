@@ -907,13 +907,25 @@ It's September 26.
 And where will the moon phase be?
 
 [01:08:00] Caller 19 (Guy):  
-Well, let me see. It says here it starts at 9:12 Eastern Daylight Time, depending on what you know part of the United States you live in. But it should it will be visible throughout all well
+Well, let me see. It says here it starts at 9:12 Eastern Daylight Time-
+
+[01:08:09] Art Bell:  
+Uh-huh.
+
+[01:08:09] Caller 19 (Guy):  
+Depending on what you know part of the United States you live in. But it should it will be visible throughout all northern-
 
 [01:08:16] Art Bell:  
-Again northern. Where will the moon phase be? In other words, will it be a full moon, half moon,
+Well, again, where will the moon phase be? In other words, will it be a full moon, half moon, quarter moon?
 
 [01:08:21] Caller 19 (Guy):  
-Quarter moon? It's going to be a full moon, a harvest moon.
+It'll be a full moon.
+
+[01:08:22] Art Bell:  
+Oh, it'll be a full moon.
+
+[01:08:22] Caller 19 (Guy):  
+A harvest moon.
 
 [01:08:23] Art Bell:  
 Oh, really?
@@ -2832,10 +2844,10 @@ Well, I mean, maybe they are in a way, in the sense that they'll bring life from
 Ah, if that isn't a cat getting its tail stepped on, I don't know what it is. And Walt down in Arizona says, "Hi, Art, for your information, Grand Grandparents Day is Sunday, September eighth. So I blew that one big time. Well, I finally figured out on my own. It takes a village. So thank you out there, village. That grandparents' day is not this Sunday. It would have been too big a crunch because you could not have ordered flowers today except for Saturday delivery, and you could not have done that for forty-two ninety-five. So it's next weekend, but you can order the flowers now so that your grandparents are not, you know, sitting there and weeping, mentally asking themselves how they could have raised a child that was so neglectful of their personal emotional feelings. Hey, no pressure here. First time caller line, you're on the air. Hi. Whoops, you would have been. Wild card line, you're on the air. Hi.
 
 [02:53:56] Caller 52 (Earl):  
-How are you
+How are you doing?
 
-[02:53:59] Art Bell:  
-Reasonably well.
+[02:53:57] Art Bell:  
+Hmm. Reasonably well.
 
 [02:54:00] Caller 52 (Earl):  
 Everybody in Pahrump is just doing fine tonight.

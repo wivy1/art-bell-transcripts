@@ -80,7 +80,25 @@ So
 What I did for the first couple of months was I transferred all of these tracks backwards that I thought I was hearing, and began playing them to friends. And I set up several blind tests. You know, I would initially I would just play them to and backwards and ask them what they heard. Normally, most people could hear one or two words in the reversal without prompting. It's fairly difficult to get the whole sentence without being used to the sound. So for that reason, I will normally tell people first what they what what the reversal says.
 
 [00:09:45] Art Bell:  
-All right. Look, I want to ask a question, David. Yeah. I need to understand, I guess, what the theory is. The theory is, is it not, that we say one thing consciously, correct, driven to say it in a certain way or certain words, correct, by our subconscious,
+All right. Look, I want to ask a question, David.
+
+[00:09:48] David John Oates:  
+Yeah.
+
+[00:09:50] Art Bell:  
+I need to understand, I guess, what the theory is. The theory is, is it not, that we say one thing consciously-
+
+[00:09:59] David John Oates:  
+Correct.
+
+[00:10:00] Art Bell:  
+Driven to say it in a certain way or certain words-
+
+[00:10:03] David John Oates:  
+Correct.
+
+[00:10:04] Art Bell:  
+By our subconscious?
 
 [00:10:06] David John Oates:  
 Correct, exactly correct. I'm saying that all speech forms in the unconscious mind before it becomes conscious.

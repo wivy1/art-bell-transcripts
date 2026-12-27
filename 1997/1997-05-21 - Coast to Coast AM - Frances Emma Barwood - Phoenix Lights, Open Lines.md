@@ -1173,8 +1173,20 @@ Well, if that's the case, could this be a display of some military vehicle of ou
 [01:16:29] Art Bell:  
 Of course, of course.
 
-[01:16:30] Caller 8:  
-Sure, could be. Sure, could be. And if so, what? How does how would this affect the civilian population and its idea of freedoms or what have you in this country to have such firepower flying above our skies, especially above our major cities. Correct.
+[01:16:30] Frances Emma Barwood:  
+Sure, could be.
+
+[01:16:31] Art Bell:  
+Sure, could be.
+
+[01:16:31] Caller 8:  
+And if so, what? How does how would this affect the civilian population and its idea of freedoms or what have you in this country to have such firepower flying above our skies?
+
+[01:16:45] Art Bell:  
+Especially above our major cities.
+
+[01:16:46] Caller 8:  
+What is- Correct.
 
 [01:16:46] Art Bell:  
 I think that's a damn good question, and maybe that is the answer, Frances. But then the next question that is provoked is, if we do have something like that, and we may, then why in heaven's name fly it directly above a major population center? That makes zero sense to me.

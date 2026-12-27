@@ -1762,13 +1762,13 @@ All right. Well, let's see. With respect to God, I think that is a project you u
 [02:23:00] Edward A. Dames:  
 It isn't a project per se. I used to throw it in as a ringer. A lot of my students in the in class in the professional development course, they were tested. They didn't get a graduation certificate unless they pass certain tests. And sometimes I would slip them Mickey and throw them something like that, especially if somebody was a wise alec and thought they were really good. You know, you'd want to make them make mistakes so they weren't so so you wanted to test their self-confidence so they would be careful. And I would slip targets like God to them.
 
-Of course, they were remote viewing. You the students are not given the target; they're just given a set of numbers, random numbers connected with a target folder. And and there is there are specific sketches archetypical sketches that remote viewers produce in response to a target God. And there are there are sets of
+Of course, they were remote viewing. You the students are not given the target; they're just given a set of numbers, random numbers connected with a target folder. And and there is there are specific sketches archetypical sketches that remote viewers produce in response to a target God. And there are there are sets of-
 
 [02:24:00] Art Bell:  
-You typically get?
+What do you typically get, Ed?
 
 [02:24:01] Edward A. Dames:  
-It you get this, you know the sign of infinity.
+You get this, you know the sign of infinity.
 
 [02:24:05] Art Bell:  
 Yes,
@@ -1780,13 +1780,13 @@ Mathematics. You get that. You get that in the stage three diagram almost always
 Wow.
 
 [02:24:11] Edward A. Dames:  
-That idea that pops out spontaneously. Infinity.
+That idea that pops out spontaneously.
 
-[02:24:14] Art Bell:  
-Yeah,
+[02:24:13] Art Bell:  
+Infinity.
 
-[02:24:15] Edward A. Dames:  
-You get that, and then the data is connected with not so much. It's relatively amorphous, but the aesthetic impact on the part of the student, the way they feel about the target, is almost unequivocally across the board connection with love, warmth, that deep emotional feelings. Other than that, not a lot of detail. Nor would one expect that.
+[02:24:14] Edward A. Dames:  
+Yeah. You get that, and then the data is connected with not so much. It's relatively amorphous, but the aesthetic impact on the part of the student, the way they feel about the target, is almost unequivocally across the board connection with love, warmth, that deep emotional feelings. Other than that, not a lot of detail. Nor would one expect that.
 
 [02:24:43] Art Bell:  
 Nor would one expect it, But infinity is a concept that would seem to work.

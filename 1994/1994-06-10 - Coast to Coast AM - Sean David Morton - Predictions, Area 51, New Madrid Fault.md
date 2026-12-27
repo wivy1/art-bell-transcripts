@@ -2079,10 +2079,10 @@ Yeah, great.
 Who's this?
 
 [02:43:18] Caller 16 (Hound Dog):  
-This is the Hound Dog from Portland, Oregon, on 50,000-watt KEX. How's it
+This is the Hound Dog from Portland, Oregon, on 50,000-watt KEX.
 
 [02:43:22] Sean David Morton:  
-Going, Hound Dog?
+How's it going, Hound Dog?
 
 [02:43:23] Caller 16 (Hound Dog):  
 Oh, pretty good. I just wanted to let you know I had a weird experience about two weeks ago. I talked to a an alien space being,
