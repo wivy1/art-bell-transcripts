@@ -3276,7 +3276,7 @@ Yeah.
 And that's right. They've got us on satellite. I understand now, 24 hours a day.
 
 [03:04:56] Caller 56 (Keith):  
-Galaxy five transponder eighteen.
+Galaxy 5 transponder 18.
 
 [03:04:58] Art Bell:  
 Cool.
