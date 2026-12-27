@@ -570,16 +570,22 @@ Okay.
 Meaning that this coil, anytime you put positive and negative charges and negative charges into it because each winding crosses the other like a little X. Instead of creating a huge magnetic field, it creates a void. It takes a magnetic field and it collapses. It's exactly the same way the Bermuda Triangle works under certain astrological conditions, which of course is where the whole Navy Philadelphia experiment started. But this is a much more sophisticated version of it, and they had this is somewhat what was on the Eldridge USS Eldridge was very similar to this column that I'm describing now, which we call a cancel column.
 
 [00:32:48] Art Bell:  
-It's a coil. It's basically a wound coil. It's
+It's a coil.
+
+[00:32:49] Fred Bell:  
+It's a coil.
+
+[00:32:49] Art Bell:  
+It's basically a wound coil.
 
 [00:32:50] Fred Bell:  
-A coil, but it's not wound. Each turn does the next, the next, to the next to amplify the field. Each turn cancels out the other. other words, it's a coil with two sets of windings on it going
+It's a coil, but it's not wound. Each turn does the next, the next, to the next to amplify the field. Each turn cancels out the other. In other words, it's a coil with two sets of windings on it going down.
 
 [00:33:02] Art Bell:  
-Down. I understand. Yes. Okay.
+I understand. Yes.
 
 [00:33:04] Fred Bell:  
-So everything, a whole lot of stuff goes in and nothing comes out. You follow me? Okay. Then what happens is we have a very high powered laser in the tube itself becomes a very high powered laser field.
+Okay. So everything- a whole lot of stuff goes in and nothing comes out. You follow me? Okay. Then what happens is we have a very high powered laser in the tube itself becomes a very high powered laser field.
 
 [00:33:20] Art Bell:  
 Okay.

@@ -1422,16 +1422,22 @@ What did we see?
 Yep.
 
 [01:33:28] Al Bielek:  
-Modern computers, hard disk drives, all kinds of other equipment. We saw, of course, in the other underground sections, very large, heavy electronic equipment, which was totally beyond our comprehension at that point. And of course, this is part of the operating hardware from Montauk for the time tunnels. They had solved the problems of travel through space and time simultaneously, which we did not understand at that point. And all that equipment was levels
+Modern computers, hard disk drives, all kinds of other equipment. We saw, of course, in the other underground sections, very large, heavy electronic equipment, which was totally beyond our comprehension at that point. And of course, this is part of the operating hardware from Montauk for the time tunnels. They had solved the problems of travel through space and time simultaneously, which we did not understand at that point. And all that equipment, it was levels of it-
 
 [01:33:58] Art Bell:  
-Of it. Okay, so you got
+Okay, so you got to see-
 
 [01:33:59] Al Bielek:  
-All over the place. Very, very high. You
+all over the place.
+
+[01:34:00] Art Bell:  
+All right.
+
+[01:34:00] Al Bielek:  
+Very, very high power-
 
 [01:34:01] Art Bell:  
-Got to see a lot of stuff you probably didn't understand at that point.
+You got to see a lot of stuff you probably didn't understand at that point.
 
 [01:34:03] Al Bielek:  
 Right, we did not understand it at that time.

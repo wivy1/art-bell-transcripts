@@ -1474,13 +1474,13 @@ Correct.
 Yeah. Okay. That's very clear. All right. So, Professor Sheldrake, there are people who believe that curses can be put on people, that they can be spied upon psychically, they can be attacked psychically. There are people who specialize in stopping these attacks, and then of course, like this young lady, there are people who feel they are being attacked psychically. You care to comment on all of that pretty fringy stuff? But
 
 [02:45:04] Rupert Sheldrake:  
-Well, I think it's possible, and I think that you know, in traditional cultures, this has been a widespread thing. I mean, you go to Brazil or somewhere like that, and there's lots of people who think they've been cursed, and lots of people who hire people to do something about it. That's
+Well, I think it's possible, and I think that you know, in traditional cultures, this has been a widespread thing. I mean, you go to Brazil or somewhere like that, and there's lots of people who think they've been cursed, and lots of people who hire people to do something about it.
 
 [02:45:20] Art Bell:  
-Quite right. Yes,
+That's quite right. Yes.
 
 [02:45:21] Rupert Sheldrake:  
-Take it on. I mean, it's a world I don't know very much about, and I wouldn't presume to give advice on this particular one. You know, I'd suggest consulting a counsellor or an expert, because we get into an area where it's hard to disentangle what's really going on from what might be in one's own imagination, and it's a really tricky area.
+To take it off. I mean, it's a world I don't know very much about, and I wouldn't presume to give advice on this particular one. You know, I'd suggest consulting a counsellor or an expert, because we get into an area where it's hard to disentangle what's really going on from what might be in one's own imagination, and it's a really tricky area.
 
 [02:45:48] Art Bell:  
 It is, but it there are parts of it certainly that might bear investigation because...

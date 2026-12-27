@@ -206,16 +206,22 @@ No.
 Is there anything he did mention that would be relevant that you'd like to pass along?
 
 [00:26:21] Moira Timms:  
-Well, I was going to mention it later in the show when it kind of came up organically. Okay. Because he's talking about something quite different as far as the major focus for next year. So, I'll just leave that for later on.
+Well, I was going to mention it later in the show when it kind of came up organically.
+
+[00:26:26] Art Bell:  
+Okay.
+
+[00:26:26] Moira Timms:  
+Because he's talking about something quite different as far as the major focus for next year. So, I'll just leave that for later on.
 
 [00:26:33] Art Bell:  
 All right.
 
 [00:26:33] Moira Timms:  
-Not quite related
+Not quite related to this.
 
 [00:26:35] Art Bell:  
-To this. All right. Anyway, your work has been pretty wide ranging, hasn't it? In other words, you've looked at almost all prophecy you've been able to look at, and have you found a commonality between the prophets, between what science you've looked at, the Hopi, the Mayan prophecy, the Babylonian, all of them? Is there any commonality?
+All right. Anyway, your work has been pretty wide ranging, hasn't it? In other words, you've looked at almost all prophecy you've been able to look at, and have you found a commonality between the prophets, between what science you've looked at, the Hopi, the Mayan prophecy, the Babylonian, all of them? Is there any commonality?
 
 [00:27:01] Moira Timms:  
 Oh yes, yes. Really, the thing that is most amazing, and I guess it's not really news right now, but it was news when it was discovered, was that it didn't matter what prophecy had been issued when and where and to whom. Basically, the major prophecies were saying the same things. They were just different historical times, different cultural contexts, you know. And so, the prophecies that I examined are not necessarily the predictions that somebody's aunt in Boise, Idaho, would make, you know, that kind of thing.
