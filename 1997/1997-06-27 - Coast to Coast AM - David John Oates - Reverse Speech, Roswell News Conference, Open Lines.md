@@ -1618,10 +1618,16 @@ As in preying upon.
 Correct. And then there's two words after that that says skies doubt, and the skies doubt. I see that as we don't know what's in there. There is doubt, and we have missiles seeking and looking. Missiles praying skies doubt.
 
 [02:03:45] Art Bell:  
-Limit. Huh.
+Uh-huh. I hear that.
 
 [02:03:45] David John Oates:  
-Hear that one? Okay. Yes. Yeah. The significant word too is ashamed. He doesn't like being involved in this, but he's doing his job.
+Hear that one okay?
+
+[02:03:46] Art Bell:  
+Yes.
+
+[02:03:47] David John Oates:  
+Yeah. The significant word too is ashamed. He doesn't like being involved in this, but he's doing his job.
 
 [02:03:58] Art Bell:  
 Yes.
@@ -1633,19 +1639,19 @@ Let me run it one more time. The sky's the limit. Sky's the limit. Okay. And the
 Well, that makes sense. Just as thought strings together.
 
 [02:04:29] David John Oates:  
-Right. Right. Right, right, and that's what you're seeing in reverse speech. You're seeing the unconscious mind and the conscious mind organizing thought processes and facts and events and reasoning. And I mean, it's such a complex phenomenon. Once you really get down and study it, there's just it's just incredible. I love this. I'm consumed with reverse speech. It's my passion. Okay, let's continue, Rob. It's a
+Right. Right. Right, right, and that's what you're seeing in reverse speech. You're seeing the unconscious mind and the conscious mind organizing thought processes and facts and events and reasoning. And I mean, it's such a complex phenomenon. Once you really get down and study it, there's just it's just incredible. I love this. I'm consumed with reverse speech. It's my passion. Okay, let's continue. Ros-
 
 [02:04:55] Unknown Speaker 4 (recording):  
-Project Blue Book was the end, and that's it?
+It's, uh, Project Blue Book was the end, and that's it?
 
 [02:04:57] John Haynes (recording):  
 You know, I don't ever want to speak for the Air Force about never again, but it's my opinion that they will not.
 
 [02:05:04] David John Oates:  
-Okay, two reversals here. Says I don't want to ever speak for the Air Force about ever again. And the reversal, I was so afraid of its colonel. I was so afraid of the Colonel. And one more time. Was afraid of the Colonel. There's some fear there, and then he says, "Arm more weaponing." Arm more weaponing. Arm more weaponing. Okay.
+Okay, two reversals here. Says I don't want to ever speak for the Air Force about ever again. And the reversal, I was so afraid of its colonel. I was so afraid of the Colonel. And one more time. Was afraid of the Colonel. There's some fear there, and then he says, "Arm more weaponing." Arm more weaponing. Arm more weaponing. Hear that okay?
 
 [02:05:31] Art Bell:  
-Just fine.
+Yeah. Just fine.
 
 [02:05:32] David John Oates:  
 Yeah, and that's in conclusion. That's in line with arm ashamed of the missile, praying it. There's a sky's doubt. There's a doubt in the sky. I was afraid of the Colonel. Arm more weap weaponing. This is a man who is serving his country. He has some knowledge of what's going on behind the scenes. The video is faked. He knows all about that. He's selling the babble

@@ -1006,49 +1006,85 @@ Right. And Livingstone did answer the question. They showed where he did answer 
 Really?
 
 [01:14:33] Caller 16 (Don):  
-And then he turns over to Mr. Kennedy. He says, "Kennedy, Mr. Kennedy, did you hire this man?" And then Kennedy started to filibuster. He said, "I don't want to waste my time on your answer. Just yes or no." And Kennedy said, "Well, yeah, yes." He said, "Well, I take that as a yes."
+And then he turns over to Mr. Kennedy. He says, "Kennedy, Mr. Kennedy, did you hire this man?" And then Kennedy started to filibuster. He said, "I don't want to waste my time on your answer. Just yes or no." And Kennedy said, "Well, yeah, yes." He said, "Well, I take that as a yes." So it-
 
-[01:14:51] Art Bell:  
-So I missed all that. Now, when did that occur? Was that late in the afternoon or something? I
+[01:14:54] Art Bell:  
+I missed all that. Now, when did that occur? Was that late in the afternoon or something? I-
 
 [01:14:57] Caller 16 (Don):  
-Yeah, yeah, it was like well, maybe I was asleep And something else about the polls that I found out. This guy who is a poll expert, he says he discovered that most of these polls, well, the Democratic electorate makes up about 34%, and so typically these polls include higher percentage of Democrats than independents or other affiliations. Well, so I mean that would account for.
+Yeah, yeah, it was like-
+
+[01:14:59] Art Bell:  
+Well, maybe I was asleep.
+
+[01:15:00] Caller 16 (Don):  
+Yeah. And something else about the polls that I found out. This guy who is a poll expert, he says he discovered that most of these polls, well, the Democratic electorate makes up about 34%, and so typically these polls include higher percentage of Democrats than independents or other affiliations.
+
+[01:15:27] Art Bell:  
+Well-
+
+[01:15:27] Caller 16 (Don):  
+So, I mean, that would account for-
 
 [01:15:29] Art Bell:  
-In other words, wait a minute. Wait a minute. Wait a minute. Yes, that would account for it if it's true. But I don't believe it. They must to claim a scientific poll do a scientific sample.
+It would accou-
+
+[01:15:29] Caller 16 (Don):  
+In other words, the-
+
+[01:15:30] Art Bell:  
+Wait a minute. Wait a minute. Wait a minute. Yes, that would account for it if it's true. But I don't believe it. They must to claim a scientific poll do a scientific sample.
 
 [01:15:39] Caller 16 (Don):  
-Well, this guy is a professional, and and his figures were.
+Well, this guy is a professional.
 
-[01:15:49] Art Bell:  
-All right, sir. Let me hold it a minute. Hold it, hold it, hold it. Let's let's back up a little bit. Let's go to the NBC Wall Street Journal poll yesterday, last night. All right?
+[01:15:43] Art Bell:  
+Mm.
+
+[01:15:43] Caller 16 (Don):  
+And his figures were-
+
+[01:15:48] Art Bell:  
+Well, all right, sir. Let me-
+
+[01:15:49] Caller 16 (Don):  
+His figures had Clinton ahead by about 6 points.
+
+[01:15:50] Art Bell:  
+Hold it a minute. Hold on. Hold it, hold it, hold it. Let's back up a little bit. Let's go to the NBC Wall Street Journal poll yesterday, last night. All right?
 
 [01:15:58] Caller 16 (Don):  
 Yeah.
 
 [01:15:59] Art Bell:  
-68% of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right? That's
+68% of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right?
 
 [01:16:13] Caller 16 (Don):  
-Right.
+That's right.
 
 [01:16:13] Art Bell:  
-You believe that? Do you believe?
+You believe that? Do you believe that?
 
 [01:16:17] Caller 16 (Don):  
-I believe that. Do you believe that they were up to dirty tricks?
+Do I believe that-
+
+[01:16:18] Art Bell:  
+Do you believe that-
+
+[01:16:19] Caller 16 (Don):  
+They were up for dirty tricks and-
 
 [01:16:20] Art Bell:  
-No, no, no, no, no, no. Do you believe the poll result that says almost seven out of ten believe the Democrats were up to no good? Hello.
+No, no, no, no, no, no. Do you believe the poll result that says almost 7 out of 10 believe the Democrats were up to no good? Hello?
 
 [01:16:30] Caller 16 (Don):  
-Seven out of ten Democrats were up to no good.
+7 out of 10 Democrats were up to no good?
 
 [01:16:33] Art Bell:  
-No, no, no. Seven out of ten Americans say the Democrats were up to no good. Do you believe that poll?
+No, no, no. 7 out of 10 Americans say the Democrats were up to no good. Do you believe that poll?
 
 [01:16:37] Caller 16 (Don):  
-Yeah,
+Yeah.
 
 [01:16:38] Art Bell:  
 You do. All right. The same poll says that President Clinton still leads Bob Dole by 17%. Do you believe that?
@@ -1900,13 +1936,13 @@ Art.
 Now, now on the other hand, they still favor by 17 percentage points, Bill Clinton over Bob Dole.
 
 [02:03:31] Caller 28:  
-Art, I am not going to base my hope in the future of this country on opinion polls that I have no idea how they've been determined. I am going to do everything I can to try to convince people that we need to vote Republican and conservative to turn this country around because that's what's in my heart. I'm not going to just throw my hands up and say we have no hope because there's a 17 point difference. I don't think that I don't think that's a winning strategy.
+Art, I am not going to base my hope in the future of this country on opinion polls that I have no idea how they've been determined. I am going to do everything I can to try to convince people that we need to vote Republican and conservative to turn this country around because that's what's in my heart. I'm not going to just throw my hands up and say we have no hope because there's a 17-point difference. I don't think that's a winning strategy.
 
 [02:03:57] Art Bell:  
-A 17? Well, I'm not here. I'm not a functionary of the Republican Party.
+A 17- Well, I'm not here. I'm not a functionary of the Republican Party.
 
 [02:04:02] Caller 28:  
-No, I know you aren't. I know you aren't.
+No, I know you aren't. I know you aren't. But-
 
 [02:04:04] Art Bell:  
 And if there's a candidate in the Republican Party that turns me on, then away I will go on my own. But in the meantime, I don't care what people say. I'm going to say what I think, and what I think right now is that I'm totally disgusted.

@@ -174,7 +174,7 @@ Right.
 And it got me thinking, how is it that a meteor, sometimes they do make it to the ground. Planes usually travel at 30,000 feet. Through 30,000 feet, how is it that one hasn't smashed into an airplane yet, or is it just a matter of time?
 
 [00:31:25] Art Bell:  
-Well, I'm not sure that we don't know that they have. We didn't settle Flight 800, did we? And a lot of other aircraft have gone down for unknown reasons. If it were hit by a meteorite, it would probably be catastrophic in instant, and there probably would not be record of it. Now, what he mentioned using night vision, any generation, one, two, or three, really, is an astounding amount of fun. If you can get your hands on a piece of night vision gear, looking up in the night sky will yield about a hundred. How can I put this? A hundred five thousand percent more stars than you can see with your naked eye, being light sensitive up to ninety, amplifying 99,000 times in third gen, you can imagine what you're able to see in the night sky. It is, it's just awe-inspiring. Wildcard line, you're on the air.
+Well, I'm not sure that we don't know that they have. We didn't settle Flight 800, did we? And a lot of other aircraft have gone down for unknown reasons. If it were hit by a meteorite, it would probably be catastrophic in instant, and there probably would not be record of it. Now, what he mentioned using night vision, any generation, one, two, or three, really, is an astounding amount of fun. If you can get your hands on a piece of night vision gear, looking up in the night sky will yield about a hundred- How can I put this? A hundred th- 5,000% more stars than you can see with your naked eye, being light sensitive up to ninety- amplifying 99,000 times in third gen, you can imagine what you're able to see in the night sky. It is, it's just awe-inspiring. Wildcard line, you're on the air.
 
 [00:32:23] Caller 6:  
 Hey, Art.
@@ -1586,10 +1586,22 @@ Well, they tell you that things must be proven, and they tell you that drugs. Be
 But I would think being a doctor and seeing these things around death and hearing of these hauntings and hearing, have you, for example, did you ever get to hear a patient tell a story of after they've come back from you know being arrest?
 
 [01:46:23] Tess Gerritsen:  
-I've only had one come back and say he was very peaceful that he was not afraid of dying, but that was only one. What I have had, though, was strange cases of where I did feel that ESP was involved. I had a man who was recovering. He was probably you know supposed to go home in two days, and all of a sudden he arrested. You know, he had a cardiac arrest, and 30 seconds later his family came running in crying. Nobody had called them. Nobody had. I mean, they didn't know. They thought their dad was doing fine. They had been shopping at the local shopping mall, and they just looked at each other and said, "There's something wrong with dad," and came running in. And I was never able to explain.
+I've only had one come back and say he was very peaceful that he was not afraid of dying, but that was only one. What I have had, though, was strange cases of where I did feel that ESP was involved. I had a man who was recovering. He was probably you know supposed to go home in two days, and all of a sudden he arrested. You know, he had a cardiac arrest, and 30 seconds later his family came running in crying. Nobody had called them. Nobody had. I mean, they didn't know. They thought their dad was doing fine. They had been shopping at the local shopping mall, and they just looked at each other and said, "There's something wrong with dad," and came running in. And I was never able to explain that.
 
 [01:47:04] Art Bell:  
-There's a lot of that. I of course you know because we center on this program on these sorts of things. We hear more of it than you would imagine otherwise. But boy, do we hear an awful lot of that? You're right, but that's a function, I guess, of a living human brain, or perhaps not. Perhaps the person sent no such message. Just the fact of their passing, but through what venue was that sent to them? The person who died,
+There's a lot of that. I of course you know because we center on this program on these sorts of things. We hear more of it than you would imagine otherwise.
+
+[01:47:14] Tess Gerritsen:  
+Mm-hmm.
+
+[01:47:14] Art Bell:  
+But boy, do we hear an awful lot of that. You're right, but that's a function, I guess, of a living human brain, or perhaps not. Perhaps the person sent no such message. Just the fact of their passing.
+
+[01:47:32] Tess Gerritsen:  
+Mm-hmm.
+
+[01:47:33] Art Bell:  
+But through what venue was that sent to them? The person who died?
 
 [01:47:39] Tess Gerritsen:  
 Or is it ESP or is it telepathy? I don't know, but the family knew, and you know, you're talking to a skeptic, and that that was one of those things that just made me stop cold and think, what the hell is going on here? So I certainly have had experiences. It hasn't made me less a skeptic, but it has made me wonder about you know, maybe I'm not entirely correct about my view of life either.
