@@ -1028,7 +1028,7 @@ Right, and so again, people are worried about a nation's developing missile tech
 I'm worried. I wouldn't have thought that something that small would have yielded that kind of yield. So, did you have any idea how many we made, how many they made, how many are hanging around somewhere?
 
 [02:05:02] Michio Kaku:  
-Well, at the height of the Cold War, both Russia and the United States made on the order of about 30,000 nuclear weapons apiece. So total, at one point, approached about sixty thousand.
+Well, at the height of the Cold War, both Russia and the United States made on the order of about 30,000 nuclear weapons apiece. So total, at one point, approached about 60,000.
 
 [02:05:16] Art Bell:  
 Uh-huh.
