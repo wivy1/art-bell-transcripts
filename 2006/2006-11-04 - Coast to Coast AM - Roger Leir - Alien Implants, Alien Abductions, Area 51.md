@@ -884,7 +884,7 @@ Then we used a radio frequency detector, and I wish you'd have been there becaus
 Wait a minute! Wait a minute! Wait a minute! Please start again.
 
 [01:35:41] Roger Leir:  
-Three zero point zero one two seven three two megahertz.
+30.012732 megahertz.
 
 [01:35:51] Art Bell:  
 Wow! So just barely above 30 MHz. My,

@@ -1076,7 +1076,7 @@ Sure.
 And it is a it's a bastard child of the SETI program. SETI is a big has a vested interest and is almost wedded to the idea of radio signals, and that's not the way to transmit lots of information across intergalactic distances.
 
 [01:49:06] Art Bell:  
-Well, I think they have been pretty well stuck in the two gigahertz to four gigahertz range. Generally, it's thought around twenty-one hundred, two point one gig, somewhere in there. I forget where they thought it would be the most logical frequency that could be heard from another distant galaxy or whatever planet.
+Well, I think they have been pretty well stuck in the two gigahertz to four gigahertz range. Generally, it's thought around twenty-one hundred, 2.1 gig, somewhere in there. I forget where they thought it would be the most logical frequency that could be heard from another distant galaxy or whatever planet.
 
 [01:49:27] Ed Dames:  
 But it's not logical at all, and we're going to have to get smarter in order to have contact. Because who wants to communicate with a race that's dumb? And the SETI program, the way it exists now, if it keeps on looking in the radio band, that's a dumb thing to do. Essentially, what we used, what we did in Psi Tech, was to look over the years at what was being used as beacons out there, and what's being used are lasers. Optical lasers. If you pulse a laser, you're getting something that flashes brighter than the very star system that it comes from in many ways, and that can be seen. It could be detected particularly easy by instruments because you don't have the scintillation problem. It's a straight shot line of sight.

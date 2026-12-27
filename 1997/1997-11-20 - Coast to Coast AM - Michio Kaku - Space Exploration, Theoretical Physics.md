@@ -152,7 +152,7 @@ My oh, absolutely. My audience will understand because I advertise a spread spec
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:22:07] Art Bell:  
-Now back to Dr. Kaku. Dr. So there you go. Spread spectrum technology, and if the noise floor, say at one point two gigs or four gigs or you know what movie Contact, whatever, wherever we're looking, if the noise floor was just slightly higher in a certain spectrum, we'd never even notice.
+Now back to Dr. Kaku. Dr. So there you go. Spread spectrum technology, and if the noise floor, say at 1.2 gigs or 4 gigs or you know what movie Contact, whatever, wherever we're looking, if the noise floor was just slightly higher in a certain spectrum, we'd never even notice.
 
 [00:22:32] Michio Kaku:  
 That's right. You know, in the movie Contact, the assumption was made that alien life in outer space is going to be pretty much like us. They use the same crude code system that we use, and they're going to be not that much different from us in terms of communication. Well, that's silly, because when you communicate between stars, you get a lot of interference, a lot of noise, a lot of static.

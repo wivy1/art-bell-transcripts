@@ -2214,7 +2214,7 @@ Well, maybe not.
 There's got to be such a big difference.
 
 [02:21:34] Dannion Brinkley:  
-Well, it is a big difference. But you, there are times like now with Compassion in Action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, Art. You know, twenty-seven thousand hours, my people put in, in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
+Well, it is a big difference. But you, there are times like now with Compassion in Action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, Art. You know, twenty-seven thousand hours, my people put in, in VAs and places across America. That's 27,130.3 documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
 
 [02:22:20] Art Bell:  
 I understand. You hear the passion about all this, folks. What- again, I'm- well, I want to ask you, Dan. What is your current condition? How are your blood levels?

@@ -3453,7 +3453,7 @@ No, no, no, no, no. Well, maybe in an artistic format later after the date that 
 What frequency are you on?
 
 [02:55:50] Caller 22 (Phil):  
-We're on ninety six point three FM.
+We're on 96.3 FM.
 
 [02:55:52] Art Bell:  
 Ninety six point

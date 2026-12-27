@@ -2107,7 +2107,7 @@ Okay, I'm about 25 miles east of Cleveland, Ohio, located right along the lakesh
 Ah, all right. And I take it you heard it on which frequency?
 
 [02:22:57] Caller 12:  
-I was able to copy it on the six point nine nine zero frequency.
+I was able to copy it on the 6.990 frequency.
 
 [02:23:02] Art Bell:  
 And how strong?

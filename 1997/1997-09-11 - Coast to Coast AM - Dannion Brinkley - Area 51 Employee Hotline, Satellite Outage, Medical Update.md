@@ -857,7 +857,7 @@ Oh no, they knew the outcome. You know, you can use primitive computer projectio
 Why?
 
 [00:56:37] Caller 1 (Steve):  
-To duplicate a precise same event that happened three times nineteen point five centuries earlier on Atlantis.
+To duplicate a precise same event that happened three times 19.5 centuries earlier on Atlantis.
 
 [00:56:48] Art Bell:  
 Atlantis.

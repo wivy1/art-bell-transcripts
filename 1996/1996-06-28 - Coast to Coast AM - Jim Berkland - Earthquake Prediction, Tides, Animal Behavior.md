@@ -2903,7 +2903,7 @@ And
 It's and it's like Plato talked about the hull of the sphere, which is a dodecahedron. Well, I believe in
 
 [02:44:32] Jim Berkland:  
-Hoagland's nineteen point five degrees. There's no getting around it.
+Hoagland's 19.5 degrees. There's no getting around it.
 
 [02:44:35] Caller 17 (James):  
 Yes.

@@ -4156,7 +4156,7 @@ This is Don in Pardon me, Cahokia, Illinois.
 Yes, sir.
 
 [03:24:25] Caller 66 (Don):  
-And I just wanted to call a couple quick items. You might know that the Goddard Amateur Radio Club rebroadcast the show broadcast, and they're currently on seven point one eight five on forty meters.
+And I just wanted to call a couple quick items. You might know that the Goddard Amateur Radio Club rebroadcast the show broadcast, and they're currently on 7.185 on 40 meters.
 
 [03:24:41] Art Bell:  
 Very good. You can also hear them generally on VHF and UHF frequencies as well.

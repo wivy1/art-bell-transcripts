@@ -2125,7 +2125,7 @@ That the faint signals are coming from around the planet. By the way, I was look
 Oh yes.
 
 [02:47:36] Richard C. Hoagland:  
-So if you want, if you're an amateur radio astronomer, you can find everything you ever wanted to know about this VHF. I'm sorry, UHF relay, including the downlink frequency, which is four thirty seven point one megahertz.
+So if you want, if you're an amateur radio astronomer, you can find everything you ever wanted to know about this VHF. I'm sorry, UHF relay, including the downlink frequency, which is 437.1 megahertz.
 
 [02:47:48] Art Bell:  
 Four thirty seven point one. Oh yes, that's different.

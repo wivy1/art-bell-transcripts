@@ -288,7 +288,7 @@ Well, you remember Jack Coles?
 Yes.
 
 [00:24:35] Jim Berkland:  
-He sent me a letter, which I received on the eighth of October. He said, "Jim, he's really worried about a quake between the ninth and the fourteenth." Now, if he had had my eight-day window, he had been the ninth through the seventeenth. He said, “There's going to be a six to a seven plus east of him around latitude 35, longitude one twenty one.” Well, this quake was at latitude thirty four point six, longitude one sixteen point three. So he was right on for direction and magnitude. He was only two days off on the timing.
+He sent me a letter, which I received on the eighth of October. He said, "Jim, he's really worried about a quake between the ninth and the fourteenth." Now, if he had had my eight-day window, he had been the ninth through the seventeenth. He said, “There's going to be a six to a seven plus east of him around latitude 35, longitude one twenty one.” Well, this quake was at latitude 34.6, longitude 116.3. So he was right on for direction and magnitude. He was only two days off on the timing.
 
 [00:25:05] Art Bell:  
 And on what did he conclude that?

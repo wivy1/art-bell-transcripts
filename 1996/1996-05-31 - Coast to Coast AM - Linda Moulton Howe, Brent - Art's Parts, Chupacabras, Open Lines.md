@@ -176,7 +176,7 @@ One point six.
 One point six. All right.
 
 [00:16:46] Linda Moulton Howe:  
-One point six times more dense.
+1.6 times more dense.
 
 [00:16:48] Art Bell:  
 All right. Well, that's crazy. Yeah.
@@ -215,7 +215,7 @@ The hard well, actually the hardness is off.
 It's
 
 [00:22:04] Art Bell:  
-Right. The density is off, and the weight is off, and not by a small amount, but by one point six times. Six times. So, so that's that's crazy. And now that we've looked inside of it, it's even crazier. It just
+Right. The density is off, and the weight is off, and not by a small amount, but by 1.6 times. Six times. So, so that's that's crazy. And now that we've looked inside of it, it's even crazier. It just
 
 [00:22:21] Linda Moulton Howe:  
 That's right.
