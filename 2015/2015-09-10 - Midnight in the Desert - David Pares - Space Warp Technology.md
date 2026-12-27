@@ -1293,7 +1293,7 @@ Yeah.
 A lot of thinking before it, right?
 
 [02:07:13] David Pares:  
-No, yeah, about four nine years before that as well. You know, I mean, it's been ever ongoing since 16 years old. You know, picked it up, let it down. You know, I you know at that time I didn't have enough knowledge to I comprehended what I saw, but I didn't have enough technical knowledge on how do I turn that into something.
+No, yeah, about four- uh, nine years before that as well. You know, I mean, it's been ever ongoing since 16 years old. You know, picked it up, let it down. You know, I you know at that time I didn't have enough knowledge to I comprehended what I saw, but I didn't have enough technical knowledge on how do I turn that into something.
 
 [02:07:35] Art Bell:  
 So it was really these aircraft anomalies that gave you the push.

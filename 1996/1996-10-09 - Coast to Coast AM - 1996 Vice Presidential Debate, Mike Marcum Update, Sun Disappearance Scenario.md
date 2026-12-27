@@ -309,7 +309,7 @@ Or a note. What I heard was there was a note saying, "Call nine one one."
 Yeah.
 
 [00:39:03] Caller 5:  
-And there's a telephone right there.
+Yeah, and there's a telephone right there.
 
 [00:39:04] Art Bell:  
 Yeah.
