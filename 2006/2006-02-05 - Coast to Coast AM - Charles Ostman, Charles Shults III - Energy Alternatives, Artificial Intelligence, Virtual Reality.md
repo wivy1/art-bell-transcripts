@@ -698,7 +698,13 @@ Well, yes, we did. We will, and the way we will see that is as the systems becom
 Which of the paths do you favor, the hardware and the computers ultimately, or do you think the biological road is the place we're going to find nirvana in AI?
 
 [00:50:03] Charles Shults III:  
-The biological road is where we're going to learn everything we need to know upfront, and then from there, it's going to proceed in silicon and software very, very rapidly. That's my feeling, and genetic algorithms are the key. Those are those self-growing, self-learning bits of software that are a lot of fun to play with, and you learn amazing things from. And that's going to be really, very, very crucial to our development of true artificial intelligence.
+Well, the biological road is where we're going to learn everything we need to know upfront.
+
+[00:50:07] Art Bell:  
+Huh.
+
+[00:50:07] Charles Shults III:  
+And then from there, it's going to proceed in silicon and software very, very rapidly. That's my feeling, and genetic algorithms are the key. Those are those self-growing, self-learning bits of software that are a lot of fun to play with, and you learn amazing things from. And that's going to be really, very, very crucial to our development of true artificial intelligence.
 
 [00:50:25] Art Bell:  
 But kind of like constructing an airplane, you think we will only sort of look at the bird and the aerodynamics, and you know, figure it out.
@@ -707,7 +713,7 @@ But kind of like constructing an airplane, you think we will only sort of look a
 Well, at first, yes, we're going to have models like that. But then people are going to wonder what happens when we let the computer evolve its own structure of evolved network.
 
 [00:50:42] Art Bell:  
-Well, that's about the next question I was going to ask, and in fact, that's what we were talking about. Are we sure that once we go down the road and the evolution begins, perhaps a fast evolution, that the evolution is going to be pleasing to us in the end, will we have control?
+Well, that's about the next question I was going to ask, and in fact, that's what we were talking about. Are we sure that once we go down the road and the evolution begins, perhaps a fast evolution, that the evolution is going to be pleasing to us in the end? Will we have control?
 
 [00:51:02] Charles Shults III:  
 We'll only be able to control the selection parameters or how it proceeds very early on, and that's the scary part. When you get to a certain point, it snowballs, and you're no longer in control of the process. I think that it would be very, very wise to proceed carefully in the beginning, because after a certain point, it's going to reach its own critical mass, and we won't have control over the process.

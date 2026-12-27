@@ -744,55 +744,73 @@ I have looked a little through. I'll look some more, but I just want to thank yo
 [01:00:06] Art Bell:  
 All right, sir. Thank you very much. We'll have to see how that works out. But I laughed and laughed and laughed. I mean, of all ideas, can you imagine doing Midnight in the Desert from six in the morning till six at night in Los Angeles? There are going to be. I don't want to make predictions. Anyway, we I know we picked four pretty good shows. That's what it'll take is four shows. It's going to be wild. In a what I think Los Angeles is the nation's second radio market. The way it works is New York, hey hey hey WABC. New York is number one, and Los Angeles is the second radio market, and Chicago is the third radio market. Let's go to Cincinnati on the phone. Hello.
 
-[01:01:03] Caller 10 (Alicia Roswell):  
+[01:01:03] Caller 10 (Alicia):  
 Hello.
 
 [01:01:04] Art Bell:  
 Hi.
 
-[01:01:06] Caller 10 (Alicia Roswell):  
+[01:01:06] Caller 10 (Alicia):  
 Not actually Cincinnati.
 
 [01:01:08] Art Bell:  
 Well, I you know all I can go by is what it says on my phone. It says Cincinnati on my phone. I'm sorry.
 
-[01:01:15] Caller 10 (Alicia Roswell):  
-It no, it's not your fault. This is Alicia Roswell. First of all, I am actually currently in Cottonwood, Arizona, but I live in Phoenix now. Just haven't changed the phone. Well,
+[01:01:15] Caller 10 (Alicia):  
+No, it's not your fault. This is Alicia. Roswells, first of all.
+
+[01:01:21] Art Bell:  
+Thank you.
+
+[01:01:21] Caller 10 (Alicia):  
+I am actually currently in Cottonwood, Arizona, but I live in Phoenix now. Just haven't changed the phone.
 
 [01:01:27] Art Bell:  
-No, wait a minute. Then why? At what point were you in Cincinnati?
+Well, no, no, wait a minute. Then why? At what point were you in Cincinnati?
 
-[01:01:32] Caller 10 (Alicia Roswell):  
+[01:01:32] Caller 10 (Alicia):  
 A very long time. That's why the phone still has the five one three.
 
 [01:01:36] Art Bell:  
 Wow! All right.
 
-[01:01:38] Caller 10 (Alicia Roswell):  
+[01:01:38] Caller 10 (Alicia):  
 Now in Phoenix, home of the lights, much more exciting. So I want to say that first of all, I have to say hi to Byte Nine and to my husband who is sitting next to me, who is your biggest fan. He is the he's a ham radio operator, just like you.
 
 [01:01:56] Art Bell:  
 All right.
 
-[01:01:57] Caller 10 (Alicia Roswell):  
+[01:01:57] Caller 10 (Alicia):  
 He is the reason I'm listening to your show.
 
 [01:01:59] Art Bell:  
-Well, then you obviously have good taste. You married an amateur radio operator. So
+Well, then you obviously have good taste. You married an amateur radio operator.
 
-[01:02:02] Caller 10 (Alicia Roswell):  
-I want to say this: I am not a longtime listener. I am a new listener, all because of him. And this relates to my story. I want to talk about ghosts.
+[01:02:02] Caller 10 (Alicia):  
+Yes.
+
+[01:02:02] Art Bell:  
+Mm-hmm.
+
+[01:02:04] Caller 10 (Alicia):  
+So I want to say this: I am not a longtime listener. I am a new listener, all because of him. And this relates to my story. I want to talk about ghosts.
 
 [01:02:13] Art Bell:  
 Okay.
 
-[01:02:15] Caller 10 (Alicia Roswell):  
-I feel like listening to the show has kind of opened my mind. I was a skeptic for a very long time, and what's been happening is I'm having these dreams that are very vivid, where I can walk through a wall, and I can feel every bit of it. Really. It takes all the energy I have, and I know that I come across a wall, and I think I've got to get to the other side, and I feel myself going through this wall. It's like the most concentration you can possibly have, and so I'm wondering, just kind of throwing it out to the listeners: Is it an experience from the past? Is it an experience from the future? Is it out of body? I It's just it's the weirdest, most real thing that I've ever felt. And I know you've talked about some sleep issues before, and I have sleep paralysis and some of the other things, but this is something I feel like other people might have some wisdom on, and I just wanted to kind of throw it out there.
+[01:02:15] Caller 10 (Alicia):  
+I feel like listening to the show has kind of opened my mind. I was a skeptic for a very long time, and what's been happening is I'm having these dreams that are very vivid, where I can walk through a wall, and I can feel every bit of it.
+
+[01:02:28] Art Bell:  
+Really?
+
+[01:02:28] Caller 10 (Alicia):  
+It takes all the energy I have, and I know that I come across a wall, and I think I've got to get to the other side, and I feel myself going through this wall. It's like the most concentration you can possibly have, and so I'm wondering, just kind of throwing it out to the listeners: Is it an experience from the past? Is it an experience from the future? Is it out of body? I It's just it's the weirdest, most real thing that I've ever felt. And I know you've talked about some sleep issues before, and I have sleep paralysis and some of the other things, but this is something I feel like other people might have some wisdom on, and I just wanted to kind of throw it out there.
 
 [01:03:05] Art Bell:  
 Well, I appreciate you're doing that, and you haven't heard about this Walmart restroom thing, right?
 
-[01:03:11] Caller 10 (Alicia Roswell):  
+[01:03:11] Caller 10 (Alicia):  
 Well, I've been hearing a little,
 
 [01:03:12] Art Bell:  
@@ -2218,7 +2236,13 @@ Hey, Proper Tea here. Just want to tell you, Faraday cage, solar power, wind pow
 Thanks. Bye. Hello. You're on the air.
 
 [02:19:31] Caller 32:  
-Hello, Art Roswells. Thank you. Yeah, hi. My call sign is AJ6.
+Hello, Art. Roswells.
+
+[02:19:33] Art Bell:  
+Thank you.
+
+[02:19:34] Caller 32:  
+Yeah, hi. My call sign is AJ6.
 
 [02:19:36] Art Bell:  
 No, no, no, no, no! Don't give your call on the air.

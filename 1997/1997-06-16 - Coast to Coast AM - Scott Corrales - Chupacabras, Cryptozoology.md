@@ -1030,8 +1030,17 @@ Okay.
 [01:32:35] Caller 5:  
 Where in the United States has these been sighted? Have these been sighted? I mean, as far as up, you know, how far up have they been sighted in the United States?
 
-[01:32:45] Art Bell:  
-That's a very good question. When you say, well, let's qualify that. What do you mean by that? Chupacabras. Chupacabras. Chupacabras. All right.
+[01:32:45] Scott Corrales:  
+That's a very good question.
+
+[01:32:46] Art Bell:  
+When you say, well, let's qualify "they." What do you mean by "they"? Chupacabras?
+
+[01:32:49] Caller 5:  
+Chupacabras, yeah.
+
+[01:32:50] Art Bell:  
+Chupacabras. All right.
 
 [01:32:51] Scott Corrales:  
 Right. I thought that was going to be easy, but for the caller meant. They started having the mutilations, then the Hialeah area.

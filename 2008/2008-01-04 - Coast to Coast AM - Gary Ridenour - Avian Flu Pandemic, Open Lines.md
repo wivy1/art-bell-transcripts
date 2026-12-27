@@ -1658,10 +1658,16 @@ Yeah, on this high radio station. Good morning, Art and Gary. Hi. What is the di
 Hold it. One at a time. One time. One at a time. Go ahead, Doctor.
 
 [02:17:38] Gary C. Ridenour:  
-Okay. An epidemic is more localized. Okay, like let's say it's. We'll make it simple. It's inside of a like a country. Okay, or it may be just in a contained in a town or something like that. A pandemic is something where the infection is through the entire world. Okay, it's everyone's been hit by it, and the
+Okay. An epidemic is more localized. Okay, like let's say it's. We'll make it simple. It's inside of a like a country. Okay, or it may be just in a contained in a town or something like that. A pandemic is something where the infection is through the entire world. Okay, it's everyone's been hit by it, and-
 
-[02:18:03] Caller 22 (Ray):  
-Big difference. Can this could the Illuminati be using this as a means of reducing the population to 500 million, as supposedly supposed?
+[02:18:02] Caller 22 (Ray):  
+Okay.
+
+[02:18:02] Gary C. Ridenour:  
+That's the big difference.
+
+[02:18:05] Caller 22 (Ray):  
+Can this could the Illuminati be using this as a means of reducing the population to 500 million, as supposedly supposed?
 
 [02:18:13] Art Bell:  
 Okay, he's asking about conspiracy theories and people who might be doing this intentionally, Doctor.
@@ -1685,13 +1691,19 @@ You know, mutual assured destruction.
 That's right. To Tony in Wisconsin, you're on the air with Dr. Ridenour. Hi.
 
 [02:19:01] Caller 23 (Tony):  
-Hey, dear Lord Dart, how you?
+Hey, dear Lord Art, how you?
 
 [02:19:03] Art Bell:  
 Just great, sir. Thank you.
 
 [02:19:05] Caller 23 (Tony):  
-And Dr. Ridenour, how are you? How you doing? Good. Thank you for bringing this program to us.
+And Dr. Ridenour.
+
+[02:19:07] Gary C. Ridenour:  
+How are you? How you doing?
+
+[02:19:09] Caller 23 (Tony):  
+Good. Thank you for bringing this program to us.
 
 [02:19:14] Art Bell:  
 You're very welcome. Do you have a question?

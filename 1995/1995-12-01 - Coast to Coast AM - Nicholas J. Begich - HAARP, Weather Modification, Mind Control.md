@@ -844,10 +844,22 @@ You know, that's again the person that I got the information from on how to link
 All right, that would be important. From Alaska, right up there by you, 75 miles north of HAARP, is this is what is this why we have only three or four inches of snow here? Normally, we've got five or ten feet by now. Lee from Summit Lake, Alaska.
 
 [01:37:56] Nicholas J. Begich:  
-You know that that's come up because here in Anchorage, we're dealing with about an inch of snow, but really cold temperatures, and that is unusual. Again, in this specific case, I don't think so. I don't think it's directly related to HAARP because it's been on intermittently, and I just don't think so. But you know, is it is it creating a worsening or is it enhancing an already a naturally occurring weather pattern that could very well be?
+You know that that's come up because here in Anchorage, we're dealing with about an inch of snow, but really cold temperatures, and that is unusual. Again, in this specific case, I don't think so. I don't think it's directly related to HAARP because it's been on intermittently, and I just don't think so. But you know, is it is it creating a worsening or is it enhancing an already a naturally occurring weather pattern?
+
+[01:38:23] Art Bell:  
+Maybe.
+
+[01:38:23] Nicholas J. Begich:  
+That could very well be.
 
 [01:38:24] Art Bell:  
-All right, west of the Rockies, you're on the air with Dr. Nick Begich. Where are you calling from, please? Seattle. Seattle, yes, sir.
+All right, west of the Rockies, you're on the air with Dr. Nick Begich. Where are you calling from, please?
+
+[01:38:29] Caller 2:  
+Seattle.
+
+[01:38:29] Art Bell:  
+Seattle, yes, sir.
 
 [01:38:30] Caller 2:  
 Hi, I happened to see an article with it back in the '70s in a kind of a tabloid magazine. It kind of had some different things, but it mentioned geophysical warfare, and they first observed some stuff in whether Southern Germany where that people had naturally become affected by the weather or the electromagnetic field around in the area. Has there been any research as to the various types of behaviors that can be caused by EMF?
