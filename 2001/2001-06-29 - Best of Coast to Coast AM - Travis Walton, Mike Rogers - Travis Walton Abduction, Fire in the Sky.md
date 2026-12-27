@@ -2287,7 +2287,7 @@ It was-it seemed hot. I was having trouble breathing. I was struggling to catch 
 And what kind of object across your chest?
 
 [02:20:35] Travis Walton:  
-Well, it was just a- I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general curvature of my chest. But as soon as I saw these, these the faces of these things, I just flipped out and I jumped up. Or jumped is kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back.
+Well, it was just a- I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest. But as soon as I saw these, these the faces of these things, I just flipped out and I jumped up. Or jumped is kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back.
 
 [02:21:09] Art Bell:  
 Uh-huh.

@@ -441,7 +441,7 @@ But because it has no real, there's no way to judge its dimensions. I could only
 Which you would guess to be what?
 
 [00:34:05] Steve Cattola:  
-Well, the way I described it is more in degrees of elevation. I'm a sort of amateur astronomer, you know, so I kind of think about the sky in terms of how many degrees from horizontal upward do I look? And so it was up about oh maybe 20 to 25 degrees vertically above the ground. So if the distance that I was guessing it at to be you know, six, seven miles, maybe some, something like that.
+Well, the way I described it is more in degrees of elevation. I'm a sort of amateur astronomer, you know, so I kind of think about the sky in terms of how many degrees from horizontal upward do I look? And so it was up about oh maybe 20 to 25 degrees vertically above the ground. So if the distance that I was guessing it at to be you know, 6, 7 miles, maybe some, something like that.
 
 [00:34:35] Art Bell:  
 Okay.

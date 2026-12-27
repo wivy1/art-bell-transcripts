@@ -1756,7 +1756,7 @@ Yeah. Well, anyways, I was talking to my dad who works for the Ministry of Highw
 The Ministry of Highways.
 
 [01:44:35] Caller 23 (Christopher):  
-Yes. And he was saying what they do is they put gravel underneath the pavement. He was saying they put about two, three feet of gravel under the pavement.
+Yes. And he was saying what they do is they put gravel underneath the pavement. He was saying they put about 2, 3 feet of gravel under the pavement.
 
 [01:44:46] Art Bell:  
 Right.

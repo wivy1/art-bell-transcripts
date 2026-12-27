@@ -1196,7 +1196,7 @@ You're right.
 They're building the dikes higher and higher. How much of a change would have to occur for, you know, the water levels to get to be an untenable level where the dikes aren't maintainable?
 
 [01:59:28] Paul Mayewski:  
-The last time the climate was approaching as warm as we think it will approach in the next couple of hundred years was about 100,000 years ago in our previous warm cycle. There was actually slightly, may have been a slightly warmer time, and it's possible that sea level was four or five or six feet higher than it is right now.
+The last time the climate was approaching as warm as we think it will approach in the next couple of hundred years was about 100,000 years ago in our previous warm cycle. There was actually slightly, may have been a slightly warmer time, and it's possible that sea level was 4 or 5 or 6 feet higher than it is right now.
 
 [01:59:48] Art Bell:  
 Holy mackerel! That's very high.

@@ -712,7 +712,7 @@ And I've heard some other stories like this anyway. So it gets to land. It is ru
 Oh.
 
 [00:57:37] Caller 11:  
-And he says, unfortunately, they just couldn't get it. All their lamps have been knocked off, but there was moonlight enough where they could see it. They said it was you know maybe four or five feet high. It appeared to have legs of some sort. It goes climbing up the tree, so they're just like, we got to see what this thing is. So two of them take off, start climbing up the tree.
+And he says, unfortunately, they just couldn't get it. All their lamps have been knocked off, but there was moonlight enough where they could see it. They said it was you know maybe 4 or 5 feet high. It appeared to have legs of some sort. It goes climbing up the tree, so they're just like, we got to see what this thing is. So two of them take off, start climbing up the tree.
 
 [00:57:57] Art Bell:  
 See, that's where your story begins to get possibly unrealistic. I mean, there's no way in hell that I'd climb a tree where there was a monster. Well, why would anybody climb a tree where there's a monster? A known monster.

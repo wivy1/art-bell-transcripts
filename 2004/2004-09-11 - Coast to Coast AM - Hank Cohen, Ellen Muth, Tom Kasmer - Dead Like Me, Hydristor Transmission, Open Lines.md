@@ -2202,7 +2202,7 @@ Well, I was wondering, has anybody reported any UFO sightings by the I-80 corrid
 Now you see, I know you're not just asking that out of the blue, so it must mean that you saw something.
 
 [02:04:54] Caller 15 (Chad):  
-Well, yeah, me and my stepson, we team drive, and we were heading westbound, right past Lincoln, and I was looking in the sky, and the sun was setting. Couldn't see the sun, but it was still pretty bright out. But there was three really, really bright objects. Probably about five, six miles out from us, heading out west, and they were just like really bright lights. I mean, they weren't too big, but they were spread out over probably about a mile area, and there was three of them, and they were in like a triangle shaped formation, but they were so far out you could see it, and they were stationary.
+Well, yeah, me and my stepson, we team drive, and we were heading westbound, right past Lincoln, and I was looking in the sky, and the sun was setting. Couldn't see the sun, but it was still pretty bright out. But there was three really, really bright objects. Probably about 5, 6 miles out from us, heading out west, and they were just like really bright lights. I mean, they weren't too big, but they were spread out over probably about a mile area, and there was three of them, and they were in like a triangle shaped formation, but they were so far out you could see it, and they were stationary.
 
 [02:05:39] Art Bell:  
 What do you think you saw, Chad?

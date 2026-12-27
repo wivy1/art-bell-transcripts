@@ -1596,10 +1596,10 @@ And then there was another gentleman that came on, and he said, down in Australi
 That's right. That you have lizards in Australia that look just like dinosaurs.
 
 [02:18:42] Stan Deyo:  
-We do. Tell you what, you want one to kind of run up your leg. They're big fellows, four, five, six foot long.
+We do. Tell you what, you want one to kind of run up your leg. They're big fellows, 4, 5, 6 foot long.
 
 [02:18:51] Art Bell:  
-Are they? Oh my God, four or five or six feet long. Hey, that is a dinosaur.
+Are they? Oh my God, 4 or 5 or 6 feet long. Hey, that is a dinosaur.
 
 [02:18:58] Caller 2 (Jessica):  
 No kidding.

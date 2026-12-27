@@ -2833,7 +2833,7 @@ It's like, oh my God, what was that?
 Uh-huh.
 
 [02:20:06] William Buhlman:  
-Many people, including myself, feel strongly that that was the rapid reintegration of the astral body with the physical body, and it's because as you fall asleep, there's a natural separation that occurs, and it's not like I'm not saying that the you were floating up at the ceiling. You may have been on out of sync, maybe two, three inches from your physical body.
+Many people, including myself, feel strongly that that was the rapid reintegration of the astral body with the physical body, and it's because as you fall asleep, there's a natural separation that occurs, and it's not like I'm not saying that the you were floating up at the ceiling. You may have been on out of sync, maybe 2, 3 inches from your physical body.
 
 [02:20:29] Art Bell:  
 Yes, and I've also had the others. That is the dropping thing, and I'm sure a whole lot of people in the audience have had that. But you go like that, and you wake yourself up, and you were dropping.

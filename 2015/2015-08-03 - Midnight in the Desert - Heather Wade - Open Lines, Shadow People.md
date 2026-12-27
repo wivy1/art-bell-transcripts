@@ -41,7 +41,7 @@ Hey, Art, it's interesting that you brought up the shadow people.
 Yeah.
 
 [00:22:58] Caller 1 (Trey):  
-About two or three months ago, I was sitting outside smoking on my porch, typing on BellGab as usual, and I looked across myself, across the parking lot, and saw what looked like maybe a seven or eight foot tall shadow of a person, just sort of like melded into the ground.
+About two or three months ago, I was sitting outside smoking on my porch, typing on BellGab as usual, and I looked across myself, across the parking lot, and saw what looked like maybe a 7 or 8 foot tall shadow of a person, just sort of like melded into the ground.
 
 [00:23:16] Art Bell:  
 Yeah.

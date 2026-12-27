@@ -1958,7 +1958,7 @@ It's very flooded. It's intensely flooded. There's like foot and a half or somet
 Oh my god.
 
 [02:56:09] Caller 24 (Aileen):  
-But it's it. I guess it's expecting to be like one to three more inches. Let everyone know it's really nuts around here.
+But it's it. I guess it's expecting to be like 1 to 3 more inches. Let everyone know it's really nuts around here.
 
 [02:56:17] Art Bell:  
 Yeah, I've been watching the reports about the Bay Area, and it's calling for really heavy rain. It looks like throughout the rest of the week, nearly as I can tell.

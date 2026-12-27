@@ -671,7 +671,7 @@ This is true, and I have the feeling that in the near future we may not honor th
 Yeah. How wide a beam width would something like that have at the ground level?
 
 [01:03:36] Charles Shults III:  
-Well, at the ground level, the beam could probably be three or four or five miles wide, and that would mean that the power density would be well below any danger levels. By making it diffuse and spread out, and making your collector very large, there's never any chance of anything passing through the beam encountering more than a slight warming that you'd get like you'd standing out in the sunshine.
+Well, at the ground level, the beam could probably be 3 or 4 or 5 miles wide, and that would mean that the power density would be well below any danger levels. By making it diffuse and spread out, and making your collector very large, there's never any chance of anything passing through the beam encountering more than a slight warming that you'd get like you'd standing out in the sunshine.
 
 [01:03:57] Art Bell:  
 Well, that slight warming, of course, is, that's you-

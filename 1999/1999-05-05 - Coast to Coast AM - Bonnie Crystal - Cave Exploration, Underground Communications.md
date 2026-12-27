@@ -1699,7 +1699,7 @@ Well, there has to be food for that 20-pound lizard.
 That's true.
 
 [02:01:27] Bonnie Crystal:  
-In this particular case, where we found this, there was a lot of fish, blind fish, rather small, maybe only about two, three inches long.
+In this particular case, where we found this, there was a lot of fish, blind fish, rather small, maybe only about 2, 3 inches long.
 
 [02:01:39] Art Bell:  
 But nourishment.

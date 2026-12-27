@@ -3011,7 +3011,7 @@ I was leaving my girlfriend's house. It was probably about 2:30 in the morning. 
 Mm-hmm.
 
 [02:26:56] Caller 30:  
-And I left her house in the middle of a snowstorm. There were no other cars on the road. There was a good five, six inches of snow just blanketing everything. And I was driving very slowly obvious reasons.
+And I left her house in the middle of a snowstorm. There were no other cars on the road. There was a good 5, 6 inches of snow just blanketing everything. And I was driving very slowly obvious reasons.
 
 [02:27:11] Art Bell:  
 Sure.

@@ -1464,7 +1464,7 @@ Or it really should have been. And I just want to tell you one cat story. I know
 Right?
 
 [01:51:35] Caller 17 (Michael):  
-And my wife and I were in the family room, and all of a sudden we heard this god awful racket. If you can imagine somebody just bouncing this cage around the kitchen. I jumped up off the couch. The cat's on the cage. The cage is coming off the ground five or six inches, bouncing straight up and down.
+And my wife and I were in the family room, and all of a sudden we heard this god awful racket. If you can imagine somebody just bouncing this cage around the kitchen. I jumped up off the couch. The cat's on the cage. The cage is coming off the ground 5 or 6 inches, bouncing straight up and down.
 
 [01:51:59] Art Bell:  
 Really not good.

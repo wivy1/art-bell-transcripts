@@ -391,7 +391,7 @@ It used to be.
 Well, okay, yeah, used to be is right because I guess we just we need more instruments, different instruments.
 
 [00:38:00] Ramon E. Lopez:  
-Well, the thing is that, yeah, the flare on November 4th did actually saturate the detectors, and they had to try to figure it out from other means, just really how big it was, and you're correct. It was they've settled on X28. The way that they classify flares is by how much power there is, how many watts per square meter in a certain range of X-ray wavelengths from one to eight angstroms.
+Well, the thing is that, yeah, the flare on November 4th did actually saturate the detectors, and they had to try to figure it out from other means, just really how big it was, and you're correct. It was they've settled on X28. The way that they classify flares is by how much power there is, how many watts per square meter in a certain range of X-ray wavelengths from 1 to 8 angstroms.
 
 [00:38:31] Art Bell:  
 Yes,

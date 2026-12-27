@@ -1859,7 +1859,7 @@ And you have to use parts from a generator where the energy goes through. You ha
 Wow, it sounds like you really did build this. Do you have this diagrammed?
 
 [02:14:52] Caller 38 (Spirit Walker):  
-Yeah, I do. I was thinking about sending you my book because I'm getting older now, and I'm trying to figure out what to do with all my books because I have a book probably about four or five inches thick, full of stuff that probably people should have.
+Yeah, I do. I was thinking about sending you my book because I'm getting older now, and I'm trying to figure out what to do with all my books because I have a book probably about 4 or 5 inches thick, full of stuff that probably people should have.
 
 [02:15:08] Art Bell:  
 Can I ask where you have traveled, or when you have to when you have traveled?

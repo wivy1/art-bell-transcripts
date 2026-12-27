@@ -2975,7 +2975,7 @@ It was. It was. It was. It was like a camera flash. It seemed like it was just a
 Well, Canada right now is in the middle of-
 
 [03:18:49] Caller 20 (Joe):  
-I'm very aware of that. Yeah. Yeah. But this, I we both can't figure it out. We don't know what it is. It might not have anything to do with that. We thought maybe somebody across the street has something, but it's not like a flashlight. It was like a pulse, and it was about, I'd say about six or seven feet outside the window.
+I'm very aware of that. Yeah. Yeah. But this, I we both can't figure it out. We don't know what it is. It might not have anything to do with that. We thought maybe somebody across the street has something, but it's not like a flashlight. It was like a pulse, and it was about, I'd say about 6 or 7 feet outside the window.
 
 [03:19:09] Art Bell:  
 So what? You would like to know if others have seen this?

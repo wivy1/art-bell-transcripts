@@ -616,7 +616,7 @@ I live in the- I live in the Northeast. That's close to New York. We call it the
 Uh-huh.
 
 [01:05:53] Caller 2 (Kathy):  
-And everyone laughed, and they said, "We'll never get that kind of weather here." And I don't relish summer anymore. I said that last week, and Monday of this week, just after saying it, I literally got up. I sleep late, late in the afternoon sometimes. Got up and looked out our back door, and lo and behold, I saw two tornadoes forming, way too far, at least five, six miles away. But yes, a tornado did hit around 11 miles away that particular day in winter. And I guess you know about the tornadoes that hit in our- I think it was Arkansas and Tennessee.
+And everyone laughed, and they said, "We'll never get that kind of weather here." And I don't relish summer anymore. I said that last week, and Monday of this week, just after saying it, I literally got up. I sleep late, late in the afternoon sometimes. Got up and looked out our back door, and lo and behold, I saw two tornadoes forming, way too far, at least 5, 6 miles away. But yes, a tornado did hit around 11 miles away that particular day in winter. And I guess you know about the tornadoes that hit in our- I think it was Arkansas and Tennessee.
 
 [01:06:33] Arvol Looking Horse:  
 Yeah.

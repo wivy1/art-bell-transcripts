@@ -1170,7 +1170,7 @@ It was bad things, but it would you know it wanted it would say don't go in the 
 Yeah, this is very serious damage for one thing.
 
 [01:06:44] Deborah Moffitt:  
-It destroyed the house. The entity had a symbol. It was a triangle, and it had a tail coming out the bottom. And it carved the symbol in the walls. It burned them in the walls. It cut pieces like four or five foot pieces of rug out in the symbol. It literally destroyed our house. Every day was putting our house back together.
+It destroyed the house. The entity had a symbol. It was a triangle, and it had a tail coming out the bottom. And it carved the symbol in the walls. It burned them in the walls. It cut pieces like 4 or 5 foot pieces of rug out in the symbol. It literally destroyed our house. Every day was putting our house back together.
 
 [01:07:09] Art Bell:  
 That's incredible. I you know I mean how do you go on living with something like that? Now I guess at this point you knew it was with you, not just the house. So it wouldn't make any difference to move.

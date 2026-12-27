@@ -936,10 +936,10 @@ Yeah, but you see, I think of dinosaurs, and they're really big and robust, and 
 Yeah, well, they had more, they had a bigger food requirement every day than we do, that made them vulnerable. You know, they were at the top of the food chain, so are we, but they weren't very good farmers to begin with, and you know, when a lot of the lower life forms went away, their food went away. A lot of it was the impact that that certainly killed a lot of stuff, but mostly it was the fact that the dust that got kicked up, the dirt, if you will, that got kicked up by the impact. You know, that just spread around thanks to the winds around the Earth and just darkened things for months, maybe years, and so you lost a lot of plant life, and that's at the bottom of the food chain. So you know, everything above that suffered.
 
 [01:53:41] Art Bell:  
-All right, so let's say something five or six miles in size is coming toward us. What could we do about it?
+All right, so let's say something 5 or 6 miles in size is coming toward us. What could we do about it?
 
 [01:53:50] Seth Shostak:  
-Well, there are various approaches. One is you could just buy a lot of frozen pizza and head for the hills and wait it out, and just hope it didn't hit you. But if it's five or six miles in diameter, that's going to be so destructive that you really do have to do something about it because it doesn't matter which hills you go to, you're going to.
+Well, there are various approaches. One is you could just buy a lot of frozen pizza and head for the hills and wait it out, and just hope it didn't hit you. But if it's 5 or 6 miles in diameter, that's going to be so destructive that you really do have to do something about it because it doesn't matter which hills you go to, you're going to.
 
 [01:54:06] Art Bell:  
 No, no, see, I'm not saying where do you run to. I'm saying what do we do about it? As in, we don't have much of a space program right now. We don't even have a shuttle, as a matter of fact. So
@@ -951,7 +951,7 @@ That's true.
 Yes, it is. We're more or less depending on the Russians' goodwill.
 
 [01:54:24] Seth Shostak:  
-Yeah, I think we would have a space program very quickly if something five or six miles in diameter showed up.
+Yeah, I think we would have a space program very quickly if something 5 or 6 miles in diameter showed up.
 
 [01:54:30] Art Bell:  
 But how do you get a space program quickly?

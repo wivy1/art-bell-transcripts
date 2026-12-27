@@ -1396,7 +1396,7 @@ And as I get almost to the hallway, across from my son's room is our bathroom, a
 Yes.
 
 [01:31:28] Caller 19:  
-And when I got in the hallway, a figure- a small figure, about the size of my son, about three, four feet tall- ran across the doorway from the bathroom into his room. Of course, I ran into the room, and both my children are sound asleep.
+And when I got in the hallway, a figure- a small figure, about the size of my son, about 3, 4 feet tall- ran across the doorway from the bathroom into his room. Of course, I ran into the room, and both my children are sound asleep.
 
 [01:31:43] Art Bell:  
 That's the one time you might do that- run in after something like that. If it ran into your child's room, you probably go in after it.

@@ -83,7 +83,7 @@ Yeah. And I had no way to measure the laser power, but it was hot enough. I mean
 And that arc was about how big?
 
 [00:12:51] Michael Marcum:  
-Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longest at the top before it extinguished, probably seven or eight inches long.
+Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longest at the top before it extinguished, probably 7 or 8 inches long.
 
 [00:13:03] Art Bell:  
 All right. Now, with that early experiment, Mike, was there that little thing appearing above the Jacob's ladder?

@@ -538,7 +538,7 @@ That's okay.
 It's fascinating, and of course, your book is called Supernormal, and of all people, Deepak Chopra wrote the foreword, so this is extremely interesting. And let me just jump way ahead, and then we'll fill in. Is it possible that human beings can acquire supernormal powers?
 
 [00:43:17] Dean Radin:  
-Well, yes, I think it is. However, a very, very important component of all this is natural talent. If you train to be a high jumper, but you don't have any talent in being a high jumper, you're never going to get beyond three or four feet, no matter what you do.
+Well, yes, I think it is. However, a very, very important component of all this is natural talent. If you train to be a high jumper, but you don't have any talent in being a high jumper, you're never going to get beyond 3 or 4 feet, no matter what you do.
 
 [00:43:37] Art Bell:  
 Let us define what we mean by supernormal powers. Can you give me a good example of what would be a supernormal power by definition?

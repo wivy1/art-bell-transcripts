@@ -199,7 +199,7 @@ Right in front of that truck, I literally had to stand up out of the seat becaus
 Well, all right. How much of it could you make out?
 
 [00:31:00] Caller 4 (Frank):  
-Quite a bit. This thing was about six, seven feet in length. It was on all fours. Right. It had no tail.
+Quite a bit. This thing was about 6, 7 feet in length. It was on all fours. Right. It had no tail.
 
 [00:31:10] Art Bell:  
 No tail.

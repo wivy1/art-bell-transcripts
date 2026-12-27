@@ -1415,7 +1415,7 @@ If you're under 18. If you're over 18, then you don't have to worry about anythi
 Really?
 
 [01:15:54] Caller 5 (Jack W.):  
-I've actually, I went to school with a kid that went in there and to kick over headstones because they were the, you know, the ones that are like three or four inches thick, but they're tall.
+I've actually, I went to school with a kid that went in there and to kick over headstones because they were the, you know, the ones that are like 3 or 4 inches thick, but they're tall.
 
 [01:16:05] Art Bell:  
 Yeah. Well, anybody does that deserves whatever they get.

@@ -2980,7 +2980,7 @@ It is. Good morning, everybody. I'm Art Bell. And all right, all right. Let's tr
 You hear that? I'm not sure exactly what that is. That's 2.850, and this fellow in Alaska says it is so strong in Alaska with all antennas disconnected, he continues to receive it very, very strongly. God, that's weird.
 
 [02:53:43] Art Bell:  
-All right, and again, generally I would like you to look between five and about eight megahertz. Those of you who like searching, and if you find something, please let me know. There may be a good explanation for a lot of these, but that's a kind of a modulation I've never heard.
+All right, and again, generally I would like you to look between 5 and about 8 megahertz. Those of you who like searching, and if you find something, please let me know. There may be a good explanation for a lot of these, but that's a kind of a modulation I've never heard.
 
 Boy, I'll tell you, I'm going to tell you the truth. I really feel like crap. I've been trying to fight off a cold or something for several days now, and I just don't feel good. You know, sort of a general sense of unwellness. Not exactly anything disastrous, just not well and not alert. I think that I have a low-grade fever, and I'm trying to fight something off. I don't know what it is. It kind of got to me last what was it Thursday when we had a replacement show here. And it's whatever is going around, and whatever it is that's going around, continues to go around. In other words, it's being passed back and forth. Any of the rest of you notice that? You get it. You get clear of it. Somebody you know gets it. They give it back to you. First-time caller line, you're on the air. Hi.
 

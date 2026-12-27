@@ -1908,7 +1908,7 @@ Yes, Art. This is Tim from Los Angeles.
 Hello, Tim. What's up?
 
 [02:39:25] Caller 15 (Tim):  
-Hey, I got a couple things for you. I want to let you know something that's going on in Los Angeles, caused by global warming that probably even Jim's not aware of. I've been working the harbor for about 15 years now, and I've been watching the levels rise in the harbor, and at the highest tides, got about five or six more feet until about half of the harbor complex is underwater, and it's something that's quite interesting that I don't think a lot of people are aware of.
+Hey, I got a couple things for you. I want to let you know something that's going on in Los Angeles, caused by global warming that probably even Jim's not aware of. I've been working the harbor for about 15 years now, and I've been watching the levels rise in the harbor, and at the highest tides, got about 5 or 6 more feet until about half of the harbor complex is underwater, and it's something that's quite interesting that I don't think a lot of people are aware of.
 
 [02:39:56] Art Bell:  
 They're not. They're not paying attention to it. Are you aware of that, Jim?

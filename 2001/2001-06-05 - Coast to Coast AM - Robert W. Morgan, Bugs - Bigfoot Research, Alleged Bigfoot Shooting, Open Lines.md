@@ -658,7 +658,7 @@ They were pure, furious red, the reddest eyes I've ever seen in my life.
 Really?
 
 [00:53:29] Bugs:  
-Under those lights. It was something we knew it wasn't a deer because of the eyes, and it was something. And so I pulled my rifle out. I used a .243. I put my scope on it, and I could see whatever it was is crouching. And so bird dog he got out and leaned over the hood of the pickup where he could get him a good shot. And Jim he come up over the top of the cab and he I don't even remember what kind of I think he was using a .270 I don't remember for sure, but he lined up over the cab and I was sitting there, and we just had both we spotlights on this armature, and I said I don't know what it is, and they don't either. And I said, well, it sure ain't nothing we know about it. Let's take it, and all three of us fired at the same time, and all of a sudden this thing got up, and it must have been seven, eight foot tall at least. I don't know. Scared the heck out of. Started running. Well, we all loaded, and we fired again. We knocked it down again, and then it run. I guess it was probably 100, maybe 150 yards from the point we fired the first time till it hit the fence and went into that creek, and we knocked it down. It's probably 25, 30 yards from the fence.
+Under those lights. It was something we knew it wasn't a deer because of the eyes, and it was something. And so I pulled my rifle out. I used a .243. I put my scope on it, and I could see whatever it was is crouching. And so bird dog he got out and leaned over the hood of the pickup where he could get him a good shot. And Jim he come up over the top of the cab and he I don't even remember what kind of I think he was using a .270 I don't remember for sure, but he lined up over the cab and I was sitting there, and we just had both we spotlights on this armature, and I said I don't know what it is, and they don't either. And I said, well, it sure ain't nothing we know about it. Let's take it, and all three of us fired at the same time, and all of a sudden this thing got up, and it must have been 7, 8 foot tall at least. I don't know. Scared the heck out of. Started running. Well, we all loaded, and we fired again. We knocked it down again, and then it run. I guess it was probably 100, maybe 150 yards from the point we fired the first time till it hit the fence and went into that creek, and we knocked it down. It's probably 25, 30 yards from the fence.
 
 [00:55:01] Art Bell:  
 It fell into a creek.
@@ -997,7 +997,7 @@ I'm not sure you could take the heat. In fact, Larry in Anchorage asks, "Is it e
 It's pretty rough in that kind of sandy loam because if the if you lot of water running through there, they're going to decompose rather rapidly, and this would also the escaping gases would call in coyotes and those skeletons.
 
 [01:16:16] Bugs:  
-Oh no, we buried them probably. They had to be at least four, five foot deep, Robert.
+Oh no, we buried them probably. They had to be at least 4, 5 foot deep, Robert.
 
 [01:16:21] Robert W. Morgan:  
 Oh really? Oh,
