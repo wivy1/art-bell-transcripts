@@ -1343,7 +1343,7 @@ Art. Yes, I can't tell you how many people have had this experience. Credible, e
 You didn't tell us this the last time.
 
 [01:37:36] Pamela Stonebrooke:  
-No, well, I didn't know that that Jim Sparks was having you know related interactions. Right. God. But what he did was he asked these beings. He had twelve beings around him, and he said, "I want to know." He's very bold. I can't wait to meet him. I hope to meet him one day. He said, "I want to see what you really look like, who you really are." And all of a sudden, they all shape shifted into reptilians.
+No, well, I didn't know that that Jim Sparks was having you know related interactions. Right. God. But what he did was he asked these beings. He had 12 beings around him, and he said, "I want to know." He's very bold. I can't wait to meet him. I hope to meet him one day. He said, "I want to see what you really look like, who you really are." And all of a sudden, they all shape shifted into reptilians.
 
 [01:37:58] Art Bell:  
 Oh.

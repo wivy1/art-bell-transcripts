@@ -274,7 +274,7 @@ In his apartment. And furthermore, if she stayed, she would have seen the phenom
 But the deception.
 
 [00:16:33] The Amazing Kreskin:  
-If she stayed, she would have seen the phenomenon because it was within the framework of a quarter of ten to midnight, and it did happen within a quarter of ten to midnight. Had she stayed, as some of the other people did, and who have sent letters to me and called me, she would have seen right there what some sixteen newsmen and crew people saw and thousands of television.
+If she stayed, she would have seen the phenomenon because it was within the framework of a quarter of ten to midnight, and it did happen within a quarter of ten to midnight. Had she stayed, as some of the other people did, and who have sent letters to me and called me, she would have seen right there what some 16 newsmen and crew people saw and thousands of television.
 
 [00:16:54] Art Bell:  
 You know what? By your own words.

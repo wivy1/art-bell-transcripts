@@ -603,7 +603,7 @@ There are two responses to that. Are very brief responses. One is the response a
 So it's well underway.
 
 [01:20:33] Malachi Martin:  
-Well underway. That is the response. And remember, the Vatican has you know on Vatican Hill it has about what the figure varies. I'm afraid over one hundred and forty ambassadors from the nations. It is an integral part and has built itself into it over the centuries of the of our international life, and it has its own ambassadors and representatives in over 90 countries, including Russia, including Israel. It has its representative in Beijing, not quite diplomatic status yet. But I will get to that.
+Well underway. That is the response. And remember, the Vatican has you know on Vatican Hill it has about what the figure varies. I'm afraid over 140 ambassadors from the nations. It is an integral part and has built itself into it over the centuries of the of our international life, and it has its own ambassadors and representatives in over 90 countries, including Russia, including Israel. It has its representative in Beijing, not quite diplomatic status yet. But I will get to that.
 
 [01:21:16] Art Bell:  
 All right, Father Martin. Again, referring to what I read, which you said had partial echoes relevance.

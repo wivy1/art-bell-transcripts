@@ -2197,7 +2197,7 @@ This took place. Oh gollys! When I was in sixth grade,
 All right,
 
 [01:34:43] Caller 24 (Marcy):  
-And I spent one year at a Catholic convent, a girls' school. And let me set up the room for you first, so I don't have to keep going back. The dormitory was for oh gollys twenty maybe thirty girls, and I lived in the very last row, and I had a corner bed. That you could see out the windows and everything, and it was kind of a long walk through the dorm, and then you passed out to a. You kept going, and to the left was the shower and wash basins, and then a big hall in front of you, you crossed over that to get to the restrooms. The first stall is one of those big trash chutes. You know what I'm talking about?
+And I spent one year at a Catholic convent, a girls' school. And let me set up the room for you first, so I don't have to keep going back. The dormitory was for oh gollys 20 maybe 30 girls, and I lived in the very last row, and I had a corner bed. That you could see out the windows and everything, and it was kind of a long walk through the dorm, and then you passed out to a. You kept going, and to the left was the shower and wash basins, and then a big hall in front of you, you crossed over that to get to the restrooms. The first stall is one of those big trash chutes. You know what I'm talking about?
 
 [01:35:32] Art Bell:  
 Sure.

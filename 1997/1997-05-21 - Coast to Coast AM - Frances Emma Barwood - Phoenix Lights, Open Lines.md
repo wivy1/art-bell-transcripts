@@ -2849,7 +2849,7 @@ Yes, I had mostly cocker spaniels.
 Oh, those kind of little ones.
 
 [02:53:43] Caller 27 (Maria):  
-Yes, I had the most beautiful one in the whole world. She was red and white, and she was gorgeous. She had twenty champions in her pedigree, but she's buried in Saint Petersburg in the Happy Hunting Grounds.
+Yes, I had the most beautiful one in the whole world. She was red and white, and she was gorgeous. She had 20 champions in her pedigree, but she's buried in Saint Petersburg in the Happy Hunting Grounds.
 
 [02:53:57] Art Bell:  
 Uh huh.

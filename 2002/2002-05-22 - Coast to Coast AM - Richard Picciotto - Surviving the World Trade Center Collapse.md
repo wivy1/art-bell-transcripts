@@ -731,7 +731,7 @@ Ah, without a doubt. Most firemen are very into physical fitness. They're, you k
 Okay, so you made it up to the 35th with doing some things on the way and trying to figure out what to do and thinking about all this as you're going, and you get up as far as 35, and what happens?
 
 [01:03:37] Richard Picciotto:  
-When I got up to the 35th, I took a. I. It was one of the floors where I stepped down into the hallway just to see what the conditions are, and it was like a staging area there. There were maybe ten, twelve firemen on the floor, just taking a rest, taking a breather, on their way up.
+When I got up to the 35th, I took a. I. It was one of the floors where I stepped down into the hallway just to see what the conditions are, and it was like a staging area there. There were maybe 10, 12 firemen on the floor, just taking a rest, taking a breather, on their way up.
 
 [01:03:59] Art Bell:  
 Chief, hold on. I guess Chief works for me. Chief, hold on. My guest, a fire chief, Richard Picciotto. He was there. He came down with the building came down on him, and we'll be right back.

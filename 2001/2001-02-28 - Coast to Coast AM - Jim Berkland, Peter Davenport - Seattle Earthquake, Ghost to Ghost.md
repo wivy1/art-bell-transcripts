@@ -2148,7 +2148,7 @@ I have not spoken of this in 20 years. Matter of fact, my friend and I, we haven
 Sure.
 
 [02:23:15] Caller 16:  
-Anyway, story short, we had collected our dogs that we were hunting with. It was getting pretty late in the evening, and we rounded this curve in the road. We were back in a very remote area that had only been hunted maybe twice in the last 10 years. We had around eighteen head of dogs with us. These dogs stopped suddenly and doubled back. Just startled, just doubled back. They stopped. They were barking, just jumping around, hair bristled, you know, things pretty much bared. Scared the hell out of us, you know. And it was misty looking, but what we saw in edge of the woods was what appeared to be three figures, and they kind of looked at each other like, "Okay, you know." Three figures. Three figures. They appeared to be soldiers, like old Civil War soldiers, Confederate soldiers.
+Anyway, story short, we had collected our dogs that we were hunting with. It was getting pretty late in the evening, and we rounded this curve in the road. We were back in a very remote area that had only been hunted maybe twice in the last 10 years. We had around 18 head of dogs with us. These dogs stopped suddenly and doubled back. Just startled, just doubled back. They stopped. They were barking, just jumping around, hair bristled, you know, things pretty much bared. Scared the hell out of us, you know. And it was misty looking, but what we saw in edge of the woods was what appeared to be three figures, and they kind of looked at each other like, "Okay, you know." Three figures. Three figures. They appeared to be soldiers, like old Civil War soldiers, Confederate soldiers.
 
 [02:24:16] Art Bell:  
 Really.

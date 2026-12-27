@@ -660,7 +660,7 @@ Yeah, yeah, indeed. All right. Well, again, back to Plum Island, and Patty. Why 
 Patty, could you talk about some of the safety violations and citations this lab has come under fire for in the recent years?
 
 [01:09:39] Patty Doyle:  
-Okay. Well, we'll do recent years. 1993. They were cited for leaving ten infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And where
+Okay. Well, we'll do recent years. 1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And where
 
 [01:10:41] Art Bell:  
 Where where is this information coming from, Patty?

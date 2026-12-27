@@ -908,7 +908,7 @@ And here I am. This is it in real life. This is not a Spielberg production.
 That's right.
 
 [00:48:37] Neil Slade:  
-And I went, whoa! I've got to find out more about this. So you know, I spent some time with Stan. I made an effort, and I contacted five of probably, what's out of forty-five or fifty witnesses to the videos. Everyone corroborated his story to the T.
+And I went, whoa! I've got to find out more about this. So you know, I spent some time with Stan. I made an effort, and I contacted 5 of probably, what's out of 45 or 50 witnesses to the videos. Everyone corroborated his story to the T.
 
 [00:48:58] Art Bell:  
 Sure.

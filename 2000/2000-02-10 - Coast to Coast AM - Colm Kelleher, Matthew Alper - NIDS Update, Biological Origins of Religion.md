@@ -651,7 +651,7 @@ Well, it's not like they've ever done a spiritual function transplant. They've n
 No, I didn't mean anything. Although that's an idea. It is an idea. What I meant was, what I meant was, can they wire the brain so that they can actually identify the specific part of the brain that begins to get active as you consider spiritual things? Okay, what
 
 [01:08:03] Matthew Alper:  
-You confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took 10 people from ten cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
+You confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took 10 people from 10 cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
 
 [01:08:37] Art Bell:  
 Now that's really interesting. So it is a specific part of the brain that responds to music.
