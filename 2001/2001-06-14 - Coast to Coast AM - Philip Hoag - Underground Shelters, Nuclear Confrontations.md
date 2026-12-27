@@ -395,7 +395,19 @@ Oh, not much. Just sun and fun. I got an idea of how to spot the shadow people.
 How?
 
 [00:34:51] Caller 6 (Chris):  
-Get a strobe light type deal and put a gauge on it to where you can adjust the frequency of the light. Yep. And I think maybe.
+Get a strobe light type deal and put a gauge on it to where you can adjust the frequency-
+
+[00:34:58] Art Bell:  
+Yep.
+
+[00:34:58] Caller 6 (Chris):  
+of the light.
+
+[00:34:59] Art Bell:  
+Yep.
+
+[00:35:00] Caller 6 (Chris):  
+And I think maybe-
 
 [00:35:01] Art Bell:  
 Well, there are several people already way ahead of you who have written extensive emails and faxes to us about exactly that, that the frame rate or the strobe rate, yeah, adjusted properly will indeed cause you to begin to see these people, or B, have an epileptic fit.

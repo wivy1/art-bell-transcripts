@@ -430,13 +430,31 @@ Montana.
 All right.
 
 [01:00:45] Caller 6 (Larry):  
-And let me comment on your new picture on your web page. It's great. It looked like a big band conductor.
+And let me comment on your new picture on your web page. It's great.
+
+[01:00:49] Art Bell:  
+Oh.
+
+[01:00:49] Caller 6 (Larry):  
+You look like a-
+
+[01:00:50] Art Bell:  
+Thank you.
+
+[01:00:50] Caller 6 (Larry):  
+big band conductor.
 
 [01:00:51] Art Bell:  
 All right,
 
 [01:00:52] Caller 6 (Larry):  
-Roger. I would like to get back to you with the. You were talking about corruption. I'm in an organization. I'm an officer, and I found a fellow that had been embezzling several thousand dollars. And I went all through the fraternity to try and get this guy taken out. And someone came to me and they said, Larry, the powers at be that keep us and let us do and accomplish the things that we do are the same powers to be that cover for their misty. Yep. And I mean, I'm at my wits' end with this. This guy is impenetrable.
+Roger. I would like to get back to you with the. You were talking about corruption. I'm in an organization. I'm an officer, and I found a fellow that had been embezzling several thousand dollars. And I went all through the fraternity to try and get this guy taken out. And someone came to me and they said, Larry, the powers at be that keep us and let us do and accomplish the things that we do are the same powers to be that cover for their misty.
+
+[01:01:24] Art Bell:  
+Yep.
+
+[01:01:25] Caller 6 (Larry):  
+And I mean, I'm at my wits' end with this. This guy is impenetrable.
 
 [01:01:30] Art Bell:  
 Well, he's not going to be able to answer the personal question. We're going to take a quick break here, but when we get back, again we can return to the subject of corruption in general. Roger Morris, hold on. Roger Morris, Partners in Power, is his book, New York Times bestseller list with a bullet moving fast. It's all about the Clintons, and we'll continue with your questions right after this.

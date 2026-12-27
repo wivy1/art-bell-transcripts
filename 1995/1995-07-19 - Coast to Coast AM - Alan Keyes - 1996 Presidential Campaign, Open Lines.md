@@ -2557,24 +2557,30 @@ Well, it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, 
 I want to talk about this 14-year-old girl and her situation of making the accusation against David Koresh.
 
 [02:52:08] Art Bell:  
-Yes, huh.
+Koresh. Yes, uh-huh.
 
 [02:52:11] Caller 29:  
 To my knowledge, and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
 
 [02:52:21] Art Bell:  
-No, no, no, no.
+No, no, no, no, no.
 
 [02:52:22] Caller 29:  
-It's just her evidence. Correct?
+Essentially, it's just her evidence. Correct?
 
 [02:52:24] Art Bell:  
-That's right.
+Yeah. That's right.
 
 [02:52:25] Caller 29:  
-Yeah. We're entering into an area where, if right now, if I said over the air, excuse me, Mr. Art Bell, I'm bringing you to court because you sexually molested me. What weight would that have?
+Yeah. We're entering into an area where, if right now, if I said over the air, excuse me, Mr. Art Bell, I'm bringing you to court because you sexually molested me.
 
-[02:52:38] Art Bell:  
+[02:52:37] Art Bell:  
+Mm-hmm.
+
+[02:52:38] Caller 29:  
+What weight would that have?
+
+[02:52:41] Art Bell:  
 Well, I doubt that it would get to court because, in order to make that accusation, you would have to go to the police, then ultimately the district attorney, who would make, bring charges against me if there was sufficient evidence. If not, it would never get to court.
 
 [02:53:00] Caller 29:  

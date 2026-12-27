@@ -966,10 +966,22 @@ That idea is much less likely now. There was never a point that any respectable 
 How can we prove, or are we going to be able to prove the existence of this energy, pin it down, perhaps even use it? This energy causing this ever expanding universe.
 
 [01:47:26] Sean Carroll:  
-Well, that's a very good question. A lot of brain power and technology right now within professional cosmology is being devoted to probing this idea of the dark energy. What is it like? Is it absolutely constant, or does it change ever so slightly from place to place and from time to time? Can we someday detect it directly? Yes. Can we sort of bounce photons off it somehow? No.
+Well, that's a very good question. A lot of brain power and technology right now within professional cosmology is being devoted to probing this idea of the dark energy. What is it like? Is it absolutely constant, or does it change ever so slightly from place to place and from time to time? Can we someday detect it directly?
+
+[01:47:50] Art Bell:  
+Yes.
+
+[01:47:51] Sean Carroll:  
+Can we sort of-
+
+[01:47:52] Art Bell:  
+Measure it.
+
+[01:47:52] Sean Carroll:  
+bounce photons off it somehow?
 
 [01:47:54] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [01:47:54] Sean Carroll:  
 We don't know. This is we're very much in the early days of this game, so we're coming up with new ideas, and I can say that it is absolutely possible that once we're done coming up with these ideas, we'll realize that there is no way to directly detect it, that there's no way to put it to any good use or anything like that, that it's really just an inherent feature of space-time itself that we're just stuck with. On the other hand, there's also other possibilities. There's more exciting possibilities that it could have an effect on how light travels to us from distant galaxies, so we could help detect it directly that way. That it's somehow there's a field associated with this energy that is that gives us a fifth force to nature in addition to the forces that we know, and we're looking for evidence for that fifth force. So it's a very exciting time for exactly that reason. We've discovered this new thing, and we're playing with it. We're trying to figure out what it's going to be like once we finally understand it.

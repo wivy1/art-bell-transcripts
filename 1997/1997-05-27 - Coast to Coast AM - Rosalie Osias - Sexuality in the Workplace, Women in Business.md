@@ -1456,19 +1456,25 @@ I- my point is that most women, the majority of women, think that they have to l
 Oh, that's all. That's the '80s stuff.
 
 [02:03:42] Rosalie Osias:  
-And look ugly.
-
-[02:03:43] Caller 12 (Catherine):  
-No.
-
-[02:03:43] Rosalie Osias:  
-Oh, it is too.
+And look ugly. No!
 
 [02:03:44] Caller 12 (Catherine):  
-Oh, the '90s, women don't look like that anymore. Oh, for God's sake! Of course not. Really? Not here they don't.
+Oh, it is too.
 
-[02:03:52] Rosalie Osias:  
-I don't know. Again, where do you live? I want to know what community you come from.
+[02:03:45] Rosalie Osias:  
+Oh, in the '90s, women don't look like that anymore?
+
+[02:03:48] Caller 12 (Catherine):  
+Oh, for God's sake! Of course not.
+
+[02:03:50] Rosalie Osias:  
+Really?
+
+[02:03:51] Caller 12 (Catherine):  
+Not here they don't. I don't know. Again, I don't know-
+
+[02:03:53] Rosalie Osias:  
+Where do you live? I want to know what community you come from.
 
 [02:03:56] Caller 12 (Catherine):  
 I'm in Salem, Oregon.
@@ -1477,7 +1483,7 @@ I'm in Salem, Oregon.
 Salem, Oregon. Okay.
 
 [02:03:59] Caller 12 (Catherine):  
-Very conservative town, my dad, because we're a capital city.
+A very conservative town, I might add, because we're a capital city.
 
 [02:04:01] Rosalie Osias:  
 Uh-huh.

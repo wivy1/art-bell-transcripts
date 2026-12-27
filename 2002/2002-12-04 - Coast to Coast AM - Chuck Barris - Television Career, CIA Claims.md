@@ -1511,13 +1511,43 @@ And I was walking along Fifth Avenue one day, and this guy walked up alongside m
 Yeah.
 
 [01:30:02] Chuck Barris:  
-I felt him drift away and drift away, and then he was gone. And about two seconds later, I thought, Oh, to hell with that! And I turned around. I went, and he was gone. And I, he just wasn't around. And I really felt badly about it. So I think there's something inherently wrong about not hating the stuff that comes with your celebrity. Yeah. It's you know, nobody told you to go do that. Nobody told you to make your radio program. No. But you're doing it, and you, and what you take with it, you should really be able to enjoy it. Now, I don't know if I can go back and do it, but that's what I think you should do.
+I felt him drift away and drift away, and then he was gone. And about two seconds later, I thought, Oh, to hell with that! And I turned around. I went, and he was gone. And I, he just wasn't around. And I really felt badly about it. So I think there's something inherently wrong about not hating the stuff that comes with your celebrity.
+
+[01:30:23] Art Bell:  
+Yeah.
+
+[01:30:23] Chuck Barris:  
+It's you know, nobody told you to go do that.
+
+[01:30:27] Art Bell:  
+Nope.
+
+[01:30:27] Chuck Barris:  
+Nobody told you to make your radio program.
+
+[01:30:29] Art Bell:  
+Nope.
+
+[01:30:29] Chuck Barris:  
+But you're doing it,
+
+[01:30:30] Art Bell:  
+Yep.
+
+[01:30:31] Chuck Barris:  
+and you, and what you take with it, you should really be able to enjoy it. Now, I don't know if I can go back and do it, but that's what I think you should do.
 
 [01:30:39] Art Bell:  
 Have you ever thought about that, going back and doing it again? I mean, you could. Yeah. My God, you know, if I didn't know that you were in your seventies. To me, you sound like you're in your thirties or your forties. To me, now that's probably a trained voice staying with you. I don't know what it is, but you don't sound like you're your age.
 
 [01:30:56] Chuck Barris:  
-Well, I don't know if I look at either. I think that's all well and good, but going back and doing that stuff, I would never do television again. Really? I don't think there's anything that I would do again that I did except write, because writing at least you're by yourself, you're alone, you don't have any bosses telling you what's good and what's bad, you don't have any conflicts or stuff like that, and that I can deal with. But going back to you know, I tried it. I went back once, and everybody, all the people I spoke to were about half my age. They looked like kids. They didn't know. I mean, I was kind of like some fossil. I was out of it, or as they said, I was out of the loop.
+Well, I don't know if I look at either. I think that's all well and good, but going back and doing that stuff, I would never do television again.
+
+[01:31:07] Art Bell:  
+Really? Really?
+
+[01:31:08] Chuck Barris:  
+I don't think there's anything that I would do again that I did except write, because writing at least you're by yourself, you're alone, you don't have any bosses telling you what's good and what's bad, you don't have any conflicts or stuff like that, and that I can deal with. But going back to you know, I tried it. I went back once, and everybody, all the people I spoke to were about half my age. They looked like kids. They didn't know. I mean, I was kind of like some fossil. I was out of it, or as they said, I was out of the loop.
 
 [01:31:40] Art Bell:  
 Yep.
