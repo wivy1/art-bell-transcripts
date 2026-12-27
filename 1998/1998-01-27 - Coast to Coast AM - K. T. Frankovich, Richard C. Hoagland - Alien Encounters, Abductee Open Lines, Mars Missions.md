@@ -882,7 +882,25 @@ They're in Africa, and when they run, they actually touch the ground and sprint 
 Almost like they're defying gravity.
 
 [00:47:28] K. T. Frankovich:  
-Exactly. That was another thing that I had noticed when there was movement. I noticed when he moved his arms. When we move our arms, we push our arms through the air. That's right. When he moved, it was more as if he was gliding through the air. Now, you can get a better handle on this if you think of pictures that you've seen of the astronauts in the spaceships where they're floating around. Sure. They're not really moving their bodies through the air; they're floating them through the air. That's right. And that's how this creature appeared to move, even though he had more control over his body than what you would think our astronauts in space do. As I said, he began to run, and when he would touch the ground and sprint up, I would say it was a good four feet up in the air he would go very easily. Come down, just touch the ground, and right back up again. I ran parallel to him. In other words, he's running down this row, this grassy area between the rows of trees, and I'm running parallel to him. I never took my eyes off of him. It's a good thing there were no telephone poles in the grove because I would have crashed right into them. I could not take my eyes off of him. I had never seen anything like this in my life.
+Exactly. That was another thing that I had noticed when there was movement. I noticed when he moved his arms. When we move our arms, we push our arms through the air.
+
+[00:47:41] Art Bell:  
+That's right.
+
+[00:47:42] K. T. Frankovich:  
+When he moved, it was more as if he was gliding through the air. Now, you can get a better handle on this if you think of pictures that you've seen of the astronauts in the spaceships where they're floating around.
+
+[00:47:58] Art Bell:  
+Sure.
+
+[00:47:59] K. T. Frankovich:  
+They're not really moving their bodies through the air; they're floating them through the air.
+
+[00:48:03] Art Bell:  
+That's right.
+
+[00:48:04] K. T. Frankovich:  
+And that's how this creature appeared to move, even though he had more control over his body than what you would think our astronauts in space do. As I said, he began to run, and when he would touch the ground and sprint up, I would say it was a good four feet up in the air he would go very easily. Come down, just touch the ground, and right back up again. I ran parallel to him. In other words, he's running down this row, this grassy area between the rows of trees, and I'm running parallel to him. I never took my eyes off of him. It's a good thing there were no telephone poles in the grove because I would have crashed right into them. I could not take my eyes off of him. I had never seen anything like this in my life.
 
 [00:48:58] Art Bell:  
 Naturally, no camera.

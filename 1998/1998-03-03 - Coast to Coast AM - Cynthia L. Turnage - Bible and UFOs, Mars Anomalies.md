@@ -1691,10 +1691,16 @@ Right. And finally, just to one more mention, I said that you mentioned or Jesus
 Well, and you know what else? I believe there's going to be a fresh intermingling since those hybrids were living on the earth at the time of Noah. I think there may already be hybrids out there walking around right now. Maybe that a lot of the abductions and things that are going on, and the people that the females are being impregnated or whatever, maybe those fetuses are being altered with some Nibirian DNA put back here on Earth, and they're here for a purpose, for a reason. Maybe at the critical moment when the serpent faction is ready to appear, those hybrids will start doing whatever it is they're supposed to do. Like they're like infiltrated spies here to do espionage and destabilize our society.
 
 [01:25:11] Caller 9 (Tim):  
-Right. Well, if you're going to take over a society, you've got to have some kind of a group that would be willing to work with you, and that's right.
+Right. Well, if you're going to take over a society, you've got to have some kind of a group that would be willing to work with you, and-
 
 [01:25:17] Cynthia L. Turnage:  
-Humans certainly do that. That's right. And if you think about this, whenever invading forces in our own Earth history would invade a country, the Romans did this. They would rape the women because they wanted the women to have children that were part Roman, so that they would say, "Oh well, I don't hate the Roman Empire because after all, this my child is part Roman." It makes you have this affinity with your subjugator.
+That's right.
+
+[01:25:18] Caller 9 (Tim):  
+Humans certainly do that.
+
+[01:25:18] Cynthia L. Turnage:  
+Collaborators. That's right. And if you think about this, whenever invading forces in our own Earth history would invade a country, the Romans did this. They would rape the women because they wanted the women to have children that were part Roman, so that they would say, "Oh well, I don't hate the Roman Empire because after all, this my child is part Roman." It makes you have this affinity with your subjugator.
 
 [01:25:46] Caller 9 (Tim):  
 That's right. That's true. You have to have some kind of a group of people that will be willing to go along with it.

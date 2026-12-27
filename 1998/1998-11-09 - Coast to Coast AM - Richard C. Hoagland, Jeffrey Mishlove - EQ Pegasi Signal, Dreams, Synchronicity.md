@@ -1456,10 +1456,16 @@ Okay, I'm- there's an environmental impact report from the Department of the Nav
 Are they?
 
 [01:37:05] Caller 1 (Kim):  
-You really should see this. When you were talking to Richard C. Hoagland, I mean, it struck me. You hit right on it. I'd like to fax it to you.
+You really should see this. When you were talking to Richard Hoagland, I mean, it struck me. You hit right on it. I'd like to fax it to you.
 
 [01:37:14] Art Bell:  
-All right, please fax it to me, and we'll go from there. Thank you, and stay right where you are. Doctor Jeffrey Mishlove is my guest, and we'll talk a little bit about the weather because it's been so bad lately. I wonder if somebody's up there tampering with it where they ought not be. That's a pretty good question, 'cause it has been bad. We'll be right back.
+All right.
+
+[01:37:15] Caller 1 (Kim):  
+Okay.
+
+[01:37:15] Art Bell:  
+Please fax it to me, and we'll go from there. Thank you, and stay right where you are. Doctor Jeffrey Mishlove is my guest, and we'll talk a little bit about the weather because it's been so bad lately. I wonder if somebody's up there tampering with it where they ought not be. That's a pretty good question, 'cause it has been bad. We'll be right back.
 
 [01:38:48] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
