@@ -320,7 +320,7 @@ I can't write all this down. Boil this down to Richard C. Hoagland. What?
 He will. He will get new images released of Mars that the THEMIS imaging team has been holding back.
 
 [00:49:33] Art Bell:  
-Okay. All right. I think you're probably right. I think this is going to be a ding. Sounds to me like it's going to.
+Okay. All right. I think you're probably right. I think this is going to be a ding. Sounds to me like it's going to be.
 
 [00:49:43] Caller 2 (Rick):  
 I sure hope so. Hey, can I ask you a question?
@@ -338,7 +338,13 @@ No.
 There's like a video that's floating around on the internet. It's like I think it's the trailer, the promo trailer for the show, and it's really eerie to see it now.
 
 [00:50:04] Art Bell:  
-There were a number of things like that that got canceled, and of course, a lot of the series and programs that used the Trade Center as almost a you know a mark at the beginning of their show. Yeah. That all got erased, and there were some things that seemed, from a cinematographic point of view, I think they all sort of just quietly went away. So that may well be true. I appreciate the call, sir.
+There were a number of things like that that got canceled, and of course, a lot of the series and programs that used the Trade Center as almost a you know a mark at the beginning of their show.
+
+[00:50:17] Caller 2 (Rick):  
+Yeah.
+
+[00:50:17] Art Bell:  
+That all got erased, and there were some things that seemed, from a cinematographic point of view, I think they all sort of just quietly went away. So that may well be true. I appreciate the call, sir.
 
 [00:50:30] Caller 2 (Rick):  
 Okay, thank you.
@@ -818,7 +824,19 @@ I don't allow people to read stuff on the air. So if you can't tell me about it,
 Okay. Okay. Can I at least say that Jesus was a transfiguration medium?
 
 [01:22:17] Art Bell:  
-Yes, you may. And you. Yes.
+Yes, you may.
+
+[01:22:18] Caller 12:  
+And-
+
+[01:22:18] Art Bell:  
+And you-
+
+[01:22:19] Caller 12:  
+And-
+
+[01:22:19] Art Bell:  
+Yes?
 
 [01:22:20] Caller 12:  
 Okay.
@@ -1183,7 +1201,7 @@ Hello, Art. This is Marcus calling from Munich, Germany.
 Munich, Germany. Boy, we are just trotting the globe tonight, aren't we? All right. Glad to have you. Do you want to make a prediction?
 
 [01:52:27] Caller 20 (Marcus):  
-Yeah. I had a question for you first.
+Yeah. I also had a question for you first.
 
 [01:52:29] Art Bell:  
 Sure.
@@ -1195,7 +1213,13 @@ This was I sent a fast blast. I don't know if you got it, and it had to do with 
 Oh yeah, let me tell everybody that at the same time. Of course, I will retain my both of my email addresses forever. One of them is Art Bell at `mindspring.com`, and you feel free, please, to send me any email you wish. Art Bell at `mindspring.com` or Art Bell at `aol.com`. Both of those email addresses will remain active for as long as I live.
 
 [01:53:10] Caller 20 (Marcus):  
-Yeah, I had some information offered for your wife Ramona since she is into gardening. I have some information on that that accelerates the gardening effect. Okay. The growing effect. Okay.
+Yeah, I had some information offered for your wife Ramona since she is into gardening. I have some information on that that accelerates the gardening effect.
+
+[01:53:20] Art Bell:  
+Okay.
+
+[01:53:20] Caller 20 (Marcus):  
+The growing effect. Okay.
 
 [01:53:21] Art Bell:  
 All right.
@@ -1225,7 +1249,7 @@ East of the Rockies.
 Yes, sir. That's you.
 
 [01:55:05] Caller 21 (James):  
-That's me. All I got was the Rockies part.
+Oh, that's me. All I got was the Rockies part.
 
 [01:55:06] Art Bell:  
 Oh, I see. I'm sorry. Where are you?
@@ -1426,10 +1450,22 @@ Not a bad thing to do, I'm telling you. This, I think that Pahrump is going to b
 And got their own water.
 
 [02:13:24] Art Bell:  
-And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about 30 feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water. So I, you know, I think that definitely something to think about. Yeah, I think you know if you get a chance to grab some property here, it's a good move.
+And we've got superb water. We could bottle the water out here. We've got the second largest aquifer in the U.S., right about 30 feet underground, and if Bugsy Siegel had come here instead of Las Vegas, Las Vegas would be here and it would have water.
+
+[02:13:44] Caller 23 (Scott):  
+Mm.
+
+[02:13:45] Art Bell:  
+So I, you know, I think that-
+
+[02:13:48] Caller 23 (Scott):  
+Definitely something to think about.
+
+[02:13:49] Art Bell:  
+Yeah, I think you know if you get a chance to grab some property here, it's a good move. You know,
 
 [02:13:55] Caller 23 (Scott):  
-You know, we're definitely looking into it.
+We're definitely looking into it.
 
 [02:13:56] Art Bell:  
 It's the one thing God's not making any more of.
@@ -1444,16 +1480,16 @@ Yeah, I appreciate the call.
 Hey, Art, thanks for the ride.
 
 [02:14:02] Art Bell:  
-Take care. Wildcard line, you're on the air.
+Take care. Wildcard line, you're on the air. Hello.
 
 [02:14:05] Caller 24 (Mike):  
-Hello, Art. This is Mike from Irving, Texas.
+Art, this is Mike from Irving, Texas.
 
 [02:14:08] Art Bell:  
 Hello, Mike.
 
 [02:14:10] Caller 24 (Mike):  
-Sure, a little miss having you, but I'll probably get more sleep at night coming up here. I had one prediction to make.
+Sure will miss having you, but I'll probably get more sleep at night coming up here. I had one prediction to make.
 
 [02:14:16] Art Bell:  
 Yes, sir.
@@ -1672,13 +1708,37 @@ Yes, sir.
 Yes, I predict that in at least one major city in the United States, there'll be a martial law implemented.
 
 [02:20:01] Art Bell:  
-You know, I would have considered that to be a very unlikely prospect last, you know, before 9/11. But now I'm afraid you're probably right.
+You know, I would have considered that to be a very unlikely prospect last, you know, before 9/11. But-
+
+[02:20:13] Caller 28 (Bob):  
+Mm-hmm.
+
+[02:20:14] Art Bell:  
+Now I'm afraid you're probably right.
 
 [02:20:18] Caller 28 (Bob):  
 Well, unfortunately, the times we're living now, and unfortunately, you know, I hope not. But
 
 [02:20:24] Art Bell:  
-Well, if there were to be another incident of some sort, you know, terrorism incident, I think martial law would be very, very likely, even necessary. And you know, I mean, if there was some sort of biological release, for example, there would have to be, there would absolutely have to be very strict and immediate control, and that would be martial law. So, you know, it's possible. I appreciate your call.
+Well, if there were to be another incident of some sort, you know, terrorism incident,
+
+[02:20:29] Caller 28 (Bob):  
+Right.
+
+[02:20:29] Art Bell:  
+I think martial law would be very, very likely, even necessary. And-
+
+[02:20:34] Caller 28 (Bob):  
+Mm.
+
+[02:20:35] Art Bell:  
+You know, I mean, if there was some sort of biological release, for example, there would have to be, there would absolutely have to be very strict and immediate control, and that would be martial law. So,
+
+[02:20:46] Caller 28 (Bob):  
+Mm.
+
+[02:20:46] Art Bell:  
+I think, you know, it's possible. I appreciate your call.
 
 [02:20:48] Caller 28 (Bob):  
 All right, Art, thank you very much, and I enjoy especially the Malachi Martin interviews very much.
