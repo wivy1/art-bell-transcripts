@@ -3710,7 +3710,7 @@ First of all, can I just say before I start my story to my stepkids and to my gr
 Okay. Where are you, by the way?
 
 [02:09:52] Caller 48 (Richard):  
-And everyone here who is not a Time Traveler, please sign up. It will cost you three pound fifty sterling, four pound forty euro. You will get the best entertainment you have ever got. Please, please, please sign up and keep this man on the radio.
+And everyone here who is not a Time Traveler, please sign up. It will cost you £3.50 sterling, four pound forty euro. You will get the best entertainment you have ever got. Please, please, please sign up and keep this man on the radio.
 
 [02:10:10] Art Bell:  
 All right, thank you. It's very kind, Richard. Now your story.

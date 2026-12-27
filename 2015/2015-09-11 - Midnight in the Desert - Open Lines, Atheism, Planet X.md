@@ -1110,16 +1110,34 @@ I didn't get your name. Sorry.
 Oh, sorry, Ian Joyce.
 
 [00:51:19] Art Bell:  
-Ian. Okay, we don't take last names on the air, so just Ian. Okay, that'll have to do. What's on your mind, Ian?
+Ian. Okay.
+
+[00:51:21] Caller 12 (Ian):  
+Yeah.
+
+[00:51:21] Art Bell:  
+We don't take last names on the air, so just Ian?
+
+[00:51:24] Caller 12 (Ian):  
+Oh, that's fine.
+
+[00:51:25] Art Bell:  
+Okay.
+
+[00:51:25] Caller 12 (Ian):  
+Yeah.
+
+[00:51:26] Art Bell:  
+That'll have to do. What's on your mind, Ian?
 
 [00:51:30] Caller 12 (Ian):  
-Oh, it was just you know the whole entire new movie.
+Oh, it was just you know the whole entire Nibiru-
 
 [00:51:32] Art Bell:  
-I'm sorry. Next
+I'm sorry?
 
 [00:51:34] Caller 12 (Ian):  
-Thing, it's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this planet X?
+Planet X thing. It's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this planet X?
 
 [00:51:42] Art Bell:  
 Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll have to call it. I know it's stupid. It seems stupid to me too. But one day, one day, it may not be. One day, one of these things may happen. Of course, none of these people would be around to say "I told you so," or anything like that. No, unless they had the right manhole cover, I guess. Hello there, you're on the air.
