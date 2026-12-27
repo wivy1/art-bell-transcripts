@@ -95,25 +95,118 @@ He was an electronic engineer and an inventor with more than 80 patents to his c
 Stay tuned, everybody. Still very hard to understand. These are the very early experiments you're hearing, so stay tuned. Actually, almost an annoying tone, huh? The idea of providing a tone, a frequency, for the other side to modulate-that's what you're hearing. But still, the good stuff lies ahead. I know, very difficult to understand. Tempted to skip ahead, but I really want you to hear all of this.
 
 [00:32:49] George Meek (recording):  
-We really can't blame William for being a bit scared when he had his first communication with someone who had been among the so-called dead for five years. But he showed his own good sense when he remarked to Doc Nick, "Who do you think will believe anything like this?" Our position in releasing these materials is precisely that of Doc Nick when he replied, "Don't worry about that. It's not important. Believe me." Those who scoff at this information, even after carefully evaluating this tape and related printed materials, may later find themselves in the embarrassing position of one member of the French Academy of Sciences. Years ago, he told his learned colleagues, "I personally have examined Mr. Edison's phonograph, and I find that it is nothing but the clever use of ventriloquism." If some of you scoff at our breakthrough, it is probably because Doc Nick sounds a bit like a robot. We certainly agree that he does. But please recognize what you just heard for what it is: a start had been made toward someday getting continuous two-way conversation instead of jammed together bits and pieces phrases that were characteristic of tens of thousands of the earlier EVP voice recordings. At about this time, it was our great good luck to come into contact with a scientist among the so-called dead, who identified himself as Doctor George Jeffries Mueller, we remembered the two thousand year old injunction in the Bible to the mediums of that day to test spirit communicators. So we checked to see that Doctor Mueller really was who he claimed to be, and we hit the jackpot. He told us where we could find a copy of his death certificate issued in 1967. He told us his social security number, and he told us intimate details of his life and scholastic activities at the University of Wisconsin and Cornell University, his instructorship in physics at Cornell, and his top level jobs in government and industry. His photograph and biographical data are given in our publication entitled Spiricom. The fact that Dr. Mueller had written a textbook on electronics and had had a lifelong hobby of studying the theory of music enabled him to help us carry the research far beyond the level we had reached with Doc Nick, and further refine our understanding of the audio frequencies we needed to arrive at our second major breakthrough. It occurred on September 22, 1980. Here it
+We really can't blame William for being a bit scared when he had his first communication with someone who had been among the so-called dead for five years. But he showed his own good sense when he remarked to Doc Nick, "Who do you think will believe anything like this?" Our position in releasing these materials is precisely that of Doc Nick when he replied, "Don't worry about that. It's not important. Believe me." Those who scoff at this information, even after carefully evaluating this tape and related printed materials, may later find themselves in the embarrassing position of one member of the French Academy of Sciences. Years ago, he told his learned colleagues, "I personally have examined Mr. Edison's phonograph, and I find that it is nothing but the clever use of ventriloquism." If some of you scoff at our breakthrough, it is probably because Doc Nick sounds a bit like a robot. We certainly agree that he does. But please recognize what you just heard for what it is: a start had been made toward someday getting continuous two-way conversation instead of jammed together bits and pieces phrases that were characteristic of tens of thousands of the earlier EVP voice recordings. At about this time, it was our great good luck to come into contact with a scientist among the so-called dead, who identified himself as Doctor George Jeffries Mueller, we remembered the two thousand year old injunction in the Bible to the mediums of that day to test spirit communicators. So we checked to see that Doctor Mueller really was who he claimed to be, and we hit the jackpot. He told us where we could find a copy of his death certificate issued in 1967. He told us his social security number, and he told us intimate details of his life and scholastic activities at the University of Wisconsin and Cornell University, his instructorship in physics at Cornell, and his top level jobs in government and industry. His photograph and biographical data are given in our publication entitled Spiricom. The fact that Dr. Mueller had written a textbook on electronics and had had a lifelong hobby of studying the theory of music enabled him to help us carry the research far beyond the level we had reached with Doc Nick, and further refine our understanding of the audio frequencies we needed to arrive at our second major breakthrough. It occurred on September 22, 1980. Here it is.
+
+[00:35:46] Dr. Mueller (recording):  
+Oh, yes. ... much better right there, William. ... William. ... you understand? ...
 
 [00:36:00] William O'Neil (recording):  
-Sir. I understood, doctor. Okay. Yes, sir.
+Yes, sir. I understood, doctor.
+
+[00:36:03] Dr. Mueller (recording):  
+Very well. Now I'm going to give you a count of one to ten. One, two, three, four, five, six, seven, eight, nine, ten. ... William.
+
+[00:36:19] William O'Neil (recording):  
+Okay.
+
+[00:36:22] Dr. Mueller (recording):  
+Very well. Mary had a little lamb, its fleece was white as snow, and everywhere that Mary went, the lamb... Play that back ... William. William?
+
+[00:36:39] William O'Neil (recording):  
+Yes, sir.
+
+[00:36:39] Dr. Mueller (recording):  
+Play that back, William.
 
 [00:36:40] William O'Neil (recording):  
 All right, doctor. I'm sorry. I was lighting a cigarette.
 
-[00:36:51] William O'Neil (recording):  
+[00:36:48] William O'Neil (recording):  
+Yes, I did, Doctor.
+
+[00:36:50] Dr. Mueller (recording):  
+Very well. ... One, two, three, four, five, six, seven, eight, nine, ten. Now change that frequency again, William.
+
+[00:37:08] William O'Neil (recording):  
 Very well, Doctor.
 
-[00:36:52] Dr. Mueller (recording):  
-One, one, one, two, three, four, five.
+[00:37:09] Dr. Mueller (recording):  
+One, one, one, one, two, three, four, five.
 
 [00:37:22] George Meek (recording):  
 Well, Mary's little lamb certainly is adding to its claim to immortality. But since one of the first rules of science is that of replication, nothing could be more gratifying than to have Doctor Mueller's conversation confirmed that we have at last established meaningful instrumental communication with a person who has shed his physical body. Now, thanks to Dr. Mueller's contributions to the new communication systems, we want to share a remarkable conversation with another communicator. What makes it remarkable is that he says he died 151 years ago. Fred Ingstrom, which is how he identifies himself, says he lived in a rural area in Virginia and died in 1830. Our check of the scanty birth records of that place and time has not yet confirmed his existence then. But as you learned in the magic of living forever, serial time, as we know it, does not exist in the world of the spirit. When you listen to this next conversation, observe that this quality of Fred Ingstrom's voice, while still robot-like, is vastly better than that of Doc Nick's voice at the time of our first breakthrough.
 
-[00:38:29] Tape recording:  
-Okay. I understand. Now let me simply make a little What do you think? Oh, boy! What a blast! Oh, boy! What a blast! Now, go ahead and laugh. Okay, go, go, go. I see you. I'll make a change in it. Now, I'll say something. Now, give me a count of five. One, two, three, four, five, six... It's down there like a robot. I doubt that very much. I'm going to change it back again. Now give me a count of five. Again. Sorry! I can't. Wait a minute. Sorry! Sorry! Sorry! Sorry! Sorry! Sorry! Yeah, I heard you. Wait a minute. I'll get another count of five. One, two, three. 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 26 27 29 30 31 Oh, what's that you see there? All the stockings in my life. Oh, that's right. Yes, you are very good. Oh, okay.
+[00:38:31] William O'Neil (recording):  
+Would you give me a count of ten?
+
+[00:38:32] Fred Ingstrom (recording):  
+Okay. One, two, three, four, five, six, seven, eight, nine, ten.
+
+[00:38:46] William O'Neil (recording):  
+Yes?
+
+[00:38:47] Fred Ingstrom (recording):  
+Did you understand me, Bill?
+
+[00:38:51] William O'Neil (recording):  
+Yeah, I understood you. Now let me make a little change here, okay?
+
+[00:38:55] Fred Ingstrom (recording):  
+Okay, okay, yeah. ... Oh, boy!
+
+[00:39:03] William O'Neil (recording):  
+What a blast!
+
+[00:39:04] Fred Ingstrom (recording):  
+Oh, boy! You must...
+
+[00:39:08] William O'Neil (recording):  
+Now, go ahead and laugh.
+
+[00:39:10] Fred Ingstrom (recording):  
+Ho, ho, ho.
+
+[00:39:12] William O'Neil (recording):  
+Okay, ho, ho, ho. Let's see. I'll make a change in it. Now say something. Give me a count of five.
+
+[00:39:20] Fred Ingstrom (recording):  
+One, two, three, four, five.
+
+[00:39:25] William O'Neil (recording):  
+You sound more like a robot.
+
+[00:39:28] Fred Ingstrom (recording):  
+I do? Maybe I am a robot.
+
+[00:39:31] William O'Neil (recording):  
+I doubt that very much. I'm going to change it back again. Now give me a count of five.
+
+[00:39:39] Fred Ingstrom (recording):  
+One, two, three, four, five.
+
+[00:39:44] William O'Neil (recording):  
+Again. Wait a minute.
+
+[00:39:49] Fred Ingstrom (recording):  
+One, two, three, four, five. Did you hear me, Bill? Did you hear me, Bill?
+
+[00:40:00] William O'Neil (recording):  
+Yeah, I heard you. Wait a minute. Now give me another count of five.
+
+[00:40:07] Fred Ingstrom (recording):  
+One, two, three, four, five.
+
+[00:40:19] William O'Neil (recording):  
+Oh, boy. Oh, boy. Oh, what's that you see there? I was talking to my wife.
+
+[00:40:35] Fred Ingstrom (recording):  
+Oh, that's right. You said you were married. Oh, boy.
+
+[00:40:40] William O'Neil (recording):  
+Okay.
+
+[00:40:41] Fred Ingstrom (recording):  
+Yeah.
 
 [00:40:42] William O'Neil (recording):  
 Oh, boy. I'm glad you have a sense of humor. Well, if you can hear me, you'll be able to hear that because I'll make a tape of it, okay?
@@ -212,16 +305,19 @@ Then, equally frustrating, there would be a totally unexplained termination of c
 I understand. Well, a lot of things I don't understand. Do you have any suggestions, Doctor? Do you have any suggestions? Dr. Mueller? Dr. Mueller? Oh, boy. Dr. Mueller, are you there, sir? Oh, my God. Dr. Mueller? Oh, boy.
 
 [00:55:07] George Meek (recording):  
-In the early months of our conversations with doctor Mueller, the electromagnetic factors, the phase of the moon, sunspots, or other unknown factors, resulted in poor quality of doctor Mueller's voice, as you will notice in this excerpt, in which doctor Mueller responds to Williams' mention of possible surgery. These comments and his observations and his own death, 14 years previously, are worth careful listening, even though the poor quality may try your patience.
+In the early months of our conversations with doctor Mueller, the electromagnetic factors, the phase of the moon, sunspots, or other unknown factors, resulted in poor quality of doctor Mueller's voice, as you will notice in this excerpt, in which doctor Mueller responds to William's mention of possible surgery. These comments and his observations and his own death, 14 years previously, are worth careful listening, even though the poor quality may try your patience.
 
-[00:56:35] Dr. Mueller (recording):  
-Do you understand, William?
+[00:55:39] William O'Neil (recording):  
+Yeah?
+
+[00:55:49] Dr. Mueller (recording):  
+There are times when surgery becomes necessary, but don't worry about it, William. ... Worry will not help the situation. ... Worry will not help in the least. Do you understand, William?
 
 [00:56:37] William O'Neil (recording):  
 Yeah, I understand, but do you understand, Doctor? I know I'm not getting any younger, but—
 
 [00:56:44] Dr. Mueller (recording):  
-I know. I understand, William. Well, in my case, well, I was fortunate. The recession. Well, I don't. Well, I didn't.
+I know. I understand, William. Well, in my case, well, I was fortunate. The recession, however... This is the important thing... You are aware. I was not aware of my ... over here, but you are. So when I got over here, it was like waking up in the morning and not knowing where you were at, you know, or having a bad dream.
 
 [00:57:21] George Meek (recording):  
 There were many discussions on more joyful subjects than surgery and death experiences. Often, the doctor Mueller displayed his delightful humor. In this excerpt, he speaks of his fondness for carrots and cabbages.

@@ -434,13 +434,13 @@ When we sat down to play, she played me a $100,000 freezeout. We, you had to pla
 Sure.
 
 [00:31:59] Amarillo Slim:  
-So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars' worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, Betty, I'm going to have a cup of coffee. Would you like something to drink? She said, Well, thank you." Slim said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" "Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
+So prior to playing, they're going after the chips. Well, it takes a little while to get a couple hundred thousand dollars' worth of chips and get a couple of decks and the dealer and everything. So as I said, I'm a coffee hound anyway. I said, "Betty, I'm going to have a cup of coffee. Would you like something to drink?" She said, "Well, thank you, Slim," said, "I would. I'd like some hot tea." So they brought her some hot tea. While they're getting all this ready, and I'd finished my coffee, I looked at her and I said, "Betty, how was your tea?" "Ooh, the tea was very nice, Slim. Thank you very much. I enjoyed it." Well, in about 40 minutes after that, well, a pot come up that a show dog couldn't jump over. I mean, it's really in technicolor. You know what I'm saying?
 
 [00:32:40] Art Bell:  
 Yeah.
 
 [00:32:41] Amarillo Slim:  
-So I say to her, "Betty, how do you like your hand?" She said, "Oh, Slim, this is a real good hand. I know that won't grow lies. You understand? That's not what she said about that tea. That was on the square. You know, she didn't know that was a trick for her.
+So I say to her, "Betty, how do you like your hand?" She said, "Oh, Slim, this is a real good hand." Well, I know that little girl lied. You understand? That's not what she said about that tea. And that was on the square. You know, she didn't know that was a trick for her.
 
 [00:32:57] Art Bell:  
 Oh, that's a tell.
@@ -452,7 +452,7 @@ Well, I called her.
 Yeah.
 
 [00:33:00] Amarillo Slim:  
-And I called her with the weakest ten. I called her with two fives. I'm talking about something that a couple of years good salary, you know. And it got awful quiet in that room. But I knew her hand, so word got out. Some stupid interstellar thing went and told her what had happened to her. So the next time she played me, she played me again. Next time she played me, she played me down at the Golden Nugget. Yeah, I know it was. And they had told her that she couldn't talk to me, so she showed up with one of them little discs that plays music and headphones over both ears.
+And I called her with the weakest ten. I called her with two fives. I'm talking about something that a couple of years good salary, you know. And it got awful quiet in that room. But I knew her hand, so word got out. Some stupid interstellar thing went and told her what had happened to her. So the next time she played me, she played me again. Next time she played me, she played me down at the Golden Nugget. Yeah, I know it was. And they had told her that she couldn't talk to me, so she showed up with one of them little old discs that plays music and headphones over both ears.
 
 [00:33:41] Art Bell:  
 Yeah.

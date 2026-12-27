@@ -1677,7 +1677,13 @@ Yeah, it's the fastest rocket ever fired.
 I I find that very difficult to believe, since we have not been able to achieve, but for a very split second, the fusion process in the biggest labs that we have in the world. How did he do that?
 
 [01:51:24] Caller 14 (Don):  
-He did it because he didn't go to school, and they didn't tell him that he couldn't do it. And he was working quantum mechanics, and he tied in with Stephen Hawking. Stephen Hawking's gave him some help on it.
+He did it because he didn't go to school, and they didn't tell him that he couldn't do it.
+
+[01:51:31] Art Bell:  
+Uh-huh.
+
+[01:51:32] Caller 14 (Don):  
+And he was working quantum mechanics, and he tied in with Stephen Hawkings. Stephen Hawkings gave him some help on it.
 
 [01:51:39] Art Bell:  
 Is Mr. Adair alive?
