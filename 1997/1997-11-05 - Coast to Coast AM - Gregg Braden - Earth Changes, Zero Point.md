@@ -426,7 +426,13 @@ On a scale of 1 to 10. That's how much our magnetic fields have declined in the 
 So you're talking specifically about the actual strength of the magnetic field?
 
 [00:34:54] Gregg Braden:  
-Yes, the composite magnetics of the Earth.
+Yes, the composite-
+
+[00:34:55] Art Bell:  
+Poles.
+
+[00:34:56] Gregg Braden:  
+Magnetics of the Earth.
 
 [00:34:57] Art Bell:  
 On a scale of 1 to 10, we were at 10. How long ago?
@@ -438,7 +444,7 @@ On a scale of 1 to 10, we were at 10. How long ago?
 2,000 years ago.
 
 [00:35:04] Gregg Braden:  
-We had a peak, and that number has declined.
+We had a peak, and that number has declined, and-
 
 [00:35:06] Art Bell:  
 That would be a 10.

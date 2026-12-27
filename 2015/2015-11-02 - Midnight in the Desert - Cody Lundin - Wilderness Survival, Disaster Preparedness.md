@@ -18,7 +18,7 @@ Mystery and confusion surrounding the final moments of that Russian jetliner tha
 
 All right, Cody Lundin, rather, is an internationally recognized professional in the field of primitive living skills, modern wilderness survival, and urban self-reliance training. Urban, mind you, with 26 years of hands-on teaching experience. Due to his intimate understanding of the physics, psychology, physiology of human survival, he is routinely featured as the consulting expert on real-world emergencies for national and international news outlets. He has trained private, corporate, and government agencies, thousands of students, dozens of national and international media sources in outdoor survival, primitive living skills, and urban preparedness. So, those of you who thought that all the urban people would be out of luck tonight are wrong. He will be able to speak to that. Now, he'll be coming up in just a moment. I want to say one more thing.
 
-Ted Koppel, interestingly, was on CNN earlier today, and it was quite an unusual segment, I must say. It turns out that Ted Koppel has taken on the issue of the grid. He believes that our internet infrastructure in America, which you know he pointed out was originally designed for scientists and professors to talk to each other and exchange ideas, and now is in the hands of virtually everybody, wasn't designed to be protected particularly. And he says that anybody, meaning nation states anyway, can bring down our grid completely, just flat, bring it down. Russia and China, he pointed out, not likely to do it because well, we can do it too, and maybe better. So, the mutual assured destruction scenario of that between big nations is unlikely. However, we've got Korea, we've got the guys dressed in black in the Middle East, and they don't care about any of that. They want everything to come down. And he pointed out that if the grid went down for two years, and that's what he thought it would-two years-that in one year, one year of the grid being down, only one in ten in America would survive. And I know you're probably sitting out there and going, "Ah, come on, it just ain't so." One in ten without electricity couldn't survive. Well, it's probably accurate. I'm sure it's accurate. It may even be undersaid. Might be worse than that. And I have urged people for years, beginning probably 20 years ago, just as an experiment, go outside, find the big master switch near your, you know, your power meter reader, and turn off the electricity for your house and try and live for a day, two days. See how that goes. It's an interesting experiment. You all might probably not want to try, but if you do, you'll learn a lot.
+Ted Koppel, interestingly, was on CNN earlier today, and it was quite an unusual segment, I must say. It turns out that Ted Koppel has taken on the issue of the grid. He believes that our internet infrastructure in America, which you know he pointed out was originally designed for scientists and professors to talk to each other and exchange ideas, and now is in the hands of virtually everybody, wasn't designed to be protected particularly. And he says that anybody, meaning nation states anyway, can bring down our grid completely, just flat, bring it down. Russia and China, he pointed out, not likely to do it because well, we can do it too, and maybe better. So, the mutual assured destruction scenario of that between big nations is unlikely. However, we've got Korea, we've got the guys dressed in black in the Middle East, and they don't care about any of that. They want everything to come down. And he pointed out that if the grid went down for two years, and that's what he thought it would-two years-that in one year, one year of the grid being down, only 1 in 10 in America would survive. And I know you're probably sitting out there and going, "Ah, come on, it just ain't so. 1 in 10 without electricity couldn't survive?" Well, it's probably accurate. I'm sure it's accurate. It may even be undersaid. Might be worse than that. And I have urged people for years, beginning probably 20 years ago, just as an experiment, go outside, find the big master switch near your, you know, your power meter reader, and turn off the electricity for your house and try and live for a day, two days. See how that goes. It's an interesting experiment. You all might probably not want to try, but if you do, you'll learn a lot.
 
 [00:09:33] Art Bell:  
 All right, coming up after the break, Cody Lundin. And I'm already getting tons of messages, so he's got a lot of fans out there on the internet. He did a show called Dual Survival. Maybe you saw it on the Discovery Channel. I'm Art Bell.
@@ -236,22 +236,34 @@ Dark Matter Network News. This is Amy Martin. One student was shot dead and anot
 Mystery and confusion surrounded the final moments of a Russian jetliner that plummeted suddenly from high altitude in the Egyptian desert on Saturday, killing all 224 people aboard. The airline Monday ruled out pilot error or a technical fault, but Russian aviation officials dismissed those comments as premature. Some aviation experts raised the possibility that a bomb on board the Metrojet Airbus A321-200 brought it down, while others cited an incident in 2001 when the aircraft grazed the runway with its tail while landing. An assistant prosecutor in West Virginia has been suspended after pulling a gun and threatening to shoot fake spiders scattered around the office as Halloween decorations. Logan County prosecuting attorney John Bennett tells media outlets that Chris White informed other employees that he is quote, "deathly afraid of spiders" before threatening to shoot. Bennett says he was out of the office at the time, but was told about the incident by shaken employees. The spider decorations were moved just prior to Halloween, and Bennett has barred anyone other than the agency's investigator from carrying guns in the office. This has been Amy Martin for Dark Matter Network News.
 
 [00:28:17] Art Bell:  
-And he's a very cool dude. And again, I'm going to go back for a second to what Ted Koppel said, and it was that if somebody brings down our grid, it'd be down for two years. And he said one out of ten people would be left alive in the United States. And I- we talked about it, but I'm not sure it got an exact answer. Do you think that would be accurate, Cody?
+And he's a very cool dude. And again, I'm going to go back for a second to what Ted Koppel said, and it was that if somebody brings down our grid, it'd be down for two years. And he said 1 out of 10 people would be left alive in the United States. And I- we talked about it, but I'm not sure it got an exact answer. Do you think that would be accurate, Cody?
 
 [00:28:40] Cody Lundin:  
 What do we have? I think we have like 386 million people in the U.S. Isn't that about right?
 
 [00:28:45] Art Bell:  
-Yes, about right. Yeah.
+Yes, about-
+
+[00:28:45] Cody Lundin:  
+Somewhere around there?
+
+[00:28:46] Art Bell:  
+About right. Yeah.
 
 [00:28:47] Cody Lundin:  
 So my math sucks. So what is that? If Ted Koppel is right, how many people is that?
 
 [00:28:53] Art Bell:  
-We don't have to do the math. I mean, it's just God. It's not many people. One in ten left alive.
+We don't have to do the math. I mean, it's just- it's-
+
+[00:28:55] Cody Lundin:  
+Thank God.
+
+[00:28:57] Art Bell:  
+It's not many people. 1 in 10 left alive.
 
 [00:29:00] Cody Lundin:  
-One in ten. I think that's well. It depends. You know, again, you know, because I'm used to these. Hey, Cody. You know, and they want this pat answer. You know, and as if I'm McDonald's or something. So.
+1 in 10. I think that's- well, it depends. You know, again, you know, because I'm used to these, "Hey, Cody," you know, and they want this pat answer. You know, and as if I'm McDonald's or something. So it depends.
 
 [00:29:11] Art Bell:  
 All right. Well, then, or just take it this way: Would the majority of the Americans be dead before a year went by without power?
