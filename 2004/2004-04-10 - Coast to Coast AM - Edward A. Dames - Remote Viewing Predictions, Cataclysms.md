@@ -731,10 +731,22 @@ That was muck with an M. In case, you know, Howard Stern fans are listening. Oh.
 The Coming Global Superstorms. When did you think that would happen, Art? When you wrote the book? Did you have any idea?
 
 [01:12:55] Art Bell:  
-Ah, no, Ed. I just see it on the way. I saw it on the way. Then, actually, you know, I saw it on the way back when I wrote something called The Quickening, and I just sharpened the focus with Global Superstorm. But no, timeline-wise, no. This year. I could feel this. This year.
+Ah, no, Ed. I just see it on the way. I saw it on the way. Then, actually, you know, I saw it on the way back when I wrote something called The Quickening, and I just sharpened the focus with Global Superstorm. But no, timeline-wise, no.
+
+[01:13:13] Edward A. Dames:  
+This year.
+
+[01:13:14] Art Bell:  
+I could feel us ex- This year?
 
 [01:13:17] Edward A. Dames:  
-This year. Yeah, remember the F5 tornado that I saw coming? Yes. Yes. Watch, watch what happened this year. So the superstorms that you were perceiving are going to begin this year, 2004. Those are the biggest things this year. Now that's a global superstorm, just as you perceived it. It isn't just Ohio which is going to get hit with one.
+This year. Yeah, remember the F5 tornado that I saw coming?
+
+[01:13:21] Art Bell:  
+Oh, yes. Yes.
+
+[01:13:22] Edward A. Dames:  
+Watch, watch what happens this year. So the superstorms that you were perceiving are going to begin this year, 2004. Those are the biggest things this year. Now that's a global superstorm, just as you perceived it. It isn't just Ohio which is going to get hit with one.
 
 [01:13:38] Art Bell:  
 We're actually, as you and I speak right now, if you look across fully one-half of the United States at the U.S.-Mexican border and above and below, I talked to a man in the first hour, Ed, who had lost power, was sitting there in the candlelight, calling me because of the violent storms, tornadoes. He said on the radar all around him, really, really bad weather all across. I mean, violent.

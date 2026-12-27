@@ -2002,13 +2002,19 @@ Good luck in finding it. It's actually very very interesting. It's very cumberso
 Oh yes. Well, look. First of all, I don't know a lot about Stigmata, the phenomena, the motion picture. I have not seen it, but I know that people are talking about it like crazy, and I'm going to see it, and I'm going to have the director on if I'm lucky tomorrow night.
 
 [02:46:09] Caller 13:  
-Yeah, they reference the book of Thomas many times. Really? In the movie, so.
+Yeah, they reference the book of Thomas many times.
+
+[02:46:13] Art Bell:  
+Really?
+
+[02:46:14] Caller 13:  
+In the movie, so.
 
 [02:46:14] Art Bell:  
-What is the basic storyline of Stigmata? Can you without giving it away too much, you know, or important parts? Can you tell us?
+What is the basic storyline of Stigmata? Can you without giving it away too much, you know, or important parts? Can you tell us generally?
 
 [02:46:24] Caller 13:  
-Excited film. I hate when people give too much away, so I will be generous about that. A woman is manifesting the stigmata, and a member of the Catholic Church, basically an Inquisition type of segment in the Catholic Church, who's sent to cover up things if they are too controversial, is sent to investigate. And despite his higher ups telling him not to pursue this any further, he continues to pursue the case.
+I studied film. I hate when people give too much away, so I will be generous about that. A woman is manifesting the stigmata, and a member of the Catholic Church, basically an Inquisition type of segment in the Catholic Church, who's sent to cover up things if they are too controversial, is sent to investigate. And despite his higher ups telling him not to pursue this any further, he continues to pursue the case.
 
 [02:46:58] Art Bell:  
 Oh, it sounds very good. Sounds very good. Well, we all know the Catholic Church in reality never covers anything up, right? Never,
