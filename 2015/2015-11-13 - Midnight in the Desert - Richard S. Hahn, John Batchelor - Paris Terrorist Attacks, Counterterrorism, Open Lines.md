@@ -937,11 +937,7 @@ Yeah, I mean, I you know it's yeah, I'd have to agree with that. I mean,
 [01:30:50] Art Bell:  
 Everybody gets so mean in what they say.
 
-[01:30:55] Caller 10:  
-Thanks
-
-[01:30:58] Art Bell:  
-For the call. I cut out what you know it's like calling the president of Muslim right or I won't go into what he said, but I'm not going to allow that, and it's not productive in the discussion of what to do anyway. Let's go to Dave on Skype. Hello, Dave.
+Thanks for the call. I cut out what- You know, it's like calling the president a Muslim, right? Or I won't go into what he said, but I'm not going to allow that, and it's not productive in the discussion of what to do anyway. Let's go to Dave on Skype. Hello, Dave.
 
 [01:31:21] Caller 11 (Dave):  
 Hey,
@@ -953,19 +949,25 @@ Hey.
 Oh, may I just say that it's absolutely a delight to talk to you,
 
 [01:31:28] Art Bell:  
-You may,
+You may.
 
 [01:31:28] Caller 11 (Dave):  
-Mister Bell. Thank you. Thank you very much. Although I'll require you and your audience a bit of a patience with me because I don't English is not my mother tongue.
+Mister Bell, yeah.
+
+[01:31:30] Art Bell:  
+Thank you.
+
+[01:31:31] Caller 11 (Dave):  
+Thank you very much. Although I'll require you and your audience a bit of a patience with me because I don't- English is not my mother tongue.
 
 [01:31:40] Art Bell:  
 What is?
 
 [01:31:40] Caller 11 (Dave):  
-What
+So I might-
 
 [01:31:42] Art Bell:  
-Is your mother tongue?
+What is your mother tongue?
 
 [01:31:44] Caller 11 (Dave):  
 It's Russian, actually.
@@ -974,7 +976,13 @@ It's Russian, actually.
 Russian. Oh, Russian. Okay, excellent. Good. Proceed.
 
 [01:31:51] Caller 11 (Dave):  
-Well, yeah. Though I'm not from Russia per se. I'm from country that's called Turkmenistan. Okay. Not sure. Many people can point the finger on the globe to point that country, but it's ex-USSR, sort of a satellite republic.
+Well, yeah. Though I'm not from Russia per se. I'm from country that's called Turkmenistan.
+
+[01:31:58] Art Bell:  
+Okay.
+
+[01:31:58] Caller 11 (Dave):  
+I'm not sure many people can point the finger on the globe to point that country, but it's ex-USSR, sort of a satellite republic.
 
 [01:32:10] Art Bell:  
 Sure.
@@ -983,10 +991,16 @@ Sure.
 Now it's interesting topic today, and I was shocked to find out, as everybody else, what happened in France. But I just want to say that I was back in Moscow. I think it's about 2003 when they had a hostage situation in their Nord Ost. I believe it was called the musical, the show that they had, and there was about 700 hostages.
 
 [01:32:39] Art Bell:  
-I recall. Was
+I recall.
 
 [01:32:40] Caller 11 (Dave):  
-Taking. Yeah. So I was as I was hearing, I was teaching at that moment when that happened today, actually, and I was thinking about that back in Moscow, and I was hoping that French government would contact the Russian government, so to speak, to kind of get those clues and those tactics that they were using back then and what they learned, because from what I remember, they were the Russians Spetsnaz. That's the special right tactical group. They were using the sort of a sleep gas.
+Was taking. Yeah. So I was as I was hearing, I was teaching at that moment when that happened today, actually, and I was thinking about that back in Moscow, and I was hoping that French government would contact the Russian government, so to speak, to kind of get those clues and those tactics that they were using back then and what they learned, because from what I remember, they were the Russians Spetsnaz. That's the special-
+
+[01:33:14] Art Bell:  
+Right.
+
+[01:33:15] Caller 11 (Dave):  
+Tactical group. They were using the sort of a sleep gas.
 
 [01:33:20] Art Bell:  
 Yes.

@@ -1435,22 +1435,28 @@ The headline is "Anti-Gravity Propulsion Comes Out of the Closet." Boeing, the w
 It kind of sounds like flying saucer stuff, you know?
 
 [01:43:44] Art Bell:  
-Kind
+Kind of, huh?
 
 [01:43:45] Ky Michaelson:  
-Of. The theory is out there. That's going to be a fun deal if that happens because that's going to open up a can
+The theory is out there. That's going to be a fun deal if that happens because that's going to open up a can of worms.
 
 [01:43:52] Art Bell:  
-Of worms. Well, at the very least, it has implications for energy needs for this country because that kind of propulsion system, of course, would create energy in a way that we really, really, really, really need right now. Well,
+Well, at the very least, it has implications for energy needs for this country because that kind of propulsion system, of course, would create energy in a way that we really, really, really, really need right now. And-
 
 [01:44:07] Ky Michaelson:  
-I've seen something another real interesting propulsion system, and that's using a laser. And I was at a seminar where they had a like a small flying saucer that was made out of titanium, and they had it up on the rod and they spun it with air and then they fired the laser.
+Well, I've seen something, another real interesting propulsion system, and that's using a laser. And I was at a seminar where they had a like a small flying saucer that was made out of titanium.
+
+[01:44:21] Art Bell:  
+Mm-hmm.
+
+[01:44:22] Ky Michaelson:  
+And they had it up on the rod and they spun it with air and then they fired the laser.
 
 [01:44:25] Art Bell:  
-Had
+At it.
 
 [01:44:26] Ky Michaelson:  
-It. And this thing was actually flying. The problem is the heat was so high that I mean that that it you know it was way up in the air when it disintegrated just turned to sparks boom and just appeared and and titanium can withstand a tremendous amount of heat. So then that last thing I heard that they were going to be making a ceramic one and then going over to Russia because they're supposed to have the most powerful lasers in the world.
+And this thing was actually flying. The problem is the heat was so high that I mean that that it you know it was way up in the air when it disintegrated just turned to sparks, boom, and disappeared. And titanium can withstand a tremendous amount of heat. So then that last thing I heard that they were going to be making a ceramic one and then going over to Russia because they're supposed to have the most powerful lasers in the world.
 
 [01:44:49] Art Bell:  
 As a matter of fact, Russia is where this technology came from that Boeing is proceeding with right now.
@@ -2263,10 +2269,10 @@ It's going to be- It's going to happen, and believe me, the civilians are going 
 If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I kind of halfway believe it. I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
-I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh 250 pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in 1,000 years from now, but when we're someplace else. But you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
+I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh 250 pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in 1,000 years from now, but when we're someplace else. But you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in the near future.
 
 [02:28:26] Art Bell:  
-Future. I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that?
+I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that?
 
 [02:28:58] Ky Michaelson:  
 Sure. Our team is very capable of doing that too, but it's called money. I mean,

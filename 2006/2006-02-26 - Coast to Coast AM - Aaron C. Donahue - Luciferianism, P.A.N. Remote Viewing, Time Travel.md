@@ -398,16 +398,16 @@ But Lucifer is was the leader of the choir. He got into a battle with Satan, and
 Now you know you know all this from extraterrestrials.
 
 [00:28:16] Caller 6 (Daniel):  
-Extraterrestrials. I've talked to their leader. The government knows as Semyazy. We're
+Extraterrestrials. I've talked to their leader, who the government knows as Semyazy. We're getting-
 
 [00:28:20] Art Bell:  
-Getting. Why have has their leader come to you? Instead of you know George Bush or I don't know.
+Why have- has their leader come to you instead of, you know, George Bush or I don't know?
 
 [00:28:27] Caller 6 (Daniel):  
-Well, they also they are in contact with the Bush administration. They're giving the Bush administration alien technology in exchange for certain concessions. In the days of Egypt, we were used to play.
+Well, they also they are in contact with the Bush administration. They're giving the Bush administration alien technology in exchange for certain concessions. In the days of Egypt, we were used as slaves.
 
 [00:28:38] Art Bell:  
-What kind of concessions are they going to start running ports or what?
+Like what kind of concessions? Are they going to start running ports or what?
 
 [00:28:40] Caller 6 (Daniel):  
 They have the technology to enslave us with the mark of the beast microchip, but we're getting alien technology in exchange for that. Now, Lucifer was renamed Adam. He genetically engineered Eve, and he is being replaced by Jesus eventually. But Satan is here right now. He's in contact with the United States government. The entire Earth's population is going to be enslaved with the mark of the beast.

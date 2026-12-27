@@ -1136,13 +1136,13 @@ That's right.
 That's really what it is. And you say he will not sign it himself.
 
 [01:29:54] Malachi Martin:  
-Well, he may. He may finally sign it and then resign. He
+Well, he may. He may finally sign it and then resign. He may.
 
 [01:29:58] Art Bell:  
-May. I see.
+Uh-huh. I see.
 
 [01:29:59] Malachi Martin:  
-The pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. We all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
+And the pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. We all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
 
 [01:30:51] Art Bell:  
 Well, I would like to get your views on it. And to start with, let me ask you: I have no idea such a document existed. Would it not, in a way, for him to hold on in a way past the point where this document would have taken effect had it been signed? For him to hold on and then sign it at the very end, would that not be, in essence, morally wrong if not sinful?
