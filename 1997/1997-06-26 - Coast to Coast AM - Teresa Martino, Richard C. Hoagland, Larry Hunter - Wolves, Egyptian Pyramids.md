@@ -2000,19 +2000,25 @@ Possibly could be.
 Larry, how many pounds of these samples did you bring back?
 
 [02:35:54] Larry Hunter:  
-One rock was eight pounds in its own right, a huge block of this stone. The rest were small where they would bust up.
+One rock was eight pounds in its own right, a huge block of this stone. The rest were small little, where they would bust up, bust up, bust up.
 
 [02:36:03] Art Bell:  
-All right, I need to tell everybody that we have been desperately trying to get the three photographs just mentioned. They're being faxed to you now, Richard. Well, not fax. No, they're being emailed to. They're being hopefully emailed to Keith Rowland, who will get them up on the website. So I want to tell everybody before we lose some of the affiliates here at the top of the hour to be checking my website because these photographs are going to be there. The ones you just heard described, showing evidence of illegal digging, serious illegal.
+All right, I need to tell everybody that we have been desperately trying to get the three photographs just mentioned.
+
+[02:36:09] Larry Hunter:  
+They're being faxed to you now, Richard.
+
+[02:36:11] Art Bell:  
+Well, not faxed. No, they're being emailed to. They're being hopefully emailed to Keith Rowland, who will get them up on the website. So I want to tell everybody before we lose some of the affiliates here at the top of the hour to be checking my website because these photographs are going to be there. The ones you just heard described, showing evidence of illegal digging, serious illegal.
 
 [02:36:36] Larry Hunter:  
-We don't know if it's illegal. They could have permission and it's all secret. So be careful. I would say
+We don't know if it's illegal. They could have permission and it's all secret. So be careful how we say illegal.
 
 [02:36:41] Art Bell:  
-Illegal.
+Secret digging?
 
 [02:36:42] Larry Hunter:  
-Secret digging. I don't know. I just don't want to.
+I don't know. I just don't want to say...
 
 [02:36:44] Art Bell:  
 Do you want to say secret? Is it safe to say secret digging?
@@ -2084,16 +2090,34 @@ It is, and we'll get back to my guests Larry Hunter and Richard C. Hoagland in a
 There's pieces we need to fill in.
 
 [02:42:22] Art Bell:  
-All right, we'll fill them in a second. I want to inform the audience who's going to be up on the website looking like crazy for these photographs that it's going to be a couple hours at minimum, and even then we may not get them up there. There's going to be a FedEx delivery to me, and I will personally scan the photographs, and we'll have that underway.
+All right, we'll fill them in a second. I want to inform the audience who's going to be up on the website looking like crazy for these photographs that it's going to be a couple hours at minimum, and even then we may not get them up there. There's going to be a FedEx delivery to me, and I will personally scan the photographs, and we'll have that underway. And I should receive...
 
-[02:42:40] Richard C. Hoagland:  
-And I should FedEx delivery to me, and I will scan them and get them to Keith. So we'll have multiple sources. You understand that this all basically blew up. I didn't exactly want to do this way. Me either. When well, thank you, Larry. When Larry arrived back, literally yesterday afternoon, he called me. He literally hit the house, dead tired after a ten-hour flight. Seventeen. You know, mosquito bitten and whatever.
+[02:42:42] Richard C. Hoagland:  
+A FedEx delivery to me, and I will scan them and get them to Keith.
+
+[02:42:46] Art Bell:  
+Yeah.
+
+[02:42:46] Richard C. Hoagland:  
+So we'll have multiple sources. You understand that this all basically blew up. I didn't exactly want to do this this way.
+
+[02:42:52] Larry Hunter:  
+Me either.
+
+[02:42:53] Richard C. Hoagland:  
+When... Well, thank you, Larry. When Larry arrived back, literally yesterday afternoon, he called me. He literally hit the house, dead tired after a ten-hour flight.
+
+[02:43:06] Larry Hunter:  
+Seventeen.
+
+[02:43:06] Richard C. Hoagland:  
+You know, mosquito bitten and whatever.
 
 [02:43:08] Art Bell:  
-Seventeen, he said.
+Seventeen, he said. Yeah, right.
 
 [02:43:09] Richard C. Hoagland:  
-Yeah, walked in the door and called me and said, I'm back. And then he told me what he had done with the general, with the police, with his editor friend of this major Cairo newspaper. And I knew that it was going to hit the fan this morning.
+Walked in the door and called me and said, I'm back. And then he told me what he had done with the general, with the police, with his editor friend of this major Cairo newspaper. And I knew that it was going to hit the fan this morning.
 
 [02:43:24] Art Bell:  
 And so we had to get it on the air before…
@@ -2381,13 +2405,25 @@ Mmm, kind of.
 Yes. Kind of a confluence. Anyway, I guess to put this all in perspective, we need to understand that the Egyptians are their own masters, or they're supposed to be. They have the pyramids. It is on their land, in their country. They are a sovereign nation. There are people who have the view that what's in the pyramids, or we think may be in them, belongs to the wider world. But if there is a group with a secret deal, digging secret tunnels and transferring things to NASA or to JPL or to anybody else, it needs to be exposed, and it's not a trivial story. And that's what we're working on here. A lot of people will say, "Well, big deal, Egyptians digging in the pyramids, so what?" But
 
 [03:02:05] Richard C. Hoagland:  
-Well, the so what here, of course, is it drives to the heart of what is the pyramid, what is Giza, what is the significance for the planet or humankind, yes. For a connection to an extraordinary high-tech program to explore space, this is beginning to really round out the theory, the model, that the Giza Plateau is one set of artifacts that are in fact the relics of a former high-tech epoch of civilization, human civilization, perhaps twelve, five, thirteen thousand years old.
+Well, the so what here, of course, is it drives to the heart of what is the pyramid, what is Giza, what is the significance for the planet or humankind?
+
+[03:02:15] Art Bell:  
+Yes.
+
+[03:02:16] Richard C. Hoagland:  
+For a connection to an extraordinary high-tech program to explore space, this is beginning to really round out the theory, the model, that the Giza Plateau is one set of artifacts that are in fact the relics of a former high-tech epoch of civilization, human civilization, perhaps twelve, five, thirteen thousand years old.
 
 [03:02:41] Larry Hunter:  
 If I could throw in, I would say several million.
 
 [03:02:44] Richard C. Hoagland:  
-Well, maybe in recurring cycles, and that's a long discussion, Larry, that we need to reserve for another program. Right. The point is that the model that we have been putting forward now, ever since we discovered this arcane and mysterious connection between NASA and this ancient Egyptian cosmology, and a key linchpin, a man picked by President Nixon to literally design the landing sites, to pick the landing sites on the moon for the Apollo astronauts, who then went on to become a very high-ranking official in the Egyptian government under Sadat. That connection has to be explored.
+Well, maybe in recurring cycles, and that's a long discussion, Larry, that we need to reserve for another program.
+
+[03:02:50] Larry Hunter:  
+Right.
+
+[03:02:50] Richard C. Hoagland:  
+The point is that the model that we have been putting forward now, ever since we discovered this arcane and mysterious connection between NASA and this ancient Egyptian cosmology, and a key linchpin, a man picked by President Nixon to literally design the landing sites, to pick the landing sites on the moon for the Apollo astronauts, who then went on to become a very high-ranking official in the Egyptian government under Sadat. That connection has to be explored.
 
 [03:03:20] Larry Hunter:  
 Let me give you a theory on that, Richard. Maybe some of those items that you and your Clementine programs that you were going around the country is that you were theorizing that objects were brought back. Is it possible that those objects are what Farouk took into the Queen's room?
@@ -2465,7 +2501,31 @@ All right, Bauval and Hancock been informed of what you two know?
 I've invited them to go with me, and they were going to go, and then they backed out several times back. Of let's say, took five, four trips last year, and in the February trip, I invited them, but then Robert Bauval didn't want to be a part of it, and it's his theory, and his theory won't stand up to scientific right ascension declination scrutiny of meridian passages, the sequence of Rigel and
 
 [03:14:02] Richard C. Hoagland:  
-Larry. Let me cut in here and try to simplify it just a little bit. What Bauval has laid out in his book is a very interesting idea that the three main pyramids on the Giza plateau correspond to the belt stars in the constellation of Orion, I.e. Osiris. What Larry has been doing quietly for about 18 years is trying to find independently, even earlier, all the other stars in the Osiris Orion constellation, as marked by aging, crumbling little bits of pyramidal architecture in the desert sands of Egypt. At the surface level. At the surface level, and using this modern GPS technology, remember Magellan, astro archaeology. That's what I like to call. He is able to sight himself in the desert, sure, on a mound, and correlate that cartographic map position on the Earth on the Sahara Plain with the celestial position the star corresponding to that spot in the sky over Egypt itself. It's a literal equivalent of what we've been doing in the computer, and what he has discovered, and what we're in the process of carefully corroborating, is that the Orion he has now found, corresponding to all the other stars above and beyond the three belt stars, is an Orion that is subtly different than the Orion we now see. And when you look at the positions of that Orion constellation, and you plug in the proper motions, the actual drift in space of the stars, you find that those stars correspond to the Orion as it would have appeared over Egypt several hundred thousand to perhaps a million years ago. Take away the to several, and I'll be. That's why there's a certain figure of uncertainty here, but that's why I think Larry is on the correct trail of the and longevity and the ancient magnitude of this civilization and the various cycles and epochs it's gone through and how all this information has become and has been handed down to us through some preservers, some core group, and the fact that I can now find the same information showing up at the centerpiece of the American space program with key personnel connected between these two cultures, should provoke everyone listening to us tonight to want to know what in the world is going on and what's going to come to a climax on July 20th, 1997.
+Larry. Let me cut in here and try to simplify it just a little bit. What Bauval has laid out in his book is a very interesting idea that the three main pyramids on the Giza plateau correspond to the belt stars in the constellation of Orion, I.e. Osiris. What Larry has been doing quietly for about 18 years is trying to find independently, even earlier, all the other stars in the Osiris Orion constellation, as marked by aging, crumbling little bits of pyramidal architecture in the desert sands of Egypt.
+
+[03:14:38] Larry Hunter:  
+At the surface level.
+
+[03:14:39] Richard C. Hoagland:  
+At the surface level, and using this modern GPS technology, remember Magellan?
+
+[03:14:44] Larry Hunter:  
+Astro-archaeology. That's what I like to call it.
+
+[03:14:47] Richard C. Hoagland:  
+He is able to sight himself in the desert...
+
+[03:14:50] Art Bell:  
+Sure.
+
+[03:14:51] Richard C. Hoagland:  
+On a mound, and correlate that cartographic map position on the Earth on the Sahara Plain with the celestial position the star corresponding to that spot in the sky over Egypt itself. It's a literal equivalent of what we've been doing in the computer, and what he has discovered, and what we're in the process of carefully corroborating, is that the Orion he has now found, corresponding to all the other stars above and beyond the three belt stars, is an Orion that is subtly different than the Orion we now see. And when you look at the positions of that Orion constellation, and you plug in the proper motions, the actual drift in space of the stars, you find that those stars correspond to the Orion as it would have appeared over Egypt several hundred thousand to perhaps a million years ago.
+
+[03:15:53] Larry Hunter:  
+Take away the to several, and I'll be happy.
+
+[03:15:56] Richard C. Hoagland:  
+That's why there's a certain figure of uncertainty here, but that's why I think Larry is on the correct trail of the and longevity and the ancient magnitude of this civilization and the various cycles and epochs it's gone through and how all this information has become and has been handed down to us through some preservers, some core group, and the fact that I can now find the same information showing up at the centerpiece of the American space program with key personnel connected between these two cultures, should provoke everyone listening to us tonight to want to know what in the world is going on and what's going to come to a climax on July 20th, 1997.
 
 [03:16:44] Larry Hunter:  
 Well, I'm going to give a presentation in Laughlin, Nevada, and around August there's a week presentation there put on by Bob Brown. I don't, you know, I don't know if it's all right to talk like this, but I have two hours that I'm going to give a presentation of walking an individual through the procession text of Unis' sixth dynasty to where he went from on Helios to a point called Letopolis, making a turn and then going into the center of Zuwat to his fortress, down in a gateway to become Orion. I have literally documented this whole thing. I have the film footage of my 1988 time where I went down in underneath the secret room, and I had an antiquities official making noise that I picked up on my video. So when I get ready for this presentation on August 10th or that week of it, I need this month between where I just finished my research to smooth it all out, get my videos together, and make one heck of a good presentation to get the attention that this is all highly scientific and that it is verifiable by science of modern astronomy and by techniques of GPS and going to the actual site and finding the evidence that supports the location of the match of the star to the terrestrial picture on the Egypt plateau. I've done it. I finished. I'm ready now. As Richard said, I've been doing it for 18 years, and I've been very quiet. You, Art, have got the crack on that because that's really an exclusive on what I've been doing. That I've been very quiet and going over meticulously, and I have the trust of a lot of people. But now it comes to the point where, after the evidence that I just acquired for Richard to support what he already had, is that I'm thoroughly convinced that we've got to stop whatever they're doing right now. Well, if it's not already too late, well, only you know. I would hope not, but for the sake of the things that are there and its potential for whatever humanity. Will benefit from this is that it wasn't ever meant for the grave robber. It was meant for the rightful heirs.
