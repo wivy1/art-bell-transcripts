@@ -740,7 +740,7 @@ Yeah, it's not like you know plutonium or something that's going to radiate ever
 Right.
 
 [01:08:42] Charles Proser:  
-This, if it goes critical, it just stops. Plus, in fission, you know, it's not only the fuel you have to worry about, but it radiates the containment itself. So the containments themselves, all the plants, after a forty or fifty year lifestyle lifecycle, sorry, are themselves nuclear waste. For example, in San Onofre, we've got a big containment. We don't know what to do with.
+This, if it goes critical, it just stops. Plus, in fission, you know, it's not only the fuel you have to worry about, but it radiates the containment itself. So the containments themselves, all the plants, after a 40 or 50 year lifestyle lifecycle, sorry, are themselves nuclear waste. For example, in San Onofre, we've got a big containment. We don't know what to do with.
 
 [01:09:09] Art Bell:  
 I know,

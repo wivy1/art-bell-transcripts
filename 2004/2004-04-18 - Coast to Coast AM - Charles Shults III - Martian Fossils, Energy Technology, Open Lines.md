@@ -1796,7 +1796,7 @@ Now, I know you're probably not aware of this, but Nevada has the highest ratio 
 No, I was not aware.
 
 [02:17:02] Caller 8:  
-We're like seven out of 450 people.
+We're like 7 out of 450 people.
 
 [02:17:05] Art Bell:  
 Although, if you're relating that to the nuclear testing, yeah. Then wait now, wait for me. I think there would be a higher likelihood of it in Utah because actually the testing in Nevada affected the people in Utah more than Nevada.

@@ -217,7 +217,7 @@ Well, on July 20th, 1965, the spacecraft I'm about to talk about, unmanned Sovie
 I do.
 
 [00:19:12] Richard C. Hoagland:  
-Okay. Ah, this is Family Radio, of course, and they sent this spacecraft, which was really designed to go to Mars to broadcast data back from you know ten, twenty, thirty, fifty million miles away. They sent it past the moon. Now they sent it past the moon in such a way that when it got to Mars, Mars was not there. Mars was halfway around the sun. It was like a mission without a purpose.
+Okay. Ah, this is Family Radio, of course, and they sent this spacecraft, which was really designed to go to Mars to broadcast data back from you know 10, 20, 30, 50 million miles away. They sent it past the moon. Now they sent it past the moon in such a way that when it got to Mars, Mars was not there. Mars was halfway around the sun. It was like a mission without a purpose.
 
 [00:19:34] Art Bell:  
 You mean they missed?

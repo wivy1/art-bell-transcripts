@@ -296,7 +296,7 @@ Ten, yeah, 10,800 degrees Fahrenheit. That's 6,000 degrees Celsius. And the fact
 Yes,
 
 [01:00:39] Linda Moulton Howe:  
-It varies from five to about 25 miles. When you realize we are living on the rind of an orange, the skin of an apple, to this gigantic planet that is such a dynamo, literally at the center.
+It varies from 5 to about 25 miles. When you realize we are living on the rind of an orange, the skin of an apple, to this gigantic planet that is such a dynamo, literally at the center.
 
 [01:00:57] Art Bell:  
 Well, okay, that's exactly what I was going to say. What you described sounds like a dynamo, Linda. Does that mean that that's a possible source of gravity?

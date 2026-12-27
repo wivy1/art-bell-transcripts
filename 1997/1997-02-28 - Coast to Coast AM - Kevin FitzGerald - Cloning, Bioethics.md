@@ -302,7 +302,7 @@ Yeah, of course.
 Now, getting funding it's a very competitive thing, and if you were to write up a grant which said we would like to do is is look at this animal model, which has just been sort of created. They would and what experience do you have in doing this? You know, what what success can you promise us? Can you show us that you've had any? So I would say probably until this becomes a little more widespread, until they do more research and get this technique down to where it can be picked up by labs and used and that sort of thing, the other techniques that we have at present will probably be more likely to be employed, especially when you're looking for funding and things like that. But down the road, maybe in a relatively brief time as far as research goes, which could be a few years, yes, I could very much see people saying, I'm interested in this model. I'm interested in applying it to the cancer research that I'm doing.
 
 [00:42:48] Art Bell:  
-Doing. Very good. All right, Doctor, we're at the top of the hour, so you're going to have several minutes-maybe ten, twelve minutes-to relax, go get a cup of coffee, cup of tea, whatever you would like. Okay. I know you're just back. You were on a show in New York, is that right?
+Doing. Very good. All right, Doctor, we're at the top of the hour, so you're going to have several minutes-maybe 10, 12 minutes-to relax, go get a cup of coffee, cup of tea, whatever you would like. Okay. I know you're just back. You were on a show in New York, is that right?
 
 [00:43:02] Kevin FitzGerald:  
 Yeah, I was on. Well, no, actually, that-that I didn't go to. They ended up choosing to go in a different direction, so I didn't have to go.

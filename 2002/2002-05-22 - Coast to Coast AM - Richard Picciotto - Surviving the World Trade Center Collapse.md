@@ -1457,7 +1457,7 @@ Black.
 There was no light to be coming through. Right. So black. Oh, I've got it. Yeah.
 
 [01:56:51] Richard Picciotto:  
-And also, outside the surrounding buildings were on fire. We had a we had buildings ranging from nine to 47 stories. Six World Trade Center was a 47-story building that was completely engulfed in fire. That eventually collapsed also a few hours later.
+And also, outside the surrounding buildings were on fire. We had a we had buildings ranging from 9 to 47 stories. Six World Trade Center was a 47-story building that was completely engulfed in fire. That eventually collapsed also a few hours later.
 
 [01:57:08] Art Bell:  
 Right.

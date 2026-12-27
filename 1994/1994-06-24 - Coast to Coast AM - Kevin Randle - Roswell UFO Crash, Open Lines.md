@@ -769,7 +769,7 @@ I live in Iowa myself, and the University of Iowa has all those magazines there.
 [01:00:03] Caller 5:  
 Well, I hope so. I remember seeing the issue, and it fascinated me. And the issue was around my family home for many years.
 
-I went - as a matter of fact, a few years ago when I was back home, I looked for it, but it had gone, probably been thrown out. But I know when I was a young lad, somewhere between, oh, let's say, ten, twelve years of age, which would have, I guess, put it, what, forty, fifty-six, maybe fifty-six, fifty-eight?
+I went - as a matter of fact, a few years ago when I was back home, I looked for it, but it had gone, probably been thrown out. But I know when I was a young lad, somewhere between, oh, let's say, 10, 12 years of age, which would have, I guess, put it, what, forty, fifty-six, maybe fifty-six, fifty-eight?
 
 [01:00:35] Kevin Randle:  
 Later fifties. And, yeah, that magazine exists. I know they have it at the University of Iowa Libraries.

@@ -369,7 +369,7 @@ Really,
 Yes.
 
 [00:50:26] Caller 6 (Denise):  
-And two whole days of rain. One of them on the first day the Phoenix Open, which seven out of ten years does that anyway.
+And two whole days of rain. One of them on the first day the Phoenix Open, which 7 out of 10 years does that anyway.
 
 [00:50:32] Art Bell:  
 And you think HAARP caused that?

@@ -302,7 +302,7 @@ Ah, how do we make deposits? Yep. Well, in the last since '83, when President Re
 The Earth, yes,
 
 [00:29:28] Richard C. Hoagland:  
-And they would use mile-size arrays of solar cells to basically electrically charge tanks of certain chemicals that could then be brought together in the lasers and aimed tangentially at the upper atmosphere of the Earth. We could, in very short order, repair the damage caused by a twenty, thirty years of chlorofluorocarbon depletion, because unlike the which uses broad band ultraviolet to produce ozone, we know from science, from chemistry, from high school chemistry, exactly what wavelengths produce ozone to the maximum efficiency. And we can tune our lasers so we don't have to, you know, throw the blinding light of the whole ultraviolet spectrum at the earth. We only have to use those narrow band wavelengths to produce ozone effectively and efficiently.
+And they would use mile-size arrays of solar cells to basically electrically charge tanks of certain chemicals that could then be brought together in the lasers and aimed tangentially at the upper atmosphere of the Earth. We could, in very short order, repair the damage caused by a 20, 30 years of chlorofluorocarbon depletion, because unlike the which uses broad band ultraviolet to produce ozone, we know from science, from chemistry, from high school chemistry, exactly what wavelengths produce ozone to the maximum efficiency. And we can tune our lasers so we don't have to, you know, throw the blinding light of the whole ultraviolet spectrum at the earth. We only have to use those narrow band wavelengths to produce ozone effectively and efficiently.
 
 [00:30:32] Art Bell:  
 Richard, could the Harp project have as one of its unstated goals this kind of research?

@@ -1313,7 +1313,7 @@ Hello.
 Hello.
 
 [02:19:09] Caller 20:  
-I haven't heard you mention anything about this, and I was just wondering about the energy. You know, there was ten, fifteen years ago. It was a big thing about pyramid energy, and I've experimented with it. I found it does have there is an energy to it. It's quite subtle, but it's there.
+I haven't heard you mention anything about this, and I was just wondering about the energy. You know, there was 10, 15 years ago. It was a big thing about pyramid energy, and I've experimented with it. I found it does have there is an energy to it. It's quite subtle, but it's there.
 
 [02:19:28] Art Bell:  
 I believe that to be so, and perhaps it's magnified with the size of what you have at Giza.

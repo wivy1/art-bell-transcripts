@@ -166,7 +166,7 @@ So I went ahead and wrote them a letter, and through the Freedom of Information 
 Don't send me 30 pages.
 
 [00:27:32] Caller 2:  
-I'm not. What I got, I've got it all made up. It's about nine or 10 pages long.
+I'm not. What I got, I've got it all made up. It's about 9 or 10 pages long.
 
 [00:27:37] Art Bell:  
 No, no, don't even send me that. My fax machine will not accept more than three.

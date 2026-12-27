@@ -74,7 +74,7 @@ Well, there is the mail room, the keys, and that man who worked in the photo roo
 See, I'm just a talk show host. I can jump to conclusions.
 
 [00:17:17] Linda Moulton Howe:  
-Yeah, well, and that the incubation period for anthrax, from the very first breathing in to symptoms, can be anywhere from six to 45 days. Fortunately, it is not contagious from person to person.
+Yeah, well, and that the incubation period for anthrax, from the very first breathing in to symptoms, can be anywhere from 6 to 45 days. Fortunately, it is not contagious from person to person.
 
 [00:17:32] Art Bell:  
 Right.

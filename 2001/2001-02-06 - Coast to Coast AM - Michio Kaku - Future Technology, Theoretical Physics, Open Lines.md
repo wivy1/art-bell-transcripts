@@ -749,7 +749,7 @@ So the New York Times article headline was really full of it.
 That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era 20, 30 years down the line when silicon power is exhausted and Silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
 
 [00:51:46] Art Bell:  
-How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? Six, eighteen months they double. They double the speed, right?
+How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? 6, 18 months they double. They double the speed, right?
 
 [00:51:57] Michio Kaku:  
 That's right. But Moore's law will collapse in about 20 years. I wrote an article for Time magazine about two months ago about this. In 20 years' time, we're going to see Silicon Valley turned into a rust belt, and you may see Bill Gates selling pencils and on the unemployment line down there. You may see a lot of Silicon Valley moguls bankrupt when we exhaust the power of silicon and we no longer have the doubling time of 18 months. At that point, we have to go to a new generation of computers, like quantum computers, optical computers, there's a whole generation of computers based on molecules, like DNA, for example.

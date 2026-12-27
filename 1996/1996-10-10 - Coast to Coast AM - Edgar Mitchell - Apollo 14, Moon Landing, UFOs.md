@@ -1220,7 +1220,7 @@ Sorry, my phone lines are down.
 All right, so you you're saying that you remote viewed the crash of TWA 800
 
 [01:35:20] Caller 4:  
-Two weeks before it happened. One of my employees went to Europe, and I have come up with premonitions of this in the past. He asked me if I had any premonitions. I told him on the day you return, I see a 747 breaking up over the Atlantic. I was actually placed on that plane for about a ten to twelve seconds, where I saw it starting to break up. I predicted the interior color of the plane, the direction the plane was headed, the evening, And to give you an idea that I am not really off the wall, I actually called the local office of the FBI, knowing that they have caller ID and knowing who that I am. And I came to work the next day, and people were stunned. They were looking at me.
+Two weeks before it happened. One of my employees went to Europe, and I have come up with premonitions of this in the past. He asked me if I had any premonitions. I told him on the day you return, I see a 747 breaking up over the Atlantic. I was actually placed on that plane for about a 10 to 12 seconds, where I saw it starting to break up. I predicted the interior color of the plane, the direction the plane was headed, the evening, And to give you an idea that I am not really off the wall, I actually called the local office of the FBI, knowing that they have caller ID and knowing who that I am. And I came to work the next day, and people were stunned. They were looking at me.
 
 [01:36:20] Art Bell:  
 All right, well, sir, you're breaking up terribly. I think we've got the gist of it. And Dr. Mitchell, I don't discount the kind of thing that I just heard. No, I don't. There are people that apparently can do this sort of thing, and it really does wind into what you were talking about earlier, doesn't it?
@@ -1490,7 +1490,7 @@ Yep.
 Earlier, when you were on an art show several months ago, you made a comment that you didn't think we were ready to try to go back to the moon again or to go to Mars. And my concern with your response was that even though we have problems now here on Earth, we can't stop exploring because that's the nature of humanity. And the artist can't stop painting, and the musician can't stop composing music because there's problems here on Earth. Your comments, please.
 
 [01:54:38] Edgar Mitchell:  
-Yeah, I think we're probably talking about scale size. When I said that, I was talking about the next Five, ten, fifteen years-certainly in the next, in this coming century, which I consider peanuts as far as scale size is concerned-I'm sure we will. It's just a matter of the issues confronting us right at this very moment that are seem to be demanding the political and economic will of civilization just to stay alive.
+Yeah, I think we're probably talking about scale size. When I said that, I was talking about the next 5, 10, 15 years-certainly in the next, in this coming century, which I consider peanuts as far as scale size is concerned-I'm sure we will. It's just a matter of the issues confronting us right at this very moment that are seem to be demanding the political and economic will of civilization just to stay alive.
 
 [01:55:07] Art Bell:  
 It is true. I worry, though, Doctor. In the years when we were doing the things that you did, our nation had goals. It had something that you know collectively we were all going for, and that seems gone. And the absence of that seems critical.

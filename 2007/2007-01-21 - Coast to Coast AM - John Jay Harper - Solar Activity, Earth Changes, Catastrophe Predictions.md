@@ -1136,7 +1136,7 @@ Well, you know, that's hard to say because I'm not a soothsayer, but I can tell 
 Okay, Karen in Spokane, Washington, you're on with John Jay Harper.
 
 [02:26:05] Caller 18 (Karen):  
-Hi, man. My question has to do with stress. In 2001, I survived a brain aneurysm, and the kind I survived-only one in 3,000 people survive it, and then eight months before that, I had an alien encounter in my own home in the mountains of Idaho. So my stress level has just been way out. It's really hard for me to work around the stress. Plus, I take care of dying people.
+Hi, man. My question has to do with stress. In 2001, I survived a brain aneurysm, and the kind I survived-only 1 in 3,000 people survive it, and then eight months before that, I had an alien encounter in my own home in the mountains of Idaho. So my stress level has just been way out. It's really hard for me to work around the stress. Plus, I take care of dying people.
 
 [02:26:36] John Jay Harper:  
 You got a full load on your plate, don't you?

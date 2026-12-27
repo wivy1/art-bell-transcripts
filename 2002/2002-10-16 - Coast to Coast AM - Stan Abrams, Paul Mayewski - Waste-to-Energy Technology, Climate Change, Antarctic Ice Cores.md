@@ -770,7 +770,7 @@ Yes.
 Uh-huh.
 
 [01:03:47] Paul Mayewski:  
-But what we're of course also trying to do is to look at the whether or not there are faster operating cycles similar to the sunspot cycle, the 11-year cycle, or similar to the three to eight to 10-year repeat cycles that we see in the El Niño-Southern Oscillation in the tropical Pacific, and teasing those things out and understanding how those faster things work is a combination of getting records from ice cores and also people modeling how the climate system behaves. And we're trying to provide longer and longer and more highly resolved data sets for the climate modelers and look for evidence of repeatability in the past.
+But what we're of course also trying to do is to look at the whether or not there are faster operating cycles similar to the sunspot cycle, the 11-year cycle, or similar to the 3 to 8 to 10-year repeat cycles that we see in the El Niño-Southern Oscillation in the tropical Pacific, and teasing those things out and understanding how those faster things work is a combination of getting records from ice cores and also people modeling how the climate system behaves. And we're trying to provide longer and longer and more highly resolved data sets for the climate modelers and look for evidence of repeatability in the past.
 
 [01:04:29] Art Bell:  
 Hold on for a sec, doctor. I'm Art Bell. This is Coast to Coast AM. Doctor Paul Mayewski is my guest, and we're talking about what's happened to us and may yet occur to us. In a moment, we're going to ask about that, you know, that troublesome woolly mammoth question. Green little things in their mouths of woolly mammoths, right? How does that happen over thousands of years? Answer is it doesn't. Happens well almost instantaneously. Right?

@@ -926,7 +926,7 @@ Well, we're short, little mortal beings, doctor. We're not here very long. And I
 That's right, and you know, and what I would say is we haven't seen anything yet, and I mean that sincerely because I believe we're going to see an acceleration of these shifts in chaotic conditions, both from nature and from man's activities, particularly when man begins to utilize systems specifically designed to interfere with these natural processes, and that is what we're in the process of seeing happen.
 
 [01:38:45] Art Bell:  
-Twenty, 25 years ago, it was unthinkable that they'd call off the Iditarod race because there wouldn't be enough snow.
+20, 25 years ago, it was unthinkable that they'd call off the Iditarod race because there wouldn't be enough snow.
 
 [01:38:52] Nick Begich:  
 Right.

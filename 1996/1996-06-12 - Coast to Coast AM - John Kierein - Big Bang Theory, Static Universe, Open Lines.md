@@ -92,7 +92,7 @@ There should have been a beginning.
 And they concluded, did they not, from this, that the edge of the universe was about 15 billion years out? Is that roughly correct?
 
 [00:14:03] John Kierein:  
-Yeah, basically, that's in the order of nine to 15 billion years is the time from the beginning of the Big Bang, and that sort of would be the horizon that you would go to before you know things would begin to fade away. Now, when Hubble began to think about that and decided that you could tell the difference whether the redshift was due to a loss of energy as the light traveled along, or could tell that from a Doppler effect. He said, the object that's moving away from you therefore should be dimmer than the other one.
+Yeah, basically, that's in the order of 9 to 15 billion years is the time from the beginning of the Big Bang, and that sort of would be the horizon that you would go to before you know things would begin to fade away. Now, when Hubble began to think about that and decided that you could tell the difference whether the redshift was due to a loss of energy as the light traveled along, or could tell that from a Doppler effect. He said, the object that's moving away from you therefore should be dimmer than the other one.
 
 [00:14:37] Art Bell:  
 Right.

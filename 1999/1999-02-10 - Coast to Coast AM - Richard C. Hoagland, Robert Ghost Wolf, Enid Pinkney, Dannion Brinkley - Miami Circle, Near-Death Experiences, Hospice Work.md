@@ -1519,7 +1519,7 @@ I agree with you 100. And I agree. And right now, you know, if you read box four
 I know.
 
 [01:50:04] Dannion Brinkley:  
-But I believe, Art, and this is one thing I keep coming back to. I have seen the power of every little individual person and every big person and every medium sized person, and the power of their thoughts and the power of their prayers and the power of their identity to come to change. Y'all, you know, people on the radio and Art Bell show and other places in prayer groups saved my life, and there's no question. And it was one of the most startling revelations to me I have ever seen at forty eight, forty seven years.
+But I believe, Art, and this is one thing I keep coming back to. I have seen the power of every little individual person and every big person and every medium sized person, and the power of their thoughts and the power of their prayers and the power of their identity to come to change. Y'all, you know, people on the radio and Art Bell show and other places in prayer groups saved my life, and there's no question. And it was one of the most startling revelations to me I have ever seen at 48, 47 years.
 
 [01:50:39] Art Bell:  
 Yeah, you're one of over a half dozen things we have done like that. Yours was the most important.

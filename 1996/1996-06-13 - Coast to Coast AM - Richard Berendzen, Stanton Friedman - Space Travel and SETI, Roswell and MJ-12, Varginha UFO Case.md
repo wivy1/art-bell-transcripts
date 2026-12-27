@@ -311,7 +311,7 @@ Echoes of the original explosion.
 Yeah, if you imagine an explosion of almost unimaginable intensity, 15 billion years ago, the universe expands. The radiation, the energy that that explosion led to, is still in the universe, but the universe is now vastly larger. Then the amount of energy per cubic centimeter would necessarily be lower. The temperature is lower, and it is 3 Kelvin, 3 degrees Kelvin, actually about 2.8, and that's exactly what your radio telescope picks up.
 
 [00:40:15] Art Bell:  
-All right, doctor, you've got about a eight or ten minute break. Relax, get a cup of something or another, and we'll be right back to you. It's
+All right, doctor, you've got about a 8 or 10 minute break. Relax, get a cup of something or another, and we'll be right back to you. It's
 
 [00:40:22] Richard Berendzen:  
 A deal,

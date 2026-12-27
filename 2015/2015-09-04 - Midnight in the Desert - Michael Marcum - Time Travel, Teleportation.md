@@ -1265,7 +1265,7 @@ Well, yeah. I mean, I guess it rides the Earth's gravitational field, so I don't
 Of course. Oh my goodness! So here you are coming. Your clothes were okay. You were okay. You were stunned.
 
 [01:12:37] Michael Marcum:  
-Yeah, I mean, I was saying you've okay. Basically, I didn't. Yeah, I wasn't on fire. Other than basically my nervous system all screwed up. It was basically the equivalent of getting hit with a flashbang for I'd say anywhere from thirty to thirty minutes to an hour. I mean, I could I was I couldn't basically I couldn't for a minute I couldn't even remember own names. So
+Yeah, I mean, I was saying you've okay. Basically, I didn't. Yeah, I wasn't on fire. Other than basically my nervous system all screwed up. It was basically the equivalent of getting hit with a flashbang for I'd say anywhere from 30 to 30 minutes to an hour. I mean, I could I was I couldn't basically I couldn't for a minute I couldn't even remember own names. So
 
 [01:12:57] Art Bell:  
 For a minute, I get that. Okay, that's shock. You were in shock, clearly. How quickly did your memory begin to come back?

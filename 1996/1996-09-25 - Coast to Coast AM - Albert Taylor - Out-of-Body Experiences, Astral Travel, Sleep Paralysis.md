@@ -835,7 +835,7 @@ And because we don't know what's beyond, we generally a lot of us don't get to e
 All right, let's back up just a little because let's ground this. Suppose, suppose I bought into what you're saying right now, and I wanted to induce paralysis. How would I do that?
 
 [01:15:56] Albert Taylor:  
-Okay, the best way. Now, I listed in my book is called the interrupted sleep technique, and what I did is I tried a host of different techniques. Some of them worked, some of them moderately worked, some of them didn't work at all. But what I found out about, and I call it the IST. What I found out about the IST, if you do it correctly, like I listed in my book in chapter 14, it will work approximately for the average person about eight out of 10 times, which is phenomenal.
+Okay, the best way. Now, I listed in my book is called the interrupted sleep technique, and what I did is I tried a host of different techniques. Some of them worked, some of them moderately worked, some of them didn't work at all. But what I found out about, and I call it the IST. What I found out about the IST, if you do it correctly, like I listed in my book in chapter 14, it will work approximately for the average person about 8 out of 10 times, which is phenomenal.
 
 [01:16:22] Art Bell:  
 It is.

@@ -3433,7 +3433,7 @@ No, not fully. I was. I was just trying to suggest that a lot of the traffic, an
 Well, the fact is that these photographs exist in so many places, and again, I got onto this through private archives. You know, Mr. Wonky was terribly helpful.
 
 [02:48:48] Richard C. Hoagland:  
-There are people who've been assiduously collecting NASA data from twenty, thirty years. There's too much of it. It's like my grandmother used to say: you can't stuff all the feathers back in the pillowcase. We're going to be able to prove by comparing old data with new data, up to and including the Clementine data, which we must of course demand. I mean, one and a half million images on how many CDs?
+There are people who've been assiduously collecting NASA data from 20, 30 years. There's too much of it. It's like my grandmother used to say: you can't stuff all the feathers back in the pillowcase. We're going to be able to prove by comparing old data with new data, up to and including the Clementine data, which we must of course demand. I mean, one and a half million images on how many CDs?
 
 [02:49:12] Art Bell:  
 Right.
