@@ -641,7 +641,7 @@ Now finish the spiderweb story. These spiderwebs, you could stretch them for mil
 Flight jackets,
 
 [01:35:29] Philip J. Corso:  
-We drove well. But the problem was we couldn't get enough spider. So we gave a contract out the 1st of November, and this, by the way, appeared in the Discovery Magazine story not too long ago, which I cut out. We financed the University of Wyoming. We wanted them to try to clone the spider. But
+And they worked very well. But the problem was we couldn't get enough spiderweb. So we gave a contract out, the first one I remember, and this, by the way, appeared in the Discovery Magazine story not too long ago, which I cut out. We financed the University of Wyoming. We wanted them to try to clone the spider. But
 
 [01:35:50] Art Bell:  
 I'm sorry, I missed that, Colonel. You wanted them to what?
@@ -659,7 +659,13 @@ So we could get enough material to make flight jackets.
 Understood.
 
 [01:35:58] Philip J. Corso:  
-Well, we never succeeded, and they never succeeded until today. I don't think it's been done. So we had to go to other fibers like Kevlar and the way the flag jackets are made today.
+Well, we never succeeded, and they never succeeded until today. I don't think it's been done. So we had to go to other fibers like Kevlar and the way the flak jackets are made today.
+
+[01:36:07] Linda Moulton Howe:  
+But it started with the stuff in your file drawer.
+
+[01:36:09] Philip J. Corso:  
+Yeah.
 
 [01:36:09] Art Bell:  
 Yeah, but it all began with that file drawer material.
@@ -668,34 +674,67 @@ Yeah, but it all began with that file drawer material.
 Yes, that came out of my file drawer.
 
 [01:36:15] Art Bell:  
-May I ask a question, Colonel? That jumps way ahead.
+May I ask a question, Colonel, that jumps way ahead?
 
 [01:36:18] Philip J. Corso:  
 Sure.
 
 [01:36:19] Art Bell:  
-What happened to all the material that was in that file drawer? Where is that material
+What happened to all the material that was in that file drawer? Where is that material now?
 
 [01:36:24] Philip J. Corso:  
-Now? Really, I don't know. Some people have asked me at times, "Did you keep any? You could keep some and make things." I said, "Wait a minute, I was an army officer." Oh, answer me!
+Well, really, I don't know. Some people have asked me at times, "Did you keep any? You could have kept some and made millions." I said, "Wait a minute, I was an army officer." Oh, answer me!
 
 [01:36:35] Art Bell:  
 I understand.
 
 [01:36:35] Philip J. Corso:  
-It was the army. So in other words, I'm the one in intelligence and soldier and security that one that should keep the people from stealing things from the army.
+It was the Army's.
+
+[01:36:37] Art Bell:  
+So in other words-
+
+[01:36:38] Philip J. Corso:  
+I'm the one in intelligence and soldier and security that one that should keep the people from stealing things from the army.
 
 [01:36:43] Art Bell:  
 I understand. So when you left, you wouldn't have any idea of its chain of custody.
 
 [01:36:49] Philip J. Corso:  
-No, I just turned it back over, just like I can tell you this. I didn't know the chain of custody even before I got it. So I know, and then naturally when I retired, I wasn't even in the army anymore, and I don't. I have no idea today. I asked some officers not too long ago that I know, to try to keep it quiet, and I told them where I thought the file could be. But it's up to somebody else to change to track it down because I can't do it. I'm not in the army anymore.
+No, I just turned it back over, just like I can tell you this. I didn't know the chain of custody even before I got it. So I know, and then naturally when I retired, I wasn't even in the army anymore, and I don't. I have no idea today. I asked some officers not too long ago that I know, to try to keep it quiet, and I told them where I thought the file could be. But it's up to somebody else to track it down because I can't do it. I'm not in the army anymore.
 
 [01:37:18] Art Bell:  
-Huh.
+Uh-huh.
+
+[01:37:19] Philip J. Corso:  
+And here's the-
 
 [01:37:20] Linda Moulton Howe:  
-Here's the. Oh yes, just one of the other units or pieces in this amazing file cabinet that Colonel Corso had. In the book, he raises this. He said, "Why did the inhabitants of the craft have a cutting device that, when they had it, they could see that there was some kind of a red dot coming out of a black piece that they had? One of these file cabinet technologies they did not understand, and they didn't know what it was. And finally, one time that they saw some smoke in the room, and suddenly they could see this red beam of light. And of course, what I'm describing is what we now know as a laser. They didn't know. And he said, 'Why did the inhabitants of this craft have a cutting device like this aboard their ship? It wasn't until later when I read military reports of cattle mutilations in which entire organs were removed without any visible trauma to the surrounding cell tissue, that I realized that the light beam cutting torch I thought was in the Roswell file was actually a surgical implement, just like a scalpel that was being used by the aliens in medical experiments on our livestock. Unquote. I would like now to turn the phone back to Colonel Corso to describe his first handling of this device.
+Art?
+
+[01:37:21] Art Bell:  
+Yes.
+
+[01:37:21] Linda Moulton Howe:  
+Just one of the other units or pieces in this amazing file cabinet that Colonel Corso had. In the book, he raises this. He said, "Why did the inhabitants of the craft have a cutting device that, when they had it, they could see that there was some kind of a red dot coming out of a black piece that they had?" One of these file cabinet technologies they did not understand.
+
+[01:37:49] Art Bell:  
+Yes.
+
+[01:37:49] Linda Moulton Howe:  
+And they didn't know what it was. And finally, one time that they saw some smoke in the room, and suddenly they could see this red beam of light. And of course, what I'm describing is what we now know as a laser.
+
+[01:38:02] Art Bell:  
+Laser, of course.
+
+[01:38:03] Linda Moulton Howe:  
+They didn't know. And he said, "Why did the inhabitants of this craft have a cutting device like this aboard their ship? It wasn't until later when I read military reports of cattle mutilations in which entire organs were removed without any visible trauma to the surrounding cell tissue,"
+
+[01:38:20] Art Bell:  
+'Course.
+
+[01:38:20] Linda Moulton Howe:  
+"That I realized that the light beam cutting torch I thought was in the Roswell file was actually a surgical implement, just like a scalpel that was being used by the aliens in medical experiments on our livestock," unquote. I would like now to turn the phone back to Colonel Corso to describe his first handling of this device.
 
 [01:38:42] Philip J. Corso:  
 Well, my first handling was, I had another device was similar to this, and of course, like a human doesn't know any better, I figured the batteries are dead. I couldn't turn it on. There was no battery in it, but that was the first reaction, of a typical reaction of some of a human that doesn't know anything,
