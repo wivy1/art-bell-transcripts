@@ -260,10 +260,10 @@ This shows objects, solid objects of all kinds, just suddenly taking off from th
 Mm-hmm.
 
 [00:11:00] Art Bell:  
-That'd
+Um-
 
 [00:11:01] John Hutchison:  
-Be 1987 time period when I was at peak. 88 to 89 time period when I was at peak efficiency with this stuff.
+That'd be 1987 time period when I was at peak. 88 to 89 time period when I was at peak efficiency with this stuff.
 
 [00:11:09] Art Bell:  
 And what in God's name are we seeing here? I mean, where was this, please?
@@ -526,10 +526,10 @@ So then, apparently, in Canada, they know you very well. You did what now in Van
 In Kent, in Vancouver?
 
 [00:23:36] Art Bell:  
-Yes, something about
+Yes, something about a UFO?
 
-[00:23:37] John Hutchison:  
-A UFO. Oh, back in '65. Yes, I was sending up hydrogen balloons coated with tin foil.
+[00:23:38] John Hutchison:  
+Oh, back in '65. Yes, I was sending up hydrogen balloons coated with tin foil.
 
 [00:23:43] Art Bell:  
 Uh-oh.

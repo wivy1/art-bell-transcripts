@@ -1882,10 +1882,16 @@ Yes.
 And you go past the next town. I can't think the name of the next big town, but anyway, it's a place called the Thing. The Thing. T-H-I-N-G. And it's an ancient body in there. They said they found it in a cave up by Phoenix, and that it was inspected and it's mummified.
 
 [01:22:51] Art Bell:  
-Well, now you know there is a very rare condition that will produce six digits on a human thing. It's
+Well, now you know there is a very rare condition that will produce six digits on a-
+
+[01:22:57] Caller 17:  
+Yeah.
+
+[01:22:58] Art Bell:  
+Human finger.
 
 [01:22:58] Caller 17:  
-The well
+It's the... well-
 
 [01:22:59] Art Bell:  
 Hand, rather.

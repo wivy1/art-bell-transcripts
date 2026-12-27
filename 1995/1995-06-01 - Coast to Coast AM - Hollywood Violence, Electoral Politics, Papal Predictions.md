@@ -379,10 +379,22 @@ Sure.
 Okay.
 
 [00:40:04] Art Bell:  
-Real quick, because we're almost out of time
+Real quick, because we're almost out of time here.
 
 [00:40:06] Caller 7 (Bob):  
-Here. Okay. I just think President Clinton he needs to learn that he can't delegate responsibility. He can delegate authority, but not responsibility. He's trying to say that we're not going to send ground troops, but but if NATO asks, then we'll send ground troops and we'll put them in harm's way. Yeah, yeah, yeah. Goes back to something else.
+Okay. I just think President Clinton he needs to learn that he can't delegate responsibility. He can delegate authority, but not responsibility. He's trying to say that we're not going to send ground troops, but but if NATO asks, then we'll send ground troops and-
+
+[00:40:23] Art Bell:  
+It's true.
+
+[00:40:23] Caller 7 (Bob):  
+We won't put them in harm's way.
+
+[00:40:24] Art Bell:  
+Yeah, yeah, yeah, yeah.
+
+[00:40:25] Caller 7 (Bob):  
+Then he goes back, goes something else.
 
 [00:40:26] Art Bell:  
 No, you're right. One day it's one thing, one day it's another. This is a man who will say anything on any given day. I've actually given up trying to figure out what it is he really means. We need a new president.

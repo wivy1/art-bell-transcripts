@@ -3559,13 +3559,19 @@ Dare I ask where?
 Huh.
 
 [02:17:24] Caller 44:  
-Well, they mentioned it. Yeah. And yep,
+Well, they mentioned it.
+
+[02:17:25] Art Bell:  
+Yeah.
+
+[02:17:25] Caller 44:  
+And-
 
 [02:17:26] Art Bell:  
-It's
+Yep. Skull and Crossbones.
 
 [02:17:27] Caller 44:  
-Gone across. A few days go by. My grandfather passes on, and a few days after that, I ask my father about it.
+A few days go by. My grandfather passes on, and a few days after that, I ask my father about it.
 
 [02:17:32] Art Bell:  
 Yes.
@@ -3574,10 +3580,16 @@ Yes.
 And he says he can't really explain it to me. He goes maybe sometime in the future.
 
 [02:17:37] Art Bell:  
-No, those of us so adorned are unable to speak about it. No. You should know that. I mean, you should know better than. Well, of course, your grandfather Ben here had told you that.
+No, those of us so adorned are unable to speak about it.
+
+[02:17:42] Caller 44:  
+So-
+
+[02:17:43] Art Bell:  
+You should know that. I mean, you should know better than. Well, of course, if your grandfather'd been here, he'd told you that.
 
 [02:17:47] Caller 44:  
-Yeah.
+Yeah, I mean-
 
 [02:17:48] Art Bell:  
 Well, he did tell you that.

@@ -2005,10 +2005,10 @@ No, they have no idea what they're dealing with. Now, of course, the immediate s
 East of the Rockies, you're on the air with Dr. Rod Lewis. Hi.
 
 [02:40:20] Caller 20:  
-Well, hi, Art. I'm so glad to get through
+Well, hi, Art. I'm so glad to get through to you.
 
 [02:40:22] Art Bell:  
-To you. You made it. Where are you?
+You made it. Where are you?
 
 [02:40:24] Caller 20:  
 I am in Greeley, Colorado. I'm north of Denver, about 50 miles.

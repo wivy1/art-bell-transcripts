@@ -500,34 +500,37 @@ This afternoon. Oh, actually, yesterday. Now, afternoon.
 All right.
 
 [00:56:31] Lindsey Tackett:  
-And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or whatever it's set up, was right next to Harry's. So wait, wait,
+And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or whatever it's set up, was right next to Harry's.
 
 [00:57:01] Art Bell:  
-Lindsey,
+Mm-hmm.
 
-[00:57:03] Richard C. Hoagland:  
-Let me stop you there.
+[00:57:01] Lindsey Tackett:  
+So-
+
+[00:57:02] Richard C. Hoagland:  
+Wait, wait, wait. Lindsey, let me stop you there.
 
 [00:57:03] Lindsey Tackett:  
 Yes, sir.
 
 [00:57:04] Richard C. Hoagland:  
-You called the Washington Post,
+You called the Washington Post?
 
 [00:57:06] Lindsey Tackett:  
-Or the Washington AP office, whatever it was. The number
+Oh, the Washington AP office, whatever it was. The number that I had-
 
 [00:57:10] Richard C. Hoagland:  
-That I Rosenthal works for the AP. It does not work for the Post.
+Rosenthal works for the AP. It does not work for the Post.
 
 [00:57:12] Lindsey Tackett:  
-Right. At the Washington bureau, it
+Right. At the Washington bureau, it is?
 
 [00:57:15] Richard C. Hoagland:  
-Is. Yeah, it would. It would be the Washington bureau
+Yeah, it would. It would be the Washington bureau of AP.
 
 [00:57:16] Lindsey Tackett:  
-Of AP. Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But lo and behold, he sang like a canary. I mean, he just.
+Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But lo and behold, he sang like a canary. I mean, he just.
 
 [00:57:40] Art Bell:  
 So you got Mr. Rosenthal on the phone.
@@ -806,13 +809,25 @@ Again, I iterate back to what I was saying with regard to the two dozen and then
 Savage and Ray Villard.
 
 [01:13:37] Lindsey Tackett:  
-Right, Savage and Villard. I didn't use their names because I didn't know their names, unfortunately. I said, "Well, what do you? Well, what about all that? Did you not know that? I believe that they said that they received thousands of faxes sent to them, or or they were receiving all those faxes, things to Richard's work and all that stuff." And and he said, "Well, and I was talking back to all these faxes that they got to to Hubble." And he said, "Well, well, I don't believe you. NASA told me that they only received about a hundred, and I couldn't believe it. After with these people, after they came on and was and was saying all that and and forget about that. But but but then it was he said, it doesn't matter. I wanted I wanted I got what I wanted, and that's the bottom line. And
+Right, Savage and Villard. I didn't use their names because I didn't know their names, unfortunately. I said, "Well, what do you? Well, what about all that? Did you not know that? I believe that they said that they received thousands of faxes sent to them, or or they were receiving all those faxes, things to Richard's work and all that stuff." And and he said, "Well, and I was talking back to all these faxes that they got to to Hubble." And he said, "Well, well, I don't believe you. NASA told me that they only received about a hundred, and I couldn't believe it. After with these people, after they came on and was and was saying all that and and forget about that. But but but then it was he said, it doesn't matter. I wanted I wanted I got what I wanted, and that's the bottom line. I-
 
 [01:14:25] Art Bell:  
-What he wanted was the very worst tirades, the nut sounding cases. That's right. People were talking about the people trailing hellbop and all the rest. And wanting
+And what he wanted was the very worst tirades, the nut sounding cases.
+
+[01:14:29] Lindsey Tackett:  
+That's right.
+
+[01:14:30] Art Bell:  
+People were talking about the people trailing Hale-Bopp and all the rest of it, right?
 
 [01:14:35] Lindsey Tackett:  
-To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and that's when that was nearing the end of the conversation because I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to understand that there's more than NASA's side to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
+And wanting to take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of the story.
+
+[01:15:00] Art Bell:  
+Right.
+
+[01:15:00] Lindsey Tackett:  
+This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and that's when that was nearing the end of the conversation because I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to understand that there's more than NASA's side to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
 
 [01:15:58] Art Bell:  
 So, the long and short of it is, he wanted a specific set of faxes so that he could tell a story in a very specific way, not not a story objectively written.
@@ -1153,28 +1168,49 @@ With the deaths of these men. They were not blameless.
 All right.
 
 [01:46:40] Richard C. Hoagland:  
-So if Betty Grissom is claiming a cover-up, what's left to cover up? All right. There was enough blame to go around. Heads rolled. Contracts were changed. Sure. So what's the cover-up about? If it isn't the ultimate cover-up, which it wasn't an accident, it was deliberate.
+So if Betty Grissom is claiming a cover-up, what's left to cover up? All right. There was enough blame to go around. Heads rolled. Contracts were-
+
+[01:46:50] Art Bell:  
+Sure.
+
+[01:46:50] Richard C. Hoagland:  
+Were changed.
+
+[01:46:51] Art Bell:  
+Sure.
+
+[01:46:52] Richard C. Hoagland:  
+So what's the cover-up about? If it isn't the ultimate cover-up, which it wasn't an accident, it was deliberate.
 
 [01:46:59] Art Bell:  
-Well,
+Well, that is, that-
 
 [01:47:00] Richard C. Hoagland:  
-That is that. She's coming a whisker away from saying what I'm saying, and I'm telling you that from our independent investigation, the trend curve is, in fact, it was deliberate.
+She's coming a whisker away from saying what I'm saying, and I'm telling you that from our independent investigation, the trend curve is, in fact, it was deliberate. Now-
 
 [01:47:11] Art Bell:  
-Now, all right. Aside from
+All right. Aside from-
 
 [01:47:12] Richard C. Hoagland:  
-Aside
+Motives.
 
 [01:47:13] Art Bell:  
-From that, that you've already given us back what you're saying. What else do you have?
+Aside from that, that you've already given us to back what you're saying. What else do you have?
 
 [01:47:17] Richard C. Hoagland:  
-Okay. When I began to get curious about this, because I, like everybody else, had assumed it was a horrible, tragic accident. Of course. What you have to understand is the power of the computer. Without this incredible democratization of the computer and the ability to run millions of celestial profiles, so that you can pick out the signal from the noise. Think of the think of planets and stars and rotation as clocks.
+Okay. When I began to get curious about this, because I, like everybody else, had assumed it was a horrible, tragic accident.
 
-[01:47:48] Richard C. Hoagland:  
-All right. Okay. For thousands of years, we've been using the sky as our first clock. We've marked the seasons with where things are in the sky. We've marked the day and the night. We have religious ceremonies around the world, you know, religious Jews at sunset celebrate the Sabbath and go into hibernation, and you know, I mean, some of my best friends do that, so I can't really talk to them across a weekend from Friday night sunset to Saturday night sunset because they're running their lives by the celestial clock overhead. Okay. What we have found in this pattern is that NASA planning, for some reason, all the major events in the entire space program, not just landing on the moon, based on this clock.
+[01:47:25] Art Bell:  
+Of course.
+
+[01:47:27] Richard C. Hoagland:  
+What you have to understand is the power of the computer. Without this incredible democratization of the computer and the ability to run millions of celestial profiles, so that you can pick out the signal from the noise. Think of the think of planets and stars and rotation as clocks. All right?
+
+[01:47:48] Art Bell:  
+Okay.
+
+[01:47:49] Richard C. Hoagland:  
+For thousands of years, we've been using the sky as our first clock. We've marked the seasons with where things are in the sky. We've marked the day and the night. We have religious ceremonies around the world, you know, religious Jews at sunset celebrate the Sabbath and go into hibernation, and you know, I mean, some of my best friends do that, so I can't really talk to them across a weekend from Friday night sunset to Saturday night sunset because they're running their lives by the celestial clock overhead. Okay. What we have found in this pattern is that NASA planning, for some reason, all the major events in the entire space program, not just landing on the moon, based on this clock.
 
 [01:48:32] Art Bell:  
 Yes, we've covered this.

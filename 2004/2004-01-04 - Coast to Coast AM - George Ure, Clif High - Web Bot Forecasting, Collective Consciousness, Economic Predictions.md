@@ -1475,19 +1475,22 @@ CIA thought it was interesting.
 Did they?
 
 [01:30:39] Clif High:  
-We they actually have a little venture capital group called In-Q-Tel. Yes.
+We they actually have a little venture capital group called Intel-Q.
+
+[01:30:45] Art Bell:  
+Yes.
 
 [01:30:45] George Ure:  
-Intel Clif always.
+It's actually In-Q-Tel. Clif always-
 
 [01:30:46] Clif High:  
-Yeah, sorry, I'm a dyslexic
+Yeah, sorry, I'm a good flip.
 
 [01:30:48] George Ure:  
-On that
+Goes dyslexic on that one.
 
 [01:30:49] Clif High:  
-One. That's been one of my issues: is that I'm self taught because I'm not a particularly good student. So schooling was an issue, but education is not. If that makes sense.
+That's been one of my issues: is that I'm self taught because I'm not a particularly good student. So schooling was an issue, but education is not. If that makes sense.
 
 [01:30:59] Art Bell:  
 All right, Intel's in all our heads.
@@ -2102,19 +2105,25 @@ Timing has always been our real issue. I mean, initially we thought the tipping 
 Okay, circling this up, you're telling me there's going to be a biological attack?
 
 [02:14:57] Clif High:  
-No, not biological. It'll cause respiratory distress. That could be.
+No, not biological. It'll cause respiratory distress. That could be chemical.
 
 [02:15:00] Art Bell:  
-I assumed. I'm sorry. It could be chemical. Perhaps a chemical attack with two or three bombs perpetrated by a man and a woman. Is that
+Well, I assumed. I'm sorry. It could be chemical. Perhaps a chemical attack with two or three bombs perpetrated by a man and a woman. Is that-
 
 [02:15:11] Clif High:  
-Correct? But now also look at this. Let me be very specific, since we're getting in this.
+Correct. But now also look at this. Let me be very specific, since we're getting in this, and the-
 
 [02:15:15] Art Bell:  
-And you are getting very specific.
+You are getting very specific.
 
 [02:15:17] Clif High:  
-No, no. I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
+No, no.
+
+[02:15:18] George Ure:  
+Right.
+
+[02:15:18] Clif High:  
+I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
 
 [02:15:55] Art Bell:  
 George,

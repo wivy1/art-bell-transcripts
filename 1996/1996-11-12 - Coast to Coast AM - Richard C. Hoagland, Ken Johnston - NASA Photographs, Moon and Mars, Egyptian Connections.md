@@ -704,13 +704,19 @@ Well, to some extent, having a fairly good theological background as well, you m
 Yes.
 
 [01:13:37] Ken Johnston:  
-There, people are divided up as Richard said in different camps. Those that that are so dogmatic in their beliefs that wouldn't make any difference if you were to have one of the, let's say, an alien land in their front yard and come out, they would claim it was a Hollywood stunt, and it wouldn't faze them a bit. They get quite upset if someone tried that, of course. I think I lean a little bit more towards you because there are still people in the old guard that claim that we never went to the moon, that it was all.
+There, people are divided up as Richard said in different camps. Those that that are so dogmatic in their beliefs that wouldn't make any difference if you were to have one of the, let's say, an alien land in their front yard and come out, they would claim it was a Hollywood stunt, and it wouldn't faze them a bit. They get quite upset if someone tried that, of course. I think I lean a little bit more towards you because there are still people in the Ozarks that claim that we never went to the moon, that it was all-
 
 [01:14:08] Art Bell:  
-Yes, I know
+Oh yes, I know.
 
 [01:14:08] Ken Johnston:  
-That. I know. So I think we would see a bit more of a conflict going on with that. Although there was a book that was just recently published, but I wanted to get into later on in the program that that might challenge a lot of the established Judeo-Christian belief.
+That.
+
+[01:14:09] Art Bell:  
+I know.
+
+[01:14:10] Ken Johnston:  
+So I think we would see a bit more of a conflict going on with that. Although there was a book that was just recently published, but I wanted to get into later on in the program that that might challenge a lot of the established Judeo-Christian belief.
 
 [01:14:26] Art Bell:  
 All right. Well, if you want to stay on, I'm perfectly happy to keep you on. I just thought you sounded kind of tired, and so I was going to give you an opportunity to bail if you want to. If you want to stay around, we're going to be here, and you're welcome to stick around.

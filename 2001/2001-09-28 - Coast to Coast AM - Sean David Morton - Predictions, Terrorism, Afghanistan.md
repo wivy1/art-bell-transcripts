@@ -164,10 +164,10 @@ Hi. Hi there.
 Turn your radio off, please.
 
 [00:17:11] Caller 5:  
-Yes, it's off. About five years ago, I was hammering on my car exhaust pipe with my right shoulder laying on the concrete floor, and my right shoulder came out of its socket. What
+Yes, it's off. About five years ago, I was hammering on my car exhaust pipe with my right shoulder laying on the concrete floor, and my right shoulder came out of its socket.
 
 [00:17:25] Art Bell:  
-Were you doing?
+What were you doing?
 
 [00:17:26] Caller 5:  
 I was hammering on a rusty exhaust pipe, trying to get it out of the muffler.
@@ -176,10 +176,10 @@ I was hammering on a rusty exhaust pipe, trying to get it out of the muffler.
 With your shoulder?
 
 [00:17:31] Caller 5:  
-With my, with a hammer in my hand, but my shoulder was laying on the concrete floor, and came out
+With my, with a hammer in my hand, but my shoulder was laying on the concrete floor, and-
 
 [00:17:38] Art Bell:  
-Of the socket.
+It came out of the socket.
 
 [00:17:39] Caller 5:  
 Yeah, and it came out of the socket, and so I took my left hand and I grabbed my right arm and pushed my right arm away from my right shoulder until it jumped back into the socket.

@@ -1030,13 +1030,13 @@ As best as I've been able to determine, yes.
 Okay, you know, I was watching on CSPAN today the convention for the Libertarian Party.
 
 [01:18:34] Art Bell:  
-Ron, or not
+Ron, or not Ron Brown. Oh my God.
 
-[01:18:35] Caller 8 (Tim):  
-Ron Brown. Harry Harry
+[01:18:36] Caller 8 (Tim):  
+Harry, Harry Browne.
 
-[01:18:36] Art Bell:  
-Browne. Harry Browne is the nominee, and we'll have him back on the air soon.
+[01:18:37] Art Bell:  
+Harry Browne is the nominee, and we'll have him back on the air soon.
 
 [01:18:40] Caller 8 (Tim):  
 Yeah, you know, if these people that are always calling up and bitching about the government, if half of them would just take the time to listen to what these people, the libertarians, have to say,

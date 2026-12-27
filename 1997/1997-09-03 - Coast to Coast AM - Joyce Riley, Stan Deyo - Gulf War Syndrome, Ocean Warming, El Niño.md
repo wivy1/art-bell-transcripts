@@ -1205,13 +1205,13 @@ Do you have do you stockpile food and stuff and medicine where you are?
 Well, a lot of people have been doing it privately. I think the government is moving. You know, as you know, as when we had the last hurricane here, the government really came across and they had everything pretty much prepared before the hurricane hit. I think right now they're having meetings to prepare everything beforehand. Should something, should the event of a hurricane arise, and you know that's the best we can hope for here. Like I said, we've been through it before, and you know we should pretty much know what to do here. Preparedness being the order of the day.
 
 [02:09:59] Art Bell:  
-There was a system, a tropical depression. By now it may be a tropical storm headed toward the Lesser Antilles. It has
+There was a system, a tropical depression. By now it may be a tropical storm headed toward the Lesser Antilles. Are you-
 
 [02:10:08] Caller 5:  
-Been upgraded to a tropical storm.
+It has been upgraded to a tropical storm. Yes, it has.
 
 [02:10:09] Art Bell:  
-I figured that figures.
+I figured. That figures.
 
 [02:10:11] Caller 5:  
 Yeah, but unfortunately, well, fortunately for us, for the last weather reports we had, it's supposed to pass hundreds of miles to the north of here.

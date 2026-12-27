@@ -296,16 +296,16 @@ Yeah. The other thing is that the little map of our solar system,
 Yes,
 
 [00:15:13] Seth Shostak:  
-Which has nine planets, and the third one, namely Earth, is offset in the direction of the stick figure to indicate, hey, this is where we live. Now they have it looks like nine planets still, but three planets are offset, which might suggest that instead
+Which has nine planets, and the third one, namely Earth, is offset in the direction of the stick figure to indicate, hey, this is where we live. Now they have it looks like nine planets still, but three planets are offset, which might suggest that-
 
 [00:15:30] Art Bell:  
-Of just ours.
+Instead of just ours.
 
 [00:15:31] Seth Shostak:  
-Yeah, and instead of just one, so that suggests that well maybe they've got more planets occupied.
+Yeah, and instead of just one, so that suggests that well maybe they've got more planets occupied. Who knows?
 
 [00:15:35] Art Bell:  
-Who knows?
+Mm-hmm.
 
 [00:15:35] Seth Shostak:  
 Done a little bit of local colonization. And the third thing that strikes me is, whereas on the bottom of the Arecibo message you have a picture of the Arecibo antenna and a little diagram of how it works. You have something here that I don't know what it is. It looked to me like some sort of spacecraft with solar panels or something like that, but I really don't know what it is. In any case,
