@@ -211,13 +211,13 @@ And he was sporting a weapon, which was which we commonly know as a hay knife, I
 A hay knife.
 
 [00:16:10] Caller 1:  
-What they use to bail hay.
+What they use to bale hay.
 
 [00:16:14] Art Bell:  
 That would be a pitchfork, right?
 
 [00:16:15] Caller 1:  
-Well, it's they shove they usually use two, I guess, and they shove the spears into the side of the hay and then bail it up on a truck.
+Well, it's they shove they usually use two, I guess, and they shove the spears into the side of the hay and then bale it up on a truck.
 
 [00:16:23] Art Bell:  
 Right.
