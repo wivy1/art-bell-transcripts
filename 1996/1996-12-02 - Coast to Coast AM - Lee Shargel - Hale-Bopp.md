@@ -118,10 +118,10 @@ HAARP. Last week, you say in your fax you obtained 17 classified photos of Hale-
 Yes.
 
 [00:07:38] Art Bell:  
-You can't tell us where you got
+You can't tell us where you got them?
 
 [00:07:39] Lee Shargel:  
-Them. No, I can't tell you where they came from.
+No, I can't tell you where they came from.
 
 [00:07:42] Art Bell:  
 And what do they show?

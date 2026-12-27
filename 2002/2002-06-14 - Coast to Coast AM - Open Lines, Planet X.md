@@ -587,55 +587,157 @@ Pleased to speak with you. There's a couple of points that I would like to bring
 Sealed in there.
 
 [00:54:49] Caller 10:  
-Yeah,
+Yeah, yeah.
 
 [00:54:49] Art Bell:  
-Yeah. To be nothing but legend for the survivors, who would then form no government at all and live happily ever after?
+To be nothing but legend for the survivors, who would then form no government at all and live happily ever after?
 
 [00:54:58] Caller 10:  
 Something like that, or at least get back to the basics of community living.
 
 [00:55:05] Art Bell:  
-Don't kid yourself. Yeah. Even if all the politicians got dead and buried, sealed in, as many would wish, politics would rise, raise its ugly head. There would form groups, pretty soon subgroups, and they would. And believe me,
+Don't kid yourself.
 
-[00:55:18] Caller 10:  
-It would all happen again. Yeah, yeah. I'm afraid you're right about that. As far as the existence of Planet X, I honestly don't know if it's real or not. I'm still Debating the issue, but I have given a lot of thought, and I have been doing a lot of research on it. And one thing that sticks in my head is that I really have a problem with that 2003 date. And one of the reasons that I have that problem is because I keep thinking back to the Mayan calendar. Yes. And I would figure that if it's really going to happen, that would be when it would happen, because I think that the Mayans had a better lock on what's happening cosmically.
+[00:55:06] Caller 10:  
+Yeah.
+
+[00:55:06] Art Bell:  
+Even if all the politicians got dead and buried, sealed in, as many would wish-
+
+[00:55:11] Caller 10:  
+Yeah.
+
+[00:55:11] Art Bell:  
+Politics would rise, raise its ugly head. There would form groups, pretty soon subgroups-
+
+[00:55:17] Caller 10:  
+Yeah.
+
+[00:55:17] Art Bell:  
+And they would. And believe me, it would all happen again.
+
+[00:55:20] Caller 10:  
+Yeah, yeah. I'm afraid you're right about that. As far as the existence of Planet X, I honestly don't know if it's real or not. I'm still Debating the issue, but I have given a lot of thought, and I have been doing a lot of research on it. And one thing that sticks in my head is that I really have a problem with that 2003 date. And one of the reasons that I have that problem is because I keep thinking back to the Mayan calendar.
+
+[00:55:49] Art Bell:  
+Yes.
+
+[00:55:49] Caller 10:  
+And I would figure that-
+
+[00:55:51] Art Bell:  
+2012.
+
+[00:55:51] Caller 10:  
+If it's really going to happen, that would be when it would happen, because I think that the Mayans had a better lock on what's happening cosmically.
 
 [00:56:00] Art Bell:  
-Well, either way, whether it's 2003 or prior to 2012, that's still in our relative immediate future, right? That is true. So, how would you spend the last of the days?
+Well, either way, whether it's 2003 or prior to 2012-
+
+[00:56:06] Caller 10:  
+Yeah.
+
+[00:56:06] Art Bell:  
+That's still in our relative immediate future, right?
+
+[00:56:09] Caller 10:  
+That is true.
+
+[00:56:10] Art Bell:  
+So, how would you spend the last of the days?
 
 [00:56:12] Caller 10:  
-Well, I've always been a survivalist, and I'm not going to go out without a fight. And what I would do is, well, I would organize a group of close friends and relatives, individuals that I could trust and depend upon. Yes. We'd form a small community. We'd put together-
+Well, I've always been a survivalist, and I'm not going to go out without a fight. And what I would do is, well, I would organize a group of close friends and relatives, individuals that I could trust-
+
+[00:56:27] Art Bell:  
+Yes.
+
+[00:56:27] Caller 10:  
+And depend upon.
+
+[00:56:29] Art Bell:  
+Yes.
+
+[00:56:29] Caller 10:  
+We'd form a small community. We'd put together-
 
 [00:56:32] Art Bell:  
 Would you? Would you? Would you lead them as king?
 
 [00:56:35] Caller 10:  
-I wouldn't. I would. I would not. Well, that's not my aspiration. But my. But
+I wouldn't. I would. I would not. Well, that's not my aspiration. But my-
 
 [00:56:44] Art Bell:  
-But you would. But you might. But wait a minute. You might take the job if you had to?
+But you would-
+
+[00:56:44] Caller 10:  
+Other than to survive.
+
+[00:56:44] Art Bell:  
+But you might-
+
+[00:56:45] Caller 10:  
+And I know that you're-
+
+[00:56:45] Art Bell:  
+But wait a minute.
+
+[00:56:46] Caller 10:  
+Yeah.
+
+[00:56:46] Art Bell:  
+You might take the job if you had to?
 
 [00:56:51] Caller 10:  
-Yes. If I had to, yeah. Yeah. There you go. Survive. All right. You know, I'll do whatever is necessary to survive.
+Uh...
+
+[00:56:53] Art Bell:  
+Yes.
+
+[00:56:54] Caller 10:  
+If I had to, yeah.
+
+[00:56:55] Art Bell:  
+Yeah, there you are.
+
+[00:56:55] Caller 10:  
+To survive.
+
+[00:56:56] Art Bell:  
+All right.
+
+[00:56:57] Caller 10:  
+You know, I'll do whatever is necessary to survive.
 
 [00:56:59] Art Bell:  
 All right, Your Highness.
 
 [00:57:00] Caller 10:  
-And but and but I would like planning. Make sure that we've got a mechanic in the group, somebody that knows equipment. Absolutely. Make sure that we're stocked on weapons because there's going to be a lot of mad dogs that are going to be out there. So, in other
+And but and but I would like planning. Make sure that we've got a mechanic in the group.
+
+[00:57:11] Art Bell:  
+Oh, yeah.
+
+[00:57:11] Caller 10:  
+Somebody that knows equipment.
+
+[00:57:13] Art Bell:  
+Absolutely.
+
+[00:57:13] Caller 10:  
+Make sure that we're stocked on weapons because there's going to be a lot of mad dogs that are going to be out there.
 
 [00:57:17] Art Bell:  
-Words, after the mass extinction occurs, you're going to have to be ready to kill and kill fast, right? To
+So, in other words, after the mass extinction occurs, you're going to have to be ready to kill and kill fast, right?
 
 [00:57:24] Caller 10:  
-Stay alive. Not. I'm not talking about raping and pillaging.
+To stay alive. Not. I'm not talking about raping and pillaging.
 
 [00:57:28] Art Bell:  
-Oh
+Oh, well.
 
 [00:57:29] Caller 10:  
-Well. You know, living living peacefully. But if anybody comes in to try and rape and pillage you, you're ready to defend yourself.
+You know, living peacefully. But if anybody comes in to try and rape and pillage you, you're ready to defend yourself.
 
 [00:57:36] Art Bell:  
 That's right. You'd have to kill and kill fast.
@@ -643,8 +745,17 @@ That's right. You'd have to kill and kill fast.
 [00:57:38] Caller 10:  
 Yeah.
 
+[00:57:39] Art Bell:  
+Uh-huh. Okay.
+
 [00:57:39] Caller 10:  
-Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
+Yeah. Exactly.
+
+[00:57:40] Art Bell:  
+I've got it.
+
+[00:57:41] Caller 10:  
+That's my philosophy on that. Some would say that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
 
 [00:58:08] Caller 10:  
 And getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
