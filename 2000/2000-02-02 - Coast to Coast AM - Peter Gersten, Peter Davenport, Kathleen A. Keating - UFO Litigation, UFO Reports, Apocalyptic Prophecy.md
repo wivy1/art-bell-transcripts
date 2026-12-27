@@ -1186,7 +1186,7 @@ Okay, that's the big schism we have here. I talked to Professor Leo Sprinkle las
 Right.
 
 [01:11:35] Art Bell:  
-Called the threat by Dr. Jacobs, and last night the professor took him on and felt that that was just a matter of perception-that they in fact are interested. Most of them are interested in our welfare, but you think they're demonic.
+Called The Threat by Dr. Jacobs, and last night the professor took him on and felt that that was just a matter of perception-that they in fact are interested. Most of them are interested in our welfare, but you think they're demonic.
 
 [01:11:54] Kathleen A. Keating:  
 I'm not the only one. There are a lot of theologians that believe that the Bible seems to support that, in the fact that the first few layers of the heavens above us are filled with demons that we cannot see as of yet, but that's going to change. That's due to change very soon.

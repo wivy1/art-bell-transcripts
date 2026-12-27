@@ -242,7 +242,7 @@ It did go up, didn't it? And one other thing, I really enjoyed your guest last n
 He was good, wasn't he?
 
 [00:33:29] Caller 4 (Stephen):  
-Well, I'd love to hear him again, and I'm going to try to pick his book up. Of the radical, I think radical evolution, right?
+Well, I'd love to hear him again, and I'm going to try to pick his book up. Of the radical, I think Radical Evolution, right?
 
 [00:33:35] Art Bell:  
 Anybody, yes, anybody who does an interview like that is bound to have written a really good, understandable, fun to read book.

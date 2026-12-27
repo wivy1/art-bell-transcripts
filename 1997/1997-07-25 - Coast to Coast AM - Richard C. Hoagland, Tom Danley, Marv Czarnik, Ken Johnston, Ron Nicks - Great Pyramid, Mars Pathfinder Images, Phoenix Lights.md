@@ -2027,7 +2027,7 @@ And remember, we have a president, Mister Clinton, who has not had one word to s
 Not so far.
 
 [02:28:56] Richard C. Hoagland:  
-Al Gore. Now he has said something very peculiar, in an indirect way. You have not seen contact yet, right?
+Al Gore. Now he has said something very peculiar, in an indirect way. You have not seen Contact yet, right?
 
 [02:29:06] Art Bell:  
 I may see it tomorrow.
