@@ -37,11 +37,11 @@ Yes, you should.
 [00:07:50] Linda Moulton Howe:  
 Okay.
 
-[00:07:50] Unknown Speaker 2:  
-Well,
+[00:07:50] Art Bell:  
+Uh-huh.
 
 [00:07:51] Linda Moulton Howe:  
-This weekend I was a speaker at the annual UFO conference in the beautiful Victorian town of Eureka Springs, organized by Lou Farish, editor and publisher of the UFO Newsclipping Service. Topics ranged from research into the human abduction syndrome to physical data such as videotapes and photographs of unusual aerial objects in the United States and worldwide. And we attend a conference like this, it is sometimes impressive how much data there is, and it's so separated, and it is so worldwide, and very rarely do people see it compressed in one time and place. And I think that's the value of these kinds of conferences.
+Well, this weekend I was a speaker at the annual UFO conference in the beautiful Victorian town of Eureka Springs, organized by Lou Farish, editor and publisher of the UFO Newsclipping Service. Topics ranged from research into the human abduction syndrome to physical data such as videotapes and photographs of unusual aerial objects in the United States and worldwide. And we attend a conference like this, it is sometimes impressive how much data there is, and it's so separated, and it is so worldwide, and very rarely do people see it compressed in one time and place. And I think that's the value of these kinds of conferences.
 
 [00:08:32] Art Bell:  
 Sure.
@@ -151,7 +151,7 @@ Take care, and let me just very quickly tell you that we're going on a cruise. A
 [00:24:10] Luke Burbank:  
 It's 7:25. I'm Luke Burbank. KOMO News 1000. A 13-month-old boy is still missing today after he was kidnapped by five men who also stabbed his father and two other relatives. The boy was taken Saturday afternoon from an apartment complex in Pasco. The assailants reportedly told the victim that they would call later and demand a $50,000 ransom, but no such call had come in as of this afternoon. Police are searching for five males in a tan-colored Chevy pickup truck. A 32-year-old Bothell woman was killed in Everett yesterday. Apparently, the woman and her boyfriend went to a South Everett apartment complex to celebrate her birthday with friends when an argument broke out. The woman and her boyfriend were drinking, and witnesses report there was a single gunshot. The boyfriend is now in jail on suspicion he fired the shot that killed the woman. Commercial whalers in Japan and Norway are getting behind a group of Indians in British Columbia who say they plan to stage a whale hunt this fall, the first such kind in 70 years. Indian groups in Canada and America have called for a return to their traditional practice of whaling. They say the hunting will provide food and help preserve tribal culture. The commercial whalers of Japan and Norway support this line of reasoning, maintaining that they too have Aboriginal hunting rights. A fire in South in South Kelso claimed the life of a six-year-old girl early yesterday and severely injured two others. The girl's body was found in a bedroom on the second floor of her aunt's home. She and four other people were asleep in the house when the fire broke out shortly after midnight. Charges are expected Monday against a man arrested in last summer's stabbing of a 12-year-old babysitter. Police still haven't divulged how they tracked down the person suspected of killing Cassandra Wernley. More information will likely be available when prosecutors file murder charges next week. And 35 people were evacuated from a boarding house on Lower Queen Anne today. Residents of the New Pacific Hotel had to leave because of a high concentration of carbon monoxide throughout the building. Fortunately, there were no reports of injuries or illness. And yesterday was a great day to be a Seattle sports fan as the Mariners and Sonics both won on the road. But it was a different story today. The M's lost to the Red Sox seven to one, and the Sonics were pounded by the Houston Rockets back in Houston. Newsview traffic with floating bridges first. No problems on 520 or i-90 in either direction. I-5 looks great, as does i-405. o five. Nothing going on in either of those places. And the the KOMO Weather Center on Cougar Mountain forecasting increasing clouds overnight. By tomorrow we should have more clouds in the afternoon and rain falling by that point. Some showers at least. Anyways, highs near fifty five. I'm Luke Burbank, KOMO News 1000.
 
-[00:28:59] Unknown Speaker 3:  
+[00:28:59] Unknown Speaker 2:  
 Now back to Dreamland with Art Bell on KOMO News 1000.
 
 [00:29:21] Ross Mitchell (recording):  
@@ -384,11 +384,14 @@ Definitely see their bodies.
 [00:46:55] Art Bell:  
 Okay, so how do you know the difference between a person's body and a physical entity?
 
-[00:47:00] Unknown Speaker 4:  
-Okay,
-
 [00:47:00] Albert Taylor:  
-There's a lot of ways. First of all, this particular entity goes through walls with me. This particular entity is not deformed all the way, meaning having legs and feet. There's just a whisp of an image when, as you get lower down to the lower part of the torso, Also, like I said, the entity actually leaves with me and flies with me. And you take and this is something that you feel definitely like you're in the presence of something ominous. Some not ominous. That may not be the word. Something definitely of a higher vibration and wiser than you. And the and when the entities began to finally talk to me when I was brave enough to stay there and listen, the guidance is is it's beyond what I could even and no person would know the things or be able to share the kind of insights that my guide has shared with me.
+Okay, there's a lot of ways. First of all, this particular entity goes through walls with me. This particular entity is not-
+
+[00:47:06] Art Bell:  
+Would do it.
+
+[00:47:07] Albert Taylor:  
+Formed all the way, meaning having legs and feet. There's just a whisp of an image when, as you get lower down to the lower part of the torso, Also, like I said, the entity actually leaves with me and flies with me. And you take and this is something that you feel definitely like you're in the presence of something ominous. Some not ominous. That may not be the word. Something definitely of a higher vibration and wiser than you. And the and when the entities began to finally talk to me when I was brave enough to stay there and listen, the guidance is is it's beyond what I could even and no person would know the things or be able to share the kind of insights that my guide has shared with me.
 
 [00:47:49] Art Bell:  
 Give me an idea.
@@ -400,31 +403,34 @@ Well, I mean, it's real simple. I guess I could go back and say a lot of people 
 Yeah.
 
 [00:48:43] Albert Taylor:  
-It definitely feels different. Definitely. All
+It definitely feels different. Definitely.
 
 [00:48:47] Art Bell:  
-Right. Is this God or this spirit? Do you know it to be, at one time, a human being, who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
+All right. Is this guide or this spirit-
+
+[00:48:51] Albert Taylor:  
+Mm.
+
+[00:48:51] Art Bell:  
+Do you know it to be, at one time, a human being, who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
 
 [00:49:07] Albert Taylor:  
 Well, I would say, yeah. See, that's and when we talk about angels, I wouldn't say it's an extraterrestrial, not not to my knowledge. But when we talk about angels, that's kind of a belief system thing. And yes, it could be classified as an angel. A lot of people, if you saw this entity when you came out of body or were in an altered state and saw it at the end of your bed, because they are very beautiful to the eyes, not beautiful in the sense of nice features, but just pleasant to look at and to be with and to experience. Yes, a lot of people would experience this as an angel.
 
 [00:49:39] Art Bell:  
-Would you think that would only be because of their religious? Oh
+Would you think that would only be because of their religious-
 
 [00:49:43] Albert Taylor:  
-Yeah, definitely. That has everything to do with your experience.
+Oh yeah, definitely. That has everything to do with your experience.
 
 [00:49:46] Art Bell:  
 Okie dokie. So then, what do you think it might be? Do you think this might be the spirit of a person who has passed out of the physical plane?
 
 [00:49:54] Albert Taylor:  
-I think it possibly could, but I don't think it is. It was in my lifetime or even close to my lifetime. I think it may have been a long, long time ago, and I believe this is what I believe. I believe that this particular entity has evolved to the point where now it is. It's my guide.
-
-[00:50:11] Unknown Speaker 5:  
-Okay,
+I think it possibly could, but I don't think it is. It was in my lifetime or even close to my lifetime. I think it may have been a long, long time ago, and I believe this is what I believe. I believe that this particular entity has evolved to the point where now it is. It's my guide. And it-
 
 [00:50:11] Art Bell:  
-You are familiar, are you not, with the ascended masters
+Okay. You are familiar, are you not, with the ascended masters
 
 [00:50:14] Albert Taylor:  
 Mm-hmm.
@@ -477,22 +483,25 @@ All right. Albert, hold on. We're at the top of the hour. My guest is Albert Tay
 [00:52:08] Luke Burbank:  
 It's 7:58. I'm Luke Burbank. KOMO News 1000. 35 people were evacuated from a boarding house on Lower Queen Anne today. Residents of the New Pacific Hotel had to leave because of a high concentration of carbon monoxide throughout the building. Fortunately, there are no reports of injuries or illness. A 16-month-old girl continues to fight for her life in Tacoma. She nearly drowned yesterday at her family's home in Carbonado. Her mom says she was only out of sight for about six minutes. The woman found her daughter floating face down in a man-made pond in the backyard. The girl is in intensive care at Mary Bridge Children's Hospital. A hiker who fell into the Snoqualmie River near North Bend on Friday continues to improve. The 24-year-old man fell about 20 feet from a cliff above the water. His hiking partner pulled him out of the water. Fortunately, he had a cellular phone and was able to call for help. The hiker has improved to satisfactory condition. Tacoma police still aren't saying much about the man they arrested for murdering a 12-year-old babysitter last summer. Authorities say the man was a person of interest in the case from the beginning, but that they didn't have enough evidence to arrest him until late last week. A team of officers arrested him Friday as he visited an apartment complex just a few blocks from the complex where Cassandra Wernley was found stabbed to death last August, 13-month-old boy is still missing today after he was kidnapped by five men who also stabbed his father and two other relatives. The boy was taken Saturday afternoon from an apartment complex in Pasco. The assailants reportedly told the victim they would call later and demand a $50,000 ransom. Here's your traffic with floating bridges. First, things are doing pretty good actually right now on your bridges, 520 and I-90, no problems. To report, the KOMO Weather Center on Cougar Mountain is forecasting clouds overnight. Tomorrow, increasing clouds by afternoon with a chance of showers. I'm Luke Burbank, KOMO News 1000.
 
-[00:53:52] Unknown Speaker 6:  
-KOMO Seattle judged best in news by the Radio Television News Directors Association. Get connected, KOMO News 1000. It's eight o'clock.
+[00:53:52] Unknown Speaker 3:  
+KOMO Seattle judged best in news by the Radio Television News Directors Association. Get connected, KOMO News 1000.
 
-[00:54:02] Unknown Speaker 7:  
+[00:54:01] Unknown Speaker 4:  
+It's eight o'clock.
+
+[00:54:02] Unknown Speaker 5:  
 From ABC News.
 
 [00:54:05] Chuck Sivertsen:  
 I'm Chuck Sivertsen. Right now, millions of Americans are either spending Sunday night in a flood shelter in homes with no electricity, or worrying that a layer of ice prevents them from planting crops. Spring is challenging.
 
-[00:54:18] Unknown Speaker 8:  
+[00:54:18] Unknown Speaker 6:  
 Still not even.
 
 [00:54:20] Ron Claiborne:  
 At a church service today in Hard Hit Ada, Minnesota, the strain, the stress of a difficult week could be seen on the faces, could be heard in the voices.
 
-[00:54:29] Unknown Speaker 9 (recording):  
+[00:54:29] Unknown Speaker 7 (recording):  
 The flood came, flowed past my door. I did not ask why. I asked for strength. I asked for help. She gave it to me.
 
 [00:54:40] Ron Claiborne:  
@@ -528,7 +537,7 @@ For the ABC Information Network, I'm Chuck Sivertsen.
 [00:58:53] Luke Burbank:  
 It's 8:05. I'm Luke Burbank, KOMO News 1000. Headlines briefly on some of the stories we're following. A sixteen month year old sixteen month old girl continues to fight for her life in Tacoma. She nearly drowned yesterday afternoon at her family's home in Carbonado. A hiker who fell into the Snoqualmie River near North Bend continues to improve. His condition's been upgraded to satisfactory condition. And Tacoma police still aren't saying how they caught the man they arrested for murdering a 12-year-old babysitter last summer. Authorities say the 21-year-old man had been a person of interest since the case began. Newsview traffic with floating bridges first. No problems on 520 or I 90, I 5 and I 405 look great. Also, traffic a service of Washington Mutual. Is your bank charging you for going below the minimum balance? Then consider Washington Mutual, where free checking is just that, free. Washington Mutual keeping the Northwest safe for truth, justice and free checking. Their FDIC insured. The weather center on Cougar Mountain forecasting clouds overnight, rain tomorrow, highs near 50. Luke Burbank, KOMO News 1000.
 
-[00:59:53] Unknown Speaker 3:  
+[00:59:53] Unknown Speaker 2:  
 Now back to Dreamland with Art Bell on KOMO News 1000.
 
 [01:00:19] Ross Mitchell (recording):  
@@ -933,7 +942,7 @@ Thanks, Cynthia. No problems on 520 or I-90 in either direction. Things doing gr
 [01:24:29] Cynthia Land:  
 And thank you, Luke. We're going to take a look a little longer look at the weather forecast here. As he said, it's going to be mostly cloudy. We are expecting some scattered showers out there. However, the clouds are going to thicken up later on as a new weather system comes into our area. As we take a look a little farther into the week, that light rain is going to increase Monday afternoon, and we'll get occasional showers for you on Tuesday. Right now in Everett, it's mostly cloudy and 48 degrees. 45 in Bremerton. 46 now in downtown Seattle. Our next news coming up at nine, or whenever news breaks. I'm Cynthia Land, KOMO News 1000.
 
-[01:26:59] Unknown Speaker 3:  
+[01:26:59] Unknown Speaker 2:  
 Now back to Dreamland with Art Bell on KOMO News 1000.
 
 [01:27:12] Ross Mitchell (recording):  
@@ -1303,7 +1312,10 @@ Mm.
 [01:47:48] Caller 4 (John):  
 Yeah, he was just 46. I was 18.
 
-[01:47:50] Unknown Speaker 10:  
+[01:47:50] Albert Taylor:  
+Mm.
+
+[01:47:50] Art Bell:  
 Wow.
 
 [01:47:50] Caller 4 (John):  
@@ -1396,7 +1408,7 @@ It's exactly like that. Some of our receivers are stronger than others, and some
 [01:49:37] Art Bell:  
 Sometimes I come up with great analogies. Albert, hold on, we'll be back. His book is called Soul Traveler. He is Albert Taylor. I'm Art Bell, and from an area near Dreamland, this is Dreamland.
 
-[01:49:54] Unknown Speaker 6:  
+[01:49:54] Unknown Speaker 3:  
 KOMO News 1000, the winner of the overall excellence and best newscast awards, determined by the Radio Television News Directors Association. Get connected, KOMO News 1000.
 
 [01:50:06] Cynthia Land:  
@@ -1408,13 +1420,13 @@ The arrest came late last night, just hours after 64-year-old Frank Whitman was 
 [01:50:45] Cynthia Land:  
 State lawmakers have less than two weeks to wrap up their regular legislative session, and leaders in the House and Senate say they want to beat the April 27th deadline by two days. That means they'll have to pick up the pace and get legislation to the governor's desk faster. Major issues still facing the legislature include welfare reform, the Seahawks stadium, budget talks, and legislation on a gasoline tax. Tomorrow we find out exactly what's on Seattle City Councilwoman Jane Nolan's agenda. She's the first announced candidate for mayor of Seattle. Nolan kicks off her campaign tomorrow at the West Seattle Chamber of Commerce meeting. 20 years after the state ordered local health officials to stop a group of homes and businesses from discharging raw sewage into Commencement Bay, a deal has been struck to hook up the buildings to the city sewer system. The deal means by the end of the summer, the 18 homes and two commercial businesses will be able to flush their toilets without fouling the waterway that is their front yard. In KOMO Sports, the Boston Red Sox beat the Seattle Mariners today, seven to one, in Boston. Stay with us. Coming up after ABC News, we'll get you caught up with Northwest weather and traffic all right here on KOMO News 1000.
 
-[01:51:49] Unknown Speaker 6:  
+[01:51:49] Unknown Speaker 3:  
 KOMO Seattle judged best in news by the Radio Television News Directors Association. Get connected. KOMO News 1000.
 
 [01:51:58] Cynthia Land:  
 KOMO News time is nine o'clock.
 
-[01:52:02] Unknown Speaker 7:  
+[01:52:02] Unknown Speaker 5:  
 From ABC News.
 
 [01:52:06] Joe Vaughn:  
@@ -1459,7 +1471,7 @@ Well, Cynthia, still good news on this Sunday evening. No accidents on our float
 [01:57:20] Cynthia Land:  
 And taking a look now at our forecast from the KOMO Weather Center. The weather is changing. Basically, we've got another weather system moving our way, so it will be mostly cloudy tonight. We have some scattered showers coming our way. The clouds stay with us through Monday, and we have an increasing chance of rain through Tuesday. Farther into the week, it looks like sun may be returning by Thursday, but of course, you don't want to hold your breath for that. Right now in Kelso, it is cloudy and 46 degrees. 43 in Bremerton. Light rain falling now in Seattle, where it is 48 degrees. Our next news at 9:30, or whenever news breaks. I'm Cynthia Land, KOMO News 1000.
 
-[01:57:57] Unknown Speaker 3:  
+[01:57:57] Unknown Speaker 2:  
 Now back to Dreamland with Art Bell on KOMO News 1000.
 
 [01:58:16] Ross Mitchell (recording):  
@@ -1473,7 +1485,7 @@ Buy Levitron from this ad. I mean, it is available elsewhere, but we've got it a
 
 You can fly even longer and higher with the incredible Levitron Perpetuator and the awesome new Super Levitron. Now I've flown my regular Levitron, but I've not yet. I just got my new Super Levitron, so want to try that one. The perpetuator keeps your Levitron going darn near forever, and the Super Levitron uses very rare, a very rare mineral, iron boron magnet to fly. Get this, twice as high as the original. So get the most amazing technology currently available on our planet by calling 1-800-275-2877. One more time, that's 1-800-275-2877.
 
-[02:02:11] Unknown Speaker 11 (recording):  
+[02:02:11] Unknown Speaker 8 (recording):  
 You hear a lot of new and wild stuff listening to Art Bell. Now you can read about that stuff in After Dark, the official Art Bell newsletter. This color newsletter covers the juiciest and most delicious subjects that get talked about right here in the middle of the night. And it showcases the best of Art Bell's website. The newsletter captures the highlights from art shows and delivers them to your mailbox every month. After Dark contains color pictures, text from Art's hot interviews, how to order taped copies of Art's hot interviews, and much more. Subscribe today by calling toll free 1-800-917-4278. You'll get sixteen sizzling pages and twelve monthly issues for only thirty nine ninety five. For and a little more, call right now 1-800-917-4278 and start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [02:03:08] Art Bell:  
@@ -1489,13 +1501,25 @@ It would feel like an invasion, actually.
 Well, yeah. Well, I was invited to the places that I went. I told them I'm going to come and see this, and and because it was part of the experiment, it was a controlled experiment.
 
 [02:04:30] Art Bell:  
-Albert, would people? It's going to be a strange question, but one that should be asked. Would people only do moral things with the ability to travel like that, or
+Albert, would people? It's going to be a strange question, but one that should be asked. Would people only do moral things with the ability to travel like that, or-
 
 [02:04:43] Albert Taylor:  
-Most people do? Yes, but
+Most people do, yes, but-
 
 [02:04:46] Art Bell:  
-Or could I? Could I? Could I? Let me ask a question. Okay. Could I visit Shannon Dowdery at a private moment?
+Or could I?
+
+[02:04:47] Albert Taylor:  
+There's always a wild card.
+
+[02:04:48] Art Bell:  
+Could I? Could I? Let me ask a question.
+
+[02:04:51] Albert Taylor:  
+Okay.
+
+[02:04:51] Art Bell:  
+Could I visit Shannon Dowdery at a private moment?
 
 [02:04:56] Albert Taylor:  
 Good question. I would say this: if you did manage to make it to wherever Shannon is,
@@ -1615,13 +1639,16 @@ Yeah, this is Jane from Austintown, Ohio.
 Greetings.
 
 [02:08:11] Caller 6 (Jane):  
-Greetings. I have some questions to ask you about the astral plane. Okay. I wanted to know, are there 12 dimensions? I think nuclear physicists are speculating that there are 12 dimensions. Would that be true? And they could be symbolized by the signs of the zodiac.
+Greetings. I have some questions to ask you about the astral plane.
 
-[02:08:31] Albert Taylor:  
-Is
+[02:08:15] Albert Taylor:  
+Mm-hmm.
+
+[02:08:16] Caller 6 (Jane):  
+Okay. I wanted to know, are there 12 dimensions? I think nuclear physicists are speculating that there are 12 dimensions. Would that be true? And they could be symbolized by the signs of the zodiac.
 
 [02:08:31] Art Bell:  
-There a specific number, Albert?
+Is there a specific number, Albert?
 
 [02:08:32] Albert Taylor:  
 Well, I you know I can say I don't know because in belief systems there are seven. There's seven everything in belief systems. But I can only tell you that I've experienced more than one. So I do know that there is about one what three maybe. But above that I have no idea.
@@ -1914,7 +1941,7 @@ Thanks a lot, Cynthia. Glad to report we still have no problems on either of our
 [02:22:18] Cynthia Land:  
 In the forecast from the KOMO Weather Center, mostly cloudy for you tonight. Also a good chance of some scattered showers out there, and perhaps a wind or two gusting through. Now the clouds are going to thicken up later tonight as we have another weather system that is heading into our area from the south, that's going to bring us mostly cloudy conditions for Monday and increasing rain for the afternoon. High temperatures will be in the mid 50s. Right now on Whidbey Island, it's mostly cloudy and 44 degrees. 43 in Bremerton. 44 now in downtown Seattle. Our next news is coming up at 10 or whenever news breaks. I'm Cynthia Land, KOMO News 1000.
 
-[02:24:51] Unknown Speaker 3:  
+[02:24:51] Unknown Speaker 2:  
 Now back to Dreamland with Art Bell on KOMO News 1000.
 
 [02:25:16] Ross Mitchell (recording):  
@@ -1951,10 +1978,10 @@ Colorado. Ramona. All right. That's where everybody thinks that A10 airplane mig
 Yeah. Yeah. Well, they haven't found it yet.
 
 [02:30:35] Art Bell:  
-All
+All right.
 
 [02:30:36] Caller 11:  
-Right. I guess I can fly over the mountains. Well, basically, what I call for is like you've had callers say that they do this on occasion. They've had experiences with it, but I've been doing it for off and on for years since I was about 10.
+I guess I can fly over the mountains. Well, basically, what I call for is like you've had callers say that they do this on occasion. They've had experiences with it, but I've been doing it for off and on for years since I was about 10.
 
 [02:30:48] Albert Taylor:  
 Wonderful.
@@ -1962,8 +1989,23 @@ Wonderful.
 [02:30:50] Caller 11:  
 And basically, what you know, other than the question, I was wondering about the spiritual guides because there's on occasions like a couple weeks ago, I felt like I was being pulled out.
 
+[02:31:00] Albert Taylor:  
+Mm-hmm.
+
 [02:31:00] Caller 11:  
-Instead of, you know, I can do it at will if I like, you know. But I'm not really. I used to do it when I was younger. Didn't bother me. But it seems to kind of, I don't know. Sometimes it shakes me up a little bit.
+Instead of, you know-
+
+[02:31:01] Art Bell:  
+Yeah.
+
+[02:31:02] Caller 11:  
+I can do it at will if I like, you know.
+
+[02:31:04] Albert Taylor:  
+Mm.
+
+[02:31:04] Caller 11:  
+But I'm not really. I used to do it when I was younger. Didn't bother me. But it seems to kind of, I don't know. Sometimes it shakes me up a little bit.
 
 [02:31:13] Art Bell:  
 That's a pretty good question. What about that?
@@ -2056,7 +2098,7 @@ And I can just
 Briefing.
 
 [02:33:39] Art Bell:  
-And I can just see you sitting there saying, "Well, look, I didn't get the information from my clearance. I got it while I was soul traveling.
+And I can just see you sitting there saying, "Well, look, I didn't get the information from my clearance. I got it while I was soul traveling."
 
 [02:33:47] Albert Taylor:  
 Oh, that would go over real well.

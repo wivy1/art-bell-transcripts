@@ -667,10 +667,19 @@ Okay. Then well, what should I do? Should I lie or should I tell what I really f
 Maybe just not say you don't think he's going to win.
 
 [00:56:36] Art Bell:  
-Well, I don't think he's going to win. Oh, look, I'm sorry, but that honestly, that honestly is what I feel, and I've thought about this a hundred ways from Sunday. I've had a lot of faxes, just like what you're saying. You know, you shouldn't say that because you'll make it come true.
+Well, I don't think he's going to win. Oh, look, I'm sorry, but that honestly, that honestly is what I feel, and I've thought about this a hundred ways from Sunday. I've had a lot of faxes, just like what you're saying. You know-
+
+[00:56:53] Caller 10 (Stewart):  
+Uh-huh.
+
+[00:56:54] Art Bell:  
+You shouldn't say that because you'll make it come true.
 
 [00:56:56] Caller 10 (Stewart):  
 Yeah.
+
+[00:56:57] Art Bell:  
+Um.
 
 [00:56:57] Caller 10 (Stewart):  
 Well, one great thing about your show is at least you're honest.
