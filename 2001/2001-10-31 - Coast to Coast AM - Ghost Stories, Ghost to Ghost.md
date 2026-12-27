@@ -2245,7 +2245,7 @@ It is.
 Yeah.
 
 [01:52:23] Caller 24 (Debbie):  
-And then I was looking around, and his roommate was a woman who had children, and we saw the whole house, and her room was decorated in antique lace. It was absolutely beautiful. And there was one room that had nothing in it, and the whole house was decorated. And I said, why is this room empty? And he said, the children were in it, but they didn't like it, so they moved out. Later on, I came upstairs to use the restroom, which old houses have. And I walked into the room to see the stained glass windows. And halfway through the room, a ghost popped up in front of me.
+And then I was looking around, and his roommate was a woman who had children, and we saw the whole house, and her room was decorated in antique lace. It was absolutely beautiful. And there was one room that had nothing in it, and the whole house was decorated. And I said, "why is this room empty?" And he said, the children were in it, but they didn't like it, so they moved out. Later on, I came upstairs to use the restroom, which old houses have. And I walked into the room to see the stained glass windows. And halfway through the room, a ghost popped up in front of me.
 
 [01:52:57] Art Bell:  
 That looked like what?
