@@ -991,10 +991,28 @@ Gotcha.
 And so basically, that provides another current path.
 
 [01:33:27] Art Bell:  
-So whichever way you do it, from the sky or down from the ground, it would. You contend it would work, and either stop. What do you think it would do if a hurricane ran into a whole field, for example, of these grounded tethered things? What would it do to the hurricane?
+So whichever way you do it,
+
+[01:33:29] James McCanney:  
+Ben Franklin.
+
+[01:33:29] Art Bell:  
+From the sky or down from the ground,
+
+[01:33:31] James McCanney:  
+Right.
+
+[01:33:31] Art Bell:  
+It would- you contend it would work, and either stop. What do you think it would do if a hurricane ran into a whole field, for example, of these grounded tethered things? What would it do to the hurricane?
 
 [01:33:43] James McCanney:  
-Well, the same thing that it does when it hits land, and I always ask people this question: Do you think the hurricane, when it hits land, hits trees and buildings, and that's what stops it?
+Well, the same thing that it does when it hits land, and I always ask people this question.
+
+[01:33:48] Art Bell:  
+Ah!
+
+[01:33:48] James McCanney:  
+Do you think the hurricane, when it hits land, hits trees and buildings, and that's what stops it?
 
 [01:33:54] Art Bell:  
 Well, that's-

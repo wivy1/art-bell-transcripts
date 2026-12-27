@@ -1982,10 +1982,10 @@ Other higher priorities.
 That's right in life, and you know, playing you know playing games is not one of them these days.
 
 [02:15:34] Art Bell:  
-All righty, then. Here comes the general public, first-time caller line. You're on the air with Kevin Mitnick.
+All righty, then. Here comes the general public, first-time caller line. You're on the air with Kevin Mitnick. Good morning.
 
 [02:15:41] Caller 7 (TJ):  
-Good morning, Art, Mr. Mitnick. It's a honor to speak with both of you. This is TJ in Kansas City.
+Art, Mr. Mitnick. It's a honor to speak with both of you. This is TJ in Kansas City.
 
 [02:15:45] Art Bell:  
 Hey,

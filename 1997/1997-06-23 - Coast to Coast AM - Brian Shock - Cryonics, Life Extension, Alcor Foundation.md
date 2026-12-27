@@ -2660,7 +2660,19 @@ Quarterly, free of charge, free, free, free. All you've got to do is call during
 Well, I hope so. I hope to spread this information around a little bit more widely. We really depend on the kindness of the media, interviewers such as yourself, to popularize this subject.
 
 [03:23:06] Art Bell:  
-Well, I wanted to really hear what was you know what it was all about, and tonight we really have had that opportunity extensively, as you cannot do on television or in newspaper articles, where they just get a little bit out. We've really been able to ask the interesting questions this evening, and may I ask how old you are? Oh no, I know you're thirty. Thirty five. Thirty five. Pretty young to be considering all of this, eh?
+Well, I wanted to really hear what was you know what it was all about, and tonight we really have had that opportunity extensively, as you cannot do on television or in newspaper articles, where they just get a little bit out. We've really been able to ask the interesting questions this evening, and may I ask how old you are? Oh no, I know.
+
+[03:23:27] Brian Shock:  
+Yeah.
+
+[03:23:28] Art Bell:  
+You're thirty-
+
+[03:23:29] Brian Shock:  
+Thirty-five.
+
+[03:23:30] Art Bell:  
+Thirty-five. Pretty young to be considering all of this, eh?
 
 [03:23:33] Brian Shock:  
 Well, I suppose so. Of course, no one really knows how much time he has.

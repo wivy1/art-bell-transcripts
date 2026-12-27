@@ -1761,7 +1761,13 @@ Yeah, well, I'm 10 years behind you, and before you move on to your next caller,
 Oh, now that is a deep question, and the answer is that I'm a much better person than I was at forty, and a much better person than I was at twenty. And when I was sixteen, I was just pure hell. So I am getting a little better in a lot of ways.
 
 [01:48:17] Caller 21 (Mike):  
-I think I was somewhat of a jerk at thirty. Really? I hope I'm a better person at forty.
+I think I was somewhat of a jerk at thirty.
+
+[01:48:21] Art Bell:  
+Really?
+
+[01:48:21] Caller 21 (Mike):  
+So I hope I'm a better person at forty.
 
 [01:48:23] Art Bell:  
 Well, or you could morph back into being a jerk again.

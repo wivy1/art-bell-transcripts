@@ -77,10 +77,16 @@ How do we human beings fit into the picture? It's almost as though the war is ov
 Yes, it is over human beings. The teaching is that once upon a time God envisaged the world inhabited by men and women and served by angels. But when Lucifer and Satan and the other demons, then angels, were asked to collaborate and cooperate and serve human beings, especially one particular human being who would be God, namely Christ Jesus of Nazareth, they said no. we are angels. We are superior to these material beings. We haven't got their limitations, and we don't die, and we haven't got material bodies. We are pure spirits. So they were destined originally to serve human beings, and they refused.
 
 [00:14:34] Art Bell:  
-Doctor, when did you be? How old were you when you became a priest?
+Doctor, when did you bec- How old were you when you became a priest?
 
 [00:14:37] Malachi Martin:  
-I was thirty-three. Thirty-three. Thirty-three, and it it that was in 1954.
+I was thirty-three.
+
+[00:14:40] Art Bell:  
+Thirty-three.
+
+[00:14:41] Malachi Martin:  
+Thirty-three, and it it that was in 1954.
 
 [00:14:45] Art Bell:  
 And when did you first encounter, as a young priest? How did you encounter anybody who was possessed? I know you have done. How many exorcisms have you done?

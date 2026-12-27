@@ -207,7 +207,13 @@ And so it's actually it's really seismically it's somewhat doing its normal thin
 Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward Fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
-Yeah, there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
+Yeah, there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so.
+
+[00:15:02] Art Bell:  
+Right.
+
+[00:15:02] Charles Watson:  
+Thirty- top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
 Sure.
@@ -243,7 +249,7 @@ Yeah. Yeah.
 All right.
 
 [00:17:09] Charles Watson:  
-And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it cuts through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
+And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it cuts through towns like Danville, Pleasanton, Sunol. I mean, some areas which are heavily populated.
 
 [00:17:29] Art Bell:  
 All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a 6.0 earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?
