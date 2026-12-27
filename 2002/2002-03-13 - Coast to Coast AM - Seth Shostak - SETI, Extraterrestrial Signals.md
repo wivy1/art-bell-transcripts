@@ -1934,16 +1934,28 @@ Yes, it certainly would be. All right. Well, let's keep going. East of the Rocki
 Oh, that would be me.
 
 [02:36:19] Art Bell:  
-That would be you. Yes. Where are you?
+That would be you.
+
+[02:36:20] Caller 11 (Lily):  
+Hi.
+
+[02:36:20] Art Bell:  
+Yes. Where are you?
 
 [02:36:21] Caller 11 (Lily):  
-I'm actually in Florida.
+Hi. I'm actually in Florida.
 
 [02:36:23] Art Bell:  
 Florida. Okay.
 
 [02:36:25] Caller 11 (Lily):  
-Hello, Dr. Shostak. I'm sorry. Hello. This is actually my name is Lily. This is actually about the signal difficulty that you're having. I was thinking that maybe we. I mean, it should be. Well, I think it should be considered that we might be on a totally separate frequency than the extraterrestrial life form.
+Hello, Dr. Shostak. I'm sorry.
+
+[02:36:27] Seth Shostak:  
+Hello.
+
+[02:36:27] Caller 11 (Lily):  
+This is actually my name is Lily. This is actually about the signal difficulty that you're having. I was thinking that maybe we. I mean, it should be. Well, I think it should be considered that we might be on a totally separate frequency than the extraterrestrial life form.
 
 [02:36:50] Art Bell:  
 Ah, okay. That's actually a very good question. Not so much a separate frequency, but there are many people now saying that why are we looking at all in the radio spectrum? It might well not be radio. It might be laser. It might be light. It could be, I guess, even X-rays or you know who knows what it might be. It might not be radio, Doctor.

@@ -506,13 +506,25 @@ All right, and on the streets it is in more ways than one. Now another item woul
 Well, by the way, if we could cut off tonight, it's because you know we had an X-class flare on the 23rd.
 
 [01:01:25] Art Bell:  
-I know it. A few days ago. I know it, and it's due to hit.
+I know it.
+
+[01:01:26] Edward A. Dames:  
+A few days ago. So-
+
+[01:01:27] Art Bell:  
+I know it, and it's due to hit, actually,
 
 [01:01:29] Edward A. Dames:  
-Actually, about now,
+Right about now.
 
 [01:01:30] Art Bell:  
-Right about now, there was an. Everybody should know an X-class event on the sun is really serious.
+Right about now.
+
+[01:01:32] Edward A. Dames:  
+So, if we do-
+
+[01:01:32] Art Bell:  
+There was an- everybody should know an X-class event on the sun is really serious.
 
 [01:01:39] Edward A. Dames:  
 Well, if we're cut off tonight and you lose one of your comsats, your communication satellites, I did not do it. It's not my fault.

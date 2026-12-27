@@ -482,7 +482,25 @@ I work on his repeater, and I'm Robert or Bob, basically.
 It's an awfully small world, then.
 
 [01:33:12] Caller 2 (Hollywood Bob):  
-It's very eerie. Because he works in a radio studio, from what I what he told me. He works in a radio studio. Yes. Yeah. Anyway, about electromagnetic fields and stuff. Back to that. Are you're familiar with the John Hutchison effect of anti gravity using pulse microwave? No. Well, actually, they showed on television. Here, I have a copy of the tape. You should actually acquire one of these tapes.
+It's very eerie. Because he works in a radio studio, from what I say- from what he told me. He works
+
+[01:33:17] Art Bell:  
+Uh-huh.
+
+[01:33:18] Caller 2 (Hollywood Bob):  
+In a radio st-
+
+[01:33:19] Art Bell:  
+And?
+
+[01:33:19] Caller 2 (Hollywood Bob):  
+Yeah. Anyway, about electromagnetic fields and stuff. Back to that. Are you- you're familiar with the Jim Hitchinson's effect of anti gravity using pulse microwaves?
+
+[01:33:28] Art Bell:  
+No.
+
+[01:33:29] Caller 2 (Hollywood Bob):  
+Well, actually, they showed on television here. I have a copy of the tape. You should actually acquire one of these tapes.
 
 [01:33:35] Art Bell:  
 Anti gravity using pulse microwave.
