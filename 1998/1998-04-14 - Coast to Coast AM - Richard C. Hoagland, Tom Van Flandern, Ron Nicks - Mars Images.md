@@ -143,16 +143,22 @@ I should be saying west and east. It's the west eye socket that we see in both o
 Doctor, what are the chance odds of this being even with all of the detail you talked of and the symmetrical features of it being a chance occurrence?
 
 [00:25:42] Tom Van Flandern:  
-Well, that's a very good question. And if take a feature like the nostrils or any of the features I mentioned, the eyebrow, the pupil, the nostrils, the mouth curl. If there were other features on the plateau like that, if there were other features around on the desert like that, and you were just picking and choosing ones that were correctly located because the mind wants to form a recognizable image here, then the chances might be very good of it happening by accident. But they're not. These features are unique. They happen to be in just the right place, and there's nothing else like any of these features anywhere else around. And the there is a complete absence of stray features on this mesa. Although there are additional features on the face, they appear to be of an ornamental nature that fits in with the face theme. The fact that it has a headdress and possibly a crest. It's a decorated face, not just a plain face. And the other features seem to be related to the facial features. There does not seem to be a single rock on that mesa, which is not purposefully placed there, we have very little to for the mind to choose from in making images out of what is actually noise.
+Well, that's a very good question. And if take a feature like the nostrils or any of the features I mentioned, the eyebrow, the pupil, the nostrils, the mouth curl. If there were other features on the plateau like that, if there were other features around on the desert like that, and you were just picking and choosing ones that were correctly located because the mind wants to form a recognizable image here, then the chances might be very good of it happening by accident. But they're not. These features are unique. They happen to be in just the right place, and there's nothing else like any of these features anywhere else around. And the there is a complete absence of stray features on this mesa. Although there are additional features on the face, they appear to be of an ornamental nature that fits in with the face theme. The fact that it has a headdress and possibly a crest. It's a decorated face, not just a plain face. And the other features seem to be related to the facial features. There does not seem to be a single rock on that mesa, which is not purposefully placed there.
+
+[00:27:04] Art Bell:  
+Uh-huh.
+
+[00:27:05] Tom Van Flandern:  
+So we have very little to- for the mind to choose from in making images out of what is actually noise.
 
 [00:27:12] Art Bell:  
 Doctor, can you actually put numbers to it yet?
 
 [00:27:16] Tom Van Flandern:  
-The odds of any one of the features I mentioned, the eyebrow, the pupil, the mouth curl, the nostrils, having the correct size, shape, orientation, and location, are individually of the order of 1 in 1,000 or less, and collectively, of the probabilities multiply. I base that on just having looked at images of thousands or tens of thousands of planetary objects on the moon and on other planetary surfaces, and we just do not see things like this very commonly anywhere else.
+The odds of any one of the features I mentioned, the eyebrow, the pupil, the mouth curl, the nostrils, having the correct size, shape, orientation, and location, are individually of the order of 1 in 1,000 or less, and collectively, of course, the probabilities multiply. I base that on just having looked at images of thousands or tens of thousands of planetary objects on the moon and on other planetary surfaces, and we just do not see things like this very commonly anywhere else.
 
 [00:28:12] Art Bell:  
-So, are we're talking about tens of thousands to one that this object is not a natural occurrence?
+So, are we- we're talking about tens of thousands to one that this object is not a natural occurrence? Hundreds of thousands?
 
 [00:28:18] Tom Van Flandern:  
 Well, you multiply for the probabilities of several things that are less than 1 in 1,000 chance.

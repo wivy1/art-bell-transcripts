@@ -130,7 +130,7 @@ Absolutely, and twenty meter long path. I'm sure the ham radio operators listeni
 Absolutely.
 
 [00:27:52] Caller 2 (Tom):  
-Art, it's so great to talk to you. In seventy three, my friend.
+Art, it's so great to talk to you, and 73, my friend.
 
 [00:27:56] Art Bell:  
 Okay, bud, take care.

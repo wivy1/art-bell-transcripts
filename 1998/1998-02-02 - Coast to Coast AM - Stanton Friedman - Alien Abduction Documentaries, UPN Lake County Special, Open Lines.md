@@ -1460,7 +1460,7 @@ Yeah, I would hope so. Thousands of pictures of extraterrestrial stuff. Well, ce
 About that, yes,
 
 [02:15:03] Stanton Friedman:  
-Some number like that. Let's say five million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that Fifties were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over 60,000 feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
+Some number like that. Let's say five million would do it nicely on the UFO scene. But it's a question of paying attention. Look at that CIA story that came out early last year. The Air Force says that... '60s were super secret reconnaissance aircraft. That's balderdash. Doctor Maccabee has looked at the statistics. There was no increase when they started flying U-2s, and it was not a big airplane. Even the SR-71 isn't huge. If you're flying over 60,000 feet, what's anybody going to see that's going to excite them? A little dot in the sky. I've never heard of a U-2 making right angle turns.
 
 [02:15:43] Art Bell:  
 Nor have I.
@@ -1682,7 +1682,13 @@ Yes.
 And I'm wondering, was it east or west of Riverside?
 
 [02:36:59] Art Bell:  
-Dear, I'm sorry, I don't remember. You're asking me all kinds of questions that you would have to get the Gordon-Michael Scallion program and listen to that. No, no relationship to what we're talking about tonight. West of the Rockies, you're on the air with Stanton Friedman. Hello. Hello. Yes, hello.
+Dear, I'm sorry, I don't remember. You're asking me all kinds of questions that you would have to get the Gordon-Michael Scallion program and listen to that. No, no relationship to what we're talking about tonight. West of the Rockies, you're on the air with Stanton Friedman. Hello.
+
+[02:37:15] Caller 20:  
+Hello?
+
+[02:37:15] Art Bell:  
+Yes, hello.
 
 [02:37:15] Caller 20:  
 Hi, Art. I'm a listener. Your show.
@@ -1691,7 +1697,7 @@ Hi, Art. I'm a listener. Your show.
 Yes, sir.
 
 [02:37:18] Caller 20:  
-And tonight I was listening in the Jungle Book, and no F in credit at Luke since ninety-four.
+And tonight I was listening in the Jungle Book, and no F in credit at Luke since '94.
 
 [02:37:24] Art Bell:  
 That's right.
@@ -1727,16 +1733,25 @@ This is Jim calling from Fort Worth, Texas.
 Yes, Jim.
 
 [02:38:19] Caller 21 (Jim):  
-I can. I've been listening to you for an awfully long time. I can remember when I had to down here pick you up from Omaha or St. Louis, and now thanks to our local plug KLIF, I get a straight shot. KLIF in Dallas. Yes, I am so tickled to be able to get through tonight. It's believe it or not, the first time I tried because I've got something to say to Stanton Friedman that I hope. Okay, give it a shot, Stanton. I'm not only. Are you there?
+I can. I've been listening to you for an awfully long time. I can remember when I had to down here pick you up from Omaha or St. Louis, and now thanks to our local plug KLIF, I get a straight shot.
+
+[02:38:34] Art Bell:  
+KLIF in Dallas, yes.
+
+[02:38:35] Caller 21 (Jim):  
+I am so tickled to be able to get through tonight. It's believe it or not, the first time I tried because I've got something to say to Stanton Friedman that I hope. Okay?
+
+[02:38:45] Stanton Friedman:  
+Give it a shot.
+
+[02:38:46] Caller 21 (Jim):  
+Stanton, I'm not only- Are you there?
 
 [02:38:50] Stanton Friedman:  
 Yep.
 
-[02:38:50] Art Bell:  
-What?
-
 [02:38:50] Caller 21 (Jim):  
-Okay, that's my computer disrupting the line.
+What ha- Oh, okay, that's my computer disrupting the line.
 
 [02:38:52] Art Bell:  
 All right, go ahead, sir.
