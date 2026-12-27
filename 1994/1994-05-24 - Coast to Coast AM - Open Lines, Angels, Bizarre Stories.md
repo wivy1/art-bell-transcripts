@@ -1610,7 +1610,7 @@ Well, in that yes, in that case, I can see that is reasonable. But
 Well, that is what they're doing.
 
 [01:41:44] Caller 20 (Craig):  
-The people are saying no, and and then if the parents are saying no, and then they're saying they're going to put them on a list. That that seems unreasonable to me.
+The people are saying no, and then if the parents are saying no, and then they're saying they're going to put them on a list. That that seems unreasonable to me.
 
 [01:41:53] Art Bell:  
 Well, put them on a list to be watched again, I don't think it's unreasonable. I'm sorry, but I really don't think so. I mean, they'd be watching the house to see if any more guns come from it.
