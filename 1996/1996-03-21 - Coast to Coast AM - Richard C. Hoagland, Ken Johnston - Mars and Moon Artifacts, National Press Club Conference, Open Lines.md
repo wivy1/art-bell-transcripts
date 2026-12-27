@@ -42,8 +42,8 @@ We had, we had, I had a live conversation with a producer afterward. They were s
 [00:05:39] Art Bell:  
 Oh, you're absolutely right. Now,
 
-[00:05:41] Richard C. Hoagland:  
-Wrong
+[00:05:40] Richard C. Hoagland:  
+Something is wrong.
 
 [00:05:41] Art Bell:  
 Worldwide coverage everywhere else in the world, but here people were searching frantically. C-SPAN, CNN, I guess ABC did give you some coverage.
@@ -322,13 +322,19 @@ You know, people tend to get a little bit pissed off at that at the federal leve
 Well, all right. In your pre-press release or press conference press release, you said you were going to have some photographs taken by Russians. Did you display those?
 
 [00:32:37] Richard C. Hoagland:  
-We actually ran out of time at the end, and we were not able to display those to the group this morning. But we do have two two frames now taken from the Zond 3 mission, which were in the press packets. We had a lot of material in the press packets that they were able to take away from the conference that we that that you know some of which we didn't get to during the actual live presentation. We had hard copy. It was annotated. It had you know the proper background sourcing and all that. We now have a second frame from the Zond 3 mission on July 20th, 1965. And remember, the first Zond frame showed this 30-mile-high dome like protrusion at the lunar limb. This second frame shows a twenty twenty some mile tower, very massive tower, which is farther to the north on the limb of a photograph taken a few seconds earlier in this twenty eight frame sequence that we can't get our hands on out of Moscow. And it is pointed, aimed straight down toward the center of the moon. In other words, the tower is a tower. It knows where you know the local gravity should be pointing it.
+We actually ran out of time at the end, and we were not able to display those to the group this morning. But we do have two frames now taken from the Zond 3 mission, which were in the press packets. We had a lot of material in the press packets that they were able to take away from the conference, you know, some of which we didn't get to during the actual live presentation. We had hard copy. It was annotated. It had you know the proper background sourcing and all that. We now have a second frame from the Zond 3 mission on July 20th, 1965. And remember, the first Zond frame showed this 30-mile-high dome like protrusion at the lunar limb. This second frame shows a 20-some-mile tower, very massive tower, which is farther to the north on the limb of a photograph taken a few seconds earlier in this 28-frame sequence that we can't get our hands on out of Moscow. And it is pointed, aimed straight down toward the center of the moon. In other words, the tower is a tower. It knows where you know the local gravity-
+
+[00:33:45] Art Bell:  
+Sure.
+
+[00:33:45] Richard C. Hoagland:  
+Should be pointing it.
 
 [00:33:46] Art Bell:  
 Ken, have you seen these photos?
 
 [00:33:48] Ken Johnston:  
-Yes, I did. That was one of the most fascinating things I ever saw. When Richard Nim showed me, because there's clearly this dome on the limb of the lunar surface with the sun coming up behind it, and there's this huge chunk. It literally shows that it has been battered and beat, but it's still pretty much intact.
+Yes, I did. And that was one of the most fascinating things I ever saw is when Richard and them showed me, because there's clearly this dome on the limb of the lunar surface with the sun coming up behind it, and there's this huge chunk. It literally shows that it has been battered and beat, but it's still pretty much intact.
 
 [00:34:08] Art Bell:  
 This is also totally incredible.
@@ -757,7 +763,7 @@ All right.
 All right. Good. Now, Ken, you've got your neck out a couple of miles or more here, and how much consideration did you give to going public before you did?
 
 [01:02:35] Ken Johnston:  
-Well, fortunately, I'm 53 years old now, and at the time, I was probably one of the youngest engineers involved in the program. And each time I listen to Richard talk, I realize that that limb's getting a Little further out there. Hopefully, there are other people. The fact that I know there has to be. Just today, when I was listening to Richard talk, he was talking about the fact that most of the documentation and stuff how to build the Apollo Five and the Saturn Five and the spacecrafts has been. I believe you said Richard has been destroyed or has been retrieved or what have you.
+Well, fortunately, I'm 53 years old now, and at the time, I was probably one of the youngest engineers involved in the program. And each time I listen to Richard talk, I realize that that limb's getting a little further out there. Hopefully, there are other people. The fact that I know there has to be. Just today, when I was listening to Richard talk, he was talking about the fact that most of the documentation and stuff how to build the Apollo 5 and the Saturn V and the spacecrafts has been, I believe you said, Richard, has been destroyed or has been retrieved or what have you.
 
 [01:03:06] Richard C. Hoagland:  
 The FBI went around the country after Apollo and they literally called back the blueprints from the contractors, from engineers, from private consultants, and they destroyed them. We could not build a Saturn V today. You know, if our life depended on it, we would have to reinvent the wheel.
@@ -2288,10 +2294,22 @@ Right. Another comment here on the whole Richard C. Hoagland and response to him
 Yes.
 
 [02:53:53] Caller 22 (Brian):  
-I you know I don't think the question is obviously I kind of think the way you do. I don't think the question is is that is that you know is it the truth or not is is can we handle it or not you know. That's right. Challenging the whole paradigm, but that's right. You know, as a religious factor, you know, I go to church once in a while, and that and and I just you know no one knew our Lord our Creator better than Adam if you want to go by the Bible.
+I, you know, I don't think the question is- Obviously, I kind of think the way you do. I don't think the question is, is that, you know, is it the truth or not? Is, can we handle it or not, you know?
+
+[02:54:06] Art Bell:  
+That's right.
+
+[02:54:06] Caller 22 (Brian):  
+Challenging the whole paradigm, but-
+
+[02:54:08] Art Bell:  
+That's right.
+
+[02:54:08] Caller 22 (Brian):  
+The whole- You know, as a religious factor, you know, I go to church once in a while, and that. And I just, you know, no one knew our Lord, our Creator, better than Adam if you want to go by the Bible.
 
 [02:54:20] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:54:20] Caller 22 (Brian):  
 And the first thing he did is disobeyed a direct command.
@@ -2321,7 +2339,19 @@ Well, you know what,
 And
 
 [02:54:43] Art Bell:  
-Sir, you got to think about it this way: we haven't learned anything. Right. I mean, if Shannen Doherty handed me an apple, I'd eat. Right. Be all over, all over again.
+Sir, you got to think about it this way: we haven't learned anything.
+
+[02:54:48] Caller 22 (Brian):  
+Right.
+
+[02:54:48] Art Bell:  
+I mean, if Shannen Doherty handed me an apple, I'd eat.
+
+[02:54:53] Caller 22 (Brian):  
+Right.
+
+[02:54:53] Art Bell:  
+Be all over, all over again.
 
 [02:54:55] Caller 22 (Brian):  
 Well, it's like: have you seen Star Trek? It was a episode a while back, and they got into a time continuing. You know, they went through there and they had a they wrecked into another spaceship, and they had to do it over and over and over and over again, and they died each time.
@@ -2330,7 +2360,7 @@ Well, it's like: have you seen Star Trek? It was a episode a while back, and the
 Uh huh.
 
 [02:55:13] Caller 22 (Brian):  
-Until
+Until each-
 
 [02:55:13] Art Bell:  
 I remember that one.
@@ -2660,10 +2690,10 @@ We cannot afford to tolerate the intolerant because it just doesn't make any sen
 Is that another slam at Pat Buchanan?
 
 [03:11:48] Caller 27 (Elizabeth):  
-Oh, I'll call you tomorrow about him. I've got another call for you. All
+Oh, I'll call you tomorrow about him. I've got another call for you.
 
 [03:11:51] Art Bell:  
-Right, Elizabeth. Thank you. We cannot tolerate the intolerant. Ah, Art, I have spoken to my friend, the animal nutritionist in England, and now it appears we, human meat eaters, may be getting the last laugh on the veggies, because this disease has the ability to move throughout the food chain. It appears England today is now studying the milk and dairy products too. Oh God, I forgot about those. It is possible for it to dump into the dairy herds through breeding. Also, while the U.S. is playing down the problem here, as the kid of a farmer who's raised beef for a hundred years in Illinois, and my folks owned a restaurant that served it. We Americans have been importing breeding stock from Britain for years. It is indeed possible this disease has come into the U.S. and we just don't know it. Quietly today, when talking with my family back in Illinois, the beef processing facilities are checking the beef very closely for any signs. The vet at the plant told my cousin that they didn't want to panic the public yet. God. Also, if I didn't tell you, according to the British experts, you can't cook BSE out of a steak either. If you want to talk to my real expert, let me know. She said she would be willing to talk to you about it. 2020 called her already for an opinion. They acted scared when she gave them the entire story. Of course I would talk to her. Of course I would. So I will contact you, the person who sent this information, and we will indeed have your expert on the air. I'd be more than happy to do that. This is a hot and current topic. I just, I really can't believe what's going on in England. I just can't believe it. Dear Art Bell, to your mentioning that some comets are harbingers of doom. Well, isn't it coincidental the current comet will be closest and most visible the same time Taiwan is to hold its election? This being the burr under China's saddle. Curious in Seattle, it signed. Well, certainly my comet was a harbinger of doom, wasn't it? East of the Rockies, you're on the air. Hello.
+All right, Elizabeth. Thank you. We cannot tolerate the intolerant. Ah, Art, I have spoken to my friend, the animal nutritionist in England, and now it appears we, human meat eaters, may be getting the last laugh on the veggies, because this disease has the ability to move throughout the food chain. It appears England today is now studying the milk and dairy products too. Oh God, I forgot about those. It is possible for it to dump into the dairy herds through breeding. Also, while the U.S. is playing down the problem here, as the kid of a farmer who's raised beef for a hundred years in Illinois, and my folks owned a restaurant that served it. We Americans have been importing breeding stock from Britain for years. It is indeed possible this disease has come into the U.S. and we just don't know it. Quietly today, when talking with my family back in Illinois, the beef processing facilities are checking the beef very closely for any signs. The vet at the plant told my cousin that they didn't want to panic the public yet. God. Also, if I didn't tell you, according to the British experts, you can't cook BSE out of a steak either. If you want to talk to my real expert, let me know. She said she would be willing to talk to you about it. 2020 called her already for an opinion. They acted scared when she gave them the entire story. Of course I would talk to her. Of course I would. So I will contact you, the person who sent this information, and we will indeed have your expert on the air. I'd be more than happy to do that. This is a hot and current topic. I just, I really can't believe what's going on in England. I just can't believe it. Dear Art Bell, to your mentioning that some comets are harbingers of doom. Well, isn't it coincidental the current comet will be closest and most visible the same time Taiwan is to hold its election? This being the burr under China's saddle. Curious in Seattle, it signed. Well, certainly my comet was a harbinger of doom, wasn't it? East of the Rockies, you're on the air. Hello.
 
 [03:14:32] Caller 28 (Keith):  
 Good morning, Art.
