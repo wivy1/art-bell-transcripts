@@ -731,7 +731,7 @@ So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in
 Why would you imagine an arctic penguin would be there?
 
 [00:57:04] Caller 4:  
-I've talked to friends. They said maybe it escaped from the zoo, or maybe it's earth changes like that guy wrote about. What was it called? That coming global superstorm. You know that guy with the other guy.
+I've talked to friends. They said maybe it escaped from the zoo, or maybe it's earth changes like that guy wrote about. What was it called? That Coming Global Superstorm. You know that guy with the other guy.
 
 [00:57:16] Art Bell:  
 That guy with the other guy. Yeah.

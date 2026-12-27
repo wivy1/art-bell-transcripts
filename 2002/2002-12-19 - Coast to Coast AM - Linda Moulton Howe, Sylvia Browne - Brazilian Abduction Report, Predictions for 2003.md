@@ -818,7 +818,7 @@ I think there will be a time when they're going to make themselves known. I real
 You believe they're here now?
 
 [01:11:51] Sylvia Browne:  
-Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like the Mothman prophecies. If you've ever read that, you know, I mean, they had that show with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, "There's one," you know. I mean, come on.
+Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like The Mothman Prophecies. If you've ever read that, you know, I mean, they had that show with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, "There's one," you know. I mean, come on.
 
 [01:12:23] Art Bell:  
 Do you believe? Do you believe that evil is a that there's really a devil? I mean, instead of asking you whether I think there's God, I guess you obviously do. You mentioned it earlier. Do you think there's really a devil?

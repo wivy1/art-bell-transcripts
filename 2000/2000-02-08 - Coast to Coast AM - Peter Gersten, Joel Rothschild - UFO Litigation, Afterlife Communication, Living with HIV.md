@@ -1777,7 +1777,7 @@ I don't.
 I I don't know what to say to something like that.
 
 [02:23:20] Art Bell:  
-Well, I mean it it it almost goes, it it almost goes to the sixth sense, and I don't want to give that away because a lot of people have yet to well crash into that movie, or the movie crash into them, and and and. But that is kind of what it was about there.
+Well, I mean it it it almost goes, it it almost goes to the Sixth Sense, and I don't want to give that away because a lot of people have yet to well crash into that movie, or the movie crash into them, and and and. But that is kind of what it was about there.
 
 [02:23:35] Joel Rothschild:  
 Well, in my case, I would want to hold on to Albert if I could now more than ever. I mean, or as much as much as ever, and things haven't happened. So I don't know. I don't think we're that powerful.

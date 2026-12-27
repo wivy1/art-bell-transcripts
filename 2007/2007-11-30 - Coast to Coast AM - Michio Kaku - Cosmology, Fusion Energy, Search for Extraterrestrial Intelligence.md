@@ -437,7 +437,7 @@ That would be optimistic, right? Because you know you don't have to be a weather
 Now, maybe you've changed your worldview, and maybe you're more optimistic than you once were. Is that?
 
 [00:47:24] Michio Kaku:  
-Well, there's a small ray of optimism in the sense that the world seems to be more galvanized than before. It's on people's agenda. You know, mom and dad are talking about it. It's not something that you know climatologists discuss in hushed tones. It's something that is now being talked about seriously by governments around the world. The question is, is it too little, too late? That's another problem, right? And you know, when you came out with the day after tomorrow, right
+Well, there's a small ray of optimism in the sense that the world seems to be more galvanized than before. It's on people's agenda. You know, mom and dad are talking about it. It's not something that you know climatologists discuss in hushed tones. It's something that is now being talked about seriously by governments around the world. The question is, is it too little, too late? That's another problem, right? And you know, when you came out with The Day After Tomorrow, right
 
 [00:47:56] Art Bell:  
 In the movie, people laughed. Yeah,

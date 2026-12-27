@@ -568,10 +568,10 @@ Oh,
 You have. I faxed you last week about them. Everybody, it's strange. The result, the response I'm getting from people, they look at it. This is real incredible, but it's also familiar. They seem to have seen it somewhere, or it. It's like in the movie The Third Kind.
 
 [00:38:07] Art Bell:  
-Close encounters.
+Close Encounters.
 
 [00:38:07] Caller 7 (Tim):  
-Close encounters of the third kind. You know when they were kept doing the things with the mashed potatoes. This means something.
+Close Encounters of the Third Kind. You know when they were kept doing the things with the mashed potatoes. This means something.
 
 [00:38:13] Art Bell:  
 That's right. That's right. So oh, that's a good comparison. Very good, sir. I appreciate your call. Thank you. Okay, have a good idea. Yes, I suggest you take a very, very good look at those crop circles, and listen to this while you do. Take a good, hard look. We'll be right back.

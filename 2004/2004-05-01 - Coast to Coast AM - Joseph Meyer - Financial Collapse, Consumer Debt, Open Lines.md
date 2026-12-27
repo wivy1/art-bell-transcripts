@@ -56,7 +56,7 @@ And I'd just like to say you're the greatest talk show host that's ever come on 
 I don't know about that. I thank you anyway.
 
 [00:24:49] Caller 2:  
-Oh, I just you know what's kind of interesting is you've got your global, your coming global superstorm coming out in the end of the month, the movie.
+Oh, I just you know what's kind of interesting is you've got your global, your Coming Global Superstorm coming out in the end of the month, the movie.
 
 [00:24:56] Art Bell:  
 Yes.
