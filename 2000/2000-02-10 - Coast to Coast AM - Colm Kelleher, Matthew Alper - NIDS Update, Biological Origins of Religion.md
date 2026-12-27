@@ -1793,14 +1793,14 @@ Actually, I lied to you. It's not quite the end of the letter. In parentheses at
 [02:26:02] Matthew Alper:  
 Ah.
 
-[02:26:03] Art Bell:  
-I've
-
 [02:26:05] Matthew Alper:  
-Been thrown a crumb.
+I've been thrown a crumb.
 
 [02:26:08] Art Bell:  
 Yeah.
+
+[02:26:09] Matthew Alper:  
+Thank you, dear doctor.
 
 [02:26:10] Art Bell:  
 First time, first-time caller line. You're on the air with Matthew Crum Alper.

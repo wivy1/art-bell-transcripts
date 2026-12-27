@@ -1597,10 +1597,22 @@ Sure.
 And you know, we can be deceived by our own senses. We can be deceived by our own preconceived notions from time to time. I guess it would depend upon the situation. I mean, if I actually had photographs of the thing and some sort of records which I could show to someone else, I would certainly feel no hesitation at all about coming up, calling up some of my astronomer colleagues.
 
 [01:50:08] Art Bell:  
-Oh, that's good. Physical
+Oh, that's good. Physical evidence.
 
 [01:50:10] Alan Hale:  
-Evidence. What do you think? What do you think about this? I mean, I saw this. Sure. Not quite sure what to make of it. What do you think?
+And say, what do you think? What do you think about this? I mean-
+
+[01:50:12] Art Bell:  
+Sure.
+
+[01:50:12] Alan Hale:  
+I saw this.
+
+[01:50:13] Art Bell:  
+Sure.
+
+[01:50:13] Alan Hale:  
+Not quite sure what to make of it. What do you think?
 
 [01:50:15] Art Bell:  
 Okay, all right. Fair answer. West of the Rockies, you're on the air with Dr. Alan Hale. Where are you, please?
@@ -2443,7 +2455,7 @@ No, I did not hear HAARP.
 Okay. Goodbye. Thanks for the call. He said hello to his wife. He gave his last name, and he didn't have a report on HAARP. Why Why don't people listen to me?
 
 [02:33:48] Art Bell:  
-I'm holding this line open for people who have a HAARP report. Please, please. First-time caller, no HAARP line. You're on the air. Hello.
+I'm holding this line open for people who have a HAARP report. Please, please. First-time caller li- no, HAARP line. You're on the air. Hello.
 
 [02:33:59] Caller 17:  
 Hello, Art.
@@ -2452,10 +2464,10 @@ Hello, Art.
 Do you have a HAARP report?
 
 [02:34:02] Caller 17:  
-No, I just
+No, I just want-
 
 [02:34:02] Art Bell:  
-Want. Goodbye. East of the Rockies. You're on the air. Hello.
+Ah, goodbye. East of the Rockies. You're on the air. Hello.
 
 [02:34:06] Caller 18:  
 Hi, Art.

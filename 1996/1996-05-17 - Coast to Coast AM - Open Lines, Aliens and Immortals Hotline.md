@@ -514,10 +514,10 @@ Oh, I did.
 Good.
 
 [00:39:31] Caller 8 (Christy):  
-I talked
+I talked to him.
 
 [00:39:32] Art Bell:  
-To him. Uh huh.
+Mm-hmm.
 
 [00:39:32] Caller 8 (Christy):  
 Very nice man.
@@ -1968,10 +1968,10 @@ It's going.
 Hey, I was wanting to ask you a couple of questions.
 
 [01:44:02] Art Bell:  
-Sure. By
+Sure.
 
 [01:44:02] Caller 28 (Mark):  
-The way, this is Mark from Missouri.
+By the way, this is Mark from Missouri.
 
 [01:44:04] Art Bell:  
 Yes, Mark.

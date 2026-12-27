@@ -1504,10 +1504,16 @@ All of this is, if all of this is true, and it certainly seems to be, then it sh
 Well, I think that most people in general do accept it because they've experienced it, especially things like telephone telepathy or the sense of being stared at. But they're usually shy to talk about it in public because there is a long-standing taboo against these topics in our society, which the mainstream so-called serious press enforces or certainly observes. And within the academic world, these taboos are very strong. But nevertheless, I think these things are quite common, even in modern America and modern Britain and the whole modern world. So I certainly think they lead to a different world view as well. I mean, I think we need a different world view anyway, moving towards a more holistic world view and a world in which we see things as much more interconnected. And the existence of these phenomena fits very well with what I think is a paradigm shift that's happening anyway within science.
 
 [02:51:22] Art Bell:  
-It is. It is. It is beginning to happen. There's
+It is.
+
+[02:51:22] Rupert Sheldrake:  
+And I think-
+
+[02:51:22] Art Bell:  
+It is. It is beginning to happen. There's no question.
 
 [02:51:25] Rupert Sheldrake:  
-No. It is beginning to happen, and the old certainties are definitely getting less certain, and the old prestige of kind of dogmatic scientism, this kind of science as a religion, this is on the decline. I think the things are opening up in quite an exciting way.
+Oh, it is beginning to happen, and the old certainties are definitely getting less certain, and the old prestige of kind of dogmatic scientism, this kind of science as a religion, this is on the decline. I think the things are opening up in quite an exciting way.
 
 [02:51:43] Art Bell:  
 Well, you certainly have opened them up in quite an exciting way for us this morning. We're out of time. It has been an absolute pleasure having you on. What time is it there in London?

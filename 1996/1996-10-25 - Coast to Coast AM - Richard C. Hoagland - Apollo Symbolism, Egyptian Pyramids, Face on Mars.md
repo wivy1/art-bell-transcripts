@@ -1316,10 +1316,10 @@ Sure.
 Now, in the model that the pyramid complex and the Great Pyramid itself is a time capsule. What better place to put something of inestimable value, proving once and for all that the pyramids are not ancient tombs, but are in fact preserves of ancient knowledge from before the catastrophe that wiped out the previous high-tech civilization, i.e., Atlantis. Then, at the end of that 180-foot-long shaft leading toward the star Sirius.
 
 [01:36:13] Art Bell:  
-Let me be sure they have never opened that, that we know of, right? As
+Let me be sure they have never opened that, that we know of, right?
 
 [01:36:17] Richard C. Hoagland:  
-Far as we know,
+As far as we know.
 
 [01:36:18] Art Bell:  
 There would be no way, short of a robot that could do the opening and examination.

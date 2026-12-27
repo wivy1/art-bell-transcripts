@@ -838,10 +838,28 @@ I would probably allocate that likely to a very significantly decreasing populat
 I got it. Listen, hold it right there. We're at a break point. We've got plenty of time to explore this at our leisure. And you sound like somebody who knows what he's talking about. Todd Standing is my guest. We're talking about Bigfoot, and he's got a lot of new stuff in this area. I'm Art Bell. My guest is Todd Standing. We're talking about Bigfoot. Now, in all the years I've done interviews with Bigfoot investigators, and one very special interview with a man who claimed he'd killed a couple, I have come to believe that probably they do exist. Apparently, in very small numbers. But I think there's very good evidence. Very good evidence, actually, they do exist. Not impeccable evidence, but very good evidence. We'll continue with Todd in a moment. Just one echo from the first hour, which is what I was about to say when my board op started World War Three. Kevin in Topeka, Kansas, referring to a couple of the callers in the first hour, said, "Why does God only talk to wackos?" And I thought about that. And Kevin, you might want to consider, at the same time, why everybody who claims to talk to God is automatically branded a wacko. I mean, what if God is chatting every now and then with somebody or another? We automatically brand them all as wacko. If they talk to God, they're wackos, right? Be careful about that kind of stuff. All right, back now to Todd Standing. Todd, how many of these creatures do you think are still on Earth? I know that's asking for a big, giant guess.
 
 [01:00:45] Todd Standing:  
-I'd like to say, just I have absolutely no idea. I've I discovered one domicile. I never got past the day watchers. Never got even the ability to count how many were in the main group. So I may have experienced the last domicile on Earth. For all I know, I just have absolutely no idea. Even to calculate from the amount of sightings that are going on, it's just impossible. There's
+Mm-hmm. I'd like to say, just I have absolutely no idea. I've I discovered one domicile. I never got past the day watchers. Never got even the ability to count how many were in the main group. So I-
+
+[01:00:57] Art Bell:  
+Okay.
+
+[01:00:57] Todd Standing:  
+I may have experienced the last domicile on Earth, for all I know. I just have absolutely no idea. Even to calculate from the amount of sightings that are going on, it's just impossible. There's-
 
 [01:01:07] Art Bell:  
-No. That's a really good, honest answer, Todd. The domicile, as you call it, you found it, and you found it in this area that you made apparently now, to your own sorrow, public. What did the domicile consist of? Even though you didn't get a Bigfoot, you did get some video. What was the domicile like?
+All right.
+
+[01:01:07] Todd Standing:  
+There's-
+
+[01:01:08] Art Bell:  
+No, that's a really good, honest answer, Todd. The domicile, as you call it-
+
+[01:01:13] Todd Standing:  
+Sure.
+
+[01:01:13] Art Bell:  
+You found it, and you found it in this area that you made apparently now, to your own sorrow, public. What did the domicile consist of? Even though you didn't get a Bigfoot, you did get some video. What was the domicile like?
 
 [01:01:32] Todd Standing:  
 Extremely remote, just almost inaccessible. It was beautiful. It was almost like going into just. It felt totally untouched by man. Even something I talked about a lot was just the species of deer that were there. They just they weren't fearful of us, which normally deer have a flee. They flee from you with if you were anywhere near any distance of them.
