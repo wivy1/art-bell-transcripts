@@ -469,7 +469,13 @@ Absolutely.
 Now, how do you know this is true?
 
 [00:53:12] James McCanney:  
-Well, my little brain was working overtime, and of course I don't know if you knew it, Art, but I did a show with George Noory that night. On I was the first person on, and then again the next Monday night. Oh. The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
+Well, my little brain was working overtime, and of course I don't know if you knew it, Art, but I did a show with George Noory that night. On I was the first person on, and then again the next Monday night.
+
+[00:53:28] Art Bell:  
+Oh.
+
+[00:53:28] James McCanney:  
+The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
 
 [00:53:58] Art Bell:  
 Do you know how they're doing that?
