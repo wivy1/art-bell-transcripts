@@ -623,7 +623,7 @@ Well, actually, it'll react with anything organic, and of course, the different 
 All right, that's what's getting you from what point to what point?
 
 [00:56:14] Brian Walker:  
-Well, that will burn. That will actually, at the beginning of the launch, the rocket itself is hurled upwards off of a pneumatic launcher, and that will give it basically its momentum. And the motor, from the moment the motor's firing, it's actually not trying to lift all this dead weight because the weight is already in motion. But that engine will run for between 85 and 90 seconds, and it's during that time that I accelerate to Mach a little over Mach four.
+Well, that will burn. That will actually, at the beginning of the launch, the rocket itself is hurled upwards off of a pneumatic launcher, and that will give it basically its momentum. And the motor, from the moment the motor's firing, it's actually not trying to lift all this dead weight because the weight is already in motion. But that engine will run for between 85 and 90 seconds, and it's during that time that I accelerate to Mach a little over Mach 4.
 
 [00:56:45] Art Bell:  
 Holy smokes!
@@ -1058,7 +1058,7 @@ That's right.
 And the density of the air, and then of course the time. It's like if you hold your hand over a candle for just a second, you don't get burned. If you hold it there for a minute, you're in trouble. I'm going to accelerate for 90 seconds, then I'm going to begin to decelerate, and then when I begin my descent, I'm going to accelerate for a while, and then I'll reach a point where the density of the atmosphere and the speed of the capsule will reach equilibrium, and then the atmosphere will actually begin to slow me down.
 
 [01:19:19] Art Bell:  
-Well, I was very lucky. My wife and I got to go to Paris in the Concorde, and we got flying a little better than Mach two. And what I remember about that flight was, for one thing, I was tired. And you know how you kind of put your head up against the window a lot of times if you've got a window seat. You couldn't do that in the Concorde because when you touched the window of the Concorde, it was so hot you couldn't keep your hand on there.
+Well, I was very lucky. My wife and I got to go to Paris in the Concorde, and we got flying a little better than Mach 2. And what I remember about that flight was, for one thing, I was tired. And you know how you kind of put your head up against the window a lot of times if you've got a window seat. You couldn't do that in the Concorde because when you touched the window of the Concorde, it was so hot you couldn't keep your hand on there.
 
 [01:19:42] Brian Walker:  
 Right, right. Well, there again, that kind of heat. There's a difference between heat that a human being can withstand and heat that materials can withstand. And I'll experience the surface in certain parts of the capsule will reach a couple hundred degrees, but it'll only get there for a momentary time, and then it'll begin to cool off.
@@ -2642,10 +2642,10 @@ Well, I'm hoping that, like I said, if you consider different altitudes, winds b
 Well, now that's on the way up, right?
 
 [02:36:16] Brian Walker:  
-On the way up, and remember, even on the way down, I'm falling for the majority of this thing, I'm falling very fast. I'll reach Mach two just on free fall, so I'm going to be moving very fast on my descent. Also, so
+On the way up, and remember, even on the way down, I'm falling for the majority of this thing, I'm falling very fast. I'll reach Mach 2 just on free fall, so I'm going to be moving very fast on my descent. Also, so
 
 [02:36:31] Art Bell:  
-Mach two on free fall.
+Mach 2 on free fall.
 
 [02:36:33] Brian Walker:  
 Oh sure, because when I begin to drop, there is effectively no air, and I just begin to accelerate at you know 32 feet per second per second until the air begins to cause a problem. So, but that's good because you don't want to linger. You want to get down.
