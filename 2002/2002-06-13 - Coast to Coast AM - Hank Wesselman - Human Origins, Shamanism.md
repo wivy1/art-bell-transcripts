@@ -382,7 +382,13 @@ Yes. Hi.
 Hi. Yeah. I live in Redding.
 
 [00:29:43] Art Bell:  
-Redding, California. California. Okay.
+Redding, California?
+
+[00:29:43] Caller 4:  
+California.
+
+[00:29:44] Art Bell:  
+Okay.
 
 [00:29:44] Caller 4:  
 And I was just curious, what is this? I hear about the Redding Ripple.
@@ -397,10 +403,10 @@ Yeah.
 Well, let's do it the other way around. What have you heard about the Redding Ripple?
 
 [00:29:58] Caller 4:  
-Oh, nothing much. Yeah,
+Oh, nothing much. Just-
 
 [00:30:00] Art Bell:  
-But you obviously something. I mean, you wouldn't have even heard the phrase unless you knew something about the Redding Ripple.
+Yeah, but you obviously something. I mean, you wouldn't have even heard the phrase unless you knew something about the Redding Ripple.
 
 [00:30:06] Caller 4:  
 I heard it was like a fault or something. I don't know, but there's stories.

@@ -1157,28 +1157,34 @@ Yes, and that's what we were referring to earlier in the program when I was goin
 Right. All right. East of the Rockies, you're on the air with Linda Moulton Howe. Where are you, please?
 
 [01:46:02] Caller 11 (Bob):  
-This is Bob in
+This is Bob in Kansas City.
 
 [01:46:03] Art Bell:  
-Kansas City. Kansas City. Okay, Bob.
+Kansas City. Okay, Bob.
 
 [01:46:04] Caller 11 (Bob):  
 Yeah, Linda. During your measurements earlier, you came up with a 1.86. What were you measuring that?
 
 [01:46:12] Linda Moulton Howe:  
-The we were talking about the density of this of these aluminum artifacts, and the figure is 1.6. Yeah,
+We were talking about the density of these aluminum artifacts, and the figure is 1.6.
 
 [01:46:23] Caller 11 (Bob):  
-But during that, you also came up with a 1.86 for something, and I'm not sure what it was. That I know you had the 1.6, but you
+Yeah, but during that, you also came up with a 1.86 for something, and I'm not sure what it was. I know you had the 1.6, but you said-
 
 [01:46:30] Linda Moulton Howe:  
 I'll go back over the part which is that each of those little squares weighed 160 milligrams.
 
 [01:46:40] Caller 11 (Bob):  
-I mean, the reason I asked that is is because one eighty six is like 186,000 miles per second, like the speed of light, the speed of sound, and it's like pi. But there
+I mean, the reason
+
+[01:46:41] Linda Moulton Howe:  
+And-
+
+[01:46:41] Caller 11 (Bob):  
+I asked that is because one eighty six is like 186,000 miles per second, like the speed of light, the speed of sound, and it's like pi.
 
 [01:46:52] Linda Moulton Howe:  
-There is no number in my report that is 1.86.
+But there is no number in my report that is 1.86.
 
 [01:46:56] Caller 11 (Bob):  
 That's what I thought I heard you say that.

@@ -355,7 +355,13 @@ Well, who knows? Who knows?
 Yeah, who knows?
 
 [00:46:27] Caller 2 (Pat):  
-You know. At first when I heard the story, I said, "Oh man, that's kind of hard to believe, you know." But you know, again, I told you, I saw the guy, and I said, "Chris, was that really a true story?" And I swear it was true. And P.S. Rescue one on 43rd Street between Eighth and Ninth burned down. Around, I'm not sure the exact year. I think it was about 1979, 1980. Was a tremendous fire. Was in Daily News. Wow. But it burned down, and it was a tremendous fire. Totally took the place out. You know.
+You know. At first when I heard the story, I said, "Oh man, that's kind of hard to believe, you know." But you know, again, I told you, I saw the guy, and I said, "Chris, was that really a true story?" And I swear it was true. And P.S. Rescue one on 43rd Street between Eighth and Ninth burned down. Around, I'm not sure the exact year. I think it was about 1979, 1980. Was a tremendous fire. Was in Daily News.
+
+[00:46:55] Art Bell:  
+Wow.
+
+[00:46:56] Caller 2 (Pat):  
+But it burned down, and it was a tremendous fire. Totally took the place out. You know.
 
 [00:47:01] Art Bell:  
 Well, oh brother, Lieutenant. Thank you.
@@ -364,7 +370,7 @@ Well, oh brother, Lieutenant. Thank you.
 Okay.
 
 [00:47:04] Art Bell:  
-Take care. There's a fire, Lieutenant. You see what I mean? The part that I'm struggling to understand, and I guess I'm going to keep saying this is how do these entities, that no longer possess a physical body, manifest physical things? I mean, how can they be touching you, choking you, scratching you, affecting you physically in any way at all in this dimension? Remember, they don't have a physical body anymore, right? So how do these stories happen? How does it happen? East of the Rockies, you're on the air. Hello.
+Take care. There's a fire lieutenant. You see what I mean? The part that I'm struggling to understand, and I guess I'm going to keep saying this is how do these entities, that no longer possess a physical body, manifest physical things? I mean, how can they be touching you, choking you, scratching you, affecting you physically in any way at all in this dimension? Remember, they don't have a physical body anymore, right? So how do these stories happen? How does it happen? East of the Rockies, you're on the air. Hello.
 
 [00:47:44] Caller 3:  
 Hello.
@@ -376,19 +382,31 @@ Yes, sir.
 Oh, great. You're talking to me.
 
 [00:47:47] Art Bell:  
-I am. Yes. All right. Where are you?
+I am. Yes.
+
+[00:47:48] Caller 3:  
+All right.
+
+[00:47:48] Art Bell:  
+Where are you?
 
 [00:47:49] Caller 3:  
 I'm in Charleston.
 
 [00:47:50] Art Bell:  
-Okay.
+Okay. Charleston-
 
-[00:47:50] Caller 3:  
-Charleston, South Carolina. South Carolina. And I'm a police officer, and that doesn't make me more credible, I'm sure.
+[00:47:51] Caller 3:  
+South Carolina.
+
+[00:47:52] Art Bell:  
+South Carolina.
+
+[00:47:53] Caller 3:  
+And I'm a police officer, and that doesn't make me more credible, I'm sure, but-
 
 [00:47:57] Art Bell:  
-But yes, it does.
+Yes, it does.
 
 [00:47:59] Caller 3:  
 Anyway, I have had numerous experiences with entities, and I would probably say in my lifetime, 30 years, I would say probably 10 or 15.
@@ -460,13 +478,19 @@ You know what death smells like, though.
 Oh, absolutely, absolutely. And but I, you know, I hadn't smelled that at six or seven years old, but and I've not smelled anything like it since. But and the top things went straight down, had long fingernails, and it came in and looked at me, and walked toward my bed. And the only thing I could think of to do was cover my eyes and start praying, and which I did. And it leaned over me and was.
 
 [00:50:40] Art Bell:  
-Officer, hold it right there. We're at the top of the hour, so can you afford to hold through the news?
+Officer, hold it right there. We're at the top of the hour.
 
-[00:50:48] Caller 3:  
-All right, y'all, good.
+[00:50:45] Caller 3:  
+Sure.
 
-[00:50:49] Art Bell:  
-Hold on, then, please. Does it make somebody more credible if they're a police officer or a fire lieutenant like that? Previous caller. Yes, because these are men trained in observation. It's their job to observe and see what's going on and to observe it accurately. So yes, of course, it adds some credibility in that sense. I'm Art Bell from the High Desert. This is Ghost to Ghost. And again, you're going to want to check out that picture on my website, second one down. Girl either walking through a door or right in the middle of a door, manifesting right through a door. It's totally creepy. We will be back.
+[00:50:45] Art Bell:  
+So can you afford to hold through the news?
+
+[00:50:47] Caller 3:  
+Absolutely. Absolutely.
+
+[00:50:48] Art Bell:  
+All right. Yeah, good. Hold on, then, please. Does it make somebody more credible if they're a police officer or a fire lieutenant like that previous caller? Yes, because these are men trained in observation. It's their job to observe and see what's going on and to observe it accurately. So yes, of course, it adds some credibility in that sense. I'm Art Bell from the High Desert. This is Ghost to Ghost. And again, you're going to want to check out that picture on my website, second one down. Girl either walking through a door or right in the middle of a door, manifesting right through a door. It's totally creepy. We will be back.
 
 [00:53:32] Bill Fox:  
 KOMO Seattle, Fisher Communications, the Northwest News, ABC and KOMO for news first for local news from ABC News. I'm Bill Fox. "President Bush will learn someday that you have to face problems rather than to blame others," says former President Clinton's one-time news secretary, Joe Lockhart. His comment provoked by President Bush's claim that much of the present trouble in the Middle East was Mr. Clinton's fault. In a British TV interview, President Bush said the Palestinian uprising followed President Clinton's failed effort to broker a Middle East peace. Well, now it's Mr. Bush's turn to press for peace in the Middle East, and so far that effort is not going at all well. The president sent retired General Anthony Zinni to the region for talks, his latest with Yasser Arafat. The meeting between Arafat and Zinni has been described as very difficult. Palestinians say the U.S. envoy presented new Israeli demands, but the meeting nonetheless ends Arafat's isolation and sets the stage for the arrival of Secretary of State Colin Powell next week, but as ABC's Richard Engel in Ramallah, so far there is no plan for Colin Powell to meet with Yasser Arafat. Something Middle East analysts say is a big mistake. Powell leaves Sunday and will make several days of rounds in the Middle East, meeting with leaders of Morocco, Egypt, and Saudi Arabia, as well as leaders of Spain and Russia before he gets to Israel next Friday. Across the United States, Friday there were signs that thousands of Americans have gone short-tempered with Israel and its refusal to pull out of Palestinian areas as demanded by the U.S., the United Nations, and European countries. Down with Israel! Down with Israel! Thousands marched in a protest demonstration in New York, chanting "Down with Israel." More of the demonstrations across the country on Friday. This weekend, President Bush entertaining British Prime Minister Tony Blair at Mr. Bush's Texas ranch. Topping the agenda will be the talks about the Middle East, and the president says he thinks that other Arab leaders can take center stage in the Middle East. Yasser Arafat is not essential to the process. Mr. Bush also says he's made up his mind that Iraqi leader Saddam Hussein must go, and he is confident he can build a coalition to make that happen. You're listening to ABC News.

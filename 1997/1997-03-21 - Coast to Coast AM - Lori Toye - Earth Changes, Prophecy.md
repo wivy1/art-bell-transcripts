@@ -1340,13 +1340,31 @@ Ah, from where in Canada?
 Yes. My name is Ian.
 
 [01:36:57] Art Bell:  
-No, where in Canada, sir? What city? Quebec. Quebec. Winnipeg. Winnipeg. Winnipeg.
+No, where in Canada, sir? What city?
+
+[01:37:00] Caller 5 (Ian):  
+Winnipeg.
+
+[01:37:01] Art Bell:  
+Quebec?
+
+[01:37:01] Lori Toye:  
+Quebec.
+
+[01:37:02] Caller 5 (Ian):  
+Winnipeg. Winnipeg.
+
+[01:37:04] Art Bell:  
+Winnebeck?
 
 [01:37:05] Caller 5 (Ian):  
 Yep.
 
 [01:37:05] Lori Toye:  
 Winnipeg.
+
+[01:37:06] Caller 5 (Ian):  
+Yeah.
 
 [01:37:06] Art Bell:  
 Oh, Winnipeg. I'm sorry, your accent is throwing me off a little bit. Go ahead, sir.

@@ -1915,10 +1915,10 @@ Dr. Martin. Yes, it's an honor and a privilege. Where are you? Japanese. I'm on 
 Oh, I think I'll tell you what I think the structure of the near future of the world. I will not see it. I think unless God prolongs my age to 120 or something like that.
 
 [02:14:35] Caller 2 (Eliza):  
-Of prediction of
+A prediction of it.
 
 [02:14:36] Malachi Martin:  
-It. The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
+The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
 
 [02:15:41] Caller 2 (Eliza):  
 Okay.
@@ -1927,7 +1927,7 @@ Okay.
 I think we're that stage of regional. Yeah,
 
 [02:15:44] Caller 2 (Eliza):  
-I got. I, I, I got the point. Yeah, I understand it quite clearly. That, that is very factual. Absolutely. the The other question is, my ability to predict, without, you know, personification of predictions,
+I got. I, I, I got the point. Yeah, I understand it quite clearly. That, that is very factual. Absolutely. The other question is, my ability to predict, without, you know, personification of predictions,
 
 [02:15:59] Malachi Martin:  
 Yes,

@@ -3868,10 +3868,28 @@ Sounds like we've already got them.
 All right, thank you very much for the call. East of the Rockies, you're on the air. Good morning.
 
 [02:54:40] Caller 40:  
-Hi. Hi. Hi, Art. How you doing?
+Hi.
+
+[02:54:41] Art Bell:  
+Hi.
+
+[02:54:41] Caller 40:  
+Hi, Art. How you doing?
 
 [02:54:42] Art Bell:  
-Fine. Where are you? Nashville. Nashville. All right.
+Fine. Where are you?
+
+[02:54:44] Caller 40:  
+Nashville.
+
+[02:54:44] Art Bell:  
+Nashville.
+
+[02:54:45] Caller 40:  
+Yeah.
+
+[02:54:45] Art Bell:  
+All right.
 
 [02:54:45] Caller 40:  
 Hey, the phrase "rigged in favor of democracy."
@@ -3883,7 +3901,25 @@ Yeah, that's what I said.
 I heard it, but I just had to tell you that that is the definition of an oxymoron.
 
 [02:54:57] Art Bell:  
-I know mutually. I know, but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.
+I know mutually. I know, but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms-
+
+[02:55:08] Caller 40:  
+Well, that makes no sense.
+
+[02:55:09] Art Bell:  
+Well-
+
+[02:55:09] Caller 40:  
+That's not- That's an oxymoron.
+
+[02:55:10] Art Bell:  
+Well, it may, but it makes sense at the CIA.
+
+[02:55:14] Caller 40:  
+Oh well, I don't want to get into that one.
+
+[02:55:18] Art Bell:  
+But you know, I'm right.
 
 [02:55:20] Caller 40:  
 Right about what?
@@ -3898,10 +3934,10 @@ Yep, you have to ask yourself why, and do we really know?
 Well, the answers are obvious.
 
 [02:55:33] Caller 40:  
-Okay, but anyway, I just wanted to make that point. Oh,
+Okay, but anyway, I just wanted to make that point, Art.
 
 [02:55:36] Art Bell:  
-Well, I'm glad you made it. But I stand by what I said: rigged in favor of democracy. Actually, reforms. They call it democracy. I don't know. Going to Russia, we'll see. Telling you, you know, when you go to Russia, they make you take three visa pictures, not two, like any other normal country in the world, but three.
+Oh, well, I'm glad you made it. But I stand by what I said: rigged in favor of democracy. Actually, reforms. They call it democracy. I don't know. Going to Russia, we'll see. Telling you, you know, when you go to Russia, they make you take three visa pictures, not two, like any other normal country in the world, but three.
 
 You know what I've got? A very good old friend of mine who used to call the program many, many years ago. That many of you who have listened to this program for a long time will remember. His name was Tom, and he called from Mount Shasta. Tom has passed away. He was a good friend. Tom worked in Army Intelligence, and he had a lot of good old type buddies in intelligence. And one day, Tom called me up and said, "Art, I want you to send me a picture of yourself and your wife." I didn't know why. Sent them off as requested, and passport type pictures. And you know what? I got back. I got KGB IDs, real honest to God. Somehow, our intelligence community got these KGB IDs. I mean, real KGB IDs, blank. And so he took the photographs and sent them off to whoever it was, his buddy in intelligence. And what came back to me, were these real KGB IDs. I've got them, and I don't know what to do with them. I don't have the slightest idea what to do with them. And I was wondering whether it would be a good idea to take them along with me into Russia when I go. Somehow, I don't think so. But it sure would be fun, wouldn't it, to whip that sucker out on a Russian? You know, get away from me, sucker! Look at this. I'd be in jail forever over there. So would my wife. I think we'll be right back.
 
