@@ -952,7 +952,7 @@ Sent a fax to Art.
 No, he's correct, caller. That was from a columnist in Los Angeles. I've got it right here. And Richard did to some degree agree with his position. He said he's got a good point, but the comment came from the columnist.
 
 [01:38:55] Caller 1:  
-Okay, so here's my question then: Is this? Is you tell me, who, and if you agree with that, you tell me who in the Christian coalition, like Ralph Reed or Pat Robertson, which one of them, and they're our spokesmen.
+Okay, so here's my question then: Is this? Is you tell me, who, and if you agree with that, you tell me who in the Christian Coalition, like Ralph Reed or Pat Robertson, which one of them, and they're our spokesmen.
 
 [01:39:10] Richard C. Hoagland:  
 Well, actually, it was Pat Robertson.

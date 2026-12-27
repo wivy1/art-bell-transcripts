@@ -1094,7 +1094,7 @@ No, Professor Dixon. This is one of the you know greatest number in particle phy
 It's the greatest number you said in particle physics.
 
 [01:48:56] Caller 10:  
-That's right. And what does this? What does this number? The director of the Fermi Lab, by the way, license plate number is 137, and it is one of the. You know, I won't get into the discussion of exactly what it means.
+That's right. And what does this? What does this number? The director of the Fermilab, by the way, license plate number is 137, and it is one of the. You know, I won't get into the discussion of exactly what it means.
 
 [01:49:15] Art Bell:  
 Well, why not, sir? You asked him, so let us ask you, what does it mean?

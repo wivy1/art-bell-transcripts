@@ -1844,7 +1844,7 @@ That's going to be very interesting. Well, right now they're not dealing with it
 Kicking and screaming.
 
 [01:45:33] Caroline Davies:  
-Yes, really, yes. I mean, when you look back, even on the debates that have occurred over the past few years with the Sphinx project, the Geological Association's conference in 1991, the American Association for the Advancement debate that was held in 1992. You know, I just sort of looked back on some of this work the other night, and I could see that it's just very difficult for them. And at some point, it's going to be like the hundredth monkey syndrome, I think.
+Yes, really, yes. I mean, when you look back, even on the debates that have occurred over the past few years with the Sphinx Project, the Geological Association's conference in 1991, the American Association for the Advancement debate that was held in 1992. You know, I just sort of looked back on some of this work the other night, and I could see that it's just very difficult for them. And at some point, it's going to be like the hundredth monkey syndrome, I think.
 
 [01:46:11] Art Bell:  
 Yes.

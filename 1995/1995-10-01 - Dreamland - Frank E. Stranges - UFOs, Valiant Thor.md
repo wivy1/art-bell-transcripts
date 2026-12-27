@@ -248,7 +248,7 @@ Extra-terrestrial "Deep Throat" is right!
 So he called you? Made contact with you? You had a clandestine meeting somewhere on a-
 
 [00:15:37] Frank E. Stranges:  
-No. This is not the way it was. I was speaking at a large Church in Washington, D.C., and I was, I had some pictures on a board behind me on the platform, speaking on the subject of UFO's in the Bible. And in with those pictures were three particular pictures taken by airforce man Augie Roberts. You've probably heard his name.
+No. This is not the way it was. I was speaking at a large Church in Washington, D.C., and I was, I had some pictures on a board behind me on the platform, speaking on the subject of UFO's in the Bible. And in with those pictures were three particular pictures taken by Air Force man Augie Roberts. You've probably heard his name.
 
 [00:16:08] Art Bell:  
 I have. Yes.
@@ -1922,7 +1922,7 @@ I have seen several UFOs, maybe 4 that I hold highly significant. And the nightt
 Well, this was at, uh, just before dusk because the sun was setting. And it appeared for a good 20-30 minutes during rush hour traffic, uh, near the Harrisburg area.
 
 [02:04:44] Frank E. Stranges:  
-See, we would classify that at our committee as a, an unidentified flying object because we would check with the local airport and with the Airforce and find out if there were any weather balloons that were up at that time. Make a complete search and in order to determine whether it was anything man made. And when we rule those out, then it still remains in a category called unknown, unidentifiable.
+See, we would classify that at our committee as a, an unidentified flying object because we would check with the local airport and with the Air Force and find out if there were any weather balloons that were up at that time. Make a complete search and in order to determine whether it was anything man made. And when we rule those out, then it still remains in a category called unknown, unidentifiable.
 
 [02:05:24] Art Bell:  
 Hmm. Alright. West of the Rockies, you're on the air with Dr. Stranges. Hi.

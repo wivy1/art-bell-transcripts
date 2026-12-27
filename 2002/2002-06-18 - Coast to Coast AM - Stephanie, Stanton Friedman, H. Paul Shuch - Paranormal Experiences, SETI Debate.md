@@ -1261,7 +1261,7 @@ Or are you coming covering up artifacts, technology, the here and the now, a rea
 Stan, let's try this unfrustrated. We don't have to go that far to find evidence of extraterrestrial visitation. I am willing to stipulate, without hesitation, that Earth has been visited by extraterrestrial life forms. In fact, we are their descendants.
 
 [01:21:43] Art Bell:  
-Holy mackerel! All right, hold on. Such agreement, I never imagined. Such a stipulation, I never imagined. And yet there it was, from a SETI league guy.
+Holy mackerel! All right, hold on. Such agreement, I never imagined. Such a stipulation, I never imagined. And yet there it was, from a SETI League guy.
 
 [01:23:25] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -2237,7 +2237,7 @@ All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem lik
 Well, of course, the SETI League has no direct influence on the star targets, the catalogs.
 
 [02:35:12] Art Bell:  
-No, no, no, no. Forget the forget the institute. I'm talking about the SETI league itself down under.
+No, no, no, no. Forget the forget the institute. I'm talking about the SETI League itself down under.
 
 [02:35:17] H. Paul Shuch:  
 I don't think we have the resources to do targeted searching with our small dishes. If we did, certainly Zeta Reticuli would be on our target list, along with several other very interesting stars. And if we get larger facilities, we'll certainly be looking at stars in both the northern and the southern skies. Specific interesting stars, and Zeta Reticuli would be on that list.

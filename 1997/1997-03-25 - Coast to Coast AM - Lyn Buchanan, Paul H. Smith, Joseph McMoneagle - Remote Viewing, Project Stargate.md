@@ -356,7 +356,7 @@ One of this is Joe. One of the problems here are is when you start talking about
 On. All right, gentlemen, hold tight. We'll be right back.
 
 [00:44:40] Art Bell:  
-Good morning, everybody. If you are just joining us, you're not going to believe what you missed in the first hour. You may be able to catch up in this hour. My guests are from Project Stargate, the government's official remote viewing program. Lyn Buchanan, Joe McDonnical, I'll get that right, and Paul Smith. All three involved in the U.S. government's remote viewing Stargate project. We'll get right back to them.
+Good morning, everybody. If you are just joining us, you're not going to believe what you missed in the first hour. You may be able to catch up in this hour. My guests are from Project Stargate, the government's official remote viewing program. Lyn Buchanan, Joe McDonnical, I'll get that right, and Paul Smith. All three involved in the U.S. government's remote viewing Stargate Project. We'll get right back to them.
 
 [00:45:34] Art Bell:  
 Once again, all three gentlemen gathered around their old home within miles of Washington D.C. One way or the other, Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen, welcome back. Who would like to try and describe the difference, if possible, between technical remote viewing, so-called, and controlled remote viewing?

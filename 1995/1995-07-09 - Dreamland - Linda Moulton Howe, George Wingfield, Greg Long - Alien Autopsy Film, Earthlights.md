@@ -662,7 +662,7 @@ You know the ball of light again, Art. You know we're trying to unravel this mys
 So there seems to be some compelling connection between balls of light and aliens, if you will, or the abduction scenario, what have you.
 
 [01:15:31] Art Bell:  
-All right, let's hold it right there for a second. Greg Long is my guest. I kind of like that lady's idea. Some of the rest of you might bear it in mind. Ever faced with a gray or an alien face to face? She told him to “get the hell out of here,” and it did. That's probably worth remembering. North American trading has done a very wonderful program. Thank you.
+All right, let's hold it right there for a second. Greg Long is my guest. I kind of like that lady's idea. Some of the rest of you might bear it in mind. Ever faced with a gray or an alien face to face? She told him to “get the hell out of here,” and it did. That's probably worth remembering. North American Trading has done a very wonderful program. Thank you.
 
 [01:15:56] Caller 5:  
 I have never seen an alien or ever. I love your program. I got hooked on this. I'm only 15.

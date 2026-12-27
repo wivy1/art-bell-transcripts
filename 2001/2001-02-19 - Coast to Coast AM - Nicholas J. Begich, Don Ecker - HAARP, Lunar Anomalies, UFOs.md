@@ -684,7 +684,7 @@ And, Art, I wanted to tell you and the audience also that a year ago, this past 
 Yes.
 
 [01:14:35] Don Ecker:  
-And while I was being interviewed down at UFO magazine offices, Tammy Taylor, who was the reporter doing this story, asked me off camera if I would have any objections if they took a series of these photographs up to NASA Ames and spoke to some of the geologists up there.
+And while I was being interviewed down at UFO Magazine offices, Tammy Taylor, who was the reporter doing this story, asked me off camera if I would have any objections if they took a series of these photographs up to NASA Ames and spoke to some of the geologists up there.
 
 [01:14:56] Art Bell:  
 Oh, yeah.

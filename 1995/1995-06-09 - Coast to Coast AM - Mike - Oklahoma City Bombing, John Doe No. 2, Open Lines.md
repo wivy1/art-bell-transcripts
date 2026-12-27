@@ -431,7 +431,7 @@ Okay. New York Times picked this up. AP wire, UPI Radio Network, Dallas Morning 
 Finally.
 
 [00:34:26] Mike:  
-KFYI Radio, CNN, and of course NBC news feed. And there's also been calls by- and I, and I won't name, but several high-ranking senators on the Hill have called.
+KFYI Radio, CNN, and of course NBC News feed. And there's also been calls by- and I, and I won't name, but several high-ranking senators on the Hill have called.
 
 [00:34:37] Art Bell:  
 All right. So finally, it is beginning to break.
