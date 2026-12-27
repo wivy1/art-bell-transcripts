@@ -584,7 +584,13 @@ And take them apart.
 Sure.
 
 [00:59:00] George Zeiler:  
-And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens! Look, mom, there's aliens."
+And we hear the little minute details as well as the visual things. But you hear these little girls saying, "Aliens, aliens!"
+
+[00:59:09] Art Bell:  
+Hmm.
+
+[00:59:09] George Zeiler:  
+"Look, Mom, there's aliens."
 
 [00:59:11] Art Bell:  
 Well, you know, on a scale of 1 to 10, with 10 being you know really solid stuff. How solid is this case?
