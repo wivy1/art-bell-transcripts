@@ -852,14 +852,17 @@ What about the effect on the user of the device?
 [01:23:15] Edward A. Dames:  
 They have to be shielded, just like any any other, like a high powered microwave device or just regular microwave devices. You have to be in a you have to be fairly shielded. Have to... copper RF suit or behind a shield.
 
+[01:23:26] Art Bell:  
+Huh.
+
 [01:23:26] Edward A. Dames:  
 It's not as powerful as X-rays, but you still have to be shielded,
 
 [01:23:30] Art Bell:  
-Or
+Mm-hmm.
 
 [01:23:31] Edward A. Dames:  
-You or you will undergo the effects themselves.
+Or you will undergo the effects themselves.
 
 [01:23:34] Art Bell:  
 So anyway, you think there could be a connection between consciousness, you know, the Princeton experiments, for example, and electromagnetic radiation, and that they could have an effect on each other?
@@ -871,13 +874,19 @@ I tell you what we found in our work, because my sister science and remote viewi
 Yes.
 
 [01:24:08] Edward A. Dames:  
-What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster-than-light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
+What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock. So mind is definitely somehow- It isn't that- There is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster-than-light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We-
 
-[01:25:18] Unknown Speaker 3:  
+[01:25:18] Art Bell:  
 Well, it has to be something.
 
 [01:25:19] Edward A. Dames:  
-One noteworthy thing I might point out, however, in the case of the Princeton experiment, what we did was using them as a jump-off point. There is a particular metal that very interestingly is far more susceptible to psychokinetic effects than other metals, and that was very strange. So maybe the electronic structure of that has something to do with it. Maybe by studying that we can gain some more insight.
+One noteworthy thing I might point out, however,
+
+[01:25:21] Art Bell:  
+Yes.
+
+[01:25:22] Edward A. Dames:  
+In the case of the Princeton experiment, what we did was using them as a jump-off point. There is a particular metal that very interestingly is far more susceptible to psychokinetic effects than other metals, and that was very strange. So maybe the electronic structure of that has something to do with it. Maybe by studying that we can gain some more insight.
 
 [01:25:47] Art Bell:  
 Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster-than-light reaction. The quantum, you know, this thing of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
@@ -900,7 +909,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:29:34] Art Bell:  
 I wonder how many of you out there have wondered about what comes next. In other words, is it an eternal blankness? You would just never know you had been or have any awareness of anything ever again, dead and gone. Or is there something really on the other side? Is there some sort of ghostly existence? Is there an afterlife? Well, I suppose all of these really are quite good questions for Major Ed Dames. He's looked at EVP, and that sure is directly connected. I think it's directly connected to the answer to that question.
 
-[01:30:17] Unknown Speaker 4:  
+[01:30:17] Unknown Speaker 3:  
 Good news.
 
 [01:30:29] Art Bell:  
@@ -979,16 +988,13 @@ You're talking about the Spiricom,
 Yes, sir.
 
 [01:36:27] Edward A. Dames:  
-I, I, even though it wasn't interactive communication, I felt the same way about the child's voice.
-
-[01:36:32] Unknown Speaker 5:  
-Sorry.
+I, I, even though it wasn't interactive communication, I felt the same way about the child's voice, Art.
 
 [01:36:33] Art Bell:  
 Oh, I see.
 
 [01:36:34] Edward A. Dames:  
-If even though it wasn't the Spiricom, where you have interactive communication and a dialogue going on, which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
+Even though it wasn't the Spiricom, where you have interactive communication and a dialogue going on, which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
 
 [01:36:54] Art Bell:  
 It sure did.
@@ -1345,7 +1351,13 @@ The second go round because we're not sure what's going to happen on the first o
 I appreciate that. So if you're vaporized in the first one, then I'm safe, and we won't have a second one.
 
 [02:04:55] Edward A. Dames:  
-Well, actually, I'm sending in one of my minions, and I'm watching with binoculars from a distance. Huh? They don't come back. I'm going to run like hell.
+Well, actually, I'm sending in one of my minions, and I'm watching with binoculars from a distance. And-
+
+[02:05:00] Art Bell:  
+Huh!
+
+[02:05:01] Edward A. Dames:  
+They don't come back. I'm going to run like hell.
 
 [02:05:02] Art Bell:  
 One of your employees, Ed?
@@ -1357,13 +1369,10 @@ Yeah, probably my partner.
 Your partner? Your highly prized partner, huh? And you'll be watching at a safe distance, like a general with a pair of binoculars.
 
 [02:05:14] Edward A. Dames:  
-Well, you know,
+Well, you know, somebody's-
 
-[02:05:15] Unknown Speaker 6:  
-Of these coops. There he
-
-[02:05:16] Art Bell:  
-Goes. Oh God. Okay. Well, that's interesting. But you don't want press for this. You don't want a lot of people there. You want this to be a private affair, huh?
+[02:05:15] Art Bell:  
+Oops, there he goes. Oh God. Okay. Well, that's interesting. But you don't want press for this. You don't want a lot of people there. You want this to be a private affair, huh?
 
 [02:05:30] Edward A. Dames:  
 Right. The second time we have three candidates. Two of whom I know that are very respectable, very believable. For instance, somebody like Burt Rutan, who is very credible.
@@ -1818,8 +1827,8 @@ Got it. Oh, got it. A wildcard line. You're on the air with Major Ed Dames. Good
 [02:38:56] Caller 19:  
 Hi, hello, y'all. I just have a comment that might be insightful to what you said about the EVP thing.
 
-[02:39:04] Unknown Speaker 7:  
-Sure,
+[02:39:04] Art Bell:  
+Sure.
 
 [02:39:04] Caller 19:  
 There is a scientist and a teacher of other doctors who taught at Yale University. He's got lots of credentials and lots of books out there. This book called Fields of Life, where he had a meter device or a measuring device that could measure the force field around a person. So if you were going to break your leg, let's say, and it's no time on the other side, you could be breaking your leg two or three days in advance. It would show up as an anomaly on this measuring device. Also, if a mother, a mother-to-be, were pregnant, it would show up as a second little force field floating in and out of the womb area. So sometimes it was in the womb, and sometimes it was in the force field of the mother. So, whether we have life as the Catholics believe, or as some other people believe, I just thought it would give you some insight. This book called Fields of Life by Harold Saxton Burr should be replicated because science should be that way. The man who was on your show some weeks months ago, Cleve Backster.
@@ -1939,10 +1948,10 @@ I actually remember that, and I know that that's the case. I've often said, espe
 Speaking of gifted individuals, and it's just only a little off topic, not much. Ed, have you seen the program Medium yet?
 
 [02:45:53] Edward A. Dames:  
-I don't watch television.
+I don't watch television, Art.
 
 [02:45:55] Art Bell:  
-On it's program, you should at least look at. Trust me, this is done so well. It takes all the hocus pocus baloney out of it, and it's just done in such a human way that it's really worth your seeing. If you decide to poke your face in front of the big tube one day, first-time caller line, you're on the air with Major Ed Dames.
+Um, it's program you should at least look at. Trust me, this is done so well. It takes all the hocus pocus baloney out of it, and it's just done in such a human way that it's really worth your seeing if you decide to poke your face in front of the big tube one day. First-time caller line, you're on the air with Major Ed Dames.
 
 [02:46:18] Caller 22:  
 Oh hi.
@@ -1969,10 +1978,10 @@ No, it was a human voice. It wasn't a spirit. It was a guy saying, "Can anybody 
 You're kidding.
 
 [02:46:40] Caller 22:  
-And I'm thinking, is that like a maybe a ham radio or somebody? So I turn it off. I didn't say anything. I did. I didn't know what it was.
+And I'm thinking, is that like a maybe a ham radio or somebody? So I turn it off. I didn't say anything. I didn't know what it was.
 
 [02:46:48] Art Bell:  
-No, ma'am. It would not have been a ham radio operator. That would have been a seer.
+No, ma'am. It would not have been a ham radio operator. That would have been a CBer.
 
 [02:46:52] Caller 22:  
 Okay. Well, also, I have heard spirits talking to me through these the sound, the ocean thing I hear.
@@ -2038,10 +2047,22 @@ All right. Sorry, we're running out of time.
 Okay. Basically, I received a letter from Joseph McMoneagle, and he said the following: As I've tried to explain in many of my books and writings, etc., There is probably no way to improve the ability, which is why I've always tried to stay away from the subject of training. When I get into it, all I ever do is piss people off. Evidence shows that the degree of skill usually demonstrated by someone walking in the door is about the level of skill that can be expected forever for that person. People who go around telling people that they can train them and make them better at being psychic or doing RV are simply lying to them.
 
 [02:51:24] Art Bell:  
-All right, okay, right there.
+All right.
+
+[02:51:25] Edward A. Dames:  
+Okay.
+
+[02:51:25] Art Bell:  
+Hold it right there.
 
 [02:51:26] Edward A. Dames:  
-Got it. Go into my classroom, my online classroom, and look at the new students' work, and then you'll question both Joe and yourself. Take a look at the trained. These are new students who have walked in the door a while ago, a few weeks ago, who are now outperforming Joe McMoneagle, and then the letter.
+Go, go-
+
+[02:51:26] Art Bell:  
+We got it.
+
+[02:51:27] Edward A. Dames:  
+Go into my classroom, my online classroom, and look at the new students' work, and then you'll question both Joe and yourself. Take a look at the trained. These are new students who have walked in the door a while ago, a few weeks ago, who are now outperforming Joe McMoneagle, and then reassess the letter.
 
 [02:51:46] Art Bell:  
 Why do you think that Joe has that?
@@ -2049,8 +2070,8 @@ Why do you think that Joe has that?
 [02:51:50] Edward A. Dames:  
 It's ego. It's all ego. I have one. He has one. But the problem is, Joe is a natural psychic. He does not know how to train people to do what he does, and therefore he cannot. So he knows nothing about training, and he would not let me teach him because of ego.
 
-[02:52:05] Unknown Speaker 8:  
-Huh?
+[02:52:05] Art Bell:  
+Huh.
 
 [02:52:06] Edward A. Dames:  
 And I fired Joe from projects that I worked because he insisted on things that were not in the satellite photography that he said they were there. I said, Joe, if they're there, they're invisible.
