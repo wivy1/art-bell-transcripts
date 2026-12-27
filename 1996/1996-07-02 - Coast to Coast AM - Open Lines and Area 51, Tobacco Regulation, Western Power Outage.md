@@ -2370,10 +2370,10 @@ Yes. Yeah.
 Right. Am I right?
 
 [02:16:34] Caller 42 (Max):  
-Yes.
+Yes, definitely.
 
 [02:16:34] Art Bell:  
-Definitely. That the government set them up.
+And that the government set them up.
 
 [02:16:37] Caller 42 (Max):  
 Right.
