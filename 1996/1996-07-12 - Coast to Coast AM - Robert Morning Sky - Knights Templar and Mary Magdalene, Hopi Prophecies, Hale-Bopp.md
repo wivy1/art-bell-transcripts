@@ -874,10 +874,16 @@ Okay. I just got done reading a book called The Prophesies of the Wise Men of Zi
 All right. I want everybody to note before Robert responds that the hum that you hear is typical of a portable phone that is lousy.
 
 [01:18:51] Caller 10:  
-Okay, that's a Sony. Aster, it's an expensive Sony that I
+Okay, that's a Sony. Aster, it's an expensive Sony that I have.
 
 [01:18:54] Art Bell:  
-Have. my comment stands, sir. Okay. Sorry, everybody can hear it, not just me.
+My comment stands, sir.
+
+[01:18:57] Caller 10:  
+Okay.
+
+[01:18:58] Art Bell:  
+Sorry, everybody can hear it, not just me.
 
 [01:19:02] Caller 10:  
 By the way, by the way, another point is, Muslims believe that there will be an Antichrist in the near future. Okay, this was predicted 1,416 years ago, and I'm a Muslim. We believe that a physical description that nobody nobody else has is that he will be one-eyed in his right eye. Okay, and that he will lead the Jews as the Messiah, and we also believe, believe it or not, that Jesus, the true Jesus, son of Mary, will come down and kill him. And we, as well as Mr. Morning Sky, believe that he was not crucified on the cross. But we and we do revere him as a prophet, him and his mother, and we believe in his virgin birth. Okay. A lot of people don't know this stuff.

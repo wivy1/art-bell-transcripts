@@ -1736,7 +1736,7 @@ Back in November, along with that, this is the year of the Rat in Chinese astrol
 Right. So, what do you make out of all that?
 
 [02:00:43] Caller 21 (Jason):  
-Well, scallion. depicted this year correctly with the quickening and all. I feel that next year, it's going to slow down a little bit.
+Well, Scallion depicted this year correctly with the quickening and all. I feel that next year, it's going to slow down a little bit.
 
 [02:00:53] Art Bell:  
 That would be nice

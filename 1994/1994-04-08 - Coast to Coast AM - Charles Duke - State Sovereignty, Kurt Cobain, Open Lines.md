@@ -557,7 +557,13 @@ Yeah, I'm worried about exactly the same thing, Representative. What's the polit
 [00:52:37] Charles Duke:  
 Well, it. Needless to say, you know there is some benefit, I guess, into not making a big issue out of it until you have some support. But I have been sort of guiding the Colorado legislature ever since I joined it six years ago. I have been making speeches and presenting programs and comments in committee and doing everything I can to try to increase the awareness here in Colorado of the effect that these federal mandates have on our Colorado citizens.
 
-we in Colorado legislature have a responsibility to protect our citizens from this kind of government oppression, as legislatures around the country have a responsibility to protect their citizens. All right, let's get. I've been trying to do that, and finally, we just it just kind of came to a head as we're looking at Reich's smoking issue, and just you know one more mandate. It just seems to be coming in waves out of Washington.
+We in Colorado legislature have a responsibility to protect our citizens from this kind of government oppression, as legislatures around the country have a responsibility to protect their citizens. And so-
+
+[00:53:26] Art Bell:  
+All right, let's get-
+
+[00:53:27] Charles Duke:  
+I've been trying to do that, and finally, we just- it just kind of came to a head as we're looking at Reich's smoking issue, and just you know one more mandate. It just seems to be coming in waves out of Washington.
 
 [00:53:40] Art Bell:  
 Yes.
@@ -1201,13 +1207,64 @@ And you just have to have the will and the determination to claim it for your ow
 All right, back to the telephones, and on our wild card line, you're on the air with Representative Duke in Colorado. Good morning. Hello there. Going once, going twice, gone. On our toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:37:37] Caller 14:  
-God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the federal Indian reservations within the borders of the states.
+God bless and keep you both, gentlemen.
+
+[01:37:39] Charles Duke:  
+Thank you.
+
+[01:37:39] Caller 14:  
+From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings.
+
+[01:37:47] Charles Duke:  
+Thank you very much.
+
+[01:37:48] Art Bell:  
+Thank-
+
+[01:37:48] Caller 14:  
+I do have a question for you, Representative Duke.
+
+[01:37:50] Charles Duke:  
+Sure.
+
+[01:37:53] Caller 14:  
+Unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the federal Indian reservations within the borders of the states?
+
+[01:38:07] Art Bell:  
+Hmm.
 
 [01:38:08] Charles Duke:  
-Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a special problem all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
+Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a special problem all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there.
+
+[01:38:57] Art Bell:  
+Okay.
+
+[01:38:57] Charles Duke:  
+Well, I'm sure that most legisla- We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
-Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reservations or the people on them. Right. These are different. A number of the Indian tribes are trying to establish Vegas-style casino gambling as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of the states within which their reservations lie.
+Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reservations or the people on them.
+
+[01:39:11] Charles Duke:  
+Right. Neither do-
+
+[01:39:12] Caller 14:  
+A number of the Indian tribes are trying to establish Vegas-style casino gambling-
+
+[01:39:19] Art Bell:  
+Mm-hmm.
+
+[01:39:20] Caller 14:  
+As a revenue source, and they're asserting their right to do so under their sovereignty.
+
+[01:39:28] Charles Duke:  
+Right.
+
+[01:39:29] Art Bell:  
+Yes.
+
+[01:39:29] Caller 14:  
+They- that they are not subject to the laws of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
