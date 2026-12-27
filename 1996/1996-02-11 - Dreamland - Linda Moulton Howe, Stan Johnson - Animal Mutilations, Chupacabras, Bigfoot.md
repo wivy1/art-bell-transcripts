@@ -503,16 +503,16 @@ Oh yes.
 He will be there, and we will be down there, and we'll be on CNN.
 
 [00:23:28] Art Bell:  
-All right, I've got to get some things straightened out in my mind. That's
+All right, I've got to get some things straightened out in my mind.
 
 [00:23:33] Stan Johnson:  
-What I'm here for.
+That's what I'm here for.
 
 [00:23:34] Art Bell:  
-Well, thank you. Good. Hi,
+Well, thank you. Good.
 
 [00:23:35] Stan Johnson:  
-Anyway.
+Hi, anyway.
 
 [00:23:36] Art Bell:  
 Well, make me understand. They get married, they have children, they live as we do, and yet we don't see them, or at least we barely see them.
@@ -668,7 +668,7 @@ They said because you're you, and always will be you. You'll never change. They 
 So they feel safe with you?
 
 [00:29:27] Stan Johnson:  
-And they- I know because Steven Spielberg's not a feel man out here. Nineteen eighty-seven.
+And they- I know because Steven Spielberg sent a field man out here in nineteen eighty-seven.
 
 [00:29:35] Art Bell:  
 Did he really?
@@ -677,16 +677,16 @@ Did he really?
 Yes, he did. I don't know where he sent him or not, but he came out here and he had a blank check. We wouldn't accept it. I don't know how much he gave me.
 
 [00:29:43] Art Bell:  
-What did
+What did you-
 
 [00:29:43] Stan Johnson:  
-You? Rights to make a movie out of this? So he wanted to make animals out of them, like the damn tabloids do.
+For the rights to have made a movie out of this. So he wanted to make animals out of them, like the damn tabloids do.
 
 [00:29:49] Art Bell:  
-So, I've got a picture. Cliff Crook's picture. He claims he's got a picture of Bigfoot. I've got that, and it does look like a big animal. And what you're saying then is this is not Bigfoot. Well,
+So, I've got a picture. Cliff Crook's picture. He claims he's got a picture of Bigfoot. I've got that, and it does look like a big animal. And what you're saying then is this is not Bigfoot.
 
 [00:30:03] Stan Johnson:  
-I I'm not doubt I don't doubt nobody's word anything about it.
+Well, I- I'm not doubt- I don't doubt nobody's word or anything about it.
 
 [00:30:10] Art Bell:  
 That's very.
@@ -728,19 +728,25 @@ Ah, not exactly. I believe from my heart. I go from what my heart tells me. My B
 I see.
 
 [00:32:06] Stan Johnson:  
-Blasted piece of paper. You
+Blasted piece of paper.
 
 [00:32:07] Art Bell:  
-Got to do what you got to do, I guess.
+You got to do what you got to do, I guess.
 
 [00:32:08] Stan Johnson:  
 Well.
 
 [00:32:10] Art Bell:  
-But once again, Sasquatch, haven't you wondered? I'm sure you've wondered. They say because you are you, you must have wondered yourself. How could they know this about you that you were not dangerous? Well,
+But once again, Sasquatch, haven't you wondered? I'm sure you've wondered. They say because you are you, you must have wondered yourself. How could they know this about you that you were not dangerous?
 
 [00:32:22] Stan Johnson:  
-Like I stayed, they had been told me they had been watching me practically all my life.
+Well, like I stayed,
+
+[00:32:23] Art Bell:  
+That you-
+
+[00:32:23] Stan Johnson:  
+They had been- told me they had been watching me practically all my life.
 
 [00:32:26] Art Bell:  
 Uh huh.
@@ -892,19 +898,19 @@ It's a it's observation dome. The big dome. People live inside of Mars. They don
 People live inside of Mars.
 
 [00:38:56] Stan Johnson:  
-Inside of Mars. There's a 475 mile an hour goes around there. Acid dust blows acid dust. It twirls around there 24 hours a day. I'm amazed at that. Well, I
+Inside of Mars. There's a 475 mile an hour wind goes around there. Acid dust blows acid dust. It twirls around there 24 hours a day. I'm amazed at that.
 
 [00:39:10] Art Bell:  
-Believe that we sent. I believe that we sent a probe to Mars, and we know quite a bit about its atmosphere.
+Well, I believe that we sent- I believe that we sent a probe to Mars, and we know quite a bit about its atmosphere.
 
 [00:39:16] Stan Johnson:  
 Well, I've been there, sir. I've been inside of it.
 
 [00:39:19] Art Bell:  
-It's hard to argue.
+It's hard to argue with that.
 
 [00:39:19] Stan Johnson:  
-Like I said, it's my experience. I'm talking about, and if people don't believe me, I can't help it. And I like to say I've had some pretty big talks about a place. I've even been on London stations.
+Like I said, it's my experience I'm talking about, and if people don't believe me, I can't help it. And I like to say I've had some pretty big talks about a place. I've even been on London stations.
 
 [00:39:33] Art Bell:  
 Uh huh.
@@ -916,9 +922,15 @@ All over the world.
 And you're saying you were hypnotized twice.
 
 [00:39:37] Stan Johnson:  
-I was hypnotized twice. I studied in Minnesota once in a voice dress test. I was in Minnesota because CIA gave it to me because I
+I was hypnotized twice. Took sodium pentothal once and the voice stress test. I was-
 
-[00:39:46] Art Bell:  
+[00:39:42] Art Bell:  
+And, and-
+
+[00:39:42] Stan Johnson:  
+Sodium pentothal because CIA gave it to me because I-
+
+[00:39:46] Unknown Speaker 2 (recording):  
 Call toll free 1-800-618-8255.
 
 [00:39:52] Stan Johnson:  
@@ -1457,28 +1469,52 @@ I love your show, man. I listen to it every week and every night. If we're playi
 Yeah, I see it. We'll see you. Stan, they don't believe you.
 
 [01:04:06] Stan Johnson:  
-I can't help what they believe, but like I say, it is true. And they're talking about why do they believe we're in the third dimension? Because that's the same when I was up there in the fifth dimension. I asked them where I was at. Instead, I was standing right in my front yard. Stan, I couldn't believe that either. Stan, how could I be standing my front yard and not see my house?
+I can't help what they believe, but like I say, it is true. And they're talking about why do they believe we're in the third dimension? Because that's the same when I was up there in the fifth dimension. I asked them where I was at. Said I was standing right in my front yard.
+
+[01:04:23] Art Bell:  
+Stan!
+
+[01:04:23] Stan Johnson:  
+I couldn't believe that either.
+
+[01:04:24] Art Bell:  
+Stan!
+
+[01:04:25] Stan Johnson:  
+How could I be standing in my front yard and not see my house?
 
 [01:04:26] Art Bell:  
 Stan, I don't think that it's necessarily that people don't believe, for example, that there are other dimensions, because I believe that may be possible.
 
 [01:04:36] Stan Johnson:  
-No,
+No. Well, why-
 
 [01:04:36] Art Bell:  
-Why? I don't think it's that people don't believe that there may be aliens or creatures from elsewhere, because that's possible.
+I don't think it's that people don't believe that there may be aliens or creatures from elsewhere, because that's possible.
 
 [01:04:43] Stan Johnson:  
-You know why? Or no, let me, let
+You know, why are they-
 
 [01:04:45] Art Bell:  
-Me, let me, let Stan, Stan, Stan, let me finish, please.
+Now, let me, let me, let me, let- Stan, Stan, Stan, let me finish, please.
 
 [01:04:49] Stan Johnson:  
 First class.
 
 [01:04:50] Art Bell:  
-Stan, let me finish, please. I don't think that it's that they don't believe necessarily in any of these things that you're talking about: the alternative world, the Sasquatch, UFOs, aliens, different dimensions. It's just that you have sort of tied everything together. You know, you have taken the most difficult to believe of all, and tied them together. It seems like,
+Stan?
+
+[01:04:51] Stan Johnson:  
+Yeah.
+
+[01:04:51] Art Bell:  
+Let me finish, please.
+
+[01:04:53] Stan Johnson:  
+Yeah.
+
+[01:04:54] Art Bell:  
+I don't think that it's that they don't believe necessarily in any of these things that you're talking about: the alternative world, the Sasquatch, UFOs, aliens, different dimensions. It's just that you have sort of tied everything together. You know, you have taken the most difficult to believe of all, and tied them together. It seems like,
 
 [01:05:18] Stan Johnson:  
 But they are together.
@@ -1907,10 +1943,22 @@ Yes, but two things about Stan.
 Ah, yes.
 
 [01:27:11] Caller 18:  
-When he mentioned that he was with the CIA,
+When he mentioned that he was with the CIA, suddenly
 
 [01:27:14] Art Bell:  
-Suddenly that. No, no, no, no. He didn't say he was with the CIA, and that is not what got bleeped. Oh. What got what got bleeped? I left the CIA. You heard me talking to him about that.
+No, no-
+
+[01:27:15] Caller 18:  
+That got cut off.
+
+[01:27:15] Art Bell:  
+No, no, no, no. He didn't say he was with the CIA, and that is not what got bleeped.
+
+[01:27:21] Caller 18:  
+Oh, okay.
+
+[01:27:22] Art Bell:  
+What got- what got bleeped, I left the CIA. You heard me talking to him about that.
 
 [01:27:27] Caller 18:  
 Yeah.
@@ -2138,10 +2186,10 @@ Oh, it's absolutely true. Yes.
 What is your source on that?
 
 [01:34:08] Art Bell:  
-I've got several, several different sources on this. Did
+I've got several, several different sources on this.
 
 [01:34:14] Caller 21 (Mark):  
-You mention what?
+Could you mention one?
 
 [01:34:15] Art Bell:  
 Yeah, I can. It's an internet article, and it's also been on Reuters, and I've got about two or three faxed newspaper articles to me. They're not here. No, no, this is accurate. The new comet comes extremely close to the sun, 0.22 AU, as opposed to one AU for Hale-Bopp.
@@ -2153,7 +2201,7 @@ Correct.
 And I've got all the orbital data on it as well. So no, this is accurate. Discovered by a Japanese man with binoculars.
 
 [01:34:52] Caller 21 (Mark):  
-That should be coming up in Sky Sky Telescope or maybe Astronomy Magazine.
+That should be coming up in Sky and- Sky and Telescope or maybe Astronomy Magazine pretty soon.
 
 [01:34:55] Art Bell:  
 Absolutely, absolutely, yes.
