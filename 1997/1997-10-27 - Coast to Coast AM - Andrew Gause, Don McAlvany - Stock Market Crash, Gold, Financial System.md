@@ -371,7 +371,7 @@ The president made some sort of announcement about balanced budget or something 
 That's not their fault. That's exactly what President Clinton wants them to do. He wants them to think that when he says he's reducing the deficit, that he means he's reducing the debt. And certainly, Bill Clinton is no more than a cheerleader on the sidelines. He reminds me of Herbert Hoover. Prosperity is just around the corner. Chicken in every pot. There is absolutely nothing that this president can do, and nothing that he will do, except sit on the sidelines and do exactly what Robert Rubin and Chairman Greenspan tell him to do. I really have no confidence in this president's ability to make any meaningful change, or certainly not to instill confidence in the investors in America.
 
 [00:44:49] Art Bell:  
-All right. So the debt remains there, and in fact, we are still piling more money onto the debt. Into
+All right. So the debt remains there, and in fact, we are still piling more money onto the debt. Until we-
 
 [00:44:55] Andrew Gause:  
 $1 billion a day. I got that figure from Ernest Hollings.
@@ -386,7 +386,13 @@ How much?
 $1 billion a day.
 
 [00:45:02] Andrew Gause:  
-That's right. One of the day. It's at. Let's see. I got the figure today: five trillion three hundred and eighty-five billion. Now, for those of you counting, that means we're fifteen billion away from hitting our debt ceiling again. So it's still the same old bag that we were talking about a year ago. It's just another 500 billion higher.
+That's right.
+
+[00:45:02] Art Bell:  
+Onto the debt.
+
+[00:45:03] Andrew Gause:  
+It's at- let's see. I got the figure today: 5 trillion 385 billion. Now, for those of you counting, that means we're 15 billion away from hitting our debt ceiling again. So it's still the same old bag that we were talking about a year ago. It's just another 500 billion higher.
 
 [00:45:22] Art Bell:  
 All right. Here's a question for you, Art. I'm confused. I'd like some clarification. Mr. Gause said the specialists are tapped out of liquidity, so they could not continue picking up the stock that sellers were up unloading. I think Andrew said the Fed is basically creating money to provide liquidity to buy excess stock from the specialists. Question: Does that mean the Fed will own significant equity positions in many of our nation's companies? Who exactly will own all the stock that is being bought as the prices plummet? And is this a healthy situation? Will it place control of many of our nation's corporations in the hands of the Fed insiders? Is this a major transfer of wealth from everyday Americans to an elite few? What's going on?
@@ -836,7 +842,13 @@ Very perceptive. Yep. The Swiss have always been the lone holdout, if you will, 
 All right, here's a criticism or a question with regard to the recommendation to buy gold. I know this is far off in the future, but what good is a closet full of gold going to do anyone if there's no food in the stores? Your ISPs, internet service providers, are out of business. You can't connect with anyone who'd want to buy your gold. Can't find gas to travel to someone who'd buy the gold. In general, when the total infrastructure breaks down, which we know it will eventually if all the indicators are correct, what good will all the gold do you?
 
 [01:18:38] Andrew Gause:  
-Well, because you still will have producers out there producing. Farmers will still be growing, and the need to conduct commerce will still exist. The difference will be that gold and silver will offer an alternative to a non-existent currency. You know, if folks lose their trust in the dollar or in the ability of the banking system to conduct transfers of dollar, then they'll be most amiable to a gold or silver backed barter exchange with their neighbor. You'll be able to take your gold coin to the farmer or to the person selling a house. I see. I don't believe that commerce will come grinding to a halt. Americans are very inventive, and they will just simply turn to a barter based economy, which is one of the reasons why I recommend what we affectionately call junk silver. These are quarters, dimes, and halves that have no collector value, but are merely bought and sold based on their silver content in quantities as little as a dime, which is, you know, 0.1 ounces. Sure, you have a medium where you can actually go all the way down to a dime, and make change. You know, so I think it offers the perfect alternative to an electronic currency that doesn't exist. Folks will naturally turn to a barter economy, and gold and silver coins will provide that currency for them to conduct that business.
+Well, because you still will have producers out there producing. Farmers will still be growing, and the need to conduct commerce will still exist. The difference will be that gold and silver will offer an alternative to a non-existent currency. You know, if folks lose their trust in the dollar or in the ability of the banking system to conduct transfers of dollar, then they'll be most amiable to a gold or silver backed barter exchange with their neighbor. You'll be able to take your gold coin to the farmer or to the person selling a house. I see. I don't believe that commerce will come grinding to a halt. Americans are very inventive, and they will just simply turn to a barter based economy, which is one of the reasons why I recommend what we affectionately call junk silver. These are quarters, dimes, and halves that have no collector value, but are merely bought and sold based on their silver content in quantities as little as a dime, which is, you know, 0.1 ounces.
+
+[01:19:33] Art Bell:  
+Sure.
+
+[01:19:33] Andrew Gause:  
+So, you have a medium where you can actually go all the way down to a dime, and make change. You know, so I think it offers the perfect alternative to an electronic currency that doesn't exist. Folks will naturally turn to a barter economy, and gold and silver coins will provide that currency for them to conduct that business.
 
 [01:19:55] Art Bell:  
 So your best take on what's going to occur in the morning, despite the best efforts of the Fed, is going to be there's going to be more trouble, and you think this will go on for several more days, perhaps as much as 2,000 points.

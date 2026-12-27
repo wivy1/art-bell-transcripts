@@ -2878,7 +2878,13 @@ And I hear Whitley Strieber is coming to Denver, so hopefully we can get a group
 Whitley is coming to Denver?
 
 [01:56:02] Caller 39 (Tim):  
-That's what I hear. He's going to have a book signing the 11th, which is the same day the chat club meets, January 11th. I see. The Saturday. So hopefully we'll get a large group down and support him and visit with him and be a great time.
+That's what I hear. He's going to have a book signing the 11th, which is the same day the chat club meets, January 11th.
+
+[01:56:08] Art Bell:  
+I see.
+
+[01:56:08] Caller 39 (Tim):  
+The Saturday. So hopefully we'll get a large group down and support him and visit with him and be a great time.
 
 [01:56:18] Art Bell:  
 All right.
