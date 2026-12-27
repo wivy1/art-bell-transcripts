@@ -297,7 +297,7 @@ Yeah, but what happened? What this conversation I had with the translator actual
 By then you were thin.
 
 [00:34:14] Greg Williams:  
-Yes, I was. I had lost quite a bit of weight, and this guy was thin anyway. But nobody saw him come in, and we were able to go out through this area. He brought a little pocket knife with him and cut away the vegetation. Had been over this air shaft for fifty some years, and followed him very weakly and stumbling down the mountainside to his little house and his family. And he had one of his daughters happened to be going to another island on a fishing boat, and his plan was to you know get me out of there.
+Yes, I was. I had lost quite a bit of weight, and this guy was thin anyway. But nobody saw him come in, and we were able to go out through this area. He brought a little pocket knife with him and cut away the vegetation. Had been over this air shaft for 50 some years, and followed him very weakly and stumbling down the mountainside to his little house and his family. And he had one of his daughters happened to be going to another island on a fishing boat, and his plan was to you know get me out of there.
 
 [00:34:47] Art Bell:  
 And he did.

@@ -1678,7 +1678,7 @@ Ah, I'm so excited. I forgot what I wanted to say.
 Well, Bernadette, how about talking to me about what you think it's going to be like in 30 years?
 
 [01:33:48] Caller 20 (Bernadette):  
-Oh, I don't know. I'm going to be seventy six in 30 years.
+Oh, I don't know. I'm going to be 76 in 30 years.
 
 [01:33:56] Art Bell:  
 All right, then. How about if the aliens finally come and they don't know a thing about God?

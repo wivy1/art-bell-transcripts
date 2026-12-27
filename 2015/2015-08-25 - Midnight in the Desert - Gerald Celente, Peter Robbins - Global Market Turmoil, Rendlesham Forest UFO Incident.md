@@ -748,7 +748,7 @@ Yeah,
 And then you can see what appears to be a dot. But boy, oh, boy, oh, boy, oh, boy! If you blow this up as he has, what you have,
 
 [01:08:05] Peter Robbins:  
-You know, the go-to guy on this for the past thirty odd years has been Bruce Maccabee, optical physicist, the absolutely most respected photo analyst in the history of UFO studies.
+You know, the go-to guy on this for the past 30 odd years has been Bruce Maccabee, optical physicist, the absolutely most respected photo analyst in the history of UFO studies.
 
 [01:08:16] Art Bell:  
 I'll be darned.

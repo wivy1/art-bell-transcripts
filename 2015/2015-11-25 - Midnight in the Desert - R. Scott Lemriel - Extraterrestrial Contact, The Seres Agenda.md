@@ -329,7 +329,7 @@ Share this with you. We, I was traveling with a man and his wife and their new b
 Okay.
 
 [00:37:10] R. Scott Lemriel:  
-Those people know about that experience. I have lost touch with them. I don't know where they are. That was when I was twenty-one, decades ago. So.
+Those people know about that experience. I have lost touch with them. I don't know where they are. That was when I was 21, decades ago. So.
 
 [00:37:19] Art Bell:  
 Maybe they'll hear you on a radio program and get in touch.

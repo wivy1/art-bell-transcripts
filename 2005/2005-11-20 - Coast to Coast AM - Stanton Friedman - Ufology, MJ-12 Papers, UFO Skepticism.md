@@ -1948,7 +1948,7 @@ Yeah, you could say if these guys are really nasty,
 And then you got trouble. Really.
 
 [02:43:08] Stanton Friedman:  
-If they're devilish, but then why haven't they taken care of us already? You know, they've had fifty some years.
+If they're devilish, but then why haven't they taken care of us already? You know, they've had 50 some years.
 
 [02:43:15] Art Bell:  
 Yes, indeed, east of the Rockies. You're on the air with Stanton Friedman. Hello.

@@ -2196,7 +2196,7 @@ No thanks. So anyway, this thing is, you know, prowling around on those wonderfu
 It is. It is beautiful. It's a beautiful.
 
 [02:19:07] Richard C. Hoagland:  
-Oh, and it's nuclear powered. Do you know the Voyagers are nuclear powered, and the Voyager 1 just penetrated into interstellar space the last year or so, and it's been thirty some years en route. Do you know what the projections for the lifetime of the power supply in Curiosity could be if they can keep the thing just going?
+Oh, and it's nuclear powered. Do you know the Voyagers are nuclear powered, and the Voyager 1 just penetrated into interstellar space the last year or so, and it's been 30 some years en route. Do you know what the projections for the lifetime of the power supply in Curiosity could be if they can keep the thing just going?
 
 [02:19:28] Art Bell:  
 I'd like to know. What are they?

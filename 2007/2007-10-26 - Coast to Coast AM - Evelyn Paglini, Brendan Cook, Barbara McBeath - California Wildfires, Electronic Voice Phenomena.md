@@ -1724,7 +1724,7 @@ Yet,
 Yet, I mean, I could, I could be, you know, at some point, but I really doubt it. I
 
 [01:37:03] Brendan Cook:  
-Well, you got fifty some years, Barb. You're okay so far.
+Well, you got 50 some years, Barb. You're okay so far.
 
 [01:37:06] Barbara McBeath:  
 Yeah. So there's, I don't have a problem with it. I don't feel threatened, and I, you know, you hear worse things from live people.

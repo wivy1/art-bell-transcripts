@@ -596,13 +596,13 @@ And Lex went on to the ripe old age of almost 17.
 Oh, that's really old.
 
 [00:40:36] Ronald Klatz:  
-It's incredibly old. The old, according to the American Kennel Club, the oldest Airedale they had on record was about seventeen and a few months.
+It's incredibly old. The old, according to the American Kennel Club, the oldest Airedale they had on record was about 17 and a few months.
 
 [00:40:45] Art Bell:  
 Well,
 
 [00:40:46] Ronald Klatz:  
-And Lex was just ready to turn seventeen, and he had a stroke, and I nursed him back from the stroke, and he was fine for a couple months, and then he took sick again, and he lost control of his, you know, of things, and he just wasn't there anymore. His, you know, when you look in someone's eyes, right, your dog's eyes, and they're looking back at you, you know, they're there.
+And Lex was just ready to turn 17, and he had a stroke, and I nursed him back from the stroke, and he was fine for a couple months, and then he took sick again, and he lost control of his, you know, of things, and he just wasn't there anymore. His, you know, when you look in someone's eyes, right, your dog's eyes, and they're looking back at you, you know, they're there.
 
 [00:41:14] Art Bell:  
 Sure.

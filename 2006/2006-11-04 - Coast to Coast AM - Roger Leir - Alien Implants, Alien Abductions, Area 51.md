@@ -38,7 +38,7 @@ This is Art.
 60 years ago, huh?
 
 [00:17:05] Caller 1:  
-Yes, sir. And I have in my possession a photograph of probably a hundred and some years old of Manila, which is a panoramic view of the entire town.
+Yes, sir. And I have in my possession a photograph of probably 100 and some years old of Manila, which is a panoramic view of the entire town.
 
 [00:17:18] Art Bell:  
 Needless to say, sir, I think it's probably changed a little.

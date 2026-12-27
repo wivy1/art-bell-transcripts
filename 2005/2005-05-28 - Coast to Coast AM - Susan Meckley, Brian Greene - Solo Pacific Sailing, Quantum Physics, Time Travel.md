@@ -75,7 +75,7 @@ And again, I don't know any guys who could either.
 I wouldn't do it.
 
 [00:24:51] Art Bell:  
-I'm almost sixty, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
+I'm almost 60, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
 
 [00:24:59] Caller 1:  
 Not to sail.

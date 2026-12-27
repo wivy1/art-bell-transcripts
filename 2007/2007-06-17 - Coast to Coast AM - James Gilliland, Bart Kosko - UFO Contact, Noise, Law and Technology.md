@@ -821,7 +821,7 @@ I don't want to question their brain power. I mean, after all, Albert Einstein w
 Right.
 
 [01:27:50] Bart Kosko:  
-They come in the absolute cutting edge and kind of beyond the cutting edge of biotech. You know, as the last ten or so years, you can now get patents on software, strange new business methods. The latest thing, for example, if you're a lawyer and you get the American Bar Association's journal, the big story. And one of the big stories in there is the fact that part of your legal practice can be patented now.
+They come in the absolute cutting edge and kind of beyond the cutting edge of biotech. You know, as the last 10 or so years, you can now get patents on software, strange new business methods. The latest thing, for example, if you're a lawyer and you get the American Bar Association's journal, the big story. And one of the big stories in there is the fact that part of your legal practice can be patented now.
 
 [01:28:12] Art Bell:  
 Oh. How could that be?

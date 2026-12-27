@@ -1403,7 +1403,7 @@ Well, you see, historically, there has been the concept that there is a soul, an
 Yes.
 
 [02:01:00] Sam Parnia:  
-But what is interesting is that science now, for the first time, and this has only been happening in the last twenty or so years, has become interested in trying to understand this, which had been previously considered purely a subject of debate for philosophy or theology. And obviously, everything that exists exists within the objective or the testable domain, and it's simply really our limitation, our scientific limitations, that sometimes don't allow us to discover what those concepts are, and I'm sure one day we'll be able to find out what consciousness is, and how our thoughts are, and what happens when we die.
+But what is interesting is that science now, for the first time, and this has only been happening in the last 20 or so years, has become interested in trying to understand this, which had been previously considered purely a subject of debate for philosophy or theology. And obviously, everything that exists exists within the objective or the testable domain, and it's simply really our limitation, our scientific limitations, that sometimes don't allow us to discover what those concepts are, and I'm sure one day we'll be able to find out what consciousness is, and how our thoughts are, and what happens when we die.
 
 [02:01:40] Art Bell:  
 Doctor, if science were to ever prove not that NDEs are real, not that there is any life after death at all, but if science were to ever conclude conclusively that in fact there is nothing after death, this is probably a question you don't get very often. Can you imagine the incredible impact it would have on the world?

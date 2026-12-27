@@ -1361,7 +1361,7 @@ Because they like the smart moves that he's playing, but they understand that if
 Well, it would only take one insane moment. I'm not convinced that Putin is completely sane. Are you really?
 
 [02:01:52] Caller 13:  
-I think he's actually quite sane. He might be one of the sanest of the Western leaders right now. I mean, you don't get to survive twenty five plus years in the KGB and then the FSB. The way
+I think he's actually quite sane. He might be one of the sanest of the Western leaders right now. I mean, you don't get to survive 25 plus years in the KGB and then the FSB. The way
 
 [02:02:02] Art Bell:  
 You survive in the KGB, and as

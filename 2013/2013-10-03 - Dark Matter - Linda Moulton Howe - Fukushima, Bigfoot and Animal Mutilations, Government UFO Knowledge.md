@@ -715,7 +715,7 @@ Oh, good question. Mutilations. It is a very sensitive subject, and I say that b
 Boy,
 
 [03:13:10] Linda Moulton Howe:  
-And he said, "I would say that this is a body that somebody either murdered and then they covered up what they were doing with Agent Orange or something." But he said, "This is definitely the chemistry of Agent Orange." Okay, so now there's a medical doctor's frank opinion about those photos that have circulated for twenty some years, linked to animal mutilations. Is the same process in humans? I do not know.
+And he said, "I would say that this is a body that somebody either murdered and then they covered up what they were doing with Agent Orange or something." But he said, "This is definitely the chemistry of Agent Orange." Okay, so now there's a medical doctor's frank opinion about those photos that have circulated for 20 some years, linked to animal mutilations. Is the same process in humans? I do not know.
 
 [03:13:43] Art Bell:  
 That's one case, though. That's one case. You're saying there are not many cases of human mutilation that
