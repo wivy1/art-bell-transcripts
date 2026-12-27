@@ -875,16 +875,16 @@ Ah, well, of course that is that is correct. They don't reproduce, so
 Though if there's a genetic factor,
 
 [00:55:29] Art Bell:  
-It's a good point. They
+It's a good point.
 
 [00:55:30] Rama P. Coomaraswamy:  
-Would die out.
+They would die out.
 
 [00:55:30] Art Bell:  
-It's a good point, I suppose, unless the genetic transmission is, you know, like much genetics, it skips, hops, and skips generations, that kind of thing. So it could be carried carried in a in a fam. I I don't know. I just again, Father, I don't. I don't. Certainly
+It's a good point, I suppose, unless the genetic transmission is, you know, like much genetics, it skips, hops, and skips generations, that kind of thing. So it could be carried carried in a in a fam. I I don't know. I just again, Father, I don't. I don't quite-
 
 [00:55:50] Rama P. Coomaraswamy:  
-Not a politically correct area to get into.
+It's certainly not a politically correct area to get into.
 
 [00:55:54] Art Bell:  
 No, but if it's what you believe, that's fine. We're here to let people present what they believe, and you clearly feel that homosexuality is evil.

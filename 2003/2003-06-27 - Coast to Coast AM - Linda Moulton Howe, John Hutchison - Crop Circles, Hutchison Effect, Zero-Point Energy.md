@@ -2041,10 +2041,10 @@ Somebody would look out for your business interests.
 That would indeed help, Art.
 
 [02:06:21] Art Bell:  
-Because people who have talents in your area rarely have, you know, social talents. Rarely have business talents. Very
+Because people who have talents in your area rarely have, you know, social talents. Rarely have business talents.
 
 [02:06:32] John Hutchison:  
-Bad business talents.
+Very bad business talents.
 
 [02:06:34] Art Bell:  
 They usually have their nose stuck squarely in the middle of their work, and anything else is extraneous to that. In fact, almost everything else is extraneous to that.

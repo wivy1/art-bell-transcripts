@@ -1429,10 +1429,10 @@ That's right.
 So it's like the bloated out coke can. See, and I'm just wondering, there must be somebody who has measurements who can tell us? Look, it has this much stress right now, and if it gets that much, it's going to blow up.
 
 [01:39:07] James McCanney:  
-Well, there's different kinds of blowing up. There's the shield volcanoes which just ooze like the Hawaiian Pacific volcanoes. Good
+Well, there's different kinds of blowing up. There's the shield volcanoes which just ooze like the Hawaiian Pacific volcanoes.
 
 [01:39:15] Art Bell:  
-Point.
+Uh-huh. Good point.
 
 [01:39:16] James McCanney:  
 But this one, according to the USGS own numbers, is overdue by about a few hundred thousand years to go off. But there are two major things that cause volcanoes to blow. One is sulfur, high sulfur content. We know that the Yellowstone Basin has a very high sulfur content. The other thing that makes them go off the top is water, and that's one of the mega projects that I've defined that the Earth really needs. We have to drain the water out of the basin in the caldera at Yellowstone, because if you took that amount of water and turned it into steam, if that were to drain down into a fissure, we know that when that bulge is occurring, it's not due to lava; it's due to gases. So if that were to break and the lake would fall down into that chasm and hit the magma and blow, and you turn, you know, what steam will do, it would be one of the largest volcanoes the Earth has ever seen in any kind of geological history.
@@ -1780,7 +1780,19 @@ Well, the problem with drilling in outer space is that there's nothing to grab o
 Well, if something was headed our way, we would try something.
 
 [01:57:36] James McCanney:  
-Well, one might think so. My own solution for this is that understanding that comets' orbits are diverted by their tail drag. You could extend a tether out from a object like this. In advance, you'd have to be
+Well,
+
+[01:57:37] Art Bell:  
+I- you know.
+
+[01:57:37] James McCanney:  
+One might think so. Well, my own solution for this is that understanding that comets' orbits are diverted by their tail drag.
+
+[01:57:46] Art Bell:  
+Hmm.
+
+[01:57:47] James McCanney:  
+You could extend a tether out from a object like this. In advance, you'd have to be
 
 [01:57:53] Art Bell:  
 A tether.

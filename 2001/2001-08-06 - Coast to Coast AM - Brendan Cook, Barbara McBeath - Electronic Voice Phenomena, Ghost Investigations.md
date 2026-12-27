@@ -611,7 +611,13 @@ Well, they are to be very pitied. I believe that someone that stays as a ghost i
 Okay, that would mean that they had some sort of tragic occurrence in their life where they had a very sad life, something that caused their spirit not to be able to move forward as it is supposed to. Roughly correct?
 
 [00:46:34] Brendan Cook:  
-Yeah, but you know, we also tend to believe you know they have a choice on if they want to go or not, and if they choose to stay here, it might end up being the wrong choice because they're forced to just stay and watch their loved ones, but they can't interact with them in any way. And I think that's a lot of what tortures them.
+Yeah, but you know, we also tend to believe you know they have a choice on if they want to go or not, and if they choose to stay here, it might end up being the wrong choice because they're forced to just stay and watch their loved ones, but they can't interact with them in any way.
+
+[00:46:50] Art Bell:  
+Mm-hmm.
+
+[00:46:50] Brendan Cook:  
+And I think that's a lot of what tortures them.
 
 [00:46:52] Art Bell:  
 Yeah, of course it would. I mean, watching your wife remarry and
@@ -629,7 +635,13 @@ I also believe that a lot of ghosts that we come in contact with were transient 
 Not going with the program in death.
 
 [00:47:13] Barbara McBeath:  
-That's correct. I think they were kind of loners, very miserable in life. Were seeking vengeance or revenge.
+That's correct. I think they were kind of loners, very miserable in life.
+
+[00:47:20] Art Bell:  
+Hmm.
+
+[00:47:21] Barbara McBeath:  
+Were seeking vengeance or revenge.
 
 [00:47:25] Art Bell:  
 Ah, an interesting point. Now, do you believe that a ghost can, in fact, in some way, seek vengeance?
