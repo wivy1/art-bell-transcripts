@@ -871,7 +871,13 @@ Art, please let me say, I agree with you. This is why I'm willing to even go on 
 They have a group like that, huh?
 
 [01:29:40] Charles Ostman:  
-So I figured if they were willing to use the word in that context, fine. I guess I can get away with it. But here's what I found after having a bit of a chat with Dr. Lee, who is a very nice fellow and extremely pleasant and easy. Sure, he is. Yes. But let me explain what they're doing. They also were using live viral devices for better choice of words, which were mechanically sort of taken apart and reassembled to deliver proteinomic compounds to treat various diseases. They were using these in monkeys, and the monkeys, of course, the disease was cured, but the monkey was also killed. So they thought this might not be such a great way to go. So wisely, and I think this is really a good decision on their part. They decided to stop the viral device process, but they went into a different path, which says we can now use pseudo proteins. That is, there's a type of pseudo polymer-like substance called dendrimers, which, when they're handled correctly, form into helices and other patterns which look very much like DNA, and even have a cadmium binding site and other phenomena.
+So I figured if they were willing to use the word in that context, fine. I guess I can get away with it. But here's what I found out after having a bit of a chat with Dr. Lee, who is a very nice fellow and extremely pleasant and easy to-
+
+[01:29:52] Art Bell:  
+Sure he is. Yes.
+
+[01:29:54] Charles Ostman:  
+But let me explain what they're doing. They also were using live viral devices for better choice of words, which were mechanically sort of taken apart and reassembled to deliver proteinomic compounds to treat various diseases. They were using these in monkeys, and the monkeys, of course, the disease was cured, but the monkey was also killed. So they thought this might not be such a great way to go. So wisely, and I think this is really a good decision on their part. They decided to stop the viral device process, but they went into a different path, which says we can now use pseudo proteins. That is, there's a type of pseudo polymer-like substance called dendrimers, which, when they're handled correctly, form into helices and other patterns which look very much like DNA, and even have a cadmium binding site and other phenomena.
 
 [01:30:43] Art Bell:  
 People don't understand what you're saying.

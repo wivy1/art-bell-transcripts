@@ -917,19 +917,55 @@ The Schumann theory, to me, is the Schumann theory. It's an interesting theory, 
 Yeah, one way of measuring something.
 
 [01:11:07] Robert Ghost Wolf:  
-It's one way of measuring something, but if we one was to really want to go into understanding Earth frequency, I would suggest that they read the books on the Mayan prophecies by José Argüelles, or and they would get into understanding the work of Nikola Tesla,
+It's one way of measuring something.
+
+[01:11:09] Art Bell:  
+Right.
+
+[01:11:09] Robert Ghost Wolf:  
+But if we- one was to really want to go into understanding Earth frequency, I would suggest that they read the books on the Mayan prophecies by José Argüelles, or and they would get into understanding the work of Nikola Tesla,
 
 [01:11:25] Art Bell:  
 Right?
 
 [01:11:25] Robert Ghost Wolf:  
-Because he actually worked with the frequencies. He understood the frequencies. He made it work. He turned around and produced electricity from the ground, understanding how it worked. That's right. And many of the principles of the physics that's used in HAARP today are programs that were initiated by Tesla, and we find that the Earth frequency is actually somewhere around 10,000 to 12,000 hertz. When Tesla worked with energy, he worked above 400 hertz, so it would not have harm to human beings and to other living beings on the planet, he tried to explain this as a warning when they were doing the Philadelphia Experiment, saying you can't do this with a 60 hertz power generator. You're going to create too low a frequency. You're going to have grotesque things occur.
+Because he actually worked with the frequencies. He understood the frequencies. He made it work. He turned around and produced electricity from the ground,
+
+[01:11:35] Art Bell:  
+That's right.
+
+[01:11:35] Robert Ghost Wolf:  
+Understanding how it worked.
+
+[01:11:36] Art Bell:  
+That's correct.
+
+[01:11:37] Robert Ghost Wolf:  
+And many of the principles of the physics that's used in HAARP today are programs that were initiated by Tesla, and we find that the Earth frequency is actually somewhere around 10,000 to 12,000 hertz. When Tesla worked with energy, he worked above 400 hertz, so it would not have harm to human beings and to other living beings on the planet, he tried to explain this as a warning when they were doing the Philadelphia Experiment, saying you can't do this with a 60 hertz power generator. You're going to create too low a frequency. You're going to have grotesque things occur.
 
 [01:12:15] Art Bell:  
 They did,
 
 [01:12:16] Robert Ghost Wolf:  
-And they did. But so no, I'm not talking about that Schumann theory. You're talking about if we go to The Mayan Factor. Excuse me, that's the name of a book. The Mayans talk about that the Earth frequency is eight. They keep referring to it being eight. Eight. Okay, whatever that means, and that we will speed up that frequency will intensify, and I think that we have a lot of signs today of things speeding up.
+And they did. But so no, I'm not talking about-
+
+[01:12:21] Art Bell:  
+That.
+
+[01:12:21] Robert Ghost Wolf:  
+Schumann theory.
+
+[01:12:22] Art Bell:  
+You're talking about-
+
+[01:12:22] Robert Ghost Wolf:  
+If we go to The Mayan Factor. Excuse me, that's the name of a book. The Mayans talk about that the Earth frequency is eight. They keep referring to it being eight.
+
+[01:12:35] Art Bell:  
+Eight.
+
+[01:12:35] Robert Ghost Wolf:  
+Okay, whatever that means, and that we will speed up that frequency will intensify, and I think that we have a lot of signs today of things speeding up.
 
 [01:12:49] Art Bell:  
 No kidding.
@@ -947,7 +983,13 @@ Back and forth, and it's a continuous thing. It's constantly changing. They've c
 Again, we were talking about that last night scientifically, though, that a lot of what are regarded as constants by science are not constants at all are now being found not to be constants at all because they're changing.
 
 [01:13:39] Robert Ghost Wolf:  
-Yes, yes, absolutely. And I thought it was an interesting thing that you and Richard brought up about. It was good to hear someone actually say, from a scientific neighborhood, that the sun had to do with hyperdimensional physics. Yep. And like, hooray, we're finally getting people to realize it. And we're dealing with the fact that the sun is affected by planets. The planets affect the sun, not the other way around, because the sun really has a very small degree, maybe 1%, and then the planets are the other 99%. We are going through shifts right now in our solar system, where the planets are realigning, where the whole galaxy is literally realigning itself and changing positions. And that, based on what was said last night, now here from another perspective, you're going to see a lot of chaos between now and August.
+Yes, yes, absolutely. And I thought it was an interesting thing that you and Richard brought up about. It was good to hear someone actually say, from a scientific neighborhood, that the sun had to do with hyperdimensional physics.
+
+[01:13:56] Art Bell:  
+Yep.
+
+[01:13:56] Robert Ghost Wolf:  
+And like, hooray, we're finally getting people to realize it. And we're dealing with the fact that the sun is affected by planets. The planets affect the sun, not the other way around, because the sun really has a very small degree, maybe 1%, and then the planets are the other 99%. We are going through shifts right now in our solar system, where the planets are realigning, where the whole galaxy is literally realigning itself and changing positions. And that, based on what was said last night, now here from another perspective, you're going to see a lot of chaos between now and August.
 
 [01:14:37] Art Bell:  
 Now August

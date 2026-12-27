@@ -2270,7 +2270,13 @@ You don't have to answer that.
 I don't mind. I'm Jewish.
 
 [02:38:22] Caller 12 (Dave):  
-Oh, I see. Okay, okay. Next. I was wondering, has there been any? Has there ever been any kind of attempt to send a radio signal, a beam out into space using like a tachyon, you know, a tachyon pulse type source?
+Oh, I see. Okay, okay. Next. I was wondering, has there been any? Has there ever been any kind of attempt to send a radio signal, a beam out into space using like a tachyon, you know,
+
+[02:38:48] Seth Shostak:  
+Yeah.
+
+[02:38:48] Caller 12 (Dave):  
+A tachyon pulse type source?
 
 [02:38:50] Seth Shostak:  
 Well, Dave, you know, tachyons were sort of hypothesized. Tachyons, for those who don't know, is a kind of particle that would go faster than light. So they would be great if you could find those guys and somehow harness them for transmitting messages, the trouble with tachyons is, as far as I know, nobody's ever found a tachyon. So,

@@ -2572,13 +2572,31 @@ Neither would I. Be doggone too. No, I wouldn't move into a place like that at a
 West of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
 [02:13:08] Caller 13:  
-Good morning, Father. I have something that has been bothering me for about a month and a half now. Yes, sir. And it occurred when I was in bed, laying on my side.
+Good morning, Father. I have something that has been bothering me for about a month and a half now.
+
+[02:13:15] Malachi Martin:  
+Yes, sir.
+
+[02:13:16] Caller 13:  
+And it occurred when I was in bed, laying on my side.
 
 [02:13:20] Malachi Martin:  
 Yes.
 
 [02:13:20] Caller 13:  
-And I was tapped on the shoulder. Yes. And I turned my head up towards the over towards the bottom of the bed, and there was a big, dark entity there. Yes. And he was grabbing me at my feet and trying to pull me.
+And I was tapped on the shoulder.
+
+[02:13:23] Malachi Martin:  
+Yes.
+
+[02:13:24] Caller 13:  
+And I turned my head up towards the- over towards the bottom of the bed, and there was a big, dark entity there.
+
+[02:13:32] Malachi Martin:  
+Yes.
+
+[02:13:33] Caller 13:  
+And he was grabbing me at my feet and trying to pull me.
 
 [02:13:37] Malachi Martin:  
 Is this the first time this happened to you?
@@ -2614,7 +2632,13 @@ No, I was not.
 No, I'm sure you weren't. I say that. I don't think you were. You sound very sober in mind. I mean, in judgment. Then this is what we call an obsessional harassment. It's probably a great mercy that it's done to you, because it may wake your soul to worship God.
 
 [02:14:28] Caller 13:  
-I do believe in Jesus Christ, and good, but this has been extremely bothersome of myself.
+I do believe in Jesus Christ, and-
+
+[02:14:31] Malachi Martin:  
+Good.
+
+[02:14:33] Caller 13:  
+But this has been extremely bothersome of myself.
 
 [02:14:38] Malachi Martin:  
 Should be. I'll tell you. Have you got a pencil?
@@ -2641,28 +2665,49 @@ And in the name of Jesus who saved me, I exorcise you. Now, drop all fear. You h
 Thank you. Thank you.
 
 [02:15:18] Malachi Martin:  
-Repeat those words in its eye.
+Repeat those words in its eye. Okay?
 
-[02:15:23] Caller 13:  
-Okay. Thank you very much, Father. God bless.
+[02:15:26] Caller 13:  
+Thank you very much, Father.
+
+[02:15:28] Malachi Martin:  
+God bless.
 
 [02:15:28] Art Bell:  
-Good luck. First-time caller line, you're on the air with Father Malachi Martin. Hello. Hello. Hello.
+Good luck. First-time caller line, you're on the air with Father Malachi Martin. Hello.
+
+[02:15:35] Caller 14:  
+Hello?
+
+[02:15:36] Art Bell:  
+Hello.
 
 [02:15:36] Caller 14:  
 I'd like to know if I could talk to just leave Father Malachi my number to call me, toll-free, off the air.
 
 [02:15:46] Art Bell:  
-No, I have no way of doing that, sir. I'm here all by myself, and there is no producer to sit here and take a number. I just a one-man band show here, so I can't do that. But you can write to the father.
+No, I have no way of doing that, sir. I'm here all by myself, and there is no producer to sit here and take a number.
+
+[02:15:54] Caller 14:  
+Mm.
+
+[02:15:54] Art Bell:  
+I just a one-man band show here, so I can't do that. But you can write to the father.
 
 [02:15:58] Caller 14:  
 Yeah.
 
 [02:16:00] Art Bell:  
-Okay. Okay. That's what you're going to have to do. Thank you. Wildcard line, you're on the air with Father Malachi Martin.
+Okay?
+
+[02:16:01] Caller 14:  
+Okay.
+
+[02:16:02] Art Bell:  
+That's what you're going to have to do. Thank you. Wildcard line, you're on the air with Father Malachi Martin. Good morning.
 
 [02:16:08] Caller 15:  
-Good morning. Good morning. Morning show, Art. Nice to see you, Father Malachi.
+Good morning. Morning show, Art. Nice to see you, Father Malachi.
 
 [02:16:12] Malachi Martin:  
 Thank you.
@@ -2710,10 +2755,10 @@ Yeah, he yeah he had to reset the whole darn thing. It went awry.
 I have I'm again just sort of a reference to what we've been discussing all night, brushing up against it again. But it looks to me like the fingers get near the same button again.
 
 [02:18:05] Malachi Martin:  
-Yeah, they do. They do.
+Yeah, they do. They do. They do.
 
-[02:18:06] Art Bell:  
-They do. These are the Rockies. You're on the air with Father Malachi Martin. Hello.
+[02:18:08] Art Bell:  
+East of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
 [02:18:11] Caller 16:  
 Ah, yes, Father. I have a question for you.
@@ -2722,19 +2767,91 @@ Ah, yes, Father. I have a question for you.
 Yes, sir.
 
 [02:18:15] Caller 16:  
-In college, a friend of mine and I befriended a third guy in one of our classes, and we became friends. And he revealed to us at a later time that he was dealing in the black arts. Uh huh. And because of this, the friendship broke off.
+In college, a friend of mine and I befriended a third guy
+
+[02:18:22] Malachi Martin:  
+Mm.
+
+[02:18:22] Caller 16:  
+In one of our classes,
+
+[02:18:24] Malachi Martin:  
+Mm-hmm.
+
+[02:18:24] Caller 16:  
+And we became friends. And he revealed to us at a later time that he was dealing in the black arts.
+
+[02:18:33] Malachi Martin:  
+Uh huh.
+
+[02:18:33] Caller 16:  
+And-
+
+[02:18:35] Malachi Martin:  
+Mm.
+
+[02:18:35] Caller 16:  
+Because of this, the friendship broke off.
 
 [02:18:37] Malachi Martin:  
-Did you deal in this?
+Yeah. Did you deal in this?
 
 [02:18:40] Caller 16:  
-No, no, I didn't. But we had some carryover, if you will. We were visited by things that weren't very pretty, and
+No, no, I didn't.
+
+[02:18:41] Malachi Martin:  
+Good.
+
+[02:18:42] Caller 16:  
+But we had some carryover, if you will.
+
+[02:18:45] Malachi Martin:  
+Yes.
+
+[02:18:45] Caller 16:  
+We were visited by things that weren't very pretty, and
 
 [02:18:48] Malachi Martin:  
 That's right, you. There was infection. We call that infection.
 
 [02:18:54] Caller 16:  
-Okay. Well, that we had, and we dealt with it, and we confronted him about it, and he didn't believe that it was possible. He thought he was in control of these demons and such. That's the usual procedure, right? We tried to convince him to get out of it, and he believes that he can't, and he believes that there's a hell waiting for him, and that there's sort of at this point nothing he can do about it. Now we don't have communication. Excuse me. That's not true. Well, I don't believe so either. Yeah. But we don't have communication with him anymore. Our Lord, but pray for him. Yes, is there? I do that. Is there anything specific I can do?
+Okay. Well, that we had, and we dealt with it, and we confronted him about it, and he didn't believe that it was possible. He thought he was in control of these demons and such.
+
+[02:19:05] Malachi Martin:  
+That's the usual persuasion.
+
+[02:19:06] Caller 16:  
+Right. We tried to convince him to get out of it, and he believes that he can't, and he believes that there's a hell waiting for him, and that there's sort of at this point nothing he can do about it. Now we don't have commu-
+
+[02:19:23] Malachi Martin:  
+That's not true.
+
+[02:19:24] Caller 16:  
+Excuse me?
+
+[02:19:25] Malachi Martin:  
+That's not true.
+
+[02:19:26] Caller 16:  
+Well, I don't believe so either.
+
+[02:19:27] Malachi Martin:  
+Yeah.
+
+[02:19:28] Caller 16:  
+But we don't have communication with him anymore.
+
+[02:19:31] Malachi Martin:  
+Our Lord.
+
+[02:19:32] Caller 16:  
+But-
+
+[02:19:33] Malachi Martin:  
+Pray for him.
+
+[02:19:34] Caller 16:  
+Yes, is there- I do that. Is there anything specific I can do?
 
 [02:19:41] Malachi Martin:  
 Beyond reaching him and getting him to go and see somebody in authority who can influence, help him, deliver him, heal him. No, except prayer.
@@ -2761,10 +2878,28 @@ But throw in a little fasting, and penance.
 Fasting and penance. Okay.
 
 [02:20:03] Malachi Martin:  
-Yeah. Throw in a little of that, on the Lord. Okay. For His sake, try and get to him, though.
+Yeah. Throw in a little of that, on the Lord.
 
-[02:20:09] Art Bell:  
-All right. All right. All right. Thank you. You take care. Here's your brother.
+[02:20:07] Caller 16:  
+Okay.
+
+[02:20:07] Malachi Martin:  
+For His sake, try and get to him, though.
+
+[02:20:09] Caller 16:  
+All right.
+
+[02:20:11] Art Bell:  
+All right?
+
+[02:20:11] Caller 16:  
+All right. Thank you.
+
+[02:20:12] Art Bell:  
+You take care.
+
+[02:20:13] Malachi Martin:  
+He is your brother.
 
 [02:20:14] Art Bell:  
 West of the Rockies, you're on the air with Father Malachi Martin, and not a lot of time left.
