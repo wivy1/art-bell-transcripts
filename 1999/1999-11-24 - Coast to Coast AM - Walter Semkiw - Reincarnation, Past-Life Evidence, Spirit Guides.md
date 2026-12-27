@@ -460,7 +460,13 @@ Right.
 And it happened to me again on the with the lights on the other side as I'm approaching it. Just one light burns out. Okay.
 
 [00:37:28] Art Bell:  
-Well, now let me tell you something. Some of these lights have. Was this this was during what dusk or dawn?
+Well, now let me tell you something.
+
+[00:37:30] Caller 5 (Roger):  
+Uh-huh.
+
+[00:37:30] Art Bell:  
+Some of these lights have- Was this- This was during what, dusk or dawn?
 
 [00:37:37] Caller 5 (Roger):  
 Middle of the night, like
@@ -468,19 +474,34 @@ Middle of the night, like
 [00:37:38] Art Bell:  
 Middle of the night.
 
-Some of these lights have sensors on them, so that when the sun comes up, they automatically go off. And it may be they were oversensitized, and your headlights turn them off.
+Some of these lights have sensors on them,
+
+[00:37:42] Caller 5 (Roger):  
+Uh-huh.
+
+[00:37:43] Art Bell:  
+So that when the sun comes up, they automatically go off.
+
+[00:37:47] Caller 5 (Roger):  
+Uh-huh.
+
+[00:37:47] Art Bell:  
+And it may be they were oversensitized, and your headlights turn them off.
 
 [00:37:52] Caller 5 (Roger):  
 Okay.
 
 [00:37:52] Art Bell:  
-That's possible. The other possibility is you have a very magnetic personality.
+That's possible.
 
-[00:37:57] Art Bell:  
-Who knows?
+[00:37:54] Caller 5 (Roger):  
+That is possible.
 
-[00:37:58] Caller 5 (Roger):  
-But this happened to me also one night after work. I went to pick my children up in Emporia, and I was taking a different route home, and it happened to me again. Now this was kind of interesting because I never told my wife about this. Okay, we got two different cars, two car family, and one night we had some friends over, and their families and stuff. We're you know sitting around having some you know cocktails, whatever. And I told one of my best friends about this, and there was you know mixed company here with us. And I told him all about this, and I was like, you know, what do you think the odds of this happening are?
+[00:37:54] Art Bell:  
+The other possibility is you have a very magnetic personality.
+
+[00:37:57] Caller 5 (Roger):  
+That, I- Who knows? But this happened to me also one night after work. I went to pick my children up in Peoria, and I was taking a different route home, and it happened to me again. Now this was kind of interesting because I never told my wife about this. Okay, we got two different cars, two car family, and one night we had some friends over, and their families and stuff. We're you know sitting around having some you know cocktails, whatever. And I told one of my best friends about this, and there was you know mixed company here with us. And I told him all about this, and I was like, you know, what do you think the odds of this happening are?
 
 You know, yeah, it's going to be.
 
@@ -500,13 +521,25 @@ No,
 I was going to say, don't get anywhere near me.
 
 [00:38:46] Caller 5 (Roger):  
-Yeah, I'm telling you. But as I'm telling my friends about this, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, "Yeah, what do you think the odds are of that?" Blah blah. And my wife says, "You got to be kidding me!" And I was like, "No, why?" She goes, "It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
+Yeah, I'm telling you.
+
+[00:38:49] Art Bell:  
+Mm-hmm.
+
+[00:38:50] Caller 5 (Roger):  
+But as I'm telling my friends about this, my wife has a couple paper routes she does in the morning. Okay, that she took over for the kids. That now they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, "Yeah, what do you think the odds are of that?" Blah blah. And my wife says, "You got to be kidding me!" And I was like, "No, why?" She goes, "It happens to me in the temple and the paper route all the time in town." The regular street lights in our small town of Chillicothe,
+
+[00:39:25] Art Bell:  
+Perhaps-
+
+[00:39:25] Caller 5 (Roger):  
+Population six thousand.
 
 [00:39:26] Art Bell:  
-It's in the blood.
+Perhaps it's in the blood.
 
 [00:39:29] Caller 5 (Roger):  
-I don't know what it is, and it just kind of made me think. And what the first thing that came to my mind was the book I was called the day after Roswell.
+I don't know what it is, and it just kind of made me think. And what the first thing that came to my mind was the book I- was called The Day After Roswell.
 
 [00:39:40] Art Bell:  
 Yes,
@@ -518,22 +551,19 @@ I was thinking about this, and I was thinking, my gosh, you know the stickers th
 Well. That is weird. I thank you. I've also heard stories of people walking down the street and simply walking by lights and having them go off. Now, who could explain that? East of the Rockies, you're on the air. Good morning.
 
 [00:40:12] Caller 6 (Joe):  
-All right. How are you?
+Art, how are you?
 
 [00:40:13] Art Bell:  
-Fine. Where Where are you?
+Fine. Where are you?
 
 [00:40:15] Caller 6 (Joe):  
 Let me turn down the radio. I had to run over here and get it real quick.
 
-[00:40:17] Caller 6 (Joe):  
+[00:40:17] Art Bell:  
 Yes.
 
-[00:40:18] Art Bell:  
-Oh, boy.
-
 [00:40:18] Caller 6 (Joe):  
-Joe from Boston. Haven't talked to you for a long time.
+Oh, boy. Joe from Boston. Haven't talked to you for a long time.
 
 [00:40:21] Art Bell:  
 Hi, Joe.

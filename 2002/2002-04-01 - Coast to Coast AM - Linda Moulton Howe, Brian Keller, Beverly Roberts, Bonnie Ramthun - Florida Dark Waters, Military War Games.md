@@ -566,13 +566,25 @@ Yes.
 You would see all these tendrils, and it would look like this big hand coming over, and we called it the hand of God. It was over when you saw that. Oh, you know, send the vice president to South America because there's not going to be anything living here bigger than a cockroach.
 
 [00:56:18] Art Bell:  
-In most cases, then that scene with all those tendrils, that was the end of it all. In other words, it inevitably, almost always, resulted in both sides launching everything they had.
+In most cases, then that scene with all those tendrils, that was the end of it all. In other words, it inevitably, almost always, resulted in both sides launching everything they had, ultimately?
 
 [00:56:33] Bonnie Ramthun:  
-Ultimately, just like in the movie War Games, and then but we would battle to the very end. We would try and shoot down everything we could so that there would be some potential for life on Earth. I think it was War Games.
+Mm-hmm. Just like in the movie WarGames. And then... But we would battle to the very end. We would try and shoot down everything we could so that there would be some potential for life on Earth. I hated those war games, Art.
+
+[00:56:45] Art Bell:  
+Well, there we-
+
+[00:56:47] Bonnie Ramthun:  
+Ugh.
 
 [00:56:47] Art Bell:  
-There we probably get into some national security issues because what we have in space right now, I think, probably. We don't know everything we have in space right now. And do we have weapons there? Do we have what we're going to call defensive weapons in space right now?
+We probably get into some national security issues because what we have in space right now-
+
+[00:56:56] Bonnie Ramthun:  
+Mm-hmm.
+
+[00:56:57] Art Bell:  
+I think probably we don't know everything we have in space right now. And do we have weapons there? Do we have what we're going to call defensive weapons in space right now?
 
 [00:57:12] Bonnie Ramthun:  
 Well, I played war games where we had brilliant pebbles. That was what we called them.
@@ -581,10 +593,28 @@ Well, I played war games where we had brilliant pebbles. That was what we called
 Oh yes.
 
 [00:57:17] Bonnie Ramthun:  
-They're basically like rocks. They're rocks. BBs, not rocks.
+They're basically like-
+
+[00:57:18] Art Bell:  
+Rocks.
+
+[00:57:19] Bonnie Ramthun:  
+They're rocks.
+
+[00:57:19] Art Bell:  
+BBs.
+
+[00:57:19] Bonnie Ramthun:  
+They're big smart rocks.
 
 [00:57:21] Art Bell:  
-BBs. Those would be weapons that simply sort of spread out like a shotgun shell and physically actually destroy whatever is coming in, right?
+Yeah, BBs.
+
+[00:57:21] Bonnie Ramthun:  
+Mm-hmm.
+
+[00:57:23] Art Bell:  
+Those would be weapons that simply sort of spread out like a shotgun shell and physically actually destroy whatever is coming in, right?
 
 [00:57:33] Bonnie Ramthun:  
 Right. And the whole idea of a brilliant pebble in space is that you want to shoot down a missile coming out in its country of origin. For example, if you shoot down a nuclear missile heading towards the United States and you hit it off the coast of the United States, or you hit it over the United States, it won't go off. You're not going to have a nuclear bomb because a nuclear device does not go off unless everything works perfectly.
