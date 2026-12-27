@@ -1698,10 +1698,16 @@ And even more frustrating when we count on certain things that we take for grant
 Right, right. On the toll-free line, you're on the air with Doctor Turner. Good evening.
 
 [01:54:38] Caller 18:  
-Hi. Hello.
+Hi.
+
+[01:54:39] Art Bell:  
+Hello.
+
+[01:54:40] Caller 18:  
+Up in Anchorage.
 
 [01:54:41] Art Bell:  
-Up in Anchorage. Anchorage, Alaska. Yes.
+Anchorage, Alaska. Yes.
 
 [01:54:42] Caller 18:  
 Yeah, I'm pretty sure that what they're actually doing is taking samples and maybe growing their own species cloning. What do you think about that?

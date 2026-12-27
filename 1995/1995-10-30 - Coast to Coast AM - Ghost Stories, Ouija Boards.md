@@ -2607,10 +2607,16 @@ It's great to be here. I've been enjoying your ghost stories, and it's one of th
 What station are you managing to get us on?
 
 [02:37:43] Caller 26:  
-WOKV. WOKV.
+WOKV.
 
 [02:37:45] Art Bell:  
-Mm-hmm. All right.
+WOKV.
+
+[02:37:46] Caller 26:  
+Mm-hmm.
+
+[02:37:47] Art Bell:  
+All right.
 
 [02:37:48] Caller 26:  
 And just like I said, I've been enjoying your ghost stories and everything. And then after hearing about that great icebreaker you were on, I was an ASM stationed in the Gulf of Mexico out of Houston.

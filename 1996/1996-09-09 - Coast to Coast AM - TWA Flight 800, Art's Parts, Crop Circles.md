@@ -1539,7 +1539,13 @@ Well a lot of people have run stories, sir, but I've seen no absolute evidence n
 No, and you're not going to see an admission of guilt.
 
 [01:36:57] Art Bell:  
-All right, well then I don't, you know, I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flipping about it, and I hope to hell it's not true. First-time caller line, you're on the air. Art. Yes, sir.
+All right, well then I don't, you know, I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flipping about it, and I hope to hell it's not true. First-time caller line, you're on the air.
+
+[01:37:45] Caller 20:  
+Art?
+
+[01:37:46] Art Bell:  
+Yes, sir.
 
 [01:37:46] Caller 20:  
 I'm a truck driver in Greenville, South Carolina.
@@ -1551,7 +1557,19 @@ Yes, sir.
 And once in a while, I'm able to pick up your program, and I enjoy it very much. And I wanted to get more information about Major Ed Dames and Courtney Brown, the name of Courtney Brown's book,
 
 [01:38:06] Art Bell:  
-Cosmic Voyage. Cosmic Voyage. I'm probably going to have Courtney Brown on because Major Dames said a few things about Courtney, not not awful, but not totally favorable, and so I thought I'd give Courtney an opportunity to respond. But you know, it'd really be cool to have Courtney Brown and Ed Dames on together. Now, would that be cool or what? Yes, it would. Probably won't happen though.
+Cosmic Voyage.
+
+[01:38:07] Caller 20:  
+Cosmic Voyage.
+
+[01:38:08] Art Bell:  
+I'm probably going to have Courtney Brown on because Major Dames said a few things about Courtney, not not awful, but not totally favorable, and so I thought I'd give Courtney an opportunity to respond. But you know, it'd really be cool to have Courtney Brown and Ed Dames on together. Now, would that be cool or what?
+
+[01:38:25] Caller 20:  
+Yes, it would.
+
+[01:38:27] Art Bell:  
+Probably won't happen though.
 
 [01:38:28] Caller 20:  
 One of the big reasons that I enjoy your the things that you're talking about is 12 years ago I had a couple heart attacks and followed by bypass surgery, and I had I've had out-of-body experiences, near-death experiences, and then recently in the last last six months I got interested in reading the Celestine Prophecy and the 10th Insight by Redfield.

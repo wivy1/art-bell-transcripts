@@ -210,22 +210,43 @@ Say, Mister Bell, would somebody kindly explain to the American people that the 
 Well, I'm not sure how a- Explain to me how a tax hike is going to be funneled To the American worker through the unions or not?
 
 [00:29:27] Caller 4 (Ben):  
-It's not the American workers. It's our civil servants out there. All our, all our unions are civil servant unions, and they are. This is how your, your.
+It's not the American workers. It's our civil servants out there. All our, all our unions are civil servant unions, and-
+
+[00:29:36] Art Bell:  
+They are?
+
+[00:29:37] Caller 4 (Ben):  
+This is how your, your-
 
 [00:29:40] Art Bell:  
 The Auto Workers Union?
 
 [00:29:41] Caller 4 (Ben):  
-No, no. You're forgetting that a lot of the union support now comes from. It does. Civil servants. It
+No.
+
+[00:29:42] Art Bell:  
+No?
+
+[00:29:42] Caller 4 (Ben):  
+You're forgetting that a lot of the union support now comes from-
+
+[00:29:46] Art Bell:  
+It does.
+
+[00:29:47] Caller 4 (Ben):  
+Our civil servants that are in-
 
 [00:29:48] Art Bell:  
-Does because well, it does because they're the ones left now. Unions have been on the decline in the private sector.
+It does because- yeah, well, it does because they're the ones left now. Unions have been on the decline in the private sector.
 
 [00:29:53] Caller 4 (Ben):  
-Right,
+Right.
+
+[00:29:54] Art Bell:  
+And so you're-
 
 [00:29:54] Caller 4 (Ben):  
-And so the public sector is out there with their hand out, and that's why they're supporting Clinton.
+But the public sector is out there with their hand out, and that's why they're supporting Clinton.
 
 [00:29:57] Art Bell:  
 I see. You think-
@@ -2045,7 +2066,13 @@ But about this guy that what was his name? That would have built the time machin
 Oh, that's Madman Marcum. No, we're talking about him now.
 
 [02:16:16] Caller 27:  
-Well, if he's gone to some place, yes. Do you think maybe we could send him a message somehow?
+Well, if he's gone to some place-
+
+[02:16:18] Art Bell:  
+Yes.
+
+[02:16:18] Caller 27:  
+Don't you think maybe we could send him a message somehow?
 
 [02:16:22] Art Bell:  
 Well,
@@ -2060,13 +2087,19 @@ What would you say to him?
 I'd say, hey, give us a sign. Write to us.
 
 [02:16:36] Art Bell:  
-Yeah, but we could take we could do
+Yeah, but we could take- we could do-
 
 [02:16:38] Caller 27:  
-message to us.
+Some message to us.
 
 [02:16:38] Art Bell:  
-could take anything as a sign. You've got to be specific so that we'd understand it when we see it.
+We could take anything as a sign.
+
+[02:16:41] Caller 27:  
+Mm-hmm.
+
+[02:16:41] Art Bell:  
+You've got to be specific so that we'd understand it when we see it.
 
 [02:16:45] Caller 27:  
 Well, tell us where you ended up. Some kind of proof that you actually made it. Some kind of a message that was sent on a certain date. You know, you know, postmarked or something. You know, certified mail.
@@ -2492,10 +2525,22 @@ I understand.
 But I thought it was imperative I talk to you tonight.
 
 [02:36:53] Art Bell:  
-Okay. You
+Okay.
 
 [02:36:53] Caller 34 (Terry):  
-Made a comment there when you came out at two o'clock that you thought it almost appeared that they were throwing the election. Yeah, they are. The reason why I've stayed up this late to call you is, it's funny. I was going to get a hold of you within the next couple months. I got a book coming out. I hope it'll be out by the spring, but I might be a little ahead of myself on that. I've been working on it since '83, and I'll show you exactly how they've been blowing them all along. In other words, Bush blew his.
+You made a comment there when you came out at two o'clock that you thought it almost appeared that they were throwing the election.
+
+[02:37:01] Art Bell:  
+Yeah.
+
+[02:37:02] Caller 34 (Terry):  
+They are. The reason why I've stayed up this late to call you is, it's funny. I was going to get a hold of you within the next couple months. I got a book coming out. I hope it'll be out by the spring, but I might be a little ahead of myself on that. I've been working on it since '83, and I'll show you exactly how they've been blowing them all along.
+
+[02:37:26] Art Bell:  
+Okay.
+
+[02:37:26] Caller 34 (Terry):  
+In other words, Bush blew his.
 
 [02:37:29] Art Bell:  
 What is the name? Yeah, I always thought that myself. What is the name of your book going to be?
