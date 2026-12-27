@@ -428,9 +428,6 @@ Yeah, well, well, you'd be surprised. But anyway, I kept feeling this prodding t
 [00:42:59] Art Bell:  
 All right, in fact, you can't be right now because this hour has ended, my dear. So thank you very, very much for the call. And who knows? It could be the beginning of tribulation. It could perhaps be just a little hiccup. But whatever it is, it's real. And like the first flutterings of a new life within, also a definition offered for the quickening. It's definitely going on. We'll be right back.
 
-[00:43:32] Unknown Speaker 1:  
-I've
-
 [00:44:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
@@ -1437,9 +1434,6 @@ That's right. I think they do, but it's a safe way to be frightened. But you kno
 [01:47:18] Art Bell:  
 Well, well, sure. Doctor, hold on. We'll be right back. Doctor Tess Gerritsen is my guest. I'm Art Bell.
 
-[01:49:28] Unknown Speaker 2:  
-Let
-
 [01:49:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
@@ -1666,7 +1660,7 @@ Oh, wow! All right. You also write about cannibalism. How do you get to that? Th
 [02:03:18] Tess Gerritsen:  
 Yes. Well, that that came about because I was working on a book about mad cow disease.
 
-[02:03:23] Unknown Speaker 3:  
+[02:03:23] Art Bell:  
 Uh huh.
 
 [02:03:24] Tess Gerritsen:  
@@ -1712,9 +1706,15 @@ But I believe we've already had maybe three cases just in this area.
 Oh.
 
 [02:05:42] Tess Gerritsen:  
-Of yeah middle-aged people who we don't really know what the source is. I'm thinking and I'm hoping it's because they it's something simple like they ate they ate deer meat because we know that a form of mad cow disease is I mean it's present in the elk population right and also in deer population.
+Of yeah middle-aged people who we don't really know what the source is. I'm thinking and I'm hoping it's because they it's something simple like they ate they ate deer meat because we know that a form of mad cow disease is I mean it's present in the elk population.
 
-[02:06:00] Unknown Speaker 3:  
+[02:05:58] Art Bell:  
+Right.
+
+[02:05:59] Tess Gerritsen:  
+And also in deer population.
+
+[02:06:00] Art Bell:  
 Right,
 
 [02:06:01] Tess Gerritsen:  
@@ -1843,17 +1843,23 @@ Indeed, and my guest, Dr. Tess Gerritsen. You know, as a child, she dissected sn
 [02:13:46] Tess Gerritsen:  
 I must be a guy in disguise. No, I think I you know there are a lot of things that I'm interested in that I think go across sex lines. I'm just a curious person, and I have always wanted to look under the rock. I think I'm always looking for the bugs under the rock.
 
-[02:14:02] Unknown Speaker 3:  
+[02:14:02] Art Bell:  
 Yeah.
 
 [02:14:02] Tess Gerritsen:  
 And my goal when I wrote Gravity was to write a book in which, you know, where a NASA engineer would pick it up and not find anything wrong with it.
 
-[02:14:11] Unknown Speaker 3:  
+[02:14:11] Art Bell:  
 Right.
 
 [02:14:11] Tess Gerritsen:  
-That was a pretty, pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, "What does this mean?" And he said, "Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
+That was a pretty, pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency.
+
+[02:14:24] Art Bell:  
+Right.
+
+[02:14:24] Tess Gerritsen:  
+Because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, "What does this mean?" And he said, "Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
 
 [02:14:38] Art Bell:  
 So wait a minute. You got a pretty high level of cooperation then, in the end, huh?

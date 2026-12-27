@@ -11,16 +11,25 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Not long ago, the nation was shocked. Nightline ran a story, did a show, and said, "Guess what, folks? For the last 20 years, the U.S. government has had an ongoing program of remote viewing, and as best they could in that limited amount of time, they tried to describe what remote viewing was." The nation kind of went, "What?" Since then, we have been pursuing the topic. Tonight may be the biggest program in that regard yet. Before I begin telling you a little bit about these men, let me tell you they've got websites. And right now, if you go to my website and you click on the scheduled guests area, or go to the scheduled guests area, click on Lyn Buchanan's controlled remote viewing site, it will take you to a place where you can see any of the associated websites. And there's a lot to look at. There's a lot to look at. So you might want to go up to my website and again go down to scheduled guests and click on Lyn Buchanan, and that'll take you wherever you want to go. My website, of course, is `www.artbell.com`. `space.com` Now Lyn Buchanan. He was a remote viewer for Project Stargate from 1984 through early 92. While part of military intelligence for the U.S. Army, he functioned as a viewer, a viewing instructor for new personnel, and a viewer profile database manager, as well as other miscellaneous duties. When he retired from the Army, remote viewing was still classified. After retirement from military service in 1992, he founded the AWP to assist civilian intelligence, police, FBI, and so forth, in locating missing children, and founded PSI to develop solutions for intelligence-related data analysis. Prior to the facts about Project Stargate being declassified, he trained only those people who were in a position to know about that technology. McMoneagle was born January 10, 1946, in Miami, Florida. He voluntarily joined the U.S. Army, and was recruited by the Army Security Agency for classified assignments. He too eventually eventuated to Project Stargate. While there, he earned a Legion of Merit for providing critical intelligence. Reported that the highest echelons of our military and government, including such national-level agencies as the Joint Chiefs of Staff, DIA, NSA, CIA, and the Secret Service, producing crucial and vital intelligence unavailable from any other source. When he retired in 1984, he maintained his association with Stargate in general, the program, through his own company, Intuitive Intelligence Applications. And now, Paul Smith, Paul served in the Fort Meade Remote Viewing Program, Stargate, September of '83 to August of 1990, and was trained in CRV by Ingo Swann, primary author of the government CRV training manual. He also served as theory instructor for new CRV trainees, besides performing a thousand plus training and operational RV sessions during his Army career. A thousand. When he retired from the Army, after many assignments, including Arabic linguist, intel officer for a special forces unit, intel officer with the 101st Airborne Division during the Gulf War, and Intelligence and Security Division Chief for the Military District of Washington, Paul has been accepted into a Ph.D. program in philosophy, and works as a freelance R.V.er and consultant. He recently opened Remote Viewing Instructional Services Inc., offering C.R.V. training courses. So we have, well, I guess what we have here is three spooks. Is that about right, guys?
 
 [00:08:45] Lyn Buchanan:  
-I guess you can say that...
+I guess you could say so.
 
-[00:08:47] Unknown Speaker 1:  
+[00:08:47] Paul H. Smith:  
 In both senses of the word.
 
+[00:08:50] Joseph McMoneagle:  
+Yeah.
+
 [00:08:50] Art Bell:  
-All right. In order that you know, this is not TV. So in order that we might tell you apart, if when responding to something you would say, "This is Lyn, or Joe, or Paul. It would be awfully helpful, I think, for the audience. So what I'd like to let you guys do is sort of banter back and forth. And what we must begin with is explaining to the audience what remote viewing is. Who's good at doing that?
+All right. In order that you know, this is not TV. So in order that we might tell you apart, if when responding to something you would say, "This is Lyn, or Joe, or Paul," it would be awfully helpful, I think, for the audience. So what I'd like to let you guys do is sort of banter back and forth. And what we must begin with is explaining to the audience what remote viewing is. Who's good at doing that?
 
 [00:09:24] Joseph McMoneagle:  
-This is Joe. Right? Okay. I'd like to answer that if I could. In my opinion, what differentiates remote viewing from normal psychic functioning is that remote viewing is usually done within a controlled protocol, and that protocol has essentially been the same and has been unchanged since the original research into remote viewing in 1972 at SRI. One of the things that dictates remote that dictates the protocol is that remote viewing is usually done blind with the subject, and that there are specific requirements that go along with the protocol that are generally not violated.
+This is Joe. I-
+
+[00:09:26] Art Bell:  
+Okay.
+
+[00:09:26] Joseph McMoneagle:  
+I'd like to answer that if I could. In my opinion, what differentiates remote viewing from normal psychic functioning is that remote viewing is usually done within a controlled protocol, and that protocol has essentially been the same and has been unchanged since the original research into remote viewing in 1972 at SRI. One of the things that dictates remote that dictates the protocol is that remote viewing is usually done blind with the subject, and that there are specific requirements that go along with the protocol that are generally not violated.
 
 [00:10:09] Art Bell:  
 Generally not violated. All three of you have gone from the military Stargate program into individual endeavors in civilian life. Have any of the three of you, in any way significant or not, modified the protocols in your civilian endeavors?
@@ -47,10 +56,10 @@ Well, you could say that. Actually, the best thing we found to ever work with wa
 So practice. All right.
 
 [00:13:34] Lyn Buchanan:  
-Sure. Just
+Sure. Just practice.
 
 [00:13:34] Joseph McMoneagle:  
-Practice. One of the things. This is Joe. I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is different from the methodologies that are used.
+One of the things. This is Joe. I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is different from the methodologies that are used.
 
 [00:14:12] Paul H. Smith:  
 Right. In fact, this is Paul again. You almost might make the analogy with different email programs. You can use Eudora, you can use Pegasus to download your email. They're just different ways of organizing the data, so to speak. But the email is the same, no matter you know the content is the same, no matter which particular program you use to sort it out with.
@@ -101,7 +110,7 @@ Do you mean to say that this is not 100% correct?
 That's what I was about to ask.
 
 [00:18:50] Joseph McMoneagle:  
-Never has been.
+Yeah. Never has been.
 
 [00:18:51] Paul H. Smith:  
 No, Lyn, let's be nice.
@@ -1987,7 +1996,7 @@ Oh no. As far as you know, the disciplines for parapsychology. If you're trying 
 [02:57:49] Art Bell:  
 Uh huh. All right, and I want to tell everybody once again that on my website www.artbell.com there are now a multitude in the guest area a multitude of links to the various remote viewing sites that have been mentioned tonight. So back now to the phones we go, and the first-time caller li-
 
-[02:58:14] Unknown Speaker 2 (recording):  
+[02:58:14] Unknown Speaker 1 (recording):  
 First-time callers call area 702-727-1222.
 
 [02:58:20] Caller 10 (Aaron):  

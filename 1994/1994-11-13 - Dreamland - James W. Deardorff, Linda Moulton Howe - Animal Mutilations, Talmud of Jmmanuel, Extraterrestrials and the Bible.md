@@ -1303,7 +1303,7 @@ So whether they're, well, the idea that they're hybridizing us so as to have off
 [01:33:21] Art Bell:  
 And so the theory then would be that they are modifying us genetically in order that there be some survival or continuation of the species.
 
-[01:33:46] Unknown Speaker 1:  
+[01:33:46] Art Bell:  
 Yes.
 
 [01:33:46] Caller 12:  
@@ -1316,7 +1316,7 @@ I'm, of course, not related to any of these people. I've vaguely heard of Benjam
 Lord Merit. I think it's Meritrea. I might be pronouncing it incorrectly.
 
 [01:34:20] James W. Deardorff:  
-I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India.
+Oh. I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India.
 
 [01:34:31] Caller 12:  
 Are you familiar with L. Ron Hubbard and the Dianetic theory that-
