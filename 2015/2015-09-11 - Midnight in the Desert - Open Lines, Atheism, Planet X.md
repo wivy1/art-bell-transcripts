@@ -1470,7 +1470,7 @@ No, no, no, no, no. This is my long, long gone memory. I saw. I lived in eastern
 Yeah,
 
 [01:08:38] Caller 18 (Lawrence):  
-South Youngstown. You might know where it is, county seat. I saw two nights in a row two zigzagging lights above above my home.
+South Youngstown. You might know where it is, county seat. I saw two nights in a row two zigzagging lights above my home.
 
 [01:08:50] Art Bell:  
 Can't beat that.

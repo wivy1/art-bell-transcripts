@@ -131,7 +131,7 @@ We were the Russians asked us to in as a tactic a tactic of desperation. Their t
 All right, I'm trying to recall, Major. There, you pointed out, there they had seen something-some object headed toward it, or some object close by. What was the deal?
 
 [00:09:07] Edward A. Dames:  
-It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are what you find in that report, I think I fired you off a draft copy of that the other night.
+It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and Phobos, allegedly coming up in in over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are what you find in that report, I think I fired you off a draft copy of that the other night.
 
 [00:09:52] Art Bell:  
 You did, and said that I couldn't use it because it was not yet released. Do you want to give a synopsis of that now?

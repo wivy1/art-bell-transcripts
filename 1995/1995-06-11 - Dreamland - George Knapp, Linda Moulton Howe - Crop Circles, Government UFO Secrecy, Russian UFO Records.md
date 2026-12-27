@@ -734,7 +734,7 @@ Yeah, I wanted to ask him about Area 51.
 All right.
 
 [01:03:57] Caller 4 (Ed):  
-You made a comment about the stealth fighter. Is Area 51 out out by Tonopah, or is that in some other area? Because the stealths were tested at Tonopah.
+You made a comment about the stealth fighter. Is Area 51 out by Tonopah, or is that in some other area? Because the stealths were tested at Tonopah.
 
 [01:04:07] George Knapp:  
 Well, the stealths were transferred to Tonopah when they became operational. Tonopah is on the other side of the Nevada Test Site range.

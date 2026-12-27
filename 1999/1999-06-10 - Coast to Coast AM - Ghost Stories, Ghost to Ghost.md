@@ -193,7 +193,7 @@ out of the pit. Yeah,
 the ladder. The ladder. I got you.
 
 [00:15:44] Caller 1:  
-Sorry. And immediately, when he saw the silhouette appear over over the edge,
+Sorry. And immediately, when he saw the silhouette appear over the edge,
 
 [00:15:49] Art Bell:  
 Yes,

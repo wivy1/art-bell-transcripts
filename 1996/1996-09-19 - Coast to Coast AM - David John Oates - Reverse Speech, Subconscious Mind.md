@@ -1694,7 +1694,7 @@ No, I don't. I really don't.
 All right.
 
 [01:46:03] Caller 2:  
-And regardless of what his name is, when you interviewed him, I after after that a couple weeks ago, I was in the bookshop and I picked up that book.
+And regardless of what his name is, when you interviewed him, I after that a couple weeks ago, I was in the bookshop and I picked up that book.
 
 [01:46:14] Art Bell:  
 And

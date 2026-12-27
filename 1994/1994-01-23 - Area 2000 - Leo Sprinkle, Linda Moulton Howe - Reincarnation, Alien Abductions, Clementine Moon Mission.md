@@ -309,7 +309,7 @@ Is there any documentation that you're aware of people who are able to affect an
 [00:31:36] Leo Sprinkle:  
 Yeah, there's some studies. Some parapsychologists claim that the PK, the psychokinetic effect, is not as strong in the mediums today as it used to be in Home and some of the others who were able to produce ectoplasm or levitation or other things that were noted by many people around them.
 
-I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along along like a desk or a piece of wood. Yes, it took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
+I have seen. I've watched a woman who was working with Charles Honorton when he was still alive, and she was able mentally to move an object along a platform, you know, along like a desk or a piece of wood. Yes, it took a lot of energy, and she got tired of the. It's just like an athlete, and I have to practice several hours a day.
 
 And so, some of the Soviet, former Soviet, people have been able to produce effects of moving objects, but the movies, you know, where people are able to move cars and things like that, that doesn't seem to be within the realm of feasibility.
 
