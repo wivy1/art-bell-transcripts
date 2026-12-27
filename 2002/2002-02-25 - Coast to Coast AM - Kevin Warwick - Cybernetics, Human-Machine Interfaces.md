@@ -946,7 +946,7 @@ Okay. Three quick points, and I'll take my answers off the air. Number one, woul
 Good point.
 
 [01:16:07] Caller 1:  
-Number two, would each chip would obviously have its own signal? So could other companies buy this, like your email account, and you're constantly getting like pop ups from other companies, almost commercials in your brain.
+Number two, would each chip would obviously have its own signal? So could other companies buy this, like your email account, and you're constantly getting like pop-ups from other companies, almost commercials in your brain.
 
 [01:16:23] Art Bell:  
 Yeah. Okay. And your third.

@@ -643,7 +643,7 @@ What did you think about it?
 I've been saying for the last hour and a half what I thought about it. I thought it was well delivered. It was. President delivers a good speech. Did I agree with the content? No, not necessarily. Some of it sounded good. Some of it sounded like a, frankly, a Republican speech. There was a lot of, may he politically rest in peace, Roger Morris influence in that speech. I maybe maybe even you know when you think about it a little bit you know that $200 hooker he said to have been with Roger Morris. Right. I wonder if she contributed to the content of the speech, and maybe and maybe Hillary's as well. And if she did, she was certainly underpaid,
 
 [00:54:12] Caller 14:  
-And and it could have been. But don't we all make mistakes? You know, I mean, people work for you. Are you subject to their? You know, are you subject to their mess ups? You Know,
+And and it could have been. But don't we all make mistakes? You know, I mean, people work for you. Are you subject to their? You know, are you subject to their mess-ups? You Know,
 
 [00:54:28] Art Bell:  
 Of course.

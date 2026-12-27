@@ -715,7 +715,7 @@ No,
 It's that's not what we get paid to do. We get paid to find. We were an experimental unit. Secretary of the Army at the time, General Marsh had blessed us with some monies and some time to prove and to develop the protocol so that we had a standard operating procedure eventually to be able to work out the bugs so that we could find hostages and terrorists and get inside of erstwhile Soviet missile fabrication facilities, things like that.
 
 [01:18:10] Art Bell:  
-Well, I know this. The CIA is a thankless profession, indeed. You know, you never hear about their successes because they are successes, and the bomb didn't explode or the gas didn't get dispersed or whatever horrible thing might happen didn't happen, so you never hear about it. And on the other hand, screw one thing up, and of course the press is all over the CIA for screw ups. That's all you ever hear about. It sort of puts bad, I don't know, bad taste in people.
+Well, I know this. The CIA is a thankless profession, indeed. You know, you never hear about their successes because they are successes, and the bomb didn't explode or the gas didn't get dispersed or whatever horrible thing might happen didn't happen, so you never hear about it. And on the other hand, screw one thing up, and of course the press is all over the CIA for screw-ups. That's all you ever hear about. It sort of puts bad, I don't know, bad taste in people.
 
 [01:18:41] Edward A. Dames:  
 They coveted our program. They coveted our program.

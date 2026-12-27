@@ -154,7 +154,7 @@ Yeah, I lived in Alaska, and I saw everything you saw, and I know they are retre
 Well, I just hope we're not next.
 
 [00:33:32] Art Bell:  
-I appreciate your call. Well, we're somewhere in the chain of things. You know, when we talk about various fish and die offs, and you know, things changing, and predators beginning to go after new prey because their old prey doesn't exist anymore, that sort of thing. Well, we're in that chain. We're one of the dominoes, and maybe some in our domino are a little taller, and they can look over, and they can look over to pile the dominoes, and they can see the collapse coming their way. If you follow me. East of the Rockies, you're on the air. Good morning.
+I appreciate your call. Well, we're somewhere in the chain of things. You know, when we talk about various fish and die-offs, and you know, things changing, and predators beginning to go after new prey because their old prey doesn't exist anymore, that sort of thing. Well, we're in that chain. We're one of the dominoes, and maybe some in our domino are a little taller, and they can look over, and they can look over to pile the dominoes, and they can see the collapse coming their way. If you follow me. East of the Rockies, you're on the air. Good morning.
 
 [00:34:07] Caller 3:  
 Thank you.

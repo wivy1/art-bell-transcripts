@@ -446,7 +446,7 @@ Well, that's the
 As a ham operator, that's the one you love.
 
 [00:22:48] Richard C. Hoagland:  
-Well, the thing that's really interesting is that during these major solar events, what people don't realize is there are sudden twitches and slowdowns and speed ups of the Earth that precede the flares, Art.
+Well, the thing that's really interesting is that during these major solar events, what people don't realize is there are sudden twitches and slowdowns and speedups of the Earth that precede the flares, Art.
 
 [00:23:02] Art Bell:  
 Really?

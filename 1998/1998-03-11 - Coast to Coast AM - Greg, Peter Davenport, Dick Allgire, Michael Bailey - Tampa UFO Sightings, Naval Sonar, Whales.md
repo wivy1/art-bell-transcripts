@@ -977,7 +977,7 @@ Yes, Art. I've actually been involved quite a bit with marine mammal strandings.
 You're aware, I'm sure, of the Pfiesteria problem coming out of the North Carolina estuaries and actually moving into the Atlantic now.
 
 [01:27:19] Michael Bailey:  
-Yes, indeed, and that Pfiesteria, which is of course pig offal, is also thought to cause red tides and dolphin deaths and fish dead fish die offs along that coastline.
+Yes, indeed, and that Pfiesteria, which is of course pig offal, is also thought to cause red tides and dolphin deaths and fish dead fish die-offs along that coastline.
 
 [01:27:30] Art Bell:  
 Is it? You talk to me about Navy divers and SEALs with permanent damage from this. Now, when you do talk to authorities, I don't even know if they private don't even talk to you. But do you present them with this kind of information? Say, look, if this can happen to humans and it can do this to human brains, then why is it not reasonable to assume that this kind of sonic blasting is going to affect and damage or hurt whales?

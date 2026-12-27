@@ -564,7 +564,7 @@ So, so we could be looking forward to him coming back on sometime to be on.
 Always, always, yes.
 
 [00:36:12] Caller 9 (Gino):  
-Because I know in light of what he said about the solar flare ups and that we have had not long ago the largest ever recorded.
+Because I know in light of what he said about the solar flare-ups and that we have had not long ago the largest ever recorded.
 
 [00:36:20] Art Bell:  
 Now I think you may be referring to Ed Dames.

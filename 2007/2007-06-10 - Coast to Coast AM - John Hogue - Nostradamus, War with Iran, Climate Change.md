@@ -503,7 +503,7 @@ Yeah, and just a few feet of ocean rise, and it's just. I think one of the bigge
 Yes.
 
 [00:53:07] John Hogue:  
-The kind of I'm sure even five six years ago, you can remember how things used to work better, how just the basic functions of government used to work. How you notice how you try to call and do a basic transaction or things. There seems to be more screw ups that happen, and things that seem rather odd are just kind of taken as a given. When you know 10 years ago, if you heard a president say certain things that this current president says, he would be taken in a straitjacket, you know, or other leaders. Or it's just a very strange time.
+The kind of I'm sure even five six years ago, you can remember how things used to work better, how just the basic functions of government used to work. How you notice how you try to call and do a basic transaction or things. There seems to be more screw-ups that happen, and things that seem rather odd are just kind of taken as a given. When you know 10 years ago, if you heard a president say certain things that this current president says, he would be taken in a straitjacket, you know, or other leaders. Or it's just a very strange time.
 
 [00:53:43] Art Bell:  
 All right, let's begin with Iran. You believe we're about to go to war with Iran, right?
