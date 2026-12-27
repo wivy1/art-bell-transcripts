@@ -715,7 +715,7 @@ Yeah. So the pictures that are much more telling from Loch Ness show this huge, 
 Well, whatever it is, there is something there. I mean, they've done the soundings, they've seen these monstrous things moving under the lake at immense speeds.
 
 [00:50:55] Loren Coleman:  
-Well, it hasn't been publicized too much, but NOVA is going to have a program come on in the near future, in which they went over there very skeptical. Nova, of course, you know, is known for first class science program. Yeah, it's a good science program, but it debunks a lot of-
+Well, it hasn't been publicized too much, but NOVA is going to have a program come on in the near future, in which they went over there very skeptical. NOVA, of course, you know, is known for first class science program. Yeah, it's a good science program, but it debunks a lot of-
 
 [00:51:13] Art Bell:  
 Sure, sure it does.

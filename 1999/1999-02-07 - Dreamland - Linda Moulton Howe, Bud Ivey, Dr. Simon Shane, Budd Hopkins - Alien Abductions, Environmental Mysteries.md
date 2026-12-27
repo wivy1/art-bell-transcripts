@@ -490,7 +490,7 @@ All right.
 All right, we also have links on the website to each and every one of your books and your website and `amazon.com`. All of that's on my website now, as people are used to. So if you want to get there, folks,
 
 [00:58:13] Budd Hopkins:  
-That's terrific because I think that you know if people have a chance to read the books, they can get a far more rounded picture. Obviously, we're sort of dipping in and out of a vast subject. Obviously, in my opinion, the most important subject that any human being could be talking about right now, actually, and one other thing, we are going to have for people in the New York City area or wherever, we're going to have a conference on April 10th with a number of people have been guests of yours. Stanton Friedman is coming. David Jacobs, myself, of course, Jerome Clark, Jerry Clark, who's edited this wonderful UFO encyclopedia, and Carol Rainey, who is doing a piece on at the conference on April 10th about how the media has responded to this. She's- there's going to be a little bit of an inside story on the infamous Nova program about abductions.
+That's terrific because I think that you know if people have a chance to read the books, they can get a far more rounded picture. Obviously, we're sort of dipping in and out of a vast subject. Obviously, in my opinion, the most important subject that any human being could be talking about right now, actually, and one other thing, we are going to have for people in the New York City area or wherever, we're going to have a conference on April 10th with a number of people have been guests of yours. Stanton Friedman is coming. David Jacobs, myself, of course, Jerome Clark, Jerry Clark, who's edited this wonderful UFO encyclopedia, and Carol Rainey, who is doing a piece on at the conference on April 10th about how the media has responded to this. She's- there's going to be a little bit of an inside story on the infamous NOVA program about abductions.
 
 [00:59:08] Art Bell:  
 Yes,
@@ -541,7 +541,7 @@ And you'd never know the truth when you heard it.
 Exactly. Well, that's why I say it. It makes things more difficult in a strange way. To- you know, when you think about the way a peasant lived in you know 1620, going to bed when it got dark and waking up when the sun came up, and the range of choices that man had, that family had, the range of possible mates, the range of what that person could do with his life. I mean, the range is incredibly tiny. But now we're so expanded by the mobility, the new technology, the affluence of this country, and the internet and so forth that we're just almost paralyzed with the range of possibilities. And I think, in a certain sense, what's probably a very good thing is that I think government handouts in general are less effective now. It's one reason why we have really, actually, I think, smaller government now than we did, say, under Dwight Eisenhower, where the government spoke with a stronger voice because there was very little else to listen to except the television news and the big newspapers. But now you've got so many voices talking. I think the government is less powerful than it was. It can be a disinformation agent operating as you've just described could obviously create mischief, but I think much less mischief than what could have been created, say, in the Eisenhower years.
 
 [01:05:12] Art Bell:  
-Yeah, well, let's talk about a little mischief for a second, PBS has a well-respected program, a science program called Nova. They did a show on abductions that not everybody who's listening right now may have seen. Tell them what happened, Budd, with Nova.
+Yeah, well, let's talk about a little mischief for a second, PBS has a well-respected program, a science program called NOVA. They did a show on abductions that not everybody who's listening right now may have seen. Tell them what happened, Budd, with NOVA.
 
 [01:05:33] Budd Hopkins:  
 Well, this was
@@ -595,7 +595,7 @@ That's PBS. So if there's not an active agenda behind something like that, then 
 Well, I mean there was obviously an agenda behind it. I think an agenda from the beginning that this was going to be a debunking effort, and I was going to be savaged any way they could do it.
 
 [01:09:12] Art Bell:  
-But that isn't what we think of Nova. That isn't what we think of PBS.
+But that isn't what we think of NOVA. That isn't what we think of PBS.
 
 [01:09:16] Budd Hopkins:  
 Well,
@@ -604,7 +604,7 @@ Well,
 Government supported PBS.
 
 [01:09:19] Budd Hopkins:  
-Well, I have had a number of people say that now, no matter what Nova program they're looking at, they don't necessarily trust the science that's being presented. And I think that for many people, and I had many letters too as a result, people were dropping their subscription to PBS and so forth, and there were there was an uproar of letters and faxes and to WGBH that produced it, and of course Carl Sagan was central to the program.
+Well, I have had a number of people say that now, no matter what NOVA program they're looking at, they don't necessarily trust the science that's being presented. And I think that for many people, and I had many letters too as a result, people were dropping their subscription to PBS and so forth, and there were there was an uproar of letters and faxes and to WGBH that produced it, and of course Carl Sagan was central to the program.
 
 [01:09:52] Art Bell:  
 You see, they weren't driven because of who they were to do anything but try to do an objective program. So the fact that there was obviously, you and I believe, an agenda there says there is active, serious disinformation at work. I mean, I come right back to that, and that's why- how I brought you back to that with NOVA.

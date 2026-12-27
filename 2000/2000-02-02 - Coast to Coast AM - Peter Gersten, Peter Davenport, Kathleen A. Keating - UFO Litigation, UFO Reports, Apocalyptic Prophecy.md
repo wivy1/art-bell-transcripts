@@ -289,7 +289,7 @@ Absolutely.
 Not me though, and not me. All right, hold on, Peter, Peter Davenport, and something's under that ice. Obviously, what would what would leave that ring that he talked about? That part just doesn't make any sense at all. None. Well, interesting evening already, wouldn't you say? I would. I'm Art Bell and this is Coast to Coast AM.
 
 [00:18:14] Art Bell:  
-This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. And they were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
+This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. And they were absolutely one of the best. So ABBA turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
 
 By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480-609-9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. Do you know anything about that?
 
@@ -2515,7 +2515,7 @@ You are, huh?
 You bet.
 
 [02:29:23] Art Bell:  
-All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the group called Abba, this group, just turned down $1 billion to get back together again and have a world tour.
+All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the group called ABBA, this group, just turned down $1 billion to get back together again and have a world tour.
 
 [02:29:59] Art Bell:  
 You imagine that turning down $1 billion. Why do you think they did it?
