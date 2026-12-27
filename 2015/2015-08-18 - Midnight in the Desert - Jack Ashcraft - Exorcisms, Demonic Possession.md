@@ -285,17 +285,32 @@ Sure.
 [00:35:33] Blanche Barton (recorded August 13, 2015):  
 Okay. So someone at work is really working against you. Someone is telling the boss lies about you. They're making you look bad. They're hiding your materials. They're really going out of their way to hurt you.
 
+[00:35:48] Art Bell (recorded August 13, 2015):  
+Yes.
+
 [00:35:48] Blanche Barton (recorded August 13, 2015):  
-So you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal.
+So you go into the- you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out.
+
+[00:36:10] Art Bell (recorded August 13, 2015):  
+Mm.
+
+[00:36:10] Blanche Barton (recorded August 13, 2015):  
+It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal, you know.
 
 [00:36:19] Art Bell (recorded August 13, 2015):  
-As far as you're concerned,
+As far as you're concerned.
 
 [00:36:20] Blanche Barton (recorded August 13, 2015):  
-You've spoken to the universe. It's going to happen. Whatever's supposed to happen will happen. So next week, you go into work, and this schmo has been promoted and moved to Hawaii. So did your curse work? Well, you don't have to deal with him anymore, do you? So, and maybe he'll get caught in a wonderful storm in Hawaii, and maybe his life will be so-
+You've spoken to the universe. It's going to happen. Whatever's supposed to happen will happen. So next week, you go into work, and this schmo has been promoted and moved to Hawaii. So did your curse work? Well, you don't have to deal with him anymore, do you? So, and maybe he'll get caught in a wonderful storm in Hawaii.
+
+[00:36:42] Art Bell (recorded August 13, 2015):  
+Oh, yeah, yeah, yeah, yeah, yeah.
+
+[00:36:42] Blanche Barton (recorded August 13, 2015):  
+And maybe his life will be terrible.
 
 [00:36:44] Art Bell (recorded August 13, 2015):  
-Maybe you go in next week, and he was hit by a Mack truck. Now has about 35 broken bones, and is in traction in the hospital.
+So maybe you go in next week, and he was hit by a Mack truck. Now has about 35 broken bones, and is in traction in the hospital.
 
 [00:36:52] Blanche Barton (recorded August 13, 2015):  
 There you go. You know that's the way it goes.
@@ -418,7 +433,7 @@ Well, yeah, the institutional churches certainly do, and you know I think that a
 I know he's been shocking the Catholic world. I mean, really shocking it. My wife, by the way, Father, is Catholic. She's a Filipina, and they're very Catholic. I mean, really Catholic. And several things the Pope has said have, for her, been very shocking, and I guess for a lot of Catholics.
 
 [00:52:21] Jack Ashcraft:  
-Certainly, but
+Well, certainly, but-
 
 [00:52:24] Art Bell:  
 Is this? I don't know how to put this. Is it? Is it the Church itself just becoming, starting to become politically correct? What's going on? Oh, what's going on? Indeed, we lost Father Ashcraft. That's all right. He'll be back. Skype is attempting to reconnect. This is really something that has puzzled me. I'm by no stretch of the imagination am I a Catholic. I sort of looked at it, as you all know. I, hi, Father, you're back. I'm certainly not a conservative Catholic, and I'm barely a Catholic, if one at all. My wife is. Now, what is the church doing, Father? Are they becoming politically correct? I mean, what's going on in the church?

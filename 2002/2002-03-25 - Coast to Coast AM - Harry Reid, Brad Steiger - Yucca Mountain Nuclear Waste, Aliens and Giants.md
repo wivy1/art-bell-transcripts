@@ -356,16 +356,28 @@ No, no, no. You see, I hadn't heard all this now.
 Well, it's you know, every time we have about four thousand things to talk about, and I guess it's never come up before.
 
 [00:52:18] Art Bell:  
-Well, I just slammed the most current thing on you, Brad. That people have been Friday night after I told that story, I read the email on the air. We, I was just swamped with calls.
+Well, I just slammed the most current thing on you, Brad. That people have been- and Friday night after I told that story, I read the email on the air.
+
+[00:52:26] Brad Steiger:  
+Mm-hmm.
+
+[00:52:26] Art Bell:  
+We- I was just swamped with calls.
 
 [00:52:28] Brad Steiger:  
 Oh yeah, yeah.
 
 [00:52:29] Art Bell:  
-Now you can imagine a million things. You can imagine a dimensional portal of some sort. You can imagine time travelers. You can imagine I suppose even aliens. You can imagine a million different things, but you can't explain these things.
+Now you can imagine a million things. You can imagine a dimensional portal of some sort. You can imagine time travelers. God, you can imagine, I suppose, even aliens. You can imagine a million different things, but you can't explain these things.
 
 [00:52:44] Brad Steiger:  
-Art, I'm going to take you back to 1939. I'm going to take you back to Hollywood. I'm going to take you off to see the wizard. And when Glinda appears, every time there is that big shiny ball, right?
+Art, I'm going to take you back to 1939. I'm going to take you back to Hollywood. I'm going to take you off to see the wizard.
+
+[00:52:52] Art Bell:  
+Ah.
+
+[00:52:52] Brad Steiger:  
+And when Glinda appears, every time there is that big shiny ball, right?
 
 [00:52:58] Art Bell:  
 Okay. Oh, yes.
@@ -590,10 +602,10 @@ And he was told to write this book, but he's a musician. He didn't know how to d
 Maybe he was given a pre-print courtesy copy because they knew he couldn't do it.
 
 [01:12:39] Brad Steiger:  
-Yeah, yeah,
+Yeah, yeah! I mean, think of that. I mean, think of that.
 
-[01:12:40] Art Bell:  
-I'm in think of that. Well, you know, all right. What would you say are the main components of the messages that are so urgently being dispersed through people like yourself and others who have had these experiences? So many of them.
+[01:12:43] Art Bell:  
+Well, you know, all right. What would you say are the main components of the messages that are so urgently being dispersed through people like yourself and others who have had these experiences? So many of them.
 
 [01:12:56] Brad Steiger:  
 Well, you know that's now that it's what you know thirty some years later. I see that now the messages are you know continually repeated, and I guess I put it into my style and touched people at that time. I see others coming out with similar books now. It's basically that we are more than physical beings; that we have within us more powers, more abilities than we believe we are able to use. We can extend ourselves to become more completely functioning human beings, and that this message is continually broadcast and repeated. And since that time, I've encountered so many people. I mean, people in the big listening bowls who get like Kahlil Gibran and the Bhagavad Gita broadcast from a what goes into the newspaper next day is calling it an erratic meteor, that this ball of light that keeps going back and forth, back and forth.
@@ -1436,13 +1448,43 @@ Once again, from the rumbling thunder emerges Brad Steiger. Hey, Brad,
 I got to get one of those. What was you know, Young Frankenstein?
 
 [02:08:06] Art Bell:  
-Yeah, oh yeah, love that movie. Yeah,
+Yeah, oh yeah.
+
+[02:08:06] Brad Steiger:  
+Love that movie.
+
+[02:08:07] Art Bell:  
+Yeah, so do I.
 
 [02:08:08] Brad Steiger:  
-Sort of. The Cloris Leachman character. There's a Frau Blücher. There's a thunder clap and the horse whinnies.
+And the Cloris Leachman character?
+
+[02:08:10] Art Bell:  
+Yeah, yeah, yes!
+
+[02:08:10] Brad Steiger:  
+Remember whenever they say "Frau Blücher," there's a thunder clap and the horse whinnies.
 
 [02:08:14] Art Bell:  
-Well, you know, on stage you would combine that thunder clap with a little bit of smoke, you know, and you emerge from the smoke at the right moment. All right, let's go to the phones. I've hogged you long enough. Wildcard line, you are on the air with Brad Steiger. Good morning.
+Well, you know, on stage you would combine that thunder clap with a little bit of smoke, you know, and you-
+
+[02:08:19] Brad Steiger:  
+Right.
+
+[02:08:19] Art Bell:  
+Emerge from the smoke-
+
+[02:08:20] Brad Steiger:  
+Right.
+
+[02:08:21] Art Bell:  
+At the right moment.
+
+[02:08:21] Brad Steiger:  
+Emerge from the smoke.
+
+[02:08:22] Art Bell:  
+All right, let's go to the phones. I've hogged you long enough. Wildcard line, you are on the air with Brad Steiger. Good morning.
 
 [02:08:30] Caller 1 (Dave):  
 Hi, good morning, Art. Good morning, Brad.
@@ -1451,7 +1493,25 @@ Hi, good morning, Art. Good morning, Brad.
 Hi.
 
 [02:08:32] Caller 1 (Dave):  
-Brad. This is Dave from San Jose. I'm the guy that keeps calling you for over the last four or five years. Every time you're on the show about these hooded beings, because that was my first memory as a child seeing one of them. Yes. And then you were mentioning that the veil is thinning, extremely thin.
+Brad. This is Dave from San Jose. I'm the guy that keeps calling you for over the last four or five years. Every time you're on the show about these hooded beings.
+
+[02:08:39] Brad Steiger:  
+Oh!
+
+[02:08:40] Caller 1 (Dave):  
+Because that was my first memory as a child seeing one of them.
+
+[02:08:44] Brad Steiger:  
+Yes.
+
+[02:08:44] Caller 1 (Dave):  
+And then you were mentioning that the veil is thinning,
+
+[02:08:47] Brad Steiger:  
+Yes.
+
+[02:08:47] Caller 1 (Dave):  
+Extremely thin.
 
 [02:08:48] Brad Steiger:  
 Yes.
@@ -1466,10 +1526,13 @@ Yeah, yeah.
 People. I really appreciate you describing that story that you had with them. You also mentioned that in those spheres besides people seeing reptiles and things,
 
 [02:09:14] Brad Steiger:  
-Right.
+Right, right.
 
 [02:09:14] Caller 1 (Dave):  
-Right. They also, you mentioned the hooded master.
+They also, you mentioned the hooded master.
+
+[02:09:18] Art Bell:  
+Mm.
 
 [02:09:18] Brad Steiger:  
 Yes.

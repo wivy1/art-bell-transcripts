@@ -782,13 +782,13 @@ He today he sort of looks like Mr. Friendly, you know, 20 years later. But back 
 Oh.
 
 [00:46:03] Mike Rogers:  
-That, but you know, it turned out that that just wasn't true. It just it was just simply a, you know, a feeling that we had that maybe this guy had been bought off and he, you know, we were all going to fail these tests even though we were telling the truth.
+That, but you know, it turned out that that just wasn't true. It just it was just simply a, you know, a feeling that we had that maybe this guy had been bought off and he, you know, we were all going to fail these tests even though we were telling the truth, you know.
 
 [00:46:17] Art Bell:  
 Well, that's what I would have been worried about. That you know I would feel intimidated probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing and the machine would say I'm lying.
 
 [00:46:30] Mike Rogers:  
-Yeah.
+Uh-huh. Yeah.
 
 [00:46:31] Art Bell:  
 That about right?
