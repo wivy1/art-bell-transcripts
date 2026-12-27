@@ -260,7 +260,7 @@ Hello, Jeff.
 And I have been a long-time avid listener of your program, and I do a little newsletter put promote in from your program,
 
 [00:26:45] Art Bell:  
-Promoting the program.
+Promoting the program. Wow.
 
 [00:26:46] Caller 4 (Jeff):  
 It's called the Chronicles of the Ambassador. I'm sci-fi, but I've been an avid watcher of the weather, and I have a feeling that before all this really super bizarre stuff, which is already gets a little thicker, we'll probably see a little heavier UFO activity.
@@ -268,247 +268,247 @@ It's called the Chronicles of the Ambassador. I'm sci-fi, but I've been an avid 
 [00:27:04] Art Bell:  
 You think that the climate change, the environment, is connected to the presence of others?
 
-[00:27:12] Caller 5:  
+[00:27:12] Caller 4 (Jeff):  
 Yes, I do. It's a big scope. I think, and we're at an evolutionary peak in our souls out here too, on this planet.
 
 [00:27:22] Art Bell:  
 An evolutionary peak.
 
-[00:27:24] Caller 5:  
+[00:27:24] Caller 4 (Jeff):  
 Yep, I think we're evolving spiritually outside of Christianity, outside of the Muslim thinking, more on a grander scale than what those two can even come up with.
 
 [00:27:38] Art Bell:  
-Well, you know, I would like to think you're right that we're evolving, but I'm not sure. Frankly, I mean, we're evolving technologically. There's no question about that. Nobody would argue that we're evolving very quickly, technologically. But are we evolving spiritually? Are we if not really? I mean, from an taking a look as an alien would at our planet, are we at war any less frequently? Are we killing each other any less frequently? I'm not so sure that an alien could make any sort of positive judgment from looking down. International line, you're on the air. Good morning.
+Well, you know, I would like to think you're right that we're evolving, but I'm not sure. Frankly, I mean, we're evolving technologically. There's no question about that. Nobody would argue that we're evolving very quickly, technologically. But are we evolving spiritually? Are we? No, not really. I mean, taking a look as an alien would at our planet, are we at war any less frequently? Are we killing each other any less frequently? I'm not so sure that an alien could make any sort of positive judgment from looking down. International line, you're on the air. Good morning.
 
-[00:28:30] Caller 6 (Commander Ashtar):  
+[00:28:30] Caller 5 (Commander Ashtar):  
 Good morning, Mister Art Bell.
 
 [00:28:31] Art Bell:  
 Hi.
 
-[00:28:32] Caller 6 (Commander Ashtar):  
+[00:28:32] Caller 5 (Commander Ashtar):  
 You are truly a national treasure. I am an alien or ET, as my fellow human brothers and sisters refer to those of us who are not members of the race of human beings who live on the surface of a planet today.
 
 [00:28:46] Art Bell:  
 You're not. You're not a human being.
 
-[00:28:49] Caller 6 (Commander Ashtar):  
+[00:28:49] Caller 5 (Commander Ashtar):  
 I am a human being. I'll rephrase that. I am an extraterrestrial who is living as a member of the human race.
 
 [00:28:57] Art Bell:  
 All right. Well, this is exactly what I've been looking for. Where, out of curiosity, if you can tell me, are you calling from?
 
-[00:29:03] Caller 6 (Commander Ashtar):  
+[00:29:03] Caller 5 (Commander Ashtar):  
 Toronto, Canada.
 
 [00:29:05] Art Bell:  
 Toronto, Canada.
 
-[00:29:05] Caller 6 (Commander Ashtar):  
+[00:29:05] Caller 5 (Commander Ashtar):  
 Yes, multicultural city.
 
 [00:29:07] Art Bell:  
 I see. Well, hmm. You're a, you're a human being, and you're an extraterrestrial living among us now.
 
-[00:29:16] Caller 6 (Commander Ashtar):  
+[00:29:16] Caller 5 (Commander Ashtar):  
 Yes,
 
 [00:29:17] Art Bell:  
 You have a pronounced Canadian accent.
 
-[00:29:20] Caller 6 (Commander Ashtar):  
+[00:29:20] Caller 5 (Commander Ashtar):  
 Actually, most people say that I'm English.
 
 [00:29:23] Art Bell:  
 Well, yeah, a little bit English in there, perhaps.
 
-[00:29:26] Caller 6 (Commander Ashtar):  
+[00:29:26] Caller 5 (Commander Ashtar):  
 But I've been living as a member of the human race for a number of decades now.
 
 [00:29:31] Art Bell:  
 That would account for it.
 
-[00:29:32] Caller 6 (Commander Ashtar):  
+[00:29:32] Caller 5 (Commander Ashtar):  
 Yes.
 
 [00:29:33] Art Bell:  
 A. Well, so you know, having you is indeed a valuable thing as well. So having you here is very valuable. Tell us then.
 
-[00:29:44] Caller 6 (Commander Ashtar):  
+[00:29:44] Caller 5 (Commander Ashtar):  
 My pleasure.
 
 [00:29:45] Art Bell:  
 Oh, and honor. Well, then tell me what what it is you're doing here. What is your mission? Why are you here? And how are we doing?
 
-[00:29:54] Caller 6 (Commander Ashtar):  
+[00:29:54] Caller 5 (Commander Ashtar):  
 Thank you for asking.
 
-[00:29:55] Caller 6 (Commander Ashtar):  
+[00:29:55] Caller 5 (Commander Ashtar):  
 My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past 6.4 million years by the members of the human race. My civilization is actually called the Neverines. We are the Neverines.
 
 [00:30:22] Art Bell:  
 Huh?
 
-[00:30:23] Caller 6 (Commander Ashtar):  
+[00:30:23] Caller 5 (Commander Ashtar):  
 Yes, we're the oldest civilization in this physical universe.
 
 [00:30:26] Art Bell:  
 Well, now wait a minute. Are you extraterrestrial or are you more like well, I don't know, an angel?
 
-[00:30:35] Caller 6 (Commander Ashtar):  
+[00:30:35] Caller 5 (Commander Ashtar):  
 Actually, all beings-correction, all all beings, no matter where they live in the universe-they're actually ETs because they go from one part of the universe to another to live mortal lives. Who am I? It's not really important. However, the reason I'm calling is important.
 
 [00:30:58] Art Bell:  
 All right, good.
 
-[00:30:59] Caller 6 (Commander Ashtar):  
+[00:30:59] Caller 5 (Commander Ashtar):  
 In response to your question about what exactly is going on, why do you feel it so much inside your bones that something awful is about to take place?
 
 [00:31:08] Art Bell:  
 Yes,
 
-[00:31:09] Caller 6 (Commander Ashtar):  
+[00:31:09] Caller 5 (Commander Ashtar):  
 Surface of this planet.
 
 [00:31:10] Art Bell:  
 Yes, and the answer is
 
-[00:31:13] Caller 6 (Commander Ashtar):  
+[00:31:13] Caller 5 (Commander Ashtar):  
 Well. The answer is first. I must point out that over 97% of the true history of the human race races who have lived on the surface of this planet for the past 663.6 billion years, and also the true history of the identity of each of the immortals who now live as members of the human race. Over 97% of that truth has been completely lost to the human race for over 6.4 million years now.
 
 [00:31:49] Art Bell:  
 So, you're, you're, you're, you're immortal?
 
-[00:31:50] Caller 6 (Commander Ashtar):  
+[00:31:50] Caller 5 (Commander Ashtar):  
 I'm sorry.
 
 [00:31:51] Art Bell:  
 You're immortal.
 
-[00:31:52] Caller 6 (Commander Ashtar):  
+[00:31:52] Caller 5 (Commander Ashtar):  
 All beings are immortals. When they live in mortal bodies, they are considered immortals, just as I am today and you are now, and all all those who are listening to the show who are members of the human race. We're immortals who live mortal lives.
 
 [00:32:10] Art Bell:  
 Okay, I can accept that. So so again, you were going to get to why I.
 
-[00:32:16] Caller 6 (Commander Ashtar):  
+[00:32:16] Caller 5 (Commander Ashtar):  
 Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a five million-year-old calendar. It's a five. I'm sorry. It's not a five thousand-year-old calendar. It's a five point three million-year-old calendar. Now, what the reason why 97% of every member of the human race today is feeling inside their bones that something is about to take place. For the past 65 months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
 
 [00:33:24] Art Bell:  
 All right. All right. I'm sorry to interrupt, but I would like to know how it's going to manifest itself when this begins at the end of the Mayan calendar. What should we expect?
 
-[00:33:35] Caller 6 (Commander Ashtar):  
+[00:33:35] Caller 5 (Commander Ashtar):  
 Okay, good question. It's a process. Every every each of the twenty-third age, twenty-three ages that have come and gone from this planet. There's a reconstruction process that planet Earth goes through during a 44 period.
 
 [00:33:54] Art Bell:  
 Reconstructing from what?
 
-[00:33:56] Caller 6 (Commander Ashtar):  
+[00:33:56] Caller 5 (Commander Ashtar):  
 Ah, the planet itself is completely reformed and reconstructed through. you you would call it a cataclysmic process where the continents are pulled under and new ones are brought to the surface. The end of the last age, by the way, was the end of the days of Noah and company. That was 23.6 million years ago.
 
 [00:34:20] Art Bell:  
 Okay, so it's kind of like a reset. In other words, start from zero.
 
-[00:34:25] Caller 6 (Commander Ashtar):  
+[00:34:25] Caller 5 (Commander Ashtar):  
 No, Mother Earth is a living being, and she has to rebuild and reconstruct and transform her body, just as we all do. We cleanse ourselves when we become ill and toxic for different reasons.
 
 [00:34:41] Art Bell:  
 All right. All right. Well, we're drifting here. I appreciate your call, and I appreciate the insights. And certainly, what he said could occur. I mean, there's ample evidence that the earth. There are many who believe that the earth has been populated, then depopulated, right down to the you know the size of bacteria or smaller. And then life again appearing, and it may well have come and gone many times. So that reset that he talked about talked about. Well, you never know. First-time caller line, you're on the air. Good morning.
 
-[00:35:16] Caller 7 (Eric):  
+[00:35:16] Caller 6 (Eric):  
 Yeah, Art. My name's Eric. I'm in East Missoula, Montana.
 
 [00:35:20] Art Bell:  
 Yes, Eric.
 
-[00:35:22] Caller 7 (Eric):  
+[00:35:22] Caller 6 (Eric):  
 Back about 12 years ago, I, me and my dad and a close family friend of ours were traveling back to my hometown of Troy, and we saw something that maybe you could shed some light on because I know that you got a lot of UFO experience there with you.
 
 [00:35:40] Art Bell:  
 Not really. I mean, I've talked about the subject a great deal and seen a couple. That's about it.
 
-[00:35:45] Caller 7 (Eric):  
+[00:35:45] Caller 6 (Eric):  
 Well, maybe maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you've got to understand there weren't nobody on this highway.
 
 [00:35:56] Art Bell:  
 There weren't nobody.
 
-[00:35:58] Caller 7 (Eric):  
+[00:35:58] Caller 6 (Eric):  
 Yeah.
 
 [00:35:59] Art Bell:  
 Okay.
 
-[00:35:59] Caller 7 (Eric):  
+[00:35:59] Caller 6 (Eric):  
 It was probably about ten, eleven o'clock at night, and it was starting to snow a little bit. It was nice and nice and still, and all of a sudden we had this blinking light up above our truck.
 
-[00:36:10] Caller 7 (Eric):  
+[00:36:10] Caller 6 (Eric):  
 We stopped right in the middle of the highway there and got out of the truck, and it was just pure quiet. But this light was up above us.
 
 [00:36:21] Art Bell:  
 How far?
 
-[00:36:22] Caller 7 (Eric):  
+[00:36:22] Caller 6 (Eric):  
 I'd say what it appeared to be was maybe about 200 to 300 feet above us, and it was really bright.
 
 [00:36:29] Art Bell:  
 And
 
-[00:36:31] Caller 7 (Eric):  
+[00:36:31] Caller 6 (Eric):  
 It was just like hovering there, and we couldn't really see what it was coming from or anything. And then it just was gone.
 
 [00:36:40] Art Bell:  
 And that was it, like that?
 
-[00:36:41] Caller 7 (Eric):  
+[00:36:41] Caller 6 (Eric):  
 And this is a really tight valley going up.
 
 [00:36:44] Art Bell:  
 You had no experience, like missing time or anything of that sort, right?
 
-[00:36:48] Caller 7 (Eric):  
+[00:36:48] Caller 6 (Eric):  
 No, but we couldn't explain what this was, and it was completely quiet. We thought like maybe it was a helicopter, but there was no sound whatsoever.
 
 [00:36:55] Art Bell:  
 Helicopters are inherently noisy.
 
-[00:36:58] Caller 7 (Eric):  
+[00:36:58] Caller 6 (Eric):  
 Oh yeah,
 
 [00:36:58] Art Bell:  
 Even the quiet versions.
 
-[00:37:01] Caller 7 (Eric):  
+[00:37:01] Caller 6 (Eric):  
 I mean,
 
 [00:37:01] Art Bell:  
 I doubt it was a helicopter.
 
-[00:37:03] Caller 7 (Eric):  
+[00:37:03] Caller 6 (Eric):  
 And so that's why I was wondering if you could shed some light on what this possibly was. This is this has bothered me for going on 12 years as to what this was. We've, like I said, we stopped and we shut off the truck, and we was standing out there looking, trying to figure out what this was.
 
 [00:37:18] Art Bell:  
 All right, fine. It was a class three saucer from Zeta Reticuli. Does that help?
 
-[00:37:26] Caller 7 (Eric):  
+[00:37:26] Caller 6 (Eric):  
 All right, Art. Thanks.
 
 [00:37:27] Art Bell:  
 I mean, obviously, I'm not going to be able to nail down what it is, it was a light above your vehicle. I have no idea, sir, what it, you know, what it really was. And
 
-[00:37:37] Caller 7 (Eric):  
+[00:37:37] Caller 6 (Eric):  
 You haven't heard anything like that from anybody else.
 
 [00:37:39] Art Bell:  
 Well, of course, I've heard a million stories of lights that, you know, suddenly disappear. Lights that are UFOs, unidentified flying or floating objects, or something. I've heard a million of those stories, but to call me and ask me what is it?
 
-[00:37:57] Caller 7 (Eric):  
+[00:37:57] Caller 6 (Eric):  
 Yeah.
 
 [00:37:57] Art Bell:  
 No way can I any more than the next guy identify what it is. So I appreciate.
 
-[00:38:03] Caller 7 (Eric):  
+[00:38:03] Caller 6 (Eric):  
 Might have been governmental or something.
 
 [00:38:09] Art Bell:  
@@ -1339,25 +1339,25 @@ I've heard about them. I don't know enough in detail to be able to comment in a 
 [01:58:42] Art Bell:  
 Uh huh. Well, you're going to absolutely love it. And you know, in view of what you've done, I would think that you should jump right into that because it sort of parallels what you just said about it being separate, but yet still perhaps measurable. They've done good scientific work at Princeton, and they may be measuring collective consciousness. It's really fascinating. Let's go to the phones. First-time caller line. Good morning. You're on the air with Dr. Parnia.
 
-[01:59:12] Caller 8:  
+[01:59:12] Caller 7:  
 Hello.
 
 [01:59:13] Art Bell:  
 Hello.
 
-[01:59:14] Caller 8:  
+[01:59:14] Caller 7:  
 I didn't know if that was me or not.
 
 [01:59:15] Art Bell:  
 It's you.
 
-[01:59:16] Caller 8:  
+[01:59:16] Caller 7:  
 All right. I've sure had a hard time trying to get to talk to you, but I have a lot of answers. I just don't know if it's the time to release them, and if there's some way— I can't get online, I'm going to...
 
 [01:59:28] Art Bell:  
 All right. Well, do you have a question for my guest?
 
-[01:59:31] Caller 8:  
+[01:59:31] Caller 7:  
 Well, yes. What is the? Are you familiar with the fact that there's been some scientific writings from the early 1700s that speak of a spiritual body and natural body, and that the spiritual body is what goes on; the natural body, of course, stays here. And there's a spiritual mind, a natural mind, and it's rather it's rather
 
 [01:59:59] Art Bell:  
@@ -1423,19 +1423,19 @@ Of the river. And what we now do is we study brain activity, and we can study wh
 [02:05:41] Art Bell:  
 All right, wildcard line, you're on the air with Dr. Parnia. Good morning.
 
-[02:05:46] Caller 9 (Vicki):  
+[02:05:46] Caller 8 (Vicki):  
 Good morning. This is Vicki from Denver.
 
 [02:05:49] Art Bell:  
 Yes, Vicki.
 
-[02:05:49] Caller 9 (Vicki):  
+[02:05:49] Caller 8 (Vicki):  
 And thank you so much for taking my call. I have two really quick questions. One, I've always read about energy. I've always thought of consciousness as energy. We have emotional, kinetic energy, and there's a theory that energy does not die nor is created, but is merely transformed.
 
 [02:06:10] Art Bell:  
 Well, I think that's more than a theory.
 
-[02:06:12] Caller 9 (Vicki):  
+[02:06:12] Caller 8 (Vicki):  
 Yeah, exactly. So I wondered what the doctor had to say about that. And my second note is that I had an NDE back in '79, and just a question about that. My experience was I was pulled through a tunnel to the light and given given the option of whether to go back, and I hesitated. I mean, I didn't hesitate. I said, "I have to go back. I have to go back." In all the readings I've done, I've never heard of anybody that did not hesitate like I did not hesitate, and I wondered if he had come across anyone like that.
 
 [02:06:48] Art Bell:  
@@ -1531,31 +1531,31 @@ It's very disappointing, I have to say.
 [02:14:07] Art Bell:  
 Pathetic to be the biggest question for man, and to have only that going on, is just pathetic. West of the Rockies, you're on the air with Dr. Parnia. Hello.
 
-[02:14:19] Caller 10:  
+[02:14:19] Caller 9:  
 Yes. Hello, Art and Dr. Parnia.
 
 [02:14:21] Art Bell:  
 Hi.
 
-[02:14:22] Caller 10:  
+[02:14:22] Caller 9:  
 I'd like to submit something that may answer both of those questions: survival of consciousness and also an afterlife. Not the kind of consciousness like we're just abstractly floating in an auric egg in space, where you know that I am I and I am me.
 
 [02:14:39] Art Bell:  
 Yes.
 
-[02:14:39] Caller 10:  
+[02:14:39] Caller 9:  
 I'll pray say it way down. 10 years ago, my sister passed on. She was very ill. Seven and a half weeks after that, I was wide awake. So I decided to read. You know, you can't just stare at walls. I was reading nothing more as strange than one of Emerson's essays, "Wide Awake." Almost as though some doctor had just injected me with sodium pentothal or whatever, I couldn't keep my eyes open. A sudden swish, like someone turned a switch. Two seconds later, I was floating above my body, and the next thing I knew, someone was-I'm getting chills even remembering it-holding my hand, and it was tangible, which means whatever body we were manifesting, it was my sister. And I said, "Jerry, it's you." She said, "Well, of course it is." Real matter-of-factly. I was-I and the first thing this shows I had consciousness. I said, "Am I dead? After all, if Jerry is dead and I'm there with her, I was." She said, "Ah, you know, come on, like like you, how foolish. No one is dead. No one dies." And we were actually flying to a place. Don't ask me where. It was like an alabaster illuminated gazebo, and she said, "Please tell everyone in the family that I knew you wouldn't be afraid," which she's correct. "Tell them everything is hunky dory." That was her favorite expression.
 
 [02:15:58] Art Bell:  
 Hunky dory.
 
-[02:15:59] Caller 10:  
+[02:15:59] Caller 9:  
 She. After we talked for a bit, we went back, and then I felt her hand slip away, and the next thing I knew, my body jerked. I mean, so suddenly.
 
 [02:16:07] Art Bell:  
 Back in your body.
 
-[02:16:08] Caller 10:  
+[02:16:08] Caller 9:  
 Yes.
 
 [02:16:09] Art Bell:  
@@ -1573,19 +1573,19 @@ So it's a very specific clinical scenario. Although, once you expand out into th
 [02:16:59] Art Bell:  
 No, we sure don't. And if the answer ultimately to the question is that consciousness does survive, then the kind of thing that that lady just described, it could happen. It could be part of the yes answer. First-time caller line, you're on the air with Doctor Parnia. Good morning.
 
-[02:17:20] Caller 11 (Peter):  
+[02:17:20] Caller 10 (Peter):  
 Hi, my name is Peter.
 
 [02:17:21] Art Bell:  
 Yes,
 
-[02:17:21] Caller 11 (Peter):  
+[02:17:21] Caller 10 (Peter):  
 From Marrero, Louisiana.
 
 [02:17:23] Art Bell:  
 Yes, sir.
 
-[02:17:24] Caller 11 (Peter):  
+[02:17:24] Caller 10 (Peter):  
 I have two questions. I guess we'll ask the first one first. How do I get involved or maybe volunteer for any kind of study to or towards what you do? And secondly, actually the most important one, in anything that you've seen, any of your NDEs, have they seen or spoken to any of their dead family or friends?
 
 [02:17:49] Art Bell:  
@@ -1633,19 +1633,19 @@ Yeah, the people say that. You know, I saw my aunt who died, you know, 30 years 
 [02:20:06] Art Bell:  
 That also is very interesting because it would mean you were having an experience that there was no immediate frame of reference for you might expect to meet mom or dad, but not sort of a further away relative. So that's fascinating. A wild card line: you're on the air with Dr. Parnia. Hello.
 
-[02:20:26] Caller 12:  
+[02:20:26] Caller 11:  
 Hello, Art and Dr. Parnia.
 
 [02:20:28] Sam Parnia:  
 Hello.
 
-[02:20:29] Caller 12:  
+[02:20:29] Caller 11:  
 A quick comment and one good question, please.
 
 [02:20:32] Art Bell:  
 Sure.
 
-[02:20:33] Caller 12:  
+[02:20:33] Caller 11:  
 Art, I had a T-shirt made up for the Starwood Festival that says, "Is our memory an experience?" Question mark. Are our thoughts an experience? Question mark. And is experience an experience? Question mark. Dr. Parnia, since we interpret our sensations through the electrical chemical processes in our brain, what makes the car going by any more real than, say, our dreams or doing DMT, for example?
 
 [02:21:06] Art Bell:  
@@ -1675,25 +1675,25 @@ And so, what we have to understand is that as human beings, we're very limited i
 [02:23:51] Art Bell:  
 Wow. East of the Rockies, you're on the air with Dr. Parnia. Good morning.
 
-[02:23:55] Caller 13:  
+[02:23:55] Caller 12:  
 Good morning, Art and Dr. Parnia. In response to the initial fast blast that indicated some questions about where consciousness is coming from, I wanted to cite the work of John Lorber from Sheffield University that did research on hydrocephalics and found that certain had very high IQs but virtually no brain, just about a millimeter or so of neural tissue lining the inside of the skull. So this flies in the face of the late great Wilder Penfield and his centrencephalic coordination of consciousness, or John C. Eccles and the parietal lobe, and etc. And it really disturbs a number out there that research brain activity when you find that there's virtually no gray matter or lobes or fissures to speak of, and you're talking about people having higher than normal IQs, and lastly, I wanted to respond to the diagnostic procedures for measuring this kind of very delicate activity. Well, far beyond MRI, as nuclear magnetic resonance is superconducting quantum interference technology or SQUIDs, these measure bioelectromagnetic phenomena down to the ionic structure. And coupled with the work of people like William A. Tiller, one of my favorite guests on your show, Art, his work on the power within the vacuum of an atom and the redundancy built throughout the universe makes superluminal communication possible, action at a distance, and it ties in well with the work of Jack Sarfatti and Henry Stapp and Karl Pribram that's looked at the holographic universe. So I thought these might be some interesting directions to pursue. Karl Pribram, Jack Sarfatti, yes, Tony Maytiller would be a good person to have on at some point.
 
 [02:25:38] Art Bell:  
 All right, discuss
 
-[02:25:39] Caller 13:  
+[02:25:39] Caller 12:  
 The non-locality of the universe and how things can in fact be transmitted in a very physical way.
 
 [02:25:45] Art Bell:  
 All right, excellent, all excellent suggestions, and obviously, Doctor, your work could take many, many different directions, but with so few people doing the research, I just, you know, it. I can see how you've got to stay right on course for now. Anyway, someday maybe the world will wake up west of the Rockies. You're on the air with Doctor Parnia. Hello, hello,
 
-[02:26:12] Caller 14 (Susan):  
+[02:26:12] Caller 13 (Susan):  
 Hi. This is Susan.
 
 [02:26:14] Art Bell:  
 Okay, Susan, you're going to have to yell at us. You're not too loud.
 
-[02:26:16] Caller 14 (Susan):  
+[02:26:16] Caller 13 (Susan):  
 Hi, this is Susan. I'm from Los Angeles. In 2000, I had two NDEs from, one from open heart surgery and one from cardiac arrest. five months later, I've also been a person who's studied consciousness most of my life, and I would like to ask the doctor, the question between measuring consciousness through, you know, activity in the brain and perhaps measuring consciousness through the seat of the soul electromagnetically, like Dr. Moss measured with Kirlian photography. And if perhaps there he could comment on whether the possibility exists that the brain is nothing more than a gathering place of information that definitely experiences.
 
 [02:27:09] Art Bell:  
@@ -1705,7 +1705,7 @@ I'm sure that in theory, of course, yes. The answer to that question is yes. Tha
 [02:27:59] Art Bell:  
 Well, I think that it may be, and it's probably worth investigation. But again, I understand your narrow field. Caller, I'm sorry. Anything else?
 
-[02:28:07] Caller 14 (Susan):  
+[02:28:07] Caller 13 (Susan):  
 Yeah, I would just sort of like to comment on my own experience, and that's that. I do believe that consciousness exists in a place other, in addition to existing in the mind and being measurable in the mind. That it's also felt in the seat of the soul, and that that's the part that we talk about that that continues on. My own personal experience is that you know I saw lots of things that you know family members that I knew were related to me but had no idea who they were in tunnels saw and you know had communication with my grandmother and something you know much greater than me behind her at the same time that forever changed my life. And when I listen to you know trying to approach it from a scientific point of view, and while I understand your guest is a clinician, what I'd like to tell you from my own personal experience is that I don't know that I could ever have understood it with my mind, but I certainly understand it with my soul.
 
 [02:29:21] Art Bell:  

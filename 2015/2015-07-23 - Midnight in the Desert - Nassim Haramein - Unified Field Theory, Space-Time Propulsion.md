@@ -1190,10 +1190,10 @@ Okay, caller, does that answer it?
 Beautiful. Thank you. Exactly what I was looking for.
 
 [02:06:43] Art Bell:  
-All right, I'm glad we were able to deliver. Take care. We were short on time. Very quickly, Tampa, Florida, it's Midnight. You are on. Hi.
+All right, I'm glad we were able to deliver. Take care. Boy, we're short on time. Very quickly, Tampa, Florida, it's Midnight. You are on. Hi.
 
 [02:06:55] Caller 8 (Jimmy):  
-Hi, Art. Jim. I am Jimmy. How are you doing, Art?
+Hi, Art. Jim, I mean, Jimmy. How are you doing, Art?
 
 [02:06:57] Art Bell:  
 Good, Jimmy. We don't have much time. What kind of question?
@@ -1250,10 +1250,10 @@ Okay, good.
 I'd like to preface this question for your guest with, "I'm an evil billionaire."
 
 [02:12:40] Art Bell:  
-It's the Donald.
+It's the Donald! No?
 
 [02:12:43] Caller 9:  
-No. Well, now instead of running for president this year, I decided that I would love to build an anti-gravity chamber in my house.
+Well, no, instead of running for president this year, I decided that I would love to build an anti-gravity chamber in my house.
 
 [02:12:52] Art Bell:  
 Okay,
@@ -1268,7 +1268,7 @@ Okay,
 And hoping your guest can answer them. When I'm floating in the air, now I kidnapped some of the best scientists from around the world to work on this, but they seem to not be able to answer the question of fire. Will I be able to smoke my marijuana as I float? Because if I can't float to a bag of Cheetos, I don't want to do it.
 
 [02:13:22] Art Bell:  
-Well, that probably leads to the question. One way to travel would be to you know modulate gravity, and this guy obviously travels a different way. He waited all that time, all that time, to say that.
+Well, that probably leads to the question. One way to travel would be to you know modulate gravity, and this guy obviously travels a different way. He waited all that time, all that time, to say that. Sheesh.
 
 [02:13:40] Nassim Haramein:  
 Oh my God! If I knew, I could have reduced my 30 years' research long ago.
@@ -1277,7 +1277,7 @@ Oh my God! If I knew, I could have reduced my 30 years' research long ago.
 Yeah, Adam on Skype. You're on the air with Nassim.
 
 [02:13:51] Caller 10 (Adam):  
-Hey, hey, you're you sound better than ever on this digital network here.
+Hey, hey, Art. You sound better than ever on this digital network here.
 
 [02:13:55] Art Bell:  
 Oh, it is. It's pretty cool, isn't it?
