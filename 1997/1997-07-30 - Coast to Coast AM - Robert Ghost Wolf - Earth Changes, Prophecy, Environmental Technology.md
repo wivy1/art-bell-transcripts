@@ -789,10 +789,10 @@ I better stop you before you finish this.
 Okay.
 
 [02:33:14] Art Bell:  
-You really only have fifty left.
+You really only have 50 left.
 
 [02:33:16] Robert Ghost Wolf:  
-We really only have fifty left.
+We really only have 50 left.
 
 [02:33:18] Art Bell:  
 Well, my advice to you is to, if you're talking about ordering manuscripts, there's no point in giving out an address. They're

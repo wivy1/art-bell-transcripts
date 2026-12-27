@@ -2187,7 +2187,7 @@ Yeah, he came and went. He needed a new fidget. He lost his fidget. So I've been
 How many? How many fidgets do you usually carry on your person?
 
 [02:05:09] Mr. Fidget:  
-Oh well, you know I don't want to go out usually without twenty.
+Oh well, you know I don't want to go out usually without 20.
 
 [02:05:12] Art Bell:  
 20 fidgets.

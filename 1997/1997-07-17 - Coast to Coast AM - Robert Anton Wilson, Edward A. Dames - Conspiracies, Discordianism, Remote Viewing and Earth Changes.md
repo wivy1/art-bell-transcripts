@@ -614,7 +614,7 @@ Okay. Well, great. I appreciate it, Art, and thank you, Mr. Wilson.
 All right, take care, sir. How many books have you sold? 30 books in print. How many have you sold?
 
 [00:51:30] Robert Anton Wilson:  
-I'm not sure. My agent wrote several years ago that my worldwide sales had reached half a million. That's not all the books together, but that was several years ago, so it's probably close to a million now, I guess.
+I'm not sure. My agent wrote several years ago that my worldwide sales had reached half a million. That's not all the books together, but that was several years ago, so it's probably close to 1 million now, I guess.
 
 [00:51:43] Art Bell:  
 So much.

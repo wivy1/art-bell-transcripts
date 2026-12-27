@@ -517,7 +517,7 @@ It's money, and money seems seems to be the whole point. It's dogs and cats, roa
 All right. Again, in England, we've got this horrid thing: cows being fed cows. We end up with mad cow disease. We end up with brain problems in humans. Is it not possible? I mean, what is the difference between that and what they're doing here? In other words, if dogs are eating dogs and cats, cats are eating cats. Isn't it possible that exactly the same thing, maybe with some horrible little twist or modification, could come out of this process? I mean, they did it a lot of years in Great Britain before mad cow disease began.
 
 [00:35:58] Ann N. Martin:  
-Oh yes, yes, definitely. There's no doubt. I've questioned the U.S. government and a number of veterinarians in the U.S. as far as could dogs and cats develop this disease, not only from eating dogs and cats, but from eating livestock in the U.S. Because the material that's going into the dog and cat food is well, the worst of the worst. And cats in England, there are over a hundred now that have died from this disease.
+Oh yes, yes, definitely. There's no doubt. I've questioned the U.S. government and a number of veterinarians in the U.S. as far as could dogs and cats develop this disease, not only from eating dogs and cats, but from eating livestock in the U.S. Because the material that's going into the dog and cat food is well, the worst of the worst. And cats in England, there are over 100 now that have died from this disease.
 
 [00:36:35] Art Bell:  
 Wait, wait, wait, wait! You didn't tell me that before. In England, there are over 100 cats that have died of what disease?

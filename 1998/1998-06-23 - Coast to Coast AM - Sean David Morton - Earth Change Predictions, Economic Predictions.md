@@ -245,13 +245,13 @@ One would think, but it's just that I'm telling you, everything he's going to do
 Yeah, everybody, listen to shortwave. You want to know what's really going on? Listen to shortwave. Listen to the BBC. Listen to Moscow. Listen to the world, and you'll know what's going on. Because in our media in this country, we live in our own spin. We really live in our own spin, Sean.
 
 [00:19:10] Sean David Morton:  
-Well, people don't realize that there are, and of course you realize this probably more than well more than anybody that the 25,000 forms of communication in the United States, those being books and newspapers and magazines and radio stations and TV stations, they're all owned by what would you say, thirty guys, twenty, ten,
+Well, people don't realize that there are, and of course you realize this probably more than well more than anybody that the 25,000 forms of communication in the United States, those being books and newspapers and magazines and radio stations and TV stations, they're all owned by what would you say, 30 guys, 20, 10,
 
 [00:19:27] Art Bell:  
-Maybe thirty.
+Maybe 30.
 
 [00:19:28] Sean David Morton:  
-Maybe I would say about thirty, yeah, and they control most of what's heard in the American press and the American media. It's not quite as controlled because of the independent control over a lot of the media outlets in the rest of the world.
+Maybe I would say about 30, yeah, and they control most of what's heard in the American press and the American media. It's not quite as controlled because of the independent control over a lot of the media outlets in the rest of the world.
 
 [00:19:41] Art Bell:  
 I often wonder, Sean, how I'm able to do what I do. I'm owned by one of the largest broadcasting corporations in the world.

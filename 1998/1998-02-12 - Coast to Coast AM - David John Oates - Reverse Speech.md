@@ -1817,7 +1817,7 @@ So let me just pick out some of the clearest ones. Then, yeah, I like I said, I 
 I can see that.
 
 [01:38:44] David John Oates:  
-I rejected a lot of them for airplay. I think only about thirty or thirty-five went up on my site out of a possible hundred that I could choose from. Such a thick accent and words. I found reversals with a couple of English words in it. Then the Egyptian words as well.
+I rejected a lot of them for airplay. I think only about 30 or 35 went up on my site out of a possible 100 that I could choose from. Such a thick accent and words. I found reversals with a couple of English words in it. Then the Egyptian words as well.
 
 [01:39:01] Art Bell:  
 Well, you know that's very revealing, anyway.

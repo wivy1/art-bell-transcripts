@@ -2417,10 +2417,10 @@ Southern city.
 Southern city.
 
 [02:33:20] Caller 23:  
-Yes. About two hundred thousand.
+Yes. About 200,000.
 
 [02:33:22] Art Bell:  
-Two hundred thousand.
+200,000.
 
 [02:33:23] Caller 23:  
 Yes.

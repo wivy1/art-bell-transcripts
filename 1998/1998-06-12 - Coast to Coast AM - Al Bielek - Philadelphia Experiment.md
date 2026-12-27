@@ -656,7 +656,7 @@ Well, on the second test, the big one, we didn't really go to sea. We were still
 Right, you were in the.
 
 [00:44:35] Al Bielek:  
-We had a total personnel of about thirty on board. There was something like twenty-five. It was about twenty sailors and ten officers, including Duncan and myself.
+We had a total personnel of about 30 on board. There was something like 25. It was about 20 sailors and 10 officers, including Duncan and myself.
 
 [00:44:47] Art Bell:  
 All right. You and Duncan were again in the same place as you had been previously in the control room.
@@ -671,7 +671,7 @@ In the control room.
 That's right.
 
 [00:44:56] Art Bell:  
-There were how many on deck? Would you say about eighteen?
+There were how many on deck? Would you say about 18?
 
 [00:44:59] Al Bielek:  
 There was again about eight,

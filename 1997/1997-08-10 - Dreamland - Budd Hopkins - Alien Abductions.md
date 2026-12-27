@@ -1037,7 +1037,7 @@ Yes.
 I'm always curious. Are you still in touch with some of these people to still go through their experiences?
 
 [01:49:21] Budd Hopkins:  
-Absolutely. I have a huge network. I've worked with now over 600 people one on one. Abductees that I've dealt with. This is over the past 20-some years, and I am in touch frequently with some of the abductees. I try to chat with them whenever I can. It's a huge number of people. Of course, I don't get keep in touch with six hundred.
+Absolutely. I have a huge network. I've worked with now over 600 people one on one. Abductees that I've dealt with. This is over the past 20-some years, and I am in touch frequently with some of the abductees. I try to chat with them whenever I can. It's a huge number of people. Of course, I don't get keep in touch with 600.
 
 [01:49:48] Art Bell:  
 But I was about to ask how you vet the cases. In other words, there are probably people constantly writing you. I can only imagine how many letters.

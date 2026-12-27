@@ -1615,7 +1615,7 @@ Yeah, this is Jane from Austintown, Ohio.
 Greetings.
 
 [02:08:11] Caller 6 (Jane):  
-Greetings. I have some questions to ask you about the astral plane. Okay. I wanted to know, are there twelve dimensions? I think nuclear physicists are speculating that there are twelve dimensions. Would that be true? And they could be symbolized by the signs of the zodiac.
+Greetings. I have some questions to ask you about the astral plane. Okay. I wanted to know, are there 12 dimensions? I think nuclear physicists are speculating that there are 12 dimensions. Would that be true? And they could be symbolized by the signs of the zodiac.
 
 [02:08:31] Albert Taylor:  
 Is

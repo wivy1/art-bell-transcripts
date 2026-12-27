@@ -875,7 +875,7 @@ First name, but let let us say for a second that he told you the truth, which I 
 Yes, sir.
 
 [01:21:20] Art Bell:  
-Let's say for the sake of conversation, it was one hundred. He claims that he had 20 faxes, and he had requested of NASA the very worst of what people sent. Now, does journalistic integrity require that you print a representative sample of what was received?
+Let's say for the sake of conversation, it was 100. He claims that he had 20 faxes, and he had requested of NASA the very worst of what people sent. Now, does journalistic integrity require that you print a representative sample of what was received?
 
 [01:21:38] Lindsey Tackett:  
 No, sir.
