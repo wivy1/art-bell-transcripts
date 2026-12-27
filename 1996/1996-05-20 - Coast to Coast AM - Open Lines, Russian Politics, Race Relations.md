@@ -1173,7 +1173,7 @@ Right. One for the enlisted men.
 Right, and then, and of which a part has been made public. Right. The other one hasn't been read from at all, or hasn't hasn't been made public. One thing I would like to know is whether those notes were written in his own handwriting, or whether, on the other hand, they were typed, or perhaps written out in all caps, something like that. And if they were typed, were they signed? I mean, I would certainly be satisfied if you know if it was clear that they were written in his own handwriting.
 
 [01:17:45] Art Bell:  
-Well, what would make me suspicious is if we found in one of them a paragraph that said, "And by the way, I cannot believe the innocence of the Clintons." Look, thank you. I have no reason to believe it's anything but a suicide. Now, what I am slightly suspicious about is that there may be more to it, folks, than we have been led to believe. In other words, there may be reasons beyond the medals that he wore. I am going to screen some calls between now and the end of the news at the top of the hour. Again, referring to the 60 Minutes piece on the Turner diaries by Dr. William Pierce, a Ph.D., a physicist, a man who has written virtually the bible for the extreme right wing politically in America. is regarded that way. A man who believes that we should get rid of all the blacks, Hispanics, and Jews, and get back the America we lost. A man who believes that America is disintegrating because of racial mixing. What I would like is somebody who agrees with Mr. Pierce. And so, if you agree with Mr. Pierce and these two statements that I just gave you, that are attributed to him, call me at area code 702-727-1222. If you sincerely agree, if you are a student of the Turner Diaries, then I want to hear from you. Everybody else, hold off on that line. I'm going to be screening calls during the news to get somebody willing to argue in a debate. Somebody who agrees with the Turner Diaries. If that's you, call me now at 702-727-1222, and we will have a debate. Be right back.
+Well, what would make me suspicious is if we found in one of them a paragraph that said, "And by the way, I cannot believe the innocence of the Clintons." Look, thank you. I have no reason to believe it's anything but a suicide. Now, what I am slightly suspicious about is that there may be more to it, folks, than we have been led to believe. In other words, there may be reasons beyond the medals that he wore. I am going to screen some calls between now and the end of the news at the top of the hour. Again, referring to the 60 Minutes piece on the Turner Diaries by Dr. William Pierce, a Ph.D., a physicist, a man who has written virtually the bible for the extreme right wing politically in America. is regarded that way. A man who believes that we should get rid of all the blacks, Hispanics, and Jews, and get back the America we lost. A man who believes that America is disintegrating because of racial mixing. What I would like is somebody who agrees with Mr. Pierce. And so, if you agree with Mr. Pierce and these two statements that I just gave you, that are attributed to him, call me at area code 702-727-1222. If you sincerely agree, if you are a student of the Turner Diaries, then I want to hear from you. Everybody else, hold off on that line. I'm going to be screening calls during the news to get somebody willing to argue in a debate. Somebody who agrees with the Turner Diaries. If that's you, call me now at 702-727-1222, and we will have a debate. Be right back.
 
 [01:20:41] Art Bell:  
 It is indeed. I'm Art Bell, and we're still looking for somebody. I've had many wannabes, but nobody who actually wants to argue the point. 60 Minutes did a big piece on the Turner Diaries. Dr. William Pierce. They interviewed Dr. Pierce. The Turner Diaries are coming out once again. Turner Diaries are a collection of well, it's kind of a- actually, it's a fiction that, unfortunately, today appears to have become reality with the explosion in Oklahoma City. At any rate, Doctor Pierce Sunday said that or agreed that his philosophy basically says that we have got to get rid of the blacks, Hispanics, and Jews and get back the America we have lost. Quoting 60 Minutes, he believes that America is disintegrating because of racial mixing. Do you agree with that? If you agree with that, call me at area code 702-727-1222. If you don't agree with that, don't call me on that number, because you'll just be wasting your money. I'm looking for somebody who basically agrees with those incredible tenets. If I find that person, we will do a debate. And for this purpose, I am screening calls, so it'd be an absolute waste of your money to call that number otherwise. But if you agree with those statements, call now 702-727-1222. If you disagree, any other number will do. So in a moment, I think we'll have ourselves a little debate on that exact topic
@@ -1206,7 +1206,7 @@ Okay, I'm sorry.
 Thank you. No, what he said was we should get rid of the blacks, Jews, and Hispanics to get back the America we lost, and that America is disintegrating because of race mixing. If you agree with that, then call me at 702-727-1222. And again, on that line, you're on the air. Hello.
 
 [01:24:01] Caller 22:  
-Yes, I have not read the Turner diaries either, but I do believe that there's serious problems with minorities in this country in terms that if you take
+Yes, I have not read the Turner Diaries either, but I do believe that there's serious problems with minorities in this country in terms that if you take
 
 [01:24:11] Art Bell:  
 Sir, I read the two statements. Do you agree with those?
@@ -1245,7 +1245,7 @@ Douglas. Okay, Douglas. You're on. Hold on a second while I find somebody to deb
 Okay.
 
 [01:24:49] Art Bell:  
-All right. That's Douglas, and he agrees with the statements made in the Turner diaries. Now we're going to screen calls and find somebody who radically disagrees, and we will then have a debate. And let me see. Do you disagree with the Turner diaries statement?
+All right. That's Douglas, and he agrees with the statements made in the Turner Diaries. Now we're going to screen calls and find somebody who radically disagrees, and we will then have a debate. And let me see. Do you disagree with the Turner Diaries statement?
 
 [01:25:06] Caller 24 (Curtis):  
 Yes, I do.
@@ -1962,7 +1962,7 @@ All right. Stand by. I'm going to put you on hold. All right.
 All right.
 
 [01:51:01] Art Bell:  
-All right. There is Dale, who obviously agrees with the Turner diaries. Let's get someone now who does not. If that is you, call now. All right. Here we go again. This is Dale, somewhere up in Oregon, right, Dale?
+All right. There is Dale, who obviously agrees with the Turner Diaries. Let's get someone now who does not. If that is you, call now. All right. Here we go again. This is Dale, somewhere up in Oregon, right, Dale?
 
 [01:51:37] Caller 28 (Dale):  
 Yeah.
@@ -1974,7 +1974,7 @@ All right. And your debate partner is going to be Shirley. And Shirley, where ar
 I'm in Oregon, also.
 
 [01:51:45] Art Bell:  
-Okay, two Oregon callers. You heard what Dale believes. The air belongs to the two of you. Subject: the subject matter in the Turner diaries.
+Okay, two Oregon callers. You heard what Dale believes. The air belongs to the two of you. Subject: the subject matter in the Turner Diaries.
 
 [01:51:55] Caller 29 (Shirley):  
 Go ahead, Dale.

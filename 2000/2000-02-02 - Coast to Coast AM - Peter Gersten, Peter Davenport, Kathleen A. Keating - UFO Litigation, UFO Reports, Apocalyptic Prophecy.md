@@ -537,7 +537,7 @@ All right, coming up in a moment. Boy, have I got something for you. Her name is
 [00:38:01] Art Bell:  
 Well, all right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate, involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
 
-Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called "Torn Sky" and "The Final Warning." Kathleen is the published author of a suspense novel, "Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. "Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, your survival guide to the new millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
+Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called "Torn Sky" and "The Final Warning." Kathleen is the published author of a suspense novel, "Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. "Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, Your Survival Guide to the New Millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
 
 [00:40:25] Kathleen A. Keating:  
 Well, thanks, Art. You've had quite a night already, haven't you?
@@ -684,7 +684,7 @@ Oh, you know, about 10 years in this particular area.
 Yeah. Long enough to know that maybe I shouldn't have gotten into it, but I can't let go of it now. There's just too much there.
 
 [00:46:28] Art Bell:  
-All right. Well, the final warning is obviously just a dire title all by itself. So, politics, prophecy, everything that's presently going on in the world-I guess we could roll over a million things of the environment and what politically what we think is about to happen, and lots of other things in the our social condition. We discussed all those things with Father Malachi Martin.
+All right. Well, The Final Warning is obviously just a dire title all by itself. So, politics, prophecy, everything that's presently going on in the world-I guess we could roll over a million things of the environment and what politically what we think is about to happen, and lots of other things in the our social condition. We discussed all those things with Father Malachi Martin.
 
 [00:46:56] Kathleen A. Keating:  
 Right.
@@ -1264,7 +1264,7 @@ Within a year or two.
 Within a year or two, if not sooner. From what I've been told, the mechanism is in place and it's moving.
 
 [01:14:31] Art Bell:  
-All right, all right, Kathleen, hold it right there. We are at the top of an hour. Ever pulling out the proper bumper music. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is my guest. She's talking about the Final Warning.
+All right, all right, Kathleen, hold it right there. We are at the top of an hour. Ever pulling out the proper bumper music. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is my guest. She's talking about The Final Warning.
 
 [01:16:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

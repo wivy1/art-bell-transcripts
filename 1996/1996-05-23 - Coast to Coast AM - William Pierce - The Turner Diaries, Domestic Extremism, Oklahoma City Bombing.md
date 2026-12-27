@@ -29,7 +29,7 @@ Quick atomic weapons,
 If necessary.
 
 [00:05:36] Art Bell:  
-Actually, I agree with you on all of that. I really do. I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner diaries.
+Actually, I agree with you on all of that. I really do. I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner Diaries.
 
 [00:06:12] William Pierce:  
 Well, let me continue.
@@ -461,7 +461,7 @@ Excuse me.
 That's a message.
 
 [00:50:59] William Pierce:  
-Well, the folks who were fighting against the government in the Turner diaries were concerned about a specific threat, and that was this computerized identity card system-
+Well, the folks who were fighting against the government in the Turner Diaries were concerned about a specific threat, and that was this computerized identity card system-
 
 [00:51:17] Art Bell:  
 Yes.

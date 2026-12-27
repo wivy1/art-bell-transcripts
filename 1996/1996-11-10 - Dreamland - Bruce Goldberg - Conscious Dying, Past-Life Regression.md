@@ -1029,7 +1029,7 @@ Very remarkable. Yes, indeed. All right, we don't have a lot of time before the 
 New one, Soul Healing, now.
 
 [00:57:40] Art Bell:  
-Well, no, I'm still talking about the search for grace. Soul Healing is not out yet, is it?
+Well, no, I'm still talking about The Search for Grace. Soul Healing is not out yet, is it?
 
 [00:57:44] Bruce Goldberg:  
 It'll be out next month.
@@ -1043,10 +1043,10 @@ Okay, well there's also Past Lives, Future Lives, but
 [00:57:50] Art Bell:  
 All right.
 
-That's right, and the search for Grace available how?
+That's right, and The Search for Grace available how?
 
 [00:57:53] Bruce Goldberg:  
-Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my 1-800-KARMA-4-U number, or 1-800-527-6248. The search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
+Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my 1-800-KARMA-4-U number, or 1-800-527-6248. The Search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
 
 [00:58:10] Art Bell:  
 Okay, but it's 1-800-KARMA-4-U for what's out there right now.
@@ -1748,7 +1748,7 @@ Well, again, he's referring to what I alluded to earlier about the mystery schoo
 All right, Doctor Goldberg, we are at the end of a program. Again, they just go like that. The books that you have out now that are available now are available by calling 1-800-KARMA-4-U. Is that correct?
 
 [01:23:08] Bruce Goldberg:  
-That's correct. It's 1-800-527-6248. It's Past Lives, Future Lives, Ballantine book, and the Search for grace. I'll also be in Virginia Beach at December 29th and 30th for the ARE conscious dying and past life regression workshop. I'll be in Beverly Hills at the Beth Jacob Congregation on Olympic Boulevard in Beverly Hills, Los Angeles, week from tonight on the 17th of November. And the again, by the way, your listeners will call me. There, I'll be happy to send them a free little hypnotic exercise about how they can enter into their own trance without the paralysis that we discussed, and information how they can do their own conscious dying too.
+That's correct. It's 1-800-527-6248. It's Past Lives, Future Lives, Ballantine book, and The Search for Grace. I'll also be in Virginia Beach at December 29th and 30th for the ARE conscious dying and past life regression workshop. I'll be in Beverly Hills at the Beth Jacob Congregation on Olympic Boulevard in Beverly Hills, Los Angeles, week from tonight on the 17th of November. And the again, by the way, your listeners will call me. There, I'll be happy to send them a free little hypnotic exercise about how they can enter into their own trance without the paralysis that we discussed, and information how they can do their own conscious dying too.
 
 [01:23:42] Art Bell:  
 All right, and that that also is available. Same number?
