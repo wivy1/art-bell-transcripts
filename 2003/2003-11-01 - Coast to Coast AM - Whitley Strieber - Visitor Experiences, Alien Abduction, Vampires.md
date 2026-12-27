@@ -464,7 +464,13 @@ Well, he leaves me with the conclusion that there are two sets. There's the film
 Well, let's talk about that a little bit. Suppose there was a flying saucer that NASA got a photograph of during an Apollo mission. What do you think they would do with that photograph? Well, I can tell you, they'd fiddle with it. And why would they fiddle with it? Because, well, because of Brookings. Same old reason. The Brookings report made it absolutely crystal clear that if there was contact with others, the American people, the world's people, would not be told because they couldn't handle it. So, do I think they might fiddle with a photograph like that? Why, yes, I do. So that some scientists would be, or at least give that man the impression in the article that something had been fiddled with. Well, maybe. First-time caller line, you're on the air. Hello.
 
 [00:39:51] Caller 7 (Ray):  
-Hi, Art. Hi, Ray. I'm in a truck in Illinois.
+Hi, Art.
+
+[00:39:52] Art Bell:  
+Hi.
+
+[00:39:52] Caller 7 (Ray):  
+This is Ray. I'm in a truck in Illinois.
 
 [00:39:54] Art Bell:  
 In a truck in Illinois.
@@ -473,10 +479,10 @@ In a truck in Illinois.
 Yes, sir.
 
 [00:39:56] Art Bell:  
-All right.
+All right. Oh, I hear it!
 
-[00:39:57] Art Bell:  
-Oh, I hear it.
+[00:39:59] Caller 7 (Ray):  
+Uh-
 
 [00:39:59] Art Bell:  
 Yes, sir.
@@ -485,7 +491,13 @@ Yes, sir.
 I just wanted to encourage all the listeners that listen on WLS to call them and tell them we'd like to have the last hour through the week and from midnight on Saturday and Sunday they start putting other shows on. We missed the last hour all through the week. Right now I'm listening on 1200 out of San Antonio with my CC Radio sitting on the dash.
 
 [00:40:23] Art Bell:  
-Well, that's a rockin' radio, I'll tell you. Yeah. Yo, okay. Well, hey, call up WLS and say, hey there. Let's straighten out the coast hours, shall we? There are folks in Chicago. We'd really appreciate that. WLS is a fine radio station. I'm sure they'll make the right decision.
+Well, that's a rockin' radio, I'll tell you.
+
+[00:40:26] Caller 7 (Ray):  
+Yeah.
+
+[00:40:26] Art Bell:  
+Yo, okay. Well, hey, call up WLS and say, hey there. Let's straighten out the coast hours, shall we? There are folks in Chicago. We'd really appreciate that. WLS is a fine radio station. I'm sure they'll make the right decision.
 
 [00:40:38] Caller 7 (Ray):  
 We've talked to the manager several times on one of the other talk shows, and he seems to think that they're more interested in hearing. I can't remember the other man's name, but anyway,

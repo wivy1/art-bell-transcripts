@@ -563,7 +563,19 @@ Thank you.
 Take care. I think what's happening, and this is just my guess, is that we have some deniability with regard to the Northern Alliance. I think they're building it that way. Why do I think that? Well, because we've said we're not really going. They shouldn't expect help from us. But on the other hand, Russia is announcing that they're pumping more arms and help to the Northern Alliance, and I would imagine that Russia is doing that with our wink and a nod, right? First-time caller line. You're on the air.
 
 [00:34:48] Caller 9 (Art):  
-Hi, Art. Hello. Hi, man. It's good to talk to you. Been listening to you for a couple years here.
+Hi, Art.
+
+[00:34:49] Art Bell:  
+Hello.
+
+[00:34:50] Caller 9 (Art):  
+Hi, man. It's good to talk to you.
+
+[00:34:51] Art Bell:  
+And-
+
+[00:34:52] Caller 9 (Art):  
+Been listening to you for a couple years here.
 
 [00:34:54] Art Bell:  
 Where are you, my friend?

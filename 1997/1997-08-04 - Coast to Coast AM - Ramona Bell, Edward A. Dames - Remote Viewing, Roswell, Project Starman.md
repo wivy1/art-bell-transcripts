@@ -1520,7 +1520,13 @@ Actually, you did one time.
 Did I?
 
 [02:21:32] Caller 5 (Richard and Charles):  
-It was me. It was almost at the end of the show. This is Charles, the son. It was the very end of the show, and the last time Ed was on, I believe, and he had already signed off. And I called in and babbled a couple of seconds.
+It was me. It was almost at the end of the show. This is Charles, the son. It was the very end of the show, and the last time Ed was on, I believe, and he had already signed off. And I called in and babbled-
+
+[02:21:45] Art Bell:  
+Oh.
+
+[02:21:46] Caller 5 (Richard and Charles):  
+A couple of seconds.
 
 [02:21:47] Art Bell:  
 How long was the course that you folks took?
@@ -1565,7 +1571,13 @@ Do you use this now? In your, I don't want to say everyday lives, but do you use
 We have used it since graduation. I have used it since graduation. This is Richard, and haven't used it for a time, and I need to get back to it, and I need to be in touch with Ed for some refreshment.
 
 [02:23:26] Art Bell:  
-All right. In here? All right. Well, listen, both of you. I won't hold you. I really thank you for coming on at this late hour.
+All right.
+
+[02:23:26] Caller 5 (Richard and Charles):  
+Same here. Charles.
+
+[02:23:29] Art Bell:  
+All right. Well, listen, both of you. I won't hold you. I really thank you for coming on at this late hour.
 
 [02:23:34] Caller 5 (Richard and Charles):  
 And I would just like to say, in closing, I say to for on behalf of our world anyway, thanks to Ed and Joni and all of the Psi Tech staff for bringing this great skill into the population.
@@ -1574,7 +1586,16 @@ And I would just like to say, in closing, I say to for on behalf of our world an
 All right, gentlemen. Thank you.
 
 [02:23:54] Caller 5 (Richard and Charles):  
-Thank you, Richard. Thank you, Ed. Good to hear your voice.
+Thanks, Ed.
+
+[02:23:54] Ed Dames:  
+Richard and Charles.
+
+[02:23:55] Caller 5 (Richard and Charles):  
+Thanks, Ed.
+
+[02:23:55] Ed Dames:  
+Good to hear your voice.
 
 [02:23:56] Art Bell:  
 Well, there you are, Ed. A couple of graduates. Let's turn our attention for a moment to Malachi, Father Malachi Martin. He is one of the most intriguing, real individuals that I've ever had the pleasure to interview. And he has made certain references to the future that seem to coincide with yours, Ed, as by the way the Hopis have as well in their prophecy. So much of this seems to have a lot of synchronicity to it regarding our rather immediate future. What can you tell us about Father Martin?

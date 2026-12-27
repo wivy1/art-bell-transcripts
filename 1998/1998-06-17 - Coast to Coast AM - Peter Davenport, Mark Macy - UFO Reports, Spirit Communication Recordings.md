@@ -2732,25 +2732,25 @@ To prove my insanity, probably on here.
 To prove your insanity?
 
 [04:01:55] Caller 23 (Duane):  
-Yeah. I would, or okay, what's on your mind that I could maybe ask? As for your proof to you, or I have had A's through the first semester of the ninth grade. That's as far as I went, and all I have is a GED.
+Yeah. I would, or okay, what's on your mind that I could maybe ask? As for your proof to you, and- or I have had A-pluses through the first semester of the ninth grade. That's as far as I went, and all I have is a GED.
 
 [04:02:10] Art Bell:  
-Okay, Mister Purifier, I appreciate the call, but You ramble us a bit. Why didn't you get your GED? The purifier. I like Gabriel better. West of the Rockies. You're on the air.
+Okay, Mister Purifier, I appreciate the call, but you rambleth a bit. Glad you got your GED. Phew. The Purifier. I like Gabriel better. West of the Rockies. You're on the air.
 
 [04:02:28] Caller 24 (Samantha):  
-Oh, I can't believe I got through.
+Art, I can't believe I got through.
 
 [04:02:29] Art Bell:  
 That's what everybody keeps saying.
 
 [04:02:31] Caller 24 (Samantha):  
-I know. It's amazing how much time we spend trying to dial them. There's so much of the program. It's unfortunate, but there you are.
+I know. It's amazing how much time we spend trying to dial and miss so much of the program. It's unfortunate, but there you are.
 
 [04:02:37] Art Bell:  
 Where are you?
 
 [04:02:38] Caller 24 (Samantha):  
-I'm in West Hollywood, in Los Angeles, and I'm listening to Ontario Geo.
+I'm in West Hollywood, in Los Angeles, and I'm listening to you on KOGO.
 
 [04:02:42] Art Bell:  
 Okay.

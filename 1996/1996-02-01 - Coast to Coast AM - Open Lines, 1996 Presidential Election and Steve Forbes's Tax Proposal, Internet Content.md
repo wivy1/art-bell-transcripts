@@ -3181,16 +3181,22 @@ Well, exactly. That's the same way I feel about it. You know, I believe marriage
 Well, I, you know, I don't. I'm not in favor of getting, thank you very much, Jose, into the middle of people's lives, and as you know, this is what Forbes said, and I kind of agree with it. You know what they do if they want to live together-that's their business. But as far as the state sanctioning that kind of a relationship, I don't think so. That's one step toward the way Rome was, or one one big step for mankind, to use an Armstrongism. We'll be back.
 
 [02:28:16] Art Bell:  
-Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that west of the Rockies. You're on the air. Hi.
+Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that. West of the Rockies, you're on the air. Hi.
 
 [02:28:40] Caller 31 (Barb):  
-Hi, Barb. It's Barb from Bellevue, KOMO Country.
+Hi, Art. This is Barb from Bellevue, KOMO Country.
 
 [02:28:43] Art Bell:  
 Hello, Barb.
 
 [02:28:44] Caller 31 (Barb):  
-I haven't talked to you for about a year. About that long. Yeah, it's pretty cold up here too.
+I haven't talked to you for about a year.
+
+[02:28:46] Art Bell:  
+About that long.
+
+[02:28:47] Caller 31 (Barb):  
+Yeah, it's pretty cold up here too.
 
 [02:28:49] Art Bell:  
 That's what I've heard.

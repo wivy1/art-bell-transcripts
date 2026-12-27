@@ -747,34 +747,34 @@ Okay, where are you?
 I'm from Brookhaven, Mississippi.
 
 [00:58:00] Art Bell:  
-All right.
+All right. If you-
 
 [00:58:00] Caller 10:  
-I called you in December, and we talked about the the Yeti yell, you know.
+I called you in December, and we talked about the Yeti yell, you know. Remember that?
 
 [00:58:05] Art Bell:  
 Yes. Would you turn your radio off for us, sir?
 
 [00:58:08] Caller 10:  
-Okay, turn the radio off.
+Okay, turn the radio off. Yeah.
 
 [00:58:09] Art Bell:  
-Yes.
+Yes. Turn that radio off.
 
-[00:58:09] Caller 10:  
-Turn that radio. Okay, I'm sorry. What's going on?
+[00:58:10] Caller 10:  
+Off! Off! Okay, I'm sorry. What's going on?
 
 [00:58:15] Art Bell:  
 I don't know, sir. You called me.
 
 [00:58:17] Caller 10:  
-Huh.
+Uh-huh.
 
 [00:58:18] Art Bell:  
 So you tell me what's going on.
 
 [00:58:22] Caller 10:  
-The that red tide, you know, it's something, you know.
+See, that red tide, you know, that's something, you know, fantastic.
 
 [00:58:25] Art Bell:  
 The red tide now reported not just in North Carolina, but many, many parts of the world. Fish kills, yeah.

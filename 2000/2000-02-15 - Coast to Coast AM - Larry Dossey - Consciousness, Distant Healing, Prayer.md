@@ -1905,10 +1905,7 @@ Not not not Buddha.
 Yes. No. That's why I'm trying to make a little comment like the people. You can write in the Bible. I can write in the Bible. We never see a God face. So, in this world, not we're not alone, like you just said a couple months ago. But the Bible is just telling us not to do bad. That's it. And the real God is inside all of us. So, we have to do good and have to teach the young generation to be good.
 
 [02:28:51] Art Bell:  
-Oh, I think that's obviously correct. Yes, of course you're correct. Except that the specific dogma, and you may hear some of that tomorrow night. I'm not sure. I we'll find out about Dr. Ross. The specific dogma for a fundamentalist is no fooling around. No, that's no other name is the one. No other God is the one. It specifically spells that out, and there is no wiggle room at all. Believe me. I would tend to agree with you, though. East of the Rockies, you're on the air. Hi.
-
-[02:29:27] Caller 21:  
-Hello.
+Oh, I think that's obviously correct. Yes, of course you're correct. Except that the specific dogma, and you may hear some of that tomorrow night. I'm not sure. I we'll find out about Dr. Ross. The specific dogma for a fundamentalist is no fooling around. No, that's no other name is the one. No other God is the one. It specifically spells that out, and there is no wiggle room at all. Believe me. I would tend to agree with you, though. East of the Rockies, you're on the air. Hi. Hello?
 
 [02:29:28] Caller 21:  
 Hello.
@@ -1932,10 +1929,10 @@ Yes, good morning.
 Where are you at?
 
 [02:29:37] Art Bell:  
-I beg your pardon?
+I beg your pardon? Turn your radi-
 
-[02:29:38] Art Bell:  
-Turn your radio off.
+[02:29:38] Caller 21:  
+Where are you located at now?
 
 [02:29:39] Art Bell:  
 Please turn your radio off, sir.
@@ -1947,7 +1944,13 @@ Oh yeah, turn that radio off. It's messing it up.
 I'll wait while you turn it off.
 
 [02:29:45] Caller 21:  
-Sorry. Sorry. You turn it way down, but where are you located at right now?
+Sorry.
+
+[02:29:46] Art Bell:  
+It's all right.
+
+[02:29:46] Caller 21:  
+You turn it way down, but where are you located at right now?
 
 [02:29:50] Art Bell:  
 Where do you think I am?
@@ -1959,19 +1962,16 @@ Well, I think you're out somewhere in Nevada.
 I am somewhere in Nevada.
 
 [02:29:55] Caller 21:  
-Is that where you're located right now? Are you in the program?
+Is that where you're located right now, doing the program?
 
 [02:29:58] Art Bell:  
-Yes, somewhere in Nevada. Okay.
+Yes, somewhere in Nevada.
 
-[02:30:00] Caller 21:  
-Anyway, I've been laying here listening to this, and it's very interesting about God.
-
-[02:30:10] Art Bell:  
-Oh no, here we go. Well,
+[02:29:59] Caller 21:  
+Okay. Anyway, I've been laying here listening to this, and it's very interesting about God. Oh no, here we go.
 
 [02:30:11] Art Bell:  
-I think I
+Well, I think-
 
 [02:30:12] Caller 21:  
 I already started getting nervous.

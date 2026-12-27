@@ -813,13 +813,13 @@ And then the other thing would be: was he anticipating finding any like great di
 All right, those are all fair questions. Thank you. I'll consider those. Or maybe more to the point, what did you see that you haven't told anybody about? You know what kind of answer you're going to get to that question, though, don't you? Actually, I guess I can't say that. I have no idea what kind of answer we're going to get to these questions, so I will not presume. With a little bit of luck, Doctor Edgar Mitchell, Apollo 14's Edgar Mitchell, coming up in about 37 minutes or so. You hear this music on my show just about every night. Sometimes, several times in one night. It's the awesome music of my favorite group, Cusco.  All right, just a little promo here. We did a full five hours with Richard Hoagland last night. It was an amazing five hours, actually. And if you would like a copy of that program with Richard Hoagland, or you would like to order our newsletter, and let me tell you right now, we have got an issue coming up. The cutoff date of which is Sunday night, right after Dreamland. It has got some of the most definitively beautiful crop circle photographs in it that you're ever going to see in your life. The next issue is going to have Art's Parts or the Roswell stuff, those photos in it. But this one you don't want to miss. So whether you want to order our newsletter, get a copy of the show last night, whatever, here is the number. It's 1-800-917-4278. That's 1-800-917-4278. Didn't hear the whole thing. Also coming this week on Dreamland, Robert Ghost Wolf this Sunday, a Lakota-Iroquois shaman on Native American prophecy, and so that should be most interesting if you don't have Dreamland as of yet, contact your radio station, whoever that is, and ask politely that they try to find room to carry it. And they can do that by carrying it live or offsetting the hours. They can do it any way they like. Let's see, there's something else I'm supposed to do here too. East of the Rockies. You're on the air. Hi.
 
 [01:02:03] Caller 18 (Charles):  
-Hi, Charles. Thank Lord.
+Hi, Art. Charles from St. Louis.
 
 [01:02:05] Art Bell:  
-Hi, Charles.
+Hi, Charles. Yes.
 
 [01:02:06] Caller 18 (Charles):  
-Yes. How you doing?
+How you doing?
 
 [01:02:07] Art Bell:  
 Fine.

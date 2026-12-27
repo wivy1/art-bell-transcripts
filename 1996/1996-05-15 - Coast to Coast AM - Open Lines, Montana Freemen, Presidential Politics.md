@@ -1759,7 +1759,7 @@ So that they would not have any way, unless they could cover their windows, they
 All right, sir. Thank you. Harassment. I'm glad that I don't have to make the decision about what has to be done about the Freemen. There's a hell of a lot hanging on this, unfortunately, and it seems to me that law enforcement should be able to simply demand they come out, as they would in any other situation. But this is politically charged. Memories of Waco and Ruby Ridge linger. The government is afraid, and with some cause. There's a lot of militia groups out there and fringe groups that are ready to come rush to the assistance of these people. And nobody in their right mind wants a war. But on the other hand, you just can't allow it to go on forever. You cannot allow people to flaunt the law at the point of a gun and the threat of deadly violence, or else that's going to be the way it's going to be, and anybody with a gripe, bitch, or whatever against the government or against their bank because their mortgages come due because they haven't been making payments, anybody is going to do that. I mean, it's going to become the thing to do, and they can't let this. This, you remember when George Bush said this will not stand? Well, this cannot stand either. But I'm sure glad I'm not the person trying to make a decision about when it's going to end. Hard, very hard. West of the Rockies, you're on the air. Hello.
 
 [01:51:45] Caller 30 (Dave):  
-Hello, Dave. Liberal Newhall. How you doing?
+Hello. Dave, liberal in Newhall. How you doing?
 
 [01:51:49] Art Bell:  
 Dave, liberal where?
@@ -1771,7 +1771,7 @@ Newhall, California.
 Newhall, all right.
 
 [01:51:53] Caller 30 (Dave):  
-I Want to Change the subject A little bit.
+I want to change the subject a little bit.
 
 [01:51:55] Art Bell:  
 Go right ahead.

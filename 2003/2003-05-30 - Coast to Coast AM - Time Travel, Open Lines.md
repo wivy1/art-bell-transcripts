@@ -1367,10 +1367,16 @@ Exactly.
 All right. Well, thank you very much. And then a major event between now and 2045. that will modify, and you know that's kind of interesting in a lot of ways because there are a number of remote viewers who have suggested that they have this barrier where some major event, and some have even suggested of biblical proportions, will occur that will modify humanity in such a way that it's so unrecognizable that they actually can't read what's going on. So that's the sort of thing that he alluded to right there. Wildcard line, you're on the air. Hello.
 
 [01:31:14] Caller 15 (Barbara):  
-Hi, Art. Hello, Barbara. Listening to you on KNYE in Pahrump.
+Hi, Art.
 
-[01:31:20] Art Bell:  
-How about that? All right for you, Barbara. Hey.
+[01:31:15] Art Bell:  
+Hello.
+
+[01:31:15] Caller 15 (Barbara):  
+This is Barbara, listening to you on KNYE in Pahrump. How about that, huh?
+
+[01:31:21] Art Bell:  
+All right for you, Barbara. Hey.
 
 [01:31:23] Caller 15 (Barbara):  
 Hey, I can't believe I got through.
@@ -1388,10 +1394,22 @@ Oh, I certainly do.
 Because well, I know you and Ramona are really animal lovers and all that, but
 
 [01:31:43] Art Bell:  
-Well, no, it's obvious. I mean, cats see shadow beings or whatever they are. Cats see them. There's no question about it.
+Well, no, it's obvious. I mean, cats-
 
-[01:31:52] Caller 15 (Barbara):  
-Cats see them. You know, because I work at a horse ranch, and we've got a tree farm that's adjacent to us, and you know, for I kept catching these glimpses of things out of the corner of my eye, and I thought, whatever, I've been in this desert sun too long, and you know, I just blew it off.
+[01:31:44] Caller 15 (Barbara):  
+I- well, it's-
+
+[01:31:45] Art Bell:  
+Cats see shadow beings.
+
+[01:31:47] Caller 15 (Barbara):  
+It's really weird.
+
+[01:31:47] Art Bell:  
+Or whatever they are. Cats see them. There's no question about it. Cats see them.
+
+[01:31:51] Caller 15 (Barbara):  
+Well, it just- it, you know, because I work at a horse ranch, and we've got a tree farm that's adjacent to us, and you know, for I kept catching these glimpses of things out of the corner of my eye, and I thought, whatever, I've been in this desert sun too long, and you know, I just blew it off.
 
 [01:32:09] Art Bell:  
 Well, there is that possibility, Barbara.

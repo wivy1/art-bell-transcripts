@@ -1134,22 +1134,34 @@ Hey, do you hear the line in this song, "A secret place in time"? This is the ni
 Ah, yes, sir, I am.
 
 [01:18:57] Art Bell:  
-Okay, you're on the air then. Now, pray tell are you?
+Okay, you're on the air then. Now, where, pray tell, are you?
 
 [01:19:00] Caller 14 (Mike):  
-I'm calling from Kansas. I wouldn't like to reveal my exact location, but
+I'm calling from Kansas. I wouldn't like to reveal my exact location. My name is Mike.
 
 [01:19:03] Art Bell:  
 That's fine. You're going to have to get into that phone and kind of yell at us. You're in Kansas without revealing your specific location.
 
 [01:19:10] Caller 14 (Mike):  
-And my name is Mike. Mike.
+And my name is Mike.
+
+[01:19:11] Art Bell:  
+Mike.
+
+[01:19:12] Caller 14 (Mike):  
+Mm-hmm.
 
 [01:19:12] Art Bell:  
 Which may or may not be your real name.
 
 [01:19:14] Caller 14 (Mike):  
-Exactly. All right. All right. I'm sorry. I'm a little nervous talking to you. You're a lot more important in the future than you may know. So I just briefly wanted to explain some of the processes involved, which got me here to 1997.
+Exactly. Yes, thank you, sir.
+
+[01:19:16] Art Bell:  
+All right.
+
+[01:19:17] Caller 14 (Mike):  
+Art, I'm sorry. I'm a little nervous talking to you. You're a lot more important in the future than you may know. So I just briefly wanted to explain some of the processes involved, which got me here to 1997.
 
 [01:19:27] Art Bell:  
 You have knowledge about my future.
@@ -1158,7 +1170,13 @@ You have knowledge about my future.
 Yes, sir, but I can't. I can't reveal that.
 
 [01:19:32] Art Bell:  
-That would, of course, be a paradox problem. All right. All right. All right. All right. Where did you come from?
+That would, of course, be a paradox-
+
+[01:19:33] Caller 14 (Mike):  
+Yeah.
+
+[01:19:33] Art Bell:  
+Problem. All right. All right. All right. All right. Where did you come from to get-
 
 [01:19:37] Caller 14 (Mike):  
 2055\.

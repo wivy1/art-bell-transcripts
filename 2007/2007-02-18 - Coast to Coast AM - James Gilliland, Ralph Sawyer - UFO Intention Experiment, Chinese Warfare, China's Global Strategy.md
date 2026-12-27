@@ -1026,7 +1026,13 @@ Thank you, Art.
 Right. Take care. So, anybody else in the Reno area noting what that gentleman's talking about? The number of reports of sightings that I've had are is just astronomical. It's absolutely astronomical. So, either the experiment worked, or simply getting people out to look at the skies has a big effect. East of the Rockies, you're on the air.
 
 [02:02:23] Caller 18 (Rick):  
-Good morning, Art. Rick. Good morning, Toronto, 640 AM.
+Good morning, Art. Rick-
+
+[02:02:24] Art Bell:  
+Good morning.
+
+[02:02:24] Caller 18 (Rick):  
+In Toronto, 640 AM.
 
 [02:02:26] Art Bell:  
 Yes, sir.
@@ -1035,7 +1041,7 @@ Yes, sir.
 I believe I have the theory of everything.
 
 [02:02:29] Art Bell:  
-Oh,
+Oh?
 
 [02:02:30] Caller 18 (Rick):  
 I believe that the problem with this dimensional theory is that it is not inclusive of everything, including UFOs, ghosts, whatnot. The most common thing in the universe is blockability or resistance.
