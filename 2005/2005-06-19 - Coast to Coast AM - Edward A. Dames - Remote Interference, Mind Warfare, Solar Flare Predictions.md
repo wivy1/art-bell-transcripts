@@ -1405,7 +1405,19 @@ I don't mean that way. Then I should not be using that analogy because it's not 
 Well, it does imply a communication.
 
 [01:28:50] Edward A. Dames:  
-Oh, absolutely, yeah. And in fact, the communication, for all intents and purposes, is you don't need encryption because unless you have that particular crystal or that particular set of DNA, whether it's from a Dieffenbachia plant or your cat or anything, if you don't have that particular DNA, you don't have the operating frequency of this particular type of- So that means if I want to incorporate this type of crystal, let's say this type of symmetry into a psi switch, if I take some of your blood cells or scrapings from the inside of your mouth and I grow those in a petri dish, I take the two petri dishes and I hook them up. I put a small voltage across them, right, and I separate them on two sides of the wall. Whatever I do to one is instantly recognized on the other side because of the symmetry.
+Oh, absolutely. Absolutely, yeah. And in fact, the communication, for all intents and purposes, is you don't need encryption because unless you have that particular crystal or that particular set of DNA, whether it's from a Dieffenbachia plant or your cat or anything, if you don't have that particular DNA, you don't have the operating frequency of this particular type of system.
+
+[01:29:17] Art Bell:  
+Hmm.
+
+[01:29:18] Edward A. Dames:  
+So that means if I want to incorporate this type of crystal, let's say this type of symmetry into a psi switch, if I take some of your blood cells or scrapings from the inside of your mouth and I grow those in a petri dish-
+
+[01:29:32] Art Bell:  
+Yes.
+
+[01:29:33] Edward A. Dames:  
+I take the two petri dishes and I hook them up. I put a small voltage across them, right, and I separate them on two sides of the wall. Whatever I do to one is instantly recognized on the other side because of the symmetry.
 
 [01:29:46] Art Bell:  
 There, well, the symmetry, but that doesn't explain still the mode of communication. We can't measure the frequency. We know it goes faster than light, but we don't understand how it moves.

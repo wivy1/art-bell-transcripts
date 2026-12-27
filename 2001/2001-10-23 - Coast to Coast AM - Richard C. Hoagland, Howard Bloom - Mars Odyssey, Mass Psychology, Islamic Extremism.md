@@ -404,16 +404,28 @@ It's my understanding the suitcase nukes are so well shielded that absolutely no
 Okay, now let me. You said that last night, and I was going to actually call you up and say I don't quite agree. What is your source of data on this?
 
 [00:36:55] Art Bell:  
-There are several people that guests that I've had on, and I'm not going to be able to pluck a name out of the air.
+There are several people that guests that I've had on, and I'm not going to be able to pluck a name out of the air right now.
 
 [00:37:03] Richard C. Hoagland:  
-Okay, well, the people that I'm talking to are saying just the opposite. I mean, think logically, Art.
+Okay, well, the people that I'm talking to are saying just the opposite. I mean, think. Think logically, Art, okay?
 
 [00:37:08] Art Bell:  
-Okay, I am thinking logically. If you could design one that would not leak radiation, if you were designing something that would fit in a suitcase and be portable,
+I am thinking logically.
+
+[00:37:09] Richard C. Hoagland:  
+Okay.
+
+[00:37:09] Art Bell:  
+If you could design one that would not leak radiation, if you were designing something that would-
+
+[00:37:14] Richard C. Hoagland:  
+But you can't.
+
+[00:37:14] Art Bell:  
+Fit in a suitcase and be portable-
 
 [00:37:15] Richard C. Hoagland:  
-You can't. And here's why.
+But you can't. And here's why.
 
 [00:37:17] Art Bell:  
 Why?

@@ -1293,46 +1293,52 @@ Oh, so it has a driver.
 Well, we can assume that it could in a commercial in a civilian.
 
 [00:59:34] Art Bell:  
-So it decides the driver is impaired with like a point two, God knows what, right? Totally.
+So it decides the driver is impaired with like a point two, God knows what, right? Totally-
 
 [00:59:42] Ron Fink:  
-Something like that.
+Or something like that, yes.
 
 [00:59:43] Art Bell:  
-Yes. Okay.
+Okay.
 
 [00:59:43] Ron Fink:  
-Inebriated, sleepy, right?
+Inebriated, sleepy-
 
 [00:59:45] Art Bell:  
-Busy talking
+Right, impaired.
 
 [00:59:46] Ron Fink:  
-On his cell phone.
+Busy talking on his cell phone.
 
 [00:59:47] Art Bell:  
 Yes, and then once it decides we've got an out of control driver on our hands, what?
 
 [00:59:54] Ron Fink:  
-Okay, now it can talk to the driver and tell the driver him or her.
+Okay, now it can talk to the driver and tell it. Tell the driver, him or her.
 
 [00:59:59] Art Bell:  
-Hey, Bud. You seem a little impaired to me in here.
+Hey, Bud.
+
+[01:00:00] Ron Fink:  
+Hey, Bud.
+
+[01:00:00] Art Bell:  
+You seem a little impaired to me in here.
 
 [01:00:03] Ron Fink:  
-We're going to go off the next exit ramp, and we're going to call a cab, or let me take over from here.
+We're going to go off the next exit ramp, and we're going to call a cab, or let me take over from here. Okay, that's an example.
 
-[01:00:10] Art Bell:  
-Okay,
+[01:00:13] Art Bell:  
+Yeah.
 
-[01:00:12] Ron Fink:  
-That's an example. It's a little far off right now, but we're hoping to bring that into.
+[01:00:13] Ron Fink:  
+It's a little far off right now, but we're hoping to bring that into.
 
 [01:00:16] Art Bell:  
 Boy, I'll tell you, if my car let loose on me like that,
 
 [01:00:19] Ron Fink:  
-You wouldn't like it much.
+You wouldn't like it much, huh?
 
 [01:00:22] Art Bell:  
 It's incredible. So, but if necessary, it would grab control, seize control from the impaired driver.

@@ -724,10 +724,16 @@ Right? Not at room temperature, as Rush would say. And so you're as close to dea
 Well, I mean, I came back. I mean, I went through this experience when I was struck by lightning, and I was 28 minutes, completely paralyzed for six days, partially paralyzed for seven months, two years to learn to walk and feed myself, and lost about 50 pounds in the course of that. And you know the struggle along with each day, and sometimes when you're electrocuted, it has a tendency to sometimes alter your perspective on things, and after going through this, the first time I knew absolutely that there is a way at which we leave this world. I don't know everything about heaven, and I don't know everything about all what happens afterwards. You know, but when I went the first time, it was when I was dead. The next two times, open heart surgery-you know, your heart stops, and they have to put you on artificial life support-and I had a second one, and then when they did brain surgery, I had a third one.
 
 [00:46:58] Art Bell:  
-Yeah, I was there for that.
+Yeah, I was there for that one.
 
 [00:46:59] Dannion Brinkley:  
-Yeah, and you were there, so you know, look at where I was in that hospital, and look at what I was going through, and then I appreciate Mr. Lindsey's point of perspective, you know, because it's hard to believe, and if you have a mindset that's rooted a lot in the traditions of dogma of religion, it's hard. I mean, I come from the Deep South. You know, everybody goes to hell down there, and everybody has a perspective about that in the fundamentalist point of view. But when you have one, then what you're talking about changes.
+Yeah, and you were there.
+
+[00:47:00] Art Bell:  
+I know about that one.
+
+[00:47:01] Dannion Brinkley:  
+So you know, look at where I was in that hospital, and look at what I was going through, and then I appreciate Mr. Lindsey's point of perspective, you know, because it's hard to believe, and if you have a mindset that's rooted a lot in the traditions of dogma of religion, it's hard. I mean, I come from the Deep South. You know, everybody goes to hell down there, and everybody has a perspective about that in the fundamentalist point of view. But when you have one, then what you're talking about changes.
 
 [00:47:34] Art Bell:  
 Well, now there was one thing I'd like to note here, and that is when we talked, I had, God, Dan, it was the most incredible description I've ever heard, of a negative NDE given by this young lady. It took about an hour and a half, two hours to unfold, and it's the most vivid, impressive, shocking, amazing story you've ever heard in your whole life. This young lady went to places where there were hell, where there was absolutely absolutely hell. There's no question about it. And then places where there was not hell, where there was a light being of some sort. But it was fascinating, absolutely fascinating. And he said, Hal Lindsey said, of those negative experiences, that he believed them.

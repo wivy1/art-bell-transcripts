@@ -857,7 +857,13 @@ Well, what I mean by that is, you take all four airplanes and then add up the to
 People.
 
 [00:59:42] Caller 18 (Mr. Smith):  
-People and it's 266, 267, I believe. When I believe that just one of those 767s would hold 320 people.
+People and it's 266, 267, I believe.
+
+[00:59:46] Art Bell:  
+Mm-hmm.
+
+[00:59:46] Caller 18 (Mr. Smith):  
+When I believe that just one of those 767s would hold 300, 320 people.
 
 [00:59:51] Art Bell:  
 I absolutely agree with you, and that's something I've been meaning to bring up for days. The incredibly low number of passengers.

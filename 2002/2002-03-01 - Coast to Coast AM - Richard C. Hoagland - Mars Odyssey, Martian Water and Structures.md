@@ -3143,19 +3143,25 @@ Now maybe you're the one I need to put with J.C. Would you like that?
 I'd love to talk to J.C.
 
 [03:35:40] Art Bell:  
+Would you now?
+
+[03:35:40] Caller 23 (Bill):  
 Absolutely yes.
 
-[03:35:41] Caller 23 (Bill):  
-All right,
-
-[03:35:42] Art Bell:  
-All right. We'll see if I might arrange that. I don't know how I'd arrange it, but you know, maybe it could be arranged.
+[03:35:41] Art Bell:  
+All right. All right. We'll see if I might arrange that. I don't know how I'd arrange it, but you know, maybe it could be arranged.
 
 [03:35:48] Caller 23 (Bill):  
-Can I give you one more point, please, quickly? I'm afraid.
+Can I give you one more point, please, quickly, Art? I'm afraid-
 
 [03:35:50] Art Bell:  
-Bill, Bill, Bill, Bill. Yeah. Send me your phone number and email so I have it. That's how I can arrange it. When I get J.C. on someday, I'll call you.
+Bill, Bill, Bill, Bill.
+
+[03:35:51] Caller 23 (Bill):  
+Yeah. Yeah.
+
+[03:35:52] Art Bell:  
+Send me your phone number and email so I have it. That's how I can arrange it. When I get J.C. on someday, I'll call you.
 
 [03:35:58] Caller 23 (Bill):  
 Let me say one more thing.

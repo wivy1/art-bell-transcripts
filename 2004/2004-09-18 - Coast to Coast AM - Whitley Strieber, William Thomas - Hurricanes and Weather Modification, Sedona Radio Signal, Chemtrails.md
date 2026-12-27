@@ -546,7 +546,7 @@ Highly reflective quartz. So, what would be the theory there? Perhaps reflecting
 Well, that's exactly right. We have the Hughes patent in the early '90s. The actual blueprint for the reduction of global warming by spreading sunlight reflectant materials in the upper atmosphere. They were talking about aluminum, actually aluminum oxide, and of course quartz is also highly reflective. So it matched our criteria for the patent.
 
 [01:11:14] Art Bell:  
-All
+All right.
 
 [01:11:15] William Thomas:  
 All right. Now we jump ahead to November 2002, and I get a call from Edmonton, Alberta, from a Dave Dickey. Now this is a landscape man. He's been doing this for many years. He works for the city of Edmonton doing landscape, and he noticed plants and trees getting sick and dying. And so they did some tests of the soil, and they found the electrical conductivity was off the upper limits of the scale. I think it was 4.6 instead of one. And he thought, "Gee, I wonder if these airplanes we see going back and forth spraying, or at least emitting something, had something to do with the electrical conductivity in the soil." So he took some samples of snow falling through these trails that he was seen, he took him to Norwest Labs, and I have a copy of Report three three six five six six, November 14th 2002. And guess what? They found unaccountably elevated levels of aluminum and barium. Well, what does this mean? Elevated? It means it's off the provincial charts. They had never seen levels this high.
