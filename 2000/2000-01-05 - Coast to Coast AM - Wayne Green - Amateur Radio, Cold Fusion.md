@@ -2225,10 +2225,10 @@ Hello, this is Chris up in Fairbanks, Alaska.
 Fairbanks. Is it getting cold up there?
 
 [02:14:21] Caller 11 (Chris):  
-Well, it's the one they called on the prediction night, number seventy-one, the new power source. Odd that you have Wayne Green on talking about cold fusion. But yeah, it's about twenty-five below, so it's actually warmed up by 25 degrees.
+Well, it's the one they called on the prediction night, number seventy-one, the new power source. Odd that you have Wayne Green on talking about cold fusion. But yeah, it's about 25 below, so it's actually warmed up by 25 degrees.
 
 [02:14:34] Art Bell:  
-Well, that is twenty-five below.
+Well, that is 25 below.
 
 [02:14:36] Caller 11 (Chris):  
 That global warming is kicking in.

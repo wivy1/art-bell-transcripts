@@ -244,7 +244,7 @@ Hi, Art. This is Jeff, the record cat from Milwaukee, 620 WTMJ.
 Yes, sir.
 
 [00:35:35] Caller 3 (Jeff):  
-Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about 53 degrees about noonish. The temperature fell, and by about 10 o'clock at night, it was about 10 degrees with a windchill about twenty five below.
+Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about 53 degrees about noonish. The temperature fell, and by about 10 o'clock at night, it was about 10 degrees with a windchill about 25 below.
 
 [00:35:52] Art Bell:  
 Huh. What about now?

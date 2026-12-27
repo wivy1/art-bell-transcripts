@@ -2401,7 +2401,7 @@ I'm in Lincoln, Nebraska.
 All right. Ooh, ooh, cold I bet.
 
 [02:19:54] Caller 25:  
-Twenty one below.
+21 below.
 
 [02:19:56] Jane Bell:  
 Oh my God,

@@ -460,10 +460,10 @@ Well, when you're showing it yesterday, it was five below. And
 The wind chill?
 
 [00:35:05] Caller 5 (James):  
-Oh gosh, thirty or so more, I think.
+Oh gosh, 30 or so more, I think.
 
 [00:35:07] Art Bell:  
-About thirty below.
+About 30 below.
 
 [00:35:09] Caller 5 (James):  
 Yeah. I think it's right now outside, maybe 10 degrees.

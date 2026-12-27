@@ -1872,7 +1872,7 @@ Oh yeah.
 Is it getting cold up there yet?
 
 [03:41:58] Caller 23 (Scotty):  
-Right now, it's anywhere between five and ten below.
+Right now, it's anywhere between 5 and 10 below.
 
 [03:42:01] Art Bell:  
 It's getting cold. Oh yeah. All right. Welcome to the program.

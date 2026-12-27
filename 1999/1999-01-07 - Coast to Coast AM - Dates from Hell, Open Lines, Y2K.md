@@ -1297,19 +1297,19 @@ Canada.
 Yes.
 
 [01:04:58] Caller 16:  
-Thirty below.
+30 below.
 
 [01:05:00] Art Bell:  
-Is it really a real thirty below?
+Is it really a real 30 below?
 
 [01:05:03] Caller 16:  
-It's honestly thirty below.
+It's honestly 30 below.
 
 [01:05:04] Art Bell:  
-Not wind chill. You mean real thirty below?
+Not wind chill. You mean real 30 below?
 
 [01:05:06] Caller 16:  
-Well, Celsius. So I guess, in American, it would be about twenty-five below.
+Well, Celsius. So I guess, in American, it would be about 25 below.
 
 [01:05:11] Art Bell:  
 God.

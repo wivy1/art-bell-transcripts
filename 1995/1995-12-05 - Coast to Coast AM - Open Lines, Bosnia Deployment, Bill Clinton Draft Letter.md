@@ -2515,7 +2515,7 @@ What the hell's going on?
 Don't ask me. I want to go skiing though.
 
 [02:23:37] Art Bell:  
-That's ridiculous. Twenty two below, no snow, less than an inch, or none at all.
+That's ridiculous. 22 below, no snow, less than an inch, or none at all.
 
 [02:23:42] Caller 33:  
 That's right.

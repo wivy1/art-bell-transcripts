@@ -2369,13 +2369,13 @@ Because well, by the time it gets up here, what it does is it warms up the provi
 Yeah, but you guys like cold, don't you?
 
 [02:15:55] Caller 27 (Mike):  
-Well, to a certain degree, but when it gets to be forty below for six weeks in a row,
+Well, to a certain degree, but when it gets to be 40 below for six weeks in a row,
 
 [02:16:01] Art Bell:  
 it gets to be a drag.
 
 [02:16:03] Caller 27 (Mike):  
-Anything anything under that is balmy. Have you ever been around when it's forty below?
+Anything anything under that is balmy. Have you ever been around when it's 40 below?
 
 [02:16:10] Art Bell:  
 As a matter of fact, yes.

@@ -2485,7 +2485,7 @@ Arctic type plants.
 I don't know where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago, when it was the end of the Ice Age.
 
 [02:37:11] Art Bell:  
-It had to have been. I mean, you don't get buttercups at a hundred below.
+It had to have been. I mean, you don't get buttercups at 100 below.
 
 [02:37:15] Caller 8 (John):  
 Well, you do have, you know, in the Arctic, you do have flowers growing. I've been in the Arctic and seen them.

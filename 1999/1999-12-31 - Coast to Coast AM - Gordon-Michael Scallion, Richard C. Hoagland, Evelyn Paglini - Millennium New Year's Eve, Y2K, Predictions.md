@@ -3620,10 +3620,10 @@ Anchorage, Alaska.
 Oh, Anchorage, huh? Yep. How cold is it up there?
 
 [04:21:12] Caller 28:  
-Oh, probably about ten below.
+Oh, probably about 10 below.
 
 [04:21:13] Art Bell:  
-Ten below.
+10 below.
 
 [04:21:15] Caller 28:  
 Yep.
@@ -6097,10 +6097,10 @@ Hello, [unclear: Horace]. Chris up in Fairbanks.
 How you doing?
 
 [05:46:08] Caller 49 (Chris):  
-Oh, it's fifty below.
+Oh, it's 50 below.
 
 [05:46:10] Art Bell:  
-Really, fifty below.
+Really, 50 below.
 
 [05:46:12] Caller 49 (Chris):  
 Yep. I threw coffee outside and turned into brown snow.
@@ -6226,7 +6226,7 @@ You'd have that
 Time to come up here
 
 [05:49:45] Art Bell:  
-When she's hovering around sixty or sixty-five below?
+When she's hovering around 60 or 65 below?
 
 [05:49:49] Caller 49 (Chris):  
 Oh, no, it won't get down that low this year.
@@ -6236,7 +6236,7 @@ No?
 
 
 [05:49:51] Caller 49 (Chris):  
-This kind of we had a Chinook last week. They got up to thirty-four. I
+This kind of we had a Chinook last week. They got up to 34. I
 
 [05:49:56] Art Bell:  
 Got heard that everybody actually was complaining.
@@ -6914,13 +6914,13 @@ You don't remember me sending you that video, then?
 I I vaguely do, but but
 
 [06:15:10] Caller 59 (Ron):  
-Yeah. Well, anyway, we got about sixty two below out here for the last two days now.
+Yeah. Well, anyway, we got about 62 below out here for the last two days now.
 
 [06:15:16] Art Bell:  
-Sixty-two below.
+62 below.
 
 [06:15:18] Caller 59 (Ron):  
-Sixty-two below.
+62 below.
 
 [06:15:19] Art Bell:  
 Where exactly are you?

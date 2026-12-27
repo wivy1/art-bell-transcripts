@@ -1745,13 +1745,13 @@ Yes, the fourth least snowiest winter we've had on record.
 How cold is it right now?
 
 [01:58:59] Caller 29 (Anti-Extremist):  
-Oh, I don't know exactly. Probably about I don't know, probably at least ten below or so. I'm not sure.
+Oh, I don't know exactly. Probably about I don't know, probably at least 10 below or so. I'm not sure.
 
 [01:59:04] Art Bell:  
-Ten below zero, twenty below something like that.
+10 below zero, 20 below something like that.
 
 [01:59:06] Caller 29 (Anti-Extremist):  
-Maybe twenty below. Yeah.
+Maybe 20 below. Yeah.
 
 [01:59:07] Art Bell:  
 You know,
@@ -2693,7 +2693,7 @@ Well, I hope so. I'm really getting excited about getting it.
 Well, for good reason.
 
 [02:42:19] Caller 41 (Dan):  
-Well, it's about twenty-three below here and no snow.
+Well, it's about 23 below here and no snow.
 
 [02:42:23] Art Bell:  
 That's weird.
