@@ -802,7 +802,7 @@ By the way, my address is Art Bell, Post Office Box 4755. Post Office Box 4755, 
 You're listening to Dreamland on the CBC Radio Network. For Central Illinois, this is Talk Radio 102 FM.
 
 [01:12:27] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-12222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:13:00] Art Bell:  
 Now again, here I am. Michael Lindemann is my guest. Lots of news breaking this morning on this program, and a lot of it very welcome.

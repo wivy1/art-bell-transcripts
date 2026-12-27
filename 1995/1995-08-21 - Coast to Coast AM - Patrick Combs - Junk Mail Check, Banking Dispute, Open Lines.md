@@ -2600,22 +2600,22 @@ Yes. Well, you know, I asked a question. In other words, does a human do that or
 Well, the machines do it. You see, what happens when a bank when a person takes a check into the bank, they take it into the tellers. Tellers put all their figures into it and give the money out. That's basically all they do. And then it goes over to a bunch of other people who sit there and all they do is encode the dollar amounts on the checks, and then from there it goes into the machines which processes the checks, and all it all does it electronically. And if all those little numbers at the bottom of the check are on there, then the item is good and it'll pocket, and nothing will ever be seen until it's got some way sometime later down the road.
 
 [02:45:25] Art Bell:  
-So then, how do you feel about his position? I mean, you heard what he wanted. You know what happened. Yeah,
+So then, how do you feel about his position? I mean, you heard what he wanted. You know what happened.
 
 [02:45:31] Caller 29 (Milton):  
-I was at the same time he was on the air. I was also on his web.
+Yeah, I was at the same time he was on the air. I was also on his web.
 
 [02:45:36] Art Bell:  
 Oh, you were.
 
 [02:45:36] Caller 29 (Milton):  
-Yeah, I was. I kind of brought everything over down onto my
+Yeah, I was. I kind of brought everything over down onto my system.
 
 [02:45:40] Art Bell:  
-System. So you've got a photograph. I hope somebody will take some of what's on his web page and send it to me, attach it to a message on AOL and I'll get it up on our bulletin board too. Well,
+So you've got a photograph. I hope somebody will take some of what's on his web page and send it to me, attach it to a message on AOL and I'll get it up on our bulletin board too.
 
 [02:45:52] Caller 29 (Milton):  
-You know, I'll see what I can do about that.
+Well, you know, I'll see what I can do about that.
 
 [02:45:53] Art Bell:  
 Would you, if you know, the trouble is it can't come in some kind of format other than an actual GIF. It's got to come GIF or I can't use it.
@@ -2627,10 +2627,13 @@ Okay, yours is what, Art Bell AOL com?
 artbell@aol.com. That's my email address.
 
 [02:46:10] Caller 29 (Milton):  
-Okay, but like I was saying, you know, if the machine reads all the MICR line down at the bottom, does any check you'll be able to see it.
+Okay, but like I was saying, you know, if the machine reads all the MICR line down at the bottom, 'cause any check, you'll be able to see it.
 
 [02:46:20] Art Bell:  
 Well, all right. What about this? How do banks know? I have occasionally made a mistake, and First Interstate always caught it. You know, forgetting to endorse a check.
+
+[02:46:31] Caller 29 (Milton):  
+Mm-hmm.
 
 [02:46:31] Art Bell:  
 He didn't endorse the check.

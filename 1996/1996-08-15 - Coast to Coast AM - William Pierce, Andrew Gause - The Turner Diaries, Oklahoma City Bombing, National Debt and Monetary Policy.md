@@ -551,7 +551,19 @@ Yeah, let me interject something here. You talked about the internet in one of y
 That's right.
 
 [01:02:45] William Pierce:  
-I've actually got a lot of different facets of this message, only part of which appeared in The Turner Diaries. I've got a website on the internet where people can look at a lot of the other facets of the message. That website address is www natvan. That's n a t v a n dot com. www natvan com.
+I've actually got a lot of different facets of this message, only part of which appeared in The Turner Diaries.
+
+[01:02:54] Art Bell:  
+Mm-hmm.
+
+[01:02:55] William Pierce:  
+I've got a website on the internet where people can look at a lot of the other facets of the message. That website address is www dot natvan. That's n a t v a n dot com.
+
+[01:03:11] Art Bell:  
+Mm-hmm.
+
+[01:03:11] William Pierce:  
+www natvan com.
 
 [01:03:14] Art Bell:  
 Okay.

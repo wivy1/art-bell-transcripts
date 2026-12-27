@@ -556,15 +556,31 @@ Yeah, let me let me interject something here. You talked about the internet in o
 That's right.
 
 [00:59:56] William Pierce:  
-I've actually got a lot of different facets of this message, only part of which appeared in the Turner diaries. I've got a website on the internet where people can look at a lot of the other facets of the message. That website address is www dot natvan. That's n a t v a n dot com. www natvan com.
+I've actually got a lot of different facets of this message, only part of which appeared in the Turner Diaries.
 
-[01:00:21] Art Bell:  
-Okay. Now you talked about hatred.
+[01:00:04] Art Bell:  
+Mm-hmm.
 
+[01:00:04] William Pierce:  
+I've got a website on the internet where people can look at a lot of the other facets of the message. That website address is www dot natvan. That's n a t v a n dot com.
+
+[01:00:20] Art Bell:  
+Mm-hmm.
+
+[01:00:20] William Pierce:  
+www natvan com.
+
+[01:00:23] Art Bell:  
+Okay.
+
+[01:00:24] William Pierce:  
+Now you talked about hatred.
+
+[01:00:26] Art Bell:  
 Yes.
 
 [01:00:28] William Pierce:  
-And it's true. We are seeing a lot more hatred, a lot more hostility, a lot more tension building up in this society than anybody is comfortable with. And people, "Oh, we've got to stop this hatred. It's a bad thing," and I agree. But I think that the only way that we are going to stop it is to look at the causes of it and try to undo those causes. I think that when we have this conflict developing between the races as a consequence of these programs to force the races together to force them to mix, we've got to say, "Hey, maybe this program, this idea that that everybody will be happy if if we force them all together, maybe maybe we were wrong on that. Maybe what we need to do is the sort of thing that Mr. Farrakhan has been advocating. We need to let people do their own thing. We need to allow them to separate if they want to, and then perhaps we can decrease some of this hostility.
+And it's true. We are seeing a lot more hatred, a lot more hostility, a lot more tension building up in this society than anybody is comfortable with. And people are saying, "Oh, we've got to stop this hatred. It's a bad thing," and I agree. But I think that the only way that we are going to stop it is to look at the causes of it and try to undo those causes. I think that when we have this conflict developing between the races as a consequence of these programs to force the races together to force them to mix, we've got to say, "Hey, maybe this program, this idea that that everybody will be happy if if we force them all together, maybe maybe we were wrong on that. Maybe what we need to do is the sort of thing that Mr. Farrakhan has been advocating. We need to let people do their own thing. We need to allow them to separate if they want to, and then perhaps we can decrease some of this hostility.
 
 [01:01:37] Art Bell:  
 In your book, there is a very provocative chapter about the Day of the Rope. The Day of the Rope. This is when all race traitors, mainly white people, would be hung from lampposts and stop signs and such. Yes?
