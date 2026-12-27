@@ -9,18 +9,33 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 [00:19:34] Art Bell:  
 Once again, I do seem to be here. Sometimes it surprises me. Another day on Earth. How about that?
 
-[00:22:53] Unknown Speaker 1:  
-You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then, you know, you launch a nuke into the atmosphere; it detonates, and it's history for us technologically, isn't it?
-
 [00:23:39] Art Bell:  
 Art, I checked out the photograph. The close-up looks interesting, but I am puzzled by something. When one checks further down in the story and sees the picture of the people who were photographed, nothing abnormal in the background. Yet, the story quotes Mrs. Kabot saying her husband notices something in the frame that glows. Why can't we see that glow in the background. Well, my guess would be we only have scans, not the original photograph, to begin with. And secondly, it just may be one of those things that after the news of TWA broke, they went back intentionally and took a look at their photographs and looked very closely, very closely. It did require a blowup of that area to get a good look at it. Now, I'm not saying that's a missile, but if it isn't, what is it? What is it? You go take a look. And again, my thanks to everybody involved. But it finally turned out that we were able to just link to MSNBC and obtain the photograph there, and you'll see that one of them will work for you. One of those links. My web page is `www.artbell.com`. Oh, one more little note. Just received a fax from somebody. It says, "Art, there's been a military takeover of a small town in Pennsylvania." My friend just called me and said that the military, with the infamous black helicopters, have taken over a small town in Pennsylvania. Oh no! Have you heard anything? No.
 
 This is Lamar in California, so I guess he got frantic call from somebody in Pennsylvania, who feels they have been taken over. I haven't heard anything about it. If anybody in Pennsylvania would like to tell us what's going on back there, I'd like to hear about it. Oh, by the way, under the category of lies we tell our children during the break, my wife said, "It'll only hurt for a minute." Ah, yes. You remember that one? A big, terrible scratch obtained by crashing into the sidewalk at some great velocity from the altitude of a bicycle or even the lower altitude of a flyer, a wagon. You remember the wagons? Whatever, hit in the sidewalk, terrible scrapes, skin peeling off. Mom said, "It'll only hurt for a minute. Let me put this on it here. It'll just hurt for a minute." Yeah, right. Or another famous lie we tell our children. It doesn't taste bad. Go ahead, try it. Oh, I remember that one. It doesn't taste bad. How come you don't like lima beans? You will eat every last lima bean on your plate, which I had to. So I swallowed them like pills with milk, one at a time.
 
-And then this art. I grew up in the 60s and early 70s. Nixon was president when I was a child. Yeah, he influenced my childhood. I was bugging people too. Tom in Tuscaloosa, Alabama. Oh my! And I guess one more here. Why not, dear Art? If it takes a president to raise a child correctly, why in the hell is juvenile crime and drug use worse than it's ever been? The Clintons don't know anything about raising a child. They had their illegal alien nanny do it for them. I don't know about that, Dan. That's Dan in Illinois, but he makes a pretty good. But it takes a president, takes a village, takes this and that. But at the top of the line, it takes a president to raise a child. Oh, come on! East of the Rockies, you're on the air. Top of the morning to you. Hello, hello, hello.
+And then this art. I grew up in the 60s and early 70s. Nixon was president when I was a child. Yeah, he influenced my childhood. I was bugging people too. Tom in Tuscaloosa, Alabama. Oh my! And I guess one more here. Why not, dear Art? If it takes a president to raise a child correctly, why in the hell is juvenile crime and drug use worse than it's ever been? The Clintons don't know anything about raising a child. They had their illegal alien nanny do it for them. I don't know about that, Dan. That's Dan in Illinois, but he makes a pretty good. But it takes a president, takes a village, takes this and that. But at the top of the line, it takes a president to raise a child. Oh, come on! East of the Rockies, you're on the air. Top of the morning to you. Hello?
+
+[00:27:38] Caller 1 (Ray):  
+Hello?
+
+[00:27:38] Art Bell:  
+Hello, hello?
 
 [00:27:39] Caller 1 (Ray):  
-Yeah, this is Ray. Hi, Tennessee. Yes, Ray. Is it all about?
+Yeah, this is Ray.
+
+[00:27:40] Art Bell:  
+Hi.
+
+[00:27:40] Caller 1 (Ray):  
+From Tennessee.
+
+[00:27:41] Art Bell:  
+Yes, Ray.
+
+[00:27:42] Caller 1 (Ray):  
+Is this Art Bell?
 
 [00:27:43] Art Bell:  
 Yes, sir.
@@ -253,16 +268,22 @@ Frankly, I really wasn't surprised. I would expect the head of TWA to interact w
 Well, I was just wondering if if maybe it was well, why couldn't the why would not TWA interact with our military? Well, I thought that the innuendo was that there was something secret going on between TWA and the military, like it was some kind of cover-up.
 
 [00:41:58] Art Bell:  
-Yeah, well, right, that was the innuendo in the fax. That is not necessarily the innuendo I draw from it. I would imagine TWA's meeting with the FAA, NTSB, FBI, for all I know, CIA, and the Pentagon. None of that surprises me. On our first-time caller line, you're on the air. Hello. Going once, going twice, go on. East of the Rockies, you're on the air.
+Yeah, well, right, that was the innuendo in the fax. That is not necessarily the innuendo I draw from it. I would imagine TWA's meeting with the FAA, NTSB, FBI, for all I know, CIA, and the Pentagon. None of that surprises me. On our first-time caller line, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [00:42:29] Caller 8 (Mike):  
-Hi. Oh yeah, this is Mike from St. Louis. Hello, Mike. I think before that one guy starts arming himself for some kind of revolution, he better start learning his calibers. He had the numbers all mixed up on
+Oh yeah, this is Mike from St. Louis.
+
+[00:42:31] Art Bell:  
+Hello, Mike.
+
+[00:42:32] Caller 8 (Mike):  
+I think before that one guy starts arming himself for some kind of revolution, he better start learning his calibers. He had the numbers all mixed up on those.
 
 [00:42:40] Art Bell:  
-Those. Yeah, well, he didn't really care because that was not the message that he was trying to send.
+Yeah, well, he didn't really care because that was not the message that he was trying to send.
 
 [00:42:46] Caller 8 (Mike):  
-Yeah, I think before we start worrying about having a revolution in this country, we'd better start paying attention to what some of these guys like Major Dames are saying about digging at the hole to keep them blown away.
+Yeah, I think before we start worrying about having a revolution in this country, we'd better start paying attention to what some of these guys like Major Dames are saying about digging at the hole to keep from blowing away.
 
 [00:42:59] Art Bell:  
 Yeah. By the way, I've got a very, very interesting remote viewing report. One of the students of the major at Farsight is that the major at Farsight. PSI TECH. PSI TECH. This is Farsight who looked at the construction of the pyramids, and I've got a full report here. It's very interesting.

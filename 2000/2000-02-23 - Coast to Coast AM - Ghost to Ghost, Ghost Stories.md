@@ -127,7 +127,7 @@ So I'm just, oh my God, what is he doing? So I'm very, very quiet, but at the sa
 Bingo. Yeah, of course.
 
 [00:29:19] Caller 2 (Mary Ann):  
-So I'm lying there still, but my hand is going, and I hear him talking. And as I said, he was a young man in his thirties. He had a baseball cap on, a jacket, jeans. Yeah, I could see that he had like a blondish red hair or a beard. And I'm praying as I'm watching him. He gets done with the phone, puts the phone down. He turns, he walks into the parlor, and I'm thinking, oh my God, here it comes. He looks at me, art smiles, and walks through the wall and disappears.
+So I'm lying there still, but my hand is going, and I hear him talking. And as I said, he was a young man in his thirties. He had a baseball cap on, a jacket, jeans. Yeah, I could see that he had like a blondish red hair or a beard. And I'm praying as I'm watching him. He gets done with the phone, puts the phone down. He turns, he walks into the parlor, and I'm thinking, oh my God, here it comes. He looks at me, Art, smiles, and walks through the wall and disappears.
 
 [00:29:48] Art Bell:  
 Walks through the wall.
@@ -399,11 +399,14 @@ Sure.
 [00:41:50] Caller 3 (Corey):  
 I don't know if that's actually true or not. I've not had been able to find out any authenticity of that, but we were on what would be described like as a logging road, and we were walking down through there. We were talking about the possibility of graves around there and stuff. And we looked up, and there were a pair of boots that were, you know, we saw them at first. They started walking towards us, and all they were were boots.
 
-[00:42:20] Unknown Speaker 1:  
+[00:42:20] Art Bell:  
 I know.
 
-[00:42:22] Art Bell:  
-Slow down. You're on a road, and there's a pair of boots without a body, nor legs, nor anything else, walking toward you.
+[00:42:20] Caller 3 (Corey):  
+They-
+
+[00:42:21] Art Bell:  
+No, whoa, whoa, whoa, whoa, whoa. Slow down. You're on a road, and there's a pair of boots without a body, nor legs, nor anything else, walking toward you.
 
 [00:42:33] Caller 3 (Corey):  
 Right. Right. And if you've ever been to any type of museum that has Civil War uniforms and stuff like that,
@@ -1130,14 +1133,14 @@ I don't know what it is either, but I do know it's real. We're going to have to 
 [01:09:54] Art Bell:  
 But it's real. In the night, in the dark, a thousand eyes or more. I'm Art Bell, and this is Ghost to Ghost AM.
 
-[01:10:10] Unknown Speaker 2:  
-Oh,
-
-[01:10:12] Unknown Speaker 3:  
-That
-
 [01:10:30] Caller 1 (Dean):  
-I just had a party home from a party one night, and literally wound up in a graveyard. And it was a case where I got completely lost trying to go from Fort Worth to Dallas. She gave me the directions off the highway, and we suddenly realized we were just near the Oklahoma border. And I knew right then that we were having a problem. She led me to this little town of Denton, Texas, which at the time I had no clue what that was. She said she used to live there. I'd never met this girl before; very nice girl, but the one thing I knew about her, she gave me the name of Clarity. Now, the only thing I ever got from Clarity. Clarity.
+That I just met at a party home from a party one night,
+
+[01:10:32] Art Bell:  
+Uh-huh.
+
+[01:10:33] Caller 1 (Dean):  
+And literally wound up in a graveyard. And it was a case where I got completely lost trying to go from Fort Worth to Dallas. She gave me the directions off the highway, and we suddenly realized we were just near the Oklahoma border. And I knew right then that we were having a problem. She led me to this little town of Denton, Texas, which at the time I had no clue what that was. She said she used to live there. I'd never met this girl before; very nice girl, but the one thing I knew about her, she gave me the name of Clarity. Now, the only thing I ever got from Clarity. Clarity.
 
 [01:11:02] Art Bell:  
 Now, now, wait a minute. Back up a little bit, please. You, how did you encounter this girl?
@@ -1151,14 +1154,11 @@ Yeah, I know. And
 [01:11:21] Caller 1 (Dean):  
 Literally, this girl from probably a state of a party about 30 or 40 people. For some reason, we just kind of hooked into each other and started talking.
 
-[01:11:29] Unknown Speaker 4:  
-It has,
-
 [01:11:29] Art Bell:  
-Yeah,
+It happens. Yeah, okay.
 
-[01:11:29] Caller 1 (Dean):  
-Okay. And I tell you what, I thought maybe it was the alcohol because at the time I sure wasn't, how you say the, you know, the giant James Bond of women at the time. But her name really intrigued me, and she finally said at the time. Ironically, I was driving my mother's car; she was out of town, and she goes, "Well, I just need to ride home." And I thought, "Well, it sounds you know pretty close to my little town of Grapevine." So I said, "No problem."
+[01:11:30] Caller 1 (Dean):  
+Yeah, and I tell you what, I thought maybe it was the alcohol because at the time I sure wasn't, how you say the, you know, the giant James Bond of women at the time. But her name really intrigued me, and she finally said at the time. Ironically, I was driving my mother's car; she was out of town, and she goes, "Well, I just need to ride home." And I thought, "Well, it sounds you know pretty close to my little town of Grapevine." So I said, "No problem."
 
 [01:11:49] Art Bell:  
 How far was it?
@@ -1650,7 +1650,7 @@ Yeah.
 [01:31:51] Caller 13:  
 To give us some sign, and so we go around the circle about three or four times, and nothing happens.
 
-[01:31:58] Unknown Speaker 5:  
+[01:31:58] Art Bell:  
 Yeah.
 
 [01:31:59] Caller 13:  
@@ -1719,14 +1719,11 @@ All right,
 [01:34:20] Art Bell:  
 Take care. Yeah, sure. Let's let's do Lucifer first. Great idea. I'm Art Bell, and this is Ghost to Ghost AM emanating from the high desert where it's cold and dark out there. Very, very dark out there.
 
-[01:35:14] Unknown Speaker 5:  
-I
+[01:35:19] Caller 14:  
+I go in.
 
-[01:35:16] Caller 14:  
-Go in.
-
-[01:35:19] Unknown Speaker 6:  
-Yo.
+[01:35:20] Art Bell:  
+Yeah.
 
 [01:35:20] Caller 14:  
 I hear this music, kind of like organ, real kind of slow organ music, real soft.
@@ -1750,13 +1747,16 @@ Yes.
 I said, "I didn't come to view the body, but if it'll make you feel better, I will." Says, "I need to get some information out of you, and maybe do I need to do that?" You know, it's the first time I've really been in one. Yeah. And he says, "Well, he's got this. He's older. He's got this British accent. He says, "No, you don't have to view the body." Well, good because I really don't want to. So we're talking. I said, "Do you do you know the address of this place?" And he says, "The address?" I said, "Yeah, you know, like blah blah blah blah, thirty fourth Street." He says, "Well," I said, "Well, maybe we could look it up in the phone book. Do you have a phone book?" And he says, "Phone book? You like that? Like what?" Oh, you don't have a phone book? Right? You've got to have a phone book. Where's your phone? Well, he he still acts like he doesn't know what I'm talking about. So I decide, well, maybe he's drunk.
 
 [01:36:37] Art Bell:  
-Like you're from another planet, or
+Like you're from another planet, or-
 
-[01:36:38] Unknown Speaker 7:  
-Yeah,
+[01:36:38] Caller 14:  
+Yeah. So I-
+
+[01:36:39] Art Bell:  
+Or he is.
 
 [01:36:39] Caller 14:  
-Or he is. I decide he maybe maybe he's been hitting bubble or something.
+I decide, well, he may be, maybe he's been hitting bottle or something.
 
 [01:36:43] Art Bell:  
 Yeah.
@@ -1846,13 +1846,22 @@ Well, this is a person who obviously is not familiar with the artifacts of the m
 Apparently, he didn't know what a phone was.
 
 [01:41:04] Art Bell:  
-Yeah. And
+Yeah.
 
-[01:41:06] Unknown Speaker 8:  
-Phone,
+[01:41:05] Caller 14:  
+And-
+
+[01:41:06] Art Bell:  
+Phone?
 
 [01:41:06] Caller 14:  
-You know, phone, phone book. Hello. Okay. Let's just don't go there. And then I didn't say. See, I should have said. And what year is it?
+You know, phone, phone book. And I thought,
+
+[01:41:08] Art Bell:  
+Hello?
+
+[01:41:08] Caller 14:  
+Okay. Let's just don't go there. And then I didn't say. See, I should have said. And what year is it?
 
 [01:41:15] Art Bell:  
 And you're you should have said that. You're right.
@@ -1932,7 +1941,7 @@ So short on time, so you've got to get to it real quick.
 [01:43:24] Caller 15:  
 Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the mirror of the truck.
 
-[01:43:37] Unknown Speaker 9:  
+[01:43:37] Art Bell:  
 Yeah.
 
 [01:43:37] Caller 15:  
@@ -1975,13 +1984,19 @@ Oh, you see, you've already seen that.
 Mm-hmm. That's pretty amazing. But ever since then, I totally believed him because I asked him. I go, "What did it look like?"
 
 [01:44:26] Art Bell:  
-Hey, as they say, seeing, sir, is believing. We've got a break here at the top of the hour. I'm Art Bell, and this is Ghost to Ghost AM. And we're getting some real butts. Old saying goes, "Don't touch that dial."
+Hey, as they say, seeing, sir, is believing. We've got a break here at the top of the hour. I'm Art Bell, and this is Ghost to Ghost AM. And we're getting some real beauts. Old saying goes, "Don't touch that dial."
 
-[01:44:48] Unknown Speaker 10:  
-So you're thinking
+[01:44:50] Art Bell:  
+Why?
 
-[01:44:50] Caller 16:  
-Romeo? Why? Well, I was curious. I disconnected the phone line, thinking first of all it might have been a hacker.
+[01:44:51] Caller 16:  
+Well, I was curious.
+
+[01:44:53] Art Bell:  
+Uh-huh.
+
+[01:44:54] Caller 16:  
+I disconnected the phone line, thinking first of all it might have been a hacker.
 
 [01:44:58] Art Bell:  
 Okay.
