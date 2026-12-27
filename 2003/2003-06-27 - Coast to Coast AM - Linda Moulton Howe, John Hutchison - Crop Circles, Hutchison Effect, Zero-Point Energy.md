@@ -1873,7 +1873,7 @@ Mm hmm. Used to work on Navy ships.
 See, John, you know they have problems with that kind of thing these days. I think pilots probably are made nervous by the knowledge that there's people with anti-aircraft guns out on their balconies. That why would you have that?
 
 [01:58:58] John Hutchison:  
-Oh, I like I like armaments. I'm a historian for old guns and stuff too, and machine tools and radio equipment, surplus and more surplus. And I had, you know, the best part of my life was when I had the chance to work on three destroyers. And the deal was I didn't ask for any money. I just took care of the cannons and take anything off the ships I wanted. So I did. I took a lot off the ships, including my aircraft gun. Plus the original X.
+Oh, I like armaments. I'm a historian for old guns and stuff too, and machine tools and radio equipment, surplus and more surplus. And I had, you know, the best part of my life was when I had the chance to work on three destroyers. And the deal was I didn't ask for any money. I just took care of the cannons and take anything off the ships I wanted. So I did. I took a lot off the ships, including my aircraft gun. Plus the original X.
 
 [01:59:27] Art Bell:  
 Well, it's no wonder they're raiding your apartment. What would you expect? Listen, I'm going to ask you about something now that I know you didn't particularly want to be asked about, but I'm driven to because you teased me with it, and so I feel a right to ask you about this.

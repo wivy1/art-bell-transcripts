@@ -571,7 +571,7 @@ You know, we don't have the medical community behind us right now, and until we 
 And if anybody's listening, and you're a woman, and you, you know, are having abduction experiences, that you remember this. This is so important. This is one of those little things that we can do, not only to help ourselves, but to draw some attention from the medical community, or hopefully from some of those MDs on the board of directors of MUFON, you know, to take a look at this stuff.
 
 [00:53:04] Art Bell:  
-Well, I guess I guess I'm not sure where to go from here with you, other than to ask you if you can describe any of the beings that you encountered, other than the doctor, the one that you described.
+Well, I guess I'm not sure where to go from here with you, other than to ask you if you can describe any of the beings that you encountered, other than the doctor, the one that you described.
 
 [00:53:21] Katharina Wilson:  
 Oh yeah. Gosh, I have so many illustrations in my book of the ones that I- I am not an artist, so I have to really see something in order to draw it.
