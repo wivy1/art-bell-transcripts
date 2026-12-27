@@ -1789,22 +1789,58 @@ Yes.
 Think about it sometime.
 
 [02:04:26] Art Bell:  
-Oh, I
+Oh, I understand.
 
 [02:04:27] Ky Michaelson:  
-Understand. Keep your mind. Try to be able to grasp infinity, where there's no end. Try to grasp that. I can't grasp it. No, I have to stop thinking about it. Yes.
+Keep your mind. Try to be able to grasp infinity,
 
-[02:04:36] Art Bell:  
-No, that's right. You have to stop thinking about it, or you you lose what little you have left. Yeah, I know. I'll buy
+[02:04:30] Art Bell:  
+You can't.
+
+[02:04:30] Ky Michaelson:  
+where there's no end. Try to grasp that.
+
+[02:04:32] Art Bell:  
+You can't.
+
+[02:04:32] Ky Michaelson:  
+I can't grasp it.
+
+[02:04:33] Art Bell:  
+Nobody can.
+
+[02:04:33] Ky Michaelson:  
+I have to stop thinking about it.
+
+[02:04:34] Art Bell:  
+Yes. No, that's right. You have to stop thinking about it, or you you lose what little you have left.
+
+[02:04:42] Ky Michaelson:  
+Yeah.
+
+[02:04:43] Art Bell:  
+I know.
 
 [02:04:44] Ky Michaelson:  
-That
+I'll buy that one.
 
 [02:04:45] Art Bell:  
-One. That's all true. So you really think then, with the vastness out there, it's entirely possible that some of these things that have been seen may not be ours.
+That's all true. So you really think then, with the vastness out there, it's entirely possible that some of these things that have been seen may not be ours.
 
 [02:04:53] Ky Michaelson:  
-I'm not possible. It's probable. I mean, it's. I mean, it makes sense to me. Doesn't. Why not? Doesn't. Why not?
+I'm not possible. It's probable. I mean, it's. I mean, it makes sense to me.
+
+[02:04:59] Art Bell:  
+Doesn't, doesn't-
+
+[02:04:59] Ky Michaelson:  
+I mean, why not?
+
+[02:05:00] Art Bell:  
+Doesn't-
+
+[02:05:01] Ky Michaelson:  
+I mean, why not?
 
 [02:05:02] Art Bell:  
 Look, we went to the moon. I sat on TV, watched TV, and watched man land on the moon.

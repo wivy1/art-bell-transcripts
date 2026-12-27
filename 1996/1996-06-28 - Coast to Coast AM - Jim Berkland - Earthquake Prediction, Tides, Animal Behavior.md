@@ -2881,16 +2881,16 @@ Three to four.
 Yeah, no reason to think larger unless you had some local indicators.
 
 [02:49:48] Caller 19:  
-Oh, I
+Oh, I see.
 
 [02:49:49] Jim Berkland:  
-See. Yeah, of course, Reelfoot Lake was created when the meander of the Mississippi was cut off by the quake.
+Yeah, of course, Reelfoot Lake was created when the meander of the Mississippi was cut off by the quake.
 
 [02:49:54] Caller 19:  
-Yes, it filled filled the lake. Yeah, it
+Yes. Uh-huh. It filled, filled the lake.
 
 [02:49:57] Jim Berkland:  
-Was already full. It just cut it off, so it couldn't continue to flow. Yeah.
+Yeah, it was already full. It just cut it off, so it couldn't continue to flow. Yeah.
 
 [02:50:03] Caller 19:  
 I wanted to ask the name of the author of The Lunar Effect. I didn't get it.
@@ -2905,10 +2905,10 @@ L I E B E R. Would I find that in the library?
 If you're lucky, it came out about 1979.
 
 [02:50:23] Caller 19:  
-1979\. And
+1979\.
 
 [02:50:23] Jim Berkland:  
-What I liked about it too, in the back, in the glossary, it has a list of all of the phases of the moon until about the year 2006 or something like that.
+And what I liked about it too, in the back, in the glossary, it has a list of all of the phases of the moon until about the year 2006 or something like that.
 
 [02:50:31] Caller 19:  
 Oh well, that's great.
