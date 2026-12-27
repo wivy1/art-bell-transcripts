@@ -2245,22 +2245,28 @@ And just you did throw it. And when your cat landed, what did he do?
 All he done was let out a slight, not not quite like what I heard you play there, but something similar to that. Not quite as long or as loud. And then hissed. I mean, it was a constant hiss. By the way, for about five minutes, and he stayed hunkered down. And I thought, well, he's going to die if I don't get him out. I don't know if it was actually the entity or, like the caller said, the noise or or whatever that is.
 
 [02:16:18] Art Bell:  
-So, did you try calling him out, or you know,
+So, did you try calling him out, or you know, "Here, kitty, kitty"?
 
 [02:16:20] Rodney:  
-Your? Oh yeah, yeah. I tried calling him out, and it worried me. Then I run to the garage, and got my fishing net.
+Oh yeah, yeah. I tried calling him out, and it worried me. Then I run to the garage, and got my fishing net.
 
 [02:16:27] Art Bell:  
-And you fished him out,
+And you fished him out.
 
 [02:16:28] Rodney:  
-Right?
+Right.
 
 [02:16:29] Art Bell:  
-Uh huh. And when he got out, he, I would you have an open door or something? Uh huh. And so he just kept on going,
+Uh huh. And when he got out, he, I- would you have an open door or something?
+
+[02:16:34] Rodney:  
+Uh huh.
+
+[02:16:36] Art Bell:  
+And so he just kept on going.
 
 [02:16:37] Rodney:  
-Right?
+Right.
 
 [02:16:38] Art Bell:  
 Well, I can't say I blame him. East of the Rockies, you're on the air with Rodney.

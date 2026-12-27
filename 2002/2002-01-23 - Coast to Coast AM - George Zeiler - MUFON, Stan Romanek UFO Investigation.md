@@ -1115,7 +1115,13 @@ So, my dad told me this story. You know, many times I love the story because UFO
 Really.
 
 [01:47:31] Caller 10:  
-And he flew up there, and he dove the area. The only thing that was disappointing was, well, of course there was no UFO there. Uh-huh. But there was a dive school there.
+And he flew up there, and he dove the area. The only thing that was disappointing was, well, of course there was no UFO there.
+
+[01:47:41] Art Bell:  
+Uh-huh.
+
+[01:47:42] Caller 10:  
+But there was a dive school there.
 
 [01:47:45] Art Bell:  
 There was a what?

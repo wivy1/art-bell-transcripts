@@ -2688,10 +2688,28 @@ Which new discovery there?
 Well, there was some news about two weeks ago. Somebody was telling me about they discovered another tomb.
 
 [02:22:49] Art Bell:  
-Not two weeks ago. A recent, a recent. Yeah, there has been the recent discovery of a tomb. 
+Not two weeks ago?
+
+[02:22:50] Caller 32 (Mick):  
+A recent-
+
+[02:22:50] Art Bell:  
+Two weeks ago?
+
+[02:22:51] Caller 32 (Mick):  
+A recent-
+
+[02:22:51] Art Bell:  
+Yeah, there has been the recent discovery of a tomb. 
 
 [02:22:54] Caller 32 (Mick):  
-But they haven't spoken of it. And then I was-I finally got one of these books on taking trips to Egypt and stuff, and I'm trying to get sponsors to see if they can help me out and get me over there. Mm-hmm. And I've been working on it for about nine months now.
+But they haven't spoke of it. And then I was-I finally got one of these books on taking trips to Egypt and stuff, and I'm trying to get sponsors to see if they can help me out and get me over there.
+
+[02:23:08] Art Bell:  
+Mm-hmm.
+
+[02:23:09] Caller 32 (Mick):  
+And I've been working on it for about nine months now.
 
 [02:23:12] Art Bell:  
 Well, keep at it. That's all I can say. I went to Egypt and I found it to be a really interesting place. You cannot go to Giza. You cannot go to the plateau with the pyramids and the Sphinx and all that surrounds it without being affected. It's obvious that something very special occurred there, and you can talk about it until the cows come home. But there is something special, and there there was, I believe, as the sisters said, some kind of intervention that occurred. Wildcard line, you're on the air. Hi.
