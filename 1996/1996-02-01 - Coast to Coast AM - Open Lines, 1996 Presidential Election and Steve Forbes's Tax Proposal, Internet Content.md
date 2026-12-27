@@ -3348,7 +3348,7 @@ And they basically do that to us right now, and have, and we've been running in 
 Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. but
 
 [02:37:36] Caller 33:  
-Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a thirty percent-
+Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a 30%-
 
 [02:37:41] Art Bell:  
 No, no, it doesn't.

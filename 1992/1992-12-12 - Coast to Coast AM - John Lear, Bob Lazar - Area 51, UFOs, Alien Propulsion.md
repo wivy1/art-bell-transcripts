@@ -3185,7 +3185,7 @@ Oh, we have not heard about that.
 All right. Well, thank you, caller. Good morning. Line three, you're on the air. Coast to Coast AM with Art Bell and John Lear. Hi.
 
 [04:00:17] Caller 41:  
-Yes. Good morning. A very interesting show. Bob Lazar was. I like to hear the science behind all these things. The and I kind of agree with Lazar's thing about ninety nine point nine something percent of this being just off the wall. But one thing that just hit me a little while ago, talking about some Soviet KGB guy who says the Soviets were never close to us in technology.
+Yes. Good morning. A very interesting show. Bob Lazar was. I like to hear the science behind all these things. The and I kind of agree with Lazar's thing about 99.9 something percent of this being just off the wall. But one thing that just hit me a little while ago, talking about some Soviet KGB guy who says the Soviets were never close to us in technology.
 
 [04:00:51] John Lear:  
 That was Oleg Kalugin. That was Oleg Kalugin.
