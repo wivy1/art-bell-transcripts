@@ -1204,13 +1204,19 @@ I do. I think a judge, because I mean, if the guy who wrote the law book himself
 Well, then maybe maybe there is a society in America, I believe, that fights junk mail. Have they contacted you?
 
 [01:32:41] Patrick Combs:  
-No, I tried contacting the Direct Mail Association. If there is a society, or I would truly like to know who they are, and I would contact them myself. All right. While while we were on commercial,
+No, I tried contacting the Direct Mail Association. If there is a society, Art, I would truly like to know who they are, and I would contact them myself. Art, while we were on commercial,
 
 [01:32:52] Art Bell:  
 Yes,
 
 [01:32:52] Patrick Combs:  
-I got a metaphor that I'd like to throw out on you. Or, all right, I don't know. Listen to this. You're driving your car faster than you think the law allows, but since it's midnight and no one's around, you think it's safe.
+I got a metaphor that I'd like to try out on you. Or, um-
+
+[01:32:57] Art Bell:  
+All right.
+
+[01:32:58] Patrick Combs:  
+I don't know. Listen to this. You're driving your car faster than you think the law allows, but since it's midnight and no one's around, you think it's safe.
 
 [01:33:05] Art Bell:  
 Hmm.

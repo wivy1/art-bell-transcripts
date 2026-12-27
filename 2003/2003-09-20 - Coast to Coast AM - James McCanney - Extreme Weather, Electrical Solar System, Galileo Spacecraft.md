@@ -475,10 +475,10 @@ Well, my little brain was working overtime, and of course I don't know if you kn
 Do you know how they're doing that?
 
 [00:54:00] James McCanney:  
-Oh
+Oh yeah.
 
 [00:54:00] Art Bell:  
-Yeah. And you said tunnel through the atmosphere. What are they doing specifically?
+And you said tunnel through the atmosphere. What are they doing specifically?
 
 [00:54:05] James McCanney:  
 Well, it works like this. A Tesla coil is an amplifier, and it's also like a transformer.

@@ -1882,10 +1882,16 @@ Sure, but some of it. See, the good news is that the oil companies don't own Den
 It's going to come down to this, Harvey, the price of gasoline. Now, if you want change, it's only going to come with the price of gasoline. We're in this economy where everything is money, and if the price of gasoline gets to $5 a gallon or so or better, then you'll see change. But prior to that, I don't think so. Do you realistically?
 
 [01:57:14] Harvey Wasserman:  
-Yeah, I do. Well, of course, you know, realistically, we are paying $5 a gallon if you figure in the military budget and all the other stuff we really and the healthcare and all the other stuff. All right. Then
+Yeah, I do. Well, of course, you know, realistically, we are paying $5 a gallon if you figure in the military budget and all the other stuff, we really- and the healthcare and all the other stuff-
 
-[01:57:23] Art Bell:  
-Whatever it is you presently presently think the price is, then double that, and then maybe we'll begin to roll.
+[01:57:22] Art Bell:  
+All right, then whatever it is you presently-
+
+[01:57:23] Harvey Wasserman:  
+We really pay.
+
+[01:57:24] Art Bell:  
+Presently think the price is, then double that, and then maybe we'll begin to roll.
 
 [01:57:29] Harvey Wasserman:  
 Well, the thing is, it's not just gasoline. See, that's the point. It's not just the automobile that's driving the energy economy. The number one polluter and the world's biggest capital investment, the world's biggest single machine, if you count it that way, is the electric generating industry on this planet. In other words, it's the number one polluter. It's the number one capital resource. It's almost the number one business, and it's not just gasoline for automobiles. It is electricity.
