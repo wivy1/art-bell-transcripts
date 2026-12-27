@@ -796,7 +796,7 @@ They couldn't get me through the kitchen.
 [01:38:08] Tom:  
 They couldn't get me through the kitchen. And I go, "What?" And says, "All I remember about my cardiac arrest was they couldn't get me through the kitchen," and as there are things that happen, those serendipitous events, and at the very same time that this lady was in the emergency department on her second visit, the medic who had resuscitated her in that restaurant was in my lounge eating dinner, and I asked him to come over and explain this situation. He goes, he said, "Oh my God, we could not get," and he didn't hear me tell - talk with her.
 
-[01:38:46] Unknown Speaker 1:  
+[01:38:46] Art Bell:  
 Right.
 
 [01:38:46] Tom:  
@@ -1247,9 +1247,6 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 
 [02:35:31] Art Bell:  
 Another very interesting thing that I note, just with the few people that I talk to, who say they've had NDEs, more than not, they've had several, not just one, but several. I wonder if that's common. We'll ask.
-
-[02:35:51] Unknown Speaker 2:  
-You're done.
 
 [02:36:02] Art Bell:  
 Once again, Doctor Raymond Moody and Doctor, you've written a lot of books. What are you working on now? What's coming next?

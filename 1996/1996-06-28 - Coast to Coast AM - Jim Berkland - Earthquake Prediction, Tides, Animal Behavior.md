@@ -533,22 +533,31 @@ He does. He's a fellow who sends me the faxes.
 Yeah.
 
 [00:32:33] Art Bell:  
-And he is the equivalent of what I used to be. I used to chase tornadoes. Ah. I was one of those crazy people.
+And he is the equivalent of what I used to be. I used to chase tornadoes.
 
-[00:32:41] Unknown Speaker 1:  
-Huh.
+[00:32:39] Jim Berkland:  
+Ah.
+
+[00:32:39] Art Bell:  
+Jim, I was one of those crazy people.
+
+[00:32:41] Jim Berkland:  
+Uh-huh.
+
+[00:32:42] Art Bell:  
+And-
 
 [00:32:42] Jim Berkland:  
-You've seen Twister.
+I'm sure you've seen Twister.
 
 [00:32:43] Art Bell:  
 As a matter of fact, I haven't seen it yet.
 
 [00:32:45] Jim Berkland:  
-Oh
+Oh.
 
 [00:32:45] Art Bell:  
-No, I'll see it. And the reason I mentioned Charles Watson is because Charles Watson is for earthquakes what I suspect you are-the equivalent of a tornado chaser. And when he was on the air with me, I asked him if you knew there was going to be a five-point earthquake in a certain place, and you really knew where the exact epicenter was going to be. Would you would would you go and stand on the epicenter?
+Oh no, I'll see it. And the reason I mentioned Charles Watson is because Charles Watson is for earthquakes what I suspect you are-the equivalent of a tornado chaser. And when he was on the air with me, I asked him if you knew there was going to be a five-point earthquake in a certain place, and you really knew where the exact epicenter was going to be. Would you would would you go and stand on the epicenter?
 
 [00:33:09] Jim Berkland:  
 Oh yes.
@@ -1266,9 +1275,15 @@ No, I just was aware of what they're doing up in the Tehachapi's, and it was int
 That's right. And
 
 [01:19:45] Jim Berkland:  
-I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
+I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and-
 
-[01:20:16] Unknown Speaker 2:  
+[01:20:15] Art Bell:  
+Yep.
+
+[01:20:15] Jim Berkland:  
+He drowned.
+
+[01:20:16] Art Bell:  
 Yep.
 
 [01:20:17] Jim Berkland:  
@@ -1341,13 +1356,25 @@ Yes.
 I got over 2,000 letters, and so I must beg people to send a self-addressed stamped envelope, and I'll be happy to send them a back issue.
 
 [01:26:22] Art Bell:  
-Now you be careful, and I'm going to tell you why to be careful. I just had Dannion Brinkley on. He offered to sign some books that he was selling.
+Now you be careful, and I'm going to tell you why to be careful. I just had Dannion Brinkley on.
 
-[01:26:31] Unknown Speaker 3:  
-Huh.
+[01:26:28] Jim Berkland:  
+Uh-huh.
+
+[01:26:28] Art Bell:  
+He offered to sign some books that he was selling.
+
+[01:26:31] Jim Berkland:  
+Uh-huh.
 
 [01:26:31] Art Bell:  
-He had. He got yeah, 5,000 books. 5,000.
+He had-
+
+[01:26:32] Jim Berkland:  
+I heard that.
+
+[01:26:32] Art Bell:  
+He got, yeah, 5,000 books. 5,000.
 
 [01:26:35] Jim Berkland:  
 Well, I can handle 5,000.
@@ -1430,11 +1457,23 @@ Sure.
 [01:31:23] Caller 5:  
 My mother works at the mental health institute.
 
-[01:31:28] Unknown Speaker 2:  
-Huh.
+[01:31:28] Jim Berkland:  
+Uh-huh.
 
 [01:31:29] Caller 5:  
-Here in town, and she's always saying it gets pretty pretty particularly scary right around the full moon.
+Here in town, and she's-
+
+[01:31:30] Jim Berkland:  
+Full moon.
+
+[01:31:31] Caller 5:  
+She's always saying it gets pretty pretty particularly-
+
+[01:31:33] Jim Berkland:  
+Weird.
+
+[01:31:34] Caller 5:  
+Scary right around the full moon.
 
 [01:31:35] Jim Berkland:  
 Yes, you talk to sheriffs and medical people, maternity wards,
@@ -1493,14 +1532,11 @@ Northridge quake.
 [01:34:32] Caller 6 (Diana):  
 Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printout, and the printout showed that actually we don't have to worry about the San Andreas fault. We've already been through the big one.
 
-[01:34:47] Unknown Speaker 4:  
-Ha
-
 [01:34:47] Jim Berkland:  
-Ha.
+Ha ha ha.
 
 [01:34:48] Caller 6 (Diana):  
-The moment to 250 zip code aspects on the JPL printout showed that San Fernando actually lacked the honor. They had a 9.6 moment magnitude, and Northridge had 9.5, 9.4, 9.3. Sherman Oaks, Van Nuys had 8.3 to 8.4. Up in the hills of Sherman Oaks and Encino was 8.3. On the other side of the hill, with say LAX, Santa Monica was like 5.5 to six. Century City, Beverly Hills was 6.6. Hollywood was 6.6 to
+The moment-to-moment 250 zip code aspects on the JPL printout showed that San Fernando actually lacked the honor. They had a 9.6 moment magnitude, and Northridge had 9.5, 9.4, 9.3. Sherman Oaks, Van Nuys had 8.3 to 8.4. Up in the hills of Sherman Oaks and Encino was 8.3. On the other side of the hill, with say LAX, Santa Monica was like 5.5 to six. Century City, Beverly Hills was 6.6. Hollywood was 6.6 to
 
 [01:35:29] Art Bell:  
 All right, all right. We have the idea. Allow him to respond to this.
@@ -1643,13 +1679,19 @@ In fact, there was a fellow in the movie industry that goes to Sedona, where it'
 Right. All right.
 
 [01:42:41] Art Bell:  
-East of the Rockies, real quickly. You're on the air. Where are you calling from, please? Upstate New York. Yes, sir.
+East of the Rockies, real quickly. You're on the air. Where are you calling from, please?
+
+[01:42:46] Caller 8:  
+Upstate New York.
+
+[01:42:47] Art Bell:  
+Yes, sir.
 
 [01:42:48] Caller 8:  
 Yeah, Jim. Listen, I live live right on Lake Ontario, pretty much between Rochester and Buffalo. And a few years ago, I encountered some geologists going across our farm. They informed me that they were tracking the Clarendon Fault.
 
-[01:43:04] Unknown Speaker 5:  
-Huh.
+[01:43:04] Jim Berkland:  
+Uh-huh.
 
 [01:43:04] Caller 8:  
 They said it came up from. I believe they said it came up from Pennsylvania. I don't know if they were trying to scare me or what, but in so many words, they told me that it was quite. It was a fault that showed a lot of activity, and as it is, they tracked it right right across my farm. And I was just wondering, I'm I subscribe to Seismowatch, and I have not received anything, any information on this Clarendon fault. Do you know anything about that?
@@ -1723,8 +1765,8 @@ Little vacation.
 [01:50:49] Jim Berkland:  
 If I lived 100 feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
 
-[01:50:55] Unknown Speaker 6:  
-Mmm.
+[01:50:55] Art Bell:  
+Mm-hmm.
 
 [01:50:55] Jim Berkland:  
 And I would tell the kids, hey, if something happens, then we have our Aunt Margaret over in Nevada. You call her and I'll call her wherever we are when the quake hits, and we say, hey, we're all right, and then we'll call her back and see how the other people are doing. She's a clearinghouse.
@@ -1887,17 +1929,35 @@ Oh, good.
 
 Art, I'm a big fan of yours for a couple of years, so I'm thrilled to get through tonight.
 
+[01:55:35] Jim Berkland:  
+Great.
+
 [01:55:35] Art Bell:  
-Great, thank you.
+Thank you.
 
 [01:55:36] Caller 10:  
-I want to tell you that I've got a question ask, but first of all, I want to tell you about animals.
+I want to tell you that I've got a question to ask, but first of all, I want to tell you about animals.
 
-[01:55:43] Unknown Speaker 7:  
+[01:55:43] Jim Berkland:  
+Mm-hmm.
+
+[01:55:43] Art Bell:  
 Yes.
 
 [01:55:44] Caller 10:  
-Our dog, she's half dingo, by the way. I'm originally from Australia. We have a lot of dingoes in Arizona. She is actually very, very restless
+Our dog, she's half dingo, by the way. I'm originally from Australia.
+
+[01:55:47] Jim Berkland:  
+Oh! Oh!
+
+[01:55:48] Caller 10:  
+We have a lot of dingoes in Arizona.
+
+[01:55:49] Jim Berkland:  
+Huh.
+
+[01:55:50] Caller 10:  
+She is actually very, very restless
 
 [01:55:53] Jim Berkland:  
 Tonight.
@@ -1905,26 +1965,32 @@ Tonight.
 [01:55:54] Caller 10:  
 Today, well, actually, the last few days.
 
-[01:55:57] Unknown Speaker 8:  
-Huh.
+[01:55:57] Art Bell:  
+Mm-hmm.
+
+[01:55:57] Jim Berkland:  
+Uh-huh.
 
 [01:55:58] Caller 10:  
 Follows me from room to room. She's never done that before. Creeping from the living room into the bedroom to sleep at night. She comes in in little stages, like little sneaking in, you know.
 
-[01:56:08] Unknown Speaker 9:  
+[01:56:08] Jim Berkland:  
 Uh huh.
 
 [01:56:09] Caller 10:  
 And put it back to bed, and she's right back again. And today she was following me around the house. I didn't know why. And also, our birds are very timid. When I'm coming up to the front door of our house, there's a lot of birds always around the front on our lawn. I can walk almost up to them, and a few of them I walked up to tonight when we came in, and I thought maybe one of them was injured because it wasn't moving away.
 
 [01:56:39] Art Bell:  
-I'm
+I- God, ma'am, I-
 
 [01:56:40] Caller 10:  
-Getting closer to the
+I'm getting closer to the birds.
+
+[01:56:41] Jim Berkland:  
+Okay, there-
 
 [01:56:42] Art Bell:  
-Birds. Look, I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
+Look, I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
 
 [01:57:40] Jim Berkland:  
 Well, that's the kind of reaction that you read about in the book "When the Snakes Awake" by Helmut Tributsch. Now, this is the Bible when it comes to bioseismic effects, and I just anybody can get hold of that in the library, and I hope they reprint it in soft cover. It was only about a $10 book. He could not publish in this country because they said it's full of anecdotes, a bunch of old wives' tales. So he published in his native German. It was so good that the Massachusetts Institute of Technology Press translated it and made it available to us. And it is fantastic. And it explains, you know, about the magnetic field changes and the earthquake fogs, earthquake lights, earthquake sounds. All of these things are real, and they were totally discredited by, you know, high science for many years. The fellow that called in from Colorado may or may not know about the controversy in the early '60s, 1962. Colorado began to shake with over 700 earthquakes over the next 5 years.
@@ -2770,29 +2836,35 @@ True.
 [02:43:39] Caller 17 (James):  
 Okay.
 
-[02:43:39] Unknown Speaker 10:  
-What
-
-[02:43:40] Jim Berkland:  
-Jupiter has about one thousandth the.
+[02:43:39] Jim Berkland:  
+What- Jupiter has about one thousandth the energy-
 
 [02:43:43] Caller 17 (James):  
 Jupiter is a powerful planet.
 
 [02:43:44] Art Bell:  
-Now we'll see what happens. Wait a minute. Wait a minute. Now what he's saying is scientifically accurate. In other words, the actual effect from Jupiter as compared to the moon.
+Now-
+
+[02:43:44] Caller 17 (James):  
+We'll see what happens.
+
+[02:43:44] Art Bell:  
+Wait a minute. Wait a minute. Now what he's saying is scientifically accurate. In other words, the actual effect from Jupiter as compared to the moon.
+
+[02:43:53] Jim Berkland:  
+Yeah.
 
 [02:43:53] Caller 17 (James):  
-Well, look at if you look up right now, you'll see Jupiter and the moon right together. Tomorrow, Sunday night they're going to be 40 degrees apart after sunset.
+Go look at- If you look up right now, you'll see Jupiter and the moon right together. Tomorrow, Sunday night they're going to be 40 degrees apart after sunset.
 
 [02:43:59] Art Bell:  
 Yeah, but so what?
 
 [02:44:01] Caller 17 (James):  
-Well, because Jupiter has a pull like all the planets. What happened the last
+Oh, because Jupiter has a pull like all the planets. They all have a pull.
 
 [02:44:04] Jim Berkland:  
-Time you had conjunct a moon and Jupiter?
+What happened the last time you had conjunct a moon and Jupiter?
 
 [02:44:07] Caller 17 (James):  
 Oh well, we have them every month, but we don't have on a full moon on perigee, and with the tides going up and the dorms going off, the magnet's coming off.
@@ -2831,16 +2903,16 @@ Yeah. In fact, I called him when I suddenly noticed that the giant crater in Yuc
 Really?
 
 [02:44:54] Jim Berkland:  
-Yeah. As
+Yeah.
 
 [02:44:55] Art Bell:  
-A matter of fact, I've got a call into Richard. I think he's back from Europe, or he might be taking off again. I'm not sure, but he is intriguingly an interest. He's just a very interesting person to listen to, and I'm beginning to buy into an awful lot of what he says.
+As a matter of fact, I've got a call into Richard. I think he's back from Europe, or he might be taking off again. I'm not sure, but he is intriguingly an interest. He's just a very interesting person to listen to, and I'm beginning to buy into an awful lot of what he says.
 
 [02:45:11] Jim Berkland:  
 Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, "Hey, this thing doesn't look natural."
 
-[02:45:20] Unknown Speaker 11:  
-Huh.
+[02:45:20] Art Bell:  
+Uh-huh.
 
 [02:45:21] Jim Berkland:  
 And I, about 90% convinced, it's not natural. It's about the size and shape of Earth's Ayers Rock in Australia, and in the '40s there was a Japanese architect who suggested we make a giant face staring up for extraterrestrials to have a look. You know, somebody here,
@@ -2989,14 +3061,20 @@ Helmut Tributsch, and he actually he lectured here at Stanford for a semester, a
 [02:50:58] Caller 19:  
 Would
 
-[02:50:59] Unknown Speaker 12:  
+[02:50:59] Jim Berkland:  
 Yeah.
 
 [02:51:00] Caller 19:  
-Well, this is such an interesting show, I think, but I want you to spell that last name for me. T
+Well, this is such an interesting show, I think, but I want you to spell that last name for me.
 
 [02:51:06] Jim Berkland:  
-R I B U T
+T R I
+
+[02:51:08] Caller 19:  
+Oh.
+
+[02:51:08] Jim Berkland:  
+B U T
 
 [02:51:09] Caller 19:  
 B U T
@@ -3005,13 +3083,16 @@ B U T
 S C H Tributsch.
 
 [02:51:12] Caller 19:  
-S
-
-[02:51:12] Unknown Speaker 13:  
-C
+S C H.
 
 [02:51:12] Jim Berkland:  
-H Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter 28: Lost Cats and Smashed Pigeons.
+German. German.
+
+[02:51:13] Caller 19:  
+Oh, right.
+
+[02:51:13] Jim Berkland:  
+Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter 28: Lost Cats and Smashed Pigeons.
 
 [02:51:58] Caller 19:  
 Chapter 28.
