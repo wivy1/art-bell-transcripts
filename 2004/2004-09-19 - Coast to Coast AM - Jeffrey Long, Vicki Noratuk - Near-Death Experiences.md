@@ -557,7 +557,7 @@ Right.
 It's in the second half of the film, and it's plain as day in the sky.
 
 [00:38:50] Art Bell:  
-I wonder. I just out of it. It's kind of off the side of what you're saying a little bit. But when they make a period piece, when they make a movie that, for example, is supposed to occur in the eighteen hundreds or something. I wonder how much of a problem contrails and chemtrails and any other unnatural things in the sky would be for them. I would think quite substantial, wouldn't you? First-time caller line, you're on the air. Hi.
+I wonder. I just out of it. It's kind of off the side of what you're saying a little bit. But when they make a period piece, when they make a movie that, for example, is supposed to occur in the 1800s or something. I wonder how much of a problem contrails and chemtrails and any other unnatural things in the sky would be for them. I would think quite substantial, wouldn't you? First-time caller line, you're on the air. Hi.
 
 [00:39:17] Caller 11 (Mike):  
 Hi.

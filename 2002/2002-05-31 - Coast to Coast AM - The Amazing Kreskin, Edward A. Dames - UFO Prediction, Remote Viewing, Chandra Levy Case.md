@@ -1810,7 +1810,7 @@ We can't do it. We can't do it, Don. It's just something. Our mind is outside of
 Yeah, you kind of chase it around, right?
 
 [02:05:47] Art Bell:  
-There must be something though that made you say it could be as early as two thousand three.
+There must be something though that made you say it could be as early as 2003.
 
 [02:05:52] Edward A. Dames:  
 Yes, there is, and it's because there are so many new so many viewers of in the last few months, who are getting nothing in terms of any pathway? Looking at no matter how you constrain the search term, their unconscious is telling them. Unconscious is our best friend. That part of us is our best friend. It says don't don't get on that airplane or right. It's everybody every all remote viewers are describing themselves underground.

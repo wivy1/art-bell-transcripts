@@ -329,7 +329,7 @@ I mean, that's just as clear as forward.
 Yeah. I mean.
 
 [00:28:25] Art Bell:  
-We had to sign it, and I'll tell you, there were there was blood on the floor back in 93. Oh yeah, I'll never forget that vote. That was back when politics was interesting. We had to sign it.
+We had to sign it, and I'll tell you, there were there was blood on the floor back in '93. Oh yeah, I'll never forget that vote. That was back when politics was interesting. We had to sign it.
 
 [00:28:34] David John Oates:  
 Yeah, there was no choice. Here it is once more. We are to sign it. Okay, so yeah, that sets the theme. He was, you know, there was a real pressure on him, obviously, to pass his budget through.

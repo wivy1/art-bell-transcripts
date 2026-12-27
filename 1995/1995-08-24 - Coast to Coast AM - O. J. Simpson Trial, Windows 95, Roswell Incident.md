@@ -1064,7 +1064,7 @@ And I is this Art Bell?
 Yes.
 
 [01:32:48] Caller 14:  
-Okay. Well, I had marked on my calendar the twenty eighth of August that there was going to be a program on television.
+Okay. Well, I had marked on my calendar the 28th of August that there was going to be a program on television.
 
 [01:32:55] Art Bell:  
 And so there shall be on the Fox Network with the Roswell autopsy film.
@@ -1091,7 +1091,7 @@ Well, maybe they didn't have an opportunity to get it in the TV listings. I don'
 You you don't know whether
 
 [01:33:19] Art Bell:  
-It. It'll be Monday the twenty eighth, though, and so just start rolling a VCR and let it roll.
+It. It'll be Monday the 28th, though, and so just start rolling a VCR and let it roll.
 
 [01:33:25] Caller 14:  
 Okay. And also, that lady that you were talking to about how cute the little girl was
@@ -2316,7 +2316,7 @@ Hey, Art, have you heard the Mutual UFO Network?
 Of course.
 
 [02:30:14] Caller 33:  
-Okay, they're running a trip over here to Roswell on the ninth of September.
+Okay, they're running a trip over here to Roswell on the 9th of September.
 
 [02:30:21] Caller 33:  
 To Roswell.
@@ -2361,7 +2361,7 @@ And it's pretty nice article. But seems like White Sands Missile Range ordered f
 Well, that's what the story is,
 
 [02:31:13] Caller 33:  
-Right? And they're supposed to have them on display over there on the twenty eighth of this month.
+Right? And they're supposed to have them on display over there on the 28th of this month.
 
 [02:31:19] Art Bell:  
 Well, that would be something to see, and maybe after the broadcast on the twenty eighth, why a lot more people are going to want to see it, wouldn't you think?

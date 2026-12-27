@@ -1607,10 +1607,10 @@ I have a book in front of me. I’ve had this for about 20 years now. It’s cal
 Right.
 
 [02:25:46] Caller 8 (Bob):  
-And he goes extensively into these two planetary alignments: one in 82, and one in on the 5th of May.
+And he goes extensively into these two planetary alignments: one in '82, and one in on the 5th of May.
 
 [02:25:54] Art Bell:  
-Actually, wasn't the one in 82 bigger than the one on May 5th of 2000?
+Actually, wasn't the one in '82 bigger than the one on May 5th of 2000?
 
 [02:26:00] Caller 8 (Bob):  
 No. No, the one on May 5th is bigger.
@@ -1619,7 +1619,7 @@ No. No, the one on May 5th is bigger.
 It's bigger, huh?
 
 [02:26:03] Caller 8 (Bob):  
-In 82, nothing happened.
+In '82, nothing happened.
 
 [02:26:06] Art Bell:  
 What? And frankly, scientists are saying on May 5th, nothing is going to happen.

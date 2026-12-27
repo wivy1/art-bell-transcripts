@@ -964,7 +964,7 @@ Many times, but radar is no confirmation by itself. You can get ghost echoes on 
 Well, I think that reflective radar these days for commercial flying is backup anyway to transponder use, is it not?
 
 [01:24:54] Martin Caidin:  
-It is. Well, I'll put it this way. I flew for 12 years a Junkers Ju 52, German tri-motor bomber transport. Now this airplane was built in 55, and the metal was was skin corrugated duralumin. And I want to tell you that this was an airplane that forced me to be described as a UFO, and I was intercepted by Navy jet fighters.
+It is. Well, I'll put it this way. I flew for 12 years a Junkers Ju 52, German tri-motor bomber transport. Now this airplane was built in '55, and the metal was was skin corrugated duralumin. And I want to tell you that this was an airplane that forced me to be described as a UFO, and I was intercepted by Navy jet fighters.
 
 [01:25:21] Art Bell:  
 Oh no, kidding! All right, we're at the top of the hour. Hold on, we've got one more hour to go. My guest is Martin Caidin. Take a break, Martin. We'll be right back to you. This is Dreamland.

@@ -467,7 +467,7 @@ I do not.
 Yes, you do.
 
 [00:34:27] Art Bell:  
-No, I don't. That's back in 1917. If you check into it, no, no, no. Like a two-year period back in seventeen, 1917, or way back there somewhere.
+No, I don't. That's back in 1917. If you check into it, no, no, no. Like a two-year period back in '17, 1917, or way back there somewhere.
 
 [00:34:36] Caller 7:  
 Our previous president put in a new notch, baby. That goes from somewhere in the early '40s up until I think 1965.

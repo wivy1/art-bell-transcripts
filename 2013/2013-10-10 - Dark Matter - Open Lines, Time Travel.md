@@ -1978,13 +1978,13 @@ You're telling me that you have traveled to that year,
 I am technically within that. What you need to understand, Art, is that time is the most-it's an abstraction. Art, there's a human construct. All times are happening right now. Right now, I am 2009, 2029, and also 2013. So, any questions that you may want to put my way, I would be able to answer. But I must say that I'm very-I'm very-I need-I need to get this information out because there's certain forces that can just cut this off. Like it's okay.
 
 [02:20:53] Art Bell:  
-Well, you're telling us to look out for 29, 2029. Why?
+Well, you're telling us to look out for '29, 2029. Why?
 
 [02:20:58] Caller 39:  
 Look to the skies, Art. Look to the skies. There, there are certain astrological, there's an astrological momentum taking place right now, and it is of epic proportions. The Mayans were close to their predictions, but given their technology at the time, they were close, but they got it. They were off by a bit, and there's something going on here. Art, it is, it is, it is not. It's good and bad at the same time, Art. It is good and bad at the same time.
 
 [02:21:31] Art Bell:  
-Can you be more specific? What's going to happen in 29?
+Can you be more specific? What's going to happen in '29?
 
 [02:21:35] Caller 39:  
 All I can really say, Art, is look to the skies. It is, it's, it's a, it is an alignment, and it involves human consciousness. What you need to understand, Look to, I believe, a in the year 2013, a man. He's been on the History Channel that's been on the TV, that's broadcast to the televisions across the world. He's his name is John Anthony West. He does work with, Egypt Egyptology.

@@ -191,7 +191,7 @@ One of them of course was Albert Einstein. Some of the stories say he didn't lea
 So then Einstein was also there.
 
 [00:12:24] Al Bielek:  
-Yes, he was, as well as two other founding members. I suppose you could call them, a Dr. Alexander and a Dr. Oswald Veblen. Now those four people were the original staff, and of course it grew from 33 onward. Many other projects were undertaken. That was not the only project underway there.
+Yes, he was, as well as two other founding members. I suppose you could call them, a Dr. Alexander and a Dr. Oswald Veblen. Now those four people were the original staff, and of course it grew from '33 onward. Many other projects were undertaken. That was not the only project underway there.
 
 [00:12:44] Art Bell:  
 Now, set the world political stage for us at this time. This was 1943, and I think that our ships were going down one after the other, weren't they?
@@ -209,7 +209,7 @@ Yeah, that's what happened.
 And so, in other words, what I'm trying to do is set up here the reason for the Navy to want to work on invisibility, yes, or any sort of stealth capability, radar or visible or whatever, anything that would help our ships get from here to there.
 
 [00:13:39] Al Bielek:  
-That's true. In 1940, when they started this, well, the project was actually started in 33, and it was just a feasibility study, which became a hardware study, and eventually a successful test was engaged in September 1940 at the Brooklyn Navy Yard with a very small ship, was a tender. I was there as an observer, and of course this was Tesla's system, and it worked very well. It produced optical invisibility, camera invisibility. Of course, in 1940 they weren't that concerned about radar; it was still an experimental thing, and only had been in the Navy since '38 on certain experimental ships, I should say ships with experimental systems called radar. In '41, the British developed the magnetron. This was snuck over to the United States and was put in production at Western Electric, and this became the backbone of an entirely new radar system because of an increase in frequency from 500 kilohertz to 9.5 gigahertz.
+That's true. In 1940, when they started this, well, the project was actually started in '33, and it was just a feasibility study, which became a hardware study, and eventually a successful test was engaged in September 1940 at the Brooklyn Navy Yard with a very small ship, was a tender. I was there as an observer, and of course this was Tesla's system, and it worked very well. It produced optical invisibility, camera invisibility. Of course, in 1940 they weren't that concerned about radar; it was still an experimental thing, and only had been in the Navy since '38 on certain experimental ships, I should say ships with experimental systems called radar. In '41, the British developed the magnetron. This was snuck over to the United States and was put in production at Western Electric, and this became the backbone of an entirely new radar system because of an increase in frequency from 500 kilohertz to 9.5 gigahertz.
 
 [00:14:39] Art Bell:  
 All right, a little bit over. Night, slow up for a second, Al. You said they did one first experiment. Were you part of that?

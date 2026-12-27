@@ -121,7 +121,7 @@ It's 2:37 in the afternoon on Friday, on Friday, and I can tell you it's sunny. 
 Well, if the weather pattern's old. Listen now. How many years did you work on these kind of craft?
 
 [00:21:58] Stan Deyo:  
-In the States, probably about three or four. In the, I guess I did work on them from about sixty-eight, sixty-nine to seventy-one when they sent me down to Australia, and I was made contact with my intelligence group down here.
+In the States, probably about three or four. In the, I guess I did work on them from about '68, '69 to '71 when they sent me down to Australia, and I was made contact with my intelligence group down here.
 
 [00:22:14] Art Bell:  
 Would it be your view that the technology in the Philadelphia experiment was the genesis of what led toward the kind of work you did?

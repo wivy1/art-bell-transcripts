@@ -790,7 +790,7 @@ In 1934, it was transferred out of Chicago to the Institute of Advanced Study in
 Oh.
 
 [00:56:34] Al Bielek:  
-In those days, the institute was the premier think tank of the world, and they did a lot of very, very original research. The project was transferred there in 34, and they continued working on it and built some hardware and with the first initial test in 1936.
+In those days, the institute was the premier think tank of the world, and they did a lot of very, very original research. The project was transferred there in '34, and they continued working on it and built some hardware and with the first initial test in 1936.
 
 [00:56:51] Art Bell:  
 What avenue technically were they following then? Al, they were charged with making an object invisible.
@@ -1728,7 +1728,7 @@ Well, I was sent back to 1927. My first memory. quite a sight from the birth cer
 [02:10:48] Al Bielek:  
 One of the strange things about it was, at an age of essentially one, I understood virtually all the conversation that was ongoing there around that piano with the various people. There were blankouts in certain areas. I understood the language long before I was willing to talk, and as I grew up, I knew nothing of my past.
 
-I had fleeting memories during my teen years of other things, and I had no idea what they were, and they would blank out when I went in the Navy a second time as Al Bielek in 1945 during World War II. Came out in 46. I was again in electronics, but only as a seaman, petty officer, rank, not an officer. I knew when I came back to 40, late 46 into 47 that I didn't belong in that family, but that was just a gut feeling. I had no other reason to believe that.
+I had fleeting memories during my teen years of other things, and I had no idea what they were, and they would blank out when I went in the Navy a second time as Al Bielek in 1945 during World War II. Came out in '46. I was again in electronics, but only as a seaman, petty officer, rank, not an officer. I knew when I came back to 40, late 46 into 47 that I didn't belong in that family, but that was just a gut feeling. I had no other reason to believe that.
 
 I went up through the years, went to school, became an engineer, consulting engineer, from 1958 to 1988, retired in 1988. During that period, I met a lot of people. I had an extremely strong interest in the whole Philadelphia Experiment philosophy ideas, the stories that were written and told about, I didn't know why I was so fascinated by it until I saw that movie in 1988 in January.
 
@@ -2130,7 +2130,7 @@ That's correct. Yes.
 [02:39:07] Al Bielek:  
 Same thing happens in time. You rip a hole in there. Well, abnormal rupture as it is, you no longer have a smooth flow of time because there is a flow. You have a definite problem.
 
-As many problems were created by that lockup, but one of the things that occurs is after 83, these equations show that it takes 20 years for the disturbances to damp down to the point where they don't have to worry about it. In other words, in year 2003, 12 August, it's essentially all over.
+As many problems were created by that lockup, but one of the things that occurs is after '83, these equations show that it takes 20 years for the disturbances to damp down to the point where they don't have to worry about it. In other words, in year 2003, 12 August, it's essentially all over.
 
 For some reason, reasons not known to either Duncan and myself, and I don't know whom if anyone knows the answers. Duncan and I act as human dampers on the time trail, so to speak, to maintain a damping coefficient of some type, so that the whole thing doesn't go off and rupture again.
 

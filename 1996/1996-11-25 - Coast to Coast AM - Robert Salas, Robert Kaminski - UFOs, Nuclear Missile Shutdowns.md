@@ -29,7 +29,7 @@ I'm happy to have you, Robert. Are you? You were in what service? The Air Force.
 I was in the Air Force up until 1971. And then I
 
 [00:01:47] Art Bell:  
-Until 71.
+Until '71.
 
 [00:01:48] Robert Salas:  
 had a voluntary separation, resigned, and so I'm not. I haven't been in the Air Force since 19.

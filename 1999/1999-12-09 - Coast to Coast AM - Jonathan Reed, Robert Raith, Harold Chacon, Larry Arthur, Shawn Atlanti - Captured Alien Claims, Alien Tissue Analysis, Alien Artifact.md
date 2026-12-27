@@ -176,7 +176,7 @@ Yeah, that would be great. Actually, I have a little question for you here. You 
 Yeah.
 
 [00:37:40] Caller 2 (Jeff):  
-And I was wondering, you know, if back in the eighteen hundreds we had a lot less people roaming around on the earth.
+And I was wondering, you know, if back in the 1800s we had a lot less people roaming around on the earth.
 
 [00:37:48] Art Bell:  
 Right.

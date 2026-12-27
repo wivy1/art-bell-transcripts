@@ -1663,7 +1663,7 @@ And I want to tell you that old dirt is fertile.
 Well said. Yeah, on the cake over here, it does say that old as dirt.
 
 [01:43:40] Caller 20:  
-Yeah. Well, it takes eons to produce that good dirt. This evening, or this previous evening, Friday the sixteenth at 18:12. Yes. I had two black helicopters fly over my house.
+Yeah. Well, it takes eons to produce that good dirt. This evening, or this previous evening, Friday the 16th at 18:12. Yes. I had two black helicopters fly over my house.
 
 [01:43:55] Art Bell:  
 Oh boy!

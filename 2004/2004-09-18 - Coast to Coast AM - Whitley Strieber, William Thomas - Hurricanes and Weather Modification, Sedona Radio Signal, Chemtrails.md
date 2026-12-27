@@ -834,7 +834,7 @@ I'm not sure of your question. I think it would take the U.S. Air Force. NOAA, b
 Right. No doubt. Let me clarify my question. You're convinced that it's private money at this point, or you're convinced that it's military money?
 
 [01:41:50] William Thomas:  
-I'm open. I don't have evidence, but I'm convinced that the military has been. I can document their interest going back to 1947. I can document in my book Chemtrails Confirmed their continuing and intensified interest in weather and storm modification in the years two thousand to date. It seems to me, as you've been saying tonight, almost silly to suggest that they would not be interested.
+I'm open. I don't have evidence, but I'm convinced that the military has been. I can document their interest going back to 1947. I can document in my book Chemtrails Confirmed their continuing and intensified interest in weather and storm modification in the years 2000 to date. It seems to me, as you've been saying tonight, almost silly to suggest that they would not be interested.
 
 [01:42:17] Art Bell:  
 Indeed,

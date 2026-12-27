@@ -2115,7 +2115,7 @@ Hello, my name is Donald. I am from Anacortes.
 Yes.
 
 [01:53:22] Caller 8 (Donald):  
-Anacortes, Washington. Right. I got a weird question for you, and you sort of hinted to it, Mr. Bell. It was that after let me say two thousand, two thousand and one, all these superstorms you are getting and stuff like that. Are we going to get through this?
+Anacortes, Washington. Right. I got a weird question for you, and you sort of hinted to it, Mr. Bell. It was that after let me say 2000, 2001, all these superstorms you are getting and stuff like that. Are we going to get through this?
 
 [01:53:42] Beverly Jaegers:  
 Well,

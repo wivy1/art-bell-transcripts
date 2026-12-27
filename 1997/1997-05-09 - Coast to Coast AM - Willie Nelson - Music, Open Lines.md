@@ -1533,7 +1533,7 @@ Oh, Art.
 Yes, sir.
 
 [01:15:41] Caller 11:  
-I want to make. You know, I said the 28th of this month. It's twenty eighth of next month.
+I want to make. You know, I said the 28th of this month. It's 28th of next month.
 
 [01:15:46] Art Bell:  
 For what?

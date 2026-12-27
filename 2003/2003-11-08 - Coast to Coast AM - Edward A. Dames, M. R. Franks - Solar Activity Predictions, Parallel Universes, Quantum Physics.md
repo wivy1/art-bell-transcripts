@@ -368,7 +368,7 @@ Oh, far from it. I started out in high school interested in science, and I was t
 You so then it's been with you all your life,
 
 [00:46:52] M. R. Franks:  
-All my life. In 1958, while still in high school, I'm 61 years old. While still in high school back in 58, I sold a picture of Sputnik that I took to the Chicago Sun-Times.
+All my life. In 1958, while still in high school, I'm 61 years old. While still in high school back in '58, I sold a picture of Sputnik that I took to the Chicago Sun-Times.
 
 [00:47:06] Art Bell:  
 You dedicated your book to Dr. Hubble. Is that correct?

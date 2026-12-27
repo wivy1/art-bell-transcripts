@@ -953,7 +953,7 @@ That is the moment the cover-up began. Now, the question comes down in why? Why 
 Of course, and only that or something of that magnitude could account for that kind of curtain coming down. Not the fact that somebody had, well, already- I'm beginning to feed the Air Force story because the balloon trains were not around in 1947.
 
 [01:48:54] Jaime Shandera:  
-Well, actually they were around, and that's what the that six-pound paper was saying earlier that the balloon trains were around in 47. But the later press conference was trying to answer this all this business about bodies and burned victims and all of that kind of thing.
+Well, actually they were around, and that's what the that six-pound paper was saying earlier that the balloon trains were around in '47. But the later press conference was trying to answer this all this business about bodies and burned victims and all of that kind of thing.
 
 [01:49:10] Art Bell:  
 Doctor Johnson, were you at that time hearing any stories that early about bodies, about craft, all the rest of it?
@@ -1094,7 +1094,7 @@ They were from 1972 from the Viking project.
 1972?
 
 [01:59:27] Jaime Shandera:  
-Yes. That's the you know we saw a mix of footage there from probably 56 through 72. I don't even think there was anything shown there from 53. You know and the dummies clearly in those videos were 6 feet tall.
+Yes. That's the you know we saw a mix of footage there from probably '56 through '72. I don't even think there was anything shown there from '53. You know and the dummies clearly in those videos were 6 feet tall.
 
 [01:59:39] Art Bell:  
 Oh yes.

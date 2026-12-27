@@ -14,7 +14,7 @@ Well, it's funny because of course Mars is the god of war. So I mean, maybe the 
 Yes,
 
 [00:07:47] Richard C. Hoagland:  
-They had some misfires on a Earth swing by during their launch back in 98. It was supposed to be there in nine months, and then they had to go into this long, complicated set of orbits to get them to Mars. By the time the rest of the fleet arrived, but unfortunately, en route to Mars, they got hit by a solar flare, one of your favorite things.
+They had some misfires on a Earth swing by during their launch back in '98. It was supposed to be there in nine months, and then they had to go into this long, complicated set of orbits to get them to Mars. By the time the rest of the fleet arrived, but unfortunately, en route to Mars, they got hit by a solar flare, one of your favorite things.
 
 [00:08:07] Art Bell:  
 Yes,

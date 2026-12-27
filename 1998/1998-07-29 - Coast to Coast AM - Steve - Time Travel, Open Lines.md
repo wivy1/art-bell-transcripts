@@ -1187,7 +1187,7 @@ That's what the files will show when they're released.
 In what a rage over being.
 
 [01:30:07] Caller 11 (Steve):  
-Well, see, she would be if you listen what I said closest. She would have had to have had her death faked in 1962 to be the assassin at the train, and of course he was not. It was his number was not up till 63. So when they asked for volunteers, she volunteered, but she was already an assassin. It had nothing to do with him personally.
+Well, see, she would be if you listen what I said closest. She would have had to have had her death faked in 1962 to be the assassin at the train, and of course he was not. It was his number was not up till '63. So when they asked for volunteers, she volunteered, but she was already an assassin. It had nothing to do with him personally.
 
 [01:30:28] Art Bell:  
 Marilyn Monroe was an assassin.

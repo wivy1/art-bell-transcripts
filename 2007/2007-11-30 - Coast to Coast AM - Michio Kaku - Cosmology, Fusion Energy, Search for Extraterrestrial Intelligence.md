@@ -317,7 +317,7 @@ Yeah, Arecibo. Sorry, my pronunciation is not all that great, but the Arecibo me
 Sure.
 
 [00:35:39] Caller 6 (Kevin):  
-Do you remember the reply we got back in nineteen in back in two thousand and one? Do you remember
+Do you remember the reply we got back in nineteen in back in 2001? Do you remember
 
 [00:35:44] Art Bell:  
 You're talking about the crop circle?

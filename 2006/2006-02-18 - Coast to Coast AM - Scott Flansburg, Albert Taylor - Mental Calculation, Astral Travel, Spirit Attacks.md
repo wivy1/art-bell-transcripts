@@ -308,7 +308,7 @@ Yes, that's right. Thank you. And it happens, you know, the calendar's pretty me
 Do you have any thoughts on the Mayan calendar, which seems to abruptly end in 2012?
 
 [00:21:45] Scott Flansburg:  
-Yes, my calendar that I've invented, Art, is called the Human Calendar, and it's in synchronicity with the Mayan calendar. It's a, I have the Human Calendar. I invented it in 99. The same time I discovered the nine pattern, and the Human Calendar is a 13-month calendar with 28 days, just like the Mayans. And the only difference is that I count zero. I use zero as a day and a month, and just by including that extra that zero, it lines up the year perfectly. But the Mayans didn't know about zero. They called it the day out of time.
+Yes, my calendar that I've invented, Art, is called the Human Calendar, and it's in synchronicity with the Mayan calendar. It's a, I have the Human Calendar. I invented it in '99. The same time I discovered the nine pattern, and the Human Calendar is a 13-month calendar with 28 days, just like the Mayans. And the only difference is that I count zero. I use zero as a day and a month, and just by including that extra that zero, it lines up the year perfectly. But the Mayans didn't know about zero. They called it the day out of time.
 
 [00:22:20] Art Bell:  
 The day out of time.

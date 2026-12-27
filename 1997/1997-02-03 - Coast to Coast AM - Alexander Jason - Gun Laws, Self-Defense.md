@@ -2351,13 +2351,13 @@ Very misleading way.
 Do you give the president any credit for reducing the size of the yearly deficit?
 
 [02:51:43] Steve Forbes:  
-No, I think a couple of things have happened. One is in the early years of his presidency, you had the wind down of the S&L bailout. The sale of assets started to come in, so that helped. And then the Republicans capturing Congress in 94 changed the whole game. He stopped talking about big spending programs and started to pretend that he was a balanced budget man himself. And if you notice, Art, since 1994, that's when the huge rise in the market began.
+No, I think a couple of things have happened. One is in the early years of his presidency, you had the wind down of the S&L bailout. The sale of assets started to come in, so that helped. And then the Republicans capturing Congress in '94 changed the whole game. He stopped talking about big spending programs and started to pretend that he was a balanced budget man himself. And if you notice, Art, since 1994, that's when the huge rise in the market began.
 
 [02:52:13] Art Bell:  
 Well, that is true. That's absolutely true.
 
 [02:52:17] Steve Forbes:  
-And so you couple, as a matter of fact, if Clinton had not increased taxes in 93, not to mention what the Republicans did in 1990, this economy would be much larger today and the deficit would be much smaller.
+And so you couple, as a matter of fact, if Clinton had not increased taxes in '93, not to mention what the Republicans did in 1990, this economy would be much larger today and the deficit would be much smaller.
 
 [02:52:32] Art Bell:  
 The president will give his State of the Union address tonight. I am told that one of the things he will propose is a $98 billion tax cut for American families. And the Republicans initially seemed to say, hey, right on. But now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?

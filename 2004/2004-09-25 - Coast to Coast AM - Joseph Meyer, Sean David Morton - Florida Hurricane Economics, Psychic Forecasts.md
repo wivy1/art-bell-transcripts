@@ -1850,7 +1850,7 @@ I've been asked specifically a couple of times that actually the first.
 Now you've been asked again.
 
 [02:30:48] Sean David Morton:  
-No, I was asked. Well, gosh, three years ago they actually gave me a code word called tamarind, specifically about the whereabouts, and this was back in two thousand, you know, two thousand one. Osama bin Laden and I talked about it. You know, an area outside of Kailston gave them exact specifics as to where I thought it would be, and then a week later I saw this huge operation that actually had the same code word that they gave me as far as what that was. Remember, also for remote viewing as well, you can actually get a sense of the location and an area around where the person is.
+No, I was asked. Well, gosh, three years ago they actually gave me a code word called tamarind, specifically about the whereabouts, and this was back in 2000, you know, 2001. Osama bin Laden and I talked about it. You know, an area outside of Kailston gave them exact specifics as to where I thought it would be, and then a week later I saw this huge operation that actually had the same code word that they gave me as far as what that was. Remember, also for remote viewing as well, you can actually get a sense of the location and an area around where the person is.
 
 [02:31:17] Art Bell:  
 All right, all right, hold on. We're at a break. We'll be right back with more of Sean David Morton. I'm Art Bell.

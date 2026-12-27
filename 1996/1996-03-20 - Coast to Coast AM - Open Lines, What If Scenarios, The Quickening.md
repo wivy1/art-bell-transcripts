@@ -3375,7 +3375,7 @@ Could you see the tail?
 Yes. And though you'll have to, my seven-year-old goes, "Oh, come on, Dad, can we go back and play Nintendo?" And I go, "Well, you know." He goes, "We can. We can see this next year, yeah." He doesn't seem to understand that this is like a one in one thousand year event, right?
 
 [03:12:41] Art Bell:  
-Well, they say there has been nothing brighter since the sixteen hundreds, I believe.
+Well, they say there has been nothing brighter since the 1600s, I believe.
 
 [03:12:47] Caller 46:  
 Yeah.

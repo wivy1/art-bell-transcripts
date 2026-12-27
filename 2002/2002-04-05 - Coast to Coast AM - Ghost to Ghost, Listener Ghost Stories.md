@@ -1735,7 +1735,7 @@ Oh, worse, worse, porcupine skin. So we walked into the bedroom, and sure enough
 Brother. That's creepy.
 
 [02:39:58] Caller 16 (Melody):  
-We decided we were going to look at the rest of the house, and I would say this house was built in the eighteen hundreds. It was very old.
+We decided we were going to look at the rest of the house, and I would say this house was built in the 1800s. It was very old.
 
 [02:40:06] Art Bell:  
 Mhm.

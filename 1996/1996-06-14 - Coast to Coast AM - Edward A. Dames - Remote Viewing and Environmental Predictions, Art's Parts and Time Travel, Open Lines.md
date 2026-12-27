@@ -286,7 +286,7 @@ Actually, that was serendipitous. We were approached by a very large automobile 
 Research. So PSI TECH does that.
 
 [00:33:33] Edward A. Dames:  
-No, we absolutely do not. In the early days, we did work for corporations like that, but that was nineteen ninety ninety one. We no longer do that. Strictly science and technology.
+No, we absolutely do not. In the early days, we did work for corporations like that, but that was 1990 '91. We no longer do that. Strictly science and technology.
 
 [00:33:45] Art Bell:  
 You think it's unethical?

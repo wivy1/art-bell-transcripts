@@ -2479,7 +2479,7 @@ Yeah, I know, but he does it. You know, he he's he's kind of has to be kind of c
 That's true. That's true. He's on radio, and you know, he got in a lot of trouble. I mean, a lot of stations he was on got fined, and he went through hell. Kind of like you.
 
 [02:44:14] George Carlin:  
-Well, my case was the one that established that. Those seven dirty words became a Supreme Court case because a radio station played my record on the air in 1973, and in 78, the Supreme Court decided five to four these words were indecent when played on the radio.
+Well, my case was the one that established that. Those seven dirty words became a Supreme Court case because a radio station played my record on the air in 1973, and in '78, the Supreme Court decided five to four these words were indecent when played on the radio.
 
 [02:44:32] Art Bell:  
 Did the radio station keep its license?

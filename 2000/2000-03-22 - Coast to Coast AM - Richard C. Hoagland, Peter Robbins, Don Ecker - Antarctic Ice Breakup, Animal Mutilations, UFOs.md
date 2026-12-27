@@ -550,7 +550,7 @@ Model. Well, one of the things that came out of Pilcher's comments. Remember, Pi
 Right.
 
 [00:31:13] Richard C. Hoagland:  
-He basically said that the plan they had through the years, the two thousand decade, to sometime or between 2003 and 2008, send unmanned robots, you know, probes down to the surface and pick up rocks,
+He basically said that the plan they had through the years, the 2000 decade, to sometime or between 2003 and 2008, send unmanned robots, you know, probes down to the surface and pick up rocks,
 
 [00:31:25] Art Bell:  
 Right,

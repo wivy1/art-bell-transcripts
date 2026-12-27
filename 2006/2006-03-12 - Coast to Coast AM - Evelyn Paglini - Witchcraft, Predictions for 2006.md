@@ -1103,13 +1103,13 @@ Have a pandemic on our hands.
 Yeah, yeah.
 
 [01:06:42] Evelyn Paglini:  
-There is impending danger that is associated with the bird flu, and I feel that again, not this year, but next year and the year after, that is going to be something to contend with. However, I want to warn the people about a killer strain of virus that shows up in the two thousand six two thousand seven flu season, and it's a killer. We won't be able to handle the sick. There won't be enough doctors, nurses, and hospitals to care for them. There won't be enough vaccine to put the people's mind at rest. I want people to start now, please build your immune system. Stay away from those you see are sick, and please wash your hands frequently.
+There is impending danger that is associated with the bird flu, and I feel that again, not this year, but next year and the year after, that is going to be something to contend with. However, I want to warn the people about a killer strain of virus that shows up in the 2006 2007 flu season, and it's a killer. We won't be able to handle the sick. There won't be enough doctors, nurses, and hospitals to care for them. There won't be enough vaccine to put the people's mind at rest. I want people to start now, please build your immune system. Stay away from those you see are sick, and please wash your hands frequently.
 
 [01:07:42] Art Bell:  
 Well, I'll tell you, I'll second that one. I read-I believe it might have been an Economist article-which suggested that Americans stop the damned handshaking and begin adopting the Japanese custom of bowing at each other. And if we were to do that, it would end some giant percentage of sickness.
 
 [01:08:05] Evelyn Paglini:  
-I have to agree, and that's what I want people to do. I want to stress this: the first outbreak of this virus will be the two thousand six two thousand seven, but sir, in two thousand seven two thousand eight flu season, it's even worse.
+I have to agree, and that's what I want people to do. I want to stress this: the first outbreak of this virus will be the 2006 2007, but sir, in 2007 2008 flu season, it's even worse.
 
 [01:08:26] Art Bell:  
 Boy, that's frightening. I mean, you're describing virtual disaster with our weather, with our economy, and with our health.
@@ -2594,7 +2594,7 @@ Yes, Dr. Paglini, I always look forward to your visits with Art.
 Thank you.
 
 [02:19:31] Caller 26:  
-You're welcome. The person you were battling from 68 to 70 in Sacramento, California, would that by chance be the late Anton LaVey?
+You're welcome. The person you were battling from '68 to '70 in Sacramento, California, would that by chance be the late Anton LaVey?
 
 [02:19:40] Evelyn Paglini:  
 That is correct.

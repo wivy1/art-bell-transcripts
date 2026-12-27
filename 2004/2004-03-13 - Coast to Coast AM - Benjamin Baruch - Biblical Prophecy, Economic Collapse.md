@@ -476,7 +476,7 @@ What's that?
 Kidding you! I'm kidding you. Go on.
 
 [00:39:49] Caller 10 (Blaine):  
-Gotcha. Back in 95, 96, I remember you were talking about and this. You were talking about homosexuality, and you were kind of talking about it not in a judgmental way. Certainly, you always you know seem to be open to everything, but sort of distanced. Like I just don't understand that. I don't see that. And I heard you a couple of weeks ago.
+Gotcha. Back in '95, '96, I remember you were talking about and this. You were talking about homosexuality, and you were kind of talking about it not in a judgmental way. Certainly, you always you know seem to be open to everything, but sort of distanced. Like I just don't understand that. I don't see that. And I heard you a couple of weeks ago.
 
 [00:40:13] Art Bell:  
 Still, it's still true.

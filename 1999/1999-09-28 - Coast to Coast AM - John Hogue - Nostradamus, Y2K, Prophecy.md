@@ -502,7 +502,7 @@ Try me.
 All right. In 1993, there was a core collapse of our sun. It was caused by a massive amount of sodium-22.
 
 [00:38:22] Art Bell:  
-Wait a minute. In 93, there was a collapse of our sun
+Wait a minute. In '93, there was a collapse of our sun
 
 [00:38:27] Caller 5 (Dan):  
 Core collapse, reaction zone.

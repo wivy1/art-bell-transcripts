@@ -1873,7 +1873,7 @@ Well, I'm understanding. From what I'm hearing is that a lot of people are sayin
 So, in other words, you're suggesting somewhere some cow may be having your baby.
 
 [02:26:25] Caller 18:  
-Well, they would maybe a duplicate of me. I would say that well, this occurred back in 1990. The second encounter. The first one was in 89.
+Well, they would maybe a duplicate of me. I would say that well, this occurred back in 1990. The second encounter. The first one was in '89.
 
 [02:26:33] Art Bell:  
 So you'd only be eight years old now.

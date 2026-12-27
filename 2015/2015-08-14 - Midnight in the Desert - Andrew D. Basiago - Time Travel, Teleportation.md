@@ -899,7 +899,7 @@ Hello, hello. I'm just gonna. I got a quick story from the Civil War photo. Actu
 Right, thank you.
 
 [02:01:37] Andrew D. Basiago:  
-It certainly could have been, but since you know the ultimate historical thrust of my account is that time travel actually emerged and was fully operational by 1970, which is sort of the year that I peg everything on. Everything was fully operational by 70. There's really an unlimited field in the future from which time travelers could be coming back to any date. So my answer would be it could have been a chrononaut from Project Pegasus or a chrononaut from some other future project.
+It certainly could have been, but since you know the ultimate historical thrust of my account is that time travel actually emerged and was fully operational by 1970, which is sort of the year that I peg everything on. Everything was fully operational by '70. There's really an unlimited field in the future from which time travelers could be coming back to any date. So my answer would be it could have been a chrononaut from Project Pegasus or a chrononaut from some other future project.
 
 [02:02:09] Art Bell:  
 Well, people certainly do disappear, don't they? Hazleton, Pennsylvania. You're on the air.

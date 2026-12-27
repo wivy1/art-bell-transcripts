@@ -346,7 +346,7 @@ Oh yes, very much so. We feel that fair debate is very important because we don'
 All right, give the phone numbers.
 
 [00:44:49] Graham Hancock:  
-Okay, one number is 302-831-2216, and the contact there is Carol Zifrid. That's 302-831-2216. Contact Carol Zifrid, or else speak to Barbara Keller on 609-965-3657. I'll repeat, Barbara Keller on 609-965-3657, and this is for the conference at the University of Delaware between twenty seven and twenty nine September this year.
+Okay, one number is 302-831-2216, and the contact there is Carol Zifrid. That's 302-831-2216. Contact Carol Zifrid, or else speak to Barbara Keller on 609-965-3657. I'll repeat, Barbara Keller on 609-965-3657, and this is for the conference at the University of Delaware between 27 and 29 September this year.
 
 [00:45:23] Art Bell:  
 Well, that should be a fiery event if some show up.

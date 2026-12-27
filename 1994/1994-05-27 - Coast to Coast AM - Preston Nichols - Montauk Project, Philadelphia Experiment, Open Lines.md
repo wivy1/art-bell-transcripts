@@ -633,7 +633,7 @@ It's like taking a TV set and trying to put a thousand-line picture on it. You j
 How far have they come in the fidelity area?
 
 [00:34:00] Preston Nichols:  
-I don't know. Since eighty-three, I have no knowledge.
+I don't know. Since '83, I have no knowledge.
 
 [00:34:04] Art Bell:  
 What part did Montauk play, or what part do you know that it played in the Philadelphia experiment? As I recall, Al Bielek said, "
@@ -645,9 +645,9 @@ Well, Montauk is the place where the two sailors came to."
 Exactly.
 
 [00:34:19] Preston Nichols:  
-We're finding that there's quite a few sailors that came from the Eldridge to Montauk and did different things. And the Montauk Project was the other end of the time loop between 43 and 83. They use this totally fixed time loop in between two points, actually three points, 63 as well.
+We're finding that there's quite a few sailors that came from the Eldridge to Montauk and did different things. And the Montauk Project was the other end of the time loop between '43 and '83. They use this totally fixed time loop in between two points, actually three points, '63 as well.
 
-They use this time loop as like a master loop to anchor open-ended loops. That means there's equipment only on one end. Wherever somebody like Duncan Cameron could picture the time vortex going, if the fidelity was good enough, it would go there. But you'd have to have an anchor, the whole little stable, and that's what they use 43, 63, 83 for.
+They use this time loop as like a master loop to anchor open-ended loops. That means there's equipment only on one end. Wherever somebody like Duncan Cameron could picture the time vortex going, if the fidelity was good enough, it would go there. But you'd have to have an anchor, the whole little stable, and that's what they use '43, '63, '83 for.
 
 [00:35:01] Art Bell:  
 What made Montauk the other end of it? In other words, what focused on Montauk as the other end, or how did that?
@@ -657,13 +657,13 @@ Well, in metaphysics, we have what we call a witness. What this is, you take a p
 
 We made sure that we had a witness from Montauk to the Eldridge by having some of the equipment on the Eldridge, physically part of the Montauk system. We had people present that were on both projects, and then they use the Earth biorhythm cycle as the final witness effect, and guarantee the lockup of the two projects through space and time.
 
-And there's rumors that this may have even ripped open hyperspace enough to allow all the UFOs that have come in recently since 47.
+And there's rumors that this may have even ripped open hyperspace enough to allow all the UFOs that have come in recently since '47.
 
 [00:35:55] Art Bell:  
 Wow,
 
 [00:35:56] Preston Nichols:  
-That has made a major rip in space time between forty three and eighty three, no question.
+That has made a major rip in space time between '43 and '83, no question.
 
 [00:36:02] Art Bell:  
 Another person

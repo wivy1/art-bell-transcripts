@@ -1165,7 +1165,7 @@ Okay, that confused me. Sorry. KBI.
 Yes.
 
 [00:59:02] Caller 17:  
-Yeah, my phone's my radio's off. In 31, we had the bonus march.
+Yeah, my phone's my radio's off. In '31, we had the bonus march.
 
 [00:59:08] Art Bell:  
 Yes.

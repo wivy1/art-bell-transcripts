@@ -110,7 +110,7 @@ No, no. This mission will be orbiter only. Orbiter, spacecraft,
 Imaging,
 
 [00:09:12] Richard C. Hoagland:  
-Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on or off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the sixth. It doesn't arrive at Mars for 10 months.
+Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on or off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the 6th. It doesn't arrive at Mars for 10 months.
 
 [00:09:34] Art Bell:  
 Long way. Well, it's not like I don't know anything. I know that it is part of the mission to go back and image Cydonia. I've got that in front of me. Haha.
@@ -185,7 +185,7 @@ Well, what, pray tell, are they going to do with it?
 Well, we have reporters now asking them what it means that they are not quite going to do that, and we're going to find out. Obviously, we have a year or more to find out what exactly they are going to do. But this is one of the reasons why I'm going to Cape Kennedy, actually Cape Canaveral is the Kennedy Space Center on Cape Canaveral, with Ken Johnston on the third because, the way this came about before the press conference and before the statement you just read, NASA's position was as it had been over the last several years that there would be no live television, no prioritization of Cydonia, et cetera. Incidentally.
 
 [00:14:18] Art Bell:  
-All right, listen, Richard. This is going to take a moment to develop, so stay right there. And we'll come back to you. By the way, it launches November six, isn't that what you said?
+All right, listen, Richard. This is going to take a moment to develop, so stay right there. And we'll come back to you. By the way, it launches November 6, isn't that what you said?
 
 [00:14:26] Richard C. Hoagland:  
 That's correct, Wednesday.
@@ -710,7 +710,7 @@ Members are going to be very mad at you.
 No, no, no, not me. It's you. They want to choke. I've got the facts right here. All right, so go ahead, lay it out.
 
 [00:48:46] Richard C. Hoagland:  
-Okay, so where did we last leave it? We've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many, many years, since back in 1983 when I started to take this all seriously. And at the UN in 92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
+Okay, so where did we last leave it? We've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many, many years, since back in 1983 when I started to take this all seriously. And at the UN in '92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
 
 [00:49:12] Art Bell:  
 Right.
@@ -1214,7 +1214,7 @@ Well, related. There are. There are. Let me just say this: there are rumors. Tha
 Yes.
 
 [01:31:42] Richard C. Hoagland:  
-About that. But remote sensing, in the mainstream colloquial use of the term, is basically using radar or sound waves or seismic, you know, to find things you can't get to physically. But there are rumors. I will say there are rumors. We next see Dr. El-Baz in 1987, which is a good what? 20 years after Apollo. It ends in 72. How many years is that? All right.
+About that. But remote sensing, in the mainstream colloquial use of the term, is basically using radar or sound waves or seismic, you know, to find things you can't get to physically. But there are rumors. I will say there are rumors. We next see Dr. El-Baz in 1987, which is a good what? 20 years after Apollo. It ends in '72. How many years is that? All right.
 
 [01:32:08] Art Bell:  
 Right.

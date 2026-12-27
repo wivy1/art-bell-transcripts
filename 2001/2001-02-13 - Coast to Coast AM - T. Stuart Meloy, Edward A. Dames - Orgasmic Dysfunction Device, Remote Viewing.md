@@ -1445,7 +1445,7 @@ As early as 1984, in the military team, we were seeing and looking at remote vie
 Right.
 
 [01:54:00] Ed Dames:  
-Because it can be used for that, particularly for singularities, things that could never be predicted, because there's nothing in a database to even point in that direction. As early as 1984, the team members were describing, including myself, milk that babies were drinking and they were dying. And since 84, as a remote viewer, I've been looking at this particular phenomenon in the collective unconscious mind. What is this? And basically, it is a future event that was picked up as early as 1984, where worldwide, particularly in the lesser developed countries, many many many infants were dying in their mothers' arms because they were drinking cow's milk.
+Because it can be used for that, particularly for singularities, things that could never be predicted, because there's nothing in a database to even point in that direction. As early as 1984, the team members were describing, including myself, milk that babies were drinking and they were dying. And since '84, as a remote viewer, I've been looking at this particular phenomenon in the collective unconscious mind. What is this? And basically, it is a future event that was picked up as early as 1984, where worldwide, particularly in the lesser developed countries, many many many infants were dying in their mothers' arms because they were drinking cow's milk.
 
 [01:54:59] Art Bell:  
 Mm-hmm.
