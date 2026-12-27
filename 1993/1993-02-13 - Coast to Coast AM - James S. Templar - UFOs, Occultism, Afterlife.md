@@ -1665,7 +1665,7 @@ All right, thank you. Is there anything? Let's take this approach that you could
 You know, again, there's meditative techniques and so forth you can do. If they get constantly plagued, they should possibly seek some help with it. But again, dreams are so unreliable. A lot of this comes of your personal fears and to your own basic psychology. So it's you know you've got to really research these things and know what you're talking about.
 
 [01:34:13] Art Bell:  
-Do you remember the movie Mr. Templar, Forbidden Planet?
+Do you remember the movie, Mr. Templar, Forbidden Planet?
 
 [01:34:19] James S. Templar:  
 Ah, vaguely yes, out of the '50s invasion.

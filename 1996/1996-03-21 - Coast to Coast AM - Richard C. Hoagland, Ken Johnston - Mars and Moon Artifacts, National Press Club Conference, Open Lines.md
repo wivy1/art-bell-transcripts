@@ -667,7 +667,7 @@ We also were building credibility. Remember we're making an extraordinary claim 
 Of course
 
 [00:59:01] Richard C. Hoagland:  
-And and Ken and Ron Nicks. Ron Nicks was our resident geologist on the panel this morning. He has extensive background with Parsons and other major engineering firms in the oil industry. He stood up there for ten fifteen minutes and again you know Ken you can testify if you would like. He basically said, "I'm looking at these pictures, and as a geologist, I cannot explain what is in these pictures. This is no moon I have ever learned about."
+And and Ken and Ron Nicks. Ron Nicks was our resident geologist on the panel this morning. He has extensive background with Parsons and other major engineering firms in the oil industry. He stood up there for ten fifteen minutes and again you know, Ken, you can testify if you would like. He basically said, "I'm looking at these pictures, and as a geologist, I cannot explain what is in these pictures. This is no moon I have ever learned about."
 
 [00:59:30] Art Bell:  
 Correct, Ken?

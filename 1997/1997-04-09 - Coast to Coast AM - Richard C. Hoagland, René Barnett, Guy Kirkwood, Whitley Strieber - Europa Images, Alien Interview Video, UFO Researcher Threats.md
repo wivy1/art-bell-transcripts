@@ -622,7 +622,7 @@ In other words, your house would be burned down.
 That was the implication of the threat.
 
 [00:39:54] Art Bell:  
-Oh my God. I don't know how much you can talk about on the air, guy, but I know that at some level the Federal Bureau of Investigation is involved.
+Oh my God. I don't know how much you can talk about on the air, Guy, but I know that at some level the Federal Bureau of Investigation is involved.
 
 [00:40:07] Guy Kirkwood:  
 I spent some time with them the following morning on Monday.

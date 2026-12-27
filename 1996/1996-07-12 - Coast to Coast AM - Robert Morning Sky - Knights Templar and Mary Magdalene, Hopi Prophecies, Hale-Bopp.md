@@ -1012,7 +1012,7 @@ Show's not over yet.
 Thank you, thank this gentleman very, very much. I don't want to take his faith away again. All I want to do is to present the information and let the public decide you know what they want to do with it. So thank him very much.
 
 [01:25:23] Art Bell:  
-I I am Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First-time caller line, you're on the air with Robert Morning Sky. Hello.
+I I am, Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:25:38] Caller 12:  
 Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and does that have something to do with it? Sounds about right.

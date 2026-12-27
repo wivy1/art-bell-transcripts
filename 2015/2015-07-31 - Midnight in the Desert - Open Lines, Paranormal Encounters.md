@@ -2957,7 +2957,7 @@ Which you described and she identified. Wow.
 Oh yeah, she identified it, and yeah, it was just- she said, "Oh yeah, it's probably just- that's just my mom checking up on you." And I said, "Well, you know, can you tell your mom not to do that? Because she scares the living hell out of one of my roommates."
 
 [02:30:49] Art Bell:  
-Well, that's a good one. That's really a good one. You know, frequently people see loved ones who have passed on, but for somebody else to have seen a loved one who passed on, and to be sharing that experience, now that, that is strange. Somebody called classified. Classified has tempted me to answer. That's an interesting. Plus, there's a big picture of the gray on this guy's person's Skype. So, classified, classified.
+Well, that's a good one. That's really a good one. You know, frequently people see loved ones who have passed on, but for somebody else to have seen a loved one who passed on, and to be sharing that experience, now that, that is strange. Somebody called Classified. Classified has tempted me to answer. That's an interesting. Plus, there's a big picture of the gray on this guy's person's Skype. So, Classified, Classified.
 
 [02:31:22] Caller 27 (Classified):  
 Hello, Mr. Bell. Can you hear me?
@@ -2989,7 +2989,7 @@ I came across partial documents which contained what appeared to be evidence of 
 The U.S. government's using High-frequency Active Auroral Research Program (HAARP) to cause the devastating drought on the west coast so they can bankrupt and buy out the organic farms to keep prices high. I have to go right now. Goodbye. Have a great show.
 
 [02:32:49] Art Bell:  
-Wow. Well, I'm going to say that's unusual, and we might hear from him again. Or we might never hear from him again. No idea who that was. Just called himself classified, classified. And I hope we hear from him again. Frankly, very quickly. I think it's Matthew. Hello. Hi. We've got very small time, Matthew. So you've got to get it out quick.
+Wow. Well, I'm going to say that's unusual, and we might hear from him again. Or we might never hear from him again. No idea who that was. Just called himself Classified, Classified. And I hope we hear from him again. Frankly, very quickly. I think it's Matthew. Hello. Hi. We've got very small time, Matthew. So you've got to get it out quick.
 
 [02:33:23] Caller 28 (Matthew):  
 Yes, sir. I want to give a shout out to Haunted Skeptic and to Bradley if he's listening. But I called because your out-of-body experience that you described when you had the call- the guest on the other day.

@@ -1123,7 +1123,7 @@ Okay, let's go to some of the phones. Let's go west of the Rockies in Nevada. Al
 Okay. I'm kind of nervous as I first time being on the.
 
 [02:08:16] George Noory:  
-Oh, don't be nervous. It's a piece of piece. I'll scare them away. Piece of cake. Just yell into the old phone, alien harvester, and you'll be okay.
+Oh, don't be nervous. It's a piece of piece. I'll scare them away. Piece of cake. Just yell into the old phone, Alien Harvester, and you'll be okay.
 
 [02:08:25] Caller 16 (Alien Harvester):  
 All right. I wanted to talk about when I was in California, I seen, I would say it was a UFO, and it came from one of the Air Force bases, and I know that my mom's boyfriend worked at one of the Air Force bases, and he showed me plans on how they used positive and negative ions to make.

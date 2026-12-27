@@ -770,7 +770,7 @@ It is. Tomorrow night, Bryan Sykes will be here. He's written a fascinating book
 Yes, it is.
 
 [01:07:22] Art Bell:  
-Oh my God. All right. Well, anyway, let's talk. I mentioned to you what I had observed about China and what I saw, Joseph just scared the tar out of me. I saw this industrial monster that I'd only seen pictures of back in America's heyday, and so I would imagine these this many years later, it's even more so.
+Oh my God. All right. Well, anyway, let's talk. I mentioned to you what I had observed about China and what I saw, Joseph, just scared the tar out of me. I saw this industrial monster that I'd only seen pictures of back in America's heyday, and so I would imagine these this many years later, it's even more so.
 
 [01:07:47] Joseph Meyer:  
 Well, Art, I can give you a couple of statistics that will now I think confirm what you've just said to your listening audience. Just on what China's consumed in the last year, they consume 40% of the world's cement, 31% of the world's global coal, 27% of all the world's steel produced, 25% of all the world's aluminum produced. And they use 7% of the world's total consumption of oil. They've now surpassed Japan as the number one importer of oil. That's how big China's economy has become.

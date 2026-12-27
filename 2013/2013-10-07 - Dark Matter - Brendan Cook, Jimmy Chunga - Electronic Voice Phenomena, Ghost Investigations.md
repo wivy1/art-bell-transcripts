@@ -389,7 +389,7 @@ The last time Brendan and I were together in the mausoleum, we were talking to a
 Yeah, where the vault is.
 
 [00:41:17] Jimmy Chunga:  
-And you remember Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, "Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is, are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
+And you remember, Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, "Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is, are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
 
 [00:42:02] Art Bell:  
 Yes, all right. A quick question for you, and you may not be able to answer. But typically, what frequencies do you scan?

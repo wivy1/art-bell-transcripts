@@ -341,7 +341,7 @@ And so basically everybody's forgot about it.
 Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is none the wiser. They buy it. They believe in NASA. They believe in their government. They don't believe their government would be above this kind of subterfuge.
 
 [00:34:47] Art Bell:  
-John, there was a day when I was one of those people, and it wasn't very long ago, and I have been disappointed again and again with the FBI, with the BATF, and so my cynical quotient, as I like to call it, has risen and risen and risen to the point where I just I almost John, I almost don't believe anything they say anymore.
+John, there was a day when I was one of those people, and it wasn't very long ago, and I have been disappointed again and again with the FBI, with the BATF, and so my cynical quotient, as I like to call it, has risen and risen and risen to the point where I just I almost, John, I almost don't believe anything they say anymore.
 
 [00:35:07] John Lear:  
 Well, I have a good friend that we all know. I won't mention his name, who's been very skeptical of some of the of my claims, like when the Hubble blew up, this guy said, "Well, you know those accidents do happen." And then when we lost the Titan IVs, well, these things these things do happen, and we lost another KH-11. Well, you know there are accidents.

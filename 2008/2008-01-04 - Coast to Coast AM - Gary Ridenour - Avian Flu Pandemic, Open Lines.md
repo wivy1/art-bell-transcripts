@@ -1331,10 +1331,10 @@ Well, maybe it'll end the Iraq War.
 Well, it's going to thin the herd. We know that. That's what it will definitely do is thin the herd out.
 
 [01:53:13] Art Bell:  
-What differences would you draw between H five N one and well, I don't know if this. How would you designate this new flu, assuming it becomes human to human transmission? How would it be designated differently than H five N one?
+What differences would you draw between H5N1 and well, I don't know if this. How would you designate this new flu, assuming it becomes human to human transmission? How would it be designated differently than H5N1?
 
 [01:53:32] Gary C. Ridenour:  
-Okay, H five N one is our current one. The one in 1918 was H one N one.
+Okay, H5N1 is our current one. The one in 1918 was H1N1.
 
 [01:53:38] Art Bell:  
 Okay,
@@ -1346,10 +1346,10 @@ And the thing about it was is that this one, the 1918 one went ripping through t
 And disappeared.
 
 [01:53:52] Gary C. Ridenour:  
-And they think that unfortunately, this one now H five N one is not doesn't have won't mutate out and disappear. That it only has two little point mutations to do to become human to human. So that's the problem: is that it's the structure of the flu virus, and the 1918 very quickly mutated itself into a non infectious form and disappeared. And they're afraid that this avian flu is not going to do that. It's going to be around.
+And they think that unfortunately, this one now H5N1 is not doesn't have won't mutate out and disappear. That it only has two little point mutations to do to become human to human. So that's the problem: is that it's the structure of the flu virus, and the 1918 very quickly mutated itself into a non infectious form and disappeared. And they're afraid that this avian flu is not going to do that. It's going to be around.
 
 [01:54:31] Art Bell:  
-That's amazing. H one n one mutated in some way that simply meant that humans don't get it anymore. What about poultry?
+That's amazing. H1N1 mutated in some way that simply meant that humans don't get it anymore. What about poultry?
 
 [01:54:39] Gary C. Ridenour:  
 No, it's I mean it just went away. It just disappeared, and you know they said as fast as it came, it was gone. And the so until just recently, when we got the tissue from Alaska, no one had ever seen the virus or knew anything about its structure. Once they got the virus and looked at the genetic structure of this virus, they went, "This is different than the virus that we're looking at today." All viruses do is that they melt into your cell, and then they drop off their genetic message that hijacks a little bit of your DNA and makes your own DNA replicate more virus, exact copies.

@@ -931,7 +931,7 @@ Okay. All right. Very good. But in general, peak oil-have we reached it? Are pri
 Okay. I'll attend to that.
 
 [01:46:49] Art Bell:  
-Because I think our very immediate economic future is dependent on the answer to that question. So I'd appreciate it. And then of course we've got this disease thing that you have never stopped talking about, and now you think that the disease you saw all those years ago is H five N one.
+Because I think our very immediate economic future is dependent on the answer to that question. So I'd appreciate it. And then of course we've got this disease thing that you have never stopped talking about, and now you think that the disease you saw all those years ago is H5N1.
 
 [01:47:09] Edward A. Dames:  
 I think it's a polymorphism, a mutation. H5N1 is a bird flu.

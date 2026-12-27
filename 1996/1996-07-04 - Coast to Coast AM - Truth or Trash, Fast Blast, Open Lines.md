@@ -2519,7 +2519,7 @@ Well, it's a good question. What about it?
 Well, didn't it hurt the fish? I mean, it was the fish.
 
 [01:48:57] Art Bell:  
-Well, yeah, yeah. We'll ask. Angel eyes. What about it?
+Well, yeah, yeah. We'll ask. Angel Eyes. What about it?
 
 [01:49:00] Caller 71 (Angel Eyes):  
 No, it didn't appear to hurt him at all. He had some. He had some scales missing off him, and he had some white patches, but that was about it.

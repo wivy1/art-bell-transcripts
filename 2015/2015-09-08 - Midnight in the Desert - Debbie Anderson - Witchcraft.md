@@ -2257,7 +2257,7 @@ I completely agree with you. Intent is everything.
 Okey doke. Then she may be okay.
 
 [02:13:42] Art Bell:  
-Quake guy, whoever this would be, you're on the air.
+Quake Guy, whoever this would be, you're on the air.
 
 [02:13:46] Caller 19 (Quake Guy):  
 Hello there, Art.
@@ -2275,7 +2275,7 @@ Much better. Thank you.
 All right. Good evening, Art. Thank you very much so far for an excellent show, and good evening to you too, Debbie. I have two quick questions.
 
 [02:13:59] Debbie Anderson:  
-Good evening, Quake guy.
+Good evening, Quake Guy.
 
 [02:14:01] Caller 19 (Quake Guy):  
 Thank you very much. Two quick questions. I'm currently dating a woman who identifies as a witch, and I've asked her recently if she's been doing any magic, just jokingly, and she told me she wasn't able to because she didn't have her book of spells with her. It's currently up north, away from where we currently are. I was wondering if you also require your spell book with you or on hand or within the vicinity in order to do spells. And another second, quick question is when you were discussing earlier the ability to materialize things for oneself and to use witchcraft for personal gain. I've been told that that's sort of like a black witch magic. Do you expect some sort of repercussion or some sort of karma imbalance to come from doing that? And I will take my answer off the air. Thanks a lot, Art.

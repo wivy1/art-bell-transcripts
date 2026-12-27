@@ -1421,7 +1421,7 @@ I can tell you that yes.
 Oh no problem. Okay. Number two, I'm a blind person and I can't see. Is there any kind of system that the WebTV has to turn text into voice synthesis?
 
 [01:32:46] Art Bell:  
-Oh, that is a good question, and I'm not sure of the answer. Do you know Keith?
+Oh, that is a good question, and I'm not sure of the answer. Do you know, Keith?
 
 [01:32:50] Keith Rowland:  
 I have a lot of blind people that are using text-based web browsers. One in particular is called Lynx, and they appreciate the fact that my web page is well compatible with that, so they'll have their normal text to speech processor on their computer, and they can go to the website and browse through there and read all the material, and it's very compatible for them. So it can be done if the web page is done right, and I choose to make sure that it is done right to handle that.

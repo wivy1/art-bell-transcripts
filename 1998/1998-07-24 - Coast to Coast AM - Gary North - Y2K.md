@@ -125,7 +125,7 @@ And then there will also be things.
 Things. Things you can use. Capital you can use or trade, barter. But that's not efficient compared to what we've got now. Art, most of us are paper pushers. We're not out there grinding away on some hard, sweaty job. We're not out there in the fields every day planting tomatoes. We're paper pushers, or in our cases we're electron pushers.
 
 [02:59:43] Art Bell:  
-That's what we are. Hold on Gary. Again we are at the top of the hour. A bit of a break, and we can sure use it.
+That's what we are. Hold on, Gary. Again we are at the top of the hour. A bit of a break, and we can sure use it.
 
 [03:00:00] Art Bell:  
 Our guest is Gary North, and I understand the incredible concern with regard to the topic. What I would suggest is the following. Get a copy of this program. Get a copy of the first program we did with Gary North. Send copies to somebody you love. Also, send copies to somebody who can do something about all of this. That's how you can help. To get a copy of this program, the number is 1-800-917-4278. Please take the number down because I simply cannot respond to the faxes and e-mail that I am getting individually to give you this number.

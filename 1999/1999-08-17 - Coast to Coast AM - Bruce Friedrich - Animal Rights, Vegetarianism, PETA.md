@@ -1756,7 +1756,7 @@ Well, actually, the way we do it, I agree with you. In North Carolina, they've g
 And dairy cows in California have completely destroyed one of our best freshwater aquifers. Has been rendered completely undrinkable as a result of dairy cows.
 
 [01:46:16] Art Bell:  
-All right, so if I were to bring you Bruce, have you ever had Kobe beef, Bruce?
+All right, so if I were to bring you, Bruce, have you ever had Kobe beef, Bruce?
 
 [01:46:21] Bruce Friedrich:  
 No, I haven't.

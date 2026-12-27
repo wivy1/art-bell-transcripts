@@ -2042,7 +2042,7 @@ Huh. East of the Rockies, you're on the air with Dr. Stranges. Hello.
 Hello, Art, this is Sky in New Orleans.
 
 [02:10:01] Art Bell:  
-Yes sky.
+Yes, Sky.
 
 [02:10:03] Caller 16 (Sky):  
 And hello Dr. Stranges.

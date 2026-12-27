@@ -200,7 +200,7 @@ Twenty two thousand and several hundred miles?
 Okay.
 
 [00:35:44] William R. Forstchen:  
-Using carbon nanotubing C sixty, for example, which is being developed in the lab and is in fact right on the edge of going into commercial product use. Now I know to many listeners, well, your listeners grab it, but a lot of others, particularly some daytime audiences, don't quite get it.
+Using carbon nanotubing C60, for example, which is being developed in the lab and is in fact right on the edge of going into commercial product use. Now I know to many listeners, well, your listeners grab it, but a lot of others, particularly some daytime audiences, don't quite get it.
 
 [00:36:07] Art Bell:  
 Okay, so let's keep it easy. Such a structure from the Earth to geosync orbit is just impossible to contemplate from any number of angles. Number one, let us begin with where would you begin building it on Earth or in space, or would you begin both simultaneously?
@@ -266,7 +266,7 @@ Suddenly, Bessemer process is turning out steel at literally just a couple of do
 Okay, I vaguely understand nanotubes. I don't know what C60 is.
 
 [00:40:06] William R. Forstchen:  
-C sixty is one variant on that, and it's easy to pull up for folks. In fact, there is some pretty good stuff I believe on Wikipedia about it.
+C60 is one variant on that, and it's easy to pull up for folks. In fact, there is some pretty good stuff I believe on Wikipedia about it.
 
 [00:40:14] Art Bell:  
 Okay,
@@ -299,7 +299,7 @@ $100,000 a pound. Really?
 Yeah. I. It's funny because I was eating at my favorite restaurant here in Black Mountain several hours ago with some friends. We were talking about this, and in the novel Pillar to the Sky, one of the people working on deploying the first space elevator has a hankering for some good North Carolina barbecue. Cost of the meal $7.50. Delivery charge $100,000. But once you have that pillar in place, the cost to get from the Earth's surface to geosynchronous drops to as little as $10 a pound.
 
 [00:42:17] Art Bell:  
-$10 a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C sixty. The final product. How big would it be?
+$10 a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C60. The final product. How big would it be?
 
 [00:42:38] William R. Forstchen:  
 It could go any size we want. In my novel Pillar to the Sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the Earth's surface up the geosync, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.

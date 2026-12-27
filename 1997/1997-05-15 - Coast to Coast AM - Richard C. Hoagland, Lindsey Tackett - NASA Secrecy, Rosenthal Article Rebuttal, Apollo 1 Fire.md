@@ -599,7 +599,7 @@ I'm sorry, Art, but his exact words were with regard to the two NASA people deba
 Well, I believe he said it. or what? I Dr. Van Flandern is a well-respected man with a well-respected model and a well-respected scientific question. What do you mean? There's nothing to it.
 
 [01:02:01] Lindsey Tackett:  
-Well, he was saying, okay, again, I'll impose upon that point. He his words were something to the effect that when when I was at the press, remember Richard? Are you there?
+Well, he was saying, okay, again, I'll impose upon that point. He his words were something to the effect that when when I was at the press, remember, Richard? Are you there?
 
 [01:02:14] Richard C. Hoagland:  
 Yes,
