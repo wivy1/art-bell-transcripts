@@ -877,7 +877,7 @@ Well, anyway, love your program. It's a blast. Keeps me up all night, but it's g
 Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 3890. Let's make it 3890 this time, shall we? 3.890 in the 75-meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First-time caller line. You're on the air. Hi.
 
 [01:07:34] Caller 19 (Guy):  
-Art. How are you?
+Hello, Art. How are you?
 
 [01:07:35] Art Bell:  
 Okay.
@@ -889,7 +889,13 @@ I'm calling from Las Vegas.
 Yes, sir.
 
 [01:07:38] Caller 19 (Guy):  
-My name is Guy. KVEG. Yes. Yes. I just wanted to call to pass on a little information. We have a little astronomical event happening in September, which is the total lunar eclipse.
+My name's Guy.
+
+[01:07:39] Art Bell:  
+KVEG?
+
+[01:07:40] Caller 19 (Guy):  
+Yes. Yes. I just wanted to call to pass on a little information. We have a little astronomical event happening in September, which is the total lunar eclipse.
 
 [01:07:52] Art Bell:  
 Is there one in September?

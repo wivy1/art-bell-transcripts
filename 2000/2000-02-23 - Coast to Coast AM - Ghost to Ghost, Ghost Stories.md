@@ -79,7 +79,13 @@ Mary Ann from Syracuse, New York.
 Syracuse, great to have you.
 
 [00:27:16] Caller 2 (Mary Ann):  
-WSYR. Mm-hmm. I live in a house where a lot of strange occurrences have happened. The house has been in our family since 1950.
+WSYR.
+
+[00:27:18] Art Bell:  
+Mm-hmm.
+
+[00:27:19] Caller 2 (Mary Ann):  
+I live in a house where a lot of strange occurrences have happened. The house has been in our family since 1950.
 
 [00:27:26] Art Bell:  
 Right.

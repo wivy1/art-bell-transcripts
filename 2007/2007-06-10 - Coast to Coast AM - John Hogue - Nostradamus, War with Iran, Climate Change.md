@@ -971,13 +971,13 @@ Good evening, Art and John.
 Hi.
 
 [02:08:59] Caller 11 (Mark):  
-Hi. I'm listening to you, Art. I believe on three different channels, but one of them's out of Reno. I believe it's KOH. KOH, yes,
+Hi. I'm listening to you, Art. I believe on three different channels, but one of them's out of Reno. I believe it's KOH, and-
 
 [02:09:06] Art Bell:  
-Big one.
+KOH, yes. Big one.
 
 [02:09:07] Caller 11 (Mark):  
-That went off too. That's closest to you.
+I'll name that one off to you. That's closest to you.
 
 [02:09:09] Art Bell:  
 Okay.

@@ -982,7 +982,13 @@ Hi there.
 Where are you, sir?
 
 [01:32:51] Caller 5:  
-I am in Phoenix. Phoenix, KFI. Yes. You betcha. First time we talked, I had rain on the roof. Long time ago, Doctor Goldberg, did you happen to practice dentistry in the University of Southern California at any time?
+I am in Phoenix.
+
+[01:32:54] Art Bell:  
+Phoenix, KFYI. Yes.
+
+[01:32:55] Caller 5:  
+You betcha. First time we talked, I had rain on the roof. Long time ago. Doctor Goldberg, did you happen to practice dentistry in the University of Southern California at any time?
 
 [01:33:07] Bruce Goldberg:  
 No, I practiced dentistry in Baltimore for 13 years, and I moved out to Los Angeles in the early part of 1989. So I never practiced dentistry out here.

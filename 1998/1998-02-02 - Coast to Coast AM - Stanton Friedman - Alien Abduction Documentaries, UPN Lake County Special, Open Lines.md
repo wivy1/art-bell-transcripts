@@ -635,10 +635,22 @@ I can.
 That blew me away.
 
 [00:41:17] Art Bell:  
-All right, I can. Yes, there was a GOES-9 satellite photograph of something that was apparently 25 miles in size. It was noted not only on the standard camera shot, but on the infrared portion of the GOES-9 satellite photography as well. And now there was a great disagreement about whether it was some sort of error, some sort of bit error in the GOES-9 transmission. The argument against that, of course, is that both cameras saw exactly the same thing, and it showed an object to be 25 miles in size. I had the photograph, and I had it up on the website. And personally, I do think it was an artifact, but that's just me. West of the Rockies, you're on the air.
+All right, I can. Yes, there was a GOES-9 satellite photograph of something that was apparently 25 miles in size. It was noted not only on the standard camera shot, but on the infrared portion of the GOES-9 satellite photography as well. And now there was a great disagreement about whether it was some sort of error, some sort of bit error in the GOES-9 transmission. The argument against that, of course, is that both cameras saw exactly the same thing, and it showed an object to be 25 miles in size. I had the photograph, and I had it up on the website. And personally, I do think it was an artifact, but that's just me. West of the Rockies, you're on the air. Hi.
 
 [00:42:11] Caller 13 (Crow):  
-Hi, hi, Art. Yes, this is Crow in Hayward listening on KSFO. Yes, sir. And yeah, we're just getting pounded here with the surf. They tell us it's rain, but I'm not too sure anymore.
+Hi, Art.
+
+[00:42:12] Art Bell:  
+Yes.
+
+[00:42:12] Caller 13 (Crow):  
+This is Crow in Hayward listening on KSFO.
+
+[00:42:15] Art Bell:  
+Yes, sir.
+
+[00:42:16] Caller 13 (Crow):  
+And yeah, we're just getting pounded here with the surf. They tell us it's rain, but I'm not too sure anymore.
 
 [00:42:23] Art Bell:  
 Well, is it raining now?

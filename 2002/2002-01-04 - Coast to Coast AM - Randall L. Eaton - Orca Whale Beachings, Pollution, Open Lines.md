@@ -2356,7 +2356,25 @@ I'm calling from O'Fallon, Missouri, right outside George Noory's.
 Yes, sir.
 
 [02:28:44] Caller 37:  
-KTRS. Yes, sir. If I were Lucifer, the devil, whatever you want to call him, I would recruit more book burners. Because if you remember back, he recruited Hitler, and look at the havoc that he caused.
+KTRS.
+
+[02:28:46] Art Bell:  
+Yes, sir.
+
+[02:28:47] Caller 37:  
+If I were Lucifer, the devil,
+
+[02:28:50] Art Bell:  
+Mm-hmm.
+
+[02:28:50] Caller 37:  
+whatever you want to call him,
+
+[02:28:52] Art Bell:  
+Mm-hmm.
+
+[02:28:52] Caller 37:  
+I would recruit more book burners. Because if you remember back, he recruited Hitler, and look at the havoc that he caused.
 
 [02:29:00] Art Bell:  
 They burned a bunch of books, didn't they?
@@ -2365,10 +2383,34 @@ They burned a bunch of books, didn't they?
 Yeah, and I'm a MIB man too.
 
 [02:29:06] Art Bell:  
+You claim-
+
+[02:29:07] Caller 37:  
+Man-
+
+[02:29:08] Art Bell:  
 You claim to be MIB?
 
 [02:29:09] Caller 37:  
-Yeah, I'm a man in bed. Hey, Art. Yes. When you were in Okinawa, what was the call letters for your station?
+Yeah, I'm a man in bed.
+
+[02:29:11] Art Bell:  
+Man in bed. Man in bed.
+
+[02:29:13] Caller 37:  
+Hey, Art.
+
+[02:29:14] Art Bell:  
+Yes.
+
+[02:29:15] Caller 37:  
+When you were in Okinawa,
+
+[02:29:16] Art Bell:  
+Uh-huh.
+
+[02:29:16] Caller 37:  
+what was the call letters for your station?
 
 [02:29:18] Art Bell:  
 You mean my ham station or the commercial station?
@@ -2380,19 +2422,31 @@ Did you work for commercial station there?
 Yes, I did.
 
 [02:29:24] Caller 37:  
-KSB or KSBK?
+KSB or-
 
-[02:29:26] Art Bell:  
+[02:29:25] Art Bell:  
 KSBK.
 
-[02:29:27] Caller 37:  
-Of course. It's 46 years ago. I was stationed over there. I used to listen to them. In fact, one day when we had a day off, we went up to the station.
+[02:29:26] Caller 37:  
+KSBK.
+
+[02:29:28] Art Bell:  
+Of course.
+
+[02:29:28] Caller 37:  
+Yeah, it's 46 years ago. I was stationed over there. I used to listen to them. In fact, one day when we had a day off, we went up to the station.
 
 [02:29:38] Art Bell:  
 Ryukyuso, we were, and we were up. I think I can't remember second, third floor, second floor, I think, and no third floor, and or even more. And yes, it was. It was an awesome time. We were the only commercial broadcast station in the whole Far East.
 
 [02:29:59] Caller 37:  
-Yep, that was no small matter. Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded 1,000-pound bomb right in their vicinity.
+Yep.
+
+[02:30:00] Art Bell:  
+That was no small matter.
+
+[02:30:02] Caller 37:  
+Yeah, they shut them down one day. They came on with an emergency. They said we have to go off the air. They found an unexploded 1,000-pound bomb right in their vicinity.
 
 [02:30:12] Art Bell:  
 Mm-hmm. Well, I mean, yes, thank you. There were, you know, a lot of things about living on that island that were really different, and there was a lot of ordnance, as you know, on that island, because the invasion of Okinawa was bloody, and difficult, and costly in terms of American lives, and so there was ordnance all over the place, found all the time, still being found, as a matter of fact. West of the Rockies, you're on the air. Hello.
