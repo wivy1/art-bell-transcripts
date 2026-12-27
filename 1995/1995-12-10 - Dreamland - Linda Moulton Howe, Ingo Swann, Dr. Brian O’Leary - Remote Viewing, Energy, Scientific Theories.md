@@ -393,16 +393,13 @@ I haven't, to be honest with you. You know, each of these subjects could take a 
 All right. Well, then let us skip then quickly to the moon. He has said has photographs that he claims show shards and what he claims may even be old buildings or cities on the moon.
 
 [00:40:28] Dr. Brian O'Leary:  
-Photographs. They're very controversial. There are some folks that definitely defend that point of view, and there are some others that don't. And so I think the jury is still out on that, just like the alien autopsy footage. Allegations like that, I think, take years of in-depth work. And fortunately, in the case of Mars, that has already been done, thanks to Stan McDaniel and also Dick Hoagland and Mark Carlotto and a number of other investigators. All of us worked together for a number of years to come up with the findings we did come up with, and they're all reported in my books, by the way, as well.
-
-[00:41:02] Unknown Speaker 3:  
-So.
+Photographs. They're very controversial. There are some folks that definitely defend that point of view, and there are some others that don't. And so I think the jury is still out on that, just like the alien autopsy footage. Allegations like that, I think, take years of in-depth work. And fortunately, in the case of Mars, that has already been done, thanks to Stan McDaniel and also Dick Hoagland and Mark Carlotto and a number of other investigators. All of us worked together for a number of years to come up with the findings we did come up with, and they're all reported in my books, by the way, as well. So-
 
 [00:41:03] Art Bell:  
-All right. Let's skip then and jump and shift the gears.
+All right. Let's skip then and jump and-
 
 [00:41:10] Dr. Brian O'Leary:  
-Yes. Well, that's really been my love over the last three years. About three years ago, I began to investigate this concept. I couldn't ignore it anymore. There were too many people reminding me of Nikola Tesla and various concepts, T. Henry Moray, and these other people in history that came up with devices that evidently produced more electricity than went into it.
+Shift the gears. Yes. Well, that's really been my love over the last three years. About three years ago, I began to investigate this concept. I couldn't ignore it anymore. There were too many people reminding me of Nikola Tesla and various concepts, T. Henry Moray, and these other people in history that came up with devices that evidently produced more electricity than went into it.
 
 [00:41:35] Dr. Brian O'Leary:  
 And and of course, my initial reaction was like would be like any mainstream scientist. That smacks of perpetual motion. It makes no sense. That's bunk. And so I said, well, okay, I'm just going to spend some time at this. And so I first visited with Thomas Bearden, very talented researcher on these questions. And I began to find that 19th century physics, going into the 20th century, went in a kind of a strange direction because a lot of physicists had forgotten what was called a scalar term or a term in Maxwell's equations of electromagnetics. To kind of bring this down to earth, basically I think what's going on here, and this is according to the most recent theories of Harold Puthoff, Bernie Hays, and other people who have published some of these ideas in the peer-reviewed mainstream physics literature. So here we're talking about mainstream physics theories, not conjecture or even metaphysics. And what Puthoff and others have come up with, and what I've already come up with myself, virtually independently of that, as well as physicist and Apollo 14 astronaut Ed Mitchell and a number of other people. A number of us have been working on this question for a number of years, and we're all coming together, speaking the same language, and it's really good news. And basically, what it is, Art, is that the vacuum of space and all of time and space is flooded with an all-pervasive electromagnetic field called the zero-point field. And it's called the zero-point field because at absolute zero temperatures, when you think that all molecular motion and therefore all energy ceases to exist, the energy does in fact exist, but it is homogeneous and isotropic. It means it's the same everywhere and the same in all directions. And what that basically means is that it's virtually undetectable and untappable unless you start to do something like accelerate a charge, an electromagnetic charge within that time-space matrix. So to make a long story reasonably short, people have been coming up with devices ever since the time of Faraday in the 19th century that have magnets that are located on wheels that are spun up at a certain threshold RPM. And lo and behold, because of the acceleration in the circular motion of the magnets, they interact with the zero point field and create anomalous amounts of electricity. And these things have been observed in the laboratory for a number of years. But now the technology for rotating magnetic wheels, cold fusion devices, which many of us believe is a form of zero point energy, solid state devices, a number of electrostatic devices, Tesla coils, and so forth. What I discovered was that not only is the theory palatable, it's absolutely necessary. In other words, one has to hypothesize that this field does exist, and that these are the conditions for which you can tap that energy. And the energy is virtually unlimited. It basically, I think, another way of saying it is that it comes from dimensions beyond time and space, and totally floods all of time and space. All right, Doctor. One cubic centimeter of it is enough to evaporate all the oceans on the Earth.
@@ -476,17 +473,23 @@ Very good. All right, I've got a bunch of people that would like to ask you ques
 [00:56:15] Caller 1:  
 I'm calling from San Diego. My name is Chat.
 
-[00:56:18] Art Bell:  
-Yes, sir.
+[00:56:17] Art Bell:  
+San Diego. Yes, sir.
 
 [00:56:18] Caller 1:  
 I'm wondering if you're familiar with the work that Joe Newman's done with. We don't have to go overseas to see over unity devices. Joe's got one. He's been working with for 30 years now.
 
 [00:56:29] Art Bell:  
-Yeah, he was on Johnny Carson with it or something. I
+Yeah, he was on Johnny Carson with it or something. I-
 
 [00:56:32] Caller 1:  
-Several years ago. I've seen it and talked to him several times myself, and been building one up myself and having pretty good results with it myself. So anyway, I wondered if you had.
+Yeah, several years ago.
+
+[00:56:33] Art Bell:  
+Uh-huh.
+
+[00:56:34] Caller 1:  
+I've seen it and talked to him several times myself, and been building one up myself and having pretty good results with it myself. So anyway, I wondered if you had.
 
 [00:56:45] Dr. Brian O'Leary:  
 Well, that's very good. And I unfortunately I didn't have a chance to visit with Joe Newman. I kind of made an arbitrary selection of inventors, and in fact I went abroad for most of my because I think there's more action offshore here in this particular question.
@@ -495,13 +498,19 @@ Well, that's very good. And I unfortunately I didn't have a chance to visit with
 Well, that's what he was saying, though, that you don't really have to go offshore. That Mr. Newman has claimed for I don't know how long now that he's got such a device.
 
 [00:57:08] Dr. Brian O'Leary:  
-Yes, and there are a number of people out there, and what I did was I picked about oh 12 to 20 individuals that I really focused on, like for example the Canadian inventor John Hutchison, who's come up with a solid state device, which I think is perhaps the archetype of a device that we're going to have in our homes that will replace our fuse boxes and circuit breakers and internal combustion engines, and this I think is going to happen very soon, like within a few years, because the Japanese, you see, while there have been developments here by folks like Joe Newman and all of the others, and I really give them tremendous credit for their pioneering work in the face of a very suppressive and non-supportive environment. But what's happening now abroad, and especially in Japan, is that people like Inamata that I referred to earlier, he's being funded by Toshiba Corporation to develop a superconducting magnet system. And you see, this is now what's happening right now is different from a few years ago. And that's what my explorations revealed to me, and what Miracle in the Void is all about is that hey, this technology is not only one that has been developed by isolated inventors here and there through the decades, but this is going like gangbusters. And some of us have even founded a professional organization called the International Association for New Science, and we've had now two symposia on new energy, and we're going to have a third one in Denver on April 27th to 29th. And we hope to have there. There's one device called the Patterson fuel cell, which is basically a cold fusion device, which is a whole different subject, but in a way related. Yes, in a way, which produces overunity electrical power. All
+Yes, and there are a number of people out there, and what I did was I picked about oh 12 to 20 individuals that I really focused on, like for example the Canadian inventor John Hutchison, who's come up with a solid state device, which I think is perhaps the archetype of a device that we're going to have in our homes that will replace our fuse boxes and circuit breakers and internal combustion engines, and this I think is going to happen very soon, like within a few years, because the Japanese, you see, while there have been developments here by folks like Joe Newman and all of the others, and I really give them tremendous credit for their pioneering work in the face of a very suppressive and non-supportive environment. But what's happening now abroad, and especially in Japan, is that people like Inamata that I referred to earlier, he's being funded by Toshiba Corporation to develop a superconducting magnet system. And you see, this is now what's happening right now is different from a few years ago. And that's what my explorations revealed to me, and what Miracle in the Void is all about is that hey, this technology is not only one that has been developed by isolated inventors here and there through the decades, but this is going like gangbusters. And some of us have even founded a professional organization called the International Association for New Science, and we've had now two symposia on new energy, and we're going to have a third one in Denver on April 27th to 29th. And we hope to have there. There's one device called the Patterson fuel cell, which is basically a cold fusion device, which is a whole different subject, but in a way related.
+
+[00:58:47] Art Bell:  
+Yes, in a way.
+
+[00:58:47] Dr. Brian O'Leary:  
+Which produces overunity electrical power.
 
 [00:58:49] Art Bell:  
-Right,
+All right, I- Look, I-
 
 [00:58:50] Dr. Brian O'Leary:  
-I see things are happening very fast,
+So these things are happening very fast.
 
 [00:58:52] Art Bell:  
 Doctor. I've got a question, and maybe it's a larger question. If these devices here, or in Japan, or in India, or wherever in the world they are, exist and they really do what they say they do, this is a very capitalistic country, and somebody surely somebody would come out and produce one and say, here it is. Put this box outside your home. Disconnect the power company. That's it, and they'd make themselves a multiple billionaire in the process. And so, why have?
@@ -519,10 +528,10 @@ And we're getting very much closer to that day, and so look for it in the news. 
 So you're saying it is going to happen?
 
 [01:00:03] Dr. Brian O'Leary:  
-Oh yes, but the problem is
+Oh yes, but the problem is now-
 
 [01:00:05] Caller 1:  
-Now. I've always heard that these free energy devices and so forth, if they were to ever become available, that they would wreak havoc with the economy and cause all kind of economic problems. Is there any reality to that?
+I've always heard that these free energy devices and so forth, if they were to ever become available, that they would wreak havoc with the economy and cause all kind of economic problems. Is there any reality to that?
 
 [01:00:18] Art Bell:  
 Of course, Doctor.

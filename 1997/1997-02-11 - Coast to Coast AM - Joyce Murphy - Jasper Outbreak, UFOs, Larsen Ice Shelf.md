@@ -3904,73 +3904,121 @@ Yeah. And also, my wife and I, we were driving across this valley, and we saw- I
 [03:13:19] Art Bell:  
 Well, believe me, sir, you're not alone. We have, as you well know, this is an area where all kinds of things are going on. From there or here, I don't know. But in the Pahrump Valley, many, many things are seen, and everybody in the valley who's been here for any period of time has seen them. A lot of people don't talk about them at all. I don't blame them. But this is an area of let's see how. West of the Rockies, you're on the air. Good morning.
 
-[03:13:53] Caller 47:  
-Oh. Hello. Hi, my name is Currid from LA.
+[03:13:53] Caller 47 (Currid):  
+Hello, Art.
+
+[03:13:55] Art Bell:  
+Hello.
+
+[03:13:55] Caller 47 (Currid):  
+Hi, my name is Currid from LA.
 
 [03:13:57] Art Bell:  
 Yes, sir.
 
-[03:13:58] Caller 47:  
-Do you have a pen in front of you? I want to write down a number so you can see it in front of you.
+[03:13:58] Caller 47 (Currid):  
+Do you have a pen in front of you?
+
+[03:14:01] Art Bell:  
+Almost.
+
+[03:14:01] Caller 47 (Currid):  
+I want you to write down a number so you can see it in front of you.
 
 [03:14:04] Art Bell:  
 All right.
 
-[03:14:06] Caller 47:  
-Okay, it's 6,002,020,206. That's the approximate population of the world in April. Okay. You know when we started the year, when we started last year, we were at 5.5 billion.
+[03:14:06] Caller 47 (Currid):  
+Okay, it's 6,002,020,206.
+
+[03:14:21] Art Bell:  
+Okay.
+
+[03:14:21] Caller 47 (Currid):  
+That's the approximate population of the world-
+
+[03:14:25] Art Bell:  
+Okay.
+
+[03:14:25] Caller 47 (Currid):  
+In April.
+
+[03:14:27] Art Bell:  
+Okay.
+
+[03:14:27] Caller 47 (Currid):  
+You know when we started the year, when we started last year, we were at 5.5 billion.
 
 [03:14:31] Art Bell:  
 Yes.
 
-[03:14:32] Caller 47:  
+[03:14:32] Caller 47 (Currid):  
 You're familiar with the Bible, the Mark of the Beast. I'm sure you've heard about that a bunch of times. It says, "For he who has knowledge, let him know that the number is 666."
 
 [03:14:40] Art Bell:  
 Yes, and we have a six, and then two, and then three twos, which is a six, and then another six at the end.
 
-[03:14:46] Caller 47:  
+[03:14:46] Caller 47 (Currid):  
 It says six three score and six.
 
 [03:14:49] Art Bell:  
 Yeah.
 
-[03:14:49] Caller 47:  
-For he who has knowledge, which means it's not exactly the way it's written. There's something that you have to figure out there. If you write out that number as, I'm sorry, 600, three score, and six. If you write out that number, 600, three score, which is three 20s, right? And then six, right? You have the population in April. Cool. Just thought it might be a little interesting for you.
+[03:14:49] Caller 47 (Currid):  
+For he who has knowledge, which means it's not exactly the way it's written. There's something that you have to figure out there. If you write out that number as, I'm sorry, 600, three score, and six. If you write out that number, 600, three score, which is three 20s.
+
+[03:15:04] Art Bell:  
+Right.
+
+[03:15:04] Caller 47 (Currid):  
+And then six.
+
+[03:15:05] Art Bell:  
+Right.
+
+[03:15:06] Caller 47 (Currid):  
+You have the population in April.
+
+[03:15:08] Art Bell:  
+Cool.
+
+[03:15:09] Caller 47 (Currid):  
+Just thought it might be a little interesting for you.
 
 [03:15:11] Art Bell:  
 Sometime in April. They don't know, of course, exactly when.
 
-[03:15:14] Caller 47:  
+[03:15:14] Caller 47 (Currid):  
 April, May, or June, actually.
 
 [03:15:16] Art Bell:  
 April, May, or June. In the spring, sometime.
 
-[03:15:18] Caller 47:  
+[03:15:18] Caller 47 (Currid):  
 Right.
 
 [03:15:19] Art Bell:  
 Uh huh. Well, that probably is when the guff is going to run out of new souls. And then, of course, all the tribulation will begin. Frogs will rain from the sky, many-legged, many-legged frogs, followed by the end of everything.
 
-[03:15:35] Caller 47:  
+[03:15:35] Caller 47 (Currid):  
 Well, maybe, maybe not.
 
 [03:15:37] Art Bell:  
 End of time.
 
-[03:15:37] Caller 47:  
+[03:15:37] Caller 47 (Currid):  
 Just a fun idea to play with.
 
 [03:15:39] Art Bell:  
 Either that, or it's just a number.
 
-[03:15:41] Caller 47:  
+[03:15:41] Caller 47 (Currid):  
 Right.
 
 [03:15:41] Art Bell:  
 All right.
 
-[03:15:42] Caller 47:  
+[03:15:42] Caller 47 (Currid):  
 Take care.
 
 [03:15:42] Art Bell:  
