@@ -875,7 +875,7 @@ Are you familiar with Nikola?
 If your theory were right, if you're living on this distorted flat plane, GPS wouldn't work. Nothing would work.
 
 [00:52:05] Jon the Morgile:  
-Are you familiar with Nikola Tesla's towers that he invented? I think it was like what in the '20s or 30s or whatever, where it was basically wireless communication.
+Are you familiar with Nikola Tesla's towers that he invented? I think it was like what in the '20s or '30s or whatever, where it was basically wireless communication.
 
 [00:52:13] Art Bell:  
 Jon, you're doing it again. A question.

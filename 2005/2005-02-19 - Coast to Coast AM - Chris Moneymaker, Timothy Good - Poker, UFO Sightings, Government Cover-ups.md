@@ -1257,7 +1257,7 @@ Yes, definitely. I'm not saying it's the only reason, but that's the reason for 
 In everything that you've heard, Timothy, about these meetings with the others, how convinced do they seem to be that we're going to blow ourselves up?
 
 [01:47:29] Timothy Good:  
-Well, I'd always like to keep positive about that, but and I like to think that they might prevent us doing so, particularly if they have a vested interest in their own security and our nuclear weapons, because it's often been said, and it was certainly said a lot in the late '40s and '50s and sixties with the contactees I've met. They were told that we don't really know quite what we're doing, and that the effects of these explosions continue into the solar system. They don't just affect the Earth by any means.
+Well, I'd always like to keep positive about that, but and I like to think that they might prevent us doing so, particularly if they have a vested interest in their own security and our nuclear weapons, because it's often been said, and it was certainly said a lot in the late '40s and '50s and '60s with the contactees I've met. They were told that we don't really know quite what we're doing, and that the effects of these explosions continue into the solar system. They don't just affect the Earth by any means.
 
 [01:48:08] Art Bell:  
 Oh, really?

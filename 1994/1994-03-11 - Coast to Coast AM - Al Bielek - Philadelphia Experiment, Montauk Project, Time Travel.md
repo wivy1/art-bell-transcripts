@@ -2719,7 +2719,7 @@ All right, thank you.
 [03:05:59] Al Bielek:  
 Very important. It's a good point you brought that up. The problem of why the two projects locked up took us many years of research to find the answer to, and we finally did find it. The human body has biorhythms, three of them.
 
-But we found that the and the scientists found this eventually in the mid to late '80s that the Earth has its own biorhythms, four of them, and they all peak out, all four of them at one you might say massive peak point once every 20 years, and that date happens to be the 12th of August, 1923, 43, 63, 83, whatever.
+But we found that the and the scientists found this eventually in the mid to late '80s that the Earth has its own biorhythms, four of them, and they all peak out, all four of them at one you might say massive peak point once every 20 years, and that date happens to be the 12th of August, 1923, '43, '63, '83, whatever.
 
 [03:06:36] Art Bell:  
 Uh huh.

@@ -2086,7 +2086,7 @@ And I would like to have your comments on two things.
 Okay.
 
 [02:50:08] Caller 20 (Jim):  
-First, in the late '40s and into the '50s and 60s, we did some upper atmospheric nuclear testing.
+First, in the late '40s and into the '50s and '60s, we did some upper atmospheric nuclear testing.
 
 [02:50:16] Sean David Morton:  
 Yes,
