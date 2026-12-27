@@ -338,13 +338,25 @@ Maybe. I think that for a lot of people, there's going to be some confusion. The
 There are of those who write of UFOs and extraterrestrials and the things that we don't fully understand now. About 90%, you know, write positively. I mean, that they're optimistic. They think this will all be a good thing. Then there are a few who aren't as sure, and to them, this might be a bad thing. It might be evil. It might be that whoever they are, they will have negative. What's the right word?
 
 [00:32:11] Marshall Masters:  
-They'll be exploitative.
+Yeah, they'll be exploitive.
 
 [00:32:13] Art Bell:  
 That's yeah, something short of coming down and eating us, you know. I mean, but not good.
 
 [00:32:19] Marshall Masters:  
-Not good. Well, first off, if anyone lands and they come out and they say, "Take me to your leader," they're brains before they eat your brains, because what they're saying is, "Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, "Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us. One ship has got a bunch of folks with cameras, and they're taking pictures. And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
+Not good. Well, first off, if anyone lands and they come out and they say, "Take me to your leader," they're brains before they eat your brains, because what they're saying is, "Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, "Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us."
+
+[00:32:46] Art Bell:  
+Mm.
+
+[00:32:46] Marshall Masters:  
+One ship has got a bunch of folks with cameras, and they're taking pictures.
+
+[00:32:49] Art Bell:  
+Mm-hmm.
+
+[00:32:50] Marshall Masters:  
+And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
 
 [00:32:57] Art Bell:  
 It's an obvious whaler, yeah.
@@ -353,7 +365,7 @@ It's an obvious whaler, yeah.
 Obvious whaler. And then there's a third ship, and they're trying to put themselves between you and the whaler, and putting themselves at risk.
 
 [00:33:06] Art Bell:  
-The Greenpeace guys,
+Hmm. The Greenpeace guys.
 
 [00:33:07] Marshall Masters:  
 Right?

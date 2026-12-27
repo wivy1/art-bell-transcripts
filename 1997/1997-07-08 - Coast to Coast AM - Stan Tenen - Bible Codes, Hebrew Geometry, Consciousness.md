@@ -29,10 +29,40 @@ It resolves the two. All right, so that the average human being can understand w
 Well, there's a couple of different problems with that. One, I'm not a Bible scholar in terms of the understanding of the narrative stories in the Bible. Obviously, I've read the Bible. I've read through the Hebrew Bible. We read through the Hebrew Bible on a yearly cycle in Judaism. So I've read through the Hebrew Bible and the English translations, and I'm just not an expert in that.
 
 [00:07:51] Art Bell:  
-All right. Can we talk about Genesis?
+All right, well, let-
 
-[00:07:55] Stan Tenen:  
-Genesis is the story. Well, let me tell you the teaching here. This is what most people don't know. First, the Bible we have in English is a translation of one form or another. The most common in the United States is the so-called King James translation. Yes, which is basically very similar to the others. There are minor differences. The official Hebrew translation is a little different than the King James. The Catholic is a little different than the Protestant versions. But these are in English. The original text of the Hebrew Bible is not written in English. It's written in Hebrew, and Hebrew has a different number of letters in the alphabet, and obviously, the words are spelled differently than in English.
+[00:07:52] Stan Tenen:  
+There are-
+
+[00:07:53] Art Bell:  
+Can we talk about Genesis? Genesis is the story of creation.
+
+[00:07:57] Stan Tenen:  
+Well, let me tell you the teaching here. This is what most people don't know. First, the Bible we have in English is a translation of one form or another. The most common in the United States is the so-called King James translation.
+
+[00:08:11] Art Bell:  
+Yes.
+
+[00:08:12] Stan Tenen:  
+Which is basically very similar to the others. There are minor differences. The official Hebrew translation is a little different than the King James.
+
+[00:08:20] Art Bell:  
+Right.
+
+[00:08:20] Stan Tenen:  
+The Catholic is a little different than the Protestant versions. But these are in English. The original text of the Hebrew Bible is not written in English. It's written in Hebrew.
+
+[00:08:33] Art Bell:  
+Okay.
+
+[00:08:34] Stan Tenen:  
+And Hebrew has a different number of letters in the alphabet, and obviously,
+
+[00:08:38] Art Bell:  
+Ah.
+
+[00:08:38] Stan Tenen:  
+the words are spelled differently than in English.
 
 [00:08:40] Art Bell:  
 Right.

@@ -791,7 +791,13 @@ We heard about that one.
 Yes.
 
 [01:19:31] Stan Deyo:  
-The thing is, they have a single satellite viewpoint. They don't have stereo vision like two widely spaced satellites. They're trying to put one up after the year 2000, but until we get that, they can't do depth perception. They can't perceive something moving farther or closer until you know a while has passed. And I like they're are still arguing over something about the sun that is quite unusual. If I were to ask the average person where is the hottest part of the sun, they would say, "Oh, in the core inside that bugger. It's really hot, you know." But that would be wrong, because they're finding out that the that thin gaseous envelope around the outside that we call the corona, that kind of crowny, you know, looking thing with spikes coming off of the light around the sun. That is orders of magnitude, heaps hotter than the core or the surface of the sun.
+The thing is that they have a single satellite viewpoint. They don't have stereo vision like two widely spaced satellites.
+
+[01:19:38] Art Bell:  
+Mm-hmm.
+
+[01:19:39] Stan Deyo:  
+They're trying to put one up after the year 2000, but until we get that, they can't do depth perception. They can't perceive something moving farther or closer until you know a while has passed. And I like they're are still arguing over something about the sun that is quite unusual. If I were to ask the average person where is the hottest part of the sun, they would say, "Oh, in the core inside that bugger. It's really hot, you know." But that would be wrong, because they're finding out that that thin gaseous envelope around the outside that we call the corona, that kind of crowny, you know, looking thing with spikes coming off of the light around the sun. That is orders of magnitude, heaps hotter than the core or the surface of the sun.
 
 [01:20:24] Art Bell:  
 Yes, I think it's thousands of degrees at the center and millions of degrees in the corona.

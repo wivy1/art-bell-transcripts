@@ -3742,7 +3742,7 @@ That absolutely fresh body parts is the second funniest thing I ever heard you s
 Ah yes.
 
 [03:12:29] Caller 59 (José):  
-And remember, I used to have how to quiet a cocky baby.
+And you remember, they used to have "How to quiet a colicky baby"?
 
 [03:12:32] Art Bell:  
 It had what?
@@ -3754,19 +3754,19 @@ And then you turn on your zap zap gun.
 It had what?
 
 [03:12:36] Caller 59 (José):  
-And then one, one time, you know, they had the cocky baby portion of it.
+And then one, one time, you know, they had the colicky baby portion of it.
 
 [03:12:40] Art Bell:  
 Oh yes.
 
 [03:12:41] Caller 59 (José):  
-How to quiet cocky baby?
+How to quiet a colicky baby?
 
 [03:12:42] Art Bell:  
-How quiet-and they-
+How to quiet- Oh, now I remember.
 
 [03:12:44] Caller 59 (José):  
-Turn on your zap gun and that's one of the funniest thing I've heard on the radio.
+And then you turn on your zap gun, and I thought it was the funniest thing I ever heard on the radio.
 
 [03:12:47] Art Bell:  
 Yes, well, I imagine not everybody caught that.

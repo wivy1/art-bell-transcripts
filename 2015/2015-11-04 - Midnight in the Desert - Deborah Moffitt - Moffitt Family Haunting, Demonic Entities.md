@@ -2198,7 +2198,7 @@ Hello.
 Hello.
 
 [02:10:23] Caller 10:  
-You know, I want to. Hello. You know, I wanted to say I truly believe everything you've said, but what I'd like to encourage you to do for future research, people, because in the past we've had extraordinary stories, and there's not enough research than able to be done. And somebody will, you know, pass away or family members pass away, and then we're kind of the community of researchers are just kind of left with well hearsay, you know, because there was no proof.
+Do you know, I want to- Hello. Do you know, I wanted to say I truly believe everything you've said, but what I'd like to encourage you to do for future research, people, because in the past we've had extraordinary stories, and there's not enough research been able to be done. And somebody will, you know, pass away or family members pass away, and then we're kind of the community of researchers are just kind of left with well hearsay, you know, because there was no proof.
 
 [02:10:57] Art Bell:  
 Well, she sure had a lot of researchers there, ma'am.
