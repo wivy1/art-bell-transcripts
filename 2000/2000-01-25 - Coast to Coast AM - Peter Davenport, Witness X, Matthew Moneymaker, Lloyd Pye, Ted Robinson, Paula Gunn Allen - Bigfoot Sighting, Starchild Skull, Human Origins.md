@@ -170,10 +170,10 @@ All right. How big was this creature?
 My guess is he was about seven foot two inches tall. I figure he was about a foot taller than I am.
 
 [00:11:00] Art Bell:  
-You're about six. You're a little over six. Six
+You're about six. You're a little over six.
 
 [00:11:02] Witness X:  
-Two, yeah.
+Six two, yeah.
 
 [00:11:03] Art Bell:  
 And he had to be at least seven two.
@@ -581,10 +581,16 @@ Right?
 I talked to the first person who I believe the witness spoke to yesterday after he had had his sighting.
 
 [00:40:01] Art Bell:  
-Who was it? He
+Who was it?
+
+[00:40:01] Peter Davenport:  
+He-
+
+[00:40:02] Art Bell:  
+Oh.
 
 [00:40:02] Peter Davenport:  
-Walked into town. He's a public official.
+He walked into town. He's a public official.
 
 [00:40:04] Art Bell:  
 Okay.

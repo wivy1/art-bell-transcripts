@@ -175,7 +175,7 @@ Hello.
 Yes.
 
 [00:41:19] Caller 2 (Pat):  
-Oh, oh, hi. Yeah, this is Pat from Southwest Plaza.
+Oh, oh, hi. Yeah, this is Pat from Southwest Florida.
 
 [00:41:22] Art Bell:  
 Yes, Pat.
@@ -187,7 +187,13 @@ I'm a retired New York City fire fireman. Fire lieutenant.
 New York City Fire Lieutenant. Okay.
 
 [00:41:28] Caller 2 (Pat):  
-That's correct. Yes. Yes, sir. And this concerns a story regarding a ghost story that I heard. This is not a firsthand story, but this was about Rescue One, which at the time was on 43rd Street between Eighth and Ninth Avenue.
+That's correct, yeah.
+
+[00:41:29] Art Bell:  
+Yes, sir.
+
+[00:41:30] Caller 2 (Pat):  
+And this concerns a story regarding a ghost story that I heard. This is not a firsthand story, but this was about Rescue One, which at the time was on 43rd Street between Eighth and Ninth Avenue.
 
 [00:41:44] Art Bell:  
 Uh huh.
@@ -208,7 +214,13 @@ Sure.
 On the second floor you have the bunk room, and he said that one night he went up there between about two fifteen in the morning, and he yeah between runs, yeah you can go into the bed. You know.
 
 [00:42:29] Art Bell:  
-Can I ask a stupid? Can I ask a stupid question?
+Can I ask a stupid-
+
+[00:42:30] Caller 2 (Pat):  
+And you lie down.
+
+[00:42:30] Art Bell:  
+Can I ask a stupid question?
 
 [00:42:31] Caller 2 (Pat):  
 Sure.
@@ -229,19 +241,43 @@ Of course, yeah. They had two of them in each house. In this particular house, t
 I always wondered if that was real normal or just sort of a media thing. You know?
 
 [00:42:56] Caller 2 (Pat):  
-Oh no, no, that's absolutely true.
+Oh no, no.
+
+[00:42:57] Art Bell:  
+In movies.
+
+[00:42:57] Caller 2 (Pat):  
+That's absolutely true.
 
 [00:42:58] Art Bell:  
 It's okay, all right.
 
 [00:42:59] Caller 2 (Pat):  
-Absolutely true. After any New York City fireman or any fireman, of course, for that matter, they would certainly know this.
+Absolutely true.
+
+[00:43:00] Art Bell:  
+Yeah.
+
+[00:43:00] Caller 2 (Pat):  
+After any New York City fireman or any fireman, of course, for that matter, they would certainly know this, you know.
 
 [00:43:04] Art Bell:  
-No, okay.
+Oh, okay.
 
 [00:43:05] Caller 2 (Pat):  
-At the time, I was assigned to pull a truck, which was on 48th and Eighth, 48th Street and Eighth Avenue. Anyway, he told me this story, and he said that this one particular night, he went up to into the bed, and he was lying on his stomach. And by the way, this particular bunk room is extremely dark, or it was extremely dark. Right. Pitch black. I mean, you couldn't see your hand in front of your face, and the only thing he could see was the luminescent light up on the wall. And he looked up, and he saw it was about 3 o'clock or so, something like that. And then all of a sudden, he felt a pressure on his ankles, like somebody grabbing his ankles.
+At the time, I was assigned to pull a truck, which was on 48th and Eighth, 48th Street and Eighth Avenue. Anyway, he told me this story, and he said that this one particular night, he went up to into the bed, and he was lying on his stomach. And by the way, this particular bunk room is extremely dark, or it was extremely dark.
+
+[00:43:28] Art Bell:  
+Right.
+
+[00:43:29] Caller 2 (Pat):  
+Pitch black. I mean, you couldn't see your hand in front of your face, and the only thing he could see was the luminescent light up on the wall. And he looked up, and he saw it was about 3 o'clock or so, something like that. And then all of a sudden, he felt a pressure on his ankles, like somebody-
+
+[00:43:51] Art Bell:  
+Ah.
+
+[00:43:51] Caller 2 (Pat):  
+Grabbing his ankles.
 
 [00:43:51] Art Bell:  
 Oh.
@@ -253,7 +289,13 @@ You know.
 Yes.
 
 [00:43:53] Caller 2 (Pat):  
-And then they moved up towards his calves, and so on and so forth. You know. Oh. And he thought maybe it was one of the guys, you know, playing a trick or you know, goofing on him. You know.
+And then they moved up towards his calves, and so on and so forth. You know.
+
+[00:43:57] Art Bell:  
+Uh-huh.
+
+[00:43:57] Caller 2 (Pat):  
+And he thought maybe it was one of the guys, you know, playing a trick or you know, goofing on him. You know.
 
 [00:44:02] Art Bell:  
 Yeah.

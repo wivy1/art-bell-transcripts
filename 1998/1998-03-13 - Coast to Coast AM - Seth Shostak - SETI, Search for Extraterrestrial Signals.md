@@ -2360,10 +2360,16 @@ Well, how about that? There you go, Lynette.
 Well, thank you. That was it. It was a pleasure listening to you this evening and talking to you. And I thank Art for that.
 
 [02:44:13] Art Bell:  
-Well, thank you, Lynette, and good night. East of the Rockies, without a whole lot of time, you're on the air with Seth and Art. Hello, this is Art.
+Well, thank you, Lynette, and good night. East of the Rockies, without a whole lot of time, you're on the air with Seth and Art.
 
-[02:44:20] Caller 14:  
-I'm calling from Georgia. Hi, Art. I recently read a book called The Sirius Mystery by Robert Temple. I think his name was. I was wondering if the doctor had ever read that book and what he thought about it.
+[02:44:20] Caller 14 (Art):  
+Hello, this is Art. I'm calling from Georgia.
+
+[02:44:22] Art Bell:  
+Hi, Art.
+
+[02:44:23] Caller 14 (Art):  
+I recently read a book called The Sirius Mystery by Robert Temple. I think his name was. I was wondering if the doctor had ever read that book and what he thought about it.
 
 [02:44:35] Seth Shostak:  
 Well, I haven't, Art, so give me a one-sentence synopsis.
@@ -2371,20 +2377,32 @@ Well, I haven't, Art, so give me a one-sentence synopsis.
 [02:44:38] Art Bell:  
 Yeah.
 
-[02:44:40] Caller 14:  
+[02:44:40] Caller 14 (Art):  
 He just talks about the star system Sirius and about an African tribe that knew about the dark companion like thousands of years ago.
 
 [02:44:50] Art Bell:  
 The Sitchin thing, I think, is what he's talking about, and that postulates that there is a rogue planet that every so often 10 or 12 thousand years or whatever it is, returns, bringing with it great changes and disasters here on Earth and all the rest of it. And there are people that have theorized that there may be such a planet on a very long return cycle.
 
 [02:45:16] Seth Shostak:  
-Well, that's yeah, fairly similar to this Nemesis hypothesis. Right. There's something shaking up the comets in our own solar system, causing a couple of them to slam into the Earth and wreak havoc and destruction here and ruin your whole day, particularly if you're a dinosaur.
+Well, that's yeah, fairly similar to this Nemesis hypothesis.
+
+[02:45:20] Art Bell:  
+Right.
+
+[02:45:21] Seth Shostak:  
+There's something shaking up the comets in our own solar system, causing a couple of them to slam into the Earth and wreak havoc and destruction here and ruin your whole day, particularly if you're a dinosaur.
 
 [02:45:32] Art Bell:  
 How frequently, Seth, do you make the trip from where you are in California back to West Virginia?
 
 [02:45:39] Seth Shostak:  
-Well, it used to be a couple of times a year, Art, because of course when we're observing, you know, we would go there, but the wonders of modern technology we now can observe by remote control. Ah. So when I was observing here, what 48 hours ago, whenever it was, I just had to walk downstairs right here in Mountain View, California, and we can do it by remote control now. So we don't go to the telescope quite as often as we used to, and while that's convenient, it's also much less romantic.
+Well, it used to be a couple of times a year, Art, because of course when we're observing, you know, we would go there, but the wonders of modern technology we now can observe by remote control.
+
+[02:45:52] Art Bell:  
+Ah.
+
+[02:45:53] Seth Shostak:  
+So when I was observing here, what 48 hours ago, whenever it was, I just had to walk downstairs right here in Mountain View, California, and we can do it by remote control now. So we don't go to the telescope quite as often as we used to, and while that's convenient, it's also much less romantic.
 
 [02:46:08] Art Bell:  
 Will that be possible when you get your access to Arecibo?
