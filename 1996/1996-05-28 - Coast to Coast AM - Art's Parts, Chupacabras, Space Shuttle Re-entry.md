@@ -424,7 +424,7 @@ The second thing I had was the Chupa Pick, the picture. At first, I saw it on my
 Yes.
 
 [00:40:29] Caller 7 (Jamie):  
-And it looked like a joke, and then I had a I looked on a another computer with two hundred and fifty six colors, and I'm going, okay, this is a little bit more real.
+And it looked like a joke, and then I had a I looked on a another computer with 256 colors, and I'm going, okay, this is a little bit more real.
 
 [00:40:40] Art Bell:  
 Yes.

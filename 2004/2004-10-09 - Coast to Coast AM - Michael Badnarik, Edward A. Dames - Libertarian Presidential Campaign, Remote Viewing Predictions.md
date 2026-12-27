@@ -1582,7 +1582,7 @@ I told you what I do. This is, by the way, my primary role. At least half of wha
 An administrative announcement.
 
 [02:13:37] Ed Dames:  
-Yeah, it took me about a year to put together this set of DVDs, this comprehensive remote viewing course, and we are we're finally shipping that this week. So I wanted to mention that to you.
+Yeah, it took me about a year to put together this set of DVDs, this comprehensive remote viewing course, and we're finally shipping that this week. So I wanted to mention that to you.
 
 [02:13:50] Art Bell:  
 What does it take to get it?

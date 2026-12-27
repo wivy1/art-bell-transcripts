@@ -1218,7 +1218,7 @@ Yeah. While we're on the subject of viruses, scientists I just read a story. It'
 Right. I think it was 28,000 years by drilling into the ice caps.
 
 [02:00:22] Art Bell:  
-Twenty-eight thousand. It says 2,800 here. This is from, I think, Nature. I'm not sure.
+28,000. It says 2,800 here. This is from, I think, Nature. I'm not sure.
 
 [02:00:28] Michio Kaku:  
 Oh, well, maybe you're right. But if you drill into the ice, you know how far backwards in time you're going because we can calibrate the ice layers. We know when certain volcanoes erupted, for example, and volcanoes lay down a layer of soot, and by drilling into the ice, you can see these layers of soot as you drill deeper and deeper into the ice, and by this way you can calibrate how far you are digging.

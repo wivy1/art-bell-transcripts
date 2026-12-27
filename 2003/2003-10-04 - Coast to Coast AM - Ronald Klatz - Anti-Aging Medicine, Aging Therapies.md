@@ -982,7 +982,7 @@ But when I got started talking about life expectancies of 100 years of age, got 
 Okay.
 
 [01:30:43] Ronald Klatz:  
-Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's 1.9 million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
+Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's 1.9 million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be 120 to 150.
 
 [01:31:05] Art Bell:  
 Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000-year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
@@ -1160,7 +1160,7 @@ Quality of life, and you have to decide on that.
 Good steak, good woman, good whatever.
 
 [01:42:13] Ronald Klatz:  
-Exactly. If you lead a very clean life, you're going to you may live an extra three, four, five, maybe even six years, as opposed on average, as opposed to people who lead a relatively not so clean life, and it depends on whether it's that's worth it to you. But that's really not enough for us in anti-aging medicine. An extra four or five years doesn't cut it for us. We're really looking at altering the mechanisms of aging and metabolism so that people can be looking forward to a life expectancy, a healthy life expectancy, right on up to age one hundred. And again, if one of these miracle drugs comes along that can alter DNA breakdown or antioxidant activity within the cell, we might be looking at lifespans of one hundred and twenty, one hundred and thirty, maybe much longer. In animal studies, this is exactly what we've done already. And if you're a mouse or a fruit fly or a roundworm, we can easily increase your life expectancy by 40%, 50%, 100% with genetic engineering, as much as 300%. So, really, why can't we do that in humans? And I believe that we will be able to.
+Exactly. If you lead a very clean life, you're going to you may live an extra three, four, five, maybe even six years, as opposed on average, as opposed to people who lead a relatively not so clean life, and it depends on whether it's that's worth it to you. But that's really not enough for us in anti-aging medicine. An extra four or five years doesn't cut it for us. We're really looking at altering the mechanisms of aging and metabolism so that people can be looking forward to a life expectancy, a healthy life expectancy, right on up to age one hundred. And again, if one of these miracle drugs comes along that can alter DNA breakdown or antioxidant activity within the cell, we might be looking at lifespans of 120, 130, maybe much longer. In animal studies, this is exactly what we've done already. And if you're a mouse or a fruit fly or a roundworm, we can easily increase your life expectancy by 40%, 50%, 100% with genetic engineering, as much as 300%. So, really, why can't we do that in humans? And I believe that we will be able to.
 
 [01:43:25] Art Bell:  
 That would be my question. If we can do it, is it only a lack of our willingness to do research on, or our legal ability to do research on human beings. In other words, what? Why? Answer the question yourself.
@@ -2076,7 +2076,7 @@ It's because people were old when they were thirty. Well, heck, people ain't old
 Well, you really are right.
 
 [02:34:43] Ronald Klatz:  
-You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age eighty, God bless you. If you want that that very end to be age one hundred and eighty, well, you know, you got my vote.
+You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age 80, God bless you. If you want that that very end to be age 180, well, you know, you got my vote.
 
 [02:35:11] Art Bell:  
 And your research, or as much as you're going to be able to do with a limited resources you have. I really would have thought there would have been much more in the way of resources thrown into this, considering the interest that you know older people would have.
@@ -2175,7 +2175,7 @@ I mean that's the reality.
 Roughly how it goes.
 
 [02:39:19] Ronald Klatz:  
-That's how it goes. But with an under an anti-aging scenario where life expectancies are a hundred, one hundred and twenty, one hundred and fifty years, people can spend the first 30 years of that of their life being minstrels, traveling the planet, living, you know, just living for the sake of life before ever having to start a career and then train for a career, work in it for five years, retire for a year, two years, retrain in another career, work in it for a few years, etc. Also, there's another issue, and that's technology, and that's what's. I mean, there's a lot of things going to change.
+That's how it goes. But with an under an anti-aging scenario where life expectancies are 100, 120, 150 years, people can spend the first 30 years of that of their life being minstrels, traveling the planet, living, you know, just living for the sake of life before ever having to start a career and then train for a career, work in it for five years, retire for a year, two years, retrain in another career, work in it for a few years, etc. Also, there's another issue, and that's technology, and that's what's. I mean, there's a lot of things going to change.
 
 [02:39:52] Art Bell:  
 Well, there would be positive things. For example, right now, I don't think people really particularly pay attention to ecological problems that will manifest themselves, for example, in 100 years, because

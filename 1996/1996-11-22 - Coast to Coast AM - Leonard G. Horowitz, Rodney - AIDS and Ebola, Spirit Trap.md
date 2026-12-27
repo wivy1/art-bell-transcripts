@@ -515,7 +515,7 @@ Yes, yes, of course.
 There is a toll-free number that people can call to get the book. It's 1-800-336-9266. That's 1-800-336-9266. The book is twenty nine ninety five, and for people who can't afford that, they can go to their local libraries and ask the libraries to bring it in. Also, the bookstores have it on their library on their bookstore computers right now, so it could be ordered. There's going to be a little backorder. The book has been really selling hot, like hot cake.
 
 [00:37:54] Art Bell:  
-I know it has. It's a big book too, five hundred and sixty three pages hardback.
+I know it has. It's a big book too, 563 pages hardback.
 
 [00:37:58] Leonard G. Horowitz:  
 Right, and you know we produced it. It's a beautiful kind of library quality book.

@@ -329,7 +329,7 @@ Right. I know. I know how that goes.
 Looks like a small sandbox, actually. Anyway, do you have a prediction for us?
 
 [00:16:12] Caller 6:  
-Sure. My prediction is that Israel will launch a bombing attack against the West Bank of unprecedented scale, conventional bombs, and it will it'll just be of such magnitude that it will shock everybody.
+Sure. My prediction is that Israel will launch a bombing attack against the West Bank of unprecedented scale, conventional bombs, and it'll just be of such magnitude that it will shock everybody.
 
 [00:16:39] Art Bell:  
 All right, let me ask you this: Will it be in response to some provocation, or they'll just do it out of the blue?

@@ -381,10 +381,10 @@ It is, and my guest is Chris Conrad. We're talking about marijuana. Pot, Mary Ja
 All right, here we go again with Chris Conrad. Chris, how many deaths every year are associated? Do you know offhand with alcohol?
 
 [00:48:47] Chris Conrad:  
-With alcohol, I believe it's about a hundred thousand. Let me get this number for you. That would be one hundred fifty thousand.
+With alcohol, I believe it's about 100,000. Let me get this number for you. That would be 150,000.
 
 [00:48:55] Art Bell:  
-One hundred fifty thousand.
+150,000.
 
 [00:48:56] Chris Conrad:  
 But that doesn't include highway deaths and-

@@ -1707,7 +1707,7 @@ Sure.
 I was under the impression that Hale-Bopp, that they had estimated that the last time it came around was nearly was nearly 8,000 years ago, or was that Hyakutake? I'm getting my comet.
 
 [03:03:05] Art Bell:  
-No, I think it was forty two hundred. I talked to Alan Hale the other night. We interviewed him. I think it was forty two hundred, but even I can't remember now, so-
+No, I think it was 4,200. I talked to Alan Hale the other night. We interviewed him. I think it was 4,200, but even I can't remember now, so-
 
 [03:03:13] Sean David Morton:  
 Alan Hale or David Hale?
