@@ -806,7 +806,13 @@ Hi, Art. How are you?
 Fine.
 
 [01:46:39] Caller 10:  
-Enjoying hearing you back on again. Thanks for the technology. Mike, I heard Micheal mention earlier, and he may have answered this in discussions with you, but I missed it. Evidently, I heard him mention Buckminster Fuller, and I'm wondering if he could explicate for me what his connection with the late Mr. Fuller is.
+Enjoying hearing you back on again. Thanks for the technology.
+
+[01:46:42] Art Bell:  
+Thank you.
+
+[01:46:45] Caller 10:  
+I heard Micheal mention earlier, and he may have answered this in discussions with you, but I missed it, evidently. I heard him mention Buckminster Fuller, and I'm wondering if he could explicate for me what his connection with the late Mr. Fuller is.
 
 [01:47:03] Art Bell:  
 Good enough, Micheal. Your connection to Buckminster.
@@ -914,13 +920,13 @@ Well, the use of indoor spaces around as a round thing is more like a collective
 Square mentality. All right, east of the Rockies, you're on the air with Micheal Sunanda. Hi.
 
 [01:57:27] Caller 14 (Shara):  
-Hi, this is Shara. I'm from Minneapolis, and I just wanted - nice to talk to you. Nice to hear your voice again.
+Hi, this is Shara. I'm from Minneapolis, and I just wondered -
 
-[01:57:35] Caller 14 (Shara):  
-All right.
+[01:57:31] Art Bell:  
+Happy to have you.
 
-[01:57:35] Caller 14 (Shara):  
-And good to hear you, Micheal.
+[01:57:33] Caller 14 (Shara):  
+Nice to talk to you. Nice to hear your voice again, Art. And good to hear you, Micheal.
 
 [01:57:38] Micheal Sunanda:  
 Thank you.
@@ -934,8 +940,14 @@ Yes, I've. I've heard of it, and it's probably more bad news about this than I r
 [01:58:05] Caller 14 (Shara):  
 I believe it is. I haven't gotten it yet. They've got it for me at the library.
 
+[01:58:09] Micheal Sunanda:  
+Uh-huh.
+
+[01:58:09] Caller 14 (Shara):  
+And -
+
 [01:58:09] Art Bell:  
-Well, there's nothing too horrible for us to go into, Micheal. What is it that's suggested in this book that would be too awful to talk about?
+Well, there's nothing too horrible for us to go into, Micheal. What is it that's suggested in this book that would be too awful to talk about? Let's talk about -
 
 [01:58:19] Micheal Sunanda:  
 Okay, here's one of the big lies of the oil industry. They said in the '50s when the Green Revolution was cranking out oil based poisons into farms, and it still is That carbon production, carbon dioxide in the air, and burning fuels and so on is good for growing things. Well, that was a very short-term laboratory, not natural research data that they got. So when you get research data, you really need to look at the source of who's taking the data. Is there anything natural about the system, or are they creating the system and then measuring it to prove their point? So the point is that carbon dioxide in excess can help plants grow, but only in very limited conditions. And then you have to measure the toxin. Well, you don't have to, but I mean, I would rather look at how pure something is than some laboratory to try to prove lab research to try to prove a point that it's good to consume that stuff and burn it up, and that was okay. It's just a matter of looking at all the information that you have and then deciding, rather than going into it with a belief that it's good or bad. I think nature is better than petrochemicals myself. I feel -

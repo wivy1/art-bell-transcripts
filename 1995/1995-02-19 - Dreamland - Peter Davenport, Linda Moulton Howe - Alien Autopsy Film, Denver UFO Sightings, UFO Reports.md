@@ -1538,15 +1538,33 @@ Okay, so how can they help?
 [01:42:25] Peter Davenport:  
 Well, I'm going to within the next month going to start a monthly newsletter, which I announced earlier. If people would like to send a check for $50 to the National UFO Reporting Center in Seattle, that will give them the last six months of very informal sighting reports that I have prepared principally for MUFON meetings up here in Seattle. We have a monthly meeting in the state of Washington in MUFON. It will give them a year's subscription to our newsletter, which again will start in the next month. We have some software engineers giving me a great deal of help in getting this going.
 
-The contribution will also get you about a half a dozen very interesting newspaper articles, also extracts from Christopher Columbus's logs in 1492. I got them from the University of Washington. I have excerpts. I invite people to read Christopher Columbus's logs from his first voyage in August of 1492.
+The contribution will also get you about a half a dozen very interesting newspaper articles, also extracts from Christopher Columbus's logs in 1492. I got them from the University of Washington. I have excerpts. I invite people to read Christopher Columbus's logs from his first voyage in August of 1492, and-
 
 [01:43:26] Art Bell:  
-And you believe that he was guided to the New Land by an object, don't you?
+You believe that he was guided to the New Land by an object, don't you?
 
 [01:43:30] Peter Davenport:  
-I don't know, but I invite people to read what he himself had to write about what they saw over the Atlantic, 503 years ago, and make up their own minds. Fascinating. But he talks about a huge mound of water. Their compasses were seen to swing 120 degrees inexplicably. Any pilot, ship, or aviation knows that the magnetic compass is your most reliable instrument. They saw a star rise in the west and set to the east one night. That's the wrong direction for a star to fly, and there were no satellites 500 years ago.
+I don't know, but I invite people to read what he himself had to write about what they saw over the Atlantic, 503 years ago, and make up their own minds.
 
-I have a very interesting article from 1893, the Tacoma Ledger. For those people who like to dig it out themselves, July 3, 1893, the Tacoma, Washington Ledger. It is about an eight hundred or thousand page article about a group of fishermen who went out fishing and they ran into what they called the electric monster. It made their watches stop. It could shoot out blue water that knocked them unconscious, and it submerged in Puget Sound. And they could see the light as it swam off.
+[01:43:42] Art Bell:  
+Fascinating.
+
+[01:43:43] Peter Davenport:  
+But he talks about a huge mound of water. Their compasses were seen to swing 120 degrees inexplicably. Any pilot, ship, or aviation knows that the magnetic compass is your most reliable instrument. They saw a star rise in the west and set to the east one night. That's the wrong direction for a-
+
+[01:44:03] Art Bell:  
+Mm.
+
+[01:44:03] Peter Davenport:  
+Star to fly, and there were no satellites 500 years ago.
+
+I have a very interesting article from 1893, the Tacoma Ledger. For those people who like to dig it out themselves, July 3, 1893, the Tacoma, Washington Ledger. It is about an 800- or 1,000-page article about a group of fishermen who went out fishing and they ran into what they called the electric monster. It made their watches stop. It could shoot out blue water that knocked them unconscious.
+
+[01:44:35] Art Bell:  
+Mm.
+
+[01:44:35] Peter Davenport:  
+And it submerged in Puget Sound. And they could see the light as it swam off.
 
 $50. I'll send you those articles. You'll have a subscription to the UFO Monthly Newsletter, and we will acknowledge those people who contribute $50 or more as founding members for the expansion of the National UFO Hotline. I expect to be here in 20 years from now doing this job, getting this information out to-
 
