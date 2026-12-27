@@ -765,7 +765,7 @@ Great. Just our kind of guy, I guess, huh?
 Yep, and we'll take it from there when we get back.
 
 [00:54:47] Art Bell:  
-All right, fine. Stay right there, Doctor Len Horowitz. Emerging viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www.artbell.com. We'll be right back. All right, let's try an interesting approach, Doctor. How important is population control?
+All right, fine. Stay right there, Doctor Len Horowitz. Emerging Viruses, AIDS, and Ebola-his latest book. And again, we will we'll instruct you on how to get it. I do want to notify you already. We have a link to his site, so if you want to go up to our worldwide website, there is a link there to Doctor Horowitz's site. If you can handle the information, it's available through www.artbell.com. We'll be right back. All right, let's try an interesting approach, Doctor. How important is population control?
 
 [00:55:31] Leonard G. Horowitz:  
 Well, population control is actually it's being debated as whether that is a major issue. Depends on who you speak with. If you speak to Henry Kissinger, George Bush, Nelson Rockefeller, all the presidents since virtually George Bush was in 1968 in front of Congress heralding the need for drastic reductions in the third world populations, you find all the you know there's a tremendous amount of belief that we need to reduce the populations. Let me go back, with your permission, and talk about Kissinger's connection then to Erich Traub,
@@ -846,7 +846,7 @@ It is a group of the most wealthy industrialists that determine international po
 Yes, but you are arguing a very dark motivation here. You're saying that they are literally designing diseases, and I know where you're going to limit population, or even more horrifically, to conduct genocide on certain ethnic or racial groups.
 
 [01:04:06] Leonard G. Horowitz:  
-That is the alarm that I sound in emerging viruses, AIDS, and Ebola, and I lay out all of the mass amount of historic evidence that would suggest that this is a highly plausible theory that should be considered immediately, unless or or else we may just end up dead.
+That is the alarm that I sound in Emerging Viruses, AIDS, and Ebola, and I lay out all of the mass amount of historic evidence that would suggest that this is a highly plausible theory that should be considered immediately, unless or or else we may just end up dead.
 
 [01:04:28] Art Bell:  
 How much possibility is there that one of these things that either develops, emerges, or is let loose-any of the above-will get us? And when I say get us, I mean go racing around and kill millions, even billions of people.
@@ -930,7 +930,7 @@ Saul Krugman, New York University Medical Center, another documented biological 
 My God!
 
 [01:13:06] Leonard G. Horowitz:  
-Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in emerging viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. So they then grow these viruses in the chimps, and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. They then extract these live hepatitis B viruses grown in contaminated monkeys, and of course, then when they extract, they extract all of the live viruses that that monkey contains, such as the herpes viruses, the Epstein-Barr viruses, the cytomegaloviruses, the herpes B viruses. Of course, all of these are associated with chronic fatigue.
+Chimpanzees supplied by Litton Bionetics Research Laboratories, whose labs maintained numerous AIDS-like, Ebola-like viruses in a laundry list of viruses. I reprint in Emerging Viruses, AIDS and Ebola. You are horrified. You see everything like airborne leukemia viruses and all sorts of other mixes. So they then grow these viruses in the chimps, and of course, any AIDS researcher will tell you the closest thing going to the human AIDS virus, HIV-1, is the simian immune deficiency virus from the chimpanzee. They then extract these live hepatitis B viruses grown in contaminated monkeys, and of course, then when they extract, they extract all of the live viruses that that monkey contains, such as the herpes viruses, the Epstein-Barr viruses, the cytomegaloviruses, the herpes B viruses. Of course, all of these are associated with chronic fatigue.
 
 [01:14:03] Art Bell:  
 Sure.
@@ -1011,19 +1011,19 @@ Yeah. Yes.
 All right. That's what he's talking about.
 
 [01:18:44] Leonard G. Horowitz:  
-Yeah, I see that. I conclude that that's part of a mass propaganda campaign that is very clear if you look at it. It started. I mean, it was starting already before the bell curve. You remember the Rodney King beatings? Those people in L.A. would never have rioted had they not seen that thousands and thousands of times, over and over again in the television. You have it today with the O.J. Simpson case. It says never in the history has American racial relations been so bad. You have all of this is being drummed up by the media. The bell curve is another fraudulent type of program, you know, document.
+Yeah, I see that. I conclude that that's part of a mass propaganda campaign that is very clear if you look at it. It started. I mean, it was starting already before The Bell Curve. You remember the Rodney King beatings? Those people in L.A. would never have rioted had they not seen that thousands and thousands of times, over and over again in the television. You have it today with the O.J. Simpson case. It says never in the history has American racial relations been so bad. You have all of this is being drummed up by the media. The Bell Curve is another fraudulent type of program, you know, document.
 
 [01:19:19] Caller 1:  
 Can I ask you who funded that research for that study?
 
 [01:19:22] Leonard G. Horowitz:  
-That's a good question. I mean, all right, we're going to talk about the hot zone, and we're going to talk about that. And it's probably I haven't researched the bell curve, but that's a good point. I should, because when you come back down to who funded the hot zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
+That's a good question. I mean, all right, we're going to talk about The Hot Zone, and we're going to talk about that. And it's probably I haven't researched The Bell Curve, but that's a good point. I should, because when you come back down to who funded The Hot Zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
 
 [01:19:46] Art Bell:  
 Well, yes. I want to get as many calls as I can in. Okay,
 
 [01:19:50] Leonard G. Horowitz:  
-Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Litton Bionetics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in Ebola viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pilot and a black co-pilot,
+Real quick then. The Hot Zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Litton Bionetics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in Ebola viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pilot and a black co-pilot,
 
 [01:21:05] Art Bell:  
 Sure.
@@ -1062,7 +1062,7 @@ Hepatitis C,
 Of hepatitis C, and they traced it back to, blood, blood that she was given.
 
 [01:23:19] Art Bell:  
-Yep, yep, yep. All right, doctor, is do you cover that in emerging viruses?
+Yep, yep, yep. All right, doctor, is do you cover that in Emerging Viruses?
 
 [01:23:24] Leonard G. Horowitz:  
 Yeah, I go over all of the different viruses that were being developed and tested in all the labs in the special virus cancer program, and they were focusing the hepatitis research, as I mentioned, and I go over that in Northwest Uganda and New York City. That's where this was done, and of course, New York City is the hotbed of all this research because it's the home of the Rockefellers. It's the home of the New York City Blood Council. I mean, it's interesting that the fellow, the French fellow, who allowed 1,800 HIV tainted blood samples to go out for $20 million in France. He's doing time, but yet Laurance Rockefeller and his boys at the New York City Blood Bank, you know, they don't even get an honorable mention on the sixty Minutes episode the other day. It was the government, the you know, undefinable bureaucracy, the government that knew that the blood was tainted that allowed 10,000 hemophiliacs to get this virus. I mean, I cannot believe that people are not out in front of Chase Manhattan Bank in New York burning Rockefeller in effigy.

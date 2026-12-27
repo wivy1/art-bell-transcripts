@@ -148,7 +148,7 @@ That's what I heard, Professor. Hold it right there, and we'll be right back. Yo
 Well, many, many spacecraft have been hardened, and engineers are starting to learn. But it's always hard to tell, you know, how much design do you put into the spacecraft because protecting against these kinds of things is just an expensive proposition, especially when you're talking about designing specialty computer chips. So what I heard was that one Japanese satellite went into what's called safe mode. It was having a problem; it shut itself down. And then there was another one that they lost communications with. They're not really sure what happened, and they don't know if they're going to be able to talk to it again.
 
 [00:17:45] Art Bell:  
-Okay, with respect to the core again, the movie. If we had no magnetic field on Earth, what would these storms do then?
+Okay, with respect to The Core again, the movie. If we had no magnetic field on Earth, what would these storms do then?
 
 [00:17:54] Ramon E. Lopez:  
 Well, if we had no magnetic field on Earth, actually, know, the monster solar eruptions would not cause too much of a disturbance here on Earth. It's kind of the Earth's magnetic field extends pretty far out into space, and so that makes the Earth's magnetosphere a much larger obstacle to catch the energy from these big clouds. But if we didn't have a magnetic field, we'd have far, far more serious problems. Cosmic ray flux here on the Earth would be much higher than it is now.

@@ -725,7 +725,7 @@ Barbara, you've got to make the move here. You really have to make the move.
 I don't understand them. They're too technical to me.
 
 [00:48:41] Art Bell:  
-Well, it's not hard. It's all about signal to noise, you know the way. Oh, by the way, white noise. I'd like to get your views on white noise. Have you seen the trailer for the movie?
+Well, it's not hard. It's all about signal to noise, you know the way. Oh, by the way, White Noise. I'd like to get your views on White Noise. Have you seen the trailer for the movie?
 
 [00:48:54] Brendan Cook:  
 We have seen the trailer, and we have actually been contacted by some people from Universal to do, I guess, a second trailer for it.
