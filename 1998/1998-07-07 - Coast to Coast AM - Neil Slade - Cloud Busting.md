@@ -116,7 +116,7 @@ Oh, it's very cool. Maybe not by Regina, Saskatchewan standards, but by 106 degr
 And I wouldn't even know. We don't even learn that in school anymore. What do you?
 
 [00:15:47] Art Bell:  
-Well, I just said centigrade. You weren't listening. I said 41, 42 degrees centigrade. So I got forty-one, forty-two.
+Well, I just said centigrade. You weren't listening. I said 41, 42 degrees centigrade. So I got 41, 42.
 
 [00:15:54] Caller 2:  
 I've got in there before, not for a few years ago, but.

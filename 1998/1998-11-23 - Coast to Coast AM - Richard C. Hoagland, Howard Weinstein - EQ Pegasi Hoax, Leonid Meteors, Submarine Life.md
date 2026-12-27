@@ -1328,7 +1328,7 @@ Right.
 But they were designed almost like ships with keels, you know. We could do 30 knots plus.
 
 [01:16:16] Art Bell:  
-30 knots plus, boy, that's fast. Thirty.
+30 knots plus, boy, that's fast. 30.
 
 [01:16:19] Howard Weinstein:  
 Not fast enough to get away from a forty-eight, though.

@@ -737,7 +737,7 @@ So there's no reason
 Adrenaline pumping seconds.
 
 [01:11:19] Brian Walker:  
-Yes, it'll be very, very much adrenaline. But I'll tell you quite honestly, I look at this from the means by which I plan on launching it by giving it its momentum. I'm also I'm doing two things on this. Not only am I using the compressed air catapult to give it its actual momentum, but there's also the fins setup on this is set up to where the fins at launch are extremely large surface area, which means at low air speed they are very effective because it's comparing holding your hand out the window of a car at 10 miles an hour versus 60 miles an hour, and then holding a clipboard. You know your hand at 10 miles an hour doesn't do much, and at sixty, you can fly.
+Yes, it'll be very, very much adrenaline. But I'll tell you quite honestly, I look at this from the means by which I plan on launching it by giving it its momentum. I'm also I'm doing two things on this. Not only am I using the compressed air catapult to give it its actual momentum, but there's also the fins setup on this is set up to where the fins at launch are extremely large surface area, which means at low air speed they are very effective because it's comparing holding your hand out the window of a car at 10 miles an hour versus 60 miles an hour, and then holding a clipboard. You know your hand at 10 miles an hour doesn't do much, and at 60, you can fly.
 
 [01:12:02] Art Bell:  
 But a clipboard, yeah.

@@ -187,7 +187,7 @@ Right. As I was coming down the highway, it was it just darted out like it wante
 60 miles an hour, huh?
 
 [00:30:46] Caller 4 (Frank):  
-I was going about sixty. It must be going sixty or more.
+I was going about 60. It must be going 60 or more.
 
 [00:30:50] Art Bell:  
 Yeah,

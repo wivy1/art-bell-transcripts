@@ -2231,7 +2231,7 @@ Uh huh.
 The issue even shows up in my astrological chart, but no one's been ever able to explain it. I've talked to a couple good psychics, and they've said, "Well, maybe you're not quite grounded enough, or something." But they no, they don't really seem to be able to clue in. Well, very few people seem to relate to this.
 
 [02:07:26] Art Bell:  
-See, obviously you're two different beings because Doctor Goldberg gets 30 hours into 24, whereas you only get 18 into twenty four.
+See, obviously you're two different beings because Doctor Goldberg gets 30 hours into 24, whereas you only get 18 into 24.
 
 [02:07:37] Bruce Goldberg:  
 That's because I may emanate from the 37th century. But anyway, in reference to now, it's a question of what they're talking about. When they say grounded, they want to make sure first of all, are you disorganized? Do you just simply kind of goof around and whatever before you do things, and therefore things get delayed? That's one level. But I think you're talking about something else. I think you're saying that time, in other words, you may be kind of like misplaced in time to a degree, where the time, space-time continuum dot on the graph that you are right now is not so easy for you to handle, even though you have the ability and the wherewithal to do your activities and errands and whatever. Are you saying then that it's simply like time just simply like slips through you like sand through your hands?

@@ -123,7 +123,7 @@ Yeah, you said 416, and I knew you were not reading the million because it just 
 All right. Well, how high above the surface was this spacecraft supposed to be?
 
 [00:14:08] Richard C. Hoagland:  
-Okay, they were aiming for a little tiny slot in the sky above Mars, about 93 miles above the Martian surface. Ninety-three. That was their first dip through the atmosphere. They were going to establish that as the low point of the orbit. The burn of the engine, the retro rocket, started about five minutes before they went over the hill. Meaning they went around the back of Mars and disappeared, radio line of sight from the Earth because they went into the shadow, the radio shadow of the planet.
+Okay, they were aiming for a little tiny slot in the sky above Mars, about 93 miles above the Martian surface. 93. That was their first dip through the atmosphere. They were going to establish that as the low point of the orbit. The burn of the engine, the retro rocket, started about five minutes before they went over the hill. Meaning they went around the back of Mars and disappeared, radio line of sight from the Earth because they went into the shadow, the radio shadow of the planet.
 
 [00:14:37] Art Bell:  
 So in other words, there was radio silence. Radio silence. Whenever this happened.

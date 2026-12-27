@@ -3174,7 +3174,7 @@ Right. They're more worried about what's going on in their own neighborhood rath
 [02:28:00] Art Bell:  
 Maybe that's absolutely correct. Thank you. You may be absolutely right. I mean, it just may be that it's the people have reached saturation or something. I don't know. It is very interesting to observe. Now in Washington, the pundits, the political shows on TV are absolutely going bananas over it, but the American public has either not engaged yet, or this is very interesting. Actually, very interesting.
 
-Dear Art, Believe it or not, I have a cat that wakes me up in the morning by pulling wads of hair from my head. Then after that, he jumps up and down on my stomach, runs into the living room, and gets his leash and dangles it over my face. I have never had a cat that was so much like a dog. He loves it when I clip on the leash and take him for a walk. He even heels. East of the Rockies, you're on the air.
+"Dear Art, Believe it or not, I have a cat that wakes me up in the morning by pulling wads of hair from my head. Then after that, he jumps up and down on my stomach, runs into the living room, and gets his leash and dangles it over my face. I have never had a cat that was so much like a dog. He loves it when I clip on the leash and take him for a walk. He even heels." East of the Rockies, you're on the air.
 
 [02:29:00] Caller 55 (George):  
 Good morning, Art.

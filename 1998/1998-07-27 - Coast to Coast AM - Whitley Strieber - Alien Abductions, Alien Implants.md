@@ -2441,10 +2441,10 @@ Yes, sir.
 What, God's 1,000 years to our day?
 
 [02:39:01] Caller 16 (Matt):  
-No, one day to a thousand years to us.
+No, one day to 1,000 years to us.
 
 [02:39:04] Art Bell:  
-So one day for him is a thousand years for us.
+So one day for him is 1,000 years for us.
 
 [02:39:06] Caller 16 (Matt):  
 Yeah, for the Lord.

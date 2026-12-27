@@ -1043,7 +1043,7 @@ Yes.
 But at what point should I really be afraid? As this scale goes up, as I said.
 
 [01:12:43] Ted Wright:  
-I'm a very conservative person, and I say around seventeen to twenty, you should start considering that you're in a situation that is unhealthy. Now in Chernobyl they took 70 to 80 roentgens, but they didn't last very long. They had tremendous problems. But you know, you raise a very sore point with me. And as much as this same Cresson Kearny I was talking about produced for free a KFM meter, a fallout meter, Kearny fallout meter. It was paid for by the government. I give the plans away free to anyone that buys my book. But everyone should have one of those because it costs pennies to make. It's made out of simple, very ingenious materials. Mike, I won't go into it now, but it's very simple, and it reads as accurately as the one you have, that's that you paid probably a lot of money for, or someone gave it to you. But everyone should have one because you raise a very good point. You are monitoring your own atmosphere right now.
+I'm a very conservative person, and I say around 17 to 20, you should start considering that you're in a situation that is unhealthy. Now in Chernobyl they took 70 to 80 roentgens, but they didn't last very long. They had tremendous problems. But you know, you raise a very sore point with me. And as much as this same Cresson Kearny I was talking about produced for free a KFM meter, a fallout meter, Kearny fallout meter. It was paid for by the government. I give the plans away free to anyone that buys my book. But everyone should have one of those because it costs pennies to make. It's made out of simple, very ingenious materials. Mike, I won't go into it now, but it's very simple, and it reads as accurately as the one you have, that's that you paid probably a lot of money for, or someone gave it to you. But everyone should have one because you raise a very good point. You are monitoring your own atmosphere right now.
 
 [01:13:46] Art Bell:  
 That's right.
@@ -1061,7 +1061,7 @@ About five hours to and up to between four and five hours. Oh, it will make them
 And what is considered to be a fatal dose?
 
 [01:15:15] Ted Wright:  
-Well, you can take that same dose, seventeen to twenty, and if you're out in it, exposed in it for 20 hours, that's a fatal dose. You've just absorbed enough.
+Well, you can take that same dose, 17 to 20, and if you're out in it, exposed in it for 20 hours, that's a fatal dose. You've just absorbed enough.
 
 [01:15:27] Art Bell:  
 All right. What about a really high dose, like 50 to 100 mR?

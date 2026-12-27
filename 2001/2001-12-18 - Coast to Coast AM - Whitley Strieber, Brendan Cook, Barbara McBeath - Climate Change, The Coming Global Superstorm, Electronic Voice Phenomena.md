@@ -315,10 +315,10 @@ Right. Well, give you an idea of how wacky things really are. Right now, if you 
 Real cold.
 
 [00:27:38] Whitley Strieber:  
-It's sixty.
+It's 60.
 
 [00:27:39] Art Bell:  
-Well, did you say sixty?
+Well, did you say 60?
 
 [00:27:41] Whitley Strieber:  
 60 today. At 11 a.m. today, on the East Scotian Slope, the water temperature was 60.6 degrees.

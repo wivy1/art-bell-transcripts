@@ -3312,7 +3312,7 @@ No twist, no obstruction. The basically, I let the line go down freely with the 
 You must have been scratching your head, saying, "How many feet was that again?"
 
 [02:10:24] Mel Waters:  
-About thirty. That was thirty six hundred.
+About thirty. That was 3,600.
 
 [02:10:26] Art Bell:  
 3,600 feet. I guess there are holes that go down 3,600 feet. I'm not an expert on holes, but

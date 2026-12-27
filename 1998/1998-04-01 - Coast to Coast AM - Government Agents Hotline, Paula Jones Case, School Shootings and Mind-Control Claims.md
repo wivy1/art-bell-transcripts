@@ -1252,7 +1252,7 @@ Yeah, it was in a barn. It was in the loft of the barn.
 And how cold was it outside?
 
 [01:11:57] Caller 12 (Trish):  
-Oh, minus twenty or so.
+Oh, minus 20 or so.
 
 [01:11:59] Art Bell:  
 Minus 20 below zero.

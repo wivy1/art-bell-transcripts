@@ -3230,7 +3230,7 @@ UFO country. It is now.
 Oh, by the way, it's 42%.
 
 [03:37:32] Art Bell:  
-Forty-two. Oh, that's very impressive.
+42. Oh, that's very impressive.
 
 [03:37:33] Caller 24 (Richard):  
 Anyway, basically, calling about tonight's show as far as the Brookings Institute report.

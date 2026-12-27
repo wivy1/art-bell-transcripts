@@ -1049,7 +1049,7 @@ Yeah.
 How fast can a wheelchair go?
 
 [01:10:39] Ky Michaelson:  
-Well, I've gone over seventy-five in it.
+Well, I've gone over 75 in it.
 
 [01:10:42] Art Bell:  
 Over 75 miles an hour.

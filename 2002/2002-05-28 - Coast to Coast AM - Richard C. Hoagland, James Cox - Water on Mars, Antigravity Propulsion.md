@@ -2033,7 +2033,7 @@ So your stopping distance at 60 miles an hour would be like what?
 32 feet per second squared. So it'd be just a matter of a few seconds.
 
 [01:43:10] Art Bell:  
-Few seconds to come to a complete stop from sixty.
+Few seconds to come to a complete stop from 60.
 
 [01:43:12] James Cox:  
 Yeah, because 60 miles an hour is 88 feet per second. So thirty-two goes into eighty about it's about three seconds.

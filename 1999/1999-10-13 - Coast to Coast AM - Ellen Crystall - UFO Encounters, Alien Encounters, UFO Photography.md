@@ -2880,7 +2880,7 @@ That's what I said. Using traditional propulsion systems. Oh, okay. But once you
 Well, and that's the case because there are a whole load of different shapes, and I mean, they just take off. You know, zero to light-year speed is, I mean, in the blink of an eye, they're gone, and it's just obvious that it's spacecraft.
 
 [03:30:48] Art Bell:  
-Zero to light speed in less than sixty.
+Zero to light speed in less than 60.
 
 [03:30:52] Ellen Crystall:  
 Yeah, less than 60 milliseconds.

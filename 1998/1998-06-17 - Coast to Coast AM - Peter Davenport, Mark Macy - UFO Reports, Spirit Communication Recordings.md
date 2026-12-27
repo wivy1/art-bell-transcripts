@@ -560,7 +560,7 @@ Hi. Hi, Mister Bell. Yes, yes. This is Bob from Fort Lauderdale Super Talk 1400.
 Hi, Bob. How's Fort Lauderdale? I hear it's been hotter than hell down there.
 
 [00:43:09] Caller 9 (Bob):  
-Yes, sir. We set a record last week at ninety seven on last Wednesday.
+Yes, sir. We set a record last week at 97 on last Wednesday.
 
 [00:43:13] Art Bell:  
 97 degrees with roughly what percentage of humidity?
@@ -3446,7 +3446,7 @@ Hello, my Art. This Matt calling from Wasilla, Alaska.
 Hi, Matt. How are you? Wasilla has always been a hotbed of talk radio.
 
 [04:35:08] Caller 35 (Matt):  
-Yeah, it has. It's been hot up here too. It's 75 degrees today. I bet when you got it's wash. It's about seventy five today.
+Yeah, it has. It's been hot up here too. It's 75 degrees today. I bet when you got it's wash. It's about 75 today.
 
 [04:35:16] Art Bell:  
 That's a little warm, isn't it?

@@ -535,7 +535,7 @@ If you want to join my infamous flaming news group, I can tell you how to do it 
 
 Now this, just in on my fax machine. Hey Art, how about when Reagan invited Gorbachev to Wright-Patterson Air Force Base? Didn't he change his tune after this visit to Wright Pat? Sincerely, your fans in San Diego. Yes, as a matter of fact, that is true. You know, I hadn't thought about that until just now. You think they took Gorby on the big elevator ride? 
 
-And this, dear Art, I hate Steve too. Actually, I hate two Steves, one Larry, big time, and three Bobs. But then there's always Connie, Lynn, and Sandy too. John in Escondido. That's a lot. You hate a lot of people, John. I mean, the Steves I can understand. East of the Rockies, you're on the air. Good morning.
+And this, "Dear Art, I hate Steve too. Actually, I hate two Steves, one Larry, big time, and three Bobs. But then there's always Connie, Lynn, and Sandy too." John in Escondido. That's a lot. You hate a lot of people, John. I mean, the Steves I can understand. East of the Rockies, you're on the air. Good morning.
 
 [00:43:36] Caller 8 (Charlotte):  
 Hi, Art.
