@@ -246,7 +246,7 @@ Yes, in July of 1999. This is one of the very specific predictions that Nostrada
 Wow!
 
 [00:29:45] Sean David Morton:  
-All of these cuts, all of these cuts that he talks about, are virtually all military cuts. And now we have, out of I think a staff of almost a thousand, which were manning these listening posts, both in the Atlantic and in the Pacific, now we're left with four guys that are basically listening to this.
+All of these cuts, all of these cuts that he talks about, are virtually all military cuts. And now we have, out of I think a staff of almost 1,000, which were manning these listening posts, both in the Atlantic and in the Pacific, now we're left with four guys that are basically listening to this.
 
 [00:30:01] Art Bell:  
 You're telling me then the SOSUS system, for all intents and purposes, is not even operating.

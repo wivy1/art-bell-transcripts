@@ -731,7 +731,7 @@ That occurred about a year and a half ago. Then, two weeks after, two or three w
 What I watched very carefully the Gulf War. The Gulf War was really, really interesting. The difference in the Gulf War seemed to be technology, and the U.S. had night vision, something I'm advertising here. They had night vision, and they could see the enemy, and the enemy could not see us, and we blew them away in incredible numbers that way, along with the new guided cruise missiles and all the rest of it. What is the nature of warfare? Assuming that we remain alive to continue to be the warring type of people that we are, how will the nature of warfare change?
 
 [01:30:44] Gerald Celente:  
-Well, the Gulf War showed that there's no nation on earth that could challenge the United States face to face. So what we're going to see is more weapons of mass destruction, the suitcase-sized weapons that a former general of the Soviet Army, Alexander Lebed, said that they're missing a hundred of.
+Well, the Gulf War showed that there's no nation on earth that could challenge the United States face to face. So what we're going to see is more weapons of mass destruction, the suitcase-sized weapons that a former general of the Soviet Army, Alexander Lebed, said that they're missing 100 of.
 
 [01:31:07] Art Bell:  
 Yes.

@@ -1795,7 +1795,7 @@ Yes.
 Well, I think it's worth going. What do you think?
 
 [02:31:35] Brad Steiger:  
-Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's thirty some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
+Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's 30 some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
 
 [02:32:19] Art Bell:  
 Here's a question I have for you to be the final one of the night, probably. Do you consider it possible, Brad, that there could be a planet-wide, sort of a spiritual shock to the system, something that would be felt by everybody, short of the Second Coming, something that would, without even our knowledge, virtually change us overnight?

@@ -188,7 +188,7 @@ Yes. Well, there's some debate about how much we have to update our stockpiles.
 There ought to be a lot of debate about it.
 
 [00:22:32] Michio Kaku:  
-Yeah, our stockpile is what is called headed toward third generation. We're now building third generation hydrogen warheads. First generation hydrogen warheads were huge, gigantic things that you could just barely carry on an airplane. Second generation are small MIRVs. You can put ten of them in the nose cone of an MX missile.
+Yeah, our stockpile is what is called headed toward third generation. We're now building third generation hydrogen warheads. First generation hydrogen warheads were huge, gigantic things that you could just barely carry on an airplane. Second generation are small MIRVs. You can put 10 of them in the nose cone of an MX missile.
 
 [00:22:51] Art Bell:  
 Wonderful.

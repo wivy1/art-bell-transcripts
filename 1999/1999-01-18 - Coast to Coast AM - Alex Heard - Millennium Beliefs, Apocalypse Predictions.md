@@ -2135,7 +2135,7 @@ Yeah, I came here about August from Maui.
 Oh.
 
 [01:46:26] Caller 4 (Jay):  
-But anyways, my question to you, or I was just wondering what you would think about this. Like most, everybody is born with five senses that they develop, right? But I think we got more than that. Like maybe like ten or twenty
+But anyways, my question to you, or I was just wondering what you would think about this. Like most, everybody is born with five senses that they develop, right? But I think we got more than that. Like maybe like 10 or 20
 
 [01:46:44] Art Bell:  
 Senses.

@@ -442,7 +442,7 @@ Right?
 And how do you quantify it? How do you measure it? For example, just describe what will be done at Burning Man.
 
 [00:38:11] Dean Radin:  
-Well, what we're doing is last year we had ten of these new type of random number generators on the playa, and the prediction was that we would see phase coherence between the generators. So we're looking at actually cross-correlations among all of the generators.
+Well, what we're doing is last year we had 10 of these new type of random number generators on the playa, and the prediction was that we would see phase coherence between the generators. So we're looking at actually cross-correlations among all of the generators.
 
 [00:38:29] Art Bell:  
 Right.

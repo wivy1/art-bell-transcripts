@@ -476,7 +476,7 @@ Yes, we are. No question about it, and partly I just think that society does evo
 More than that, perhaps there are intimations of a somewhat structured effort to bring us along. Now, the truth is, I'm not aware of a single smoking gun that we can actually trot out and say, "See, the CIA did this, or the NSA, or somebody did that, or the president ordered that this be done. We would love to know that because many people assume it's happening. I myself am rather convinced it's happening, but boy, it sure is hard to show it.
 
 [00:40:39] Art Bell:  
-If you were to take this is going to try and get you to answer a question you may not want to answer, but if you were to take a hundred average U.S. citizens right now and subject them to the seeming reality of an alien presence, whether it was landing or however you did it, what by percentage reactions do you think in a modern group you might expect to get?
+If you were to take this is going to try and get you to answer a question you may not want to answer, but if you were to take 100 average U.S. citizens right now and subject them to the seeming reality of an alien presence, whether it was landing or however you did it, what by percentage reactions do you think in a modern group you might expect to get?
 
 [00:41:03] Michael Lindemann:  
 It will depend on several things. I ask that question just about myself, Art. As much information as I have on this subject, I say to myself, if I'm truly honest, what would happen if I were sitting in my living room and a gray walked through the door or through the wall, as they sometimes do? I think I would be extremely alarmed, quite frankly, and that's despite all my information.

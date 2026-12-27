@@ -102,7 +102,7 @@ The charter of MJ-12 was basically to research the craft, determine what it was 
 Mm-hmm. So they kind of were the overseers of all this.
 
 [00:11:51] John Lear:  
-Yeah, they were and they are the overseers. The original twelve that were appointed by Truman, the last one that that died, I think it was 1983, and that was former Secretary of the Army Gordon Gray. He was the last member. As to who is involved or a member of MJ-12 today, we can only speculate. I really don't know, but
+Yeah, they were and they are the overseers. The original 12 that were appointed by Truman, the last one that that died, I think it was 1983, and that was former Secretary of the Army Gordon Gray. He was the last member. As to who is involved or a member of MJ-12 today, we can only speculate. I really don't know, but
 
 [00:12:14] Art Bell:  
 Well, since that time, there must have been many members. In other words, people die, people retire, people get sick, all kinds of things. So, if it's- are you, are you saying it's still in place today?

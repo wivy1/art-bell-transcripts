@@ -1464,7 +1464,7 @@ And I opened it up, and it was full of the pictures from the demon.
 Okay, and those are in your book.
 
 [01:26:41] Deborah Moffitt:  
-Yeah, just a hundred of them. I have hundreds more.
+Yeah, just 100 of them. I have hundreds more.
 
 [01:26:44] Art Bell:  
 You have 100 pictures in the book. That's pretty darn good, I'd say.
