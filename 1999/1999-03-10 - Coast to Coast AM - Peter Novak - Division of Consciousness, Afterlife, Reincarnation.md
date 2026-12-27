@@ -2727,7 +2727,7 @@ At three,
 A three-year-old,
 
 [02:58:03] Caller 28 (Jenny):  
-Three-year-old, right? So I looked at her, and I've always been a very curious person, and I said, really? And you like to drink beer? And she said, yes. And she said, and my husband didn't care for it very much because sometimes I would get up on the tables and dance. And I said, you get up on the tables and dance?
+Three-year-old, right? So I looked at her, and I've always been a very curious person, and I said, "really? And you like to drink beer?" And she said, "yes." And she said, "and my husband didn't care for it very much because sometimes I would get up on the tables and dance." And I said, "you get up on the tables and dance?"
 
 [02:58:27] Art Bell:  
 You gotta be kidding!

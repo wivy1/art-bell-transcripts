@@ -3223,7 +3223,7 @@ That's right, and of course, it's always good to get the country get some extra 
 What do you think of the prospect of Hillary Clinton as president?
 
 [02:39:19] Caller 39 (Stan):  
-Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite some time ago, I said to you, I said, you know, Art, I had this terrible, terrible thought, and you said, what was that? I said, well, eight years of Clinton, eight years of Gore, eight years of Hillary.
+Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite some time ago, I said to you, I said, "you know, Art, I had this terrible, terrible thought," and you said, "what was that?" I said, "well, eight years of Clinton, eight years of Gore, eight years of Hillary."
 
 [02:39:34] Art Bell:  
 I just think you've got the order wrong.

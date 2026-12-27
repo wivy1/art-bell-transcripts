@@ -2619,7 +2619,7 @@ And all they wanted was to for us to play Jailhouse Rock by Elvis Presley.
 Oh my!
 
 [02:07:03] Rodger Skinner:  
-Like you, we kept on each summer. We did it for about three summers. Each summer we got bigger and better and got out a little further. And by the third summer, a friend called from a local radio station. He says, Rodger, he says, you better shut down. I said, Why is that? He said, They want to know where these call letters came from that just showed up in the rating book.
+Like you, we kept on each summer. We did it for about three summers. Each summer we got bigger and better and got out a little further. And by the third summer, a friend called from a local radio station. He says, "Rodger," he says, "you better shut down." I said, "Why is that?" He said, "They want to know where these call letters came from that just showed up in the rating book."
 
 [02:07:22] Art Bell:  
 Oh God, you did it too.

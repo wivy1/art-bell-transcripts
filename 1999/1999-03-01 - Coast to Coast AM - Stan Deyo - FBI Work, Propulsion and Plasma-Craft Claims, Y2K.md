@@ -649,13 +649,13 @@ Out of Spain?
 Absolutely wonderful. Full size, the real McCoy. Yeah. And I also have it engraved. It's absolutely- What'd they do, take it away from you?
 
 [01:24:57] Stan Deyo:  
-Well, I said to him, I suppose that's not legal. And he says, Are the edges sharpened or just the point?
+Well, I said to him, "I suppose that's not legal." And he says, "Are the edges sharpened or just the point?"
 
 [01:25:02] Art Bell:  
 Oh, Stan.
 
 [01:25:04] Stan Deyo:  
-Heck, I don't know. I went over and I felt the edge. I said, No, they're dull. He said, Okay, it's decorative. That's all right. And he's and I said, Well, what happens if I build myself a slingshot here on the property? And are you going to arrest me? And he said, Well, today we had to come to decide whether we were going to have to arrest you for trying to import illegal weapons. And he said, We're not going to. Now we see that you really did it in innocence. I said, Yeah. I said, Well, can I make one myself? Are you going to arrest me then?" He says, "Well, as long as you don't put that fancy little strap that goes around your wrist." And I said, "What's that got to do with it?" He said, "It makes it go faster." I said, "Well, I don't know that." I said, "It doesn't look deep."
+Heck, I don't know. I went over and I felt the edge. I said, "No, they're dull." He said, "Okay, it's decorative. That's all right." And he's and I said, "Well, what happens if I build myself a slingshot here on the property? And are you going to arrest me?" And he said, "Well, today we had to come to decide whether we were going to have to arrest you for trying to import illegal weapons." And he said, "We're not going to. Now we see that you really did it in innocence." I said, "Yeah." I said, "Well, can I make one myself? Are you going to arrest me then?" He says, "Well, as long as you don't put that fancy little strap that goes around your wrist." And I said, "What's that got to do with it?" He said, "It makes it go faster." I said, "Well, I don't know that." I said, "It doesn't look deep."
 
 [01:25:41] Art Bell:  
 Oh my God!

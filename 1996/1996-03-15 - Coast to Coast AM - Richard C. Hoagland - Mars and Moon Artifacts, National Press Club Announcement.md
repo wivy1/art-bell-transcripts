@@ -1377,7 +1377,7 @@ So we have friends in Washington, on Capitol Hill, who are, how should I say, ai
 Yes,
 
 [01:45:23] Richard C. Hoagland:  
-Who are quietly working with this project. I call one of them, who has been very dedicated, and you know was right there, and I said, would you help me track this down? He says, oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway. Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction of this New York Times article.
+Who are quietly working with this project. I call one of them, who has been very dedicated, and you know was right there, and I said, "would you help me track this down?" He says, "oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway." Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction of this New York Times article.
 
 [01:45:53] Art Bell:  
 And so that's how you got it.
