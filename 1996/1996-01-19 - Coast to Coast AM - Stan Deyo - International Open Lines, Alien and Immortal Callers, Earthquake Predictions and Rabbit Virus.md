@@ -599,28 +599,31 @@ Yeah, and in now, but in the summertime we get nothing but daylight, so it's wel
 Yeah, sure.
 
 [00:57:08] Caller 6:  
-Okay. So we figure you guys are a little bit wimpy when you weather or not, right? And then the second part of the problem, or the I don't know how to
+Okay. So we figure you guys are a little bit wimpy when you weather or not, right? And then the second part of the problem, or the- I don't know how to put this.
 
 [00:57:18] Art Bell:  
 Come on, sir. Lay it out.
 
 [00:57:19] Caller 6:  
-All right, here we go. First off, we don't have any militias up here. Actually, in Canada, we don't have any militias at all. Even I'm from Moose Jaw, Saskatchewan, Canada, which is far away south from here, about 1,100 kilometers south. Here we don't have any militias there, and we still get some pretty bad weather, and we don't get the massive loss of life and the big city shutting down. Yeah,
+All right, here we go. First off, we don't have any militias up here. Actually, in Canada, we don't have any militias at all. Even-
+
+[00:57:29] Art Bell:  
+Right.
+
+[00:57:29] Caller 6:  
+I'm from Moose Jaw, Saskatchewan, Canada, which is far away south from here, about 1,100 kilometers south of here. We don't have any militias there, and we still get some pretty bad weather, and we don't get the massive loss of life and the big city shutting down or anything like that, like you guys get down there.
 
 [00:57:45] Art Bell:  
-You've said all this now. You've said all this now. What are you? What are you building toward? In other words, you're
-
-[00:57:49] Unknown Speaker 1:  
-Okay.
+Yeah, you've said all this now. You've said all this now. What are you? What are you building toward? In other words, you're glad-
 
 [00:57:49] Caller 6:  
-Okay, hang on. I'm building slowly because I don't want you to cut me off.
+Okay, okay, hang on. I'm building slowly because I don't want you to cut me off.
 
 [00:57:53] Art Bell:  
 Well, it's good. You're going to be if you don't get there.
 
 [00:57:56] Caller 6:  
-Okay. Anyway, so we don't have malicious and we don't have hysteria over the weather.
+Okay. Anyway, so we don't have militias and we don't have hysteria over the weather.
 
 [00:58:01] Art Bell:  
 Yeah, yeah, yeah.
@@ -1994,7 +1997,7 @@ Well, I want to try that water conditioner. It sounds good to me.
 Thank you for the call and good morning. You’re listening to CBC.
 
 [02:02:59] Art Bell:  
-A couple of things to cover here, and I'm trying to find that fax that I got on gravity that I thought was so good because my wife really had a good answer to that fax. On it, what have I done with it? By the middle of the show in here, unfortunately, this place begins to get to be a blizzard of paper, and somebody wrote me the secret of gravity, and it was one of the better faxes. Oh, here it is: the secret of anti-gravity. Actually, if you drop a buttered piece of bread, it will fall on the floor, butter side down, every time. If a cat is dropped from a window or other high and high or towering place, it will land every time on its feet. But what happens if you attach a buttered piece of bread, butter side up, to a cat's back, and toss them both out a window? Will the cat land on its feet, or will the butter splat on the ground? I asked my wife about that, and you know what she said? She said the cat will land on its feet because it will lick all the butter off the bread before it hits the ground. Art, art, art. If your kitchen countertop was half again as high as it is now, fifty-four injured inches, your buttered bread would continue its flip and land butter side up. Anyway, there is no such thing as gravity. The Earth sucks. So much for science. Love the show. Spend the whole night with you. Many nights. Larry in Seattle. And now to open up this hour of lunacy, or not, I offer you the following. Now, I have been begged to open what I call the alien line, and so I hereby do so. But it is going to not be. It's going to be a two-purpose line. Listen to this, fax art. I called about a week ago. I am the immortal that closed your show. I'd like to explain how I have stayed alive for such a long time, and how your listeners can do it too. Quickly, I've been around because my soul. Listen to this, my soul can inhabit other people's bodies. When I enter a body, it's by mutual agreement between me and the person. The two souls kind of bond. I found this out by accident. I'm not an expert, and I leave the body when it physically dies. Guess my soul is basically a composition of my living soul and a bunch of other souls that cooperate to animate different bodies. So this is just one of many, many, many similar type faxes that I have had from people who claim they are immortal, and I do not totally discount these people. So, therefore, I hereby open our immortal slash alien line. Now, when I say alien, I mean not somebody up here from Mexico taking American jobs, Or not an American down in Mexico vacationing and spending money in a foreign country. I mean somebody from another planet, another solar system, possibly one of the, you know, to give a little credence to this. Scientists this week have announced they have discovered at 35 light years two planets capable, they believe, of sustaining life. Their words, folks, not mine. And couple with that, the announcement by NBC, quoting NASA sources as saying later today the Galileo information will be released. and that it may challenge all our concepts about how our system was formed. And you've got a good night to open the alien slash immortal line. So, if you are an alien from another dimension, another planet, or a less more than I guess I should say more than mortal human being, as in immortal, one line is now reserved hereby for you. Now I should tell you that casual, weird, or bizarre sounding, fakie sounding aliens get short shrift. Fakie sounding immortals get short shrift. Credible, articulate aliens and immortals get a longer shrift. So if that's you, I hereby open that line. Now east of the Rockies, you're on the air. Hi.
+A couple of things to cover here, and I'm trying to find that fax that I got on gravity that I thought was so good because my wife really had a good answer to that fax. On it, what have I done with it? By the middle of the show in here, unfortunately, this place begins to get to be a blizzard of paper, and somebody wrote me the secret of gravity, and it was one of the better faxes. Oh, here it is: the secret of anti-gravity. Actually, if you drop a buttered piece of bread, it will fall on the floor, butter side down, every time. If a cat is dropped from a window or other high and high or towering place, it will land every time on its feet. But what happens if you attach a buttered piece of bread, butter side up, to a cat's back, and toss them both out a window? Will the cat land on its feet, or will the butter splat on the ground? I asked my wife about that, and you know what she said? She said the cat will land on its feet because it will lick all the butter off the bread before it hits the ground. Art, art, art. If your kitchen countertop was half again as high as it is now, 54 injured- inches, your buttered bread would continue its flip and land butter side up. Anyway, there is no such thing as gravity. The Earth sucks. So much for science. Love the show. Spend the whole night with you. Many nights. Larry in Seattle. And now to open up this hour of lunacy, or not, I offer you the following. Now, I have been begged to open what I call the alien line, and so I hereby do so. But it is going to not be. It's going to be a two-purpose line. Listen to this, fax art. I called about a week ago. I am the immortal that closed your show. I'd like to explain how I have stayed alive for such a long time, and how your listeners can do it too. Quickly, I've been around because my soul. Listen to this, my soul can inhabit other people's bodies. When I enter a body, it's by mutual agreement between me and the person. The two souls kind of bond. I found this out by accident. I'm not an expert, and I leave the body when it physically dies. Guess my soul is basically a composition of my living soul and a bunch of other souls that cooperate to animate different bodies. So this is just one of many, many, many similar type faxes that I have had from people who claim they are immortal, and I do not totally discount these people. So, therefore, I hereby open our immortal slash alien line. Now, when I say alien, I mean not somebody up here from Mexico taking American jobs, Or not an American down in Mexico vacationing and spending money in a foreign country. I mean somebody from another planet, another solar system, possibly one of the, you know, to give a little credence to this. Scientists this week have announced they have discovered at 35 light years two planets capable, they believe, of sustaining life. Their words, folks, not mine. And couple with that, the announcement by NBC, quoting NASA sources as saying later today the Galileo information will be released. and that it may challenge all our concepts about how our system was formed. And you've got a good night to open the alien slash immortal line. So, if you are an alien from another dimension, another planet, or a less more than I guess I should say more than mortal human being, as in immortal, one line is now reserved hereby for you. Now I should tell you that casual, weird, or bizarre sounding, fakie sounding aliens get short shrift. Fakie sounding immortals get short shrift. Credible, articulate aliens and immortals get a longer shrift. So if that's you, I hereby open that line. Now east of the Rockies, you're on the air. Hi.
 
 [02:08:50] Caller 15 (Gary):  
 Hello, Gary in St. Joseph again.
@@ -2254,10 +2257,10 @@ No, no, that's something you have to work up.
 [02:17:07] Art Bell:  
 Taking advantage of my line here, sir. All right, thank you very much for the call, but I'm rejecting you two. See, now what's the matter with you people? 35 years old, you can't say you're immortal at 35 years old, just because you have plans to be frozen, like a steak. That's you know that's a wish and a hope. And there's something about if wishes were fishes, we'd all be casting nets, right? So at 35, you're no immortal, sir. You're just sort of trying to get in on that line. Come on, I want genuine immortals, genuine aliens. That's all I want on that line. I demand the real thing, or at least it damn well better sound real.
 
-[02:18:03] Unknown Speaker 2:  
+[02:18:03] Unknown Speaker 1:  
 Give it up, back up, give it up. Give it up, back up,
 
-[02:18:46] Unknown Speaker 3:  
+[02:18:46] Unknown Speaker 2:  
 Give it up. When you're feeling down and cold, you've got a hold.
 
 [02:19:44] Art Bell:  
@@ -3536,13 +3539,13 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:57:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:57:45] Unknown Speaker 4:  
+[02:57:45] Unknown Speaker 3:  
 Shadows
 
-[02:57:46] Unknown Speaker 2:  
+[02:57:46] Unknown Speaker 1:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:57:57] Unknown Speaker 5:  
+[02:57:57] Unknown Speaker 4:  
 Moon,
 
 [02:58:54] Art Bell:  

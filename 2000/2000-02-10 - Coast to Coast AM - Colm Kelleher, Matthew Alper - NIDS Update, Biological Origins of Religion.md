@@ -720,37 +720,49 @@ Explain explain it.
 Okay. Well, there's all this research. I mean, this is the cognitive sciences are very new, so this stuff is all coming out like now.
 
 [01:12:55] Art Bell:  
-All right. Conventional wisdom says the soul is something within us that is entirely separate from the physical and survives
+All right. Conventional wisdom says the soul is something within us
 
-[01:13:06] Matthew Alper:  
-Death. Is
+[01:13:02] Matthew Alper:  
+Mm-hmm.
+
+[01:13:02] Art Bell:  
+That is entirely separate from the physical and survives death.
+
+[01:13:07] Matthew Alper:  
+Mm-hmm.
 
 [01:13:07] Art Bell:  
-That a fair description?
+Is that a fair description?
 
 [01:13:08] Matthew Alper:  
 Okay. And more, moreover, we believe that it's really what what we call the soul is actually consciousness.
 
-[01:13:16] Unknown Speaker 3:  
-Yeah.
+[01:13:16] Art Bell:  
+Yeah. Okay.
 
 [01:13:16] Matthew Alper:  
-Okay. What we refer to as ourselves.
+It's what we refer to as ourselves.
 
 [01:13:18] Art Bell:  
-Sure, self-awareness.
+Sure, self-awareness, if you want.
 
 [01:13:19] Matthew Alper:  
 Right. Exactly.
 
-[01:13:20] Unknown Speaker 3:  
-Okay.
+[01:13:20] Art Bell:  
+Sure. Okay.
 
 [01:13:21] Matthew Alper:  
 So that, like, when the body dies, there will be a part of you know me that will say, "Yep, here I am. I'm still Matthew."
 
 [01:13:28] Art Bell:  
-Well, there's an argument that says, "Look, we are electrical beings. You know we are. The neurons fire; it's electricity, my friend. And
+Well, there's an argument that says, "Look, we are electrical beings. You know we are.
+
+[01:13:35] Matthew Alper:  
+Mm-hmm.
+
+[01:13:35] Art Bell:  
+The neurons fire; it's electricity, my friend. And
 
 [01:13:39] Matthew Alper:  
 Right,
@@ -896,7 +908,7 @@ But there's, I break down the experience into its neurophysiology, which include
 [01:17:35] Art Bell:  
 You know, what really kicks me off about you is that you sound so logical, and the logic tears at what I believe. Really, it's driving me nuts, Matthew. Hold on, we're at the top of the hour. Matthew Alper is here, and his book is well, well worth a read if you've got the guts. It's called The God Part of the Brain, and I continue to have him on the air because as I just said, it makes sense. We'll be right back.
 
-[01:18:20] Unknown Speaker 4:  
+[01:18:20] Unknown Speaker 3:  
 When
 
 [01:20:09] Art Bell:  
@@ -1950,19 +1962,13 @@ But but there is periodically great chaos on Earth, sir. People hack each other 
 This is true.
 
 [02:30:08] Matthew Alper:  
-There is
-
-[02:30:08] Art Bell:  
-Volcanoes and
+There's volcanic eruptions and earthquakes and typhoons.
 
 [02:30:09] Caller 5:  
-Eruptions and earthquakes and
+And yet that, and that particular- That particular anarchy is caused by An himself. And-
 
-[02:30:10] Matthew Alper:  
-Typhoons.
-
-[02:30:12] Caller 5:  
-That particular anarchy is caused by An himself. And do we create typhoons?
+[02:30:17] Matthew Alper:  
+Do we create typhoons?
 
 [02:30:19] Caller 5:  
 No.
@@ -2009,13 +2015,22 @@ Means that it is ordered.
 All right. So you could say all chaos is order too. I mean, now we're just playing semantics.
 
 [02:30:57] Art Bell:  
-Yeah, we are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, "Look, you manage to live for another 30 or 40 years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
+Yeah, we are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz,
 
-[02:31:21] Unknown Speaker 3:  
+[02:31:07] Matthew Alper:  
 Mm-hmm.
 
-[02:31:22] Art Bell:  
-I agree. So, if that should occur, then where is the order in death? Just a thought. Wildcard line. You're on the air with Matthew Alper. Hello.
+[02:31:07] Art Bell:  
+And he said, "Look, you manage to live for another 30 or 40 years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
+
+[02:31:21] Matthew Alper:  
+Mm-hmm.
+
+[02:31:22] Caller 5:  
+I agree.
+
+[02:31:23] Art Bell:  
+So, if that should occur, then where is the order in death? Just a thought. Wildcard line. You're on the air with Matthew Alper. Hello.
 
 [02:31:34] Caller 6:  
 Yes. Hello. Am I on?
@@ -2068,8 +2083,8 @@ What I'm saying is that why is it not possible, caller, that all of the things t
 [02:37:47] Caller 6:  
 Well, you know, then I would argue then that if evolution is true, if biological evolution is true,
 
-[02:37:53] Unknown Speaker 3:  
-Yes,
+[02:37:53] Art Bell:  
+Yes.
 
 [02:37:54] Caller 6:  
 Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? 100 years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any sense.
