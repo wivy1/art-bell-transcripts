@@ -663,7 +663,13 @@ Sure, sure, sure.
 Right.
 
 [00:39:11] Richard C. Hoagland:  
-Stored in the National Archive, the NASA Archive, the National Space Science Data Center-that's what the NSSDC stands for. Yes. And when you click on the full image, because when you go to these thumbnails on the image page, you click on them again and it takes you to the full.
+Stored in the National Archive, the NASA Archive, the National Space Science Data Center-that's what the NSSDC stands for.
+
+[00:39:19] Art Bell:  
+Yes.
+
+[00:39:19] Richard C. Hoagland:  
+And when you click on the full image, because when you go to these thumbnails on the image page, you click on them again and it takes you to the full.
 
 [00:39:26] Art Bell:  
 Yeah. Don't worry. I've got the full image.

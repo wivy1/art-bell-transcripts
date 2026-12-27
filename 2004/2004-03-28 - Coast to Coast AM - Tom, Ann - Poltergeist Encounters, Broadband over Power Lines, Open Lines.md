@@ -1652,7 +1652,25 @@ And I grew up in Southern California, a little town called Lomita.
 Oh yes.
 
 [01:36:28] Caller 12 (Chuck):  
-And I was in about the fourth or fifth grade, and it was about October. We had a new student come in. Right away, the other kids didn't like her. And we were out at recess, and a bunch of kids, mostly boys, were even running up and hitting her. Well, I couldn't go for that. I got right in front of them. I was kind of a quiet kid, you know. So I got anyway. I got right in front of them and I stopped them. I told them, "Anybody tries to hurt her, is going to have to answer to me." Now the problem was that she's just a little bit different. She had six fingers on her both hands and both feet. Yep. And one of the teachers.
+And I was in about the fourth or fifth grade, and it was about October. We had a new student come in. Right away, the other kids didn't like her. And we were out at recess, and a bunch of kids, mostly boys, were even running up and hitting her. Well, I couldn't go for that. I got right in front of them. I was kind of a quiet kid, you know. So I got anyway. I got right in front of them and I stopped them. I told them, "Anybody tries to hurt her, is going to have to answer to me." Now the problem was that she's just a little bit different. She had six fingers on her
+
+[01:37:10] Art Bell:  
+Ah.
+
+[01:37:10] Caller 12 (Chuck):  
+both hands and her
+
+[01:37:11] Art Bell:  
+Six fingers.
+
+[01:37:12] Caller 12 (Chuck):  
+both feet.
+
+[01:37:12] Art Bell:  
+Yep.
+
+[01:37:13] Caller 12 (Chuck):  
+And one of the teachers-
 
 [01:37:16] Art Bell:  
 May I ask a question?
@@ -3060,16 +3078,34 @@ Hey, Greg.
 Hey, you know, one thing a previous caller mentioned that about gaining knowledge from Coast to Coast, and you also get repressed memories. And just one example would be the old hag. You know, I always thought that was unique. You know, in me that I experienced that when I was a young child, but it has happened to zillions. So, but one show you had a few years back, and when I first turned it on, I thought, "Well, that's a crock," and then it started to hit me, and I started to remember things. I was on Feral Humans. Do you remember that far back?
 
 [02:48:28] Art Bell:  
-Feral Humans. Yes, I of course I remember. What an incredible program! Yeah. On that, I believe it was a lady who was recovered and had been living a feral life all her life.
+Feral Humans. Yes, I of course I remember.
+
+[02:48:31] Caller 33 (Greg):  
+Was about five-
+
+[02:48:32] Art Bell:  
+What an incredible program!
+
+[02:48:34] Caller 33 (Greg):  
+Yeah.
+
+[02:48:34] Art Bell:  
+On that, I believe it was a lady who was recovered and had been living a feral life all her life.
 
 [02:48:43] Caller 33 (Greg):  
-Okay. Well, you know, when I first listened to that, I thought, "Boy, that's a crock." Maybe out in the middle of the Philippines or in the middle of Borneo or something, there's a feral human that was raised. No, no, no. I think I encountered one a few years, about 1970 or so.
+Okay. Well, you know, when I first listened to that, I thought, "Boy, that's a crock." Maybe out in the middle of the Philippines or in the middle of Borneo or something, there's a feral human that was raised, but
+
+[02:48:51] Art Bell:  
+No, no, no. It was a-
+
+[02:48:52] Caller 33 (Greg):  
+I think I encountered one a few years, about 1970 or so.
 
 [02:48:55] Art Bell:  
 It was a true story, sir.
 
 [02:48:57] Caller 33 (Greg):  
-Yeah. Well, this was. Oh, really? The woman you could actually found it. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I missed parts of your show, but
+Yeah. Well, this was. Oh, really? The woman you could actually found her. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I missed parts of your show, but
 
 [02:49:07] Art Bell:  
 There was a- okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story.
