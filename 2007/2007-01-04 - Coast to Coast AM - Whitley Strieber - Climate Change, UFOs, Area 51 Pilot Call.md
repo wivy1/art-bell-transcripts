@@ -233,10 +233,16 @@ A lot of desert.
 You're liable to get yourself killed.
 
 [00:27:22] Caller 3 (Jimmy Joe) (recording):  
-I'm sorry, sir. You have to speak the loud. I cranked this engine all the way up here. I hope
+I'm sorry, sir. You have to speak the loud. I cranked this engine all the way up here. I hope-
 
 [00:27:26] Art Bell (recording):  
-I said. I said you're liable to get yourself killed.
+I said-
+
+[00:27:27] Caller 3 (Jimmy Joe) (recording):  
+pressure is-
+
+[00:27:28] Art Bell (recording):  
+I said you're liable to get yourself killed.
 
 [00:27:30] Caller 3 (Jimmy Joe) (recording):  
 Well, we'll get up there in a few minutes, John. We're just going to see what's going to happen because this is a... I've got red crosses painted on this baby, and I got "Hospital" on it. See, and maybe they're going to think that I'm on some kind of a mercy flight, and I'm just off course, and I've got the radios cut off. So you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six, five, sixty-eight hundred feet.
@@ -293,7 +299,7 @@ I got this thing down here by a thousand feet. I've been planning this thing now
 I wouldn't be surprised. You're making a mistake.
 
 [00:30:59] Caller 3 (Jimmy Joe) (recording):  
-Somebody down there. He's got some afterburners on because I can see him. He's about 5 miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a. on here. I got. I gotta make this turn.
+Somebody down there. He's got some afterburners on because I can see him. He's about 5 miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a- Hold on here, I got- I gotta make this turn.
 
 [00:31:34] Art Bell (recording):  
 All right.
@@ -308,10 +314,10 @@ I wouldn't be surprised.
 Oh, he's gonna be up here right directly because he's in F-16. Sure as hell, he's coming to hold on here.
 
 [00:31:46] Art Bell (recording):  
-I would advise you to turn your.
+I would advise you to turn your-
 
 [00:31:49] Caller 3 (Jimmy Joe) (recording):  
-Wait, we get the.
+Wait, we can do this.
 
 [00:31:50] Art Bell (recording):  
 I would advise you to turn on your radio.
@@ -701,25 +707,49 @@ In November, Seattle had nearly 16 inches of rain, surpassing a record that it h
 Right.
 
 [01:26:37] Whitley Strieber:  
-Unbelievable thunderstorms hit St. Louis and hit all different areas of the country, especially in odd seasons. All during 2006, it could be. It's probably going to be the second warmest year on record, and the first 11 months of 2006 were the second warmest, I think, on record since, and and the you know the thing is, all the warmest years on record are since 2000. In other words, they're all in the in in in just in the in they're all recent years, and right now, like in New York, and they have had a very warm winter up there, and yet you go out to Colorado and you wouldn't know it, you would not
+Unbelievable thunderstorms hit St. Louis and hit all different areas of the country, especially in odd seasons. All during 2006, it could be. It's probably going to be the second warmest year on record, and the first 11 months of 2006 were the second warmest, I think, on record since, and and the you know the thing is, all the warmest years on record are since 2000. In other words, they're all in the in in in just in the in they're all recent years, and right now, like in New York, and they have had a very warm winter up there, and yet you go out to Colorado and you wouldn't know it.
+
+[01:27:28] Art Bell:  
+That's right.
+
+[01:27:29] Whitley Strieber:  
+You would not know it.
 
 [01:27:30] Art Bell:  
-Know it. Now here's something I'm worried about, Whitley, and I know you're not a forecaster, and you have no way of knowing which way this totally mixed up system is going to go. Nobody knows; it's chaos. But I'm here in the desert, and as you know, in the summer near Death Valley, our temperatures well, they can hover between one fifteen and one twenty at its worst. Now, there wouldn't be a whole lot of change that would be required in an upward movement, kind of way, Whitley, to make this area uninhabitable for human beings.
+Now here's something I'm worried about, Whitley, and I know you're not a forecaster, and you have no way of knowing which way this totally mixed up system is going to go. Nobody knows; it's chaos. But I'm here in the desert, and as you know, in the summer near Death Valley, our temperatures well, they can hover between one fifteen and one twenty at its worst. Now, there wouldn't be a whole lot of change that would be required in an upward movement, kind of way, Whitley, to make this area uninhabitable for human beings.
 
 [01:28:12] Whitley Strieber:  
-That's right. That's absolutely correct. And you can have a situation that can develop in in. I think, Art, that it's actually a little farther south of you. I think that the places to be worried about are more like Tucson and Phoenix because they are, or if you want to be really concerned, Central India has a couple of times in the past few years approached the 130 mark, which is where the human 127, 130, where the human body becomes unable to process the heat.
+That's right. That's absolutely correct. And you can have a situation that can develop in in. I think, Art, that it's actually a little farther south of you. I think that the places to be worried about are more like Tucson and Phoenix because they are, or if you want to be really concerned, Central India has a couple of times in the past few years approached the 130 mark, which is
+
+[01:28:43] Art Bell:  
+Mm-hmm.
+
+[01:28:43] Whitley Strieber:  
+where the human 127, 130, where the human body becomes unable to process the heat.
 
 [01:28:51] Art Bell:  
 Right.
 
 [01:28:52] Whitley Strieber:  
-And the the and of course, if you get much above 120, as you probably know, air conditioning begins to not work and right begins to fail, and you know it keeps the temperature down 20 or 30 degrees below what it is outside, so it's 95 inside. It's not
+And the the and of course, if you get much above 120, as you probably know, air conditioning begins to not work and-
+
+[01:29:01] Art Bell:  
+Right.
+
+[01:29:02] Whitley Strieber:  
+begins to fail, and you know it keeps the temperature down 20 or 30 degrees below what it is outside, so it's 95 inside. It's not-
 
 [01:29:12] Art Bell:  
-That's
+That's right.
 
 [01:29:12] Whitley Strieber:  
-Not helping a lot. Anyway, at those temperatures, the human body becomes unable to. A normal human being can't, can't body can't deal with heat. It's not built to, and people begin to die of heat stroke even sitting still and not moving in the shade.
+It's not helping a lot.
+
+[01:29:14] Art Bell:  
+That's right.
+
+[01:29:16] Whitley Strieber:  
+Anyway, at those temperatures, the human body becomes unable to. A normal human being can't, can't body can't deal with heat. It's not built to, and people begin to die of heat stroke even sitting still and not moving in the shade.
 
 [01:29:31] Art Bell:  
 Right,
@@ -1100,7 +1130,19 @@ Well, I. It's true that I do have the problem of being a little bit optimistic b
 I don't disagree with that. I'm not suggesting that the world is about to be wiped out. I'm just saying these changes are coming. Correction: these changes are occurring now, and I don't believe, and I do not believe, we can stop it.
 
 [02:21:28] Whitley Strieber:  
-Well, I agree with you there, and and I guess my optimism comes from I'm really we're talking I'm talking about our ability to cope with them. We can reduce our carbon dioxide emissions quite easily. Yes, the fact the big lie that we can't do that is the lack of leadership has been unfortunate because if you, and as I say, if you go on Unknown Country and you go to the Quick Watch and you just scroll down, there's a list of things that you could do. That if, as I said, if 100 million people did them, it would change completely change the whole carbon dioxide profile of the atmosphere inside of 10 years. And a lack of leadership is why that doesn't happen. It's not; they're not even hard. But that's going to change. The art's right. You're right. It has changed the larger picture. It's too late for things like the Gulf Stream. That is going to happen. Whatever its consequences are, we don't know, but it is going to happen. The fundamental way the ocean currents work now is going to change, and it's going to change probably in our lifetimes, and could be really any time. And we're going to live with the consequences of that, whatever they may be.
+Well, I agree with you there, and and I guess my optimism comes from I'm really we're talking I'm talking about our ability to cope with them. We can reduce our carbon dioxide emissions quite easily.
+
+[02:21:43] Art Bell:  
+Yes.
+
+[02:21:43] Whitley Strieber:  
+The fact the big lie that we can't do that is the lack of leadership has been unfortunate because if you, and as I say, if you go on Unknown Country and you go to the Quick Watch and you just scroll down, there's a list of things that you could do. That if, as I said, if 100 million people did them, it would change completely change the whole carbon dioxide profile of the atmosphere inside of 10 years. And a lack of leadership is why that doesn't happen.
+
+[02:22:12] Art Bell:  
+Mm.
+
+[02:22:13] Whitley Strieber:  
+It's not; they're not even hard. But that's going to change the- Art's right. You're right. It has changed the larger picture. It's too late for things like the Gulf Stream. That is going to happen. Whatever its consequences are, we don't know, but it is going to happen. The fundamental way the ocean currents work now is going to change, and it's going to change probably in our lifetimes, and could be really any time. And we're going to live with the consequences of that, whatever they may be.
 
 [02:22:50] Art Bell:  
 West of the Rockies, you're on from Anchorage, Alaska. Cat with Whitley.
