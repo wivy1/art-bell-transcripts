@@ -228,16 +228,22 @@ Hey, hey. So you're putting words in my mouth. Is that what you're doing?
 No, I'm kidding. I know that you're not a real UFO kind of guy. So,
 
 [00:28:08] Neil deGrasse Tyson:  
-Well, I don't know that I have a position on anything. I just you know if I'm just thinking that if they were to visit us, we wouldn't require somebody's eyewitness testimony. You'd have way better evidence than that. And so, want to keep looking for them? Go ahead. I'm not going to stop you. But I have judged what people see to be so low a likelihood of them being real as to not trigger any interest in me at all. But I'm glad some people are because one day you'll find one and then you won't need no one will have to believe what you say because you'll be walking down the street towing a flying saucer for everyone to investigate and then we're done and then you were right all along but now you have actual material evidence.
+Well, I don't know that I have a position on anything. I just you know if I'm just thinking that if they were to visit us, we wouldn't require somebody's eyewitness testimony. You'd have way better evidence than that. And so, want to keep looking for them? Go ahead. I'm not going to stop you. But I have judged what people see to be so low a likelihood of them being real as to not trigger any interest in me at all.
+
+[00:28:37] Art Bell:  
+Mm.
+
+[00:28:38] Neil deGrasse Tyson:  
+But I'm glad some people are because one day you'll find one and then you won't need no one will have to believe what you say because you'll be walking down the street towing a flying saucer for everyone to investigate and then we're done and then you were right all along but now you have actual material evidence.
 
 [00:28:55] Art Bell:  
-If I get to actually tow a UFO, then probably I'm going to claim it.
+If I get to actually tow a UFO, then probably I'm going to claim the-
 
 [00:28:59] Neil deGrasse Tyson:  
-Maybe a little one.
+Maybe a little one. Okay.
 
 [00:29:00] Art Bell:  
-Okay, better technology.
+The better technology.
 
 [00:29:01] Neil deGrasse Tyson:  
 Maybe somebody's truck. We got trucks towing all kinds of stuff. I bet we can find one. My favorite scene in the movie Independence Day was when the alien sort of crashes in the desert and Will Smith pops the hatch, punches the alien in the face, and "Welcome to Earth."

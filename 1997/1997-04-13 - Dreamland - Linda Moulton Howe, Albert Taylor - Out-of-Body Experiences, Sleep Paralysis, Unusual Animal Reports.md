@@ -664,13 +664,25 @@ All right. Let us ask about a little test here.
 Mm hmm.
 
 [01:10:07] Art Bell:  
-If what you're saying is correct, and if a person actually can separate their soul or whatever we are, and go someplace, then we should be able to go someplace and see something and come back. Yes. And have it confirmed later.
+If what you're saying is correct, and if a person actually can separate their soul or whatever we are, and go someplace, then we should be able to go someplace and see something and come back.
+
+[01:10:20] Albert Taylor:  
+Yes.
+
+[01:10:20] Art Bell:  
+And have it confirmed later.
 
 [01:10:22] Albert Taylor:  
 Yes. Definitely.
 
 [01:10:24] Art Bell:  
-All right. Tell tell me of when you have done that.
+All right. Tell-
+
+[01:10:24] Albert Taylor:  
+Definitely.
+
+[01:10:24] Art Bell:  
+Tell me of when you have done that.
 
 [01:10:27] Albert Taylor:  
 Well, was in the book when I talked about going to see Doctor H,
@@ -679,16 +691,34 @@ Well, was in the book when I talked about going to see Doctor H,
 Yes,
 
 [01:10:31] Albert Taylor:  
-I had no idea that I knew she was married, but I had no idea that her and her husband slept in separate beds. I also had no idea that she slept with a heating pad wrapped around her leg. Really? When I came back to the yeah, I thought it was a cast or something because you don't perceive things exactly. I mean, you see images, but if you start thinking and trying to guess what it is, you'll see whatever you want.
+I had no idea that I knew she was married, but I had no idea that her and her husband slept in separate beds. I also had no idea that she slept with a heating pad wrapped around her leg.
+
+[01:10:43] Art Bell:  
+Really?
+
+[01:10:43] Albert Taylor:  
+When I came back to the- yeah, I thought it was a cast or something because you don't perceive things exactly. I mean, you see images, but if you start thinking and trying to guess what it is, you'll see whatever you want.
 
 [01:10:53] Art Bell:  
-So you're telling me that when you got back, you went to see your doctor, the one who had examined you and everything.
+So you're telling me that when you got back, you went to see your doctor,
+
+[01:10:57] Albert Taylor:  
+Mm-hmm.
+
+[01:10:58] Art Bell:  
+The one who had examined you and everything.
 
 [01:10:59] Albert Taylor:  
 No, it wasn't. No, not that doctor. It was more of the metaphysical teacher. The one
 
 [01:11:03] Art Bell:  
-Who had it. Sorry, Doctor H. Fine. And you said to Doctor H, "Do you sleep in a separate bed from your husband?" Doctor H probably got a red face and said, "Yep."
+Who had it. Sorry, Doctor H. Fine. And you said to Doctor H, "Do you sleep in a separate bed from your husband?" Doctor H probably
+
+[01:11:11] Albert Taylor:  
+Yes.
+
+[01:11:11] Art Bell:  
+Got a red face and said, "Yep."
 
 [01:11:13] Albert Taylor:  
 Yes, exactly. She said, "How did you know that?" And I said, "I know what I said was you know I wasn't aware that you and your husband sleep on two separate sides of the bed. I mean, two different beds, and he's way on the other side of the room." And she said, "That's exactly right." And I said, "You know what? I thought there was something wrong with your leg. You had something on your leg." And she said, "It was a heating pad that she wears." Now, and I've done it's not just that occasion. I've gone to other people's houses and described not only the living room and that one friend had a chandelier that I'd never been there physically. I also went into the back bedroom and described what it looked like out the window.
@@ -696,8 +726,23 @@ Yes, exactly. She said, "How did you know that?" And I said, "I know what I said
 [01:11:49] Art Bell:  
 All right, another question.
 
+[01:11:51] Albert Taylor:  
+Mm-hmm.
+
 [01:11:51] Art Bell:  
-When you're traveling out of your body, you're able, obviously, you've told us to observe things and people and places and things. But you also said you can go through walls, correct? You just pass right through them,
+When you're traveling out of your body,
+
+[01:11:53] Albert Taylor:  
+Mm-hmm.
+
+[01:11:55] Art Bell:  
+You're able, obviously, you've told us to observe things and people and places and things. But you also said you can go through walls, correct?
+
+[01:12:04] Albert Taylor:  
+Mm-hmm.
+
+[01:12:04] Art Bell:  
+You just pass right through them?
 
 [01:12:06] Albert Taylor:  
 Right?

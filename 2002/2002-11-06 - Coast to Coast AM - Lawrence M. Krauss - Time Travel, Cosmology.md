@@ -1427,7 +1427,13 @@ Yes.
 But of course, that's not true at all. We're just a branch, and what's next? Well, we'll affect it ourselves, and we. Yeah. I actually expect if I when I think of the science fiction future that we will combine self-aware computers with biology to make new life forms.
 
 [02:19:41] Art Bell:  
-Didn't we just succeed? I think it was IBM that succeeded in teleporting a bit of light from here to there. So then did they really do that?
+Didn't we just succeed? I think it was IBM that succeeded in teleporting a bit of light from here to there.
+
+[02:19:50] Lawrence M. Krauss:  
+Uh huh.
+
+[02:19:51] Art Bell:  
+So then did they really do that?
 
 [02:19:56] Lawrence M. Krauss:  
 Well, yes.

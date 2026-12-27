@@ -2957,10 +2957,10 @@ All right. Have a good night.
 Do we need to hang on, or?
 
 [02:30:08] Art Bell:  
-No, don't hang on. You've done it already. Thank you.
+No, don't hang on. You've done it already. Thank you. See you.
 
 [02:30:11] Caller 52 (Jeff):  
-So, is it going to be? Is it going to be on the air?
+Is it going to be? Is it going to be on the air?
 
 [02:30:14] Art Bell:  
 What do you mean? Is it going to be on the air?

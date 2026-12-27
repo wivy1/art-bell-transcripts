@@ -3470,10 +3470,16 @@ I don't believe that. I'm just- I'm not a- I've never had anything that reinforc
 That's good. Let me see now. There's- speaking about mediums. Yeah, I'm just gonna- I was just doing some fundraising, and I happened to go by a business that it was a psychic reading business or something like that, fortune-telling business. And she wanted me to go back. She- I wasn't- she wasn't there when I was there. And I was wondering if it's legitimate to go to mediums to see the other side or something.
 
 [03:25:05] Dannion Brinkley:  
-Well, I mean, that's a matter of choice. Are there mediums who are capable of doing that? Absolutely. And do you have to be really careful? Absolutely. You know, this is a very- I'm trying to create one of the- I have a place on this website called "That Ain't Nothing," and it's just the way I talk.
+Well, I mean, that's a matter of choice. Are there mediums who are capable of doing that? Absolutely. And do you have to be really careful? Absolutely.
+
+[03:25:14] Art Bell:  
+Mm-hmm.
+
+[03:25:14] Dannion Brinkley:  
+You know, this is a very- I'm trying to create one of the- I have a place on this website called "That Ain't Nothing," and it's just the way I talk, but-
 
 [03:25:23] Art Bell:  
-But how do you discern?
+How do you discern?
 
 [03:25:25] Dannion Brinkley:  
 Oh, you can. I'm a great debunker, Art. I can watch them.

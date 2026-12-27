@@ -264,12 +264,24 @@ Yeah, just a little bit of an accent.
 Yeah.
 
 [00:34:53] Caller 3 (Tony):  
-The part of the country I'm from is known very well for its ghost stories and UFO sightings and things of that nature. Uh huh. On this particular night, me and a couple of my high school buddies decided we were going to go to this place that was reputed to be a haunted house up there and went inside and was messing around, you know, just goofing off, doing typical high school guy things.
+The part of the country I'm from is known very well for its ghost stories and UFO sightings and things of that nature.
+
+[00:35:01] Art Bell:  
+Uh huh.
+
+[00:35:03] Caller 3 (Tony):  
+On this particular night, me and a couple of my high school buddies decided we were going to go to this place that was reputed to be a haunted house.
+
+[00:35:14] Art Bell:  
+Hmm.
+
+[00:35:15] Caller 3 (Tony):  
+We went up there and went inside and was messing around, you know, just goofing off, doing typical high school guy things.
 
 [00:35:22] Art Bell:  
-You need not describe them. I recall.
+Oh. You need not describe them. I recall. Uh huh.
 
-[00:35:25] Caller 3 (Tony):  
+[00:35:27] Caller 3 (Tony):  
 So we went ahead, got pretty bored with that. Didn't see anything interesting, so we decided to leave. Well, the house was located out in the country. I guess about 6 or 7 miles from the town I lived in, and we started back into town. And there's a long stretch of road called Piper's Gap Road in that area.
 
 [00:35:47] Art Bell:  
