@@ -2045,19 +2045,19 @@ I was just going to respond to Charlie's comment about there not being tens of t
 Yes.
 
 [02:47:54] Caller 28:  
-Natural disaster. If he would check the World Almanac, he would find that in 1931 a flood in China took three million seven hundred thousand. Another flood in China took two hundred thousand. A cyclone in Bangladesh took three hundred thousand. That was in 1970.
+Natural disaster. If he would check the World Almanac, he would find that in 1931 a flood in China took 3,700,000. Another flood in China took 200,000. A cyclone in Bangladesh took 300,000. That was in 1970.
 
 [02:48:13] Art Bell:  
 Yes, there have been many, many natural disasters.
 
 [02:48:15] Caller 28:  
-In 1991, there was another one that took 139 thousand.
+In 1991, there was another one that took 139,000.
 
 [02:48:19] Art Bell:  
 Right.
 
 [02:48:19] Caller 28:  
-A couple of earthquakes. One in Japan in 1923 took two hundred thousand.
+A couple of earthquakes. One in Japan in 1923 took 200,000.
 
 [02:48:24] Art Bell:  
 These are all things worth noting, and because we are America, because we're a nice modern industrial nation, we should not think that we are immune to those kind of natural disasters.

@@ -1603,7 +1603,7 @@ Thank you.
 I am calling because of the latest tragedy. I just cried when what was a 250 million monarch butterflies perished in Mexico because a snowstorm was it?
 
 [02:20:35] Art Bell:  
-Yeah, I heard Barbara Simpson, I think it was over the weekend, make a little error there. She said 250 thousand. It was actually 250 million monarch butterflies.
+Yeah, I heard Barbara Simpson, I think it was over the weekend, make a little error there. She said 250,000. It was actually 250 million monarch butterflies.
 
 [02:20:45] Caller 17:  
 They were picking them up by handfuls.

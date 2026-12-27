@@ -1417,7 +1417,7 @@ I mean, literally, I can, I can, you know, my, I mean, I can make up stories and
 Most people can. It's called an imagination,
 
 [01:24:27] Caller 5:  
-Right? And daydreaming, but it's not audible in your head. I mean, it's audible 24 seven. It's just that if there's background noise, I can't really hear it, but it's there constantly. And I'd like to think I'm normal, but I just, you know, if anything else, just inspire one of your open-minded callers in your open lines to expound upon this, or expand, or whatever, because I'd like to think it's something that other people experience.
+Right? And daydreaming, but it's not audible in your head. I mean, it's audible 24/7. It's just that if there's background noise, I can't really hear it, but it's there constantly. And I'd like to think I'm normal, but I just, you know, if anything else, just inspire one of your open-minded callers in your open lines to expound upon this, or expand, or whatever, because I'd like to think it's something that other people experience.
 
 [01:24:51] Art Bell:  
 I heard sirens. I heard sirens.

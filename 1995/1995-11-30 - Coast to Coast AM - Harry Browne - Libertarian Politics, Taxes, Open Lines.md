@@ -290,7 +290,7 @@ Happen to happen to the stock market?
 No, happen generally economically. I assume the stock market at some point is going to come crashing down.
 
 [00:43:56] Harry Browne:  
-Well, I can tell you more about what has happened that people may not have recognized, and that is that through the first part of this century, all the way through 1972, the economy grew at a rate generally a real rate of about 4% a year, and that that averaged out even including the Great Depression and the war and all of these other periods, but since 1972, it has been just under 2% a year that the economy has grown and incomes have grown at a rate of 0.2 percent since 1972, whereas they were growing at a rate of about 2% a year for the first part of the century. The point is that we finally reached a level where government was so heavy that it was actually weighing down the economy and it actually made a difference. And unless we do something to turn this around and not just slow the growth of government but to actually reduce it, I said earlier that government is taking 47% of the national income in taxes. Unless we cut this down to 30% or 25% or 20% and keep working downward with it, we are going to see this growth continue to slow down until we actually have a negative situation in the United States, and we're going to see our incomes go down from year to year.
+Well, I can tell you more about what has happened that people may not have recognized, and that is that through the first part of this century, all the way through 1972, the economy grew at a rate generally a real rate of about 4% a year, and that that averaged out even including the Great Depression and the war and all of these other periods, but since 1972, it has been just under 2% a year that the economy has grown and incomes have grown at a rate of 0.2% since 1972, whereas they were growing at a rate of about 2% a year for the first part of the century. The point is that we finally reached a level where government was so heavy that it was actually weighing down the economy and it actually made a difference. And unless we do something to turn this around and not just slow the growth of government but to actually reduce it, I said earlier that government is taking 47% of the national income in taxes. Unless we cut this down to 30% or 25% or 20% and keep working downward with it, we are going to see this growth continue to slow down until we actually have a negative situation in the United States, and we're going to see our incomes go down from year to year.
 
 [00:45:08] Art Bell:  
 A devaluation is a actual devaluation in our currency a likely event.
@@ -1645,7 +1645,7 @@ I've been listening to you for a few years now, and finally got through. And I w
 Oh yes.
 
 [02:43:28] Caller 18 (Steve):  
-And that's exactly what I. One of the reasons why I was wanting to call you too. But anyways, I just want to first say that I agree with you on pretty much 99.9 percent of all your views, and the same thing with this libertarian business. I pretty much-I would consider myself between a conservative
+And that's exactly what I. One of the reasons why I was wanting to call you too. But anyways, I just want to first say that I agree with you on pretty much 99.9% of all your views, and the same thing with this libertarian business. I pretty much-I would consider myself between a conservative
 
 [02:43:52] Art Bell:  
 And a libertarian.
