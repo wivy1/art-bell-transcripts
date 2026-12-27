@@ -371,10 +371,10 @@ Alcor is a non profit foundation.
 Non profit. Do you, by any chance, have a website?
 
 [00:48:47] Brian Shock:  
-As matter of fact, we do. You can reach our website at `www.alcor.org`. That's `A-L-C-O-R.org`. We will get that up within minutes.
+As matter of fact, we do. You can reach our website at `www.alcor.org`. That's `A-L-C-O-R.org`.
 
 [00:48:58] Art Bell:  
-We get millions of visitors now, over 3 million since the first of the year to our website. So a lot of people are about to go see your website. What is up there?
+We will get that up within minutes. We get millions of visitors now, over 3 million since the first of the year to our website. So a lot of people are about to go see your website. What is up there?
 
 [00:49:10] Brian Shock:  
 Well, we do have quite a bit of information about our organization, what we do, what we have done. You can see profiles of our staff members. You can see details of our procedures. As a matter of fact, anything I could send you by mail is probably on the website in at least some form.
@@ -2339,7 +2339,7 @@ On Earth.
 On Earth. Well, certainly no, no, no human technology has ever produced absolute zero.
 
 [02:58:12] Art Bell:  
-All right, west of the Rockies, you're on the air with Brian Shock. Hi,
+Uh-huh. All right, west of the Rockies, you're on the air with Brian Shock. Hi.
 
 [02:58:15] Caller 24 (D Man):  
 How you doing, Art?
@@ -2348,16 +2348,28 @@ How you doing, Art?
 I'm doing fine.
 
 [02:58:17] Caller 24 (D Man):  
-Thank you very much for taking my phone call. This is the D Man in San Luis Obispo County, KPRL. Yes, sir. Question here, Brian. Did you guys learn anything from the woolly mammoth they found up in the Atlantic? That's the Antarctic, and the condition of the body that was the
+Thank you very much for taking my phone call. This is the D Man in San Luis Obispo County, KPRL.
+
+[02:58:25] Art Bell:  
+Yes, sir.
+
+[02:58:26] Caller 24 (D Man):  
+Question there, Brian. Did you guys learn anything from the woolly mammoths they found up in the Atlan- that's the Antarctic, and the condition of the body that was-
 
 [02:58:46] Art Bell:  
-Woolly mammoths that were frozen and found with vegetation. Yeah, all that,
+The woolly mammoths that were frozen and found with vegetation-
+
+[02:58:50] Caller 24 (D Man):  
+Yeah.
+
+[02:58:50] Art Bell:  
+And all that?
 
 [02:58:51] Caller 24 (D Man):  
-Yeah. And how much damage do you believe would happen to a body, let's say, 300 years out? Would there be a lot of well? Let's.
+Yeah. And how much damage do you believe would happen to a body, let's say, 300 years out? Would there be a lot of- Well, let's say-
 
 [02:59:04] Art Bell:  
-All right, this is a good question. In other words, as you go out from the moment of the cryogenic freezing, how much accumulation of damage is there? Can as the years go by? Can you comment on that?
+All right, this is a good question. In other words, as you go out from the moment of the cryogenic freezing, how much accumulation of damage is there as the years go by? Can you comment on that?
 
 [02:59:21] Brian Shock:  
 Well, yes. Actually, these are two separate questions. The sort of animals you find frozen in the Arctic are frozen at what we would consider to be relatively high temperatures. When you examine their tissue microscopically, you'll find that there is very little cellular definition, very few nuclei. That is almost no genetic material, at least not arranged as one would expect in regular tissue. So, although you may see something that looks like an animal, it's really there's not much there that could be alive. On the other hand, when something is frozen at the sort of temperatures we use, minus 320 degrees Fahrenheit, there is virtually no damage from the moment it reaches that temperature, or at least you wouldn't begin to see any sort of damage for several thousand years.

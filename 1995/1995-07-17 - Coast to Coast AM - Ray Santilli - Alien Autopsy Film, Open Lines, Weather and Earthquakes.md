@@ -1623,7 +1623,7 @@ I'm hooked on it. Been listening every night for about three months now. But one
 I frankly don't either. I- it's unimaginable to me. I mean, I was in the military, went through basic training. I can't imagine a gang member could make it through. But there you are.
 
 [01:39:02] Caller 22 (Wayne):  
-Also, I just I wonder about it because I just I think it would of be great to be you. Well, not to be you, but you know, I just kind of imagine you in your studio or whatever. You're there by yourself, and I was wondering if you could describe the area or what it's your surroundings there, you know, in your studio.
+Also, I just I wonder about you because I just I think it would probably be great to be you. Well, not to be you, but you know, I just kind of imagine you in your studio or whatever. You're there by yourself, and I was wondering if you could describe the area or what it's your surroundings there, you know, in your studio.
 
 [01:39:24] Art Bell:  
 Well, I do the show from a hammock, and I have two Tahitian girls who wave palms and keep me cool and comfortable, and bring me fruity cocktail drinks as I do the program.

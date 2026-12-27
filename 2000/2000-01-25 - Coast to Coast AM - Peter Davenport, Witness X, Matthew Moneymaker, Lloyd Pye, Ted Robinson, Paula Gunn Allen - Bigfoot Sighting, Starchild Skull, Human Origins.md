@@ -2116,7 +2116,13 @@ Well, I'm again I'm not turning my nose up at it. We when I decided when we were
 Huh. Uh-
 
 [02:40:56] Lloyd Pye:  
-We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they are if they're just done out of the pockets of ordinary people, that's been our philosophy philosophy from the beginning. And if the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And in as much as I'm moving off the project, maybe maybe it will be taken in a different direction, and maybe that'll-
+We were hoping to make it, and we are still hoping to make it a people's project, and have it be you know funded by the people for the people. They're the ones that I think will benefit by a positive result if we get a positive result. And I think it will be the results will be a lot less questionable if they're just done out of the pockets of ordinary people. That's been our philosophy from the beginning. And-
+
+[02:41:21] Art Bell:  
+Mm-hmm.
+
+[02:41:21] Lloyd Pye:  
+If the owners want to change now, certainly we've had a difficult time. I've had a difficult time keeping to that. And inasmuch as I'm moving off the project, maybe maybe it will be taken in a different direction, and maybe that'll-
 
 [02:41:34] Art Bell:  
 You're moving- wait a minute, hold it. You're moving off the project?
