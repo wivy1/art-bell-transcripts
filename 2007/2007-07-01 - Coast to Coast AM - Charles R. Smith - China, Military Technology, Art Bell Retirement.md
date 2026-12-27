@@ -992,10 +992,10 @@ Son of Blackbird. I like the name. All right, Charles, hold it right there, and 
 The process is known as isoluminescence. The original project, as a lot of most of this technology, dates back to World War II to a project called Yehudi. I know that sounds pretty strange, but yes, it was called Yehudi, run by the U.S. Navy. They discovered very quickly during the early portion of the Second World War that it was quite easy for German U-boats to dive and get away from our very slow patrol planes. Basically, the U-boat could spot them and dive and disappear long before the patrol plane could arrive on the scene. So what they experimented with was let's put an array of lights along the leading edge and the propeller hubs of the patrol bombers, and use a measuring device to give you the approximate background luminescence, and change those lights to match that background, and therefore mask the patrol bomber until it came right on top of the U-boat.
 
 [01:41:06] Art Bell:  
-Okay,
+Okay.
 
 [01:41:08] Charles R. Smith:  
-And it worked. Now, of course, this was early 1942. Yehudi was actually mounted on some B twenty four, better known as a PBY four, patrol bombers operating in the Atlantic Ocean, they were very successful. Of course, airborne radar made the play immediately after that, and Yehudi went away because with radar you could track a submarine from a much greater distance and sneak up on them at a different angle.
+And it worked. Now, of course, this was early 1942. Yehudi was actually mounted on some B-24, better known as a PBY-4, patrol bombers operating in the Atlantic Ocean. They were very successful. Of course, airborne radar made the play immediately after that, and Yehudi went away because with radar you could track a submarine from a much greater distance and sneak up on them at a different angle.
 
 [01:41:36] Art Bell:  
 Okay, what about now? I mean, this is a lot of years later. What do you know about the technology now?

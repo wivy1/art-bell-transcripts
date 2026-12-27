@@ -185,10 +185,7 @@ Well, I've heard similar theories. Some of them suggest that this power was used
 Well, this would explain a lot of things. It would explain if this pyramid, which is spotted one day and then is not spotted another, if this pyramid is literally flexing between dimensional spaces, and when it gets on this side of the dimensional line, if you will, it does seem to kick out a beam of energy. People before they actually vanish into the Bermuda Triangle seem to go insane. That's the first thing that occurs. These pilots begin singing Daisy into their headphones and start spinning around in a circle and eject for no particular reason, pointing directly to some kind of electromagnetic field that actually scrambles the human brain directly before these craft actually disappear. One other thing, and you will find this, and I think this is one of the most fascinating pieces of evidence that was reported on in the old Omni magazine. Discover magazine has done it a couple of times. I actually stumbled across an Apollo 11 photo that I thought looked very, very interesting. Has to do with the actual fate of Flight 19. And for those of anybody that's seen Close Encounters…
 
 [00:36:33] Art Bell:  
-A lot of people think Flight 19 was found.
-
-[00:36:35] Art Bell:  
-It was not, in fact, found. And you get a story like that, and it just doesn't go away. They did find some planes, but they later confirmed they were not. Repeat, not Flight 19.
+A lot of people think Flight 19 was found. It was not, in fact, found. And you get a story like that, and it just doesn't go away. They did find some planes, but they later confirmed they were not. Repeat, not Flight 19.
 
 [00:36:44] Sean David Morton:  
 Well, here's the theory. The theory is is that we have a photograph that comes from the original orbits of the Apollo 11 that was then analyzed by Omni magazine. Actually, the Spotlight, Omni magazine, Scientific American did stories on this because they found a chunk of ice in the upper atmosphere that was the exact size and shape of a Grumman A16 Avenger.
@@ -203,16 +200,16 @@ And this thing was actually floating in orbit around the planet.
 What?
 
 [00:37:13] Sean David Morton:  
-Photographed by Apollo 11, and the nose plate. It's very interesting because the nose cone itself. What I think I'm going to try to do is I've got it on video, and I'll see if I can actually use my video snappy thing to take pictures.
+Photographed by Apollo 11, and the nose plate. It's very interesting because the nose cone itself. What I think I'm going to try to do is I've got it on video, and I'll see if I can actually use my video snappy thing to take a picture of- send it to you.
 
 [00:37:25] Art Bell:  
 Holy smokes!
 
 [00:37:26] Sean David Morton:  
-Or find the old stories on it because they-
+Or find the old stories on it because they took this-
 
 [00:37:28] Art Bell:  
-No, no, be sure I've got this right. Block of ice in the shape of a Grumman orbiting the Earth.
+Now, let me be sure I've got this right. A block of ice in the shape of a Grumman orbiting the Earth?
 
 [00:37:35] Sean David Morton:  
 Correct.

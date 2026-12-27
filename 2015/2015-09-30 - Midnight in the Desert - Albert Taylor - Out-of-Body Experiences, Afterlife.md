@@ -104,28 +104,40 @@ Of course.
 We were thinking in 2001 we would have all those things. We didn't even come close. We're not even close to that now. We've made some mistakes. We've invested in. I love the shuttle, but we only we should not have invested in just the shuttle. We should have had more than one heavy lift vehicle during that process that we were developing at the same time. That way, we wouldn't be developing it now. The SLS is a heavy lift vehicle, but we would have had it a long time ago. It probably would have made it easier to build the space station also in its original configuration, which would have been able to build interplanetary vehicles in space in a big shed that we designed. So I'm tremendously disappointed. I think we're going to pick up speed and get going once Orion starts flying and all the other vehicles that some of the civilian stuff is doing and with people like Buzz Aldrin, which he's really pushing the Mars thing, which I think is so awesome. And all then and the latest discovery of water, water that is a huge incentive for us to go there. So I think we're going to make up for lost time. But yeah, it has been a huge disappointment.
 
 [00:13:23] Art Bell:  
-Actually, I am even more disappointed than that. I thought that by now we would be working on warp type drives, draw, and we and there are some out there trying to work on them. But I mean, to use the kind of rockets we've been using to get into low Earth orbit or to geosync or even to the moon is never really going to get us very far. Maybe it'll get us to Mars and back if those who go are lucky.
+Actually, I am even more disappointed than that. I thought that by now we would be working on warp-type drives. And we- and there are some out there trying to work on them.
+
+[00:13:37] Albert Taylor:  
+Right.
+
+[00:13:37] Art Bell:  
+But I mean, to use the kind of rockets we've been using to get into low Earth orbit or to geosync or even to the moon is never really going to get us very far. Maybe it'll get us to Mars and back if those who go are lucky.
 
 [00:13:55] Albert Taylor:  
-If you remember when we were when Neil Armstrong and on Apollo twelve and fourteen and
+But I- if you remember, you remember when we were- when Neil Armstrong and on- and Apollo 12 and 14 and-
 
 [00:14:02] Art Bell:  
 Of course.
 
 [00:14:03] Albert Taylor:  
-Landing on the moon.
+Were landing on the moon?
 
 [00:14:04] Art Bell:  
 Yes.
 
 [00:14:04] Albert Taylor:  
-Do you remember that during I think it was fourteen? Hardly anybody was watching it on, and even the major news carriers weren't carrying the actual walk.
+Do you remember that during, I think it was 14, hardly anybody was watching it on- and even the major news carriers weren't carrying the actual walk?
 
 [00:14:14] Art Bell:  
-I know. Everybody got bored.
+I know.
+
+[00:14:15] Albert Taylor:  
+So-
+
+[00:14:15] Art Bell:  
+Everybody got bored.
 
 [00:14:16] Albert Taylor:  
-All of this is, yeah, what drives all of this is enthusiasm, and sometimes our enthusiasm wanes when it becomes, you know, repetitive, like the shuttle launches. After a while, people weren't watching them until something happened, and then everybody was watching those first two launches, and then we went back to forgetting about it.
+What drives all of this is- yeah, what drives all of this is enthusiasm, and sometimes our enthusiasm wanes when it becomes, you know, repetitive, like the shuttle launches. After a while, people weren't watching them until something happened, and then everybody was watching those first two launches, and then we went back to forgetting about it.
 
 [00:14:34] Art Bell:  
 I know.
