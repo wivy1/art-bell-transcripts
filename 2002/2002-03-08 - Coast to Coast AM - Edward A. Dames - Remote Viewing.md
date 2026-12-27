@@ -1256,7 +1256,7 @@ Let's say you took out Diablo Canyon Nuclear Power Plant.
 Yep.
 
 [01:43:05] Edward A. Dames:  
-Which was... happened to be on a target list. That's 2 million people without power. That's scary because now you have shown you've terrorized two million people plus.
+Which was... happened to be on a target list. That's 2 million people without power. That's scary because now you have shown you've terrorized 2 million people plus.
 
 [01:43:14] Art Bell:  
 Sure.

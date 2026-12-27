@@ -983,7 +983,7 @@ No, or they wouldn't do it. So you know that's got to change, and it's got to do
 How many?
 
 [01:30:21] R. Scott Lemriel:  
-Six million.
+6 million.
 
 [01:30:23] Art Bell:  
 Yeah, I guess in a planet of almost seven billion, that might be true.

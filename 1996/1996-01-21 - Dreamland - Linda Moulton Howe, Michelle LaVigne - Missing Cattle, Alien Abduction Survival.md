@@ -254,7 +254,7 @@ All right. I remember how Peter Pan got out his window. How'd you get out? How d
 Well, generally there's usually a beam of light coming from the craft and I can't say that I remember this every single time I'm picked up, but I do remember it quite often. The craft is usually somewhere around the area. The beam of light that comes into the room attaches to the craft, and when you step into the beam of light, you just sort of float towards it, and you float relatively quickly. You pass through solid objects, and I know that's hard to believe, but you just pass right through walls and windows, and you appear in the craft, standing on a piece of the floor seems to close up underneath you.
 
 [00:22:19] Art Bell:  
-You know, you listen to Linda Moulton Howe, I'm sure, who was on the air prior to yourself.
+You know, you listen to Linda Howe, I'm sure, who was on the air prior to yourself.
 
 [00:22:26] Michelle LaVigne:  
 Right.

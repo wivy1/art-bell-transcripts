@@ -13,7 +13,13 @@ Yeah, Art. This past week, Sonoma State College in California announced on Natio
 On that list of ten important stories was Project HAARP, which I have reported about since last fall. HAARP is the government acronym for High Frequency Active Auroral Research Program, originally run as a joint program by the Navy and Air Force through Phillips Laboratory at Hanscom Air Force Base near Boston, Massachusetts. Its stated public goal is to create the world's most powerful ionospheric heater, which will beam power at the ionosphere for a variety of uses, including communications with submarines and aircraft, and 3D imaging of the North American continent to look for, quote, underground tunnels, structures, and shelters. All of this taking place from a site in Gakona, Alaska.
 
 [00:01:59] Art Bell:  
-Linda, let me interrupt just for a second. Yeah. Underground tunnels and shelters.
+Linda, let me interrupt just for a second.
+
+[00:02:00] Linda Moulton Howe:  
+Yeah.
+
+[00:02:01] Art Bell:  
+Underground tunnels and shelters.
 
 [00:02:05] Linda Moulton Howe:  
 Right. Well, the man I interviewed gets into this. And remember when I talked with Program Manager John Heckscher four months ago, he described this wording that was in the 1995 defense authorization budget in a Senate bill, in which Heckscher, the program manager for HAARP, explained to us that he had no congressional funding for 1995 without Pentagon approval from its counterproliferation division, which was supposed to embrace this idea of looking for underground tunnels, shelters, and structures. Because, as Heckscher said, someone had put that wording in the Senate defense authorization bill as being imperative to HAARP going forward, but he himself said he was not certain about what those words intended.
@@ -25,13 +31,19 @@ Nick Begich was born and raised in Alaska as the eldest son of the late Alaska C
 Today, he talked to me about the evolution of HAARP from its beginning in a company called Arco Power Technologies Inc., also known as APTI, to new ownership this month, April 1995, by the huge defense contractor named Raytheon, and this is Nick Begich.
 
 [00:04:42] Art Bell:  
-All right, that report now from Linda Moulton Howe. Eventually, here it comes.
+All right, that report now from Linda Howe. Eventually, here it comes.
 
 [00:04:54] Linda Moulton Howe:  
-I don't know why it's not.
+I don't know why it's not-
 
 [00:04:58] Art Bell:  
-It's not. It's not reporting.
+It's not-
+
+[00:04:58] Linda Moulton Howe:  
+Playing.
+
+[00:04:59] Art Bell:  
+It's not reporting.
 
 [00:05:00] Linda Moulton Howe:  
 Well, it should. That's strange. Just a minute. I mean, everything was playing before fine.
@@ -40,59 +52,81 @@ Well, it should. That's strange. Just a minute. I mean, everything was playing b
 How's the guy named Murphy? Knows all about this.
 
 [00:05:10] Linda Moulton Howe:  
-I don't know what's happened here.
+I don't know what's happened here. Is this? I don't know. Oh, okay, Art.
 
-[00:05:15] Unknown Speaker 1:  
-Is this?
+[00:05:20] Art Bell:  
+Okay.
 
-[00:05:17] Linda Moulton Howe:  
-I don't know. Oh, okay, Art. Okay.
+[00:05:21] Linda Moulton Howe:  
+Okay, here we go.
 
-[00:05:20] Nick Begich:  
-Okay, here we go. What originally occurred with, you know, with the HAARP technologies? First of all, APTI was formed in 1986, '85, '86, and it was formed around the ideas of Bernard Eastlund. What happened is Arco Atlantic Richfield Corporation formed the subsidiary basically to develop these patents, which are essentially a ground-based Star Wars system. The only way you can describe it.
+[00:05:23] Nick Begich (recording):  
+What originally occurred with, you know, with the HAARP technologies? First of all, APTI was formed in 1986, '85, '86, and it was formed around the ideas of Bernard Eastlund. What happened is Arco Atlantic Richfield Corporation formed the subsidiary basically to develop these patents, which are essentially a ground-based Star Wars system.
 
-[00:05:49] Linda Moulton Howe:  
+[00:05:47] Linda Moulton Howe (recording):  
+And-
+
+[00:05:47] Nick Begich (recording):  
+That's the only way you can describe it.
+
+[00:05:49] Linda Moulton Howe (recording):  
 And APTI stood for?
 
-[00:05:51] Nick Begich:  
-It stood for Arco Power Technologies Incorporated. Okay.
+[00:05:51] Nick Begich (recording):  
+It stood for Arco Power Technologies Incorporated.
 
-[00:05:56] Linda Moulton Howe:  
-And that was the lab that Heckscher at Hanscom Air Force Base and Phillips Laboratory, they were working in coordination with APTI on the development of HAARP?
+[00:05:55] Linda Moulton Howe (recording):  
+Okay.
 
-[00:06:08] Nick Begich:  
+[00:05:56] Nick Begich (recording):  
+And-
+
+[00:05:56] Linda Moulton Howe (recording):  
+That was the lab that Heckscher at Hanscom Air Force Base and Phillips Laboratory, they were working in coordination with APTI on the development of HAARP?
+
+[00:06:08] Nick Begich (recording):  
 Correct. And what happened is APTI was a nothing organization. The only thing they owned is a couple of government grants, 12 patents, and that's it. They never made a profit. And yet they come in and they show in the record that their annual sales, whatever that means, was five million a year.
 
-And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was $25 million, and a second phase estimated at $150 million. So how does a $5 million company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board. Which were the patents? Which were the patents?
+And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was $25 million, and a second phase estimated at $150 million. So how does a $5 million company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board.
 
-And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
+[00:07:00] Linda Moulton Howe (recording):  
+Which were the patents?
 
-[00:07:41] Linda Moulton Howe:  
+[00:07:01] Nick Begich (recording):  
+Which were the patents. And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
+
+[00:07:41] Linda Moulton Howe (recording):  
 And could you please explain E Systems?
 
-[00:07:44] Nick Begich:  
+[00:07:44] Nick Begich (recording):  
 E-Systems does $2.1 billion in annual sales. $1.8 billion, according to an article in the Washington Post in October of '94. 1.8 billion is for NSA, CIA, and military security organizations. Of that, 800 million are black projects, projects so secret, not even the Congress knows what they're for, but they're funding them. So E-Systems, and they were recently in February, were featured on 60 Minutes as one of these, you know, super secret, quiet companies that nobody hears anything about-that are huge amounts of taxpayer money being plowed into programs. I mean, the company was founded to provide CIA a vehicle to work work through to develop technologies, and they developed this huge, huge base to work from.
 
-And then what happened? April 3rd of this year, Raytheon, who at the time was 52 on the Fortune 500 list, a huge, huge military contractor, most of their profits derived from military contracts for missile systems, bought E-Systems out, lock, stock, and barrel for 41% over the currently traded market price on the stock. So essentially, they APTI, this little anomalous company, gets absorbed by this huge company, E-Systems, that gets absorbed by an even larger alligator, Raytheon, and now you've got APTI's measly 12 patents buried in the midst of thousands of patents and huge government projects. And yet, what does Raytheon gain by this? Is a huge, huge jump in technology here for weapons systems, for weapon systems, defense systems, based on those patents that APTI owns. Absolutely.
+And then what happened? April 3rd of this year, Raytheon, who at the time was 52 on the Fortune 500 list, a huge, huge military contractor, most of their profits derived from military contracts for missile systems, bought E-Systems out, lock, stock, and barrel for 41% over the currently traded market price on the stock. So essentially, they APTI, this little anomalous company, gets absorbed by this huge company, E-Systems, that gets absorbed by an even larger alligator, Raytheon, and now you've got APTI's measly 12 patents buried in the midst of thousands of patents and huge government projects. And yet, what does Raytheon gain by this? Is a huge, huge jump in technology here for weapons systems, for weapon systems, defense systems.
 
-[00:09:32] Linda Moulton Howe:  
+[00:09:28] Linda Moulton Howe (recording):  
+Based on those patents that APTI owns.
+
+[00:09:31] Nick Begich (recording):  
+Absolutely. And-
+
+[00:09:32] Linda Moulton Howe (recording):  
 And is he admitting that it is Tesla technology?
 
-[00:09:35] Nick Begich:  
+[00:09:35] Nick Begich (recording):  
 No, they are still denying that any of this is tied together. And when you measure their words in the various departments of the government against the words within the contract, and the technologies and the patents, there's no mistaking what this is. They can deny it all they want, but the facts speak for themselves. And anyone who reviews these patents will come to the same conclusion that we have: is this is not the kind of technology you want administered in the United States without oversight by independence to see what effects it might have on human beings who live here.
 
-[00:10:09] Linda Moulton Howe:  
+[00:10:09] Linda Moulton Howe (recording):  
 Why do they want to do 3D imaging of the northern hemisphere?
 
-[00:10:13] Nick Begich:  
+[00:10:13] Nick Begich (recording):  
 Well, there were, say, underground nuclear facilities in the Soviet Union, and we had a non-proliferation agreement with the Soviet Union, and we decided by mutual agreement that we would position hardware on the ground in the various countries under the agreement, and then using this broadcasting system, we would be able to detect any underground facilities, so that we would know where they were and if they were lying or anyone was cheating on these agreements.
 
 So, you know, or we could use it in a more localized area, like in Iraq right now, where the in fact, Heckscher brought this up in our interview with them. That wouldn't it be nice to be able to take this technology to Iraq and then find out where all these underground facilities are? And the answer, yeah, it probably would be nice to find out where, but maybe this isn't the way we want to do it because the spinoff effects of using this technology might be so dangerous that you know we might be hurting ourselves in doing that, and we might be hurting a lot of other people that are innocent.
 
-[00:11:13] Linda Moulton Howe:  
+[00:11:13] Linda Moulton Howe (recording):  
 But if it is applicable to things like the Middle East and finding underground structures where Saddam Hussein is hiding out, or others, why is it that counter proliferation in the Pentagon has not embraced HAARP so far to get funding going forward?
 
-[00:11:28] Nick Begich:  
+[00:11:28] Nick Begich (recording):  
 That's, you know, that's an interesting question, and I really, I can't fathom the answer. I mean, the only thing that I can think of is it's a big project. There's limited amounts of money, and perhaps something that they weren't brought in on from the beginning, and they may have some resistance to you know to spinning off a chunk of their money to some new technology that they really haven't been a part of developing.
 
 When Eastlund went after the technology and applied for the patent, originally it was declined, and he had to go in and prove that to the satisfaction of the patent examiner that it worked. And as soon as he proved it worked, the Office of Naval Research sealed it under a secrecy order for a year, while they played games with it, and then they released it, and then and then we have HAARP, and here we are.
@@ -567,7 +601,7 @@ There is generally fear around a great deal of these UFO sightings. There's disu
 [00:57:49] Art Bell:  
 That answers the question very well, indeed, Ted. Hold on, we're at the bottom of the hour. Ted Flynn is my guest. His book, The Thunder of Justice. If you'll get a piece of paper, we'll tell you how to get it in a moment.
 
-[00:58:22] Unknown Speaker 2 (recording):  
+[00:58:22] Unknown Speaker 1 (recording):  
 Here's Art Bell.
 
 [00:58:23] Art Bell:  

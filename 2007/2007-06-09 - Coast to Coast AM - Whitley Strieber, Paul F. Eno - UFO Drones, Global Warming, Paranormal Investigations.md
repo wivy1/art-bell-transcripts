@@ -224,10 +224,10 @@ It's going to be well. I think it's going to speed up even more because you can'
 How do you suppose the world, Whitley, will handle the loss of, for example, Bangladesh? Now, how many people are you? Probably don't know. I wonder how many people are in Bangladesh. Millions, right?
 
 [00:32:19] Whitley Strieber:  
-Millions. Yeah, it's. I think it might be eighty million.
+Millions. Yeah, it's. I think it might be 80 million.
 
 [00:32:23] Art Bell:  
-Eighty million. Eighty million people.
+80 million. 80 million people.
 
 [00:32:26] Whitley Strieber:  
 Yeah.

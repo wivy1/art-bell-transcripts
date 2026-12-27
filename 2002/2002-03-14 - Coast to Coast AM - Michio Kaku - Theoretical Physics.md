@@ -119,7 +119,7 @@ Hundreds of thousands, ultimately, of deaths. Correct.
 Perhaps millions of deaths. Millions. There are about 8 million people just in the New York City metropolitan area.
 
 [00:12:30] Art Bell:  
-Eight million. Some would die very slowly of poisoning, right?
+8 million. Some would die very slowly of poisoning, right?
 
 [00:12:33] Michio Kaku:  
 That's right. Instantly, perhaps hundreds of thousands would perish if a bomb of that size.

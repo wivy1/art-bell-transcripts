@@ -1685,7 +1685,7 @@ Well, I watched.
 And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now 300 million people in America, whatever the current figure is. It's a lot.
 
 [01:40:54] Richard C. Hoagland:  
-Yeah, it's coming up on three hundred million.
+Yeah, it's coming up on 300 million.
 
 [01:40:55] Art Bell:  
 Yeah. Okay. 10% of that would be a bunch, right? And they could accomplish a great deal in terms of turning things upside down, governments, religions, institutions.

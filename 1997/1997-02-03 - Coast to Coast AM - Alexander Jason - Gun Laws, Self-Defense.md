@@ -62,7 +62,7 @@ Oh, there's a lot of guns.
 I've got my own share. Yep. And I think people do not have very much of an understanding of when they may and when they may not use a gun. State to state now, in a lot of the western states, some eastern, even in Florida, you can take a short course and carry a concealed weapon. But even that aside, millions of guns. How many guns are in America?
 
 [00:08:13] Alexander Jason:  
-Oh, I think there's more than a hundred million. I don't know. No one, no one really knows, but there's at least 100 million guns sitting in homes,
+Oh, I think there's more than 100 million. I don't know. No one, no one really knows, but there's at least 100 million guns sitting in homes,
 
 [00:08:21] Art Bell:  
 And we have a lot of shootings in America. So I guess that keeps people like you very busy. But for the listeners of this program, I would like them to know when they can and when they can't use deadly force.

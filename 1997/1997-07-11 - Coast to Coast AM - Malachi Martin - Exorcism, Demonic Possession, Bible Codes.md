@@ -482,10 +482,10 @@ Sure, a minimal crowd, a minimal set of people. By minimal, what do I mean? Well
 Yes.
 
 [00:51:51] Malachi Martin:  
-I'm trying to make a proportion between the number I've known and the general population. I suppose about ten million.
+I'm trying to make a proportion between the number I've known and the general population. I suppose about 10 million.
 
 [00:52:06] Art Bell:  
-Ten million.
+10 million.
 
 [00:52:07] Malachi Martin:  
 If I am in my mind, I'm calculating the proportion of people I've been with in this whole field.

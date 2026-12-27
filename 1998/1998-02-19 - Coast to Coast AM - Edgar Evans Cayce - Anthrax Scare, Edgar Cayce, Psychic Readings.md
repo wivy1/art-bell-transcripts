@@ -101,7 +101,7 @@ Did diagnosis.
 He did diagnosis.
 
 [00:09:49] Art Bell:  
-Fourteen thousand of them, Edgar.
+14,000 of them, Edgar.
 
 [00:09:51] Edgar Evans Cayce:  
 Over 14,000. I think it's 14,470-something or something like that. There are copies of these readings at the Association for Research and Enlightenment in Virginia Beach, with the doctor's reports and the patient's reports. And of course, the people who didn't follow them didn't get any results. If people followed them halfway, they got halfway results. And if they followed them in detail, they got excellent results.
