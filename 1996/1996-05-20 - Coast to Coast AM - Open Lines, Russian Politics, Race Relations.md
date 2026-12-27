@@ -496,7 +496,7 @@ What they call 1100 aluminum in the industry. Now the size is 6 millimeters by 6
 Right.
 
 [00:48:44] Art Bell:  
-But guess what, it weighs one sixty. Now that's damn near double.
+But guess what, it weighs 160. Now that's damn near double.
 
 [00:48:51] Caller 10:  
 Right. I have a couple of theories. One of them is that if this aluminum is definitely from another world, it is quite possible that in this other world they have a different gravitational density, different atmospheric density, so that when they work with aluminum, when it's over there, everything works like it's supposed to. But when it comes over here, it weighs more because our gravity on Earth is more.
