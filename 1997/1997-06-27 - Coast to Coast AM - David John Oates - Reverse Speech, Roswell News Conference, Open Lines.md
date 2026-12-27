@@ -448,10 +448,10 @@ All right. Well, then let's get to it. Let's give them the best of NASA.
 Let's get right to it.
 
 [00:51:45] Art Bell:  
-Or the worst of NASA depending
+Or the worst of NASA, depending on ... you look at it.
 
-[00:51:46] David John Oates:  
-On your point of view. Okay, this is the one is from Ray Villard and he's talking about how they select the projects they're going to fund and he's particularly talking about Hub, Hubble in this case, but it's a general discussion of how they choose what they're going to do.
+[00:51:47] David John Oates:  
+Depending on your point of view. Okay, this is the one is from Ray Villard and he's talking about how they select the projects they're going to fund and he's particularly talking about Hub, Hubble in this case, but it's a general discussion of how they choose what they're going to do.
 
 [00:52:06] Ray Villard (recording):  
 The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
