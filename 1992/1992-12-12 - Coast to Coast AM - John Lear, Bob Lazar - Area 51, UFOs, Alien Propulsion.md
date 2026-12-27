@@ -4,7 +4,7 @@
 **Guests:** John Lear, Bob Lazar  
 **Topics:** Area 51, UFOs, Alien Propulsion
 
-[00:00:10] Unknown Speaker 1:  
+[00:00:10] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255. 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
 
 [00:01:50] Art Bell:  
@@ -890,7 +890,7 @@ Just an aviator, a naval aviator's question because I want to answer that.
 [01:25:33] Art Bell:  
 All right, all right. We'll get back to that one too. You're listening to the CBC and BRN radio networks in the nighttime again with John Lear. Back in a moment.
 
-[01:25:56] Unknown Speaker 2:  
+[01:25:56] Unknown Speaker 2 (recording):  
 KDWN Las Vegas.
 
 [01:29:25] Art Bell:  
@@ -997,9 +997,10 @@ Okay,
 [01:33:36] Art Bell:  
 Stay right there.
 
-[01:34:03] Unknown Speaker 1:  
+[01:34:03] Unknown Speaker 1 (recording):  
 Let me ask you, the business owner, would you like to advertise to over 750,000 people in the West per night? Would you like an audience that listens to the radio for information that ranks as number one in listener loyalty? That is growing every night as Coast to Coast AM with Art Bell is proving to be the best late-night talk show in America. Would you like to reach the consumer who, much like yourself, has many interests and requires goods and services from a variety of suppliers? Does your business search for the investor who follows world events as a prelude to investment? Coast to Coast AM with Art Bell gives the advertiser an opportunity to reach an audience that has the income and desire for the products that you offer. We get results with adults for our clients. For more information about building your business with the Chancellor Broadcasting Network, call 702-798-1798. Bring our listeners to your products or services. Call 702-798-1798 today. That's 702-798-1798.
 
+[01:35:14] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:35:22] Tim Sargent:  
@@ -1260,7 +1261,7 @@ No, I didn't hear about that. Oh well, apparently when Bob was at the test site,
 [01:53:18] Art Bell:  
 All right, we've got to hold it there, caller. John, we've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
 
-[01:53:38] Unknown Speaker 2:  
+[01:53:38] Unknown Speaker 2 (recording):  
 KDWN Las Vegas.
 
 [01:57:08] Art Bell:  
@@ -1721,7 +1722,7 @@ Sure.
 [02:29:22] Art Bell:  
 All right, stay right there.
 
-[02:29:26] Unknown Speaker 1:  
+[02:29:33] Unknown Speaker 1 (recording):  
 We invite you to participate on the Talk of the West.
 
 [02:29:36] Art Bell:  
@@ -1731,7 +1732,13 @@ And now back to John Lear and Bob Lazar, you're both back on the air again. Yes.
 Just like to say, it's really a privilege to be on with Bob. You know, he is my friend, but he does never goes on any of these interviews, and it's just really nice to have him on for once. To he doesn't back me up on everything, but he does back me up on the stuff that he saw.
 
 [02:30:07] Art Bell:  
-Well, let's try a question on you here. That's very nice compliment for Bob. If Bob Lazar did get the equipment or the technology, and ever did build a time machine, would you sit in it while he pulled the switch? You would. I think he would, Bob.
+Well, let's try a question on you here. That's very nice compliment for Bob. If Bob Lazar did get the equipment or the technology, and ever did build a time machine, would you sit in it while he pulled the switch?
+
+[02:30:19] John Lear:  
+Sure.
+
+[02:30:20] Art Bell:  
+You would? I think he would, Bob.
 
 [02:30:25] Bob Lazar:  
 No, it's strange. I've I get a lot of letters from people and there have been of quite a few people that really think that I have a time machine and I would really like to know how this got started. I mean there are people with honest requests wanting to know how much that I would charge them. They need to go back to the '50s to rescue their brother from being killed or something like that. And you know I really have to make it clear I really don't have a time machine and I don't possess the technology to make one either.
@@ -1888,7 +1895,7 @@ Well, I, to be honest with you, I don't know a whole lot about the super collide
 [02:41:31] Art Bell:  
 All right, I'm right on top of another break, and gee whiz, there's just not enough time to say goodbye. So I guess you'll have to stay there for a minute. Stand by, both of you. That's known as the one of the tricks of the trade. You're listening to the CBC and BRN network. Right back.
 
-[02:45:15] Unknown Speaker 2:  
+[02:42:01] Unknown Speaker 2 (recording):  
 KDWN Las Vegas.
 
 [02:45:27] Art Bell:  
@@ -1963,8 +1970,8 @@ Yes, I have that show on tape. It was really something, really something. All ri
 [02:50:11] Unknown Speaker 4:  
 If you own a gun or want to have the right to do so, your rights are under attack like never before. If you don't stand up for your rights today, I warn you, you won't have those rights tomorrow. That's why I urge if they need you to get a pencil, because in just a minute I'm going to give you a toll-free number to call so you can join the Citizens Committee for the Right to Keep and Bear Arms. As a member of the Citizens Committee, you receive a membership card, a monthly newsletter, plus legislative action alerts aimed at protecting your gun rights. Membership costs only $15, a small price to pay to protect your right to keep and bear arms. It's so important that you join today. If you call now, I'll make sure that you get the 168-page special edition of the Gun Rights Fact Book free. Call 1-800-452-9100. Join today. Call now and get your membership card, monthly newsletter, plus legislative action alert and free book. Membership is only $15. And remember, the call and book are free. 800-452-9100. You can use Visa or Mastercard. Call now. It's time to stand up and be counted. 1-800-452-9100.
 
-[02:51:08] Unknown Speaker 1:  
-From Jackie Gaughan's downtown. This is KDWN Las
+[02:51:08] Unknown Speaker 2 (recording):  
+From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [02:51:35] Art Bell:  
 Good morning again from Las Vegas. I'm Art Bell on the CBC and BRN radio networks. And John Lear and Bob Lazar, welcome back.
@@ -2273,7 +2280,7 @@ Oh, you had that one.
 
 Well darn. All right, think about it. Listen, folks. Bob, I'm only going to request that I have you for about seven more minutes if I can have you that long, and then we'll do the last hour with John. Bob, it's been such an honor. Both of you stand by for a second. And we'll do that, and we'll do this, and we'll get it all handled and be right back. You're listening to the CBC and BRN Radio Networks together in the nighttime from Las Vegas. I'm Art Bell with John Lear, Bob Lazar,
 
-[03:12:41] Unknown Speaker 2:  
+[03:12:41] Unknown Speaker 2 (recording):  
 KDWN Las Vegas.
 
 [03:14:01] Art Bell:  
@@ -2396,7 +2403,7 @@ Yeah, sure.
 [03:18:29] Art Bell:  
 You can do that? Good. I'm sure that some people are pretty hot to talk to you after all this. So stay right where you are. In fact, everybody, stay where you are. There is yet one more hour to go. You're listening to Coast to Coast AM on BRN and CBC radio networks.
 
-[03:18:45] Unknown Speaker 1:  
+[03:18:45] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255, 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214, 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
 
 [03:19:58] Art Bell:  
@@ -2765,7 +2772,7 @@ I've heard of some of our helicopters that are very, very quiet.
 [03:34:36] Art Bell:  
 All right, hold on right there, John. We're going to do another quick break. You're listening to the CBC and BRN radio networks in the nighttime.
 
-[03:34:55] Unknown Speaker 2:  
+[03:34:55] Unknown Speaker 2 (recording):  
 KDWN Las Vegas.
 
 [03:35:15] Art Bell:  
@@ -2872,9 +2879,10 @@ Thank you for
 [03:39:50] Art Bell:  
 Thank you so much. Thank you very much, John. Hold on, we'll be right back, and I will be back with the information about how to get a copy of the show in just a moment.
 
-[03:39:58] Unknown Speaker 1:  
+[03:39:58] Unknown Speaker 1 (recording):  
 Let me ask you, the business owner, would you like to advertise to over 750,000 people in the West per night? Would you like an audience that listens to the radio for information that ranks as number one in listener loyalty that is growing every night as Coast to Coast AM with Art Bell is proving to be the best late-night talk show in America? Would you like to reach the consumer who, much like yourself, has many interests and requires goods and services from a variety of suppliers? Does your business search for the investor who follows world events as a prelude to investment? Coast to Coast AM with Art Bell gives the advertiser an opportunity to reach an audience that has the income and desire for the products that you offer. We get results with adults for our clients. For more information about building your business with the Chancellor Broadcasting Network, call 702-798-1798. Bring our listeners to your products or services. Call 702-798-1798 today. That's 702-798-1798.
 
+[03:41:05] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [03:41:27] Art Bell:  
