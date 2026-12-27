@@ -908,10 +908,10 @@ All right, look. Well, seven minutes or something. Just rest, and we'll be back 
 Oh, my guest is Dannion Brinkley. It is a rare, rare opportunity indeed for you to speak to him. And the phones just about entirely. So, Dannion, thank you first of all for staying another hour.
 
 [01:35:33] Dannion Brinkley:  
-Thank you for having me on.
+Thank you for having me, Art. And-
 
 [01:35:34] Art Bell:  
-I squeezed pretty hard, but the
+I had to squeeze pretty hard, but, uh-
 
 [01:35:37] Dannion Brinkley:  
 And thank all those people for allowing me into their lives. And I also would recommend everybody. I mean, it's amazing. I love your sponsors. I would recommend everybody listening to pay attention to commodities. I mean, just for me, I'm not a financial advisor, and I'm not going to pretend to be one. But I would write for this kit. I would write for this kit. If everyone's out there listening, who thinks I have any sense at all? Look at commodities and be an expert in it. Because when paper doesn't have a value, when paper no longer has a value, where we live today, and the new money and the new currency is being issued, in our everyday lives-
