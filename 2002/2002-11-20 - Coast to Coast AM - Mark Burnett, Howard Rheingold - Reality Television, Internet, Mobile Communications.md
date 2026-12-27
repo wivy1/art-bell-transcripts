@@ -1581,7 +1581,13 @@ Well, you know, maybe they can do it in the back office, but they better not go 
 Okay. Wildcard line, you're on the air with Howard Rheingold. Hello.
 
 [02:24:12] Caller 2 (Larry):  
-Hi, all right. This is Larry in Fort Lauderdale.
+Hi, Art.
+
+[02:24:13] Art Bell:  
+Hi.
+
+[02:24:13] Caller 2 (Larry):  
+This is Larry in Fort Lauderdale.
 
 [02:24:14] Art Bell:  
 Yes, Larry.
@@ -1659,7 +1665,7 @@ Well, that's something, I suppose.
 Pervasive computing.
 
 [02:28:02] Art Bell:  
-East of the Rockies, you're on the air with Harold Rheingold. Hello.
+Yeah. East of the Rockies, you're on the air with Harold Rheingold. Hello.
 
 [02:28:05] Caller 3 (Bob):  
 Hi, Art.

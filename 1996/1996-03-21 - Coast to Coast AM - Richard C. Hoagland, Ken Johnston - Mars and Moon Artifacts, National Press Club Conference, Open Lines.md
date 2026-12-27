@@ -2570,10 +2570,10 @@ What the people do, they move closer to the fire.
 Well, or throw another log on the fire.
 
 [03:07:26] Caller 26:  
-Well, if you can't throw a log on the sun, you can't turn the sun up like a gas heater. So you have to move your civilization over to the closest next planet, which is the third planet from the
+Well, if you can't throw a log on the sun, you can't turn the sun up like a gas heater. So you have to move your civilization over to the closest next planet, which is the third planet from the sun.
 
 [03:07:37] Art Bell:  
-Sun. Yes, and so as the sun cooled, I get it, sir. Thank you. We just moved Earth's civilization on over, and what we're seeing on Mars is merely the remnant of where we were, where we are. Aloha, Art. This is under the famous last words category. By the way, I've got another one I want to add. My first famous last word statement. We're going to do this tomorrow night too. Famous last words. Let's see. It just can't possibly cannot jump species. Can't possibly jump species. Great last words. Other great last words. This one taken directly from a dentist's office. You may feel a little pressure. Or from our friend Dean in Hawaii. Madman Markham's famous last words. I'll just step into this ark. You have to have listened to the show for a while to get that one. Wildcard line. You're on the air. Hi.
+Yes, and so as the sun cooled, I get it, sir. Thank you. We just moved Earth's civilization on over, and what we're seeing on Mars is merely the remnant of where we were, where we are. Aloha, Art. This is under the famous last words category. By the way, I've got another one I want to add. My first famous last word statement. We're going to do this tomorrow night too. Famous last words. Let's see. It just can't possibly cannot jump species. Can't possibly jump species. Great last words. Other great last words. This one taken directly from a dentist's office. You may feel a little pressure. Or from our friend Dean in Kauai, in Hawaii. Madman Marcum's famous last words. I'll just step into this arc. You have to have listened to the show for a while to get that one. Wildcard line. You're on the air. Hi.
 
 [03:08:47] Caller 27 (Elizabeth):  
 Hi, Art. It's Elizabeth.

@@ -1868,13 +1868,13 @@ So, all I want to say to you is be careful. What's his name? Courtney Brown? Was
 Well, it might be, you know. You know, but I'm again, anybody of great interest, I will put on the air, and I'll let you guys decide for yourself whether he's a nutcase or you know credible.
 
 [03:27:44] Caller 12 (Dave):  
-But I say it in this sense. I'm sure, just like they've gone after many people, and I'm talking about the rogue elements of the government, have gone after many people. I am sure they would like to nail you. So I'm just saying, be careful. Steven Greer's got cancer. His assistants got cancer.
+But I say it in this sense. I'm sure, just like they've gone after many people, and I'm talking about the rogue elements of the government, have gone after many people. I am sure they would like to nail you. So I'm just saying, be careful. Steven Greer's got cancer. His assistant's got cancer.
 
 [03:28:03] Art Bell:  
 I know.
 
 [03:28:03] Caller 12 (Dave):  
-Carla Turner, who was connecting negative aliens with the military, got cancer. A congressman from New Mexico has got cancer.
+Karla Turner, who was connecting negative aliens with the military, got cancer. A congressman from New Mexico has got cancer.
 
 [03:28:15] Art Bell:  
 Bob Guccione's wife has cancer.
@@ -1886,7 +1886,13 @@ Yeah, but I'm talking about people that were giving him trouble. That guy from N
 Oh, now wait a minute.
 
 [03:28:22] Caller 12 (Dave):  
-Hold it. Slow up. Okay.
+Yeah.
+
+[03:28:22] Art Bell:  
+Hold it. Slow up.
+
+[03:28:23] Caller 12 (Dave):  
+Okay.
 
 [03:28:23] Art Bell:  
 Do you know what magazine Bob Guccione's wife published?

@@ -296,10 +296,16 @@ Right.
 But Kevin, is there any, in your opinion, legitimate footage of aliens?
 
 [00:20:50] Kevin Randle:  
-Oh, I think the alien autopsy film that Ray Santilli and the boys has probably a fake. They're operating as if they know something about the film and they don't want us to know, and and have do it done everything in their power to make sure that we don't get sufficient information about it to make any kind of a pronouncement. We also have to take a look at it from the point of view: is it's not incumbent upon us to prove that film a fake, but Ray Santelli should provide us with the information so that it can be authenticated. He's failed to do so. But there are some interesting things out there, some interesting photographs, some interesting things out there for us to take a look at.
+Oh, I think the alien autopsy film that Ray Santilli and the boys has is probably a fake. They're operating as if they know something about the film and they don't want us to know, and have done everything in their power to make sure that we don't get sufficient information about it to make any kind of a pronouncement. We also have to take a look at it from the point of view: is it's not incumbent upon us to prove that film a fake, but Ray Santilli should provide us with the information so that it can be authenticated. He's failed to do so. But there are some interesting things out there, some interesting photographs, some interesting things out there for us to take a look at.
 
 [00:21:37] Art Bell:  
-Oh, that's a non-committal answer. It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
+All right.
+
+[00:21:37] Kevin Randle:  
+How's that for a non-committal answer?
+
+[00:21:38] Art Bell:  
+It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
 
 [00:21:51] Kevin Randle:  
 Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.

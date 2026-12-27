@@ -3390,7 +3390,7 @@ Okay, great.
 All right.
 
 [02:35:23] Caller 16:  
-How did Richard Holcomb's little scenario go the other day?
+How did Richard Hoagland's little scenario go the other day?
 
 [02:35:26] Art Bell:  
 Do you know, I have not talked to Richard. My guess would be he's pooped. Usually, you are after you do something like that. And I'll talk to Richard sometime over the weekend. I'm sure.
