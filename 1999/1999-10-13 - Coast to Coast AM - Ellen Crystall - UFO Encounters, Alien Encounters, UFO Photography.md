@@ -646,7 +646,7 @@ We've started a campaign to open broader lines of communication with the public.
 But the American Lung Association says the action by the tobacco giant nothing more than a publicity stunt. This is USA Radio News.
 
 [00:50:32] Jason Walker:  
-A key endorsement for Vice President Al Gore. USA's Dale Courdier reports.
+A key endorsement for Vice President Al Gore. USA's Dale Cordier reports.
 
 [00:50:37] Dale Cordier (recording):  
 The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordier, USA Radio News, Los Angeles.
@@ -3252,7 +3252,7 @@ The Boulder Grand Jury has completed its work and will not return. No charges ha
 The National Highway Traffic Safety Administration says some side airbags can kill small children who are too close to them when the bags inflate. Warning comes after automakers are installing more airbags as either standard or optional equipment. This is USA Radio News.
 
 [03:50:31] Jason Walker:  
-Vice President Al Gore receiving a key endorsement from the AFL-CIO. The story from USA's Dale Courtiere.
+Vice President Al Gore receiving a key endorsement from the AFL-CIO. The story from USA's Dale Cordier.
 
 [03:50:38] Dale Cordier (recording):  
 The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordier, USA Radio News, Los Angeles.

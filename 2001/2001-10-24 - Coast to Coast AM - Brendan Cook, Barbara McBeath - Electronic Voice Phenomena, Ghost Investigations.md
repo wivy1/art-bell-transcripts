@@ -704,7 +704,7 @@ And he would have been all over the experiments that you carried out last week.
 Yeah, you're dead on the money. Thank you. Unfortunately, as is Terence. Dead, that is. Such a shame, such a waste, such a brilliant mind, and to the very end, Terence was absolutely brilliant. Rarely do you run into that kind of mind in life, you know. And when you do, you know you have met a great mind. That was Terence McKenna, a really great mind. East of the Rockies, you're on the air.
 
 [00:32:57] Caller 11 (Kathy):  
-Hi, all right, this is Kathy in Oklahoma City.
+Hi, Art, this is Kathy in Oklahoma City.
 
 [00:32:59] Art Bell:  
 Hello, Kathy.

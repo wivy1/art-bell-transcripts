@@ -3743,22 +3743,25 @@ Yeah, and I really believe the war is going to be all over oil because we still 
 I'm telling you right now, if I were in charge of the CIA, I would have them working on getting Iran and Iraq into another war.
 
 [02:37:36] Caller 47 (Italian Stallion):  
-Yeah, well, you can be thankful that we drive our four cylinders and get good gas mileage.
+Yeah, well, you can be thankful that we drive our four cylinders and get good gas mileage, so-
 
 [02:37:42] Art Bell:  
-So I've only got three cylinders.
+I've only got three cylinders.
 
 [02:37:43] Caller 47 (Italian Stallion):  
-Oh, you do, and that Geo-that's right-they get about 50 miles to the gallon at least.
+Oh, you do? And that Geo-that's right-they get about 50 miles to the gallon?
+
+[02:37:47] Art Bell:  
+At least.
 
 [02:37:48] Caller 47 (Italian Stallion):  
-Wow, that's great. Well, I'd keep that car then and not get a Cadillac or anything.
+Wow, that's great. Well, I'd keep that car then and not get a Cadillac or anything, so-
 
 [02:37:52] Art Bell:  
-So ah, that's my plan.
+Ah, that's my plan.
 
 [02:37:53] Caller 47 (Italian Stallion):  
-Okay, R, take care. Have a good one.
+Okay, Art, take care. Have a good one.
 
 [02:37:55] Art Bell:  
 See you later. I think that would be the ideal solution. I think they thought that at one time too. We are inevitably going to get into a conflict with Iran. The possibility that the terrorist bombing in Saudi Arabia, if it was foreign-sponsored, was probably sponsored by Iran, maybe Syria. Now, if we could get Syria. Iran, and Iraq into a war, then you'd really have something going, and they would all deplete each other's resources to the point where none of them would be a threat any longer, or one would conquer the other two, and then we'd really have a problem. First-time caller line slash paranoid line. You're on the air.

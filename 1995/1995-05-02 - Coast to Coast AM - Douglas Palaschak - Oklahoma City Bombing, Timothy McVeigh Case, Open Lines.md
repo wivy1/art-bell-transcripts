@@ -2787,19 +2787,31 @@ We will do that.
 I really needed to hear that that day because I was very depressed with the news.
 
 [02:53:22] Art Bell:  
-That that was the Madman Markham show.
+That was the Madman Marcum show.
 
 [02:53:24] Caller 48 (Dave):  
-Right. Exactly.
+Right. Exactly. Okay.
 
 [02:53:26] Art Bell:  
-Okay. It was classic, and yes, we will repeat it.
+Yeah. It was classic, and yes, we will repeat it.
 
 [02:53:30] Caller 48 (Dave):  
-Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and kind of felt helpless at what what the way you've described it.
+Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and kind of felt helpless at what what the way you've described it as-
 
 [02:53:55] Art Bell:  
-I just said to myself, I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need. Exactly. And and and the war is on. If it hasn't already begun, then it's about to.
+I just said to myself-
+
+[02:53:56] Caller 48 (Dave):  
+Two trains going together.
+
+[02:53:57] Art Bell:  
+I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need.
+
+[02:54:07] Caller 48 (Dave):  
+Exactly.
+
+[02:54:07] Art Bell:  
+And and and the war is on. If it hasn't already begun, then it's about to.
 
 [02:54:12] Caller 48 (Dave):  
 Yeah, you question their. I mean, the president's advisers and his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say aha, see.

@@ -2332,13 +2332,19 @@ Yeah, a pretty stunning program tonight. I'm not sure what quite to make of it a
 I understand how you feel because it it to believe it. You've got to stop. You've got to start disbelieving so much else.
 
 [02:47:44] Caller 12 (Vince):  
-It kind of you got to question just about anything you believe nowadays. Seems. Yeah. The whole thing is very stunning. You know, Art. I was wondering if you've talked to Stan Deyo recently from Australia.
+It kind of- you got to question just about anything you believe nowadays, it seems.
+
+[02:47:48] Art Bell:  
+Yeah. Yeah.
+
+[02:47:49] Caller 12 (Vince):  
+The whole thing is very stunning. You know, Art. I was wondering if you've talked to Stan Deyo recently from Australia.
 
 [02:47:56] Art Bell:  
 You know, somebody asked me that yesterday. His website has not updated for a while. I have not heard from him. I put out a call yesterday and said, "Stan, call my international line."
 
 [02:48:06] Caller 12 (Vince):  
-You know, I'm starting to be a little worried about Stan because I know I spoke to you about a month ago, and I mentioned Stan's name that I had heard a report on the short wave that Stan a Standale from Australia, and I don't know if it's the same Standale, but he was saying some. This Standale was making some very alarming statements about things that were going on in Australia, and that might transpire in America soon. And I don't want to get too specific.
+You know, I'm starting to be a little worried about Stan because I know I spoke to you about a month ago, and I mentioned Stan's name that I had heard a report on the short wave that Stan- a Stan Deyo from Australia, and I don't know if it's the same Stan Deyo, but he was saying some- this Stan Deyo was making some very alarming statements about things that were going on in Australia, and that might transpire in America soon. And I don't want to get too specific, but-
 
 [02:48:37] Art Bell:  
 Well, I haven't heard from him at all, so I can't comment.

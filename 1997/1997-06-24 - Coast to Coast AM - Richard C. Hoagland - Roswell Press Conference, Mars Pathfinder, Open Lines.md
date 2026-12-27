@@ -3399,10 +3399,10 @@ Right. I just can't understand why they think that, and oh, more than 50% of the
 Actually, about 80% of the people believe the government is withholding information about contact with aliens.
 
 [03:20:16] Caller 51 (Jeannie):  
-Right, right. But and like in the last 50 years, we've had more inventions and everything
+Right, right. But and like in the last 50 years, we've had more inventions and everything than any time-
 
 [03:20:24] Art Bell:  
-that. Where are you? Where are you calling from?
+Where are you call- where are you calling from?
 
 [03:20:26] Caller 51 (Jeannie):  
 Las Vegas.
@@ -3417,7 +3417,7 @@ This is Paul from Sacramento, KST.
 How you doing there, Paul?
 
 [03:20:43] Caller 52 (Paul):  
-Okay, Art. I got something here. I think you're very interested. I am too. I came home at 11:30 and I put the car in the garage and went outside and I was checking on the other car I got parked in the parkway and I looked up. I mean, my driveway. I looked up and I see the red light about 40, 35, maybe 40 degrees out. It got brighter, brighter, and poof! Was a big.
+Okay, Art. I got something here. I think you're very interested. I am too. I came home at 11:30 and I put the car in the garage and went outside and I was checking on the other car I got parked in the parkway and I looked up. I mean, my driveway. I looked up and I see the red light about 40, 35, maybe 40 degrees out. It got brighter, brighter, and poof! Was a big white-
 
 [03:21:16] Art Bell:  
 When was this, please?
@@ -3426,10 +3426,16 @@ When was this, please?
 11:30.
 
 [03:21:18] Art Bell:  
-11:30. Okay.
+11:30.
 
 [03:21:20] Caller 52 (Paul):  
-I looked at it, studying it, looking at it, and all of a sudden, that red light was getting larger and larger, and all of a sudden, like a turning on a light, a large light, and it looked like a lamp. You know, with the light below and a shade over it. Uh huh. It was clear also, and it was real bright. I looked at it, and pretty soon, poof.
+Okay. I looked at it, studying, you know, looking at it, and all of a sudden, that red light was getting larger and larger, and all of a sudden, like a turning on a light, a large light, and it looked like a lamp. You know, with the light below and a shade over it.
+
+[03:21:45] Art Bell:  
+Uh-huh.
+
+[03:21:45] Caller 52 (Paul):  
+It was clear also, and it was real bright. I looked at it, and pretty soon, poof. Well-
 
 [03:21:53] Art Bell:  
 And it was just gone, huh?
