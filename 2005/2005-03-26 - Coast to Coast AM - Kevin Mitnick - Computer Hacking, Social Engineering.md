@@ -1994,19 +1994,19 @@ Hey,
 Hi, TJ.
 
 [02:15:47] Caller 7 (TJ):  
-I had a question about Internet Explorer. I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two-part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
+I had a question about Internet Exploder. I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two-part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, is-
 
 [02:16:10] Art Bell:  
-No one at a time. Answer.
+Well, no, wait. One at a time. Answer.
 
 [02:16:13] Kevin Mitnick:  
 Okay, I don't think so. I don't think they would have deliberately made Explorer riddled with vulnerability.
 
 [02:16:20] Art Bell:  
-Plus, Explorer is a very derogatory term, sir. Your second question.
+Plus, Exploder is a very derogatory term, sir. Your second question.
 
 [02:16:26] Caller 7 (TJ):  
-And my second question was: I use System Suite five 5.0, and they have a pretty good firewall. Do you know anything about that?
+And my second question was: I use System Suite 5.0, and they have a pretty good firewall. Do you know anything about that?
 
 [02:16:35] Kevin Mitnick:  
 System- you're talking about Norton?
