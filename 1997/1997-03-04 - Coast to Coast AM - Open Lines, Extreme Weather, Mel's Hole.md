@@ -2025,16 +2025,34 @@ Because he works he has a government job.
 I see, but well then you as his mother might be getting him in trouble.
 
 [01:42:40] Caller 30:  
-Not necessarily. But I'll make you a copy of this book and send it to you.
+Not necessarily. Uh-uh. But I'll make you a copy of this book and send it to you.
 
 [01:42:46] Art Bell:  
-By all means, please do, and we'll get it up. You know, you know us. We'll make it public.
+By all means.
+
+[01:42:47] Caller 30:  
+All righty.
+
+[01:42:47] Art Bell:  
+Please do, and we'll get it up. You know, you know us.
+
+[01:42:50] Caller 30:  
+Oh-
+
+[01:42:51] Art Bell:  
+We'll make it public.
 
 [01:42:52] Caller 30:  
-Okay. All
+Okay.
 
 [01:42:53] Art Bell:  
-Right. Thank you. Right. Heck yeah. If you've got information on the Aurora, send it along. Anybody with a photograph of the Aurora, send it along. We'll put it up there. You know us. We'll do anything. First-time caller line. You're on the air. Hi.
+All right. Thank you.
+
+[01:42:53] Caller 30:  
+All righty.
+
+[01:42:54] Art Bell:  
+Right. Heck yeah. If you've got information on the Aurora, send it along. Anybody with a photograph of the Aurora, send it along. We'll put it up there. You know us. We'll do anything. First-time caller line. You're on the air. Hi.
 
 [01:43:11] Caller 31:  
 Hi, Art.
@@ -2313,13 +2331,13 @@ Sure. It's area code 707.
 Uh-oh. Go ahead.
 
 [01:53:15] Art Bell:  
-I'm just kidding. Area code seven seven o two, seven two seven, eight four nine nine.
+I'm just kidding. Area code seven- 702-727-8499.
 
 [01:53:24] Caller 34 (Ben):  
-And
+And, uh, I have-
 
 [01:53:25] Art Bell:  
-Do not send more than three pages, or they will not print out, and I'll never see them.
+Do not, do not send more than three pages, or they will not print out, and I'll never see them.
 
 [01:53:30] Caller 34 (Ben):  
 Okay.
@@ -2946,22 +2964,28 @@ This is one of the reasons that I haven't put your picture on the internet.
 Why?
 
 [02:13:17] Art Bell:  
-Because, because everybody has their own little image of you as a goddess. Their goddess. Exactly.
+Because, because everybody has their own little image of you as a goddess. Their goddess.
+
+[02:13:23] Caller 44 (Ten):  
+Oh, you guys love mystery.
+
+[02:13:24] Art Bell:  
+Exactly.
 
 [02:13:26] Caller 44 (Ten):  
-Listen
+Listen now.
 
 [02:13:28] Art Bell:  
-Now. Listening.
+Listening.
 
-[02:13:28] Caller 44 (Ten):  
-I hate you know, I have taken a vow of celibacy between me and the universe until I find my soulmate, and that's why I am godless.
+[02:13:29] Caller 44 (Ten):  
+I hate to- you know, I have taken a vow of celibacy between me and the universe until I find my soulmate, and that's why I am godless.
 
 [02:13:37] Art Bell:  
-A vow of celibacy? Yep.
+A vow of celibacy?
 
 [02:13:39] Caller 44 (Ten):  
-I even bought a twin bed.
+Yep. I even bought a twin bed.
 
 [02:13:41] Art Bell:  
 Physical? So physical celibacy?
