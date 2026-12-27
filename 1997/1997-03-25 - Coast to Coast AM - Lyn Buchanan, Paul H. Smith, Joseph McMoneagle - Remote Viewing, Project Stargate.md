@@ -359,10 +359,10 @@ I- This is Lyn. I have talked to many of Ed Dames' students. Structure-wise, I d
 All right. So in other words, there is not a lot of difference.
 
 [00:46:35] Lyn Buchanan:  
-There's not a lot. Now Ingo requested that people not use his terminology, and so I started using basically slang terms that the students developed. For instance, analytic overlay, which is basically your imagination taking over. My students called stray cats, and so I took over that terminology simply because Ingo put out a little basic letter saying, "Please don't use my terminology." And so basically. I would say as far as terminology goes, Eds is more, Eds is closer to the original than anything I teach. All
+There's not a lot. Now Ingo requested that people not use his terminology, and so I started using basically slang terms that the students developed. For instance, analytic overlay, which is basically your imagination taking over. My students called stray cats, and so I took over that terminology simply because Ingo put out a little basic letter saying, "Please don't use my terminology." And so basically. I would say as far as terminology goes, Ed's is more, Ed's is closer to the original than anything I teach.
 
 [00:47:29] Art Bell:  
-Right, may I?
+All right, may I?
 
 [00:47:30] Lyn Buchanan:  
 Structure-wise, there, I think they're basically the same.
@@ -1112,10 +1112,10 @@ Some kind of piece of machinery or equipment. Of course, I had not a clue what i
 So you then would agree with Major Dames' assessment that was a mechanical malfunction.
 
 [02:02:55] Paul H. Smith:  
-Well, my particular set of viewings didn't really identify the ultimate cause. I specifically honed in on that piece of equipment. That that was whatever happened to that was a major contributor to the, or perhaps the major contributor to the incident with the aircraft. What made that malfunction? I didn't didn't get that. All
+Well, my particular set of viewings didn't really identify the ultimate cause. I specifically honed in on that piece of equipment. That that was whatever happened to that was a major contributor to the, or perhaps the major contributor to the incident with the aircraft. What made that malfunction? I didn't didn't get that. I don't know.
 
 [02:03:22] Art Bell:  
-Right. Does that mean then that it that that particular piece of gear could have malfunctioned and caused the accident, in quotes accident, or that a missile without a warhead exploding could have passed through and hit this, and then caused the quote accident?
+All right. Does that mean then that it that that particular piece of gear could have malfunctioned and caused the accident, in quotes accident, or that a missile without a warhead exploding could have passed through and hit this, and then caused the quote accident?
 
 [02:03:42] Paul H. Smith:  
 That is possible, at least based on my sessions. Now I don't know what other viewers Ed had worked that particular project, and he may have had some other, you know, more confirmatory kind of stuff as far as the actual initiator of the event. But my particular viewing didn't really confirm or deny, you know, some third-party involvement.

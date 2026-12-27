@@ -429,13 +429,25 @@ Your listeners are stupid on top of it.
 Now he called you stupid, sir.
 
 [00:12:12] Caller 3:  
-Okay. Yeah, I've got a question. You seem like a well-read man in the Bible. I go to church quite often, but I find myself incredibly attracted to my preacher. So, what should I do?
+Okay. Yeah, I've got a question. You seem like a well-read man in the Bible. I go to church quite often, but I find myself-
+
+[00:12:19] J. C.:  
+Good for you!
+
+[00:12:20] Caller 3:  
+Incredibly-
+
+[00:12:21] J. C.:  
+You ought to go more!
+
+[00:12:21] Caller 3:  
+Attracted to my preacher. So, what should I do? That makes me a homosexual, right?
 
 [00:12:23] J. C.:  
-That makes me want to go home.
+You what? What, what, what's that?
 
 [00:12:25] Art Bell:  
-What's that? Oh no, J. C., pause. Be silent for a moment, so you might hear. This man goes to church a lot. He finds himself attracted to his preacher. Is that what you said, caller?
+Oh, oh no, J. C., pause. Be silent for a moment, so you might hear. This man goes to church a lot. He finds himself attracted to his preacher. Is that what you said, caller?
 
 [00:12:34] Caller 3:  
 Yes.

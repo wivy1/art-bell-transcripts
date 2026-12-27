@@ -1526,7 +1526,7 @@ Well, it's absolutely trash.
 Absolutely trash, huh? You don't believe in time travel?
 
 [01:07:22] Caller 39:  
-No. I called to tell you my story, but
+No. I called to tell you my story, but no, I don't believe that.
 
 [01:07:24] Art Bell:  
 Well, you can't call. No, you can't call on this line, sir. There's only one line to call to tell a story, and that's area code 702-727-1222. East of the Rockies. What do you think of Lance's four-day foray into 1959?

@@ -67,7 +67,7 @@ No, I have not.
 Uh-huh.
 
 [00:15:20] Caller 1:  
-I'm just saying that the last time I heard- I listen to the show as often as I can. I work days, so it comes on in my area very late at night. But the last thing I heard was that it was a mechanical failure, which blows Doctor Holcomb's theory out of the water. Correct.
+I'm just saying that the last time I heard- I listen to the show as often as I can. I work days, so it comes on in my area very late at night. But the last thing I heard was that it was a mechanical failure, which blows Doctor Hoagland's theory out of the water. Correct?
 
 [00:15:39] Art Bell:  
 No.
@@ -636,7 +636,7 @@ Who are you referring to?
 Well, everyone you've spoken to. The poor guy who called about the airliner down being down.
 
 [00:32:32] Art Bell:  
-Yes, I believe he asked me, sir, if the if this latest statement didn't blow Richard C. Hoagland's theory out of the water. And I said no, because it was not a determination. It simply is how they are leaning. Now, where did you detect rudeness in that?
+Yes, I believe he asked me, sir, if the if this latest statement didn't blow Richard Hoagland's theory out of the water. And I said no, because it was not a determination. It simply is how they are leaning. Now, where did you detect rudeness in that?
 
 [00:32:50] Caller 8:  
 Oh well, I thought that that was a reasonable response. But when the poor guy said it was a doctor so-and-so, and you said, "Well, I thought he was a doctor," and you said, "No, sir."
