@@ -767,7 +767,7 @@ Yeah, I know.
 [01:14:30] David Pares:  
 Always comes knocking at my door.
 
-[01:14:33] Unknown Speaker 1:  
+[01:14:33] Art Bell:  
 Everybody's.
 
 [01:14:34] David Pares:  
@@ -1113,22 +1113,25 @@ Yeah, and we've thought about all of this, and my major concern is a misuse of t
 Right.
 
 [01:58:43] David Pares:  
-I know I will not be able to prevent it, but if everybody was in agreement, this could advance civilization to such a degree that we would reduce the famine. The economy would be a boom going into space, and this is something that we have to do as a civilization, or else we're going to be we're going to die. It's not just taking care of the Earth as good stewards of the land and water and whatnot, but it's a whole new paradigm shift. We all there are so many people out there that want to go to space. They're anxious to get there, and they want to see what they can do and make their mark into space. But it's a place that's never ending. And once you leave the solar system, you know maybe it's Alpha Centauri, Proxima Centauri, maybe it's Gamma Epsilon, maybe the new one that is 1,400 light years away. I believe this mechanism was sufficient power. Now of course ours is operating on battery at this next plateau that we reach, but there are definitely energy generation systems there, possibly even maybe a small fusion reactor, or fission, or plutonium reactor.
+I know I will not be able to prevent it, but if everybody was in agreement, this could advance civilization to such a degree that we would reduce the famine. The economy would be a boom going into space, and this is something that we have to do as a civilization, or else we're going to be we're going to die. It's not just taking care of the Earth as good stewards of the land and water and whatnot, but it's a whole new paradigm shift. We all there are so many people out there that want to go to space. They're anxious to get there, and they want to see what they can do and make their mark into space. But it's a place that's never ending. And once you leave the solar system, you know maybe it's Alpha Centauri, Proxima Centauri, maybe it's Gamma Epsilon, maybe the new one that is 1,400 light years away. I believe this mechanism was sufficient power. Now of course ours is operating on battery at this next plateau that we reach, but there are definitely energy generation systems there, possibly even maybe a small fusion reactor.
 
-[02:00:02] Unknown Speaker 2:  
-Right.
+[02:00:00] Art Bell:  
+Well, that's where I was going.
 
-[02:00:03] Art Bell:  
-Well, after the knock on the door, after you've made the deal, then you suddenly have access to fusion reactors and so forth.
+[02:00:01] David Pares:  
+Or a fission or plutonium reactor.
 
-[02:00:09] David Pares:  
-Right. Well, there's a prototype in the garage, but
+[02:00:02] Art Bell:  
+Right. Right. Well, after the knock on the door, after you've made the deal, then you suddenly have access to fusion reactors and so forth, right?
+
+[02:00:10] David Pares:  
+Well, there's a prototype in the garage, but
 
 [02:00:15] Art Bell:  
-Oh, really?
+Oh, really? Okay.
 
 [02:00:17] David Pares:  
-Okay. I mean, it's a you know, again, I'm not going to accept current understanding of how things work. I mean, I think outside the box. That's just how I am.
+I mean, it's a you know, again, I'm not going to accept current understanding of how things work. I mean, I think outside the box. That's just how I am.
 
 [02:00:28] Art Bell:  
 Clearly.
@@ -1256,7 +1259,7 @@ And on certain occasions, when you get an overage of over 300 kilometers per sec
 [02:05:25] Art Bell:  
 All right, all right,
 
-[02:05:25] Unknown Speaker 3:  
+[02:05:25] David Pares:  
 And
 
 [02:05:26] Art Bell:  
@@ -1283,8 +1286,8 @@ Three and a half years.
 [02:07:09] Art Bell:  
 Three and a half years. So,
 
-[02:07:10] Unknown Speaker 4:  
-Yeah,
+[02:07:10] David Pares:  
+Yeah.
 
 [02:07:11] Art Bell:  
 A lot of thinking before it, right?

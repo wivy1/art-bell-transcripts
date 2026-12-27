@@ -1266,10 +1266,7 @@ Within a year or two, if not sooner. From what I've been told, the mechanism is 
 [01:14:31] Art Bell:  
 All right, all right, Kathleen, hold it right there. We are at the top of an hour. Ever pulling out the proper bumper music. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is my guest. She's talking about the Final Warning.
 
-[01:15:19] Unknown Speaker 3:  
-[unclear: Kingdom]
-
-[01:15:45] Ross Mitchell (recording):  
+[01:16:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:16:49] Art Bell:  
@@ -2222,8 +2219,8 @@ Yeah,
 
 I usually get flip answers like, "Okay, well, it's party time then."
 
-[02:14:02] Unknown Speaker 4:  
-Huh.
+[02:14:02] Kathleen A. Keating:  
+Uh-huh.
 
 [02:14:03] Art Bell:  
 But I don't think it'll be our party.

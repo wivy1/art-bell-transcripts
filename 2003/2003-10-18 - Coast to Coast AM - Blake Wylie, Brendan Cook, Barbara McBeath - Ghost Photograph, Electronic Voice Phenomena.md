@@ -1156,11 +1156,14 @@ Well, that's no radio voice, that's for sure.
 [01:39:15] Barbara McBeath:  
 No, that's no radio voice. And there were women in this prison that were prisoners there.
 
-[01:39:20] Unknown Speaker 2:  
+[01:39:20] Art Bell:  
 There were?
 
 [01:39:21] Barbara McBeath:  
 Yes. They were kept separate from the men. They were above, they were kind of attached in an area.
+
+[01:39:30] Brendan Cook:  
+Yeah.
 
 [01:39:31] Art Bell:  
 Well, you know what? Maybe the bad ones are not out wandering around. I mean, what if you die in prison? Maybe the larger cosmos keeps you in prison.
