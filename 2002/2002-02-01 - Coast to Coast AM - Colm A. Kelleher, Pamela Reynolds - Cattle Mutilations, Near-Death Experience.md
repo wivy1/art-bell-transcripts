@@ -1730,7 +1730,13 @@ Do you think that it? Of course, there's not going to be a way for you to answer
 Well, you know, I think everything is an individual experience for everyone, even though it is the same. It's my take on a full moon is going to be different than yours because we're different, but yet it's the same moon. So it's my take on it is a thing is not a thing. It's a thing is how we perceive a thing, and in that way, it's always different, and yet it's very it's the same, especially as pertaining to physical law. And as I said before, I believe that this is going to happen to everyone, whether or not they believe it.
 
 [01:39:29] Art Bell (recording):  
-Did you have with this light? Did you have a dialogue with the light? Were you able to ask anything or say anything, or was it just information? One oh really?
+Did you have with this light? Did you have a dialogue with the light? Were you able to ask anything or say anything, or was it just information?
+
+[01:39:38] Pamela Reynolds (recording):  
+Oh yeah.
+
+[01:39:39] Art Bell (recording):  
+One- Oh, really?
 
 [01:39:39] Pamela Reynolds (recording):  
 Yes, but I wasn't speaking with a light. I was speaking with individuals, and there were many things passed between us.
@@ -2237,16 +2243,40 @@ Well, precisely, and the way that that was documented was, as I came back into t
 You actually remember seeing the paddles?
 
 [02:00:30] Pamela Reynolds (recording):  
-Oh, sure. I saw the body jump.
+Oh, sure.
+
+[02:00:32] Art Bell (recording):  
+Ay-yi-yi.
+
+[02:00:32] Pamela Reynolds (recording):  
+And I saw the body jump.
 
 [02:00:33] Art Bell (recording):  
-Now I know. Oh my! I know that in some cases, like yours, when they put the blood back in the body, the heart will start spontaneously. Obviously, that didn't occur in your case.
+Now I know. Oh my!
+
+[02:00:34] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[02:00:34] Art Bell (recording):  
+I know that in some cases, like yours, when they put the blood back in the body, the heart will start spontaneously.
+
+[02:00:42] Pamela Reynolds (recording):  
+Right.
+
+[02:00:42] Art Bell (recording):  
+Obviously, that didn't occur in your case.
 
 [02:00:43] Pamela Reynolds (recording):  
-Well, it did, but I had fibrillation, which is a deadly condition.
+Well, it did, but I had fibrillation,
+
+[02:00:46] Art Bell (recording):  
+I see.
+
+[02:00:47] Pamela Reynolds (recording):  
+Which is a deadly condition.
 
 [02:00:48] Art Bell (recording):  
-Of course,
+Well, of course.
 
 [02:00:48] Pamela Reynolds (recording):  
 And they had to normalize the sinus rhythm of the heart. And the first time it didn't work, I would not reenter the body. My uncle explained to me, "Honey, it's like diving into a swimming pool; just dive in."
@@ -3392,7 +3422,7 @@ Well, you know, I want to say something about what he just said. Ah, he was in a
 Whatever that is.
 
 [02:53:11] Art Bell (recording):  
-Yeah, whatever that is. That's right. But we it we're the ones setting up this measuring stick for what normal is, and we have concocted the drugs that will drag somebody back to that point. I'm just I'm not so sure about this word normal. Are you?
+Oh yeah, whatever that is. That's right. But we're the ones setting up this measuring stick for what normal is, and we have concocted the drugs that will drag somebody back to that point. I'm just I'm not so sure about this word normal. Are you?
 
 [02:53:27] Pamela Reynolds (recording):  
 I'm not at all. No, I think normal is a huge variable because all of it. We're not cookie cutter people. We are each and every one of us individual, and we each and every one of us have our own place.

@@ -1525,7 +1525,25 @@ Mm-hmm.
 Okay, if those were energy balls, that could a lot of the. I mean, so many people died at one time.
 
 [01:37:15] Art Bell:  
-All right, now she, she, ma'am, hold on. She raises a really good point. This is a you know it's a very sensitive subject, and I'm not sure if it relates, but it may well relate. At the site of the World Trade Center disaster. A number of police officers and firemen have taken photographs, and some of the most incredible photographs, Brad. These these orbs, so-called. Right. We've got entire collections on my website of these orbs, these these these balls of light that show up in photographs. I'm not sure if they relate to the physical balls of light that people are seeing or not, but the suggestion is so obvious that
+All right, now she, she, ma'am, hold on. She raises a really good point. This is a you know it's a very sensitive subject, and I'm not sure if it relates, but it may well relate. At the site of the World Trade Center disaster. A number of police officers and firemen have taken photographs, and some of the most incredible photographs, Brad.
+
+[01:37:43] Brad Steiger:  
+Mm-hmm.
+
+[01:37:43] Art Bell:  
+These orbs, so-called.
+
+[01:37:48] Brad Steiger:  
+Right.
+
+[01:37:48] Art Bell:  
+We've got entire collections on my website of these orbs, these-
+
+[01:37:52] Brad Steiger:  
+Mm.
+
+[01:37:52] Art Bell:  
+Balls of light that show up in photographs. I'm not sure if they relate to the physical balls of light that people are seeing or not, but the suggestion is so obvious that
 
 [01:38:02] Brad Steiger:  
 Yeah,
@@ -2461,6 +2479,9 @@ What about power in America, Senator? Our nuclear power plants, which already we
 
 [02:32:03] Harry Reid:  
 I don't think America is going to build any new nuclear plants. That we haven't built one in almost 25 years, and there are none on the drawing boards. The reason for that is Three Mile Island and a number of other problems, not the least of which is the nuclear waste. But the problem with security existed before September 11. We now are focusing on it as we should. As I indicated earlier in your program, Ed Markey, longtime congressman from Massachusetts, is very, very concerned about what the nuclear power plants are doing when they hire people. They do they hire somebody and then run the background check, which takes 30 to 45 days. During that 30 to 45 days, someone could get a complete layout of the plant. They could be a terrorist while they're there and do some bad things. I have joined with Joe Lieberman and Hillary Clinton, and I think I shouldn't mention another person's name because I may be wrong. We have a Republican working with us. I see all the names. Again, I don't know who it is, and I don't want to embarrass the person.
+
+[02:33:06] Art Bell:  
+All right.
 
 [02:33:06] Harry Reid:  
 But the four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?

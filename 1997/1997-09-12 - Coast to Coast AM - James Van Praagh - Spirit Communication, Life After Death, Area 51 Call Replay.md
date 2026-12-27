@@ -31,7 +31,13 @@ Area 51.
 Yeah, that's right. Were you an employee or are you now?
 
 [00:04:07] Caller 1 (recording):  
-I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're going to they'll triangulate on this position really really soon.
+I'm a former employee.
+
+[00:04:09] Art Bell (recording):  
+Former employee.
+
+[00:04:10] Caller 1 (recording):  
+I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're going to they'll triangulate on this position really really soon.
 
 [00:04:30] Art Bell (recording):  
 So you can't spend a lot of time on the phone. So give us something quick.
