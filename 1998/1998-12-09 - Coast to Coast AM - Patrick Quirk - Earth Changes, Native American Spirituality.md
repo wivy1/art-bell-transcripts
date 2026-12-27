@@ -526,22 +526,22 @@ Sure.
 For example, what percentage of the Earth's population do you imagine surviving to the next world?
 
 [00:46:44] Patrick Quirk:  
-About one in 1,000.
+About 1 in 1,000.
 
 [00:46:45] Art Bell:  
-About one in 1,000.
+About 1 in 1,000.
 
 [00:46:47] Patrick Quirk:  
 Under normal situations.
 
 [00:46:47] Art Bell:  
-So you can say, you see, you can say that's not doom and gloom, but I look at it from a pragmatic point of view, and one in 1,000 doesn't seem like great odds to me.
+So you can say, you see, you can say that's not doom and gloom, but I look at it from a pragmatic point of view, and 1 in 1,000 doesn't seem like great odds to me.
 
 [00:46:56] Patrick Quirk:  
 Well, it depends on what your number is, Art. No, it's not like the draft system. It's primarily how we perceive ourselves in life. I mean, if you perceive this is all there is, then yes, I mean, it can become gloom and doom. If you perceive that there are better days ahead, let's get there.
 
 [00:47:18] Art Bell:  
-For one in 1,000.
+For 1 in 1,000.
 
 [00:47:19] Patrick Quirk:  
 Of course.

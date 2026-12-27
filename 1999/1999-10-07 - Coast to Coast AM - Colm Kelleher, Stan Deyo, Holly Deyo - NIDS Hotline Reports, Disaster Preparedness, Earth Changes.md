@@ -638,7 +638,7 @@ That's why it's so important to have somebody in the south, Australia, observing
 There's also 1700 that are not yet charted.
 
 [01:06:44] Art Bell:  
-That is correct. I understand we've charted about one in ten.
+That is correct. I understand we've charted about 1 in 10.
 
 [01:06:49] Holly Deyo:  
 Interestingly enough, right when Australia is coming on stream, September 14th, the U.S. was voting in Congress whether or not to make cuts of 40% into their Spaceguard program.

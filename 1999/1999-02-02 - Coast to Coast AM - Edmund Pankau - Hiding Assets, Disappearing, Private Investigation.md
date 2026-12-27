@@ -1312,10 +1312,10 @@ Yes.
 So.
 
 [01:14:46] Edmund Pankau:  
-So. Well, the thing is, many bankruptcies are set up. Many bankruptcies are done with the intent to commit fraud, and I won't say many as a percentage, but in numbers, if only one in ten is set up that way, that's still a pretty high number.
+So. Well, the thing is, many bankruptcies are set up. Many bankruptcies are done with the intent to commit fraud, and I won't say many as a percentage, but in numbers, if only 1 in 10 is set up that way, that's still a pretty high number.
 
 [01:15:08] Art Bell:  
-That is a high number, yes. And do you think an honest assessment would be that it's about one in ten that are absolute frauds?
+That is a high number, yes. And do you think an honest assessment would be that it's about 1 in 10 that are absolute frauds?
 
 [01:15:16] Edmund Pankau:  
 I would say at least that, yes.

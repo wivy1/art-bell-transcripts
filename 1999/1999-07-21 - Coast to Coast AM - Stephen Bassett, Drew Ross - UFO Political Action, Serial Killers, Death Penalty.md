@@ -1412,7 +1412,7 @@ Well, it's not an easy situation, and fortunately, it has happened so rarely tha
 Humor me with the possibility.
 
 [02:27:10] Caller 2 (Stephen):  
-Yeah, I know that's what I'm trying to do, is it would be terrible. I am not going to say that I would feel good because once again I made the streets freer and safer for criminals. Clearly, that's not what we want. I guess the comfort zone here is it's like flying on an airplane. If you knew that every time you got on an airplane the chances are one in ten it would crash, you'd never get on one. But that isn't really what happens. But nevertheless, I agree with you. It would make me feel like crap, and I wouldn't want to have to face that if that were the situation.
+Yeah, I know that's what I'm trying to do, is it would be terrible. I am not going to say that I would feel good because once again I made the streets freer and safer for criminals. Clearly, that's not what we want. I guess the comfort zone here is it's like flying on an airplane. If you knew that every time you got on an airplane the chances are 1 in 10 it would crash, you'd never get on one. But that isn't really what happens. But nevertheless, I agree with you. It would make me feel like crap, and I wouldn't want to have to face that if that were the situation.
 
 [02:27:40] Art Bell:  
 All right. Well, listen, I couldn't resist. I'm sorry. I appreciate your answering the question. Doctor, do you have any for him?

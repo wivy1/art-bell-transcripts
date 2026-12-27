@@ -752,10 +752,10 @@ Well, the two gentlemen who invented it have had to leave the country.
 Washington, D.C. That's right. And the reason is because about half the universities that tested the process found that yes, the process in fact works. The other half couldn't get it to work at all. I mean, it just flat didn't work, and so the scientists sort of cast it away because it could not be repeated reliably each time. They're over there doing a lot of really good work right now, by the way. But I just wonder if the process you just described might not, in some way, bear on that process.
 
 [01:16:04] Larry Dossey:  
-Well, I think in the next few years we're going to see the relevance of this phenomenon that I just mentioned here, tampering with the outcome of the experiments in this particular way, and we're going to have to go back and assess many of those studies. How were they done? At what point did the individual observe the recording of the outcome of the study and that sort of thing. So, this is terribly exciting. And all of those experiments that Dr. Braud reported, those 19, there were less than three chances in one billion that those outcomes could be explained by chance.
+Well, I think in the next few years we're going to see the relevance of this phenomenon that I just mentioned here, tampering with the outcome of the experiments in this particular way, and we're going to have to go back and assess many of those studies. How were they done? At what point did the individual observe the recording of the outcome of the study and that sort of thing. So, this is terribly exciting. And all of those experiments that Dr. Braud reported, those 19, there were less than 3 chances in 1 billion that those outcomes could be explained by chance.
 
 [01:16:48] Art Bell:  
-Three in a billion?
+3 in 1 billion?
 
 [01:16:49] Larry Dossey:  
 That's right. So, this is, you know, we've been talking about how consciousness can reach out through space, and a lot of people find that challenging. But I got to tell you that when you start tampering with people's idea of time, that's even more challenging for them. So, we're going to have a real challenge on our hands here, I think, making this plain and simple, and I hope easily digestible to people. But I think we'll get there.

@@ -2329,7 +2329,7 @@ Well, I can surely tell you this: that many times these near-Earth collisions ar
 Yes.
 
 [03:15:56] Art Bell:  
-And so they don't find them all. In fact, they only find- I think about one in ten have been cataloged thus far. So nine out of ten are rogue.
+And so they don't find them all. In fact, they only find- I think about 1 in 10 have been cataloged thus far. So 9 out of 10 are rogue.
 
 [03:16:07] Stewart Best:  
 Well, there is sort of a legitimate governmental reason, probably, for keeping some things to themselves.
