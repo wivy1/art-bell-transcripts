@@ -1456,7 +1456,7 @@ Remember the wonderful program that Ted did? You know, acknowledging me at the t
 Correct again.
 
 [01:43:21] Richard C. Hoagland:  
-I mean, this is a clear indication, boys and girls. If you don't understand, you know, double speak one and one. When the government says one thing and does another, follow what they do, don't follow what they say. What they say are lies and propaganda. What they do is actually what's going on, and what they're doing is canceling NASA. Now, remember, several months ago we had some pretty amazing reversals from Doug and Dave. No, from Don Savage and Ray Villard.
+I mean, this is a clear indication, boys and girls. If you don't understand, you know, Doublespeak 101. When the government says one thing and does another, follow what they do, don't follow what they say. What they say are lies and propaganda. What they do is actually what's going on, and what they're doing is canceling NASA. Now, remember, several months ago we had some pretty amazing reversals from Doug and Dave. No, from Don Savage and Ray Villard.
 
 [01:43:56] Art Bell:  
 Yes.

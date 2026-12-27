@@ -1784,7 +1784,13 @@ This has a pattern of a human conspiracy, where humans find out there's stuff wh
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [02:05:54] Caller 5:  
-Hello. Hi. I've got a question for Richard.
+Hello.
+
+[02:05:54] Art Bell:  
+Hi.
+
+[02:05:55] Caller 5:  
+I've got a question for Richard.
 
 [02:05:57] Art Bell:  
 All right, where are you, sir?
@@ -1802,46 +1808,55 @@ And James Chadwick, who basically discovered the neutron, have you heard of him,
 Of course.
 
 [02:06:08] Caller 5:  
-I was reading a brief history of time here, and just as you were talking, book.
+I was reading A Brief History of Time here, and just as you were talking-
+
+[02:06:13] Richard C. Hoagland:  
+Stephen Hawking's book.
 
 [02:06:14] Art Bell:  
-Yes.
+Yes, Hawking.
 
 [02:06:14] Caller 5:  
 Right. Just as you were talking about the Germans coming over here after the war,
 
 [02:06:20] Richard C. Hoagland:  
-We
-
-[02:06:20] Caller 5:  
-Brought
-
-[02:06:20] Richard C. Hoagland:  
-Them over.
+We brought them over.
 
 [02:06:21] Caller 5:  
-Yeah,
+Yeah, bring people over.
 
 [02:06:22] Richard C. Hoagland:  
-Bring
-
-[02:06:22] Caller 5:  
-People over.
-
-[02:06:22] Richard C. Hoagland:  
-Art, would you like to know the date that the Joint Chiefs signed the order? The chairman, the Joint Chiefs, signed the order to bring paperclip scientists over here.
+In fact, Art, would you like to know the date that the Joint Chiefs signed the order- the chairman of the Joint Chiefs signed the order to bring Paperclip scientists over here?
 
 [02:06:30] Art Bell:  
 What was the date?
 
 [02:06:31] Richard C. Hoagland:  
-July 20th of 1945.
+July 20th,
+
+[02:06:33] Art Bell:  
+Of course.
+
+[02:06:34] Richard C. Hoagland:  
+1945.
 
 [02:06:35] Caller 5:  
-Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?
+Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that.
+
+[02:06:40] Art Bell:  
+Right.
+
+[02:06:40] Caller 5:  
+And as it- later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?
 
 [02:07:10] Richard C. Hoagland:  
-Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. What would be unusual is if there were any interesting political overtones. Was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
+Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. What would be unusual is if there were any interesting political overtones. Was Chadwick, you know,
+
+[02:07:23] Art Bell:  
+Sure.
+
+[02:07:24] Richard C. Hoagland:  
+Holding a particular position that was, shall we- I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
 
 [02:07:35] Art Bell:  
 Somebody will have that answer. West of the Rockies, you're on the air with Richard C. Hoagland.
