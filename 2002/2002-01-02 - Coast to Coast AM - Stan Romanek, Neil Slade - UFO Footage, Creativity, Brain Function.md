@@ -356,19 +356,37 @@ Yes.
 Is there anything that, as you reflect on the first sighting, that happened to you that you recall, other than you know the normal state of shock that you're in when you see something like this? Other than that, any effects on you that you can recall?
 
 [00:26:53] Stan Romanek:  
-You know, that's what everybody asks me because they correlate obvious reasons. Yeah. Yeah, happening to the first sighting.
+You know, that's what everybody asks me because they correlate-
+
+[00:26:56] Art Bell:  
+Obvious reasons, yeah.
+
+[00:26:58] Stan Romanek:  
+Yeah, happening to the first sighting.
 
 [00:26:59] Art Bell:  
 Right.
 
 [00:27:00] Stan Romanek:  
-Something could have, for all I know, but you don't remember. I don't remember anything happening at all. You know, I've had some weird anomalies with my car stalling for no reason. The power just suddenly stopping. Electrical power on my car just stopping. It happened a couple times during
+Something could have, for all I know, but-
+
+[00:27:02] Art Bell:  
+But you don't remember.
+
+[00:27:04] Stan Romanek:  
+I don't remember anything happening at all. You know, I've had some weird anomalies with my car stalling for no reason. The power just suddenly stopping. Electrical power on my car just stopping. It happened a couple times.
 
 [00:27:17] Art Bell:  
-The same period.
+During the same period?
 
 [00:27:19] Stan Romanek:  
-Yes, during the few months after the first sighting. You know, weird stuff like that. I don't have any explanation for it.
+Yes, during the few months after the first sighting.
+
+[00:27:23] Art Bell:  
+Mm-hmm.
+
+[00:27:25] Stan Romanek:  
+You know, weird stuff like that. I don't have any explanation for it.
 
 [00:27:32] Art Bell:  
 And then, after the second sighting, in other words, as during the second sighting, something hit you then for sure, right?
@@ -776,7 +794,13 @@ Some of them, I mean, there are other video camera. You know, there's more video
 Other people had video cameras.
 
 [00:41:07] Stan Romanek:  
-That's correct. At the last sighting, especially because it was a party, they had video cameras, and they took video footage of it, and they took photographic footage of it.
+That's correct. At the last sighting, especially,
+
+[00:41:09] Art Bell:  
+Oh.
+
+[00:41:09] Stan Romanek:  
+Because it was a party, they had video cameras, and they took video footage of it, and they took photographic footage of it.
 
 [00:41:17] Art Bell:  
 Well, what you had was a very, very close, very personal encounter. Not too many people get that close, and so I guess it's now changed forever what you believe. And when you hear people tell stories like this, you don't automatically just dismiss them. You understand that probably only one in a thousand would have a handy video camera that they could crank out and even get what you got, right?

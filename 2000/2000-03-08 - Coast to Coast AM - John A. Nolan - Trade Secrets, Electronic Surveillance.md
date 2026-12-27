@@ -1405,13 +1405,13 @@ Now I want you all to understand that actually, I understand intellectually the 
 Well, my guest is John Nolan. We'll tell you about his book in a moment because he's been very kind and hadn't plugged anything. So we'll have him do that. He does have a book, and he's being pretty straight with us all, I think, which is interesting. And I mean, you know, to some degree, obviously, whenever you're talking to somebody like this, you have to, you know, listen a little bit between lines, but to his credit, thus far not that far between the lines, and every laugh tells you something.
 
 [01:24:28] Art Bell:  
-All right, we're about to go to the phones, and this ought to be really, really interesting. John Nolan, however, has a book out, is or is it two books now? I don't know. It's just
+All right, we're about to go to the phones, and this ought to be really, really interesting. John Nolan, however, has a book out, is or is it two books now? I don't know.
 
 [01:24:40] John A. Nolan:  
-The one right
+It's just the one right now.
 
 [01:24:40] Art Bell:  
-Now. The one right now, and that book is
+The one right now, and that book is
 
 [01:24:43] John A. Nolan:  
 Confidential.

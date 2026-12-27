@@ -949,19 +949,19 @@ It's animal consumption, but some of the stuff goes in for like you were mention
 Yeah.
 
 [00:59:03] Caller 4:  
-If it's a real good product, you can bleach it out, and it can be used for like lipsticks and soap products like that. That's
+If it's a real good product, you can bleach it out, and it can be used for like lipsticks and soap products like that.
 
 [00:59:11] Ann N. Martin:  
-The fat.
+That's the fat.
 
 [00:59:12] Caller 4:  
 Yes.
 
 [00:59:13] Ann N. Martin:  
-And it's a high grade tallow.
+And it's-
 
 [00:59:14] Caller 4:  
-It's called
+A high grade tallow, it's called.
 
 [00:59:15] Ann N. Martin:  
 Right.
