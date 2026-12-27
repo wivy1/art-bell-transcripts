@@ -218,10 +218,28 @@ One day at a time, or were you gone for long periods? Or
 Yeah, it would depend. Sometimes I was only able to go on weekends, and then other times I went for long periods of time. And so it was, you know, it was tough.
 
 [00:17:12] Art Bell:  
-That seriously into the wilderness. I mean, you were actually just out without general cover, and you were trekking through the wilderness with this wolf, or and who led who?
+That's seriously-
+
+[00:17:13] Teresa Martino:  
+It was serious.
+
+[00:17:13] Art Bell:  
+-into the wilderness.
+
+[00:17:14] Teresa Martino:  
+It was serious.
+
+[00:17:15] Art Bell:  
+I mean, you were actually just out without general cover, and you were trekking through the wilderness with this wolf, or and who led who?
 
 [00:17:24] Teresa Martino:  
-I in the beginning led her, and what I did is followed water, you know, followed because most game that's what they do-they follow water. Uh huh. And then after a while, she would I would follow her because obviously her senses were such, you know, they were much more acute than mine were. And one thing that was really interesting about hunting with her is how wild animals pass through the brush without fighting it. They move very delicately, and they can move very slowly, and they don't like. We have a tendency if you go to a city, people march, you know, they march along, and they go very quickly.
+I in the beginning led her, and what I did is followed water, you know, followed because most game that's what they do-they follow water.
+
+[00:17:33] Art Bell:  
+Uh huh.
+
+[00:17:34] Teresa Martino:  
+And then after a while, she would I would follow her because obviously her senses were such, you know, they were much more acute than mine were. And one thing that was really interesting about hunting with her is how wild animals pass through the brush without fighting it. They move very delicately, and they can move very slowly, and they don't like. We have a tendency if you go to a city, people march, you know, they march along, and they go very quickly. And-
 
 [00:18:05] Art Bell:  
 Well, wouldn't your scent as a human being spoil if the wind was the wrong way? Any opportunity for your wolf?
@@ -311,13 +329,25 @@ Marking it, and they're great travelers. They'll travel all around on that parti
 And so, a wolf would a wolf ever cross intentionally into another's territory?
 
 [00:24:39] Teresa Martino:  
-They really try not to do that, and that was the thing that was very difficult about putting McKenzie back is she had to be in an area where there were a few wolves, so she would be able to finally find a pack. But she couldn't be in an area where there were a lot of wolves because they would think she was an interloper. Sure. She would have trouble going back with them.
+They really try not to do that, and that was the thing that was very difficult about putting McKenzie back is she had to be in an area where there were a few wolves, so she would be able to finally find a pack. But she couldn't be in an area where there were a lot of wolves because they would think she was an interloper.
+
+[00:24:57] Art Bell:  
+Sure.
+
+[00:24:57] Teresa Martino:  
+She would have trouble going back with them.
 
 [00:24:59] Art Bell:  
 So how did you do that?
 
 [00:25:00] Teresa Martino:  
-Well, what I did is I found a place. It took a lot of looking and a lot of thought and research on my part that had, you know, three or four wolves that were pretty solitary and probably young animals that had left their own, you know, families. Young animals that were kind of looking for a territory to establish. Mm-hmm. And so what I did is put her on the outskirts of where I thought they were, and she ended up joining one of them, and them, and that really helped her go back because this animal knew a lot more about the wilderness than I could ever teach her.
+Well, what I did is I found a place. It took a lot of looking and a lot of thought and research on my part that had, you know, three or four wolves that were pretty solitary and probably young animals that had left their own, you know, families. Young animals that were kind of looking for a territory to establish.
+
+[00:25:23] Art Bell:  
+Mm-hmm.
+
+[00:25:23] Teresa Martino:  
+And so what I did is put her on the outskirts of where I thought they were, and she ended up joining one of them, and that really helped her go back because this animal knew a lot more about the wilderness than I could ever teach her.
 
 [00:25:36] Art Bell:  
 Well, as we destroy the wilderness, which we're doing on a very regular basis, and a wolf cannot find sufficient territory, what happens?

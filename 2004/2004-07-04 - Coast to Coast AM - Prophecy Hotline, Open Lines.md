@@ -955,7 +955,13 @@ It's another type of government conditioning. You know, George Washington said, 
 Right. That, of course, is exactly correct. Thank you. However, there are things to weigh here. We are under attack. We have people who want to kill us. We have people want to kill us in mass, actually, and that requires that measures be taken. Can measures get out of hand? Yes. Patriot Act. Can it go too far? Yes. But does something have to be done? Yes. Clearly, so we have a lot of people that want to kill us in any way they can, and if they could release an awful bug, they would surely do it. If they could release some other awful anything that would do in a lot of Americans, would they do it? Yes, clearly, clearly they would at the cost of some of their own, one of their own, many of their own. Yes. So that's a pretty formidable enemy, I would say, when you have one that's willing to die. And so measures have got to be taken, and it's going to be quite a job for somebody to keep that all in balance. Take measures, but don't take too many liberties, so that we have some vestige of what we're protecting left in the first place. Wildcard line, you're on the air. Hello.
 
 [01:12:00] Caller 14 (Joseph):  
-Hello. Hi. Yes. Hi. How are you?
+Hello. Art?
+
+[01:12:01] Art Bell:  
+Hi. Yes.
+
+[01:12:02] Caller 14 (Joseph):  
+Hi. How are you?
 
 [01:12:02] Art Bell:  
 Fine. Where are you?
@@ -964,7 +970,13 @@ Fine. Where are you?
 I'm in New York.
 
 [01:12:05] Art Bell:  
-Okay. Okay. And what's your first name?
+Okay.
+
+[01:12:06] Caller 14 (Joseph):  
+Okay.
+
+[01:12:06] Art Bell:  
+And what's your first name?
 
 [01:12:08] Caller 14 (Joseph):  
 Joseph.
@@ -973,7 +985,13 @@ Joseph.
 Okay.
 
 [01:12:10] Caller 14 (Joseph):  
-Okay. I've got a sort of an inconsequential prediction that a little consequence, though it's an earthquake prediction, and it's going to happen in a place where earthquakes don't happen, and it's going to happen in Sweden. Sweden. Yes, sir. And it's going to happen on or about 15 August of this year.
+Okay. I've got a sort of an inconsequential prediction that a little consequence, though it's an earthquake prediction, and it's going to happen in a place where earthquakes don't happen, and it's going to happen in Sweden.
+
+[01:12:25] Art Bell:  
+Sweden?
+
+[01:12:26] Caller 14 (Joseph):  
+Yes, sir. And it's going to happen on or about 15 August of this year.
 
 [01:12:33] Art Bell:  
 Wow.
@@ -985,16 +1003,22 @@ But I've got another one that is a dire consequence.
 Oh.
 
 [01:12:39] Caller 14 (Joseph):  
-And it has to do with. Is it? Bovine spongiform encephalitis. Mad cow.
+And it has to do with... What is it? Bovine spongiform encephalitis? Mad cow?
 
-[01:12:51] Art Bell:  
-Yes, mad cow.
+[01:12:50] Art Bell:  
+Yes. Yes, mad cow.
 
 [01:12:52] Caller 14 (Joseph):  
-Well, it's not so much of a prediction as a as an observation.
+Well, it's not so much of a prediction as a as an observation, you know.
 
 [01:12:57] Art Bell:  
-All right. Well, then I'm not going to write it down as prediction. Okay. What do you think about mad cow?
+All right. Well, then I'm not going to write it down as prediction.
+
+[01:12:59] Caller 14 (Joseph):  
+Okay.
+
+[01:12:59] Art Bell:  
+All right. All right. What do you think about mad cow?
 
 [01:13:01] Caller 14 (Joseph):  
 Well, I think it's going to be a factor, and by 2006, I don't know, 30, 40% of the population of North America is going to have it.

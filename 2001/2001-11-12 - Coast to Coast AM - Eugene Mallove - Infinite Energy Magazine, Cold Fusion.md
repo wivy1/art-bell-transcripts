@@ -2034,7 +2034,13 @@ Okay, right now the way physicists view the universe is this: there's a vacuum, 
 All right, I'm with you.
 
 [03:16:57] Eugene Mallove:  
-Matter, little atoms, little subatomic particles banging around in a vacuum. That is the concept that you must have in contemporary physics. Furthermore, with the Big Bang theory, that contemporary physics all of this, everything, the vacuum, the matter, everything at one time, about 15 or 20 billion years ago, came out of nothing. It emerged from a point in space-time, a singularity, as they say. In other words, space and time. You thought space was one thing in your life, and you thought time was another thing. Yep. But since, and you know, the common person feels that. But since we've had relativity and physics of the twentieth century, we've had this what I consider now to be a fiction, namely that there is something called space-time that can actually compress itself or was compressed at one time, to a tiny point.
+Matter, little atoms, little subatomic particles banging around in a vacuum. That is the concept that you must have in contemporary physics. Furthermore, with the Big Bang theory, that contemporary physics all of this, everything, the vacuum, the matter, everything at one time, about 15 or 20 billion years ago, came out of nothing. It emerged from a point in space-time, a singularity, as they say. In other words, space and time. You thought space was one thing in your life, and you thought time was another thing.
+
+[03:17:39] George Noory:  
+Yep.
+
+[03:17:40] Eugene Mallove:  
+But since, and you know, the common person feels that. But since we've had relativity and physics of the twentieth century, we've had this what I consider now to be a fiction, namely that there is something called space-time that can actually compress itself or was compressed at one time, to a tiny point.
 
 Now it seems rather mind-boggling that's what people believe, and I at one point did believe the Big Bang myself-that all of space-time, this four-dimensional space-time, could emerge out of nothing and generate, as it were, all matter in this vacuum of space-time.
 
@@ -2364,10 +2370,10 @@ Morning, Doctor Hailer and George.
 Yes, sir.
 
 [03:40:44] Caller 28 (Jim):  
-Very interesting subjects on these two pills being dropped into water inside an engine. Yeah,
+Very interesting subjects on these two pills being dropped into water inside an engine.
 
 [03:40:53] Eugene Mallove:  
-Carbide.
+Yeah. Carbide.
 
 [03:40:54] Caller 28 (Jim):  
 One of my favorite programs on television is called One Step Beyond. Normally, it's a half-hour program, but in this case, they have just, I mean, which is all in one subject. In this case, it's just the first 15 minutes. The second 15 minutes, they talk about stones falling out of the sky from Chico, which is authenticated San Francisco Chronicle, but anyway, could I have your email address so I can tell you how you can get more information on this, and then I'll tell you what the story is on One Step Beyond.
@@ -2375,14 +2381,35 @@ One of my favorite programs on television is called One Step Beyond. Normally, i
 [03:41:26] George Noory:  
 Okay, why don't you spit out that email address? Well, I'll tell you what: just go to his website as well as Art Bell's, but his is infinite-energy.com. Okay, infinite-energy.com. And now tell me your story. Where did he go?
 
-[03:41:46] Caller 28 (Jim):  
-He disappeared. I have a copy of it someplace on video, but there he is. Took place in hello.
+[03:41:47] Eugene Mallove:  
+He disappeared.
+
+[03:41:48] Caller 28 (Jim):  
+I have a copy of it someplace on video, but-
+
+[03:41:51] George Noory:  
+There he is.
+
+[03:41:51] Caller 28 (Jim):  
+Took place in- Hello?
 
 [03:41:52] George Noory:  
 Yeah, go ahead.
 
 [03:41:53] Caller 28 (Jim):  
-It took place in the 1920s, judging by the cars which were driven at that time and I guess was a vice president or some federal official who drove up, and this man comes up to him, very well dressed, and he says, "Excuse me for interrupting you." You know, he pulled up in front of the White House or wherever it was. He says, "Excuse me for interrupting you, but I just had to get your attention." Uh huh. And he proceeds to empty all the gasoline out of the gas tank, takes a garden hose, and fills it up with water, and drops two pills in it. Uh huh. And the security guards, of course, are kind of shook up about the sort of man he was with.
+It took place in the 1920s, judging by the cars which were driven at that time and I guess was a vice president or some federal official who drove up, and this man comes up to him, very well dressed, and he says, "Excuse me for interrupting you." You know, he pulled up in front of the White House or wherever it was. He says, "Excuse me for interrupting you, but I just had to get your attention."
+
+[03:42:19] Eugene Mallove:  
+Uh huh.
+
+[03:42:20] Caller 28 (Jim):  
+And he proceeds to empty all the gasoline out of the gas tank, takes a garden hose, and fills it up with water, and drops two pills in it.
+
+[03:42:27] Eugene Mallove:  
+Uh huh.
+
+[03:42:28] Caller 28 (Jim):  
+And the security guards, of course, are kind of shook up about the sort of man he was with.
 
 But anyway, to make a long story short, they put they develop put together an engine in a laboratory, and under totally controlled conditions. They drop these two pills into the water. First, they test the water to make sure there's nothing in it.
 

@@ -1121,7 +1121,13 @@ It was about 11:30 at night. Had been visiting some friends in Breckenridge and 
 I do indeed.
 
 [02:04:51] Caller 6 (Ann):  
-And while heading up Hoosier Pass toward my home, I saw an object in the air. Of course, at my angle, it was easier to see in the air because I was headed up the side of the mountain. Uh huh. And I figured that this object was probably an airplane because I saw red lights.
+And while heading up Hoosier Pass toward my home, I saw an object in the air. Of course, at my angle, it was easier to see in the air because I was headed up the side of the mountain.
+
+[02:05:00] Art Bell:  
+Uh huh.
+
+[02:05:01] Caller 6 (Ann):  
+And I figured that this object was probably an airplane because I saw red lights.
 
 [02:05:05] Art Bell:  
 Right.
