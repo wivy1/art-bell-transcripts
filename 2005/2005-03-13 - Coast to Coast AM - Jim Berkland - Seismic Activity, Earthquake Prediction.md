@@ -1906,7 +1906,7 @@ Okay, east of the Rockies, you're on the air with Jim Berkland. Hello.
 Yes, I have four quick questions for you and your guest.
 
 [02:19:58] Art Bell:  
-Four might be too many.
+Four might be too many. Let's-
 
 [02:20:00] Caller 15:  
 All right, I'll cut it down to three. The first question has to do with the Earth's magnetic field reversing. I saw a documentary that says every 300,000 years or more, it flips over from north to south and back to south, and the north pole goes down. The positive goes to the south, and the -
@@ -1915,7 +1915,13 @@ All right, I'll cut it down to three. The first question has to do with the Eart
 And so your question is: Is that true or what?
 
 [02:20:23] Caller 15:  
-Yeah, my question is: Would this have an effect on the plates, the electromagnetic phenomena? And okay, and my -
+Yeah, my question is: Would this have an effect on the plates, the electromagnetic phenomena? And-
+
+[02:20:34] Jim Berkland:  
+Okay, now-
+
+[02:20:34] Caller 15:  
+And my second-
 
 [02:20:35] Art Bell:  
 All right, hold it, hold it right there. Would the tectonic plates go nuts if we had a reversal?
@@ -1925,6 +1931,9 @@ No.
 
 [02:20:42] Art Bell:  
 No?
+
+[02:20:43] Jim Berkland:  
+No.
 
 [02:20:43] Caller 15:  
 The electromagnetic field of the earth.
@@ -1942,10 +1951,13 @@ Well, it goes through a zero, a null point. When you shift when the magnetic nee
 There are others, though, have said they occur quite quickly, relatively quickly.
 
 [02:21:07] Jim Berkland:  
-Well, well, show me an example. I mean, we have the rock example, and there are very few zones that show transitions. But where they do, the ages show it takes several thousand years, like three or four.
+Well, well, show me an example. I mean, we have the rock example, and there are very few zones that show transitions. But where they do, the ages show it takes several thousand years, like three or four thou-
 
 [02:21:18] Art Bell:  
-Okay. Okay.
+Okay. All right.
+
+[02:21:18] Caller 15:  
+Okay, my second-
 
 [02:21:18] Jim Berkland:  
 Anyway, when it goes through a null point, we have no protective ionosphere.
@@ -1966,19 +1978,25 @@ My-
 Second question?
 
 [02:21:30] Caller 15:  
-My second question has to do with I watched a documentary by the U.S. Geological Survey, and they said that the Mississippi River and the reason why Louisiana is below sea level was the fact that there was a magnitude point twelve or fifteen earthquake that shifted that part of the United States.
+My second question has to do with I watched a documentary by the U.S. Geological Survey, and they said that the Mississippi River and the reason why Louisiana is below sea level was the fact that there was a magnitude point twelve or fifteen
+
+[02:21:46] Jim Berkland:  
+Ah.
+
+[02:21:47] Caller 15:  
+Earthquake that shifted that part of the United States.
 
 [02:21:50] Jim Berkland:  
 Oh gosh, that wouldn't have been from the USGS.
 
-[02:21:52] Caller 15:  
-Okay, well -
+[02:21:52] Art Bell:  
+Okay. Well, we're going to hold it to two.
 
 [02:21:52] Jim Berkland:  
 There was a magnitude 8, three of them in 1811, 1812 that caused the Mississippi to reverse. But Louisiana is not below sea level.
 
 [02:22:01] Art Bell:  
-Let's you know, let's get something straight right here. I you read in a lot of science fiction about magnitude 11, 12, 13, 14. Are these things possible or not? Is 10 the biggest earthquake that could happen?
+You know, let's get something straight right here. You read in a lot of science fiction about magnitude 11, 12, 13, 14. Are these things possible or not? Is 10 the biggest earthquake that could happen?
 
 [02:22:18] Jim Berkland:  
 There's no theoretical limit except the strength of the rocks. The rocks have to store up strain.
@@ -2011,7 +2029,13 @@ Hello. This is Dan from California.
 Hello, Dan.
 
 [02:23:11] Caller 16 (Dan):  
-I'm glad to speak to you guys this morning, Jim and Art. Or Art and Jim.
+I'm glad to speak to you guys this morning, Jim and Art.
+
+[02:23:13] Jim Berkland:  
+Great.
+
+[02:23:14] Caller 16 (Dan):  
+Or Art and Jim.
 
 [02:23:15] Art Bell:  
 Yes.
