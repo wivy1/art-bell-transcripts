@@ -310,10 +310,22 @@ Infiltrate?
 Well, he wanted to attend meetings that were designed for people who had ET experiences and didn't have one, and I would imagine he was doing it on Uncle Sam's dime.
 
 [00:32:08] Art Bell:  
-Huh. Ah, fascinating. All right, you've written a book called Close Extraterrestrial Encounters. You've researched, what, about a hundred-
+Huh. Ah, fascinating. All right, you've written a book called Close Extraterrestrial Encounters. You've researched, what, about 100-
 
 [00:32:16] Richard Boylan:  
-Well, hundred cases now, plus 30. 131 is going to walk in this week, and these are ones I've talked to at length, not just quick phone calls or quarter conversations. But-
+Well,
+
+[00:32:17] Art Bell:  
+100 cases?
+
+[00:32:17] Richard Boylan:  
+130 cases now, plus.
+
+[00:32:18] Art Bell:  
+130.
+
+[00:32:20] Richard Boylan:  
+131's going to walk in this week, and these are ones I've talked to at length, not just quick phone calls or quarter conversations. But-
 
 [00:32:31] Art Bell:  
 Well, you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real, we are being visited, they are here, or have been here, or are coming? What have you concluded?

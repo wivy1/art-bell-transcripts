@@ -576,25 +576,43 @@ Thank you. And so the reverse is true. They feel, they think on this on the airp
 Well, you got to believe in conspiracies, don't you? Because look what they just did. I mean, what kind of complex operation, David, would it have been for somebody to simultaneously hijack four jets, plow them into two 110-story buildings, bring the buildings down, killing thousands, and then plow into the Pentagon on top of that, and probably if Flight 93 hadn't stopped, courtesy of the passengers, real heroes. That would have plowed into the White House.
 
 [00:56:23] David Hagberg:  
-I couldn't have written those heroes on that flight. That would have been hard. That the my publisher would have said, "No, come on, we're not. We're that average people aren't that heroic, but average people are that heroic. Apparently they are. A monument should be made. You got to understand that Osama bin Laden isn't some need your stupid guy. You know, some a lot of Americans now think all Arabs are stupid, which is hardly the truth. This guy is very very bright, very well educated, and we can get into his background later. But he started this thing called he didn't start it, but he took over a thing called Al Qaeda or Al Qaeda. I mean, it just means loosely the base, and he surround has surrounded himself with doctors, lawyers, building engineers. You want to bring down a building? Let's talk to the engineers. The CEO has done.
+I couldn't have written those heroes on that flight. That would have been hard. That the my publisher would have said, "No, come on, we're not. We're that average people aren't that heroic." But average people are that heroic.
+
+[00:56:35] Art Bell:  
+Apparently they are.
+
+[00:56:36] David Hagberg:  
+A monument should be made. You got to understand that Osama bin Laden isn't some knee-jerk stupid guy. You know, some a lot of Americans now think all Arabs are stupid, which is hardly the truth. This guy is very very bright, very well educated, and we can get into his background later. But he started this thing called he didn't start it, but he took over a thing called Al Qaeda or Al Qaeda. I mean, it just means loosely the base, and he surround has surrounded himself with doctors, lawyers, building engineers. You want to bring down a building? Let's talk to the engineers and see how it's done.
 
 [00:57:13] Art Bell:  
 Did you say that Al Qaeda means the base?
 
 [00:57:16] David Hagberg:  
-Means the base. Well, it was started up by my brain at this hour of the morning. There is a there is an Arab terrorist who started this. I want to say Pakistani, but he's not. He's probably Yemeni or something. And they started in Pakistan near the border with Afghanistan. It was for the freedom fighters, the Afghani freedom fighters, when they're fighting the Russians.
+Means the base. Well, it was started up by a- My brain at this hour of the morning. There's a- was an Arab terrorist who started this. I want to say Pakistani, but he's not. He's probably Yemeni or something. And they started in Pakistan near the border with Afghanistan. It was for the freedom fighters, the Afghani freedom fighters, when they're fighting the Russians.
 
-[00:57:43] Art Bell:  
+[00:57:44] Art Bell:  
+Mm-hmm.
+
+[00:57:44] David Hagberg:  
 We call them Mujahideen.
 
-[00:57:45] David Hagberg:  
-Right. And it was a safe haven. It was a place where these guys could nobody shooting at them. They'd be trained. They'd be given good food, medicine, and weapons. By the way, in that war, we were some of the CIA was supplying Saddam Hussein, and I mean Osama bin Laden and his crew. And so, Osama took this over.
+[00:57:46] Art Bell:  
+Right.
 
-[00:58:06] Art Bell:  
+[00:57:46] David Hagberg:  
+And it was a safe haven. It was a place where these guys could nobody shooting at them. They'd be trained. They'd be given good food, medicine, and weapons. By the way, in that war, we were some of the CIA was supplying Saddam Hussein, and I mean Osama bin Laden and his crew. And so-
+
+[00:58:05] Art Bell:  
+Oh, he was fighting-
+
+[00:58:05] David Hagberg:  
+Osama took this over.
+
+[00:58:07] Art Bell:  
 He was fighting the Russians.
 
 [00:58:07] David Hagberg:  
-Yeah, fighting the Russians, absolutely. And he was very much in our corner. We were in his corner. And so this base, he took it over, and it's a weird one. Santa Barbara, California, supposedly got a got links. I want to say Garden City, New Jersey, or out there somewhere has got links to this. And it's very loose. I mean, they don't have meetings as such. Let's say there's bin Laden and Moshari, his number two guy, and there's maybe ten or twelve and the men in the elite circle, and then it goes out in the cells all around the world. And each cell doesn't know what the other one's doing, but if he wants to know, let's say how to take down the building, they'll get together with a couple of building engineers and say, "Well, you do it this way. You can put a couple of bombs in the basement of this place and knock over one tower. It'll fall into the other tower and knock everything down. At the same time, we'll throw in a little cyanide gas to go through the system to kill the rescue workers." Well, they tried that a few years ago, and it didn't work. And it should have been a wake-up call because some of the guys they arrested for that bombing of the World Trade Center were trained airline pilots.
+Yeah, fighting the Russians, absolutely. And he was very much in our corner. We were in his corner. And so this base, he took it over, and it's a worldwide- Santa Barbara, California, supposedly got links. I want to say Garden City, New Jersey, or out there somewhere has got links to this. And it's very loose. I mean, they don't have meetings as such. Let's say there's bin Laden and Moshari, his number two guy, and there's maybe 10 or 12 in the- men in the elite circle, and then it goes out in the cells all around the world. And each cell doesn't know what the other one's doing, but if he wants to know, let's say how to take down the building, they'll get together with a couple of building engineers and say, "Well, you do it this way. You can put a couple of bombs in the basement of this place and knock over one tower. It'll fall into the other tower and knock everything down. At the same time, we'll throw in a little cyanide gas to go through the system to kill the rescue workers." Well, they tried that a few years ago, and it didn't work. And it should have been a wake-up call because some of the guys they arrested for that bombing of the World Trade Center were trained airline pilots.
 
 [00:59:16] Art Bell:  
 Oh, really?
