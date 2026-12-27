@@ -799,19 +799,25 @@ Well, thanks for the show.
 Right, thank you, sir, for the call. West of the Rockies, you're on the air. Hi.
 
 [00:49:31] Caller 12:  
-Hello. Hello. I'm calling from Cheyenne, Wyoming.
+Hello.
+
+[00:49:32] Art Bell:  
+Hello.
+
+[00:49:33] Caller 12:  
+Oh, I'm calling from Cheyenne, Wyoming.
 
 [00:49:34] Art Bell:  
 Well, great, KRAE.
 
-[00:49:38] Caller 12:  
-Yeah, K R E.
+[00:49:36] Caller 12:  
+And I'm a- Yeah, KRAE.
 
 [00:49:39] Art Bell:  
-Cre.
+Cray.
 
 [00:49:40] Caller 12:  
-And I'm in a first-time caller.
+And I'm a first-time caller.
 
 [00:49:42] Art Bell:  
 Well, good.
@@ -820,10 +826,10 @@ Well, good.
 And I was thinking about all this movement, America for the Americans. There's only one problem with that. We're all Americans. But if you want to get down to the real Americans, then we got to go back to the Indians.
 
 [00:50:03] Art Bell:  
-Well, that was then. This is now. I mean. Yeah,
+Well, that was then. This is now. I mean-
 
 [00:50:07] Caller 12:  
-I know. But what I'm saying is that everybody here is an American.
+Yeah, I know. But what I'm saying is that everybody here is an American.
 
 [00:50:12] Art Bell:  
 Yes.
@@ -1210,7 +1216,13 @@ Hello there.
 Glad to have you. Where are you?
 
 [01:06:18] Caller 17:  
-Oh gosh, fabulous! I'm in Beaverton, Oregon, on KEX. Yes, sir. I was calling regarding the blood sucker, the goat sucker.
+Oh gosh, fabulous! I'm in Beaverton, Oregon, on KEX.
+
+[01:06:22] Art Bell:  
+Yes, sir.
+
+[01:06:23] Caller 17:  
+I was calling regarding the blood sucker, the goat sucker.
 
 [01:06:27] Art Bell:  
 Yes.
@@ -1225,7 +1237,19 @@ Well, I don't see how.
 Well, you know, it's common knowledge that the Yeti's a finicky eater.
 
 [01:06:42] Art Bell:  
-I'll tell you what; it'd be cool though to see a goat sucker Yeti fight. Now turn your radio off, sir. Oh, I'm sorry, I'm too far away from the radio. Okay, well then, thank you for the call and have a good morning. People have got to have their radios close enough to get them off. Wouldn't you like to see a a Yeti goat sucker fight? That'd be something to see. I once saw a habu mongoose in on Okinawa. Frankly, that was kind of brutal, and I didn't like it. But a Yeti Bigfoot fight? A Yeti Bigfoot fight. Yeti versus the goat sucker. That's a hard one to call. Wildcard line, you're on the air. Hello. Hello there. Hi. Hi.
+Now I'll tell you what'd be cool, though, to see a goat sucker Yeti fight. Now turn your radio off, sir.
+
+[01:06:50] Caller 17:  
+Oh, I'm sorry, I'm too far away from the radio.
+
+[01:06:54] Art Bell:  
+Okay, well then, thank you for the call and have a good morning. People have got to have their radios close enough to get them off. Wouldn't you like to see a Yeti goat sucker fight? That'd be something to see. I once saw a habu mongoose in on Okinawa. Frankly, that was kind of brutal, and I didn't like it. But a Yeti Bigfoot fight? A Yeti Bigfoot fight. Yeti versus the goat sucker. That's a hard one to call. Wildcard line, you're on the air. Hello. Hello there.
+
+[01:07:33] Caller 18 (Laura):  
+Hi.
+
+[01:07:34] Art Bell:  
+Hi.
 
 [01:07:34] Caller 18 (Laura):  
 Who's this?

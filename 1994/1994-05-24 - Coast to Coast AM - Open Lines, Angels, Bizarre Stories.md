@@ -2407,13 +2407,19 @@ Well, maybe. But these people are dying within 24 hours. That would seem a bit s
 On the wild card line, you're on the air. Hello.
 
 [02:17:48] Caller 28:  
-Yeah. Hi. Good morning, Alaska here. K N I.
+Yeah. Hi. Good morning, Alaska here. KENI.
 
 [02:17:51] Art Bell:  
 Yes, sir.
 
 [02:17:51] Caller 28:  
-Yeah. I wanted to comment on the Denny's thing. First of all, the discrimination. Yes. I think maybe Denny's maybe now will straighten up their act and treat people a little bit more equally. It doesn't matter what color you are. Everybody should be treated the same when you walk in.
+Yeah. I wanted to comment on the Denny's thing. First of all, the discrimination.
+
+[02:17:57] Art Bell:  
+Yes.
+
+[02:17:57] Caller 28:  
+I think maybe Denny's maybe now will straighten up their act and treat people a little bit more equally. It doesn't matter what color you are. Everybody should be treated the same when you walk in.
 
 [02:18:07] Art Bell:  
 I think so. Yes. I mean, there might be some conditions under which you would reach a judgment about somebody based on old raggedy clothes and the street look and all the rest of it. You might ask them to pay first, no matter what their color. But a policy that allows that is too easily twisted into one that discriminates.
