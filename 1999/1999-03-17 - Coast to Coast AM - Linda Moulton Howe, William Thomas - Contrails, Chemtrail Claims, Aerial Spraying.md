@@ -1678,7 +1678,13 @@ If you are in the media and you would like to follow up, if you have the guts to
 Thanks, Art.
 
 [03:14:14] Art Bell:  
-Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program. No, go ahead. I don't know really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First-time caller line. You're on the air with William Thomas.
+Delayed Christmas traffic. That's going to go down in the annals of—it's kind of like it's kind of like the young lady who wrote to the SOHO people about the possibility of a super sun flare, and I don't know if you heard this on my program.
+
+[03:14:34] William Thomas:  
+No, go ahead.
+
+[03:14:35] Art Bell:  
+I don't know, really. Well, she sent them email, and they passed it around. You could see the email was bounced from one scientist to another. Ah, and and you know there were comments like, "Jan, can you take this one?" And Harry, will you please answer this email? And finally, it got through all the scientists. It got to the PR guy, and he sent an answer back to this young lady. And the answer was, to quote Paul McCartney, "Tomorrow it may rain, so I'll follow the sun." Yeah, that that was the answer she got. Tomorrow it may rain, so I'll follow the sun. McCartney quote. First-time caller line. You're on the air with William Thomas.
 
 [03:15:18] Caller 11:  
 Hi, Art. Hi, William.

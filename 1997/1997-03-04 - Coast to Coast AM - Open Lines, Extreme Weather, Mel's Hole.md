@@ -1395,7 +1395,13 @@ Art?
 Yes.
 
 [01:16:02] Caller 21 (Brian):  
-Hi, this is Brian from Birmingham. Hi. Hi. listen, I'm a trained biologist, and I was pondering the question of cloning the other day. And it occurred to me that if you wanted to produce, like, if you were a male, and you're aware that there's 23 pairs of chromosomes in the human genome, that if you wanted to create a female version of yourself, all you would need to do is to copy over the X chromosome again, get rid of the Y one, and you'd have to put that in an egg cell and germinate it.
+Hi, this is Brian from Birmingham.
+
+[01:16:04] Art Bell:  
+Hi.
+
+[01:16:05] Caller 21 (Brian):  
+Hi. Well, listen, I'm a trained biologist, and I was pondering the question of cloning the other day. And it occurred to me that if you wanted to produce, like, if you were a male, and you're aware that there's 23 pairs of chromosomes in the human genome, that if you wanted to create a female version of yourself, all you would need to do is to copy over the X chromosome again, get rid of the Y one, and you'd have to put that in an egg cell and germinate it.
 
 [01:16:31] Art Bell:  
 Well, yeah. You know what? I thought the same thing, and I had an expert on cloning the other morning.

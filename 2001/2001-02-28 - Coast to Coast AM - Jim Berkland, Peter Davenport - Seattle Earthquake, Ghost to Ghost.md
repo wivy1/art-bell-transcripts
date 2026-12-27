@@ -2220,7 +2220,13 @@ And we figured we were all so smart, ha ha ha. Well, my buddy dared me for $100 
 Canadian hundred dollars, I guess.
 
 [02:27:49] Caller 17:  
-Yeah, like I was hoping it would have been American, but it was a Canadian. And a hundred bucks is a hundred bucks. So I'm like, all right, you're on. I didn't think nothing of it. And so I was like, yeah, whatever. I get up there, I'm just shaking. I can feel this. It's like dark, and I can see the shadows moving. I'm like, it's just trick of the car lights. I get up, and I put my foot in. I'm about 2 feet in, and I see the shadow come towards me, and I get all icy. I'm all cold, and this bird just flies right over my head. I'm out of there like a bat out of heck, because I'm terrified of birds. And I go booking back to the car, and they're all laughing at me. I'm like, okay, whatever. And we go, we end up going back home because it's late and everyone's tired. So we drop everybody, everyone off, and we go to my buddy's place, and he's way up in the west end of the city, in what we like to call the ghetto part. It's like the poorer side of town. And we're watching the videotape, and we're watching the videotape of when I go in to the into the house. Yes. When I come running out, there's no bird. It's a giant shadow that chases me out.
+Yeah, like I was hoping it would have been American, but it was a Canadian. And a hundred bucks is a hundred bucks. So I'm like, all right, you're on. I didn't think nothing of it. And so I was like, yeah, whatever. I get up there, I'm just shaking. I can feel this. It's like dark, and I can see the shadows moving. I'm like, it's just trick of the car lights. I get up, and I put my foot in. I'm about 2 feet in, and I see the shadow come towards me, and I get all icy. I'm all cold, and this bird just flies right over my head. I'm out of there like a bat out of heck, because I'm terrified of birds. And I go booking back to the car, and they're all laughing at me. I'm like, okay, whatever. And we go, we end up going back home because it's late and everyone's tired. So we drop everybody, everyone off, and we go to my buddy's place, and he's way up in the west end of the city, in what we like to call the ghetto part. It's like the poorer side of town. And we're watching the videotape, and we're watching the videotape of when I go into the house.
+
+[02:28:50] Art Bell:  
+Yes.
+
+[02:28:51] Caller 17:  
+When I come running out, there's no bird. It's a giant shadow that chases me out.
 
 [02:28:56] Art Bell:  
 Do you have that on tape?

@@ -742,7 +742,19 @@ We enjoy your program so much.
 Well, thank you, and I'm glad you're going to apparently be able to tape it. West of the Rockies, you're on the air. Hello.
 
 [00:58:10] Caller 10:  
-Hi. Hi. I'm. I called. or actually, I was just listening about that kind of metal. Yes. On your radio.
+Hi.
+
+[00:58:11] Art Bell:  
+Hi.
+
+[00:58:11] Caller 10:  
+I'm— I called, or actually, I was just listening about that kind of metal—
+
+[00:58:16] Art Bell:  
+Yes.
+
+[00:58:16] Caller 10:  
+That's on your radio?
 
 [00:58:16] Art Bell:  
 Yes.

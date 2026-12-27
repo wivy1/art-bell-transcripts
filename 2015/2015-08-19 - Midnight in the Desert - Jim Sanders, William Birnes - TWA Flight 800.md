@@ -332,16 +332,55 @@ The They called it glue. They called it adhesive. So what they're
 When you say they, you mean the government?
 
 [00:44:05] Jim Sanders:  
-The government, the FBI, the NTSB, and they just started screaming from the rooftops that it was glue. It was glue. It was glue. And my best response at that time was, it was consistent with a solid fuel missile, which is partly correct, but not entirely correct. If I'd have had thermite on my lips then, I'm not sure what they would have said. But anyway, they used that. They went to Congress multiple times and told Congress, "Oh, there's red stuff all over every crash that there ever is, and it's just glue." And what it is is you know it's this intense heat thermite stuff. So they're saying TWA used thermite glue. So and there was smoking in those days in passenger planes. So every TWA airplane would have burned up. Yeah,
+The government, the FBI, the NTSB, and they just started screaming from the rooftops that it was glue. It was glue. It was glue. And my best response at that time was, it was consistent with a solid fuel missile, which is partly correct, but not entirely correct. If I'd have had thermite on my lips then, I'm not sure what they would have said. But anyway, they used that. They went to Congress multiple times and told Congress, "Oh, there's red stuff all over every crash that there ever is, and it's just glue." And what it is is you know it's this intense heat thermite stuff. So they're saying TWA used thermite glue. So and there was smoking in those days in passenger planes. So every
+
+[00:44:48] Art Bell:  
+I remember.
+
+[00:44:48] Jim Sanders:  
+TWA airplane would have burned up, you know.
 
 [00:44:52] Art Bell:  
-I remember. I smoked in them. It was nice, actually. So, I mean, where do we where does this go now? If you prove that this was shot down, the video seems to prove it. The official investigation would have to be all bunk. You seem to be showing that. Yes. So where do you take this? I mean, you know the bottom line conclusion, if all this is true, is we shot down our own civilian aircraft. Right.
+Yep, I remember. I smoked in them. It was nice, actually. So, I mean, where do we where does this go now? If you prove that this was shot down, the video seems to prove it. The official investigation would have to be all bunk. You seem to be showing that.
+
+[00:45:17] Jim Sanders:  
+Yes.
+
+[00:45:17] Art Bell:  
+So where do you take this? I mean, you know the bottom line conclusion, if all this is true, is we shot down our own civilian aircraft.
+
+[00:45:28] Jim Sanders:  
+Right, and—
 
 [00:45:28] William Birnes:  
-And then the story, and then the story takes a whole other turn because what happens is after Jim's article, after Jim was referred to in the Riverside Press Enterprise saying he actually was in possession of the red residue of swatches of seatbacks with red residue on them, then the FBI turns its attention to Sanders. I see, and to Sanders' wife, and there begins a long process in which they literally say to Sanders, "Give us the name of the person who gave you that material from the hangar, and we will not indict you." In other words, you are a journalist. Reveal your source.
+And then the story takes a whole other turn because what happens is after Jim's article, after Jim was referred to in the Riverside Press Enterprise saying he actually was in possession of the red residue of swatches of seatbacks
+
+[00:45:46] Art Bell:  
+Yes.
+
+[00:45:46] William Birnes:  
+With red residue on them, then the FBI turns its attention to Sanders.
+
+[00:45:52] Art Bell:  
+I see.
+
+[00:45:52] William Birnes:  
+And to Sanders' wife, and there begins a long process in which they literally say to Sanders, "Give us the name of the person who gave you that material from the hangar, and we will not indict you." In other words, you are a journalist.
+
+[00:46:06] Art Bell:  
+Yeah.
+
+[00:46:06] William Birnes:  
+Reveal your source.
 
 [00:46:07] Art Bell:  
-Yeah, I got it. He doesn't do it right, Jim. So they wanted the name of the person. Somebody did give you that, or gave it to your wife. Is that right?
+Yeah, I got it.
+
+[00:46:08] William Birnes:  
+He doesn't do it.
+
+[00:46:09] Art Bell:  
+Right. Jim, so they wanted the name of the person. Somebody did give you that, or gave it to your wife. Is that right?
 
 [00:46:17] Jim Sanders:  
 No. Well, my wife knew who it was because she introduced me to him. He was a seven forty seven pilot, and she was a instructor for TWA and a flight attendant as well. And because of that thin line right there, when I went face to face with the government, along with my attorney at that time, Jeff Schranger, and told them we're not giving you anything, and they go, okay, tough guy, we're gonna indict, we're gonna target.

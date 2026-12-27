@@ -973,7 +973,10 @@ So I was early on into this thing.
 So you could be the father of anti-aging.
 
 [01:30:29] Ronald Klatz:  
-Well, some people have called me that, Ennis. Okay.
+Well, some people have called me that and worse.
+
+[01:30:31] Art Bell:  
+Okay. Well—
 
 [01:30:31] Ronald Klatz:  
 But when I got started talking about life expectancies of 100 years of age, got tomatoes thrown at me by my colleagues in medicine.
@@ -1810,7 +1813,13 @@ Because they're supposed to be beautiful and superior, you know, just as a broad
 Gotcha.
 
 [02:20:50] Ronald Klatz:  
-The Art Bell Radio Telethon for anti- for a Clinical Center of Excellence in anti-aging medicine for a nonprofit, federally registered five hundred one c three art. you could be immortal just from that. You could be the patron saint.
+But the Art Bell Radio Telethon for anti- for a Clinical Center of Excellence in anti-aging medicine for a nonprofit, federally registered 501(c)(3). Art, you could be immortal just from that.
+
+[02:21:03] Art Bell:  
+Oh.
+
+[02:21:03] Ronald Klatz:  
+You could be the patron saint of all of anti-aging.
 
 [02:21:04] Art Bell:  
 Well, I know, but that's the old kind of immortality where you simply are remembered well.
