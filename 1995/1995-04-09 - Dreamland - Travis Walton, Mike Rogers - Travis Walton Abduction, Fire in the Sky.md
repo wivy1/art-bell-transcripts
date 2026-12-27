@@ -726,7 +726,7 @@ Four days' worth of searching altogether.
 How many men were involved in that?
 
 [00:35:15] Mike Rogers:  
-Oh, gosh, fifty to a hundred. I don't know how many. I'd just be taking guesses. I don't think anybody knows that actual figure. But it eventually involved aircraft and helicopters, helicopters and dogs. And you know what's funny about the search? The one thing that I always bring up about it that the movie never showed is that this search was so thorough that these guys would come back from a jog out and around with their hands full of debris that they had found in the woods.
+Oh, gosh, 50 to 100. I don't know how many. I'd just be taking guesses. I don't think anybody knows that actual figure. But it eventually involved aircraft and helicopters, helicopters and dogs. And you know what's funny about the search? The one thing that I always bring up about it that the movie never showed is that this search was so thorough that these guys would come back from a jog out and around with their hands full of debris that they had found in the woods.
 
 Everything from pop tops to beer cans to old oil bottles. You name it. Old pieces of logging equipment. You know pieces of cable and whatnot.
 

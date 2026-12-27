@@ -110,7 +110,7 @@ I would have to not go along with the death penalty because I know if they if th
 Yes, but wait a minute, wait a minute. Let me stop you. My counter argument to that would be that if 27 have been taken off, then it's working, and you can only conjecture that we have sent on others that we have not caught. And I do not deny that may be the case, but in fact there's a long appeal process before people are executed, and that is how we pull off as many as 27 who we find later to be innocent with DNA tests and that kind of stuff.
 
 [00:13:32] Caller 2 (Will):  
-But no, but see, the people those twenty-seven that were taken off by people other than the state or the cities that that had them committed to the death row. They were taken off by civilians or lawyers out of the civilian part of the government and
+But no, but see, the people those 27 that were taken off by people other than the state or the cities that that had them committed to the death row. They were taken off by civilians or lawyers out of the civilian part of the government and
 
 [00:13:47] Art Bell:  
 Not the government. Well, that's how it's designed to work. If you are on death row, you will have a an attorney working your case, filing appeals, digging up new evidence, that kind of thing, right?

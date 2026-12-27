@@ -206,16 +206,16 @@ All right. I interview frequently some of our nation's best physicists, theoreti
 [00:23:51] Hugh Ross:  
 Well, there's a small handle we can get on what happened before. I mean, one reason why you're stumping them is that the Big Bang, based on the theory of general relativity, tells us that time is created when the universe begins. So, in that sense, before the beginning of the universe, there isn't time as we would know it and experience it.
 
-On the other hand, the space-time theorem of general relativity does state that if there is mass in the universe, and if the different objects in the universe, if their dynamics is governed by the equations of general relativity, then there must exist a cause independent of matter, energy, space, and time that's responsible for bringing into existence matter, energy, space, and time. And since we can state with great certainty that the universe does contain mass, and due to recent experiments that indeed the equations of general relativity reliably describe the dynamics of the universe, then through pure physics alone we can establish what did exist before the Big Bang, namely the causer that was responsible for bringing into existence matter, energy, and the ten space-time dimensions along which matter and energy are distributed. But beyond that, physics is silent.
+On the other hand, the space-time theorem of general relativity does state that if there is mass in the universe, and if the different objects in the universe, if their dynamics is governed by the equations of general relativity, then there must exist a cause independent of matter, energy, space, and time that's responsible for bringing into existence matter, energy, space, and time. And since we can state with great certainty that the universe does contain mass, and due to recent experiments that indeed the equations of general relativity reliably describe the dynamics of the universe, then through pure physics alone we can establish what did exist before the Big Bang, namely the causer that was responsible for bringing into existence matter, energy, and the 10 space-time dimensions along which matter and energy are distributed. But beyond that, physics is silent.
 
 [00:25:17] Art Bell:  
-You agree then with the theoretical physicists who believe there may be up to ten dimensions?
+You agree then with the theoretical physicists who believe there may be up to 10 dimensions?
 
 [00:25:24] Hugh Ross:  
-I'd say ten, not eleven, not nine, but ten.
+I'd say 10, not 11, not 9, but 10.
 
 [00:25:28] Art Bell:  
-Ten.
+10.
 
 [00:25:28] Hugh Ross:  
 Yes.
@@ -245,7 +245,7 @@ Would not all this be best expressed then with the sign of infinity? No beginnin
 It'd be better to describe it as infinity to the infinity power. In other words, in a single line of time, you can have an infinite number of cause and effect events sequentially strung out. But in a plane of time, you can have an infinity of an infinity of those kinds of cause and effect expressions.
 
 [00:27:16] Hugh Ross:  
-Now, it's not just time, it's also space. There are places where the Bible speaks about the equivalent of several dimensions of space beyond length, width, and height. The Bible is also the whole, only, holy book that explicitly describes God's attributes in a way that are impossible to fit into just length, width, height, and time, but are easily conceived within ten spacetime dimensions or more.
+Now, it's not just time, it's also space. There are places where the Bible speaks about the equivalent of several dimensions of space beyond length, width, and height. The Bible is also the whole, only, holy book that explicitly describes God's attributes in a way that are impossible to fit into just length, width, height, and time, but are easily conceived within 10 spacetime dimensions or more.
 
 [00:27:43] Art Bell:  
 Gentlemen, for both of you, or either one of you, when did this Big Bang occur?
@@ -299,7 +299,7 @@ Or time.
 Or time. Then there was- That- that's impossible to contemplate. Where there is an absence, there is, as I understand it, space.
 
 [00:30:51] Hugh Ross:  
-Well, it doesn't mean that there was nothing. I mean, what you see in the Book of Hebrews is that the universe that we can detect was made from that which we cannot detect. While we're capable of making measurements within length, width, height, time, six more dimensions now, and matter and energy. That's not where the universe came from, according to the Bible. That's not where it came from, according to the space-time theorem of general relativity. So what that tells us is there's something beyond matter, energy, and ten space-time dimensions, and that something is the possibility of cause and effect activity.
+Well, it doesn't mean that there was nothing. I mean, what you see in the Book of Hebrews is that the universe that we can detect was made from that which we cannot detect. While we're capable of making measurements within length, width, height, time, six more dimensions now, and matter and energy. That's not where the universe came from, according to the Bible. That's not where it came from, according to the space-time theorem of general relativity. So what that tells us is there's something beyond matter, energy, and 10 space-time dimensions, and that something is the possibility of cause and effect activity.
 
 [00:31:28] Art Bell:  
 God.
@@ -787,7 +787,7 @@ Good evening.
 Good evening, Yale
 
 [01:32:20] Caller 2:  
-Attis. Good evening, gentlemen. I have a couple of questions. One of the first question is is that a while ago, what ten dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
+Attis. Good evening, gentlemen. I have a couple of questions. One of the first question is is that a while ago, what 10 dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
 
 [01:32:34] Hugh Ross:  
 Well, you're going to love this. They call them dimensions five, six, seven, eight, nine, and ten. Another appellation you find in literature is dimensions EFGHIJK. So this is such a new development in physics that we've not developed any names like length, width, height, and time. We really don't need to just to work up the mathematics. It's simply necessary to put subscripts or superscripts on these dimensions.
@@ -1053,7 +1053,7 @@ Exactly. I mean, all you got to do is look at the last two chapters of the Bible
 So Jesus Christ would have had to have come had not Adam and Eve eaten the fruit, because the creation, God's creation, was not perfect.
 
 [01:59:24] Hugh Ross:  
-God's creation was not perfect. It was the perfect creation, given the existence of evil in God's creation system. In other words, the laws of physics that we see, the ten spacetime dimensions, that's really the perfect situation for dealing with evil. But once evil is dispensed with, we have to look forward to a new creation that is far superior to anything we see in our ten spacetime dimensions.
+God's creation was not perfect. It was the perfect creation, given the existence of evil in God's creation system. In other words, the laws of physics that we see, the 10 spacetime dimensions, that's really the perfect situation for dealing with evil. But once evil is dispensed with, we have to look forward to a new creation that is far superior to anything we see in our 10 spacetime dimensions.
 
 [01:59:53] Caller 5 (Sherry):  
 So even if man hadn't sinned yet, there was evil. So Christ still would have had to have come.
@@ -1459,10 +1459,10 @@ I'm in Miami, but I get you a little wave, Titusville.
 Miami. All right.
 
 [02:37:18] Caller 11:  
-Okay. If we can perceive that God exists in ten dimensions, can I speculate that beyond those dimensions there is molecular mass? And if there is, can we conceive that there is any conceivable molecular existence beyond creation?
+Okay. If we can perceive that God exists in 10 dimensions, can I speculate that beyond those dimensions there is molecular mass? And if there is, can we conceive that there is any conceivable molecular existence beyond creation?
 
 [02:37:40] Hugh Ross:  
-Molecular, no. These ten dimensions define the realm for the operation of matter and energy and the laws of physics. Beyond the ten spacetime dimensions, different physics, different dimensionality. That's the realm of God, hell, heaven, etc. But the scriptures make it clear that the physics and the dimensionality is very different from what exists in our universe.
+Molecular, no. These 10 dimensions define the realm for the operation of matter and energy and the laws of physics. Beyond the 10 spacetime dimensions, different physics, different dimensionality. That's the realm of God, hell, heaven, etc. But the scriptures make it clear that the physics and the dimensionality is very different from what exists in our universe.
 
 [02:38:05] Caller 11:  
 But you do say that there's molecular. Can you conceive that there is molecular mass, molecules existing beyond creation?
@@ -1477,7 +1477,7 @@ In fact, molecules are impossible unless you live in a universe described by thr
 Okay, I have a theory called dialectical checks and balance, and you know, one thing happens as a result of another. So that if there's molecular expansion, that there has to be creation outside of a because one thing happens as a result of another. You know,
 
 [02:38:50] Hugh Ross:  
-I'm not denying that there's creation beyond the ten spacetime dimensions. I'm simply saying that it's not molecular. It's not like atoms and molecules or planets and stars because those kinds of entities do require three very large, rapidly expanding dimensions of space. Otherwise, you get unstable orbits.
+I'm not denying that there's creation beyond the 10 spacetime dimensions. I'm simply saying that it's not molecular. It's not like atoms and molecules or planets and stars because those kinds of entities do require three very large, rapidly expanding dimensions of space. Otherwise, you get unstable orbits.
 
 [02:39:11] Art Bell:  
 Aha, that would be true. Gentlemen, we are just about out of time, and I want to be able to roll over again for people who would like information. There is your website. We presently have a link, but if you would please give the website address again.

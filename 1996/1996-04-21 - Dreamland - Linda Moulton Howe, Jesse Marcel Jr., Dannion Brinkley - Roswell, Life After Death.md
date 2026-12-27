@@ -1252,7 +1252,7 @@ The person, Steven Seagal, is a very good friend of mine, and so is James Redfie
 Dannion, we're about out of time. His other question was with regard to prophecy, and I don't see how he could have listened to tonight's program.
 
 [01:54:23] Dannion Brinkley:  
-There's been thirty or forty really good ones,
+There's been 30 or 40 really good ones,
 
 [01:54:25] Art Bell:  
 And not heard a lot of prophecy. Close in at that, and a lot of shockers. Dannion,

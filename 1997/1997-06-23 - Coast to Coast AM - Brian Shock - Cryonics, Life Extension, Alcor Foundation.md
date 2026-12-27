@@ -236,7 +236,7 @@ A little early, yes. Are no doubt there are candidates you have. Let me ask you 
 We have 35.
 
 [00:33:24] Art Bell:  
-Thirty-five. How many are entire bodies versus heads?
+35. How many are entire bodies versus heads?
 
 [00:33:30] Brian Shock:  
 Right now, it's 13 whole body patients and 22 head only patients.

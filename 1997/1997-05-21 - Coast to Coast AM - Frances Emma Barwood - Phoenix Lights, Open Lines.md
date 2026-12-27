@@ -602,7 +602,7 @@ We saw huge lights, huge lights. It wasn't just me. Probably about 60 other peop
 60 other people?
 
 [00:47:03] Caller 1:  
-Yeah, about sixty. They were at the putt putt. It's putt putt driving range as well.
+Yeah, about 60. They were at the putt putt. It's putt putt driving range as well.
 
 [00:47:07] Art Bell:  
 Uh huh. So in other words, you were outside.

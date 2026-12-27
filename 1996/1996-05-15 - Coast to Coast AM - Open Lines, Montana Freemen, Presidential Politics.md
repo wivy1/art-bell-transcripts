@@ -65,10 +65,10 @@ Oh well, okay then, let's-
 The peers were supposed to be people that knew your character and knew who you were.
 
 [00:25:09] Art Bell:  
-Yeah, nah, nah, nah. Well, look, does that mean that if you've got a purse snatcher, why the government is going to have to go out and get twelve purse snatchers?
+Yeah, nah, nah, nah. Well, look, does that mean that if you've got a purse snatcher, why the government is going to have to go out and get 12 purse snatchers?
 
 [00:25:20] Caller 1:  
-Well, of course, their character would have to be questioned also, and if it was twelve purse snatchers that was on the jury, I don't think you'd have that.
+Well, of course, their character would have to be questioned also, and if it was 12 purse snatchers that was on the jury, I don't think you'd have that.
 
 [00:25:28] Art Bell:  
 Okay, well then, shall we go find 12 people who have floated hot checks? Would that be a jury?

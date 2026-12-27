@@ -975,10 +975,10 @@ Right, I got that. Go ahead.
 [01:19:18] Caller 12 (Smoky):  
 I wanted to ask Jordan - well, I agree with everything that you said. I've always believed that the government lies to us about everything, and that we don't really know what's going on, and that we've contacted aliens, and that they have technological breakthroughs that we don't know about and that they control us through TV and radio and cable and newspapers.
 
-And I have a - I had a theory and I wondered if you had heard of it and what you had to say about it - was that I also believe that they lie to us about how many people there are on the planet. They say there's five billion, and really there's like closer to like a million people, and that, like-
+And I have a - I had a theory and I wondered if you had heard of it and what you had to say about it - was that I also believe that they lie to us about how many people there are on the planet. They say there's 5 billion, and really there's like closer to like 1 million people, and that, like-
 
 [01:19:54] Art Bell:  
-A million? Excuse me.
+1 million? Excuse me.
 
 [01:19:55] Caller 12 (Smoky):  
 Well, when you watch - when you watch on TV, like the Indy 500 and then when you watch like a sports show or a basketball game or a concert, those people in the audiences are either the same people that they use or holographic images.

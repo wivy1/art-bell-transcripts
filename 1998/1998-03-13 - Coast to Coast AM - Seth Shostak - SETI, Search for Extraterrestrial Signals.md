@@ -263,7 +263,7 @@ Listen, I understood it, and if I understood it, you know, anybody could have un
 So okay, so but again, the question: How much of the sky have you actually surveyed?
 
 [00:19:29] Seth Shostak:  
-Very small amount. We've in this particular project, Project Phoenix, we have a list of a thousand star systems on our hit list, if you want to call it that. Okay.
+Very small amount. We've in this particular project, Project Phoenix, we have a list of 1,000 star systems on our hit list, if you want to call it that. Okay.
 
 [00:19:40] Art Bell:  
 You better be careful with that word. Okay.
@@ -281,7 +281,7 @@ That's the maybe that's a bad word too. But anyhow, that's the official candidat
 There you go. Candidates, that's better.
 
 [00:19:50] Seth Shostak:  
-Yeah, I'm not sure. Okay. Now candidates, and we've gone through about a third of the list. But even when you've gone through a thousand candidates, you know, a thousand nearby stars, they're on the order of a half trillion stars in our galaxy. Yes. Just our galaxy. So this has been likened to trying to find a needle in a haystack, and you know, we've taken maybe a teaspoonful of hay so far and not found the needle. And so it's kind of early days to say that maybe we should give up.
+Yeah, I'm not sure. Okay. Now candidates, and we've gone through about a third of the list. But even when you've gone through 1,000 candidates, you know, 1,000 nearby stars, they're on the order of a half trillion stars in our galaxy. Yes. Just our galaxy. So this has been likened to trying to find a needle in a haystack, and you know, we've taken maybe a teaspoonful of hay so far and not found the needle. And so it's kind of early days to say that maybe we should give up.
 
 [00:20:15] Art Bell:  
 Can you focus specifically on one star? I'm asking you a question about beam width now, in effect. In other words, can you be that narrow so that you're looking at one particular star or system?

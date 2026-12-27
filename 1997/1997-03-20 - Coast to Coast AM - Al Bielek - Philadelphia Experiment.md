@@ -1530,10 +1530,10 @@ Part of the antenna was missing. What happened to the men in the steel was quite
 How many lived?
 
 [01:38:48] Al Bielek:  
-Ah, totally at that time, out of twenty-five, there was about twenty who lived. Ah, no, it was less than that. It was about eighteen.
+Ah, totally at that time, out of 25, there was about 20 who lived. Ah, no, it was less than that. It was about 18.
 
 [01:38:58] Art Bell:  
-Eighteen.
+18.
 
 [01:38:59] Al Bielek:  
 And eventually, of course, full quarantine was applied to all of us. Those who were insane went to the funny farms and essentially never came out alive. They died there. And others who were not ill were still under quarantine. I was under quarantine, but not ill. And eventually, I got von Neumann, Dr. von Neumann, to arrange a marriage ceremony for myself and my girlfriend. And a son was born in February of '44. In any case, I remained with the Navy. They decided after all of this they didn't believe me. Von Neumann, of course, made the decision. He says, "Well, what you say is very interesting, but I don't really believe it. You have to prove it." I said, "Oh, just how am I going to do that?" He says, "I'll build a time machine." I said, "It's hardly any different technology than what we've already been using."

@@ -179,7 +179,7 @@ Ah, I didn't get that. Okay, I mean that's a matter of sneaking a little bit int
 Maybe so, and even if it doesn't, it would be a very nice trip.
 
 [00:25:44] Michael Holm:  
-Yeah, you poisoned me. You told me some great stories about these areas. I plan sooner or later, minimum, to go to Hawaii because some people told me there they there is a bay where fifty, sixty, hundred dolphins come, and you can swim with them. And this is one of my dreams to experience.
+Yeah, you poisoned me. You told me some great stories about these areas. I plan sooner or later, minimum, to go to Hawaii because some people told me there they there is a bay where 50, 60, 100 dolphins come, and you can swim with them. And this is one of my dreams to experience.
 
 [00:26:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Michael Holm in Bavaria. Where are you calling from, please?

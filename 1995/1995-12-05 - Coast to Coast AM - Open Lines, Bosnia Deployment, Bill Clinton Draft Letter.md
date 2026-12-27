@@ -1417,10 +1417,10 @@ I'll see what he says.
 How many ratings? How many affiliates you got now?
 
 [01:42:00] Art Bell:  
-Two hundred two hundred and forty one.
+200 and- 241.
 
 [01:42:02] Caller 21 (Chris):  
-Two hundred and forty one. Okay.
+241. Okay.
 
 [01:42:03] Caller 21 (Chris):  
 What do you think of the Chiefs?

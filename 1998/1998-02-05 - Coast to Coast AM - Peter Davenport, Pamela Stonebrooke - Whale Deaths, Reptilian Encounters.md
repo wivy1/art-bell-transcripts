@@ -1478,7 +1478,7 @@ Santa Monica. Figures.
 Wait a minute. Wait a minute. Nine, zero four zero five.
 
 [01:42:40] Pamela Stonebrooke:  
-And what I'll do for the people that sent me a dollar, if they send me their name and remind me that they sent me a dollar, I'll look it up and I'll send them a cassette. I've got twelve original songs, two of which are about my abduction experiences.
+And what I'll do for the people that sent me a dollar, if they send me their name and remind me that they sent me a dollar, I'll look it up and I'll send them a cassette. I've got 12 original songs, two of which are about my abduction experiences.
 
 [01:42:52] Art Bell:  
 That's very generous, especially for a buck.

@@ -1094,7 +1094,7 @@ Can't do
 That. We're not allowed to do that.
 
 [00:55:28] Caller 13:  
-Not allowed to do that because I have some interesting ones myself. But I want to get some more into it. I mean, I have probably ten or fifteen pretty wild ones. One of them is the end of the world and the beginning of the one-world government, and I woke straight up out of bed.
+Not allowed to do that because I have some interesting ones myself. But I want to get some more into it. I mean, I have probably 10 or 15 pretty wild ones. One of them is the end of the world and the beginning of the one-world government, and I woke straight up out of bed.
 
 [00:55:46] Art Bell:  
 Who is going to head the new one-world government? Did you dream that?

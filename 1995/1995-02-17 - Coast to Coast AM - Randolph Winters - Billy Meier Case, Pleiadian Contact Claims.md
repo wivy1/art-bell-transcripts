@@ -95,7 +95,7 @@ So he, he could, he could handle it real easy. Load the film, you know, and shoo
 All right, we've only got a moment before the top of the hour. In all, how many photographs did Billy Meier actually take?
 
 [00:06:05] Randolph Winters:  
-Over the three-year period, about twelve hundred, actually about two thousand. About half of them have disappeared off into private collections, but there's still about twelve hundred available.
+Over the three-year period, about 1,200, actually about 2,000. About half of them have disappeared off into private collections, but there's still about 1,200 available.
 
 [00:06:14] Art Bell:  
 Wow. All right, Randolph, hold on. We'll be right back, joined by more stations at that time, and continue the saga of Billy Meier. And we're about to bring you up to date. So stay right where you are. This is CBC.

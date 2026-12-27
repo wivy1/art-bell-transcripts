@@ -227,7 +227,7 @@ We have another Russian transmission of interest.
 As good as the last one.
 
 [00:25:55] Caller 5 (Russ):  
-Yes, it's slightly different connotation this time. Okay. They're talking about denying supplying weapons of mass destruction to Iran, and apparently a number of firms in the United States have thirteen case examples of Russian technology being supplied to Iran, and we've just got this sort of a pseudo denial from Russia in this transmission.
+Yes, it's slightly different connotation this time. Okay. They're talking about denying supplying weapons of mass destruction to Iran, and apparently a number of firms in the United States have 13 case examples of Russian technology being supplied to Iran, and we've just got this sort of a pseudo denial from Russia in this transmission.
 
 [00:26:21] Art Bell:  
 All right, from Russian radio, folks, being relayed through Australia.

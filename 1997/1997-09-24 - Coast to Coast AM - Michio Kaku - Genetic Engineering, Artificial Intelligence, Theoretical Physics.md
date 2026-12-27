@@ -701,7 +701,7 @@ And demolish NASA headquarters. That's an amazing quote from a man who spent 25 
 All right, here's a good what if question for you. Suppose you were in an area affected by a launch phase explosion or even a return reentry. What could a person do to best protect themselves? Would there be any protection? Would there be anything you could do? Would you get in a car and tear away to a new area? Would you hunker down? What would you do to protect yourself, or would there be no protection?
 
 [01:08:46] Michio Kaku:  
-There's very little you can do at site. Alan Kohn built fallout shelters, literally fallout shelters with you know masks and filters and the whole bit right you know right at launch. The best thing to do is listen to the radio to find out the direction of the wind, and go in the opposite direction, assuming that the interstate is not completely jammed by cars. Also, listening to the radio and listening to where the winds blow, the winds are the wild card, and that's why the figures for death are so divergent. NASA estimates that 2,300 might be killed in such an accident. I've redone the computer program on my computer. I can push the numbers up to about 200,000. And John Gofman, the famous co-director of the Livermore Labs, which designed hydrogen bombs, he estimated almost a million could be killed by cancer if the winds blow in the wrong direction, and if enough pulverizes on impact. So my thing is that the best medicine is preventive medicine. You know, let's get on President Clinton's back. You know, let's urge him to not accept the recommendation of his science advisor and put it off. You know, he'll look good.
+There's very little you can do at site. Alan Kohn built fallout shelters, literally fallout shelters with you know masks and filters and the whole bit right you know right at launch. The best thing to do is listen to the radio to find out the direction of the wind, and go in the opposite direction, assuming that the interstate is not completely jammed by cars. Also, listening to the radio and listening to where the winds blow, the winds are the wild card, and that's why the figures for death are so divergent. NASA estimates that 2,300 might be killed in such an accident. I've redone the computer program on my computer. I can push the numbers up to about 200,000. And John Gofman, the famous co-director of the Livermore Labs, which designed hydrogen bombs, he estimated almost 1 million could be killed by cancer if the winds blow in the wrong direction, and if enough pulverizes on impact. So my thing is that the best medicine is preventive medicine. You know, let's get on President Clinton's back. You know, let's urge him to not accept the recommendation of his science advisor and put it off. You know, he'll look good.
 
 [01:10:02] Art Bell:  
 All right, realistically, doctor, how much chance is there? Applying even a great amount of pressure to the president that we can get him at this late date to stop it. How much real chance is there?
@@ -893,7 +893,7 @@ Today, we physicists believe that you can open up holes in space, the same way t
 Sure.
 
 [01:28:52] Michio Kaku:  
-That's the old picture. We don't believe that anymore, because stars spin, galaxies spin very rapidly, and we've now photographed twelve black holes out of space. Oh, look.
+That's the old picture. We don't believe that anymore, because stars spin, galaxies spin very rapidly, and we've now photographed 12 black holes out of space. Oh, look.
 
 [01:29:01] Art Bell:  
 Yes.

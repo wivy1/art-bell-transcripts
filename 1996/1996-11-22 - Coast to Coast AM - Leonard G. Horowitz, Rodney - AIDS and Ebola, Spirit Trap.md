@@ -239,7 +239,7 @@ Without having any symptoms. Likewise, there's about 8% of the hemophiliac popul
 Fascinating. How many people in America, for example, do you think now carry the AIDS virus and have no idea?
 
 [00:19:01] Leonard G. Horowitz:  
-Well, estimates range from between 500,000 to a million.
+Well, estimates range from between 500,000 to 1 million.
 
 [00:19:07] Art Bell:  
 That's a lot of people to be walking around without knowledge of something that will be infecting others.

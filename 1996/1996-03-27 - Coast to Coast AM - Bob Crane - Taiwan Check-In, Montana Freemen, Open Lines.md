@@ -1269,10 +1269,10 @@ It's three states of mind: God, family, and country.
 Well,
 
 [01:43:32] Caller 11:  
-That's a nationwide organization networking about a thousand commands together.
+That's a nationwide organization networking about 1,000 commands together.
 
 [01:43:37] Art Bell:  
-A thousand militia commands.
+1,000 militia commands.
 
 [01:43:40] Caller 11:  
 Yes.

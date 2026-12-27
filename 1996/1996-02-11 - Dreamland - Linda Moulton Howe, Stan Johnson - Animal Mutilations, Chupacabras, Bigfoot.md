@@ -266,7 +266,7 @@ When was your first encounter?
 [00:17:44] Stan Johnson:  
 Well, now we have to go back on that. Actually, most of the stuff I start out there, about where I met him up here. But the first time I ever met the, I was born in the state of Missouri, in the Ozark Mountains. met what they called the Wild Man, which was the Bigfoot. Back there they called him the Wild Man. My dad, my mother, everybody never thought nothing about it, about him. So they knew if they were round there in the Ozark Mountains. We moved away, and I got pretty well acquainted with him. I'd go over and get the cattle of the evening when I was eight, seven, eight years old. 
 
-I played with him about two years with a stick in the ground under a big hickory nut tree, and he would get ten, ten hickory nuts to see who could hit that stick the most times. He'd lay down so he wouldn't be so large. He was, I'd say, seven and a half feet tall and weighed about 325 pounds. He was very muscular. Looks like a big basketball player. I, we left there. Dad sold old homestead and we left. We went about nine miles from there.
+I played with him about two years with a stick in the ground under a big hickory nut tree, and he would get 10, 10 hickory nuts to see who could hit that stick the most times. He'd lay down so he wouldn't be so large. He was, I'd say, seven and a half feet tall and weighed about 325 pounds. He was very muscular. Looks like a big basketball player. I, we left there. Dad sold old homestead and we left. We went about nine miles from there.
 
 [00:18:56] Art Bell:  
 What do wait, Stan? Wait. What did this creature look like? You gave me his height. Very muscular, you said, but

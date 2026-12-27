@@ -709,7 +709,7 @@ The individual, to show you how enthused he was, he put it down and said, "I wis
 But the fact that it works at all, even sometimes, has got to be a source of intense fascination for those who would turn it into or wish to turn it into some kind of weapon.
 
 [01:30:33] John B. Alexander:  
-The answer to that is not really. It's fairly mixed. There's still a substantial number of people who said it can't be, therefore it isn't. I have told this story to people who look at me and just say, crap! You know you're lying, and say, well, that's one possibility. However, as I said, in this case, we had about thirty highly qualified observers, and it wasn't a demonstration for people. It happened to one of them. There is, of course, the giggle factor. That's real. There are, you know, the things that happened with, particularly General Stubblebine over it. Certainly, led people who were tacitly supportive to stay out of the line of fire.
+The answer to that is not really. It's fairly mixed. There's still a substantial number of people who said it can't be, therefore it isn't. I have told this story to people who look at me and just say, crap! You know you're lying, and say, well, that's one possibility. However, as I said, in this case, we had about 30 highly qualified observers, and it wasn't a demonstration for people. It happened to one of them. There is, of course, the giggle factor. That's real. There are, you know, the things that happened with, particularly General Stubblebine over it. Certainly, led people who were tacitly supportive to stay out of the line of fire.
 
 [01:31:31] Art Bell:  
 Yeah, I don't blame them. First-time caller line. You're on the air with Dr. John Alexander. Hi.

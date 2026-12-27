@@ -2474,7 +2474,7 @@ Good morning, my friends. Father, I had a question.
 Yes.
 
 [02:53:11] Caller 14 (Garrett):  
-I think today, I think a lot of our trouble is we forget who we are and what we're striving towards. I wondered if you had heard, if had any comment on the thirty-something volumes the Vatican has recently released and has held back since the '30s from Luisa Piccarreta, called the Books of Heaven.
+I think today, I think a lot of our trouble is we forget who we are and what we're striving towards. I wondered if you had heard, if had any comment on the 30-something volumes the Vatican has recently released and has held back since the '30s from Luisa Piccarreta, called the Books of Heaven.
 
 [02:53:38] Malachi Martin:  
 Yes, I haven't read them all. I've read a lot of Luisa Piccarreta.

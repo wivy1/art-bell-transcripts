@@ -166,7 +166,7 @@ The Mantell incident is separate from that. That was the P-51 crash, piloted by 
 How many bodies totally do you think they've recovered?
 
 [00:19:05] John Lear:  
-From between fifty to a hundred, representing at least five different civilizations. They're all on in cryogenic storage.
+From between 50 to 100, representing at least five different civilizations. They're all on in cryogenic storage.
 
 One of the interesting things here is in 1972, the only civilian that I know that ever got to see the bodies was Jackie Gleason, and he was a very big supporter of Nixon's, and they were out playing golf down there in Miami in 1972, and Jackie Gleason, as not many people know, was one of the- He had a tremendous interest in flying saucers, and he had one of the biggest civilian collections of books and memorabilia and pictures and stuff like that.
 

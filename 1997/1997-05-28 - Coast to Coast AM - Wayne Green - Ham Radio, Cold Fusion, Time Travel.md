@@ -2705,7 +2705,7 @@ Because in every election, there have been now in the last two major elections I
 Well, now, how many million people listen to you, Art?
 
 [02:22:44] Art Bell:  
-Ten, fifteen, somewhere.
+10, 15, somewhere.
 
 [02:22:46] Wayne Green:  
 Okay. Now, if every one of those got their family to do this, and got their friends as much as possible to do this, you would begin to notice a little bump, right?

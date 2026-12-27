@@ -2300,10 +2300,10 @@ It's a very it's a shame, and there are people in levels of society who know abo
 How many vampires do you think are there now in America?
 
 [02:20:52] Caller 20:  
-Over a million.
+Over 1 million.
 
 [02:20:53] Art Bell:  
-A million vampires?
+1 million vampires?
 
 [02:20:57] Caller 20:  
 Yes, Mr. Bell.

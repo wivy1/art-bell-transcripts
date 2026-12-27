@@ -425,7 +425,7 @@ Yeah.
 All right. Well, that's a small. How big was the town? How many people?
 
 [00:31:17] Mike Rogers:  
-At that time, about three thousand, I think.
+At that time, about 3,000, I think.
 
 [00:31:19] Art Bell:  
 Three less.

@@ -228,7 +228,7 @@ There was 10 circles and one small, sort of like a signature circle. It was abou
 Like a grapeshot, Art.
 
 [00:33:50] David Robertson:  
-Yeah, it was. It wasn't these. The ten main ones were flattened right to the ground, but the lumps of dirt on the ground weren't touched or flattened or anything like that or broke down.
+Yeah, it was. It wasn't these. The 10 main ones were flattened right to the ground, but the lumps of dirt on the ground weren't touched or flattened or anything like that or broke down.
 
 [00:34:01] Art Bell:  
 David, had you been familiar with the crop circle phenomena?

@@ -1746,7 +1746,7 @@ Mm-hmm.
 Of a population of approximately how many?
 
 [01:27:10] Caller 22:  
-Two million.
+2 million.
 
 [01:27:12] Art Bell:  
 Well, that's still a substantial number of people. Are, are- did you all come here, or are you on various planets?

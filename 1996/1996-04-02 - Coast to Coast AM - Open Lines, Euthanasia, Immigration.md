@@ -456,10 +456,10 @@ No, I'm not saying the whole thing was a lie.
 How much of it was a lie? How many Jews do you think were killed?
 
 [00:40:11] Caller 5 (Jeff):  
-I'd say probably no more than two million.
+I'd say probably no more than 2 million.
 
 [00:40:14] Art Bell:  
-No more than two million.
+No more than 2 million.
 
 [00:40:16] Caller 5 (Jeff):  
 Yeah.

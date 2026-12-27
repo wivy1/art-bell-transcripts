@@ -3515,7 +3515,7 @@ So you know, even if it did stop some crime, which it's not going to stop any, y
 Yep.
 
 [02:55:16] Caller 48 (Keith):  
-That's. I just want to get that off my mind. I also want to ask you if Charlie had ever paid up for his debt for the twenty broken promises. I think it was.
+That's. I just want to get that off my mind. I also want to ask you if Charlie had ever paid up for his debt for the 20 broken promises. I think it was.
 
 [02:55:24] Art Bell:  
 Oh yes. No. He said that he disqualified a number of the ones I came up with enough so that if you took his reading or account, he wouldn't have to come up with that.

@@ -539,7 +539,7 @@ Getting ready to ship off.
 How many time machines have you manufactured?
 
 [00:26:57] Steven Gibbs:  
-I would imagine well over a hundred-
+I would imagine well over 100-
 
 [00:26:59] Art Bell:  
 Wow.

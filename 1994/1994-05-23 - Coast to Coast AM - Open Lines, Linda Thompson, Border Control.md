@@ -2513,7 +2513,7 @@ Yeah.
 You know, one person, two persons, three persons. They're trying to make more money. You know, they want to be the prosecutor or something like that, and they overreact. You know, they're trying to make a name. There's no government-wide conspiracy to take people's guns away. You know, that's like Waco. I think that was an overreaction. That they knew those people were heavily armed, and they knew that they were breaking the law.
 
 [01:53:03] Art Bell:  
-Just a little mistake burned eighty something people to death. A little mistake.
+Just a little mistake burned 80 something people to death. A little mistake.
 
 [01:53:07] Caller 33:  
 It got out of hand, but Koresh, you know, he takes some responsibility. Probably eighty thirty, eighty twenty, or seventy thirty. You know,

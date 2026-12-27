@@ -1591,7 +1591,7 @@ Of course, Art. You and I know, as sensible men, it's very hazardous to guess at
 Doctor. With changes, Earth changes with things that will occur. It seems so unfair because when these changes begin, clearly those in third world nations, underdeveloped nations, will suffer and die at a disproportionate rate.
 
 [02:45:25] Malachi Martin:  
-I do not know that, Art, for sure. I think that where things will be really bad will be in our overcrowded Western cities, our big cities, say Mexico City with thirty million, or Atlanta, or Los Angeles, or New York, or Chicago-the big urban settlements-I think there's where the real suffering will take place. Now, I think that the people living in Patagonia, the people living in Tasmania, the natives, as we call them, we're natives too, but we always refer to the others as the natives.
+I do not know that, Art, for sure. I think that where things will be really bad will be in our overcrowded Western cities, our big cities, say Mexico City with 30 million, or Atlanta, or Los Angeles, or New York, or Chicago-the big urban settlements-I think there's where the real suffering will take place. Now, I think that the people living in Patagonia, the people living in Tasmania, the natives, as we call them, we're natives too, but we always refer to the others as the natives.
 
 [02:46:04] Art Bell:  
 Yes,

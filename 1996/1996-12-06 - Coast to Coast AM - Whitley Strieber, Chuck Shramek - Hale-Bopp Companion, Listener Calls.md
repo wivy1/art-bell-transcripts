@@ -50,7 +50,7 @@ And I realized, well, Jesus, the whole truth come up comes out, it's going to be
 Chuck, how many photographs did you take?
 
 [00:01:31] Chuck Shramek:  
-One hundred and sixty-one.
+161.
 
 [00:01:33] Whitley Strieber:  
 We we have you heard the early part of the show, Chuck?

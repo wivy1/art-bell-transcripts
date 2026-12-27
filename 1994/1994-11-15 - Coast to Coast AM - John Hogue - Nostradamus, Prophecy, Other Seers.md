@@ -111,9 +111,9 @@ Exactly.
 And has it been very accurate?
 
 [00:09:46] John Hogue:  
-Well, you know, there are tens of thousands of people in our history who have claimed to be soothsayers. It's very difficult to find more than a hundred that have a documented track record of prophetic success in the last, well, thousands of years of known history.
+Well, you know, there are tens of thousands of people in our history who have claimed to be soothsayers. It's very difficult to find more than 100 that have a documented track record of prophetic success in the last, well, thousands of years of known history.
 
-And in my book, I have collected roughly a hundred prophetic sources that have some very clear documentation of their past successes. They had to be either successful if they had only one prediction, for the prediction to be at least 75% accurate, or if they had other predictions, a series of predictions, to also have a 75% accuracy, accuracy rate. Some had even higher than that, but nothing lower than that.
+And in my book, I have collected roughly 100 prophetic sources that have some very clear documentation of their past successes. They had to be either successful if they had only one prediction, for the prediction to be at least 75% accurate, or if they had other predictions, a series of predictions, to also have a 75% accuracy, accuracy rate. Some had even higher than that, but nothing lower than that.
 
 [00:10:33] Art Bell:  
 Who was best?

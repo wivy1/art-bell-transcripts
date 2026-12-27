@@ -107,7 +107,7 @@ Conservative in California, expert in history and politics. You know, when we're
 The blood on his hands. All right, what blood would that be?
 
 [00:23:34] Caller 2 (Rittmeister Gerhard):  
-Well, we can start with Waco. We've got 82 people dead there. Then we can move to Somalia, where Bill Clinton had forty-four American servicemen killed.
+Well, we can start with Waco. We've got 82 people dead there. Then we can move to Somalia, where Bill Clinton had 44 American servicemen killed.
 
 [00:23:44] Art Bell:  
 Wait a minute, Janet Reno said that the buck stopped there.
@@ -119,16 +119,16 @@ Yeah, well, I don't see her on death row yet.
 All right, and then we move to Somalia.
 
 [00:23:53] Caller 2 (Rittmeister Gerhard):  
-And Somalia, forty-four dead. Haiti, four dead. And don't you know they try to tell us that three of those were suicide. Of course, that's what they said about Vince Foster too. You know.
+And Somalia, 44 dead. Haiti, four dead. And don't you know they try to tell us that three of those were suicide. Of course, that's what they said about Vince Foster too. You know.
 
 [00:24:04] Art Bell:  
 Well, do you want to count the circle of death around the president? You got to count that too. How many bodies would you say that would be?
 
 [00:24:09] Caller 2 (Rittmeister Gerhard):  
-Ah, forty-two.
+Ah, 42.
 
 [00:24:11] Art Bell:  
-Forty-two. So what are we?
+42. So what are we?
 
 [00:24:12] Caller 2 (Rittmeister Gerhard):  
 I have a list of those if you want them, but I wouldn't count them.

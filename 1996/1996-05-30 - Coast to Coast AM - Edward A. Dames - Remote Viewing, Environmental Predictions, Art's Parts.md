@@ -681,13 +681,13 @@ That's a good guess.
 God, this is horrible news, and it it is a how how many team how many people have with you come to these conclusions? How big is the team?
 
 [01:21:00] Edward A. Dames:  
-Ah, it's thirty now.
+Ah, it's 30 now.
 
 [01:21:02] Art Bell:  
 30 people?
 
 [01:21:03] Edward A. Dames:  
-Yeah, thirty. And these people are trained at standards as good or better than the technical milpering team that I employed for the for military operations.
+Yeah, 30. And these people are trained at standards as good or better than the technical milpering team that I employed for the for military operations.
 
 [01:21:14] Art Bell:  
 Well, you've I'm sure you've scared a lot of people this morning. What I guess I'd better do is ask you if on another night we can schedule a program with you at an earlier hour to begin at an earlier hour.

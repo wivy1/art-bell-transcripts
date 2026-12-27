@@ -212,7 +212,7 @@ That's 5,000 men.
 About 5,000 men. Yeah. How many of those 5,000 do you think saw this, whatever it is?
 
 [00:32:02] Caller 1 (Jim):  
-Probably only about twenty. Twenty.
+Probably only about 20. 20.
 
 [00:32:05] Art Bell:  
 Yeah, that makes sense.
