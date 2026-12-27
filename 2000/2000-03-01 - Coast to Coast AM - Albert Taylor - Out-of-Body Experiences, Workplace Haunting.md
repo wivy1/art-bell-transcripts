@@ -2151,10 +2151,10 @@ Yes,
 In Texas.
 
 [02:14:10] Art Bell:  
-Yes. His
+Yes.
 
 [02:14:11] Albert Taylor:  
-Name was Larry Robeson.
+His name was Larry Robeson.
 
 [02:14:12] Art Bell:  
 Yes.
@@ -2876,18 +2876,13 @@ Right. East of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 Good morning, Art.
 
 [02:57:24] Art Bell:  
-Good
+Good morning.
 
 [02:57:24] Caller 12:  
-Morning,
-
-Taylor.
-
-[02:57:25] Caller 12:  
-Good
+Good morning, Dr. Taylor.
 
 [02:57:25] Albert Taylor:  
-Morning.
+Good morning.
 
 [02:57:25] Art Bell:  
 Oh, you're a little hard to hear, so you're gonna have to yell at us. Where are you?
@@ -2899,10 +2894,55 @@ I'm in Philadelphia.
 Okay.
 
 [02:57:30] Caller 12:  
-I hope this morning finds you as well as it does me. Okay. And actually, first off, listening to your biography, I wanted to say you remind me of like an older version of myself, who's wait a minute, not that old. Oh my god, I'm only 20 myself. Okay, so I can guarantee you're older because you got like two doctorates. But my question is, like, since this is a topic that's always intrigued me, is it possible that you could give us like a few tips of how to accomplish sure body experience?
+I hope this morning finds you as well as it does me.
+
+[02:57:33] Albert Taylor:  
+Good.
+
+[02:57:34] Caller 12:  
+And actually, first off, listening to your biography, I wanted to say you remind me of like an older version of myself, 'cause
+
+[02:57:47] Albert Taylor:  
+Wait a minute now, I'm not that old.
+
+[02:57:47] Caller 12:  
+My true passion is-
+
+[02:57:49] Albert Taylor:  
+Go on.
+
+[02:57:50] Caller 12:  
+I'm only 20 myself.
+
+[02:57:52] Albert Taylor:  
+Okay.
+
+[02:57:53] Caller 12:  
+So I can guarantee you're older because you got like two doctorates. But my question is, like, since this is a topic that's always intrigued me-
+
+[02:58:04] Albert Taylor:  
+Mm-hmm.
+
+[02:58:04] Caller 12:  
+Is it possible that you could give us like a few tips of how to accomplish-
+
+[02:58:08] Albert Taylor:  
+Sure.
+
+[02:58:08] Caller 12:  
+Out-of-body experience?
+
+[02:58:09] Albert Taylor:  
+Sure.
 
 [02:58:09] Art Bell:  
-Sure, you betcha. All right, my pleasure. Just listen. We should do that on every program, and I guess we do. So here's that moment.
+You betcha. All right.
+
+[02:58:10] Albert Taylor:  
+My pleasure.
+
+[02:58:11] Art Bell:  
+Just listen. We should do that on every program, and I guess we do. So here's that moment.
 
 [02:58:16] Albert Taylor:  
 Okay, the most valuable piece of information that I can possibly offer you, and it works for me 8 out of 10 times, which is about 80%, is what I found is that normally, see, this has been happening to me naturally since I was five. So what I did is I didn't try to have an out-of-body experience. I tried to find out why I was having out-of-body experiences. And what I found out that I had more out-of-body experiences on nights that I didn't sleep all the whole night through. That I didn't go into a deep, deep, deep sleep. So what I did, I found that I would have them a lot when I like I would go to bed at night and then wake up with a little bit of insomnia around 1 o'clock and then stay up for a little while, then go back to bed. And within a half hour to an hour after going back to bed, that's when I would have these experiences. So what I did is I set my alarm clock one night to wake up about one thirty in the morning. I woke myself up. I got out of the bed. I listened to Art, which almost put me back to sleep. No, I'm just kidding. I live for Art. Never attack the host, right?
