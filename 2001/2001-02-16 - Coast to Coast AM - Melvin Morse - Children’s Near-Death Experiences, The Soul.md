@@ -221,7 +221,7 @@ And she looks at me and she goes, "I saw you put a tube in my nose."
 Ah, see, that's what I mean. 19 minutes, and she saw that.
 
 [00:19:42] Melvin Morse:  
-And I was just floored because, first of all, you know, you now that I've told you this, art, you watch on TV, you see if you ever see a resuscitation where they put a tube in the nose. You know, actors don't like tubes put in their nose.
+And I was just floored because, first of all, you know, you now that I've told you this, Art, you watch on TV, you see if you ever see a resuscitation where they put a tube in the nose. You know, actors don't like tubes put in their nose.
 
 [00:19:53] Art Bell:  
 Right.

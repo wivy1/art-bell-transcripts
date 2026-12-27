@@ -269,7 +269,7 @@ Now, David Oates will be with me. David has, of course, been working furiously o
 Yeah.
 
 [00:31:02] Richard C. Hoagland:  
-We will tell people at the Delmar Hilton tomorrow night, up close and personal, a cute little wrinkle we discovered after the program about Kent. And then we have his reversals of his confession, and then of course we have Bill Clinton and Dan Goldin in Houston the day the second set of images were downlinked from Surveyor, talking feverishly about a manned Mars mission. And it's my prognostication that we're not far away, given the incredible nature of this data from an official announcement, well, you know what?
+We will tell people at the Del Mar Hilton tomorrow night, up close and personal, a cute little wrinkle we discovered after the program about Kent. And then we have his reversals of his confession, and then of course we have Bill Clinton and Dan Goldin in Houston the day the second set of images were downlinked from Surveyor, talking feverishly about a manned Mars mission. And it's my prognostication that we're not far away, given the incredible nature of this data from an official announcement, well, you know what?
 
 [00:31:34] Art Bell:  
 That's what I was going to ask you about, Richard. NASA has released all of these photographs without comment.

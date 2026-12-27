@@ -868,7 +868,7 @@ Somewhere in the southern U.S.
 Somewhere in the southern U.S. All right?
 
 [01:27:45] Caller 1:  
-Yes. This art?
+Yes. This Art?
 
 [01:27:47] Art Bell:  
 Yes, it is.

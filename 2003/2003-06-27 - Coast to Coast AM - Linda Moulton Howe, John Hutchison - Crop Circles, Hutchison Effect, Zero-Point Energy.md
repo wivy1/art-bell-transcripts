@@ -2784,7 +2784,7 @@ That's basically it. Yes, Congressman Berkeley. I'll just say Berkeley and leave
 Well, it's actually a hell of a good question. Can you believe then that given $5 million, you could develop a unit that would power a house from, for lack of a better term, the ether?
 
 [02:39:10] John Hutchison:  
-I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, art, it can be done.
+I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, Art, it can be done.
 
 [02:39:28] Art Bell:  
 Well, that might take more. $5 million doesn't very much fund the pencils and pens used by most government. That's right. Projects of that that sort. I mean, five million wouldn't be anything at all. So that's quite an offer.

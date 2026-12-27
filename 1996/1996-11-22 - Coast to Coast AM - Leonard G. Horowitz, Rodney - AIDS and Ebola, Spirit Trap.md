@@ -1035,7 +1035,7 @@ Certain
 Absolute evidence of it?
 
 [01:24:41] Leonard G. Horowitz:  
-Yeah, I mean, it's like it's documented facts, art.
+Yeah, I mean, it's like it's documented facts, Art.
 
 [01:24:46] Art Bell:  
 Well, then why aren't you in front of Congress?
@@ -1161,7 +1161,7 @@ I think what's coming right now is Ebola because they're telling us that this is
 In other words, there's a good wide choice of things out there. All right, doctor, hold on. We'll get back to you in a moment. Bottom of the hour. Doctor Leonard Horowitz is my guest. It's all about emerging viruses, AIDS, Ebola. Take your choice. There's more. Right, Joyce Riley, Doctor Leonard Horowitz, who I've got on the air right now, emerging viruses, AIDS, and Ebola, and much more. They both sort of sing a similar thread, don't they? And I've got a fax from Karen in Sedona, Arizona, says tonight shows bringing out the same feelings in me that I felt during the interview with Joyce Riley: tears, sorrow, disgust, anger, betrayal of and by humanity. And I must say that I joined Karen in Sedona in that feeling. And there was a day when I would not have believed any of this. I must tell you, Doctor, there was a day when the FBI was believable when they would come forward and say something. It was like gold; You could take it to the bank. That day is long gone, and our government has done so many things to us, not for us, but to us. That all of what you say is believable. Yep. And it's sad. It's really sad. It's crying sad.
 
 [01:33:15] Leonard G. Horowitz:  
-You know, I appreciate that. You know, art that is the most mature. Now, I am a behavioral science expert. I'm not virology expert, or I don't even consider myself an AIDS expert. I can tell you that what you're experiencing, what your listeners are experiencing, that sadness is the most mature, adult, normal human response, appropriate response for this information. The next step is you got to get beyond that to political action.
+You know, I appreciate that. You know, Art that is the most mature. Now, I am a behavioral science expert. I'm not virology expert, or I don't even consider myself an AIDS expert. I can tell you that what you're experiencing, what your listeners are experiencing, that sadness is the most mature, adult, normal human response, appropriate response for this information. The next step is you got to get beyond that to political action.
 
 [01:33:46] Art Bell:  
 Sure. First-time caller line. You're on the air with Doctor Leonard Horowitz. Hello.

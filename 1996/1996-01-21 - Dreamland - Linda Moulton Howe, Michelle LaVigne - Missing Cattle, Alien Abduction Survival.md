@@ -1687,7 +1687,7 @@ Mention Contact Forum or IACI?
 I know, but listen, you've been a sweetheart, and we'll have you back. And I appreciate you staying up this late and you know being with us. So, what can I say?
 
 [01:39:46] Michelle LaVigne:  
-Thank you. It was a lot of fun, art. I'm glad I did it.
+Thank you. It was a lot of fun, Art. I'm glad I did it.
 
 [01:39:48] Art Bell:  
 Michelle, thank you, and look out for your mailbox.

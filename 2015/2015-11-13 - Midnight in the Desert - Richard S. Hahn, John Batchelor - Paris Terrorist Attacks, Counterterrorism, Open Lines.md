@@ -266,7 +266,7 @@ It means that the enemy is very good, and it's necessary to respect the adversar
 As I mentioned to my last guest, John, it seems like the center of their ideology is to initiate Armageddon. That's what they want. They want Armageddon, and I have come to the view that we should deliver it to them as best we can.
 
 [00:37:07] John Batchelor:  
-I agree with that. I agree reluctantly with that. However, the political class in this country is not there, art. If it was ever there,
+I agree with that. I agree reluctantly with that. However, the political class in this country is not there, Art. If it was ever there,
 
 [00:37:16] Art Bell:  
 I know.

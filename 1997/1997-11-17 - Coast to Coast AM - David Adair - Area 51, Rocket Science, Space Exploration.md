@@ -1244,7 +1244,7 @@ Yeah, because that's well, it's right there. We were in Melbourne, Ohio, right. 
 Right.
 
 [01:21:44] David Adair:  
-So we went down there, and that's where Lemay set everything up for us. And as soon as we got there, then they realized it's time to go on to somewhere else called White Sands. So they put the rocket and myself on a C-141 Starlifter, and off we went.
+So we went down there, and that's where LeMay set everything up for us. And as soon as we got there, then they realized it's time to go on to somewhere else called White Sands. So they put the rocket and myself on a C-141 Starlifter, and off we went.
 
 [01:21:59] Art Bell:  
 So they took you to White Sands,

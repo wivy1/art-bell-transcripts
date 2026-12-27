@@ -2326,7 +2326,7 @@ Well, I misinterpreted you. I'm sorry.
 We'll see you later. West of the Rockies, you're on the air. Hello.
 
 [02:04:19] Caller 38:  
-Yeah, art.
+Yeah, Art.
 
 [02:04:20] Art Bell:  
 Yes, that's me.

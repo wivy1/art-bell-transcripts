@@ -119,7 +119,7 @@ Yes, it is. And, those terms are pretty much aviation engineering terms, so I'll
 Yeah, very specific. All right. Hold on, Ed. We'll be right back to you. Ed Dames is my guest. THIS is the CBC radio network. I'm Art Bell. Don't move!
 
 [01:30:00] Art Bell:  
-My guest is Psi-Tech's Major Ed Dames. The subject is remote viewing. The immediate subject is TWA Flight 800. There is a DETAILED report on exactly what failed & how it led to the explosion & crash of TWA Flight 800. If you want to see it, as well as know more about Psi- Tech, go up to my web page right now. It's www.artbell.com. There you will see an immediate link to Psi-Tech & their web page. There, you will learn.
+My guest is Psi-Tech's Major Ed Dames. The subject is remote viewing. The immediate subject is TWA Flight 800. There is a DETAILED report on exactly what failed & how it led to the explosion & crash of TWA Flight 800. If you want to see it, as well as know more about Psi-Tech, go up to my web page right now. It's www.artbell.com. There you will see an immediate link to Psi-Tech & their web page. There, you will learn.
 
 [01:30:48] Art Bell:  
 What Ed Dames does is not what a psychic does. So, you can not call up & say, "Well, what's the deal? Tell me who's going to win the presidential election." Well, he might know the answer to that or he might not, but the truth is, without a program that consumes man-hours, a lot of money, a lot of effort, & a thorough investigation, as you will quickly see by looking at the Flight 800 material, it's not like calling up & talking to a psychic. That is not what Ed Dames does. Uh, therefore, you can't sort of make quick requests, "Well, did O.J. really do it?" or something like that. People tend to believe that. That's not what SRV, Scientific Remote Viewing, is & we need to be very clear about that, as this evening & the information you're about to hear unfolds. Uh, Ed, are you there?
@@ -416,7 +416,7 @@ No, I'm not. I'm sorry.
 It's a band of about one meter wide by one meter deep, circled in the Earth. This band is, I would say, about 30-40 feet wide & stretches for kilometers & kilometers across the top of the Andes. That has kept Von Daniken awake for ages trying to figure out what caused that. We remote-viewed that & that was part of a comet that was ice particles. Large ice particles, chunks of ice, that splintered off from a comet, attained homogeneity in size, & shear force, & with some kind of atmospheric shear force, laid that down in a very thin sheet along the Andes. That's why there's no impression of metal or drilling for those holes & remains such an enigma. But, that's what ice can do, when it's laid down like that & splits off from a comet. That was, essentially, a piece of a comet that hit Earth.
 
 [03:29:31] Art Bell:  
-All right, Ed. Hold it right there. We're at the bottom of the hour. We'll be right back to you. My guest is Major Ed Dames, Psi- Tech's Ed Dames & there will be more. Stay right where you are.
+All right, Ed. Hold it right there. We're at the bottom of the hour. We'll be right back to you. My guest is Major Ed Dames, Psi-Tech's Ed Dames & there will be more. Stay right where you are.
 
 [03:30:00] Art Bell:  
 I'm back & I've got, here, a report from the World Meteorological Association that ought to shock you into listening very carefully, to what Major Ed Dames is saying, & I'll read that in a moment.

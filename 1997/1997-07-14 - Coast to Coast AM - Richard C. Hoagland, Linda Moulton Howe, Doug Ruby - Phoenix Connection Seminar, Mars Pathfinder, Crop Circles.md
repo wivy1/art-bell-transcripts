@@ -524,7 +524,7 @@ We're going to tie this together really quickly for you. It seems that the Hopi 
 That is correct.
 
 [01:02:11] Vance Davis:  
-Okay, and he we showed him these pictures when he finally showed up in Phoenix, and he has something, and we are going to do science with this live on the internet with Larry Hunter and with you art over the airwaves.
+Okay, and he we showed him these pictures when he finally showed up in Phoenix, and he has something, and we are going to do science with this live on the internet with Larry Hunter and with you Art over the airwaves.
 
 [01:02:26] Art Bell:  
 All right,

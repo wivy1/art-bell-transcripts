@@ -317,7 +317,7 @@ That is why President Assad has called for a peace of the brave, and it is why I
 [00:34:44] Shawn Anderson:  
 Israel is treating the Syrian offer as something not exactly new. Prime Minister Yitzhak Rabin says Syria has indicated before that normalized relations are possible.
 
-A lawyer for figure skater Tonya Harding has issued a statement saying Harding, as he puts it, categorically denies all accusations that she was involved in the assault on rival skater Nancy Kerrigan. Harding's bodyguard and two other men have been arrested in connection with the case. The U.S. Olympic Committee met Sunday to discuss the Harding situation. USOC President Leroy Walker admits it's a tough case.
+A lawyer for figure skater Tonya Harding has issued a statement saying Harding, as he puts it, categorically denies all accusations that she was involved in the assault on rival skater Nancy Kerrigan. Harding's bodyguard and two other men have been arrested in connection with the case. The U.S. Olympic Committee met Sunday to discuss the Harding situation. USOC President LeRoy Walker admits it's a tough case.
 
 [00:35:18] LeRoy Walker (recording):  
 We are troubled by this incident, which seems to smack of an abridgment of the fair play concept, and unfortunately, seemingly, allegedly, has been perpetrated by individuals within that same sport.

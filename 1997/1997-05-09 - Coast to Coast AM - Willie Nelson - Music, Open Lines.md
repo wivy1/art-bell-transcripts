@@ -2583,7 +2583,7 @@ You know, it's… I can't remember for sure,
 Short-term memory loss on the subject.
 
 [01:58:32] Caller 26 (Don):  
-Okay, and one more question: Is there any chance you could squeeze art in your next movie? There. Yeah,
+Okay, and one more question: Is there any chance you could squeeze Art in your next movie? There. Yeah,
 
 [01:58:40] Willie Nelson:  
 I'd love to.

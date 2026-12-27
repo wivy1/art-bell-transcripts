@@ -1889,7 +1889,7 @@ I would-
 Root User. Yeah. Okay.
 
 [02:11:56] Caller 7 (Root User):  
-Anyways, art great intro to the show with the Tommy Chong Easter egg exploit.
+Anyways, Art great intro to the show with the Tommy Chong Easter egg exploit.
 
 [02:12:02] Art Bell:  
 Yes,

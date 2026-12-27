@@ -8,7 +8,7 @@
 East of the Rockies, you're on the air. Good morning.
 
 [00:00:03] Caller 1:  
-Yes, is this art?
+Yes, is this Art?
 
 [00:00:04] Art Bell:  
 It is.

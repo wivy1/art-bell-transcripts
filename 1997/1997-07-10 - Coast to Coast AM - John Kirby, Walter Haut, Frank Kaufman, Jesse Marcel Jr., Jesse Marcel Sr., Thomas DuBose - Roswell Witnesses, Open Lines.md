@@ -1592,7 +1592,7 @@ Good morning, Art. How are you doing?
 I'm fine.
 
 [02:05:12] Caller 9 (Jeff):  
-This is Jeff. I'm calling from Boulder, actually. Boulder, Colorado. Exactly. I'm listening to KHOW out of Denver. Yes, sir. I was curious about how much of Jacques Vallee you had read and what your thoughts were on some of his writings.
+This is Jeff. I'm calling from Boulder, actually. Boulder, Colorado. Exactly. I'm listening to KHOW out of Denver. Yes, sir. I was curious about how much of Jacques Vallée you had read and what your thoughts were on some of his writings.
 
 [02:05:29] Art Bell:  
 Well, what is it you want to know? I've read some, of course, and I. So, what would you like to know?

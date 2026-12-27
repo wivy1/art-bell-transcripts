@@ -1032,7 +1032,7 @@ Well, you know, this is just the beginning. I think we've started the process. T
 Absolutely.
 
 [01:24:00] Richard C. Hoagland:  
-There's a lot of things that are moving. We have the big mo, as George Bush once said, and your audience art really deserves some kudos from us because I must say that the calls and the faxes and the solicitations and the good wishes and the feeling that people really care has been what's kept us going. That and a few cups of coffee and some adrenaline. So thank you, one and all. And with that, we will wish you a fine good night from the nation's capital.
+There's a lot of things that are moving. We have the big mo, as George Bush once said, and your audience Art really deserves some kudos from us because I must say that the calls and the faxes and the solicitations and the good wishes and the feeling that people really care has been what's kept us going. That and a few cups of coffee and some adrenaline. So thank you, one and all. And with that, we will wish you a fine good night from the nation's capital.
 
 [01:24:28] Art Bell:  
 All right, good night, Richard and Ken. Thank you for coming on the air, tired as you are, and we will no doubt speak with you again.
@@ -1239,7 +1239,7 @@ Hi. This is Leonard's little sister, and
 This is Leonard's little sister.
 
 [01:59:56] Caller 4 (Leonard's little sister):  
-Is this art?
+Is this Art?
 
 [01:59:56] Art Bell:  
 Yes. Turn your radio off, dear. Okay. Or tell Leonard to one of the two.

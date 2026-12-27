@@ -1085,7 +1085,7 @@ I don't know. All I know is I'm seeing not not just honey locally. I'm seeing ci
 Yeah, this is wild stuff, and it's near term, very near term.
 
 [01:05:49] Evelyn Paglini:  
-I'm trying to come as close as possible, art, to give the people as much warning as I can. And now I want to talk about viruses.
+I'm trying to come as close as possible, Art, to give the people as much warning as I can. And now I want to talk about viruses.
 
 [01:05:59] Art Bell:  
 Oh, okay.
@@ -1229,7 +1229,7 @@ Thank you.
 Do spells and curses really work?
 
 [01:15:22] Evelyn Paglini:  
-Yes, art they do.
+Yes, Art they do.
 
 [01:15:24] Art Bell:  
 I have endless communication, Evelyn, from people who say they have had a curse put on them, and their life has been ruined. Their life, literally, in every category. I can't. Honest folks, when I tell you this, I really mean it. That they've had a curse put on them and their life is ruined and they're looking for any way out. Evelyn, what do these people do? I mean, what do they do?
@@ -2588,7 +2588,7 @@ I did not see anything as far as volcanoes there, but what I did see is a tremen
 Okay. All right. East of the Rockies, you're on the air with Dr. Paglini. Good morning.
 
 [02:19:27] Caller 26:  
-Yes, Dr. Paglini, I always look forward to your visits with art.
+Yes, Dr. Paglini, I always look forward to your visits with Art.
 
 [02:19:30] Evelyn Paglini:  
 Thank you.

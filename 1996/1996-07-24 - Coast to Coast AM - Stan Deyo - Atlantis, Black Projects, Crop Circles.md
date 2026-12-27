@@ -1329,7 +1329,7 @@ I have heard it mentioned. The whether I, well, I don't know. It's something out
 In theory, it's sort of like a- they think it might be like a cosmic reset switch.
 
 [01:32:54] Stan Deyo:  
-Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening. Right,
+Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like Art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening. Right,
 
 [01:33:35] Caller 19 (Jim):  
 And it just seems that those that are doomed to, those that don't remember their history are doomed to repeat it. And it just seems like history seems to be rewriting itself in different ways.
@@ -4107,10 +4107,10 @@ He's not really even liberal enough for you, is he?
 I don't know where he's at. He's got such a tough job. If I had to make the dis, I mean, gosh, he's got to call these things. It's really hard. I feel there is this imbalance in of wealth distribution in this country. If you don't agree that if you think it's different, I, I,
 
 [03:16:16] Caller 56 (Annie):  
-I think your terminology is probably what's what's getting art off base.
+I think your terminology is probably what's what's getting Art off base.
 
 [03:16:20] Art Bell:  
-Well, no, art only got upset.
+Well, no, Art only got upset.
 
 [03:16:22] Caller 56 (Annie):  
 It's not so much distribution, but it's just you know all these politicians and and when she says rich, I don't think she just means like somebody who's got a lot of money, but we're talking about the corporate world here, the huge corporations, and they just amass these huge fortunes at the expense of every person on the planet.

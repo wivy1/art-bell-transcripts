@@ -2638,7 +2638,7 @@ Yeah, do it again, Ed, please.
 Okay, that's Psi Tech Incorporated. P.O. box three seven six two, Beverly Hills, California. Nine, oh two one two,
 
 [03:12:03] Caller 26:  
-And for art, and then I have a question for Ed. For art, of course, this program is going to be popular beyond belief. You've got a lot of new listeners. Your number for getting tapes of the show.
+And for Art, and then I have a question for Ed. For Art, of course, this program is going to be popular beyond belief. You've got a lot of new listeners. Your number for getting tapes of the show.
 
 [03:12:18] Art Bell:  
 Oh, okay, that's true. To get a copy of this program or any other with a guest, number is 1-800-917-4278.

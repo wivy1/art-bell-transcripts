@@ -68,7 +68,7 @@ Right,
 Supply and demand are now out of whack.
 
 [00:07:37] Linda Moulton Howe (recording):  
-Out of whack. And art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book? I think
+Out of whack. And Art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in Art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book? I think
 
 [00:08:04] Whitley Strieber (recording):  
 Anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that what I feel is a tremendous sense of a huge energy just flowing into me and flowing into all of us, all over the world. That there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.

@@ -645,7 +645,7 @@ Not, not in that particular application. I did some work for NASA a few years ba
 Well, how difficult do you think it would be to lay down 1 to 2 microns film of bismuth, and then two hundred to three hundred or one hundred to two hundred? It's millimeters of. Get my notes here. I get the microns. I don't want to get it just mixed up or off. But the layers are very small. Each one, 1 to 2 microns, is so small.
 
 [01:12:44] Brent:  
-Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would go about producing such a thing just to send it to art would be a real good question in itself. But if the parts are 40 years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
+Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would go about producing such a thing just to send it to Art would be a real good question in itself. But if the parts are 40 years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
 
 [01:13:12] Art Bell:  
 Is there any way, and I presume there is not. I'll ask you both to date these materials.
@@ -867,7 +867,7 @@ I'm just jumping to the, if I may, the chupacabra photo. Right. I have some info
 Yeah, but you know, I've had at least 10 or 12 people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
 
 [01:28:19] Linda Moulton Howe:  
-I would agree, and art often meaning not you art, but the field of art, film, and so forth.
+I would agree, and art often meaning not you Art, but the field of art, film, and so forth.
 
 [01:28:26] Art Bell:  
 Yes,

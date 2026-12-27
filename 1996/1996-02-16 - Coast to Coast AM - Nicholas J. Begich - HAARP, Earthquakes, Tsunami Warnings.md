@@ -1353,7 +1353,7 @@ Yes.
 Any progress?
 
 [03:00:46] Nicholas J. Begich:  
-It has been developed. It's not being produced as of yet. You know, everyone that's on our mailing list, which is everyone that's ever bought a book from us, will have access to that as soon as it's available, and we'll also make it known to art that it is available when it is on the market. I've gotten an opportunity to meet with Patrick Flanagan, talk with Patrick about the devices. They, you know, the technology's there. He's got a prototype of a personal device for that purpose, and the home unit is just a basic principle applied on a little.
+It has been developed. It's not being produced as of yet. You know, everyone that's on our mailing list, which is everyone that's ever bought a book from us, will have access to that as soon as it's available, and we'll also make it known to Art that it is available when it is on the market. I've gotten an opportunity to meet with Patrick Flanagan, talk with Patrick about the devices. They, you know, the technology's there. He's got a prototype of a personal device for that purpose, and the home unit is just a basic principle applied on a little.
 
 [03:01:19] Art Bell:  
 Well, okay, that brings me to a question, Doctor. Thank you, caller. Good question. What kind of levels of white noise generation per millimeter do you think you would need? To let me

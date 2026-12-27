@@ -394,7 +394,7 @@ Well, I don't know for sure, but I know a lot have lived and had terrific experi
 I mean, if you're out in the middle of the Pacific and you hit a storm and you're by yourself, baby, that's one lonely, scary place to be. That's a big ocean out there.
 
 [00:47:59] Robert D. Miles:  
-You bet. After I built the first boat, art, I went ahead and built the one a very modern design, and that was called the trimaran, which has three hulls.
+You bet. After I built the first boat, Art, I went ahead and built the one a very modern design, and that was called the trimaran, which has three hulls.
 
 [00:48:08] Art Bell:  
 Right.
@@ -1314,7 +1314,7 @@ But not overly imposing. I was met by her and several other individuals and cond
 All of these individuals appearing to be human.
 
 [01:34:07] Robert D. Miles:  
-They were very human in appearance, art, and they wore like a flowing robe attire.
+They were very human in appearance, Art, and they wore like a flowing robe attire.
 
 [01:34:16] Art Bell:  
 All right.

@@ -615,7 +615,7 @@ I sort of knew something of it, but not. You know, we kept things kind of confid
 All right. Anyway, look, you've got all kinds of intriguing books and movies underway. What is what is the final warning, and what is it all about?
 
 [00:43:20] Kathleen A. Keating:  
-Well, I could start with accidents that aren't really accidents that have been happening, but I think if I have a moment here, I'd like to preface what I'm going to say before I answer the question, Father Martin detailed a lot of this stuff in his books, and of course on your show art, and the things that he saw for us in the future, and because of that, we were privy to some information that we would not normally know, and the stuff really affects each one of us to the point that nothing is going to be the same very shortly for any of us, no matter what we do.
+Well, I could start with accidents that aren't really accidents that have been happening, but I think if I have a moment here, I'd like to preface what I'm going to say before I answer the question, Father Martin detailed a lot of this stuff in his books, and of course on your show Art, and the things that he saw for us in the future, and because of that, we were privy to some information that we would not normally know, and the stuff really affects each one of us to the point that nothing is going to be the same very shortly for any of us, no matter what we do.
 
 [00:43:56] Art Bell:  
 Sure.
@@ -1639,7 +1639,7 @@ Yeah, the earthquake is closer, and that's going to be the same thing. And the m
 Well, I'll tell you, I, you know, that's very clear. I mean, if small animals en masse began began to disappear, if a cross appeared in the sky to the entire world, it would definitely have my attention. It would. It would have everybody's attention.
 
 [01:39:20] Kathleen A. Keating:  
-It would, and we're going to feel a sense at that time, art, in that week beforehand, that something spiritual is really going to take place. Something like what you're anticipating, that major event. This is going to be it. It's going to be at a time that the day of the warning. It'll happen about dawn.
+It would, and we're going to feel a sense at that time, Art, in that week beforehand, that something spiritual is really going to take place. Something like what you're anticipating, that major event. This is going to be it. It's going to be at a time that the day of the warning. It'll happen about dawn.
 
 [01:39:40] Art Bell:  
 About dawn.

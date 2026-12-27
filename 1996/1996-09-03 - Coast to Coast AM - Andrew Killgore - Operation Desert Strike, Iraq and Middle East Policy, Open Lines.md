@@ -128,7 +128,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 My guest is Ambassador Andrew Killgore. He is an old Mideast hand, and that's putting it lightly. You should see his resume. And we'll get back to him in just a moment. Of course, it's about Iraq and what we're doing. Back now to Ambassador Killgore. Ambassador, again, I'm going to try on this again, and I understand that you may well not have an answer for it because I sure don't. What is our mission there? Are we there to pick a fight with Saddam? Are we there to prepare, in your estimation, for an invasion to literally take Baghdad? Apparently, you don't think so. And then, if not those items, then then what what are we trying to achieve? What is the mission?
 
 [00:21:44] Andrew Killgore:  
-Well, you know, art the currents get mixed up in all sorts of cross currents.
+Well, you know, Art the currents get mixed up in all sorts of cross currents.
 
 [00:21:49] Art Bell:  
 Yes.

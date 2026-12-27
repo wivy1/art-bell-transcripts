@@ -2963,7 +2963,7 @@ At the close of the war, bringing over rocket specialists with Wernher von Braun
 Actually, the Russian you know the Russians got a lot more of them than we did. Oh
 
 [02:25:08] John A. Nolan:  
-Yeah, absolutely, they got a great deal more of them, and with that technical competency, we were able to do a whole lot of things that we might not have otherwise been able to do as rapidly as we were. But the simple fact of the matter is that those were, as you quite accurately pointed out, art is that that these are scientists who are rocket scientists, not psychologists. As a matter of fact, the nature of most psychological research was not German, but rather Swiss and Austrian.
+Yeah, absolutely, they got a great deal more of them, and with that technical competency, we were able to do a whole lot of things that we might not have otherwise been able to do as rapidly as we were. But the simple fact of the matter is that those were, as you quite accurately pointed out, Art is that that these are scientists who are rocket scientists, not psychologists. As a matter of fact, the nature of most psychological research was not German, but rather Swiss and Austrian.
 
 [02:25:45] Art Bell:  
 Sure, John, it has been an absolute pleasure having you on the air. I, I, we're going to have you back again soon.

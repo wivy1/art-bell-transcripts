@@ -1162,7 +1162,7 @@ Well, I don't know. I think maybe that it's not real.
 Maybe that it's not real. Well, then regard it as entertainment and enjoy reading, sir. East of the Rockies, you're on the air. Hello.
 
 [01:13:13] Caller 7:  
-Oh, art.
+Oh, Art.
 
 [01:13:14] Art Bell:  
 Yes.

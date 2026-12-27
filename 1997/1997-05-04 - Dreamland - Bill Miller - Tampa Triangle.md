@@ -635,7 +635,7 @@ About the thing called sonoluminescence.
 Ah, this is Art. You're talking.
 
 [00:45:00] Caller 2 (Mike):  
-Oh, art! Hi, art. If you remember your discussion with Mark Taylor Canfield about sonoluminescence,
+Oh, Art! Hi, Art. If you remember your discussion with Mark Taylor Canfield about sonoluminescence,
 
 [00:45:05] Art Bell:  
 Yes,

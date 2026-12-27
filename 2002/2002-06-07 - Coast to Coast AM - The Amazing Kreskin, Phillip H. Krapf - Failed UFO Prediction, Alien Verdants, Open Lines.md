@@ -1395,7 +1395,7 @@ Yeah, this is Steve from Alaska Anchorage.
 Hello, Steve.
 
 [01:37:19] Caller 8 (Steve):  
-This art.
+This Art.
 
 [01:37:20] Art Bell:  
 Yes, I'm the only one here. It's the only possibility of me.

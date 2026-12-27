@@ -1635,7 +1635,7 @@ Yeah. Well, now we get into the to the real meat of I guess what I wanted to cal
 I'm sure of it,
 
 [02:32:18] Caller 7 (Eric):  
-And such. So you know, I think the powers that be would rather not have you talking about HAARP. I'm very sure. I'm sure they'd rather you not even talk about blasting dolphins. But on the other hand, you know, if they want to put something out, and particularly something that is not that they can be sure is not going to be picked up by the national media because they've got their noses somewhere else. We won't dwell on that. You know it. You know it's useful. It's useful, and I have to say I'm I've grown very wary after reading as much Jacques Vallee and John Keel as I have recently, I'm very wary of hearing another person from military or intelligence background, particularly one who doesn't want to reveal their identity,
+And such. So you know, I think the powers that be would rather not have you talking about HAARP. I'm very sure. I'm sure they'd rather you not even talk about blasting dolphins. But on the other hand, you know, if they want to put something out, and particularly something that is not that they can be sure is not going to be picked up by the national media because they've got their noses somewhere else. We won't dwell on that. You know it. You know it's useful. It's useful, and I have to say I'm I've grown very wary after reading as much Jacques Vallée and John Keel as I have recently, I'm very wary of hearing another person from military or intelligence background, particularly one who doesn't want to reveal their identity,
 
 [02:33:10] Art Bell:  
 Yep,

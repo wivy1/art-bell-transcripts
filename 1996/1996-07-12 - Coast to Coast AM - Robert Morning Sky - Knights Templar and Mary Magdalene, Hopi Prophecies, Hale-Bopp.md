@@ -1516,7 +1516,7 @@ No, no, not at all. No, no. Twenty
 Years has not changed a damn thing. And those people who gave their lives gave them valiantly and gave them with cause. And right,
 
 [02:05:58] Caller 25:  
-Right, art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
+Right, Art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
 
 [02:06:21] Art Bell:  
 All right. Thank you. Let's see. First-time caller line. You're on the air with Robert Morning Sky. Hello.

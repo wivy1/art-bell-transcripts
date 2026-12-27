@@ -1046,7 +1046,7 @@ Yeah, how you doing?
 I'm doing okay.
 
 [01:12:13] Caller 12:  
-This art.
+This Art.
 
 [01:12:13] Art Bell:  
 It is.

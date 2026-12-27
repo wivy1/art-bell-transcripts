@@ -2165,7 +2165,7 @@ Well, it sure would help us out if you learned remote viewing and just told us i
 Well,
 
 [02:41:04] Caller 13 (Larry):  
-You could save millions of lives, art, little kids, children. We could all dig in or move.
+You could save millions of lives, Art, little kids, children. We could all dig in or move.
 
 [02:41:10] Art Bell:  
 I figured letting you hear this and letting you decide for yourself is probably the better way to do it.

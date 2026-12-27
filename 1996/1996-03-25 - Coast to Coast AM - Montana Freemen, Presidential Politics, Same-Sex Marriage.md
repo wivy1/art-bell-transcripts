@@ -2581,7 +2581,7 @@ That's right. It's awful over there. And homosexual marriages. Do you think they
 Well, it depends on what you're talking about. Flying heads flying is more like it. Thank you, Owen. You didn't quite make it. You came close. First-time caller line. You're on the air.
 
 [02:32:05] Caller 31 (Nate):  
-Yes. Is this art?
+Yes. Is this Art?
 
 [02:32:07] Art Bell:  
 Yes, it is.

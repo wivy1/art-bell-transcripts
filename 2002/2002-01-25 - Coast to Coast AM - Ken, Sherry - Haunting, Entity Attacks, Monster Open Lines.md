@@ -2813,7 +2813,7 @@ Hello.
 Yes, hello.
 
 [02:28:52] Caller 14:  
-Yes, art. I wanted to tell about something that I had seen from Inglewood, California. There's a street that goes east-west called Hyde Park Boulevard. Goes between Sentinel Boulevard and Marlboro.
+Yes, Art. I wanted to tell about something that I had seen from Inglewood, California. There's a street that goes east-west called Hyde Park Boulevard. Goes between Sentinel Boulevard and Marlboro.
 
 [02:29:05] Art Bell:  
 Yes, ma'am.
@@ -3123,7 +3123,7 @@ You?
 No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
 
 [02:47:00] Caller 18 (Jimmy):  
-Oh, art.
+Oh, Art.
 
 [02:47:01] Art Bell:  
 Yes.

@@ -389,7 +389,7 @@ No, no, no, no one, no one really stopped us from digging anything. It's in a ti
 It is there.
 
 [00:28:20] Zahi Hawass:  
-Yes. But what's important, art, is to keep it safe. And therefore, for the last 10 years, I was so busy in trying to make the Sphinx in a good shape. We finished it now.
+Yes. But what's important, Art, is to keep it safe. And therefore, for the last 10 years, I was so busy in trying to make the Sphinx in a good shape. We finished it now.
 
 [00:28:35] Art Bell:  
 You have done that; it's beautiful.

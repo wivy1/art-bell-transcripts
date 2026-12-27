@@ -531,7 +531,7 @@ Radio Network News. I'm Jason Walker. It didn't take long for an about face from
 There are places in our national landscape so scarred by freedom sacrifice that they shape forever the soul of America. Valley Forge, Gettysburg, Selma. This place is such sacred ground.
 
 [01:48:12] Jason Walker:  
-A federal appeals court says Elian Gonzalez must stay in the United States until a decision is made on whether he should get an asylum hearing. At ruling, setting off wild celebrations in Miami's Little Havana, the boy's great uncle Lazaro Gonzalez says the family still believes it will be able to keep the child here in America.
+A federal appeals court says Elian Gonzalez must stay in the United States until a decision is made on whether he should get an asylum hearing. At ruling, setting off wild celebrations in Miami's Little Havana, the boy's great uncle Lázaro González says the family still believes it will be able to keep the child here in America.
 
 [01:48:32] Lázaro González (recording):  
 La familia los González,

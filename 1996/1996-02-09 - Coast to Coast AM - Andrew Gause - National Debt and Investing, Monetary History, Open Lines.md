@@ -113,7 +113,7 @@ Story. You know, the fact of the matter is, however, that we do have a circulati
 That would circumvent the the Fed, correct?
 
 [00:09:30] Andrew Gause:  
-Well, sure. From for that portion, but you know, I'm reading in between the lines with the Fed here, and they, I, they've actually made the following statement that we're not as concerned with the paper money supply as we are with the electronic money supply, and I can understand that because the paper money supply, like I said, it's only $500 billion, but the electronic money supply, art that's almost $5 trillion. So as long as we leave them with the power to electronically create money, I think they probably wouldn't squeal too loud if we take the notes back.
+Well, sure. From for that portion, but you know, I'm reading in between the lines with the Fed here, and they, I, they've actually made the following statement that we're not as concerned with the paper money supply as we are with the electronic money supply, and I can understand that because the paper money supply, like I said, it's only $500 billion, but the electronic money supply, Art that's almost $5 trillion. So as long as we leave them with the power to electronically create money, I think they probably wouldn't squeal too loud if we take the notes back.
 
 [00:10:02] Art Bell:  
 All right. While we're on that subject, I recall an interesting statement by John Major in England, and he said we are in extremely dangerous economic times that literally trillions, or $1 trillion or more, could change hands electronically across the world, flashing across the world overnight.

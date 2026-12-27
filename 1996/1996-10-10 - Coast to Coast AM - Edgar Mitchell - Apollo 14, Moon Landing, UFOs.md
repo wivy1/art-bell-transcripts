@@ -2312,7 +2312,7 @@ I am in Minneapolis.
 Minneapolis. All right.
 
 [02:49:25] Caller 20:  
-Yes, I am. And the frog thing does scare me, but what I mostly want to say is, important factor with quickening, with politics, with all this stuff going on, I think and I believe in my heart of hearts, art, that what people really need to do is to try to find some peace. The happiness that we all search for is so overrated because it's all material, and peace is something we find within ourselves.
+Yes, I am. And the frog thing does scare me, but what I mostly want to say is, important factor with quickening, with politics, with all this stuff going on, I think and I believe in my heart of hearts, Art, that what people really need to do is to try to find some peace. The happiness that we all search for is so overrated because it's all material, and peace is something we find within ourselves.
 
 [02:49:52] Art Bell:  
 That's the only place it comes from.

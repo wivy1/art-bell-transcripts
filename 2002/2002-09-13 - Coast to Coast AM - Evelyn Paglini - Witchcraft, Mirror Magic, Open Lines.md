@@ -317,7 +317,7 @@ Hello. Hi, it's Darlene.
 Hello, Darlene.
 
 [00:37:28] Caller 7 (Darlene):  
-Hi. Is this art?
+Hi. Is this Art?
 
 [00:37:30] Art Bell:  
 Good guess.

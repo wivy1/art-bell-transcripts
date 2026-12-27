@@ -2224,7 +2224,7 @@ All right.
 Yeah, accolades and tremendous thanks to the excuse me, both of you for putting together such a tremendous, well, array of knowledge, shall we say, to make a quick quote of the Bible. Matter of fact, I can't hear you right now, only on the phone. The local affiliate is went to some other morning show program. Yeah, and it's, oh, what a frustration! My gosh, I should have got the put together a short way some time ago. There's everyone of your new listeners is that one that's been sort of studying the sciences for well.
 
 [02:23:42] Richard C. Hoagland:  
-Well, art just needs more affiliates.
+Well, Art just needs more affiliates.
 
 [02:23:44] Caller 5:  
 That's all.

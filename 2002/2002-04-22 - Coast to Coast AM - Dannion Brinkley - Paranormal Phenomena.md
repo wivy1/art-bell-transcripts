@@ -675,7 +675,7 @@ And that Russian guy, I just saw a report on a guy who is taking aoric measureme
 Oh, I know that, but back then, of course, no aorton.
 
 [00:37:57] Dannion Brinkley:  
-Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, art when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
+Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
 
 [00:38:52] Art Bell:  
 No, that's really interesting
@@ -1563,7 +1563,7 @@ Yeah, I have one in Palmyra, a beautiful chandelier.
 So these were obviously twelve separate beings.
 
 [01:37:18] Dannion Brinkley:  
-Separate and so so magnificent. It was I can remember the taste of being humbled, art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
+Separate and so so magnificent. It was I can remember the taste of being humbled, Art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
 
 [01:37:34] Art Bell:  
 Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are. For

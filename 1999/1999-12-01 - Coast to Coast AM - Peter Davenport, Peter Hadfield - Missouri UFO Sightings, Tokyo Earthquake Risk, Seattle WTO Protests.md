@@ -1731,7 +1731,7 @@ Well, it's a semi.
 Okay, go ahead.
 
 [02:51:37] Caller 15 (Ken):  
-Okay, is this art?
+Okay, is this Art?
 
 [02:51:37] Art Bell:  
 Yes.

@@ -1908,7 +1908,7 @@ That may be a place to look.
 God, I hope not.
 
 [02:19:06] Caller 21 (Lynn):  
-Yeah, me too. That would be awful. And then one other thing that I would like to suggest, and that is that I know, like like a lot of people out there, we're all interested in art's parts and want them to get as much scrutiny as is possible.
+Yeah, me too. That would be awful. And then one other thing that I would like to suggest, and that is that I know, like like a lot of people out there, we're all interested in Art's parts and want them to get as much scrutiny as is possible.
 
 [02:19:21] Art Bell:  
 Yes.
@@ -2957,7 +2957,7 @@ Well, see, so there. If you've been living there all your life, all
 My life, and I didn't know nothing about it.
 
 [03:17:43] Art Bell:  
-So then, poor art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first-time caller line, you're on the air.
+So then, poor Art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first-time caller line, you're on the air.
 
 [03:18:05] Caller 37 (Katie):  
 Oh wow! Oh wow!

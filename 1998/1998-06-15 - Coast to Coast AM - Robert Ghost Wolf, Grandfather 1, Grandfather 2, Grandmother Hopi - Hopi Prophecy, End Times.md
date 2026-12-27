@@ -5,10 +5,10 @@
 **Topics:** Hopi Prophecy, End Times  
 
 [00:00:00] Art Bell:  
-There were two events. Matt Drudge reported an 8.4 earthquake. You may recall that it raced across the Internet, but it was NOT an 8.4 earthquake, we now think. It was something else. Linda Moulton-Howe will have the details coming up in a moment. Also, just a few days ago, I began to receive reports of radiation levels 1,000 times above normal across Europe. Switzerland, Spain, France, and we're going to find out about that. I think the word may be that they don't know what it is, and I don't know if I believe that, but that's just me. So, Linda Moulton-Howe with a report on all of this, kind of an ongoing report.
+There were two events. Matt Drudge reported an 8.4 earthquake. You may recall that it raced across the Internet, but it was NOT an 8.4 earthquake, we now think. It was something else. Linda Moulton Howe will have the details coming up in a moment. Also, just a few days ago, I began to receive reports of radiation levels 1,000 times above normal across Europe. Switzerland, Spain, France, and we're going to find out about that. I think the word may be that they don't know what it is, and I don't know if I believe that, but that's just me. So, Linda Moulton Howe with a report on all of this, kind of an ongoing report.
 
 [00:00:46] Art Bell:  
-To Philadelphia, Pennsylvania and our Science Reporter, General Reporter, Investigator into Crop Circles and Animal Mutilations, award-winning Documentary Producer, you should know her well by now. Here is Linda Moulton-Howe. Linda, hi.
+To Philadelphia, Pennsylvania and our Science Reporter, General Reporter, Investigator into Crop Circles and Animal Mutilations, award-winning Documentary Producer, you should know her well by now. Here is Linda Moulton Howe. Linda, hi.
 
 [00:01:00] Linda Moulton Howe:  
 Hi, Art! Well, you know, on June 5, 1998, an Internet web site for the "Conference on Disarmament Prototype International Data Center" listed an 8.4 seismic on the Kola Peninsula in Russia.
@@ -224,7 +224,7 @@ It's unbelievable! Linda, I want you to hold on for a moment through the break. 
 Yeah.
 
 [00:16:19] Art Bell:  
-Linda-Moulton Howe is my guest. What about the rest of you? As you listened to that interview, uh, you could have driven a couple of Mack trucks through the pauses with questions for that fellow. Oh, my! This is "Coast to Coast AM."
+Linda Moulton Howe is my guest. What about the rest of you? As you listened to that interview, uh, you could have driven a couple of Mack trucks through the pauses with questions for that fellow. Oh, my! This is "Coast to Coast AM."
 
 [00:16:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

@@ -1330,7 +1330,7 @@ Hello.
 Hello.
 
 [01:58:21] Caller 20 (Scott):  
-Yes. This art.
+Yes. This Art.
 
 [01:58:22] Art Bell:  
 Yes, it is.

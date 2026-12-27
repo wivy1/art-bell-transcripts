@@ -230,7 +230,7 @@ Maybe the answer is that we want return to a rational thought pattern. If someth
 Top of the morning on our first-time caller line. You're on the air.
 
 [00:33:38] Caller 4:  
-Hi, is this art?
+Hi, is this Art?
 
 [00:33:39] Art Bell:  
 Yes, it is. Welcome to the program. Where are you, please?
