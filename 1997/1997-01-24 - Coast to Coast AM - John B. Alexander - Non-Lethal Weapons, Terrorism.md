@@ -2079,10 +2079,10 @@ I bet, and I think it's your responsibility to release that secret information.
 Yeah. Well.
 
 [03:14:38] Caller 22:  
-Hey, what's the name of that book that Michael that you that you just read by Michael Crichton?
+Hey, what's the name of that book that Michael- that you just read by Michael Crichton?
 
 [03:14:45] Art Bell:  
-You know what? I can't remember. You'll have to give me time. It's his latest. It's follow up to Jurassic Park.
+You know what? I can't remember. You'll have to give me time. It's his latest. It's follow-up to Jurassic Park.
 
 [03:14:52] Caller 22:  
 Yeah, I know, and it sounded really good.
@@ -2091,10 +2091,16 @@ Yeah, I know, and it sounded really good.
 It is.
 
 [03:14:54] Caller 22:  
-I was going to read one of your kind of books for you.
+And I was going to read one of your kind of books for once.
 
 [03:14:57] Art Bell:  
-All right, well, I'll get it and get it on the air for you. Uh huh. I'll get it on the air for you.
+All right, well, I'll get it and get it on the air for you.
+
+[03:14:58] Caller 22:  
+Explosions in it.
+
+[03:15:00] Art Bell:  
+Uh huh. I'll get it on the air for you.
 
 [03:15:02] Caller 22:  
 Love you.

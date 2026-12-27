@@ -862,7 +862,13 @@ Well, that's hard to place. My business really is not in the futuristic, but in 
 All right.
 
 [00:58:52] Dorian Weisel:  
-What is going on is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5 if not moving into the lower eight point eight point two and point three they published reports talking about an area that is running through the San Bernardino San Bernardino Mountains and specifically spoke about an area called with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
+What is going on is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5-
+
+[00:59:30] Art Bell:  
+Right.
+
+[00:59:30] Dorian Weisel:  
+If not moving into the lower eight point eight point two and point three. They published reports talking about an area that is running through the San Bernardino Mountains and specifically spoke about an area called- with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
 
 [00:59:54] Art Bell:  
 Right.

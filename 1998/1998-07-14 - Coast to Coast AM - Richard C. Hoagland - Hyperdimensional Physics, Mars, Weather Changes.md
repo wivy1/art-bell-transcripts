@@ -1923,19 +1923,67 @@ All righty. My name's Roy. I'm up here in Fallon right now. I'm a truck driver.
 Yes, sir.
 
 [01:59:44] Caller 6 (Roy):  
-And Richard. Good morning. When I was up there, I used to run flatbed quite a lot up north, and I ran up over into the Pasco Kennewick area of Washington, and I ran in a compression chamber door that I'd picked up in California. I took this up to a laser technology station up there that was 3 miles square, has 3 miles four different ways, and they said that they were setting one up there, one up over in Europe, one over in Japan, and these were all laser beams that was going to check the gravitational pull from the planets and shifts in planets and stuff like that, and see if it done anything on Earth. And if all of these matched at the same time, it showed gravitational pull. Are you aware of this?
+And Richard?
+
+[01:59:46] Richard C. Hoagland:  
+Yes, sir.
+
+[01:59:47] Caller 6 (Roy):  
+Good morning. When I was up there, I used to run flatbed quite a lot up north, and I ran up over into the Pasco Kennewick area of Washington, and I ran in a compression chamber door that I'd picked up in California. I took this up to a laser technology station up there that was 3 miles square, has 3 miles four different ways, and they said that they were setting one up there, one up over in Europe, one over in Japan, and these were all laser beams that was going to check the gravitational pull from the planets and shifts in planets and stuff like that.
+
+[02:00:32] Richard C. Hoagland:  
+Okay.
+
+[02:00:32] Caller 6 (Roy):  
+And see if it done anything on Earth. And if all of these matched at the same time, it showed gravitational pull. Are you aware of this?
 
 [02:00:43] Richard C. Hoagland:  
-I'm aware of it in theory. I didn't know exactly where the stations were, or what where we are with that.
+I'm aware of it in theory. I didn't know exactly where the stations were, or-
+
+[02:00:46] Caller 6 (Roy):  
+Well-
+
+[02:00:46] Richard C. Hoagland:  
+What- where we are with that.
 
 [02:00:48] Caller 6 (Roy):  
-Well, I thought they were blowing smoke up my, you know what? Because I've seen some interesting stuff as a truck driver in 10 years. But I mean, oh, I've got to tell you, this was amazing, and the stuff they were telling me was far beyond my comprehension. But and I, it was just something that I wasn't sure if it was true, if they were blowing smoke up me or what. But I'll tell you what, this was amazing, and they had these compression chambers because I guess they have to fill them all with these different kinds of gases, and they were saying that these gases is what shows if it goes off the line so much of a thousand millimeter seconds or whatever. Like I says, I don't know the dynamics of it. But these chambers themselves were half taller than a two-story house, and probably as wide as two semis wrapped around each other. I mean, these were huge. And they were all built. They had concrete tunnels built above ground, all the way around. And every mile, they had themselves what they call a pilot station. And on the very corners, they had these huge buildings set up on each corner,
+Well, I thought they were blowing smoke up my, you know what? Because I've seen some interesting stuff as a truck driver in 10 years. But I mean, oh, I've got to tell you, Art, this was amazing, and the stuff they were telling me was far beyond my comprehension.
+
+[02:01:04] Art Bell:  
+Hmm.
+
+[02:01:04] Caller 6 (Roy):  
+But- and I- it was just something that I wasn't sure if it was true, if they were blowing smoke up me or what. But I'll tell you what, this was amazing, and they had these compression chambers because I guess they have to fill them all with these different kinds of gases, and they were saying that these gases is what shows if it goes off the line so much of a thousand millimeter seconds or whatever. Like I says, I don't know the dynamics of it. But these chambers themselves were a heck taller than a two-story house, and probably as wide as two semis wrapped around each other. I mean-
+
+[02:01:41] Art Bell:  
+Hmm!
+
+[02:01:42] Caller 6 (Roy):  
+These were huge. And-
+
+[02:01:44] Richard C. Hoagland:  
+Fascinating.
+
+[02:01:45] Caller 6 (Roy):  
+They were all built. They had concrete tunnels built above ground, all the way around. And every mile, they had themselves what they call a pilot station. And on the very corners, they had these huge buildings set up-
+
+[02:01:59] Art Bell:  
+Hmm.
+
+[02:01:59] Caller 6 (Roy):  
+On each corner,
 
 [02:02:00] Richard C. Hoagland:  
 Which had prisms in them. I presume.
 
 [02:02:02] Caller 6 (Roy):  
-I never got to go into these main corners. I delivered a compression chamber to one of the mile center buildings. I wonder what that be.
+I never got to go into these main corners. I delivered a compression chamber to one of the mile center building-
+
+[02:02:14] Art Bell:  
+God, I wonder what that could be.
+
+[02:02:14] Caller 6 (Roy):  
+Is all I would call them. Okay, but-
 
 [02:02:15] Richard C. Hoagland:  
 Well, it sounds like an interferometer, or a version of a ring gyro laser, where you send the beam around both directions and measure the clock times.

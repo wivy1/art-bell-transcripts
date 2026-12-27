@@ -117,7 +117,19 @@ Well, there's been thousands so far.
 Thousands.
 
 [00:09:00] Charles Watson:  
-Yeah, thousands, and these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
+Yeah, thousands, and these range from little magnitudes to magnitudes- The largest aftershock was seven oh- 7.2.
+
+[00:09:09] Art Bell:  
+That's big.
+
+[00:09:10] Charles Watson:  
+I don't have a moment magnitude for that one yet, but it occurred about 12 hours after the initial jolt, and yeah, that's- And there hasn't been any six point oh's yet, so it's been about a dozen, maybe a little more than a dozen fives, about four or five dozen fours.
+
+[00:09:30] Art Bell:  
+Mm.
+
+[00:09:31] Charles Watson:  
+It's- when earthquakes- aftershock sequences happen this fast, it's tough to get reliable information. You know, you got-
 
 [00:09:38] Art Bell:  
 Are there any research centers out there? You know, sort of isolated military outposts or anything at all there?

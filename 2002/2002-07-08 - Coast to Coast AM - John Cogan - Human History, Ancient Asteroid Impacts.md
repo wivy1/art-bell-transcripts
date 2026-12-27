@@ -962,7 +962,13 @@ Yeah.
 Aside from that, what would the watery impact be? I mean, what would have happened to the land masses? Who would be underwater? Who would be above water?
 
 [01:33:28] John Cogan:  
-Oh boy. Well, if you look at a map of the sea floor of the North Atlantic Ocean, you see all these fracture lines, thousands of them, and that's the Earth's crust showing stress, well, those all broke, and magma came through there, flashed the water into steam. Think of this, Art, how big a cloud that made! Think of one gallon of milk sitting in the grocery store. Let's make that one gallon of seawater. Now you drop that on magma, which is 1,600 degrees Fahrenheit, or two eighteen hundred degrees Fahrenheit. It flashes to steam.
+Oh boy. Well, if you look at a map of the sea floor of the North Atlantic Ocean, you see all these fracture lines, thousands of them, and that's the Earth's crust showing stress, well, those all broke, and magma came through there, flashed the water into steam. Think of this, Art, how big a cloud that made! Think of one gallon of milk sitting in the grocery store. Let's make that one gallon of seawater.
+
+[01:34:05] Art Bell:  
+'Kay.
+
+[01:34:05] John Cogan:  
+Now you drop that on magma, which is 1,600 degrees Fahrenheit, or to 1,800 degrees Fahrenheit. It flashes to steam.
 
 [01:34:15] Art Bell:  
 Yeah.

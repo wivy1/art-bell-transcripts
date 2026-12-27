@@ -853,16 +853,34 @@ And certainly there would be no tongues.
 No no not at all but I think it would have to do with how much the animal trusts you just like any other animal if you if you're not if you don't mistreat it it's not going to react in a violent way to you.
 
 [01:18:51] Art Bell:  
-All right, sir. Thank you very much for the call. The whole prospect is ugly to me. Kissing a rat. I kiss cats, but not a rat. I mean, somehow you go. You need to go. Take a piece of your lip away. West of the Rockies, you're on the air. Hello. All right, this is the Economist, Monterey.
+All right, sir. Thank you very much for the call. The whole prospect is ugly to me. Kissing a rat. I kiss cats, but not a rat. I mean, somehow you'd go, and he'd go, "Chunk!" Take a piece of your lip away. West of the Rockies, you're on the air. Hello.
 
-[01:19:15] Caller 18:  
-Yeah, yeah. Yeah, I saw Hillary Clinton's brilliant speech, but regarding your comment about Mr. Clinton, you know, changing all the time, you have to look to the Republicans to find this degree of hypocrisy and lies. They do it too. Oh, of course. Like, and they said they'd end Clinton in '92 said he'd end welfare as we know it, and now Bob Dole thing, we're going to end IRS. Doesn't that sound a little bit familiar?
+[01:19:12] Caller 18:  
+Oh, hi. This is the Economist, Monterey.
+
+[01:19:15] Art Bell:  
+Yay, yay.
+
+[01:19:16] Caller 18:  
+Yeah, I saw Hillary Clinton's brilliant speech, but regarding your comment about Mr. Clinton, you know, changing all the time, you have to look to the Republicans to find this degree of hypocrisy and lies.
+
+[01:19:29] Art Bell:  
+They do it too.
+
+[01:19:30] Caller 18:  
+Oh, of course. Like, and they said they'd end- Clinton in '92 said he'd end welfare as we know it.
+
+[01:19:36] Art Bell:  
+Mm-hmm.
+
+[01:19:36] Caller 18:  
+And now Bob Dole thing, we're going to end IRS. Doesn't that sound a little bit familiar?
 
 [01:19:44] Art Bell:  
-Yeah. Look, it's a trait of politicians. They do things that they think their constituents will like.
+Yeah. Look, it's a trait of politicians. They do things that they think their constituents will like. Period.
 
 [01:19:50] Caller 18:  
-Period. Of course,
+Yeah. Of course. But-
 
 [01:19:51] Art Bell:  
 It just so happens that Bill Clinton is a little bit better at it than anybody else.
