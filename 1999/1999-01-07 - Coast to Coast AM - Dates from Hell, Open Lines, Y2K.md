@@ -4108,7 +4108,19 @@ Yes.
 Yeah. When you talk about it has three LEDs, is that enough to actually illuminate to see where you're going in the dark?
 
 [03:07:54] Art Bell:  
-Yes, it is. It is. Yep. Oh, cool. It's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
+Yes, it is.
+
+[03:07:55] Caller 43:  
+It is.
+
+[03:07:56] Art Bell:  
+Yep.
+
+[03:07:56] Caller 43:  
+Oh, cool.
+
+[03:07:57] Art Bell:  
+It's amazing technology, actually. Amazing. For one thing, there was never such a thing as white LED light, but they combined LEDs in some new way so that the combination of the colors make white, and it's bright enough that if you shine it in your eye, it hurts your eye. Isn't that amazing?
 
 [03:08:18] Caller 43:  
 Yeah, that's the missing element for LEDs because you have the reds and the greens.
