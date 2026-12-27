@@ -372,24 +372,66 @@ And so on and so forth. And the one thing we traditionally ask for is an illustr
 Well, Peter, you take a look at mine because mine is a precise illustration. We actually worked on terrain, exact positioning. We worked on everything, and Mark did this precise illustration. I really would like you to see it.
 
 [00:31:27] Peter Davenport:  
-Yeah, I will take a look at it. Let me go to another cut since we're sort of running out of time here. There are a couple more that I'd like to get in because they're particularly interesting. The next one comes from a gentleman in Fort Smith, Arkansas, who saw a similar object that was Tuesday of this week, the 8th of December, Fort Smith, Arkansas. Here's what the gentleman saw. Here we go.
+Yeah, I will take a look at it. Let me go to another cut since we're sort of running out of time here, Art.
+
+[00:31:33] Art Bell:  
+Sure.
+
+[00:31:33] Peter Davenport:  
+There are a couple more that I'd like to get in because
+
+[00:31:35] Art Bell:  
+Fire away.
+
+[00:31:35] Peter Davenport:  
+They're particularly interesting. The next one comes from a gentleman in Fort Smith, Arkansas, who saw a similar object that was Tuesday of this week, the 8th of December, Fort Smith, Arkansas. Here's what the gentleman saw. Here we go.
 
 [00:31:52] Unknown Speaker 4 (recording):  
-Okay, well, I was out in my backyard with my new telescope, stargazing, and when I looked out to the north, I noticed two bright gold lights. And you know, I was thinking to myself, you know, this is really strange. Well, I you know, blew them off for a couple of minutes and went back to the backyard, and I noticed one of the lights had gotten higher up over the house, so I could see it. It was moving real slow, and I, you know, I'm thinking, well, man, this is really strange. So I grab my binoculars, and I see it much closer, and it appeared to be three gold, bright gold lights with a slow, fat, flashing, red light in the center of it. And I was - had my telescope fixed on the Pleiades, the Pleiades, and then slow, heading off to the southwest, awfully slow. And I seen this thing for about five minutes, and then after that, I noticed, you know, a lot of jets going in that direction. They could have been commercial jets, but
+Okay, well, I was out in my backyard with my new telescope, stargazing, and when I looked out to the north, I noticed two bright gold lights. And you know, I was thinking to myself, you know, this is really strange. Well, I you know, blew them off for a couple of minutes and went back to the backyard, and I noticed one of the lights had gotten higher up over the house, so I could see it.
 
-[00:32:44] Peter Davenport:  
+[00:32:13] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:32:13] Unknown Speaker 4 (recording):  
+It was moving real slow, and I, you know, I'm thinking, well, man, this is really strange. So I grab my binoculars, and I see it much closer, and it appeared to be three gold, bright gold lights
+
+[00:32:24] Art Bell:  
+Hm.
+
+[00:32:24] Unknown Speaker 4 (recording):  
+With a slow, fat, flashing, red light in the center of it.
+
+[00:32:27] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:32:28] Unknown Speaker 4 (recording):  
+And I was - had my telescope fixed on the Pleiadians, the Pleiades, and then slow,
+
+[00:32:34] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:32:35] Unknown Speaker 4 (recording):  
+Heading off to the southwest, awfully slow. And I seen this thing for about five minutes,
+
+[00:32:39] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:32:39] Unknown Speaker 4 (recording):  
+And then after that, I noticed, you know, a lot of jets going in that direction. They could have been commercial jets, but
+
+[00:32:44] Peter Davenport (recording):  
 Yeah.
 
 [00:32:45] Unknown Speaker 4 (recording):  
 I just thought that was kind of, you know, strange. I noticed it definitely wasn't any airplane that I ever saw.
 
-[00:32:50] Peter Davenport:  
+[00:32:50] Peter Davenport (recording):  
 Yeah.
 
 [00:32:50] Unknown Speaker 4 (recording):  
 You could definitely tell it was in the - it was a triangle of some sort.
 
-[00:32:53] Peter Davenport:  
+[00:32:53] Peter Davenport (recording):  
 Mm-hmm.
 
 [00:32:54] Art Bell:  
@@ -414,10 +456,19 @@ It was dark. I mean, you couldn't see -
 Yeah.
 
 [00:33:06] Unknown Speaker 4 (recording):  
-The sky through them or nothing. It was some kind of craft, and it definitely wasn't any airplane that I've ever seen. I've start - you know, I stargaze a lot, guy at night stuff, and I consider myself amateur astronomer, but I've never seen any airplane like this before.
+The sky through them or nothing. It was some kind of craft, and it definitely wasn't any airplane that I've ever seen. I've start - you know, I stargaze a lot, guy at night stuff, and I consider myself amateur astronomer,
+
+[00:33:17] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:33:17] Unknown Speaker 4 (recording):  
+But I've never seen any airplane like this before.
+
+[00:33:22] Art Bell:  
+Huh.
 
 [00:33:22] Peter Davenport:  
-So that's what was seen Tuesday night.
+So that's what was seen Tuesday night of this week.
 
 [00:33:23] Art Bell:  
 There you go again, Peter. There's a guy. What's he doing? He's outside, actually looking at the sky.

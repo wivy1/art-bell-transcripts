@@ -238,15 +238,21 @@ No.
 I have a short cut here that came in from Memphis, Tennessee this morning. This occurred this morning, the 7th of September. We got only one report, and I don't understand that because the caller asserts that it was a fairly dramatic event. But the interesting thing about this one over Memphis was that it was occurring precisely, so far as I can tell, at the same time that there was a major sighting over Florida, Orlando, a number of areas in Florida, and it made the news there. In fact, we got a number of calls from TV stations asking us if we knew what was going on. I assured them we did not, never do. But let me just play the short cut from Memphis, Tennessee. That's just from this morning. Here we go.
 
 [00:36:21] Unknown Speaker 4 (recording):  
-When I first saw it, it was a large, amber glow. And actually, I heard it first. I just thought it was a regular jet. And I looked up at it, and as it got closer, it just kept being an amber ball of flame. Then as it crossed my path, and it was going northwest to southeast towards Mississippi.
+When I first saw it, it was a large, amber glow.
 
-[00:36:49] Peter Davenport:  
+[00:36:27] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:36:28] Unknown Speaker 4 (recording):  
+And actually, I heard it first. I just thought it was a regular jet. And I looked up at it, and as it got closer, it just kept being an amber ball of flame. Then as it crossed my path, and it was going northwest to southeast towards Mississippi.
+
+[00:36:49] Peter Davenport (recording):  
 Mm-hmm.
 
 [00:36:50] Unknown Speaker 4 (recording):  
 Okay, it came right past me. It looked like a craft that was kind of like a squared-off football.
 
-[00:36:59] Peter Davenport:  
+[00:36:59] Peter Davenport (recording):  
 Okay.
 
 [00:37:00] Unknown Speaker 4 (recording):  

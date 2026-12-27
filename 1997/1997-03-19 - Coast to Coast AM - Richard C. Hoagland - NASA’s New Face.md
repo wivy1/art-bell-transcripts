@@ -296,13 +296,37 @@ Think of that as sunlight making new ozone.
 Okay, how do we make the deposit?
 
 [00:28:37] Richard C. Hoagland:  
-Ah, how do we make deposits? Yep. Well, in the last since '83, when President Reagan announced the so-called SDI program, Star Wars, we've had the military-industrial complex looking assiduously at ways to shoot down ballistic missiles. Right. And one of the technologies that was tested and focused on, and a lot of hardware developed, and then is kind of sitting on the shelf because the Cold War suddenly went away and the Soviet Union suddenly wasn't going to shoot missiles at us anymore, was something called a battery of chemical we were to put sun-pumped ultraviolet lasers in orbit, in a series of stations in orbits around
+Ah, how do we make deposits?
+
+[00:28:38] Art Bell:  
+Yep.
+
+[00:28:39] Richard C. Hoagland:  
+Well, in the last- since '83, when President Reagan announced the so-called SDI program, Star Wars,
+
+[00:28:47] Art Bell:  
+Mm-hmm.
+
+[00:28:47] Richard C. Hoagland:  
+We've had the military-industrial complex looking assiduously at ways to shoot down ballistic missiles.
+
+[00:28:54] Art Bell:  
+Right.
+
+[00:28:55] Richard C. Hoagland:  
+And one of the technologies that was tested and focused on, and a lot of hardware developed, and then is kind of sitting on the shelf because the Cold War suddenly went away and the Soviet Union suddenly wasn't going to shoot missiles at us anymore, was something called a battery of chemical lasers. If we were to put sun-pumped ultraviolet lasers in orbit, in a series of stations in orbits around the Earth,
 
 [00:29:27] Art Bell:  
-The Earth, yes,
+Yes.
 
 [00:29:28] Richard C. Hoagland:  
-And they would use mile-size arrays of solar cells to basically electrically charge tanks of certain chemicals that could then be brought together in the lasers and aimed tangentially at the upper atmosphere of the Earth. We could, in very short order, repair the damage caused by a 20, 30 years of chlorofluorocarbon depletion, because unlike the which uses broad band ultraviolet to produce ozone, we know from science, from chemistry, from high school chemistry, exactly what wavelengths produce ozone to the maximum efficiency. And we can tune our lasers so we don't have to, you know, throw the blinding light of the whole ultraviolet spectrum at the earth. We only have to use those narrow band wavelengths to produce ozone effectively and efficiently.
+And they would use mile-size arrays of solar cells to basically electrically charge tanks of certain chemicals that could then be brought together in the lasers and aimed tangentially at the upper atmosphere of the Earth.
+
+[00:29:47] Art Bell:  
+Mm-hmm.
+
+[00:29:48] Richard C. Hoagland:  
+We could, in very short order, repair the damage caused by a 20, 30 years of chlorofluorohydrocarbon depletion, because unlike the sun, which uses broad band ultraviolet to produce ozone, we know from science, from chemistry, from high school chemistry, exactly what wavelengths produce ozone to the maximum efficiency. And we can tune our lasers so we don't have to, you know, throw the blinding light of the whole ultraviolet spectrum at the earth. We only have to use those narrow band wavelengths to produce ozone effectively and efficiently.
 
 [00:30:32] Art Bell:  
 Richard, could the Harp project have as one of its unstated goals this kind of research?
@@ -743,7 +767,7 @@ This is Art Bell. Just because we can't prove it yet does not mean it may not be
 All right, Richard C. Hoagland, on once again. By the way, before we get started, Richard, once again, did you happen to get the fax I sent you on STS-82?
 
 [01:07:13] Richard C. Hoagland:  
-No. Did hang on a sec. Did we get a fax on STS-82?
+No. Did- hang on a sec. Did we get a fax on STS-82?
 
 [01:07:16] Art Bell:  
 Yes, you did.
@@ -2177,7 +2201,7 @@ Which would have led us in some stunningly important directions. Ultimately, thi
 Best guess, why not?
 
 [02:37:26] Richard C. Hoagland:  
-Well, because it's like giving you know H bombs to ten olds. This is powerful stuff. This can literally rip apart worlds. As apparently, if the Van Flandern model is pursued and turns out to be correct, someone did. Now let me tell you where our knowledge base lies tonight. The reason that I'm so intrigued with Hale-Bopp as a possible message, as a possible vehicle of enlightenment, of information, a mechanism to decode more of our own past. If we're correct, if Van Flandern is correct, and a planet was blown to kingdom come by intelligent and that's an oxymoron forces circa 65 million years ago, which of course did in the dinosaurs. Right. Then the effects of that destruction of a major member of the solar system, we are still living with. In our model, the shattering of that planet and the spewing of the ejecta out into the outer reaches of the solar system resulted in such a change in the overall configuration of the rest of the planet in their hyperdimensional relationship to each other that it began a series of physical processes that ultimately have led to a series of catastrophes for the various planets of the sun. Now, that would be a kind of an academic point, were it not for the fact that we live on one of those planets. Which is why I went to see the Hopi elders a couple of years ago, and have taken a deep but very quiet interest in this whole idea of global cataclysmic catastrophe. And am intrigued as heck with the fact that we now have a physical model which can give us a mechanism for this kind of a massive change. And we also apparently have visible embers of the beginning of such a change, which somebody wants us to pay attention to, to begin to see how the threads draw together, but we have to do our homework. This is not being handed to us on a silver platter. This is not somebody sitting in a darkened room saying, "Oh, I see this, I see that." This is hard science. This is going to require testing, observation, sifting of a vast range of material, including a vital new aspect of our own research, which is the ethnography. This brings me now to Helsinki, because what we now have from Helsinki, which I've been quietly working on for about 10 years, a little bit after I started looking at the Mars data, I realized that if this data was true, if we were looking at artifacts left in the solar system by somebody, the odds were that it probably was us. It wasn't aliens. It wasn't boogeymen out of the whatever. It was probably a facet of human civilization in a bygone era with which we had lost complete contact. And that, of course, completely flies in the face of the Victorian model that we're the best and the brightest and the smartest kids on the block. This unending line of progress that we've been sold-that we're all there is and we're the epitome of everything that ever was.
+Well, because it's like giving, you know, H-bombs to 10-year-olds. This is powerful stuff. This can literally rip apart worlds. As apparently, if the Van Flandern model is pursued and turns out to be correct, someone did. Now let me tell you where our knowledge base lies tonight. The reason that I'm so intrigued with Hale-Bopp as a possible message, as a possible vehicle of enlightenment, of information, a mechanism to decode more of our own past. If we're correct, if Van Flandern is correct, and a planet was blown to kingdom come by intelligent (and that's an oxymoron) forces circa 65 million years ago, which of course did in the dinosaurs. All right? Then the effects of that destruction of a major member of the solar system, we are still living with. In our model, the shattering of that planet and the spewing of the ejecta out into the outer reaches of the solar system resulted in such a change in the overall configuration of the rest of the planet in their hyperdimensional relationship to each other that it began a series of physical processes that ultimately have led to a series of catastrophes for the various planets of the sun. Now, that would be a kind of an academic point, were it not for the fact that we live on one of those planets. Which is why I went to see the Hopi elders a couple of years ago, and have taken a deep but very quiet interest in this whole idea of global cataclysmic catastrophe. And am intrigued as heck with the fact that we now have a physical model which can give us a mechanism for this kind of a massive change. And we also apparently have visible embers of the beginning of such a change, which somebody wants us to pay attention to, to begin to see how the threads draw together, but we have to do our homework. This is not being handed to us on a silver platter. This is not somebody sitting in a darkened room saying, "Oh, I see this, I see that." This is hard science. This is going to require testing, observation, sifting of a vast range of material, including a vital new aspect of our own research, which is the ethnography. This brings me now to Helsinki, because what we now have from Helsinki, which I've been quietly working on for about 10 years, a little bit after I started looking at the Mars data, I realized that if this data was true, if we were looking at artifacts left in the solar system by somebody, the odds were that it probably was us. It wasn't aliens. It wasn't boogeymen out of the whatever. It was probably a facet of human civilization in a bygone era with which we had lost complete contact. And that, of course, completely flies in the face of the Victorian model that we're the best and the brightest and the smartest kids on the block. This unending line of progress that we've been sold-that we're all there is and we're the epitome of everything that ever was.
 
 [02:40:58] Art Bell:  
 Right.
@@ -2630,13 +2654,16 @@ Put on the air.
 Let me try it. 1-800-OLD-NAVY, huh?
 
 [03:10:58] Richard C. Hoagland:  
-Old N-A-V-Y.
+Old Navy.
 
-[03:11:03] Art Bell:  
-Right.
+[03:10:58] Art Bell:  
+O-L-
 
-[03:11:07] Art Bell:  
-N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
+[03:10:59] Richard C. Hoagland:  
+O-L-D-N-A-V-Y.
+
+[03:11:01] Art Bell:  
+Right. N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
 
 [03:11:13] Unknown Speaker 7 (recording):  
 Thank you for calling Old Navy Clothing Company, and welcome to a whole new way of shopping for your family.
@@ -2662,7 +2689,7 @@ I'm doing a commercial, Richard.
 [03:11:31] Unknown Speaker 8 (recording):  
 For your nearest store locations and phone numbers, press one.
 
-[03:11:34] Art Bell:  
+[03:11:34] Richard C. Hoagland:  
 Okay.
 
 [03:11:35] Unknown Speaker 8 (recording):  
