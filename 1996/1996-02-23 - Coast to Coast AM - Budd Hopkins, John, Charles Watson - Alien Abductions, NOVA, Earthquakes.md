@@ -255,16 +255,40 @@ Yes, sir. On October 19th, I have the letter right here, and I'll read it for yo
 So, Budd, this amounts obviously then to a totally agenda-driven piece right from the beginning. What I'm curious about, Budd, is when did you realize what was going on?
 
 [00:38:04] Budd Hopkins:  
-I didn't realize that until we found out that the name name of the program was Abducted by Aliens? Question mark. They recently changed it to abducted by ufos uh but uh they that was the lurid title that they gave it and we found out um uh denise diane's producer is a friend of my wife, and he was telling them that is that friend or former former friend that they had finished it and etc etc and was all the program was all wrapped up. Now this was before there was any question about yeah I mean that after they had rejected any kind of doing any kind of real investigation or testing, and we began to get very suspicious then, but that was back in November actually. I honestly well I told the producers at the very beginning when we started this I said, I am not naive enough to think that you're going to say at the end of the program, yes, UFO abductions are taking place. You're not going to do that. I just know that's obviously the case. But I said, I insist that you are honest enough to say at the end of the program that no matter how you try to explain these cases away and think that you may have explained some of them and so on, to be absolutely honest, you're going to have to admit, a mystery remains. Now that that seems to be a very small thing to ask, sure. But of course, what actually happened is they leave the impression, without any doubt, that all of this has been explained away. There is no such thing as any mystery that remains. All of UFOs are explained away. explained away. There's no such thing as a UFO, really. And as a matter of fact, they present a scientist who says he would love it if UFOs would land, but in fact, he says no UFOs have ever landed or ever will land.
+I didn't realize that until we found out that the name name of the program was Abducted by Aliens? Question mark. They recently changed it to abducted by ufos uh but uh they that was the lurid title that they gave it and we found out, um, uh, Denise DiIanni, the producer, is a friend of my wife, and she was telling them that-
+
+[00:38:29] Art Bell:  
+Is that friend or former friend?
+
+[00:38:30] Budd Hopkins:  
+Former friend.
+
+[00:38:30] Art Bell:  
+Uh-huh.
+
+[00:38:31] Budd Hopkins:  
+That they had finished it and etc etc and was all the program was all wrapped up. Now this was before there was any question about yeah I mean that after they had rejected any kind of doing any kind of real investigation or testing, and we began to get very suspicious then, but that was back in November actually. I honestly well I told the producers at the very beginning when we started this I said, I am not naive enough to think that you're going to say at the end of the program, yes, UFO abductions are taking place. You're not going to do that. I just know that's obviously the case. But I said, I insist that you are honest enough to say at the end of the program that no matter how you try to explain these cases away and think that you may have explained some of them and so on, to be absolutely honest, you're going to have to admit, a mystery remains. Now that that seems to be a very small thing to ask.
+
+[00:39:33] Art Bell:  
+Sure.
+
+[00:39:33] Budd Hopkins:  
+But of course, what actually happened is they leave the impression, without any doubt, that all of this has been explained away. There is no such thing as any mystery that remains. All of UFOs are explained away. There's no such thing as a UFO.
+
+[00:39:47] Art Bell:  
+Really?
+
+[00:39:48] Budd Hopkins:  
+And as a matter of fact, they present a scientist who says he would love it if UFOs would land, but in fact, he says no UFOs have ever landed or ever will land.
 
 [00:39:57] Art Bell:  
 Is that Carl Sagan?
 
 [00:39:58] Budd Hopkins:  
-No, this is the man in Dunbar.
+No, this is a man named Horowitz.
 
 [00:40:00] Art Bell:  
-What sounds like Carl Sagan?
+Sounds like Carl Sagan.
 
 [00:40:03] Budd Hopkins:  
 It does sound like Carl Sagan. Yes.
@@ -273,10 +297,13 @@ It does sound like Carl Sagan. Yes.
 In fact, how much of a of part does Sagan play in the program?
 
 [00:40:08] Budd Hopkins:  
-Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill,
+Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill and is extremely ill right now. Evidently it's a form of cancer and he does not look well on the program.
 
-[00:40:30] Budd Hopkins:  
-Right now. Evidently it's a form of cancer and he does not look well on the program. I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually dishonest.
+[00:40:36] Art Bell:  
+I didn't know that.
+
+[00:40:38] Budd Hopkins:  
+I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually dishonest.
 
 [00:40:57] Art Bell:  
 All right. On that note, Budd Hopkins and John in New York, hold on. We're going to break the news at the top of the hour. Well, isn't this something? You're listening to Coast to Coast AM on a Friday night now, Saturday morning, out across most all of America, save the Hawaiian Islands. I'm Art Bell. We'll be right back. W-T-A-Z. Sounds like a messy crime.

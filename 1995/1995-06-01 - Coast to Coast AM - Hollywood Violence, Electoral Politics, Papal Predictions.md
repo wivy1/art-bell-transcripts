@@ -128,22 +128,28 @@ Yeah, I mean, you know, look at Arnold Schwarzenegger movies, and yeah, you know
 Well, yeah, are you? Would you class? You know what I want to hear. I want to hear from somebody actually in the religious right. Would that be you?
 
 [00:28:02] Caller 3:  
-No, no,
+No, no.
 
 [00:28:03] Art Bell:  
-No,
-
-[00:28:03] Unknown Speaker 1:  
 No.
 
+[00:28:03] Caller 3:  
+No, no.
+
 [00:28:03] Art Bell:  
-I wonder what they would have to say. I mean, obviously his words were designed to please them. Yeah. I just wonder if people on the religious right. And I got plenty of listeners in that category. Saw through what he said, and see it as a political statement, not necessarily a statement of real belief.
+I wonder what they would have to say. I mean, obviously his words were designed to please them.
+
+[00:28:10] Caller 3:  
+Yeah.
+
+[00:28:10] Art Bell:  
+I just wonder if people on the religious right. And I got plenty of listeners in that category. Saw through what he said, and see it as a political statement, not necessarily a statement of real belief.
 
 [00:28:21] Caller 3:  
-Yeah, I mean, I mean, I can't. I don't think they could be that stupid, basically. You know what I'm saying? Because if he were really genuinely concerned, he'd be blasting all of them. You know, not just the ones that are coming from the so-called liberals like Oliver Stone and all that. You know. Did you
+Yeah, I mean, I mean, I can't. I don't think they could be that stupid, basically. You know what I'm saying? Because if he were really genuinely concerned, he'd be blasting all of them. You know, not just the ones that are coming from the so-called liberals like Oliver Stone and all that. You know.
 
 [00:28:35] Art Bell:  
-Did you hear Norman Lear's statement?
+Did you, did you hear Norman Lear's statement?
 
 [00:28:38] Caller 3:  
 Yeah, I didn't quite get what he was saying though, but I.
@@ -396,10 +402,7 @@ Hi, Jerry.
 Hi. Real quickly, Eric is right on principle but wrong on tactics. The religious right are the balance of power. They're the swing vote.
 
 [00:44:30] Art Bell:  
-I think that may well be true for the right. Yes.
-
-[00:44:33] Unknown Speaker 2:  
-Huh.
+I think that may well be true for the right. Yes. Uh-huh.
 
 [00:44:34] Caller 8 (Jerry):  
 Real quickly, first off, does your cartoonist friend in, I believe it's Phoenix, have the bubble with cop killer, Pulp Fiction, and Natural Born Killers inside of it, leading over to the gunman who is probably young and a juvenile on the street and killing people, much like you were blamed along with our talk radio. Well,
@@ -591,11 +594,8 @@ Why?
 [00:52:38] Art Bell:  
 Because somebody sent me a large sword and dubbed and and had inscribed on it. You know, like I'm talking the big sword. I'm talking a big regular sword. It says Sir Arthur Bell on it. Now,
 
-[00:52:50] Unknown Speaker 3:  
-Uh-oh,
-
-[00:52:51] Caller 10 (Two Birds):  
-You're in trouble.
+[00:52:50] Caller 10 (Two Birds):  
+Uh-oh. You're in trouble.
 
 [00:52:52] Art Bell:  
 Well, it sounds that way. All right. Well, thank you very much for the call. Guess I'm in trouble, huh? What am I going to do with the sword? I've lost it all. But then again, that amendment's lost, so what the hey? On the wild card line, you're on the air. Hi.
@@ -1127,7 +1127,7 @@ There it is, ladies and gentlemen. That is the Pope's predictions to the year 20
 
 Oh, incidentally, these are in a text form, and you can get a copy of these by calling our bulletin board service, which is open 24 hours a day with many photographs and these predictions.
 
-[01:42:22] Unknown Speaker 4:  
+[01:42:22] Unknown Speaker 1:  
 Ah.
 
 [01:43:18] Art Bell:  
