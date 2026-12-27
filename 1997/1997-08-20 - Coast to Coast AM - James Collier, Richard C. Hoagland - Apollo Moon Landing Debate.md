@@ -403,7 +403,7 @@ Right. Well, one of the first things I realized as I started investigating all t
 What?
 
 [00:45:34] James Collier:  
-I went to Grumman who built the LEM, and every bit of what every how what thought went into building the LEM has been destroyed. I went to Boeing, and I said What went into the little car, the Rover?" And they said, "Every bit of that has been destroyed." I went to all the archives the same way, and I just asked Richard off the air here. I said, "What documentation is there that someone created a film?" Because I called Eastman Kodak and I said, "What temperature does film melt at?" And they said, "150 degrees." In the Hasselblad cameras, it would have they could have never taken a picture on the moon. They couldn't have taken video.
+I went to Grumman who built the LEM, and every bit of what every how what thought went into building the LEM has been destroyed. I went to Boeing, and I said, "What went into the little car, the Rover?" And they said, "Every bit of that has been destroyed." I went to all the archives the same way, and I just asked Richard off the air here. I said, "What documentation is there that someone created a film?" Because I called Eastman Kodak and I said, "What temperature does film melt at?" And they said, "150 degrees." In the Hasselblad cameras, it would have they could have never taken a picture on the moon. They couldn't have taken video.
 
 [00:46:16] Art Bell:  
 Why

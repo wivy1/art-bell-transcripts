@@ -212,7 +212,7 @@ Well, they turned around and said there is an F1. As I mentioned, the base does 
 Oh, really? Okay.
 
 [00:11:27] Chris:  
-So I thought at the time, I said, "Well, we guided the F1 Mirage towards where it was by radar." And next thing, he said, "This is not a MiG. You must remember, this is at night. It's pitch dark." And he turns around, and the pilot turns around and says, "This is not a MiG. This is something else. Not this is not a." I turn around. I said, "This is civilian aircraft, by any chance? Who we are mistaking as a MiG, by any chance? And he said, No, it's not. I said, Is it carrying any weapons or anything? And he said, No. And there was a bit of confusion going on.
+So I thought at the time, I said, "Well, we guided the F1 Mirage towards where it was by radar." And next thing, he said, "This is not a MiG. You must remember, this is at night. It's pitch dark." And he turns around, and the pilot turns around and says, "This is not a MiG. This is something else. Not this is not a." I turn around. I said, "This is civilian aircraft, by any chance? Who we are mistaking as a MiG, by any chance?" And he said, "No, it's not." I said, "Is it carrying any weapons or anything?" And he said, "No." And there was a bit of confusion going on.
 
 [00:12:10] Art Bell:  
 Or no apparent weapons.
