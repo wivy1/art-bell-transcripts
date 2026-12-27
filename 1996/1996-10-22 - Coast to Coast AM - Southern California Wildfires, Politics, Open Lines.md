@@ -4050,7 +4050,7 @@ Yes, sir.
 Did you hear on the top of the hour? I guess England's calling a halt to all handguns. Yeah, they said on the ABC News at three o'clock.
 
 [02:50:37] Art Bell (recording):  
-They're calling a halt
+They're calling a halt to-
 
 [02:50:39] Caller 54 (Italian Stallion) (recording):  
 On all handguns. Yeah, I heard it pretty clearly, so it's pretty shocking. But they've been wanting to do that a long time, so.
@@ -4062,13 +4062,13 @@ Well, it's underway in Australia, you know.
 But yeah, I just wanted to mention that, and it's good to have the old Charlie Liberal back. He sounded like he came back from the dead.
 
 [02:50:56] Art Bell (recording):  
-He sounded pretty lively, didn't
+He sounded pretty lively, didn't he?
 
 [02:50:59] Caller 54 (Italian Stallion) (recording):  
-He? Yeah, he sure did.
+Yeah, he sure did.
 
 [02:51:00] Art Bell (recording):  
-Well, it's harder to get through as what it is these days, as I'm sure you've noted.
+Well, it's harder to get through is what it is these days, as I'm sure you've noted.
 
 [02:51:04] Caller 54 (Italian Stallion) (recording):  
 Yeah, but like you said, I'm not going to miss that debate for all the tea and probably all Europe too.
@@ -4077,22 +4077,22 @@ Yeah, but like you said, I'm not going to miss that debate for all the tea and p
 Uh huh.
 
 [02:51:11] Caller 54 (Italian Stallion) (recording):  
-But anyway,
+But anyway, have a good one.
 
 [02:51:12] Art Bell (recording):  
-Have a good one. In London, they they have a lot of tea in London, more than guns apparently.
+In London, they have a lot of tea in London, more than guns apparently.
 
 [02:51:16] Caller 54 (Italian Stallion) (recording):  
 Yeah, but they did ban that, so you might want to see if the other callers heard that.
 
 [02:51:20] Art Bell (recording):  
-Well, English have a lot of trouble with T.
+Well, English have a lot of trouble with tea.
 
 [02:51:24] Caller 54 (Italian Stallion) (recording):  
 Yeah, but they've called a halt to all handguns. It kind of shocked me when I heard that at the top of the hour.
 
 [02:51:29] Art Bell (recording):  
-All right, I appreciate the call. Thank you. They called a halt. You mean they banned all handguns? Got to turn them in, huh? We are working on a project that will have this program delivered to all of the British Isles for two hours every night. In turn, our network is going to carry two hours of the British Talk Radio at another time segment during the day, and so it's kind of a like a student exchange, except with broadcasting, so eventually we're going to be on the air in all of Britain, and that'll be something, won't it? That would be nice. Anybody in England right now? Let me give out my my number, if you wouldn't mind my international number. If you're in England, if you're in Britain, and you're listening to us right now, how about a call? I would absolutely love it. Anybody in Britain, call us now. And the way you do it, toll free, it won't cost you a penny. Is get hold of the AT&T operator there, or get the AT&T USA direct country code, and then call 800-893-0903. Somebody ought to be listening on the internet in Britain. Call us, 800-893-0903. Let me give that one more time. Get hold of the AT&T operator, and tell her you want to call 800-893-0903, in the good old USA, and it will be toll free. It will not cost you a penny from anywhere in the world. So they're going to ban all handguns, are they? In jolly old, this is Premier Networks.
+All right, I appreciate the call. Thank you. They called a halt. You mean they've banned all handguns? Got to turn them in, huh? Hmm. We are working on a project that will have this program delivered to all of the British Isles for two hours every night. In turn, our network is going to carry two hours of the British Talk Radio at another time segment during the day, and so it's kind of a like a student exchange, except with broadcasting, so eventually we're going to be on the air in all of Britain, and that'll be something, won't it? That would be nice. Anybody in England right now? Let me give out my number, if you wouldn't mind my international number. If you're in England, if you're in Britain, and you're listening to us right now, how about a call? I would absolutely love it. Anybody in Britain, call us now. And the way you do it, toll free, it won't cost you a penny. Is get hold of the AT&T operator there, or get the AT&T USA direct country code, and then call 800-893-0903. Somebody ought to be listening on the internet in Britain. Call us, 800-893-0903. Let me give that one more time. Get hold of the AT&T operator, and tell her you want to call 800-893-0903, in the good old USA, and it will be toll free. It will not cost you a penny from anywhere in the world. So they're going to ban all handguns, are they? In jolly old. Well, there's a piece of news. I'm Art Bell, and this is CBC.
 
 [02:54:11] Art Bell (recording):  
 A little reverence for this.

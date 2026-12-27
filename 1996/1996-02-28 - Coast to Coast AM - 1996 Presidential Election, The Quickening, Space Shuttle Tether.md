@@ -3038,7 +3038,13 @@ Good. Gee, I'm glad I got to catch you. I lost you last night.
 You lost me?
 
 [02:49:35] Caller 43 (Ann):  
-Yeah. KPNW got a transformer knocked over by a or a line anyway, knocked over by our snowstorm.
+Yeah.
+
+[02:49:37] Art Bell:  
+Mm.
+
+[02:49:39] Caller 43 (Ann):  
+KPNW got a transformer knocked over by a or a line anyway, knocked over by our snowstorm.
 
 [02:49:46] Art Bell:  
 Oh, yes.
@@ -3050,25 +3056,25 @@ So we lost you.
 Well, I'm glad they got it repaired.
 
 [02:49:51] Caller 43 (Ann):  
-Oh, me too. I couldn't couldn't have two nights without listening to you.
+Oh, me too. I couldn't have two nights without listening to you.
 
 [02:49:58] Art Bell:  
-Very kind. Thank you.
+That's very kind. Thank you.
 
 [02:49:58] Caller 43 (Ann):  
-Oh, so good to have you on our our on coast to coast here Eugene. That's wonderful. We've had some strange weather here,
+Oh, so good to have you on our way on Coast to Coast here in Eugene. That's wonderful. We've had some strange weather here.
 
 [02:50:08] Art Bell:  
-Ma'am. There has been strange weather here. It was snowing. There's been strange weather everywhere.
+Ma'am, there has been strange weather here. It was snowing. There's been strange weather everywhere.
 
 [02:50:15] Caller 43 (Ann):  
 Yeah, you even got some, didn't you?
 
 [02:50:17] Art Bell:  
-Oh, absolutely. No one's
+Oh, absolutely.
 
-[02:50:19] Caller 43 (Ann):  
-Ever eaten.
+[02:50:18] Caller 43 (Ann):  
+Snow and everything.
 
 [02:50:19] Art Bell:  
 Oh, look, it's a weird year, and it's leading up to something. Look, I've got a break. Do you want to hold on?
