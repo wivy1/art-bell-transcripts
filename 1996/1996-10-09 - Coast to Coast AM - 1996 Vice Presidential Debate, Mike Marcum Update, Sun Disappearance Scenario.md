@@ -2756,10 +2756,10 @@ Yeah, I know. Anyway, what I called about?
 Do you know I've got a brand new transceiver here? I mean, we're talking serious transceiver, an FT-1000MP.
 
 [02:49:47] Caller 40 (Dwight):  
-Oh
+Oh yeah.
 
 [02:49:47] Art Bell:  
-Yeah. And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands to get better.
+And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands to get better.
 
 [02:50:00] Caller 40 (Dwight):  
 Yeah, I've got-
@@ -2774,10 +2774,16 @@ I got a Kenwood 450 at home, and then a ICOM 706 here in the truck with me, so-
 Well, I say we all go out and chant at the sun.
 
 [02:50:10] Caller 40 (Dwight):  
-Oh, By the way, I didn't really call about this, but have you heard about the new FCC ruling at the first of the year that may cut us back to fifty watts on HF? Heard about this? Well,
+Oh, by the way, I didn't really call about this, but have you heard about the new FCC ruling at the first of the year that may cut us back to fifty watts on HF? Have you heard about this?
 
 [02:50:24] Art Bell:  
-Look, yeah, I know about it. They're talking about RF levels for safety and that kind of thing.
+Well, look, yeah, I know about it. They're talking about RF levels for-
+
+[02:50:29] Caller 40 (Dwight):  
+Yeah.
+
+[02:50:30] Art Bell:  
+Safety and that kind of thing.
 
 [02:50:31] Caller 40 (Dwight):  
 And we got HAARP going on up there, and they're worried about us?

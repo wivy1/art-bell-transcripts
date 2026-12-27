@@ -318,10 +318,10 @@ We are now in a kind of a legal limbo where, by judge's order, nobody gets to go
 Right.
 
 [00:37:48] Richard C. Hoagland:  
-Which he wants $50 million. The appraisal of the land is $8 million, and his costs are something more.
+Which he wants 50 million. The appraisal of the land is eight, and his costs are something more, and-
 
 [00:37:56] Art Bell:  
-Excuse me, was that fifteen or fifty?
+Excuse me, was that fif- was that fifteen or fifty?
 
 [00:37:57] Richard C. Hoagland:  
 Fifty. Five-zero.

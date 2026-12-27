@@ -1292,10 +1292,10 @@ I heard you agreeing with him more than not with regard to the state of the chur
 Yes. The causes of that state is something else.
 
 [01:46:12] Art Bell:  
-A billion dollars short of a billion dollars, Father.
+$1 billion- short of $1 billion, Father?
 
 [01:46:15] Malachi Martin:  
-Almost 1 billion, and out of court settlements.
+Almost, almost 1 billion in out-of-court settlements.
 
 [01:46:19] Art Bell:  
 Why? Why is there so much evil that it requires that kind of money to cover it?
