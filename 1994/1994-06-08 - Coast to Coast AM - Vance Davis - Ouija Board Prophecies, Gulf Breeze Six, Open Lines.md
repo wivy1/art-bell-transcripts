@@ -3313,7 +3313,7 @@ So what do you do?
 What's he going to do, Charlie?
 
 [02:15:18] Caller 25 (Charlie Liberal):  
-Because well, I think you've got to just tighten the strings on them, and they're going to back down. But but what? But according to your policy, what you would do is let them develop as many nuclear weapons as they want. It's true the United States could destroy them, but in an all out attack by North Korea, if they were to develop say 30, 40 nuclear weapons, they could destroy Japan, which means and our economy is tightly knitted.
+Because well, I think you've got to just tighten the strings on them, and they're going to back down. But but what? But according to your policy, what you would do is let them develop as many nuclear weapons as they want. It's true the United States could destroy them, but in an all-out attack by North Korea, if they were to develop say 30, 40 nuclear weapons, they could destroy Japan, which means and our economy is tightly knitted.
 
 [02:15:42] Art Bell:  
 Well, wait a minute. You just said that the threat against Japan was empty.

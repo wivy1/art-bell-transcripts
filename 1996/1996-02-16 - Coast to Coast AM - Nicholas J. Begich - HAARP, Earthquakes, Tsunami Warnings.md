@@ -52,7 +52,7 @@ I would like to give that out now, if you have it, just so the computer people d
 Okay, if they just do a quick web search using one of the basic search crawlers, they can use the acronym HAARP. H A A R and they'll get a number of databases, including the military database, which has the photos. Although several of the others now, there's I think there's about twenty of them that pop up now that actually have photographs. A number of those of the array itself. So just do a quick crawl, and that'll get you sorted through that.
 
 [00:17:51] Art Bell:  
-All right, good because there'll be a lot of people that will do that during the course of the program, and they can get a look see for themselves. It is for those who don't have computers, sort of like this gigantic field of antennas. How big an array of antennas is it, Doctor?
+All right, good because there'll be a lot of people that will do that during the course of the program, and they can get a look-see for themselves. It is for those who don't have computers, sort of like this gigantic field of antennas. How big an array of antennas is it, Doctor?
 
 [00:18:09] Nicholas J. Begich:  
 Okay, right now it's a field that's about five six acres of actual land that's taken up by this array, and it's designed modularly so they can expand it. And in fact, on the books, there's a contract that was let for the second phase of the project, which expands it in power levels, 4.7 times more power than the peak power levels the current array is configured for. That particular aspect of the project has not been funded, but the contract was let at the same time.

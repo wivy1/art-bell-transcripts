@@ -458,7 +458,7 @@ Yeah, that's problematic to the theory, all right. But what other alternatives? 
 Yes, well, the most most of the hauntings that we have investigated are not evil entities. On some occasions, they have been known to be helpful, and they don't display wickedness or evilness like what many people think hauntings are.
 
 [00:42:30] Art Bell:  
-Well, I've heard you say many times in the past that you believe that people who die and then are ghosts or spirits exhibit the same kind of tendencies they did in life. You know, if you're a happy go lucky person, then you're a happy go lucky prankster kind of ghost, I guess.
+Well, I've heard you say many times in the past that you believe that people who die and then are ghosts or spirits exhibit the same kind of tendencies they did in life. You know, if you're a happy-go-lucky person, then you're a happy-go-lucky prankster kind of ghost, I guess.
 
 [00:42:46] Barbara McBeath:  
 Right.

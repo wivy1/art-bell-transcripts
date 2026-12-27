@@ -864,7 +864,7 @@ And then it so the hacker so thoroughly destroyed. This is a high-level hacker t
 That's amazing.
 
 [01:41:53] Courtney Brown:  
-And you know, a common run of the mill teenage hacker can't do things like that. So the basic bottom line is that.
+And you know, a common run-of-the-mill teenage hacker can't do things like that. So the basic bottom line is that.
 
 [01:42:01] Art Bell:  
 So the answer is they are after them.

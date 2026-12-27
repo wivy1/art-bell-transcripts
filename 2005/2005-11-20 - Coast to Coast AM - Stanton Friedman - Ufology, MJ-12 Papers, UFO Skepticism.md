@@ -521,7 +521,7 @@ It's a good question, and I don't have a good answer for you. Lack of courage, l
 It is impressive, and it's also a good question. Why don't most of them, the big ones?
 
 [01:02:11] Stanton Friedman:  
-I don't know because maybe the separation between the military and the civilian it takes money. These nuclear power plants, conventional run of the mill nuclear power plants, for example, are capital intensive. Costs a lot to build. They just cost much less to operate because you're not burning fuel.
+I don't know because maybe the separation between the military and the civilian it takes money. These nuclear power plants, conventional run-of-the-mill nuclear power plants, for example, are capital intensive. Costs a lot to build. They just cost much less to operate because you're not burning fuel.
 
 [01:02:30] Art Bell:  
 And at the end of the life of whatever it is, is it a wash? Has it been more expensive, less expensive? Why?

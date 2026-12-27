@@ -934,7 +934,7 @@ Well, I, you know, I don't know that we always do it consciously. Maybe on some 
 Well, that brings up another topic. You began at some point calling the families of those you had have autopsied. Why? What started you doing that?
 
 [01:47:49] Janis Amatuzio:  
-You know, I started off in internal medicine before I went into pathology, and during that internship, as well as in my rotations in medical school, I saw that after surgery, the surgeons would come out and talk to the families and let them know what they'd found, and then would go in and sometimes, if the patient was wide awake enough, would greet the patient. Now, obviously, a pathologist can't talk to a patient; they're deceased. But on the non-criminal cases, not the ones where it's a who done it, because I will never do anything knowingly to interfere with a law enforcement investigation.
+You know, I started off in internal medicine before I went into pathology, and during that internship, as well as in my rotations in medical school, I saw that after surgery, the surgeons would come out and talk to the families and let them know what they'd found, and then would go in and sometimes, if the patient was wide awake enough, would greet the patient. Now, obviously, a pathologist can't talk to a patient; they're deceased. But on the non-criminal cases, not the ones where it's a whodunit, because I will never do anything knowingly to interfere with a law enforcement investigation.
 
 [01:48:32] Art Bell:  
 Sure.

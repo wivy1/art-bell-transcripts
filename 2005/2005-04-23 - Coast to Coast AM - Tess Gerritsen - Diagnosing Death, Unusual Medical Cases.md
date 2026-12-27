@@ -1733,7 +1733,7 @@ No difference.
 No difference. So the appendix is good for nothing.
 
 [01:58:19] Tess Gerritsen:  
-It's good for nothing. It is a vestigial organ that just happens to be there. It's sort of a hanger on, and there has not been enough evolutionary pressure to get rid of it. And for the same reason I was mentioning, you know, flightless birds-they really don't need their wings.
+It's good for nothing. It is a vestigial organ that just happens to be there. It's sort of a hanger-on, and there has not been enough evolutionary pressure to get rid of it. And for the same reason I was mentioning, you know, flightless birds-they really don't need their wings.
 
 [01:58:33] Art Bell:  
 And how many other organs do we have that seem to defy description in terms of function?

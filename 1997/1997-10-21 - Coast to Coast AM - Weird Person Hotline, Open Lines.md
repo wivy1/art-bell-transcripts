@@ -1366,7 +1366,7 @@ Oh, I just said I tagged them, of course.
 You tag them?
 
 [01:19:52] Caller 13 (Teddy):  
-A little piece of masking tape to identify them. Ones some of them are just kind of run of the mill, and so I don't bother with that. But the very famous ones are people who I consider to be famous.
+A little piece of masking tape to identify them. Ones some of them are just kind of run-of-the-mill, and so I don't bother with that. But the very famous ones are people who I consider to be famous.
 
 [01:20:00] Art Bell:  
 Give me a name or two famous toenails that you have.

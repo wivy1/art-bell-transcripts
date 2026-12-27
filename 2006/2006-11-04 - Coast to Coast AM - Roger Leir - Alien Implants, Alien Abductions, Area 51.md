@@ -1027,7 +1027,7 @@ Run-of-the-mill stuff.
 Yeah, run-of-the-mill stuff.
 
 [01:50:05] Art Bell:  
-I suppose from your perspective, it's run-of-the-mill. But you know, being in a spaceship with creatures around you and lights and all the rest of it is not exactly what I'd call run of the mill.
+I suppose from your perspective, it's run-of-the-mill. But you know, being in a spaceship with creatures around you and lights and all the rest of it is not exactly what I'd call run-of-the-mill.
 
 [01:50:18] Roger Leir:  
 What do you think about my idea of you know really looking at physical evidence the way it should be?

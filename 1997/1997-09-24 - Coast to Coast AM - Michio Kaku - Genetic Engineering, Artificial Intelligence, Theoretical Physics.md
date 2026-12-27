@@ -2204,7 +2204,7 @@ Yes.
 And I'm thinking, through theoretical physics, how on earth can we explain people walking through other dimensions into our positions now?
 
 [02:58:57] Art Bell:  
-Oh, well, that's quite easily explained. I would expect if you've been listening, if there are Type II or Type III civilizations, they may indeed have come strolling through and taken a look see at us. Correct, Doctor?
+Oh, well, that's quite easily explained. I would expect if you've been listening, if there are Type II or Type III civilizations, they may indeed have come strolling through and taken a look-see at us. Correct, Doctor?
 
 [02:59:10] Michio Kaku:  
 That's right. Again, this is a technology that is far beyond anything that we puny people in a Type Zero civilization can conceive of, but if you have enough energy and concentrate it into a point, you can open up a hole in space, perhaps, and then perhaps walk through it. And again, this is the energy content of a star. But Type Two civilizations, by definition, handle that kind of energy. In which case, they can play with stars and create mini stars in their basements and open up such portals, which allow them to walk through dimensions. Okay, so it would be child's play for a Type Two or a Type Three civilization to perhaps harness these things. Now, there is some debate about stability. You know, there are some physicists who claim that they're not very stable. But assuming you can stabilize these holes so they don't, you know swallow you up and don't close after you go into them. Assuming you can stabilize them, then of course you can use them as gateways to other spaces and other times.
