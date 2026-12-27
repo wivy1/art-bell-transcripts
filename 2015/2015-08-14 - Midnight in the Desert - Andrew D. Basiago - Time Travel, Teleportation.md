@@ -112,6 +112,9 @@ Witnesses say three people were performing an exorcism in a Texas public park.
 [00:25:51] Sherri Jackson (recording):  
 It started getting louder and louder and louder. You think she was on the ground and they were standing over her with hands on her, screaming, "Satan, I demand that you depart." You just, you know, and it just went on and on and on.
 
+[00:26:04] Unknown Speaker 1 (recording):  
+Leave now!
+
 [00:26:05] Leo Ashcraft (recording):  
 That's the reaction from one bystander after what eyewitnesses are calling an exorcism. It has also concerned the local clergyman, Father Dave Huxley.
 
@@ -878,7 +881,7 @@ All right, hold tight. We're at a break.
 [01:55:05] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. A new online video shows several cases of collisions and near mid-air collisions between UFOs and airplanes. A YouTube video highlights the dangers that airplane pilots face due to frequent encounters with UFOs during flight. One case involved an Aeromexico airplane and a UFO in Mexico. The UFO hit the airplane near Cancun in southeastern Mexico. Another involved a Cessna airplane near Toluca, which was approached by five UFOs. The UFOs approached the Cessna closely and passed by the other way, barely avoiding collision with the airplane. In yet another incident, a UFO sphere flew past a Boeing 747, and in a separate incident, a light orb has a close brush with an airplane. Ufologists say that the incident of mid-air collisions and air collisions between airplanes and UFOs is higher than acknowledged. And Ufologists acknowledge that while most cases in the past involved remote-controlled drones, some cases are more difficult to explain.
 
-[01:56:08] Unknown Speaker 1:  
+[01:56:08] Unknown Speaker 2:  
 Hi, thank you.
 
 [01:56:09] Leo Ashcraft:  

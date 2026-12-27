@@ -97,7 +97,13 @@ Pardon me?
 Proceed. He took out what?
 
 [00:26:17] Caller 1 (Teresa):  
-Okay. He took out his wallet. All right. To pay for his gas. In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, "Where did you get all this money?" He says, "I, I, I earn it. This is what I, what I, I earn my money." And I says to him, "Okay, well, it's not this this time and date." I says, "But you have to pay me $20 in your gas up to date." So he did that. No big deal. He gave me a $20 bill. Paid for his gas.
+Okay. He took out his wallet. All right. To pay for his gas.
+
+[00:26:21] Art Bell:  
+Yeah.
+
+[00:26:22] Caller 1 (Teresa):  
+In his wallet was a whole bunch of old 1857 money, bills, coins, Canadian old 1857 money. And I said to him, "Where did you get all this money?" He says, "I, I, I earn it. This is what I, what I, I earn my money." And I says to him, "Okay, well, it's not this this time and date." I says, "But you have to pay me $20 in your gas up to date." So he did that. No big deal. He gave me a $20 bill. Paid for his gas.
 
 [00:26:48] Art Bell:  
 How was he dressed?
@@ -106,7 +112,7 @@ How was he dressed?
 He was dressed.
 
 [00:26:52] Art Bell:  
-Did contemporary?
+Was it contemporary?
 
 [00:26:53] Caller 1 (Teresa):  
 Yeah, just very kind of scruffy, to be honest with you. And I was really fascinated with this money. He had a whole bunch of it. He had it in his pockets and his back. And I even said to him, "You should be having this in a bank safe. You should be carrying this around." And and when I saw him saw the money, I thought to myself, "You know, like this is weird, of course." And I said, "Where are you from?" He says, "Well, you know." He says, "I wanted to show you something." So I stood back because he was starting to freak me out. This time, this is like a quarter after twelve at night, so I'm here all by myself.
@@ -1663,16 +1669,16 @@ Well, you saw the big accident in Russia, right?
 Yes, every year people are killed, and you know I cannot I cannot have one person downrange. You know, it's all right for the shuttle to launch. You know, you know, and that's not no twenty six miles away. So everybody has to be down on the other side. I mean that that's that's how much they have restricted us.
 
 [01:53:42] Art Bell:  
-I would be honored to come. Really, I would. Oh,
+I would be honored to come. Really, I would.
 
 [01:53:44] Ky Michaelson:  
-I'd love to have you there.
+Oh, I'd love to have you there.
 
 [01:53:46] Art Bell:  
-What time of day are you probably going? It'd
+What time of day are you probably going?
 
-[01:53:51] Ky Michaelson:  
-Be around somewhere between eight nine o'clock in the morning.
+[01:53:49] Ky Michaelson:  
+Well, it'd be around somewhere between eight and nine o'clock in the morning.
 
 [01:53:53] Art Bell:  
 So I'd have to record it for later playback.
@@ -1684,16 +1690,22 @@ Yeah, I'd love to have you come out there.
 All right, you got a deal. I'll contact you off air and I'll bring my rig up there.
 
 [01:54:02] Ky Michaelson:  
-Yeah, we'll if you I mean we'll put it whatever you want on board. Oh, that's one of the things.
+Yeah, we'll if you I mean we'll put it whatever you want on board.
+
+[01:54:08] Art Bell:  
+Oh, re- Oh, re-
+
+[01:54:08] Ky Michaelson:  
+You know, that's one of the things.
 
 [01:54:09] Art Bell:  
-Oh, you will.
+Oh, you will?
 
 [01:54:10] Ky Michaelson:  
-Yeah, it's just got you know it's small. It's got to be small. Like like like
+Yeah, it's just got you know it's small. It's got to be small. Like I say, we're doing the business-
 
-[01:54:15] Art Bell:  
-Two rings.
+[01:54:14] Art Bell:  
+Like, like, like, you mean like, like two rings?
 
 [01:54:16] Ky Michaelson:  
 Sure, that's no problem. We're doing this business card thing here to bring some money in. We got some coins we're putting up. But if you go on the website, you'll see. You go on to the csxtrocket dot com. You go in there, you'll see our old program we're done and what we've done in the past. I mean, you know, we're not talkers, we're doers, and you know, we do have a history of what we have done. We just come back from out there, and we're planning on going back out again, and we're we've got a rocket that will go in the space.
@@ -1705,7 +1717,13 @@ Can you say if it's coming up in the next year?
 Within the next 60 days?
 
 [01:54:51] Art Bell:  
-Oh ho! The next 60 days. Yes. All right. Yeah, you're right. You're doer. All right. You know, you've got a lot of technology that you've developed that's gone into the movies. What kind of stuff is being used in motion pictures today that you help develop?
+Oh ho! The next 60 days.
+
+[01:54:53] Ky Michaelson:  
+Yes.
+
+[01:54:54] Art Bell:  
+All right. Yeah, you're right. You're doer. All right. You know, you've got a lot of technology that you've developed that's gone into the movies. What kind of stuff is being used in motion pictures today that you help develop?
 
 [01:55:07] Ky Michaelson:  
 Well, like descenders, decelerators.
@@ -1726,22 +1744,40 @@ We were some of the first people. I mean, especially about the high falls, the r
 I thought you needed. I thought you needed a suit.
 
 [01:55:35] Ky Michaelson:  
-Oh no, there's also
+Oh no, there's also a gel.
 
 [01:55:37] Art Bell:  
-A gel. You can light yourself on fire with a gel.
+You can light yourself on fire with a gel.
 
 [01:55:38] Ky Michaelson:  
-Oh yeah, there's a gel. There's a gel that you can put on. As a matter of fact, what you do is you take pantyhose and you put on your arms and then you soak it in this gel. Yeah. And that will you can you can control the flames, you know, keep them keep away from your face. I mean, you'll see fire gags nowadays where they don't have those suits
+Oh yeah, there's a gel. There's a gel that you can put on. As a matter of fact, what you do is you take pantyhose and you put on your arms and then you soak it in this gel.
+
+[01:55:48] Art Bell:  
+Yeah.
+
+[01:55:48] Ky Michaelson:  
+And that will you can you can control the flames,
+
+[01:55:52] Art Bell:  
+Yep.
+
+[01:55:52] Ky Michaelson:  
+you know, keep them keep away from your face. I mean, you'll see fire gags nowadays where they don't have those suits on, you know.
 
 [01:55:59] Art Bell:  
-On. Oh.
+Oh.
 
 [01:55:59] Ky Michaelson:  
 It's only a small. It's only a short period of time, so they do them cuts, but you can do it.
 
 [01:56:06] Art Bell:  
-Well, you could do it. I wouldn't do that. I now lighting myself on fire. You're smarter than me. That's way down on my list. Way like, "Whew!" But so you developed that for?
+Well, you could do it. I wouldn't do that. I- Now, lighting myself on fire-
+
+[01:56:10] Ky Michaelson:  
+Well, you're smarter than me.
+
+[01:56:11] Art Bell:  
+That's way down on my list. Way down on my list. But so you developed that for?
 
 [01:56:18] Ky Michaelson:  
 Well, I didn't develop. We, yeah, the stunt people, yes.
@@ -1777,31 +1813,49 @@ You're Ky. Dar, is he still alive?
 No, he was killed in an accident right after right after doing a stunt in the movie. It was just a weird deal. He was working on the Million Dollar Mystery, and after he'd done some major stunts, they were taking a break and get ready to go home. And the director came over to him and said, "You know, as soon as you're done, we need three motorcycles to drive by a fixed camera, and then take a left." And when he did it, there was three bikes, and he got squeezed off, and he went off the side of a cliff.
 
 [01:57:36] Art Bell:  
-Oh
+Oh my!
 
 [01:57:36] Ky Michaelson:  
-My! And he just broke his leg and some internal injuries that he had. But the ambulance had just left, and the chopper had just left, and as it turned out, the ambulance thought they were going to come back, and the chopper thought they were going to come back. Neither one came back, and he bled to death in an hour and 45 minutes. It was horrible. Oh God! He was my best, best, beloved, dear friend, you know, and it just tore my heart out for years. That's why. So, my wife, my wife's my best friend now, but back then, you know, it just killed me. You, Dar faced, you know, life. I mean, death so many times, and I was right there with him, you know, and his hand, his life was in my hands on a number of occasions. And you become very close to a person when you get like that. I mean, he thoroughly trusted me, and I trusted him.
+And he just broke his leg and some internal injuries that he had. But the ambulance had just left, and the chopper had just left, and as it turned out, the ambulance thought they were going to come back, and the chopper thought they were going to come back. Neither one came back, and he bled to death in an hour and 45 minutes.
+
+[01:57:53] Art Bell:  
+Oh my!
+
+[01:57:53] Ky Michaelson:  
+It was horrible. He was-
+
+[01:57:54] Art Bell:  
+Oh God!
+
+[01:57:55] Ky Michaelson:  
+He was my best, best, beloved, dear friend, you know, and it just tore my heart out for years. That's why. So, my wife, my wife's my best friend now, but back then, you know, it just killed me. You, Dar faced, you know, life. I mean, death so many times, and I was right there with him, you know, and his hand, his life was in my hands on a number of occasions. And you become very close to a person when you get like that. I mean, he thoroughly trusted me, and I trusted him.
 
 [01:58:22] Art Bell:  
 He bled to death. I mean, from an external injury, his leg, or from some internal injury.
 
 [01:58:27] Ky Michaelson:  
-No, he was pierced, and his stump was pierced in his liver, and they stuff some rags in there and tried to stop the bleeding, and they didn't come back. You know, they didn't come back.
+No, he was pierced, and his stump was pierced in his liver, and they stuff some rags in there and tried to stop the bleeding,
+
+[01:58:34] Art Bell:  
+Oh.
+
+[01:58:34] Ky Michaelson:  
+and they didn't come back. You know, they didn't come back.
 
 [01:58:38] Art Bell:  
-So that's that is what you risk, right? I mean, whether it's with the what seems like a simple motorcycle stunt or just even just a cut or the
+So that's that is what you risk, right? I mean, whether it's with the what seems like a simple motorcycle stunt or just even just a cut or-
 
 [01:58:46] Ky Michaelson:  
-Simplest thing can get you. I mean, I listen. I I know I know stunt guy that fell off his ladder putting his air conditioner was killed. Yeah, this
+The simplest thing can get you. I mean, I listen. I I know I know stunt guy that fell off his ladder putting his air conditioner was killed. You know? Yeah, this is fact.
 
-[01:59:00] Art Bell:  
-Is fact. Well, you're getting on up there now. You're sixty something, right? So
+[01:58:59] Art Bell:  
+Well, you're getting on up there now. You're sixty something, right? So
 
 [01:59:03] Ky Michaelson:  
-Yeah, I'm a stunt coordinator now. You know, and oh,
+Yeah, I'm a stunt coordinator now. You know, and, you know-
 
 [01:59:06] Art Bell:  
-So you you set them up now?
+Oh, so you, you set them up now?
 
 [01:59:07] Ky Michaelson:  
 Oh yeah. I mean, if I I mean if I was doing I mean I'll jump in a car and you know I'm a pretty good driver still and you know, you talk about that fire gig we were talking about. We had a stunt man come up here to Minnesota that was going to drive a snowmobile through the ice and to reenact for oh boy, one of the shows, Rescue 911.
@@ -1813,10 +1867,16 @@ What do you mean through the ice?
 Well, there was a what happened was they were going to recreate an accident where a sheriff had gone through the ice on a frozen lake.
 
 [01:59:39] Art Bell:  
-Oh, you mean just boom down into
+Oh, you mean just boom down into the water?
 
-[01:59:40] Ky Michaelson:  
-The yeah, right? There was an area where there was you know the where the water was bubbling and coming up there, and so it was real thin ice. He went through it, and they brought a stunt man from California to do it. And as it turned out, he says I tried to light myself on fire to do this. He came back and he got so cold, it was you know well over ten below, and so anyways, I end up doing the stunt, and I'll tell you when I hit that water, you know, the snowmobile just ripped right out of my hands, and then the first thing you do, of course, is take a big gulp of that cold water. It's kind of like eating ice cream, you know, cold ice cream, and the top of your brain froze. You know, that was pretty crazy.
+[01:59:41] Ky Michaelson:  
+Yeah, right.
+
+[01:59:41] Art Bell:  
+Oh.
+
+[01:59:42] Ky Michaelson:  
+There was an area where there was you know the where the water was bubbling and coming up there, and so it was real thin ice. He went through it, and they brought a stunt man from California to do it. And as it turned out, he says I tried to light myself on fire to do this. He came back and he got so cold, it was you know well over ten below, and so anyways, I end up doing the stunt, and I'll tell you when I hit that water, you know, the snowmobile just ripped right out of my hands, and then the first thing you do, of course, is take a big gulp of that cold water. It's kind of like eating ice cream, you know, cold ice cream, and the top of your brain froze. You know, that was pretty crazy.
 
 [02:00:23] Art Bell:  
 I just, I, I, I really would love to understand the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes a person like you? I
