@@ -345,8 +345,8 @@ I think everybody should watch that. The body language of these three guys is no
 [00:42:50] Art Bell:  
 Stanton, any comment on all this?
 
-[00:42:54] Stanton Friedman:  
-I think it's certainly unusual.
+[00:42:53] Stanton Friedman:  
+Well, I think it's certainly unusual.
 
 [00:42:58] Unknown Speaker 1:  
 Hang on, folks. I'll try to get Art back.

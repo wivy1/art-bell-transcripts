@@ -44,13 +44,25 @@ Yes, my own background is this: that I was born 76 years ago in a remote corner 
 I became an American citizen the ritual time five years later.
 
 [00:06:38] Art Bell:  
-Well, I hope it has been well for you. Are you comfortable with the decisions that you have made in your life? This isn't work. I can't call you Malachi. That's somebody with this many doctorates. I'm going to have to call you Doctor. So I just have to. Really?
+Well, I hope it has been well for you. Are you comfortable with the decisions that you have made in your life? This isn't work. I can't call you Malachi. That's somebody with this many doctorates. I'm going to have to call you Doctor. So I guess-
+
+[00:06:49] Malachi Martin:  
+Aha!
+
+[00:06:50] Art Bell:  
+Absolutely.
 
 [00:06:50] Malachi Martin:  
-If I ought to, I should call you Doctor. Ash.
+Really, if I ought to, I should call you Doctor Art.
 
 [00:06:53] Art Bell:  
-No, no, no, no. No doctorates. Anyway, Doctor, are you pleased with the decisions that you have made in your life? Would you change any?
+No, no, no, no.
+
+[00:06:54] Malachi Martin:  
+Teach you a lesson.
+
+[00:06:55] Art Bell:  
+No doctorates. Anyway, Doctor, are you pleased with the decisions that you have made in your life? Would you change any?
 
 [00:07:02] Malachi Martin:  
 No, no. Life has been good to me. God has been good to me. No, no. I would not. I would leave it as it is. I might change a little thing here. You know, when you look at the old machine, you change a nut and put a little oil into this crank and power up that little flywheel. And but the overall machinery has served its purpose. I think, in my human judgment, God be my judge.
@@ -462,28 +474,67 @@ Yes,
 [00:42:16] Edward A. Dames:  
 They can perceive many, many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
-[00:42:54] Edward A. Dames:  
-These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.
+[00:42:54] Malachi Martin:  
+Yes.
 
-[00:43:02] Unknown Speaker 2:  
-Yeah,
+[00:42:54] Edward A. Dames:  
+These were in the- these were people who were in their fifties and sixties, who essentially were men without gods.
+
+[00:43:02] Malachi Martin:  
+Yeah.
 
 [00:43:04] Edward A. Dames:  
-There was a spiritual vacuum in their lives, and when these techniques became available to them, either as utilizers or as practitioners, yes, they completely lost their balance and perspective.
+There was a spiritual vacuum in their lives, and when these techniques became available to them, either as utilizers or as practitioners,
+
+[00:43:13] Malachi Martin:  
+Yes.
+
+[00:43:14] Edward A. Dames:  
+They completely lost their balance and perspective.
 
 [00:43:18] Malachi Martin:  
 In what sense?
 
-Losing the balance perspective, religious.
+Losing the balance perspective, religious? In what-
 
-[00:43:22] Edward A. Dames:  
-Actually, in the sense of a whole body, in both mental and emotional. Oh, really? This became almost an end all. It was became more than a passion in their lives. The answers to all questions, not only a means to an end, but an end of itself. Almost as if they felt empowered by this absolute knowledge.
+[00:43:24] Edward A. Dames:  
+Actually, in the sense of a whole body, in both mental and emotional.
+
+[00:43:29] Malachi Martin:  
+Oh, really?
+
+[00:43:30] Edward A. Dames:  
+This became almost an end all. It was became more than a passion in their lives. The answers
+
+[00:43:35] Malachi Martin:  
+Yes.
+
+[00:43:35] Edward A. Dames:  
+to all questions,
+
+[00:43:37] Malachi Martin:  
+Yeah.
+
+[00:43:37] Edward A. Dames:  
+not only a means to an end, but an end of itself.
+
+[00:43:40] Malachi Martin:  
+In itself.
+
+[00:43:40] Edward A. Dames:  
+Almost as if they felt empowered by this absolute knowledge.
 
 [00:43:44] Malachi Martin:  
 Yeah. And that's what you referred to when you said a decrease in balance.
 
 [00:43:53] Edward A. Dames:  
-They lost their stability. Stability. They did not function in a balanced way. It was noticed by all around them, and these were people who were in positions of authority and great responsibility.
+They lost their stability.
+
+[00:43:55] Malachi Martin:  
+Stability, yeah.
+
+[00:43:55] Edward A. Dames:  
+They did not function in a balanced way. It was noticed by all around them, and these were people who were in positions of authority and great responsibility.
 
 [00:44:05] Malachi Martin:  
 Was it was that was the imbalance to the point that they had to be relieved of their authority?
@@ -754,17 +805,41 @@ Yes.
 [01:03:54] Edward A. Dames:  
 And became, indeed, when used correctly, and they became almost a library card to essentially just an endless amount of information. One can do with that information what one chooses to do, act in any way one chooses to do upon the information. But nevertheless, it's there to be downloaded. Sometimes, as in the case of at least one of my former students, and in the case of a another army officer who has recently author of the book. These people started to lean towards association with the very entities that they discovered in the Middle Plateau, and so it became a qu. They began to engage in what one could term a quasi channeling behavior.
 
-[01:04:49] Unknown Speaker 3:  
-Huh.
+[01:04:49] Malachi Martin:  
+Uh-huh.
 
 [01:04:50] Edward A. Dames:  
-Well, quasi channeling is as good as channeling. Once you have something has its hook in you, you're put. It's got its hook in you, and you may be of course in the shadows, but it's got you.
+Well, quasi channeling is as good as channeling. Once you have something has its hook in you,
+
+[01:04:54] Malachi Martin:  
+Of course.
+
+[01:04:55] Edward A. Dames:  
+You're put- it's got its hook in you, and you may be
+
+[01:04:57] Malachi Martin:  
+Of course.
+
+[01:04:58] Edward A. Dames:  
+in the shadows, but it's got you.
 
 [01:05:00] Malachi Martin:  
 That's right.
 
 [01:05:01] Edward A. Dames:  
-And that that is why one sees begins to see a behavioral change. Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent, and as you well know, and that is one that kind of behavioral change is a red flag. Something has happened.
+And that that is why one sees begins to see a behavioral change.
+
+[01:05:10] Malachi Martin:  
+Yes.
+
+[01:05:10] Edward A. Dames:  
+Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent,
+
+[01:05:17] Malachi Martin:  
+Yes.
+
+[01:05:18] Edward A. Dames:  
+And as you well know, and that is one that kind of behavioral change is a red flag. Something has happened.
 
 [01:05:24] Malachi Martin:  
 Yes, that's right. Something has happened. All right. Have you identified what that happening was? What did happen? Or have you any? Yes, yes,
@@ -2733,28 +2808,28 @@ Riverside, California.
 All right, you're on the air.
 
 [02:40:49] Caller 12:  
-Yeah, I just want to ask, Doctor. Yes, are you familiar with the First Timothy four four three? What it says about the that you was talking about. Now the church will allow the priest to get married.
+Yeah, I just want to ask, Doctor.
+
+[02:40:52] Malachi Martin:  
+Yes.
+
+[02:40:53] Caller 12:  
+Are you familiar with the First Timothy four, four three? What it says about the that you was talking about. Now the church will allow the priest to get married.
 
 [02:41:10] Malachi Martin:  
-Well, at the present moment, the church doesn't allow priests get married, but there is a proposal that they should be allowed. It isn't yet the law. Oh, but are you familiar with First Timothy
+Well, at the present moment, the church doesn't allow priests get married, but there is a proposal that they should be allowed. It isn't yet the law.
 
-[02:41:22] Caller 12:  
-4:3?
+[02:41:20] Caller 12:  
+Oh, but are you familiar with First Timothy 4:3?
 
 [02:41:24] Malachi Martin:  
-With
-
-[02:41:25] Caller 12:  
-With I
-
-[02:41:25] Malachi Martin:  
-Don't get familiar with what?
+With, with- I don't get- familiar with what?
 
 [02:41:27] Caller 12:  
-Are you familiar with First Timothy?
+Are you familiar with, with First Timothy 4:3?
 
 [02:41:31] Malachi Martin:  
-First Timothy, yes, yes.
+Oh, First Timothy, yes, yes.
 
 [02:41:34] Caller 12:  
 Yeah, yeah, okay.
@@ -2763,7 +2838,13 @@ Yeah, yeah, okay.
 What about it?
 
 [02:41:36] Caller 12:  
-What it says that they forbidding the the priests to get married?
+What it says that they forbidding the the
+
+[02:41:43] Malachi Martin:  
+Bishops.
+
+[02:41:43] Caller 12:  
+priests to get married?
 
 [02:41:45] Malachi Martin:  
 Yes, that that is there, all right. But the the the we're not talking about marriage for bishops. We're talking about marriage for priests when we speak about priestly marriage.
@@ -2997,19 +3078,37 @@ No, no big, no no big secrets at all. No big secrets at all. Really, I wish I co
 Well, you certainly have that. First-time caller line, you're on the air with Doctor Martin. Good morning.
 
 [02:46:43] Caller 14 (Joan):  
-This is me, Joan, again. Yes, it is. Aha. Well, I've worn up on the doctor. I'm 81.
+This is me, Joan, again.
+
+[02:46:44] Art Bell:  
+Yes, it is.
+
+[02:46:45] Caller 14 (Joan):  
+Aha. Well, I've one up on the doctor. I'm 81.
 
 [02:46:49] Malachi Martin:  
 Oh, you are. Oh, good. Well, I'm always glad to greet somebody like that because they can tell me something about it.
 
 [02:46:55] Caller 14 (Joan):  
-Well, to come back to the subject we were talking about, Doctor. Yes. First of all, regarding the book, I have the address you gave the last time, and I'll send a stamped addressed envelope and ask you to give me the information. Would you do that?
+Well, to come back to the subject we were talking about, Doctor.
+
+[02:46:58] Malachi Martin:  
+Yes, yes.
+
+[02:46:59] Caller 14 (Joan):  
+First of all, regarding the book, I have the address you gave the last time, and I'll send a stamped addressed envelope and ask you to give me the information on the book.
 
 [02:47:06] Malachi Martin:  
-I will get it to you. I promise you.
+Would you do that?
+
+[02:47:07] Caller 14 (Joan):  
+I would.
+
+[02:47:07] Malachi Martin:  
+And I will get it to you. I promise you.
 
 [02:47:09] Caller 14 (Joan):  
-But secondly, you've completely blown my theory about the last two popes. My, what I came to the conclusion of some time ago. It was considered that this was going to be the end of the world.
+Yes. But secondly, you've completely blown my theory about the last two popes. My, what I came to the conclusion of some time ago. It was considered that this was going to be the end of the world.
 
 [02:47:20] Malachi Martin:  
 I know they thought that, but
@@ -3024,16 +3123,16 @@ That's right.
 But my theory is completely different. And in view of various thoughts, and I think in view of your recent book, my theory was that perhaps the papacy would change back to what it was, bishop of Rome and first among equals.
 
 [02:47:37] Malachi Martin:  
-Well, I'll tell you, it's because we're dealing now with the imponderable, John. You realise, but my feeling is roughly the same, except that I add in what Our Lady said at Garabandal, in which I believe, by the way, in that vision that appeared she made in Spain, in Garabandal, the town of Garabandal, which is part of it's near Santander in Spain, in which she said that the present Holy Father, the present Pope, is the last Pope of these Catholic times,
+Well, I'll tell you, it's because we're dealing now with the imponderable, Joan. You realise, but my feeling is roughly the same, except that I add in what Our Lady said at Garabandal, in which I believe, by the way, in that vision that appeared she made in Spain, in Garabandal, the town of Garabandal, which is part of it's near Santander in Spain, in which she said that the present Holy Father, the present Pope, is the last Pope of these Catholic times,
 
 [02:48:07] Caller 14 (Joan):  
-Not
+Aha.
 
 [02:48:09] Malachi Martin:  
-The last Pope of all times. No,
+Not the last Pope of all times.
 
-[02:48:11] Caller 14 (Joan):  
-No.
+[02:48:10] Caller 14 (Joan):  
+No. No.
 
 [02:48:11] Malachi Martin:  
 But the implication is that these Catholic times are coming to an end.
