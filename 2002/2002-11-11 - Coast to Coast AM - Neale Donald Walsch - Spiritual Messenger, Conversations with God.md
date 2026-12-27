@@ -758,7 +758,7 @@ Yeah yeah.
 [01:36:35] Neale Donald Walsch:  
 And I said, but she said, "No, no, no, I'd love to. I'd be very happy to type it up for you." So I gave it to her. I said look I don't have much money I look like I'm practically flat broke. What do you charge? And she and I said this is this is very important to me. I just would like to see it at least just in typewritten form, if I could. And she said, Well, I'll tell you, I'll I'll I'll squeeze it in between my other stuff.
 
-If you don't have a deadline, I said, No, I don't care when you get it. Take a year if you want. I don't care because it's not something I have to have done right away. She said, If that's the basis on which I can work on a catch as catch can basis, whenever I can find time, I'll squeeze it in and I'll just charge you fifteen or twenty bucks a week. I said, Hey, I can handle that.
+If you don't have a deadline, I said, No, I don't care when you get it. Take a year if you want. I don't care because it's not something I have to have done right away. She said, If that's the basis on which I can work on a catch as catch can basis, whenever I can find time, I'll squeeze it in and I'll just charge you fifteen or twenty bucks a week. I said, "Hey, I can handle that."
 
 [01:37:16] George Noory:  
 Yeah.

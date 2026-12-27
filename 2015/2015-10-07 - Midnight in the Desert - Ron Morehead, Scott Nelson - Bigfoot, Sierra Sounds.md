@@ -1201,7 +1201,7 @@ You notice the difference in the sound though from the person that you heard.
 Absolutely, sure.
 
 [01:34:45] Ron Morehead:  
-It wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism, or the same creature made that sound as made the ones in the '71, '72 tapes? And he said, yeah. And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
+It wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism, or the same creature made that sound as made the ones in the '71, '72 tapes? And he said, "yeah." And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
 
 [01:35:11] Art Bell:  
 Means they're trying to communicate.

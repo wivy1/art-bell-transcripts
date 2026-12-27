@@ -2668,7 +2668,7 @@ Sir and yeah and so me and my friend was in the back room there where she used t
 Yes.
 
 [02:15:09] Caller 29 (Lance):  
-And you know we're kind of discussing it, and we just got to throwing darts, all six of them, in the dartboard. My friend went to pull one dart out, and it popped out of the dartboard, and he goes, Oh no! And then, you know, like he didn't get the points or something for the darts, and then he went to pull another dart out, and it fell down to the ground.
+And you know we're kind of discussing it, and we just got to throwing darts, all six of them, in the dartboard. My friend went to pull one dart out, and it popped out of the dartboard, and he goes, "Oh no!" And then, you know, like he didn't get the points or something for the darts, and then he went to pull another dart out, and it fell down to the ground.
 
 [02:15:37] Art Bell:  
 You mean before he pulled it?

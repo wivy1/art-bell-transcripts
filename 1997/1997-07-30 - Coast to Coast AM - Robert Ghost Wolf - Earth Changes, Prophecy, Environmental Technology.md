@@ -552,7 +552,7 @@ And you put those together by hand.
 Each one's put together by hand, and the book took five years in the making.
 
 [01:36:21] Art Bell:  
-I've never seen, and I've seen a lot of very good stuff, but I've never seen anything of that kind of quality. It was amazing. I mean, I just sat there and I went, wow.
+I've never seen, and I've seen a lot of very good stuff, but I've never seen anything of that kind of quality. It was amazing. I mean, I just sat there and I went, "wow."
 
 [01:36:32] Robert Ghost Wolf:  
 Well, anybody who calls up tonight and lets us mentions your name, we're going to include a special section in there on the Ghost Dance, which will have the whole story of the Ghost Dance, which basically has not been told. So that'll be, and the ghost dance, by the way, is a story of the quickening.

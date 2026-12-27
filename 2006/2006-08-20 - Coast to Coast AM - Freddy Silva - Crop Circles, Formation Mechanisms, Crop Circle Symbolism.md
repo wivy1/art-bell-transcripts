@@ -281,7 +281,7 @@ And I kept going, and I left the planet, and it started getting smaller. And I w
 Sure.
 
 [00:38:47] Caller 7:  
-And while I was standing there, I heard a voice, and I believe the sky that was white was God, and He was talking to me, and He told me it's your time, my son, and I said, Father, it's not fair. I've had such a rough childhood, and I've had a rough life. And I prayed and asked you to bring me a wife, and you brought me a wife, and now you want to take me away from her. And he says, If you go back and you tell people the second coming is at hand, I'll let you live. And I said, Yes, Father. The next thing I know, I hit the top of my head, and I filled my body up, and I was back in my body again.
+And while I was standing there, I heard a voice, and I believe the sky that was white was God, and He was talking to me, and He told me it's your time, my son, and I said, Father, it's not fair. I've had such a rough childhood, and I've had a rough life. And I prayed and asked you to bring me a wife, and you brought me a wife, and now you want to take me away from her. And he says, If you go back and you tell people the second coming is at hand, I'll let you live. And I said, "Yes, Father." The next thing I know, I hit the top of my head, and I filled my body up, and I was back in my body again.
 
 [00:39:32] Art Bell:  
 And that accounts for why you're now on an international show telling us the story because you're required to talk about the second coming. How soon do you feel it may occur?

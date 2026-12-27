@@ -661,7 +661,7 @@ They interviewed me for 6 hours in the desert with beautiful cactus, and then fr
 I see. I imagine you've had a lot of feedback just as a result of that appearance, right?
 
 [01:36:32] Stuart Hameroff:  
-Yes, it was fun being in a movie. I really had no idea what it was going to. I mean, they just asked me if I wanted to be in a film about quantum physics and consciousness, and I said, well, sure. And anyway, it all came together, and it wasn't quite what I expected, but -
+Yes, it was fun being in a movie. I really had no idea what it was going to. I mean, they just asked me if I wanted to be in a film about quantum physics and consciousness, and I said, "well, sure." And anyway, it all came together, and it wasn't quite what I expected, but -
 
 [01:36:51] Art Bell:  
 It never is.

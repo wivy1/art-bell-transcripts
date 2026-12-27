@@ -3079,7 +3079,7 @@ Yes. So anyway, I said, "Well, sure. I'll talk to him. We'll go out." So he call
 Right.
 
 [02:13:54] Caller 35 (Kathy):  
-And he's like, "There's a restaurant out here I want to take you to." Well, he said, no, no, it's on the other side of town. So we go, we drive all the way. Atlanta's a big city.
+And he's like, "There's a restaurant out here I want to take you to." Well, he said, "no, no, it's on the other side of town." So we go, we drive all the way. Atlanta's a big city.
 
 [02:14:02] Art Bell:  
 Yes, it is.

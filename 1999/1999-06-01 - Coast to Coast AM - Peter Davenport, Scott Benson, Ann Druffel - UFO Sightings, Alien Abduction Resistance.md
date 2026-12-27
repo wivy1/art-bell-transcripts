@@ -1917,7 +1917,7 @@ I'd like to ask Miss Ann, well, I'd like her opinion on something. About six mon
 Oh yes.
 
 [01:57:38] Caller 12 (Paul):  
-And I think I'm echoing what a previous caller had told you down here in the Bible Belt that if that happens to us, we just shut up and be real quiet about it. And I learned my lesson, because the psychiatrist, the first thing he asked me was, did I do drugs? And I said no. And he said, well, do you drink alcohol? And I said, sure, I drink a few beers every now and then. And they decided that that's what it was, that I was hallucinating.
+And I think I'm echoing what a previous caller had told you down here in the Bible Belt that if that happens to us, we just shut up and be real quiet about it. And I learned my lesson, because the psychiatrist, the first thing he asked me was, did I do drugs? And I said no. And he said, "well, do you drink alcohol?" And I said, "sure, I drink a few beers every now and then." And they decided that that's what it was, that I was hallucinating.
 
 [01:58:15] Ann Druffel:  
 Oh, that's very sad.

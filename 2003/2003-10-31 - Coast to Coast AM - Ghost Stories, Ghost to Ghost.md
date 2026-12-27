@@ -1111,7 +1111,7 @@ But anyway, I've also had numerous ghost encounters ever since I was about six y
 All right.
 
 [01:07:33] Caller 10 (Elizabeth):  
-And before he died, you know, he lived in northern Arizona, and I'm down here in Phoenix, of course. And he had been going through some marital problems. And my mama lived with me at the time, too, me and my baby. And he had asked, you know, could he move back in with us while he got a divorce? And of course, I said, yes, of course you can. But I told him I want to be with you when you pack your things. You know, something just told me I needed to be there.
+And before he died, you know, he lived in northern Arizona, and I'm down here in Phoenix, of course. And he had been going through some marital problems. And my mama lived with me at the time, too, me and my baby. And he had asked, you know, could he move back in with us while he got a divorce? And of course, I said, "yes, of course you can." But I told him I want to be with you when you pack your things. You know, something just told me I needed to be there.
 
 [01:07:59] Art Bell:  
 Yes.

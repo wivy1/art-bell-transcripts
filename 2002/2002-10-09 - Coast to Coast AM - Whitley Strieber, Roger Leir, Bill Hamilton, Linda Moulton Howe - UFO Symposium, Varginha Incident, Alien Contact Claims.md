@@ -794,7 +794,7 @@ Don't be fooled.
 Don't be fooled.
 
 [01:08:06] Art Bell:  
-Yes. Ah, that's really intriguing. Don't be fooled. I just, I couldn't believe it when I saw this formation. I went, Oh my God!
+Yes. Ah, that's really intriguing. Don't be fooled. I just, I couldn't believe it when I saw this formation. I went, "Oh my God!"
 
 [01:08:16] Roger Leir:  
 Well, also, almost to the day, I was told in the UK that the Chilbolton formation had occurred a year ago.

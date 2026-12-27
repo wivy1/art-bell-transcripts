@@ -29,7 +29,7 @@ Oh, you did.
 Yeah, right at the beginning, just as the report was being published, and it was a sort of a heads-up, and I went to their website and began looking at it, and I realized, oh my God! Then the then it was quickly picked up by the British press, by the Independent specifically, and that was where we began to follow the story on.
 
 [00:11:35] Art Bell:  
-Oh, quickly after reading this book, as you read the full article in the Independent, I to me, I'll tell you, it stood the hair on the back of my neck straight up. It really, I read that and I said, oh my God!
+Oh, quickly after reading this book, as you read the full article in the Independent, I to me, I'll tell you, it stood the hair on the back of my neck straight up. It really, I read that and I said, "oh my God!"
 
 [00:11:48] Whitley Strieber:  
 In Superstorm, we have memos and a few little news stories from the future and so forth. The article from the Independent could have been part of our book.

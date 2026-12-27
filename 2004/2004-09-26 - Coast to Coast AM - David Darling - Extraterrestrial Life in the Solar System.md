@@ -2207,7 +2207,7 @@ Well, I certainly did, and I'm skeptical. And I looked, and I went, I saw like a
 Got it.
 
 [02:26:25] Caller 14:  
-And I went, oh God! I started to get scared a bit. I'm and I'm staring. I'm like, what is that? And I'm watching it between this area.
+And I went, "oh God!" I started to get scared a bit. I'm and I'm staring. I'm like, what is that? And I'm watching it between this area.
 
 [02:26:34] Art Bell:  
 Yes.

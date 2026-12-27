@@ -689,7 +689,7 @@ They're all true.
 Well, coincidentally, Belgium is a place that has had I don't know how many sightings, tons of them, of these triangular craft, as I'm sure you're aware.
 
 [01:19:11] Roger Leir:  
-Oh yes, and he knew about them. Yes, indeed. I so I said, you know, I'm just wondering how many countries have this exchange program with Area 51 where they participate in these games. And he says, well, I really don't know. And I said, well, I bet you don't see the French Air Force over here, and he just busted out laughing. You will never see the French Air Force here.
+Oh yes, and he knew about them. Yes, indeed. I so I said, you know, I'm just wondering how many countries have this exchange program with Area 51 where they participate in these games. And he says, "well, I really don't know." And I said, well, I bet you don't see the French Air Force over here, and he just busted out laughing. You will never see the French Air Force here.
 
 [01:19:39] Art Bell:  
 Yes, I'm sure not. Boy, isn't that fascinating? So he admitted he virtually admitted it to you.

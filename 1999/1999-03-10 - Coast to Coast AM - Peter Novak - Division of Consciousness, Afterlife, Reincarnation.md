@@ -1266,7 +1266,7 @@ Yes.
 How did you ask her exactly? How did you ask her?
 
 [01:48:10] Caller 9 (Brenda):  
-I just said, Jessica, do you remember when you died? And she said, Yeah.
+I just said, "Jessica, do you remember when you died?" And she said, "Yeah."
 
 [01:48:16] Art Bell:  
 Wow.
