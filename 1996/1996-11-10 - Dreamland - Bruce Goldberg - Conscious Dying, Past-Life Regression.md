@@ -1023,16 +1023,22 @@ Oh, yes. He never made fun of me again.
 Okay, you see, this is all karma we chose, and this is what I'm saying. All this became. There's a lot of spiritual growth that was going on in your family, you and your husband, especially as a result of visitations. In your husband's case, in your case, into a regular, spontaneous out-of-body experience. That's a very, very, very good question. And an interesting story, and I appreciate your time.
 
 [00:57:29] Art Bell:  
-Very remarkable. Yes, indeed. All right, we don't have a lot of time before the top of the hour. Your your book, Doctor. Yeah, but the
+Very remarkable. Yes, indeed. All right, we don't have a lot of time before the top of the hour. Your your book, Doctor. Your-
 
 [00:57:39] Bruce Goldberg:  
-New one, Soul Healing, now.
+Talk about the new one, Soul Healing, now?
 
 [00:57:40] Art Bell:  
-Well, no, I'm still talking about The Search for Grace. Soul Healing is not out yet, is it?
+Well, no, I'm still talking about The Search for Grace.
+
+[00:57:43] Bruce Goldberg:  
+Oh, okay.
+
+[00:57:43] Art Bell:  
+Soul Healing is not out yet, is it?
 
 [00:57:44] Bruce Goldberg:  
-It'll be out next month.
+Right. It'll be out next month.
 
 [00:57:46] Art Bell:  
 So we ought to talk about one that people could get.
@@ -1472,16 +1478,28 @@ I I think most. You're describing something. Again, that would be one thing I wo
 Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
 
 [01:14:27] Bruce Goldberg:  
-Oh, if you got the impression, we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997 is when we're taken over by whatever, and I just have a problem with that. That's what I was referring to. Not not the. You
+Oh, if you got the impression, we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997
+
+[01:14:52] Art Bell:  
+Right.
+
+[01:14:53] Bruce Goldberg:  
+is when we're taken over by whatever,
+
+[01:14:54] Art Bell:  
+Right.
+
+[01:14:55] Bruce Goldberg:  
+and I just have a problem with that. That's what I was referring to. Not, not the, not the-
 
 [01:14:58] Art Bell:  
-Mentioned remote viewing as well.
+You mentioned remote viewing as well.
 
 [01:14:59] Bruce Goldberg:  
-Well, yeah. Remote viewing, of course, is it
+Well, yeah. Remote viewing, of course, is-
 
 [01:15:02] Art Bell:  
-Real?
+Is it real?
 
 [01:15:03] Bruce Goldberg:  
 Remote viewing is an out of body experience, and that

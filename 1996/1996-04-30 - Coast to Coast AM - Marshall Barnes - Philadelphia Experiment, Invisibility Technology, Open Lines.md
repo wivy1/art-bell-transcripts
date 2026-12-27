@@ -667,10 +667,10 @@ Be visited with that name?
 Well, in other words, there's people out there's a there's a branch of the government out there. He says that looks for EMF fields.
 
 [00:53:01] Marshall Barnes:  
-Oh, gotcha, I
+Oh, gotcha. I understand.
 
-[00:53:03] Caller 4:  
-Understand. Yeah, and what they do is they'll investigate it, and you need to mask it a little bit.
+[00:53:04] Caller 4:  
+Yeah, and what they do is they'll investigate it, and you need to mask it a little bit.
 
 [00:53:08] Art Bell:  
 Well, I'm sure that's probably correct. If you create an EMF field, it's going to be detected by satellite. It's going to be detected by all kinds of people who are going to want to come and find out what you're doing.
@@ -733,10 +733,16 @@ Sure some of the optical cloaking that you talked about earlier, if somebody wer
 Well, actually, I'll tell you a little quick, funny story about that. When we first started messing around with this invisibility stuff, we actually start to we could when we would see things start to look transparent that we knew were there and we knew were solid. We actually start to feel like you know get a sick feeling in our stomach. You know, it was strange. It actually had a physical effect on us.
 
 [00:59:40] Art Bell:  
-Disorienting. Yeah, I'm
+Disorienting. Yeah, I'm sure it would be.
 
-[00:59:41] Marshall Barnes:  
-Sure. Yeah, it was weird because it was just weird seeing something that our minds were telling us this is impossible, even though we wanted to believe it that it would work. I mean, it was still strange. Now, now it does not affect me it now, but I remember back when we first started doing this back in '94, it was, and we're not even talking about electromagnetic fields. We're just talking about seeing an optical illusion. Yes, of course. Being able to create that, and that was that was really weird.
+[00:59:42] Marshall Barnes:  
+Yeah, it was weird because it was just weird seeing something that our minds were telling us this is impossible, even though we wanted to believe it that it would work. I mean, it was still strange. Now, now it does not affect me it now, but I remember back when we first started doing this back in '94, it was, and we're not even talking about electromagnetic fields. We're just talking about seeing an optical illusion.
+
+[01:00:02] Art Bell:  
+Yes, of course.
+
+[01:00:02] Marshall Barnes:  
+Being able to create that, and that was that was really weird.
 
 [01:00:05] Art Bell:  
 I can understand. It would probably disorient you, nauseate you, possibly.
@@ -1357,10 +1363,10 @@ Yes.
 And they threatened you with what?
 
 [01:33:37] Caller 14:  
-With my wife, basically. They took me to a building, the inside of the vehicle. I could not see where I was going, and so I haven't been in here since. There's just no way. I don't know what happened
+With my wife, basically. They took me to a building, the inside of the vehicle. I could not see where I was going, and so I haven't been in here since. There's just no way. I don't know what happened to him, but-
 
-[01:33:55] Art Bell:  
-To him. How long ago did this happen?
+[01:33:56] Art Bell:  
+How long ago did this happen?
 
 [01:33:58] Caller 14:  
 Last spring, at the World Aerobic Hang Gliding Championship.
@@ -1429,10 +1435,10 @@ This, Art Bell.
 Yes, it is.
 
 [01:36:12] Caller 16:  
-How do you? turn
+How do you?
 
 [01:36:15] Art Bell:  
-Your radio, sir. Turn your radio off.
+Turn your radio, sir. Turn your radio off.
 
 [01:36:17] Caller 16:  
 Yeah, I noticed that you're a little bit out of phase.
