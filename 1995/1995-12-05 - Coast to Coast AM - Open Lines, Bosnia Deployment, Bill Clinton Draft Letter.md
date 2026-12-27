@@ -106,28 +106,40 @@ Well, it'd be first degree probably, being so young. But it's already gone throu
 Well, I really don't know what you would call that, except an outright miracle.
 
 [00:31:00] Caller 2:  
-Oh, it certainly is. Did you hear about that woman, though? I saw it on one of these tabloid programs. Her baby had died and was dead for about 45 minutes, and they came back and it was breathing and it was alive. It had brain damage.
+Oh, it certainly is. Did you hear about that woman, though? I saw it on one of these tabloid programs. Her baby had died and was dead for about 45 minutes, and they came back and it was breathing and it was alive. It has brain damage.
 
 [00:31:12] Art Bell:  
 Well, this one three and a quarter hours.
 
 [00:31:14] Caller 2:  
-Do you know how it's doing,
+Do you know how it's doing, like, mentally?
 
 [00:31:16] Art Bell:  
-Mike? The well, they don't know yet. The baby though was totally purple. It was cold to the touch. It was completely dead. Had been declared so. No signs of any life for three and a quarter hours, and then life came back.
+Well, they don't know yet. The baby though was totally purple. It was cold to the touch. It was completely dead. Had been declared so. No signs of any life for three and a quarter hours, and then life came back.
 
 [00:31:29] Caller 2:  
-Now, see that seems not so unusual. A lot of times, children when they fall into the ice, you know, they'll.
+Now, see that seems not so unusual. A lot of times, children when they fall under the ice, you know, they'll-
 
 [00:31:34] Art Bell:  
-No, this child, sir, was being held at room temperature by its mother. Dead, yeah, yeah.
+No, this child, sir, was being held at room temperature by its mother.
+
+[00:31:38] Caller 2:  
+Mm-hmm.
+
+[00:31:38] Art Bell:  
+Dead.
+
+[00:31:39] Caller 2:  
+Yeah.
+
+[00:31:40] Art Bell:  
+Yeah.
 
 [00:31:40] Caller 2:  
 Children are resilient, that's for sure.
 
 [00:31:42] Art Bell:  
-All right, thank you. They are not that resilient. Children, with regard to life and death, are very much like the rest of us. Dead is dead, and baby, at three and a quarter hours, you're really dead. I mean, you're not. That's not even close. That is reanimation. That is a miracle. And I don't. I can't conceive that you could come up with any word that would describe anything else for what has occurred in Kalamazoo. Remarkable. Wildcard line, you're on the air. Hello.
+Well, all right, thank you. They are not that resilient. Children, with regard to life and death, are very much like the rest of us. Dead is dead, and baby, at three and a quarter hours, you're really dead. I mean, you're not. That's not even close. That is reanimation. That is a miracle. And I don't. I can't conceive that you could come up with any word that would describe anything else for what has occurred in Kalamazoo. Remarkable. Wildcard line, you're on the air. Hello.
 
 [00:32:24] Caller 3 (Alan):  
 Hey, Art. This is Alan calling from Chico.

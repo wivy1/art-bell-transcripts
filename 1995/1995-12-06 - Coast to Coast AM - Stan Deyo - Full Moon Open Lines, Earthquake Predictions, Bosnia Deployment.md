@@ -1679,10 +1679,16 @@ Well, I'm going to support the troops, but I am not going to, I'll never support
 It's crazy, huh?
 
 [01:56:00] Caller 27:  
-It sure is, all right. And I sure appreciate your show.
+It sure is, Art. And I sure appreciate your show.
 
 [01:56:03] Art Bell:  
-Thank you. Thank you. Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
+Thank you.
+
+[01:56:04] Caller 27:  
+Thank you.
+
+[01:56:04] Art Bell:  
+Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
 
 [01:56:37] Caller 28 (Beastly Bob):  
 Yes, this is Beastly Bob from Columbia, Missouri, listening to you on KFRU.

@@ -1012,13 +1012,13 @@ Good morning. A week or so ago, on one of your programs. You mentioned a book th
 No, I don't, ma'am.
 
 [01:10:13] Caller 5:  
-Is there any way you could research later on and mention
+Is there any way you could research later on and mention that?
 
 [01:10:18] Art Bell:  
-That? What was the incident,
+What was the incident?
 
 [01:10:20] Caller 5:  
-Bayford?
+Beg your pardon?
 
 [01:10:20] Art Bell:  
 What was the incident?

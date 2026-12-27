@@ -3664,13 +3664,13 @@ I got one other thing though.
 Go.
 
 [02:47:05] Caller 49:  
-Forget the frogs. Forget Jesus. Forget the prostate gland serum that you sell. do
+Forget the frogs. Forget Jesus. Forget the prostate gland serum that you sell. What would you do about America's drug problem if you were its president?
 
 [02:47:21] Art Bell:  
-About America's drug?
+What would I do about America's drug problem?
 
 [02:47:22] Caller 49:  
-It was up to you. What would you do? I've been listening to people talk to you, and you'd say, "Well, I agree with the libertarians, except you know, for the drugs' sake."
+If it was up to you, what would you do? I've been listening to people talk to you, and you'd say, "Well, I agree with the libertarians, except you know, for the drugs' sake."
 
 [02:47:31] Art Bell:  
 And the open borders.
@@ -3694,16 +3694,19 @@ I was talking about drugs.
 And so was I.
 
 [02:47:55] Caller 49:  
-You were talking about.
+You were talking about-
 
 [02:47:56] Art Bell:  
-How do you think? How do you think drugs get here? Across the borders.
+How do you think- how do you think drugs get here?
+
+[02:47:58] Caller 49:  
+Across the borders.
 
 [02:47:59] Art Bell:  
-How do you think drugs,
+How do you think drugs, for the most part-
 
 [02:47:59] Caller 49:  
-For the most part, get across the borders? Because there's demand.
+Drugs get across the borders because there's a demand.
 
 [02:48:03] Art Bell:  
 Oh, that's right. And anything you do, anything I do, won't stop it, huh?
@@ -3733,13 +3736,10 @@ Yes.
 Yes. What would you do?
 
 [02:48:33] Caller 49:  
-I'm thinking.
-
-[02:48:34] Caller 49:  
-I don't know.
+I'm thinking. Um, I don't know.
 
 [02:48:36] Art Bell:  
-Okay. Thanks.
+Okay. Thanks, sir.
 
 [02:48:37] Caller 49:  
 This one is unknowable.
